@@ -31,6 +31,21 @@ the endless moksha that is faultless goodness:
 
 ऐदु इन्द्रियगळन्नू उण्णुव ऐदु साधन \(तन्त्र\) गळन्नू नीगिदवरागि, आनन्दक्कॆ कॊनॆयॆम्बुदे इल्लद अद्वितीयवाद नाडन्नु प्रवेशिसबयसुववरे, नरळि सङ्कटपट्टु नाशवागुवन्तॆ राक्षसरन्नु कॊन्दवन, फलवन्ने मुन्दागिसिकॊण्डिरुव श्रेष्ठवाद गुणगळल्लि ऎडॆबिडदन्तॆ मुळुगिरि. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+सर्विषयपट्ट कभुक्तिस र्मुक्ताः परम्पदवनन सुखं विशनः । ययं भवेत सकलागुरनाशक  
+श्रीशस्य सन्नतबला दिगुणब्बिमा
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Those of you who the interplay want to quell,  
+Of the senses and sense-objects, so as to enter  
+The Eternal Land of perfect bliss, will do well  
+To enjoy the traits auspicious of the Lord, for ever;  
+How He tortured and slew the Asuras, think it over.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_२९८३ - ०४</summary>
@@ -126,7 +141,7 @@ the endless moksha that is faultless goodness:
 (ओवादे) “अबर्वणि कडल् तीण्डलागादु” ऎऩ्ऩुमा पोले ऒरु नियदियिल्लै इदुक्कु; माऱादे आश्रयिक्कप्पारुङ्गोळ्। तमक्कु रचित्तबडियाले, इडैविडामल् अनुभवियुङ्कोळ् ऎऩ्गिऱार् ऎऩ्ऱुमाम्। “नाऩुम् सॊऩ्ऩेऩ् नमरुमुरैमिऩ्” (पॆरियदिरुमॊऴि ६-१०-६) ऎऩ्ऩुमाबोले।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
 
@@ -145,6 +160,7 @@ the endless moksha that is faultless goodness:
 [^8_4_3]: आप्ततमः - सूरिः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
 
@@ -153,7 +169,6 @@ the endless moksha that is faultless goodness:
 
 + जिस प्रकार नष्ट हों, उस प्रकार उनका संहार करने वाले भगवान् के, समस्त फलदायक कल्याणगुणों का निरन्तर अनुभव कीजिये ॥ ४ ॥
 
-</details>
 </details>
 </details>
 
@@ -194,5 +209,26 @@ the endless moksha that is faultless goodness:
 इव्वुलगिल् इरुन्दुगॊण्डे अव्वऩुबवाऩन्दम् पॆऱलाम् ऎऩ्बदिल्लै। इङ्गु प्राक्रुद सरीरत्तुडऩ् ताऩ् इरुक्कवेण्डुम्। अप्पोदु अऩुबवत्तिऱ्कुक् करुवियाऩवै ऐन्दु पॊऱिगळ्। अवऱ्ऱिऱ्कु प्राक्रुदङ्गळाऩ सप्त स्पर्स रूब रस कन्दङ्गळागिऱ हेयङ्गळाऩ विषयङ्गळै मेय्वदे स्वबावम्। पट्टि मेय्गिऩ्ऱ इवऱ्ऱैक् कॊण्डु इवऱ्ऱिऱ्कु कोसरमागाददै अऩुबविक्कक् कूडुमो? मेलुम् इवै पॊऱिगळ् - ऒरुवगै इयन्दिरङ्गळ्। नाऱ्ऱमुळ्ळ वस्तुवै ऊणागक् काण्बित्तु ऎलि, मीऩ् मुदलाऩवऱ्ऱैत् तमक्कु वसप्पडुत्ति ऒऴिक्किऩ्ऱ इयन्दिरङ्गळ् पोऩ्ऱवै। सप्तादिगळैक् काण वैत्तु नम्मै अऴिक्किऩ्ऱऩवे। आगैयाल् इदिऩिऩ्ऱु विडुबड वेण्डुम्। अदु अर्च्चिरादि मार्क्कमाय् विरजा नदि अरुगिऱ् सॆऩ्ऱवाऱेयाम्। पिऱगु अव्वाऱ्ऱैक् कडन्दु पुगुन्दाल् नमदु स्वरूबम् अऴियादबडि आविर्प्पविक्कुम्। अत्तगैय नलत्तैप् पॆऱ्ऱ पिऱगु अन्दमिल्ला नलम् अऩुबविक्कप्पडुम्। अन्द नाट्टिल् नलत्तिऱ्कु अन्दमेयिल्लै। अन्द नाडुम् नलमाऩदु। अन्दमुमिल्लाददु। अदु ऒप्पऱ्ऱदु। पोगरसत्तैये अळिप्पदु। तुक्क सम्बन्द लवलेसमिल्लाददु। ञाऩस्वरूबमाऩदु, अदिऱ् पुगुन्दु निऩ्ऱाल् इव्वात्मावुक्कु निरादारमाय् हेयमाऩ करुवियुडऩ् कूडियदाय् इरुक्क वेण्डिय निलैयिल्लै। अङ्गे पुगुन्द पिऱगे आऩन्दम् अत्तगैयदु पॆऱुवदाम् आगैयाले अदै विरुम्बुङ्गळ्। अदऱ्कुच् चॆय्युम् उबायमुम् कष्ट सात्यमऩ्ऱु। उबायत्तै अऩुष्टिक्क इडैयूऱुगळ् नेर्न्दाल् अवऱ्ऱै असुरगादुगऩाऩ अवऩे विलक्कुगिऱाऩ्। अवऩदु कुणङ्गळैये नाम् उबासिक्क वेण्डुम्। अवै मिगवुम् पोक्यमाऩवै। अवऱ्ऱिऩ् उबासऩैये मिगवुम् इऩिदायिरुक्कुम्। आगैयाल् तडैयिल्लै आगैयालुम्, प्रियमायिरुप्पदालुम् ओवामल् नोवुऱामल् अवऱ्ऱिऱ् पडिन्दिरुक्कला मॆऩ्ऱबडि।  
 पॊऱियैन्दु नीङ्गि। ऐन्दु पॊऱिगळिऩिऩ्ऱु नीङ्गळ् नीङ्गि, पॊऱिगळ् नीङ्गि ऎऩ्ऱ पॊरुळाऩाल्, नीङ्ग ऎऩ्ऱु विऩैयॆच्चमागक् कॊळ्ळ वेण्डुम्। प्राक्रुद सरीरत्तोडिरुक्कुम् पोदु इन्दिरियङ्गळुक्कु वसप्पडामल् इरुन्दु ऎऩ्ऱ पॊरुळाऩाल् पडिमिऩ् ऎऩ्ऱविडत्तिल् सेर्प्पदु सिऱक्कुम्। पुगुवीर् ऎऩ्ऱदोडु सेर्क्कुम्बडि इन्दिरियङ्गळै विट्टु सूक्ष्म सरीरेन्दिरियङ्गळै त्यजित्तु ऎऩ्ऱ पॊरुळुम् कॊळ्ळलाम्। आगरत्तिल्, प्रकृतिबन्धविनिर्मुक्तराय् 'प्रक्रुदि पन्द विनिर्मुक्तराय्' ऎऩ्ऱदु काण्ग। नलम् अन्दमिल्लदु। अन्दम् इल्ला नलम् उडैयदाऩ नाडॆऩ्ऱबडि। नलमायुम् अन्दमिल्लाददुमाऩ ऎऩवुम् उरैयाम्। पलमुन्दु सीरिल्। पलम् मुन्दु सीर् ऎऩप् पिरित्तु मुन्दे - उबासऩ कालत्तिलेये पलम् पलरूबमाऩ पोक्यमाऩ सीर् ऎऩवुरैप्पर्। पलम् पोक्यदैयाऩदु उन्दुम् एऱा निऱ्किऱ ऎऩ्ऱालुम् 'निरदिसय पोक्यमाऩ' ऎऩ्ऱ आगरप् पॊरुळ् विळङ्गुम्। उन्दुदल्- उयर्दल्। एऱुदल्। (४)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति पुर्त-(प्रकाशिसुव) विषयगळु, ऐन्नु-ऐदरल्ल, मेयुव व्यापिसि इरुव, पॊ ऐन्नु-ऐदु इन्द्रियगळ वशदिन्दलू, आकळु- दूरहोगि, नलम्-आनन्दवु, अन्नविल्लदु- अपरिच्छिन्नवागिरुव, ओर् नाडु अद्वितीयवाद (परमपदवॆम्ब) देशवन्नु, सुकुवीर् प्रवे शिसुविरि; अलवन्नु सुत्ति सुत्ति, वीय-नाशहॊन्दुवन्तॆ, अशुररै- राक्षसरन्नु, र्शॆ-कॊन्दवन मुत्तु पलम् - मुन्दॆ प्रकाशिसुव बलरूपवाद, शीरिल्-कल्याणगुणगळल्लि, ओवादे यावागलू (विच्छ दविल्लदन्तॆ), पर्डि-मुळुगिरि (मग्नरागि आनानुभवमाडिरि). (5-2-811) -
+
+ता॥ पञ्चविषयगळल्लि व्यापिसि इरुव पञ्चेयगळन्न बिट्टु दूरहोगि अपरिच्छिन्नानवुळ्ळ परमपदवॆम्ब दिव्यानवन्नु नीवु हॊन्दुविरि. सकल दुष्ट राक्षस कुलनाशकनाद भगवन्नन बलादि कल्याणगुणार्णवदल्लि मग्नरागिरि. ( अवन कल्याणगुणानुभववं माडिदरॆ निमगॆ परमपदप्राप्तियुण्टागुवुदॆन्दु उपदेशिसुत्तारॆ. (५) ओवा तुयरवि युड मनॆ हवैयुवर् 
+मात्मनिम दलाय मवलकुव कावर्लो मावति यामैयार् मनाकि माडमाम्, तेवादितेव प्पॆरुमार्न तीरुत्तने
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) Here is the Āḻvār’s recipe for discarding the sensual pleasures, petty and transient, and entering the Eternal Land of perfect bliss;
+
+> “Be steeped in the enjoyment of His auspicious traits for ever”,
+
+\(ii\) Unlike several other processes which are difficult and tiresome in the initial stages and are pleasurable only in the final stages of fruition, contemplation of the Lord’s auspicious traits is an ecstatic experience, right from the beginning. It is also noteworthy that there are no inhibitions and injunctions restricting such enjoyment to certain days only or parts of the day as in the case of sea-bath etc.
+
+\(iii\) This abode of ours is the harrowing land of eternal miseries whereas the Heaven is just the opposite—the Eternal Land of absolute bliss. The Āḻvār does not subscribe to the doctrine of philosophy which conceives of ‘Mokṣa’, as but the mere disembodiment of the soul on emancipation from the cycle of births and deaths. His concept of ‘Mokṣa’ is the eternal joy of constant service unto the Lord, in the yonder heaven, with no tinge of the erstwhile sorrows, partaking of the bliss of unlimited dimensions, fresh and exquisite, every moment, flowing from the Lord who is an inexhaustible fountain of bliss.
+
+\(iv\) The Lord will destroy our sins and remove all impediment\* in the way of our union with Him, even as He tormented and destroyed the Asuras.
 </details>
 </details>

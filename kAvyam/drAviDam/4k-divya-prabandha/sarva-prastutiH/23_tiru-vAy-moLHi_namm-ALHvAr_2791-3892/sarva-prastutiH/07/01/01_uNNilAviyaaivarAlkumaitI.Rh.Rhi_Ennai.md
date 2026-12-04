@@ -33,6 +33,36 @@ and do not let me reach your lotus feet.
 
 अळॆयलागदष्टु विशालवागिरुव नीने सृष्टिसिद प्रकृति ऎम्ब तत्पवन्ने निन्न उपकरण वागि उळ्ळवने\! देवतॆगळिन्दलू, नित्यसूरिगळिन्दलू स्तोत्र माडल्पडुववने\! मूरु लोकगळिगू स्वामियादवने\!, निन्नन्नु अनुभविसिदष्टू इन्नू बेकॆम्बन्तॆ तोरुव अमृतदन्ति रुववने\! ऎल्लरिगू तन्दॆयादवने\! नन्नन्नू निन्न वशमाडिकॊण्डु, नन्न सकल व्यापारगळन्नू निमन्त्रिसि निर्वहिसुववने\! नन्न शरीरदॊळगे इरुव ऐदु इन्द्रियगळन्नु नन्नन्नु हिंसिसुवन्तॆ प्रचोदिसि, निनगॆ दासनागियू, शेषनागियू इरुवनन्नन्नु निन्न पादकमलगळन्नु समीपिस दन्तॆये माडि, नन्नन्नु इन्नष्टु हिंसिसबेकॆन्दु नीनु ऎणिसुत्तिद्दीयॆ. (१)
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+- शठारिः ।  
+सङ्ख्यातीतविचित्रवृत्त भगवन् सूरीन्द्रसंसेवित त्रैलोक्याधिपते ममामृतनिधे स्वामिन् प्रभो ! मे हरे । अन्तर्वैरिकुलेन पञ्चकरणग्रामेण सम्पीडितं  
+मामेवं तव पादपङ्कजनतेद्दूरे तुदस्येव हा ॥१५८
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Oh, my nectarean Lord, Benefactor great, adored by Celestials,  
+Māyā (Matter) of dimensions unlimited You have at Your disposal,  
+My Sire, Master of all the worlds, do You intend this vassal  
+To be tormented by the senses five within, still,  
+So that I attain not Your lotus feet lovely?
+
+### Notes
+
+\(i\) The Āḻvār questions the propriety of his being made a prey to the senses haunting him from within, by being kept still in this body by the Lord. Unlike the external enemies who are quite visible and inflict injuries through weapons etc., the five senses, constituting the hidden enemies, torment the individual souls in ever so many ways, a very pathetic and intolerable situation indeed. But then, why should the Āḻvār blame the Lord for this?
+
+\(ii\) Of the numerous names borne by the Lord, ‘Hṛṣīkeśa’ is one; He is the Controller of the senses (Hṛṣīkam), Ṛṣi Udaṅka approached Lord Kṛṣṇa and queried him thus: “Both kurus and Pāṇḍus are equal to Thee, oh, Lord, and yet, you have caused the destruction of the former while the treatment of the latter has been quite the opposite. How can you be partial?” Lord Kṛṣṇa adduced many a reason for His preference for one party as against the other and ended by pointing out to the sage that Duryodhana and his party were found obstinately averse to all righteousness, despite His indefatigable efforts to turn them from their evil ways, the Kurus had a perversity of will which would not listen to any persuasion and so on. The Ṛṣi, however, coolly retaliated, “But, my Lord, You could certainly have predisposed them also for righteousness”.
+
+\(iii\) The Āḻvār is indeed frightfully agitated as to why he should be kept in this body, exposed to the vagaries of the unruly senses, even after his taking refuge at the feet of the Lord. A learned dissertation on the why and wherefore of this posture can be found in ‘Śrīvacana Bhūṣaṇam’ where the illustrious Piḷḷailōkācārya has admirably elucidated, as follows:
+
+The ‘Prapanna’, that is, a person who has surrendered himself to the loving grace and protection of the Lord, passes time in this world, between revelling in the glory of God and His devotees and contemplation of his own short-comings. Contemplation of his short-comings incites fear of the dreadful possibility of prolongation of the cycle of births and rebirths but the antidote for this lies in recounting the Lord’s auspicious qualities of love, mercy, etc., which at once dispels such fears. If, on the other hand, he thought in terms of his own spiritual equipment and advancement as sure hopes for his salvation and tried thereby to get over the fear in question, it would indeed be a case of virtue defeating itself, a self-defeating virtue clouded by conceit. Even as Saint Nammāḻvār has complained in this song, Saint Tirumaṅkai Āḻvār feels terribly panicky about the forbidding prospect of the Lord still condemning him to life inside the mother’s womb and, on this account, feels insecure like the tree standing on the fringe of a river, which could be uprooted any moment by floods. This fear and the resultant reproach from these Āḻvārs, however, stem from their intimate bonds with the Lord Whom they regard as their Sole Sustainer. This is just like the child playing in the streets, sustaining an injury at play, rushing home, crying and beating the mother for her apparent slackness in preventing the injury. Apart from their eternal and inviolable bond of relationship, the Lord is Omnipotent and could easily wipe off the malaise of His subjects. And now, considering the relationship between the creatures and the Creator as between children and Mother, it would appear as if God stands responsible for everything that befalls the creatures. For instance, if a child fell into a well, they would hold the mother as blameworthy for her failure to keep a watchful eye on the child and prevent the occurrence. Had she not permitted the child to walk up to the edge of the well, the child would not have fallen into the well.
+
+If non-removal of the child from the vicinity of the well could be construed as permission granted for its stay there, it might as well be argued that it is the same permissive attitude of the Lord that is responsible for the individual straying away from the Lord and getting bogged down in the difficult terrain of’ Saṃsāra Well, this is not the case. Even as the consent of the Individual to submit himself to the Lord’s protection is not the cause of the benevolent protection eventually extended by the Lord and it is His own redemptive grace that matters, permission granted by the Lord for the individual’s stay in ‘Saṃsāra’ is not responsible for the latter’s downward trend. Actually, it is the Lord’s command that the subjects should conform to the dictates of the Śāstras and work their way up to Him. It is, therefore, but natural that He expects the subjects to show due regard to the Śāstraic decree and injunctions and develop love for Him. In the final analysis however, it turns out that the subjects get stranded over here, enjoying the fruits of their own ‘Karma’ and it is only the Lord’s spontaneous grace that pulls them out of the morass.
+
+\(iv\) As stated in para 3, above, recounting the Lord’s auspicious qualities of love, mercy etc. dispels one’s fears. It is worth noting that in every song in this decad the Āḻvār cries forth his fears in the first two lines (*as per original text*), while he dwells upon the Lord’s glory and grandeur in the next two lines. As Piḷḷai Tirunarayūr Aṟaiyar put it, the first two lines of each song in this decad are like the outbursts of a child right from the mouth of a tiger facing the Mother in front (In the English rendering of the songs the position is, however, reversed).
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३४५३ - ०१</summary>
@@ -76,7 +106,7 @@ and do not let me reach your lotus feet.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
 
@@ -89,6 +119,7 @@ and do not let me reach your lotus feet.
 अन्तस्तिष्ठद्भिः — रक्षक-सन्निधिर् निवृत्ता, बाधकानां सन्निधिर् जाता। भवान् मम द्वेषिणं बहिर् अवस्थाप्य आगमिष्यति कदा वा? तिष्ठद्भिः — अन्तः तिष्ठताम् अपि, गमनागमने स्तश् चेद् युद्ध-समय-परिज्ञानेन अपगमनम् अपि स्यात् किल। तिष्ठद्भिः — वर्तमानैः। बाधक-वर्गो ऽन्तरङ्गो भूत्वा बाधते। “देहाद् व्यतिरिक्तम् एकम् आत्म-वस्त्वस्ति” इति न तिष्ठति, इदम् एव वर्तेत, इति तिष्ठति। पञ्चभिः — एवं बाधमाना अपि, एको द्वौ वा चेत् ज्ञात्वा परिहारः कर्तुं शक्यते; एतेषु चत्वार एक-मुखा बाधेरन् एकः शरीर-व्यापी तिष्ठेत्। रक्षक एको भवति, बाधकाः पञ्च। पञ्चभिरिति — पुंनिर्देशश् चेतन-समाधि-प्रयुक्तो बाधकत्व आग्रह-प्रयुक्तश् चेतन-समाधिः। आत्मा इत्य् एको वर्तते, तस्य ज्ञान-प्रसरण-द्वार-मात्रं मनः, तस्य एतानि शेष-भूतानीति न जानाति। बाधयित्वा — बाधां कारयित्वा। [[सन्दंशकाष्ठ'|संदंश-काष्ठैर्]] बध्नन्तः, “अदृढम् अबध्नीत” इति दृढ-बन्धनं कारयन्त इव, इन्द्रियाणि यथा कृपां न कुर्य्युस् तथा समीपे स्थित्वा बाधयतीति तिष्ठति। क्रियमाणां बाधाम् अवलोक्य — चेतन-समाधिना ऽवदाम, तेषु दोषो ऽस्ति किम्? तानि प्रयोज्य बाधसे त्वं किल। एतैर् बाधन-समये ऽप्य् अयं नास्तीति न किल, अस्य तान्य् अविधेयानि भवन्तीति न हृषीकेशः किल। माम् — “बहु त्वं प्रदर्श्य नाशयसि किम्” (रा॰ सु॰ १५.२४), “इतः परम् अपि नाशयसि किम्” इति तत्-सन्निधौ नाश-योग्यं माम्। त्वत्-पाद-पंकजस्य — “क्रान्त्वा भूमिं स्वीकृतवतोर् विशाल-तामरसयोः”, “पुष्प-पूर्ण-चरणयोः” (वि॰ १.६.७३) इति चोक्तयोश् चरणयोः। त्वत्-पाद-पंकजस्य — अहं किल तव वक्तव्यः, त्वां त्वं जानासि किल। [[त्वत्पादमजान|त्वत्-पादम् अजानन्]] दूरीकरोषीति न। मुग्ध-शिशुना गृहीत्वाऽऽस्वाद्य पीयमानं पाद-पङ्कजं किल। संसारे ऽरुचि-शून्यानाम् अपि त्यक्तुम् अशक्ययोर् भोग्ययोः [[श्रीरचरणयोः|श्रीचरणयोः]]। मधु-स्यन्दि-विकस्वर-पादौ किल। प्राप्तिम् अन्तरेणैव — कादाचित्क-प्राप्त्य-भावो न, किंतु प्राप्त्य-भाव एव स्वभावो भवति। “इतः परं प्राप्स्यामः किम्” इति तिष्ठति। बाधितुम् — प्राप्त्य-भावः, बाधेति च द्वयं नास्त्य् अस्य। चरणयोः प्राप्त्य-भाव एव बाधा ऽस्यात्मनः। एवं क्रूरतया प्रकारेणैव बाधितुम्। इतः परम् अपि — “विश्लेष्टुं न शक्नोमि क्षणम् अपि” इति पुष्प-वासिन्या बध्वा नित्याधिष्ठित-वक्षस्क, “त्वच्-चरणयोर् अधो ऽन्तर्भूय प्राविशम्” (स॰ ६.१०.१०) इत्य् उक्तानन्तरम् अपि। विचारयसि — ईश्वरस्य अन्यत् कृत्यं नास्तीति तिष्ठति। “यस्य मन्त्री च गोप्ता च सुहृच् चैव जनार्दनः” (भारते वनपर्वणि) इति पाण्डवानां कार्यं मनोरथं यथाऽकरोत् तथा। अत्र कार्ये निर्वर्त्यमाने सत्य् एव, मन्त्रो ऽपि क्रियते। “अमुम् अस्मत्-सकाशात् केन उपायेन दूरीकुर्मः” इति चिन्तयतीति तिष्ठति। संख्या-शून्य-महामाय — “अस्मान् मायी सृजते विश्वम् एतत्” (स॰ ६.६.६-८, स॰ .६.६.६), “मम माया दुरत्यया” (स॰ ६.१०.४) इत्य् उक्त-प्रकारेण, असंख्यातानि चेष्टितानि कर्तुं समर्थः, त्वद्-अनभिमतात् कारायां प्रवेश्य बाधितुं परिकर-भूतया प्रकृत्या युक्तः। “असंख्याताश्चर्य-गुणैर् युक्तः” इति कुरुकाधिनाथः। एवं गुणवतस् तव मम बाधायाश् च कथं समावेशः? संदंश-काष्ठं बध्वा बाधमानात् “जलं देही”ति वदन्न् इव तस्य गुणान् वदति। अनिमिषैः स्तूयमान — “स्वेन विनाऽनिर्वाह्यम् अनेको हातुं शक्तो भवतीदं कीदृशम्?” इति श्लाघितुम् एका विभूतिर् वर्तते किल। “तैः स्नेह-करणात् किल सो ऽत्र नागच्छति” इति तिष्ठति। [[त्रिशङ्कोः सभेवोत्तिष्ठेयु ३श्चेत्तेन|त्रिशङ्कोः सभेव उत्तिष्ठेयुश् चेत् तेन]] मां विहाय स्थातुं शक्यते किम्?। लोक-त्रयवन् स्वामिन् — “वयम् इच्छा-समये कार्यं कुर्मः” इति धारणार्थम् अस्य स्व-शेषित्वं प्रादर्शयत् सः; एवं रक्षको ऽस्मान् बाधेत किम् इति धैर्यवन्तं कृत्वा पश्चाद् बाधितुं प्रादर्शयद् इति तिष्ठत्य् अयम्। अमृत — अनेन स्व-भोग्यतायाः प्रदर्शनम् अपि स्वं भोजयितुं न, किंत्व् अन्यत्र कुत्रापि प्रीतिं विना क्लेशं प्रापयितुम् इति तिष्ठति। पितः — एवम् उपकारको बाधेत किम् इति विश्वास्य पश्चाद् अपकर्तुं प्रादर्शयद् इति तिष्ठति। मदीशान — “प्राङ्-न्यायः फलेत्” इति स्थातुं प्रादर्शयद् इति तिष्ठति। “एतत् पूर्वं सर्वदा निर्वाहं मम कृतवान्, मयापि केषांचित् कृतत्वात् किम्? तथैव उपर्य् अप्य् अस्मत्-कार्यं स कुर्यात्” इति स्थातुम् अकरोत्; अभिसन्धिरन्यथैवेति तिष्ठति। मदीशान — बाधितुम् इतः परम् अपि विचारयसि इत्य् आह ॥ १ ॥
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
 
@@ -96,7 +127,6 @@ and do not let me reach your lotus feet.
 
 + हे अनन्त आश्चर्य चेष्टायुक्त स्वामिन् ! हे नित्यसूरियों के स्तुत्य ! हे त्रिलोकीनाथ ! अमृतस्वरूप ! हे महोपकारक ! हे मेरे निर्वाहक ! आप, भीतर ही रहने वाली इन पाँच इन्द्रियों से असह्य पीड़ा पहुँचाकर आपके चरणारविन्दों के सान्निध्य को छुड़ाकर इससे आगे भी मुझे तड़फाना चाहते हैं क्या ? ॥ १ ॥
 
-</details>
 </details>
 </details>
 
@@ -153,5 +183,11 @@ and do not let me reach your lotus feet.
 ऒव्वॊरु पासुरत्तिलुम् मेलडिगळिलुळ्ळ विळिच् चॊऱ्कळ् अवऩालाऩ उबगारत्तैक् कुऱित्तु नऩ्ऱि तॆरिवित्तुक् कॊळ्वदऱ्काम्। इवऱ्ऱै ऎल्लाम् सॊऩ्ऩदु इव्वळवु नी सॆय्ददुम् ऎऩ्ऩै वञ्जिप्पदऱ्काग ऎऩ्ऱ करुत्तुम् कॊळ्वर्। ऐवरैक् कॊण्डु अणुगादबडि सॆय्वदु ऒव्वॊरु पासुरत्तिलुम् पणिक्कप्पडुम्। ऐवरुक्कुळ्ळ अडै मॊऴि अङ्गङ्गु वेऱागुम्। उळ्ळेये निलैत्तिरुक्किऩ्ऱऩ ऎऩ्गिऱ विसेषम् इप् पाट्टिल् सॊल्लप्पट्टदु।  
 ऐन्दॆऩ्ऩामे ऐवरॆऩ्ऱदु असेदऩम् पोलऩ्ऱि यमऩुम् अवऩ् पडर्गळुम् पोल् वादै सॆय्य वेण्डुमॆऩ्ऱु मुयऩ्ऱु अऴिक्किऩ्ऱऩवुम् अळवऱ्ऱ तुयर्गळै विळैक्किऩ्ऱऩवुमागिऩ्ऱऩ ऎऩ्ऱु अच्चम् विञ्जिऩमैयैक् कुऱिक्कवाम्। ऎण्णिलाप् पॆरुमायऩे ऎऩ्बदऱ्कु ऎण्णऱ्ऱ अल्लदु सिन्दिक्कवागाद पल कार्यङ्गळैच् चॆय्युम् पॆरिय प्रक्रुदि तत्तुवमुडैयवऩे ऎऩ्ऱदु पोऩ्ऱ उरै नञ्जीयर् मुदलाऩोर् सॆय्ददु। आच्चर्यसक्तिगळ् ऎण्णिऱन्दवै ऎऩ्ऱदु आगरम्। इदऩै ऒरुवाऱु आदरित्तु इ-पडियिल् ‘समस्त कल्याण कुणात्मगऩ्' ऎऩ्ऱु पिळ्ळाऩ् पणिक्कुम्' ऎऩ्ऱार्। (१)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+तागि असङ्ख्यात मायाचेष्टितने ! नित्यसूरि संसेव्यपाद तिसिध जगत्सामिये ! अमृतप्रायनाद महोप कारकने! नन्नन्नु आळुव स्वामिये !- इन्तह दिव्यस्वभाववुळ्ळ नीनु, ऒळगॆ आप्तर शत्रुगळाद पञ्चेयगळि०द नानु हिंसॆयन्नु अनुभविसुवन्तॆ माडि, नन्नन्नु निन्न पादप ऒगळन्नु हॊन्ददन्तॆ दूरदल्लि संसार दल्लिट्टु केशपडिसबेकॆन्दु आलोचिसुत्तीयॆ- (इदु न्यायवो ? नोडु ऎन्दु भाववु) 
+प्रथम दशक.
 </details>
 </details>

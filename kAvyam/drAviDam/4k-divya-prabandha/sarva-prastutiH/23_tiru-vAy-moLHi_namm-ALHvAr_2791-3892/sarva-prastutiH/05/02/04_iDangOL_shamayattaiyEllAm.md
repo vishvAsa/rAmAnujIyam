@@ -38,6 +38,21 @@ fly, sing many songs, dance and act as if they were in a play:
 
 आक्रमिसिकॊण्डिरुव \(कालवन्नॆल्ला\) धर्मगळन्नॆल्ला कित्तु नाशमाडुव हागॆ विस्तारवाद कडलल्लि निद्रिसुव स्वामियु तन्न भक्तरे आगि, मलगियू, कुळितू, निन्तू, अनेकानेक हाडुगळन्नु हाडि, नडॆदाडियू, हाराडियू, बग्गियू, नाटकवन्नु माडुत्तिद्दारल्ल? 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+यथा  
+सर्वत्र प्रततां च दुर्मततं चोन्मूलयन्नू ते७वि भक्तगणास्त्र था७शयनं नाथं स्तुवन्नॊ हरिम् । सर्वत्रापि भवन्ति हन्न ! शयितास्ततोपविष्टाता गीतैर्विवि धैरि परितो नृत्यश्च नाट्यान्विताः ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+This land is full of ardent devotees of the Lord,  
+Reposing on the milk-ocean; lying, sitting and standing.  
+Walking along, singing many a song and dancing,  
+Flying about with heels above the ground, they ate revelling  
+Like those out to uproot the heretical religions rampant in the world.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३२४७ - ०४</summary>
@@ -80,7 +95,7 @@ fly, sing many songs, dance and act as if they were in a play:
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
 
@@ -97,6 +112,7 @@ fly, sing many songs, dance and act as if they were in a play:
 [^2_4_2]: वैष्णवाः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
 
@@ -104,7 +120,6 @@ fly, sing many songs, dance and act as if they were in a play:
 
 + तत्र तत्र व्याप्त सभी अवैदिक मतों को मानों समूल उखाड़कर फेंक रहे हों - इस प्रकार, विशाल समुद्र पर शयन करने वाले सर्वेश्वर के अनन्य भक्त होकर वे लोग, सोते बैठते उठते चलते कूदते विविध प्रकार से गानपूर्वक झुक झुक कर नृत्य कर रहे हैं ॥ ४ ॥
 
-</details>
 </details>
 </details>
 
@@ -148,5 +163,23 @@ fly, sing many songs, dance and act as if they were in a play:
 श्री वैष्णव मदत्तिऱ्के ऎल्लाम् इडमायिरुन्द पिरमऩ् स्रुष्टियिल् पिऩ्ऩुळ्ळारिऩ् मदिप् पोक्किऩाले पल मदङ्गळ् अदऩ् इडत्तैक् कॊण्डऩ। पयिर् विळैदऱ्केऱ्पट्ट पूमियिले पलवगैप् पुऱ्कळ् किळर्न्दाऱ्पोले विदैयिल्लामऱ् पोऩालुम् वळर्क्क मुयऱ्सियिरामऱ् पोऩालुङ्गूड पल मदङ्गळ् किळर्वदाय् इरुक्क, विबरीदप् पोक्कुळ्ळवर् परिन्दबोदु अवै मेऩ्मेलोङ्गावो? पॆरुम् पाऱ्कडलिऱ् पळ्ळिगॊण्ड पॆरुमाऩ्, अवदारङ्गळिऱ्पोले ऒरुविद सॆयलिऩ्ऱि सयऩित्तिरुन्दालुम् ऎल्लाम् अवऩ् सङ्गल्प्पत्तिऱ्कु इणङ्गवे नडक्किऩ्ऱदुबोल्, अवऩदु पूदङ्गळाऩ पॆरियोर्गळुम् अन्द मदङ्गळै ऎल्लाम् अऴिक्कवेण्डुम् ऎऩ्ऱु अदऱ्काऩ पॆरुमुयऱ्सि सॆय्यामल् इरुन्दालुम्, अवर्गळ् अप् पॆरुमाऩिडम् ईडुबट्टु अदऩ् परीवाहमागप् पल सॆयल्गळ् सॆय्गिऩ्ऱदऩ्ऱि वेऱु सॆयलऱ्ऱवराय् इरुन्दालुम्, अवर्गळ् सॆय्युम् किडत्तल् इरुत्तल् ऎऴुदल् पाडुदल् नडत्तल् पऱत्तल् कुऩित्तल् पोऩ्ऱ मऩत्तैक् कवरुम् पल सॆयल्गळुम् अवर्गळिऩ् कुणादिशयमुमे उलगिऩ् मऩत्तिल् पदिन्दु अवर्गळुक्कु मुऩ् इरुन्द मदिक्केट्टैक् कळैवऩ पोलागिऩ्ऱऩ। इवर्गळ् पोले ताङ्गळुम् आगवेण्डुम् ऎऩ्ऱु उलगिऩर् तामागवे मुऩ्वन्दु अन्दन्द मदङ्गळै विट्टॊऴिक्किऩ्ऱऩर्। इत्तगैय पक्तियुम् सत्तुव कुणमुम् सेर अवरवर्गळुक्कु अन्दन्द मदत्तिलुळ्ळ कुऱैगळॆल्लाम् ऎळिदिलऱियप् पडुगिऩ्ऱऩ। अदऩाल् मणिप् पुऱ्कळ् इरुन्द इडङ्गळिलुम् पयिर् किळैत्तु वळरुमा पोले श्रीवैष्णव मदम् ऎङ्गुम् इडम् पॆऱुगिऱदु। इप्पडिक्कु विळङ्गुम् इवर्गळैत् तॊऴुदु तॊऴुदु निऩ्ऱार्त्तुम् वारीर् ऎऩ्ऱबडि।  
 सॆय्गिऩ्ऱऩ ऎऩ्ऱ विऩैमुऱ्ऱुक्कु पूदङ्गळ् ऎऴुवायागैयाल् पूदङ्गळेयाय् - ऎऩ्ऱु इयैत्तु पूदङ्गळागि ऎऩ्ऩवॊण्णादु। मेऱ्पासुरत्तिऱ्पोले आय् लोगम् ऎल्लामाय्, ऎङ्गुमाय् ऎऩ्ऱवाऱुरैप्पर्; इप्पोदु पोले ऎऩ्बदु नाडगम् सॆय्गिऩ्ऱऩ ऎऩ्बदोडु इयैयुम्। इदैविड पोलेयाय् ऎऩवे अन्वयम् पॊरुन्दुम्। ऎडुत्तुक् कळैवऩ। कळैदल् - विलक्कुदल्। ऎडुत्तु - वेऱोडु पऱित्तुक् कळैगिऩ्ऱऩ् पूदङ्गळ्। नाडगम्। सॆयल्गळिल् ऎल्ला अङ्ग सेष्टैगळ् इरुप्पदालुम् मऩत्तैक्कवरुम्बडि अमैवदालुम् नाडगम् ऎऩ्ऱदु। (४)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+ता॥ सर्वत्र व्यापिसुव दुर्मतगळन्नॆल्ला निर्मूलमाडुवन्तॆ, क्षीराशायियाद सर्वॆश्वरन दासभूतराद भागवतरे सर्वत्र 
+द्वितीय दशक, 
+513 
+व्यापिसि शयनोपवेश स्थितिगळुळ्ळवरागि, नानाविध गानगळॊडनॆ सञ्चरिसि, हर्षपरवशरागि मेलक्कॆ हारुत्त, नर्तनमाडुत्तलू नाट्य वाडुत्तिदारॆ 
+(आदुदरिन्द ई समयदल्लि नीवुगळॆल्लरू बन्दु 
+ऎन्दु भक्तरन्नु आह्वानमाडुव भाववु ) 
+सेरिरि
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) It is a matter of common knowledge that unwanted things easily multiply themselves at random and can be had in plenty dirt-cheap while life-saving herbs are very rare, needing such herculean effort to get at them, as Hanu-mān undertook to secure the life-giver, in the story of Rāmāyaṇa, uprooting the mount as a whole. Even so, the heretical religions grow up like mushrooms on a rainy day, while the Vedic religions are few, and so their propagation is limited. But now, the Āḻvār is most agreeably surprised to find the land seething with Śrī Vaiṣṇavas, bubbling with God-love. These Godlovers do not have to make any effort, as such, to root out the heresies. The latter will automatically vanish like the blade of grass when the paddy is harvested or the light introduced into a dark room, clearing the darkness as a matter-of-course.
+
+\(ii\) As the devotees are entitled to even greater reverence than the Lord Himself, the Āḻvār enjoys the different postures of the devotees in their ravishing moments of God-love, even as he mentions the Lord’s postures of sitting, standing and lying, quite often.
 </details>
 </details>

@@ -34,6 +34,22 @@ where he stays and see him until all our desires have left us.”
 
 आऴ्वाररु इन्नू पराङ्कुशनायकियागिये तम्म अळलन्नु तोडिक्कॊळ्ळुत्तिद्दारॆ. भग वन्तन ई प्रेयसि तन्नमनॆय अङ्गळद तोटदल्लि गिळि, मैना, कोगिलॆ, नविलु मुन्ताद पक्षिगळन्नु साकिद्दाळॆ. अमगळमेलॆ अवळिगॆ तुम्बा प्रीति, आदरॆ ऎल्ला लौकिक पाश बन्धगळन्नू तॊरॆद हॊरतु स्वामियु तन्नन्नु सेरलार ऎम्बुदु अवळिगॆ ईग चॆन्नागि तिळिदिदॆ. ईग ई साकु पक्षिगळजॊतॆ माताडुत्तिद्दाळॆ. “नन्न प्रीतियगिळिगळे, मैनागळे, कोगिलॆगळे हागू नविलु गळे\! नानु प्रीतिसिरुव स्वामियु नन्नमैकान्तियन्नू, कैबळॆगळन्नू ऒन्दन्नू बिडदन्तॆ तॆगॆदु कॊण्डु होगिबिट्टिद्दानॆ. इतर लौकिकआसॆगळन्नू बन्धगळन्नू तॊरॆदहॊरतु नानु अवन वास स्थानवाद वैकुण्ठवन्नो अथवा अवन शयनस्थानवाद क्षीरसमुद्रवन्नो अथवा इल्ले इरुव अञ्जनाद्रि ऎनिसिरुव तिरुमलवन्नो समीपिसुवन्तॆये इल्ल. अवन्नु ननगॆ तोरिसुमदू इल्ल. अवनु ईगागले नन्न मैकान्तियन्नू कैबळॆगळन्नू मनस्सन्नू अपहरिसिकॊण्डु होगिबिट्टिद्दानॆ. इन्नुळिदिरुमदु गॆळॆयराद निम्मॊडनॆ ननगिरुव स्नेहबन्ध. निवेनो नन्न प्रीतिय गॆळॆयरे निम्मगळ सहवासवन्नु नानुबहळ इष्टपडुत्तेनादरू, निम्म मेलिन प्रीतिऎम्ब पाश इरुवव रॆगू नन्नन्नु नन्नस्वामियु तन्नबळि करॆदॊय्यलार. नानु आदष्टुबेग अवनन्नु सेरबेकु. आद्दरिन्द निवॆल्ल इन्नुमेलॆ इल्लिरबेडि. बेरॆल्लादरू होगि, ऎन्नुत्तारॆ पराङ्कुशनायकियाद आऴ्वाररु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+इल्लैि यान् वलतं किलिकाल्  
+मत्पुष्टा हि शुकाश्व कोकिलमयूराद्या द्विजा नैव वः सङ्गो मय्याद्य कान्ति वलय - स्वान्तादिहारी मम । यत्रास्ते परमं पदं तदपि च क्षीराब्धि - शेषाचलौ सर्वं प्राप्यमहो ! तथाऽपि सुलभं न स्यात्तु पाशो यदि ||
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Ye, parrots, peacocks, Koels, little Pūvai birds, my pets all,  
+There’s nothing more you can from me have, my possessions, one and all,  
+The Lord has from me snatched ‘tis, however, not difficult to attain hence  
+Vaikuntam, Milk-ocean, Mount Añcaṉam and other holy centres,  
+But these the Lord reveals not unless one sheds the last shred  
+Of attachment unto things in the domain outside.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३५८१ - ०८</summary>
@@ -66,7 +82,7 @@ where he stays and see him until all our desires have left us.”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
 
@@ -81,6 +97,7 @@ where he stays and see him until all our desires have left us.”
 [[P234]]
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
 
@@ -88,7 +105,6 @@ where he stays and see him until all our desires have left us.”
 
 + मेरे बढ़ाये हुए हे शुकों ! शारिकाओं ! कोयलों ! व मयूरों ! तुम लोगों में अब मेरी कोई आसक्ति नहीं है; मेरी कान्ति, वलयों (चूड़ियों) और मन को, एक भी छोड़े बिना हरण करले जाने वाले नायक का निवास स्थान श्रीवैकुण्ठ, क्षीरसागर और वेंकटाचल – ये सब ( हमारे ) समीप ही हैं, फिर भी, वासना के सहित बाह्यविषयों की रुचि हटे विना, वे (प्रभु) हमें उन स्थानों का दर्शन नहीं करायेंगे ॥ ८ ॥
 
-</details>
 </details>
 </details>
 
@@ -139,5 +155,25 @@ where he stays and see him until all our desires have left us.”
 उडैय नम्। नम्मुडैय ऎऩ्ऱ सॊल्लै ऎदुगैयिऩ्बत्तिऱ्कागप् पिरित्तबडि उडैय ऎऩ्ऱ सॊल् उडै अ उडैमैयैप्पॆऱ्ऱ ऎऩ्ऱ पॊरुळादलिऩ् पिरित्तालुम् पॊरुळ् कुऩ्ऱादॆऩ्ऩलाम्। कॊण्डाऩ् अडैयुम्-कॊण्डवऩ् पॆऱ्ऱ ऎऩ्ऩुम् पॊरुळ् उरैप्पर् नञ्जीयर् मुदलाऩोर्। कॊण्डाऩॆऩ्बदु विऩैमुऱ्ऱु; अडैयुमॆऩ्बदऱ्कु परमप्राप्यम्' ऎऩ्बदु पॊरुळॆऩ आगरत्तिलुळ्ळदु। अडैयुमॆऩ्बदऱ्कु ऎट्टादबडि पोयिरुक्किऱ ऎऩ्ऱ पॊरुळै उरैगारर् कॊण्डदु। नणिय ऎऩ्बदु विऩैमुऱ्ऱु किट्टिऩ। कडै, पोऩालुम् कडैसियाग निऱ्कक्कूडिय सिऱिय पागम्, अदावदु वासऩै।  
 ‘अवैगाण्गॊडाऩ्' ऎऩ्ऱदाल् अन्द तिव्य तेसङ्गळैक् काणक्कॊडाऩ् ऎऩ्ऱुम् तऩ्ऩैमट्टुम् काण्गॊडुप्पऩ् ऎऩ्ऱुम् इप्पुट्कळ् निऩैक्कुमो ऎऩ्ऱु आराय्न्दु तऩ्ऩैयुम् आर्क्कुम् पासमुळ्ळवरैयिल् काण् कॊडाऩॆऩ्ऱु सॊल्लुगिऱाळाय्, मेले अऩ्ऩैमार्गळुम् तोऴिगळुम् वॆऱुमऩे यॊऴिन्दऩराऩालुम् इवळुक्कु नऩ्मै तेडुम् सिल नङ्गैमार्गळ् नॆरुङ्गि इवळिडम् एदो सॊल्ल अदऱ्कु उत्तरम् सॊल्लुगिऱाळ्। अवर्गळ् सॊऩ्ऩदॆऩ्ऩ ऎऩ्ऩिल्-नी मुऩ्ऩे (३ल्) ञालमऱियप् पऴिसुमन्देऩ् नऩ्ऩुदुलीरिऩि नाणित्ताऩॆऩ्' ऎऩ्ऱाय्। पऴिसुमन्द पिऱगु नाण्बदॆऩ् ऎऩ्ऱदु युक्तमे। आऩाल् नाणॆऩ्ऱ कुणम् उऩ्ऩैविट्टुप्पोगविल्लैयॆऩ्ऱु तॆरिगिऱदु। इप्पडि पॆण्मणियाऩ उऩक्कु निऱैवुमिरुक्क वेण्डुम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र॥ र्यावळर्‌ – नानु बॆळॆसिद, किळिकाळ्-गिणिगळे 1, पूवै काळ्-पूवैपक्षिगळे !, कुयिल्‌ काळ् - कोकिलपक्षिगळे !, मयिल् काळ्-नविलुगळे !, इडो इल्लि - निमगॆ नन्न कडॆ ऒन्दु अवकाशवू इल्ल, नम्मडै-नम्म, मामैयुम् - कानियन्नू, शब्दु -कै बळॆगळन्नू, नॆइ -मनस्सन्नू, ऒनुम्-ऒन्दू (स्वल्पवू), ऒलिय ऒट्टादु-अवशिष्टवागदन्तॆ, कॊण्णा अपहरिसिदनु. अडैयुम्- (दुरवाहवागि सेरिरुव, वैकुन्नमुम् - परमपदवू पाल् कडलु-क्षीराब्लियू, अनवॆट्टुम्-अञ्जनाद्रियू (शेषाचल वू), अवै-अवुगळॆल्ला, नणिय-समीपिसि अनुभविसलु याव कॊरतॆ यू इल्ल. पाशळ्-बेरॆ विषयपाशगळन्नु, कडॆय-बेरिनॊन्दिगॆ नष्टवागुवन्तॆ, विट्ट पिन्नॆ अण्ण-बिट्ट हॊरतु, अर्व - अवन्नु अवै- आस्थानभोगगळन्नु, काण्र्डा-तोरिसलारनु.
+
+ता॥ नानु बॆळॆसिद गिणिगळे ! पूवैपक्षिगळे! कोकिलपक्षिगळे ! नविलुगळे ! निमगॆ नन्न कडॆ याव अवकाशवू इल्ल. नम्म कान्नि यन्नू कै बळॆगळन्नू मनस्सन्नू अवनु निशेषवागि अपहरिसिदनु. अवनन्नु परमपद - क्षीराब् - अध्यना इवुगळल्लॆल्ला सविापिसि अनुभविसलु याव कॊरतॆयू इल्ल, बेरॆ विषय पाठगळन्नॆल्ला समूलवागि बिट्ट हॊरतु अवनु आस्थानगळ भोगगळन्नु नमगॆ 
+तोरिसलारनु. 
+4 
+278 
+अष्टम शतक,
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The main theme of this decad being complete eschewal of, and total dissociation from all things ungodly, this is yet another topical stanza of the decad. (See also stanza 7)
+
+\(ii\) The pets were reared up by the Nāyakī merely as ancillary to her God-enjoyment, by way of heightening the enjoyment and now, in her present state of separation from her beloved Lord, all these birds are of no avail and the Nāyakī doesn’t hesitate to sever her connection with these unwanted pets, in the same way as she stands apart from her mates and the elders who tempt her the wrong way. A doubt might, however, arise, at this stage, how these birds, which are said to denote the great preceptors (Ācāryas), as elucidated earlier, could at all be discarded notwithstanding their exalted position as the sure Guides to Heaven. As a matter of fact, in Saint Rāmānuja’s swan-song, ‘Śaraṇāgati gadya’, he specifically includes even the preceptors in the category of persons, dear and near, excluded by him, ‘Gurūn santyajya’. The idea behind this is that one’s parents, wife, sons, relations, friends and preceptor, loved and adored, as belonging to the Lord, have also to be eschewed, if they turned out to be inimical to God-enjoyment. Vide also aphorism 153 of ‘Ācārya Hṛdayam
+
+\(iii\) The Lord having forsaken the Nāyakī after His erstwhile union with her, He has simultaneously deprived her of her fair complexion, bangles, mind and all, which He has taken with Him to the yonder Heaven, thinking that it is much beyond the Nāyakī’s reach. But the Nāyakī is well aware that the Heaven is not that remote and unattainable, being, as a matter of fact, the destined Land, the ultimate destination of every one, which the Supersensitive Lord shall, however, make available only when the earthly desires and sensual pleasures are given up in toto and one loves Him exclusively. Mount Añcaṉam, mentioned in this song, is Mount Tiruvēṅkaṭam. This holy centre and the Milk-ocean are held on a par with Heaven.
 </details>
 </details>

@@ -37,6 +37,28 @@ Tell me how I, a devotee born in an ancient family, can reach your feet:
 
 लोकगळन्नॆल्ला कबळिसिद दॊड्ड बायुळ्ळवने कॊनॆयिल्लद कीर्तिवन्तनाद स्वामिये, विशिष्टवाद तेजोमयवाद दिव्यमूर्तिये, अत्युन्नतनादवने, पादसेवकनाद नन्न प्राणवे, लोकक्कॆल्ला तिलक प्रायवागिरुव तिरुवॆङ्कटगिरियल्लि निन्तिरुव स्वामिये, कुलपरम्परॆयागि पादसेवकनाद ननगॆ निन्न पादगळन्नु सेरुव हागॆ कृपॆमाडलारॆया? 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+मन्नाथ! त्वं हि लोर्का पृथुवदनत या भक्षयकाले ! सिमा भाति कीर्ति स्तव विशदमहा ज्योतिराळि र्हि मूर्ति । सर्वश्रेष्टोनिन्मरात्मा मम कि! तिलक सर्वलोकेषु भाषि ! श्रीश, वेटेशः कथमहनननतदाळ्मॆ भजेयम् ॥  
+दशनु दशक.
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+My Lord at Tiruvēṅkaṭam, the bright vermilion mark on Cosmos’ face!  
+With Your mammoth mouth You gulped down the whole Universe  
+And thus retrieving it, gained peerless fame;  
+Of supernal form resplendent, Thou art Supreme,  
+Dearest unto me, Your humble vassal from generations,  
+To attain Your feet, Your grace I invoke with veneration.
+
+### Notes
+
+\(i\) The Āḻvār prays that he should be enabled to enjoy the beatific bliss, in close proximity to the Lord at Tiruvēṅkaṭam. The Āḻvār’s grief, in not being able to get at the Lord’s feet, calls for the same attention on His part, as the great deluge when He did sustain all the worlds, with their contents, inside His stomach. All that fame, He derived by that great gesture, will be totally nullified in case He didn’t relieve the Āḻvār’s distress.
+
+\(ii\) The great Saviour is indeed large-mouthed, as the Āḻvār puts it. Pledged to protect the supplicants who seek refuge in Him, He goes the whole hog out and still does not feel satisfied that He has done enough for them, as in the case of Draupati—an *insatiable hunger for protecting those who seek protection*. At His bidding, enemies turn friends. A serpent, named Sumukha, sought Lord Kṛṣṇa’s refuge and protection against the fearful raids of Garuḍa, the tribal enemy of the serpent race. The Lord vouchsafed protection to Sumukha, invited Garuḍa and consigned the former to the latter’s care. Garuḍa, the inveterate enemy, had thus to lay aside his racial enmity and befriend Sumukhā; the erstwhile oppressor becomes the protector, oh, how potent is the Lord’s will!
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३४४२ - ०१</summary>
@@ -76,7 +98,7 @@ Tell me how I, a devotee born in an ancient family, can reach your feet:
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
 
@@ -99,6 +121,7 @@ Tell me how I, a devotee born in an ancient family, can reach your feet:
 [^10_1_1]: सागरस्य मकरादीनाम् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
 
@@ -106,7 +129,6 @@ Tell me how I, a devotee born in an ancient family, can reach your feet:
 
 + हे प्रलयकाल में समस्त लोकों को निगलने योग्य मुख वाले ! हे असीम पुण्यकीर्ति वाले स्वामिन् ! हे नित्य तेजोमय दिव्यमंगल विग्रह वाले ! हे महापुरुष ! हे मुझ दास के प्राणस्वरूप ! हे भूमि के तिलक स्वरूप श्रीवेंकटाद्रि के नाथ ! कुलपरम्रा से प्राप्त मुझ अनादि दास को अपने पादारविन्दों की प्राप्ति का उपाय बताने की कृपा कीजिये ॥ १ ॥
 
-</details>
 </details>
 </details>
 
@@ -165,5 +187,12 @@ Tell me how I, a devotee born in an ancient family, can reach your feet:
 इप्पासुरत्तिल् ऎम्बॆरुमाऩुक्कु कारुण्यम्, ज्ञाऩ सक्त्यादि कुणङ्गळ्, स्वामित्वम्, तिव्य मङ्गळ विक्रहम्, पोक्यत्वम्, सौलप्यम् मुदलाऩ कुणङ्गळुम् आऴ्वारुक्कु साच्वदमाऩ अनन्यदैयुम् अऱिविक्कप् पॆऱ्ऱऩ।  
 उलगमुण्ड पॆरुवाया ऎऩ्बदऱ्कु कीदोबदेसमुम् पॊरुळॆऩ्ग। उलप्पिल् कीर्त्ति। इमामवस्थां संप्राप्तामनाथां किमुपेक्षसे । गोविन्द पुण्डरीक्ष रक्ष मां शरणागताम् इमामवस्ताम् सम्ब्राप्तामनादाम् किमुबेक्षसे कोविन्द पुण्डरीगाक्ष रक्ष माम् सरणागदाम् ऎऩ्ऱु सरणमडैन्द त्रौबदिक्कुप् पलऩळिप्पाऩाय् इमाम् इमाम् ऎऩ्ऱदाले इराज्यमिऴन्दु सत्रुक्कळ् सदस्सिल् परिबविक्कुम् पडियाऩ निलैयॆऩ्ऱु मट्टुम् पॊरुळागक् कॊण्डु, अप् परिबवत्तैप् पोक्कल्, सत्रुक्कळै वदैत्तल्, मुडिसूट्टल् ऎऩ्ऱवऱ्ऱै मट्टुम् सॆय्दोमे। इन्दप्रक्रुदि सम्बन्दत्ताल् ताऩे इन्दक् केडु नेर्न्ददु इन्द संसारावस्तैयिऩिऩ्ऱे विडुविप्पिक्कक् कूडादो ऎऩ्ऱु अवळ् केट्पदागवुम् कॊण्डु मोक्ष साम्राज्यत्तैयुम् अळिक्कामल् मऱैगिऱोमे ऎऩ्ऱु नातिस्वस्थमना ययौ ‘नादिस्वस्तमऩा ययौ' ऎऩ्ऱबडि निऩैत्तवऩ् नी ऎऩ्ऱदै अऱिन्दाल् सरणागदिक्कुप् पलऩ् अळिप्पदिले उऩ् पुगऴुक्कु मुडिवुण्डो ऎऩ्ऱबडि। कुलदॊल्लडियेऩ्। ऐच्वर्य कैवल्यङ्गळै विरुम्बुम् कुलत्तिऱ् पिऱक्कादवऩ्। उऩ् अडिमैयिले इऴिन्दवऩ्। (१)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र उलकम्-लोकगळन्नॆल्ला, उण्ण-भक्षिसिद, परुवाया- महाववुळ्ळ, उलप्पिल्-अपारवाद कीर्ति-यशस्सुळ्ळ, अम्माने मिये, निलवु शुडर्‌ - स्वाभाविकौज्जल्यपूर्णवाद, ऒळि- प्रकाशवुळ्ळ, मूर्ति-दिव्यमङ्गळ निग्रहयुक्तनाद, नॆडियाय - महामहिमॆयुळ्ळ, अडिर्ये आरुयिरे- दासनाद ननगॆ पूर्णप्राण रूपने, उलकुक्कु - सर्वलोकगळिगू, तिलद माय्-तिलक प्राय नागि, निन्न निन्त, तिरुवे मत्तु ऎम्मॆरुमाने-तिरुपतियल्लिरुव नन्न स्वामिय, कुल-कुलक्रमवागि, तॊल् - अनादिसिद्धवाद, अडिय -दास्यवुळ्ळ नानु, उनपादम् - निन्न पादगळन्नु, कूडुमाति- सेरुव प्रकारवन्नु, कू-कृपॆयिट्टु हेळु.
+
+ता॥ सर्वलोकभक्षकनागियू, अपार कीर्तियुक्तनागियू, स्वाभाविक गुणल्य परिपूर्णवाद तेजोमूर्तियागियू, महामहिमॆयुळ्ळवनागियू, दासनाद ननगॆ प्राणरूपनागियू, सकललोक तिलकप्रायनागियू निन्तिरुव श्री वे टाश्वरने ! अनादिसिद्धवाद दास्यवु नानु निन्न पादगळन्नु सेरुव प्रकारवन्नु कृपॆयिन्द हेळु.
 </details>
 </details>

@@ -36,6 +36,25 @@ and there is nothing that does not belong to him.
 
 यवे बेड.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+तीव्राघातायुधानां प्रभुरमरगणान् वीतदुःखान् करोषि प्रध्वंस्यैवासुराणां गणमखिलमपि त्वं खलानां विषात्मा ।  
+1  
+२१४  
+सहस्रगाथारत्नावली ।  
+त्वद्भक्तस्यामृतात्मा मम शयित ! पुलिङ्गुड्यभिख्येऽत्र पद्मा पृथ्वीदेवीकरस्थं पदयुगमाप मे जातु कुर्याः करस्थम् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+The Lord was in North Maturai born as Kaṇṇaṉ,  
+To establish the truth that none but He is our haven sure  
+And to rid Mother Earth of her terrific burden;  
+You and what yours you deem, at His feet do offer  
+And salvation attain; there‘s no need to waver,  
+For there’s hardly a thing that unto Him doesn’t belong.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३६८२ - १०</summary>
@@ -66,7 +85,7 @@ and there is nothing that does not belong to him.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
 
@@ -82,6 +101,7 @@ and there is nothing that does not belong to him.
 [^1_10_2]: आत्मानुभवे बुद्धिं विन्यस्य।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
 
@@ -89,7 +109,6 @@ and there is nothing that does not belong to him.
 
 + देखो, सर्वेश्वर श्रीकृष्ण को छोड़कर दूसरा कोई शरण नहीं है; इस सिद्धान्त को स्थिर करने और भूमि के भार को हरण करने के लिये वे आकर श्रीमथुरापुरी में [[अवत्तीर्ण|अवतीर्ण]] हुए । अतः यदि आप लोगों की भी अपनी कोई वस्तु हो तो उसे उनके चरणारविन्द में समर्पण कर आत्मकल्याण प्राप्त करो। इस पर सोच विचार मत करो। तुम, तुम्हारा - ये सभी उनको छोड़कर भिन्न नहीं हैं, अर्थात् सब कुछ उनका ही शेषभूत है, तुम्हारा कुछ नहीं ॥ १० ॥
 
-</details>
 </details>
 </details>
 
@@ -133,5 +152,21 @@ and there is nothing that does not belong to him.
 ताऩ् नीङ्गलाग यारुम् रक्षगरागमाट्टिलरॆऩ्गिऩ्ऱ तत्तुवम् तॆळिवाम्बडि अवऩ् वन्दु तोऩ्ऱि अत्तॆळिवुक्कु प्रदिबन्दमाऩ पूबारत्तैत् तॊलैत्तरुळिऩाऩ्। मण्णिऩ् पारत्तै नीक्किऩदुबोल् नमदु पारत्तैयुम् नीक्कुगिऩ्ऱाऩाय् सरणागदियॆऩ्ऱ उबायत्तै उबदेसित्ताऩ्। नम्मुडैयदॆऩ्ऱुम्। नाम् सॆय्य वेण्डियदॆऩ्ऱुम् एदेऩुमुण्डागिल् अवऩिडत्तिल् नम्मैप्पोल् अदैयुम् अर्प्पणम् सॆय्दुविडवेण्डुम्। इन्द समर्प्पणम् ताऩुम् नमदऩ्ऱु। इदऩाल् वरुम् पलऩुम् नमदऩ्ऱु। अवऩिऩ्ऱि समर्प्पणम् ताऩ् सॆय्यलागुमो? अवऩिऩ्ऱि नाम् पोक्तावागैदाऩ् ऎप्पडि? आगवे। ऎल्लाम् अवऩुडैयऩवे ऎऩ्ऱबडि। (उण्मैयिल् मुक्किय पलऩ् अवऩुडै यदेयऩ्ऱो)।  
 अवऩडि सेर्त्तु ऎऩ्ऱदे पोदुमागिलुम् ऎण्णवेण्डा नुम्मदादुम् ऎऩ्ऱदु - विवागत्तिल् कऩ्यादाऩम्बोले तऩ् सम्बन्दत्तै विडामल् सॆय्व तऩ्ऱु; ऎऩक्किल्लै यॆऩ्ऱु कऴिक्कवुम् वेण्डुमॆऩ्गैक्काग, नम्माल् सादिक्कक् कूडियदॊऩ्ऱिल्लैयॆऩ्बदु इदऩ् पॊरुळॆऩवुम् कूऱुवर्। ऎट्टाम् पाट्टिल् सादुक्कळिऩ् परित्राणत्तिऱ्काग अवऩ् वडमदुरैयिऱ् पिऱन्दाऩॆऩ्ऱार्। ऎम्बॆरुमाऩिडमुम् वेऱु पलऩ् केट्कलागादॆऩ्ऱु अङ्गे पुऩ्मैयिलादवर्क्कु॥ ऎऩ्ऱ सॊल्लाले तॆरिवित्तार्। ऒऩ्बदाम् पाट्टिल् कैवल्यमुम् कोलत् तक्कदऩ्ऱॆऩ्ऱार् इप् पत्ताम् पाट्टिल् तर्म संस्त्ताबऩत्तिऱ्काग अवऩ् पूबारम् पोक्कुगिऱाऩॆऩ्गिऱार्। तर्मत्तिल् सिऱन्ददु, कण्णऩे सरणॆऩ्ऱ अत्यवसायमे। ऎन्द तर्मम् सॆय्गिऱवऩुक्कुम् इन्द मुडिवु इरुक्कवेण्डुम्। एगान्दिक्कु इदु इरुन्दे तीरुम्। प्रबऩ्ऩऩुक्कु इदुवे मुक्कियमाऩदु; परत्तैयुम् अर्प्पणम् सॆय्गिऩ्ऱाऩादलिऩ्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र कर्ण्ण अल्लाल्-कृष्णनन्नु हॊरतु, शरण् इल्लि कण्णीर्- बेरॆ रक्षक वस्तुवे इल्लवॆन्दु तिळियिरि. अदु निक्कि-आ तन्न रक्षकत्ववुप्रथम दशक. 
+891 
+स्थापितवागुवन्तॆ माडुवुदक्कू, मणिपारम् नीक्कु द-भूभार वन्नु होगलाडिसुवुदक्कू, नन्नु-(नागवरङ्कवन्नु बिट्टु) बन्दु, वडमदुरैप्पिन्हा - (आ कृष्णनु) उत्तर मधुरॆयल्लि हुट्टिदनु. (आदुदरिन्द) नु उडैमै - निम्म स्वत्तु, उण्णॆल् - एनादरू उण्टादरॆ, अर्व अडि-अवन पादगळल्लि, तिण आदृढवागि शे‌त्तु उय् मिनो - समर्पिसि उद्बविसिरि. ऎण्णण्णा - ई विषयदल्लि विचारमाडबेडिरि. नम्मदु आदु- निम्म समस्त पदार्थगळू, अर्व अनि-सर्वविध बण्णुवाद अवनन्नु बिट्टरॆ, मल इल्लिये बेरॆ ऒन्दु वस्तुवू इल्ल.
+
+ता॥ कृष्णनन्नु बिट्टरॆ बेरॆ रक्षकवस्तुवे इल्ल. अवनु तन्न रक्षकत्व स्थापनक्कागियू भूभारनाशनक्कागियू बन्दु मधुरापुरि यल्लि अवतरिसिदनु. आदुदरिन्द निम्म स्वत्तु एनादरू इद्दरॆ अवन पादगळल्लि समर्पिसि उद्बविसिरि, विचार माडबेडिरि. अवनन्नु बिट्टरॆ याव वस्तुवू निमगॆ सेरिदुदु इल्लवे इल्ल.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The Gītā Śloka, “Paritrāṇāya Sādhūnām......” has been interpreted by our Ācāryas differently, at different places, but it should not be misconstrued that they are at variance with one another. Actually, these are the different facets of the central theme, namely, the Lord is the ‘Ready Means’ (Siddhopāya) around whom revolves the triple functions of His Avatāras, namely, *Sustenance of the Righteous, suppression of the unrighteous* and *stabilisation of the moral order of things*. Saint Rāmānuja has held that the sole purpose of the Lord’s advent on Earth is to succour the ‘Sādhus’ (Godly men), relegating the other two components to a secondary place, as they could as well be achieved by the Lord’s mere resolve, thus dispensing with the need for His incarnation. But then, there is an aphorism in ‘Śrīvacana Bhūṣaṇam’ which quotes Nañcīyar, as attributing the herculean tasks performed by the Lord during His Avatāras to His intolerance of the insults by the wicked ones on His devotees. In the eighth song of this very decad, ‘Sādhu paritrāṇam’ was emphasised as the main purpose of the Lord’s Avatāras. In this song, however, ridding the Earth of its unwholesome burden (destroying the wicked) has been adduced as the purpose of the Lord’s advent as Śrī Kṛṣṇa. This brings into focus the aspect of extinction of the wicked ones. Actually, this aspect is but a natural corollary to ‘Sādhu paritrāṇam which comprises both the fulfilment of the thing, wished for. and elimination of the obnoxious. Further, the third aspect of the Avatāra is re-establishment of the moral order of things, which had declined alarmingly, prior to the Lord’s advent. But the Lord, Whose purpose it was to resuscitate ‘Dharma’ and put it back on stable footing, did call upon Arjuna to give up altogether the pursuit of Dharma (Gita XVIII.66). This adds a new dimension to the Lord’s purpose of setting up ‘Dharma’. What He is after is to make us pin all our faith in Him, the ‘Siddha Dharma’, ‘Kṛṣṇam dharmaṃ sanātanam’, ‘Rāmo Vigrahavān dharmaḥ’.
+
+\(ii\) There’s no need to waver, in regard to the submission unto the Lord of yourself and your so-called possessions, whether a particular thing belongs to you or to Him. There is hardly a thing which does not vest in Him, which you can call your own.
 </details>
 </details>

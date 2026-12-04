@@ -36,6 +36,23 @@ but you are not compassionate and do not show yourself to her: "
 
 वर्चस्वियाद ई साध्वियु निम्मन्नु पडॆदुकॊळ्ळबेकॆम्ब आशॆयिन्द \(कॊरगुत्ता\) कृशळागुत्तिद्दाळॆ. बलिष्ठनाद बाणासुरन साविर तोळुगळन्नु तुण्डरिसिद समर्थरु नीवु\! निम्मन्नु नोडिदरॆ नीवु करुणॆ इल्लदवरागिद्दीरल्ल\! 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+सहस्रगाधारलावली |  
+सेयं लसन्मुखता मम कोमलाङ्गी  
+त्वद्दर्शनाय विरहादिह भाति खिन्ना t बाणासुरस्य तु सहस्रभुजच्छिदेव  
+किं निर्दयोऽसि तव दर्शन कामिनीयम् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+To behold you (of beauty exquisite),  
+Who, the thousand arms of mighty vāṇaṉ smote.  
+This young lady of forehead bright  
+Stands consumed by a burning desire,  
+But your grace on her you don’t confer.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_२९३५ - ०२</summary>
@@ -117,7 +134,7 @@ but you are not compassionate and do not show yourself to her: "
 (नीर् इरक्कमिलीरे) “नैव दंसान्” ऎऩ्गिऱबडिये नीर् नोवुबडुगै तविर्न्दाल्, सामान्यमाऩ इरक्कमुम् पोगवेणुमो? “इवळ्नैवु पेऱ्ऱुक्कु उपायमल्ल, अवऩिरक्कम् पेऱ्ऱुक्कु साधनम्” ऎऩ्ऱुगाणुम् तिरुत्तायार् इरुक्किऱदु। “इवळ्नैवु अवऩिरक्कत्तुक्कुप् परिगरम्; अवऩिरक्कम् पेऱ्ऱुक्कु साधनम्” ऎऩ्ऱिरुक्किऱाळ्। “तस्यैष आत्मा विव्रुणुदे तनूम् स्वाम्” ऎऩ्ऱु ताऩे काट्टक् काणुमित्तऩैयिऱे।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
 
@@ -144,6 +161,7 @@ but you are not compassionate and do not show yourself to her: "
 [^4_2_5]: नायमात्मा प्रवचनेन लभ्यो न मेधया न बहुना श्रुतेन । यमेवैष वृणुते तेन लभ्यः ॥
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
 
@@ -151,7 +169,6 @@ but you are not compassionate and do not show yourself to her: "
 
 + दीप्तियुक्त ललाट वाली, संयोग पर्यन्त वियोग को सहने में असमर्थ कोमलाङ्गी यह मेरी पुत्री, आपके दर्शन की आशा से अत्यन्त शिथिल हो गई है। बाणासुर के हजार भुजाओं को काटने वाले हे प्रभो ! आप इसे अपना दर्शन देने के अनुरूप कृपा नहीं कर रहे हैं ? ॥ २ ॥
 
-</details>
 </details>
 </details>
 
@@ -184,5 +201,37 @@ but you are not compassionate and do not show yourself to her: "
 मडवरल्। वरल्-वरुदल्। मडप्पत्तिऩ् वरुदलैयुडैयवळ् ऎऩ्बर्। मडवरलॆऩ्ऱु इळम्बॆण्णुक्कुप् पॆयर्। विऱल् वलिमै, पराक्रमम् ऎऩ्ऱ पॊरुळागिल् पिरयासैयिल्लै। विऱल् वॆऱ्ऱि ऎऩ्ऱ मुऩ्ऩोरुरैप्पडियाऩाल्, 'अऩिरुत्तऩै वॆऩ्ऱ' ऎऩ्ऱदु पॊरुळाम्। इप्पोदु तोळ् तुणिक्कक् कारणम् कूऱिऩदागुम्। विऱल्वाणऩ् इत्यादियाल् ‘प्रदिगूलर् विषयत्तिले नडप्पदु तगुम्। अऩुगूलर् विषयत्तिलुम् अव्वाऱे आगिऩ्ऱीरे' ऎऩ्ऱु कॊडुमैयैक् कुऱिप्पदिले ताय्क्कु नोक्कु ऎऩ्बदु आगरत्तिल् काण्बदाम्। प्रदिबन्दगङ्गळैप् पोक्क वल्लमैयिरुप्पदैक् काट्टिप् पॆण्विषयत्तिलुम् - तडैयै नीक्कक् कोरवाम् इदॆऩ्बर् मऱ्ऱोर्। ताय् अवऩै इव्वाऱु वर्णिप्पदु अवऩदु कॊडुमैयैक् काट्ट; पॆण् वर्णिप्पदु अवऩदु कुणत्तैक् कुऱिक्क ऎऩ्ऱदु आगरत्तिऩ् करुत्तु। इ-पडियिलुम् (४-ल्) काण्ग। मेऱ्पासुरत्तिलुम्, अदऩ् मेऱ्पासुरत्तिलुम् तायुम् पॆण्णुम् ऒरे विषयत्तैच् चॊल्वदिले अदै विवरित्तुक् काण्ग। ताय् निन्दैयागच् चॊऩ्ऩालुम् अदुवुम् निन्दास्तुदिये यॆऩ्ऱुम् कॊळ्ग। उम्मैक् काण नीर् ऎऩ्बदु इल्लामऱ्पोऩालुम् 'उम्मैक्काणुमासै' ऎऩ्ऱ मुऩ्ऩडियाले अदु विषयमाम् इरक्कमॆऩ्ऱु तॆरियलागुम्। आयिऩुम्, अनिरुत्तऩ् उषैयैक् काण, उषै अनिरुत्तऩैक् काण इरङ्गिऩ नीर् उम्मै नाऩ् काण इरङ्ग वेण्डावो; अन्द पुरुषार्त्तङ्गळै अळिक्क मुऩ् निऱ्पवर् परमबुरुषार्त्तम् पॆऱ निऩ्ऱवरैप् पाराट्टामलिरुप्पदो; उषादिगळ् कलन्दु परिमाऱ इरङ्गिऩवर्, इङ्गे काणक्कूड इरङ्गालिरुप्पदो; पाणऩायिरम् तोळ् तुणिप्पदु वरैयिलाऩ पेरिरक्कमुडैय नीर् अनायासमाऩ विषयत्तिले इव्वऱ्पमाऩ इरक्कमिल्लामलिरुप्पदु तगुमो ऎऩ्ऱॆल्लाम् तॆळिविक्क मीण्डुम् इदुवाम्। नीर्। नेराग प्रार्त्तिक्कप्पडुम् नीर्। (२)  
 ==
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र॥ वाळ्-प्रकाशिसुत्तिरुव, नुदल्-ललाटदेशवुळ्ळ, इम्मड वरल्-ई नन्न मुद्दॆयाद कुमारियु, उम्म-निम्मन्नु, काणुमा कैयुळ् - काणबेकॆम्ब आसॆयल्लि, नैकिनाळ् - शिथिलॆयागुत्तिद्दाळॆ. विल्-बहुबलिष्ठनाद वार्ण- बाणन, आयिरम् तोळ् - सहस्र बाहुगळन्नू, तुणि छेदिसिदवरे, उम्म-निम्मन्नु, काण- काणलु, नीर्-नीवु, इरक्क मिलीरे- हीगॆ निर्दयरागिरुत्ति रल्लवे ! (हीगॆ निर्दयरागिरबहुदे ?)
+
+ता॥ ई नन्न मुद्दॆयाद कोमलाङ्गियु निम्मन्नु काणबेकॆम्ब आशॆयिन्द खिन्नॆयागि कृशवागुत्तिदाळॆ, इवळ विषयदल्लि नीवु निर्दय रागिरबहुदे प्रतिकूलनाद बाणासुरन सहस्रबाहुच्छेदन माडिद नीवु आश्रितॆयाद इवळ विषयदल्लि हिगॆ माडुवुदु उचितवल्लवॆन्दु भाववु
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\)
+
+> “Oh, Lord Kṛṣṇa, You secured Uṣā, the daughter of the mighty Bāṇāsura
+> for Aniruddha, your grandson, after chopping off the Asura’s thousand
+> sinewy shoulders. And yet you would not relent in the case of my
+> daughter and relieve her distress”.
+
+\(ii\) Reference has again been made to the bright forehead of Parāṅkuṣa Nāyakī oṇly to betray the mother’s surprise at the Lord’s indifference even to one of such fascinating charm.
+
+\(iii\) *Mother to the Lord*:
+
+> “Oh, it is all topsy-turvy my daughter pining for you! It should be
+> the other way around. It is indeed the Owner who should be all agog to
+> get at his property.”
+
+The Lord retorts saying,
+
+> “Well, your daughter’s desire to get at me may be all right but the
+> impediments to the realisation of her desire are heavier still”.
+
+But then, the mother is not prepared to swallow this. She asks Him “For one who smote the thousand arms of the mighty Bāṇāsura, is it at all difficult to cut out these impediments?”
 </details>
 </details>

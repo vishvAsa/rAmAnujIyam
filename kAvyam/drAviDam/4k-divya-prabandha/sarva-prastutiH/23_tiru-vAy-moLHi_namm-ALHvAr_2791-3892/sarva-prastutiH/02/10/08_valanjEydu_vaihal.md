@@ -32,6 +32,19 @@ and it will bring you good fortune:
 
 बलवन्नुण्टुमाडि, यावागलू, आ बलवन्नु कळॆदुकॊळ्ळदन्तॆ, गॆलुवन्नुण्टुमाडुव गोपालनाद आश्चर्यकारिय देवालयवागि, देवतॆगळु \(नित्यसूरिगळू\) प्रदक्षिणॆ माडुवन्थ तिरुमालिरुञ्जोलैयन्नु दिनदिनवू प्रदक्षिणॆमाडि \(भगवन्तनॊडनॆ\) कूडिकॊळ्ळुवुदु युक्तवादद्दॆ. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+सम्प्राप्य चापि बलमत्र वृधैवं कालं नेतुं हि नोचितमहो ! कुरु लावहस्य | गोषालकस्य वसतिम्सुरवृन्दवन्द्या दिव्यस्थली वनगिरेस्सततं हि सेव्याः ||
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Acquire strength all right but waste it never,  
+Better go round daily Māliruñ Cōlai where stands enshrined  
+The wondrous shepherd (Kṛṣṇa), our great Benefactor  
+And the Celestials come down and move around.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३००९ - ०८</summary>
@@ -90,7 +103,7 @@ and it will bring you good fortune:
 (वाऩोर् मालिरुञ्जोलै) पॆरुमाळ् काट्टुक्कु ऎऴुन्दरुळुगिऱबोदु लक्ष्मण भरतर्कळ् पिऩ्दॊडर्न्दाऱ्पोले, सर्वेश्वरऩ् इङ्गे पोरुगैयाले नित्यसूरिगळुम् पोन्दु वलञ्जॆय्यानिऱ्पर्गळ्। (वलञ् जॆय्दु) नामुम् इवर्गळोडे कूड अङ्गे अनुकूल वृत्तिगळैप्पण्णि, “पिळ्ळै तिरुनऱैयूऱैयरुम्, भट्टरुम् प्रदक्षिणम् पण्णानिऱ्क, पिऩ्ऩे सेवित्तुक् कॊण्डु पोऩेऩ्; अल्लादार् कडुङ्गुदिरै पोले वारा निऱ्क, इवर्गळ् तिरुक्कोबुरङ्गळैयुम् तिरुमाळिगैगळैयुम् कण्णाले परुगुवारैप्पोले पार्त्तुक्कॊण्डु वन्दार्गळ्” ऎऩ्ऱु नञ्जीयर् अरुळिच्चॆय्वर्। (नाळुम् मरुवुदल् वऴक्के) नित्यसूरिगळुडैय यात्रैये तऩक्कु यात्रैयाऩाल् पिऩ्ऩै मऱुवलिडादिऱे; इदुवे वऴक्कु।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
 
@@ -108,6 +121,7 @@ and it will bring you good fortune:
 [^10_8_4]: नञ्जीयर् ( वेदान्ती) ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
 
@@ -116,7 +130,6 @@ and it will bring you good fortune:
 
 + शारीरिक बल को बढ़ाकर उसे सदा विषयान्तर के सेवन से नष्ट किये बिना, आश्चर्य शक्ति युक्त श्रीकृष्ण का नित्य निवासस्थल, तथा नित्य-सूरियों के द्वारा जिसकी परिक्रमा की जाती है, उस श्रीवनाद्रि की, निरन्तर परिक्रमा कर सेवन करना, स्वरूपानुरूप कर्म है ॥ ८ ॥
 
-</details>
 </details>
 </details>
 
@@ -151,5 +164,24 @@ and it will bring you good fortune:
 सेर्न्दु वाऴुम् इडमुमागिऱदु इदु। इत्तगैय इदै वलम् सॆय्दु मरुवुदल् कीऴे कूऱिऩदै एदो ऒरुनाळ् सॆय्वदॆऩ्ऱु निऱ्कामल् नाळ्दोऱुम् सॆय्दुवरुवदे शेषबूदरुक्कु उरियदागुम्। नाळुम् मरुवुदल् सॆय्दाल् ऒव्वोरिडत्तिलुळ्ळ ऎम्बॆरुमाऩुडैय विबवङ्गळैप् पार्त्तु अवऩिड मीडुबडलागुम्। इप्पडि यऩुबविक्कक्कूडिय पल पॆरुमैगळ् उळ। आगैयाल् नाळुम् मरुवुङ्गळ् इदे वऴक्कु, मऱ्ऱदु अल्वऴक्कु ऎऩ्ऱबडि।  
 वलम् सॆय्युम् वाऩोर्। इङ्गु इ-पडि, राजाक्कळ् नगर शोदऩैक्कु उऱुप्पट्टाल् अन्दरङ्गर् मुगम् तोऱ्ऱामल् तिरियुमा पोले नित्यसूरिगळुम् अऩुगूल विरुत्ति पण्णुम् तेशम्, वाऩ् ओर् ऎऩप् पिरित्तु वलम् सॆय्युम् - पल नऩ्मैगळैच् चॆय्गिऩ्ऱ वाऩ् - मेलुलगत्तै ओर् - आराय्गिऩ्ऱ - अदऱ्कु मेलाऩ पॆरुमै उयर्च्चियुडैय ऎऩवुम् पॊरुळाम्। वलम् सॆय्यु मॆऩ्बदिल् किडैक्कुम् पॊरुळॆल्लाम् पॊऴिप्पुरैयिल् सॊल्लप्पट्टदाम्। (८)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र वलम्-(शरीरद) बलवन्नु, शॆय्दु उण्टुमाडि, वैकल्- प्रतिदिनवू, वलम् कयादे - आ बलवन्नु नाशपडिसदॆ वलं शॆयुम्-आनुकूल्यवन्नु माडुव, आर्य- कृष्णरूपियाद, माय र्व-आश्चरगुणचेष्टितनाद भगवन्नन कोयिल् - दिव्यक्षेत्रवाद नानोर्-नित्य सूरिगळु, वलं शॆयुम्- प्रदक्षिणमाडुव, मालिरु शोलॆ - तिरुमालिरुमलैयॆम्ब पर्वतवन्नु, वलन्तॆयु - प्रदक्षिणमाडि अनुकूलवृत्तियं माडि, नाळु प्रतिदिनवू, मरु वुदल्-हॊन्दि इरोणवु, व्यक-न्यायवु.
+
+ता॥ प्राणिगळिगॆ शरीरदल्लि बलवन्नु उण्टुमाडि अदन्नु नाश पडिसदॆ प्रतिदिनवू पोषिसुत्तिरुव श्री कृष्ण रूपियाद भगवन्नन दिव्य 
+226 
+द्वितीय शतक. 
+क्षेत्रवाद (नित्यसूरिसंसेव्यवाद) तिरुमालिरुंलै वर्नतवन्नु प्रदक्षिणमाडि नित्यवू सेविसोणवे न्यायवु
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(1\) The Lord gives Himself unto His devotees, besides the strength to enjoy the rapport with Him. Lord Aḻakar Himself goes round Mount Māliruñcōḷai, in the company of His Consorts, even as Śrī Rāma and Sītā went round, hand in hand, the mountain slopes of Citrakūṭa.
+
+Even as the citizens of Ayodhyā followed Śrī Rāma when he went into exile, the Celestials do come to this pilgrim centre and circumambulate the temple of Aḻakar. It would indeed be a grievous misuse of the specially endowed human body, highly conducive to holding communion with the Lord and serving Him in a number of ways, if it strayed into the domain of sensual pleasures, thus moving in the opposite direction.
+
+\(ii\) Nañcīyar is said to have related from personal experience how he observed Śrī Parāśara Bhaṭṭar and Piḷḷai Tirunarayūr Arayar, leisurely pacing about the premises of the temples, gazing at the tall turrets and the lovely mansions around, in short, imbibing every small detail, literally drinking them in, with their eyes. This was in dire contrast to the men of the world to whom visiting temples is a mere formality, moving about like racehorses, as if it is a place more to hurry from. For the great Savants to whom the Lord is at once the Means and the End, temples are places to stay and serve. No doubt, genuflections and circumambulations do not serve as the ‘Means’ for them and yet, they get absorbed in the sanctity of the temples and their surroundings, as an end in itself.
 </details>
 </details>

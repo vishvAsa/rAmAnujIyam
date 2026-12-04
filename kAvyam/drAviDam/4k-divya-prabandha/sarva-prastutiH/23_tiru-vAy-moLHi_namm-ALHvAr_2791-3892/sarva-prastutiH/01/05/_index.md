@@ -4,6 +4,14 @@ title = "+०५ वळवेऴुलहिन् मुदलाय"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+क्षुद्राह्वानाभिमुख्यान् निज-महिम--तिरस्-कारकार्चा-**प्रियत्वात्**  
+सर्वत्राप्य् अङ्घ्रि-**दानात्**, स-विध-शयनतः+++(=??)+++ स्व्-आङ्घ्रि-सक्तैक-रस्यात् ।  
+गोपाद्य्-आप्तेर्, अशेषेक्षण-विषयतया, भक्त-वस्तु-प्रसक्तेः  
+**श्लिष्यन्** नाश-व्यपोहात् तद्-अहित-शमनात् **प्राह** नाथं सुशीलम् ॥ (1-5) 16
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 स्वालिङ्गनादि-सबले पुरुषोत्तमे ऽपि  
@@ -38,7 +46,7 @@ title = "+०५ वळवेऴुलहिन् मुदलाय"
 वचनम् तव” ऎऩ्ऩप्पण्णिऩाऱ्पोलवुम् तम्मै वरुन्दि इसैवित्तु संश्लेषोन्मुखऩाऩबटिये संश्लेषित्तुत् तलैक्कट्टिऩाऩ् ऎऩ्गिऱार्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ५</summary>
 
@@ -65,6 +73,7 @@ title = "+०५ वळवेऴुलहिन् मुदलाय"
 [^5_5_3]: भवतः, अयोग्यत्वानुसन्धानेन दूर-गमनापेक्षया समीपे स्थितिर् मम सत्ता-धारिका भवति खलु ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ५</summary>
 
@@ -73,7 +82,6 @@ title = "+०५ वळवेऴुलहिन् मुदलाय"
 पीछे हटने वाले मुझ जैसे तुच्छ व्यक्ति को भी, स्वयं के लिये विरह असह्य बताकर मिलाने वाले हैं- यह कहते हुए प्रभु के शील, गुण का निरूपण कर रहे हैं ।
 पूर्व दशक में वर्णित प्रकार से श्रीसूरि ने भगवान् के पास दूतों को भेजा। उधर भगवान् सन्देश पाते ही उसे श्रीगजेन्द्र के आर्तनाद के समान मानकर अति शीघ्र उनके पास पधारे। तब अपनी हीनता और श्रीप्रभु की महत्ता का ख्याल कर 'अहो ! में सबके उपयोग में आने वाले तालाब में थूहर डालने वालों तथा अमृत में विष मिलाने वालों की तरह, नित्यमुक्तों के अनुभव योग्य प्रभु को अपने स्पर्श से दूषित करने जा रहा हूँ' यह कहते हुए श्रीसूरि, भगवान् से दूर हटने लगे । यहाँ पर यह चिन्तनीय है कि पहले भगवान् के वियोग से दुःखी होकर दूत भेजना सूरिगत प्रेम का कार्य है । अनन्तर पीछे हटने का विचार, उनके स्वरूप ज्ञान का परिणाम है । कारण- भगवत्कृपा से उन्हें, अज्ञान निवृत्ति पूर्वक भक्तिरूपापन्न ज्ञान प्राप्त हो चुका था । यद्यपि भगवान् से पीछे हटकर श्रीसूरि का जीवित रहना भी असम्भव है तथापि ' अपने स्वामी को किसी भी प्रकार का दोष, स्पर्श करने न पावे' ऐसी भावना वाले सेवक, अपने जीवन की परवाह नहीं करते। इसका  एक उदाहरण श्रीलक्ष्मणजी हैं । जब ब्रह्मा भेजे हुए यमराज और श्रीराम का गुप्त वार्तालाप हो रहा था, उस समय दुर्वासा ऋषि, भगवान् के दर्शनार्थ उपस्थित हुए । तब श्रीलक्ष्मणजी ने 'इन्हें रोककर अपने प्रभु को दोषी बनाने की अपेक्षा मेरा मरना ही श्रेयस्कर है' यह विचार कर ऋषि को प्रभु के पास पहुंचा दिया | पश्चात् दोनों अतिथियों के चले जाने पर 'हे प्रभो ! यदि आपकी मुझ पर प्रीति है तथा यदि मैं अनुग्रह का पात्र होने लायक हूं, तब आप निश्संकोच होकर मुझे त्याग दीजिये ' यह कहते हुए प्रभु के पास से चले गये और उनके वियोग में प्राण त्याग दिया । यही रीति, आल्वार के विषय में घटित होती है । इधर श्रीशठकोप सूरि को पीछे हटते देखकर भक्तवत्सल भगवान् ने कहा- हे सूरि ! जिस अभिप्राय से आप पीछे हट रहे हो, इससे तो मेरा अनिष्ट ही होगा । गुण-दोष का ख्याल करके आश्रय देने पर मुझे कोई अधिकारी ही नहीं मिलेगा। दूसरी बात, आपका संश्लेष, गोकुल निवास काल में मक्खन के समान मुझे अत्यन्त अभिमत है; यह कहते हुए भगवान् ने श्रीसूरि को हृदय से लगाया । एवं प्रकार से इस दशक में प्रभु के 'शील' गुण का अनुभव किया जा रहा है ।
 
-</details>
 </details>
 
 <details><summary>Rangaswami - ईडु (en - प्रवेशम्)</summary>
@@ -137,5 +145,14 @@ The above said act of the Lord making the Āḻvār to be with Him shall be comp
 
 [^1_5_10]: By minding, cārnta iru val viṉaikaḷum carittu māyap paṟṟu aṟuttu ‘deriving out my twin karmas, he cut asunder my Māyā-bonds’ (TVM 1.5:10), the Commentator points out as, ‘the Lord’s wishful association with Nammāḻvār’.
 </details>
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+In each of the preceding four decads, the Āḻvār has highlighted a particular trait of the Lord. These are exaltation (transcendent glory), Worship-worthiness, easy-accessibility (saulabhya) and forgiveness, respectively. In this decad, the Saint brings into focus the Lord’s condescension (sauśīlya), mixing freely with the lowliest, the crowning trait of the Lord, heading the list of sixteen traits mentioned by Śrī Vālmīki, in his poser at the very beginning of Rāmāyaṇa[^sm_01_05_1]. Śrī Rāma’s rapport with Guhā, the hunter, and intimate association with the monkeys, Vibhīṣaṇa etc., illustrate this.
+
+[^sm_01_05_1]:  ‘sthanyaṃ tat viṣa sammiśraṃ rasyamāsīth jagad guro’.
+
+When, in response to the heart-rending, rather, heart-warming appeal of the Āḻvār, in the preceding decad, the Lord presented Himself before the Āḻvār, in all His grandeur, betokening the enormity of His grace unto the Āḻvār, one should have expected the latter to just jump in and get himself locked up in the Lord’s sweet embrace. But what did he do? The Āḻvār beheld, with bewildering amazement, the Lord, in His full splendour, in dire contrast to his own littleness, a very picture of oppressive contrast indeed, oppressive because he dared not defile and desecrate the Great One, taking undue advantage of His condescending love. And so, he attempted to run away from the Lord, a very strange behaviour for which the only possible explanation is that he just got drifted into such a mental complex at the mere thought of the Lord’s transcendent glory. Such alternating extremes of behaviour are, however, noticeable in Saint Yāmuṉa, Kūratṭāḻvāṉ and his illustrious son, Śrī Parāśara Bhaṭṭar also. As a matter of fact, the draw-backs in us serve as the foil against which the Lord’s ‘Sauśīlya’ (condescension) shines all the more.
 </details>
 </details>

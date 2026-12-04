@@ -35,6 +35,22 @@ Give your grace to the world:
 
 अत्याकर्षकनू \(श्रीकृष्णावतारियू\), नम्म स्वामियू, नम्म तन्दॆये आद कालवन्ने चक्रायुधवन्नागि उळ्ळवनिगॆ हूविन हारवागिरुवुदु नन्न आत्म. चिन्नद हॊळॆयुव किरीट मुन्ताद लॆक्कविल्लद \(साटियिल्लद\) अनेक दिव्याभरणगळू ऒप्पुवन्थ पीताम्बरवू, मूरुलोकगळु समीपिसि स्तुतिसुव कीर्तियू नन्न आशॆये. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+हत्वा  
+मैं ani ai च विनति चेतोऽपि भव्यं नमः श्रीस्सूरिवरप्रभुर्दिवि महानास्ते हि भव्यं सखि । सत्यं त्वां हि शपें समस्तजगतां प्रख्यापयामि स्वयं तं में वञ्चकमद्य सर्वविधिभिर्दृष्टाः त्ववद्यावहा ||  
+१.१.२
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Unto Lord Kaṇṇaṉ, my benefactor great, holding the discus that ‘Time’ controls,  
+Delectable like the garland fine is my soul;  
+Deems He my love as His gleaming gold crown smart,  
+The jewels innumerable on His person, the silken robes appropriate  
+And the praises the three worlds heap on Him, their aggregate.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३१४९ - ०५</summary>
@@ -100,7 +116,7 @@ Give your grace to the world:
 कालवस्यदैयैप्पोक्कुम् तिरुवाऴियॆऩ्ऩुदल्। (नार्च्चयिष्यन्दि) ऎऩ्गिऱ कालत्तिलुम् इरुळ्दरुमाञालत्तिलुम् इरुळै योट्टि ‘अरुळार् तिरुच्चक्करमाय्,’ (तिरुविरु।³) तिरुक्कैयैत् ताऩ् पिरियादाऱ्पोले तिरुवडिगळै नाऩ् पिरियादबडियाऩ रुचिजनकमाऩ तिरुवाऴि। अवऩ्गैयिलेनिऩ्ऱे, इवऩ्गालिले विऴुम्बडि पण्णुमवऩिऱे।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
 
@@ -117,6 +133,7 @@ Give your grace to the world:
 [^3_5_6]: * सत्प्रवृत्तिमन्तम् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
 
@@ -124,7 +141,6 @@ Give your grace to the world:
 
 + कालचक्र के प्रवर्तक, महोपकारक हमारे स्वामी श्रीकृष्ण के निमित्त मेरा प्राण (आत्म- वस्तु) ही पुष्पमाला है; तथा मेरा प्रेम ही कमनीय उज्ज्वल किरीट प्रभृति असंख्य आभरण और पीताम्बर भी हैं। साथ ही त्रैलोक्य में पूजित उन की पावन कीर्ति भी मेरा प्रेम ही है ॥ ५ ॥
 
-</details>
 </details>
 </details>
 
@@ -171,5 +187,24 @@ Give your grace to the world:
 इदऩ्मेल् अव्विरु उरैगळिलुम्, 'पॊय्यिल् पाडलागैयाले इदु कूडुमो ऎऩ्ऩ वेण्डा' ऎऩ्ऱ वाक्यमुळदु। कीऴिरुन्दु नॆञ्जम् मुदलाऩवऱ्ऱैच् चान्दु मुदलाऩवैयागच् चॊल्लियिरुक्क, 'अवैयॆल्लाम् पॊरुन्दुम्; कादल् आडैयावदु मट्टुम् पॊरुन्दादु' ऎऩ्बदऱ्कु विशेष कारणमिल्लामैयाले; इदु वेऱिडत्तिलुळ्ळ वाक्यमागलाम्। ऎल्लावऱ्ऱिऱ्कुमाग ऎङ्गो ओरिडत्तिल् सॊऩ्ऩदागवुम् कॊळ्ळलाम्। आऴ्वार्, 'नण्णि मूवुलगुम् नविऱ्ऱुम् कीर्त्तियु मह्दे' ऎऩ्बदॆऩ्? ऎम्बॆरुमाऩुक्कुत् ताम् सॆय्य निऩैत्त उबसारङ्गळैच् चॆय्यामैक्कु वरुन्दादबडि इवरुक्कुळ्ळ अम्शङ्गळैच् चान्दु मुदलाऩ पोगोबगरणङ्गळाक्किऩाऩ् अवऩ्। अदऩाल् इवर् अवऩै नऩ्गु आरादित्तदु पोलायिऱ्ऱु ऎऩ्गिऱ विषयत्तिऱ्कुम् उलगु नविऱ्ऱुम् कीर्त्तिक्कुम् ऎऩ्ऩ सम्बन्दम्? ऎदऱ्काग इवर् कादलै अन्दक् कीर्त्तियाग अवऩ् पाविक्क वेण्डुमॆऩ्ऩिल् - ताम् अवऩुक्कु अव्वव समयङ्गळिल् शिशिरोबसारङ्गळैच् चॆय्यामैक्कु वरुन्दिऩदुबोल् अव्वप्पोदु मूवुलगुम् नविलुम्बडि आगविल्लैये ऎऩ्ऱुम् वरुन्दिऩार्। अदऩाल् इवरदु कादलैये अदुवागवुम् कॊण्डाऩॆऩ्ग। अऩ्ऱि, तिरुवारादऩत्तिल् पल्लाण्डिसैप्पार् - वेद वैदिग तिव्यसूक्तिगळै विण्णप्पम् सॆय्गिऩ्ऱवर् सिलर् वेण्डुमॆऩ्ऱु इवर् निऩैक्क, पुष्प सन्दऩादिगळैप् पोले अवर्गळालाम् कीर्त्तऩमुम् इवरदु कादलाले आयिऱ्ऱॆऩ्ऱु कॊण्डाऩॆऩ्ग।  
 काल सक्करत्ताऩुक्कु। कालऩ् – म्रुत्यु - सम्हारम् सॆय्गिऩ्ऱवऩ्। अवऩ् पोऩ्ऱदु सक्रम्। अदैयुडैयवऩुक्कु। इदऩाल् परत्वमुम् अदऩालाऩ सॆयल्गळुम् अऱिविक्कप्पडुम्। 'भीषाऽस्माद्वातः पवते' ऎऩ्ऱबडि तेवदैगळुम् सुऴलुम् सक्रत्तिऱ्कु अञ्जि आज्ञैप्पडि नडक्किऩ्ऱऩरे। कालत्तै नडत्तुम् सक्रमुडैयवऩ् ऎऩ्ऱु नञ्जीयर् मुदलाऩारुरैयिल् सक्रत्तैक् कॊण्डु काल माऱ्ऱलै (पगलै इरवाक्किऩदै)युम् काट्टुवर्। इदऩाल् ऎन्द कालत्तियवऱ्ऱैयुम् ऎन्द कालत्तिलुम् आगच् चॆय्यवल्लऩाऩबडियाले पऴैय अवदारादिगळुम् इप्पोदु आऴ्वार् अऩुबविक्कवायिऩ ऎऩ्ऱुम् कुऱित्तदागुम्। कालसक्रमावदु कालम् सुऴल्वदाय्, अदऱ्कु निर्वाहगऩ् ऎऩ्ऩलुमाम्। (५)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र काल-कालक्कॆ निर्वाहकवाद, शक्करर्त्ता - चक्रवन्नु धरिसिरुव, ऎर्मा-नम्म स्वामियाद, ऎम्‌पिर्रा-नम्म महोप कारकनाद, कण्णनुक्कु - श्रीकृष्णनिगॆ, ऎनदु - नन्नदाद (नन्न अभि मानक्कॆ सेरिद), उयिर्-आत्मवस्तुवु, कण्णि - मालॆयागिरुवुदु. कादल-नन्न प्रेमवु, कनकम्-सुवर्णमयवागि, शोदिऔल्य वुळ्ळ, मुडिमुदला-कीरीट मॊदलाद, ऎण् इल्‌ल्-असङ्ख्यातवागि अनेक विधवाद, कर्लकळु-आभरणगळागिरुवुदु, एलु-अनुरूप वाद, आडैयु-पीताम्बरवू, अ. दे- अदे आगिरुवुदु. मूवुल कुम्-(बद्ध-मुक्त-नित्यरॆम्ब) त्रिविधवाद आत्मवर्गगळू, नण्णि-समा पिसि, नविलम् - (बायिन्द) अत्याशॆयॊडनॆ अपेक्षिसुव, कीर्ति युम-कीर्तियू, अ.: दे-अदे. (इवर प्रेमातिशयक्कॆ भगवनु पात्रनागि तनगॆ भोग्यवाद सर्ववू अदे ऎन्दु भाविसिरुवनॆन्दु भाववु.)
+
+ता॥ (निन्नल्लि ननगॆ उण्टागिरुव प्रेमातिशयवे ईग निनगॆ सर्वाभरणादिरूपवागिदॆयॆन्दु हेळुत्तारॆ. चक्रपाणियागियू नम्म महोपकारकनाद स्वामियागियू, इरुव कृष्णनिगॆ नन्न आत्म वस्तुवे मालॆयागिदॆ. नन्न (भक्तिरूपवाद) प्रेमवे सुवर्णमय वागि अत्युज्वलवाद किरीटाद्याभरणरूपवागियू पीताम्बर वागियू, दिव्यकीर्तिरूपवागियू इरुवुदु. 
+चतुर्थ शतक.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The Āḻvār speaks of the Lord’s adoration, strong and steadfast, of his soul and inordinate love for him. Having made the Āḻvār subsist in the real sense, the Godbound, rejuvenated life of the Āḻvār is as dear to Him as His famous garland ‘Vaijayanti’. And what more? The Lord sees the Āḻvār’s God-love as manifesting itself in His dazzling crown and the numerous jewels on His glowing person as well as the silken robes befitting Him. Again, He sees in the Āḻvār’s devotion for Him, the aggregate of the praises heaped on Him by all the worlds.
+
+\(ii\) *Controller of the wheel of Time*: Had it not been for the fact that the Lord is the Controller of the past, present and future, He could not have fulfilled the aspiration of the Āḻvār to have a glimpse of His past Avatāras, as set out in the last decad. As a matter of fact, the present decad is only the outpouring of the Āḻvār, in grateful acknowledgement of the Lord’s extraordinary compliance.
+
+\(iii\) Speaking about the Lord’s acceptance of the Āḻvār’s devotion as equivalent to the silken robes of His choice, here is an interesting anecdote:
+
+One day, a Dhobi of the holy men of Śriraṅgam brought the clothes, *laundered by him with loving care*, to be worn by the Idol of Lord Raṅganātha, to the great Ācārya, Rāmānuja first, for his approbation. Very pleased with the extra-fine work of the washerman, Śrī Rāmānuja led him straight to the Shrine and requested Lord Raṅganātha to have a look at the clothes, laundered so well, befitting His august Self. The Lord not only condescended to signify His loving approval but also declared, “For the loving service of this washerman, we now grant reprieve to that other washerman, who offended us during our Avatāra as Kṛṣṇa”. It may be recalled that, when Kṛṣṇa and Balarāma went to Mathurā, escorted by Akrūra, the dhobi, who washed the clothes of King Kaṃsa, was passing along with a donkey-load of laundered clothes of the royalty. He, however, declined to supply the clothes demanded of him by the Divine Brothers. For that offence, committed nearly four thousand years earlier, the Lord, in His Iconic Form as Raṅganātha, now granted him pardon because of the devotion of the washerman ushered into His presence by Śrī Rāmānuja. This is a case of vicarious reward, rather, expiation, betokening the Lord’s adoration of the true devotion of His Subjects.
 </details>
 </details>

@@ -4,6 +4,14 @@ title = "+०७ इरुत्तुं वियन्दॆन्नै"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+भव्यत्वाद् रक्षकत्वात् क्षिजगदधिककारुण्यतो गोपभावान्  
+नीलाश्माद्रिप्रभत्वात् स्वजनकृतनिजात्मप्रधानप्रभुत्वात् ।  
+मन्दस्मित्या स्थितत्वात् हृदि सुकृतिषु चातर्कितानुग्रहत्वात्  
+स्वानां चित्तानपायात् स्वजनहृदि रतो माधवश् चेत्यवोचत् ॥ (8-7) 98
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 मद्विप्रयोगम् असहन् स्वयमेव चार्थी  
@@ -14,7 +22,7 @@ title = "+०७ इरुत्तुं वियन्दॆन्नै"
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००, प्रवेशम्)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ७</summary>
 
@@ -37,6 +45,7 @@ title = "+०७ इरुत्तुं वियन्दॆन्नै"
 [^7_0_5]: स्वच्छा ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ७</summary>
 
@@ -44,5 +53,11 @@ title = "+०७ इरुत्तुं वियन्दॆन्नै"
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+The bliss enjoyed by the Āḻvār in this decad, stands on a pedestal of its own. It can even be asserted that there is no comparable decad in the whole hymnal.
+
+When one pauses and ponders which indeed is the greater of the two pulls, namely, the Lord’s effort to get at the Āḻvār and the Āḻvār’s desire to get at Him, it will be seen that the Lord exerts the greater, naturally, the stronger pull, His desire to get at the subject, His coveted belonging, being supreme. Did He not declare, in His ‘Song Celestial’, that the gnostic, who knows Him truly, is undoubtedly responsible for His very existence and that it is very hard to find a truly discerning devotee who looks upon Him as everything, the highest goal, the Sole Means, Father, Mother, Friend. Refuge, Resting place etc.? It is, therefore, abundantly clear that the Lord considers it His greatest gain to reclaim a Jīva (individual soul) and, to this end, He goes on preparing the ground, all the time. His intense longing to get at the individual Soul is virtually the copper plate, establishing His right of ownership over the subject, sought to be reclaimed. And, therefore, the Lord mingles with the Āḻvār with such an inordinate longing. Noticing this, the Āḻvār realises with a stinging sense of shame that he had tried to reverse the role by begging of the Lord for his redemption overlooking the fact that it was the Lord who was all along been the supplicant for the Āḻvār’s love unto Hirn. The Āḻvār acknowledges in this decad with great feeling the enormous love bestowed by the Lord on the individual Soul, as the indefatigable cultivator of God-love in the latter.
 </details>
 </details>

@@ -29,6 +29,19 @@ and all my thoughts are only for him:
 
 एळु गूळिगळन्नू पळगिसिकॊण्डनु. एळु लोकगळन्नू कबळिसिबिट्टनु. तम्पाद स्थळवन्नु उण्टुमाडि, नन्न आलोचनॆये तानु आगिबिट्टनल्ल\! 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+सप्तर्षभप्रहतीऽसौ सप्तलोकीं च भक्षयन् । परमे धानि च स्थित्वा मम चित्तानुगः प्रभु
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Tamed He the unruly bulls seven,  
+Held He in His stomach the worlds seven  
+And thinking my own thoughts (in reverse direction)  
+He took to my body as if it were cool heaven.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_२८७४ - ०७</summary>
@@ -86,7 +99,7 @@ and all my thoughts are only for him:
 नप्पिऩ्ऩैप् पिराट्टियोट्टै संश्लेषत्तुक्कु प्रतिबन्धकमाऩ व्रुषभङ्कळ् एऴैयुम् जयित्ताऩ्। (उण्डाऩ् एऴ्वैयम्) प्रळयाबत्तिल् भूमि तऩ् वयिऱ्ऱिले पुगाविडिल् धरियाताप्पोले, ताऩ् ऎऩ्बक्कलिले पुगुन्दल्लदु धरियाताऩाय्क् कलन्दाऩ्। तऩक्कु स्नेहिगळायिरुप्पार्क्कुच् चॆय्युमदुम् सॆय्दाऩ्; ताऩ् पण्णुम् रक्षणम् विलक्कादार्क्कुच् चॆय्युमदुम् सॆय्दाऩ्। अदुक्कुमेले – (तण् तामम् सॆय्दु) तट्पत्तैयुडैत्ताऩ धाममुण्टु – परमपदम्; अदिल् पण्णुम् विरुप्पत्तैयुम् ऎऩ्बक्कलिले पण्णिऩाऩ्। तद्विभूतिकऩाग ऎऩ्ऩै आदरित्तु ऎऩ्ऱुमाम्। (ऎऩ् ऎण्दाऩ् आऩाऩे) नाऩ् मनोरथित्तपटिये ऎऩक्कुक् कैप्पुगुन्दाऩ् ऎऩ्ऩुदल्; अऩ्ऱिक्के, ऎऩ् मनोरथत्तैत् ताऩ् (कैक्) कॊण्डाऩ् ऎऩ्ऩुदल्। अदावदु – ‘माग वैगुन्दम्’ (९-³-७) काण्बदऱ्किऱे इवर् एकमॆण्णुवदु; “कण्णऩ् विण्णूर् तॊऴवे सरिगिऩ्ऱदु((पा) सरिगिऩ्ऱऩ) सङ्गम्” (तिरुविरुत्तम् – ⁴७) ऎऩ्ऱु, नाऩ् “श्रीवैकुण्ठत्तेऱप् पोगवेणुम्” ऎऩ्ऱुम्, “अङ्गे अनुभविक्क वेणुम्” ऎऩ्ऱुम् आसैप्पड, अवऩ् “तिरुनगरियेऱप् पोगवेणुम्, आऴ्वारै अनुभविक्कवेणुम्” ऎऩ्ऱु पारियानिऩ्ऱाऩ्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
 
@@ -105,6 +118,7 @@ and all my thoughts are only for him:
 [^8_7_1]: दर्शनाभावप्रयुक्तकाश्र्येन-इति भावः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
 
@@ -112,7 +126,6 @@ and all my thoughts are only for him:
 
 + श्रीनोलादेवी को प्राप्त करने के लिए सात वृषभों का दमन करने वाले, प्रलयकाल में सातों लोकों को अपने पेट में रखने वाले भगवान् ने अपने शीतल श्रीवैकुण्ठ धाम की तरह मुझ पर प्रेम करते हुए मेरे मनोरथ को स्वयं अपना लिया । अर्थात् जिस प्रकार में श्रीवैकुण्ठ जाने की इच्छा करता था, उसी प्रकार प्रभु, श्रीकुरुकापुरी आने की इच्छा करने लगे ॥ ७ ॥
 
-</details>
 </details>
 
 <details><summary>Rangaswami - ईडु (en)</summary>
@@ -190,5 +203,21 @@ Nammāḻvār declares that, the Lord Śrīman Nārāyaṇa made him as subservi
 इङ्गे- मुदलडियाऩदु पिऩ्ऩैयिऩ् सम्च्लेषत्तिऱ्कु विरोदियैप् पोक्किऩाऱ् पोले तम्मैच् चेर विरोदम् पोक्किऩाऩॆऩ्ऱ करुत्तिऩालाम्; इरण्डाम् अडि’ प्रळयत्तिल् उलगु अवऩै यॊऴिय वेऱिडम् सॆल्लाददुबोल् अवऩ् तम्मै यॊऴियच् चॆल्लाऩॆऩ अऱिविक्किऱदु-ऎऩ नञ्जीयर् निरवाहम्। इवऱ्ऱैयॆल्लाम् ऎम्बॆरुमाऩ् सॆय्ददु इवऱ्ऱिल् तोऱ्ऱुम् कुणङ्गळिल् नाऩ् ईडुबड वेण्डुमॆऩ्ऱे ऎऩ आऴ्वार् करुदुवदाग आगर निर्वाहम्। अन्द कुणन्दाऩुम् नञ्जीयर् तॆरिवित्तदेयाम्। नञ्जीयरुम् मेऱ्पाट्टिल् कीऴ् आगरत्तिल् कण्ड निर्वाहत्तैप् पिऩ्बऱ्ऱुवर्। अङ्गे ऎऩ्ऩिल् ऎऩ्ऱ सॊल्लुम् पाट्टिलेये उळ्ळदाल् तमक्कागवे ऎल्लाम् सॆय्वदॆऩ्ऱदु। (७)  
 ==
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र॥ ए विद्यॆ-एळु वृषभगळन्नू, र्कॊा - (नीळादेवियन्नु हॊन्दुवुदक्कागि जयिसिदवनु; एवैयवर - सप्तलोकगळन्नू, उर्ण्णा(आपत्कालदल्लि) तन्न उदरदल्लिट्टु रक्षिसिदवनु; त-संसार तापशानिकरवाद, तानम् (धान) - परमपददल्लि तनगॆ इरुव प्रीति यन्नु, कॆयु-नन्नल्लि माडि, ऎण्णॆ-नन्न, ऎण्णॆ-मनोरथक्कॆ तक्कन्तॆ, (र्ता-ताने, आर्ना-आदनु अनुभविसलु आरम्भिसिदनु).
+
+ता!! (अष्टु मात्रवे अल्लदॆ तनगॆ तन्न परमपददल्लिरुव प्रीति यन्नॆल्ला नन्नल्लिये माडिदनॆन्दु अवन आदरातिशयवन्नु हेळुत्तारॆ. सप्त वृषभगळन्नू कॊन्दवनागियू, सप्तलोकगळन्नू भक्षिसिदव नागियू इरुव सर्वॆश्वरने तनगॆ परमपददल्लिरुव प्रीत्यतिशयवन्नु नन्नल्लि माडि नन्न मनोरथक्कॆ अनुगुणवागि ताने नन्नॊडनॆ संश्लेषि सलु आरम्भिसिदळु
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) To win the hand of the bewitching young damsel, Nap-piṇṇai, a niece of Yaśodhā, the unruly bulls were the impediments; the Lord, as Śrī Kṛṣṇa, overcame them and secured the coveted bride. Likewise, the Āḻvār’s sins, the impediments for the Lord getting at him, were rooted out by Him and the Āḻvār taken possession of.
+
+\(ii\) During the period of deluge, the Lord held within Himself all the worlds and sustained them and now, He could sustain Himself only by entering the Āḻvār’s soul and dissolving into it.
+
+\(iii\) The Āḻvār was pining for his ascent to Heaven, dipping in the Sacred river Vrajā, coursing on its border and chanting Sāma Veda in heaven; these very thoughts the Lord would, however, think in the reverse order, namely, pining for the Āḻvār’s body in Tirunakari, dipping in the river Tāmraparṇi and singing the hymns composed by the Sweet-tongued poet (Madhura Kavi) in adoration of the Āḻvār.
 </details>
 </details>

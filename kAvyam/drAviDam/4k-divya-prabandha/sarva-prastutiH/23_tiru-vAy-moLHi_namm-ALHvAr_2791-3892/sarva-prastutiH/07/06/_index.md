@@ -4,6 +4,14 @@ title = "+०६ पामरुमूमलकुम्पडैत्त"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+नाभीपद्मोज्ज्वलत्वाद् विधिशिवभजनीयाङ्घ्रिभावाद् गवां च  
+त्राणाद्यैः सर्वभूतान्तरनियमनतः संश्रिते भव्यभावात् ।  
+ब्रह्माद्यापद्विमोक्षाद् असुरनिरसनात् त्रातरक्षोऽनुजत्वात्  
+स्वीयाक्रन्दापहारी भवति च भगवान् इत्यवादीत् शठारिः ॥ (7-6) 86
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 तादृग्गुण प्रविशदानुभवप्रवृद्ध-  
@@ -14,7 +22,7 @@ title = "+०६ पामरुमूमलकुम्पडैत्त"
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००, प्रवेशम्)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ६</summary>
 
@@ -22,6 +30,7 @@ title = "+०६ पामरुमूमलकुम्पडैत्त"
 
 [^6_0_5]: छिन्नवृन्तं फलं यथा निपतति तथा वयं तव पुत्रगुणैर्निपतिताः पराजिता इति भावः ।
 
+</details>
 </details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ६</summary>
@@ -31,5 +40,16 @@ title = "+०६ पामरुमूमलकुम्पडैत्त"
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+In the last decad, the Saint’s address to the world is implicit, although the third person has been used throughout, instead of the second. No doubt, the worldlings kept aloof from God because of their exclusive absorption in sensual pleasures, totally shorn of God-love. But then, here is the Āḻvār with an enormous yearning for the Lord, of unimaginable depth and yet, he has not been able to experience the bliss of lasting communion with Him. We have of course seen him ravished by internal joy, during those delirious moments of union with the Lord (mental vision), overflowing its contents and finding expression through hymns adoring Him and extolling His great glory. In the contrary state of desertion by the Lord, he would lament loudly as in this decad, melting the stony hearts of even the ungodly. Śrī Nampiḷḷai puts it that the Āḻvār’s lamentations were so loudly vociferous that it looked as if a vast ocean rose on its feet and roared with all its might; surely it cannot but dislodge the Lord from His seat in the high Heaven and compel Him to come down to the Āḻvār and oblige him with His sweet presence.
+
+Ācārya Ammaṅki Ammal would exclaim:
+
+> “We can only sing and listen to this decad sung by others. We are,
+> however, least competent to gauge and express, in concrete language,
+> the unfathomable depth of the Āḻvār’s languishment, finding utterance
+> in such soul-stirring diction”.
 </details>
 </details>

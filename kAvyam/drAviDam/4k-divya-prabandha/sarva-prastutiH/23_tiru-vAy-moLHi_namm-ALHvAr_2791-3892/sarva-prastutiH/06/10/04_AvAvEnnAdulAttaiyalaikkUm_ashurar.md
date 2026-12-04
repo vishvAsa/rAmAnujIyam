@@ -37,6 +37,29 @@ Give me your grace and bring me to your ankleted lotus feet:
 
 कनिकरविल्लदन्तॆ लोकिगरन्नु हिंसिसुव असुरर आयुस्सिन मेलॆ बॆङ्कियन्नुगुळुव बाणद मळॆयन्नु सुरिसिद बिल्लन्नुळ्ळवने, लक्ष्मीदेवियनाथने, सर्वेश्वरा, देवतॆगळू मुनिगणगळू आशिसुव तिरुवॆङ्कटाद्रिय ऒडॆयने, हूगळिन्द तुम्बल्पट्ट निन्न तिरुवडिगळन्नु महापापियाद नानु पडॆदुकॊळ्ळुवन्तॆ ऒदगिसि कृपॆदोरु. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+निष्कारुण्यान्नृशंसानसुरकुलगणान् हन्तुमेवाभिक्क्त्र- बाणैर्वस्तु शार्ङ्ग ननु बहसि हरे श्रीपते देवदेव | सूरीन्द्रैमनिमन्दैरपि महिततले वेङ्कटाद्रौ सुमाली-  
+वर्षेः पूर्ण पदाब्जं तब गमय च मां पापिनं त्वत्कटाक्षैः ॥  
+6
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Oh, Tirumāmakaḻ’s Spouse Divine, residing in Tiruvēṅkaṭam,  
+Adored by sages and Celestials, in strength, arrows spitting fire,  
+You, great Archer, did on the unrelenting Acurar shower,  
+Teach this sinner dire how to attain Your florid feet, my Sanctum.
+
+### Notes
+
+\(i\) The Āḻvār tells the Lord that none of the means, outlined in the Śāstras for attaining His feet, has been of any avail to him and that He should, therefore, teach him yet another way, implying thereby that, for him, the Lord should at once be the ‘Means’ and the ‘End’, the path and the goal.
+
+A disciple of Nañcīyar caused him great mental pain by questioning the need for the act of Surrender to God (plainly indicative of something done, out of one’s own free will), if God is our only Means of salvation and there is nothing for us to do. It is a pity, the questioner did not receive the sacred truth of ‘Prapatti’, resignation to God. in good faith and failed to appreciate the spirit underlying it, namely, our free-will inclining to God’s grace is itself due to His grace. Nañcīyar regretted very much that he should have passed on to the questioner (not truly responsive) this sacred truth, handed down, as a holy legacy, through an unbroken succession of preceptors. Smiting his palm against his forehead, he retired to his private chamber, moved with pity and sorrow at the obduracy of men’s hearts in not receiving and understanding such sacred truths, in their proper perspective.
+
+\(ii\) *Unrelenting Acurar*: The Asuras are the ungodly, who inflict miseries on their fellow-beings. The great Nañcīyar taught his disciples to distinguish the Godly from the otherwise, as follows: We may console ourselves as related to God, if our hearts are moved with compassion when any ill befalls others; if, on the other hand, we gloat over others’ miseries, surely, we are cast away from Him.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३४४५ - ०४</summary>
@@ -75,7 +98,7 @@ Give me your grace and bring me to your ankleted lotus feet:
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
 
@@ -98,6 +121,7 @@ Give me your grace and bring me to your ankleted lotus feet:
 [^10_4_6]: श्रीमद्-अयोध्यायां निवास-समये, अयं मृगयार्थं गत-स्थल एवम् अयुध्यत्, अमुं व्याघ्रम् अहन्, अमुकं सिंहम् अहन्, इति बन्धूनां मुखाच् छ्रुतवती; अत्र युद्धाय निर्गमनम् आरभ्योपरितन-व्यापारात् सर्वान् अपश्यत् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
 
@@ -105,7 +129,6 @@ Give me your grace and bring me to your ankleted lotus feet:
 
 + हे निर्दयतापूर्वक लोक हिंसक असुरों के जीवनकाल का अन्त करने वाले अग्निमय बाण- वर्षक धनुर्धर ! हे लक्ष्मीनाथ ! हे उज्ज्वल विग्रह ! हे देव व मुनियों के द्वारा सुसेवित श्रीवेंकटा- चल के स्वामिन्! आप के पुष्पों से अलंकृत पादारविन्दों को, मैं प्रबल पापी जिस प्रकार प्राप्त कर सकूँ उस प्रकार का उपाय प्रदान कीजिये ॥ ४ ॥
 
-</details>
 </details>
 </details>
 
@@ -154,5 +177,17 @@ Give me your grace and bring me to your ankleted lotus feet:
 ताम् अऩुष्टिक्कप् पोम् प्रबत्ति इन्निलैयिल् उबायमागिऱदु ऎऩ्बदै नमक्कुत् तॆळिविप्पदऱ्कागवे ऎम्बॆरुमाऩैप् पलगाल् अन्द उबायत्तै अरुळ वेण्डुम् ऎऩ्गिऱार्। नामसङ्गीर्त्तनादिगळ् ऎम्बॆरुमाऩै उबाय स्ताऩत्तिले निऱुत्तुमवै यागा। अवऱ्ऱिऩ् स्वरूबत्तै सोदित्तबोदु अदु तॆळियप् पॆऱविल्लैये। आग अवै उबायमागावे ऎऩ्ऱु प्रबत्ति स्वरूबत्तै सोदिप्पदिले आऴ्वारुक्कु नोक्कॆऩ्ऱु तॆळिग।  
 वाळि अम्बु। पॊऴिन्द सिलैया ऎऩ्ऱु इरामबिराऩैच् चॊऩ्ऩदागक् कॊण्डु तिरुमामगळ् केळ्वा ऎऩ्ऱविडत्तिल् भर्तारं परिषस्वजे पर्दारम् परिषस्वजे ऎऩ उदाहरिप्पर्। इरामबिराऩ्, वरलाऱु मेऱ्पाट्टिलुमुळदु। असुरर् ऎऩ्गिऱ सॊल्लुक्केऱ्प उबेन्द्रावदारत्तिल् - मालि सुमालि माल्यवाऩ् मुदलाऩारोडु पोर् पुरिन्ददु पॊरुन्दुम् इङ्गु। अरक्कर् असुर सादियरल्लरागिलुम् ऒरे तॊऴिलुडैयरॆऩ्ऱु करुदि अव्वाऱु कूऱिऩदाम्। नञ्जीयरुरैयिलुम् इरामबिराऩ् ऎऩ्ऩविल्लै। तेवासुरर्गळ् ऎऩ्ऱु ऒरे पदमाक्कि" तेवर्गळुम् असुरर्गळुम् ऎऩ्ऱुम्, तेवांसराऩ असुरर्गळ् ऎऩ्ऱुम् प्रह्लादादिगळैप् पोले पक्तर्गळाऩ असुरर्गळैक् कॊळ्वदु स्वरस मागादॆऩ्ऱु तेवा ऎऩ्ऱु विळिच्चॊल्लागक् कॊण्डऩर्। पूवार् कऴल्गळ्। निरदिसय पोक्यमाऩ तिरुवडिगळै ऎऩ्ऱ आगरत्तिऱ् किणङ्ग आर्दल् - पॊरुन्दलाय् पूवार् - पूवोडु पॊरुन्दिय, अदऱ्कॊप्पाऩ तिरुवडिगळॆऩ उरैक्कलाम्। पुणराय् - कल्प्पिक्क वेणुम्। अल्लदु इणङ्ग वेणुम्। इलगुवाऩ उबायत्तिऱ्के नाऩ् अर्हऩॆऩ्ऱु कॊळ्ळवेणुम्। (४)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति! उलक-लोकवन्नु, आ आ ऎन्नादु अय्यो ! अय्यो ! ऎन्नदॆ, अलैक्कु-पीडिसुवन्तह, अशुर‌-राक्षसर, वाणाळमेल्- प्राणगळ मेलॆ, तीवादाळि- अग्नि मुखवाद बाणगळन्नु, मत्तॆ- मळॆयन्तॆ, प्रोटिन्न-वर्षिसुव, शिया-धनुस्सुळ्ळवने !, तिरुमा मक-श्री महालक्ष्मि देविगॆ केळ्ता अनुरूपनायकने!, तेवा- दिव्यतेजोनिधिये !, शुरर्‌ळ - देवतॆगळू, मुनि - ऋुषिगळू, कर्ण-समूहगळागि एरुमुम्-आदरिसुव, तिरुवे डत्तानॆ- श्री वेटाद्रिगॆ स्वामियादवने!, वू आर्- पुष्पगळिन्द भरितवाद, कल्क(निन्न) पादगळन्नु, अरुविनैर्ये-महापापवुळ्ळ नानु, पॊरुन्नु मा-सेरुवप्रकारवन्नु, पुणराय (ननगॆ) बोधिसु, 
+निष्कार न्यान्नशंसनसुरकुलगर्णा हन्नु मेवाग्नि व र्बार्व्रस्तु कार्ङ्गं ननु वहसि हरे! श्रीपते! देवदेव । सूरीक्षॆ र्मनिरपि महिततले वेटाद्रि सुमाळि वर्षः पूर्ण० पदाब्बं तव गमय च मां पापिनं 
+15 
+तत्कटा! 8 ॥ 
+114 
+षष्ठ शतक,
+
+ता॥ लोकवन्नॆल्ला पीडिसुव राक्षसर प्राणापहरणक्कागि तीव्र बाणवर्षवम्माडुव शार्ङ्गधारिये!, लक्ष्मीवल्लभने !, दिव्यतेजो मूर्तिये!, देवमुनिगणार्चितवाद श्री वेटाद्रिगॆ स्वामियाद वने !, पुष्पभरितवाद (सर्वाराधितवाद) निन्न पादगळन्नु महा पापियाद नानु सेरुव प्रकारवन्नु ननगॆ बोधिसु.
 </details>
 </details>

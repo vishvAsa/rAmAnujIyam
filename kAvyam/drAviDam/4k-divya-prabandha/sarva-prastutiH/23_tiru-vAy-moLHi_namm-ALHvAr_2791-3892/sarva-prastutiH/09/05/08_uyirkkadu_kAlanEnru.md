@@ -35,6 +35,23 @@ Is this how you repay me? Is this good?”
 
 कोगिलॆमरिगळे\! निमगॆ चिक्क वयस्सिनिन्दले नानु मॊसरन्नु हळॆय अन्नदॊडनॆ कलॆसि, क्षीरान्नवन्नू तन्दुकॊट्टु निमगॆ माताडुमदन्नु कलिसिद उपकारक्कॆ प्रतियागि नीम ननगॆ ऒळ्ळॆय सम्पत्तन्नु अनुभविसुवन्तॆ माडिबिट्टिरि. कृष्णन श्रीनामगळन्नु निमगॆ कलिसिद्देनो निज. आदरॆ ईग अमगळन्नु नीम मधुरवागि हेळि, नन्नन्नु कॊन्दुबिट्टिरि. नानू ईगागले अवन नॆन पल्ले इद्दु दुःखपडुत्तिद्देनॆ. अवन नॆनपन्नु इन्नू हॆच्चागुवन्तॆ माडिद नीम गुणवन्तरे\! ऎन्दु व्यङ्ग्यमाडुत्ताळॆ नायकियाद आऴ्वाररु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+यूयं कोकिलबालकाः ! किमु हरेः कृष्णस्य नामानि ता- न्यव हन्त ! विघोष्य जीवितहराः ? किं प्रार्थनं मे वृथा । युष्माकं दधिदुग्धमिश्रमहमेवान्नं समयखिलां सूक्तीनां सरणिं च शिक्षितवतीत्येवं किमेतत्फलम् ॥  
+२२२  
+सहस्वगाथारत्नावली |
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Ye, young Koel-birds, I did entreat you not to utter  
+The name of Kaṇṇaṉ and put me in a flutter,  
+And yet, His name You spell and me You do slaughter;  
+Well, this is how you return my kindness, you I did feed  
+With curd and rice, cold and cooked with milk, I did also teach  
+How to utter the Lord’s name; how nice of you indeed!
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३७२४ - ०८</summary>
@@ -60,7 +77,7 @@ Is this how you repay me? Is this good?”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
 
@@ -78,6 +95,7 @@ Is this how you repay me? Is this good?”
 [^5_9_2]: कोपोक्तेः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
 
@@ -85,7 +103,6 @@ Is this how you repay me? Is this good?”
 
 + हे कोयल के बच्चों ! 'मेरे प्राण का वह काल है' यह तुम से प्रार्थना करने पर भी तुम लोग, श्रीकृष्ण के नामों को ही बोल-बोलकर मेरा नाश कर दिये । दही-भात के साथ-साथ दूध-भात आदि देकर शुभ नामों का अभ्यास कराने के वदले में तुम लोग मुझे अच्छा पदार्थ खिला रहे हो; तुम तो बड़े सुन्दर स्वभाव वाले हो गये । (यहाँ नायिका कोयल के बच्चों को उलाहना दे रही हैं ) ॥ ८ ॥
 
-</details>
 </details>
 </details>
 
@@ -129,5 +146,20 @@ Is this how you repay me? Is this good?”
 पण्बु उडैयीर् - नऩ्ऱि मुदलिय नऱ्कुणङ् गळैयॆल्लाम् सिऱप्पाग उडैयीराऩीर्।  
 कण्णऩ् नामम् सिल कालत्तिल् वेण्डुमॆऩ्ऱु कऱ्पित्तेऩ्। अदऱ्कागप् पगलिल् तयिर्गलन्द नल्ल पलऩळिक्कुम् पऴञ् जोऱुम् इरविल् पाऱ्सोऱुम् विडामल् अळित्तु वळर्त्तेऩ्। इप्पडि पिदावुम् मादावुमाऩेऩ्। इप्पोदु ऎऩदु तुर्दसैयिल् अन्द नामम् म्रुत्युवायिरुप्पदैत् तॆरिवित्तेऩ्। नीङ्गळे कुऴऱामल् ऎऩक्कु अऩुगूलम् सॆय्यवेण्डियिरुक्क नाऩे उङ्गळै, पॆरुमाळ् समुत्रराजऩैच् चरणम् पुगुन्ददु पोल् वेण्डिक्कॊण्डेऩ्। इदऱ्कॆल्लाम् ऎऩक्कु नऱ्पलऩ् अळित्तीर्। ऎऩ्ऩवॆऩिल्-ऎऩ्ऩै इप्पडि कुऴऱिक् कॊऩ्ऱीर्गळे। उङ्गळ् पण्बुक्कु ईडुण्डो? नाऩ् मादावुम् पिदावुम् कुरुवुम् सरणागदैयायुमिरुक्क नीङ्गळ् काप्पदऱ्कु माऱाग हिंसिक्किऱीर्गळे मात्रुहत्ति, पित्रुहत्ति, कुरुहत्ति, सरणागदहत्ति, क्रुदक्कदै ऎल्लाम् सेरुवदाल् इदु नल्ल पण्बॆऩ्ऱबडि। पऴञ्जोऱु, पऴैयसोऱु, पल पऴङ्गळ् कलन्द इऩिय सोऱुमाम्। याऩ् ऎऩ्ऱसॊल् अवऱ्ऱोडु तऩक्कुळ्ळ सम्बन्दङ्गळैयॆल्लाम् कुऱिक्क।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति र्या-नानु, अदु-अदु, उयि‌क्कु-प्राणनिगॆ, काल ऎनु-मनॆन्दु, उम्म-निम्मन्नु, इरन्नॆन्नु - प्रार्थिसिद ननगॆ कुयिल् पैदल् काळ्- कोकिल शिशुगळे!, नीर-नीवु, कर्ण्ण-कृष्णन, नामन - नामधेयगळन्ने, कुटि - अव्यक्तमधुरवागि हेळि, कॊनीर्-कॊन्दुबिट्टरि तयिर्-मॊसरु, पम्-हण्णु, शोलाडु अन्नदॊडनॆ पालडिशिलुम् तन्नु-क्षीरान्नवन्नू तन्दु कॊट्टु, कॊल्- निमगॆ मातुगळन्नू, परिचय - कलिसिद उपकारक्कॆ प्रतियागि, नल्कवळ-ऒळ्ळॆ समृत्तन्नु, ऊट्टि नीर् - ननगॆ नीवु अनुभविसु वन्तॆ माडिदिरि. पण्णु उडैयारे- नीवु ऒळ्ळॆ शीलवुळ्ळवरल्लवे! 
+अ 
+( सगर ॥ - 
+पञ्चम दशक.
+
+ता॥ कोकिल शिशुगळे 1 “नन्न प्राणनिगॆ अदु यमसदृशवागिरु वुदु”-ऎन्दु नानु प्रार्थिसिदाग्यू नीवु कृष्णन मधुरवाद नाम धेयगळन्न हेळि नन्न प्राणवन्नु कॊन्दुबिट्टरि. मॊसरु हण्णु गळॊडनॆ निमगॆ क्षीरान्नवन्नू तन्दु कॊट्टु निमगॆ मातुगळन्नू कलिसिद उपकारक्कॆ प्रतियागि ऒळ्ळॆ समृत्तन्नु ननगॆ उण्टुमाडिदिरि. नीवु सुशीलरल्लवे !
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+In her present state of desolation, the Nāyakī is in no mood to listen to the Lord’s name being chanted by any one and much less, her own pet birds, particularly, the name of Lord Kṛṣṇa. The Nāyakī reared up the birds with curd, rice and milk and taught them also how to utter the Lord’s names, Rāma, Kṛṣṇa and so on. A little while ago, the Nāyakī had asked these birds not to utter the name of kṛṣṇa, so dear to her and yet, very bitter in her present state. The name of Rāma, the elixir of life, the Redeemer of even the dead was, however, permitted by her, as it would help to sustain her and pull through. The birds, however, pronounced only Kṛṣṇa’s name, with a vengeance, the Nāyakī could hardly make out and it is this that she calls massacre, pure and simple. The Nāyakī naturally feels vexed that these birds, on whom she had lavished a lot of affection and attention, should now do her a bad turn.
 </details>
 </details>

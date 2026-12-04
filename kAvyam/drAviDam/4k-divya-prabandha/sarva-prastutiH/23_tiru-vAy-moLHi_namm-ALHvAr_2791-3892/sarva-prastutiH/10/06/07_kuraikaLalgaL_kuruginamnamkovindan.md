@@ -37,6 +37,20 @@ The fragrance of the thulasi on his lotus feet spreads everywhere.
 
 "ओ मनवे\! नूपुर, कडॆग मुन्तादुवन्नु दरिसिद्दरिन्द शब्दमाडुव पादगळन्नु नाम आश्रयिसिदम. इदु मनद अनुभवमात्रदल्लि, निजवागियू अवनु नन्नशरीरदल्लू प्रवेशिसिद्दा नॆ. अवनॊब्बने अल्लदे, अवन परिजनरॊडनॆयू, ऎल्ल महर्षिगळॊडनॆयू बन्दुनिन्तिद्दानॆ. (अव निरुमदु ननगॆ हेगॆतिळियितु\!) अवनु धरिसिरुव तुळिसीमालॆय हागू पुष्टगळ परिमळम नन्नॊळगॆ व्यापिसिदॆ. नम्मगोविन्दनु नन्न मनस्सन्ने तन्न वासस्थानवन्नागि माडिकॊण्डनु. दक्षिण देशक्के तिलकप्रायवागिरुवन्था बॆट्टगळसालो ऎम्बन्तिरुव ऎत्तरद मनॆगळिरुव तिरुवाट्टारि नल्लिनॆलॆसिरुवस्वामियुनन्नल्लिईगबन्दुनॆलॆसिद्दानॆ.ऎन्नुत्तारॆआऴ्वाररु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+दिव्यं भूषण भूषितं पदयुगं सन्त्य धन्या वयं ! गोविल्लो हृदि सन्ततं वसति पाथोधिपरावृते । देशी दक्षिणदिगृ वे७ तिलकप्रायेत्र वाटार्-पुरे दिव्य रत्नमये७स्य पादतुळसी में सुगन्नावहा ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+The valorous feet I did attain of Kovintaṉ Who has His abode  
+In me, the sweet aroma does thus my body exude  
+Of the tuḷaci, with fragrance intense, at the lotus feet of the Lord  
+In Tiruvāṭṭāṟu, the crest jewel of the South, with Castles tall,  
+Surrounded by the Sea whose waves in numbers swell.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८४४ - ०७</summary>
@@ -62,7 +76,7 @@ The fragrance of the thulasi on his lotus feet spreads everywhere.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
 
@@ -82,6 +96,7 @@ The fragrance of the thulasi on his lotus feet spreads everywhere.
 कुसुम-चरणयोर् उपरि - छवि-शैत्य-परिमलवतोश् चरणयोर् उपरि अधिक-परिमलवती श्रीतुलसी । देहे स्थित्वा परिमलयति — मम देहो निरन्तरं परिमल-समूहवत्-सुगन्धि-तुलसी-परिमलवान् भवति । 'अन्यः पर एक उपायः को वा (स॰ ८.९.१०)' इति 'सख्या उक्ता परिमल-शालि-तुलसी-कुसुमं परिमलयति(स॰ ४.४.३)' इति मात्रा चोक्तम्, इदानीं स्ववाचा वक्तुं योग्यं जातम् । देहे स्थित्वा परिमलयति — मम वार्ता ज्ञातव्या चेन् मम देहम् आघ्राय नावलोकयथ किम् ? ॥ ७ ॥
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
 
@@ -90,7 +105,6 @@ The fragrance of the thulasi on his lotus feet spreads everywhere.
 
 + हम नूपुर-ध्वनि युक्त श्रीचरणों को प्राप्त कर चुके हैं, गोविन्द ने हमारे हृदय को घर बना लिया है । अत्यधिक तरङ्गों से युक्त सागर से परिवेष्टित, दक्षिण देश के तिलक सदृश, तथा पर्वत के समान ऊँचे भवनों से सुशोभित तिरुवाट्टार दिव्यदेश के स्वामी भगवान् के पादारविन्दों में समर्पित सर्वगन्ध-समन्वित सुगन्धित तुलसी मेरे देह में स्थिर होकर ( सब ओर ) सुवासित कर रही है । (स्वामी हृदय में प्रविष्ट हैं, अतः उनके श्रीविग्रह की तुलसी आल्वार के शरीर को सुवासित कर रही है ) ॥ ७ ॥
 
-</details>
 </details>
 </details>
 
@@ -133,5 +147,21 @@ The fragrance of the thulasi on his lotus feet spreads everywhere.
 आऴ्वारुडैयदु।  
 -
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र। कुरै-शब्द माडुव कूल्‌ कळ् - (वीरगॊलुसुळ्ळ) पाद गळन्नु, कुकिन-आश्रयिसिदॆवु. नम् गोविर्न्द नमगॆ भवनाद गोविन्दनु, कुडिकॊण्णा-नम्म मनस्सन्नु वासस्थानवागि माडि कॊण्डनु, तिरैकुुवु-अलॆगळु तुम्बि इरुव, कडल्- समुद्रदिन्द पुडैशू-पार्श्वगळल्लि परिवृतवाद, तन्नाट्टु-दक्षिणदेशक्कॆ, तिलद मन्न-तिलकदन्तॆ इरुव, वरै कुवु - पर्वतगळन्तॆ तुम्बि इरुव, मणिमाड-रत्नमय सौधगळुळ्ळ, वाट्टार्हा-तिरुवाल्वा दिव्य क्षेत्रदल्लि वासमाडुव स्वामिय, मलर् अडिमेल्-तावरॆहूविनन्तॆ 
+564 
+दशम शतक. 
+इरुव पादगळ मेलॆ, विरैक्कुवु - परिमळभरितवाद, नम् तुळवम्-सुगन्धियाद तुळसियु, मॆय् निन्नु-नन्न शरीरदल्लि स्थिरवागि 
+निन्तु, कम्-परिमळिसुत्तिदॆ.
+
+ता॥ भगवन्नन वीरगॊलुसुळ्ळ पादगळन्नु आश्रयिसिदॆवु. नम्म गोविद्दनु नम्म मनस्सन्नु वासस्थानवागि माडिकॊण्डनु, समुद्रपरिवृतवागि दक्षिण देशक्कॆ तिलकप्रायवागि मणिमय सौध गळुळ्ळ तिरुवाट्टा दिव्य क्षेत्रदल्लि वासमाडुव स्वामिय पादाम्बुज गळ मेलॆ इद्द सुगन्धियाद तुळसियु नन्न शरीरदल्लि निन्तु परिमळिसुत्तिदॆ.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+In the preceding song, the Āḻvār said that he had attained the Lord’s valorous feet and now he repeats it authoritatively, adducing the evidence to prove his statement. The Āḻvār’s body smells sweet, exuding the fragrance of tuḻaci and this would be possible only if he came in close contact with the Lord at whose lotus feet there is the tuḻaci, with its profusion of perfume c.f. VIII-9-10, where the Parāṅkuśa Nāyakī’s (Āḻvār transformed figuratively into a female lover) mate conclusively proves to the elders around, the union of the Nāyakī with the Lord, enshrined in Kuṭṭanāṭṭu Tiruppuliyūr, from the fragrance of tuḷaci emanating from her body.
 </details>
 </details>

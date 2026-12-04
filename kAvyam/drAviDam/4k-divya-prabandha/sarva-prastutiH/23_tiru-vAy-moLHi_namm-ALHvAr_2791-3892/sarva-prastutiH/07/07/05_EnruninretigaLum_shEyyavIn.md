@@ -36,6 +36,21 @@ O mothers! I don’t know where I can go to survive.”
 
 ऒन्दू उपायवन्नु नानरियॆनु).
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+ज्योतिर्मयी किमिह विद्युदियं सुशुभ्रा मुक्तावली किमयमस्ति ममासुहन्त्री ! मन्दस्मितं गिरिभृतस्तदिदं प्रभोर्मे  
+प्राणान् दहत्यहह मे न गतिर्जनन्यः ! ||
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+I just don’t know whether it is the lightning white  
+That stays and reveals the radiance red or pearls white,  
+In a cluster that does my life torment; well, these smiles  
+Of the Lord, Who lifted mount (Govardhan [Govardhana]) aloft, do scorch my soul,  
+Oh, Elders, see I can’t how I can survive at all.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३५२३ - ०५</summary>
@@ -66,7 +81,7 @@ O mothers! I don’t know where I can go to survive.”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
 
@@ -84,13 +99,13 @@ O mothers! I don’t know where I can go to survive.”
 [[P138]]
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
 
 भावार्थ — 'सर्वेश्वर के अधर में हमारे रहते हुए ये भौंहें पहले पहुँच गई" यह विचार कर नायक का मन्दहास मुझे व्यथित कर रहा है; यह भाव प्रस्तुत गाथा से व्यक्त किया जा रहा है ।
 
 + हे माताओं ! सदा स्थिर रहकर ही प्रकाशमान रक्त कान्ति को उत्पन्न करने वाली क्या यह उज्ज्वल बिजली है ? अथवा मेरे प्राणों को बाधा पहुँचाने वाली मोती के समान दन्तपंक्ति है ? यह मैं नहीं जान रही हूँ । श्रीगोवर्धन पर्वत को उठाने वाले महोपकारक श्यामसुन्दर की यह मन्द मुस्कान मेरे प्राण को व्यथित कर रही है । मैं इस पीडा को दूर करने लायक एक भी स्थान नहीं देख रही हूँ ॥ ५ ॥
-</details>
 </details>
 </details>
 
@@ -134,5 +149,25 @@ O mothers! I don’t know where I can go to survive.”
 वॆळुत्त मिऩ्ऩल् सिवन्द ऒळियै ऎप्पोदुम् ऎऴुवित्तु ऎप्पोदुम् विडामल् तोऩ्ऱिऩ वण्णमिरुक्किऱदो ऎऩ्ऱु पार्क्किऱेऩ्। सिवन्द ऒळियै विट्टुत् तऩिये पार्क्कुम् पोदु मुत्तु वरिसै पोल् वॆगु अऴगायुळ्ळदु। आऩाल् ऎऩ् आत्मावै नलिगिऱदु। मिऩ्ऩुम् मुत्तुम् ऎदऱ्कु नलियुम्? ऎऩवे कुऩ्ऱत्तै अऩायासमाग ऎडुत्तुक् कविऴ्त्तु निऩ्ऱु कॊण्डु तऩ् वल्लमैयैयुम्, इन्दिरऩिऩ् कर्वबङ्गत्तैयुम्, कोबिगळिऩ् कळिप्पैयुम् कण्डु कण्णऩ् सॆय्द तिरुमुऱुवले इदु ऎऩ्ऱु तॆरिन्दु कॊण्डेऩ्। तप्प मुडियामे तविक्किऱेऩ् अऩ्ऩैमीर् ऎऩ्ऱबडि।  
 सॆय्य। तिरुप्पवळत्तिऩ् ऒळि मुऩ्ऩुम् तिरुमुगत्तिऩ् वॆण्मै उळ्ळुम् काणप् पडुम्बोदु वॆण्मिऩ् सॆय्य सुडरै ईऩ्ऱदागत् तोऩ्ऱिऱ्ऱु। अक्ऩि अडियिल् वॆळुत्तु मऩैयिल् सिवप्पागक् कॊऴुन्दु विडुम्। सिवप्पै विलक्कित् तऩियागक् कण्डाल् मुत्तागवे काण्गिऱदु। इदु आवियैयडुगिऩ्ऱदे आगैयाल् इदु मुत्तुमऩ्ऱु मिऩ्ऩुमऩ्ऱु, मुऱुवले। मिऩ्ऩुक्कॊल्। मिऩ् कॊल्। सन्दियिल् उगरम् इडैयिल्। ऎऩ् आवियडुम्; ऎऩदावियडुम् ऎऩ्ऱु इरुदरमुळ्ळदु। मुदलिल् आवि आत्मा, मेले आवि प्राणऩ् ऎऩ्ऱु आगरत्तिल् उरै। इप्पासुरत्तिल् आगरवाक्यङ्गळ् अप्पडिये मुऴुमैयुम् नञ्जीयरुरैयिल्। मेऱ्पासुरत्तिलुम् मऱ्ऱ पल विडङ्गळिलुङ्गूड इङ्ङऩम् काणलाम्। … (५)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र। ऎनु ऎन्दिगू, निने- स्थिरवागि निन्तु तिकम्- प्रकाशि सुव, शॆय्य-कॆम्पुबण्णवुळ्ळदुदागि, र्ई-उण्टागुव, शडर्-तेजस्सुळ्ळ वॆण् (वॆल्)-बिळि, मिन्नु कॊल्. मिञ्चो ? अनि-अथवा, र्ऎ आवि- नन्न प्राणवन्नु, अडु-हिंसिसुव, अणि-अलङ्कारवागि रचिसल्पट्ट, मुत्तम् कॊलो-मुत्तुग, अतिर्ये-तिळियॆनु. कुन- गोवर्धन पर्वतवन्नु, ऎडुत्त-ऎत्ति गोपगोपी जनरन्नु रक्षिसिद पिरा- उपकारकनाद स्वामिय, मुवल् - मल्ल हासवु, ऎनदु आवि-नन्न आत्मवस्तुवन्नु, अडु दहिसुत्तिदॆ. अमार्-जननि यरे, ऎनक्कु ननगॆ, उ‍वु इडमे-उद्बविसुव स्थानवन्नु, ऒनुम् अतिकिनिर्ले-ऒन्दन्नू तिळियॆनु 
+( स-ग-र । - 
+सप्तम दशक. 
+ज्योतिर्मया किमिह विद्युदियं सुशुभा 
+मुक्तावळे किमियम 
+ममासुह । 
+मनस्मितं गिरिकृतस्तदिदं प्रभोर्म 
+प्रार्णा दहत्यहह ! मे न गतिर्जनन्य! ॥ 
+209
+
+ता॥ शाश्वतवागि निन्तु प्रकाशिसुव तेजस्सुळ्ळ मिञ्चो अथवा नन्न प्राणवन्नु हिंसिसुव अलङ्कारवागि रचितवाद मुत्तुगळो ? अरियॆनु. गोवर्धनोद्धरणवं माडिद स्वामिय मन्द्रहासवु नन्न आत्मवस्तुवन्नु वहिसुत्तिदॆ. जननियरे ! नन्न उजीवन स्थान वन्नु ऒन्दन्नू तिळियॆनु.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+The Lord’s smiles are likened to the lightning, with this difference that unlike lightning which is seem during a split second, the lightning smiles of the lord stay on and reveal the radiance of His red lips on which they keep dancing. The smiles are also likened to white pearls. The Āḻvār seems to have currently on view the smiles on Lord Kṛṣṇa’s lips when He was holding Mount Govardhana aloft. But then, there a whole township took shelter but poor Nāyakī cannot find a single spot where she can take shelter and escape from the current oppression. Speaking about the Lord’s smiles, Śrī Nampiḷḷai admirably elucidates that they dance on His lips and are thus virtually at the entrance of the lips; they should, as such, have been dealt with first and the lips thereafter. The smiles, therefore, oppress the Nāyakī, now, resenting, as it were, their relegation from the natural order.
 </details>
 </details>

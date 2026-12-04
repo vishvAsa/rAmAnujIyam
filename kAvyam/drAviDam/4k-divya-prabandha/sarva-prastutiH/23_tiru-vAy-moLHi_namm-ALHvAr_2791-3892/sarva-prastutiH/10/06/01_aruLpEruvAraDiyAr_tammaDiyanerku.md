@@ -35,6 +35,24 @@ Worship the feet of the lord of Thiruvāṭṭaṛu.
 
 स्वामियकृपॆयन्नु पडॆयुमदे तमगॆ उचितवादधर्म ऎन्दु अवन दासनागिरुमद रल्लिये आसॆयुळ्ळवरिगॆ दासनागिरुव ननगॆ, (दासरदासनागिरुव) सुदर्शनचक्रवन्नु धरिसिरु मदे तन्नस्वरूपक्कॆ भूषण ऎम्ब धर्ममळ्ळ स्वामियु वैकुण्ठक्कॆ करॆदुकॊण्डु होगि, तन्न पाद गळन्नु अनुभविसुमदॆम्ब ऐश्वर्यवन्नु कॊडुमदक्कॆ सिद्धनागिद्दानॆ. अज्ञानवन्नु मत्तॆमत्तॆ बॆळॆसुव ई विस्तारवाद संसारदल्लि जनिसुमदु इन्नु ननगॆबेड. ननगॆ अधीनवागिद्दु नानु हेळिदन्तॆ माडुव नन्न मनस्से\! नीनू स्वामिय अर्चारूपद विषयदल्लि निनगिरुव अज्ञानवन्नु बिट्टुबिडु. नम्मन्नु वैकुण्ठक्कॆ करॆदॊय्यलु तिरुवाट्टारिनल्लि अवनु नॆलॆसिद्दानॆ. नीनु अवन दिव्यपादगळिगॆ नमस्करिसि, आ सुखवन्नु अनुभविसि नोडु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+विशालवाद  
+कारुण्याश्रयभक्तवरसरणेर्दासस्य मे श्रीहरि शकि स्वां करुणां प्रदर्शयति च स्वाभीष्ट रीत्या मम । नाहं जन्म तु कामये७त्र विपुले मोहावहे भूतले ! भां सन्यज मानसाद्य चपल! प्राव वाट्टार्-  
+प्रभुम् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+The Lord, Who does the discus wield, graciously insists  
+On salving me, the vassal of His devotees, who on His grace subsist;  
+He would want me to order Him about! I shan’t desire  
+Birth in this land of dark nescience any more,  
+The feet of the Lord at Tiruvāṭṭāṟu, do adore  
+And yield not, Oh, fickle mind, to the thought, that allures,  
+Of enjoying the Supreme Lord, right from here.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८३८ - ०१</summary>
@@ -60,7 +78,7 @@ Worship the feet of the lord of Thiruvāṭṭaṛu.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
 
@@ -105,6 +123,7 @@ Worship the feet of the lord of Thiruvāṭṭaṛu.
 इति विरोधी-निवृत्तौ गन्तव्यं मार्गं सर्वं गत्वा, 'अयं परमपद-गामी मार्गः, अयं तिरुवारन्विलै-गामी मार्गः' इत्य् उक्तौ 'प्राप्य-वस्तू अत्र आगत्य उपगतं चेत् इतः परम् अत्र दास्य-करणं न अलम् किम् ?' इति भ्रान्तिः एका ऽस्ति तां त्यक्तुं विचारय । मुग्ध-मनः - भव्य-मनः । 'उद्देश्य-वस्तु सन्निहितम्' इति इदम् एव अवलोकयसि, वयम् अपि न अवलोकनीयाः किम् ? । वाट्टार्-स्वामिनश् चरणौ प्रणम - अस्मद्-हित-कामनया आगत्य तिष्ठतः तस्य मार्गेण गत्वा तम् अनुभवितुं विचारय । अभिमत-दिव्य-देशेषु आगत्य स्थितिः अपि अस्मान् ततः परं प्रापयितुं भवति, त्वम् अपि तस्य इच्छाम् अनुसृत्य गन्तुं विचारय । चरणौ प्रणम - चरणयोः प्रणामो नाम - द्वौ राज्य-निवर्तनं किल ॥ १ ॥
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
 
@@ -117,7 +136,6 @@ Worship the feet of the lord of Thiruvāṭṭaṛu.
 
 परन्तु अब हम अज्ञानप्रद इस भूमि में जन्म लेने का विचार छोड़कर प्रभु के धाम जाने का निश्चय कर चुके हैं, अत: तुम भी संसार में रहते हुए भगवद्गुणानुभब करने का भ्रम छोड़ दो, तथा तिरुवा- ट्टार स्वामी की इच्छा का अनुसरण करते हुए यहाँ से जाने का विचार करो ) ॥ १ ॥
 
-</details>
 </details>
 </details>
 
@@ -169,5 +187,87 @@ Worship the feet of the lord of Thiruvāṭṭaṛu.
 आऴ्वार् इङ्गु अरुळ्बुरिवारडियार् तम् अडियऩेऱ्कु ऎऩ्ऱरुळिच् चॆय्ददु ऒव्वॊरु श्री वैष्णवरिडमुम् अप्पोदिरुन्ददु। पॊलिग।  
 इऩि। मुऩ्बु, 'वाऩुयिरिऩ्ब मॆय्दिलॆऩ् मऱ्ऱै नरगमॆय्दिलॆऩ्' ऎऩ्ऱु निऩैत्तिरुन्ददॊरु प्रममुण्डु इप्पोदु अदु तविर्त्तेऩ्। अप्पोदु श्री वैष्णव सहवासत्तिऱ्कु उडलागैयिलुम् उगन्दरुळिऩ निलङ्गळिलिरुप्पिलुम् आदरम् मिक्किरुन्ददु। इप्पोदु प्रक्रुदि वच्यऩागैयुम् अदऩालाऩ संसार स्वबावत्तैयुम् आरायुम्बोदु विडत्तुणिन्देऩ् ऎऩ्ऱु ईट्टिले इदऩ् विरिवु। मरुळ्। आऴ्वार् नॆञ्जुक्कु मरुळ् विषयप्रावण्यत्तिऱ्कु मूलमाऩ अञ्ञाऩमऩ्ऱु। अर्च्चासङ्गमे ऎऩ्ऱु कीऴे कूऱिऩदु काण्ग।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र॥ अरुळ् तन्न अनुग्रहवन्नु, पॆटुवार्-हॊन्दलु योग्य राद, अडियार् तम्-भक्तरिगॆ, अडियने - दासभूतनाद ननगॆ, आर्या - चक्रपाणियाद स्वामियु, अरु-महोपकारवन्नु तरुर्वा-माडुववनागि, अमै किर्न्हा (तन्न महिमॆगॆ) अनुरूपवुळ्ळव नागिद्दानॆ. अदु-आ उपकारवु, नमदुविदिवकैये - नम्म इष्ट प्रकार नम्म आज्ञानुसारवागिरुवुदु. (आदुदरिन्द) इरुळितरु- अज्ञानान्धकारवु हरडिकॊण्डिरुव, मा इलत्तु भूमियल्लि, इनि अवन अनुग्रहवं पडॆदमेलॆ, पिवि-जन्मवन्नू, र्यावे नानु अपेक्षिसुवुदिल्ल. मडनॆ चपलवाद मनस्से। मरुळ्अज्ञानवन्नु, नी ऒण्णि-नीनु बिडु. वाटार्हा-तिरुवा ब्याण ऎम्ब दिव्यक्षेत्रद स्वामिय, आडि-पादगळन्नु, वण- नमस्करिसु.
+
+ता॥ चक्रपाणियाद स्वामियु तन्न भक्तरिगॆ दासभूतनाद ननगॆ महोपकारवन्नु माडुववनागि तन्न महिमॆगॆ तक्कन्तॆ इदानॆ. आ उपकारवु नम्म इष्टानुसारवागिरुवुदु, आदुदरिन्द अज्ञाना वृतवाद ई भूमियल्लि अवन अनुग्रहवं पडॆदमेलॆ नानु जन्मवन्नु अपेक्षिसुवुदिल्ल. चपलवाद मनस्से ! अज्ञानवन्नु नीनु बिडु, तिरुवाट्टाद दिव्य क्षेत्रद स्वामिय पादगळन्नु नमस्करिसु,
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The Āḻvār cajoles his mind to revel, along with him, in the enjoyment of the Lord’s glorious trait of loving condescension, in the following terms:
+
+> “Don’t you see that the Lord is all agog to confer on me the supreme
+> bliss, and that too, at my dictation? Oh, what a trait and how
+> glorious! There is none over here with whom I can share my jubilation
+> over this wonderful trait of the Lord. Would you, therefore, come
+> along with me to the Eternal Land (Heaven) where we can appropriately
+> share this exulation with the exalted and enlightened denizens over
+> there? The Lord wants to get hold of me as firmly as He wields the
+> lovely discus. In other words, He shall give me up only if He gave up
+> the valiant discus. Actually, He sheds on me the aggregate of the love
+> He bears unto the discus and other exalted members of that holy band,
+> known as Eternal Heroes (Nitya Sūrīs). Well, do you know how this has
+> come about? Surely, I could not have been chosen as the recipient of
+> His super-abundant love and overwhelming grace, had I invoked His
+> grace directly instead of being the humble vassal that I am of the one
+> that stands last in the chain of His devotees”.
+
+The last sentence of the above monologue obviously reflects the theme already set out by the Āḻvār in VIII-10 and here then is the point of time at which that bears fruit. The Āḻvār’s mind was, however, quick to retort, saying “Well, You were, all the time, keenly awaiting the influx of the Lord’s grace and now that it is forthcoming, You are the blessed recipient thereof, all right. What then is the special feature, you are trying to import into it now?”
+
+And now is the turn of the Āḻvār to make the brilliant exposition, as follows:
+
+No doubt, God Himself is eager to grant salvation to the subjects, unsolicited, as becomes His high office (Godship) and yet, He chooses to see the soul spontaneously fly to Him for embracement. This is like the bridegroom, throbbing with love for his bride, waiting, all the same, till the bride herself did make the first movement and fly to him, the pleasure thus getting enhanced on both sides. This is precisely the meaning of God waiting and the soul moving towards Him. Mysterious indeed is the way of God in the exercise of His grace, and He suffers the creatures’ complacence in believing that they deserved the Lord’s grace by their own acts of merit. Lakṣmaṇa, who was all agog to render service unto Rāma and Sītā in every conceivable manner and followed them into exile, indicated to Rāma, just before the commencement of the exile, the inordinate longing on his (Lakṣmaṇa’s) part to serve the Divine Couple, in a concrete manner.
+
+He addressed Rāma thus:
+
+> “You shall with Your Videhan Spouse  
+> Recline upon the mountain’s brows;  
+> Be mine the toil, be mine to keep  
+> Watch over You both, awake or asleep”.
+
+When the three of them actually reached the forest, Lakṣmaṇa recollected that he was but Rāma’s vassal and had to do his bidding; Lakṣmaṇa, therefore, petitioned to Rāma to grant the necessary permission before he (Lakṣmaṇa) would stir into action. Even then, Rāma tried to keep Himself in the background and said:
+
+> “Let a spot he chosen, pleasant and pure Where waters gleam and trees
+> are fair”.
+
+This did not, however, satisfy Lakṣmaṇa, despite his pledge to render every kind of service (ahaṃ sarvam Kariṣyāmi) and he prayed unto Rama, ‘Kriyatāmiti mām vadha’:
+
+> “Select yourself some pleasant spot, Be mine the care to rear the
+> cot”.
+
+And now, the Āḻvār tells his mind,
+
+> “How amazing is this indeed! the Lord addresses me in such terms as
+> Lakṣmaṇa did unto Rāma and wants me to command Him and take service
+> from Him. He wants me to order Him to take me to Heaven and indicate
+> the elaborate arrangements to be made by Him *en route*, such as
+> setting up banners, buntings and festoons, holding over my head the
+> parasol, to the accompaniment of music from pipes and drums, the Lord
+> Himself leading the way, with torch in hand, proclaiming that I, His
+> Lord, was coming behind, heralded by the holy band of chanters of
+> Divya Prabandha and so on”.
+
+How the Lord hesitated to exercise His own will in the matter of taking the Āḻvār to Heaven without a specific directive from him, is succinctly brought out in Iṭu commentary which, for its sheer brilliance, deserves to be reproduced here, *in toto*. Nampiḷḷai puts it that his Master, Nañcīyar directly heard his Guru, Parāśara Bhaṭṭar, elucidate the point at issue, by expatiating on Śloka 42 of Aḷavandār’s ‘Stotra Ratna’ (hymnal gems) (Tathānujānantamudhāra vīkṣaṇaiḥ), as follows:
+
+Senāpathi is the Archangel and premier chamberlain to God. Dressed in his stately robes, he carries the fan (the sign and privilege of royalty) and holds the baton (symbol of authority). Vast indeed is the privilege he enjoys at the hands of the Lord; unbid, he can enter the private chambers where the Lord and His Divine Consorts are in the gay abandon of their love. The Lord would not take offence at His hoary Chamberlain’s sudden entry into His private chambers. On the other hand, He would even feel more delighted in bis company, relegating His sport with the Divine Consorts to a secondary place. Far from being embarrassed by the sudden entry of the Minister, without prior notice or summons, the Divine Consorts just suspend their free disport and are all attention from the throne which they share with the Lord. The Minister, who is by-no-means unaware of the delicate situation, tarries not longer than absolutely needed for the transaction of the State business and puts before the Lord, in as few and select terms as possible, proposals relating to the Cosmic administration, such as the transfers and appointments of Brahmās (the Demi-urges in charge of each Cosmic egg, comprising fourteen worlds) etc. The Lord at once signifies His approval of all such proposals unquestioningly, literally signing the sanctions with sweet looks. He would say, “Sire, as you have proposed, so be it”.
+
+As Bhaṭṭārya was expounding the profound secrets of God’s love unto His trusted lieutenants, as embodied in the śloka in question, he fell into praroxysms of joy, in the company of Kiṭāmpi-Āccāṉ (the bodyguard disciple of Śrī Rāmānujācārya) and others who were present in that assembly. Āccāṉ was Bhaṭṭārya’s co-student and so great indeed was their mutual affection that Iḷaiyāḻvāṉ, a disciple of Āccāṉ queried the Master as to how he happened to love and follow Bhaṭṭārya, much more than Bhaṭṭārya’s own disciples did.
+
+Āccāṉ replied:
+
+> “Son, you don't seem to be aware of what took place, the other day;
+> placing a book in Bhaṭṭārya’s hands, Śrī Rāmānuja led him before Lord
+> Raṅganātha and there, outside the Holy Bar, made him recite a Śloka;
+> looking round, Śrī Rāmānuja called upon all his disciples, assembled
+> there, to hold Bhaṭṭārya on a par with himself, and bestow on him love
+> and regard in an equal measure.”
+
+\(ii\) “*I shan’t desire birth in this land of darkness and nescience any more*”. Thus does the Āḻvār clarify his present stand to his mind which questioned him whether, in the light of the Lord’s subservient mood, he would go his own way and enjoy the Lord, right here, or yield to His wish and permit Him to lift him up to the heavenly abode. As a matter of fact, the Āḻvār’s mind was quite aware of the earlier attitude of the Āḻvār and his special fascination for the several pilgrim centres in this abode, where the Lord is manifest in His worshippable iconic Form, displaying, at each such centre, a particular aspect and special attribute to be meditated upon. The Āḻvār now impresses upon his mind that, while his love for these centres remains unabated, he nevertheless dreaded this soil, because of its corrupting influence on even that exalted band of Eternal Heroes (Nitya Sūrīs), if ever they came down here. Nay, the Earth’s contamination would extend even to their Chief. Well, did it spare even one of the eminence of Prahlāda? Further, although Nammāḻvār and the other Āḻvārs came into this world, at their own volition, for the redemption and uplift of mankind, as set forth in the Śloka: “Kritātiṣu narā Rājan......... Kalau iccanthi sambhavam” of Śrī Bhāgavada, yet he would not wish to stay in this abode any more, having already rendered the service expected of him, namely, singing these hymns, thereby rendering ‘Kali’ (the evil forces of the current yuga) ineffective.
+
+True, there was a time when the Āḻvār stuck fast to centres like Tiruvāraṉviḷai and would have voted for everlasting stay there in preference to going up to Heaven. But now, he has been completely disillusioned and will no longer like to walk on the double-edged razor that life is, in this material body made up of the five elements and in this land of dark nescience, with its endless potentialities for mischief and incalculable damage to his spiritual progress. If that were so, addressing his mind currently to adore the Lord, enshrined at Tiruvāṭṭāṟu would appear to be rather misleading but it is not so. The Lord has come to this centre only to expedite the Āḻvār’s ascent to Heaven and it, therefore, behoves the Āḻvār to cooperate with the Lord and facilitate His work. Adoration of the Lord, in this particular context, would, therefore, mean that the Āḻvār should fall in line with the Lord, whose presence in Tiruvāṭṭāṟu forms part of His project of lifting the Āḻvār up to the high Heavens.
 </details>
 </details>

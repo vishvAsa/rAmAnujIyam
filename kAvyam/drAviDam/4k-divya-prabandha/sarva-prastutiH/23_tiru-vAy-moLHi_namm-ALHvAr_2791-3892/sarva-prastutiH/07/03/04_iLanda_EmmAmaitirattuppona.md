@@ -37,6 +37,23 @@ I fell into his māyam. O mothers, what is the use of getting mad at me?”
 
 तायन्दिरे\! नीम नन्नन्नु ऎष्टु बारि केळिदरू सरि, नन्न निलुम निर्धार अदे ऎन्नुत्ताळॆ पराङ्कुशनायकि, “नीनु माडुमदु सूक्तवो अल्लवो?” ऎन्दु विचार माडबारदे ऎन्दु कोपिसिकॊळ्ळुत्तीरा? आ नन्न देवरु अपहरिसिकॊण्डु होद नन्न मै कान्तियन्नु मत्तॆ मरळि तरुवन्तॆ नन्न मनस्सन्ने अवनबळि कळिसिद्देनॆ. आदरॆ, आ मनस्सु नानु हेळिद कॆलसवन्नु माड दे, अवनबळि होगि, अल्ले निन्तुबिट्टिदॆ. अवन सौन्दर्यदल्लि लीनवागि अल्ले इन्नू सुत्तुत्तिदे”.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+चेतो मयमरज्ञमहह! सैरं ओ सां बं चित्रॆवाद्य किमु साध्यमिह मे म७ वेदः । उद्यद्वारिधिघोषराजिसदृशैरुद्याते श्रीहरे  
+राख्यपुरे तस्य जरिते मय्याग्रहां फलम् ? ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Ye, elders, that doyen, my mind, sallied forth to get me back  
+The lustre lost but there itself got badly stuck;  
+My mind, thus lost, who shall hence my companion be  
+And what shall I speak? can you indeed be angry with me,  
+Seeing me immersed in the wondrous Lord Who wields  
+The resounding conch and stays in Teṉtiruppēreyil, the standing seat  
+Of Nalvētam, reverberating all over like the roaring sea?
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३४७८ - ०४</summary>
@@ -67,7 +84,7 @@ I fell into his māyam. O mothers, what is the use of getting mad at me?”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
 
@@ -84,6 +101,7 @@ I fell into his māyam. O mothers, what is the use of getting mad at me?”
 [^3_4_3]: तालपत्रे कर्तनाशक्यत्वात् अपठनीयाक्षराणाम् उपरि ह्य् अनुस्वार-चिह्नं क्रियते, तेन तद् विहायाग्रे पठ्यते ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
 
@@ -93,7 +111,6 @@ I fell into his māyam. O mothers, what is the use of getting mad at me?”
 
 + हे माताओं ! खोई हुई मेरी कान्ति को लौटाने के लिये गया हुआ मन उधर ही रह गया; अब इससे आगे (मन के न रहने पर ) मैं किस का अवलम्बन लेकर किसके साथ कौन-सा वार्तालाप करू ? तरङ्गयुक्त समुद्र के गर्जन सदृश शब्दायमान श्रेष्ठ सामवेद की ध्वनि जहाँ पर सर्वत्र व्याप्त है उस सुन्दर तिरुप्पेरैं दिव्यदेश में अपनी महिमा को प्रकाशित करते हुए विराजमान, ध्वनियुक्त शंख को कर-कमल में धारण करने वाले, सर्वेश्वर की विचित्र चेष्टाओं में मैं निमग्न हो गयी हूँ। अब मुझ पर कोप करने से क्या लाभ होगा ? ॥ ४ ॥
 
-</details>
 </details>
 </details>
 
@@ -143,5 +160,25 @@ I fell into his māyam. O mothers, what is the use of getting mad at me?”
 ऎऩ् मॆलिवैप् पऱ्ऱियुम् मामैयिऴन्ददैप् पऱ्ऱियुम् वरुन्दुगिऩ्ऱ अऩ्ऩैमीर्, ऎऩ्ऩैक् कण्डु उङ्गळुक्कुम् मामै पोय्विट्टदु, पोऩ मामै तिरुम्बवुम् पॆऱप्पडुमॆऩ्ऱु नाऩ् निऩैक्क विल्लै। अदु पोऩदे। ऒरुक्काल् अवऩिडम् सॆऩ्ऱ नॆञ्जु अवऩै विट्टुत् तिरुम्बिऩाल् इदऩैयुम् पॆऱवागुम्। अन्द नॆञ्जुम् मामै पोऩदु पोलवे अङ्गे पोयिऱ्ऱु। अदु मामैयै मीण्डुम् कॊण्डुवरप् पोयिऱ्ऱो ऎऩ्ऱु निऩैक्कलाम्। उण्मैयिल् इदु पोगामल् ऎऩ्ऩिडम् निऩ्ऱिरुन्दाल् ताऩ् मामै मायामलिरुक्कुम्। पोऩ नॆञ्जु तिरुम्बमाट्टेऩ् ऎऩ्गिऱदु। अवऩ् उळ्ळ इडत्तिलुळ्ळ नल् वेदवॊलियुम्, ऎऩ्ऱुमे मुऴङ्गिऩ वण्णमिरुक्कुम् पाञ्जऩ्ऩिय ऒलियुम् अदऩाल् अऩुबविक्कप् पडुगिऱदु। ओसैयुळ्ळ सङ्गु उयर्न्ददॆऩ्बर्। वेदवॊलियिऩ् प्रदित्वऩियो ऎऩ्ऩुम्बडि अदऱ्कुच् चममाऩ ऒलि उडैयदु पाञ्जसऩ्ऩियम्। अल्लदु इदऩ् ऒलिये ऊरिल् वेद ऒलियाग माऱिऩदो ऎऩ्ऩुम् पडियिरुक्किऱदु। ओदक्कडलॊलि पोऩ्ऱ अव्वॊलियिलाऴ्न्द ऎऩक्कुम् ऎऩ् नॆञ्जुक्कुम् उङ्गळ् मुऩिवॊलि मुऴक्कम् कादिल् पडादे। एऩ्, सिऱिदु सुऱ्ऱारुडऩ् आय्न्दु सॆय्यलागादो ऎऩ्गिऱीर्। ऎव्वळवु वरुन्दिप् पुरण्डालुम् उङ्गळ् मुडिवे वेऱु। ऎऩ्ऩ आराय्वदु। आराय्वदऱ्कु उडलिल् सक्तियुम् नॆञ्जुम् वेण्डुम्। इरण्डुमिल्लै। इवऱ्ऱैप् पॆऱ वऴि ऎऩ्ऩ ऎऩ्ऱु उङ्गळ् उसा एऱ्पडुमागिल् मामैयुम् नॆञ्जुम् मीण्डुम् पॆऱप्पडुम्। उङ्गळ् मामैयुम् निलैबॆऱुम्। आ! ऎऩ्ऩ सॆय्वेऩ्। असोग वऩत्तिल् सीदैक्कु आऱुदल् सॆय्य विबीषणऩिऩ् मऩैवियुम् मगळाऩ अऩलैयुम् मऱ्ऱुम् त्रिजडै पोऩ्ऱारुम् इरुन्दार्गळ्। ऎऩक्कु यारुमिल्लै ऎऩ्ऱबडि।  
 ऎऩ् उसा = ऎऩदु आलोसऩै, उसा एऩ् ऎऩ्ऩवुमाम्। हो ऎऩ्ऱ सॊल् ऎऩ्ऩवागिऱदु। नल्वेदत्तॊलि वेदत्तिऱ्कुच् चिऱन्द वेदमाऩ साम वेदम् नल् वेदम् ऎऩ्ऱदु ईडु। ‘मङ्गळमाऩ वेद कोषत्ताले' ऎऩ्ऱ आगरत्तिऩ् पडि नल् ऎऩ्बदु ऒलिक्कु विसेषणम्। अङ्गुळ्ळार् मिगच् चिऱन्दवराऩमैयाल् अवर्गळ् तिरुमुगत्तिऩिऩ्ऱु पिऱन्द ऒलिक्कु मङ्गळमागुगै मिक्कदाम्। (४)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र इन्न-मॊदलु नानु कळॆदुकॊण्डिद्द, ऎम्‌मा मैत्तित्तु पोन नन्न शीलवन्नु हुडुकुवुदक्कागि होद, ऎनॆक्ट् नारु- नन्न मनस्सॆम्ब मित्रवररू, अ ऒस्टार्- अल्लिये होगि निन्तु बिट्टरु; इनि-अन्यरङ्गवाद मनस्सु होदमेलॆ, उन्नु सन्याप पट्टु, आरैक्कॊण्णु - यारॊडनॆ, २९ उशाको नन्न सन्तापवन्नु हेळिकॊळ्ळलि ? (यावनिधवागि नानु परिहारवन्नु हुडुकलि ?) ओद अलॆगळुळ्ळ, कडल् ऒलिपोल-समुद्रद घोषदन्तॆ, ऎष्टु म् ऎन्न- 
+5 
+158 
+सप्तम शतक. 
+सर्वत्र व्यापिसिद, नल्‌वेदत्तु ऒलि-सामवेदघोषवु, निन्नु ओप्पु- सर्वकालदल्लू प्रवर्धमानवागिरुव, तॆगॆ तिरुप्परैयिल्-श्रीबेर पुरदल्लि, वीरुद्द-बिजयमाडिरुव, मुद्दु शब्द कैर्य-मॊळगुव ध्वनियुळ्ळ शङ्खवन्नु कैयल्लि धरिसिरुव स्वामिय, मायत्तु-आश्चर् चेष्टितगळल्लि, आ-मग्नॆयादॆनु. अग्नियं' काळ्-जननियरे, ऎन्नॆमुनिन्नु-नन्नॊडनॆ कोपमाडि, ऎण्णॆ-एनुफल ?
+
+तागि नन्न शीलवु नष्टवायितॆन्दु अदन्नु हुडुकुवुदक्कागि होद नन्न मनसू कूड अल्लिये होगि निन्तुबिट्टितु. हीगॆ नन्न अन्तरवाद मनस्से होदमेलॆ नानु यारॊडनॆ नन्न सापवन्नु हेळिकॊळ्ळलि ? सामवेद घोषभूषितवाद श्रीबेरपुरदल्लि वास माडुव श्रीपाञ्चजन्यधरनाद स्वामिय आश्चर करवाद चेष्टितगळल्लि नानु मग्नॆ यागिरुत्तेनॆ. जननियरे ! नीवु नन्न मेलॆ कोपवं माडिदरॆ एनु प्रयोजन ?
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The mind is accorded an exalted position by the Nāyakī and referred to, with great respect, by reasons of its being God-bent and competitive in its exuberance for God-enjoyment. Discoloration set in because of the Nāyakī’s extreme dejection, in her state of separation from the Lord. In a bold bid to restore to the Nāyakī her lost lustre, the mind went up to the Lord but alas! It got stuck up at that end, completely absorbed in Him. The Nāyakī can hardly find any company other than her own mind for giving her the much-needed solace and, she feels worse off than Sītā in captivity, where she had atleast Trijaḍā and Saramai to console her. The Nāyakī is worse off than Sītā, in the sense that the former cannot court the company of anyone, neither the sense-buried Earthlings nor the egotistic tin-gods of the upper worlds, nor the Nityas, totally absorbed in God-enjoyment in the yonder heaven and least of all, the One who keeps aloof, having robbed her of her very garment.
+
+\(ii\) She herself is now caught up in the compelling charm of the Lord at Teṉtiruppēreyil and she keeps musing over the Lord’s fascinating features, all the time.
+
+\(iii\) This pilgrim centre is said to be resonant with the sweet, chanting of Nalvētam (Sāmaveda)
 </details>
 </details>

@@ -31,6 +31,21 @@ Whenever I think of him he is sweet.
 
 “नन्न स्वामियु माडिरुव उपकारम इदॊन्देना? अवनु मॊदलु ऒब्बने आगिद्दवनु. नन्तर तानेइब्बराद मुन्दॆ मूवरूआद. रावणनॊडनॆ युद्धमाडुवाग बाणगळ मळॆगरॆद वनु, अवनिगॆ ऎल्लॆल्लू तानेतानागि रामनागि काणिसिदनन्तॆ. अदक्कू मेलॆ तन्न वक्षस्थलदल्ले लक्ष्मीदेवियन्नुळ्ळवनु. इन्थास्वामियु तिरुक्कडित्तानं दिव्यदेशवन्नु इष्टपट्टु अल्लिबन्दु नॆलॆसिरु ववनु, अद्भुतवाद उपकारकनु नानु नॆनॆसिदागलॆल्ला नन्नमनस्सिनल्लि सिहियागियू हितवागि यू तोरुववनु”. ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+एकोऽप्युभावपि च यस्त्रय इत्यपीह स्थित्वा स्वयं रहसि गुप्ततनुर्बभौ सः । श्रीवत्सलाञ्छन उदारमनाः कटिश्री- स्थाने चकास्ति मनसो मधुरोऽत्र मायी ॥  
+१९५१९६
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+The Warrior Great, Who did arrows on Asuras rain  
+Was seen first as one, then as two and three later on,  
+And at one time hardly visible; this wondrous Benefactor great,  
+Who bears Tiru (Lakṣmī) on His chest, does in Tirukkaṭittāṉam lovingly stay  
+And is indeed very sweet to contemplate.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३६२० - ०३</summary>
@@ -56,7 +71,7 @@ Whenever I think of him he is sweet.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
 
@@ -71,6 +86,7 @@ Whenever I think of him he is sweet.
 [^6_3_1]: श्रीरामो राक्षसानां मूलबलविनाशाय पराक्रमशैघ्र्यात् तेषां प्रथममेकरूपेण, ततो द्विरूपेण, अनन्तरं त्रिरूपेण भासते ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
 
@@ -78,7 +94,6 @@ Whenever I think of him he is sweet.
 
 + लङ्का में युद्ध के अवसर पर राक्षसों को श्रीराम, एक दो और विलक्षण तीन रूप में प्रतीत हुए, तथा कभी वेग के आधिक्य से अदृश्य भी हो गये । लक्ष्मी से अलंकृत वक्ष वाले, तिरुक्कडित्तान क्षेत्र में सादर निवासरसिक, आश्चर्य स्वरूप महोपकारक प्रभु प्रत्येक चिन्तन में मुझे मधुर लगते हैं ॥ ३ ॥
 
-</details>
 </details>
 </details>
 
@@ -117,5 +132,17 @@ Whenever I think of him he is sweet.
 तिरुवैप् पॆऱुदऱ्कागत् तऩ् पराक्रममॆल्लाम् काण्बित्तु मण्डला कारमागच् चुऱ्ऱि अम्बुगळैप् पॆय्युम् पोदु मुदलिलॊरुवऩागत् तोऩ्ऱिऩवऩ् २-३ ऎऩ्ऱवाऱाऩ मूर्त्तिगळागत् तोऩ्ऱि, मूर्त्तिये स्पष्टमागत् तॆरियादबडियुम् सुऱ्ऱि नीडित्तु वाळिगळैप् पॆय्द मायप्पिराऩ् ऎऩक्कागत् तिरुक्कडित्ताऩत्तिले तङ्गिऩवऩ् ऎऩक्कु पोक्यऩागिऱाऩॆऩ्ऱबडि।  
 उरुवुगरन्दु ऎऩ्बदऱ्कुप् पिऱगु मुऩ् पासुरत्तिऩिऩ्ऱु वाळि पॊऴिन्द ऎऩ्बदैच् चेर्प्पदु। अदऩाल् ऎन्द समयत्तिले इप्पडि निऩ्ऱु करन्दिरुन्दाऩॆऩ्बदु तॆळिवागुम्। इन्द मायप्पिराऩ् वाळि पॊऴिन्द कालत्तिले ऒरुवरिरुवर् मूवरॆऩ निऩ्ऱुम् मिक्क वेगत्तिले उरुवुगरन्दुम् तित्तिप्पाऩॆऩ्ऩलुमाम्। इदैविड मुऩ् योजऩैयिल् वाळि पॊऴिन्द ऎऩ्ऱ सॊल्मट्टुमे सेर्क्कप्पडुवदालुम् इङ्गु उऱैगिऩ्ऱवऩायिरुन्दु तित्तिक्किऱाऩॆऩ्ऱ पॊरुळ् इप्पोदु तॆळिवदालुम् अदे तगुम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+ता॥ मॊदलु ऒब्बने आगि अनन्तरॆ इब्बरागि क्रमेण मूवरागि रुवन्तॆ तोरि निन्तु, तन्न अद्वितीयवाद शरीरवन्नु मरॆसिकॊण्डु, अवने लक्ष्मीधरवक्षनागि श्री कटस्थानवॆम्ब दिव्यदेशदल्लि वास माडुव आश्चरकरनाद स्वामियागि, स्मरिसुवागलॆल्ला मधुरतम वाद भोग्यवस्तुवागिद्दानॆ.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) This song does not stand by itself, being but a follow-up of the preceding song. The warrior, referred to, is Śrī Rāma. When Rāvaṇa unleashed his special Reserve forces (Mūlabala [Mūlabalam]), after the valiant Rākṣasas had vanished, one by one, into the jaws of death, the manner in which this extra-ordinary situation, which struck unspeakable terror in the minds of the Devas, was handled by Śrī Rāma, is alluded to here. The battle was as spectacular as it was terrific and Vālmīki was simply thrilled by the uncanny and superhuman effort, displayed by Sri Rama. In śloka 22 of chapter 94 of Yuddha Kāṇḍa, it has been said that Rāma was hardly visible and yet, one could see the enormous extent of destruction wrought by Him. This only reveals the marvellous agility with which He went gyrating around, routing the enemy forces. A little further down, in śloka 27, it has been stated that thousands of Rāmas were seen in action. Again, in the latter half of the same śloka, it has been stated that Rāma alone and none else could be seen on the battlefield. It was indeed a wonderful wonder of wonders the way the Lord encountered the enemies who were not only powerful but also very elusive.
+
+\(ii\) The Lord exhibits even greater love towards the Āḻvār than that bestowed on the Divine Consort, borne on His very chest, the simple reason that he is Her ward. Again, the Lord loves Tirukkaṭittāṉam, only because it is adored by the Āḻvār. This has already been set out, at length, in the notes below the second song. Yet, it is mentioned here, only to reveal the Āḻvār’s immense jubilation, as he meditates on this aspect.
 </details>
 </details>

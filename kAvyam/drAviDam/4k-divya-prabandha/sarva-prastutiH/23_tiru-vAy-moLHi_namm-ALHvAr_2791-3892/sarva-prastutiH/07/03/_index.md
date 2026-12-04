@@ -4,6 +4,14 @@ title = "+०३ वॆळ्ळैच्चुरिशङ्गॊडाळि
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+पद्माक्षत्वेन हृत्स्थः परमखनिलयः स्वोपकारी विगर्ज-  
+च्छङ्खोऽनिष्टप्रहर्ताऽऽदरविलसनकृद् रक्षकोऽम्भोधिदृश्यः ।  
+आपत्संरक्षकः श्रीमकरवरलसत्कुण्डलः स्वाङ्गकान्त्या  
+स्वेषु स्वं गोप्तृभावं प्रकटयति हरिश् चेत्यशंसत् शठारिः ॥ (7-3) 83
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 श्रीरङ्गभर्तुर् अशरण्यशरण्य भाव  
@@ -14,7 +22,7 @@ title = "+०३ वॆळ्ळैच्चुरिशङ्गॊडाळि
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००, प्रवेशम्)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ३</summary>
 
@@ -34,6 +42,7 @@ title = "+०३ वॆळ्ळैच्चुरिशङ्गॊडाळि
 [^3_0_5]: विघ्नम् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ३</summary>
 
@@ -44,5 +53,9 @@ title = "+०३ वॆळ्ळैच्चुरिशङ्गॊडाळि
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+The bliss of the union of the Nāyaki and Lord Raṅganātha having overflown its continents, the Lord hit upon a method whereby the enjoyment could be stabilised instead of the Nāyaki being swept off by its exuberance. He went to Tentiruppēreyil, near the Āḻvār’s birth-place, game-hunting by way of relieving the distress of the people over there from the depredations of wild animals. The Nāyaki herself equipped Him with weapons, went with Him straight to the outer gate and bid Him farewell, wishing Him success. The Lord, mounted on Garuḍa, threw a bewitching parting glance at her. But then, she couldn’t bear the separation and insisted that she would also go to Tentiruppēreyil to join her Lord, in the face of opposition from her mother, mates and other, kinsmen. The Nāyakī, bent upon going, suggests a via-media namely, if they are against her going alone, they could as well escort her to the place and leave her there with her Lord.
 </details>
 </details>

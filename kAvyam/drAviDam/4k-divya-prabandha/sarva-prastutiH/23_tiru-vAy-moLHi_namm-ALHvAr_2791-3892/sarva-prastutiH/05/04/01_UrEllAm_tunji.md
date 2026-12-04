@@ -34,6 +34,20 @@ Who will come and save me from the sorrow of love?”
 
 ऊरॆल्लवू निद्रिसि, लोकवॆल्लवू कग्गत्तलॆयागि, नीरिन प्रदेशवॆल्लवू तिळियागि, अपरूपवाद ऒन्दु दीर्घरात्रियागि, अदू दीर्घवागुत्तिदॆ \(बॆळॆदुहोगुत्तिदॆ\). भूमियन्नॆल्ला उण्डवनाद नम्म हाविन हासुगॆयवनु बारनल्ल, अय्यो\! कडुपापियाद नन्न आत्मवन्नु रक्षिसुववरु इन्नु यारिद्दारॆ? 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+सुस्ताः पौरजनाः किलाद सकलासर्वत्र रात्रि यं गाढास्लं तम एव भाति सलिलान्यद प्रकान्तानि हि । दीर्घ रात्रिरियं दिवानिशमपि व्याप्ता जगध्यक्ष को विष्णु श्रेषक न मामयमुत्याः ! को७ मे रक्षकः
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+The town is asleep and the world in darkness plunged,  
+Very, very quiet, the land and water have become;  
+Alas! ‘tis one long night, the Lord on serpent-bed.  
+Who once ate up the worlds, unto me doesn’t come;  
+Who will save the life of this terrible sinner indeed?
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३२६६ - ०१</summary>
@@ -72,7 +86,7 @@ Who will come and save me from the sorrow of love?”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
 
@@ -92,6 +106,7 @@ Who will come and save me from the sorrow of love?”
 [^275_1_3]: अपवदमानाः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
 
@@ -99,7 +114,6 @@ Who will come and save me from the sorrow of love?”
 
 + सारा गांव सो गया है तथा सम्पूर्ण जगत्, घोर अन्धकार से ग्रसित हो गया है, समस्त जलतत्त्व भी शान्त हो गया है; केवल लम्बी रात ही बढ़ गई है । प्रलय काल में समस्त जगत् को निगलकर सुरक्षित रखने वाले मेरे शेषशायी प्रियतम नहीं पधार रहे हैं; हे सखि ! अब मुझ पापिनी के प्राणों की रक्षा कौन करेगा ? ॥ १ ॥
 
-</details>
 </details>
 </details>
 
@@ -149,5 +163,17 @@ Who will come and save me from the sorrow of love?”
 यारोडावदु सम्बाषणै सॆय्दुगॊण्डु पोदु पोक्कलामॆऩ्ऱाल्, ऒरुवर् विडामल् ऎल्लोरुम् उऱङ्गुगिऩ्ऱऩर्। कादलऩ् सित्रम् पोऩ्ऱदु ऎदैयावदु पार्त्तुक् कॊण्डु कऴिक्कलामॆऩ्ऱाल्, नळ्ळिरुळ् निऱैन्दुविट्टदु। तडागङ्गळिल् अलैयॊलि किळर जन्दुक्कळ् जलत्तिल् सञ्जरिक्क अव्वॊलियुण्डागक् केट्टुक् कऴिप्पदऱ्कुमिल्लै। नीरॆल्लाम् असैयामल् निर्मलमायिरुक्किऱदु। नडुनिसियाऩबडियाले काऱ्ऱुम् उऱङ्गुगिऩ्ऱदु पोलुम्। विरैविल् विडिन्दु विडु मॆऩ्ऩवागादबडि नळ्ळिरुळागवे ऎल्लाक् कालमुम् वळरा निऱ्किऱदु। इन्द निलैयुणर्न्दु नायगऩ् ताऩे वरवेण्डावो? नाऩ् प्रळयत्तिलुम् ऎल्लावऱ्ऱैयुम् काप्पेऩॆऩ्बवऩ् इप्पोदु ऎऩक्कु प्रळयम् वन्दबोदु ऎऩ्ऩैक् काक्कवेण्डावो? अवऩै नाऩ् काणवागामऱ् पोऩालुम्, वन्दालुम् पोदुम्; काणलामॆऩ्ऱिरुप्पेऩ्। ऒरुक्काल् अवऩ् ऎल्लाम् उण्डु नळ्ळिरुळिल् अन्द मायमाऩ पळ्ळियिले ऊरॆल्लाम् पोल् उऱङ्गिविट्टाऩो। इप्पडि वॆळियिन्दिरियङ्गळुक्कु विषयमगप्पडामल् तविक्कुमॆऩक्कु उयिर् अळित्तु उदव ऎऩ्ऩवुण्डु? ऊरिऩ् उऱक्कमुम्, नळ्ळिरुळुम्, नीरिऩ् तेऱ्ऱमुम्, नीळिरवुम्, पाम्बणैयऩ् वारामैयुम् ऎऩ् विऩैयिऩ् पलऩाय् ऎऩ्ऩै अऴिक्कवे आगुम् पोलुम्। अणैवदऱ्कु अणैयोडु वरुगिऱेऩॆऩ्ऱु पोऩवऩ् नीळिरविल् वारामलिरुप्पदो। अव् अणैयुम् पाम्बाऩ पडियाले इरविले कुदूहलमाय् ताऩे वरुमे। अङ्गेये पाम्बैये अणैन्दु किडक्किऱाऩ् पोलुम्। तऩ्ऩैप् पोल् आयिरम् तलैयुडैयदॆऩ्ऱु पाम्बिऩिडम् इन्द सहस्रसीर्ष पुरुषऩुक्कु अऩ्बु। अदुवुम् इवऩैत् तऩ्ऩैप् पोल् तलैदोऱुम् इरुनावुडैयऩाक्कुम् पोलुम्। इप्पडि ऊरॆऩ्ऱ सेदऩर्गळुम्, उलगु , नीर् ऎऩ्ऱ पूमि जलम् मुदलाऩ पूदङ्गळाम् असेदऩङ्गळुम्, सर्वेच्वरऩुम् ऎऩक्कुक् काप्पारागामैयाल् ऎऩदु वॆळियिन्दिरियङ्गळैक् कॊण्डु पोदुबोक्क वऴियिल्लै यॆऩ्ऱबडि।  
 ऎल्ले ऎऩ्ऱदु तोऴियैच् चॊल्लुम् सॊल् ऎऩ्ऱऩर् नञ्जीयर्। अयलारोडु अऩ्ऩैमारोडु तोऴिमारोडु वासियऱ ऊरॆल्लाम् उऱङ्गियिरुप्पदाले ऎल्ले ऎऩ्बदऱ्कु ऎऩ्ऩे ऎऩ्ऱ पॊरुळै युरैत्तऩर् उरैगारर्। (१)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+ता॥ पौरजनरॆल्ला निद्रॆमाडुत्तिदारॆ. लोकवॆल्ला कग्गत्तलॆ यागिदॆ. नीरॆल्ला अलॆयिल्लदॆ प्रशान्यवागिदॆ. हगलू रात्रियू बेरॆ बेरॆ इल्लदॆ ऒन्दु दीर्घरात्रियागिये इदॆ. (ई प्रकार इरुवल्लि नम्म शेषशायियु बन्दु रक्षिसदॆ कैबिट्टु इदानॆ, अय्यो ! पापिनियाद नन्नन्नु रक्षिसुववरु यारु इदारॆ ?
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+The Nāyakī laments that the benevolent Lord, who sustained all the worlds with their contents, in His stomach and protected them during the deluge, does not come to her aid in her present state of distress. The slanderous folks whose gossips actually fostered her God-love are fast asleep and so is the rest of the world. The Nāyakī cannot move about either because it is one long night, even longer than the longish[^sm_05_04_1] nights of the Devas and visibility is next to nil. Further, there is none awake except her lone self.
+
+[^sm_05_04_1]:  Whereas ‘Time’ stands still in the self-luminous region, known as the ‘High Heaven ', and it is all day and no night (darkness-tamas), the day of the ‘Devas’ in the lower reaches of the upper worlds is as long as one year of ours, six months (mid-January to mid-July-Uttarāyana) constituting a day for them and the remaining six months (mid-July to mid-January—Dakṣiṇāyana) their night.
 </details>
 </details>

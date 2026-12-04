@@ -38,6 +38,21 @@ I will have no trouble in my heart:
 
 वञ्चिसि बन्द पक्षियन्नु सीळिहाकिद्दन्नू, कॊब्बिद हिळिलुगळ गूळिगळन्नु कॊन्दद्दन्नू, ऎत्तरवागि बॆळॆद तोपिन बेलद मरवन्नु नाशपडिसिद्दन्नू, इन्थवे आद हलवारु अद्भुतगळन्नू विस्तारवाद भूमियन्नळॆदुकॊण्ड आश्चर्यकारियाद नन्न तन्दॆय मायगळन्ने हगलू रात्रियू ऎडॆबिडदन्तॆ स्तुतिसुत्तिरुववनागिद्देनॆ. ननगॆ इन्नेनु मनदाशॆ? 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+युद्धे तस्य बकस्य दारणमपि ! ख्यातं वृषध्वंसनं! चोत्तुङ्गार्जुनवृक्षयुग्ममथनं त्रैविक्रमं चेष्टितम् । एवं कृत्रिमचेष्टितावलिमिमां नाथस्य मे श्रीहरे- स्स्तोतुं हन्ती दिवानिशं किल कृती सोऽहं न विन्ताऽस्ति मे ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Blest am I to laud, day and night, the wondrous deeds  
+Of my mysterious Lord Who spanned all the worlds,  
+Tore into twain the beak of the demoniac bird, controlled  
+The unruly bulls and slew, ‘tween the twin trees rolled  
+And pulled them down, these and many more wonders;  
+Could there for me be mental affliction any longer?
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३३८१ - ०६</summary>
@@ -86,7 +101,7 @@ I will have no trouble in my heart:
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
 
@@ -101,6 +116,7 @@ I will have no trouble in my heart:
 [^4_6_1]: सर्वे सर्वेश्वरस्य शेषभूता एव, अतो विरोधिनो न सन्ति ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
 
@@ -110,7 +126,6 @@ I will have no trouble in my heart:
 
 + लड़ाई करने के लिये तत्पर बकासुर के मुख को दमन, ऊँचे कुन्द वृक्ष को तोड़ना - इत्यादि, विशाल भूमि को सर्वेश्वर की, अद्भुत चेष्टाओं की, दिन-रात स्तुति करने का दुख है ? ( भगवान् श्रीकृष्ण, कुन्द के वृक्ष पर बैठकर वंशी बजा रहे थे, तभी उस में एक असुर का आवेश हो गया, यह जान कर उसे तत्काल तोड़ दिया गया - यह कुन्दभञ्जन का वृत्तान्त है ) ॥ ६ ॥
 
-</details>
 </details>
 </details>
 
@@ -155,5 +170,10 @@ I will have no trouble in my heart:
   
 इगल् - पगै। इमिलेऱुगळ् ऎऩ्ऱविडत्तिल् विरुषबासुरऩै वदैत्तुम् पिऩ्ऩैक्काग ऎरुदु एऴैयडर्त्तदुम् कॊळ्वदाम्। कुरुन्दॊऩ्ऱाग असुरऩ् वन्दिरुन्दाऩ्, ऎम्बॆरुमाऩ् एऱुम्बोदु तळ्ळलामॆऩ्ऱु। अदऩै अऱिन्दु मुऱित्तारॆऩ्ऱदु आऴ्वारिऩ् अऩुबवङ्गळिलॊऩ्ऱाम्। इप्पासुरत्तै मूऩ्ऱाम् पासुरमाग अमैत्तु इव्विषयङ्गळै अङ्गेये सेर्त्तुच् चॊल्लामल् इङ्गे सॊऩ्ऩदु, अवऩदु लीलैगळ् अऩैत्तुम् विडामलोरिडत्तिल् सॊल्लिमाळा ऎऩवऱिविक्कवाम्। अवऱ्ऱिल् कुरुन्दॊसित्तदै मुडिविऱ्सॊऩ्ऩदुम्, महर्षिगळुम् सिल लीलैगळैये अऩुबवित्तु इऩियराऩार्गळ्। अवर्गळ् कूऱाद पल लीलैगळुम् अवऩरुळालऱिय वेण्डियवैगळ्' ऎऩ अऱिविक्कवाम्। श्री पागवदत्तिल् रादैयैप् पऱ्ऱि यादॊऩ्ऱुम् सॊल्लप्पडविल्लै ऎऩ्बदाले अदऩै इल्लै ऎऩ्ऩलामो; अदुबोल् पल ऎऩ्ग। मऱ्ऱुम् पल। वत्सासुरादिगळै वदैत्तदु। मऩप्परिप्पु, परिप्पु परित्तल् - मऩत्तिऩाल् परिक्कप्पट्टवै मऩोरदङ्गळ्, मऩोगदि ऎऩ्ऱालुम् अदे। परिवु ऎऩ्बदु परिप्पॆऩवायिऱ्ऱु परिवावदु। तुक्कम् ऎऩ्ऱऩ इ-पडिगळ्। इन्द मायङ्गळै सॆय्य इवऩ् तगुमाऩवऩ्, ‘ऎऩ्ऩिदु मायम् ऎऩ्ऩप्पऩ् अऱिन्दिलऩ्' ऎऩ्ऱु सॊल्लुम्बडि मायम् सॆय्द वामऩऩ् ताऩे इवऩॆऩ्ऱऱिविक्क त्रिविक्रम वरलाऱ्ऱै ऎडुत्तदाम्। मुऩ् तिरुवाय्मॊऴियिऩ् मुडिविले। 'काण्मिऩ्गळ् उलगीर् ऎऩ्ऱु कण्मुगप्पे निमिर्न्द ताळिणैयऩ् तऩ्ऩै" ऎऩ्ऱु तिरिविक्रमऩै अऩुसन्दाऩम् सॆय्ददाल् अवऩे तऩ् कण्णऩायिरुन्दु सॆय्द लीलैगळै अऩुबविक्किऱाऩॆऩ्ऱु तोऱ्ऱुविक्किऱाऩ् पोलुम्। (६)
 </details>
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+A demon, set upon child Kṛṣṇa by Kaṃsa, stood on the bank of the river Yamuna, in the form of a gigantic stork and swallowed the Divine Child Who, however, blistered the stomach of the bird. Unable to bear the torture inside, the devil spat the child out and was about to peck at Him with its beak, when the latter took time by the forelock and split the bird’s beak into two and killed it. In his ‘Yādavābhyudhayam Śrī Vedānta Deśika says that the bird was of formidable proportions, looking like a winged Kailās mountin, creeping slowly and that, after it was slain, its plumes were tied up, here and there, by the shepherd boys, as a warning signal for evil-doers, with sinister designs on the Divine child.
 </details>
 </details>

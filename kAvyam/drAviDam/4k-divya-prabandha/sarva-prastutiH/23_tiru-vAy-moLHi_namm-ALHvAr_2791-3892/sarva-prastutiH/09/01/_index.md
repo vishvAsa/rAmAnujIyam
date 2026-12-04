@@ -4,6 +4,14 @@ title = "+०१ कॊण्ड पॆण्डीर्मक्कळुऱ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+आपद्बन्धुत्वकीर्त्या दृढमतिजननाद् दैत्यनाशाय भूमौ  
+जातत्वाद् उत्तरस्यां पुरि मधुरपदालङ्कृतायां दयाब्धेः ।  
+बन्धोः कृष्णस्य पादाश्रयणमिह विना नो सहायः पुमर्थो  
+रक्षासामर्थ्यहानेर् भविन इति हितं कारिसूनुर् बभाषे ॥ (9-1) 103
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 आद्ये चकार नवमे शतके शठारिस्  
@@ -19,7 +27,7 @@ title = "+०१ कॊण्ड पॆण्डीर्मक्कळुऱ�
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००, प्रवेशम्)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - १</summary>
 
@@ -29,6 +37,7 @@ title = "+०१ कॊण्ड पॆण्डीर्मक्कळुऱ�
 [^1_0_2]: शोभनं हृदयं यस्य स सुहृत् ।
 [^1_0_6]: स॰ ३.७.२ गाथायां यथा व्याख्यातं तथा इत्यर्थः ।
 
+</details>
 </details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - १</summary>
@@ -40,5 +49,13 @@ title = "+०१ कॊण्ड पॆण्डीर्मक्कळुऱ�
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+In the last decad (8-10), the Āḻvār had revealed to us the quintessence of his creed, namely, looking upon the Lord’s devotees as his ‘Be-all’ and ‘End-all ‘All-in-one the sole means for attaining ‘Mokṣa’ (Salvation). The Saint is further elaborating it, in this decad. in a manner highly delectable to the devotees, in whom he has taken refuge. The superficial reader might think that this decad strikes a note different from that of the immediately preceding decad inasmuch as the Āḻvār now looks upon the Lord as the aggregate of all conceivable kinship, one can claim. There is, however, no incompatibility between these two decads, the current one being but an elaboration of the theme, set out in the last decad. Even as ‘Bhagavad śeṣatva’, that is, service unto the Lord culminates in ‘Bhāgavata śeṣatva’, that is, service unto His devotees, the latter, in its natural sequence, steps into the domain of the former. It is indeed a matter of common knowledge that our love to a specified individual extends up to all those intimately connected with him or her. Likewise, love unto the godly men is automatically carried over to all those closely associated with them and the love so generated reverts to the Lord, as the one loved and revered by the devotees. In Śloka 51 of ‘Śrīguṇaratna Kośam’ of Śrī Parāśara Bhaṭṭar, the illustrious author declares his love unto Lord Raṅganātha, as one stemming from his being the Spouse of Goddess Śrī Raṅga Nāyakī (Śrī Mahālakṣmī). And then, reciprocally, the Upaniṣad reveals its predilection for the Divine Mother, in view of Her being the Consort of the Supreme Lord, the great Ordainer of the universe—‘Asyeśānā Jagato Viṣṇupatnī’? Surely, there is no contradiction between these two versions, as they are mutually inclusive and not exclusive.
+
+This decad copiously illustrates, in a telling manner, the utter futility of our hanging on to the earthly relations and all else except the Supreme Lord. Who alone is our Eternal Saviour and Sole Sustainer, under all circumstances. The miserable hollowness of the ephemeral bonds of the earthly relations and associates, the veritable parasites, is exposed in all its nakedness. Actually, this is but an elaboration of what the Āḻvār had already stated in V-1-8, wherein he pointed out that the Lord is the sum-total of all the happiness derived by the worldly men through glittering wealth, dazzling damsels, dutiful sons, doting parents and so on. It is this decad that set the pace for the great Piḻḻai Lokācāryā’s theme that none but the Lord is our Protector, set out in aphorism 39 of Mumukṣuppaḍi and further elaborated by him, in his esoteric treatise, known as ‘Prapanna Paṛtrāṇam’.
+
+This decad is deemed to be in benedictive adoration of Mathurā, in Uttara Pradesh, in view of the frequent reference, in this decad, to that holy centre.
 </details>
 </details>

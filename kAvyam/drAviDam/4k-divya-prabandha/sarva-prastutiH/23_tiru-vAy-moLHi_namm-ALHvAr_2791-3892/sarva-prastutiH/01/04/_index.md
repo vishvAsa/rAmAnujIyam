@@ -8,6 +8,14 @@ title = "+०४ श्रीः श्रीयैनमः"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+सद्-ध्री-भव्यान् सु-वाचः सु-चरित--सु-भगान् कृष्ण-सारूप्य-सौम्यान्  
+स्व्-आहारोदार-शीलान् तनु-धृत--भगवल्-लक्ष्मणो बाल्य-गुप्तान् ।  
+छात्र-च्छन्द-स्व-वृत्तीन् अभिगत-शिशिरान्+++(→तापहरान्)+++ अन्तरङ्गोक्ति-योग्यान्  
+आचार्यान् कृष्ण-लब्धाव् **अवृणुत** शठजित् प्रेयसी-दूत-नीत्या ॥ (1-4) 15 +++(5)+++
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 तत्-काङ्क्षितानधिगमेन मुनिर् विषण्णः  
@@ -49,7 +57,7 @@ title = "+०४ श्रीः श्रीयैनमः"
  इऩि, इवर्क्कु याद्रुच्छिक संश्लेषमावदु -अनादिकालम् इवरैत् तऩ्ऩोडे सेरविडुगैक्कु अवसरप्रदीक्षऩाय्प् पोन्दवऩ् इवर्बक्कलिले अप्रतिषेधमुण्टावतॊरु अवगाशम्बॆऱ्ऱु, अवऩ् ‘मयर्वऱ मदिनलमरुळ’ (१-१-१)प् पॆऱ्ऱ इदु। इवर्क्कु विश्लेषमावदु – अवऩ् कॊडुत्त ज्ञानम् पेऱ्ऱोडे तलैक्कट्टप्पॆऱामै। तूदुविडुगैक्कुप् पऱ्ऱासुदाऩ् एदॆऩ्ऩिल्; तऩ् मेऩ्मैयाले इत्तलैयिल् तण्मै पारादे वन्दु कलन्दाऩ्; किट्टिऩवाऱे दोषदर्शनत्तैप् पण्णिऩाऩ्; पिरिन्दवळविले “इदुवऩ्ऱो इरुन्दबडि” ऎऩ्ऱु अनादरित्ताऩ्; दोषदर्शनम् पण्णुमळवेयऩ्ऱिक्के, तमक्कु अपराधसहत्वम् ऎऩ्ऱॊरु गुणमुण्टु निरूपगमायिरुप्पदॊऩ्ऱु; अत्तै अऱिविक्क वरुमॆऩ्ऱु अन्द अपराध सहत्वम् पऱ्ऱासागत् तूदुविडुगिऱाळ्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ४</summary>
 
@@ -78,6 +86,7 @@ title = "+०४ श्रीः श्रीयैनमः"
 
 [[P95]]
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ४</summary>
 
@@ -87,7 +96,6 @@ title = "+०४ श्रीः श्रीयैनमः"
 आदि दिव्य स्थलों में विराजमान हैं । अतएव दूत भेजे जाते हैं ।
 यहाँ पर यह सन्देह उठ सकता है कि जब भगवान् भक्तवत्सल एवं मिलनसार होते हुए भी आल्वार को विरह दुःख दे रहे हैं तब यह विश्वास कैसे किया जाय कि सन्देश पाते ही वे अवश्य पधारेंगे ? इसका समाधान, हमें सातवीं गाथा में उपलब्ध होता है । वहाँ श्रीसूरि कहते हैं - 'शुरू में भगवान् अपनी असीम कृपा से प्रेरित होकर मुझ से मिले, किन्तु अनन्तर मेरे अनन्त अपराधों को देखकर मुझे दण्ड देने के उद्देश्य से चले गये । दोष देखना ही उनका स्वभाव नहीं है, किन्तु क्षमा नामक एक विलक्षण गुण भी उनमें विद्यमान है । उसे याद दिलाने पर वे अवश्य पधारेंगे। इसी विश्वास पर श्रीसूरि, भगवान् के पास दूत भेजते हैं ।'
 
-</details>
 </details>
 
 <details><summary>Rangaswami - ईडु (en - प्रवेशम्)</summary>
@@ -180,5 +188,31 @@ From time immemorial, The Lord Śrīman Nārāyaṇa awaits for the time to get 
 
 [[P431]]
 </details>
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+The Sublime and the Sensual have always co-existed in both the worlds-the mundane and the spiritual. There is, however, a fundamental difference in their inter-relationship, in the respective spheres. In the material world, the two are mutually exclusive, being diametrically opposed to each other. In the spiritual world, that which, in the language of aesthetics, is termed as ‘*Śṛṅgār*’, is nothing but the psychological imperative for man’s consciousness moving towards Him (Super-Soul) of ravishing beauty (as *Bhāgavatā* bears out), just the very inversion of the skin-deep, carnal variety of lust, stamping out the human lover-beloved union. If the love-smitten Parāṅkuśa (Nammāḻvār, who was like unto a goad wearing round his spiritual antagonists through his scintillating hymns and making the Lord Himself pliable, enraptured by his sweet, love-laden hymns) turns out to be a female, expressing herself now as Parāṅkuśa Nāyakī (God-lover), then as the Mother, the intuitive gnostic friend of the love-lorn daughter trying to keep the latter under sobering restraint and sometimes as the soothing Mate, it is but the natural corollary to his boundless love for God and the deep yearning, beyond words, for the Divine presence and lasting union. Actually, the Lord is the only Male or Husband (*Loka bhartā*), the ‘*Puruṣottama*’ the *Kṣetrajña*’ and all the Individual souls arc but marks of the feminine, the *Kṣetras*’ (Location),, the female centres of the creative activity of God. It is indeed quite some consolation that the lover-beloved theme is familiar ground for the worldlings and now, without adopting the austere Vedic approach, the Āḻvār would only want them to shift the base and turn the whole drama God-ward and be wholly absorbed in ‘*Daiva Rasa*’ (spiritual love), the ‘*Brahmānubhava*’. Even as the female anatomy plays a key role in the earthly variety of love, in the spiritual world, ‘*Para Bhakti*’, ‘*Para Jñāna*’ and ‘*Parama Bhakti*’, in the ascending scale of God-love, too deep for words, symbolise the breast of the God-lover, swelling up with God-love.
+
+Songs attributed to the Mother and the Mate are all sung by the Āḻvār only. The Mate is the cementing force joining the lover and the Beloved; this Mate is only symbolic of the sense of fusion and belonging, the inalienable relationship of Master and Servant, between God and Man, inculcated by “*Praṇava*” (*Aum*) in ‘*Tirumantra*’. The Mother plays the role of ‘*Namaḥ*’ in the said *Mantra* which puts an embargo on the Individual soul indulging in egoistic self-effort to attain God-head, instead of awaiting the descent of His grace. Thus, she prevents the love-intoxicated Parāṅkuśa Nāyakī from trespassing, that is, breaking all norms of correct feminine conduct, and keeps her under restraint. In this decad, where the Āḻvār is seen transformed as ‘Nāyakī’ (female lover), some birds are sent by her as emissaries to the Lord. This is the first of the four decads in the whole work, where messages are sent by the Āḻvār to the Lord, the other three being VI-1, VI-8 and IX-7. The winged birds typify the efficient preceptors possessed of the mighty wings, a happy blending of knowledge and conduct. This technique of the Āḻvār has been adopted by the subsequent poets as well. C. F. Kālidāsa’s ‘*Meghadūta*’ and Vedānta Deśika’s ‘*Haṃsa Sandeśa*’.
+
+Parāśara Bhaṭṭar would exclaim:
+
+> “The monkeys shot into fame with the advent of Śrī Rāma who employed
+> Hanumān as His chosen emissary to Rāvaṇa’s court; likewise the the
+> Āḻvārs have made the winged birds famous by commissioning them to
+> carry messages to their Beloved God”.
+
+The messages in the four decads, referred to above, were all despatched by the Āḻvār to the Lord but to different destinations, namely, (1) *Vyūha* or the milk-ocean, the seat of the Lord’s creative activity, (ii) the *Vibhava* or the Lord’s incarnate forms, (iii) ‘*Paratva*’ (transcendent) and ‘*Antaryāmi*’ (Internal Controller of all) and (iv) *Arcā* (Iconic manifestaion), in the chronological order. The Āḻvār is now in the same plight as Śakuntalā, left behind in the hermitage, after her initial meeting and union with King Duṣyanta and hence the necessity for this message invoking the Lord’s special trait of forgiveness, by way of overlooking the drawbacks noticed by the Lord in the Āḻvār during their erstwhile union.
+
+And to end this preamble precisely as it was begun, here is an interesting anecdote. When the great Preceptor, Nañcīyar was discoursing on this Tiruvāymoḻi, one of his listeners abruptly left the place, murmuring that the discourse had assumed the complexion of a sensualist’s love-conversation. In the first three decads, the saint had expounded Divinity as the Exalted, the worship-worthy and the Easily-accessible.
+
+The listener in question appreciated these and observed:
+
+> “Here is a grand theme, worthy of acceptance by the world-weary, and
+> so long as it treats of the Almighty in His sublime character I am
+> bound to listen to it, as a sensible man ought to”.
+
+But, as soon as the Saint changed the Divine discourse into the form of love to God, love treated by analogies taken from the experience of mankind in this world, specially in its relation as Lover and the Beloved, Mistress and Spouse and so on, the disciple turned away from it, thinking that this kind of treatment was a shock to good taste, outrage to his wisdom and a violence to his common-sense. Nañcīyar couldn’t but deplore the failure of this unfortunate listener to see, in it, the explanation of the mysterious Divine Love (Bhakti), contained in the Commandment of the *Bṛhadāraṇyaka upaniṣad* (*Maitreyi Brāhmaṇa*, 44) to the effect that the Lord is to be lovingly, intensely meditated upon.
 </details>
 </details>

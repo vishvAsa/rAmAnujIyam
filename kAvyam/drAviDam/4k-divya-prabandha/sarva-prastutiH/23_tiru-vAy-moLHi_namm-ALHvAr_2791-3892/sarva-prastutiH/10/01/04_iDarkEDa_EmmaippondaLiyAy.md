@@ -34,6 +34,24 @@ and our troubles will go away.
 
 ब्रह्म मॊदलाद देवतॆगळु अमृतत्ववन्नु पडॆयलु तपस्सुमाडुव ऋषिगळु नम्म कष्ट गळु होगुवन्तॆ बन्दु नम्मन्नु रक्षिसबेकु ऎन्दु ऎडॆबिडदॆ स्तोत्र माडुत्तारॆ. अवरु हागॆ प्रार्थनॆ माडिदागलॆल्ल तन्न कान्तियुळ्ळ अप्राकृतवाद दिव्यशरीरवन्नु अवरु नम्मन्थ साधारण मनुष्यरु तन्नन्नु आश्रयिसलु साध्यवागुवन्तॆ तिरुमोगूरिनल्लि नॆलॆसि तन्न दिव्यवाद दर्शनवन्नु ईयुत्तिद्दानॆ. भत्तरे नम्म दुःखवन्नॆल्ल होगुवन्तॆ अवन दिव्यपादगळन्नु स्तोत्रमाडि आश्रयि सोण बन्निरि”. ऎन्दु आऴ्वाररु नम्मन्नु करॆयुत्तारॆ.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+दुःखध्वंसकरोsय पालय विभो ! सर्वानिहास्मानिति स्तुत्वा देवगणाश्च ते मुनिगणास्संश्रित्य तेजः परम् ।  
+दशमशतकम् ।  
+धन्यास्सन्त्विति भाति शेषशयनश्श्रीमोहपुर्यामसौ स्तोतुं तत्पदयुग्ममार्तिशमनं भक्तास्समागच्छत |
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Come, ye, devotees, worship we shall offer  
+At the Lord’s distress-dispelling feet in Tirumōkūr,  
+Where He on the capacious serpent-bed lays  
+So as to grant audience unto sages and Celestials,  
+Who His resplendent Form adore and many a time utter,  
+“May it please You, my Lord, to come down here  
+And our ills and evils cure.”
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३७८६ - ०४</summary>
@@ -59,7 +77,7 @@ and our troubles will go away.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
 
@@ -75,6 +93,7 @@ and our troubles will go away.
 [^1_4_3]: ग्रामरक्षिका ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
 
@@ -82,7 +101,6 @@ and our troubles will go away.
 
 + 'दु:ख मिटाने के लिए आकर हमारी रक्षा कीजिये इस प्रकार स्तुति करके देवों और मुनियों के द्वारा संसेवित होने पर, ( प्रसन्नता से ) समुज्ज्वल होकर वर्तमान, विशाल शेषशय्या पर शयन करने वाले सर्वेश्वर का, तिरुमोहर दिव्यक्षेत्र में शुभागमन हो गया है; हे भक्तो ! सब लोग आजाओ, अपने दुःख दूर करने के लिए उनके चरणारविन्द की हम स्तुति करेंगे ॥ ४ ॥
 
-</details>
 </details>
 </details>
 
@@ -124,5 +142,12 @@ and our troubles will go away.
 अडि परवुदुम्। - अवऩ् तिरुवडियै निऩ्ऱु इङ्गे तुदिप्पोम्।  
 तॊण्डीर्! तिरुमोगूर् अवऩ् ऎऴुन्दरुळिऩदु तेवर्गळुक्कागवऩ्ऱु; नमक्काग। नाम् इङ्गे सॆल्लामलिरुन्दाल्, वरुम् तेवर्गळुक्कु इङ्गे वरऩ् अळिक्किऱाऩ्। अदैक् कण्डु मुऩिवर्गळुम् कुऴुमुगिऩ्ऱऩर्। नाम् कूडि इङ्गुच् चॆल्वोमागिल् तेवर्गळै अवऩ् उङ्गळुक्काग नाऩ् तिरुप्पाऱ्कडलिलिरुप्पदाल् अङ्गे सॆल्लुङ्गळ् ऎऩ्ऱु अऩुप्पिविडुवाऩ्। मेलुम् अवर् अनन्य प्रयोजऩरल्लर्। ऎदॆदो केट्कप्पुऱप्पडुगिऩ्ऱवर्। तिरुमोगूर् वन्दाल् अवर्गळ् पुत्ति निष्काममाग माऱुगिऩ्ऱदे यऩ्ऱि इयऱ्कैयिल् अवर्गळ् वेऱु पलऩ्गळिले नोक्कुऱ्ऱवरे। अवर्गळ् नॆडुनाळ् निऩ्ऱु वेण्डवुम् पाऱ्कडले पाङ्गाऩदु। अङ्गे अऩुप्पुगिऩ्ऱाऩाय् इङ्गे अवर्गळैक् काण आसैप्पड माट्टाऩ्। अवर्गळे पार्त्तु विलगिप् पोम्बडियागुम्। अवर्गळैप् पोल मुऩिवर्गळुम् अङ्गे सॆल्वर्। अवर्गळुम् मुऩिवर्गळै मुऩ्ऩिट्टुत् तङ्गळ् कोरिक्कैयै निऱैवेऱ्ऱिक् कॊळ्ळ अऴैत्तुच् चॆल्वर्। नमक्कु ऒरु तडैयुमिल्लै। ऎव्वळवु निऩ्ऱु वेणुमाऩालुम् तिरुवडिगळैप् परविप् पार्त्तु मगिऴलाम्। परबरप्पुडऩ् वारुङ्गळ् तॊण्डीरॆऩ्ऱबडि।
 </details>
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The Āḻvār invites the devout to come and worship the Lord, so easily accessible at Tirumōkūr and get rid of their miseries, *in toto*.
+
+\(ii\) The sages and Celestials approach the Lord, whenever they are brought up against difficulties, and seek relief through Him; the Āḻvār too seeks succour from the Lord and yet, he stands on a different footing from others, in that he seeks not personal gains but eternal service unto the Lord, in keeping with his essential nature of being His exclusive vassal. The Sages of Daṇḍakāraṇya exhibited their emaciated bodies, tormented by the Rākṣasas stalking the forest, to Śrī Rāma and sought from Him. mere restoration of their bodily comforts. In dire contrast to this, Saint Nammāḻvār prayed unto the Lord, right in the opening song of ‘Tiruviruttam’, the first of his four hymnals, to cut out altogether this bedevilled body of hit, full of dirt and disorderly conduct.
 </details>
 </details>

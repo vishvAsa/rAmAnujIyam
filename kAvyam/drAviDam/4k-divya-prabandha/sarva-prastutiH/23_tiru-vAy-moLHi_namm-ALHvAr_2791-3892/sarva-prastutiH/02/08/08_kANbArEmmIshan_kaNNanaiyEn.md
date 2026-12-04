@@ -38,6 +38,22 @@ There is no place where he is not:
 
 भगवन्तनन्नु यारु कण्डुकॊळ्ळुत्तारॆ? कण्डुकॊळ्ळुव बगॆयेनु? – ई ऎरडु प्रश्नॆगळिगॆ उत्तरवागिरुवन्तॆ ई पाशुरद विषयविदॆ. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+द्वितीय शतक.  
+को वे मे प्रभुमिवन्नु कथन्नु वे श्रीकृष्णमस्य सकलं कबळं जगत् स्यात् । स्नानं परं पदमसौ सकलान्तरात्का व्याज्योति सर्वमपि लेशम त्वमुख्य ।
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Who can comprehend Kaṇṇaṉ, my Lord  
+Or get at the know-how? hardly a morsel  
+Of His food can all the worlds be, His abode  
+Is high above the worlds, Inner Controller of all.  
+Indeed He pervades all over  
+With no exception whatever.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_२९८७ - ०८</summary>
@@ -105,7 +121,7 @@ There is no place where he is not:
 “अवऩुडैय सॆयल् परिच्छेदिक्कवॊण्णातु” ऎऩ्गैक्कु, स्वरूपमोदाऩ् परिच्छेदिक्कलायिरुक्किऱदु? ऎऩ्गिऱार् – (सेण्बाल वीडो) उयर्त्तिये स्वभावमाकवुटैत्ताऩ परमपदमॆऩ्ऩ, मुक्तात्म स्वरूपमॆऩ्ऩ, मऱ्ऱुमुण्डाऩ देवादिकळॆऩ्ऩ, इवऱ्ऱैयुडैत्ताऩ – (एण्बालुम् सोराऩ्) ऎण्णप्पट्ट प्रदेशङ्कळ् ऎऩ्ऩुदल्, ऎट्टु दिक्कुम् व्यापित्तु विडादे निऱ्कुम् ऎऩ्ऩुदल्। (परन्दुळऩाम् ऎङ्गुमे) इप्पडि व्यापिक्कुमिडत्तिल् ऒरु कुऱैयुण्डाम्बडियिरुक्कैयऩ्ऱिक्के, कुऱैयऱ व्यापित्तिरुक्कुम्। आऩ पिऩ्बु “व्यापकवस्तुवै व्याप्यत्तिले ऒऩ्ऱु परिच्छेदित्तुक् काण्गै” ऎऩ्ऱु ऒरु पॊरुळुण्डो?
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
 
@@ -120,6 +136,7 @@ There is no place where he is not:
 [^8_8_4]: अपदानस्य: कवलस्य।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
 
@@ -127,7 +144,6 @@ There is no place where he is not:
 
 + मेरे स्वामी श्रीकृष्ण को, उनकी कृपा बिना, कौन देख सकता है ? तथा देखने वाला भी कहाँ तक देख सकता है ? उनके भोजन रूपी एक कर्म को वर्णन करने का विचार करने पर, समस्त लोक, एक ग्रास के लिये भी पर्याप्त नहीं हैं। शुद्धसत्वमय परमपद, उनका निवास गृह है और सम्पूर्ण पदार्थों के वे, अन्तर्यामी हैं । वे, अणुमात्र को भी छोड़े बिना सब दिशाओं में पूर्णरूप से व्याप्त होकर विराजमान हैं ॥ ८ ॥
 
-</details>
 </details>
 </details>
 
@@ -171,5 +187,21 @@ There is no place where he is not:
 ऎट्टु तिक्कु ऎऩ्ऱ पॊरुळैयुमुरैप्पर्। इप्पोदु ऎण् ऎऩ्बदु नीट्टल् विगारमाय् एण् आयिऱ्ऱु। एण्। ऎऩ्ऱ सॊल्लुक्के वलि, वळैवु ऎऩ्ऱाऱ्पोऩ्ऱ पॊरुळ् उण्डु। ऒरु कोणमुम् - ओरिडमुम् विडामलॆऩ्बदु मॊत्तत्तिल् तेऱुम् पॊरुळ्। (८)  
 ==
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र ऎम्-नम्म, ईर्श-स्वामियाद, कण्णन् - श्री कृष्णनन्नु, काण्बार् - काणबल्लवरु, आर्- यारु ? काणुव आ काणुव प्रकारवु, र्ऎ-यावुदु ? (अवनिगॆ) ऊणॆ - ऊटवु सेरिल्-हेळ बेकादरॆ, ऎल्ला उलकम् - सकललोकगळू, ओर्‌ तुण्णॆ-ऒन्दु कवळक्कू, अणा-सालदु; नीडो-अवनु वासमाडुव स्थलवो, शेण् पाल- परमपददल्लिरुवुदु; अवनो-अवनो, महखु(तन्नन्नु बिट्टु) मिक्क, ऎन्नॊरुळ्ळु - ऎल्ला वस्तुगळिगू, उयि‌-अनामि; एण्पालुम्-रेखा मात्रवू, शोर्रा-बिडदवनागि, ऎष्टु म्-ऎल्ला प्रदेशगळल्लि, परन्नु-व्यापिसि, उळनान-इरुववनागिद्दानॆ. 
+204
+
+ता॥ नम्म स्वामियाद श्रीकृष्णनन्नु काणुववरु यारु ? काणुव प्रकारवु यावुदु ? सर्वलोकगळू सेरिदरू अवन ऒन्दु कवळक्कॆ सालदु. ई रीति अवन ऊटदक्रम. अवन वासस्थलवो साक्षात्परमपददल्लि, अवनो सकलवस्तुगळिगू अन्तरात्मनागिदानॆ ; मत्तु कॊञ्चवू ऎडॆबिडदॆ सर्वत्र व्यापिसि इद्दानॆ. (अवन महिमॆयु ईप्रकार अपारवादुदरिन्द यारू अवनन्नु वस्तु 
+रॆन्दु भाववु.)
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) It is indeed impossible for any one to gauge the full extent of the Lord’s glory; even the exalted ones who are endowed with the capacity to delve into it, are not equal to the task. They too could touch only a fringe of it, just a peep, and no more.
+
+\(ii\) All along, reference was made to the Lord containing within His stomach, eating up all the worlds, during the period of deluge, making it appear to be a herculean task of gigantic magnitude. Now, it will be seen that all the worlds put together hardly constitute a morsel of food for the Lord, a mere fleebite [flea-bite].
 </details>
 </details>

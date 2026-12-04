@@ -34,6 +34,23 @@ surrounded by cool fields and golden walls where flags fly.
 
 “तिरुप्पुळिङ्गुडियल्लि शयनिसिरुववने\! नीनिरुव ई दिव्यक्षेत्रम तम्पाद गद्दॆ, हॊल, तोटगळिन्द सुत्तुवरॆयल्पट्टिदॆ. अदरल्लि मलगिरुवनीनू तम्पाद गुणमळ्ळवने\! आ ऊरिनल्लिरुव गोडॆगळू, प्राकारगळू बङ्गारदिन्द माडल्पट्टु सुन्दरवागिवॆ. ई ऊरन्नु नोडिये नाम धन्यरागिद्देवॆ. हागू परम्परॆयिन्दले निन्नसेवॆयन्ने माडिकॊण्डु, निन्नदेवालयवन्नु शुचि यागि इट्टुकॊळ्ळुमदल्लदे, निन्नअन्तरङ्ग सेवॆगळाद देवालयद गर्भगुडियन्नु स्वच्छगॊळिसु मदू, नीनु हिन्दिनदिन धरिसिद हळॆय हूमालॆगळन्नु तॆगॆदुहाकि, निन्न दिव्यमङ्गळ विग्रहवन्नु स्वच्छगॊळिसुमदे मुन्तादुवन्नु माडुत्तले बन्दिद्देनॆ. हीगॆ तप्पदे निन्नसेवॆ माडिकॊण्डु बरु त्तिरुव निन्नदासराद नमगॆ, नीनुहिन्दॆ भूमियन्नु अळॆयलु ऎत्तरक्कॆ बॆळॆद निन्नपाद कमलगळ न्नु नम्म तलॆय मेलिट्टु अलङ्करिसॆन्दु बेडुत्तेनॆ”. ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+रम्य  
+सौवर्णसौधैश्चयित! शुभपुळिट्टु ड्यभिख्य पुरे ७५) क्षेत्र क्षा पार्द सर्वयमखिलकुषवृत्तिं गा कृ रं चानन्याव चरणयुगे संश्रिता एव दासा...! कारुण्यात्मं पदां कुरु शिरसि च मे  
+भूमिमानायितं ते ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+May You, Oh Lord! reposing in Tiruppuḻiṅkuṭi whose golden walls  
+Are with creepers adorned alongside fields and gardens cool,  
+Shed your grace on us, your vassals from generations, by You blest  
+To cling to Your lovely feet and render service steadfast,  
+And may You my head decorate with Your lotus feet,  
+Which did once suitably expand and span all the worlds.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३६८५ - ०२</summary>
@@ -59,7 +76,7 @@ surrounded by cool fields and golden walls where flags fly.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
 
@@ -82,6 +99,7 @@ surrounded by cool fields and golden walls where flags fly.
 [^2_2_11]: बलात्कारेण ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
 
@@ -89,7 +107,6 @@ surrounded by cool fields and golden walls where flags fly.
 
 + ध्वजाओं से अलंकृत सुवर्णमय परकोटों से परिवेष्टित तथा शीतल जलाशयों व उद्यानों से युक्त तिरुप्पुलिंगुडि दिव्यदेश में शयन करने वाले हे नाथ ! कुल की मर्यादा के अनुरूप रहकर, पूर्व में अविद्यमान सद्गुणों को बढ़ाकर आपकी पावन सेवाओं में से अन्तरङ्ग सेवा करके आपके मनोहर श्रीचरणों से कभी अलग हुए बिना, कंङ्कर्य पथ के पथिक हम दासों पर कृपाकर, आपके त्रिविक्रमा- वतार में भूमि के विस्तार के अनुरूप बढ़ाये गये ( सर्वसुलभ ) अपने पादारविन्दों को ही हमारा शिरो- भूषण बना दीजिये ॥ २ ॥
 
-</details>
 </details>
 </details>
 
@@ -137,5 +154,28 @@ surrounded by cool fields and golden walls where flags fly.
 पुळिङ्गुडिक् किडन्दाऩुक्कु कुडिक्किडन्दारिडम् किरुबै वेणुम्; तगुम्। अडिमैयिल् ऎङ्गळ् अडिमै तीर्त्तमाऩ अडिमै। तीर्त्तम् - पवित्रमाऩदु सुत्तमाऩदु उऩक्कॆऩ्ऱे तीर्क्कप्पट्टदुमाम्; वेऱु पलऩैच् चिऱिदुम् नोक्कामलिरुप्पदाल्। मेलुम् इदु कुऱ्ऱेवल्। पगवत्कर्म। स्नान सन्द्योबासऩ ऒळबासऩ अक्ऩिहोत्रादिगळ् पोलल्लामल् अवऱ्ऱिऱ्कुम् मेलाऩ माला करण तीबारोबण आलयसोदनादिगळाऩ अन्दरङ्ग कैङ्गर्यङ्गळ्। नाङ्गळ् अडिगडवामलिरुक्कुम् अडियरावोम्। अडियार्गळुक्कु अडिसूट्टुवदु पॊरुन्दुम्। आगैयाल् ऒरु नाळावदु तेवरीरे तम् तिरुवडिगळ् इरण्डैयुम् मुऩ् मालियिडम् मूवडिबॆऱ्ऱबोदु तूक्कि अळन्दाप्पोले किरुबै सॆय्दु तामे निमिर्त्तुच् चॆऩ्ऩिमेल् वैत्तरुळवेणुम्। इदऱ्कु मेल् ऎऩ्ऩ अणि ऎङ्गळुक्कु वेण्डुवदॆऩ्ऱबडि।  
 कुडिक्किडन्दु, परदाऴ्वाऩ पट्टणत्तिलुळ्ळारै यॆल्लाम् अऴैत्तुच् चित्रगूडम् सॆऩ्ऱु 'परिबोक्तुम् व्यवस्यन्दि पॆळरा वै तर्मवत्सलम्' ऎऩ्ऱु ऎल्लोरुम् उमदु अडिमैयिलीडुबट्टिरुक्किऱार्गळॆऩ्ऱु विज्ञाबित्ताऩ्। पौरा: ऎऩ्ऱ सॊल्लाल् पुऱ्पा मुदलाऩ स्तावरङ्गळुम् वरमुडियामल् आसैप्पट्टु निऱ्किऱऩ ऎऩ्ऱु तॆरिवित्तुच् चरणमडैन्दाऩ्। इदऩाल् ऎल्लाम् पिऩ्ऩे मोक्षम् पॆऱ्ऱऩ। अदुबोल् कुडिक्किडन्दु आट्चॆय्य विरुप्पम् वेण्डुमॆऩ्ऱबडि।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति कूडिकॊळ्-तोरणगळिन्द अलङ्करिसल्पट्ट, पॊ मदिळ् सुवर्णमयवाद प्राकारगळिन्द, शू-परिवृतवाद, कुळि- शीतळ वाद, वयल्-क्षेत्रगळन्नू, शोलॆ- उद्यानगळन्नू उळ्ळ, तिरुप्पु स्टुडि - श्रीपुळिङ्गुडि दिव्य देशदल्लि, किडनाने - शयनमाडिदवने, कुडिक्किडन्नु - कुलक्रमवागि सेवॆमाडलु बन्दु निन्तु, आक्कम् शॆयदु - कैरवम्माडि, तीर् - प्रयोजनान्तरापेक्षॆयन्नु निवारणमाडिद, निष्ठॆ अडिमै-निन्न कैज्ञरगळल्लि, कुङ्कॆवल् शॆम्दु- अरण्य सेवॆयं माडि, उक् पॊन्नडि-निन्न रम्यवाद पादगळन्नु, कडवादे-बिडदे, मूवरुकिन (पारतद) सन्मार्गदल्लि नडॆयु तिरुव, अडियरो‌क्कु–दासभूतराद नमगॆ अरुळि - कृपॆमाडि, नी-नीनु, ऒरुनाळ् -ऒन्दुदिन पडिक्कु-भूमिगॆ, अळवाक-प्रमाण वागि, निमिर्‌-नीडि अळॆद र्नि-निन्न, पादपळ्ळियम-पादारविन्न वन्नॆ, तलैक्कणियाय् नन्न तलॆगॆ अलङ्कारवागुवन्तॆ माडु.
+
+ता॥ सुवर्णमय प्राकारावृतवाद सस्यक्षेत्रोद्यानपरिवृत वाद श्रीपुळिङ्गुडियल्लि शयन माडिरुववने 
+कुलक्रमवागि सेवॆ 
+माडलु बन्दु निन्तु निन्न अन्नरङ्ग कैङ्करगळन्नु माडि निन्न पाद गळन्नु बिडदॆ सन्मार्गप्रवृत्तराद नमगॆ कृपॆमाडि, नीनु ऒन्दुदिन भूमियन्नु अळॆद निन्न पादप जवन्नु नन्न तलॆगॆ अलङ्कारवागु 
+वन्तॆ माडु. 
+396 
+नननु शतक.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) While praying unto the Lord at Tiruppuḷiṅkuṭi that He be pleased to place His lotus feet, the safe and easy refuge of one and all, on his head, the Āḻvār expatiates on his steadfast servanthood (śeṣatva), which lends itself to four components, namely, strict adherence to the traditional creed of exclusive service unto the Lord and His devotees, enhancing the family name by enriching the tradition through rare conduct without precedent, rendering service unto the Lord with single-minded devotion, untainted by worldly pursuits and unflinching subservience to the Lord’s will, as distinguished from service rendered at one’s own sweet will. In regard to these components of servanthood, the illustrious author of ‘Ācārya Hṛdayam’ puts the Āḻvār on a par with Bharata. When sage Vaśiṣṭa and the council of Ministers of King Daśaratha wanted to make Bharata, the king, in place of Śrī Rāma sent into exile, Bharata would not agree to it, on the ground that it would mark a daring departure from the established tradition of the Ikṣvāku dynasty whereby only the eldest son wore the crown. It is this traditional sanctity that the Āḻvār also emphasises in this song.
+
+\(ii\) Indeed, Bharata added lustre to the traditional glory by leading the austere life of an ascetic during Rāma’s exile, lying on a bare floor and getting his body smeared with mud and so on. Likewise, saint Nāmmalvār stood with eyes dried and parched-up lips, bailed out, with his palms the torrential tears from his eyes and fell down on the floor, fainting with grief, during those moments of extreme desolation, when the Lord did not favour him with His vision.
+
+\(iii\) No doubt, both Lakṣmaṇa and Bharata served Śrī Rāma and yet, there was a fundamental difference between them. Whereas Lakṣmaṇa would insist that he shall follow Śrī Rāma into exile and serve Him, in every conceivable manner, Bharata’s stance was one of total subservience to Śrī Rāma’s sovereign will. Although his mission of getting Sri Rāma, back home from exile, did not succeed, yet Bharata was happy that he could at least get the Lord’s pair of sandals, as His Regent, to be installed on the throne during His absence from Ayodhya. The Āḻvār claims that he is also made of the same stuff as Bharata and is, therefore entitled to the Lord’s grace. The Āḻvār also invokes the Lord’s pair of feet which, in fact, had been set by Him on one and all, without distinction of high and low, during His Avatāra as the sprawling Tṛvikrama.
+
+\(iv\) As regards the description, in this song, of the pilgrim centre, as one enclosed by scintillating walls adjoining fertile fields and cool gardens, there is a juicy interpretation from Nampiḷḷai, which none but one of his gigantic intellect could conceive. The grief of Sītā, in captivity, was two-fold, namely, (i) melancholy due to her misgivings about Śrī Rāma’s intention in regard to redeeming her, in view of the enormous lapse of time and (ii) dejection due to separation from her Lord. The first vanished on her meeting Hanumān. So also, the Āḻvār’s dejection falls into two distinct compartments, namely, (i) apprehension of the possibility of anything untoward happening to the Lord reclining in this land of dark nescience and (ii) inability to mingle with the Lord to his heart’s fill. The first part of the Āḻvār’s disquietude gets eliminated by the stately walls enclosing the holy place and what remains is the second for allaying which the Āḻvār makes the prayer, as in the third line of this song.
 </details>
 </details>

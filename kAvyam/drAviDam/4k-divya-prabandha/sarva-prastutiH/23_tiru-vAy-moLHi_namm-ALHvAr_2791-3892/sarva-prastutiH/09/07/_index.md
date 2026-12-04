@@ -4,6 +4,14 @@ title = "+०७ ऎङ्कानलगङ्कळिवाय्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+रम्यत्वात् श्रीतुलस्या श्रितजनसहितत्वेन पद्माक्षतायाः  
+स्वामित्वात् सत्परञ्ज्योतिरिति कथनतः श्रीधरत्वातिकीर्त्या ।  
+पुष्पश्यामत्वभूम्ना रथचरणमुखस्वायुधत्वाद्युदन्तैः  
+शौरेर् धीमान् शठारिर् घटकमुखसुविस्रम्भणीयत्वमाह ॥ (9-7) 109
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 स्वीयं वियोगिजन हन्तृ निजाभिरूप्यं  
@@ -14,7 +22,7 @@ title = "+०७ ऎङ्कानलगङ्कळिवाय्"
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००, प्रवेशम्)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ७</summary>
 
@@ -26,6 +34,7 @@ title = "+०७ ऎङ्कानलगङ्कळिवाय्"
 [^7_459_4]: विलक्षणत्वात् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ७</summary>
 
@@ -33,5 +42,18 @@ title = "+०७ ऎङ्कानलगङ्कळिवाय्"
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+The Āḻvār sustained himself, in a way, by contemplating the Lord’s auspicious traits, as in the last decad. In the process, he, however, developed a deep yearning for direct perception of the Lord. This led him on to send emissaries to the Lord to come down and grace him with His presence. And now, here is the last of the four decads in which messages were sent to the Lord by the Āḻvār, figuratively transformed as a forlorn female lover, the other three being I-4, VI-1 and VI-8. It may be recalled that the destinations of the messages sent to the Lord in the earlier decads, were the Milk-ocean, where the Lord stays in His ‘Vyuha’ form, the seat of creative activity, His incarnate forms and His transcendental Form in Heaven as well as His ‘Antaryāmi’ or hidden Form, as the Internal Controller. The traits of the Lord, which held out a special fascination to the Nāyakī, while sending those messages, were, Forgiveness, His creed or pledge to extend protection to His devotees and His feeling of oneness with His devotees (aikarasya) (*i.e*.) sense of identity with them and deep compassion. The message, as in this decad, is, however, addressed to the Lord in His ‘Arca’ (Iconic, worshippable) form, the special accent being on His enchanting beauty.
+
+Vide aphorism 156 of ‘Ācārya Hṛdayam, Put briefly, the message in this decad, to be conveyed by the birds to the Lord, is:
+
+> “Oh, Sire, enshrined as You are in Tirumūḻikkaḷam (a pilgrim centre in
+> Kerala state), You seem to have got completely absorbed in the company
+> of Your consorts and proximate attendants, to the exclusion of poor
+> Parāṅkuśa Nāyakī. Alas! the Nāyakī, enthralled by Your exquisite
+> beauty, can hardly brook separation from You any longer. Please take
+> note of this fact and hasten to her”.
 </details>
 </details>

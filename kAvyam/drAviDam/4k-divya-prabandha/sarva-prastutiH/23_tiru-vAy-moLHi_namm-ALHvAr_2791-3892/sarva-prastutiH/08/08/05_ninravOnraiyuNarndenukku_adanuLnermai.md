@@ -34,6 +34,27 @@ yet it is a good thing and abides even beyond knowing.
 
 शरीर, बुद्धि, अहङ्कार मुन्तादुवॆल्ल अळिदरू, तानु अळियद आत्म ऎम्ब स्वरूपवन्नु स्वामिय कृपॆयिन्द नानुअरितॆनु. अदु बहळ सूक्ष्मवागियू, विलक्षणवागियू इरुमदरिन्द, ऎन्थाज्ञानिगळू, मुञ्चॆइद्द वस्तुगळन्तॆ इरुमदॆन्दो, ईग इरुव वस्तुगळन्तिरुमदॆन्दो गुरु गळ बळि व्यासङ्गमाडियो केळियो अथवा तावे अध्ययनमाडियो अरियलागद्दु, ज्ञानि गळिन्द केळि मननमाडियू अरियलु साध्यवागद्दु, अदुहीगिदॆ ऎम्बुदन्नु नानु हेगॆ अरितॆ ऎन्दरॆ, शरीरवन्नु, प्राणवन्नु, मनवन्नु (पञ्चकोशगळन्नू) ऒन्दर हिन्दॊन्दरन्तॆ दाटि, अम गळिगिन्तलू, इदु भिन्नवागिरुमदॆन्दू अल्लि सूक्ष्मवागिरुमदॆन्दू, अमगळ सम्बन्धविल्लदॆयू इदु तन्नकार्यवन्नु माडुमदक्कॆ शक्तवादुदॆन्दू अरितॆ. रूप, रस, गन्ध मुन्ताद इन्द्रियगळ कार्यगळिन्दलू, आत्मस्वरूपवन्नु अरियलागदु ऎन्दू नानु तिळिदुकॊण्डॆ”. ऎन्दु आऴ्वाररु ऒप्पिकॊळ्ळुत्तारॆ. निज आत्मस्वरूपवन्नु अरियलु नम्मन्था सामान्यदिन्द साध्यविल्ल. आदरॆ आऴ्वा ररिगिदु साध्य.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+आत्मज्ञानवतोऽपि मे न विलसेत्सूक्ष्मस्वरूपं च तत् प्राज्ञानामपि दुर्गमं हि ! विशदज्ञानेऽपि दुर्दर्शता । एवं चेदमुपर्युपर्यपि महागूढं सुसूक्ष्मं भवे- तत्तद्देोषगुणाद्यतीत ममलज्ञानात्मकं दुर्ब्रहम् ॥  
+२०१  
+२०२  
+सहस्रगाथारत्नावली ।  
+६, नवायू आनम् कहन्दु पोयू-  
+नानाज्ञानमतीत्य शुद्धमनसा सर्वेद्रियाणां जया -- दुर्वारामित-सत्प्रधान - विविधज्ञानात् स्वयं चात्मनः । निर्मूल्यापि सुखं च दुःखमखिलं सङ्गाच्च मुक्तो यदि स्यान्मुक्तिः क्षणतः किलेयमपि च प्राप्यैव मुक्तिः क्वचित् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+The subtle beauty of the Soul, eternal and intelligent, the Lord’s attribute,  
+None can comprehend, in terms concrete, as this or that  
+And much less visualise;’tis indeed very much apart  
+From matter and does its components, one by one, excel;  
+One can’t with things material compare and tell,  
+’Tis good or bad and yet He did reveal  
+Unto me, in its true perspective, my soul.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३६४४ - ०५</summary>
@@ -60,7 +81,7 @@ yet it is a good thing and abides even beyond knowing.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
 
@@ -79,6 +100,7 @@ yet it is a good thing and abides even beyond knowing.
 [^8_5_2]: स्वभावतः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
 
@@ -88,7 +110,6 @@ yet it is a good thing and abides even beyond knowing.
 
 परिशीलन किये हुए मेरे तथा मुझ जैसे किसी श्रेष्ठ ज्ञानियों के द्वारा भी उस ( आत्मा ) में विद्यमान विलक्षण स्वभाव को 'यह वैसा है, ऐसा है' इस प्रकार किञ्चित् मात्र भी जानना अशक्य है; अर्थात् अनुभूत और अनुभूयमान नश्वर व नानारूप पदार्थों से विलक्षण होने के कारण, आत्मा के स्वभाव को 'यह वैसा है, ऐसा है' इस रूप में कोई नहीं जान सकता । किसी प्रकार जानने पर भी उसका साक्षात्कार दुर्लभ है । वह आत्मा परात्पर है, अर्थात् देह, इन्द्रिय, मन, प्राण से परे बुद्धि, उससे भी परे है । इस प्रकार ( अन्नमय, प्राणमय, मनोमय आदि से ) ऊपर जा जाकर ( क्रमशः विचार करने पर) उनके किसी भी विकारादि स्वभाव से रहित, उनके सम्बन्ध से शून्य, तथा उनके गुण या दोषों से युक्त है - ऐसा जानने में अशक्य, स्वतः विलक्षण ( ज्ञानानन्द स्वरूप ) और इन्द्रियजन्य ज्ञान का वह अविषय है । ( इस गाथा में सांख्य शास्त्र के अनुसार तत्वों की गणना और उसके ज्ञान में श्रम दिखाया गया है ) ॥ ५ ॥
 
-</details>
 </details>
 </details>
 
@@ -132,5 +153,26 @@ yet it is a good thing and abides even beyond knowing.
 (इप्पडि उणर्न्देऩ्)  
 ऒरुवरुक्कु ऎऩ्बदु उणरलागादॆऩ्बदोडु सेरुवदाल् अदे पॊरुळिल् उणर्न्देऩुक्कु ऎऩ्बदु पॊरुन्दादु। आगैयाल् उणर्न्देऩुक्कु ऎऩ्बदऱ्कु उणर्न्द ऎऩ् मदप्पडि-ऎऩ्ऩालऱियप्पट्टबडि ऎऩ्ऱ पॊरुळाम्। अऱिवु ऎव्वाऱॆऩिल्, अदैच् चॊल्वदु मेले मुऴुप्पाट्टुम्। अऩ्ऱि, मेऱ् पाट्टुक्कळिलुम् उणर्न्देऩुक्कु ऎऩ्बदु सेरलाम्। तेय्न्दु अऱ्ऱु इत्यादियाल् अबहद पाप्मा इत्यादिगळुम्, नऩ्ऱाय् ऎऩ्ऱु, सत्यगाम इत्यादियुम् सॊल्लप्पडलाम्, अप्पोदु तोषमिऩ्मै कुणमुडैमै ऎऩ्ऱ, प्रजाबदि वाक्यत्तिऩाल् ओदिऩ अंसङ्गळैक् कुऱित्तदाम्। इप्पडिप्पट्ट आत्म स्व रूबत्तै सार्वाग सौगदसाङ्ग्य तार्क्किगादिगळ् ऎङ्गे अऱियप्पोगिऱार्गळॆऩ्ऱदैयऱिविक्क ञाऩम् कडन्ददे ऎऩ्ऱदॆऩ्ग।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+ता॥ (आत्मज्ञानवुळ्ळ ननगॆ अदरॊळगिन सूक्ष्म वैलक्षण्यवु तिळियदेहोयितॆन्दु साङ्ख्य मतरीत्या हेळुत्तारॆ) ऎन्तह ज्ञानाधि करिगू तिळियलशक्यवागियू, तिळिदाग्यू नोडलशक्यवागि, मेलॆमेलॆ अतिसूक्ष्मवागि दुरवगाहवागि आत्मन ज्ञानानन्न वैलक्षण्यवु ननगॆ इन्द्रियातीतवागि होयितु.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+In the opening song of this hymnal (1-1-1), the Āḻvār acknowledged the fact that he had been graciously endowed. by the Lord with knowledge, full and complete. Knowledge of his soul, its characteristics, special features and interrelation with the Lord etc., would have doubtless been imparted to him then, as part of the vast range of that knowledge. The emphasis, however, rested on God-love (matinalam) and all that knowledge acquired by the Āḻvār got rooted in it. (Bhaktirūpāpanna Jñāna). The Āḻvār did not, therefore, turn his attention to the study of his soul, as such, a mere firefly, compared with the splendour of the Supreme Lord. It has, however, become necessary now for the Lord to impress upon the Āḻvār the grandeur of his soul and its glorious impact on Him, in the particular context, explained in the preamble to this decad. The Lord has now condescended to exhibit the soul as His mode, that is, one related to Him, as the predicate is to the subject or attribute
+
+is to substance. Even the wisest and the best informed individuals, with the most strenuous mental effort (yoga) or psychic meditation, cannot perceive this wonderful entity, the soul (Ātmā) not comparable with the external objects, with form and content, discerned by the senses. The soul transcends the several vestures veiling it, which could be grouped as ‘body’ (annamaya) or as the senses, ‘prāṇa’ or the vital spirit (Prāṇamaya) or ‘manas’ (manomaya), the mind, or ‘buddhi’, the will. Not falling within the mischief of the modifications and corruptions to which all these are subject, the soul is very subtle and distinct from any of these, not cognisable as ‘good’ or ‘bad’, being outside the purview of sense-knowledge.
+
+Neither by speech nor by any process of thought would it be possible to disclose the true nature of the soul in its entirety, even by those who have made great advance in spiritual knowledge. c.f. what the Lord said to Arjuna in Bhagavad Gītā.—
+
+> “To know, to see and to enter into the true nature of the soul is
+> difficult”.
+
+The soul is thus, by itself, a unique entity (truth), characterised by its own special attributes of intelligence (jñāna) and bliss (ānanda).
+
+As the illustrious Ācārya Empār would put it, in the preceding songs, the soul was referred to as an appendage to the Lord, His dependent, an attribute (viśeṣaṇa), the Lord being the substance (viśeṣya); in the four songs commencing from this one, the soul is dealt with as a singular entity, characterised by its own attributes of intelligence (jñāna) and bliss (ānanda).
 </details>
 </details>

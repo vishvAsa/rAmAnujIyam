@@ -34,6 +34,17 @@ as all the three worlds look on in awe and wonder.
 
 तिरुप्पुळिङ्गुडि क्षेत्रदल्लि मलगि, वरगुणमङ्गै ऎम्बक्षेत्रदल्लि कुळितु, श्रीवैकुण्ठवॆम्ब दिव्यदेशदल्लि निन्तु, ननगॆ दर्शन नीडुत्तिद्दीयॆ. नानु निनगॆ तक्कवनल्लवागिद्दरू नन्न मनस्सिनल्लि ऎडॆबिडदे वासमाडुत्तिद्दीयॆ. इष्टॆल्ला उपकारगळन्नु माडिद्दरू, नीनु कृपॆयिन्द इन्नॊन्दु उपकारवन्नु ननगॆ माडबेकु. नन्नन्नु निन्नदासनागि माडिकॊण्डवने\! नाम निन्न कल्याण गुण गळन्नु हाडुत्तिरलु, अदन्नु केळि आनन्दवन्नु अनुभविसुत्ता, निधानवागि गम्भीरवागि नडॆदु बर बेकु. अदन्नुकण्डु नाम सन्तोषदिन्द घोषमाडुत्तिरबेकु. निन्न कॆम्पाद तुटिगळु इन्नू कॆम्पागि, सुन्दरवागि एनो हेळुवन्तॆ तुडियुत्तिरलु, नीलमेघदन्तॆ दिव्यशरीरमळ्ळ नीनु, नाम निन्नन्नु अनुभविसुमदक्कॆन्दे गम्भीरवागि नडॆदु बा”. ऎन्नुत्तारॆ.
 </details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+You did unto me clarity impart and would from me never depart,  
+Oh, my Master, reposing in Puḷiṅkuṭi. You remain seated  
+In Varakuṇamaṅkai and in Vaikuṇṭam You keep standing,  
+May You unto me shed Your grace cool that shall astound  
+The worlds three and make us dance with joy, let us also behold  
+Your bewitching fruit-like lips like unto the coral creeper  
+That entwines the dark cloud, laden with limpid water.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३६८७ - ०४</summary>
@@ -59,7 +70,7 @@ as all the three worlds look on in awe and wonder.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
 
@@ -79,6 +90,7 @@ as all the three worlds look on in awe and wonder.
 [^385_5]: चन्दनम्.
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
 
@@ -87,7 +99,6 @@ as all the three worlds look on in awe and wonder.
 
 + तिरुप्पुलिगुडि क्षेत्र में शयन कर, वरगुणमंग (तोताद्रि ) क्षेत्र में बैठकर, श्रीवैकुण्ठ नामक क्षेत्र में खड़े रहकर, मेरे निर्मल चित्त के मध्य से अन्यत्र गये बिना, मुझे नियन्त्रित करने वाले हे प्रभो ! मुझ पर कृपा करके (अनुसन्धान करने वालों के हृदय को ) सुशीतल करने वाले शीलादि गुणों की, तीनों लोकों के द्वारा स्तुति पूर्वक आश्चर्य प्रगट करने पर, तथा हमारे द्वारा नर्तन करके खड़े होकर कोलाहल मचाने पर, स्वच्छ जल पूर्ण मेघ में विद्यमान प्रवाल रूप पुष्पवत् लाल अधर की शोभा के साथ आप दर्शन देने के लिए पधारिये ॥ ४ ॥
 
-</details>
 </details>
 </details>
 
@@ -140,5 +151,14 @@ as all the three worlds look on in awe and wonder.
 नाङ्गळ् कूत्ताडि निऩ्ऱार्प्प॥। नी॥। वाराय्। पिळ्ळै यऴगिय मणवाळ अरैयरै ऒरुनाळ् पॆरुमाळ् अरुळप्पाडिट्टु, 'नाम् इङ्ङऩे नडक्किऱोम्। अदऱ्कीडाग नी आडु' ऎऩ्ऱाऩाम्। अरैयरुम्, ऎऩक्कु आट्टत्तिल् सिक्षैयिल्लै। कूऴ्दुऴावियाऩ अडियेऩ् ऎप्पडि आडवल्लेऩ्। 'तेऩुगऩ् पिलम्बऩ् काळिय ऩॆऩ्ऩुम् तीप्पप्पूडुगळ् अडङ्गवुऴक्कि, काऩगम् पाडियुलावियुलाविक् करुञ्जिऱुक्कऩ् कुऴलूदिऩबोदु, मेऩगैयोडु तिलोत्तमै यरम्बै युरुप्पसियर् अवर् वॆळ्गि मयङ्गि, वाऩगम् पडियिल् वाय्दिऱप्पिऩ्ऱि आडल्बाडलिवै माऱिऩर् तामे" (पॆरिया-३।६।४) ऎऩ्ऱबडि, नी काऩगत्तिल् पूडुगळै यऴिक्कुम् पोदु सॆय्द आडलुक्कुम् पाडलुक्कुमे तङ्गळ् आडल्बाडलीडागा ऎऩ्ऱु इयऱ्कैयाऩ वल्लमै पॆऱ्ऱ वाऩत्तिलुळ्ळ अप्सरस्सुक्कळे वॆळ्गिप् पिऱगु आडल्बाडल्गळै विट्टुविट्टऩरे, ऎऩक्केदु वल्लमैयॆऩ्ऱु विज्ञाबित्तऩराम्। इङ्गे आऴ्वार् ऎम्बॆरुमाऩै विळित्तु नी वरुम् अऴगुक्कुत् तक्कबडि नाङ्गळ् कूत्ताडि निऩ्ऱार्क्कवेणुमॆऩ्गिऱायागिल् अन्द वल्लमैयैयुम् नी अळिक्कवेण्डुमॆऩ्ऱु वेण्डिऩदाम्। अव्वाऱिऩ्ऱि, नाङ्गळ् उऩदु सीर्गळैक् कण्डु कळित्तुक् कूत्ताडि निऩ्ऱार्क्कुम् पोदु नी अव्वाट्टत्तिऱ्कु ईडाऩ नडैयिले वन्दरुळवेणुमॆऩ्ऱु  
 वेण्डुगिऱारागिल् अच्चत्तिऱ्कु इडमिल्लै यॆऩ्ग।
 </details>
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) In His iconic manifestation, the Lord assumes different postures; in certain pilgrim centres, He reposes, in some, He is seen seated, while, in others, He keeps standing. These can be adored individually as well as collectively, as in this song. As Saint Nammāḻvār contemplated on the manifestations of the Lord, in His worshippable Forms, at the various pilgrim centres, certain special aspects and attributes of the Lord presented themselves to him, forming the subject-matter of his meditation, in each centre. Thus, these three holy places, jointly mentioned here, throw light, according to the illuminating author of “Ācārya Hṛdayam”, on the three progressive stages of God-love, known as “Para Bhakti” “Para Jñāna”, and ‘Parama Bhakti’.
+
+Having endowed the Āḻvār with clarity of thought, shorn of doubt, discrepancy and deviation (8-8) and kindled in him God-love of rare magnitude, the Lord is now nestling round him in various postures, eager to get hold of him at the pinnacle of his devotion (parama Bhakti). The Lord is in the same predicament, as one, with pinching hunger, moving impatiently, in and around the kitchen where food is being cooked, vide aphorism 177 of ‘Ācārya Hṛdayam’.
+
+\(ii\) It will certainly astound the denizens of the three worlds when they see that the Lord has responded to the entreaties of the Āḻvār and come out of His repose; the Āḻvār and the fellow-devotees will bubble with joy and dance, on seeing the Lord’s bewitching smiles from His radiant, red lips.
 </details>
 </details>

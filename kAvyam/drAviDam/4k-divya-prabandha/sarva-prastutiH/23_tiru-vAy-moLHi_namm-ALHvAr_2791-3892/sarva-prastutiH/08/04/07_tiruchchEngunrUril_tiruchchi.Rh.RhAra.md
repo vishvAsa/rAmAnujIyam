@@ -35,6 +35,21 @@ stays in my heart and shines.
 
 तिरुच्चॆङ्गन्रूरिनल्लि तिरुचित्तारु ऎम्बनदिय तीरदल्लि ऎल्लरूकाणुवन्तॆ नॆलॆसिरुव स्वामि यादवनु सुन्दरवाद कॆन्दावरॆयन्था नसुगॆम्पाद कण्गळू, हवळदन्तॆ कॆम्पाद तुटिगळू, कॆम्पुतावरॆयन्था हस्तगळू, पादगळू, कॆम्पु तावरॆयन्था आळवाद नाभियू लक्ष्मीदेविय वासस्थानवादद्दरिन्द कॆम्पादवक्षस्थलवू, सायङ्कालद आकाशदन्तिरुव पिताम्बरवू, उदयिसुत्ति रुव सूर्यनन्तॆ प्रकाशिसुत्तिरुव किरीटवू, ऎदॆयल्लि मुत्तिनहारवू, आभरणगळू, आयुधगळू आगिरुव शङ्खचक्रगळू, इतरआयुधगळू, हॊळॆयुवन्तॆ यावागलू नन्न मनस्सिनल्लि निन्तिद्दानॆ.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+श्रीरम्यादीशपुरां लघुसरिदुपकण्णाश्रयहरिर्मॆ  
+चित्र नित्यं चकास्ति स्वयमहह! सरोजाक्षि-बिम्बा धरा । पद्मां हस्तिश्च पद्मररुणमकुटन्नाभिपद्मश्च पद्मां धृता वक्षसौ श्रीकटवसनधरो हारदिव्यायुधाद्य 3 ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Lodged in my heart for ever is the Lord, I envision,  
+In Tirucciṟṟāṟu with red lotus-eyes, coral lips and feet red,  
+Red palms, the navel lovely, bearing the lotus red,  
+The chest red, bearing (Lakṣmi) the lotus-born,  
+Silken robes red, the crown red, the lovely jewels and gleaming weapons.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३६०२ - ०७</summary>
@@ -60,7 +75,7 @@ stays in my heart and shines.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
 
@@ -79,6 +94,7 @@ stays in my heart and shines.
 [^265_2]: भगवत्सम्बन्धज्ञानशून्यानामित्यर्थः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
 
@@ -86,7 +102,6 @@ stays in my heart and shines.
 
 + तिरुच्चंगनूर के तिरुचित्तार क्षेत्र में देखे गये वे स्वामी, सुन्दर लाल कमल सदृश नयन, लाल अधर, लाल चरण, लाल करकमल, सुन्दर लाल कमल युक्त नाभि, लाल-कमलवत् वक्षः. श्रेष्ठ पीताम्बर, लाल किरीट, हार और आयुध के चमकते हुए, सर्वदा मेरे चित्त में विद्यमान हैं ॥ ७ ॥
 
-</details>
 </details>
 </details>
 
@@ -129,5 +144,22 @@ stays in my heart and shines.
 ऎऩ् सिन्दै उळाऩ्।-ऎऩ् नॆञ्जिल् निऩ्ऱरुळिऩाऩ्।  
 ऊर् सॆङ्गुऩ्ऱूराऩबडियाल् अदऱ्केऱ्प इवऩ् तिरुमेऩिये सिवन्ददो ऎऩ्ऱु निऩैक्कुम्बडि इयऱ्कैयाऩ नीलमाणिक्क निऱत्तिऱ्कुप् पगैत् तॊडैयागच् चिवन्दु विळङ्गुम् तिरुक्कण्गळ् मुदलाऩ तिव्यावयवङ्गळुडऩ् पॊऩ्मेऩियाऩ पिराट्टियिऩ् ऒळियिऩाल् मिऩ्ऩलिऩॊळियाल् मेगत्तिऩ् निऱम् पोल् तिरुमार्बिऩ् नीलनिऱम् मऱैन्दु सिवप्पे विळङ्गानिऱ्क, कीऴे पीदाम्बरमुम् तिरुवडिवरैयिल् सिवप्पाग विळङ्ग, इडैविडामल् सॆन्दामरैयेयॆङ्गुम् पूत्तुत् तामरैप् पच्चिलैयुम् पलविडङ्गळिल् काणप्पड इरुक्कुम् ऒरु तामरैत् तडागम् पोलवे (८-५-१) ऎऩ् नॆञ्जिले निलैत्तु निऩ्ऱाऩ् इमैयवरप्पऩ् ऎऩ्ऱबडि।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र तिरुच्चॆु नूरिल् - श्री रम्यादीत पुरियल्लि, तिरुच्चिया अदनुळ्-श्री लघुन दीतीरदल्लि, कण्ण - नानु कण्ड, अत्तिरुवडि-आ स्वामियु, शय्य कमल-अवन कॆन्दावरॆयन्तॆ इरुव, तिरुक्कण्णु- नेत्रगळू, शॆवायुम्-बिम्बाधरवू, शिव्वडियु-रम्यवाद पाद गळू, शॆय्य कैयुम्-रम्यवाद (कम्पाद) हस्तगळू, शय्य कमल- कॆन्दावरॆयन्तॆ इरुव, तिरु उन्नियुम्-नाभियू, शॆय्य कमलै- पद्मवासिनियाद लक्ष्मियुळ्ळ, मार्टु- वक्षस्सलवू शॆय्य उड्क यु-(कॆम्पाद) रमणीयवाद वस्त्रवू, शॆय्य तिरुमुडियु रम्यवाद किरीटवू, आरमुम्-हारवू, पडॆयु-दिव्यायुध गळू, तिक-चॆन्नागि प्रकाशिसुवन्तॆ, ऎनु-ऎन्दिगू, ऎण्णॆ शि नन्न मनस्सिनल्लि, उळर्नि-इरुत्तानॆ.
+
+ता॥ श्री रम्याद्रीशपुरियल्लि श्री लघुनदीतीरदल्लि नानु कण्ड आ स्वामियु ऎन्दिगू नन्न मनस्सिनल्लि अवन रम्यवाद नेत्राधर- पाद-हस्त-नाभि-श्रीवत्सवक्षस्थल-वस्त्र-किरीट - हार - दिव्यायुध गळॆल्ला चॆन्नागि प्रकाशिसुवन्तॆ वासमाडुत्तिदानॆ. 
+7302 
+अष्टम शतक, 
+निलवर् 
+नान्म वैयो‌,
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+The Āḻvār goes into the details of the Lord’s exquisite charm—the eyes, broad and bewitching, like the red lotus in fresh bloom, the stabilising smile, that is, the Lord’s smile from His coral lips which stabilises the attraction held out by His gracious looks unto the votaries, the lovely feet at which the votaries, enthralled by the Lord’s scintillating smiles, seek refuge, the hands that gather up and embrace those seeking refuge at His feet, the navel, the seat of all creation, the centre of eternal attraction and enjoyment, the winsome chest bearing the Divine Mother, the great intercessor, who could wean away even the ungodly and make them God-bent, the matching robes, the feardispelling crown proclaiming the Lord’s sovereignty and the beneficent weapons. With this intense enjoyment of the  
+Lord’s regal Form, inch by inch, could there at all be any room for any kind of fear in the Āḻvār’s mind?
 </details>
 </details>

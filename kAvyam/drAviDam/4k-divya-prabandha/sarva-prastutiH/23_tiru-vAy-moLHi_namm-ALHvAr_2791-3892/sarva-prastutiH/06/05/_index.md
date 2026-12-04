@@ -4,6 +4,14 @@ title = "+०५ तुवळिल् मामणिमाडमोङ्ग�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+शङ्खाच्चक्रादितश्च त्रिदशसुरतया सिन्धुशायित्वभूम्ना  
+तद्वच्चोदारभावाद् अरुणसरसिजाक्षत्वचिह्नाभिधानैः ।  
+देवीभिः सेव्यभावाद् अतिसुलभतया स्वेष्वतिस्निग्धभावाद्  
+बन्धुभ्यः स्वान् मुरारिर् विघटयति हठादित्यवोचत् शठारिः ॥ (6-5) 74
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 तस्यापि मानसतयाऽनुभवस्य बाह्य-  
@@ -14,7 +22,7 @@ title = "+०५ तुवळिल् मामणिमाडमोङ्ग�
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००, प्रवेशम्)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ५</summary>
 
@@ -27,6 +35,7 @@ title = "+०५ तुवळिल् मामणिमाडमोङ्ग�
 [^522_1]: काव्यम् ।
 [^522_2]: दैवकल्पितमनिवर्तनीयम्; अत्र सेतुनिर्माणकर्ता नलः ।
 
+</details>
 </details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ५</summary>
@@ -42,5 +51,11 @@ title = "+०५ तुवळिल् मामणिमाडमोङ्ग�
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+The theme of Nāyakī, Mother and Mate, that is, the Āḻvār expressing himself in the vein of a female lover, her mother and mate, by turns, has already been dealt with, *in extenso*, in the preamble to 1-4. Of the hundred decads, comprised in this work, as many as seventeen reflect the ‘Nāyakī’ aspect, seven are put in the mouth of the Mother and three voiced forth, by the mates. Taking this Sixth Centum alone, VI-1, VI-2 and VI-8 are the utterances of Parāṅkuśa Nāyakī, this one, the song of the mate while VI-6 and VI-7 are ascribed to the Mother. Thus, this centum reflects all the three types, like the fourth centum. As already elucidated, all these songs were, of course, the compositions of the Āḻvār, though ascribed to three different agencies, like unto the waters of the main river being conveyed through different channels. But then, let us now examine the necessity for the songs, in this decad, being put in the mouth of the mate.
+
+In V-6, we saw the Lord’s glory and grandeur, enumerated by Parāṅkuśa Nāyakī, possessed by the Lord. And now, the Āḻvār wishes to give expression to the depth of his love unto God. This only redounds to the greatness of the Lord, because all the auspicious qualities of the Lord and His unique prowess will go unheard, unnoticed and unsung but for His devotees who can revel in them and recount, just like the cool southerly breeze blowing in a depopulated place like the forest or the moonshine in the wilderness. Did not Periyāḻvār, in his opening song of benediction, pray for long life for himself also, so that he could keep on singing the Lord’s praise and praying for His safety? Is not Saint Nammāḻvār the Lord’s poet and will not the Āḻvār’s greatness be, therefore, but a reflection of the Lord’s own? Even so, it would not be quite appropriate for him to sing his own glory, albeit the reflected glory of God. And so, the mates are pressed into service and, in essence, it is the exposition of the Āḻvār’s God-love, Godhunger and God-thirst, by some of the devotees. Thus, in this decad, the mates are telling the elderly women around about the profusion of the Āḻvār’s love unto the Lord, enshrined in ‘Tolai—villimaṅkalam’, a pilgrim centre in the deep South (Tamilnādu) near about Āḻvār Tirunakari (Kurukūr), the birth place of the Āḻvār.
 </details>
 </details>

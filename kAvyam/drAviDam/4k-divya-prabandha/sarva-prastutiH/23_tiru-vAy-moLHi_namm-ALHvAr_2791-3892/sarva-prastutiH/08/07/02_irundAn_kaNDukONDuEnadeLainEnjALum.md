@@ -34,6 +34,21 @@ I do not know how that happened.
 
 आऴ्वाररु ईग तन्न चञ्चल मनस्सन्नु कुरिते चिन्तिसुत्ता तन्नन्ने निन्दिसिकॊळ्ळुत्तारॆ.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+मच्चित्तशासनपराण्यपि न्द्रियाणि दुर्निग्रहाण्यपि निगृह्य च साक्षिभूतः । नाथो महाद्विपवरे ऽतिदयालुरासी- दित्येतदत्र न किलाद्भुतमद्य भाति ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+The Lord’s grace unto the elephant, with feet large,  
+Does in my eyes no longer loom large,  
+For standing within me, firmly lodged,  
+He has worn down to naught the cruel senses five,  
+Which had kept my fickle mind in their grip tight  
+And He now keeps gazing at me, all the time.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३६३० - ०२</summary>
@@ -64,7 +79,7 @@ I do not know how that happened.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
 
@@ -86,6 +101,7 @@ I do not know how that happened.
 [^7_2_3]: 'बोरी' इति हिन्दीभाषायाम् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
 
@@ -93,7 +109,6 @@ I do not know how that happened.
 
 + भगवान्, मेरे चपल चित्त को वश करने वाली, शिक्षा देने में अशक्य (दुर्जय) विलक्षण चक्षु आदि पाँच इन्द्रियों को (अपने सौन्दर्य से) जीतकर शक्तिहीन बनाने के लिए मुझ से संश्लिष्ट होकर (मुझे) देखते हुए विराजमान हो गये हैं। बड़े पाद वाले गजेन्द्र के विषय में कृपा करने वाले सर्वेश्वर के द्वारा (मुझे) स्वयम् अर्थात् मुझ पर साक्षात् की जाने वाली जो कृपा है, इससे अधिक मैं नहीं जानता ॥ २ ॥
 
-</details>
 </details>
 </details>
 
@@ -137,5 +152,17 @@ I do not know how that happened.
 ।  
 इङ्गे ऎल्ला उरैगळैयुम् पिऩ्बऱ्ऱिऩाल् ऎऩदेऴैनॆञ्जाळुम् ऎऩ्बदु ऐवरुक्के विसेषणमागुम्। सबलमाऩ नॆञ्जैयाळ्वदॆऩ्ऱाल् साबल्यत्तिऩिऩ्ऱु नीङ्गुवदॆऩ्ऱ पॊरुळल्ल; इदु एऴैयायिरुन्दु ऐवरिऩ् आळ्गैयै सिरसा वहिक्किऱदॆऩ्ऱु। इऩि एऴैनॆञ्जाले आळप्पडुम् ऐवरॆऩ्ऱुम् उरैक्कलाम्। अप्पोदु साबल्यम् आळ्गैक्कुक् कारणमागुम्। मऩ्ऩियिरुन्दाऩ् ऎऩ्ऱविडत्तिले नॆञ्जिले ऎऩ्ऱॊरु सॊल्लैच् चेर्क्क वेण्डुम्। ऐवरै ऎऩ्ऱ इरण्डाम् वेऱ्ऱुमैक्कुप् पॊरुळिल्लै। ऐवर्गळ् ऎऩ्ऱऩ्ऱो पॊरुळ्गॊण्डदु। ऐ असैयॆऩ्ऩलाम्। आऩाल् आगरत्तिल् मुदलडियैयुम् इरण्डावदु अडियैयुम् तऩित् तऩियागप्पिरित्तु पॆरुमाऩुक्कु अन्वयिक्कुम्बडि उरैत्तिरुप्पदालुम् 'करणङ्गळ् इक्कुणमल्लदु मऱ्ऱॊरु कुणमऱियाददॊरुबडि' ऎऩ्ऱ वाक्यम् मऩ्ऩि ऎऩ्बदऩ् पॊरुळागक् कूडुमागैयालुम्, नॆञ्जु इरुन्दाऩ् ऎऩ्ऱु अन्वयम् कूऱिऩाल् नॆञ्जिले ऎऩ्ऱ सॊल् सेर्क्कामलिरुक्कलामागैयालुम्, ऐवरै आळुम् ऎऩ्ऱु सेर्त्ताल् वेऱ्ऱुमैयुम् वीणागामलिरुप्पदालुम् वेऱु विदमागप् पदवुरै वरैयप् पॆऱ्ऱदु। मेलडिगळिल् कजेन्द्राऴ्वाऩुक्कुच् चॆय्द अरुळ् मऱ्ऱ अरुळैक् काट्टिलुम् मेम्बट्टदायिऩुम् ऎऩक्कुच् चॆय्द अरुळुक्कु ईडागादॆऩ्ऱ करुत्तु ऎल्लोरुम् इसैन्ददे। अदऩाले तगुन्दाऩ् अरुळ् ऎऩ्बदऱ्कु ताऩ् तन्द अरुळ् ऎऩ्ऱु पूदगालमागवे उरै सॆय्दऩर्। आयिऩुम् आगरत्तिल् ऎऩक्कुप् पण्डु सॆय्दरुळिऩ ऎऩ्ऱु इरुप्पदु पॊरुन्दुमा ऎऩ्ऱाराय वेण्डियदागुम्। 'तम्मैयुम् कजेन्द्रऩैयुम् ऒऩ्ऱागप् पावित्तु, ऎऩक्कु मुऩ्ऩे सॆय्द ऎऩ्गिऱार्; कजेन्द्रऩुक्कु ऎऩ्बदे मुडिवाऩदु' ऎऩ्ऱु निर्वहिप्पर्। कजेन्द्रऩुक्कु मेलागप् पल अरुळ् ऎऩक्कु एऱ्कऩवे सॆय्दुळाऩ्। अप्पडि सॆय्द अरुळैयुम् इप्पोदु अरुळाग मदियेऩॆऩ्ऱुम् करुत्तागलाम्; पॊदुवाग यारुक्कुच् चॆय्युम् अरुळुम् इदऱ्कु ऒप्पागादॆऩ्ऱुम् करुत्तागलाम्। अप्पोदु तरुम् ऎऩ्बदऱ्कु तन्द ऎऩ्ऱे पॊरुळ् ऎऩ्बदु अवसियमिल्लै, ऎऩक्के इऩित् तरवेण्डुम् अरुळ् ऒऩ्ऱुमिल्लै। इदऩालेये ऎल्लाम् किडैत्तु विट्टदॆऩ्ऱे पॊरुळ् कॊण्डालॆऩ्ऩ ऎऩिल्, अप्पडियाऩालुम् इदु पुगऴुरैयेयऩ्ऱि उण्मैयागादु। पाह्य सम्च्लेषम्, मोक्षम् ऎऩ्ऱाऱ् पोऩ्ऱ विषयङ्गळिल् तऩियरुळ् वेण्डुमे। मऱ्ऱवुरैगळै यऩुसरित् तुप् पार्क्कुम्बोदु आगरत्तिल् ऎऩक्कु ऎऩ्ऱ सॊल् इरामलिरुक्कुम् ऎऩ्ऩ वेण्डियदागिऱदु। अन्दप् पाडत्तिल्, ताऩ्दरुम् कजेन्द्रऩुक्कु अरुळ् ताऩागच् चॆय्यविल्लै; अदु कदऱिऩ पिऱगुच् चॆय्यप्पट्टदादलिऩ्। आगवे तमक्कु मुऩ् सॆय्ददे ताऩागच् चॆय्ददॆऩ्ऱ करुत्तागलाम्। मऱ्ऱॊरुवरालागाद पोदु ताऩ् नेरिल् वन्दु तन्द अरुळ् ऎऩ्ऱु कजेन्द्र विषयमागवुम् ताऩ्दरुमॆऩ्बदऱ्कुक् करुत्तागलाम्। उसिदमाऩ वऴिगळै याराय्न्दु सुवैक्क।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+ता॥ नन्न चपलवाद चित्रवन्नु आळुव दुर्निग्रहवाद पञ्चे यगळन्नु वशीक रिसि अवुगळ चेष्टॆगळु नष्टवागुवन्तॆ नन्न मनस्सिनल्लि स्थिरवागि निन्तु चलिसदॆ इरुववनु ननगॆ माडिद उपकारवन्नु स्मरिसिद मेलॆ, अवनु गजेननिगॆ माडिद उपकारवु ऒन्दु उपकारवॆन्दे नानु भाविसलारॆनु.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+What the Lord did unto the Āḻvār was to destroy his formidable opponents, the five senses and wean him away from their mischief by exhibiting His charming beauty.
+
+In the case of Gajendra, the elephant, it was, no doubt, a long and grim struggle but it was just an encounter with a single crocodile, as against the five crocodiles, the five formidable senses, the Āḻvār was pitted against. And then, the venue was a mere pond in the case of Gajendra, whereas it was the vast ocean of Saṃsāra in which the Āḻvār was caught up. Again, Gajendra’s struggle with the crocodile lasted a bare thousand years, while the Āḻvār’s grim battle with life went right through a staggering past. Further, the Lord has got right inside the Āḻvār and keeps on looking at him with the same avidity with which a pauper from generations, keeps gazing at his new-found treasure. It has been said in Rāmāyaṇa that, after Śrī Rāma befriended Sugrīva, the monkey king, the two of them used to sit gazing at each other with insatiable joy, days on end. There at least, it was a sort of mutual pact, what could be termed as complimentary roles. In the case of the Lord’s help to the Āḻvār, however, it was all one-sided with no obligation on the Āḻvār. All these go to enhance the Lord’s grace unto the Āḻvār mani-fold and make the Lord’s succour of Gajendra, the elephant, pale into insignificance.
 </details>
 </details>

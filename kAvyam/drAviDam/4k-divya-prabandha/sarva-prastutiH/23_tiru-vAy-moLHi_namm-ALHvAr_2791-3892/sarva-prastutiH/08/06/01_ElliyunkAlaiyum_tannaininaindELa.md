@@ -33,6 +33,20 @@ is the god of Thirukaḍithanam where good devotees live.
 
 कडित्तानम् ऎम्ब दिव्यदेशम.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+नक्तन्दिवं स्मरत मामिति यः कृपालु  
+रस्मासु भाति तुलसीकुसुमाढ्यमौलिः । नाथस्य तस्य पुरमस्ति कटिस्थलाख्यं स्थानं हि शेषपदवीं भजतां पदं तत् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Tirukkaṭittāṉam, where reside the devotees rich, is the place  
+Where my Lord sporting tulaci garland cool and lovely, on His crown, stays,  
+And salves us, shedding on us solely His extra-ordinary grace  
+And making us meditate on Him always [day and night].
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३६१८ - ०१</summary>
@@ -65,7 +79,7 @@ is the god of Thirukaḍithanam where good devotees live.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
 
@@ -83,6 +97,7 @@ is the god of Thirukaḍithanam where good devotees live.
 [^6_4_3]: ३ (मूलपाठः) ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
 
@@ -90,7 +105,6 @@ is the god of Thirukaḍithanam where good devotees live.
 
 + रात-दिन अपने स्मरण से मुझे उज्जीवित करने के लिये अपनी विलक्षण कृपा को मुझे ही प्रदान करके अनुगृहीत करने वाले, सुन्दर दलयुक्त शीतल सुन्दर तुलसीमालासे अलंकृत शिर बाले, महो- पकारक सर्वेश्वर का ग्राम, भगवत्कैङ्कर्य रूपी सम्पत्ति से सम्पन्न भक्तों की अभिवृद्धि का स्थान तिरुक्कडित्तान ही है ॥ १ ॥
 
-</details>
 </details>
 </details>
 
@@ -132,5 +146,17 @@ is the god of Thirukaḍithanam where good devotees live.
 सॆल्वर्गळ् वाऴुम्-ञाऩ कैङ्गर्य श्री उडैय महाऩ्गळ् वाऴ्गिऩ्ऱ तिरुक्कडित्ताऩमॆऩ्ऱ तिरुप्पदियाम्।  
 इदुवरैयिल् ऎऩक्कुप् पल अरुळ्गळ् सॆय्द पॆरुमाऩ् तिरुवाय्मॊऴि यऩुसन्दिप्पार्क्कु ऎल्लियुम् कालैयुम् काणवागिऱाऩॆऩ्ऱु सॊऩ्ऩबडि। ऎऩक्कु ऎप्पोदुम् निऩैत्तिरुक्क अरुळ् सॆय्यप्पोगिऱवऩाय् अदऱ्कु मुऩ्ऩागवे तिरुक्कडित्ताऩम् ऎऴुन्दरुळिऩाऩ्। अङ्गे पॆरुमाळुक्कु परत्वाजर् पोले मिग प्रियमाय् कैङ्गर्यम् सॆय्युम् महाबागवदर्गळ् इरुप्पदाल् अवर्गळाल् अर्प्पणम् सॆय्यप्पॆऱुम् अल्लियन्दण्णन् दुऴायै मुडियिल् अणिन्दु कॊण्डु, “मॊय्बून्दामत्तण्दुऴाय् कडिसेर्गण्णिप् पॆरुमाऩे" ऎऩ्ऱु नाऩ् एङ्गि यऴुदेऩागैयाले कडित्ताऩत्तिले कण्णियणिन्दु, कडि सेर् कण्णि ऎऩ्ऱ ऎऩ् सॊल्लैप् पॊरुळ्बडवाक्क वेण्डुमॆऩ्ऱु तिरुवुळङ्गॊण्डु अणिन्दु वरुगिऱदागत् तॆरिविप्पाऩाय् अरुळ् सॆय्य निऩैत्ताऩ् पोलुमॆऩ्ऱबडि। कडित्ताऩम्, कडि- परिमळम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+ता॥ रात्रियू हगलू तन्नन्नु नावु चिन्निसि उद्बविसुवन्तॆ नमगॆ अनुग्रह परम्परॆगळन्नु माडुत्तिरुव दिव्य तुलसीमालाधर नाद स्वामिय वासस्थलवु श्री भगवर साम्राज्य सम्पन्नराद भागवतोत्तमरु बाळुत्तिरुव तिरुक्कडित्तानवॆम्ब (श्रीकटस्थानवॆम्ब) दिव्यक्षेत्रवे
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The Āḻvār is indeed overwhelmed by the Lord’s spontaneous grace. Well, he doesn’t take it on a *quid-pro-quo* basis, that is, he does not look at this influx of the Lord’s extra-ordinary grace, making him meditate on Him day and night, as compensation for the grief he experienced in the last decad, but as one shed on him for the Lord’s own pleasure and exultation, at His sweet will. What more? The Āḻvār feels that the Lord has not shed on any one else, not even the ‘Nityas’ in Heaven, grace of this magnitude. It is indeed most gratifying to the Āḻvār that the Lord presents Himself in Tirukkaṭittāṉam, wearing the tulaci garland, pretty and fragrant, as longed for by him in the third song of the last decad.
+
+\(ii\) *Rich devotees*: The text of the song, as in the original refers to this pilgrim centre, as one inhabited by rich persons. The richness, alluded to here, is, however, not of the material kind but the ‘*Kaiṅkarya Śrī*’ like that of Lakṣmaṇa who served Lord Rāma in all possible ways and was thus extremely rich in divine service. Real affluence lies in eternal service to the Lord.
 </details>
 </details>

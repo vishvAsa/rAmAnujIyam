@@ -4,6 +4,14 @@ title = "+०६ ऎल्लियुङ्कालैयुम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+भात्वात् श्रीतुलस्या श्रितहृदि शयनात् श्रीद्धवक्षस्कभावाद्  
+आश्चर्योपक्रियत्वात् सुरगणभजनाद् वैरिविध्वंसकत्वात् ।  
+गोविन्दत्वाद् अशेषाभिमतविषयतोऽभीष्टसच्चित्तकत्वात्  
+सर्वाकाराद्भुतत्वात् स्वपदवितरणे सज्ज इत्याह कृष्णम् ॥ (8-6) 97
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 सद्यः स्व सङ्गमकृतौ भविता न सात्म्या  
@@ -14,7 +22,7 @@ title = "+०६ ऎल्लियुङ्कालैयुम्"
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००, प्रवेशम्)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ६</summary>
 
@@ -27,6 +35,7 @@ title = "+०६ ऎल्लियुङ्कालैयुम्"
 [^6_0_5]: यथा [[दारिद्रयेण|दारिद्र्येण]] पीडिता काचन स्त्री स्वपुत्रेणानीतं प्रभूतं धनं दृष्ट्वा तद्दर्शनजनितोन्मस्तकप्रीत्या स्वप्राणान् तत्याज, तथा माभूदित्येतदर्थं सूरेः प्रीतिं जरयितुं सर्वेश्वरः पूर्व तिरुक्कडित्ताने दिव्य-देशे स्थितः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ६</summary>
 
@@ -37,5 +46,9 @@ title = "+०६ ऎल्लियुङ्कालैयुम्"
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+The Āḻvār’s yearning, in the last decad, was indeed too deep for words. At the same time, it has to be stressed that, if the Jñāni loves God dearly, He loves the Jñāni even more. And so, the Lord’s love for the Āḻvār also defies description. Stung by a deep sense of remorse over His laxity in not responding to the Āḻvār’s invitation, the Lord pondered over the step to be taken by Him to placate the Āḻvār. But then, if He straightaway presented Himself before the Āḻvār, in his present state of mind, he would just collapse, due to excessive joy. It was, therefore, expedient that the Āḻvār’s enjoyment of the Lord should be induced by stages, so as to be stable, without anything untoward happening. This was precisely the reason why Śrī Rāma despatched Hanumān first to meet Bharata and convey to him the news of His return from exile soon. It was only a day later, after availing of Sage Bharadvāja’s hospitality en route, that Rama met Bharata who was meanwhile getting ready to receive the elder, back home from His long exile. Lord Kṛṣṇa likewise adopted the ‘go-slow’ tactics by making a night-halt outside Hastināpur and going to the citadel, only the next day. Meanwhile, news had reached the ardent devotees like Vidhura, of the impending visit of the Lord on His famous errand to Dhṛtarāṣṭra’s court. But for this phased programme, excessive joy due to the sudden arrival of Lord Kṛṣṇa would have upset those devotees and thrown them into a state of mental imbalance. In this particular case, the Lord who wished the Āḻvār to come and mingle with Him freely, stationed Himself at the pilgrim centre, known as Tirukkaṭittāṉam (in Kerala State). The Āḻvār, who got scent of it, felt greatly elated over the Lord’s overwhelming love for him. He gives vent to his resultant joy, in this decad.
 </details>
 </details>

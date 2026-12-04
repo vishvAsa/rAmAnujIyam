@@ -34,6 +34,23 @@ Do I need to go somewhere to receive his divine grace?
 
 अज्ञान मुन्तादम उण्टागुमदक्कॆ मुख्यवाद कारणवे प्रकृतियिन्द उण्टाद ई शरी रम. शरीरवे नानु, नन्नदु ई शरीर ऎन्दु भाविसिरुव नन्नन्नू, नन्नदॆन्दु भाविसिरुव ऎल्लव न्नू सेरिसि, ऒट्टागिये अनुभविसि, तनगिन्तलू अमबेरॆ ऎम्बुदन्नु ननगॆ मनगाणिसिदवनु ताने अमगळागियू ननगॆ तोरिदनु. अन्दरॆ, प्रकृतियल्लिरुव ऎल्ला वस्तुगळल्लू ताने इरु मदागि ननगॆ काणिसिकॊण्डनु. हीगॆनन्नल्लि अवनु सेरुमदक्कॆ कारणवेनॆन्दरॆ, दक्षिणदेशक्कॆ भूष णवागिरुव समृद्धियुळ्ळ तिरुमालिरुशोल्कॆ बॆट्टद मेलिरुव दिक्किगॆकैमुगिदु नमस्करिसिदॆ, बेरे नन्नू नानु माडलिल्ल, अष्टक्के अवनु नन्नल्लि बन्दु सेरि, परिपूर्णवागि नानु अनुभविसुवन्तॆ ननगॆ तृप्तिनीडिद. नाने हीगॆ सन्तोषवागिरुवाग, अवनु इन्नू अनुभविसलु आसॆ पडुत्तिरु वनु’ ऎन्दु आऴ्वाररु तन्नन्ने केळिकॊळ्ळुत्तारॆ.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+सम्भूषिते वसति नामपुरे मुरारिः । तत्पादयुग्मभजनात्सुलभाद्भवाब्धि  
+सन्तीर्य दुःखरहितोऽस्मि निहत्य मायाम् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+The mysterious Sire in Tirumaliruñcōlai did my life consume in full,  
+Entered He my material body and displaced me so well  
+That in Him I stand transformed, heart and Soul;  
+Facing south, Him I did adore with joined palms  
+And His vassal have I now become,  
+Shall I from here go elsewhere, leaving Him.  
+What indeed is the extent of His grace supreme?
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८५१ - ०३</summary>
@@ -59,7 +76,7 @@ Do I need to go somewhere to receive his divine grace?
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
 
@@ -88,6 +105,7 @@ Do I need to go somewhere to receive his divine grace?
 
 [^7_3_1_star]: शेषत्व-सीमा-भूमिं प्रापय्यापि मयाऽस्मै न किञ्चित्कृतमिति क्लिश्यतीति भावः । 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
 
@@ -96,7 +114,6 @@ Do I need to go somewhere to receive his divine grace?
 
 + मेरी आत्मा का परिपूर्ण उपभोग करके मेरे इस प्राकृत शरीर में प्रविष्ट होकर, मेरी सर्व- विध वस्तु रूप स्वयं होकर विद्यमान, आश्चर्य गुण चेष्टाओं से युक्त सर्वेश्वर का वासस्थान दक्षिण दिशा में विराजमान श्रेष्ठ तिरुमालिरुंशोलै दिव्यदेश को लक्ष्य करके हाथ जोड़कर प्रणाम करने वाला मैं इसके बाद क्या और किस दशा की ओर जा सकता हूँ ? मेरे स्वामी की कृपा कैसी विलक्षण ? ॥ ३ ॥
 
-</details>
 </details>
 </details>
 
@@ -139,5 +156,22 @@ Do I need to go somewhere to receive his divine grace?
 मुऩ्ऩमे नाऩ् उबेयमाऩ वस्तुवैच् चॊल्लुम् पत्तिऩ् मुडिविले, किळरॊळियिळमै कॆडुवदऩ् मुऩ्ऩम्' ऎऩ्ऱु तॊडङ्गि तिरुमालिरुञ्जोलैया ऩैये कॊण्डु कैगूप्पिऩेऩ्। अवऩ् अदु कारणमागप् पोलुम् ऎऩ्ऩैयुम् ऎऩ्ऩुडैयवऱ्ऱैयुम् पोक्यमाक्किक्कॊण्डु इव्वळवु पाडल्गळैच् चॆय्वित्ताऩ्। अदऩाल् अवऩैप्पोल् अवऩ् ऊरैप्पोल् अत्तॆऩ्दिसैयैयुम् नाऩ् पोक्यमागक् कॊण्डेऩ्। अवऩ् पोलॆल्लाम् तेऩे पाले कऩ्ऩले यमुदे यॆऩ्ऩवायिऩ। इदऱ्कु मेलुम् पोक्यत्तिऱ्कुप् पोवेऩे कॊल्। अवऩुडैय सम्बन्दत्तिऩाल् अवैयॆल्लाम् पोक्यमाऩाप् पोले प्राक्रुदवुलगल्लाम् अवऩुडैयऩवाग अऩुबविक्कप्पट्टुम् पूरण साक्षात्कारत्तै विळैविप्पाऩ् पोलिरुक्किऱदु। अवऩदु अरुळे अरुळ्। अम्माऩॆऩ्ऱदे इदऱ्कुक् कारणमॆऩ्ऱबडि।  
 मुऱ्ऱुम् ताऩे याऩमैक्कुक् कारणम् तॆऩ्ऩऩ् इत्यादियाल् सॊल्लप् पडुगिऱदॆऩ आगरत्तिल् उळ्ळदु। अदु किळरॊळि ऎऩ्ऱ तिरुवाय् मॊऴियैक् करुदियागलाम्। अवऩुक्कु इवर् उडल् पोक्यमायिऱ्ऱु। इवरुक्कु अवऩ् तिक्के पोक्यमायिऱ्ऱु। इऩि ऎल्लामे पोक्यमागप् पोगिऱदु। अवऩुक्कुम् इवरुडल् मट्टुमऩ्ऱि इवरैयुम् इवर् अरुळिच् चॆयल्गळैयुम् सेर्न्दवर् ऎल्लोरुम् मेऩ्मेल् पोक्यमागप्पोगिऱार्। इवैयॆल्लाम् इऩ्ऩम् पोवेऩे ऎऩ्ऱविडत्तिल् करुदप्पॆऱुम्। तॆऩ्ऩऩ्। तॆऩ्-तॆऱ्कु अल्लदु मेले तिक्कु ऎऩ्ऱु अदु कुऱिक्कप्पडुगिऱबडियाल् तॆऩ् -अऴगॆऩ्ऩलाम्, अऴगिय नऩ्ऱाऩ ऎऩ्ऱबडि। नऩ्मै पयक्किऩ्ऱदागैयाले नऩ्ऱाऩ ऎऩ्गिऱदु। तॆऩ्ऩऩ् ऎऩ्ऱु अत्तेसत्तासऩैच् चॊऩ्ऩ तॆऩवुम् उरैप्पर्। ऎल्ला तिक्कुगळिलुम् तॆऱ्कु तिक्किले नोक्कुळ्ळवऩागि इङ्गे पल अर्च्चामूर्त्तिगळैक् कॊळ्वदाले ऎम्बॆरुमाऩे तॆऩ्ऩऩ्। अवऩ् तॆऱ्किऩ् कडैयॆल्लैयाऩ तिरुमालिरुञ् जोलै सिऱप्पाग अबिमाऩिक्कप् पडुगिऱदु अवऩालॆऩ्ऱु कुऱित्तदुमाम्
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र। ऎ नन्नन्नु, मुखम्-ऎल्ला प्रकारदल्लू, उयिरुणु - आत्मानुभव माडि, ऎण्णॆ-नन्न, माय आ-अज्ञानादिगळिगॆ कारण वाद प्राकृतशरीरवॆम्ब इदनु पुक्कु-इदरॊळु प्रवेशिसि, ऎन्नॆ अभिमानियाद जीवात्मनाद नन्नन्नु, मुख्यम्-शरीरादि सकल पदार्थगळन्नू आश्रयिसि, तानेआम्-ताने अभिमानियागि, निन कृतकृत्यनागि निन्त माय अर्म्मा - अश्चरण चेष्टितगळळ्ळ स्वामियु, शेर् - आदरदिन्द वासमाडुव, तॆ-दक्षिणदिक्किनल्लि, नव- श्लाम्यवाद, तिरुमालिरुंशोलॆ-श्री वनादिय, तिकै-दिक्कन्नु नोडि, कै कॊप्पि-अञ्जलिमाडि, शेर् न्वर्या - आश्रयिसिद नानु, इन्नम् - 
+572 
+दशन शतक. 
+इन्नू, पोवेनेकॊलो-बेरॆ कडॆगॆ होगुवॆनो! अर्म्मा-स्वामि याद अवन, तिरुवरुळे कृपॆयु, ऎल्- यावुदो !
+
+ता॥ ऎल्ला प्रकारदल्ल नन्न आत्मानुभववम्माडि, नन्न अज्ञा नादिगळिगॆ कारणवाद ई प्राकृत शरीरदल्लि प्रवेशिसि, अभिमानि जीवात्मनाद नन्नन्नू शरीरादि सकल पदार्थगळन्नू आश्रयिसि ताने अभिमानियागि निन्त मायाचेष्टितनाद स्वामियु आदरदिन्द वास माडुव दक्षिणदिक्किनल्लिरुव श्री वनगिरिय दिक्कन्नु नोडि अञ्जलिमाडि अदन्ने आश्रयिसिद नानु बेरॆ कडॆगॆ होगुवॆनो ? ननगॆ स्वामि याद अवन कृपॆयु ऎन्तहुदो ?
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The Āḻvār re-iterates that the Lord consumed him, in full, heart and Soul, deeming it a matter of great privilege and supreme joy, as if He had attained something unattainable. Nampiḷḷai has it that the Lord’s greatness and grandeur got heightened by His contact with the Āḻvār, even as His excellence shot up, while in conjunction with Goddess Mahālakṣmī, c.f. “Yasya sā janakātmajā, aprameyaṃ hi tat tejaḥ” (Vālmīki Rāmāyaṇa) which says that Lord Rāma’s prowess grew up to unlimited dimensions after His union with Sītā, the daughter of King Janaka.
+
+\(ii\) The Lord at Tirumāliruñcōlai bestowed on the Āḻvār’s physical frame boundless love, although the Āḻvār was disgustingly aware of its drawbacks and was keen, as ever, on giving it up. The Āḻvār admired the Lord whose love for him shot up to such incredible lengths, the pilgrim centre where He lovingly resided and the very direction in which it was located. Would he, therefore, think of looking beyond this favourite centre of the Lord whose hot favourite he is? It is indeed bewildering that the Lord’s love for the Āḻvār has not reached the limits of satiety, even after His mingling with him so thoroughly, displacing him, as it were, and nullifying his separate entity. The Āḻvār is aghast with wonder, at the influx of the Lord’s grace, defying description and baffling his imagination.
 </details>
 </details>

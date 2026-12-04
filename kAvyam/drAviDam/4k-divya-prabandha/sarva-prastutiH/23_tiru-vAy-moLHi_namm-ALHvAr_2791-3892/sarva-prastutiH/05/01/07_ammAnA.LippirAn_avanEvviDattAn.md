@@ -34,6 +34,30 @@ He joined me with him:
 
 अवनु ऎन्थ स्थानदल्लिरुववनु\! चक्रायुधवन्नु हिडिदवनु. नानु यारु\! ऎन्थ महापापिगळिगू दैवानुग्रहवु फलिसिये फलिसुवुदु, कण्डिरा\! आनॆय कष्ट \(सङ्कटवन्नु\) नीगिसिदवने ऎन्दु तलॆय मेलॆ कैजोडिसिये, वास्तववाद प्रेमियागिद्देनॆ. भगवन्तनू नन्नल्लि प्रीतियुळ्ळवने. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+चक्री स प्रभुरिरापतिरहो ! सरीननाथः कैवा ? क्याहं ? हस्ति महार्तिनाशनकरेवं किलोद्योषर्य । तद्भक्तिं परमां गतो७ सुदृढां सत्यां स नाथ् मयि प्रीतास्ति! विधेरनुग्रहबलात् स्यात्सद तिक्षाघनाम् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+How great is the Lord wielding the discus  
+And how unworthy am I and yet, how gracious  
+That He, my Benefactor great, should His grace immense shed  
+Unto me, a sinner great! with joined palms overhead  
+I did, in hollowness address Him, as the one who rescued  
+The elephant in great distress and a devotee true  
+He has turned me, with love immense unto Him!
+
+### Notes
+
+\(i\) One can’t but shrink back while contrasting one’s own abject lowliness with the Lord’s peerless excellence. Reciting the first line of the original text of this song.
+
+Piḻḻai-amutaṉar would exclaim: “How great and worthy He is, the Lord wielding the discus!” raising his arms up, pointing to heaven and then drop them down earthward, saying “how vile and unworthy I am!” And yet, when His grace descends and overflows its continents, this enormous disparity is more than made up. Then it is all one vast expanse of water (grace), where the high and low, big and small, cannot be differentiated. Śrī Vedānta Deśika would appear to echo the substance of this song in Śloka 65 of his ‘Dayā śatakaṃ’, where he has observed that inundation of the Lord’s grace has rendered one and all, big and low, quite even, all of them having been submerged under the vast expanse of His grace-people of low stature like Guha, the hunter chief, Sugrīva, the monkey King, a jungle inhabitant, named Śabari, kucela, the famished brahmin in rags, Kubjā, the malformed maid of Kaṃsa’s establishment, the young Gopīs of Vraja, Mālākāra, the flower vendor etc., on the one hand, and Lord Śrīnivāsa Himself at that charming eminence, known as Tiruvēṅkaṭam, on the other.
+
+\(ii\) The Lord’s grace becomes all the more lustrous and pronounced, when it embraces even fakes like the Āḻvār (as he puts it). He just feigned devotion and referred to the Lord’s rescue of Gajendra in distress, though not with the intense feeling of a true devotee whose heart can’t but melt down at the Lord’s posthaste arrival in the pond which was the scene of a titanic struggle between the elephant and a crocodile. The Lord pounced upon the Āḻvār even as a famished fellow pounces upon food.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३२३९ - ०७</summary>
@@ -74,7 +98,7 @@ He joined me with him:
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
 
@@ -95,6 +119,7 @@ He joined me with him:
 [^1_7_3]: (अन्नं पश्यन्त इव)
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
 
@@ -102,7 +127,6 @@ He joined me with him:
 
 + सर्वेश्वर, चक्रधारी, नित्य सूरियों के अनुभवगम्य वे कहाँ ? और नित्य संसारी अतिक्षुद्र मैं कहाँ ? पर, जैसे भी पातकी क्यों न हों, भगवत्कृपा बहने लगे तो उसे कोई नहीं रोक सकता । मैं, विना प्रेम के ही अञ्जलि बाँधकर 'हे गजेन्द्र के दुख को दूर करने वाले प्रभो !' इस प्रकार पुकार कर वास्तविक प्रेमी बन गया और मेरे प्रभु भी, मुझ पर अत्यन्त आसक्त हो गये ॥ ७ ॥
 
-</details>
 </details>
 </details>
 
@@ -150,5 +174,18 @@ He joined me with him:
 आदियुम् पिराऩुम् आवाऩ् अवऩॆऩ्बदै अऱियवेण्डुम्। इल्लाविट्टाल् अवऩ् ऎऩक्किव्वळवु सॆय्य वऴियेदु? नाऩ् इव्वळवु कीऴ्मैयिलिरुप्पदु उङ्गळुक्के तॆरियुम्। अवऩै नाऩ् कूप्पिडुम्बोदावदु पक्तियुडऩ् कूप्पिट्टेऩा। इल्लै। अत्तुडऩ् पक्तशिगामणियाऩ कजेन्दिरऩै ऒरु सामाऩ्य याऩैयाग वैत्तु अदऱ्कु उदविऩाये ऎऩ्ऱु ऎऩ् कार्यनिमित्तमागप् पॊय् सॊऩ्ऩेऩ्। अवऩुम् पक्तऩै निन्दिप्पदागक् कॊळ्ळामल् तऩ्ऩैप् पुगऴ्वदागक् कॊण्डु ऎऩ्ऩैयुम् कजेन्दिरऩैप्पोल् पक्तऩाक्कि ऎऩ्ऩै विट्टगलादबडि निऩ्ऱुविट्टाऩ्। आगैयाल् नीङ्गळ् अवऩदु सौलप्यत्तैयुम् तयैयैयुम् तॆळिन्दु उङ्गळ् पावङ्गळै मऱन्दु अवऩिडम् पूसलिडुङ्गळ्। अदे पोदुम् ऎऩ्ऱबडि।  
 ऎव्विडत्ताऩ्। इडमावदु ऎल्लै। आऴिप्पिराऩ्। पगैवरै अऴिप्पदुम् अवर्गळुक्कु उबगारमेयाम्। कैदलै पूसलिट्टे। इरु कैगळैयुम् कूप्पित् तलैयिलुडैयऩाय् पूसलै = कूप्पीडै इट्टु। अऩ्ऱि, कैगळैत् तलैयिले पूसल् इट्टु - सेरविट्टु; पूसलावदु ऒऩ्ऱोडॊऩ्ऱु सेर्क्कै। कैगळैयुम् तलैयैयुम् पूसलैयुम् इट्टॆऩ्ऩलुमाम्; आऩैयैप् पोल् कैयै मेले तूक्कित् तलैयै निमिर्त्तुक् कूवियॆऩ्ऱबडि। उण्मैयिल् मालॆऩ्ऱ वियामोहम् अल्लदु पक्ति सिऱिदुमिऩ्ऱि नाऩ् कैयैक् कूप्पिऩदु मट्टुम्; कूप्पीडिट्टदु मट्टुम्। इप्पडि पॊय्ये तॊऴुदु अलऱ्ऱुगैयुम् मॆय्म्मालुक्कु मॆय्म्मालायिऱ्ऱॆऩ अऱिविक्क एगारमाम्। (७)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति आb-चक्रहस्तनाद, पिर्रा महोवकारकनाद, अर्मा- स्वामियाद, अर्व अवनु, ऎडर्त्ता ऎल्लियवनु ?, र्या-नानु, आर्-ऎष्टरवनु? कॆम्मा-गजेन तुन्नु-कोशवन्नु, ऒत्ताय् -नाशपडिसिदवने !, ऎनु-ऎन्दु, कै-हस्तवु, तलॆ तलॆयल्लिरुवन्तॆ, पूशलिट्टॆ-उद्योषिसिये, मॆट्‌म्याल्-पारमार्धिकप्रेमवुळ्ळव नागि, आर्यो-आगिबिट्टॆनु. ऎम् पिर्रा-नन्न (महोपकारक) स्वामियू, ऎमेर्ला नन्न मेलॆ आशॆयुळ्ळवनादनु. (आदुदरिन्द) ऎ-मा-पाविय‌क्कुम् - ऎष्टु महावापगळन्नु माडिदवरिगू, विदि-भगवतृपारूपवाद विधियु, वायनु फलिसुव कालदल्लि, वाय् कुम् कण्णीर्- फलिसिये फलिसुवुदु, काणिरि, 
+―( सगार ॥ - 
+प्रधम दशक,
+
+ता॥ चक्रहस्तनाद स्वामियु ऎष्टु महत्तमनादवनु " नानु ऎष्टु निकृष्टनादवनु? (नम्मिब्बरिगू ऎष्टु तारतम्यविदॆ ?) “गजॆ न्यून केशनाशकनॆ !''-ऎन्दु उद्योषिसि मॊरॆयिट्टु (वृधा नटन दिन्दलू कूड) नानु अवनल्लि सत्यवाद प्रीतियुळ्ळवनादॆनु नन्न स्वामियू कूड नन्नल्लि प्रीतियुक्तनादनु आदुदरिन्द ऎष्टु महा पापगळन्नु माडिदवरिगू कूड भगवत्यवॆयु फलिसुवाग, याव अड्डियू इल्लदॆ फलिसिये फलिसुवुदु- इदु सत्य 
+मेलावर्‌कळु निलवरुम् मेवि 
+ऊम्, 
+मालार् वननाळडिये मनक्कॆ मन्निनार्, 
+शेलेय कण्णियरु
 </details>
 </details>

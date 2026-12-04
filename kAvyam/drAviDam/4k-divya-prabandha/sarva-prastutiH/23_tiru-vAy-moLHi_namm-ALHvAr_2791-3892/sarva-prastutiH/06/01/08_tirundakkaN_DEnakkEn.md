@@ -40,6 +40,19 @@ See him, tell him of my love and then return and tell me what he has told you:�
 
 चॆन्नागि कण्डु, ननगॆ स्वल्प हेळिरि. सुन्दरवू श्रेष्ठवू आद हूविनन्तॆ बायुळ्ळ सुरहॊन्नॆ, नाळल् मर, आनन्दद हॊन्नॆमर, इवुगळिन्द सुत्तुवरिदिरुव तम्पाद तिरुवण् वण्डूरिनल्लि, दॊड्ड, तम्पाद तावरॆयन्तॆ कण्णुळ्ळवनू, बहळ उन्नतवाद किरीटवन्नुळ्ळवनू, नाल्कु विशालवाद तोळुगळुळ्ळवनू, करिय अति दॊड्ड मुगिलिनन्तॆ दिव्यवाद देहकान्तियुळ्ळ तिरुवडि\(स्वामि\)गळ विषयवागिये. 
 </details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+You lovely little Pūvāi, go and see closely you should,  
+My cloud-hued Lord with lotus eyes, cool and broad,  
+Huge crown and hefty shoulders four, Who does reside  
+In cool Tiruvaṇvaṇṭūr, by lovely trees surrounded  
+And about Him come and tell me a nice word.
+
+### Note
+
+Unless the emissary is a keen observer, he can’t be an effective messenger. The Nāyakī wants the little lovely bird to have a close look at the Lord in Tiruvaṇvaṇṭūr in all details and narrate to her what the little one saw. This is one way of the God-lover sustaining herself.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३३५० - ०८</summary>
@@ -74,7 +87,7 @@ See him, tell him of my love and then return and tell me what he has told you:�
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
 
@@ -89,6 +102,7 @@ See him, tell him of my love and then return and tell me what he has told you:�
 दोषो न भवति, भूमि-गुणः किल । निबिड-वेतसी-वकुल-पुन्नाग-परिवृते -- पाद-बन्धनम् एकं द्वयं चेद् आगमन-सम्भवः; तेषु चतुर्षु [[पार्श्वष्वावृत्य|पार्श्वेष््व् आवृत्य]] तिष्ठत्सु स कथम् आगच्छेत् ? एकस्या दिश एक एव पर्याप्तस् तिष्ठति । महा-शीतल-तामरस-नयनम् -- भोक्तृणाम् परिच्छेदानर्हतया महती श्रम-हरे; विकसच्-छवि-शैत्य-परिमल-प्रभृतिमती नयने यस्य । महा-दीर्घ-किरीटम् -- उभय-विभूति-निर्वहणार्थं धृतं किरीटं येन । उभय-विभूतियोगस्योपरि किलास्य ग्रामस्य निर्वहणम् । यद्वा, 'यस्य सा जनकात्मजा १' इत्युक्ताम् इमां पराजित्य धृतं किरीटम् । चतुर्-दीर्घ-भुजम् - अस्याः परिष्वङ्गेण कल्पक-तरु-शाखा-वत् स्थिताश् चत्वारो भुजाः । श्यामल-दृढेत्यादि -- श्यामलो दृढो वर्तमान एको महा-मेघस् तद्वच् छ्री-विग्रहः । वर्ण-मात्रेण हि मेघ-सादृश्यम्, [[अन्तर्दाढर्य मस्याधिक्यम्|अन्तर्दार्ढ्यम् अस्याधिक्यम्]] । श्यामलो ऽन्तर्-दृढ एको मेघो लभ्यते चेत् सो ऽस्य साक्षाद् उपमानं भवेत् तादृशम् । श्री-विग्रहं स्वामिनम् -- अन्यत् किम् अपि न वक्तव्यं विग्रह-दर्शन-समय एव 'अयम् एव अस्य सर्वस्य निर्वाहकः' इति यथा भासेत तथा तिष्ठति । अथवा, तादृश-विग्रहं सम्पाद्य स्वस्यैवेति स्थितं स्वामिनम् ॥ ८ ॥
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
 
@@ -96,7 +110,6 @@ See him, tell him of my love and then return and tell me what he has told you:�
 
 + हे सुन्दर बालशारिके ! तुम, सघन वेतसलता, मौलसिरी और पुन्नाग वृक्षों से परिवेष्टित शीतल तिरुवणवण्डूर दिव्यदेश में विराजमान विशाल सुशीतल कमल के समान नेत्र वाले, सुदीर्घ किरीटवाले, चतुर्भुज, श्यामल सुदृढ़ मेघसदृश विग्रह वाले मेरे नाथ का अच्छी तरह दर्शन करके मुझे उनका एक प्रत्युत्तर सुना दो ॥ ८ ॥
 
-</details>
 </details>
 </details>
 

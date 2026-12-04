@@ -4,6 +4,14 @@ title = "+१० उलहमुण्ड पॆरुमाया"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+आपत्संरक्षणादर्युपकरणतया मेघसाम्यादिभूम्ना  
+स्वानां विश्वासदानात् सुरगणभजनाद् दिव्यदेशोपसत्त्या ।  
+प्राप्याप्राप्यत्वयोगात् स्वजनविजनयोः सत्प्रपत्तव्यभावाद्  
+ऊचे नाथं शरण्यं श्रुतिशतविधितं वेङ्कटेशं शठारिः ॥ (6-10) 79
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 आर्तेस् तथागततया मुनिर् अब्जवासाम्  
@@ -14,7 +22,7 @@ title = "+१० उलहमुण्ड पॆरुमाया"
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००, प्रवेशम्)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - १०</summary>
 
@@ -50,6 +58,7 @@ title = "+१० उलहमुण्ड पॆरुमाया"
 [^10_0_1_e]: दशरथ - वसुदेवाद्यधिकारिनियतिः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - १०</summary>
 
@@ -62,5 +71,9 @@ title = "+१० उलहमुण्ड पॆरुमाया"
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+In the last decad, the Āḻvār voiced forth, in deep anguish, his inordinate longing for communion with the Lord, so as to be audible to Him, right in Heaven. And yet, there has been no response from the Lord and the Āḻvār is, therefore, in a state of extreme mental distress and physical debility. He is, however, quick to realise that the Lord stands enshrined in holy Tiruvēṅkaṭam (Andhra Pradesh), the common meeting ground of the ‘Nitya Sūrīs’ (Eternal Heroes in Heaven), the ‘Nitya Samsārīs’ (worldlings), birds and beasts. At this holy centre, the Āḻvār seeks refuge at the feet of the Lord through the good offices of the Divine Mother, inseparably poised on His winsome chest, voicing forth his sole dependence on Him. In the first nine songs of this decad, the Āḻvār dwells upon the glory and grandeur of the Lord, the Great Saviour, and, in the tenth, he surrenders at His feet, the Sole Refuge. No doubt, the Āḻvār had surrendered himself earlier also at the feet of the Lord, enshrined in other Pilgrim centres, c.f. IV-9, V-7 and V-8, but there is as much difference between those and the one currently resorted to, as between ‘Tirumantram’ and ‘Dvayam While the holy conjunction of Mahālakṣmī, the Divine Mother and the Lord is but implicit in the former, it is explicit in the latter, as in this decad, vide tenth song.
 </details>
 </details>

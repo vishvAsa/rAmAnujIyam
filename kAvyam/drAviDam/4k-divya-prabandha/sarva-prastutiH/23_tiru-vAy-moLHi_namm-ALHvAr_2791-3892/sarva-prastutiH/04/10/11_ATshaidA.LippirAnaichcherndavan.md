@@ -40,6 +40,26 @@ and know them well they will surely reach Vaikuṇṭam:
 
 दास्यवन्नु नडॆसि \(कैङ्कर्यवन्नु नडॆसि\) चक्रायुधवुळ्ळ स्वामियन्नु सेरिदवनू, सुन्दरवाद तिरुक्कूरुहूर् नगरद निवासियू, आगले बिरियुव पादरि हूविन हारवन्नु ऎदॆयल्लि धरिसिदवनू, मारन् ऎम्ब हॆसरिन शठगोपनु \(नम्माळ्वाररु आशॆ आदरगळिन्द रचिसिद हाडुगळाद ऒन्दु साविरदल्लि ई हत्तन्नु बल्लवरिगॆ हिन्तिरुगुविकॆयिल्लद श्रीवैकुण्ठवॆम्ब महानगरवाद अदु \(अवर\) कैयल्लिये इरुत्तदॆ. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+अस्मन्नायकमेव नागशयनं तत्पादपद्माश्रयः प्राप्तुं श्रीशठजित्सहस्र गणितां पद्यावलीं चाकरोत् । हृद्यां श्रीकुरुकापुरप्रभुरसावन्तादिरूपां मुनि- स्तत्रेदं दशकं विचिन्त्य मनुजा वैकुण्ठसौख्याश्रयाः ॥  
+इति श्री कल्किसिंह भगवद्विरचितायां सहस्रगाधारत्नावल्यां पञ्चमशतकं सम्पूर्णम् ॥  
+१३१  
+१३२  
+सहस्रगाथारत्नावली |
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Those that can recite these songs ten,  
+Out of the thousand sung with deep devotion  
+By Kurukūr Caṭakōpaṉ, wearing on his chest,  
+The fragrant narcissus garland and blest  
+By the Lord donning the discus, to render Him service grand.  
+By turning unto God the wayward worldlings,  
+Are assured of the eternal Kingdom in Heaven.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३२३२ - ११</summary>
@@ -195,7 +215,7 @@ and know them well they will surely reach Vaikuṇṭam:
 \*\*\*\*\*\*\*\*
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
 
@@ -228,17 +248,6 @@ and know them well they will surely reach Vaikuṇṭam:
 
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
-
-भावार्थ — उपसंहार में, इस दशक के अभ्यास करने वाले सज्जनों को, परमपद सुलभ हो जाता है; यह विषय, वर्णन किया जा रहा है ।
-
-+ स्वरूपानुरूप कैंकर्य करके चक्रधारी सर्वेश्वर को प्राप्त करने वाले, उदार श्रीकुरुकापुरी के निर्वाहक, कालविकसित वकुलपुष्पों की माला से सुशोभित वक्षवाले, प्राप्ति विरोधियों के विना- शक, श्रीशठकोप मुनि के द्वारा प्रीति प्रेरित होकर विरचित सहस्रगीति के अन्तर्गत इस दशक के अभ्यास करने वालों को, ऐश्वर्य, तथा पुनरावृत्ति से ररित महावैकुण्ठ भी हस्तगत रहेगा ॥ ११ ॥
-
-इस प्रकार सहस्रगीति के चतुर्थशतक के दशवें दशक का, मधुसूदनाचार्य
-द्वारा लिखित हिन्दीभावार्थ पूर्ण हुआ ।
-
-</details>
-
 <details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
 
 द्रविडोपनिषत्सङ्गति:
@@ -258,6 +267,17 @@ and know them well they will surely reach Vaikuṇṭam:
 श्रीमते शठकोपाय नमः
 
 </details>
+</details>
+
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+
+भावार्थ — उपसंहार में, इस दशक के अभ्यास करने वाले सज्जनों को, परमपद सुलभ हो जाता है; यह विषय, वर्णन किया जा रहा है ।
+
++ स्वरूपानुरूप कैंकर्य करके चक्रधारी सर्वेश्वर को प्राप्त करने वाले, उदार श्रीकुरुकापुरी के निर्वाहक, कालविकसित वकुलपुष्पों की माला से सुशोभित वक्षवाले, प्राप्ति विरोधियों के विना- शक, श्रीशठकोप मुनि के द्वारा प्रीति प्रेरित होकर विरचित सहस्रगीति के अन्तर्गत इस दशक के अभ्यास करने वालों को, ऐश्वर्य, तथा पुनरावृत्ति से ररित महावैकुण्ठ भी हस्तगत रहेगा ॥ ११ ॥
+
+इस प्रकार सहस्रगीति के चतुर्थशतक के दशवें दशक का, मधुसूदनाचार्य
+द्वारा लिखित हिन्दीभावार्थ पूर्ण हुआ ।
+
 </details>
 </details>
 
@@ -312,5 +332,66 @@ and know them well they will surely reach Vaikuṇṭam:
 श्री। उत्तमूर् तिरुमलै नल्लाऩ् सक्रवर्त्ति वीररागवासार्यऩ् इयऱ्ऱिय प्रबन्दरक्षैयिल् तिरुवाय्मॊऴि नाऩ्गाम् पत्तु उरै मुऱ्ऱिऱ्ऱु।  
 आऴ्वार् तिरुवडिगळे सरणम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र! आ यु -परोपदेशरूपवाद) वाचिक कैङ्कय्यवन्नु माडि, आशिप्पिरान्य-चक्रपाणियाद स्वामियन्नु, शेर्‌नर्व-आश्रयिसि दवराद, वण् कुरुकूर् नकर्रा - श्री कुरुकापुरीनिर्वाहकरागि, नाळकन्न-अभिनव परिमळभरितवाद, मकि मालॆ - वकुळमालिकॆ 
+* दशम दशक. 
+487 
+यन्नु, मार्बिन्र वक्षस्थलदल्लियुळ्ळ, र्मा शडकोर्प-मानॆम्ब नामधेयवळ्ळ श्री शठारिमुनिवररु, वेळॆयाल्-अत्यादरदिन्द, शून्न पाडल् हेळिद (रचिसिद) गानरूपवाद, आयिरुळ् - सहस्र पद्यमालॆयॊळु, इप्पत्तु म्-ई दशकवन्नु, वल्लार्-बल्लवर कैयदु- हस्तगतवादुदु, मतु अदु - अदक्किन्तमेलॆ, मायिनि - पुनरा वृत्तियिल्लद, वैकु मानकरे-श्री वैकुण्ठ महानगरवे, (परम पदवे अवरिगॆ हस्तगतवागुत्तवॆ.
+
+ता॥ परोपदेशरूपवाद वाञ्चिककैङ्करवन्नु माडि, श्री चक्र पाणियाद स्वामियन्नु आश्रयिसिद कुरुकापुरीश्वररागियू, अभिनव परिमळभरित वकळमालाधररागियू इरुव मानॆम्ब श्री कठारि मुनिवररु रचिसिद गानरूपवाद सहस्र पद्यमालॆयॊळु ई दशक वन्नु बल्लवरिगॆ साक्षादैकुण्ठलोकवे हस्तगतवागुवुदु. 
+( द्र-उ-सं । - 
+बन्ने समे७पि हरिणा निखिलात्मराशेः संसारहेतुमितरत्र परत्वबोधम् । वेदेतिहासमुखतः परिहृत्य कौरे रर्चातन दशमे व्यवृत्परत्वम् 
+(द-उ-ता-र ॥ - 
+कला७पि स्थितत्वात् सकलसुरगणस्रष्ट भावानानां राद्यापादकत्वाच्चिवविधिभरणात् सर्वदेवात्मभावात् । तत्ततानुरूपं फलवितरणतो वैनतेयध्व जत्यात् मार्कस्थॆयावनादेः प्रभुमथ शठत्साह सर्वामरोचम् ॥ 
+488 
+चतुर्थ शतक. 
+। 
+नित्यश्वरन्नु तु सहजबहुलसग्यवन्य सं कापादिस्वतुल्यं स्वजन कृतकृतार्थि कृतिं स्नेहिवैद्य संयुक्तं सद्गु फैः स्वजन परिहृतोपेक्ष मिष्टार्थरूपं श्रेष्ठ० निश्लेषभोगादमनुत शतके देवतासार्वभौमम् ॥ (ई दशमदशकद सारांश)- 
+ई हत्तनॆय दशकदल्लि- श्री शठारिमुनिवररु श्री कुरुका पुरी श्वरनाद आदिनाथ स्वामिय विषयदल्लि नित्य कैङ्करवे परमपुरुषार्थ वॆन्दु निरूपिसि, देवतास्तर भजनदोषगळन्नु वर्णिसि, इतर मतस्थर न्नॆल्ला गर्हणमाडि, श्रीमन्नारायणन सकललोक सृष्टि स्थितिलय कारणत्यादि रूपवाद परात्परत्ववन्नु स्थापिसि इरुत्तारॆ. ई दशक वन्नु अभ्यसिसिदवरिगॆ परम पदवु हस्तगतवागिये इरुवुदॆन्दु फलवन्नू सूचिसि इरुत्तारॆ. 
+ई चतुर्थशतकद सारांश) 
+ई चतुर्थशतकदल्लि--(१) ऐश्वरकैवल्यादि पुरुषार्थगळ अस्थिर तवू अल्पत्यवू (२) श्री भगवदवतारगळल्लि तत्वादतुलसिय अपे कैय (३) सर्वॆयादि सर्वस्व समर्पणवू (४) सदृशवन्नु दर्शनदिन्द मोहनश्यतॆय (५) सर्वॆश्वर मङ्गळाशासनवू (६) कुद्रदेवताराधन निन्दनपूर्वकवाद श्री भगवत्सङ्कीर्तनादिगळ प्राशस्त्रवू (७) दिव्यमङ्गळ विग्रहदर्शन काङ्क्षॆयू (८) सर्वॆश्वर निन्द आदरिसल्पडद आत्मात्मीयगळ त्याज्यत्ववू (९) श्री भगवद्विमु खर सहवासक्किन्त देहत्यागवे ऒळ्ळेदॆन्दु स्वीकारप्रार्थनवू (१०) देवतारपररन्नु नोडि श्रीमन्नारायणने परात्परनॆन्दु उपदेशद प्रकारवू-क्रमेण हत्तुदशकगळल्लियू श्री शठारिमुनि वररिन्द वर्णिसल्पट्टिवॆ. 
+ई प्रकार ई नाल्कनॆय शतकदल्लि श्री भगवच्चरणुगळ सान्निध्यवे प्रियतमवॆन्दु प्रतिपादितवागिदॆ. 
+दशम- दशम 
+489 
+श्रीमद्यादवशैलशृङ्गरविणा श्रीकल्कि सिंहात्मना श्रीमल्लेश्वरकृष्ण सन्निधिजुषा कल्याणपुरा मिह । सर्पषां जगतां तमश्यमयता कर्णाटवाण्याधुना व्याख्यातं शतकं चतुर्थमतुलं गाधा सहस्र मुने 
+ललितसरणिनाम्या कोमला दिव्यभावा जयतु जगति टीका मे७त्र कर्णाटवाण्या शठरिपुमुनिगाधादिव्य साहस्रमाला- निवृत्तिरमृतपूर्णा लोकसञ्जीविनीयम् ॥ 
+सहस्रगाधारत्नावाख्या व्याख्या मया कृता । गोर्वाट् ! शतकं तत्र चतुर्थं विवृतं शुभम् ॥ मम श्री कसिंहस्य भक्ता भगवतो हरेः । शठारिवत्सयं भोग्याः परमानन्न माप्पुयुः ॥ 
+इन्तु श्री शठारिमुनिवर विरचितवाद तिरुवायॊतियॆम्ब 
+सुप्रसिद्धवाद सहस्रगाधात्मक-द्राविड दिव्यप्रबद्धद 
+ललितसरणियॆम्ब कर्णाटभाषाटीकॆ 
+चतुर्थशतकद व्याख्यानवु इल्लिगॆ सम्पूर्णवागिदॆ. 
+श्रीमते शठकोपाय नमः श्रीमते कसिंहाय भगवते नमः 
+वॆ, बि, सुब्बय्य आण्ड् सन्स्, बॆङ्गळूरु सिटि
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) In the original text of this song, it has been said that the Āḻvār attained the Lord donning the discus, through service. The finale is, however, yet to come and he has to wait till X-10. The service rendered by the Āḻvār by hymning the Lord’s peerless glory and clearly establishing His Supremacy, in this decad, is unique. The votaries of the minor gods have been weaned away, *en masse*, through the Āḻvār’s grand exposition, in this decad and all of them have become ardent followers of Viṣṇu, a great feat indeed, not achieved even by the Almighty Lord.
+
+\(ii\) Saint Nammāḻvār, known in Sanskrit parlance as Vaku-lābharaṇa, is said to have been wearing the narcissus garland with perennial fragrance. Śrī Vedānta Deśika has said in his ‘Yatirāja-Saptathi’ that the fragrance of the narcissus permeates ‘Tiruvāymoḻi’(Dramiḍa Veda) as well, whereas such an exhilarating fragrance cannot be found in the Sanskrit Vedas which are indeed the poorer for it.
+
+## Retrospective Summary
+(4-1): The Āḻvār’s tender solicitude and irrepressible fellow-feeling induce him to turn his attention to the world once again and that too, so soon after his repulsion in UI-9. *In the opening decad of this Centum*, the straying subjects are called upon by him to eschew the so-called material wealth, much-too-flimsy and fleeting, and realise the importance of holding on to the Supreme Lord, the wealth Supreme and everlasting, unlike the earthly monarchs who once held supreme away, being ground to mere bits of dust and reduced to abject beggary in one and the same span of life;
+
+(4-2): The Āḻvār’s advice, as in the first decad, to an unresponsive world has only served to excite his own God-love to such an extent that he longs for the ‘tuḷaci’ (basil leaves) worn on the Lord’s feet, during His Avatāras, in the days gone-by and feels frustrated due to the immediate non-fulfilment of his aspiration by the Lord. The Āḻvār becomes insensate, like a female forsaken by her lover after their erstwhile union and the gnostic mother steps in to describe the critical condition of her daughter (Parāṅkuśa Nāyakī), as *in the second decad*. It is, however, clear from the end-song of this decad that the Lord did, at last, oblige the Āḻvār and regale him;
+
+(4-3): Time being at the beck and call of the Supreme Lord, He could certainly fulfil the aspiration of the Āḻvār, as in the second decad, and regale Him. *In the third decad*, a fully satisfied Āḻvār gives expression to his immense joy over the unique blending of his soul with the Lord, with perfect reciprocity of connubial love;
+
+(4-4): Apprehending that overwhelming divine ecstasy, as in the third decad, might jeopardise the Āḻvār’s very existence, the Lord reduced the tempo a little, just to stabilise the Āḻvār’s God-enjoyment. Even this upsets the Āḻvār, whom we see, *in the fourth decad*, transformed once again, as the Nāyakī (female lover), in a state of heavy depression. She runs after the objects bearing the likeness of the Lord in one respect or another but disenchantment, on nearer approach, makes her sweat with disappointment and wither down. The gnostic mother steps in and relates the pitiable condition of her love-smitten daughter and the words she utters. The merciful Lord, however, presents Himself before the Āḻvār towards the end of this decad and puts the Āḻvār back on his feet.
+
+(4-5): Visualising, right from where he is, the Lord’s cosmic wealth and splendour, the Āḻvār sings, *in the fifth decad*, with cymbals in hand, the Lord’s glory to his heart’s fill and goes into raptures. It seems as though the Lord had called upon the Āḻvār to sing His glory so that it can acquire special lustre through his laudation. (*The spiritual vicissitudes of the Āḻvār, alternating between satiate and disconsolate states are studiously engineered by the Lord, in order to enrich and intensify the Āḻvār’s God-love and stabilise his God-enjoyment, by stages*);
+
+(4-6): *In the sixth decad*, we see the Āḻvār, once again consigned to the bottom-most depths of dejection, transformed (figuratively) as a Nāyakī, insensate and thus unable to speak out her woes, the Lord having once more withdrawn Himself from the Āḻvār’s mental vision. It is the Nāyakī’s mate, who speaks out in this decad, extremely critical that she is of the wrong steps taken by the elders around, such as propitiation of minor deities with meat and liquor, to cure the Nāyakī of her strange malady, misled by a female gipsy whom they had approached for divining the cause of the malady. The recipe strongly suggested by the mate who vehemently condemned the activities of the elders, is that the holy names of Lord Viṣṇu be uttered in the Nāyakī’s hearing besides sprinkling on her the dust collected from the feet of the Lord’s pious devotees;
+
+(4-7): As the holy names of the Lord trickled down his ears, the Āḻvār regained consciousness but kept pondering how the Lord, the friend-in-need, capable of dispensing the appropriate remedies, could keep away from him. Unable to stand the separation from the Lord, the Āḻvār cries out his heart, *in the seventh decad*, so lustily that it melts down even the stony hearts of his listeners:
+
+(4-8): Continuing in the feminine state, the frustrated Āḻvār laments *in the eighth decad*, that neither he nor his possessions (bangles, garments, complexion etc.) deserved to exist, so long as he was not in the good books of the Lord, as evidenced by the absence of response to his passionate appeal, as in the seventh decad;
+
+(4-9); *In the ninth decad*, the Āḻvār displays his intolerance of living in the midst of the worldlings, with their stupid pursuits, straying away from Him, with the serious risk of his straying back into the domain of the sensual pleasures, under the cruel impact of the five senses and the domineering senseorgans. As in the case of salvation, the Āḻvār has to depend upon the Lord even for this kind of dissolution and hence his dialogue with the Lord, as in this decad, to get him removed from the wretched surroundings;
+
+(4-10); Having already dwelt on the Supremacy of Lord Viṣṇu, in His ‘Para’ (transcendent) and ‘Vibhava’ (Incarnate) aspects, in I-I and II-2 respectively, the Āḻvār proceeds, *in the concluding decad oj this centum*, to establish His supremacy, in His Area (Iconic) manifestation, as well. For this purpose, the Āḻvār concentrates on Lord Ātinātha, the First Lord or Progenitor, enshrined in Kurukūr, the Āḻvār’s birth-place, whose exquisite Form compels attention and makes one instinctively cognise Him as the Supreme Lord, the causeless Cause, the Primordial One. The Āḻvār calls upon people to worship the Lord in His iconic Form, right here and be redeemed of their age-long sins, instead of going adrift, running after lesser deities. Thus, this decad shakes off the stupor of the votaries of the minor deities and exhorts them to concentrate on the Supreme God, the one and only God.
 </details>
 </details>

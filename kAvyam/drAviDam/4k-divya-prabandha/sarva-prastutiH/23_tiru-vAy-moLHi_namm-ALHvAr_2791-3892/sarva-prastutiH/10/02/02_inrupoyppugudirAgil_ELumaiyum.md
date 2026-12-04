@@ -32,6 +32,21 @@ of the Māyan, the lord of that place, they will reach the world of the gods.
 
 म.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+यूयं चेदधुनैव तत्र तु गतास्संसारदुःखं हतं भूयादेव हि सप्तजन्मसु च वः ! प्रोद्यत्तरुप्राङ्गणैः । उद्यानैर्विल सत्यनन्तशयने दिव्ये पुरे श्रीहरे- रेक नाम सहस्रमेव भवति ! ध्यानात्परं स्यात्पदम् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Sins shall not get near you for generations,  
+If You’d this day get into Aṉantapuram with gardens fine,  
+Holding stately trees and castles tall, rising like mountains;  
+A single name of the Lord, enshrined there, is as potent  
+As a thousand names and for those, who that name do chant,  
+That holy Centre becomes the very Heaven indeed.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३७९५ - ०२</summary>
@@ -62,7 +77,7 @@ of the Māyan, the lord of that place, they will reach the world of the gods.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
 
@@ -84,6 +99,7 @@ of the Māyan, the lord of that place, they will reach the world of the gods.
 [^543_6]: अस्याः विस्तारः ५।९ दशके द्रष्टव्यः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
 
@@ -91,7 +107,6 @@ of the Māyan, the lord of that place, they will reach the world of the gods.
 
 + आज ही जाकर प्रवेश कर लो तो सात जन्मों में भी (अनन्त काल तक ) संसार दोष, स्पर्श नहीं करेगा । पर्वत के समान बड़े-बड़े भवनों के पास में कुन्द के सहित सघन पुन्नाग सुरपुन्नाग प्रभृति वृक्षों की सुगन्ध फैलाने वाले उद्यानों से परिवृत तिरु अनन्तपुर नगर के अत्याश्चर्य चेष्टायुक्त भगवान् का एक-एक नाम ही सहस्रनाम होगा, अर्थात् हजार नाम का फल देगा; यह रहस्य अनुसन्धान करने वालों का ग्राम ही ऊपर के लोगों का ग्राम होगा; अर्थात् वह क्षेत्र ही परमधाम बनेगा ॥ २ ॥
 
-</details>
 </details>
 </details>
 
@@ -134,5 +149,20 @@ of the Māyan, the lord of that place, they will reach the world of the gods.
 इऩ्ऱु। पोगवेणुमॆऩ्ऱु तोऩ्ऱिऩ पोदे पुऱप्पडलाम् मुहूर्त्तम् पार्क्कवेण्डियदिल्लै। । ऎऩ्ऩ करुविगळ् उबहारङ्गळ् तेड वेण्डुमो ऎऩ्बदिल्लै। नाम् पॆऱप्पोम् पेऱ्ऱुक्कुप् पॊरुन्दिऩ उबायम्यादुम् सॆय्यवियलादु। पलऩळिप्पवऩुम् अनालोसिद विसेषासेषलोग सरण्यऩ् यदि वा रावण : स्वयम् ऎऩ्ऱाऩे। महाबावियॆऩ्ऱु रावणऩै वॆऱुक्कामल् विबीषणऩैविड अवऩ् वरवैये ऎदिर्बार्त्ताऩ् पोलुम्। विबीषणऩ् वन्द पोदु अवऩोडु नालु पेरे वन्दऩर्। रावणऩ् सरणम् पुगुन्दाल् अरक्कर् कुलमे अरणॆऩ्ऱडैयुमे। महाराजरुक्कु उदविऩदऱ्काग वाऩरङ्गळॆल्लाम् वऴिबाडु सॆय्य मुऩ् वन्दऩवे। मेलुम् रावणऩ् वरुम्  
 पोदु विरैविल् अवऩै स्वीगरिक्कवेण्डुम्। विवेगमिल्लादवऩागैयाले अन्द निमिषम् विट्टाल् मेले अवऩ्बुत्ति पिऩ्ऩुम् माऱिऩाल् मीट्क वऴियेदु? विबीषणऩ् विवेगियागैयाले ऎऩ्ऱु वेण्डुमाऩालुम् वरक् कूडुमॆऩ्ऱॆल्लाम् परामरिक्कुम् परमगारुणिगऩ् नम् पॆरुमाऩ् एदंसारा। नाम् निऱुत्तिऩालुम्, इन्द इडम् नमक्कुत् तगादॆऩ्ऱु तामे एदङ्गळ् सुम्मॆऩादे कैविट्टोडित् तूऱुगळ् पायुम्। कुरुन्दुसेर् सॆरुन्दिबुऩ्ऩै। सीदा रामलक्ष्मणर्गळ् ऒरुवरोडॊरुवर् पॊरुन्दिऩाऱ्पोले अवै ऒऩ्ऱोडॊऩ्ऱु पॊरुन्दुम्। मऩ्ऱलर्। मऩ्ऱिल् नाऱ्सन्दियिल् अलर्गिऩ्ऱ ईट्टिल् - मऩ्ऱल् परिमळम्; मऩ्ऱल् अलर् ऎऩ्ऱ वेण्डुमदु तॊगुत्तल् विगारमाय् मऩ्ऱलर् ऎऩवुळदॆऩवुम् उरैक्कप्पट्टदु। तिरुनऱैयूररैयरुम् पट्टरुम् प्रदक्षिणम् सॆय्दाल् विमाऩ प्रागारादिगळिलुळ्ळ विसेषङ्गळैयॆल्लाम् कवऩित्तुक् कण्डु मदिप्पुडऩ् मॆदुवागच् चॆल्वार्गळाम्। इदु आऴ्वारिऩ् अऩुबवत्तिऱ्कॊत्तदागुम्। ऒऩ्ऱुमोरायिरमाम्। ऒरु तिरुनाममुम् आयिरम् तिरुनामङ्गळुक्कु ऒप्पागुम्। नञ्जीयर् आयिरम् पडिगळिल् रक्षगमामॆऩ्ऱु उरैत्तऩर्। उम्बरूरे। मेलुलगम्-परमबदम् अदुवे; वेऱु इल्लैयॆऩ्ग। अऩ्ऱि। अङ्गुप् पुगुन्दु अऩुबविप्पार्क्कुप् परमबदम् सित्तमॆऩवुम् करुत्ताम्। उम्बरूरऩ्ऱि वेऱु अऱ्प पलऩिल्लै यॆऩ्ऩलुमाम्। अवऩ् तिरुनामम् ऒऩ्ऱुमे आयिरम् उम्बरूराम् अदऩ् पॊरुळ् उळ्ळुवार्क्कॆऩ्ऱुम् पुगऴ्न्ददाम्। आगैयाल् अव्वूराऩे परमबदम् पुगुम् नमक्कुत् तुणै यॆऩ्ऱबडि।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र॥ इनु, ईदिनवे, फोम्-(नीवु) होगि, पुरुदिरा किल् प्रवेशिसिदरॆ, ऎ युम् - सप्त जन्मगळल्लू (यावकालदल्लू), एदुम् शारा - संसारकेशव बरुवुदिल्ल. कुनुनेर् – पर्वतक्कॆ सदृशवाद माडमाडे-उप्परिगॆगळ पक्कदल्लि, कुरुनु शेर्- कारुनु मरदॊडनॆ सेरिद, शॆरु पुप्पॆ - शरु मत्तु हॊन्ने इवुगळू मनु अल‌ सेरिकॊण्डु एकसितवागुव पोल् - उद्यानगळुळ्ळ, अनन्यपुरनकर् - अनन्य शयनवॆम्ब दिव्यदेशदल्लि, मार्यनाम 
+ऒनुम् मायाचेष्टितनागि वास माडुव स्वामिय नामधेयगळल्लि ऒन्दु आदरू, ओरायिर माम् अद्वितीयवागि सहस्रनामगळागि फलिसुवुदु. उळ्ळुवा‌क्कु - अनुसन्मान माडुववरिगॆ, उम्मर् ऊरे (आ दिव्य देशवे) परमपदवागुवुदु.
+
+ता॥ ईदिनवे नीवु अल्लि होगि प्रवेशिसिदरॆ सप्त जन्मगळल्लू निमगॆ संसारदुःखवु निशेषविनष्टवागुवुदु, पर्वतदन्तॆ उन्नतवाद प्रासादगळ पक्कदल्लि करुनु-शॆरु-हॊन्नॆ इवुगळॆल्ला विकसितवाद पुष्पगळिन्द रम्यवाद उद्यानगळुळ्ळ, अनन्तशयनदल्लि मायाचेष्टित नागि वासमाडुव स्वामिय नामधेयगळल्लि ऒन्दु नामवादरू सहस्रनामगळिगॆ समानवाद फलगळन्नु कॊडुवुदु. ई नामधेय गळल्लि ऒन्दन्नादरू अनुसम्मानमाडुववरिगॆ आ दिव्यदेशवे परम पदवागुवुदु.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) “The name of the Lord at Aṉantapuram shall by itself extend unto you protection, on all fronts. If you’d only get into that holy centre, sins shall not come near you, not only now but in all successive births”, this is how the Āḻvār exhorts the people around. The mere mention of the name of the Lord, enshrined there, will transform that place into Heaven. Yet another way of interpreting the text of this song is that one need not even go to Aṉantapuram, as such, but one is assured of heavenly ascent, by merely spelling out the name of the Lord enshrined there, a name that is potent enough to fulfil the functions of the other names, as well.
+
+\(ii\) “*Castles rising like mountains*”—Unlike the ordinary run of man-kind, given to hurrying, those soaked in God-love move about leisurely, enjoying the sight of the high mansions, turrets and towers lining the streets of pilgrim centres, drinking them in, as it were, with their eyes, in rapturous admiration.
 </details>
 </details>

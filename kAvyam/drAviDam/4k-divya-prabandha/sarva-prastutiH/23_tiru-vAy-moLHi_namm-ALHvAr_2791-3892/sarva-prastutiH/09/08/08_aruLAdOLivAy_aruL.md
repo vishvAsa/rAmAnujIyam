@@ -38,6 +38,19 @@ how can we go and see the god? It is a pity!
 
 बिट्टुबिडु. अज्ञानमस्पल्पवू इल्लदन्तॆ नन्नमनस्सन्नु स्पच्छगॊळिसि, अल्लि नीने सदा इरुवन्तॆ, माडि, बेरॆय विषयगळन्नु नानु चिन्तिसलू, नोडलू आगदन्तॆ निन्नन्ने सदामनदल्ले काणुत्तिरुवन्तॆ कृपॆयन्नु नन्नमेलॆ माडिद्दीयॆ. सुन्दरवाद तिरुनावाय् ऊरिनल्लिनॆलॆसि, ननगॆप्राप्य (अन्दरॆ हॊन्दबेकाद वस्तुवू) प्रापकवू(हॊन्दुवउपायवू) आगिरुव दैववे\! कृपॆमाडि, निनगॆ सदा दासनागिरुव नन्नन्नु हुल्लिनन्तॆ अलक्ष्य माडदे ऒन्दु वस्तुवन्नागि माडि, निन्न सुन्दरवाद अडिदावरॆगळल्लि सेरिसिको. हागिल्लवादरॆ, नन्नन्नु हीगेबिट्टु बिडु. निनगिष्ट बन्दन्तॆ माडु.’ ऎन्दु स्पल्प धार्ष्ट्यदिन्दले हेळुत्तारॆ आऴ्वाररु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+किं त्वं करोषि न कृपां मयि ? किं करोषि त्वत्पादपद्मयुगळे कृपया७थवा माम् । सैरं कुरुष्ट! मनसीह ममान तां नावाय्-पुरेश! कलये! सुमतिं प्रदेहि ।
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+My Sire, in Tirunāvāy enshrined, grant me wisdom clear  
+To lodge You firmly in my heart, with no inkling whatever  
+Of nescience in me, albeit You shed not Your grace on me  
+Nor deign to shelter me under Your feet lovely.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३७५७ - ०८</summary>
@@ -63,7 +76,7 @@ how can we go and see the god? It is a pity!
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
 
@@ -78,6 +91,7 @@ how can we go and see the god? It is a pity!
 [^8_8_1]: निर्निबन्धे ऽपि ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
 
@@ -85,7 +99,6 @@ how can we go and see the god? It is a pity!
 
 + सुन्दर तिरुनावाय् दिव्यदेश में विराजमान हे मेरे आश्रयणीय प्रभो ! 'यह अभी अनुभूय- मान दुख का अनुभव करें' यह मानकर आप मुझ दास पर कृपा न करें, अथवा मेरी दुर्दशा पर द्रवित होकर मुझे एक वस्तु कहने लायक बनाकर अपने मनोहर पादारविन्दों के नीचे रख दें । ( इसमें मेरा कोई आग्रह नहीं है) परन्तु आपको अपने मनमें स्थापित करने के अनुकूल, अज्ञानशून्य विशदज्ञान को मुझे अवश्य प्रदान कीजिये ॥ ८ ॥
 
-</details>
 </details>
 </details>
 
@@ -124,5 +137,23 @@ how can we go and see the god? It is a pity!
 उऩ्ऩैयऱियादार् पलर्। अऱिन्दुम् स्वरूब रूब कुणविबूदिगळै उळ्ळ पडियऱियादार् पलर्। अऱिन्दुम् सौलप्यादिगळैयऱियादार् पलर्। आयिऩुम् अनालोसिद विसेषासेषलोग सरण्यऩॆऩ्ऱऱियादार् पलर्। ऒरुवगै अक्ञाऩमु मिरादबडियाऩ नॆञ्जिल् नी विट्टालुम् विडामल् निऱुत्त अऩ्बुम् कलन्द अऱिवै अळित्तरुळिऩाय्। नाऩ् उऩ्ऩैक् कॊडुक्कवेण्डिऩेऩा आगैयाल् अदुबोल् स्वदन्द्रऩाऩ नी इऩि नाऩ् वेण्डिऩालुम् अरुळामलिरुक्कलाम्। उऩ्ऩै वेण्डिऩबडि काट्चियळिप्पदोडु निऱ्कामल् इप्पोदे, पोक्यमाऩ वस्तुवाक्किक् कॊण्डु अहमऩ्ऩाद: ऎऩ्बाऩाय् उऩ् पॊऩ्ऩडिक् कीऴ् पुगवैत्तुप् परम पुरुषार्त्तमळिप्पवऩुमागलाम्। उऩ् इष्टमॆऩ्ऱबडि।  
 इङ्गे अरुळादॊऴिवाय् - अरुळामऱ्पोऩाल् ऒऴिवाय् उऩ् स्वरूबमुम् ऒऴियुम्। आगैयाल् अरुळ् सॆय्दु पॊऩ्ऩडिक् कीऴ् वैप्पायाग ऎऩ्ऱ पॊरुळुम् तोऱ्ऱुगिऱदु। इङ्गे तरु ऎऩ्बदै विऩैमुऱ्ऱागि तरुवायाग वेणुमॆऩ्ऱु नञ्जीयर् मुदलाऩार् उरैत्तऩर्। ता ऎऩ्ऱे विऩैमुऱ्ऱागु मॆऩ्ऱु तरु ऎऩ्बदै तेवुक्कु विसेषणमाक्कि तन्दरुळिऩ नी ऎऩ आगरत्तिले उरै सॆय्दु, ऒऴिवाय्, वैप्पाय् ऎऩ्ऱ इरण्डै मट्टुम् विऩैमुऱ्ऱागक् कॊण्डदु। इप्पडियवऩ् उबेक्षिप्पदाल् अऱिवुम् पोयिडुमो ऎऩ्ऱञ्जि अऱिवैत् तर वेण्डुगिऱारॆऩ्ऱु मऱ्ऱ उरैगळिऩ् करुत्तुप् पोलुम् ईट्टिल् तरु ऎऩ्बदै विसेषणमाक्किप् पिळ्ळाऩ् पणित्तदैये मुडिवागक् कॊण्डिरुप्पदाल् पदवुरैप्पडिये कॊळ्वदु सिऱक्कुम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति अरुळादॊत्ति नाय् कृपॆमाडदॆ इद्दरू इरुत्तीयॆ, (अथवा) अडियनै-अनन्याश्रयनाद नन्नन्नु, अरुळशॆय्दु कृपॆमाडि, पॊरुळाक्कि-ऒन्दु वस्तु वागिमाडि, उपॊन्नडिक्कि-निन्न रमणीयवाद पादगळ कॆळगॆ, पुक-प्रवेशिसुवन्तॆ, वैप्पाम्-मडगि दरू मडगुत्तीयॆ (निन्न इष्ट बन्दन्तॆ माडुत्तीयॆ), र्तॆ तिरुना वाय्-रम्यवाद तिरुनावाय्‌ क्षेत्रदल्लि, ऎ तेवे - नन्न स्वामि यादवने ! मरुळ इनि यावागलू अज्ञानगनवे इल्लदन्तॆ, 
+
+468 
+नवम शतक. . 
+उ-भोग्यनाद निन्नन्नु, ऎन्नॆ इत्तु-नन्न मनस्सिनल्लि इरुत्तु इट्टु अनुभविसुवन्तॆ, तॆरुळे-विशदज्ञानवन्ने, तरु-(ननगॆ) कॊडु.
+
+ता॥ नन्नल्लि नीनु कृपॆमाडिदॆ इद्दरू सरियॆ! अथवा कृपॆमाडि नन्नन्नु ऒन्दु वस्तुवागि अङ्गीकरिसि निन्न पादगळ कॆळगॆ इट्टरू सरियॆ! निन्न इष्टबन्दन्तॆ माडु. तिरुनावाय क्षेत्रदल्लिरुव नन्न स्वामिये ! नानु अज्ञानगनवे इल्लदन्तॆ नित्यभोग्यनाद निन्नन्नु नन्न मनस्सिनल्लिट्टु अनुभविसुवन्तॆ ननगॆ विशदज्ञानवन्नु अनुग्रहिसु.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+Right at the beginning of this hymnal, it was elucidated that the Āḻvār was endowed by the Lord Himself, with clear-cut knowledge, full and complete, shorn of all discrepancies and deviations, doubt and despair. What is now prayed for is preservation of the clarity, already endowed, rather its stabilisation. Be he near or far from Him physically, mental proximity with the Lord, at all times and under all circumstances, is prayed for by the Āḻvār. While this is the interpretation of this song, by all the other glossators, Piḷḷāṉ has held this song to mean:
+
+“My Lord, in the exercise of your sweet, spontaneous grace, you rid me of nescience, *in toto*, and dowered on me full and complete knowledge about your greatness and grandeur. It is, again, purely a matter of your grace, either way, whether or not you shelter me under your lovely feet, in due recognition of the fact that here I am, your vassal, intent upon rendering self-less service unto you”,
 </details>
 </details>

@@ -33,6 +33,21 @@ they will have no trouble in their lives.
 
 स्वामियन्नू, अवन दिव्यपादगळन्नू आश्रयिसि अदरिन्द बरुव फलवाद मोक्षक्कू, विरो धवागिरुव कष्टगळू, भक्तियोग मुन्तादुवन्नु माडुवकष्टवू इन्नुननगिल्ल. ननगाव कॊरतॆयू इल्ल. अवने रक्षिसुववनु ऎम्बनम्बिकॆ निमगॆ उण्टागदिद्दरू परवागिल्ल. पद्मवासिनियाद लक्ष्मी देवियन्नु तन्नऎदॆयल्लि उळ्ळवनू, बॆलॆबाळुव पच्चॆ, रत्नमुन्ताद कल्लुगळिन्द कट्टल्पट्ट प्राका रगळुळ्ळ तिरुक्कण्णपुरद हॆसरन्नादरू हेळि. अदरिन्द याव कॆडुकू इल्ल. अदन्नु हेळुमदरल्लि कष्टवूइल्ल. ऎन्दिगू दुःखगळु निम्मबळिगॆ बारम.” ऎन्नुत्तारॆ आऴ्वाररु, तिरुक्कण्णपुरद महिमॆ यन्नु हेळुत्ता.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+पद्मायामुरसि यस्तु दधाति तस्य प्राकारशोभि-शुभकण्यपुर-प्रशंसा । दुःखापहा भवति मे ! न हि भाति चिन्हा ! तान्न मे७ किल किदिहालभ्य ।  
+दशम दशक.
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+All my miseries have gone and wants have I none,  
+Sorrows are at a distance kept, at the mere mention  
+Of the name of holy Tirukkaṇṇapuram, which stone walls enclose,  
+Where resides the Lord on whose winsome chest does repose  
+Tiru (Lakṣmī), His lotus-born spouse.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३७८१ - १०</summary>
@@ -58,7 +73,7 @@ they will have no trouble in their lives.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
 
@@ -73,6 +88,7 @@ they will have no trouble in their lives.
 [^9_10_1]: शिलेत्यादि — दृढ-प्राकार-युक्ते श्रीकृष्णपुरे वाचा ऽभिहिते । भक्त्य्-अवगाहनोपयुक्त-परिकर-शून्याः प्रपत्त्य्-अपेक्षित-व्यवसाय-शून्याश् च, “श्रीकृष्णपुरम्” इति वाचा ऽभिदध्युश् चेत्, समस्त-दुरितान्य् अपि गच्छेयुः ॥ १० ॥
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
 
@@ -80,7 +96,6 @@ they will have no trouble in their lives.
 
 + सभी दुःख दूर हो जायेंगे, इससे आगे मेरी कौन-सी न्यूनता रह जायेगी ? कमलवासिनी लक्ष्मीजी से सादर समाश्रित श्रीवक्ष वाले सर्वेश्वर का निवासस्थान, शिलाओं से निर्मित प्राकार से परिवृत श्रीकृष्णपुर का नाम उच्चारण मात्र से कभी भी दुःख पास में नहीं रहेंगे, अर्थात् सब दुःख दूर हो जायेंगे ॥ १० ॥
 
-</details>
 </details>
 </details>
 
@@ -118,5 +133,17 @@ they will have no trouble in their lives.
 सारा। - अण्डा।  
 विऩै तीर्क्कुम् वेरिमाऱाद पूमेलिरुप्पाळ् पिराऩिऩ् तिरुमार्बिले नित्य वासम् सॆय्वदाले विऩैगळैयॆल्लाम् पोक्कुम् वल्लमैयैत् तिरुगण्णबुरम् पॆऱ्ऱदु। अदऩ् विषयमाऩ तिरुनाममुम् वायाल् सॊऩ्ऩवळविले नमक्कु अरुगिल् कूड तुयर् अण्डादवाऱु सॆय्युमॆऩ्ऱाल्, सरणागदऩुक्कु ऎऩ्ऩ कुऱैयुण्डु। अदऩैक् कॊण्डे पिऩ् नेरुम् पाबङ्गळैयुम् पोक्किक् कॊळ्ळलाम्। प्रबत्ति पण्णादार्क्कुम् मोक्षम् नीङ्गलाम् मऱ्ऱ विषयत्तिले। इदुवुम् ओर् ऎळिदाऩ उबायमागिऩ्ऱदॆऩ्ऱु आऱुदलुक्किड मुण्डॆऩ्ऱबडि।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति अल्लि माद‌- पद्मवासिनियाद लक्ष्मियु, अमरुम्- नित्य वासमाडुव तिरुमार्बिन-वक्षस्सलवुळ्ळ स्वामिय कल्लि एय् - कल्लिनिन्द कट्टल्पट्ट, मदिळ शू-प्राकारगळि०द परिवृतवाद, तिरु कण्णपुरम्-श्री कण्वपुरवन्नु, कॊल्ल-सङ्कीर्तनमाडिदरॆ, नाळु सर्वकालदल्ल, तुयर्- दुःखवॆल्ला, पाडुकरवे - समीपक्कॆ बरु वुदे इल्ल. (आदुदरिन्द) ऎनल् ननगॆ, अल्लल्-दुःखवु, इ- इल्लवे इल्ल, इसि हीगादरॆ, ऎण्णॆ कु-(ननगॆ) याव कॊरतॆयुण्टु?
+
+ता॥ पद्मवासिनियाद लक्ष्मी देवियन्नु वक्षस्सलदल्लि धरिसिरुव स्वामियु वासमाडुव दृढतम पकारावृतवाद श्री कण्व पुरवन्नु सङ्कीर्तनमाडिदरॆ सर्वकालदल्लि सर्वविधदुःखवू शानवागु वुदु. याव दुःखवू समीपक्कॆ बरलारदु आदुदरिन्द ननगॆ याव दुःखवू इल्ल, हीगिरुवल्लि ननगॆ याव कॊरतॆयुण्टु
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+The Āḻvār disclosed in the preceding song that he enjoys absolute freedom from miseries and that there is hardly any felicity that he lacks. He now says that this blissful state can be attained even by those who are incapable of pursuing the hard line of Bhakti or the path of loving surrender to His sweet grace (Prapatti), by merely mentioning the name of the holy centre, known as Tirukkaṇṇapuram. There dwells the Lord on whose winsome chest always stays the inseparable Divine Mother, the unfailing Mediatrix, the great intercessor between God and man, the very personification of grace, ever ready to wink at our countless transgressions.
 </details>
 </details>

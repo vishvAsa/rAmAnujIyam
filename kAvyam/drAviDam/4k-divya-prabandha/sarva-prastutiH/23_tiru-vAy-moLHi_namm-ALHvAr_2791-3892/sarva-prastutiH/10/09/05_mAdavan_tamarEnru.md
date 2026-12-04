@@ -35,6 +35,21 @@ perform sacrifices and worship them.
 
 वैकुण्ठक्कॆ होगुव दूरददारियल्लि वरुण इन्द्र प्रजापति मुन्ताद आतिवाहिकरु तम्म तम्मस्थानगळ द्वारगळल्लि निन्तु, इवरु माधवनभक्तरु ऎन्दु प्रीतियिन्द स्वागतिसि तम्म ऐश्वर्य वन्नु तम्म सरस्ववन्नू इवर पदतळगळल्लि समर्पिसि, इवनु ऒप्पिसिकॊळ्ळबेकु ऎ०दु प्रार्थिसु त्तारॆ. वेदवन्नु पठिसुमदरिन्द परिशुद्धवाद बायन्नुळ्ळ वेदवीदरु, ऋषिमुनिगळु, ताम यागगळिन्द पडॆयुव ऎल्ला पुण्यफलगळन्नु इवर पाददल्लिये समर्पिसि, स्वीकरिसुवन्तॆ प्रार्थि सुत्तारॆ अवर जॊतॆयल्ले किन्नररू, गरुडरू इवरन्नु स्वागतिसलु इम्पाद गीतॆगळन्नु हाडु त्तारॆ.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+द्वारेषु तत्र दिए वासिन अह्मयन्न श्रीमाधवाश्रितगणानिह गच्छतेति । तुष्का सर्म सुकृतानि च वेदवा गायन्ति हि स्म गरुडा अपि किन्नराश्च ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+The Celestials did in the outer space assemble and revere  
+The great marchers to Heaven, saying “Here they are,  
+The devotees of Mātavaṉ” and welcomed them to their places;  
+The Vedic scholars of the upper worlds did unto them release  
+And bestow the benefits earned by their rites and rituals,  
+While the Kinnaras and Karuṭas sang many a song.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८७५ - ०५</summary>
@@ -60,7 +75,7 @@ perform sacrifices and worship them.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
 
@@ -76,6 +91,7 @@ perform sacrifices and worship them.
 अन्तःपुर-परिकरा इति हि ते वदन्ति; ब्रह्मचारिणं स्वामिनम् आश्रिता न भवन्ति किल । द्वारे दिविषत्सु मार्गे देवेषु । द्वारशब्देन मार्ग उच्यते । ते - वरुणेन्द्र-प्रजापतयः । आगच्छत अस्मत्पदे प्रविशत इति वदत्सु - 'अत्र आगन्तव्यम्, अस्माकम् अधिकारः स्वीकर्तव्यः' इति प्रार्थनां कुर्वाणेषु । गीतान्य् अगायन् किन्नरा गरुडाश् च - किन्नरदेशस्थाः, गरुडदेशस्थाश् चागायन् । वेद-समीचीन-मुखाः - उपरिलोकेषु वैदिकाः सन्तः समाराधनं कुर्वाणाः, स्वेषां समाराधन-फलम् एतेषां श्रीचरणयोः समर्पितवन्तः । निरपेक्षाणां गच्छतां स्वस्वाधिकारान् दद्युः, गानं कुर्युः, याग-फलान्य् अर्पयेयुः स्वस्वादरेण । 'प्रीतः कश्चिन् मुनिस् ताभ्यां संस्थितः कलशं ददौ (रा॰ बा॰ ४.२०)' इति स्वस्य स्वस्य विद्यमानं दीयते किल ॥ ५ ॥
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
 
@@ -83,7 +99,6 @@ perform sacrifices and worship them.
 
 + 'ये तो माधव के भक्त है' अर्थात् श्रीमहालक्ष्मी के पुरुषकार पूर्वक भगवान्का समाश्रयण किये हुए हैं - यह विचार कर मार्ग में, प्रमुख देवों (इन्द्र, वरुण व प्रजापति) के द्वारा 'आइये, हमारे पद पर विराजिये ' इस प्रकार प्रार्थना करने पर, उसी क्षण किन्नर और गरुड़ ( इन लोकों के निवासीजन ) मधुर गीत गाने लगे; तथा वेदाध्ययन से पवित्र मुख वाले अन्य देवता, यज्ञ का फल हृदय से समर्पण कर सत्कार करने लगे ॥ ५ ॥
 
-</details>
 </details>
 </details>
 
@@ -120,5 +135,21 @@ perform sacrifices and worship them.
 किऩ्ऩर्गळुम् कॆरुडर्गळुम् कीदङ्गळैप् पाडिक् कॊण्डाडिऩर्।  
 तेवर्गळॆल्लोरुमे ओदामले वेदम् मुऴुमैयुम् अऱिन्दवरॆऩ्ऩलाम् सनगनारदादिगळाऩ वेद नल्वायरुम् पलरुळर्। मेलुम् वरुणेन्द्र प्रजाबदिगळैच् चॊल्लुगिऱबडियाल् सदुर्मुगऩाऩ प्रजाबदियिऩ् लोगत्तिले वेदम् ओदुगिऩ्ऱवर्गळ् पलरिरुप्पदै इङ्गे कुऱिप्पदाम्। अवर्गळ् अङ्गे वेळ्विगळैच् चॆय्गिऩ्ऱऩरॆऩ्ऱुम् कॊळ्ळलाम्। पूमियिल् अवर्गळ् सॆय्द वेळ्विगळिऩ् पलऩै अङ्गे अऩुबविक्किऩ्ऱवर्गळाय् अप्पलऩ्गळैत् तङ्गळुक्कु, वेण्डावॆऩ्ऱु अदिदिगळाऩ इवर्गळुक्कु अळिप्पदाम्। इवर्गळ् मोक्षम् पोगिऩ्ऱवर्गळ् अप्पलऩै विरुम्बामलिरुन्दालुम् अवर्गळ् वाळा इरुक्क माट्टामे समर्प्पित्तल् कूडुम्। वेळ्वियाल् ऎम्मेल् वरुम् पगवत्प्रीदि उङ्गळुक्केयागक्कडवदॆऩ्ऱु अवऩै समर्प्पिप्पदुमाम्। वेळ्वि मूलम् ताङ्गळ् पॆऱ्ऱ पॆरुमैगळालाऩ उबहारङ्गळै समर्प्पिप्पदुमाम्। मडुत्तु ऎऩ्बदऱ्कु मडुत्तिरुक्क ऎऩ्ऱ पॊरुळ् कॊळ्ग। मडुत्तल् मुऩिगळुडैयदु, पाडल् किऩ्ऩरर्गळुडैयदु। इदैप् पिऩ्बऱ्ऱिय तिरुप्पळ्ळि यॆऴुच्चिप्पडि कॆरुडर्गळैक् कीऴे सेर्प्पदुमाम्; मेले सेर्प्पदुमाम्। 'सऩ्दोमयम् वाहऩम् 'वेदात्मा विहगेच्वर:' ऎऩप्पट्टवरिऩ् इऩमाऩवरल्लरो अवर्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति वानवर् - आतिनाहिकराद सूरिगळु, वाकलिल्~ तम्म तम्म स्थानगळ द्वारगळल्लि निन्तु, मादर्व तवरिन्नु - इवरु श्रीयःपतिय भक्तरॆन्दु प्रीतियॊडनॆ, पोदर्मि - हीगॆ दयमाडिरि, ऎमदु इडम् पु कुदुक - नम्म स्थानगळॊळगॆ प्रवेशिसि, ऎनलु-ऎन्दु बहुमानगळिन्द उपचरिसुत्तलू, वेदनवायवर् - वेदो 
+596 
+दशम शतक 
+
+चारणदिन्द परिशुद्धवक्तरादवरु, वेळ्वॆयुळ्- तम्म करगळ साफल्य दिन्द सषपट्टु, मडुत्तु – इवर पादगळल्लि आ करफलगळन्नु समर्पिसलु, किन्नरर्-किन्नर करड‌ळ-गरुडरू, कीदळ पाडिनर्-गीतगळन्नु हाडिदरु.
+
+ता॥ आतिवाहिकराद सूरिगळु तम्म तम्म स्थानगळ द्वारगळल्लि निन्तु-इवरु श्रीयःपतिय भक्तरॆन्दु प्रीतियॊडनॆ -- हीगॆ दय माडिरि. नम्म स्थानगळॆ ळगॆ प्रवेशिसिदॆ” ऎन्दु उपचरिसुत्तिद्दरु, वेदपठनमाडुव वैदिकरु तम्म तम्म कर फलगळन्नु समर्पिसि सन्तोषपट्टरु. किन्नर गरडरू गीतगळन्नु हाडि सेवॆ माडिदरु.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+The Celestials came out into the open to greet the devotees of Lord Mādhava Who bears Śrī Mahālakṣmī on His chest, as the favourite wards of the Divine Mother. The distinguished marchers to Heaven were accorded a warm reception by the Celestials who invited the former to visit their places and accept their hospitality. The Vedic Scholars of the upper worlds deemed it a great privilege to bestow on these marchers, the benefits, accrued by dint of their own Vedic rices and rituals. The Kinnaras and Garuḍas, famous as singers in their respective lands, also sang songs to greet the great marchers. May be that the Heaven-bound ‘Released souls’, pining whole-heartedly for the attainment of the Lord in Heaven, are bereft of any kind of desire for such entertainments. Nevertheless, the denizens of the respective order in the upper regions, would at once deem it their great privilege and duty to entertain these distinguished men, passing along.
 </details>
 </details>

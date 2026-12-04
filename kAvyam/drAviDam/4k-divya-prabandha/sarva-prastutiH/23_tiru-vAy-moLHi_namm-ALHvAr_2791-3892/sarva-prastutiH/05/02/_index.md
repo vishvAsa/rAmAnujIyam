@@ -4,6 +4,14 @@ title = "+०२ पॊलिह पॊलिह"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+पाथोधिप्रौढकान्तौ सरसतुलसिकालङ्कृतौ दातृभावे  
+वैकुण्छत्वे च चक्रप्रहरणवशितादेवतास्थापनादौ ।  
+स्वानामच्यावनादौ सकलनियमने सर्वकर्मेज्यभावे  
+नित्यासक्तैः स्वभक्तैर् जगदघशमनं प्राह कृष्णं शठारिः ॥ (5-2) 60
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 आत्मोपदेशविभवैः शमिताघबृन्दम्  
@@ -14,7 +22,7 @@ title = "+०२ पॊलिह पॊलिह"
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००, प्रवेशम्)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - २</summary>
 
@@ -26,6 +34,7 @@ title = "+०२ पॊलिह पॊलिह"
 [^2_0_3]: रजस्तमसोः फलभूताभ्यामुभाभ्याम् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - २</summary>
 
@@ -34,5 +43,9 @@ title = "+०२ पॊलिह पॊलिह"
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+In IV-10, the Āḻvār preached to the world at large the Supremacy of Lord Viṣṇu, in convincing style and thereby weaned the people from propitiating minor deities. The resultant upsurge of devotion to the Supreme Lord converted this abode into a land of bliss, hardly distinguishable from Heaven. This again resulted in a free flow of visitors from Heaven and other upper regions to this land, to behold and admire this new state of affairs. A golden era having thus been ushered in, the Āḻvār hails it in this decad. He also envisaged, with a prophetic vision, the happy preservation and propagation of God-love thus generated, in the coming ages as well, through the advent of the illustrious Tirumaṅkai Āḻvār and Saint Rāmānujācārya, the veritable destroyers of the evil forces of Kaliyuga.
 </details>
 </details>

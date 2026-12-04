@@ -4,6 +4,14 @@ title = "+०३ ऊनिल् वाऴुयिरे"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+चित्रास्वादानुभूतिं प्रियम् **उपकृतिभिर्** दास्य-सारस्य-हेतुं  
+स्वात्म-न्यासार्ह-कृत्यं भजद्-अमृत-रसं भक्त-चित्तैक-भोग्यम् ।  
+सर्वाक्ष-प्रीणनार्हं स-पदि बहु-फल-स्नेहम् आस्वाद्य-शीलं  
+सभ्यैः साध्यैः समेतं **निरविशद्** अनघाशेष-निर्वेशम् ईशम् ॥ (2-3) 25
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 अन्तस्-स्थ-सर्व-रसम् अम्बु-ज-लोचनस्य  
@@ -30,7 +38,7 @@ title = "+०३ ऊनिल् वाऴुयिरे"
 अप्पडियायिऱ्ऱु इङ्गुक्कलन्द कलविदाऩ्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ३</summary>
 
@@ -46,6 +54,7 @@ title = "+०३ ऊनिल् वाऴुयिरे"
 [^3_0_2]: आश्चर्योक्तिः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ३</summary>
 
@@ -53,5 +62,9 @@ title = "+०३ ऊनिल् वाऴुयिरे"
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+In the first decad of this centum, we saw the Āḻvār in dire distress. Towards the end, the Lord, however, deigned to present Himself and once again, the Āḻvār is in rapturous rapport with the Lord. In this decad, he gives vent to the joy of reunion with the enchanting Lord. In strict sequence, this should have been the second decad instead of being the third. The Āḻvār’s immediate reaction, on seeing the Lord come back to him, was, however, that one of such super eminence, the overlord of the Celestials, should have at all deigned to mingle with one so low. And, therefore, he straightaway expatiated on the Lord’s transcendental glory, in the second decad.
 </details>
 </details>

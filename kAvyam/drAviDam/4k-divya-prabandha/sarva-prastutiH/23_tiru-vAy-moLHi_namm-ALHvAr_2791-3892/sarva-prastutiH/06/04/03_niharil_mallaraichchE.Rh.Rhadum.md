@@ -39,6 +39,27 @@ what suffering can there be for me now?
 
 साटियिल्लद मल्लरन्नु सदॆबडिदद्दन्नू, दनकरुगळन्नु मेयिसिद्दन्नू, उद्दनाद सॊण्डिलुळ्ळ ऎत्तरवू बलिष्ठवू आद सलगवन्नु अडगिसिद्दन्नू, इन्थवुगळे आद हुट्टिकॊण्डवन्नू, हॊळॆहॊळॆयुव ज्योतिस्वरूपियाद प्रभुविन कार्यगळन्नु नॆनॆयुत्तलू हलुबुत्तलू यावागलू अनुभविसुत्तलू कालवन्नु वृद्धिगॊळिसुत्तिद्देनॆ. ननगिन्नु बेडिकॊळ्ळुवुदेनिदॆ?
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+मानामपि मर्दनं षशुगणैर्गत्वा, च तद्भासनं दीर्घत्तुङ्गकरस्य चापि करिणस्सम्मर्दनं वैरिणः । एवं चेतसन्ततिं च विविधां स्मृत्वा परज्योतिषः सर्त्यापि च नित्य मस्कि सुचिरं तुष्टो न मे साधा॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Could there be any affliction for me, who time does eke  
+With mind and tongue steeped in the deeds miraculous  
+Of (Kṛṣṇa), the radiant Lord, His killing the wrestlers peerless,  
+Tending the cows and slaying the elephant, tall and huge, with long trunk?
+
+### Notes
+
+\(i\) Śrī Kṛṣṇa had to encounter hostile wrestlers on two different occasions. The first was when Akrūra escorted Him and Balarāma to Kaṃsa’s court, all the way from Vrindāvan. Right at the entrance to the palace was stationed a frenzied elephant of formidable size, in must, so as to pull down the Divine Brothers and trample them to death. But Kṛṣṇa pulled out the tusk and slew the animal with it, effortlessly. After overcoming this initial hurdle, they advanced towards the palace, only to be confronted, very soon, by two heavy-weight wrestlers, Cāṇūra and Muṣṭika, of enormous proportions. These were also vanquished, in no time, by Kṛṣṇa, the divine lad.
+
+The next occasion, when Śrī Kṛṣṇa had to face wrestlers, was in Duryodhana’s palace. The Lord went to Duryodhana’s court, as a messenger from the Pāṇḍavas but the evil-minded Duryodhana had put up a nicely decorated throne for Śrī Kṛṣṇa, on a fake dais, with a false floor. As soon as Kṛṣṇa took His seat, the flimsy floor gave way and He went deep into the hollow beneath, where remained hidden a band of wrestlers, ready to pounce upon Him. Assuming a gigantic form (Viśva Rūpa), He quelled them all, with perfect ease.
+
+\(ii\) The radiance of Śrī Kṛṣṇa, referred to, in this song, is the one, contemporaneously enjoyed and given expression to, by the fortunate damsels in Mathurā city, who beheld the special glow on the Lord’s face after He vanquished the huge elephant and the mighty wrestlers.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३३७८ - ०३</summary>
@@ -81,7 +102,7 @@ what suffering can there be for me now?
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
 
@@ -97,6 +118,7 @@ what suffering can there be for me now?
 [^4_3_4]: मम सामर्थ्याद् बहिरिति विरमेत् खलु मल्लः।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
 
@@ -104,7 +126,6 @@ what suffering can there be for me now?
 
 + ↑ बड़े बलवान् मल्लों का संहार, गोओं का चराना, लम्बी शूढ़ वाले पर्वतशिखर के समान कुवलयापीड हाथी का मारना तथा ऐसे ही केशीवध इत्यादि, अत्युज्ज्वल विग्रहवाले महोपकारक श्रीकृष्ण भगवान् की अलौकिक चेष्टाओं का सदा अनुसन्धान कर के कालयापन करने वाले मुझे, आगे और किस विषय की पीड़ा हो सकती है ? ॥ ३ ॥
 
-</details>
 </details>
 </details>
 
@@ -153,5 +174,16 @@ what suffering can there be for me now?
 कीऴ्च् चॊऩ्ऩबडि पसु निरै मेय्त्तुक् कॊण्डु पॆण्गळोडु पोदु पोक्कि कॊण्डिरुन्दवऩ् इवऱ्ऱैविड अवलीलैयागवे पोर् पुरिन्ददु वियक्कत् तक्कदु। कञ्जऩ् वॆगु नाळ् पऴक्किप् पॆरुम् वीरर्गळागत् तेर्न्दॆडुत्त मल्लर्गळै माय्त्तदु निऩैयुङ्गळ्। पोरिल् इऴियुम् पोदु पार्त्तवरॆल्लोरुम्, क्व वज्रसारसर्वाङ्गौ मल्लौ शैलेन्द्रसन्निभौ क्व वज्रसार सर्वाङ्गौ मल्लौ सैलेन्द्र सन्निबौ। क्व चाति सुकुमाराङ्गौ किशोरौ नाप्तयौवनौ क्व सादि सुगुमाराङ्गौ किसोरौ नाप्तयळवनौ ऎऩ्ऱार्गळे। मऩिदरोडु मल्लप्पोर् नडत्तियदु निऱ्क; मदित्त मायाऩैयिऩ् तुदिक्कैक्कु इऱैयाग वेण्डियवऩ्, वालैयुम् कैयैयुम् इऴुत्तुत् तळ्ळियॊऴित्त तल्लवो मिक्क वियप्पाऩदु। इव्वाऱाऩ अऩुबवङ्गळिल् इऴिन्द ऎऩक्कु, नोवॆऩ्बदु उण्डागिऩुम् अऩुबवत्तिऱ्कु वारादु। इल्लैयॆऩ्ऱे सॊल्ल वेण्डुम् ऎऩ्ऱबडि।  
 निगरिल्। पाल्यमाऩ तऩक्कीडागाद; अल्लदु उलगिल् तङ्गळुक्कु ऒप्पिल्लाद। निरै मेय्त्तदु ऎऩ्ऱदु मुऩ् सॊऩ्ऩदै मीण्डुम् निऩैप्पूट्टवाम्। अदऩाल् अदऩैप् पोल् अनायासमागवे पोर् पुरिन्दाऩॆऩ्ऱुम्, पॆलऩुम् पयिऱ्सियुम् इल्लादवऩागियुम् पोर् पुरिन्दाऩे ऎऩ्ऱुम् वियप्पुत् तोऱ्ऱलाम्। (३)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र निकरिल्- (तमगॆ) समानरिल्लद, मल्ल - मल्लरन्नु (ऒट्ट गळन्नु), शॆ दुम्-कॊन्दुदू, निरै-पशुगळन्नु, मेय् दुम्- मेयिसिदुदू, नीळ् – उन्नतवागि, नॆडुम् - उद्दवागिरुव, कै- सॊण्डिलन्नु उळ्ळ, शिकरम्-पर्वतशिखरदन्तॆ, मा-श्लाम्यवाद, कळितु आनॆयन्नु, अट्ट दुम्-नाशपडिसिदुदू, इवैपोल्वनवुम्-इदरन्तॆ इन्नू कॆलवु अंशगळू, अवुम्-मत्तू अनेक विषयगळू आद, 
+6 
+42 
+षष्ठ शतक. 
+पुक‌ कॊळशोदि अत्युज्जलतेजो रूपनाद, पिरार्त-स्वामियाद कृष्णन, शॆट् कै-कृत्यगळन्नु, निनैन्नु स्मरिसि, पुल- स्तोत्रमाडि, ऎनुम्- प्रतिदिनवू, नुकर-भुचिसुवन्तॆ (अनुभविसुवन्तॆ), वैकल् वैक-दीर्घ कालदल्लॆल्ला, पॆंर्जि - (भाग्यवन्नु) हॊन्दिदॆनु, इनि- इन्नु मेलॆ, ऎनक्कु ननगॆ, ऎ-एतक्कॆ, नोवदु-नोयुवुदु (व्यथॆ युण्टागुवुदु ?) (याव व्यथॆयू इल्लवॆन्दु भाववु.)
+
+ता॥ असदृशराद मल्लरन्नु कॊन्दुदू, पशुगळन्नु मेयिसि दुदू, (कुवलयापीडनॆम्ब) महागजवन्नु नाशपडिसिदुदू, इवे मॊदलाद अनेक विधवाद (दिव्यतेजोनिधियाद) श्रीकृष्णन कृत्य गळन्नु स्मरिसि स्तुतिसि प्रतिदिनवू अनुभविसुवन्तॆ दीर्घवाद काल दल्लॆल्ला भाग्यवन्नु पडॆदॆनु. हीगिरुवल्लि ननगॆ याव व्यथॆयुण्टु ? (याव मनोव्यथॆयू इल्लवॆन्दु भाववु.)
 </details>
 </details>

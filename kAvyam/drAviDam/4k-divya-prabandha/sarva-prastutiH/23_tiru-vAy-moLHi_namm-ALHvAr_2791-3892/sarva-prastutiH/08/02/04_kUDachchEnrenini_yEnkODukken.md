@@ -35,6 +35,22 @@ I love him and want to go to his place.”
 
 एनुताने कॊडबल्लॆ?
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+मणन्दपेराया मायत्ता मुलुकुम्  
+मायातस्सर्ववस्तुष्वपि विशसि महान् गोपबालस्त्वमेव ! त्वन्माहात्म्यं हि रक्षोगणशमन ! सदा पापिनं मां तुदेच्च । श्रीराम्भोधिं श्रतस्त्वं गरुडगमन ! भोः शेषशायिन् ! मना वां काया स्सर्वेऽप्यह्वं च त्वमसि ननु ! ततो न प्रणन्तुं च वेद्मि ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Court did I Lord Māyakkūttaṉ, borne aloft by the gay bird,  
+Enshrined in the western part of Teṉkuḻantai with castles tall  
+And stately walls, Who the victorious disc does wield,  
+And lost my bangles lovely, my mind, one and all;  
+Indeed I have nothing more to lose, having lost, long back,  
+My feminine bearing, in the eyes of the women wearing bangles, in bulk.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३५७७ - ०४</summary>
@@ -69,7 +85,7 @@ I love him and want to go to his place.”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
 
@@ -85,6 +101,7 @@ I love him and want to go to his place.”
 [^2_4_1]: कुण्डलितं चतुर्विंशतिसहस्रादुद्धृतम् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
 
@@ -92,7 +109,6 @@ I love him and want to go to his place.”
 
 + विशाल भवनों और ध्वजाओं से सुशोभित प्राकारों से युक्त दक्षिणी 'कुलन्दे' नामक दिव्यदेश के दर्शनीय पश्चिम भाग में विराजमान, आश्चर्य चेष्टायुक्त नटवर, तर्तनशील गरुड़ पर आरूढ़, युद्ध - में विजयशाली सुदर्शन चक्र जिनके दक्षिण भाग में उन सर्वेश्वर का आदर करके मिलने के लिये मैं निकली थी कि - सुन्दर वलय, मन इत्यादि सब कुछ, मेरा साथ छोड़कर चले गये; उनके चले जानें पर, अनेक कंकण धारण करने वाली स्त्रियों के सामने बहुत पहले ही मैं अपनी लज्जा को खो चुकी हूँ । अब आगे क्या दूँगी ? अथवा क्या नष्ट करूंगी ? ॥ ४ ॥
 
-</details>
 </details>
 </details>
 
@@ -139,5 +155,28 @@ I love him and want to go to his place.”
 काडुङ् गॊडुमुडिगळुमाऩ वेङ्गडत्तै विट्टु माडङ्गळुम् कॊडि मदिळुम् वियङ्ग, नाऩिरुक्कुम् इत्तॆऩ्दिक्कुक्कुत् तिलगमाऩ पॆरुङ्गुळमॆऩ्ऱ तिरुक्कुळन्दैत् तिरुप्पदियिले वन्दवर्गळुक्कु ऎल्ला अऩुगूलङ्गळैयुम् अळिप्पदाले परमोदारमाऩ मेऱ्कु पागत्तिले, तिरुमलैयिल् तिरुवेङ्गड मुडैयाऩ् पोलवे आऩन्द निलय विमाऩत्तिल् निऩ्ऱ तिरुक्कोलमायिरुप्पवऩुम्, वॆण्णॆय् मुदलाऩवऱ्ऱैक् कॊळ्ळ मायमागक् कूत्तुच् चॆय्दु कोबिगळै विडादिरुन्ददाले मायक् कूत्तऩॆऩ्ऱ तिरुनाममुडैयऩुम्, विरोदिगळै वॆल्ल वैनदेयऩैयुम् सुदर्सनाऴ्वाऩैयुम् अऩुप्पि विट्टु नाऩ् आच्रिदरै विडामलिरुप्पेऩॆऩ्ऱु तऩ् तिरुवुळ्ळत्तैत् तॆरिविक्किऩ्ऱवऩुमाऩ पिराऩै सुलबमागक् काणलाम् कूडलामॆऩ्ऱु निऩैत्ते कालमॆल्लाम् कऴित्तेऩ्। नीङ्गळ् सॊऩ्ऩ नॆञ्जुम् ऎऩ्ऩै विट्टु मुदऩ् मुदले अङ्गे सॆऩ्ऱुविट्टदु। इऩि नाऩ् विलगिऩाल् कूड ऎऩ्ऩिडम् इरुप्पदॊऩ्ऱुमिल्लैये। ऎऩ्ऩैक् कॊळ्ळामल् ऎल्लावऱ्ऱैयुम् पिरित्तुक् कॊळ्ळुम् मायक् कूत्तऩवऩॆऩ्बदु तॆरिन्ददॆऩ्ऱबडि।  
 आडऱ्पऱवै, सर्वेच्वरऩुक्कु वाहनमाऩोमॆऩ्ऱु कळित्तु आडुगिऱ ऎऩ्ऩलुमाम्, आऴिवलवऩ्, आऴियै वलक्कैयिलुडैयवऩ्। आऴिवल्लवऩॆऩ्बदुम् उरैयिलुरै।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति माडम् - उप्परिगॆगळन्नू, कॊडिमदिळ् – ध्वजगळॊडनॆ कूडिद प्राकारगळन्नू उळ्ळ, र्तॆ कुळ-दक्षिणदल्लिरुव तिरुक्कुळ यॆम्ब क्षेत्रदल्लि, वण-उदारवाद, कुडपाल्-पश्चिमदिक्किनल्लि, निन- निन्तिरुव, मायक्कू – आश्चर चेष्टितगळुळ्ळ स्वामियु, आडल् प वै-जयशालियाद गरुडनन्नु, उयर्‌ - हत्ति सञ्चरिसुव, वॆल् पोर्-शत्रुगळन्नु जयिसुव युद्ध सन्नद्धवाद, अ-चक्रायुध वन्नु, वलवनै-दक्षिणहस्तदल्लि धरिसिरुव कृष्णनन्नु, आदरित्तु-आशिपट्टु, कूड शॆर्ने-कूड होदॆनु. कोल्कवळ्ळि-रमणीयवाद बळॆगळू, नॆम् तॊडक्क मॆल्लाम् – मनस्सु मॊदलादुवुगळॆल्ला, पाडु अणु ऒणिय-नन्न पक्कदल्लि इल्लदन्तॆ, इन्नु-अवुगळन्नॆल्ला सोतु, पलवळ्ळियार् र्मु - अनेक बळॆगळुळ्ळ जनर मुन्दॆ, वैकल्- प्रतिदिनवू, परिशु अन्ने नन्न शीलवन्नू सोतुबिट्टॆनु. इनि र्ऎ कॊडुक्के इन्नु एनन्नु कॊडबल्लॆनु ?
+
+ता॥ उन्नत प्रासादगळिन्दलू ध्वजगळुळ्ळ प्राकारगळिन्दलू कूडिद दक्षिणदिक्किनल्लिरुव तिरुक्कुळयॆम्ब दिव्य क्षेत्रदल्लि पश्चिमदिक्कि नल्लि निन्तिरुव मायाचेष्टितनाद गरुडवाहननाद श्रीचक्रपाणियन्नु आशॆपट्टु कूडहोगि, नानु नन्न कैबळॆगळन्नू मनस्सु मॊदलादुवु गळन्नू मत्तू (ऎल्ला स्त्री जनर मुन्दॆ) नन्न शीलवन्नू सोतु नाशपडिसिकॊण्डॆनु इन्नु एनन्नु नानु कॊडबनु ? (सर्व स्वदान वायितु.) 
+द्वितीय दशक,
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) This song brings out the Āḻvār’s adoration of Māyakkūtṭaṉ, the Deity enshrined in Tenkuḷantai, popularly known as Peruṅkuḻam, near Āḻvār Tirunakari (Kurukūr), the birthplace of the Saint.
+
+\(ii\) *Māyakkūttaṉ*: This could either refer to Lord Kṛṣṇa’s vast array of wondrous deeds, performed during the brief span of His advent over here, right in the middle of the rituals performed by the Celestials in the yonder Heaven, as part of their diurnal worship of the Lord in His transcendent Form.
+
+or
+
+Generally, the Lord who binds us to this body, like unto a bird’s nest and watches all the fun and frolic that follow.
+
+\(iii\) Garuḍa flutters its wings with hilarious joy, in contemplation of the prospective outing of the Lord mounted on him.
+
+\(iv\) When the mates chide the Nāyakī that, by her daring she stood to lose all her possessions, one by one, she replies that there is nothing more to lose, having already lost her all.
 </details>
 </details>

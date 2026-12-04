@@ -34,6 +34,21 @@ He is like a boat in the storm of life.
 
 निम्म बन्धुगळू, सम्बन्धिकरू, निम्म सुखदुःखगळल्लि निमगॆ जॊतॆयागिरुवन्तॆयू, आप त्तु बन्दकालदल्लि निम्मन्नुरक्षिसुववरन्तॆयू, ताम पडॆयबहुदाद सम्पत्तु निम्म कैयल्लिरुवव रॆगू अट्टॆहुळुगळन्तॆ, निमगॆ अण्टिकॊण्डिद्दु निम्मसम्पत्तन्नु इतर ऎल्लाऐश्वर्यवन्नू हीरिबिडुव रु. अष्टु सालदॆम्बन्तॆ अवरे निम्मन्नु रक्षिसुववरु ऎम्ब भ्रमॆयन्नु निमगॆ उण्टुमाडुवरु. आद्दरिन्द निम्म बन्धुगळू स्नेहितरू निम्मन्नु कापाडुवरॆम्ब भ्रमॆयन्नु बिट्टुबिडि. आदरॆ, ऒन्दे ऒन्दु बाणदिन्दले एळुमरगळन्नू नाशपडिसिद श्रीरामचन्द्रनन्नु, इन्नेनु मळॆसुरिसुव मोडदन्तिद्दु करुणॆयन्ने हरिसुववनन्नु आश्रयिसि, नम्म जीवनवन्नु सार्थक माडिकॊळ्ळबेके विनः बेरॆयारन्नो आश्रयिसि प्रयोजनवे इल्लकाणिरि”. ऎन्दु आऴ्वाररु नमगॆ बुद्धिवाद हेळु त्तारॆ. (ऎच्चरिकॆ कॊडुत्तारॆ)
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+रम्ये सौवर्णसौवैश्शयित ! शुभपुलिमुड्यभिख्ये पुरेऽत्र क्षेत्रैश्चाप्यार्द्रस(यैर्वयमखिलकुलैश्शेषवृत्तिं गतास्ते । hai चाप्यनन्यास्तव चरणयुगे संश्रिता एव दासाः ! कारुण्यात्त्वं पदाब्जं कुरु शिरसि च मे भूमिमानायत ते ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+The earthly kinsmen and others are after your money and yet pretend  
+To be your benefactors, safe and sincere, and you they befriend  
+Only to suck you out like leeches as long as they choose;  
+Better take refuge in our cloud-hued Lord, Who did pierce  
+With but a single shaft the trees seven; ‘tis no use,  
+Take note, pinning your faith on others.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३६७४ - ०२</summary>
@@ -59,7 +74,7 @@ He is like a boat in the storm of life.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
 
@@ -74,6 +89,7 @@ He is like a boat in the storm of life.
 [^363_7]: कुलाल-गृहे ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
 
@@ -81,7 +97,6 @@ He is like a boat in the storm of life.
 
 + बन्धु तथा अन्य सब मनुष्य, सुख-दुख में सहायक और रक्षक बनने का अभिनय करते हुए, हमारे पास ऐश्वर्य हो तो उसे जोंक की तरह चूस लेंगे । ( उनसे विलक्षण ) एकबाण से सात शाल के वृक्षों का भेदन करने वाले, हमारे कालमेघ के समान परम उदार प्रभु को सहायक बनाकर आत्म- कल्याण करना छोड़कर, और किसी का भरोसा करने से कोई प्रयोजन नहीं है ॥ २ ॥
 
-</details>
 </details>
 </details>
 
@@ -126,5 +141,17 @@ He is like a boat in the storm of life.
 अणैयवन्दवाक्क मुण्डेल्। किट्टवरुवदऱ्कु इलक्काऩ सम्बत्तु इरुक्कुमागिल् अल्लदु वन्दिरुक्कुम् सम्बत्तु अवर्गळ् अणैयवामागिल्, अल्लदु अणैय अन्द आक्कम् उण्डेल्-मोक्षत्तिऱ्काऩ सम्बत्तल्लाद- अवर्गळ् निऩैत्त अन्द क्षत्रसम्बत्तु अवर्गळ् पॆऱुम्बडि उण्डेल्। कणैयॊऩ्ऱाले - ऎय्द मरङ्गळ् एऴु; ऎऱिन्द कणैयॊऩ्ऱु- इऩ्ऩ कणैयॆऩ्ऱु सिऱप्पुत् तोऱ्ऱवागाद सामाऩ्यमाऩ कणैयाले। पुणै। सर्व निर्वाहऩ्- प्रदिबू।  
 आऴ्वार् मेले ऎल्लाप् पासुरङ्गळिलुम् कण्णऩैये अरणागक् कूऱुगिऩ्ऱार्। इङ्गे ऒरु पासुरत्तिल् इरामबिराऩै ऎम् कार्मुगिलै ऎऩ्ऱु परिवु तोऱ्ऱप् पणित्तुळ्ळार्। इङ्गु सुक्रीवऩुक्कु उदविऩ वण्णम् कण्णऩ् पलरुक्कु उदविऩदैयुम् कॊळ्ळलामॆऩ्ऱु कॊण्डु इ—पडि मुदलाऩवऱ्ऱिल् वेऱु उदारणङ्गळैयुम् कुऱित्तऩर्-पाण्डवर्गळुक्कु वनवासत्तिल् तऩिमै यिले मुगङ् गाट्टिऩदु। पगदत्तऩ्विट्ट सक्तियै अर्जुऩऩैत् तळ्ळित् तिरुमार्बिले एऱ्ऱदु पोऩ्ऱवैयाम् अवै। इल्लैगण्डीर् पॊरुळे पॊरुळ् वेण्डु मॆऩ्बार् सुऱ्ऱत्तवर् मुदलाऩारैप् पुणैयागक् कॊळ्ळलागादु। अवर्गळ् पॊरुळैक् कॊळ्बवरावार्। अवर्गळ् मूलम् नमक्कु इरुळ् मरुळ् ऎऩ्ऱाऱ् पोऩ्ऱवै पॆऱवागुमल्लदु पॊरुळ् पॆऱलागादु। ऎम्बॆरुमाऩ् विषयत्तिल् इऴिन्दाल् पिऩ्ऩाल् अवऩैये पॊरुळागप् पॆऱुदल् निऱ्क; उय्यप् पोगवे कूड पॊरुळामॆऩ्ऱवाऱु।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+ता॥ सकल बन्नु परिवारगळू हस्तगतवाद प्रयोजनवु उण्टा दरॆ अट्टॆगळन्तॆ बन्दु अण्टिकॊण्डु रसवन्नॆल्ला हीरिबिडुवरु, आदुद रिन्द ऒन्दु बाणदिन्दले सप्त वृक्षगळन्नू कत्तरिसिद काळमेघ सदृशनाद नम्म स्वामियन्ने रक्षकनॆन्दु नम्बि नावु उद्बविसबेके हॊरतु बेरॆ उपायवे इल्ल. इदन्नु चॆन्नागि तिळियिरि.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) (The earthly relations flock, in strength, to those enjoying wealth and opulence, just to grab whatever they can. These are veritable parasites, putting on the garb of well-wishers and benefactors and are least dependable. On the other hand, the Lord succours even those who are sceptical and entertain doubts about His strength and dispensation. Sugrīva’s attitude towards Lord Rāma, even after He had promised to relieve the distress of the former by slaying Vali, the powerful monkey king, is the pointer. Sugrīva’s doubts about Śrī Rāma’s ability to vanquish the formidable Vāli were dispelled only after He ably demonstrated His strength and skill by (1) Kicking off, to an enormous distance, the skeleton of Dundubi, the Rākṣasa, slain by Vāli, after a long and grim struggle and (2) sending a powerful shaft which pierced the Seven *Sāl* trees and the seven worlds beyond and ultimately returned to the Lord’s quiver, as proof-positive of His enormous strength, more than a match indeed for Vāli, despite the latter’s colossal strength. It should also be noted that the Lord seeks nothing in return, like unto the benevolent rain-clouds unleashing water all over. Therefore it is, He is referred to here, as the cloud-hued.
+
+\(ii\) Again, look at the multifarious ways in which Lord Kṛṣṇa stood beside the Pandavas and Droupati, through thick and thin and protected them at every turn. The lesson to be learnt, from all these, is that the Lord is our sole support and leaning on Him is always productive of immense good while dependence on others can only breed miseries.
 </details>
 </details>

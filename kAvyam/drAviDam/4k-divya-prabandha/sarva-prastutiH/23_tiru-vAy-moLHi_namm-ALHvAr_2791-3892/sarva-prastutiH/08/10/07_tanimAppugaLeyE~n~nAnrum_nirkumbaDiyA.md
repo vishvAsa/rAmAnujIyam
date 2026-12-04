@@ -33,6 +33,20 @@ the devotees who sing and praise the ancient god.
 
 तन्न विशिष्टवाद कल्याणगुणगळन्नु वेदगळु ऎन्दॆन्दू यावागलू, शाश्वतवागि कॊण्डा डुत्तिरुवन्तॆ, प्रकृतियॊन्दिगॆ, सेरि, निद्दॆ माडुत्तिरुवन्तह चेतनरन्नु ऎब्बिसि, अवरु केळदॆये करुणॆयिन्द मूरुलोकगळन्नू सृष्टिसि, आ चेतनरन्नु आ मूरुलोकगळल्लि मॊळॆयुवन्तॆ माडि द, आ लोकगळू ताने असदृशवागि आगुवॆनॆन्दु सङ्कल्पिसिद परदेवतॆयाद स्वामियु, चिगुरि नन्तॆ कॆम्पागियू, मृदुवागियू, तम्पागि, सुगन्धयुक्तवू, सुन्दरवू आद पदकमलगळ कॆळ गॆ होगि, वैकुण्ठदल्लि स्वामिगॆ कैङ्कर्य माडुमदु ननगॆ बेड, इल्लिरुव भागवतर सेवॆगॆ अदु विरोध, आदरॆ अवन कल्याणगुणगळिगॆ, मारुहोगि अवनिगॆ वशपट्टु, अवनिगॆ सेवॆ माडुमदर ल्लिये रुचियुळ्ळ भागवतर सङ्गदल्लिये ननगॆ अधिक प्रीतियु. आ सङ्गम यावागलू ननगॆ दॊरत्तले इरबेकु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+दिव्यश्लाघ्यगुणान्वितं च सततं सृष्टेश्च मूलं परं ब्रह्म स्वेक्षणचिन्तनं च जगतां हेतुश्च देवाधिराट् । तस्याङ्घ्रिद्वय-पल्लवाश्रयणतोऽप्यस्माकमेतत् प्रियं तद्भक्तावलिसङ्गमाद्भवति यत्सौख्यं महत्सन्ततम् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+May we the supreme bliss of communion enjoy, for ever,  
+With the devout, setting aside even the rapport with the Lord Supreme,  
+Of peerless glory, the first cause of one and all, Who did usher  
+By a mere resolve, all the worlds of incomparable fame,  
+That shall, true to vedic dictum, endure the test of time!
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३६६८ - ०७</summary>
@@ -58,7 +72,7 @@ the devotees who sing and praise the ancient god.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
 
@@ -78,6 +92,7 @@ the devotees who sing and praise the ancient god.
 [^10_7_2]: जगत् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
 
@@ -87,7 +102,6 @@ the devotees who sing and praise the ancient god.
 अनन्त काल तक जिस प्रकार स्थिर रहे उस प्रकार स्वयं आविर्भूत होकर, संकल्पविशिष्ट परब्रह्म स्वरूप प्रथम कारण बनकर संकल्पमात्र से त्रिलोकी को अंकुरित ( उत्पन्न ) करने वाले अद्वितीय परदेवता के पल्लव सदृश पादमूल में प्रवेश करना छोड़कर, उनके दासभूत श्रीवैष्णवों के साथ सर्वदा मिलकर रहने का सुख ही हमारे लिए अपेक्षित या प्रार्थनीय
 1 - ( इस गाथा में मुनि शब्द का 'सङ्कल्प विशिष्ट' यह अर्थ मानने पर 'मैं एक हूँ बहूत हो जाऊँ" ऐसा परमात्मा का सङ्कल्प विवक्षित है ) ॥ ७ ॥
 
-</details>
 </details>
 </details>
 
@@ -133,5 +147,29 @@ the devotees who sing and praise the ancient god.
 वाय्क्क।-नेरवेणुम्-  
 परमबदम् पोगामल् इङ्गे निऩ्ऱाल् अवऩै ऐयमऱ अऱियलागादु। प्रह्म रुत्रादिगळैयुम् मिगप् पॆरियवराग पल प्रमाणङ्गळ् कूऱुगिऩ्ऱऩवे। मेलुम् उलगिल् कार्यङ्गळैच् चॆय्गिऩ्ऱवराय् निमित्त कारणमॆऩ्ऱि पेर् पॆऱ्ऱवर् वेऱु, कार्यङ्गळुक्कु विदैगळाऩ उबादाऩ कारणङ्गळ् वेऱु। इप्पडियिरुक्क ऎम्बॆरुमाऩे निमित्त कारणमुम् उबादाऩ कारणमुमागिऱाऩ् ऎऩ्ऱाल् मऩदिल् अदु तॆळिवागप्पडुगिऱदिल्लै। इव्वाऱु पल सन्देगङ्गळुक्कु इडमाऩ इन्द प्रक्रुदियिल् इरुप्पदॆऩ् ऎऩ्ऱु सिलर् निऩैक्कलाम्। सर्वेच्वरऩ् अप्पोदैक्कप्पोदु पल अवदारङ्गळ् सॆय्दु तऩदु अगडिदगडना सक्तियैक् काण्बित्तु प्रह्मरुत्रादिगळुम् सॆव्वऩे परवत् ताऩ् निऩ्ऱिरुप्पदैयऱिविक्कुम् अडियार्गळिऩ् अमुदमॊऴियिल् आऴ्न्दवर्क्कु सन्देहम् पिऱक्कुमो? पिऱन्द सन्देहम् पोऩबोदु पिऱक्कुम् कळिप्पुक्कु ईडाऩ आऩन्दम् उण्डो सर्व कारणमाय् सर्वेच्वरऩाय् अप्रारुक्त मङ्गळ विक्रहमुडैयऩुमावाऩ् अवऩ् ऎऩ्बदै नऩ्गु उणरलागुम्। इदु निऱ्क, इव्वळवु तॆळिवुळ्ळ अडियार्गळिडमिरुन्दु नलम् अऱियवल्लोमॆऩ्ऱालुम् अवर्गळोडु सेर्न्दिरुप्पदे पोदुमे ऎऩ्ऱबडि।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र। कनि - अद्वितीयवाद, 
+
+मापुक – महा गुणगळन्न, 
+ऎनुम्- यावागलू, निन्नु 
+इरुवन्तॆ, काळि तोनि - ताने उद्भविसि, मुनि-सृष्टि मननरूपवाद 
+पडियाय्-शाश्वतवागि हॊन्दि 
+372 
+अष्टम शतक, 
+अ 
+सवुळ्ळ, मापिरम म्-परब्रह्मवाद, मुदल्‌ वित्ताय्-आदिबीज रूपवाद कारणवस्तुवागि, उलकमूनुम् - मूरुलोकगळन्नू, मुलैप्पि - उद्भविसुवन्तॆ माडिद, तनिमातॆय-अन्यादृशवाद परदेवतॆय, तळिर् अडिक्कि-तळिरुगळन्तॆ मृदुवाद पादगळ कॆळगॆ पुकुदल् अनि - प्रवेशिसुवुदन्नु बिट्टु, अर्व अडियार् - अवन भक्तर, ननिमा-अत्यन्न श्लाम्यवाद, कलवि इन्नमे-सण्ण मसौख्यवे, न-नमगे, नाळु वाय् -प्रतिदिनवू उण्टागबेकु. 
+अ
+
+ता॥ नित्य कल्याणगुण विशिष्टनागियू, सृष्टि मनन सङ्कल्पवुळ्ळ जगत्कारणवस्तुवागियू त्रैलोक्य सृष्टिकर्तनाद परब्रह्मस्वरूपि यागियू, अन्यादृश वैभववुळ्ळवनाद परमात्मन पादगळ कॆळगॆ प्रवेशिसि कैरवन्नु माडुवुदक्किन्त अवन भक्तरॊडनॆ संश्लेषदिन्द उण्टागुव अन्यादृशवाद आननवे नमगॆ नित्यवू उण्टागबेकु.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) Here is a case of the Āḻvār wanting to reach the farthest limit of God-enjoyment, culminating in rapturous rapport with His devotees (these virtually taking the place of God) and abiding in it, for all time.
+
+\(ii\) The Lord’s peerless glory referred to here, is His extraordinary grace in thinking of resuscitation of the Universe, lying dormant in a subtle state, without distinction of name and form and putting it back on its feet,. Himself being the triple cause (material, operative and instrumental) for such an evolution. The chief merit of this creation is the opportunity it provides unto the creatures to exhibit their gratitude unto their Creator, the great Benefactor, by seeking His lotus feet, as their sole refuge. In the present context, the Āḻvār’s ultimate goal, however, extends up to the devout who thus seek refuge at the Lord’s lovely feet and it is the incessant communion with these Vaiṣṇavas (Lord’s ardent devotees) that the Āḻvār avidly longs for.
 </details>
 </details>

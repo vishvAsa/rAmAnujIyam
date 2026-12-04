@@ -37,6 +37,27 @@ these ten pāsurams that are sweet to the ears.
 
 नूपुरगळन्नू कडॆगगळन्नू धरिसिद्दरिन्द शब्दमाडुव तन्न दिव्यपादगळन्नु तोरिसि, क्रूर वाद नरकक्कॆ होगुमदन्नु तनगॆ तप्पिसिद, तिरुवाट्टारिन स्वामिय मेलॆ रम्यवाद कुरुहूरिन शटगोपरु ऎम्ब आऴ्वररुहाडिद हाडुगळाद साविरपद्यगळ तमिळु मालॆयल्लि ई हत्तु किवि गिम्पाद दिव्य सूक्तिगळिरुव हाडुगळन्नु नित्यसूरिगळु केळि तृप्तियन्नु हॊन्दुवरु .
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+वीरश्रीयुत - पादपङ्कज-युगं स्वीयं प्रदश्य स्वयं  
+नाना दुर्गतिनाशको विजयते वाट्टार - पुरे श्रीधरः ।  
+1  
+दशमशतकम् ।  
+इत्येवं दशकं त्विदं शठरिपुस्साहस्र के द्राविडे  
+२५१  
+श्रयं चाह हि ! सूरयोऽपि तदिदं श्रुत्वा न तृप्ता दिवि ॥  
+अथ दशमशतके
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+These songs ten, out of the thousand,  
+Composed by Caṭakōpaṉ, in chaste Tamil, the hymnal garland,  
+Adoring the Lord at Tiruvāṭṭāṟu, Who did graciously reveal  
+His lovely pair of feet and rid him of [Saṃsāra] the cruel hell,  
+Will unto the ears of the Celestials be a treat insatiable.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८४८ - ११</summary>
@@ -71,7 +92,7 @@ these ten pāsurams that are sweet to the ears.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
 
@@ -82,14 +103,6 @@ these ten pāsurams that are sweet to the ears.
 <details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११</summary>
 
 प्रदर्श्य स्वशब्दायमान-चरणौ – निर्हेतुकं स्वस्वरूप-गुण-विभूतीः प्रकाशयन्तं विग्रहं प्रदर्श्य । कठिन-नरक-प्रवेशं निवर्तितवन्तम् — 'एतादृशम् अवद्यम् इतः परं यथा वयं न प्राप्नुम' (तिरुवि॰ १) इति — अपेक्षित-प्रकारेणाकरोत् । ज्ञानवताम् असह्यो नरकः संसारः किल । सुन्दर-श्रीनगरी यस्य स्वं तस्य सूरेः । गीतिभूत — 'पाठ्ये गेये च मधुरम्' (रा॰ बा॰ ४.३) इत्य् उक्त-प्रकारेण स्वर-सङ्गति-मति तिरुवाय्मोलि-सहस्र एतद्-दशकं च श्रुत्वा । न तृप्येयुर् दिविषदः — इदम् उच्यमानं शृणुयुश् चेत् 'पुनश् च वद, पुनश् च वदे' ति वदेयुः, श्रुतेनांशेन तृप्तिं न प्राप्नुयुः । भगवद्-गुणान् अनुभूय, तन्-निस्सरणार्थं वाचा रहिता अवरुद्ध-कण्ठाः प्रस्फुरन्तः, एतद्-वाचं शृणुयुश् चेन् न त्यजेयुः किल । तत्र हेतुः कः ? तस्य शील-गुणानुभव-करणं किम् ? इति चेत्, एतद्-वाग्जिता इत्याह । श्रवण-मधुर — 'संश्रवे मधुरम्' (रा॰ सु॰ ३१.१) इत्य् उक्त-प्रकारेण श्रोत्र-मार्गेण प्रविश्य मनसो भोग्यं भवतीति न किन्तु श्रवण-ताडन-समयम् आरभ्य रस्यं भवतीति । तत्र निदानं किम् ? इति चेत्, ऋजु-वाक्यम् एव — मनो-वाक्-कायानाम् एक-प्रकारेण स्थितत्वात् । 'चित्तेन वाचा कर्मणा च देव-नायकम् एव'(स॰ ६.५.११) इति वदन् 'समीचीन-द्रविड-दशक' मित्य् अवदत् किल अयम् एव ॥ ११ ॥
-
-</details>
-
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
-
-भावार्थ — उपसंहार में यह बता रहे हैं कि इस दशक का अनुभव करने के लिए योग्य, नित्य- सूरिगण हैं ।
-
-+ नूपुर की ध्वनि से युक्त अपने श्रीचरणों (स्वरूप रूप गुण और विभूतियों के प्रकाशक अपने श्रीविग्रह ) को दिखाकर घोर संसार रूपी नरक में प्रवेश को सदा के लिए छुड़ाने वाले तिरुवाटार क्षेत्र के स्वामी सर्वेश्वर को लक्ष्य करके सुन्दर कुरुकापुरी के श्रीशठकोपसूरि के द्वारा विज्ञापित स्वरों की संगति से युक्त द्राविडीमाला स्वरूप सहस्रगीति में सुनने में अति मधुर श्रेष्ठशब्दमय यह दशक सुनकर नित्यसूरिंगण तृप्त नहीं होंगे ॥ ११ ॥
 
 </details>
 
@@ -108,6 +121,14 @@ these ten pāsurams that are sweet to the ears.
 श्रीमान् तीव्रोद्यमोऽयं स्वपदवितरणे चेति तेनाभ्यभाषि ॥ १०६ ॥
 
 </details>
+</details>
+
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+
+भावार्थ — उपसंहार में यह बता रहे हैं कि इस दशक का अनुभव करने के लिए योग्य, नित्य- सूरिगण हैं ।
+
++ नूपुर की ध्वनि से युक्त अपने श्रीचरणों (स्वरूप रूप गुण और विभूतियों के प्रकाशक अपने श्रीविग्रह ) को दिखाकर घोर संसार रूपी नरक में प्रवेश को सदा के लिए छुड़ाने वाले तिरुवाटार क्षेत्र के स्वामी सर्वेश्वर को लक्ष्य करके सुन्दर कुरुकापुरी के श्रीशठकोपसूरि के द्वारा विज्ञापित स्वरों की संगति से युक्त द्राविडीमाला स्वरूप सहस्रगीति में सुनने में अति मधुर श्रेष्ठशब्दमय यह दशक सुनकर नित्यसूरिंगण तृप्त नहीं होंगे ॥ ११ ॥
+
 </details>
 </details>
 
@@ -152,5 +173,31 @@ these ten pāsurams that are sweet to the ears.
 पिरबन्दरक्षैयिल् १० - ६ अरुळ्बॆऱुवार् उरै मुऱ्ऱिऱ्ऱु।  
 आऴ्वार् तिरुवडिगळे सरणम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र! र्तकनैकल् कळ्-तन्न वीरगॊलुसुळ्ळ ध्वनिसुत्तिरुव पाद गळन्नु, काट्ट तोरिसि, कडुनरकम् पुकल् - क्रूरवाद नरकदल्लि प्रवेशिसोणवन्नु, ऒत्त होगलाडिसिद, नाट्ट-तिरुवा क्षेत्रद, ऎम्मॆरुमानै-नम्म स्वामियन्नु कुरितु, वळम्-रम्यवाद कुरुकूर्- कुरुकापुरिय, शडकोर्प-शठारिमुनिय, पाट्टु आय- गीतरूपवाद, तम्मि मालॆ-द्राविड पद्य मालारूपवाद, आयिरु सहस्र पद्यावळियल्लि, जॆविक्कु इनिय-किविगळिगॆ इम्पाद, शॆम्‌शॆल् दिव्य सूक्तिमयवाद, इप्पत्तु - ई दशकवन्नु, वानवरळ- नित्य सूरिगळु, केट्टु-केळि, आरार्-तृप्तियन्नु हॊन्दलाररु,
+
+ता॥ तन्न वीरगॊलुसुळ्ळ पादगळन्नु तोरिसि नरकध्वंसवं माडिद तिरुवाट्टा क्षेत्रद स्वामियन्नु कुरितु श्री कुरुकापुरिय शठारिमुनियु स्तुतिरूपवागि रचिसिद द्राविडपद्यमालात्मकवादसहस्र गाधावळियल्लि दिव्य सूक्तिमयवाद ई दशकवन्नु नित्यसूरिगळु केळि आनन्दवं हॊन्दि तृप्तियं पडॆयलाररु 
+568 
+दशम शतक. 
+(3-ev-to 11)- 
+। 
+वैकुधामनि विवेशुषं स्वपाशं तच्च स्वकीयविधिनैव विधातुकाम पश्यन्मुनिः प्रमुदितो७नुबभूव षष्टे वाञ्ञाधिका विषयोपकृतीस्तदीयाः ॥ 
+( द्र-उ-ता-र ॥ - 
+e 
+चत्वाशवत्यादिभीपि च तथा श्रीशनारायणत्पात् स्नेहित्वा ताण वानामभिमततुलसी पूजनीय भावात् । अमोजाक्षत्वगोविन्नत उत सुयशपतित्यादिभावै श्रीमांवॊद्यमो७यं स्वपदवितरणे चेति 
+(ई चतुर्थदशकद सारांश) 
+तेनाभ्यधायि ॥ 
+ई आरनॆय दशकदल्लि श्री शठारिमुनिवररु भगवन्नन महोप कारकत्ववन्नु वर्णिसलु उद्देशिसि, तिरुवाट्टा दिव्य क्षेत्रद स्वामि यन्नु नमस्करिसुवन्तॆ तम्म मनस्सिगॆ प्रेरिसि, अवन अनुग्रह प्रकार गळन्नू, अवनु ई द्राविड दिव्य प्रबद्धवन्नु रचिसलु माडिद उप कारवन्नू, अवनु परमपदक्कॆ सेरुवन्तॆ माडुव प्रकारवन्नू, अवनु तम्म मनस्सिनल्लि नित्यवासमाडुव रीतियन्नू, अवन नर सिंहावतार वैभववन्नू विवरिसि, ई दशकवु नित्यसूरिगळिगू महा नन्न करवॆन्दु प्रतिपादिसि इरुत्तारॆ. 
+सप्तम दशक.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) This end-song, which usually details the benefits accrued to the chanters of the songs, in this decad, says that these songs will feast the ears of the Celestials, in Heaven sumptuously and that they will never feel satiated. On the face of it, this sounds like a departure from the general pattern of the end-songs of the other decads. But it is not so. What is actually meant to be conveyed by this song is that the chanters of this decad will surely go to Heaven and there again recite these ten songs, much to the delectation of the ‘Nityas’ (Eternal heroes) and ‘Muktas’ (released souls) over there, who would want to hear these songs, over and over again, without satiety.
+
+\(ii\) Unlike Tonṭaraṭippoṭi Āḻvār, who concludes his ‘Tirumālai’, the hymnal garland comprising forty-five songs, referring to them, in all humility, as petty and immature, Nammāḻvār speaks of Tiruvāymoḻi, in such glorious terms as ‘Ceñcol’ (choice diction, sweet and chaste), a grand treat indeed, even to the exalted denizens of the Eternal Land who go into raptures the very moment these songs fall on their ears. The Āḻvār is but the mouth-piece of the Lord, Who sang these songs through His chosen medium. So sweet and scintillating are these songs that they throw the very medium into raptures. In this particular decad, the Lord enshrined in Tiruvāṭṭāṟu is depicted as the Grand Deliverer, ready to take the Āḻvār to Heaven, ridding him of the earthly bondage and all that goes with it. Even the chanters of this decad are assured of heavenly ascent and when they reach Heaven, those on the yonder side curiously enquire as to what is going on on earth. The new-comers would naturally refer to Saint Nammāḻvār and his glorious hymns as of outstanding interest, whereupon the heavenly denizens would insist upon listening to these hymns sung by the former. And now, the ball is set in motion and the recital goes on, over and over again, pressed ever more by the incessant demands of the rapturous audience.
 </details>
 </details>

@@ -34,6 +34,21 @@ O heart, we will achieve what we want if we worship him.
 
 बेकु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+भो भो ! मानस ! संश्रिताः किल वयं नारायणं श्रीधरं तन्नामावलिकीर्तनैस्स तु हरिर्वाट्टार - निवासी स्वयम् । आगत्यात्र परं पदं प्रियतमं नः प्राप्यमेवाव्ययं दातुं चास्ति हि साभिलाष इदमेवास्तु प्रियं नः फलम् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Nārāyaṇa, our Benefactor great, we have attained,  
+Chanting many a holy name of His, my friendly mind,  
+The benign qualities of my Lord beam forth in this land,  
+And stationed in Tiruvāṭṭāṟu, He awaits my command  
+To grant me the Heaven and that too, with great speed;  
+Well, these deeds of His do my expectations far exceed!
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८४० - ०३</summary>
@@ -64,7 +79,7 @@ O heart, we will achieve what we want if we worship him.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
 
@@ -86,6 +101,7 @@ O heart, we will achieve what we want if we worship him.
 [^6.3.4]: 'मा गमः' इति प्रतिरोधे ।  
 [^6.3.5]: सति । 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
 
@@ -93,7 +109,6 @@ O heart, we will achieve what we want if we worship him.
 
 + हे मन ! अनेक शुभ नामों का संकीर्तन करके हम श्रीमन्नारायण को प्राप्त कर चुके हैं, ( उनकी सेवा में आ पहुँचे हैं) इस भूलोक में अत्यधिक समृद्धि से युक्त तिरुवाट्टार के स्वामी आकर अब हमारी आज्ञा के अनुसार परमपद देने के लिए आतुर हो रहे हैं । ये सब कार्य, हमारे मनोरथ के ही बराबर नहीं हैं; अपितु उससे बहुत अधिक हैं ॥ ३ ॥
 
-</details>
 </details>
 </details>
 
@@ -133,5 +148,24 @@ O heart, we will achieve what we want if we worship him.
 आगा।- अल्ल इवऱ्ऱै नाम्, निऩैक्कवेयिल्लै।  
 'नामङ्गळायिरत्तुळ् इवै पत्तुम् तिरुवल्लवाऴ्' ऎऩ्ऱबडि ऒव्वॊरु पाट्टुम् नाममे। वेदाक्षराणि यावन्दि ऎऩ्ऱबडि पार्त्ताल् वेदमे तमिऴ् मऱैयाय् माऱि यिरुप्पदाल् ऒव्वॊरु सॊल्लुमे इङ्गु नाममागलाम्। इवै मुडिवुऱ्ऱऩ वागैयाले नारायणऩै नण्णवाऩोम्। इदऱ्कुमुऩ् नाम् विरैन्द नाट्कळ् उण्डु। अप्पोदु अवऩ् मुगम् कॊडुत्ताऩल्लऩ्। अवऩ् एदो कार्यत्तिऱ्काग इव्वळवु नाळ् वरुन्दि पॊऱुत्तिरुन्दाऩॆऩ्ऱु इप्पोदु अवऩ् सॆयलिऩिऩ्ऱु तॆरियवरुगिऱदु। मण्णुलगिल् वन्दुम् वळम् पॆरुमलिरुक्किऱेऩ् ऎऩ्ऱु कवलैयोडिरुन्दवऩ् इप्पोदु नामङ्गळ् पल सॊऩ्ऩदैक् कण्डु वळमिक्कऩाऩाऩ्। ऎऩक्कु आयुळ् मुडिवै नाऩ् अऱियामैयालुम्, इदुवरैयिल् ऒऩ्ऱुक्कु नालाग प्रबन्दङ्गळुक्कुप् पार्त्तिरुन्दवऩ् इदऱ्कु मेलुम् ऎऩ्ऩ ऎण्णियिरुक्किऱाऩो ऎऩ्ऱ सिन्दैयालुम्, इन्द आयिरमुम् सिऱिदु कुऱैवायिरुप्पदालुम् विरैयामलिरुन्देऩ्। मण्णुलगम् वळम् मिक्क कण्ड वाट्टऱ्ऱाऩ् इऩ्ऱे विरैगिऩ्ऱाऩ्। आयिरम् मुऩ्ऩमेयाय् विट्टदे। नीर् तिरुवाय्मॊऴिदोऱुम् ११-११ आग वैत्तु ऒऩ्ऱै ऎण्णामल् विट्टिरुक्किऱीराऩबडियाल् उम् इष्टप्पडि इऩ्ऩम् सिल तिरुवाय्मॊऴिगळाग वेण्डि यिरुक्किऱऩवाऩालुम् ऎऩ्ऩाल् तडैयॊऩ्ऱुमिल्लै यॆऩ्गिऱाऩ् पोलुम्। वळम् मिक्क मण्णुलगिल् ताऩ् इरुप्पेऩ्। नीर् विण्णुलगम् सॆल्लुम्। अङ्गे विष्वक्सेऩरिडम् ऎल्ला ऐच्वर्यमुम् वैत्तिरुक्किऱेऩ्। इऩि उमक्कु अदु। अल्लदु अदऱ्कु मेलुम् तरवुम् विरुम्बुगिऱेऩ्। विण्णुलगमे नीर् इट्ट वऴक्काम् ऎऩ्गिऱाऩ्। इत्तऩै सॆयल्गळै सॊप्पऩत्तिलावदु नाम् निऩैत्तदु उण्डा? नामङ्गळ् पल नाऩ् सॊल्लप्पोगिऱेऩॆऩ्बदु कूड नाऩ् निऩैक्कविल्लै। सॊल्लुम्बोदुम् ऎऩक्कुत् तॆरियादॆऩ्बदु नॆञ्जे! उऩक्कुम् तॆरियुमे। ऎऩ् वाय्मॊऴियाऩदाल् नाऩ् सॊऩ्ऩ तागक् कॊण्डु सॊल्लि ऎऩ्ऱेऩ्। उऩक्कु इदिल् कर्त्रुत्वम् ऎप्पडियो अप्पडिदाऩ् ऎऩक्कुम्। अवऩ् करुत्तु इप्पोदुदाऩ् तॆरिगिऱदु, इव्वळवुम्, नम् विदि नाम्- वेण्डिऩदॆऩ्बदु इल्लैयागिल् नेर्बडादु, अदुवुम् विरैगिऩ्ऱ अवऩाल् सॆय्यप्पट्टदेयाम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र र्ऎ नॆ-नन्न मनस्से, पलनाम-(भगवनन) अनेक नामगळन्नु,कॊल्लि हेळि, नारायण-श्रीमन्नारायणनन्नॆ नम्-आश्रयिसिदॆवु. मण्णुलकल्- भूलोकदल्लि, वळम्मिक्क-गुण 
+नम्म560 
+दशम शतक. 
+सम्पत्तिनिन्द परिपूर्णनाद, वाक्या हा - तिरुवाट्टाय स्वामियु, वन्नु-ताने बन्दु, इन्नु-ईग, विण्णु लक-परमपदवन्नु, विदि वकैये नम्म अनुमतिय प्रकार, तरुवानाय्-तरुववनागि, विरै कर्ना-उद्देशिसि इरुत्तानॆ. इक्करु मक्कळ् – ई कारगळु, ऎण्णिन आ-नावु सङ्कल्पिसिदहागॆये, आका-सफलवागबेकु.
+
+ता। ऎलॆ मनस्से ! भगवन्नन अनेक नामगळन्नु हेळि श्रीम स्नारायणनन्ने नावु आश्रयिसिदॆवु. ई भूलोकदल्लि गुणसमृद्धि युळ्ळ तिरुवाट्टाणस्वामियु ताने बन्दु ईग परमपदवन्नु नम्म इष्टानुसार अनुग्रहिसलु उद्देशिसि इरुत्तानॆ. ई कारगळु नावु सङ्कल्पिसिदहागॆये सफलवागबेकु,
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The Āḻvār’s joyous rapport with his mind continues. He is amazed at the Lord’s overwhelming grace, far exceeding all his earlier expectations.
+
+\(ii\) As the Āḻvār contemplated on the manifestations of the Lord, in His worshippable Form at the various pilgrim centres, he was particularly impressed by a special auspicious attribute, graciously displayed by the Lord in each centre and this was naturally meditated upon by Him. The illustrious author of ‘Ācārya Hṛdayam’ has indeed high-lighted this aspect. In aphorism 184 of the said work, it has been brought out that the Lord at Tiruvāṭṭāṟu has been presented to us by Nammāḻvār, as one who subserves His devotees, even while conferring on them the heavenly bliss. Oh, what a gift and in what manner served! As Nampiḷḷai puts it, in his soul-stirring diction, it is not as if the Lord just accommodates the Āḻvār, in that Eternal Land peopled by the Celestials, and puts him as one more denizen of the exalted Heaven; the Lord simply gifts away the entire Heaven to the Āḻvār. What is more, He deems it a matter of great condescension, on the part of the Āḻvār, if he accepted the gift. The Lord’s anxiety, in this context, arises from the fact that He is in no mood to just lift the Āḻvār along but He would do so only at the Āḻvār’s own bidding, indicating the manner in which he should be conducted by the Lord and assigning Him quite a few tasks to be performed *en route*.
+
+Well, seeing that the creature is but the Creator’s great gain, the latter’s anxiety to reclaim the former, seeking his willing co-operation is quite understandable. Again, in the work-a-day world, when we seek the good offices of some one for the accomplishment of a particular task, we find that his actual performance falls far short of our expectations and so, we have to do our own bit also. But that is not the case with the Lord whose bounty surpasses even our dreamy expectations.
 </details>
 </details>

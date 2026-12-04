@@ -14,6 +14,12 @@ title = "०८ कोलमे तामरैक्कण्णदोर्"
 
 <details><summary>अनुवादाः</summary>
 
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+
+अलंकार-तामरस-नयनैकाञ्जन-नील ! स्थित्वा मत्-प्राणं बाधमान-शीलातीत-भविष्यद्-वर्तमान-काल !  
+त्वां कदा द्रक्ष्यामि ॥ ८ ॥
+</details>
+
 <details><summary>Hart - DP_३०९७</summary>
 
 O lovely lord who are the past, present and future,  
@@ -25,6 +31,21 @@ whose beautiful nature attracts my soul?
 <details><summary>गरणि-गद्यानुवादः - DP_३०९७ - ०८</summary>
 
 सौन्दर्यवे, आ तावरॆय कण्णुगळु ऒन्दु अपरूपवाद साटियिल्लद काडिगॆय बॆट्टद हागॆ नीलबण्णवुळ्ळद्दे, नन्नल्लिये इद्दुकॊण्डु नन्नप्राणवन्नु \(आत्मवन्नु\) नॆम्मदिगॊळिसुव शीलगुणवे, कळॆद, ईग नडॆयुव, मत्तु मुन्दॆ बरुव कालस्वरूपवे, निन्नन्नु ऎन्दिगॆ \(याव कालक्कॆ\) नानु कण्डुकॊळ्ळुवॆनो\! 
+</details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+सौन्दर्यविग्रह | सरोरुहनेत्रयुग्म !  
+नीलाञ्जनाभ । सम धारकशीलमूर्ते । भूतं भविष्यमपि चावतनं भवन्तं पश्यामि कुत्र च कदेति विचिन्तयामि ||
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Being lotus-eyed, with the unique complexion  
+Of a dark-blue mountain,  
+You are sheer beauty, Oh, Lord, Your loving condescension  
+Has my soul ensnared; Time you do ordain,  
+Past, present and future, you when can I attain?
 </details>
 </details>
 
@@ -131,5 +152,22 @@ whose beautiful nature attracts my soul?
 कोलमे, इ - पडियिलुम् ईट्टिलुम्, ‘अऴगुदाऩे वडिवायिरुक्किऱबडि' ऎऩ्ऱदुम्, अऴगु ऎऩ्ऱ कुणम् सारमागैयाले अत्तै यिट्टु निरूबिक्किऱदॆऩ्ऱदुम् ऒरे पॊरुळल्ल; इरण्डु पॊरुळॆऩ्ग। कोलमेय्न्द तामरैक् कण्णदॆऩवुम् उरैगारर् उरैयिट्टार्। अप्पोदु कोलमेय् ऎऩ्ऱु पाडमाम् पोलुम्। अञ्जऩ नीलमे। अञ्जऩत्तिऩ् नील निऱमॆऩ्ऱ पॊरुळ् ऎल्लोरुम् इसैन्ददु। अञ्जऩम् - मै, नीलम् - करुनैदल्, नीलमणि पोऩ्ऱदु। अञ्जऩमा नीलमा ऎऩ्ऱु उबमाऩमॊऩ्ऱुम् सरियिल्लामैयाले अङ्गु मिङ्गुम् कदिर् पॊऱुक्कुगिऱबडि ऎऩवुम् इ-पडि मुदलाऩवऱ्ऱिल् काण्ग। निऩ्ऱु। नॆञ्जमे नीळ् नगरागक् कॊण्डु निऩ्ऱु ऎऩ्ऱदु आगरम्। 'नॆञ्जिऩाल् निऩैप्पाऩ् यवऩ् अवऩागुम्' ऎऩ्ऱबडि अर्च्चैगळाग निऩ्ऱु ऎऩ्ऱदु इ-पडि। वळवेऴुलगिल् तम्मैच् चेरविट्टुक् कॊळ्ळ निऩ्ऱदैक् करुदिऩदु ईडु। इप्पोदु तिरुवेङ्गडमुडैयाऩिऩ् अऩुबवमे वॆगुदूरत्तिऩिऩ्ऱु नडमाडुगिऱबडियाल् अवऩदु निऩ्ऱ तिरुक्कोलम् निऩ्ऱु ऎऩ्ऩप्पट्ट तॆऩ्ऩलुमाम्। ईर्गिऩ्ऱ सीलम्। सौशील्यम् निऩैक्कप्पट्टु, पॆऱप्पडामलिरुक्कै कारणमाग पादिक्किऱदॆऩ्ग। सॆऩ्ऱु। कालत्तिऱ्कु विशेषणमाम्बडि मऱ्ऱ सॊऱ्कळैप् पोल् सॆऩ्ऱ ऎऩ्ऱेयिरुक्क वेण्डुम्; सॆऩ्ऱु ऎऩ विऩैयॆच्चमेऩ् ऎऩ्ऩिल् - सॆऩ्ऱ कालत्तिऩ् निर्वाहत्तै इप्पोदु सॊल्ल वेण्डा। ‘गतम् तु गतमेव हि’ पोऩदु पोऩदे। इप्पडि सिल कालम् सॆऩ्ऱिरुक्क मिगुदियाऩ कालङ्गळिल् ऎन्द कालम् नाऩ् काणवेण्डुम् कालम्, सॊल् ऎऩ्ऱु केट्पदु वॆळियाग सॆऩ्ऱु ऎऩ्ऱदॆऩ्ग।  
 कालमे ‘कालस्य च हि मृत्योश्च जङ्गमस्थावरस्य च । ईशते भगवानेकः । ‘कालस्वरूपो भगवान्’ ‘अहमेवाक्षयः कालः’ । सर्वे॑ निमे॒षा ज॒ज्ञिरे॑ वि॒द्युतः॒ पुरु॑षा॒दधि॑ । क॒ला मु॑हू॒र्ताः काष्ठाश्चाहोरा॒त्राश्च॑ सर्व॒शः ॥’ ऎऩ्ऱवाऱु काण्ग। कोलमे इत्यादि विळिच् चॊऱ्कळॆल्लाम् कीऴ्प्पाट्टिल् उऩ ऎऩ्ऱविडत्तिल् करुत्तिलिरुन्दवैये ऎऩ्ऱऱिविक्क विळिच् चॊऱ्कळै मुडित्तवुडऩे उऩ्ऩै यॆऩ्ऱदु। कण्डु कॊळ्वऩ् ऎऩ्बदऱ्कु काण्बेऩ् ऎऩ्ऱे पॊरुळुमाम्। इरु सॊल्लागप् पिरिप्पदुमाम्। कॊळ्ळुम्बडि काण्बेऩ् ऎऩ्ऱबडि। (८)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति कोलमे दर्शनीयनागि, तामर कण्णदु-तावरॆयन्तॆ कण्णुगळुळ्ळवनागियू इरुव, ओर्-अद्वितीयवाद, अननीलमे- अञ्जनदन्तॆ इरुव नीलवर्णमूर्तिये, निन्नु-स्थिरवागिनिन्तु, ऎन्दु आविद्यॆ- नन्न अत्मवस्तुवन्नु, ई‌ किन-सीळुत्तिरुव, शीलमे-दिव्य शीलमूर्तिये, शॆनु-भूतकालवू, शॆल्ला दन-भविष्यत्कालवू, मुन्नि लाम् कालमे-वर्तमानकालवू निनगॆ वशवागिरुवन्तॆ कालस्वरूपि यादवने, उइन्तह निन्नन्नु, ऎन्नाळ्-यावाग, कण्णु कॊर्ळ्ळ- नानु कण्णु अनुभविसुवॆनु ? 
+324
+
+ता॥ (तक्क कालदल्लि निम्म आशॆयु तीरुवुदॆन्दु भगवनु हेळलु, आ कालतत्त्ववू निनगॆ अधीनवॆन्दु हेळुत्तारॆ. दर्शनीय नागियू, पुण्डरीकाक्षनागियू, अ०जन नीलवर्णनागियू निन्तु नन्न आत्मवस्तुवन्नु भेदिसुत्तिरुव दिव्य शीलमूर्तिये ! भूतभविष्य द्वर्तमानकालगळॆल्ला निनगॆ वशवागिरुवन्तॆ नीने कालस्वरूपि यागिरुवुदरिन्द निन्नन्नु यावाग नानु कण्णु अनुभविसुवॆनु ?
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) To the complaint made by the Āḻvār in the preceding song regarding the non-appearance of the Lord despite repeated calls, the Lord would appear to have observed that the Āḻvār should wait till the appropriate time for the bestowal of His grace. But the Āḻvār is quick to point out that ‘Time’ is also at the Lord’s beck and call and He is the sole Controller of ‘Time’, made up of the past, the present and the future and that the plea of time-factor cannot, therefore, hold water.
+
+\(ii\) The Lord is not merely beautiful but is beauty itself. And it is not beauty alone but beauty and goodness combined. It is the persevering goodness on the part of the Lord that has enabled the Āḻvār to cling to Him, overcoming his natural tendency to run away from Him, for fear of defiling Him.
+
+\(iii\) *When can I attain you?* The Āḻvār prays to the Lord to specify the point of time at which he can behold and enjoy His physical presence, evert as Śrī Rāma told Bharata that, on the completion of fourteen years, they will get together again.
 </details>
 </details>

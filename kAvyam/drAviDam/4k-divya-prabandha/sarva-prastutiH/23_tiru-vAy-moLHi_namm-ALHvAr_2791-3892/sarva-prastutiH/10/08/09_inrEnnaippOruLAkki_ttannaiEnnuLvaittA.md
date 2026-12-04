@@ -35,6 +35,16 @@ and I understood why I was hurt by my senses.
 
 उद्देशिसिद्दॆनॆ.
 </details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+On me, despised and neglected for ages, the Lord has now turned  
+His attention and lodged Himself firm in my mind;  
+May I ask the Lord at Tiruppēr, by solid mansions bound,  
+Why indeed He had shut His eyes on me all these days  
+But now sheds on me in super-abundance His grace,  
+Would He deign to explain to me the one or the other?
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८६८ - ०९</summary>
@@ -65,7 +75,7 @@ and I understood why I was hurt by my senses.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
 
@@ -88,6 +98,7 @@ and I understood why I was hurt by my senses.
 [^8_9_5]: उत्तरप्रदानाशक्त्या ऽवनतशिरसः शिर उत्थाप्य स्थापितः सर्वेश्वरः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
 
@@ -95,7 +106,6 @@ and I understood why I was hurt by my senses.
 
 + पूर्व में असत् तुल्य मुझे आज एक सवस्तु बनाकर प्रभु ने अपने को मेरे भीतर प्रविष्ट कर दिया । उस समय अर्थात् विशेष कृपाकटाक्ष मिलने के पूर्व, बाह्य विषयों की ओर जाने के लिए किस अभिप्राय से संकल्प किया ? ( क्यों मेरी उपेक्षा की ? ) पर्वत के समान प्रतीत होने वाले ऊँचे भवनों से परिवृत तिरुप्पेर दिव्यक्षेत्र के निवासी सर्वेश्वर से ( दो हेतु में से) एक के विषय में मुझे अनुग्रह (उत्तर) प्राप्त करने के लिये निवेदन करने का अवसर मैं प्राप्त किया हूँ । ( दो हेतु - सर्वेश्वर द्वारा इतने दिनों तक मेरी उपेक्षा का क्या कारण था ? तथा अब आदर करने का क्या कारण है ? ॥ ९ ॥
 
-</details>
 </details>
 </details>
 
@@ -148,5 +158,25 @@ and I understood why I was hurt by my senses.
 इप्पडि तम्मै मुऩ्बु अऴैक्कामैक्कुक् कारणम् अवऩिडम् केट्टदाग ऒरु निर्वाहम् सॆय्द पिऱगु आगरत्तिल् पाट्टिऱ्कु वेऱु करुत्तुम् कूऱप् पॆऱ्ऱुळदु - ऎऩ्ऩै विट्टुप्पिरियिल् ऒरुनॊडिगूडत् तरिक्कमाट्टादिरुक्कुम् नी अनादि कालमाग ऎऩ्ऩैविट्टु ऎङ्ङऩे तरित्तिरुन्दाय्। ऎदैच् चॆय्वदऱ्कागवो अव्वळवु तुऩ्बत्तिऱ्काळाऩदु ऎऩ्ऱवाऱु। इदु 'कच्चिऩ्ऩ तत् हेम समाऩवर्णम् तस्याऩऩम् पत्मसमानगन्दि, मया विऩा सुष्यदि' ऎऩ्ऱु पिराट्टि पॆरुमाऩिऩ् तुयरत्तिऱ्कु वरुन्दिऩाप्पोले तम् सेषत्वत्तिऱ्कुत् तगुन्दबडियाऩ नडैयै यऱिविप्पदागैयाल् इन्द निर्वाहम् सन्दर्प्पत्तिऱ्कु इणङ्गिये युळ्ळदु। इप्पोदु ऎऩ् सॆय्वाऩ् ऎऩ्बदिले ऒरु करुत्तुक् कूऱलाम्। ऎत्तऩैयेऩुम् पिरिवाऱ्ऱल्लाळाऩ पिराट्टियुम् अरक्कऩिऩ् इल्लत्तिले अनेग पदिव्रदैगळ् पडुम् तुयरम् नीक्कत्ताऩ् पत्तु मादम् पिरिन्दु असोगवऩत्तिल् पॊऱुत्तिरुन्दाप्पोले एदो कारणत्तिऩाल् पिरिन्ददॆऩ्ऩलामो। उलगुक्कुत् तिव्यप्रबन्दम् तोऩ्ऱुवदु वेऱु वऴियिलागादॆऩ्ऱु निऩैत्तायो। उऩ्ऩैप् पिरिन्दु पिरिवाऱ्ऱामैयिल् नाऩ् कदऱुगिऩ्ऱ निलैयैक् कण्डु पक्तर्गळ् अन्निलैयिलिरुन्दु सॊऩ्ऩाल्दाऩ् अमैयुमॆऩ्ऱॆण्णि पुऱम् पोगप् पुणर्त्तायो ऎऩ्ऱवाऱु। इदऩैये उगन्दु पणिसॆय्दु उऩ् पादम् पॆऱ्ऱेऩ्', ऎऩ्ऱु मेऱ्पाट्टिले तामे विरित्तुरैत्तारॆऩ्ऱु काण्ग।  
 पाट्टिऱ्कु अन्वयम् मऱ्ऱॊरु पडियुमाम्। मुदलीरडिगळिल् केळ्वि मेलीरडिगळ् अवऩ् सॊऩ्ऩ समादाऩत्तैक् केट्ट पिऱगु पिऱन्दऩ। आगत् तिरुप् पेराऩ् ऎऩक्कु उणर्त्तल् अरुळ्सॆय्य- याऩ् उणर विरुम्बिऩदै ऎऩक्कु अऱिवित्तरुळ अदऩाल् (अरुळिऩदाल्) उऱ्ऱेऩ् अवऩॊडॊऩ्ऱिऩेऩ् ऎऩदु कलक्कम् कऴियक् कलन्दु परिमाऱुगिऱेऩॆऩ्ऱु अन्वयमागलाम्। इप्पोदु मेऱ् पाट्टिऱ्पोले उऱ्ऱेऩ् ऎऩ्बदऱ्कुप् पॊरुळाम्। अव्वुणर्त्तलॊऩ्ऱु ऎऩ्ऩ ऎऩिल्, सास्त्रप्पडि अदैत् तॆळिवदु आगुग। केट्ट केळ्विक्कु उत्तरम् अरुळिच्चॆय्यामले सूऴ्विसुम्बणिमुगिल् तूरिय मुऴक्कवे नोक्कुण्डा ऩॆऩ्बदिल्लै ऎऩ्ऱदुमायिऱ्ऱु।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र॥ इनु-ई दिन, ऎन्नॆ प्पोरुळा- नन्नन्नु ऒन्दु वस्तुवन्नागि माडि, तन्नै-तन्नन्नु, ऎन्नुळ् - नन्न मनस्सिनल्लि वैत्ता इट्टनु. अनु- आदिन, ऎन्नॆ-नन्नन्नु, पुट म पोक-बेरॆ विषयगळल्लि मनस्सित दन्त माडि, पुणरदु-सुल्पिसिदुदु, ऎशिर्या-एनुवा डुवुद क्कागि? कुनु ऎन्न-पर्वतगळो ऎम्बन्तॆ, तिक-प्रकाशिसुव, माड‌ शू-उप्परिगॆगळिन्द भरितवाद, तिरुप्पॆर्रा-श्रीनामपुरिगॆ अधिपति यादवनु ऒनु-ई ऎरडरल्लि ऒन्दक्कॆ कारणवन्नु, ऎनक्कु अरुळ शॆय्य ननगॆ हेळुवुदक्कागि, उण‌लु हने-तन्न मनस्सिनल्लि निश्च यिसुवन्तॆ तिळिसलु उद्देशिसि इरुत्तेनॆ. 
+अष्टम दशक, 
+अद्य स्वयं सपदि मामपि वस्तु कृत्वा स्वात्मानमेव मयि भाति च सन्निवेश्य । पूर्वं कथं त्यजति हि स्म परानुगं मां ? प्रष्टुं हि नावपुरनायकमुद्रतो७ ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) This is the topical song of this decad. The gist of this song has already been set out in the form of a dialogue, opened by the Āḻvār with the Lord, in the preamble to this decad. When asked by his disciple, Nañcīyar, as to what reply the Lord gave to the Āḻvār, Śrī Parāśara Bhaṭṭar would appear to have said;
+
+“The Lord has obviously no answer, as such. He, who had kept aloof from the Āḻvār all these days, putting one blame or the other at his door, now feels ashamed that he had not relcaimed him earlier, and, with His eyes fastened to the ground, He keeps scratching it with his toe.”—a graphic description indeed, which conveys vividly that the Lord’s dispensation, either way, springs from His Swātantarya (Independence, Free will), and not willing to say so to the Āḻvār, He discreetly kept silent. The position, in this regard, has been thrashed out in aphorisms 102 to 113 and 228 of ‘Ācārya Hṛdayam’. This is summarised below.
+
+Surely, it is the Lord’s spontaneous grace that is now being shed on the Āḻvār, in super-abundance. According to his own admission, as we can cull out from his songs, the Āḻvār has not acquired any merit on his own through the pursuit of any one of the ‘Sādhana traya’, namely, Karma, Jñāna, Bhakti yogās, either in this birth or in the previous births. Right in this birth and that too, in a short time, God-love (Bhakti) of amazing dimensions, which would normally take ages of hard discipline to develop, has been generated in him by the Lord’s sweet grace. As a matter of fact, all the effort, needed for engendering ‘Bhakti’ of this magnitude in the Āḻvār, has been solely on the part of the Lord, the Indefatigable Cultivator, Who sows the seed of God-love in the subject’s mind and tills it to the point of fruition. It need not, for a moment, be doubted how the Lord’s grace could be unilateral without the effective involvement of the subjects, by way of self-effort, directed towards earning the requisite merit, the eligibility for the descent on him of the Lord’s grace. Well, even the twigs and tiny creatures of Ayodhyā went to Heaven, purely through Lord Rāma’s grace while the enchanting music of Lord Kṛṣṇa’s magic flute got even the trees and dumb creatures intoxicated with God-love. But then, it might be asked why the Lord should not extend such grace to one and all, instead of singling out the Āḻvār for the bestowal of His grace. This is tantamount to questioning the Lord’s will and wisdom, overlooking the fundamental fact that He is the Sovereign Master, absolutely independent and, therefore, free to bestow His gifts on whomsoever He pitches upon, at His sweet will and pleasure. Tradition has it that, in the good olden days, when the king of the land passed away and there was none in the regular line of succession to succeed him, the choice of the new king was made in a peculiar way. Peculiar though, it was accepted by the subjects without question. The crown eḻephant of the state would move about, holding a garland in its trunk. The person, on whom the elephant placed the garland, was crowned forthwith. Is the Sovereign Lord open to question if this elephant was not? Again, if the king lavished his affections on a particular lady, out of so many kept in his harem, none would dare to scrutinise and question why the king did so, when there were many others in his harem, equally charming, if not more.
+
+\(ii\) Granting that the Āḻvār was not conscious of any merit in him, as such, could it be that the Lord redeemed him because of some hidden merit in him (ajñāta sukṛta) leading to vicarious reward? Well, the Āḻvār, endowed with knowledge, full and complete, clear and concise, who has thrown light on himself as well as many others through his mystic comprehension right from where he was, would certainly be conscious of the hidden merit in him, if there was any such thing at all. No doubt, the Āḻvār had a God-bent mind, soaked in God-love, but these traits of ‘Adveṣa’ (nonhatred and non-disinclination) and ‘ābhimukya’ (loving attention) towards God were not the outcome of his own merit but the work of God Himself. Did not the Āḻvār admit in II-7-8, that the Lord reconditioned his foul mind and redeemed it? Again, did he not acknowledge, in the immediately preceding song (2-7-7), that it was Vāmana, his Lord, Who ushered in him a mind, laid at His lotus feet, adoring Him all the time? It may be recalled, in this context, that Nampiḷḷai would say that it was not a case of reconditioning the Āḻvār’s mind, so as to make it God-bent, but one of providing a new mind altogether from the Lord’s strong-room, where valuables are stored up.
+
+\(iii\) If the Āḻvār, who had strayed away, far too long, veered round and said that, by his own inclination, he lodged the Lord in his mind and that both he and his mind submitted to the Lord’s loving care, it should be realised that it was through the Lord’s strenuous and unremitting endeavours that the Āḻvār could be brought round, in this manner. The mere inclination to submit oneself to the Lord’s loving protection cannot, by any means, be regarded as the means employed for attaining Him, for, on the face of it, it is ludicrous to equate things which bear no comparison to each other. The casual utterance of the words ‘Mādhava’ and ‘Tirumāliruñcōlai’ without so much as the thought crossing one’s mind that the former is the Lord’s name and the latter, the name of a pilgrim centre very dear to Him, could no doubt come in for reward at the hands of the merciful Lord, according to His extra-liberal standards of securing the vicarious redemption of His subjects. Even so, much-too-slender that these methods are, they can hardly be regarded as the means for the attainment of the Supreme Lord. As a matter of fact, there was a time when the Lord claimed the Āḻvār as His own, and the latter repelled the former, saying that he Was his own and called upon the Lord to prove His claim by adducing the relevant evidence in support thereof. The Lord was knocked down, at every turn, by the recalcitrant subject, evidence such as the ‘Vedas’ and the utterances of the sages being dubbed partisan, one-sided and so on. When all arguments failed, the Lord had to wean round the Subject, crossing swords with Him, by exhibiting His enthralling Form. It was this exquisite charm of the Lord that induced God-love in the straying subject and made him realise and repent that he had expropriated the Lord’s property, all along, that is, looked upon his soul as belonging to him whereas it actually belonged to the Lord and thus committed a grave theft (ātmāpahāra). When all is said and done, the Lord Himself constitutes the merit (Sukṛt) for the Āḻvār’s deliverance and if the Lord’s redemptive grace did not alight on the Āḻvār, so far and it materialised only now, no other explanation can be adduced except attributing this to the Lord’s sweet, spontaneous grace, alighting, at His will, on the subjects of His choice, as the Āḻvār himself has brought out now and again. Well, it is the influx of the Lord’s grace that really matters and not the why and wherefore of it. Does any one who quenches the parching thirst, by drinking the milk of the cocanut, ever pause to examine beforehand how at all the milk got inside the cocanut?
 </details>
 </details>

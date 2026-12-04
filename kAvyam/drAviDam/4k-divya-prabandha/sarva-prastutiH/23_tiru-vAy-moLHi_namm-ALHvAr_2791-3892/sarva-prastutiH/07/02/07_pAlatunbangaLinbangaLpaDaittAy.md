@@ -43,6 +43,23 @@ and her beautiful eyes are filled with tears.”
 
 “नीनु निनगॆ अनुकूलरादवरिगॆ, अन्दरॆ निन्न विषयदल्लि प्रीतियुळ्ळवरिगॆ सुख, हिसवन्नू, निनगॆ प्रतिकूलरादवरिगॆ, अन्दरॆ, नीनिल्ल ऎन्नुव नास्तिकरिगू, निन्नन्नु द्वेषिसुववरिगू दुःखवन्नु नीडुत्तीयॆ, ऎम्ब ऒन्दे नियमवन्नट्टिद्दीय. आदरॆ ई एर्पाडु नन्न विषयदल्लि व्यत्सासवागिये इदॆ. नीनु केळबहुदु. “गुणविल्लदवरल्लि अन्दरॆ निन्नन्थवरल्लि नानु हीगॆ प्रीतियन्नु तोरिसलि?”
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+सहस्रगाधारत्नाक्री |  
+प्राकारावृतवार्धिसंवृतमहालापुरीनाशक-  
+श्रीबेराख्यपुरेऽस्ति तत्र हि मनो मे मार्गयत्येव तम् । नायात्येव किलान्यतश्च सखि मे के स्युस्सहाया इह आन्तं मेऽद्य मनो न कोऽपि च पुनश्चाहूय सम्भावयेत् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Says my tender darling, her eyes, cool and lovely, filled with tears,  
+“Oh, Distributor of weal and woe among your creatures,  
+Even unto those who seek not refuge in you, you are the Protector,  
+Oh, Controller of the wheel of Time, the Milk-ocean is your abode,  
+Oh, sea-hued Lord, Oh, Kaṇṇā, You that in Tiruvaraṅkam do reside,  
+Amid cool waters full of fish, You, my Sanctifier, and so on.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३४७० - ०७</summary>
@@ -78,7 +95,7 @@ and her beautiful eyes are filled with tears.”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
 
@@ -106,6 +123,7 @@ and her beautiful eyes are filled with tears.”
 [^2_7_2]: यतिः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
 
@@ -113,7 +131,6 @@ and her beautiful eyes are filled with tears.”
 
 + पल्लव के समान सुकोमलाङ्गी मेरी पुत्री, सुन्दर व विशाल नेत्रों से अश्रुधारा बहाती हुई स्तब्ध होकर, हे तत्तत् स्थानों के अनुरूप सुख-दुःखों को उत्पन्न करने वाले ! जीवों की योग्यता अनुसार सुख-दुःखों को देने वाले) हे साधनान्तरशून्य जनों के समाश्रयण के लिये यहाँ पर शयन करने वाले ! हे कालचक्र के नियामक ! हे क्षीरसागर को वासस्थान के रूप में स्वीकार करने वाले समुद्र वर्ण ! ( हे नीलवर्ण) हे गो- गोप-गोपियों के उपकारक कृष्ण ! इस प्रकार पुकारती है; फिर हे मछलियों से व्याप्त शीतल जलसे घिरे हुए श्रीरङ्गक्षेत्र के निवास रसिक ! ऐसा कहती है, हे मुझे पवित्र करने वाले मेरे तीर्थं ! ऐसा कहती है, फिर सुन्दर विशाल नेत्रों में अश्रु भरकर निश्चल खड़ी रहती है ॥ ७ ॥
 
-</details>
 </details>
 </details>
 
@@ -165,5 +182,33 @@ and her beautiful eyes are filled with tears.”
   
 ऒव्वॊरु विळिच्चॊल्लुक्कुम् ऎऩ्ऩुम् ऎऩ्ऱदैच् चेर्क्क। ऒरु मूच्चाग ऎल्ला कुणङ्गळैयुम् सेर्त्ते अऩुसन्दिक्किऱाळॆऩ्ऩलुमाम्। कडल्वण्णा ऎऩ्ऱवरैयिल् ताय् नेरागप् पॆरुमाऩै विळित्तदागवुम्, अदऩ् मेलुळ्ळवैये पिराट्टियिऩ् विळिच् चॊऱ्कळ् ऎऩवुम् उरैगाररिऩ् निर्वाहमॊऩ्ऱु। पाल। पाल् - इडमॆऩ्ऱुम्, पगुदि, पङ्गॆऩ्ऱुम् कॊण्डऩर्। पालै उडैय - पाल। इऩ्ऩारुक्कुत् तुऩ्बम् अळिप्पदु, इऩ्ऩारुक्कु इऩ्बमॆऩ्ऱु अऩुगूलरैयुम् प्रदिगूलरैयुम् पार्त्तुप् पङ्गिडुमवऩ् इऩ्बमळिक्क वेण्डुमिडत्तिले तुऩ्बम् विळैप्पदॆऩ् ऎऩ्ऱदु आगरम्। अऩ्ऱि, इडत्तुक्कुत् तक्क तुऩ्बम् अळिक्क वेण्डावो? विरलुक्कुत् तगुन्द वीक्कमॆऩ्बार्गळे। कोमळक् कॊऴुन्दुक्कु इत्तऩै पॆरिय तुऩ्बम् तरिक्कवागुमो ऎऩवुमुरैप्पर्। इव्वाऱु तुऩ्बम् पडैप्पदुम् सरणागदि सॆय्यादार् विषयत्तिलाम्। वेऱु सरणिऩ्ऱि उऩ्ऩैये सरणागप् पऱ्ऱिऩार्क्कु नी नऩ्मै अळिप्पदाग उऱुदियाग सङ्गल्बम् सॆय्दु निऩ्ऱवऩिल्लैयो। कागासुरादि विरुत्तान्दङ्गळ् पिरसित्तङ्गळल्लवो। आऩालुम् विरोदिगळ् पोवदु ऎङ्ङऩमॆऩ्गिऱाया। उऩदु तिरुवाऴि विरोदिगळिऩ् आयुळ् मुडिवै ऎण्णिक् कॊण्डे, 'काल: कलयदामहम्' ऎऩ्ऱ पडियुळदे। नी निऩैत्ताल् सुऴऩ्ऱु वरुम् कालम् नऩ्मैक्कागच् चुऴऩ्ऱुवर नाळागुमो? नी परमबदत्तिऩिऩ्ऱे वर वेण्डुम् ऎऩ्बदिल्लै। अरुगिले कडलिलॊरु कडल् साय्न्दाऱ् पोलवे वॆण्मैयाऩ तिरुप्पाऱ्कडलिले करुमैयाऩ नी कडल् पोले साय्न्दु विळङ्गुगिऩ्ऱाये। अदऩ् आऴमॆऩ्गिऱ कुणत्तै नी पॆऱ्ऱु नाऩ् इऴियवागादबडि इरुक्किऩ्ऱाया। उऩ्ऩिडमुळ्ळ उप्पुक्कडल् निऱमाऩदु तिरुप्पाऱ् कडलिल् इडम् कॊण्डदु। अदुवुम् नीलक् कडलाय् विट्टदु। इप्पडि उऩ्वण्णम् अदऱ्कु अळिक्किऩ्ऱवऩ् अदऩ् वण्णत्तै (आऴत्तै) ऎङ्ङऩम् पॆऱ्ऱाय्। अल्लदु उऩ्ऩिडमिरुन्दु सिऱिदु आऴम् पॆऱ्ऱु ताऩ् अदु कम्बीरमागिऩ्ऱदु पोलुम्। अङ्गु वन्ददु पोदादॆऩ्ऱु कोबिगळ् पोऩ्ऱारैक् कॊळ्ळक् कण्णऩायुम् पूमियिले तोऩ्ऱिऩाय्। अन्द विबवावदारमुम् ऎऩक्कु इप्पोदु कूडवागाविट्टालुम् अर्च्चैयाय्प् पळ्ळि कॊण्डु ऎङ्गुम् पोग इसैयामल् तिगऴुम् तिरुवरङ्ग मूर्त्तियै नाऩ् पॆऱवागादो? कडलिलिऴिवदु कष्टम्। पुऩलरुगे सॆऩ्ऱिरुक्क मुडियुम्। तिमि तिमिङ्गिलादिगळुक्कुक् कडल् तगुम्। इप्पुऩलुक्कुच् चेल्गळ् सेर्न्दवै। सेल् पोऩ्ऱ नाऩ् इदऩ् अरुगे इरुक्क अऩुक्रहिक्क वेणुम्। नीदाऩे ऎऩ् पाबङ्गळै इदुवरैयिऱ् पोक्कित् तीर्त्तऩॆऩ्ऱ पेर् पॆऱ्ऱवऩ्। इऩियुम् तीर्त्तऩागवेणुम्। इऴियुम् तुऱैयॆऩ्ऱ तीर्त्तमुम् तिरुवरङ्गत्ताऩाऩ नीये - ऎऩ्ऱॆल्लाम् वेण्डियुम् पलऩैप् पॆऱादाळाय्, कडल्गळुम् पुऩल्गळुम् सेर्न्दु ऒरे नीरागत् तोऩ्ऱुमाऱु मिगप् पॆरिय कण्गळिऩिऩ्ऱु मऴैप्पऩि तारैयैप् पॆरुक्कि अदऩ् इडैयिले नी ऎप्पडियुम् अरुळ्वायॆऩ्ऱु उयिर् तरित्तु निऱ्किऱाळ्। ऎऩक्कु इक् कॊऴुन्दु पडुम् तुऩ्बम् ताङ्ग मुडियविल्लैये यॆऩ्ऱबडि। (७)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र ऎन्नुडै नन्न, कोम,कोमलवाद, कॊन्नु-लतां कुरदन्तॆ सुकुमारियाद ई कनैयु, पाल - ऎल्ला कडॆगळल्लू, तुन्नळ्-(अनाश्रितरिगॆ) दुःखगळन्नू, इन्नळ्(आश्रितरिगॆ) सुख गळन्नू, पडैत्ता, उण्टुमाडिदवने, सण इलार् अनाथराद 
+द्वितीय दशक. 
+
+147 
+वरिगॆ, प-आश्रयिसलु अनुकूलवागुवन्तॆ, निनाने - निन्तवने, कालशक्करत्ताय् - कालचक्रनिर्वाहकने, कडल् - समुद्रवन्नु, इडमकॊण्ण - वासस्थानवागि उळ्ळ, कडल्‌वण्णा - समुद्रदन्तॆ गम्भीरस्वभावने, कण्णने-श्रीकृष्णने, ऎन्नुम् ऎन्दु हेळुत्ताळॆ. शेळ् - मानुगळुळ्ळ, तण्- शीतळवाद, पुनल् शू जलप्रवाह दिन्द परिवृतवाद, तिरुवरता श्रीरण्णदल्लि वासमाडुववने, ऎन्नुम्-ऎन्नुत्ताळॆ. र्ऎती‌तने-नन्न अवगाहन तीर्थसदृशने, ऎन्नुम्-ऎन्नुत्ताळॆ. कोलमामण्- रम्यवागि विशालवाद आद्र्रनेत्रगळल्लि, पनिमल् इरुक्कु-नीरु सुरियुवन्तॆ इरुवळु.
+
+ता॥ नन्न ई कोमलायु- सर्वत्र सुखदुःखोत्पादकने, अशरण्य शरण्यने कालचक्राधीशने, समुद्रशायियाद गम्भीर स्वभावने, आश्रितसुलभनाद श्रीकृष्णने-ऎन्दु हेळुत्त, श्रीरङ्गनाथ नाद निन्नन्ने नन्न अवगाहन स्नानक्कॆ तीर्थरूपने” ऎन्दु स्मरिसुत्त, बा स्पभरितवाद नेत्रगळुळ्ळवळागुत्तिदाळॆ,
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+The Nāyakī’s address, as above, quoted by the Mother, when analysed, would reveal her trend of thought as follows:
+
+\(i\) My Lord, You are known to inflict miseries on the ungodly and regale the devout. Perhaps, you have excluded me from the scope of such a dispensation.
+
+\(ii\) My Lord, You carry the credential that you extend protection even to those who do not submit themselves as such to your protection (Aśaraṇya Śaraṇyah) and yet, you torment me like this. Paradoxically, a prickly plant has been glorified as a grand tree, like unto the wish-yielding tree.
+
+\(iii\) Oh, Lord, if you mean to say that the propitious time for my succour has not yet arrived, may I point out to you that time is at your beck and call?
+
+\(iv\) Reference to Lord Raṅganātha, in the midst of cool waters, full of fish, points to the Nāyakī’s incapacity to stay apart from Him even as fish can’t stay out of water. And yet, can He afford to Keep away from the Nāyakī?
+
+\(v\) “*You, my Sanctifier*!” The Lord has instilled in the Nāyakī sanctity, by way of endowing her with the firm conviction that He is her sole Saviour, a belief which remains unshaken, even in the most desperate situation.
+
+\(vi\) *Tender darling* like unto a creeper which can thrive only when it twists round a pole, firm and fixed, like unto the Lord Himself. The mother says, her daughter is shedding tears in plenty, unable to endure her separation from the Lord. Actually, it was on account of His indefatigable efforts that He has been able to induct in her such assiduous love for Him and yet, He would not come and see for Himself, the fruits of His labour!
 </details>
 </details>

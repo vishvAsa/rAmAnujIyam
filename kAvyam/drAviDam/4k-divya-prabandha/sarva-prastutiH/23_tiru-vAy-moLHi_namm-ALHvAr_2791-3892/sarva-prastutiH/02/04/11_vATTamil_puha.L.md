@@ -41,6 +41,25 @@ came, entered my heart and gave his love to me.
 
 बाडद कीर्तियुळ्ळ वामनरूपियाद भगवन्तनन्नु कुरितु युक्तवाद मातुगळन्नु जोडिसिद चतुरनाद शठगोपन मातुगळ हॊन्दिकॆय हाडुगळु ऒन्दु साविरदल्लि ई हत्तरिन्दले सॊगसाद हूगळिन्द \(पुष्पमालिकॆयिन्द\) तिरुवडिगळन्नु सेरिसुवुदक्कॆ आगुवुदु. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+नित्यामुदारगुणवामनदिव्यकीर्ति  
+स्तोतुं मुनिश्शठरिपुः कुरुकापुरीशः । छन्दोनिबद्धमिह पद्यसहस्रमाह ! स्वातत्पदाब्ज युगले दशकंत्विदं स्रुक् ॥  
+३८  
+सहस्रगाथारत्नावली t  
+अथ द्वितीयशतके
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Those that recite these songs ten,  
+Out of the thousand melodious songs of Caṭakōpaṉ,  
+Graciously composed and grammatically clean,  
+In adoration of Vāmaṉaṉ of undying renown,  
+Will have the fortune great,  
+To offer lovely flowers at His feeṭ.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_२९४४ - ११</summary>
@@ -152,7 +171,7 @@ came, entered my heart and gave his love to me.
 **\*\*\*\*\*\*\***
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
 
@@ -173,13 +192,6 @@ came, entered my heart and gave his love to me.
 
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
-
-भावार्थ — अन्त्य में, इस दशक का अभ्यास करने में समर्थ जन, श्रीशठकोप मुनि की प्रार्थना- नुसार नित्यसूरियों के समूह में पहुंचकर, सर्वेश्वर के चरणारविन्दों में पुष्पमाला को समर्पित कर, नित्य कैंकर्य प्राप्त करेंगे; यह विषय प्रस्तुत गाथा से वर्णन किया जा रहा है।
-+ अक्षय गुणवाले वामन भगवान् को लक्ष्य कर उदार शठकोपमुनि के द्वारा गायी गईं सुमधुर स्वरयुक्त, शब्दार्थपूर्ण सहस्रगीति के अन्तर्गत इस दशक का अभ्यास करने में समर्थ सज्जनों को, भगवान् के चरणारविन्दों में, कान्तियुक्त पुष्पमालाको समर्पित करनेका सौभाग्य प्राप्त होगा ॥ ११ ॥
-
-</details>
-
 <details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
 
 द्रविडोपनिषत्सङ्गतिः
@@ -192,6 +204,13 @@ came, entered my heart and gave his love to me.
 सत्प्रेक्षारक्षितारं व्यसननिरसनं व्यक्तकीतिं जगाद ॥ १६ ॥
 
 </details>
+</details>
+
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+
+भावार्थ — अन्त्य में, इस दशक का अभ्यास करने में समर्थ जन, श्रीशठकोप मुनि की प्रार्थना- नुसार नित्यसूरियों के समूह में पहुंचकर, सर्वेश्वर के चरणारविन्दों में पुष्पमाला को समर्पित कर, नित्य कैंकर्य प्राप्त करेंगे; यह विषय प्रस्तुत गाथा से वर्णन किया जा रहा है।
++ अक्षय गुणवाले वामन भगवान् को लक्ष्य कर उदार शठकोपमुनि के द्वारा गायी गईं सुमधुर स्वरयुक्त, शब्दार्थपूर्ण सहस्रगीति के अन्तर्गत इस दशक का अभ्यास करने में समर्थ सज्जनों को, भगवान् के चरणारविन्दों में, कान्तियुक्त पुष्पमालाको समर्पित करनेका सौभाग्य प्राप्त होगा ॥ ११ ॥
+
 </details>
 </details>
 
@@ -229,5 +248,28 @@ came, entered my heart and gave his love to me.
 आऴ्वार् तिरुवडिगळे सरणम्।  
 ==
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+ता॥ दिव्य गुणभूषितनाद श्री वामनरूपियाद भगवनन्नु कुरितु श्री शठारिमुनिवररु स्तुतिरूपवागि गानस्वरदॊडनॆ रचिसिरुव लक्षणोपेतवाद सहस्रपद्यमालॆयॊळु ई दशकवन्नु अवन पादार विन्ददल्लि ऒन्दु रमणीयवाद मालॆयागि समर्षिसबहुदु. 
+(Ber-To 11)--- 
+तत्वार्थितानधिगमेन समुच्चितार्ति- रग्रे हरेः परमुखेन यथा विधेयन् आर्तनि्रवेदनमपाकरणार्थनं च 
+मर्छां तथा मुनिरगान्नहतीं चतुर्थे ॥ 
+( द्र- उ-ता-र 11 ) 
+प्रह्लादर्थे नृसिंहं कपितविपदुषावल्लभं क्षिप्रलं कोळप्रत्यर्थिकेतुं श्रमहरतुलसीमालिनं धैर हेतुम् । ताणे दत्तावधानं स्वरिपुहति कृताश्वासनं दीप हेतिं सहारक्षितारं व्यसननिरसनं व्यक्तकीर्ति० जगाद ॥ 
+(ई चतुर्थदशकदसारांश) 
+ई नाल्कनॆय दशकदल्लि-श्री शतारिमुनिवररु तम्म प्रार्थनॆयु कैगूडदॆ होदुदरिन्द मोहावियाद नायकिय अवस्थॆयम्पडॆदु अत्यन्त सन्तापवंहॊन्दिरलु, इवळ तायियु श्री भगवन्ननन्नु कुरितु इवळ सस्तापवन्नु निवारणमाडॆन्दु नानु प्रकारगळिन्द प्रार्थिसु वन्तॆ भाविसि वर्णिसि इरुत्तारॆ. 
+160 
+द्वितीय शतक.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) Those that recite these ten songs will be endowed with the bliss of rendering perennial service at the feet of the Lord in the company of the ‘Nitya Sūrīs’ in Heaven, the very bliss coveted by the Āḻvār at the end of the last decad, without passing through any of the sufferings undergone by the Āḻvār.
+
+\(ii\) In the first song of this decad reference was made to Parāṅkuṣa Nāyakī withering down. Actually her condition reflects the state of the Lord as well. And now that mention is made of Vāmaṉaṉ of undying fame, it can be inferred that He rose to His full stature by responding to the mother’s call to preserve her daughter’s looks, the very source of His sustenance. And so He is back again face to face with the Saint.
+
+\(iii\) Mention has been made here of Vāmaṉaṉ, in particular, as He Was known to be very keen about the reclamation of His possessions even if it involved His having to seek alms. And now, will He lag behind even after the mother had begged of Him to take particular care of His very source of sustenance?
 </details>
 </details>

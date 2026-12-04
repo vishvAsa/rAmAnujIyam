@@ -33,6 +33,21 @@ they will reach moksha where there is no suffering:
 
 बिडुविल्लद चक्रायुधवन्नुळ्ळ स्वामियन्नु कूडिकॊळ्ळुवुदन्नु बिडदन्तॆ इरुव सुन्दरवाद तिरुक्कूरु हूरिन शठगोपनु हेळिद नाशविल्लद ऒन्दु साविर पाशुरगळल्लि, ई हत्तन्नू ओदि अभ्यासमाडुववरिगॆ शाश्वतवाद बिडुगडॆयन्नुण्टुमाडुत्तदॆ. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+नित्यापृथक्स्थितसुदर्शननायकं तं त्यक्तुं न हि क्षम इतीह शठारिसूरिः । साहस्रमाह परमं यदुदारभाव - स्तत्रेदमेव दशकं पठतां हि मुक्तिः ॥  
+-0.  
+अथ द्वितीयशतके.
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+These songs ten, out of the thousand immortal songs  
+Of Kurukūr Caṭakōpaṉ, ever close to the Lord,  
+Who the discus inseparable holds, will unto those that sing  
+Them ardently, bestow heavenly bliss, from all ills freed.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३००१ - ११</summary>
@@ -143,7 +158,7 @@ they will reach moksha where there is no suffering:
 **\*\*\*\*\*\***
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
 
@@ -173,14 +188,6 @@ they will reach moksha where there is no suffering:
 
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
-
-भावार्थ — इस दशक के अभ्यास करने में समर्थ जन, इसमें प्रतिपादित फल को प्राप्त करेंगे; यह विषय प्रस्तुत गाथा से बताया जा रहा है ।
-
-+ श्रीसुदर्शन को सदा धारण करने वाले सर्वस्वामी भगवान् का आश्रय कभी न छोड़ने वाले, परम उदार श्रीकुरुकापुरी के शठकोपमुनि द्वारा रचित, अनर्थ रहित सहस्रगीति के अन्तर्गत यह दशक, श्रद्धापूर्वक पाठ करने वालों को नाशरहित मोक्षपद प्रदान करेगा ॥ ११ ॥
-
-</details>
-
 <details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
 
 द्रविडोपनिषत्सङ्गतिः
@@ -193,6 +200,14 @@ they will reach moksha where there is no suffering:
 वैमुख्याद्वारयन्तं वृतपरिचरणं चक्रपाणि जगाद ॥ २१ ॥
 
 </details>
+</details>
+
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+
+भावार्थ — इस दशक के अभ्यास करने में समर्थ जन, इसमें प्रतिपादित फल को प्राप्त करेंगे; यह विषय प्रस्तुत गाथा से बताया जा रहा है ।
+
++ श्रीसुदर्शन को सदा धारण करने वाले सर्वस्वामी भगवान् का आश्रय कभी न छोड़ने वाले, परम उदार श्रीकुरुकापुरी के शठकोपमुनि द्वारा रचित, अनर्थ रहित सहस्रगीति के अन्तर्गत यह दशक, श्रद्धापूर्वक पाठ करने वालों को नाशरहित मोक्षपद प्रदान करेगा ॥ ११ ॥
+
 </details>
 </details>
 
@@ -230,5 +245,30 @@ they will reach moksha where there is no suffering:
 -----  
 श्री: आऴ्वार् ऎम्बॆरुमाऩार् तेसिगऩ् तिरुवडिगळे सरणम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र बिडलिल्-बिडदन्तॆ सेरि इरुव, शक्करत्तु-चक्रवन्नु धरिसि रुव अण्ण-स्वामियन्नु, मेवल्-संश्लेषवन्नु पडॆदु, विडलिल् बिडलारद, वण् कुरुकर् शडकोप-उदार स्वभावराद श्री शठारि मुनिवरर, कॊलॆ-सूक्तियाद, कॆडलिल्- दोषरहितवाद, आयिर तुळ् - सहस्र पद्य मालॆयॊळु, इवॆ सत्तु म् ई दशक वाकु पठनमाडुववरिगॆ कॆडलिल्-अविद्यादि दोषगरहितवाद, वीडु-मोक्षानन्नवन्नु, रॆय्यु उण्टुमाडुवुदु.
+
+ता! नित्यवू हस्तदल्लि चक्रवन्नु धरिसिरुव स्वामियन्नु बिडलारदॆ आश्चयिसि नित्यसंश्लेषव पडॆद श्री शठारिमुनिवररु अवन स्तोत्र रूपवागि रचिसिरुव निर्दोषवाद सहस्रपद्य मालॆयॊळु ई दशक वन्नु पठनवाडुववरु (अवरन्तॆये) अविद्यादि दोषगन्धरहितवाद मोक्षानन्नवन्नु पडॆदु कृतार्थरागुवरु. 
+218 
+द्वितीय शतक. 
+( द्र-उ-सं )- 
+मोहादरं स्पुटमवेक्ष मुनेर्मुकुन्द मोक्षं प्रदातुमसदृक्षफलं प्रवृत्त । आष्टमस्यॆ पदकि रत्नकरूप मोक्षाख्यवन्नु नवमे निरणायि तेन, 
+( द्र- उ-ता-र ॥ - 
+श्रद्धॆय स्वां योगं शुभमतिकरदन्त्र सामर्थ्यहेतु स्वार्थिकारोपकारु तिरसशमितानादरं प्रीतिवश्यम् । पास्ता कालाक्षमत्व प्रदममृतरसध्यानमात्मार्पणार्हं वैमुख्यद्वारयन्नं वृत परिचरणं चक्रपाणिं जगाद 
+(ई नवम दशकद सारांश -) 
+
+ई ऒम्बत्तनॆय दशकदल्लि - श्री शठारिमुनिवररु, तमगॆ मोक्ष वन्नु कॊडलु उद्युक्तनाद भगवानन्नु नोडि - “निन्न पादार विन्नदल्लि नित्य कैङ्करवे ननगॆ अपेक्षितवादुदु. बेरॊन्दु फलवू अपेक्षितवादुदल्ल'' ऎन्दु कैङ्कर निष्क र्षवं माडि इरुत्तारॆ. 
+दशम दशक. 
+219
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) These ten stanzas will confer on those who recite them heavenly bliss. It need not be questioned how these songs could, by themselves, grant Mokṣa, which is the sole prerogative of the Supreme Lord. What is intended to be conveyed by this end-song is that the recital of these ten songs will gladden the Lord and, as a consequence thereof, His gift of Mokṣa will follow. C.f. IV-5-11 where the lotus-born Lakṣmī is said to confer Mokṣa on those who recite the ten stanzas in that decad. Actually, the Lord is the sole Granter of Mokṣa but He grants it only through the instrumentality of Śrī Lakṣmī, as the Grand Intercessor between Man and God and her recommendatory role plays a very vital part in the ascent of Man to the foot-stool of God.
+
+\(ii\) In the last song, the Āḻvār had requested the Lord not to let him slip back to his old ways. The Lord assured the Āḻvār that he need have no misgivings whatsoever and added that it was not for giving up devotees like him that He was carrying in His hand the discus all the time. By implication, He could hold on to His devotee as firmly as He held the discus.
 </details>
 </details>

@@ -36,6 +36,25 @@ I cannot bear to be apart from you.”
 
 नानु नाशवागि होगुवॆनु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+सहस्रगाथारलावली |  
+दशमशतके
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Oh, Kaṇṇa, indeed You are devoid of grace;  
+When my breasts are locked in Your sweet embrace,  
+Every moment is a spate of bliss which soars  
+Much beyond the skies and my sense it blurs;  
+But then it passes like a dream and does my desire induce,  
+Which thro’ the vital pores of my life does pierce  
+And far exceeds the potential of my soul, alas!  
+Lest you should from us be apart, every now and then,  
+Desist You should from grazing the cows, please listen.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८०६ - ०२</summary>
@@ -66,7 +85,7 @@ I cannot bear to be apart from you.”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
 
@@ -86,6 +105,7 @@ I cannot bear to be apart from you.”
 [^3_2_5]: नायक-नायक्यौ ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
 
@@ -94,7 +114,6 @@ I cannot bear to be apart from you.”
 + हे कृष्ण ! आप निर्दयी हो, आप में सर्वथा दया नहीं है । विशाल वक्ष का,
 आपके द्वारा आलिङ्गन करने के एक-एक क्षण में न समाता हुआ आनन्द का सागर, आकाश से अधिक बढ़कर हमारे ज्ञान को भी डुबाकर ( मतिभ्रष्ट करके) फिर स्वप्न जैसा न जाने कहाँ विलीन हो जाता है; उस दशा में दर्शन की उत्कट अभिलाषा, शरीर के भीतर प्राण के मर्म स्थान (हृदय) में प्रवेश कर जाती है, तब आत्मा को हाय ! असह्य दुःख होता है । अब इससे आगे बारम्बार आपका वियोग हम न प्राप्त करें, इसके निमित्त आपका गौओं को चराने के लिए वन जाना बन्द हो; अर्थात् आप गौओं को चराने मत जाइये ॥ २ ॥
 
-</details>
 </details>
 </details>
 
@@ -145,5 +164,23 @@ I cannot bear to be apart from you.”
 पसु मेय्क्कप् पोम् वयदु नी पॆऱादवरैयिल् उऩ्ऩैप्विट्टुप् पिरियाम लिरुन्देऩ्। इऩि अदऱ्कु नी सॆल्लत् तॊडङ्गिऩ पिऱगु नी ऎव्वळवु प्रेमैयोडु मीण्डुम् मीण्डुम् तडमुलै पुणर्न्दालुम् अप् पुणर्च्चियळवुक्कु मेलाग वाऩमॆल्लाम् कडक्कुम्बडि कडक्कुम्बडि सुगवॆळ्ळ मॆऴुन्दालुम् ऎल्लाम् कऩवुबोले यागिऱदु। अदऩाल् विडामलुऩ्ऩोडु पुणर्न्दिरुक्क वेण्डु मॆऩ्गिऱ वेट्कै याऩदु नॆञ्जिलुम्, प्राणऩ् परविऩ उडलिल् ऒव्वोर् इडत्तिलुम् पुगुन्दु ऎऩ्ऩाले परिक्क मुडियादबडि ओङ्गिविट्टदु। इदऩाल् मुऴुक्कालमुम् पिरिवागवेयायिऱ्ऱे। एदु नाऩ् इऩि जीविप्पदॆऩ्ऱबडि।  
 पुणर्,-पुणर्च्चि। पुऱप्पडुगिऱवऩ् ऒरुदरत्तिऱ्कु ऒऩ्बदु तरमागप् पुणर् किऱाऩ्; नाऩ् पोगेऩॆऩ्ऱु। अदऩ्मेल् पगर्न्ददुमामिदु। इऱन्दु कडन्दु। अगवुयिर् ऎऩ्ऱदै अगम् उयिर् ऎऩ्ऱ इरण्डागक्कॊळ्ळल् तगुम्। पिरिवै।ऐ- असै। वीवऩ् ऎऩ्ऱे मेऱ्पाट्टिऱ्पोल् इङ्गुम् सॊऱ्पिरिवु आगरत्तिऱ्किणङ्गियदु। वीव ऎऩ्ऱु पिरित्तु, पसुनिरै मेय्क्कप् पोक्कु ऎऩ्बदै पोक्कुक्कळॆऩप् पऩ्मैयागक् कॊण्डु अवै वीव-ऒऴिवऩवाग वेणुमॆऩ्ऱ पॊरुळ् मऱ्ऱवुरैगळिल्
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र। कण्णा - कृष्णने !, नीतकवि - नीनु कृपॆयुळ्ळवनल्ल, तकविये - (याव प्रकारदल्ल) कृपॆयुळ्ळवनल्ल, तडमु-दॊड्ड स्तनगळन्नु, पुणर म् .. आलिङ्गिसुव समयदल्लॆल्ला, पुणर् चिक्कु - आ आलिङ्गनक्कॆ, आथा – वश्यवागदॆ हॆच्चागि प्रवहिसुव, शुक वॆळ्ळम्- आ नन्न परिवाहवु, विशुवु इन्नु आकाशवन्नॆल्ला मारि, अतिवै मूक्क - ज्ञानवन्ने होगलाडिसुवन्तॆ शून्नु सुत्तलू व्यापिसि, अदु कनवु ऎन-अदु स्वप्नवो ऎम्बन्तॆ नी-नष्टवागि, आ-आ अवस्थॆयल्ले, अकवुयि‌ ऒळगॆ इरुव प्राणवु, अकम् अक तोटम् - निन्त निन्त स्थलगळल्लॆल्ला, उळपुक्कु – ऒळगॆ प्रवेशिसि, आविर्यि-आश्रयवाद आत्मनिगॆ, परमल्ल-सहिसलारदन्तॆ इदॆ. मिकमिक-मेलॆ मेलॆ, उ - निन्नन्नु, पिरिवैयामाल् - अगलि इरोणवन्नु नावु हॊन्दि इरुवन्तॆ, वे - आशॆयु हॆच्चुत्तिदॆ. अन्नो-अय्यो!, इनि इन्नु मेलॆ, र्नि-निन्न, पशुनि मेय् क प्रोक् - हसुगळन्नु मेयिसलु होगोणवु, वीव - निन्तु 
+होगबेकु,
+
+ता। ऎलै कृष्णने ! नीनु कृपॆयुळ्ळवनल्ल. नम्म स्तनगळन्नु नीनु आलिङ्गिसुवाग अवु इन्नू दॊड्डवुगळागि बॆळॆयुत्त आनन्न परी वाहवन्नु हॆच्चिसि स्वप्न प्रायवागि आ आननवू नष्टवागुवन्तॆ माडिरुवुदरिन्द प्राणवे निल्ललारदन्तॆ आगि इदॆ. निन्न विरहदिन्द आशॆयु इन्नू हॆच्चुत्तिदॆ. अय्यो ! इन्नु मेलॆ नीनु हसुगळन्नु 
+मेयिसलु होगलेकूडदु. 
+528 
+दशनु शतक.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) Just to placate the love-intoxicated Gopīs, Śrī Kṛṣṇa repeatedly embraced them. Pleasurable in the extreme though, it only aggravated their misery, as they were tormented by the almost immediate prospect of separation from Him. It is this grief that is voiced forth now.
+
+\(ii\) Finding that attempts, made by Him to pacify the Gopīs, have only intensified their grief, He asks them what exactly they want Him to do. Pat comes the request from them that He should no more follow the cattle to the grazing meadows and leave them alone.
 </details>
 </details>

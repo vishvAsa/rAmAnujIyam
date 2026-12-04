@@ -35,6 +35,22 @@ to be rid of the feelings that the five senses give me.
 
 शब्द, रूप, स्पर्श, रस, गन्ध मुन्ताद विषय सुखगळ आकर्षण शक्ति यारिगॆ तिळियदु? वैकुण्ठदल्लि नित्यवू निनगॆ सेवॆमाडुत्तिरुव अनन्त, गरुड, विष्वक्सेन मुन्ताद नित्यसूरिगळन्नू अम मरुळुगॊळिसुत्तवॆ, अवरन्नू आक्रमिसुत्तवॆ. हागिरुवाग, ई भूमियु आ विषयसुखगळन्नु नीडुव पञ्चेन्द्रियगळिगॆ तम्म कार्यगळन्नु माडुलु तक्कुदाद वासस्थान, ननगो, अमगळन्नु गॆल्लल्लू निमन्त्रसलू शक्तिइल्ल. रक्षिसबेकाद नीनू नन्नन्नुकैबिट्टरॆ, अम नन्नन्ने गुरियागिट्टु कॊण्डु एनेनु कष्टगळन्नु कूडुत्तदॆयो\! नन्न ई दुःख निनगॆ तिळियदे? ई हिंसॆयन्नु नानिन्नु ताळलारॆ. नन्न ई दॆसॆयल्लि, ईग नानु हाडुत्तिरुव कवितॆगळल्लि, नन्न भक्तियल्लि, हृदयदल्लि, मातिनल्लि नानु आर्तनागि मॊरॆयिडुव मातुगळल्लि इरुवनीनु नन्न दुःखवन्नु अरियलारॆया? ई मातुगळ हिन्दिरुव नोवन्नु अरियॆया? होगलि, इवन्नॆल्ला नानरियॆ ऎन्दु नीनु हेळि दरू, सर्वशक्तनाद नीनु एनन्नु बेकादरू माडबल्लॆ नन्न दुःखवन्नॆल्ला होगिसुवन्तॆ, “सरि आऴ्वाररे, निम्मन्नु नन्नबळि सेरिकॊळ्ळुत्तेनॆ” ऎन्दु हेळबारदे? दयविट्टु हेळु इल्लवादरॆ, हीगॆ माडलु साध्यवागदु. नीम सुम्मने आसॆ पडबेडि आऴ्वाररे\! ऎन्दादरू हेळु ऎन्नुत्तारॆ.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+भूम्यामत्रं हि नित्यसूरिनिवहानप्येवमेतान्यहो  
+हा हा! हन्त! तुदन्ति मां च बहुधा पञ्चेन्द्रियाणि स्वयम् । किं वैतानि न कुर्वते वद भवानेवं त्यजेन्मां च चे- नादे मे कवितासु भक्तिनयन स्वान्तोक्तिषु भ्राजसे ||
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Oh, Supreme Lord, my yearning, its depth and voice You know,  
+Reside You do in my eyes and mind and the word I utter,  
+Can’t You unto me come and a word of comfort utter?  
+The senses five will taint even the Celestials, in Your service aglow.  
+Should they this soil touch; what is it these won’t do  
+In regard to poor me if I am given up by You too?
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३४५८ - ०६</summary>
@@ -60,7 +76,7 @@ to be rid of the feelings that the five senses give me.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
 
@@ -79,6 +95,7 @@ to be rid of the feelings that the five senses give me.
 [^18_2]: इन्द्रियाणि । समी गाथा
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
 
@@ -86,7 +103,6 @@ to be rid of the feelings that the five senses give me.
 
 + हे परात्पर ! परमपद निवासी नित्यसूरियों के स्वामी आपकी निरन्तर सेवा करने वाले को भी इस भू-मण्डल (संसार) में बाधा पहुँचाने वाली ये पाँच इन्द्रियाँ मुझे पाकर क्या नहीं करेंगी ? उस पर, आप भी यदि छोड़ देंगे तो कहना ही क्या ? हे मेरी आर्तध्वनि में रहने वाले ! हे मेरी कविता में रहने वाले ! हे मेरी भक्ति में रहने बाले ! हे मेरे नेत्र, मन, वागिन्द्रिय में रहने वाले ! प्रभो ! आप पधारकर अभयवचन ( माशुचः ) बोलने की कृपा कीजिये ॥ ६ ॥
 
-</details>
 </details>
 </details>
 
@@ -136,5 +152,26 @@ to be rid of the feelings that the five senses give me.
 'विण्णुळार्।' सुमुगऩॆऩ्ऱ सर्प्पत्तै मादलि तऩ् मरुमगऩाक्किक् कॊळ्ळ विरुम्बिऩाऩ्। आऩाल् अन्द सर्प्पत्तै कॆरुडऩ् कूडिय सीक्किरत्तिल् इऱैयाक्किक् कॊळ्ळप् पोगिऱाऩॆऩ्ऱु अन्द सर्प्पत्तिऩ् पॆऱ्ऱोर् मूलम् अऱिन्दु अदैत् तविर्क्क इन्दिरऩैप् पुरुषगारमाक्कि उबेन्द्रऩै अदु सरणमडैयुम्बडि सॆय्वित्ताऩ्। उबेन्द्रऩुम् अञ्जलॆऩ्ऱार्। पिऱगु कॆरुडऩुक्कु अदऩैक् कॊलै सॆय्यवागविल्लै। उडऩे कॆरुडऩ् मुऩिन्दु उबेन्दरऩै अणुगि, ‘तेवरीरैयुम् नाच्चिमारैयुम् इव्वळवु नाळागच् चुमन्दु वरुगिऱदऱ्कु इदुदाऩ् नाऩ् पॆऱुम् नऩ्मैयो' ऎऩ्ऱाऩ्। उबेन्दिरऩुम् ‘उऩक्कु अन्द सक्तियै अळित्तदु नाऩे। उऩ्ऩैप् पोल् ऎत्तऩै कॆरुडऩ्गळ् कात्तिरुक्किऩ्ऱऩर्; मेले पार् ऎऩ्ऱार्। इप्पडि कॆरुडऩुक्के पुत्तिमाऱाट्टम् एऱ्पट्टाल् ऎऩ्ऩैप् पोऩ्ऱार्क्कुक् केट्क वेण्डुमो ऎऩ्ऱबडि।  
 'विण्णुळार्।' इत्यादिक्कु विण्णुळारिऩ् पॆरुमाऩुक्कु अडिमै सॆय्बवरै ऎऩ्ऱदु पॊरुळ्; अडिमै सॆय्बवर् विण्णुळार् ऎऩ्बदुदाऩे किडैक्कुमॆऩ्बर्। विण्णुळाराय्, पॆरुमाऩुक्कु अडिमै सॆय्वारै ऎऩ्बदुम् उण्डु। इन्द ऐम्बुलऩ्गळ् परम पदत्तिलिल्लैये ऎऩ्ऩिल्, विण्णुळारायिरुन्दु वैत्तु इङ्गे अवदारत्तिल् ऎम्बॆरुमाऩुक्कु अडिमै सॆय्गिऩ्ऱवरै ऎऩ्ऱु पॊरुळ् कॊळ्वर्। नित्यसूरिगळैयुम् इव्ऐन्दु पादिक्कुमो ऎऩ्ऩिल्, आऴ्वार् सुमुगादि विरुत्तान्दत्तैक् कॊण्डु अदिवादमागच् चॊल्लुगिऱार्। उण्मैयिल् पादिक्का ऎऩ्ऱे समादाऩम् ऎऩ्ऱु करुदि, ईट्टिल्, 'अवऩ् ताऩ् अवदरित्तु सोगिप्पदु मोहिप्पदु आऩाऱ्पोलेयायिऱ्ऱु इवर्गळुम्' ऎऩ्ऱु विरित्तुरैत्तदु। आग अवर्गळ् तॊऴिलाळिगळिऩ् निलैयै अबिनयम् सॆय्ददु मट्टुम्। उण्मैयिल् अवर्गळुक्कु पुत्ति माऱाट्टमिल्लै ऎऩ्ऱबडि। इङ्गे ऐम्बुलऩिवै ऎऩ्बदऱ्कु, इन्द सप्तादि विषयङ्गळ्' ऎऩ्ऱ आगरत्तिल् उरैयुळदु। मऱ्ऱवर् ऎल्ला विडत्तिलुम् पोल् इन्दिरियङ्गळॆऩ्ऱे कॊण्डऩर्। सप्तादि विषयङ्गळ् ऎऩ्बदऱ्कु सप्तादिगळै विषयमागक् कॊण्ड इन्दिरियङ्गळ् ऎऩ्ऱु पॊरुळ् कॊळ्वर् पोलुम्। आगरत्तिऩ् करुत्तॆऩ्ऩवॆऩिल्, विण्णुळार् अवदरिक्किऩ्ऱबोदु अप्राक्रुद तेहम् उडैयवरागैयाले अवर्गळुक्कु इन्द इन्दिरियङ्गळ् किडैया। आगैयाल् इवै अवर्गळै पादिप्पदागच् चॊल्ललागादु। अवदरित्त इडत्तिल् विषयङ्गळ् प्राक्रुदङ्गळागैयाले पादिक्किऩ्ऱदाग आऴ्वारिऩ् अदिवादम् ऎऩ्ऱवाऱु। अदऱ्काग इङ्गु मट्टुम् पासुरत्तिल् पुलऩ् ऎऩ्ऱ सॊल्लुम् पॊरुन्दिऱ्ऱु। 'मऱ्ऱु नीयुम् विट्टाल्।' विषयङ्गळिऩ् वादैयैयडक्क अवऱ्ऱिऱ्कु मेम्बट्ट उऩदु तिरुमेऩियिऩ् सेर्क्कै वेण्डुम्। उऩदु सेर्क्कैयाल् अवैगळै उबेक्षिक्कलागुम्। इदु तिरुवाय्प्पाडियिल् इडैच्चिगळिडम् कण्डदागुम्। उऩदु सऩ्ऩिदाऩमिल्लैयागिल् अवै मऩदैक् कवरुम्। सऩ्ऩिदाऩत्तिलुम् मिक्क उऱुदि कॊण्डिरुक्क वेण्डुम्। इल्लैयेल्, सीदै पॊऩ्माऩुक्कु वसमाऩ पडियाम्। अरुगिलिरुन्दालुम्, उऩ् मऩम् इवर्गळै विडवॊण्णामऱ् सॆय्दु वर वेण्डुम्। इल्लैयेल्, नी विट्टदागवेयाम्। अदऩाले उऩ्ऩै अणुगि अडिमै सॆय्बवरुक्कुम् मऩम् माऱिविडुवदु। इप्पडियिरुक्क, उऩ्ऩैक् कण्डु तिरुवडियैप् पिडित्तु अडिमै सॆय्य वाय्क्काद ऎऩ्ऩैप् पोऩ्ऱारै इवै वादिक्कुम् ऎऩ्बदिल् ऐयमेदु ऎऩ्ऱबडि। अडिमै सॆय्वारैयुम् ऎऩ्बदऱ्कु संसारिगळाय् ऎम्बॆरुमाऩुक्के नेरिल् अडिमै सॆय्दु वरुगिऩ्ऱवरैयुम् ऎऩ्ऱ पॊरुळुम् कॊळ्वदु उण्डु। अप्पोदु कॆरुडऩ् मुदलाऩारिऩिडत्तिल् एऱिट्टु अदिवादम् सॆय्दार् ऎऩ्ऩामलिरुक्कलामॆऩ्ग। इन्दिरियङ्गळुक्कु मेलाग विषयङ्गळिऩ् कॊडुमैयुम् इङ्गे कूऱप् पॆऱ्ऱदाम्। (६)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र निण्णुळार् परमपदसिगळाद, पॆ माल्कु-सर्वश्वर नाद सिनगॆ, अडिमैकॆय वा‌युव कैर माडुव नित्यसूरि गळन्नू, मण्णु – ई भूलोकदल्लि, रॆम् - पीडिसुव, इवॆ विमुर्ल - ई ऐदु इयगळू, ऎन्नॆ - ( आशक्तनाद) नन्नन्नु पॆराल्-हॊन्दिदरॆ, मल- अदक्कॆ मेलॆ, नीरु-नियामकनाद नीनू, विट्बाल् कैबिट्टरॆ, ऎं शिया-अवुगळु एनुमाडलारवु, ऎ-हीगॆ मॊरॆयिडुव नन्न, पण् दीन स्वरक्कॆ, उळाय्-वश्यनागि, 
+132 
+सप्तम शतक, 
+कवितन्नु ळाय्- कविगळ कवित्वक्कॆ प्रतिपाद्यनागि, पतियिनुळ्ळाय्- भक्तिगॆ विषयभूतनागि, पर मातने - सर्वॆश्वरनागिरुववने, ऎ नन्न, कण्णुळा – कण्णिनॊडनॆ इरुववनू, नु राय्-मनस्सि नॊडनॆ इरुववनू, शॆल् उळाय-वाक्सिनॊडनॆ इरुववनू आद नीनु, वन्नु बन्दु, ऒनु तॊल्ला ये ऒन्दु मातन्नु हेळु. ( स ग र ॥ )
+
+ता॥ नित्य सरिगळन्नू कूड ई भूलोकदल्लि बन्दाग पीडिसुव स्वभाववुळ्ळ ई पमगळू अशक्तनाद नन्नन्नु पीडिसुवुदक्कॆ आरम्भिसिदरॆ, नीनू नन्नन्नु कै बिट्टरॆ, अवुगळु नन्नन्नु एनु माड रिवु ?' ऎन्दु मॊरॆयिडुव नन्न स्वरदल्लू कवित्वदल्लू भक्तिय इरुव सर्वश्वरने ! नन्न कण्णिनल्लि मनस्सिनल्लू वाक्किनल्ल इरुव नीनु नन्न ऎदुरिगॆ बन्दु (नन्न सन्मानवु तीरुवन्तॆ ऒन्दु मातन्नु हेळबारदे ?
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+Even exalted persons, in the upper regions, including the high Heavens are not above the mischief of the senses. That being so, the Āḻvār’s fears are indeed well-founded, the more so, when he stays in this physical body and in this land of dark nescience. To cite but a few instances of the havoc played by the senses on noted personages, let us take first, Indra, the Chief of the Devas. Among the many atrocities committed by the formidable Narakāsura from his abode in Prākjyōtiṣa on Earth, was the snatching of the precious earrings of Aditi, Indra’s mother. At Indra’s request, Lord Kṛṣṇa slew the demon and went to Indra’s citadel along with queen Satyabhāmā, mounted on Garuḍa to restore the ear-rings to the venerable lady. The conceited and ungrateful Indrāṇi, Indra’s consort, however, thought Satyabhāmā, a mere human, living on Earth down below, unworthy of being offered the Pārijātha flower, grown exclusively in Devalokā for the exclusive use of the women-folk there. This only excited the curiosity of the distinguished visitor who managed to have the very tree uprooted by Lord Kṛṣṇa from Indrā’s garden. As the divine couple were flying back to Earth on Garuḍa along with the tree in question, Indrāṇi got scent of it and at her instance, Indra, along with his soldiers, intercepted and fought a pitched battle with Lord Kṛṣṇa. The Lord made them bite the dust, resumed His flight to Earth and planted the tree in Sathyabhāmā’s garden. What a disgraceful behaviour of Indra, consumed by conceit going to war with his great Benefactor, right on the heels of the help received from Him!
+
+And then, did Garuḍa, adorning the glorious rank of ‘Nitya Sūrīs’ in Heaven, fare any better? Sumukha, the serpent, when hotly pursued by Garuḍa, took refuge at the feet of Lord Kṛṣṇa. When Garuḍa requested the Lord to part with the serpent, He declined to do so and, on the top of that, entrusted the serpent to Garuḍa’s safe keeping. The mentally upset Garuḍa had then the cheek to tell the Lord: “Well, You have snatched my very food from me. Is it for this that, I have been lifting you and your consorts on my back, all these days?” On another occasion, Garuḍa took pride in his immense strength and boastfully enquired of the Lord whether there was indeed any one more powerful than he, who could carry effortlessly, at the tip of his plumes, the Omnipotent Lord and His consorts. The Lord chided the presumptuous Garuḍa and disclosed to him that all the three worlds put together can hardly bear His weight and that the truth of the matter is that He supports Himself and Garuḍa who was supposed to carry Him and His consorts. So saying, He placed just one arm on Garuḍa’s shoulder and asked him if he could sustain it. Poor Garuḍa fell down fainting, unable to bear the weight of a single arm of the Lord.
+
+Sugrīva, the monkey-king abused the kindness of Śrī Rāma and just lost count of time, immersed in the pleasures of wine and women. And then, a sage of the eminence of Viswamitra fell an easy prey to the meretricious charms of Menaka and had a rapport with her for ten long years till he got jolted back to normal thinking.
+
+The Supreme Lord, who holds sway all over and who can’t but hear the Āḻvār’s heart-rending appeal and note the depth of feeling behind it, is nevertheless holding Himself back and it is indeed a matter of deep regret for the Āḻvār.
 </details>
 </details>

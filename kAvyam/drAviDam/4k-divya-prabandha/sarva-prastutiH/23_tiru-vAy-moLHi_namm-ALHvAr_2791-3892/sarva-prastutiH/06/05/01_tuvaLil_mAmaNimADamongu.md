@@ -44,6 +44,25 @@ and she stands and cries:”
 
 याव बगॆय कुन्दुकॊरतॆयू इल्लद, श्रेष्ठवाद रत्नगळिन्द अलङ्कृतवाद महडिमनॆगळु ऎत्तरवागि निन्तु बॆळगुव तॊलैविल्लिमङ्गळवॆम्ब पुण्यक्षेत्रवन्नु पूजिसुव इवळन्नु कुरितु, तायन्दिरे, नीविन्नु आशॆयन्नु हच्चिकॊळ्ळबेडि, बिट्टुबिडि. परिशुद्धवाद बिळिय शङ्खचक्रगळॆन्दू, तावरॆयन्तॆ विशालवाद कण्णु ऎन्दू, हेळुत्ता, कन्नैदिलॆयन्तॆ सुन्दरवाद अरळिद कण्णुगळल्लि नीरु तुम्बिरलु, निन्तु निन्तु उक्किहरिसुत्ताळल्ल\! 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+ध्यायं वरध मलपुरं श्रीरत्न सौधाळ्तं तावेतां प्रतिमुताद्य सकलामकां जनन७नघाः । सॆयं कीर्तय तीह तस्य विमले श्रीशच ह- र्नोत्राजयुगं सबाष्पनयना स्थित्वा मुहुर्जल्प ति
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Ye, mothers, this lady is unto you lost henceforth,  
+Better give up all hopes of her, who the Lord does adore  
+In Tolaivillimaṅkalam where stand tall castles paved with gems flawless,  
+With a mind that whirls and tears welling in her flowery eyes;  
+Utter she can’t the words she feels the urge to express,  
+“The Lord’s lotus eyes broad and His lovely white conch and discus”.
+
+### Note
+
+King Janaka showed the horoscope of baby Sītā to the court astrologers. While predicting her great good fortune of getting married to the Supreme Lord and all that, they also foretold her exile into the forests. So also, when Caṭakōpaṉ was born, his parents elicited from the astrologers that he would be endowed with supreme knowledge and become world famous and yet, there was the great risk of their losing him, if ever they took him to Tolaivillimaṅkalam. The devout parents could not, however, resist the natural urge to take their child to the shrine in the forbidden place, come what may. The high destiny of the God-bound souls and their aim, none and nothing can avert. The resultant position, insofar as Parāṅkuśa Nāyakī is concerned, the prophesy come true, is set out here by her mates. Actually, the mates come into the picture, only when the elderly women seek their aid for finding a way out of the trancestate into which the Nāyakī has worked herself up, on seeing minutely every little bit of the pilgrim centre, the temple and the Deity. Temples and pilgrim centres are not places to hurry through, like a race-horse, but to be paced through leisurely, reverentially beholding the towers and turrets. The buildings loom large in the rapturous eyes of the Nāyakī and look like tall castles, paved with flawless rubies. And then, she beholds the Lord’s enthralling Form, His holy weapons and ornaments and gets completely absorbed in admiration of them all. She stands isolated from her folks and finding that she has gone out of hand, the elders seek the good offices of her mates to pull her out of this engrossment. But the mates haven’t anything encouraging to say nor is there any point in putting up a bund after all the water has escaped. They do not mince matters either; they admonish the elders for having brought the Nāyakī to this pilgrim centre, knowing full well her susceptibilities. At the same time, the mates throw a very useful hint to the elders, that they would do well to follow in the Nāyakī’s foot-steps and get absorbed in the Deity and the surroundings, rather than give her up, as incorrigible. It is indeed a sight for Gods, the ravishing love of the Saint, throbbing with Godlove, during those blissful moments of communion with the Lord. The Elders are, therefore, advised by the mates to behold, with admiration, the rapturous state of the Nāyakī whose expression falters, choked with emotion, like unto a cow, whose calf is tethered, away from her, pining for the calf to be fed with the milk welling up her teats and yet, unable to express, by mouth, her painful longing to reach her calf.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३३८७ - ०१</summary>
@@ -82,7 +101,7 @@ and she stands and cries:”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
 
@@ -103,6 +122,7 @@ and she stands and cries:”
 [^522_8]: भर्तृगृहे ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
 
@@ -110,7 +130,6 @@ and she stands and cries:”
 
 + हे माताओं ! दोषरहित बहुमूल्य मणिमय भवनों से अति उन्नत श्रीतुले विल्लि मंगल नामक श्रीकृष्णपुर को प्रणाम करने वाली इस नायिका के लौटने की आशा नहीं है, आप लोग इसे छोड़ दो। यह बाला, धवल सुन्दर शंख और चक्र, एवं कमलसदृश विशाल नेत्र - यही रट रही है । तथा कुवलय के समान सुन्दर विकसित नेत्रों में आँसू भरती हुई अर्थात् नेत्रों से अश्रुधारा प्रवहित करती हुई खड़े-खड़े भीतर से स्तब्ध हो रही है ॥ १ ॥
 
-</details>
 </details>
 </details>
 
@@ -169,5 +188,16 @@ and she stands and cries:”
 कुणविक्रह विबूदिगळोडु ऎम्बॆरुमाऩै अऩुबविप्पदऩ्ऱो सरियाऩ अऩुबवम्। अव्वाऱिवळ् अऩुबविक्किऱाळ्। 'आगा! ऎऩ्ऩ तॊलैविल्लि मङ्गलत्तिऩ् पॆरुमै। माडङ्गळॆल्लाम् वाऩमळावि ओङ्गि विळङ्गुगिऩ्ऱऩवे। ऒव्वॊरु माडमुम् नवरत्तिऩङ्गळिऩाले अमैक्कप् पट्टिरुक्किऩ्ऱदे। ऒव्वोर् इरत्तिऩत्तिऩ् मदिप्पुम् मॊऴियवागा। ऎऩ्ऱावदु सिऱिदावदु कुऱ्ऱम् कूऱविडमुण्डो अन्द मणिगळुक्कु' ऎऩ्ऱॆल्लाम् वर्णित्तुत् तॊऴुदु कॊण्डिरुक्किऱाळे। इवळैया नीङ्गळ् मीट्कप् पार्क्किऱीर्गळ्, इवळ् पिऱविक्कुप् पोल् इवळुक्कु इन्द निलैमैयाऩदऱ्कुम् नीङ्गळे कारणमाऩ अऩ्ऩैमारायिरुक्क इप्पोदु तडुप्पदेऩ्? पुक्कगम् सॆऩ्ऱु पर्त्तावोडु वाऴुम् तरुणम् पॆऱ्ऱ मगळुक्कु अऩ्ऩैमार् अऩुगूलमागि उदव वेण्डियिरुक्कत् तडै विदिप्पदु तगुमो? अङ्गे पर्त्ता ऎळिदिल् पॆऱप्पडुगिऩ्ऱवऩायिल्लै ऎऩ्ऱु इवळुक्कु उडलिल् ऒरु कुऱैयुम् वरामलिरुक्क वेण्डि नीङ्गळ् तडुक्किऩ्ऱीर्गळ् पोलुम्। अव्वाऱु निऩैक्कलागादु। नीङ्गळ् पडुम् आसैयिल्लै। अदु निऱैवेऱादु। इवळै विडुङ्गळ्, अवळै अडक्क वेण्डुमॆऩ्ऱु पुत्तियै विडुङ्गळ्। इवळै, उट्पुऱत्तिले निऱुत्तित् तडै विदियामल् इवळै इष्टप्पडि सॆल्लविडुङ्गळ्। इवळुडैय निलैयऱिन्दाल् ऎवरुम् मीट्क मुयलार्। पारुङ्गळ् अवऩदु तिव्यायुदङ्गळै वर्णित्तु अवऱ्ऱैप् पऱ्ऱिये अलऱ्ऱुगिऱाळ्। अवऩदु तिरुक्कण्गळ् सॆन्दामरै इदऴ्गळ् पोऩ्ऱु अगऩ्ऱु, वरुगिऩ्ऱारॆल्लोरैयुम् वारुङ्गळ् ऎऩ्ऱु अऴैक्कुमा पोले काणलागिऩ्ऱऩ वॆऩ्गिऱाळ्। इप्पडि आयुद विषयमागवुम् तिरुक्कण् विषयमागवुम् एदो सॊल्लत् तॊडङ्गिऩवळ् मुऴुमूच्चागच् चॊल्ल माट्टामल् ऒव्वॊऩ्ऱैयुम् सॊल्लिच् चिऱिदु तामदिक्किऱाळ्। अदऩाल् सात्मित्तु मेले सॊल्लत् तॊडङ्गुगिऱाळ् ऒऩ्ऱैप् पऱ्ऱिच् चॊल्लियाय् विट्टदाग निऩैत्तु वेऱॊऩ्ऱैच् चॊल्ल मुयल्गिऱाळ्। तऩ् माट्टामैयैयुम् अदऩैत् ताऩ् पॆऱामलिरुप्पदैयुम् कण्डु कण्णीर् सॊरिगिऱाळ्। नीङ्गळ् नलिवदालुम् उळ्ळिरुक्कुम् नोवालुम् मुऴुमैयुम् मॊऴियमाट्टामे उळ्ळेये वरुन्दि ऒडुङ्गि विडुगिऱाळ्। आगैयाल् नीङ्गळ् इवळै उङ्गळ् वऴियिल् तिरुप्प आसैप्पट्टाल् अव्वासै निऱैवेऱादु। इवळै विडुङ्गळ्। उङ्गळ् वऴिक्कु इऴुक्क वेण्डाम्। इवळ् इष्टप्पडि सॆल्लवे अऩुमदियुङ्गोळ् ऎऩ्ऱबडि।  
 तॊऴुम् ऎऩ्बदु अऩ्ऩैमीर्, ऎऩ्बदोडुम् इयैयुम्। इवळै ऎऩ्बदै आसैयॆऩ्बदोडु सेर्त्तु इवळैप् पऱ्ऱिय आसैयिल्लै विडुमिऩ्। तिरुप्प वेण्डुमॆऩ्ऱ पुत्तियै विडुमिऩ् ऎऩवुरैप्पर्। इवळै विडुमिऩ् ऎऩ्ऱे सेर्क्कलाम्। तवळवॊण् ऎऩ्बदु सङ्गु सक्करङ्गळुक्कुप् पॊदुवागुम्। सङ्गुक्कु मट्टुम् विसेषणमाय् वॆळुत्तु अऴगाऩ ऎऩ्ऱ पॊरुळैयुम्, तवळसङ्गु, ऒण् सक्करमॆऩ्ऱु अडैवागच् चेर्त्तुत् तक्क पॊरुळैयुम् उरैप्पर्। कुमिऱुम् ऎऩ्ऱे पाडमुम्; कुमुऱुम् ऎऩ्बदल्ल। पॊरुळ् ऒऩ्ऱे। निऩ्ऱु कुमिऱुम् ऎऩ्ऱविडत्तिले निऩ्ऱु उगुम् इऱुम्; ऎऩप्पिरित्तु उगुम् उरुगुम्, इऱुम् मुडियुम् तळर्न्दॊऴियुमॆऩ्ऱु पॊरुळ् कूऱुवरॆऩ्ऱु सॊल्लि, आयिऩुम् कुमिऱुम् ऎऩ्बदे स्वरस मॆऩ्बर्। मेऱ्पासुरम् तॊडङ्गुवदुम् इङ्ङऩऩ्ऱो। उरुगिक् करैदलॆऩ्ऱ विषयम् मेऱ्पाट्टिऱ् सॊल्लप्पडुगिऩ्ऱबडियालुम् कुमिऱु मॆऩ्ऱे पिरिक्क, इदऱ्कु ऒलिक्कुम् अलऱ्ऱुम् ऎऩ्ऱ पॊरुळ् कॊळ्ळविल्लै। ऎऩ्ऱुम् ऎऩ्ऱ सॊल्लिऩिऩ्ऱे अदु किडैक्कुमागैयाल् ऎऩ्ऱु कुमिऱुमॆऩ्ऱु ऒरे पॊरुळागक् कूट्ट वेण्डुवदॆऩ् अदऩालेये आगरत्तिल् ऎऩ्ऱुम् ऎऩ्बदऱ्कु ऎऩ्ऱलऱ्ऱि ऎऩ्ऱ पॊरुळ् कॊण्डदु। आगैयाल् पदवुरैप्पडि इदऩ् पॊरुळ् ऎल्लोरुमिसैन्ददाम्। (१)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र। तुवळिल्-निर्दोषवाद, मामणि माडव - श्लाम्यवाद रत्नगळिन्द निर्मितवाद भवनगळु, ओट्टु -उन्नतवागि प्रकाशिसुव, तॊलैविल्लि मलम् - श्रीवरधमङ्गलपुरवन्नु, तोरुम्-सेविसु तिरुव, इव-इवळन्नु (कुरितु), नीर-नीवुगळु, इनि-इन्नु मेलॆ, अनैमार्-जननियरे, उमक्कु निमगॆ, आशॆयि-(इवळु वश्य यागुवळॆम्ब) आकॆयु इल्ल विडुर्मि - आ आशॆयन्नु बिडिरि. तवळ- शुभ्रवाद, ऒण्-रम्यवाद, शब्दु-शङ्खवु, शक्करम्-चक्रवु, ऎनुम्- ऎन्दु हेळुवळु, तामरैतडण्-तावरॆयन्तॆ विशालवाद कण्णुगळु, ऎनु-ऎन्दु हेळुवळु, (अष्टरल्ले) कुवळ्ळि ऒमल‌-कुवलय 
+ස 
+पञ्चम दशक. 
+58 
+पुष्पदन्त रमणीयवागि विकसितवाद, कर्ण कळ् - (इवळ) कण्णुगळु, नी‌ मल्क-नीरुतुम्बिकॊण्डु, निनु निनु-निन्तु निन्तु, कुमि- (बिक्कि बिक्कि अळुव सन्तापदिन्द) ऒळगॆ कुदियुत्तिवॆ.
+
+ता॥ दिव्यरत्न खचितवाद भवनगळिन्द प्रकाशिसुव श्री वरध मङ्गलपुरवन्नु सेविसुत्तिरुव इवळन्नु कुरितु नीवु इन्नु मेलॆ आशॆयन्नु बिट्टु बिडि, जननियरे ! इवळु अवन शङ्ख चक्रगळन्ने स्मरिसुत्तिदाळॆ. अवन कॆन्दावरॆयन्तिरुव कण्णु गळन्ने वर्णिसुत्तिदाळॆ. हीगॆ हेळुत्तिरुवागले इवळ कण्णुगळल्लि नीरु तुम्बिकॊण्डु विरह सन्तापदिन्द कुदियुत्तिदॆ.
 </details>
 </details>

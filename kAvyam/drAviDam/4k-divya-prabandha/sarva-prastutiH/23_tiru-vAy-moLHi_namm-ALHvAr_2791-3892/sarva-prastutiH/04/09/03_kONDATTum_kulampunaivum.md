@@ -38,6 +38,21 @@ Call me and make me join your feet so I may serve you:
 
 हब्बहुण्णिमॆगळन्नु नडॆसि, मनॆ तुम्ब्क जनर जॊतॆयल्लि सन्तोषदिन्द कालकळॆयुवुदु, कुलवु नडॆसुव जम्बद कूटगळन्नु एर्पडिसुवुदु, दायादिगळु, बन्धुगळु, अपारवाद ऐश्वर्य, दुम्बिगळु तुम्बिरुव हूविन तलॆगूदलिनवळु, मनॆ, नाशवागुवुदु, असुनीगुवुदु – ई लोकद स्वभाववन्नु कण्डु सहिसलारॆ, कडलवण्णने, ई दासनन्नुइष्टु दिनगळ हागॆ कडॆगणिसदॆ, करॆसिकॊण्डु, सेवॆयन्नु स्वीकरिसु. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+हे सख्यः कुसुमाद्रकेशभरिता विश्लेषदुःखार्दितां मां वेदध्वनिरुच्चकैः प्रचलितो यत्र स्वयं कर्शयेत् । श्रीसंवृद्धिपुरे तु तत्र परितो होमादिधूमावृते पादाब्जे मम नायकस्य कलये नित्यं कदाऽहं हरेः ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+My Lord of oceanic hue, think not of this vassal as before,  
+Lift me up that I may serve right at your feet,  
+Endure I can’t the trends of the world, any more;  
+Unto name and fame shoot up people overnight, these upstarts  
+Acquire home and hearth, the bride fair and all that.  
+But leaving them all behind, life suddenly departs.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३२१३ - ०३</summary>
@@ -113,7 +128,7 @@ Call me and make me join your feet so I may serve you:
 ‘उऩ् तिरुवडिगळिले अऴैत्तालुम्, अडिमैच्चुवडु अऱियिलिऱे नाऩ् मीळादॊऴिवदु; आऩबिऩ्बु, ऎऩ्ऩै नित्य कैङ्कर्यङ् गॊण्डरुळवेणुम्।’ (कूय्प्पणिगॊळ्ळे) – ‘सोऱ्ऱैयिट्टुप् पणिगॊळ्’ ऎऩ्ऩुमाबोले।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
 
@@ -137,6 +152,7 @@ Call me and make me join your feet so I may serve you:
 [^9_3_4_a]: ५ - काचन गोधा, एकस्मिन्नेव स्थले स्थित्वा बहुधा ऽआक्रोशति तद्वदेव न, [[किन्त्वाय|किन्त्वै]] वदामीत्यर्थः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
 
@@ -144,7 +160,6 @@ Call me and make me join your feet so I may serve you:
 
 + झूठी प्रशंसा और वैसी ही कुलीनता, बन्धु मित्रादि तथा इन सब का मूल कारण धन, भ्रमरों से व्याप्त पुष्पों से अलंकृत केशवाली स्त्री, भवन इत्यादि सभी पदार्थों को छोड़कर प्राण त्याग करते देखकर अब मैं लोकरीति को, सहन नहीं कर सकता । अतः हे सागर के समान वर्णवाले भगवन् ! इस दास को पहले के समान न समझकर, अपने श्रीचरणों के समीप बुलाकर कैंकर्य स्वीकार करें ॥ ३ ॥
 
-</details>
 </details>
 </details>
 
@@ -187,5 +202,22 @@ Call me and make me join your feet so I may serve you:
 अळवऱ्ऱ मॆऩ्मैयुडैय उऩ्ऩै विट्टु अळविडप्पट्ट सम्बत्तुक्कळिले इऴिन्दु पलर् पलवाऱु पुगऴुरैयिडुम्बडि सॆयल्गळैच् चॆय्दु, सिऱन्द कुलम्, उयर्न्द ञादिगळ्, ऒप्पऱ्ऱ पन्दुक्कळ्, ऒऴियाद सॆल्वम्, योक्यमाऩ उरुवुम् ऒप्पऩैयुमुडैय मऩैवि, परिवारङ्गळुडऩ् वसिक्कप् पाङ्गाऩ इल्लमॆऩ्ऱऩ पोऩ्ऱ ऐश्वर्यमॆल्लाम् मुऩ्बोलवे सॆव्वऩे इरुक्कुम्बोदे, इवऱ्ऱैयॆल्लाम् विट्टॊऴिगिऱेऩे ऎऩ्ऱु कवलैप्पट्टुक्कॊण्डे उयिरिऴप्पदॆऩ्ऱ उलगियऱ्कैयैक् काणुम्बोदु मऩम् मिगवुम् नॊन्दुविडुगिऱदु। इल्लाद पॆरुमैगळै एऱिट्टुक्कॊण्डु तविप्पदु ऒरु पुऱमिरुक्कट्टुम्। कॊण्डाट्टु मुदलाऩवै उण्मैयाग नऩ्गु अमैन्दिरुन्दालुम् ऎल्लाम् अळविडप्पट्टऩवाय् अऱ्पङ्गळेयाम्। अळवऱ्ऱ मेऩ्मैयुडैय उऩ्ऩै अऱियामैक्कु वरुन्दामल् इवऱ्ऱै विडुगिऱामे ऎऩ्ऱु वरुन्दुबवरिऩ् मदिगेट्टै ऎऩ्ऩवॆऩ्ऱु सॊल्लुगिऱदु। ताऩ् अऩुबविक्क माट्टादवऱ्ऱैच् चेगरित्तु वैप्पदॆऩ्? तऩक्कु ऎऩ्ऱुम् वेण्डुम् वेदान्द विऴुप्पॊरुळाऩ उऩ्ऩै विडुवदॆऩ्? 'वासुदेवः सर्वम्' ऎऩ्गिऱ तॆळिवऩ्ऱो वेण्डुवदु। इदु इवर्गळुक्किल्लै। पण्डॆल्लाम् अडियेऩ् उऩदु अऩुबवत्तै इऴन्ददऱ्कु वरुन्दिक्किडन्देऩ्। अदु पॊऱुक्कक् कूडियदु। इवर्गळिऩ् तुयरङ्गळैक् कण्डु इव्वळवु तुयरमिरुन्दुम् नल्वऴि नडवादवर्गळैक् कण्डु पॊऱुक्क ऎऩ्ऩाल् मुडियविल्लै। उडऩे ऎऩ्ऩै नी अऴैत्तु उऩदु कैङ्गर्यत्तिल् अमर्त्तियरुळ्वायाग।  
 कॊण्डाट्टु मुदलाऩवऱ्ऱै उण्मैयिल् कुणमिल्लादबोदु एऱिट्टुक्कॊळ्ळप् पॆऱ्ऱऩवाग वैत्तु मुरैप्पर् - ऒरु योक्यदैयुम् इल्लामलिरुन्दुम्, सिऱिदु जीविक्क वऴियेऱ्पट्टबोदे पलर् तऩ्ऩै मिगप् पॆरियऩागक् कॊण्डाड अवऱ्ऱै एऱ्ऱुप् पॆरुङ्गुलत्तिऱ् पिऱन्दवऩाग निऩैत्तु, मुऩ् इवऩै उबेक्षित्त ञादिगळुम् पन्दुक्कळुम् सम्बन्दत्तैच् चॊल्लिच् चेरवागि, तॆय्वाम्शमागच् चरगुमेल् सरगुविऴुमाबोले सॆल्वम् सेर, अप्पोदु तऩ् वयदु शक्तिगळैप् पार्क्कामे अऴगिय युवदियै मणन्दु, अवळ् अऴगै वण्डुगळे अऩुबविक्कुम्बडि ताऩ् काण्बदुमट्टिलेयिरुन्दु अवळोडु कूडि वाऴ मऩैयुम् वाङ्गि, ऎल्लाम् सेर्न्दिरुक्कत् ताऩ् उयिरिऴक्किऱाऩ्। अप्पोदुम् अवऩुक्कु ऎऩ्ऩ सॆय्यवेण्डुम्, ऎऩ्ऩ सॆय्दोमॆऩ्ऱाराय्च्चि इल्लै। ताऩ् पॆऱ्ऱ आबासङ्गळैये मेऩ्मैयाग निऩैत्तु ऐयो विडुगिऱोमे ऎऩ्ऱु कदऱुगिऱाऩ् ऎऩ्ऱवाऱु। (३)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र ॥ कॊण्णाट्टुम् - (धनिकरन्नु आश्रयिसि जनरु माडुवु स्तोत्रवू, कुलम् पुनैवुम् (कुलोत्कर्षवन्नु नटिसुववर) आभि जात्यवू, तम‌-(ऐश्वय्यक्कागि बन्दुसेरुव ज्ञातिगळू, उंहार्- समृद्धिगळू, विनिदियुम्-महा निधिनिक्षेपवू, वण्णु आर् पूम् कुलाळु-भ्रमरगळिन्द तुम्बिद (अत्यन्न परिमळभरितवाद) पुष्प गळिन्द अलङ्कृतवाद केशपाशवुळ्ळ (भोगैयाद) स्त्रीयू, मनॆ- महाप्रासादवू (उप्परिगॆय मनॆयू), ऒंय-नाशहॊन्दुवन्तॆ (तन्नन्नु कै बिडुवन्तॆ), उयिर् माय्सल्-(हठात्तागि प्राणविनाश वागोणवॆम्ब उलकिय- ई लोकयात्रास्वभाववन्नु, कण्णु - कण्डु, आर्शि(नानु) सहिसलारॆनु. कडल्‌वा समुद्रवर्णनाद गम्भीर स्वभावने (सौरनिधिये !), अडियेनै-दासनाद नन्नन्नु, पण्‌पोल्-पूर्वदन्तॆ करुदादु-नॆनॆयदॆ, उ९ अडिक्के निन्न पाद गळिगे, कूवि-कूगि पणिकॊळ्-कैङ्करदल्लि नियमिसबेकु. 
+-(11 g-eu-) 
+प्राशस्त्रं च कुलीनतामपि भुवि ज्ञात्यादिबननपि श्रीसौभाग्यमपि स्त्रीयं च तरुं प्रासादमपुन्नत । तुं ये विलस मृत्युसमये दृष्टान चैर्ता सहे! सौन्दय्याम्युनिधे ! न मां त्यज पुरवाहय दास्यॆ कुरु॥
+
+ता॥ जनर स्तोत्रवचनवू, तन्न सत्कुलौन्नत्यवू ज्ञात्यादि बन्नु वर्गगळू, महानिधिरूपवाद सम्पत्तू, भोग्ययाद स्त्रीयू, महाभवनवू-इवुगळॆल्ला तन्नन्नु कैबिडुवन्तॆ तानु हठात्तागि मरणवं हॊन्दुव ई लोकद स्वभाववन्नु कण्डु नानु सहिसलारॆनु. समुद्रदन्तॆ गम्भीरस्वभावनाद सौरनिधिये ! नानु पूर्वदन्तॆ इदेनॆन्दु नन्नन्नु कै बिडदॆ, ईगले करॆदुकॊण्डु निन्न पादारवि गळल्लिये नित्य कैङ्करवु माडुवन्तॆ नियमिसु. 
+)ఱ
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The Ācāryas who have delved deep into the śāstras and acquired a keen insight of Vedanta, the spiritual domain, are no less keen in their observation of the mechanics of the mundane world, as revealed by the commentary on this song. A fellow who was nobody till yesterday, suddenly comes by a few chips and gets boosted by people around, waiting for a suitable opportunity to grab from him. The fellow of obscure origin and humble parentage, having risen to fortune, becomes vain and starts masquerading as one of high descent, under the cloak of his new-found wealth. Relations who would not acknowledge him earlier, throng round him now and openly parade their kinship with him. Fathers who would not even look at him and much less consider him as eligible for the hand of their daughters, now vie with each other in netting him. Our hero who has now amassed money which generally accumulates like the dried leaves dropped from the trees during autumn, also thinks it worthwhile to marry, although he is well beyond the borders of youth. The poor girl, his partner, still in her teens, falls an easy prey to the prying eyes of the greedy youngsters around. The home is jolly well there, built by our hero for him and his wife to live in privacy, but, leaving all these behind, he gives up his ghost one day all of a sudden. Oh, how pathetic! The Āḻvār doesn’t want to stay in this abode any more, watching such harrowing scenes.
+
+\(ii\) *Think not of this vassal as before*. As one Ciṟṟāḷkoṇṭār would put it, the Saint wants the Lord to note that his present appeal is not on a par with his earlier ones, being the offshoot of his mental agony over the calamitous ways of the world and the Lord should not, therefore, ignore his call even as people are prone to ignore the continual tittle-tattles of the newt (wall-lizard).
 </details>
 </details>

@@ -35,6 +35,36 @@ they enter my heart and make my life melt:
 
 वञ्चक वेषवन्नु धरिसि, होगि, पुरवन्नु हॊक्क रीतियू, असुररन्नु कूडिकॊण्डु, अवर मनस्सिनल्लि भेदवन्नु तन्दिट्टु, अवर प्राणगळन्नु नाशपडिसिद उपायगळू, गङ्गाप्रवाहद नीरन्नु जडॆयल्लुळ्ळवन्नू निन्नॊडनॆ बेरॆयल्लदन्तॆ बॆळगुत्ता निन्तद्दू, नन्न अन्तरङ्गदल्लि कॊरॆयुत्ता, नन्न जीववन्नु करगिसि, उण्णुत्तिदॆयल्ल\! 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+धृत्वा कृत्रिमवेषमेव च पुरं तच्च प्रविश्य स्वयं रुद्रस्य प्रबलासुरप्रमथनं तद्भारतस्तस्य च । ते देहे वसतिश्च सर्वविदिता गज्जा धरस्यास्य सर्व० ते चरितं प्रविश्य हृदयं मां च द्रुतं चाश्रुते  
+!
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+The form dubious You assumed (as Buddha) oh Lord!  
+And entry into the citadels three manoeuvred.  
+Mingling freely with the Asuras, their outlook You altered  
+And got them annihilated; (Śiva), with Gangā on matted locks  
+In close unison with You, I behold and in my mind locked  
+Are all these, making my soul just melt down.
+
+### Notes
+
+\(i\) The Āḻvār characterises the advent of Buddha as a mask put on by Lord Viṣṇu, in order to sow the seeds of doubt, dissension and heresy among the Asuras (who were very powerful, by dint of their rigorous rituals, but most unscrupulous and destructive), with a view to reducing their prowess and strength and getting them annihilated thereby. The story of Buddha, as recorded in the third Aṃśa of Śrī Viṣṇu Purāṇa, is as follows:
+
+Once upon a time, the Asuras invoked Śiva by their rigorous austerities and when he appeared before them and enquired of them what they wished to have, they asked for three cities, invulnerable to attack from any source. While granting their wish, Śiva warned that the cities should always move in the air without touching each other and if ever they chanced to collide, great misfortune would befall them. The three cities, one made of iron, another of silver and the third of gold, came into existence forthwith. Living in these flying citadels, the demons waged war against the Devas and the Brahmins who offered libations to the latter. Deprived of the sacrificial offerings from the Brahmins, the strength of the Devas dwindled and they fell an easy prey to the Asuras. When requested by the Devas to destroy the Asuras who posted themselves with their flying citadels at all places where sacrifices were performed, molested and slew the performers, Śiva declined to fell the three, he himself had planted, even if it be poisonous. Thereafter, the Devas went with their tale of woe to Viṣṇu, resting on the Milky ocean and begged of Him to destroy the demons. Queried by the Lord whether the Devas and the Brahmins could not, with their combined might, destroy the demons, the Devas clarified that the Asuras were invincible because they too performed rites and rituals and sacrifices and gained strength, all the time.
+
+Assuring the Devas that He would destroy the demons, the Lord proceeded to the cities of the demons, disguised as an aged Buddha (wise man), carrying a book under his arm and wearing a twisted Kuśā grass round his finger, ring-like. He preached to them morals in a telling manner, and they had nc hesitation in adopting Him as their mentor (wise counsellor). When they began performing some Yāga (ceremonies), Buddha accosted them: “What are these sticks for?” Pat came the reply, “For offering into the fire”, evoking the observation from Buddha that it was better to be born a grass-eating cow than a stick-eating fire. Likewise, Buddha enquired the purpose for which huge stocks of food had been kept in the venue of the Yāga. When He was told that it was all meant to be offered to the Gods, He spoke derisively that it would be nice to do so if they could satisfy the hunger of a traveller by feeding some one at home. Buddha asked next why the goats were kept there and elicited the reply that the omentum extracted from the animals would be offered to the Gods. Buddha remarked, “Oh, ḷ see, butchers seem to be the righteous people then!” By means of such preachings, Buddha succeeded in cajoling the demons and with their faith in the sacrifices and their efficacy shaken, they gave them up altogether. They even began to revile Śiva, their great benefactor, and this reached his ears through Buddha. The irate Śiva resolved to destroy the ungrateful demons. In the battle that ensued, the Earth became the chariot, the sun and Moon, its wheels, the four vedas were the horses, Brahmā, the charioteer, Mahā-Meru, the mountain was used as the bow and Ādiśeṣa, the bow-string. Thus equipped, the vile demons were exterminated by Śiva. The old order of things was restored whereby the Devas and the Brahmins could live in peace, the latter providing the former with their usual sacrificial offerings.
+
+The authoritative texts (Mahā Bhārata, Karṇa parva) declare ‘Viṣṇurātmā Bhagavato bhavasyāmita tejasaḥ’ and true to this, Śiva could conquer the demons only through Lord Viṣṇu, his Internal Controller. This is precisely what the Āḻvār intends to convey when he refers to Śiva standing in close unison with the Lord. This Buddha should not, however, be confounded with Śāṅkhya Muni (Gautama), born about 2,500 years ago.
+
+\(ii\) Read also the arguments, Sage Jābāli advanced in Rāmāyaṇa (11-108), to induce Śrī Rāma to get back to the Kingdom, giving up the exile imposed on Him by His father. Śrī Rāma had, however, no hesitation in castigating the sage for his specious advice, wide apart from Dharma, about which Śrī Rāma had a very clear conception.
+
+\(iii\) The accord of Śiva with Viṣṇu, referred to here, denotes the intimate relationship between the two, as Body and Soul respectively, the latter being the ‘Antarātmā’ or the Inner Soul of the former. It is worth recalling, in this connection, the dialogue between Kūratāḻvāṉ and king Krimikaṇṭa cōla in the Royal Court. When the king insisted that Kūratāḻvāṉ should subscribe to the bull that Śiva is the Supreme Truth, Āḻvāṉ pointed out, quoting chapter and verse, that Śiva derived all the power he had only from the Paramount Lord of the Cosmos, Viṣṇu. Āḻvāṉ would not sign the order, as commanded by the King and chose to submit himself to the inquisitorial torture of the bigoted king. (“Blessed are they that suffer persecution for the sake of justice, for theirs is the Kingdom of Heaven”.—*Bible*)
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३३३५ - ०४</summary>
@@ -73,7 +103,7 @@ they enter my heart and make my life melt:
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
 
@@ -103,6 +133,7 @@ they enter my heart and make my life melt:
 [^10_4_sub7]: श्रीविष्णुचित्तसूरिः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
 
@@ -110,7 +141,6 @@ they enter my heart and make my life melt:
 
 + हे प्रभो ! बुद्धरूपी कपटी वेष धारण कर त्रिपुर में प्रवेश करने की रीति, पश्चात् असुरों के साथ एकरस हो उन की वैदिकी श्रद्धा को मिटाकर उन के नाश का उपाय करना, गंगाधर रुद्र को अपने से अभिन्नरूप में प्रदर्शित करना - इत्यादि आप की चेष्टायें, मेरे अन्तःकरण में प्रवेश कर, मेरी आत्मा को पिघाल कर विनष्ट कर रही हैं ॥ ४ ॥
 
-</details>
 </details>
 </details>
 
@@ -158,5 +188,15 @@ they enter my heart and make my life melt:
 हरिवंसत्तिले विष्णु पर्वत्तिले षट्पुर विरुत्तान्दमॊऩ्ऱुण्डु। अदावदु - त्रिबुरसम्हारमाऩवुडऩ् अङ्गे मिगुन्द असुरर्गळ् मीण्डुम् तवम् पुरिन्दु तिसैमुगऩिऩ् अरुळाल् षट्पुरमॆऩ्बदैप् पॆऱ्ऱु ऎल्लोरैयुम् वदैत्तु वन्दऩर्। पारिजादत्तै अबहरित्तदऱ्कागक् कण्णबिराऩुक्कुम् इन्दिरऩुक्कुम् पारियात्रम् ऎऩ्गिऱ पर्वदत्तिले पोर् नडन्द पोदु अम्मलैक्कु अऩुक्रहम् सॆय्दु, कङ्गैयै त्याऩम् सॆय्दु वरुवित्त अत्तीर्त्तम् कॊण्डु पिल्व तळङ्गळाल् परमसिवऩैक् कण्णऩ् आरादित्तु स्तोत्रम् सॆय्य परमसिवऩुम् पिऱगु अङ्गु पिल्वोदगेच्वरऩ् ऎऩ्ऱ पॆयरुडऩ् ताऩ् इरुक्क पोवदागवुम् अङ्गु वन्द कङ्गैक्कु अवन्द्यै यॆऩप् पॆयर् वऴङ्गुमॆऩ्ऱुम् कण्णऩ् पारिजादत्तैक् कैप्पऱ्ऱलागुम् ऎऩ्बदैयुम् अरुगिलुळ्ळ षट्पुरत्तैक् कण्णणे अऴित्तु उलगुक्कु उदव वेण्डुमॆऩ्ऱुम् सॊऩ्ऩदागवुम् अङ्गुच् चॊल्लप् पॆऱ्ऱदु। वसुदेवर् अङ्गे प्रम्मदत्तरैक् कॊण्डु अच्वमेदम् नडत्तियिरुक्क, अप्पोदु परम्मदत्तर् अऩुष्टित्त सत्रयागत्तिल् षट्पुरत्तिलिरुक्कुम् असुरर्गळ् पुगुन्दु अवर् पॆण्गळैत् तङ्गळुक्कागक् केट्क प्रम्मदत्तर् मऱुत्तुविडवे, षट्पुरत्तिऱ् प्रदाऩमायिरुन्द निगुम्बऩ् मुदलाऩ असुरर्गळ् अवरुडैय पॆण्गळ् नूऱ्ऱुवरैक् कॊळ्ळै कॊळ्ळ, अदऩ्मेल् वसुदेवर् मऩदाल् निऩैत्त मात्तिरत्तिले कण्णबिराऩ् "त्वारगैयिऩिऩ्ऱु परत्युम्ऩऩै अऩुप्प, प्रत्युम्ऩऩुम् मायैयाल् कऩ्ऩिगळैक् कऱ्पित्तु असुरर्गळै अवर्गळैक् कॊण्डु पोम्बडि सॆय्दु उण्मैयाऩ कऩ्ऩिगळैत् ताऩ् मीट्टुक् कॊणर्न्दुविड, पिऱगु नारदराल् तूण्डप्पट्ट निगुम्बऩ् प्रम्मदत्तरुडैय यागत्तिऱ्कु अऴैक्कप्पट्टिरुन्द अरसर्गळिल् असुरांसर्गळाऩ जरासन्दऩ्, तन्दवक्रऩ्, सिसुबालऩ्, तुर्योदऩादिगळ्, रुक्मि पोऩ्ऱारैत् तऩक्कु सहायमाक्किक् कॊळ्ळ, पाण्डवर्गळ् निगुम्बऩोडु सेरामल् यदुक्कळुक्कु अऩुगूलराग, कण्णबिराऩ् पलरामऩ् मुदलाऩोरोडु अङ्गुच् चॆऩ्ऱु पिल्वोदगेच्वरऩै वणङ्गि, आगायत्तिले निऩ्ऱु सेऩाबदियायिरुन्दु पादुगाक्क प्रत्युम्ऩऩै एविप् पाण्डवर्गळैयुम् तुणैयाक्कि, ताऩ् षट्पुरगुगैयिऩ् वायिलिल् इरुन्दु कॊण्डु वॆळि वन्द पल्लायिरक्कणक्काण असुरर्गळै वदैत्तुप् पॆरुम्बोर् नडत्त, अप्पोदु प्रत्युम्ऩऩ्, रुक्मि सिसुबाल तुर्योदऩादिगळै पिल्वोदगेच्वरऩिऩ् आज्ञैयैक् कॊण्डु, षट्पुर कुहैयिले पासङ्गळाल् कट्टिप् पुगुवित्तु यादवर्गळै मीट्क सत्रयागम् नऩ्गु नडन्देऱियदॆऩ्ऱुम् पिऱगु निगुम्बऩ् ऎल्लोरैयुम् सेर्त्तुक् कॊण्डु मीण्डुम् पोरुक्कु निऱ्क कण्णऩुम् मऱ्ऱुमॆल्लोरुम् षट्पुरत्तिले पुगुन्दु मूऩ्ऱु सरीरमुडैय 'निगुम्बऩुडैय षट्पुरादीसऩाऩ मूर्त्तियै माळ वैत्तु पिऱगु मऱ्ऱॊरु समयम् पाऩुमदियॆऩ्गिऱ पॆण्णै अवऩ् अबहरित्तदाल् अवळै मीट्कच् चॆऩ्ऱु निगुम्बऩिऩ् मऱ्ऱॊरु मूर्त्तियैयुम् तॊलत्तु अवऩै वदम् सॆय्दरुळिऩावॆऩ्ऱवाऱु।  
 इदिल् षट्पुरत्तिले क्रुष्ण प्रत्युम्नादिगळ् पुगुन्ददु, यागत्तिऱ् कलन्द तुर्योदन जरासन्दादिगळिऩ् उळ्ळत्तै निगुम्बऩैक् कॊण्डु पेदम् सॆय्दु निगुम्बऩुक्कु अऩुगूलमाक्कियदु, नारदरैक् कॊण्डु निगुम्बऩिऩ् मऩत्तैप् पोरुक्कु आक्कियदु, पिल्वोदगेच्वरऩैत् तऩ् करुत्तिऱ्कु इणङ्ग वैत्तु वेऱलामै विळङ्गच् चॆय्ददु ऎऩ्ऱाऱ् पोऩ्ऱवैयॆल्लाम् सर्वान्दर्यामियाऩ कण्णऩिऩ् सॆयलाग आऴ्वाराल् इप् पासुरत्तिल् अऩुसन्दिक्कप्पडलाम्। मऱ्ऱुम् सिल वरलाऱुगळुमाम्। हरिवंसत्तिलेये वज्रनाबऩै वदम् सॆय्य अवऩदु पुरत्तिले कण्णऩिऩ् पिरेरणैयाल् परत्युम्नादिगळ् नडर्गळाग वेषम् कॊण्डु पुगुन्दु अवऩदु पॆण्णै मणन्दु कॊण्डु असुरर्गळै अऴित्त वरलाऱुमॊऩ्ऱु उळ्ळदु। इदु पोलवे, कण्णबिराऩ् रुक्मिणियै अबहरिप्पदऱ्काग पोजबुरम् पुगुन्ददुम् अङ्गे असुरर्गळाऩ सिसुबाल जरासन्दादिगळुक्कु उळ्ळत्तिल् पगैयैप् पॊङ्गच् चॆय्ददुम्, अव्वाऱे अनिरुत्तऩुक्काग पाणासुरऩुडैय पुरम् पुगुन्दु असुरर्गळै वदैत्तु, अवर्गळुक्कु अऩुगूलमायिरुन्द वॆळ्ळ नीर्च्चडैयाऩ् तऩ्ऩोडु पगै कॊण्डु मुदलिल् पोरिल् निऩ्ऱालुम् पिऱगु वेऱलामै विळङ्गच् चॆय्ददुम् ऎल्लाम् इप्पासुरत्तिल् करुदप् पॆऱलाम्। इव्वाऱु उरै सॆय्दाल् मुऩ्ऩुम् पिऩ्ऩुम् कण्णबिराऩ् विषयमागवे पासुरङ्गळ् इरुप्पदाल् इन्नडुप् पासुरमुम् कण्णबिराऩ् विषयमागि मिक्क पॊरुत्तम् पॆऱुम्। ‘असुररोडे सेर्न्दु वैदिग च्रत्तैगळैप् पोक्कि, ऎऩ्ऱदाल् पाट्टिल्, ‘कलन्दसुररै’ इत्यादियिल् पौत्तावदारादिगळ् करुदप्पट्टदागक् कॊण्डालुम्, कळ्ळ वेडत्तैक् कॊण्डु पोय्प् पुरम् पुक्कवाऱुम्’ ऎऩ्बदुम् पुत्त विषयमाग वेण्डुवदॆऩ्? मूऩ्ऱाम् अडिबोल् मुदलडियुम् वेऱु विषयमागलाम् ऎऩवुमाराय्ग। श्री पागवदत्तिल् ७-१०ल् त्रिबुरवरलाऱु इव्वाऱु कूऱप्पॆऱ्ऱदु - असुरर्गळ् तेवर्गळाल् वदैक्कप्पट्टु मयऩॆऩ्ऱ मायावियै अडैक्कलम् अडैन्दऩर्। अवऩ् मूऩ्ऱु पुरङ्गळैच् चॆय्दु कॊडुत्ताऩ्। अवऱ्ऱैक् कॊण्डु असुरर्गळ् ऎल्लोरैयुम् नलिन्दबोदु तेवर्गळिऩ् वेण्डुगोळुक्कु इणङ्गि रुत्रऩ् असुरर्गळै अऴित्तु वन्दबोदु मयऩ् ऒरु किणऱ्ऱिले अम्रुदरसत्तै निरप्पि अऴिन्द असुरर्गळै यॆल्लोरैयुम् अदिल् पोट्टु वन्दाऩ्। अदऩाल् अवर्गळ् मीण्डुम् वज्रसरीरर्गळायिऩर्। अदऩ्मेल् ऎऩ्ऩ सॆय्वदॆऩ्ऱु तेवर्गळ् तिगैत्तिरुक्क विष्णुवाऩवर् ताऩ् ऒरु पसुवागि, पिरमऩैत् तम् कऩ्ऱाक्कि त्रिबुरत्तिले पुगुन्दार्। अङ्गुक् किणऱु उळ्ळ इडम् सॆऩ्ऱु अमुद रसम् मुऴुदुम् उऱिञ्जियरुळिऩार्। असुरर्गळ् पार्त्तिरुन्दुम् पसुविऩ् अऴगिले मोहित्तु उळ्ळम् पेदमुऱ्ऱु वॆऱुमऩे निऩ्ऱुविट्टऩर्। अदऩ् पिऱगु विष्णु तमदु सक्तिगळ् पलवऱ्ऱैक् कॊण्डु, तेर्, कुदिरै, सारदि, विल्, अम्बु मुदलाऩवऱ्ऱै अमैत्तु रुत्रऩैयुम् अऩुक्रहित्तु अवऩैक् कॊण्डु त्रिबुर सम्हारम् सॆय्दरुळिऩार् ऎऩ्ऱवाऱु। इदऩै इप्पाट्टिल् कॊळ्ळलाम्। इप्पोदु पसुवागिप् पुरम् पुगुन्दमै पणिक्कप्पॆऱुम्। अदऩ्मेल् ११-वदु अत्यायत्तिल् वर्णाच्रम तर्मङ्गळैप् पऱ्ऱि तर्मबुत्रर् नारद महर्षियैक् केट्पदाल् कीऴे नारदर् अवरुक्कु असुरर्गळिऩ् वदैगळैक् सॊऩ्ऩविडत्तिलुम् असुरर्गळ् अऴिन्ददॆऩ्बदु तर्मङ्गळै च्रत्तैयुडऩ् सॆय्दु वारामैयाल् ऎऩ्ऱ करुत्तुत् तॆळिवागिऱबडियाल् अदऱ्कु इणङ्ग, ‘कलन्दु असुररै उळ्ळम् पेदम् सॆय्दिट्टु” ऎऩ्ऱु पासुरत्तिलरुळिऩदाग उरैगारर्गळिऩ् करुत्तॆऩलाम्। (४)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति कळ्ळवेड-कृत्रिमवेषवन्नु, कॊण्णु-धरिसि, फोय्- होगि, पुरम्-त्रिपुरवन्नु, पुक्क अम्-प्रवेशिसिद प्रकारवू, अशुररै-राक्षसरन्नु, कलन्नु सेरि (आवरॊडनॆ अन्नरङ्गदल्लि सेरि), उळ्ळम् पेदम्-चित्रभेदवन्नु, शॆय्दिट्टु माडिबिट्टु, उयिर् उण्ण-अवर प्राणवन्नु अपहरिसिद, उपायङ्गळु- उपायगळू, बॆळ्ळनीर् - समृद्धवाद प्रवाहरूपवाद `गङ्गाजलवन्नु, कडॆ यानु-जडॆयल्लि धरिसिद रुद्रनू, निन्निडै निन्न पक्कदल्लि, वेलामै- बेरॆयल्लवॆन्दु तोरुवन्तॆ, विळु निनदु - प्रकाशिसि निन्तुदू, उळ्ळ-नन्न मनस्सिनल्लि उळि कुडैन्नु ऒळगॆ प्रवेशिसि, ऎ उयिरै- नन्न आत्मवस्तुवन्नु, उरुक्कि-नीरागि करगिसि, उण्णु- भक्षिसुत्तिवॆ.
+
+ता॥ नीनु कृत्रिमवेषवन्नु धरिसि त्रिपुरवन्नु प्रवेशिसिद प्रका रवू राक्षसरॊडनॆ सेरि चित्र भेदवन्नुण्टुमाडि अवरन्नॆल्ला कॊन्द उपायगळू, गङ्गाधरनाद रुद्रनू बेरॆयल्लवॆम्बन्तॆ निन्न पक्कदल्ले निन्तिरुवुदू-इवुगळॆल्ला नन्न मनस्सिनल्लि ऒळगॆ प्रवेशिसि, नन्न आत, वस्तुवन्नु नीरागि करगिसि भक्षिसुत्तिवॆ. 
+17 
+620 
+पञ्चम शतक,
 </details>
 </details>

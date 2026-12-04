@@ -36,6 +36,39 @@ before the sages, the learned of all the sastras?
 
 सात्विक स्वभावदवरन्नु हिंसिसुव कंसनन्नु शिक्षिसुवुदक्कागि शाश्वतवू \(नित्यवू\) दिव्यसुन्दरवू आद ज्योतिस्वरूपवन्नु परमपददल्लिरुव हागॆये भूलोकक्कॆ तन्दु अवतरिसिद वेदगळ ऒडॆयनन्नु \(वेदप्रतिपाद्यनन्नु\) कीर्तिसुत्ता बीदिगळल्लॆल्ला नलिदाडवरु \(उत्साहदिन्द उन्मत्तरागि कुणिदाडदवरु\) शास्त्रादिगळन्नु अभ्यासमाडि ज्ञानिगळागिद्दरू सह याव जपमाडुत्तारॆ? अवरु मनुष्यरे? 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+परं  
+साधूनामपि चार्तिसतिकरं कंसं सिकन्नु ज्योतिराद्य मुदारमाविरभवत्तव चापि यत् । वेदानामपि चादि कारणमिदं तं सुवस्सदा  
+ये वीधीषु चर नैव किवु ते प्राज्ञाग्रतो जापका?
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Not all their learning and mumblings dry will make them men,  
+If they dance not in the open streets, love-smitten  
+And sing not the glory of the Lord, by Vedas acclaimed  
+As the foremost, who did in all that supernal splendor descend  
+From the high heavens, to kill Kañcaṉ, the tyrant  
+Who did the soft and pious men torment.
+
+**[Notes](https://www.wisdomlib.org/admin/files/tiruvaymoli/abbyy_macro.php?v=book3#bookmark213)**
+
+\(i\) In the preceding decad the Āḻvār enjoyed the Vibhūtīs collectively, being the Lord’s controlled possessions. But now he differentiates between the Lord’s subjects; he is all praises for those love-drunk and love-smitten possessing enormous God-hunger and God-thirst like himself but condemns unreservedly those who are not charged with such God-love. The Āḻvār has no hesitation in declaring the massive learning and ritualistic, prosaic exercises in mumblings and genuflections, palmed off as prayers by those in the latter category, as wholly futile.
+
+\(ii\) The Lord’s incarnations and the herculean deeds performed by Him during those incarnations, were due to the unpardonable sins committed by Kaṃsa and other demoniac forces, by way of teasing and tormenting the pious and the pure, like Vasudeva and Devakī. Whereas the Lord is least mindful of direct affront thrown at Him, He gets furious when His devotees are offended and He will never exercise His proverbial clemency, in respect of such grievous offenders. Those who comprehend the Lord’s enormous love for His devotees cannot but throw off all their sophistication and conventional formalities and leap about and dance like mad men, in the streets, big and small, singing His great glory. It would be appropriate to mention the following anecdote, in this context.
+
+The king built a cluster of houses for presentation to the poor. He was, however, very much averse to Vaiṣṇavites and so, he flatly declined to hand over one of the houses to Miḷakāḻvāṉ, a Vaiṣṇava, when approached by the latter for the grant. The supplicant, however, wanted to know from the king the grounds on which the grant was negatived.
+
+The king bluntly replied:
+
+“No doubt, you are worthy, in other respects, but as a Vaiṣṇava and a disciple of Śrī Rāmānuja, you stand disqualified.”
+
+So great was Miḷakāḻvāṉ’s love of his religion and his great Preceptor, that he exclaimed: ‘Oh, is that so? I am mighty glad, you recognise me as a Vaiṣṇava although I thought I was not worthy of being called as one.
+
+“So saying, he gathered up his garment, threw it up in the air and danced with joy”.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३०६१ - ०५</summary>
@@ -118,7 +151,7 @@ before the sages, the learned of all the sastras?
 (तिरुमॊऴि ७-४-४) ऎऩ्ऱुम् सॊल्लुगिऱबडिये सिलरैक् कऴित्तुच् चिलरैक् कूट्टिक्कॊळ्ळानिऩ्ऱार्; इङ्गुच् चॆय्ददागिऱदु ऎऩ्? ऎऩ्ऩिल्; – इत्वागारमुम् किडक्कच्चॆय्दे, कीऴ् – उबादेय मॆऩ्ऱु अनुसन्दित्तार्; तदीयत्वागारमे तोऱ्ऱि, आगारान्दरम् तोऱ्ऱादबडियाऩ भागम् पिऱन्दवाऱे। \_इवर्दाम् ऎल्लार्बडिगळुमुडैयरायिऱे इरुप्पदु, मुक्तर्बडियैयुडैयरॆऩ्ऩुमिडम् सॊल्लिऱ्ऱु, कीऴ्त्तिरुवाय्मॊऴियाले; मुमूक्षुक्कळ्बडियै युडैयरॆऩ्ऩुमिडम् सॊल्लिऱ्ऱु, इत्तिरुवाय्मॊऴियाले\_ ऎऩ्ऱु अरुळिच्चॆय्वर्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
 
@@ -179,6 +212,7 @@ before the sages, the learned of all the sastras?
 पूर्व-दशके — तदीयत्वाकारेणैतद्-विभूति-मात्रम् उद्देश्यम् इत्य् अन्वभवत् ; अत्र दशके — अस्यां विभूतौ "अननुसन्दधतां मानुषाणाम् अननुसन्धान-काले सर्वस्मिन् प्रीता भवन्ति" (तिरुच्च॰ ४४) इति "महा-पुरुषस्य नामाभ्यस्यतो महतः कदापि विश्लेषितुं न समर्थः" इति च कांश्चित् परित्यज्य कांश्चित् प्रत्यगृह्णात्, अत्र को वा ऽभिप्रायः ? इति चेत्, अस्मिन्न् आकारे सत्य् अपि, प्रागुपादेयतया अनुसन्दधौ, तदीयत्वाकारस्यैव भाने, आकारान्तर-भानाप्रयोजक-पाकोत्पत्तेः "अयं च सर्वेषां प्रकारान् प्राप्नोति, मुक्त-स्वभाववान्" इति पूर्व-दशकेन प्रतिपादितम् ; "मुमुक्षु-स्वभाववान्" इति प्रतिपाद्यते ऽनेन दशकेनेत्य् अवोचत् ॥ ५ ॥
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
 
@@ -186,7 +220,6 @@ before the sages, the learned of all the sastras?
 
 + साधुजनों को सताने वाले कंस का विनाश करने के लिये, श्रीवैकुण्ठ में विराजमान, सभी कार्य वर्ग का मूल स्रोत जो अप्राकृत दिव्य विग्रह है- उसके साथ ही इस लोक में अवतार लेने वाले, वेद प्रतिपाद्य भगवान का कीर्तन कर, प्रत्येक मार्ग पर क्रम बिना सोत्साह नृत्य न करने वाले लोग, भले ही पढ़कर ज्ञानी बन गये हों. वे क्या जप करेंगे ? क्या वे मनुष्य हो सकते हैं ? ॥ ५ ॥
 
-</details>
 </details>
 </details>
 
@@ -232,5 +265,16 @@ before the sages, the learned of all the sastras?
 ऎऩ् सविप्पार् - सविप्पदु जबिप्पदु। साबमो अऩुक्रहमो सॆय्यमाट्टिलर् ऎऩवुम् उरै ईट्टिल्। अप्पोदु साबमिडुगै पॊरुळाम्। 'इवर्गळ् जबिक्किऱदु ऎऩ्' ऎऩवुम् उरैयुळदु। इवर्गळ् ऎऩ्ऩ जबिक्कुम् मऩिसरो। पगवत् विबवमऴिय अबिसार जबम् सॆय्गिऩ्ऱारो ऎऩ्ऱवाऱुम् करुत्ताम्। तॊडक्कत्तिले ईट्टिल्, 'शिष्टाबिमाऩम् कॊण्डाडि, अऩुष्टाऩ कालङ्गळिल् तिरुनाळ् सेविक्कलागादु ऎऩ्ऱु इरुप्पारैयुम् निन्दित्तु' ऎऩवुळदुम् इप्पाट्टैक् करुदियदाम्। 'ओदि युणर्न्दार्क्कु, 'शीलवृत्तफलं श्रुतम्' ऎऩ्ऱबडि जबात्यऩुष्टाऩम् प्रदाऩम्। अदै विट्टुत् तिरुनाळ् सेविप्पदॆऩ् ऎऩ्ऱु वैत्तुच् चिलर्, अरुगिल् नडक्कुम् महोत्सव सेवैयैयुम् विट्टु अऩुष्टाऩत्तिलिऴिवर्। इवर्गळ् तङ्गळै शिष्टर्गळाग निऩैत्तालुम् उण्मै अदुवऩ्ऱु। अरुगिल् कोयिल् कॊण्डरुळुम् ऎम्बॆरुमाऩुक्कुत् तिरुनाळ् नडक्कुम् पोदु नैमित्तिगत्तै प्रदाऩमाक्कि नित्य कर्मङ्गळैच् चुरुक्कमागवुम् कौण कालत्तिलुम् अऩुष्टिप्पदे प्रामाणिगम्। सर्वगर्मसमारात्यऩाऩवऩुडैय सेवैयाऩदु नित्य कर्मङ्गळुक्काऩ कालम् पोग मिक्क कालङ्गळिलेये प्रदाऩमागुम्, नित्य कर्मङ्गळैक् कुऱैक्कलागादॆऩिऩुम्, नैमित्तिगमाऩ विशेषङ्गळुक्किणङ्ग वगुत्तुक् कॊळ्वदु अवसियमॆऩ्ऱु करुत्ताम्। अदऱ्कागवे ईट्टिल् तिरुनाळ् ऎऩ्ऱदु।  
 मऩिसरे - मऩिसरो। ईऩ मऩिसरिलुम् सेर्क्कप्पड माट्टार्। मऩिदप् पिऱविक्कुप् पलऩ् पॆरुमाऩैप् पेणुदलेयाम्। अह्दिल्लैयागिल् मऩिदरल्लर्। ओदियुणर्वदुम् जबादिगळैच् चॆय्वदुम् ऎम्बॆरुमाऩिऩ् अऩुबवत्तिऱ्कु शेषमाऩवै। प्रदाऩमाऩ अन्दन्द अऩुबवत्तै इऴक्कलागादॆऩ्ऱबडि। (५)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र। शादुशन-साकजनराद देवकी वसुदेवादिगळन्नु, नलियुम्-केशपडिसुव, कण्मनै-कंसनन्नु, शादिप्प दट्टुदण्डिसु 
+पञ्चम दशक. 
+283 
+पदक्कोस्कर, आदि अम् शोदि उरु - प्रधानवागियू अप्राकृत नागियू इरुव दिव्यते बोरूपवन्नु, अब्बु- परम पददल्लि, वैत्तु इट्टु (अदेरीतियल्लि, इद्दु वैत्तु-इल्लियू इडुवन्तॆ, सि -अवतरि सिद, वेदमुद-वेदगळिन्द प्रतिपादिसल्पट्ट अवतार माहात्म वुळ्ळ प्रधानभूतनन्नु, पाडि-सङ्कीर्तनमाडि, वीदिकळ् 
+तॊम् बीदिगळल्लॆल्ला, तुळ्ळादार् आडदॆ इरुववरु, ओदि शास्त्रगळन्नु ओदि, उणर्‌नव‌ मुन्ना - प्राज्ञरागिरुववर सान्निध्यदल्लि, मनिशर् मनुष्यरन्तॆ, र्ऎशविस्सार्-एनु जपमाडबल्लरु ? (अवरु मनुष्यरू अल्ल; अवर जपवू निरर्थकवॆन्दु भाववु.)
+
+ता॥ साधुजन हिंसकनाद कंसनन्नु कॊल्लुवुदक्कागि अवतरिसिद अप्राकृत दिव्यतेजोरूपनाद भगवनु परमपददल्लियू तन्न रूपवन्नु इट्टु इल्लियू अवतरिसि वेदप्रतिपाद्यनागिरुवुदरिन्द इवनन्नु सङ्कीर्तनमाडि बीदिगळल्लॆल्ला नर्तनमाडदॆ इरुववरु शास्त्रज्ञरमुन्दॆ एनु हेळबल्लरु ? (याव जपवन्नु माडबल्लरु ? इवरुगळिन्द एनूप्रयोजनविल्लवॆन्दु भाववु.
 </details>
 </details>

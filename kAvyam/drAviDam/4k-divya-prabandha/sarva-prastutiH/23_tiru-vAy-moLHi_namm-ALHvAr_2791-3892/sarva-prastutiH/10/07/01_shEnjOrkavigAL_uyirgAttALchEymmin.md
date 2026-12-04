@@ -37,6 +37,30 @@ and fill them until there is nothing left there but him.
 
 भगवन्तनन्नु बेरॆ प्रयोजनगळिगागि स्तोत्रमाडदे, अवने बेकॆन्दु स्तोत्र माडुव कविगळे\! निम्म आत्मावन्नु रक्षिसिकॊण्डु, (कवित्ववन्नुमाडि) ऒळ्ळॆय कवितॆगळन्नुरचिसि, अवन सेवॆ यन्नु माडुत्तिरि. तनगॆ सेवॆ माडुववरिगॆ अवरिन्द तडॆयलु साध्यवागुवष्टु, अवनु कष्टवन्नु कॊडुवनु. तिरुमालिरुंशोलै ऎम्ब दिव्यक्षेत्रदल्लि नॆलॆसिरुववनु, तन्न आश्रितरन्नु कष्ट पडिसद वन हागॆतोरिदरू, निजदल्लिकष्टपडिसिये तीरुवनु. “निम्मन्नु उपकरणवन्नागि माडिकॊण्डु निम्मिन्द कवितॆयन्नु हाडिसुवॆनु” ऎन्दवनु अदाव मायदल्लो बन्दु, नन्न देहदल्लू उसिरिन ल्लू प्राणदल्लू सेरिकॊण्डु नन्नन्नु कष्टपडिसुत्तिद्दानॆ. आदरॆ तानु नन्नल्लिरुमदरिन्द तानेनो बहळ हितवागि अनुभविसुत्तिरुवन्तॆ ऎणिसिद्दानॆ. हीगॆ सौशील्यवॆम्ब दॊड्डगुणमळ्ळ अवनन्नु मात्रवे स्तोत्र माडिरि. “ ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+अथ दशमशतके  
+नवमदशकम् ॥ ( शूलू - विशुम्बु )  
+( अर्चिरादिमार्गवर्णनम् ॥ )  
+नारायणस्य जगतां परिपालकस्य  
+भक्तान्मम प्रभुवरस्य विलोक्य मेघाः ।  
+V  
+दशम शतकम् ।  
+गर्जन्ति सूर्यनिनदैः ! स्वकरैस्तरङ्गै-  
+नृत्यन्ति चाब्धय उदेति च सप्तलोकी ||
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Beware, Ye poets, singing songs, sweet and chaste,  
+Better be all attention, as you sing, else you can’t subsist;  
+The Lord in mount Tirumāliruñcōlai is the mysterious One,  
+Who does deceit and stealth practise; unto me He held on,  
+Ostensibly to sing these songs but into my heart and soul  
+Secretly He did dissolve and consumed them all;  
+Thus displacing me, He did attain His stature full.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८४९ - ०१</summary>
@@ -62,7 +86,7 @@ and fill them until there is nothing left there but him.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
 
@@ -96,6 +120,7 @@ and fill them until there is nothing left there but him.
 [^7_1_3_star]: यावन्मयाऽनुभूतं तावत् केनात्मनाऽनुभूतम् ? न केनापीति भावः । 
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
 
@@ -103,7 +128,6 @@ and fill them until there is nothing left there but him.
 
 + हे मधुरवाणी वाले कवियो ! अपने प्राण बचाते हुए दास्यवृत्ति ( काव्यगान ) कीजिये । तिरुमालिरु' शोले (वनाद्रि) क्षेत्र के निवासी वंचक, चोर और महामायावी सर्वेश्वर, आश्चर्य कवि रूप में आकर, समीपस्थ श्रीमहालक्ष्मी - शेष - शेषाशनादि परिकरों से भी छिपकर मेरे देह और आत्मा का एक साथ उपभोग करके स्वयं भी तदाकार बनकर पूर्ण हो गये, अर्थात् कृतकृत्य हो गये । ( एक महान् पुरुष का दीन-हीन मलिन व्यक्ति से निस्संकोच घुल-मिल जाना ही तो शील है, इस गुण का अनुभव कर आल्वार का हृदय द्रवीभूत हो गया है, इसीलिए दूसरों को सावधान कर रहे हैं ) ॥ १ ॥
 
-</details>
 </details>
 </details>
 
@@ -159,5 +183,25 @@ and fill them until there is nothing left there but him.
 इदॆल्लाम् आऴ्वारिऩ् समत्कारमाऩ सॊल्लागुम्। इदऩ् करुत्तॆऩ्ऩ ऎऩिल्- लोगोबगारमागक् कविबाडुगिऱदु कारणमाग ऎऩ्ऩिडमुम् ऎऩ् उडलिलुम् अबिमाऩम् वरुवदु ऒरुवाऱु कूडुमाऩालुम् उयिर् उय्यवेण्डु मॆऩ्ऱ मुक्किय नोक्कुक्कु माऱाग इन्द अबिमाऩत्तै नीडिक्कलागादु। नीङ्गळ् अबिमाऩम् वैक्किऱीर्गळॆऩ्ऱाल् अदऱ्कु अवऩे कारणमाऩ पडियाले अवऩे वैक्किऱाऩॆऩ्ऱे तेऱुम्। इऩि उङ्गळ् मेल् पऴियै वैक्कामल् अवऩैये पऴिक्कुप् पात्तिरमाक्क वेण्डुम्। सौसील्यादि कुणङ्गळ् तोऱ्ऱ विरुक्कुम् इव्वुलगिले अवऩोडु मन्दरागवे पऴगिक् कॊण्डु पसिदागङ्गळुक्कुम् आळागि ऎव्वळवुनाळ् इरुप्पदु। उबयविबूदि नादऩाऩ अवऩैप् पूरणमाग अऩुबविप्पदॆऩ्ऱ परत्वाऩुबवम् पॆऱ वेण्डावो। अवऩ् सौसील्यादि कळाले निऱैगिऱाऩॆऩ्बदु निऱ्क नाम् निऱैवदु अवऩैप्पोल् पूर्णाऩुबवम् पॆऱ्ऱ पिऱगे। अन् निलैमैयिल् नम्मैक् कण्डु अवऩुक्कु वरुम् निऱैवे नऩ् निऱैवु। आगवे आयुळिऩ् मुडिवुदाऩे वरुम्बोदु, नऩ्मैये इदु ऎऩ्ऱु निऩैक्क वेण्डुम्। इदु ऎऩ् उयिरैक्काप्पदु, उङ्गळ् उयिरैक् काप्पदु ऎऩ्बदु मट्टुमऩ्ऱि अवऩुयिरैयुम् काप्पदागुम्। ऎल्लोरुक्कुम् उयिराऩ अवऩुक्कु असादारणमाऩ तर्मम् सेषित्वम्। अदु निलैक्कुम्बडियाऩ विवेगम् नमक्कुप् परमबदत्तिले यागुम्। इङ्गे माऱुम्। अदु निऱ्कादबोदु आट्चॆय्व तिलुम् कुऱैवुण्डाम्। आगैयाल् वासिग कैङ्गर्यत्तै अदऱ्कु विरोदम् वारादबडि अळवुबडुत्तिक्कॊळ्ळवेण्डुम्। तेहादिगळिल् पऱ्ऱैयऱ विड वेण्डुम् ऎऩ्ऱवाऱु।  
 उयिर्गात्ताट् चॆय्म्मिऩ्। इङ्गे ईडु -'आऴङ्गालिलेयिऴिन्दु अमिऴ्वार् अव्विडत्ते कॊण्डैक्कोल् काट्टु माबोले' ऎऩ्ऱु सिऱ्ऱाळ्गॊण्डाऩ् सॊल्लुवराम् (कॊण्डैक्कोलावदु-नीरिल् मेडुबळ्ळङ्गळुक्कु अडैयाळमाग नडुगिऱ कोल् ऎऩ्बदु) इङ्गे उडैयवर्, "इऩ्ऩारुयिरॆऩ्ऩामैयाले अवऩुयिरैक्कात्ताट् चॆय्युङ्गोळ्" ऎऩ्ऱरुळिच्चॆय्वर् ऎऩ्ऱवाऱु। मालिरुञ् जोलै ऎऩ्बदऱ्कु-माल् इरु ऎऩ्ऱ इरण्डु सॊल्लुम् पॆरिय ऎऩ्ऱु पॊरुळ् पॆरुमागैयाल्—अडर्न्द नीण्ड विस्तारमाऩ मिगप् पॆरिय पॊऴिल् उडैय इडमॆऩ्ऱदु पॊरुळ्। पदवुरैयिलेये मऱ्ऱ विरिवु।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र! वर्क – वञ्चिसुव चोरनाद, मामार्य-महा मायाचेष्टितनु, मायक्क वियाम् कृत्रिम कवित्ववुळ्ळवनागि, वन्नु - नम्म समीपक्कॆ बन्दु, ऎ नॆट्टु उळ्ळुव – नन्न मनस्सि नॊळगू, उयिर् उळ्ळुव आत्मवस्तुविनॊळगू, कलन्नु ऒन्दागि सेरि, निनार् - पक्कदल्लि निन्तिरुव श्रीदेवि प्रकृतिगळू, अतिया वण्णम् वण्ण - तिळियदन्तॆ, अवै ऎ नॆट्टु उयिरुम् - आ नन्न मनस्सन्नू आत्मवस्तुवन्नू, उण्णु-भक्षिसि, ताने आकि-ताने भोक्ता वागि अलभ्यवाद फलवम्पडॆदु, निर्णा - पूर्णनादनु. शॆम शोल्-रम्यवाद सूक्तिगळिन्द, कविकाळ्-कवित्ववं माडबल्लवराद नीवु, उयिकात्तु ~ निम्म प्राणवन्नु रक्षिसिकॊण्डु, तिरुमालिरुं शोलै-श्रीवनादियन्नु, आ४र्चॆ-सेविसिरि. 
+-570
+
+ता॥ वञ्चकनाद चोरनागियू मायाचेष्टितनागियू कृत्रिम कवित्ववुळ्ळवनागियू नन्न सविापक्कॆ बन्दु नन्न मनस्सि नॊळगू आत्मवस्तुविनॊळगू ऒन्दागि सेरि श्रीदेवि भूदेविगळिगू तिळियदन्तॆ नन्न मनस्सन्नू आत्मवस्तुवन्नू भक्षिसि, ताने अलभ्यवाद फलवन्नू पडॆदु भगवननु परिपूर्णनादनु रम्यवाद कवित्ववं माडबल्लवराद नीवु निम्म प्राणवन्नु रक्षिसिकॊण्डु तिरुमालि रुं शोलैमलैयॆम्ब श्रीवनगिरि यन्नु सेविसिरि.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) *Poets, sweet and chaste*: Poets composing songs in elegant diction, abounding in choice words, pregnant with meaning, are said to be sweet and if they also happen to be selfless singers of the Lord’s glory, they are chaste indeed. This combined appellation would, however, cover only a few poets of the eminence of the first three Āḻvārs (Poikai, Pēy and Pūtattāḻvār). the super poets, thrilling with spiritual joy and throbbing with God-love. To this exalted band of poets, the Āḻvār utters the warning, as in this song. Their very existence will be imperilled if they ever trod upon the plank of the Lord’s ‘Saulabhya’, simplicity galore, which will choke them down, in admiration, even to the point of losing themselves altogether. Evidently, the artist has to make sure of his existence, first and foremost, so that his art can flourish. When the art takes the form of service unto the Lord (Vācika Kaiṅkarya), it is but appropriate that the Āḻvār warns the artists in question against the danger lurking in the field. If they are to ensure steady and unremitting service unto the Lord, they should not go anywhere near the Lord’s enthralling traits of simplicity, easy accessibility and tender solicitude, which had rendered the Āḻvār insensate thrice, the period of suspended animation lasting as long as six months on each such occasion. The Āḻvār is thus planting the danger signal, in the vulnerable spot, for the guidance of the fellow-poets of his ilk.
+
+Śrī Rāmānuja would have it, in this context, that the person to be saved is not the fellow-artist but the Lord Himself. When the Lord, in His unbounded love for the Jñāni’s physical frame, pounces upon him, if the  
+Jñāni went on repelling His advances, surely, he may have to lose the Lord altogether. Actually, the Āḻvār reverently called the Lord’s attention to His trait of subserving the devotees (āśṛtapāratantarya) and, in the exercise thereof, He was made to desist from His ravishing love for the devotee’s body, frail and foul. Thus inhibited from the pursuit of His natural inclination, the Lord stood aloof from the Āḻvār who, however, got completely lost in rapturous meditation on the Lord’s remarkable docility in heeding his humble request. The Āḻvār, therefore, warns the fellowartists not to fare likewise and lose the Lord in the manner he did, but conform to His wishes and place no obstruction in His path and thus preserve Him.
+
+\(ii\) When the Lord initially entered the Āḻvār’s heart, the latter was made to feel that He did so only to establish His supremacy over him. But then, He played His stealthy pranks by reversing the natural order of things and displaying the riotous love of the ardent lover. The pity of it is that the Āḻvār fell into His trap, notwithstanding the prior knowledge he had of the Lord, in this respect. Well, therein lies the Lord’s mystery to which all of us cannot but succumb. All that the Lord applied for, at the outset, was a little space in the heartregion of the Āḻvār, so as to produce from there songs of rare excellence and the Āḻvār readily responded to the Lord’s request, as he was himself wanting to sing such songs. But what happened! He who wanted just that space for the tip of His little finger to enter, got His head penetrated as well. Is this not stealth, pure and simple? What else is it but deceit, on His part?
+
+[Oh, what a pity! there is such a miserable dearth of interest for these priceless gems of thought, imbedded in the Āḻvār’s glorious hymns, as unfolded by our great Ācāryas. There are hardly a few who would come forward to delve deep into this vast treasure of Divine Love and it is only to be hoped that, with the publication of the present glossary, their numbers would swell much beyond all expectations].
 </details>
 </details>

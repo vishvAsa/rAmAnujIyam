@@ -31,6 +31,14 @@ even if they suffer in their lives because of their bad karma:
 
 तिरुवॆङ्कटगिरियल्लि नॆलसिरुव सर्वेश्वरनिगॆ नमः ऎन्नुवुदाद कर्तव्यवाद अदन्नु वहिसिकॊण्डवरिगॆ क्रूरवाद ऋणगळु, देहसम्बन्धवाद पापकर्मगळु ऎल्लवू तमतमगॆ तक्कन्तॆ ऒळ्ळॆयदन्ने माडुत्तवॆ. 
 </details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Inclination for selfless service into Vēṅkaṭattuṟaivār (He that dwells in Vēṅkaṭam),  
+Shall our past sins burn down as well as those yet to come;  
+(With the dawn of favour thus conferred)  
+The devout shall in such wholesome service persevere.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३०४० - ०६</summary>
@@ -99,7 +107,7 @@ even if they suffer in their lives because of their bad karma:
 मुगङ्गाट्टुवित्तुक् कॊळ्ळुगैक्कागक् कालैप् पिडिप्पदु कोलैत् तॊडुप्पदागा निऱ्क, अवऩ् वन्दु मुगङ्गाट्टिऩवाऱे, ‘उऩक्कु अम्बु तॊडुत्तोम्’ ऎऩ्ऩ लज्जित्तु, ‘उऩ् विरोदिगळैच् चॊल्लु, नाम् इत्तैविड’ ऎऩ्ऱारिऱे। (ताङ्गळ् इत्यादि) – इदुदाऩ्, प२ल पो४क्तावाऩवऩुक्कु उत्तेस्यत्तोबादि प्रार्थित्तुप् पॆऱवेण्डियिरुक्कुमो? ऎऩ्ऩिल्, ‘अदुवेण्डा; ताङ्गळ् तङ्गळुक्कु नऩ्ऱाऩ कैङ्कर्यत्तैप् पण्णानिऱ्क अमैयुम्; इव्विरोदि तऩ्ऩडैये पोम्’ ऎऩ्गिऱार्। ‘ताङ्गळ् तङ्गळुक्कु नऩ्ऱाऩ प्रदिबन्नत्तैच् चॆय्य अमैयुम्’ ऎऩ्ऩवॊण्णादिऱे, \_वऴुविला अडिमै सॆय्य वेण्डुम् नाम्\_ ऎऩ्गिऱ अदिगारियैक् कुऱित्तुच् चॊल्लुगैयाले। अदिगारि वैलक्षण्यमुम् त्रुत्ति वैलक्षण्यमुम् तोऩ्ऱुम्बडि ‘ताङ्गळ् तङ्गट्कु’ ऎऩ्ऱु इङ्ङऩे ऊऩ्ऱिच् चॊल्लुमाम् अनन्दाऴ्वाऩ्। (ताङ्गळ्) इतर विषयङ्गळिल् विरक्तराय्क् कैङ्कर्य रुचियुडैयरा यिरुक्कुमवर्गळ् (तङ्गट्कु) इप्पडिप्पट्ट रुचियुडैयरायिरुक्किऱ तङ्गळुक्कु। (नल्लऩवे सॆय्वार्) तङ्गळ् स्वरूपत्तोडु सेर्न्द कैङ्कर्यत्तैये पण्णुवार्। ‘ताङ्गळ् तङ्गट्कु नल्लऩवे सॆय्वार्’ ऎऩ्गिऱदु – ‘इवर्गळै ऎङ्ङऩेयाग निऩैत्तु?’ ऎऩ्ऩिल्, – (वेङ्गडत्तु इत्यादि) ‘वेङ्गडत् तुऱैवार्क्कु’ – सदुर्त्तियिऩ् अर्थञ् जॊल्लुगिऱदु; ‘नमः’ – ‘ऎऩक्कु अऩ्ऱु, अवऩुक्कु’ ऎऩ्ऱबडि। (ऎऩ्ऩल्), ‘इदुदाऩ् नॆञ्जिलुण्डागवुम् वेण्डा; उक्तिमात्रमे अमैयुम्।’ ‘इदुदाऩ् अल्बमागिलुम् इवऩ्दऩक्कु अरुमैयायिरुक्कुमो?’ ऎऩ्ऩिल्, आम् – सुशगम्। ‘ऎळिदु’ ऎऩ्ऩा स्वरूपत्तोडे सेराददायिरुक्कुमो? ऎऩ्ऩिल्, (कडमै) प्राप्तम्। (अदु सुमन्दार्गट्के) पॆऱुगिऱबेऱ्ऱिऩ् कऩत्तैयुम्, इवऩुडैय नेर्त्तियिल् अल्बदैयैयुम् पार्त्तु, ‘इप्पेऱ्ऱुक्कु इवऩ् इम्मलैयैच् चुमवाऩो?’ ऎऩ्बारैप्पोले। ‘अदु सुमन्दार्गट्कु’ ऎऩ्ऱु तम् करुत्ताले सॊल्लिऱ्ऱागवुमाम्। पॆऱुगिऱबेऱ्ऱिऩ् कऩत्तैयुम् भगवत् कृपैयैयुम् अऱिन्दिरुक्किऱ इवर्गरुत्ताले सॊल्लिऱ्ऱादल्। इवऩ् पक्कलुळ्ळत्तैक् कऩक्कनिऩैत्तिरुक्कुम् अवऩ् करुत्ताले सॊल्लिऱ्ऱादल्; \* पूयिष्ट्टाम्\* ऎऩ्ऱिऱे अवऩ् इरुप्पदु; त्रौबदि तिरुनामञ् जॊल्ल \_कोविन्दा\_ ऎऩ्ऱवाऱे, \_नम् पेरैच् चॊऩ्ऩाळ्\_ ऎऩ्ऱु तिरुवुळ्ळम् पुण्बट्टिरुक्कुमवऩिऱे। \*कृष्णा माम् तूरवासिनम्\*। अवळैक् कॊण्डाड, तऩ्ऩै निन्दिया, त्यसनप् पट्टाऩिऱे। अप्पोदु सदस्सिल् पिऱन्द परिबवम् परिह्रुदमागच् चॆय्देयुम्, ‘नम् पेरैच् चॊल्लिक् कूप्पिट्टवळुक्कु आऱ्ऱामैयिले मुगङ् गाट्टप् पॆऱ्ऱिलोम्’ ऎऩ्ऱु उळ्ळदऩैयुम् इऴवुबट्टिरुन्दाऩिऱे। \_नम्बेर् तऩ्गारियञ् जॆय्ददत्तऩै पोक्कि, नाम् इवळुक्कु ऒऩ्ऱुम् सॆय्दिलोमिऱे’ ऎऩ्ऱु इरुन्दाऩ्। असङ्गदमाग इरण्डु सप्तत्तैच् चेर्त्तुच् चॊल्ल, अदु विषहरणत्तुक्कु उडलागा निऩ्ऱदिऱे-सप्त सक्तियाले; अत्वोबादियुम् पोरामैयिल्लैयिऱे तिरुनामम्। (वेङ्गडत्तुऱैवार्क्कु नमवॆऩ्ऩलाम् कडमैयदु सुमन्दार्गट्कु; कडङ्गळ् मॆय्म् मेल् विऩैमुऱ्ऱवुम् वेम्; मॆय्; आगैयाल्, ताङ्गळ् तङ्गट्कु नल्लऩवे सॆय्वार्)।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
 
@@ -124,6 +132,7 @@ even if they suffer in their lives because of their bad karma:
 [^3_6_3]: गोविन्द इति यदाक्रन्दत् कृष्णा मां दूरवासिनम् ।  ऋणं प्रवृद्धमिव मे हृदयान् नापसर्पति ॥  
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
 
@@ -132,7 +141,6 @@ even if they suffer in their lives because of their bad karma:
 + 'श्रीवेंकटाचल वासी के लिये नमस्कार है' इस वचनरूपी स्वल्प और स्वरूपानुरूप भार को वहन करने वालों के, तीन ऋण (देव, ऋषि और पितृऋण) तथा शरीर सम्बन्ध के कारण होने वाले समस्त पाप, नष्ट हो जायेंगे; यह ध्रुव सत्य है । पश्चात् वे लोग स्वतः,
 अपने स्वरूपानुरूप कैंकर्य ही करेंगे ॥ ६ ॥
 
-</details>
 </details>
 </details>
 
@@ -182,5 +190,27 @@ even if they suffer in their lives because of their bad karma:
 ईट्टिल्, 'कोविन्देदि' ऎऩ्ऱु सञ्जयरिडम् पेरै मट्टुमॆडुत्तुक् कण्णऩ् अरुळ्वदैक् कणिसित्तु, परिबवम् पोऩदु पेरिऩ् पलऩॆऩ्ऱुम्, 'क्वासि' ऎऩ्ऱु अवळ् सॊऩ्ऩदैक् कण्णऩ्, 'तूरवासिनम्' ऎऩ्ऱु अऩुवदिप्पदाल् मुगङ्गाट्टामैक्कुक् कुऱैबडुगिऱदागवुम् सॊऩ्ऩदॆऩ्ग। उण्मैयिल् अवळ् शरणागदि सॆय्दिरुन्दालुम् अप्पोदु तिरुनामङ्गळै ऎडुत्तु अवळ् अऴैत्तिरुन्दालुम्, 'ऒरु तिरुनामत्तै सॊऩ्ऩदऱ्के मुऴुप् पलऩळिक्क माळामलिरुक्क नाऩ् ऎल्लावऱ्ऱिऱ्कुम् ऎङ्गे तगुमाऱु सॆय्वदु? इदु अडैक्क माळाद वट्टियेऱुम् कडऩ्' ऎऩ्ऱु कण्णऩ् तऩक्कुळ्ळ वात्सल्यत्तिऩाले वर्णिक्किऱाऩॆऩ्ग। अऩ्ऱि, अरुगिलुळ्ळारै ऎल्लाम् विट्टु, वॆगु तूरत्तिलिरुप्पवऩैक् कदऱिक् कूप्पीडिट्टऩळे, मॆदुवाग नाम कीर्त्तनादिगळे पोदुमायिरुक्क, तुर्योदनादिगळुम् ऎऩ् मेऩ्मैयै नऩ्गु अऱियुमाऱु ऎल्लोर् सॆवियिलुम् पडुम्बडि कदऱिऩाळे। अक् कदऱलाल् एऱ्पट्ट उबगारत्तिऱ्कु नाऩ् ऎऩ्ऩ कैम्माऱु सॆय्वेऩ्। नाऩ् ऎव्वळवु तूरत्तिल् इरुन्दुम् ऎल्लाम् अळिक्कक् कूडियवऩायिरुक्क, ऎऩ्ऩै, 'क्वासि' ऎऩ्ऱऩळे। ऎऩदु उळ्ळत्तै अऱिय ऎऩ् मुगत्तैक् काण वेण्डुमॆऩ्ऱु करुदिऩाळ् पोलुम्। ऒरु स्त्रीयै नडुसबैयिल् निऱुत्ति इव्वाऱु परिबविप्पदॆऩ्बदु यारावदु सॆय्वरा। अप्पडियिरुक्क राज स्त्रीयै, इराणियाग विरुन्दवळै इङ्ङऩ् अवमदिप्पदु नी अवदरित्तुप् पुवियिल् विळङ्गुम् कालत्तिलेये नडप्पदॆऩ्ऱाल् ऎप्पडि लोगक्षेमम् नडक्कुमॆऩ्ऱुम् निऩैत्तऩळ् पोलुम्। आगैयाल् नाऩ् ऎऩ्ऩ सॆय्दालुम् पोदादॆऩ्ऱवाऱुम् करुदिऩदाम्। अदिग विरिवुक्कु इदु इडमऩ्ऱु।  
 इप्पडि इप्पाट्टिऩाल् अवऩडिमैक्कुच् चॆय्यवेण्डुम् उबायत्तै उबदेसित्तरुळिऩार्। (६)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति वेदत्तु उवर कुश्री वेङ्कटाद्रियल्लि नित्यवास माडुव स्वामिगॆ तक्कन्तॆ नमोवॆन्नलाम् - नमोनाचकवाद, अदु कडमॆ - आ उक्षिरूपवाद व्यापारवन्नु, सुमार्‌गळु तम्म शिरस्सिनल्लि धरिसिदवरिगॆ, कड रणरूपवाद पूर्वार्जित पाप गळू, मेल् एनै-उत्तराघगळू कूड, मुखवुम् वेम् - सम260 
+तृतीय शतक. 
+ग्रवागि दग्धवागुवुवु; मॆट्-इदु सत्य. तावुगळु, तज्ञळ्ळु-तम्म स्वरूपक्कॆ, नल्लनवे भववन्नॆ, शॆ‍वार् - माडुवरु.
+
+ता ळ - (आश्रितराद भोग्यवाद भगवदनु 
+श्रीवेद्रिसतिये नम इत्यपिनं मन्वं च जप्यमिह बिभ्रति ये महाः । तॆ- षामृणानि सकलानि हतासि हि स्टु पापानि चेति किल ते७त्र विशान्ता ॥ 
+ता॥ श्री वेङ्कटाद्रिनाथनिगॆ नमस्कारवॆम्ब (श्री वेङ्कटाद्रिपत येनमः-ऎम्ब उक्तियन्नु (मवन्नु) तम्म शिरस्सिनल्लि धरिसुवन्तह महनीयरिगॆ सकलविधवाद ( ऋणरूपवाद ) पूर्व पापगळू, उत्तराघगळू दग्धवागि नष्टवागुवु; इदु यथार्थवु, आश्रितराद अन्नह भक्तरु तम्म स्वरूपक्कॆ अनुगुणवाद भगवदनुभववन्नॆ माडि शुद्धवृत्तरागुवरु.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) This song is the sequel to the first song of this decad where mention was made of rendering every kind of service to the Lord at Tiruvēṅkaṭam, without break or blemish. Asked how it would at all be possible to render such service, when the sins operate as serious impediments, the Āḻvār clarifies that the mere contemplation of service unto the Lord will root out all sins committed so far as well as those likely to rear up their ugly heads in the days to come, by reason of our material contacts and ensure unremitting service, in a wholesome spirit. But then, it might be asked how the accumulated heaps of sins of ages could be destroyed by a simple gesture, as above. Śrī Bhaṭṭārya set at naught this doubt through the following illustration:
+
+Śrī Rāma sought the help of the king of the ocean to bund the sea and cross over to Laṅkā, lying prostrate in front of the ocean, for full three days, with due austerity. When the king of the ocean failed to present himself, Śrī Rāma got enraged and was about to drive a shaft into the bosom of the ocean, threatening to dry it up. Struck with terror, the king of the ocean appeared instantly and made his obeisance. The king of the ocean having thus capituaḻated and come to terms, Śrī Rāma was pacified. He not only generously pardoned the king but made the extraordinary gesture of asking him to indicate where his enemies were, so that the bow lifted against him could vent its fury on his enemies. Śrī Rāma’s bow was never lifted in vain, and the arrow sped in the direction of the target, pointed out by the king of the ocean, to vanquish his enemies.
+
+In ‘Viṣṇu Sahasranāma’, there are, *inter alia*, two names of the Lord, viz., ‘Stavya [*stavyaḥ*]’ and ‘Stavapriya [*stavapriyaḥ*]’. The first means that the Lord is praiseworthy and each one of His several attributes would faithfully depict the Lord. ‘Stavapriyaḥ’ means one, who is pleased with the praise showered on Him, in any form or language, correctly worded or not. And so, with all our limitations, even the feeble praise from our feeble tongues endears us to the Lord, Who overlooks all our faults and sins and regards us, in an ample measure.
+
+\(ii\) Would it be necessary to do hard labour to get rid of our Sins? Not at all; all that is needed is loving service, rendered disinterestedly, befitting one’s station in life and conforming to one’s essential nature (svarūpa). Even the simple word ‘namaḥ’ (I don’t belong to myself but to you), uttered by the devotee, is deemed by the over-generous Lord as very weighty indeed and He cuts out all the sins of the devotee and puts him on the path of unremitting Divine Service.
 </details>
 </details>

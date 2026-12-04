@@ -31,6 +31,20 @@ ruling this world while both give happiness to all?
 
 हिन्दिन हत्तु पद्यगळल्लि आऴ्वाररु, “ई पद्यगळु सुन्दरवागि हॊरहॊम्मलु स्वामिये तन्नल्लि अन्तर्यामियागि निन्तु बरॆसिद्दे कारण.” ऎन्दु नम्ररागि हेळिद्दारॆ. मुन्दिन ईहत्तु पद्यगळल्लि आऴ्वाररु मलयाळ अन्दरॆकेरळ नाडिनल्लिरुव तिरुवाऱन् विळै अन्दरॆ नदीमातृका ऎन्दू करॆयल्पडुव ग्रामदल्लिरुव स्वामिय पादारविन्दद बळि इद्दु तम्म जीवनवन्नु कळॆय बयसुत्तारॆ.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+आनन्दामृतभोगसक्तहृदयौ पद्मा च विष्णु स्स्वयं  
+लोकान् सप्त च सन्नियोज्य च मुदे दास्ये स्वकीये सदा । आनन्दाश्रयनित्यवाससहिते तौ श्रीनदीमातृक - मामे सन्निहितौ हि ! तत्र च मुदा किंवाऽञ्जलिं कुर्म हे ? ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Will the good days draw near when I can lovingly go round,  
+Tiruvāṟaṉviḷai which fine gardens surround,  
+And worship my Sire who happily rules all the worlds,  
+And now stays there in the gay company of Lakṣmī, the lotus-born?
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३५५२ - ०१</summary>
@@ -62,7 +76,7 @@ ruling this world while both give happiness to all?
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
 
@@ -83,12 +97,12 @@ ruling this world while both give happiness to all?
 [^10_1_4]: कामशास्त्रम् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>भावार्थ - तिरुवारन्विलै दिव्यदेश में पहुँच कर प्रसन्नतापूर्वक कैङ्कर्य करने का अवसर मिलेगा क्या ? इस प्रकार का मनोरथ, आल्वार इस गाथा से कर रहे हैं ।
 
 + आनन्द उत्पन्न करने के लिये सुन्दर कमल से [[अवत्तीर्ण|अवतीर्ण]] लक्ष्मीजी के साथ अत्याश्चर्य रूप में सानन्द विराजमान होकर सातों लोकों को आनन्द प्रदान करते हुए उनका परिपालन करने वाले मेरे उपकारक भगवान् का स्नेह पूर्वक नित्य - निवास करने का स्थान रूप, सुन्दर उद्यानों से परिवेष्टित, तिरुवारन् विलै नामक दिव्यदेश में जाकर प्रेमपूर्वक, यथोचित प्रदक्षिणादि करके हाथों से प्रणाम करने के शुभ दिन भी क्या प्राप्त होंगे ? ॥ १ ॥
 
-</details>
 </details>
 </details>
 
@@ -139,5 +153,23 @@ ruling this world while both give happiness to all?
 ==२५/१०/२२  
 २६/१०/२२
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र॥ ऎल्-रम्य रूपवुळ्ळ मल‌ मादरु-पद्मद्भवॆ याद लक्ष्मीदेवियू, तानु-(अवळिगॆ प्राणवल्लभनाद) तानू इन्सम् पयक्क आनन्नवुण्टागुवन्तॆ, इनिदुर्त-भोगरुचियॊडनॆ वीह्मरुन्नु - बिजयमाडिद्दु, इ एउलकै-ई एळु लोकगळन्नू, इन्नषयक्क-आनन्दवुण्टागुवन्तॆ, आळकिन आळुव, ऎळ्पिर्धा नम्म स्वामियु, अन्नु उहु-आशॆपट्टु, अमर्‌न्नु-अत्यादरदॊडनॆ, उकिन - नित्यवासमाडुव अणिपॊल् शू - रम्यवाद उद्यान गळिन्द परिवृतवाद, तिरुवा९विळ्ळॆ-श्री नदीमातृक ग्रामवन्नु, अन्नु उल-प्रीतियॊडनॆ, अमर्‌नु-आश्रयिसि, वलम् शॆट्टु- प्रदक्षिणमाडि, कै तॊम्-अञ्जलिमाडुव, नाळकळु दिनगळू, आकुम् कॊल्-(नमगॆ उण्टागुवुवो ? 
+A
+
+ता॥ लक्ष्मीदेवियू तानू आनन्नदॊडनॆ भोगरुचियिन्द बिजय माडि एळुलोकगळन्नू आळुव स्वामियागिद्दरू रद्योद्यान परिवृतवाद (श्रीनदीमातृ कामवॆम्ब तिरुवा९ळ्ळॆयॆम्ब ग्राम दल्लि प्रीतियॊडनॆ नित्यवासमाडुत्तिरुवुदरिन्द नावु ई ग्रामवन्नु आदरदॊडनॆ आश्रयिसि प्रदक्षिण माडि अम्बलि माडुव दिनगळु ऎन्दिगॆ 
+बरुवुवो - ऎन्दु आसॆपडुत्तारॆ.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The Lord has indeed chosen an enchanting place from where He and His consort could enjoy listening to Tiruvāymoḻi recital by Saint Nammāḻvār. The Āḻvār is eagerly looking forward to his visit to this pilgrim centre.
+
+\(ii\) Happy indeed is the blissful union of the Divine Couple and happy indeed are the subjects who behold this holy conjunction; on seeing the happiness of the subjects, the pleasure of the Divine couple gets enhanced like unto the mother happily watching the babe sucking milk from her breast.
+
+\(iii\) When Śrī Rāma took leave of Queen Kauśalyā while setting out on exile, the venerable mother wished that that very day could also be the day of His return from exile, if at all he had to go. Likewise the Āḻvār pines for quick consummation of his desire to reach this holy centre.
 </details>
 </details>

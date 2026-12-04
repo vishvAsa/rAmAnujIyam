@@ -38,6 +38,23 @@ You are a precious diamond:
 
 जातिमाणिक्यवाद भगवन्तनन्नु कॆन्दावरॆय कण्णुळ्ळवनु ऎन्नलो, हवळदन्तॆ कॆम्पनॆय बायुळ्ळवनु \(तुटियुळ्ळवनु\) ऎन्नलो, सुन्दरवाद प्रकाशिसुव तिरुवडिगळुळ्ळवनु ऎन्नलो, काडिगॆयन्तॆ बण्णवुळ्ळवनु ऎन्नलो, कॆम्पगॆ सुन्दरवाद हॊळपुळ्ळ किरीटवन्नुळ्ळवनु ऎन्नलो, श्रीदेवियन्नू श्रीवत्सवॆम्ब मच्चॆयन्नू उळ्ळ ऎदॆयुळ्ळवनु ऎन्नलो, शङ्खचक्रगळन्नुळ्ळवनु ऎन्नलो? 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+सहस्रगाथारत्नावली ।  
+किं बाऽयं वरपुण्डरीकनयनः ? किं वा प्रवालाधरः ? किं वा रम्यलसत्पदाम्बुजयुगः ? किं नीलवर्णोऽच्युतः । किं वाऽत्युज्ज्वलदिव्यमौलिरुरसि श्रीवत्सचिह्नाङ्कितः ? किं माणिक्यमिदं वदामि विमलं श्रीशङ्खचक्रोज्ज्वलम् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Shall I call the rare blue gem of a Lord,  
+The lotus-eyed or the coral-lipped  
+Or the one with a pair of feet, lovely and bright  
+Or one dark like collyrium or one that sports  
+The crown dazzling red or one on whose chest  
+Are ‘Tiru’ (Lakṣmī) and Maṟu (Śrīvatsa [*śrīvatsam*], the spiral spot)  
+Or one that wields the conch and the discus?
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३०४८ - ०३</summary>
@@ -106,7 +123,7 @@ You are a precious diamond:
 (पङ्गयक्कण्णऩॆऩ्गो) सचेतनरोडु कलप्पदु कण्विऴियेयिऱे। तम्मोडु मुदलुऱवु पण्णिऩ कण्णऴगैच् चॊल्लुगिऱार्। (पवळच्चॆत्वायऩॆऩ्गो) अन्नोक्कुक्कुत् तप्पिऩालुम् तप्पवॊण्णाद मुऱुवलैच् चॊल्लुगिऱदु। (अङ्गदिरडियऩॆऩ्गो) नोक्कुक्कुम् स्मिदत्तुक्कुम् तोऱ्ऱार् विऴुम् निलत्तैच् चॊल्लुगिऱदु। अऴगिय पुगरैयुडैय तिरुवडिगळैयुडैयवऩॆऩ्बेऩो? (अञ्जऩम्) अत्तिरुवडिगळिले विऴुन्दार्क्कु अनुबात्यमाऩ वडिवैच् चॊल्लुगिऱदु। (सॆङ्गदिर् मुडियऩॆऩ्गो) इदु प्राप्तविषयत्तिल् अनुबवमॆऩ्ऩुमिडत्तैक् काट्टित् तरुवदु, शेषित्व प्रकाशगमाऩ तिरुवबिषेगमिऱे। (तिरुमऱुमार्बऩॆऩ्गो) तिरुवबिषेगत्तैक् कण्डाल् स्वातन्त्र्यत्तै अनुसन्दित्तु इऱाय्क्कुमत्तैत् तविर्त्तुत् तरुवदु लक्ष्मीसम्बन्दमिऱे। तिरुवैयुम् मऱुवैयुम् मार्बिलेयुडैयव ऩॆऩ्बेऩो? (सङ्गु इत्यादि) ‘इच्चेर्त्तिक्कु ऎऩ् वरुगिऱदो?’ ऎऩ्ऱु अस्ताने पयशङ्कैबण्णुम् प्रेमान्दरुडैय वयिऱॆरित्तलैत् तविर्प्पदु तित्यायुदङ्गळिऱे; \_वडिवाय् निऩ्वलमार्बिऩिल् वाऴ्गिऩ्ऱ मङ्गैयुम् पल्लाण्डु\_ (तिरुप्पल्लाण्डु-२) ऎऩ्ऩा, \_सुडराऴियुम् पल्लाण्डु\_ (तिरुप्पल्लाण्डु – २) ऎऩ्ऩानिऩ्ऱार्गळिऱे। (सादि इत्यादि) पोलियऩ्ऱिक्के आगरत्तिले पिऱन्दु नऩ्ऱाऩ माणिक्कम्बोले निर्त्दोषमाय् स्वदस् चित्तमाऩ वडिवऴगैयुडैयवऩै।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
 
@@ -123,6 +140,7 @@ You are a precious diamond:
 [^_4_3_1]: स्वतंत्र दर्शयित्वा वशीकरोति ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
 
@@ -130,7 +148,6 @@ You are a precious diamond:
 
 + श्रेष्ठ माणिक्य के सदृश नित्यनिर्दोष दिव्यविग्रहशाली भगवान् को, क्या मैं, कमलनयन कहूँ ? अथवा प्रवाल के समान लाल अधर वाले कहूँ ? या सुन्दर उज्ज्वल चरण वाले कहू ? अथवा अञ्जन के समान श्यामविग्रह कहूँ ? या लाल किरणयुक्त किरीट कहूँ ? अथवा श्रीजी व श्रीवत्स से समलंकृत वक्षवाले कहूँ ? यद्वा शंखचक्रधारी कहूँ ? ॥ ३ ॥
 
-</details>
 </details>
 </details>
 
@@ -166,5 +183,19 @@ You are a precious diamond:
   
 सादि माणिक्कम्। पिऱक्कुम्बोदे सिऱप्पुडऩ् तोऩ्ऱिऩ माणिक्कम्, सादि - इयऱ्कै उयर्वु। तिरुक्कण्णाल् कडाक्षित्तुत् तिरुप्पवळत्तिऩाल् पुऩ् सिरिप्पुडऩ् पेसित् तिरुवडियिल् विऴच् चॆय्दु तिरुमेऩियालणैन्दु, तऩदु तिव्य पूषणङ्गळ्, तऩक्कु इयऱ्कैयिल् अमैन्द तिरु, मऱु, तऩदु तिव्यायुदङ्गळ् ऎऩ्ऱ ऎल्लाम् अऩुबविक्कच् चॆय्गिऱव ऩॆऩ्बेऩा ऎऩ्गिऱार्। तिरुमुडियैक् कण्ड पोदु इवऩे परम शेषि ऎऩ विळङ्गुम्। तिरुवैक् कण्डबोदु अवऩुडऩ् शेषित्वम् इवळुक्कुम् ऎऩ्ऱु तोऩ्ऱुम्; अवऩिडम् पयमऱ्ऱिरुक्कैयुमाम्; तुणिन्दु पणिन्दु पलऩ् पॆऱलुमाम्। सङ्गु सक्करङ्गळै कण्डबोदु काक्कप् पडैयुडऩ् इरुप्पदाल् वेऱॊऩ्ऱु मूलमुम् अबायत्तै निऩैयामैयाम्। (३)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र शादिमाणिक आकरवाद माणिक्यदन्तॆ प्रकाशमान वाद विग्रहवुळ्ळवनन्नु, सण्ण क्कण्णनॆ - पद्माक्षनॆन्दु हेळु वॆनो? पवळच्चॆ व्वायनॆ-हवळदन्तॆ कॆम्पागिरुव बायियुळ्ळव नॆन्दु हेळुवॆनो? अकदिर् अडियनॆन्नो-रम्यवाद कायुळ्ळ पादगळुळ्ळवनॆन्दु हेळुवनो ? अनवण्णनॆन्नो - अनदन्तॆ (काडिगॆयन्तॆ) बण्णवुळ्ळवनॆन्दु हेळुवॆनो ? शॆम् कदिर् मुडिय नॆन्नो- कॆम्पाद प्रभॆयुळ्ळ किरीटवन्नु धरिसिरुववनॆन्दु हेळुवॆनो? तिरु-श्रीवत्सवॆम्ब लक्ष्मीस्थानवाद, मु-चिक्कवुळ्ळ, मार्बनॆन्नो वक्षस्थलवुळ्ळवनॆन्दु हेळुवनो ? शब्द शरत्तनॆन्स् - शङ्खचक्र धारियॆन्दु हेळुवनो?
+
+ता॥ (जगच्छरीरकनाद इवन असाधारण दिव्य विग्रहद वर्णन वं माडुत्तारॆ. माणिक्यवर्णनाद परमात्मनन्नु नानु पद्माक्ष नॆन्नलो, प्रवाळवक्रनॆन्नलो, निलसत्पादयुत्मनॆन्नलो, अन वर्णनॆन्नलो, विलसरीटधारियॆन्नलो, श्रीवत्स वक्षस्थलनॆन्नलो, शङ्खचक्रधारियन्न लो ? (एनॆन्दु वर्णिसलि ?)
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) In the two preceding stanzas, the Āḻvār described the Lord’s universal aspect and now he describes Him, in His own exclusive form. As a matter of fact, the Āḻvār could discern the Lord in both the Universal and Individual forms with the same ease.
+
+\(ii\) It is indeed interesting to study the sequence set out in the above stanza. The Āḻvār begins with the Lord’s lotus-eyes which shed grace on him and befriended him; next in order is the bewitching smile of the Lord which is an even greater attraction than the Lord’s entrancing looks and hence the mention of the coral lips. And now, the Subjects, attracted by the Lord’s lovely looks and captivating smile, seek refuge at His comely feet; the votaries then enjoy the charming complexion of the Lord. The Lord’s crown, indicative of His overlordship, does not, however, scare them off when they behold the Divine Mother, the grand Intercessor on the Lord’s chest. But then, this exquisite conjunction of the Divine couple induces a sense of fear, a growing apprehension in the minds of the devout regarding the safe continuance of this glorious combination but the weapons held by the Lord in His hands, the conch and the discus, dispel this fear and put them at ease.
 </details>
 </details>

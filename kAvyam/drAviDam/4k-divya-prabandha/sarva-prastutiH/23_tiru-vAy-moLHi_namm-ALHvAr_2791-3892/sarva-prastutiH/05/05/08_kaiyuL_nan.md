@@ -38,6 +38,27 @@ his thick long hair and his long arms appear in front of me: I am pitiful:”
 
 ई हॆण्णु तन्न सुन्दरवाद मुखवन्नु तन्न कैगळिन्द मुच्चिकॊळ्ळुत्ताळॆ, कॊरगुत्ताळॆ’ ऎन्दु तायन्दिरु मुनिदिरि. मोड मुच्चिरुव महडि मनॆगळ तिरुक्कूरुङ्गुडिय परमपुरुषनन्नु नानु कण्ड बळिक, अवन कॆन्दावरॆय कण्णू, कटिप्रदेशवू, सण्ण नडुवू, रूपवुळ्ळ देहवू, दट्टवाद, उद्दनाद कूदलन्नु तुम्बिकॊण्डिरुव तोळुगळू पापियाद नन्न मुन्दॆ इरुवुदल्ल\! 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+ह ह ! करोति वक्तममलं शैथिल्यवा यं चेतेवं किल मानु निन्नथ जन द्यापि यूयं वृधा दृष्टा७हं हि कुरङ्ग रम्यनगरीनाथं वकाव य- द्विव्यं लोचनपद्मकेशकटबाह्याद्यं पुरो भाति मे ।
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+You, elders, fret and frown that 1 do dwindle  
+And bury my lovely face into my palms;  
+Having seen the Lord at Tirukkuṟuṅkuṭi with black castles,  
+His eyes like the lotus red, His exquisite form,  
+The waist thin, the abdominal region and the shoulders  
+With the locks playing thereon, stay firm before this sinner.
+
+### Notes
+
+\(i\) Seated inside the hollow of a tamarind tree in the quadrangle of the temple at Kurukūr (Āḻvār Tirunakari), the Saint enjoyed the vision of the Lord, enshrined at Tirukkuṟuṅkuṭi, as set above. Carried away by the splendour of the vision, the Nāyakī was, however, tempted to clasp the Lord of such exquisite charm. Her inability to do so makes her very sad and she, therefore, buries her face in her palms.
+
+\(ii\) The mansions in Tirukkuṟuṅkuṭi have become black either on account of their antiquity or because the dark blue tint of the Lord’s image enshrined there is reflected all around.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३२८४ - ०८</summary>
@@ -72,7 +93,7 @@ his thick long hair and his long arms appear in front of me: I am pitiful:”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
 
@@ -88,6 +109,7 @@ his thick long hair and his long arms appear in front of me: I am pitiful:”
 [^5_8_4]: गज-परीक्षार्थं तस्य पृष्ठतो ऽतिवेगशालिनम् अश्वं धावयन्ति; सो ऽश्वो गजं स्पृशतीव भाति, परन्तु न स्पृशति तद्वत्, आलिङ्गनार्ह इति स्फुरन्न् अपि आलिङ्गितुं न शक्यते ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
 
@@ -96,7 +118,6 @@ his thick long hair and his long arms appear in front of me: I am pitiful:”
 
 + 'यह कुमारी, कर में सुन्दर मुखमण्डल को रखकर शिथिल हो रही है' यह कहती हुई माता, मुझ से कोप कर रही हैं । नीलवर्णयुक्त भवन वाले श्रीकुरंगपुर के श्रीनम्बिनारायण का, द्वारा दर्शन कर लेने के बाद, उन के कमल सदृश नेत्रयुगल, विश्रामस्थल नितम्ब, पतली कमर और दिव्य मंगलविग्रह, सघन लम्बे केश और लम्बी भुजायें- ये सभी, मुझ पापिनी के सामने प्रत्यक्षवत् विराजमान हैं ॥ ८ ॥
 
-</details>
 </details>
 </details>
 
@@ -140,5 +161,10 @@ his thick long hair and his long arms appear in front of me: I am pitiful:”
 नॆञ्जिले तोऩ्ऱुम् पिराऩ् अव्वळवोडु निऱ्कामल् ऎदिरिले तऩ् तिरुमेऩियिऩ् अवयवङ्गळॆल्लाम् तॆळिवागत् तोऩ्ऱुम्बडि सॆय्गिऱाऩे। नाऩ् ऎऩ्ऩ सॆय्वेऩ्। अदऩाल् अवऩ् ऎदिरिल् निऱ्पदाग निऩैत्तु अणैय आवलुऱ्ऱु मुयऩ्ऱु मोसम् पोगिऱेऩ्। अदऩ्मेल् कैयुळ् नऩ्मुगम् वैप्पदुम् नैवदुम् नेरुगिऩ्ऱऩ। इप्पडि पिरिन्दिरुक्कप् पाबम् सॆय्देऩे ऎऩ्ऱु परिदविक्किऱेऩ्। मुऩ्ऩे तोऩ्ऱामलिरुप्पिऩ् इव्वाऱु नाऩुमागेऩ्। उङ्गळुक्कागवे ऎदिरिल् काणामलिरुक्क वेण्डुमॆऩ्ऱे कैयुळ् मुगम् वैक्किऱेऩ्। उङ्गळ् पेच्चुक्कुम् नैगिऱेऩ् ऎऩ्ऱबडि।  
 मैगॊळ्। पऴैमैयाऩ माडङ्गळुक्कु मै निऱम् कूडुम्। पुदियमाडङ्गळुम् अङ्ङऩमागि इव्वूर् माडङ्गळॆल्लाम् मैगॊण्डऩवॆऩ्ऱाल् नम्बियिऩ् तिरुनिऱमॆऩ्ऱु ताऩे कूऱवेण्डुम्। 'शोभयन् दण्डकारण्यं दीप्तेन स्वेन तेजसा' इरामबिराऩ् अरण्यत्तिऩुट् पुगुन्दबोदु मुऴुप्पसुमैगॊण्डदु अदु वॆऩ्ऱाल् अदु पच्चिलैगळालाऩ तागुमो? वऩत्तिऩ् अऴगॊळियुम् वसिक्कुम् महर्षिगळिऩ् वडिवॊळियुम् मऱैन्दु अवऩॊळिये ऎङ्गुम् विञ्जिऱ्ऱे। (८)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+ता॥ इवळु कैयल्लि तन्न मुखवन्नु इट्टु चिन्मा क्यानॆयागि कृशॆयागुत्तिदाळॆ ऎन्दु जननियराद नीवु वृधा नन्न मेलॆ कोप माडुत्तीरि, तिरुक्कुरज्जुडिय नम्बियन्नु नानु कण्डमेलॆ आ स्वामिय कॆन्दावरॆयन्तिरुव कण्णुगळू, रम्यवाद नितम्मवू, सूक्ष्म वाद मध्यवू, दिव्यशरीरवू, दीर्घकेशगळू, निम्म वाद भुजशिरस्सु गळू पापिनियाद नन्न कण्णिनमुन्दॆ निन्तिवॆ. (नानेनु माडलि - ऎन्दु भाववु )
 </details>
 </details>

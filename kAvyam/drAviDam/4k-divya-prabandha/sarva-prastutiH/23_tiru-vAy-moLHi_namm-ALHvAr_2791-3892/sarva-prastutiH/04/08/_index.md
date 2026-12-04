@@ -4,6 +4,14 @@ title = "+०८ एऱाळुमिऱैयोनुम् किशैम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+सौन्दर्यादौ स्वकीये हृदि च खनिकरे पूर्णतायां च कान्तौ  
+सम्यग्ज्ञाने प्रकाशे वलयरशनयोर् वर्ष्मणि स्वस्वरूपे ।  
+स्याद्विष्णोर्यद्युपेक्षा तदिदमखिलमुन्मूलनीयं तदीयैर्  
+इत्यूचे कारिसूनुस् तदुपरि कथयंस्तं शिवाद्याश्रिताङ्गम् ॥ (4-8) 53
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 एवं रुदन् अपि शठारिर् अलब्धकामः  
@@ -26,7 +34,7 @@ title = "+०८ एऱाळुमिऱैयोनुम् किशैम�
 इङ्ङऩऩ्ऱागिल् तेवर्मुऩ्बु पॊय्यराऩार्बट्टदुबडुगिऱेऩ्। “न हि मे जीविदे – नार्थो नैवार्थैर्न स भूषणैः ऐ वचन्द्या राक्षसीमध्ये विना रामम् महारथम्” ऐऐ – प्राणादिगळाल् कार्यमिऩ्ऱिक्केयॊऴिगिऱदॆऩ्, ऎऩ्ऩिल्; इरुक्किऱदु राक्षसिगळ् नडुवे; पिरिगिऱदु पॆरुमाळै; इवऱ्ऱाल् ऎऩ्ऩ प्रयोजनमुण्डु?
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ८</summary>
 
@@ -46,6 +54,7 @@ title = "+०८ एऱाळुमिऱैयोनुम् किशैम�
 [^8_0_4]: भगवदुक्तिः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ८</summary>
 
@@ -53,5 +62,11 @@ title = "+०८ एऱाळुमिऱैयोनुम् किशैम�
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+The Āḻvār’s passionate appeal to the Lord, in the last decad, did not yield the desired result. The Lord didn’t present Himself before the ardent devotee, and the latter, therefore, concluded that he was not in His good books. And, in this context, the Alvar felt that neither he nor his possessions deserved to exist. The very valuable Śāstraic meaning that anything, which hinders Divine Service and does not actively aid and participate in such service, deserves to be eschewed, is imparted in this decad. The Āḻvār is now in the same predicament as that of Sītā during her captivity in Laṅkā. Sītā then exclaimed that her very existence was meaningless, staying so far away from her Lord and not rescued by Him as yet. The sentiments expressed by the Āḻvār in this decad, are fully echoed by Saint Yāmuna, in Śloka 57 of his ‘Stotra Ratna’. The saint swears that he would not tolerate for a moment anything which was outside the domain of His service, be it his body, his very life, the happiness desired by all beings, the Soul and other social relations like wife, children, friends etc., and that he would want all these to get destroyed in a hundred ways, if they proved a hindrance to Divine Service.
+
+Even in this decad, the Āḻvār continues in the feminine state, as is evident from the text of the songs referring to the Nāyakī's bangles, garments, complexion etc. Śrī Āṇṭāḷ is found even more emphatic when she says in ‘Nācciyār Tirumoḻi’ that, if her beloved Lord would not come and embrace her, she would rather pluck out her breasts from their base, and throw them at Him. The breasts, as already explained earlier, signify the emotional upsurge, divine love, too deep for words.
 </details>
 </details>

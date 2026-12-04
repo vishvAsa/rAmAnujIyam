@@ -33,6 +33,25 @@ and they all hid under the mountain and were saved.
 
 इन्नू कृष्णावतारद गुङ्गिनल्ले इद्दारॆ, आऴ्वाररु. “गोवर्धन पर्वतवन्नु बालकनाद श्रीकृष्णनु ऎत्तिहिडिदद्दु ऒन्दु अद्भुतवे सरि. हागॆ ऎत्तिहिडिदाग अदर मेलिद्द मृगगळु हॊरळि, कॆळगॆबिद्दवन्तॆ. बॆट्टवन्नु अवनु ऎत्तिदरभसक्कॆ अदर मेलॆ हरियुत्तिद्द तॊरॆगळू, नदिगळू गट्टि यागि शब्दमाडुत्त प्रवहिसुवन्तॆ, हागॆ ऎत्तिद बॆट्टदडियल्लि गोकुलदल्लिद्द हसुगळु गुम्पु गुम्पा गि बन्दु आश्रयपडॆदवन्तॆ, हीगॆ श्रीकृष्णनु गोवर्धन पर्वतवन्ने तन्न बॆरळिनिन्द ऎत्तिद्दु ऎन्था आश्चर्य\!” ऎन्दु उद्गरिसुत्तारॆ, आऴ्वाररु. निजक्कू गोवर्धन उद्धरणम श्रीकृष्ण माडिद ऒन्दु अद्भुतलीलॆ. ८-१० वर्षद बालक बॆट्टवन्नॆत्ति मळॆयन्नु तडॆद ऎन्दरॆ नम्बलु साध्यवे? आदरू आ लीलॆ नडॆदद्दु निजवे.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+सप्तमशतकम् ।  
+१६७  
+घासोद्यताश्च पशवोऽद्रितलादधस्तात्  
+संरक्षिता निपतिताश्च गिरेर्गजाद्याः । अत्युत्कटाश्च सरितस्तु हरिः प्रवर्षा-  
+चातुं च गोकुलजनान् गिरिधृद्यदाऽऽसीत् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+When (Kṛṣṇa) my Sire, held the umbrella of a mountain  
+And warded off (Indra’s) rain of destruction,  
+The whole of Āyppāṭi, the town fertile, remained under its protection,  
+The grazing cattle just moved aside and carried on,  
+The beasts tumbled as the mount was held upside down  
+And water from tankṣ, full to the brim, came gushing down.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३४९५ - १०</summary>
@@ -58,7 +77,7 @@ and they all hid under the mountain and were saved.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
 
@@ -73,6 +92,7 @@ and they all hid under the mountain and were saved.
 [^87_1]: क्षुधोत्पन्नक्रोधः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
 
@@ -80,7 +100,6 @@ and they all hid under the mountain and were saved.
 
 + महोपकारक भगवान् ने इन्द्रप्रेरित घोर वर्षा से रक्षा करने के लिये जब गोवर्धन पर्वत को ( उल्टा ) उठाया तब उसमें चरने वाली गायें (रोमन्थन करती हुई ) नीचे पहुँच गई तथा मृग आदि पशु भी लुढकते हुए चले गये, पर्वत के झरने, जल से पूर्ण होने से ( जल युक्त घड़े को उलटने के समान) शब्द करते हुए नीचे गिरने लगे । इस प्रकार प्रभु ने समस्त गो-समूह, गोप-गोपीजनों को उस पर्वत के भीतर प्रवेश करा दिया ॥ १० ॥
 
-</details>
 </details>
 </details>
 
@@ -126,5 +145,19 @@ and they all hid under the mountain and were saved.
   
 कोवर्त्तऩ मलैयैक् कविऴ्त्तुक् कुडैयाग एन्दिऩाऩागैयाले माक्कळ् विऴुन्दु पुरण्डऩ। सुऩैनीर्गळ् कोषित्तुक् कॊण्डु सॊरिन्दऩ। इन्निलैयिलुम् मुऴुदिरुवाय्प्पाडि प्राणिगळुम् तङ्गळुडैय सौक्यत्तिऱ्कुच् चिऱिदुम् सिदैविऩ्ऱि विळङ्गिऩ। मलैयिऩिऩ्ऱु कीऴे ताऴ्न्द पुऱ्कळैप् पसुक्कळ् अऩायासमाग मेय्न्दु वन्दऩ। कोबर् कोबिगळ् स्ऩाऩबाऩङ्गळ् सॆय्दु मलैयिऩिऩ्ऱु ताऴ्न्द मरङ्गळिऩ् कऩिगळैप् पऱित्तु उण्बदु, याऩैगळ् पोऩ्ऱऩ पुरण्डु वरुमदै विऩोदमागक् काण्बदॆल्लाम् सॆय्दु कळित्तिरुन्दऩर्। निरैबाडि -- निरैप्पाडि। इऩम् निरै ऎऩ्ऱ सॊऱ्कळुक्कु वॆव्वेऱु पॊरुळाम्। निऱैबाडि ऎऩ्ऱु पाडमागिल् पगरम् इरट्टिक्कामलेयिरुक्कलाम्। मीमिसैयुमिल्लै, तीमऴैगात्तु। इडियुडऩ् सेर्न्द मऴैयॆऩ्ऩलुमाम्। मऴैयैत् तडुत्ताऩे अल्लदु अदऱ्कु मूलगारणमाऩ इन्द्रऩै वदैक्कविल्लै। ताऩागवे अवऩ् कुऱ्ऱमऱिन्दु कुणप्पड वेण्डुमॆऩ्ऱु करुदिऩाऩ्। इव्वळवाल् पलवगैयाऩ विरोदिगळैयुम् वॆऩ्ऱु पडैत्तलिऩ् पलऩाऩ पक्तरक्षणत्तिले पॆरु नोक्कुडैयवऩ् ऎऩ्बदै विळक्किऩार्। (१०)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र॥ मेय्-मेयुत्तिरुव, निरै - पशुगळु, की पुक बॆट्टद कॆळगॆ सेरिकॊळ्ळुवन्तॆयू, मा-आनॆ मुन्ताद बॆट्टद मृगगळु, पुरळ - ( बॆट्टवु तलॆकॆळगॆ आदुदरिन्द) हॊर बीळुवन्तॆयू, शुनैवाय नि- प्रवाहगळ मुखगळल्लॆल्ला तुम्बिद नीर-नीरु, पिळिरि-महा घोषदॊडनॆ, कॊरिय - हरियुवन्तॆयू, इनम्-गुम्पुगुम्पाद, आय्-गो परन्नू, निद्दॆ पशुसङ्घवन्नू उळ्ळ, पाडि - गोकुलवु, अब्-आ पर्वतदकॆळगे, ऒडु छायॆयल्लि निर्भयवागिरुवन्तॆयू, अर्प्प-आपन्निवारकनाद कृष्णनु, तीम-(इन्सनिन्द सृष्टिसल्पट्ट) दुष्टवाद (घोरवाद) मळॆयन्नु, कात्तु-तडॆदु, कुनम्-(गो वर्धन) गिरियन्नू, ऎडुत्ताने-ऎत्तिदनष्टॆ!
+
+ता॥ (गोवर्धनोद्धरणवन्नु वर्णिसुत्तारॆ. मेयुत्तिरुव पशुगळु सुरक्षितवागि पर्वतद कॆळगॆ इरुवन्तॆयू, गजादि वनमृग गळु हॊरळिबीळुवन्तॆयू, गिरिप्रवाहगळु महाघोषदॊडनॆ वर्ष सुवन्तॆयू, गोगोपसङ्घगळॊडनॆ कूडिद गोकुलवॆल्ला आ पर्वतद छायॆयन्नु आश्रयिसि निर्भयवागिरुवन्तॆयू, श्रीकृष्णनु गोवर्धनगिरियन्नु ऎत्ति इन्नू प्रेरितवाद कॆट्ट मळॆयन्नु तडॆदु ऎल्लरन्नू संरक्षिसिदनु. 
+178 
+सप्तम शतक.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+Here is a short and sweet picture, graphic enough, of Lord Kṛṣṇa’s mountain-lifting to protect a whole township and its cattle from the fury of Indra, which visited on them through a heavy down-pour of revengeful rains for a whole week. While the cattle grazed on undisturbed, moving a little down on the mountain slopes, the wild animals, caught unawares, tumbled down, as Śrī Kṛṣṇa held Mount Govardan upside down, like holding an umbrella. Again, the tanks on the mountain slopes, full to the brim, got inverted and the waters discharged therefrom came down with roaring noise, like unto rain-fall from numerous belts, the phenomenon of a multiplicity of rains raised in the process of shielding the township from a single rain visited by the irate Indra. How magnanimous indeed of the Lord to have patiently held aloft a mountain for a whole week and spared Indra, a votary of His (unlike the inimical Asuras), despite the wrong done by him!
 </details>
 </details>

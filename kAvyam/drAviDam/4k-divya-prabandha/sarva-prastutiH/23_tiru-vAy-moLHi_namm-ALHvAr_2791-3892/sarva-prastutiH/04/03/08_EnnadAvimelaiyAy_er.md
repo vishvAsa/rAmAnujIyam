@@ -31,6 +31,19 @@ How can I describe you and tell what your nature is?
 
 नन्न आत्मन मेलॆ \(ऒडॆयनागि\) इरुववने, सुन्दरवाद ऎल्ला लोकगळल्लू पूर्तियागि व्यापिसि, अवुगळल्लिन सकल चराचरवस्तुगळू आगि इरुव ज्योतिर्मयवाद ज्ञानस्वरूपियागिरुववने, निन्नदु नन्न प्राणवू नन्नदु निन्न प्राणवू आगि, ई बगॆय रीतियल्लि इरुववने, निन्नन्नु एनॆन्दु \(हेगॆ\) वर्णिसलि? 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+पीत्वा स्तन्यमहो निहत्य च महामायां तु तां पूतनां चूर्णीकृत्य च तं खलन्तु शकटं निर्मूल्य वृक्षार्जुनौ । वक्त्रं चापि विदार्य हे सखि बकस्या यो जयन् तं पश्येम कदा वयन्तु जननीलज्जावहास्सस्मितम् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+With love intense for my soul, you did, in full, pervade  
+The lovely worlds seven, all things are but your modes;  
+Radiant knowledge personified, you have my soul in you blended  
+And yours in me; how can I express this blending unique indeed?
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३१५२ - ०८</summary>
@@ -93,7 +106,7 @@ How can I describe you and tell what your nature is?
 इऩ्ऩम्, \`इवऩ्स्वरूपम् अवऩिट्ट वऴक्कागक् कूडुमो? ऎऩ्ऱु इदिलेगाणुम् सन्देहिक्कवेण्डुवदु’ ऎऩ्ऱु अरुळिच्चॆय्दार्। (इऩ्ऩवण्णमेनिऩ्ऱाय्) – इप्प्रकारत्तिले निऩ्ऱाय्। (ऎऩ्ऱु उरैक्कवल्लेऩे) – इप्पडिप्पट्ट उऩ्ब्रणयित्वगुणत्तै ऎऩ्ऩाल् पासुरमिट्टुच् चॊल्ललायिरुन्ददो? ऎऩ्गिऱार्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
 
@@ -108,6 +121,7 @@ How can I describe you and tell what your nature is?
 [[P48]]
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
 
@@ -116,7 +130,6 @@ How can I describe you and tell what your nature is?
 
 + मेरी आत्मा में अत्यन्त अनुराग करने वाले, उज्ज्वल सातों लोकों में पूर्णरूप से व्याप्त होकर सर्वशरीरी रूप में अवस्थित, हे ज्योतिर्मय ज्ञानस्वरूप ! मेरी आत्मा आप के लिये और आप की आत्मा मेरे लिये परमभोग्य है; अथवा मेरी आत्मा आप के अधीन और आप की आत्मा मेरे अधीन है । ऐसे आप के प्रणयित्व गुण को क्या मैं शब्दों से वर्णन कर सकता हूँ ? अर्थात् नहीं ॥ ८ ॥
 
-</details>
 </details>
 </details>
 
@@ -160,5 +173,24 @@ How can I describe you and tell what your nature is?
 उऩ्ऩदॆऩ्बदुम् ऎऩ्ऩदॆऩ्बदुम् तऩित्तऩि वाक्यम्।  
 उरैक्क वल्लेऩ्। उरैक्क अल्लेऩ्, अल्लदु उरैक्कवल्लेऩ् ऎऩ्ऱु पिरिक्क। वल्लेऩ् ऎऩ्ऱबोदु ऎदिर् मऱै एगारमिङ्गु; मेऱ्पासुरत्तिल् पोलवल्ल। अऩ्ऱि, वल्लेऩे ऎऩ्बदऱ्कु वल्लेऩो ऎऩवुम् पॊरुळाम्। आळवन्दार् इदऱ्कु व्याख्याऩम् अरुळिच् चॆय्युम्बोदु, 'उऩ्ऩदॆऩ्ऩदावि' ऎऩ्ऱदु सरि, ऎऩ्ऩदुऩ्ऩदावि ऎऩ्ऱदॆङ्ङऩमॆऩ्ऱु अडियार् विऩव अवर्, 'कूडिल् कूडुवदु अदु; इदु विसारविषयमऩ्ऱु' ऎऩ्ऱरुळिऩाराम्। अदऩ् करुत्तावदु - नाम् नम्मै अवऩुक्काक्कुवदॆऩ्बदु विवेगिगळुक्कुक् कूडलाम्, अविवेगम् मेलिट्टाल् कूडामलुम् पोगलाम्। कर्मवश्यराऩ नमक्कु मदि निलैयिल्लै। आश्रिदबरादीऩऩाऩ अवऩ् तऩ्ऩै पक्तऩुक्काक्किऩाल् अदैत् तडुक्क मुडियुमो? स्वदन्द्रऩाऩ अवऩदु इष्टत्तिऱ्कुत् तडैयुण्डो ऎऩ्ऱदाम्। आग अवऩुक्कु नाम् अडिमैयॆऩ्बदु स्वरूबम्; नमक्काग अवऩ् तऩ्ऩैच् चिल काल् सॆय्दुगॊळ्वदु अऩ्बिऩाल् ऎऩ्ऱदायिऱ्ऱु। (८)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+ता॥ (ऒब्बरन्नु बिट्टु ऒब्बरु इरलारदन्तॆ नम्मिब्बरिगू उण्टा गिरुव प्रेमबद्धवु वाचा वर्णिसलु शक्यवल्लवॆन्दु हेळुत्तारॆ. नन्न आत्मवस्तुवन्ने आश्रयिसि अत्युज्वलवाद सर्वव्यापि-दिव्यज्ञानमय तेजोमूर्तियुळ्ळवने ! नन्न आत्मस्वरूपवु निनगॆ भोग्यवागियू 
+392 
+तृतीय दशक, 
+निन्न दिव्यात्मस्वरूपवु ननगॆ भोग्यवागियू इरुवुदरिन्द, ई प्रकार वन्नु नानु याव उक्तिगळिन्द वर्णिसबल्लॆनु ? (इदु वर्णिसलु असाध्यवॆन्दु भाववु
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The original text lends itself to a two-fold interpretation, namely:
+
+\(a\) Having secured my soul and thus made it subsist in the real sense, You are mighty pleased and are even inclined to feel that the purpose of Your immanence was achieved only when you got at me. This is like a whole town being besieged, for capturing just one person.
+
+\(b\) Very keen on getting at me, You pervaded all things in their entirety, to ensure that I don’t slip off, by any means.
+
+\(ii\) It sounds rather odd that the Lord’s Soul should be at the disposal of the Āḻvār. But the illustrious Yāmunācārya put it straight, by pointing out that there was nothing odd about this, because there is none to inhibit the Lord when, at His volition, He chooses to place Himself at the disposal of one of His subjects. When the individual Soul has to attain the Lord, the former’s ‘*Karma*’ could operate as the impediment, which has to be cut out, by His grace. In the reverse gear of the Lord subordinating Himself to the Individual, there can be no obstruction whatsoever!
 </details>
 </details>

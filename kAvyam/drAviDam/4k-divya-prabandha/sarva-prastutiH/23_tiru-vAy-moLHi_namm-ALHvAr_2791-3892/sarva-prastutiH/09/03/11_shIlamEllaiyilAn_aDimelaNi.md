@@ -33,6 +33,22 @@ they will surely reach Vaikuṇṭam.
 
 सौशील्यऎम्ब कल्याणगुणक्कॆ मितिये इल्लदवनाद स्वामिय पादकमलगळ मेलॆ, विस्तार वागियू, सुन्दरवागियू इद्दु अलङ्कारगॊण्डु नोडुववर कण्णिगॆ हब्बवन्नुण्टु माडुव कुरु हूरिनल्लिरुव शटगोपनु मालॆयन्तॆ हॆणॆदसाविर पद्यगळल्लि ई हत्तु पद्यगळन्नु अभ्यासमाडि मनन माडिदवरु वैकुण्ठवन्नु सेरुमदु निश्चय ऎम्बुदे फलश्रुति. \-०००-
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+निस्सीमशील-हरिपादसरोजयुग्मं  
+स्तोतुं शठारिरतनोत्कुरुकापुरीशः । साहस्रसूक्तिसरणिं ! दशकं तदेत - द्वैकुण्ठसङ्गमकरं पठतां जनानाम् ॥  
+नवमशतकम् ।  
+अथ नवमशतके
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+‘Tis but natural that those somehow associated with these songs ten,  
+Out of the thousand, in the hymnal garland of Kurukūr Caṭakōpān,  
+Adoring the feet of the Lord of loving condescension  
+And boundless compassion, do ascend the high Heaven.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३७०५ - ११</summary>
@@ -67,7 +83,7 @@ they will surely reach Vaikuṇṭam.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
 
@@ -86,14 +102,6 @@ they will surely reach Vaikuṇṭam.
 
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
-
-भावार्थ — उपसंहार में, 'इस दशक के अभ्यास करने वाले, परमपद जायेंगे' इस विषय पर कोई आश्चर्य नहीं; अपि तु पितृधन के समान वह जन्मसिद्ध है; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
-
-+ सीमा रहित शीलगुण वाले भगवान् के पादारविन्दों में समर्पित, अतिसुन्दर श्रीकुरुकापुरी के निर्वाहक श्रोशठकोप मुनि की वाङ्मयी अलङ्कार - माला रूपं सहस्रगीति के अन्तर्गत इस दशक के साथ सम्बन्ध रखने वालों को श्रीवैकुण्ठ का आरोहण, पितृधन के समान स्वतः प्राप्त ही है ॥ ११ ॥
-
-</details>
-
 <details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
 
 द्रविडोपनिषत्सङ्गतिः
@@ -106,6 +114,14 @@ they will surely reach Vaikuṇṭam.
 शर्वादेस्स्वाङ्गदानादकथि यदुपतिश्शीलरत्नाकरोऽसौ ॥ ६५ ॥
 
 </details>
+</details>
+
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+
+भावार्थ — उपसंहार में, 'इस दशक के अभ्यास करने वाले, परमपद जायेंगे' इस विषय पर कोई आश्चर्य नहीं; अपि तु पितृधन के समान वह जन्मसिद्ध है; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
+
++ सीमा रहित शीलगुण वाले भगवान् के पादारविन्दों में समर्पित, अतिसुन्दर श्रीकुरुकापुरी के निर्वाहक श्रोशठकोप मुनि की वाङ्मयी अलङ्कार - माला रूपं सहस्रगीति के अन्तर्गत इस दशक के साथ सम्बन्ध रखने वालों को श्रीवैकुण्ठ का आरोहण, पितृधन के समान स्वतः प्राप्त ही है ॥ ११ ॥
+
 </details>
 </details>
 
@@ -144,5 +160,29 @@ they will surely reach Vaikuṇṭam.
 पिरबन्दरक्षैयिल् ९-३ ओरायिरम् उरै मुऱ्ऱिऱ्ऱु।  
 आऴ्वार् तिरुवडिगळे सरणम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति शील - शीलगुणक्कॆ, ऎल्लॆयिर्ला - ऎल्लॆयिल्लदवन 
+- (निरवधिक सौशील्यवुळ्ळवन), अडिमेल्-पादगळ मेलॆ, अणि-अलङ्कार वागि समर्पितवाद कोल- दर्शनीयवाद, नीळ विस्तीर्णवाद, कुरुकूर्- श्री कुरु कावुरिय, कड कॊर्प-श्री शठारिमुनिय शोल् मालॆ-सूक्ति मालॆयाद, आयिरत्नुळ - सहस्र पद्यावळियल्लि, इवै पत्तिर्नि- ई हत्तु पद्यगळ, पाल‌ - अभ्यासवुळ्ळवरु, वैकुन- परमपदवन्नु, एन्द- हत्तुवुदु, पास्ट्-स्वभावसिद्धवु (निश्चित वादुदु).
+
+ता॥ निस्सिमशीलनाद भगवन पादगळिगॆ अलङ्कारवागि समर्पिसल्पट्ट स्तुतिरूपवाद, श्री शठारिमुनिय सहस्रपद्यावळियल्लि ई हत्तु पद्यगळ अभ्यासवुळ्ळवरु परमपदवन्नु हत्तुवुदु निश्चित 
+वादुदु. 
+(2-v-2011)~-- 
+नारायणे मयि सति स्वभरार्थचित्ता नार्हा तवेति विभुना बहुमानभाजा । आविष्यतां निरवधिं निजशीलवत्ता मन्यादृशीमनुबभूव मुनितीये ॥ 
+चतुर्थ दशक. 
+(3-ev-a-811)- 
+417 
+नैकनामवागदुदयसुसंस्थापनार्हरि स्नानानॆक्षस हेयप्रतिभटघट कश्रेणिसम्पत्ति मत्ता ति । प्रह्लादह्लादकत्वाद्यषगिरि कटके सन्निधानादि कृत्य- शर्वादेस्त दानादकथि उदुपति श्रीलरत्ना करो७स् ॥ 
+(ई तृतीयदशकद सारांश) 
+मूरनॆयदशकदल्लि-श्री शतरिमुनिवररु भगवद्दु णानुभव वन्नु माडलु तम्ममनस्सिगॆ प्रेरिसि, अवन नारायणत्व-सृष्टि स्थिति लय कर्तृत्व-संसारव्याधिनाशकदिवौषधत्व-परम पदभोगदातृत्व- दिव्य तुळसी मालाधरत्व-अमृतमथनकरत्व-नरसि०हत्व-वेङ्कटाद्रि श्वरत्व-सुखाराध्यत्व-ब्रह्मरुद्रादि देवमण्णिल सेव्यत्यादि महिमॆ यन्नु वर्णिसि, ई दशक पठनदिन्द परमपद प्राप्तियॆन्दु निश्चयिसि इरुत्तारॆ.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) This decad is in adoration of the Lord’s loving condescension which knows no limits. The Supreme Lord, higher than whom there is none, freely mingles, without any qualms, compunction or mental reservation, with the lowest of the lowly.
+
+\(ii\) Contemplating the Lord’s grace galore, the Āḻvār also goes to the extent of asserting that even those, who are in some way, however remote, associated with these ten songs, will ascend the high Heaven, as a matter of course. It is not necessary that one should get these songs by wrote of heart or delve deep into their meanings for reaping the benefit of natural entry into Heaven, set out in this decad. It will suffice if one manages to remain in the place where these songs are sung, no matter even if one is inclined to doze about and gets actually landed in sleep. Even for such a person, Heaven becomes, as it were, the heir-loom, as Nampiḷḷai puts it, by way of driving home the benefit, spelt out in this end-song.
 </details>
 </details>

@@ -6,6 +6,14 @@ title = "+०२ तिण्णन् वीडु"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+पूर्णैश्वर्यावतारं भव-दुरित-**हरं** वामनत्वे महान्तं,  
+नाभी-**पद्मोत्थ**-विश्वं तद्-अनुगुण-दृशं, कल्प-तल्पी-कृताब्धिम् ।  
+**सुप्तं** न्यग्रोध-पत्रे, जगद्-अवनधियं रक्षणायावतीर्णं  
+रुद्रादि-स्तुत्य-लीलं **व्यवृणुत** ललितोत्तुङ्ग-भावेन नाथम् ॥ (2-2) 24
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 **संश्लिष्य** दुःख-शमनान् **मुदितः** प्रसङ्गात्  
@@ -33,7 +41,7 @@ title = "+०२ तिण्णन् वीडु"
 आऩालुम् इदुक्कु वासियुण्डु; मुदल्दिरुवाय्मॊऴियिले – परत्वम् सॊल्लानिऱ्कच्चॆय्दे, अदु स्वानुभवमायिरुक्कुम्; अन्दप् परत्वन्दऩ्ऩै ऎल्लार्क्कुम् अनुभविक्कलाम्पटि पिऱर्नॆञ्जिले पडुत्तुगिऱारागैयाल् परोपदेशत्ताले परत्वानुभवम् पण्णुगिऱार्; अङ्गु – अन्वयमुखत्ताले परत्वम् सॊऩ्ऩार्; अन्वयव्यदिरेगङ्गळिरण्डालुम् परत्वम् सॊल्लुगिऱार् इङ्गु। अङ्गु – स्रुतिच्छायैयाले सॊऩ्ऩार्; इङ्गु इतिहास पुराण प्रक्रियैयाले सॊल्लुगिऱार्। अङ्गु – परत्वत्तिले परत्वम्; इङ्गु – अवतारत्तिले परत्वम्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - २</summary>
 
@@ -48,6 +56,7 @@ title = "+०२ तिण्णन् वीडु"
 
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - २</summary>
 
@@ -55,5 +64,11 @@ title = "+०२ तिण्णन् वीडु"
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+In the last decad, the Āḻvār was confined to the bottom-most depth of dejection and his yearning for the Lord baffled description. It was but meet that the Lord came and presented Himself before such an ardent devotee and saved him from collapsing altogether. It goes without saying that, when the Āḻvār came, face to face, with the Lord, all his erstwhile dejection and the resultant fatigue vanished altogether. The Āḻvār then made up his mind not to allow himself to be swept off once again, by contemplating the Lord’s trait of ‘Saulabhya’ (easy accessibility). He would rather tackle the other plank, safe and steady, namely, the Lord’s overlordship and transcendent glory and sustain himself.
+
+No doubt, in the opening decad of the first centum also, the Āḻvār spoke about the Lord’s Supremacy and transcendent glory. But that was in a different key altogether. There it was direct postulation, as such, running parallel to the Vedic texts. Here, the Āḻvār establishes the Lord’s Supremacy through an elimination of the claims of the possible contenders for this position of Supereminence, citing the relevant anecdotes from the ‘Itihāsas’ and ‘Purāṇas.’ There it was confined solely to the ‘Para’ or transcendent state of the Lord in the High Heavens whereas here, the Supremacy of the Lord is brought out in His ‘Vibhava’ or incarnate state. Speaking about the Avatāras (Incarnations), the Lord’s wondrous deeds can bear endless repetitions, without satiety. Every time the same trait or deed is repeated, there is a freshness about it, with a new aroma.
 </details>
 </details>

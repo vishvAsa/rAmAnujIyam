@@ -32,6 +32,21 @@ How can I find you in my heart and join you?
 
 “नन्न प्रीतिय गोपालने\! ऎन्दु मत्तॆमत्तॆ आऴ्वाररु सम्बोधिसुत्तारॆ. कृष्णनन्नु तायि यशोदॆ काडिगॆ कळिसुत्तिद्दुदे हसुगळन्नु मेयिसिकॊण्डु बरलु सर्वेश्वरनादरू, अवनु ई अवतारदल्लि गोपालने, अदु अवनसौशील्यवॆम्ब गुण, अदु आऴ्वाररिगॆ बलु प्रियवाद गुण. ई अवतारदल्लि कृष्णनगुणदष्टे मोहक. अवन नीलरत्नदन्थॆ हॊळॆयुव कप्पुबण्ण. अदन्ने आऴ्वाररु सम्बोधनॆयागि बळसुत्तारॆ आऴ्वाररु. नीलमणिवण्णने ऎन्नुत्तारॆ. अदॊन्दु अपूर्वबण्ण हिन्दॆन्दू अन्थाबण्णवन्नु अवरु नोडिल्लवन्तॆ. आ बण्णमळ्ळ सुन्दर रूपवन्नु नन्न मनदल्लि अच्चॊत्तिदवने\!”. ऎन्दु करॆयुत्तारॆ आऴ्वाररु. मत्तॆ मातनाडुत्तारॆ. “नानु निन्नन्नु सेरलु
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+सप्तमशतकम् 1  
+१७१  
+गोपाल नीलमणिरूप ममाच्युत त्व- नाभीसरोज भव लोकततिं विलोक्य | आत्मा हृदीह मम हन्त कथं भजेत्वां दिव्ये च धामनि वसन्तमहो परात्मन् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Oh, my beloved Kōvalaṉ, sweet unto me like virgin gem,  
+How shall this cussed soul, (soaked in worldly pleasures, one and all)  
+Attain You and behold Your resplendent Form,  
+In the High Heaven, the land aglow, unique and eternal?
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३५१२ - ०५</summary>
@@ -62,7 +77,7 @@ How can I find you in my heart and join you?
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
 
@@ -78,6 +93,7 @@ How can I find you in my heart and join you?
 [^121_3]: स्वमुपालभते ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
 
@@ -85,7 +101,6 @@ How can I find you in my heart and join you?
 
 + हे मेरे गोपाल ! नूतनमाणिक्य ! ( अयुक्त मणितुल्य) आपके नाभिकमल से उत्पन्न तीनों लोक में व्याप्त शब्दादि विषयों में आसक्त यह मेरी आत्मा, असीम ज्योतिर्मय श्रीवैकुण्ठ में विराजमान आपके दर्शनार्थ किस प्रकार पहुँचेगी ? ॥ ५ ॥
 
-</details>
 </details>
 </details>
 
@@ -127,5 +142,18 @@ How can I find you in my heart and join you?
 ==१३/१०/२२  
 १४/१०/२२
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र ऎन्नु डै नन्न, कोवलने-गोपालकने!, पॊल्ला-रन्न विल्लद (उपभुक्तवागद=निरलवाद), करुमाणिक्य मे-नीलमणिये! उन्नु डै- निन्न, उण्णॆ-नाभियल्लि, मलर् - विकसितवागि उत्पन्नवाद, उलकम् अवैमूनु-आ मूरु लोकगळल्ल, परन्नु - विस्तरिसि व्यापिसि, ऎन्नुडै-नन्न, आर् उयिरार्- पूर्णवाद आता आदवरु, उन्नु डै - निन्न, शोदिवॆळ्ळम् - तेजोराशिरूपवाद प्रदेशद, अकम् पाल्-ऒळगॆ, उन्नै-निन्नन्नु, कण्णु कॊट्टॆट्टु-कण्डुकॊण्डु, वन्नु ऎय्दुवर्-बन्दु हॊन्दुवुदु, ऎब्ब नेकॊल्-हेगॆ ? 
+षष्ठ दशक.
+
+ता॥ नन्न गोपालकने ! नीलमणिवर्णने! निन्न नाभि यिन्द उत्पन्नवाद मूरुलोकगळल्लू व्यापिसि नन्न आत्म तत्त्ववु निन्न तेजोरा शिरूपवाद प्रदेशदॊळगॆ निन्नन्नू कण्डु आश्रयिसि उद्बविसुवुदु हेगो ?
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+The Āḻvār avers that one like him steeped in sensual pleasures cannot attain the Lord of Supreme Splendour in the High Heaven, except through His spontaneous grace. This is obviously his reply to the question supposed to have been posed unto him by the Lord, whether he should not make some effort to attain the end in view.
 </details>
 </details>

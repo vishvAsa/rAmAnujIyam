@@ -30,6 +30,19 @@ and rules the earth goddess.
 
 नन्नन्नु मॊदलगॊण्डु ऎल्लरिगू स्वामियू, जगत्तिगॆल्ल रक्षकनू, जगत्तिगॆ मूलकारणनू, (जगत्तन्नॆल्ल सृष्टिसिदवनू,) कृष्णनागि अवतारमाडि, कुवलयापीडवॆम्ब आनॆयन्नु कॊन्दवने अष्टाक्षरवॆम्ब तिरुमन्त्रदिन्द हेळल्पट्ट नारायणनु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+नारायणोऽस्मदीशोऽयं भूदेवीवल्लभो हरिः । मत्तवारणविध्वंसी कारणं जगता स्वयम् ॥ .
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Nāraṇaṉ, Our Sire, is Mother Earth’s loving Spouse,  
+The One Who did ordain this vast Universe,  
+Who destroyed the gigantic elephant  
+Set upon Him by Kaṃsa, the great tyrant.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८२८ - ०२</summary>
@@ -53,7 +66,7 @@ and rules the earth goddess.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
 
@@ -66,6 +79,7 @@ and rules the earth goddess.
 नारायणः - उपर्यर्थोपन्यासं चिकीर्षुः, शब्दम् उपादत्ते । मत्स्वामी - मम स्वामित्वेन स्थितः । भूमि-देवी-वल्लभः - श्रीभूमि-देव्या निर्वाहकः । भूमेर् अभिमानिनी किल भूमिदेवी । वल्लभ इत्यनेन - नित्य-विभूति-योग उच्यते; मत्स्वामीति - लीलाविभूतेर् लक्षणम्; तथा च, उभय-विभूति-युक्त इत्युक्तं भवति । दोषे कृते तं क्षमितुम् एका विभूतिः, क्षमापयितुम् एका विभूतिः । 'कृतागसः क्षाम्यति' इत्यादि । आगसि मस्तकपर्यन्तं परिपूर्णे सति बहिश् शरण-शून्यात्रक्षेद् ईश्वरः अपराधे पूर्णे सत्य् अनुताप-शून्य-विषये क्षमां कारयेच् छ्री-लक्ष्मीः; 'मस्तकं छिन्धीति किमर्थम् उच्यते ? ददस्वेति किमर्थम् उच्यते ? अस्माकं निग्रहश् चेद् अस्य मूलं निग्रहं फलपर्यवसायिनं कृत्वा अनन्तरम् अनुग्रहः कर्तव्यः किम् ?' इति तिष्ठेच् छ्री-भूमि-देवी । वारण-हन्ता -- स्वं प्राप्तुं निश्चयवताम् आश्रयण-विरोधीनि, कुवलयापीडेन अनुभूतम् अनुभवेयुः । विरोधि-निरसनम् अस्य विषयः किम् ? इति चेत्, प्रथमम् आरभ्य तत्र उच्यमानं रक्षणं किल; तस्य विरोधि निवर्त्य कर्तव्यत्वात् । अवरक्षण इत्युच्यते किल । कारणं स्वयमेव -- अस्य स्वरूप-स्थित्यादीनां स्वाधीनत्वं च अस्यार्थः किल ॥ २ ॥
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
 
@@ -73,7 +87,6 @@ and rules the earth goddess.
 
 + नारायण, मेरे स्वामी और श्रीभूदेवी के पति हैं; कुवलयापीड हाथी के संहारक जगत्कारण भी वे ही हैं । ( इस गाथा में नारायण पद के - उभयविभूतिनाथ, विरोधिनिरासक और जगत्कारण ये तीन अर्थ बताये गये हैं । अर्थात् मेरे स्वामी कहने से लीलाविभूति और भूदेवी के पति कहने से नित्यविभूति के स्वामित्व का प्रतिपादन किया गया, तथा कुवलयापीड हाथी के संहारक कहने विरोधिनिरसन पूर्वक 'रक्षकत्व' अर्थ प्रतिपादित हुआ ) ॥ २ ॥
 
-</details>
 </details>
 </details>
 
@@ -102,5 +115,21 @@ and rules the earth goddess.
 कारणऩ् - जगत्कारणमुमागिऱाऩ्।  
 ऎम्माऩ् ऎऩ्ऱदाले नारसप्तम् ऎल्ला जीवर्गळैयुम् सॊल्लि अवर्गळुक्कु अवऩ् अयऩमॆऩ्गिऱदुम् पार् ऎऩ्ऱदाले नारमॆऩ्ऱदाऩ प्रक्रुदि स्रुष्टियिले पूमिये कडैयाऩ वस्तुवागैयाले अदुवरैयिलॆल्लाम् आळ्गिऩ्ऱवऩॆऩ्गिऱदुम्, अणङ्गु ऎऩ्ऱदाल् पूदेवि मुदलाऩ परमबदत्तिलुळ्ळ सिऱन्द आत्माक्कळुक्कुम् स्वामियॆऩ्गिऱदुम्, आळॆऩ्ऱु आत्मा ऎऩ्गिऱदुम्, नर ऎऩ्ऱ सॊल्लाले ताऩ् अऴिगिऩ्ऱदिल्लै ऎऩ्ऱाल् वेऱॊऩ्ऱै यऴिक्किऱाऩॊऩ्ऱु तेऱुमागैयाल् अदु ऎदु ऎऩ्ऱबोदु वारणमॆऩ्गिऱारागैयाले ऒरुवरालऴिक्कप्पडामल् विरोदिगळै यऴिप्पवऩॆऩ्गिऱदुम् कारण मॆऩ्ऱदाल् स्रुष्टि स्त्तिदि सम्हारङ्गळ् मोक्षमॆऩ्ऱ ऎल्लावऱ्ऱिऱ्कुम् कारणमॆऩ्गिऱदुम्, आगैयाल् कारणम् तु त्येय: ऎऩ्ऱबडि अवऩैये त्याऩम् सॆय्य वेण्डुमॆऩ्गिऱदुम् अऱिविक्कप्पट्टदाम्। आऴ्वार् ऎङ्गु नारणऩॆऩ्ऱु सॊऩ्ऩालुम् अच्चॊल्लिऩ् पॊरुळ् पलवऱ्ऱिल् सिऱ्सिलवऱ्ऱै अङ्गङ्गु सॊल्लामलिरुप्प तिल्लै।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र नारर्ण- नारायणनु, ऎर्मा-नम्म स्वामियागि, पार् अणु आर्ळ-भूदेविगॆ वल्लभनागि नित्यविभूतिनाथनादवनु, वारणम् तॊलॆ-कुवलयापीडवॆम्ब आनॆयन्नु ध्वंसमाडिद, कारणम् ताने- जगत्कारणभूतनाद कृष्णने.
+
+ता॥ नारायणनु नमगॆ स्वामियागियू भूदेविगॆ वल्लभ नागियू नित्यविभूतिनाथनागियू इदानॆ. अवने अवतारमाडि कुवलयापीडवॆम्ब आनॆयन्नु कॊन्द जगत्कारणभूतनाद कृष्णनु.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+The Āḻvār is now elaborating the meaning of the word ‘Nārāyaṇa used in a shortened form as ‘Nāraṇan’, in the preceding song. Mother Earth (Bhū Devī) is one of the three principal Consorts of Lord Nārāyaṇa and reference to Bhū Devī, in this song can be taken to include the two other Consorts as well, ‘Śrī’ and ‘Nīḷā’ Devis, in the Celestial setting. “Our Sire” would denote the ‘Lord’s sovereignty over the ‘Līlā Vibhūti’, the Sportive Universe, in which we all live. That means, the Lord is depicted as the Sovereign Master of both the ‘Nitya’ (eternal) and ‘Līlā’ (sportive) Vibhūtīs (worlds).
+
+‘Tirumantra’ comprises three words, namely, ‘*Aum*’ (Praṇava) ‘*Namaḥ*’ and ‘Nārāyaṇāya’. Of the three letters, comprised in the first word, the first letter ‘A’ denotes the Lord Himself, the originator of the whole universe and the protector of all. ‘A’ is the very first of all letters and could thus symbolise the origin of the Universe, namely, the Lord and this is clearly brought out in this song. Derived, as it is, from the root ‘Ava rakṣaṇe’, ‘A’ means Protector and here again, it could appropriately denote the Lord, Who is the Protector of all. But then, when the Lord extends protection, the immediate presence of Mahālakṣmī, the Lord’s Divine Consort, is absolutely necessary and, in this context, her association with the letter ‘A’ as a protecting force, is to be thought of. Although the Lord is surely capable of protecting His subjects, all by Himself, yet the Sāstras say that He bestows such benevolent protection in the company of His consort, Mahālakṣmī Who is grace personified. “Lakṣmyā saha Hṛṣīkeśo Devyā Kāruṇyarūpayā, rakṣakas saiva sidhānte Vedāntepi ca gīyate” etc. This is just to eliminate the possible risk of the Supreme Lord being alienated from His subjects, on account of the innumerable lapses of the latter. Therefore, the letter ‘A’ has to denote Lord Nārāyaṇa, in close conjunction with Mahālakṣmī. That is why this conjunction is referred to, in this song.
+
+The twin aspects of protection, extended by the Lord to His Subjects, are removal of all undesirable things and fulfilment of aspirations, as applied to individuals. The slaying of the formidable elephant, Kuvalayāpiṭam, referred to in this song, indicates how the Lord removes the evils, the impediments.
 </details>
 </details>

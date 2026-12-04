@@ -32,6 +32,20 @@ and all your troubles will go away.
 
 गोमगळिगू सुलभनागि इरुवन्तॆ कृष्णनागि अवतरिसिदवनु, त्रिविक्रमनागि अवतार माडिदकालदल्लि भूमि, आकाशगळन्नू ऒन्दूबिडदन्तॆ अळॆद अडितावरॆगळन्नु भूमियल्लिरुववरु पूजिसुवन्तॆयू, वैकुण्ठदल्लिरुव नित्यसूरिगळाद अनन्त, गरुड, विष्वक्सेनरू भूमिगे बन्दु पूजिसुवन्तॆ अवनु भव्यवागि नॆलॆसिरुव तिरुक्कडित्तानवन्नु नीम मनदल्ले नॆनॆदरू साकु, ऎल्ला कष्टगळू मायवागिबिडुमम. हिन्दॆ अदन्नुकुरितु स्तोत्रमाडलु हेळिदॆ. अदेनू बेड मन दल्ले नॆनॆदरू साकु. अदे फल दॊरकुत्तदॆ.” ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+गोविन्द एवं पृथिवीं च दिवं समझे पद्भ्यां ममौ ! भुवि नृणामपि तौ हि बन्धौ । पादौ ! द्युलोकनिलयैरपि नित्यसेव्यं चेदं कटिस्थलपुरं भजतार्तिशान्त्यै ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Set your mind on Tirukkaṭittāṉam, the holy city,  
+Where the people of this land worship the lotus feet lovely,  
+Of Kōvintaṇ, which, the earth and the regions above, did measure wholly,  
+And the denizens of heaven also come down and adore,  
+So that all your miseries do instantly disappear.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३६२४ - ०७</summary>
@@ -57,7 +71,7 @@ and all your troubles will go away.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
 
@@ -71,6 +85,7 @@ and all your troubles will go away.
 स्वीकुरुतेत्य्-आदि - युष्माकं समस्त-दुःखानां निवृत्तये तिरुक्कडित्तानं मनसा स्मरत । गोविन्दस्य - सर्वसुलभस्य । भूमिम् आकाशं सर्वं मितवत्-कान्तिमत्-तामरसस्य - एकेन तामरसेन किल भूमिम् अन्तरिक्षं सर्व मितवान् । भूमिष्ठानां स्वयं प्रणामाय - वाम-दक्षिण-करम् अजानतां भूमिष्ठानां प्रणामार्थम् । यथा परमपदं नित्यानाम् एव भवति, तथा [[तथाऽभिमत-|तथाभिमत-]]देशः संसारिणाम् एव भवति । दिविषद्भिर इत्य्-आदि - संसारिणां मुखं ददतः स्थितस्य स्वभावम् अनुसन्धाय नित्यसूरिभिर् आगत्योपगतं देशम् - स्वीकुरुत दुःख-निवृत्तये मनसि । अत्र-त्यास्तत्र गच्छन्ति महत्त्वानुसन्धानाय, तत्रत्या अत्रागच्छन्ति शील-गुणानुभवं कर्तुम् ॥ ७ ॥
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
 
@@ -78,7 +93,6 @@ and all your troubles will go away.
 
 + सर्वसुलभ गोविन्द प्रभु के भूमि और समस्त अन्तरिक्ष लोक को नापने वाले शोभायमान चरण-कमल का जहाँ भूलोकवासी जन स्वयं प्रणाम करते हैं, तथा नित्य सूरिगण ( भगवान् का शील- गुण अनुभव करने के लिये ) स्वयं आकर जिसका आदर करते हैं, उस तिरुक्कडित्तान नगर को, अपना दुःखदूर करने के लिये मनमें स्वीकार करो, अर्थात् उसका स्मरण करो ॥ ७ ॥
 
-</details>
 </details>
 </details>
 
@@ -115,5 +129,21 @@ and all your troubles will go away.
 कॊण्मिऩ्। - निऩैयुङ्गोळ्।  
 कोविन्दऩै निऩैप्पदो कोविन्दऩदु उलगळन्द तिरुवडिगळिऩ्, मेऩ्मैयुम् मॆऩ्मैयुम् सेर्न्द अऴगै निऩैप्पदो, अव्वऴगै यऩुबविक्कुम् मण्णवरॆल्लोरैयुम् निऩैप्पदो, इवैयॆल्लाम् कण्डु कळिक्क वन्द वाऩवरै निऩैप्पदो निऱ्क। ऎल्लाम् ऎन्द इडत्तिल् सेर्न्ददो, अन्द तिव्यदेसमाऩ तिरुक्कडित्ताऩत्तै निऩैत्तमट्टिले उङ्गळ् कष्टमॆल्लाम् तॊलैयुम्। कडि ऎऩ्बदऱ्कु अऴगु, पुदुमै, पुदुमणमॆऩ्ऱॆल्लाम् पॊरुळागिऱवण्णम् कडित्तल्, नीक्कल् ऎऩ्ऱ पॊरुळुम् उण्डागैयाल् वेङ्गडमॆऩ्ऱ सॊल्बोल् कडित्ताऩमॆऩ्ऱ सॊल्लुम् अदऱ्कु इडरॆल्लाम् नीक्कुम् कुणमिरुप्पदै नऩ्गु विळक्कुमे ऎऩ्ऱदाम्। ।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र कोविर्न-गोविनन, मण्-भूमियन्नू, एण्-ऊर्ध्व लोकवन्नू, मुदुम्-समग्रवागि, अळन्न-आळॆदुकॊण्ड, ऒण् तामर-रम्यवाद पादारविन्दगळन्नु, मण्णवर्-भूमियल्लिरुववरु, ताम्-तमगॆ भोग्यवॆन्दु तावे, तॊ सेविसुत्तिरलु, वानव‌- परमपदवासिगळु, ताम्-ताम्र, वन्नु-बन्दु, नण्णु-आदरिसुव, तिरुक्कडि ज्ञान नक-श्री कटस्थानवॆम्ब नगरवन्नॆ, इडर् कड-(निम्म दुःखवु नाशहॊन्दुवन्तॆ उळ्ळत्तु-मनस्सिनल्लि, 
+कॊइट्टु कॊळ्ळिरि.
+
+ता॥ भूलोकवन्नू ऊर्ध्वलोकवन्नू समग्रवागि अळॆदु कॊण्ड गोविन्दन पादारविगळन्नु भूलोकवासिगळु सेविसुत्तिरलु, परमपदवासिगळू कूड बन्दु आदरिसुव श्रीकट स्थानवॆम्ब नगरवन्ने नीवु (निम्म दुःखशानिगागि मनस्सिनल्लि इट्टु कॊळ्ळिरि. (८) ताननकर्‌ळ् तच्चि ऎन्नॆ मर, 
+वानिलम् कडल् मुख्य मॆमाय आनविडत्तुमन्नॆ
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) In the preceding song, the Āḻvār exhorted the worldlings to worship this pilgrim centre but here he says it would suffice if they just think of the place.
+
+\(ii\) Even as Heaven is the land of the Nityas (Eternal Heroes), the pilgrim centres on Earth belong to us, the earthlings, as Nampiḷḷai would put it. It should indeed be a matter of deep wonder to the exalted ‘Nityas’ in Heaven, with profound knowledge, how the Great Lord abides in the midst of the worldlings over here, steeped in dark nescience and is easily accessible to them, an act of grace galore, denoting His amazing simplicity, the very antithesis of Heavenly grandeur and majesty (Paratva or transcendent glory). And so, it is a case of the ‘Nityas’ coming down here to have a taste of His amazing simplicity, even as those over here go up to Heaven to witness and enjoy His transcendent glory.
 </details>
 </details>

@@ -41,6 +41,26 @@ O girls ornamented with bangles! What can I do?”
 
 बग्गि भूमियन्नु कैयिन्द सवरि, ’इदु वामनन भूमि’ ऎन्नुत्ताळॆ, आकाशक्कॆ कैमुगिद, अत्त कडॆ कैमाडि तोरिसुत्ता, ’अवनु नित्यवास माडुव वैकुण्ठ’ ऎन्नुत्ताळॆ. कण्णल्लि उक्किहरियुवन्तॆ नीरु निन्तिरलु, ’कडल् वण्ण’ ऎन्नुत्ताळॆ. कैयल्लि बळॆयन्नु धरिसिरुववरे, नन्न मगळिगॆ दॊड्ड हुच्चु हिडिसिदवरिगॆ एनु माडलि? 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+भूमिं कृष्णा किलेयं वदति मम सुत्ता वामनेनैव  
+पूर्व०  
+पादाक्राना धरेयं द्विति ! गगनतलं वीक्ष तद्वासदेशम् । श्री कुं हि वक्ति ! स्वकरयुगमुखार्शय च सात्तु प्राहैनं वार्धवर्णं! किमहह कत्रवै मत्तु तोन्मादकर्तु?॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Translation
+
+Ye, ladies, with bangles bedecked, thro’ earth, her hands she runs  
+And exclaims, it is the one trodden upon by Vāmaṉaṉ,  
+The sky she worships with joined palms as Vaikuṇṭam,  
+Her Lord’s transcendent abode, and points it to others as well;  
+Her mental anguish finds its outlet thro’ tears torrential  
+And says she, her Lord is of oceanic hue;  
+Unto Him who has my daughter thus entranced, what to do?
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३१५६ - ०१</summary>
@@ -131,7 +151,7 @@ O girls ornamented with bangles! What can I do?”
 \`अवऩ्वरुमळवुम् क्रमप्राप्ति पार्त्तु आऱियिरुक्कवेणुङ्गाण्’ ऎऩ्ऱु इवळैत् तरिप्पिप्पेऩो? (पॆय्वळैयीरे) – इडप्पट्ट वळैयैयुडैयीर्! प्रळयत्तिले पुऱवडिनऩैयामेयिरुप्पारैप्पोले, इव्वळविलुम् कैयुम् वळैयुमा यिरुप्पदे नीङ्गळ्! नीङ्गळ् वळैदॊङ्गुगैक्कुच् चॆय्द परिहारत्तैच् चॊल्लवल्लिगोळे; नाऩुम् कैमेले अनुष्टित्तुप्पार्क्क।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
 
@@ -149,6 +169,7 @@ O girls ornamented with bangles! What can I do?”
 [^04_04_1_6]: एतन्नामक ऋषिः, अयं धर्मराजाय परमपदं दर्शयामास।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
 
@@ -158,7 +179,6 @@ O girls ornamented with bangles! What can I do?”
 
 आँखों से आँसू बहाती हुई बैठकर 'हे समुद्रवर्ण !' ऐसा कहती है । हाय ! मेरी पुत्री को उन्मत्त बनाने वाले सर्वेश्वर के विषय में मैं क्या करू ? ॥ १ ॥
 
-</details>
 </details>
 </details>
 
@@ -213,5 +233,29 @@ O girls ornamented with bangles! What can I do?”
 मुदलडियिल् अवऩदु सम्बन्दत्ताले मण्णिल् पक्तियैच् चॊऩ्ऩार्। इरण्डामडियिलुम् अदऩालेये वैगुन्दत्तिल् पक्तियै। अन्द वैगुन्दम् निऩैवुऱ्ऱदु अदऱ्कु इन्द विण्णोडुळ्ळ ऒत्तुमैयिऩाल्। मूऩ्ऱामडियिल् कण्णीरिऩिऩ्ऱु कडलै निऩैत्तु अदऱ्कु ऒत्तवऩॆऩ्ऱे अवऩैयुम् निऩैत्तदु।  
 सॆय्दार्क्कु ऎऩ्ऱ पऩ्मैप् पाडमे उरैयिऱ् कॊण्डदु। (मामियार् कौरवित्तुत् तॊडङ्गुवदु मरबु।) सॆय्दाऱ्कु ऎऩवुम् पडिप्पर्। (१)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र॥ मण्णॆ भूमियन्नु, इरुनु - कुळितुकॊण्डु, तुवि कैयिन्द बगॆदु, इदु - इदु, वामर्न - अवनु वामननागि अळॆदु कॊण्ड, मण्-भूमियु, ऎन्नुम्-ऎन्दु हेळुत्तिदाळॆ. विण्णॆ- आकाशवन्नु, तॊन्दु-(नोडि) अञ्जलिमाडि, अर्व अवनु, मेवु नित्यवासमाडुव, वैकुन-वै कुण्णवु (परमपदवु), ऎनु-ऎन्दु हेळि, कै काट्टु म्-कैयिन्द तोरिसुत्तिदाळॆ. उळ्-ऒळगॆ, कण्णु नीरु, कण्णॆ-कण्णन्नु मारि, मल्‌क-हॊरडुवन्तॆ, निनु-निन्तु, कडल्‌वर्ण्ण-समुद्रदन्तॆ गम्भीरस्वभावनु, ऎन्नु म्-ऎन्दु हेळु ताळॆ. अष्टे-अय्यो !, ऎपॆण्णॆ- नन्न ई हॆण्णन्नु, पॆरुमयल्- 
+नीर् 
+चतुर्थ शतक, 
+397 
+(ई रीति) अत्यधिकवाद भानिगॆ वश्यवागुवन्तॆ शियाक्कु-माडिद आ भगवन्ननिगॆ, पि‌ळ्ळॆयारे- चॆन्नाद बळॆयन्नु धरिसि इरुव स्त्री गळे, ऎण्णॆ-एनन्नु, शॆऱ्ऱ्के-माडबल्लॆनु ?
+
+तागि (तायियु मगळ अवस्थॆयन्नु इतररिगॆ वर्णिसि - इदक्कॆ नानु एनुमाडलि ?” ऎन्नुत्ताळॆ.) भूमियन्नु मुट्टि तोरिसि इदु नामनावतारदल्लि श्री भगवनु अळॆदुकॊण्ड भूमियन्नु त्ताळॆ. आकाशवन्नु कुरितु अञ्जलिमाडि अवनु नित्यवासमाडुव परमपद वॆन्नुत्ताळॆ. कण्णु नीरन्नु सुरिसुत्त अवनु समुद्रदन्तॆ गम्भीर स्वभावनु' ऎन्नुत्ताळॆ. अय्यो ! नन्न मगळन्नु ईप्रकार भा यागुवन्तॆ माडिद मायाचेष्टितनिगॆ (सर्वेश्वरनिगॆ) नानेनु माडबल्लॆनु ? (नीवे हेळिरि ऎन्नुत्ताळॆ.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The Mother tells, as above, those who come and enquire of her about the condition of her daughter, Parāṅkuśa Nāyakī.
+
+\(ii\) *Earth, trodden upon by Vāmaṉaṉ* This kind of glamour for the earth, recalling its association with Vāmana who trod upon it, long, long back, has a parallel in Sage
+
+Viśvāmitra: When Rāma and Lakṣmaṉa accompanied the sage to help him through his yāga, they passed by a nice orchard. On being asked by Śrī Rāma whose it was, the sage replied that it was the Siddhāśrama, where the Lord, as Vāmana, once resided, which the sage was still clinging to fondly, enjoying the scent of the soil.
+
+\(iii\) Parāṅkuśa Nāyakī, pointing to the sky, says that ‘Vaikuṇṭa’, the permanent abode of the Lord is over there. This has a parallel in Śloka 16 of chapter 160 of Vanaparva in Mahā Bhārata, where a few people are said to have had a glimpse of the Heaven, right from the hermitage of Ārṣṭiṣeṇa, the Rāja ṛṣi.
+
+Unable to visualise the actual setting in Heaven, tears come to Parāṅkuśa Nāyakī’s eyes and musing on the Lord’s blue complexion, she says her Lord is of oceanic hue. The mother just doesn’t know how to deal with the situation, whether to ask her daughter to await His arrival patiently or to request Him to come quick and meet her daughter.
 </details>
 </details>

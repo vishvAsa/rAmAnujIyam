@@ -32,6 +32,23 @@ You came to me, removed my desires and joined me.
 
 इल्लियवरॆगू तन्नन्नु वैकुण्ठक्कॆ करॆदॊय्यबेकॆन्दु आऴ्वाररु हलमविधवागि स्वामिय न्नु बेडिदरु. अङ्गलाचिदरु अवन मेलॆ आणॆ इट्टरु. कोपदिन्द आग्रहिसिदरु. अवन प्रेयसि यागि विरहवन्नु ताळलारदॆ अवन दर्शनक्कागि हम्बलिसि गोळाडिदरु. अवन इरुविकॆयन्नु तन्नॊळगॆ इडीब्रह्माण्डद ऒळगू हॊरगू कण्डु अनुभविसिदरु. जगत्तिन ऒन्दॊन्दु वस्तुविनल्लू अवनन्नुकण्डरु. आदरू अवरिगॆ तृप्तियागलिल्ल. स्वामियन्नु अवन सकल आभरणगळॊन्दिगू, आयुधगळॊन्दिगू, अलङ्कारगॊण्डिरुववनन्नु कण्डु, अवन सौन्दर्यवन्नु अवन ऎल्ला परिवार जनरॊन्दिगॆ मुक्तरॊन्दिगू, नित्यसूरिगळॊन्दिगू अवनन्नु सेवॆ माडबेकॆन्दु तीव्रवागि आसॆ पट्टरु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+शूल्ल्दकन्  
+सर्वव्यापि समस्तदिक्तत- महानित्यप्रकृत्यात्मक-  
+२६१  
+स्त्वं व्याप्यासि ततोऽतिशायि - विलसज्ज्योतिर्मयात्मात्मकः । ज्ञानानन्दनिधिस्ततोऽतिशयितस्त्वं ज्योतिरेवाव्ययं ! तच्चातीत्य भवं ममाभिलषितं सम्पूर्य संश्लेषभाक् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+The eternal matter that sprawls along, high and low, up and around,  
+The individual souls whose native intelligence does matter pervade and transcend,  
+You permeate them all. Oh, Lord, with Your blissful intelligence and sweet will,  
+My flamboyant appetite that did engulf all these three Principles,  
+You did appease, in full, enclosing me in Your sweet embrace.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८९१ - १०</summary>
@@ -64,7 +81,7 @@ You came to me, removed my desires and joined me.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
 
@@ -80,6 +97,7 @@ You came to me, removed my desires and joined me.
 मद्-अभिनिवेशं ततो ऽपि महान्तं तव अभिनिवेशं च प्रदर्श्य आगत्य संश्लेषं कृतवान् असि । मम आक्रोशो ऽपि यथैकाकारेण निवर्तेत तथा कृतवान् असि । 'अङ्के भरतम् आरोप्य मुदितः परिषस्वजे' (रा॰ यु॰ १३०.४१) इति = प्रत्यागत्य प्रविश्य श्रीभरतसूरिम् अङ्कं निधाय शिरसि आघ्राय प्रीत्या यथा ऽऽलिङ्गनं कृतवांस् तथा ऽस्य श्रान्ति-निवृत्तये संश्लेषं कृतवान् ॥ १० ॥
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
 
@@ -87,7 +105,6 @@ You came to me, removed my desires and joined me.
 
 + महत् अहङ्कारादि पदार्थों में सब दिशाओं से व्याप्त होकर रहने वाली, नित्य व अपरि- च्छिन्न एवं चेतनों के भोग और मोक्ष का साधनभूत मूलप्रकृति के हे अन्तरात्मा ! उस प्रकृति को भी ज्ञान से व्याप्त करने ( सब ओर से घेरने ) वाला उससे महान् और ( नियामक होने से ) उत्कृष्ट एवं विकारादि दोष रहित होने से (अचित्तत्त्व से) विलक्षण विकास स्वभाव तेजोमय जो चेतनतत्त्व है उसके हे अन्तर्यामिन् ! उक्त चेतन और अचेतन तत्त्व को सब ओर से व्याप्त करके रहने वाले उन दोनों के निर्वाहक, महान् समुज्ज्वल ज्ञानानन्द स्वरूप हे सर्वेश्वर ! उक्त तीनों (अचेतन, चेतन, ईश्वर) को व्याप्त करने वाला और उन सबसे बड़ा जो मेरा अभिनिवेश था वह जिस प्रकार निवृत्त हो उस प्रकार आकर आपने मेरा आलिंगन किया । अहो ! यह कैसा विलक्षण स्वभाव है ? । ( भगवान् श्रीराम ने वनवास से लौटने पर श्रीभरतजी को गोद में बैठाकर प्रेम से जैसे हृदय से लगाया, उसी प्रकार श्रीशठकोप सूरि को भी, उनकी प्रभु से मिलने की तीव्र इच्छा को शान्त करते हुए सामने आकर भगवान् ने सप्रेम हृदय से लगाया । इस प्रकार आल्वार अपने मनोरथ की परिपूर्णता से कृतकृत्य हो गये ) ॥ १० ॥
 
-</details>
 </details>
 </details>
 
@@ -137,5 +154,21 @@ You came to me, removed my desires and joined me.
 मुक्तर्गळैयुम् सूऴ्न्द सङ्गल्ब ज्ञाऩ मुडैयवऩाय् ऎल्लाम् सूऴ्न्द ज्ञानानन्द स्वरूबऩाऩ नी इव्वळवु आगारङ्गळोडु अऩुबवत्तिऱ्कु वन्दरुळिऩाय् नी सूऴ्न्द वस्तुक्कळुक्कॆल्लाम् मेलोङ्गि निऩ्ऱ ऎऩ् अवा इप्पोदु ताऩ् तीर्न्ददु ऎऩ्ऩै उऩक्कु ऐगान्दिगात्यन्दिगागिङ्गर निलै पॆऱुवित्तु नी उऩ् विडाय् तीर्त्तुक् कॊळ्वदु ऎऩ्ऱो ऎऩ्ऱ ऎऩ् मनोरदम् इप्पोदु मुडिवुऱ्ऱदु। तऩ्योस्मि ऎऩ्ऱु विण्णप्पम् सॆय्दरुळिऩार्।  
 पॆरिय सुडर् ञाऩ विऩ्बमेयो ऎऩ्ऱदै सङ्गल्प्प ज्ञाऩ विषयमाग आगरत्तिल् उरैत्तऩर्। नञ्जीयर् मुदलाऩार् परमात्मस्वरूब विषयमागवुम् कॊळ्ळलामॆऩ्ऱऩर् नाऩ्गामडियिल् सूऴ्न्ददऩिल् ऎऩ्ऱ विडत्तिले उऩ्ऩिल् ऎऩ्ऩामे अदऩिल् ऎऩ विरुप्पदाल् तर्म पूदज्ञाऩमागिऱ सङ्गल्प्पत्तै मुऩ्ऩे कॊळ्वदु तगुम्। आऩालुम् सङ्गल्प्पत्तै मट्टुम् सॊल्वदाऩाल् इऩ्बमे ऎऩ्ऱदु अवसियमिल्लै यागुमागैयाल् सुडर् ऎऩ्ऱ सॊल् अदिगमागवु मिरुप्पदाल्, सुडर् ऎऩ्ऱु तर्मबूदज्ञाऩत्तैक् कॊण्डु, ञाऩविऩ्बमे ऎऩ्ऱु ज्ञानाऩन्द स्वरूबमाऩ परमात्मावैये सॊल्लुगिऱदॆऩ्ऩलाम्। नाऩ्गाम् अडियिल् अदऩिल् ऎऩ्ऱदु इङ्गे सुडर् ऎऩ्ऩप्पट्ट यॆऩ्ऩलाम् आगरमुम् इक् करुत्तिऩाले सङ्गल्प्प ज्ञाऩत्तिऱ्कुम् ऎऩ्ऱ तॆऩ्ग।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र। शूनु-काव्यवर्गवन्नॆल्ला व्यापिसि, अकनु-विस्तीर्णवागि बॆळॆदु, अन्नु उयर्‌ - हत्तु दिक्कुगळल्लि सन्निहितवागिरुव, मुडिविल् - उत्पत्ति विनाशरहितवागि नित्यवाद, पॆरुम- अपरिच्छिन्न वाद, पायो- भोगमोक्षगळिगॆ क्षेत्रभूतवाद मूलप्रकृतिगॆ प्रकारियागि निर्वाहकनागिय, शूनु - स्वज्ञानदिन्द व्यापिसि, अदनिल- अदक्किन्त, पॆरिय- महाद, पर- श्रेष्ठवाद, नल् स्वयं प्रकाशत्वादि वैलक्षण्यवुळ्ळ, मलर्-विकास स्वभाववुळ्ळ, शोदियो- ज्ञानप्रभॆयुळ्ळ आत्मवर्गक्कॆ प्रकारियादवने !, शूनु-प्रकृति पुरुषरन्नु व्यापिसि, अदनिल् पॆरिय-अवुगळिगिन्त महत्तागि श्रेष्ठवाद, शुडर्-कल्याणगुणगळि०द उज्वलवाद, घन इमेयो-ज्ञाना नन्न स्वरूपवळ्ळ नियामकने !, शूनु-तत्रयवन्नू व्यापिसि अदनिल् पॆरिय-अदक्कू मेलॆ बॆळॆदु महत्तमवाद, ऎ अवा-नन्न प्रेमरूपवाद अभिनिवेशवु, अ शास्त्रवागुवन्तॆ, शूनाये- सायुज्यभोगवन्नु उण्टुमाडिदॆयष्टॆ ! ओ-अतिशयवे!
+
+ता॥ कारवर्गवन्नॆल्ला व्यापिसि विस्तीर्णवागि बॆळॆदु हत्तु दिक्कुगळल्लू वर्तिसि उत्पत्ति विनाशरहितवागि नित्यवागिरुव मूल प्रकृतिगॆ निर्वाहकनागियू, स्वज्ञानदिन्द महत्ताद स्वयम्प्रकाश त्यादि गुणविशिष्टवाद ज्योतिरूपवाद आत्मवर्गक्कॆल्ला प्रकारि यादवने ! प्रकृतिपुरुषरन्नु व्यापिसि अवुगळिगिन्त महत्तागि श्रेष्ठ वाद सकल कल्याणगुणोज्जलवाद ज्ञानानन मूर्तिये । तत्र त्रयवन्नू व्यापिसि अदक्कू मेलॆ बॆळॆदु महत्तमवाद नन्न अभिनि वेशातिशयवु शाप्तवागुवन्तॆ सायुज्य भोगवन्नु ननगॆ तन्दु उपकरिसि इरुत्तियॆ ! एनु आश्चर !
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+It was the exuberance of the Āḻvār’s love unto God that egged him on to the extreme length of binding Him upon oath, in the name of His Consort, Śrī Mahālakṣmī, vide second song of this decad. The Lord could not but respond immediately to the ardent call of the Āḻvār, saturated with God-love. And so, He did hasten to the devotee and held him in tight embrace. This was the only way the Lord could avoid being engulfed by the Āḻvār’s love for Him, which had. by now. developed to such an enormous extent like whirlwind that it assumed supra-cosmic proportions, transcending all the three entities or principles, namely, matter (Acit), soul (Cit, the Jiva) and Īśvara (the Supreme Lord, the Inner Controller of one and all, the great Ordainer). Finding that the Lord had forestalled him and proved more than a match for him by shedding on him His love, far more intense than even his own, and thus setting him at rest, the Āḻvār gratefully acknowledges the Lord’s great gesture.
+
+It is quite an ordinary principle, amply borne out by our everyday experience, that our longing for a particular object, however intense, ceases simultaneously with its fulfilment. In other words, the moment the object of our heart is achieved, the yearning therefor is set at naught—“Iccāyā viṣaya siddhyā nāśah”. For example, the thirst is quenched by drinking water and hunger vanishes when one is fed. And so, one way of interpreting this song would be, that the Āḻvār’s longing for the Lord, deep and intense beyond words though, ceased when he attained Him. There is yet another interpretation, far more interesting, rather, edifying. It is not as if the Āḻvār’s love, which had gathered momentum down the years, had been set at naught altogether but it dwindled down to negligible proportions, when compared with the Lord’s astounding love for him, as revealed in the finale of this great saga of Divine Love.
+
+The Āḻvār’s love, which was fast encompassing all the three Principles like the forest fire of menacing proportions, pales into insignificance, having regard to the magnitude and intensity of the love now exhibited to him by the Lord, which is comparable to Śrī Rāma’s patronising and parental love to Bharata, on their reunion at the end of ṭhe long exile. Bharata was lifted by Rama unto his lap and held in sweet embrace, like unto the fond father fondling the child, restored to him after years of separation.
 </details>
 </details>

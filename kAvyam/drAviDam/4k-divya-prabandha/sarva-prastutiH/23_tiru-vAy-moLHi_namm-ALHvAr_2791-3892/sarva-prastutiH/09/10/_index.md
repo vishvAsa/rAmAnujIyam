@@ -4,6 +4,14 @@ title = "+१० मालैनण्णि"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+सर्वश्रैष्ठ्यात् स्वकीयैरपि जगदवनाद् अण्डषण्डाधिपत्यान्  
+नीलाया वल्लभत्वाद् अमृतवितरणाद् भक्तसुस्निग्धभावात् ।  
+दासानां सत्यभावाद् अतिसुजनतयाऽथो जगत्कारणत्वात्  
+श्रीमान् वेलाप्रतीक्षो भवभयहरणे चेत्यभाणीत् शठारिः ॥ (9-10) 112
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 प्राप्तिप्रदानसमयोयम् इति प्रकाश्य  
@@ -14,7 +22,7 @@ title = "+१० मालैनण्णि"
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००, प्रवेशम्)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - १०</summary>
 
@@ -65,6 +73,7 @@ title = "+१० मालैनण्णि"
 [^10_0_1_1]: परकाल-नायिकाम् । तमिळ्-प्रबन्ध-प्रसिद्धो वृत्तान्तः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - १०</summary>
 
@@ -79,5 +88,11 @@ title = "+१० मालैनण्णि"
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+In the eighth decad of this Centum, the Āḻvār exhibited his inordinate longing for communion with the Lord and his great grief, due to the non-realisation of the union longed for, found expression in the following decad. Seeing the Āḻvār, in such dire distress, the Lord spoke to him thus: “Well, your grief apart, mine is indeed greater than yours, inasmuch as I have not, as yet, got at you and the privation is mine; it is only for your sake that I have come down, all the way, from the High Heavens to the holy centre of Tirukkaṇṇapuram, near at hand. Surely, I will grant you your desire, at the end of the current span of life”, Thus placated, the Āḻvār gives vent to his joy, in this decad. The fifth song of this decad is the topical one, stressing the fact that the Lord is the great Benefactor, the granter of Mokṣa (eternal emancipation) when the body falls off, at the end of the current span of life.
+
+Once again, the Saint, with his characteristic compassion for the sorrowing mankind, sunk deep down the ocean of ‘Saṃsāra addresses them all. He preaches unto them, the path of loving surrender to the Lord who is easily accessible to one and all, at the holy Tirukkaṇṇapuram, bent upon retrieving the votaries. Even if they cannot perform the physical act of prostration at the feet of the Lord, with unflinching faith, surrender unto Him calls for, the mere mention of the name of that holy centre, Tirukkaṇṇapuram will deliver the goods (vide tenth song of this decad).
 </details>
 </details>

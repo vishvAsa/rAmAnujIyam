@@ -38,6 +38,22 @@ of the sapphire-colored lord of the gods in the sky.”
 
 पराङ्कुशनायकि ताने पतियन्नु तिरुप्पेरैगॆ कळिसिकॊट्टिद्दरू ईग, आ विरहवन्नु ताळ लारदे, तानू अल्लिगॆ होगुवॆनॆन्दु हॊरटिद्दाळॆ. आदरॆ, अवळ सखियरू, मनॆय हिरियरू, अक्कपक्कद ऊरिनवरू अवळन्नु ऒब्बळे होगदन्तॆ तडॆयुत्तिद्दारॆ. अवरिगॆ, ईग तानिरुव परि स्थितियन्नु इवळु विवरिसुत्तिद्दाळॆ. “सुगन्ध परिमळ बीरुव सुन्दर कप्पु कूदलुळ्ळ सखियरे\! तायन्दिरे\! बेरॆ ऊरिनिन्द बन्दिरुववरे\! निम्म मातिनिन्द निन्नन्नु नीम इल्लि कट्टि हाकलारिरि, निम्म कूदल परिमळवू नन्न न्नु तडॆयलारदु”.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+हे सणता मातर इमा ययं च पार्श्वस्थित शिं नैव हि मे वशं मम सदा दुर्निग्रहं भाति च । सं भात्यधरे हि बिद्द सदृशे नक्कनं श्रीपते -  
+बेराख्यपुरे तस्य तु हरेः कृष्णस्य देवेशितुः ॥  
+सप्तम शतक.
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Ye, mates with dark hair aromatic, ye, elders and neighbours,  
+Gone out of hand, My mind, I can’t control; day and night,  
+Ahead of me it goes and lurks in the lips, like unto red fruit,  
+Of Kaṇṇaṉ, the heavenly Lord of sapphire hue, Who stays  
+In Teṉtiruppēreyil with lands fertile and flower gardens full of honey bees.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३४७६ - ०२</summary>
@@ -68,7 +84,7 @@ of the sapphire-colored lord of the gods in the sky.”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
 
@@ -88,6 +104,7 @@ of the sapphire-colored lord of the gods in the sky.”
 [^55_ast]: सौगन्ध्ये साम्यम् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
 
@@ -95,7 +112,6 @@ of the sapphire-colored lord of the gods in the sky.”
 
 + हे सुगन्धित काले केशपाश वाली सखियों ! माताओं ! पड़ोस की महिलाओं ! मैं अपने इस स्वतन्त्र मन को रोक नहीं सकती, यह मेरे वंश में नहीं है; क्योंकि यह तो रात-दिन जाकर भ्रमरों से परिपूर्ण पुष्प-उद्यान एवं शीतल जल युक्त [[केंदारों|केदारों]] से परिवेष्टित मनोहर तिरुप्पेरै दिव्यदेश में विलक्षण रूप से विराजमान परमपदनाथ, नीलमणि वर्ण ( श्यामसुन्दर ) श्रीकृष्ण के लाल फल के समान स्निग्ध अधरों के सौन्दर्य में मग्न हो गया है ॥ २ ॥
 
-</details>
 </details>
 </details>
 
@@ -146,5 +162,26 @@ of the sapphire-colored lord of the gods in the sky.”
   
 नाऩम् - वासऩै। नाऩमावदु नावि। म्रुगनाबि कत्तूरि ऎऩ्ऱालुम् वासऩै कुऱित्तदेयाम्। नाऩम् कॊण्डु कुऴलुक्कु अलङ्गारम् सॆय्दु वन्दीर्गळे, विट्टुप् पिरिन्दु वियसऩप्पडुम् ऎऩदु तोऴिगळायिरुन्दु। इह्दॆऩ्? नीङ्गळ् अलङ्गारमिऩ्ऱियिरुक्क नाऩ् पॊऱुक्कमाट्टेऩ् ऎऩ्ऱु ताऩे। इदु उङ्गळुक्कु ऒक्कुम्। अदऩाल् नी उऩ् कालम् नाऩम् सेरुम् वऴियैप् पार् ऎऩ्ऱु कुऱिप्पिडुगिऱीर्गळॆऩ्ऱे निऩैक्किऱेऩ्, ऎऩ् तोऴिगळॆऩ्ऱु। अवऩ् कॊण्डळित्त नाऩत्तै तरित्तु अवऩदु कुणङ्गळै निऩैक्कच् चॆय्गिऱीर्गळ्। इदुदाऩ् तोऴिगळुक्कुम् पिऱर्क्कुमुळ्ळ वासि। उङ्गळिडम् उळ्ळ परिवालेये कौरवक्रमत्तिले उङ्गळै मुऩ्ऩम् विळिक्किऱेऩ्। नीङ्गळ् माऱिऩाल् मऱ्ऱवरै ऎळिदिल् माऱ्ऱ वल्लेऩ्। आगैयाल् तोऴिगाळ्! उङ्गळै ‘वाचा धर्ममवाप्नुहि वासा तर्ममवाप्नुहि‘ ऎऩ्ऱु सिऱिय तिरुवडियैप् पिराट्टि वेण्डिऩाऱ् पोले वेण्डुगिऱेऩ्। मऱ्ऱवरैयुम् पिराट्टि रावणऩैये पार्त्तु, ‘साधु रावण रामेण मां समानय दुःखिताम् सादु रावण रामेण माम् समानय तुक्किदाम्‘ ऎऩ्ऱु वेण्डिऩाऱ् पोले वेण्डुवेऩ्। अवऩ् वाऩत्तिले ओर् इडैयूऱुमिऩ्ऱि ऎल्लोरुक्कुम् पलऩ् पॆऱविरुप्पवऩ् कोबिगळ् पोऩ्ऱु तण्णियराऩारैयुम् तऩक्कु वसमाक्कक् कण्णऩाय्त् तोऩ्ऱि अप्पोदुम् अऩुबविक्कप् पॆऱाद ऎऩ्ऩैप् पोऩ्ऱारुक्कागत् तिरुनाट्टुक्कु मेलाऩ तिरुप्पेरॆयिलिल् अङ्गुप् पोले वीऱ्ऱिरुन्दु मुऩ् ऎऩ्ऩुडऩ् कलन्द कालत्तिले पुगर् उऱ्ऱ कऩिवायिऩ् पुगरै अङ्ङऩमे कात्तु ऎऩ्ऩै ऎदिर्प्पार्त्त वण्णमिरुक्किऱ पोदु ऎऩ् नॆञ्जु ऎऩ्ऩै अङ्गुच् चेर्क्कामल् निऱ्कुमो? आगैयाल् नॆञ्जु ऎऩ् वसमऩ्ऱु। नाऩे अदऱ्कु वसम्। उङ्गळुक्कु नाऩ् वसमल्लेऩ्। ऎऩक्कु नीङ्गळ् वसमागि सेषियिऩ् उगप्पुक्काग नडन्दु कॊळ्वीर्गळागिल् अक् कऩिवायिऩ् पुऩ्सिरिप्पुक्कुप् पात्तिरमावीर्गळ् ऎऩ्ऱबडि। (२)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र! नान- परिमळ द्रव्य (तैलादि) गळिन्द अलङ्कृतवाद, करुब्बु ल्-नीलवाद केशगळुळ्ळ, तोमार् काळ् – सखियरे, अन्नॆ यर् काळ्-जननियरे, अयल् शेरियिर् काळ् - पक्कद बीदियल्लि वासमाडुववरे, र्ना नानु, तनि स्वतनवाद इ नॆ स्सन्नु, काक्क मार्ट्‌ - रक्षिसलारॆनु (तडॆयलारॆन- 
+E 
+- ई मन 
+ऎ वशमनु- (इदु) नन्न वशदल्लि इल्ल. इदु-इदु, इरा पकल्- रात्रियू हगलू, फोम् होगि, र्तेमॊयु-भ्रमरगळिन्द भरितवाद, वून्नॊनिल् पुषोद्यानगळुळ्ळ, तण् पणै - शीतळवाद सस्यादिक्षेत्रगळिन्द परिवृतवाद, र्तॆतिरुप्पॆगैयिल् “र्तॆ तिरुप्प- ऎम्ब श्रीबेर पुरदल्लि, वीरुव वासमाडुत्तिरुव, ना नप्पिरा- परमपदनाथ नॆम्ब स्वामियाद मणिवण्ण-नीलमणिवर्णनाद कर्ण्ण-श्रीकृष्णन, कॆम्‌ कनिवार्यि-कॆम्पाद बिट्ट फलदन्तिरुव अवर पुटदकानियल्लि, तिन्त्तदु सक्तवागिदॆ. (नन्न मनस्सु. ननगॆ वशवागदॆ अवन बिम्ब धरदल्लि सक्तवागिदॆ )
+
+ता॥ दिव्य परिमळभरित केशालङ्कृतॆगळाद सखियरे! जननियरे! पक्कद बीदियल्लि वासमाडुव जनरे केळिरि, (नन्नन्नु नीवु वृथा निन्निसि एनुप्रयोजन ?) ई नन्न मनस्सु ननगॆ वशवागदॆ स्वतवागि होगि अवनल्लि सेरिबिट्टिदॆ. इदु रात्रियू हगलू होगि, पुष्प द्यान सस्यक्षेत्रादि परिवृतवाद श्रीबेरपुरदल्लि वासमाडुव परम पदनाथनाद नीलमणिवर्णनाद आ श्रीकृष्णन बिम्बाधर पुटदल्लि सक्स् वागि बिट्टिदॆ. (नानेनु माडलि?-नानु अल्लिगॆ होगिये तीरबेकु. ऎन्दु भावव).
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The apparent incongruity of the mates appearing before the disconsolate Nāyakī with their hair nicely tended and perfumed, is reconciled by Nampiḷḷai, as follows:—
+
+When the Nāyakī was in communion with the Lord, the flowers worn and discarded by Him would be picked up by the mates and worn by them even if they be mere shreds. The perfume therefrom is everlasting and it serves to sustain the Nāyakī, when the Lord is not beside her, as at present.
+
+Alternately, it could be that the mates, bent upon rallying the Nāyakī round, should not themselves present a picture of dejection, with dishevelled hair. This is like Lakṣmaṇa having kept himself fit for serving Rāma, although the former’s grief was by-no-means less than that of the latter over the abduction of Sītā.
+
+\(ii\) The worldlings cannot be weaned away from sensual pleasures even as the Nāyakī cannot be weaned away from God-head. The God-bent mind of the Nāyakī has taken a leap ahead of her and got absorbed in Him completely. There is, therefore, no question of her being brought round by any one, not even the concerted action of the mates, mother and neighbours. Instead of the mind being subordinate to her, it is now the other way round. In short, the Nāyakī, enthralled by the Lord at Tiruppēreyil, is beyond recovery, from the point of view of the worldlings to whom she is lost altogether.
 </details>
 </details>

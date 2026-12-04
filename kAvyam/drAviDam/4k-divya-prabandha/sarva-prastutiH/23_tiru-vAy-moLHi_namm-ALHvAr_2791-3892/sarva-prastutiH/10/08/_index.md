@@ -4,6 +4,14 @@ title = "+०८ तिरुमालिरुंशोलैमलैयॆन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+लक्ष्मीकान्तत्वयोगाद् विपदि सखितया दिव्यदेशस्थितत्वान्  
+मोक्षोद्योगात् तदर्थं कृतशपथतया सर्वतः सन्निधानात् ।  
+दृष्ट्यन्तःसन्निवासाद् अतिवितरणतः स्वस्वभावप्रकाशात्  
+स्वामित्वात् तुष्यतीत्थं स्वयमनुपधितः श्रीपतिश्चेत्यगायि ॥ (10-8) 21
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 व्यामोहम् आत्मनि विलोक्य विभोर् अवेलम्  
@@ -14,7 +22,7 @@ title = "+०८ तिरुमालिरुंशोलैमलैयॆन
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००, प्रवेशम्)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ८</summary>
 
@@ -35,6 +43,7 @@ title = "+०८ तिरुमालिरुंशोलैमलैयॆन
 भक्तिपर्यन्तान् दशाविशेषान् उदपादयत् । ' तदेतत्पूर्वमेव कुतो न कृतम् ?' इति 'पृष्टस्यास्य प्रत्युत्तरतया वक्तव्यस्य कस्यचिदभावान्निरुत्तरोऽतिष्ठत्' इत्य् अवलोक्य, एवं तेन स्वविषये कृतं विषयीकारं तद्धेतून् तस्य कृपादि-गुणांश् चानुसन्धाय 'अयम् अप्य् एको निर्हेतुक-विषयीकारो भवति कीदृशोऽयम् ?' इति तत्रातीव निमग्नो विस्मितो भूत्वा हृष्टः सन् गर्वितो भवति ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ८</summary>
 
@@ -44,5 +53,21 @@ title = "+०८ तिरुमालिरुंशोलैमलैयॆन
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+In the sixth decad of this centum, the Lord was indeed in great hurry to take the Āḻvār to Heaven but His speed got somewhat arrested, in the last decad, due to His passionate love for the Āḻvār’s physical frame as well and His resultant desire to lift him up bodily to Heaven. The Āḻvār had to do quite a bit of talking and impress upon the Lord, the non-feasibility of his ascent to Heaven, in this physical body and ultimately the Lord had to yield.
+
+And now, when the stage is eventually set for the Āḻvār’s Heaven-bound journey, the Āḻvār intercepts and accosts the Lord as follows:
+
+> “My Lord, how is it that You, Who are now in such great hurry to put
+> me in Heaven, had coolly allowed me to drift and struggle in this land
+> of dark nescience, all these days? Pray let me know what precisely are
+> the underlying reasons for Your age-long indifference and Your present
+> predilection.”
+>
+> (see the ninth song of this decad).
+
+The Lord was quite aware that the Āḻvār, endowed by Him with knowledge full and complete, was a hard nut to crack and he could effectively counter all His arguments. He, therefore, discreetly kept silent, looking away from the Āḻvār, leaving it to the latter to conclude that it would but be futile to question the ways of the Sovereign Lord with unbridled independence. The Āḻvār was also quick to realise that the present dispensation of the Lord was but the influx of His sweet spontaneous grace, totally unrelated to the merit in him. It is this voluntary grace of the Lord that the Āḻvār dwells upon, in this decad, and rejoices.
 </details>
 </details>

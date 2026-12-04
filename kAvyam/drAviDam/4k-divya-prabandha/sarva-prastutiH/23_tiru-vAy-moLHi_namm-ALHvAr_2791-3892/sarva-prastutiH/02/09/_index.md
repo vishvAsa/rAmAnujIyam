@@ -8,6 +8,14 @@ title = "+०९ श्रीः श्रियै"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+श्रद्धेय-स्वाङ्घ्रि-योगं शुभ-मति-कर-दं स्तोत्र-सामर्थ्य-हेतुं  
+स्वार्थी-कारोपकारं स्मृति-रस-शमिधान्यादरं+++(=??)+++ प्रीति-वश्यम् ।  
+**प्राप्तौ** कालाक्षमत्व-प्रदम् अ-मृत--रस-ध्यानम् आत्मार्पणार्हं  
+वैमुख्याद् वारयन्तं वृत-परिचरणं चक्र-पाणिं **जगाद** ॥ (2-9) 31
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 मोक्षादरं स्फुटम् **अवेक्ष्य** मुनेर् मुकुन्दे  
@@ -41,7 +49,7 @@ title = "+०९ श्रीः श्रियै"
 अपेक्षिप्पारिल्लामैयाले नाम् कॊडुत्तुप् पोरुमदुवुमल्ल; अव्वऴि पुल्लॆऴुन्दु पोयिऱ्ऱु काणुम्” ऎऩ्ऱु अवऩ् अनादरित्तिरुक्क; पुरुषऩ् अर्थिक्क वरुमदिऱे पुरुषार्थमावतु। “इप्पेऱित्तऩैयुम् नाऩ् पॆऱ्ऱेऩाग वेणुम्” ऎऩ्ऱु इवर् अपेक्षिक्क, अवऩुम् तलैदुलुक्कप्पॆऱ्ऱाराय्त् तलैक्कट्टुगिऱार्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ९</summary>
 
@@ -84,6 +92,7 @@ title = "+०९ श्रीः श्रियै"
 [^9_0_8]: सा तु 'दासोऽहम्' इति ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ९</summary>
 
@@ -96,5 +105,21 @@ title = "+०९ श्रीः श्रियै"
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+This decad pinpoints the concept of ‘*Puriṣārtha*’ the ultimate value of the final goal of every individual. In the preceding decad, frequent references were made by the Āḻvār to the Eternal Land of absolute bliss. On hearing these, the Lord thought He would rather put the Āḻvār in Heaven if that was all His desire and accordingly told him, “Well, you can have the Mokṣa, as desired”, It is now and here that the position gets crystallised. The Āḻvār revolves in his mind and concludes that any thing granted by the Lord, by way of catering to his desire instead of His own, is not worth having, and even heaven attained this way, would be little better than hell. The real ‘*Puruṣārtḥa*’, or ultimate value lies in whatever is bestowed by the Lord out of His own free grace and liking.
+
+And so, the Āḻvār speaks out his mind, as follows:
+
+> “My Lord, it makes absolutely no difference to me whether 1 am in
+> heaven as the partaker of the endless bliss there or in the state of
+> *Kaivaḻya*, lost in self-enjoyment or get consigned to the gloomy
+> abyss, if it is all your sweet will and dispensation. On the other
+> hand, I will not hesitate to decline even the gift of heaven, if it is
+> bestowed on me just for my gratification. And so, may it please you to
+> so ordain my goal as to make it coincide solely with your desire”.
+
+Here is a clear enunciation of the paramountcy of the Lord’s will, in total subjugation of the egoistic compulsions of the Individual. It is indeed very hard to find the Subject who can appreciate and fall in line with the Āḻvār’s lofty train of thought, totally bereft of egoistic impulses and putting his whole weight on the Lord. It was for this very reason that Empār, the great preceptor, is said to have screened his audience and closed the gates of the lecture hall before discoursing on this decad.
 </details>
 </details>

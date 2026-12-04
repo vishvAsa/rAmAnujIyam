@@ -34,6 +34,21 @@ O heart, I will not go to hell—let us laugh at it.
 
 तिरुवाय्प्पाडियल्लि नॆलॆसिरुव स्वामियु वैकुण्ठक्कॆ होगलु आसॆपडुव ऎल्लरिगू अदरल्लि होगलु एरुमदक्कॆ बेकाद उपायवागि, भक्तियन्नु, प्रपत्तियन्नू आमूलक अर्चिरादि मार्ग वॆम्ब दारियन्नू अवने तोरिसिद्दानॆ. मधुतुम्बि हॆच्चागुत्तिरुव हॊगळिरुव तुळसियन्द अलं करिसल्पट्ट दिव्यपादगळन्नु अवनअनुग्रहदिन्द नन्नतलॆय मेलिरिसिकॊण्डॆ, अवन स्पर्शदिन्द तम्पाद मैयन्नुळ्ळ गरुडनमेलॆ अवनु सन्तोषदिन्दलू, तनगॆ भोग्यवागिरबेकॆन्दलू बहळ प्रीतियिन्द अवन मेलेरिकॊण्डु सञ्चरिसुत्तानॆ. अष्टे प्रीतियिन्द नन्नतलॆय मेलॆ तन्न पादगळन्नु इरिसिद्दानॆ मनवे\! हीगाद मेलॆ, अवनन्नु बिट्टु अगलुमदॆम्ब नरकक्किन्त बेरॆ नरक विदॆये\!निजवाद नरकवॆम्बुदन्नु आ स्वामिये परिहास्यमाडि, आ नरकवन्नु नमगॆ तोरसदन्तॆ तप्पिसुत्तानॆ.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+दिव्यं धाम परं प्रयातुमपि नस्सन्मार्गदायी हरि - श्श्रीवाट्टार - प्रभुरेष पूर्वमवदद्यां रीतिमेव स्वयम् । तां प्राप्याद्य तु तार्क्ष्यवाहचरणौ तावेव नौमि प्रियौ भाति श्री तुलसीवरो मम शिरस्येवं हता दुर्गतिः ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+I am on my heavenly ascent and the Lord enshrined  
+In Tiruvāṭṭaṟu is here to guide me *en route*, as of yore ordained,  
+Laugh down, my mind, the world that hitherto kept you bound;  
+Implanted on my head are the feet, well adorned  
+By the honey-studded tuḻaci flower, of the Lord,  
+Who roams about on His lovely mount, the Garuḍa.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८४२ - ०५</summary>
@@ -59,7 +74,7 @@ O heart, I will not go to hell—let us laugh at it.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
 
@@ -83,6 +98,7 @@ O heart, I will not go to hell—let us laugh at it.
 [^6_5_7]: गरुडपुरस्कारेण प्राप्तत्वात् । [[P623]]
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
 
@@ -91,7 +107,6 @@ O heart, I will not go to hell—let us laugh at it.
 + परमपद जाने के लिये अचिरादि मार्ग को प्रदान करने वाले तिरुवाटार क्षेत्र के स्वामी के पूर्व में कहे हुए वचनानुसार हमें ऊपर चढ़ने का सौभाग्य मिल रहा है; हे मन ! अब नरक तुल्य इस संसार का उपहास करो । मधु बहाने वाली सुलसी से सुगन्धित श्रीपाद वाले, दर्शनीय गरुड़ पर स्वयं आरूढ़ होकर संचार करने वाले (गरुडवाहन ) भगवान् के युगल चरणारविन्द मेरे मस्तक पर विराज- मान हैं । ( भगवान् का पूर्व में कहा हुआ वाक्य है— अहं त्वा सर्वपापेभ्यो मोक्षयिष्यामि मा शुचः )
 ॥ ५ ॥
 
-</details>
 </details>
 </details>
 
@@ -135,5 +150,26 @@ O heart, I will not go to hell—let us laugh at it.
 तिरिवाऩदाळ् ऎऩ्ऱ पाडत्तिले तिरिवाऩुडैयदाऩ ताळॆऩ्ऱदु पॊरुळ्। तिरिवाऩदाळ् ऎऩ्ऱु पऩ्ऩीरायिरप्पडि पाडम्। तिरिगिऩ्ऱवऩिऩ् अप्पडिप्पट्ट तिरुवडि यॆऩ्ऱदु अदऩ् पॊरुळाम्।  
 अवऩ् ताळिऩै तलैमेलागुगै परम पलम्। कुऱुगुवदै मेले कूऱुवर्। अदऱ्कु मुऩ् इदु पॆऱ्ऱदॆङ्ङऩ् ऎऩ्ऩिल्-इवरैत् ताऩ् अऴैत्तुच् चॆल्वदऱ्कु अऱिगुऱियाग अवऩ् इवरदु सिरस्सिल् तिरुवडिगळ् निऩ्ऱ पावऩैयै विळैवित्ताऩ्। अदऩै उण्मैयिले कॆरुडऩिऩ् तिरुक्कैगळिऱ् सेर्वदु पोलवे अवऩे पुऱप्पट्टु इङ्गु वन्दु तऩ् तलैयिल् सेर्न्ददाग निऩैत्तु अदऩिऩ्ऱु मोक्षम् सॆल्वदैयुम् निच्चयित्तारॆऩ्गै। वाऩेऱ वऴिदन्द इत्यादियुम् इवरुक्कु वऴियैक् काण्बिप्पदागवुम् इवर् एऱुगिऱदागवुम् तन्द तोऱ्ऱत्तिऩालो ऎऩ्ऩिल्-अदु वरप्पोवदिऩ् ऊहम् ऎल्लोरुक्कुम् वाऩेऱ वऴियैप् पडैत्तु उबदेसित्तरुळिऩवऩ् ऎऩ्ऱु पॊदुवागवुम् सॊल्वदाम्। एऱप् पॆऱुगिऩ्ऱेऩ् ऎऩ्ऱु वरप्पोवदागच् चॊऩ्ऩदे। इदु इवरुडैय ऊहमुमाम्। नरगत्तैप् पार्त्तुच् चिरिक्किऱ नॆञ्जिऩ् पेच्चुमाम्। अप्पोदु, ऎऩ्ऱु ऎऩ ऒरु सॊल् सेर्त्तु नगु ऎऩ्बदोडु इयैप्पदु। ऎदिर् कालत्तियदे सॊल्लप्पडुगिऱदॆऩ्ऱु अप्पोदु तॆळिवाम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र। र्वा -परमपदवन्नु हत्तलु, वत्तितन्न-अर्चिरादि मार्ग वन्नु उण्टुमाडिद, वाग्दा र्णा-तिरुवारायस्वामियाद सर्वॆ श्वरने, पणिवये-पूर्वदल्ले नियमिसिदप्रकारदल्ले, शॆम् पवै-सुन्दरनाद गरुडनन्नु, र्ता एरिर्वा-तानु हत्ति सञ्चरिसु तिद्दानॆ. अवन * ताळि - आ पादयुगवन्नु, र्ना ए - नानु मेलक्कॆ हत्तलु सॆटुकिर्ने-हॊन्दुत्तेनॆ. र्ते ए-मधुभरितवाद, 
+562 
+दशम शतक, 
+मलर् तुळवम्-पुष्पगळुळ्ळ तुळसियु, तिक प्रकाशिसुव, पार्द पादगळुळ्ळवन्नु र्ऎ तलै मेलॆ 
+
+नन्न तलॆयमेलॆ इरुत्तानॆ. (आदुदरिन्द) नॆ - मनस्से, नरक - संसारवॆम्ब नरकवन्नु, नकु- परिहासमाडि ध्वंसमाडु.
+
+ता॥ नावु परमपदवन्नु हत्तलु आर्चिरादि मार्गवन्नु एर्पडिसिद तिरुवाट्टा क्षेत्रद स्वामियु गरुडारूढनागि सञ्चरि सुत्तिद्दानॆ. अवन पादयुगवन्ने हॊन्दि नानु मेलक्कॆ हत्तलु यत्निसुत्तेनॆ, मधुभरित कुसुमावृतवाद तुळसियॊडनॆ प्रकाशिसुव पादगळुळ्ळ आ स्वामियु नन्न तलॆयमेलॆ निन्तिद्दानॆ, आदुदरिन्द ऎलै मनस्से ! नीनु नरकवन्नु (परिहासमाडि) छेदिसु.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The Āḻvār is indeed very jubilant over the immediate prospect of his ascent to Heaven through that exalted and exhilarating route, known as ‘Arcirādi mārga He sees in the Lord at Tiruvāṭṭāṟu, his keen escort, on his Heaven-bound journey. As a matter of fact, the Āḻvār has still not got off the ground and yet, so sanguine is he of his ascent to Heaven that he feels that he is already well on the way.
+
+\(ii\) The Āḻvār points out to his mind that the Lord has placed His good offices at his disposal, during his ensuing journey through the stellar route, true to His assurance of yore, ‘Mokṣayiṣyāmi Māśucaḥ’ (Bhagavad Gītā XVIII.66). The mind wishes to know what precisely the Āḻvār expects of it, at this crucial juncture and the Āḻvār wants it to scornfully laugh at the hellish existence he had hitherto eked out, wallowing in the stye of worldly life, miserably bound down to home and hearth. The original text of this song specifically says that the Āḻvār called upon his mind to laugh at ‘hell’ but it need not be literally taken so, as life over here, entailing the ungodly pursuit, the scramble for food and raiment, is just as bad as hell. It is a disdainful laughter of dissociation from ‘Saṃsāra which had kept the Āḻvār in its unrelenting grip, for ages. Piḷḷai Aḻakiya Maṇavāḷa Perumāḷ Araiyar, who was confined to sick-bed for quite some length of time, received one day the temple honours, the garland worn by Lord Raṅganātha and the head-gear, sent to his residence, signifying the Lord’s benedictive send-off of the ailing devotee to Heaven. Thereupon, the savant recited this song and called upon his mind to laugh down his malady.
+
+But then, it might be asked whether the Āḻvār should not have done all this jeering at ‘Saṃsāra’, his erstwhile comrade of ages, from the yonder side of Heaven, instead of doing it, while he is still in this land. Well, the Āḻvār has not the slightest doubt about his impending ascent to Heaven and actually, he has before him the glorious vision of the Lord sporting the honey-studded tuḻaci garlands, mounted on Garuḍa. The Āḻvār is indeed amazed at that he bears on his head the feet of the Lord, although He is mounted aloft, on Garuḍa’s hefty back.
 </details>
 </details>

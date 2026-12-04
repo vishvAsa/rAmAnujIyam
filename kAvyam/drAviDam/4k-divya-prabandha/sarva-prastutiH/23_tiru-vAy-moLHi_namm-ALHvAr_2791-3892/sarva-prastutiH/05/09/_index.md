@@ -6,6 +6,14 @@ title = "+०९ मानेय् नोक्कुनल्लीर्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+स्मामित्वात् संश्रितानाम् उपकरणरसात् स्वेष्टसंश्लेषकत्वात्  
+सर्वास्वादत्वभूम्ना कपटवटुतया दारुणापत्सखत्वात् ।  
+दिव्यस्थानोपसत्त्या भ्रमदरिभरणाच्चापि नारायणत्वाद्  
+अत्यासन्नः श्रितानां भवति हरिरिति प्राह कारेस्तनूजः ॥ (5-9) 67
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 अन्यम् मुनिः प्रतिहतस् तत एव खेदाद्  
@@ -16,7 +24,7 @@ title = "+०९ मानेय् नोक्कुनल्लीर्"
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००, प्रवेशम्)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ९</summary>
 
@@ -35,6 +43,7 @@ title = "+०९ मानेय् नोक्कुनल्लीर्"
 [^9_0_6]: ब्रह्मणो मानसपुत्राः ऋषयः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ९</summary>
 
@@ -46,5 +55,9 @@ title = "+०९ मानेय् नोक्कुनल्लीर्"
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+A frustrated Āḻvār turns his attention on yet another pilgrim centre, named Tiruvallavāḻ (in Kerala), the coveted communion with the Lord at Tirukkuṭantai not having materialised. Even so, he couldn’t get there, being obsessed with the fragrance wafted across from there along with the breeze, the musical drone of the bees humming in the orchards over there, the vedic chantings etc. Thus stranded, *en route*, the Āḻvār assumes the state of Nāyakī who speaks out her infatuation to her mates. Of course, it is all mental experience and no physical movement, as such, is involved.
 </details>
 </details>

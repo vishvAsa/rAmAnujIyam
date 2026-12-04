@@ -33,6 +33,21 @@ that is pure and divine.
 
 स्वामिय दिव्यपादगळन्नु आशयिसुमदक्कॆ इदे सुलभवाददारि ऎन्दु अरित नानु सन्तोषपट्टॆ. अदरिन्द आनन्द भाष्प तुम्बिद नन्न कण्णुगळु प्रकाशमानवादम. (हॊळॆदम). गिळिगळु मधुबरितहूमगळुळ्ळ तोटगळल्लि अत्तिन्दित्त हाराडुत्तिरुव तोटगळुळ्ळ तिरुप्पेरै नग रदल्लिरुव स्वामियन्नु आशयिसिदॆनु. अवनु रजस्सु, तमसुगळिल्लद केवल शुद्ध सत्वदिन्द माडिद परमपदवाद वैकुण्ठवन्ने ननगॆ कॊडुवनु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+प्राप्यं हि भाति सुलभं मम चेति नेत्र- द्वं प्रहर्षभरितं हृदयं प्रकृष्टम् ।  
+आनन्दवानहमहा ददाति विष्णु श्रीनामपुरधिपतिः परमं पदं मे ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+The Lord dwelling in Tiruppēr, surrounded by orchards lovely,  
+The home of parrots, is on the point of bestowing on me  
+The immaculate Heaven of splendour great; rejoice do my eyes  
+That the high Heaven is brought by the Lord’s grace  
+Within my easy reach and my mind with joy does dance.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८६३ - ०४</summary>
@@ -58,7 +73,7 @@ that is pure and divine.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
 
@@ -76,6 +91,7 @@ that is pure and divine.
 शुक-विहारवद् इत्यादि - नित्य-वसन्तैर् उद्यानैर् आवृतस्य तिरुप्पेर्-दिव्यदेशस्य स्वामी । वैशद्यवद् इत्यादि — तमःप्रद-महापृथिव्यां (स॰ १०.६.१,)विलक्षणं दिने दिने वैशद्य-प्रदं, पुनरावृत्ति-शून्यत्वेन वर्तमानम् उन्नताकाशं यत् - ब्रह्मादीनां स्थानात् परतरं परमपदं तन् मम दातुं निश्चयं कृत्वाऽतिष्ठत् ॥ ४ ॥
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
 
@@ -83,7 +99,6 @@ that is pure and divine.
 
 + दुर्लभ प्रभु इतने सुलभ हो गये - यह देखकर मेरे नेत्रों के प्रसन्न होने पर, मैं हर्षित चित्त- वाला होता हुआ आनन्द युक्त हो रहा हूं । शुकों के नित्य विहार से युक्त उद्यानों से परिवृत तिरुप्पेर दिव्यक्षेत्र के स्वामी, ज्ञानप्रद सर्वोत्कृष्ट परमपद मुझे देने वाले हैं ॥ ४ ॥
 
-</details>
 </details>
 </details>
 
@@ -124,5 +139,21 @@ that is pure and divine.
 नाऩ् पलगाल् वेण्डियिरुक्क इप्पोदु अनायासमाग प्रक्रुदिक्कु मेलाऩ अन्द परमागासम् तरत् तिरुप्पेराऩ् ऎऩ् नॆञ्जिऱ् पुगुन्दाऩ्। इव्वळवु सुलबमाऩदै युणर्न्दु कण्णीर् कळिप्पाल् सॊरिय, मऩम् कळिप्पे वडिवाग उडल् मयिर्च्चिलिर्क्कवाऩेऩ् ऎऩ्ऱबडि।  
 तॆळिदु। तत्र सत्वम् निर्मलत्वात् ऎऩ्ऱबडि निर्मल मॆऩ्ऱाल् सत्तुवमॆऩ्ऱदे। अदु रजस्सुम् तमस्सुम् कलसाद सुत्त सत्तुवम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र॥ ऎ कण् कळ्-नन्न कण्णुगळु, ऎळॆदायिनवन्नु-प्राप्यवु सुलभवाद प्रकारवॆन्दु, कळिप्प-आनसुवन्तॆ, कळॆदाकिय-आनन्निसुव, शिक्षॆयनाय्-मनस्सुळ्ळवनागि, कळक्किर्ने - सन्तुष्टनागिद्देनॆ. किळि ताविय-गिणिगळु आश्रयिसिरुव, शोलॆकळ शू-उद्यानगळिन्द परि वृतवाद, तिरुर्रा श्रीनामपुरियल्लि वासमाडिरुववनु, तिळि दाकिय- प्रकाशवुळ्ळ, शेण् विशुम्मु - परमाकाशवन्नु, तरुवाने- 
+तरुवनु. 
+अ
+
+ता॥ ननगॆ प्राज्यवु सुलभवायितॆन्दु नन्न कण्णुगळु हर्षभरित वागि आनन्न बाष्पपरिपूर्णवादुवु. नन्न मनसू अत्यन्त सन्नुष्ट वागिदॆ. गिणिगळिगॆ आश्रयस्थानवाद उद्यानगळिन्द कूडिद श्रीनाम पुरियल्लि वासमाडुव स्वामियु दिव्य तेजः प्रकाशवुळ्ळ परमाकाश वन्नु ननगॆ तरुवनु.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) *The home of parrots*: This refers to the lovely gardens in Tiruppēr, where parrots are perched merrily. This could also refer to the township of Tiruppēr, inhabited by truth-loving, knowledgeable persons who would parrot-like repeat what they had gathered from their preceptors, without any distortion or deviation.
+
+\(ii\) From this land of dark nescience to the yonder land of perpetual clarity and brightness, it is indeed a far cry. And yet, the Lord, in His unbounded grace, has come forward to grant the Āḻvār, Heaven. The Āḻvār is aghast with wonder at that what would otherwise be extremely difficult of attainment is now brought by the Lord within his easy reach, indeed the Lord’s grace galore. The Āḻvār’s eyes beam with joy and so does his mind.
 </details>
 </details>

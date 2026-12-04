@@ -6,6 +6,14 @@ title = "+०१ कैयार् शक्करत्तु"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+चक्रस्फायत्करत्वात् स्वजनवशतया रक्षणोद्युक्तभावाद्  
+भव्यत्वात् स्वात्मदानाद् विमलतनुतया श्रीगजेन्द्रावनाच्च ।  
+नानाबन्धुत्वयोगाद् विपदि सखितया व्याजमात्राभिलाषात्  
+कारुण्याधीनवृत्तिं कमलदृशमवैत् कारिसूनुः कृतार्थः ॥ (5-1) 59
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 आद्ये मुनिः स शतकस्य तु पञ्चमस्य  
@@ -16,7 +24,7 @@ title = "+०१ कैयार् शक्करत्तु"
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००, प्रवेशम्)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - १</summary>
 
@@ -27,6 +35,7 @@ title = "+०१ कैयार् शक्करत्तु"
 [[P207]]
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - १</summary>
 
@@ -35,5 +44,9 @@ title = "+०१ कैयार् शक्करत्तु"
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+Through his brilliant exposition of the Lord’s Supremacy, in the last decad, the Āḻvār could wean away the worldlings from propitiating the minor deities and turn their attention to the Supreme Lord (Viṣṇu). The Āḻvār is about to sing the song of benediction for the new state of affairs to flourish in all its glory, vide V-2. Meanwhile, he draws the searchlight inwards to examine the root-cause of the extraordinary grace showered on him by the Lord, whereby he could not merely stand apart from the worldlings without wallowing as one of them, but also advise and correct them. This introspection, however, reveals that even for a mere show of piety by him devoid of genuine love for God, He has condescended to open up the floodgates of His grace on him, without caring in the least to go beneath the skin and expose his hollowness. The Āḻvār just marvels at the Lord’s overwhelming grace and gives vent to his wonderment, in this decad.
 </details>
 </details>

@@ -34,6 +34,23 @@ they will melt in devotion for the lord.
 
 सुखवन्नुण्टु माडुवन्तॆ इरुव ऎल्लॆल्लू हरडिरुव तन्न कीर्तियन्नु कॊण्डाडुवन्तॆ तनगॆ अनुग्रह माडिद्दानॆ. आ स्वामि ऎन्नुत्तारॆ आऴ्वाररु. अद्भुतवाद लीलॆगळन्नु माडि मा यावि ऎनिसिद अवनकुरितु दक्षिणद कुरुहूर् नगरदल्लिरुव शठगोपनॆम्ब दासनाद नानु हाडिद साविरपद्यगळल्लि बहळदुःखदिन्द हाडिद ईहत्तु पद्यगळन्नु, अमगळल्लिरुव रसवन्नु अनु भविसि आनन्दिसुववरू, हागे अमगळन्नु आस्वादिसदॆये सुम्मने पठिसुववरू आद मूरु लोकगळल्लिरुव जनरु प्रेमदिन्द करगिहोगुवरु.” ऎन्दु फलश्रुति हाडुत्तारॆ, आऴ्वाररु. \-०००-
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+सर्वव्यापि मनोरम स्वसुगुणावल्या वशीकृत्य च स्तोत्रे ऽस्मिन् कृपया प्रवर्तयति यश्श्रीशस्तु मायी हरिः । तं सङ्कीर्तयितुं शठारिरतनोत्सहस्रपद्यावलिं ! तत्रेदं त्रिजगद्द्रवीकरणतो हृद्यं नवैकात्मकम् ॥  
+--  
+नवमशतके
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Listeners, in all three worlds, of these songs nine plus one,  
+Out of the thousand of Kurukūr Caṭakōpaṉ,  
+Adoring the Lord, Who the eternal bliss confers, pervading all over,  
+And did on him His grace sweet shower,  
+That he might His praise sing till the end of eternity.  
+Will surely thaw down, however hard-hearted they might be.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३७२७ - ११</summary>
@@ -69,7 +86,7 @@ they will melt in devotion for the lord.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
 
@@ -89,14 +106,6 @@ they will melt in devotion for the lord.
 
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
-
-भावार्थ — उपसंहार में, यह बता रहे हैं कि इस दशक में दशवीं गाथा यदि हृदय में लग जाये तो कोई भी धर्य नहीं रख सकेंगे ।
-
-+ लोक में सर्वत्र प्रवहित ( व्याप्त) आनन्द को प्राप्त करके अनेक कल्प तक भगवद्गुणों की स्तुति करने के लिए अपनी निर्हेतुक कृपा करने वाले, आश्चर्य चेष्टायुक्त सर्वेश्वर को लक्ष्य कर, सुन्दर श्रीकुरुकापुरी के शठकोपमुनि द्वारा प्रसादित सहस्रगीति में इस दशक की नौ गाथाओं के साथ दशवीं गाथा से तीनों लोक द्रवित हो जायेंगे । अर्थात् इस दशक के श्रवण-मनन से सबका हृदय पिघल जायेगा ॥ ११ ॥
-
-</details>
-
 <details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
 
 द्रविडोपनिषत्सङ्गतिः
@@ -109,6 +118,14 @@ they will melt in devotion for the lord.
 स्वगुणगरिमसंस्मारकं सर्वदर्शी ॥ ६७ ॥ *
 
 </details>
+</details>
+
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+
+भावार्थ — उपसंहार में, यह बता रहे हैं कि इस दशक में दशवीं गाथा यदि हृदय में लग जाये तो कोई भी धर्य नहीं रख सकेंगे ।
+
++ लोक में सर्वत्र प्रवहित ( व्याप्त) आनन्द को प्राप्त करके अनेक कल्प तक भगवद्गुणों की स्तुति करने के लिए अपनी निर्हेतुक कृपा करने वाले, आश्चर्य चेष्टायुक्त सर्वेश्वर को लक्ष्य कर, सुन्दर श्रीकुरुकापुरी के शठकोपमुनि द्वारा प्रसादित सहस्रगीति में इस दशक की नौ गाथाओं के साथ दशवीं गाथा से तीनों लोक द्रवित हो जायेंगे । अर्थात् इस दशक के श्रवण-मनन से सबका हृदय पिघल जायेगा ॥ ११ ॥
+
 </details>
 </details>
 
@@ -153,5 +170,28 @@ they will melt in devotion for the lord.
 पिरबन्दरक्षैयिल् ९, ५ इऩ्ऩुयिर् उरै मुऱ्ऱिऱ्ऱु।  
 आऴ्वार् तिरुवडिगळे सरणम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र ॥ इन्सम् - सुखवन्नु, तप्पॆ‌ु - उण्टुमाडलु, ऎष्टु म्-ऎल्ला कडॆगळल्लू, तत्त्व-व्यापिसिद, र्तपुकतन्न कीर्ति यन्नु, पल् ऊटक्कु-अनेक कल्पगळवरॆगॆ, एत्त-स्तोत्रमाडुवुदक्कॆ तनक्कु अरुळशॆद-तमगॆ कृपॆमाडिद, मायनै-मायाचेष्टित नाद स्वामियन्नु, तॆ कुरुकूर्-रम्यवाद कुरुकापुरिय शड कोर्प-श्री शठारिमुनियु, शूल्-स्तुतिसलु रचिसिद, आयिरत्तुळ् सहस्रपद्य मालॆयॊळु, इवॆ ऒन्न दोडु ऒनुक्कु-ई ऒम्बत्तु पद्य गळॊडनॆ सेरिद हत्तने पद्यवुळ्ळ दशकवन्नु पठिसिदरॆ, मूवुलकुम्- मूरु लोकगळू, उरुकुम-प्रेमदिन्द द्रवीभूतवागुवुवु. 
+8 
+438
+
+ता॥ सर्व व्यापियाद तन्न कीर्तियन्नु अनेक कल्पगळवरॆगॆ स्तोत्र माडुवन्तॆ अनुग्रहिसिद मायाचेष्टितनाद स्वामियन्नु श्री कुरुकापुरिय शठारिमुनियु स्तुतिसलु रचिसिद सहस्रपद्यमालॆ यॊळु ई दशकवन्नु पठिसिदरॆ मूरु लोकगळू प्रेमदिन्द द्रवी भूतवागुवुवु. 
+(1-en-To 11)- 
+आलोकनं च तदचाक्षुषमिथार्तो दृष्टा च तत्रण हेतुपदार्थजातम् । आसन्न हानिकतावसिकस्सु स 
+दुःखेन दुस्सहतरेण स पञ्च मे७भूत् ॥ 
+3 
+( द्र-उ-ता-र )- 
+प्राण त्वादद्भुतत्वादपि च सुविकदन भव्यत्वयोगात् लक्ष्मीवक्षस्त भावादफुकुलजननालरत्ना भमूर्त्या । कृष्णत्वाद कात्परमपतितय चेश्वरं संश्रिताना मूचे धीर्मा शठारिस्सगुणगरिमसंस्कारकं सर्वदर्शि ॥ 
+(ई पञ्चमदशकद सारांश) 
+ई ऐदनॆय दशकदल्लि श्री शठारिमुनिवररु नायिकावस्थॆयं पडॆदु पक्षिसमूहगळन्नु सम्बोधिसि नायकियु तन्न विरहवेदनॆ यन्नु तिळिसुवन्तॆ उद्देशिसि, क्रमेण हॆण्णु अनिल् पक्षिगळन्नू, कोळिगळन्नू, पूव्यपक्षिगळन्नू, गिणियमरियन्नू, मेघसमूह गळन्नू, कोकिल शिशुगळन्नू, दुम्बिगळन्नू, नारै पक्षिगणगळन्नू सम्बोधिसि-संश्लेषशब्दवन्नु माडि नीवु नन्न प्राणवन्नु अपहरिसबेडिरि''-ऎन्दु प्रार्थिसुवन्तॆ वर्णिसि इरुत्तारॆ. 
+षष्ठ दशक.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+It may be recalled that, in the end song of VI-8 also, the benefit accrued by dint of chanting that decad was said to be the acquisition of the rare virtue of melting tenderness of heart, making it thaw down like the minute sands in water springs. It is indeed the Lord’s grace galore that enables His devotees to sing His inexhaustible glory for aḷl time. Even among these ten songs, the tenth stands on a special footing and is of unique grandeur. That is why the text of this song refers to the ten stanzas, in this decad, as the sum of nine and one, bringing out the grandeur of one stanza *vis-a-vis* the other nine. In the first nine songs, we saw the Nāyakī struggling to sustain herself through her association with things and creatures bearing the Lord’s likeness, while in the tenth, she felt as though life was extinct and what remained was the mere body, ready to fall off.
 </details>
 </details>

@@ -35,6 +35,27 @@ What can the gossip of the village do to me?”
 
 नुग्गिबन्द बण्डियन्नु ऒदॆद पादवन्नुळ्ळवनु, राक्षसिय मॊलॆयन्नु आशॆयिन्द तृप्तिकरवागि उण्ड कॆन्दुटिगळवनु नन्नन्नु परिपूर्णवागि स्वीकरिसिद्दानॆ. यावुदादरॊन्दु बगॆयल्लि अवनॊडनॆ सेरुवुदल्लदॆ बेरॊन्दु मातन्नु इल्लदवळागिद्देनॆ. अनुभववुळ्ळ आप्त गॆळति, ऊरवर अपवादवे आदरू नन्नन्नेनु माडुवुदु? 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+श्रीनाथकटप्रभञ्जनपदो मायाकां पूतनां हन्नुं स्वरसप्रयुक्तवदनो मामद्य हि कीतर्वा । भूयोभूय इक्ति सन्ततिमहं वच्चि स्वयं तत्परां नान्यां प्राणसखि ! प्रिये ! किमिह मे कुराणां  
+निन्ननम् ? ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+My seasoned mate, now and again, I keep talking of none  
+But the coral-lipped Lord who sucked the life out of the demon  
+And unto pieces kicked the devilish wheel; He robbed me  
+Of my traits feminine and now what is it to me,  
+The rebuke of these slanderous folks around?
+
+### Note
+
+Parāṅkuśa Nāyakī enlightens her mate by saying that the Lord kicked the demon who entered the cart-wheel, to a thousand pieces, and sucked the demoness who feigned as the good mother, unto death, only to attract her and steal her heart away. It was earlier assumed by the mate that these incidents formed part of the general scheme of annihilation of the Lord’s enemies set upon Him by Kaṃsa.
+
+The Nāyakī feels tortured and tormented, due to her separation from the Lord. The mate whose role it is to put the Nāyakī on to her beloved, now questions the Nāyakī’s wisdom in being soaked in God-love despite her pangs of separation from the Lord and suggests that she might as well turn her attention on other things and get over her misery. But the Nāyakī asserts that her thoughts are always rivetted to Him and consequently, her conversation has to necessarily revolve round Him. This gladdens the heart of the mate, quite in keeping with her true role and she hugs the Nāyaki to her bosom, in appreciation of the Nāyakī’s steadfast love to God. It is against this background that the Nāyakī addresses her mate as the seasoned one. This is like Sītā’s appreciation of Hanumān, after her initial doubts about his bonafides were dispelled.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३२५७ - ०३</summary>
@@ -75,7 +96,7 @@ What can the gossip of the village do to me?”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
 
@@ -102,13 +123,13 @@ What can the gossip of the village do to me?”
 [^3_3_8]: समान दुःखशालिनी त्वमपीत्यर्थः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
 
 भावार्थ — 'यह अपवाद है' ऐसा मानकर मेरे छोड़ने के सामर्थ्य को कुण्ठित करने वाले प्रीतिवर्धक वे प्रभु कहाँ ? तथा अपवाद मानकर छोड़ने में असमर्थ अत्यन्त अनुरक्ता में किस अवस्था तक पहुँच चुकी हूँ ? इस प्रेम में दोष बुद्धि रखने वाले ये संसारी किस अवस्था में हैं ? एवं उन चचनों की चर्चा करने वाली मेरे समान दुखी सखी तुम किस अवस्था में हो ? यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 + असुर के आवेश से युक्त शकट को चरण प्रहार से चकनाचूर करने वाले, पूतना के स्तन को गाढ़ आलिंगन पूर्वक पीने वाले, रक्त अधर युक्त भगवान् ने मेरा सर्वस्व अपहरण कर लिया है । मैं, उधर से निवृत्त होकर भी, उनके शिवा दूसरी कुछ भी चर्चा नहीं कर सकती । हे मेरे हित की बात करने वाली सखि ! लोकनिन्दा भी अब मेरा क्या बिगाड़ेगी ? ॥ ३ ॥
 
-</details>
 </details>
 </details>
 
@@ -155,5 +176,17 @@ What can the gossip of the village do to me?”
 सार्न्दु। सुवैप्पिऩ् मिगुदियाल् ऎल्लाम् उट्कॊळ्ळुम्बोदु आयासबरिहारमागवुम् तायॆऩ्ऱ अबिमाऩत्तालुम् सार्न्दुगॊण्डाऩ्।   
 पेर्न्दुम् पॆयर्न्दुम्। पोयुम् वन्दुम् ऎऩ्बर्। मीण्डुम् मीण्डुम् ऎऩ्ऱार् उरैगारर्। इदऱ्कुम्, अवऩोडु इत्यादिक्कुम् पॊऴिप्पुरै विरिवु नोक्कुग। (३)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति ऊर्‌न-(हिंसिसबेकॆन्दु) ओडिबन्द, शकटम्-शकटरूपि याद असुरनन्नु, उदैत्त-ऒद्दु चूर्णमाडिद, पार्द-पादवळ्ळ वनु, वेय्दमुलै - पूतनॆय स्तनवन्नु, शार्‌नु - हॊन्दि हीरि, शुवैत्त- अवळ प्राणवन्नु अपहरिसिद, शॆम् वार्य - कॆम्पुबण्णवुळ्ळ वक्तदॊडनॆ कूडिदवनु, १९ नित्यय्य - नन्न गौरववन्नु (नन्न महिमॆयन्नु), कॊर्ण्णा- अपहरिसिबिट्टनु वेर् न्नु म् वॆयर् नुम् - बारिबारिगू (पुनः पुनः), अवनोडनि - अवनॊन्दिगॆ सेरिदुदल्लदॆ, ओर्‌शोल्- बेरॊन्दु मातन्नू, इर्ले-नानु हॊन्दि दवळागिल्ल (नानु बेरॊन्दु मातन्नू हेळुवुदिल्ल). र्ऎतीर्‌न तोट-नन्नॊन्दिगॆ ऐक्यवन्नु हॊन्दि निश्चयवुळ्ळ सखिये !, ऊरव‌ 
+526 
+पञ्चम शतक, 
+क - ऊरिनवर निन्दावचनवु, ऎण्णॆ शॆय्युम् - (ननगॆ) एनुमाड 
+कप्पॆ 
+बल्लुदु ?
+
+ता॥ शकटासुरभञ्जन माडि मायापूतनॆय स्तनवन्नु हीरि अवळन्नु कॊन्द बिम्बाधरनाद स्वामियु नन्न स्त्रीत्वपूर्तियन्नु (गौरववन्नु) अवहरिसिबिट्टनु. बारिबारिगू अवनॊडनॆ संश्लेष माडिद मातन्नु बिट्टु बेरॆ ऒन्दु मातन्नू नानु हेळलारॆनु, हीगिरुवल्लि ऊरिनवर निन्दावचनवु नन्नन्नु एनुमाडबल्लुदु? नन्न पक्षदल्लि निश्चयवुळ्ळ प्रियसखिये ! नीने हेळु ऎन्दु भाववु
 </details>
 </details>

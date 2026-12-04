@@ -4,6 +4,14 @@ title = "+०५ कण्णन् कळलिनै,"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+नाम्नां सङ्कीर्तनेन स्वपरिबृढतया भावनातोऽनुवेलं  
+संस्मृत्या पुष्पदानाध्ययननिवचनैः स्तोत्रनृत्तादिकृत्यैः ।  
+धर्मैर्वर्णाश्रमोक्तैर् बहुविधभजनप्रक्रियो दीर्घबन्धुः  
+श्रीमान्नारायणश्चेत्यकथयदखिलद्रामिडब्रह्मदर्शी ॥ (10-5) 118
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 कृष्णस्य पादयुगलम् प्रतिभावनीयं  
@@ -14,7 +22,7 @@ title = "+०५ कण्णन् कळलिनै,"
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००, प्रवेशम्)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ५</summary>
 
@@ -23,6 +31,7 @@ title = "+०५ कण्णन् कळलिनै,"
 [^5_0_1]: साध्य-भक्तिः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ५</summary>
 
@@ -30,5 +39,11 @@ title = "+०५ कण्णन् कळलिनै,"
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+It was out of deep compassion of unique dimensions that Saint Nammāḻvār did, in the midst of his mystic experience, *par excellence*, turn his attention on the people around, from time to time, in order to turn them God-ward. No doubt, he found them distressingly unresponsive and at one stage (*vide* stanza 25 of “Periya Tiruvantāti”, the third of Nammāḻvār’s four hymnals), he observed that it would be next to impossible to wean away the worldlings, the incorrigibles and make them God-bent. And yet, so great was his tender solicitude that he went on exhorting them to realise the utter futility of worldly possessions and sensual pleasures and take refuge at the lovely feet of the Supreme Lord, Śrīman Nārāyaṇa, the surest and the easiest way of securing release from the bondage of ‘Saṃsāra We could see this great gesture of the Āḻvār, in every centum of this grand hymnal, from I-2 onwards. This is, however, the last decad in which he tenders advice to the world around and a little hence, we will see him marching to heaven through the exalted and exhilarating route, known as the ‘Arcirādhi mārga’, the route of great distinction, earmarked for the released souls, heaven-bound. It is characteristic of the magnanimous elders of great eminence to say a few golden words, on the eve of their exit from this world, by way of parting advice to the near and dear ones around. The Āḻvār, who is overwhelmingly conscious of the Lord’s eagerness to lift him up to His Heavenly abode and the almost immediate prospect of his ascent to Heaven, tenders such parting advice in this decad, the very last of the series of lectures, delivered by him, for the edification and elevation of the earth-bound, sense-buried men of the world, c.f. Vibhīṣaṇa’s advice to Rāvaṇa, even while leaving Laṅkā, bound for Lord Rāma’s Camp—“na naśyanthaṃ upekṣeyam pradīptam śaraṇam yadhā” (Vālmīki Rāmāyaṇa, VI.16.22).
+
+The advice conveyed, in this swan-song of the Āḻvār, is short and sweet, the quintessence of ‘Tirumantra’ and ‘Dvaya’, calling upon the worldly men to chant Lord Nārāyaṇa’s holy name and serve Him, in conjunction with Mahālakṣmī, the Divine Mother, by word (singing), deed (offering choice flowers) and thought (loving meditation), vide aphorism 228 of Ācārya Hṛdayam).
 </details>
 </details>

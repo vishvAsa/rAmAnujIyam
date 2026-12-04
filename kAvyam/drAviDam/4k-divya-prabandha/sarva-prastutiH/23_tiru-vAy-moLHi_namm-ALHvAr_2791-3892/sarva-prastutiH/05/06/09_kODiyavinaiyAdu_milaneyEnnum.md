@@ -42,6 +42,28 @@ about my beautiful vine-like daughter?
 
 “याव बगॆय पापवू इल्लदवनु” नानु ऎन्नुत्ताळॆ. “क्रूर कर्मगळन्नु \(घोर पापगळन्नु\) निग्रहिसुववनू नाने” ऎन्नुत्ताळॆ. “क्रूरकर्मगळन्नु माडिसुववनू नाने” ऎन्नुत्ताळॆ. “आ क्रूरकर्मगळन्नु तीरिसुववनू नाने” ऎन्नुत्ताळॆ. कडुदुष्टनादवन लङ्कॆयन्नु नाशपडिसिदवनु नाने” ऎन्नुत्ताळॆ. अति बलिष्ठनाद गरुडनन्नुळ्ळवनु आवाहनॆगॊण्डिद्दानो हेगो? पापकर्मगळु तुम्बिरुव ई लोकिगरिगॆ इवुगळन्नु एनु हेळलि? नानु पापिष्ठळु. बळ्ळियन्तॆ सुन्दरियाद नन्न मगळ अलङ्कार पूर्वकवाद सॊगसाद मातुगळे इवु. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+कादिदोषरहिता स्वयम चाहं सर्वात्म कर सरणियम चाहम् । दुष्करराशिजननी स्वयमेव चाहं दुष्करबततिमोक्षकरी च सा७हम् ॥ दुष्टाश्रितामहननाशयमेव लब्या- मिव वक्ति तनया मम सम्म विष्टा । तार्क्षध्वजेन हरिणा खलु ! किं वदेयं वेषानिहाद्य भुवि वो बत ! मे  
+लताङ्ग्या ? ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Unto you, importunate worldlings, what can I say  
+About the antics lovely of this sinner’s daughter, like unto a creeper?  
+Aloof she stands from (the subjects’) evil acts, she says  
+While in evil acts persist (those that do her displeasure incur),  
+Again, she it is that cures the (devotees’) fell sins and passes  
+Them on to (their opponents) others, ‘tis she that reduced to ashes  
+The felon’s Laṅkā; is she by Him possessed who bears  
+The bird tough (unto His opponents) on His banner?
+
+### Note
+
+The sentient and non-sentient beings are the Lord’s bodies. He is thus the ‘Viśeṣya’ or Substance present in all these bodies, known as the ‘Viśeṣaṇa’, the attributes or modes of the Lord. While the attributes undergo transformations, such as growth and decay, enjoyment and misery, the ‘Viśeṣya’ undergoes no changes and is ‘nirvikāra’. While the ‘Jīva’ or the individual Soul experiences alternately, weal and woe, the Lord inside the ‘Jīva’ remains unattached to the fruits of the actions of the Jīva. While the body, the outer cloak of the ‘Jīva’, is imposed on the latter by dint of its past ‘Karma’ (acts), the Lord enters the Jīva, as a matter of grace, not bound by the compulsions of a pre-determined factor. Creation actually means that He makes the non-sentient things undergo the changes of state and endows the individual souls with bodies and senseorgans, thus providing the necessary scope for expansioṇ of their knowledge. The disparities in the created beings, some being happy and others sorrowful, will not, however, render the Lord guilty of partiality and cruelty. The inequalities are the direct results of the actions of the individuals, and their sufferings are intended to chasten them and cure their ills through a cleansing process.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३२९६ - ०९</summary>
@@ -76,7 +98,7 @@ about my beautiful vine-like daughter?
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
 
@@ -92,6 +114,7 @@ about my beautiful vine-like daughter?
 [^6_9_5]: लोके जनित्वाऽननुभाव्यमनुभूय
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
 
@@ -99,7 +122,6 @@ about my beautiful vine-like daughter?
 
 + मेरी पुत्री कहती है कि - किसी भी पुण्य-पापरूप कर्मों से मैं निर्लिप्त हूँ, क्रूर पाप कर्मों का मैं ही निर्वाहक हूँ, आश्रितविरोधियों के क्रूर पापों का उत्पादक भी मैं ही हूँ, क्रूर रावण की लङ्का का मैंने ही विनाश किया। भक्तविरोधियों के लिये मृत्यु सदृश गरुड की सवारी करने वाले (गरुडध्वज) भगवान् क्या इस में आविष्ट हो गये हैं ? कहने के लिए विवश करने वाले स्वार्थपरायण आप लोगों के प्रति मुझ पापिनी की लतासदृश इस पुत्री की दर्शनीय चेष्टा के विषय में मैं क्या बताऊ ? ॥ ९ ॥
 
-</details>
 </details>
 </details>
 
@@ -141,5 +163,14 @@ about my beautiful vine-like daughter?
   
 कॊडियविऩैक्कु अन्दरात्मा ऎऩ्ऱदु अवऱ्ऱैच् चॆय्बवरुक्कु अन्दरात्मावायिरुप्पदालाम्। रसोहम् अप्सु कौन्तेय रसोहम् अप्सु कौन्देय' ऎऩ्ऱाऱ्पोले पिऱर् कुणङ्गळैक् कूऱुम् सॊऱ्कळुम् ऎम्बॆरुमाऩ् वरैयिलाम्। इदऩाल् अवऱ्ऱिऩ् स्तिदि अवऩुक्कु अदीऩमॆऩ्ऱदायिऱ्ऱु। अवऱ्ऱिऩ् उऱ्पत्तियुम् अवऩुक्कु अदीऩमॆऩ्ऩ। कॊडियविऩै सॆय्वेऩुम् ऎऩ्ऱदु। इप्पडि ऎङ्गुम् इरुन्दुम् तऩक्कु ऒरु कॊडियविऩै इरादवऩागिऱमै मुदलिल् मॊऴियप् पॆऱ्ऱदु। कोलङ्गळ् ऒरुबाडुगळ्। अवऩॊरुवऩैये निऩैप्पदालाम् मुयऱ्सिगळ्; अऴगिय पेच्चुक्कळुमाम्। (९)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र कॊडिय तीव्रवाद, एनै-पापकरवु, यादुम्-यावुदू, इलने ऎन्नु म्-ननगॆ इल्लवॆन्दु हेळुत्ताळॆ, कॊडियवि-तीव्रवाद करवू, आवेनु-आगिरुववनु (सकररूपियू), यानेऎन्नु म्- नाने ऎन्नुत्ताळॆ, कॊडिय एनै-क्रूरवाद करगळन्नु, शॆनुम् माडिसुववनू (माडुववनू) याने ऎन्नुम्-नाने ऎन्नुत्ताळॆ, कॊडियविनै-क्रूर करगळन्नॆल्ला, तीर्‌नु नाशपडिसुववनू, याने ऎन्नु म्-नाने ऎन्नुत्ताळॆ; कॊडिर्या - क्रूर कृत्यवुळ्ळ रावणन, इल -लङ्कॆयन्नु, शने ऎन्नु म्-नाने नाशपडिसि दॆनु ऎन्नुत्ताळॆ कॊडिय - शत्रुध्वंसकनाद, पुळ् - गरुडनन्नु, उड्डॆयर्व - वाहनवागि उळ्ळ स्वामियु, एलो - इवळन्नु आवेशिसि इरबहुदो ! कॊडिय उलकर्‌न्नु तीव्र स्वभाववुळ्ळ ई लोकवासिगळाद निमगॆ, कॊडिये पापिष्ठॆयाद, ऎण्णॆ-नन्न, कॊडि मकळ्-लतॆयन्तॆ इरुव ई कन्य, कोलब्बळ्-अद्भुतचेष्टितगळाद, इवॆ-इवुगळन्नु, र्ऎ तॊल्लुर्के-एनॆन्दु वर्णिसलि ?
+
+ता॥ नानु करदोष रहितनॆन्दू, नाने सर्वकर स्वरूप नॆन्दू, दुष्करराशियन्नु ण्टुमाडिदवनु नाने ऎन्दू, सर्व कनाश कनू नाने ऎन्दू, क्रूरकृत्यनाद रावणन लङ्कावुरियन्नु नाश पडिसिदवनु नाने ऎन्दू ई नन्न मगळु हेळुत्ताळॆ. गरुडवाहन नाद स्वामियु इवळन्नु आवेशिसि इरबहुदष्टॆ ! ई लोकवासिगळाद निमगॆ नानु ई लताङ्गिय अद्भुतव्यापारगळन्नु एनॆन्दु वर्णिसलि 
+374 
+पञ्चम शतक,
 </details>
 </details>

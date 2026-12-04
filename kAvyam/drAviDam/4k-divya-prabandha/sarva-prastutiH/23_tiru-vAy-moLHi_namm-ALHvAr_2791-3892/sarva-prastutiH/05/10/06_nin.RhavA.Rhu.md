@@ -36,6 +36,82 @@ Tell this sinner how to think of you:
 
 \(नीनु\) निन्तिरुव रीतियल्लू, कुळितिरुव रीतियल्लू, मत्तु पवडिसिरुव रीतियल्लू साध्यवागद ऒन्दल्लदॊन्दु रूपवुळ्ळवने, ननगॆ अनुभविसि तिळियलसाध्यवाद निन्न आश्चर्यद्भुत लीलॆगळन्नु स्वल्पस्वल्पवागिये स्मरिसुत्त इरुत्तेनॆ. निन्नन्नु याव बगॆयल्लि स्मरिसुत्तिरलि? पापियाद ननगॆ ऒळ्ळॆयदॊन्दन्नु हेळलारॆया साटियिल्लद \(सुन्दरवाद\) तेजःस्वरूपिये? 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+مع  
+शक्यानयितुं च न स्थितिसमावेशोपवेशाश्चते रूपं नैकविधं तवेह सकलां मायां स्मरेयं तव । त्वां इर्तुं बत!शक्कु यां कथमहं तेजोनिधे! पापिन स्वाधूपायमहो! वदाद्य कृपाय मे लोकसंरक्षक ।  
+पञ्चम शतक;
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+### Translation
+
+The manner in which You stood in one place, sat in another. And reposed in yet another, these and several other  
+Wonders indefinable are indeed beyond my mind’s reach,  
+Ponder do I over them little by little; You, I beseech,  
+Oh, resplendent Lord, Who the worlds once gulped down,  
+To grant this sinner, strength to meditate without wearing down
+
+### Note
+
+\(i\) The places where the Lord stood, sat and reposed, not having been specified in this Song, the Ācāryas take delight in interpreting this in a number of ways, as elucidated below:
+
+> I Standing
+>
+> (*Incarnate Forms*)
+>
+> Śrī Rāma *standing* at the entrance to Laṅka with bow in hand;  
+> The victorious Rāma *standing* with bow in hand after slaying Vāli;  
+> Śrī Kṛṣṇa *standing*, holding mount Govardhan aloft;  
+> Śrī Kṛṣṇa *standing* inside the cradle, holding on to the side-rods;
+>
+> (*Iconic Form*)
+>
+> Standing
+>
+> In Mount *Tiruveṅkaṭam. Ūrakam, Śrī Vaikuṇṭa [Vaikunṭam]* etc.
+>
+> II\. Sitting
+>
+> (*Incarnate Forms*)
+>
+> Śrī Rāma *sitting* in *citrakūṭ* and other places; Śrī Kṛṣṇa *sitting*
+> in the cradle, unable to stand any longer.
+>
+> (*Transcendent Form*)
+>
+> *Sitting* in the High Heavens on the Serpent-Couch.
+>
+> (*Iconic Form*)
+>
+> Sitting in *Pāṭakaṃ, Varakuṇamaṅkai* etc.;
+>
+> III\. Reposing
+>
+> \(i\) *Incarnate Forms*
+>
+> Śrī Rāma. *reposing*, in front of the ocean;  
+> Śrī Kṛṣṇa *reposing* on the laps of the Gopīs, just before the
+> commencement of Rāsakrīḍā;  
+> Śrī Kṛṣṇa reposing in the cradle, as a tender Babe,
+>
+> \(ii\) *Vyūḥa*
+>
+> The Lord *reposing* in the Milky-ocean. in Yoga Niddhrā;
+>
+> \(iii\) *Iconic Form*
+>
+> *Reposing* in *Tiruvekkā, Puḷiṅkuṭi, Tirukkuṭanta.
+> Śrīraṅgaṃ-Anantaśayanam* etc.
+
+\(ii\) Although the Incarnations took place long ago, it should still be possible to meditate on them even at this distance of time. But the wondrous deeds of the Lord are too numerous to be narrated, with any degree of cogency and precision and, in the case of the Āḻvār, he is unable to study himself and recount them without wearing down. And hence, the prayer, as in this song.
+
+\(iii\) The Lord’s wondrous deeds and the different postures assumed by Him at various centres, have been mentioned here by the Āḻvār, only to stress His gracious response to the devotees who give their hearts to Him. It would, therefore, be relevant to cite the following anecdote to illustrate the manner and extent of the Lord’s approach to us, when we will but take one step towards Him.
+
+A certain devotee, proficient in singing, came all the way to Śrīraṅgam from the far north, longing to worship Lord Raṅganātha. When he went to the temple, it was the concluding day of a certain festival. Āḻvār Tiruvaraṅkapperumāḷ Araiyar, the Temple Bard, chanted a hymn of Tonṭaraṭippoṭi Āḻvār before Lord Raṅganātha with great feeling and literally coaxed the Lord's pleasure. The Lord was highly pleased with His Minstrel and seemed readily inclined to do the latter’s bidding. At this ripe moment, the Araiyar introduced the devout visitor from the North, who had covered, on foot, more than two thousand miles, and prayed for the Lord’s condescension to honour the visitor with a special recognition of his great devotion unto Him. The Lord immediately responded by walking four paces of a rod length each (uyyāra naṭai) in the hands of His holy bearers, from the laurel tree in the cloisters of the temple. Addressing the Holy choir, the Lord enquired: “Come, Ye, holy chanters, tell us whether what we have done is adequate to the pains taken by this northern supplicant of ours”. Here then is the tradition highlighting the truth that, when man ascends to the God’s foot-stool, God descends to the soul of man.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३३३७ - ०६</summary>
@@ -74,7 +150,7 @@ Tell this sinner how to think of you:
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
 
@@ -103,6 +179,7 @@ Tell this sinner how to think of you:
 [^10_6_2_3]: आचारः कलमाख्याति वपुराख्यातिभोजनम् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
 
@@ -110,7 +187,6 @@ Tell this sinner how to think of you:
 
 + लंका के द्वार में धनुष हाथ पर उठा कर खड़े होने का प्रकार, वनवास काल में पर्णकुटी में बैठने का प्रकार, समुद्र के तीर पर शयन प्रकार- ये सभी चेष्टायें, अनेक रूप और अरूप ( चक्षुरिन्द्रिय के अविषय) होने से चिन्तन के अशक्य अतएव आश्चर्य मय हैं, आप की इन चेष्टाओं को मैं अति कठिनता से स्मरण का उद्योग कर रहा हूं । हे उज्ज्वल तेजोमय ! हे समस्त लोक के संहारक ! मैं आप का स्मरण कैसे कर सकूँगा ? मुझ पापी को कोई सुगम मार्ग बताने की कृपा करें ॥ ६ ॥
 
-</details>
 </details>
 </details>
 
@@ -156,5 +232,12 @@ Tell this sinner how to think of you:
   
 तिरुमलैयिले निऩ्ऱुम्, तिरुनाट्टिले वीऱ्ऱिरुन्दुम्, तिरुप्पाऱ्कडलिले पळ्ळि कॊण्डुमिरुप्पुक्कळऩ्ऱि - ऒव्वोर् अवदारत्तिलुम् ऒव्वोरिडत्तिलुम् ऒव्वॊरु वगैयिले, निऱ्ऱल् पोऩ्ऱ उऩदु सॆयल्गळिऩ् उट्पिरिवुगळै ऒव्वॊऩ्ऱाग निऩैक्क यारालागुम्। ऒव्वॊऩ्ऱिलुम् उळ्ळ वगैगळ् पल। अवऱ्ऱिलॊऩ्ऱैयुम् नाऩ् काणवागिऱेऩल्लेऩ्। तिव्यदेसङ्गळिले नडत्तुम् निऱ्ऱल् इरुत्तल् किडत्तल् कूड ऎऩक्कु वॆळिक्कण्गळाल् काणवागिऩ्ऱऩवल्ल। नाऩ् ओरिडत्तिले असैयामलिरुक्किऩ्ऱेऩे। निऩैत्तुत् तरिक्कलामॆऩ्ऱाल् निऩैक्कत् तॊडङ्गुम् पोदे मऩम् उरुगि विडुगिऱदु। ऒरु विदम् तुणिवु पॆऱ्ऱु नॆञ्जैक् कऱ्पाऱैयाक्कि निऩैक्क मुयल्गिऱेऩ्। ऎऩ् नॆञ्जु अव्वाऱागिऱदिल्लै। उऩ्ऩैये नम्बादार् नॆञ्जुक्कुळ्ळ तिडम् ऎऩ् नॆञ्जुक्कु इरुन्दाल् ऒरुक्काल् निऩैक्कलाम्। अवर्गळ् ऒरुविदम् पाविगळ्; नाऩुम् ऒरुविदत्तिऱ् पाविये। अऴियुम् तरुवायिल् वरुन्दुम् उलगैत् तिरुवयिऱ्ऱिल् वैत्तु अदऱ्कुण्डाऩ तळर्च्चियैत् तॊलैत्तु मीण्डुम् पिऱन्दु पोगम् अऩुबविक्कप् पाङ्गाम्बडि सॆय्गिऩ्ऱ नी अदऩाल् ऒळिबॆऱ्ऱाऱ् पोले, ऎऩक्कुम् तिडम् अळित्तु अदऩालुम् ऒण्सुडराग वेणुम्। अदऱ्कु ऎऩ्ऩालागक् कूडिय विरगॊऩ्ऱै। अर्जुऩऩुक्कु अप्पोदु उरैत्ताऱ्पोल्, उरैत्तरुळॆऩ्ऱबडि। निऩ्ऱवाऱु मिरुन्दवाऱुम् किडन्दवाऱुम् ऎऩ्ऱवै, मुऩ्बासुरङ्गळिऱ्पोल् कण्णऩ् विषयमागलाम्। अङ्गुम् मुदलिल् ऒरे इडत्तिल् तॊट्टिलिल् इरुन्द इरुप्पुक्कळामॆऩ्ऱु ऎम्बॆरुमाऩार् अरुळिऩदाम्। निऩैप्परियऩ ऎऩ्बदै, उरैगारर् विऩैमुऱ्ऱाक्कि मुदलडियैप् पिरित्तऩर्। (६)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र!! निनवाम् - (ऊकम्-ऎम्ब क्षेत्रदल्लि) निन्तुदुदa, इरुवाम् - (पाडकम् ऎम्ब क्षेत्रदल्लि कुळितुदुदू, किडन्न व्याम्-शयनमाडिदुदू, (निन्न ई कृत्यगळु) निनैप्पु-स्मरिसुवुदक्कॆ, अरियन-अशक्यवादुवु, ऒनु अला हीगॆ) ऒन्दु क्रमविल्लद, उरु वाय्-आकारवुळ्ळवनागि, अरुवाय-ननगॆ अनुभाव्यवाद रूपविल्लद र्नि मायण्ण४-निन्न आश्चर चेष्टितगळन्नु, निनु निनु-निन्तु निन्तु (मनस्सन्नु दृढपडिसि), निनैकिर्न् चॆन्नागि स्मरिसुत्तिदेनॆ. उन्नॆ निन्नन्नु, ऎल्ल नम्- हेगॆ, निनैर्कि-(ऒन्दे रीतियल्लिरुवन्तॆ स्मरिस बल्लॆनु ? पाविये-पापियाद ननगॆ, उलकम्-लोकवन्नु, उण्ण- भक्षिसिद, ऒण्‌शुडरे-अत्युज्वल तेजोनिधिये !, ऒनु नन्नु ऒन्दु ऒळ्ळे उपायवन्नु, उरैयाम्-(कृपॆयिन्द) हेळु.
+
+तागि नीनु निन्तू, कुळितू, मलगियू-नानाप्रकारगळल्लि (आया क्षेत्रगळल्लि इरुवुदरिन्द निन्न स्थितिक्रमगळु स्मरिसुवुदक्कॆ अशक्कॆ वादुवु. हीगॆ अनियतवाद आकारवुळ्ळवनागियू, अनुभाव्यरूपदल्ल दवनागियू इरुव निन्न अद्भुत चेष्टितगळन्नु दृढवाद मननस्सिनिन्द नानु चॆन्नागि स्मरिसुत्तिदेनॆ हीगिरुवल्लि निन्नन्नु ऒन्देरीतियल्लिरु वन्तॆ) हेगॆ स्मरिसबल्लॆनु ? सर्वलोक भक्षकनाद दिव्यतेजोनिधिये! वापियाद ननगॆ ऒन्दु ऒळ्ळॆ उपायवन्नु नीनु कृपॆयिन्द हेळु,
 </details>
 </details>

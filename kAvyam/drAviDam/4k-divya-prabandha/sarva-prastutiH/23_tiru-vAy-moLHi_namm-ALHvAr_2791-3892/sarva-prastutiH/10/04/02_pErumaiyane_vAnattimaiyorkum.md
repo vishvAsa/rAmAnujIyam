@@ -34,6 +34,23 @@ He destroyed my good and bad karma and rules me here.
 
 मनुष्यनिगिन्तलू श्रेष्ठरु ऎन्दु तोरुवन्तॆ मेलिन स्वर्गलोक सत्य लोक मुन्ताद स्थळगळल्लि वासमाडुव ब्रह्ममॊदलाद देवतॆगळन्नु आळि, नियन्त्रिसि अवरिगिन्तलू दॊड्डवनु आद वनू, तन्नन्नु नम्बदे प्रीतियिन्द नॆनॆसद नास्तिकरु कण्णिन्दकाणलु असाध्यनादवनू लक्ष्मीदेवि यु सदा वासमाडुवन्थ वक्षस्थळ उळ्ळवनू अवळु अल्लि नॆलॆसिरुव सन्तोषदिन्द मधुपान माडिद दुम्बियन्तॆ नसुकॆम्पाद कण्णुळ्ळवनू ऎल्ला लोकगळल्लिरुव ऎल्ला वस्तुगळिगू प्राणिगळिगू ऒडॆयनादवनू पुण्यपाप ऎम्ब ऎरडुविधवाद कर्मगळन्नु नाशमाडि इदे संसारदल्लिये नन्निन्द सेवॆगॊळ्ळुत्तिद्दानॆ. भक्तियोगदिन्द मात्र पडॆयबहुदादवनादरू स्वल्पवू कष्टविल्लदॆ अवनन्नु हॊन्दबहुदु ऎन्नुमदरल्लि सन्देहविल्ल.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+दिव्यामराधिपतिरेव निजप्रभावा-  
+ईश न यस्तु भुवि भक्ति वियुक्त चि । नित्यं शिया सहित एव चकास्ति वर्त्यां पद्यामृ को७ फहरो मम नायकोसौ ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Of grandeur great that does surpass the Celestials  
+In the upper worlds, the Lord is hardly visible  
+To those that do not in His heart lovingly inhere;  
+The lotus-eyed Lord, Who holds Tiru, for ever,  
+On His person, has the fruits wiped out, right here,  
+Of my acts, good and bad, and on top of that  
+Enlisted me in His service, day in and day out.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८१७ - ०२</summary>
@@ -59,7 +76,7 @@ He destroyed my good and bad karma and rules me here.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
 
@@ -76,6 +93,7 @@ He destroyed my good and bad karma and rules me here.
 [^4_2_5]: द्वयमन्त्रे ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
 
@@ -85,7 +103,6 @@ He destroyed my good and bad karma and rules me here.
 
 + स्वर्गादि लोकों के निवासी ब्रह्मादि देवों से भी अधिक महिमा वाले, हृदय में सप्रेम धारण, न करने वालोँ के द्वारा दर्शन करने में अशक्य'' (अभक्तों को दुर्लभ) 'लक्ष्मी से सर्वदा अधिष्ठित विग्रह वाले, कमलनयन भगवान्, पाप-पुण्य रूप दोनों प्रकार के कर्मों को मिटाकर यहीं पर निरन्तर मेरी सेवा को स्वीकार कर रहे हैं ॥ २ ॥
 
-</details>
 </details>
 </details>
 
@@ -129,5 +146,22 @@ He destroyed my good and bad karma and rules me here.
 आळ्गिऩ्ऱाऩ् - अडिमै सॆय्बवऩाक्किक्कॊण्डाऩ्॥  
 मेलुलगिल् उयर्न्द पदङ्गळि लिरुप्पार्क्कुम् ईच्वरऩाय्, अवर्गळ् पॆरुमैक् कुम् कारणमाय्, नॆञ्जिऩाल् अऩ्बुडऩ् निऩैक्काद पिऱर्क्कु (असुरर् अरक्कर् पोऩ्ऱार्क्कु) ऎऩ्ऱुम् काणवागादवऩाऩ पिराऩ् तऩ् तिरुमार्बिले नित्यवासम् सॆय्युम् अलर्मेल्मगळिऩ् अऩुक्रहत्तिऩाल् सॆन्दामरैक् कण्गळाल् कण्डु स्वर्गनरगङ्गळॆऩ्ऱ पेर्बॆऱ्ऱ तुक्कक्कुऴिगळिल् विऴादबडि इरुविऩैगळैयुम् कडिन्दु परमबदत्तिऱ्पोले ऎप्पोदुम् अडिमैसॆय्य ऎऩ्ऩैयाट्कॊण्डाऩे इव्वाऱे ऎल्लोरैयुम् सॆय्बवऩ्। तिरुमालॆऩ्ऱ अवऩ् तिरुनाममॊऩ्ऱै नाम् निऩैत्तुक्कॊण्डु अऩ्बुडऩिरुन्दाऱ् पोदुमॆऩ्ऱबडि।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र । नानत्तु-स्वर्गलोकदल्लिरुव, इमैयोर् कुम्- ब्रह्मादि देवतॆगळिगू, पॆरुमैयने - अगोचरनाद महामहिमॆयुळ्ळव नागियू, आ कत्तु. मनस्सिनल्लि अण्णॆयादार्‌कु-स्मरिसदॆ इरुववरिगॆ, काट्टु-नोडलु, अरु मैयने- असाध्यनागियू, ऎनुम्-यावा गलू, तरु-श्रीदेवियु, मॆय-तन्न शरीरदल्लि (वक्षस्थलदल्लि), उप्प किन-नित्यवासमाडुवुदरिन्द शब्दण्-ऐश्वर सूचकवाद अनुरक्त नेत्र गळुळ्ळवनागियू इरुव, माल्-स्वामियु, इरुमै-द्विविधवाद, एनै-पुण्यपापरूपकरगळन्नु, कडिन्नु-ध्वंसमाडि, इष्टु-ई लीला विभूतियल्लि, नाळु-प्रतिदिनवू, ऎन्नॆ-नन्नन्नु, आळ किसाने- आळुत्तिदानष्टॆ !
+
+ता॥ स्वर्गलोकवासिगळाद ब्रह्मादिदेवतॆगळिगू अगोचरवाद महिमॆयुळ्ळवनागियू, सन्नत ध्यानमाडदॆ इरुववरिगॆ दृष्टिगोचर नागदॆ इरुववनागियू, लक्ष्मिवक्षस्तनागि अनुरक्तनेत्रनागियू इरुव स्वामियु द्विविध करगळन्नू ध्वंसमाडि ई लीलाविभूतियल्लि प्रतिदिनवू नन्नन्नु आळुत्तिदानष्टॆ ! 
+चतुर्थ दशक.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The felicity, conferred by the Lord’s lovely feet on those pursuing the path of loving devotion, was pointed out, in general, in the preceding song. From this song and onwards, the Āḻvār sets out the benefits accrued to him, personally. The Lord has bestowed on the Āḻvār, right here, the felicity of divine service, that is usually attainable in Heaven alone.
+
+\(ii\) “*Inaccessible to those who do not inhere in His heart*”
+
+The Lord is inaccessible to those who do not bear any love for Him and are, therefore, not eager to envision Him and commune with Him. As a matter of fact, it is only to those on whom His spontaneous grace alights (Paragata svīkāra), that He becomes accessible.
 </details>
 </details>

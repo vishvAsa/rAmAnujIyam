@@ -38,6 +38,35 @@ SUBHAM - Nammāzhvare saraṇam.
 
 प्रकृति मण्डलदल्लिरुव ब्रह्म रुद्र मुन्ताद ऎल्लरिगू आत्मवागियू आश्रितर आसॆयु तीरुवन्तॆ अवरॊडनॆसेरुव स्वभावउळ्ळवनू असङ्ख्यातवाद कल्याणगुणगळिगॆ वास्तस्थानवागि रुववनू, अप्राकृतवाद दिव्यमङ्गळ शरीरमळ्ळवनू, दिव्याभरणगळन्नू, दिव्यायुधगळन्नू धरिसि तन्नसुत्त महिषियरु, परिजनरु, नित्यसूरिगळू इरुव वैकुण्ठक्कॆ स्वामियादवनन्नु, ऎड बिडदे कूगिकरॆदु तन्नआसॆ ऎल्लवू तीरुवन्तॆ, ऎल्लाविधवाद अडॆतडॆगळूहोगि, मोक्षवॆम्ब सायुज्यवन्नु हॊन्दिद कुरुहूरिन शठगोपनु अन्त्यादिऎम्ब रूपदल्लि रचिसिद साविरपद्यगळ स्वामियन्नु अनुभविसि प्रीतिउक्कि हरिदाग, अवर बायिन्द हॊम्मिदम. स्वामियन्नु सेरिदाग तीरिद अवर आसॆयिन्द ई हत्तुपद्यगळन्नु अर्थदॊन्दिगॆ अरितवरु नित्यसूरिगळिगिन्तलू हॆच्चिन हिरिमॆयन्नु हॊन्दिदवरागुवरु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+सर्वापेक्षितसम्प्रदानचतुरं सर्वेश्वरं श्रीहरि त्वन्तर्यामितया चतुर्मुखहराद्यात्मानमेवाच्युतम् । आक्रन्द्य प्रहतार्तिसन्ततिरयं दिव्यं शठारिजंगा- वन्ताद्युक्तिसहस्रमत्र दशकाद्वद्धाश्च मुक्तास्स्वयम् ॥  
+इति श्रीक ल्किसिंह - भगवद्विरचितायां सहस्रगाथारत्नावल्यां दशमशतकं सम्पूर्णम् ॥  
+२६२  
+सहस्रगाथारत्नावली |  
+निगमनम् ।  
+श्रीयादवाद्विनाथने वादिभीकरसूरिणा । श्रीमता कल्किसिंहेन सेयं रत्नावली कृता ॥ दिव्येयं कल्किसिंहेन श्रीशेन परमात्मना ।  
+सहस्रगाथा - रत्नावल्याख्या व्याख्या मया कृता  
+दिव्यसूरिवरैरेव शठारि प्रमुखैरहम् । प्रेरितस्तत्कृतामेव मन्ये रत्नावलीमिमाम् ॥ तामिमां परमानन्दसन्दोह - जननीं शुभाम् । सन्धार्य हृदि सन्तुष्टास्सन्तु रत्नावली बुधाः ॥  
+श्रीमते शठकोपाय नमः ॥  
+श्रीमते कल्किसिंहाय भगवते परमात्मने नमः ॥  
+श्रीकल्किसिंह - भगवद्विरचिता सहस्रगाथारत्नावली  
+सम्पूर्णा ॥  
+श्रीमद्वरवरमुनये नमः ।  
+श्रीवादि भीकरमहागुरवे नमः ।  
+श्रीः
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Exalted among those born are they, well-versed in these songs ten,  
+Out of the thousand skilfully composed by Kurukūr Caṭakōpaṉ.  
+Which mark the finale, the great consummation  
+Of this God-love, too deep for words, his blissful union  
+With Ari, the Redeemer great, the Internal Controller  
+Of Ayaṉ and Araṉ, called out by him with remarkable ardour.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८९२ - ११</summary>
@@ -143,7 +172,7 @@ SUBHAM - Nammāzhvare saraṇam.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
 
@@ -169,16 +198,6 @@ SUBHAM - Nammāzhvare saraṇam.
 इति श्रीमद्-भगवद्-विषये षट्त्रिंशत्-सहस्रात्मके श्री-सहस्रगीति-व्याख्यान-रूपे श्रीकृष्णपाद-सूरिभिः मणिप्रवाल-विरचिते गोवर्द्धन-श्रीरङ्ग-देशिक-सूरिभिः संस्कृतानुवादिते दशम-दशकं समाप्तिमगमत् ।
 
 ओम् शम् ।
-
-</details>
-
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
-
-भावार्थ — इस ग्रन्थ के उपसंहार में आल्वार यह बता रहे हैं कि - समस्त दोषों के प्रतिभट व कल्याणगुणों के ही आश्रय ज्ञानानन्द स्वरूप, निरतिशय आनन्दवान्, सौन्दर्य माधुर्य प्रभृति गुणों से विशिष्ट दिव्यमङ्गल विग्रह से युक्त, असंख्य दिव्य भूषणों से विभूषित, सब आयुधों से युक्त, श्री भू- नीला देवियों के प्राणवल्लभ, अनन्त गरुड़ विष्वक्सेनादियों से निरन्तर सुसेवित, श्रीवैकुण्ठ के नाथ, अपने विभूति स्वरूप ब्रह्मा और रुद्र के अन्तर्यामी आत्मा, निज के दर्शन की तीव्र अभिलाषा से सम- न्वित होकर आश्रय लेने वाले भक्तों की समस्त श्रान्ति को मिटाने के लिए संश्लेष करने के स्वभाव से युक्त स्वामी का मैं दर्शन करू - इस आशा से उन्हें पुकार कर प्राप्त करके समस्त प्रतिबन्धों की निवृत्ति पूर्वक दुःखों से रहित होकर विद्यमान श्रीसूरि के श्रीमुख से भक्ति परवश होकर विनिस्सृत जो सहस्र गाथायें - उनके मध्य में पूर्वोक्त दशकों से विलक्षण, भगवत्प्राप्ति के बिना जिस प्रकार न रह सकें उस प्रकार की परमभक्ति से उत्पन्न अन्तादिरूप इस दशक का अभ्यास करने वाले सज्जन, संसार में उत्पन्न होकर रहते हुए ही असंकुचित ज्ञान वाले नित्यसूरियों के सदृश बनेंगे ।
-
-+ ( भक्त के) अभिनिवेश को शान्त करते हुए ( आकर ) संश्लेष करने वाले, ब्रह्मा और रुद्र के अन्तरात्मा, श्रीहरि को पुकार कर ( उनकी प्राप्ति से ) अपने अभिनिवेश को शान्त कर, (पूर्ण मनोरथ होकर ) भगवद्धाम को प्राप्त करने वाले श्रीशठकोप आल्वार के द्वारा विज्ञापित, उनके अभिनिवेश- मय परभक्ति से बाहर प्रगट, अन्तादिरूप सहस्रगीति के अन्तर्गत, अन्तिम अभिनिवेश रूप परमभक्ति से उत्पन्न (प्रगट) अन्तादि युक्त इस दशक का अभ्यास करने वाले भक्तजन, संसार में उत्पन्न होकर रहते हुए ही दिव्यसूरियों के सदृश होंगे । ( इस 'सहस्रगीति' के आरम्भ में श्रीसूरि का जो अभिनिवेश, अल्पमात्र में था वह बढ़ते - २ परभक्ति, परज्ञान दशा को प्राप्त करके इस अन्तिम दशक में वह परम- भक्ति दशा को प्राप्त कर चुका, जिसके उत्तरक्षण में चिरकाल से अपेक्षित भगवत्प्राप्ति उन्हें होती है । यही मानव जीवन में प्राप्त करने योग्य परमपुरुषार्थ है ) ।। ११ ।।
-
-।। इस प्रकार श्रीशठकोपसूरिचरणानुरागी तत्कृपाभिलाषी मधुसूदनाचार्य वेदान्ती द्वारा लिखित हिन्दी भावार्थ भी पूर्ण हुआ ॥
 
 </details>
 
@@ -258,6 +277,17 @@ SUBHAM - Nammāzhvare saraṇam.
 अस्मत्कुलधनं भोग्यमस्तु मे मूर्ध्नि भूषणम् ॥ ८ ॥
 
 नमज्जनस्य चित्तभित्तिभक्तिचित्रतूलिका भवाहिवीर्यभञ्जने नरेन्द्रमन्त्रयन्त्रणा । प्रपन्नलोक कैरवप्रसन्नचारुचन्द्रिका शठारिहस्तमुद्रिका हठात्करोतु ( धुनोतु ) मे तमः ॥
+
+</details>
+</details>
+
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+
+भावार्थ — इस ग्रन्थ के उपसंहार में आल्वार यह बता रहे हैं कि - समस्त दोषों के प्रतिभट व कल्याणगुणों के ही आश्रय ज्ञानानन्द स्वरूप, निरतिशय आनन्दवान्, सौन्दर्य माधुर्य प्रभृति गुणों से विशिष्ट दिव्यमङ्गल विग्रह से युक्त, असंख्य दिव्य भूषणों से विभूषित, सब आयुधों से युक्त, श्री भू- नीला देवियों के प्राणवल्लभ, अनन्त गरुड़ विष्वक्सेनादियों से निरन्तर सुसेवित, श्रीवैकुण्ठ के नाथ, अपने विभूति स्वरूप ब्रह्मा और रुद्र के अन्तर्यामी आत्मा, निज के दर्शन की तीव्र अभिलाषा से सम- न्वित होकर आश्रय लेने वाले भक्तों की समस्त श्रान्ति को मिटाने के लिए संश्लेष करने के स्वभाव से युक्त स्वामी का मैं दर्शन करू - इस आशा से उन्हें पुकार कर प्राप्त करके समस्त प्रतिबन्धों की निवृत्ति पूर्वक दुःखों से रहित होकर विद्यमान श्रीसूरि के श्रीमुख से भक्ति परवश होकर विनिस्सृत जो सहस्र गाथायें - उनके मध्य में पूर्वोक्त दशकों से विलक्षण, भगवत्प्राप्ति के बिना जिस प्रकार न रह सकें उस प्रकार की परमभक्ति से उत्पन्न अन्तादिरूप इस दशक का अभ्यास करने वाले सज्जन, संसार में उत्पन्न होकर रहते हुए ही असंकुचित ज्ञान वाले नित्यसूरियों के सदृश बनेंगे ।
+
++ ( भक्त के) अभिनिवेश को शान्त करते हुए ( आकर ) संश्लेष करने वाले, ब्रह्मा और रुद्र के अन्तरात्मा, श्रीहरि को पुकार कर ( उनकी प्राप्ति से ) अपने अभिनिवेश को शान्त कर, (पूर्ण मनोरथ होकर ) भगवद्धाम को प्राप्त करने वाले श्रीशठकोप आल्वार के द्वारा विज्ञापित, उनके अभिनिवेश- मय परभक्ति से बाहर प्रगट, अन्तादिरूप सहस्रगीति के अन्तर्गत, अन्तिम अभिनिवेश रूप परमभक्ति से उत्पन्न (प्रगट) अन्तादि युक्त इस दशक का अभ्यास करने वाले भक्तजन, संसार में उत्पन्न होकर रहते हुए ही दिव्यसूरियों के सदृश होंगे । ( इस 'सहस्रगीति' के आरम्भ में श्रीसूरि का जो अभिनिवेश, अल्पमात्र में था वह बढ़ते - २ परभक्ति, परज्ञान दशा को प्राप्त करके इस अन्तिम दशक में वह परम- भक्ति दशा को प्राप्त कर चुका, जिसके उत्तरक्षण में चिरकाल से अपेक्षित भगवत्प्राप्ति उन्हें होती है । यही मानव जीवन में प्राप्त करने योग्य परमपुरुषार्थ है ) ।। ११ ।।
+
+।। इस प्रकार श्रीशठकोपसूरिचरणानुरागी तत्कृपाभिलाषी मधुसूदनाचार्य वेदान्ती द्वारा लिखित हिन्दी भावार्थ भी पूर्ण हुआ ॥
 
 </details>
 
@@ -740,7 +770,6 @@ SUBHAM - Nammāzhvare saraṇam.
 
 </details>
 </details>
-</details>
 
 <details><summary>कुम्भकोणाण्डवऩ्</summary>
 
@@ -837,5 +866,114 @@ SUBHAM - Nammāzhvare saraṇam.
 सीरार्दूप्पुल् तिरुवेङ्गडमुडैयाऩ् तिरुवडिगळे सरणम्।  
 सुबमस्तु
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र॥ अवा अ-आश्रितर आशॆ तीरुवन्तॆ शू - संश्लेषदिन्द अरिय्य - सर्वपापहरनाद सर्वॆश्वरनन्नु, अनन्य - चतुर्मुख ब्रह्मनिगॆ अन्नय्यामियादवनन्नु, अर-रुद्रनिगॆ अन्तरात्मनाद परमप्राप्य भूतनन्नु, अलं-कूगि मॊरॆयिट्टु, अवा अDDI- आ आशशानवागि नीडुपु- मोक्षवन्नु पडॆद, कुरुकूर् शडकोर्प कुरुकापुरिय शठारिमुनियु, तॊन्न-रचिसिद, अवाविल्-भक्ति जन्यवाद, अनादिकळाल् - अनादिरचनॆगळिन्द इवॆ आयिरमुम्-ई सहस्र पद्यमालॆय, मुडिन-परमभक्तिरूपवागि पूर्णवाद, अनाविल्- भक्ततिशयदिन्द हुट्ट, अनादि अनादिरूपवागिरुव इप्पत्तु-ई दशकवन्नु, अन्सार् - बल्लवरु, पि नारुयर्‌न् - (पिऎन् 
+दशम दशक, 
+615 
+उय‌ स्टार्) - संसारदल्लि हुट्टिये परमपददल्लिरुव नित्यसूरि गळॊडनॆ सेरिदवरागुवरु.
+
+ता॥ आश्रितर आशोतीरुवन्तॆ संश्लेषदिन्द सर्व पापहरनाद सर्वॆश्वरनागियू, ब्रह्मरुद्रादिगळिगॆ अन्तरात्मनागियू इरुव स्वामियन्नु कूगि मॊरॆयिट्टु, आ आशॆयु शास्त्रवागुवन्तॆ मोक्ष साम्राज्यवन्नु पडॆद कुरुकापुरिय श्री शठारिमुनियु रचिसिद भक्ति जन्यवाद अन्नादि पद्यात्मकवाद सहस्रपद्य मालॆयू परमभक्ति परिपूर्णवागि मुगिदु अत्यन्न भक्तियिन्द कूडिद ई दशकवन्नु बल्लवरु संसारदल्लि हुट्टिये परमपदवन्नु हॊन्दिदवरु. 
+( द्र-उ-सं ॥ )- 
+तद्दर्शनं च मनस्सन चक्षुषेति 
+भक्ता युतः परमया भगर्व शठारी । पद्माज्ञया भगवतः परि कृत्य मान्स् स्वाभीष्टमच्युत पदं दशम प्रपेदे ॥ 
+[ आचादित पद्म त्या द्राविडवायस तिम् । अभ्यधादेवमाचार-भिरामवराह्वयः ॥ ॥। 
+इति प्रमिडोपनिषतिस्समूर्णा ॥ * 
+प्रमिडोपनिषत्सङ्गतिय मत्तु क्रमिडोपनिषत्तात्र 
+रत्नावळिय उपोद्घात श्लोकगळु कॊनॆयल्लि परिशिष्टांशगळागि 
+मुद्रितवागिवॆ. 
+616 
+दशम शतक. 
+( द्र- उ-ता- र ॥ - 
+ब्रह्मशान प्रवेशालनिधिसुतया सरोद्यव्यभावा- द्विव्यश्रीविग्रहत्वादखिनुततया तृ प्पपीयूषभावात् । पद्माबन्नु त्व भूमुद्धरणकरणतः पुण्यपापेशितृत्वा - नुर्दाता७नुभावो हरिति शठजिद्दर्शय्र मुक्तिमाह 
+एवं स्वानां गतिं व्यध्वजदुरित हरास्थानशार्ह रागं सुप्रा० भक्तिभाजां बहुविधभजनप्रक्रियं श्रीशठारिः । तीवोद्योगं स्वदाने स्वजनतु कृतात्यादरं 
+प्राह चान्स 
+स्वच्छातुष्टं सुखार्चिमर्ुख सरणि मुखं मोक्षदं 
+मुक्त भोग्य । 
+इत्थं सेव्यं सुभोग्यं शुभसुभगतनुं सर्वभोग्य प्रकृष्टं श्रेयस्ततुभूतं प्रपदनसुलभं स्वास्थ्यतानिष्ट जिष्णु म् । भक्तच्छनानुरक्तं निरुपधिसुहृदं सदां सहायं श्रीशं प्राह स्वसिद्धेः स्वयमिह करणं स्वप्रबन्ने शठारि ॥ 
+आ यप्रबने शाचिदभिदधे संस्कृतेर्दुस्स हत्व द्वितीयाकी स्वरूपाद्यखिलमथ हरेरन्वभूत् स्पष्ट दृष्टम् । तार्तीय के स्वकीयां भगवदनुभवे स्फोरयामास तीवा माशां तु यथेष्टं भगवदनुभवादाप मुक्तिं शठारिः ॥ 
+श्रीमा, सीमातिलस्थिरतर करुणस्सर्ववित्सर्वशक्ति स्वामि सर्वस्य जन्ः स्वचरणयुगळ स्वीकृतास्माकभारः । किं नः कृत्यं स्व हेतोः किमिह न सुलभं का विपत्तिर्भवि कस्यान्य साद्यर्वा वयमिति विदुषामाह तुङ्गत्वम ॥ 
+दशम दशक. 
+शास्त्र देहातिरिक्तात्मनि तदधिपत् तत्पसादाद्युपाये तस्मा-यसाप् तदुपचरणतो७नन्नतापाभिघाते । तक्तानां प्रभावे तदुपसदनतन कालुष्य कान्स् सारं वेद्यं स्ववेदे सकलमकथयतानुकठारिः ॥ 
+इत्थं सम्पदायक्रमसमधिगताशेषवर्णार्हवेद 
+617 
+श्रद्धाशुद्धाशयानामघटयदनघं कौतुकं वेटेशः । सत्यक्कॆ तस्य साहच्छररि पुरथवा सर्वसाक्षी स साक्षि साव७पि सोडुं प्रभवति भजतामप्रकवानुकम् । 
+शोककमभ्यागत इति वदतशुद्ध बोधार्णवोद्य- नानाकल्लोलनाथानुभवरसपरीवाहता व्यवेदात् । 
+वेदानाचार कश्रीबहुमतबहुविद्वटेशोद्धतेयं रम्या तात्पररावळिरनघगुणा रनी रभर्तु 
+इति प्रमिडोपनिषत्तात्ररत्नावळि स न्यू का९ 
+सहस्रगाधारत्नावल्याः निगमनम् ॥ 
+श्रीयादवाद्रिनाथन वादिकरसूरिणा । श्रीमता कल्कि सिंहन सेयं रत्नावळी कृता ॥ दिव्ययं कल्कि सिंहन श्रीशेन परमात्मना । सहस्रगाधारत्नावाख्या व्याख्या मया कृता ॥ 
+618 
+दशम शक 
+दिव्य सरिवरेव शठारिप्र मुखैरहम् । प्रेरित तामेव मनॆ रत्नावळीमिमान् ॥ तामिमां परमाननसनहजननीं शुभम् । सन्मार हृदि सन्नु नास्सन्नुरत्नावळि बुधाः ! 
+श्रीमते शठकोपाय नमः 
+श्रीमते कसिंहाय भगवते परमात्मने नमः श्रीकल्लिसिंहभगवद्विरचिता सहस्रगाधारत्नावळी समर्णा 
+(ई दशमदशकद सारांश) 
+ई हत्तनॆय दशकदल्लि-श्रीशठारिमुनिवररु सायुज्यमोक्षानु भववन्नु अपेक्षिसि, श्री वैकुनाथन महिमॆयन्नु श्लाघिसि सर्वॆ श्वरनाद अवनन्नु सम्बोधिसि नानु निन्नन्नु बिट्टु इरलारॆनु नन्नन्नु वञ्चिसबेड. नानु दोषभरितनागिद्दाग्यू लक्ष्मीदेविय पुरुषकारदिन्द नीनु नन्नन्नु अङ्गीकरिसि इरुत्तीयॆ. नीने नन्नन्नु करॆदुकॊळ्ळबेकु. सर्वानरामियाद नीनु नन्नन्नु कैबिडडदु, ननगॆ इन्नु यारू गतिये इल्ल. इदुवरॆगू नन्नन्नु नीनु आशॆपट्टु भुचिसि इरुवुदरिन्द विशेषवागि भजसिये तीरबेकु. वराहरूपि यागि नीनु भूमियन्नु उद्धरिसि रक्षिसि देवतॆगळिगॆ अमृतव कॊट्टु उपकरिसि इरुत्तीयॆ. नानु निन्नन्नु ऎन्दिगू बिडलारॆनु. आदिमूलवाद सर्वकारण वस्तुवाद नीने ननगॆ प्राणात्मकनागिरु तीयॆ, नीनु नन्नन्नु कैबिडदॆ नन्न अतिप्रबलवाद आशॆयु तीरु वन्तॆ ननगॆ सायुज्य भोगवन्नु कॊट्टु उपकरिसि इरुत्तीयॆ”- ऎन्दु अनुसन्धिसि, श्रीभगवदनुग्रहातिशयक्कॆ पात्ररागि निरतिशयानन्न रूपवाद मोक्षसाम्राज्यवन्नु पडॆदु कृतार्थरागिरुत्तारॆ. 
+(ई दशमशतकद सारांश) 
+ई दशमशतकदल्लि सर्वॆश्वरनाद भगवनु लक्ष्मीसमेतनागि अश्रितोद्धार बद्दादरनागि-(१) कृर प्रतिबद्ध कनिवारकनागियू (२) सर्वक्षेश विनाशकनागियू (३) विश्लेष दशॆयल्लिरुव सापवन्नु 
+दशन वशक, 
+619 
+संश्लेषदिन्द होगलाडिसुववनागियू (४) परत्व भोग्यत्यादि माहात्म परिपूर्णनागियू (५) भक्तियोगनिष्ठरिगॆ ताने फलप्रद नागियू (६) अवतारादिगळिन्द महोपकारकनागियू (७) आश्रितर विषयदल्लि प्रेमातियवुळ्ळवनागियू (८) अवरल्लि पूर्णानुग्रह वुळ्ळवनागियू (९) अवरन्नु अर्चिरादि मार्गदिन्द अङ्गीकरिसुव वनागियू (१०) अवरिगॆ सायुज्य मोक्षसाम्राज्यवन्नु कॊट्टु निरति शयानन प्रदनागियू - प्रकाशिसुत्तानॆन्दु स्वानुभवदिन्दले श्री शठारिमुनिवररु हत्तुदशकगळल्लि क्रमेण वर्णिसि अदे प्रकार सायुज्य मोक्षानन्न वं पडॆदु कृतार्थरागिद्दारॆ. 
+ईप्रकार ई दशमशतकदल्लि अर्चिरादिमार्गद्वार मोक्षफलप्राप्तियु वर्णिसल्पट्टिदॆ. 
+
+श्रीमद्यादवशैलकृज्ञविणा श्रीक सिंहात्मना 
+श्रीमल्लेश्वरकृष्णसन्निधिजुषा कल्याणपुरामिह । सर्वषां जगतां तमश्यमयता कर्णाट वाण्याधुना व्याख्यातं दशमं च दिव्यशतकं गाधासह मुनेः ॥ 
+ललितसरणिनाल्कू कोमला दिव्यभावा जयतु जगति टीकामे७त्र कर्णाटनाण्या । शठरिपु मुनिगाधादिव्य साहसमाला विवृतिरमृतपूर्णा लोकसञ्जीविनीय ॥ 
+सहस्रगाधारत्नावल्याख्या व्याख्या मया कृता । गोर्वाट्! शतकं तत्र दशमं विवृतं शुभम् ॥ मम श्रीकसिंहस्य भक्ता भगवतो हरेः । शठारिवत्‌ स्वं भोग्याः परमानन्न मापुयुः ॥परिशिष्टांशगळु 
+१, प्रमितोपनिषत्सङ्गतिय 
+उपोद्घात श्लोकगळु. 
+यश्चकार सकलार्ध समृदां व्यनीं द्रविडवेदस तिम् । तं द्वितीयशठकोपमन्वहं सौमि सुन्दरवराह्वयं मुनिम् ॥ 
+आचादितपद्ध श्या द्रामिडा माय सण्णतिम् । 
+अभिधा 
+विशेषजोरादराह्यतामिह ॥ १ । 
+8 
+श्रीर्मा गुणामृुधिरवाप्त समस्त कामारितारिवनुजन्मपरि भ्रमनम् । आकस्मिकेक्षणवशादतिनित्यमुक्तं बृष्णा तृणीकरण शक्तिद्दर श्रीकार ॥२॥ आद्य वयसि ततो७नुभवन्नुरारि मस्तन्यपानरसिक शठजिन्मुनीन्नति । आस्माय मौनववधीर च लोकवृत्तमाषोड शाब्दमतिवाहितवागि दिनानि ॥३॥ ये राघवे भरतलक्षणजानकीनां ये घोषमुग्ध सुदृ शामपि नन्न सूनौ । भावा रसैकवपुषः प्रथिताशठारिस्तानेन वा तदधिकानुत तत्र लेछे !!४॥ प्रह्लादनारद मुखप्रभवा च भक्ति स्नेहस्तफा दशरथार्जुन बानवोतृः । सर्वॆ च ते शठजितः पुरुष परस्मिन्मा नन्नने पदजुषामति मात्र मार्स ॥५॥ इत्थं हरेरनुभवामृतवारिराशि र र्मुनेश्यठरिपोरमित रीरे । सूक्ता बहिः परिवर्ह सुतरां जग सद्य षेच घन संसरण नलानि ॥ ६ ॥ मातापितृ प्रकृतितो७पि च वत्सलात्सर्वोपकार चपलाच्छठजन्मुनीनात् । वेदश्चतुर्विधतया विदितस्स साक्षा दाविर्बभव हि निबद्ध चतुष्टयात्मा ॥७॥ शब्दस्य संस्कृततया यदि गौरवं स्याद्दादिशास्त्रव चामपि तत्त्व सङ्गः । वाच्यन चेत्कथित मुत्त मवाच्यमेषु भाषानिकर्ष इह तेन न शक्यशः ॥८॥ पुंस्कृ नियम्य पुरुषोत्तमताविशिष्ट स्त्रीप्रायभावकथनाज्ज- गतोखिलस्य । पुंसां च र कवपुर्गुणवत्तयापि शौरेशठारि 
+यमिनो७जनि कामिनीत्वम् ॥९॥ या प्रीतिर विषयेष्टविवेक भाजां सैवा च्युते भवति भक्ति पदाभिधेया । भक्तिस्तु काम इह तत्कमनीयरूपे तस्मान्मुनेरजनि कामुकवाक्य ॥१०॥ य तस्यव विशदानुभवः पर्र संश्लेष एष गुणरत्न महामु राश् । ऎच्चरस्य विरहह या सङ्खालाभव्यथा विरचिता मुनिपु वस्त्र II१॥ तत्रार्थयद्भवशमं प्रथमे प्रज शौरेर्गुणं शठजिदभवद्वितीये । तृष्णामवर्धयत भोकुमिमं तृतीय यावन्मनोरथमलब्ध फलं चतुर्थे ॥१२॥ कैर मस्य नियमावधि वैरुपाय तक्रिया विषयबाधनिराशते च । शीलं हरेरधि गताधिगमं शठारिस्तुरप्रबशतर्दशर्जगाद ॥१३॥ 
+e 
+२. भ्रमिडोपनिषत्तात्र रत्नावळिय उपोद्घात श्लोकगळु, 
+सारस्सारस्वतानां शठरिपुभणितिशानि शुद्धान सीमा माया मायामिनीभिस्सगुणवितअभिर्बनयं धय । पारम्पारं परीतो भवजलधिभवन्मज्जनानां जनानां प्रत्यक् प्रत्यक्षयेन्नक प्रतिनियतरवासन्निधानं निधानम् ॥ १ ॥ प्रज्ञाख्यॆ मनशैले प्रथितगुणरुचिं नेत्रर्य सम्मदायं तच्छि प्रसरनुपधि विब धैरर्थि तो वेटेशः तल्ल, कल्पानयनश्यठ दुपनिषद्दु ग्ध सिन्मुं विमर्थ्य ग्राति स्वादुगाधालहरिदशशतीनिर्गतं रत्न जातम् ॥ २ ॥ पाल्गॊालीगात्रशोभाहृतहृदयव धवर्ग पुमावनी त्या पत् पद्मासहाये प्रणयिसि भजतः प्रेयसीपारतम् । भक्तिश्यब्दार वृत्ता परिणमति मुनेर्भावबन्म प्रथमा योगात् प्रागुत्त भावस्थिति तिरिह विण्डो देशिकास्तत्र दूताः ॥ ३ ॥ भाषागीतिः प्रशस्ता भगवति वचनाद्राजन चोपचारात् सा चाग प्रसूता द्विति परिजगृहे भूमिकाभेदयोग्या । सत्यं श्रुतिना मुनिगण 
+111 
+विहितैसोतिहासैः पुरा सास् ससी श्य ठमथनमुनेस्स हिता सार्वभौमा ॥४॥ आद शारीरकार्थक्रममिह विशदं विंश तिर्वक्ति साग्रा सङ्क्षेपोस् विभाग प्रथयति च ऋचां चार पाठोपपन्न म् । सम्यगीतानु बद्दं सकलमनुगतं सामशाखा सहस्र संलक्ष साभिधेय्य रजुरसि दशकै र्भात्य थर्वा रस्तॆ ॥५॥ प्राच्य सेवानुगुण्यात्म भुमिह शतकेशवं मुक्तरुपायं मुक्त प्राप्यं द्वितीये मुनिरनु बुबुधे भोग्यता विस्तरेण । प्राप्य पायभाव शुभ सुभगतनोरित्यवादीतियेनन्य प्राप्यश्चतुर्थे समभवदि तरनादु पायः ॥६॥ देवर्मा स्वसिद्देः करणमिति वदन्ने कमर्थ सह सेव्यत्यार्दि दशार्था९ पृथगिहशतकर्वक्ति तत्सापनार्था्र । ऐकैकश्यात्परत्वादिषु दशक गुणेष्यायतन्ने तथा ते तत्तद्दादागुणानामनु विदधति तत्प यः पसङ्ख्याः ॥ ७ ॥ सेव्यत्वा दॊग्यभावाच्छुभतनु 
+७ सेव्यत्वाद्योग्य सर्वभोग्याधिकाच्छयसदेतुदानाच्छितविवश तया स्वाश्रितानिष्ट कृतात् । भक्तच्छनानु वृत्तॆर्निरुपधिक सुहा वतस्सत्वदव्यां साहायाच्छ स्वसिद्धय मिहकरणं श्रीधरः प्रत्य पादि ॥ ८ ॥ ते गाधासहस्रं मुरमथनगुणमगर्भ मुनीन्न प्रत्येकं चात्र गाधा प्रतितविभुगुणाः स्पष्ट मध्य क्षयामः । तत्रासर्णतत्तद्दशकगुणशतस्थापनौचित्ययुक्तानैद मावरुद्धान गणितगुणितांस्तद्दु नानुद्धणीमः ॥९॥ इच्चासारथ्य सत्यापित गुणकमलाकान्तगीतान सिद्धचुद्धानाचारशुद्धरियम नघगुणग बानु बद्धा। तत्राक् ताम्रपर्णितटगतशरबिद्दष्ट सर्वयशाखागाधा तात्पररत्नावळॆरखिलभयोत्पारिणी धारणि 
+विभवात् 
+odja looll 
+no
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) And now, we have come to the very end of this prolific hymnal, with its scintillating profusion of God-love (Bhakti) in the ascending scale of ‘Para Bhakti ‘Para jñāna and ‘Parama Bhakti’. Well, ‘Para Bhakti’ is confined to the four corners of mental experience and exhilaration, whetted by the alternation of delirious enjoyment of blissful rapport with the Lord (Saṃśleṣa) and bottom-most depths of dejection, desolation and despondency, due to the temporary withdrawal of the glorious vision of the Lord from the mind’s canvas (Viśleṣa). The Āḻvār was in this first stage only, right up to the end of the eighth decad of this centum. The next stage of ‘Para jñāna’ is denoted by the devotee’s love unto God, overflowing its erstwhile continent of mere mental comprehension, with an irresistible urge for external perception of the divine, in the manner longed for by the devotee; this stage was attained by the Āḻvār only in the preceding decad (10-9). And here, in this decad, we see the Āḻvār in the final stage, known as ‘Parama Bhakti’, the culmination, rather, consummation of his ‘Para Bhakti when he just cannot exist without the attainment of the glorious end in view, as set out by him in the ninth song of this decad (see the 2nd sub para of the notes thereunder). The Tamil phraseology, “Muṭinta avā”, in the original text of this song, is the exact equivalent of ‘Parama Bhakti’. As usual, this end-song also sets out the benefit accruing to the chanters of this decad, namely, they will be deemed by the devout, plunged in divine consciousness, as on a par with the denizens in Heaven, the ‘Nityas’ and ‘Muktas’, though born in this land of dark nescience. Only the materially-minded worldlings, earth-bound and sense-buried will look upon these chanters as mere fellow-travellers.
+
+\(ii\) In I-4-6, where the Āḻvār (Paraṅkuśa Nāyakī) sent some birds as her emissaries to the Lord in a fit of desperation, she referred to the Lord as ‘aruḷāta nīr’ (You, Who wouldn’t shed your grace). Well, that was long, long ago, in the early stages of evolution of the Āḻvār’s God-love. And now, the same Lord is referred to, by the same Āḻvār as ‘Avāvaṟaccūḻ Aṟi’ (Hari, the great Deliverer whose all-conquering love has encompassed his own love for Him, of ultra-cosmic magnitude and made it dwindle down to naught and thus pale into insignificance). The Āḻvār called out the Lord lustily, addressing Him not only as ‘Hari’ but also as ‘Hai an’ and ‘Ayan the last two denoting, *prima facie*, Śiva and Brahmā, respectively, but actually, referring to the Supreme Lord, Mahā Viṣṇu, the In-Dweller, the internal Controller of Śiva, Brahmā and all else in the entire Universe, including the high Heaven. As a matter of fact, the Āḻvār has thus provided the clue to the proper appreciation of the Upaniṣadic texts, such as, “Sarvaṃ Kalvidhaṃ Brahmā”, “Ayidhatātmayaṃ idhaṃ sarvaṃ” etc., against the background of “Śarīra Śarīri bhāva”, body-soul relationship, dealt with, *in extenso*, in the foregoing notes, at the appropriate places).
+
+\(iii\) Crying out unto the Lord lustily, soaked in God-love, the Āḻvār got all his erstwhile impediments, ills and evils, the outcome of the accumulated mass of his age-long sins, eradicated, root and branch, by the devastating love shed on him by the Supreme Lord and attained Him in that Eternal Land of endless bliss, the Lord Himself being the inexhaustible fountain source of all that bliss. The thousand and odd songs, comprised in this grand hymnal, flowed like a fountain from the love-laden heart of the Saint, the rapturous outpourings, *par excellence*, by-no-means comparable to the poetry of the mundane poets whose chief aim is to amass wealth and power, acquire name and fame, prostituting their poetic talents, in the ignominious process. As a matter of fact, there have been umpteen poets after the Āḻvār and their poems, one and all, are no more than the bellowing of the roaring sea, as compared to this hymnal (Tiruvāymoḻi) of the Āḻvār, whose songs were dictated by his God-love galore. Figuratively speaking, his God-love was the great teacher who made the Āḻvār reel out these thousand and odd songs, one after the other in succession, neatly juxtaposed.
+
+In his inimitable diction, Aḻakiya Maṇavāḷa Perumāḷ Nāyaṉār describes, in aphorism 188 of ‘Ācārya Hṛdayam’, how Tiruvāymoḻi, this grand hymnal came into being. The knowledge, full and complete, clear and concise, imparted to the Āḻvār by the Lord Himself (See I-1-1), blossomed by His sweet grace into ‘Para Bhakti’ (intellectual love of God) which, in turn, developed into ‘Para Jñāna’ and ‘Parama Bhakti’ in the ascending order, as set out in the foregoing notes. So then, the Āḻvār can be likened to a lake, full of water, which successively turned into milk (Para Bhakti), ghee (Para Jñāna) and nectar (Parama Bhakti) and ultimately burst and inundated the outlying area, all around, the bund being unable to contain the upsurge and bombardment of its precious contents. And yet, there is this difference between the lake proper and the Āḻvār, figuratively referred to as the lake. Whereas the lake that breached would cause havoc to the adjoining roads, trees, villages and townships falling within the scope of the mischief of the gushing waters, the Āḻvār-lake, about to burst, was compassionate enough to prevent a similar devastation of the area around. These thousand and odd songs flowed through the lips of the Āḻvār, forming, as it were, the lake-bund. Into these songs, facile words and sweet phrases, competing with each other for participation in the glorious service unto mankind, at large, as intended by the Lord, slipped, as it were, into their proper places, according to the Āḻvār’s own admission. Thus, it was the ncctarean love for God, welling up the Āḻvār’s bosom, that overflowed its continent into these rapturous songs, numbering more than one thousand, the great treasure of divine love. It was not as if the Āḻvār sat in a quiet corner and composed these songs, with a set determination to do so. But it Was the upsurge of his devotion unto God, which forced him, as it Were, to deliver these songs (Avāvilantāti).
+
+## Retrospective Summary
+(10-1): With the clear awareness that the day of his promised ascent to heaven was near at hand, the Āḻvār set about preparing for his onward journey. Finding the Lord in His worshippable Form at Tirumōkūr, as the super-abundant Benefactor with profound knowledge and prowess, capable of steering through all obstacles on the way, the Āḻvār got hold of Him, as the unfailing Escort, during his onward march to the yonder Heaven. Apart from the Lord’s attainments, His bewitching beauty is enough to make the Āḻvār follow Him, enjoying His exquisite Form, all along. Such a Lord is lauded by the Āḻvār, *in the opening decad of this centum*, through appropriate songs, set in choice diction;
+
+(10-2): *In the second decad*, the Āḻvār sings the glory of the Lord, enshrined at Tiruvaṉantapuram (Kerala State) and longs for the felicity of divine service unto the Lord. As we go on, we will find the Āḻvār calling successively at the holy centres of Tiruvāṭṭaṟu, Tirumāliruñcōlai, Tiruppēr and adoring the Lord, enshrined in those places. Having been assured of his ascent to Heaven, at the end of the current span of life, vide IX-10-5, Saint Nammāḻvār quite well knew that the day of his ascent was near at hand. That is why, he has actively embarked on a programme of leave-taking;
+
+(10-3): The Āḻvār’s aspiration for divine service at Tiruvaṉantapuram-as in the preceding decad, did not materialise. So deep was his sense of frustration that it led him to suspect the frightful possibility of the Lord prolonging his stay in this abode. *In the third decad*, the Āḻvār, however, expresses his apprehension in an indirect way, cloaking his own misgivings by referring to those entertained by the shepherdesses of Bṛndāvana. These damsels started nagging Kṛṣṇa, the naughty cow-herd boy, even in the early hours of the morning, the pre-dawn period. The cool breeze is blowing, the koels have started cooing, the peacocks are strutting about and the herds of cows and calves are seen spread out, all over the place. So great is Kṛṣṇa’s loving care for the cattle that He would surely follow and tend them, relegating to the background His concern for the Gopīs who cannot, however, brook separation from Him even for a short while. Greatly agitated over the certainty of His departure from their midst on this particular morning also, as usual, they start experiencing the pangs of separation, even when He is still by their side. One of them would lustily plead with Him that He shall not leave them and go out into the fields, firstly, because they cannot bear being apart from Him for a whole day which actually looms like ages in their aching minds, and secondly, because of the lurking danger to His life, at the hands of Kaṃsa’s evil spies and agents, who keep on masquerading in one form or another, all over the place. This decad, however, ends on a jubilant note, with a sense of clarity induced by the Lord’s assurance to the Gopīs that He shall not depart from their midst. The Āḻvār’s misgivings also stand cleared up, a clarity induced by the Lord Himself.
+
+(If our eminent preceptors referred to IX-9, as ‘Evening brawl’, they did label this *decad as* “ Morning squabble”).
+
+(10-4): His erstwhile fears having been quelled, the jubilant Āḻvār gets busy in giving the finishing touches appropriate to this grand hymnal of unparalleled sweetness and grandeur. *In the fourth decad*, the Āḻvār sets out the benefits accruing to those pursuing the path of loving devotion unto the Lord besides recounting the benefits showered on him by the Lord, how the Lord contrived to get Himself lodged firmly in the Āḻvār’s heart, how complacent He feels after reaching that coveted destination and so on.
+
+(10-5): Overwhelmingly conscious of the almost immediate prospect of his ascent to Heaven, the Āḻvār tenders his parting advice to the world *in the fifth decad*, the very last in the series of lectures delivered by him for the edification and elevation of the earth-bound, sense-buried men of the world. In this swan-song of the Āḻvār, he calls upon the worldly men to chant Lord Nārāyaṇa’s holy names and serve Him, in conjunction with Mahalakṣmī, the Divine Mother, by word (singing), deed (offering choice flowers) and thought (loving meditation).
+
+(10-6): *In the sixth decad*, the Saint highlights the speed with which the Lord wishes to take him to the heavenly abode. Whereas the Āḻvār was hitherto seeking out the Lord and pursuing Him doggedly, the Lord is now in hot pursuit of the Āḻvār. In the exuberance of His love for the Āḻvār, the Lord would even think in terms of lifting him bodily to Heaven and seek the Saint’s permission therefor. How amazing and how incredible that the Sovereign Lord should seek the Āḻvār’s permission and want to play the subordinate role! Not finding any one else with whom the Āḻvār could share this wonderful experience of his, he opens up a dialogue with his own God- bent mind and gives vent to his hearty appreciation of the Lord’s tender solicitude and amazing simplicity, in this decad.
+
+(10-7): From his present vantage position, the Āḻvār could prevail upon the Lord to give up His over-ambitious project of lifting the former up to Heaven, with this very body made up of the elements, the ‘prākṛtik’ nest. That the sovereign Lord should desist from putting through His cherished desire, purely in deference to the Āḻvār’s injunction, excites the Āḻvār’s admiration of the Lord’s amazing simplicity and tender solicitude, all the more. Literally lost in the contemplation of these extra-ordinary traits of the Lord, th‘e Āḻvār could regain his normal composure only after quite some time. Therefore it is, the Āḻvār warns like-minded poets, steeped in the enjoyment of the Lord’s auspicious traits, not to get involved in these enthralling traits of the Lord but just skip over them lest they should also get bogged down, as he did. The Lord, who exhibited such a great predilection for the Āḻvār’s physical frame, is depicted, *in the seventh decad*, as the One enshrined in Tirumāliruñcōlai (Tamiḻ Nāḍu). The Lord is said to have lavished on the Āḻvār’s material body, the aggregate of the love, borne by Him for the sacred centres of front-rank eminence like Mount Tirumāliruñcōlai, Mount Tiruvēṅkaṭam, the Milk-*ocean and* Sri Vaikunta, the High Heavens.
+
+(10-8): With the stage, now well-set for his Heaven-bound journey, the Āḻvār accosts the Lord and seeks His explanation for His age-long indifference, allowing him to drift so long in this land of dark nescience, in dire contrast to His present hurry to put him in Heaven. The Āḻvār, however, quickly realises that the present dispensation of the Lord is but the influx of His spontaneous grace, totally unrelated to the merit in him. It is this voluntary grace of the Lord that the Āḻvār dwells upon, *in the eighth decad*, and rejoices.
+
+(10-9): The Lord should have felt embarrassed by the rather inconvenient question put to Him by the Āḻvār, in the preceding decad. He, therefore, tried skilfully to tide over this unenviable situation, by bringing within the Āḻvār’s mental comprehension the entire panorama of his ascent to Heaven. The clouds and the oceans roared like an orchestra, heralding the Āḻvār’s ascent to Heaven and the inhabitants of all the seven islands, bestowed on him their choicest offerings. The sweet music and the fanfare of trumpets etc., from the land of the Kinnaras, Gandharvas and Garuḍas in the upper regions, hailing the Āḻvār’s ascent to Heaven, were made to fall on his ears; the chanks and bugles sounded all over, beautiful damsels with spear-shaped eyes sang in chorus the Āḻvār’s glory. The Maruth Gaṇas and Aṣṭa vasus kept chanting the laudatory hymns continually. The upward journey to Heaven through the exhilarating route, known as Arcirādi Gati, the propitiation of the Āḻvār by the Angels, *enroute*, the Āḻvār’s entry into Heaven and the grand ovation accorded to him by the denizens on the yonder side, his access to the gem-set hall, where Lord Mahāviṣṇu holds His ceremonial Durbar, duly conducted by the guides nominated for the purpose, and attainment of the Lord’s feet, all these were experienced mentally by the Āḻvār and voiced forth by him, *in the penultimate decad*, in an impersonal manner. He just depicts how, as a class, the devotees of the Supreme Lord, Śrīmān Nārāyaṇa are on their ascent to Heaven through this exalted route, exclusively ear-marked for them, greeted all along the route and received with special honours by the denizens of the upper regions, showering praises on the new-comers, so on and so forth.
+
+(10-10): It was indeed a rude jolt to the Āḻvār, who was shocked into a sense of stark reality, when he opened his eyes and found that all that exhilarating experience, expatiated on, by him in the preceding decad, was a mere mental comprehension and nothing more. Eaten up by the cruel pangs of frustration at that he is still lingering in the unenviable mesh of ‘prakṛti’ (matter), the Āḻvār voices forth his deep yearning with the utmost effort, like the full-throated call for relief from one engulfed by wild fire. Weighed down by a gnawing sense of guilt, the merciful Lord of remarkable tenderness of heart, felt even more depressed than the Āḻvār himself. And so, the Lord and His Divine Consort rushed down, mounted on Garuḍa, flying at supersonic speed. The Lord cut out the Āḻvār’s material contacts, *in toto*, and led him to the transcendental abode (Śrī vaikuṇṭam). There, in the high Heaven, the ultimate destination of the yearning soul, the Āḻvār entered the august gathering of the great devotees of Lord Vaikuṇṭanātha and mingled freely with them, the joyous intercourse with the holy band in that exalted land, pined for by him since long, thus becoming an accomplished fact. According to the Āḻvār’s own admission in the penultimate song of *this concluding decad*, the Lord’s love for him outgrew his own and made it dwindle down to naught. The Āḻvār’s love progressed, by stages, as one can perceive, going through the entire gamut of this grand hymnal and currently, it has attained its full stature (Parama Bhakti), outstripping all else, assuming supra-cosmic proportions, even to the extent of enveloping the Lord Himself. The Lord, however, forestalled the Āḻvār, enveloped his ‘avā’ (deep love) and thereby held him, in His sweet embrace. In the concluding stanza of this decad, which is also the grand finale of this great hymnal, the Āḻvār gives vent to his sense of completion and fulfilment, saying that he has reached the ultimate destination, all the impediments having been eradicated, root and branch. Thus ends the ‘Avāvilantāti’, a special species of prosody, charged with ‘Bhakti’, in which the closing word of each song is the opening word of the next one.
 </details>
 </details>

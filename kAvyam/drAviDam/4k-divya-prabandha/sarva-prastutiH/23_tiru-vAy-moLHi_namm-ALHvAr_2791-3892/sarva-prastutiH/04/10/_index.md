@@ -4,6 +4,14 @@ title = "+१० ऒन्ऱुन्देवु मुलहुमुयि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+कल्पान्तेऽपि स्थितत्वात् सकलसुरगणस्रष्टृभावाज् जनानां  
+रक्षाद्यापादकत्वात् शिवविधिभरणात् सर्वदेवात्मभावात् ।  
+तत्तत्कर्मानुरूपं फलवितरणतो वैनतेयध्वजत्वान्  
+मार्कण्डेयावनादेः प्रभुमथ शठजित् प्राह सर्वामरोच्चम् ॥ (4-10) 57
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 बन्धे समेऽपि हरिणा निखिलात्मराशेः  
@@ -36,7 +44,7 @@ title = "+१० ऒन्ऱुन्देवु मुलहुमुयि�
 आग, इप्पडिगळाले इतरदेवदैगळ् पक्कलुण्डाऩ परत्वशङ्गैयैयऱुत्तु, सर्वस्मात्परऩाय् सर्वस्रष्टावाय् समस्तकल्याणगुणात्मगऩाय् सर्वरक्षकऩाय् सर्वान्दर्यामियाय् नारायणशप्तवाच्यऩाऩ सर्वेश्वरऩ्, तऩ्बॆरुमैगळॆल्लावऱ्ऱोडुङ् गूडक् कण्णुक्कुविषयमाम्बडि तिरुनगरियिले वन्दु सन्निहितऩाऩाऩ्; अवऩै आश्रयित्तु ऎल्लारुम् कृतार्त्तराय्प् पोङ्गोळ् ऎऩ्ऱु अरुळिच्चॆय्गिऱार्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - १०</summary>
 
@@ -54,6 +62,7 @@ title = "+१० ऒन्ऱुन्देवु मुलहुमुयि�
 [^10_0_6_2]: शम्भुशिवशब्दावपि ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - १०</summary>
 
@@ -65,5 +74,19 @@ title = "+१० ऒन्ऱुन्देवु मुलहुमुयि�
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+The Āḻvār expressed his abhorrence of the ways of the world and lustily pleaded with the Lord, in the last decad, that he be removed at once from this infernal land. And yet, the Lord did not take him away but contrived to pacify him by exhibiting to him the heavenly splendour, right here, and to keep him on here. The Lord’s idea in doing so was to propagate, in this confounded world, the true knowledge about God-head, through the Āḻvār’s hymns, *par-excellence*, shorn of doubts, discrepancies and deviations. The Āḻvār seems to have taken due note of the Lord’s intentions; he preaches, in this decad, the Supremacy of Śrīmān Nārāyaṇa (Viṣṇu) and tries to disabuse the people of their mistaken notions in this regard and wean them away from the propitiation of other deities. Of course, the Āḻvār has already dwelt on the Supremacy of Lord Viṣṇu, in I-1 and II-2, based on His ‘Para’ (transcendent) and ‘Vibhava’ (incarnate) aspects, respectively. And now, he establishes the Lord’s Supremacy in His ‘Arca’ (iconic) aspect and, for this purpose, he concentrates on the Lord, enshrined in Kurukūr itself, as He bears the name, ‘Ādinātha’, the First Lord or Progenitor and it comes in handy to establish His Supremacy.
+
+The Supreme Lord should obviously be the first cause of all things and beings. Who this One is can, however, be ascertained only from the Scriptures. Even without such a study, the Lord, in His ‘*Arca*’ (Idol) Form, compels attention and makes one instinctively cognise Him, as the causeless Cause, the Primordial Lord. Some might say that Brhamā, Viṣṇu and Śiva are all, on a par, of equal eminence. Some others might hold that there is yet another Power, superior to these three, which should be revered as the Supreme. In stanza 72 of his ‘Peria Tiruvantāti’, the Āḻvār corrects these misconceptions and avers that the lotus stalk which sprouted from the navel of Śrīman Nārāyaṇa (Viṣṇu), tells the true story. From this stalk emerged the four-headed Brahmā from whom Śiva, the five-headed, appeared and Śiva, in turn, gave rise to the six-headed Subramaṇya and so on, resulting in the many heads we see in the world.
+
+In Chāndogya Upaniṣad, the text, ‘*Sadeva Somya idamagra āsīth*’ indicates ‘sat’ as the first Cause. In another Upaniṣad, the first Cause is indicated by the word ‘Ātmā’, in the text ‘*Ātma vā ayameka evāgra āsīth*’, while yet another upaniṣad employs the word ‘Brahmā’ to indicate this, in the text ‘*Brahmā vā idamekamevāgra āsīth*!’ While, in the above texts, the First Cause or the Ordainer of the Universe has been referred to, in such general terms as ‘*sat*’, ‘*Ātmā*’ and ‘*Brahmā*’, the text in Mahopaniṣad pin-points this Supreme Authority as Nārāyaṇa—‘*Ekohavai Nārāyaṇa āsīth na Brahmā neśānaḥ*’, that is, Nārāyaṇa was the only one then, when
+
+Brahma, Īśāna and others were in the unevolved, subtle state. The Lord, Whose Supremacy is thus established only after such a herculean task as delving into the different texts of Vedāntas, is, however, easily accessible in Tirunakari (Kurukūr). The Āḻvār, therefore, calls upon people to worship the Lord in His iconic Form, right here, and be redeemed, instead of going adrift, running after lesser deities. Thus, this decad shakes off the stupor of the votaries of the minor deities and exhorts them to concentrate on the Supreme Lord, the one and only God.
+
+There are very many persons, in this world, who are quite conversant with the scriptural texts in all their ramifications and yet, do not have a clear conviction as to who exactly is the Supreme Lord to whom they should owe undivided allegiance. These people, therefore, waver and bow unto a number of deities. The followers of Śrī Rāmānujācārya, however, stand out in dire contrast to these so-called learned men, and have unflinching faith in the Supremacy of Viṣṇu (Śrīman Nārāyaṇa), although they may not have any academic learning, as such, to their credit. This is, of course, due to the grace galore of Saint Nammāḻvār in bequeathing this decad to posterity, as Empār would put it. An illustration of this robust faith is given below.
+
+Tripura Devi, the wife of Rājā Akaḷāṅkanāṭṭāḻvāṉ, in the holy fold of Śrī Rāmānuja’s faith, would not worship the idols of the minor Gods, although she was not quite literate. When asked to quote the authority supporting her conviction, the queen replied: “I know no authority other than the dictates of Śrī Rāmānuja, my Saviour. Should he command me so I would certainly worship even the deity guarding the north-east (Īśānya) point of the Compass, where our waste-water pots are kept”.
 </details>
 </details>

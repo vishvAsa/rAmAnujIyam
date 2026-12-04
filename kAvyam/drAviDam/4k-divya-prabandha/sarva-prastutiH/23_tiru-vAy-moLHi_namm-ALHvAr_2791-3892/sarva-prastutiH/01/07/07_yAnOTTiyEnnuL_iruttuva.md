@@ -35,6 +35,22 @@ how can I accept that?
 
 नानु \(सर्वेश्वरन\) आश्रयबिडदन्तॆ अण्टिकॊण्डु नन्न अन्तरङ्गदल्लिये इरिसिकॊळ्ळबेकॆन्दिल्ल. ताने सम्मतिसि बन्दु, नन्न ऒण्टियाद \(स्वतन्त्रवाद\) मनस्सन्नु वञ्चिसि \(वशपडिसिकॊण्डु\), देहवन्नु हॊन्दिकॊण्डिरुव नन्न आत्मदॊडनॆ कलॆतुकॊण्डिरुव सहज सद्गुणियाद अवनु नन्नन्नु करुणिसदॆये जारि होगलु ऒप्पुवने? 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+सप्तमदशकम् (पिरवित्तयरर - )  
+( स्वाराध्यस्य भगवत आराधनं सुखरूपमिति प्रतिपादयति । )
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+In my mind I lodged Him not, on my own;  
+Pledged to get in, the Lord did, on His own,  
+Enter my mind imperious, unsought,  
+Stuck avidly to my body and soul and wrought  
+A silent change in me, drawing me unto Him, so well.  
+To part from me hence, will such a One agree at all?
+</details>
 </details>
 
 <details><summary>मूलम् - DP_२८६३ - ०७</summary>
@@ -101,7 +117,7 @@ how can I accept that?
 इसैयुमो? ऎऩक्कु ज्ञानम् पिऱक्कैक्कु क्रुषिबण्णि, पिऱन्द ज्ञानम् फलिक्कुमळवाकक्कॊण्टु, नाऩ् अगऩ्ऱु पोवेऩ् ऎऩ्ऱाल्, अवऩ् संवदिक्कुमो?
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
 
@@ -126,6 +142,7 @@ how can I accept that?
 मत्-त्यागम् — मत्-कर्तृकं त्यागम् । मम ज्ञानोत्पादनार्थं कृषिं कृत्वा, उत्पन्न-ज्ञानस्य फल-समये ऽहं दूरे भवामीत्य् उक्तौ संवदेत् किम् ॥ ७ ॥
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
 
@@ -133,7 +150,6 @@ how can I accept that?
 
 + मैंने भगवान् को अपने हृदय में निवास कराने की इच्छा स्वयं नहीं की, किन्तु वे स्वयं आकर मेरे असहाय चित्त को सौन्दर्यादि गुणों से आकृष्ट कर, मेरे शरीर - विशिष्ट आत्मा से संश्लिष्ट होकर विराजमान हो गये, फिर वे मुझे छोड़ने की अनुमति दे सकेंगे ? अर्थात् कभी नहीं ॥ ७ ॥
 
-</details>
 </details>
 
 <details><summary>Rangaswami - ईडु (en)</summary>
@@ -214,5 +230,24 @@ To the above said context, if asked, ‘after making the Āḻvār’s heart as 
 अवऩोडु कलक्कवेण्डा ऎऩ्ऱ विबरीद पुत्ति इरामैये पोदुम्। अन्द अत्वेषमिरुन्दाल् अनिवारणमे पऱ्ऱासाग मेऩ्मेलॆल्लाम् अवऩ् नडत्तुवाऩ् ऎऩ्ऱु मुदलडियालऱिवित्तबडि, याऩ् ऎऩ्ऱ ऒरुमैक्केऱ्प इरुत्तुवऩ् ऎऩ्ऱे इरुक्कत् तगुमायिऩुम्, नॆञ्जुम् नाऩुम् सेर्न्दु ऎऩ्ऱदु तोऱ्ऱ इरुत्तुवमॆऩ्ऱ पऩ्मैयाम्। ताऩॊट्टि। ऒट्टि- इसैन्दु, अल्लदु प्रदिज्ञै सॆय्दु, सक्रवर्त्तित् तिरुमगऩ् कडऱ् करैयिले, 'ऎऩक्कु मरणमे तॆय्व वसमाग नेरिट्टालऩ्ऱि (उयिरोडिरुन्दाल्) कडलैक् कडप्पदु तिण्ण मॆऩ्ऱु प्रदिज्ञै सॆय्ददु पोल् इव्वाऴ्वारै विडुवदिल्लै ऎऩ्ऱु प्रदिज्ञै सॆय्दु कॊण्डाऩ् पोलुमॆऩ उरैप्पर्। तऩि नॆञ्जै। ऎऩ्ऩोडु कलन्दिराद नॆञ्जै; अल्लदु अवऩ् तऩक्कुम् वसप्पडादुबोल् स्वदन्द्रमाऩ नॆञ्जै  
 निऩ्ऱॆऩ्ऩुयिरिल् ऎऩ्ऱविडत्तिल् निऩ्ऱ ऎऩ्ऱ सॊल् विगारप्पट्टदॆऩ आगरत्तिल् करुत्तुप्पोलुम्। अप्पोदु अदु ऎऩ् ऎऩ्बदऱ्कु विसेषणम्। निऩ्ऱु ऎऩ्ऱे पिरित्ताल् पिराऩुक्कुच् चेरुम् विऩैयॆच्चमाम्। नारद महर्षियै अवरदु पूर्व जऩ्मत्तिलेये उगन्दिरुन्दुम् अन्द सरीरम् पोय् नारदराग वरुमळवु ऎदिर्बार्त्तिरुत्तिरुन्ददु पोलऩ्ऱि इन्द ऊऩिलेये ऊऩ्ऱिऩाऩ् ऎऩ्ऱबडि। ऒट्टुमो ऎऩ्ऩै नॆगिऴ्क्क। तऩ्ऩै नॆगिऴ्क्क ऎऩ्ऩै सम्मदिक्कुमो। नॆगिऴ्त्तल् नीक्कल्। विडुवेऩ् ऎऩ्ऱु नाऩ् निऩैत्ताल् अवऩ् सम्मदियाऩॆऩ उरैप्पर्। विड सम्मदियाऩ्, ‘विडवेणु मॆऩ्ऱ ऎण्णत्तै उण्डु पण्णमाट्टाऩ् ऎऩ्ऱे पॊरुळ् करुदिऩदुमाम्। नाऩ् विट्टालुम्, विड मुयऩ्ऱालुम् अवऩ् ऎऩ्ऩै विडाऩॆऩवुम् कॊळ्वर्। मेऱ्पाट्टिल् ऎऩ्ऩै नॆगिऴ्क्किलुम्' ऎऩ्ऱदऱ्केऱ्प इङ्गुम्, ऎऩ्ऩै नॆगिऴ्क्क ऎऩ्ऩैत् तऩ्ऩिडमिरुन्दु नीक्क ऒट्टुमो ऎऩ्ऩलुमाम्। नाऩ् नोक्कुळ्ळवऩायिरामैयैयुम् ऎऩदु ऊऩिऩ् तोषत्तैयुम् सॊल्लिच् चिलर् ऎऩ्ऩै नीक्क अवऩिडम् मुयऩ्ऱालुम् अवऩ् कीऴ्च् चॊऩ्ऩ इयल्वुडैयऩ् ऎऩ्ऩै विट्टिरुक्क इसैयाऩॆऩ्ऱदायिऱ्ऱु। (७)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र॥ र्या-नानु, ऒब्ब-सम्मतिसि, ऎन्नु-नन्नॊळु, इरुत्तु नम्-इरुवहागि माडुवॆनु, ऎर्ल- ऎन्दु नॆनॆयलिल्ल. र्ता-ताने, ऒट्ट वन्नु - प्रतिज्ञॆ माडि बन्दु, ऎन्तनि नॆ - नन्न स्वतवाद मनस्सन्नु, वुत्तु ननगॆ तिळियदन्तॆ वशीकरिसि, ऊ९ ऒट्ट-शरीरदल्लि सेरिकॊण्डु, निन्नु-ऒळगॆ निन्तु र्ऎ उयिरि नन्न आत्मनॊडनॆ, कलन्नु -सेरिकॊण्डु, इदल्‌र्वा हीगॆ माडुव स्वभाववुळ्ळ सर्वॆश्वरनु, इनि ऎनॆक्क-इन्नु मेलॆ नन्नन्नु नानु बिडिसिकॊळ्ळलु, ऒट्टु मो - सम्मतिसुवनो ? 
+* सगार ॥ 
+नाहं स्वयं तमिह मय्यनुमत्य कुर्वे ! सो७यं स्वयं मम मनो७पि च वयित्वा । देहं प्रविश्य मम चात्मनि सङ्ग तर्स्स 
+किं मां च दूरमनुमन्यत एव गुम् ? ॥80 
+प्रथम शतक.
+
+ता! (नानु अवनन्नु बिडलु यत्निसिदरू अवनु नन्नन्नु बिडलॊ डम्बडन--ऎन्नु अवन अभिनिवेशवन्नु हेळुत्तारॆ. नाने अवनन्नु प्रयत्न पूर्वकवागि नन्नल्लि सेरिसिकॊळ्ळलिल्ल. अवने बन्दु नन्नन्नु वञ्चिसि नन्न मनस्सन्नु वकरिसि नन्न शरीरदॊन्दिगू आत्मनॊन्दिगू सेरि कलॆतु ऒन्दागिरुववनु ईग नानु तप्पिसिकॊळ्ळलु प्रयत्निसिदरॆ 
+बिडुवनो ? (ऎन्दिगू बिडलारनॆन्दु तात्पय्य.)
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The Lord entered the Āḻvār’s mind, pledged, as it were, to do so. This would show that the Āḻvār took no initiative in the matter. On the other hand, self-reliant and imperious that he was, he stood aloof, very much away from Him. But once a determined Lord took possession of the Āḻvār, the latter came under His magic spell, just like the miser who yielded to the resolute beggar, in the anecdote cited below.
+
+\(ii\) There was a Brāhman who was an abject miser; another was on his way to this man’s house to get a breakfast. People on the way told the latter that the man he was going to, was the most sordid wretch who would not give food to any one. Undaunted, the beggar sought out the miser and begged for food, showing his great need. The miser was adamant in refusing food but ṭhe beggar would not leave him. The miser had to yield at last and when he asked the beggar to produce his eating plate, the latter opened his garment and showed it. The miser grumbled and exclaimed “He who intends cutting another’s throat, certainly brings ṭhe sword with him”. So saying, he couldn’t help handing over to the persevering, rather provoking beggar, a little bit of rice and sauce to get rid of him.
 </details>
 </details>

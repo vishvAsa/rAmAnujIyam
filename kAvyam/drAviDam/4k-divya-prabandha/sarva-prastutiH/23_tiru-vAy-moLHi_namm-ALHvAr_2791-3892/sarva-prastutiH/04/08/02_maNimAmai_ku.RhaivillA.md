@@ -34,6 +34,21 @@ The beautiful Māyan has taken my innocent heart and it will be free of trouble:
 
 हॊळपु सौन्दर्यगळ रूपबण्णगळिगॆ कॊरतॆयिल्लद हूविनल्लि हुट्टिद लक्ष्मीदेवियु नित्यवासमाडुव ऎदॆयुळ्ळवनू, सुन्दरवू घनतॆगॆ तक्कद्दू दीर्घवू बॆट्टद हागॆ बलिष्ठवाद तोळुगळन्नुळ्ळवनू, तीक्ष्णवाद \(समर्थवाद\) चक्रायुधवन्नुळ्ळ दॊड्ड कैयुळ्ळवनू, \(तनगॆ\) कैङ्कर्यकार्यवु तप्पद हागॆ दासनाद नन्नन्नु किङ्करनन्नागि माडिकॊण्डु बॆळगुव आश्चर्यकारियाद सर्वेश्वरनन्नु आशिसद कृत्रिमविल्लद \(शुद्धवाद\) मनस्सिनिन्द कूडि, कॊरतॆयिल्लदवरागिद्देवॆ. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+यरस्यनिशं वसत्य हह! सा नित्यलश्रीरसि श्रीदेवि कमला तु यस्य च भुज् वृत्त शुभ् पीव । यश्चक्रं करतो बिर्भरिहरं तेना सेवाविद् नित्यं चापि नियोजिता! मम मनस्ताप्रियं निष्पलम् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Even my docile mind 1 shall discard outright,  
+If it attracts not my Lord of sapphire hue,  
+Who did in His service enlist this vassal all right,  
+Who holds the discus bright in His hand huge,  
+Of shoulders, stout and strong, on whose chest  
+Resides the lotus-born (Lakṣmī), of hue exquisite.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३२०१ - ०२</summary>
@@ -102,7 +117,7 @@ The beautiful Māyan has taken my innocent heart and it will be free of trouble:
 नीलरत्नम्बोऩ्ऱ कऱुत्तनिऱत्तैयुडैयवऩ्। (कवराद) – वडिविल् सुवट्टैयऱिवित्तु ऎऩ्ऩै अनुबविप्पियाऩागिल्, पत्यमाऩ नॆञ्जाल् ऎऩक्कु ऎऩ्ऩगार्यमुण्डु? सीयर् इव्विडत्तिले अरुळिच्चॆय्वदॊरु वार्त्तै उण्डु – “पूसुंसान्दॆऩ्ऩॆञ्जमे” (⁴।³।²) ऎऩ्गिऱबडिये अऩ्ऱु अप्पडिये इत्तै विरुम्बिऩवऩ् इऩ्ऱु इप्पडिये उपेक्षिक्कैयाले, नायगऩ् वरवुदाऴ्त्ताऩ्’ ऎऩ्ऱु अवऩ् मुऩ्ऩे सान्दैप् परणियोडे उडैप्पारैप् पोले ‘ऎऩ्नॆञ्जु ऎऩक्कुवेण्डा’ ऎऩ्गिऱाळ्” ऎऩ्ऱु। पिराट्टि अवऩोडे सेर इरुन्दिलळागिल् नाऩ् आऱियिरेऩो? तोळऴगै ऎऩक्कुक् काट्टिऱ्ऱिलऩागिल्, नाऩ् आऱियिरेऩो? कैयुम् तिरुवाऴियुमाऩ अऴगैक् काट्टिऱ्ऱिलऩागिल् ‘अप्राप्तविषयम्’ ऎऩ्ऱु आऱियिरेऩो? वडिवऴगालऩ्ऱि कुणत्ताले ऎऩ्ऩै विषयीगरित्ताऩागिल् नाऩ् आऱियिरेऩो? ऎऩ्गिऱाळ्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
 
@@ -122,13 +137,13 @@ The beautiful Māyan has taken my innocent heart and it will be free of trouble:
 [^8_2_7]: जीयर-स्वामिभिः । [[P140]]
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
 
 भावार्थ — श्रीजी के सहित अपने विग्रहसौन्दर्य को दिखाकर मेरी सेवा स्वीकार करने वाले श्रीप्रभु के द्वारा तिरस्कृत इस विधेय मन की भी मुझे क्या आवश्यकता है? यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 + अपरिमित कान्तियुक्त कमलवासिनी महालक्ष्मी से अलंकृत वक्षस्थल वाले, आमरण योग्य सुन्दर विशाल दृढ़ भुजा वाले, विरोधि निरासक श्री सुदर्शन से युक्त दीर्घ बाहु वाले, संकोच के बिना ( परिपूर्ण रूप से) दास के कैंकर्य को स्वीकार करने वाले, नीलमणि सदृश विग्रह वाले भगवान् के द्वारा उपेक्षित मुझे, इस विधेय मन से क्या प्रयोजन है ? ॥ २ ॥
 
-</details>
 </details>
 </details>
 
@@ -171,5 +186,25 @@ The beautiful Māyan has taken my innocent heart and it will be free of trouble:
 मलर्मेल् इरुन्द मङ्गैयाऩवळ्, सीदैप्पिराट्टि पॆरुमाळै मणन्दु तिरुवयोत्ति वन्द पिऱगु मीण्डुम् मिदिलैक्कुच् चॆल्लामलिरुन्ददुबोल् मलरिऩाल् मणिमामै कुऱैगिऩ्ऱदॆऩ्ऱु ऎवऩदु तिरुमार्बिलेये उवन्दु उऱैगिऩ्ऱऩळाऩाळ्, अवळैप्पोल् ऎऩ्ऩै आदरिक्क वेण्डुम्; शिवादिगळैप्पोल् विडलागादु। आबरणङ्गळुक्कॆल्लाम् आबरणमाय् अऴगिऩाले मदिप्पाग इरुक्किऩ्ऱऩवुम्, 'आयताश्च सुवृत्ताश्च' ऎऩ्ऱबडि नीट्चियुम् तिरट्चियुम् पॆऱ्ऱुत् तडवरै पोऩ्ऱऩवुमाऩ तिरुत्तोळ्गळैक् कण्ड नाऩ् आऱियिरुक्कवामो? विरोदिगळै वॆल्ल वल्ल तिरुवाऴि तिरुमगळुम् अवऩुम् कळित्तिरुक्कक् कावलागत् तिरुक्कैयिलेये विळङ्गुम्बोदु ऎऩ्ऩैप् पॆऱत् तडैयॆऩ्ऩवागुम्? नाऩ् अवऩै नेरिल् कण्डु पणि सॆय्य सादऩङ्गळ् इरामल् तडुमाऱिऩबोदु, 'पूसुम् सान्दु ऎऩ् नॆञ्जमे' ऎऩ्ऱॆल्लाम् आदरित्तवऩ् इप्पोदु इणैयविल्लै ऎऩ्ऱाल् उबेक्षित्ताऩॆऩ्ऱे तेऱुम्। आऩबिऩ्बु अन्द नॆञ्जु ऎऩक्कु ऎदऱ्कु - अवऩुक्कागाद वस्तुवै नाऩ् विरुम्बेऩ् ऎऩ्ऱबडि।  
 अणिमाऩम्। 'निरतिशयसौन्दर्यनिधियाऩ' ऎऩ्ऱदु आगरम्। अणि - आबरणम्। आबरणत्तिऱ्कु सममाऩ। आबरणत्तिऱ्कु आबरणमाऩ ऎऩवुमुरैप्पर्। पणिमाऩम् पिऴैयामे। ऒरु समयम् किडाम्बियाच्चाऩ् ऎम्बॆरुमाऩारिऩ् मडत्तिले श्रीवैष्णवर्गळ् अमुदु सॆय्युम्बोदु तीर्त्तम् परिमाऱच् चॆऩ्ऱु पक्कत्तिले निऩ्ऱु परिमाऱ अदैक्कण्डु ऎम्बॆरुमाऩार् ओडिवन्दु मुदुगिले तॊट्टु, 'इप्पडि ताऩ् परिमाऱुवदो। नेरिल् निऩ्ऱु परिमाऱ वेणुम्' ऎऩ वरुळिऩाराम्। आच्चाऩ् आऩन्दमुऱ्ऱु, 'पणिमाऩम् पिऴैयामे अडियेऩैप् पणिगॊण्ड' ऎऩ्ऱु इव्वडियै अऩुसन्दित्तऩराम्। ऎम्बॊरुमाऩारुक्कु श्रीवैष्णवर्गळिडत्तिलुळ्ळ मदिप्पुम् आसारम् सिऱिदुम् कुऩ्ऱादबडि काप्पदिल् नोक्कमुम् इदऩाल् तॆळियलागुम्। शास्तिर नॆऱि तवऱामल् पणि सॆय्यवेण्डुमॆऩ्बदु पणिमाऩम् पिऴैयामे ऎऩ्ऱ सूक्तियिऩ् पॊरुळॆऩ्ऱदायिऱ्ऱु। मणिमायऩ्। मणि - नीलरत्ऩम्बोल्, मायऩ् - करियऩ् (२)।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र। मणि मामै-(नित्यसंश्लेषदिन्द) उज्वलमणिय कानिगॆ, कुव्यवु इल्ला सङ्कोचविल्लदॆ इरुव, मलर्‌मादर् - पम्मोद्भव याद लक्ष्मीदेवियु, उतृ-नित्यवासमाडुव, मार्ब९-वक्षस्थल वुळ्ळ, अणि आभरणशोधितवाद, मान-विशालवाद, तड-सुवृत्तवाद वरै-उन्नतवाद गिरियन्तॆ इरुव, तोळ्-तोळुगळुळ्ळवनागियू, अडल् आट-शत्रुनाशकवाद चक्रवन्नु धरिसिरुव, तडकैर्य-महा हस्तगळुळ्ळवनागियू, पणिमान-कैङ्करवृत्तिगळल्लि ऒन्दु गौरव वू, पियामे-तप्पदन्तॆ, अडियनै-दासभूतनाद नन्नन्नु, पणि कॊण्ण - कैङ्कय्यदल्लि नियमिसिद, मणिमार्य - नीलमणिवर्णनाद मायाचेष्टितनागियू इरुव स्वामियु कवराद - अपेक्षिसदॆ इरुव, मडनॆल्-विधेयवाद मनस्सिनिन्द, कुव्वविलम्-नमगॆ याव प्रयोजनवू इल्ल (अन्नह मनस्सु निष्पलवादुदु. 
+
+452 
+~(112-eu-x) 
+अष्टम दशक,
+
+ता॥ उज्वलमणिवर्णॆयाद लक्ष्मीदेवियन्नु वक्षस्थलदल्लि धरिसिरुववनागियू, पर्वतसदृश बाहुगळुळ्ळवनागियू, चक्रपाणि यागियू, नन्नन्नु सकल कैङ्कय्यगळल्लू नियमिसिदवनागियू इरुव मणिवर्णनाद स्वामिगॆ अनभिमतवाद नन्न मनस्सु (ऎष्टु विधेय वागिद्दरू ननगॆ निरर्थकवादुदु.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) It was the charming conjunction of the Lord and Lakṣmī of exquisite complexion that attracted the Āḻvār and enlisted him as their vassal. And yet, if the Lord is not attracted by his docile mind, of what use is it to him either? Nañcīyar would elucidate this, as follows: There was a time when the Nāyakī’s mind was unto her lover as delectable as high-class sandal paste vide IV-3-1. The Nāyakī’s discarding her mind in the present state is comparable to the frustrated female lover breaking the cosmetic bottle, light in front of her beloved to express her resentment over the latter’s delayed appearance.
+
+\(ii\) Lakṣmī’s complexion is exquisite and of undiminishing charm as she dwells on His winsome chest inseparably, unlike the Āḻvār’s complexion, which suffers for want of such patronage.
+
+\(iii\) The Āḻvār’s service, referred to, in this song, is the ‘*Vācika Kaiṅkarya*’, that is singing the Lord’s glory in these hymns. The Lord is said to have enlisted the Āḻvār, in His service, *in a punctilious manner*. Here is an instructive anecdote. In the holy monastery of Sri Rāmānuja, the Śrī Vaiṣṇavas used to be fed daily and they were served by Kiṭāmpi-Āccāṉ, a disciple of Śrī Rāmānuja. One of those days, Śrī Rāmānuja noticed Āccāṉ serving drinking water to the guests, standing sideways, a sort of indifference or lack of respect for the guests, Śrī Rāmānuja ran up to him and striking him on the back, burst out: “You dud! don’t you know that you have to serve the guests reverently, by standing in front and facing them?” Without feeling hurt, in the least, Āccāṉ gratefully acknowledged the Master’s correction, administered out of his abundant affection for the disciple and bowed unto him, reciting the appropriate line from this song as in the original text.
 </details>
 </details>

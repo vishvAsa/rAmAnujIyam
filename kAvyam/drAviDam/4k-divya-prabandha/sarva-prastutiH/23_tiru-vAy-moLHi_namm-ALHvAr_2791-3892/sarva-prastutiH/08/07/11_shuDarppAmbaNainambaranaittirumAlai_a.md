@@ -14,6 +14,12 @@ title = "११ शुडर्प्पाम्बणैनम्बरनै�
 
 <details><summary>अनुवादाः</summary>
 
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+
+कान्तिमद्-उरग-शयनम् अस्मत्-परं लक्ष्मी-कान्तं चरण-समाश्रयण-प्रकारेणोदार-कुरुकापुरी-शठकोपेन ।  
+नाशयितुम् उक्ते सहस्र एतद् दशकं जन्मनो दूरी-भावाय नाशेन रक्षेत् स्व-नेत्रयो रक्तम् ॥ ११ ॥
+</details>
+
 <details><summary>Hart - DP_३६३९</summary>
 
 Saḍagopan of flourishing Thirukuruhur  
@@ -28,6 +34,23 @@ and he will remove their births.
 <details><summary>गरणि-गद्यानुवादः - DP_३६३९ - ११</summary>
 
 दीपज्वालॆयन्तॆ तेजस्सुळ्ळ आदिशेषनन्नु हासिगॆयागि माडिकॊण्डिरुव नन्न स्वामियाद लक्ष्मीपतियन्नु, अवनपादगळल्लि सेरुमदक्कागि सम्पद्भरितवाद कुरुहूरिन शठगोपनु रचिसि स्तोत्रमाडिद ई साविरपद्यगळल्लि ईहत्तु पद्यगळन्नु हाडिदरॆ, जन्मचक्रम सम्पूर्णवागि नाश हॊन्दुमदु. एकॆन्दरॆ, ई दशकम संसारवन्नु क्रूरवाद कॆम्पुकण्णुगळिन्द नोडुमदु. नावू भक्तियिन्द ई दशकवन्नु पारायण माडिदरॆ, नम्म कर्मम कळॆदु मत्तॆ जन्म इरलारदु ऎम्बु दे ई हत्तु पद्यगळ फलश्रुति. \-०००-
+</details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+तेजस्वि शेषशयनं परमं प्रभु नः  
+श्रीशं हि दास्यविधये ऽङ्घ्रियुगे शठारिः । स्तोतुं सहस्रमकरोद्दशकं तदेत- तीव्राक्षितो दहति जन्ममहाघतूलम् ॥  
+अथ अष्टमशतके
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+These songs ten, out of the thousand of Kurukur Caṭakōpaṉ,  
+Whose natural bent it is to adore, ever and anon,  
+The feet of Tirumāl, Who does on the radiant serpent recline,  
+Aimed at the complete severence of his moorings earthly,  
+Will grind to a halt the chanṭers’cycle of birth and rebirth,  
+Looking on it [as it were] with red eyes [spitting deadly poison].
 </details>
 </details>
 
@@ -101,5 +124,28 @@ and he will remove their births.
 प्रबन्दरक्षैयिल् ८, ७ इरुत्तुम् उरै मुऱ्ऱिऱ्ऱु।  
 आऴ्वार् तिरुवडिगळे सरणम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र॥ शुडर्-कान्तियुळ्ळ, पामु-आ विशेषनन्नु, अण्य-शयन वागि उळ्ळ, नम् परनै-नम्म स्वामियन्नु, तिरुमालै-लक्ष्मी नाथनन्नु, अडि-पादगळल्लि, शेर् वकै-सेरुव प्रकारवन्नु, मुडिप्पा-निर्वहिसु वुदक्कागि, वण् कुरु कूर्-समृ द्विशिष्टवाद कुरुकापुरिय शडकोर्प शठारिमुनियु, तॊन्न - स्तोत्र माडुवुदक्कॆ रचिसिद, आयिरत्तु, सहस्रपद्यमालॆयॊळु, इप्पत्तु म् - ई दश कवु, तन्मम् – जन्मवु, अत्तेम् न्नु-अतन क्षीणवागि, विड-नाशहॊन्दुवन्तॆ, र्त कण्‌ कळ् शिव तन्न कण्णुगळु कॆम्पागि तीव्रदृष्टियिन्द, नोक्कु -नोडु वुदु. (जन्मवन्नु नाशपडिसुव दृष्टि विषवॆन्दु भाववु).
+
+ता॥ कायुळ्ळ आदिशेषनन्नु शयनवागि माडिकॊण्डिरुव नम्म स्वामियाद लक्ष्मीनाथनन्नु (अवन पादगळल्लि सेरिरुवुदक्कागि) स्तुतिसलु श्री कुरुकापुरिय शठारिमुनियु रचिसिद सहस्र पद्य मालॆ यॊळु, ई दशकवु जन्मरूपवाद संसारवन्नु तीव्र दृष्टियिन्द नोडि ध्वंसमाडुवुदु. 
+(4-ev-2011)- 
+मद्वि प्रयोगमसर्ह स्वयमेव चार्थि मामल्पकैकनिलयं बहुमन्यमानः । कौरिस्स माषदिदं मतिविभ्रमः कि मित्यात्मनो मुदमभाषत सप्तमेन ॥ 
+अष्टम दशक. 
+( द्र-उ-ता- र ॥ - 
+3.89 
+भव्य त्वादक्ष कत्यास्त्रिजगदधिककारुण्यतो गोपभावा- 
+लाकाद्रिप्रभात्‌ स्वजनिकृत निजात्मश्रदानप्रभुत्वात् । मन्ना स्थितत्वादि सुकृतिष्टु चातर्कितानुग्र हत्सात् स्वानां चित्तान पायात् स्वजनकृदि रतो माधवश्चत्यवोचत् ॥ 
+(ई सप्तमदशकद सारांश) 
+ई एळनॆय दशकदल्लि श्री शठारिमुनिवररु भगवदनुभवदल्लि मग्नरागि, वामनावतार-गजेन वरद-अरामि- गोपालकृष्ण - नीलमणिपर्वत सदृश - क्षीरा शेषशायि-इत्यादि रूपगळन्नु स्मरिसि, तम्मल्लि अवन प्रीत्यतिशयवन्नू तम्म मनस्सिनल्लि अवनु स्थिरवागि निन्तिरुव प्रकारगळन्नू वर्णिसि, ई दशकद पठनदिन्द संसारबद्ध निवृत्तियागुवुदॆन्दु फलवन्नू सूचिसि इरुत्तारॆ,
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) As stated in what is known as ‘Paryaṅka Vidyā’, in the Upaniṣad, the Lord, seated on the serpent cushion, along with Mahāḻakṣmī in that glorious setting, grants audience to the ‘Muktas’ (Released Souls) on their reaching Heaven. This very setting is alluded to in the opening line of this song as in the original, in keeping with the benefit accruing to the chanters of this decad as set out in this song, namely, release from the bondage of Saṃsāra and the terrific cycle of birth and rebirth. These ten songs, by themselves, deliver the goods, looking as it were, at the worldly ties of the chanters of these songs, with red eyes, spitting poison, so as to effectively destroy these ties and put the chanters in Heaven.
+
+\(ii\) The Āḻvār’s ultimate goal is the Lord’s pair of feet where he longs to render incessant service, rather than the heavenly bliss, as such.
 </details>
 </details>

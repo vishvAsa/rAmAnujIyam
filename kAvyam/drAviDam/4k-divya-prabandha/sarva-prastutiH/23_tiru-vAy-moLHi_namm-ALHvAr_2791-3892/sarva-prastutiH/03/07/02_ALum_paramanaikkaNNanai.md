@@ -32,6 +32,20 @@ are my masters and I will serve them in all my births:
 
 ब्रह्माण्डवन्ने आळुव परमपुरुषनन्नु, श्रीकृष्णावतारियाद अत्याकर्षकनन्नु, चक्रायुधधारियन्नु, साटियिल्लद नाल्कु तोळुगळन्नुळ्ळवनन्नु, परिशुद्धवाद इन्द्रनीलमणिय बण्णदवनन्नु, नम्म स्वामियन्नु तम्म कैकालुगळन्नु जोडिसि नमस्करिसुववरु, नम्मन्नु प्रतिदिनवू मत्तु प्रतिजन्मदल्लू आळुव ऒडॆयरे \(निर्वाहकरे\) कण्डिरा. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+सेव्यत्वे परमं च सर्वसुलभ कृष्णं च चक्रान्वितं विष्णुं दिव्यचतुर्भुजं मणिनिभं नाथं च नश्श्रीधरम् । सेवन्ते भुवि ये कृताञ्जलिपुटास्साष्टाङ्गमेते सदा ऽप्यस्माकं प्रतिजन्म सेव्यविभवा नाथा हरेस्सुप्रियाः ।
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+They are the Masters that enslave me daily and life after life,  
+Who do with joined palms and legs, prostrate  
+Unto Kaṇṇaṉ, the Lord Supreme, the Benefactor great,  
+Holding the discus, of the hue of blue gem immaculate,  
+With peerless shoulders four, the reigning Chief.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३०८० - ०२</summary>
@@ -99,7 +113,7 @@ are my masters and I will serve them in all my births:
 तिरु। ⁴–⁴-१०)
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
 
@@ -130,6 +144,7 @@ are my masters and I will serve them in all my births:
 [^7_2_11]: स भागवत ऋजूत्तराभावान्न किञ्चिदुवाच, किन्तु विकृतो जात इति भावः । प्रमाणसहनमनुचितं किमिति परिहासेन भट्टार्योक्तिः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
 
@@ -137,7 +152,6 @@ are my masters and I will serve them in all my births:
 
 + श्रेष्ठ नियामक, चक्रधारी परम उपकारी, अनुपम चार भुजा वाले, निर्मल नीलमणि सदृश श्रीविग्रह वाले, हमारे स्वामी श्रीकृष्णको, दोनों हाथ और पैर फैलाकर ( अकिंचन व अनन्यगति होकर ) जो दण्डवत् प्रणाम करते हैं, वे ही, जन्म-जन्मान्तरों में प्रतिदिन, हमारे स्वामी और हम उनके दास हैं ॥ २ ॥
 
-</details>
 </details>
 </details>
 
@@ -180,5 +194,27 @@ are my masters and I will serve them in all my births:
 कीऴ्च्चॊऩ्ऩबडि इरण्डु पुजङ्गळ् ऎम्बॆरुमाऩुक्कु ऎऩ्बदऱ्कुम् प्रमाणङ्गळिरुप्पदैक् कॊण्डुदाऩ् अऩन्दाऴ्वाऩ् आराय्वदऱ्काग पट्टरैक् केट्टार्। अदऩाले अवर् विशेष ञाऩमुळ्ळवरॆऩ्बदै युणर्न्दु अवरे आराय्न्दु कॊळ्ळुम्बडि वऴि काण्बित्तऩर् पट्टर्। ''इरण्डिलुम् वऴियेदु” ऎऩ्ऱु ताऩे अवर् केट्टार्। पॆरियबॆरुमाळैयुम् नम्बॆरुमाळैयुम् काट्टिऩ पट्टरुक्कुक् करुत्तॆऩ्ऩवॆऩिल् - ऎम्बॆरुमाऩ् पल रूबङ्गळ् उडैयवऩाऩबडियाले ऒव्वोरिडत्तिले ऒव्वॊरु रूबत्तैक् करुदि कूऱुमॆऩ्ऱदे। इङ्गे पट्टर्, ''इडैप्पॆण्गळुक्कु नालाय्त् तोऱ्ऱि'' ऎऩ्ऱदाल्, ‘कंस वदै वरैयिल् पुजङ्गळै मऱैत्तिरुन्दार्' ऎऩ्ऱु ऎम्बॆरुमाऩार् कीदा पाष्यत्तिलरुळिऩदुम् ऎल्लारैयुम् पऱ्ऱवल्ल, मुऩ्ऩमे कोबिगळुक्कु नालु पुजङ्गळुडऩ् तोऱ्ऱिऩदाल् ऎऩ्ऱदायिऱ्ऱु। 'कैयिऩार् सुरिसङ्गु अऩलाऴियर्' ऎऩ्ऱ तिरुप्पाणाऴ्वार् पासुरम्, अदिगमाग इरण्डु पुजङ्गळिऩ् तर्शऩम् अळित्तिरुन्दालुम् पॊरुन्दुम्। उळ्ळ पुजङ्गळिलेये तिरुवाऴि तिरुच्चङ्गुगळ् रेगैगळाग अवरुक्कु नऩ्गु विळङ्गिऩदागक् कॊण्डालुम् पॊरुन्दुम्। परमबदत्तिलुळ्ळ रूबम् नाऩ्गु पुजङ्गळोडिरुन्दुम् अङ्गुळ्ळार्क्कु इरण्डु पुजङ्गळोडु मट्टुम् तोऱ्ऱुमॆऩ्ऩ वॊण्णादु। अङ्गुळ्ळवर्क्कु ञाऩक् कुऱैविल्लैये। इङ्गुळ्ळार् अव्वाऱुम् तियाऩम् सॆय्यलाम्, सौगर्यत्तिऱ्काग वॆऩ्ऩिल् - आगुग। निऱ्क।  
 ऎम्माऩ् तऩ्ऩै ऎऩ्बदु कीऴे नम् परमऩै ऎऩ्ऱदुबोल् परमात्मा नमक्कु शेषियाऩदु पऱ्ऱि पक्तर्गळुम् शेषियागिऱार्गळ् ऎऩ्ऱदैक् कुऱिक्कुम्। इप्पडि मेऱ्पाट्टुक्कळिलुमाम्। नादर् - प्रार्त्तिक्कप्पडुगिऩ्ऱ स्वामिगळ् अवदारत्तिलुम् आयुदङ्गळै यणिन्द नाऩ्गु पुजङ्गळुडैयवऩॆऩ्ऱ विशेषम् इप्पाट्टिऩ् पॊरुळाम्। मेल् तिरुवाऴियैच् चॊऩ्ऩदु वेऱु करुत्तिऩालाम्। (२)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+ता॥ (अवयव कानिगॆ वश्यरागिरुव भागवतरु नमगॆ स्वामि गळॆन्दु हेळुत्तारॆ. क्षीराब्बियिन्द आश्रित संरक्षणार्थवागि सौल ब्यादि सकलगुणविशिष्टनागि अवतरिसिद श्रीकृष्णनागियू, चक्रपाणि यागियू, चतुर्भुजयुक्तनागियू, नीलमणि वर्णनागियू इरुव नन्न स्वामियन्नु साञ्जलिबद्धरागि साष्टाङ्ग प्रणामवं माडुव भागवतोत्तमरे ननगॆ ऎन्दॆन्दिगू सर्वजन्मगळल्लियू नाथरु.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The Āḻvār affirms that those that are swayed by the Lord’s exquisite charm, in all its details, are his perennial masters.
+
+\(ii\) *Reigning Chief*: If the Lord’s devotees are the Āḻvār’s masters, how could the Lord be called the reigning Chief? This *prima facie* contradiction is resolved by holding that the Lord’s reign over His subjects is directed towards reclaiming them and enlisting them in the service of His devotees. Right in the opening line of the first of his ten scintillating stanzas, Tiruppāṇ Āḻvār depicts this special feature of the Lord.
+
+\(iii\) *Lord Kaṇṇaṉ*: By His devoted service unto His elder brother Balarāma, a reincarnation of Ādiśeṣa, Śrī Kṛṣṇa has demonstrated the importance of service unto devotees.
+
+\(iv\) *The Shoulders four*: The Lord doles out the four ‘Puruṣārtas’, the ultimate values, as elected by the votaries, with His four arms, one for each. Once, when Śrī Parāśara Bhaṭṭar happened to be in Tirukkōṭṭiyūr, he was asked by Anantāḻvāṉ whether the Lord is seen in His Celestium (Heaven-Parama pada) with two arms or four arms. Bhaṭṭārya replied that the ‘Ekāyanas’ (Madhvās) hold that the Lord has only two arms while others say four. In the temple at Śrīraṅgam, the stationary image of Lord Raṅganātha, reclining on the Serpent-bed, in the Sanctum Sanctorum (Known as Periya Perumāḷ) is seen by us, with the naked eye, as having only two arms while those, with spiritual vision, see four arms and even more. Tirupppāṇāḻvār has seen Lord Raṅganātha with four arms, as set forth in his hymns (Amalaṉātipirāṉ-7). Maṇḍodari, wife of Rāvaṇa, saw the ultra-mundane form in Śrī Rāma, standing beside her fallen husband and described the former as the one beyond matter, the Sustainer, wielding the Conch, Discus and Mace. Śrī Rāma was generally seen only with two arms; Hanumān, however, alluded to many aims (*bhāhavaḥ*, Vālmīki Rāmāyaṇa IV-3-14). Kṛṣṇa was seen by Vasudeva and Devakī, with four arms, right at birth, and He concealed the two extra arms, as desired by His revered father. And then, on the battlefield at Kurukṣetra, Arjuna prayed that he be allowed to see Kṛṣṇa back again with four arms instead of the thousands of arms he saw in His universal Form (Viśvarūpa) a little while ago (Bhagavad Gīṭā XI-46). In Rāmāyaṇa, Uttara Kāṇḍa 8-26, Sage Agastya addressed Śrī Rāma, as. “Thou art Nārāyaṇa, the ancient, the four-armed”. Nevertheless, one need not make a fetish of this, as four-handedness need not necessarily be a special sign of Divinity to wrest allegiance from mankind. (It is learnt that a four-handed human form is kept embalmed in Fyzabad museum near Ayodhyā. Would it become worthy of worship? No, not at all.)
+
+\(v\) *Prostrate with joined legs and palms:*
+
+‘*Joined legs*’ indicate immobility, ‘*ananyagatitva*’, or non-dependence on others—‘nowhere else to go’, in plain language.
+
+‘*Joined palms*’ devote ‘*Ākiñcanya*’ or absence of any merit in the supplicant, attracting the Lord’s grace; in other words, it is only the Lord’s ‘*nirhetuka kṛpā*’, spontaneous or gratuitous grace that can deliver the goods.
 </details>
 </details>

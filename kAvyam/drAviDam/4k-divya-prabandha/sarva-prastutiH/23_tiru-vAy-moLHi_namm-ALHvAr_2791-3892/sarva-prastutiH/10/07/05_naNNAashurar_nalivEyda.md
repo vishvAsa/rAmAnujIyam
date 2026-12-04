@@ -38,6 +38,24 @@ with the sound “thennā, thennā.”
 
 ‘स्वामियु नन्नन्नु शरीरवागियू (उपकरणवन्नागि) इट्टुकॊण्डु, तानागिये तन्नन्नु तिरुवाय्मॊऴियिन्द स्तोत्रमाडिसिकॊण्ड. इदरिन्द अवन विरोधिगळाद असुर प्रकृतियुळ्ळवरु भक्तरसमृद्धियन्नु, तिरुवाय्मॊळियन्नु ओदुव श्रीवैष्णवर समृध्धियन्नु सहिसलागदॆ. नाश हॊन्दि दरु. आदरॆ, अवनल्लि भक्तियुळ्ळ देवतॆगळू नित्यसूरिगळू इन्नू हॆच्चाद भक्तियन्नू ज्ञान वैराग्य मुन्तादुवन्नु हॊन्दि, अवरिन्द स्वामिय अनुभववन्नू, हॊन्दिदरु. आद्दरिन्द अवरिगॆ स्वामिगॆ कैङ्कर्य माडुव भाग्यवूलभिसितु, स्वामियन्ने बयसि बेरामदरल्लू आसॆइल्लद मुनिवररू अवर गुणगळन्ने ध्यानिसुत्ता हिन्दॆ इदक्किन्तलू हॆच्चिन समृद्धियन्नु ई तिरुवाय्मॊळियिन्द आनन्दपट्टरु. स्वामियू तिरुवाय्मॊळियन्नु हाडि, तन्नन्नु ताने स्तोत्र माडिकॊण्डु, मधु पान माडिद दुम्बियन्तॆ तिरुमालिरुंशोलॆयल्लि तॆन्नातॆन्ना ऎन्दु हाडिकॊण्डिद्दानॆ” ऎन्दु आऴ्वररु तिरुवाय्मॊऴियन्नु तानुबरॆदिद्दल्ल स्टामिये बरॆदद्दु ऎन्दु नम्ररागि, नैच्यानुसन्धा नवन्नु मॆरॆयुत्तारॆ.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+३३  
+द्वारेषु तत्र दिवि वासिन आह्वयन्त- श्रीमाधवाश्रितगणानिह गच्छतेति । तुष्टास्समये सुकृतानि च वेदवक्त्रा गायन्ति हि स्म गरुडा अपि किन्नराश्च ॥  
+२५७  
+२५८
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+My Sire, Who into me dissolved and sang songs, sweet and chaste,  
+Humming joyfully, which sealed the hostile Asuras’ fate  
+But made the friendly Devas exult, which sent into raptures  
+The meditative sages who keep wishing the expansion evermore,  
+Of His auspicious attributes and glory great,  
+Is the One who has Tirumāliruñcōlai, as His habitat.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८५३ - ०५</summary>
@@ -63,7 +81,7 @@ with the sound “thennā, thennā.”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
 
@@ -91,6 +109,7 @@ with the sound “thennā, thennā.”
 [^7_5_7]: श्रीकृष्ण-पुरम् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
 
@@ -98,7 +117,6 @@ with the sound “thennā, thennā.”
 
 + विरोधी असुरों के विनाशार्थं तथा भक्तियुक्त देवों के घोषणार्थ एवं करने वाले श्रेष्ठ मुनियों को अत्यन्त आनन्दित करने के लिए, स्वरयुक्त गीतिमय मधुर गाथाओं ( सहस्रगीति ) से, स्वयं मैं बनकर (मेरेअन्तर्यामी होकर) मेरे द्वारा अपनी स्तुति करके हर्ष से 'तेन्ना - तेन्ना' बोलने वाले मेरे स्वामी तिरुमालिरुंशोलै दिव्यदेश में विराजमान हैं । ( एकबार कृमिकण्ठ नरेश पुत्र से किसी ने कहा कि - आपके पिताजी ने श्रीवैष्णव मत को नष्ट करने के लिये अमुक-अमुक कार्य किये थे । यह सुनकर वह बोला - सहस्रगीति और श्रीरामायण जैसे दो सुदृढ़ किले के रहते हुए उनका दर्शन कैसे नष्ट हो सकता है ? इससे यह सिद्ध होता है कि - सहस्रगीति प्रबन्ध आसुरी प्रकृति वालों के भी स्वभाव को बदलने में समर्थ है । यही उनका नाश है ) ॥ ५ ॥
 
-</details>
 </details>
 </details>
 
@@ -143,5 +161,21 @@ with the sound “thennā, thennā.”
 तिरुवाट्टाऱ्ऱॆम्बॆरुमाऩ् आऴ्वारुक्कुत् तोऩ्ऱि इवर् सिरस्सिल् तिरुवडि वैत्तु इऩि उमक्कुप् परमबद मॆऩ्ऱु तिरुक्कण्गळाले काण्बित्ताऩ्। अदऩाल् अवऩैप् पऱ्ऱि ऒरु तिरुवाय्मॊऴि अरुळिऩार्। अदऩ्मेल् तिरुमालिरुञ् जोलैयम्माऩ् तोऩ्ऱि उमदु तिव्यप्रबन्दङ्गळाले उलगुक्कु एऱ्पट्ट उबगारम् परासरादि महर्षिगळालुम् सादिक्कप्पडाददु, मिगच्चिऱन्ददु ऎऩ्ऱु कॊण्डाडिऩाऩ्। अदऩ्मेल् इत्तिरुवाय्मॊऴि यरुळिऩार्। सैव साक्यादि मदङ्गळ् ऎल्लाम् मुऱिन्दु, अवऱ्ऱिऱ् पुगुन्दवरिल् तॆळिन्दु नण्णिऩवर् नीङ्गलाग मऱ्ऱ असुरर्गळ् प्रह्लाद महाबलि पाणासुरादिगळ् पोलऩ्ऱि नमुसिहिरण्यगसिबु मुदलाऩार् पोऩ्ऱवर् मिक्क वरुत्तमडैयवुम्, ऎङ्गुम् पॊलिसु पॊलिग पोयिऱ्ऱुच् चाबमॆऩ्ऱबडि श्रीवैष्णव सम्रुत्ति उण्डाम्बडियुमाऩदाल्, व्यासबरासरादिगळ् मुऩ्ऩम् वरुन्दि ऎऩ्ऩॆऩ्ऩवो केडुगळे नेरप् पोगिऱदाग निऩैत्तिरुन्दवराय् 'स तिसदु पगवानसेषबुंसाम् हरिरबजऩ्म जरादिगाम् सम्रुत्तिम्' ऎऩ्ऱॆल्लाम् वेण्डिऩवर् इप्पोदु ताम् ऎदिर्बाराद, ताऩ् ऎण्णाद नऩ्मैगळ् नेर्न्ददैक् कण्डु अवऱ्ऱैये ऎदिर्गालत्तिलुम् वरुवऩवाग ऎण्णि आऩन्दक् कडलिल् अमिऴ्न्दिरुक्कुम्बडियायिऱ्ऱु। अदऩाले परासरप्रबन्दादबि सत्य: परमात्मऩि सित्त रञ्जगदमै:' ऎऩ्ऱु श्रीदेसिगऩ् च्लागित्तबडि सीर्मै कॊण्डदाले पण्णार् पाडलिऩ् कविगळाय्, आज्ञारूब माऩ वेदङ्गळैक् काट्टिलुम्, उबदेसरूबमाऩ पुराणङ्गळैक् काट्टिलुम् काव्यङ्गळाऩ इदिहासङ्गळैक् काट्टिलुम् मेलाय्, इऩ्गविगळाय् रसप्रदाऩ, माय् ऎल्लोर् मऩत्तैयुम् कवरुम्बडियाऩ तमिऴ्प् पासुरङ्गळाले ताऩे तऩ्ऩैप्पाडि, ऎऩ्ऩुळ् पुगुन्दु पाडिऩदोडु निऱ्कामल् तऩ् तिरुमुगत्ताले तॆऩ्ऩा तॆऩा ऎऩ्ऱुप् पाडुगिऱाऩ्। अहमऩ्ऩाद: ऎऩ्ऱाऱ्पोले पाट्टिऩ् सुवै युणर्न्दु, आहा तॆऩ्-अऴगिय ना-नाक्कु ऎऩ्गिऱाऩ्। तॆऩ्देसत्तु प्रजैये! तिरुन्दिऩाया ऎऩ्ऱाऩ्। नण्णावसुररै, तॆऩ्दिक्किल् मेऩ्मेल् तण्डिक्क निऱ्कुम् नरगमे उङ्गळुक्कु ऎऩ्ऱुम् अऱिविक्किऱाऩ् पोलुम्, इव्वळवु सॆय्युम् तिरुमालिरुञ्जोलैयाऩे ऎऩ्ऩम्माऩॆऩ्ऱबडि।  
 इऩ्गविगळ् याऩाय्। इङ्गे ईडु-ताऩ् पाडिऩाऩागिल् श्री कीदैयोडु ऒत्तुप्पोम्। नम्बि तिरुवऴुदि नाडु तासर्, "अरुळ् कॊण्डाडुम्" ऎऩ्गिऱ पाट्टिले, "श्रीगीदैयै अप्यसित्ताऩॊरुवऩ् सन्द्यासदस्सिले सॆऩ्ऱाल् पलरुमाग नाऴियरिसियैक् कॊडुत्तु विच्वसिक्क माट्टामैयाले, पुऱत्तिण्णैयिले, किड ऎऩ्बार्गळ्, तिरुवाय्मॊऴि कऱ्ऱाऩ् ऒरु विण्णप्पम् सॆय्वाऩ् सॆऩ्ऱाल्, सर्वेच्वरऩक्कप्पडप् पुऱप्पट्टु ऎदिर्गॊण्डु अगम् ऒऴित्तुक् कॊडुत्तु अमुदुबडियुमॆडुत्तु, विट्टु सत्करिप्पार्गळ्" ऎऩ्ऱाराम् ऎऩवुळदु काण्ग।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+ता॥ अनाश्रितराद राक्षसरु नाशहॊन्दुवन्तॆय, श्चात्यराद देवतॆगळु श्रेयस्सन्नु हॊन्दुवन्तॆयू, असङ्ख्यातवाद दिव्य सङ्कल्प गळन्नु माडुव मुनिवररु अनानुभववम्माडलु अनुकूलवाद मधुरतमगीतात्मकवाद दिव्यकवितारूपवाद कृतिगळन्नु ताने हाडि (नाने तानु ऎम्बन्तॆ निन्तु), श्रीवनगिरिय नाथनागि तॆन्ना ऎन्दु गीतानु करणवं माडुत्तिद्दानॆ.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) “What a great connoisseur and how deeply interested!” exclaims the Āḻvār, when he sees the Lord who mingled with him and made him sing this great hymnal of Tiruvāymoḻi, humming with joy, as He listened to these songs.
+
+\(ii\) The friendly Devas flourish while the Asuras, hostile and ungodly, perish, as a result of the Lord‘s incarnations. The same results are achieved by Tiruvāymoḻi also. The Lord’s devotees prosper by learning and chanting Tiruvāymoḻi while the ungodly heretics get badly exposed by this soul-stirring hymnal, cutting across their ill-conceived tenets, their false doctrines and foul rhetoric. This is best illustrated by the following episode:
+
+Kṛmikaṇṭa, a Cōḷa king carried a crusade against Vaiṣṇavism. When his little son succeeded the felonious father, he observed, with great feeling, “Alas! what has my father done? How stupid of him to have fancied that Vaiṣṇavism could be wiped out by just demolishing a temple or two! Did he not know that, unlike the dead walls of the temple, Vaiṣṇavism is bounded by the living walls of Tiruvāymoḻi and Rāmāyaṇa, the two impregnable fortresses?”
+
+\(iii\) At a conclave held by the sages, it was felt that there was, as yet, no hymn, which lauded adequately the Lord’s auspicious Form, attributes and cosmic wealth and that they should all pray unto the Lord to get the void duly filled up. These very sages met again after the advent of Tiruvāymoḻi. While they were jubilant that their prayers had been heard and that ‘Tiruvāymoḻi’ was the very thing they had pined for, they found that this great hymnal had covered, *in toto*, the Lord’s attributes, wealth, manifestations etc. They, therefore, wished that the Lord should have many more of these, affording scope for further laudation of them all! Here then is a grand reorientation of their intial trend of thought, which at once proclaims Tiruvāymoḻi’s greatness and grandeur as the laudatory hymnal, *par excellence*.
 </details>
 </details>

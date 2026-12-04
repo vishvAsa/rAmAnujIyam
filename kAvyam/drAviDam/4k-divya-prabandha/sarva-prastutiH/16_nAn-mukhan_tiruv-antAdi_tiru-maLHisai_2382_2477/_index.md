@@ -52,6 +52,97 @@ of each of these pāsurams without omission:
 
 भक्तिसाररु तम्म वादवन्नु मॊदलु माडिद्दू हागॆये. नारायणने ऎल्लक्कू मूल, अवने जगत्कारण. अवन सङ्कल्प मात्रदिन्दले नाल्मुखनन्नु सृष्टिसिदनु. नाल्मुखनिगॆ सृष्टिय कार्यवन्नु वहिसिकॊट्टनु. अल्लदॆ, अवनिगॆ नाल्कु वेदगळन्नु पठिसुत्ता, सृष्टिकर्तनागि, शङ्करनन्नु नाल्मुखनु पडॆदद्दु, इदु गम्भीरवाद विषय. इदर अन्तरार्थवेनॆम्बुदन्नु आळ्वाररु ई तिरुवन्दादिय मूलक विवरिसुत्तारॆ.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**नारायणऩ्** = परमबुरुषऩाऩवऩ्  
+**नाऩ्मुगऩै** = पिरमऩै  
+**पडैत्ताऩ्** = स्रुष्टित्ताऩ्;  
+**नाऩ्मुगऩुम्** = अन्दप् पिरमऩुम्  
+**ताऩ्** = ताऩे  
+**मुगम् आय्** = मुक्कियऩायिरुन्दु  
+**सङ्गरऩै** = सिवऩै  
+**पडैत्ताऩ्** = स्रुष्टित्ताऩ्  
+**आऴ्बॊरुळै** = (आगवे, मुऴुमुदऱ्‌ कडवुळ् श्रीमन्नारायणऩे यॆऩ्गिऱ) आऴ्न्द अर्त्तत्तै  
+**याऩ्** = अडियेऩ्  
+**मुगम् आय्** = मुक्कियमाग  
+**अन्दादि मेल् इट्टु** = इत्तिरुवन्दादि मूलमाग  
+**अऱिवित्तेऩ्** = उङ्गट्कु अऱिविक्कत् तॊडङ्गुगिऩ्ऱेऩ्  
+**नीर्** = नीङ्गळ्  
+**तेर्न्दु** = आराय्न्दु  
+**सिन्दामल् कॊळ्मिऩ्** = (इव्वर्त्तत्तैक्) कुऱैयऱ नॆञ्जिल् तेक्किक् कॊळ्ळुङ्गळ्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+इव्वाऴ्वारुडैय कालत्तिल् तेवदान्दर परत्तुवम् कॊळ्ळुम् मादान्दरस्तर्गळ् मलिन्दिरुन्ददऩाल् अवर्गळैत् तिरुत्ति वऴिप्पडुत्त वेण्डुवदु अवसियमायमैन्ददु, आगवे, तॊडङ्गुम्बोदे श्रीमन्नारायण परत्वत्तै अऴुत्तमागप् पेसुगिऩ्ऱार्, इप्पिरबन्दम् तलैक्कट्टुमिडत्तुम् “इऩियऱिन्देऩ् ईसऱ्‌कुम् नाऩ्मुगऱ्‌कुन् दॆय्वम्, इऩियऱिन्देऩॆम् पॆरुमाऩुऩ्ऩै” ऎऩ्ऱु तलैक्कट्टुवरादलालुम्, इडैयिलुम् पलबल पासुरङ्गळिऩाल् तेवदान्दरङ्गळिऩ् अबूर्त्तियैयुम् परमबुरुषऩुडैय पूर्त्तियैयुमे पेसुवरादलालुम् इप्पिरबन्दम् पॆरुम्बालुम् परदत्वस्ताबनत्तिल् नोक्कुडैत्तायिरुक्कुम्। नारायणऩ् नाऩ्मुगऩैप् पडैत्ताऩ् – कारियप् पॊरुळ्गळ् यावुम् पॆयरुमुरुवमुम् पगुत्तऱिय वॊण्णादबडि तऩ् पक्कलिलॆलयडैन्दु ताऩॊरुवऩुमे कारणबूदऩाय्क्कॊण्डु उळऩाय्निऩ्ऱ नारायणऩ् “***॥” ऎऩ्गिऱ तऩ् सङ्गल्बत्ताले समष्टिबदार्त्तङ्गळै स्रुष्टित्तु, नाऩ्मुगक् कडवुळैक् कॊण्डु व्यष्टिबदार्त्तङ्गळै स्रुष्टिक्कवेण्डि, १। ”उय्यवुलगु पडैक्कवेण्डि उन्दियिल् तोऩ्ऱिऩाय् नाऩ् मुगऩै” ऎऩ्गिऱबडिये तऩदु तिरुनाबिक् कमलत्तिल् नाऩ्मुगऩैप् पडैत्तरुळिऩऩ् ऎऩ्गै। पिरमऩ् स्रुष्टिगळ् सॆय्ददु वेदङ्गळैक्कॊण्डे यादलालुम्, अन्द वेदङ्गळ् नाल्वगैप्पट्टिरुत्तलालुम्, अन्नाल् वगै वेदङ्गळैयुम् उच्चरिप्पदऱ्‌कागवे पिरमऩ् नाऩ्गु मुगङ्गळै युडैयवऩागप् पडैक्कप्पट्टऩ्ऩादलालुम्, इङ्गुप् “पिरमऩै” ऎऩ्ऩादु ‘नाऩ्मुगऩै’ ऎऩ्ऱार्। नाऩ्मुगऩुम् ताऩ्मुगमाय्च् चङ्गरऩैत् ताऩ्बडैत्ताऩ् – श्रीमन्नारायणऩाल् पिऱप्पिक्कप्पट्ट अन्द नाऩ्मुगऩ् ताऩे तलैवऩाय् निऩ्ऱु सम्हारक् कडवुळागिय सङ्गरऩैप् पडैत्ताऩ्। पुत्तरिऩ् विनयमऱ्‌ऱु वऴिगॆड नडन्दाल् अवऩैत् तन्दै विलङ्गिट्टु वैप्पदु वऴक्कम्, अदुबोल, ऎम्बॆरुमाऩै आरादित्तु उय्वु पॆऱुदऱ्‌कॆऩ्ऱे पडैक्कप्पट्ट इव्वुलगम् वऴि कॆड नडन्दु अनर्त्तत्तै विळैत्तुक्कॊळ्ळामागिल् विलङ्गिट्टु वैप्पदुबोऩ्ऱ करणगळेबरविनासम् सॆय्दु तीरवेण्डुवदॊऩ्ऱादलाल् अदऱ्‌कागच् चङ्गरऩैप् पडैत्तऩ्ऩॆऩ्ग। सङ्गरऩ् ऎऩ्ऱसॊल् (‘सम् करोदीदि सङ्गर:’) ऎऩ्ऩुम् संस्क्रुद  व्युत्पत्तियाल्) नऩ्मै सॆय्बवऩ् ऎऩप् पॊरुळ्बडुम्, मेऩ्मेलुम् केडुगळै विळैत्तुक्कॊळ्ळ वॊण्णादबडि करणगळे परङ्गळै ऒडित्तुवैप्पदागिऱ सम्हारम् नऩ्मैयेयादलाल् इदुदोऩ्ऱ इङ्गु ‘उरुत्तिरऩै’ ऎऩ्ऩादु ‘सङ्गरऩै’ ऎऩ्ऱार्। आगविप्पडि श्रीमन्नारायणऩॊरुवऩे उत्पादगऩ् (उण्डाक्कुबवऩ्) ऎऩ्ऱुम्, प्रह्मरुत्रादिगळ् उत्पात्यर्गळे (उण्डाक्कप्पडुबवर्गळ्) ऎऩ्ऱुम् उण्मैप् पॊरुळुणर्न्दाल् सर्वसेषियाऩ श्रीमन्नारायणऩैत् तविर्त्तुप् पिऱिदॊऩ्ऱैयुम् परदॆय्वमागक् कॊण्डाड वऴियिल्लै, आयिऩुम् इव्वुलगत्तवर् इव्वुण्मैप् पॊरुळुणरप् पॆऱामैयाले नसित्तुप् पोगिऱार्गळ्; इदऩै नाम् कल्वॆट्टुम् सॆप्पुवॆट्टुम् पोले पिरबन्दप्पडुत्तिप् पगर्वोमायिऩ् पलरुम् तॆळियलागुमॆऩ्ऱु तिरुवुळ्ळम्बऱ्‌ऱि, ‘इव्वाऴ्बॊरुळैत् तिरुवन्दादिप् पिरबन्द मुगत्ताल् उङ्गट्कु अऱिविक्किऩ्ऱेऩ्, संसारत्तिऩ् पॊल्लाङ्गैयुम् नाऩ् सॊल्लुगिऱ अर्त्तत्तिऩ् अरुमै पॆरुमैगळैयुम् आराय्न्दु, इवै नॆञ्जिल् निऩ्ऱुम् नऴुवि मङ्गिप् पोगादबडियाग उळ्ळत्ते तेक्किक्कॊळ्ळुङ्गळ्’ ऎऩ्ऱु तुडैदट्टि युणर्त्तुगिऱार् पिऩ्ऩडिगळिल्। इव्वाऴ्वार् आऴ्बॊरुळै अऱिविक्कत् तॊडङ्गुम्बोदे “अऱिवित्तेऩाऴ्बॊरुळै“ ऎऩ्ऱु इऱन्दगालत्ताऱ्‌ कूऱिऩदु – तम्मैक्कॊण्डु अऱिविक्क विरुम्बिय ऎम्बॆरुमाऩ् सत्यसङ्गल्बऩागैयालुम्, ऎम्बॆरुमाऩुडैय परत्तुवत्तैप्पऱ्‌ऱिप् पासुरङ्गळ् पेसित् तलैक्कट्टिये तीरुम्बडियाऩ तम् उऱुदियिऩालुम् इप्पिरबन्दम् तलैक्कट्टियाय्विट्टदाग निऩैत्तॆऩ्ग। इदऩैत् तमिऴर्, तॆळिविऩाल् ऎदिर्गालम् इऱन्द कालमागच् चॊल्लप्पट्ट कालवऴुवमैदि ऎऩ्बर्। इप्पाट्टिऩ् पॆरियवाच्चाऩ्बिळ्ळै वियाक्कियाऩ अवदारिगैयिले – “प्रह्मादिगळ् संसारत्तै प्रवर्त्तिप्पिक्क प्रदानराऩाऱ्‌पोले तन्निव्रुत्तिक्कु प्रदानऩाऩेऩ् नाऩॆऩ्गिऱार्“ ऎऩ्ऱरुळिच्चॆय्दुळ्ळ श्रीसूक्तियिऩ् सीर्मै वासा मगोसरम्, इदऩ् करुत्तावदु – नारायणऩ् नाऩ्मुगऩैप् पडैत्तुवैत्ताऩ्, अन्द नाऩ्मुगऩुम् मऱ्‌ऱुळ्ळ स्रुष्टिगळै पण्णिप् पोऩाऩ्, आग अव्विरुवरुम् इप्पडि संसारत्तै वळरच्चॆय्दु वैत्तार्गळेयऩ्ऱि अडियऱुक्कप् पार्त्तारल्लर्, नाऩ् अङ्ङऩऩ्ऱिये उङ्गळुडैय संसारम् वेरऱुम्बडियाग आऴ्बॊरुळै यऱिविक्क मुऱ्‌पडुगिऩ्ऱेऩ् काण्मिऩ् ऎऩ्ऱु आऴ्वाररुळिच् चॆय्वदाग।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+In the first pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) instructs others (samsAris or dwellers in materialistic realm) that brahmA and Siva were described by vEdhas (spiritual texts) as created entities and that just as they were primary entities for the expansion of samsAram (materialistic realm), he (AzhwAr) is determined to instruct the samsAris the rare meanings, asking them to uplift themselves through this instruction.
+
+Let us go through the pAsuram and its meanings:
+
+*nAnmuganai nArAyaNan padaiththAn nAnmuganum*  
+*thAnmugamAy sankaranaiththAn padaiththAn yANmugamAy*  
+*andhAdhi mElittu aRiviththEn AzhporuLai*  
+*sindhAmal koNminIr thErndhu*
+
+****Word for Word Meanings****
+
+nArAyaNan – [SrIman nArAyaNa](http://acharyas.koyil.org/index.php/sriman-narayanan/) (nArAyaNa, consort of [SrI mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/))  
+nAnmuganai padaiththAn – created brahmA who has four faces  
+nAnmuganum – that brahmA too  
+thAN mugamAy – keeping himself as the primary entity  
+sankaranai – rudhra  
+thAn padaiththAn – created himself  
+yAn mugamAy – I, keeping myself as primary entity  
+Azh poruLai – these meanings which are difficult to know  
+andhAdhi mElittu – in the form of andhAdhi (antha + Adhi – a form of poetry wherein the last letter/word/line of one verse becomes the first letter/word/line of next verse)  
+aRiviththEn – instructed  
+nIr – you (who are listening to this)  
+thErndhu – analysing  
+sindhAmal – ensuring that these meanings do not slip out  
+koLmin – retain in your mind
+
+****vyAkyAnam****
+
+**nAnmuganai nAyAyaNan padaiththAn** – [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) (supreme being) is called by the unique name of nArAyaNa since he is the refuge for the nAra samUha (nArA: – collection of all the [jIvAthmAs](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) and [achEthana objects](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/)) and has the nArA: as his refuge; also, he is the means as well as the end benefit for the jIvAthmAs. Such nArAyaNa created nAnmugan (brahmA) with four heads to pervade in all four directions and carry out creation and to keep reciting simultaneously the four vEdhas which aid in the creation.
+
+**nArAyaNan** – this is the unique name for supreme being which manifests his all pervading quality, his being the sustenance for all, his being the means for SrIvaikuNtam and his being the final benefit for those who attain him.
+
+**nAnmuganai** – this is the name for the one who has creation alone as his responsibility and who is controlled by his senses.
+
+**padaiththAn** – created all the primary entities of universe as well as the creator \[brahmA\]. nArAyaNOpanishath says “*nArAyaNAdh brahmA jAyathE*” (brahmA was born out of nArAyaNa); subhAlOpanishath says “*thathra brahmA chathurmukhOjAyathE*” (there, brahmA, with four faces, was born); nArAyaNavalli says “*yO brahmANam vidhadhAdhipUrvam*” (…one who created brahmA earlier…); muNdakOpanishath says “*brahmA dhEvAnAm prathamas sambhabhUva*” (bhramA was born ahead of all dhEvas); mahOpanishath says “*yannAbhipadhmAdhabhavan mahAthmA prajApathi:*” (from whose navel like lotus the great AthmA brahmA was born); at the end of vEdhas it says “*sa prajApathirEka: pushkaraparNE sambhavath*” (prajApathi \[brahmA\] was born on a lotus). [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) mercifully mentions about such brahmA as having been created by nArAyaNa.
+
+**nAnmuganum thAn mugamAy sankaranaiththAn padaiththAn** – that brahmA, keeping himself as the primary entity, created Siva. AzhwAr reminisces the words mentioned in vEdhas such as “*virUpAkshAya brahmaNa: puthrAya jyEshtAya*” (to virUpAksha \[rudhra\] who is the first son of brahmA), “*thryaksha: SUlabhANi: purushO’jAyatha*” (having trident, the purusha (jIvAthmA) with three eyes was born), “*samvathsarE kumArO’jAyatha*” (in a year (at one point of time) rudhra was born as a son to brahmA) etc.
+
+**thAnmugamAyp padaiththAn** – after receiving instruction about vEdhas from [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), without having the need to approach emperumAn for any clarification, brahmA made himself as the primary entity and created Siva. We can also construe this as “*lalAtAth krOdhajO rudhra:*” (rudhra was born out of the forehead of brahmA).
+
+**yAn mugamAy andhAdhi mElittu aRiviththEn AzhporuLai** – just as brahmA, as the primary entity, created for the expansion of samsAram, [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says that he is going to instruct these difficult-to-know meanings for its annihilation, on his own, without the jIvAthmAs asking his for it.
+
+**andhAdhi mElittu aRiviththEn** – just as one engraves on copper plate and stones, [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says that he is writing these meanings in the form of an *andhAdhi* (a classification of poems).
+
+**AzhporuLai aRiviththEn** – AzhwAr says that he magnanimously gave these meanings which are similar to gemstones in the ocean of *Sruthi* (vEdhas) and *smruthi* (purANas and ithihAsas), being unable to bear the sorrows of samsAris.
+
+**AzhporuLai andhAdhi mElittu aRiviththEn** – this is like embedding ruby stones in gold.
+
+**AzhporuLai** – from the fact that brahmA, Siva et al were created, it is clear that they will get destroyed one day. *AzhporuL* refers to the fact that they get destroyed. [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says that he is mentioning that brahmA, Siva et al are entities who get destroyed and it is this meaning that he wants to convey.
+
+**nIr thErndhu** **sidnhAmal koNmin** – AzhwAr tells samsAris to analyse the lowliness of samsAram and the greatness of what he is saying, and being intelligent, think about which is more apt for themselves, without getting distracted.
+
+**sindhAmal koNmin** – do not let go of the gemstone that I have donated and hold it firmly! He is praying to samsAris in a way which is similar to one falling at the feet of another to take milk.
+
+An interesting meaning is given by vaikuNtavAsi SrI prathivAdhi bhayankaram aNNangarAchAryar swAmy for the usage of the past tense in [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/)’s last line: *aRiviththEn AzhporuLai* – AzhwAr says that he has announced the inner meanings even before he starts conveying them. This is because he feels that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), being *sathya sankalpan* (one who fulfils what he sets out to do), wants to convey the meanings through him and also because he is firm in his mind that through his pAsurams (hymns) he is going to establish the supremacy of emperumAn and hence he has decided that he has already conveyed the meanings. In thamizh grammar, this is referred to as *kAlavazhuvamaidhi* (due to one’s clarity of mind, conveying what is going to happen as having already happened).
+
+We will go on to the 2^(nd) pAsuram next.
+</details>
 </details>
 
 ## ०२ शेरुङ्गूल् तेवन्
@@ -103,6 +194,154 @@ If the sages desire to find the lord, his grace will help them:
 मॊदल पाशुरदल्लि ऎत्तिकॊण्ड विषयवन्ने इल्लि मुन्दुवरिसलागुत्तदॆ. “देवर हिरिमॆयन्नु” विमर्शिसि नोडिदरॆ श्रीमन्नारायणनॊब्बनिगे अत्युन्नत स्थान दॊरॆयुत्तदॆ ऎन्तलू अवन कृपॆगॆ पात्ररागुवुदू सह अवनिगे सेरिद्दु ऎन्दु इल्लि हेळलागुत्तदॆ. 
 
 “देवरु ऒब्बने”, “अवन आडळितक्कॆ ऎल्लवू ऒळपट्टिवॆ” – ऎम्बी अंशगळु ऎल्ल आध्यात्मिक पन्थगळवरू ऒप्पुत्तारॆ, आदरॆ, आ ऒब्ब देवनन्नु तम्मतम्म पन्थक्कॆ अनुगुणवागि गुरुतिसिकॊण्डु हेळुत्तारॆ. भगवन्तन ई पारम्य श्रीमन्नारायणनिगॆ मात्रवे सल्लुत्तदॆ ऎन्दु ज्ञानिगळाद व्यासादि महर्षिगळिन्द विमर्शॆगॊण्डु, तीर्मानिसलागिदॆ. भगवन्तन कल्याणगुणगळु असङ्ख्यातवागिवॆ. अवुगळन्नू यारू सम्पूर्णवागि अरियलाररु. ऎष्टे दीर्घकाल, ऎन्थ कठिणवाद तपस्सन्नाचरिसिदरू, याव बगॆय अनुष्ठान नडॆसिदरू, आ सर्वेश्वरन कटाक्षवन्नु पडॆयुवुदक्कॆ मात्रवे. आ तपस्सिगू, कर्मानुष्ठानक्कू तक्क फल दॊरॆयुवुदू सह अवन करुणा कटाक्षदिन्दले.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**तेरुङ्गाल्** = “आरायुमिडत्तु।  
+**तेवऩ् ऒरुवऩे ऎऩ्ऱु** = परदॆय्वमाग वुळ्ळवऩ् श्रीमन्नारायणऩॊरुवऩे“ ऎऩ्ऱु  
+**उरैप्पर्** = (वियासर् मुदलिय महर्षिगळ्) सॊल्लुवर्,  
+**अवऩ् पॆरुमै** = अन्द श्रीमन्नारायणऩुडैय पॆरुमैयै  
+**आरुम् अऱियार्** = ऒरुवरुम् अऱियमाट्टार्  
+**ऒरुम् पॊरुळ् मुडिवुम् इत्तऩैये** = (वेदवेदाङ्गङ्गळिल्) आरायप्पडुम् पॊरुळिऩ् निर्णयमुम् इव्वळवेयाम्  
+**ऎत्तवम् सॆय्दार्क्कुम्** = ऎप्पडिप्पट्ट सादनानुष्टानाङ्गळैप् पण्णिऩवर्गट्कुम्  
+**मुडिवदु** = मुडिविल् पलऩैयळिप्पदु  
+**आऴियाऩ् पाल् अरुळ्** = ऎम्बॆरुमाऩिडत्तु उण्डागुम् किरुबैयेयाम्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+कीऴ्प्पाट्टिल्, श्रीमन्नारायण्ऩैयुम् नाऩ्मुगऩैयुम् सङ्गरऩैयुम् पिरस्तावित्तार्, मऱ्‌ऱुमु पल तॆय्वङ्गळिरुन्दालुम्, मुऴुमुदऱ्‌कडवुळ् श्रीमन्नारायण ऩॊरुवऩेयावऩ्, मऱ्‌ऱ तॆय्वङ्गळॆल्लाम् “अङ्गाऩ्यऩ्या तेवदा:।“ ऎऩ्ऱ सुरुदियिऩ्बडि अप्परम पुरुषऩुक्कु अङ्ग पूदङ्गळेयऩ्ऱि वेऱिल्लै – ऎऩ्ऩुमर्त्तत्तै वॆळियिडुगिऩ्ऱारिदिल्। “तत्वम् जिज्ञासमानानाम् हेदुबिस् स्र्वदोमुगै – तत्वमेगो महायोगी हरिर् नारायणस् स्म्रुद“ ऎऩ्ऱ पिरमाणत्तैत् तिरुवुळ्ळम्बऱ्‌ऱित् “तेरुङ्गाल् वेऩॊरुवऩे यॆऩ्ऱुरैप्पर्“ ऎऩ्गिऱार्। “हिरण्य॥।आसीत्।“ ऎऩ्ऱ वेदवाक्कियत्तैक् कॊण्डु ‘पिरमऩे मुऴुमुदऱ्‌कडवुळ्’ ऎऩ्ऱु सिलरुम् “नसऩ्ऩ॥॥केवल:” ऎऩ्ऱ वेदवाक्कियत्तैक् कॊण्डु सिवऩे परदेवदैयॆऩ्ऱु सिलरुम् – आगविप्पडि पलर् पल तॆय्वङ्गळैप् पेणिऩालुम् अवैयॆल्लाम् पूर्वबक्ष कोडियिले निऩ्ऱु श्रीमन्नारायण ऩॊरुवऩे सित्तान्द कोडियिले निऱ्‌पऩ् ऎऩ्ऱवाऱु। अवऩ् पॆरुमै आरुमऱियार् – परत्वम्, सौलप्यम्, सौसील्यम्, वात्सल्यम्, स्वामित्वम् मुदलिय कल्याण कुणङ्गळिऩाल् अप्पॆरुमाऩुक्कुळ्ळ पॆरुमैयै अळविट्टु अऱिय वल्लार् आरुमिल्लै। सर्वज्ञऩाऩ अन्द ऎम्बॆरुमाऩ् ताऩुम् अऱियगिल्लाऩ् ऎऩ्ऱबडि “ताम् तम् पॆरुमैयऱियार्“ ऎऩ्ऱ तिरुमङ्गैयाऴ्वार् पासुरम् उणर्ग। इप्पडिप्पट्ट ऎम्बॆरुमाऩै यडैवदऱ्‌कु, करुमम् ञाऩम् पक्ति मुदलिय उबायङ्गळ् सास्त्रङ्गळिऱ्‌ सॊल्लप्पट्टिरुन्दालुम् अप्पॆरुमाऩुडैय तिरुवरुळिऩ्ऱि ऎन्द सादनानुष्टाऩमुम् कार्यगा मल्लामैयाले अवऩदु निर्हेदुग क्रुबैक् कॊण्डे अवऩ् पॆऱत्तगुन्दवऩ् ऎऩ्गिऱ सगलसास्त्र सारप्पॊरुळैप् पिऩ्ऩडिगळिल् वॆळियिडुगिऱार्। पगवाऩैप् पॆऱुगैक्कु उबायमाग ऎप्पडिप्पट्ट तबस्सै अनुष्टित्तालुम् अदु सागषात्तागप् पलऩ् पॆऱुविक्क माट्टादु, अप्पगवाऩुडैय तिरुवरुळे पलऩळिक्कवल्लदु ऎऩ्ऱवाऱु। ऎन्द सास्त्रत्तै अविऴ्त्तुप् पार्त्तालुम् सारार्त्तम् इदुवे विळङ्गुमॆऩ्गिऱार् ओरुम् पॊरुळ्मुडिवु मित्तऩैये ऎऩ्बदऩाल्, कूरत्ताऴ्वा ऩरुळिय वरदराजस्वत्तिल् – “स्वगैर्गुणै: मदम्।“ ऎऩ्ऱ च्लोगत्तिऩालुम् इव्वर्त्तम् वॆळियिडप्पट्टदॆऩ्ग। आग इप्पाट्टाल् – श्रीमन्नारायणऩे पॆरुमैयिऱ्‌सिऱन्द परदेवदै, अवऩुडैय निर्येदुग क्रुबैयिऩालेये अवऩ् प्राप्यऩ् ऎऩ्गिऱ इरण्डु अर्त्तविसेषङ्गळ् वॆळियिडप्पट्टऩ वायिऩ।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+After [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) mentioned in the previous pAsuram that brahmA, rudhra et al were created by [nArAyaNa](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), he was asked by some samsAris “It is well known in the world that brahmA, vishNu and Siva are the three deities for creation, protection and annihilation respectively; thus, while it is apt to accept that all three are supreme beings, could you say that only nArAyaNa is the supreme being?”. AzhwAr responds in this pAsuram through the path of ithihAsams (epics).
+
+Let us go through the pAsuram and its meanings:
+
+*thErungAl dhEvan oruvanE enRuraippar*  
+*Arum aRiyAr avan perumai Orum*  
+*poruL mudivum iththanaiyE eththavam seydhArkkum*  
+*aruL mudivadhu AzhiyAn pAl*
+
+****Word for Word Meanings****
+
+thErungAl – if one were to analyse  
+dhEvan – supreme being  
+oruvanE enRu uraippar – (wise men) will say that there is only one  
+avan perumai – the greatness of that sarvESvaran  
+Arum aRiyAr – no one knows  
+Orum poruL mudivum iththanaiyE – the meaning established by analysing (vEdhas and ithihAsas) is only this much  
+eththavam seydhArkkum – for all who have carried out penance to whatever extent  
+aruL mudivadhu – the final benefit of mercy  
+AzhiyAn pAl – from emperumAn who has divine disc
+
+****vyAkyAnam****
+
+**therungAl dhEvan oruvanE enRu uraippar** – if one were to analyse with the assistance of pramAnas (authentic texts) the wise sages will say that the supreme being is only one and that he is [SrIman nArAyaNa](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/). The wise sages established that “*thathvam jigyAsamAnAnAm hEthubis sarvathOmukhai:* I *thathvamEkO mahAyOgI harir nArAyaNa smrutha:* II” (those who desire to know the supreme being think that it is only nArAyaNa who is a mahA yOgi and is known by the name hari, who is the only supreme being, for a variety of reasons). Thus [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says that the claim of samsAris that there are three supreme beings is incorrect.
+
+**Arum aRiyAr avan perumai** – no one can estimate his greatness
+
+**Orum poruL mudivum iththanaiyE** – the established meaning of all that has been mentioned in Sruthis (vEdhas or sacred texts) and smruthis (ithihAsas and purANas or epics and ancient histories) is only this much. Many quotations have been given to establish this statement, as detailed below:
+
+**vEdha vAkyas: (quotations from sacred texts)**
+
+- *dhivyO dhEva EkO nArAyaNa* – nArAyaNa is the only divine dhEva
+- *ISathE dhEva Eka:* – dhEva alone controls chith (sentient) and achith
+  (insentient) entities
+- *EkO dhEvas sarvabhUthEshu gUda:* – there is only one dhEva who is
+  hidden in all creations
+- *Eka svathanthrO jagathO babhUva:* – there is only one independent
+  lord for the entire universe
+- *bhUthasya jAtha*: *pathirEka AsIth* – he was the only lord for all
+  creations
+- *EkO ha vai nArAyaNa AsIth* – only nArAyaNa was there at the beginning
+
+**smruthi vAkyas (quotations from ithihAsas and purANas)**
+
+- *Eka SAsthA na dhvithIyO’sthi kaSchith* – there is only one lord; no
+  one else
+- *Ekas thishtathi viSvAthmA sa cha nArAyaNa*: – only nArAyaNa who is
+  the AthmA for the entire universe, remains at the end
+- *Eka Eva janArdhana*: – it is only janArdhana who carries out all the
+  three primary functions
+
+**Arum aRiyAr avan perumai Orum poruL mudivum iththanaiyE** – Has it not been mentioned that the greatness of supreme being is not known to brahmA, rudhra, great sages such as sanaka et al and to himself \[emperumAn\] who is the controller of all, in various authentic texts!
+
+**vEdhas (sacred texts) say:**
+
+- *ka iththA vEdha yathra sa*: – who knows his basic nature and
+  qualities
+- *sO anga vEdha yadhi vA na vEdha* – does he know or not know (his own
+  greatness)
+- *yasyAmatham thasya matham* – one who does not know brahmam (supreme
+  being) knows brahmam
+- *yathO vAchO nivarththanthE* – after not attaining whom, the words
+  returned
+- *I thE vishNO jAyamAnO na jAthO dhEva mahimna: paramanthamApa* – Oh
+  vishNu! No one among those who is taking birth, who has been born
+  (and who is going to be born) knows the limit of your greatness
+- *EthAvA nasya mahimA athO jyAyAmScha pUrusha:* – is this all his
+  greatness? Is that supreme being not greater than these!
+
+**SrI rAmAyaNam**
+
+- *thvam hi lOka gathirdhEva na thvAm kEsana jAnathE* – Oh dhEva! You
+  are the refuge for the world,; none knows you
+
+**mahAbhAratham mOksha dharmam**
+
+- *prajApathincha rudhranchApyahamEva srujAmi vai* I *thau cha mAm na
+  vijAnIthO mama mAyAprahamOthau* – only I create brahmA and rudhra.
+  They too, who are bewildered by my mAyA (prakruthi or primordial
+  matter) do not know me
+- *na sa Sakyas thvayA dhrashtum mayAnyair vApi saththama* I *sarvEshAm
+  sAkshibhUthO’sau na grAhya: kEnachith kvachith* – Oh child rudhra!
+  That supreme being is not apt to be known by you or by me (brahmA) or
+  by anyone else. He knows everything, being the witness to everything.
+  This supreme being is not capable of being known by anyone at any
+  point of time.
+
+**vishNusdharmam** says “*na yasya rUpam na balaprabhAvau na cha svabhAva: paramasya pumsa:* I *vigyAyathE sarvapithAmahAdhyais tham vAsudhEvam praNamAmyachinthyam*” – I salute that vAsudhEva whose divine form and basic nature are not known to brahmA, rudhra et al and who cannot be known.
+
+**vishNu purANam**
+
+- *yannAyam bhagavAn brahmA jAnAthi paramam padham* I *thannathA: sma
+  jagadhdhAma thava sarvagathAchyutha* II – Oh achyutha! We salute that
+  divine form of yours, being the final refuge and sustenance for the
+  entire universe, which bhagavAn brahmA doesn’t know.
+- *yan na dhEvA na munayO nachAham na cha Sankara:* I *jAnanthi
+  paramESasya thadh vishNOr paramam padham* II – we salute that vishNu
+  who, being the final refuge and supreme lord, who is not known by
+  dhEvas (celestial entities), sages, me (brahmA) and Sankara.
+
+**varAha purANam** says “*adhyApi mAm na jAnanthi rudhrEndhrAs sapithAmahA:*” (brahmA, rudhra, indhra et al do not know me even today)
+
+[**SrI bhagavath gIthA**](http://githa.koyil.org)
+
+- *nAham prkASas sarvasya yOgamAyAsamAvrutha:* I *mUdO’yam nAbi jAnAthi
+  lOkO mAmajamavyayam* II – I, covered by the yOgamAyA (primordial
+  matter), will not be visible to all. This ignorant world will not know
+  me, the birthless and indelible entity)
+- *mAm thu vEdha na kaSchana* – no one knows me
+
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) was asked “We hear that brahmA, rudhra et al grant great benefits to those who carry out penance towards them; hence, can we not take it that they are also supreme beings?” He responds..
+
+**eththavam seydhArkkum aruL mudivadhu AzhiyAn pAl** – irrespective of the extent of penance carried out by anyone, the final benefit is granted by the one who carries the divine disc. [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says that even if one carries out penance towards brahmA, rudhra et al, the benefit is granted by SrIman nArAyaNa, as the indwelling soul of brahmA, rudhra et al.
+
+**aruL mudivu adhu** – those benefits which are accrued through (emperumAn’s) mercy.
+
+**eththavam …. Orum poruL mudivum iththanaiyE** – if one were to examine the vEdhas and smruthis, it would be clear that for those who carry out means (for attaining emperumAn) the benefit is attained through nArAyaNa only. In bhavrucha Sruthi it is said “*asya dhEvasya mIdushO vayA vishNOrEsha pravruthE havirbhI: vidhEhi rudhrOrudhriyam mahaththvam*” (rudhra attained his greatness only after carrying out penance towards vishNu). The same meaning has been quoted in mahAbhAratha which says “*mayA srushta: purA brahmA math yagyamayajath svayam* I *thathas thasmai varAn prIthO thadhAMyahamanuththamAn* II *mathputhrathvancha kalpAdhau lOkAdhyakshathvamEva cha* II ” (once upon a time, brahmA, who was created by me, carried out a ritual relating to me. Being pleased by that, I granted him the superior boons of being my son and being the head of universe) and “*mahAdhEvas sarvamEdhE mahAthmA hUthvAthmAnam dhEvadhEvO babhUva*” (in the sarvamEdha yagya (ritual), mahAdhEva (rudhra) offered himself as the sacrificial material and became dhEvadhEva)
+
+Thus, [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/), in this pAsuram, established that nArAyaNa is the supreme lord and brahmA, rudhra et al get their benefits granted by nArAyaNa only.
+
+We will take up the 3^(rd) pAsuram next.
 </details>
 </details>
 
@@ -157,6 +396,83 @@ the real truth for the gods in the sky as I know?
 
 आळ्वाररु हेळुत्तारॆ; पर, विभव, व्यूह, अर्चा, अन्तर्यामि स्वरूपनागि, बेरॆबेरॆ रूपगळल्लि कङ्गॊळिसुव भगवन्तनन्नु अरितुकॊळ्ळुववरु यारु? अवन कृपॆयिन्दले नानु अरितुकॊळ्ळलु साध्यवायितु.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**पालिल्** = (ऎम्बॆरुमाऩ्) तिरुप्पाऱ्‌कडलिल्  
+**किडन्ददुवुम्** = सयऩित्तरुळु मऴगैयुम्  
+**अरङ्गम्** = तिरुवरङ्गम् पॆरिय कोयिलिल्  
+**मेयदुवुम्** = पॊरुन्दि वाऴ्वदैयुम्  
+**पण्डु** = मुऩ्बॊरुगाल्  
+**आलिल्** = आलन्दळिरिल्  
+**तुयिऩ्ऱदुवुम्** = पळ्ळिगॊण्ड विदत्तैयुम्  
+**आर् अऱिवार्** = यार् अऱियवल्लार्?  
+**ञालत्तु ऒरु पॊरुळै** = इप्पूमियिल् वन्दवदरित्त विलक्षण पुरुषऩायुम्  
+**वाऩवर् तम् मॆय्बॊरुळै** = नित्यसूरिगळुक्कुप् पिरत्यक्षमाग अनुबविक्कत् तगुन्द वस्तु वायुम्  
+**अप्पिल् अरु पॊरुळै** = (सगलत्तुक्कुम् कारणमाग मुदलिल् स्रुष्टिक्कप्पट्ट) जलदत्वत्तिऩुळ् कण्वळरुम् अरुम्बॊरुळायुमिरुक्किऩ्ऱ ऎम्बॆरुमाऩै  
+**याऩ् अऱिन्द आऱु** = अडियेऩ् अऱिन्द विदम् ऎऩ्ऩ!
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+कीऴ्बाट्टिल् “आरुमऱियारवऩ् पॆरुमै“ ऎऩ्ऱदै विवरिक्किऱारिदिल्। अप्पॆरुमाऩ् तिरुप्पाऱ्‌कडलिल् पळ्ळिगॊण्ड विदत्तैयुम् तिरुवरङ्गत्तिल् वन्दु सेर्न्द विदत्तैयुम् आलन्दळिरिल् पळ्ळिगॊण्ड विदत्तैयुम् आर् अऱिवार्? ऎऩ्गिऱ विदऱ्‌कुक् करुत्तु यादॆऩिल्;  तऩ् ताळुन्दोळुम् मुडिगळुम् समऩिलाद पल परप्पित् तिरुप्पाऱ्‌कडलिल् सयऩित्तरुळुमऴगिले नाऩ् ईडुबट्टिरुक्कुम् वण्णमाग ईडुबट्टिरुप्पार् आरुमिल्लै, “पालाऴि नीगिडक्कुम् पण्बै याम् केट्टेयुम् कालाऴुम् नॆञ्जऴियुम् कण्सुऴलुम्“ ऎऩ्ऱाऱ्‌पोले अक्किडैयिल् वियामोहित् तिरुप्पवऩ् नाऩॊरुवऩे, तिरुवरङ्गम् पॆरिय कोयिलिल् उबय कावेरी मत्यत्तिल् “ऎऩ्ऩमुदिऩैक् कण्ड कण्गळ् मऱ्‌ऱॊऩ्ऱिऩैक् काणावे“ ऎऩ्ऩुम्बडिये परम पोक्यमागवुम् अत्यन्द सूलबमागवुम् सन्निदिबण्णि सेवैसादित्तरुळुन् दिऱत्तिल् ईडुबट्टु “इह्दु ऎऩ्ऩ पोक्यदै!  इह्दु ऎऩ्ऩ सॆळलप्यम्” ऎऩ्ऱु अक्कुणङ्गळै वाय्वॆरुवुगिऩ्ऱवऩ् नाऩॊरुवऩे, उलगङ्गळैप् पिरळय वॆळ्ळम् कॊळ्ळादबडि तिरुवयिऱ्‌ऱिले वैत्तुनोक्कि ऒरु सिऱ्‌ऱालन्दळिरिऩ् मेल् तिरुक्कण्वळर्न्दरुळिऩ अगडिदगडना सामर्त्तियत्तैप् पाराट्टिप् पेसुवार् आरेऩुमुण्डो? अन्द सक्ति विसेषत्तै मॆच्चुगिऱवऩ् नाऩॊरुवऩे – ऎऩ्बदाम्। ञालत्तु ऒरु पॊरुळै – कार्यरूबमाऩ सगलप्रबञ्जङ्गळुक्कुम् “एगमेवात्विदीम् प्रह्म“ ऎऩ्गिऱबडिये तुणैयऱ्‌ऱ कारणवस्तुवायिरुप्पवऩ् ऎऩ्ऱु मुरैक्कलाम्। वाऩवर्दम् मॆय्प्पॊरुळै – तऩदु तिरुमेऩियै नित्यसूरिगळुक्कुप् पूर्णानुबवम् पण्णक् कॊडुत्तरुळ्बवऩॆऩ्ऱवाऱु। अप्पिलरुबॊरुळै – वडमॊऴियिल् “अप्“ ऎऩ्बदु जल वासगम् “अम्बु“ ऎऩ्ऩुम् वट्चॊल् तमिऴिल् “अप्पु“ ऎऩ्ऱायिऱ्‌ऱॆऩ्ऱलुमुण्डु। १। “अबएवस्र्दादौ“ ऎऩ्ऱुम् २। “नऩ्मैप्पऩल्बण्णि“ ऎऩ्ऱुम् सॊल्लुगिऱबडिये मुदऩ् मुदलिल् जलदत्तुवत्तै स्रुष्टित्तु अदिले कण्वळर्न्दु ऒप्पऱ्‌ऱ कारणप्पॊरुळायिरुप्पवऩ् ऎऩ्गै। आग इप्पडिप्पट्ट ऎम्बॆरुमाऩै अवऩदु निर्हेदुग किरुबैयिऩाल् नाऩ् अऱिन्दविदम् आच्चरियम्! ऎऩ्ऱु तलैक्कट्टिऩवाऱु अऩ्ऱिये, याऩऱिन्दवाऱु – याऩऱिन्द वण्णमाग, आर् अऱिवार् -, ऎऩ्ऱु कीऴाडे कूट्टि एगवाक्कियमाग योजिक्कवुमाम्।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) was asked “Is it apt on your part to say that *Arum aRiyAr* – (no one knows his \[[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)’s\] greatness) as this implies that you know about him. He responds saying “*Arum aRiyAr* meant that no one has fully estimated his greatness. There are many who know a little bit of his greatness. But there is none among them who knows as much as I do. Those who attempt to know him through their efforts would know a little bit about his supremacy. Since he, with causeless mercy, showed himself to me, I alone know his great qualities such as simplicity etc”. Alternatively, it can be construed that he is saying “When it comes to the question of those who are carrying out means on their own to attain him, is it possible for them to know about as much as I do, who had seen him when he chose to show himself?”
+
+Let us go through the pAsuram and its meanings:
+
+*pAlil kidandhadhuvum paNdarangam mEyadhuvum*  
+*Alil thuyinRadhuvum AraRivAr gyAlath*  
+*thoruporuLai vAnavar tham meypporuLai appil*  
+*aruporuLai yAn aRindhavARu*
+
+****Word for Word Meanings****
+
+pAlil kidandhadhuvum – reclining on *thiruppARkadal*, the milky ocean  
+paNdu arangam mEyadhuvuam – at an earlier point of time, dwelling in thiruvarangam (SrIrangam)  
+Alil thuyinRadhuvum – sleeping on a tender banyan leaf  
+gyAlaththu oruporuLai – one who is the only causative factor for the worlds  
+vAnavar tham meypporuLai – one who is shining radiantly to the nithyasUris (permanent dwellers of SrivaikuNtam)  
+appil aru poruLai – (during the time of creation) the rare entity, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), who is lying on water  
+yAn aRindhavARu – as I know him to be  
+Ar aRivAr – who knows?
+
+****vyAkyAnam****
+
+**pAlil kidandhadhuvum** – being the controller of nithyasUris and the causative factor for the worlds, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), in order to uplift some chEthanas (jIvAthmAs) from samsAram, thinking of taking several incarnations, lies in the milky ocean in a meditative posture.
+
+**paNdarangam mEyadhuvum** – dwelling aptly at thrivarangam which is considered as the upper limit for emperumAn’s incarnations.
+
+**paNdu** – at a time when the entire area was like a forest and there was none expecting him, emperumAn had reclined there with the desire “will not someone at some point of time attain me?” – the anguish of the protector more than that of the protected.
+
+**arangam mEyadhuvum** – fitting into arangam better than at SrIvaikuNtam. Thinking of the troubles faced by samsAris in this world, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) feels for them in his divine heart and with that warmth, comes and dwells here. When [paraSAra bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/) was mercifully explaining this, he was asked by a follower “is it apt for someone who is full of happiness in SrIvaikuNtam to feel sorrowful?” to which bhattar responded quoting SrI rAmAyaNa SlOkam “*vyasanEshu manushyANAm bhruSam bh*avathi *dhukkitha:*” (when people (of his kingdom) suffer, SrI rAma suffers more than they). [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/), in his Idu commentary for thiruvAimozhi 4.10.2 has mercifully mentioned “if there is no way of showering his mercy, emperumAn wouldn’t have created [chEthanas](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) (sentient entities – the [jIvAthmAs](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)) \[creating chEthanas implies giving them bodies\], as he had already negated any happening for himself out of karmas (virtuous and sinful deeds) ; has it not been said ‘*sa EkAkI na ramEtha*’ – nArAyaNa was not happy at the beginning, when he was alone, even when the nithyavibhUthi and all his auspicious qualities were already present!”
+
+**Alil thuyinRadhuvum** – sleeping on a tender banyan leaf after keeping all the worlds in his stomach and protecting them at the time of deluge and the chEthanas were threatened
+
+**AraRivAr** – who will know that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) has such soft qualities? One may comprehend, to an extent, his greatness. It is not possible to understand his simplicity.
+
+**yAn aRindhavARu AraRivAr** – would anyone know, out of his own efforts, the qualities such as simplicity etc of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)’s as much as I, who had been manifested these by emperumAn himself, would know?
+
+When asked whether emperumAn has only simplicity, [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says next that even his greatness has no limits. Only if simplicity and greatness are together would it shine radiantly like a gemstone studded in gold.
+
+**gyAlaththu oru poruLai** – the unique entity which is the causative factor for the creation of the worlds as mentioned in the upanishaths such as “*sadhEva sOmyEdhamagra AsIth EkamEva adhvathIyam*” (Oh sOmadhEva! There was only one entity at the beginning and none else) and “*EkO ha vai nArAyaNa AsIth na brahmA nESAna:*” (only nArAyaNa was there at the beginning; not brahmA, not Siva)
+
+**gyAlaththu oru poruLai** – the only entity who stood as the entire worlds – as being joined with subtle forms in the beginning (during deluge when all the entities, both sentient and insentient, were part of his form, with no form or name of their own) and being joined with gross entities later on (during creation when the sentient and insentient had forms and names of their own)
+
+**appil aru poruLai** – the causative factor for the worlds, who created the element *appu* (water) initially, and reclined on it.
+
+**yAn aRindhavARu yAr aRivAr** – [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) asks as to who knows such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as much as he knows. Those who know his greatness do not know his simplicity and those who know his simplicity do not know his greatness. AzhwAr says that he is the only one who knows both. Those who attain him on their own do not know of his simplicity. Those who worship other deities do not know of his greatness. AzhwAr says that he alone knows both the qualities of emperumAn.
+
+We will move on to the 4^(th) pAsuram next.
+</details>
 </details>
 
 ## ०४ आऱुशडैक्करन्दान् अण्डर्
@@ -210,6 +526,119 @@ I wish to praise him, the meaning of all words:
 ’अण्डर् कोन्’ – ब्रह्मादि देवतॆगळिगॆल्ल ऒडॆयनॆन्दरॆ श्रीमन्नारायणनु.
 
 आळ्वाररु हेळुत्तारॆ- देवगङ्गॆयन्नु तन्न जडॆयल्लि अडगिसि मरॆमाडिदवनु शङ्करनु. समर्थनादरू अवनन्नु देवादिदेवनाद श्रीमन्नारायणनॊडनॆ होलिसुवुदु सरिये? अवनन्नु सर्वेश्वरनॆन्नुवुदु सरिये? श्रीमन्नारायणन पादोदकवाद गङ्गॆयन्नु तन्न तलॆयल्लि धरिसिदवनल्लवे शङ्कर? आद्दरिन्द, श्रीमन्नारायणनिगॆ यारू सरियू इल्ल, साटियू इल्ल. देवतॆगळिगॆ हेगो हागॆ अवनु ऎल्ल चराचर वस्तुगळिगू ऒडॆयनु. जगत्तिनल्लिरुव ऎल्ला वस्तुगळ हॆसरू अवनागिद्दानॆ. अवनन्नु कुरितु ह्रस्ववागि हेळिद्देनॆ.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**आऱु** = कङ्गानदियै  
+**सडै** = तऩदु जडा मण्डलत्तिले  
+**करन्दाऩ्** = मऱैयच्चॆय्दु ताङ्गिक्कॊण्डिरुक्किऩ्ऱ रुत्रऩ्  
+**अण्डर् कॊऩ् तऩ्ऩोडुम्** = तेवादिदेवऩाऩ सर्वेच्वाऩोडु  
+**कूऱु उडैयऩ् ऎऩ्बदुवुम्** = साम्यमुडैयवऩ् ऎऩ्ऱु (पामरर्) सॊल्लुञ् जॊल्  
+**कॊळ्गैत्ते** = अङ्गीगरिक्कत् तगुन्ददो? (अल्ल)  
+**वेऱु ऒरुवर् इल्लामै निऩ्ऱाऩै** = वेऱॊरु तॆय्वमुम् तऩक्कु ऒप्पाग इल्लामल् वीऱुबॆऱ्‌ऱिरुप्पवऩुम्  
+**ऎप्पॊरुट्कुम् सॊल्लाऩै** = ऎन्दप्पॊरुळैच् चॊल्लुगिऱ सप्तमुम् तऩक्कु वासगमाम्बडि (सर्व सप्तवाच्यऩाय्) उळ्ळवऩुमाऩ  
+**ऎम्माऩै** = ऎम्बॆरुमाऩै  
+**तॊगुत्तु सॊऩ्ऩेऩ्** = सुरुङ्गप् पेसिऩे ऩित्तऩै।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+“रुत्रऩुम् श्रीमन्नारायणऩैप् पोलवे परदेवदै“ ऎऩ्ऱु सिलर् मयङ्गिक्किडक्किऱार्गळे, इप्पडियुम् ऒरु प्रमम् इरुक्कुमो? तेवादि तेवऩाऩ ऎम्बॆरुमाऩ् ऎङ्गे? अवऩुडैय श्रीबाद तीर्त्तत्तै सिरसावहित्तुत् तूय्मै पॆऱ्‌ऱ सिवऩ् ऎङ्गे? इव्विरुवरैयुम् सममागच् चिल अविवेगिगळ् सॊऩ्ऩाल् इदऩै अऱिवुडैयार् अङ्गीगरिक्कक् कूडुमो वॆऩ्गिऱार् मुऩ्ऩडिगळिल्। कङ्गै सिवऩुडैय सडैयिल् मऱैन्दिरुप्पदुबऱ्‌ऱि अवऩुक्कु आऱुसडैक् करन्दाऩ् ऎऩ्ऱु पॆयरिडप्पट्टदु। करत्तल् – मऱैत्तल्। सिवऩुक्कुप् पल पॆयर्गळिरुक्क इङ्गु इन्दप् पॆयरैयिट्टुच् चॊऩ्ऩदु – करुत्तुडऩ् कूडियदु, ऎन्द श्रीमन्नारायणऩुडैय श्रीबाददीर्त्तत्तै रुत्रऩ् सिरसावहित्तुप् पुऩिदऩायिऩ्ऩो, अन्द रुत्रऩै समऩागच् चॊल्वदु पॊरुन्दादॆऩ्बदैक् काट्टिऩबडि “कस्य॥॥त्रुदेऩ“ ऎऩ्ऱ स्तोत्ररत्न श्रीसूक्तियुम् नोक्कत्तक्कदु। अण्डर्गोऩ् – “अण्डर्“ ऎऩ्ऱु तेवर्क्कुम् इडैयर्क्कुम् पॆयर्, तेवादिदेवऩ् ऎऩ्ऱावदु कोबाल क्रुष्णऩ् ऎऩ्ऱावदु पॊरुळ् कॊळ्ळलाम्। कूऱु उडैयऩ् – ईच्वरत् वत्तिल् पङ्गु उडैयवऩ् ऎऩ्ऱबडि। कॊळ्गैत्ते? – कॊळ्ळुन् दऩ्मैयुडैयदो? अङ्गीगरिक्कत् तगाददु ऎऩ्गै। इप्पडि अत्विदीय सर्वेच्वाऩाऩ अप्परमबुरुषऩै वाय्गॊण्डु पेसुवदु ऒरुवर्क्कुम् इयलादायिऩुम् “अवऩॊरुवऩे परदॆय्वऩम्“ ऎऩ्गिऱ इव्वर्त्तत्तै नाऩ् सुरुङ्गच् चॊऩ्ऩे ऩॆऩ्गिऱार् पिऩ्ऩडिगळिल्। । “अहम् क्रुत्स्नस्य जगद प्रबव प्रळयस्तदा – मत्त परदरम् नान्यत् किञ्जिदस्ति तनञ्जय।“ (अर्जुना! ऎऩक्कु मेऱ्‌पट्टत्त्तुवम् ऎदुवुमल्लै) ऎऩ्ऱ पगवत्वसनत्तैयुट्कॊण्डु ‘वेऱॊरुवरिल्लामै निऩ्ऱाऩै‘ ऎऩ्ऱार्। ऎप्पॊरुट्कुम् सॊल्लुवदॊऩ्ऱुण्डु, अदावदु – उलगत्तिल् पिरयोगिक्कप्पडुम् सगल सप्तङ्गळुम् सर्वान्दर्यामित्वेन सर्वसरीरियायिरुक्किऩ्ऱ परमात्मावरैयिल् वासगङ्गळागुम् ऎऩ्बदु, अन्द सक्तियाले ऎप्पॊरुमाळुक्कु वासगमाऩ सॊल्लुम् ऎम्बॆरुमाऩैत् तॊट्टुत् तीरुमादलाल् ‘ऎप्पॊरुट्कुम् सॊल्लाऩै‘ ऎऩ्गिऱार्।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+In the first pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) ascertained that it is [nArAyaNa](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is the cause for the birth of brahmA, rudhra et al. In the second pAsuram he said that since there is only one supreme being, three cannot become causative factor for the worlds. In the third pAsuram he said that only he knows the greatness as well as the simplicity of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/). At this point of time, devotees of Siva asked him:
+
+- *EkO hi rudhrO na dhvIthIyAya thasthu:* – rudhra is only one; there is
+  no one else
+- *yO dhEvAnAm prabavaS chOdhbhayaScha viSvAdhikO rudhrO maharshi:* I
+  *hiraNyagarbham janayAmAsa pUrvam sa nObhudhdhyA SubayA samyunakthu*
+  II – let that rudhra who is the causative factor for all dhEvas
+  (celestial entities), who is the cause for their development, who is
+  the lord for the universe, who is omniscient and who initially gave
+  birth to brahmA, grant us good knowledge
+- *thasmAth sarva gatha: Siva:* – thus Siva is the refuge for all
+- *sarvasya prabhum ISAnam* – Siva who is the lord of all…
+- *mAyinam thu mahESvaram* – know that mahESvaran is amazing
+- *gyAthvA Sivam SAnthimadhyanthamEthi* – he attains peace after knowing
+  Siva
+- *Sivamsarva bhUthEshu gUdam* – Siva who is hidden in all creations…
+- *Siva Eva kEvala:* – only Siva was there
+- *ISas sarvAdhipathyam kuruthE* – ISan is the master of all
+- *bhAvAbhAvakaram Sivam* – Siva who carries out creation and
+  destruction…
+- *thamISvarANAm paramam mahESvaram* – he who is the mahESvara (great
+  controller) of all ISvaras..
+- *Siva EkO dhyEya:* – Siva alone is apt to be meditated upon
+- *ahamEka prathamamAsam varththAmi cha bhavishyAmi cha nAnya: kaSchin
+  maththO vyathiriktha:* – (I, Siva alone, was there at the beginning;
+  am present now; will be there in future. There is no one other than
+  myself)
+
+These followers of Siva asked [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) “While vEdhas, at many instances, proclaim loudly that Siva is the causative factor for all the worlds and that he is the indwelling soul for all, could you say that [nArAyaNa](http://acharyas.koyil.org/index.php/sriman-narayanan/) alone is the causative factor for all the worlds? Since nArAyaNa has been proclaimed in the vEdhas in a few instances as the causative factor for the worlds and since all the above mentioned instances, quoted from vEdhas, mention that Siva is the supreme being, it will be apt to consider that both are supreme beings. This being the case, how can your words ‘only I know his (nArAyaNa’s) supremacy’ be taken at face value?”. AzhwAr tells them in this pAsuram the way by which he knew that nArAyaNa is the supreme being.
+
+Let us go through the pAsuram and its meanings:
+
+*ARu sadaik karandhAn aNdarkOn thannOdum*  
+*kURudaiyan enbadhuvum koLgaiththE vERoruvan*  
+*illAmai ninRAnai emmAnai epporutkum*  
+*sollAnaich chonnEn thoguththu*
+
+**Word for Word Meanings**
+
+ARu – the river gangA (Ganges)  
+sadai – in his matted hair  
+karandhAn – rudhra is bearing it (gangA) in a hidden fashion  
+aNdar kOn thannOdum – with [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is the lord of all dhEvas  
+kURu udaiyan enbadhuvum – the words spoken (by ignorant people) that he is equal  
+koLgaiththE – could it be approved? (No)  
+vERu oruvar illAmai ninRAnai – one who excels in not having anyone to compare with  
+epporutkum sollAnai – one who has every word used for referring to all the things as referring to himself (this is called as *sarvaSabdha vAchyan* – all sounds referring to him)  
+emmAnai – emperumAn  
+thoguththuch chonnEn – I mentioned briefly
+
+****vyAkyAnam****
+
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says while that there are authentic proofs in vEdhas that Siva is the causative factor, he is asking the followers of Siva as to why they are not analysing whether this word Siva refers to the one on whom they have lot of affection.
+
+**ARu sadaikkarandhAn** – Siva bore the river gangA, when brahmA washed the divine feet of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) \[during thrivikrama avathAram\] with it, in order to remove the impurities in himself. It is apt to recall what brahmA had said in ISvara samhithai “*dhravibhUthas thadhA dharmO haribhakthyA mahAmunE* I *gruhIthvA dharma pAnIyam padham nAthasya thushtayE* II *kshAlitham parayA bhakthyA pAdhyArghyAdhibhir Architham* I *thadhambu pathitham dhrushtvA dhadhAra SirasA hara:* II *pAvanArththam jatA madhyE yOgyOsmIthya vadhAraNAth* I *varshAyuthAnyatha bahUn na mumOcha thadhA hara:* II” (Oh the great rishi! During that time (when emperumAn measured the worlds) dharmam (righteousness) out of devotion to hari (emperumAn) became a flowing water. Using that divine water, which is dharma, in order to make jagannAtha (lord of the worlds, emperumAn) happy, his divine feet were washed by me (brahmA). He was worshipped with pAdhyam (washing the divine feet), argyam (washing the divine hands) etc. Looking at the water which was falling off emperumAn’s divine feet, Siva determined that he is apt (to be purified) and bore that water on his head in order to purify himself. After that, for ten thousand years, rudhra did not let go of that water).
+
+**ARu sadaikkarandhAn** – [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) is asking whether it is not proper to enquire whether rudhra had the purity which is denoted by the word Siva.
+
+**sadai** – the word *sadai* (matted hair) denotes a person who is observing penance towards a goal and hence it clearly points out that rudhra is not the supreme entity.
+
+**sadaik karandhAn** – he bore the water from ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)’s) divine feet on his matted hair.
+
+**karandhAn** – just as people hide huge treasure inside trunks, Siva hid the water from emperumAn’s divine feet in his matted hair.
+
+**aNdarkOn thannOdum** – along with [nArAyaNa](http://acharyas.koyil.org/index.php/sriman-narayanan/) who stood as the lord of dhEvas due to this act of measuring the worlds.
+
+**kURudaiyan enbadhuvum koLgaiththE** – is it apt to accept that gangAdhara (one who bore gangA) is equivalent to kESava in terms of qualities such as being a SEshi (one who accepts services from his followers), being the causative factor for all the worlds, having the ability to pervade all entities, having the ability to grant mOksham (liberating souls from samsAram and enabling them to ascend to SrIvaikuNtam) etc? Did not vEdha say “*Eka: prAsIsarath pAdham Eka: prAchIkshalan mudhA* I *aparO’pyadharan mUrdhnA kOdhikas thEshugaNyathAm* II” (one raised his divine feet to high levels; one washed he divine feet; one bore the water falling from the divine feet on his head; you think and decide on who, among these three, is supreme).
+
+When asked as to what is the reason for emphasising that Siva is not equivalent to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) on qualities such as being the lord etc, [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says…
+
+**vERoruvar illAmai ninRAnai** – isn’t he (emperumAn) one who does not have anyone equal or superior to him? emperumAn himself says in [SrI bhagavath gIthA 7.6](http://githa.koyil.org/index.php/7-6/) “*aham kruthsnasya jagatha: prabhava: praLayas thathA* I *maththa: paratharam nAnyath kinchithasthi dhanajaya:* II” (I stand as the causative factor for the creation and destruction of the worlds; there is none superior to me) and [SrI bhagavath gIthA 15.18](http://githa.koyil.org/index.php/15-18/) “*yasmAth ksharamathIthO’hamaksharAdhapi chOththama:* I *athO’smi lOkE vEdhE cha prathitha: purushOththama:* II” (being superior to kshara purusha (insentient entities) and akshara purusha (sentient entities) I am proclaimed as purushOththama (best among all entities) in vEdhas, epics and ancient histories). rishis (sages) say “*na dhaivam kESavAth param*” (there is none superior to kESava) and “*na param puNdarIkAkshAth*” (there is none superior to puNdarIksha (one with lotus like eyes)). vEdhas say “*paramam prabhum nArAyaNam*” ([nArAyaNa](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is without anyone superior to him) and “*na thath samaSchAbhyadhigaScha dhruSyathE*” (there is none who is seen to be equivalent or superior to him).When asked who is such an entity, [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) responds …
+
+**emmAnai** – one who is my lord. This is in keeping with thirumazhisai AzhwAr’s nature of not worshipping any other deity even by mistake. We can consider this as “one who made me, who is very lowly, as his servitor”
+
+When AzhwAr was asked “While it is mentioned in different places \[in vEdhas\] that paramAthmA is denoted by the sounds “*Siva, rudhra, ISan, ISvaran, mahESvaran et al*” how is it that you are saying that only [nArAyaNa](http://acharyas.koyil.org/index.php/sriman-narayanan/) is the supreme being?” he responds saying
+
+**epporutkum sollAnai** – one who is denoted by all the sounds (words). [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says “Isn’t he referred to in vEdhas as the supreme being with words such as *AkASam, jyOthi, indhra, rudhra, Siva, Esa, ISvara, mahESvara, purusha, purushOththama, uththama purusha, vishNu, hari, achyutha, anantha, nArAyana, thrivikrama, vAmana et al*?”
+
+**epporutkum sollAnai** – he is the direct reference for all sounds and the in dwelling soul for the meanings of all such sounds. **Let us consider the sound *Siva.* Since the purity which is referred to by this word is naturally present in [nArAyaNa](http://acharyas.koyil.org/index.php/sriman-narayanan/), in words such as *Siva Eva kEvala*: (only Siva was there), nArAyaNa is directly indicated by the word Siva. In upanishaths such as atharvaSiras, in identities which are related to rudhra, the word *Siva* refers to rudhra and to his *antharyAmi* (indwelling soul) nArAyaNa. Thus, in both ways (directly and through the status of being *antharyAmi*) nArAyaNa is the meaning for all sounds.
+
+**epporutkum sollAnai** – similar to sounds such as rudhra, Siva etc, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is also referred to by sounds such as AkASa, prANa, indhra etc. If one were to make Siva as supreme based on the sound Siva, one has to make AkASa etc as supreme based on the sound AkASa etc. If one were to say that sounds such as AkASa etc have impurities in them, the same has to be said of *ARu sadaikkarandhAn* also. Hence it will be correct to identify names such as AkASa along with names such as Siva without any distinction with [nArAyaNa](http://acharyas.koyil.org/index.php/sriman-narayanan/). If one were to ask as to why sounds such as nArAyaNa cannot be imputed to Siva, the reason will be that names such as nArAyaNa are more famous than Siva, both in terms of sound and meaning. In other words, vEdhas mention Siva, well known in the world, as having been born, as having his sins not removed and having several lowliness in him. Hence, names such as nArAyaNa cannot be imputed for Siva. Only names such as Siva are to be ascribed to nArAyaNa. Thus in vEdhas we have verses such as “*SAsvatham Sivam achyutham*”, “*viSvAksham viSva Sambhuvam*”, “*UrdhvarEtham virUpAksham*” “*ya: paras sa mahESvara:*” and in SrI vishNu sahasranAmam verses such as “*ISAna prANadha: prANa:*”, “sarva Sarva Siva: sthANu:”, “*Adi dhEvO mahAdhEva:*”, “*rudhrO bahu SirA bhabhru:*” to substantiate that names of Siva are imputed to nArAyaNa. Hence only nArAyaNa can be taken as being referred to as *sarvaSabdha vAchya* (being referred to by all sounds)
+
+**thoguththuch chonnEn** – I condensed his greatness and simplicity and said it in a simple way. If one desires to see the expanded way, one could see that in the pAsurams to come as well as in [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/)’s other work, thiruchchandha viruththam.
+
+We will take up the 5^(th) pAsuram next.
 </details>
 </details>
 
@@ -267,6 +696,112 @@ human, animals and plants:
 
 आळ्वाररु हेळुत्तारॆ- सर्वेश्वरनिगॆ सरियू इल्ल साटियू इल्ल. याव गन्धर्वक्कॆ याव रूपबेको यावुदन्नु साधिसबेको अदन्नु आ रूपदिन्द साधिसिकॊळ्ळतक्क समर्थनु. युगयुगदल्लू जगत्तन्नु सृष्टिमाडुत्तानॆ. लयकाल बन्दाग अदन्नु तन्नॊळगॆ अडगिसिट्टुकॊळ्ळुत्तानॆ. सृष्टिय नाल्कु रूपगळाद देव, मानव, तिर्यक् \(प्राणि\), स्थावर \(अचर\) वस्तुगळागिरुववनू अवुगळ अन्तर्यामियागि अवुगळन्नु रक्षिसुव साक्षीभूतनू अवने.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**तॊगुत्त वरत्तऩ् आय्** = (तवञ्जॆय्दु) सम्बादिक्कप् पट्ट वरङ्गळै युडैयऩाय्  
+**तोलादाऩ्** = ऒरुवरिडत्तिलुम् तोल्वियडैयादवऩायिरुन्द इरणियऩुडैय  
+**मार्वम्** = मार्बै  
+**वगिर्त्त** = इरुबिळवागप् पिळन्दॊऴित्त  
+**वळै उगिर्** = वळैन्द नगङ्गळैक् कॊण्ड  
+**तोळ्** = तिरुक्कैगळै युडैय  
+**माले** = सर्वेच्वरऩे!,  
+**नी** = नी,  
+**उगत्तिल्** = पिरळयगालत्तिल्  
+**उळ् वाङ्गि** = (उलगङ्गळै यॆल्लाम्) उबसम्हरित्तु उळ्ळेयिट्टु वैत्तु  
+**ऒरु नाऩ्ऱु** = (मीण्डुम् स्रुष्टि कालमागिऱ) ऒरु मैयत्तिल्  
+**उयर्त्ति** = (अव्वुलगङ्गळै यॆल्लाम्) वॆळियिट्टु वळरच्चॆय्दु  
+**नीये** = इप्पडिप्पट्ट नीये  
+**नाऩ्गुम्** = (तेव मनुष्य तिर्यक् स्तावर रूबङ्गळाऩ) नाल्वगैप् पॊरुळ्गळिलुम्  
+**अरु आऩाय्** = अन्दरात्मावाऩाय्  
+**अऱि** = इदऩै अऱिवायाग।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+कीऴ्प्पाट्टिल् “वेऱॊरुवरिल्लामै निऩ्ऱाऩै“ ऎऩ्ऱुम् “ऎप्पॊरुट्कुम् सॊल्लाऩै“ ऎऩ्ऱुम् सॊऩ्ऩदै विवरिक्किऱदु इप्पाट्टु। अऩैत्तुलगुम् अऩैत्तुयिरुम् अमैत्तळित्तुत् तुडैप्पदु नी निऩैत्त विळैयाट्टु, करुदरिय वुयिर्क् कुयिराय्क् करन्दॆङ्गुम् परन्दुऱैयुम् ऒरु तऩि नायगम् नी, आगवे उऩक्कुच् चॊल्लुम् एऱ्‌ऱमॆल्लाम् पॊरुन्दुम् पिराऩे! ऎऩ्ऱारायिऱ्‌ऱु। तॊगुत्तवरत्तऩाय्त् तोलादाऩ् – तेवऩ् मऩिदर् मुदलिय ऎव्वुयिर्गळालुम् पगलिलुम् इरविलुम् वाऩत्तिलुम् पूमियिलुम् वीट्टिऩ् अगत्तिलुम् पुऱत्तिलुम् अस्त्र सास्त्रङ्गळॊऩ्ऱिऩालुम् ईरमुळ्ळदऩालुम् ईरमिल्लाददिऩालुम् तऩक्कु मरण मुण्डागादबडि इरणियऩ् पल वरङ्गळ् पॆऱ्‌ऱु आङ्गाङ्गु वॆऱ्‌ऱिये पॆऱ्‌ऱुवन्दाऩॆऩ्ग। प्रह्मस्रुष्टिक्कु उट्पट्ट ऎन्द पिराणियिऩालुम् सागादबडि अवऩ् पॆऱ्‌ऱ वरम् पऴुदु पडामैक्काग नरङ्गलन्द सिङ्गमाय् प्रह्मस्रुष्टियिऩुट्पडामल् तऩ्ऩैत्ताऩे तोऱ्‌ऱुवित्तुक्कॊण्डु तोऩ्ऱिऩ्ऩॆऩ्बदुम् – अस्तर सस्त्रङ्गळॊऩ्ऱिऩालुम् सागादबडियुम् पॆऱ्‌ऱवरम् वीण्बोगामे नगङ्गळिऩाल् कीण्डु कॊऩ्ऱऩ्ऩॆऩ्बदुम्, पगलिलुम् इरविलुम् सागादबडि। पॆऱ्‌ऱ वरम् पॊय्बडादबडि अप्पगलिरवुगळिऩ् सन्दियागिय मालैप्पॊऴुदिले कॊऩ्ऱऩऩॆऩ्बदुम्, पूमियिलुम् वाऩत्तिलुम् सागादबडि पॆऱ्‌ऱ वरम्। मॆय्याम्बडि तऩ् मडिमीदु वैत्तुक् कॊऩ्ऱऩ ऩॆऩ्बदुम्, वीट्टिऩ् अगत्तिलुम् पुऱत्तिलुम् इऱवादिरुक्कुम्बडि पॆऱ्‌ऱ वरत्तिऱ्‌कु विरोदमिऩ्ऱि वासऱ्‌पडिमीदु वैत्तुक्कॊण्डु कॊऩ्ऱऩ ऩॆऩ्बदुम् इवैबोल्वऩ पल विसेषङ्गळाम्। “सुररसुरर् मुऩिवर् नरर् कैयिल् पारिल् सुडर्वाऩिल् पगलिरविल् उळ्बुऱम्बिल्, पॆरुबडैयिल् ताऩ् सागा विरण्यऩ्ऱऩ्ऩैप् पिरगलादऩ् तर्क्कित्तुण्डॆऩ्ऱ तूणिल्, नर हरियाय्प् पॊऴुदुबुगुनेरन्दऩ्ऩिल् नाडियुदित्तुयर् वासऱ्‌पडि मीदेऱि, इरणियऩैत् तॊडैमिसैवैत् तुगिरिऩाले इरुबिळवाक्किऩै यरिये ऎम्बिराऩे!“ ऎऩ्ऱार् पिऩ्ऩोरुम्। उगत्तिल् – युगर्न्द कालत्तिल् ऎऩ्ऱबडि। स्रुष्टि स्तिदि सम्हारङ्गळुक्कु नीये कडवऩायिरुक्किऩ्ऱाय् ऎऩ्बदु पिऩ्ऩडि कळिऱ्‌ सॊल्लप्पडुगिऩ्ऱदु। “उयर्त्ति“ ऎऩ्बदऩाल् स्रुष्टि कर्त्रुत्वमुम्, “उळ्वाङ्गि“ ऎऩ्बदऩाल् सम्हार कर्त्रुत्वमुम् “नाऩ्गुम् अरु आऩाय्“ ऎऩ्बदऩाल् स्तिदिगर्त्रुत्वमुम् वुऱप्पट्टऩवायिऩ। “अरूबि“ ऎऩ्ऩुम् वडसॊल् “अरु“ ऎऩ्ऱु किडक्किऱदु। १। इरामडमूट्टुवारैप्पोले उळ्ळे पदिगिडन्दु सत्तैये पिडित्तु नोक्किक्कॊण्डु पोरुम्“ ऎऩ्गिऱबडिये, तेव मनुष्य तिर्यक् स्तावर रूबङ्गळाऩ नाल्वगैप् पॊरुळ्गळिलुम् पदिन्दिरुन्दु अवऱ्‌ऱिऩ् सत्तैक्कु निर्वाहगळायिरुक्किऩ्ऱाय् ऎऩ्ऱवाऱु।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+Even after [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) explained clearly the supremacy of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), the worldly people were muddled in their thinking. AzhwAr then tells emperumAn “Oh benefactor! It is very rare to find in this world those who are able to accept your supremacy. Thus, as I recite, you should mercifully listen”.
+
+Let us go through the pAsuram and its meanings:
+
+*thoguththa varaththanaAyth thOlAdhAn mArvam*  
+*vagirththa vaLaiyugirththOL mAlE ugaththil*  
+*oru nAnRu nIyuyarththi uLvAngi nIyE*  
+*arunAngum AnAy aRi*
+
+****Word for Word Meanings****
+
+thoguththa varaththanAy – earning the boons (through penance)  
+thOlAdhAn – hiraNya kashyap who did not lose to anyone  
+mArvam – chest  
+vagirththa – splitting into two  
+vaLai ugir – curled up nails  
+thOL – and having shoulders  
+mAlE – Oh benefactor!  
+nI – you  
+ugaththil – during deluge  
+uL vAngi – keeping (the worlds) inside, after annihilating  
+oru nAnRu – during the time (of creation)  
+uyarththi – bringing (those worlds) outside  
+nIyE – you, with such qualities  
+aru nAngum AnAy – became the indwelling soul for the four types of entities (celestial, human, animal and botanical)  
+aRi – know this
+
+****vyAkyAnam****
+
+**varaththanAy** – collecting all the boons. hiraNya kashyap collected all the boons which were available in the world. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) reminisces the many boons which hiraNya kashyap earned through which he would not be killed by those who were created by brahmA (celestial, human, animal and botanical entities), during night or day, in the sky or on the earth, inside or outside the house, through weapons, those which have life and those which do not have life etc.
+
+**thOlAdhAn** – due to the strength of such boons, he was such that he could not be defeated even by those who granted him the boons.
+
+**mArvam vagirththa** – splitting the chest into two
+
+**vaLaiyugirth thOL** – having curved nails and shoulders. Since [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) punctured the chest of hiraNya in deep anger, his shoulders and nails became curved. There are people who construe the word *thOL* as referring to divine hands; thus the meaning would change to: having divine hands with curved nails.
+
+**mAlE** – one who was very affectionate towards prahlAdha even when he was in deep anger like this! nammAzhwAr too mercifully said “*sIRRaththOdu aruL peRRavan*” (one who is merciful even when he is angry). When asked by a follower as to whether it is possible to have affection and anger at the same time, udayavar (SrI rAmAnujar) mercifully explained “even when the lioness is fighting with elephant, she will nurse her cubs affectionately and hence this is apt”
+
+**mAlE** – we can also construe this to mean supreme entity. Through this activity, while it is very clear that you are the lord for brahmA, rudhra et al, why is it that many people are befuddled!
+
+**mAlE** – Is it not correct to analyse whether those who granted the boons are supreme or one who removed their difficulties?
+
+Next AzhwAr says that it is emperumAn who, as indwelling souls of brahmA, rudhra et al, carries out the tasks of creation and annihilation. When he was asked “but there are some who say that brahmA and rudhra carry out the tasks of creation and annihilation”…….
+
+**uL vAngi nIyE ugaththil oru nAnRu nIyuyarththi** – as one who keeps all the entities inside during the time of deluge and brings them out during the time of creation. This is similar to *Athapadhakam* by which water which is subdued by the rays of sun comes out during rainy season. In this simile, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is like the sun, brahmA, rudhra et al are like the rays of the sun and the worlds are like water. [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says that emperumAn, utilising brahmA, rudhra et al as implements, keeps the worlds inside and lets them out, at appropriate times.
+
+Next AzhwAr says that one can know emperumAn is carrying out the three functions of creation, protection and annihilation through his *sarvAthmabhAvam* (pervading all souls)…
+
+**aru nAngum AnAy** – did you not become the unseen *jIvan* (life) for the four entities of *dhEva* (celestial), *manushya* (human), *thiryak* (animal) and *sthAvara* (botanical)! By the usage of the sound *um* in *nAngum* it is inferred that he dwells inside *achith* (insentient) entity too. Just as it is said “*kshEthragyam chApi mAm vidhdhi*” (know that I am (both body and) soul) the words can be transposed to *nAngum aru AnAy* meaning that emperumAn is the indwelling soul of celestial, human, animal and botanical entities. This conveys that just as he carries out creation and annihilation, he also protects by being the indwelling soul.
+
+**aru nAngum AnAy** – it is apt to reminisce on the sayings of upanishaths “*viSvAthmAnam parAyaNam*”, “*anthar bahiScha thath sarvam vyApya nArAyaNa: sthitha:*” (nArAyaNa pervades both inside and outside of all) “*sarvabhUthAntharAthmA nArAyaNa:*”
+
+**nIyE aRi** – there is none in this samsAram (materialistic realm) who would understand even if these meanings are instructed. [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) thus says that you \[emperumAn\] should know and shower your grace. One can construe these verses as either *nIyE aru nAngum AnAy* or *nIyE aRi*. appiLLai (one of the commentators for this prabandham) says “those who are unable to bear your greatness will suffer the fate of hiraNya kashyap and AzhwAr is hence bringing in the reference to hiraNya”
+
+puththUr swAmy, who has expanded on the vyAkyAnam of both [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/) and [appiLLai](http://acharyas.koyil.org/index.php/appillai/) has given another meaning for the second part of the pAsuram. This is based on another meaning for *uyarththi* which means incarnation. The first paragraph below is the avathArikai for the pAsuram and the words following this paragraph, are the verses from the pAsuram with new meaning:
+
+In the previous pAsuram, after [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) has spoken of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)’s supremacy, some people objected saying “How can nArAyaNa be considered as supreme since he has suffered a lot during his incarnations?”, AzhwAr responds in this pAsuram saying that the incarnations that he had taken due to his partiality towards devotees will only bring greatness to him and not lowliness.
+
+**ugaththil** – in every yuga (age). Hasn’t [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) himself mentioned mercifully in [SrI bhagavath gIthA 4.8](http://githa.koyil.org/index.php/4-8/) “*sambhavAmi yugE yugE*” (I incarnate in every age)?
+
+**oru nAnRu** – on various occasions. As mentioned in [SrI bhagavath gIthA 4.9](http://githa.koyil.org/index.php/4-7/) “*yadhA yadhA hi dharmasya glAnil bhavathy bhAratha abyuththAnam adharmasya thadhAthmAnam srujAmyaham* ” (whenever righteousness is threatened and evil is nurtured (I incarnate myself)), on such occasions.
+
+**nI uyarththi** – you incarnate. For his nature etc, incarnation becomes a greatness. It is said “*sa u SrEyAn bhavathi jAyamAna:*” (he attains greatness only after being born); “[*pala piRappAy oLivaru muzhu nalam*](https://divyaprabandham.koyil.org/index.php/2015/06/thiruvaimozhi-1-3-2-elivarum-iyalvinan/)” (he attains completeness on being born radiantly in many births)
+
+**uyarththi arunAngum AnAy** – when incarnating, you are born in all types of creations such as celestial, human, animal and botanical.
+
+**uL vAngi** – once the purpose of incarnation has been achieved, he returns to his paramapadham.
+
+**nIyE aRi** – as mentioned in authentic texts “*nA vEdhavinmanuthE*” (one who does not know vEdhas will not know the greatness of his births) “*avajAnanthi mAm mUdA:*” (the foolish persons denigrate [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is in human form), those who speak such lowly words do not know this meaning. Those who are said as in “*thasyA dhIrA: parijAnanthi yOnim*” (only the brave understand his incarnations) are indeed rare. Hence [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) tells [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) that only he should understand the meaning of this. The first interpretation explains his supremacy and this interpretation explains his simplicity.
+
+We will take up the 6^(th) pAsuram next.
+</details>
 </details>
 
 ## ०६ अऱियार् शमण
@@ -318,6 +853,105 @@ Thirumāl, Mādhavan are not good people:
 जैनरु, बौद्धरु, शैवरु सर्वेश्वरनन्नु सरियागि, सहजवागि अरितुकॊळ्ळदॆ, भ्रमिसि, मरॆतिद्दारल्ल. अल्परीतियल्लि अवन बगॆगॆ वर्तिसुत्तारल्ल, अवन हिरिमॆयन्नु अल्पवागि काणुत्तारल्ल ऎन्दु आळ्वाररिगॆ व्यथॆ.
 
 अळ्वाररु हेळुत्तारॆ- जैनरु, बौद्धरु वेदवन्नु नम्बुवुदिल्ल. वेदगळल्लि प्रतिपादितवादद्दु श्रीमन्नारायणनु. आद्दरिन्द जैनरु बौद्धरु अवन कल्याणगुणगळन्नु अरितुकॊळ्ळलाररु. अवरु बेरॆ मार्गवन्नु अनुसरिसुत्ता सर्वेश्वरनन्ने अवरु मरॆतिद्दारॆ. शैवरादरो सर्वेश्वरनन्ने अल्पगॊळिसि, अवन मॊम्मगनन्नु सर्वेश्वरनॆन्दु पूजिसुत्तारॆ. श्रीदेविय पतियागि, आश्चर्यकारक गुणस्वभावगळुळ्ळवनागि इरुव सर्वेश्वरनन्नु तिळियदवरु, अवनन्नु मरॆयुववरु, अवन हिरिमॆयन्नु अल्पगॊळिसुवरु – इवरॆल्लरू अल्पबुद्धियवरु, हीनरु, भगवन्तनन्नरियद अल्परु.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**समणर्** = जैनर्गळ्  
+**अऱियार्** = उण्मैयै अऱिय माट्टार्गळ्;  
+**पवुत्तर** = पौत्तर्गळ्  
+**अयर्त्तार्** = पिरमित्तार्गळ्;  
+**सिवप्पट्टार्** = सैवमदस्तर्गळ्  
+**सिऱियार्** = मिगवुम् नीसरागि यॊऴिन्दऩर्;  
+**सॆप्पिल्** = इवर्गळुडैय तऩ्मैगळैच् चॊल्लप् पुगुन्दाल्,  
+**वॆऱि आय** = परिमळमे वडि वॆडुत्तदु पोऩ्ऱुळ्ळवऩुम्  
+**मायवऩै** = आच्चरियमाऩ कुण सेष्टिदङ्ळै युडैयवऩुम्  
+**माल् अवऩै** = (अडियार् तिऱत्तिल्) वियामोह मुळ्ळवऩुम्  
+**मादवऩै** = तिरुमगळ् कॊऴुनऩुमाऩ ऎम्बॆरुमाऩै  
+**ऎत्तादार्** = (इवर्गळ्) तुदिक्क माट्टादवर्गळा यिरा निऩ्ऱार्गळ्,  
+**आदलाल्** = आगैयिऩाले  
+**इऩ्ऱु** = इप्पोदु  
+**ईऩवरे** = (इवर्गळ्) नीसर्गळे यावर्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+इप्पडिप्पट्ट परम्बॊरुळै ऎल्लारुम् पणिन्दु उय्वुबॆऱलामायिरुक्क, पलबल पाविगळ् विवेगमऱ्‌ऱु विमुगरा यॊऴिगिऩ्ऱऩरेयॆऩ्ऱु तिरुवुळ्ळम् नॊन्दु पॆसुम् पासुरम् इदु। “तऱ्‌कच् चमणरुम् साक्कियप् पेय्गळुम् ताऴ्सडैयोऩ् सॊल्गऱ्‌ऱ सोम्बरुम्“ ऎऩ्गिऱबडिये उळ्ळ मदान्द रस्तर्ळ् पाऴे पोऩार्गळे! ऎऩ्ऱु वयिऱॆरिगिऱार्। समणर् अऱियार् – “स्यादस्ति स्यान्नास्ति“ इत्यादियाऩ सप्तबङ्गियै अङ्गीगरित्तुक्कॊण्डु समस्त जगत्तुम् सत्तुमाय् असत्तुमाय् एगमुमाय् अनेगमुमाय्क्कॊण्डु अनेगान्दमायिरुक्कुमॆऩ्ऱु ऒऩ्ऱोडॊऩ्ऱु पॊरुन्दामल् तोऱ्‌ऱिऩदैच् चॊल्लुगिऱ जैनर् अविवेगिगळा यॊऴिन्दऩर्। पवुत्तर् अयर्त्तार् – ज्ञादा, ज्ञेयम् ऎऩ्गिऱ पदार्त् तङ्गळॆल्लाम् क्षणिगमॆऩ्ऱुम् स्तिरऩायिरुप्पाऩॊरु आत्मा इल्लैयॆऩ्ऱुम्, क्षणिगज्ञानसन्द्तिये आत्मावॆऩ्ऱुम् पेय्क्कत्तुक् कत्तुगिऱ पौत्तर्गळ् पिरमाणगदियै मऱन् दॊऴिन्दऩर्। सिवप्पट्टार् सिऱियार् – पडैक्कप्पडुम् पॊरुळ्गळिल् ऒरुवऩाय् अनीच्वरऩाऩ रुत्रऩैप् परदॆय्वमाग उबबादिक्किऱ सैव मद निष्टर्गळ् नीसरागि यॊऴिन्दऩर्। इप्पडि तऩित्तऩिये पिरित्तुच् चॊल्लुवाऩेऩ्? इवर्गळॆल्लारुम् तिरुमालै एत्तमाट्टाद पाविगळादलाल् अऩैवरुमे नीसर् ऎऩ्ऱु कॊळ्ळवेणु मॆऩ्गिऱार् पिऩ्ऩडिगळिल्। “आऩ्विडैयेऴऩ् ऱडर्त्ताऱ्‌कु आळाऩारल्लादार्, माऩिडवरल्लरॆऩ्ऱु ऎऩ् मऩत्ते वैत्तेऩे“ ऎऩ्बदॆ माञाऩिगळिऩ् सित्तान्द मादलाल् श्रीमन्नारायणऩिडत्तिल् विमुगरा यॊऴिन्दवर्गळॆल्लारुम् मण्णिऩ् पारमे ऎऩ्ऱायिऱ्‌ऱु। वॆऱियाय-वॆऱियावदु परिमळम्; ऎम्बॆरुमाऩै उबनिषत्तिल् “सर्वगन्द:” ऎऩ्ऱु सॊल्लियिरुप्पदऩाल् परिमळवे वडिवॆडुत्तव ऩॆऩ्गिऱदु।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+After [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) mentioned “*nIyE aRi*” in the previous pAsuram, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) asked him “In this expansive world is there no one who knows about this?”. AzhwAr responds saying “in this world which is full of ignorant jainas, the confused baudhdhas and the lowly Saivas, all of whom either do not accept vEdhas or give wrong interpretation to vEdhas, who would know you truly?”. If one were to ask “There could be people similar to the mudhal AzhwArs (the first three AzhwArs) who are totally devoted to emperumAn; why then is AzhwAr saying that there is none?”, the answer would be that AzhwAr, while knowing that there would be a few such people, is disgusted that the world is full of these ignorant, confused and lowly people only. Thus there is no incongruity in saying that there is none.
+
+Let us go through the pAsuram and its meanings:
+
+*aRiyAr samaNar ayarththAr bavuththar*  
+*siRiyAr sivappattAr seppil veRiyAya*  
+*mAyavanai mAlavanai mAdhavanai EththAdhAr*  
+*InavarE AdhalAl inRu*
+
+****Word for Word Meanings****
+
+samaNar – jainas \[Jains\]  
+aRiyAr – do not know the truth \[that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is supreme lord\]  
+bavuththar – baudhdhas \[Budhdhists\]  
+ayarththAr – are confused  
+sivappattAr – Saivas \[devotees of Siva\]  
+siRiyAr – are very lowly  
+seppil – if (their characteristics are to be) spoken of  
+veRi Aya – one who is the epitome of fragrance  
+mAyavanai – one who has amazing characteristics and activities  
+mAlavanai – one who is very affectionate (towards his followers)  
+mAdhavanai – one who is the consort of SrI mahAlakshmi  
+EththAdhAr – (these people, mentioned above) will not worship  
+AdhalAl – thus  
+inRu – for the present  
+InavarE – they are lowly
+
+****vyAkyAnam****
+
+**aRiyAr samaNar** – jainas are those who say of entities “*syAdhasthi, syAdhnAsthi, syAdhasthi cha nAsthi cha, syAdhasthIthi vakthavyam, syAdhnAsthIthi vakthavyam, syAdhasthi cha nAsthi chEthi vakthavyam, sarvadhA vakthavyam cha* ” – 1. It (entity) may exist. 2. It may not exist. 3. It may or may not exist. 4. It may be said that it may be present. 5. It may be said that it may not be present. 6. It may be said that it may or may not be present. 7. It can be said in any way. Thus the jainas who talk with seven possibilities about an entity do not truly know an entity. Aren’t the jainas the type of people who would say that a pot exists looking at it and would say that it does not exist \[once it is removed from its place\] and would say that anything can be said about anything.
+
+**aRiyAr samaNar** – is it required to say that jainas do not know anything when they talk in contradictory terms similar to a son saying that his mother is sterile \[childless\]? It is pertinent here to recall SrI parASara bhattar’s SrI rangarAja sthavam SlOkam “*angIkruthya thu sapthabangi kusruthim syAdhasthi nAsathyAthmikAm viSvam thadh vibhavam jagajjinamathE naikAnthamAchakshathE* I *binnAbinnam idham thathA jagadhushE vandhyA mamAmbhEdhivathnUththabrahmavidhE raha: paramidham rangEndhra! thE chakshathAm* ” (Oh SrI ranganAtha! In the philosophy of jainas, who follow the wrong path which says that an entity may exist or may not exist, they say that all the worlds which are your wealth are of many types. Let those jainas instruct this most secretive message to the *bhEdhAbhEdhi vAdhis* (those who say that entities are different as well as not different) who are the modern *brahmagyAnis* (know very well about [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) (this is a backhanded compliment)) who say that this world is same and different, similar to saying that my mother is sterile).
+
+**ayarththAr bavuththar** – baudhdhas are also without knowledge. This is because they do not accept AthmA who is the knower. They consider knowledge also as transient. Is there any possibility for such people to know about *Isvaran* ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/))?
+
+**sivappattAr siRiyAr** – those who are engaged with Siva are lowly in their knowledge. These people (followers of Siva) accepted *pramANam* (authentic texts such as vEdhas) in a peculiar way. Unlike the jainas and baudhdhas, they accepted the vEdhas. But since they also accepted Agamas, which are confusing texts, as authentic, they do not know the supreme entity who is manifested by the authentic texts. While all the vEdhas affirm that supreme being is the determining cause as well as the materialistic cause for creation, the Saivas say that he is only the determining cause. Even while establishing as to who is the supreme being, they considered a human instead of nArAyaNa. While the King of Kings is available, they went for a mendicant; while the one with lotus eyes is available, they went in for one with disfigured eyes. Hence these people are with lowly knowledge only.
+
+**seppil** – if one were to talk about them…. Even talking about them who are lowly is disgusting. For the devotees of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), talking about these people who will make even the purely good people to become angry with their words and deeds, is a difficult task. However, if one were to talk about them in order to let the others know the truth……
+
+**veRi Aya** – “*sarvagandha:*” (one who has all the fragrance) – emperumAn is the epitome of fragrance as praised by vEdhas. This implies his unparalleled enjoyability (having the best quality among those qualities which are fit to be enjoyed).
+
+Even flowers have sweet fragrance. What is the eminence in [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) having this quality?
+
+**mAyavanai** – one who has amazing activities. One who has basic nature, qualities and wealth which create a feeling of wondrousness. Since he controls *prakruthi* which is called as mAya due to its wondrous qualities, emperumAn is called as *mAyavan*. It is pertinent to recall the vEdha saying “*mAyAm thu prakruthim vidhyAnmAyinam thu mahESvaram*” (know that prakruthi is mAyA and emperumAn is mAyi).
+
+Even though he is one with amazing activities, is he without empathy?
+
+**mAlavanai** – one who is the epitome of affection towards his followers.
+
+**mAdhavanai** – on top of all these, one who is the consort of [SrI mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/). She is the university where he learnt how to be affectionate towards followers.
+
+**EththAdhAr** – these people (earlier mentioned jainas, baudhdhas, Saivas) do not worship.
+
+**AdhalAl InavarE inRu** – Since they did not worship \[the supreme being\] they remain as lowly people.
+
+**(veRiyAya ….. EththAdhAr InavarE)** – are those, who do not worship the unique enjoyable entity, great?
+
+**(mAyavanai EththAdhAr InavarE)** – Are those, who do not praise the amazing entity, great in knowledge?
+
+**(mAlavanai EththAdhAr InavarE)** – Do those, who do not praise the epitome of affection, have a good heart?
+
+**(mAdhavanai EththAdhAr InavarE)** – Is it required to call those who do not praise even after seeing the wealth of SrI mahAlakshmi, who is the epitome of mercy, as lowly?
+
+**inRu InavarE** – Since they are qualified to become elevated as devotees of supreme being at some point of time in the future, [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says that they are lowly, as of now.
+
+We will move on to the 7^(th) pAsuram next.
 </details>
 </details>
 
@@ -373,6 +1007,75 @@ and you are not without me:
 
 आळ्वाररु हेळुत्तारॆ- सामी सर्वेश्वरनाद नारायणने, निन्न कृपॆगॆ पात्रनागतक्कवनु नाने. अदु इन्देये आगलि, नाळॆयो आगलि, मुन्दॆ ऎन्देयो आगलॊल्लदेकॆ? निश्चयवागियू, निनगॆ तिळिदिरुव हागॆ, निन्न हॊरतु ननगॆ बेरॆ आश्रयविल्ल. निन्नन्ने नानु ऎडॆबिडदन्तॆ आश्रयिसिद्देनॆ. नीनू हागॆये नन्नन्नु निन्न रक्षणॆगॆ ऒळपडिसिकॊळ्ळलेबेकु.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**नारणऩे** = नारायणऩे!,  
+**इऩ्ऱु आग** = इऩ्ऱैक्कागवुमाम्;  
+**नाळैये आग** = नाळैक्कागवुमाम्;  
+**इऩि सिऱिदु निऩ्ऱु आग** = इऩ्ऩम् सिऱिदु कालम् कऴिन्दागवुमाम् (ऎऩ्ऱैक्काऩालुम्)  
+**निऩ् अरुळ्** = उऩ्ऩुडैय किरुबै  
+**ऎऩ् पालदे** = ऎऩ्ऩैये विषयमाग वुडैयदागुम्;  
+**नऩ्ऱु आग** = निच्चयमाग  
+**नाऩ् उऩ्ऩै अऩ्ऱि इलेऩ् कण्डाय्** = नाऩ् उऩ्ऩै यॊऴियप् पुगलिल्लादवऩ् काण्;  
+**नी** = नीयुम्  
+**ऎऩ्ऩै अऩ्ऱि इलै** = ऎऩ्ऩैयॊऴिय वेऱॊरु रक्ष्यऩै उडैयै यल्लैगाण्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+आऴ्वीर्! मदान्दरस्तर्गळै यॆल्लाम् ईऩवरेयॆऩ्ऱु इऴित्तुच् चॊऩ्ऩीर्, उमक्कुण्डाऩ एऱ्‌ऱम् यादु? ऎऩ्ऱु ऎम्बॆरुमाऩ् केट्क, ऎऩ्ऩुडैय एऱ्‌ऱम् उऩक्कुत् तॆरियादो पिराऩे! “उऩ्ऩैयॊऴिय ऎऩक्कुच् चॆल्लादु, ऎऩ्ऩैयॊऴिय उऩक्कुच् चॆल्लादु“ ऎऩ्ऩुम्बडियाऩ उऱवै युणर्न्दु सर्वगालमुम् उऩ्ऩुडैय तिरुवरुळुक्कुप् परिबूर्ण पात्रमायिरुक्कप्पॆऱ्‌ऱ वॆऩ्ऩुडैय एऱ्‌ऱम् अऱियायो? ऎऩ्गिऱार् पोलुम्। पॆरुमाऩे! उऩ्ऩुडैय तिरुवरुळ् ऎऩ्मेल् एऱिप्पाय वेण्डियदेयऩ्ऱि वेऱॊरुवयुम् विषयमाग वुडैयदऩ्ऱु, उऩ्ऩुडैय अरुळुक्कु नाऩे इलक्कु, ऎऩ्ऩुडैय वेण्डुगोळुक्कु उऩ्ऩरुळे इलक्कु। इऩ्ऱैक्को नाळैक्को, अऩ्ऱि इऩ्ऩमुम् सिलगालम् कडन्दबिऩ्बो ऎऩ्ऱैक्काऩालुम् उऩ्ऩरुळ् ऎऩ्मेल् एऱिप्पाय्न्दे तीरक्कडवदु ऎऩ्गिऱ अत्यवसायऩ् ऎऩक्कुत् तिडमागवुळ्ळदु। इङ्ङऩे नाऩ् सॊल्लुवदऱ्‌कु यादुगारणमॆऩ्गिऱायो? सॊल्लुगेऩ् केळाय्, नाऩ् उऩ्ऩैयऩ्ऱियिलेऩ् नी यॆऩ्ऩै यऩ्ऱियिले – “नम्मुडैय अरुळै यारिडत्तु उबयोगिक्कलाम्!“ ऎऩ्ऱु नी तयनीयरैत् तेडियिरानिऩ्ऱाय्, “नमक्कु ऎम्बॆरुमाऩ् अरुळ्बुरिवाऩो? ऎऩ्ऱु नाऩ् उऩ् तयैयैत् तेडियिरानिऩ्ऱेऩ्, उऩ्ऩैयॊऴिय ऎऩक्कुप् पुगलिल्लै, ऎऩ्ऩैयॊऴिय उऩक्कुप् पुगलिले। आगवे, निऩ्ऩरुळ् ऎऩ्बालदे। “तदहम् जीहब:” ऎऩ्ऱ स्तोत्र्रत्न च्लोगम् इव्विडत्तिऱ्‌कुच् चार्बाग अनुसन्दिक्क वुरियदु। “ निगरिऩ्ऱि निऩ्ऱ ऎऩ्ऩीसदैक्कु निऩ्ऩरुळिऩ्गणऩ्ऱिप् पुगलॊऩ्ऱुमिल्लै अरुट्कुमह्दे पुगल्” ऎऩ्ऱ अमुदऩार् पासुरमुम् काण्ग। पिऩ्ऩडिगट्कु वेऱॊरु वगैयागवुम् पॊरुळ् कॊळ्ळलाम्; नारायणऩे! उऩ्ऩै निरूबिक्कवेण्डिल् ऎऩ्ऩैयिट्टु निरूबिक्कवेण्डुम्, ऎऩ्ऩै निरुबिक्क वेण्डुम्, ऎऩ्ऩै निरूबिक्कवेण्डिल् उऩ्ऩैयिट्टु निरूबिक्कवेण्डुम्, (अदावदु) “नारायणऩ्“ ऎऩ्ऱाल् नारङ्गळुक्कु अयनम् ऎऩ्ऱबडि, नारबदार्त्तङ्गळिल् ताम् सेर्न्दवरागैयाले तम्मैयिट्टु नारायणऩै निरूबिक्क वेण्डियदागिऱदु। तम्मै निरूबिक्कवेण्डुमाऩाल् पगवच् चेषत्वत्तैयिट्टे अडियाऩॆऩ्ऱु निरूबिक्कवेण्डियिरुप्पदाल् नारायणऩैयिट्टुत् तम्मै निरूबिक्क वेण्डियदागिऱदु। सेषसेषिगळुडैय निरूबणम् परस्पर साबेक्षमागवे यिरुक्कुमऩ्ऱो। आगवे, सेषियाऩ उऩ्ऩैयॊऴिय ऎऩक्कु सत्तैयिल्लै, सेषबूदऩाऩ ऎऩ्ऩैयॊऴिय उऩक्कु सत्तैयिल्लै ऎऩ्ऱदायिऱ्‌ऱु ऎऩ्ऱु कॊळ्ळलाम्।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) becomes elated in this pAsuram saying “Oh [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)! It is certain that I would receive your grace. Let the others do whatever they want”.
+
+Let us go through the pAsuram and its meanings:
+
+*inRAga nALaiyEyAga inichchiRidhu*  
+*ninRAga ninnaruL enpAladhE nanRAga*  
+*nAnunnai anRi ilEn kANdAy nAraNanE*  
+*nI ennai anRi ilai*
+
+****Word for Word Meanings****
+
+nAraNanE – Oh nArAyaNa!  
+inRu Aga – it could be today  
+nALaiyE Aga – it could be tomorrow  
+ini siRidhu ninRAga – it could be after sometime
+
+(Whenever it is)  
+nin aruL – your grace  
+en pAladhE – will fall on me  
+nanRu Aga – it is certain  
+nAn unnai anRi ilEn kaNdAy – you would see that I have no refuge other than you  
+nI – you too  
+ennai anRi ilai – do not have one to take care of, other than me
+
+****vyAkyAnam****
+
+**inRAga nALaiyEyAga inichchiRidhu ninRAga ninnaruL en pAladhE** – whether it is today or tomorrow or after some more time, your flood of mercy is going to come down on me. It could get delayed a bit, but it is certain that your grace will fall on me.
+
+What is the reason for saying this?
+
+**nanRAga nAn unnai anRi ilEn kaNdAy** – it is a fact that I do not have a refuge other than you. Alternatively, *nanRAga nAn* could also mean “I, who am doing well” which would mean that I have the benefit of having only you as my means. Only if I have you and another entity as means could you avoid me saying that “this is karmayOgam, this is gyAna yOgam”, just as naLa (a king in ikshvAgu dynasty) told his wife dhamayanthi “*Esha panthA vidharpAnAm Esha yAdhi hi kOsalAn* ” (this is the route to reach vidharba and this is the route to reach kOsala).
+
+When [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) asked [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) “Is there any proof that I am the means”, AzhwAr says…
+
+**nArananE** – your divine name itself is the proof that you are the means as well as the end result for the jIvas, the collection of nAras \[nara means that which is not destroyed, nAra refers to a collection of such entities\]. The meaning for the word nArAyaNa is taken from the verse “*nAraSabdhEna jIvAnAm samUha: prOchyathE budhai* I *gathirAlambanam thasya thEna nArAyaNa: smrutha:* II” (the word nAra indicates a collection of jIvas (sentient entities) Since he is their means as well as their goal, he is referred to as nArAyaNa )
+
+**nAn unnai anRi ilEn kaNdAy nAraNanE** – just as it is said of SrI rAma “*vyasanEshu manushyANAm bhruSam bhavathi dhu:kkitha:*” (when people suffer, SrI rAma suffers more than they do ), I do not have anyone as my lord other than you, who are unable to tolerate the sorrow that I suffer from. [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) asks him “Is there any compulsion on my part to grace you since you do not have any refuge?”. [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) responds…
+
+**nAraNanE nI ennai anRi ilai** – you, who are the owner, cannot attain completeness unless you accept me, your property. The magnanimous person will attain completeness only if he attains a mendicant. In the same way, you will attain completeness only if you accept me who has shortcomings.
+
+**nAraNanE** – your characteristic of *nArAyaNathvam* (being nArAyana) will show life only if you shower your mercy on me. Thus, my saying that your grace will fall on me, today or tomorrow or after sometime, is totally true. It is pertinent to recall the verse of [SrI ALavandhAr](http://acharyas.koyil.org/index.php/alavandhar/) in [sthOthra rathnam 51](https://divyaprabandham.koyil.org/index.php/2017/02/sthothra-rathnam-51/) “*thadhaham thvadhruthE na nAthavAn madhruthE thvam dhayanIyavAn na cha* I *vidhi nirmitham Ethadh anvayam bhagavan pAlaya mA sma jIhapa:* II” (thus, I do not have anyone other than you as my lord. You too do not have anyone other than me to shower your grace. This relationship has been created purely by your mercy. Oh the omniscient! Please protect, do not give up).
+</details>
 </details>
 
 ## ०८ इलैतुणै मऱ्ऱॆन्
@@ -423,6 +1126,97 @@ destroying the pride of Lanka:
 “ईशनै वॆन्ऱु..........” – विश्वामित्रऋषियु रामलक्ष्मणरन्नु मिथिलानगरक्कॆ करॆदॊय्दनु. आग सीतास्वयंवरक्कॆ एर्पाडागित्तु. जनकमहाराजन धनुश्शालॆयल्लिद्द शिवधनुस्सन्नु श्रीरामनिगॆ तोरिसलायितु. अदक्कॆ हॆदॆयेरिसुवुदक्कागि बग्गिसिदाग अदु ऎरडु तुण्डागि बित्तु. शिवधनुस्सिगॆ हॆदॆयेरिसिदवरिगॆ तन्न मगळाद सीतॆयन्नु कॊट्टु मदुवॆमाडुवुदागि जनकनु प्रतिज्ञॆमाडिद्दनु. अदरन्तॆ श्रीरामनिगॆ सीतॆयॊडनॆ मदुवॆयायितु.
 
 आळ्वाररु हेळुत्तारॆ- नन्न मनस्से, पराक्रमदल्लि शिवनन्नु मीरिसिदवनू, अजेयवॆनिसिद शिवधनुस्सन्ने मुरिदवनू, भूवन मोहन सुन्दरनू, अप्रतिमकोदण्डवन्नु हिडिदवनू, रावणनन्नू, अवन लङ्कॆयन्नू तन्न बिल्लिनिन्द ध्वंसमाडिदवनू आद स्वामिगॆ बेरॆ यारू साटियिल्ल. अवनन्ने दृढवागि आश्रयिसु.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**ऎऩ् नॆञ्जै** = ऎऩदु मऩमे!  
+**ईसऩै वॆऩ्ऱ** = रुत्रऩै जयित्त  
+**सिलैगॊण्ड** = विल्लै (परसुरामऩिडत्तिल् निऩ्ऱुम्) वाङ्गिक् कॊण्ड  
+**सॆम् कण् माल्** = पुण्डरी काक्षऩागिय तऩ्ऩै  
+**सेरा** = पणिन्दु उय्वु पॆऱ माट्टा तॊऴिन्द  
+**कुलै कॊण्ड ईरैन् दलैयाऩ्** = कॊत्तुप्पोले नॆरुङ्गिक् किडन्द पत्तुत् तलैगळै युडैयवऩाऩ इरावणऩुडैय  
+**इलङ्गैयै** = लङ्गाबुरियै  
+**ईडु अऴित्त** = सीर् कॆडुत्त  
+**कूर् अम्बऩ् अल्लाल्** = कूर्मैदाङ्गिय अम्बुगळैयुडैयवऩाऩ इरामबिराऩैत् तविर्त्तु  
+**कुऱै** = विरुम्बत् तगुन्द  
+**मऱ्‌ऱ तुणै** = वेऱॊरु तुणैवऩ्  
+**इलै** = नमक्कु इल्लै।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+विरोदि निरसनमे इयऱ्‌कैयागवुळ्ळ ऎम्बॆरुमाऩैत् तविर्त्तु वेऱॊरुवरुम् तुणैयागवल्लारिल्लैयॆऩ्ऱु तम् तिरुवुळ्ळत्तुक्कु उबदेसिक्किऱारिदिल्। ईसऩैवॆऩ्ऱ सिलैगॊण्ड सॆङ्गण्माल् – ऒरु समयत्तिल् श्री महाविष्णु रुत्रऩै ऒरु सिलैयाल् वॆऩ्ऱाऩ्, अन्द विल् परसुरामऩिडत्तिल् वन्दु सेर्न्दिरुन्ददु; अदऩै श्रीरामवदारत्तिल् मिदिलैयिल् निऩ्ऱु मीण्डॆऴुन्दरुळुम्बोदु अप्परसुरामऩिडत्तिऱ्‌ कॊण्डाऩ्, (इव्वरलाऱ्‌ऱै विरित्तुरैप्पोम्) मुऩ्ऩॊरु कालत्तिल् तेवसिल्बियाऩ विच्वगर्माविऩाल् निरुमिक्कप्पट्ट सिऱन्द इरण्डु विऱ्‌कळुम् ऒऩ्ऱैच् चिवबिराऩुम् मऱ्‌ऱॊऩ्ऱैत् तिरुमालुम् ऎडुत्तुक् कॊण्डार्गळ्। पिऩ्बु ऒरु कालत्तिल् अव्विऱ्‌कळुळ् सिऱन्ददु इऩ्ऩदॆऩ्बदै अऱिय विरुम्बिय तेवर्गळिऩ् वेण्डुगोळाल् पिरमऩ् अरऩुक्कुम् अरिक्कुम् पोरै मूट्टिविड, अङ्ङऩमे अवर्गळ् अव्विऱ्‌कळैक्कॊण्डु पोर्बुरिगैयिल् सिवबिराऩदु विल् सिऱिदु मुऱिबट्टदु, अव्वाऱु इऱ्‌ऱविल्लैच् चिवबिराऩ् जनगगुलत्तुत् तेवरादऩॆऩ्ऩुम् अरसऩिडम् कॊडुत्तिड, अदु वंस परम्बरैयाम् जनगमहाराजऩळवुम् वन्ददु, इदु निऱ्‌क, इऱाद वलिय विल्लै विष्णु रिसीगमुऩिवऩिडम् कॊडुत्तुच्चॆल्ल, अदु अवऩ् कुमारऩाऩ जमदक्नियिऩिडत्तुम् अवऩ् कुमारऩाऩ परसुरामऩिडत्तुम् परम्बरैयाय् वन्ददु। मुऱ्‌कूऱिय सिवदनुस्सै सीदैक्कुक् कन्यासुल्गमाग जनगऩ् वैत्तिरुन्दाऩ्, इरामबिराऩ् अन्द विल्लै मुऱित्तुत् तऩ् पेराऱ्‌ऱलै विळङ्गच्चॆय्दु पिराट्टियै मणन्दुगॊण्डु मिदिलाबुरियिऩिऩ्ऱुम् पुऱप्पट्टु अयोत्तिक्कु वरुम्बोदु वऴियिडैये सॆरुक्किवन्द परसुरामऩदु कैयिलिरुन्द विष्णुदनुस्सै वाङ्गि ऎळिदिल् वळैत्तु नाणेऱ्‌ऱिक् कणैदॊडुत्तु “इव्वम्बुक्कु इलक्कुऎऩ्?“ ऎऩ्ऱु विऩाव, परसुरामऩ् अदऱ्‌कु इलक्कागत् तऩत्तु तबोबलम् मुऴुवदैयुङ् गॊडुक्क, अवऩ् क्षत्रियै वंसत्तैक् करुवऱुत्तवऩायिरुन्दालुम् वेदवित्तुम् तवविरदम् पूण्डवऩुमायिरुत्तल् पऱ्‌ऱि अवऩैक् कॊल्लामल् अवऩदु तवत्तैक् कवर्न्द मात्तिरत्तोडु श्रीरामऩ् विट्टरुळिऩऩ् ऎऩ्ऱ वरलाऱुगळ् इदिहासप्रसित्तम्। आगवे, इप्पाट्टिल् “ईसऩै वॆऩ्ऱ सिलै“ ऎऩ्ऱदु परसुरामऩ् कैयिलिरुन्द विष्णुदनुस्सै। अदऩैक् कॊण्ड सॆङ्गण्माल् – श्रीरामबिराऩ्। अप्पडिप्पट्ट तऩ्ऩै यडिबणिन्दु वाऴमाट्टाद इरावणऩैक् कुडुम्बत्तोडु कॊऩ्ऱॊऴित्त ऎम्बॆरुमाऩैत् तविर्त्तु नमक्कुत् तुणैयागवल्लार् आरुमिल्लै ऎऩ्ऱारायिऱ्‌ऱु। “ईसऩैवॆऩ्ऱ“ ऎऩ्ऱ अडैमॊऴियैच् चिलैक्कु आक्कामल् सॆङ्गण्मालुक्कु आक्कि, पाणासुरयुत्तम् मुदलियवऱ्‌ऱिल् रुत्रऩै जयित्त सॆङ्गण्माल् ऎऩ्ऩवुमाम्। इप्पाट्टिल् “कूरम्बऩल्लाल्“ ऎऩ्ऱविडत्तुप् पॆरिय वाच्चाऩ्बिळ्ळै वियाक्कियाऩत्तिल् – “ऎम्बॆरुमाऩार् श्रीबादत्तै आच्रयित्तवर्गळ् असेदनमाऩ क्रिया कलाबत्तिऩुडैय कूर्मैयै विच्वसित्तिरुप्पर्गळ्, इवर्गळ् सक्रवर्त्तित्तिरु मगऩ् अम्बिऩ् कूर्मैयैत् तञ्जमाग निऩैत्तिरुप्पर्गळ्“ ऎऩ्ऱु अच्चुप्पिरदिगळिऱ्‌ काणप्पडुम् वाक्कियम् पिऴै। ओलै श्री कॊसङ्गळै आराय्न्ददिल् “ऎम्बॆरुमाऩार् श्रीबात्तदै आच्रयित्तवर्गळ् असेदनमाऩ क्रिया कलाबत्तिऩुडैय कूर्मैयै विच्वसित्तिरर्गळ्, सक्रवर्त्तित् तिरुमगऩ् अम्बिऩ् कूर्मैये यायिऱ्‌ऱुत् तञ्जमाग निऩैत्तिरुप्पदु।“ ऎऩ्ऱु कागिऱदु। इदुवे पॊरुत्तमुडैत्तु। श्री वैष्णवर्गळ् पॆऱ्‌ऱुक्कु ऎम्बॆरुमाऩ् कैबार्त्तिरुक्कु मत्तऩैयॊऴिय मूक्कैप्पिडित्तल् मुदलिय सादनानुष्टानङ्गळिऩाल् पेऱुबॆऱ निऩैयार्गळॆऩ्गै।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) was asked “There are some ignorant people who will eat only if there is smoke (in the kitchen) – meaning that they will eat only if something is cooked in their homes. Otherwise they will go hungry. In the same way could you say *nAn unnai anRi ilEn kaNdAy nAraNanE?* Could you not carry out your task through someone else?”. AzhwAr says that there is none who is a protector other than [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/). AzhwAr tells his heart that the others (who are supposed to be protectors) are not only incapable of protecting, they will also pose hurdles in the path of emperumAn when he protects us.
+
+Let us go through the pAsuram and its meanings:
+
+*ilai thuNai maRRen nenjE Isanai venRa*  
+*silai koNda sengaNmAl sErA kulai koNda*  
+*IraindhalaiyAn ilangaiyai Idazhiththa*  
+*kUrambanallAl kuRai*
+
+****Word for Word Meanings****
+
+en nenjE – Oh my heart!  
+Isanai venRa – one who defeated rudhra  
+silai koNda – one who donned the bow  
+sem kaN mAl – [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who has lotus like eyes  
+sErA – one who did not bow down and get redeemed, but got annihilated  
+kulai koNda Iraindhu thalaiyAn – rAvaNa who had ten heads close together as if in a cluster  
+ilangaiyai – lankA  
+Idu azhiththa – one who annihilated  
+kUr amban allAl – other than (that) SrI rAma who has sharp arrows  
+kuRai – during the times when (we) have difficulties  
+maRRu thuNai – support other than him  
+ilai – we do not have
+
+****vyAkyAnam****
+
+**ilai thuNai maRRu** – it is not important to know that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is our protector. It is more important to know that others are not protectors. Wouldn’t *vaiNavathvam* (quality of being a follower of vishNu) be attained if people do not worship other deities, forgetting the divine feet of SrIman nArAyaNa? Did not piLLai lOkAchAryar (one of the preceptors of our sampradhAyam) say in his *mumukshuppadi* treatise “*adhilum anya sEshathvam kazhigaiyE pradhAnam*” (giving up being a servitor to other deities is primary) in line with this!
+
+**en nenjE** – Oh my heart who is favourable to listen to my discourse on this!
+
+**en nenjE** – aren’t you different from other hearts which follow the saying “*chanchalam hi mana:*” (heart is fickle minded)!
+
+What is the reason for saying that there is no other protector? This is because only SrIman nArAyaNa is the supreme deity. When asked “others such as rudhra et al are also said to be supreme entities. Why then are you emphasising that only nArAyaNa is supreme?”. [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says derisively in the next verse as to how rudhra et al were called as supreme.
+
+**Isanai venRa silai koNda sengaNmAl** – the lord of all with lotus-like eyes, who dons the bow which defeated rudhra. This incident has been described in SrI rAmAyaNam bAla kANdam by paraSurAma to SrI rAma (paraSurAma tells SrI rAma that the two bows (one belonging to Siva and the other to vishNu), belonging to the dhEvalOkam (outer world), famous throughout the world, great, firm, strong and eminent, were created by viSvakarma, the celestial carpenter. One was given to rudhra during the war with the three towns (*thiripuram, thripura*) and it was that bow which later was broken by SrI rAma at the court of King janaka. The other bow, which cannot be approached by anyone, was given by the great ones among the celestial entities to vishNu. After the war on the three towns, the dhEvas wanted to know who among vishNu and rudhra had greater ability. Hence vishNu and rudhra engaged in a fight. During the fight (with the two eminent bows) when vishNu made a menacing sound (*hUnkAra*) Siva’s bow cracked a bit and Siva too became unconscious, standing like a pillar. The rishis and celestial entities, seeing the cracking of Siva’s bow, realised the greatness of vishNu).
+
+**Isanai venRa silai** – the bow which defeated Siva who had the vain feeling that he is ISvara (one who controls everything). We can also construe this as *sengaNmAl* who defeated rudhra.
+
+**silai koNda** – all that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) did was to don the bow. The victorious act was carried out by the bow itself.
+
+**sem kaN mAl** – supreme being who has reddish eyes, which manifest his ability to control everything. The supreme being was hailed as *puNdarIkAkshan* based on the saying of vEdhas “*kapyAsam puNdarIkam Evam akshiNI*” (the two lotus-like eyes which were blossomed by sun).
+
+**sem kaN mAl** – we can also construe this as SrI rAma who has reddish eyes, showing affection for his followers. Wasn’t SrI rAma hailed as *rAmO rAjIvalOchana:* and *rAma: kamalapathrAksha*:, denoting his lotus-like eyes! The words *sem kaN* would denote both wealth and affection. The word *mAl* would mean one who is great as well as one who is affectionate.
+
+**Ilai thuNai maRRen nenjE Isanai venRa silai koNda sengaNmAl** – Is it not apt to enquire whether the one who is victorious is the protector or the one who was defeated!
+
+**sengaNmAl sErA** – rAvaNa said that he would rather fall back even if he is split into two than falling at the feet of rAma, as that is his nature. This is brought out by in the SlOkam 36-11 of SrI rAmAyaNam yudhdha kANdam “*dhvidhA bhajyEyamapyEvam na namEyanthu kasyachith* I *Esha mE sahajO dhOsha: svabhAvO dhurathikrama:* II”
+
+**sengaNmAl sErA** – how is that an entity can remain without tilting his head at the divine feet of one even after seeing his lotus like eyes?
+
+**Isanai venRa….. sengaNmAl sErA** – do we need to talk about unfavourable entities \[such as rAvaNa\] stringing arrow in offence when favourable entities \[such as rudhra\], under the influence of *thAmasa* *guNa* (ignorant state) string an arrow in offence?
+
+Who is that entity who is so incongruent with [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)?
+
+**kulai koNda IraindhalaiyAn** – rAvaNa who has ten heads, like a bunch.
+
+**IraindhalaiyAn ilangaiyai Idazhiththa** – lankA was protected by rAvaNa with all his might, as said in “*lankAm rAvaNa pAlithAm*” (lankA protected by rAvaNa. SrI rAma destabilised such lankA).
+
+**kUrambanallAl kuRai illai thuNai** – there is none like SrI rAma, who has sharp arrows, as support for us to rid us of our difficulties. chEthana (sentient) entities such as rudhra et al or achEthana (insentient) entities such as beads cannot protect us. Only the sharp arrows of chakravarthy thirumagan (son of emperor dhaSaratha) will be a refuge for us, similar to how they were for sIthAppirAtti.
+
+We will take up the 9^(th) pAsuram next.
 </details>
 </details>
 
@@ -478,6 +1272,75 @@ fall from the palm of dark-necked Shiva:
 आळ्वाररु हेळुत्तारॆ- सर्वेश्वरनु त्रिविक्रमनागि बॆळॆदाग अवन ऒन्दु तिरुवडियु मेलण ऎल्ला लोकगळन्नू आवरिसिकॊण्डु, ब्रह्मलोकवन्नू मुट्टितष्टॆ. आ कोमलवाद तिरुवडियन्नु ब्रह्मनु तन्न कमण्डलु नीरिनिन्द तॊळिदु पूजिसिदनु. आ पादोदकवु शिवन मुडियन्नु सेरितु. शिवनु अदन्नु शिरसा धरिसिदनु. 
 
 “कऱैकॊण्ड कण्डत्तान्” – ऎन्दरॆ, विषद गुरुतन्न कण्ठदल्लि उळ्ळवनु – शिव.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**नाऩ्मुगऩ्** = पिरमदेवऩ्  
+**कुऱै कॊण्डु** = नैच्या नुसन्दाऩम् सॆय्दुगॊण्डु  
+**कुण्डिगै नीर्** = कमण्डल तीर्त्तत्तै  
+**पॆय्दु** = वार्त्तु  
+**मऱै कॊण्ड** = वेदङ्गळिलुळ्ळ  
+**मन्दिरत्ताल्** = पुरुषसूक्तम् मुदलिय मन्द्रङ्गळिऩाल्  
+**वाऴ्त्ति** = मङ्गळासासनम् पण्णि  
+**आङ्गु** = (ऎम्बॆरुमाऩ् उलगळन्दरुळिऩ) अक्कालत्तिल्  
+**अण्डत्ताऩ् से अडियै** = अन्द सर्वेच्वरऩुडैय तिरुवडिगळै  
+**कऱै कॊण्ड कण्डत्ताऩ् सॆऩ्ऩि मेल् एऱ** = विषगण्डऩाऩ रुत्रऩुडैय तलैयिल् (श्रीबाद तीर्त्तम्) विऴुम्डियाग  
+**कऴुविऩाऩ्** = विळक्किऩाऩ्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+कीऴ्प्पाट्टिल् “इलङ्गैयैयीडऴित्त कूरम्बऩल्लाल् – इलै तुणैमऱ्‌ऱु“ ऎऩ्ऱार्। अप्पडि सॊल्ललामो? पिरमऩ् सिवऩ् मुदलाऩवर्गळैयुम् तुणैयागप् पऱ्‌ऱुगिऱवर्गळ् इव्वुलगिल् पलरुण्डे! ऎऩ्ऩ, अवर्गळुम् तङ्गळ् वॆऱुमैयै मुऩ्ऩिट्टु श्रीमन्द नारायणऩैये आच्रयित्तु अबिमदम् पॆऱ्‌ऱार्गळ् काण्मिऩ् ऎऩ्ऱु सॊल्लवेण्डि, उलगळन्द कालत्तुत् तिरुवडिविळक्किऩ इदिहालत्तै यॆडुत्तुरैक्किऱार् इप्पाट्टिल्। उलगळन्द पॆरुमाऩुडैय तिरुवडियैप् पिरमऩ् तऩदु कैक्कमण्डल तीर्त्तत्तिऩाल् विळक्किऩाऩ्, अदु कङ्गैयागप् पॆरुग अदऩै सिरसावहित्तुप् परिसुत्तियडैन्ददु कारणमागच् चिवऩॆऩ्ऱु पेर्बॆऱ्‌ऱाऩॊरुवऩ्, इऩि, तुणैयागुन्दॆय्वम् इऩ्ऩदॆऩ्बदै नीङ्गळे अऱिन्दु कॊळ्मिऩ् ऎऩ्ऱवाऱु। कुऱैगॊण्डु – “नीसऩेऩ् निऱैयॊऩ्ऱुमिलेऩ्“ ऎऩ्ऩुमाबोले तऩ्ऩुडैय कुऱैयै – नैच्चियत्तै अनुसन्दित्तुक्कॊण्डु ऎऩ्ऱबडि। कुण्डिगै – वडसॊल् विगारम्। अमरर्क्कु अमुदमळिक्कक् कडल्गडैन्द कालत्तु अक्कडलिऩिऩ्ऱु तोऩ्ऱिऩ कालगूडविषत्तैच् चिवबिराऩ् उट्कॊण्डु कऴुत्तळविले अडक्किक् कॊण्डदुबऱ्‌ऱिक् कऱैगॊण्ड कण्डत्ताऩ् ऎऩ्ऱु पॆयर् पॆऱ्‌ऱऩऩ्।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+In the previous pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) mentioned that there is no refuge (other than [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)) when we are in difficulties. In this pAsuram, by saying that even for brahmA, rudhra et al who are thought of as being complete in all respects, the refuge is emperumAn only, he emphasises the meaning mentioned in the previous pAsuram.
+
+Let us go through the pAsuram and its meanings:
+
+*kuRai koNdu nAnmugan kuNdigai nIr peydhu*  
+*maRai koNda mandhiraththAl vAzhththi kaRaikoNda*  
+*kaNdaththAn senni mEl ERak kazhuvinAn*  
+*aNdaththAn sEvadiyai Angu*
+
+****Word for Word Meanings****
+
+nAnmugan – brahmA  
+kuRai koNdu – reminiscing his shortcomings  
+kuNdigai nIr – the water in kamaNdalam \[water pot used by ascetics\]  
+peydhu – pouring  
+maRai koNda – present in the vEdhas \[sacred texts\]  
+mandhiraththAl – with hymns such as purusha sUKtham etc  
+vAzhththi – praising  
+Angu – during that time (when [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) measured the worlds)  
+aNdaththAn sEvadiyai – the divine feet of that supreme entity \[emperumAn\]  
+kaRai koNda kaNdaththAN senni mEl ERa – ensuring that (the divine water from emperumAn’s divine feet\] fell on the head of rudhra who has poison in his throat  
+kazhuvinAn – cleansed
+
+****vyAkyAnam****
+
+**kuRai koNdu** – two meanings are given: 1. Reminiscing shortcomings; 2. Getting expectations fulfilled. When mahAbali took away the kingdom of indhra et al after troubling them, brahmA and the celestial entities went to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and pleaded with him to restore the kingdom that they had lost. emperumAn took the form of vAmana (dwarf) and took alms from mahAbali. Once his request (for three steps) was granted, he took the form of thrivikrama and measured all the worlds with his divine feet. [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) reminisces this incident. In this context, the word *kuRai* refers to expectations. It can also refer to shortcomings in the person as seen in the explanatory notes of vyAkyAnam of appiLLai.
+
+**kuNdigai nIr peydhu** – brahmA cleansed the divine feet of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) with the water from his *kamaNdalam* (water pot) where deity for righteousness, looking at the divine feet of emperumAn reaching *sathyalOka* (the world of brahmA) melted and filled up brahmA’s *kamaNdalam* as water. brahmA cleansed out of his gratitude for seeing his expectation \[of getting the kingdom back for indhra\] fulfilled as well as out of his ordained duty in paying obeisance to emperumAn.
+
+**nAnmugan maRai koNda mandhiraththAl vAzhththi** – praising the divine feet of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) out of concern for their having gone over mounds and craters \[while measuring the worlds\] despite being so soft, by reciting hymns such as purusha sUktham etc from vEdhas. By reciting the hymns, brahmA also accrued benefit for his four faces.
+
+**kaRai koNda kaNdaththAn senni mEl ERak kazhuvinAn** – brahmA cleansed he divine feet of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) so that the divine water will fall on the head of his son, rudhra, who had incurred *brahmahaththi dhOsham* (a sin which results due to harming a brAhmaNa since he had severed one of brahmA’s heads).
+
+**kaRai koNda kaNdaththAn** – rudhra with blue throat, who was vain after swallowing the poison *hAlahAla* since he saved the celestial entities by his act.
+
+**senni mEl ERak kazhuvinAn** – brahmA cleansed [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)’s divine feet in such a way that the water would fall on rudhra’s head.
+
+**aNdaththAn sEvadiyai** – [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who grew in such a way that he filled the entire universe with his divine form. Alternatively, brahmA, who is the head of one universe, cleansed the divine feet of one who is the lord of all universes, in such a way that the divine water would fall on the head of his son (rudhra) who lives within one of the universes, so that his son’s sin would get removed. This act of brahmA is similar to that of a father who sprinkles his *SrIpAdhathIrtham* (water from cleaning his foot) on his habituated errant sons in order to correct them. It is pertinent here to recollect the sayings of brahmA to rishis on this incident when he cleansed the divine feet of emperumAn with the water generated by *dharmadhEvathai* (deity for righteousness) so that the divine water would fall on his son rudhra to cleanse him of his sins \[rudhra was willing to take the water on his head and keep it within his head for thousands of years\].
+
+We will take up the 10^(th) pAsuram next.
 </details>
 </details>
 
@@ -535,6 +1398,90 @@ We can only worship him:
 
 आळ्वाररु हेळुत्तारॆ- आश्रित विरोधिगळिगॆ भागवद्वेषिगळिगॆ भगवन्तन दर्शनलाभवॆम्बुदे इल्ल. ब्रह्मादि देवरिगू अवनु सुलभसाध्यनल्ल. आदरॆ, पूर्णवागि आश्रितरादवरिगॆ अवन दर्शन ऎन्दॆन्दिगू सुलभसाध्यवे.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**आङ्गु** = परमबदत्तिले  
+**आरवारम् अदु केट्टु** = (नित्य मुक्तर्गळुडैय) सामगाऩ कोषत्तैक् केट्टु (असुरर्गळ् इङ्गुम् वन्दु आरवारम् सॆय्वदाग प्रमित्तु)  
+**अऴल् उमिऴुम्** = विषाक्नियैक् कक्कुगिऩ्ऱ  
+**पूगार् अरवु अणैयाऩ्** = अऴगिय सीऱ्‌ऱत्तैयुडैय तिरुवऩन्दाऴ्वाऩैप् पडुक्कैयाग वुडैय ऎम्बॆरुमाऩदु  
+**पॊऩ् मेऩि** = अऴगिय तिरुमेऩियै  
+**याम्** = अनन्य पक्तराऩ नाम्  
+**काण** = सेविप्पदऱ्‌कु  
+**वल्लम् अल्लमे** = सामर्त्तिय मुडैयो मल्लोमो? (नाम् समर्त्तरेयावोम्)  
+**मा मलराऩ्** = सिऱन्द पूविऱ्‌ पिऱन्द पिरमऩुम्  
+**वार् सडैयाऩ्** = नीण्ड जडैयै युडैयरुत्रऩुम्  
+**वाऴ्त्तु** = (ऎम्बॆरुमाऩै) वाऴ्त्तुवदिल्  
+**वल्लर् अल्लरे** = असमर्त्तर्गळे।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+इप्पाट्टै इरण्डुवगैयाग निर्वहिप्पदुण्डु – आङ्गु ऎऩ्ऱदु “परमबदत्तिले“ ऎऩ्ऱबडि। अव्वित्तिल् आरवारमावदु – “एदत्॥॥न्नाद:“ ऎऩ्ऱु उबनिषत्तिऱ्‌ कूऱियुळ्ळबडिये नित्यमुक्तर्गळ् पॆरुमिडऱु सॆय्दु सामगानम् पण्णुवर्गळे अन्द आरवारम्। अदु तिरुवऩन्दाऴ्वाऩुडैय सॆवियिऱ्‌ पट्टवारे “इदु सामगोषम्“ ऎऩ्बदै मऱन्दु असुर्राक्षसर्गळ् तीङ्गिऴैक्क इव्विबूदियिलुम् वन्दु कूच्चलिडुगिऩ्ऱार्गळ् पोलुम् ऎऩ्ऱु प्रेम्मडियागक् कलङ्गि, अवर्गळ् ऎम्बरुमाऩरुगिल् किट्टमुडियादबडि विषाक्नियै वान्दि सॆय्दुगॊण्डे यिरुक्किऱाऩाम्।  “स्नेहादस्ता॥॥नरत्ऩम्” ऎऩ्ऱु पट्टर् अरुळिच् चॆय्दबडिये परिविऩ् मिगुदियिऩाल् अच्चत्तिऱ्‌कु निलमल्लाद स्तानत्तिलुम् अञ्जिक् काप्पिडुगिऩ्ऱ तिरुवऩन्दाऴ्वाऩ्मीदु सयऩित्तरुळानिऩ्ऱ तिव्यमङ्गळ विक्रहत्तै नाम् सेविक्क मुडियादो? “तस्यैष॥।स्वाम्”  ऎऩ्गिऱबडिये अवऩुडैय निर्हेदुग विषयीगारम्बॆऱ्‌ऱ नमक्कु अप्परमऩुडैय तिरुमेऩिसेवै ऎळिदेयाम्;  पिऩ्ऩैयार्क्कु अरिदॆऩ्ऩिल्; इऱुमाप्पुक् कॊण्डिरुक्किऩ्ऱ तेवदान्दरङ्गट्के अह्दु अरिदु। अऩ्ऱिये, कीऴ्प्पाट्टिल् उलगळन्द वरुत्तान्दम् अर्त्तात् प्रस्तुदमागैयाले आङ्गु ऎऩ्ऱदु “अव्ववदार मैयत्तिले“ ऎऩ्ऱबडियाय्, आरवारमदु केट्टु – “तिसै वाऴियॆऴ“ ऎऩ्गिऱबडिये तिसैगळ्दोऱु मुण्डाऩ मङ्गळासासन कोला हलत्तैक् केट्टुत् तिरुवऩन्दाऴ्वाऩ्दाऩुम् तऩ्ऩालाऩ रगैषयिडवेण्डि अऴलै उमऴ्न्दबडियैच् चॊल्लिऱ्‌ऱागवुम् निर्वहिप्पदुण्डु। आगवे मुदलडियिल् मात्तिरम् इरण्डु वगैयाऩ योजनाबेदम्।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) was asked “brahmA, rudhra et al as well as you take refuge under [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) with your faults, without any distinction. Does this mean that there is no difference between them and you?” to which AzhwAr responds in this pAsuram, saying “there is a lot of difference between us. Since I have been granted emperumAn’s mercy, I am capable of seeing him too. brahmA, rudhra et al, who try to see emperumAn through their efforts, are not capable of even praising him”.
+
+Let us go through the pAsuram and its meanings:
+
+*AngAravAram adhu kEttu azhal umizhum*  
+*pUngAraravaNaiyAn ponmEni yAngANa*  
+*vallamE allamE? mAmalarAn vAr sadaiyAn*  
+*vallarE allarE vAzhththu*
+
+****Word for Word Meanings****
+
+Angu – during that time of thrivikrama avathAram  
+AravAram kettu – hearing the loud sound emanating from brahmA et al as they praised [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+
+\[mistaking that sound for asuras creating commotion\]  
+azhal umizhum – spitting fire of poison  
+pU kAr aravu aNaiyAn – emperumAn has the furious ananthAzhwAn (AdhiSEsha) as his mattress. That emperumAn’s  
+ponmEni – the divine form  
+nAm – we (who are *ananyabhakthas* \[not worshipping other deities\])  
+kANa – to worship  
+vallam allamE – do we not have the ability? (Yes, we have the ability)  
+mA malarAn – brahmA who was born in a great (lotus) flower  
+vAr sadaiyAn – Siva, who has long matted hair  
+vAzhththu – in praising ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/))  
+vallar allarE – they are not capable
+
+****vyAkyAnam****
+
+**Angu** – during that time of thrivikrama avathAram, “kazhuvinAn……Angu” as mentioned in the previous pAsuram.
+
+**AravAram adhu kEttu** – hearing the words of worship (1) by various entities such as brahmA who, as mentioned in the previous pAsuram “*maRai koNda mandhiraththAl vAzhththi*” (praising through hymns from vEdhas; (2) by people who were referred to by [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) in his thiruvAimozhi 7.4.1 “*dhisai vAzhi ezha*” (words of praise emanating from all directions), (3) by various people in the worlds who said “*sangais surANAm dhivi bhUthalasthais thathA manushyair gaganE cha kEsarai:* I *sthutha: kramAn ya: prasakAra sarvadhA mamAsthu mAngaLya vivrudhdhayE hari:* II ” (let that hari, who was praised by entities such as dhEva, manushya et al (celestial, human et al) and who measured the worlds, expand my auspiciousness)
+
+**azhal umizhum** – spitting fire, mistaking the sounds emanating from various directions which were actually words of praise on thrivikrama, for attempts being made by some \[demons\] for harming [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+[bhUdhaththAzhwAr](http://acharyas.koyil.org/index.php/bhuthaththazhwar/), in his [iraNdAm thiruvandhAdhi 71](https://divyaprabandham.koyil.org/index.php/2018/01/irandam-thiruvandhadhi-71/), had mercifully mentioned “*vidangAlum thIvAyaravaNai mEl thOnRal dhisaiyaLappAn pUvAradi nimirththapOdhu*” (when emperumAn who reclines on the mattress of AdhiSEshan who spits poison from his frightening mouths….). The same meaning can be seen in vEdha “*jAgruvAmsas samindhathE…*”(nithyasUris remain alert …); by [periyAzhwAr](http://acharyas.koyil.org/index.php/periyazhwar/) in his [thiruppallANdu 12](https://divyaprabandham.koyil.org/index.php/2015/11/thiruppallandu-12-pallandu-enru/) “*sUzhndhirundhEththuvar pallANdE*” (emperumAn will be praised by nithyasUris from all sides) and by [parASara bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/) “*snEhAdhasthAnakshA vyasanibhi* ” (those who make an effort to protect \[emperumAn\] out of misplaced fear).
+
+**pUngAr aravaNaiyAn** – one who has the furious AdhiSEshan as his mattress.
+
+**pUngAr aravu** – since AdhiSEshan’s fury is arising out his love towards [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), even that fury appears beautiful to [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) who is praying that this fury should remain unchanged.
+
+**ponmEni yAngANa vallamE allamE** – are we, who do not consider that there can be anything beyond emperumAn’s divine form as the means and goal, not capable of seeing his divine form? It is implied that they are very well capable of seeing. Even for bhagavAn, his *rUpam* (divine form) is dearer than his *svarUpam* (basic nature) as mercifully mentioned by SrI [ALavandhAr](http://acharyas.koyil.org/index.php/alavandhar/) in his [chathu: SlOkI](https://divyaprabandham.koyil.org/index.php/2015/12/chathu-sloki-slokams/) 4 “*mUrtham brahma thathO’pi thathpriyatharam rUpam yadhadhbutham*”.
+
+**mAmalarAn** – nAnmugan who resides in the lotus, shooting from [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)’s navel.
+
+**vAr sadaiyAn** – rudhra who has long matted locks.
+
+**vAzhththu vallarE allarE** – they are not capable of even praising that emperumAn.
+
+**mAmalrAn …** – brahmA, who has the vanity that he was born in the lotus like divine navel of emperumAn directly, and rudhra, who is vain that he carried out penance, by letting his matted hair fall to the ground, are incapable of praising emperumAn. [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says that people who consider emperumAn’s divine form as both means and goal are capable of seeing him.
+
+**vallamE allamE …..vallarE allarE** – only those like AzhwAr who praise those who are affectionate towards [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) are capable of seeing him whereas those who consider that they have great power are incapable of even worshipping him.
+
+There is another interpretation for this pAsuram. *Angu* is considered to be SrIvaikuNtam . *AravAram adhu kEttu* – hearing the *sAma vEdha* (one of the four vEdhas, which is sung with intonations) of nithyasUris in SrIvaikuNtam. *azhal umizhum* – AdhiSEshan spits fire of poison thinking mistakenly that demons have descended on SrIvaikuNtam and are shouting. The rest of the interpretation is similar to the earlier one.
+
+We will take up the 11^(th) pAsuram next.
+</details>
 </details>
 
 ## ११ वाऴ् त्तुहवाय्
@@ -588,6 +1535,103 @@ and worship him sprinkling cool flowers:
 ई पाशुरदल्लि भगवन्तनु कॊट्टिरुव कै, बायि, कण्णु, किवि, मुन्ताद अङ्गगळू भगवद्विषयवागिये उपयोगिसबेकॆन्दु तिळिय हेळलागुत्तदॆ. 
 
 नमगॆ भगवन्तनु ऒदघिसिरुव बायिभगवन्तनन्नु स्तुतिसुवुदक्कॆ, भगवन्नामवन्नु ऎडॆबिडदॆ उच्चरिसुत्तिरुवुदक्कॆ. कैगळु भक्तिपूर्वकवागि भगवन्तन दिव्यमङ्गळ विग्रहवन्नु पूजिसुवुदक्कॆ. कण्णुगळु भगवन्तन सॊबगन्नु नोडि नलियुवुदक्कॆ. किविगळु भगवद्विषयवन्नु केळि आनन्दिसुवुदक्कॆ. भगवन्तन तिरुवडिगळिगॆ परिमळ तुलसि पुष्पगळिन्द अर्चिसि, आ तिरुवडिगळ मेलॆ नॆत्तियन्निरिसि, नमस्करिसि, भगवन्तनल्लि शरणुहोगुवुदक्कॆ. हीगॆ अङ्गाङ्गगळन्नॆल्ला भगवन्तनिगागि नावु बळसुत्त बन्दरॆ, भगवन्तन रक्षणॆगॆ नावु ऒळगादन्तॆये.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**सूऴ्त्त** = निऱैयच् चात्तिक् कॊळ्ळप्पट्ट  
+**तुऴाय्** = तिरुत्तुऴाय् मालै  
+**मऩ्ऩु** = पॊरुन्दियिरुक्कप् पॆऱ्‌ऱ  
+**नीळ् मुडि** = नीण्ड तिरुवबिषेगत्तै युडैयऩुम्  
+**ऎऩ् तॊल्लै माल् तऩ्ऩै** = ऎऩ्ऩिडत्तिल् नॆडुनाळाग वियामोह मुडैयवऩुमाऩ सर्वेच्वरऩै  
+**वऴा** = ऒरु नॊडिप्पॊऴुदुम् विडामल्  
+**वण् कै कूप्पि मदित्तु** = अऴगिय कैगळैक् कूप्पि त्याऩम् पण्णि  
+**मगुडम् ताऴ्त्ति** = तलैयै वणक्कि  
+**तण् मलराल्** = कुळिर्न्द पुष्पङ्गळैक्कॊण्डु  
+**वणङ्गु मिऩ्गळ्** = आच्रयियुङ्गळ्;  
+**वाय्** = (उङ्गळुडैय) वाय्  
+**वाऴ्त्तुग** = (अवऩैत्) तुदिक्कट्टुम्;  
+**कण्** = कण्गळ्  
+**काण्ग** = (अवऩैये) सेविक्कट्टुम्;  
+**सॆवि** = कादुगळ्  
+**केट्क** = (अवऩदु सरिदङ्गळैये) केट्कट्टुम्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+सॆवि वाय् कण् मुदलिय उऱुप्पुगळ्यावुम् पगवत् विषयत्तिल् उबयोगप्पडुवदऱ्‌कॆऩ्ऱे पडैक्कप्पट्टऩवादलाल् अवऱ्‌ऱै अव्विषयत्तिलेये उबयोगप्पडुत्तुङ्गोळ् ऎऩ्ऱु परोबदेसम् पण्णुम् पासुरम् इदु। उङ्गळुडैय वायै अवऩुक्कुप् पल्लाण्डु पाडुवदिल् ऊऩ्ऱवैयुङ्गळ्, कण्गळै अवऩुडैय तिव्यमङ्ग विक्रहसेवैयिल् ऊऩ्ऱवैयुङ्गळ्, सॆविगळै अवऩुडैय पुण्य कीर्त्तिगळैक् केट्पदिल् ऊऩ्ऱवैयुङ्गळ्, तलैयै अवऩदु तिरुवडिगळिल् वणक्कुङ्गळ्, कैगळै अञ्जलि सॆय्वदिलुम् पुष्पम् मुदलिय उबगरणङ्गळैक् कॊण्डु समर्प्पिप्पदिलुम् उबयोगप्पडुत्तुङ्गळ्, अवऩ् ऎप्पडिप्पट्टवऩॆऩ्ऱाल्, “ऎल्लारैयुम् रगषिक्कक्कडवेऩ्“ ऎऩ्ऱु मुडि कवित्तुत् तऩिमालै यिट्टिरुक्कुमवऩ्, ऎऩ्बोल्वारिडत्तिल् नॆडुङ्गालमागवे वियामोहंवैत्तु आट्पडुत्तिक्कॊळ्ळ अवसरम् पार्त्तिरुक्कुमवऩ्। इप्पडिप्पट्ट ऎम्बॆरुमाऩ् विषयत्तिले उङ्गळुडैय सगल करणङ्गळैयुम् उबयोगप्पडुत्ति उय्वुबॆऱुङ्गोळ् – ऎऩ्ऱारायिऱ्‌ऱु। मगुडम् – तलैक्कुम् किरीडत्तिऱ्‌कुम् पॆयर्।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) instructs the others to engage their sensory organs, which were given in order to carry out service for [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), in the matter of that sulabhan (simple person).
+
+Let us go through the pAsuram and its meanings:
+
+*vAzhthuga vAy kANga kaN kEtka sevi magudam*  
+*thAzhththi vaNangumingaL thaNmalarAl sUzhththa*  
+*thuzhAy mannu nINmudi en thollai mAl thannai*  
+*vazhA vaN kai kUppi madhiththu*
+
+****Word for Word Meanings****
+
+sUzhththa – encircling  
+thuzhAy – divine thuLasi garland  
+mannu – aptly fitting  
+nIL mudi – one who has the long divine crown  
+en thollai mAL thannai – sarvESvaran (supreme being) who has been having affection towards me for a long time  
+vazhA – without even a moment’s break  
+vaN kai kUppi madhiththu – joining the hands together in salutation and meditating  
+magudam thAzhththi – bowing the head down  
+thaN malarAl – with cool flowers  
+vaNangumin – attain him  
+vAy – (your) mouth  
+vAzhththuga – let it praise ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/))  
+kaN – eyes  
+kANga – let them see( only him)  
+sevi – ears  
+kEtka – let them hear (only his narratives)
+
+****vyAkyAnam****
+
+**vAzhththuga vAy** – praise him with the mouth which has been created only for praising him, as mentioned in the saying “*sA jihvA yA harIm sthauthi*” (only that which praises hari ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)) is termed as tongue)
+
+**kANga kaN** – see him with the eyes which have been created only for seeing his divine form.
+
+**kEtka sevi** – hear his divine qualities, names and activities with the ears which have been created only for hearing his auspicious qualities.
+
+**magudam thAzhththi vaNangumingaL** – lower the head which has been created to bow down to his divine feet, at his divine feet and worship him.
+
+**vaNangumingaL thaNmalarAl** – worship him with the apt flowers which are cool enough for his soft divine form.
+
+**malarAl** – among flowers, there is no rule that only such and such flowers are apt for him and others are not. Has he not mercifully mentioned in [SrI bhagavath gIthA 9.26](http://githa.koyil.org/index.php/9-26/) “*pathram palam pushpam thOyam yO mE bhakthyA prayachchathi* I *thadhaham bhakthyupahrutham aSnAmi prayathAthmana:* II” (I take with full happiness with whatever leaf or flower or fruit or water has been offered to me by one with devotion) and hasn’t [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) too mercifully mentioned in his [thiruvAimozhi 1.6.1](https://divyaprabandham.koyil.org/index.php/2015/08/thiruvaimozhi-1-6-1-parivathil-isanai/) “*purivadhum pugai pUvE*” (whatever fragrance or flower is offered to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)…)!
+
+AzhwAr next describes the distinguished feature of emperumAn for our bowing our head to him.
+
+**sUzhththa thuzhAy mannu** – donning thuLasi garland in itself is a distinguished feature for his being the supreme entity.
+
+**sUzhththa thuzhAy mannu** – decorated with the coiled thuLasi garland.
+
+**thuzhAy mannu nINmudi** – isn’t he the entity who has “*thOLiNai mElum nanmArbin mElum sudar mudi mElum thALiNai mElum punaindha thaNNandhuzhAyudai ammAn* ” (the lord who is decorated with cool thuLasi garland on his divine shoulders, on the great chest, on the radiant lock and on his divine feet)! Didn’t [kUraththAzhwAn](http://acharyas.koyil.org/index.php/kuraththazhwan/) (a primary disciple of [bhagavath SrI rAmAnuja](http://acharyas.koyil.org/index.php/emperumanar/)) also mercifully say in athimAnusha sthavam “*AdhirAjyamadhikam bhuvanAnAm Isa! thE piSunayan kila mauli:*” (Oh Lord! That you are the controller of all the worlds is indicated by your divine crown)!
+
+**en thollai mAl thannai** – we can construe this as one who has showered his affection on me from time immemorial. *mAl* – an affectionate person.
+
+**vazhA** – unchanged.
+
+**vaN kai kUppi** – joining the magnanimous hands together. [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) quotes the adjective (*vaN*) based on [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)’s recitation in [SrI bhagavath gIthA 7.18](http://githa.koyil.org/index.php/7-18/) “*udhArAs sarva EvaithE*” (those who worship me are magnanimous persons). It can also be taken as AzhwAr celebrating since those who bow down to emperumAn in samsAram (materialistic realm) are indeed rare.
+
+**thollai mAL thannai madhiththu vaNangumingaL** – worship the supreme being with the heart which thinks of him. Since [periyavAchchAN piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/) has said in his vyAkyAnam for this pAsuram “thinking, without a break, of the divine names of supreme being ” it could be construed that the words in the text could also be *thollai mAl nAmam*.
+
+**magudam thAzhththi vaNangumingaL** – since you are thinking in vain that you are someone great, get rid of that vanity and worship [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) with bowed head.
+
+**vAzhththuga vAy…..vaNangumingaL** – [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) is recalling the verse of rishis who said “*vichithrA dhEhasampaththirISvarAya nivEdhithum* I *pUrvamEva kruthA brahmaN hasthapAdhAdhi samyuthA* II” (Oh brahmaNa! This body with its strange hands and legs has been created at the beginning only for offering to the supreme being) and the divine hymn of mudhal AzhwAr ([poygai AzhwAr](http://acharyas.koyil.org/index.php/poigai-azhwar/)) who mercifully said in [mudhal thiruvandhAdhi 11](https://divyaprabandham.koyil.org/index.php/2017/06/mudhal-thiruvandhadhi-11/) “*vAy avanai alladhu vAzhthAdhu kaiyulagam thAyavanai alladhu thAm thozhA…*” (the mouth will not praise anyone except emperumAn and the hands will not worship anyone other than [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is like a mother to the worlds..).
+
+We will go on to the 12^(th) pAsuram next.
 </details>
 </details>
 
@@ -652,6 +1696,102 @@ and gave them both moksha:
 
 आळ्वाररु हेळुत्तारॆ- स्वामी, भूलोकदल्लि मनुष्यनागि जन्मिसि, नाल्कु वेदगळन्नु आशिसि चिन्तिसिदवरु मत्तॆमत्तॆ जन्मवॆत्तुवन्तॆ माडिद्दी. चन्द्रनिगॆ बन्द क्षयरोगवन्नु निवारिसिदॆ. मॊसळॆयन्नु संहरिसलु चक्रायुधवन्नु प्रयोगिसि, आ मॊसळॆगू, अदु हिडिदिद्द आनॆगू बिडुगडॆयन्नुण्टु माडिदॆ.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**मदियार्** = उऩ्ऩैच् चिन्दियादवर्गळ्  
+**नाऩ्गिल्** = नाल्वगैप्पट्ट योऩिगळिल्  
+**पोय् पोय् वीऴ** = सॆऩ्ऱु सॆऩ्ऱु पलगालुम् विऴुम्बडियाग  
+**मदित्ताय्** = सङ्गल्बित्ताय्;  
+**मदि** = सन्दिरऩुडैय  
+**कोळ्** = तुऩ्बत्तै  
+**विडुत्ताय्** = पोक्कियरुळिऩाय्;  
+**मडु** = ऒरु मडुविले  
+**किडन्द** = (साबत्तिऩाल्) वन्दु सेर्न्दिरुन्द  
+**मा मुदलै** = पॆरिय मुदलैयिऩालुण्डाऩ  
+**कोळ्** = (कजेन्दिराऴ्वाऩदु) तुयरत्तै  
+**विडुप्पाऩ्** = नीक्कुवदऱ्‌काग  
+**आऴि** = तिरुवाऴियै  
+**विडऱ्‌कु** = (अन्द मुदलैयिऩ् मेल्) पिरयोगिप्पदऱ्‌कु  
+**मदित्ताय्** = निऩैत्तरुळिऩाय्;  
+**इरण्डुम्** = मुदलैयुम् कजेन्दिराऴ्वाऩु मागिऱ इरण्डुम्  
+**पोय्** = ऒऩ्ऱैयॊऩ्ऱु विट्टुप्पोय्  
+**इरण्डिऩ्** = अव्विरण्डु जन्दुक्कळुक्कुम्  
+**वीडु** = साबमोक्षमुम् मोक्षसाम् राज्यमुम् उण्डाम्बडि  
+**मदित्ताय्** = सङ्गल्बित्ताय्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+आऴ्वार्गळुडैय पोदुबोक्कुप् पलवगैप्पट्टिरुक्कुमे, संसारिगळै नोक्किच् चिल पासुरङ्गळ् कूऱुवर्, तम् तिरुवुळ्ळत्तैये नोक्किच् चिल पासुरङ्गळ् कूऱुवर्, ऎम्बॆरुमाऩ्ऱऩ्ऩै नोक्किक् कूऱुम्बासुरम् इदु। मदित्ताय्बोय् नाऩ्गिऩ् मदियार् पोय् वीऴ – इदऱ्‌कु इरण्डु वगैयाऩ योजनैगळ् उण्डु, मदियार् – उऩ्ऩैच् चिन्दित्तु अडिबणियादवर्गळ्, नाऩ्गिल् पोय्वीऴ – (वीडु पॆऱामल्) सदुर्विद योनिगळिलुम् माऱिमाऱिप् पलबिऱप्पुम् पिऱन्दु नसिक्कुम्बडियाग, मदित्ताय् – ऎऩ्बदु ऒरु योजऩै। अऩ्ऱिये, नाऩ्गिऩ् – नाऩ्गु वेदङ्गळैक् कॊण्डु, मदियार् – उऩ्ऩैच् चिन्दिक्क माट्टादवर्गळ्, पोय्वीऴ – (आसुर योनिगळिल्) विऴुन्दु ऒऴियुम्बडियाग, मदित्ताय् – ऎऩ्बदु मऱ्‌ऱॊरु योजनै। मदिगोळ् विडुत्ताय् – सन्दिरऩुक्कु नेर्न्दिरुन्द क्षरोगत्तैप् पोक्किऩाय्। इरण्डुम्बोय् इरण्डिऩ् वीडु मदित्ताय् – मुदलैयुम् साबङ्गॊण्डिरुन्ददु, कजेन्दिरऩुम् साबङ्गॊण्डिरुन्दाऩ्, ऎङ्ङऩेयॆऩ्ऩिल्, महाविष्णुबक्तऩाऩ इन्द्रत्युम्नऩॆऩ्ऩुम् अरसऩ् वऴक्कप्पडि ऒरुनाळ् एगाक्रसित्तऩाय् विष्णु पूजै सॆय्दुगॊण्डिरुन्दबोदु अगस्त्य महामुऩिवऩ् अवऩिडम् ऎऴुन्दरुळ, अप्पॊऴुदु अव्वरसऩ् तऩ् करुत्तु मुऴुवदैयुम् तिरुमालैप् पूजिप्पदिल् सॆलुत्ति यिरुन्द्तऩाल् अम्मुऩिवऩदु वरुगैयै अऱियादवऩाय् अवऩुक्कु उबसारमॊऩ्ऱुम् सॆय्यादिरुक्क, अम्मुऩिवऩ् इप्पऴ नम्मै अरसऩ् अलगषियञ् जॆय्दाऩॆऩ्ऱु माऱागक् करुदिक् कोबित्तु “नीयाऩै पोलच् चॆरुक्कुऱ्‌ऱिरुन्ददऩाल् याऩैयागक् कडवै“ ऎऩ्ऱ सबित्ताऩ्। (अङ्ङऩमे अवऩ् ऒरु काट्टिल् याऩैयागत् तोऩ्ऱिऩ्ऩायिऩुम् मुऩ्सॆय्द विष्णुबक्तियिऩ् महिमैयिऩाल् अप्पॊऴुदुम् विडामल् नाडोऱुम् आयिरन्दामलै मलर्गळैक् कॊण्डु तिरुमालै अर्च्चित्तुप् पूजित्तु वरुगैयिल् ऒरु नाळ् पॆरियदॊरु तामरैत् तडागत्तिल् अर्च्चऩैक्कागप् पूप्पऱिप्पदऱ्‌कुप् पोय् इऱङ्गि मुदलैयिऩ्वायिल् अगप्पट्टुक् कॊण्डदु।) मुऩ्बॊरुगाल्, तेवलऩ् ऎऩ्ऩुम् मुऩिवऩ् ऒरु नीर्निलैयिल् निऩ्ऱु तवञ्जॆय्दु कॊण्डिरुन्दबोदु हूहू ऎऩ्ऩुङ् गन्दर्वऩ् अम्मुऩिवऩदु कालैप्पऱ्‌ऱि यिऴुत्ताऩ्, अदऩाल् कोबङ्गॊण्ड अम्मुऩिवऩ् “नी जलजन्दुबोल् मऱैन्दु वन्दु अबसारप्पट्टदाऩल् मुदलैयागक् कडवै“ ऎऩ्ऱु सवित्ताऩ्। मुदलैक्कु साबमोक्षम् उण्डायिऱ्‌ऱु, कजेन्दिरऩुक्कु साबमोक्षमुम् सागषान्मोक्षमुम् उण्डायिऩ।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) implores people to analyse the hardships which those who do not know [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) face and the benefit that gajEndhrAzhwAn (the elephant gajEndhra) accrued by thinking about him as mentioned in the SlOkam “*sa thu nAgavara: SrImAn manasA’chinthayath harIm*” (that gajEndhrAzhwAn who has the wealth of kainkaryam (service to emperumAn) thought of hari (emperumAn) in his mind). While the pAsuram has been addressed to emperumAn, in line with the earlier and the succeeding pAsurams, the people of the world are the real target.
+
+Let us go through the pAsuram and its meanings:
+
+*madhiththAy pOy nAngin madhiyAdhAr pOy vIzha*  
+*madhiththAy madhikOL viduththAy madhiththAy*  
+*madukkidandha mA mudhalai kOL viduppAn Azhi*  
+*vidaRkiraNdum pOyiraNdin vIdu*
+
+****Word for Word Meanings****
+
+pOy – analysing all the SAsthras (sacred texts)  
+madhiyAr – those who do not know you  
+nAngil – among the four major species (celestial, human, animal and plant)  
+pOy vIzha – falling \[into one of the four species\]  
+madhiththAy – you had taken a vow  
+madhi – moon’s  
+kOL – curse  
+viduththAy – Oh one who caused it to disappear!  
+madu – in a pond  
+kidandha – having arrived at (due to a curse)  
+mA mudhalai – a huge crocodile  
+kOL – grasping (the elephant gajEndhra)  
+viduppAn – to liberate it  
+Azhi – the divine disc  
+vidaRku – to propel  
+madhiththAy – you thought of  
+iraNdum – both the elephant and the crocodile  
+pOy – leaving their earlier stage  
+iraNdin – for the two creatures  
+vIdu – for liberation from their curse and for attaining SrIvaikuNtam  
+madhiththAy – you took a vow
+
+****vyAkyAnam****
+
+**nAngil pOy madhiyAr vIzha madhiththAy** – you had vowed that those who do not know you despite analysing the four vEdhas will bite the dust.
+
+**nAngil madhiyAdhAr** – “*chathur vEdhadharO viprO vAsudhEvam na vindhadhi* I *vEdhabhArabharAkrAnthas sa vai brAhmaNagardhabha*: II” (the brAhmaNa who studies the four vEdhas and who does not know vAsudhEvan ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)), is like a donkey which carries the loaded vEdhas (which is like invaluable saffron) ). These people (who, despite analysing vEdhas do not know emperumAn) are despised like this (like the example given here).
+
+**madhiyAr nAngil pOy vIzha madhiththAy** – you vowed that such people will be born in the four major species (of celestial, human, animal and plant) repeatedly. [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) has mercifully mentioned in [SrI bhagavath gIthA 16-19](http://githa.koyil.org/index.php/16-19/) “*thAnaham dhvishatha: krUrAn samsAreshu narAdhamAn* I *kshipAmyajasramaSubhAnAsurIshvEva yOnishu* II” (I push those who hate me, who are cruel, who are the worst among people and sinners, into the demonic species repeatedly).
+
+**madhi kOL viduththAy** – you removed the affliction of chandhra (moon) who knew you. Is it not well known that those who do not know you suffer and those who know you are joyous!
+
+Has this been seen elsewhere before?
+
+**madukkidandha mAmudhalai kOL viduppAn AzhividaRku madhiththAy** – you decided to release the divine disc (to allow the elephant to be liberated) when the crocodile in the pond grasped firmly.
+
+**mAmudhalai** – both in terms of physical form and strength, the crocodile was bigger than the elephant.
+
+**kOL** – the strong grasp (of the crocodile)
+
+**Azhi vidaRku madhiththAy** – while you could have killed the crocodile through your vow/will, you came to the pond and released the disc so that you would sustain gajEndhra who wanted to have your dharSan (seeing) with the divine hand and divine disc. While removing the enemy could have been achieved with [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)’s vow, pleasing the follower can be done only through releasing the disc. Aren’t emperumAn’s divine, auspicious form and armaments/ornaments meant only for his followers, as quoted in jithanthE SlOkam 5 “*na thE rUpam na chAkArO nAyudhAni nA chAspadham*” (your basic nature, your divine form, your weapons, your dwelling place are not meant for you; they are for your devotees)!
+
+**iraNdum pOy iraNdin vIdu madhiththAy** – you vowed that both crocodile and elephant would get rid of their forms and return to their original forms – crocodile regained its old gandharva (a class of celestial entity) form and the elephant went to SrIvaikuNtam. *vIdu* – position. This word can also mean liberation. Hence [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) vowed that crocodile will get liberated from its curse and elephant, liberation from samsAram.
+
+Legend has it that a sage dhEvala was carrying out penance in a water body. At that time, a gandharva by name *hUhU* grasped the sage’s leg due to which the sage cursed him that the gandharva will be born as a crocodile and eat by grasping its victims. Similarly, *indhradhyumna*, a *vishNubhaktha* (devotee of vishNu) was meditating when he did not see the arrival of sage agasthya. The sage cursed him that he will become an elephant due to his vanity. Though born as an elephant, indhradhyumna was devoted to vishNu. One day, when he entered a pond to pluck a flower and offer it to emperumAn, he was grasped by the crocodile (gandharva) and the two fought for a very long time. Ultimately, when the elephant cried out to emperumAn *AdhimUlam* (the prime cause) he was saved by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and both crocodile and elephant were liberated from their curse.
+
+We will take up the 13^(th) pAsuram next.
+</details>
 </details>
 
 ## १३ वीडाक्कूम् पॆऱ्ऱियऱियादु,
@@ -702,6 +1842,106 @@ Nārāyaṇan himself:
 <details><summary>गरणि-विस्तारः - DP_२३९४ - १२</summary>
 
 आळ्वाररु हेळुत्तारॆ- संसारचक्रदिन्द पूर्णवागि बिडुगडॆ हॊन्दुवुदक्कागि, यज्ञ, दान, तपस्सु, उपवासादि व्रतगळु, देहदण्डनॆ मुन्तादुवुगळन्नु नडॆसुत्तारॆ. वेदगळल्लि अवुगळु हेळिद्दरू अवुगळिन्द मोक्ष लभिसुवुदिल्ल. हीगॆ माडुवुदॆल्लवू व्यर्थवे. बिडुगडॆगॆ उपायवू, अदन्नु कॊडतक्कवनू सर्वेश्वरनाद नारायणनु. अवने सत्यवस्तु. अवने वेदगळिगॆ मूल. वेदगळिन्द प्रतिपादितनागुववनू अवने. अवने ब्रह्मादि देवतॆगळिगू नित्यसूरिगळिगू उत्तमवाद आश्रयवस्तु. अवनन्नु बिडदॆ आश्रयिसि बिडुगडॆयन्नु पडॆयबेकु.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**वीडु आक्कुम् पॆऱ्‌ऱि अऱियादु** = मोक्षत्तैप् पॆऱुविक्कुम् वऴियैत् तॆरिन्दु कॊळ्ळामल्  
+**मॆय्** = सरीरत्तै  
+**वरुत्ति** = (उबवासादिगळाले) क्लेसप्पडुत्ति  
+**कूडु आक्कि** = ऎलुम्बे मिगुन्द कूडाग असारमाक्कि  
+**निऩ्ऱु** = इप्पडि नॆडुङ्गालम् तवम्बुरिन्दुम्  
+**उण्डु कॊण्डु** = (तेहम् तरिक्क वेण्डुमळवु स्वल्बमाग) पुजित्तुम्  
+**उऴल्वीर्** = तिरिगिऩ्ऱवर्गळे!  
+**वीडु आक्कुम्** = मोक्षत्तैत् तरक्कूडिय  
+**मॆय् पॊरुळ्दाऩ्** = मॆय्याऩ उबायमाऩयिरुप्पवऩुम्  
+**वेदम् मुदल् पॊरुळ्दाऩ्** = वेदङ्गळिऩाल् मुऴु मुदऱ्‌कडवुळागप् पिरदिबादिक्कप्पडुबवऩुम्  
+**विण्णवर्क्कु** = नित्यसूरिगळुक्कु  
+**नल् पॊरुळ्दाऩ्** = पोक्यमाऩ वस्तुवायिरुप्पवऩुम्  
+**नारायणऩ्** = श्रीमन्नारायणऩे यावऩ्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+वेदान्दङ्गळिल् “यज्ञेन॥॥तिष्टन्दि“ (प्रुहदारण्यगम्।) ऎऩ्ऱु सॊल्लप्पट्टुळ्ळदु, (अदावदु – पिरामणर्गळ् यागञ्जॆय्दुम् ताऩञ् जॆय्दुम् तवम् पुरिन्दुम् पट्टिऩि किडन्दुम् पेऱुबॆऱप् पार्क्किऱार्गळ् – ऎऩ्ऱु ओदप्पट्टुळ्ळदु) सरीरत्तै वरुत्तप्पडुत्तिच् चॆय्यवेण्डियवैयायुम्, अप्पडि सॆय्दालुम् “अदु तप्पिऱ्‌ऱु, इदु तप्पिऱ्‌ऱु“ ऎऩ्ऱु सॊल्लिप् पॆरुम्बालुम् पलऩै इऴक्क वेण्डियवैयायुमुळ्ळ अक्करुमङ्गळिल् कैवैत्तु अनर्त्तप्पट्टुप् पोवदिऱ्‌काट्टिलुम्, श्रीमन्नारायणऩैये सागषात्ताग ऎळिदिल् वऴिबट्टु वाऴ्न्दुबोगलामे ऎऩ्ऩुङ् गरुत्तुडऩ् अरुळिच्चॆय्युम् पासुरम् इदु। अरुन्दवम् पुरिन्दु कष्टप्पडुगिऩ्ऱवर्गळै विळिक्किऱार् मुऩ्ऩडिगळाल्। अन्दो! मोक्षमडैयवेण्डिय वऴि ऎळिदायिरुक्कच्चॆय्देयुम् अन्द मार्क्कत्तैत् तॆरिन्दुगॊळ्ळामल् अबायङ्गळ् मिक्क कॊडुवऴियिल् सॆल्लुगिऩ्ऱीर्गळे! ऎऩ्गिऱ इरक्कन्दोऩ्ऱ “वीडाक्कुम् पॆऱ्‌ऱि अऱियादु“ ऎऩ्गिऱार्। पॆऱ्‌ऱि-उबायम्। कूडु आक्कि-पऱवैगळिऩ् कूडु कॊम्बुगळालुम् कळ्ळिगळालुमे अडर्न्दिरुप्पदुबोल, उडम्बै ऎलुम्बु तविर वेऱॊऩ्ऱुमिल्लैयाम्बडि उलर्त्ति ऎऩ्ऱवाऱु। उण्डु- १। “कायोडु नीडु कऩियुण्डु वीडु कडुङ्गाल् नुगर्न्दु“ ऎऩ्ऱुम्, २। “वीऴ्गऩियुमूऴिलैयुम् ऎऩ्ऩुमिवैये नुगर्न्दुडलम् ताम् वरुन्दि“ ऎऩ्ऱुम् सॊल्लुगिऱबडिबे तेहम् तरित्तिरुक्कुमळवु मिदबोजनम् पण्णुगिऱबडियेच् चॊल्लुगिऱदु। पिऩ्ऩडिगळिल् ऎम्बॆराऩुडैय तऩ्मैयै ऎडुत्तुरैत्तदु – कायक्लेसरूबमाऩ करुमङ्गळै विट्टॊऴित्तु “श्रीमन्नारायण सरणौ सरणम् प्रबत्ये“ ऎऩ्ऱिरुङ्गळ् ऎऩ्ऱवाऱु। “कायिलैदिऩ्ऱुङ्  गाऩिलुऱैन्दुङ् गदि तेडित् तीयिडै निऩ्ऱुम् पूवलम् वन्दुन् दिरिवीर्गाळ्, तायिलुमऩ्बऩ् पूमगळ् नण्बऩ् तडनागप्, पायऩ्मुरुन्दऩ् कोयिलरङ्गम् पणिवीरे“ ऎऩ्ऱ तिरुवरङ्ग कलम्बगच् चॆय्युळ् काण्ग।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+After [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) mercifully stated that those who know [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) attain him, he was asked ‘it is said that attaining him is very difficult as mentioned in vEdhas “*yagyEna dhAnEna thapasA’nAsanEna* *brAhmaNa vividhishanthi*” (brAhmaNas desire to know emperumAn through rituals, donations, penance and fasting). This being the case, could you say that attaining him is simple?’ by those who are following other means to attain him. AzhwAr responds to them through this pAsuram.
+
+Let us go through the pAsuram and its meanings:
+
+*vIdAkkum peRRIyaRiyAdhu mey varuththik*  
+*kUdAkki ninRuNdu koNduzhalvIr! vIdAkkum*  
+*meypporuLdhAn vEdha mudhaRporuLdhAn viNNavarkku*  
+*naRporuLdhAn nArAyaNan*
+
+****Word for Word Meanings****
+
+vIdu Akkum peRRI aRiyAdhu – not knowing the path to attain mOksham (liberation)  
+mey – physical body  
+varuththi – creating distress through fasting etc  
+kUdu Akki – making it very much like a skeleton, without any strength  
+ninRu – carrying out penance like this for a long time  
+uNdu koNdu – eating thereafter  
+uzhalvIr – Oh those who are toiling!  
+vIdu Akkum – one who can grant mOksham (liberation)  
+mey poruLdhAn – he is certainly a means  
+vEdham mudhal poruLdhAn – he has been shown as the supreme being by sacred texts  
+viNNavarkku – for nithyasUris (permanent dwellers of SrIvaikuNtam)  
+nal poruLdhAn – the enjoyable entity  
+nArAyaNan – it is only [SrIman nArAyaNa](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+
+****vyAkyAnam****
+
+**vIdAkkum peRRi aRiyAdhu** – without knowing which (type of) means will grant liberation. [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) feels amazed that people are considering the insentient type of means such as karmayOgam (path of carrying out ordained deeds) for attaining liberation instead of knowing that the supreme being himself is the means.
+
+**mey varuththikkUdAkki** – punishing the body, while carrying out penance, and making it appear like a skeleton. Aren’t they the people who believe as said in “*thapasA’nASakEna*” (through penance, by fasting)!
+
+**ninRu** – remaining like this for a long time.
+
+**uNdu** – enjoying the benefit of the penance for sometime.
+
+**koNdu uzhalvIr** –Oh those who wander about thinking that by carrying out karmayOgam for some more time, you can attain mOksham! If the text is *konRu uzhalvIr* the meaning will change as those who wander by killing yourself!
+
+**aRiyAdhu mey varuththi . . . .uzhalvIr** – As mentioned in “*vammin pulavIr! Num mey varuththik kai seydhu uymiinO*” for carrying out kainkaryam (service to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)), if one should exert oneself through physical efforts it will be a means for uplifting oneself as well as being sweet to carry out as said in [SrI bhagavath gIthA 9-2](http://githa.koyil.org/index.php/9-2/) “*susukam karththum*”.
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says that it is foolhardy to starve the body and make it into a skeleton, thinking that it is the means to attain liberation.
+
+When told “Alright, we do not know what is the means for liberation. Since you know it, why don’t you mercifully mention it to us”, [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says….
+
+**vIdAkkum mey poruLdhAn nArAyaNan** – his name will announce that he is the means for liberation. Haven’t you heard of his name! AzhwAr is asking whether they have not heard of the authentic source “*nAraSabdhEna jIvAnAm samUha: prOchyathE bhudhai*: I *gathirAlambanam thasya thEna nArAyaNa; smrutha*: II”(the sound \[word\] nArAyaNa denotes the collection of [jIvAthmAs](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/). Since he is the means as well as the end result for those jIvAthmAs, he is called as [nArAyaNa](http://acharyas.koyil.org/index.php/sriman-narayanan/)).
+
+**vIdAkkum mey poruLdhAn** – even the karmas (deeds carried out as per sacred texts) will bear fruit for those who carry them only if they make nArAyaNa happy. Thus these deeds are not the direct means to attain him. Only nArAyaNa is the direct means who grants the end results. Thus, [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says, get rid of the thought that these deeds are the means and carry out service to him.
+
+When asked if there is any other proof that he is the means for liberation, [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says…
+
+**vEdha mudhaRporuLdhAn** – quotations from purusha sUktham and nArAyaNa sUktham are given, as mentioned below:
+
+nArAyaNa sUktham “*nArAyaNam …… pArAyaNam*” (nArAyaNa is the highest means)
+
+purusha sUktham “*uthAmruthathvasyESAna:*” (only the supreme being is the lord for mOksham)
+
+“*amruthasyaisha sEthu*” (he is the bridge for reaching mOksham ).
+
+Thus, it is nArAyaNa who is mentioned in vEdhas as the primary means for attaining mOksha.
+
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) is further asked, “If he is the means, is there any other object which is attained and enjoyed?” He says…
+
+**viNNavrakkum naRporuLdhAn** – he is the entity who is enjoyed by the nithyasUris in SrIvaikuNtam.
+
+**vEdha mudhaRporuLdhAn viNNavarkku naRporuLdhAn** – vEdhas clearly state, as in SrI vishNu sUktham “*thadh vishNO*: *paramam padham sadhA paSyanthi sUraya:* ” (that is SrIvaikuNtam; the nithyasUris keep looking at him constantly); as in purusha sUktham uththara bhAgam (end part) “*yO dhEvEbya Athapathi* I *yO dhEvAnAm purOhitha*: ” (one who remains for nithyasUris and one who is the object of attainment from time immemorial…); and as said in subhAlO’panishath “S*araNam gathir nArAyaNa*: ” (it is nArAyaNa who is both means and the object of attainment).
+
+When asked who is he who remains as both means and object of attainment, [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says …
+
+**nArAyaNan** – it is nArAyaNa. The implied meaning is that this name shows as to who is the means and object of attainment.
+
+We will take up 14^(th) pAsuram next.
 </details>
 </details>
 
@@ -755,6 +1995,96 @@ and the world will not praise them:
 “पिणच्चमयर्” – देहदण्डनॆ माडुत्ता हॆणदन्तॆ, जीवच्छवगळागि बाळुव अन्यमतदवरु- नारायणनन्नु आश्रयिसिदवरु अवरु. 
 
 आळ्वाररु हेळुत्तारॆ- नन्न रक्षकनागि, नन्नन्नु नरकभाजननागदन्तॆ उद्धरिसुव सर्वेश्वरनाद श्रीमन्नारायणन नामस्मरणॆयन्नु माडदॆ, अवन हिरिमॆयन्नु कीर्तिसदॆ इरुव इतर मतदवरु आडुव मातन्नु मातन्नु केळि, अदरल्लि आशॆपट्टु, अदरन्तॆ नडॆदु, अनेकरु अधोगतिगॆ होगुत्तारल्ल\!
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**नारायणऩ्** = नारायणऩॆऩ्ऱुन् दिरुनाम मुडैयवऩुम्  
+**ऎऩ्ऩै आळि** = (विसेषित्तु) अडियेऩै आट्कॊळ्बवऩुम्  
+**नागत्तु सेरामल् काक्कुम्** = (अडियार्गळै) नरगम्बोग वॊट्टामल् कात्तरुळ्बवऩुमाऩ  
+**तिरुमाल् तऩ्** = तिरुमालिऩदु  
+**पेर् आऩ** = तिरुनामङ्गळायुळ्ळवऱ्‌ऱै  
+**पेस पॆऱाद** = सङ्गीर्त्तनम् पण्णुम् पाक्कियमऱ्‌ऱवर्गळाऩ  
+**पिणम्** = जीवच्चव मॆऩ्ऩलाम्बडियुळ्ळ पाह्यगुत्रुष्टि मदस्तर्गळ्  
+**पेस** = (अबार्त्तङ्गळैप्) पिदऱ्‌ऱ  
+**केट्टु** = अवऱ्‌ऱैक्केट्टु  
+**पलर्** = पलबेर्गळ्  
+**आसैप्पट्टु** = ताङ्गळुम् अप्पडिये पाह्य कुत्रुष्टिगळायॊऴिय विरुम्बि  
+**आऴ्वार्** = अगोगदियै यडैन्दॊऴिवर्
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+इव्वुलगिल् तेवदान्दा पक्तर्गळुम् उबायान्दर निष्टर्गळुमे मलिन्दु किडक्किऱार्गळे! ऎऩ्ऱु वयिऱॆरिन्दु पेसुगिऱार्। कैल लोगसम्रक्षगऩाय् नरगनासऩाऩ श्रीमन्नारायणऩुडैय तिरुनामङ्गळै सङ्गीर्त्तनम्बण्णि वाऴलामायिरुक्क, अप्पडि वाऴ्वदऱ्‌कुप् पाक्कियमऱ्‌ऱवर्गळाय् “जीवच्चवङ्गळ्“ ऎऩ्ऱु इगऴ्वदऱ्‌कुत् तगुन्दवर्गळायुळ्ळ मदान्दरस्तर्गळ् तेवदान्दरङ्गळुक्कुच् चिऱप्पागवुम् उबायान्दरङ्गळुक्कु पुगऴ्च्चियागवुम् ऎदैयावदु वाय्वन्दबडि पिदऱ्‌ऱिक्कॊण्डिरुक्किऩ्ऱऩर्, पल पाविगळ् अप्पिदऱ्‌ऱल्गळैक् केट्टु “नामुम् इवर्गळैप्पोलवे तेवदान्दर पक्तर्गळायुम् उबायान्दर निष्टर्गळायुम् इरुक्कलामे“ ऎऩ्ऱु अवर्गळुडैय निलैमैयिले आसैगॊण्डु इव्वऴियाले अदोगदियै अडैन्दॊऴिगिऩ्ऱदे इव्वुलगम्!, नल्ल पेच्चुप् पेसिऩाल् सॆविमडुत्तुक् केट्टुगप्पार् आरूमिल्लैये, आत्मनासत्तै विळैक्कवल्लै पेच्चुक्कळे पॊलिवुबॆऱुगिऩ्ऱऩवे! ऎऩ्ऱु परिदबित्तुप् पेसिऩारायिऱ्‌ऱु।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) was asked “You say that nArAyaNa is both the means and object of attainment. But many in the world do not believe this. What is the reason for this?”. AzhwAr responds “This is the handiwork of people who belong to contrary philosophies who are unfit even to talk about him”.
+
+Let us go through the pAsuram and its meanings:
+
+*nArAyanan ennai ALi naragaththuch*  
+*chErAmal kAkkum thirumAL than pErAnA*  
+*pEsappeRAdha piNachchamayar pEsakkEttu*  
+*AsaippattAzhwAr palar*
+
+****Word for Word Meanings****
+
+nArAyaNan – one who has the divine name of nArAyaNa  
+ennai ALi – one who has made me as his servitor  
+naragaththu sErAmal kAKkum – one who protects (his followers) from coming to samsAram (materialistic realm)  
+thirumAL than – thirumAl’s  
+pEr Ana – divine names  
+pEsa peRAdha – those who are unfortunate in not reciting (such divine names)  
+piNam – walking like a corpse  
+samayar – those who do not believe in vEdhas or who misinterpret vEdhas  
+pEsa – babbling  
+kEttu – hearing such words  
+palar – many people  
+Asaippattu – desiring to be such disbelievers or misinterpreters of vEdhas  
+AzhwAr – they will also fall into that rut.
+
+****vyAkyAnam****
+
+**nArayaNan ennai ALi** – [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says that he is not bothered about the others. SrIman nArayaNa has made him his servitor.
+
+**nArayaNan ennai ALi** – [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), who is the lord of all the worlds, has such deep affection for AzhwAr that he kept AzhwAr on one side of a weighing balance and all the others on the other side. When such is the case, why should AzhwAr bother about the others!
+
+**nArAyaNan ennai ALi** – [emperumAnAr (bhagavath rAmAnujar)](http://acharyas.koyil.org/index.php/emperumanar/) in line with this verse, wrote in his [SaraNAgathi gadhyam](https://divyaprabandham.koyil.org/index.php/2015/12/saranagathi-gadhyam-5-part-5/) “*akila jagath swAmin asmath swAmin*” (emperumAn is the lord of all the worlds; he is also my lord)
+
+When asked as to how [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) protected him, [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says..
+
+**naragaththuch chErAmal kAkkum** – by ensuring that I do not get involved with samsAram (materialistic realm) which is like cruel hell, emperumAn protected me. This samsAram is more cruel than the other hells such as rUru, etc. Those hells are very well known for their cruelty and hence one would be wary of them. In the case of samsAram, superficially it would appear that it is very good and hence people would think that they need not fear it and indulge in their desires. Thus this samsAram is very cruel. Both in the previous pAsuram and in this pAsuram, it has been mentioned that nArAyaNa is both the means and the object of attainment. There is a small difference between the two pAsurams. Means would mean both granting of what is desired and removal of hurdles. The previous pAsuram stressed on granting of what is desired in the verse *vIdAkkum meypporuLdhAn nArAyaNan* while in this pAsuram the stress is on the removal of hurdle *nArAyaNan ennai ALi naragaththuch chErAmal kAkkum*.
+
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) was asked as to why [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is coming now to protect him from hell when he had allowed AzhwAr to be in this hell from time immemorial. AzhwAr says..
+
+**thirumAL** – since he is the consort of *purushakArabhUthai* (one who is playing the recommendatory role) SrI mahAlakshmi, due to that relationship he has made AzhwAr as his servitor.
+
+**thirumAL** – one who is infatuated with SrI mahAlakshmi. Even though he is nArAyaNa \[supreme being\] since he is also totally affectionate towards her, could he bear if she frowns? How can he look up her face if he disregards [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) who is her servitor?
+
+**nArAyaNan than pErAna** – the divine names of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) which denote his supremacy and his infatuation with her.
+
+**pErAna** – his thousand names as denoted by the verses “*dhEvO nAmasahasravAn*” (lord with a thousand names), “*pErAyiram koNdadhOr pIdudaiyan nArAyaNan*” (nArAyaNa who has a thousand names due to which he has greatness), “*pErum OrAyiram piRa pala udaiya nArAyaNan*” (nArAyaNa who has a thousand names and many other qualities).
+
+**pEsappeRAdha piNachchamayar** – those belonging to other philosophies, who do not have the good fortune as a result of which they are like corpses.
+
+**piNachchamayar** – this could be construed as those belonging to decaying philosophies (like a corpse)
+
+**nArAyaNan …..pErAna pEsappeRAdha piNachchamayar** – isn’t it apt to call those who do not know him who is the only life for all the worlds and those philosophies which they belong to, as being like corpse!
+
+**pEsakkEttu** – hearing that whatever has been said in vEdhas is not correct and what has been said outside the vEdhas only is true.
+
+**Asaippattu** – being drawn towards them \[who speak against vEdhas\], thinking that only these are true
+
+**AzhwAr palar** – There are many who get drawn towards the samsAram, in this way.
+
+We will move on to the 15^(th) pAsuram next.
 </details>
 </details>
 
@@ -814,6 +2144,83 @@ went with the boy to see the lord:
 
 याव याव देवरन्नुपूजिसिदरू, अदु कडॆयल्लि, श्रीमन्नारायणन पूजॆये आगि परिणामगॊळ्ळुत्तदॆ.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**पल तेवर्** = पल तेवर्गळ्  
+**ऎन्द** = तुदिक्कुम्बडियाग  
+**पऴ** = पूमियै  
+**कडन्दाऩ्** = अळन्दवऩाऩ सर्वेच्वरऩुडैय  
+**पादम्** = तिरुवडिगळिले  
+**मलर्** = पुष्पङ्गळै  
+**एऱ इट्टु** = समर्प्पित्तु  
+**इऱैञ्जि** = वणङ्गि  
+**वाऴ्त्त वलर् आगिल्** = मङ्गळासासनम् पण्ण वल्लवर्गळाऩाल्,  
+**नीऱ्‌कण्डऩ् कण्ड निलै** = नीलगण्डऩागिय रुत्रऩिडत्तिल् काणत्तक्क निलैमै  
+**माऱ्‌कण्डऩ् कण्ड वगैये** = मार्क्कण्डेयऩ् प्रत्यक्षमागक् कण्डविदमागवे  
+**वरुम् कण्डीर्** = सित्तिक्कुङ्गिडीर्
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+*म्रुगण्डु महर्षियऩ् पुत्तिरऩाऩ मार्क्कण्डेयऩ् कुमारप्परुवत्तिल् वीदियिल् विळैयाड निऱ्‌कैयिल् अव्विळैयाट्टैक् कण्डुगॊण्डु मादा पिदाक्कळुम् मगिऴ्न्दिरुक्कुम् पोदु “इप्पिळ्ळैक्कु मरणगालम् कुऱुगिविट्टदु“ ऎऩ्ऱु असरीरि वाक्कियम् ऒऩ्ऱु तिडीरॆऩ्ऱु सॆवियिल् विऴप्पॆऱ्‌ऱ अत्ताय्दन्दैयर् मिगवुम् परिदाबङ्गॊण्डु निऱ्‌क, अदैक्कण्ड मार्क्कण्डेयऩ् “नीङ्गळ् सिऱिदुम् वरुन्द वेण्डा, म्रुत्युवै नाऩे परिहरित्तुक् कॊळ्ळक्कडवेऩ्“ ऎऩ्ऱु सॊल्लि अऩ्ऱु मुदलागप् परमसिवऩै यडिबणिन्दु वरुगैयिल्, सिवबिराऩ् “इवऩो नम्मै रक्षगऩाग निऩैत्तु नम्मैत् तॊऴुदुगॊण्डु नम् कै पार्त्तिरुक्किऩ्ऱाऩ्, श्रीमन्नारायणऩे सरर्वरक्षगऩ् ऎऩ्गिऱ परमार्त्तम् इवऩुक्कुत् तॆरियविल्लै पोलुम्, अदऩै इवऩुक्कु नाम् तॆरिविप्पदु नऩ्ऱु, तॆरिविया तॊऴिन्दोमागिल् अनियायमाय् इवऩ् मोसम् पोय्विडुवाऩ्, मरुत्युवैत् तप्पवेणुमॆऩ्ऱु नम्मै वऴिबडुगिऩ्ऱ इवऩुक्कु नामे ऒरु पुगलिडम् काट्टिक् कॊडुत्तोमाग वेणुम्“ ऎऩ्ऱॆण्णि “मार्क्कण्डेया! ऎऩ्ऩै नी रक्षगऩाग निऩैत्तुत् तॊऴुगिऩ्ऱाय्, नाऩुम् नीयुम् श्रीमन्नारायणऩुडैय रक्ष्यवर्क्कत्तिल् सेर्न्दवर्गळेयऩ्ऱि उऩक्कु नाऩ् रक्षगऩाग प्राप्तऩल्लेऩ्, सर्वरक्षगऩ् अन्द श्रीमन्नारायणऩॊरुवऩे, आऩबिऩ्बु अवऩैये अऴ पणिन्दु नी अबिमदम् पॆऱक्कडवाय्“ ऎऩ्ऱु सॊल्लि अवऩै ऎम्बॆरुमाऩ् तिरुवडिगळिले कॊण्डु निऱुत्ति “इवऩै अनुक्रहित्तरुळवेणुम्“ ऎऩ्ऱु पिरार्त्तित्तु, पगवत्किरुबैयाले नीण्ड आयुळैप्पॆऱुवित्ताऩ् परमसिवऩ् – ऎऩ्बदु मार्क्कण्डेयऩुडैय वरलाऱ्‌ऱिऩ् सुरुक्कम्। १। “पुक्कडिमैयिऩाल् तऩ्ऩैक् कण्ड मार्क्कण्डेयऩवऩै, ऎऩ्ऱुम् २। “मार्क्कण्डेयऩुम् करिये“ ऎऩ्ऱुम्, ३। “कण्डुन्दॆळिन्दुङ् गऱ्‌ऱार् कण्णऱ्‌कळाऩ्ऱि यावरो, वण्डुण् मलर्त्तॊङ्गल् मार्क्कण्डेयऩुक्कु वाऴुनाळ्, इण्डैच्चडैमुडि यीसऩुडऩ् कॊण्डु उसाच्चॆल्लक्, कॊण्डङ्गुत् तऩ्ऩॊडुङ् गॊण्डुडऩ् सॆऩ्ऱदुणर्न्दुमे“ ऎऩ्ऱुम् तिरुवाय्मॊऴियिल् नम्माऴ्वारुम्, ४। “मऩ्ऩु नाऩ् मऱै मामुऩि पॆऱ्‌ऱमैन्दऩै मदियाद वॆङ्गूऱ्‌ऱन् दऩ्ऩैयञसि, निऩ्सरणॆऩच् चरणाय्त् तगविल् कालैऩैयुग मुऩिन्दॊऴियाप्, पिऩ्ऩैयॆऩ्ऱुम् निऩ् तिरुवडि पिरियावण्ण मॆण्णिय पॊरुळ्“ ऎऩ्ऱु पॆरिय तिरुमॊऴियिल् तिरुमङ्गैयाऴ्वारुम् अरुळिच्चॆय्दवै काण्ग। सिल पुराणङ्गळिल् मेलॆऴुन्द वारियागप् पार्क्कुम्बोदु परमसिवऩे मार्क्कण्डेयऩुक्कु अबयमळित्त्तागक् काणप्पडिऩुम् महाबारत्तिल् आरण्यबर्वत्तिल् नूऱ्‌ऱुत् तॊण्णूऱ्‌ऱिरण्डा मत्यायत्तिल् मार्क्कण्डेयऩ् ताऩे तरुमबुत्तिररै नोक्किच् चॊल्लुमळविल् श्रीमन्नारायणऩुडैय वार्त्तैगळै अनुवदिक्कुमिडत्तु “पित्रु॥।कद:“ ऎऩ्ऱुळ्ळ च्लोगत्तिऩाल् इवऩ् श्रीमन्नारायणऩैच् चरणम् पुगुन्दवऩॆऩ्बदु नऩ्गु विळङ्गुम्। श्रीबागवदत्तिलुम् पऩ्ऩिरण्डाम् स्कन्दत्तिल् ऎट्टामत्यायत्तिल् – “आरादयऩ्॥।सुदुर्जयम्“ (कग) ऎऩ्ऱदु काण्ग। मार्क्कण्डेयऩुडैय वरलाऱु इप्पडिप्पट्टदॆऩ्ऱु तॆरिन्दबिऩ् इऩि इप्पासुरत्तिऩ् करुत्तै आराय्मिऩ् – “उलगळन्द पॆरुमाऩुडैय तिरुवडिगळिल् पुष्पङ्गळैप् पणिमाऱिप् पल्लाण्डु पाड वल्लराऩाल् नीऱ्‌कण्डऩ् कण्डनिलै माऱ्‌कण्डऩ् कण्ड वगैये वरुङ्गण्डीर्“ ऎऩ्ऱाल् इदऱ्‌कुक् करुत्तु यादॆऩिल्, केण्मिऩ्। मार्क्कण्डेयऩ् परमसिवऩिडत्तिल् (श्रीवैगुण्ड प्राप्तियागिऱ) मोक्षत्तै विरुम्बिप् पणिन्दाऩल्लऩ्, वाऴ्नाळैये विरुम्बिप्पणिन्दाऩ्, अन्दप् पलऩैयुम् अळिक्क योक्यदैयऱ्‌ऱवऩाय् अन्द रुत्रऩ् श्रीमन्नारायणऩ् पक्कलिल् अवऩै आच्रयिप्पदु अप्पॆरुमाऩ् मूलमाग रक्षणम् सॆय्वित्ताऩ्, आगवे, “तेवदान्दरङ्गळ् परम्बरयाग ऒरुगाल् रक्षगङ्गळागुमेयऩ्ऱि साक्षत्ताग रक्षगङ्गळाग माट्टा, श्रीमन्नारायणऩॊरुवऩे सागषात् रक्षगऩावाऩ्“ ऎऩ्ऱु मार्क्कण्डेयऩ् कैगण्डऱिन्द परमार्त्तम् तेऱिऩदागुम् ऎऩ्गै। नेराग ऎम्बॆरुमाऩैये नीङ्गळ् आरादिक्कुम् पक्षत्तिल् मार्गण्डेयऩ् च्रम्बट्टुत् तॆरिन्दुविट्टदागत् तेऱुम् ऎऩ्ऱवाऱु नीण्डगण्डऩागिय सिवऩिडत्तुक् काणक् कूडिय निलैमै (अदावदु-इवऩ् ऒऩ्ऱुक्कुम् उदवादवऩ् ऎऩ्ऱु तॆरिन्दुगॊळ्ळक्कूडिय स्तिदि), अदै मार्क्कण्डेयऩ् पण्डु तॆरिन्दुगॊण्डाऩ्, नीङ्गळुम् अदै इप्पोदु तॆरिन्दु कॊण्डीर्गळॆऩ्ऩलाम् – सागषात्ताक् नीङ्गळ् ऎम्बॆरुमाऩैये आरादिप्पीर्गळागिल्, ऎऩ विरिक्क। इप्पाट्टिऩ् पॆरियवाच्चाऩ् पिळ्ळै वियाक्कियाऩत्तिल् “मार्क्कण्डेयऩ् महादेवऩै मोगषार्त्तमागच् चॆऩ्ऱु आच्रयिक्क, मोक्षप्रदऩ् ईच्वरऩेयॆऩ्ऱु काट्टुमिदुवे उळ्ळदॆऩ्ऱु रुत्रऩ् काट्टक्कण्डु इदुवे इवऩुक्कुळ्ळ तॆऩ्ऱु मार्क्कण्डेयऩ् कण्डवगैये सित्तिक्कुम्, अव्यव हिदमाग सर्वेच्वरऩ् तिरुवडिगळै आच्रयिक्क वल्लरागिल् मार्क्कण्डेयऩ् कण्डवगैये सित्तिक्कुम्,“ ऎऩ्ऱिरुक्कुम् श्रीसूक्तिगळिल् उळ्ळ मोक्ष सप्तम् परमबदानानुबरूबमाऩ मोक्षत्तैक् कुऱिप्पदऩ्ऱु, “***“ ऎऩ्ऱु ऒरु तेसविसेषत्तैक् कुऱिक्कॊण्डु कीदैयिऱ्‌ सॊऩ्ऩ कट्टळैयिले, इन्द तेसत्तिलेये म्रुत्यु इल्लामैयागिऱ मोक्षत्तैच् चॊल्लुगिऱदॆऩ्ऱु कॊळ्ग। मार्क्कण्डेयऩ् ताऩ् सिरञ्जीविया यिरुक्कवेणुमॆऩ्ऱु उबासित्तवऩाग इदिहासबुराणङ्गळिऱ्‌ वुऱप्पडुगिऱाऩेयऩ्ऱि, पुरमबुरुषार्त्त लक्षण मोक्षत्तै विरुम्बिऩ्ऩागक् वुऱप्पट्टिलऩ्। पॆरिय तिरुमॊऴियिल् (५-८-६) “मऩ्ऩु नाऩ् मऱै मामुऩि पॆऱ्‌ऱ मैन्दऩै॥॥। पिऩ्ऩैयॆऩ्ऱुम् निऩ्दिरुवडि पिरियावण्ण मॆण्णिय पॊरुळ्“ ऎऩ्ऱविडत्तु वियाक्कियाऩत्तिलुम् इदु स्पष्टम्। अन्द वियाक्कियाऩमरुळिय पॆरियवाच्चाऩ् पिळ्ळै तामे इव्विडत्तिल् “मार्क्कण्डेयऩ् महादेवऩै मोक्षार्त्तमागच् चॆऩ्ऱु आच्रियिक्क“ ऎऩ्ऱदु रुत्रऩैप् पऱ्‌ऱिऩ परिहासोक्तियाग विडुक्कुम्। “ इवऩ् ऒरु महा तेवऩाम्, इवऩिडत्तिल् ऒरु पॆरिय मोक्षत्तै विरुम्बि ऒरुवऩ् वन्दु पणिन्दाऩाम्, अप्पप्प! इन्द मोक्षम् नम्मालागादु ऎऩ्ऱु वेऱ्‌ऱुवासल् काट्टिऩाऩाम्“ ऎऩ्ऱु परिहसित्तुच् चॊऩ्ऩवाऱु। नीऱ्‌कण्डऩ् – “नीलम्“ ऎऩ्ऱ वडसॊल् “नील्“ ऎऩ्ऱु सिदैन्दु नीऱ्‌कण्डऩॆऩ्ऱायिऱ्‌ऱु। “नीलार् कण्डत्तम्माऩ्“ ऎऩ्ऱ तिरुवाय्मॊऴि काण्ग। अऩ्ऱिये, “नीर्क्कण्डऩ्“ ऎऩ इडैयिऩ रगरप्पडाङ्गॊळ्ळिल्, विषजलत्तैक् कऴुत्तिले कॊण्डवऩॆऩ्ऱदागुम्। मार्क्कण्डऩ् – “मार्क्कण्डेयऩ्“ ऎऩ्ऱ वडसॊऱ्‌सिदैवु। इप्पाट्टिऩ् पिऩ्ऩडिगट्कु मऱ्‌ऱुम् पलवगैयागक् करुत्तुक्कूऱ इडमुण्डु। वल्लार्वाय्क् केट्टुणर्ग।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+In the previous pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) said that many people (in samsAram, the materialistic realm) get into the muddle of samsAram repeatedly. Instead of suffering like that, AzhwAr asks people to know that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is the apt entity to be attained. Many deities, who are attained by samsAris, carry out kainkaryam (service) to him and there are some people who carry out such kainkaryam directly to emperumAn. AzhwAr tells samsAris to be like these people and carry out kainkaryam directly to emperumAn.
+
+Let us go through the pAsuram and its meanings:
+
+*pala dhEvar Eththap padi kadandhAn pAdham*  
+*malarERa vittiRainji vAzhththa valar Agil*  
+*mArkkaNdan kaNda vagaiyE varum kaNdIr*  
+*nIrkkaNdan kaNda nilai*
+
+****Word for Word Meanings****
+
+pala dhEvar – many dhEvathAs (deities who are attained by samsAris)  
+Eththa – to be praised  
+padi – earth  
+kadandhAn – [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who measured, his  
+pAdham – divine feet  
+malar – flowers  
+Era vittu – offering  
+iRainji – worshipping  
+vAzhththa valar Agil – if you are able to praise him  
+nIrkkaNdan kaNda nilai – the position of rudhra who has poisoned neck  
+mArkkaNdan kaNda vagaiyE – the way (sage) mArkkaNdEya saw directly  
+varum kaNdIr – you would see that this happens
+
+****vyAkyAnam****
+
+**pala dhEvar Eththap padi kadandhAn** – [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) measured the worlds in such a way that all the celestial entities praised him. Hasn’t it been celebrated in the mAngaLyasthavam of SrI vishNu dharmam “*Sanghais surANAm dhivi bhUthalasthais thathA manushyair kaganE cha kEcharai*: I *sthutha: kramAn ya: prachkAra sarvadhA mamAsthu mAngaLya vivruthdhayE hari:* II ” (let that hari (emperumAn) who was praised when he kept his divine feet (during thrivikrama incarnation) by the celestial entities in heaven, by the people on earth and by those who keep wandering in the skies, enlarge my auspiciousness)!
+
+**pala dhEvar Eththa** – when pithAmaha (grandfather) brahmA himself praised [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) with apt hymns from vEdhas and washed the divine feet of emperumAn when he took the incarnation of thrivikrama, is it required to tell about other celestial entities!
+
+**pala dhEvar Eththap padi kadandhAn** – even those who considered themselves as *ISvarOham (*they were the Lords), praised [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) after coming under his divine feet.
+
+**pAdham malar ERa vittiRainji vAzhththa valarAgil** – if you are capable of praising him after offering thuLasi, water lily, lotus, bael (a type of citrus flower) etc on his divine lotus feet.
+
+**padi kadandhAN pAdham ….. vAzhththa valarAgil** – [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says “you are doing this even now, but not at the divine feet of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)”.
+You are doing this at the feet of those celestial entities who praised emperumAn earlier (during his thrivikrama incarnation). Instead of praising *SarIri* (one who dwells inside the soul), you are praising other *SarIrabhUthas* (those who are a part of his divine body).
+
+**pala dhEvar Eththap padikadandhAn pAdham vAzhththa valarAgil** – why don’t you people carry out the service at the divine feet of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) instead of at the feet of those entities who are serving emperumAn?
+
+**valar Agil** – [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) feels that people of this type are rare. While in the previous pAsuram he said *AzhwAr palar* (those who repeatedly get entrenched in samsAram are many), here he says that those who carry out service directly to emperumAn are very few.
+
+**mArkkaNdan…..** – the words should be rephrased as *nIrkkaNdan kaNda nilai mArkkaNdan kaNda vagaiyE varum kaNdIr* **–** you can also see the way that mArkkaNdEya (sage) saw in rudhra’s position. When mArkkaNdEya asked rudhra for lengthy longevity and mOksham thereafter, rudhra showed him that it is only janArdhana ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)) who is capable of granting mOksha.
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says that we can also see the same situation that mArkkandEya saw in rudhra.
+
+This narrative (the discourse between rudhra and mArkkaNdEya) is explained in the 12^(th) skandha (volume) of Srimadh bhAgavatham (treatise on the incarnations of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)) as well as in the AraNya parvam of mahAbhAratham. It has been widely quoted by many [AzhwArs](http://acharyas.koyil.org/index.php/azhwars/), in praise of emperumAn.
+
+We will take up the 16^(th) pAsuram next.
+</details>
 </details>
 
 ## १६ निलैमन्नुमॆन्नॆञ्ज मन्नान्ऱु,
@@ -868,6 +2275,95 @@ and destroyed the many enemies of the Pandavas:
 कौरव पाण्डवर नडुवॆ महाभारत युद्धवु तॊडगितु. अदु कॆलवु दिनगळु मुन्दुवरियितु. ऒन्दु दिन दुर्योधननु बेरॊन्दु कडॆगॆयुद्धक्कॆ होगबेकायितु. अन्दु कौरवरु चक्रव्यूहवन्नु रचिसिदरु. अदन्नु भेदिसुवुदु अभिमन्युविगॆ तिळिदित्तु. अवनु व्यूहवन्नॊडॆदु ऒळनुग्गि, बहळ चुरुकिनिन्द युद्धमाडिदनु. अवनिगॆ अदरिन्द हॊरक्कॆ बरलागदन्तॆ व्यूहद बागिलिगॆ जयद्रथनन्नु निल्लिसिद्दरु. अवनिगॆ अदर अरिवागद्दरिन्द, अल्लिये होराडुत्ता, जयद्रथनिन्द मडिदनु. ई विषय अभिमन्युविन तन्दॆयाद अर्जुननिगॆ तिळियितु. जयद्रथनन्नु मरुदिन सूर्यास्तदॊळगॆ कॊल्लुवुदागि अवनु शपथमाडिदनु. मरुदिन कौरवरु जयद्रथनन्नु बच्चिट्टरु. युद्ध नडॆयितु. अनेक राजरु मडिदरु. सञ्जॆयाघुत्त बन्तु. जयद्रथनन्नु अर्जुननु काणले इल्ल. तन्न प्रतिज्ञॆगॆ भङ्ग बन्दरॆ तानु अग्निप्रवेश माडबेकागित्तु. आग श्रीकृष्णनु रथद गालियॊन्दन्नु सूर्यनिगॆ मरॆयागि जोडिसिदनु. कूडले सूर्यनु मुळुगिदन्तॆयू, भूमिय मेलॆ कत्तलॆ कविदन्तॆयू कण्डु बन्तु. जयद्रथनु नगुनगुत्त अवन मुन्दॆ बन्दु निन्तनु. श्रीकृष्णनु कूडले अवनन्नु कॊल्लुवन्तॆ आज्ञापिसुत्ता, मरॆमाडिद्द चक्रवन्नु हिन्दक्कॆ तॆगॆदुकॊण्डनु. अर्जुननु जयद्रथवन्नु कॊन्दनु. अवन प्रतिज्ञॆ नॆरवेरितु. 
 
 आळ्वाररु हेळुत्तारॆ- आश्रितनाद अर्जुनन प्रतिज्ञॆयु फलिसुवन्तॆ हगलन्नु रात्रियागिसिद मायकारनाद सर्वेश्वरन सामर्थ्यवन्नू रक्षणॆयन्नू अरितु, नन्न मनस्सु अवनल्लिये नॆलॆगॊण्डिदॆ.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**अन्नाऩ्ऱु** = पारदयुत्तम् नडन्द अक्कालत्तु  
+**तेवर् तलै मऩ्ऩर् तामे** = तेवादिदेवऩाऩ ताऩे  
+**माऱ्‌ऱु आग** = ऎदिरियायिरुन्दु कॊण्डु  
+**पल मऩ्ऩर्** = पल अरसर्गळ्  
+**पोर्** = युत्तक्कळत्तिल्  
+**माळ** = मडिन्दु पोम्बडियागवुम्  
+**वॆम् कदिरोऩ्** = सूर्यऩ्  
+**माय** = (अगालत्तिल्) अस्तमिक्कुम्बडि यागवुम्  
+**पॊऴिल् मऱैय** = पूमण्डलम् मुऴुदुम् इरुळ् मूडुम्बडियागवुम्  
+**तेर् आऴियाल्** = सक्करायुदत्तिऩाल्  
+**मऱैत्ताराल्** = (सूर्यऩै) मऱैत्त पॆरुमाऩाले  
+**ऎऩ् नॆञ्जम्** = ऎऩदु (सञ्जमाऩ) मऩमाऩदु  
+**निलै मऩ्ऩुम्** = सलिप्पऱ्‌ऱु निलै निऱ्‌कप् पॆऱ्‌ऱदु।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+अलैबाय्न्दु कॊण्डिरुन्द ऎऩ् मऩमाऩदु ऎम्बॆरुमाऩ् आच्रिदर्क्काग उऴैक्कुन् दऩ्मैगळैक् केट्टऱिन्दवाऱे “इप्पडिप्पट्ट ऎम्बॆरुमाऩुक्कु अडिमैप् पट्टवर्गळाग नाम् अमैन्दुविट्टोमाऩ पिऩ्बु इऩि नमक्कु यादु कवलै? ऎऩ्ऱु तेऱि निलैबॆऱ्‌ऱु विट्टदॆऩ्गिऱार्। “अन्नाऩ्ऱु॥।तेराऴियाल् मऱैत्ताराल् ऎऩ्ऩॆञ्जम् निलैमऩ्ऩुम्“ ऎऩ्ऱु अन्वयम्। “तेवर् तलैमऩ्ऩर्“ ऎऩ्ऱदु ऎम्बॆरुमाऩै, “राजादिराजस्सर्वेषाम्“ ऎऩ्ऱुम् “अयर्वऱुम्मरर्गळदिबदि“ ऎऩ्ऱुम् सॊल्लुगिऱबडिये। तामे माऱ्‌ऱाग – तुर्योदनादिगळै ऎम्बॆरुमाऩ् पाण्डवर्गळिऩ् सत्तुरुक्कळॆऩ्ऱु निऩैत्तिलऩ्, तऩ्ऩुडैय सत्तुरुक्कळॆऩ्ऱे निऩैत्ताऩ्, इदु ऎङ्ङऩे तॆरिगिऩ्ऱदॆऩ्ऩिल्, तादु ऎऴुन्दरुळिऩबोदु विदुरर् तिरुमाळिगैयिले अमुदु सॆय्दुबोग, अह्दऱिन्द तुर्योदऩऩ् “***“ (पिष्मासार्यरैयुम् त्रोणासार्यरैयुम् ऎऩ्ऩैयुम् विट्टुप् पळ्ळिच्चोऱ्‌ऱै एऩ् उण्डाय्?) ऎऩ्ऱु कण्णबिराऩैक् केट्क, अदऱ्‌कु उत्तरमरुळिच् चॆय्वदु काण्मिऩ् – “***“ (सत्रुविऩ् सोऱ्‌ऱैयुम् उण्णलागादु, सत्रुवुक्कुच् चोऱुम् इडलागादु, ऎऩदु उयिर्निलैयागिय पाण्डवर्गळै “नी त्वेषिप्पदऩाल् ऎऩक्कु सत्तुरुवे, आऩदुबऱ्‌ऱिये उऩ्ऩिडम् नाऩ् उण्णवरविल्लै) ऎऩ्ऱाऩ्। आगवे, आच्रिदर्गळुडैय पगैवर्गळैत् तऩ्ऩुडैय पगैवर्गळागवे कॊळ्ळुम् ऎम्बॆरुऩुडैय अबिसन्दियै अऱिन्दु इङ्गु “तामे माऱ्‌ऱाग“ ऎऩ्ऱरुळिच् चॆय्दारॆऩ्ग। * मलैबुरैदोळ् मऩ्ऩवरुम् मारदरुम् मऱ्‌ऱम् पलर् कुलैय नूऱ्‌ऱुवरुम् पट्टऴियप् पार्त्तदऩ् सिलैवळैयत् तिण्डोमेल् मुऩ्ऩिऩ्ऱदुबऱ्‌ऱिप् “पलमऩ्ऩर् पोर्माळ“ ऎऩ्ऱरुळिच् चॆय्यप्पट्टदु। वॆङ्गदिरोऩ्मायप् पॊऴिल्मऱैयत् तेराऴियाल् मऱैत्त वरलाऱु वरुमाऱु – अर्जुनऩ् पदिऩ्मूऩ्ऱानाट् पोरिल् तऩ् मगऩाऩ अबिमन्युवैक् कॊऩ्ऱ जयत्रदऩै मऱुनाळ् सूर्यऩ् अस्तमिप्पदऱ्‌कु मुऩ्ऩे कॊल्वदागप् पल पिरदिज्ञैगळ् सॆय्य, अदु निऱैवेऱक् कूडादॆऩ्ऱु अन्द जयत्रदऩै ऎदिरिगळाल् उट्पुग मुडियादबडियाग व्यूहत्तिले निऱुत्तिक् काप्पाऱ्‌ऱिक् कॊण्डिरुन्द राजाक्कळ् मुऩ्ऩे, श्रीगिरुष्णऩ् पगल् नाऴिगै मुप्पदुम् सॆऩ्ऱदागत् तोऩ्ऱुम्बडि, निऩैवऱिन्दु कारियञ्जॆय्युम् तऩदु सक्करायुदत्तैक् कॊण्डु सूर्यऩै मऱैक्क, “आदित्यऩ् अस्तमित्ताऩ्, इऩिनमक्कुप् पिराणबयमिल्लै, अर्जुनऩ् पिरदिज्ञै सॆय्दिरुक्किऱबडिये अक्नि प्रवेसम् सॆय्यप्पोवदैक् कण्डु कळिप्पोम्“ ऎऩ्ऱॆण्णि जयत्रदऩ् वॆळिप्पट्टु निऩ्ऱवळविले कण्णबिराऩ् सुदर्स नाऴ्वाऩै मीट्टुक्कॊळ्ळ, सूर्यऩ् इऩ्ऩुम् अस्तमिक्कविल्लैयॆऩ्ऱु उणर्न्दुगॊण्ड अर्जुनऩ् उडऩे तऩदु अम्बैक् कॊण्डु अन्द जयत्रदऩैत् तलैयऱुत्तुविट्टऩऩ् ऎऩ्बदाम्। कोडिसूर्य प्रगासाऩ तिरुवाऴियैक् कॊण्डु सूर्यऩै मऱैत्तल् ऎङ्ङऩम् कूडुमॆऩिऩ्, सूर्यऩुडैय ऒळि कण्णाले काणलाम्बडि अळवुबट्टिरुत्तलाल् इरुट्टैप् पोक्कुम्, अप्पडियल्लामल् तिरुच्चक्करत्तिऩॊळि नेरागक् कण्गॊण्डु पार्क्कमुडियादबडि अळवुबडाद मिक्क पेरॊळियैक् कॊण्डुळ्ळदऩाल् पळबळत्तुक् कण्गळै इरुळप् पण्णुमॆऩच् चमादाऩङ् गूऱुवर् पॆरियार्, मऱ्‌ऱुञ् जिल वगैयाऩ समादाऩङ्गळुम् कूऱुवारुळर्।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+In the previous pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) spoke about those, who, when someone attains them, instead of protecting them, point them out to another entity ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)) who will protect them \[the incidence of mArkaNdEya with rudhra\]. In this pAsuram, AzhwAr speaks about the one who would protect his followers, even if he has to change his basic nature.
+
+Let us go through the pAsuram and its meanings:
+
+*nilai mannum en nenjam annAnRu dhEvar*  
+*thalai mannar thAmE mARRAga pala mannar*  
+*pOrmALa vengadhirOn mAyappozhil maRaiya*  
+*thErAzhiyAl maRaiththArAl*
+
+****Word for Word Meanings****
+
+annAnRu – during the period when the mahAbhAratha war was being fought  
+dhEvar thalaimannar thAmE – ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)) himself, who is the head of all celestial entities  
+mARRu Aga – positioning as an enemy  
+pala mannar – many kings  
+pOr – in the battlefield  
+mALa – to be killed  
+vem kadhirOn – sUriya (sun)  
+mAya – to get set (at an unnatural time)  
+pozhil maRaiya – the entire earth to be engulfed in darkness  
+thEr AzhiyAl – with the divine disc  
+maRaiththArAl – by emperumAn who hid (sUrya)  
+en nenjam – my mind (which is fickle)  
+nilai mannum – will hold on in a steadfast manner
+
+****vyAkyAnam****
+
+**nilai mannum en nenjam** – just as arjuna told krishNa in [SrI bhagavath gIthA 6-34](http://githa.koyil.org/index.php/6-34/) “*chanchalam hi mana: krishNa pramAdhi bhavath dhrudam* I *thasyAham nigraham manyE vAyOriva sudhushkaram* II ” (Oh krishNa! The mind (in good matters) is unstable, makes me to grieve, and is very strong; it is (in lowly matters) very stable. I feel that it is very difficult to control it, similar to controlling wind) and as mentioned by [thirumangai AzhwAr](http://acharyas.koyil.org/index.php/thirumangai-azhwar/) in periya thirumozhi 1.1.4 “*ninRavA nillA nenjam*” (the mind keeps shifting), my mind, which is very unstable, became stable, says the AzhwAr.
+
+**thErAzhiyAl maRaiththArAl … nilai mannum en nenjam** – just as jithanthE SlOkam 5 says “*na thE rUpam na chAkArO nAyuthAni na chAspatham* I *thathApi purushAkArO bhakthAnAm thvam prakASasE* II ” (your divine basic nature, divine form, divine weapons and divine place (SrIvaikuNtam) are not meant for you; they are meant for your devotees. Thus, even though you are completely under the control of your followers, you shine radiantly as the supreme being) and as mentioned by [kUraththAzhwAn](http://acharyas.koyil.org/index.php/kuraththazhwan/) in varadharAja sthavam “*parijana paribarhA bhUshaNAnyAyudhAni pravara guNagaNAScha gyAnaSakthyA dhayasthE* I *paramapadhamadhANdAnyAthmadhEhas thadhathmA varadha! sakalamEthath samSrithArtham chakartha:* II” (Oh varadha! You created your servitors (such as [vishvaksEnar](http://acharyas.koyil.org/index.php/vishwaksenar/), AdhiSEshan et al), your attendants (such as the divine umbrella etc), ornaments, weapons, auspicious qualities such as knowledge, power etc, SrIvaikuNtam, the egg-shaped universe, your divine form and your divine nature etc only for your followers), once my heart knew that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) has created his divine nature, divine form, auspicious qualities and wealth for the sake of his followers, it became very steady, just like a floating cotton flower gets stabilised once a weight is kept over it.
+
+**nilai mannum en nenjam** – the status which comes on reaching paramapadham (SrIvaikuNtam) was acquired while being in this world itself, says [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/).
+
+AzhwAr explains the reason for this, in the lines to follow.
+
+**annAnRu** – during the time of mahAbhAratha war. AzhwAr celebrates that period saying that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) came as a *sulabhan* (an easy-to-approach person) who could be seen by even simple-minded women and ignorant people.
+
+**dhEvar thalai mannar thAmE** – wasn’t it the Lord of nithyasUris who did this! [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) melts down thinking of the supreme being , who is praised by vEdhas and mahAbhAratham and who came down as a very simple person, and wonders at this simplicity.
+
+**thAmE mARRAga** – [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) did not consider dhuryOdhana et al as the enemies of pANdavas. He considered them as his enemies. In mahAbhAratham uththara parvam 24-27, krishNa tells dhuryOdhana “*dhvishadhannam na bhOkthavyam dhvishantham naiva bhOjayEth* I *pANdavAn dhvishasE rAjan mama prANA hi pANdavA:* II” (it is not apt to consume the food offered by one who hates; it is not correct to offer food to one who hates. Oh King! You hate the pANdavas. Aren’t pANdavas my life-line!)
+
+**thAmE mARRAga** – isn’t the one who hates the body, an enemy to the one who occupies (pervades) that body too? \[here the reference is to pANdavas and to krishNa who has pervaded their bodies and soul\]. Hasn’t [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) mentioned mercifully in [SrI bhagavath gIthA 7.18](http://githa.koyil.org/index.php/7-18/) “*gyAni thvAthmaiva mEmatham* ” (gyAni (knowledgeable person) is my sustenance; this is my opinion) implying that they are his followers.
+
+**pala mannar pOr mALa** – ensuring that the egoistical kings died in the war.
+
+**vengadhirOn mAya** – even sUrya, who cannot be hidden by any object due to his powerful rays, was hidden.
+
+**venga dhirOn mAya** – sUrya, who carries out the task of rising and setting as per [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)’s orders, as mentioned by thaiththirIya upanishath Anandhavalli 7 “*bhIshOdhEthi sUrya:*” (sUrya rises out of fear of emperumAn), disappeared at an unnatural time.
+
+**pozhil maRaiya** – ensuring that the entire earth was in darkness. In normal times, when sun sets in one place, he may be still shining in some other place on earth. In order to prevent jayadhradha’s (a King and staunch supporter of dhuryOdhana) friends from claiming that sun had not set in the place where they were hiding, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) made the entire earth dark by making the sun set.
+
+**thErAzhiyAl maRaiththArAl** – [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says that his heart will get stabilised by the one who hid sUrya with his divine disc which has thousand times the resplendence of sUrya. *thErAzhi* – a part of chariot; here it refers to the wheel \[and thus to emperumAn’s divine disc\]. pUrvAchAryars (preceptors in our philosophy) will aver that the divine disc, being thousand times brighter than sUrya, blunted the eyes and hid sUrya.
+
+The narrative here is that arjuna had avowed that he would kill jayadhratha, who had killed arjuna’s son abhimanyu, before the sun set that day and if he did not carry out his vow, he would kill himself by entering a pyre. dhuryOdhana et al hid jayadhratha so that arjuna would not be able to kill him and thus face death himself, as he had avowed. It is very famously mentioned in mahAbhAratham that krishNa, who had given his word that he will not take to arms (take part in the war with his weapons) had taken out his divine disc, thus falsifying his word, and hidden sUrya to enable arjuna to kill jayadhratha.
+
+**dhEvar thalai mannar thAmE thErAzhiyAl maRaiththArAl – nilai mannum en nenjam** – [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says that his mind calmed down after knowing that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), who is described by vEdhas (sacred texts) as *sathyakAma* (one who has truthful qualities) and *sathyasankalpa* (one whose vows are always fulfilled), broke his world in order to fulfil the words of his follower \[arjuna\]. After knowing that emperumAn, who speaks only truth, broke his word in order to protect his follower, AzhwAr’s mind which was lamenting that it did not have means such as truthfulness, penance, control of self (both internal and external), ability to donate, follow dharma (righteous path) diligently etc which are mentioned in the vEdhas as apt for reaching paramapadham, calmed down and became stable.
+
+We will go on to the 17^(th) pAsuram next.
 </details>
 </details>
 
@@ -925,6 +2421,71 @@ and rested on a banyan leaf as a baby at end of the eon:
 
 आळ्वाररु हेळुत्तारॆ- सर्वेश्वरनाद श्रीमन्नारायणन श्रेष्ठतॆयन्नू, अवनन्ने पूर्णवागि आश्रयिसि मुक्तरागबेकॆम्ब विषयवन्नू सर्वज्ञनाद शिवदेवने तन्न पट्ट शिष्यरिगॆ उपदेशमाडिदनु.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**मॆय् तवत्तोऩ्** = मॆय्याऩ तवनॆऱियै युडैयऩाऩ रुत्रऩ्,  
+**ञालम् अळन्दाऩै** = उलगळन्दवऩुम्  
+**आऴि अळन्दाऩै** = क्षीराप्तिसायियुम्  
+**आल् मेल् वळर्न्दाऩै** = आलिले मेल् वळर्न्दवऩुमाऩ पिराऩै  
+**ताऩ् वणङ्गुम् आऱु** = ताऩ् वऴिबडुम् मार्क्कमागिय  
+**अऱम् नॆऱियै** = नल्वऴियै  
+**मेलै युगत्तु** = मुऩ्युगत्तिले  
+**आल निऴल्गीऴ्** = ओर् आल मरत्तिऩ् निऴलिले  
+**नाल्वर्क्कु** = नाऩ्गु महर्षिगळुक्कु  
+**उरैत्ताऩ्** = उबदेसित्ताऩ्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+ऎम्बॆरुमाऩुडैय परत्तुवम् इऩ्ऱु नाऩ् सॊल्लवेणुमा? सर्वज्ऩाऩ सिवबिराऩ् ताऩे स्वसिष्यर्गळुक्कु उबदेसित्त विषयमऩ्ऱो विदु ऎऩ्गिऱार्। सिवऩ् ऒरु कालत्तिले अगस्तियर् पुलस्तियर् तक्षर् मार्क्कण्डेयर् ऎऩ्गिऱ नाऩ्गु मुऩिवर्गळैच् चिष्यर्गळाग अमैत्तुक्कॊण्डु ऒरु आलमरत्तिऩ् अडियिले श्रीमन्नारायण तत्वोबदेसम् सॆय्दाऩॆऩ्ऱु नूल्गळ् कूऱुम्। “आलमर नीऴल् अऱम्नाल्वर्क् कऩ्ऱुरैत्त आलम्मर् कण्डत्तरऩ्“ ऎऩ्ऱ पॊय्गैयाऴ्वार् पासुरमुङ् गाण्ग। तामसप्रक्रुदियाय् अहङ्गारिगळिल् तलैवऩाऩ रुत्रऩ् ऎम्बॆरुमाऩुडैय उण्मैनिलैयैत् ताऩ् ऎङ्ङऩे अऱिदाऩ्? अऱिन्दालुम् पिऱर्क्कु अदै उबदेसिक्कुम्बडियाऩ ह्रुदय परिबागत्तै ऎङ्ङऩे पॆऱ्‌ऱाऩ्? ऎऩ्ऱु केळ्वि केट्पार्क्कु समादानमागुम्बडि “मॆय्त्तवत्तोऩ्“ ऎऩ्ऱ पॆयराल् रुत्रऩैक् कुऱिप्पिडुगिऩ्ऱार्। ऎम्बॆरुमाऩैप् पऱ्‌ऱिऩ तत्तुव्वुणर्च्चि तऩक्कु सित्तिक्कवेणुमॆऩ्ऱु मॆय्ये तवम्बुरिन्दु अत्तवप्पयऩाग पगवत् तत्वज्ञानम् पॆऱ्‌ऱवऩ् ऎऩ्ऱबडि। अवऩ् नाल्वर्क्कु उरैत्त अर्त्तम् यादॆऩिल्, (ताऩ् वणङ्गुमाऱु।) “नाऩुम् तलैसाय्क्कप् पॆऱ्‌ऱ तिरुवडित् तामरैगळैयुडैयवऩ् काण्मिऩ् श्रीमन्नारायणऩ्, अवऩ् उलगङ्गळैयॆल्लाम् तऩ् तिरुवडिक्कीऴ् अगप्पडुत्तिक् कॊण्डवऩ्, तिरुप्पाऱ्‌कडलिले उऱङ्गुवाऩ्बोल् योगुसॆय्दु कॊण्डिरुन्दु आर्त्तरक्षणम् सॆय्दरुळ्बवऩ्, पिरळय वॆळ्ळत्तिले नाऩुमुट्पड सगल पदार्त्तङ्गळुम् अऴिन्दुबोवदा यिरुक्कैयिल् ऎल्लावऱ्‌ऱैयुम् वारिविऴुङ्गि आलन्दळिरिले तिरुक्कण्वळर्न्द अऱ्‌पुद सक्तिवाय्न्द्वऩ्“ ऎऩ्ऱु उबदेसिप्पऩाम् ऎऩ्बदु पिऩ्ऩडिगळिल् तेऱुङ्गरुत्तु।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+When some people asked [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) “did not rudhra protect those who attained him?”, AzhwAr mercifully responded saying ”isn’t it by speaking about the auspicious qualities of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and telling them that he worships emperumAn, that rudhra, who is distinguished in his knowledge protects those who attain him?”.
+
+Let us go through the pAsuram and its meanings:
+
+*Ala nizhaRkIzh aRaneRiyai nAlvarkku*  
+*mElai yugaththuraiththAn meyththavaththOn gyAlam*  
+*aLandhAnai AzhikkidandhAnai AlmEl*  
+*vaLarndhAnaith thAn vaNangumARu*
+
+****Word for Word Meanings****
+
+mey thavaththOn – rudhra, who has true knowledge about the methods of penance  
+gyAlam aLandhAnai – one who measured the worlds  
+Azhi kidandhAnai – one who reclined in the milky ocean (*kshIrAbdhi*)  
+Al mEl vaLarndhAnai – [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who lay on the tender banyan leaf  
+thAn vaNangum ARu – the path by which he worships  
+aRam neRiyai – the righteous path  
+mElai yugaththu – in earlier yuga (period of time)  
+Ala nizhal kIzh – in the shadow of a banyan tree  
+nAlvarkku – to four great sages  
+uraiththAn – discoursed (instructed)
+
+****vyAkyAnam****
+
+**AlanizhaR kIzh aRaneRiyai nAlvarkku mElai yugaththuraiththAn** – rudhra gave a discourse on the path of devotion (as a means of attaining emperumAn) to four great sages, agasthya, dhaksha, pulasthiya and kaSyapa, in the shadow of a banyan tree, in a previous *yuga* (a period of time) and thus protected them.
+
+**meyththavaththOn** – rudhra, who had observed rare to practice penances, to the extent that one would say “this is the true penance; there is no penance beyond this”
+
+If one were to ask as to by saying what, did rudhra protect the four great sages…
+
+**AzhikkidandhAnai** – one who reclined in the *thiruppARkadal* (milky ocean) in order to take many incarnations \[to protect his devotees\]
+
+**gyAlam aLandhAnai** – later taking the incarnation of thrivikrama and stroking all the people of the world with his divine feet, without distinguishing between a vaSishta (a great sage) and a chaNdALa (a person belonging to a very lowly birth)
+
+**Al mEl vaLarndhAnai** – the amazing entity who lay on a tender banyan leaf, after swallowing and protecting all the chEthana (sentient) and achEthana (insentient) entities during the time of deluge.
+
+**thAn vaNangumARu** – rudhra instructed the four great rishis, the way he was worshipping [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), and thus protected them.
+</details>
 </details>
 
 ## १८ माऱायदानवनै वळ्ळुहिरा,
@@ -976,6 +2537,85 @@ that his enemies have done:
 ई पाशुरदल्लि ऎरडु बगॆय निष्ठॆयन्नु हेळुत्तदॆ. अवुगळल्लि यावुदु हॆच्चु – भगवद्भक्तिये, अथवा भागवतभक्तिये ऎम्बुदन्नु तिळिसुत्तदॆ. 
 
 आळ्वाररु हेळुत्तारॆ- भगवद्विरोधियाद हिरण्यकशिपुविन ऎदॆयन्नु तन्न कै उगुरुगळिन्दले ऎरडु होळागि सीळि हाकिद नरहरियन्नु विशिष्ठरीतियल्लि भजिसि पूजिसुववरु भगवद्भक्तरु. अवर निष्ठॆ श्रेष्ठवादद्दु. अवरन्नु भागवतरु ऎन्नुत्तारॆ. भागवतरन्नाश्रयिसि, अवरिगॆ सल्लिसुव सेवॆ इन्नॊन्दु बगॆय निष्ठॆ. भगवद्भक्तर निष्ठॆगिन्तलू भागवतर निष्ठॆयु हॆच्चु ऎन्नलागुत्तदॆ.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**माऱु आय** = ऎदिरिट्टु निऩ्ऱ  
+**ताऩवऩै** = हिरण्यासुरऩुडैय  
+**मार्वु** = मार्वै  
+**वळ् उगिराल्** = कूर्मैयाऩ नगङ्गळिऩाल्  
+**इरण्डु कूऱु आग सीऱिय** = इरुबिळवागप् पिळन्द  
+**कोळ् अरियै** = पॆरुमिडुक्कऩाऩ नरसिङ्ग मूर्त्तियै  
+**वेऱु आग** = विलक्षणमाग  
+**एत्ति इरुप्पारै** = तुदित्तु पगवत् विषयत्तिल् आऴ्न्दिरुक्कुमवर्गळै,  
+**मऱ्‌ऱु अवरै सात्ति इरुप्पार् तवम् वॆल्लुमे** = अन्द श्रीवैष्णवर्गळै आच्रयिदिरुक्कुम् सरमादिगारिगळिऩ् निष्टै वॆऩ्ऱु विडुम्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+ऎम्बॆरुमाऩिडत्तिल् निष्टै युडैयरायिरुप्पदऱ्‌काट्टिलुम् पागवदर्गळ् पक्कलिल् निष्टै युडैयरायिरुप्पदे सिऱन्ददु ऎऩ्ऱु सगलसास्त्र सारप्पॊरुळ् ऒऩ्ऱुण्डु, अदऩै वॆळियिडुम् पासुरम् इदु। करुमङ्गळुक्किणङ्ग संसारियाक्कवुम् अरुळुक्किणङ्ग संसार निव्रुत्तियैप् पण्णित् तिरुवडिगळिले सेर्त्तुक् कॊळ्ळवुमु वल्ल स्वदन्द्रऩाऩ ईच्वरऩैप् पऱ्‌ऱुगै संसारबन्दत्तिऱ्‌कुम् मोक्षप्रादिक्कुम् पॊदुवायिरुक्कुम्। अङ्ङऩऩ्ऱिये पागवदरैप् पऱ्‌ऱुगै संसारबन्दत्तिऱ्‌कु ऒरुगालुम् हेदुवागादे मोक्षप्राप्तिक्के उऱुप्पा यिरुक्कुमॆऩ्बदु “सित्तिर्बवदिवा॥॥आत्मऩाम्“ (ऎम्बॆरुमाऩैप् पऱ्‌ऱिऩवर्गळुक्कुप् पेऱ्‌ऱिल् सन्देहमुण्डु, पागवदर्गळैप् पऱ्‌ऱिऩवर्गळ् सन्देहप् पडामल् मार्विल् कैवैत्तु उऱङ्गलाम्) इत्यादि प्रमाण सित्तम्। सत्रुक्नाऴ्वाऩ्, श्रीमदुरगविगळ्, वडुगनम्बि पोल्वार् इव्वर्त्तत्तिऱ्‌कु उदाहरण पूदर्गळ्। “माऱायदाऩवऩै“ ऎऩ्ऱु तॊडङ्गि “एत्तियिरुप्पारै“ ऎऩ्गिऱवरैयिल् पगवत् पक्तर्गळैच् चॊऩ्ऩबडि। तऩक्कु उयिर्निलैयाऩ प्रह्लादाऴ्वाऩुक्कुप् पगैवऩाऩ इरणियऩैत् तऩ् पगैवऩागप् पावित्तु अवऩदु मार्बैक् कूर्मैयाऩ नगङ्गळाले इरुबिळवागप् पिळन्द नरसिङ्गमूर्त्तियै “अन्दियम्बोदि लरियुरुवागि यरियै यऴित्तवऩैप् पन्दऩै तीरप् पल्लाण्डु पल्लायिरत्ताण्डॆऩ्ऱु पाडुदुम्“ ऎऩ्ऱुगॊण्डु वाऴ्त्तियिरुक्कुम् पगवत् पक्तर्गळै, - मऱ्‌ऱवरैच् चात्ति यिरुप्पार् तवम् वॆल्लुम् – पगवत् पक्तर्गळिऩ् निष्टैयै पागवद पक्तर्गळिऩ् निष्टै तोऱ्‌कडित्तुविडुम्। ऎऩवे, पगवत् पक्तियिऱ्‌ काट्टिलुम् पागवद पक्तिये सिऱन्ददु ऎऩ्ऱदायिऱ्‌ऱु। इङ्गु विरित्तुरैक्क वेण्डुमवऱ्‌ऱै यॆल्लाम् श्रीवसनबूषणसारत्तिल् सरमप्रगरणत्तिऱ्‌ परक्कच् चॊऩ्ऩोम्। अङ्गे कण्डु कॊळ्ग। इप्पाट्टिऩ् पॆरियवाच्चाऩ्बिळ्ळै वियाक्कियाऩ अवदारिगैयिल् “पगवऩैये पजिक्कुमदिलुम् तदीयरैप् पुरुषगारमागक्कॊण्डु पऱ्‌ऱुगै सीरियदॆऩ्गिऱार्“ ऎऩ्ऱ (अच्चुप्पिरदि कळिऱ्‌काणुम्) वाक्कियम् पिऴैयुडैयदु, “पुरुषगारमागक् कॊण्डु“ ऎऩ्गिऱ वाक्कियम् ऎट्टुप्पिरदिगळिल् काण्बरिदु, सेरवुम् माट्टादु। “पगवाऩैये पूजिक्कुमदिलुम् तदीयरैप् पऱ्‌ऱुगै सीरियदॆऩ्गिऱार्“ ऎऩ्ऩुमळवे उळ्ळदु। “तदीयरैप् पुरुषगारमागप् पऱ्‌ऱुदल् सिऱन्ददु“ ऎऩ्गिऱ अर्त्तमऩ्ऱु इप्पाट्टुक्कु विषयम्, “तदीयरै उत्तेच्यरागप् पऱ्‌ऱुदल् सिऱन्ददु“ ऎऩ्ऩुमर्त्तमे इप्पाट्टुक्कुच् चीवऩ्।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+After [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) said “*AlmEl vaLarndhAnaith thAn vaNangumARu …..uraiththAn*” (as mentioned in the previous pAsuram), some people asked him “would you say that attaining [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is the most superior means?”. AzhwAr responds in this pAsuram saying “attaining his followers is superior to attaining emperumAn”.
+
+Let us go through the pAsuram and its meanings:
+
+*mARAya dhAnavanai vaLLugirAl mArviraNdu*  
+*kURAkak kIRiya kOLariyai vERAga*  
+*EththiyiruppArai vellumE maRRavaraich*  
+*chAththiyiruppar thavam*
+
+****Word for Word Meanings****
+
+mARu Aya – standing as an opponent  
+dhAnavanai – the demon hiraNya kashyap’s  
+mArvu – chest  
+vaL ugirAl – with sharp finger nails  
+iraNdu kURagak kIRiya – splitting it into two  
+kOL ariyai – narasimha mUrthy, who is very strong  
+vERu Aga – as a dinstinguished entity  
+Eththi iruppArai – those who worship him  
+maRRu avarai sAththi iruppAr thavam vellumE – the good deed of the ultimate devotees who attain such devotees of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) \[as mentioned in the previous word\] will defeat.
+
+****vyAkyAnam****
+
+**mARAya dhAnavanai** – the demon hiraNyAsuran who opposed emperumAn ; one who thought of himself as being the supreme being and who opposed emperumAn himself.
+
+**mARAya dhAnavanai** – one who remained until the end as an opponent to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/). Doesn’t emperumAn annihilate only those who remain as an opponent even after he says as in SrI rAmAyaNam yudhdha kANdam 59-114 “*gachchAnujAnAmi*” (you may go; I allow you) \[this was said by SrI rAma to rAvaNa after destroying his chariot and weapons, allowing him to ponder in his quarters\].
+
+**mARAya dhAnavanai** – hiraNya kashyap who remained as an opponent with all his three faculties of mind, speech and deed. emperumAn does not kill if his opponent opposes him with only two out of the three faculties. He kills only those who oppose him with their minds. Hasn’t [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mentioned in his [thiruvAimozhi 2-6-6](https://divyaprabandham.koyil.org/index.php/2016/04/thiruvaimozhi-2-6-6-unnaich-chindhai/) “*unnaich chindhaiyinAl igazhndha iraNiyan agalmArvam kINda en munnaik kOLariyE* ” (Oh the powerful lion! You tore the heart of hiraNya who despised you with his thoughts)! For emperumAn to accept someone, it is enough if that person displays a mere intention. But he does not give up a person unless that person hates him completely, with his heart.
+
+**mARAya dhAnavanai** – the demon who slid down towards his lifeline itself. Just as [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) himself had said as in [SrI bhagavath gIthA 7.18](http://githa.koyil.org/index.php/7-18/) “*gyAnI thvAthmaiva mE matham*” (my philosophy is that the knowledgeable person is like my soul) and in mahAbhAratham uththara parvam 24-23 “*mama pRANA hi pANdavA*: ” (the pANdavas are like my life), did not hiraNya kashyap carry out offence towards prahlAdha, who emperumAn considered as his life?
+
+**mARAya dhAnavanai** – emperumAn does not consider someone who opposes him as his foe. But if someone opposes his followers, he considers such a person as his foe. Just as it is said in SrI rAmAyaNam yudhdha kANdam 24-34 “*krOdhamAhArayath thIvram*” (SrI rAma made himself very angry), SrI rAma took on an angry makeup when arrows \[from rAvaNa’s bow\] fell on him. When the arrows fell on *thiruvadi* (hanuman), as said in SrI rAmAyaNam yudhdha kANdam 59-136 “*atha rAmO mahAthEjA rAvaNEna kruthavraNam* I *dhrushtva plavagaSArthdhUlam kOpasya vaSamEyivAn* II” (the radiant SrI rAma, on seeing the injuries suffered by the great monkey hanuman due to rAvaNa, became anger personified), did not [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) become anger personified?
+
+**vaLLugirAl kIRiya** – emperumAn effortlessly carried out the task with his fingernails.
+
+**mArviraNdu kURAgak kIRiya kOLariyai** – Is it required to split hiraNya kashyap’s chest into two in order to kill him? Wouldn’t an angry snort (*hUnkAra*) have been sufficient for this? It is said that emperumAn wanted to see if there was some wetness (indicative of affection) in hiraNya’s heart and this is why he used his fingernails to check for this. Didn’t [periyAzhwAr](http://acharyas.koyil.org/index.php/periyazhwar/) too mercifully mention in his periyAzhwAr thirumozhi 1-6-9 “*uLandhottu iraNiyan oNmArvagalam piLandhitta kai*” ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) touched the heart of hiraNya with his hand and tore it)!
+
+**vaLLugirAl kIRiya** – emperumAn carried out the task by fulfilling brahmA’s boon that hiraNya will not be killed by weapon.
+
+**kIRiya** – emperumAn tore the heart effortlessly, similar to tearing a dry blade of grass.
+
+**kOLariyai** – the mightily strong narasimha.
+
+**vERAga EththiyiruppArai** – those who worshipped in a distinguished manner. The distinction comes out because the one who is protected \[[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)’s follower\] meditates on the divine activities of emperumAn in earlier times, worries about what will happen, accepts the protection and praises emperumAn. These are people who are similar to the ones mentioned by [periyAzhwAr](http://acharyas.koyil.org/index.php/periyazhwar/) in his [thiruppallANdu 6](https://divyaprabandham.koyil.org/index.php/2015/10/thiruppallandu-6-enthai-thanthai/) “*andhiyam pOdhil ari uruvAgi ariyai azhiththavanai pandhanai thIrap pallANdu pallAndu enRu pAdudhumE* ” (we will praise emperumAn who killed he demon hiraNya, the enemy of emperumAn’s follower prahlAdha, during the time of dusk, in the form of narasimha (lion head and human body) so that his pain will be relieved).
+
+**maRRavaraich chAththiyiruppAr** – those who hold on to such SrIvaishNavas who sing pallANdu to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) (those who praise emperumAn, as seen in the previous verse), keeping them as the means as well as the object of attainment.
+
+**maRRu** – just as it is mentioned by [madhurakavi AzhwAr](http://acharyas.koyil.org/index.php/madhurakavi-azhwar/) in his [kaNNinuN chiRuththAmbu 2](https://divyaprabandham.koyil.org/index.php/2015/01/kanninun-chiru-thambu-2-navinal/) “*dhEvu maRRaRiyEn*” (I do not know of any other God…), these people will not have emperumAn as the means. Since he is worshipped by those whom they have held on to, they will look at emperumAn. These are people who are mentioned as in [ANdAL](http://acharyas.koyil.org/index.php/andal/)’s nAchchiyAr thirumozhi 10.10 “*villi pudhuvai vittu siththar thangaL dhEvarai vallaparisu varuvipparEl adhu kANdumE*” (if vittuchiththan (periyAzhwAr) calls out to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), then we will see and worship emperumAn) \[this implies that on our won, we will not worship emperumAn, but will worship him if the person that we have attained, shows him to us and asks us to worship him\].
+
+**EththiyiruppArai vellumE maRRavaraich chAththiyiruppAr thavam** – the virtues earned by those who hold on to the followers of emperumAn will win over the virtues earned by the followers of emperumAn. If one holds on to the hands of another person and asks for help, that may be rejected; but if he holds on to the legs of the person and asks for help, can it be denied? In the same way, those who hold on to emperumAn may have doubts on the end result. But in the case of those who hold on to the followers of emperumAn, the result is guaranteed. The superior meaning of this pAsuram is that engaging with SrIvaishNavas (followers of emperumAn) is better than engaging directly with [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/). Here, the word *thavam* refers to that which is liked by emperumAn.
+
+We will take up the 19^(th) pAsuram next.
 </details>
 </details>
 
@@ -1029,6 +2669,84 @@ even a fly that worships you will go to Vaikuṇṭam:
 तपस्सु माडि नाल्मुखनन्नु मॆच्चिसिकॊण्डवनु हिरण्यकशिपु. तनगॆ सावे बरबारदॆम्बन्तॆ योचिसि चित्रविचित्रवाद वरगळन्नु अवनिन्द पडॆदुकॊण्डिद्दनु. आदरेनायितु? अवन चित्रहिंसॆगॆ गुरियागिद्द अवन मगने आद हरिभक्तनाद प्रह्लादनन्नु रक्षिसुवुदक्कागि भगवन्तनु उक्किन कम्बदिन्द अतिविलक्षणवाद नरहरि रूपदिन्द हॊरबन्दु, तन्न कै उगुरुगळिन्दले हिरण्यकशिपुवन्नु सीळिकॊण्डु हाकिदनु. 
 
 आळ्वाररु हेळुत्तारॆ- स्वामी, नीनु सङ्कल्पिसिदन्तॆये नडॆसुत्ती. निन्न आश्रितर विरोधियाद हिरण्यकशिपुवु नाल्मुखनिन्द तानु पडॆदुकॊण्डिद्द वरगळन्नॆल्ला निष्फलगॊळिसि, अवनन्नु कॊन्दु हाकिदॆ. नम्म आत्मीय रक्षकनागि, रक्षणॆय हॊरॆयन्नु हॊत्तवनागि, ऎल्ल जीवरिगू मोक्षवन्नु नीडुववनागि नीनिद्दी.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**तवम् सॆय्दु** = तबस्सै अनुष्टित्तु  
+**नाऩ्मुगऩाल्** = पिरमऩिडत्तु  
+**पॆऱ्‌ऱ** = (हिरण्यऩ् मुदलाऩवर्गळ्) पॆऱ्‌ऱुक् कॊण्ड  
+**वरत्तै** = वरङ्गळै  
+**अवम् सॆय्द** = पऴुदाक्किऩ  
+**आऴियाय्** = तिरुवाऴिक् कैयऩाऩ पॆरुमाऩे!  
+**ऎम्मै** = अडियोङ्गळै  
+**उवन्दु** = तिरुवुळ्ळमुगन्दु  
+**काप्पाय् नी अऩ्ऱे** = कात्तरुळ्बवऩ् नीयेयऩ्ऱो;  
+**काप्पदऩै आवाय् नी अऩ्ऱे** = काक्क वेणु मॆऩ्गिऱ सङ्गल्ब मुडैयवऩुम् नीयऩ्ऱो;  
+**ऎव् उयिर्क्कुम्** = (उऩ्ऩै आच्रयित्त) सगलात्माक्कळुक्कुम्  
+**वैगुन्दम्** = परमबदत्तै  
+**ईप्पायुम्** = अळिप्पवऩुम्  
+**नी अऩ्ऱे** = नीयऩ्ऱो।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+इरणियऩ् मुदलिय आसुरप्क्रुदिगळ् पिरमऩ् मुदलिय तेवर्गळैक् कुऱित्तु स्वल्बम् स्तोत्रम् पण्णिविट्टाल् तलैगाल् तॆरियामल् उवन्दु ऎल्लैयिल्लादबडि वरङ्गळै अळित्तुविट्टुप् पिऱगु तङ्गळुक्के नेरुम् अनर्त्तङ्गळैप् परिहरित्तुक् कॊळ्ळमाट्टामल् कण्णीर् विऴविट्टुक् कैयैप् पिसैन्दुक्कॊण्डु निऱ्‌पर्गळ् अन्द प्रह्मादि तेवर्गळ्। अऩ्ऩवर्गळदु आबत्तै अगऱ्‌ऱियरुळ्वाऩ् ऎम्बॆराऩ् – ऎऩ्बदै मुऩ्ऩडिगळिल् अरुळिच्चॆय्दु, इप्पडिप्पट्ट नीये ऎऩक्कु ऎल्लावबेक्षिदङ्गळैयुम् तलैक्काट्टित् तन्दरुळवेणुमॆऩ्गिऱार् पिऩ्ऩडिगळिल्। “तवञ्जॆय्दु नाऩ्मुगऩाल् पॆऱ्‌ऱवरत्तै“ ऎऩ्ऱविडत्तु “इऩ्ऩार् पॆऱ्‌ऱ वरम्“ ऎऩ्बदु सॊल्लप् पडविल्लैयायिऩुम्, इरणियऩ् मुदलाऩोर् पॆऱ्‌ऱ वरम् ऎऩक्कॊळ्ग। अवर्गळ् पॆऱ्‌ऱ वरत्तै अवम् सॆय्गैयावदु – नल्ल उबायङ्गळिऩाल् अव्वसुरर्गळैक् कळैन्दॊऴित्तल्। वरङ्गॊडुत्त ताङ्गळे कुडियिरुप्पै यिऴन्दु वरुन्दिऩ वळविले वरम्बॆऱ्‌ऱवर्गळैयुङ् गॊऩ्ऱु वरमळित्तवर्गळैयुम् कात्तरुळ्बवऩिऱे श्रीमन्नारायणऩ्। इदऱ्‌कु सामक्रि तिरुवाऴियाऴ्वाऩॆऩ्ग।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) asks [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) to fulfil his desires too just as he protects the celestial entities such as brahmA et al, who have limited knowledge. While brahmA et al become devotees of emperumAn when the quality of sathvam (goodness) becomes predominant in them, they think that they are the lords when they are under the control of rajas (emotional; aggressive) and thamas (lazy; ignorant) qualities and grant boons to demons such as hiraNya kashyap, only to suffer later. Such people are not apt to be attained ever. AzhwAr requests emperumAn to become his protector too just as he saves brahmA et al from various dangers. One can consider from this pAsuram until the 26^(th) as a dialogue between emperumAn and AzhwAr as well as experiencing of emperumAn’s auspicious qualities by AzhwAr.
+
+Let us go through the pAsuram and its meanings:
+
+*thavam seydhu nAnmuganAl peRRa varaththai*  
+*avam seydha AzhiyAn anRe uvandhemmaik*  
+*kAppAy nI kAppadhanai AvAy nI vaikundham*  
+*IppAyum evvuyirkkum nI*
+
+**Word for Word Meanings**
+
+thavam seydhu – carrying out penance  
+nAnmuganAl – from brahmA  
+peRRa – (those entities such as hiraNyakashyap who) obtained  
+varaththai – boons  
+avam seydha – one who ruined them  
+AzhiyAn anRE – aren’t you the [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) with divine disc in your divine hand!  
+emmai – us  
+uvandhu – with a happy divine mind  
+kAppAy nI – you are the only one who protects  
+kAppadhanai AvAy nI – the vow to protect is also yours only  
+evvuyirkkum – for all chEthanas (who attained you)  
+vaikundham – paramapadham (SrIvaikuNtam)  
+ippAyum – one who grants  
+nI – it is only you
+
+****vyAkyAnam****
+
+**thavam seydhu nAnmuganAl peRRa varaththai avam seydha AzhiyAn anRE** – considering himself as the creator of worlds, brahmA, while being born from your navel, out of vanity, wanted to be a grantor of boons, without analysing the results of granting such boons. Is he the entity to be attained or are you \[[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\] who, without making such boons ineffective, transformed yourself as half-lion, half human, and killed the demon hiraNya at dusk with your finger nails, the entity to be attained? Only you have to respond, says [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/).
+
+**thavam seydhu** – this could be construed as referring to rAvaNa. brahmA et al granted boons to rAvaNa and suffered. Are such entities apt to be attained or are you, in order to fulfil their boons, took the form of a human, and killed rAvaNa et al and gave back their residences, the apt entity to be attained?
+
+**AzhiyAnanRE** – the implied meaning is that entities such as brahmA et al who cannot protect themselves are unfit to be attained while [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), who constantly has the divine disc in his hand in order to protect his followers, is the protector. When protecting, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) does not consider that he is carrying out something for the sake of his followers; he feels elated that he is carrying out something for his sake. Did not vAlmIki mention in SrI rAmAyaNam yudhdha kANdam “*abhishichya cha lankAyAm rAkshasEndhram vibhIshaNam* I *kruthakruthyas thadhA rAmO vijvara*: *pramumOdha*: II ” (after performing the coronation of vibhIshaNa, the head of demons, in lankA, SrI rAma felt as if he had carried out a task for himself and felt joyous)!
+
+**uvandhemmaik kAppAy nI ….. thavam seydhu nAnmuganAl peRRa** – is it required to spell out as to whether entities such as brahmA et al who granted boons which will get destroyed, after carrying out hard penance, are apt to be attained or emperumAn who carries out tasks for his followers as his own and feels happy about it?
+
+**kAppadhanaiAvAy nI** – you \[[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\] are the protector; the *sankalpa* (vow) to protect is also yours. This implies that on a few occasions when brahmA et al protect their followers, it is emperumAn who, as their *antharyAmi* (indwelling soul) protects them. Hasn’t emperumAn himself mercifully said this in [SrI bhagavath gIthA 7-21](http://githa.koyil.org/index.php/7-21/), [22](http://githa.koyil.org/index.php/7-22/) “*yO yO yAm yAm thanum bhakthi: SradhdhayArchchidhum ichchathi* I ……*labhAthE cha thatha kAmAn mayaiva vihithAn hi thAn* II” (whoever earnestly worships whichever deities, who are all part of my physical form, obtain whatever they had asked for from those deities, which are given to those deities by me)!
+
+**kAppadhanaiyAvAy nI** – could one expect the rakshaNa dharma (the duty to protect) from anyone else? parASara maharishi in vishNu purANam SlOkam 1-22-21 says “*na hi pAlana sAmarthyam ruthE sarvESvaram harim* I *sthithau sthitham mahAbhAga bhavathyanyasya kasyachith* II” (is there anyone other than the supreme being hari, who is fully engaged in protecting, who has the capacity to protect others?)
+
+**vaikuNdham ippAyum evvuyirkkum nI** – let the other capabilities remain. Is there anyone who has the capability to grant mOksham (SrIvaikuNtam) so that one need not return to earth and suffer again?
+Haven’t SAsthras loudly proclaimed, as in purusha sUktham, nArAyaNa sUktham etc “*uthAmruthathvasyESAna:* ” (only he is the supreme lord for paramapadham too); “*thamEvam vidhvAnamrutha iha bhavathi nAnya: panthA ayanAya vidhyathE *“ (only he who knows [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) like this attains mOksham; there is no other way); “*amruthasyaishya sEthu:*” (he is the bridge to reach mOksham); “*mOkshamichchEth janArdhanAth*” (mOksham should be desired only from janArdhana (emperumAn)).
+
+Thus in this pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) has mercifully stated that brahmA et al, who are not capable of protecting themselves, are not the apt entities to be attained and it is only emperumAn, who protects every creature, who is apt to be attained.
+
+We will take up the 20^(th) pAsuram next.
 </details>
 </details>
 
@@ -1086,6 +2804,79 @@ the eight directions, the bright sun and the moon:
 
 आळ्वाररु हेळुत्तारॆ- स्वामी, ऎल्ला लोकगळू अवुगळल्लिरुव चराचर वस्तुगळू, ब्रह्मादि ऎल्ला देवतॆगळू, पञ्चभूतगळु कुलपर्वतगळू, सूर्यचन्द्ररू, ऎल्ला दिक्कुगळू नीने आगिद्दी. नीनु सर्वव्यापियागि, सर्वनिर्वाहकनागिद्दीयॆ.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**उलगु ऎल्लाम् नीये** = उलगङ्गट्कॆल्लाम् निर्वाहगऩ् नीये,  
+**निऱ्‌पऩवुम्** = उलगङ्गळ् सत्तैबॆऱ्‌ऱु निऱ्‌पदुम्  
+**निऩ् अरुळे** = उऩदु किरुबैयिऩालेयाम्;  
+**तवम् तेर् तेवऩुम् नीये** = तवत्तिऩाल् तेवर्गळाऩ पिरमऩ् मुदलियोरुक्कुत् तलैवऩुम् नीये;  
+**ऎरि सुडरुम्** = ज्वलिक्किऩ्ऱ अक्नियुम्  
+**माल्वरैयुम्** = पॆरियगुल पर्वदङ्गळुम्  
+**ऎण् तिसैयुम्** = ऎट्टुत् तिसैगळिलुमुळ्ळ सगल पदार्त्तङ्गळुम्  
+**अण्डत्तु** = आगासत्तिलुळ्ळ  
+**इरु सुडरुम्** = सन्द्र सूर्यर्गळुम्  
+**आय इवै** = आगिय इवैयॆल्लाम्  
+**नीये** = नीयेगाण्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+सगलमुम् ऎम्बॆरुमाऩागवे यिरुक्कुम्बडियै यरुळिच् चॆय्गिऱारिदिल्। “उलगॆल्लाम् नीये“ ऎऩ्ऱदु – उलगमॆल्लाम् उऩ्ऩुडैय आळुगैयिल् अडङ्गियुळ्ळदु ऎऩ्ऱबडि। निऱ्‌पऩवुम् निऩ्ऩरुळे – अव्वप्पॊरुळ्गळ् अऴियादे सत्तै पॆऱ्‌ऱिरुप्पदुम् नित्यमायिरुप्पदुम् उऩ्ऩरुळाले। तवत् तेव तेवऩुम् नीये – ऎव्वळवो तवङ्गळ् सॆय्दु प्रजाबदि यॆऩ्ऱुम् पसुबदियॆऩ्ऱुम् पेर्बॆऱ्‌ऱिरुक्कुम् तेवर्गट्कुम् तेवऩ् नी;  याम् कडवुळॆऩ्ऱिरुक्कु मॆव्वुलगिऱ्‌ कडवुळर्क्कुम् आङ्गडवुळ् नी ऎऩ्ऱवाऱु।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+After [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) had said “*kAppAy nI kAppadhanai AvAy nI vaikundham IppAyum evvuyirkkum nI*” \[as in the previous pAsuram\], [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) became very happy. Just as it is said “*kim mrushtam suthavachanam*” (Which is the sweetest to hear? It is hearing one’s child speaking) emperumAn, desirous of hearing more sweet words from AzhwAr, tells AzhwAr “*AzhwIr! Your pAsurams are very sweet to hear. Compose one more pAsuram*”. AzhwAr immediately composes another pAsuram (this) dipping the all pervading quality of emperumAn in his mellifluous words and offers to emperumAn.
+
+Let us go through the pAsuram and its meanings:
+
+*nIyE ulagellAm ninnaruLE niRpanavum*  
+*nIyE thavaththEva dhEvanum nIyE*  
+*erisudarum mAl varaiyum endhisaiyum aNdaththu*  
+*irusudarum Aya ivai*
+
+****Word for Word Meanings****
+
+ulagu ellAm nIyE – you are the controller of all the worlds  
+niRpanavum – the stable, purushArtham (end benefit) of *mOksham* (liberation / SrIvaikuNtam)  
+nin aruLE – due to your mercy alone  
+thavam dhEvar dhEvanum nIyE – you are the head of celestial entities such as brahmA et al who became celestial entities after carrying out penance.  
+eri sudarum – the splendorous *agni* (fire)  
+mAl varaiyum – the huge mountains which sustain earth  
+eN dhisaiyum – all the entities present in the eight directions  
+aNdaththu – present in the universe  
+iru sudarum – chandhra sUrya (moon and sun)  
+Aya ivai – all these  
+nIyE – are only you
+
+****vyAkyAnam****
+
+**nIyE ulagellAm** – many pramANams (authentic sources of information) have been given to substantiate that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is all pervading.
+
+nArAyaNa anuvAkam – “*viSvam nArAyaNam harim*” (he is the indwelling soul of all the worlds)
+
+[SrI bhagavath gIthA 11-40](http://githa.koyil.org/index.php/11-40/): “*sarvam samApnOshi thathO’Si sarva:*” (since you pervade everything you are everything)
+
+mahAbhAratham – “*thathsthathvAdhanupaSyanthi hyEka EvEthi sAdhava:*” (since [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) has pervaded the [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/), sAdhus (ascetics) see them \[emperumAn and jIvAthmA\] as one)
+
+brahma sUthram – “*avasthithErithi kAsakruthsna*”
+
+Since no creation can exist if separated from him and since such a separated state cannot be seen, there is nothing wrong in saying that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is the world.
+
+**ninnaruLE niRpanavum** – the prurushArtham mOksham (liberation or SrIvaikuNtam), which is stable and permanent, happens due to your mercy. This can also be construed as – all creations exist in a stable way, due to your mercy. But since this meaning is conveyed by the previous verse *nIyE ulagellAm* periyavAchchAn piLLai, the vyAkyAthA (commentator) for this prabandham supported the meaning relating to purushArtham. Since the goal in paramapadham is unlimited, plural number *niRpana* has been used.
+
+**nIyE thavaththEva dhEvanum** – you are the lord of those who became deities after carrying out penance. svEthasvathara upanishath says “*tham dhEvanAm paramancha dhaivatham*” (emperumAn is the supreme deity for all those deities). mahAbhAratham sabA parvam 14-8 says “*yugakOti sahasrANi vishNumArAdhya padhmabhU:* I *punas thrailOkyadhAthruthvam prApathavAnithi SuSruma:* II ” (we hear that by carrying out penance towards vishNu for thousands of crores of yugas, brahmA attained the position of being the head of the three worlds once again). nArasimha purANam says “*brahmAdhayas surAs sarvE vishNumAradhya thE purA* I *svam svam padhamanuprApthA: kESavasya prasAdhatha:* II ” (dhEvas such as brahmA et al worshipped vishNu and with his mercy attained their respective position). mahAbhAratham says “*mahAdhEvas sarvamEdhE mahAthmA huthvA’thmAnam dhEvadhEvO babhUva*” (by sacrificing himself in the sarvamEdha yAgam (a ritual), the great soul mahAdhEva (rudhra) became a deity). Thus in all these cases, it is clearly established that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is the supreme deity for all those who became deities after carrying out penance towards him.
+
+**nIyE erisudarum mAl varaiyum …** – is it required to say these separately? You are the burning fire, the huge mountains which sustain earth, the eight directions, sUrya and chandhra (sun and moon) which are within the universe. All these are under your control. This is in line with the SrI vishNu purANa SlOkam 2-12-38 “*jyOthimshi vishNur bhuvanAni vishNur vanAni vishNur girayO dhiSaScha*” (all the radiant objects are vishNu; all the worlds are vishNu; all the forests are vishNu; all the mountains and directions are vishNu).
+
+We will move on to the 21^(st) pAsuram next.
+</details>
 </details>
 
 ## २१ इवैया पिलवाय्
@@ -1140,6 +2931,89 @@ Is this the beauty that all saw?
 
 उग्रनारसिंहन बायि तॆरॆदिदॆ. बलदन्तॆ दॊड्डदागिदॆ. अल्लिन्द ज्वालॆयु भयङ्करवागि हॊरक्कॆ बरुत्तिदॆ. दुण्डनॆय कण्णुगळु कॆरळि कॆण्डदन्तॆ काणुत्तवॆ. नित्ययौवननागि, दिव्यसुन्दरनागि, अत्यकर्षकनागि, कण्मनगळिगॆ सदा इनिदागिरुव नित्यसूरिगळ सर्वेश्वरनु ईग नरसिंहनागि अवतरिसि, हिरण्यकशिपुविन मेलॆ कॆरळि कोपाग्नियन्नु सुरिसुत्ता तोरुवाग अदू ऒन्दु विलक्षण सॊबगे अल्लवे? ऎन्नुत्तारॆ आळ्वाररु.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**तिऱन्दु** = विरिन्दु  
+**ऎरि काऩ्ऱ** = नॆरुप्पै उमिऴ्न्द  
+**पिलम् वाय्** = पाऴि पोऩ्ऱ पॆरियवाय्  
+**इवैया** = इदुवो!  
+**ऎरि वट्टम्** = कॊळ्ळिवट्टम् पोले उरुण्डु सिवन्दु ज्वलिक्किऱ  
+**कण्गळ्** = तिरुक्कण्गळ्  
+**इवैया** = इवैयो!  
+**ऎरि** = अक्निबोले  
+**पॊङ्गि** = किळर्न्दु  
+**काट्टुम्** = तोऩ्ऱिऩ तिरुमेऩियै युडैयऩाय्  
+**इमैयोर् पॆरुमाऩ्** = नित्यसूरिगळुक्कु निर्वाहगऩाऩ सर्वेच्वरऩ्  
+**अरि** = नरसिङ्गमूर्त्तियाय्  
+**पॊङ्गि** = किळर्न्दु  
+**काट्टुम्** = काट्टिऩ  
+**अऴगु** = अऴगु  
+**इवैया** = ऎऩ्ऩ विलक्षणम्!
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+नरसिम्हावदारम् ऎऩ्ऱैक्को नडन्द्तायिऩुम् पावनाप्रगर्षत्ताले अदु प्रत्यक्षम्बोल् तोऱ्‌ऱुमे आऴ्वार्क्कु, अप्पडिये तोऱ्‌ऱ, आच्रिदर्गळुक्कु विरोदम् सॆय्बवर्मेल् ऎम्बॆरुमाऩुक्कु उण्डागुम् सीऱ्‌ऱम् ऎऩ्ऩ अऱ्‌पुदमाऩदु! ऎऩ्ऱु अनुसन्दित्तु, “ऎम्बॆरुमाऩुडैय तॆळिवैक् काट्टिलुम् सीऱ्‌ऱमे पक्तर्गट्कुच् चरणम्“ ऎऩ्ऩुमर्त्तम् विळङ्गुम्बडियागप् पेसुगिऱ पासुरम् इदु। तिऱन्दु ऎरिगाऩ्ऱ पिलवाय् इवैया! – तूणिल् निऩ्ऱुम् तोऩ्ऱिऩवाऱे इरणियऩ् मेलुण्डाऩ अळवुगडन्द सीऱ्‌ऱत्तिऩाल् तिरुवायाऩदु विरिन्दु अऴलै उमिऴ्न्ददे, अदऩैप्पेसुगिऱार्, नॆरुप्पैक् कक्कीऩ तिरुवाय् इदुदाऩो ऎऩ्गिऱार्। “काऩ्ऱ“ ऎऩ्ऱ पॆयरॆच्चत्तिल्, काल् – विऩैप्पगुदि। कालुदल् वीसुदल्। ऎरिवट्टक्कण्गळ् इवैया – १। “तूयाय् सुडर् मामदि पोल् उयिर्क्कॆल्लाम्, तायायळिक्किऩ्ऱ तण्डामरैक्कण्णा!“ ऎऩ्ऩुम्बऴ तिरुक्कण्गळ् कुळिर्न्दिरुप्पदु अऩ्बर्गळैक् काणुम्बोदु, अऩ्बर्क्कुत् तुऩ्बम् सॆय्युमवर्गळैक् काणुम्बोदु कॊळ्ळिवट्टम्बोल् उरुण्डु सिवन्दु ज्वलिक्कुमे, अप्पडि ज्वलित्त तिरुक्कण्गळो इवै!, इत्तिरुक्कण्गळिल् इऩ्ऱैक्कुम् सीऱ्‌ऱम् माऱविल्लैये यॆऩ्गिऱार्बोलुम्। आग मुऩ्ऩडिगळाल्, तिरुवायुम् तिरुक्कण्गळामागिऱ अवयवङ्गळुक्कु उण्डाऩ विक्रुदियैप् पेसिऩार्। इऩि पिऩ्ऩडिगळाल्, अवयवियाऩ नरसिम्हमूर्त्तियिऩ् किळर्च्चियैप् पेसुगिऱार्। ऎरिबॊङ्गिक् काट्टु मिमैयोर् पॆरुमाऩ् – “ऎरिबॊङ्गिक्काट्टुम्“ ऎऩ्बदै पॆरुमाऩुक्कु विसेषणमाक्किप् पदवुरै वरैयप्पट्टदु। अऩ्ऱिये, इमैयोर्क्कु विसेषण माक्कियुम् उरैक्कलाम्। होमगालत्तिले वैदिगर् कॊडुत्त हविस्सै अक्नियाऩदु स्वीगरित्तुक्कॊण्डु पॆरिय किळर्त्तियोडे पोय् समर्प्पिक्कुम्बडि यिरुक्किऱ इन्दिरऩ् मुदलिय तेवर्गळुक्कु निर्वाहगऩ् ऎऩ्ऱु पॊरुळागुम्। (ऎरि – अक्नि तेवदैयाऩदु, पॊङ्गि – किळर्न्दु, काट्टुम् – हविस्सैक् कॊण्डु कॊडुक्कप् पॆऱुगिऩ्ऱ, इमैयोर् ऎऩ्गै।) नरसिम्हमूर्त्ति इव्वळवु पयङ्गरमाऩ वडिवु पॆऱ्‌ऱिरुन्दालुम् इदु सत्तुरुक्कळुक्कुप् पयङ्गरमेयऩ्ऱि अऩ्बर्गट्कुप् परम पोक्यमेयादलाल् “अरिबॊङ्गिक् काट्टुम् अऴगु“ ऎऩ्ऱु अऴगिले मुडिक्कप्पट्टदॆऩ्ग।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+After hearing the sweetened words of [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/), [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) became very happy. His divine mouth, divine eyes and divine form blossomed and became radiant. AzhwAr became wondrous at the change in the form of emperumAn, a change that emperumAn brought on himself for the sake of his follower (AzhwAr) even though vEdhas (sacred texts) refer to him as one who is unchanged in his form (*avikArAya*). Immediately emperumAn’s form as narasimha, a combination of human head with lion’s body, which he took when his devotee prahlAdha was tortured, came to his mind. AzhwAr engages with this form of narasimha, wondering as to how emperumAn transformed himself for the sake of a follower.
+
+Let us go through the pAsuram and its meanings:
+
+*ivaiyA pilavAy thiRandherikANRa*  
+*ivaiyA eri vattak kaNgaL ivaiyA*  
+*eri pongik kAttum imaiyOr perumAn*  
+*ari pongik kAttum azhagu*
+
+****Word for Word Meanings****
+
+thiRandhu – spread out  
+eri kANRa – spitting fire  
+pilavAy – mouth as huge as a cave  
+ivaiyA – is it this?  
+erivatta – like a huge ball of fire, being round and glowing  
+kaNgaL – divine eyes  
+ivaiyA – are these?  
+eri – like fire  
+pongi – tumultuous  
+kAttum – having a divine form  
+imaiyOr perumAn – lord of nithyasUris, who controls them  
+ari – as lion faced  
+pongi – tumultuous  
+kAttum – shown  
+azhagu – beauty  
+iviayA – is it this?
+
+****vyAkyAnam****
+
+**ivaiyA pilavAy** – Could one sing in a pAsuram how an entity, who is spoken of as in chAndhOgya upanishath 3-6 “*avAkyanAthara:*” (he will not engage in conversation with anyone and he does not have any likes or dislikes) and as in muNdanIka upanishaths 1-1-7 “*vruksha iva sthabdhO dhivi thishtathi*” (he stands like an unbending tree in paramapadha), suffers for the sake of his followers?
+
+**ivaiyA pilavAy thiRandheri kAnRa** – [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)’s divine mouth is described by [thiruppANAzhwAr](http://acharyas.koyil.org/index.php/thiruppanazhwar/) in his amalanAdhipirAn 7 as “*mAyanAr seyya vAy aiyO ennaich chindhai kavarndhadhuvE*” (the divine, reddish mouth of the amazing entity engaged my mind. How is this?) and by [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) in his thiruvAimozhi 7-7-3 “*vAliyadhOr kanikol vinaiyAttiyEn valvinaikol kOlaththiraL pavaLath thuNdangolO aRiyEn neelanedumugil pOl thirumEniyammAn thoNdai vAy*” (emperumAn’s divine mouth appears like a ripened fruit fit to be enjoyed, but [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/), in the guise of parAngusa nAyaki, is sorrowful that her cruel sins have taken a form to prevent her from enjoying that). How amazing that such a divine, beautiful mouth could spit fire after opening out like a cave!
+
+**ivaiyA** – this could be construed as *ivai Ah* – here, *Ah* would mean that this is very wondrous. Alternatively, this could be taken as one word *ivaiyA* which would mean is this (same as the other one)? \[in other words, such a divine, fruit like mouth of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is spitting fire after opening out like a cave; are the two, the same or are they different?\] [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) is wondering whether the mouth that he is seeing, looked different during emperumAn’s incarnation as narasimha by opening out like the mouth of a cave and spitting fire from it.
+
+**ivaiyA erivattak kaNgaL** – would the divine eyes, which were sung about by [AzhwArs](http://acharyas.koyil.org/index.php/azhwars/) (1) as in periya thirumozhi 7-1-9 “*sudar mAmadhi pOl uyirkkellAm thAyAyaLikkinRa thaNdAmaraikkaNNA*” (Oh one with cool, comforting lotus eyes! Your eyes are like the bright, huge moon looking at the people of this world like a mother), (2) as in thiruvAimozhi 7-7-1 “*sUzhavum thAmarai nANmalar poL vandhu thOnRum kaNdIr*” ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)’s eyes will appear from all four sides like lotus which has just then blossomed) and (3) as in amalanAdhippirAn 8 “*kariyavAgip pudai parandhu miLirndhu sevvariyOdi nINda apperiyavAya kaNgaL ennaip pEdhamai seydhanavE*” (those black, expansive, bright, with reddish lines, long eyes made me lose my control), which attract his followers and engage with them, become inimical in the case of the enemies of followers and spit fire? How amazing that these eyes have become balls of fire and are spitting fire?
+
+**ivaiyA eripongik kAttum imaiyOr perumAn ari pongik kAttum azhagu** – emperumAn, whose divine form is radiant and who is the lord of nithyasUris, transformed himself, for the sake of his follower, into a lion and how beautiful is this!
+
+**eri pongik kAttum** – [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)’s divine form will outwit all the radiant, glowing objects. His divine form is described in muNdakOpanishath 2-2-11 as “*na thathra sUryO bhAthi na chandhrathArakam nEmA vidhyuthO bhAthi kuthO’yamagni*” (in the presence of that paramAthmA (supreme being) sun and moon will not shine; lightning too will not look bright; is there a need to talk about agni (fire)?)
+
+**imaiyOr perumAn** – It is implied that since he is the lord of celestial entities, he carried out this task (of transforming himself into a lion, spitting fire) for their sake. It also implies that they wilfully became his servitors after seeing this beauty and losing out to it.
+
+**ari pongik kAttum azhagu** – even though he is the supreme being, his beauty in the form of a furious narasimha was superior to that of his original form (as [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)). Wasn’t it to experience and enjoy this beauty of narasimha, which was like sugar mixed well with milk, that [thirumangai AzhwAr](http://acharyas.koyil.org/index.php/thirumangai-azhwar/) mercifully composed a whole decad in periya thirumozhi 1.7 “*angaN gyAlam*”!
+
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) thus mercifully mentioned as to how an entity \[emperumAn\], who does not change at all, transforms himself for the same of its followers.
+
+We will take up the 22^(nd) pAsuram next.
+</details>
 </details>
 
 ## २२ अऴहियान् ताने
@@ -1190,6 +3064,102 @@ You know him, and you worship his feet:
 <details><summary>गरणि-विस्तारः - DP_२४०३ - २१</summary>
 
 आळ्वाररु हेळुत्तारॆ- भगवन्तनु अनुपमसुन्दर. उग्ररूपियाद नरसिंहनू अवने. अनादिकालदिन्दलू अवनिद्दानॆ. ऎल्ला सृष्टिगू कारणनादवनु. अवनिन्द एळुलोकगळू, आ लोकगळल्लिरुव वस्तुगळू, अवुगळिगॆ हॊन्दिकॊण्डिरुव गुणगळू सृष्टियागिवॆ. अवनु ऎल्ला जीवरिगू बीजरूपवागि, अवुगळन्नॆल्ला रक्षिसुत्ता, ऎल्लक्कू कारणपुरुषनागि, इरुववनू अवने. सामान्यप्रळयदल्लि अवनु मत्स्यरूपदिन्द ऎल्ला जीवर बीजरूपवागि, अवुगळन्नु रक्षिसुत्तानॆ. महाप्रळयकालदल्लि अपारवाद जलराशियल्लि ऎळॆयशिशुरूपदल्लि आलदॆलॆय मेलॆ मरुसृष्टियवरॆगू पवडिसि योग निद्दॆयल्लिरुत्तानॆ.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**ताऩ् एऴ् उलगुक्कुम् वित्तु** = ताऩे एऴुलगङ्गळुक्कुम् उबादान कारणमाय्  
+**तऩ्मैयवऩ्** = आच्रयबूदऩाय्  
+**कुऴवि आय्** = (पिरळय कालत्तिल्) सिऱुगुऴन्दैयाय्क् कॊण्डुम्  
+**मीऩ् आय्** = (पिऩ्बॊरुगाल्) मत्स्यरूबियाय्क् कॊण्डुम्  
+**उयिर् अळिक्कुम्** = आत्माक्कळै रक्षिक्किऩ्ऱवऩाऩ  
+**ताऩे** = ऎम्बॆरुमाऩ् ताऩे  
+**तऩ्मैक्कुम्** = (रूबम् रसम् कन्दम् मुदलिय) कुणङ्गळुक्कुम्  
+**अरि उरुवऩ्** = नरसिङ्गवुरुक् कॊण्डवऩ्;  
+**ताऩे अऴगियाऩ्** = अऴगुक्कु ऎल्लै निलमायिरुप्पवऩुम् अवऩ्ऱाऩे;  
+**पऴगियाऩ्** = पुराणबुरुषऩागिय अप्पॆरुमाऩुडैय  
+**ताळे** = तिरुवडिगळैये  
+**पणिमिऩ्** = आच्रयियुङ्गोळ्
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+ताऩे कारणमाय्क्कॊण्डु अडियिले उलगङ्गळैप् पडैत्तु, पडैक्कप्पट्ट उलगङ्गळैप् पादुगाक्क अवान्दरप्रळयत्तिल्आलिलैत्तुयिऩ्ऱ अरुङ्गुऴन्दैयायुम् मन्वन्दर प्रळयत्तिल् मत्स्यरूबियायुम् तोऩ्ऱि रक्षित्तु, प्रह्लादऩै रक्षिक्कैक्कागत् तूणिले नरसिम्हमाय्त् तोऩ्ऱि इरणियऩैक् किऴित्तुक्पोट्टु, इप्पडि ऎल्ला अवस्तैगळिलुम् सर्वेच्वरऩुडैय तिरुवडिगळै नीङ्गळ् आच्रयियुङ्गळ् ऎऩ्ऱु परोबदेसम् पण्णुगिऱार्। कीऴ्प्पाट्टिल् नरसिम्हावदारत्तै अनुबवित्तारादलाल् अत्तिरुक्कोलत्तिऩ् अऴगैये मीण्डुम् वाय्वॆरुवुगिऩ्ऱार् “अऴगियाऩ् ताऩे अरियुरुवऩ् ताऩे“ ऎऩ्ऱु। नम्मुडैय पुत्तिक्कु ऎट्टाद अनादिगालन् दॊडङ्गिप् पलवगैगळाल् रक्षणम् सॆय्दुगॊण्डु वरुदल् पऱ्‌ऱि ऎम् पॆरुमाऩुक्कुप् “पऴगियाऩ्“ ऎऩ्ऱु तिरुनाममिट्टऩर्। तऩ्मैक्कुम् तऩ्मैयऩ् – ऒरु त्रव्यत्तैप् पऱ्‌ऱियिरुक्कुम् कुणत्तिऱ्‌कुत् “तऩ्मै“ ऎऩ्ऱु पॆयर्, अक्कुणत्तिऱ्‌कु आच्रयमाऩ कुणिक्कुत् तऩ्मैयऩ् ऎऩ्ऱु पॆयर्। पुष्पम् ऎऩ्गिऱ त्रव्यत्तिऱ्‌कु मणम् कुणमायिरुक्किऩ्ऱदु। अन्द मणत्तिऱ्‌कुप् पुष्पम् आच्रयमागैयाले पुष्पम् कुणियॆऩप्पडुम्। इप्पडिये ऎङ्गुङ् गण्डुगॊळ्ग। इङ्गु “तऩ्मैक्कु तऩ्मैयऩ्“ ऎऩ्ऱदु – निलम् नीर् ती काल् मुदलिय पूदङ्गळिऩ् कुणङ्गळागीय मणम् सुवै मुदलियवऱ्‌ऱुक्कॆल्लाम् ताऩे आच्रयमायिरुप्पवऩॆऩ्गै। “नीराय् निलऩाय्त् तीयाय्क् कालाय् नॆडुवाऩाय्“ ऎऩ्गिऱबडिये पञ्जबूदादिगळुम् ताऩेयायिरुप्पवऩ् ऎऩ्ऱवाऱु। इव्विडत्तुप् पॆरियवाच्चाऩ्बिळ्ळै वियाक्कियाऩत्तिल् “तऩ् पक्कलिले वैक्कुम्“ ऎऩ्ऱु ऒरु वाक्कियम् काण्गिऱदु। अदऩाल् “तऩ् वैक्कुन्दऩ्मैयऩे“ ऎऩ्ऱुम् पाडमिरुन्ददागत् तॆरिगिऩ्ऱदु। एऴुलगुक्कुम् ताऩ् वित्ताय्, (अव्वुलगङ्गळै) तऩ् – तऩ्ऩुळ्ळे, वैक्कुन्दऩ्मैयऩाय् – (पिरळयत्तिलऴियादबडि) अऴक्किवैक्कुम् कुणमुडैयवऩाय् ऎऩ्ऱबडि।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+With the joy of experiencing the beauty of narasimha, [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) thinks that some people are missing out on this great experience and instructs them “uplift yourselves by worshipping this beautiful form of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)”.
+
+Let us go through the pAsuram and its meanings:
+
+*azhagiyAn thAnE ari uruvan thAnE*  
+*pazhagiyAn thALE paNimin kuzhaviyAyth*  
+*thAnEzh ulagukkum thanmaikkum thanmaiyanE*  
+*mInAy uyiraLikkum viththu*
+
+****Word for Word Meanings****
+
+viththu thAn – he is the cause for the entire universe  
+Ezh ulagukkum – for the seven worlds  
+thanmaikkum – qualities (such as rUpa, rasa, gandha etc (form, taste, smell etc) of the five senses)  
+thanmaiyan – being the repository  
+kuzhavi Ay – being in the form of an infant (during praLaya, deluge)  
+mIn Ay – being in the form of fish (at some point of time)  
+uyir aLikkum – one who protects the souls  
+thAnE – [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) himself  
+ari uruvan – has the form of narasimha (lion face and human body)  
+thAnE azhagiyAn – he himself is the boundary for beauty  
+pazhagiyAn – that emperumAn, who is there from time immemorial, his  
+thALE – divine feet  
+paNimin – attain
+
+****vyAkyAnam****
+
+**azhagiyAn thAnE . . . .** – the narrative on narasimha avathAram (incarnation as Lord narasimha) which [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) enjoyed in the previous pAsuram, continues in this pAsuram.
+
+**azhagiyAn thAnE** – he ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)) is the only one with beauty in him. When asked whether it is paramapadhanAthan (the Lord of SrIvaikuNtam) who is beautiful, AzhwAr responds …
+
+**ariyuruvan thAnE** – it is only he who took incarnation as *narasimha mUrthi* (in the form of lion head and human body) who is beautiful. If emperumAn’s beauty in paramapadham is similar to lighting a lamp in daylight , his beauty in the form of narasimha is like lighting a lamp in darkness. There (in parapadham) one can only see his mercy. Here (on earth) once can see his mercy along with his fury. There he shows his beauty to those who are as knowledgeable as he is while here he shows his beauty to the ignorant. That beauty is something that we only hear while this beauty is something which as [periyAzhwAr](http://acharyas.koyil.org/index.php/periyazhwar/) has mercifully said in his periyAzhwAr thirumozhi 4.1.1 “*iraNiyanadhAgam piLandhariyAy udhiram aLaindha kaiyOdirundhAnai uLLavA kaNdAr uLar*” (there are people who have seen [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) truly, splitting the chest of the demon iraNiya and with blood stained hands, rubbing his hands on iraNiyan’s chest).
+
+**azhagiyAn thAnE ariyuruvan thAnE** – isn’t he the one who has been praised the world over as *azhagiya singar* (the beautiful lion)!
+
+**azhagiyAn thAnE ariyuruvan thAnE** – these words appear to be the translation for the verse in SrI vishNu sahasranAman “*nArasimhavapu: SrImAn*” .
+
+**azhagiyAn thAnE …..paNimin** – once a person looks at this beauty of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), shouldn’t he bow down to his divine feet?
+
+Is it only beauty? Is there no valour?
+
+**ariyuruvan thAnE …. paNimin** – shouldn’t one worship him who is the boundary for valour? When one, who is the refuge in times of danger, is himself beautiful, could one let go of him?
+
+Even though he may be the refuge during times of danger and may be beautiful, shouldn’t he also have known our disease and our desire?
+
+**pazhagiyAnthALE paNimin** – he is the *purANa purusha* (an entity who could be termed as ancient) who knows that the disease for you people is this body (physical form) which should be got rid of and that the desire is getting an *aprAkrutha SarIra* (a body which is not made of the primordial matter), which you may be not be aware of, yourselves. Attain such an entity.
+
+**pazhagiyAnthALE paNimin** – if you bow down to his divine feet, holding them as your means as well as object of attainment, then he, who knows that it is your past deeds which make you keep getting this physical form for a long time and that the antidote for it is only his mercy, will protect you.
+
+**pazhagiyAnthALE paNimin** – just as people would hold on to a physician who is renowned for a long time and who knows the nature of the body as well as of the medicines, attain [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is variously said as in periyAzhwAr thirumozhi 5-3-6 “*maruththuvanAy ninRa mAmaNivaNNA* ” (Oh one with the glitter of gemstones and who is like a physician!), as in vEdham “*vaidhyO nArAyaNO hari:*” (SrIman nArAyaNa, who is the physician), as in SrI vishNu sahasranAmam “*bhEshajam bhishak*” (he is both the medicine and the physician) instead of attaining other deities.
+
+How can it be said that he knows this body which is apt to be given up and the body which is apt to be taken up \[to attain SrIvaikuNtam\]?
+
+**thAnEzhulagukkum thanmaikkum thanmaiyanE** – he is the indwelling soul for all the worlds. Who else, apart from him, would know the disease, the patient and the medicine?
+
+**thAnEzhulagukkum thanmaikkum thanmaiyanE** – [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is *prakruthi SarIra viSishtabhUthan* (one who is conjoined with primordial matter, he being its indwelling soul and the primordial matter forming a part of his body), is the repository for *mahAn* (great matter), *ahankAram* (ego matter) and *panchabhUtham* (five elements of ether, wind, fire, water and earth); thus he is the causative entity for the seven resultant factors. He is also the repository for the five causative factors for these five elements, namely *Sabdha, sparSa, rUpa*, rasa and *gandha* (sound, feel, form, taste and smell respectively). *thanmai* is ‘thanmAthrai’ viz. subtle element. In other words, the previous state for each of the five elements, which is the respective subtle or rudimentary element. Thus, for example, for sky, the subtle element is sound and the quality of sky will be implicitly held in sound; the same is true for the other four elements too. There are huge differences between the quality and subtle element. The subtle elements will be matter and be the causative factors for each of the five elements. Quality is not like this. The meaning for *thAnEzhulagukkum ….. thanmaiyanE* is that he is the causative entity for all the mutually causative and effective (resultant) entities. The word *Ezhulagu* refers to the resultant factors of five elements, *mahAn* and *ahankAram*.
+
+Alternatively, **thAnEzhulugakkum thanmaikkum thanmaiyanE** – *Ezhulagu* would mean the seven upper worlds of bhU:, bhuva:, suva: etc up to sathya lOkam and the seven lower worlds of athala, vithala, suthala etc down to pAthAla lOkam with all the sentient and insentient entities living in these worlds. The word *thanmaikkum* would refer to the qualities of the insentient entities such as Sabdha, sparSa etc \[seen previously\] and the qualities of sentient entities. Thus, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is the substrate for all the sentient and insentient entities and their qualities. When they (the worlds and the entities living in them) are his attributes, there is no difference between the *guNa* (qualities) and the *guNi* (one who or which has the qualities). If the text is *than vaikkum thanmaiyanE* it would mean that he has the seven worlds within himself as a natural phenomenon.
+
+If asked whether emperumAn protects us ……
+
+**kuzhaviyAy mInAy uyiraLikkum viththu** – is there any protection that he has not given us? During deluge, he kept us in his stomach and protected us. As mercifully mentioned by [parASara bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/) (son of [kUraththAzhwAn](http://acharyas.koyil.org/index.php/kuraththazhwan/) and disciple of [embAr](http://acharyas.koyil.org/index.php/embar/)) in SrI rangarAja sthavam 2-60 “*mInathanus thvam nAvi nidhAya sthiracharaparikaramanu manubhagavAn* I *vEdhasanAbi svOkthi vinOdhai ragalithalaya bhayalavamamumavaha:* II” (Oh [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)! Taking the form of a fish, you kept representatives of animal and plant species in a boat, near manu (a King) and with the strange words of vEdhas you protected them without any danger from deluge), during deluge, emperumAn took representatives of animal and plant species along with their leader manu on a boat with his will and, taking the form of a fish, navigated the boat to safety from deluge and protected them. In the same way, he returned the vEdhas which are like eyes for brahmA, to brahmA and aided him in the act of creation. In this manner, he acted like a fish and gave life to species.
+
+**viththu** – apart from these, as mentioned by chAndhOgya upanishath 6-2-1 “*sadhEva sOmya*” he remained as the causative, materialistic and accessorial reason for all of us.
+
+We will take up the 23^(rd) pAsuram next.
 </details>
 </details>
 
@@ -1249,6 +3219,84 @@ of the divine body of the dark cloud-colored Thirumāl:
 
 कार्मुगिलु आकाशदल्लि कण्डकूडले अदु भगवन्तन दिव्याकर्षकवाद सौन्दर्यद नॆनपन्नु तन्दु कॊडुत्तदॆ. अदॊन्दु प्रत्यक्षनिदर्शन ऎन्नुत्तारॆ आळ्वाररु.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**विडै अडर्त्त** = (नप्पिऩ्ऩैप् पिराट्टिक्काग) रिषबङ्गळै वलियडक्किऩवऩुम्  
+**पत्ति उऴवऩ्** = (तऩ् विषयत्तिल् सेदनर्गट्कु) पक्तियुण्डावदऱ्‌कुत् ताऩे मुयऱ्‌सि सॆय्बवऩुमाऩ ऎम्बॆरुमाऩुडैय  
+**पऴम् पुऩत्तु** = (संसारमॆऩ्गिऱ) अनादियाऩ क्षेत्रत्तिले  
+**वित्तुम् इड वेण्डुम् कॊलो** = (स्वप्रयत्नमागिऱ) विदैयै नाम् विदैक्क वेण्डुमो? (वेण्डा)  
+**मॊय्त्तु ऎऴुन्द** = (नम् मुयऱ्‌सियिऩ्ऱिये ताऩे पगवत् विषयत्तिल् रुसि विळैन्दाल् तिरुनाट्टुक्कुच् चॆल्लुमळवुम् नाम् ऎप्पडि तरित्तिरुप्प तॆऩ्ऱाल्) तिरण्डु किळर्न्द  
+**कार् मेगम् अऩ्ऩ** = काळमेगम् पोऩ्ऱ  
+**करु माल्** = करिय तिरुमालिऩदु  
+**तिरु मेऩि** = तिरुमेऩियै  
+**नीर् वाऩम्** = नीर्गॊण्डॆऴुन्द मेगमाऩदु  
+**निगऴ्न्दु** = ऎदिरे निऩ्ऱु  
+**काट्टुम्** = काण्बिक्कुम् (पोलिगण्डु नाम् तरित्तिरुक्कलामॆऩ्ऱबडि।)
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+नाम् अऱिन्द निलैमैयिलुम् अऱियाद निलैमैयिलुम् ऎम्बॆरुमाऩ् ताऩे नम्मुडैय उज्जीवनत्तिऱ्‌कु क्रुषिबण्णु मवऩायिरुक्क, नामुम् सादनानुष्टानम् पण्णवेणुमा, वेण्डा ऎऩ्गिऱार्। श्रीवैगुण्डत्तिले ऎम्बॆरुमाऩ् नित्यर्गळोडुम् मुक्तर्गळोडुङ् गूडिप् परिबूर्णानुबवम् पॆऱानिऱ्‌कच् चॆय्देयुम् अदऩाल् अप्पॆरुमाऩ् सिऱिदुम् मगिऴादु, पल पिळ्ळैगळैप् पॆऱ्‌ऱ ऒरु तगप्पाऩार्, तऩदु ऒरुमगऩ् मात्तिरम् तेसान्दरत्तिलिरुक्क मऱ्‌ऱ ऎल्लाप् पुत्तिरर्गळोडुङ् गूडि वाऴा निऩ्ऱालुम् अदऩाल् मगिऴ्च्चियडैयामल् तेसन्दरत्तिलुळ्ळ पुत्तिरऩदु पिरिवैये निऩैत्तुप् परिदबिक्कुमाबोले ऎम्बॆरुमाऩुम् संसारिगळाऩ अस्मदादिगळिऩ् पिरिवैये निऩैत्तुप् परिदाबमुऱ्‌ऱु नम्मोडे कलन्दु परिमाऱुवदऱगागक् करणगळे परङ्गळै नमक्कुत् तन्दरुळि अवऱ्‌ऱैक्कॊण्डु नाम् कारियञ् जॆय्युम्बडियाऩ सक्ति विसेषङ्गळैयुम् नमक्कुक् कॊडुत्तु, मिगवुम् अहङ्गारिगळाऩ नम्मॆदिरिल् ताऩ् प्रत्यक्षमागवन्दु निऩ्ऱाल् नाम् पॊऱामैगॊण्डु आणैयिट्टागिलुम् तऩ्ऩैत् तुरत्तिविडुवोमॆऩ्ऱॆण्णि ऒरुवर् कण्णुक्कुन् दोऱ्‌ऱादबडि, उऱङ्गुगिऱ कुऴन्दैयैत् तायाऩवळ् मुदुगिले अणैत्तुक्कॊण्डु किडक्कुमाबोले ऎम्बॆरुमाऩ्ऱाऩुम् ताऩऱिन्द सम्बन्दमे कारणमाग नम्मै विडमाट्टामल् अन्दर्यामियायिरुन्दु तॊडर्न्दुगॊण्डु नम्बै पॊरुगालुम् कैविडामल् सत्तैयै नोक्किक् कॊण्डु नमक्कुत् तुणैयाय्प् पोरुमळविल्, नाम् कॆट्ट कारियङ्गळिले कै वैत्तोमागिल् नम्मैत्तिरुप्प माट्टामल् अनुमदिबण्णि उदासीनरैप्पोलेयिरुन्दु तिरुप्पुगैक्कु इडम् पार्त्तुक्कॊण्डेयिरुन्दु, नाम् सॆय्गिऱ तीमैगळिल् एदेऩुमॊरु तीमैयावदु - विषयप्रणऩाय् वेसिगळैप् पिऩ्दॊडर्न्दु अडिक्कडि कोविल्गळिले नुऴैन्दु पुऱप्पडुगै, वयलिल् पट्टिमेय्न्द पसुवै अडिप्पदागत् तुरत्तिक्कॊण्डु पोम्बोदु अदु ऒरु कोविलैप्रदक्षिणम् पण्णिक्कॊण्डु ओडुगिऱवळविले अदैविडमाट्टाद आक्रहत्ताले ताऩुम् अक्कोविलै वलञ्जॆय्ग; (सिसुबालादिगळैप्पोले) निन्दै सॆय्वदऱ्‌कागत् तिरुनामङ्गळैच् चॊल्लुगै मुदलियऩ। - नऩ्मैयॆऩ्ऱु पेरिडक्कूडियदा यिरुक्कुमोवॆऩ्ऱु पार्त्तुवन्दु अप्पडिप्पट्ट तीमैगळैक् कण्डुबिडित्तु “ऎऩ् ऊरैच् चॊऩ्ऩाय्, ऎऩ्बेरैच् चॊऩ्ऩाय्, ऎऩ्ऩडियारै रक्षित्ताय्, अवर्गळ् विडैयैत् तीर्त्ताय्, अवर्गळुक्कु ऒदुङ्ग निऴलैक् कॊडुत्ताय्“ ऎऩ्ऱप्पडि सिल सुक्रुदङ्गळै एऱिट्टु मडिमाङ्गायिट्टु यात्रुच्चिगम्, प्रासङ्गिगम्, आनुषङ्गिगम् ऎऩ्गिऱ सुक्रुद विसेषङ्गळैत् ताऩे कल्वित्तुम् अप्पडि कल्वित्तवऱ्‌ऱै ऒऩ्ऱै अऩेगमाक्कियुम् नडत्तिक्कॊण्डु पॊरुवऩ् – ऎऩ्बदु सास्त्रमुगत्ताल् नाम् कण्डऱिन्द विषयम्। यात्रुच्चिगम्, प्रासङ्गिगम्, आनुषङ्गिगम् ऎऩ्ऩप्पडुगिऱ सुक्रुदङ्गळ् ऎवैयॆऩ्ऩिल्, अव्वूर् इव्वूर् ऎऩ्ऱु नाम् पल ऊर्गळैयुम् वम्बुक्कागच् चॊल्लुमाळविले “कुरुविमले, परङ्गिमलै, तिरुवेङ्गडमलै“ ऎऩ्ऱु वायिल् वन्दुविट्टाल् इव्वळवे पऱ्‌ऱासाग “ऎऩ् ऊरैच् चॊऩ्ऩाऩ्“ ऎऩ्ऱु ऎम्बॆरुमाऩ् ऎऴुदिक्कॊळ्वऩ्, अवऩ् इवऩ् ऎऩ्ऱु पल पेर्गळैयुम् सॊल्लिक्कॊण्डु वरुमडैविले सिल पगवन् नामङ्गळुम् कलन्दु वन्दुविट्टाल् “ऎऩ् पेरैच् चॊऩ्ऩाऩ्“ ऎऩ्ऱु कणक्किडुवऩ्, सिल पागवदर्गळ् काट्टिले वऴिबोगा निऱ्‌कैयिल् अवर्गळै हिंसित्तुक् कॊळ्ळैयडिक्क वेणुमॆऩ्ऱु सिल कळ्ळर् मुयऩ्ऱिरुक्कुमळविले, एदो तऩ् कारियमाग वऴिबोगिऱ ऒरु सेवगऩ् अवर्गळ् पिऩ्ऩे तॆऩ्बड, अवऩै अन्द पागवदर्गळिऩ् रक्षणत्तिऱ्‌काग वन्दवऩाग निऩैत्तु अक्कळ्ळर् अञ्जि अप्पाल् पोय्विड अदुवे पऱ्‌ऱासाग अन्द सेवऩै “ऎऩ्ऩडि यारै नोक्किऩवऩ् इवऩ्“ ऎऩ्ऱु ऎऴुदिक्कॊळ्वऩ्, ऒरुवऩ् वेऩिऱ्‌ कालत्तिले तऩ् वयल् तीय्न्दु पोगानिऱ्‌कैयिल् नीरुळ्ळ विडत्तिल् निऩ्ऱुम् वयलिले पाय नॆडुन्दूरत्तिले एऱ्‌ऱमिट्टु इऱैयानिऱ्‌क, पालै निलत्तिल् नडन्दु विडाय्त्तु इळैत्तुवरुगिऱ सिल पागवदर्गळ् अवऩऱियामल् अन्द नीरिले इळैप्पाऱिप् पोऩाल् अदु कारणमाग “ऎऩ्ऩडियारुडैय विडायैत् तीर्त्ताऩिवऩ्“ ऎऩ्ऱु कणक्किडुवऩ्। ऒरुवऩ् तऩक्कुच् चूदु सदुरङ्गमाडुवदऱ्‌कुम् काऱु वेण्डिऩबोदु वन्दु उलावुगैक्कुम् पुऱन्दिण्णै कट्टिवैक्क, मऴैयिलो वॆय्यिलिलो वरुन्दिऩ सिल पागवदर्गळ् अत्तिण्णैयिले वन्दु ऒदुङ्गियिरुन्दु पोग, अदुगॊण्डु “ऎऩ्ऩडियार्क्कु ऒदुङ्ग निऴलैक् कॊडुत्ताऩ्“ ऎऩ्ऱु कणक्किडुवऩ्, इप्पडियाग नामऱियामल् ऎम्बॆरुमाऩे एऱिडुम् सुक्रुदङ्गळे यात्रुच्चिगम्, प्रासङ्गिगम्, आनुषङ्गिगम् ऎऩप्पडुम्। इप्पडि अज्ञाद सुक्रुदङ्गळैयागिलुम् हेदुवागक् कॊण्डु ऎम्बॆरुमाऩ् कडाक्षिप्पऩागिल् अन्द कडाक्षम् सहेदुगमागादोवॆऩ्ऩिल्, आगादु, इन्द यात्रुच्चिगम् मुदलिय सुक्रुदङ्गळुमुट्पड नमक्कुण्डाम्बडि आदियिले करणगळे पाङ्गळैक् कॊडुत्तु स्रुष्टित्तवऩ् ऎम्बॆरुमाऩागैयाले, कडाक्षहेदुवागच् चॊऩ्ऩ अज्ञा तसुक्रुदङ्गळुम् अवऩुडैय क्रुषिबलमेयाम्। (स्रुष्टिप्पदु सेदनरुडैय करुमङ्गळुक्कुत् तगुदियागवऩ्ऱोवॆऩ्ऩिल्, स्रुष्टिप्पदु करुमत्तैक् कडाक्षदित्तेयागिलुम् अवरवर्गळुडैय करुमबरिबागत्तुक्कुत् तगुन्दबडि वॆव्वेऱु कालङ्गळिले स्रुष्टिक्कवेण्डियिरुक्क, एक्कालत्तिले स्रुष्टित्तदु अनुक्रह कारियमॆऩ्बर्।) असित्तोडु वासियऱ्‌ऱुक् किडक्किऱ निलैमैयिले उज्जीवनत् तुक्कु करुवियाऩ करणगळेबरङ्गळैप् पेररुळाले अवऩ् तन्दबडिये अनुसन्दित्ताल्, नम् उज्जीवऩत्तिल् अवऩ् सॆय्दबडि पार्त्तुक्कॊण्डिरुप्पदु तविर नाम् ऒरु मुयऱ्‌सियुम् पण्णवेण्डादबडिया यिरुक्कुम्। पुदिसागत् तरिसु तिरुत्तिऩ तल्लामल् पऴैयदाग उऴुवदु नडुवदु विळैवदाय्क्कॊण्डु पोरुगिऱ ऒरु केषत्रत्तिले उऴवऩाऩवऩ् अदुक्कॆऩ्ऱु ऒरु क्रुषियुम् पण्णादिरुन्दालुम् उदिर्न्द्ताऩियमे मुळैत्तु विळैन्दु तलैक्कट्टुमा पोले, अज्ञाद सुक्रुदङ्गळ् नम्मिडत्तिले तऩ्ऩडैये विळैयुम्बडियागवऩ्ऱो पत्तियुऴवऩॆऩ्ऱु सॊल्लप्पडुगिऱ ईच्वरऩ् अनादिसंसारत्तै स्रुष्टित्तुत् तिरुत्ति नट्त्तिप् पोरुवदु। इप्पडिप्पड पत्तियुऴवऩ् पऴम्बुऩत्तिल् नामुम् वित्तु इडवेण्डुमो? नामुम् उबायानुष्टानम् पण्णवेणुमो? ऎम्बॆरुमाऩुडैय प्रव्रुत्तिक्कु विरोदियाऩ नम्मुडैय प्रव्रुत्तियै नाम् निऱुत्तिक् कॊळ्वदऩ्ऱो नमक्कु नऩ्मै ऎऩ्ऱवाऱु। विडैयडर्त्त वरलाऱु – कुम्बऩॆऩ्ऩुम् इडैयर् तलैवऩदु मगळुम्, नीळादेवियिऩ् अंसमागप् पिऱन्द्तऩाल् नीळा ऎऩ्ऱ पॆयराल् वऴङ्गप्पट्टु वरुबवळुमाऩ नप्पिऩ्ऩैप् पिराट्टियै मणञ्जॆय्दु कॊळ्ळुदऱ्‌काग अवळ् तन्दै कन्यासुल्गमागक् कुऱित्तबडि यार्क्कुम् अडङ्गाद असुरावेसम् पॆऱ्‌ऱ एऴु ऎरुदुगळैयुम् कण्णबिराऩ् एऴु तिरुवुरुक्कॊण्डु सॆऩ्ऱु वलियडक्कि अप्पिराट्टियै मणञ्जॆय्दु कॊण्डाऩ् ऎऩ्बदाम्। आऴ्वार् ऎम्बॆरुमाऩुक्कुप् पत्तियुऴवऩ् ऎऩ्ऱु तिरुनाममिट्ट अऴगै ऎऩ्सॊल्वोम्!। तऩ् विषयत्तिल् नमक्कु पक्ति युण्डावदऱ्‌कुत् ताऩे क्रुषि पण्णुगिऱाऩाम् ऎम्बॆरुमाऩ्। अन्द क्रुषियावदु स्रुष्टियवदारादिगळ् ऎऩ्ग। इऩि मुऩ्ऩडिगट्कुम् पिऩ्ऩडिगट्कुम् सङ्गदि (सेर्त्ति) यादॆऩ्ऩिल्, - पत्तियुऴवऩ् पऴम्बुऩत्तिल् नाम् वित्तु इड वेण्डावागिल् अप्पडिये आगुग, ऎम्बॆरुमाऩे क्रुषि पण्णट्टुम्, अन्द क्रुषि पलित्तु नाम् परमबदञ्जॆऩ्ऱु नित्यानु पवम् पण्णुवदॆऩ्बदु विरैविल् नडैबॆऱक् कूडियदऩ्ऱे, सिऱिदु कालविळम्बमागुमे, अदुवरैयिल् नमक्कुप् पोदु पोक्कु यादॆऩ्ऩ, १। पूवैयुम् कायावुम् नीलमुम् पूक्किऩ्ऱ, कावि मलरॆऩ्ऱुङ् गाण्डोऱुम् – पावियेऩ् मॆल्लावि मॆय्मिगवे पूरिक्कुम्, अव्ववैयॆल्लाम् पिराऩुरुवेयॆऩ्ऱु“ ऎऩ्ऱुम् २। “मेगङ्गळो वुरैयीर्, तिरुमाल् तिरुमेऩियॊक्कुम् योगङ्गळ् उङ्गळुक्कॆव्वाऱु पॆऱ्‌ऱीर्?“ ऎऩ्ऱुम्, ३। “ऒक्कु मम्माऩुरुवमॆऩ्ऱु उळ्ळङ्गुऴैन्दु नाणाळुम्, तॊक्क मेगप् पल्गुऴाङ्गळ् काणुन्दोऱुम्“ ऎऩ्ऱुम् सॊल्लुगिऱबडिये पोलिगण्डु पोदुबोक्क सामक्रि उण्डु ऎऩ्गिऱार्। “रुसि पिऱन्दबिऩ्बु प्राप्तियळवुम् नाम् तरिक्कैक्कु अवऩ् तिरुमेऩिक्कुप् पोलियुण्डॆऩ्गै“ ऎऩ्ऱ वियाक्कियाऩ श्री सूक्तियुम् नोक्कत्तक्कदु। इप्पाट्टिऩ् मुदलडियिऩ् मूऩ्ऱु सीर्गळागिय “वित्तुमिड वेण्डुङ्गॊल्लो“ ऎऩ्ऱवळवु तिरुक्कुऱळिल् ऎडुत्ताळप्पट्टुळ्ळदु, विरुन्दोम्बल् ऎऩ्ऩुम् अदिगारत्तिल् “वित्तुमिड वेण्डुङ्गॊल्लो विरुन्दोम्बि, मिच्चिऩ् मिसैयाऩ् पुऩम्“ ऎऩ्ऱ कुऱळ् काण्ग।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+After [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) mentioned in the previous pAsuram “*pazhagiyAn thALE paNimim*” (the way to get rid of samsAram (materialistic realm) is to attain the divine feet of the supreme entity who has the complexion of gem stones and who stands like a physician to cure us of samsAram), he was asked by some people “One has to toil hard even to obtain small benefits. When such is the case, is it enough if one were to bow down at the divine feet of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in order to attain mOksham”, AzhwAr says “is anything expected from the chEthana (sentient entity) when emperumAn protects all by incarnating as lion or fish when the chEthana takes a birth in this world and by keeping all the entities in his stomach during deluge when the chEthana has no name or form?”. He says that if the chEthana develops a desire to attain emperumAn through his natural knowledge, emperumAn will take care of all the activities which are required to be carried out to attain him. What is there to be done by the chEthana beyond having that desire?
+
+Let us go through the pAsuram and its meanings:
+
+*viththum ida vENdungolO vidaiyadarththa*  
+*paththi uzhavan panam puzhaththu moyththezhundha*  
+*kAr mEgam anna karumAl thirumEni*  
+*nIr vAnam kAttum nigazhndhu*
+
+****Word for Word Meanings****
+
+vidai adarththa – one who controlled the bulls (for winning the hand of nappinnaip pirAtti)  
+paththi uzhavan – [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who takes all the efforts for the chEthana to develop devotion towards him  
+pazham punaththu – in this land (samsAram, the materialistic realm) which is very old  
+viththum ida vENdunm kolO – is it required to sow the seed (of making one’s own efforts to attain emperumAn)? \[No, it is not required\]
+
+\[In that case, how does one spend the rest of his life?\]  
+moyththu ezhundha – rising together  
+kAr mEgam anna – like rain bearing clouds  
+karu mAl – the dark coloured thirumAl’s ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)’s)  
+thirumEni – divine form  
+nIr vAnam – the clouds with plenty of water  
+nigazhndhu – standing right in front  
+kAttum – will show  
+(by looking at this simile for emperumAn, we can sustain ourselves)
+
+****vyAkyAnam****
+
+**paththiyuzhavan pazhampunaththu viththumida vEndungolO** – is it required of us to sow the seed of puNya (virtuous deeds) on this old land (world) of *paramapurusha* (supreme being, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)) who is toiling to raise the produce of *bhakthi* (devotion) in the chEthana (sentient entity)?
+
+**paththiyuzhavan** – are the efforts put in by this farmer (emperumAn) in order to germinate the plant of bhakthi in the mind of chEthana, only a little bit? Just as a farmer ploughs the land, waters it, plants the seeds, germinates them, removes the weed, applies manure to the plants etc, the efforts put in by emperumAn to cultivate the plant of bhakthi (in the samsAris) cannot be contained in any measure. While *thripAdh vibhUthi* (SrIvaikuNtam which is three times the size of samsAram) is very fertile, emperumAn is unable to bear the barrenness of *leelA vibhUthi* (samsAram). Thus he creates the worlds, the chEthanas (sentient entities), gives them body and sensory perceptions, remains as their antharyAmi (indwelling soul) and protects them constantly. [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) reminisces such activities with these words. Hasn’t [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) too spoken of him as the farmer in his [thiruvAimozhi 5.3.4](https://divyaprabandham.koyil.org/index.php/2017/06/thiruvaimozhi-5-3-4-uravar-kavvai/) “*uRavar kavvai eruvittu annai sol nIr maduththu Ira nel viththi muLaiththa nenjapperunjeyyuL pEramar kAdhal kadal puraiya viLaiviththa kAramar mEni nam kaNNan*” (emperumAn is the farmer who planted the seed of deep love in the mind of parAngusa nAyaki (nammAzhwAr) and nurtured it by watering it with the words of her mother and applied manure for it with the words of the townspeople)!
+
+**pazhampunaththu** – it is not a new field where [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is carrying out farming activities. This world is the old land of emperumAn’s who has been repeatedly ploughing, sowing and reaping (the produce of chEthanas). This world has been in existence for a very long time, as a continuous flow of action \[like flood\].
+
+**pazhampunaththu viththumida vEndungolO** – just as in a fertile land, even if the seeds are not sown in a proper way but strewn in a haphazard way, they will germinate properly and grow, in this old land of the farmer emperumAn, the chEthanas do not need anything in them more than a mere desire (to be with emperumAn). He takes care of all the activities of farming.
+
+**pazhampunaththu viththumida vEndungolO** – in the land sown by farmer, should anyone else sow the seed? Just as manu has said in his manusmruthi 8-92 “*thEna chEdhavivAdhasthE mA gangAm mA kurUn gama:*” (if there is no argument with emperumAn, there is no need to go to holy rivers such as gangA or holy places such as kurukshEthram), [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) forbids any action from us for our benevolence.
+
+What are the activities of the farmer [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) for nurturing the land?
+
+**vidaiyadarththa paththiyuzhavan** – the incarnations carried out by emperumAn are the activities for nurturing the field of *bhakthi* (devotion). His action of killing seven bulls to win the hands of nappinnaip pirAtti is superficially meant for marrying her but the real intention is to win over the hearts of followers and grow *bhakthi* in them.
+
+Just as krishNa has mercifully mentioned in [SrI bhagavath gIthA 3-5](http://githa.koyil.org/index.php/3-5/) “*na hi kaSchith kshaNamapi jAthu thishtathyakarmakruth*” (no one remains in this world even for a moment without carrying out any activity), how will the chEthana pass his time? [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) responds saying ….
+
+**moyththezhundha kArmEgamanna karumAl thirumEni nIrvAnam kAttum nigazhndhu** – the rain bearing clouds will show the black complexion of kaNNan (krishNa) which is like closely held monsoon clouds which rise together. AzhwAr says that after developing affection towards [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) with the activities of emperumAn, one can pass time until one attains emperumAn by sustaining himself looking at such similes of emperumAn and developing further taste for him. Here, the term *nIrvAnam* (water bearing cloud) is quoted as an example of various similes for emperumAn.
+
+**nigazhndhu kAttum** – emperumAn will reveal to us his divine form, which he does not reveal even to brahmA et al.
+
+We will move on to the 24^(th) pAsuram next.
+</details>
 </details>
 
 ## २४ निहऴ्न्दाय् पाल्
@@ -1302,6 +3350,89 @@ and helped the Pandavas win the war:
 कृत, त्रेत, द्वापर, कलियुगगळल्लि अवुगळ सहज स्वभावक्कॆ तक्कहागॆ, अवुगळन्नु प्रतिबिम्बिसुव हागॆ, भगवन्तनु, शुद्धविळुपु \(कृतयुगदल्लि\), हॊम्बण्न \(त्रेतायुगदल्लि\), हळदि \(द्वापरदल्लि\) मत्तु कार्मुगिल बण्ण \(कलियुगदल्लि\) – इवुगळन्नु अळवडिसिकॊण्डु अवतरिसिद्दानॆ – ऎन्नुत्तारॆ आळ्वाररु. 
 
 महाभारतयुद्धवन्नु कौरव पाण्डवर नडुवॆ नडॆयुवन्तॆ माडिदवनू, अवरवर कडॆयु सेनॆगळॆल्लवू नाशवागुवन्तॆयू, अर्जुननिगॆ सारथियागि, पाण्डवर पक्षपातियागि निन्तु युद्धवन्नु नडॆसुत्ता, अर्जुनन युद्धनैपुण्यवन्नु श्लाघिसुत्ता, तन्न मनवॊप्पुवन्तॆ अदन्नु मुगिसिदवनू भगवन्तने. ऎन्दरॆ, ताने ऎल्लक्कू कर्तृवागिद्दरू, तन्न नॆच्चिन शिष्यवाद अर्जुननन्नु निमित्तवागि माडिकॊण्डु, अवनिगॆ यशस्सन्नु तन्दुकॊट्टु हर्षिसिदवनू भगवन्तने.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**पाल् पॊऩ् पसुप्पु कार् नाऩ्गु वण्णमुम्** = वॆण्मै सिवप्पु पसुमै कऱुप्पु आगिय नाऩ्गु वर्णङ्गळैयुमुडैयऩाय्क् कॊण्डु  
+**निगऴ्न्दाय्** = (नाऩ्गु युगङ्गळिलुम्) अवदरित्ताय्;  
+**इरुवरैयुम्** = मदुगैडबर्गळागिऱ इरण्डु असुरर्गळ्  
+**वीय** = तॊलैयुम्बडि  
+**इगऴ्न्दाय्** = वॆऱुत्ताय्;  
+**सेऩाबदि आय्** = अर्जुनऩुडैय सेऩैक्कु रक्षगऩाय्क् कॊण्डु  
+**मऩम्** = त्रौबदियिऩ् कून्दलै मुडिप्पिक्क वेणुमॆऩ्ऱु) मनोरदङ् गॊण्डिरुन्द पडिये  
+**पोर्** = पारदयुत्तम्  
+**मुडिक्कुम् वगै** = तलैक्कट्टुम्बडि  
+**सिऩम् पोर् सुवेदऩै** = सीऱिक्कॊण्डु युत्तत्तिल् इऴियुम् आण्बुलियाऩ अर्जुऩऩै  
+**पुगऴ्न्दाय्** = कॊण्डाडिऩाय्
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+क्रुदम् मुदलिय युगङ्गळिले सेदनर् तमदु सत्वम् मुदलिय कुणङ्गट्कुत् तगुदियाग वॆण्मै मुदलिय वर्णङ्गळै विरुम्बुगैयाले अव्वक् कालङ्गळिले अन्दन्द निऱङ्गळैप् परिक्रहित्तु मुगङ्गाट्टुगिऱबडियै मुदलडियिऱ्‌ पेसुगिऱार्। किरुदयुगत्तिलुळ्ळवर्गळ् सत्वगुणम् निऱैन्दवर्गळाय् सुत्तमाऩ निऱत्तै उगक्कुमवर्गळागैयाले अवर्गट्काग ऎम्बॆरुमाऩ् पाल्बोऩ्ऱ निऱत्तैक् कॊळ्वऩ्, त्रेदा युगत्तिले सिवन्द तिरुनिऱत्तैक् कॊळ्वऩ्, त्वाबरयुगत्तिल् पसुमै निऱत्तैक् कॊळ्वऩ्, कलियुत्तिल् ऎन्द निऱत्तैक् कॊण्डालुम् ईडुबडुवारिल्लामैयाले इयऱ्‌कैयाऩ नील निऱत्तैक् कॊळ्वऩ् ऎऩ्ग। इव्वाऴ्वार् तिरुच्चन्द विरुत्तत्तिलुम् “पालिऩीर्मै सॆम्बॊऩीर्मै पासियिऩ् पसुम्बुऱम्, पोलुनीर्मै पॊऱ्‌पुडैत्तडत्तुवण्डु विण्डुलाम्, नीलनीर्मै यॆऩ्ऱिवै निऱैन्द कालनाऩ्गुमाम्“ ऎऩ्ऱरुळिच् चॆय्द पासुरम् काण्ग। इरुवरैयुम् वीय इगऴ्न्दाय् – मदुगैडबरॆऩ्ऩुम् इरण्डु असुरर्गळैयुम् ऒऴित्ताय् ऎऩ्गै। अऩ्ऱिये, १। “कॊल्लामाक्कोल् कॊलै सॆय्दु पारदप्पोर्, ऎल्लाच्चेऩैयु मिरुनिलत्तु अवित्त वॆन्दाय्“ ऎऩ्गिऱबडिये कौरवर् पाण्डवर् आगिऱ इरुवगुप्पिलुमुळ्ळ सेऩैगळैयुम् तॊलैत्तमैयैच् चॊल्लुगिऱदागवुङ् गॊळ्वर्। पाण्डव पक्षत्तिलुम् सेऩैगळैत् तॊलैत्तदुण्डोवॆऩ्ऱु केट्पर् सिलर्, १। “कॊल्लामाक्कोल्“ ऎऩ्ऱ पासुरत्तिऩ् वियाक्कियाऩत्तिले – “पारदसमरत्तिले तुर्वर्क्कमडैयत् तिरण्डदिऱे उबयसेलैयिलुम्, इङ्गे नालैन्दुबेरुम् अङ्गे ऒऩ्ऱिरण्डु पेरुमॊऴिय मुडित्तुप् पोगट्टाऩायिऱ्‌ऱु।“ ऎऩ्ऱरुळिच् चॆय्यप्पट्टुळ्ळदु काण्ग। पञ्ज पाण्डवर्गळैयुम् अच्वत्ताम, क्रुबासार्य, क्रुदवर्माक्कळैयुम् तविर्त्तु मऱ्‌ऱॆल्लावऱ्‌ऱैयुम् तॊलैत्तु मण्णिऩ्बारम् नीक्किऩ्ऩॆऩ्ग। “उऱ्‌ऱारैयॆल्ला मुडऩ्गॊऩ् ऱरसाळप् पॆऱ्‌ऱालुम् वेण्डेऩ् पॆरुञ्जॆल्वम्“ ऎऩ्ऱु सॊल्लिप् पोरॊऴिन्द अर्जुनऩुक्कुक् कीदैयै उबदेसित्तु अवऩैप् पोर्बुरिय उडऩ्बडुत्तिऩ्ऩादलाल् पुगऴ्न्दाय् सिऩप्पोर्च्चुवेदऩै ऎऩप्पट्टदु। सुवेदऩ् – च्वेदवायुनऩ् ऎऩ्ऱबडि। वॆळ्ळैक् कुदिरै पूण्डदेरै वाहऩमागवुडैयऩ् ऎऩ्गै। वॆळ्ळैप् पुरविक्कुरक्कु वॆल्ग कॊडित् तेर्मिसै मुऩ्बु निऩ्ऱु“ ऎऩ्ऱ पॆरियाऴ्वार् तिरुमॊऴि काण्ग।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) mercifully describes the efforts put in by the *paththiyuzhavan* (farmer [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)) in this as well as the next pAsuram. In this pAsuram, he melts while describing how emperumAn transforms himself for the sake of his followers.
+
+Let us go through the pAsuram and its meanings:
+
+*nigazhndhAy pAl pon pasuppuk kAr vaNNam nAngum*  
+*igazhndhAy iruvaraiyum vIyap pugazhndhAy*  
+*sinappOrch chuvEdhanaich chEnApathiyAy*  
+*manappOr mudikkum vagai*
+
+****Word for Word Meanings****
+
+pAl pon pasuppu kAr nAngu vaNNamum – having the four colours of white, red, green and black  
+nigazhndhAy – glittered (in the four yugas) \[yuga is a period of time\]  
+iruvaraiyum – the two demons madhu and kaitabha  
+vIya – to be destroyed  
+igazhndhAy – you removed  
+sEnApathiyAy – being the protector of arjuna’s army  
+manam – having the desire (to enable dhraupadhi to plait her hair)  
+pOr – the mahAbhAratha war  
+mudikkum vagai – the way by which it will be ended  
+sinappOr suvEdhanai – arjuna, who has white horse as his vehicle and who fought furiously in the war  
+pugazhndhAy – you praised
+
+****vyAkyAnam****
+
+**nigazhndhAy pAl pon pasuppu kAr vaNNam nAngum** – SAsthras say that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) changes his dark complexion (which normally is similar to rain bearing clouds), in each yuga (a period of time) based on the quality of the people living in that yuga. Since it is through his divine form that he develops bhakthi (devotion) among his followers, as brought by [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)’s saying “*kAdhal kadal puraiya viLaiviththa kAramarmEni*” (emperumAn’s form is such that it creates affection in his devotees equalling the great ocean), emperumAn involves in changing his complexion in line with the qualities of his followers.
+
+**niganzhdhAy pAl vaNNam** – As mentioned in the pramANam “*kruthE SuklaSchadhurbhAhu*” people living in krutha yugam (the first of four yugams) are full of *sathva guNa* (purely good qualities), they will have pure hearts and would desire white complexion in [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) too. Thus emperumAn displays white complexion for them. The word white refers not only to the complexion of the divine form but also to the qualities.
+
+**nigazhndhAy pon vaNNam** – As mentioned in the pramANam “*thrEthAyAm raktha varNOsau*”, since people in thrEthA yugam have *rajO guNa* (quality of passion and aggressiveness) mixed with *sathva guNa*, emperumAn displays a complexion of red mixed with white, a hue of golden colour.
+
+**nigazhndhAy pasuppu vaNNam** – As mentioned in the pramANam “*dhvAparE SyAma:*” people in dhvApara yugam have *rajasthamO guNa* (mixture of rajas and thamas qualities; we have already seen rajas quality; thamas gives rise to laziness, ignorance, bewilderment etc in a person) along with *sathva guNa*. [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) thus displays a combination of white, red and black, a kind of greenish tinge similar to that of algae.
+
+**nigazhndhAy kAr vaNNam** – As seen in the pramANam “*kalau krishNam thvishA krishNam*” since no one attains emperumAn in kali yuga, he displays his natural colour of black clouds.
+
+Thus, apart from displaying different complexions at different ages in time based on the qualities of the people in the different ages, [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) next mentions about the efforts that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) puts in, to remove the enemies of his followers, thus paving the way for the irrigation of bhakthi in his followers. ….
+
+**igazhndhAy iruvariyum vIya** – you took a vow to destroy two demons madhu and kaitabha, who were enemies of your follower brahmA, from whom they stole vEdhas (sacred texts). Alternatively, this can be construed to refer to the egoistic kings who were on the two sides of pANdavas and kauravas when the two sides engaged in the mahAbhAratha war and how [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), as krishNa, destroyed all such egoistic kings.
+
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) now cites another example of how [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) transforms himself in order to complete the task for his followers ….
+
+**pugazhndhAY sinappOr suvEthanai** – you praised arjuna, who has the chariot drawn by white coloured horses as his vehicle and who can fight furiously.
+
+**pugazhndhAy** – not paying heed to arjuna’s addressing him (emperumAn) as “*hE krishNa, hE yAdhava*” (Oh krishNa! Oh cowherd!), you called him as “*paranthapa*” (one who singes his enemies in the battlefield), “*anagha*” (one who is faultless) and in different such ways. Isn’t it amazing that one who is praised constantly by vEdhas, rishis, [AzhwArs](http://acharyas.koyil.org/index.php/azhwars/) et al, praises another entity!
+
+**sinappOr suvEthanai** – (praising) arjuna, who is a warrior in the battlefield and not a coward who runs away from it. Among the many names for arjuna is *suvEthan (SvEtha).* This refers to his chariot being drawn by white coloured horses.
+
+**sEnApathiyAy** – as the charioteer for arjuna, it was krishNa who was for all practical purposes, the head of pANdavas’ army. He conducted many amazing activities during the war and brought it to a close. Didn’t sanjaya (charioteer of King dhrutharAshtra and who was giving constant updates on the happenings in the battlefield to the King) say in [SrI bhagavath gIthA SlOka 18-78](http://githa.koyil.org/index.php/18-78/) “*yathra yOgESvara: krishNa: yathra pArthO dhanurdhara: thathra SrIr vijayObhUthir…* ”, (where krishNa and where arjuna with his bow are present, wealth and victory will go only there) giving prominence to krishNa by referring to him first and only then, arjuna! While referring to pANdavas, it used to be said “*krishNASraya: krishNa balA: krishNa nAthAScha pANdavA:*” (for the pANdavas, krishNa is the final goal to be attained, krishNa is their strength and krishNa is their Lord). Is it required to be said that he is the head of their army!
+
+What is the purpose behind praising arjuna and engaging him in the war? ….
+
+**manappOr mudikkum vagai** – in order to bring to an end, the war that he had vowed to fight in his divine mind. The meaning implied is that he wanted to bring the war to an end to enable dhraupadhi to plait her dishevelled hair, to enable her husband yudhishtra to ascend the throne, and to destroy dhuryOdhana and others who had insulted her. But why carry out so much for her? Did she not call out to him when she was being disrobed by dhuryOdhana’s brother duSSASana “*gOvindhEthi yathA grandhath krishNa mAm dhUravAsiNam* I *ruNam pravaruththamiva mE hrydhayAn nApasarppathy* II” (dhraupadhi’s calling out to me when I was in a far-off land has not left my heart, just as interest keeps building up on a loan taken). Thus, to ensure that the war is brought to a close, he praised arjuna. The war had to be brought to an end for the sake of dharupadhi who had surrendered to him earlier. All his activities are centred around his followers.
+
+We will take up the 25^(th) pAsuram next.
 </details>
 </details>
 
@@ -1361,6 +3492,81 @@ What do you get by this sort of deed that destroys others?
 “वयिरम् कुऱैतु ....................वऴिक्कॊऴित्ताय्” – बलिचक्रवर्ति ऎन्थवनु? अत्यन्त कठिणवाद वज्रवन्ने करगिसि कुडिदु अरगिसिकॊळ्ळबल्ल अप्रतिमसाहसि अवनु. अन्थवन कठिणस्वभाववन्नु भगवन्तनु नाशपडिसिदनु. त्रिविक्रमनागि बॆळॆदु, तन्न तिरुवडियन्नु अवन तलॆय मेलिरिसि, अवनन्नु तन्न आश्रितनन्नागि माडिकॊण्डनष्टॆ. 
 
 आळ्वाररु हेळुत्तारॆ. भगवन्त, नीनु याव मार्गवन्नु अनुसरिसि निन्न आश्रितरन्नु रक्षिसुत्ती ऎम्बुदे ऒन्दु अतिशय. निन्न आ बगॆय नडतॆयिन्द निनगॆ बरुवुदादरू एनु? नीनु बलियमुन्दॆ याचकनागि निन्तॆ. हागॆमाडिदॆनल्ल ऎम्ब अळुकु सह निनगिल्लवायितु. अत्यन्त कठिणस्वभावद बलिचक्रवर्तियनु पळगिसि, निन्न आश्रितनन्नागि माडिकॊण्डॆ.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**मदियादु** = उऩ् मेऩ्मैयैच् चिऱिदुम् निऩैयामल्  
+**वगैयाल्** = नल्ल उबायङ्गळाले  
+**मण् कॊण्डाय्** = (मावलियिडत्तिल् इरन्दु) पूमियै स्वादीऩप्पडुत्तिक् कॊण्डाय्;  
+**मऱ्‌ऱुम्** = अदऱ्‌कुमेलुम्,  
+**वयिरम्** = वयिरमागिऱ रत्ऩत्तै  
+**वगैयाल्** = औषदादि उबायङ्गळाले  
+**कुऴैत्तु** = इळगच्चॆय्दु  
+**उण्णुम्** = उण्बवऩुम्  
+**ताऩ् ऎऩ्ऩुम्** = तऩक्कु मेऱ्‌पट्ट पलिष्टर् आरुमिल्लैयॆऩ्ऱु अहङ्गारङ् गॊण्डिरुप्पवऩुमाऩ  
+**मावलि** = महाबलियिऩुडैय  
+**वयिरम् वऴक्कु** = सत्रुत्वमुऱैयै  
+**ऒऴित्ताय्** = पोक्किऩाय्;  
+**वगैयाल्** = इप्पडिप्पट्ट उऩदु कारियङ्गळिऩाल्  
+**वरुवदु ऒऩ्ऱु उण्डे** = उऩक्कु सित्तिप्पदॊरुबलऩ् उण्डो? (ऎल्लाम् आच्रिदर्क्कागच् चॆय्गिऱायित्तऩै।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+ऎम्बॆरुमाऩ् सॆय्दरुळुङ् गारियङ्गळॆल्लाम् अडियार्गळुडैय पिरयोजऩत्तिऱ्‌कागवेयऩ्ऱि स्वप्रयोजनत्तिऱ्‌काग ऒरु कारियमुम् सॆय्वदिल्लै यॆऩ्बदै वॆळियिडुम् पासुरम्। मदियादु वगैयाल् मण्गॊण्डाय् – “उबय विबूदिनादऩायिरुक्किऱ नाम् यासगऩागप् पोगलामो“ ऎऩ्ऱु तऩ् मेऩ्मैयैच् चिऱिदुम् पारामल् “आच्रिदऩाऩ इन्दिरऩुक्कुक् कारियम् तलैक्कट्टुमळवे वेण्डियदु“ ऎऩ्ऱु अदऩैये पार्त्तु यासगऩायच् चॆल्लुगैयागिऱ उबायत्तिऩाल् पूमियैयॆल्लाम् स्वादीनप्पडुत्तिक् कॊण्डाय्। इरण्डामडियै मुडिविल् अन्वयित्तुक् कॊळ्ग। (वगैयाल् वयिरङ्गुऴैत्तुण्णुम् इत्यादि) नवरत्ऩङ्गळुळ् ऒऩ्ऱाऩ वज्र्दै इळगुवित्तु उण्बर्गळाम् उडल् पुष्टियडैवदऱ्‌काग, मावलियुम् अप्पडिये उण्ड ऊऩ्मल्गिमोडु परुत्तिरुन्दाऩुम्, अप्पडिप्पट्ट अवऩुडैय अहङ्गार प्रयुक्तमाऩ वयिरवऴक्कैप् पोक्किऩाय्। ईऱ्‌ऱडियिलुळ्ळ “वयिरम्“ ऎऩ्ऱ सॊल् “वैरम्“ ऎऩ्ऱ वडसॊल् विगारम्। मऱ्‌ऱुम् वगैयाल् वरुवदोऩ्ऱुण्डे? इवऱ्‌ऱाल् उऩक्कु वरुम् प्रयोजऩम् एदेऩुमुण्डो? ऒऩ्ऱुमिल्लै, परार्त्तमागच् चॆय्दायित्तऩै।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says that all his \[[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s\] activities will be only for the sake of his followers and none for himself. Let us go through the pAsuram and its meanings:
+
+*vagaiyAl madhiyAdhu maNkoNdAy maRRum*  
+*vagaiyAL varuvadhu onRuNdE vagaiyAl*  
+*vayiram kuzhaiththuNNum mAvali thAnennum*  
+*vayira vazhakkozhiththAy maRRu*
+
+****Word for Word Meanings****
+
+madhiyAdhu – not considering this as a huge task  
+vagaiyAl – in the path of begging for alms  
+maN koNdAy – you took the worlds from mahAbali (a king who had seized all the worlds from indhra)  
+maRRum – moreover  
+vayiram – gem like diamond  
+vagaiyAl – with the help of medicines  
+kuzhaiththu – softening it  
+uNNum – one who eats it  
+(adhanAl) thAn ennum – one who has ego due to that and thinks of himself as bhagavAn  
+mAvali – mahAbali’s  
+vayiram vazhakku – the inimical relationship  
+ozhiththAy – you removed  
+vagaiyAl – due to such activities of yours  
+varuvadhu onRu uNdE – is there any resultant benefit for you? (you are doing all these for the sake of your followers)
+
+****vyAkyAnam****
+
+**vagaiyAl maN koNdAy** – since mahAbali had the quality of magnanimity, he should not be destroyed; at the same time, indhra (head of celestial entities) has to get back his lost kingdoms. After analysing the situation, you transformed yourself to the form of a mendicant, measured the worlds through a good means and returned the redeemed worlds to indhra, so that he could reside in his dwelling place.
+
+**vagailyAl** – this refers to the form of the dwarf, vAmana, his sweet talk etc which softened the heart of the asura mahAbali so that he would give the three steps of land asked for by the dwarf.
+
+**madhiyAdhu maN koNdAy** – instead of considering it as a huge task, you performed the activity of measuring of the worlds in an effortless manner. There are some who construe this as [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) not thinking about his greatness and transforming himself into a dwarf. appiLLai, one of the vyAkyAthAs (commentators) of this prabandham considered that emperumAn did not think about the demonic nature of mahAbali as something to be considered at all.
+
+**maRRu** – was it only to do something good for indhra that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) transformed himself into a dwarf? Was it not for doing a benefit for mahAbali? Did he not do good for mahAbali considering the demon as his follower?
+
+**vagaiyAl vayiram kuzhaiththuNNum mAvali** – [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) refers to the decorations that mahAbali carried out to boost his ego. If someone were to take diamond directly, it would lead to death. Hence, mahAbali mixed diamond in small portion with several medicinal materials and consumed it to nurture his physical body.
+
+**mAvali thAn ennum vayira vazhakku ozhiththAy** – you removed the ego of such mahAbali, making him to bow down his head to you, kept your divine foot on his head and stabilised him. *vayiram* – diamond. v*ayira vazhakku* – the way by which one becomes an enemy.
+
+**thAn ennum vayira vazhakku** – it is implied here that while outwardly mahAbali appeared to be a devotee \[of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\], since he had lot of ego, he behaved like an enemy of emperumAn. Hasn’t emperumAn himself mercifully mentioned “*AgyAchchEdhI mama dhrOhi madhbhakthOpi na vaishNava:*” (one who goes against my order is one who commits treachery against me even if he is my devotee, he is not a vaishNava)!
+
+**maRRum vagaiyAl varuvadhu onRu uNdE** – apart from granting benefits to your followers, is there any benefit for you \[[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\] by carrying out all these deeds? It is implied by this that the activities of emperumAn are only for the sake of his followers and there is nothing in them for him.
+
+We will take up the 26^(th) pAsuram next.
 </details>
 </details>
 
@@ -1434,6 +3640,77 @@ so I may know and worship only you:
 
 आळ्वाररु हेळुत्तारॆ- कडल् वण्णा, निन्न हॊरतु ननगॆ अन्यदेवतॆगळल्लि भक्तियिल्लवॆन्दु हेळुवुदक्कॆ \(स्थिरपडिसुवुदक्कॆ\) परशिवने साक्षि. निन्नल्लिरुव नन्न अचलभक्तियन्नु गुरुतिसि, नन्नन्नु अनुग्रहिसु.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**कडऩ् वण्णा** = कडल्बोऩ्ऱ तिरुनिऱमुडैय पॆरुमाऩे!  
+**याऩै तॊऴुवार् मऱ्‌ऱु ऒरुवरैयुम् इऩ्मै** = अडियेऩाल् आच्रयिक्कप्पडुम् तॆय्वम् (नी तविर) वेऱु ऎदुवुमिल्लैयॆऩ्ऩुम् विषयत्तिल्  
+**कऱ्‌ऱै सडैयाऩ्** = सेर्त्तुक्कट्टिऩ जडैयैयुडैयऩाऩ रुत्रऩ्  
+**करि कण्डाय्** = साक्षिगाण्;  
+**याऩ्** = इप्पडि अनन्य पक्तऩाऩ अडियेऩ्  
+**उऩ्ऩै** = उऩ्ऩै  
+**ऎऱ्‌ऱैक्कुम्** = ऎन्नाळुम्  
+**कण्डु कॊळ्गिऱ्‌कुम् आऱु** = सेवित्तुक् कॊण्डेयिरुक्क वल्लेऩाम्बडि  
+**कण्डुगॊळ्** = कडाक्षित्तरुळ वेणुम्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+आऴ्वार्, तम्मुडैय अनन्यबक्तत्वमागिऱ निष्टैयै विण्णप्पञ्जॆय्दु “अडियेऩुक्कु इन्द निलैमै नीडित्तिरुक्कुम्बडि किरुबै सॆय्दरुळवेणुम्“ ऎऩ्गिऱार्। उलगिल् मऩिसरॆल्लारुम् पॆरुम्बालुम् तेवदान्दरङ्गळैये तॊऴुदु अऴिन्दुबोगिऩ्ऱऩर्, अप्पडि अडियेऩ् तेवदान्दरबजऩम् पण्णुमवऩल्लेऩ्, ऎम्बॆरुमाऩे! उऩ्ऩैत्तविर्त्तु वेऱु ऎन्द तॆय्वत्तैयुम् नाऩ् आच्रयणीय तेवदैयागक् कॊळ्वदिल्लै, इव्विषयत्तिऱ्‌कु यार् साक्षियावऩ्, इदऩ् करुत्तु यादॆऩिल्, १। “पॆण्णुलाञ् जडैयिऩाऩुम् पिरमऩु मुऩ्ऩैक्काण्बाऩ्, ऎण्णिला वूऴियूऴि तवञ्जॆय्दार्“ ऎऩ्गिऱबडिये – ईच्वरत्वप्रमत्तिऱ्‌कु विषयबूदऩाऩ सिवबिराऩ् ताऩुम् सादनानुष्टान निष्टऩायिरुक्कुम्बडिक्कु अऱिगुऱियागच् चडैबुडैन्दुगॊण्डु उऩ्ऩै उबासियानिऱ्‌क, नाऩ् उऩ्ऩैयॊऴिय वेऱॊरु क्षुत्रदेवदैयैप् पणिवेऩा वॆऩ्गै। इव्वाऴ्वार् तिरुमऴिसैयिल् योगनिलैयिल् निऩ्ऱु तिरुमगळ् कॊऴुनऩै त्याऩित्तुक् कॊण्डिरुक्कैयिल्, ऒरुनाळ् आगास मार्क्कत्तिल् ऎरुदिऩ्मीदु एऱिक्कॊण्डु पार्वदी परमेच्वरर् सॆल्लुगैयिल्, पार्वदियाऩवळ् इवरदु तववॊऴुक्कत्तैक् कण्डु कॊण्डाडित् तऩ् कणवऩै नोक्कि “इवऩ् आरो?“ ऎऩ विऩव, “इम्महानुबावऩ् नम्मैविट्टु नारायणऩुक्कु अडिमैप्पट्टवऩ्“ ऎऩ्ऱु रुत्रऩ् सॊऩ्ऩवळविले अम्बिगै, “इप्पॆरियवऩुक्कु नामुम् तरिसऩम् तन्दु एदेऩुम् वरमळित्तुप्पोवोम्“ ऎऩ्ऱुगूऱ, अवळदु विरुप्पत्तिऩ्बडिसॆय्य सम्मदित्तुच् चिवबिराऩ् इवरॆदिरेवन्दु तोऩ्ऱिऩऩ्, इवर् अच्चिवऩैप् पार्त्तुम् पारादवर्बोल उबेक्षित्तु ऒरु कन्दैत् तुणियैत् तैत्तुक्कॊण्डु कार्यान्दर पर्राय् विमुगरायिरुक्क, अदुगण्ड सङ्गरऩ् “उऩक्कु अरुळ्सॆय्य वन्द नम्मै नी अनादरञ्जॆय्दल् तगुदिया?“ ऎऩ्ऩ, आऴ्वार् “उऩ्ऩाल्  आग वेण्डिय ऎऩक्कु ऒऩ्ऱुमिल्लै, आदलिऩ् नाऩ् उदासीनऩायिरुन्देऩ्“ उऩक्कु अबीष्टमाऩ वरंवेण्डिप् पॆऱ्‌ऱुप्पोवाय्“ ऎऩ्ऱु निर्प्पन्दिक्क, अनन्दरम् आऴ्वार् “परमबदम् अरुळवल्लीरायिऩ् अरुळ्वीर्“ ऎऩ वेण्डिऩार्। अदऱ्‌कु अक्कडवुळ् “अदु नम्माल् तरत्तक्कदऩ्ऱु, अदु तरुदऱ्‌कु उरियदेवऩ् श्रीमन्नारायणऩे, आदलिऩ् वेऱुवरम् वेण्डुदि“ ऎऩ्ऩ आऴ्वार् पुऩ्मुऱुवल् सॆय्दु “अम्मुक्तियैप् पॆऱुम् पॊरुट्टुप् पलगालम् इव्वुलगिल् उयिर्त्तिरुन्दु पॆरुन्दवम् पुरिदऱ्‌कु उबयोगमाग नीण्ड आयुळैयेऩुम् अडियेऱ्‌कु अळित्तरुळ्“ ऎऩ्ऱु पिरार्त्तित्तार्। अदुगेट्टुक् कैलासबदि “अदु करुमा नुसारमाग नडप्पदेयऩ्ऱि वळर्त्तत्तक्कदऩ्ऱु, वेऱु वेण्डुवदै विळम्बुवाय्“ ऎऩऩ्लुम्, तिरुमऴिसैप्पिराऩ् कुऱुमऱुवलोडु इगऴ्च्चियाय् “इव्वूसियिऩ् पिऩ्ऩे नूल् वरुम्बडि वरम् तन्दरुळीर्“ ऎऩ्ऱु विनोदमागच् चॊल्ल, अप्परिहास वार्त्तै सॆविप्पट्टवुडऩे कडुञ्जिऩङ्गॊण्ड नॆऱ्‌ऱिक्कण्णऩ् “इच्चॆरुक्कुडैयाऩै इप्पॊऴुदे अनङ्गळैप् पोलाक्किडुविडुगिऱेऩ्“ ऎऩ्ऱु तऩदु नॆऱ्‌ऱियिलुळ्ळ नॆरुप्पुक् कण्णैत्तिऱन्दु विट्टार्, अदिल् निऩ्ऱुम् पुगैयुम् पॊऱियुमागक् किळर्न्दॆऴुन्द कालक्नियैक्कण्डु तिरुमऴिसैप् पिराऩ् सिऱिदुम् कलङ्गामल् “इन्दिरऩ्बोल उडम्बु मुऴुदुम् कण्गाट्टिऩालुम् अञ्जुवेऩल्लेऩ्“ ऎऩ्ऱु सॊल्लित् तम्मु वलत्तिरुवडियिऩ् पॆरुविरलिलुळ्ळदॊरु कण्णैत्तिऱन्दुविड, अदिल् निऩ्ऱुम् ऒरु पॆरुन्दी ऎऴुन्दु ऊऴित्तीयिऩुम् पऩ्मडङ्गु मेलिट्टु अव्वऩलै अडक्कत्तॊडङ्गिऱ्‌ऱु। अव्वळविल् अरऩ् अक्कडुनॆरुप्पै अविक्कुम्बडि तऩदु सडैयिलुळ्ळ पल मेगङ्गळै एविविड, अवैयुम् अङ्ङऩमे कल्बरन्द कालत्तिऱ्‌पोलच् चोऩैमऴै पॊऴिन्दु पॆरुवॆळ्ळङ्गोक्कवुम् आऴ्वार् सिऱिदुम् सलियामल् पगवत् पत्तियिले ऊऩ्ऱियिरुन्दार्, अदुगण्डु मुक्कणमूर्त्ति मिग वियन्दु इवर्क्कु “पक्तिसारर्“ ऎऩ्ऱु तिरुनामञ्जात्ति इवरदु वैभवत्तैक् कॊण्डाडित् तऩ्ऩिडत्तिऱ्‌कुत् तिरुम्बिप्पोयिऩऩ् ऎऩ्ऱ वरलाऱु इव्विडत्तिल् स्मरिक्कत्तक्कदु इव्वळवैयुम् तिरुवुळ्ळम् पऱ्‌ऱिये आऴ्वार् इङ्गु “कऱ्‌ऱैच्चडैयाऩ् करिक्कण्डाय्“ ऎऩ्गिऱार् ऎऩ्ऱु कॊळ्ळलाम्। करि – साक्षि, नेरिल् कण्णाल् पार्त्तवऩ् ऎऩ्गै। इव्वाऴ्वार् “साक्कियङ्गऱ्‌ऱोम् सङ्गरऩाराक्किय आगमनू लाराय्न्दोम्“ ऎऩ्ऱबडिये पल मदङ्गळिऩुळ्ळुम् पुगुन्दु अन्दन्द मदस्तरागवे इरुन्दवरादलाल्, इप्पडि पल मदङ्गळिलुम् पुगुन्दु अवैयॆल्लाम् असारमॆऩ्ऱु विट्टॊऴिन्दु श्रीवैष्णव सम्ब्रदायत्तिऱ्‌कु वन्दु सेर्न्ददुबोल्, इन्द सत्सम्ब्रदायत्तैयुम् विट्टु वेऱॊरु तीयमदत्तिल् पोय्च् चेरुम्बडियाऩ तौर्प्पाक्कियम् इव्विरुळ् तरुमाञालत्तिऩ् कारियमाग नमक्कु नेर्न्दुविडुमो ऎऩ्ऩवो! अञ्जि, इन्द निष्टैये निलैत्तिरुक्कुमाऱु कडाक्षित्तरुळ वेणुमॆऩ्ऱु पिऩ्ऩडिगळाल् ऎम्बॆरुमाऩ् तऩ्ऩैये पिरार्त्तित्तारायिऱ्‌ऱु।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), though knowing the steadfastness of [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) \[in emperumAn\], wanted to hear this from AzhwAr himself. Hence he asks him “We hear that there are other deities too who carry out deeds for the sake of their followers. You could attain them”. AzhwAr responds saying “rudhra is the witness for the fact that I do not worship other deities and that they are not capable of granting mOksham”.
+
+Let us go through the pAsuram and its meanings:
+
+*maRRuth thozhuvAr oruvarum yAn inmai*  
+*kaRRaichchadaiyAn karikkaNdAy eRRaikkum*  
+*kaNdukoL kaNdAy kadalvaNNA yAnunnaik*  
+*kaNdukoLkiRkumARu*
+
+****Word for Word Meanings****
+
+kadalvaNNA – Oh emperumAn who has the complexion of an ocean!  
+yAn thozhuvAr maRRu oruvaraiyum inmai – there is none in the matter of my attaining any deity (other than you)  
+kaRRuchchadaiyAn – rudhra who has matted hair  
+karik kaNdAy – see that he is the witness  
+yAn – this servitor (me) who worships only you  
+unnai – you  
+eRRaikkum – forever  
+kaNdukoLkiRkum ARu – to keep on worshipping you  
+kaNdu koL – you have to bless me.
+
+****vyAkyAnam****
+
+**maRRuththozhuvAr oruvaraiyum yAninmai kaRRaichchadaiyAn karikkaNdAy** – Siva is the witness for the fact that I do not worship any other deity.
+
+**kaRRaich chadaiyAn** – the witness is rudhra who has matted hair, which is indicative of the fact that knowledgeable people will not attain him as a supreme being and that he will go in search of ignorant people and make them worship him.
+
+**kaRRaichchadaiyAn karikkaNdAy** – it is not unknown to you ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)), the omniscient. If at all you need a witness for it, you can ask your grandson rudhra \[emperumAn created brahmA, who becomes his son, and brahmA created rudhra who becomes his son, thus rudhra is emperumAn’s grandson\]. kari – witness; one who saw in person.
+
+It can be said that [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) reminisces an incident that occurred in his life. One day he was sitting in [thirumazhisai](http://thirumazhisai.koyil.org), meditating on [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), when rudhra, along with his consort pArvathi, was going atop his vehicle, bull, in the skies. Looking at thirumazhisai AzhwAr pArvathi asked rudhra as to who he was. rudhra said that it is thirumazhisai AzhwAr who had left their philosophy and gone over to SrIman nArAyaNa. pArvathi said that in that case they should grant him their dharSan (audience) and boon. They thus descended to earth and appeared in front of AzhwAr. After looking at them, AzhwAr did not bother and started sewing a torn cloth. Siva asked him “I came to shower our mercy on you. Why are you indifferent?”. AzhwAr responded “There is nothing that you can do for me. Hence I am not bothered”. rudhra continued saying “our coming here should not go waste. We have to grant you something. Hence, ask for whatever you want”. AzhwAr said “In that case, grant me mOksham”. rudhra said “mOksham can be granted only by SrIman nArAyaNa. Hence ask for something else”. AzhwAr said “In that case, grant me a long life so that I can stay on in this earth for a long time, carrying out penance towards SrIman nArAyaNa and attaining mOksham”. rudhra said “Long life is dependent on your karma (past deeds). I cannot grant that. Ask for something else” to which [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) responded with a derisive smile “grant me a boon that the thread will come behind this needle when I sew this cloth”. On hearing this, Siva became very angry and vowed “I will make this egoistic person to lose his form and burn him”, opening his third eye in the forehead. Fire started spitting from his third eye. thirumazhisai AzhwAr opened his third eye which was below the big toe on his right foot and the fire emanating from his third eye started putting out the fire from rudhra’s third eye. rudhra unlocked dark clouds from his matted hair so that they will put out the fire created by AzhwAr. Despite a deluge like appearance, nothing else happened, with AzhwAr, not bothered about anything, carrying on with his meditation. Looking at this, rudhra was amazed, gave AzhwAr the title of *bhakthisArar* (essence of bhakthi), praised AzhwAr and returned to his place. Reminiscing all these, AzhwAr said *kaRRaichchadaiyAn karikkaNdAy*.
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) asks AzhwAr “What should I do for your having total devotion towards me?” . . .
+
+**eRRaikkum kaNdukoL kaNdAy kadal vaNNa yAnunnaik kaNdu koLkiRkumARu** – all that I want is that I should be like this, without any contact with other deities and being totally devoted to you.
+
+**eRRaikkum** – it is not only in this birth, but in all the births hereafter, I should be totally devoted to you, and not worship anyone else even by mistake.
+
+**eRRaikkum yAnunnaik kaNdukoL kiRkumARu kaNdukoL** – Just as it is mercifully mentioned in jithanthE SlOkam 12 “*dhurgathAvapi jAthAyAm thvadh gathE mE manOratha:* I *yadhi nASam na vindhEtha thAvathAsmi kruthI sadhA* II” (even if my focus towards you goes into a very low level, if it is not destroyed totally, I will be very much thankful to you) and in jithanthE SlOkam 13 “*na kAma kalusham chiththam mama thE padhayO: sthitham* I *kAmayE vaishNavam thu sarvajanmasu kEvalam* II ” (my mind which is engaged with your divine feet is not disturbed by desire in other matters. I desire only for the quality of being a vaishNavan in all births), I desire only this benefit of not forgetting you ever and being your follower forever. There is no compulsion to grant me mOksham.
+
+**eRRaikkum kaNdukoLkiRkumARu** – if I get to see you here itself what nithyasUris see in SrIvaikuNtam “*sadhA paSyanthi*” (constantly seeing), what is the compulsion to go there?
+
+**kadalvaNNA kaNdukoL** – you \[[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\] who are capable of removing all the hurdles, and who showed your divine form and created unwavering devotion towards you, should establish this quality of being totally dedicated towards you.
+
+We will take up the 27^(th) pAsuram next.
+</details>
 </details>
 
 ## २७ माऱान् पुहुन्द
@@ -1485,6 +3762,96 @@ could not to see:
 <details><summary>गरणि-विस्तारः - DP_२४०८ - २६</summary>
 
 इल्लि आळ्वाररु तमगॆ ऒदगि बन्दिरुव महदैश्वर्यवेनॆम्बुदन्नु विवरिसि सन्तसगॊळ्ळुत्तारॆ. भगवन्तने अक्करॆयिन्द बन्दु तम्म निर्मलवाद विनीतवाद मनस्सन्नु प्रवेशिसिद्दानॆ. अल्लिन्द अवनु कदलिहोगुवुदिल्ल. हीगागि, कोमलवू, दिव्यकुसुमगळिन्द पूजितवादद्दू, आश्रयिसुवुदक्कॆ विस्तारवादद्दू, मोक्षप्रदवादद्दू आद भगवन्तन तिरुवडिगळ आश्रयवन्ने अवरु पडॆदुकॊळ्ळुवन्तागिदॆ. इतर दैवगळन्नु आश्रयिसि, अवरिन्द बेरॆबेरॆ पुरुषार्थगळन्नु पडॆदुकॊळ्ळुववरु अज्ञानिगळु. अवरिगेकॆ आ आशॆ?
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**पेदैगाळि** = मूडर्गळे!,  
+**माल्** = ऎम्बॆरुमाऩ्  
+**ताऩ् पुगुन्द** = ताऩे मेल् विऴुन्दु वन्दु पुगुन्दिरुक्कप् पॆऱ्‌ऱ  
+**मड नॆञ्जम्** = (ऎऩदु) विदेयमाऩ नॆञ्जिले  
+**मऱ्‌ऱदुवुम्** = वेऱॊऩ्ऱै  
+**पेऱु आग** = पुरुषार्त्तमाग  
+**कॊळ्वऩो** = नाऩ् कॊळ्वऩो? (कॊळ्ळ माट्टेऩ्)  
+**नीऱाडि ताऩ्** = नीऱु पूसिऩ उडम्बै युडैयऩाऩ रुत्रऩुम्  
+**काण माट्टाद** = सेविक्क मुडियाददुम्  
+**तार्** = पुष्पङ्गळिऩाल् अर्च्चिक्कप्पट्टदुम्  
+**अगलम्** = पोक्यदैयिल् अळविऱन्ददुमाऩ  
+**से अडियै** = तिरुवडियै  
+**याऩ् काण वल्लेऱ्‌कु** = सेविक्कुम्बडियाऩ पाक्कियम् पॆऱ्‌ऱ ऎऩक्कु  
+**इदु** = इप्पडिप्पट्ट अत्यवसाय मुण्डायिऱ्‌ऱु।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+तम्मुडैय अत्यवासायत्तैयुम् अदऩ् अडियैयुम् अरुळिच्चॆय्गिऱार्। उलगत्तिल् ऒव्वॊरुवर् ऒव्वॊऩ्ऱैप् पुरुषार्त्तमागप् पेणुवर्, ऐच्वर्यत्तै नच्चुवर् सिलर्, स्वरैक्कलोग पोगङ्गळै अबेक्षिप्पर् सिलर्, कैवल्यत्तैक् कादलिप्पर् सिलर्। इप्पडि ऒव्वॊरुवर्क्कु ऒव्वॊऩ्ऱु पेऱाग इरुक्कुम्, ऎऩक्कोवॆऩ्ऩिल्, इवैयॊऩ्ऱुम् विरुप्पमल्ल। ऎम्बॆरुमाऩ्ऱाऩे “इव्वाऴ्वारुडैय नॆञ्जगम् नमक्कु इरुप्पिडमागक् किडैक्कुमा!“ ऎऩ्ऱु कादलित्तुत् तऩ्बेऱाग वन्दु सेरप्पॆऱ्‌ऱ ऎऩदु नॆञ्जिल् अप्पॆरुमाऩुडैय नित्य वासमॊऩ्ऱु तविर मऱ्‌ऱॆदुवुम् पुरुषार्त्तमागक् करुदप्पड माट्टादु, ऎऩ्ऱु तमदु अत्यवासायम् तमक्कु उण्डाऩबडियैप् पेसुगिऱार् पिऩ्ऩडिगळिल्, नीऱाडिदाऩ् इत्यादियाल्। १। “पॆण्णुलाञ्जडैयिऩालुम् पिरमऩु मुऩ्ऩैक्काण्बाऩ्, ऎण्णिलावूऴियूऴि तवञ्जॆय्दार् वॆळ्गिनिऱ्‌प“ ऎऩ्गिऱबडिये सडैयऩ् ताऩुम् नॆडुङ्गालम् तवम्बुरिन्दुम् ऎन्दत् तिरुवडिगळै सेविक्कप् पॆऱ्‌ऱिलऩो अन्दत् तिरुवडिगळ् ऎऩ्क्कु स्वयमागवे वन्दु सेवै सादिक्कप् पॆऱ्‌ऱदऩाल् “इत्तिरुवडि तविर वेऱॊऩ्ऱुम् नमक्कु प्राप्यमल्ल“ ऎऩ्गिऱ इन्द अत्यवसायम् उण्डायिऱ्‌ऱु ऎऩ्ऱवाऱु। “काणवल्ल ऎऩक्कु“ ऎऩप् पिरयोगिक्क वेण्डुमिडत्तु “याऩ् काण वल्लेऱ्‌कु“ ऎऩप् पिरयोगिक्कप्पट्टदु।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+After [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) prayed in the previous pAsuram “*eRRaikkum kaNdukoL kaNdAy kadal vaNNa yAn unnaik kaNdukoLkirkumARu*”, emperumAn blessed him significantly, saying let it be so. Some people who heard about AzhwAr’s prayer asked him “Is it enough if you are always a vaishNava? Is it not required to reach mOksha?”. AzhwAr says “Oh ignorant people! When emperumAn who usually remains in mOksha discards that and enters my heart, is there any possibility for my desiring anything other than my heart?”.
+
+Let us go through the pAsuram and its meanings:
+
+*mAl thAn pugundha mada nenjam maRRadhuvum*  
+*pERAgak koLvanO pEdhaigAL nIRAdi*  
+*thAn kANa mAttAdha thAragalach chEvadiyai*  
+*yAn kANa vallERkidhu*
+
+****Word for Word Meanings****
+
+pEdhaigAL – Oh foolish people!  
+nIRAdi thAn – rudhra who has his body covered with ash  
+kANa mAttAdha – not worshipped  
+thAr – donned with garland  
+agalam – being expansive  
+sEvadiyai – the divine foot  
+kANa vallERku – for me who is fortunate to worship that  
+mAl – [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)  
+thAn pugundha – that which he entered on his volition  
+mada nenjam idhu – more than this obedient heart (of mine)  
+maRRadhuvum – anything else  
+pERu Aga – as a benefit  
+yAn koLvanO – will I accept? \[ No. I will not\]
+
+****vyAkyAnam****
+
+**mAl thAn pugundha mada nenjam** – just as it is mentioned in pramANams such as in thaiththirIya upanishath bhruguvalli “*yath …..abhisam visanthi thath vijijyAsasva thath brahmEthi*” (know that as brahmam (supreme being) into which those who attain liberation enter), in [SrI bhagavath gIthA 11.54](http://githa.koyil.org/index.php/11-54/) “*bhakthyA thavananyayA Sakya: ahamEvam vidhOrjuna* I *gyAthum dhrashtum cha thathvEna pravEshtuncha paranthapa* II” (Oh arjuna who singes enemies in battlefield! Only with totally focussed bhakthi could I be known, seen and entered upon), “*Esha brahmA pravishtOsmi grIshmE SIthamiva hradham*” (I enter brahmam just as one enters a cool, comfortable pond in hot summer time), [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is such an entity who is apt to be entered into by all. [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says that such an entity has entered his heart on his \[emperumAn’s\] own volition!
+
+**mAl thAn pugundha** – did not the great supreme being enter my heart! mAl – great person.
+
+**mAl thAn pugundha** – did not one who is the epitome of affection enter my heart! mAl – one with affection.
+
+**maRRadhuvum pERAgak koLvanO pEdhaigAL** – leaving this \[heart, which he has entered\] could I consider anything else \[SrIvaikuNtam\] as a benefit? Don’t the words of great persons reflect this opinion – [thiruppANAzhwAr](http://acharyas.koyil.org/index.php/thiruppanazhwar/)’s amalanAdhipirAn 10 “*en amudhinikaik kaNda kaNgaL maRRonRinai kANAvE*” (my eyes which have seen the divine form of periya perumAL will not see anything else), [thoNdaradippodi AzhwAr](http://acharyas.koyil.org/index.php/thondaradippodi-azhwar/)’s [thirumAlai 2](https://divyaprabandham.koyil.org/index.php/2016/07/thirumalai-2-part-2/) “*achchuvai perinum vENdEn*” (I will not desire even if offered SrIvaikuNtam, after seeing periya perumAL), thiruvadi’s saying in SrI rAmAyaNam “*bhAvO nAnyathra gachchthi*” (I will not relish any other benefit elsewhere)?
+
+**madanenjam maRRadhuvum pERAgak koLvanO** – hasn’t [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully stated similar meaning in his periya thiruvandhAdhi 53 “*nin pugazhil vaigum tham sindhaiyilummaRRinidhO nIyavarkku vaigundham enRaLum vAn* ” (is your offering of SrIvaikuNtam \[to your followers\] greater than your being in their minds) and in [thiruvAsiriyam 2](https://divyaprabandham.koyil.org/index.php/2017/08/thiruvasiriyam-2/) “*mAyAp peruviRalulagam mUnRinodu nalveedu perinum koLvadheNNumO theLLiyOr kuRippE* ” (will the knowledgeable ones desire even mOksham apart from the three worlds…..)?
+
+**mAlthAn pugundha mada nenjam maRRadhuvum pERAgak koLvanO pEdhaigAL** – Just as mercifully mentioned by [periyAzhwAr](http://acharyas.koyil.org/index.php/periyazhwar/) in his periyAzhwAr thirumozhi 5-4-10 “*vadathadamum vaikunthamum madhiL thuvarApadhiyum idavagaigaL igazhndhitttu enpAl idavagai koNdanaiyE*” (discarding your great dwelling places of banyan leaf, SrIvaikuNtam, dhwArakA etc, you took residence inside my heart), when [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) has discarded SrIvaikuNtam in favour of my heart, should I discard my heart and go to SrIvaikuNtam?
+
+**pEdahigAL** – you people who don’t know this, are indeed fools only.
+
+When asked as how he got such firm faith, [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says…..
+
+**nIRAdi thAn kANamAttAdha thAragalachchEvadiyai yAnkANa vallERkidhu** – am I not the one who has been able to see the divine foot which is expansive and which is donned with garland, and which could not be seen by rudhra who has smeared ash all over his physical body! What is surprising in my having firm faith in such supreme being!
+
+**nIRAdi thAn kANa mAttAdha** – it is the divine foot which rudhra who is claimed to bestow knowledge on others as per the saying “*ISvarAth gyAnamanvichchEdh*” (let the chEthana obtain knowledge from rudhra), could not see. It is something which the one who is claimed to be omniscient could not know.
+
+**nIRAdi thAn** kANamAttAdha – just as mentioned by brahmA in mahAbhAratham brahmarudhra samvAdham “*na sa Sakyas thvayA dhrashtum mayAnyair vApi saththama* ” (that supreme being cannot be seen by me (brahmA) or by you (rudhra)), and in SrI vishNu purANam “*yanna dhEvA na munaya: na chAham na cha Sankara:* I *jAnanthi paramESasya thadh vishNO: paramam padham* II” (that which the dhEvas, sages, I (brahmA), Sankara do not know, that is the supreme dwelling place of vishNu), this is not known to many celestial entities.
+
+**nIRAdi thAn kANAmAttAdha thAr** – it is not that rudhra does not know the divine foot. He does not know even the garland which is decorating that divine foot.
+
+**thAralagalach chEvadiyai** – [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) has mercifully mentioned in [thiruvAimozhi 1-9-7](https://divyaprabandham.koyil.org/index.php/2015/10/thiruvaimozhi-1-9-7-tholinai-melum/) “*thALiNaimElum punaindha thaNNandhuzhAyudai ammAn*” ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) has the cool and comfortable thuLasi garland on his divine foot).
+
+**nIRAdi thAn kANamAttAdha thAragalach chEvadiyai** – when emperumAn incarnated as thrivikrama, brahmA washed emeprumAn’s divine foot which reached sathyalOkam (brahmA’s dwelling place) with water and rudhra took that purified water (which had the connection with [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)’s divine foot) on his head. Thus, rudhra saw only the water but not emperumAn’s divine foot. It was the divine foot that even brahmA hadn’t seen as mentioned by [poygai AzhwAr](http://acharyas.koyil.org/index.php/poigai-azhwar/) in [mudhal thiruvandhAdhi 56](https://divyaprabandham.koyil.org/index.php/2017/08/mudhal-thiruvandhadhi-56/) “*kadikkamalaththuLLirundhum kANgilAn kaNNan adikkamalandhannai ayan*” (through residing in the fragrant lotus emanating from emperumAn’s navel, brahmA has not seen the divine foot of emperumAn). Thus, when brahmA, who resides in such close proximity to emperumAn has not seen his divine foot, is there any surprise that rudhra has not seen the divine foot?
+
+**kANavallERku** – with causeless mercy, when emperumAn displays his divine foot, I am able to see it, says [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/). Thus, AzhwAr says that he cannot discard the heart in which [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) has taken residence and go elsewhere.
+
+We will take up the 28^(th) pAsuram next.
 </details>
 </details>
 
@@ -1542,6 +3909,93 @@ Rāvaṇa, the king of Raksasas making his body tremble:
 
 मूरनॆयदु लङ्काधीश्वरनू अप्रतिमवीरनू आद रावणनन्नु युद्धदल्लि ऎदुरिसि, अवनन्नू अवन राक्षसकुलवन्नू नाशपडिसिद्दु बाणप्रयोगदिन्दले. अदु भगवन्तन ऒन्दु लीलॆ.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**इलङ्गै** = लङ्गाबुरियाऩदु  
+**ईडु अऴिय** = सीर्गुलैयुम् पडियाग  
+**कट्टिय** = (वाऩर सेऩैयैत् तुणैगॊण्डु) कट्टिऩ  
+**सेदु** = तिरुवणै  
+**इदु** = इदुगाण्मिऩ्;  
+**विलङ्गु** = तिर्यक्योनियिऱ्‌ पिऱन्दवऩाऩ  
+**वालियै** = वालियै  
+**वीऴ्त्तदु** = मुडित्तदु  
+**इदु** = इप्पोदु नडन्द सॆयल्गाण्मिऩ्;  
+**इलङ्गै ताऩ्** = लङ्गाबुरियाऩदु  
+**ऒडुङ्ग** = अऴियुम्बडियागवुम्  
+**विल् नुडङ्ग** = सार्ङ्गविल् वळैयुम् पडियागवुम्,  
+**तण् तार् इरावणऩै ऊऩ् ऒडुङ्ग** = (अलङ्गारमागक्) कुळिर्न्द पूमालैयणिन्दु कॊण्डिरुन्द इरावणऩुडैय उडल् ऒऴियुम्बडियागवुम्  
+**ऎय्दाऩ्** = अम्बुगळैच् चॆलुत्तिऩ इरामबिराऩुडैय  
+**उगप्पु** = लीलैयाऩ वियाबारम्  
+**इदु** = इदु काण्मिऩ्
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+इरामबिराऩुडैय सिल वीरच्चॆयल्गळैप् पेसियनुबविक्किऱार्। इलङ्गै ईडऴियक्कट्टिय सेदु इदु-विबीषणाऴ्वाऩ् इरामबिराऩ् पक्कल् वन्दु सेर्न्दु उयन्दबिऩ् पॆरुमाळैप् पार्त्तु “स्वामिन्! इन्द नम्मुडैय सेऩैगळ् कडलैक्कडन्दु अप्पाऱ्‌ सॆल्ल वेण्डुमादलाल् अदऱ्‌कागक् कडलासऩै नीर् सरणम्बुगवेणुम्“ ऎऩ्ऩ, इरामबिराऩ् “कडलैक् कडक्क उबायम् सॊल्लवेण्डुम्“ ऎऩ्ऱु कडलरसऩागिय वरुणैऩैप् पिरार्त्तित्तुत् तर्प्पसयऩत्तिल् पडुत्तु मूऩ्ऱु नाळळवुम् प्रायोबवेसमागक् किडक्क, समुत्रराजऩ् अप्पॆरुमाऩदु महिमैयैक् करुदामल् उबेगैषयायिरुन्दु विडवे श्रीरामऩ् अदुगण्डु कोबङ्गॊण्डु “अऩैवरुम् नडन्दे सॆल्लुम्बडि कडलै वऱ्‌ऱसॆय्वेऩ्“ ऎऩ्ऱु आक्नेयास्त्रत्तैत् तॊडुक्कत्तॊडङ्गिय वळविले वरुणऩ् अञ्जि नडुङ्गि ओडिवन्दु इरामबिराऩैच् चरणमडैन्दु कडल्वडिवमाऩ तऩ्मेल् अणैगट्टुदऱ्‌कु उडऩ्बट्टु, नळऩ्गैयिऩाल् नीरिल्बोट्ट कऱ्‌कळुम् मिदक्कुमॆऩ्ऱु अवऩुक्कु अवऩ् तगप्पऩाल् वरमळित्तिरुक्किऱारार्, आगैयाल् अवऩैक् कॊण्डु सेदु कट्टवेणुमॆऩ्ऱु सॊल्लिविट्टु मऱैन्दुविट्टाऩ्, इरागवऩुम् अप्पडिये मऱ्‌ऱ वाऩरङ्गळ् सुऱ्‌ऱुमुळ्ळ मलैगळैप् पिडुङ्गिक्कॊण्डु वन्दु नळऩ् कैयिल् कॊडुक्कच् चॆय्दु नळऩ् कैयिऩाल् अम्मलैगळै नीरिल् पोगविडुत्तु सेदुगट्टुवित्ताऩ् – ऎऩ्बदु तिरुवणैगट्टिऩ वरलाऱु। इदु ऎऩ्ऱैक्को निगऴ्न्ददायिऩुम् मयर्वऱ मदिनलदोऱ्‌ऱि विळङ्गुदलाल् “कट्टिय सेदु इदु“ ऎऩ्ऱु कण्मुऩ्ऩे कण्डदुबोलप् पेसुगिऱार्। इदु विलङ्गु वालियै वीऴ्त्तदु – सुक्रीवऩ् इरामबिराऩोडु स्नेहञ्जॆय्दुगॊण्डु अवऩदु नियमऩत्तिऩाल् किष्किन्दैक्कुच् चॆऩ्ऱु वीरनादञ्जॆय्य, अदैगेट्टु वालि पॊऱुक्क माट्टादवऩाय् वॆळिक् किळम्बिवन्दु सुक्रीवऩोडु युत्तञसॆय्यत्तॊडङ्ग, अप्पोदु इरामऩ् अव्विरुवरिल् इऩ्ऩाऩ् सुक्रीवऩ् इऩ्ऩाऩ् वालियॆऩ्ऱु वासि कण्डऱियामैयाल् अम्बु ऎय्यादॊऴियवे, सुक्रीवऩ् वालियिडत्तुप् पराजयप्पट्टु वेदऩै पॊऱुक्कमाट्टामल् रिच्यमूगबर्वत्तदुक्के मीण्डु ओडिवन्दु सेर, इरामऩ् अम्बु ऎय्याद कारणङ्गूऱि “इप्पोदु उऩक्कु ऒर् अडैयाळम् इडुगिऱेऩ्, मऱुबडियुम् वालियै युत्तत्तुक्कु अऴै“ ऎऩ्ऱु सॊल्लि अवऩ् कऴुत्तिल् ऒरु पूमालैयैच् चुऱ्‌ऱिक् किष्किन्दैक्कुप् पोगविड, सुक्रीवऩ् सॆऩ्ऱु मुऩ्बोलवे वीरनादञ्जॆय्य, अदैक्केट्टु वालि पोरुक्कुप्पुऱप्पड, अप्पोदु अवऩ् मऩैवियागिय तारै “ओ पिराणनादा! सऱ्‌ऱु मुऩ्बु अडिबट्टु ओडिऩवऩ् तिरुम्बि इप्पोदे सण्डैक्कु अऴैक्किऩ्ऱमैयाल् इदु वॆऱुमऩऩ्ऱु, एदो ऒरु पॆरुत्त सहायत्तै अण्डैगॊण्डु वन्दिरुक्कवेणुम्, नी इप्पोदु तिडीरॆऩ्ऱु पोर्क्कुप् पुऱप्पडुवदु तगुदियऩ्ऱु“ ऎऩ्ऱु सॊल्लित् तडुत्तवळविलुम् अवळ् वार्त्तैयैच् चॆवियिलुम् कॊळ्ळामल् सडक्कॆऩप् पुऱप्पट्टुन्दु सुक्रीवऩुडऩ् पिणङ्गिऩाऩ्, अन्द वालि सुक्रीवरिरुवरुम् ऒरुवर्क्कॊरुवर् कीऴे तळ्ळुवदु मेले पाय्वदु कट्टिक्कॊण्डु नॆरुक्कुवदु कडिप्पदु कुत्तुवदु अडिप्पदाय् वलिदाऩ युत्तञ् जॆय्युङ्गालत्तिल् इरागवऩ् ऒरु मरत्तडियिल् मऱैन्दिरुन्दु वालियैप् पाणत्तिऩालडित्तार्, अन्द पाणत्तिऩाल् वालि मार्बु पिळन्दु कीऴे विऴुन्दुविट्टाऩ्, इदैत् तारै केळ्विप्पट्टु अङ्गदऩॆऩ्ऩुम् पुत्तिरऩुडऩ् कूड ओडिवन्दु वालियैत् तऴुविक्कॊण्डु पलवाऱु पुलम्बि, पिऱगु ऎदिरिल् निऩ्ऱ इरामऩैप् पार्त्तु, अवरुडैय महा पुरुषलक्षणङ्गळैक् कण्डु इवर् साक्षात् परमात्मावॆऩ्ऱु निच्चयित्तुत् तुगित्तऩळ्। इरामऩुम् वालियोडु वादाडिप् पल समादाऩङ्गळ् सॊल्लक् केट्टु नऩ्मदिबॆऱ्‌ऱुक् कैगूप्पि इरागवऩैत् तॊऴुदु “सुक्रीवऩैप्पोल् अङ्गदऩैयुम् नोक्किक् कॊळ्ळवेणुम्“ ऎऩ्ऱु पिरार्त्तित्तुविट्टु प्राणऩैयुम् विट्टाऩ् – ऎऩ्ऱ वरलाऱु अऱिग। आच्रिदऩाऩ सुक्रीवऩिडत्तिल् पक्षबादत्ताल् ऎम्बॆरुमाऩ् सॆय्दरुळिऩ कारियम् इप्पोदुदाऩ् नडन्ददुबोल् आऴ्वार्क्कुत् तोऱ्‌ऱिऱ्‌ऱॆऩ्ग। “वीऴ्त्तदुवुम्“ ऎऩ्ऱु सिलर्क्कुप् पाडमाम्, अप्पाडत्तिल् वॆण्डळै पिऱऴुम्। तिरुवणै कट्टिऩदुम् वालियै वदैत्तदुम् इरावणऩैक् कॊऩ्ऱदुम् ऎम्बिराऩ् अवलीलैयागच् चॆय्द सॆयल्गळ् ऎऩ्ऱदायिऱ्‌ऱु इप्पाट्टाल्।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+When some people asked [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) “You say that you had seen the divine feet of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) which had not been seen by even Siva. Where did you see them?” AzhwAr responds saying “Did I see only his divine feet? I am seeing all the amazing activities that he undertook for the sake of his followers, now itself, inside my heart where he has entered”.
+
+Let us go through the pAsuram and its meanings:
+
+*idhuvilangai Idazhiyakkattiya sEthu*  
+*idhuvilangu vAliyai vIzhththadhu(vum) idhuvilangai*  
+*thAnodunga vilnudangath thaNdArirAvaNanai*  
+*Unodunga eydhAn ugappu*
+
+****Word for Word Meanings****
+
+ilangai – the country of lankA  
+Idu azhiya – to be ruined  
+kattiya – built (with the help of the army of monkeys)  
+sEthu – the divine bridge  
+idhu – this too  
+vilangu – one who was born in the animal species  
+vAliyai – vAli (king of monkeys)  
+vIzhththadhuvum – the activity by which [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) killed him  
+ilangaidhAn – the country of lankA  
+odunga – to be destroyed  
+vil nudanga – to bend the bow sArngam  
+thaN thAr rAvaNanin Unodunga – making the back of rAvaNa who was donning cool, comfortable garland, to be arched  
+eydhAn – rAma who shot the arrows  
+idhu – this activity too  
+ugappu – is a plaything for him
+
+****vyAkyAnam****
+
+**idhu ilangai Idazhiyak kattiya sEthu** – the bridge which [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) \[as SrI rAma\] built across the ocean in order to ruin lankA so that it lost its pristine structure, is appearing right in front of my eyes now.
+
+**idhu ilangai Idazhiyak kattiya sEthu** – in the previous pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) said that he saw the divine feet of emperumAn. In this pAsuram he talks of the bridge where emperumAn’s divine feet left their prints.
+
+**Idazhiyak kattiya** – the ocean was a natural protective guard for lankA. Even as the bridge was being built, it appeared that lankA was lost. Even as dhEvas (celestial entities) such as indhra et al heard about the bridge, their hearts melted.
+
+**idhu vilangu vALiyai vIzhththadhuvum** – the incident in which the animal vAli was killed with an arrow is also appearing in front of my eyes.
+
+**vilangu vAliyai** – he was an animal not only by birth but through his activities too. The opinion here is that the action of SrI rAma in killing vAli while hiding himself cannot be faulted. Has it not been mentioned mercifully by SrI rAma himself in SrIrAmAyaNam “*vAgurAbiScha pASaiScha gUdaiScha vividhair narA:* I *prathichchannAScha*
+*dhruSyAScha gruhNanthi subahUn mrugAn* II” (human beings catch animals through nets, ropes, various devious methods, by hiding themselves and by being in front of them)?
+
+**ilangai thAn odunga vil nudangath thaNthAr rAvaNanai eydhAn idhu** – the activity of SrI rAma by which he created stress for lankA, drew his bow and made rAvaNa to bend his back.
+
+**ilangai thAn odunga** – I can see lankA being destroyed right in front of my eyes.
+
+**vil nudanga** – I can see \[SrI rAma\] drawing his bow \[to shoot the arrows\]
+
+**thaN thAr … eydhAn idhu** – I can also see SrI rAma shooting arrows at rAvaNa such that the demon, who is donning a cool, comfortable garland, who is vain, and who will not bow down to anyone, is shrinking.
+
+**idhu idhu idhu ugappu** – these activities, which are appearing in front of my eyes, are those which were engaged in by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), for the sake of his followers.
+
+Since these activities are running now in his heart, [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) is referring to them as *idhu, idhu, idhu*.
+
+We will now move on to the 29^(th) pAsuram.
+</details>
 </details>
 
 ## २९ उहप्पुरुवन् ताने
@@ -1593,6 +4047,98 @@ whose form is brightness and joy:
 
 आळ्वाररु हेळुत्तारॆ- भगवन्तनु दिव्यमनोहर स्वरूपनु. अवनन्नु कण्णार नोडिदरॆ अपरिमितवाद आनन्दवुण्टागुवुदु. अन्थ साकारस्वरूपनू अवने. नोडुवुदक्कॆ साध्यवे इल्लदन्थ तेजोमय स्वरूपनू अवने. आ तेजो रूपदल्लि अवनन्नु चिन्तिसबहुदे विना नोडलु साध्यविल्लद निराकार स्वरूपनू अवने आगिद्दानॆ. चिन्तिसलू सह आगदन्थ अत्याश्चर्यकरवाद कार्यगळन्नु नडॆसिद अप्रतिम हिरिमॆय स्वरूपवुळ्ळवनू अवने आगिद्दानॆ. अदक्कॆ निदर्शनवागि बॆट्टदन्तॆ महत्तरवाद देहवन्नुळ्ळ कुम्भकर्णनु चीरुत्ता मडिदु बीळुवन्तॆ बाणप्रयोग माडिद दिव्यमनोहररूपद श्रीरामचन्द्रनू अवने.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**मिग** = मिगवुम्  
+**पुरुवम् ऒऩ्ऱुक् कॊऩ्ऱु ओसऩैयाऩ्** = ऒरु पुरुवत्तुक्कु ऒरु पुरुवम् कादवऴि नीळमिरुक्कप् पॆऱ्‌ऱ कुम्बगर्णऩ्  
+**वीऴ** = ऒऴियुम्बडियाग  
+**अऩ्ऱिक् कॊण्डु** = सीऱिक्कॊण्डु  
+**ऒरु कणैयाल्** = ऒरु पाणत्तिऩाल्  
+**ऎय्दाऩवऩ्** = अडित्तु मुडित्तवऩाऩ इरामबिराऩै  
+**मदिक्किल्** = सिन्दित्ताल्  
+**उगप्पु उरुवऩ् ताऩे** = मनोहरमाऩ तिरुमेऩियैयुडैयवऩ् अवऩे;  
+**ऒळि उरुवऩ् ताऩे** = तेजोमयमाऩ तिरुमेऩियै युडैयवऩुम् अवऩे;  
+**मगप्पु उरुवऩ् ताऩे** = मिगवुम् आच्चरियमाऩ वडिवैयुडैयवऩुम् अवऩे।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+ऎम्बॆरुमाऩुडैय तिव्यमङ्गळ विक्रहत्तिऩ् वैलक्षण्यत्तैप् पेसि अनुबविक्किऱार्। उगप्पुरुवऩ्दाऩे कण्डवर्गळ् ऎल्लारुम् उगक्कुम्बडियाऩ तिरुवुरुवत्तै उडैयवऩ् ऎऩ्गै। “तोळ्गण्डार् तोळे कण्डार् तॊडुगऴऱ्‌कमलमऩ्ऩ ताळ्गण्डार् ताळेगण्डार् तडक्कै कण्डारु मह्दे“ (कम्बरामायणम्।) ऎऩ्ऱदु काण्ग। अऩ्ऱिये, नम्मैप्पोल् करुमङ्गारमाग सरीरङ्गळैप् परिक्रहिक्कैयऩ्ऱिये “इच्चाक्रुहीदाबिमदोरुदेह:“ ऎऩ्गिऱबडिये ताऩे तिरुवुऱ्‌ऱमुगन्दु परिक्रहित्तुक् कॊळ्ळप्पट्ट वडिवैयुडैयवऩ् ऎऩ्ऱुमाम्। ऒळियुरुवऩ् ताऩे- “कुऴुमित्तेवर् कुऴाङ्गळ् कै तॊऴच् चोदि वॆळ्ळत्तिऩुळ्ळे ऎऴुवदोरुरु“ ऎऩ्गिऱ पडिये तेजस्पुञजमे वडिवॆडुत्त तॆऩ्ऩलाम्बडियाऩ उरुवैयुडैयवऩ्। मगप्पुरुवऩ् – (महात्पुदम्) ऎऩ्ऱ वडसॊल् “मगप्पु“ ऎऩच् चिदैन्ददु, मिगवुम् अऱ्‌पुदमाऩ उरुवत्तै युडैयवऩ् ऎऩ्ऱबडि। इप्पडिप्पट्टवऩ् यावऩॆऩ्ऩिल्, इरामबिराऩॆऩ्गिऱदु पिऩ्ऩडिगळाल्। कुम्बगर्णऩुडैय पुरुवङ्गळिऩ् इडैवॆळि ऒरु कादवऴि युळ्ळदुबऱ्‌ऱि “पुरुव मॊऩ्ऱुक्कॊण्ऱोसऩैयाऩ्“ ऎऩ्ऱु अवऩुक्कुप् पॆयरिडप्पट्टदु। “योजना“ ऎऩ्ऩुम् वडसॊल् ओसऩै ऎऩत् तिरिन्ददु।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+When [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) was asked “Do you then know the divine form of emperumAn completely?” he responds saying “Isn’t he one whose divine form cannot be known by anyone!”
+
+Let us go through the pAsuram and its meanings:
+
+*ugappuruvam thAnE oLiyuruvam thAnE*  
+*magappuruvam thAnE madhikkil migappuruvam*  
+*onRukkonRu OsanaiyAnvIzha oru kaNaiyAl*  
+*anRikkoNdu eydhAn avan*
+
+****Word for Word Meanings****
+
+madhikkil – if one were to think  
+ugappu uruvam thAnE – he himself has the divine form which is desired by everyone  
+oLi uruvam thAnE – he himself has the divine form which is radiant  
+magappu uruvam thAnE – he himself has the form which is amazing  
+avan – that SrI rAma  
+miga – huge  
+puruvam onRukkonRu OsanaiyAn – kumbhakarNa who is so huge that his eye brows are separated by a huge distance  
+vIzha – to be destroyed  
+anRikkoNdu – coming furiously (at kumbhakarNa)  
+oru kaNaiyAl – with one arrow  
+eydhAn – shot and killed him
+
+****vyAkyAnam****
+
+**ugappuruvam thAnE** – it is emperumAn alone who has a divine form which is much desired by everyone. parAsara maharishi in his SrI vishNu purANam 6-5-84 says “*samastha kalyANa guNAthmakO’sau svaSakthilESOdhruthabhUthasarga:* I *ichchAgruhIthAmathOrudhEhas samsAdhithA’SEshajagadhdhithithO’Sau* II” (this emperumAn has all auspicious qualities as his nature; with just a fraction of his power, he sustains all the creations; he has several forms which he takes of his own volition and desires; he is benevolent to all the worlds).
+
+**ugappuruvam thAnE** – apart from others desiring his divine form, his divine form is superior to his auspicious qualities. Hasn’t ALavandhAr (one of our primary preceptors) mentioned in his [chathu:SlOki 4](https://divyaprabandham.koyil.org/index.php/2015/12/chathu-sloki-slokams/) “*SAnthAnandha mahAvibhUthi paramam yadhbrahma rUpam harE:* I *mUrtham brahma thathO’pi priyatharam rUpam yadhathyadhbutham* II” (the rUpam of hari (divine form of emperumAn) is without variations, joyous, has many wealth, is huge, makes others huge, due to all of which it is denoted by the word *brahmam*. Is there anything superior to it which is desired by emperumAn, which is seen by the eyes, which is denoted by the word brahmam and which is amazing!)
+
+**ugappuruvam thAnE** – since it is the goal of his followers, his divine form is a matter of exhilaration for them. Since his followers desire it, his divine form will be pleasing for emperumAn too.
+
+**ugappuruvam thAnE** – his *rUpam* and *svarUpam* (divine form and basic qualities) will be intertwined to such an extent that they will appear same. The text could also be *ugappuruvan thAnE*.
+
+The reason for being desired by everyone is mentioned next.
+
+**oLiyuruvam thAnE** – it is he who is spoken of as having a radiant form at many places in vEdhas (purusha sUktham, nArAyaNa sUktham etc) such as “*param jyOthi:*” (superior radiance), “*nArAyaNa parO jyOthi:*” (SrIman nArAyaNa has superior radiance), “*AdhithyavarNam*” (he has the complexion of sUrya), “*vidhyutha: purushAth*” (his divine form is like lightning).
+
+**oLiyuruvam thAnE** – Isn’t emperumAn referred to as “*thEjasAm rASimUrjitham*” (he is a huge pile of splendour)!
+
+**oLiyuruvam thAnE** – just as [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) has mercifully declared in his [thiruvAimozhi 3.1.3](https://divyaprabandham.koyil.org/index.php/2016/07/thiruvaimozhi-3-1-3-paranjodhi/) “*paranjOthi nI paramAy ninnigazhndhu pin maRROr paranjOthiyinmaiyin padiyOvi nigazhginRa paranjOthi* ” his splendour is such that apart from him no one else has any quality of radiance. His splendour is such that it will make the rays of sUrya and chandhra (sun and moon respectively) appear dark as mentioned in the vEdhic saying “*na thathra sUryObhAthi*”. In paramapadham, his radiance will be such splendorous that the radiance of nithyasUris will appear similar to that of fireflies in front of sun.
+
+**magappuruvam thAnE** – he has a huge form himself. The greatness of his form has been spoken of in SrIvishNu purANam 6-7-70 “*samastha: SakthyaSchaithA nrupa yathra prathishtithA:* I *thath viSvarUpavairUpyam rUpamanyath harEr mahath* II” (Oh King! That hari’s (emperumAn’s) form, in which all these powers get established, is superior to and different from all the other forms). The greatness here is derived due to the form and qualities such as wondrousness etc. The Sanskrit word *mahath* (large, great, lustre etc) is written here is *magappu*.
+
+Is the one who has such great qualities the Lord of SrIvaikuNtam? [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says in the second half of the pAsuram that it was one who considered himself as a human being as mentioned in the SrI rAmAyaNam yudhdha kANdam SlOkam “*AthmAnam mAnusham manyE*”….
+
+**puruvam onRukkonRu OsanaiyAn vIzha** – kumbhakarNa, who had a *yOjana* (distance equivalent to ten miles) between his eyebrows and who was huge, fell like a heap.
+
+**miga anRikkoNdu eydhAn** – SrI rAma shot the arrow in a state of anger as mentioned in SrI rAmAyaNam yudhdha kANdam SlOkam “*kOpamAhArayath thIvram*” while he is normally said to be very calm as mentioned in the SlOkam “*kshamayA: prithvImai:*” (being like earth in his calmness). Instead of being calm considering that he was carrying the activity for his followers, he became angry as if he were carrying out the task for himself.
+
+**kaNaiyAl eydhAn** – instead of killing through his vow (this would appear similar to a suicide) and thinking that it would not befit the insult heaped on his followers, emperumAn came in person and shot the arrow from the bow held in his hand. His posture was described by [thirumangai AzhwAr](http://acharyas.koyil.org/index.php/thirumangai-azhwar/) in siRiya thirumadal “*vennaragam sErAvagaiyE silaiguniththAn*” (there is no hellish experience greater than seeing him holding his bow).
+
+Since the enemy was so huge (ten miles between his eyebrows), did he have to put in lot of efforts to destroy kumbhakarNa?
+
+**oru kaNaiyAL eydhAn** – he killed kumbhakarNa effortlessly with just one arrow.
+
+**madhikkil** – if one were to analyse such SrI rAma he will appear to be with *ugappuruvam, oLiyuruvam* and *magappuruvam* (as we have just seen). Since [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) has used the term *madhikkil* (if one were to think) it is implied that it is not possible for anyone to estimate his divine form.
+
+**eydhAnavan ugappuruvam thAnE** – SrI rAma had a divine form which was desired by sages and trees, as brought out by the SlOkam where the sentient sages say “*thE tham sOmamivOdhyantham*” (SrI rama who has a form similar to the rising moon) and the SlOkam where the insentient trees felt “*api vrukshA: parimlAnA:* ” (trees withered, not seeing him).
+
+**eydhAnavan oLiyuruvam thAnE** – Just as it is mercifully mentioned in SrI rAmAyaNam AraNya kANdam SlOkam “*SObhayan dhandakArAnyam dhIpthEna svEna thEjasA* ” (SrI rAma reached the forest area of dhaNdakAraNyam, emitting radiance which made the entire forest area to glow), he is the one who is capable of making even a dark forest to glow.
+
+**eydhAnavan magappuruvam thAnE** – just as it is mentioned in the SlOkam “*pumsAm dhrushitichiththapahAriNam*” SrI rAma’s form was so great that it could steal the hearts and eyes of even men.
+
+We will take up the 30^(th) pAsuram next.
+</details>
 </details>
 
 ## ३० अवनन्नैयाळियरङ्गत्तु, अरङ्गिल्
@@ -1643,6 +4189,78 @@ and saves me from all my troubles:
 आळ्वाररु हेळुत्तारॆ- नन्न अन्तरङ्गदल्लि बन्दु नॆलसिरुववनु पाल्गडलल्लि शेषशयननागि पवडिसिरुव श्रीमन्नारायणनु. अवने नन्न ऒडॆय. \(नानवन पादसेवक\). ई संसारवॆम्ब नाटकदल्लि नानु बिद्दु तॊळलाडदन्तॆ अवनु नन्नन्नु कापाडुत्तानॆ ऎम्बुदु नन्न दृढवाद नम्बिकॆ. 
 
 भगवन्तनल्लि ऎन्थ नम्बिकॆयिट्टिरबेकु, हेगॆ अवन सेवॆ नडॆसबेकु, अदरिन्द याव फलवुण्टागुत्तदॆ ऎम्बुदन्नु ई पाशुर हेळुत्तदॆ.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**ऎऩ्ऩै आळि** = ऎऩ्ऩै आट्कॊण्डरुळ्बवऩाऩ  
+**अरङ्गत्तु अवऩ्** = श्रीरङ्गनादऩ्  
+**ऎऩ्ऩै** = ऎऩ्ऩै  
+**अरङ्गिल्** = संसारमागिऱ नाडगसालैयिल्  
+**ऎय्दामल्** = पिरवेसिक्क वॊट्टामल्  
+**काप्पाऩ्** = कात्तरुळ्वऩ्;  
+**अवऩ्** = अप्पॆरुमाऩ्  
+**ऎऩ्ऩदु** = ऎऩ्ऩुडैय  
+**उळ्ळत्तु** = नॆञ्जिले  
+**निऩ्ऱाऩ् इरुन्दाऩ्** = निऱ्‌पदुम् इरुप्पदुम् सॆय्गिऱाऩ्;  
+**अवऩ्** = (आऩ पिऩ्बु इऩि) अप्पॆरुमाऩ्  
+**वॆळ्ळत्तु** = तिरुप्पाऱ्‌कडलिल्  
+**अरवु अणैयिऩ् मेल्** = सेष सयऩत्तिले  
+**किडक्कुमे** = पॊरुन्दुवऩो? (पॊरुन्दमाट्टाऩ्।)
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+इप्पडिप्पट्ट ऎम्बॆरुमाऩ् तिरुप्पाऱ्‌कडल् मुदलिय स्तानङ्गळै विट्टिट्टु ऎऩ्ऩॆञ्जिलेये निऱ्‌पदुमिरुप्पदुमागा निऩ्ऱाऩ् ऎऩ्गिऱार्। तिरुवरङ्गम् पॆरियगोयिलिल्, कुडदिसै मुडिवैत्तुक् कुणदिसै पादम्नीट्टि वडदिसै पिऩ्बु काट्टित् तॆऩ्दिसैयिलङ्गै नोक्कित् तुयिल्गॊळ्ळुमऴगैक्काट्टि ऎऩ्ऩै आट्पडुत्तिक्कॊण्ड पॆरुमाळ् इऩि नाऩ् संसारमागिय नाडगसालैयिऱ्‌ पुगावण्णम् ऎऩ्ऩैक् कात्तरुळ्वऩ्, अव्वळवेयऩ्ऱि ऎऩ्ऩुडैय ह्रुदयत्तैये तऩक्कुप् परमप्राप्यमाऩ स्तलमागत् तिरुवुळ्ळम्बऱ्‌ऱि, निऱ्‌पदुम् वीऱ्‌ऱिरुप्पदुमॆल्लाम् इङ्गेयायिरानिऩ्ऱाऩ्, इऩि अवऩुक्कुत् तिरुप्पाऱ्‌कडलिल् तिरुवरवणैयिल्दाऩुम् पडुक्कै पॊरुन्दुमो? पॊरुन्दादु – ऎऩ्ऱायिऱ्‌ऱु। अरङ्गिल् – “रङ्गम्“ ऎऩ्ऩुम् वडसॊल् कूत्ताडुमिडम् ऎऩ्ऩुम् पॊरुळदु, अदुवे तमिऴिल् “अरङ्गु“ ऎऩत् तिरिन्ददु। नाडगसालैयिल् ऒव्वॊरुवऩे पलबल वेषङ्गळैप् पूण्डु कॊणडु वरुदल्बेल इन्द संसारत्तिल् ऒव्वॊरु आत्मावुम् पलबल तेहङ्गळैप् परिक्र हित्तुक्कॊण्डु अऩेग योऩिगळिल् पिऱप्पदुबऱ्‌ऱि संसारत्तै नाडगसालैयागच् चॊल्वदु नऩ्गु पॊरुन्दुम्। “पिऱवि मा मायक्कूत्तु“ ऎऩ्ऱार् नम्माऴ्वारुम्।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) was asked “If he is *ugappuruvan, oLiyuruvan and magappuruvan* (as seen in the previous pAsuram), how did you see him*?*” He responds “When he has discarded SrIvaikuNtam and taken residence in my heart, what is the difficulty in seeing him!” Let us go through the pAsuram and its meanings:
+
+*avan ennai ALi arangaththu arangil*  
+*avan ennai eydhAmal kAppAn avan ennadhu*  
+*uLLaththu ninRAn irundhAn kidakkumE*  
+*veLLath tharavaNaiyin mEl*
+
+****Word for Word Meanings****
+
+ennai ALi – he rules over me and showers his grace on me  
+arangaththu avan – SrI ranganAthan  
+ennai arangil – in the stage of samsAram (materialistic realm)  
+eydhAmal – without entering  
+kAppAn – will protect  
+avan – that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)  
+ennadhu – my  
+uLLaththu – in \[my\] heart  
+ninRAn irundhAn – carried out the activities of standing and sitting
+
+(thus, henceforth)  
+avan – that emperumAn  
+veLLaththu – in the milky ocean  
+aravu aNaiyin mEl – on the mattress of AdhiSEshan  
+kidakkumE – will he reside aptly (no, he will not)
+
+****vyAkyAnam****
+
+**arangaththu avan ennai ALi** – the one who has taken residence in SrIrangam and who is referred to by all as “he is SrI rAma” is the one who rules over me. It is implied that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is lying in SrIrangam only to protect [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/).
+
+What did he do lying in SrIrangam? ….
+
+**arangil avan ennai eydhAmal kAppAn** – it is he who protects me from entering the stage called as *samsAram*. [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) too mentioned of samsAram as a theatre \[play or dance\] in his thiruvAimozhi 8-4-11 “*piRavi mAmAyak kUththu*” Just as a person dons several roles and comes on stage, an [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) takes many physical forms and comes on the stage of samsAram \[in multitude of births\].
+
+Thus, until now [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) spoke of the means that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) had observed to obtain one AzhwAr. Now he speaks of the benefits that emperumAn accrued from AzhwAr.
+
+**avan ennadhu uLLaththu ninRAn irundhAn** – AzhwAr implies that emperumAn reclined in thiruppARkadal (milky ocean) and thiruvarangam (SrIrangam) in order to enter [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/)’s heart. Just as it is mentioned “*rakshyApEkshAm prathIkshathE*” (looking forward to the desire of the protected), emperumAn keeps waiting for a person to be protected and once he obtained a foothold to enter AzhwAr’s heart, he was overjoyed and carried out the activities of standing, sitting and lying down in AzhwAr’s heart as if he had got something which he could never have got.
+
+**kidakkumE veLLaththaravaNaimEl** – hereafter, will he ever lie down on top of AdhiSEshan in SrIvaikuNtam? Once a person gets the readily available means, will he/she observe the rituals to get to the means? Here, the reference made to AdhiSEshan in thiruppARkadal is also applicable to his postures of standing, sitting or lying down in other [dhivyadhESams](https://koyil.org) (divine abodes) such as paramapadham, thirumalai, thiruvarangam etc.
+
+We will go on to the 31^(st) pAsuram next.
 </details>
 </details>
 
@@ -1696,6 +4314,107 @@ that is just the same as believing a story that is not true:
 
 पिऱक्कूम् करुमायम् पेशिल् कदै” – ’हुट्टु’ बलुसॊगसॆन्दू, बॆळवणिगॆ आनन्दवन्नु तरुवुदॆन्दू योचिसुववरु तिळिवळिकॆ इल्लद मूढरु. हुट्टिनॊडनॆ बाल्य, कौमार, यौवन, मुप्पु ऎम्ब अवस्थॆगळु, व्याधियू मृत्युवू अण्टिकॊण्डे बरुत्तवॆ ऎम्बुदन्नु अवरु मरॆयुत्तारॆ. अवुगळन्नॆल्ला हेगादरू सहिसिकॊण्डु मुगिसिबिडुवुदॆन्दरॆ, अदु अल्लिगे कॊनॆगाणुवुदिल्ल. मत्तॆ हुट्टुबरुवुदु; मत्तॆ अदन्नु हिम्बालिसुव अवस्थॆगळू मरणवू बरुवुदु. हीगॆ, हुट्टु सावुगळु विषचक्रदन्तॆ सुलभवागि मुगियद कतॆयागुत्तदॆ. इदे ’हुट्टु’ ऎम्बुदर क्रूर वञ्चनॆ.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**मेल्** = मुऩ्बॊरुगाल्  
+**नाऩ्मुगऩ्** = पिरमऩ्  
+**अरणै** = रुत्रऩैक् कुऱित्तु  
+**इट्ट** = कॊडुत्त  
+**विडुसाबम्** = साबत्तै  
+**तारगैयुळ्** = इन्निलवुलगत्तिल् (उळ्ळारॆल्लारु मऱिय)  
+**नारायणऩ्दाऩ्** = ऎम्बॆरुमाऩे  
+**ऒऴित्ताऩ्** = पोक्किरुयळिऩऩ्, (अप्पडिप्पट्ट)  
+**वाऩोर् पॆरुमाऩै** = नित्यसूरि नादऩाऩ श्रीमन्नारायणऩै  
+**एत्ताद** = वाय्गॊण्डु वाऴ्त्तमाट्टाद  
+**पेय्गाळ्** = अऱिवु केडर्गळे!  
+**पिऱक्कुम् करु** = पिऱप्पदऱ्‌कु अडियाऩ कर्प्प स्ताऩत्तिल् (नीङ्गळ् अनुबविक्कक्कूडिय)  
+**मायम्** = आच्चरियमाऩ तुक्कङ्गळै  
+**पेसिल्** = सॊल्लप्पुगुन्दाल्  
+**कदै** = ऒरु महाबारदम् पोले परन्दिरुक्कुम्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+ऎम्बॆरुमाऩुडैय पॆरुमै नाडु नगरमुम् नऩ्गु अऱिन्ददायिरुन्दुम् अवऩै एत्तमाट्टाद पाविगळ् ऎव्वळवो कष्टङ्गळै अनुबविक्क वुरियवर्गळ् ऎऩ्गिऱार्। ऒरु कालत्तिल् परमसिवऩ् तऩ्ऩैप् पोलवे पिरमऩुम् ऐन्दु तलैयुडैयऩायिरुप्पदु पलरुम् पार्त्तु मयङ्गुदऱ्‌कु इडमायिरुक्किऩ्ऱदॆऩ्ऱु करुदि अवऩदु सिरमॊऩ्ऱैक् किळ्ळियॊडुत्तुविड, अक्कबालम् अप्पडिये सिवऩ् कैयिल् ऒट्टिक् कॊळ्ळुदलुम्, अवऩ् “इदऱ्‌कु ऎऩ् सॆय्वदु?“ ऎऩ्ऱु कवलैप्पड, तेवर्गळुम् मुऩिवर्गळुम् “इप्पावन् दॊलैयप् पिच्चै यॆडुक्कवेण्डुम्, ऎऩ्ऱैक्कुक् कबालम् निऱैयुमो अऩ्ऱैक्के इदु कैयैविट्टु अगलुम्“ ऎऩ्ऱु उरैक्क, सिवबिराऩ् पलगालम् पल तलङ्गळिलुञ्जॆऩ्ऱु पिच्चैयेऱ्‌ऱुक् कॊण्डे वरुन्दित् तिरिन्दुम् अक्कबालम् निऱैयादु नीङ्गादाग पिऩ्बु ऒरुनाळ् पदरिगाच्रम्दै यडैन्दु अङ्गु ऎऴुन्दरुळियुळ्ळ नारायणमूर्त्तियै वणङ्गि इरन्दबोदु अप्पॆरुमाऩ् “अक्षयम्“ ऎऩ्ऱु पिक्षैयिड, उडऩे अदु निऱैन्दु कैयैविट्टु अगऩ्ऱदु – ऎऩ्बदे नाऩ् मुगऩरऩैयिट्ट विडु साबम् नारणणॊऴित्त वरलाऱु। कुरु पादगत्तैप् पोक्किच् चिवऩैयुम् उय्यक्कॊळ्ळवल्ल परदेवदै श्रीमन्नारायणऩ् ऎऩ्बदै अऱिगिऩ्ऱिलवे इप्पेय्गळ् ऎऩ्ऱु वरुन्दुगिऱार्। पिऱक्कुङ् गरुमायम् पेसिल् कदै – ऎम्बॆरुमाऩुडैय पॆरुमैयऱिन्दु अवऩै एत्तिऩीर्गळागिल् उज्जीवित्तुप् पोवीर्गळ्, इल्लैयेल्, माऱिमाऱिप् पल पिऱप्पुम् पिऱन्दु कर्प्पप्पैगळिल् नीङ्गळ् पडनेरुम् तुऩ्बङ्गळ् महाबारदम्बोले पॆरिय कदैप्पुत्तगमाग ऎऴुदिवैक्कत् तक्कदागुम् ऎऩ्ऱवाऱु। मुदलडियिल्, विडुसाबम् ऎऩ्ऱदु मुऴुच्चॊल्, “विडु“ ऎऩ्बदऱ्‌कुत् तऩिये पॊरुळिल्लै, अदै ऒरु उबसर्क्कम् पॊलुक् कॊळ्ग। साबम् – अनुबवित्ते तीरवेण्डिय पावम्। तारगैयुळ्-वडमॊऴियिल् “तरादरीत्रियाणि:” ऎऩ्ऱु पूमिक्कुप् पॆयर्गळिरुप्पदुबोल् ‘तारगा’ ऎऩ्ऱुम् ऒरु पॆयर् इगुक्कत्तगुम्। ‘तारणियुळ्’ ऎऩ्ऱुम् पाडमुण्डॆऩ्ब। ‘तरणि’ ऎऩ्बदऩ् नीट्टल्।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+In the previous pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) had mercifully mentioned that it is [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who removes all his sorrows. In this pAsuram he says “Is it only for me that he removes sorrows? Even for brahmA, rudhra et al who you people consider as deities, it is only he who removes the sorrows; attain him”.
+
+Let us go through the pAsuram and its meanings:
+
+*mEl nAnmugan aranaiyitta vidu sAbam*  
+*thAn nAraNan ozhiththAN thAragaiyuL vAnOr*  
+*perumAnai EththAdha pEygAL piRakkum*  
+*karumAyam pEsil kadhai*
+
+****Word for Word Meanings****
+
+mEl – once upon a time  
+nAnmugan – brahmA  
+aranai – rudhra  
+itta – given  
+vidusAbam – curse  
+thAragaiyuL – on this earth (for everyone to know)  
+nAraNan thAn – nArayaNa himself  
+ozhiththAn – mercifully got rid of
+
+(such)  
+vAnOr perumAnai – SrIman nArayana, the lord of nithyasUris  
+EththAdha – not praising him  
+pEygAL – Oh foolish people!  
+piRakkum karu – inside the womb which is the basis for birth
+
+(experienced by you people)  
+mAyam – the amazing sorrows  
+pEsil – if one were to talk  
+kadhai – it will be as expansive as mahAbhAratha narrative.
+
+****vyAkyAnam****
+
+**mEl nAnmugan aranai itta vidu sAbam** – the curse which the father brahmA gave his son rudhra when rudhra plucked out one of brahmA’s heads
+
+**thAn nArANanozhiththAn thAragaiyuL** – it was nArAyaNa who got rid of that curse in such a way that all the people on earth knew about it. It is pertinent here to reminisce the SlOkam in mAthsya purANam:
+
+*dhEvIm prathi rudhra: thatha: krOdha parIthEna samrakthanayanEna cha I*  
+*vAmAngushtAnakAgrENa chinnan thasya SirO mayA II*
+
+*brahmA – yasmAdhanaparAdhasya Siraschithan thvayA mama I*  
+*thasmAchchApasamAvishta: kapAlI thvam bhavishyasi II*
+
+*rudhra: brahmahAkulithO bhUthvA charam thIrthdhAni bhUthalE I*  
+*thathO’ham kathavaN dhEvi! Himavantham SilOchchayamII*
+
+*thathra nArAyaNaS SrImAn mayA bhikshAm prayAchitha: I*  
+*thathasthEna svakam pArSvam nAkAgrENa vidhAritham II*  
+*mahathI sravathI dhArA thasya rakthasya nissruthA II*
+
+*vishNu prasAdhAth suSrONi! kapAlam thathsahasradhA I*  
+*spuditham bahUdhA yAtham svapnalabhdham dhanam yadhA II*
+
+(rudhran informing dhEvi – ‘later the head of that brahmA was plucked by me, who has a lot of anger and reddish eyes, with a corner of my left thumb nail. brahmA cursed me saying “Since my faultless head was severed by you, you will roam around due to my curse as a kapAli (one who is with a skull). Oh dhevi! As one who caused hurt to a brAhmaNa, and with saddened heart, I went to many holy waters and then I went to himAlayas. There, I begged SrIman nArAyaNa to rid me of my curse. Then, a part of his body was scratched by him with his fingernail and from that blood poured out like flood waters. … Oh supreme beauty! With the mercy of vishNu, that skull broke into a thousand pieces and disappeared like wealth that one obtained in his dream)”
+
+**thAragai** – derived from the root “*dhArathIthi dhArakA*” (earth is called as dhArakA since it bears everything), this refers to earth.
+
+**thAragaiyuL** – he \[[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\] got rid \[of the curse\] in such a way that everyone on earth knew about it. He removed the curse so that rudhra got the famous names of *kapAli* and *bikshANda* and emperumAn got the famous name *harapApahara* (one who removed the sin of rudhra).
+
+**vAnOr perumAnai** – son stood like a sinner since he severed the father’s head; father stood sorrowfully having lost his head; [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) rid the sorrows of both. nithyasUris, who saw this happening, ceded themselves to emperumAn. Alternatively, *vAnOr* would refer to the celestial entities who on seeing their leaders brahmA and rudhra being rid of their sorrows, affirmed that emperumAn is the supreme being.
+
+**EththAdha pEygAL** – Oh foolish people who do not praise such a distinguished entity!
+
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says next as to what will befall such foolish persons since they do not praise [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+
+**piRakkum karumAyam pEsil kadhai** – if one were to talk about the sufferings that you people, who do not praise emperumAn, have to endure in the wombs ( in all these births) it will be as expansive as mahAbhAratha narrative.
+
+We will take up the 32^(nd) pAsuram next.
+</details>
 </details>
 
 ## ३२ कदैप्पॊरुळ् तान्
@@ -1745,6 +4464,76 @@ how could he reach his feet and be saved?
 <details><summary>गरणि-विस्तारः - DP_२४१३ - ३१</summary>
 
 आळ्वाररु हेळुत्तारॆ- तिळिवळिकॆयिल्लद जनरे, भगवन्तने ऎल्लक्कू मूल, सृष्टि, स्थिति, लय कार्यगळॆल्ल अवन सङ्कल्पदिन्दले नडॆयुवुदु. अवनु सकलसद्गुणसम्पन्ननु. अवन करुणॆयू वात्सल्यवू अपार. लयकालबन्दाग, तानु सृष्टिसिद चराचरवस्तुगळॆल्लवन्नू अवनु तन्न हॊट्टॆयल्लि अडगिसिट्टुकॊण्डु मरुसृष्टियवरॆगॆ संरक्षिसुवनु. अन्थ स्वामियन्नु ऎडॆबिडदन्तॆ आश्रयिसि भजिसुत्तले इरि. ’हुट्टि’ न सङ्कटक्कॆ ऒळगागुव वस्तु तानॆन्दु गोळाडदन्तॆ, आ सङ्कटदिन्द बिडिसिकॊळ्ळुवुदक्कॆ तक्क दारि ऎन्दरॆ भगवन्तन तिरुवडिगळन्नाश्रयिसि बिडदॆ भजिसुवुदु. इदन्नरितुकॊण्डु सकलकल्याणगुणनिधियॆनिसिद स्वामिय द्वियतिरुवडिगळन्नु भजिसि, पडॆदुकॊळ्ळिरि.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**कदै पॊरुळ्दाऩ्** = (उलगत्तिल्) वियवहरिक्कप्पडुगिऩ्ऱ पॊरुळ्गळ् यावुम्  
+**उदैप्पु अळवु पोदु पोक्कु इऩ्ऱि** = ऒरु निमिषगालमुम् ओयामल् (ऎप्पोदुम्)  
+**कण्णऩ्** = ऎम्बॆरुमाऩुडैय  
+**तिरु वयिऱ्‌ऱिऩ् उळ्ळ** = सङ्गल्बत्तिल् सत्तै पॆऱ्‌ऱिरुक्किऩ्ऱऩ,  
+**वाय्न्द कुणत्तु** = (अप्पडिप्पट्ट ऎम्बॆरुमाऩुडैय) तिरुक्कल्याण कुणङ्गळिल्  
+**पडाददु** = ईडुबडाद वस्तु  
+**वदै पॊरुळ्दाऩ्** = अबदार्त्तमे यागुम्,  
+**आय्न्द कुणत्ताऩ्** = (आगैयाले) सिऱन्द तिरुक्कुणङ्गळै युडैयवऩाऩ अप्पॆरुमाऩुडैय  
+**अडि** = तिरुवडिगळै  
+**अडैमिऩ्** = आच्रयियुङ्गोळ्
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+तऩ्ऩुडैय सङ्गल्ब मात्रत्तिऩाल् सगल पदार्त्तङ्गळुक्कुम् सत्तैयै विळैक्किऩ्ऱ ऎम्बॆरुमाऩुडैय कुणङ्गळिल् ईडुबड माट्टादवर्गळ् असत्तुक्कळावर्, अङ्ङऩागामे नीङ्गळ् अक्कुणनिदियिऩ् तिरुवडिगळैच् चार्न्दु वाऴ्मिऩ् ऎऩ्ऱु सिलरै नोक्कि उबदेसिक्कुम् पासुरम् इदु। कदैप्पॊरुळ्दाऩ् कण्णऩ् तिरुवयिऱ्‌ऱिऩुळ्ळ – “कदा“ ऎऩ्ऩुम् वडसॊल्लुक्कु “वायाऱ्‌ सॊल्लुदल्“ ऎऩ्ऱु पॊरुळ्। नम्माल् व्यवहरिक्कप्पडुगिऩ्ऱ पदार्त्तङ्गळॆल्लाम् ऎम्बॆरुमाऩुडैय सङ्गल्बादीनङ्गळ् ऎऩ्गै। उळ्ळ – उळ्ळऩ ऎऩ्ऱबडि। मुदलडिक्कु वेऱु वगैयागवुम् पॊरुळ् कॊळ्वर्। उदैप्पळवु पोदुबोक्किऩ्ऱि – कण्णिमैप्पदुम् कै नॊडिप्पदुम् उदैप्पु, ऒरु सिडिगै पोडुगिऱ मात्तिरमाऩ कालम् ऎऩ्गै। अव्वळवु कालमुम् इडैविडामल् – सर्वगालत्तिलुम् ऎऩ्ऱवाऱु। अऩ्ऱिये, मेले “अडैमिऩो“ ऎऩ्ऱ विऩैमुऱ्‌ऱोडे इव्विरण्डामडियैक् कूट्टियुरैक्कवुमाम्, ऒरु निमिष कालमुम् तामदियामल् विरैन्दडि सेर्मिऩो ऎऩ्ऱबडि। वायन्दगुणत्तुप्पडाददु वदैप्पॊरुळ्दाऩ्-नाम् अनुबविप्पदऱ्‌कुप् पाङ्गाऩ पगवत्कुणङ्गळिले ईडुबडादवर्गळ् असऩ्ऩे वस पवदि असत्प्रह्मेदि वेदसेत् ऎऩ्गिऱ उबनिषत्तिऩ्बडिये अबदार्त्तङ्गळावर्गळ् ऎऩ्गै। “कुणत्तुप् पडादवर्“ ऎऩ्ऩामल् “पडात्तु“ ऎऩ्ऱदु पगवत् कुणङ्गळिल् ईडुबडादवर्गळिडत्तिल् तमक्कुळ्ळ वॆऱुप्पिऩाल्। अविवेगिगळै नोक्किक् “कुट्टिच्चुवरे!“ ऎऩ्बदुबोल। वदै – वसै तगरसगरप्पोलि। नीङ्गळुम् असत्ताग आय्विडामल् आय्न्द कुणत्ताऩडियै अडैमिऩ् ऎऩ्ऱु तलैक्कट्टिऩारायिऱ्‌ऱु।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+In the previous pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) had spoken ill of those who are ignorant of matters relating to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) by calling them as “*perumAnai EththAtha pEygAL*” (the foolish people who do not praise emperumAn). Some people asked him “You are full of sathva guNa (purely good qualities). This being the case, could you use lowly words such as pEy (foolish people) or nAy (dog) and talk ill of others? Don’t elders say that we should avoid abusing others?” to which AzhwAr responds in this pAsuram saying “It is not out of taste in abuse that I spoke that way. Those who do not involve themselves with matters relating to emperumAn not only destroy themselves but are fools who destroy the basic nature of others too. If those who I had abused as fools become followers of emperumAn, they would become acceptable people to me too!”
+
+Let us go through the pAsuram and its meanings:
+
+*kadhaip poruLdhAn kaNNan thiruvayiRRinuLLa*  
+*udhaippaLavu pOdhu pOkkinRi vadhaipporuLdhAn*  
+*vAyndha guNaththup padAdhadhu adaiminO*  
+*Ayndha guNaththAn adi*
+
+****Word for Word Meanings****
+
+kadhaip poruLdhAn – *smruthi, ithihAsa, purAnas* (narratives which are quoted as authentic texts)  
+kaNNan thiruvayiRRinuLLa – owe their existence to the supreme being’s *sankalpa* (vow)  
+udhaippu aLavu – every moment  
+pOdhu pOkkinRi – without spending (in any other manner)  
+vAyndha guNaththup padAdhadhu – without involving in the amazing auspicious qualities (of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/))  
+vadhaipporuLdhAn – is only hurting others  
+Ayndha guNaththAn – emperumAn who has faultless qualities, his  
+adi – divine feet  
+adaiminO – attain
+
+****vyAkyAnam****
+
+**kadhaipporuLdhAn** – ithihAsas (epics)and purAnas (old, yet remaining fresh, treatises) which have narration as the primary focus and smruthis (explanatory texts for vEdhas) which have philosophy as the primary focus. In the previous pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) had mentioned about *karumAyam pEsil kadhai* (if one were to talk about the sufferings of people in their mothers’ wombs, it would be as expansive as mahAbhAratha), hence he is referring to it here.
+
+**kadhaipporuLdhAn kaNNan thiruvayiRRinuLLa** – [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says that the ithihAsas and purANas which talk about our *karumAyam* (what we endure in our mothers’ wombs) are dependent on [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)’s vow. The implied meaning is that only emperumAn is capable of removing them.
+
+**thiruvayiRRinuLLa** – the term *vayIru* actually refers to the inner seat of mind and thus to its activity of *sankalpa* or vow. From authentic sources such as (1) ALavandhAr’s chathu:SlOkI “*aravindha lOchanamana: kAnthA*” (he is dear to the entity with lotus-like eyes); (2) SrI rAmAyaNam sundhara kANdam SlOkam “*asyA dhEvyA manasthanmin thasyas chAsyAm prathishtitham*” (this dhEvi’s mind is established in his ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)’s) divine mind, and his divine mind is fixed in hers); (3) thiruvAimozhi 10-3-9 “*undhan thiruvuLLam idarkedundhORum*” (whenever your divine mind is pleased), it is clear that emperumAn has an *aprAkrutha manas* (mind, not made of primordial matter). *pramANams* (authentic sources of information) such as “*aprANO hyamanA:*” (lifeless; mindless), “*paSyathyachakshu: ya SruNOthyakarNa:*” (even though he is without eyes, he sees; even though he is without ears, he hears) affirm that emperumAn does not have primordial mind, eyes, ears etc and that he does not have to see with eyes, does not have to hear with ears and does not have to carry out a vow with his mind. Thus the term *vayiRu* would refer to his mind and to its activity of carrying out *sankalpa.*
+
+**kadhaipporuL …… pOdhu pOkkinRi** – vyAkyAthA [appiLLai](http://acharyas.koyil.org/index.php/appillai/) construed this to mean that all the [jIvAthmAs](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) who are referred to in ithihAsas and purANas sustain their existence every moment, through [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)’s *sankalpa*.
+
+**udhaippaLavu pOdhupOkkinRi vAyndha guNaththup padAdhadhu vadhaipporuLdhAn** – instead of continuously involving with the amazing qualities of emperumAn, being engaged with other matters is considered as causing hurt to the world. How can such people be called other than as *pEygAL* (ignorant fools)? If one were to ask whether calling such people as fools is not abusing others, all that one can say is that such people, apart from losing their existence (*asannEva bhavathi*), will make those who follow them also as non-existing. Thus they will be the leaders of hurting others.
+
+**udhaippaLavu …. vadhaipporuLdhAn** – it will be termed as hurting others if they do not involve with [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)’s matters even for a moment. Haven’t rishis too mercifully said “*yanmuhUrtham kshaNam vApi vAsudhEvO na chinthyathE* I *sA hAnis thanmahachchidhram sA brAnthis sA cha vikriyA* II” (if vAsudhEva (emperumAn, referred to here as son of vasudhEva) is not thought of for a muhUrththam (a time frame equivalent to 48 minutes) or even for a moment, that itself is cause for lowliness; that is a great trouble; that is bewilderment; that is distortion or ugliness)! *udhaippu* – moment.
+
+**vadhaipporuLdhAn vAyndha guNaththup padAdhadhu** – jIvAthmAs who engage with worldly matters and get destroyed \[of their svarUpam\] will not involve with [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)’s auspicious qualities.
+
+**adaiminO Ayndha guNaththAn adi** – attain the divine feet of emperumAn who has faultless qualities. When he has qualities which are the exact opposite of lowliness, is it proper not to attain his divine feet?
+
+**adaiminO** – implied meaning here is that those who were called as *pEygAL* would be referred to by a dignified name if they become favourable to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+
+We will take up the 33^(rd) pAsuram next.
 </details>
 </details>
 
@@ -1811,6 +4600,93 @@ whose mouth is as beautiful as coral:
 
 आळ्वाररु हेळुत्तारॆ- चिक्कन्दिनिन्दलू दुष्टजनरन्नु नानारीतियल्लि लीलाजालवागि सदॆबडिदद्दु भगवन्तनु तन्न आश्रितरन्नु सदा रक्षिसुवनॆम्बुदक्कॆ निदर्शनवल्लवे?
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**कुऱिप्पु** = (ऎम्बॆरुमाऩ्) (अडियारैक् कात्तरुळ वेणुमॆऩ्गिऱ) तिरुवुळ्ळत्तिऩाल्  
+**अडि** = तिरुवडियाले  
+**सगडम्** = सगडासुरऩै  
+**साडि** = ऒऴित्तुम्  
+**अरवु** = काळियनागत्तै  
+**आट्टि** = वालैप्पिडित्तु आट्टिक् कॊऴुप्पडक्कियुम्  
+**याऩै** = कुवलयाबीड मॆऩ्ऩुम् याऩैयै  
+**पिडित्तु** = पऱ्‌ऱिक्कॊण्डु  
+**ऒसित्तु** = कॊम्बै मुऱित्तॊऴित्तुम्  
+**पेय्** = पूदऩैयॆऩ्ऩुम् पेय्च्चियिऩुडैय  
+**मुलै** = मुलैयिल् तडवियिरुन्द  
+**नञ्जु** = विषत्तै  
+**उण्डु** = अमुदु सॆय्दु अवळुयिरै माय्त्तुम्  
+**वडि पवळम् वाय् तोळि** = अऴगिय पवळम् पोऩ्ऱवायैयुम् तोळैयुम्डैयळाऩ  
+**पिऩ्ऩैक्का** = नप्पिऩ्ऩैप् पिराट्टिक्काग  
+**वल् एऱु** = कॊडिय रिषबङ्गळिऩुडैय  
+**ऎरुत्तु** = मुसुप्पै  
+**इऱुत्तु** = मुऱित्तॊऴित्तुम्  
+**पिऩ्ऩुम् को आऩाऩ्** = तऩ्ऩुडैय सेषित्वत्तै निलैनिऱुत्तिक् कॊण्डाऩ्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+ऎम्बॆरुमाऩुक्कु एऱ्‌कऩवे ईच्वरत्वम् इरुन्दालुम् अवदरित्तुप् पण्णिऩ सिल आऩैत् तॊऴिल्गळाल् अन्द ईच्वरत्वम् नऩ्ऩर् निलैनिऱुत्तिक् कॊळ्ळप्पट्टदॆऩ्ऱु सिल सेष्टिदङ्गळैप् पेसियनुबविक्किऱार्। अडिच्चगडंसाडि – नन्दगोबर् तिरुमाळिगैयिल् श्री किरुष्णसिसुवै ऒरु वण्डियिऩ् कीऴ्प्पुऱत्तिले तॊट्टिलिलिट्टु कण्वळर्त्तिय सोदै यमुऩै नीराडप् पोयिरुन्द कालत्तु, कम्षऩालेवप्पट्ट असुरऩॊरुवऩ् अच्चगडत्तिल् वन्दु आवेसित्तुत् तऩ्मेल् विऴुन्दु तऩ्ऩैक् कॊल्ल मुयऩ्ऱदैयऱिन्द तिरुवडिगळै मेलेदूक्कि युदैत्तु अच्चगडत्तैच् चिन्नबिन्द माक्किऩऩॆऩ्ग। अरवाट्टि – ऒरुनाळ् किरुष्णऩ् कऩ्ऱुगळै ऒट्टिक्कॊण्डु ऒरुवरुम् सञ्जरियाद वऴिये पोगत् तॊडङ्ग, मऱ्‌ऱुळ्ळ इडैप्पिळ्ळैगळ् अऴैत्तु “क्रुष्णा! अव्वऴि नोक्क वेण्डा, अव्वऴियिऱ्‌ सॆऩ्ऱाल् यमुनानदियिल् ओर् मडुविल् इरुन्दुगॊण्डु अम्मडु मुऴुवदैयुम् तऩ् विषाक्नियिऩाऱ्‌ कॊदिप्पडैन्द नीरुळ्ळदाय्प् पाऩत्तुक्कु अनर्हमाम्बडि सॆय्द काळियऩॆऩ्ऩुङ् गॊडिय ऐन्दलै नागम् कुडुम्बत्तोडु वासञ्जॆय्दुगॊण्डु अणुगिऩवर्गळऩैवरैयुम् पिणमाक्कि विडुवदाल् नाङ्गळ् अञ्जुगिऩ्ऱोम्“ ऎऩ्ऩ, अदैक्केट्ट कण्णबिराऩ् उडऩे अक्काळिय नागत्तैत् तण्डिक्क वेण्डुमॆऩ्ऱु तिरुवुळ्ळङ्गॊण्डु अम्मडुविऱ्‌कुच् चमीबत्तिलुळ्ळदॊरु कडम्बमरत्तिऩ्मेलेऱित् तुवैत्तु नर्त्तऩञ् जॆय्दु नसुक्कि वलियडक्कुगैयिल्, माङ्गलिय पिक्षैयिट्टरुळ वेण्डुमॆऩ्ऱु तऩ्ऩै वणङ्गि पिरार्त्तित्त नाग कऩ्ऩिगैगळिऩ् विण्णप्पत्तिऩ्बडि अन्दक् काळियऩै उयिरोडु कडलिऱ्‌सॆऩ्ऱु वाऴुम्बडि विट्टरुळिऩऩ् ऎऩ्ग। अरवु आट्टि ऎऩप् पदम् पिरित्तदुबोल “अर वाट्टि“ ऎऩवुम् पिरिक्कलाम्, “कुऱियदऩ्गीऴ् आक्कुऱुगलुम् अदऩोडु, उगरमेऱ्‌ऱलुम् इयल्वुमाम् तूक्किऩ्“ ऎऩ्ऱ नऩ्ऩूऱ्‌ सूत्तिरमुणर्ग।) अर-काळियनागत्तै, वाट्टि – वलियडक्कि, ऎऩ्गै। याऩै पिडित्तॊसित्तु – विल्विऴवुक्कॆऩ्ऱु कंसऩाल् अऴैक्कप्पट्टु मदुरैक्कु ऎऴुन्दरुळिऩ कण्णबिराऩ् कंसऩ् अरण्मऩैयै नोक्किच् चॆल्लुगैयिल् अव्वरण्मऩै वायिल् वऴियिल् तऩ्ऩैक् कॊल्लुम्बडि अवऩाल् एवि निऱुत्तप्पट्टिरुन्द कुवलयाबीडमॆऩ्ऩुम् मदयाऩै सीऱिवर, कण्णबिराऩ् अदऩै यॆदिर्त्तु अदऩ् तन्दङ्गळिरण्डैयुम् सेऱ्‌ऱिलिरुन्दु कॊडियै ऎडुप्पदुबोल ऎळिदिऱ्‌पऱित्तु अवऱ्‌ऱैये आयुदमागक्कॊण्डु अडित्तु अव्याऩैयैयुम् याऩैप्पागऩैयुम् उयिर् तॊलैत्तिट्टऩ्ऩॆऩ्ग। पेय्मुलै नञसुण्डु – पूदऩै यॆऩ्ऩुम् राक्षसि कंसऩेवुदलाल् नल्ल “पॆण्णुरुवत्तोडु इरविले तिरुवाय्प्पाडिक्कु वन्दु अङ्गुत् तूङ्गिक्कॊण्डिरुन्द किरुष्ण सिसुवैयॆडुत्तुत् तऩदु नञ्जु तीऱ्‌ऱिय मुलैयै उण्णक् कॊडुत्तुक् कॊल्लमुयल, पगवाऩाऩ कुऴन्दै अव्वरक्कियिऩ् तऩङ्गळैक् कैगळाल् इऱुगप्पिडित्तुप् पालुण्णुगिऱ पावऩैयिले अवळुयिरैयुम् उऱिञ्जि अवळ् पेरिरैच्चलिट्टुक् कदऱि उडम्बु नरम्बुगळिऩ् कट्टॆल्लाम् नीङ्गि विऴुन्दु इऱक्कुम्बडि सॆय्दऩ्ऩॆऩ्ग। वल्लेऱ्‌ऱॆरुत्तिऱुत्तु – नप्पिऩ्ऩैप् पिराट्टियै मणम् पुणर्वदऱ्‌काग अवळ् तन्दै कन्यासुल्गमागक् कुऱित्तबडि यार्क्कुम् अडङ्गाद असुरावेसम्बॆऱ्‌ऱ एऴु ऎरुदुगळैयुम् कण्णबिराऩ् एऴु तिरुवुरुक्कॊण्डु सॆऩ्ऱु वलियडक्कि अप्पिराट्टियै मणञ्जॆय्दु कॊण्डऩ्ऩॆऩ्ग। आग इप्पडिप्पट्ट विरोदि निरसनत् तॊऴिल्गळ् सॆय्दु तऩ्ऩुडैय ईच्वरत्वत्तै स्तिरप्पडुत्तिक्कॊण्डा ऩॆम् पॆरुमाऩ् ऎऩ्ऱारायिऱ्‌ऱु।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+In the previous pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) had implored samsAris (dwellers of materialistic realm) to attain emperumAn by saying *adaiminO*. Would the hurdles which have been chasing samsAris from time immemorial allow them to attain [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)? AzhwAr says in this pAsuram that emperumAn has the quality of removing hurdles for nappinnaip pirAtti, who is very dear to him, and for others. Hence there is no need to fear for enemies.
+
+Let us go through the pAsuram and its meanings:
+
+*adichchagadam sAdi aravAtti Anai*  
+*pidiththosiththup pEymulai nanjuNdu vadippavaLa*  
+*vAippinnaith thOLikkA vallERReruththiRuththu*  
+*kOppinnumAnAn kuRippu*
+
+****Word for Word Meanings****
+
+adi sagadam sAdi – kicking the demon chakatAsuran with his divine foot  
+aravu Atti – shaking up the snake kALiyan  
+Anai pidiththu osiththu – catching hold of the elephant kuvalayApIdam and breaking its tusks  
+pEy mulai nanju uNdu – drinking the poisoned milk of the demon pUthanA  
+vadi pavaLa vAy pinnai thOLikkA – for the sake of nappinnai pirAtti who had beautiful coral-like lips and beautiful shoulders  
+val ERu eruththu iRuththu – breaking the humps of powerful bulls  
+pinnum – moreover  
+kuRippu – through his divine mind  
+kO AnAn – he became the lord
+
+****vyAkyAnam****
+
+**adichchagadam sAdi** – did he not give himself to his followers by killing the demon chakatAsuran with his divine foot, just seven months after being born!
+
+**aravAtti** – the word *adi* can be added here too. [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as kaNNan (krishNa) shook up the snake *kALiya* through his divine foot, chased it (out of the river yamunA) and protected the cows and cowherds. Since the word “chased” has been used in the vyAkyAnam, it is quite possible that the text is *aravOtti* (chasing the snake) and not *aravAtti* (shaking up the snake).
+
+**Anai pidiththu osiththu** – taking the elephant kuvalayApIdam (which was engaged by kamsan to kill krishNa) by his hand and breaking its tusks.
+
+**pEy mulai nanju uNdu** – even when krishNa was an infant, the demon pUthanA came in the garb of his mother to kill him by applying poison to her bosom. krishNa drank that poison as if it were nectar. Didn’t [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully say in his [thiruvAimozhi 1-5-9](https://divyaprabandham.koyil.org/index.php/2015/08/thiruvaimozhi-1-5-9-mayom-thiya/) “*perumAvanjappEy vIya thUya kuzhaviyAy vidappAl amudhA amudhu seydhitta mAyan* ” (the amazing entity who, even as an infant drank the poisoned milk as if it were nectar, from the deceitful pUthanA, such that she was destroyed)!
+
+**vadippavaLa vAyppinnaith thOLikkA vallERReruththiRuththu** – destroying the necks of seven bulls which were as strong as he himself was, by hugging them with his divine form, for the sake of nappinnai who has beautiful lips looking like coral and beautiful shoulders.
+
+**adichchagam sAdi aravAtti** – destroying enemies through his divine feet.
+
+**Anai pidiththosiththu** – destroying enemy through his divine hand
+
+**pEymulai nanju uNdu** – destroying enemy through his divine mouth
+
+**vallERReruththiRuththu** – destroying enemies through his complete divine form
+
+He used his entire divine form for nappinnai who is a distinguished entity to attain. For the other enemies he used only one or other divine part of his form. There is no difference in the activity, as far as destroying the enemy was concerned. As far as means for destroying the enemy is concerned, anything is accepted, whether hand or leg or mouth.
+
+**vadippavaLa vAyppinnaith thOLikkA** – shouldn’t the means applied for a distinguished entity be appropriate for that entity? Hence [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) used his entire divine form for destroying the seven bulls by hugging them.
+
+**pinnum kuRippu kOvAnAn** – after the duration of incarnation was over he carried on with the task of destroying enemies of his followers through his internal implement of sankalpa (vow) instead of using external implements of divine hand, foot, mouth etc. He remained the lord of the worlds once again.
+
+**pinnum** – when [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is there to take care of enemies irrespective of whether he incarnates or not, and doing it as a profession, why do you people bother about enemies, asks [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/).
+
+We will take up the 34^(th) pAsuram next.
+</details>
 </details>
 
 ## ३४ कुऱिपॆनक्कू क्कोट्टियूर्
@@ -1864,6 +4740,75 @@ and removes the results of my bad karma:
 
 आळ्वाररु हेळुत्तारॆ- ननगॆ तिरुक्कोटियूरल्लि, तिरुवॆङ्कटगिरियल्लि नॆलसिरुववनन्नु आराधिसबेकॆम्बुदु लक्ष्य. अवनन्नु ऎडॆबिडदन्तॆ चिन्तिसुत्तिरुव सत् स्वभाववन्नु \(ऒळ्ळॆयतनवन्नु\) पडॆदुकॊळ्ळुवुदु इदर उद्देश. अवनु ननगॆ देहद दुःख सङ्कटगळु, रोगरुजिनगळु, बरदन्तॆ नन्नन्नु अमरत्वक्कॆ दाटिसुव स्वभाववुळ्ळ अवन तिरुवडिगळु.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**कोट्टियूर् मेयाऩै** = तिरुक्कोट्टियूरिल् नित्यवासम् पण्णुमवऩुम्  
+**वेङ्गडत्तु मेयाऩै** = तिरुमलैयिल् नित्य वासम्बण्णुमवऩुमाऩ पॆरुमाऩै  
+**एत्त** = तुदिप्पदऱ्‌कु  
+**ऎऩक्कु कुऱिप्पु** = ऎऩक्कु आसै  
+**नऩ्मै पयक्क** = (ऎम्बॆरुमाऩै इडैविडादु अनुबविप्पदऩालुण्डागुम्) पॆरुमैयै उण्डाक्किक् कॊळ्वदऱ्‌कु  
+**ऎऩक्कु कुऱिप्पु** = ऎऩक्कु कुदूहलम्;  
+**मॆय् विऩै** = सरीर सम्बन्दत्तुक्कु अडियाऩ करुमङ्गळुम्  
+**नोय्** = वियादिगळुम्  
+**ऎय्दामल्** = वन्दु सेरादबडि  
+**ताऩ् कडत्तुम् तऩ्मैयाऩ** = ताऩे अवऱ्‌ऱैप् पोक्कियरुळुम् स्वबावत्तै युडैयऩाऩ अप्पॆरुमाऩुडैय  
+**ताऩ्** = तिरुवडिगळै  
+**वॆऱुप्पऩो** = मऱन्दिरुप्पऩो।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+तिरुक्कोट्टियूर् तिरुवेङ्गडम् मुदलाऩ पल तिरुप्पदिगळिले ऎऩक्काग वन्दु सन्निदिबण्णि सुलबऩायिरुक्कुमॆम्बॆरुमाऩ् तिरुवडिगळै मऱन्दिरुक्क ऎऩ्ऩाल् मुडियुमोवॆण्गिऱार्। तिरुक्कोट्टियूरिलुम् तिरुमलैयलुम् सॆऩ्ऱु ऎम्बॆरुमाऩुक्कुप् पल्लाण्डु पाडवेण्डुमॆऩ्ऱुम् अवऩै इडैविडादु अनुबवित्तु आत्मावुक्कु नऩ्मैयै विळैत्तुक् कॊळ्ळ वेणुमॆऩ्ऱुम् आसै कॊण्डिरुक्किऱेऩ्। ऎव्विदमाऩ करुमङ्गळुम् तुक्कङ्गळुम् ऎऩक्कु वन्दु किट्टादबडि सॆय्दु ऎऩ्ऩैक् कात्तरुळ्गिऩ्ऱ अप्पॆरुमाऩुडैय तिरुवडिगळै नाऩ् ऎप्पडि उबेक्षित्तिरुक्कमुडियुम् – ऎऩ्ऱारायिऱ्‌ऱु। मूऩ्ऱामडियिल् “वॆव्विऩैनोय्“ ऎऩ्ऱुम् पाडमाम्।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) was asked “You had said that one should involve with the faultless qualities of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) without any break. Are you involved like that?” to which he responds in this pAsuram saying “when he has taken residence in divine abodes for my sake, will I turn away from him?”
+
+Let us go through the pAsuram and its meanings:
+
+*kuRippenakku kOttiyUr mEyAnai Eththa*  
+*kuRipppenakku nanmai payakka veRuppanO*  
+*vEngadaththu mEyAnai mey vinai nOy eydhAmal*  
+*thAngadaththum thanmaiyAn thAL*
+
+****Word for Word Meanings****
+
+kOttiyUr mEyAnai Eththa kuRippu – my opinion is to keep praising [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is aptly residing at thirukkOttiyUr.  
+enakku nanmai payakka kuRippu – my opinion is that I should derive some benefit.
+
+(When such is the case)  
+vEngadaththu mEyAnai veRuppanO – will I dislike [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who has taken residence at thiruvEngadam?  
+mey vinai nOy eydhAmal thAn kadaththum thanmaiyAn thAL veRuppanO – will I forget and ignore the divine feet of emperumAn who (protects and) prevents diseases and deeds which come about on account of physical form?
+
+****vyAkyAnam****
+
+**kuRippu enakku kOttiyUr mEyAnai Eththa** – my opinion is that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who has taken residence at thirukkOttiyUr should be constantly praised.
+
+**kOttiyUr mEyAnai** – he is residing at thirukkOttiyUr since he could not stay at paramapadham (SrIvaikuNtam) on account of not having got me.
+
+**kuRippu enakku nanmai payakka** – is there any [chEthana (sentient entity)](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) who does not want any benefit for himself? Since I desire to have benefit, I am continuously praising [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+
+*kOttiyUr mEyAnai* – If I look at his basic nature (of being the supreme being) I have to praise him. *enakku* – If I look at my basic nature (of being a servitor) I have to praise him.
+
+**nanmai payakka** – the benefit for this chEthana is the greatness accrued out of being together with [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/). I am praising emperumAn for getting this benefit.
+
+**kuRippu enakku nanmai payakka** – Has it not been stated mercifully “*svOjjIvanEchchAyadhi thE svasaththAyAm spruhA yadhi* I *AthmadhAsyam harE: swAmyam svabhAvancha sadhA smara* II” (if you are interested in uplifting yourself and if you have a desire to exist, keep meditating constantly on the fact that [AthmA (soul)](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) is a servitor and hari ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)) is the master and keep thinking of their natures)?
+
+**veRuppanO vEngadaththu mEyAnai** – will I ignore the one who has descended from SrIvaikuNtam and is standing at thiruvEngadam? Is there anyone who will kick aside the wealth that one is getting?
+
+**meyvinainOy eydhAmal thAn kadaththum thanmaiyAn thAL veRuppanO** – will I hate the divine feet of that supreme being who protects us by removing the diseases which affect our (physical) forms and the deeds which are the causative factors for these diseases? Will I forget such divine feet even for a moment? The words should be arranged in this manner – mey nOy vinai eydhAmal (ensuring that the diseases of the body and the deeds responsible for these diseases do not approach…). Alternatively if it is taken as *meyvinai* it would refer to the deeds (vices and virtues) which are the result for attaining a physical form. If the text is *vevvinai* it would mean cruel deeds. The word *nOy* would refer to the sufferings that one undergoes due to these deeds.
+
+**meyvinai nOy eydhAmal thAn kadaththum thanmaiyAn** – his very name *vEngadaththAn* would imply that he removes the deeds which cause taking repeated births.
+
+We will move on to the 35^(th) pAsuram, next.
+</details>
 </details>
 
 ## ३५ ताळाउलह मळन
@@ -1915,6 +4860,71 @@ Is he tired because he measured the world with his feet?
 ई पाशुरदल्लि मदरासिन तिरुवल्लिक्केणि क्षेत्रदल्लि नॆलसिरुव अर्चावतारियाद भगवन्तनन्नु आळ्वाररु कॊण्डाडुव बगॆयन्नु काणबहुदु. 
 
 आळ्वाररु हेळुत्तारॆ- विस्तारवाद कडल करॆयल्लि, अदर अलॆगळिन्द बडिसिकॊळ्ळुत्तिरुव प्रसिद्धवाद मयिलापुरद मग्गुल तिरुवल्लिक्केणि क्षेत्रदल्लि भगवन्तनु ऐदु हॆडॆगळ शेषन मेलॆ पवडिसिद्दानॆ. कण्णु मुच्चिद हागॆये भजिसलु बन्द भक्तादिगळन्नु अनुग्रहिसुत्तानॆ. हिन्दॆ त्रिविक्रमनागि अवतरिसिदाग स्वामियु लोकगळन्नॆल्ला तन्नॆरडु कालुगळिन्द अळॆदुकॊण्डद्दु अवनिगॆ तुम्ब आयासवागिरबेकल्लवे? अदे कारणदिन्द अवनु हागिद्दनष्टॆ\!
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**नीऩ् ओदम्** = पॆरिय अलैगळ्  
+**वन्दु अलैक्कुम्** = करैयिले वन्दु वीसप्पॆऱ्‌ऱ  
+**मा मयिलै** = मयिलाबुरिक्कु अडुत्त  
+**मा वल्लिक् केणियाऩ्** = तिरुवल्लिक्केणियिल् नित्यवासम् पण्णुगिऱ सर्वेच्वरऩ्  
+**ऐ तलै वाय् नागत्तु अणै** = ऐन्दु तलैगळैयुम् ऐन्दु वाय्गळैयुमुडैयाऩाऩ तिरुवऩन्दाऴ्वाऩागिऱ पडुक्कैयिले  
+**वाळा** = वॆऱुमऩे  
+**किडन्दरुळुम्** = सयऩित्तिरा निऩ्ऱाऩ्;  
+**वाय् तिऱवाऩ्** = वाय् तिऱन्दु ऒऩ्ऱु मरुळिच्चॆय्वदिल्लै (इप्पडियिरुप्पदऱ्‌कुक् कारणम्)  
+**ताळाल्** = तिरुवडियाले  
+**उलगम् अळन्द असवेगॊल्** = उलगङ्गळै अळन्ददऩुलुण्डाऩ आयासमो?
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+तिरुवल्लिक्केणियिल् श्रीबार्त्तसारदिप् पॆरुमाळाग निऩ्ऱ तिरुक्कोलमाय् सेवैसादिप्पदु तविर, नागत्तणैक्किडन्द पॆरुमाऩाग सेवैसादिक्किऱ तिरुक्कोलमुम् उण्डागैयाले अन्द तिव्यमङ्गळ विक्रहत्ति लीडुबट्टुप् पेसुगिऱबासुरम् इदु। अर्च्चावदारङ्गळिल् ऎम्बॆरुमाऩ्गळ् निऱ्‌पदुम् इरुप्पदुम् किडप्पदुम् ऒरुबडिप्पट्टे यिरुक्कुमेयऩ्ऱि ऒरुनाळुम् माऱमाट्टादॆऩ्बदुम् ऒरुनाळुम् सोदिवाय् तिऱन्दु पेसियरुळ्वदिल्लै यॆऩ्बदुम् आऴ्वार्गट्कुत् तॆरिन्दिरुक्कच् चॆय्देयुम् करैबुरण्ड प्रेमत्तिऩ् कऩत्तिऩाल् अर्च्चावदार समादियैयुम् कुलैत्तुप् परिमाऱप् पार्प्पर्गळ्, नम्माऴ्वार् तिरुवाय्मॊऴियिल् “कॊडियार्माडक् कोळुरगत्तुम् पुळिङ्गुडियुम्, मडियादिऩ्ऩे नीदुयिल् मेवि मगिऴ्न्ददुदाऩ्, अडियारल्लल् तविर्त्तवसवो? अऩ्ऱेल् इप्पडिदाऩ् नीण्डुदाविय अच्वो पणियाये“ (८-३-५) ऎऩ्ऱुम् “किडन्दनाळ् किडन्दाय् ऎत्तऩै कालङ्गिडत्ति उऩ् तिरुवुडम्बसैयत्, तॊडर्न्दु कुऱ्‌ऱेवल् सॆय्दु तॊल्लडिमै वऴिवरुन् दॊण्डरोक्करुळित्, तडङ्गॊळ् तामरैक् कण्विऴित्तु नीयॆऴुन्दुऩ् तामरै मङ्गैयुम् नीयुम्, इडङ्गॊळ् मूवुलगुन् दॊऴविरुन्दरुळाय् तिरुप्पुळिङ्गुडिक् किडन्दाऩे!“ (९-२-३) ऎऩ्ऱुम् अऴगागप् पेसिऩार्। इव्वाऴ्वाऴ्वार् तामुम् तिरुच्चन्द विरुत्तत्तिल् “नडन्दगाल्गळ् नॊन्दवो?॥। काविरिक्करैक् कुडन्दैयुळ्, किडन्दवाऱॆऴुन्दिरुन्दु पेसुवाऴि केसऩे!“ ऎऩ्ऱार्। अप्पडिये इप्पासुरत्तिलुम् – सोदिवाय् तिऱन्दु ऒरु वार्त्तैयुम् अरुळिच्चॆय्य माट्टामल् नॆडुङ्गालमागवे अरवणैयिऩ्मेल् एगरीदियाग ऎम्बॆरुमाऩ् पळ्ळि कॊण्डिरुक्किऱाऩे! काडुम् मेडुम् कल्लुम् काडुमाऩ पूमियै मुऩ्बॊरुगाल् अडियिट्टु अळन्दरुळिऩ तालुण्डाऩ च्रमम् इऩ्ऩुमु आऱविल्लैबोलुम्, ऎऩ्गिऱार्। पेसादे वाळागिडन्दरुळ्वदुम् नीर्क्करैयैप् पऱ्‌ऱिक् कण्वळर्न्दरुळ्वदुम् आयासत्तिऩ् मिगुदियिऩाल् ऎऩ्ऱिरुक्किऱार् पोलुम्। “अयर्वु“ ऎऩ्बदु “असवु“ ऎऩ मरुविऱ्‌ऱॆऩ्ब। “असैवु“ ऎऩ्बारुमुळर्। तिरुवल्लिगेणि यॆऩ्बदु, तॊण्डैमाऩ् सक्रवर्त्तियिऩ् पिरार्त्तऩैयिऩ्बडिये तिरुवेङ्गडमुडैयाऩ् कण्णऩागत् तऩदु कुडुम्बत्तोडु सेवैसादित्त तलम्। इत्तलत्तुप् पुष्करिणि अल्लिप्पूक्कळ् निऱैयप् पॆऱ्‌ऱदऩाल् कैरविणियॆऩ्ऱु वडमॊऴियिलुम् तिरुवल्लिक्केणि यॆऩ्ऱु तॆऩ्मॊऴियिलुम् पॆयर्बॆऱुम्। इन्दप् पुण्णिय तीर्त्तत्तिऩ् पॆयरै इत्तलत्तिऱ्‌कुप् पॆयरायिऱ्‌ऱॆऩ्ऱुणर्ग। इदु मयिलैयै अडुत्तिरुक्किऱबडियाल् “मामयिलै मावल्लिक्केणि“ ऎऩप्पट्टदु।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+In the 31^(st) pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) despised people who do not praise [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as *perumAnai EththAdha pEygAL*. The subsequent pAsurams until the previous one were corollaries of that. In this pAsuram he says “When I do not have enough time to feel for the great activities that emperumAn undertook, what is the point in despising others for their nature?” and takes efforts to sympathise with emperumAn.
+
+Let us go through the pAsuram and its meanings:
+
+*thALAl ulagam aLandha asaivE kol*  
+*vALA kidandharuLum vAy thiRavAn nILOdham*  
+*vandhalaikkum mAmayilai mAvallikkENiyAn*  
+*aindhalai vAy nAgaththaNai*
+
+****Word for Word Meanings****
+
+nIL Odham vandhu alaikkum mAmayilai mAvallikkEniyAn – one who has taken residence at the great [thiruvallikkENi](http://thiruvallikkeni.koyil.org) which is near the great thirumayilai where waves come and lap  
+aindhalai vAy nAgaththu aNai vALA kidandharuLum – lying still atop the bed of serpent which has five heads and mouths  
+vAy thiRavAn – he is not even speaking  
+thALAl ulagam aLandha asaivE kol – (is this) because of the tiredness after measuring the worlds?
+
+****vyAkyAnam****
+
+**thALAl ulagam aLandha asaivE kol** – Oh emperumAn! Are you lying down without moving or speaking because your divine form is tired, having to measure forests, tall peaks, pits, rocks etc with your divine feet, the feet which would turn red the moment [SrI mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) touches them \[in order to carry out kainkaryam to you\] as mentioned in thiruvAimozhi 9.2.10 “*vadiviNaiyillA malarmagaL maRRai nilamagaL pidikkum melladiyAi*”? (the soft divine feet which is gently stroked by SrI mahAlakshmi who has unparalleled beauty and SrI bhUmippirAtti who is also like that)?
+
+**thALAl** – it appears that you saw only the connection (between you and the [jIvAthmAs](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/), the sentient entities in materialistic realm) when you stroked them with your divine foot in order to uplift them! Did you have to physically carry out this deed (of stroking them) in order to uplift them? Were you not all alone at one point of time \[carrying all the worlds in your divine stomach\] as mentioned in the pramANam “*EkO ha vai nArAyaNa AsIth* I *na brahmA nESAna: nEmE dhyAvAprithivI* II” (only nArAyaNa was present; not brahmA; not Siva; not the lower or higher worlds) when all these entities were without a form or name, lying inside your stomach, when you decided to create the world with your *sankalpa* (divine vow) “*bahusyAm ….*” (let me multiply….)? Could you not have made another sankalpa in order to uplift these jIvAthmAs? Did you have to exert yourself by physically measuring the worlds and in the process, uplifting these jIvAthmAs?
+
+**ulagam** – did you have to make such efforts for the sake of this cruel world?
+
+**aLandha asaivE kol** – [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/), out of his deep affection for emperumAn, thinks that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), who is the lord of the indefatigable nithyasUris, has become tired on measuring the worlds. And, emperumAn has the quality of *avikAra* (does not undergo transformation) as per pramANas. This is termed as *asthAnE bhayaSanka* (misplaced fear).
+
+**vALA kidandhu aruLum vAy thirRavAn** – he is remaining motionless, not even turning from left to right…. For us, who have seen the beauty of his reclining posture, in order to enable us to get rid of our deep desire for seeing the beauty of his measuring the worlds, he is displaying the beauty of being motionless.
+
+**vAy thiRavAn** – just as sumanthra, minister of emperor dhaSaratha mentioned in SrI rAmAyaNam ayOdhyA kANdam “*ASayA yadhi vA rAma: puna: SabdhAyayEdhithi*” (I was waiting there for a long time in the hope that SrI rAma will come there and call me again…), [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is not pronouncing one word which will enslave his followers.
+
+**nILOdham vandhalaikkum mAmayilai mAvallikkENiyAn** – [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) has taken permanent residence in thiruvallikkENi, which is a part of the thirumayilai region, a place where the waves from the ocean will gently lap on the thighs of people who are lying there, putting them to sleep. The waves are doing this because ocean and shore are places which are very much pleasing to emperumAn and the waves come on their own to touch emperumAn with tiny droplets.
+
+**nILOdham** – [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) thinks that just as those who have toiled in a day come to the shore in order to get a fresh breath of air, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) has also come to the ocean-side in order to rid himself of the tiredness of having measured the world.
+
+**aindhalaivAy nAgaththaNai** – it appeared that emperumAn was lying on the soft mattress of AdhiSEshan, who, with his five heads, protects emperumAn like an umbrella from wind and sun, and praises emperumAn with his five mouths, in such a way that emperumAn could overcome the tiredness of having to walk across rough terrain and forests, while measuring the worlds.
+
+We will move on to the 36^(th) pAsuram next.
 </details>
 </details>
 
@@ -1968,6 +4978,83 @@ If devotees embrace him, he will enter their hearts too:
 
 भगवन्तन वैभववन्नु कण्णार काणुव क्षेत्रगळु कॆलवु, ऎल्लरिगू अतीतनागि, ’पर’नागि, इरुव क्षेत्रवॊन्दु. हीगिद्दरू सह अवनन्नु नम्बि भजिसुववर हृदय मध्यदल्लिये बन्दु नॆलसिरुवुदु अवन परमसौलभ्यवल्लवे\!
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**नागत्तु अणै** = तिरुवऩन्दाऴ्वाऩागिऱ पडुक्कैयिऩ् मेले  
+**कुडन्दै** = तिरुक्कुडन्दैयिलुम्  
+**वॆह्हा³** = तिरुवॆह्हा³विलुम्  
+**तिरु ऎव्वुळ्** = तिरुवॆव्वुळुरिलुम् (अप्पडिये)  
+**नागत्तु अणै** = तिरुवऩन्दाऴ्वाऩागिऱ पडुक्कैयिऩ्मेल्  
+**अरङ्गम्** = तिरुवरङ्गत्तिलुम्  
+**पेर्** = तिरुप्पेर् नगरिलुम्  
+**अऩ्बिल्** = अऩ्बिल् ऎऩ्ऩुन् दिरुप्पदियिलुम्  
+**नागत्तु अणै** = (अप्पडिये) सेषसयऩत्तिऩ् मीदु  
+**पाल् कडल्** = तिरुप्पाऱ्‌कडलिलुम्  
+**आदि नॆडुमाल्** = जगत्कारणबूऩाऩ सर्वेच्वरऩ्  
+**किडक्कुम्** = पळ्ळि कॊण्डिरुक्किऩ्ऱाऩ् (ऎदुक्काग वॆऩ्ऩिल्)  
+**अणैप्पार् करुत्तऩ् आवाऩ्** = अऩ्बरुडैय नॆञ्जिल् पुगुन्दवऩाग आवदऱ्‌काग।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+कीऴ्प्पाट्टिल् “ऐन्दलैवाय् नागत्तणै – किडन्दरुळुम्“ ऎऩ्ऱु सेषसयनम् प्रस्तुदमागैयाले इङ्ङऩे तिरुवऩन्दाऴ्वाऩ्मीदु पळ्ळिगॊण्डु सेवैसादिक्कप् पॆऱ्‌ऱ तिरुप्पदिगळुळ् सिलवऱ्‌ऱैप् पेसियनुबविक्किऱार्। अऩ्बरुडैय अन्दरङ्गत्तिले पुगुवदऱ्‌कु समयम् ऎदिर्बार्त्तुक् कॊण्डु तिव्यदेसङ्गळिले तङ्गियिरुक्किऱाऩॆऩ्बदुम् इदिल् अनुसन्दिक्कप्पडुगिऱदु। तिरुक्कुडन्दैत् तिरुवॆह्हा³, तिरुवॆव्वुळुर्, तॆऩ्दिरुवरङ्गम्, तिरुप्पेर्नगर्, अऩ्बिल्, तिरुप्पाऱ्‌कडल् आगिय एऴु तलङ्गळिल् नागत्तणैयिले किडन्दरुळ्वदु अऩ्बरुडैय ह्रुदयत्तिले पुगुरुगैक्कु अवसर प्रदीक्षैयाले यॆऩ्गै। वॆह्हा³ – कच्चित्तिरुप्पदियिल् श्रीयदोक्तगारिसन्निदि। तिरु ऎव्वुळ् – ऎम्बॆरुमाऩ् सालिहोत्र मामुऩिवऩुक्कुप् पिरत्य क्षमागि ‘वसिप्पदऱ्‌कु उरिय उळ् ऎव्वुळ्?‘ ऎऩ विऩावियदऩाल् इत्तलत्तिऱ्‌कुत् तिरुवॆव्वुळूर् ऎऩ्ऱु तिरुनाम्मायिऱ्‌ऱॆऩ्बर्। “किम्ग्रुहम्“ ऎऩ्बदु संस्क्रुदव्यवहारम्। पेर् – अप्पक्कुडत्ताऩ् सन्निदि। अडिदोऱुम् ‘नागत्तणै‘ ऎऩ्ऱदु पोक्यदासिसयम् तोऱ्‌ऱ। अणैप्पार् करुत्तऩावाऩ् – “***“ ऎऩ्ऱु कीदैयिऱ्‌ सॊल्लुगिऱबडिये ऎप्पोदुम् ऎम्बॆरुमाऩोडु अणैन्देयिरुक्कवेणु मॆऩ्ऱु आसैयुडैयार् ‘अणैप्पार्‘ ऎऩ्प्पडुवर्, अवर्गळुडैय, करुत्तऩ् – करुत्तिले (तिरुवुळ्ळत्तिल) पॊरुन्दिऩवाऩाग, आवाऩ् – आवदऱ्‌काग ऎऩ्ऱबडि। ऎम्बॆरुमाऩुक्कु, परमबदम् तिरुप्पाऱ्‌कडल् कोयिल् तिरुमलै पॆरुमाळ्गोयिल् मुदलाऩ उगन्दरुळिऩ विडङ्गळिल् इरुप्पत्तिऱ्‌काट्टिलुम् मॆय्यडियारुडैय ह्रुदयगमलत्तिले वाऴ्वदे परमोत्तेच्यमॆऩ्ऱुम्, समयम्बार्त्तु अऩ्बरुडैय नॆञ्जिले वन्दु सेर्वदऱ्‌कागवे मऱ्‌ऱ विडङ्गळिल् ऎम्बॆरुमाऩ् तङ्गुगिऱाऩ् ऎऩ्ऱुम्, आगवे तिव्यदेसङ्गळिल् वासम् उबायमाय् पक्तरुडैय ह्रुदयत्तिल्वासमे पुरुषार्त्ऩुक्कु तिव्यदेसवासत्तिल् आदरम् मट्टमाय्विडु मॆऩ्ऱुम् श्रीवसनबूसणत्तिल् पिळ्ळैयुलगासिरियर् परमरसमाग अरुळिच् चॆय्ददॆल्लाम् इप्पासुरत्तैयुम् मूलमागक् कॊण्डदागुम्। “कल्लुङ्गऩैगडलुम् वैगुन्दवाऩाडुम्, पुल्लॆऩ्ऱॊऴिन्दऩगॊल् एबावम्! – वॆल्ल, नॆडियाऩ् निऱङ्गरियाऩ् उळ्बुगुन्दु नीङ्गाऩ्, अडियेऩदुळ्ळत्तगम्“ ऎऩ्ऱु नम्माऴ्वार् पॆरिय तिरुवन्दादियिल् अरुळिच्चॆय्द पासुरमुम् इङ्गु स्मरिक्कत्तगुम्।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) wonders whether it was in only one place where he had reclined. The reasons for reclining in many places were due to the tiredness of measuring the worlds and for entering the minds of devotees who have a desire for [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+
+Let us go through the pAsuram and its meanings:
+
+*nAgaththaNaik kudandhai vehkAth thiruvevvuL*  
+*nAgaththaNai arangam pEranbil nAgath*  
+*thaNaip pARkadal kidakkum Adhi nedumAl*  
+*aNaippAr karuththan AvAn*
+
+****Word for Word Meanings****
+
+nAgaththu aNai – on top of the mattress of thiruvananthAzhwAn (AdhiSEshan)  
+kudandhai – at thirukkudandhai (present day kumbakONam)  
+vehkA – at thiruvekka (in kAnchIpuram)  
+thiru evvuL – at thiruvevvuLUr (present day thiruvaLLUr)
+
+(in the same way)  
+nAgaththaNai – on top of the mattress of thiruvananthAzhwAn  
+arangam – at thiruvarangam (SrIrangam)  
+pEr – at thiruppEr (dhivyadhEsam kOviladi, near thiruchchi)  
+anbil – at thiruvanbil (near thiruchchi)
+
+(in the same way)  
+nAgaththu aNai – atop AdhiSEshan  
+pARkadal – at thiruppARkadal (milky ocean)  
+Adhi nedumAl – sarvESvaran (lord of all) who is the cause for the worlds  
+kidakkum – is reclining
+
+(for what purpose?)  
+aNaippAr karuththan AvAn – in order to enter the hearts of followers
+
+****vyAkyAnam****
+
+**nAgaththaNaik kudandhai …… nAgaththaNaip pARkadal kidakkum** – sarvESvaran is reclining in the dhivyadhEsams of thirukkudandhai, [thiruvehkA](http://thiruvekka.koyil.org), thiruvevvuLUr, thiruvarangam, thiruppEr, thiruvanbil and thiruppARkadal, at close proximity to his followers.
+
+**aNaippAr karuththanAvAn kidakkum** – he is reclining in all these divine abodes in order to enter the hearts of those followers who say “we will embrace you in our hearts” instead of saying “we will not allow you to enter our hearts”.
+
+What is the reason for his waiting to enter the hearts of his followers at the appropriate time?
+
+**AdhinedumAl** – [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says that it is because he is like a mother to all creations.
+
+**Adhi** – he is the cause for the universe, just like a mother is the cause for a child. At one point of time (during deluge) he had sustained all the creations in his stomach and protected them.
+
+**nedumAl** – he has deep affection, just like a mother.
+
+We will take up the 37^(th) pAsuram next.
+</details>
 </details>
 
 ## ३७ वानलवु तीवळि
@@ -2017,6 +5104,94 @@ all flourish through the wish and grace of Thirumāl:
 <details><summary>गरणि-विस्तारः - DP_२४१८ - ३६</summary>
 
 आळ्वाररु हेळुत्तारॆ- पञ्चभूतगळू, कुलपर्वतगळू महाकडलुगळू, सूर्यचन्द्ररू, मेघगळु, चेतनाचेतनवस्तुगळू, ऎण्टु दिक्कुगळू, विविध आवरणगळु, इवुगळन्नॆल्ला कूडिकॊण्डिरुव ब्रह्माण्डवू – इवॆल्लवू सर्वेश्वरनाद भगवन्तन सङ्कल्पवे.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**वाऩ्** = आगासमुम्  
+**ती** = अक्नियुम्  
+**उलवु वळि** = उलावुगिऩ्ऱ वायुवुम्  
+**मा कडल्** = पॆरिय कडलुम्  
+**मा पॊरुप्पु** = पॆरिय कुलबर्वदङ्गळुम्  
+**उलवु** = तिरिगिऩ्ऱ  
+**वॆम् कदिर्दाऩुम्** = उष्णगिरणऩाऩ सूर्यऩुम्  
+**तण्मदियुम्** = कुळिर्न्द सन्दिरऩुम्  
+**मेल् निलवु** = मेले निलावुगिऩ्ऱ  
+**कॊण्डल्** = मेगङ्गळुम्  
+**पॆयरुम्** = सेदनवर्क्कमुम्  
+**तिसै ऎट्टुम्** = ऎट्टुत् तिसैगळुम्  
+**सूऴ्च्चियुम्** = आवरणङ्गळुम्  
+**अण्डम्** = आगिय इवैयॆल्लावऱ्‌ऱोडुङ् गूडिऩ अण्डमुम्  
+**तिरुमाल्** = सर्वेच्वरऩुडैय  
+**अगैप्पु** = सङ्गल्बत्तिऩालायदु।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+पञ्जबूदङ्गळुम्, सन्द्रसूर्यर्गळुम्, मेगमण्डलङ्गळुम्, जीवरासियुम्, ऎण्डिसैगळुम्, आवरणङ्गळुम् अण्डमुमॆल्लाम् ऎम्बॆरुमाऩुडैय विबूदिगळ् ऎऩ्ऱायिऱ्‌ऱु। मुदलडियिल्, वाऩ् ऎऩ्ऱु आगासमुम्, ती ऎऩ्ऱु तेजस्सुम्, वळि ऎऩ्ऱु वायुवुम्, कडल् ऎऩ्ऱदऩाले जलदत्तुवमुम्, पॊरुप्पु ऎऩ्ऱदऩाले पूमिदत्तुवमुम् आगप् पञ्जबूदङ्गळ् पगरप्पट्टऩ। मूऩ्ऱामडियिल् “कॊण्डल् पॆयरुम्“ ऎऩ्ऱदै ऒरु सॊऱ्‌ सॆऱिवागक्कॊण्डु ‘मेगमॆऩ्ऱु पॆयर् पॆऱ्‌ऱवैयुम्‘ ऎऩ्ऱु मुरैप्पर्। अगैप्पावदु ऎऴुच्चि, तिरुवुळ्ळत्तिल् ऎऴुच्चि (मुयऱ्‌सि) यागिय सङ्गल्बत्तैच् चॊऩ्ऩवाऱु।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) was asked whether [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is the causative entity for all. This pAsuram is his response.
+
+Let us go through the pAsuram and its meanings:
+
+*vAnulavau thIvaLi mAkadal mAporuppu*  
+*thAnulavu vengadhirum thaNmadhiyum mEnilavu*  
+*koNdal peyarum dhisaiyettum sUzhchchiyum*  
+*aNdandhirumAl agaippu*
+
+****Word for Word Meanings****
+
+vAn – sky  
+ulavu – moving  
+thI – fire  
+(ulkavu) vaLi – moving wind  
+mA kadal – huge ocean  
+mA poruppu – huge mountains sustaining earth  
+ulavu – roaming  
+vem kadhir thAnum – sUrya with hot rays  
+thaN madhiyum – chandhra who is cool  
+mEl nilavu – moving above  
+koNdal – clouds  
+peyarum – chEthana (sentient) entities  
+dhisai ettum – eight directions  
+sUzhchchiyum – layers of various materials which surround  
+aNdam – universe which comprises all these  
+thirumAL – emperumA’s  
+agaippu – formed due to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)’s *sankalpa* (vow)
+
+****vyAkyAnam****
+
+**vAn** – sky (here it refers to ether)
+
+**ulavu thI vaLi mAkadal** – the entities which keep moving constantly, namely fire, wind and water. The word *kadal* (ocean) is indicative of the entire water entity (water in various forms such as ocean, river, stream, lake etc)
+
+**mA poruppu** – the huge mountains which sustain earth. This refers to the entity of earth \[thus, [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) has mentioned about the five elements of ether, air, fire, water and earth\].
+
+**thAnulavu vengdhirum thaNmadhiyum** – sUrya (sun) and chandhra (moon) who keep moving around. u*lavu* – moving. Just as it is mentioned in thaiththirIya upanishath Anandhavalli “*bhIshOdhEthi sUrya:*”, sun (and moon) would rise and set at appropriate times out of fear for [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+
+**mEl nilavu koNdal** – clouds which keep moving above, in the sky.
+
+**peyarum** – *chEthana varga* (sentient entities)
+
+**koNdal peyarum** – could also be construed as that which is called by the name of cloud.
+
+**dhisai ettum** – the eight directions as mentioned in rig vEdha “*dhiSascha nArAyaNa…*” (nArAyaNa is also the eight directions…)
+
+**sUzhchchiyum** – the seven *AvaraNas* (fortified layers) surrounding universe
+
+**aNdam** – the universe made up of all these
+
+**thirumAL agaippu** – these are controlled by the thoughts rising in [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)’s divine mind. Since [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) has used the term *thirumAL agaippu* it is implied that the purpose of creation carried out by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is for the happiness of [pirAtti (SrI mahAlakshmi)](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) and that in this activity of creation, pirAtti has a role to play, even if it is not primary.
+
+We will take up the 38^(th) pAsuram next.
 </details>
 </details>
 
@@ -2075,6 +5250,81 @@ who create troubles or do bad deeds:
 
 आळ्वाररु हेळुत्तारॆ- सर्वेश्वरनाद भगवन्तनन्नु नेरवागि पूजिसदॆ अन्यदेवतॆगळन्नाश्रयिसि भजिसुववर विषयदल्लू भगवन्तनु कृपॆगॊळ्ळुत्तानॆ. आया दैवदमूलकवे अवर अभीष्टगळन्नु नॆरवेरिसुत्तानॆ. अष्टु करुणाळु स्वामि. भगवन्तनिगॆ अर्पिसदयाव कार्यवादरू, भगवन्तनु एनादरू उपेक्षिसिदनॆन्द्रॆ, व्यर्थवॆ आगि होगुवुदु.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**अगैप्पु इल् मणिसरै** = उज्जीविक्कमाट्टाद मऩिसर्गळै  
+**आऱु समयम्** = (नीसङ्गळाऩ) आऱु मदङ्गळिल्  
+**पुगैत्ताऩ्** = पुगुम्बडि सॆय्दवऩुम्  
+**पॊरु कडल् नीर् वण्णऩ्** = अलैयॆऱिगिऩ्ऱ कडल् नीर् पोऩ्ऱ तिरुनिऱत्तै युडैयवऩुमाऩ सर्वेच्वरऩ्  
+**उगैक्कुम् एल्** = उदासीनऩा यिरुन्दु विडुम् पक्षत्तिल्  
+**अप्पोदु** = अप्पोदे  
+**ऎत् तेवर् वालाट्टुम्** = ऎन्द तेवर्गळुडैयवुम् अहङ्गारमुम्  
+**ऎव्वाऱु सॆय्गैयुम्** = ऎव्विदमाऩ (यज्ञम् मुदलिय) कारियङ्गळुम्  
+**अऴैप्पु** = (तेवदैगळिऩ्) आह्वानमुम्  
+**ऒऴियुम्** = ऒऴिन्दु पोय्विडुम्
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+तिरुवाय्मॊऴियिल् (१-१-५) “अवरवर् तमदम तऱि वऱि वगै वगै, अवरवरिऱैय रॆऩवडियवर्गळड, अवरवरिऱैयवर् कुऱैविलरिऱैयवर्, अवरवर् विदिवऴियडैय निऩ्ऱऩरे“ ऎऩ्ऱ पासुरत्तिऩ् पॊरुळैत् तॆरिन्दुगॊण्डबिऩ् इप्पाट्टिऩ् पॊरुळ् नऩ्गु नॆञ्जिऱ्‌पदियुम्। अप्पासुरत्तिऩ् करुत्तावदु – पलवगैप् पयऩ्गळै विरुम्बुगिऩ्ऱ उलगत्तवर्गळ् तङ्गळ् तङ्गळ् रुसिक्कुत् तक्कबडि पिरमऩ् सिवऩ् इन्दिरऩ् ऎऩ्ऱुळ्ळ पलबल तॆय्वङ्गळै आच्रयिक्किऩ्ऱऩर्, अत्तॆय्वङ्गळ् इवर्गळ् विरुम्बिय पलऩ्गळैक् कॊडुक्कक् कुऱैयिल्लै, एऩॆऩ्ऱाल्, सर्वेच्वरऩाऩ श्रीमन्नारायणऩ् अत्तॆय्वङ्गळुक्कु अन्दर्यामियायिरुप्पदऩाले अन्द माहत्मियत्तिऩाल् अत्तॆय्वङ्गळ् पलऩ्गॊडुक्कुम् सक्तियुडैयऩवाग आय्विडुगिऩ्ऱऩ। ऎऩ्गै। आगवे ऎम्बॆरुमाऩुडैय आवेसत्तिऩाल् ताऩ् सामान्य तॆय्वङ्गळॆल्लाम् तङ्गळैप् पऱ्‌ऱिऩ अबेक्षगर्गळुक्कु अन्दन्द प्रयोजऩङ्गळै यळिक्किऩ्ऱऩ वॆऩ्ऱदायिऱ्‌ऱु। ऒरु अर्त्तत्तै अन्वयमुगत्ताल् सॊल्लुवदॆऩ्ऱुम् व्यदिरेगमुगत्ताल् सॊल्लुवदॆऩ्ऱुम् इरण्डु पडिगळुण्डु। ‘अरसऩ् कॊडुत्ताल् नाम् उण्णलाम्‘ ऎऩ्ऱाऱ्‌पोले सॊल्लुवदु अन्वय मुगत्ताल् सॊल्लुवदाम्, ‘असऩ् कॊडाविडिल् नाम् उण्णमुडियादु‘ ऎऩ्ऱाऱ्‌पोले सॊल्लुवदु वयदिरेग मुगत्ताऱ्‌ सॊल्लुवदाम्। कीऴॆडुत्तुक्काट्टिय तिरुवाय्मॊऴिप् पासुरत्तिऱ्‌ सॊऩ्ऩ कट्टळै अन्वयमुगमागुम्। इप्पाट्टिऱ्‌ सॊल्लुगिऱ कट्टळै व्यदिरेगमुगमागुम्। ऎम्बॆरुमाऩुडैय आवेसत्तिऩाल्दाऩ् तेवदान्दरङ्गळ् पलऩळिक्किऩ्ऱऩ। ऎऩ्ऱु तिरुवाय्मॊऴिप् पासुरत्तिऱ्‌सॊल्लिऱ्‌ऱु, ऎम्बॆरुमाऩ् आवेसियाविडिल् ऒरु तॆय्वमुम् ऒरु पलऩैयुम् अळिक्कवल्लदागमाट्टादु ऎऩ्गिऱदु इप्पाट्टिल्। इप्पाट्टिऱ्‌कु प्रदानप्रमेयम् पिऩ्ऩडिगळे, मुऩ्ऩडिगळ् विसेषणमात्रम्। ऎम्बॆरुमाऩ् ऎप्पडिप्पट्टवऩॆऩ्ऱाल्, अगैप्पिल् मऩिसरै आऱुसमयम् पुगैत्ताऩ् – आऱुसमयङ्गळावऩ – साक्यर् उलूक्यर् अक्षबादर् क्षबणर् कबिलर् पदञ्जलि ऎऩ्ऩुम् अऱुवराल् पिरवर्त्तिप्पिक्कप्पट्ट मदङ्गळ्। इवै अवैदिगङ्ग ळॆऩप्पडुम्। उज्जीविक्कमाट्टाद मऩिसर्गळै इन्द पाह्य कुत्रुष्टि मदङ्गळिल् पुगुवित्ताऩाम् ऎम्बॆरुमाऩ्। इव्विडत्तिल् “पोऱ्‌ऱिमऱ्‌ऱोर् तॆय्वम् पेणप् पुऱत्तिट्टुमैयिऩ्ऩे, तेऱ्‌ऱिवैत्तदु ऎल्लीरुम् वीडु पॆऱ्‌ऱालुलगिल्लै यॆऩ्ऱे“ (४-१०-६) ऎऩ्ऱ तिरुवाय्मॊऴिप् पासुरत्तिऩ् पॊरुळ् अनुसन्दिक्कत्तगुम्। उगैक्कुमेल् – उगैत्तलावदु उबेक्षित्तल्, तेवदान्दरङ्गळिडत्तिल् ताऩ् आवसियाद पक्षत्तिल् ऎऩ्ऱबडि। ऎत्तेवर् वालट्टुम् – पिरमऩ् उलगङ्गळैप् पडैत्ताऩॆऩ्ऱुम्, सिवऩ् तिरिबुरडिमरित्ताऩॆऩ्ऱुम्, इन्दिरऩ् व्रुत्रासुरवदम् पण्णिऩाऩॆऩ्ऱुम् इप्पडि पल तॆय्वङ्गळैक् कुऱित्तुप् पेसुवमॆल्लाम् तॆरियुमे, ऎम्बॆरुमाऩ् अनुप्र वेसित्तिराविडिल् ऒरु तॆय्वमावदु ऒरु कारियमावदु सॆय्दिरुक्कमुडियुमो? ऎऩ्ऱवाऱु। ‘वालाट्टुम्‘ ऎऩ्ऱदु उलग वऴुक्कच्चॊल्लिऩ् अनुगारम् अहङ्गारप्पडुगिऱवऩे ‘वालाट्टुगिऱाऩ्‘ ऎऩ्बदु वऴक्कम्। ऎव्वाऱु सॆय्गैयुम् – अन्दणर्गळ् यज्ञयागङ्गळै अनुष्टित्तु “इन्ग्रायस्वाहा सोमायस्वाहा“ ऎऩ्ऱिप्पडि सॊल्लि हविस्सै यळिप्पदॆल्लाम् अन्दर्यामित्वेन ऎम्बॆरुमाऩै उत्तेसित्तेयऩ्ऱो, अन्द इन्दिरऩ् मुदलिय तॆय्वङ्गळिल् ऎम्बॆरुमाऩ् उळ्ळुऱैगिऩ्ऱिलऩायिऩ् अत्तॆय्वङ्गळै नोक्कि ‘स्वाहा स्वाहा‘ ऎऩ्ऱु सॊल्लि सॆय्वदु ऒऩ्ऱुमिल्लैयागुम् ऎऩ्गै। अऴैप्पु-“इन्द्रागच्च॥॥मेदादिदे” ऎऩ्ऱुम् ‘प्रम्हाण॥।आवाहयामि’ ऎऩ्ऱुम् सॊल्लुगिऱबडिये तेवदान्दरङ्गळै यऴैप्पदुम् ओय्न्दुविडुमॆऩ्गै।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) was asked “You say that it is only because everything is dependent on [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)’s *sankalpa* (vow of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)) that he is the causative factor for all. But in vEdhas prevalent in samsAram, it is very well known that brahmA is the creator, rudhra is the destroyer and various other deities are carrying out very important tasks. Will they not be causative entities?” to which he says in this pAsuram “if emperumAn is not their *antharyAmi* (indwelling soul) all their greatness will disappear without a trace”. Let us go through the pAsuram and its meanings:
+
+*agaippil manisarai ARu samayam*  
+*pugaiththAn porukadal neervaNNan ugaikkumEl*  
+*eththEvar vAlAttum evvARu seygaiyum*  
+*appOdhu ozhiyum azhaippu*
+
+****Word for Word Meanings****
+
+porukadalneer vaNNan – [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who has the complexion of ocean water with waves lapping  
+agaippu il manisarai – people who do not have distinction of being knowledgeable  
+ARu samayam – in the (lowly) six philosophies  
+pugaiththAn – made them get caught  
+ugaikkum El – if he remains indifferent (towards them)  
+appOdhu – at that time itself  
+eththEvar vAlAttum – the ego of whichever deity  
+evvARu seygaiyum – the various deeds carried out towards them as worship (such as rituals etc)  
+azhaippu – the invocations of these deities (in such rituals)  
+ozhiyum – will disappear
+
+****vyAkyAnam****
+
+**agaippil manisarai** – jIvAthmAs (sentient entities) like you, with low level of knowledge, who do not understand how much ever is instructed. *agaippu **–*** rising; greatness in knowledge.
+
+**agaippil manisarai** – jIvAthmAs who have no distinction about their knowledge – those who do not have any high level of intelligence about them.
+
+**ARu samayam pugaiththAn** – [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) ensured that they were trapped in the six different philosophies. *ARu samayam* – *bhaudhdha, naiyAyika, vaiSEshika, jaina, sAnkya, yOga* philosophies established by *sAkya, ulUkya, akshapAdha, kshapaNa, kapila* and *pathanjali* respectively. Instead of *naiyAyika* and *yOga* philosophies, *chArvAka* and *pAsupatha* philosophies are included by some.
+
+**pugaiththAn** – just as hunters, in forests, while trying to get animals which have hidden themselves in dense bushes, will set fire to trash so that the frightened animals will come out of bush and be caught by the hunters, emperumAn sets up the smokescreen of other philosophies and traps jIvAthmAs in samsAram.
+
+**agaippil pugaiththAn** – For those caught in smoke, will the path be visible? [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says that it is because of this reason that samsAris are still holding on to other deities despite being told repeatedly about [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+
+**porukadal neervaNNan ugaikkumEl** – if emperumAn, who has a complexion which will comfort the eyes of those who see him, turns out to be indifferent… it is well nigh impossible for someone who, like the ocean, keeps giving away whatever is asked for by the needy. However, if water were to turn into fire; if emperumAn becomes indifferent…
+
+**eththEvar vAlAttum ozhiyum** – the vanity of all those dhEvas (celestial entities) who roam around with the pride of a group of monkeys will disappear. Dogs wag their tail (vAlAttum) when they feel proud about themselves; thus, the term wagging the tail implies pride. Don’t these dhEvathas also feel proud saying *ISvarOham* (I am ISvaran, the controller of everyone else)?
+
+**evvARu azhaippuchcheygaiyum ozhiyum** – the invitations extended to these deities when a ritual is performed, such as *indhramAvahayAmi, sOmamAvahayAmi* (I invoke the presence of indhra, I invoke the presence of sOma) etc and the offerings made to them such as *indhrAyasvAhA, varunAyasvAhA* etc will disappear. Alternatively…
+
+**evvARu seygaiyum ozhiyum** – the rituals which the jIvAthmAs carry out to worship these dhEvathAs will themselves disappear.
+
+**azhaippu ozhiyum** – The invitations extended to the dhEvas during rituals to partake the offerings made with the words *svAhA* will disappear.
+
+**eththEvar vAlAttum evvARu seygaiyum azhaippum ozhiyum** – the pride of these dhEvathAs, the activities indulged in by these dhEvathAs such as *thripuradhahanam* (burning of the three towns) etc and the invitations extended to them by jIvAthmAs in their rituals will disappear.
+
+**appOdhu ozhiyum** – instead of waiting for some time, all these will disappear the moment [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) becomes indifferent to these deities.
+
+We will take up the 39^(th) pAsuram next.
+</details>
 </details>
 
 ## ३९ अऴैप्पन् तिरुवेङ्गडत्तानैक्काण
@@ -2126,6 +5376,79 @@ I wish to see him and make a divine kuḍal to get his love:”
 <details><summary>गरणि-विस्तारः - DP_२४२० - ३८</summary>
 
 आळ्वाररु हेळुत्तारॆ- ननगॆ तिरुमलॆय स्वामियन्नु काणबेकॆन्दु बहळ आशॆ. कूगि करॆयुवुदरिन्द अदन्नु तोर्पडिसुत्तेनॆ. आ बॆट्टद स्वामियॊडनॆ अलमेल मङ्गैदेविय \(लक्ष्मीदेविय\) कूडिकॆयु नडॆयलेबेकॆम्बुदु ननगॆ आशॆ. अदु नॆरवेरलेबेकॆन्दु निश्चयिसुत्तेनॆ. तिरुमलैबॆट्टद सॊबगन्नु हेळतीरदु. हॆच्चु मळॆय दॆशॆयिन्द दॊड्डदॊड्ड बॆट्टद झरिगळु वेगवागि हरियुत्ता, रत्नगळन्नु तळ्ळिकॊण्डु कॆळक्कॆ बीळुत्तवॆ \(इळियुत्तवॆ\). आ रत्नगळ हॊळपन्नु कण्डु, बॆङ्कियॆन्दु भ्रमिसि, आनॆगळु हॆदरि ओडुत्तदॆ- बॆट्टद हावुगळु अञ्जि अवितुकॊळ्ळुत्तवॆ.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**तिरुवेङ्गडत्ताऩै** = तिरुवेङ्गडमुडैयाऩै  
+**काण** = कण्णाल् सेविक्क  
+**अऴैप्पऩ्** = वाय्विट्टुक् कूप्पिडा निऩ्ऱेऩ्;  
+**मऴै** = मऴैबोल् सॊरिगिऩ्ऱ  
+**पेर् अरुवि** = पॆरिय अरुविगळाऩवै  
+**मणि** = अङ्गुमिङ्गुङ् गिडक्किऱ) रत्ऩङ्गळै  
+**वरऩ्ऱि वन्दु इऴिय** = तिरट्टिक्कॊण्डु वन्दु इऴिय (अन्द रत्ऩङ्गळिऩ् ऒळियैक्कण्डु अक्निज्वालैगळाग प्रमित्तु)  
+**याऩै** = याऩैगळाऩवै  
+**वॆरुवि** = पयप्पट्टु निऱ्‌कवुम्  
+**अरवु** = मलैप् पाम्बुगळाऩवै  
+**ऒडुङ्गुम्** = (अन्द रत्ऩङ्गळै मिऩ्ऩलाग मयङ्गि) पुऱ्‌ऱिले सॆऩ्ऱु मऱैयवुम् पॆऱ्‌ऱ  
+**वॆऱ्‌पु** = तिरुमलैयै  
+**कूड** = सॆऩ्ऱु कूडवेणुमॆऩ्ऱु  
+**तिरुक्कूडल् इऴैप्पऩ्** = कूडलिऴैक्किऩ्ऱेऩ्
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+उलगत्तवर्गळ् ऎक्केडु कॆडिऩुम् कॆडुग, ऎऩ्ऩुडैय पोऴुदुबोक्कु नल्लदागवे यिरुक्कप्पॆऱ्‌ऱेऩ् ऎऩ्गिऱार्। तिरुवेङ्गडमुडैयाऩै सेविक्कप्पॆऱ वेणुमॆऩ्ऱुम् तिरुमलैयिले नित्यवासम् पण्णप्पॆऱ वेणुमॆऩ्ऱुम् इदुवे ऎऩक्कु आवलायिरुक्किऩ्ऱ तॆऩ्गिऱार्। इऴैप्पऩ् तिरुक्कूडल् – कूडलिऴैत्तलावदु – वट्टमागक् कोडुगीऱि अदऱ्‌कुळ्ळे सुऴिसुऴियागच् चुऱ्‌ऱुम् सुऴित्तु इरण्डिरण्डु सुऴियागक् कूट्टिप् पार्क्कुम्बोदु इरट्टैक्कणक्काग मुडिवुबॆऱ्‌ऱाल् कूडुगै, ऒऱ्‌ऱैक्कणक्काग मुडिवुबॆऱ्‌ऱाल् कूडामै ऎऩ्ऱु ऒरु सङ्गेदम् एऱ्‌पडुत्तिक्कॊण्डु कुऱिबार्क्कैयाम्। सगुऩम्बार्क्कुम् वगैयिल् इह्दु ऒरुवगै, इदु कूडल्, कूडलिऴैत्तल्, कूडल्वळैत्तल्, कूडऱ्‌कुऱि इत्यादि नामङ्गळाल् वऴङ्गप्पॆऱुमॆऩ्ब। नाच्चियार् तिरुमॊऴियिल् नाऩ्गान्दिरुमॊऴियिल् (तॆळ्ळियार् पलर्) आण्डाळऩुट्टित्तदामिदु। पगवत् सम्च्लेषत्तिले आवलुळ्ळबडियैक्कूऱुम् मुऱैगळिले इदुवॊरुमुऱै ऎऩ्ऩुमिव्वळवे उणरत्तक्कदु। कूडलिऴैत्तल् पॆण्डिर्क्के उरियदॆऩ्ऱुम्, इङ्गु “इऴैप्पऩ् तिरुक्कूडल्“ ऎऩ्ऱु आऴ्वाररुळिच्चॆय्ददु नायगी समादियिल् ऎऩ्ऱुम् अऴगिय मणवाळच्चीयर् अरुळिच्चॆय्वर्। पिऩ्ऩडिगट्कु इरण्डुवगैयागक् करुत्तुरैक्कलाम्, मलैयरुविगळिल् मणिगळ् पळबळवॆऩ्ऱु ज्वलित्तुक्कॊण्डु उडऩ् विऴुगिऩ्ऱवऩवाम्, अवऱ्‌ऱै याऩैगळ् कण्डु ‘इवै कॊळ्ळिवट्टम्‘ ऎऩ्ऱु प्रमित्तु अञ्जिच्चिदऱुगिऩ्ऱऩवाम्। पाम्बुगळोवॆऩ्ऩिल्, अन्द रत्ऩङ्गळै मिऩ्ऩलाग प्रमित्तु अञ्जिप् पुऱ्‌ऱिलेसॆऩ्ऱु ऒडुङ्गुगिऩ्ऱऩवाम्, आग इप्पडि अस्ताने पयसङ्गै पण्णुदऱ्‌कु इडमाऩ तिरुमलैयैक्कूडक् कूडलिऴैप्पऩ् ऎऩ्गै। अऩ्ऱिये, अरुविगळिल् विऴुन्द रत्ऩङ्गळैक्कण्ड याऩैगळ् “इवै कॊळ्ळिवट्टम्“ ऎऩ्ऱु प्रमित्तु ऒडप्पुक्कवाऱे मलैप्पाम्बिऩ् वायिले विऴुम्बडियायिऩ ऎऩ्ऩवुमाम्। सिल मलैप्पाम्बुगळ् याऩैयैप्पार्त्तु अञ्जि नडुङ्गि ओडिप् पोय्विडुमॆऩ्ऱुम्, पल मलैप्पाम्बुगळ् याऩैयै अणुगि विऴुङ्गिविडुमॆऩ्ऱुम् तमिऴ्नूल्गळाल् तॆरिगिऩ्ऱदु। “तिरैयऩ्बाट्टु“ ऎऩ्ऱ  ओर् पऴैयनूलिल् – “कडुङ्गण्याऩै नॆडुङ्गै सेर्त्ति, तिडङ्गॊण्डऱैदल् तिण्णमॆऩ्ऱञ्जिप्, पडङ्गॊळ् पाम्बुम् विडागम्बुगूउम्, तडङ्गॊळ् उच्चित्ताऴ्वरै यडुक्कत्तु“ ऎऩ्ऱदऩाव् मलैप्पाम्बु याऩैयैक्कण्डु अञ्जि यॊळिक्कुमॆऩ्बदु तॆरिगिऩ्ऱदु। “ञाल्वाय्क्कळिऱु पान्दट्पट्टॆऩत्, तुञ्जात्तुयरत्तञ्जुबिडिप्पूसल्, नॆडुवरै विडरगत्तियम्बुम्, कडुमाऩ् पुल्लिय काडिऱन्दोरे“ ऎऩ्ऱु सङ्ग नूल्गळुळ् ऒऩ्ऱाऩ नऱ्‌ऱिणैयिलुम्, “परियगळिऱ्‌ऱै अरवुविऴुङ्गि मऴुङ्ग विरुळ्गूर्न्द, करियमिडऱ्‌ऱर् सॆय्यमेऩिक् कयिलैमलैयारे“ ऎऩ्ऱु तेवारत्तिलुम्, “इडिगॊळ् वेऴत्तै ऎयिऱ्‌ऱॊडु मॆडुत्तुडऩ् विऴुङ्गुम्, कडियमासुणङ् गऱ्‌ऱऱिन्दवरॆऩ वडङ्गिच् चडैगॊळ् सॆऩ्ऩियर् ताऴ्विलर् तामिदित्तेऱ्‌प,- पडिगडामॆऩत्ताऴ्वरै किडप्पऩबाराय्“ ऎऩ्ऱु कम्बरामायणत्तिलुम् उळ्ळ पाट्टुक्कळाल् मलैप्पाम्बु याऩैयै विऴुङ्गुमॆऩ्बदु तॆरिगिऩ्ऱदु। अञ्जियोसित्तल् सिऱुबाऩ्मैयुम्, विऴुङ्गुदल् पॆरुम्बाऩ्मैयुमो यिरुक्कुमॆऩ्ब। याऩै वॆरुववुम्, अरवु ऒडुङ्गवुम् पॆऱ्‌ऱ मलै, ऎऩ्बदु मुदल् योजऩै पदवुरै, याऩैयाऩदु वॆरुवि अरविऩ् यिले ऒडुङ्गप्पॆऱ्‌ऱ मलै ऎऩ्प्तु इरण्डावदु योजऩैयिऩ् पदवुरै। मूऩ्ऱामडियिल् “वरण्डि” “वरऩ्ऱि” ऎऩ्बऩ पाडबेदङ्गळ्।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) steps back from *parOpadhESam* (instructing others) and starts enjoying thiruvEngadamalai (thirumalai dhivya dhESam) and the [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who has taken residence there, in several pAsurams starting from this. For this AzhwAr,alternating between *parOpadhESam* and *svAnubhavam* (enjoying the experience of emperumAn) is a regular feature.
+
+Let us go through the pAsuram and its meanings:
+
+*azhaippan thiruvEngadaththAnaik kANa*  
+*izhaippan thirukkUdal kUda mazhaippEr*  
+*aruvi maNivaranRi vandhizhiya yAnai*  
+*veruvi aravondungum veRpu*
+
+****Word for Word Meanings****
+
+thiruvEngadaththAnai – thiruvEngadamudaiyAn ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)) who resides in thiruvEngadam  
+kANa – to worship him with my eyes  
+azhaippan – I call out  
+mazhai – during rainy season  
+pEr aruvi – the huge streams  
+maNi – gemstones (which are scattered at various places)  
+varanRi vandhu izhiya – gathering them and falling
+
+(mistaking the splendour of those gemstones for fire)  
+yAnai – elephant  
+veruvi – standing in fear  
+aravu – python  
+odungum – (mistaking those gemstones for lightning) will hide inside anthills  
+veRpu – the divine hills of thirumalai  
+kUda – to join such hills  
+thirukkUdal kUda izhaippan – I will call out in a special way
+
+****vyAkyAnam****
+
+**azhaippan thiruvEngadaththAnai** – I will call out to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) at thiruvEngadam. When asked whether he is calling out to emperumAn in order to desire money, grains, sire etc similar to the samsAris or to desire mOksham (SrIvaikuNtam) similar to wise and knowledgeable people, [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says …
+
+**kANa** – it is for neither. I just want to see him and enjoy him. Just as it is said in the old saying \[nAchchiyAr thirumozhi\] “*gOvindhaRkOr* *kuRREval immaippiRavi seyyAmE inippOych cheyyum thavandhAnen* ” (what is the purpose in carrying out penance instead of carrying out kainkaryam to gOvindha (one of the names for [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) at thiruvEngadam) in this birth, right now?) when I am deeply desirous of seeing him now, where is the question of seeing him in SrIvaikuNtam at some other point of time? When I am not interested even in SrIvaikuNtam, the question of desiring wealth (*aiSvaryam*) does not arise at all!
+
+**izhaippan thirukkUdal kUda** – I will call out to emperumAn to be with him. The word *thirukkUdal* has a special significance. In olden days, in order to guess (similar to foretelling future) whether what one wishes to attain will fructify or not, people will draw a circle and keep drawing concentric circles within the first circle. If the count of circles so drawn is an even number, then it is a positive sign (that their wish will be fulfilled) while if the count is an odd number, then it is a negative sign. This has been referred to by ANdAL too, in nAchchiyAr thirumozhi 4^(th) decad.
+
+For desiring what, is [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) calling out ? He says in the subsequent lines that it is to be with thiruvEngadamalai.
+
+**maNippEraruvi mazhi varanRi vandhizhiya yAnai veruvi aravodungum veRpu kUdath thirukkudal izhaippan** – during monsoon, the huge streams will bring forth gemstones from various places to thirumalai. Seeing those gemstones, the elephants will mistake them for fire and pythons will mistake them for lightning and cower due to that. It is well known that elephants fear firewood and pythons fear lightning. Alternatively, it could be construed that elephant, mistaking the gemstones for fire will step into the open mouth of python thinking that it is the opening of a cave.
+
+We will move on to the 40^(th) pAsuram next.
 </details>
 </details>
 
@@ -2182,6 +5505,75 @@ the goddess praised by all the sastras:
 
 इदक्कॆ कारणवेनॆन्दरॆ, ऎल्ला वेदशास्त्रगळल्लि प्रतिपाद्यनागिरुव, अवुगळ चालकनागिरुव, सर्वेश्वरनु दिव्यसुन्दरनागि नॆलॆगॊण्डिद्दानॆ. अवन दिव्यतिरुवडिगळ आकर्षणॆगॆ ऒळगागि नानु अवुगळ आश्रयवन्ने बलवागि \(पट्टागि\) हिडिदिद्देनॆ.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**वॆऱ्‌पु ऎऩ्ऱु** = पलमलैगळैयुम् सॊल्लिवरुगिऱ अडैविले  
+**वेङ्गडम् पाडिऩेऩ्** = तिरुमलैयैयुम् सॊऩ्ऩवाऩाऩेऩ्; (इन्द उक्ति मात्तिरत्तिले)  
+**विडु आक्कि निऱ्‌किऩ्ऱेऩ्** = ‘मोक्षम् नमक्कु सित्तम्‘ ऎऩ्ऩुम् पडियाग अमैन्देऩ्  
+**निऩ्ऱु निऩैक्किऩ्ऱेऩ्** = ‘नाम् सॊऩ्ऩ ऒरु सिऱिय सॊल्लुक्कुब पॆरिय पेऱु किडैत्त पाक्कियम् ऎऩ्ऩो!‘ ऎऩ्ऱु निऩैत्तु स्तप्तऩायिरुक्किऩ्ऱेऩ्,  
+**कऱ्‌किऩ्ऱ** = ओदप्पडुगिऱ  
+**नूल्** = वेदङ्गळागिऱ सास्त्रङ्गळिल्  
+**वलैयिल् पट्टिरुन्द** = वलैयिऩुळ् अगप्पट्टिरुप्पदु पोल् निलै पेरामल् निऱ्‌किऩ्ऱ  
+**नूलाट्टि केळ्वऩार्** = लक्ष्मीनादऩाऩ ऎम्बॆरुमाऩुडैय  
+**काल् वलैयिल् पट्टिरुन्देऩ्** = तिरुवडिगळागिऱ वलैयिलगप्पट्टुत् तरित्तु निऱ्‌किऩ्ऱेऩ्।  
+**काण्** = मुऩ्ऩिलैयसै
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+वॆऱ्‌पॆऩ्ऱु वेङ्गडम् पाडिऩेऩ् – ‘मलै‘ ऎऩ्ऱु वरुगिऱ पॆयर्गळैयॆल्लाम् अडुक्कागच् चॊल्लुवोमॆऩ्ऱु विनोदमाग मुयऱ्‌सिसॆय्दु ‘पसुमलै, अडैविले पऱङ्गिमलै‘ ऎऩ्ऱु पलवऱ्‌ऱैयुम् सॊल्लिवरुगिऱ अडैविले ऎऩ्ऩैयुमऱियामल् ‘तिरुवेङ्गडमलै‘ ऎऩ्ऱु ऎऩ्वायिल् वन्दुविट्टदु, इव्वळवैये कॊण्डु ऎम्बॆरुमाऩ् ऎऩ्ऩैत् तिरुवेङ्गडम् पाडिऩवऩागक् कणक्कुसॆय्दु कॊण्डाऩॆऩ्बदु इदऩ् करुत्तु। वीडाक्कि निऱ्‌किऩ्ऱेऩ् – यात्रुच्चिगमाऩ इन्द उत्तिमात्तिरत्तिल् “मीट्चियिऩ्ऱि वैगुन्दमानगर् मऱ्‌ऱदुगैयदुवे“ ऎऩ्ऩुम्बडियागप् परमबदमुम् सित्तमॆऩ्ऩप् पेऱुबॆऱ्‌ऱयऩायिऩेऩ् ऎऩ्गै। निऩ्ऱु निऩैक्किऱेऩ् – नाम् पुत्तिबूर्वमाग ऒरु नल्ल सॊल्लुम् सॊल्लादिरुक्कवुम् ऎम्बॆरुमाऩ्ऱाळे मडिमाङ्गायिट्टु तिरुवुळ्ळम् पऱ्‌ऱुगिऱविदु ऎऩ्ऩ आच्चरियम्! ऎऩ्ऱु इदऩैये अनुसन्दित्तु ईडुबडा निऩ्ऱेऩॆऩ्गै। कऱ्‌किऩ्ऱ नूल्वलैयिऱ्‌पट्टिरुन्द नूलाट्टि केळ्वऩार् काल् वलैयिऱ्‌ पट्टिरुन्देऩ् – ऎम्बॆरुमाऩ् सगलसास्त्रङ्गळालुम् पिरदिबादिक्कप्पडुबवऩादलाल् अवऩुक्कु ‘नूलाळऩ्‘ ऎऩ्ऱु पॆयर् इप्पॆयर्क्कुप् पॆण्बाल् ‘नूलाट्टि‘ ऎऩ्बदाम्। (पॆरिय पिराट्टियारे! वेदङ्गळुम् वेदाङ्गङ्गळुम् ऎल्लाङ्गूडि उमदु तिरुक्कल्याण कुणङ्गळैये पिरदिबादिप्पऩवागप् पॆरियोर् कूऱुवर्) ऎऩ्ऱु पट्टर् अरुळिच्चॆय्दबडिये ऎल्ला नूल्गळैयुम् तऩक्कुप् पिरदिबादगमागवुडैयवळ् ऎऩ्ऱ कारणत्तिऩालुम् ‘नूलाट्टि‘ ऎऩ्ऱु पॆयर् पॆऱुवळ् पिराट्टि, अवळुडैय केळ्वऩार् – ऎम्बॆरुमाऩ्, अवऩ् ऎप्पडिप्पट्टवऩॆऩ्ऱाल् कऱ्‌किऩ्ऱ नूल्वलैयिऱ्‌ पट्टिरुन्दवऩ्, (अदावदु) परम्बरैयाग अस्मदादिगळाल् ओदप्पट्टुवरुगिऩ्ऱ सास्त्रङ्गळागिऱ वलैयिले पाह्यगुत्रुष्टिगळाल् असैक्क वॊण्णादबडि अगप्पट्ट ऎम्बॆरुमाऩुडैय तिरुवडिगळागिय वलैयिले नाऩ् सिक्किक् कॊण्डिरुक्किऩ्ऱेऩ् ऎऩ्गै। मूऩ्ऱामडियिल् सास्त्रङ्गळै ऎम्बॆरुमाऩुक्कु वलैयागवुम्, ईऱ्‌ऱडियिल् अव्वॆम्बॆरुमाऩ् तिरुवडिगळैत् तमक्कु वलैयागवुम् अरुळिच्चॆय्दार्, ऎम्बॆरुमाऩै सास्त्रङ्गळिल् निऩ्ऱुम् ऎप्पडि पिरिक्कमुडियादो अप्पडिये ऎऩ्ऩै अप्पॆरुमाऩ् तिरुवडिगळिल् निऩ्ऱुम् पिरिक्कमुडियादु ऎऩ्ऱवाऱु, ऎम्बॆरुमाऩ् ऒरुवलैयिले अगप्पट्टाऩ्, नाऩॊरुवलैयिले अगप्पट्टेऩ् ऎऩ्ऱु समत्कारमागच् चॊल्लुगिऱबडि। नाऩ् अह्रुदयमागच् चॊऩ्ऩ सॊल्लैयुम् अवऩ् सह्रुदयमागक् कॊण्डु मडिमाङ्गायिट्टु ऎऩ्ऩै विषयीगरित्तरुळागिऱाऩागैयाले नाऩ् अवऩुडैय तिरुवडिगट्के अऱ्‌ऱुत् तीर्न्दे ऩॆऩ्ऱारायिऱ्‌ऱु।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says that the deed that he carried out was very small while the benefit he obtained was huge. Let us go through the pAsuram and its meanings:
+
+*veRpenRu vEngadam pAdinEn vIdAkki*  
+*niRkinREn ninRu ninaikkinREn kaRkinRa*  
+*nUlvalaiyil pattirundha nUlAttik kELvanAr*  
+*kAlvalaiyil pattirundhEn kAN*
+
+****Word for Word Meanings****
+
+veRpu enRu – while mentioning about several mountains  
+vEngadam pAdinEn – I sang about thirumalai also
+
+(by this mere word)  
+vIdu Akki niRkinREn – I remained confident that mOksham (SrIvaikuNtam) is certain for me  
+ninRu ninaikkinREn – I am thinking with amazement that for such a small word that I uttered, I was fortunate to get a huge benefit  
+kaRkinRa – being recited  
+nUl – among the vEdhas (sacred texts)  
+valaiyil pattirundha – standing firmly, as if caught in a net  
+nUlAtti kELvanAr – mahAlakshmi’s consort, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)’s  
+kAl valaiyil pattirundhEn kAN – I got caught in the net of his divine feet and remained firm.
+
+****vyAkyAnam****
+
+**veRpenRu vEngadam pAdinEn** –without carrying any significant deed towards the means, I mentioned, unknowingly, the name of thiruvEngadamalai just as one mentions names of other mountains such as kochchimalai, kudagumalai, imayamalai etc. [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) accounted this as my having sung about thiruvEngadamalai. Thus I too became one who has sung about thiruvEngadamalai.
+
+**vIdAkki niRkinREn** – The benefit obtained due to saying this was the paramapurushArtham (highest benefit) of SrIvaikuNtam. Just as it is mentioned in SrIvishNu purANam “*yan na dhEvA na munayO na chAham na Sankara:* I *jAnanthi paramESasya thadh vishNO: paramam padham* II ” (dhEvas, sages, I (brahmA) or rudhra do not know about paramapadham, the residence of that supreme ISan (controller of all), vishNu) and in mahAbhAratham “*athyarkAnaladhIptham thadh sthAnam vishNOr mahAthmana:*
+I *svayaiva prabhayA rAjan dhushprEksham dhEvadhAnavai:* II” (that dwelling place of mahAthmA (supreme being) vishNu is superior to sUrya and agni (fire) in terms of its radiance; it cannot be seen by dhEvas (celestial entities) and asuras (demons) with their splendour), I attained that SrIvaikuNtam which is unattainable by even people who carry out great penance. This I attained, the moment I mentioned the name of thiruvEngadamalai.
+
+**ninRu ninaikkinREn** – [SrI bhagavath gIthA 6.34](http://githa.koyil.org/index.php/6-34/) says that mind is fickle “*chanchalam hi mana:*” periya thirumozhi 1-1-4 says “*ninRavAnillA nenju*” (mind is wavering). [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says that he is analysing as to what happened with his mind, in a firm way. Alternatively it can be said to be thinking about what happened and standing. In other words, AzhwAr is amazed that such a thing could happen and has become paralysed.
+
+Once he analysed as to what happened, he knew that this has happened due to the causeless mercy of [pirAtti (SrI mahAlakshmi)](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) who is the *purushakArabhUthai* (one who recommends to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)) and that of the most merciful emperumAn. He further says how he became fully engaged with them…
+
+**kaRkinRa nUl valaiyil pattirundha . . . kELvanAr** – emperumAn who is firmly and inescapably caught within the net of vEdhas (sacred texts) which are recited in a regular manner. If it is a net, there will be lot of interwoven threads……
+
+**nUl valaiyil** – this is also a net of threads only, says [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/). Since he is caught well in the vEdhas, it is clearly established that it is [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) alone who is the supreme being and that no one can dispute this.
+
+**nUlAtti** – (feminine gender) one who controls the threads. In other words, just like emperumAn, pirAtti is also referred to in vEdhas such as SrI sUktham etc. This implies that just as emperumAn is said to be as mentioned in [SrI bhagavath gIthA 15.15](http://githa.koyil.org/index.php/15-15/) “*vEdhaiSchasarvairahamEva vEdha*” (only I am known throughout the vEdhas), pirAtti is also known through the vEdhas since she is the *svarUpanirUpakabhUthA* (the entity who proves the basic nature of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)). pirAtti herself mentioned in lakshmIthanthram “*miyE’khilair mAnai:*” (I am mentioned about in all vEdhas) and vEdha says the same “*asyESAna jagathO vishNupathni*” (she is the controller of the worlds and consort of vishNu). nammAzhwAr too substantiated the same meaning in his [thiruvAimozhi 3.1.6](https://divyaprabandham.koyil.org/index.php/2016/07/thiruvaimozhi-3-1-6-odhuvar-oththellam/) “*OdhuvAr OththellAm evvulagathevvevaiyum sAdhuvAy ninpugazhin thagaiyallAl piRidhillai . . . .pUvinmEl mAdhu vAzh mArbinAy*”. In all the vEdhas, emperumAn is mentioned as the significant and different from all other sentient and insentient entities and pirAtti is mentioned as his confidential distinguished entity. If anything is mentioned about her, it refers as well to him who is her *antharyAmi* (indwelling soul) and if anything is mentioned about him, it refers as well to pirAtti, his *svarUpanirUpaka bhUthai*. It is this that [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) emphasises in his words *kaRkinRa nUlvalaiyil pattirundha hUlattik kELvanAr*. The implied meaning here is that it was due to her merciful recommendatory role that AzhwAr attained this means.
+
+**nUlAtti kELvanAr kAlvalaiyil pattirundhEn kAN** – [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) tells us to see how he was caught in the merciful net of the divine feet of *dhivyadhampathis* (divine couple) both of whom wanted to protect him with utmost care. Alternatively, this can be construed as AzhwAr telling his heart “*Oh heart! You also try to fall at their divine feet and see if you can stand firmly*”.
+
+We will take up the 41^(st) pAsuram next.
+</details>
 </details>
 
 ## ४१ काणलुऱुहिन्ऱेन् कल्लरुवि
@@ -2237,6 +5629,73 @@ I am anxious to go and see you in the Thiruvenkaṭam hills:
 
 आळ्वाररु हेळुत्तारॆ- स्वामी, नीनु कृपॆमाडि नन्न अन्तरङ्गदल्लि नॆलसि ननगॆ आनन्दवन्नु कॊडुत्तिद्दरू तिरुमलॆ क्षेत्रदल्लि, निन्न दिव्यमङ्गळ विग्रहवन्नु कण्तुम्ब कण्डु आनन्दिसबेकॆम्बकातर नन्नन्नु बाधिसुत्तिदॆ.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**कल् अरुवि** = ऒलिक्किऩ्ऱ अरुविगळिऩ् मूलमाग  
+**मुत्तु उदिर** = मुत्तुक्कळ् उदिरप्पॆऱ्‌ऱदाय्,  
+**ऒणम् विऴविल्** = तिरुवोणत्तिरुनाळिल्  
+**ऒलि अदिर** = (तिरुप्पल्लाण्डु पाडुगै वेदबारायणम् सॆय्गै आडुगै पाडुगै मुदलाऩवऱ्‌ऱालुण्डाऩ) त्वनि अदिरप् पॆऱ्‌ऱदाय्  
+**पेणि वरु** = (पक्तर्गळ्) विरुम्बि वन्दु सेरप् पॆऱ्‌ऱदाऩ  
+**वेङ्गडवा** = तिरुवेङ्गड मलैयै इरुप्पिडमाग वुडैयवऩे!  
+**ऎऩ् उळ्ळम् पुगुन्दाय्** = नी ऎऩ् नॆञ्जिले पुगुन्दुविट्टाय् (नी तिरुमलैयैविट्टु ऎऩ्ऩुळ्ळत्तिले वन्दुविट्टालुम्)  
+**तिरुवेङ्गडम् अदऩै सॆऩ्ऱु काणल् उऱुगिऩ्ऱेऩ्** = नाऩ् अत्तिरुमलैयिऱ्‌ सॆऩ्ऱु सेविक्क विरुप्पङ्गॊण्डिरुक्किऱेऩ्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+ऎम्बॆरुमाऩे!, नी तिरुवेङ्गडमलैयैविट्टु ऎऩ्ऩुळ्ळत्ते कुडि कॊण्डायायिऩुम्, नी इङ्गुवन्दु सेर्वदऱ्‌कु सादनमायिरुन्द अन्दत् तिरुलै तऩ्ऩैयुम् सॆऩ्ऱु सेविक्क वेणुमॆऩ्ऱु नाऩ् कादल् कॊण्डिरुक्किऩ्ऱे ऩॆऩ्गिऱार्। “कल्लरुवि मुत्तुदिर“ ऎऩ्बदुम् “ओणविऴवि लॊलियदिर“ कडत्तिल् विसेषणमाग अन्वयिक्कक्कडवऩ। ‘उदिर‘ ‘अदिर‘ ऎऩ्बवै विऩैयैच् चङ्गळायिऩुम् पॆयरिले अन्वयिरुक्कुमॆऩ्ग, ऎप्पोदुम् पेरॊलि सॆय्दुगॊण्डु वीऴ्गिऩ्ऱ अरुविगळिले मुत्तुक्कळ् उदिरप्पॆऱ्‌ऱदुम् (तिरुवेङ्गड मुडैयाऩुडैय तिरुव्वदार नक्षत्तिरमाऩ) तिरुवोणत् तिरुविऴविल् मङ्गळा सासन त्वनिगळ् मिगप्पॆऱ्‌ऱदुमाऩ तिरुवेङ्गडम् ऎऩ्गै। “पेणि वरु“ ऎऩ्बदुम् तिरुवेङ्गडत्तिऱ्‌कु विसेषणम्, पल तिसैगळिल् निऩ्ऱुम् पलर् विरुम्बि वन्दु पणियप्पॆऱ्‌ऱ तॆऩ्गै। इप्पडिप्पट्ट तिरुमलैयिलॆऴुन्दरुळि यिरुक्कुम् पिराऩे! नी अत्तिरुमलैयै विट्टु ऎऩ्ऩुळ्ळम् पुगुन्दाय्, इऩि नी तिरुमलैयिल् इल्लैयायिऩुम् ‘नी उगन्दु वाऴ्न्दविडम्‘ ऎऩ्गिऱ कारणत्तिऩाल् अत्तिरुमलैदऩ्ऩैच् चॆऩ्ऱु काणवे नाऩ् विरुम्बुगिऩ्ऱेऩॆऩ्ऱवाऱु। नाऩो तिरुमलैयिल् वन्दु उऩ्ऩैक् काण विरुम्बियिरुक्किऩ्ऱेऩ्। नीयो अङ्गु निऩ्ऱुम् ऎऩ्ऩुळ्ळत्ते वन्दु उऱैगिऩ्ऱाय्, इऩि नाऩ् ऎऩ्सॆय्वेऩ्! ऎऩ्गिऱारागवुमाम्। ओणम्-च्रोणा ऎऩ्ऱ वडसॊल्लिऩ् विगारम्।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says that since [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)’s standing posture at thiruvEngadamalai is more distinguished than his stature as *antharyAmi* (indwelling soul) inside his heart, he desires to go to thiruvEngadam and have dharSan (seeing) of emperumAn there. Just as emperumAn desires to shift from his residences at various places to AzhwAr’s heart as mentioned in pAsurams such as periya thiruvandhAdhi 65 “*kallum kanaikadalum vaigundha vAnAdum pullenRozhindhana kol …. adiyEnadhu uLLaththu agam*” (emperumAn has entered my heart and all his earlier residences such as thiruvEngadam (kal – thiruvEngadam), thiruppARkadal, SrIvaikuNtam etc have become bushy areas since no one goes there as a result of emperumAn having shifted from there…), [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) desires to go to thiruvEngadam and see emperumAn instead of seeing him residing inside his heart. Hasn’t [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) prayed to emperumAn not to leave his residence by mercifully mentioning in his periya thiruvandhAdhi pAsuram “*iLam kOyil kaividEl*” (do not give up the makeshift sannidhi \[which is a temporary residence used during renovation of the main sannidhi\])!
+
+Let us go through the pAsuram and its meanings:
+
+*kANal uRuginREn kallaruvi muththudhira*  
+*ONa vizhavil oli adhira pENi*  
+*varu vEngadavA en uLLam pugundhAy*  
+*thiruvEngadam adhanaich chenRu*
+
+****Word for Word Meanings****
+
+kal aruvi – through the streams which make a sound  
+muththu udhira – pearls  
+ONam vizhavil – in the thiruvONam festival \[the star of thiruvEngadaththAn is thirovONam\]  
+oli adhira – with the sounds of praising \[[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\], reverberating  
+pENi varu – (devotees) desirous of coming to  
+vEngadavA – Oh one who has taken residence at thiruvEngadam!  
+en uLLam pugundhAy – you have entered my heart
+
+(even though you have left thiruvEngadam and entered my heart)  
+thiruvEngadam adhanai senRu kANal uRuginREn – I am desirous of going to thiruvEngadam and having your dharSan there
+
+****vyAkyAnam****
+
+**kallaruvi muththudhira** – the streams make a sound “kal” and pearls fall down from them. Alternatively, *aruvi kal muththu udhira* **–** the stream will spill out gemstones like rubies, pearls etc.
+
+**ONa vizhavil oli adhira** – during the festival time of thiruvONam (which is very famous in thiruvEngadam), the sweet voice of those who sing with lot of affection will reverberate through the hills.
+
+**ONa vizhavil oliyadhira, kallaruvi muththidhira** – the sound of devotees praising [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) at thiruvEngadam will melt stones and they will shed tears. The word *oli* will refer to the sound raised by those who sing praises on emperumAn, those who chant vEdhas, those who sing and dance etc.
+
+**pENi varu vEngadavA** – Oh emperumAn at thiruvEngadam! You are residing in such a hill where devotees would always keep praising you with lot of affection, where even the insentient entities would lie as if they are in a peaceful state undergone by sentient entities, and which is frequented by your devotees.
+
+**pENi varu vEngadavA** – Oh [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) at thiruvEngadam who would neglect all such wealth and desire to enter my heart!
+
+**ennuLLam pugundhAy** – you, who are carrying out *sAdhanam* ( an activity carried out as a means to attain a goal), entered the *sAdhyam* (readily available) heart of mine as soon as you obtained it!
+
+**thiruvEngadam adhanaich chenRu kANal uRuginREn** – (while you are leaving aside thiruvEngadam and entering my heart) I want to come to thiruvEngadam which is more distinguished than my mind and want to see you there.
+
+What is such a distinguishing feature in thiruvEngadam compared to [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/)’s heart? AzhwAr says “My heart is the originating source for sins while thiruvEngadam removes sins” as mentioned by [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) in his [thiruvAimozhi 3-3-6](https://divyaprabandham.koyil.org/index.php/2016/08/thiruvaimozhi-3-3-6-venkatangal/) “*vEngadangaL mey mEl vinai muRRavum*”.
+
+We will take up the 42^(nd) pAsuram next.
+</details>
 </details>
 
 ## ४२ शॆन्ऱु वणङ्गुमिनो
@@ -2288,6 +5747,83 @@ the lotus feet of the lord:
 तिरुमलॆय वैशिष्ट्यक्कॆ इन्नॊन्दु कारणवन्नु कॊट्टु भक्तरन्नु आळ्वाररु अल्लिगॆ आह्वानिसुत्तारॆ. 
 
 आळ्वाररु हेळुत्तारॆ- भक्तजनरे, अत्युन्नत शिखरदल्लि भगवन्तनु निन्तिद्दानॆ. अल्लिगॆ होगि अवन तिरुवडिगळन्नुपूजिसुववर पापगळन्नु परिहरिसुव ऒळ्ळॆय स्वभाव अवनदु. अवन तिरुवडिगळन्नु प्रतिनित्यवू नाल्मुखनू, मुक्कणनू कमलद हूगळिन्द अर्चिसि, पूजिसुत्तारॆ.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**सेण् उयर् वेङ्गडत्तै** = मिगवुम् ओङ्गिऩ (सिगरत्तैयुडैय) तिरुमलैयै  
+**सॆऩ्ऱु वणङ्गुमिऩ्** = सॆऩ्ऱु वणङ्गुङ्गोळ् (अत्तिरुमलैयाऩदु)  
+**नीर्मैयाल्** = तऩ् स्वबावत्तिऩाल्  
+**निऩ्ऱु विऩै कॆडुक्कुम्** = पावङ्गळैप् पोक्कुवदिल् निलै निऩ्ऱिरुक्कुम्  
+**अङ्गु** = अत्तिरुमलैयिल्,  
+**कडि कमलम् नाऩ्मुगऩुम्** = परिमळम् मिक्क तामरैयिऱ्‌ पिऱन्दवऩाऩ पिरमऩुम्  
+**कण् मूऩ्ऱत्ताऩुम्** = मुक्कण्णऩाऩ सिवबिराऩुम्  
+**ऎऩ्ऱुम्** = ऎक्कालत्तुम्  
+**अडि** = (ऎम्बॆरुमाऩदु) तिरुवडिगळिले  
+**कमलम्** = तामरैप् पुष्पङ्गळै  
+**इट्टु** = समर्प्पित्तु  
+**ऎत्तुम्** = तुदित्तुक्कॊण्डिरुप्पार्गळ्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+*अऩ्बर्गट्कु उबदेसिक्किऱार्, सॆऩ्ऩियोङ्गु तण् तिरुवेङ्गडत्तैच् चॆऩ्ऱु वणङ्गुङ्गळ्, अन्दत् तिरुमलैदाऩे उङ्गळ् पावङ्गळै यॆल्लाम् माऱ्‌ऱिविडुम्, पिरमऩ् सिवऩ् मुदलाऩ तेवर्गळुम् तङ्गळ् तङ्गळ् अदिगारम् पॆऱुवदऱ्‌काग अत्तिरुमलैयिले सॆऩ्ऱु अप्पऩ् तिरुवडिगळिले पुष्पङ्गळै यिट्टिऱैञ्जित् तुदियानिऱ्‌पर्। आगैयाले नीङ्गळुम् अङ्गे सॆऩ्ऱु वणङ्गुङ्गोळ् ऎऩ्ऱारायिऱ्‌ऱु। सेण् उयर् – “सेण्“ ऎऩ्ऱालुम् उयर्त्तिये पॊरुळ्, मीमिसैच् चॊल्। मिगवुम् उयर्न्द ऎऩ्ऱबडि। नीर्मैयाल् – पावङ्गळैप् पोक्कुवदे तिरुमलैक्कु स्वबावम् ऎऩ्ग। ‘वेङ्गडम्‘ ऎऩ्ऩुम् वडसॊल्लिऩ् निरुत्ति काण्ग। तऩ्ऩैयडैन्दवर्गळदु पावमऩैत्तैयुम् ऒऴिप्पदऩाल् वेङ्गडमॆऩप् पॆयर् पॆऱ्‌ऱ तॆऩ्ब। वेम् – पावम्, कडम् – ऎरित्तल् ऎऩप्पॊरुळ् काण्ग। “वॆङ्गॊडुम् पावङ्गळॆल्लाम् वॆन्दिडच् चॆय्वदाल् नल्, मङ्गलम् पॊरुन्दुञ्जीर् वेङ्गडमलैयाऩ तॆऩ्ऱु“ ऎऩ्ऱ पुराणच् चॆय्युळुङ् गाण्ग।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+Some people asked [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) “What we need is attainment of desirables and removal of undesirables; will these fructify if we travel to thiruvEngadam?” AzhwAr responds “There is no need to climb the hills and worship the father ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)) there. It is enough if one goes near the hills and worships the hills. Removal of undesirables and attainment of desirables will happen on their own”
+
+Let us go through the pAsuram and its meanings:
+
+*senRu vaNanguminO sENuyar vEngadaththai*  
+*ninRu vinaikedukkum nIrmaiyAl enRum*  
+*kadikkamala nAnmuganum kaN mUnRaththAnum*  
+*adikkamalam ittEththum angu*
+
+****Word for Word Meanings****
+
+sEN uyar vEngadaththai – thirumalai which has tall peak  
+senRu vaNangumin – go and worship
+
+(that thirumalai)  
+nIrmaiyAl – due to its nature  
+ninRu vinai kedukkum – will stand firm in removing sins  
+angu – in that thirumalai  
+kadi kamalam nAnmuganum – brahmA who was born in a fragrant lotus flower  
+kaN mUnRaththAnum – Siva with three eyes  
+enRum – at all times  
+adi – at the divine feet (of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/))  
+kamalam – lotus flowers  
+ittu – offering  
+Eththum – will worship
+
+****vyAkyAnam****
+
+**senRu vaNanguminO sENuyar vEngadaththai** – go and worship thiruvEngadam which is very great in terms of its height and fame.
+
+**sENuyar vEngadaththai** – you don’t have to walk a long distance. Just as mentioned in periyAzhwAr thirumozhi 5-4-1 “*senniyOngu thaN thiruvEngadam*” (cool hills of thirumalai whose peaks rise to a great height), even as you leave your town, does not this mountain make itself visible to you, occupying a huge space in the sky, to remove your sins? The word *ninRu* could be added to both vaNanguminO and vinaikedukkum by the *madhyamaNi nyAyam* (a provision in poetical grammar). Thus, we can have
+
+**ninRu vaNanguminO** – without hurrying yourself, stand calmly and worship.
+
+**ninRu vinai kedukkum nIrmaiyAl** – the word *vEngadam* means “that which removes sins”. Since the hill has this quality as its identity, it naturally has the quality of removing sins. This implies that one need not cry for removal of undesirables.
+
+What is to be done for getting the desirables? [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says next that the deities who you all think as granting your desires, get their positions by worshipping [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) at thiruvEngadam….
+
+**enRum** – it is not that this happens once in a lifetime. This happens always, constantly.
+
+**kadikkamala nAnmuganum** – Since brahmA was born out of the entity who is termed as “*sarvagandha:*” (repository of all fragrances) \[[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\], the lotus on which brahmA sits is also full of fragrance.
+
+**kaNmUnRaththAnum** – Siva who has three eyes indicating that he has high level of knowledge.
+
+**adikkamalam ittEththum angu** – both brahmA and Siva would worship [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) at thiruvEngadam hills, by offering lotus flowers at his divine feet, and get their positions etc. Thus, the meaning implied here is that samsAris need not worry about attaining their desirables.
+
+We will take up the 43^(rd) pAsuram next.
 </details>
 </details>
 
@@ -2347,6 +5883,74 @@ offering him pearls and other things:
 
 भगवन्तने सर्वरक्षकनागिरुवाग अवनिगॆ कावले? ऎन्थ विचित्र\!
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**मङ्गुल् तोय् सॆऩ्ऩि** = मेगमण्डलत्तळवुञ् जॆऩ्ऱु किट्टियिरुक्किऱ सिगरत्तै युडैत्ताऩ  
+**वडवेङ् गडत्ताऩै** = वड तिरुवेङ्गडमलैयिल् ऎऴुन्दरुळियिरुक्कुम् पॆरुमाऩुक्कु  
+**काप्पु अणिवाऩ्** = तिरुवन्दिक् काप्पिडुवदऱ्‌काग  
+**तिङ्गळ् सडै एऱ वैत्ताऩुम्** = सन्दिरऩैच् चडैयिले एऱ वैत्तुक् कॊण्डुळ्ळ सिवऩुम्  
+**तामरै मेलाऩुम्** = तामरैप् पूविऱ्‌ पिऱन्द पिरमऩुम्  
+**ताम्** = आगिय इवर्गळ्  
+**कुडै एऱ कुवित्तुक् कॊण्डु** = तिरुमुत्तुक्कुडै मुदलाऩ उबगरणङ्गळैच् चेगरित्तुक् कॊण्डु  
+**कङ्गुल्** = सन्द्या कालन्दोऱुम्  
+**पुगुन्दार्गळ्** = तिरुमलैक्कुच् चॆल्लुवर्गळ्
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+कीऴ्प्पाट्टिल् प्रस्ताविक्कप्पट्ट प्रह्मरुत्रर्गळ् तिरुमलैयिल् ऎदोवॊरुगाल् वन्दु आच्रयित्तुप् पोमवर्गळल्लर्, अन्दिदोऱुम् पुगुन्दु तिरुवन्दिक्काप्पिडुव रॆऩ्गिऱार्। कङ्गुल् ऎऩ्ऱ सॊल् इरवुक्कु वासगमायिऩुम् इरविऩ् मुगमाऩ अन्दिप्पॊऴुदैच् चॊल्लक्कडव तिङ्गु। तिङ्गळ् सडैयेऱ वैत्ताणुम् – तक्षमुऩिवऩदु साबत्ताल् क्षयमडैबवऩाय्क् कलैगुऱैन्दु वन्द सरणमडैन्द सन्दिरऩै मुडियिऩ्मीदु कॊण्डु वरमळित्तुप् पादुगात्तदऩाल् सिवऩ् “नळिर् मदिच् चडैयऩ्“ ऎऩ्ऱुम् “सन्द्रमौलि“ ऎऩ्ऱुम् पॆयर् पॆऱ्‌ऱऩऩॆऩ्ग। ईऱ्‌ऱडियिल्, तिरुवारादऩत्तिऱ्‌कु उबगरणमाऩ कुडैयॊऩ्ऱैच् चॊऩ्ऩदु – मऱ्‌ऱुम् सामरम् मुदलिय उबगरणङ्गट्कुम् उबलक्षणॆमॆऩ्ग। इरण्डामडियिल् ‘पुगुन्दार्गळ्‘ ऎऩ्ऱु इऱन्दगालमागच् चॊल्लप्पट्टिरुन्दालुम्, ‘नित्यमागप् पुगुन्दुगॊण्डिरुक्किऩ्ऱऩर्‘ ऎऩ्ऱु निगऴ्गालप् पॊरुळ् कॊळ्ळक् कुऱैयिल्लै “विरैविऩु मिगविऩुन् दॆळिविऩु मियल्बिऩुम्, पिऱऴवुम् पॆऱूउ मुक् कालमुमेऱ्‌पुऴि“ ऎऩ्ऱ नऩ्ऩूऱ्‌ सूत्तिरमुणर्ग। अणिवाऩ्-वाऩ्विगुदि पॆऱ्‌ऱ विऩैयॆच्चम्।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+It is not that brahmA, Siva et al come to thiruvEngadam and worship [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) there for obtaining their desirables and removal of their undesirables. This pAsuram says that even for carrying out the [daily worship (*nithya thiruvArAdhanam*)](http://ponnadi.blogspot.in/2012/07/srivaishnava-thiruvaaraadhanam.html) of emperumAn, they will bring all the implements such as umbrella etc and worship him there.
+
+Let us go through the pAsuram and its meanings:
+
+*mangul thOy senni vadavEngadaththAnai*  
+*kangul pugundhArgaL kAppaNivAn thingaL*  
+*sadaiyERa vaiththAnum thAmarai mElAnum*  
+*kudaiyERath thAnguviththuk koNdu*
+
+****Word for Word Meanings****
+
+mangul thOy senni – having peaks which reach up to the clouds  
+vadavEngadaththAnai – for the perumAn who has taken residence at thiruvEngadam  
+kAppu aNivAn – in order to ward off evils  
+thingaL sadai yERa vaiththAnum – Siva who has chandhra (moon) on his matted hair  
+thAmarai mElAnum – brahmA who was born on a lotus flower  
+thAm – these two entities  
+kudai Era kuviththuk koNdu – gathering materials such as pearl umbrella  
+kangul – during the joining time (of night and morning)  
+pugundhArgaL – will go to thirumalai
+
+****vyAkyAnam****
+
+**mangul thOy senni vadavEngadaththAnai** – the one who has taken residence in thiruvEngadam whose peaks reach the skies. Residing as a simple entity at thirumalai where dhEvas (celestial entities) whose legs will not touch the earth, will touch the hills.
+
+**kAppaNivAn kangul pugundhArgaL** – in order to carry out the ritual of warding off evils, they will enter the hills twice, at dawn and at dusk.
+
+Who are these entities who enter at dawn and at dusk?
+
+**thingaL sadaiyERa vaiththAnum** – rudhra who kept the accursed chandhra on his head. chandhra was cursed that he would lose his rays gradually by dhaksha prajApathi and surrendered to rudhra. The meaning implied here is that even those who are famous as protectors get their quality of protecting others by entering thirumalai only.
+
+**thAmarai mElAnum** – brahmA who was born on the lotus shooting from [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)’s divine navel and who is engaged in the activity of creation. Without any distinction, both brahmA and Siva will enter thirumalai hills to worship emperumAn.
+
+**kudaiyERath thAm kuviththuk koNdu pugundhArgaL** – they will enter thirumalai carrying the divine umbrella made of pearls and other necessary implements in order to carry out *thiruvArAdhanam* (daily divine worship of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)). Reference to the divine umbrella applies to other implements such as divine fan, mirror etc.
+
+**thAm kuviththuk koNdu** – bearing them. Feeling happy about carrying them to great heights in order to worship emperumAn.
+
+**kangul pugundhArgaL** – they will enter during every *sandhyA kAlam* (the time when day and night meet, once at dawn and once at dusk). Just as brahmA had told vAlmIki that he would be able to see every activity of SrI rAma through his boon, [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) too saw brahmA and Siva carrying out [*thiruvAradhanam*](http://ponnadi.blogspot.in/2012/07/srivaishnava-thiruvaaraadhanam.html)
+to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) due to the unhindered knowledge granted by emperumAn.
+
+We will take up the 44^(th) pAsuram next.
+</details>
 </details>
 
 ## ४४ कॊण्डु कुडङ्गाल्
@@ -2399,6 +6003,81 @@ where Kaṇṇan stays, remaining always young:
 
 आळ्वाररु हेळुत्तारॆ- मक्कळुळ्ळवरे, हिन्दॆ श्रीरामनागियू, वामन-त्रिविक्रमनागियू अवतरिसि, राक्षसनन्नु दण्डिसि, विजृम्भिसिद स्वामिये ईग तिरुमलै शिखरदल्लि निन्तु नॆलसिद्दानॆ. अवन सन्निधिगॆ नीवॆल्लरू आशॆयिन्द होगि, अवन तिरुवडिगळन्नाश्रयिसि, मुक्तरागिरि.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**कुमरर् उळ्ळीर्** = किळरॊळियिळमै कॆडामलिरुप्पवर्गळे!  
+**पण्डु** = मुऩ्बॊरुगाल्  
+**कुडङ्गाल् मेल्** = मडियिले  
+**कॊण्डु वैत्त कुऴवि आय्** = ऎडुत्तु वैक्कुम् सिऱु कुऴन्दैयाय्क् कॊण्डु  
+**पोम्** = अन्दर्त्ताऩ मडैन्दवऩाऩ  
+**कुमरऩ्** = नित्ययुवावाऩ ऎम्बॆरुमाऩ्  
+**निऱ्‌कुम्** = निऱ्‌ऱुमिडमाऩ  
+**तण्डम् अरक्कण्** = तण्डिक्कत् तगुन्दवऩाऩ इरावणऩुडैय  
+**तलै** = पत्तुत् तलैगळैयुम्  
+**ताळाल्** = तिरुवडियाले  
+**ऎण्णि** = कीऱि ऎण्णिक् काट्टिविट्टु  
+**पॊऴिल् वेङ्गडम् मलैक्के** = सोलैगळ् सूऴ्न्द तिरुमलैक्के  
+**पुरिन्दु पोम्** = आसैगॊण्डु सॆल्लुङ्गोळ्
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+इप्पाट्टिल् अनुसन्दिक्कप्पट्टिरुक्कुम् पगवत्कदै मुदल् तिरुवन्दादियिल्, “आमेयमरक्कऱिय“ ऎऩ्ऱ नाऱ्‌पत्तैन्दाम् पाट्टिलुम्, मुऩ्ऱान्दिरुवन्दादियिल् “आय्न्दवरुमऱैयोऩ्“ ऎऩ्ऱ ऎऴुबत्तेऴायम् पाट्टिलुम् पॊय्गैयाऴ्वारालुम् पेयाऴ्वारालुम् अनुसन्दिक्कप्पट्टुळ्ळदु। मुऩ्बु इरावणऩ् तऩदु पत्तुत् तलैगळै मऱैत्तुक्कॊण्डु नाऩ्मुगऩिडञ्जॆऩ्ऱु वरम् वेण्डिक् कॊळ्ळुमळविल् ऎम्बॆरुमाऩ् ऒरु सिऱु कुऴन्दैवडिवाय् अप्पिरमऩुडैय मडियिले उऱङ्गुवाऩ् पोले किडन्दु “इवऩ् पत्तुत् तलैगळैयुडैय इरावणऩ् काण्, स्वस्वरूबत्तै मऱैत्तुक् कॊण्डु उऩ्ऩै वञ्जित्तु वरंवेण्डिक् कॊळ्ळ वन्दिरुक्किऱाऩ्। इवऩुक्कु नी वरमळित्ताल् पॆरुन्दीङ्गाग मुडियुम्“ ऎऩ्ऱु तॆरिविप्पवऩ् पोऩ्ऱु तऩ् तिरुवडियाल् अव्विरावण्णुडैय पत्तुत् तलैगळैयुम् ऎण्णिक् काट्टिऩऩ् – ऎऩ्बदाग इव्वरलाऱु विळङ्गुगिऩ्ऱदु। इक्कदै इदिहास पुराणङ्गळिल् उळ्ळविडम् तॆरियविल्लै; पॆरियाऴ्वार् तिरुमॊऴियिल् “सीमालिगऩवऩोडु तोऴमैक् कॊळ्ळवुम् वल्लाय्, सामाऱवऩै नी यॆण्णिच् चक्करत्ताल् तलै कॊण्डाय्“ (२-७-८) ऎऩ्ऱुम्, “ऎल्लियम् पोदिऩि तिरुत्तलिरुन्द तोरिडवगैयिल्, मल्लिगैमामालै कॊण्डङ्गार्त्तदु मेरडैयाळम्“ (३-१०-२) ऎऩ्ऱुम् अरुळिच्चॆय्द कदैगळ् व्यासर् वाल्मीगि मुदलिय मुऩिवर्गळाल् साक्षात्करिक्कप्पडामल् आऴ्वाराल् मात्तिरम् निर्हेदुग कडाक्षमडियाग साक्षात्करिक्कप्पट्टवै यॆऩ्ऱु नम् पूरुवासारियर्गळ् निर्वहित् तिरुप्पदु पोलवे इक्कदैयुम् आऴ्वार्गळाल् मात्तिरम् साक्षात्करिक्कप्पट्ट तॆऩ्ऱु पॆरियोर् कूऱुवर्। इऩि इदऱ्‌कु इदिहास पुराणङ्गळिल् आगा मुण्डेल् कण्डु कॊळ्ग विरिवुम् वल्लार् वाय्क् केट्टुणर्ग। इप्पडिप्पट्ट ऎम्बॆरुमाऩ् निऩ्ऱरुळुम् तिरुवेङ्गडमलैक्के विरुम्बिच् चॆऩ्ऱु सेरुङ्गळ् ऎऩ्ऱारायिऱ्‌ऱु। वयदु मुदिर्न्द पिऩ्बु * तण्डुगाला यूऩ्ऱित् तळ्ळिनडक्कुम् मुदुमैयिल् तिरुमलैयै नॆञ्जाल् निऩैक्कवुम् मुडियादादलाल् किळरॊळियिळमै कॆडुवदऩ् मुऩ्ऩ तिरुमलैक्कुप् पोगवेणुमॆऩ्गिऱार् ‘कुमररुळ्ळीर्!‘ ऎऩ्ऱ विळियाल्।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+When [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) was asked “Why do brahmA and rudhra worship him like this?” AzhwAr responds saying “When these knowledgeable entities lose their knowledge, is it not [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who protects them by carrying out benefits for them?” He further says “ Even when you have the strength, go to thirumalai where he stands and worship him”
+
+Let us go through the pAsuram and its meanings:
+
+*koNdu kudangAL mEl vaiththa kuzhaviyAy*  
+*dhaNdavarakkan thalai thALAl paNdeNNip*  
+*pOm kumaran niRkum pozhil vEngada malaikkE*  
+*pOm kumarar uLLIr purindhu*
+
+****Word for Word Meanings****
+
+kumarar uLLIr – Oh those without senility!  
+paNdu – once upon a time  
+kudangAl mEl – on the lap  
+koNdu vaiththa kuzhaviyAy – with the infant kept  
+dhaNdam arakkan – rAvaNa, apt to be punished  
+thalai – ten heads  
+thALAl – with divine foot  
+kIRi – showing by scratching and counting  
+pOm – one who disappeared  
+kumaran – [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is always young  
+niRkum – the place where he stands  
+pozhil vEngadam malaikkE – to thiruvEngadam which is surrounded by orchards  
+purindhu pOm – go with desire
+
+****vyAkyAnam****
+
+**koNdu . . . kumaran** – This narrative has already been mentioned by [poygai AzhwAr](http://acharyas.koyil.org/index.php/poigai-azhwar/) in [mudhal thiruvandhAdhi 45](https://divyaprabandham.koyil.org/index.php/2017/07/mudhal-thiruvandhadhi-45/) “*AmE amararkku aRiyavadhuniRka ….vALarakkan nINmudiyai pAdhamaththAL eNNinAn paNbu*” and by [pEyAzhwAr](http://acharyas.koyil.org/index.php/peyazhwar/) in [mUnRAm thiruvandhAdhi 77](https://divyaprabandham.koyil.org/index.php/2018/05/munram-thiruvandhadhi-77/) “*Ayndha arumaRaiyOn nAnmugaththOn nanguRangil vAyndha kuzhaviyAy vALarakkan Eyndha mudippOdhu mUnREzhenRu eNNinAn Arndha adippOdhu nangatkaraN*”. When the demon rAvaNa was observing stringent penance toward brahmA, emperumAn took the form of an infant and lay in brahmA’s lap as if he were sleeping. In order to indicate to brahmA that this demon has ten heads and that he will become a very cruel person on earth, emperumAn counted his ten heads by scratching rAvaNa’s ten heads with his divine foot. He also indicated to brahmA that he would incarnate later as SrI rAma and pluck his heads out. There is no reference to this narrative in ithihAsa (epic) or purANa (ancient sacred text which appears new every time) but since [AzhwArs](http://acharyas.koyil.org/index.php/azhwars/) were granted faultless knowledge by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) himself, they would have seen this.
+
+**koNdu kudangAl mEl vaiththa kuzhaviyAy** – becoming an infant who will be kept on the lap
+
+**dhaNda arakkan . . .** – he is the demon who is going to be punished. The meaning implied here is that emperumAn is hinting to brahmA that he is going to later sever the heads of the demon and punish him, by scratching his heads and counting them.
+
+**paNdeNNippOm kumaran niRkum** – the place where [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), who had at an earlier point in time counted the heads, shown to brahmA in order to help him and disappeared, took residence.
+
+**pozhil vEngdamalaikkE** – to thiruvEngadamalai which is surrounded by orchards.
+
+**kumararuLLIr purindhu pOm** – [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) implores samsAris to go to thiruvEngadam hills before they reach the age of senility when their bodies would bend forward and they would need a stick to move. He is asking samsAris to go there and worship when they still have strength in them, as it will become very difficult for them to climb the hills when they grow old.
+
+**kumararuLLIr** – Just as it is mentioned in SrUthi (vEdhas) “*bAlyEna thishtAsEth*” (let the *brahmagyAni* (most knowledgeable) be like a child), *kumararuLLIr* could be construed to mean that those with knowledge would have the heart of a child.
+
+**pOm** – go immediately.
+
+We will take up the 45^(th) pAsuram next.
+</details>
 </details>
 
 ## ४५ पुरिन्दु मलरिट्ट
@@ -2448,6 +6127,79 @@ and the people on the earth:
 <details><summary>गरणि-विस्तारः - DP_२४२६ - ४४</summary>
 
 आळ्वाररु हेळुत्तारॆ- सर्वव्यापियाद भगवन्तनु, भूलोकवासिगळिगू कृपॆमाडि, तिरुवॆङ्कटगिरिय शिखरदल्लि बन्दु ऎल्लरिगू तिळियुवन्तॆ नॆलसिद्दानॆ. प्रकृतिरम्यवू, बॆट्टदझरिगळिन्द तुम्बिद्दू आद तिरुवॆङ्कटगिरियु, ई कारणदिन्द, देवादिदेवतॆगळिगू नित्यसूरिगळिगू, भूलोकवासिगळिगू सुखशान्तियन्नु नीडुव निधियागिदॆ.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**पुण्डरीगम् पादम्** = तिरुवडित् तामरैगळिल्  
+**पुरिन्दु** = अऩ्बु पूण्डु  
+**मलर् इट्टु** = पुष्पङ्गळैप् पणिमाऱि  
+**परिन्दु** = मङ्गळासासनम् पण्णि  
+**पडुगाडु निऱ्‌प** = वॆट्टि वीऴ्त्त मरङ्गळ् पोले काल् पेरामल् निऱ्‌कुम्बडियाग  
+**ऎङ्गुम्** = सगल प्रदेसङ्गळिलुम्  
+**तॆरिन्दु** = विळङ्गि  
+**ताऩ् ओङ्गि निऩ्गिऩ्ऱाऩ्** = कुणङ्गळाल् पॆरुमै पॆऱ्‌ऱु ऎऴुन्दरुळियिरुक्कुम् पॆरुमाऩुडैयदाय्  
+**तण् अरुवि वेङ्गडमे** = कुळिर्न्द अरुविगळै युडैत्ताऩ तिरुमलैये  
+**वाऩोर्क्कुम्** = नित्यसूरिगळुक्कुम्  
+**मण्णोर्क्कुम्** = निलत्तेवराऩ श्रीवैष्णवर्गळुक्कुम्  
+**वैप्पु** = निदियायिरुक्कुम्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+तिरुमलै इन्निलत्तिलुळ्ळ संसारिगळुक्कु मात्तिरम् प्राप्यमऩ्ऱु, वाऩुलगत्तुळ्ळ निर्यसूरिगळुक्कुम् प्राप्यमॆऩ्गिऱार्। आदारत्तुडऩ् तिरुवडित् तामरैगळिल् पुष्पङ्गळैप् पणिमाऱि ‘ पल्लाण्डु पल्लाण्डु‘ ऎऩ्ऱुम् ‘जिदम्दे पुण्डरीगाक्ष!‘ ऎऩ्ऱुम् मङ्गळासलासनम् पण्णि, काल्बॆयर्न्दु वॆळियिल् पोग माट्टामल् अव्विडत्तिलेये अऩ्बर् कुडिगॊण्डिरुक्कुम्बडियागक् कडाक्षित्तरुळ्गिऩ्ऱ श्रीनिवासऩ् नित्यवासम् पण्णुमिडमाय्, कुळिर्न्द अरुविगळ् पाय्न्दु पोक्यमाऩ तिरुवेङ्गडङ्मलै नित्यसूगऩोडु संसारिगळोडु वासियऱ अऩैवर्क्कुम् पुगलिडमायिरुक्किऩ्ऱदु ऎऩ्ऱदायिऱ्‌कु। परिन्दु -  परिवावदु पयसङ्गै पण्णुदऱ्‌कु इडमल्लादविडत्तिल् पयसङ्गै पण्णि अऩ्बु पाराट्टुदल् काप्पिडुदलैच् चॊऩ्ऩबडि। पडुगाडुनिऱ्‌प – पडुगाडुबोल् निऱ्‌कुम्बडियाग ऎऩ्ऱबडि, उवमवुरुबु तॊक्किक्किडक्किऱदु, वॆट्टित्तळ्ळप्पट्ट मरङ्गळैप् पडुगाडु ऎऩ्गिऱदु। अदुबोल् निऱ्‌कुम्बडियाग वॆऩ्ऱदु। – अम्मरङ्गळ् आडादु असैयादु अव्विडत्तिलेये किडप्पदुबोल् किडक्कुम्बडियाग ऎऩ्ऱवाऱु वैप्पु - निदि पूमिक्कुळ् पुदैत्तु वैक्कप्पडुवदु कारणक्कुऱि निदिबोल् विरुम्बत्तगुमॆऩ्गै।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+In the previous pAsurams, [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) had mentioned that thiruvEngadamalai (thirumalai) is the goal for samsAris by saying “*senRu vaNanguminO sENuyar vEngadaththai*” and “*pozhil vEngadamalaikkE pOm*”. In this pAsuram he says that thirumalai is the goal for not only the ordinary samsAris but it is so for the distinguished nithyasUris too.
+
+Let us go through the pAsuram and its meanings:
+
+*purindhu malarittup puNdarIgappAdham*  
+*parindhu padu kAdu niRpa therindhengum*  
+*thAnOngi niRkinRAn thaNNaruvi vEngadamE*  
+*vAnOrkkum maNNOrkkum vaippu*
+
+****Word for Word Meanings****
+
+puNdaraIgappAdham – at the divine lotus-like feet  
+purindhu – with affection  
+malarittu – offering flowers  
+parindhu – praise [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)  
+padu kAdu niRpa – prostrating before emperumAn like a tree lies after being felled  
+engum – at all places  
+therindhu – being seen  
+thAn Ongi ninRAn – emperumAn who has taken residence, with his great auspicious qualities, such emperumAn’s  
+thaN aruvi vEngadamE – only thirumalai with cool streams  
+vAnOrkkum – for nithyasUris (permanent dwellers of SrIvaikuNtam)  
+maNNOrkkum – for people of this world too  
+vaippu – like a treasure
+
+****vyAkyAnam****
+
+**puNdarIgappAdham** – Just as it is mentioned in SrI vishNu suktham “*vishNOr padhE paramE madhva uthsa:* ” (streams of honey are dripping from the supremely divine feet of vishNu) and in [thiruvAimozhi 1-5-8](https://divyaprabandham.koyil.org/index.php/2015/08/thiruvaimozhi-1-5-8-unday-ulagu/) “*thEnE malarum thiruppAdham*” (the divine feet from which honey will drip), the divine feet of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) which are very sweet like lotus from which honey is dripping.
+
+**purindhu malar ittu** – offering flower etc with lot of affection. Reference to flower is equivalent to inclusion of water, lamp, smoke (incense) etc \[which are used in *thiruvArAdhanam*, the daily worship of emperumAn\].
+
+**parindhu padu kAdu niRpa** – devotees will be worried about the place, saying “it is an area with lot of danger. What will happen?” They will prostrate before [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) there, like trees which have been felled in dense forests.
+
+**therindhu engum thAnOngi niRkinRAn** – one who is standing majestically atop the hill, displaying his auspicious qualities such as simplicity etc so that they can be seen by all. Just as it is mentioned in [thiruvAimozhi 4-5-10](https://divyaprabandham.koyil.org/index.php/2017/02/thiruvaimozhi-4-5-10-undum-umizhndhum/) “*kaNdavARRAl thanadhE ulagena ninRAn* ” (he stood in such a manner that it was evident to those who saw him that the world is his).
+
+**padukAdu niRpath therindhengum thAnOngi niRkinRAn** – amidst the fallen trees, he stands tall like a huge tree which is standing firmly. Isn’t he praised by vEdhas, such as “*vruksha iva sthabdha:*” (supreme being is standing like the tree which does not bow)!
+
+**thaNNaruvi vEngadamE** – it is a place which has cool streams which remove the heat from [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as well as his followers.
+
+**vAnOrkkum maNNOrkkum vaippu** – it will be like a huge benefit, similar to a treasure, for both nithyasUris and samsAris.
+
+**maNNOr** – this could be construed as SrIvaishNavas from samsAram.
+
+We will take up the 46^(th) pAsuram next.
 </details>
 </details>
 
@@ -2502,6 +6254,89 @@ that would be wonderful:
 
 आळ्वाररु हेळुत्तारॆ- आनॆयन्थ प्राणिगळू सह भगवन्तनल्लि भक्तियिट्टु, पूर्णचन्द्रनन्ने अल्लि सदा बॆळगुव मङ्गळदीपवन्नागि माडिबिडबेकॆन्दु आशिसुवन्तॆ. चन्द्रनन्नु हिडिदु निल्लिसलु यत्निसुववन्तॆ. अन्थ श्रेष्ठवाद तिरुमलॆयन्नु प्रदक्षिणॆमाडुवुदु नाडिन जनक्कॆल्ल परम श्रेयस्कर.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**मा मदियै** = ‘सिऱन्द (इन्द) सन्दिरऩै  
+**मणि विळक्कु आ** = मङ्गळ तीबमाग  
+**वैप्पऩ् ऎऩ्ऱु** = (तिरुमुऩ्बे) वैक्कप्पडवेऩ् ऎऩ्ऱॆण्णि (अन्द सन्दिरऩैप् पिडिप्पदऱ्‌काग)  
+**कै नीट्टुम्** = उयरत्तूक्किऩ कै तूक्किऩबडिये यिरुक्किऱ  
+**याऩैयै** = ऒरुयाऩैयै (पिडिप्पदऱ्‌काग)  
+**ऎप्पाडुम्** = नाऱ्‌पुऱमुम्  
+**वेडु वळैक्क** = वेडर् सूऴ्न्दु कॊळ्ळ  
+**कुऱवर्** = (अङ्गुळ्ळ) कुऱवर्गळ्  
+**विल् ऎडुक्कुम्** = (अव्याऩैयिऩ् मेल् पिरयोगिक्क) विल्लै ऎडुत्तुक्कॊण्डु पोगुमिडमाऩ  
+**वेङ्गडमे** = तिरुमलैयैये  
+**नाडु** = नाट्टिलुळ्ळारऩैवरुम्  
+**वळैत्तु** = पिरदक्षिणम् पण्णि  
+**आडुदुम् एल्** = (मगिऴ्च्चिक्कुप् पोक्कु वीडाग) नर्त्तऩम् पण्णप् पॆऱ्‌ऱाल्  
+**नऩ्ऱु** = नल्लदु
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+तिरुमलैयिल् निगऴुम् ऒरु निगऴ्च्चियै वरुणिक्किऩ्ऱारिदिल्। आगायत्तिले अऴगिय विळक्कुप्पोल् तोऩ्ऱुम् सन्दिरऩैक् कण्ड ऒरु याऩैयाऩदु ‘इदऩै नमदु तुदिक्कैयिऩाल् पिडित् तॆडुत्तु श्रीनिवासऩ् सन्निदियिल् नन्दाविळक्काग वैत्तिट्टाल् नऩ्ऱायिरुक्कुम्‘ ऎऩ्ऱु करुदि अच्चनदिरऩैप् पिडिप्पदऱ्‌काग नीट्टिऩ कै नीट्टिऩबडिये यिरुक्कैयिल् अव्याऩैयिऩ् नोक्कमॆल्लाम् सन्दिरऩैप् पिडिप्पदागिऱ अक्कारिय मॆऩ्ऱिलेये ऊऩ्ऱियिरुन्ददऩाल् अन्द अन्यबरत्वत्तैये पऱ्‌ऱासागक् कॊण्डु वेडर्गळ् मॆल्ल अरुगिल् वन्दु वळैत्तुक्कॊळ्ळ कुऱवर् अम्बु तॊडुक्किऩ्ऱऩराम्, आग इप्पडिप्पट्ट निगऴ्च्चिक्कु इडमाऩ तिरुमलैयै नामॆल्लारुम् वलम् वन्दु मगिऴ्न्दु कूत्ताडुवोमायिऩ् इदुवे नमक्कु स्वरुबम् ऎऩ्ऱारायिऱ्‌ऱु। तिरुमलै सन्दिरमण्डलत्तै ऎट्टियिरुक्किऩ्ऱदॆऩ्ऱु अदऩ् ऒक्कम् वॆळियिडप्पट्टदामिदऩाल्, मलैगळिल् सन्दिरऩै मिक्क समीबत्तिलिरुप्पदागक् काणुम् मलैप्पिराणिगळ् अवऩैक् कैक्कॊळ्ळ विरुम्बिप् पल मुयऱ्‌सिगळ् सॆय्वदु इयल्बु, १।“नञ्जुमिऴ् नागमॆऴुन् दणवि नळिर्मामदियैच् चॆञ्जुडर् नावळैक्कुन् दिरुमालिरुञ्जोलैयदे“ ऎऩ्ऱदुङ्गाण्ग। मामदियै मालुक्कु मणिविळक्का वैप्पऩ् ऎऩ्ऱु कै नीट्टुम् याऩैयै ऎऩ्गिऱारे आऴ्वार्, याऩै सन्दिरऩैप्पिडिक्क मुयऱ्‌सिसॆय्वदु वॆळिक्कुत् तॆरियुमेयऩ्ऱि इऩ्ऩ कारियत्तिऱ्‌काग अदऩैप् पिडिक्क मुयल्गिऱदु ऎऩ्बदु तॆरियमाट्टादे, तिरुमलैयप्पऩुक्कु नन्दाविळक्काग वैप्पदऱ्‌कुप् पिडिक्क मुयल्गिऩ्ऱदॆऩ्ऱु आऴ्वार् ऎङ्ङऩे अऱिन्दार्? ऎऩ्ऱु सिलर् केट्कक् कूडुम् तिरुमलैयिल् पिऱक्कप्पॆऱ्‌ऱ पॆरुमैयिऩाल् अव्याऩैक्कु इप्पडिप्पट्ट नऱ्‌करुत्ते इरुक्कत्तगुम् ऎऩ्ऱु तिरुवुळ्ळम् पऱ्‌ऱिऩरॆऩ्ग। अऩ्ऱियुम्, २। “वायुन्दिरैयुगळुम्“ ऎऩ्गिऱ तिरुवाय्मॊऴियिऱ्‌पडिये पिऱर् सॆय्युम् कारियङ्गळैयॆल्लाम् ताम् सॆय्युङ् गारियङ्गळ्बोल् पगवत् विषय प्रावण्यत्ताल् सॆय्वऩवागवे कॊळ्वदुम् मॆय्यऩ्बर्गळिऩ् वऴक्कमागुम्। आऴ्वार् सन्दिरऩैप् पार्क्कुम्बोदु “इवऩ् तिरुवेङ्गडमुडैयाऩुक्कु नन्दाविळक्काग अमैयत्तरुम्“ ऎऩ्ऱु तोऱ्‌ऱवे, इत्तोऱ्‌ऱमे अव्विडत्तु याऩैक्कुम् इरुन्द्तागक् कॊण्डु कूऱुदल् पॊरुन्दियदे। ईऱ्‌ऱडियिल् “आडुदुमेल्“ “आडुदिरेल्“ ऎऩ्बऩ पाड पेदङ्गळ्।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) asks in this pAsuram as to whether the entire country shouldn’t worship the hills whose ignorant animals and the lowly knowledgeable hilly people carry out service to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and his followers.
+
+Let us go through the pAsuram and its meanings:
+
+*vaippan maNiviLakkA mAmadhiyai mAlukkenRu*  
+*eppozhudhum kai nIttum yAnaiyai eppAdum*  
+*vEduvaLaikkak kuRavar villedukkum vEngadamE*  
+*nAdu vaLaiththu AdudhumEl nanRu*
+
+****Word for Word Meanings****
+
+mA madhiyai – (this) distinguished chandhra (moon)  
+mAlukku – for thiruvEngadamudaiyAn  
+maNiviLakkA – as an auspicious lamp  
+vaippan enRu – vowing to keep it (before [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/))
+
+(to catch that chandhra)  
+eppozhudhum – always  
+kai nIttum – holding its raised trunk, aloft  
+yAnai – one elephant
+
+(to catch which)  
+eppAdum vEdu – the hunters from outer peripheries  
+vaLaikka – to surround  
+kuRavar – the hilly people of thiruvEngadam  
+vil edukkum – taking to their bows (to oppose such hunters)  
+vEngadamE – only thirumalai  
+nAdu – all the people in the world  
+vaLaiththu – to carry out *pradhikshaNa* (circum-ambulation)  
+Adudhum El – if they dance (to express their happiness)  
+nanRu – it is good
+
+****vyAkyAnam****
+
+**vaippan maNiviLakkA mAmadhiyai mAlukku enRu eppOdhum kai nIttum yAnaiyai** – this is the nature of animals in thiruvEngadam. An elephant which is living in thiruvEngadam happens to see the moon one night. Since it is as mentioned in this [thiruvandhAdhi 43^(rd) pAsuram](https://divyaprabandham.koyil.org/index.php/2018/07/nanmugan-thiruvandhadhi-43/) “*mangulthOy senni vadavEngadam*” (vEngadam whose hills reach up to the skies), the elephant stretches out its trunk in order to keep the moon as *nandhAviLakku* (perpetual lamp which is lit inside sanctum sanctorum) for [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) (lord of all). Though it could not catch when it stretched its trunk once, since it is a service being rendered for emperumAn, out of deep desire, it keeps its truck aloft to somehow catch the moon. It appears that due to the distinction of the place \[being a divine abode\] even animals in the forest have a deep affection for [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+
+**eppAdum vEdu vaLaikka** – since they do not live in this divine abode, the hunters who come from other places (peripheral areas) who have rajas and thamas qualities only (passionate and ignorant respectively) and who have come here to catch the elephant, surround it on seeing it. The elephant, which is engaged in rendering service to emperumAn, being devoted to something else, does not see the hunters around.
+
+What will happen to the elephant?
+
+**kuRavar villedukkum** – the hilly people (tribals) who live in thiruvEngadam, in order to oppose the hunters and drive them out, take their bows.
+
+**eppAdum vEdu … kuRavar** – since the hunters have been identified with the adjective *eppAdum* and the hilly people have not been identified with any such adjective, it is implied that the hilly people are from thiruvEngadam. Since the hunters are not residing in the divine abode, they carry out a cruel deed which is in line with their clan. While the hilly people are also from a cruel clan only, since they live in a divine abode, they have become *sAthvika* (those who have only good qualities). They exhibit their cruel nature towards the hunters, instead.
+
+**eppAdurm vEdu … kuRavar** – there is no difference in the cruel nature of the hunters and hilly people, coming from their clans. Living \[and not living\] in the divine abode creates a huge difference in their qualities.
+
+**kuRavar villedukkum vEngadamE nAduvaLaiththu AdudhumEl nanRu** – if ignorant as well as knowledgeable people can go and dance around the thiruvEngadamalai, which gives knowledge even to the ignorant people, it will do the country a lot of good.
+
+**vEdu vaLaikkak kuRavar villedukkum vEngadamE … nanRu** – when there is protection for even animals in the divine abode, should one talk about it for people?
+
+We will take up the 47^(th) pAsuram next.
+</details>
 </details>
 
 ## ४७ नन्मणिवण्णनूर् आळियुम्
@@ -2555,6 +6390,79 @@ are where the sapphire-colored lord stays:
 
 तिरुमलै ऎष्टु पुरातनवादद्दु ऎन्दु तोरिसुवुदक्कॆ इदॊन्दु साक्षि इद्दन्तॆ.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**आळियुम्** = याळिगळुम्  
+**कोळ् अरियुम्** = वलिमै तङ्गिय सिङ्गङ्गळुम्  
+**पॊऩ्** = पॊऩ्गळुम्  
+**मणियुम्** = माणिक्कङ्गळुम्  
+**मुत्तमुम्** = मुत्तुक्कळुम्  
+**पू मरमुम्** = पूत्त मरङ्गळुम्  
+**पल मणि नीरोडु पॊरुदु उरुळुम् काऩमुम्** = पलवगैप्पट्ट रत्ऩङ्गळ् अरुविगळोडे कलन्दु उरुण्डु विऴप्पॆऱ्‌ऱ काडुगळुम्  
+**वाऩरमुम्** = कुरङ्गुगळुम्  
+**वेडुम्** = वेडच्चादियुमागिऱ इवऱ्‌ऱै  
+**उडै** = उडैयदाऩ  
+**वेङ्गडम्** = तिरुमलैयाऩदु  
+**नल् मणि वण्णऩ् ऊर्** = नल्ल नीलरत्ऩम् पोऩ्ऱ वडिवै युडैयऩाऩ अप्पऩुडैय वासस्ताऩमाम्
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+तिरुमलैयि लॆऴुन्दरुळियिरुक्किऩ्ऱ तिरुवेङ्गडमुडैयाऩ् तमक्कु ऎप्पडि उत्तेच्यऩो अप्पडिये अव्विडत्तुळ सगल पदार्त्तङ्गळुम् उत्तेच्यम् ऎऩ्बदु वॆळिप्पड इप्पासुर मरुळिच्चॆय्गिऱारॆऩ्ग। याळिगळ्, सिङ्गङ्गळ्, नवरत्ऩङ्गळ्, पुष्पव्रुक्षङ्गळ्, नवमणिगळैक् कॊऴित्तुक्कॊण्डु वन्दु वीऴ्गिऩ्ऱ अरुविगळ् पायप्पॆऱ्‌ऱ काडुगळ्, कुरङ्गुगळ्, वेडर्गळ् आगिय इवैयॆल्लावऱ्‌ऱैयु मुडैत्ताऩ तिरुमलै मणिवण्णऩुडैय तिरुप्पदि ऎऩ्गै।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+In the previous pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) spoke about an elephant. In this pAsuram, he mentions about many different types of materials which have no knowledge at all, getting knowledge similar to nithyasUris and carrying out service to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+
+Let us go through the pAsuram and its meanings:
+
+*nanmaNi vaNNanUr ALiyum kOLariyum*  
+*ponmaNiyum muththamum pUmaramum*  
+*panmaNi nIrodu porudhuruLum kAnamum vAnaramum*  
+*vEdumudai vEngadam*
+
+****Word for Word Meanings****
+
+ALiyum – yALis (an extinct animal which is like a lion, with an additional trunk)  
+kOL ariyum – the powerful lions  
+pon – gold  
+maNi – carbuncles  
+muththamum – pearls  
+pU maaramum – trees with blossomed flowers  
+pal maNi nIrodu porudhu uruLum kAnamum – forests with streams wherein many different types of gemstones will mix together and roll down  
+vAnaramum – monkeys  
+vEdum – hunters’ tribes  
+udai – having (all the aforementioned entities)  
+vEngadam – thirumalai  
+nal maNivaNNan Ur – residing place of [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) (lord of all) who has the form of a blue coloured good gemstone
+
+****vyAkyAnam****
+
+**nanmaNi vaNNanUr** – residential place of one who has a complexion and basic nature similar to a good, blue gemstone. *vaNNam **–*** complexion; basic nature. In terms of his complexion, he is invaluable like a gemstone. [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) has a simplicity which is similar to folding the gemstone in a piece of cloth and putting it inside a pocket. If it is lost, life will be worthless and if it is present, one can sustain oneself. Since emperumAn has qualities seeing which everyone will fall at his divine feet, he is compared to the gemstone and hence is called as *maNivaNNan*.
+
+**nanmaNivaNNan** – actually, the gemstones which are seen in samsAram are not even a patch on emperumAn. Hence [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) calls him as *nanmaNivaNNan* thus qualifying the gemstone; emperumAn doesn’t have the faults of gemstones such as being hard, being small etc.
+
+**Ur** – When AzhwAr is subsequently going to say “*kAnamum vAnaramum vEdum udai vEngadam*”, is it apt to refer to thirumalai as *Ur* (town)? Isn’t it apt to be referred to as mountain or forest? *Ur* is defined as one which is fit for protection by the king. SrI rAma left ayOdhyA and went to the forest only because the sages living in the forest were to be saved from the fear of demons. Thus forest became country. sumithrA tells lakshmaNa even as he is leaving for the forest along with SrI rAma and sIthAppirAtti, as in SrI rAmAyaNam ayOdhyA kANdam 40-8 “*ayOdhyA adavIm vidhdhi*” (know the forest as ayOdhyA). Thus whatever is to be protected becomes *Ur*. As per this description, thirumalai which welcomes lowly people too and gives them protection is fit to be called as *Ur*.
+
+The pAsuram talks now about those who are protected . . .
+
+**ALiyum kOLariyum** – yALis and lions, which are always inimical to each other, forget their enmity and carry out service to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) together at thirumalai.
+
+**ponnum maNiyum muththamum pUmaramum panmaNi nIrodu porudhuruLum kAnamum vAnaramum vEdum udai vEngadam** – even [achEthana (insentient) entities](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/) such as gold, carbuncles etc which have no knowledge, acquire knowledge due to the greatness of emperumAn and carry out service to him. The pride of this place is that even those with knowledge pray that they would like to be born as a stork in the pond at thiruvEngadam or as a fish in the river there or a flower or a pillar there (reference here is to [kulaSEkara AzhwAr](http://acharyas.koyil.org/index.php/kulasekarazhwar/)).
+
+**ponnum ….vEdumudai vEngadam nanmaNi vaNNanUr** – This is the place which welcomes even those who have lower levels of knowledge and protects them, where [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) resides with joy. Isn’t this place, which makes even samsAris to become nithyasUris, better than paramapadham where he protects nithyasUris (eternal residents of paramapadham) and mukthas (liberated souls who have attained paramapadham)!
+
+**ALiyUm ….** – periyavAchchAn piLLai, the commentator for this dhivyaprabandham, has written “*thirumalaiyil varththikkum nithyasUrigaLaich chollugiRadhu*” ((ALiyum) refers to nithyasUris who dwell in thirumalai). There are two ways in which this could be interpreted. One is that the animals etc which live in thirumalai, after getting an interest in [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) related matters, carry out service to emperumAn similar to the way nithyasUris carry out. Another is that nithyasUris, in order to enjoy the simplicity of emperumAn at thirumalai, take the forms of achEthana as well as chEthana entities (insentient and sentient) such as gold, carbuncles, yALis, lions etc and carry out service to him here. This second interpretation is based on SrI parASara bhattar’s SrI rangarAja sthavam 1-33 SlOkam “*ahruthasahajagAsyAs sUraya: srasthabandhA: vimalacharamadhEhA ithyamI rangadhAma:* I *mahitha manujathiryak sthAvarathvA: SrayanthE sunIyathamithi ha sma prAhUrEbyO nama: sthAth* II ” (elders have said that nithyasUris who do not ever let go of their basic nature of carrying out service to emperumAn, mukthas who have severed their connection with samsAram and mumukshus who have got rid of their sins and are having their final physical form , willingly take the forms of human species, animal species such as cows and birds and botanical species and attain SrIrangam always. My salutations to them!)
+
+We will go on to the 48^(th) pAsuram next.
+</details>
 </details>
 
 ## ४८ वेङ्गडमे विण्णोर्तॊऴुवदुवुम्,
@@ -2598,6 +6506,85 @@ abides, protecting the gods in the sky and killing the Asurans:
 <details><summary>गरणि-गद्यानुवादः - DP_२४२९ - ४७</summary>
 
 नित्यसूरिगळु सत्यवाद तम्म सहजस्वभावदिन्द भजिसि पूजिसुवुदू तिरुमलैये. देहेन्द्रियगळु माडिद पापगळन्नू रोगरुजिनादि दुःखसङ्कटगळन्नू तीरिसुवुदू तिरुमलॆये. दानवरन्न् नाशपडिसलु तन्न चक्रायुधवन्नु तॊट्टु देवतॆगळन्नु रक्षिसिदवन पर्वतवू तिरुमलॆये. 
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**विण्णोर्** = नित्यसूरिगळाल्  
+**मॆय्म्मैयाल्** = उण्मैयाऩ पक्तियुडऩे  
+**तॊऴुवदुवुम्** = आच्रयिक्कप्पडुवदुम्  
+**वेङ्गडमे** = तिरुमलैये  
+**विऩै** = पावङ्गळैयुम्  
+**मॆय् नोय्** = उडम्बैप् पऱ्‌ऱिऩ नोय्गळैयुम्  
+**तीर्प्पदुवुम्** = पोक्कडिक्कवल्लदुम्  
+**वेङ्गडमे** = तिरुमलैये  
+**ताऩवर् वीऴ** = असुरर्गळ् माळुम्बडि  
+**तऩ् आऴिबडै तॊट्टु** = तऩदु सक्रायुदत्तैप् पिडित्तु  
+**वाऩवरै** = तेवर्गळै  
+**काप्पाऩ्** = कात्तरुळुमॆम् पॆरुमाऩुडैय  
+**मलै** = तिरुमलै  
+**वेङ्गडमे** = तिरुवेङ्गडमेयायम्
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+“सदा पच्यन्दि सूरय:“ ऎऩ्गिऱबडिये नित्यसूरिगळ् परमबदत्तिले ऎम्बॆरुमाऩै इडैविडादु अनुबवीक्कप्पॆऱ्‌ऱालुम् अङ्गे परत्वत्तिऱ्‌कु उरिय मेऩ्मैक्कुणङ्गळै अनुबविगलायिरुक्कुमेयऩ्ऱि सौलप्यसौसीलयङ्गळुक् कुप्पाङ्गाऩ ऎळिमैक्कुणङ्गळै इन्निलत्तिले वन्दु अनुबविक्कवेण्डियिरुप्पदाल् अन्द सीलादिगुणङ्गळै यनुबविप्पदऱ्‌कागत् तिरुमलैयिल् वन्दु तॊऴुम्बडियैक् कूऱुवदु मुदलडि। ‘वेङ्गडम्‘ ऎऩ्ऱ तिरुनामत्तिऩ् अवयवार्त्तत्तैत् तिरुवुळ्ळम्बऱ्‌ऱि इरण्डामडि अरुळिच्चॆय्यप्पट्टदु। वेङ्गड पदत्तिऱ्‌कु संस्क्रुद रीदियिल् पॊरुळ् विवरिक्कुमिडत्तु, वेम्बावम्, कडम् – ऎरित्तल्, पावङ्गळै ऎरिप्पदऩाल् वेङ्गडमॆऩ्ऱु पॆयर् पॆऱ्‌ऱदु ऎऩ्ऱु निरुक्तियुळ्ळदु। “वेमित्य॥।उच्यदे“ ऎऩ्ऱदु काण्ग। “वॆङ्गॊडुम्बवङ्गळॆल्लाम् वॆन्दिडच् चॆय्वदाल् नल्, मङ्गलम् पॊरुन्दुञ्जीर् वेङ्गडमलै यादॆऩ्ऱु“ ऎऩ्ऩुम् पुराणच् चॆय्युळुमुणर्ग। तिरुमलैयिऩ् मेऱ्‌किलुळ्ळ नन्दनबुरमॆऩ्ऩुम् ऊरिल् पुरन्दरऩॆऩ्ऩुम् प्राह्मणोत्तमऩदु कुमारऩागिय मादवऩॆऩ्बवऩ् तऩ् मऩैवियागिय सन्दर्रेगैयॆऩ्बवळोडु पूञ्जोलैयिऱ्‌ सॆऩ्ऱु विळैयाडिक् कॊण्डिरुक्कैयिल् मालिनियॆऩ्बाळॊरु सण्डाळ कऩ्ऩिगैयिऩ् कट्टऴगैक्कण्डु कामुऱ्‌ऱु अवळैक्कूडि मऩैयाळैत् तुऱन्दु अप्पुलैमङ्गैयुडऩे सॆऩ्ऱु पुलाल् नुगर्न्दुम् कट्कुडित्तुम् कैप्पॊरुळ् मुऴुवदैयुम् इऴन्दु पिऩ्बु वऴिबऱित्तल् उयिर्गॊलै मुदलिय कॊडुन्दॊऴिल्बुरिन्दु पॊरुळ्सेर्त्तु अवळुक्कुक् कॊडुत्तुवन्दु मुडिविल् तरित्रऩागिप् पलनोय्गळै युमडैन्दु अवळाल् अगऱ्‌ऱप्पट्टवऩाय्प् पल पावमुन्दॊडरप् पित्तऩ्बोल अलैन्दु तिरिन्दु इत्तिरुमलैयै अडैन्दमात्तिरत्तिल् तऩदु तीविऩैयॆल्लाम् साम्बलागप्पॆऱ्‌ऱु मुऩ्ऩैय प्रह्मदेजस्सैप् पॊरुन्दि नल्लऱिवुगॊण्डु तिरुमालैच् चेवित्तु वऴिबट्टुप् परमबदमडैन्ददऩाल् इदऱ्‌कु ‘वेङ्गडासलम्‘ ऎऩ्ऩुम् पॆयर् निगऴ्न्ददॆऩ्ऱु वडमॊऴियिल् प्रह्माण्ड पुराणत्तिलुम् पविष्योत्तर पुराणत्तिलुम् कूऱप्पडुदल् काण्ग। इङ्ङऩे पल इदिहासङ्गळुण्डु। तिरुमलै नोय्दीर्क्कुम् विषयम् इप्पोदुम् पिरत्यक्षमाग अऩैवरुङ् गाणत्तक्कदाम्। तेवजादिक्कु असुरजादियाल् नेरुन् दुऩ्बङ्गळैत् तिरुवाऴियाल् तॊलैत्तुक् कात्तरुळुमॆम्बॆरुमाऩ् अप्पडिये नम्बोऩ्ऱ आच्रिदर्गळिऩुडैयवुम् तुऩ्बङ्गळैत् तॊलैत्तरुळ ऎऴुन्दरुळियिरुक्कुमिडम् तिरुमलै ऎऩ्बऩ पिऩ्ऩडिगळ्। ताऩवर्-वडसॊल्। ऐ-सारियै।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says that it is thirumalai alone which nithyasUris worship and which removes the ills of samsAris.
+
+Let us go through the pAsuram and its meanings:
+
+*vEngadamE viNNOr thozhuvadhuvum meymmaiyAl*  
+*vEngadamE mey vinai nOy thIrppadhuvum vEngadamE*  
+*dhAnavarai vIzhath thannAzhip padai thottu*  
+*vAnavaraik kAppAn malai*
+
+****Word for Word Meanings****
+
+viNNOr – nithyasUris (permanent dwellers of SrIvaikuNtam)  
+meymmaiyAl – with true devotion  
+thozhuvadhuvum – worship  
+vEngadamE – only thirumalai  
+mey vinai – indelible sins (which cannot be got rid of, without experiencing)  
+mey nOy – ills of the body  
+thIrppadhuvum – gets rid of  
+vEngadamE – only thirumalai  
+dhAnavar vIzha – to destroy the demons  
+than Azhi padai thottu – wielding his chakrAyudham (the weapon of divine disc)  
+vAnavarai – dhEvas (celestial entities)  
+kAppAn – [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who protects, his  
+malai – thirumalai  
+vEngadamE – it is only thiruvEngadam
+
+****vyAkyAnam****
+
+**vEngadamE viNNOr thozhuvadhuvum meymmaiyAl** – Since [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says “*meymmaiyAl thozhuvadhuvum*” and later in the pAsuram says “*vAnavraikkAppAn*”, the term *viNNOr* here refers to nithyasUris.
+
+**meymmaiyAl thozhuvadhuvum** – it appears that there are two different types of worship – a true worship and a false one. When dhEvas (including brahmA) worship him on account of their karma (effect of past deeds) as mentioned in the [42^(nd) pAsuram](https://divyaprabandham.koyil.org/index.php/2018/07/nanmugan-thiruvandhadhi-42/) of this prabandham “*kadikkamala nAnmuganum kaNmUnRaththAnum adikkamalam ittEththum angu*”, even though they consider [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as the means, they will worship him with their position, wealth etc as their goal. This is falsified worship. On the other hand, nithyasUris will consider thirumalai, his dwelling place, as the means and goal and worship him. This is true worship. For those who worship him without a purity of mind, since their goal is different, the worship is false while for those who worship him considering him as everything, this natural worship becomes true worship.
+
+**vEngadamE meyvinai nOy thIrppadhuvum** – apart from being the goal for nithyasUris, thirumalai also removes the undesirables of samsAris (dwellers of materialistic world).
+
+**meyvinai** – strong sins which cannot be got rid of, without experiencing. Just as it is mentioned in brahmavaivarththam prakruthi kaNdam 26-70 “*avaSyanubOkthavyam krutham karma SubhASubham* I *nAbhuktham kshIyathE karma kalpakOtiSathairapi* II” (jIvan (sentient entity) has to experience the results of virtuous and viceful sins. Even if it takes a hundred crore kalpam (one kalpam is brahmA’s one day), the karmas will not disappear without experiencing), it is only thirumalai which removes sins.
+
+**nOy thIrppadhuvum vEngadamE** – it is only thirumalai which removes the ills which result as a consequence of such sins.
+
+**meyvinai nOy …** – it is only thirumalai which removes sins and ills which come due to connection with *SarIra* (physical form).
+
+**vEngadamE meyvinai nOy thirppadhuvum** – doesn’t the word *vEngadam,* which means “burning sins” indicate that it is capable of removing bodily ills? v*inai* would refer to sins and *nOy* would refer to the physical ills which come as a result of the sins.
+
+**vEngadamE dhAnavarai vIzhath …… vAnavarai kAppAn malai** – it is only thirumalai which is the residence of the one who dons the divine disc to annihilate the demons and provide dwelling place for celestial entities, thus protecting them.
+
+**Azhippadai thottu** – there is no need even to release chakraththAzhwAn (divine disc). It is enough if [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) just touches the disc in order to annihilate the gang of demons.
+
+We will move on to the 49^(th) pAsuram next.
 </details>
 </details>
 
@@ -2652,6 +6639,81 @@ is the only thing that all devotees should do:
 देवदानवर नडुवॆ पदेपदे युद्धनडॆयुत्तले इत्तु. दानवर किरुकुळदिन्द देवतॆगळन्नु तप्पिसलु, देवतॆगळन्नु अमररन्नागिसलु भगवन्तनु अवरिब्बरन्नू पाल्गडलन्नु मथिसि अमृतवन्नु पडॆयुवुदक्कॆ ऒप्पिसिदनु. अनन्तर मेरु पर्वतवन्ने कडगोलागियू, वासुकियन्नु अदक्कॆ हग्गवागियू माडलायितु. कडलल्लि पर्वतवु मुळुगि होगदन्तॆ माडुवुदक्कागि भगवन्तने महाकूर्मनागि अवतरिसि अदर तळदल्लि निन्तु अदन्नु ऎत्ति हिडिदनु. पर्वतद तुदि अत्तित्त अलुगदन्तॆ, अदन्नु तन्न कैयॊन्दरिन्द हिडिदनु. पाल्गडलन्नु देवदानवरिन्द कडॆयिसिदनु. अदरिन्द पडॆद अमृतवन्नु दानवरिगॆ वञ्चिसि देवतॆगळिगॆ मात्रवे हञ्चि, अवरन्नु अमररन्नागिसिदनु. ऒब्ब राक्षसनु देवतॆगळ वेषदल्लि अमृतवन्नु पालुगॊण्डनॆन्दु तिळिदकूडले तन्न चक्रायुधदिन्द अवन तलॆयन्नु देहदिन्द तुण्डरिसिदनु. 
 
 आळ्वाररु हेळुत्तारॆ- पाल्गडलन्नु कडॆयुव दुस्साहसकार्यवन्नु माडि, अमृतवन्नु पडॆदु, देवतॆगळिगॆ हञ्चि, दानवरिन्द अवरन्नु रक्षिसिदवन तिरुनामगळन्नु कीर्तिसुत्तिरुवुदे ऎल्लर नालगॆगू तक्क मातु.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**मलै** = मन्दरबर्वदत्तै  
+**आमै मेल् वैत्तु** = कूर्मरूबियाऩ तऩ् मेल् वैत्तु  
+**वासुगियै** = वासुगिनागत्तै  
+**सुऱ्‌ऱि** = (कडै कयिऱागच्) चुऱ्‌ऱि  
+**आमैदाऩ्** = कूर्मरूबियागत् तिरुववदरित्त ताऩे  
+**ऒरु कै पऱ्‌ऱि** = (मलैयिऩुच्चियै) ऒरुगैयाले पिडित्तमुक्कि  
+**अलैयामल्** = नीर् वॆळियिल् पुरळामल्  
+**पीऱ** = (अमुदम्) पुऱप्पडुम्बडियाग  
+**कडैन्द** = (कडलैक्) कडैन्दरुळिऩ  
+**पॆरुमाऩ्** = ऎम्बॆरुमाऩुडैय  
+**तिरुनामम्** = तिरुनामङ्गळै  
+**कूऱुवदे** = वाय्विट्टुच् चॊल्लुवदे  
+**यावर्क्कुम्** = अऩैवर्क्कुम्  
+**कूऱ्‌ऱु** = वाय्प्पेच्चागक् कडवदु
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+कीऴ्प्पाट्टिल् “वाऩवरैक् काप्पाऩ्मलै“ ऎऩ्ऱार्, अप्पडि वाऩवरैक् कात्तरुळ्वदऱ्‌कागच् चॆय्दरुळिऩ सॆयल्गळिल् ऒऩ्ऱै अरुळिच्चॆय्गिऱारिदिल्। तुर्वास मामुऩिवर् तेवेन्दिरऩुक्कु अऩ्बुडऩ् अळित्तिट्ट पूमालैयै अवऩ् अलक्षियञ् जॆय्ददुगण्डु ‘इप्पडि सॆल्वच्चॆरुक्कुऱ्‌ऱ उऩ्ऩुडैय सॆल्वमॆल्लाम् कडलिल् ऒळिन्दु पोगक्कडवऩ‘ ऎऩ्ऱु सबिक्कवे, अप्पडिये पोय्विड, असुरर् वन्दु पॊरुदु अमरै वॆऩ्ऱुविट्टऩर्। पिऱगु तेवर्गळॆल्लारुम् तिरण्डुवन्दु ऎम्बॆरुमाऩैच् चरणमडैय, तिरुमाल् तिरुवरुळ्गूर्न्दु कडल्गडैन्दु अमुदमळित्तु वाऴ्वित्तऩऩ् ऎऩ्बदु पिरसित्तम्। अप्पोदु मन्दरमलैयै पूट्टिक् कडैन्दऩऩ्। मन्दागिय मन्दरमलै कडविलुळ्ळे अऴुन्दि विड, तेवर्गळ् वेण्डुगोळिऩाल् तिरुमाल् पॆरियदोर् आमै वडिवमॆडुत्तु अम्मलैयिऩ्गीऴे सॆऩ्ऱु अदऩैत् तऩदु मुदुगिऩ्मीदु कॊण्डु ताङ्गि अम्मलै कडलिल् अऴुन्दिविडामऱ्‌ कडैदऱ्‌कु उबयोगमाम्बडि अदऱ्‌कु आदारमाग ऎऴुन्दरुळियिरुन्दऩऩ् ऎऩ्बत्तुम् अऱियत्तक्कदु। “तलैयामै ताऩॊरुगैबऱ्‌ऱि“ ऎऩ्ऱ इरण्डामडियै ‘आमै (याऩ) ताऩ् ऒरुगै तलैबऱ्‌ऱि‘ ऎऩ्ऱु अन्वयित्तु उरैप्प। मुदलिल् कडल् कडैयुम्बोदु वासुगियिऩ् वालैप्पिडित्तुक्कॊण्ड तेवर्गळुम् तलैयैप् पिडित्तुक्कॊण्ड असुरर्गळुम् आगिय इरुदिऱत्तारुम् अदऩै वलियप् पिडित्तिऴुत्तुक्कडैय वल्लमैयिल्लादवराय्निऱ्‌क, अदु नोक्कि अत्तिरुमाल् ताऩ् ऒरु तिरुमेऩियैत्तरित्तुत् तेवर्गळ् पक्कत्तिलुम् वेऱॊरु तिरुमेऩियैत् तरित्तु असुरर् पक्कत्तिलुम् निऩ्ऱु कडैन्दरुळिऩमै कूऱप्पडुगिऩ्ऱदॆऩ्ग। मेले कॊन्दळियादबडि मलैयिऩुच्चियै ऒरु कैया लमुक्किऩबडियैक् कूऱुगिऩ्ऱ तॆऩ्ऱलुमाम्। आगविप्पडि परोबगारमे पोदुबोक्काऩ पॆरुमाऩुडैय तिरुनामङ्गळै वायारक् कूऱुवदे वाय्बडैत्त पलऩागुमॆऩ्ऱारायिऱ्‌ऱु।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+AzhwAr spoke about the simplicity of emperumAn in standing atop the hill and welcoming his followers. In this pAsuram, he speaks and feels joyous about the simplicity of emperumAn in lying below the hill and sustaining it.
+
+Let us go through the pAsuram and its meanings:
+
+*malaiyAmaimEl vaiththu vAsugiyaichchuRRi*  
+*thalaiyAmai thAnoru kai paRRi alaiyAmal*  
+*pIRak kadaindha perumAL thirunAmam*  
+*kURuvadhE yAvarkkum kURRu*
+
+****Word for Word Meanings****
+
+malai – manthara parvam (the mountain *manthara*, a celestial mountain)  
+Amai mEl vaiththu – atop the form of kUrma (tortoise ) i.e. on himself when he took incarnation in the form of tortoise  
+vAsugiyai – the serpent vAsuki  
+suRRi – coiling around the mountain (like a rope for churning)  
+Amai thAn – he himself, who incarnated as kUrmAvathAram  
+thalai oro kai paRRI – pressing the top of the mountain with one hand  
+alaiyAmal – ensuring that the water did not go out  
+pIRa – (nectar) to come out  
+kadaindha – churning (the ocean)  
+perumAn – emperumAn’s  
+thirunAmam – divine names  
+kURuvadhE – reciting aloud  
+yAvarkkum – for all  
+kURRu – let it become the norm for speaking
+
+****vyAkyAnam****
+
+**malai Amai mEl vaiththu** – keeping the mountain *manthara* atop himself, in the form of *kUrma* (tortoise). In order to protect the celestial entities who were without strength, emperumAn wanted to give them nectar by churning the milky ocean, *thiruppARkadal*. For this, he uprooted the mountain *manthara* and planted it in the ocean as churning staff and started churning. When it appeared that due to the churning motion, the mountain would sink in the ocean, emperumAn took the incarnation of kUrma (tortoise) and positioned himself below the mountain. AzhwAr is referring to this.
+
+**vAsugiyaich chuRRi** – coiling the huge snake vAsuki as the rope for chunring the ocean through the mountain.
+
+**Amai thAn oru kai paRRi** – while the mountain was supported from sinking in the ocean, during the process of churning, it would move sideways or go to the top. To prevent such motions, emperumAn held the top of the mountain with his own hand.
+
+**alaiyAmal pIRak kadaindha** – even after doing all these, dhEvas (celestial entities) and asuras (demonic entities) were not capable of churning the ocean. Hence emperumAn carried out this task too, himself.
+
+**alaiyAmal pIRak kadaindha** – ensuring that the ocean did not become rageful, as well as ensuring that the waters of the ocean did not spill over since a huge mountain was dropped into it as the churning staff, emperumAn churned the ocean such that nectar came out of the ocean as its essence. By this act of churning the inner sides of the ocean, emperumAn proved that he is the Lord of dhEvas too.
+
+**kadaindha perumAn** – we can say that by this one act, emperumAn made the celestial entities as his servitors.
+
+**perumAL thirunAmam kURuvadhE yAvarkkum kURRu** – reciting the divine names of emperumAn who transformed himself in order to carry out the task for *anyaprayOjanars* (those who seek him for other benefits) is the most apt act for both *anyaprayOjanars* and *ananyaprayOjanars* (those who seek emperumAn himself as the benefit), without any distinction.
+
+We will take up the 50^(th) pAsuram next.
 </details>
 </details>
 
@@ -2716,6 +6778,98 @@ is in my heart that praises him:
 
 आळ्वाररु हेळुत्तारॆ- भगवन्तनल्लि सम्पूर्णवागि शरणु हॊक्कु, अवन तिरुमन्त्रवन्नु सदा जपिसुत्तिरुवुदरिन्द, विषय वासनॆयन्नु कळॆदुकॊण्डु, पापगळिन्द परिशुद्धनागि, पुनर्जन्मक्कॆ ऎडॆकॊडदन्तॆ मुक्तियन्नु पडॆयुवुदे नानु कण्डुकॊण्डिरुव सुलभवाद मार्ग.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**कडल्** = तिरुप्पाऱ्‌ कडलिले  
+**किडक्कुम्** = (पिरमऩ् मुदलियोर्क्कु आच्रयणीयऩाय्क् कॊण्डु) तिरुक्कण्वळर्न्दरुळ्गिऱ  
+**मायऩ्** = आच्चरियबूदऩाय्  
+**आऱु करै** = तिरुक्कावेरिक्करैयाऩ कबिस्तलत्तिले  
+**किडक्कुम्** = तिरुक्कण् वळर्न्दरुळ्गिऱ  
+**कण्णऩ्** = ऎम्बॆरुमाऩुडैय  
+**उरै** = श्रीसूक्तियागिय सरमच्लोगम्  
+**ऎऩक्कु** = ऎऩ्ऩुडैय  
+**उळ्ळत्तु** = नॆञ्जिले  
+**किडक्कुम्** = पदिन्दिरुक्किऩ्ऱदु (आऩबिऩ्बु)  
+**कूऱ्‌ऱमुम् सारा** = मिरुत्युबयम् अणुगामलुम्  
+**कॊडु विऩैयुंसारा** = कॊडिय पावङ्गळ् अणुगामलुम्  
+**ती माऱ्‌ऱमुम् सारा वगै** = कॆट्ट विषयङ्गळॊऩ्ऱुम् अणुगामलुमिरुक्कत् तक्क उबायत्तै  
+**अऱिन्देऩ्** = अऱिन्दवऩाऩेऩ्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+“आऱ्‌ऱङ्गरै किडक्कुङ्गण्णऩ्“ ऎऩ्ऱु तिरुक्कावेरियिऩ् करैयिलुळ्ळ कबिस्तल मॆऩ्ऩुन् दिरुप्पदियिऱ्‌ पळ्ळिगॊण्ड तिरुक्कोलमाऩ ऎम्बॆरुमाऩै मङ्गळासासनञ् जॆय्वदागप् पूर्वासारियर्गळ् अरुळिच्चॆय्वर्। अत्तिरुप्पदिक्कुप् पाडलाऩ पासुरम् नालायिरत् तिव्यप्रबन्दङ्गळुळ् इह्दॊऩ्ऱेयाम्। इप्पासुरत्तिल् कबिस्तलमॆऩ्गिऱ तिरुनामम् स्पष्टमाग इल्लैयायिऩुम् आऴ्वार् तिरुवुळ्ळक्करुत्तैक् कण्डऱिन्दु कूऱुम् पेराऱ्‌ऱलुडैय श्रीमन्नादमुऩिगळ् आळवन्दार्। ऎम्बॆरुमाऩार् पट्टर् मुदलाऩ आसारियर्गळ् इदु तिरुक्कवित्तलत्तै नोक्किऩ पासुरमेयागुमॆऩ्ऱु निर्वहित्तु वन्दार्गळॆऩ्बदु पॆरियवाच्चाऩ् पिळ्ळैक्कु मुऱ्‌पट्टवराऩ पिळ्ळैप् पॆरुमाळैयङ्गारालुम् तमदु नूऱ्‌ऱॆट्टुत् तिरुप्पदि यन्दादियिऩाल् तॆरिविक्कप्पट्टुळ्ळदु। “काणियु मिल्लमुङ् गैप्पॊरुळुमीऩ्ऱोरुम्, पेणिय वाऴ्क्कैयुम् पेरुऱवुम् – सेणिऱ्‌, पुवित्तलत्तिलिऩ्बमुम् पॊङ्गरवमेऱिक्, कवित्तलत्तिऱ्‌कण्डुयिल्वोऩ् काल्“ ऎऩ्गिऱ सॆय्युळ् अव्वन्दादियिलुळ्ळदु। * पदिऩ्मरुरैत्त पदियॊरु नूऱ्‌ऱॆट्टुक् तुदिसॆय्यप् पिऱन्द अव्वन्दादियिल् कविस्तल विषयमाऩ इप्पासुरम् सेर्न्दुळ्ळदऩाल् “आऱ्‌ऱङ्गरै किडक्कुङ् गण्णऩ्“ ऎऩ्गिऱ इत्तिरुमऴिसैप्पिराऩ् पाडल्गॊण्डे अदु कूऱिऩर् ऎऩ्बदु विळङ्गिऱ्‌ऱाम्। पिरमऩ् मुदलिय तेवर्गळुक्कु आच्रयणीयऩाय्क्कॊण्डु तिरुप्पाऱ्‌कडलिल तिरुक्कण् वळर्न्दरुळ्बवऩे तिरुक्कवित्तलत्तिल् सन्निदिबण्णियिरा निऩ्ऱाऩ्, इप्पॆरुमाऩे पण्डॊरुगाल् पारदप्पोरिल् तेर्त्तट्टिल् निऩ्ऱु अर्जुनऩै वियाजसमागक् कॊण्डु अऩैवर्क्कुम् उज्जीवनमाग “सर्वदर्मान् ॥।मा सुस:“ ऎऩ्गिऱ सरमच्लोगत्तै यरुळिच्चॆय्दऩ्, अन्द तिव्यसूक्ति ऎऩदु नॆञ्जिऱ्‌पदिन्दिरुप्पदऩाल् इऩि नाऩ् ऒरुवगैयाऩ कॆडुदलैयुम् अडैयवऴियिल्लै ऎऩ्ऱारायिऱ्‌ऱु। कण्णबिराऩ् सरमच्लोगत्तिल् नियमित्तबडिये सर्व तर्मबरित्याग पूर्वगमाय्च् चरणागदि पण्णिऩवर् पक्कलिल् ‘सर्वबा पेप्या मोक्षयिष्यामि‘ ऎऩ्गिऱ तऩ्ऩुडैय पिरदिज्ञै तवऱमाट्टादवऩागैयालुम्, अप्पडिये नाऩ् निव्रुत्ति तर्म निष्टऩायिरुप्पदालुम् इऩि ऒरु पाबमुम् ऎऩ्ऩ यणुगप्राप्तियिल्लै यॆऩ्ऱावदु।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+In the previous pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) instructed others to recite the divine names of [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) (lord of all) to reap the benefit of having been given a tongue. In this pAsuram he says that he has no ills since he has taken the divine names of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in his heart and sheds all his worries.
+
+Let us go through the pAsuram and its meanings:
+
+*kURRamum sArA kodu vinaiyum sAra thI*  
+*mARRamum sArA vagai aRindhEn ARRang*  
+*karaikkidakkum kaNNan kadal kidakkum mAyan*  
+*uraikkidakkum uLLaththenakku*
+
+****Word for Word Meanings****
+
+kadal – in thiruppARkadal (milky ocean)  
+kidakkum – reclining  
+mAyan – amazing entity  
+ARu karai – at kapisthalam on the banks of river kAvEri  
+kidakkum – reclining  
+kaNNan – krishNa’s  
+urai – the divine charama SlOka (ultimate hymn)  
+enakku – for me  
+uLLaththu – heart  
+kidakkum – is registered
+
+Hence  
+kURRamum sArA – fear of yama (deity of righteousness) not approaching  
+kodu vinaiyum sArA – cruel sins not approaching  
+thI mArRamum sArA – bad reputation not approaching  
+vagai – means  
+aRindhEn – I knew
+
+****vyAkyAnam****
+
+**kURRamum sArA vagai aRindhEn** – I knew the means by which yama will not come near me. It is apt to recall here some pAsurams from dhivya prabandham such as nAnmugan thiruvandhAdhi 68 “*thiRambEnmin kaNdIr*” (yama tells his messengers “What I now instruct you, do not go against”), thiruvAimozhi 10-2-1 “*kedum idarAyavellAm kEsavA enna nALum koduvinai seyyum kURRin thamargaLum kuRugakillAr*” (by reciting the divine name kESava, all the hurdles will disappear; the messengers of yama who indulge in cruel punishments every moment, will not come anywhere near and will run away), [thirumalai 1](https://divyaprabandham.koyil.org/index.php/2016/07/thirumalai-1-part-1/) “*nAvalittu uzhitharuginROm namanthamar thalaigaLmIdhE* ” (we are walking on top of the heads of yama’s messengers, raising svictorious slogans), periya thirumozhi 8-10-7 “*vaLLalE! un thamarkkenRum namanthamar kaLLarpOl*” (Oh the magnanimous one! the messengers of yama will hide from your followers just as thieves would hide themselves ) and SrIvishNu purANam SlOkam 3-7-14 “*svapurushamabivIkshya*” (having observed the supreme being).
+
+**koduvinaiyum sArA vagai aRindhEn** – I also knew the means by which terrible sins, which cause yama to come near me, will not approach me.
+
+**thI mARRamum sArA vagai aRindhEn** – I also knew the means by which ill reputation such as “he is a *dhEhAbhimAni* (one who mistakes physical body for soul); he is a *svathanthrAbhimAni* (he thinks that he is independent); he is a *dhEvathaNthara paran* (he worships other deities); he is *vishayAntharaparan* (he is after worldly pursuits); he is *upAyAntharaparan* (he goes after other means to attain [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)))” will not approach me. *thImARRam* – calamity; evil
+
+What is the basis for knowing such means?
+
+**kadal kidakkum mAyan ARRangaraik kidakkum kaNNan uraikkidakkum uLLaththu enakku** – kaNNam (krishNa) lies in kapisthalam on the shores of the river kAvEri in order to be accessible to all those who cannot approach him at thiruppARkadal (milky ocean) where he normally reclines as an amazing entity who is approached by brahmA et al; such krishNa, during the mahAbhAratha war had said, as mentioned in [SrI bhagavath gIthA 18-66](http://githa.koyil.org/index.php/18-66/) “*sarva dharmAn parithyajya mAmEkam SaraNam vraja* I *aham thvA sarva pApEbhyO mOkshayishyAmi mA Sucha:* II” (leaving aside all the means for attaining mOksham, along with their traces, hold on to me alone, as the means; I will liberate you from all sins; don’t feel sad). These words will always be in my heart. Thus I knew the means by which yama, cruel sins and ill reputation will not approach me.
+
+**kadal kidakkum mAyan** – he is an amazing entity who reclines in the milky ocean where he can be approached only by a few people such as those living in SvEthadhvIpam (another planet like ours).
+
+**ARRangaraikkidakkum kaNNan** – just as in a town, when a person goes in search of another and doesn’t find him easily, he goes to the riverfront and waits for him there (since everyone comes to the river for their needs), [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) also reclines near the river bed, waiting for those who have desire in him to come there to worship him.
+
+**kaNNan** – krishNa, who becomes the matter for everyone’s eyes.
+
+**kaNNan urai** – the charama SlOkam recited by krishNa. Alternatively, we can construe this as [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)’s divine names which refer to his *svarUpa* (basic nature), *rUpa* (divine form), *vibhUthi* (wealth) and *chEshtitha* (divine activities).
+
+**uraikkidakkum** – the heart where his divine names rest. In other words, to me who has the knowledge about him.
+
+**kaNNan uraikkidakkum uLLaththenakku kURRamum sArA** – for me, who has his instructions “*sarva dharmAn parithyajya*” (letting go of all means) in my heart, there is no fear about yama which haunts those who are engaged only in their *varNASrama dharmam* (doing whatever is ordained in the vEdhas for one’s classification and status).
+
+**kaNNan uraikkidakkum ….. koduvinaiyum sArA** – there is no scope for me who is fully engaged in krishNa’s instructions, to have any connection with *pApa / puNya* (vice / virtue) which would befall those who observe certain deeds desirous of end results, which those deeds would give them.
+
+**ARRangaraikkidakkum** – this implies certain qualities such as simplicity which are referred to in [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)’s utterance of the word *mAm* (in the charama SlOkam), which are known as *ASrayaNa saukaryApAthaka guNas* (those which facilitate his followers to attain him).
+
+**kadal kidakkum mAyan** – this implies certain qualities such as gyAna sakthi which are referred to in his utterance of the word *aham* (in the charama SlOkam) which are known as *ASrithakAryApAthaka guNas* (qualities which facilitate his carrying out the activities of his followers).
+
+We will move on to the 51^(st) pAsuram next.
+</details>
 </details>
 
 ## ५१ ऎनक्कावारारॊरुवरे, ऎम्बॆरुमान्
@@ -2771,6 +6925,81 @@ for it understands you who are not understood by others:
 
 आळ्वाररु हेळुत्तारॆ- अपरूपसौन्दर्यवुळ्ळ अगसॆ हूविन बण्णद स्वामिये, नन्न उद्धारक्कॆ नीनल्लदॆ बेरॆ यारन्नू काणॆनॆन्दु अरितु निन्नल्लि शरणागिद्देनॆ. निन्न कृपॆ नन्न मेलॆ अपारवागिदॆ. नीने नीनागिये ननगॆ करुणिसि, नन्न अन्तरङ्गवन्नु सूरॆगॊण्डिद्दी. परमपदवू सह नन्न अन्तरङ्गद बॆलॆगॆ सरिसमनिल्ल. नानॆष्टु भाग्यवन्त कण्डॆया\!
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**पुऩम्** = तऩ्ऩिलत्तिले वळर्गिऱ  
+**काया** = कायाम्बूविऩुडैय  
+**वण्णऩे** = निऱम्बोऩ्ऱ निऱमुडैय पॆरुमाऩे!  
+**ऎऩक्कु** = (उऩ्ऩुडैय निर्हेदुग कडाक्षत्तिऱ्‌कुप् पात्र पूदऩाऩ) ऎऩक्कु  
+**आवार् आर् ऒरुवरे** = ऒप्पागुबवर् ऎवरॊरुवरिरुक्किऩ्ऱऩर्? (ऎवरुमिल्लै)  
+**ऎम्बॆरुमाऩ्** = सर्वेच्वरऩागिय नीयुम्  
+**ताऩे तऩक्कु आवाऩ् अल्लाल्** = तऩक्कुत् ताऩे ऒप्पायिरुप्पवऩेयऩ्ऱि  
+**मऱ्‌ऱु** = ऎऩक्कु ऒप्पाग वल्लैयो?  
+**उऩ्ऩै पिऱर् अऱियार्** = नाऩ् तविर वेऱॊरुवरुम् उऩ्ऩै यऱिय माट्टार्गळ्,  
+**ऎऩ् मदिक्कु** = (उऩ्ऩै नऩ्ऱाग अऱिन्दिरुक्किऱ) ऎऩ्ऩुडैय पुत्तिक्कु  
+**विण् ऎल्लांविलै उण्डो** = मेलुलग मॆल्लाम् कूडिऩालुम् ऒप्पागप् पोरुमो?
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+तेवरीर् सरमच्लोगत्ति लरुळिच्चॆय्दबडि पुऱम् पुण्डाऩ उबायङ्गळै रुसिवासनैगळोडे विट्टॊऴिन्दु तेवरीरैये उबायमागप्पऱ्‌ऱि निर्प्परऩायुम् निर्प्पयऩायुमिरुक्किऱ ऎऩक्कु उबयविबूदियिलुम् ऒप्पावार् आरुमिल्लै यॆऩ्गिऱार्। ऎऩक्कु याऩैयिऩ्मे लेऱवेण्डियवऩ् अव्याऩैयिऩ् कालैप्पऱ्‌ऱिये एऱवेण्डुवदुबोल उऩ्ऩै अडैयवेण्डियवऩ् उऩ्ऩैये उबायमागप् पऱ्‌ऱित्ताऩ् अडैय वल्लाऩ् ऎऩ्गिऱ अननयोबायत्व अत्यवसायमुडैयेऩाऩ ऎऩक्कु ऎऩ्गै। आवार् आरॊरुवरे? – उलगत्तिलुळ्ळा रॆल्लारुम् स्वप्रयत्नङ्गॊण्डे कारियङ्गॊळ्ळप् पार्प्पवर्गळादलाल् ऎऩ्ऩुडैय अत्यवसायम् आर्क्कुमिल्लै, आगवे ऎऩक्कु ऒप्पावार् आरुमिल्लै। ऎम्बॆरुमाऩ् तऩक्कावाऩ् ताऩेमऱ्‌ऱल्लाल् – ऎम्बॆरुमाऩुम् ‘नाऩे सर्वरक्षगऩ्‘ ऎऩ्ऱिरुप्पदऩाल् अवऩैप्पोऩ्ऱ रक्षगऩ् वेऱॊरुवऩु मिल्लामैयाल् रक्षगत्वत्तिल् तऩक्कुत् ताऩे ऒप्पागुमवऩेयऩ्ऱि, सेषत्वबारदन्दिरिय काष्टैयिल् निऱ्‌कुमॆऩक्कु ऒप्पावाऩल्लऩ्। सेषियायिरुक्कुन् दऩ्मैयिऱ्‌काट्टिलुम् सेषबूदऩा यिरुक्कुन्दऩ्मै सिऱन्ददादलाल् अप्पडिप्पट्ट अडिमैच्चुवडु ऎऩक्के असादारणमायिरुप्पदाल् ऎम्बॆरुमाऩिलुम् नाऩ् मेऱ्‌पट्टवऩ् ऎऩ्ऱवाऱु। इप्पडि ऎम्बॆरुमाऩदु अडिमैयिलीडुबट्टु तऩ् मूलमाऩ सॆरुक्कैक् कॊळ्ळुदल् अडिक्कऴञ्जु पॆऱुदलाल्दाऩ् “ऎऩक्किऩियार् निगर् नीणिलत्ते“ ऎऩ्ऱुम् “ऎऩक्कारुम् निगरिल्लैये“ ऎऩ्ऱुम् मऱ्‌ऱैयोरु मरुळिच्चॆय्वदु। इव्वहङ्गारम् हेयमऩ्ऱु, उबादेयमाम्। सात्विगाहङ्गारमॆऩप्पडुम्। पुऩक्काया वण्णऩे उऩ्ऩैप्पिऱरऱियार् – उबयविबूदियिलुम् तमक्कु ऒप्पावा रागुमिल्लैयॆऩ्ऱु मुऩ्ऩडिगळिऱ्‌सॊऩ्ऩदै उबबादिप्पऩ पिऩ्ऩडिगळ्। तऩक्कुरिय निलत्तिल् तोऩ्ऱि कायाम्बूविऩ् निऱम्बोऩ्ऱऴगिय निऱङ्गॊण्ड पॆरुमाऩे! नाऩ् तविर उऩ्ऩै उळ्ळबडियऱिवारार्? ऎल्लारुम् उऩ्ऩैक्कॊण्डु वेऱु पुरुषार्त्तङ्गळै सादित्तुक्कॊळ्ळप् पार्प्पवर्गळेयऩ्ऱि उऩ्ऩैये सगल पुरुषार्त्तमुमागक्कॊळ्वारारुमिल्लैये, उऩदु वडिवऴगिलीडुबडुवारुमिल्लैये, उलगत्तारुडैय पुत्तियैप् पोऩ्ऱदो ऎऩ्ऩुडैय पुत्ति? मेलुलगत्तिलुळ्ळार्क्कुम् अरिदाऩ पुत्तियऩ्ऱो ऎऩ्ऩुडैयदु इप्पडि विलक्षणमाऩ पुत्तियैप्पॆऱ्‌ऱ नाऩ् ऒप्पऱ्‌ऱवऩ् ऎऩ्ऩत्तट्टुण्डो? ऎऩ्गै। इन्निलत्तिलुळ्ळवर्गळ् उऩ्ऩैये परमबिरयोजनमागक् कॊळ्ळामल् अऱ्‌प्पलऩ्गळै नच्चि अवऱ्‌ऱुक्कु उबायमाग उऩ्ऩैप्पऱ्‌ऱुमवर्गळागैयाले इवर्गळ् उऩ्ऩुडैय उबेयत्वागारत्तै अऱिन्दिलर् अङ्गुळ्ळ नित्यसूरिगळोवॆऩ्ऩिल् पलऩ् कैबुगुन्दवर्गळागैयाले उऩ्ऩुडैय उबेयत्वागारत्तै अऱिन्दवर्गळेयऩ्ऱि उबायत्वागारत्तैच् चिऱिदु मऱिन्दवर्गळल्लर्, नाऩोवॆऩ्ऩिल्, उऩ्ऩैये परमबुरुषार्त्तमागक् कॊण्डवऩागैयालुम् उऩ्ऩुडैय उबायोबेय त्वागारङ्गळिरण्डैयुम् नऩ्गऱिन्दवऩागिऱेऩ्, आगैयाले ऎऩक्कु उबयविबूदियिलुम् निगरिल्लै – ऎऩ्ऱदु नऩ्गु पॊरुन्दुम्।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+In the previous pAsuram [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) said that he has no ills. In this pAsuram he says that he has no equal.
+
+Let us go through the pAsuram and its meanings:
+
+*enakkAvAr Ar oruvarE emperumAn*  
+*thanakkAvAn thAnE maRRallAl punakkAyA*  
+*vaNNanE unnaip piRar aRiyAr enmadhikku*  
+*viNNellAm uNdo vilai*
+
+****Word for Word Meanings****
+
+punam – growing on its own land  
+kAyA – the flower kAyAmpU’s (a purple coloured flower from the plant kAyA)  
+vaNNanE – Oh [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who has the same complexion!  
+enakku – for me who remains that you are the only protector  
+AvAr Ar oruvarE – is there anyone who is an equal? (There is none)  
+emperumAn – the [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) (lord of all)  
+thAnE thankkAvAn allAl – will be equivalent to himself. There is nothing else.  
+maRRu – will you be my equal?  
+unnai piRar aRiyAr – other than me, no one else knows about you  
+en madhikku – for my intellect (which knows you fully)  
+vinnellAm uNdO vilai – even if all entities in SrIvaikuNtam get together, can they compare with me?
+
+****vyAkyAnam****
+
+**enakkAvAr Ar oruvarE** – Oh benefactor! In both vibhUthis (nithyavibhUthi – SrIvaikuNtam and leelA vibhUthi – materialistic realm) is there anyone who is comparable to me?
+
+All the vEdhas and those who follow these vEdhas uniformly say that he ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)) is the most superior and that there is none anywhere near him, as brought out by (1) svEthasvathara upanishath “*na thvathsamaSchApyadhigaScha dhruSyathE*” (there is none who is equivalent or superior to that paramapurusha (superior entity)) 2) [SrI bhagavath gIthA 11.43](http://githa.koyil.org/index.php/11-43/) “*na thvathsamOsthyabhyadhika kuthOnyO lOkathrayE’pyaprathimaprabhAva*” (Oh the incomparable entity! There is none in the three worlds who is your equivalent. Could there be one who is superior to you?) [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) says “When such is the case, why are you proclaiming about yourself?”
+
+**emperumAn thanakkAvAn thAnE maRRallAl** – you, the [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), are equivalent to yourself. Even you cannot be my equivalent. Just as yourself, I am also without anyone comparable to me. Just as there is none who is your equivalent in protecting others, there is none who is my equivalent among those who are protected. You, who would say “there is none who protects me”, cannot be compared to me who would say “only [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is the protector”
+
+Let it be so. There are others in this world who are in your state, who consider only me as the protector. Will those people not be comparable to you?
+
+**punakkAyA vaNNanE unnaip piRar aRiyAr** – there is none who knows you other than me, who will not leave your beautiful divine form even if you turn out to be one who tortures instead of one who protects.
+
+**punakkAyAvaNNanE** – Oh one who has the complexion of kAyAmpU (a type of flower with purple colour) which blossoms in its own land and who has its qualities of softness, coolness, fragrance etc!
+
+**punakkAyAvaNNanE! unnaip piRar aRiyAr** – will those who consider their physical forms as their souls, know you? Will those who feel that they are totally independent, know you? Will those who worship other deities, know you? Will those who worship you for obtaining other benefits, know you? Will those who observe other means to attain you, know you? Or will rishis, who meditate on your basic nature, know you?
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) then asks him “in nithyavibhUthi, there are great entities such as [vishvaksEnar](http://acharyas.koyil.org/index.php/vishwaksenar/), ananthAzhwAn, garudan et al who know me. Will they, at the least, be comparable to you?”
+
+**en madhikku viNNellAl uNdO vilai** – in this samsAram where everyone puts in his efforts to attain anything, I am worshipping your divine feet as the means for attaining you. Do all the entities in SrIvaikuNtam (vishvasksEnar et al) have the total belief that my intellect has in you? The implied meaning here is that since they (entities in SrIvaikuNtam) have already attained the goal, the firmness that [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) has in emperumAn as the means will be lacking in them. AzhwAr says “I have no objection to the fact that they will know your svarUpam, rUpam etc (basic nature, divine form etc). But even if they all get together, they cannot equal me. They dwell in a place where enemy (karma, deeds from past) is non-existent whereas I am staying in samsAram where karma rules in a cruel way with the firm belief that ‘you are the protector’. Will they be comparable to me? Could the lotus in pond be compared to one which blossoms from a clay oven? Could daylight be comparaed to lamp in the night?” Hasn’t [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) too mercifully mentioned in thiruviruththam 79 “*sIdhanaiyE thozhuvAr viNNuLArilum sIriyarE*” (those who worship the cool [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) without any break are superior to those in SrIvaikuNtam)!
+
+**enakkAvAr Ar oruvarE** – thus, since there is no one in both vibhUthis who could be compared to me, who is there who could be compared to me? Since this pride comes not out of *ahankAram* (vanity) but due to connection with emperumAn, this is not considered as a fault but is acceptable completely.
+
+We will take up the 52^(nd) pAsuram next.
+</details>
 </details>
 
 ## ५२ विलैक्काट्टडुवर् विशादियेटृण्बर्,
@@ -2823,6 +7052,81 @@ they are ignorant and what they drink is dirty:
 
 आळ्वाररु हेळुत्तारॆ- जगत्तिनल्लि कॆलवरु केवल तम्म हॊट्टॆगागिये दुडिदु, तम्म जीवनवन्नॆल्ला सवॆसुत्तारॆ. मत्तॆ कॆलवरु, विषय सुखद व्यामोहक्कॆ सिलुकि, कॆट्ट चाळिगॆ बिद्दु, बगॆबगॆय रोगगळिन्द नरळुत्तारॆ. इदे अवर जीवन. इन्नू कॆलवरु ऒब्बनन्नु यावुदो ऒन्दु कुत्तदिन्द पारुमाडुवुदक्कागि मत्तॊब्बन तलॆयन्नु कत्तरिसि, नरबलियिन्द जीविसुत्तारॆ. इन्थवरॆल्लरू भगवन्नामस्मरणॆय गोजिगे होगुवुदिल्ल. तावु माडिद पापकर्मगळिगॆ तक्क हागॆ पापद कडवन्नु हॊत्तु, अदन्नु नानाबगॆय दुःखसङ्कटगळिन्द तीरिसुत्ता कल्लिनन्थ अज्ञानद जीवन नडॆसतक्कवरु अवरु.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**तक्कोर्** = अऱिवु मुदलियवऱ्‌ऱाल् पॆरुमै पॆरुन्दियवरागत् तङ्गळै अबिमाऩित्तिरुक्कुम् नीसर्गळ्  
+**विलैक्कु आळ्बडुवर्** = जीवऩत्तिऱ्‌कागप् पिऱर्क्कु अडिमैप्पट्टिरुप्पर्गळ्  
+**विसादि एऱ्‌ऱु उण्बर्** = (मिरुत्युदाऩङ्गळ् वाङ्गुम् मुगत्ताल् पिऱरुडैय) वियादिगळैत् ताम् वाङ्गि अनुबविप्पर्गळ्  
+**तलैक्कु आळ्बलि तिरिवर्** = ऒरुवऩ् तलैक्कागत् तम् तलैमै अऱुप्पदागच् चॊल्लि नरबलियागत् तिरिवर्गळ्  
+**मुलैक्काल् विडम् उण्ड वेन्दऩैये** = (पूदऩैयिऩ्) मुलैयिडत् तुण्डाऩ विषत्तै उट्कॊण्ड पॆरुमाऩैये  
+**वेऱुआ ऎत्तादार्** = विलक्षणमागत् तुदिक्कमाट्टादवर्गळाय्  
+**कल्लादवर्** = अऱिवुगॆट्टवर्गळाय्क् कॊण्डु  
+**कडम् उण्डार्** = पाबङ्गळै यनुबविप्पवर्गळायिरा निऩ्ऱार्गळ्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+इव्वुलगत्तिलुळ्ळार् पडियै विरित्तुरैक्किऩ्ऱारिदिल्। “परमनीसर्गळ्“ ऎऩ्ऩवेण्डिय स्ताऩत्तिल् तक्कोर् ऎऩ्ऱदु इऴिवु सिऱप्पु, ‘क्षेबोक्ति‘ ऎऩ्बर् वडनूलार्। तक्कोर् – तङ्गळै महरव्याबगर्गळाग निऩैत्तिरुक्किऩ्ऱ संसारिगळ् ऎऩ्ऱवाऱु। इवर्गळ् ऎप्पडिप्पट्टवर्गळा यिरुक्किऩ्ऱऩरॆऩ्ऩिल्, विलैक्कु आट्पडुवर् – तिरुमन्दिरत्तिल् तेर्न्द पॊरुळुक्कु ऎदिर्त् तडैयाग वयिऱ्‌ऱुप् पिऴैप्पुक्कागप् पिऱर्क्कु अडिमैप्पट्टिरुप्पर्। कासुक्कुम् कूऱैक्कुम् कऱ्‌ऱै नॆल्लुक्कुमागत् तङ्गळै विऱ्‌ऱिरुप्पर्। विसादि एऱ्‌ऱु उण्बर् – ‘व्यादि‘ ऎऩ्ऩुम् वडसॊल् ‘विसादि‘ ऎऩ्ऱु तिरिन्दु किडक्किऱदु। इयऱ्‌कैयागवे तङ्गळुक्कुप् पलनोय्गळ् इरुक्कच् चॆय्देयुम् पिऱरुडैय नोय्गळैयुङ् गॊण्डु अनुबविप्पर्गळ्। अदावदु नोयाळिगळ् तङ्गळुडैय नोय् तीर्वदऱ्‌कागच् चिल ताऩङ्गळ् (ऎरुमैक्कडा ताऩम्) सॆय्वार्गळ्, नालुनाळैक्कु वयिऱु तळ्ळुमे ऎऩ्ऱ विरुप्पत्तिऩाल् अन्दत् ताऩङ्गळैप् पॆऱ्‌ऱु अव्वऴियाल् अवर्गळुडैय वियादिगळै एऱ्‌ऱु अऩुबविप्पर्गळॆऩ्गै। तलैक्कु आळ्बलिदिरिवर् – ऒरुत्तऩ् पिऴैत्ताल् अवऩुक्कागत् तऩ् तलैयैयऱुत्तुक् कॊडुप्पदाग क्षुत्र तॆय्वङ्गळुक्कुप् पिरार्त्तऩै सॆय्दुगॊण्डु अप्पडिये तलैयै अरिन्दुगॊडुत्टिदाऴिवार् पलर्। श्रीवसनबूषणम् मुदऱ्‌पिरगरणत्तिल् “अप्राप्त विषयण्गळिले सक्तऩाऩवऩ् अदुलबिक्कवेणु मॆऩ्ऱिरानिऩ्ऱाल् प्राप्तविषय प्रवणऩुक्कु सॊल्लवॆण्डाविऱे“  ऎऩ्ऱ सूत्रत्तिऩ् वियाक्कियाऩत्तिल् मणवाळमामुऩिग ळरुळिच्चॆय्दुळ्ळ ऒरु सिऱुगदै इङ्गु स्मरिक्कत्तगुम्, अदावदु – ऒरु तासियिऩिडत्तिल् ऒरुवऩ् मिक्क अऩ्बुडैयवऩायिरुक्कैयिल् अवळुक्कुक् कडुमैयाऩ नोय् तलैयै अरिन्दु तरुगिऱेऩ्‘ ऎऩ्ऱु ऒरु तेवदैक्कुप् पिरार्त्तऩै पण्णिक्कॊण्डु पिऩ्बु अप्पडिये तऩ् तलैमै अऱुत्तुक् कॊडुत्ताऩॆऩ्बदाम्। आगविप्पडि विलैक्कु आट्पडुवारायुम् विसादियेऱ्‌ऱु उण्बारायुम् तलैक्कु आळ्बलि तिरिवारायु मॊऴिगिऩ्ऱवर्गळ् यावरॆऩ्ऩिल्, ऎम्बॆरुमाऩैत् तुदिक्कमाट्टाद पाविगळ् ऎऩ्गिऱार् मूऩ्ऱामडियिल्। मुलैक्काल् विडमुण्ड वरलाऱु। –श्रीगिरुष्णऩैप्पॆऱ्‌ऱ तायाऩ तेवगियिऩदु उडऩ् पिऱन्दवऩाय् अक्कण्णबुत्तिरऩ् ऒळित्तु वळर्गिऩ्ऱाऩ्बदै यऱिन्दु अक्कुऴन्दैयै नाडियुणर्न्दु कॊल्लुम्बॊरुट्टुप् पल असुरर्गळैयेव, अवर्गळिल् ऒरुत्तियाऩ पूदऩैयॆऩ्ऩुम् राक्षसि नल्ल पॆण्णुरुवत्तोडु इरविले तिरुवाय्प्पाडिक्कुवन्दु अङ्गुत् तूङ्गिक् कॊण्डिरुन्द किरुष्णसिसुवै यॆडुत्तुत् तऩदु विषन्दडविऩमुलैयै उण्णक्कॊडुत्तुक् कॊल्लमुयल, पगवाऩाऩ कुऴन्दै अव्वरक्कियिऩ् तऩङ्गळैक् कैगळाल् इऱुगप्पिडित्तुप् पालुण्णुगिऱ पावऩैयिले अवळुयिरैयुम् उऱिञ्जि अवळ् पेरिरैच्चलिट्टुक् कदऱि उडम्बु नरम्बुगळिऩ् कट्टॆल्लाम् नीङ्गि विऴुन्दु इऱङ्गुम्बडि सॆय्दऩऩ् ऎऩ्बदाम्। इप्पडिप्पट्ट विरोदि निरसनसीलऩाऩ ऎम्बॆरुमाऩै विलक्षणमाग स्तुदि सॆय्य माट्टाद अऱिवु केडर्गळ् पाप्पलऩ्गळै अनुबविप्पदऱ्‌कॆऩ्ऱे जऩ्ममॆडुत्तवर्ग ळॆऩ्ऱवाऱु। मुलैक्काल् – मुलैवऴियाग। वेऱा – मऱ्‌ऱबेर् तुदिप्पदिऱ्‌काट्टिलुम् सिऱन्दविदमाग ऎऩ्ऱबडि। “वेऱाग“ ऎऩ्ऱ पाडम् मऱुक्कत्तक्कदु, तळै कॆडुदलाल्।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) was asked “Could you say that there is none who is equal to you in this world?” he responds in this pAsuram that world is full of these types of people (as explained in the vyAkyAnam).
+
+Let us go through the pAsuram and its meanings:
+
+*vilaikkAtpaduvar visAdhiyERRuNbar*  
+*thalaikkAtbali thirivar thakkOr mulaikkAl*  
+*vidamuNda vEndhanaiyE vERA EththAdhAr*  
+*kadamuNdAr kallAdhavar*
+
+****Word for Word Meanings****
+
+thakkOr – lowly people  
+vilaikku AL paduvar – they will become slaves in order to eke out a living  
+visAdhi ERRu uNbar – willingly take on others diseases and enjoy them (as part of accepting *mruthyudhAn* (donation of death)  
+thalaiiku AL bali thirivar – they will roam around offering their heads for someone else to live, indulging in human sacrifice.  
+mulaikkAl vidam uNda vEndhanaiyE – kaNNan (krishNa who drank the poisonous milk from pUthanA’s bosom  
+vERu A EththAdhAr – not worshipping pointedly  
+kallAdhavar – being without knowledge  
+kadam uNdAr – enjoying only sins
+
+****vyAkyAnam****
+
+**vilaikkAtpaduvar** – people who will sell their souls to others for very low values. Their souls are expected to be servitors only to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), which are only his possession and which are sweet to him like SrI kausthubam \[SrI kausthubam is a divine jewel decorating the divine chest of emperumAn and is said to represent all AthmAs (souls)\]
+
+**viSadhiyERRuNbar** – when an affluent person suffers from a disease, for the sake of money that he offers, these people will not hesitate to take on his disease and will be willing to enjoy that too. *visAdhi* – vyAdhi (disease)
+
+**uNbar** – while they enjoy the money that the affluent person offers, these people will be willing to enjoy his disease too.
+
+Is it only this much? …..
+
+**thalaikkAt bali thirivar** – when a person who is suffering from terminal disease escapes from it, these people will be willing to offer their heads as a sacrifice to lowly deities; they will go around town, looking for such ‘diseased’ people.
+
+**thakkOr** – very intelligent people \[mentioned with sarcasm\]. What sort of knowledge do these people have that they will be willing to sell themselves or take up someone else’s disease or offer their heads, all for the sake of money, without realising that one can but paint only if the canvas is there!
+
+What is the reason for their knowledge to get blunted like this?
+
+**mulaikkAl vidamuNda vEndhanaiyE vERA EththEdhAr kallAdhavar** – not worshipping with their intelligence, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), who drank not only the poison that the demon pUthanA who came in the guise of yaSOdhA had applied on her bosom, but also the poison of her deceit and killed her. The implied meaning is that since they are not knowingly worshipping emperumAn, who removes enemies of his followers as his profession, their enemy of ignorance is still around.
+
+**vEndhanaiyE vERA EththAdhAr** – those who do not worship emperumAn specifically. Since they are people who will do anything for money, there will be no shortcoming in their praising the dogs and ghosts of this word as indhra and chandhra (i.e. as great people). But they seem to have taken a vow that they will not worship [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) even once, due to their ignorance.
+
+**vERA EththEdhAr** – *vERA* would mean pointing out specifically. There are some who would construe the meaning of *vERA EththEdhAr* as those who do not worship in a special way.
+
+**kadamuNdAr** – they swallow their sins, just as it has been mentioned in [SrI bhagavath gIthA SlOkam 3-13](http://githa.koyil.org/index.php/3-13/) “*thE thvagham bhunjathe pApA:*” (those sinners eat their sins). *kadam* – sin.
+
+**vEndhanaiyE vERA EththEdhAr kadamuNdAr kallAdhavar** – this follows the meaning expressed in [SrI bhagavath gIthA SlOkam 7-15](http://githa.koyil.org/index.php/7-15/) “*na mAm dhukrithinO mUdA: prapadhyanthE narAdhamA:* I *mAyayA’pahrutha gyAnA: Asuram bhAvamASrithA:* II” (fools, lowest among men, those with their knowledge blunted by illusion and demonic people do not attain me as they are all sinners). If the text is taken as *kadanuNdAr* the meaning will be that those who keep borrowing in order to sustain themselves.
+
+**kallAdhavar** – even after knowing that they cannot repay, these people will go on borrowing due to their blunted knowledge.
+
+We will move on to the 53^(rd) pAsuram next.
+</details>
 </details>
 
 ## ५३ कल्लादवरिलङ्गै कट्टळित्त,
@@ -2874,6 +7178,91 @@ who are not divine and cannot give their grace:
 पुरुषकारळाद श्रीदेविय अनुग्रहवन्नु पडॆयदॆ, आकॆय सहायविल्लदॆये यारू भगवन्तन कृपॆगॆ पात्ररागुवुदिल्ल ऎम्बुदन्नु इल्लि ऒत्ति हेळलागुत्तिदॆ. 
 
 आळ्वाररु हेळुत्तारॆ- कठिण हृदयरू कॆट्टस्वभावदवरू आद राक्षसरिगॆ सुभद्रवाद् आश्रयवॆनिसिकॊण्डिद्द लङ्कापट्टणद कोटॆ कॊत्तलगळन्नु नाशपडिसिद अतुळ पराक्रमियाद काकुत् स्थनाद श्रीरामचन्द्रनहॊरतु नानु बेरॆ यावदेवरन्नू आश्रयिसिल्ल. जनरे, नीवू सह लक्ष्मीनाथनाद श्रीमन्नारायणनन्ने आश्रयिसि. श्रीदेविय सहितनल्लद बेरॆ याव दैववन्नू, दैवत्ववे इल्लदवरन्नू नीवु देवरॆन्दु भजिसले बेडिरि.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**कल्लादवर् इलङ्गै** = अऱिवुगॆट्ट राक्षसरुडैयदाऩ इलङ्गाबुरियै  
+**कट्टु अऴित्त** = अरणऴित्त  
+**कागुत्तऩ् अल्लाल्** = इरामबिराऩैयल्लदु  
+**ऒरु तॆय्वम्** = वेऱॊरु तॆय्वत्तै  
+**याऩ् इलेऩ्** = नाऩ् तॆय्वमागक् कॊळ्वेऩल्लेऩ्  
+**पॊल्लाद तेवरै** = कण्गॊण्डु काणक्कूडाद तेवदैगळैयुम्  
+**तेवर् अल्लारै** = (उण्मैयिल्) तॆय्वत् तऩ्मैयऱ्‌ऱवर्गळायुम्  
+**तिरु इल्ला तेवरै** = पिराट्टियिऩ् सम्बन्द मल्लामले तेवरॆऩ्ऱु पेर् सुमप्पवर्गळायुमुळ्ळ सिलरै  
+**तेवु** = तॆय्वङ्गळाग  
+**तेऱेल्मिऩ्** = नीङ्गळ् निऩैक्क वेण्डा।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+मुऩ्ऩडिगळाल् तम्मुडैय अत्यवसायत्तै अरुळिच्चॆय्दु, पिऩ्ऩडिगळाल् तेवदान्दर पक्तियै विलक्किक् कॊळ्ळुमाऱु पिऱर्क्कु उत्तेसिक्किऱार्। कीऴ्क्कऴिन्द कालङ्गळिल् नाऩ् पलबल तॆय्वङ्गळै वऴिबट्टवऩायिऩुम् मुडिवागत् तेवदान्दरङ्गळॆल्लावऱ्‌ऱैयुम् पऱ्‌ऱऱवॊऴित्तु, श्रीरामबिराऩैये परमदॆय्वमागक् कॊण्डवऩायिऩेऩ्। इलङ्गैयिलिरुन्द अरक्कर्गळऩैवरुम् तङ्गळुडैय कॆट्ट नडत्तैगळिऩालेये तमदु अऱिविऩ्मैयै वॆळिप्पडुत्तिक् कॊण्डवर्गळादलाल् “कल्लादवरिलङ्गै“ ऎऩ्ऱार्। कऱ्‌ऱुणर्न्द महानुबावऩ् ऒरुवऩ् (विबीषणाऴ्वाऩ्) इरुन्दाऩे यॆऩ्ऩिल्, अवऩै यडित्तुत्तुरत्तिऩार्गळिऱे। कागुत्तऩ् –‘कागुत्स्त:‘ ऎऩ्ऱ वडसॊल् विगारम्। पॊल्लाद तेवरै – च्मसाऩमे इरुप्पिडमायिरुत्तल्, ऎलुम्बुगळै मालैयाक्क् कट्टियणिदल्, विरुबाक्षऩायिरुत्तल् मुदलियवऱ्‌ऱाल् अमङ्गळङ्गळुक्कुक् कॊळ्गलमायिरुप्पवर्गळैत् तॆय्वमागक् कॊळ्ळत्तगुमो? तेवरल्लारै – उळ्ळ अमङ्गळङ्गळैयॆल्लाम् सहित्तुक् कॊण्डु आच्रयित्तालुम् स्वदन्द्रमागक् कारियञ्जॆय्यवल्लमै यऱ्‌ऱियिरुप्पदऩाल् तॆय्वमॆऩ्ऱु सॊल्लत्तगादवर्गळै आच्रयिक्कत्तगुमो? तिरुविल्लात्तेवरै “च्रत्तया॥।अच्नुदे“ ऎऩ्ऱु वेदञ्जॊल्लुगिऱबडिये पिराट्टियिऩ् जम्बन्दमुळ्ळवऩुक्केयऩ्ऱो तेवत्वमुण्डु, लक्षमीबदियल्लादारैत् तेवऩागप् पणिदल् तगुमो? “काणिलु मुरुप्पॊलार् सॆविक्किऩाद कीर्त्तियार्, पेणिलुम् वरन्दर मिडुक्किलात्तेवरै, आणमॆऩ्ऱडैन्दु वाऴुमादर्गाळॆम्मादिबाल्, पेणि नुम्बिऱप्पॆऩुम् पिणक्कऱुगक्किऱ्‌ऱिरे“ ऎऩ्ऱु इव्वाऴ्वार्दामे यरुळिच्चॆय्द तिरुच्चन्द विरुत्तत्तिऱ्‌ पासुरमुम् इङ्गु निऩैक्कत्तगुम्।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+Some samsAris asked [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) “What is the reason for your position in saying *enakkAvAr Ar oruvarE* and our position *vilaikkAtpaduvar*? Also, please mercifully tell us the way in which we can redeem ourselves”. AzhwAr responds saying “being not connected with other deities is the reason for my greatness and the same is the reason for your lowliness. If you wish to redeem yourselves, sever your connection with other deities”.
+
+Let us go through the pAsuram and its meanings:
+
+*kallAdhavar ilangai kattazhiththa kAguththan*  
+*allAl oru dheyvam yAnilEn pollAdha*  
+*dhEvaraith thEvarallAraith thiruvillAth*  
+*thEvarai thERElmin dhEvu*
+
+****Word for Word Meanings****
+
+kallAdhavar ilangai – the country of lankA populated by the ignorant demons  
+kattu azhiththa – destroying its fortress  
+kAguththan allAl – other than SrI rAma  
+oru dheyvam – another deity  
+yAn ilEn – I will not accept as a deity  
+pollAdha dhEvarai – deities with deformities  
+dhEvar allArai – (in truth) lacking in the qualities of being a deity  
+thiru illA dhEvarai – without having any connection with pirAtti (SrI mahAlakshmi), those who bear the name as deity  
+dhEvu – as deities  
+thERElmin – please do not think of
+
+****vyAkyAnam****
+
+**kallAdhavar ilangai** – lankA which is polulated like the hive of wasps, with ignorant demons. Just as sIthAppirAtti doubted, as in SrI rAmAyaNam sundhara kANdam 21-9 “*iha santhO na vA santhi*” (does this place not have learned people?) It is the habitat of ignorant people who could not tolerate the presence of the only intelligent person vibhIshaNa and drove him out of the country. Here, the term *kalvi* refers to knowledge relating to mOksham as mentioned in SrIvishNu purANam 1-19-41 “*sA vidhyA yA vimukthayE*” (learning is that which is used for attaining *mOksham*). Isn’t it well known that those in lankA lack that learning!
+
+**kattazhiththa kAguththan** – the divine son of emperor dhaSaratha who destroyed the fortress of lankA.
+
+**kAguththanallAl oru dheyvam yAnilEn** – I will not think of anyone other than that benefactor who is totally devoted to the huge *yAgam* (a ritual with agni, fire) for protection through surrendering, as being fit enough for being attained. [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) implies that this is the reason for his greatness.
+
+**yAn ilEn** – AzhwAr tells samsAris that not having this quality of not worshipping other deities, even through forgetfulness, is the reason for their lowliness. This AzhwAr is similar to hanuman who said as in SrI rAmAyaNam uththara kANdam 40-15 “*snEhO mE paramO rAjan thvayi nithyam prathitishtitha:* I *bhakthiScha niyathA vIra bhAvO nAnyathra gachchathi* II” (Oh emperumAn! The affection that I have towards you is huge. This affection is firmly established in you).
+
+When asked by the samsAris as to the way by which they can redeem themselves, [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) tells them the nature of other deities and tells the samsAris to sever their connection with such deities…..
+
+**pollAdha dhevarai** – unlike emperumAn who attracts the heart and eyes of his followers through his divine form, nature, qualities and activities, these other deities do not have the kind of form to see or fame which is sweet to hear or do not have the capability to grant boons which will be everlasting. Their forms will be crude and grotesque with deformed eyes, eyes which emit fire and with matted hair, with powdered ash applied all over the body, unlike the lotus like eyes of emperumAn who is like a mother to the world. Their activities too will be crude such as plucking the head of one’s own father, begging all over the world in order to remove the curse that got stuck on removing the head of father, destroying holy rituals, running away out of fear from a demon called basmAsura and helping another demon bANAsura and getting defeated in the battle in the bargain etc. These are in direct contrast to the sweet activities of emperumAn who killed the wicked ones, protected the good ones, redeemed dead sons and granted mOksham to bird, demon and pot. Instead of asking for *pathram pushpam* … ([SrI bhagavath gIthA 9.26](http://githa.koyil.org/index.php/9-26/)) for worshipping, these deities will ask for the flesh of devotee’s son. Thus their qualities will also be crude. Since they are crude in various ways, [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) calls them as crude deities.
+
+Next AzhwAr realises that he has called them as *dhEva* by mistake….
+
+**dhEvarallArai** – if one were to disregard such cruelties in them and analyse their basic nature in order to worship them they will be such that they will look up to emperumAn for alms for their sustenance and be without any greatness. In other words, they will not be apt to be worshipped.
+
+**dhEvarallArai** – just as it is mentioned in nAchchiyAr thirumozhi “*ayanmudhalAththandha naLirmA malarundhi vIttaippaNNi viLaiyAdum vimalan*”, is it correct to call those who were created by emperumAn for his pastime, as deities? Is it apt to call those who run away from battlefield (in the war with bANAsura which they indulged in and lost) or those who borrow radiance and decorate themselves or those who learn vEdhas from emperumAn or those who carry a skull in their hands in order to get rid of a curse or those who run away when troubled by demons? With what feature or quality in them can they be called as dhEvas?
+
+What is the reason for their not being dhEvas? …
+
+**thiruvillAththEvarai** – since they do not have the grace of SrI mahAlakshmi, they are not dhEvas. Since they do not have the connection with [periya pirAtti (SrI mahAlakshmi)](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) who even the vEdhas praised by saying “*SradhdhayA dhEvO dhEvathvamaSnuthE*” (only due to periya pirAtti, even SrIman nArAyaNa qualifies to be a dhEva), they do not qualify to be dhEvas.
+
+**thiruvaillAththEvarai** – when referring to lowly persons in the world, they are called as *thiruvilAr* (lacking in wealth).
+
+**thiruvillAththEvarai** – did not purusha sUktham which spoke about emperumAn “*uthAmruthathvasya ISAna:*” as the one who grants mOksham, say “*hrIScha thE lakshmIScha pathnyau… sarvam manishANa*” (SrIdhEvi and bhUdhEvi are your consorts… we will obtain everything from you) concluding that it is due to his being SrImAn that he grants mOksham!
+
+**pollAdhadhEvarai dhEvarallArai thiruvillAththEvarai** – since they do not have any connection with pirAtti, even though they are not really dhEvas, they are called as dhEvas as they carry the name dhEvas. Hence [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) is calling them as *pollAdha dhEvar* and *thiruvillAththEvar*.
+
+**thEREnmin dhEvu** – AzhwAr tells us not to respect them as deities. If you follow this \[instruction\] you can also say “*enakkAvAr Ar oruvarE*” (who is equal to me, as AzhwAr had sung in the earlier pAsuram).
+
+**thEREnmin dhEvu** – since these deities also grant materials such as son, cow, food etc they may be called as deities. Hence you may also think that these deities are fit to be attained. Since the materials which they give are transient (they do not last long), are lowly and are granted ultimately by emperumAn as mentioned in [SrI bhagavath gIthA 7.22](http://githa.koyil.org/index.php/7-22/) “*mayaiva vihithAn hi thAn*” through these deities, [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) tells us not to think of them as deities.
+
+We will take up the 54^(th) pAsuram next.
 </details>
 </details>
 
@@ -2928,6 +7317,77 @@ of the all the three gods:
 
 सर्वेश्वरन पारम्यवन्नू, अवनिन्द मिक्कॆल्ल बगॆय सृष्टि वैविध्यवॆन्दू इल्लि ऒत्ति हेळलागुत्तिदॆ.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**तेवर् आय् निऱ्‌कुम् अत्तेवम्** = (अक्नि इन्दिरऩ् मुदलिय) तेवदैगळाय्क् कॊण्डु निऱ्‌किऱ तॆय्वमुम्,  
+**अत् तेवरिल्** = अन्द तेवर्गळुक्कुळ्ळे  
+**मूवर् आय् निऱ्‌कुम्** = त्रिमूर्त्तियाय् निऱ्‌पदागिऱ  
+**मुदु पुणर्प्पुम्** = अनादियाऩ निलैमैयुम्  
+**यावर् आय् निऱ्‌किऩ्ऱदु ऎल्लाम्** = मऱ्‌ऱुम् मऩिदर् मुदलियऩवाय्क्कॊण्डु निऱ्‌किऱ सगल पदार्त्तङ्गळुम् (आगिय ऎल्लाम्)  
+**नॆडुमाल् ऎऩ्ऱु ओरादार्** = सर्वेच्वर प्रगारमे ऎऩ्ऱु आराय्न्दुणर माट्टादवर्गळ्  
+**कऱ्‌किऩ्ऱदु ऎल्लाम् कडै** = पेसुम् पेच्चॆल्लाम् उबयोगमऱ्‌ऱदु।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+सगल तॆय्वङ्गळुम् सगलबदारत्तङ्गळुम् श्रीमन्नारायणऩुक्कु सेषबूदम् ऎऩ्ऱऱियमाट्टादवर्गळ् ऎव्वळवु विरिवागक् कऱ्‌ऱालुम् अत्तऩैयुम् पयऩऱ्‌ऱवै यॆऩ्गिऱार्। तेवराय् निऱ्‌कुमुत्तेवुम् नॆडुमाल्, अत्तेवरिल् मूवराय्निऱ्‌कुम् नॆडुमाल् पुणर्प्पुम् नॆडुमाल्, यावराय्निऱ्‌किऩ्ऱ तॆल्लाम् नॆडुमाल् ऎऩ्ऱु अऱियवल्लारुडैय कल्विये पयऩ्बॆऱ्‌ऱदाम् ऎऩ्ऱवाऱु। तेवराय् निऱ्‌कुमत्तेवुम् – वेदत्तिल् करुमगाण्डङ्गळिल् अन्दन्द यागङ्गळुक्कु आरात्यदेवदैयाग अक्नि इन्दिरऩ् वरुणऩ् ऎऩ्ऱिप्पडि सॊल्लप्पट्टुळ्ळ तेवदैगळ् यावुम् “अङ्गान्यन्यादेवदा:“ ऎऩ्गिऱ करुदियिऩ्बडि ऎम्बॆरुमाऩुक्कुच् चरीर पूदङ्गळादलाल् अत्तेवदैगट्कु अन्दर्यामियाऩ श्रीमन्नारायणऩे अन्दन्द तेवदा नामङ्गळिऩाल् कूऱप्पट्टुळऩ् ऎऩ्ऱु उणर वेण्डुवदु कल्विक्कुप् पयऩ्। अत्तेवरिल् मूवराय् निऱ्‌कुम् मदुबुणर्प्पम्- “मदये॥॥तत्समयदया“ ऎऩ्गिऱबये त्रमूर्त्तियवदार मॆडुत्त्तुम् तिरुमाले। इप्पडि पिरित्तुबिबिरित्तुच् चॊल्लुवदुऩ्? यावराय् निऱ्‌किऩ्ऱ तॆल्लाम् नॆडुमाल्। “सर्वम्॥॥।जगन्मये“ ऎऩ्ऱु सॊऩ्ऩ प्रह्लादाऴ्वाऩुडैय निलैमै वाय्न्दवर्गळे कऱ्‌ऱुणर्न्दवरावर् ऎऩ्गै।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+Some people asked AzhwAr “You are abusing rudhra and other celestial entities by calling them as *pollAdha dhEvarai*. But SAsthras consider your emperumAn also as a dhEva, upEndhra, the brother of indhra and as one among brahmA, vishNu and rudhra, again as a dhEva among the other two primary dhEvas and as being controlled by other dhEvas. Wouldn’t these faults encumber him?” AzhwAr ridicules them saying “All the SAsthras which you people learnt are a waste since you do not know that the one who is in the form of upEndhra and as vishNu is none other than SrIman nArAyaNa who pervades everyone and everything as *sarvAntharyAmi*”.
+
+Let us go through the pAsuram and its meanings:
+
+*dhEvarAy niRkum aththEvum aththEvaril*  
+*mUvarAy niRkum mudhupuNarppum yAvarAy*  
+*niRkinRadhellAm nedumAl enROrAdhAr*  
+*kaRkinRadhellAm kadai*
+
+****Word for Word Meanings****
+
+dhEvarAy niRkum aththEvum – among (Adhithya, indhra et al) dhEvathAs (celestial entities) standing as vishNu and as upEndhra  
+aththEvaril – among those dhEvas  
+mUvar Ay niRkum – standing as one among the three mUrthi (forms)  
+mudhu puNarppum – the first incarnation  
+yAvar Ay niRkinRadhu ellAm – standing as all chith (sentient) and achith (insentient) entities such as dhEvas et al  
+nedumAl enRu OrAdhAr – those who do not analyse and know that he is nArAyaNa alone  
+kaRkinRadhu ellAm kadai – all the education that they have had is very lowly.
+
+****vyAkyAnam****
+
+**dhEvarAy niRkum aththEvum** – Making the people of this world astonished saying “He (emperumAn) is one among the twelve Adhithyas and indhra”, he remained as one among the Adhithyas and as upEndhra, the younger brother of indhra (lord of celestial entities), also with the name of vAmana (dwarf). AzhwAr reminisces the way emperumAn incarnated as one among dhEvas. There are also those who construe the meaning for this as “Being the *antharyAmi* (indwelling soul) of dhEvas”. However, since later in the pAsuram AzhwAr is going to say “*yAvarAy niRkinRadhellAm*” and since mentioning about upEndhra ahead of vishNu as in the line “*mUvarAy niRkum mudhupuNarppum*” is more apt, and since the flow is better this way, it is better to construe this as referring to upEndhra.
+
+**aththEvaril mUvarAy niRkum mudhupuNarppum** – Among the dhEvas, standing along with brahmA and rudhra, giving the impression to the people of the world that he is equal to the other two so as to be addressed as mummUrthi (the three forms) thus taking the first incarnation as vishNu.
+
+**mUvarAy niRkum** – standing as one among the three. Alternatively it could be construed as – standing as three. Even though he stands between brahmA and rudhra to be thought of as one among them, did not knowledgeable people affirm, as mentioned in SrIvishNu purANam 1-2-66 “*srushti sthithyanthakaraNIm brahmavishNuSivAthmikAm* I *sa samgyAm yAthi bhagavAnEka Eva janArdhana:* II” (it is nArAyaNa who is also known as janArdhana who creates, sustains and annihilates, attaining the names of brahmA, vishNu and Siva respectively )!
+
+**mudhu puNarppum** – the ancient incarnation with the name vishNu. m*udhumai* – ancient; *puNarppu* – *sankalpa* (will or vow). (Here) It refers to the incarnation which came about out of emperumAn’s vow. Just as emperumAn had mentioned in [SrI bhagavath gIthA 4.6](http://githa.koyil.org/index.php/4-6/) “*sambhavAmyAthmamAyayA*” (I am born out of the knowledge of my vow), doesn’t his birth take place out of his will rather than out of karma? Since his birth is not lowly, AzhwAr refers to it with the word *puNarppu* (incarnation out of his vow).
+
+**mudhu puNarppum** – Just as it is mentioned in purusha sUktham “*pAdhOsyEhAbhavAth puna:*” (one of his incarnations anirudhdha incarnated himself again as vishNu), since the incarnation of vishNu is the first incarnation in this world, AzhwAr refers to this as *mudhupuNarppu*.
+
+**mUvarAy niRkum mudhu puNarppum** – just as [parASara bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/) had mercifully mentioned in SrI rangarAja sthavam 2-5 “*madhyE virinchagiriSam prathamAvathAra: thath sAmyatha: sthagayithum thava chEth svarUpam* I *kim thE parathva piSunairapi rangadhAman sathvapravarthana krupAparipAlanAdhyai:* II” (Oh SrIranga! If the purpose of taking incarnation as vishNu and standing amidst brahmA and rudhra is to show equality with them and to hide your basic nature, why did you carry out the deeds of(1) exhibiting your *sathva guNa* (purely auspicious qualities) which manifests your supreme nature and (2) protecting brahmA and rudhra in that same incarnation?) Is it not well known that he (vishNu) is the incarnation of the supreme purusha?
+
+Is it that he only remained as vishNu, controlling brahmA and rudhra as well as their physical forms? AzhwAr says next that he also controls all entities which are sentient . . .
+
+**yAvarAy niRkinRadhu ellAm** – controlling the physical forms of dhEva (celestial), manushya (human), thiryak (animal) and sthAvara (botanical) species and all the sentients who control these forms. It is implied here that there is no insentient entity which is not controlled by a sentient entity. Has it not been mentioned in [SrI bhagavath gIthA 2-17](http://githa.koyil.org/index.php/2-17/) “*avinASi thu thath vidhdhi yEna sarvamidham thatham*” (know that those AthmAs which control all these insentient entities are indestructible)!
+
+**dhEvarAy . . . . ellAm nedumAl** – one of the commentators for this prabandham, [SrI appiLLai](http://acharyas.koyil.org/index.php/appillai/) construed this to mean that all the sentients such as dhEvas who are totally devoted to karma yOga, brahmA and rudhra who are considered as primary amongst them, other species such as manushya (human) etc are all the attributes of emperumAn and they are all his servitors.
+
+**yAvarAy niRkinRadhellAm nedumAl enRu OrAdhAr** – those who do not know that it is only SrIman nArAyaNa, who pervades all the entities which are different from himself through sentient entities giving them physical forms and names, incarnates as upEndhra and vishNu and remains as one among dhEvas and as one among the three primary deities.
+
+**niRkinRadhellAm nedumAl** – it is only nArAyaNa who stands as all entities and who stands amongs dhEvas and with brahmA and rudhra.
+
+**nedumAl enRu OrAdhAr kaRkinRadheLLam kadai** – it is not only that whatever people learn goes as wasted if they do not know that it is only the supreme being who incarnates amongst dhEvas and between brahmA and rudhra; it becomes the cause for their continuing to struggle in samsAram. It is similar to what has been mentioned in SrI vishNu purANam “*vidhyA’nyA SilpanaipuNam*” (all learning other than about emperumAn is equivalent to repairing one’s sandals).
+
+We will move on to the 55^(th) pAsuram next.
+</details>
 </details>
 
 ## ५५ कडैनिन्ऱ मरर्
@@ -2976,6 +7436,68 @@ how could they be capable of worshiping your feet?
 <details><summary>गरणि-विस्तारः - DP_२४३६ - ५४</summary>
 
 आळ्वाररु हेळुत्तारॆ- स्वामी, सर्वेश्वरने, निन्न तिरुवडिगळन्नु आश्रयिसुवुदक्कॆ बदलागि इतर देवतॆगळन्नु अनेकरु आश्रयिसि पूजिसुत्तारॆ. आ देवतॆगळु तम्म तम्म शक्तिगॆ तक्कन्तॆ फलगळन्नु नीडुत्तारॆ. अवु अल्पफलगळु मात्रवे. आ फलगळन्नु पडॆदुकॊण्डु, स्वर्गादि भोगगळन्नु अनुभविसि, मत्तॆ भूलोकक्कॆ अवरु मरळलेबेकागुत्तदॆ. इन्थ तात्कालिक फलगळे अवु. निन्नन्ने नेरवागि आश्रयिसि भजिसुवुदरिन्द, नीनु पुनर्जन्मरहितवू पूर्णानन्द मयवू आद परमपदवन्ने नीडुवॆ. ई निन्न तिरुवडिगळ हिरिमॆयन्नागलि, महिमॆयन्नागलि तिळिदुकॊळ्ळुव भाग्य निन्न अनन्य भक्तनिगल्लदॆ बेरॆ यारिगॆ ताने अर्थवागुवुदु?
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**अमरर् कडै निऩ्ऱु** = (इव्वुलगत्तवर्गळ्) तेवदान्दरङ्गळिऩ् वासल्गळैप् पऱ्‌ऱिनिऩ्ऱु  
+**नाळुम्** = नॆडुङ्गालंवरैयिल्  
+**कऴल् तॊऴुदु** = (अवर्गळुडैय) कालिल् विऴुन्दु (परम पुरुषार्त्तम् पॆऱमाट्टामल्)  
+**इडै निऩ्ऱ इऩ्बत्तर् आवर्** = नडुवे किडक्किऱ (सुवर्क्कम् मुदलिय) सुगत्तैप् पॆऱ्‌ऱॊऴिवर्गळ्  
+**कुडै निऩ्ऱ नीर् ओदम् मेऩि नॆडुमाले** = (इव्वुलगत्तैच्) चूऴ्न्दु किडक्किऱ कडल्बोऩ्ऱ तिरुमेऩियैयुडैय सर्वेच्वरऩे!  
+**निऩ् अडियै** = उऩदु तिरुवडिगळै  
+**ओद वल्लारवर्आर्** = अनुसन्दिक्क वल्लार् आरेऩुमुण्डो? (यारुमिल्लैये!)
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+ऎम्बॆरुमाऩे! पॆरुम्बालुम् इव्वुलगत्तवर्गळ् तेवदान्दर पजऩञ्जॆय्दु सुवैयऱ्‌ऱ अऱ्‌पबलऩ्गळैप् पॆऱ्‌ऱु अनर्त्तप्पडुगिऩ्ऱऩरे यऩ्ऱि उऩ्ऩैयुणर्न्दु आच्चरयित्तु उज्जीविप्पवर् यारुमिल्लैये! ऎऩ्ऱु वरुन्दिप् पेसुगिऱार्। कडैनिऩ्ऱमार् कऴल्दॊऴुदु – अमरर्गडैनिऩ्ऱु कऴल्दॊऴुदु ऎऩ्ग। कडैयावदु मऩैवासल्, तेवदान्दरङ्गळिऩ् मऩैवासलिले निऩ्ऱु ऎऩ्ऱदु – अवर्गळै आरादित्तमै कूऱियवाऱु। अऩ्ऱिये, तॊगुत्तल् विगारमागक्कॊण्डु “कडैनिऩ्ऱ+अमरर्“ ऎऩ्ऱु पिरित्तु ‘ताऴ्न्द तॆय्वङ्गळिऩ् कालिले विऴुन्दु‘ ऎऩ्बदागवुम् पॊरुळ् कॊळ्ळलाम्। इडैनिऩ्ऱ विऩ्बत्तरावर् – ऎम्बॆरुमाऩैप् पणिन्दवर्क्कुक् किडैक्कक्कूडिय परमबदा नुबवमॊऩ्ऱे सिऱन्ददागैयालुम्, अदऱ्‌कुक् कीऴ्प्पट्ट स्वर्क्कानुबवम् मुदलिय पलऩ्गळॆल्लाम् इडैक्कट्टादलालुम्, तेवदान्दर पजऩम् पण्णुवार्क्कु अप्पडिप्पट्ट क्षुत्रबलऩ्गळे किडैक्कुमादलालुम् “इडैनिऩ्ऱ इऩ्बत्तरावर्“ ऎऩप्पट्टदु। इऩ्बमॆऩ्ऱदुम् प्रमित्तवर्गळिऩ् करुत्तालेयाम्। “संसार सुगमुमिऩ्ऱिक्के निरदिसयमाऩ मोक्षसुगमुमिऩ्ऱिक्के स्वर्क्कसुगत्तैयुडैयरावर्“ ऎऩ्बदु वियाक्कियाऩ श्रीसूक्ति। इप्पाट्टिल् ऎऴुवाय् वरुवित्तुक्कॊळ्ग।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/), finding that no one corrected himself even after his *parOpadhESam* (instructions to others), turns to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and complains to him “Oh benefactor! In this world where people fall at the feet of other deities for lowly pleasures, who is there to worship your divine feet?” In the [52^(nd) pAsuram](https://divyaprabandham.koyil.org/index.php/2018/08/nanmugan-thiruvandhadhi-52/) of this prabandham, he felt sad seeing samsAris searching for comfort in samsAram (*vilaikkAtpaduvar*). In this pAsuram he feels sad for those who neither engage with the readily available superior comforts in samsAram (worshipping [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) at various divine abodes) nor with mOksham, which even though has to be attained through some means, is a very great goal to attain but instead engage with *svarga* (heaven) etc which are to be attained for comforts by observing yagya (rituals) etc and falling at the feet of other deities.
+
+Let us go through the pAsuram and its meanings:
+
+*kadai ninRu amarar kazhal thozhudhu nALum*  
+*idai ninRa inbaththarAvar pudai ninRa*  
+*nIrOdha mEni nedumAlE nin adiyai*  
+*yArOdha vallAr avar*
+
+****Word for Word Meanings****
+
+amarar kadai ninRu – standing at the doorsteps of other deities  
+nALum – everyday  
+kazhal thozhudhu – falling at (their) feet  
+idai ninRa inbaththar Avar – attaining lowly comforts (such as svarga etc) which come in the middle (between samsAram and mOksham)  
+pudai ninRa nIr Odham mEni nedumAlE – Oh lord of all, who has a divine form similar to the ocean which is surrounding (earth)  
+nin adiyai – your divine feet  
+Odha vallAr avar yAr – is there anyone who will meditate? (there is none)
+
+****vyAkyAnam****
+
+**amarar kadai ninRu** – standing at the gates of those deities who are difficult to worship. Those deities are not like [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+is easy to worship with some flower, some water, some fragrance and some lamp \[in other words, emperumAn is very easy to worship while those other deities are not\]
+
+**kazhal thozhudhu nALum** – falling at their feet every day. Those deities are not like emperumAn who will come running head over heels on hearing the words *gOvindhA* as if a great weight has been placed on his chest or seeing the *anjali* (worshipping with cupped palms) as if it is also a great weight on him.
+
+**kazhal thozhudhu nALum** – carrying out deeds at the feet of the other deities, deeds which are to be done at [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)’s feet without thinking of them as means to attain him but as goals in themselves.
+
+What is the benefit of carrying out such activities?
+
+**idai ninRa inbaththar Avar** – they will attain insignificant, temporary comforts such as svarga etc which are neither like the readily available comforts in samsAram (divine abodes of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) where one can worship him) nor the great mOksham which is attained through observing certain means. These people will suffer a great deal in attaining even such lowly comforts.
+
+**pudai ninRa nIrOdha mEni nedumAlE** – Oh emperumAn who has a divine form similar to the ocean surrounding earth! The implied meaning is that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)’s divine form is easy to see since (1) it is neither like the lowly and temporary comforts of samsAram nor invisible like svarga and mOksha but visible to the followers since emperumAn is in [*archA* (idol) form](http://ponnadi.blogspot.in/p/archavathara-anubhavam.html); (2) like the ocean it removes all types of heat from samsAram and gives great comfort.
+
+**nIrOdha mEni nedumAlE ninnadiyai yArOdhavallAr avar** – who is there in this world who praises your divine form, a form which is such great that it is apt to be praised even if that praising does not yield any benefit? Are the samsAris who sell themselves for lowly comforts capable of praising you? Or, are those who attain lowly goals such as svarga etc capable of praising you?
+
+We will take up the 56^(th) pAsuram next.
 </details>
 </details>
 
@@ -3034,6 +7556,78 @@ and they all lost the battle with Thirumāl:
 
 आळ्वाररु हेळुत्तारॆ. मन्मथन तन्दॆयाद श्रीकृष्णावतारिगॆ ऎल्ल जीव कोटिय विषयदल्लू ऒन्दे समनाद वात्सल्यविदॆ. अवनिगॆ इवनु, अवनु ऎम्ब भेदभावविल्ल. अवनु सर्वशक्ति. अवन ऎदुरागि यारू निल्ललाररु. बाणनिगॆ रक्षकनागिरुवुदागि वाग्दानमाडिद ईश्वरनू सह अवनन्नॆदुरिसलारदॆ सोतुहोगबेकायितल्ल\!
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**अवर् इवर् ऎऩ्ऱु इल्लै** = पॆरियार् सिऱियार् ऎऩ्ऱु ऒरुवासियिल्लै;  
+**अऩङ्गवेळ् तादैक्कु** = कामऩुक्कुत् तन्दैयाऩ् कण्णबिराऩुक्कु  
+**ऎवरुम्** = ऒरुवरुम्  
+**ऎदिर् इल्लै कण्डीर्** = ऎदिर् निऱ्‌कवल्लारिल्लै काण्मिऩ्;  
+**उवरिक्कडल् नञ्जम् उण्डाऩ्** = कडलिल् तोऩ्ऱिऩ विषत्तै उट्कॊण्डवऩाऩ सिवऩ्  
+**वाणऱ्‌कु** = पाणासुरऩुक्कु  
+**कडऩ् ऎऩ्ऱु** = ‘उऩ्ऩै रक्षिक्क नाऩ् कडमैप् पट्टवऩ्‘ ऎऩ्ऱु सॊल्लि  
+**उडऩ् निऩ्ऱु** = अवऩोडु कूडवेयिरुन्दु  
+**ऒरुङ्गु तोऱ्‌ऱाऩ्** = कुडुम्बत्तोडे तोऱ्‌ऱु ओडिप्पोऩाऩ्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+अऱ्‌प पलऩ्गळैत् तरुमवर्गळाऩ रुत्रऩ् मुदलियोर् तङ्गळैप् पऱ्‌ऱिऩवर्गळुक्कु ऒरु आबत्तु वन्दाल् अप्पोदु मुदुगु काट्टि ओडुमवर्गळेयऩ्ऱि निलैनिऩ्ऱु रक्षिक्कवल्ल तिऱमैयरल्लर् ऎऩ्ऱु मुदलित्तुक् काट्टुगिऱार्। अवर् इवर् ऎऩ्ऱिल्लै –अवर् ऎऩ्ऱु सिऱन्दवर्गळैयुम्, इवर् ऎऩ्ऱु ताऴ्न्दवर्गळैयुम् कुऱिक्किऱदु। ताऴ्न्दवर्गळाऩ नम्बोलियर् ऎम्बॆरुमाऩुक्कु ऎप्पडि ऎदिराग मुडियादो, अप्पडिये, उयर्न्दवर्गळॆऩ्ऱु करुदप्पडुगिऩ्ऱ रुत्रादिगळुम् ऎम्बॆरुमाऩुक्कु ऎदिराग मुडियाददॆऩ्ऱुणर्त्तियवाऱु। अऩङ्गवेळ् तादैक्कु – कण्णबिराऩ् मऩ्मदऩुडैय अंसमागिय प्रत्युम्नऩुक्कु जनगऩादल् अऱिग। मऩ्मदऩ् ऒरुगाल् परमसिवऩदु तवनिलैयैक् कुलैक्कमुयऩ्ऱबोदु अवऩुडैय नॆऱ्‌ऱिक्कण्णाल् कॊळुत्तप्पट्टु उडलिऴन्ददऩाल् अऩङ्गऩॆऩ्ऱु पॆयर्बॆऱ्‌ऱाऩ्। कडल्नञ्जमुण्डाऩ् वाणऱ्‌कुडऩिऩ्ऱु तोऱ्‌ऱ वरलाऱु वलि सक्रवर्त्तियिऩ् सन्ददियिऱ्‌ पिऱन्द पाणासुरऩुडैय पॆण्ऩागिय उषैयॆऩ्बवळ्, ऒरुनाळ् ऒरु पुरुषऩोडु ताऩ् कूडियिरुन्ददागक् कऩाक्कण्डु, मुऩ् पार्वदि अरुळियिरुन्दबडि अवऩिडत्तिल् मिगुन्द आसैबऱ्‌ऱियवळाय्त् तऩ् उयिर्त्तोऴियाऩ सित्तिरलेगैक्कु अच्चॆय्दियैत् तॆरिवित्तु अवळ् मूलमाय् अन्दप्पुरुषऩ् किरुष्णऩुडैय पौत्तिरऩुम् प्रत्युम्नऩुडैय पुत्तिरऩुमागिय अनिरुत्तऩॆऩ्ऱु अऱिन्दुगॊण्डु ‘अवऩैप् पॆऱुदऱ्‌कु उबायञ्जॆय्यवेण्डुम्‘ ऎऩ्ऱु अत्तोऴियैये वेण्ड, अवळ् तऩ् योगवित्तै मगिगैयिऩाल् तुवारगैक्कुच् चॆऩ्ऱु अनिरुत्तऩैत् तूक्किक्कॊण्डु वन्दु अन्द पुरत्तिलेविड, उषै अवऩोडु पोगङ्गळै अनुबवित्तुवर, इच्चॆय्दियैक् कावलाळरालऱिन्द अन्दप्पाणऩ् तऩ् सेऩैयुडऩ् अनिरुत्तऩै यॆदिर्त्तु मायैयिऩाले पॊरुदु नागास्त्रत्तिऩाल् कट्टिप्पोट्टिरुक्क, तुवारगैयिले अनिरुत्तऩैक् काणामल् यादवर्गळॆल्लारुङ् गलङ्गियिरुन्दबोदु, नडन्द वरलाऱु नारदमुऩिवऩाल् सॊल्लप्पॆऱ्‌ऱ श्रीगिरुष्णबगवाऩ्, पॆरिय तिरुवडियै निऩैदरुळि, उडऩे वन्दु निऩ्ऱ अक्करुडाऴ्वाऩदु तोळ्मेलेऱिक्कॊण्डु पलरामऩ् मुदलाऩारोडु कूडप् पाणबुरमागिय सोणिदबुरत्तुक्कु ऎऴुन्दरुळुम्बोदे अप्पट्टणत्तिऩ् समीबत्तिल् कावल् कात्तुक्कॊण्डिरुन्द सिवबिराऩदु पिरमदगणङ्गळ् ऎदिर्त्तुवर अवर्गळैयॆल्लाम् अऴित्तु, पिऩ्बु सिवबॆरुमाऩाल् एवप्पट्टदॊरु ज्वरदेवदै मूऩ्ऱुगाल्गळुम् मूऩ्ऱु तलैगळुमुळ्ळदाय् वन्दु पाणऩैक् (ऒरु कालत्तिल् परमसिवऩ् कूत्ताडुगैयिल् पाणासुरऩ् अन्द नडऩत्तैक्कण्डु अदऱ्‌कुत् तगुदियागत् तऩ् इरण्डु कैगळाल् मत्तळम् तट्ट, सिवऩ् मगिऴ्न्दु अवऩुक्कु आयिरम् कैगळैयुम् नॆरुप्पु मदिळैयुम् अळविऱन्द वलिमैयैयुम् मिक्क सॆल्वत्तैयुम्, ताऩ् सबरिवारऩाय्क्युम् तन्दरुळि अप्पडिये सिवऩ् तऩदु कुडुम्बत्तोडु अवऩ् माळिगै वासलिऱ्‌ कात्तुक् कॊण्डिरुन्दऩऩ् ऎऩ्बदु इङ्गु अऱियत्तक्कदु।) काप्पाऱ्‌ऱुम् पॊरुट्टुत् तऩ्ऩोडु युत्तञ्जॆय्य, ताऩुम् ऒरु ज्वरत्तै युण्डाक्कि अदऩ् सक्तियिऩाले अदऩैत् तुरत्तिविट्ट पिऩ्बु, सिवबिराऩदु अनुवरर्गळाय्प् पणासुरऩदु कोट्टैयैच् चूऴ्न्दुगॊण्डु कात्तिरुन्द अक्निदेवर् ऐवरुम् तऩ्ऩोडु ऎदिर्त्तुवर अवर्गळैयुम् नासञ्जॆय्दु पाणासुरऩोडु पोर् सॆय्यत्तॊडङ्ग, अवऩुक्कुप् पक्कबलमागच् चिवबॆरुमाऩुम् सुप्रह्मण्यऩ् मुदलाऩ परिवारङ्गळुडऩ् वन्दु ऎदिर्त्तुप्पोरिड, कण्णऩ् ताऩ् ज्रुम्बणास्त्रत्तैप् पिरयोगित्तुच् चिवऩ् ऒऩ्ऱुञ् जॆय्यमाट्टामल् कॊट्टावि विट्टुक्कॊण्डु सोर्वडैन्दु पोम्बडिसॆय्दु सुप्रह्मण्यऩैयुम् कणबदियैयुम् उङ्गारङ्गळाल् ऒऱुत्ति ऒट्टि, पिऩ्ऩर्, अऩेगमायिरञ्गित्तु अप्पाणऩदु आयिरन् दोळ्गळैयुम् तारैदारैयाय् उदिरमॊऴुग अऱुत्तु अवऩुयिरैयुम् सिदैप्पदाग विरुक्कैयिल् परमसिवऩ् अरुगिल् वन्दु वणङ्गिप् पलवाऱु पिरार्त्तित्तदऩाल् अव्वाणऩै नाऩ्गु कैगळोडुम् उयिरोडुम् विट्टरुळि, पिऩ्बु अवऩ् तऩ्ऩैत् तॊऴुदु अनिरुत्तऩुक्कु उषैयैच् चिऱप्पाग मणम्बुरिविक्क, अदऩ्बिऩ् कण्णबिराऩ् तुवारगैक्कु सिऱप्पाग मणम्बुरिविक्क, अदऩ् पिऩ् कण्णबिराऩ् तुवारगैक्कु मीण्डॆऴुन्दरुळिऩऩ्। इव्वरलाऱ्‌ऱिऩाल् अऩङ्गवेळ्दादैक्कु ऎवरुमॆदिरिल्लै यॆऩ्ऩुमिडम् नऩ्गु विळक्कप्पट्टदाम्। पाणासुरयुत्तत्तिल् सिवऩ् तऩदु पारिवारङ्गळोडु तोऱ्‌ऱऩऩादलाल् “ऒरुङ्गु तोऱ्‌ऱाऩ्“ ऎऩ्ऱार्। “तिरुप्पाऱ्‌कडलै उवरिक्कडलॆऩ्ऱदु – समुत्रसाम्यत्तैप्पऱ्‌ऱ“ ऎऩ्बदु पूरुवर्गळिऩ् वियाक्कियाऩ वाक्कियम्। पाऱ्‌कडल् कडैयुम्बोदु अदिल् निऩ्ऱुम् विषम् उण्डाग, अदऩै ऎम्बॆरुमाऩुडैय नियमऩत्तिऩाल् परमसिवऩ् उट्कॊण्डाऩॆऩ्ग।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+After AzhwAr, with tears in his eyes, withdrew from parOpadhESam (instructing others) by telling emperumAn “*nedumAlE ninnadiyai yArOdhavallAr avar*” some devotees of rudhra asked him “It is alright that you are praising bhagavAn’s greatness. But rudhra should be considered on a par with vishNu. During the time of *amruthamadhanam* (churning of ocean for nectar) was it not Siva who swallowed the *AlahAla* poison which would, otherwise, have killed the dhEvas, thus protecting them?” AzhwAr responds in this pAsuram saying “would you consider as protector someone like Siva who, after having solemnly vowed to bANAsura when he approached Siva to protect him, ran away from the battlefield when war broke out with krishNa?” and brings clarity in them.
+
+Let us go thorugh the pAsuram and its meanings:
+
+*avar ivar enRillai anangavEL thAdhaikku*  
+*evarum edhirillai kaNdIr uvarik*  
+*kadal nanjamuNdAn kadanenRu vANaRku*  
+*udaninRu thORRAn orungu*
+
+****Word for Word Meanings****
+
+avar ivar enRu illai – there is no distinction between knowledgeable and ignorant people  
+anangavEL thAdhaikku – kaNNapirAn (krishNa), the father of manmatha (cupid)  
+evarum – no one  
+edhir illai kaNdIr – see, no capability to oppose him  
+uvarikkadal nanjam uNdAn – Siva, who swallowed the poison which emanated from salty ocean  
+vANaRku – to bANAsura  
+kadan enRu – saying “it is my duty to protect you”  
+udan ninRu – standing together with him in the battle (against emperumAn)  
+orungu thORRAn – lost and fled
+
+****vyAkyAnam****
+
+**anangavEL thAdhaikku avar ivar enRillai evarum edhirillai kaNdIr** – Have you seen that there is none, among both the knowledgeable and the ignorant without any distinction, who can be called as comparable to sarvESvaran who is praised as *sAkshAth manmatha manmatha:* (he is the most beautiful among all the beautiful persons) and who is the father of manmatha who is considered as the most beautiful?
+
+**anagavEL thAdhaikku evarum edhirillai** – just as there is none comparable to emperumAn in beauty, have you noticed that there is none comparable to him in maniliness too?
+
+**avar ivar** – the terms *avar* and *ivar* are normally used to refer to someone who is at a distance and who is closeby, respectively. Here, the term *avar* refers to brahmA, rudhra et al who are at a great distance compared to the ordinary chEthanas (sentient entities) in terms of knowledge and *ivar* refers to normal chEthanas. The meaning implied is that just as the normal chEthanas cannot be compared to emperumAn in terms of *gyAna, Sakthi* etc (knowledge, ability etc), in the same way brahmA, rudhra et al who have abundance of these qualities cannot be compared to emperumAn.
+
+**evarum edhirillai kaNdIr** – rudhra, who you consider to be superior, as well as other deities who are under him, cannot match emperumAn, have you seen this? The implied opinion here is that in case they have not seen, they can see, even as AzhwAr shows them.
+
+When they (the devotees of Siva) ask him “How can you say that there is none? During the churning of ocean for extracting nectar, Siva had consumed the *AlahAla* poison and thus protected the dhEvas; wouldn’t he be comparable?” AzhwAr mercifully explains further . . . .
+
+**uvarikkadal nanjam uNdAn** – SAsthras say that it was because of emperumAn’s significant presence at that time (as *antharyAmi* of Siva), that Siva was able to consume that poison.
+
+**kadan enRu vANaRku** – in front of all the people in the court assembly, Siva had solemnly told bANAsura “protecting you is my duty”
+
+**udan ninRu** – standing together with bANAsura and engaging in battle against emperumAn.
+
+**udan ninRu thORRAn** – Siva lost the war, in the presence of bANAsura as the witness.
+
+**orungu thORRAn** – he lost without any distinction between himself and bANAsura. Just as mentioned by thirumazhisai AzhwAr himself in thiruchchandha viruththam 53 “*mOdiyOdu ilachchaiyAya sAbameydhi mukkaNAn kUdu sEnai makkaLOdu koNdu maNdi venjamaththu Oda*” (rudhra ,who had a curse which wil make him feel ashamed, along with kALi (dhurgA), his children and the huge army, ran away from the battlefield) and in pAsuram 71 of thiruchchandha viruththam “*muNdan nIRan makkaL veppumOdi angi Odida*” (mundan nIRan – Siva; veppu – fever; mOdi – kALi; angi – agni (deity for fire); all these deities ran away from the battlefield) and as mentioned by [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) in
+[thiruvAimozhi 3-10-4](https://divyaprabandham.koyil.org/index.php/2016/11/thiruvaimozhi-3-10-4-parivinri/) “*parivinRi vANanaikkAththumenRu anRu padiyodum vandherindha thiripuram seRRavanum maganum pinnum angiyum pOr tholaiya* ” (putting Siva, who had burnt the three towns and who had taken a vow that he would protect bANAsura without any effort, along with his son ARumugan (skandha), and agni to shame in the battlefiled), Siva lost in the battle with emperumAn, along with his family members.
+
+We will take up the 57^(th) pAsuram next.
+</details>
 </details>
 
 ## ५७ ऒरुङ्गिरुन्दनल् विनैयुम्
@@ -3087,6 +7681,87 @@ Is there anything that he is not?
 
 चेतननु बदुकिरुवाग नाना कॆलसगळन्नु माडुत्तानॆ. अवुगळल्लि ऒळ्ळॆयवू कॆट्टवू कूडिकॊण्डे इरुत्तवॆ. भगवन्तनु चेतनन अन्तरङ्गदल्लिद्दुकॊण्डु अवनु माडुव पुण्य पापगळिगॆ साक्षियागिरुत्तानॆ. बदुकिरुवाग चेतननु संसारियागि गळिसुव यशस्सु, ऐश्वर्य, भोग भाग्यगळु यावुवु, अवनु मरणहॊन्दिदाग अवनहिन्दॆ बरुवुदिल्ल. अवनन्नु हिम्बालिसुवुवु अवन पापपुण्यगळु मात्रवे. हागॆ हिम्बालिसुत्ता अवक्कॆ साक्षियागिरुववनू भगवन्तने ऎन्नुत्तारॆ. देवतॆगळ देवत्ववू, दानवर क्रौर्यकाठिण्यगळु अवने. सृष्टिय ऎल्ला ग्रहगळू, तारकॆगळु अवने. चेतनन अन्तरङ्गवू अदर निर्वाहकनू अवने आगिरुवाग, अवनिल्लद्दु सृष्टियल्लि यावुदू इल्लवे इल्ल ऎन्नुत्तारॆ आळ्वाररु.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**पेसिल्** = उण्मै पेसप् पुगुन्दाल्  
+**पॆरु कुरुन्दम् साय्त्तवऩे** = पॆरिय कुरुन्दमरत्तै वेर् पऱियत्तळ्ळि मुऱित्त कण्णबिराऩे;  
+**ऒरुङ्गु इरुन्द नल् निऩैयुम् ती विऩैयुम् आवाऩ्** = उडऩ् निऱ्‌कुम् पुण्यबाबङ्गळुक्कु निर्वाहगऩ्;  
+**मरुङ्गु इरुन्द** = समीबत्तिलुळ्ळ (अन्दरङ्गराऩ)  
+**वाऩवर्दाम्** = तेवर्गळुम्  
+**ताऩवर्दाम्** = असुरर्गळुम्  
+**तारगैदाऩ्** = इप्पूमियुम् (आगिय इवैयॆल्लाम्)  
+**ऎऩ् नॆञ्जम् आऩवर्दाम्** = ऎऩ् नॆञ्जिऩुळ् उऱैगिऩ्ऱ सर्वेच्वरऩेयाम्;  
+**अल्लाददु ऎऩ्** = अन्द सर्वेच्वरऩल्लाद वस्तु ऎऩ्ऩ इरुक्किऱदु।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+पुण्णियम् पावम् मुदलाऩ सगल पदार्त्तङ्गळुम् ऎम्बॆरुमाऩिट्ट वऴक्कायिरुक्कुम्, अवऩिट्ट वऴक्कागाद वस्तु ऒऩ्ऱुमेयिल्लै यॆऩ्गिऱार्। नल्विऩैयुम् तीविऩैयुम् अवऩेयावाऩ् ऎऩ्गिऱ विदऩ् करुत्तु यादॆऩिल्, “***“ ऎऩ्गिऱ सुरुदियिऩ्बडिये तऩ्ऩुडैय अनुक्रहत्तुक्कु इलक्काग वेण्डिऩारैक् कॊण्डु नल्विऩैगळैच् चॆय्वित्तुम्, तऩ्ऩुडैय निक्रहत्तुक्कु इलक्काग वेण्डिऩारैक्कॊण्डु तीविऩैगळैच् चॆय्वित्तुम् पोरुगिऱवऩ् ऎऩ्गै। नल्विऩैगळिऩ् पयऩागत् तेवयोनियिऱ्‌ विऱप्पदुम्, तीविऩैगळिऩ् पयऩाग असुरयोनियिऱ्‌ पिऱप्पदुम् इव्विरुविऩैगळिऩुडैयवुम् पयऩाग इप्पूमियिऱ्‌ पिऱप्पदु मॆल्लाम् पगवत्सङ्गल्बादीऩ मॆऩ्गिऱदु पिऩ्ऩडिगळाल्। कुरुन्दम् साय्न्द वरलाऱु – कण्णबिराऩ् यमुऩैयिल् नीराडुम् आयर् मङ्गैगळिऩ् तुगिलैयॆडुत्तुक्कॊण्डु अदऩ् करैयिलुळ्ळ कुरुन्द मरत्तिऩ् मेलेऱुगिऱ वऴक्कत्तैक् कण्डिरुन्दवऩुम् कंसऩा एवप्पट्टवऩुमाऩ ओर् असुरऩ् कण्णऩै नलिवदऱ्‌काग अक् कुरुन्द मरत्तै आवेसित्तुक् किडन्दाऩ्, अदैयऱिन्द कण्णबिराऩ् अन्द मरत्तै मुऱित्तॊऴित्तऩऩ् ऎऩ्बदाम्। तारगै-तारगा' ऎऩ्ऱ वडसॊल्लिऩ् तिरिबु। पूमिक्कु वासगमाग वडमॊऴियिल् ' तारगा' ऎऩ्गिऱ नामम् इल्लैयायिऩुम् ‘तरा, तरित्रि:, तरणि' ऎऩ्ऱिरुप्पऩबोल् इदुवुमिरुक्कत् तक्कदे। कीऴ् मुप्पत्तोराम्बाट्टिलुम् “तारगैयुळ्" ऎऩ्ऱु वन्ददुम् काण्ग। ऎम्बॆरुमाऩुक्कुप् पल तिरुनामङ्गळ् इरुप्पदुबोल् “ऎऩ्ऩॆञ्ज माऩवर्“ ऎऩ्बदुम् ऒरु तिरुनामम्बोलुम् आऴ्वार् तिरुवुळ्ळत्ताल्। ऎऩ्ऩॆञ्जत्तिले सत्तै पॆऱ्‌ऱिरुप्पवर् ऎऩ्ऱबडि। अऩ्ऱिये अह्ऱिणैयाऩ नॆञ्जैये कौरवन्दोऱ्‌ऱ “नॆञ्जिऩार्“ ऎऩ्बदुबोल इङ्गु “नॆञ्जमाऩवर्“ ऎऩ्ऱु सॊल्लियिरुप्पदागक्कॊण्डु तम् तिरुवुळ्ळत्तैये कुऱिप्पदागवुम् उरैक्कलाम्, अप्पोदु, वाऩवर् ताऩवर् तारगै ऎऩ्ऩॆञ्जु (आगिय ऎल्लाम्) पॆरुङ्गुरुन्दम् साय्न्दवऩे ऎऩ्ऱवऱाम्।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+Starting with the first pAsuram, until the previous pAsuram those who had spoken of supremacy to brahmA and rudhra as well as those who said that these two entities are equal to emperumAn were rejected. People who argued that all the three deities (brahmA, vishNu and rudhra) are one and the same, now started the argument, giving the following strategy: vEdhas (nArAyaNOpanishath etc ) say “*sa brahmA sa Siva:*” and “*brahmA nArAyaNa: SivaScha nArAyaNa:*” (brahmA is nArAyaNa; Siva is nArAyaNa). Hence brahmA, rudhra and nArAyaNa are the same entity. When such is the case, arguing whether this entity is superior or that entity is superior is against vEdhas.
+
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) rubbishes this argument in this pAsuram. He tells them “you will go to horrible ways! Along with “*brahmA nArAyaNa: SivaScha nArAyaNa*” there are also other verses such as “*SakraScha nArAyaNa:, kAlaScha nArAyaNa:, dhiSaScha nArAyaNa:, vidhiSaScha nArAyaNa:, Urdhvancha nArAyaNa:, adhaScha nArAyaNa:, antharbahiScha nArAyaNa:, nArAyaNa EvEdham sarvam yadhbhUtham yachcha bhavyam*” (indhra is nArAyaNa, time is nArAyaNa, directions are nArAyaNa, intermediate regions are nArAyaNa, above (upper world) is nArAyaNa, below (lower world) is nArAyaNa, inside and outside are nArAyaNa, what was in the past, what is there now and what will be are all nArAyaNa ) which will tell you that apart from sentient entities such as indhra et al, insentient entities such as directions, time etc are also referred to in the same breath. Will you then bring about equality between the supreme entity and insentient entity? Understand that all these entities are [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)’s wealth, physical body, effect, being sustained, being controlled, being servitors, being attribute etc. Thus, one can say that everything is him and in the same breath, vEdhas say that brahmA and rudhra are also him. Is there any entity which does not have him \[as indwelling soul\]? Thus, with the help of vEdhas, [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) rejects those who try to establish *thrimUrthi* (oneness among three forms) philosophy.
+
+Let us go through the pAsuram and its meanings:
+
+*orungirundha nalvinaiyum thIvinaiyum AvAn*  
+*perungurundham sAyththavanE pEsil marungirundha*  
+*vAnavardhAm dhAnavardhAm thAragaidhAn ennenjam*  
+*AnavardhAn allAdhadhen*
+
+****Word for Word Meanings****
+
+pEsil – if one were to talk the truth  
+peru kurundham sAyththavanE – Oh kaNNapirAn who uprooted the kurundha tree (a type of wildlime)!  
+orungirundha nalvinaiyum thIvinaiyum AvAn – he is the executor for the puNya (virtues) and pApa (vices) which are with jIvas (souls).  
+marungu irundha – staying close-by  
+vAnavardhAm – celestial entities  
+dhAnavardhAm – demonic entities  
+thAragaidhAn – earth  
+en nenjam AnavardhAm – the [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who stays in my heart  
+allAdhadhu en – what entity is there without that sarvESvaran?
+
+****vyAkyAnam****
+
+**pEsil** – if one were to talk with vEdha vAkyams (verses from sacred texts) such as “*brahmA nArAyaNa: SivaScha nArAyaNa:*”
+
+**orungirundha nalvinaiyum thIvinaiyum AvAn** – he himself is the pApa and puNya which are always with us. Just as the vEdha vAkyam says “*Esha Eva sAdhu karma kArayathi* I *Esha Eva asAdhu karma kArayathi* II” (this *paramapurusha* (supreme being) makes the jIva to carry out good deeds; this *paramapurusha* instigates the jIva to carry out bad deeds too), since it is [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who executes the virtues and vices, he is mentioned in the vEdhas as virtues and vices themselves. Is it correct, because of this, to equate karmas, which exist for a transient time, with him?
+
+**orungirundha nalvainaiyum thIvinaiyum** – just as it is mentioned in brahmavaivarththam prakruthi kaNdam 26-90 “*avaSyanubhOkthavyam krutham karma SubhASubham* I *nA bhuktham kshIyathE karma kalpakOtiSathairapi* II”(the \[results of\] good and deed bad deeds carried out (by jIvAthmAs) have to be necessarily experienced. Even if it takes hundreds of crores of kalpams (a very long period related to the life cycle of brahmA), these cannot be got rid of unless experienced), the puNya and pApa that we earn will not leave us unless we experience them compulsorily.
+
+**perungurundham sAiththavanE nalvinaiyum thIvinaiyum AvAn** – when [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) incarnated as krishNa, kamsa had set upon krishNa many demons in order to kill him. One of them entered a kurundham tree on which krishNa used to climb often. krishNa broke that tree, killing that demon, thus eliminating one of the enemies of the herdsmen. Just as he effortlessly eliminated the enemy of herdsmen, emperumAn will remove our enemies too (our sins) through his vow as he had mentioned in [SrI bhagavath gIthA 18-66](http://githa.koyil.org/index.php/18-66/) “*sarva pApEbhyO mOkshayishyAmi*”. Since karma is controlled by him, he is referred to as virtuous and viceful deeds.
+
+Is this all?
+
+**marungirundha vAnavardhAm** – ([AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) tells samsAris that) since brahmA, rudhra et al are at a far away distance, there may be a bewilderment in your minds that they are one with [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/). But in SAsthras, aren’t celestial entities such as indhra, agni (deity for fire), vAyu (deity for wind), sUrya (sun) et al, who are [chEthanas](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) like us and are near us, also mentioned as emperumAn? Do not vEdhams say “*SakraScha nArAyaNa*” “*thathEvAgnis thadh vAyu: thadh sUryas thadhu chandhramA:*” (that brahmam itself is agni, that itself is vAyu, that itself is sUrya and that itself is chandhra (moon)). Can we say *svarUpaikyam* (oneness with emperumAn) for these celestial entities?
+
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) further mercifully says, when told “what if we say that they have *svarUpaikyam*?”
+
+**dhAnavar thAm** – isn’t it said that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is also the sinful demons? Can we say oneness for these demons with him?
+
+When told “What if we say that there is *svarUpaikyam* between emperumAn and chEthanas (sentient entities)?” AzhwAr responds saying . . . .
+
+**thAragaidhAn** – even insentient entity earth is nArAyaNa. Do not vEdhas proclaim that insentient entities are also nArAyaNa as in “*dhiSaScha nArAyaNa: vidhiSaScha nArAyaNa: nArAyaNa EvEdham sarvam* ” (directions are nArAyaNa, intermediate regions are nArAyaNa, all these are nArAyaNa)! Can one say oneness for [achEthana](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/) (insentient) entities which are full of faults with the supreme entity who is the opposite of any fault?
+
+Who is that entity who is all of these?
+
+**en nenjam AnavardhAn** – just as it is mentioned in subAlOpanishath “*manaScha nArAyaNa*” (mind is nArAyaNa), [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says that the one who is in his heart is all of these too.
+
+Is this all? AzhwAr further clarifies . . .
+
+**allAdhadhen** – what entity is there among those mentioned in SAsthras which is not nArAyaNa? vEdhas say “*nArAyaNa idham sarvam*” (nArAyaNa is all these), “*sarvam kalvidham brahma thajjalAn*” (since all these (entities) appear, live and fade away in brahmam, these are all brahmam only). Thus, if the argument that brahmA, rudhra et al are to be considered as one with nArAyaNa is to be accepted as valid, then *svarUpaikyam* (oneness in form) has to be accepted for all sentient and insentient entities which is totally faulty. Since all entities such as brahmA, rudhra et al cannot sustain if separated from him and sustain themselves due to him, we have to consider that everything is [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) himself. Thus the opinion is that concepts such as *Athmaikyam, dhEvaikyam, thrimUrthyaikyam* (oneness with all sentient entities, oneness with all celestial entities, oneness with the three mUrthis) will not be valid.
+
+We will take up the 58^(th) pAsuram next.
+</details>
 </details>
 
 ## ५८ ऎन्नॆञ्जमेयानिरुळ् नीक्कियॆम्बिरान्,
@@ -3136,6 +7811,90 @@ who took away the curse of the bull-rider Shiva:
 <details><summary>गरणि-विस्तारः - DP_२४३९ - ५७</summary>
 
 आळ्वाररु हेळुत्तारॆ- भगवन्तनु नन्न अन्तरङ्गदल्लि बन्दु स्थिरवागि नॆलसिद्दानॆ. आद्दरिन्दले अल्लिद्द नन्न अज्ञानवॆम्ब कत्तलॆतॊलगितु. नन्न स्वामियु अल्लि इल्लवॆन्नुवुदादरू हेगादीतु? हिन्दॆ ऒन्दु कालदल्लि वामनवटुवागि बलिचक्रवर्तियिन्द मूरु हॆज्जॆगळ नॆलवन्नु याचिसि पडॆद बळिक, अदन्नळॆदुकॊण्ड बगॆयन्नु कण्डु आ चक्रवर्तिये अञ्जिदनु. अन्थ अद्भुतकारि आ स्वामि. वृषभवाहननाद रुद्रन ब्रह्महत्यादोषवाद क्रूरपापवन्नु नीगिसिदवनू नन्न स्वामिये. अवने नन्न रक्षकनॆन्दु नम्बि, अवनल्लि नन्न प्रेमभक्तिगळन्नु नानु सल्लिसुत्तेनॆ.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**ऎऩ् नॆञसम् मेयाऩ्** = ऎऩ्ऩुडैय नॆञ्जिले नित्यवासम् सॆय्बवऩुम्  
+**इरुळ् नीक्कि ऎम्बिराऩ्** = (नॆञ्जिलुळ्ळ) अज्ञाऩ विरुळैप् पोक्कुमवऩाऩ उबगारगऩुम्  
+**मुऩ् ऒरुनाळ्** = मुऩ्बॊरुगालत्तिल्  
+**मऩ् अञ्ज** = महाबलिच्क्रवर्त्ति पयप्पडुम् पडियाग  
+**मण् अळन्दाऩ्** = पूमियै अळन्दु कॊण्डवऩुम्  
+**ऎऩ् नॆञ्जम् मेयाऩै** = (अन्द तिरुक्कोलत्तुडऩे) ऎऩ्ऩॆञ्जै विडामलिरुप्पवऩुमाऩ ऎम्बॆरुमाऩै  
+**इल्ला** = नॆञ्जिल् उडैयऩागाद  
+**विडै एऱ्‌ऱाऩ्** = रिषबवाहनऩाऩ रुत्रऩुडैय  
+**वॆंविऩै** = महाबादगत्तै  
+**तीर्त्तु** = तॊलैत्तु  
+**आयाऩुक्कु** = (अदऩाल्) सत्तै पॆऱ्‌ऱवऩाऩ पॆरुमाऩुक्कु  
+**अऩ्बु आक्किऩेऩ्** = ऎऩ् अऩ्बैच् चॆलुत्तिऩेऩ्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+तम् नॆञ्जिल् इरुळैयऱुत्तुक्कॊण्डु अङ्गे निरन्दरवासम् पण्णुगिऱ आबत्रक्षगऩाऩ ऎम्बॆरुमाऩ् पक्कलिले तमक्कु अऩ्बु विळैन्दमैयै अरुळिच्चॆय्गिऱार्। इप्पाट्टिल् “ऎऩ्ऩॆञ्जमेयाऩ्“ ऎऩ्बदु इरण्डिडत्तिल् वन्दुळ्ळदु। पॊरुळ् ऒऩ्ऱेयायिऩुम् करुत्तिल् वासियुण्डु, मुदलडियिल् ऎऩ्ऩॆञ्जमेयाऩ् ऎऩ्ऱदु पॊदुवाऩ व्याप्तियैच् चॊऩ्ऩबडि। इरण्डामडियिल् “मण्णळन्दाऩॆऩ्ऩॆञ्ज मेयाऩ्“ ऎऩ्ऱदु उलगळन्द तिरुक्कोलम् तम् नॆञ्जिले पॊलियुम्बडि काट्चि तन्दरुळ्गिऩ्ऱमैयैच् चॊऩ्ऩवाऱु। “इरुळ् नीक्कि“ ऎऩ्ऱदु विऩैयॆच्चमऩ्ऱु, पॆयर्च्चॊल्, इरुळै नीक्कुगिऩ्ऱवऩ् ऎऩ्गै। विळैयॆच्चमाक्कॊण्डाल्, इरुऩै नीङ्गच् चॆय्दु अदऩाल् ऎम्बिराऩ् – ऎऩक्कु उबगारगऩाऩव् ऎऩ्ग। इप्पडिप्पट्ट ऎम्बॆरुमाऩ् नॆञ्जिऱ्‌कॊळ्ळमाट्टाद (तुर्मानियाऩ) रिषबवाहनऩागिय रुत्रऩुडैय वॆव्विऩैयुण्डु प्रह्महत्यारूबमाऩ पाबम्, अदऩैत्तीर्त्तु, तऩ् कारियम् आऩदुबोल् उवन्दवऩाऩ ऎम्बॆरुमाऩुक्कु ऎऩ्ऩुडैय अऩ्बैच् चॆलुत्तिऩेऩ् ऎऩ्ऱारायिऱ्‌ऱु।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+After [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) chastised those who were arguing for oneness between emperumAn and other deities, they became followers of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/). Looking at this, AzhwAr is elated and says “to emperumAn who granted me benefits in many ways, I made the world to show its affection”. With the previous pAsuram, the *parOpadhESam* (instructing others) of this AzhwAr has ended. The pAsurams from here onwards will reflect AzhwAr’s experience, his instruction to those who have corrected themselves and have become followers of emperumAn, on how to spend their time purposefully and his dejection on seeing how some people are still losing this experience.
+
+Let us go through the pAsuram and its meanings:
+
+*ennenjamEyAn iruL nIkki empirAn*  
+*mannanja munnorunAL maNNaLandhAn ennenja*  
+*mEyAnai illA vidai ERRAn vevvinai thIrththu*  
+*AyAnukkAkkinEn anbu*
+
+**Word for Word Meanings**
+
+en nenjamEyAn – one who resides permanently in my heart  
+iruL nIkki empirAn – one who bestowed a favour on me by removing the darkness of ignorance (from my heart)  
+man anja – for the kings to be terrified  
+mun oru nAL – once upon a time  
+maN aLandhAn – measuring the earth  
+en nenjam mEyAnai – [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who(with that divine form) does not ever leave my heart  
+illA – one who did not take emperumAn in the heart  
+vidai ERRAn – rudhra, who has bull as his vehicle  
+vem vinai – the huge sin  
+thIththu – making it disappear  
+AyAnukku – emperumAn who existed (due to that)  
+anbu AkkinEn – created affection (in the world)
+
+****vyAkyAnam****
+
+**en nenjamEyAn** – [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) remained aptly in my heart. After attaining [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/)’s heart, even paramapadham (SrIvaikuNtam) was not apt for him. The same meaning has been conveyed by several [AzhwArs](http://acharyas.koyil.org/index.php/azhwars/), including this AzhwAr who has sung in thiruchchandhaviruththam 65 “*niRpadhum Or veRpagaththu*” (emperumAn stood in the distinguished thiruvEngadamalai ) and in thiruchchandhaviruththam 64 “*ninRadhendhai Uragaththu*” (stood in thiru Uragam), and by [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) in periya thiruvandhAdhi 68 “*kallum kanaikadalum vaikundhavAnAdum pullenRozhindhanakol EpAvam vella nediyAn niRam kariyAn uLpugundhu nIngAn adiyEnadhuLLaththagam*” (emperumAn left thiruvEngadam, thiruppARkadal and SrIvaikuNtam due to which these places lost their grandeour and grass started sprouting in these places due to want of attention. emperumAn, who is tall and dark, entered my mind and will never leave it) and in [thiruvAimozhi 3-8-2](https://divyaprabandham.koyil.org/index.php/2016/10/thiruvaimozhi-3-8-2-nenjame/) “*nenjamE neeLnagarAga irundha en thanjanE*” (Oh emperumAn, my refuge, who remained in my heart, considering it as a huge town) and by [periyAzhwAr](http://acharyas.koyil.org/index.php/periyazhwar/) in periyAzhwAr thirumozhi 5-4-9 “*panikkadalil paLLigOLaippazhagavittu Odivandhen manakkadalil vAzhavalla mAyamaNALa nambi*”(Oh the consort of [SrI mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) , who is with amazing activities and who is complete in all aspects! You left your mattress in thiruppARkadal and resided in the ocean of my mind).
+
+What is the reason for taking roots in [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/)’s heart?
+
+**iruL nIkki** – [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) had taken residence in AzhwAr’s heart in order to remove the darkness of
+ignorance, initially in AzhwAr’s mind and later on, from the minds of other people.
+
+**ennenjamEyAn iruL nIkki** – if he stays in paramapadham where there is no darkness, he cannot remove any darkness. Hence he decided to enter my heart which was full of darkness and got the famous name of *iruLnIkki* (one who removes darkness).
+
+**iruL nIkki empirAn** – he favoured me by removing my ignorance and ignorance of other people.
+
+Who is this entity? [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) explains further . . . .
+
+**man anja munnorunAL maNNaLandhAn** – it was [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who measured the worlds with his feet when the egoistic kings on earth were terrified looking at the status of mahAbali who was ruling all the three worlds.
+
+**iruLnIkki empirAn maNNaLandhAn** – [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says that the purpose of emperumAn’s measuring the worlds was only to occupy AzhwAr’s mind and remove his ignorance.
+
+**maNNaLandhAn en nenjamEyAnai** – since [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) was not satisfied even after measuring and seizing the three worlds, he entered the mind of AzhwAr with lot of affection.
+
+**en nenjamEyAnai illA vidai ERRAn** – Siva, who has bull as his vehicle, did not have [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in his heart. On a few occasions when his *sathva guNa* (purely good quality) is at its peak, Siva will tell emperumAn “*ahamapi thE dhAsa:*” (I too am your servitor) but otherwise he will oppose emperumAn, being prominent with thamas and rajas guNa (passion and ignorance).
+
+**vidai ERRAn vevvinai thiriththu** – even though Siva did not take emperumAn in his heart due to his bad qualities, when he was cursed by brahmA and started roaming all over the world to get rid of the curse, emperumAn took pity on him and removed his curse.
+
+**vevvinai thIrththu AyAnukku** – did not emperumAn think that he had lost his existence when Siva roamed all over the place to get rid of the brahmakapAla (severed cranium of brahmA) and that he regained his existence only after removing the curse with his own hands by filling up that cranium! [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) wonders at [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)’s simplicity.
+
+**AyAnukku AkkinEn anbu** – For such an entity who became a benefactor even for one who opposed him, apart from rendering him affection, I made the others in the world to render affection. Isn’t keeping me in such a position the greatest benefit that emperumAn endowed on me!
+
+We will move on to the 59^(th) pAsuram next.
 </details>
 </details>
 
@@ -3189,6 +7948,93 @@ I am your devotee and your servant:
 <details><summary>गरणि-विस्तारः - DP_२४४० - ५८</summary>
 
 आळ्वाररु हेळुत्तारॆ- स्वामी, प्रेमवे मूर्तिभविसिदवनु नीनु. निन्नन्नु आश्रयिसिये प्रेमवॆम्बुदन्नु अरितुकॊळ्ळबेकु. निन्न अर्चनॆ, भजनॆ, कीर्तनॆगळु अमृतक्कॆ समान. आ मूलक अमरत्ववन्नु पडॆयबहुदु. इतर ऎल्ल दैवगळिगू दैववागिरुव नीने ननगॆ तुम्ब हितकरनु. लक्ष्मीदेविगॆ पतियागिरुवुदरिन्द सकलसौभाग्यगळिगू नीनु ऒडॆयनॆ. दिव्यसुन्दरवाद प्रज्वलिसुव देहकान्तियिन्दलू आकर्षकवाद केशराशियिन्दलू बॆळगुत्तिरुववनु नीनु. ऎल्लवू नीने आगि, ऎल्लवन्नू रक्षिसुववनू आगिरुव निन्न तिरुवडिगळन्नु बिडदॆ नम्बि, निनगॆ दासनागिद्देनॆ.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**अऩ्बु आवाय्** = (ऎऩ् पक्कल्) प्रीदिये वडिवॆडुत्तवऩ् पोलिरुप्पवऩे!  
+**आर् अमुदम् आवाय्** = परमबोक्यऩायिरुप्पवऩे!  
+**अडियेऩुक्कु इऩ्बु आवाय्** = (उऩ्ऩुडैय अनुबवमागिय) सुगत्तै अडियेऩुक्कु उण्डाक्किऩवऩे!  
+**ऎल्लामुम् नी आवाय्** = मऱ्‌ऱुमुळ्ळ सुगङ्गळु मॆल्लाम् ऎऩक्कु नीयेया यिरुप्पवऩे!  
+**पॊऩ् पावै केळ्वा** = तिरुमगळ् नादऩे!  
+**किळर् ऒळि** = (अत्तिरुमगळिऩ् सेर्त्तियिऩाल्) कॊऴुन्दु विट्टु वळर्गिऩ्ऱ कान्दियैयुडैय  
+**ऎऩ् केसवऩे** = ऎम्बॆरुमाऩे!  
+**केडु इऩ्ऱि** = ऒरुगुऱैयुमिल्लामल्  
+**आळ्वाय्क्कु** = रक्षिक्कवल्लवुऩुक्कु  
+**नाऩ् अडियेऩ्** = नाऩ् अडिमैप् पट्टवऩा यिरुक्किऱेऩ्  
+**आळ्** = (अडियेऩैक्) कात्तरुळ्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+तिरुमाले! उऩ्ऩैत् तविर्त्तु मऱ्‌ऱ तॆय्वङ्गळुक्कु आडबट्टाल् अवर्गळ् रक्षिक्कमाट्टाददोडु कॆडुदल्गळैयुम् विळैत्तिडुवर्गळ्, नीयो अप्पडियल्लामल् ऒरु कॆडुदलुमिऩ्ऱि आळवल्लै, आगवे नाऩ् उऩक्कु अडिमैप्पट्टवऩाऩेऩ्, कात्तरुळाय् ऎऩ्गिऱार्। अऩ्बु आवाय् – “अऩ्बु“ ऎऩ्बदु वेऱॊऩ्ऱाय्, अदै नी उडैयवऩायिरुक्किऩ्ऱाय् ऎऩऱु सॊल्लवेण्डामल्, नीये अऩ्बुदाऩाग वडिवॆडुत्तिरुक्किऩ्ऱाय् ऎऩ्गै। ऎऩ्बक्कल् अळवऱ्‌ऱ अऩ्बुवैत्तिरुक्किऩ्ऱायॆऩ्ऱवाऱु। आरमुदमावाय् इऩ्बावाय् – ताय् तन्दैयरालुण्डागु मानन्दम्, मक्कळालुण्डागुमान्दम्, मऩैवियारालुण्डागु मानन्दम्, मक्कळालुण्डागुमानन्दम्, मऩैवियारालुण्डागु मानन्दम् मुदलिय ऎल्ला आऩन्दङ्गळैयुम् उऩ्ऩनुबवत्ताल् नाऩैडैगिऩ्ऱेऩॆऩ्गै। इप्पडियॆल्लाम् नी आनन्दगरऩायिरुप्पदऱ्‌कुक् कारणम् लक्षमीबदित्वमे यॆऩ्गैक्कागप् पॊऩ्बावै केळ्वा! ऎऩ विळित्तार्। पिराट्टियैच् चॊल्लुम् वेगम् “***“ ऎऩ्ऱुम् “***“ ऎऩ्ऱुम् सॊऩ्ऩदऱ्‌केऱ्‌पप् पॊऩ्बावैयॆऩ्ऱार्। पिराट्टियैक् कैप्पिडित्तदऩाल् ऒरु विलक्षणमाऩ तेजस्सु विळैगिऩ्ऱदॆऩ्बदु तोऩ्ऱ “पॊऩ्बावै केळ्वा किळरॊळि“ ऎऩ्ऱार्। “***“ ऎऩ्ऱ मारीसवसनमुम् काण्ग। आळ् ऎऩ्बदै मुऩ्ऩिलै विऩैमुऱ्‌ऱाग कॊळ्ळामल्, अडियेऩ्नाऩ् – अडियेऩागिय नाऩ् आळ् – आट्पट्टेऩ् ऎऩ्बदागवुङ् गॊण्डुरैक्कलाम्।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+achyuthan ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)), seeing the affection of [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) who said *AkkinEn anbu*, was readying to serve AzhwAr by massaging his hands and legs. AzhwAr indicates to him in this pAsuram, the proper order.
+
+Let us go through the pAsuram and its meanings:
+
+*anbAvAy AramudhamAvAy adiyEnukku*  
+*inbAvAy ellAmum nIyAvAy pon pAvai*  
+*kELvA kiLaroLi en kEsavanE kEdinRi*  
+*ALvAyk kadiyEn nAn AL*
+
+****Word for Word Meanings****
+
+anbu AvAy – one who is the epitome of affection (towards me)!  
+Ar amudham AvAy – One who is like complete nectar!  
+adiyEnukku inbu AvAy – one who created for me (the experiencing of your) enjoyment!  
+ellAmum nI AvAy – one who is all other enjoyment for me!  
+pon pAvai kELvA – Oh the consort of [mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/)!  
+kiLar oLi – (due to the union with mahAlakshmi) having radiant splendour  
+en kEsavanE – Oh [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) (my Lord)!  
+kEdu inRi – without any fault  
+ALvAykku – for you who would take in a servitor  
+adiyEn nAn – I, the servitor,  
+AL – am a servitor
+
+****vyAkyAnam****
+
+**anbAvAy** – you are the epitome of affection. Starting from “*nAnmuganai*” (1^(st) pAsuram), [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) had been emphasising on [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)’s supremacy. Once he starts expressing his experience, he concludes that affection is emperumAn’s form. This is similar to those who said [“*nArAyaNanE namakkE paRai tharuvAn*”](https://divyaprabandham.koyil.org/index.php/2014/12/thiruppavai-01-margazhi-thingal/) (he will provide us with kainkaryam towards him) in the beginning, called him as [“*mAlE*”](https://divyaprabandham.koyil.org/index.php/2015/01/thiruppavai-26-male-manivanna/) (one who is affectionate) when they approached him. Alternatively, this could be construed as AzhwAr who told earlier *AkkinEn anbu* (making his as well as others’ affection towards emperumAn) realises that it is emperumAn who created affection in him, and hence calls him *ennudaiya anbAgavum AnavanE* (one who became by affection). Thus this could be interpreted as AzhwAr saying (1) one who created your love towards me and (2) one who created affection in me towards you.
+
+**AramudhamAvAy** – you are the supremely enjoyable entity for me. As epitome of affection, only you are the most complete nectar for me. Apart from creating affection in me, you offered me yourself as an outlet for that affection.
+
+**Ar amudhamAvAy** – Complete nectar. This is nectar which does not have any admixture with salt, which was earlier given to the celestial entities!
+
+**adiyEnukku inbAvAy** – For me, who is your servitor and a unique entity of enjoyment for you, you offered me the scope of enjoying *brahmAnandham* (supreme bliss), which is enjoyment in your matter. The word *inbu* refers to the supreme bliss of enjoying [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+
+**ellAmum nI AvAy** – this refers to emperumAn granting *nithyamukthAnubhavam* (enjoyment of nithyasUris and mukthars) and *ubhayavibhUthi anubhavam* (enjoyment of both spiritual realm and materialistic realm). Just as [SrI bhagavath gIthA SlOkam 7.19](http://githa.koyil.org/index.php/7-19/) says “*vAsudhEvas sarvam*” (everything is vAsudhEvan) and [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)’s [thiruvAimozhi pAsuram 6-7-1](https://divyaprabandham.koyil.org/index.php/2018/03/thiruvaimozhi-6-7-1-unnum-soru/) “*uNNum sORu parugu nIr thinnum veRRilaiyum ellAm kaNNan*” it is emperumAn who is the sustaining, nourishing and enjoying entities for AzhwAr.
+
+**pon pAvaik kELvA** – Oh the consort of lakhsmi who is of golden complexion! The implied meaning here is that emperumAn bestowed all the above because of the proximity of [mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/).
+
+**anbAvAy – pon pAvai kELvA** – [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who normally says as in [SrI bhagavath gIthA 16.19](http://githa.koyil.org/index.php/16-19/) “*kshipAmi*” (I push them (into demonic births)) and as in varAha purANam “*na kshamAmi*” (I do not forgive them), and who is hot similar to fire, became the epitome of affection due to connection with mahAlakshmi, just as hot water with cold water. Did not nammAzhwAr too mercifully say in thiruvAimozhi 10-10-7 “*kOlamalarpAvaikku anbAgiya en anbEyO*” (Oh one, who is the love of mahAlakshmi who sits on a beautiful flower, who became affection personified for me!)
+
+**AramudhamAvAy – pon pAvai kELvA** – just as [thirumangai AzhwAr](http://acharyas.koyil.org/index.php/thirumangai-azhwar/) says in periya thirumozhi 6-1-2 “*amudhil varum peNNamudhu uNda emperumAnE*”
+(Oh my emperumAn who took the nectar of woman who came from the nectar of thiruppARkadal!) emperumAn became Aramudhu (complete nectar) after consuming [mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) who is the epitome of the essence of nectar.
+
+**adiyEnukku inbAvAy – pon pAvai kELvA** – it is her nearness which gives him his own experience. Hasn’t nammAzhwAr too mercifully declared in [thiruvAimozhi 1-6-9](https://divyaprabandham.koyil.org/index.php/2015/08/thiruvaimozhi-1-6-9-tharuma-arum/) “*tharuma varum payanAya thirumagaLAr kELvan*” ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) bestows the supreme benefit as the consort of periya pirAttiyAr (SrI mahAlakshmi))!
+
+**adiyEnukku inbAvAy – pon pAvai kELvA** – it won’t appear to be appealing if given by brahmachAri (bachelor) nArAyaNa! The meaning conveyed here is that emperumAn is sweet to [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) just as he is to periya pirAttiyAr. nammAzhwAr too mercifully mentioned in [thiruvAimozhi 4-5-8](https://divyaprabandham.koyil.org/index.php/2017/02/thiruvaimozhi-4-5-8-namakkum/) “*namakkum pUvinmisai nangaikkum inbanai*”(the entity who is sweet to us and to SrI mahAlakshmi who resides on a flower).
+
+**ellAmum nIyAvAy – pon pAvai kELvA** – AzhwAr implies that emperumAn’s ability to sustain, nurture and to be an enjoyable entity for us is due to her connection. *pAvai* – the best among women as mentioned in the saying “*nArINAm uththamAvadhU:*” *kELvan* – one who is sweet to her.
+
+**pon pAvai kELvA kiLar oLi** – due to his union with periya pirAtti, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) attained resplendent radiance. vEdhas said “*SradhdhayA dhEvO dhEvathvamaSnuthE* ” (due to pirAtti, the supreme entity attains radiance). vAlmIki said in SrI rAmAyaNam “*athIva rAma: SuSubhE’dhikAmayA vibhu: SriyA vishNuriva* ” (just as the all-pervading vishNu is manifested by SrIdhEvi, SrI rAma is manifested by pirAtti). [AzhwArs](http://acharyas.koyil.org/index.php/azhwars/)’ pAsurams also bring out the same meaning, such as in [thiruppallANdu 2](https://divyaprabandham.koyil.org/index.php/2015/06/thiruppallandu-2-adiyomodum/) “*vadivAy nin valamArbinil vAzhginRa mangai*” and thiruvAimozhi 10-6-9
+“*thigazhginRa thirumArbil thirumangai thannOdum thigazhginRa thirumAlAr*”.
+
+**kiLar oLi en kEsavanE** – attaining radiance from SrI mahAlakshmi and being my Lord. One who has the bunch of locks which she likes and which is mentioned by vEdham as “*hiraNya kESa*” (one with golden coloured locks). *kEsavan **–*** one who has excellent locks – the locks which are praised by vEdhas and by those who follow vEdhas.
+
+**kEdinRi ALvAykku adiyEn nAn AL** – one who makes me as a servitor without any hurdle for kainkaryam (service) and experience. adiyEn, who is a servitor, has to carry out service. The implied meaning is that you do not have to massage my limbs and carry out service (to me).
+
+Wouldn’t *punarukthi* (the fault of repeating a word) be mentioned for *adiyEn* and *AL* since both refer to the same person ([AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/))? The word *adiyEn* refers to *SEshathvasvarUpam* (the basic nature of being a servitor) while *AL* refers to being the entity for whom servitorship is the refuge. Hence there is no fault of repetition. Is it required of him to indicate this to the omnisicient emperumAn? AzhwAr is indicating to him that it is not proper on the part of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is the epitome of love, to bring himself to a lowly level and carry out service to him \[AzhwAr\].
+
+We will take up the 60^(th) pAsuram next.
 </details>
 </details>
 
@@ -3249,6 +8095,66 @@ My mind will not stop loving you:
 
 आळ्वाररु हेळुत्तारॆ- भगवन्त, निन्न सेवॆगॆ तक्कवनॆन्दु चेतननन्नु गुरुतिसुवुदु. याव कालक्कॆ अवनन्नु अदक्कॆ तॊडगिसुवुदु ऎम्बुदन्नु निर्धरिसुवुदु निन्न स्वभाव. ननगादरो ऎडॆबिडदन्तॆ नन्न अन्तरङ्गदल्लि निन्नन्नु पडॆदुकॊळ्ळबेकॆन्दु आशिसुवुदू, ऎन्दिगॆ निन्न तिरुवडिगळ सेवॆ लभिसीतु ऎन्दु कायुत्ता इरुवुदु स्वभाववागिदॆ. स्वतः केळि, अरितु, निन्नन्नु तिळिदुकॊळ्ळुववरिगॆ नीनु निजवागियू अपरूपवाद वस्तुवागिद्दी. आद्दरिन्द निन्नन्नु ऎडॆबिडदॆ आशिसुव नन्न स्वभाववन्नरितुकॊण्डु, ननगॆ निन्नल्लि ऎडॆकॊडु.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**केट्पार्क्कु** = स्वयत्नत्ताले केट्टऱिय विरुम्बुवर्गळुक्कु  
+**अरु पॊरुळ् आय् निऩ्ऱि अरङ्गऩे** = अऱियवॊण्णाद परम्बॊरुळाऩ अरङ्गनादऩे!  
+**आळ् पार्त्तु उऴि तरुवाय्** = नमक्कु आट्पडुमवऩ् यारेऩुम् किडैक्कक् कूडुमो ऎऩ्ऱु तेडित् तिरिगिऱवऩे!  
+**निऩ् ताळ् पार्त्तु उऴिदरुवेऩ्** = उऩदु तिरुवडिगळिऩ् सेवैक्काग अलैन्दु तिरिगिऩ्ऱ ऎऩ्ऩुडैय  
+**तऩ्मैयै** = इन्द स्वबावत्तै  
+**ऎऩ्ऱुम्** = ऎऩ्ऱैक्कुम् निलैत्तिरुक्कुम्बडियागक् कडाक्षित् तरुळवेणुम्  
+**उऩ्ऩै विरुम्बुवदे** = नाऩ् उऩ्ऩैये आसैप्पट्टिरुक्कुन् दऩ्मैयै  
+**मऩम्** = नॆञ्जिल्  
+**विळ्ळेऩ्** = तविरादवऩायिरुक्किऩ्ऱेऩ्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+ऎम्बॆरुमाऩै नोक्कि “आळ्बार्त्तु उऴिदरुवाय्!“ ऎऩ्ऱु विळिक्किऱ विळियिऩ् अऴगै ऎऩ् सॊल्लुवोम्। “***“ ऎऩ्ऱु वेदान्दङ्गळ् ऎम्बॆरुमाऩै नाम् तेडिप् पिडिक्कवेणुमॆऩ्ऱु ओदुगिऩ्ऱऩ, अप्पडियिरुन्दुम् ऎम्बॆरुमाऩ् नम्मैत् तेडिप् पिडिप्पदऱ्‌कु अलैन्दु तिरिगिऩ्ऱाऩॆऩ्गिऱार् काण्मिऩ्। ऎम्बॆरुमाऩ् सर्वस्वामियॆऩ्बदुम् सेदनासे तनङ्गळडङ्गलुम् अवऩुडैय सॊत्तु ऎऩ्बदुम् तेर्न्द विषयम्। सॊत्तु तवऱिप् पोऩाल् अदऩैत् स्वामियाऩ तऩ्ऩुडैय तिरुवडिगळिल् निऩ्ऱुम् तवऱिप्पोऩ ताऩेयागैयाल् इन्द विळि मिगप् पॊरुन्दुम्। श्रीवसनबूषणत्तिल् “प्राप्तावुम् प्राबगऩुम् प्राप्तिक्कुगप्पाऩुमवऩे“ ऎऩ्ऱरुळिच् चॆय्त्तुम् इदुबोऩ्ऱ अरुळिच् चॆयल्गळै अडियॊऱ्‌ऱियेयाम्। आळ्बार्त्तु उऴिदरुवाय् – “नम्बलैयिले अगप्पडुवार् आरेऩुमुण्डो“ ऎऩ्ऱु इदुवे कवलैयाग इव्विबूदियिल् वन्दु तिरिन्दुऴऩ्ऱु तेडिक्कॊण्डिरुप्पवऩे! ऎऩ्गै। इप्पोदु इदु सॊल्लुगिऱ ऎदुक्कागवॆऩ्ऩिल्, नी इप्पडि आळ्देडिन् दिरिगिऱवऩ् आगैयाले यात्रुच्चिगमाग उऩ्वलैयिल् सिक्किक् कॊण्ड ऎऩ्ऩै विट्टुविडलागादु ऎऩ्गैक्काग। अदऩैये “निऩ्दाळ् पार्त्तऴिदरुवेऩ् तऩ्मैयै ऎऩ्ऱु कण्डुगोळ्“ ऎऩ्ऱदाऩा लरुळिच्चॆय्गिऱार्। इप्पोदु नाऩ् उऩदु तिरुवडिगळैये नोक्किक् कॊण्डिरुप्पदु पोलवे ऎऩ्ऱैक्कुम् इरुप्पेऩाम्बडि कडाक्षित्तरुळवेणु मॆऩ्गै। " नायमात्मा॥॥।च्रुदेऩ” ऎऩ्गिऱ कडवल्लीच्रुदियिल् "पहुना॥।(अबि) न लप्य:” ऎऩ्ऱदैत् तिरुवुळ्ळम्बऱ्‌ऱिक् “ केट्पार्क्कु अरुम् पॊरुळाय् निऩ्ऱ" ऎऩप्पट्टदु। आङ्गाङ्गु इदिहास पुराणङ्गळ् केट्टालुम् अवऩदु तिरुवरुळालेये अवऩै अऱियक्कूडुमादलाल् अह्दिऩ्ऱिक् केळ्विडात्तिरत्तिऩाल् अऱियक्कूडादवऩॆऩ्गै। “उऩ्ऩै विरुम्बुवदे विळ्ळेऩ्। मणम्“ ऎऩ्ऱ ईऱ्‌ऱडियैयुम् ‘कण्डुगोळ्‘ ऎऩ्ऱ विऩैमुऱ्‌ऱोडे कूट्टियुरैत्तुक् कॊळ्ळलाम्, अदावदु नाऩ् उऩ्ऩैये आसैप्पट्टिरुक्कुन् दऩ्मैयै नॆञ्जिल् तविरादवऩायिरुक्कुम्बडियाग नीये कडाक्षित् तरुळवेणुम् ऎऩ्बदाम्। इदु तात्पर्य व्रुत्तियागुम्।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) tells [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) to ensure that he (AzhwAr) retains the quality of being a servitor always.
+
+Let us go through the pAsuram and its meanings:
+
+*AL pArththu uzhitharuvAy kaNdukoL enRu nin*  
+*thAL pArththu uzhitharuvEn thanmaiyai kEtpArkku*  
+*arum poruLAy ninRa aranganE unnai*  
+*virumbuvadhE viLLEn manam*
+
+****Word for Word Meanings****
+
+kEtpArkku – for those who would like to know (with their own efforts)  
+aru poruLAy ninRa aranganE – Oh thiruvarangA who became impossible to know supreme entity!  
+AL pArththu uzhi tharuvAy – one who goes searching “will I get anyone who will be under my control?”  
+nin thAL pArththu uzhi tharuvEn thanmaiyai – my basic nature of seeking out your divine feet  
+enRum kaNdukoL – you should mercifully shower your glance on me so that this lasts forever  
+unnai virumbuvadhE – my nature of desiring you  
+manam – in my heart  
+viLLEn – I am unable to avoid
+
+****vyAkyAnam****
+
+**AtpArththu uzhitharuvAy** – Oh one who is going out, searching “Is there anyone who is willing to be my servitor?”
+
+**kaNdukoL enRum thAtpArththu uzhi tharuvEn thanmaiyai** – make sure that my quality of moving around with the desire of attaining your divine feet is always present. The duty of stabilising my quality of being under your control is yours.
+
+**kEtpArkku arum poruLAy** – For those who desire to attain through their efforts of listening (to SAsthrams), memorising them and meditating on them, you are impossible to attain, except through your mercy. The word *kEtparkku* referring to listening is applicable equally to memorising and meditating. Has it not been said in kata upanishath 3-23 “*nAyamAthmA pravachanEna labhyO na mEdhayA na bahunA SruthEna*” (he is difficult to attain through different modes of listening, memorising and meditating)!
+
+**ninRa aranganE** – Just as it is mentioned in kata upanishaths 3-23 “*yamEvaisha vruNuthE thEna labhyas thasyaisha AthmA vivruNuthE thanUm svAm*” (whoever this supreme entity desires, such person attains this supreme entity through him. This supreme entity shows such person his divine form), oh thiruvarangA, you have come and reclined here in order to become simple to those of your devotees to whom you wish to show yourself!
+
+**unnai virumbuvadhE viLLEn manam** – Even if I do, my mind will not stop desiring you who would go in search of servitors. The opinion here is that you should ensure that I always remain with this quality \[of desiring to be your servitor\].
+
+We will move on to the 61^(st) pAsuram next.
+</details>
 </details>
 
 ## ६१ मनक्केदम् शारा
@@ -3299,6 +8205,75 @@ and you will not have any trouble in your mind:
 <details><summary>गरणि-विस्तारः - DP_२४४२ - ६०</summary>
 
 आळ्वाररु हेळुत्तारॆ- मधु ऎम्ब दुष्टराक्षसनन्नु सदॆबडिद सर्वशक्तनाद भगवन्तनन्नु जगद्रक्षकनॆन्दू, तन्नन्नू अवने रक्षिसुवनॆन्दू नम्बुव भक्तनिगॆ याव बगॆय मनःक्लेशवू बरुवुदिल्ल. जगत्तन्ने तन्न आज्ञॆगॆ ऒळपडिसिकॊण्डु, रक्षिसुत्तिरुव स्वामियु ईग नन्न अन्तरङ्गदल्लि बन्दु स्थिरवागि नॆलसिद्दानल्ल\! ई भाग्य ननगेये लभिसिदॆयल्ल\!
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**मदुसूदऩ् तऩ्ऩै** = मदुवॆऩ्ऩुम् असुरऩैक् कॊऩ्ऱॊऴित्त पॆरुमाऩै  
+**मऩम् केदम्** = मऩवरुत्तङ्गळ्  
+**सारा** = वन्दुसेरावाम्;  
+**ऒऩ्ऱि निऩ्ऱु** = पॊरुन्दि निऩ्ऱु  
+**एऴ् उलगै** = सप्तलोगङ्गळिलुम्  
+**आणै ऒट्टिऩाऩ्** = (तऩ्ऩुडैय) सॆङ्गोलैच् चॆलुत्तुमवऩाऩ ऎम्बॆरुमाऩ्  
+**इऩ्ऱु** = इप्पोदु  
+**तऩक्के तञ्जम् आ ताऩ् कॊळ्ळिल्** = तऩक्के रक्षगऩॆऩ्ऱु ऒरुवऩ् कॊण्डाल्  
+**सॆऩ्ऱु** = (निर्हेदुगमाग ऎऩ्ऩिडम्) वन्दु  
+**ऒऩ्ऱि निऩ्ऱ तिरु** = (ऎऩ्ऩिडत्तिल्) पॊरुन्दि निऱ्‌पदागिय सॆल्वमाऩदु  
+**ऎऩक्के ताऩ्** = ऎऩ्ऩॊरुवऩुक्कॊऴिय वेऱॊरुवऱ्‌कुमिल्लै।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+ऎम्बॆरुमाऩ् निर्हेदुगमाग वन्दु विषयीगरिक्कप् पॆऱुम्बडियाऩ पाक्कियम् तमक्केयुळ्ळदॆऩ्गिऱार्। ‘मदु‘ ऎऩ्ऩुमसुरऩैक् कॊऩ्ऱॊऴित्त पॆरुमाऩे तञ्जम् ऎऩ्ऱिरुन्दाल् मऩत्तिल् ऎव्विदमाऩ तुऩ्बमुम् वन्दु सेरमाट्टादु ऎऩ्ऱार्। मुऩ्ऩडिगळिल्। ‘अप्पडि नीर् मदुसूदऩैये तञ्जमागक् कॊण्डिरुक्किऱीरो? ऎऩ्ऱु सिलर् केट्क, अप्पॆरुमाऩै नाऩ् तञ्जमागक् कॊळ्ळवेण्डुम्बडि अवऩ् ऎऩक्कु ऒरु कारियम् वैक्कविल्लै अवऩ्ऱाऩे ऎऩ्ऩॆञ्जिल् वन्दु कुडिगॊण्डाऩ्, इप्पडिप्पट्ट पाक्कियम् ऎऩक्के असादारणमाग अमैन्ददु ऎऩ्ऱार् पिऩ्ऩडिगळिल्। मऩक्केदम् – ‘मन वेद:‘ ऎऩ्ऱ वडसॊल् तॊडरिऩ् विगारमागक् कॊण्डाल् ‘मऩम् केदम्‘ ऎऩ्ऱु पिरियुम्। मऩवरुत्तम् ऎऩ्ऱबडि, अऩ्ऱिये, ‘मऩक्कु एदम्‘ ऎऩ्ऱुम् पिरिक्कलाम्। ‘मऩक्कु‘ ऎऩ्ऱदिल् अत्तुच्चारियै वरविल्लैयॆऩ्ग। “मऩक्किऩ्बम्बडमेवुम्“ ऎऩ्ऱु तिरुवाय्मॊऴियिलुम् पिरयोगिक्कप्पट्टदु। १। “माडक्कुच् चित्तिरमुम् मानगर्क्कुक् कोबुरमुम्“ ऎऩ्ऱऩर् पिऱगुम्। एदम् – कुऱ्‌ऱम्। मूऩ्ऱामडियिऩ् मुदऱ्‌पदम् ‘निऩ्ऱु‘ ऎऩ्बदागवे पलरुम् ओदुवर्गळ्, पल अच्चुप्पिरदिगळिऱ्‌ पाडमुमिदुवे। इह्दु इडैयिल् माऱुबट्ट पाडमागुम्। “इऩ्ऱॊऩ्ऱि निऩ्ऱुलगै“ ऎऩ्ऱे पूर्वव्याख्याऩ पाडम् “समस्त लोगत्तैयुम् विडादे निऩ्ऱु तऩ् आज्ञै सॆल्लुम्बडि कडत्तिऩवऩ् ताऩेवन्दु अबिनिविष्टऩाऩ सम्बत्तु ऎऩक्केयुळ्ळदु, अदु ताऩुम् इऩ्ऱु“ ऎऩ्ऱ पॆरियवाच्चाऩ्बिळ्ळै वियाक्कियाऩ श्रीसूक्ति काण्मिऩ्। मोऩैयिऩ्बमुम् पॊरुट्पॊरुत्तमुम् इप्पाडत्तिऱ्‌के इणङ्गुम्। पासुरत्तै यॆऴुदुम्बोदु अडिगळिल् निऱुत्तामल् मेलडियोडु सन्दिसॆय्दे यॆऴुदुगिऱ वऴक्कप्पडि पऴैय ऎट्टुप् पिरदिगळिल् “ऎऩक्केदाऩिऩ्ऱॊऩ्ऱिनिऩ्ऱुलगै“ ऎऩ्ऱॆऴुदि यिरुन्द्तऩ्बयऩाग “निऩ्ऱॊऩ्ऱि निऩ्ऱुलगै“ ऎऩ्ऱबाडम् निगऴ्न्ददु पोलुम्। “एऴुलगै ऒऩ्ऱिनिऩ्ऱु आणैयोट्टिऩाऩ् सॆऩ्ऱु ऒऩ्ऱि निऩ्ऱ तिरु इऩ्ऱु ऎऩक्केदाऩ्“ ऎऩ्ऱु अन्वयिप्पदु। ऎव्वुलगत्तुम् तऩ्ऩुडैय सॆङ्गोले सॆल्लुम्बडियागत् तऩियाग पुरिगिऩ्ऱ तिरुमाल् ताऩे यॆऴुन्दरुळिप्पॊरुन्दि नॆञ्जिले वाऴुम्बडियाऩ सॆल्वम् इऩ्ऱु ऎऩक्के वाय्त्तदु ऎऩ्ऱवाऱु।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+Once [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) mercifully said “*virumbuvadhE viLLEn manam*” [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) established himself firmly in AzhwAr’s mind saying “even if you and your mind forget me, I will not” just as [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) said mercifully in [thiruvAimozhi 1-10-10](https://divyaprabandham.koyil.org/index.php/2015/10/thiruvaimozhi-1-10-10-marappum-gyanamum/) “*maRappanenRu sendhAmaraikkaNNodu maRappaRa ennuLLE manninAn*” (thinking that I will forget, emperumAn, with his lotus-like eyes, came and established himself firmly in my mind so that I will not forget). Looking at this, AzhwAr is elated saying “if others think of emperumAn, the supreme being will merely remove the sorrows of their minds. However in my case, he establishes firmly in my mind, without any cause, falling head over heels, like a firmly rooted plant. No one else has this wealth”.
+
+Let us go through the pAsuram and its meanings:
+
+*manakkEdham sArA madhusUdhan thannai*  
+*thanakEdhAn thanjamAkkoLLil enakkEdhAn*  
+*inRonRi ninRulagai EzhANai OttinAn*  
+*senRonRi ninRa thiru*
+
+****Word for Word Meanings****
+
+madhusUdhan thannai – [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who killed the demon *madhu  * thanakkE thanjam A thAn koLLil – if one takes(emperumAn) as his refuge  
+manak kEdham – troubles of the mind  
+sArA – will not reach  
+onRi ninRu – (without letting go) standing firmly  
+Ezh ulagai – in all the seven worlds  
+ANai OttinAn – emperumAn who rules with his sceptre  
+inRu – today  
+thAn – he himself  
+senRu – coming (to me)  
+onRi ninRa thiru – the wealth which is fitting (in me)  
+enakkE – is only for me and for no one else.
+
+****vyAkyAnam****
+
+**manakkEdham** – if we consider this as a derivative of the Sanskrit word *mana: kEdha:*, it will mean sorrows of the mind. Alternatively, this word can be split into *manaththukku Edham* which will mean faults of the mind such as ignorance etc.
+
+**manakkEdham sArA madhusUdhan thannaith thanakkE thAn thanjamAk koLLil** – [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) had killed the demons madhu and kaitabha when they stole the vEdhas and spread ignorance in the world, and protected brahmA, rudhra et al. If one takes such emperumAn as the means, emperumAn will destroy ignorance in his mind just as he destroyed madhu / kaitabha and shower his grace on him.
+
+**thanakkE thAn thanjamAk koLLil** – this implies that this is the status of *svagatha svIkAra nishtA* – one who holds on to emperumAn on his own efforts. Those who surrender are of two types – those who are *svagatha svIkAra nishtA* \[just now explained\] and *paragatha* *svIkAra nishtA* – one who looks up to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) to enable him to hold on to emperumAn, thinking “the owner will hold on to his possession when he wants”.
+
+Thus [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) spoke of the status of *svagatha svIkAra nishta* in the first two lines. In the next two lines, AzhwAr speaks about the way emperumAn distinctly treats *paragatha svIkAra nishtA* – himself.
+
+**enakkEdhAn inRonRi ninRulagai EzhANai OttinAN senRonRi ninRa thiru** – [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is referred to as one who pervades all the worlds both inside and outside, as mentioned in nArAyaNa sUktham “*antharbahiScha thathsarvam nArAyaNasthitha:”* AzhwAr says that he got the great wealth of such emperumAn who is like a well fitting great emperor of all the worlds, who came on his own into this mind and stayed firmly.
+
+**enakkEdhAn** – the affection which emperumAn has towards those who look up to him is many times more than the affection that emperumAn has towards those who seek him out on their own. Thus his affection towards herdsmen, herdswomen, herdsgirls, cows, calves is ten times deeper than with others. This is the greatest treasure which is hidden in such pramANams (authentic sources of information) such as [AzhwArs](http://acharyas.koyil.org/index.php/azhwars/)’ pAsurams “*thivaththilum pasunirai mEyppu uvaththi*” (you are more joyous tending to cows than you are in paramapadham), “*kanRu mEyththu inidhugandha*” (one who is the most joyous tending to calves), “*kAli mEykka vallAn*” (one who is strong in grazing cattle), “*kanRu mEyththu viLaiyAda vallAn*” (one who is strong in grazing and playing with calves) etc.
+
+This pAsuram explains clearly the meaning of the *vEdha vAkyam* (saying of vEdha) “*prajApathis thvam vEdha* I *prajApathim thvO vEdha* I *yam prajApathir vEdha sa puNyO bhavathi*” (supreme being attains one (on his own). One attains supreme being, seeking him out, on his own. Of these, whoever supreme being attains on his own, is the best).
+
+We will move on to the 62^(nd) pAsuram next.
 </details>
 </details>
 
@@ -3354,6 +8329,71 @@ that the only god is Shridharan on whose chest Lakshmi stays:
 
 आळ्वाररु हेळुत्तारॆ- सर्वेश्वर ऎन्दरॆ श्रीदेवियन्नु तन्न वक्षस्थलवासिनियन्नागि माडिकॊण्डिरुव श्रीधरने. अवनु धरिसिद तम्पाद मत्तु परिमळभरितवाद तुलसिय हारवन्नु आकॆ तन्न तलॆयल्लि मुडियुत्ताळॆ. आकॆय मूलक सामियु मुक्तियन्नु कॊडुत्तानॆ. अवनॊब्बनिगे हुट्टू इल्ल. सावू इल्ल. चतुर्मुखनिन्द हिडिदु मिक्कॆल्लरू गर्भवासवन्नु अनुभविसुववरे. आद्दरिन्द, इतर कॆळमट्टद देवतॆगळन्नु भजिसि पूजिसदॆ, सर्वेश्वरनाद श्रीधरनॊब्बनन्नाश्रयिसि बिडुगडॆ पडॆयबेकु.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**तिरु इरुन्द मार्वऩ्** = पॆरिय पिराट्टियार् ऎऴुन्दरुळियिरुक्कप्पॆऱ्‌ऱ तिरुमार्वै युडैयऩाय् (अदऩाले)  
+**सिरीदरऩ् तऩ्** = ‘श्रीदरऩ्‘ ऎऩ्ऱु तिरुनामम् पॆऱ्‌ऱवाऩाऩ ऎम्बॆरुमाऩुडैय  
+**वण्डु उलवु तण् तुऴाय् तार् तऩ्ऩै** = वण्डुगळुलावप् पॆऱ्‌ऱ कुळिर्न्द तिरुत्तुऴाय् मालैयै  
+**सूडि** = तलैक्कु अलङ्गारमाग अणिन्दु  
+**तरित्तु** = अदऩाल् सत्तै पॆऱ्‌ऱु,  
+**तिरु निऩ्ऱ पक्कम् तिऱविदु ऎऩ्ऱु ओरार्** = ‘पिराट्टि पॊरुन्दियिरुक्कप्पॆऱ्‌ऱ वलप्पक्कत्तै युडैय वस्तुवे परदत्तुवम्!‘ ऎऩ्ऱु तुणिन्दऱियमाट्टादवर्गळ्।  
+**करु निऩ्ऱ** = (तङ्गळैप्पोले) कर्प्पवासम् पण्णिप् पिऱक्किऩ्ऱ सिलरै  
+**कल्लाक्कु उरैप्पर्** = (परदॆय्वमाग) मूडर्गळुक्कु उबदेसिप्पर्गळ्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+इव्वुलगत्तुच् चिलर्, तेविऱ्‌ सिऱन्द तॆय्वम् तिरुमाले यॆऩ्ऱु अऱियमाट्टामल्, तङ्गळैप्पोलवे पिऱप्पदुम् इऱप्पदुमाऩ सिलरैप् परदॆय्वमागत् ताङ्गळ् कॊळ्वदल्लामल् इन्द अनर्त्तमाऩ अर्त्तत्तैप् पिऱर्क्कुम् उबदेसिक्किऩ्ऱार्गळे! ऎऩ्ऱु वरुन्दुगिऩ्ऱार्। मुऩ्ऩम् पिऩ्ऩडिगळै अन्वयित्तुक्कॊण्डु, पिऩ्ऩर् मुऩ्ऩडिगळै अन्वयित्तुक्कॊळ्ग। तिरुमालिऩ् तेऩ्मिक्क तिरुत्तुऴाय्मालैयै अणिन्दु कॊळ्ळप्पॆऱ्‌ऱाल् ‘लक्ष्मीबदियाऩ वस्तुवे सिऱन्द तॆय्वम्‘ ऎऩ्ऱु अऱियलागुम्, अङ्ङऩम् * तिरुविरुन्द मार्वऩ् सिरीदरऩ्ऱऩ् विण्डुलवु तण्डुऴाय्त्तार् तऩ्ऩैच् चूडप्पॆऱामैयिऩाले तिरुनिऩ्ऱबक्कम् तिऱविदॆऩ्ऱु उणरबॆऱ्‌ऱिलर् ऎऩ्ऱ करुत्तै उय्त्तुणरवेण्डुम्। “नूल्गळैक् कऱ्‌ऱु उणरादवर्गळ्“ ऎऩ्ऱ सॊल् तॊडर्क्कु – नूल्गळैक् कऱ्‌ऱिलरादलाल् अऱिवु पॆऱादवर्गळ् ऎऩ्ऱु पॊरुळ् कॊळ्वदु पोल इङ्गुक्कॊळ्ग। “तिरुनिऩ्ऱ पक्कम् तिऱविदु ऎऩ्ऱ इव्वरुळिच्चॆयलैत् तिरुवुळ्ळम्बऱ्‌ऱिये पट्टर् श्रीगुणरत्न कोसत्तिल् “अबाङ्गा पूयांसो यदुबरि परम् प्रह्म तदबूत्“ ऎऩ्ऱरुळिच् चॆय्दऩरॆऩ्ऩलाम्। (पिराट्टियिऩ् निरम्बिय कडाक्षम् पट्ट वस्तु परप्रह्ममाय् विट्टदु ऎऩ्बदु इदऩ् करुत्तु।) “करुनिऩ्ऱ“ ऎऩ्ऱदु पॆयरॆच्चमॆऩ्ऱु, इरण्डाम् वेऱ्‌ऱुमै युरुबु तॊक्किय विऩैयालणैयुम् पॆयर्, करुनिऩ्ऱवर्गळै ऎऩ्ऱबडि। कर्प्पप्पैयिल् तङ्गिप् पिऱप्पदु मिऱप्पदु माऩवर्गळै ऎऩ्गै। इप्पडिप्पट्टवर्गळैप् परदॆय्वमॆऩ्ऱु कऱ्‌ऱुणर्न्द पॆरियोर्गळिडत्तुक् कूऱिऩाल् अवर्गळ् मुगंसिदऱप् पुडैप्पर्गळादलाल् अऩ्ऩवर्गळिडत्तु वाय् तिऱवामल् कल्लार्क् कुरैप्पराम्। कल्लार्-कल्वि पयिलाद मूडर्।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+After becoming happy with his eminence,[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) saw the lowliness of others. In this pAsuram, he feels sad that the reason for this is their bewilderment, as well as making others to be bewildered, with other deities who are born from a womb just as they themselves were, and still thinking of them as supreme beings. The identity for SrIvaishNava is the inability to tolerate sorrows of others.
+
+Let us go through the pAsuram and its meanings:
+
+*thiru ninRa pakkam thiRavidhenRu OrAr*  
+*karu ninRa kallArkku uraippar thiruvirundha*  
+*mArvan sirIdharan than vaNdulavu thaNduzhAy*  
+*thAr thannaich chUdith thariththu*
+
+****Word for Word Meanings****
+
+thiru irundha mArvan – having divine chest in which [periya pirAtti (SrI mahAlakshmi)](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) has taken residence
+
+(due to that)  
+sirIdharan than – [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who got the divine name of SrIdhara  
+vaNdu ulavu thaN thuzhAy thAr thannai – the cool divine thuLasi garland towards which beetles come  
+sUdi – donning it (on the head)  
+thariththu – getting to exist because of that  
+thiru ninRa pakkam thiRavidhu enRu OrAr – those who could not ascertain that nArAyaNa, who has pirAtti aptly fitting, is the supreme being  
+karu ninRa – brahmA, rudhra et al who also stayed in a womb (just like themselves)  
+kallArkku uraippar – will instruct fools (that brahmA, rudhra et al are supreme beings)
+
+****vyAkyAnam****
+
+**thiru ninRa pakkam thiRavidhu** – without any restriction on the type of entity, whichever entity that pirAtti chooses to manifest herself in, becomes the supreme entity. Did not vEdhas also come to the same conclusion as mentioned in the SlOkam “*SradhdhayA dhEvO dhEvathvam aSnuthE*” (due to pirAtti, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) attains the quality of being dhEva)! [parASara bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/) has also mercifully mentioned in SrI guNarathna kOSam “*apAngA bhUyAmsO yadhupari param brahma thadhabhUth* ” (the entity on which pirAtti’s grace fell became parabrahmam (supreme entity)), and “*vEdhAnthAs thathvachinthAm murabhidhuraSi yathpAdhachihnais tharanthi* ” (on looking at whose chest on which the footprints of pirAtti’s divine feet have been implanted, the vEdhAnthas concluded their debate on supremacy)!
+
+**thiRavidhenRu** – The word *thiRavidhu* means having all entities under its control and not comprehendable by anyone unless it reveals itself.
+
+**OrAr** – if people had the knowledge, they would have known that ‘this entity is like this’. But they do not have that knowledge! There is no sign that they have knowledge.
+
+**karu ninRa** – dhEvathAs such as rudhra et al, who are also born like samsAris, out of a womb. Didn’t vEdha, while speaking about the birth of rudhra, say “*ushasi rEthO’sinjath*” (brahmA deposited his semen with the deity of dawn), confirming that rudhra too stayed in a womb and was born?
+
+**karu ninRa kallArkku uraippar** – these samsAris will instruct other samsAris, who are as foolish as they are, without any knowledge about SAsthras, that these deities (born out of a womb) are supreme entities.
+
+**thiruvirundha mArvan sirIdharan** – there is a worm which does not have any connection with mango fruit; however it is called as *mAmbazha uNNi* (mango-worm). It is in the same way that devotees of other deities, who do not have any connection with pirAtti (SrI mahAlakshmi) call their deities with the prefix SrImAn. In the case of the *paramapurusha* (supreme being) on whose chest pirAtti has taken residence saying as in [thiruvAimozhi 6-10-10](https://divyaprabandham.koyil.org/index.php/2018/06/thiruvaimozhi-6-10-10-agalagillen-part-1/) “*agalagillEn iRaiyumenRu*” (I am not capable of separating from [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) even for a moment), the name *SrIdharan* is a very apt name. It is only to show emperumAn’s unique greatness that sage vyAsa brought out in 12 divine names the connection with pirAtti as mentioned in SrI vishNu sahasranAmam 608-619 “*SrIvathsavakshA: SrIvAsa: SrIpathi: SrImathAm vara: SrIdha: SrISa: SrInivAsa: SrInidhi: SrIvibhAvana: SrIdhara: SrIkara: SrEya: SrImAn*” (one who has the divine mole on his chest; the dwelling place of lakshmi; the consort of lakshmi; the head of those blessed by lakshmi; one who grants wealth; wealth of lakshmi; husband of lakshmi; treasure of lakshmi; one who praises lakshmi; one who sustains lakshmi; one who is born with lakshmi and one who has lakshmi). There are some texts which give this verse as **thiruvirundha mArbil sirIdharan**. The meaning is identical.
+
+**sirIdharan than vaNdulavu thaN thuzhAyth thAr thannaich chUdiththariththu** – the garland of thuLasi which sirIdharan (consort of lakshmi) is wearing is dripping with honey, to seek which beetles throng the garland. Followers of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) will wear the divine garland which has been removed from emperumAn, in line with periyAzhwAr’s [thiruppallANdu pAsuram 9](https://divyaprabandham.koyil.org/index.php/2015/11/thiruppallandu-9-uduththuk-kalaintha/) “*sUdik kaLaindhana sUdum iththoNdargaLOm*” (these servitors who would wear the garland, clothes etc which have been removed from emperumAn). They will realise their existence once they wear this garland.
+
+We will go on to the 63^(rd) pAsuram next.
+</details>
 </details>
 
 ## ६३ तरित्तुरुन्दे नाहवे
@@ -3408,6 +8448,87 @@ and rest on Adisesha, the snake on the ocean,
 
 आळ्वाररु हेळुत्तारॆ- सर्वेश्वरनाद श्रीमन्नारायणन पारम्यवन्नु नानु नॆनपिनल्लिट्टुकॊण्डिरुवुदरिन्दले, नानु स्वामियन्नु कुरितु चॆन्नागि तिळिदुकॊण्डिद्देन. अवन तिरुनामगळन्नु बिडदॆ बरॆयुत्तेनॆ. अवनन्नु कुरितु हेळुव वेद, शास्त्र, इतिहास, पुराणादिगळन्नु ओदुत्तेनॆ. अवन गुणस्वभावगळन्नु वर्णिसि हेळुवुदन्नु आसक्तियिन्द केळुत्तेनॆ. अवन अर्चामूर्तिगॆ नमस्करिसुत्तेनॆ. अवनिगॆ नानाबगॆय उपचारगळन्नु सल्लिसुत्तेनॆ. अवनन्नु मनसार पूजिसुत्तेनॆ. हीगॆ दिनदिनवू नन्न कालवन्नु कळॆयुत्तेनॆ.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**तारागणम्** = नक्षत्रगणङ्गळिऩुडैय  
+**पोर्** = (सुबासुब निमित्तमाऩ) सञ्जारत्तै  
+**विरित्तु उरैत्त** = (ज्योदिच्चास्तर मुगत्ताले) विस्तारमाग वॆळियिट्टवऩुम्  
+**वॆम् नागत्तु उऩ्ऩै** = (पिरदिगूलर्क्कुत्) तीक्ष्णऩुमाऩ तिरुवऩन् दाऴ्वारऩुक्कु अन्दरात्मावागिय उऩ्ऩै  
+**तॆरित्तु** = अनुसन्दित्तुम्  
+**ऎऴुदि** = ऎऴुदियुम्  
+**वासित्तुम्** = (ऎऴुदिऩवऱ्‌ऱैप्) पडित्तुम्  
+**केट्टुम्** = (आङ्गाङ्गु) च्रवणम् पण्णियुम्  
+**वणङ्गि** = नमस्कारम् पण्णियुम्  
+**वऴिबट्टुम्** = उबसारङ्गळैच् चॆय्दुम्  
+**पूसित्तुम्** = पूजित्तुम्  
+**पोदु पोक्किऩेऩ्** = कालत्तैक् कऴित्तुक् कॊण्डिरुक्किऱेऩ् (इप्पडि सॆय्वदु ऎदुक्काग वॆऩ्ऩिल्)  
+**तरित्तिरुन्देऩ् आगवे** = सत्तै पॆऱुवदऱ्‌काग।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+तम्मुडैय पोदुबोक्कैप् पेसुगिऱार्। ऎम्बॆरुमाऩै अनुसन्दिक्कै, अवऩदु तिरुप्पुगऴैप् पुत्तगमाग ऎऴुदुगै, अवऱ्‌ऱै वासिक्कै, सॆवित्तिऩवुगॆडच् चॊल्लुवार् पक्कल् केट्कै, वणङ्गुगै, तम्मालियऩ्ऱ उबसारङ्गळैप् पण्णुगै, अर्च्चिक्कै मुदलिय तॊऴिल्गळाल् तम्मुडैय  पोदुबोवदाग अरुळिच् चॆय्दारायिऱ्‌ऱु। इप्पडि सॆय्वऩवॆल्लाम् सादनानुष्टान रूबमाग अल्ल, आत्मा सत्तै पॆऱुवदऱ्‌काग स्वयम् पुरुषार्त्तमाय्च् चॆय्वऩ ऎऩ्बदै वॆळियिडुगिऱार् “तरित्तिरुन्देऩागवे“ ऎऩ्बदऩाल्। (“तारागणप्पोर् विरित्तुरैत्त वॆन्नागत्तुऩ्ऩै“) इक्कालत्तुप् पुदिय आराय्च्चिक्कारर् सिलर् वॆळियिट्टुळ्ळ ‘आऴ्वार्गळ् कालनिलै‘ ऎऩ्ऩुमोर् पुत्तगत्तिल् इप्पासुरत्तै आराय्च्चिसॆय्यप् पुगुन्दु। “इदऩ् मुदलिरण्ड्टिगट्कु –‘नक्षत्रगदियायिरुक्किऱ ज्योदिस् –सास्तिरत्तैच्चॊऩ्ऩ तिरुवऩन्दाऴ्वाऩुक्कु आत्मा वायिरुक्किऱ उऩ्ऩै‘ ऎऩ्बदु पूर्ववियाक्कियाऩम्द। इदऩ्बडि ‘तारागणप्पोर् विरित्तुरैत्त‘ ऎऩ्ऱ विसेडणम् आदिसेडऩुक्कु उरियदागुम्। आऩाल् अवऩै इव्वाऱु विसेडिप्पदऱ्‌कुरिय नेराऩ पॊरुत्तमॊऩ्ऱुङ् गाणप्पडविल्लै। आदिसेडऩ् सॆय्द सोदिडनूल् इऩ्ऩदॆऩ्बदुन् दॆरिन्दिलदु। अदऩाल्, ‘वॆन्नागत्तुऩ्ऩै‘ ऎऩ्ऱुळ्ळ पाडम् ‘विरित्तुरैत्त वॆऩ्ऩागत्तुऩ्ऩै‘ ऎऩ्ऱिरुन्द पऴम् पाडत्तिऩिऩ्ऱुम् माऱियदो ऎऩ्ऱु करुद इडन्दरुगिऩ्ऱदु। ‘(सोदिड नूलै) विरित्तुरैत्त (ऎऩ्-आगत्तु) ऎऩदु नॆञ्जिडमागवुळ्ळ, उऩ्ऩै‘ ऎऩ्बदु इप्पाडप्पडि पॊरुळागुम्॥॥॥॥।इङ्ङऩम् ‘तारागणप्पोर् विरित्तुरैत्त‘ ऎऩ्बदु आऴ्वार्क्कुरिय विसेडणमायिऩ्, तम्माऱ्‌ सॆय्यप्पॆऱ्‌ऱ सोदिडनूलॊऩ्ऱैप्पऱ्‌ऱि अवर् कुऱिप्पिट्टऩरावर्। अत्तगैय नूल् यादु ऎऩ्बदु आराय्न्दु अऱिदऱ्‌कुरियदु। ऎऩ्ऱु ऎऴुदियुळ्ळार्। इदऩाऱ्‌ सॊल्लिऱ्‌ऱागिऱदॆऩ्ऩॆऩ्ऩिल्, पगवत् किरुबैयालुम् सदासार्य कडाक्षत्तालुम् आऴ्वार्गळरुळिच् चॆयल्गळिऩ् उण्मैप् पॊरुळ्गळै नऩ्गुणर्न्दु अरुळिच् चॆय्दवरुम्, इऱ्‌ऱैक्कुच् चऱ्‌ऱेऱक् कुऱैयत् तॊळ्ळायिरम् आण्डुगट्कु मुऩ्बु सर्वज्ञरायप् पुगऴ्बॆऱ्‌ऱु विळङ्गिऩ वरुमाऩ पॆरियवाच्चाऩ् पिळ्ळै पिऴैयाऩ पाडमॊऩ्ऱैक् कॊण्डऩरॆऩ्ऱुम्, अप्पाडप्पडि उरैक्कुम् पॊरुळ् पॊरुत्तमऱ्‌ऱदॆऩ्ऱुम् सॊल्लिऱ्‌ऱागिऱदु। “वॆम् नागत्तु“ ऎऩ्बदु पॆरिय वाच्चाऩ् पिळ्ळै उरैसॆय्दरुळिऩ पाडम्। “ऎऩ् आगत्तु“ ऎऩ्बदु इप्पुदिय पुलवर् कऱ्‌पिक्कुम् पाडम्। पऴैय पाडत्तिऱ्‌ पॊरुत्तमिऩ्मै कूऱप्पुगुमवर् ताङ्गूऱुम् पाडत्तिल् ऒरु पॊरुत्तम्गाट्टित् तीरवेण्डुम्। आदिसेषऩ् सॆय्द सोदिड नूल् इऩ्ऩदॆऩ्ऱु तॆरियविल्लै यॆऩ्ऩुमिवर् तिरुमऴिसैप्पिराऩ् सॆय्द सोदिड नूल् इऩ्ऩदॆऩ्ऱु तॆरिन्दु कॊण्डवरादल्वेण्डुम्। “पार्क्कवम् पिरुगु सूत्तिर मुदलिय कणिद सोदिड किरन्दङ्गळ् उळ्ळऩ, इवै पोऩ्ऱदॊऩ्ऱे पिरुगु वमिसत्तवराऩ आऴ्वार् अरुळिच्चॆय्ददाग वेण्डुम्।“ ऎऩ्ऱु अनुमाऩङ् गूऱुगिऩ्ऱार्। इत्तगैय अनुमाऩम् आदि सेषऩ्बक्कल् कूडामैक्कुक् कारणमऱिगिऩ्ऱिलोम्। वेदाङ्गङ्गळुळ् ऒऩ्ऱाऩ ज्योदिक्षत्तिऱ्‌कु आदिसेषऩ् प्रवर्त्तगऩ् ऎऩ्ऩुमिडत्तै “पबासे॥॥॥ह्रुदि“  इत्यादिगळाऩ पल पिरमाणङ्गळिऩाल्, नऩ्गऱिन्दे पूरुवर्गळ् मिगप्पॊरुत्तमाग वियाक्कियाऩञ् जॆय्दरुळिऩर्। इव्विषयमागच् चिल वाण्डुगट्कु मुऩ्ऩर् नाम् पलविडङ्गळिलुम् पल पॆरियोर्गळै विसारित्तु वरुगैयिल्, मलैनाट्टिल् तिरुवऩन्दसयऩत्तिल् मलैयाळिच् चोदिड निबुणरॊरुवर् ऎडुत्तुरैत्त च्लोगम् मेऱ्‌कुऱित्तदु। पुरादनमाऩ सोदिडनूलॊऩ्ऱिऩ् वियाक्कियाऩत्तिल् मङ्गळच्लोगमाग अमैन्ददामिदु। इऩ्ऩमुम् ऊऩ्ऱि आरायप्पुगिल् इत्तगैय आदारङ्गळ् आगरत्तुडऩ् पल किडैक्कक् कुऱैयिल्लै। इदु निऱ्‌क। तिरुमऴिसैप्पिराऩ् पल मदङ्गळिलुम् पुगुन्दु अन्दन्द मदङ्गट्कुच् चार्बागप् पल नूल्गळुम् इयऱ्‌ऱिऩरॆऩ्ऩुम् प्रसित्तियिरुन्दालुम् सोदिड नूल् इयऱ्‌ऱियरुळिऩराग ऎङ्गुङ्गूऱप्पडविल्लै। अङ्ङऩे एदेऩुमॊरुनूल् ताम् सॆय्दरुळियिरुन्दालुम् अदऩै इङ्गु अनुवदित्तरुळिच् चॆय्दऱ्‌कु प्रसक्तियॊऩ्ऱुमिल्लै। इव्वण्ण मरुळिच्चॆय्युम् वऴक्कम् आऴ्वार्गळिऩ् तिव्यप्रबन्दङ्गळि लॊऩ्ऱिलुमिल्लै। आगवे ‘ऎऩ् आगत्तु‘ ऎऩ्ऱु पाडत्तै माऱुबडुत्तल् पयऩऱ्‌ऱदु। सर्वज्ञर्गळाऩ पूर्वासार्यर्गळिऩ् वियाक्कियाऩ श्रीसूक्तिगळिल् अल्बज्ञराऩ नाम् कुऱैगूऱुदऱ्‌कुच् चिऱिदु मदिगारमुडैयोमल्लोम्। पूरुवर्गळ् प्रमित्तार्गळॆऩिऩुम् अन्द प्रममे नमक्कुम् तञ्जमगात्तक्कदु। श्रीमन्नादमुऩिगळ् तॊडङ्गि श्रीमणवाळमामुऩिगळ् वरैयिलुळ्ळ सदासार्यर्गळिऩ् श्रीसूक्तिगळ् वेदवाक्किऩुञ् जिऱन्दु पिरमाणमावऩवॆऩ्ऱु तिण्णिदागक् कॊळ्वारदु तिरुवडिगळे सरणम्। पूरुवर्गळरुळिच्चॆय्द पॊरुळ् कट्कु मुरण्बडामल् विसेषार्त्तङ्गळै विवेगित्तुक्कूऱिऩ् कुऱैयॊऩ्ऱुमिल्लै। इदुवे कलैयऱक्कऱ्‌ऱ मान्दर्बणियाम्। इऩ्ऩमुमिङ्गु विरित्तुरैक्कवेण्डुम् विषयङ्गळैत् तऩिप्पुत्तगत्तिल् विरित्तुरैत्तोम्, कण्डु कॊळ्ग। तारागणप्पोर् –‘तारागणम्‘ ऎऩ्ऩुम् वडसॊल् तॊडर् नक्षत्रसमुहमॆऩप् पॊरुळ्बडुम्। अवऱ्‌ऱिऩ् सञ्जारत्तै ज्योदिच् चास्त्रमुगत्ताल् विरित्तुरैत्तवराऩ तिरुवऩन्दाऴ्वाऩुक्कु अन्दारत्मावायिरुक्किऱ वुऩ्ऩै। वेदम्, पञ्जरात्रम्, इदिहास पुराणम् मुदलिय वेदोबप्रुम्हणङ्गळ् मुदलाऩवऱ्‌ऱै, तऩ् मुगमागवुम् पिरमऩ् मुगमागवुम् सिल मुऩिवर्क्कुत् ताऩ् अन्दरात्मावायिरुन्दु अवर्गळ् मुगमागवुम् वॆळियिट्टदुबोल् आदिसेषऩुक्कु अन्दरात्मावायिरुन्दु ज्योदिस् सास्त्रत्तै वॆळियिट्टरुळिऩऩ् ऎऩ्ऩुम् उण्मैयै वॆळियिडुदले इव्विसेषणत्तिऱ्‌कुप् पिरयोजऩ मॆऩ्ग। नागम् – वडसॊल् तिरिबु, सर्प्पम् ‘वॆम्‘ ऎऩ्ऱ अडैमॊऴि इयऱ्‌कै पऱ्‌ऱियदु।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+In the previous pAsuram, looking at the lowly state of others, [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) felt very sad. In this pAsuram, AzhwAr redeems his heart and is overjoyed at the benefit that he had obtained, just as nammAzhwAr had mentioned mercifully in periya thiruvandhAdhi pAsuram 25 “*ArAnum AdhAnum seyya agalidaththai ArAyndhu adhu thiruththal AvadhE*” (let others do whatever they want. Is it possible for me to analyse what everyone is doing on this expansive earth and try to correct them?)
+
+Let us go through the pAsuram and its meanings:
+
+*thariththirundhEnAgavE thArA gaNappOr*  
+*viriththuraiththa vennAgaththu unnai theriththezhudhi*  
+*vAsiththum kEttum vaNangi vazhipattum*  
+*pUsiththum pOkkinEn pOdhu*
+
+****Word for Word Meanings****
+
+thAragaNam – group of stars’  
+pOr – (their) movement  
+viriththu uraiththa – one who let it be known widely (through the SAsthram of astrology)  
+vem nAgaththu unnai – you ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)) who are the [antharAthmA (indwelling soul)](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) of thiruvanananthAzhwAn (AdhiSEshan) who is very fiery for enemies  
+theriththu – meditating upon  
+ezhudhi – writing about  
+vAsiththum – reading (what had been written)  
+kEttum – hearing (from many people)  
+vaNangi – bowing down  
+vazhipattum – carrying out [*thiruvArAdhanam* (elaborate worship)](http://ponnadi.blogspot.in/2012/07/srivaishnava-thiruvaaraadhanam.html)  
+pUsiththum – worshipping  
+pOdhu pOkkinEn – I am spending my time  
+AgavE – since I did like this  
+thariththirundhEn – I was existing
+
+****vyAkyAnam****
+
+**thAragaNappOr virithu uraiththa vem nAgaththu unnai** – you thiruvananthAzhwAn (AdhiSEshan) who explained elaborately on the movement of groups of starts with the help of astrology. Here the term *unnai* (you) refers to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is the indwelling soul of AdhiSEshan.
+
+**theriththu** – knowing; understanding; meditating. Here, meditating
+is the most apt meaning since it gels with the words which follow.
+
+**theriththu** – initially meditating with the mind
+
+**ezhudhi** – writing what has been meditated upon, through books
+
+**vAsiththum** – reading what has been written by self as well as by others.
+
+**kEttum** – hearing what has been told by great personalities such as mudhal AzhwArgaL (who had preceded this AzhwAr); also instructing disciples and making them to hear.
+
+**vaNangi** – without having any pride thinking “I am so knowledgeable”, thinking that this is also due to his grace, bowing down to his divine feet, without any possessiveness.
+
+**vazhipattum pUsiththum** – worshipping him through the three faculties of mind, speech and body. Since [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) has used two words with similar meanings, AzhwAr hints that worshipping [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is his prime method of spending time.
+
+**pOkkinEn pOdhu** – there is nothing further to be done for uplifting the AthmA (soul). Others have been corrected to the extent possible. Now all that remains to be done for the time to be spent here is to engage in useful way. I did that by following the above, says [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/).
+
+**AgavE thariththirundhEn** – Thus, despite living in this cruel samsAram, I was able to exist. Alternatively, if asked as to the purpose for which he did this, AzhwAr would say, for the purpose of existing.
+
+We will take up the 64^(th) pAsuram next.
+</details>
 </details>
 
 ## ६४ पोदानविट्टिरैञ्जि येत्तुमिनो,
@@ -3459,6 +8580,89 @@ is the names of Nāraṇan, the good lord:
 हिन्दिन पाशुरदल्लि आळ्वाररु तम्म दैनिक कालक्षेपवेनु ऎम्बुदन्नु तिळियपडिसिदरष्टॆ. इल्लि, एळेळु जन्मगळ कष्टकोटलॆगळन्नु नीगिसिकॊळ्ळतक्क अत्यन्त सुलभवाद उपायवॊन्दन्नु अवरु जनकोटिय मुन्दॆ इरिसिद्दारॆ. 
 
 आळ्वाररु हेळुत्तारॆ- जनरे, सर्वेश्वरनु अत्याकर्षक सुन्दरनु. जगत्तिगॆ आदिकारणनु अवने. अत्यन्त हिरिमॆयुळ्ळवनु. ऎल्लरिगू ऒडॆयनु. ऎल्लरन्नू रक्षिसुव हॊणॆयन्नु हॊत्तिरुववनु. वात्सल्यादि सकलसद्गुण सम्पन्ननु. नारायण ऎम्ब हॆसरुळ्ळ आ स्वामिय दिव्यनामगळन्नु ऎडॆबिडदन्तॆ उच्चरिसुत्तिरुवुदे नम्म जन्मजन्मान्तरगळ पापराशियन्नु तॊडॆदु हाकुवुदक्कू परमपदप्राप्तिगू अति सुलभवाद उपाय. आद्दरिन्द, हूवन्नादरू अवन तिरुवडिगळिगॆ समर्पिसि, ऎरगि, स्तुतिसि, मुक्तरागि.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**पॊऩ् मगरम् कादाऩै** = अऴगिय मगर कुण्डलङ्गळैत् तिरुक्कादुगळिल् अणिन्दुळ्ळवऩुम्  
+**आदि** = जगत्कारण पूदऩुम्  
+**पॆरुमाऩै** = पॆरुमै पॊरुन्दियवऩुम्  
+**नादऩै** = (अऩैवर्क्कुम्) नादऩायिरुप्पऩुम्  
+**नल्लाऩै** = (आच्रिदर् पक्कल्) वात्सल्य मुडैयवऩुम्  
+**नारणऩै** = नारायणऩॆऩ्ऱु प्रसित्ति पॆऱ्‌ऱवऩुम्  
+**नम् एऴ्बिऱप्पु अऱुक्कुम् सॊल्लाऩै** = नम्मुडैय जऩ्म परम्बरैगळै अऱुक्कवल्ल तिरुनामङ्गळै युडैयवऩुमाऩ सर्वेच्वरऩैक् कुऱित्तु  
+**पोदु आऩ इट्टु इऱैञ्जि एत्तुमिऩ्** = पुष्पमॆऩ्ऱु पेर् पॆऱ्‌ऱवऱ्‌ऱै समर्प्पित्तु वणङ्गित् तुदि सॆय्युङ्गळ्;  
+**सॊल्लुवदे** = (अवऩुडैय तिरुनामङ्गळै वायारच्) चॊल्लित् तुदिप्पदे  
+**सूदु** = नल्ल वाय्प्पु
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+तम्मुडैय कालक्षेबक्रमत्तै यरुळिच्चॆय्दार् कीऴ्प्पाट्टिल्। पिऱर्क्कुक् कालक्षेब क्रममुबदेसिक्किऱा रिप्पाट्टिल्। ऎम्बॆरुमाऩ् तिरुवडिगळिल् पुष्पङ्गळैप् पणिमाऱुवदुम् अवऩदु तिरुनामङ्गळैच् चॊल्लि येत्ति यिऱैञ्जुवदुमे उङ्गट्कुप् पोदुबोक्कागक् कडवदॆऩ्गिऱार्। ‘पोदुगळै यिट्टिऱैञ्जि‘ ऎऩ्ऩामल् ‘पोदाऩ विट्टिऱैञ्जि‘ ऎऩ्ऱदऩ् करुत्तु यादॆऩिल्, ऎम्बॆरुमाऩुक्कु समर्प्पिक्क वेणुमॆऩ्गिऱ सुत्तबावत्तुडऩे कॊळ्ळुगिऱ पुष्पम् ऎदुवायिऩुङ् गुऱ्‌ऱमिल्लै, ‘सॆण्बग मल्लिगैमॊरु पूवायिरुक्कलाम् ऎऩ्बदाम्। पॆरियवाच्चाऩ् पिळ्ळैयुम् इव्विडत्तु वियाक्कियाऩत्तिल् – “इऩ्ऩ पुष्पमॆऩ्ऱु नियदियिल्लै, पूवाऩदै यॆल्लावऱ्‌ऱैयुङ्गॊण्डु तिरुवडिगळिले समर्प्पित्तु वणङ्गि स्तोत्रम् पण्णुङ्गोळ्“ ऎऩ्ऱरुळिच्चॆय्ददु काण्ग। इदऩाल्, इऩ्ऩ पू ऎऩ्ऱु निर्प्पन्द मिल्लामैयाल् पूवॆऩ्ऱु पेर्बॆऱ्‌ऱिरुक्कु मत्तऩैये वेण्डुमॆऩ्ऱदायिऱ्‌ऱु। तिरुवाय्मॊऴियिल् (१-६-१) “परिवदिलीसऩैप् पाडि विरिवदु मेवलुऱुवीर्, पिरिवगैयिऩ्ऱि नऩ्ऩीर्दूय्प् पुरिवदुवुम् मेवलुऱुवीर्, पिरिवगैयिऩ्ऱि नऩ्ऩीर्दूयप् पुरिवदुम् पुगैबूवे“ ऎऩ्ऱ पासुरत्तै श्रीबट्टर् उबन्यसिक्कुम् पोदु “पुरिवदुवुम् पुगैबूवे“ ऎऩ्ऱ सप्त स्वारस्यत्तैत् तिरुवुळ्ळम्बऱ्‌ऱि ‘इव्विडत्तिल् अगिल्बुगैयॆऩ्ऱावदु, करुमुगैप्पू ऎऩ्ऱावदु सिऱप्पित्तुच् चॊल्लामैयाले एदेऩुम् ऒरु पुगैयुम् एदेऩुमॊरुबूवुम् ऎम्बॆरुमाऩुक्कु अमैयुम्, सॆदुयिट्टुप् पुगैक्कलाम्, कण्ड कालिप्पूवुम् सूट्टलाम्‘ ऎऩ्ऱु उबन्यसित्तरुळिऩराम्, अदै नञ्जीयर् केट्टु “न कण्ड कारिगा पुष्पम् तेवाय विनिवेदयेत्“ (कण्डगालिप्पूवै ऎम्बॆरुमाऩुक्कुच् चात्तलागादु) ऎऩ्ऱु सास्त्रम् मऱुत्तिरुक्क, इप्पडि अरुळिच्चॆय्द रसोक्ति – ‘सास्त्रम् मऱुत्तदु मॆय्दाऩ्, कण्डगालिप्पू ऎम्बॆरुमाऩुक्कु आगादॆऩ्ऱु मऱुक्कविल्लै, अडियार्गळ् अप्पूवैप्पऱित्ताल् कैयिल् निषेदित्तदेयऩ्ऱि ऎम्बॆरुमाऩुक्कु आगाद पू ऎदुवुमिल्लै, ऎऩ्ऱाम्। तिरुवाय्मॊऴिक्कुप् पदिऩॆण्णायिरमुरैत्त परगाल स्वामि इन्द संवादत्तैक्कॊण्डु रसियामल् तिरस्करित्तुरैत्तदु किडक्क। “***“ (पक्ति ऎल्लै कडन्दाल् नूल्वरम्बिल्लै) ऎऩ्ऱदैयुम् अरुळिच्चॆयल् तॊडैयऴगैयुम् नोक्कि रसप् पॊरुळुरैत्तवऱ्‌ऱिल् कुदर्क्कवादञ्जॆय्गै विवेगिगट्कुप् पणियऩ्ऱु। पॊऩ्मगरक् कादाऩै – मगरमॆऩ्ऱदु मरक्कुऴैक्कु आगुबॆयर्। सुऱामीऩ् वडिवमागच् चॆय्यप्पडुवदोर् कादणि मगरगुण्डल मॆऩप्पडुम्। नादाऩै॥॥ ‘नादऩै‘ ऎऩ्बदऩ् नीट्टल्। * सॆय्युळ् वेण्डुऴि वन्द विगारम्। नम्मेऴ्बिऱप्पऱुक्कुञ् जॊल्लाऩै – ऒऩ्ऱिऩ्बिऩ् ऒऩ्ऱाग इडैयऱादु निगऴ्न्दु सॆल्गिऩ्ऱ नमदु जऩ्मङ्गळैप् पोक्कवल्ल तिरुनामङ्गळैयुडैयवऩ् ऎम्बॆरुमाऩ्। ‘एऴ्बिऱप्पु‘ ऎऩ्बदऱ्‌कुप् पलवगैयागप् पॊरुळ्गूऱुवदुण्डु। कर्प्पवासञ् जॆय्युम् कष्टम्, कर्प्पत्तिऩिऩ्ऱु वॆळिप्पडुङ् गष्टम्, पल पिणिगळै यनुबविक्कुङ् गष्टम्, किऴत्तऩ मनुबविक्कुङ्गष्टम्, मरण वेदऩैगळ् पडुङ्गष्टम्, मरणमडैयुङ् गष्टम्, नरगयादऩैगळै यनुबविक्कुङ् गष्टम् आगिय एऴुवगैक् कष्टङ्गळुक्कुक् कारणमागिय पिऱप्पु ऎऩ्बर् सिलर् १। “पॆरुङ्गळिऱ्‌ऱु वट्टम्, पॆरुमणल् वट्टम्, एरियिऩ् वट्टम् पुगैयिऩ् वट्टम्, इरुळिऩ् वट्टम् पॆरुङ्गीऴ् वट्टम्, अरिबडै वट्टमॆऩ्ऱॆऴुवगै नरगम्“ ऎऩ्ऩप्पट्ट एऴु नरगङ्गळिलुम् पुगुवदऱ्‌कु एदुवाऩ पिऱप्पु ऎऩ्बर् सिलर्। ‘एऴु‘ ऎऩ्ऱदु उबलक्षणमाय्प् पलवगैप् पिऱप्पुगळॆऩ्ऱबडि ऎऩ्बर् सिलर्। मऱ्‌ऱुम् पल वगैगळुङ् गाण्ग। एऴुवगैत्तोऱ्‌ऱत् तिऩ्ऩाप्पिऱप्पिऩ्“ “एऴुबिऱप्पि लडियवरै यॆऴुदाप् पॆरियबॆरुमाऩै“ (तिरुवरङ्गक्कलम्बगम्) ऎऩ्ऱवैयुङ् गाण्ग। सूदु – उऱ्‌ऱदु।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+In the previous pAsuram, AzhwAr mercifully mentioned about how he spent his time purposefully. In this pAsuram he instructs others the way in which they can spend their time purposefully.
+
+Let us go through the pAsuram and its meanings:
+
+*pOdhAna vittiRainji EththuminO ponmagarak*  
+*kAdhAnai AdhipperumAnai nAdhAnai*  
+*nallAnai nAraNanai nammEzh piRappaRUkkum*  
+*sollAnaich cholluvadhE sUdhu*
+
+****Word for Word Meanings****
+
+pon magaram kAdhAnai – one who is donning beautiful earrings in the shape of fish  
+Adhi – the causative entity for the world  
+perumAnai – one with greatness  
+nAdhAnai – being the lord (of all)  
+nallAnai – having the quality of vAthsalyam (motherly love)  
+nAraNanai – one who is famously known as nArAyaNa  
+nam Ezh piRappu aRukkum sollAnai – about the *purushOththama* (best among all sentient entities) whose divine names will sever our connection with repeated births  
+pOdhu Ana ittu iRainji EththuminO – offering anything which goes in the name of flower, bowing down to him and praising him  
+solluvadhE – reciting (his divine names wholeheartedly)  
+sUdhu – apt activity for us
+
+****vyAkyAnam****
+
+**pOdhAna ittu iRainji EththuminO** – offer whatever goes in the name of flower at his divine feet; bow down to him with your mind and praise him with your mouth. By using the word *pOdhAna* AzhwAr is hinting that if offered with devotion, there is no flower which is unacceptable to emperumAn. kaNNan (krishNa) had mercifully said in [SrI bhagavath gIthA 9.26](http://githa.koyil.org/index.php/9-26/) “*pathram pushpam ….. bhakthyupahrutham aSnAmi* ” (I accept with affection, whatever leaf or flower has been offered to me with devotion). [thirumangai AzhwAr](http://acharyas.koyil.org/index.php/thirumangai-azhwar/) too considered that there is no flower which is unacceptable to emperumAn in his pAsuram “*kaLLAr thuzhAyum kaNavalarum kUviLaiyum muLLAr muLariyum Ambalum …. puLLAy OrEnamumAy pukkidandhAn ponnadikku* “. [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) also mercifully mentioned in his [thiruvAimozhi 1.6.1](https://divyaprabandham.koyil.org/index.php/2015/08/thiruvaimozhi-1-6-1-parivathil-isanai/) “*purivadhum pugai pUvE*”. [parASara bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/) who was one day giving a discourse on this subject, mentioned that even if trash is burnt and smoke is generated, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) will accept that; even if kaNdagAlippU (a type of flower) is offered,he will accept that. [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/), his disciple, interjected and said that SAsthras do not accept kaNdagAlippU “*na kaNdakArikA pushpam dhEvAya vinivEdhayEth*” to which bhattar responded “it is not that SAsthram had rejected kaNdagAlippU. It is only because the thorns in the plant will pierce the hands of his devotees that this has been avoided”
+
+**ittu iRainji EththuminO** – by using the word *ittu* the service through physical faculty has been stressed; *iRainji* refers to service through the faculty of mind and *EththuminO* refers to service through the faculty of mouth.
+
+**pon magarak kAdhAnai** – one who has divine ears which are decorated with desirable golden ear-rings in the shape of fish. AzhwAr used the word *poR kAdhAnai* to hint that emperumAn is very precious and is to be worshipped by offering him gifts, just as one buys gold and protects it.
+
+**Adhip perumAnai** – unlike some materials, which though looking beautiful, will not be apt for us, he is most apt for us and has the greatness of creating us all.
+
+When asked whether he will accept us, AzhwAr says . . .
+
+**nAdhAnai** – one who will accept us because he is our *swAmy* (lord)
+
+Will he despise us because of our faults?
+
+**nallAnai** – one who does not see any faults in us. One who considers our faults as our auspicious qualities due to his auspicious quality of *vAthsalyam* (showing motherly love).
+
+What is the proof that he has such greatness?
+
+**nAraNanai** – AzhwAr says that the name nArAyaNa itself announces to the world his greatness.
+
+**AdhipperumAnai nAraNanai** – At the time of creation, since the *nArA:* (the clusters of souls) take shelter in him, the word nArAyaNa shows his ability to create all beings.
+
+**nAdhAnai nAraNanai** – emperumAn sustains and pervades all souls and is their means as well as goal. The word nArAyaNa also indicates his being the lord of all. nammAzhwAr mercifully said in his [thiruvAimozhi 2-7-2](https://divyaprabandham.koyil.org/index.php/2016/04/thiruvaimozhi-2-7-2-naranan/) “*nAraNan muzhuvEzhulagukkum nAdhan*”.
+
+**nallAnai nAraNanai** – instead of despising the lowly cluster of souls, since he pervades them completely, the word nArAyaNa also indicates *vAthsalya guNa* (motherly love). thirumangai AzhwAr mercifully said in his periya thirumozhi 6-10-4 “*nallAnudaya nAmami sollil namO nArAyaNamE*”.
+
+**nAraNanai nammEzh piRappaRukkum sollAnai** – one who is referred to by the divine word of nArAyaNa which will sever us from all our births. Has it not been said in vEdha “*sankIrthya nArAyaNa SabdhamAthram vimuktha dhu:khA: sukinObhavanthi* ” (the moment people recite the name of nArAyaNa their sorrows are removed and they attain mOksha)? thirumangai AzhwAr too mercifully said in his periya thirumozhi 1-1-9 “*adiyAr paduthuyarAyinavellAm nilandharanjeyyum nArAyaNa ennum nAmam*” (reciting the divine name of nArAyaNa will destroy all the sorrows of followers). Alternatively *nammEzh piRappaRukkum sollAnai* can be construed as referring to the greatness of emperumAn’s divine names. rushis also spoke of this meaning when they said “*yannAma sankIrththanO vimuchyathE*”, “*yannAma sankIrththanathO mahAbhayAth vimOkshamApnOthi* ” (by reciting whose divine names sentient entity gets rid of the fear of samsAram and attains mOksha).
+
+**solluvadhE sUdhu** – reciting his divine names is apt for us, the jIvas (souls).
+
+We will take up the 65^(th) pAsuram next.
 </details>
 </details>
 
@@ -3517,6 +8721,83 @@ who think always of him only? Tell me:
 
 आळ्वाररु हेळुत्तारॆ- सौन्दर्यवे रूपुगॊण्डिरुवन्तॆ चित्ताकर्षकनाद आश्रितवत्सलनाद सर्वेश्वरन नामचिन्तनॆयिन्दले ननगॆ मुक्ति दॊरॆयुवुदॆन्दु भाविसि, नानु अदरल्लि नन्न शक्तिगॆ तक्कन्तॆ तॊडगिद्देनॆ. ई विषयदल्लि बेरॆ मार्गगळन्नु अनुसरिसुववरे, नीवु हेळि, नन्न ई मार्गदिन्द ननगॆ परमपददल्लि अवकाशवुण्टे?
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**मादु आय** = अऴगुदाऩ् ऒरु वडिवगॊण्डाऱ्‌पोले यिरुप्पवऩुम्  
+**मालवऩै** = (आच्रिदर् पक्कल्) व्यामोहमुडैयवऩुमाऩ  
+**मादवऩै** = तिरुमालैक् कुऱित्तु  
+**सॊल् मालै** = इच्चॊल् तॊडैगळै (सॊल्लि)  
+**यादाऩुम् वल्ल आ सिन्दित्तु इरुप्पेऱ्‌कु** = एदो सक्तियुळ्ळ वळवु अनुसन्दित्तिरुक्किऱ ऎऩक्कु  
+**वैगुन्दत्तु इडम् इल्लैयो सॊल्लीर्** = श्रीवैगुण्डत्तिल् इडम् इल्लैयो?  
+**सॊल्लीर्** = सॊल्लुङ्गळ्;  
+**सूदु आवदु** = इदुवे नमक्कु नल्लवाय्प्पु ऎऩ्ऱु  
+**ऎऩ् नॆञ्जत्तु ऎण्णिऩेऩ्** = ऎऩ्मऩत्तिल् उऱुदि कॊण्डेऩ्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+ऎम्बॆरुमाऩ् विषयमाग इप्पडिप्पट्ट सॊल्मालैगळैच् चॊल्लिच् चिन्दित्तिरुप्पदुदाऩ् नमक्कु उऱ्‌ऱदु ऎऩ्ऱु नाऩ् अत्यवसायङ्गॊण्डेऩ्, इदुवे पोदुबोक्काग नाऩिरुन्दाल् ऎऩक्कुप् परमबदम् किडैक्कामाट्टादो? कर्मज्ञानबक्तिगळॆऩ्ऩु मुबायान्दरङ्गळै अऩुट्टिप्पदुम् कण्णैप्पुदैप्पदुम् मूक्कैप् पुदैप्पदुमायिरुन्दु उडलै वरुत्ति अरुन्दॊऴिल् पुरिन्दाल्दाऩ् परमबरम् किडैक्कुमॆऩ्ऱु पाविगाळ्! नीङ्गळ् निऩैत्तिरुक्किऱीर्गळो? ऎऩ्ऱवाऱु। इप्पासुरत्तिऩ् पिऩ्ऩडिगळैप् पॆरुम्बालु मुट्कॊण्डे। “सिऱ्‌ऱवेण्डा सिन्दिप्पेयमैयुङ् गण्डीर्गळन्दो!॥॥॥ कुऱ्‌ऱमिल् सीर्गऱ्‌ऱु वैगल् वाऴ्दल् कण्डीर् कुणमे“ ऎऩ्ऱु नम्माऴ्वाररुळिच् चॆय्दऩरॆऩ्ऩलाम्। मादवऩैच् चॊल्मालैगळ् कॊण्डु यादाऩुम् वल्लवा सिन्दित्तिरुक्किऱ तमक्के वैगुन्दमुण्डु, मऱ्‌ऱैयोर्क्कु इल्लै ऎऩ्ऱु ताम् विवक्षित्त पॊरुळै विऩामुऱैयिल् वैत्तुरैत्तऩरॆऩ्ग। मादाय – ‘मादु‘ ऎऩ्ऱु अऴगुप्पॆयर्, “तोळ् कण्डार् तोळे कण्डार् तॊडुगऴऱ्‌ कमलमऩ्ऩ ताळ्गण्डार् ताळे कण्डार् तडक्कै कण्डारुमह्दे“ ऎऩ्ऩुम्बडियाग अऴगु ताऩे वडिवॆडुत्तवऩॆऩ्गै। इऩि, ‘मादा‘ ऎऩ्ऩुम् वडसॊल् मादु ऎऩक् किडप्पदागक्कॊण्डु ताय्बोऩ्ऱळिप्पवऩॆऩ्ऩवुमाम्। ‘मालवऩै‘ ऎऩ्ऱुम् ‘मायवऩै‘ ऎऩ्ऱुम् पाडबेदम्।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/), who instructed others in the previous pAsuram *solluvadhE sUdhu*, tells in this pAsuram as to how he practiced it himself and the benefit that he is going to get out of it.
+
+Let us go through the pAsuram and its meanings:
+
+*sUdhAvadhu ennenjaththu eNNinEn sol mAlai*  
+*mAdhAya mAlavanai mAdhavanai yAdhAnum*  
+*vallavA sindhiththu iruppERku vaigundhaththu*  
+*illaiyO solleer idam*
+
+****Word for Word Meanings****
+
+mAdhu Aya – one who is the epitome of beauty  
+mAlavanai – one who is infatuated with followers  
+mAdhavanai – about thirumAl (Sriman nArAyaNa)  
+solmAlai – these garlands of words  
+yAdhAnum valla A sindhiththu iruppERku – me who has the capability to meditate until I have the strength  
+vaigundhaththu idam illaiyO – is there no place in SrIvaikuNtam?  
+solleer – please say  
+sUdhu Avadhu – this is the most apt for us  
+en nenjaththu eNNinEn – I affirmed in my heart
+
+****vyAkyAnam****
+
+**sUdhAvadhu ennenjathu eNNinEn** – I meditated in my mind about the deed that is apt to be carried out. Just as [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) had mercifully mentioned in periya thiruvandhAdhi 53 “*nin pugazhil vaigum tham sindhaiyilum maRRinidhO nI avarkku vaigundham enRaruLum vAn*” (is the SrIvaikuNtam that you are granting to your devotees greater than the thoughts that they have about your greatness?) since thinking about [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) gives supreme bliss I kept thinking about this continuously in my mind.
+
+What is that?
+
+**solmAlai vallavA sindhiththu….** – meditating on the *prabandhams* (divine hymns) which speak about the supreme being.
+
+**mAdhAya** – the epitome of beauty. *mAdhu* – beauty.
+
+Would he be beautiful outside, but very cruel inside?
+
+**mAlavanai** – one who is the epitome of affection.
+
+What is the basis for this beauty and affection?
+
+**mAdhavanai** – the consort of [lakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/); *mA* – lakshmi; *dhavan* – lord. The opinion here is that it is her connection which makes him beautiful and affectionate.
+
+**yAdhAnum vallavA sindhdhiththu iruppERku** – to me who keeps thinking about the *SrIsukthis* (divine hymns) about *thirumAl* ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)) in one way or the other, to the extent possible.
+
+**vaigundhaththu illaiyO solleer idam** – is there no place in SrIvaikuNtam? Please tell.
+
+**sindhiththu iruppERku vaigundhaththu illaiyO idam** – Just as it is mentioned in SrI vishNu purANam 1-17-78 “*AyAsa: smaraNena kO’sya smruthO yachchathi SObanam*” (What is the difficulty in thinking about this supreme being? He grants benefits the moment one thinks about him) when [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is with the simplicity mentioned, is there anything required to attain him other than thinking about him?
+
+**mAdhAya** – being affectionate like a mother \[alternative meaning\].
+
+If the text is *mAyavanai* instead of *mAlavanai*, the meaning would be – one who has amazing activities.
+
+We will move on to the 66^(th) pAsuram next.
+</details>
 </details>
 
 ## ६६ इडमावदॆन्नॆञ्जमिन्ऱॆल्लाम्, पण्डु
@@ -3571,6 +8852,95 @@ I will not serve them or worship them:
 
 परमपद प्राप्तिगॆ सर्वेश्वरनन्ने भजिसबेकु. अदन्नु नीडलारद इतर देवतॆगळ गॊडवॆगॆ होगलेबारदु. अवरन्नु पूजिसुवुदरिन्द पूर्णफलवाद परमपद दॊरकदु ऎम्बुदु इल्लिय अभिप्राय.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**पण्डु** = ऎऩ्ऩैत् तिरुत्तिप्पणि कॊळ्वदऱ्‌कु मुऩ्बु  
+**पडम् नाग अणै नॆडिय माऱ्‌कु** = पडङ्गळैयुडैय सेषसयऩत्तिल् पळ्ळिगॊण्डरुळ्बवऩायिरुन्द सर्वेच्वरऩुक्कु  
+**इऩ्ऱु** = इप्पोदु मुदलाग  
+**ऎल्लाम्** = मेलुळ्ळ कालमॆल्लाम्  
+**इडम् आवदु** = वासस्ताऩमावदु  
+**ऎऩ् नॆञ्जम्** = ऎऩदु नॆञ्जमागुम्;  
+**मदि सूडि तऩ्ऩोडु** = पिऱैच्चन्दिरऩत् तलैयिले सूडियिरुक्किऱ रुत्रऩैयुम्  
+**अयऩै** = पिरमऩैयुम्  
+**तिडम् आग** = परम्बॊरुळाग  
+**वैयेऩ्** = मऩत्तिऱ्‌कॊळ्ळ माट्टेऩ्;  
+**वैयेऩ् नाऩ्** = (तत्तुवमिऩ्ऩदॆऩ्ऱु कण्डऱियत्तक्क) सूक्ष्म पुत्तियुडैयेऩाऩ नाऩ्  
+**आळ् सॆय्येऩ्** = (अन्द तेवदान्दरङ्गळुक्कुत्) तॊण्डु सॆय्यवुम् माट्टेऩ्; (इप्पडि नाऩ् सॊल्लुवदऱ्‌कुक् कारणमॆऩ्ऩवॆऩिल्)  
+**वलम्** = (तिरुमालिऩ् परिक्हमायिरुक्कप्पॆऱ्‌ऱ) मिडुक्केयाम्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+कीऴ्प्पाट्टिल् “यादाऩुम् वल्लवा सिन्दित्तिरुप्पेऱ्‌कु वैगुन्दत्तिल्लैयो सॊल्लीरिडम्“ ऎऩ्ऱवाऱे, ऎम्बॆरुमाऩ्, ‘नम्मुडैय इरुप्पिडत्तै इवर् आसैप्पडुगैयावदॆऩ्।  इवरुडैय नॆञ्जमऩ्ऱो नमक्कु उत्तेच्यम्‘ ऎऩ्ऱु कॊण्डु इवर्दम् तिरुवुळ्ळत्ते वन्दु पुगुन्दरुळिऩाऩ्, अदऩै यरुळिच्चॆय्गिऱार्। “सॆऩ्ऱाऱ्‌ कुडैया मिरुन्दाऱ्‌ सिङ्गासऩमाम्“ ऎऩ्गिऱबडिये सगलविद कैङ्गरियङ्गळुक्कुम् उरियवऩाऩ तिरुवऩन्दाऴ्वाऩ् मेल् तिरुमाल् साय्न्दरुळिऩदु इऱ्‌ऱैक्कु मुऩ्बे, इऩ्ऱु मुदलाग मेलुळ्ळ कालमॆल्लाम् ऎऩदु नॆञ्जैये तऩक्कु इडमाग अमैत्तुक्कॊण्डाऩायिऱ्‌ऱु। इप्पडि अवऩ्ऱाऩेवन्दु विरुम्बप्पॆऱ्‌ऱ पाक्यम् वाय्न्द अडियेऩ् नळिर्मदिच् चडैयऩैयावदु नाऩ्मुगक्कडवुळैयावदु नॆञ्जिऱ्‌ कॊळ्ळवुम् वणङ्गि वऴिबडवुम् इऩि प्राप्ति एदु? ऎम्बॆरुमाऩै अण्डैगॊण्डमिडुक्कु ऎऩक्कुळ्ळदऩ्ऱो? ऎऩ्गिऱार्। नाग + अणै, नागवणै ऎऩ्ऱागत्तक्कदु, “नागणै“ ऎऩ मरुविऱ्‌ऱु। मदिसूडि –तक्षमुऩिवऩदु साबत्ताल् क्षयमडैबवऩाय्क् कलैगुऱैन्दु वन्दु सरणडन्द सन्दिरऩै मुडियिऩ्मीदु कॊण्डु वरमळित्तुप् पादुगात्तमैयाल् सिवऩ् मदिसूडियायिऩऩ्। इप्पाट्टिल् ‘वैयेऩ्‘ ऎऩ्बदु इरण्डिडत्तु वन्दुळ्ळदु, ऒऩ्ऱु ऎदिर्मऱै विऩैमुऱ्‌ऱु, मऱ्‌ऱॊऩ्ऱु उडऩ्बाट्टु विऩैयालणैयम् पॆयर् वै-कूर्मै, कूर्मै तङ्गिय मदियुडैयेऩ् ऎऩ्ऱवाऱु। तेवदान्दरप् पऱ्‌ऱैयॊऴित्तु श्रीमन्नारायणऩैये परदॆय्वमागक् कडैप्पिडित्त तमदु मदियैत् ताम् सिऱप्पित्तुक् कूऱुदल् एऱ्‌कुमॆऩ्ग। आट्चॆय्येऩ्  वलम् –आट्चॆय्येऩ्, वलञ्जॆय्येऩ् ऎऩ्ऱु योजित्तु, (अवर्गळैप्) पिरदक्षिणम् सॆय्यमाट्टेऩ् ऎऩ्ऱुरैक्कवुमाम्।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) mercifully said in the previous pAsuram *en nenjaththu eNNinEn*. As soon as he thought (about [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)) he mentions about the hardships that emperumAn underwent and looking at them, how he became engaged, in this pAsuram.
+
+Let us go through the pAsuram and its meanings:
+
+*idam Avadhu ennenjam inRellAm paNdu*  
+*padanAgaNai nediya mARku dhidamAga*  
+*vaiyEn madhi sUdi thannOdu ayanai nAn*  
+*vaiyEn AtcheyyEn valam*
+
+****Word for Word Meanings****
+
+paNdu – before (my thinking)  
+padam nAga aNai nediya mARku – to the supreme being who is reclining on SEshasayanam (mattress of AdhiSEshan) who has hoods  
+inRu – from now onwards  
+ellAm – for all times to come  
+idam Avadhu – dwelling place  
+en nenjam – my heart  
+madhi sUdi thannOdu – rudhra who carries chandhra on his head  
+ayanai – brahmA too  
+dhidam Aga – as supreme beings  
+vaiyEn – I will not keep them in my heart  
+vaiyEn nAn – I who am having subtle knowledge (to discern who is the supreme being)  
+valam – with the strength (acquired due to nearness to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/))  
+AL seyyEn – I will not carry out service to those *dhEvathAntharams* (other deities)
+
+****vyAkyAnam****
+
+**idam Avadhu en nenjam inRu ellAm** – after I kept emperumAn in my heart, nowadays my heart has become his dwelling place.
+
+Where was he before this?
+
+**paNdu pada nAgaNai** – before this, it was atop AdhiSEshan whose hoods became puffed up due to proximity with [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), that he was reclining.
+
+**nediya mARku** – for the supreme being who is superior to everyone else.
+
+**idamAvadhu en . . . nediya mARku** – since emperumAn has deep affection, he established himself firmly in my lowly heart. The same meaning has been explained by this [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) himself in thiruchchandha viruththam 64 “*anRu vehkaNaik kidandhadhennilAdha munnelAm*” (before reaching my heart, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) was dwelling in thiruvehkA) and in thiruchchandha viruththam 65 “*kidappadhum naRperum thiraikkadaluL nAn ilAdha munnelAm*” (before I came, emperumAn used to recline on the milky ocean) and by [periyAzhwAr](http://acharyas.koyil.org/index.php/periyazhwar/) in his periyAr thirumozhi 5-4-9 “*panikkadalil paLLigOLaip pazhagavittu Odi vendhen manakkadalil vAzhavalla mAya maNALa nambi* ”(leaving aside the cool thiruppARkadal, emperumAn, who has amazing powers, who is the consort of pirAtti and who is complete in auspicious qualities, is capable of entering my mind and living there).
+
+**nediya mARku** – one who has affection bettering mine. *mAl* – one who is great; one who is affectionate. Just as [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) had mercifully said in thiruvAimozhi 9-6-10 “*vArikkoNdu unnai vizhunguvan kANilenRu ArvuRRa ennai ozhiya ennin munnam pAriththuth thAn ennai muRRum paruginAn*” (before I could enjoy him, he, with greater desire than mine, ate me up completely), [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who has a greater affection towards me than I have towards him, entered my lowly heart and established himself there.
+
+When asked “What did you do?” [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says, in the second part of this pAsuram that he made his heart suitable for emperumAn.
+
+**dhidamAga vaiyEn** – I will not keep other deities as stable entities in my heart.
+
+Who are those deities?
+
+**madhi sUdi thannOdu ayanai** – rudhra, who gave shelter for chandhra when he was in a precarious position, thus protecting him, due to which he thought vainly that he is the protector for all and, brahmA, who, because he was born in a lotus, thought that he was an *ayOnija* (born without staying in a womb). I will not think of rudhra and brahmA as supreme entities.
+
+**nAn vaiyEn** – this is because I have subtle knowledge, capable of distinguishing between good and bad. *vaiyEn* – one who has sharp knowledge.
+
+**vaiyEN AtcheyyEn** – Since I have sharp knowledge, I will not become a servitor to rudhra, brahmA et al.
+
+Has it not been said in mahAbhAratham mOksha parvam 116 “*brahmANam SidhikaNtancha yASchAnyA dhEvathA: smruthA:* I *prathibhudhdhA na sEvanthE yasmAth parimitham palam* II ” (those with sharp brain will not worship brahmA, Siva and other deities since the benefit which can be obtained from them is limited)!
+
+**valam** – the reason for all this greatness is due to the strength of having [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in proximity.
+
+**valam vaiyEn** – it could also be construed that [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) is saying that he will not circumambulate these deities.
+
+We will take up the 67^(th) pAsuram next.
+</details>
 </details>
 
 ## ६७ वलमाह माट्टामैतानाह,
@@ -3624,6 +8994,82 @@ that will give me strength:
 आळ्वाररु हेळुत्तारॆ- सर्वेश्वरनाद श्रीमन्नारायणनु दिव्यसुन्दरनागि दिव्यानन्दवन्नु तरुववनु. अवनु नन्न नालिगॆगॆ ऒडॆयनागि, अवन तिरुनामगळन्नु नन्न नालगॆयिन्द हेळिसुववनु. अवनु सर्वज्ञमूर्ति. सकलसद्गुणसम्पन्ननु. आद्दरिन्द अवनन्ने स्तुतिसुव स्वभाववन्नु नानु बॆळॆसिकॊण्डिद्देनॆ. इदरिन्द ननगॆ इहदल्लि ऒळ्ळॆयदे आगलि, कॆट्टद्दे आगलि; आ बळिक ननगॆ परमपद दॊरकलि, होगलि ननगॆ बरबहुदाद फलवन्नु नानु लॆक्किसुवुदिल्ल.
 
 भगवन्तनल्लि इन्थ नम्बिकॆ, निष्ठॆ, अनुष्ठानगळु मुख्यवॆन्दु आळ्वाररु नमगॆ मार्गदर्शन माडुत्तिद्दारॆ.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**नारणैऩै** = श्रीमन् नारायणऩाय्  
+**नाबदियै** = (ऎऩ्ऩुडैय) नावुक्कु प्रवर्त्तगऩाय्  
+**ञाऩम् पॆरुमाऩै** = अऱिविऱ्‌पॆयरियवऩाय्  
+**सीर् अणऩै** = नऱ्‌कुणङ्गळै पॊरुन्दियिरुक्कप्पॆऱ्‌ऱवऩाऩ सर्वेच्वरऩै  
+**वैगल् नलम् आग एत्तुम् तिऱम्** = ऎप्पोदुम् नऩ्ऱागत् तुदि सॆय्गैयागिऱ इन्द  
+**वलम् आग** = नऩ्मैदरुवदागिलुमागुग;  
+**माट्टामै ताऩ् आग** = नऩ्मै तरमाट्टादागिलुमागुग;  
+**कुलम् आग** = नऱ्‌कुलत्तैत् तरुवदागिलुमागुग;  
+**कुऱ्‌ऱम् ताऩ् आग** = कॆडुदलै युण्डाक्कुवदागिलुमागुग; (एत्तुवदै नाऩ् तविरमाट्टेऩ्)
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+श्रीमन्नारायणऩैत् तुदिसॆय्वदे तॊऴिलाग नाऩिरुप्पदु ऎऩक्कु नऩ्मैयैत् तरवल्लदु ऎऩ्ऱुम् नऱ्‌कुलत्तै विळैक्कवल्लदु ऎऩ्ऱुम् नाऩ् निऩैत्तिरुक्किऱेऩ्। इन्द ऎऩ्ऩिऩैविऩ्बडिये आगिलुमागुग, इदऱ्‌कु विबरीदमागक् कॆडुदलै विळैक्कवल्लदाऩालुमागुग इदिल् ऎऩक्कॊरु विवक्षैयिल्लै ऎम्बॆरुमाऩै एत्तुगैये ऎऩक्कु उत्तेच्यम् ऎऩ्गिऱार्। वलमाग –ऎम्बॆरुमाऩैत् तुदिप्पदाऩदु ऎऩ्ऩुडैय कॊळ्गैयिऩ्बडि सऩात्तैक् कॊडुप्पदागवुमाम्, माट्टामै ताऩाग –ऎम्बॆरुमाऩदु वैभवमऱियाद उङ्गळुडैय करुत्तिऩ्बडि तत्विबरीदमागवुमाम्। ऎप्पडियाऩालेऩक्कॆऩ्ऩ? नाऩॊरु पलऩै विरुम्बिऩवऩल्लेऩ्, स्वयम् पुरुषार्त्तमाग ऎम्बॆरुमाऩैत् तुदिप्पेऩ् नाऩ् ऎऩ्ऱवाऱु। “वलमाग –कुलमाग“ ऎऩ्ऱवऱ्‌ऱुक्कुच् चार्बाग “कुलन्दरुञ् जॆल्वन्दन्दिडुम्॥॥॥॥। वलन्दरुम् मऱ्‌ऱुम् तन्दिडुम्॥॥। नारायणावॆऩ्ऩुम् नामम्“ ऎऩ्ऱ तिरुमङ्गैयार् पासुरम् अनुसन्दिक्कत्तगुम्।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) was asked “You had mentioned earlier, *nenjaththu eNNinEn* and *dhidamAga vaiyEn madhisUdi thannOdu ayanai*. In this world, inimical people will celebrate and friendly people will be saddened when something terrible occurs. Will you have this firmness in you even when misfortune comes your way? ” He responds saying “whether joy comes or sorrow comes, there will be no shortcoming in the way I worship [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)” thus mercifully affirming his deep faith.
+
+Let us go through the pAsuram and its meanings:
+
+*valamAga mAttAmai thAnAga vaigal*  
+*kulamAga kuRRandhAnAga nalamAga*  
+*nAraNanai nApadhiyai gyAnapperumAnai*  
+*sIraNanai Eththum thiRam*
+
+****Word for Word Meanings****
+
+nAraNai – being lord of all  
+nApadhiyai – controller of my tongue  
+gyAnam perumAnai – being great in knowledge  
+sIr aNanai – supreme being who has all the auspicious qualities fitting well  
+vaigal nalamAga Eththum thiRam – this nature of praising him all the time  
+valam Aga – whether it gives good benefits  
+mAttAmai thAN Aga – or it does not give good benefits  
+kulam Aga – whether it leads to birth in good clan  
+kuRRam thAn Aga – or it leads to birth in bad clan  
+(I will not give up praising [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/))
+
+****vyAkyAnam****
+
+**nalamAga nAraNanai** – being the supreme lord of all in a great way. Even while he pervades all the souls and sustains them, emperumAn is such that their faults will not affect him. The opinion here is that praising such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) will not be the reason for any lowliness.
+
+**nApadhiyai** – the one who controls my tongue such that he made my tongue to look in his direction from the lowly matters in which it had got immersed earlier.
+
+The text is also *nampadhiyai* in which case the meaning will be that he is our lord to such an extent that even if all the other clusters of souls get together, they cannot equal us.
+
+**gyAnap perumAnai** – just as it is said “*yassarvagya: sarvavith*” (one who knows the basic nature and basic qualities of all entities) he is the repository of all knowledge. Just as [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) had said in periya thiruvandhAdhi 53 “*unnadiyArkku enseyvan enRE nI iruththi*” (you are constantly contemplating on what further you could do for your followers), he is great in terms of knowledge too.
+
+**sIraNanai** – he is the reservoir of all auspicious qualities.
+
+**Eththum thiRam** – the way in which he is praised. We can prefix the word *nalamAga* to this word and say “praising him well”.
+
+**valamAga** – whether the act of praising him gives good results or
+
+**mAttAmaidhAn Aga** – does not give good results.
+
+**kulamAga** – whether praising him leads to birth in a good clan or
+
+**kuRRandhAn Aga** – it leads to birth in a bad clan
+
+**vaigal** – whether this becomes a daily event or not. Since praising him constantly is what is acceptable to me and not the benefit out of it, I will never let go of the two firm resolves *en nenjaththu eNNinEn* and *dhidamAga vaiyEn*.
+
+**nAraNanai nApadhiyai gyAnapperumAnai sIraNanai Eththum thiRam** – The opinion here is that since [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is the supreme being who is praised, since he made my tongue to recite this prabandham (divine hymn), since he is omniscient in order to protect me, only good things will happen to me. It is pertinent here to recall the firmness of [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) when he said in [thiruvAimozhi 5-3-5](https://divyaprabandham.koyil.org/index.php/2017/06/thiruvaimozhi-5-3-5-kadiyan-kodiyan/) “*kadiyan kodiyan nediya mAl ulagam koNda adiyan aRivaru mEni mAyaththan Agilum kodiya ennenjam avanenRE kidakkum ellE* ” (even though emperumAn will be intent on completing his task, will not look back once the task is completed, has a superior nature even if he starts leaving after the task in such a way that it is difficult to reject him, has divine feet with which he brought all the worlds under his control, bewilders the beholders with his beauty in such a way that they cannot find out whether he is good or not, my cruel heart has totally surrendered to him).
+
+We will take up the 68^(th) pAsuram next.
 </details>
 </details>
 
@@ -3681,6 +9127,79 @@ do not go away from them:”
 आळ्वाररु हेळुत्तारॆ- जनरे, मनुष्यनु सर्वेश्वरनन्नु अनन्यभावदिन्द नम्बि, अवन नामगळन्नु सदा चिन्तिसुत्ता भजिसुत्ता उद्धारगॊळ्ळबेकॆम्बुदु सुलभवाद उपायवॆन्दु हेळलायितष्टॆ. कारणान्तरगळिन्द ऒन्दु वेळॆ अन्थ मनुष्यनु नामजपवन्नु मरॆतनॆन्नोण. अवनु भगवन्तनन्नुळिदु अन्यदैवगळन्नु उपासिसदॆ इद्दरॆ, अवनन्नू निजवाद भागवतनॆन्दे परिगणिसलागुवुदु. अवनन्नु यमभटरु कण्डाग, अवरू सह नम्रतॆयिन्द नडॆदुकॊळ्ळबेकॆन्दू, अवनिगॆ नमस्करिसबेकॆन्दू यमराजन कट्टाज्ञॆ. 
 
 इल्लि तक्क निदर्शनवागि अजामिळन कतॆयन्नु नॆनपिगॆ तन्दुकॊळ्ळबहुदु ऎनिसुत्तदॆ.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**नमऩुम्** = यमऩुम्  
+**तऩ् तूदुवरै** = तऩदु सेवगर्गळै  
+**कूवि** = अऴैत्तु  
+**सॆविक्कु** = (अवर्गळुडैय) कादिल् (ऎऩ्ऩ सॊऩ्ऩाऩॆऩ्ऱाल्)  
+**तिऱम्बॆल् मिऩ् कण्डीर्** = ‘(ओ सेवगर्गळे!) (इप्पोदु नाऩ् उङ्गळुक्कु इडुम् आणैयैत्) तवऱवेण्डा;  
+**तिरुवडि तऩ्** = सर्वेच्वरऩुडैय  
+**नामम्** = तिरुनामत्तै  
+**मऱन्दुम्** = मऱन्दॊऴिन्दालुम्  
+**पुऱम् तॊऴामान्दर्** = तेवदान्दर पजनम् पण्णाद मऩिसर्गळैक् (कण्डाल्)  
+**इऱैञ्जि** = वणङ्गि  
+**सादुवर् आय्बोदुमिऩ्गळ् ऎऩ्ऱाऩ्** = (कॊडुमै तविर्न्दु) सादुक्कळाय् वर्त्तिक्कळाय् वर्त्तिगक् कडवीर्गळ्’ ऎऩ्ऱु सॊऩ्ऩाऩ्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+श्रीविष्णु पुराणत्तिल् “स्वबुरुष मबिवीक्षय पासहस्तम् वददियम किल तस्य कर्णमूले –परिहर मदुसूदनप्रबन्नान् प्रबुरह मन्यन्रुणाम् न वैष्णवानाम्“ ऎऩ्गिऱ च्लोगत्तैत् तऴुवि इप्पासुरमरुळिच् चॆय्यप्पट्टदु। अन्द च्लोगत्तिऩ् करुत्तुम् इन्दप् पासुरत्तिऩ् करुत्तुम् ऒऩ्ऱेयॆऩ्ग। यमऩुडैय तूदर्गळ् पासङ्गळैक् कैयिऱ्‌कॊण्डु तङ्गळ् कडमैयैच् चॆलुत्तप् पुऱप्पडुम्बोदु यमऩ् अत्तूदर्गळै यऴैत्तु, रहस्यङ्गळ् सॊल्लुमाबोले कादोडे ऒरु वार्त्तै सॊऩ्ऩाऩ्, अह्दॆऩ्ऩॆऩ्ऩिल्, ‘ओ तूदर्गळे! नीङ्गळ् पागवदर्गळिडत्तिल् सिऱिदुम् अदिगारञ् जॆलुत्त वेण्डा, अवर्गळरुगिल् नीङ्गळ् सॆल्लवे कूडादु, ऒरुगाल् अवर्गळ् नेर्बट्टाल् वणङ्गि वलञ्जॆय्दु परमसात्विगर्गळाय् विलगुङ्गोळ्‘ ऎऩ्ऱाऩाम्। इदऩाल् पागवदर्गट्कु यमबयप्रसक्तिये यिल्लैयॆऩ्ऱदाम्। “अवऩ्दम रॆव्विऩैयरागिलुम् ऎङ्गोऩवऩ् तमरे यॆऩ्ऱॊऴिवदल्लाल् – नमऩ् तमरालारायप् पट्टऱियार्गण्डीर् अरवणैमेऱ्‌ पेरायऱ्‌ काट्पट्टार्बेर्“ ऎऩ्ऱार् पॊय्गैयाऴ्वार्, “कॆडुमिडरायवॆल्लाम् केसवा वॆऩ्ऩ नाळुङ्गॊडुविऩै सॆय्युङ् गूऱ्‌ऱिऩ्दमर्गळुङ्गुऱुग किल्लार्“ ऎऩ्ऱार् नम्माऴ्वार्। “मूवुलगुण्डुमिऴ्न्द मुदल्व! निऩ्ऩामङ्गऱ्‌ऱ, आवलिप्पुडैमैगण्डाय् – नावलिट्टुऴिदागिऩ्ऱोम् नमऩ्ऱमर् तलैगळ्मीदे“ ऎऩ्ऱार् तॊण्डरडिप्पॊडि याऴ्वार्। “ऎत्तियुऩ् सेवडि यॆण्णियिरुप्पारैप् पार्त्तिरुन्दङ्गु नमऩ्ऱमर् पऱ्‌ऱामल्, सोत्तम् नामञ्जुदुमॆऩ्ऱु तॊडामै नी, कात्तिबोय्क् कण्णबुरत्तुऱै यम्माऩे!“ ऎऩ्ऱार् तिरुमङ्गैयाऴ्वार्। यमऩ् तूदर्क्कुच् चॊल्लत् तॊडङ्गुम्बोदे “तिऱम्बेल्मिऩ् कण्डीर्” ऎऩ्गैयाले ऒरुगाल् अत्तूदर् ञाबगप् पिसगिऩाल् पागवदर्गळिडत्तिल् तम् अदिगारत्तैच् चॆलुत्तिऩाल् तऩक्कु महत्ताऩ अनर्त्तम् विळैन्दिडुमॆऩ्गिऱ अच्चमुळ्ळमै वॆळिप्पडुम्। कण्डीर् – मुऩ्ऩिलैयसै। तिरुवडिदऩ्ऩामम् मऱन्दुम् पुऱन्दॊऴा मान्दर् – ‘अडि‘ ऎऩ्ऱुम्। ‘अडिगळ्‘ ऎऩ्ऱुम् ‘तिरुवडि‘ ऎऩ्ऱुम् स्वामिक्कु वासगम्। सर्वस्वामियाऩ ऎम्बॆरुमाऩुडैय तिरुनामत्तै॥॥। ऎऩ्ऱबडि। “मऱन्दुम् पुऱन्दॊऴा मान्दर्“ ऎऩ्ऩुमिन्द श्रीसूक्तियिऩ् पोक्यत्तै आऴ्न्दु आनुबविक्कत्तक्कदु। ऎम्बॆरुमाऩुक्कु अडिमैप् पट्टिरुन्दालुम् इरुक्कलाम्। इल्लामऱ्‌पोऩालुम् पोगलाम्, तेवदान्दरङ्गळिडत्तिल् पऱ्‌ऱिल्लामैये मुक्कियम्, ऒरुत्ति तऩ् कणवऩिडत्तिल् अऩ्बुगॊळ्ळादिरुक्किऩु मिरुक्कलाम्, नाळडैविल् आनुगूल्य मेऱ्‌पडक्कूडुम्, वेऱु पुरुषऩिडत्तिल् अऩ्बुगॊण्डाल् अवत्यमागुमे, अदु पोलवॆऩ्ग। मुमुक्षुप्पडियिल् उगारार्त्तम् विवरिक्कुमिडत्तु “अन्यसेषत्वम् कऴिगैये प्रदानम्, तेवर्गळुक्कु सेषमाऩ पुरोडासत्तै नाय्क्किडुमाबोले ईच्वरसेषमाऩ आत्म वस्तुवै संसारिगळुक्कु सेषमाक्कुगै। पगवत् सेषत्वत्तिलुम् अन्य सेषत्वम् कऴिगैये प्रदानम्, ‘मऱन्दुम् पुऱ्‌तॊऴा मान्दर्‘ ऎऩ् कैयाले“ ऎऩ्ऱरुळिच् चॆय्द श्रीसूक्तिगळ् इङ्गुक् कुऱिक्कॊळ्ळत्तक्कऩ। “मान्दरै“ ऎऩ्ऱु सिलर् ओदुवर्गळेऩुम् अदु पाडमऩ्ऱु, वॆण्डळैयुम् पिऱऴुम्। सादुवर् – वडसॊल् “***“ कादोडे रहस्यमागक् कट्टळैयिडुवाऩेऩ्? नाडुनगरमुम् नऩ्गऱियप् पेरिरैच्चलिट्टु इङ्ङऩे कट्टळैयिडलागदो? ऎऩ्ऩिल्, आगादु राजमहिषियिडत्तिल् कामङ्गॊळ्ळादे“ ऎऩ्ऱु ऒरुवऩ् ऒरुवऩुक्कुक् कट्टळैयिड वेणुमाऩाल् इदु युक्तमाऩ वार्त्तैयेयागिलुम् इव्वार्त्तैयैप् पिऱर् सॆविप्पड सॊल्ललागादऩ्ऱो, अदुबोल् अन्द वार्त्तैयैत्ताऩ् पलरऱिय एऩ् सॊल्ललागादॆऩ्ऩिल्, केण्मिऩ्, “राजमहिषियिऩिडत्तिल् कामङ्गॊळ्ळादे“ ऎऩ्ऩुम् पोदु (“***“) ऎदिरॊळि राजमहिषिऩिडत्तिल् कामङ्गॊण्डदु वॆळिप्पडैयागुमे, अदु अरसऩुक्कु ऎट्टिऩाल् तलैबोमे।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+AzhwAr had said that worshipping of emperumAn and avoidance of other deities are acceptable even if they give troubles. To state the fact correctly, in SrIvishNu purANam, SlOkam 3-7-14 states clearly that connection with emperumAn alone will give all the benefits, during the course of a conversation between yama and his messenger. “*svapurusham abhivIkshya pASahastham vadhathi yama kila thasya karNa mUlE* I *parihara madhusUdhanapprapannAn prabhur ahamanyanruNAm na vaishNavAnAm*
+II” (yama (the dhEvathA for righteousness), looking at his messenger, who has a rope in his hand (with which to fetch souls),tells him
+“Messenger! Go away from those who have surrendered to madhusUdhana (emperumAn). I am the lord for others but not for vaishNavas”. This 68^(th) pAsuram is the translation and vyAkyAnam (commentary) for this SrIvishNu purANa SlOkam.
+
+Let us go through the pAsuram and its meanings:
+
+*thiRambEnmin kaNdIr thiruvadi than nAmam*  
+*maRandhum puRam thozhA mAndhar iRainjiyum*  
+*sAdhuvarAyppOmingal enRAn namanum than*  
+*thUdhuvaraik kUvich chevikku*
+
+****Word for Word Meanings****
+
+namanum – yama  
+than thUdhuvarai – his servitors  
+kUvi – calling  
+sevikku – (in their) ears  
+thiRambElmin kaNdIr – Do not miss (the order that I am going to issue you now)  
+thiruvadithan – sarvESvara’s (supreme being’s)  
+nAmam – divine names  
+maRandhum – even if they forget  
+puRam thozhA mAndhar – (if you see) people who do not worship other deities  
+iRainji – bowing (to them)  
+sAdhuvar Ay pOdhumingaL enRAn – he said to behave like an ascetic (avoiding any cruelty)
+
+****vyAkyAnam****
+
+**thiRambEnmin kaNdIr** – do not cross the words which I am going to tell you now. Since yama is giving his order (to his messengers) with such a preface, it is clear that this order (which he is about to give) is more important than all his other orders. The hint here is that yama will not mind if they go against some of his other orders, but they should not go against this. If yama gives a note in writing to bring the soul of a person to his messenger, the messenger can refuse to obey it if the person happens to be a SrIvaishNava.
+
+**thiruvadi than nAmam maRandhum puRam thozhA mAndhar** – AzhwAr is explaining clearly the meaning of the verse *madhusUdhana prapannAn* in SrI vishNu purANa SlOkam (seen in the introduction) without any fault of non-comprehension. AzhwAr explains the term which has been generally stated as “those who had surrendered to madhusUdhana” as “maRandhum puRam thozhA mAndhar” (followers of emperumAn, even if they forget the divine names of emperumAn, will not worship other deities), keeping in his divine mind the *svabhAvam* (the basic nature) of the person who surrenders. Once a person surrenders to emperumAn, it will not be a grave mistake if he forgets emperumAn completely. It is enough if (s)he does not worship other deities. This is similar to a lady not having affection for her husband. Since affection will gradually creep back in her, no loss occurs to her *pathnIthvam* (the quality of being a chaste wife). However, will she not lose her basic nature and become ineligible for being taken by her husband if she goes to another person? In the same way, even if they forget the divine names of emperumAn, his followers will remain as SrIvaishNavas if they do not worship other deities. yama’s messengers should be wary of them too is the meaning hinted here. *thiruvadi* –swAmy (lord).
+
+**mAndhar** – people. Even if they do not have any distinguishing qualities of followers of emperumAn and are like normal people, it is acceptable. The only guiding principle to be observed strictly is that they should not worship any other deity.
+
+**iRainjiyum sAduvarAyp pOdhumingaL enRAn** – this explains the term *parihara* in the SrI vishNu purANam SlOkam. Yama tells his messengers that it is not enough if you (messengers) say “We will not harm them”. You should discard the cruel form of *pASahastham* (having a rope in the hand to drag the soul away from its body), carry out *anjali* (salutation with cupped palms), bow to them and behave like an ascetic; *sAdhuvar* – ascetics.
+
+**namanum** – yama is famous as being impartial as brought by the SrIvishNu purANa SlOkam 3-7-15 “*ahamamaravarArchithEna dhAthrA sama ithi lOkahithAhithE niyuktha:*” (I have been ordered by the *paramapurusha* who is worshipped by the head of dhEvas, to carry out good deeds to and remove the bad deeds from the worlds since I am equal to all (without showing any distinction between the superior and the lowl y people)). It is that yama who told his messengers not to disturb SrIvaishNavas. It is only towards other people, for whom he is *prabhurahamanyanruNAm* (I am head for other people), that he behaves as equal and yama. Can the king who hands down justice to his citizens carry out similar role towards his queen? AzhwAr says that in the same manner, yama, who is famous for being impartial, says a few words which seemingly appear partial. poygai AzhwAr also mercifully said in his mudhal thiruvandhAdhi 55 “*avanthamar evvinaiyarAgilum engOn avan thamarE enRozhivadhallAl naman thamarAl ArAyappattaRiyAr kaNdIr aravaNai mEl pErAyarkku AtpattAr pEr*” (you would see that the followers of emperumAn, irrespective of the deeds that they carry out, will not be questioned by the messengers of yama as they have been told by their leader yama that they are followers of his lord (emperumAn)).
+
+**than thUdhuvarai** – this is translation for the world *svapurusham* in SrI vishNu purANam SlOkam. The opinion here is that these are his confidential servitors who have the capability to reject many of his messages.
+
+**kUvi** – Calling them out aloud to show the importance of the task on hand. This word explains the meaning of *abhivIkshya vadhathi* in the SrIvishNu purANam SlOkam.
+
+**sevikku** – meaning for the word *karNa mUlE* (within the ears). If a person tells another person aloud ”don’t desire the Queen” and if this message reaches the King’s ears, the person who said this would get beheaded first. In the same way, even if yama has to tell something to his confidential messenger, considering the importance of the message, fearing the result that this would have if the secretive message gets leaked, with pounding heart, yama tells his messenger into his ears.
+
+We will take up the 69^(th) pAsuram next.
 </details>
 </details>
 
@@ -3743,6 +9262,71 @@ If one considers, the meaning of all the Vedas is only his praise:
 
 आळ्वाररु हेळुत्तारॆ- भगवन्नामवॆम्बुदु नालगॆगॆ ऎष्टु सिहियो अष्टॆ इम्पु किविगॆ. भूलोकक्के अदु आधारवादद्दु. वेदगळल्लि हेळिरुव आ परिपूर्णवस्तुवन्ने कवियागि नानु नन्न कण्णॆदुरल्ले इट्टुकॊण्डु आनन्दिसुत्तेनॆ.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**सॆविक्कु इऩ्बम् आवदुवुम्** = कर्णामिरुदमायिरुप्पदुम्  
+**सॆम् कण्माल् नामम्** = पुण्डरीगाक्षऩाऩ ऎम्बॆरुमाऩुडैय तिरुनाममे;  
+**पुविक्कु** = पूमियिलुळ्ळ रॆल्लार्क्कुम्  
+**पुवियुम् अदुवे** = (निऴल्बॆऱ ऒदुङ्गुवदऱ्‌कु) इडमावदुम् अत्तिरुनाममे;  
+**कविक्कु निऱैबॊरुळ् आय्निऩ्ऱाऩे** = पासुरत्तिऱ्‌कु निऱैन्द पॊरुळायिरुक्कुमॆम् पॆरुमाऩै  
+**नेर्बट्टेऩ्** = तॆय्वादीऩमाग अडैयप्पॆऱ्‌ऱेऩ्;  
+**पार्क्किल्** = आराय्न्दु पार्त्ताल्  
+**मऱै पॊरुळुम् अत्तऩैये ताऩ्** = वेदङ्गळिल् तेर्न्द पॊरुळुम् अव्वळवे।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+ऎम्बॆरुमाऩुडैय तिरुनामम् यमवच्यदैयैत् तविर्क्कुमॆऩ्ऱदु कीऴ्बाट्टिल्, अदऩाल् तिरुनामत्तिऩ् पावनत्वम् (तूय्मै) सॊल्लप्पट्टदायिऱ्‌ऱु, अप्पडि पावनमायिरुप्पदोडु मिगवुम् पोक्यमुमा यिरुक्कुमॆऩ्गिऱदु इप्पाट्टिल्। १।“तोळाद मामणियैत् तॊण्डर्क्किऩियाऩैक्, केळाच्चॆविगळ् सॆवियल्ला केट्टामे“ ऎऩ्ऱुम्, २। “अच्युद॥।च्रुणु“ ऎऩ्ऱुञ् जॊल्लुगिऱबडिये ऎम्बॆरुमाऩुडैय तिरुक्कुण सेष्टिदङ्गळैयुम् अवऱ्‌ऱुक्कु वासगमाऩ तिरुनामङ्गळैयुम् केट्पदे कादुक्कु इऩ्बम् ऎऩ्बदु मुदलडि। पुविक्कुम् पुलि अदुवे कण्डीर् –इप्पूलोगत्तिलुळ्ळार् अऩैवरुम् संसारदाबन्दीर निऴलुक्कॊदुङ्गि वाऴवेण्डुमिडम् अन्द पगवन्नाममे ऎऩ्गै। “पू:“ ऎऩ्ऩुम् वडसॊल्लो “पूमि:” ऎऩ्ऩुम् वडसॊल्लो पुवियॆऩत् तिरिन्ददु। अदु इलक्कणैयाल्, पूमियिलुळ्ळारैक् कुऱित्तदु पुविक्कुम् ऎऩ्ऱविडत्तु। अदऱ्‌कुमेलुळ्ळ पुवियॆऩ्ऩुञ्जॊल् स्तानमॆऩ्ऩुम् पॊरुळदु। “सॆविक्किऩ्बमावदुवुञ् जॆङ्गण्माल् नामम्“ ऎऩ्ऱु नीर् तिरुनामत्तिऩ्। पोक्यदैयिल् ईडुबडुम्बडियाग ऎङ्ङऩे पॆऱ्‌ऱीर्? ऎऩ्ऱु केट्पार्क्कुप् पिऩ्ऩडिगळाल् विडैयळिक्किऱार् पोलुम्। कविक्कु निऱैबॊरुळाय् निऩ्ऱाऩै नेर्बट्टेऩ् – ऎम्बॆरुमाऩै नाऩ् यात्रुच्चिगमागक् किट्टप्पॆऱ्‌ऱेऩ् ऎऩ्गै। नाऩाग ऒरु क्रुषिबण्णि पगवत्विषयत्तिल् ईडुबट्टेऩल्लेऩ्। विदिवसमाग नेर्न्ददु ऎऩ्ऱवाऱु। पार्क्किल् मऱैबॊरुळुम् अत्तऩैये ताऩ् – ऎऩक्कु यात्रुच्चिगमाग नेर्बट्टदॆऩ्बदु इरुक्कट्टुम्, उण्मैयिल् वेदान्द रहस्यप् पॊरुळै आरायुमिडत्तु मुऩ्ऩडिगळिऱ्‌ सॊऩ्ऩ अर्त्तमे सगल वेदसारप् पॊरुळायिरुक्कुम् ऎऩ्ऱबडि। कविक्कु निऱैबॊरुळाय् निऩ्ऱाऩै – ऎम्बॆरुमाऩुक्कु उरिय विसेषणङ्ग ळॆल्लावऱ्‌ऱिऩुम् इव्विसेषणम् मिगच् चिऱन्ददागुम्। ऎम्बॆरुमाऩैत् तविर्त्तु मऱ्‌ऱैयोरैच् कविबाड निऩैत्ताल् सॊऱ्‌कळैयुम् पॊरुळ्गळैयुम् तिरुडित् तिरुडिक् कविबाड वेण्डुम्। अङ्ङऩऩ्ऱिक्के ऎम्बॆरुमाऩ् कविक्कु निऱैन्द पॊरुळायिरुप्पऩ्, * एऱ्‌कुम् पॆरुम्बुगऴ् वाऩवरीसऩागैयाले। “अन्यत्र॥॥त्वात्“ ऎऩ्ऱ श्रीरङ्ग राजस्तवसूक्ति इङ्गु स्मरिक्कत्तगुम्। ईऱ्‌ऱडियिल् “मऱैप्पॊरुळुम्“ ऎऩप् पगरवॊऱ्‌ऱु वरवेण्डुम् इडत्तु वराददु मुऩ्ऩडिक्कुच्चेर।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says that *bhagavath vishayam* (matter relating to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)) not only has the greatness to avoid any agony to yama. It is also sweet to hear, it is the refuge for earth (people living on earth), complete subject matter for poets (to compose poems) and the meaning of vEdhas (sacred texts).
+
+Let us go through the pAsuram and its meanings:
+
+*sevikkinabamAvadhum sengaNmAl nAmam*  
+*puvikkum puviyadhuvE kaNdIr kavikku*  
+*niRaiporuLAy ninRAnai nErppattEn paRkkil*  
+*maRaipporuLum aththanaiyE kAN*
+
+****Word for Word Meanings****
+
+sevikku inbamAvadhuvum – being sweet to the ears  
+sem kaN mAl nAmam – the divine name of *puNdarIkAkshan* (one with lotus like eyes)  
+puvikku – for all the persons on earth  
+puviyum adhuvE – it is only the divine name which is the place (for providing shade, so that people can take rest under it)  
+kavikku niRai poruLAy ninRAnai – [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is the subject matter for poets  
+nErppattEn – by chance I attained  
+pArkkil – if one were to analyse  
+maRai poruLum aththanaiyE thAn – it is the essence of vEdhas (sacred texts)
+
+****vyAkyAnam****
+
+**sevikkinbamAvadhuvum sengaNmAl nAmam** – the *um* in this word (sevikkinbamAdhuv*um*) refers to the agony undergone by yama in the previous pAsuram. It is not only that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)’s divine name removes our being under the control of yama. The divine name of the lotus eyed emperumAn is also very sweet to the ears. It will immerse the person who hears it in the flood of nectar.
+
+**mAl** – one who is affectionate towards his followers; supreme being; *sem kaN* indicates both meanings.
+
+**puvikkum puviyadhuvE kaNdIr** – Is it that his divine name is sweet only for me? For all the people on this earth, isn’t that divine name the refuge? Has it not been said in the vEdhas “*ArthA vishaNNA: SithilAScha bhIthA: ghOrEshu cha vyAdhishu varththamAnA:* I *sankIrthya nArAyaNa SabdhamAthram vimuktha dhukkA: sukinO bhavanthi* II” (if those who have been troubled by the *thApathrayam* (ills brought on by self, ills brought on by nature and ills brought on by past deeds), if those who fear whether they will be troubled by them and those who are inflicted with terrible diseases, hear the word *nArAyaNa* they will be liberated from their troubles and will be in bliss)?
+
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) explained the greatness of the divine name so far. Now he explains the greatness of the one who has the name.
+
+**kavikku niRai poruLAy ninRAnai** – when one has to praise others, since their faults are more, one has to fill up their faults with non-existent abundance in qualities**.** [kUraththAzhwAn](http://acharyas.koyil.org/index.php/kuraththazhwan/) (one of the primary disciples of [bhagavadh SrI rAmAnuja](http://acharyas.koyil.org/index.php/emperumanar/)) has mercifully said in SrIsthavam 3 “*anyadhIyAn guNAn anyathra thvasathO’dhirOpya paNithi:*” (praise is defined as taking the good qualities of one person, thrusting them on another person who doesn’t have them and singing about the second person). On the other hand, with [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), the situation is that however much one has sung his praises, his *svarUpa rUpa guNa vibhUthi* (basic nature, divine form, auspicious qualities and wealth) are so much that what has been sung will be very little and what remains to be sung, so huge. Thus he is apt to be called as complete in all respect. Has it not been said in jithanthE sthOthram 1-7 “*vachasAm vAchyamuththamam*” (supreme being is beyond words)!
+
+**nErppattEn** – I attained him by chance, without any efforts from me. In other words, I attained him due to his causeless mercy. It is emperumAn’s causeless mercy which is spoken about as *vidhi* in [thiruvAimozhi 5-1-1](https://divyaprabandham.koyil.org/index.php/2017/05/thiruvaimozhi-5-1-1-kaiyar-chakkaraththu/) “*vidhivAykkinRu kAppArAr*” (who can prevent when [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)’s mercy takes effect ) and in [sthOthra rathnam 51](https://divyaprabandham.koyil.org/index.php/2017/02/sthothra-rathnam-51/) “*vidhinirmitham Ethadhanvayam*” (this connection came about due to *vidhi* (destiny))
+
+**pArkkil** – I did not remain complacent because I obtained it due to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)’s grace. Just as one examines a gemstone, I too analysed and what I found is that …
+
+**maRaipporuLum aththanaiyEdhAn** – the deep-rooted meaning of vEdhAntham is also the same. I realised that when I tripped, what I got to lay my hands on was indeed an invaluable carbuncle.
+
+We will move on to the 70^(th) pAsuram next.
+</details>
 </details>
 
 ## ७० तानॊरुवनाहित्तरणि यिडन्दॆडुत्तु
@@ -3798,6 +9382,90 @@ and brought up the earth goddess on his tusk:
 मत्तॊन्दु वामन-त्रिविक्रमावतारद विषय- बलिचक्रवर्तियु मूरुलोकगळिगू ऒडॆयनागतक्क सामर्थ्यवन्नु पडॆदुकॊळ्ळुवुदक्कागि ऒन्दागुतलॊन्दु यागवन्नु नडॆसुत्तिद्दाग, देवादिदेवतॆगळु अञ्जि भगवन्तनल्लि मॊरॆयिडलु, स्वामियु पुट्ट ब्राह्मण वटुवागि अवतरिसि, बलिचक्रवर्तिय बळिगॆ होगि, अवनन्नु याचिसि, मूरु हॆज्जॆगळ नॆलवन्नु पडॆदुकॊण्डनु. आ कूडले अवनु त्रिविक्रमनागि बॆळॆदु, तन्न ऒन्दु हॆज्जॆयन्नु भूमण्डलवन्नॆल्ला हरडि, अदन्नळॆदु, तन्न वशमाडिकॊण्डनु. मत्तॊन्दु हॆज्जॆयन्नु मेलण लोकगळल्लि हरडि, अवुगळन्नॆल्ला ऒन्दे हॆज्जॆयिन्द अळॆदुकॊण्डनु. मूरनॆय हॆज्जॆगॆ ऎडॆये इल्लवादाग, अदन्नु बलिचक्रवर्तिय तलॆय मेलिट्टु अवनन्नुद्धरिसिदनु. 
 
 आळ्वाररु हेळुत्तारॆ- भगवन्तन हिरिमॆयॆष्टॆम्बुदन्नु नानॊब्बने कण्डुकॊण्डिद्देनॆन्दल्ल. अदु पुरातन कालदिन्दलू सुप्रसिद्धवादद्दु. ऎरडुबारि कळॆदुहोद भूमियन्नु स्वामियु हेगॆ उद्धरिसिदनॆम्ब विषय ऎल्लरू बल्लरु.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**ताऩ् ऒरुवऩ् आगि** = (विष्णुवागिय) ताऩ् ऒप्पऱ्‌ऱ सर्वेच्वरऩायिरुन्दु  
+**सॆऩ्ऱु** = (महाबलियिऩिडत्तिल् यासगऩाय्च्) चॆऩ्ऱु  
+**आङ्गु** = अन्द मावलियिऩ् याग पूमियिले  
+**इरु निलत्तै** = विसालमाऩ इन्निलत्तै  
+**अडिप्पडुत्त** = तिरुवडियिऩळवाग आक्किक् टिगाण्ड (अळन्दु कॊण्ड)  
+**सेय्** = सिऱुबिळ्ळैयाऩवऩ्  
+**एऩ् ऒरुवऩ् आय्** = विलक्षण वराह रूबियाय्  
+**तरणि** = पूमियै  
+**इडन्दु अडुत्तु** = (अण्डबित्तियिल् निऩ्ऱुम्) ऒट्टुविडुवित्तॆडुत्तु  
+**ऎयिऱ्‌ऱिल्** = (तऩदु) कोरैप् पल्लिऩ्मीदु  
+**ताङ्गियदु** = तरित्तमैयै  
+**याऩ् ऒरुवऩ्** = नाऩॊरुवऩ् मात्तिरम्  
+**इऩ्ऱा** = इऩ्ऱाग  
+**अऱिगिऩ्ऱेऩ् अल्लेऩ्** = अऱिगिऱेऩिल्लै। (नॆडुनाळागवे अऩैवरुमऱिवर्)
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+ऎम्बॆरुमाऩ् वामनमूर्त्तियागि मावलिबक्कलिऱ्‌ सॆऩ्ऱु मूवडियिरन्दुबॆऱ्‌ऱु मूवुलगळन्ददुम्, पिरळयप् पॆरु वॆळ्ळत्तिल् मूऴ्गि अण्डबित्तियिल् ऒट्टिक्किडन्द पूमियै महावराह मूर्त्तियागि उत्तरित्तुम् आगिय इप्पडिप्पट्ट पॆरुमैगळ् सर्वलोग प्रसित्तमॆऩ्गिऱार्। “ताऩॊरुवऩागि“ ऎऩ्बदै मेल् मूऩ्ऱामडियोडु कूट्टियुरैक्क। ‘ताऩॊरुवऩागि इरुनिलत्तैच् चॆऩ्ऱाङ्गडिप्पडुत्त सेय् एऩॊरुवऩाय्त् तरणि इडन्दॆडुत्तु ऎयिऱ्‌ऱिल् ताङ्गियदुम् याऩॊरुवऩ् इऩ्ऱावऱिगिऩ्ऱेऩल्लेऩ्‘ ऎऩ इयैयुम्। ‘याऩॊरुव ऩऱिगिऩ्ऱेऩल्लेऩ्‘ ऎऩ्गैयाले उलग मॆल्लामऱियुम् ऎऩ्बदुम्, ‘इऩ्ऱा वऱिगिऩ्ऱेऩल्लेऩ्‘ ऎऩ्गैयाले इदु पुरादनम् ऎऩ्बदुम् वॆळियाम्।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) was asked “You said that this is the substance of vEdhas. How did you find it?” AzhwAr responds saying “I am the one who did not know this till today. Knowledgeable persons knew this all along”.
+
+Let us go through the pAsuram and its meanings:
+
+*thAn oruvanAgith tharaNi idandheduththu*  
+*EnoruvanAy eyiRRil thAngiyadhum yAn oruvan*  
+*inRAvaRiginREn allEn iru nilaththaich*  
+*chenRAngu adippaduththa sEy*
+
+****Word for Word Meanings****
+
+thAn oruvan Agi – being uniquely beautiful  
+senRu – going (to mahAbali as a mendicant)  
+Angu – in that yAgasAlai (place where ritual is conducted)  
+iru nilaththai – expansive earth  
+adippaduththa – one who measured  
+sEy – the child  
+En oruvan Ay – as the distinguished form of varAha (wild boar)
+
+(Immersing in the deluge)  
+dharaNi – earth  
+idandhu eduththu – digging out (from the walls of universe)  
+eyiRRil – on his tusks  
+thAngiyadhu – way sustained  
+yAn oruvan – only I  
+inRA – until now  
+aRiginREn allEn – am not knowing  
+(many people knew this for a long time)
+
+****vyAkyAnam****
+
+**thAn oruvanAgi** – being the lord of all, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) reaches a unique state. For a great person, unique state is to be at the outermost limit of qualities such as *sauSeelyam* (simple), *saulabhyam* (easy to approach) and *vAthsalyam* (having motherly love). That is the state of vAmana (incarnation of vAmana). [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) too said in [thiruvAimozhi 1-10-1](https://divyaprabandham.koyil.org/index.php/2015/10/thiruvaimozhi-1-10-1-poruma-nilpadai/) “*oru mANikkuRaLAgi*” (being a unique dwarf)
+
+**oruvanAgi** – it appears that *oruvan* and *vAmana* are synonyms. A great entity stood in a lowly manner. One who grants everyone’s wish, stood like a mendicant, asking for alms. Without expecting anything, he stroked everyone with his divine foot. Isn’t this the limit for *sauSeelyam, saulabhyam, vAthsalyam* etc! Isn’t this entity termed as *oruvan*! Due to the interest in this meaning and due to the fact that *En oruvanAgi* has been separately dealt with, this term *thAnoruvanAgi* can be better combined with the last line *irunilaththaich chenRAngu adippaduththa sEy* to get a complete meaning.
+
+**Angu senRu** – while [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) could have completed the task through his *sankalpam* (divine vow), he went to the place where mahAbali was, by transforming himself, because mahAbali had the quality of magnanimity.
+
+**iru nilaththai adippaduththa sEy** – measuring the expansive earth in such a way that it came under his foot. Just as it is said “*Eka: prAseesarathpAdhamEka: prAchikshaLanmudhA* I *aparOpyadharan mUrdhnA kO’dhikas thEshu gaNyathAm* II” (one stretched his leg; one washed it joyfully; one bore that water on his head. Ponder on who among these three is the greatest), he is the child of whom it could be said that he is without any equal.
+
+**dharaNi idandheduththu** – digging out the earth with his tusk when earth was sticking to the walls of the universe at the time of deluge.
+
+**En oruvanAy eyiRRil thAngiyadhum** – with a unique form of boar; despite being a great entity, since he incarnated as a boar without any pride, his qualities of *sauSeelyam, saulabhyam, vAthsalyam* were manifested splendrously. [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) calls him as *En oruvanAy* (unique boar). It could also be construed that AzhwAr is calling him as *En oruvanAy* since he is a huge boar both in terms of form and beauty.
+
+**eyiRRil thAngiyadhum** – he bore earth in one corner of his tusk.
+
+**yAn oruvan inRA aRigillEn allEn** – I who am without equal in my ignorance, did not know this till now. *inRA* – until today. But did this matter come to light only after I knew it now? The opinion is that many have known this already.
+
+**yAn oruvan inRA aRiginRen** – Did I come to know of this matter only today?
+
+**allEn** – No; for a long time, many have known it.
+
+We will take up the 71^(st) pAsuram next.
 </details>
 </details>
 
@@ -3857,6 +9525,112 @@ and will not be loved by others:
 
 इल्लि आळ्वाररु जनकोटिगॆ नॆनपुमाडलिरुवुदू अदन्ने.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**सिऱियऩ्** = (श्रीगिरुष्णऩॆऩ्गिऱ) सिऱु पिळ्ळैयाय्क् कॊण्डु  
+**अणियऩ्** = सुलबऩायुम्  
+**मिग पॆरियऩ्** = (अन्निलैयिलेये) मिगवुम् पॆरियवऩाय्क्कॊण्डु  
+**सेयऩ्** = ऎट्टादवऩायुम् (इव्विरण्डु पडिगळुक्कुम् उदारणमाग)  
+**आयऩ् आय् निऩ्ऱ** = इडैप्पिळ्ळैयाय्प् पिऱन्द सिऱुमैयैयुडैयऩायुम्  
+**तुवरै कोऩ् आय् निऩ्ऱ** = त्वारगाबुरिक्कुत् तलैवऩाय् निऩ्ऱ पॆरु मेऩ्मैयै युडैयवऩायु मिगुन्द  
+**मायऩ्** = ऎम्बॆरुमाऩ्  
+**अऩ्ऱु** = (पारदयुत्तम् नडन्द) अक्कालत्तिल्  
+**ओदिय** = (तिरुत्तेर्त्तट्टिल् अर्जुनऩैक् कुऱित्तु) अरुळिच्चॆय्द  
+**वाक्कु अदऩै** = (सरमच्लोगमागिय) अन्दत् तिरु वाक्कै  
+**कल्लार्** = अदिगरिक्कप् पॆऱादवर्गळ्  
+**मॆय् ञाऩम् इल्** = तत्तुववुणर्च्चि यऱ्‌ऱ  
+**एदिलर् आम्** = पगवत् विरोदिगळावर्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+कण्णबिराऩ् अर्जुनऩै वियाजमागक्कॊण्डु अरुळिच्चॆय्द पगवत्कीदैयिल् सारमाऩ सरमच्लोगम् इङ्गु ‘तुवरैक्कोऩाय् निऩ्ऱमायऩ् अऩ्ऱोदिय वाक्कु‘ ऎऩ्बदऩाल् कुऱिक्कप्पडुगिऱदु। अदऩ् पॊरुळै यऱियप्पॆऱादवर्गळ् तत्तुवञाऩम् पॆऱार्गळ्, तत्तुवञाऩम् पॆऱ्‌ऱवर्गळे ऎम्बॆरुमाऩुक्कुप् पगैवरावर् ऎऩ्गिऱदु। पारदयुत्तत्तु मुदऩाट्पोरिल् “उऱ्‌ऱारैयॆल्लाम्“ ऎऩ्ऱॆण्णि, सवदर्मत्तिल् अदर्मबुत्तियाल् पोर्बुरियेऩॆऩ्ऱु काण्डीवम् कैनॆगिऴत् तेर्त्तट्टिऩ् मीदेदिगैत्तु निऩ्ऱ अर्जुनऩुक्कु श्रीगिरुष्णऩ् तत्वोबदेसञ् जॆय्दु अवऩदु कलक्कत्तैप्पोक्क उबदेसित्तदादलाल् कीदै सिऱन्ददु। अदिल् मुदलिले अर्जुनऩुक्कु सेहात्मविवेगत्तैप् पोदित्तु अदऩ् मूलमाग कर्मयोगम् पुरुषोत्तमवित्यै अवदार रहस्य्ज्ञाऩम् मुदलियवऱ्‌ऱै उबदेसिक्क, अर्जुनऩ् अन्द ऎम्बॆरुमाऩ् उबदेसित्त उबाय विसेषङ्गळैक्कट्टु अवै सॆयऱ्‌करियऩवॆऩ्ऱुम् स्वरूब विरोदिगळॆऩ्ऱुम् वुयायाङ्गळीलुम् मेबट्ट  पिरबत्तियुबायत्तै युबदेसिप्पत्तु “***” (नी ऎऩ्ऩैये सरणमागप् पऱ्‌ऱिऩाल् नाऩ् उऩ्ऩै   ऎल्लाप्  पाबङ्गळिऩिऩ्ऱुम् विडुविप्पेऩ्, कलङ्गवेण्डा) ऎऩ्ऱु अवऩदु कलक्कत्तैप् पोक्किऩदु सरमच्लोगत्तिऩालॆऩ्ग। १। “अऱिविऩाऱ्‌ कुऱैविल्ला अगल्ञालत्तवरऱिय, नॆऱियॆल्ला मॆडुत्तुरैत्त निऱैञाऩत् तॊरुमूर्त्ति ऎऩ्गिऱबडिये सर्वेजऩाऩ सर्वेच्वरऩ् तऩदु तिरुवाक्किऩिऩ्ऱु उलगत्तार् नऱ्‌कदिबॆऱवेणुमॆऩ्ऱ करुत्तोडु उबनिषत्तुक्कळिऩ् सारमाग वॆळियिट्टदादलिऩ् तात्तुव ञाऩत्तिऱ्‌कु इदुवे सिऱन्द सादऩमाग। इदऩै सिऱन्द सादऩमागुम्। इदऩैयऱियादवर्गळ् ‘मॆय्ञ्ञाऩमिल् ऎदिरलाम्‘  ऎऩ्ऩ तट्टिल्लै। इप्पाट्टिल् सेयऩ् ऎऩ्बदु मिगप्पॆरियऩ् ऎऩ्बदोडु अन्वयिक्कुम्, अणियऩ् पत्तु सिऱियऩ् ऎऩ्बदोडु अन्वयिक्कुम्, अणियऩ् ऎऩ्बदु सिरियऩ् ऎऩ्बदोडु अन्वयिक्कुम्। ऎम्बॆरुमाऩ् ऎळियऩायु मिरुप्पऩ् अरियऩायु मिरुप्पऩ् ऎऩ्ऱवाऱु। ‘एदलर्‘ ऎऩ्ऱालुम् ‘एदिलर्‘ ऎऩ्ऱालुम् पगैवर्, एदु इलर् – यादॊरु सम्बन्दमुमिल्लादवर् ऎऩ्गै। आगवे पगैवरैक् कुऱिक्कुम्। पगवत्कीदैयिल् (१६-१९) “***“ ऎऩ्ऱ च्लोगत्तिल् ‘त्विषद‘ ऎऩ्ऱु अप्पॆरुमाऩ्ऱऩे सॊऩ्ऩदैत् तिरुवुळ्ळम्बऱ्‌ऱि इङ्गु ‘ऎदिलराम्‘ ऎऩ्ऱऩरॆऩ्ऩलाम्।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+It is not that we do not know that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) protected us during the time of worldly deluge. [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) feels sad not only for this but also for the fact that we do not know till date the charama SlOka (ultimate verse) that emperumAn gave us when he tried to lift us from the deluge of samsAram (materialistic realm).
+
+Let us go through the pAsuram and its meanings:
+
+*sEyan aNiyan siRiyan migapperiyan*  
+*Ayan thuvaraikkOnAy ninRa mAyan anRu*  
+*Odhiya vAkkadhanaik kallAr*  
+*EdhilarAm mey gyAnamil*
+
+****Word for Word Meanings****
+
+sEyan – being at a far away distance  
+migap periyan – being huge  
+siRiyan – incarnating in lowly forms (lower than samsAris)  
+aNiyan – being very easy to approach  
+Ayan – being born in the clan of herdsmen  
+thuvarai kOnAy ninRa – having the greatness of being the head of dhwArakApuri (dhwArka, in present day Gujarat State)  
+mAyan – [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)  
+anRu – during that time (when mahAbhAratha war was fought)  
+Odhiya – mercifully said (on the seat of his chariot, to arjuna)  
+vAkku adhanai – that divine word (of charama SlOkam)  
+ulagaththil – in this world  
+kallAr – not having learnt  
+mey gyAnam il – without having the inclination for true knowledge  
+Edhilar Am – are inimical towards emperumAn
+
+****vyAkyAnam****
+
+**sEyan** – [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is at such a far away distance that brahmA, rudhra et al would not know about him. Did not brahmA say in SrI vishNu purANam 1-9-55 “*yanna dhEvO na munayO na chAham na cha Sankara:* I *jAnanthi paramESasya thath vishNO: paramam padham* II” (dhEvas (celestial entities), munis (sages), I (brahmA), rudhra do not know the superior nature of that paramESvara (supreme being) vishNu) and in mahAbhAratham mOksha parvam “*na sa Sakyas thvayA dhrashtum mayAnyair vApi saththama* I *sarvEshAm sAkshibhUthO’sau na grAhya kEnachith kvachith* II” (Oh child, rudhra! That emperumAn is not capable of being seen by you, me or anyone else. Even though he sees everyone, he cannot be seen by anyone at any time)! emperumAn himself has said in varAha purANam “*adhyApi mAm na jAnanthi rudhrEndhrAs sapithAmahA:*” (rudhra and indhra, along with brahmA, do not know me even today) and in [SrI bhagavath gIthA 7.25](http://githa.koyil.org/index.php/7-25/) “*nAham prakASa: sarvasya*” (I do not manifest to anyone)! This same meaning has been brought out by SrI vishNu dharmam SlOkam “*na yasya rUpam na balaprabhAvau na cha svabhAva: paramasya pumsa:* I *vigyAyathE SarvapithAmahAdhyais tham vAsudhEvam praNamAmyachinthyam* II” (I bow down to that supreme being vAsudhEva whose divine form, greatness of strength and qualities are not known by brahmA, rudhra et al). bahvrucha Sruthi also said “*na thE vishnO jAyamANO na jAthO dhEva mahimna: paramanthamApa*” (Oh vishNu! No one who has been born earlier or is going to be born in future, knows the outer limit of your greatness).
+
+What is the reason for not being known?
+
+**migapperiyan** – one who has humongous form, nature, qualities, wealth etc. He is so huge that vEdhas, which had set out to measure him, returned without completing the task as mentioned in thaiththirIya upanishath “*yathO vAchO nivarthanthE aprApya manasA saha*” (whichever words with mind returned without attaining supreme being…)
+
+**aNiyan** – he will be close at hand for those who have just a little bit of desire to see him.
+
+**sEyan – aNiyan** – he is very far away from people such as dhuryOdhana and those who attempt on their own to see him. He is close at hand for people such as yaSOdhA and those who look up to him. Hasn’t nammAzhwAr mercifully said in his [thiruvAimozhi 1-3-4](https://divyaprabandham.koyil.org/index.php/2015/06/thiruvaimozhi-1-3-4-yarumor-nilaimaiyan/) “*yArumOr nilaimaiyan ena aRivariya emperumAn yArumOr nilaimaiyan ena aRivu eLiya emperumAn*” (for those who attempt on their own, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is difficult to be estimated; for those who attain him through his grace, he is simple to be estimated)!
+
+How is he so close at hand for the favourable ones?
+
+**siRiyan** – since he is born below the levels of his followers, due to his desire, he manifests himself as a very simple entity.
+
+**sEyan aNiyan siRiyan migapperiyan** – [ALavandhAr](http://acharyas.koyil.org/index.php/alavandhar/), one of the preceptors in the lineage of our AchArya gurupamparai, combined these four divine names in this SlOka from sthOthra rathnam “*namO namO vAngmanasAdhi bhUmayE namO namO vAngmanasaika bhUmayE* I *namO namO’nantha mahAvibhUthayE namO namO’nantha dhayaika sindhavE*
+II”(salutations to you, who are difficult to attain for the words and minds of those who attempt to attain you on their own; salutations to you who are easy to attain for the words and minds of those who see you due to your grace; salutations to you who are having unlimited, huge wealth; salutations to you who are like an ocean of mercy). Since mercy is the reason for his incarnation as vAmana (dwarf), ALavandhAr is calling [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as *anantha dhayaika sindhavE* .
+
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) gives an example for emperumAn’s quality of easy approachability..
+
+**Ayan** – herdsman who cannot distinguish between his right hand and left hand (he is such ignorant)
+
+**thuvaraikkOnAy ninRa mAyan** – leaving aside his role as head of both vibhUthis (material and spiritual realms), he stood as the head of dhwArakA.
+
+**mAyan** – one with amazing activities. Apart from being easily approachable by favourable entities, he earned the ill-fame of “hiding in dhwArakA from the lowly jarAsandha after losing to him” only because he wanted to help his favourable person bhIma to kill jarAsandha.
+
+periyavAchchAn piLLai, one of the commentators for this prabandham said that *Ayan thuvaraikkOnAy ninRa mAyan* is the explanation for the terms *aNiyan siRiyan* while another commentator, appiLLai considered the term *Ayan* as the explanation for *aNiyan siRiyan*and the words *thuvaraikkOnAy ninRa mAyan*as the explanation for the words *sEyan periyan*. As an example for these two, he says that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) had the simplicity of being born in the clan of herdsmen and, having the greatness of being the controller of dhwArakA, he took multitudinous forms in order to dance with ten thousand women, thus exhibiting his amazing activity.
+
+**mAyan anRu Odhiya vAkkadhanaik kallAr** – those who did not learn the true words which krishNa recited at the beginning of mahAbhAratha war. Those who did not learn through their AchAryan (teacher) the charama SlOkam (ultimate hymn) as said in [SrI bhagavath gIthA 18-66](http://githa.koyil.org/index.php/18-66/) “*sarva dharmAn parithyajya mAmEkam SaraNam vraja* I *aham thvA sarva pApEbhyO mOkshayishyAmi mA sucha:* II” (giving up all righteous activities along with their traces, attain me (who is having qualities such as easily approachable etc) as the means. I (who am having qualities of knowledge and power) will liberate you from all hurdles. Do not grieve).
+
+**aNiyan siRiyan Odhiya vAkku** – [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) explains the qualities of easy to approach etc, as mentioned in the term *mAm*.
+
+**sEyan periyAn Odhiya vAkku** – AzhwAr explains the qualities of knowledge, power etc as mentioned in the term *aham*.
+
+**thuvarikkOn** – this explains that he is the swAmy (lord).
+
+**mAyan** – without distinguishing between his qualities of *saulabhyam* etc and his qualities of *gyAna, Sakthi* etc.
+
+**kallAr ulagaththil** – is it that only one or two persons in this world do not know *charama SlOkam*? [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says that most of the people do not know the meanings of *charama SlOkam*.
+
+What is the reason for not learning this?
+
+**mey gyAnam il** – the reason for not learning this is the absence of true knowledge about *thathva (knowledge about sentient, insentient and ISvara entities), hitha (knowledge about the means to attain emperumAn), and purushArtha* (knowledge about the goal to be enjoyed after attaining emperumAn’s divine feet). What is the reason for not having this knowledge?
+
+**EdhilarAm** – being haters of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+*Edhilar* – enemies. As mentioned by emperumAn himself in [SrI bhagavath gIthA 16.19](http://githa.koyil.org/index.php/16-19/) “*thAnaham dhvishatha: krUrAn samsArEshu narAdhamAn* I *kshipAmyajasram aSubhAn AsurishvEva yOnishu* II ” (I push those who hate me, who are cruel and the lowliest among men into *samsAram*, and there too, in the clan of demons) and in “*AgyAchchEdhI mama dhvEshi*” (one who crosses my order is one who hates me), emperumAn considers in his cool mind that these people are his haters. As mentioned in SrI rAmAyaNam yudhdha kANdam 106-6 “*SathrO: prakyAtha vIryasya*” he makes them declare that *he (*emperumAn*) is their enemy*.
+
+We will take up the 72^(nd) pAsuram next.
+</details>
 </details>
 
 ## ७२ इल्लऱ मिल्लेल्
@@ -3913,6 +9687,109 @@ Who can say this is not right?
 आळ्वाररु हेळुत्तारॆ- गृहस्थ धर्मदल्लि आ धर्मक्कॆ विदितवाद कर्मगळन्नु मनुष्यनु माडलेबेकु, दिट. आदरॆ, अवुगळ पूर्णानुभववन्नुपडॆदुकॊळ्ळदॆये, कर्मवन्नु त्यजिसुव सन्यासवन्नुस्वीकरिसुवुदु सरियल्ल ऎम्ब मातन्नु कट्टळॆ ऎन्नलागदु. मत, नीति, नियम – इवुगळन्नु धर्मवॆन्नबेकाद्दे इल्ल ऎम्ब मातू ऒप्पतक्कद्दल्ल. अदु कट्टळॆयू अल्ल. यारिगॆ यावुदु हितवो, तरवो, अदन्नु अवरु अनुसरिसलु स्वतन्त्ररु. आद्दरिन्दले, ऎल्ला धर्मगळिगिन्तलू आश्रमगळिगिन्तलू अत्युत्तम धर्मवॆन्दरॆ “नारायण’ ऎम्ब नामजपवे. नाल्कुवेदगळ पूर्णज्ञानवू, घोरतपस्सिन पूर्णफलवू अदरिन्दले लभिसुवुदु. इदन्नु अल्लगळॆयुववरू इल्ल. 
 
 बल्लवर मातिनल्लि ई पाशुरद अर्थ कॆळकण्डन्तॆ आगुत्तदॆ- “गृहस्थधर्मवन्नु कर्मयोगवॆन्दु शास्त्रगळु प्रमाणिसिवॆयॆन्दु हेळुव मातू, सन्यासधर्मवन्नु हागॆये ज्ञानयोगवॆन्दु शास्त्रप्रमाणवॆन्दु हेळुव मातू, अवुगळल्लद धर्मवु ऎन्दरॆ भक्तियोगवु शास्त्रप्रमाणवॆन्दु हेळुव मातू – प्रमाणवे अल्ल, उत्तम धर्मवागिरुव भगवन्नामसङ्कीर्तनॆ मुन्तादवू, नाल्कु वेदगळल्लि विवरिसिरुव महत्कर्मगळू – ऎल्लवू, श्रीमन्नारायणन अनुग्रहदिन्दले आदवु. ई तिळिवळिकॆयन्नु अल्लवॆन्नुववरु यारु?
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**इल्लऱम् ऎऩ्ऩुम् सॊल्लुम्** = (मुक्तिमार्क्कम् तॆरियामल् संसारत्तिल् उऴल्गिऩ्ऱ आत्माक्कळुक्कु) क्रुहस्त तर्ममाग सास्त्रजित्तमाऩ कर्मयोगम् तञ्जमॆऩ्ऱु सॊल्लुगिऱ पिरमाणङ्गळुम्  
+**सॊल् अल्ल** = पिरमाणमल्ल;  
+**इल्लेल्** = अङ्ङऩऩ्ऱिक्के,  
+**तुऱवऱम् ऎऩ्ऩुम् सॊल्लुम्** = ज्ञानयोगम् तञ्जमॆऩ्ऱु सॊल्लुगिऱ पिरमाणङ्गळुम्  
+**सॊल् अल्ल** = पिरमाणमल्ल;  
+**इल्लेल्** = अङ्ङऩुमऩ्ऱिक्के  
+**अल्लऩ अऱम् ऎऩ्ऩुम् सॊल्** = (पक्तियोगम् तेसवासम् तिरुनाम सङ्गीर्त्तऩम् मुदलाऩ) मऱ्‌ऱ उबायङ्गळ् तञ्जमॆऩ्ऱु सॊल्लुगिऱ पिरमाणङ्गळुम्  
+**सॊल् अल्ल** = पिरमाणमल्ल;  
+**नल् अळम् आवऩवुम्** = नल्ल तरुमङ्गळागिय तिरुनाम सङ्गीर्त्तनादिगळुम्  
+**नाल् वेदम् मा तवमुम्** = नाऩ्गु वेदङ्गळिलुम् पिरदिबादिक्कप्पट्ट पॆरिय करुमङ्गळुमॆल्लाम्  
+**नारणऩे आवदु** = श्रीमन्नारायणऩुडैय अनुक्रहत्ताले पयऩळिप्पऩ वागिऩ्ऱऩ;  
+**ईदु** = इव्वुण्मैयै  
+**अऩ्ऱु ऎऩ्बार् अदु** = मऱुप्पारुण्डो? (इव्वुण्मै अऩैरालुम् अङ्गीगरिक्कत्तक्कदु।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+इप्पाट्टिऩ् अन्वयक्रमम् सिऱिदु वरुत्तप्पडुत्तुम्, नऩ्गु ऊऩ्ऱि अन्वयित्तुप् पॊरुळुणर्ग। इप्पाट्टिऩ् पॆरियवाच्चाऩ् पिळ्ळै वियाक्कियाऩत्तिऱ्‌कु अरुम्बदवुरै यिट्टारॊरुवर् “इप्पाट्टुक्कुत् तॆरियादु, पदन्दोऱुम् तॆरिन्दाल् कण्डुगॊळ्वदु“ ऎऩ्ऱु कैयॊऴिन्दार् अवर्दाम् मदियिऩ् परिच्रमम् सहियादवर् पोलुम्। ‘इल्लऱम् ऎऩ्ऩुम् सॊल्लुम् सॊल् अल्ल। इल्लेल् तुऱवऱम् ऎऩ्ऩुम् सॊल्लुम् सॊल् अल्ल, इल्लेल् अल्लऩ अऱम् ऎऩ्ऩुम् सॊल्लुम् सॊल् अल्ल‘ ऎऩ्ऱु इङ्ङऩे मूऩ्ऱु वाक्यार्त्तमाग मुऩ्ऩडिगळै अन्वयित्तुक्कॊळ्ग। ‘अल्लऩ्वुम्‘ ऎऩ्ऱविडत्तुळ्ळ उम्मै इरण्डामडियिऩ् मुदलिलुळ्ळ ‘सॊल्‘ ऎऩ्ऱ सॊल्लोडु कूट्टिक्कॊळ्ळप्पट्टदु। कर्मयोगम्, ज्ञानयोगम्, पक्तियोगम् ऒऩ्ऱुम् तञ्जमल्ल ऎऩ्बऩ मुऩ्ऩडिगळ्। ऎन्द योगमुम् ऎम्बॆरुमाऩडियागवे पयऩ् तरुवऩवादलाल् साक्षात्ताग अवऩैये उबायमागक् कॊळ्ळुदल् सिऱक्कुम् ऎऩ्बऩ पिऩ्ऩडिगळ्। इल्लऱम् ऎऩ्ऩुम् सॊल्लुम् सॊल् अल्ल –क्रुहस्तऩायिरुन्दुगॊण्डु अनुष्टिक्कवुरिय तरुमङ्गळागिय यज्ञदानदब, प्रप्रुदिगळाऩ कर्मयोगम् इङ्गु इल्लऱ मॆऩप्पडुगिऱदु। “स्र्वदर्मान् परित्यजय“ इत्यादि सरमच्लोगादिगारिक्कुक् कर्मयोग विदायगङ्गळाऩ सास्त्रङ्गळ् तञ्जमल्ल ऎऩ्गै। इल्लेल् तुऱवऱम् ऎऩ्ऩुञ् जॊल्लुम् सॊल्लल्ल – ‘तुऱवऱम्‘ ऎऩ्ऱु सन्न्यासत्तैच् चॊल्वदु प्रसित्तम्, कीदैयिल् सन्न्यास सप्तत्ताल् ज्ञानयोगत्तै व्यवहरिप्पदु काण्ग। (ऐन्दावदु अत्यायत्तिल् ऒऩ्ऱु, इरण्डु, आऱु मुदलिय च्लोगङ्गळिऱ्‌ काणलाम्) कर्मत्तैविड पऱ्‌ऱ वेण्डियदाऩ ञाऩयोगम् सन्न्यासमॆऩ्ऱुम् तऱवऱमॆऩ्ऱुम् पॆयर् पॆऱ्‌ऱदागुम्। “ज्ञाना॥।योगिन:“ ऎऩ्ऱदुणर्ग। सरमच्लोगदिगारिक्कु इन्द ज्ञानयोग विदायग सास्त्रङ्गळुम् तञ्जमल्ल ऎऩ्गै। अल्लऩ अऱम् ऎऩ्ऩुम् सॊल्लुम् सॊल् अल्ल – कीऴ्च्चॊऩ्ऩ कर्मयोग ज्ञानयोगङ्गळैयॊऴिन्द पक्तियोगमुम्, अवदाररहस्यज्ञानम् पुरुषोत्तम वित्यै तेसवासम् तिरुनामसङ्गीर्त्तनम् तिरुविळक्कॆरिक्कै तिरुमालैयॆडुक्कै मुदलाऩ (उबायबुत्तियोडु सॆय्युम) वैयुम् इङ्गु ‘अल्लऩ अऱम्‘ ऎऩ्ऱदऩाल् कॊळ्ळत्तक्कऩ। आग इवै यॊऩ्ऱुम् तञ्जमल्ल ऎऩ्गैयाले ऎम्बॆरुमाऩैये उबायमाग वरिप्पदागिऱ प्रबत्ति  योगमे तञ्जमॆऩ्ऩुमिडम् पॆऱप्पट्टदागुम्। ‘न तर्म ॥॥प्रबत्ये’  ऎन्द आळवन्दार् स्तोत्रसूक्ति इदऱ्‌कुच् चार्बाग इङ्गु अनुसन्देयम्। पिऩ्ऩगट्कुच् चार्बाग  ‘स्वगै॥॥मदम्’  ऎऩ्गिऱ (वरदराजस्तवम् - ९३) आऴ्वाऩ् श्रीसूक्ति अनुन्देयम्। ऎन्द योगत्तैप् पऱ्‌ऱिऩालुम् मुडिविल् अन्नदन्द योगङ्गळिऩाल् तिरुवुऱ्‌ऱमुवक्कुम् ऎम्बॆरुमाऩे पलऩ् पॆऱुविक्कवल्लवऩ् आदलाल् अवऩदु तिरुवरुळैये तञ्जमागक् कॊळ्ळुदल् एऱ्‌कुमॆऩ्ऱवाऱु। ईदु अऩ्ऱु ऎऩ्बारार्? – इव्वर्त्तम् सगल सास्त्रङ्गळिलुम् पॊदिन्दु किडक्कैयाले इदु सर्वसम्मदमागवऱ्‌ऱु ऎऩ्गै।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+samsAris told AzhwAr “What purpose is served by despising others saying – *mAyan anROdhiya vAkkadhanaik kallAdhAr ulagaththil EdhilarAm*? Since you have learnt the teaching of emperumAn, why do you not say the meaning yourself?” AzhwAr gives the meaning of charama SlOkam in this pAsuram. Just as krishNa charama SlOkam is for mahAbhAratham, SrI rAma charama SlOkam for SrI rAmAyaNam, “mEmporuL” [pAsuram (38)](https://divyaprabandham.koyil.org/index.php/2016/12/thirumalai-38-part-3/) for thirumAlai dhivya prabandham, this pAsuram is the most important pAsuram for this thiruvandhAdhi.
+
+Let us go through the pAsuram and its meanings:
+
+*illaRam illEl thuRavaRam illennum*  
+*sollaRam allanavum sollalla nallaRam*  
+*Avanavum nAl vEdha mAththavaum nAraNanE*  
+*Avadhu anRu enbArAr*
+
+****Word for Word Meanings****
+
+(for the souls who are roaming around, without knowing the means for attaining mOksham)
+
+illaRam il ennum sollum – those authentic souces which say that karma yOgam (path of carrying out of deeds), which is the rule for gruhastham (way of life for married people) and which is accepted by SAsthras, is the means \[for attaining mOksham\]  
+sol alla – not authentic  
+illEl – even if it is not (means)  
+thuRavaRam il ennum sollum – the authentic sources which say that gyAna yOgam (path of knowledge) is the means  
+sol alla – not authentic  
+illEl – even otherwise  
+allana aRam il ennum sollum – authentic souces which say that others (bhakthi yOgam (path of devotion), dhESavAsam (residing in a divine abode), thirunAma sangIrthanam (reciting divine names of emperumAn) etc) are the means  
+sol alla – not authentic  
+nal aRam Avanavum – gyAnam, bhakthi etc which are righteous paths  
+nAl vEdha mA thavamum – karmayOgam which has been spoken of in the four vEdhas  
+nAraNanE Avadhu – give results due to the grace of SrIman nArAyaNa  
+Idhu – this truth  
+anRu enbAr Ar – who is there who will say that this is not correct?
+
+****vyAkyAnam****
+
+**illaRam illennum sollum sollalla** – those sayings which state that karmayOgam (path of carrying out deeds mentioned in SAsthras) is the means \[to attain emperumAn\] are not authentic. Will *illaRam* (life of householder) refer to karmayOgam? AzhwAr equates this way because only gruhasthan (one who is in a familial life) has control over dhAnam (donating alms), thapam (carrying out rituals) etc which are part of karma yOgam.
+
+**illennum** – Just as it is mentioned in the vAkyam “*upAyE gruha rakshithrO: Sabdha: SaraNam ithyayam varththathE*” (the word SaraNam is used in the context of upAyam (means), gruha (house), rakshaka (protection)),the words SaraNam and gruha are synonyms. *il* which refers to gruha thus refers to SaraNam, which is the means.
+
+**illaRam illennum sollum sollalla** – [SrI bhagavath gIthA 3-20](http://githa.koyil.org/index.php/3-20/) says “*karmaNaiva hi samsidhdhim AsthithA janakAdhaya:*” (people like janaka et al attained mOksham through karma yOgam only); same SlOkam “*asakthOhayAcharan karma paramApnOthi pUrusha:*” (the sentient entity who observes karmayOgam without any attachment, attains his superior AthmA). [SrI bhagavath gIthA 18-46](http://githa.koyil.org/index.php/18-46/) SlOkam “*yatha: pravruththi bhUthAnAm yEna sarvaidham thatham* I *svakarmaNA thamabhyarchya sidhdhim vindhathi mAnava:* II” (sentient entity, by carrying out karma, worships and attains me, from whom he is able to engage in activities such as creation, by whom he is pervaded and exists). All these texts which say that karmayOgam is the means for attaining mOksham are not authentic.
+
+**illEl** – if karmayOgam is not the means
+
+**thuRavaRam il ennum sollum sollalla** – the sayings which mention that gyAna yOgam (path of knowledge) is the means are not authentic. Will *thuRavaRam* (life of ascetic) refer to gyAnayOgam? Since *thuRavaRam* has to be undertaken after giving up illaRam (the life of householder), we can say that *thuRavaRam* refers to gyAnayOgam. In several SlOkas in SrI bhagavath gIthA, it has been established that gyAnayOgam is *sanyAsam* or *karma sanyAsam*.
+
+**thuRavaRam il ennum sollum sollalla** – Texts such as SrI bhagavath gIthA 4-37 which says that gyAna yOgam is the means for attaining mOksham “*yathaidhAmsi samidhdhO’gnir bhasmAth kuruthE’rjuna* I *gyAnAgni sarvakarmANi bhasmAth kuruthE thathA* II” (Oh arjuna! Just as fire which is glowing well burns out the firewood, in the same way the fire of gyAnayOgam will burn out all the karmas) are not authentic.
+
+**allana aRam il ennum sollum sollalla** – other righteous acts seen as means for mOksham are also not authentic. Which are the other righteous acts which are said to be means for mOksham? (a) SrI bhagavath gIthA 11-54 “*bhakthyA thvananyayA Sakya ahamEvamvidhO’rjuna* I *gyAthum dhrashtum cha thaththvEna pravEshtum cha paranthapa* II” (I can be known of, seen and attained only through bhakthi which is fully focussed on me) says that bhakthi yOgam is a means for attaining him. (b) The vEdha vAkyam “*dhESOyam sarvakAmadhuk:*” (this divine abode will grant all desires, including mOksham) says that living in a divine abode will grant mOksham. (c) vishNu sahasranAma SlOkam “*kim japan muchyathE janthu:*” (by worshipping whom, jIvan attains mOksham) says that reciting divine names is the means for attaining mOksham. (d) SrI bhagavath gIthA SlOkam 4-9 “*janma karma cha mE dhivya mEvam yO vEththi thathvatha:* I *thyakthvA dhEham punar janma naithi mAmEthi sO’rjuna* II” (Oh arjuna! One who knows my *aprAkrutha* birth (birth which does not take place due to karma) and my activities as they are, will not attain another birth once he gives up his body. He will attain me) says that knowing the secret of emperumAn’s incarnations is the means to mOksham. (e) SrI bhagavath gIthA SlOkam 15-19 “*yO mAmEvamasammUdO jAnAthi purushOththamam* I *sa sarvavith bhajathi mAm sarva bhAvEna bhAratha* II” (one who, without bewilderment, knows that I am *purushOththama* (the supreme being), knows all the means; he attains me through all means) says that *purushOththama vidhyai*(knowing that emperumAn is the supreme being) is also a means of attaning mOksham. These are referred to as *allana aRam* here.
+
+While these have been referred to as means for attaining mOksham by emperumAn himself in SrI bhagavath gIthA and by various rishis in ithihAsa (epics) and purANas (ancient narrations which appear new), can AzhwAr say that these are not authentic for consideration of mOksham? Since bhagavAn himself has said in SrI bhagavath gIthA 18-66 “*sarvadharmAn parithyajya*” (giving up all the paths that I have shown as means for attaining mOksham), it could be said that way. In truth, that karma, gyAna and bhkthi yOgas can be said to be means is only for the sake of saying. They cannot be taken as primary. Only that which gives results (on its own) can be taken as means. karma, gyAna and bhakthi yOgams, which are evanescent and which are insentient, cannot grant results on their own. Only emperumAn, who is pleased with them, grants the results. Hence it is nArAyaNa who is primary for granting mOksha. For this reason, AzhwAr’s assertion that *illaRam, thuRavaRam, allana aRam* are not the means, is the essence of vEdhAnthams.
+
+What is the reason for your (referring to AzhwAr) saying that karma, gyAna, bhakthi yOgam etc are not the means?
+
+**nallaRamAvnavum** – *aRam* refers to deeds. *nallaRam* refers to deeds which are carried out without any expectation in the results. In other words, karma, gyAna and bhakthi yOgams, which are exclusive for brAhmaNa, kshathriya and vaiSya menfolk are *aRam*. *nAma sangIrththanam* (reciting divine names of emperumAn) etc which can be sung by thraivarNikas (the first three classes of people) without any distinction, along with the fourth varNa people and women are called as *nallaRam.* The advantage of *nAma sangIrththanam* etc which are referred more by ithihAsa and purANa over karma, gyAna, bhakthi yOgams which are referred more by vEdhas is that they are applicable to all.
+
+**nAlvEdhamAththavamum** – karmayOgam which is spoken of extensively in the *pUrvabhAga* (earlier parts) of the four vEdhas (rig, yajur, sAma and atharvaNa). This is also applicable to gyAna and bhakthi yOgas which are spoken of in the vEdhAnthams (latter parts of vEdhas). Alternatively, *nAlvEdhamAththavam* would refer to gruhastha and sanyAsa dharmas (paths of righteousness) which are accepted by vEdhas. *nallaRamAvanavum* would refer to *allana aRam* (bhakthi yOgam, thirunAma sangIrththanam etc) and *nAlvEdhamAththavamum* would refer to *illaRam* and *thuRavaRam*. Both meanings are acceptable. periyavAchchAn piLLai considered in his divine mind that *thuRavaRam* refers to gyAna yOgam and bhakthi yOgam while appiLLai included bhakthi yOgam in *allana aRam*.
+
+**nArAyanEyAvadhu** – all these give results due to nArAyaNa. Hence, *illaRam, thuRavaRam* and *allana aRam* will not be means. Only nArAyaNa who is the refuge for the cluster of nArAs (souls) is the means. When he is the means, there is no need for their support.
+
+**nallaRamAvanavum nAlvEdha mAththavamum nArAyanEyAvadhu** – “*sarvE vEdhAs sarvavEdhyA: saSAsthrA: sarvE yagyAs sarva ijyAScha krishNa:* I *vidhu: krishNam brAhmaNAs thaththvathO yE thEshAm rAjan sarvayagyAs samApthA:* II” (Oh King! All vEdhas, SAsthras, materials which are known (through them), all rituals, the dhEvas who are worshipped in those rituals are all only krishNa. For those brAhmaNAs who know krishNa truly, all rituals are completed).
+
+**Idhu anRu enbAr Ar** – Who can refute this meaning? Has this not been felt by experts in vEdhas along with experts in bhagavath vishayam without any distinction? Has it not been said in mahAbhAratham vana parvam 71-123 “*yE cha vEdhavidhO viprA yE chAdhyAthmavidhO janA:* I *thE vidhanthi mahAthmAnam krishNam dharmam sanAthanam* II” (brAhmaNas who know vEdhas and elders who know the basic nature of souls know that krishNa is the age-old dharma (righteousness))!
+
+**Idhu anRu enbAr Ar** – there are many authentic sources to claim that *paramapurusha* (supreme being) is the means for mOksham. Some of these are: “*nArAyaNam – pArAyaNam*”, “*mumukshurvai SaraNam aham prapadhyE*”, “*lOkAnAm thvam parOdharma*” (SrI rAmAyaNam yudhdha kANdam120-15), “*rAmO vigravAn dharma*”( SrI rAmAyaNam AraNya kANdam 37-13), “*krishNam dharmam sanAthanam*” (mahAbhAratham vanaparvam 71-123), “*pAvanas sarvalOkAnAm thvamEva*” (SrI rAmAyaNam uththara kANdam 82-9), “*pavithrANAm hi gOvindha: pavithram paramuchyathE* I *puNyAnAmapi puNyO’sau mangaLAnAncha mangaLam* II” (mahAbhAratham vanaparvam 88-27, among the pious entities, gOvindha is the most pious; among the virtuous, he is the most virtuous and among the auspicious, he is the most auspicious). “*mAmEkam SaraNam vraja*” (SrI bhagavath gIthA 18-66), “*thamEva SaraNam gachcha*”, “*thamEva chAdhyam purusham prapadhya* ”, “*SaraNam mAm prapdhyasva*”. AzhwArs too have sung several pAsurams conveying the same meaning “*aRandhAnAyth thirivAy*”, “*nAgaNaimisai nambirAn charaNE SaraN namakku*”, “*neRivAsal thAnEyAy ninRAnai*”, “*nArAyaNanE namakkE paRai tharuvAn*”, “*kaLaigaN nIyE*”. Is there anyone who will deny this great meaning?
+
+How is this pAsuram expounding charamaSlOkam?
+
+*illaRamallEl thuRavaRam illenum sollaRamallanavum sollalla* – sarvadharmAn paridhyajya (leaving aside all dharmams completely)
+
+*nAraNan* – mAm as well as aham (me, I)
+
+*nAraNanE­* – Ekam (the long syllable *E* in naraNanE refers to exclusivity, viz. alone, or *Ekam*)
+
+*nallaRamAvanavum nAlvEdha mAththavamum* – (with the meaning that getting rid of pApas (sins) is due to nArAyaNa) sarvapApEbhyO mOkshayishyAmi (I will relieve you from all sins)
+
+*IdhanRu enbAr Ar **–*** mA sucha: (do not grieve)
+
+We will move on to the 73^(rd) pAsuram next.
 </details>
 </details>
 
@@ -3972,6 +9849,99 @@ could not find the god’s feet or head:
 
 ऎडॆबिडद भगवन्नाम जपवू, पूर्णशरणागतियू परमपदक्कॆ अति सुलभवाद मार्गवॆन्दु भगवन्तने हेळिकॊट्टिद्दानॆ. मिक्कॆल्ल रीतिय योगगळागलि, वेदपठनवागलि, महातपस्सागलि अदक्कॆ ऎणॆयागुवुदिल्ल.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**अऩैत्तु उलगुम्** = ऎल्ला वुलगङ्गळैयुम्  
+**उण्डु उमिऴ्न्द** = (पिरळयत्तिल्) उण्बदुम् (पिऱगु) उमिऴ्वदुम् सॆय्दवऩुम्  
+**पेर् आऴियाऩ् तऩ्** = पॆरुमै तङ्गिय तिरुवाऴियाऴ्वाऩैत् तिरुक्कैयिलुयैवऩुमाऩ ऎम्बॆरुमाऩुडैय  
+**पॆरुमैयै** = महिमैयै  
+**अऱिवार् आरे** = अऱियक् कूडियवर् यार्? (ऒरुवरुमिल्लै)  
+**अवऩ् वैत्त** = अप्पॆरुमाऩ् (मुऩ्बे) सादित्तु वैत्त  
+**पण्डैत् ताऩत्तिऩ् पदि** = परमबदमार्क्क मॆऩ्ऩत् तगुन्द सरमच्लोगत्तै  
+**कार् सॆऱिन्द कण्डत्ताऩ्** = नीलगण्डऩाऩ सिवऩुम्  
+**ऎण् कण्णाऩ्** = नाऩ् मुगऩुम्  
+**काणाऩ्** = अऱियमाट्टार्गळ्। (अवर्गळे अऱियमाट्टादबोदु मऱ्‌ऱबेर्गळ् अऱियमाट्टार्गळॆऩ्बदु सॊल्ल वेणुमो?)
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+ऎम्बॆरुमाऩुडैय पॆरुमैयै परमसिवऩ् पिरमऩ् मुदलाऩ पॆरुन्दगैयाळर्गळे अऱियादबोदु मऱ्‌ऱैयोर् अऱिगैक्कु ऎऩ्ऩ प्रसक्तियॆऩ्गिऱार्। अऩैत्तुलगुमुण्डुमिऴ्न्द रोऴियाऩुडैय पॆरुमैयावदु यादॆऩिल्? ‘अवऩ् उबायमागुमिडत्तु वेऱॊरु उबायत्तैयुम् ऎदिर्बारामल् ताऩे पूर्णोबायमा यिरुन्दुगॊण्डु कारियम् तलैक् कट्टवल्लवऩागुम् पॆरुमै‘ ऎऩ्ऱु पट्टर् अरुळिच्चॆय्वराम्। पेक्षऩायिरुन्दऩऩागैयाले अऩ्ऩवऩुडैय पॆरुमैयॆऩ्ऱदु निरबेक्षोबायत्वमे यागुमॆऩ्ग। सामान्यर् नामुञ् जिल उबायानुष्टानम् सॆय्दालऩ्ऱिक् कारियमागादु ऎऩ्ऱिरुप्पर्गळे यऩ्ऱि, नम् कारियत्तैत् तऩ् कारियमाग निऩैत्तुच् चॆय्बवऩ् अवऩे ऎऩ्ऱु उऱुदि कॊळ्वार् आरुमिल्लै यॆऩ्ऱवाऱु। इव्वर्त्तत्तैये पिऩ्ऩडिगळिल् विसेषव्यक्तिगळिल् एऱिट्टुक् काट्टुगिऱार्। सिवऩ् विषत्तैयु मुट्कॊळ्ळुम्बडियाऩ पॆरुमै वाय्न्दवऩॆऩ्ऱालुम् पेराऴियाऩ्ऱऩ् पॆरुमैयै यऱिवाऩो? नाऩ्मुगऩ् ऎट्टुक्कण्गळ् पडैत्तवऩायिऩुम् पेराऴियाऩ्ऱऩ् पॆरुमैयै यऱिवाऩो? अवऩ् वैत्त पण्डैत्ताऩत्तिऩ् पदि काणाऩ् –पदियॆऩ्ऱसॊल् वडमॊऴियिल् (“पन्दा:)“ ऎऩ्ऱु रूबम् पॆऱुगिऱ) सप्तत्तिऩ् विगारमागुम्। मार्क्कम् ऎऩ्ऱु पॊरुळ्। ‘अवऩ् वैत्त‘ ऎऩ्ऱ अडैमॊऴि पदियिल् अन्वयिक्कुम्। पण्डैत्ताऩमावदु नित्यविबूदि। कण्णबिराऩ् उबदेसित्तरुळिऩ सरमच्लोगत्तिऩ्बडि सर्वदर्म परित्याग पूर्वगमाग अवऩैये उबायमागप् पऱ्‌ऱिऩवर्गट्के परमबदम् सुलबमादलाल् अन्द सरमच्लोगत्तैप् परमबदत्तिऱ्‌कु मार्क्कमागत् तिरुवुळ्ळम् पऱ्‌ऱुगिऱार्। सिवऩुम् पिरमऩुम् सरम च्लोगत्तैयऱियार्गळ् ऎऩ्ऱदऱ्‌कुक् करुत्तु यादॆऩिल्, पुऱम् पुण्डाऩवऱ्‌ऱै विट्टु अवऩैये तञ्जमागप् पऱ्‌ऱुगैक् कुट्लाऩ स्वरूबवुण्मैयै उणरार्गळ् ऎऩ्बदाम्।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+In the previous pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) mercifully mentioned the meaning of charama SlOkam. When asked as to what is the benefit for those who are deeply engaged with that, he says in this pAsuram the prAypya vaibhavam (distinctions of the goal – [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)). He says that even brahmA, rudhra et al do not know the greatness of emperumAn and the greatness of his position.
+
+Alternatively, it can be said that AzhwAr is saying that it is not that only the samsAris do not know the distinguishing features of charama SlOkam. Even knowledgeable entities such as brahmA, rudhra et al do not know the greatness of charama SlOkam. [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/), one of the commentators for this prabandham would say that [bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/) (parASara bhattar, son of [SrI kUraththAzhwAn](http://acharyas.koyil.org/index.php/kuraththazhwan/)) would give the meanings of both previous pAsuram, which are very difficult to know, and this pAsuram with the quotation”*bhattar aruLichcheyya nAn kEttEn*” enRu [(nam)piLLai](http://acharyas.koyil.org/index.php/nampillai/) aruLichcheyvar” ((nam)piLLai would mercifully say that bhattar would mercifully state the meanings of these pAsurams).
+
+Let us go through the pAsuram and its meanings:
+
+*ArE aRivAr anaiththulagum undhumizhndha*  
+*pErAzhiyAn than perumaiyai kAr seRindha*  
+*kaNdaththAn eNkaNNAn kANAn avan vaiththa*  
+*paNdaiththAnaththin padhi*
+
+****Word for Word Meanings****
+
+anaiththu ulagum – all the worlds  
+uNdu umizhndha – swallowing (during deluge) and spitting out (later)  
+pEr AzhiyAn than – [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who resembles a huge ocean  
+perumaiyai – greatness  
+aRivAr ArE – who will now (estimating it)? (There is none)  
+avan vaiththa – what that emperumAn had (earlier) kept  
+paNdaiththAnaththin padhi – charama SlOkam which is the age-old means  
+kAr seRindha kaNdaththAn – Siva with bluish coloured throat  
+eNkaNNAn – nAnmugan (brahmA) \[with eight eyes\]  
+kANAn – do not know
+
+****vyAkyAnam****
+
+**ArE aRivAr anaiththulagum uNdumizhndha pErAzhiyAn than perumaiyai** – who will know the greatness of the one \[[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\], who is like a great ocean which is referred to as in SrI rAmAyaNam yudhdha kANdam 19-31 “*apramEyO mahOdhadhi:*” (the ocean whose greatness cannot be measured), who keeps all the worlds in his stomach during deluge so that they are not injured, and who lets them out later?
+
+**pEr AzhiyAn** – one who is like a great ocean. Azhi – ocean. This is as per [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)’s interpretation. [appiLLai](http://acharyas.koyil.org/index.php/appillai/)’s interpretation is different – “krishNa who is donning the great divine disc (*sudharSan chakra*, also known as *Azhi* in thamizh) in his divine hand”.
+
+Would brahmA, rudhra et al know? . . .
+
+**kAr seRindha . . . .** – Let their knowing his greatness remain on one side. [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) is wondering whether they know where paramapadham (SrIvaikuNtam) is.
+
+**kAr seRindha kaNdaththAn** – *neelakaNta* (Siva) who has the vanity of having protected the dhEvas by swallowing the *AlahAla* poison and having he power which is the base for that.
+
+**eN kaNNan** – brahmA who has eight eyes in order carry out his activities in all eight directions simultaneously and who has lot of knowledge.
+
+**kANAn** – do not see.
+
+**kAr seRindha kaNdaththAn kANAn** – even if one possesses lot of power, is it possible to know the dwelling place of one who is omnipotent?
+
+**en kaNNan kANAn** – even if one has lot of knowledge and is the head of the universe, is it possible to know paramapadham which is beyond the universe?
+
+**avan vaiththa paNdaith thAnaththin padhi** – they do not know the dwelling place which [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) created with his eternal desire, long time back. SrI vishNu purANam 1-9-59 says “*yan na dhEvA na munayO na chAham na Sankara:* I *jAnanthi paramESasya thath vishNO: paramam padham* II” (that is vishNu’s supreme dwelling place which is not known to dhEvas, munis (sages), me (brahmA) and rudhra); SrI vishNu purANam 1-9-55 says “*yannAyam bhagavAn brahmA jAnAthi paramam padham*I *thannathA: sma jagadhdhAma thava sarvagadhAchyutha* II” (Oh all pervading achyutha! We bow down to that supreme dwelling place of yours which even bhagavAn brahmA does not know and which is the sustaining entity for the universe); mahAbhAratham AraNya parvam 136-18 says “*athyarkkAlanadhIptham thath sthAnam vishNOr mahAthmana:* I *svayaiva prabhayA rAjan dhushprEksham dhEvadhAnavai:*
+II” (the resplendence of the dwelling place of that supreme AthmA vishNu is much greater than the radiance of sUrya and agni. Oh King! Due to such resplendence, it cannot be seen by dhEvas or demonic entities); mahAbhAratham SlOkam “*dhivyam sthAnamajaram chApramEyam dhurvigyEyam chAgamair gamyamAdhyam* I *gachcha prabhO: raksha chAsmAn prapannAn kalpE kalpE jAyamAna: svamUrthyA* II” (Oh my lord! Please reach that dwelling place which is *aprAkrutha* (not made of primordial matter), indelible, inestimable, unknowable, that which can be known only by vEdhas and which is ancient. During each kalpam (a period of time), please incarnate with your divine form and protect us, your servitors). Through all these authentic sources, it has been established firmly that paramapadham is not known to brahmA, rudhra et al.
+
+**paNdaiththAnaththin padhi** – it is the dwelling place \[of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\] which is ancient.
+
+The interpretation seen so far is based on *prApya vaibhavam* (glory of emperumAn as the goal). [appiLLai](http://acharyas.koyil.org/index.php/appillai/) has given a second interpretation for this pAsuram, based on *charamaSlOka vaibhavam* (glory of charama SlOkam). We will see it now.
+
+**ArE aRivAr anaiththulagaum uNdumizhndha pErAzhiyAn than perumaiyai** – who will know the *nirapEksha upAya* (being means without any expectation) nature of emperumAn who protects all the worlds during deluge so that they are not destroyed, who lets them out during the next cycle of creation, and who is as profound as the ocean?
+
+**anaiththulagum uNdumizhndha pErAzhiyAN than perumaiyai** – Was [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)’s act of protecting the worlds during deluge carried out with any expectation? Or, was his act of providing body and senses to sentient entities at the time of creation, done with any expectation?
+[nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully mentions in his [thiruvAimozhi 1-10-5](https://divyaprabandham.koyil.org/index.php/2015/10/thiruvaimozhi-1-10-5-kandaye-nenje/) “*kaNdAyE nenjE karumangaL vAykkinROr eNdhAnum inRIyE vandhiyalumARu uNdAnai ulagEzhum Or mUvadi koNdAnai kaNdukoNdanai nIyumE*” (Oh heart! Have you seen that without any thoughts from us, things are happening as they should? Did you not get to see the emperumAn who protected all the worlds during deluge and who measured all the worlds with three steps?)
+
+**pErAzhiyAn than perumaiyai** – is it due to any expectation that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is always with the divine disc in his divine hand, in order to protect those who are in danger? *pErAzhiyAn* – one who is donning divine disc which is great in protecting.
+
+Wouldn’t brahmA, rudhra et al know?
+
+**kAr seRindha kaNdaththAn eN kaNNan avan kANAn avan vaitha paNdaiththAnanththin padhi** – brahmA and rudhra, who have abundance of knowledge and power will not know charama SlOkam which is [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)’s ancient repository for *nirapEksha* *upAyam* (means which does not expect anything). emperumAn has kept this as a secret just as people gather wealth and keep it a secret. The meaning conveyed here is that they (brahmA, rudhra et al) do not know the greatness of the means of emperumAn which does not expect anything.
+
+**paNdaiththAnanththin padhi** – *padhi* – repository. Just as it is mentioned in SrI rangarAjasthavam 2-87 “*upAyOpEyathva thadhiha thava thathvam*” (means and goal are very important to you) and [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)’s [thiruvAimozhi 1-3-2](https://divyaprabandham.koyil.org/index.php/2015/06/thiruvaimozhi-1-3-2-elivarum-iyalvinan/) “*vIdAm theLidharu nilaimaiyadhu ozhivilan muzhuvadhum iRaiyOn*” ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is the lord of all, who always gives the clarity of mOksham completely), being emperumAn’s *svarUpam* (basic nature), being ancient, being the refuge for all, and being known as *sthAnam* (position), charama SlOkam is called as his dwelling place as it signifies his means without expecting anything.
+
+We will move on to the 74^(th) pAsuram next.
+</details>
 </details>
 
 ## ७४ पदिपहैञऱ् काऱ्ऱादु
@@ -4030,6 +10000,91 @@ because it was being chased by a hostile bird:
 
 आळ्वाररु हेळुत्तारॆ- आश्रित रक्षणॆये तन्न धर्मवागि माडिकॊण्डिरुव, कडुवैरिगळाद गरुड शेषर नडुवॆ मैत्रियन्नु तन्दु, शेषन रक्षणॆयन्नु गरुडनिगॆ वहिसिकॊट्ट श्रीमन्नारायणनॊब्बन हॊरतु बेरॆ यारन्नू नन्न नालगॆ हॊगळदु.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**पदि पगैञऱ्‌कु आऱ्‌ऱादु** = सहज सत्रुवाऩ पॆरिय तिरुवडिक्कु अञ्जि,  
+**पाय् तिरै नीर्बाऴि** = पाम्बिऩ अलैगळोडे कूडिऩ नीरैयुडैत्ताऩ कडल्बोले कुळिर्न्द तिरुबडुक्कैयै  
+**मदित्तु** = पुगलिडमाग नम्बि  
+**अडैन्द** = वन्दु पऱ्‌ऱिऩ  
+**वाळ् अरवम् तऩ्ऩै** = ऒळिबॊरुन्दिय सर्प्पमागिय सुमुगऩै  
+**मदित्तु** = आदरित्तु  
+**अवऩ् तऩ्** = अन्द (सत्रुवाऩ) करुडऩुडैय  
+**वल् आगत्तु एऱ्‌ऱिय** = वलिमै तङ्गिय सरीरत्तिले एऱविट्टवऩुम्  
+**मामेऩि मायवऩै अल्लादु** = सिऱन्द तिव्य मङ्गळ विक्रहत्तै युडैयवऩुमाऩ सर्वेच्चरऩै यऩ्ऱि  
+**ऒऩ्ऱु** = वेऱॊऩ्ऱै  
+**ऎऩ् ना** = ऎऩदु नावाऩदु  
+**एत्तादु** = तोत्तिरम् सॆय्यादु।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+आच्रिदरक्षणम् पण्णुवदिल् वल्लवऩाऩ ऎम्बॆरुमाऩैत् तविर्त्तु मऱ्‌ऱैयोर्क्कु अडिमैप्पडलागा तॆऩ्गिऱार्। अञ्जिवन्दु अडिबणिन्द सुमुगऩुक्कु अबय मळित्त वरलाऱ्‌ऱै इप्पाट्टिलरुळिच् चॆय्गिऱार्। तेवन्दिरऩुक्कुप् परम आप्तऩुम् सारदियुमाऩ मादलियॆऩ्बवऩ् तऩदु पुत्तिरियाऩ कुणगेसि यॆऩ्ऩुङ् गऩ्ऩिगैक्कुत् तगुन्द वरऩैत् तेड नारद महर्षियोडु पुऱप्पट्टुप् पलवुलगङ्गळिलुञ् जॆऩ्ऱु कडैसियागप् पादाळलोगत्तिल् पोगवदि यॆऩ्ऩुञ् जिऱन्द नगरत्तै यडैन्दु सुमुग ऩॆऩ्ऩुम् नाक्कुमारऩैक् कण्डु अवऩदु अऴगु कुणम् मुदलियवऱ्‌ऱिलीडुबट्टु अवऩुक्कुत् तऩ्मगळै मणम् पुरिविक्क वुत्तेसित्तु अवऩदु पिदामहऩाऩ आर्यगऩैक् कण्डु तऩ् उत्तेसत्तैत् तॆरिविक्क, आर्यगऩ् आनन्दत्तैयुम् सङ्गडत्तैयुम् एगगालत्तिल् कॊण्डवऩागि ‘इवऩदु तन्दैयैक् करुडऩ् पक्षित्तु इवऩैयुम् ऒरु मादत्तिऱ्‌कुळ् पक्षिप्पेऩॆऩ्ऱु सॊल्लियिरुक्किऱाऩादलाल् इवऩुक्कु इप्पोदु तुविवाहम् नडत्तुवदु उसिदमऩ्ऱु‘ ऎऩ्ऱु तॆरिवित्ताऩ्। अदऱ्‌कु मादलि ‘इवऩ् ऎऩ्ऩोडु वनदु तेवेनदिरऩैक् काणट्टुम्, इवऩुक्कु आयुळैत् तन्दु करुडऩाल् केडुवरामल् तडुक्क मुयल्वेऩ्‘ ऎऩ्ऱु सॊल्लि अच्चुमुगऩै उडऩऴैत्तुक् कॊण्डु सॆऩ्ऱु उबेन्दिर मूर्त्तियोडिरुन्द तेवेन्दिरऩैक् कण्डु नारदर्मूलमागच् चॆय्दियैत् तॆरिविक्क, अदुगेट्ट उबेन्दिरऩाऩ श्रीमहाविष्णु ‘इवऩुक्कु अम्रुत्तैत् तरलाम्, अदऩाल् इष्टसित्ति उण्डागुम्‘ ऎऩ्ऱु सॊल्ल, इन्दिरऩ् करुडऩुडैय पराक्रमत्तै निऩैत्तु सिऱिदु अच्चत्तुडऩे अम्रुद मुण्बियामल् अन्द सुमुगऩुक्कु नीण्ड आयुळै मात्तिरम् वरमाग अळिक्क, उडऩे मादलि अच्चुमुगऩुक्कुत् तऩ् मगळै मणञ्जॆय्वित्ताऩ्, इच्चॆय्दियैक् केळ्वियुऱ्‌ऱ करुडऩ् इन्दिरऩोडु माऱुबट्टुत्तऩ् इरैयैत् तडुत्तदऱ्‌काग निष्टूरमागप् पेसुगैयिल्, सुमुगऩ् ताऩ् नीण्ड आयुळै वरम् पॆऱ्‌ऱिरुन्दालुम् करुडऩुडैय कऱुवुदलैक् कण्डञ्जिप् पाम्बुवडिवमायत् तिरुमालिऩरुगिऱ्‌ सेर्न्दु अप्पॆरुमाऩदु कट्टिलिऩ् कालैक् कट्टिक्कॊण्डु सरण्बुग, पिऩ्बु करुडऩ् तिरुमालै नोक्कि ‘सगलदेवर्गळिऩुळ्ळुम् महा पलसालाऩ वुऩ्ऩैच् चिऱिदुम् सिरममिऩ्ऱि इऱगु मुऩैयाल् सुमक्किऩ्ऱ ऎऩ्ऩैविड वलिमैयुडैयार् यार्? इदऩै सऱ्‌ऱु आलोसियुम्‘ ऎऩ्ऱु करुवङ्गॊण्डु पेस कडूरमाऩ अन्द वार्त्तैयैक् केट्ट ऎम्बॆरुमाऩ् करुडऩै नोक्कि ‘मिगवुम् तुर्प्पलऩाऩ नी तऩ्ऩै महाबलसालियाग ऎण्णि ऎऩ्मुऩ्ऩे आत्मस्तुदि सॆय्दु कॊण्डदु पोदुम्, मूऩ्ऱु लोगमुम् ऎऩदु उडम्बै वहिक्क मुडियादे, याऩे ऎऩदु सक्तियाल् ऎऩ्ऩैयुम् वहित्तुक् कॊण्डु उऩ्ऩैयुमल्लवो वहिक्किऱेऩ् ऎऩदु इन्द वलक्कैयॊऩ्ऱै मात्तिरमावदु नी ताङ्गुवैया? ऎऩ्ऱु सॊल्लित् तमदु वलक्कैयैक् करुडऩदु तोळिल् वैत्त मात्तिरत्तिल् अवऩ् अन्दत् तिरुक्कैयिऩ् अदिबारत्तैत् ताङ्गमाट्टामल् वरुन्दि वलियऴिन्दु मूर्च्चित्तु विऴुन्दु पिऩ्बु अरिदिल् तॆळिन्दु ऎम्बॆरुमाऩै वणङ्गित् तुदित्तु अबरादक्षामणञ्जॆय्दु कॊळ्ळ, तिरुमाल् तिरुवुळ्ळमिरङ्गि अवऩुक्कु समादाऩञ् जॊल्लित् तऩदु तिरुवडियिऩ् पॆरुविरलाल् सुमुगऩॆऩ्ऱ नागत्तै यॆडुत्तुक् करुडऩ् तोळिलिट्टु ‘इवऩै नी उऩदु अडैक्कलमागक् कॊण्डु पादुगाक्कक् कडवै‘ ऎऩ्ऱु कुऱिप्पिक्क अदु मुदलाग सुमुगऩोडु करुडऩ् सनेहङ् गॊण्डु अवऩैत् तोळिल् तरिक्क, अवऩुम् अच्चमिऩ्ऱि ‘करुडा! सुगमा? ऎऩ्ऱु क्षेमम् विसारिप्पवऩायिऩऩ् ऎऩ्ऱ उबाक्कियाऩम् इङ्गु अऱियत्तक्कदु। मुदल् तिरुवन्दियिल् “अडुत्त कडुम् पगैञऱ्‌कु“ ऎऩ्ऱ पाट्टिलुम् पॆरिय तिरुमॊऴियिल् (५-८-४) “नञ्जु सोर्वदोर् वॆञ्जिऩवलवम्“ ऎऩ्ऱबाट्टिलुम् इन्द इदिहासम् अरुळिच्चॆय्यप्पट्टऩमैयुङ् गाण्ग। “ऎऩदु अडियारिऩ् ऎदिरिगळै ऒरुगालुम् क्षमिक्कमाट्टेऩ्“ ऎऩ्ऱुम्, “ऎऩ्ऩैच् चरणम् पुक्कवरै ऎव्विदत्तिलुम् कैविडेऩ्“ ऎऩ्ऱुम् ऎम्बॆरुमाऩ् कॊण्डुळ्ळ सङ्गल्ब मिरण्डुम् माऱुबडामल् निऱैवेऱुमाऱु, अप्पॆरुमाऩ् तऩ्ऩैच् चरणमडैन्द सुमुगऩैत् ताऩ् नेरिल् रक्षियामल् अवऩुक्कुप् पगैयाऩ करुडऩ् कैयिलेये काट्टिक् कॊडुत्तु अवऩैक् कॊण्डे पादुगात्तरुळिय अरुमैत् तिऱत्तैप् पाराट्टि “अवऩ्ऱऩ् वल्लागत् तेऱ्‌ऱिय मामेऩि मायवऩुक्कु“ ऎऩ्ऱार्। मुऩ्बु तमक्कुळ् पगैमैयिरुन्दालुम् ऎम्बॆरुमाऩैच् चरणमडैन्दाऱ्‌ पिऩ्बु अप्पगैमै तविर्न्दु नण्बरावरॆऩ्ऱ उण्मै इङ्गुप् पुलऩाम्। पाय्त्तिरै नीर्प्पाऴि – इन्द उबाक्कियाऩम् श्रीमहाबारदत्तिल् उत्योगबर्वत्तिल् नूऱावदु अत्यायन् दॊडङ्गि ऐन्दु अत्यायङ्गळिल् परक्कक् कूऱप्पट्टुळ्ळदु। सुमुगऩ् ऎम्बॆरुमाऩैच् चरणमडैन्ददु इन्दिरऩरुगिल् ऎऩ्बदाग अङ्गुक् कूऱप्पट्टुळ्ळदऩाल् ‘पाय्दिरै नीर्प्पाऴि‘ ऎऩ्ऱ विदऱ्‌कु ‘कडल् पोले कुळिर्न्द तिरुप्पडुक्कै‘ ऎऩप् पॊरुळुरैक्कप्पट्टदु। इऩि, पॆरियवाच्चाऩ् पिळ्ळै वियाक्कियाऩत्तिल् –“ओरोयुगत्तिले ओरोविडङ्गळिले ऎल्लाम् पिऱक्कक् कूडुगैयाले तिरुप्पाऱ्‌कडल् तऩ्ऩिलेयागवुमाम्“ ऎऩ्ऱु इरण्डावदु निर्वाहमाग अरुळिच् चॆय्दुळ्ळबडि तिरुबाऱ्‌कडलैये पॊरुळागक् कॊळ्ळवुमाम्। कल्बबेत्त्तदाले इदु कूडुमॆऩ्ग।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+**avathArikai**
+
+In the previous pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) mentioned about *charama SlOka vaibhavam* (glory of charama SlOkam). In this pAsuram, through an incident relating to *vainathEya* (garuda) as mentioned in mahAbhAratham, he says that *sarvESvara* (lord of all) will carry out the *SaraNAgatha rakshaNam* (protection of the surrendered) somehow or the other.
+
+The vainathEya vrudhdhAntham (incident of garuda) has been explained in mahAbhAratham udhyOga parvam 103-105, as mentioned below:
+
+*mAdhali*, the charioteer of *indhra* (head of celestial entities and the lord of three worlds *bhU:, bhuva:* and *suva:*) was looking for a suitable alliance for his daughter guNakESi. He went along with *nAradha muni* (son of brahmA) to many places looking for suitors and finally desiring to select a snake *sumukha* in *pAthAla lOkam* (nether world), asked *sumukha*’s grandfather *Aryaka*. *Aryaka* confided in *mAdhali* that *garuda* has already killed *sumukha*’s father and has vowed to kill and eat sumukha within one month. Undeterred by this, mAdhali went to *indhra* who was with *upEndhra* ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in the divine form of vAmana) and briefed him about this. *upEndhra bhagavAn* told *indhra* that *sumukha* could be given nectar (elixir). However, *indhra*, fearing the valour of *garuda*, granted *sumukha* long life, as a boon. Immediately, *mAdhali* gave his daughter in marriage to *sumukha*. On hearing this, *garuda* went to *indhra* who was with *upEndhra* and spoke ruthlessly to *indhra* for having assisted his prey, preventing him from having his prey. s*umukha*, in the form of snake, coiled himself around *upEndhra*’s seat \[as an act of surrendering\]. Looking at this, *garuda* told bhagavAn “despite my being your vehicle and your flag, is this the way you repay? Think whether I, who am bearing you, am more powerful or you”. emperumAn looking at *garuda*, said, “enough of your trumpeting. Don’t speak, ignorant of the fact that I bear you and all the worlds. See if you can bear my thumb alone” and pressed his thumb on *garuda*. Unable to bear the weight, *garuda* fell down. He then paid obeisance to emperumAn and asked for forgivance. emperumAn removed *sumukha* with his big toe, put him on garuda’s shouder and told him to protect him as his refuge. From then onwards, the two became good friends. This is the incident narrated in mahAbhAratham. This incident has been spoken of by [poygai AzhwAr](http://acharyas.koyil.org/index.php/poigai-azhwar/) in [mudhal thiruvandhAdhi 80](https://divyaprabandham.koyil.org/index.php/2017/08/mudhal-thiruvandhadhi-80/) “*aduththa kadum pagaigyarkku*” and by [thirumangai AzhwAr](http://acharyas.koyil.org/index.php/thirumangai-azhwar/) in periya thirumozhi 5-8-4 “*nanju sEravdhOr*”.
+
+Hasn’t *sarvESvaran* (lord of all) mercifully stated in SrI rAmAyaNam yudhdha kANdam 18-33 “*abhayam sarva bhUthEbhyO dhadhAmi*” (I give to one, who surrenders to me, protection from all). This pAsuram describes the way he gave refuge to sumukha who surrendered to him, from garuda who is principal among his followers. Since both are his followers, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) followed a distinguished way in protecting one from the other. In case he had not given protection to *sumukha*, his words in SrI rAmAyaNam yudhdha kANdam 18-3 “*mithrabhAvEna samprAptham na thyajEyam kathanchana* I *dhOshO yathyapi thasya syAth sathAmEthadhagarhitham* II” (Even if a person comes in the garb of a friend, I will never forego him. If he has faults, it is very good. This is not something to be ridiculed by good persons) would have been proved false. Even though he has been decreed as prey for garuda, since sumukha was desirous of living, he had committed fault against garuda. If emperumAn had taken sumukha on himself and protected him, then his saying in varAha purANam “*madh bhaktham Svapacham vApi nindhAm kurvanthi yE narA:* I *padhmakOti SathEnApi na kshamAi kadhAchana* II” (even if my devotee is a lowly person who eats dog’s meat, if anyone commits an offence against him, I will not forgive him for hundreds of crores of *kalpams* (a lengthy period of time)) would have been proved false. Thus, without any falsehood occurring for either of these two sayings, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) gave the responsibility of protecting sumukha to garuda himself.
+
+There could be a doubt as to whether garuda, a nithyasUri (permanent dweller of SrIvaikuNtam), would kill and eat snakes and whether he would argue with emperumAn. When emperumAn took the incarnation of upEndhra as the son of athithi and kasyapa, and as the younger brother of indhra, garuda too incarnated as son of vinathA, as a bird, and stood as the vehicle for emperumAn. Since he incarnated as a bird, in line with that nature, killing and eating snakes is justified for him. Arguing with emperumAn and being shown his place was intended to tell the world as to what happens when one carries out *bhagavathapachAram* (misdeed against [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)) and to manifest emperumAn’s greatness.
+
+Let us go through the pAsuram and its meanings:
+
+*padhippagaigyarkku ARRAdhu pAythirai nIrppAzhi*  
+*madhiththadaindha vALaravam thannai madhiththavanthan*  
+*vallAgath thERRiya mAmEni mAyavanai*  
+*allAdhonRu EththAdhennA*
+
+****Word for Word Meanings****
+
+padhi pagaigyarkku ARRAdhu – fearful of periya thiruvadi (garuda) , who has been enemy from the beginning.  
+pAy thiRai niRp pAzhi – the divine bed which is like ocean having water with expansive waves.  
+madhiththu – believing (emperumAn) as refuge  
+adaindha – coming and attaining  
+vAL aravam thannai – sumukha, the resplendent snake  
+madhiththu – supporting  
+avan than – that (inimical) garuda  
+val Agaththu ERRiya – one who made him climb the powerful form of garuda  
+mAmEni mAyavanai allAdhu – apart from sarvESvaran (lord of all) who has a great, auspicious divine form  
+onRu – another  
+en nA – my tongue  
+EththAdhu – will not praise
+
+****vyAkyAnam****
+
+**padhippagaigyarkku** – the word *pathin* refers to lineage; hence this word refers to the enmity (between garuda and sumukha) for generations together. In other words, an enemy for the clan. Just as it is mentioned in thiruchchandha viruththam “*puLLin meyppagai*” (the real enemy of birds), is it not the natural enmity which exists between snake and garuda?
+
+**ARRAdhu** – fearful of garuda’s might
+
+**pAythirai nIrppAzhi** – the divine mattress which is like the ocean containing water with expansive waves. Since in mahAbhAratham it is mentioned that sumukha coiled around [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)’s cot, it is assumed as the mattress. Alternatively, since this incident could have happened after kalpam, it could be construed that this narrative had taken place in thiruppARkadal.
+
+**madhiththadaindha** – ascertaining and attaining emperumAn who would protect the person who has surrendered just then, leaving aside even nithyasUris such as garuda, AdhiSEsha et al, just like a cow would protect the calf that it has given birth to on that day, and would drive away the calf which it had given birth to in the previous year with its horn and hoofs.
+
+**vAL aravam thannai** – sumukha, the resplendent snake. Even in its state of being fearful of garuda, it was emitting radiance. It was having the radiance since it was confident after seeing emperumAn’s auspicious qualities of *sauseelyam, saulabhyam* (simplicity, easy to approach) etc, even before emperumAn approved of it, thinking “my task will fructify”. Did not vAlmIki say that vibhIshaNa looked radiant after ascertaining that SrI rAma will never reject him, as mentioned in SrI rAmAyaNam yudhdha kANdam 16-17 “*antharikshagatha: SrImAn*” (vibhIshaNAzhwAn who set out in the sky and was resplendent)?
+
+**madhiththu** – emperumAn decided that he would protect sumukha through garuda, who is sumukha’s enemy. Thinking of him, despite being lowly, as an entity. Thinking of sumukha as one who was surrendering, the moment he coiled around the cot. Hasn’t thirumangai AzhwAr too mercifully stated in his periya thirumozhi 5-8-4 “*nanju sErvadhOr venjiinaravam veruvidandhu nin SaraN enach charaNAy nenjiRkoNdu nin anjiRaippaRavaikku adaikkalam koduththu aruL seydhadhu aRindhu* ” (knowing your ability when the snake (sumukha) which spits poison and which was angry, became terrified of garuda and surrendered to you and you became its protector and, keeping in your mind its sorrowful state and his words, you gave that snake as garuda’s entity for protecting him)
+
+**avan vallAgaththu ERRiya** – making garuda to joyously don the snake sumukha like a garland on his powerful shouders so that sumukha could live without fear of anyone.
+
+**mAmEni** – emperumAn’s divine form overflowed with joy since the activity for his follower was completed successfully. This was similar to how SrI rAma had felt on coronating vibhIshaNa prior to waging war with rAvaNa, as mentioned in SrI rAmAyaNa yudhdha kANdam “*abhishichya cha lankAyAm rAkshasEndhram vibhIshaNam* I *kruthakruthyas thadhA rAmO vijvara: pramOdha ha* II” (SrI rAma, on completing the coronation of vibhIshaNa as the king of demons in lankA, felt relieved of his fever, and was joyous that his task has been completed).
+
+**mAyavanai** – one who is with amazing qualities and amazing divine form
+
+**allAdhu onRu EththAdhu en nA** – my tongue will not praise anyone other than emperumAn; it will not praise minor deities like rudhra who ran away, leaving his follower stranded , as in bANAsura war. Since [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) does not consider other deities as important at all, he calls them as onRu \[one, someone etc\].
+
+We will go on to the 75^(th) pAsuram next.
+</details>
 </details>
 
 ## ७५ नाक्कॊण्डु मानिडम्
@@ -4081,6 +10136,91 @@ comes and worships with flowers:
 
 आळ्वाररु हेळुत्तारॆ- नन्न नालगॆयन्नु मनुष्यरन्नु हॊगळुवुदक्कॆ बळसुवुदिल्ल. सुन्दरवाद कॆञ्जडॆय रुद्रने स्वतः होगि, तिरुवडिगळन्नु ऎडॆबिडदन्तॆ अर्चिसि, स्तुतिसि सन्तोषगॊळिसिद श्रीवैकुण्ठनाथनन्नु कुरिते नानु हाडुवुदु,
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**तीक्कॊण्ड सॆम् सडैयाऩ्** = नॆरुप्पुप्पोले सिवन्द सडैयै युडैयऩाऩ रुत्रऩ्  
+**नलम् आग** = तगुदियाग  
+**ऎऩ्ऱुम्** = ऎन्नाळुम्  
+**पू कॊण्डु** = पुष्पङ्गळैक् कैयिऱ्‌कॊण्डु  
+**पिऩ् सॆऩ्ऱु** = अनुसरित्तु  
+**वल्ल आऱु** = तऩ् सक्तियुळ्ळ वळवुम्  
+**एत्त** = तुदिक्क  
+**मगिऴाद** = (इदैत् तऩक्कॊरु पॆरुमैयाग निऩैत्तु) मेऩाणिप्पुक् कॊळ्ळाद  
+**वैगुन्दम् सॆल्वऩार्** = श्रीवैगुण्ड नादऩुडैय  
+**से अडि मेल् पाट्टु** = तिरुवडिगळुक्कु उरिय पासुरङ्गळै (च् चॊल्ल वल्ल)  
+**नाक् कॊण्डु** = नाविऩाल्  
+**माऩिडम्** = मऩिदर्गळै  
+**पाडेऩ्** = पाडमाट्टेऩ्
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+ऎम्बॆरुमाऩॊरुवऩैये तुदिप्पदऱ्‌कॆऩ्ऱु पडैक्कप्पट्ट नावैक् कॊण्डु अऱ्‌प मऩिदर्गळैक् कविबाड माट्टेऩॆऩ्ऱु तमदु उऱुदियै वॆळियिडुगिऩ्ऱार्। सडैमुडियऩाऩवऱ्‌ऱैक् कॊण्डु आरादित्तु अनुवर्त्तित्तालुम् नित्यसूरिसेव्यऩाऩ तऩक्कु इदु ऒरु पॆरुमैयऩ्ऱागैयाले इदऩाल् सिऱिदुम् मगिऴ्च्चि कॊळ्ळाद श्रीवैगुण्ड नादऩुडैय तिरुवडिगळ् मेल् कविबाडुदऱ्‌के एऱ्‌ऱनावैक् कॊण्डु माऩिसरैप् पाडुदल् तगादु ऎऩ्ऱदायिऱ्‌ऱु। इव्वाऴ्वार् कालत्तिल् वाऴ्न्द इवरदु सिष्यराऩ कणिगण्णऩ् वाक्किऩाल् ताऩ् ऒरु पाडल् पॆऱक्करुदिप् पॆरुमुयऱ्‌सि सॆय्दुम् पॆऱ्‌ऱिलऩॆऩ्बद इव्वाऴ्वार्वैभवत्तिल् विरियुम्। सिष्यरुडैय उऱुदिये अङ्ङऩिरुक्कुम्बोदु आसारियराऩ इवरदु उऱुदियैप् पऱ्‌ऱिच् चॊल्लवेणुमो?
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) asks whether he, who would not praise brahmA, rudhra et al who have abundant knowledge and power, will praise lowly human beings.
+
+Let us go through the pAsuram and its meanings:
+
+*nAkkoNdu mAnidam pAdEn nalamAgath*  
+*thIkkoNda senjadaiyAn senRu enRum pUkkoNdu*  
+*vallavAREththa magizhAdha vaigundhach*  
+*chelvanAr sEvadimEl pAttu*
+
+****Word for Word Meanings****
+
+thIkkoNda sem sadaiyAn – rudhra who has reddish matted hair which looks like fire  
+nalam Aga – aptly  
+enRum – every day  
+pU koNdu – carrying flowers  
+senRu – (himself) going  
+valla Aru – within his power  
+Eththa – praise  
+magizhAdha – not feeling happy (considering it as something great for him)  
+vaigundham selvanAr – SrI vaikuNta nAtha’s  
+sE adi mEl pAttu – (with) the pAsurams which are fit for his divine feet  
+nAkkoNdu – with the tongue  
+mAnidam – human beings  
+pAdEn – I will not sing
+
+****vyAkyAnam****
+
+**nAkkoNdu mAnidam pAdEn** – Just as it is said “*sA jihvA yA harim sthauthi*” (only that which praises emperumAn is tongue), I will not sing about lowly human beings with the tongue which is to be used only for singing about [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) was asked “Then, who will you sing?” He responds “I will sing about him who is praised by rudhra, who, you people think highly of”
+
+**thIkkoNda senjadaiyAn** – one who has reddish matted hair which has agni, that irritates the eyes, in it. Alternatively, just as [poygai AzhwAr](http://acharyas.koyil.org/index.php/poigai-azhwar/) had mentioned in [mudhal thiruvandhAdhi 97](https://divyaprabandham.koyil.org/index.php/2017/09/mudhal-thiruvandhadhi-97/) “*anaRku angai ERRAn*” (held his beautiful hands for fire), one who has fire in his hands and reddish matted hair.
+
+**senRu enRUm** – since it is ordained, going himself
+
+**pUkkoNdu vallavARu enRum Eththa** – taking soft flower, water, lamp, *dhUpam* (fragrant smoke) etc, which are the implements for carrying out [*thiruvArAdhanam* (divine worship)](http://ponnadi.blogspot.in/2012/07/srivaishnava-thiruvaaraadhanam.html), appropriate for the soft divine form of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/). Worshipping emperumAn every day, utilising the knowledge and power that he (rudhra) has, to the extent that he can. Mentioning flower is representative of other materials required for carrying out worhip.
+
+**enRum nalamAga Eththa** – praising emperumAn appropriate to his greatness, at all times.
+
+**vallavARu Eththa** – however much one praises him, it (the act of praising) can never be considered to have been completed. Hence, praising (worshipping) him to the extent that one can. mahAbhAratham karNa parvam 83-65 says “*varshAyuthair yasya guNA na SakyA vakthum samEthairapi sarvalOkai:* ” (whose qualities cannot be spoken of even if (people in) all the worlds get together and speak for ten thousand years….); [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) in his [thiruvAimozhi 4-3-10](https://divyaprabandham.koyil.org/index.php/2017/01/thiruvaimozhi-4-3-10-yanum-eththi/) mercifully says “*yAnum Eththi Ezhulagum muRRumEththip pinnaiyum thAnumEththilum thannai Eththa Eththa engeydum* ” (even after I (who had been given knowledge through [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)’s grace) praise him, even after all the (people in the) seven worlds praise him, even after he himself praises him, is it possible to complete praising him?) emperumAn is of the kind where it is not possible to complete praising him.
+
+**Eththa magizhAdha** – There is scope for [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) becoming happy only if he considers it great being praised by these people. In truth, the praising of such people creates only faults for him, as mentioned by nammAzhwAr in periya thiruvandhAdhi 2 “*pugazhvOm pazhippOm*” (if we, who do not have any knowledge, attempt to praise you, it will end up as a fault only) and in [thiruvAimozhi 3-1-7](https://divyaprabandham.koyil.org/index.php/2016/07/thiruvaimozhi-3-1-7-vazhththuvar-palaraga/) “*kEzhththa sIr araN mudhalAk kiLar dheyvamAyk kiLarndhu sUzhththamarargaL thudhiththAl un thol pugazh mAsUNAdhE* ” (if entities such as rudhra et al attempt to praise all your qualities by taking on their roles as small deities, each taking one aspect to praise you, will that not end up as faulting you?)
+
+What is the reason for emperumAn not being happy despite a superior entity such as rudhra praising him?
+
+**vaigundhach chelvanAr** – since he is the lord of all the opulence in SrIvaikuNtam, such praises by dhEvas (celestial entities) will not bring about any change in his stature.
+
+**magizhAdha vaigundhach chelvanAr** – did not vEdham also say as in thaiththirIya upanishath nArAyaNavalli 10-20 “*vruksha iva sthabdhO dhivi thishtathyEka*” ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) remains as incomparable in paramapadham, without any change, like a tree)?
+
+**magizhAdha vaigundhach chelvanAr** – emperumAn does not feel happy when entities such as rudhra et al praise him as these entities, when qualities of rajas and thamas (passion and ignorance) are prominent, gear up to fight with him. He is happy being praised with deep affection, by *nithyas* (nithyasUris, the permanent dwellers of SrIvaikuNtam) and mukthAthmAs (those who have been liberated from samsAram and have attained SrIvaikuNtam)) in SrIvaikuNtam.
+
+**selvanAr sEvadimEl pAttu** – with the pAsurams which have been sung on the divine feet of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is the wealth of [pirAtti (SrI mahAlakshmi)](http://acharyas.koyil.org/index.php/sri-mahalakshmi/), I will not praise the lowly human beings, says [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/).
+
+We will move on to the 76^(th) pAsuram.
+</details>
 </details>
 
 ## ७६ पाट्टुम् मुऱैयुम्
@@ -4130,6 +10270,91 @@ and the four Vedas are only the creation of Māyan’s māyā:
 हिन्दिन पाशुरदल्लि आळ्वाररु तमगॆ ऒदगि बन्द कविताशक्तियन्नु सर्वेश्वरनन्नु कीर्तिसलु मात्रवे बळसुवुदागि हेळिदरष्टॆ. इल्लि भगवन्तन सङ्कल्पशक्ति ऎन्थाद्दु ऎम्बुदन्नु सङ्ग्रहवागि कीर्तिसुत्तारॆ. 
 
 आळ्वाररु हेळुत्तारॆ- मनुष्यनल्लि ऒदगि बरुव कविता सामर्थ्यवू, अदक्कॆ तक्क नियमगळू, पुरातन कालदिन्दलू विवरवागि हेळलागुव इतिहासगळू, अवुगळ बगॆबगॆ विवरणॆय रूपद पुराणगळू, अग्नि, आकाश मुन्ताद पञ्चभूतगळू मत्तु अवुगळ मूलक आद इडिय सृष्टियू, सुप्रसिद्धवाद मनुधर्मशास्त्रवू, गानयोग्यवू अर्थपूर्णवू आद नाल्कु वेदगळू – इवॆल्लवू भगवन्तन सङ्कल्पमात्रदिन्दले उण्टादवु. अदु अवन कीर्ति.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**पाट्टुम् मुऱैयुम्** = इयलुम् इसैयुम्  
+**पडु कदैयुम्** = पऴैय सरिदङ्गळैक् कूऱवन्द इदिहासङ्गळुम्  
+**पल् पॊरुळुम्** = पल अर्त्तङ्गळै यऱिविक्किऱ पुराणङ्गळुम्  
+**ईट्टिय तीयुम्** = (पञ्जीगरणत्ताले पलगुणङ्गळुम् तऩ्ऩिले अमैयुम्बडि) सेर्क्कप्पट्ट अक्नियुम्  
+**इरु विसुम्बुम्** = परन्द आगासमुम् (मुदलाऩ पञ्ज पूदङ्गळुम्)  
+**केट्ट मऩुवुम्** = वेदत्तिलुम् ओदप्पट्ट मनु महर्षियिऩ् तर्म सास्त्रमुम्  
+**करुदि** = अनादियाग उच्चारण अनूच्चारण च्रमत्ताले ओदप्पट्टु वरुगिऱ  
+**मऱै नाऩ्गुम्** = नाऩ्गु वेदङ्गळुम् (आगिय इवै यॆल्लाम्)  
+**मायऩ् तऩ** = आच्चर्य सक्तियुत्तऩाऩ ऎम्बॆरुमाऩुडैय  
+**मायैयिल् पट्ट** = सङ्गल्बत्तिऩालुण्डाऩ  
+**तऱ्‌पु** = तत्तुवङ्गळाम्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+कीऴ्प्पाट्टिल् “वैगुन्दच्चॆल्वऩार् सेवडिमेल् पाट्टु –नाक्कॊण्डु माऩिडम्बाडेऩ्“ ऎऩ्ऱार्, ऎम्बॆरुमाऩॊरुवऩैये कविबाडुम्बडियाऩ उऱुदि तमक्कु उण्डाऩबडि यॆङ्ङऩेयॆऩ्ऩ, उलगत्तिलुळ्ळ वाच्यङ्गळ् वासगङ्गळ् ऎल्लाम् अप्पॆरुमाऩुडैय तिव्यसङ्गल्बत्ताले उण्डायिऩवॆऩ्ऱु इप्पाट्टाल् अरुळिच्चॆय्युम् मुगत्ताल् तमदु उऱुदिक्कु अडिगूऱिऩारायिऱ्‌ऱु। केट्टमऩुवुम्=तैत्तिरीय यजुस्सम्हिदैयिल् इरण्डावदु काण्डत्तिल् इरण्डावदु प्रच्नत्तिल् "यत्वै॥पेषजम्” (मनुमहर्षि सॊल्लिऱ्‌ऱॆल्लाम् मरुन्दायिरुक्कुम्।) ऎऩ्ऱुळ्ळ वाक्कियम् इङ्गु उट्कॊळ्ळप् पट्टदागुम्। सुरुदि- "पूर्वे॥।तदूसु:” ऎऩ्ऱु काडग च्रुदियिल् ओदप्पडुगिऱ वाक्कियम् इङ्गु विवक्षिदम्। मायैयिऱ्‌पट्ट तऱ्‌पु="माया वयु नम्ञ्जाऩम्” ऎऩ्गिऱ आर्षनिगण्डिऩ्बडि 'माया' ऎऩ्ऩुम् वडसॊल् सङ्गल्बरूबमाऩ ज्ञानत्तैच् चॊल्लुगिऱदु। “सम्बवाम्यात्म्ययमादायया ” ऎऩ्ऱ कीदैयुङ् गाण्ग। तवऴ ऎऩ्ऩुम् वडसॊल् ‘तऱ्‌पु' ऎऩ विगारप्पट्टदु। उण्मैप्पॊरुळ् ऎऩ्गै।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) was asked “What is the reason for your not singing about others?” He responds saying that all the words and their meanings in the world have been created due to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)’s *sankalpa* (will), implying that only emperumAn has the greatness to be sung about.
+
+Let us go through the pAsuram and its meanings:
+
+*pAttum muRaiyum padu kadhaiyum palporuLum*  
+*Ittiya thIyum iruvisumbum kEtta*  
+*manuvum surudhi maRai nAngum mAyan*  
+*thanamAyaiyil pattadhaRpu*
+
+****Word for Word Meanings****
+
+pAttum muRaiyum – musical and prosaic  
+padu kadhaiyum – ithihAsas (epics) which came about to describe the old narrations  
+pal poruLum – purANas which describe many meanings  
+Ittiya thIyum – agni (fire) which was created to have all five elements within it due to *panchIkaraNam* (homogenisation of the five elements)  
+iru visumbum – expansive sky (thus the five elements)  
+kEtta manuvum – manu smruthi which is spoken of in vEdhas too  
+surudhi – the method of learning through *uchchAraNa* and *anuchchAraNa* (teacher saying once and disciples repeating the same three times)  
+maRai nAngum – the four vEdhas
+
+(thus, all these)  
+mAyan than – one who has amazing power, that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)’s  
+mAyaiyil patta – through his *sankalpa* (will)  
+dhaRpu – have existence
+
+****vyAkyAnam****
+
+**pAttum muRaiyum padu kadhaiyum pal poruLum** – vyAkyAthA periyavAchchAn piLLai’s opinion is that these four words denote the meanings which are spoken of extensively in purANas (ancient narratives which would appear new each time they are read). According to SrI vishNu purANam 6-8-13 these are “*sargaScha prathisargaScha vamSam manvantharANi cha* I *vamSanucharitham kruthsnam mayAthra thava kIrthitham* II” (creation, annihilation, lineage, period of manu and narratives of lineages were narrated by me to you).
+
+**pAttum** – starting from kings and going up to sarvESvara, the songs which were sung about the greatness of each. Don’t purANas sing extensively about celestial entities, *pithrus* (forefathers), kings as mentioned in mAthsya purANam “*agnE: Sivasya mahAthmyam*”?
+
+**muRaiyum** – the order of lineages and *manvantharam* (manu’s period). parASara bhagavAn called this “*vamSamanvantharANi cha*” (lineage and manvantharam).
+
+**padu kadhaiyum** – *srushti* (creation), *pralayam* (annihilation), history of lineages which happened earlier. parASara maharishi called this “*sargaScha prathisargaScha vamSAnucharitham kruthsnam*”.
+
+**palporuLum** – apart from these, various other meanings which are explained in purANas regarding activities based on *varNa* (four classifications based on qualities and profession) and *ASrama* (status in societal life), determination of terrestrial movement etc.
+
+This is the interpretation of periyavAchchAn piLLai. The interpretation of appiLLai is:
+
+**pAttum muRaiyum** – prose and proper music which sings about prose.
+
+**padu kadhaiyum** – ithihAsas (epics) which talk about old narratives describing how they happened.
+
+**pal poruLum** – various meanings described by purANas starting with *sargaScha prathisargaScha*.
+
+**Ittiya thIyum** – agni (fire) which was created in order to exhibit the other elements (ether, water, wind and earth) through the method of*panchIkaraNam* (homogenisation). Homogenisation is the method by which [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) split each of the elements into eight parts, retaining four parts in the mother element and mixing each of the other four parts with each of the other four elements.
+
+**iru visumbum** – sky (ether) which is bigger than the other four elements since it pervades them. Mentioning about these two elements (*agni* (fire) and *AkASam* (sky)) is representative of the other three elements and the materials which are resultant from them.
+
+In periyavAchchAn piLLai’s interpretation, all these are *vAchyam* (meanings of words) and what follow are the *vAchagams* (words). In appiLLai’s interpretation, *Ittiya thIyum iruvisumbum* alone is meaning of words. Those which precede and succeed this are words.
+
+**kEtta manuvum . . . .dhaRpu** – Just as mentioned in thaiththirIya samhithai 2-2 “*yadhyai kincha manuavadhath thath bhEshajam*” (whatever has been mentioned by manu is medicine), manusmruthi which has been quoted in vEdhas, and the four vEdhas themselves which have been taught by *AchArya* (teacher) and heard by *Sishya* (due to which they are called as *Sruthi*) have the nature of total truth since they have been created by the *AScharya bhUtha* (amazing entity, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)) through his *sankalpa* (will). This implies that the connection between a word and its meaning has been created by emperumAn’s *sankalpa*.
+
+**mAyai** – this refers to the knowledge through *sankalpa* (will) as brought out by *Arsha nigaNdu* (lexicon) saying “*mAyA vayunam gyAnam*” kaNNa (krishNa) also mentioned in [SrI bhagavath gIthA 4-6](http://githa.koyil.org/index.php/4-6/) “*Athma mAyayA sambhavAmi*” (I am born out of my will). *dhaRpu* – *thathvam*; truth.
+
+We will take up the 77^(th) pAsuram next.
 </details>
 </details>
 
@@ -4184,6 +10409,90 @@ I worshipped him and all my sins went away:
 “तडङ्गडलै कऱ् कॊण्डु तूर् त्त कडल् वण्णन्” – श्रीरामवातारियागि समुद्रक्कॆ सेतुवॆ कट्टि लङ्कॆयन्नु ध्वंस माडिद भगवन्तन वर्णनॆ इदु.
 
 आळ्वाररु हेळुत्तारॆ- नानु कडुपापि. नानु भगवन्तनल्लि शरणुहॊक्कॆनॆन्दु नन्नल्लि कृपॆतोरिदनु. कॆट्टवनाद नन्नन्नु यथवत्तागि तिळिदुकॊळ्ळलु यत्निसदॆये, नन्न क्रूर पापगळॆल्लवू नीगुवन्तॆयू, नन्न मनस्सु अवनिन्द चलिसिहोगदन्तॆ निश्चलवागिरुवन्तॆयू, नन्नमनस्सन्नु शुद्धपडिसिद्दानॆ.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**तड कडलै** = परन्द तॆऱ्‌कु समुत्रत्तै  
+**कल् कॊण्डु** = मलैगळिऩाल्  
+**तूर्त्त** = अणैसॆय्दु अडैत्तवऩुम्  
+**कडल् वण्णऩ् ताऩ्** = कडल् पोऩ्ऱ करुनिऱ मुडैयऩुमाऩ ऎम्बॆरुमाऩ्  
+**ऎऩ्ऩै** = (तोषमे वडिवॆडुत्तवऩाऩ) ऎऩ्ऩै  
+**तऱ्‌पु** = उळ्ळबडिये  
+**अऱियाऩ् एलुम्** = अऱिन्दिलऩायिऩुम्,  
+**ऎऩ् कॊण्ड** = ऎऩ्ऩैक् कॊळ्ळै कॊण्डिरुक्किऱ  
+**वॆम् विऩैयुम्** = कॊडिय पावङ्गळ् यावुम्  
+**नीङ्ग** = ऎऩ्ऩै विट्टु नीङ्गुम्बडियाग  
+**कण्डु** = अऴगिय तिरुक्कण्गळाले कुळिरक् कडाक्षित्तु  
+**मऩम्** = तऩदु तिरुवुळ्ळत्तै  
+**विलङ्गा** = वेऱु ऎङ्गुम् विलगिप् पोगादबडि  
+**वैत्ताऩ्** = (ऎऩ्मीदे ऒरु मडैप्पडुत्ति) वैत्तरुळिऩऩ् (आगैयाले)  
+**ए विऩैयुम्** = पाबमॆऩ्ऱु पेर्बॆऱ्‌ऱवै यडङ्गलुम्  
+**मायुम्** = उरुवऴिन्दुबोम्
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+ऎऩ्ऩुडैय कुऱ्‌ऱमिगुदियै नोक्कि ऎम्बॆरुमाऩ् ऎऩ्ऩै इगऴामल्, ऎऩ्ऩुडैय समस्त करुमङ्गळुम् उरुमाय्न्दु पोम्बडियागत् तऩ् तिरुवुळ्ळत्तै ऎऩ्बक्कलिले वैत्तरुळिऩाऩॆऩ्गिऱार्। कडल्वण्णऩ् ताऩ् ऎऩ्ऩैत् तऱ्‌पु अऱियाऩेलुम् – आऴ्वारागिय तम्मै ऎम्बॆरुमाऩ् उळ्ळबडि यऱिन्दिलऩॆऩ्गिऱ इदऩ् करुत्तु यादॆऩिल्, इवर् कुऱ्‌ऱङ्गळुक्कुक् कॊळ्गलमायिरुप्पवर्, इविडत्तिल् ऒरुवगैक्कुणमुम् किडैयादु“ ऎऩ्ऱु अऱिन्दुगॊळ्ळ वेण्डियिरुक्क अप्पडियऱिन्दु कॊण्डिलऩ् ऎऩ्गिऱार् नैच्या नुसनदान निष्टैयिऩाल्। (ऎम्बॆरुमाऩै नाम् उळ्ळबडि अऱिगैयावदु –ऒरुवगैक् कुऱ्‌ऱङ्गुऱैयुमऱ्‌ऱ कुणनिदि ऎऩ्ऱु अऱिवदाम्। अप्पॆरुमाऩ् नम्मै उळ्ळबडि यऱिगैयावदु ‘ऒरुवगैक्कुणमुमऱ्‌ऱ तोषनिदि‘ ऎऩ्ऱु अऱिवदाम्। अवऩै नाम् उळ्ळबडियऱियप् पॆऱ्‌ऱाल् अवऩिडत्तिल् नमक्कु अऩ्बु करैबुरळुम्, नम्मै अवऩ् उळ्ळबडियऱिन्दु कॊण्डाल् नम्मिडत्तिल् अवऩुक्कु इगऴ्च्चियुण्डागुम्।) इङ्गु आऴ्वार्दम्मिडत्तिल् ऎम्बॆरुमाऩुक्कु इगऴ्च्चि पिऱवामल् विरुप्पमे पॆरुगिच् चॆल्गिऩ्ऱमैक्कुक् कारणम् इवरुडैय ञाऩबक्ति मुदलिय कुणङ्गळैक् कण्डे, अप्पडियिरुन्दुम् आऴ्वार् नैच्यानुसन्दाऩ वुऱैप्पिऩाल् ‘ऎऩ् ऱ्‌ऱङ्गुळैगळै ऎम्बॆरुमाऩ् तॆरिन्दुगॊळ्ळामैयिऩाल् मेल्विऴुगिऱाऩ्‘ ऎऩ्गिऱार्। तडङ्गडलैक् कऱ्‌कॊण्डु तूर्त्तदु श्रीरामावदारत्तिल्। ऎऩ् + कॊण्ड, एऱ्‌कॊण्ड। मूऩ्ऱामडियिऩ् मुदलिल् ‘ऎव्विऩैयुम्‘! ऎऩ्ऱुमॆडुक्कलाम्, ‘वॆव्विऩैयुम्‘ ऎऩ्ऱॆडुप्पदु मोऩैयिऩ्बत्तुक्कु ऒक्कुम्।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says “Let [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)’s *sankalpa*, the words and their meanings etc remain. After seeing how he showered his distinguished grace on me, who is the epitome of all the faults, how can I praise the human beings with my tongue?”
+
+Let us go through the pAsuram and its meanings:
+
+*thaRpennaith thAnaRIyAnElum thadangadalaik*  
+*kaRkoNdu thUrththa kadal vaNNan eRkoNda*  
+*vevvinaiyum nInga vilangA manam vaiththAn*  
+*evvinaiyum mAyumAl kaNdu*
+
+****Word for Word Meanings****
+
+thadam kaladai – expansive ocean  
+kal koNdu – with mountains  
+thUrththa – one who built a dam and blocked it  
+kadal vaNNan thAn – [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who has a dark complexion similar to the ocean  
+ennai – me (who is the epitome of all faults)  
+thaRpu – real nature  
+aRiyAnElum – even if (he is) not aware of  
+en koNda – having stolen me  
+vevvinaiyum – all the cruel sins  
+nInga – to leave  
+kaNdu – thinking with his heart  
+manam – his divine mind  
+vilangA – not going elsewhere  
+vaiththAn – mercifully kept (in a focussed way)
+
+(Hence)  
+evvinaiyum – all those which are known as sins  
+mAyum – will be destroyed  
+Al – how wonderful
+
+****vyAkyAnam****
+
+**thaRpennaith thAnaRIyAnElum** – even if he did not know me, as I am \[ i.e. my true nature\]. This [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) has said of himself in thiruchchandha viruththam 90 “*kulangaLAya IriraNdil onRilum piRandhilEn, nalangalAya naRkalaigaL nAlilum navinRilEn pulangaLaindhum venRilEn poRiyilEn*” (I am not born in any of the four *varNas* (classification of society based on qualities and activities), I have not learnt any of the four vEdhas which show correct path to all, I have not won over the five senses and I am trapped in worldly pursuits such as Sabdham (sound) etc ). Even if [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) does not know that I have such faults…..
+
+**thAnaRiyAnElum** – Just as mentioned in “*yassarvagya: sarvavith*” even if he, who is the omniscient, does not know my faults. *ennaith thAnaRIyAnElum* – Instead of saying ‘my faults’ why is [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) saying ‘me’? Since [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) feels that he is the epitome of all faults, he says ‘me’ instead of ‘my faults’. *aRiyAnElum* – has it not been mentioned “*avigyAtha hi bhakthAnAm Agassu kamalEkshaNa:*” (when it comes to the faults of his devotees, the lotus-eyed ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)) remains ignorant)?
+
+**thadangadalaik kaRkoNdu thUrththa kadal vaNNan** – he built a dam in the huge ocean with stones; he has dark and cool form, just like the ocean; he has qualities such as profundity etc similar to the ocean. He built a dam across the ocean with stones which would normally sink in the ocean, and achieved a feat which no one else can, in line with his quality of having *agadithagatanA* skill (achieving the impossible).
+
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) achieved such feats not only for [pirAtti](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) (sIthAppirAtti, for rescuing whom he built the dam) but also for me . . . .
+
+**eRkoNda vevvinaiyum nIngak kaNdu** – when I was fully transformed like an insentient entity being enveloped by all the sins, he graced me such that all the sins ran helter skelter, just as mercifully mentioned by [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) in periya thiruvandhAdhi “*vAnO maRi kadalO mArudhamO thIyagamO kAnO orungiRRum kaNdilamAl*” (How strange! After attaining emperumAn, we have not seen where the sins covering us went. Did they disappear in the sky or in the ocean or in the wind or in fire or in the forest?) *vevvinai* – cruel sins; some people split this as *ev vinay* – all the sins.
+
+**vilangA manam kaNdu vaiththAn** – he kept me in his mind through his *sankalpa* (divine will) and did not look at anything else. Just as [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) has mercifully mentioned in periya thiruvandhAdhi 68 “*kallum kanaikadalum vaigundha vAnAdum pullenRozhindhana*” and [periyAzhwAr](http://acharyas.koyil.org/index.php/periyazhwar/) in periyAzhwAr thirumozhi 5-4-9 “*panikkadalil paLLigOLaip pazhagavittu Odivandhu* ” [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) left everything else and thought only of me.
+
+**aRiyAnElum – manam vaiththAn** – even if emperumAn did not know my faults, he kept his mind on me. One who did not know, started knowing. One, who did not know my faults, multiplied my qualities ten times or hundred times and started engaging with me. One who is *avigyAthA* (one who does not know faults) became *sahasrAmsu* (knowing (qualities) thousand times) \[from SrI vishNu sahasranAmam\].
+
+**eEvvinaiyum mAyumAl** – once he keeps his mind on me, is there any way by which the sins will not be destroyed? Thus, all sins such as *bhagavathapachAram* (disrespectful acts towards [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)), *bhAgavathapachAram* (disrespetful acts against emperumAn’s followers) and *asahyApachAram* (disrespectful acts against anyone without any reason) will get destroyed. The pathos behind this is that this is the *agadithagatanA* (doing the impossible) act carried out by emperumAn towards me.
+
+We will take up the 78^(th) pAsuram next.
 </details>
 </details>
 
@@ -4241,6 +10550,82 @@ What will happen to people if they really see Māl and worship him?
 
 आळ्वाररु हेळुत्तारॆ- कामन ऒडलन्नु सुट्टु भस्म माडिद शिवनु, उमॆय तपस्सिन फलवागि, आकॆय कैहिडियुवन्तायितु. तनगॆ जयवन्नु सिद्धिसिदवन हॆसरन्नु उमॆयु शिवनिगॆ हेळुत्तिद्दागले अवनिगॆ महदानन्दवायितु. दिव्यप्रभॆयन्नु कण्डनु. हीगिरुवल्लि भगवन्तनन्नु प्रत्यक्षवागि कण्डु अवन तिरुवडिगळिगॆ ऎरगिदवरिगॆ इन्नॆष्टु आनन्दवागुवुदो काणॆनल्ल\!
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**कामऩ्** = मऩ्मदऩुडैय  
+**उडल्** = सरीरत्तै  
+**कॊण्ड** = नीऱाक्किऩ  
+**तवत्ताऱ्‌कु** = तबस्वियाऩ परम सिवऩुक्कु  
+**उमै** = (मऩैवियाऩ) पार्वदि याऩवळ्  
+**उणर्त्त** = तॆरिविक्क,  
+**वण्डु अलम्बुम् तार् अलङ्गल् नीळ्मुडियाऩ तऩ् पॆयर्गेट्टिरुन्दे** = वण्डुगळ् ऒलिक्कप् पॆऱ्‌ऱ पूमालयै नीण्ड तिरुवबिषेगत्तिलुडैयऩाऩ ऎम्बॆरुमाऩुडैय तिरुनामङ्गळैक् केट्ट मात्तिरत्तिलेये  
+**अङ्गु** = अप्पोदे  
+**आर् अलङ्गल् आऩमै** = मिगवुम् असैन्दु पोऩमैयै  
+**आय्न्दाल्** = आराय्न्दु पार्क्किल्,  
+**कण्डु वणङ्गिऩार्क्कु** = नेरेगण्डु वणङ्गुमवर्गट्कु  
+**ऎऩ् आम् कॊल्** = ऎप्पडिप्पट्ट विगारमुण्डागुमो (ऎऩ्बदु सॊल्ल मुडियादु)
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+ऎम्बॆरुमाऩुडैय तिरुनामत्तै यात्रुच्चिगमागक् केट्कप्पॆऱ्‌ऱ परमसिवऩ् विगारमडैन्ददे वासामगोसरमॆऩ्ऱाल् ऎम्बॆरुमाऩै साक्षात्ताग सेविक्कप्पॆऱुमवर्गळ् पडुम्बाडु सॊल्लक्कूडियदो? ऎऩ्गिऱार्। तिरुवाय्मॊऴियिल्, (६-७-३) उण्णुञसोऱु परुगु नीरिल् मूऩ्ऱाम्बाट्टिल् “कोवैवाय् तुडिप्प मऴैक्कण्णॊडु ऎऩ्सॆय्युङ्गॊलो“ ऎऩ्ऱविडत्तु ईडुमुप्पत्ताऱायिरप्पडि तिव्यसूक्तिगळ् उऱ्‌ऱु नोक्कत्तक्कऩ, (अवऱ्‌ऱै इङ्गु अनुवदिप्पोम्।) “(ऎऩ्सॆय्युङ्गॊलो)। सॊल्लमाट्टाळ्, तविरमाट्टाळ्, अऴाडिदाऴियमाट्टाळ्, ऎङ्ङऩे पडुगिऱाळो!। नम्मैयुम् पिऱरैयुंविट्टु अवऩ् तिरुनामङ्गळै यनुबविक्किऱ पोदैयऴगु काणप्पॆऱ्‌ऱोम्, अवऩ्ऱऩ्ऩैये कण्डु अनुबविक्किऱ पोदैयऴगु काणप्पॆऱ्‌ऱिलोमे! अनुसन्दाद वेळैयिऱ्‌पोलऩ्ऱिऱे कण्डाल् पिऱक्कुम् विगारङ्गळ् ‘कामऩुडल्गॊण्ड तवत्ताऱ्‌कु उमैयुणर्त्त वण्डलम्बुन् दारलङ्गळ् नीण्मुडियाऩ्ऱऩ् पॆयरे केट्टिरुन्दु अङ्गारलङ्गलाऩमैयाल् –कण्डु वणङ्गिऩार्क्कु ऎऩ्ऩाङ्गॊल्! ऎऩ्ऱिऱे यिरुप्पदु“। परमसिवऩुक्कुप् पार्वदि पगवन्नामत्तै युणर्त्तिऩविदम् अव्विडत्तु अडैयवळैन्दा ऩरुम्बदवुरैयिऱ्‌ काणप्पडुगिऩ्ऱदु। –ऒरुगाल् रुत्रऩ् त्यानबरऩायिरुक्कक्कण्ड पार्वदि याऩवळ् ‘ऎल्लारुम् उम्मै उबासनैबण्णानिऱ्‌क नीर् यारै उबासिक्किऩ्ऱीर्? उमक्कुम् उबास्य विषयम् ऒऩ्ऱुण्डो? ‘कम्॥।महेच्वर:’ऎऩ्ऱु केट्टाळाम् इप्पडि इवळ् केट्टदऱ्‌कुप् परमसिवऩ् “श्रीमन्नारायणऩै उबासिक्किऱेऩ्“ ऎऩ्ऱु मऱुमॊऴि कूऱवेण्डि अत्तिरुनामत्तै स्मरित्तमात्तिरत्तिलेये ‘कालाऴुम् नॆञ्जऴियुम् कण्सुऴलुम्‘ ऎऩ्ऱुम् ‘उळ्ळॆलामुरुगिक् कुरल् तऴुत्तॊऴिन्देऩुडम्बॆलाङ् गण्णनीर्सोर‘ ऎऩ्ऱुञ् जॊल्ललाम्बडि विगारमडैन्दाऩाम्। उमै उणर्त्त –‘नीर् यारै उबासिक्किऱीर्? ऎऩ्गिऱ केळ्वि वियाजत्ताले पगवन्नामङ्गळैच् चिवबिराऩुक्कुप् पार्वदि उणर्त्तिऩळॆऩ्ग। इन्द प्रसङ्गत्ताल् पगवन्नामङ्गळै स्मरिक्कप्पॆऱ्‌ऱ सिवबिराऩ् सॆङ्गण्माल् नामङ्गळैच् चॆविक्किऩ्बमागक् केट्क विरुम्बि अप्पार्वदियैये पाडच्चॊल्ल, अप्पडिये अवळ्बाड, तॆऩ्ऱलुम् सिऱुदुळियुम् पाट्टाऱ्‌पोले इऩिदागक् केट्टुक्कॊण्डिरुन्ददु उळ्गुऴैन्दाऩॆऩ्ब। उमै –“उमा“ ऎऩ्ऩुम् वडसॊल् ऐयीऱायिऱ्‌ऱु। आर् अलङ्गल् आऩमै – ‘अलङ्गल्‘ ऎऩ्ऱु मालैक्कुम् असैवुक्कुम् पॆयर्। मुडित्तुवाडिऩ पूमालैबोले तुवण्डु विऴुन्दाऩ् सिवऩ् ऎऩ्ग। ‘आऩमैयाल्‘ ऎऩ्ऱविडत्तुळ्ळ ‘आल्‘ ऎऩ्बदै ‘आय्न्दु‘ ऎऩ्ऱदोडु कूट्टि ‘आय्न्दाल्‘ ऎऩ्ऱाक्कियुरैक्कप्पट्टदु। उळ्ळबडिये उरैक्कवुमाम्
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+Let the unseen benefit of removal of sins be there; [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) wonders at the joy that those who see him and worship him have. If we look at the transformation in rudhra, who is full of thamO guNam (ignorance, laziness etc) and who is always angry, on hearing the divine names of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) by
+chance, should we say anything about those who see him directly and worship him?
+
+Let us go through the pAsuram and its meanings:
+
+*kaNdu vaNanginarkku ennAngol kAmanudal*  
+*koNda thavaththARku umai uNarththa vaNdalambum*  
+*thAralangal nINmudiyAn than peyarE kEttirundhu angu*  
+*Aralangal AnamaiyAl Ayndhu*
+
+****Word for Word Meanings****
+
+kAman – manmadhan’s  
+udal – body  
+koNda – one who turned it into ashes  
+thavaththARku – Siva who carries out the penance  
+umai – (his wife) pArvathi  
+uNarththa – as she indicated  
+vaNdu alambum thAr alangal nIN mudiyAn than peyarE kEttirundhu – on hearing the divine names of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who dons garland on his long crown, and on which beetles keep swarming  
+angu – at that moment itself  
+Ar alangal Anamai – becoming transformed  
+AyndhAl – if one were to analyse  
+kaNdu vanaginArkku – those who see and worship  
+en Am kol – what sort of transformation will take place? (cannot be said easily)
+
+****vyAkyAnam****
+
+**kAman udal koNda thavaththARku** – to rudhra who carries out penance, and who burnt the body of kAma (manmadha) who created love (in him) towards his wife (pArvathi). To rudhra who has such a cruel nature that he would spend the strength of all his penance in destroying the person who created desire in him.
+
+**udal koNda thavaththARku** – the benefit of carrying out penance is to destroy someone. One who is so hard hearted. The implied meaning is that such a hard hearted person melted on hearing the divine names of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+
+**umai uNarththa** – pArvathi says. This narrative is as follows: Once when rudhra was meditating, pArvathi asked him “*kam thvamarchayasE dhEva! kim dhaivamadhikam thava* I *japahOma namaskArai: tham vadhasva mahESvara* II” (Oh Lord! Who are you worshipping through *japa* (prayers), *hOma* (ritual by growing fire), *namaskAra* (salutation)? Who is the deity who is superior to you? mahESvara! Please tell me about him). She started singing the divine names of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in a way which was sweet to the ears. rudhra asked her to sing the divine names more and more and became very emotionally weak.
+
+**umai uNarththa** – hearing her recite the divine names of emperumAn as pArvathi was asking him doubts by chance, rudhra started hearing from her, matter relating to emperumAn, thus changing the order of teacher – student (the student became teacher and teacher became student).
+
+**vaNdalambum thAralangal nINmudiyAn than peyarE kEttirundhu** – the moment he heard and meditated on the divine names of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), on whose long crown thuLasi garlands were decorated and on which beetles came to swim in the nectar.
+
+**vaNdalambum thAralangal nINmudiyAn** – [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully said in [thiruvAimozhi 1-9-7](https://divyaprabandham.koyil.org/index.php/2015/10/thiruvaimozhi-1-9-7-tholinai-melum/) “*sudar mudi mElum punaindha thaNNandhuyAyudai ammAn*” (my lord who has cool thuLasi on his resplendent crown); *vaNdalambu* – some interpret this as beetles humming.
+
+**nIN mudiyAn** – [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) has a long crown which manifests his supremacy, as mercifully mentioned by [kUraththAzhwAn](http://acharyas.koyil.org/index.php/kuraththazhwan/) in SrI varadharAja sthavam “*AdhirAjyamadhikam bhuvanAnAmISa thE piSunayan kila mouli:*” (your crown bears the tale that you are the lord of all the worlds).
+
+**angu AralangalAnamai AyndhAl kaNdu vaNanginArkku ennAngol** – as soon as one hears emperumAn’s divine name, just as mercifully sung by various [AzhwArs](http://acharyas.koyil.org/index.php/azhwars/) “*kAlAzhum nenjazhiyum kaN suzhalum*” (I will be unable to stand as legs will wobble, heart will sink, eyes will roll), “*uLLelAmurugi kural thazhuththozhindhEn*” (heart melted and voice stammered), “*AhlAdhaSItha nEthrAmbU: pulakIkrutha gAthravAn sadhA paraguNAvishta:*” (the devotee on hearing the divine names of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), will have tears of joy and goose pimples, being enslaved by the superior qualities of emperumAn). When one analyses these situations, in all of which the devotee hears the divine names of emperumAn, what will be the state of those who see emperumAn directly and worship him? *alangal* – weariness; faintness.
+
+**AralangalAnamai** – becoming very weary; alternatively, *alangal* could also mean garland, hence people would interpret this as – devotees withering and falling down like a garland which has dried up fully.
+
+We will take up the 79^(th) pAsuram next.
+</details>
 </details>
 
 ## ७९ आय्न्दु कॊण्डादि
@@ -4291,6 +10676,91 @@ they will quickly go to Vaikuṇṭam:
 भगान्तनल्लि निश्चलवाद भक्तियन्निडुवुदर फलवेनॆम्बुदन्नु इल्लि हेळलागुत्तदॆ. 
 
 आळ्वाररु हेळुत्तारॆ- सर्वेश्वरने ऎल्लक्कू आदि मत्तु कारणनु ऎन्दु तिळिदु, अवनन्नु भक्त्यादरगळिन्द तम्म अन्तरङ्गदल्लि नॆलॆगॊळिसिकॊण्डु, ऎडॆबिडदन्तॆ पूजिसुववरु, तमगॆ अण्टिकॊण्डिरुव \(तम्म\) देहवन्ने ऒन्दु भरिसलारद व्याधि, कुन्दक, ऎन्दु भाविसुत्तारॆ. अवरु देहपोषणॆय कडॆगॆ मनस्सन्नु हरियगॊडुवुदिल्ल. भक्तिपोषणॆगू आत्मद उज्जीवनद कडॆगू ऎडॆबिडदॆ यत्निसुत्तारॆ. अन्थवरिगॆ बेगलॆ वैकुण्ठवु दॊरकुवुदु.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**आदि** = जगत्कारणबूदऩाऩ  
+**पॆरुमाऩै** = सर्वेच्वरऩै  
+**अऩ्बिऩाल्** = प्रेमत्तुडऩ्  
+**आय्न्दु कॊण्डु** = अनुसन्दित्तुक् कॊण्डु  
+**वाय्न्द मऩत्तु** = (तमदु) पाङ्गाऩ नॆञ्जिले  
+**इरुत्त वल्लार्गळ् तामुम्** = निलै निऱुत्तिक्कॊळ्ळ सक्तराऩवर्गळ्  
+**तम् वैगुन्दम्** = तङ्गळुक्कॆऩ्ऱु एऱ्‌पट्टुळ्ळ परमबदत्तै  
+**विरैन्दु** = सीक्किरमाग  
+**काण्बार्** = काणविरुम्बमुडैयराय्  
+**एय्न्द** = आत्मावोडु सॆऱिन्द  
+**तम्मॆय्** = तङ्गळुडैय उडम्बै  
+**कुन्दम् आग** = वियादियाग  
+**विरुम्बुवर्** = ऎण्णुवर्
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+पगवत् विषयत्तिल् रुसिडैयवर्गळ् ऎम्बॆरुमाऩै यनुबविप्पदऱ्‌कु एगान्दमाऩ परमबदत्तै यडैयवेणुमॆऩ्ऩुम् विरैविऩाल् तत्विरोदियाऩ तङ्गळ् सरीरत्तै वियादियागक् कॊण्डु तङ्गळुडैय वाय्न्दमऩत्तिले अवऩै इरुत्तवेणुमॆऩ्ऩुम् विरुप्पमुडैयवर्गळ्, तङ्गळुक्कॆऩ्ऱे एऱ्‌पट्टिरुक्किऱ श्रीवैगुण्डत्तै ‘पॆऱ्‌ऱबोदु पॆऱुगिऱोम्‘ ऎऩ्ऱु आऱियिरुक्कैयऩ्ऱिये ‘कूविक्कॊळ्ळुङ् गालमिऩ्ऩङ्गुऱुगादो‘ ऎऩ्ऱु विरैन्दवराय्क्कॊण्डु, ‘अदऱ्‌कु इडैयूऱायिरुक्किऩ्ऱ इव्वुडल् ऎऩ्ऱैक्कुत् तॊलैयप्पोगिऱदु!‘ ऎऩ्ऱु वियादियैक् कऴिक्क विरुम्बिक् किडप्पारैप् पोले किडप्पर्गळ् ऎऩ्ऱारायिऱ्‌ऱु। “वडुग पाषैयिल् कुन्दमॆऩ्ऱु वियादिक्कुप् पॆयर्“ ऎऩ्बदु पूरुवर्गळिऩ् वियाक्कियाऩ वाक्कियम्।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) had mentioned that the joy of those who see him directly is huge. When asked if engagement with this *SarIra* ( body) will not be a hurdle to this joy, he says that those who have the zeal to reach *paramapadham* (SrIvaikuNtam) thinking of [sarvESvara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) constantly, will think of the *SarIra* as a disease as mentioned in the saying “*SarIram vraNavath paSyEth*” (let him see the body as a wound) and hence engagement with this body will not be a hurdle to the joy born out of experiencing [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+
+Let us go through the pAsuram and its meanings:
+
+*Ayndhu koNdu AdhipperumAnai anbinAl*  
+*vAyndha manaththiruththa vallArgaL Eyndha tham*  
+*meykundhamAga virumbavarE thAmum tham*  
+*vaigundham kANbAr viraindhu*
+
+****Word for Word Meanings****
+
+Adhi – one who is the cause for the universe  
+perumAnai – [sarvESvara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) (lord of all)  
+anbinAl – with affection  
+Ayndhu koNdu – meditating  
+vAyndha manaththu – (their) apt hearts  
+iruththa vallAr thAmum – those who are capable of establishing  
+tham vaigundham – the *paramapadham* which is there for them  
+viraindhu – quickly  
+kANbAr – desirous of seeing  
+Eyndha – fitting with the soul  
+tham mey – their bodies  
+kundham Aga – as disease  
+virumbuvar – will consider
+
+****vyAkyAnam****
+
+**Ayndhu koNdu AdhippirAnai anbinAl** – meditating on [sarvESvara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), who is the cause for the universe, with love. Has it not been said in atharvaSikai “*kAraNam thu dhEya:*” (only the entity which created the universe is apt for meditation)?
+
+**vAyndha manaththiruththa vallArgaL** – those who are capable of keeping in their hearts, which will not say “No” when they wish to keep [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in their hearts
+
+**vAyndha manam** – it is the mind which will be ahead of the person himself in attaining emperumAn as mentioned in periya thiruvandhAdhi 1 “*mundhuRRa nenjE*” (Oh heart which is ahead of me!) and in [thiruvAimozhi 1-7-8](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-7-8-ennai-negizhkkilum/) “*ennai negizhkkilum ennudaiya nannenjam thannai agalvikkath thAnum killAn ini*” (even if he could separate from me, he is not capable of separating from my heart). It is the heart on which emperumAn falls head over heels, as mentioned in thiruvAimozhi 10-8-6 “*iruppEn enRu en nenju niRaiyap pugundhAn*” (he entered my heart completely saying that he would like to stay there).
+
+**AdhipperumAnai vAyndha manaththiruththa vallArgaL** – those who are capable of firmly establishing the causative entity in their hearts as mentioned in [thiruvAimozhi 2-6-7](https://divyaprabandham.koyil.org/index.php/2016/04/thiruvaimozhi-2-6-7-mudiyadhadhu-en/) “*muzhuvEzh ulagumuNdAn ugandhu vandhu adiyEnuL pugundhAn agavalvAnumallan ini*” (the one who swallowed all the worlds, entered my heart desirously and will not separate from it, henceforth).
+
+**manaththiruththa vallArgaL** – [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) emphasises that it is very difficult to keep [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in the mind which always prevaricates as mentioned in[SrI bhagavath gIthA 6-34](http://githa.koyil.org/index.php/6-34/) “*chanchalam hi mana:*” (mind always prevaricates) and in periya thirumozhi 1-1-4 “*ninRavA nillA nenju*” (heart which is not steady).
+
+**vallArgaL thAmum** – this describes the greatness of those who are capable of achieving this feat.
+
+**vallArgaL thAmum** – these people who have the interest in matters relating to emperumAn who is the means (to attain him).
+
+**tham vaigundham viraindhu kANbAr** – those who are desirous of reaching soon that paramapadham wherein there will be no hurdle for experiencing [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+
+**tham vaigundham** – that paramapadham which *[sarvESvara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)*, the eternal prince of SrIvaikuNtam, has created for his followers as mentioned in purusha sUktham “*marIchInAm padham*” and in [thiruvAimozhi 3-9-9](https://divyaprabandham.koyil.org/index.php/2016/10/thiruvaimozhi-3-9-9-vay-kondu/) “*vAnavar nAdu*”.
+
+**viraindhu kANbAr** – instead of patiently waiting, saying “we will attain it when it comes”, being in a hurry to see, just like hurrying to see something which has been lost.
+
+**Eyndha tham meygundhamAgavE virumbuvar** – because of that desire (to see SrIvaikuNtam) they will consider their physical bodies, fitting with them, as disease only.
+
+**Eyndha tham mey** – even after getting knowledge, considering their bodies which are united together with souls
+
+**kundhamAgavE virumbuvar** – they will consider their bodies as hurdles in attaining *SrIvaikuNtam*. Instead of thinking of bodies as cause for joy or cause for joy and sorrow, they will consider their bodies as cause for only sorrow. *kundham* – disease.
+
+We will move on to the 80^(th) pAsuram next.
 </details>
 </details>
 
@@ -4345,6 +10815,93 @@ and will open the door to moksha:
 
 आळ्वाररु हेळुत्तारॆ- हिन्दॆ, ऒन्दु कालदल्लि, प्रळय जलवु ऎल्लॆल्लू हरडिकॊण्डाग, सृष्टियॆल्लवू नाशवागदन्तॆ भगवन्तनु इडिय ब्रह्माण्डवन्ने कबळिसि, तन्न हॊट्टॆयल्लि सूक्ष्मरूपदल्लि इट्टुकॊण्डु, मरुसृष्टियवरॆगॆ अदन्नु रक्षिसिदनु. आश्चर्यकारकनाद आ सर्वेश्वरनु श्रीकृष्णनागि अवतरिसि, भूलोकदल्लि जनरु बाय्तुम्ब कॊण्डाडुत्तारॆ. अवुगळन्नु नॆनॆनॆनॆदु कुणिदु नलियुत्तारॆ. जनरे, नीवू सह, भगवन्तन दिव्याद्भुत लीलॆगळन्नु मनसारकेळि हर्षिसि. इदरिन्द निमगॆ घोरवाद नरकबाधॆ तप्पुवुदु. मत्तु, भगवन्तन ऒड्डोलगद बागिलु तॆरॆयुवुदु. बेगलॆ, नीवु अदन्नु पडॆदुकॊळ्ळुववरागि.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**उलगम्** = सिऱन्द पागवदर्गळ्  
+**परन्दु** = ऎङ्गुत् तिरिन्दु  
+**पाडिऩ** = पाडिऩ पाडल्गळैयुम्  
+**आडिऩ** = आडिऩ आट्टङ्गळैयुम्  
+**केट्टु** = केट्टदऩाल्  
+**पडु नरगम् वासल्** = क्रूरमाऩ नरगङ्गळिऩ् वासल्गळिलिरुन्द  
+**कदवु** = कदवुगळ्  
+**वीडिऩ** = विट्टॊऴिन्दऩ (नरग वासल्गळ् पाऴाय्प् पोयिऩ) (आऩबिऩ्बु)  
+**मेल् ऒरुनाळ्** = मुऩ्ऩॊरु कालत्तिल्  
+**वॆळ्ळम् परक्क** = पिरळय वॆळ्ळम् परविऩबोदु  
+**उलगम्** = उलगङ्गळै यॆल्लाम्  
+**करन्दु** = (तिरुवयिऱ्‌ऱिल्) मऱैत्तु वैत्तु  
+**कात्तु अळित्त** = तुऩ्बङ्गळैप् पोक्कि रक्षित्त  
+**कण्णऩ्** = कण्णबिराऩै  
+**विरैन्दु अडैमिऩ्** = सीक्किरमागच् चॆऩ्ऱु पणियुङ्गोळ्
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+मुऩ्बु पिरळयम् वरुगिऱदॆऩ्ऱु उलगङ्गळैयॆल्लाम् तिरुवयिऱ्‌ऱिले वैत्तु, पिरळयप्पॆरुवॆळ्ळम् तेडिवन्दालुम् अत्तऩैबोदुम् तॆरियादबडि मऱैत्तु कात्तु रक्षित्तरुळिऩ कण्णबिराऩै विरैन्दु अडैयुङ्गोळ् ऎऩ्गिऱार् मुऩ्ऩडिगळाल्। इप्पडि पगवत् पजनम् पण्णिऩाल् नरगवासऱ्‌कदवुगळ् वेर्बऱियुण्डु नरगमे ऒऴिन्दुबोम् ऎऩ्ऱु ऎदिर्गाल निगऴ्च्चि कूऱवेण्डुमिडत्तु, तेऱ्‌ऱत्तिऩाल् इऱन्दगाल निगऴ्च्चियागवे पिऩ्ऩडिगळिऱ्‌ कूऱुगिऩ्ऱार्। ऒरुवऩै ‘इङ्गे वा‘ ऎऩ्ऱऴैक्क, अदऱ्‌कु अवऩ् इरुन्दविडत्तिलिरुन्दु कॊण्डे ‘वन्दुविट्टेऩ्‘ ऎऩ विडैयळित्ताल् ‘उडऩे (कालदामदमिऩ्ऱि) वन्दुविडुवेऩ्‘ ऎऩप् पॊरुळ्बडुदल्बोल, इङ्गुम् ‘पडुनरग वासऱ्‌कदवु वीडिऩ‘ ऎऩ्ऱु इऱन्द कालमागच् चॊल्लप्पट्टुळ्ळदु ऎदिर्गालमागप् पॊरुळ्बडलाम्। अऩ्ऱिये, इदुवरैयिल् पल पागवद च्रेष्टर्गळ् पगवत् पजनम्बण्णि मगिऴ्च्चिक्कुप् पोक्कुवीडाग आट्टमुम् पाट्टमुम् सॆय्ददऩाल् नरगवासल् पुल्मूडिप् पोयिऱ्‌ऱु ऎऩ्ऩुम्बडियाग अवर्गळ् नऱ्‌कदि पॆऱ्‌ऱार्गळादलाल् अप्पडि नीङ्गळुम् नऱ्‌कदि पॆऱुमाऱु कण्णऩै विरैन्दडैयुङ्गळ् ऎऩ्बदागवुम् उरैक्कलाम्। ‘उलगमॆऩ्बदु उयर्न्दोर्माट्टे‘ ऎऩ्ऱ तॊल्गाप्पियत्तै यडियॊऱ्‌ऱि इङ्गु ‘उलगम्‘ ऎऩ्बदऱ्‌कु ‘सिऱन्द पागवदर्गळ्‘ ऎऩ्ऱु पॊरुळ् कॊळ्ळप्पट्टदु। ‘पाडिऩ‘ ऎऩ्बदुम् ‘आडिऩ‘ ऎऩ्बदुम् इरण्डऩुरुबु तॊक्क विऩैयालणैबुम् पॆयर्गळ्। “अऱिविलामणिच् रॆल्लामरङ्गमॆऩ्ऱु अऴैप्परागिल्, पॊऱियिल् वाऴ्नरगम् ऎल्लाम् पुल्लॆऴुन्दॊऴियु मऩ्ऱे“ ऎऩ्ऱ तिरुमालैप् पासुरम् पिऩ्ऩडिगट्टुच् चार्बाग अनुसन्दिक्कत्तगुम्।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+When [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) was told “Let the knowledgeable consider their bodies as disease. For us the connection with samsAram (materialistic realm) is not ending”, he responds “If you attain kaNNan (krishNa) who protected the world when it was under deluge, you can also uplift yourselves”.
+
+Let us go through the pAsuram and its meanings:
+
+*virandhadaimin mElorunAL veLLam parakkak*  
+*karandhulagam kAththaLiththa kaNNan parandhulagam*  
+*pAdina Adina kEttup padunaragam*  
+*vIdina vAsaR kadhavu*
+
+****Word for Word Meanings****
+
+parandhu – pervading everywhere  
+Adina – dancing  
+ulagam – distinguished followers  
+pAdina – the divine names recited  
+kEttu – since they were heard  
+padunagaram vAsal – at the entrance of hell  
+kadhavu – doors  
+vIdina – fell down  
+mEl oru nAL – at an earlier point of time  
+veLLam parakka – when the flood due to deluge spread  
+ulagam – all the worlds  
+karandhu – hiding (inside his stomach)  
+kAththu aLiththa – removed the sorrow and protected  
+kaNNan – kanna pirAn (krishNa)  
+viraindhu adaimin – go soon and bow down to him.
+
+****vyAkyAnam****
+
+**viraindhadaimin** – Looking at (the extent of) your sins, shouldn’t you attain him fast? Who should we attain? [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says we should attain the one who has protection of those who are caught in deluge as his duty.
+
+**mEl oru nAL** – just as the flood of samsAram (materialistic realm) is surrounding you today, the flood of deluge had surrounded the worlds then.
+
+**ulagam karandhu kAththu** – hiding all the worlds inside his divine stomach; even if deluge came searching for a long time, hiding and protecting them inside his divine stomach so that deluge wouldn’t know their (worlds’) whereabouts.
+
+**aLiththa kaNNan** – attain such kaNNan who protected, fast. Also, kaNNan who showered his mercy on hearing the worlds singing about him (which comes later in the pAsuram)
+
+When the fear of hell is troubling us, how do we attain him?
+
+**parandhu Adina ulagam pAdina kEttu** – hearing the divine names of emperumAn from SrIvaishNavas who have pervaded all over the world and who are dancing. As the saying goes “*ulagam enbadhu uyarndhOr mAttE*” (world is with those who are distinguished), the word *ulagam* refers to followers of emperumAn who are greater than nithyasUris.
+
+**parandhu Adina ulagam Adina kEttu** – [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully mentioned in [thiruvAimozhi 5-2-4](https://divyaprabandham.koyil.org/index.php/2017/05/thiruvaimozhi-5-2-4-idam-kol/) “*kidandhum irundhum ezhundhum gIdham palapala pAdi nadandhum paRandhum kuniththum nAdagam seyginRanavE*” ((followers of emperumAn) were lying down, sitting, standing, walking around, singing many songs on emperumAn, dancing without their legs touching the ground and joyfully going around) and in [thiruvAimozhi 5-2-6](https://divyaprabandham.koyil.org/index.php/2017/05/thiruvaimozhi-5-2-6-konruyir-unnum/) “*nanRisai pAdiyum thuLLiyAdiyum gyAlam parandhAr*” ((followers of emperumAn were) singing songs happily, jumping up and down, pervading all over the world ).
+
+**kEttu padu naragam** – after hearing the divine names of emperumAn \[through these songs etc\], hell became heaven as mentioned in [thirumAlai 12](https://divyaprabandham.koyil.org/index.php/2016/09/thirumalai-12/) “*namanum muRgalanum pEsa naragil ninRArgaL kEtka naragamE suvargamAgum nAmangaLudaiya nambi*” (emperumAn. the benefactor, has such sweet names that once when yama and mudhgala \[a soul which had reached hell\] were talking about the divine names of emperumAn, hell got transformed into heaven).
+
+**naragam vIdina vAsal kadhavu** – the doors at the entrance to hell broke down completely. The implication is that there is no need for you (samsAris) to fear anything.
+
+**kaNNan ulgam parandhu pAdina Adina kEttup padu naragam vIdina vAsaR kadhavu** – [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explained the meanings of this pAsuram in his [thiruvAimozhi 5-2-1](https://divyaprabandham.koyil.org/index.php/2017/05/thiruvaimozhi-5-2-1-poliga-poliga/) “*kadalvaNNan bhUdhangaL maNmEl maliyappugundhu isaipAdi Adi uzhidharak kaNdOm*” (we saw the followers of emperumAn who has the complexion of ocean, pervading all over this world, singing sweet songs \[on emperumAn\] and dancing here and there).
+
+Alternatively, we can consider that (thirumazhisai) [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) was mercifully telling this pAsuram to the messengers of yama.
+
+**vIdina vAsal kadhavu viraindhu adaimin** – after hearing the divine names of emperumAn, those who were inside hell, broke the doors of hell and went out. Oh messengers of yama! Come fast and bolt the doors of hell. [poygai AzhwAr](http://acharyas.koyil.org/index.php/poigai-azhwar/), in his [mudhal thiruvandhAdhi 87](https://divyaprabandham.koyil.org/index.php/2017/09/mudhal-thiruvandhadhi-87/) mercifully said “*ini yAr puguvAr ezhu naraga vAsal muniyAdhu mUriththAL kONmin*” (Oh messengers of yama! Who will henceforth enter the gates of hell? Without getting angry, close the gates of hell with a strong latch).
+
+We will move on to the 81^(st) pAsuram next.
+</details>
 </details>
 
 ## ८१ कदवु मनमॆन्ऱुम्
@@ -4395,6 +10952,85 @@ You became that language itself that I have learned:
 हिन्दिन पाशुरदल्लि भगवन्तन दिव्याद्भुत लीलाविनोदगळन्नु केळि हर्षिसुव मनवुळ्ळवरागबेकॆन्दु आळ्वाररु सामान्यजन समुदायक्कॆ उपदेशमाडिरष्टॆ. इल्लि, अदक्कॆ तम्म नॆरवेनु ऎम्बुदन्नु हेळुत्तिद्दारॆ. 
 
 आळ्वाररु हेळुत्तारॆ- भगवन्त, मनस्सु ऎम्बुदु ऒन्दु बागिलिनन्तॆ. निन्नन्नु काणलु अदु सहायमाडुत्तदॆ ऎन्तलू, खण्डितवागि अड्डियागुवुदिल्ल ऎन्तलू नानु बगॆदु, नन्नमनस्सन्नु निन्न कडॆगॆ कीलिसुवुदक्कॆ ननगॆ साध्यवादष्टु प्रयत्नगळन्नु नडॆसिदॆ. मत्तु तक्क कर्मगळन्नॆल्ला नडॆसिदॆ. अवुगळॆल्लवू मुगिदवु. नीनु नन्नल्लि करुणिसिदॆ. ऒळ्ळॆय तमिळिन ज्ञानवन्नु \(ज्ञानद बीजवन्नु\) नन्न हृदयदल्लि बित्तिदॆ. ऎल्लरू कलियबहुदाद मत्तु तिळिदुकॊळ्ळबहुदाद भाषॆयरूपदल्लि नीने अदरॊडनॆ कलॆतुकॊण्डॆ. अदरिन्दले नानु निन्नन्नु मनसार हॊगळि हाडुवन्तागिदॆ. \(नन्न मेलॆ इन्न वात्सल्यवॆष्टु ऎन्नलि\!\)
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**नी** = (ञाऩम् सक्ति मुदलियवऱ्‌ऱाल् कुऱैवऱ्‌ऱवऩाऩ) नी  
+**कऱ्‌ऱ मॊऴि आगि** = नाऩ् कऱ्‌ऱ सॊऱ्‌कळुक्कुप् पॊरुळाग इरुन्दु कॊण्डु  
+**कलन्दु** = ऎऩ्ऩोडु ऒरु नीरागक् कलन्दु  
+**नल् तमिऴै** = सिऱन्द तमिऴ्प् पाषैयिऩालागिय इप्पिरबन्दत्तै  
+**विदै आग वित्ति** = (पक्तियागिऱ पयिर्क्कु) विदैयाग विदैत्तु  
+**ऎऩ् उळ्ळत्तै** = ऎऩदु ह्रुदयत्तै  
+**विळैत्ताय्** = विळैयुम्बडि क्रुषि पण्णिऩाय्;  
+**मऩम्** = मऩमाऩदु  
+**कदवु ऎऩ्ऱुम्** = ऎम्बॆरुमाऩैयडैवदऱ्‌कुप् पिरदिबन्दगम् ऎऩ्ऱु (सिल मैयङ्गळिल्) निऩैत्तुम्  
+**(मऩम्) काणल् आम् ऎऩ्ऱुम्** = (मऩमाऩदु) ऎम्बॆरुमाऩैक् काण्बदऱ्‌कु उऱुप्पागुम् ऎऩ्ऱु (सिल समयङ्गळिल्) निऩैत्तुम्  
+**कुदैयुम् विऩै आवि तीर्न्देऩ्** = (आगविप्पडि ऒरु निलै निल्लामल् माऱि माऱि) पिरमिप्पदैये तॊऴिलाग वुडैत्ताऩ नॆञ्जैत् तविर्त्तेऩ्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+सास्त्रङ्गळिल् “मन एव मनुष्याणाम् कारणम् पन्दमोक्षयो“ ऎऩ्ऱु सॊल्लप्पट्टुळ्ळदु। अदावदु – संसार पन्दङ्गळैप् पूण्गट्टिक् कॊण्डु ऎम्बॆरुमाऩै मऱन्दॊऴिवदऱ्‌कुम् मऩमे कारणम्, वीण्बासङ्गळै विट्टॊऴिन्दु अप्पॆरुमाऩैक् कण्डुगळिक्कप् पॆऱुदऱ्‌कुम् मऩमे कारणम् ऎऩ्गै। इव्विरण्डु वगैयाऩ सङ्गदियुम् संसारिगळिऩ् अनुबवत्तिल् माऱि माऱि वन्दुगॊण्डेयिरुक्कुम्, ऊऴ्विऩैयिऩ् कऩत्ताल् विषय प्रावण्यम् मेलिडुगिऱ कालङ्गळिल् मऩमाऩदु संसारबन्दत्तिऱ्‌कुक् कारणम् ऎऩ्ऱु अऱुदियिडप्पॆऱुम्, पगवत् पागवद कडाक्षलेसत्ताल् पगवत् विषयत्तिल् पऱ्‌ऱु उण्डागुङ् गालङ्गळिल् मऩमाऩदु मोक्षत्तिऱ्‌कुक् कारणम् ऎऩ्ऱु अऱुदियिडप् पॆऱुम्। आगवे, इव्विबूदियिलुळ्ळ नम्बोल्वार्क्कु विषयान्दरप् पऱ्‌ऱुम् निलैत्तिरादु, पगवत् विषयप् पऱ्‌ऱुम् निलैत्तिरादु, इरण्डुम् माऱिमाऱि वन्दुगॊण्डे यिरुक्कुमादलाल् ऒरु मैयत्तिल् ‘मऩम् पन्दहेदु‘ ऎऩ्गिऱ उणर्च्चियुम् पिऩ्ऩुमोर् समयत्तिल् ‘मऩम् मोक्षहेदु‘ ऎऩ्गिऱ उणर्च्चियुमायिरुक्कुम्। नम्मैप् पोलऩ्ऱिक्के आऴ्वार् ऎप्पोदुम् ऎम्बॆरुमाऩैये अनुबविक्कुम्बडियाऩ उऱैप्पुप् पॆऱ्‌ऱवरादलाल् ‘मऩम् पन्दहेदुवो मोक्षहेदुवो‘ ऎऩ्गिऱ कुऴप्पम् इवर्क्कु नेर प्रसक्तियिल्लै, ‘मऩम् मोक्षहेदुदाऩ्‘ ऎऩ्गिऱ निच्चय वुणर्च्चिये इवर्क्कुळ्ळदु, इदैत्ताऩ् इप्पाट्टिल् अरुळिच् चॆय्गिऱार्। कदवुमऩमॆऩ्ऱुम् काणलामॆऩ्ऱुम् कुदैयुम् विऩैयावि तीर्न्देऩ् –ऒरु वासलुक्कुक् कदवु इरुट्टिरुन्दाल् उळ्ळे पुगुवदऱ्‌कु अदु तडैयायिरुक्कुमादलाले कदवु ऎऩ्गिऱ सॊल् पिरदिबन्दगत्तैच् चॊल्लुगिऱदु इङ्गु, मऩम् (पगवत् प्राप्तिक्कुप्) पिरदिप्पन्दगमो अल्लदु (पगवाऩैक्) काण्गैक्कु उऱुप्पो ऎऩ्ऱु अलैबाय्वदु तविर्न्देऩ् ऎऩ्ऱवाऱु। अवर्न्दमैक्कुक् कारणङ् गूऱुवऩ पिऩ्ऩडिगळ्। नॆञ्जिऩाल् निऩैक्कवुम् मुडियाद ज्ञानगक्तिगळैयुडैयऩाऩ नी ऎऩ्ऩुडैय वाक्किल् वरुम् सॊऱ्‌कळुक्कुप् पॊरुळायिरुन्दु कॊण्डु ऎऩ्ऩुडैय नॆञ्जमागिऱ निलत्तिले तमिऴागिऱ विदैयै विदैत्तुप् पक्तियागिऱ पयिर् सॆऴित्तु विळैयुम्बडि सॆय्दायागैयाले निलै निऩ्ऱ नॆञ्जुडैयेऩायिऩेऩ् ऎऩ्ऱारायिऱ्‌ऱु।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+As soon as AzhwAr mentioned “*viraindhadaimin*” (attain emperumAn soon), all the people in the world became inclined towards bhagavAn. Becoming very pleased after looking at this rare deed of AzhwAr, emperumAn asked him “AzhwIr! Is there anything that I can do in return for what you have done?” AzhwAr replies “When you, who are the source for my doing such deeds, are there and had rectified my mind to enable it to reap rich harvest, what else is there to be done for me?”
+
+Let us go through the pAsuram and its meanings:
+
+*kadhavu manam enRum kANalAm enRum*  
+*kudhaiyum vinaiyAvi thIrndhEn vidhaiyAga*  
+*naRRamizhai viththi en uLLaththai nI viLaiththAy*  
+*kaRRa mozhiyAgik kalandhu*
+
+****Word for Word Meanings****
+
+nI – you (who have no shortcoming in knowledge, power etc)  
+kaRRa mozhiyAgi – being the meaning for the thamizh words that I have learnt  
+kalandhu – mingling with me, like water mingling with water  
+nal thamizhai – the distinguished language of thamizh  
+vidhaiyAga viththi – sowing it as seed  
+en uLLaththai – my heart  
+viLaiththAy – you made (this prabandham \[divine hymn\]) to grow
+
+(due to that)  
+manam – mind  
+kadhavu enRum – thinking ( on a few occasions) to be the hurdle for attaining emperumAn  
+(manam) kANalAm enRum – thinking (the mind) to be the aid in seeing emperumAn (on a few other occasions)  
+kudhaiyum vinai Avi thIrndhEn – I avoided the heart which had unsteadiness (in swinging between these two extremes) as its business
+
+****vyAkyAnam****
+
+**kadhavu manam enRum . . . . thIrndhEn** – AzhwAr says that he avoided something which was a huge hurdle for others in attaining emperumAn.
+
+What is that hurdle?
+
+**kadhavu manam enRum kANalAm enrum kudhaiyum vinai Avi** – Just as it is mentioned in SrI vishNu purANam 6-7-28 “*mana Eva manushyANAm kAraNam bandha mOkshayO:* I *bandhAya vishayAsangi mukthyai nirvishayam mana:* II” (it is the heart alone which is the reason for people getting chained to samsAram as well as getting liberated from it; if it is engaged with Sabdha (sensory objects such as sound) etc it is chained and if it is not engaged with Sabdha etc, it is liberated), it is heart alone which acts as a hurdle like a door in seeing the supreme being and it is heart alone which is the means for seeing him. AzhwAr says that he avoided getting an unsteady heart.
+
+**kadhavu manam enRum kANalAm enRum** – did not kaNNan (krishNa) say in [SrI bhagavath gIthA 6-5](http://githa.koyil.org/index.php/6-5/) “*Athmaiva hyAthmanO bandhurAthmaiva ripurAthmana:*” (it is the heart alone which is friendly towards AthmA (soul) and it is the heart alone which is inimical towards the AthmA)!
+
+**kudhaiyum vinai Avi thIrndhEn** – I avoided getting a heart which was unsteady. The meaning behind this is that AzhwAr obtained a heart which was fully focussed on matters relating to emperumAn.
+
+**Avi** – the word *Avi* which refers to *prANa* (breath) indicates heart which is the seat for breath. In the gIthA SlOkam shown above (6-5) the word AthmA, as well as the word *uyir* in [thiruvAimozhi 2-3-1](https://divyaprabandham.koyil.org/index.php/2016/02/thiruvaimozhi-2-3-1-unil-vazh/) “*Unil vAzhum uyirE*” refer to heart. In the same way, the word *Avi* refers to heart.
+
+In the rest of the pAsuram AzhwAr says the reason for his avoiding the unsteadiness which others are afflicted with.
+
+**vidhaiyAga nal thamizhai viththi** – sowing the seed of beautiful thamizh language, without any fault in its literature and grammar, in my heart.
+
+**kaRRa mozhiyAgik kalandhu** – entering inside me as the meaning for the thamizh language that I am habituated with, from the time of my birth.
+
+**mozhiyAgi** – as the meaning for the language
+
+**en uLLaththai nI viLaiththAy** – Just as it is mentioned in [thiruvAimozhi 5-3-4](https://divyaprabandham.koyil.org/index.php/2017/06/thiruvaimozhi-5-3-4-uravar-kavvai/) “*nenjapperum sey*” in the heart which is the arable land, you, who are without any shortcoming in knowledge or power, sowed the seed of thamizh language as the cultivating farmer and made these pAsurams (hymns) which are like the crop, to grow.
+
+We will move on to the 82^(nd) pAsuram next.
 </details>
 </details>
 
@@ -4452,6 +11088,79 @@ and worship the god, the king they cannot hope to equal:
 
 इन्नॊन्दु रीतियल्लि – सदा कामिसुवन्थाद्दु मनस्सु. आ ’काम’क्कॆ ऎन्दरॆ, ’आशॆ’गॆ तन्दॆयादवनु भगवन्त. अवनु ऎल्ला बगॆय कोरिकॆगळन्नू ईडेरिसुववनु. अत्यन्त श्रेष्ठवाद शाश्वतवाद आशॆयाद ’परमपद’वन्ने अवनु दयॆनीडुत्तानॆ.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**काम वेळ् तादै** = मऩ्मदऩुक्कुत् तन्दैयाऩवऩुम्  
+**अलर्न्द अलर्गळ् इट्टु एत्तुम् ईसऩुम्** = मलर्न्द पूक्कळै समर्प्पित्तुत् तुदि सॆय्गिऩ्ऱ सिवबिराऩॆऩ्ऩ  
+**नाऩ् मुगऩुम्** = पिरमऩॆऩ्ऩ  
+**ऎऩ्ऱ इवर्गळ्** = ऎऩ्गिऱ (सिऱन्द) तेवर्गळुम्  
+**विट्टु एत्तमाट्टाद** = नऩ्ऱाय्त् तुदित्तु मुडिक्क मुडियादवऩुमाऩ  
+**वेन्दु** = तेवादिदेवऩ्  
+**ऎऩ् उळ्ळत्तु** = ऎऩदु नॆञ्जिले  
+**कलन्दाऩ्** = सेर्न्दु कॊण्डाऩ्  
+**ईदु ऒप्पदु नलम् ताऩुम् उण्डेर्** = इन्द नऩ्मैयो टॊत्त नऩ्मै वेऱुण्डो? (इल्लै)
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+नाऩ् पॆऱ्‌ऱ नऩ्मै वेऱु यारुम् पॆऱमुडियादु, इदुवरैयिल् नाऩ् पॆऱ्‌ऱ नऩ्मैगळुळ् इप्पोदु पॆऱ्‌ऱ नऩ्मैक्कु ईडाऩदुम् वेऱॊऩ्ऱिल्लै, अरऩ् अयऩ् ऎऩ्ऩुम् पडियाऩ मेम्बट्ट तॆय्वङ्गळालुम् तुदित्तुत् तलैक्कट्टप् पोगाद पॆरुम्बुगऴ् पडैत्त पॆरुमाऩ् ऎऩ् उळ्ळत्तोडु ऒरु नीरागक् कलन्दु कॊण्डाऩे! इह्दु ऎऩ्ऩ नऩ्मै! ऎऩ वियक्किऱार्। कामवेळ् तादै – मऩ्मदऩुडैय अंसमागिय पिरत्युम्नऩुक्कु कण्णबिराऩ् तन्दैयादल् अऱिग। ‘कामऩ्‘ ऎऩ्बदु वडसॊल् ‘वेळ्‘ ऎऩ्बदु तमिऴ्च् चॊल्, इरण्डैयुम् सेरप् पिरयोगित्त विडत्तु ऒरु सॊल्लै विसेषणमागवुम् मऱ्‌ऱॊऩ्ऱै विसेष्यमागवुङ् गॊळ्ळलाम्, आसैयै विळैक्कुमवऩाऩ मऩ्मदऩ् ऎऩ्ग तादै –ताद अलर्न्द + अलर्गळ्, अलन्दलर्गळ्, तॊगुत्तल्, ‘ऎऩ्ऱिवर्गळ्‘ ऎऩ्ऱिविडत्तु मिदुवे।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+AzhwAr is wondering whether it was just that emperumAn created a desire for AzhwAr in thamizh language and prevented him from having a wavering heart. He says aloud to the entire world, in this pAsuram, that there cannot be a greater benefit, which emperumAn did for him, than his mingling with AzhwAr’s heart despite his being a supreme being.
+
+Let us go through the pAsuram and its meanings:
+
+*kalandhAn ennuLLaththuk kAmavEL thAdhai*  
+*nalandhAnum IdhoppadhuNdE alarndhalargaL*  
+*ittEththum Isanum nAnmuganum enRivargaL*  
+*vittEththa mAttAdha vEndhu*
+
+****Word for Word Meanings8****
+
+kAmavEL thAdhai – one who is manmatha’s (cupid’s) father  
+alarndha alargaL ittEththum Isanum – sivan who praises emperumAn after offering blossomed flowers  
+nAnmuganum – brahmA  
+enRa ivargaL – (distinguished) dhEvas such as these  
+vittu Eththa mAttAdha – one who cannot be praised completely  
+vEndhu – dhEvAdhidhEva (lord of all dhEvas) \[emperumAn\]  
+en uLLaththu – in my heart  
+kalandhAn – mingled  
+Idhu oppadhu nalam thAnum uNdE – is there any benefit equalling this benefit? (no, there is none).
+
+****vyAkyAnam****
+
+**kalandhAn en uLLaththu** – emperumAn mingled, like water mingles with water, with my heart which has been engaged with lowly worldly matters.
+
+Who is such an entity?
+
+**kAmavEL thAdhai** – one who is called as *manmatha* (cupid) among *manmatha* since he gave birth to *manmatha* (lord of love) who attracts others towards him because of his beauty. Such manmatha who is most beautiful desired a lowly entity such as I (AzhwAr) and mingled. *kAmavEL thAdhai* – father of *manmatha*.
+
+**kAmavEL** – *kAman* – one who creates desire in others. *vEL **–*** beautiful person. *kAman* is samskrutha word and *vEL* is thamizh word.
+
+Is it that he has only beauty?
+
+**alarndhalargaL . . . vEndhu** – Siva and brahmA who think of themselves as ISvara (one who controls all) offered freshly blossomed flowers at the divine feet of emperumAn and praised him to their hearts’ content. Such emperumAn who cannot be fully praised by brahmA, Siva et al mingled with me, says AzhwAr.
+
+**Isanum nAnmuganum enRivargaL** – this indicates the prominence of Siva and brahmA who are heads of dhEvas.
+
+**vittEththa** – Praising handsomely. Praising with full throat \[loudly\]. Praising totally.
+
+**vEndhu kalandhAn en uLLaththu** – one who is supreme, mingled with a very lowly person due to his desire.
+
+**Idhu oppadhu nalandhAnum uNdE** – Is there any benefit which is equal to this?
+
+**alarndhalargaL . . .vittEththa mAttAdha vEndhu kalandhAn; Idhoppadhu nalandhANum uNdE** – rudhra, brahmA et al worship emperumAn with just blossomed flowers and praise emperumAn on their own with the aim of attaining emperumAn through their efforts just like people pick up grains from fields with difficulty for their sustenance. On the other hand, emperumAn, of his own accord, enters AzhwAr’s heart, head over heels. AzhwAr asks whether there could there be any equivalent to this experience.
+
+We will move on to the 83^(rd) pAsuram next.
+</details>
 </details>
 
 ## ८३ वेन्दराय विण्णवराय्
@@ -4505,6 +11214,99 @@ He will give wonderful things to those who approach him:
 
 आळ्वाररु हेळुत्तारॆ- भगवन्तनु तन्न आश्रितन सङ्कटगळन्नु हरिसलु, सन्तोषवन्नु तरलु याव याव रीतियल्लि साध्यवो अदॆल्लवन्नू माडुत्तानॆ. अवन ऒडॆयनागुत्तानॆ, देवतॆयागुत्तानॆ, मानवनागुत्तानॆ, तायियागुत्तानॆ. इन्नू ऎल्लवू आगुत्तानॆ. आया रूपदल्लि अवनिगॆ उपकार माडुत्तानॆ. उत्तमवाद हितकारियागुत्तानॆ. अल्लदॆ, चक्रधारियागि निन्तु अवन कष्टगळन्नु निवारिसुत्तानॆ. स्वामियु अवनिगॆ कृपॆमाडुव रीतियू, ताने स्वतः उपकार माडुव रीतियू, ऎल्लवू विस्मयवन्नुण्टु माडुवन्थाद्दे. अवन रीतियो बिडिसलारद समस्यॆ\!
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**नेमियाऩ्** = तिरुवाऴियाऴ्वाऩै युडैयवऩुम्  
+**माल् वण्णऩ्** = वियामोहमे वडिवॆडुत्तवऩुमाऩ ऎम्बॆरुमाऩ्  
+**सार्न्दवर्क्कु** = तऩ्ऩै यडैन्दवर्गळ् विषयत्तिल्  
+**वेन्दर् आय्** = अरसर्गळ् सॆय्युम् नऩ्मैगळैच् चॆय्युमवऩाय्  
+**विण्णवर् आय्** = तेवर्गळ् सॆय्युम् नऩ्मैगळैच् चॆय्युमवऩाय्  
+**विण् आगि** = स्वर्क्क पोगत्तैक् कॊडुक्कुमवऩाय्  
+**तण्णळि आय्** = अरुळ् सॆय्बवऩाय्  
+**मान्दर् आय्** = मऩिसर्गळाऩ उऱविऩर् सॆय्युम् नऩ्मैगळैच् चॆय्बवऩाय्  
+**मादु आय्** = ताय् सॆय्युम् नऩ्मैगळैच् चॆय्बवऩाय्  
+**मऱ्‌ऱु ऎल्लाम् आय्** = मऱ्‌ऱुमुळ्ळ ऎल्लावगै नऩ्मैगळैयुम् सॆय्बवऩाय् (ऎव्वळवु नऩ्मैगळ् सॆय्दालुम्)  
+**आऱ्‌ऱाऩ्** = आऱुदल् इल्लादवऩाय्क् कॊण्डु (तिरुप्ति पॆऱादवऩाय्)  
+**पिऩ्ऩाल्** = इव्वळवुक्कुमेलुम्  
+**तऩ् कॊडुक्कुम्** = तऩ्ऩै (मुऱ्‌ऱूट्टागक् कॊडुत्तरुळ्वऩ्;  
+**ताऩ् सॆय्युम् पिदिर्** = (इवै) ऎम्बॆरुमाऩ् सॆय्युम् अदिसयङ्गळाम्
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+आच्रिदर् विषयत्तिल् ऎम्बॆरुमाऩ् सॆय्दरुणुळुम् उबगार परम्बरैगळैयुम् ऎत्तऩै उबगारङ्गळ् सॆय्दालुम् अवऩ्ऱाऩ् त्रुप्तियडैवदु मिल्लैयॆऩ्गिऱ तिरुवुळ्ळत्तिऩगलत्तैयुम् अरुळिच्चॆय्गिऱार्। वेन्दराय् – सिऱियवऩैप् पॆरियवऩ् नलियादबडि नोक्कुगिऩ्ऱ अरसर्गळायिरुन्दु कॊण्डु रक्षिप्पवऩ् ऎम्बॆरुमाऩे ऎऩ्ऱवाऱु। “ना विष्णु: प्रुदिवीबदि:“ (विष्णुविऩ् अंसमऩ्ऱि अरसऩागयिरुक्क मुडियादु) ऎऩ्ऱदु काण्ग। १। “तिरुवुडैमऩ्ऩरैक् काणिल् तिरुमालैक् कण्डेऩे यॆऩ्ऩुम्“ ऎऩ्ऱ तिरुवाय् मॊऴियिऩ् करुत्तु मुणर्ग। विण्णवराय् – नाम् इम्मण्णुलगिल् वाऴुंवरैयिल् नमक्कु इऩ्ऱियमैयाद उणवुप्पॊरुळ्गट्कु वेण्डिय मऴै मुदलियवऱ्‌ऱै यळिक्कुम् वरुणऩ् मुदलिय तेवर्गळायिरुन्दु कॊण्डु कात्तरुळ्बवऩुम् ऎम्बॆरुमाऩे ऎऩ्ऱवाऱु।  विण्आगि–इन्निलत्तिलिरुन्दुगॊण्डु अनुष्टित्त पुण्णियङ्गळुक्कुप् पलऩाऩ स्वर्क्कानुबवङ्गळै यळिप्पवऩुम् ताऩे ऎऩ्ऱवाऱु। तण्णळियावदु किरुबै। ऎल्ला उबगारङ्गळुक्कुम् पॊदुवाऩदु। पिऩ्ऩडिगळिऩ् अन्वयक्रमम् वेऱु वगैयागवुम् अमैयुम् करुत्तु पदवुरैयिल् विरिन्ददे।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+AzhwAr mentioned about a benefit which had no equivalent. Is this all that emperumAn does for his followers? Till such time that they are here, without any regulations about what he does, emperumAn carries out all the protective actions; if the follower leaves this body, he gives him *svarga* (heaven); more distinguished than these, he also grants *paramapadham* (SrIvaikuNtam); even after granting all these, isn’t he the entity who feels sad that he has not done anything for his follower? AzhwAr thus explains in this pAsuram, the meaning that he had given in the previous pAsuram.
+
+Let us go through the pAsuram and its meanings:
+
+*vEndharAy viNNavarAy viNNagaith thaNNaLiyAy*  
+*mAndharAy mAdhAy maRRellAmAy sArndhavarkkuth*  
+*than ARRAn nEmiyAn mAlvaNNan thAn kodukkum*  
+*pinnAl thAn seyyum pidhir*
+
+****Word for Word Meanings****
+
+nEmiyAn – one who has the divine disc in his hand  
+mAl vaNNan – emperumAn who is the epitome of affection  
+sArndhavarkku – towards those who attain him  
+vEndhar Ay – being kings  
+viNNavar Ay – being dhEvas (celestial entities, who bestow rain)  
+viN Agi – being the *svarga* (heaven) which gives enjoyment  
+thaNNaLi Ay – being the one who grants his grace (in heaven)  
+mAndhar Ay – being relatives  
+mAdhA Ay – being the one who gives all the benefits given by a mother  
+maRRu ellAm Ay – being the one who carries out all the other types of benefits
+
+(even after bestowing all these benefits)  
+than ARRAn – being not satisfied internally  
+thAn kodukkum – giving (everything) himself  
+pinnAl – despite giving all these  
+thAn seyyum pidhir – he will give the distinguished *mOksham* (SrIvaikuNtam)
+
+****vyAkyAnam****
+
+**vEndharAy** – being like kings who will function such that the strong people do not harm the weaklings, so long as they are in this world. Has it not been said that kings are denomination of bhagavAn, as in the saying “*nAvishNu: prithivIpathi:*” (king is not different from vishNu) and in [thiruvAimozhi 4-4-8](https://divyaprabandham.koyil.org/index.php/2017/02/thiruvaimozhi-4-4-8-thiruvudai-mannarai/) “*thiruvudai mannaraik kANil thirumAlaik kaNdEnEyennum*” (if she looks at the king, she will say that she has seen thirumAL (emperumAn))?
+
+**viNNavarAy** – Is it not true that even if kings rule the land properly, if there is no water resource, there will not be any benefit to the people? Hence, (emperumAn functions as) being the celestial entities who are the cause for rain which provides water resources to people in the world. vyAsa said “*sarva ijyAScha krishNa:*” (all celestial entities are krishNa).
+
+**viNNAgi** – being *svarga* (heaven) which is distinct from earth and which is the benefit for deeds carried out on earth such as *jyOthishtOma* (a type of ritual) etc. nammAzhwAr too mercifully said in [thiruvAimozhi 3-10-7](https://divyaprabandham.koyil.org/index.php/2016/11/thiruvaimozhi-3-10-7-thunbamum-inbamum/) “*iniya nalvAn suvargangaLumAy*” (being the sweet paramapadham and *svarga*)
+
+**thaNNaLiyAy** – being the grace showered by indhra et al celestial entities. The opinion here is that it is only emperumAn who grants happiness through indhra et al in *svarga*. emperumAn said himself in [SrI bhagavath gIthA 7-22](http://githa.koyil.org/index.php/7-22/) “*labhathE cha thatha: kAmAn mayaiva vihithAn hi thAn*” ((AthmA) attains all the desires which are granted only by me through celestial entities).
+
+**mAndharAy** – being relatives and friends who provide help. subAlOpanishath says “*suhruth gathir nArAyaNa:*” (attain nArAyaNa who is good at heart).
+
+**mAdhAy** – being the mother who gave birth to. This applies to father too. Just as it is mentioned in the saying “*sahasram hi pithur mAthA*” (being thousand times greater than father and mother) mentioning mother is also applicable to father. periya thiruvandhAdhi 5 says “*peRRa thAy nIyE piRappiththa thandhai nI*” (you are the mother who gave birth to and the father who was responsible for the birth) and subAlOpanishath “*mAthA pithA nArAyaNa*” (nArAyaNa is the mother and the father).
+
+**mAdhAy** – also could be construed as being beautiful. *mAdhu* – beauty. It is emperumAn’s beauty which the AthmA enjoys among all the beautiful things enjoyed.Hasn’t emperumAn himself said in bhagavath gIthA “*yadh yadh vibhUthimath sathvam SrImadhUrgithamEva vA* I *thaththadhEvAgachcha thvam mama thEjOmSa sambhavam* II ” (know that all the materials which are full of opulence, which are beautiful, which are firm are born out of my radiance) and nammAzhwAr in [thiruvAimozhi 1-2-7](https://divyaprabandham.koyil.org/index.php/2015/05/thiruvaimozhi-1-2-7-adangu-ezhil/) “*adangezhil sampaththu adangakkaNdu Isan adangezhil ahdhenRu adanguga uLLE*” (after looking at all the beautiful wealth of emperumAn, one should realise that he is also one among his wealth and become humble)!
+
+**maRRellAmAy** – being other relatives, means and benefit as mentioned in “*bhrAthA nivAsa: SaraNam*” (surrendering to my elder brother) and periya thiruvandhAdhi 5 “*maRRaiyArAvArum nI pEsil*” (if I have to list out all the benefits that I have obtained from you, you are the AchArya (teacher) too)
+
+For whom is emperumAn like these?
+
+**sArndhavarkku** – he is like these for those who attain him.
+
+**than ARRAn** – being dissatisfied with himself for not having done enough for his followers despite doing all these. Isn’t he the entity who says as in mahAbhAratham “*gOvindhEthi yadhAgrandhath krUshNA mAm dhUravAsinam* I *ruNam pravrudhdhamiva mE hrudhayAnnApasappathi* II ” (the crying out of dhraupadhi who cried out *gOvindhA* when I was at a far away distance is not leaving my heart just like a loan which has kept accruing interest)!
+
+**nEmiyAn** – one who manifests himself with his divine disc which removes enemies and which enables his followers to enjoy him.
+
+**mAl vaNNan thAn kodukkum** – being the epitome of affection, one who keeps giving benefits like the above despite saying that he has not given anything.
+
+**pinnAl thAn seyyum pidhir** – even after giving everything on earth as well in heaven etc, he gives *paramapadham* to his followers. *pidhir* **–** remaining. In other words, he will give after he has enjoyed. After emperumAn has enjoyed the chEthana (sentient entity) and is deeply immersed in the ocean of nectar, the chEthana will be very joyous seeing the happiness of emperumAn and in turn will immerse himself in emperumAn’s ocean of nectar. Just as it is mentioned in thaiththirIya upanishaths “*aham annam aham annam*” ISvara enjoys chEthana as his food and is joyous. Looking at that joy, chEthana will enjoy that joy as the *SEshabhUtham* (remaining food after partaking by emperumAn). vEdhAntha dhEsika said of this as “*bhungkthE svabhOgamakhilam pathibhOga SEsham*” (muktha (soul liberated from samsAram) enjoys as the remainder of emperumAn’s enjoyment)
+
+It is proper for emperumAn to grant mOksham for his follower. But is it proper on his part to grant happiness in this world and *svarga*? Since he is *sakalapalapradhan* (one who grants all benefits), it is not wrong on his part to grant other benefits too, based on the desire of his follower. For the sake of pirAtti (sIthAppirAtti) when jatAyu gave up his life, not knowing what he is doing, did SrI rAma not grant everything without any distinction between the pleasures on earth and mOksha as mentioned in SrI rAmAyaNam AraNya kANdam SlOkam 68-30 “*yA gathir yagya SeelAnAm AhithAgnEScha yA gathi:* I *aparAvarthinAm yA cha yA cha bhUmippradhAyinAm* I *mayA thvam samanuggyAthO gachcha lOkAnanuththamAn* II” (For those who observe rituals, for those who carry out rites with fire, for those who donate land and for those *mukthas* who do not return here ever, whatever great benefits are granted, you too, who are directed by me, will enjoy all those benefits in all those worlds )!
+
+We will take up the 84^(th) pAsuram next.
+</details>
 </details>
 
 ## ८४ पिदिरु मनमिलेन्
@@ -4557,6 +11359,81 @@ Loving and worshiping him is my only duty:
 ई पाशुरदल्लि आळ्वाररु तम्म निश्चलवाद भगवन्निष्ठॆयन्नु प्रकटगॊळिसिद्दाळॆ. 
 
 आळ्वाररु हेळुत्तारॆ- ननगॆ चञ्चल मनस्सिल्ल. शिवनन्नु पूजिसले, श्रीमन्नारायणनन्नु पूजिसले ऎम्ब समस्यॆये इल्ल. ज्ञानमूर्तियाद शिवनन्नु नानु ऎदुरिसिद्देनॆ. अवनॊडनॆ वाग्वाद नडॆसिद्देनॆ. नन्न प्रश्नॆगळिगॆ अवनु उत्तर कॊडलारदॆहोद. नन्न बेडिकॆयन्नु सल्लिसलारदवनाद. आद्दरिन्दले अवनु ननगॆ समनल्ल \(पूजार्हनल्ल\). सद्दुमाडुव वीरकाल्गडगळन्नु धरिसिरुव सर्वेश्वरन तिरुवडिगळन्ने नानु अनुदिनवू आशॆयिन्द पूजिसुवुदन्ने नन्न नित्यानुष्ठानवागि माडिकॊण्डिद्देनॆ.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**अदिरुम् कऴल् काल** = ऒलिक्किऩ्ऱ वीरक्कऴलैत् तिरुवडिगळिले अणिन्दुळ्ळ  
+**मऩऩ्ऩै** = राजादिराजऩाऩ  
+**कण्णऩैये** = कण्णबिराऩैये  
+**नाळुम्** = ऎन्नाळुम्  
+**तॊऴ** = तॊऴुम्बडियाग  
+**कादल्** = आसैप्पडुवदैये  
+**तॊऴिल्** = नित्य करुममाग  
+**पूण्डेऩ्** = एऱ्‌ऱुक्कॊण्डिरुक्किऱ नाऩ्  
+**पिदिरुम् मऩम् इलेऩ्** = (विषयान्दरङ्गळिऱ्‌ पुगुन्दु) विगारप्पडुम् नॆञ्जुडैयेऩल्लेऩ्  
+**पिञ्ञगऩ् तऩ्ऩोडु ऎदिरवऩ्** = (ञाऩत्तिल्) परमसिवऩोडु ऒत्तिरुप्पेऩ् (ऎऩ्ऩलामायिऩुम्)  
+**अवऩ् ऎऩक्कु नेराऩ्** = अन्द रुत्रऩ् (नित्य तासऩाऩ) ऎऩ्ऩोडु ऒव्वाऩ्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+कण्णबिराऩ् तिरुवडिगळै याच्रयित्तु अनुबविप्पदैये नित्या नुष्टानमागक् कॊण्डिरुक्किऱ ऎऩक्कु ज्ञानादिगऩाग प्रसित्तऩायरुक्किऱ रुत्रऩुम् ऒप्पाग माट्टाऩॆऩ्गिऱार्। तमक्कु रुत्रऩ् ऒप्पावदऱ्‌कु प्रसक्तियिरुन्दलऩ्ऱो ‘अवऩ् ऎऩक्कु नेराऩ्‘ ऎऩ्ऩलाम्, अप्रसक्त प्रदिषेदम् पण्णवॊण्णादे ऎऩ्ऱु सिलर् सङ्गिप्पार्गळ्, सास्त्रङ्गळिल् “ईसानात् ज्ञानमन्विच्चेत्“ (सिवऩिडत्तिलिरुन्दु अऱिवैप् पॆऱ्‌ऱुक् कॊळ्ग) ऎऩ्ऱु विदित्तिरुक्कैयाले उलगुक्कॆल्लाम् उणर्वैयिळक्कवल्लऩाम्बडि महाज्ञानियाग रुत्रऩ् प्रसित्ति पॆऱ्‌ऱिरुप्पदऩाल् अङ्ङऩे महाज्ञादावाऩ आऴ्वारोडु अवऩुक्कु ऒप्पुच् चॊल्ल प्रसक्तियुण्डु, प्रसक्तमाऩ अदु कऴिगप्पडुगिऱदु। इरण्डामडिमुदलाग। रुत्रऩ् स्तवगुणम् तलैयॆडुत्तबोदु ‘ऎम्बॆरुमाऩे रक्षगऩ्‘ ऎऩ्ऱिरुप्पदुम्, रजस्तमोगुणङ्ग्ळ तलैयॆडुत्तबोदु ‘नाऩे ईच्वरऩ्‘ ऎऩ्ऱु मार्बु नॆऱित्तिरुप्पदुमा यिरुक्कैयाले, सर्वगालत्तिलुम् पगवत् प्रावण्यमे यात्रैयायिरुक्कु मिवर्क्कु ऒप्पागमाट्टाऩॆऩ्ग।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says that just as [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is the most distinguished when it comes to bestowing benefits, he \[AzhwAr\] is also incomparable when it comes to being affectionate towards emperumAn.
+
+Let us go through the pAsuram and its meanings:
+
+*pidhirum manam illEn pinjagan thannodu*  
+*edhirvan avan enakku nErAn adhirum*  
+*kazhaRkAla mannanaiyE kaNNanaiyE nALum*  
+*thozhum kAdhal pUNdEn thozhil*
+
+****Word for Word Meanings****
+
+adhirum kazhal kAla – one who is donning the resounding anklet on his divine foot  
+mannanai – the king of kings  
+kaNNanaiyE – kaNNapirAn (krishNa)  
+nALum – every day  
+thozhum thozhil – making the activity of worshipping as profession  
+kAdhal pUNdEn – I, who am having affection \[for [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\]  
+pidhirum manam illEn – do not have a wavering heart  
+pinjagan thannodum edhirvan – I will be equalling rudhra in knowledge
+
+(whatever may be)  
+avan enakku nErAn – that rudhra will not compare with me (who is a permanent servitor)
+
+****vyAkyAnam****
+
+**pidhirum manam illEn** – I do not have a wavering heart. I have a heart which is focussed on matters relating to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/). [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) re-establishes what he had said in pAsuram 81 “*kadhavu manam enRum kANalAm enRum kudhaiyum vinai Avi thIrndhEn*”
+
+When asked whether there is anyone who is comparable to him in having a focussed mind, he says…
+
+**pinjagan thannodu edhirvan** – I will be equivalent to Siva who is very knowledgeable and who bestows knowledge on others as mentioned in mAthsya purANam 67-41 “*ISvarAth gyAnam anvichchEth*” (let the chEthana desire knowledge from Siva).
+
+When asked whether there is total equality between rudhra and him in all aspects, [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says . . .
+
+**avan enakku nErAn** – rudhra will not equal me in other matters. When *sathva guNas* (purely good qualities) gain prominence rudhra will say as in ISvara samhithai “*dhAsabhUthAs svatha: sarvE hyAthmAna: paramAthmana:* I *athO’hamapi thE dhAsa ithi mathvA namAmyaham* II” (all the jIvAthmAs (sentient entities) are by nature servile to you; hence, knowing that I am also your servitor, I am bowing down to you) and as in SrI vishNu purANam 5-33-41 “*krishNa krishNa mahAbAhO jAnEthvAm purushOththamam* ” (Oh krishNa, with mighty arms! I know that you are the greatest among all souls). Since rudhra says that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is the protector, [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says that rudhra is his equal to an extent. When qualities of *rajas* (passion) and *thamas* (ignorance) are prominent, rudhra will say as in [SrI bhagavath gIthA 16-14](http://githa.koyil.org/index.php/16-14/) “*ISvarOham*” (I am the controller) and will even oppose emperumAn in warfare. Such rudhra will not be equal to me, says AzhwAr.
+
+AzhwAr mercifully explains the basis for the distinction that he has to say that rudhra is not equal to him, in the coming lines.
+
+**adhirum kazhaRkAla mannanaiyE** – the only one who annihilates his enemies by the sheer roaring sound of his anklets, thus protecting his followers. This indicates his greatness. Now, in the next word, [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) indicates his simplicity too.
+
+**kaNNanaiyE** – krishNa who was born in the clan of cowherds.
+
+**nALum thozum thozhil** – worshipping [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as full-time profession.
+
+**kAdhal pUNdEn** – as the basis for that, I developed affection towards emperumAn. Thus, for me who is a permanent servitor for kaNNan, rudhra, who fought against kaNNan in the bANAsura *yudhdham* (war) cannot be an equal, implies [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/).
+
+We will take up the 85^(th) pAsuram next.
 </details>
 </details>
 
@@ -4618,6 +11495,95 @@ and who abides in my heart:
 
 नामजपवे अत्यन्त सरळवू सुलभवू आद पूजॆ ऎन्दन्तॆ.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**कऴि सिऩत्त** = मिगक्कोबत्तै युडैयवऩुम्  
+**वल्लाळऩ्** = मिक्क वलिमैयुडैयवऩुम्  
+**वाऩार् कोऩ्** = कुरङ्गुगट्कु अरसऩुमागिय  
+**वालि** = वालियिऩुडैय  
+**मदऩ्** = मदत्तै (कॊऴुप्पै)  
+**अऴित्त** = तॊलैत्त  
+**विल् आळऩ्** = सार्ङ्गविल्लै आळ्बवऩाऩ इरामबिराऩ्  
+**नॆञ्जत्तु** = ऎऩदु नॆञसिडत्तु  
+**उळऩ्** = ऎऴुन्दरुळि यिरुक्किऩ्ऱाऩ्  
+**ऎऩक्कु** = (अन्द इरामबिराऩुडैय तिरुक्कुणङ्गळिल् अगप्पट्ट) ऎऩक्कु  
+**तॊऴिल्** = नित्यगरुमम्  
+**तॊल्लै माल् तऩ् नामम् एत्त** = पुराणऩाऩ अन्द सर्वेच्वरऩुडैय तिरुनामङ्गळै वायारप् पुगऴ्वदाम्  
+**ऎऩक्कु** = (उलगत्तारिल् वेऱु पट्टवऩाऩ) ऎऩक्कु  
+**मऱ्‌ऱदुवे** = कीऴ्च्चॊऩ्ऩ श्रीरामनाम सङ्गीर्त्तऩत्तिऩालेये  
+**पॊऴुदु पोदुम्** = पोदु पोगुम्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+सूदु सदुरङ्गमाडिये पोदैप् पोक्कुम् सिल लौगिगर्गळ् ‘आऴ्वारे! ऎङ्गळोडे ऒरुगै आडवरुवीरो?! ऎऩ्ऱऴैक्क, अवर्गट्कु मऱुमॊऴिगूऱुम् पासुरमिदु ऎऩ्ऱु विनोदमागप् पॆरियवाच्चाऩ्बिळ्ळै यरुळिच्चॆय्वदु काण्मिऩ्, - “ऎदिरिगळ् सदुरङ्गम् पॊरप् पोरुवीरो ऎऩ्ऱऴैक्क इवर् सॊल्लुम्बडि“ ऎऩ्ऱु। ऎम्बॆरुमाऩुडैय तिरुनामङ्गळै सङ्गीर्त्तनम् पण्णुवदे ऎऩक्कु नित्यगर्मानुष्टानम्, ऎऩ्बोदॆल्लाम् अदिले पोगिऩ्ऱदु, अदऱ्‌के पोदु पोरादिरुक्क वेऱॊऩ्ऱुक्कुप् पोदुगिडैक्कुमो? वेऱॊऩ्ऱिले नॆञ्जैच् चॆलुत्तवुमॊट्टादबडि॥ ऎम्बॆरुमाऩ् ऎऩ्ऩॆञ्जिऩुळ् उऱैगिऩ्ऱाऩ् काण्मिऩ् ऎऩ्ऱारायिऱ्‌ऱु। वाऩार् + कोऩ्, वाऩरक्कोऩ्। मदऩ् –मदम्, मगरऩगरप्पोलि। वॆळ्ळिमलै पऱित्त पॆरुवीरऩाऩ इरावणऩैयुम् वालिले कॊण्डु तिरिन्दवऩाऩ वालिक्कु ‘कऴिसिऩत्त, वल्लाळऩ्‘ ऎऩ्ऱ अडैमॊऴिगळ् पॊरुन्दुम्। (वालि मदऩऴित्त वरलाऱु, कीऴ् इरुबत्तॆट्टाम् पाट्टिऩुरैयिऱ्‌ काण्ग।) इरामबिराऩ् वालियैक् कॊऩ्ऱविदऩिल् सामान्यर् सिल आक्षेबङ्गळ् कूऱुवदुण्डु, अवैयुम् अवऱ्‌ऱुक्कु समादाऩङ्गळुम् वरुमाऱु। – ‘इरावणवदत्तिऱ्‌कु उदवि तेडुगिऱ इरामऩ् इरावणै ऎळिदिल् वॆल्लवल्ल वालियैक् कॊऩ्ऱुविट्टु, पयङ्गॊळ्ळियाऩ सुक्रीवऩै उदविसॆय्दु कॊण्डदु ऎऩ्ऩ पुत्तिसालित्तऩम्!‘ ऎऩ्बर् सिलर्, केण्मिऩ् – वलिमुऩ्ऩमे इरावणऩुडऩ् अक्निसाक्षिगमाग स्नेहङ् गॊण्डिरुन्दमैबऱ्‌ऱि अवऩैत्ताऩ् उदविगॊण्डाल् इरावणऩ् मुदलिय तुष्टर्गळैत् तॊलैक्क वगैयिल्लामैयाल्  इरामऩ् सुक्रीवऩै नण्बऩागक् कॊण्डु अवऩ् वेण्डुगोळिऩ्बडि वालियै वदैत्तिट्टऩऩ्। इऩिच् चॆय्य वेण्डिय रावण सम्हारमागिऱ तेवगारियत्तिऱ्‌कु इव्वालि वदम् अङ्गमॆऩक् करुदत्तक्कदु, ऎव्वगैप् पॆरुन्दीङ्गु सॆय्दिरुन्दालुम् सरणमडैन्दाल् अवर्गळैप् पादुगाप्पदॆऩ्ऱ सिऱन्द तरुमत्तै मेऱ्‌कॊण्डु नडप्पवऩाऩ इरामबिराऩ्, अत्तरुमत्तै मुऴुदुम् विट्टवऩुम् सुक्रीवऩ् सरणमडैन्द पिऩ्ऩरुम् अवऩै मिग वरुन्दिक् कॊल्लत् तॊडङ्गि अन्दत् तरुमत्तिऱ्‌कु ऎदिराऩवऩुमाऩ वालियैक् कॊऩ्ऱदु पॊरुन्दुम्। अऩ्ऱियुम्, पिऱर् मऩैवियैक् कादलित्तुक् कवर्दलुम्, तम्बियिडम् पगै पाराट्टुदलुम्, वलियऴिन्दु मुदुगुगाट्टि ओडुगिऩ्ऱवऩैत् तुरत्ति तुरत्तिक् कॊल्लत् तॊडङ्गुदलुम् मुदलिय तीच्चॆयल्गळ् वालियिऩिडम् इरुन्ददऩालुम् परमदार्मिगऩाऩ इरामऩ् वालियै अऴिक्कलाऩाऩ्। इरामबिराऩ् ताऩ् एगबत्नी विरदमुडैयऩाय्, तम्बियरैत् तऩ्ऩुयिर्बोलक् कॊळ्बवऩाय्, वलियिऴन्द पगैवऩै ‘इऩ्ऱुबोय् नाळैवा‘ ऎऩ्ऱु अऩ्बोडु सॊल्लि विडुत्तरुळुम् महावीरऩावाऩ्। इह्दॆल्लामिरुक्कट्टुम्, मऱैन्दु निऩ्ऱु अम्बु ऎय्ददु कूडुमो? ऎऩिऩ्, इदु अरसर् कॊडिय विलङ्गुगळैप् पदुङ्गि निऩ्ऱु अऴिक्कुम् वेट्टैमुऱैया लॆऩ्बर्। “***“ ऎऩ्ऱु अदिमानुषस्वत्तिल् आऴ्वाऩरुळिच् चॆय्ददुङ्गाण्ग। वेऱुवगैयाऩ समादाऩङ्गळुम् उळ्ळऩ। मुदलिल् सरणमडैन्द सुक्रीवऩुक्कु अबयमळित्तु वालियैक् कॊल्वदाग वाक्कुदत्तञ् जॆय्दुविट्ट पॆरुमाळ् पिऩ्ऩर् वालियिऩॆदिरिल् निऩ्ऱु पोर्सॆय्दाल् इप्पॆरुमाऩदु तिऱत्तैक् कण्डु अञ्जि वालियुम् इवऩैच् चरणमडैन्दिरुवऩायिऩ् तञ्जमडैन्दवऩैक् कॊलै सॆय्यक्कूडामै पऱ्‌ऱि अवऩैक् कॊल्लादुविड नेर्न्दाल् मुऩ्ऩैय वाक्कु (सुक्रीवऩुक्कु अळित्त वाक्कु)त् तवऱि विडुमेयॆऩ्ऱ नोक्कम् मुक्किय कारणमाम्। अऩ्ऱियुम्, ऎदिर्न्दार् वलिमैयिऱ्‌ पादि तऩ्ऩिडम् वन्दु कूडुम्बडि वालि सिवबिराऩिडत्तुप् पॆऱ्‌ऱिरुक्किऩ्ऱ वरम् पऴुदुबडामलिक्कुमाऱु मऱैन्दु निऩ्ऱु अम्बॆय्दऩऩ् ऎऩ्ऱलु मॊऩ्ऱु। अवरवर्गळ् तेवदान्दरङ्गळिडत्तुप् पॆऱ्‌ऱवरङ्गळ् पऴुदुबडादबडियऩ्ऱो ऎम्बॆरुमाऩ् कारियञ्जॆय्वदु। इङ्ङऩम् पल कारणङ्गळुळ। इङ्गु विरिप्पिऱ्‌ पॆरुगुम्। श्रीरामायणम् अदऩ् वियाक्कियाऩङ्गळ् वल्लार्वाय्क् केट्टुणर्ग। कडवुळरदु नियायम् नुट्पमऩादुम् अऱिदऱ्‌कु अरियदुमादलाल् अदु मऩिदरदु नियायत्तोडु ऒप्पु नोक्कि आराय्दऱ्‌कु उरियदऩ्ऱॆऩ्बदु उणरत्तक्कदु निऱ्‌क।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+A few samsAris asked [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) “You are saying that you have made worshipping [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as your profession. Is it not enough if you are involved with emperumAn for sometime and be involved with other activities at other times?” AzhwAr tells them “I have just enough time for meditating on the victorious deeds of chakravarthy thirumagan (SrI rAma, son of emperor dhaSaratha). Where is the time for engaging with other activities?”
+
+Let us go through the pAsuram and its meanings:
+
+*thozhil enakkuth thollaimAl than nAmam Eththa*  
+*pozhudhu enakku maRRadhuvE pOdhum kazhi sinaththa*  
+*vallALan vAnararkOn vAli madhanazhiththa*  
+*villALan nenjaththuLan*
+
+****Word for Word Meanings****
+
+kazhi sinaththa – one who has lot of anger  
+vallALan – and who has lot of strength  
+vAnarar kOn – being the king of monkeys  
+vAli – vAli’s  
+madhan – arrogance  
+azhiththa – one who destroyed  
+vil ALan – SrI rAma, who was controlling kOdhaNdam, his bow  
+nenjaththu – in my heart  
+uLan – has taken residence
+
+Hence  
+enakku – for me  
+thozhil – profession  
+thollai mAl than nAmam Eththa – is only to praise the divine names of that long-standing sarvESvara (supreme being)  
+enakku – for me  
+maRRadhuvE – only with recitation of SrI rAma’s divine names, as mentioned earlier  
+pozhudhu pOdhum – time will pass on
+
+****vyAkyAnam****
+
+**thozhil enakkuth thollai mAl than nAmam Eththa** – the profession for me is to praise the sarvESvara (supreme being) who is there for a very long time.
+
+Aren’t we \[samsAris\] carrying out a lot of other work and in between, reciting [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)’s divine names? Why cannot you too \[[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/)\] do like that?
+
+**pozhudhu enakku maRRadhuvE pOdhum** – for me, time is spent in engaging with *bhagavath vishayam* (matters relating to emperumAn). He says next that even among the matters relating to emperumAn, there is time for engaging with only one of his incarnations, SrI rAma and there is no time for other matters.
+
+**kazhi sinaththa vallALan** – one can see vAli’s cruel anger in his act of rejecting his younger brother who fell at his feet and begged him \[for forgivance\].
+
+**vallALan** – one could see his great strength in his act of tying rAvaNa as if he were an insect
+
+**vAnarar kOn** – one who controlled and ruled over the monkeys through his anger and strength and was their king
+
+**kazhi sinaththa vallALan vAnarar kOn** – It is clear that unlike SrI rAma who engaged his citizens through his divine form and qualities such as magnanimity etc to make them say “*ichchAmOhi mahAbAhum*” (we desire to see SrI rAma who has strong shoulders as the king), vAli had subjugated the monkeys through his anger and strength and ruled over them.
+
+**vAli madhanazhiththa** – one who destroyed the arrogance of vAli
+
+**suzhi sinaththa vAli madhanazhiththa** – the meaning implied here is that SrI rAma destroyed the vanity of vAli since vAli had condemned his younger brother \[sugrIva\] who had fallen at his feet seeking refuge.
+
+**vallALan madhanazhiththa** – the opinion here is that vAli, instead of utilising his strength for controlling people like rAvaNa, used it for befriending them and hence is apt to be controlled.
+
+**vAnararkOn madhanazhiththa** – the meaning here is that since vAli is a dangerous animal, it is fit to destroy his pride by hitting him by hiding, insead of fighting with him in direct combat.
+
+**madhanazhiththa villALan nenjaththuLan** – the one who had destroyed the arrogance of vAli is constantly residing in my heart. The opinion here is that when such is the case, where is the time for me to engage with other activities.
+
+We will move on to the 86^(th) pAsuram next.
+</details>
 </details>
 
 ## ८६ उळन् कण्डाय्
@@ -4668,6 +11634,93 @@ and for devotees like me:
 <details><summary>गरणि-विस्तारः - DP_२४६७ - ८५</summary>
 
 आळ्वाररु हेळुत्तारॆ- नन्न ऒळ्ळॆय \(विधेयराद\) मनस्से, सर्वेश्वरनन्नु कुरितु ई मुख्यांशगळन्नु अरितुको. अवनु पुरुषोत्तमनु. ऎल्लॆल्लियू व्यापिसिरतक्कवनु. ऎल्ल कालदल्लू इरतक्कवनु. यारु अवनन्नु कुरितु चिन्तिसुवरो अवर अन्तरङ्गदल्ले अवनु नॆलसिद्दानॆ. अवनिगॆ समनादवरु यारू इल्ल. अवनॊडनॆ होलिसतक्कवरू बेरॆ इल्ल. गति इल्लदवरिगू, निस्सहायकरिगू, ऒण्टिगरिगू, अवनन्ने नम्बि अवनल्लि शरणुहॊक्किरुववरिगू अवने ऒडॆय, अवने रक्षक.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**नल् नॆञ्जै** = ऎऩक्कुप् पाङ्गाऩ मऩमे!  
+**उत्तमऩ्** = पुरुषोत्तमऩाऩ ऎम्बॆरुमाऩ्  
+**उळऩ् कण्डाय्** = (नम्मै रक्षिप्पदऩाले) सत्तै पॆऱ्‌ऱिरुप्पवऩ् काण्;  
+**तऩ् ऒप्पाऩ्** = (तऩक्कुप् पिऱरॊरुवरुम् ऒप्पिल्लामैयाले) तऩक्कुत्ताऩे ऒत्तिरुप्पवऩाऩ अन्द ऎम्बॆरुमाऩ्  
+**तमियेऱ्‌कु** = ऒरु कैम्मुदलुमऱ्‌ऱवऩाऩ ऎऩक्कुम्  
+**ऎऩ्ऱुम् उळऩ् कण्डाय्** = ऎक्कालत्तिलुम् (नम्मै रक्षिप्पदिले तीक्षै कॊण्डु) इरुक्किऱाऩ् काण्ग।  
+**उळ्ळुवार् उळ्ळत्तु** = आस्तिगर्गळुडैय मऩत्तिले  
+**उळऩ् कण्डाय्** = नित्यवासम् पण्णुमवऩ् काण्;  
+**ऎऩ् ऒप्पार्क्कु** = ऎऩ्ऩैप्पोले उबाय सून्यरायिरुप्पवर्गट्कुम्  
+**ताऩ् ईसऩ् आय् उळऩ् काण्** = ताऩे निर्वाषगऩायिरुक्किऱाऩ् काण्;  
+**इमै** = इदऩै अऱि।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+आऴ्वार् तम्मुडैय आस्तिगत्वत्तिऩ् उऱैप्पै नऩ्गु वॆळियिडुम् पासुरम् इदु। तऩ् ऒप्पाऩ् – ‘न॥।त्रुच्यदे‘ ऎऩ्ऱ करुदियिऩ्बडि ऒत्तारुम् मिक्कारुमिलऩादलाल् तऩक्कुत्ताऩे ऒप्पामवऩ्। इङ्ङऩङ् गूऱुदले अनन्वयालङ्गारमॆऩ्बर्। तमियेऱ्‌कु – तमियऩ् ऎऩ्ऱाल् तऩिप्पट्टवऩ् ऎऩ्ऱु पॊरुळ्। अगिञ्जनऩाऩ ऎऩक्कु ऎऩ्गै। ‘नोऱ्‌ऱ नोऩ्बिलेऩ् नुण्णऱिविलेऩ्‘ ऎऩ्गिऱबडिये ऒरु कैम्मुदलुमिल्लादवर्क्कु ऎल्लाक् कैम्मुदलुम् ऎम्बॆरुमाऩ्दाऩेया यिरुप्पऩॆऩ्ग। ऎऩ्ऩॊप्पार्क्कु – मऱ्‌ऱुळ्ळ आऴ्वार्गळैयुङ् गूट्टिक्कॊळ्ळुगिऱबडि।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+In the earlier pAsurams, [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) spoke extensively, for the all the world to know, about the supreme being’s basic nature, divine form, auspicious qualities and wealth. In this pAsuram he tells his divine mind “I had explained the presence of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) even to those who denied his existence. You also meditate on this meaning”.
+
+Let us go through the pAsuram and its meaning:
+
+*uLan kaNdAy nannenjE uththaman enRum*  
+*uLan kaNdAy uLLuvAr uLLaththu uLan kaNdAy*  
+*thannoppAn thAnAy uLan kAn thamiyERku*  
+*ennoppArkku Isan imai*
+
+****Word for Word Meanings****
+
+nal nenjE – Oh heart who is apt for me!  
+uththaman – (one who protects without expecting anything in return) [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is the best among all purushas (souls)  
+uLan kaNdAy – see that he exists (to protect us)  
+enRum uLan kaNdAy – see that (at all places) at all times (in protecting us) he exists  
+uLLuvAr uLLaththu – in the minds of those who accept to think of him  
+uLan kaNdAy – see that he exists permanently  
+than oppAn Isan – (since there is none who equals him) that emperumAn who is his own equal  
+thamiyERku – for me, who is without any means  
+en oppARku – and for those who, like me, are without any means  
+thAn Ay uLan kAN – see that he himself exists as the protector  
+imai – know this
+
+****vyAkyAnam****
+
+**uLan kaNdAy** – [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) is not instructing us regarding the existence of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/). Then, what is he implying? He tells his heart to see emperumAn, who is there as the protector. He tells his heart to see that even if unavoidable problems crop up due to the heart or due to anyone else, he is there, capable of avoiding those problems.
+
+**nannenjE** – Oh heart which has the capability to instruct others regarding this! Since it has the capability to instruct others, is it required to say that is has the capability to listen about this?
+
+**nannenjE** – [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) celebrates his heart just as [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) did in his [thiruvAimozhi 1-10-4](https://divyaprabandham.koyil.org/index.php/2015/10/thiruvaimozhi-1-10-4-nenjame-nallai/) ”*nenjamE! nallai nallai unnaip peRRAl en seyyOm ini enna kuRaivinam* ” (Oh heart! What can I not do if I get such a good entity like you! What shortcoming will I have!)
+
+When [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) becomes a protector, will he expect anything?
+
+**uLan kaNdAy nannenjE uththaman** – AzhwAr says that emperumAn is the best among all, who does not expect anything when he protects. One who carries out a deed for his own benefit is called as *adhaman* (lowliest among all); one who carries out a deed for his as well as others’ benefit is called as *madhyaman* (in-between); one who carries out a deed for the benefit of only others is called as *uththaman* (best among all). Isn’t emperumAn *Ongi ulagaLandha uththaman* (the best entity who grew up and measured all the worlds, for the benefit of his followers)!
+
+Being a totally independent entity, though he has been protecting so far without expecting anything, what will he do now?
+
+**uththaman enRum uLan kaNdAy** – just as he had been protecting in samsAram all along without any reason, hereafter he will give himself to be enjoy in SrIvaikuNtam and protect.
+
+For getting this, should the jIvAthmA have any qualification?
+
+**uLLuvAr uLLaththu uLan kaNdAy** – [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) will reside in the heart of one who agrees to think of him instead of vowing ‘I will not think about you’. It is implied that the only quality required for the chEthana (sentient entity) to make emperumAn as a protector is to agree to think about emperumAn.
+
+**uLLuvAr uLLaththu uLan** – [periyAzhwAr](http://acharyas.koyil.org/index.php/periyazhwar/) and his divine daughter, [ANdAL](http://acharyas.koyil.org/index.php/andal/), mercifully mentioned respectively, in [thiruppallANdu 4](https://divyaprabandham.koyil.org/index.php/2015/06/thiruppallandu-4-edunilam/) “*kUdumanam udaiyIrgaL varampozhi vandhollaik kUduminO*” (if you have the desire to be with us, break out of the boundary of one enjoying himself/herself and join with us immediately) and in [thiruppAvai 1](https://divyaprabandham.koyil.org/index.php/2014/12/thiruppavai-01-margazhi-thingal/) “*pOdhuvIr pOdhuminO*” (those who are desirous (of being together with us while taking bath), join us).
+
+**thannoppAn Isan** – Just as SvethASvathara upanishath said “ *na thathsamaSchAbhyadhigaScha dhruSyathE* ” (there is none equalling you; we cannot see anyone superior to you) and [thiruvAimozhi 2-3-2](https://divyaprabandham.koyil.org/index.php/2016/02/thiruvaimozhi-2-3-2-oththar-mikkarai/) “*oththAr mikkAraiyilaiyAya mAmAyA*” (Oh amazing entitiy who does not have anyone equal or superior!), sarvESvara is one who is his own equal. The opinion is that there is none to equal him in protecting others causelessly.
+
+**Isan** – [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) hints here that since emperumAn is the owner, he is bound to protect his possession.
+
+**thamiyERku ennoppArkkuth thAnAy uLan kAN** – (AzhwAr tells his heart to see that) the supreme being is the protector for him as well as for those like him who are without any means.
+
+**thamiyERku** – one who is secluded. Seclusion here refers to the quality of being without any means in protecting oneself just as it is mentioned in [thiruvAimozhi 5-7-1](https://divyaprabandham.koyil.org/index.php/2017/08/thiruvaimozhi-5-7-1-norra-nonbilen/) “*nORRa nOnbilEn nuNNaRivilEn*” (I am without karmayOga (path of attaining emperumAn through carrying out ordained deeds) or gyAna yOga (path of knowledge for attaining emperumAn))
+
+**thAnAyuLan** – emperumAn is there as the protector. The quality of protection is emperumAn’s basic nature; it is the essential quality to identify him.
+
+**imai** – \[[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) tells his heart\] know this meaning .
+
+We will take up the 87^(th) pAsuram next.
 </details>
 </details>
 
@@ -4732,6 +11785,85 @@ He is the life of the world:
 
 आळ्वाररु हेळुत्तारॆ- कष्टकाल बन्दाग भगवन्तनु आ कष्टवन्नु निवारिसि, तन्न आश्रितरन्नु तप्पदॆ रक्षिसुत्तानॆ. देवेन्द्रन कडुकोप बिरुसुमळॆयिन्द गोकुलद गोवुगळन्नू गोवळरन्नू गोवर्धनगिरियन्ने ऎत्तिकॊडॆयन्तॆ हिडिदु रक्षिसिदनु. वेदगळु कळवागि होदाग अवुगळन्नु ब्रह्मनिगॆ मत्तॆ तन्दॊदगिसिदनु. शिवनिगॆ अण्टिकॊण्डिद्द ब्रह्महत्यादोषवन्नु नीगिसिदनु. लय काल बन्दाग, इडिय ब्रह्माण्डवन्ने तन्न हॊट्टॆयल्लिट्टुकॊण्डु, अदर जीवराशियन्नु मरुसृष्टियवरॆगॆ रक्षिसिदनु. हीगॆ सर्वकालदल्लू भगवन्तनु सर्वरक्षकनागिरुत्तानॆ.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**इमयम् पॆरुमलैबोल्** = पॆरिय इमयमलै पोऩ्ऱिरुक्कुम्बडि  
+**इन्दिरऩार्क्कु इट्ट** = इन्दिरऩुक्कागच् चमैत्तु वैत्त  
+**समयम् विरुन्दु** = वऴक्कमाऩ आरादऩैयै  
+**उण्डु** = उट्कॊण्डबोदु (नेर्न्द कल्मऴैयालागिय आबत्तिल् निऩ्ऱुम्)  
+**आर् काप्पार्** = काप्पाऱ्‌ऱिऩदु यार्?  
+**समयङ्गळ्** = वैदिग मदङ्गळै  
+**कण्डाऩ्** = पिरवर्त्तिप्पित्तवऩ्  
+**आर्** = यार्?  
+**अवै काप्पाऩ्** = अवऱ्‌ऱै (निलै कुलैयादबडि) रक्षिप्पवऩ्  
+**आर्** = यार्?  
+**कार्क्कण्डऩ् नाऩ्मुगऩोडु काप्पाऩ् आर्** = सिवऩैयुम् पिरमऩैयुम् (पॆरिय आबत्तुक्कळिल् निऩ्ऱुम्) रक्षिप्पवऩ् यार्?  
+**उलगोडु उयिर् उण्डाऩ् आर्** = उलगङ्गळैयुम् (उलगङ्गळिलुळ्ळ जीवरासिगळैयुम् (पिरळयत्तिल्) उण्डु रक्षित्तवऩ् यार्? (ऎल्लाम् ऎम्बॆरुमाऩे यऩ्ऱो)
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+सर्वरक्षगऩ् ऎम्बॆरुमाऩे यॆऩ्बदै मूदलिक्किऱार्। पण्डु तिरुवाय्प्पाडियिल् कण्णबिराऩुडैय अदिमानुष सीलव्रुत्त वेषङ्गळैक् कण्डु आयर्गळऩैवरुम् ‘इवऩे नम् कुलक्कॊऴुन्दु, इवऩ् कट्टळैप्पडिये नाम् नडक्कवेण्डुम्‘ ऎऩ्ऱु निच्चयित्तिरुन्दऩर्। इङ्ङऩमिरुक्कैयिल् सरत्कालम् वन्ददु, अप्पोदु इडैयर्गळ् वरुषन्दोऱुम् नडत्तुवदुबोल् वऴक्कबडि इन्दिरऩुक्कुप् पूजैसॆय्यप् पऱ्‌पल वण्डिगळिल् सोऱुम् तयिरुम् नॆय्युम् काय्गऱिगळुम् मऱ्‌ऱुमुळ्ळ पूजात्रव्यङ्गळुमागिय इवऱ्‌ऱैच् चेगरिप्पदैक् कण्डु किरुष्णऩ् ‘ओ पॆरियोर्गळे! नामुम् नम्मुडैय पसुक्कळुम् ऎदऩाल् जीविक्किऱोमो अदऱ्‌कुप् पूजै सॆय्वदऩ्ऱो तगुदि, इक् कोवर्दऩगिरिये पसुक्कळुक्कुप् पुल्लुन् दण्णीरुङ् गॊडुत्तुक् काप्पाऱ्‌ऱुगिऩ्ऱदु, इन्दिरऩाल् नमक्कु ऎऩ्ऩ पयणुऩ्डु? ऒऩ्ऱुमिल्लै, आगैयाल् नीङ्गळ् इप्पूसऩै यऩैत्तैयुम् इम्मलैक्के इडुङ्गळ्‘ ऎऩ्ऩ, इडैयर्गळ् इदैक्केट्टु अङ्ङऩमे सॆय्, कण्णबिराऩ् ताऩे ऒरु तेवदारूबङ्गॊण्डु अवऱ्‌ऱैमुऱ्‌ऱुम् अमुदु सॆय्दरुळ, अव्विन्दिरऩ् मिगक्कोबत्तोडु पुष्कलावर्त्तम् मुदलिय पल मेगङ्गळै एवि, कण्णऩ् विरुम्बियमेय्क्किऱ कऩ्ऱु कट्कुम् पसुक्कट्कुम् इडैयर्क्कुम् इडैच्चियर्क्कुम् तीङ्गुदरुम् पडि कल्मऴैयै एऴुनाळ् इडैविडादु पॆय्वित्तबॊऴुदु, कण्णबिराऩ् कोवर्त्तऩमलैयै यॆडुत्तुक् कुडैयागप् पिडित्तु मऴैयैत् तडुत्तु ऎल्लावुयिर्गळैङ् गात्तरुळिऩऩ् ऎऩ्ऱ वरलाऱु मुऩ्ऩडिगट्कु अऱियदक्कदु। इडैयर् इन्दिरऩुक्कु इट्ट पूजै “अट्टुक्कुवि सोऱ्‌ऱुप् परुप्पदमुम् तयिर्वावियुम् नॆय्यळऱुम्“ ऎऩ्ऩुम्बडियागप् पॆरियमलै पोऩ्ऱिरुन्ददऩाल् ‘इमय पॆरुमलैबोल्‘ ऎऩ्ऱार्। समयविरुन्दु – ‘समयम्‘ ऎऩ्ऩुम् वडसॊल्लुक्कुळ्ळ पल पॊरुळ्गळिल् ‘सङ्गेदम्‘ ऎऩ्गिऱ पॊरुळ् इङ्गु विवक्षिदम्, विऩाच्चुट्टु मेल् ऒव्वॊरु विऩैयिलुम् अन्वयिक्कवुरियदु। वैदिगमदङ्गळै एऱ्‌पडुत्तिऩवऩ् यार्? पाह्यगुत्रुष्टि मदङ्गळाले अवऱ्‌ऱुक्कुक् कुलैदल् वारादबडि अवऱ्‌ऱैप् परिबालऩम् सॆय्दरुळ्बवऩ् यार्? सिवऩुक्कु नेर्न्दिरुन्द पिरमहत्तियागिऱ आबत्तै नीक्किक् कात्तवऩ् यार्? वेदङ्गळै असुरर्क्कुप् पऱि कॊडुत्तुक् कण्गॆट्टु निऩ्ऱु तवित्त पिरमऩ् तुयरैत् तीर्त्तदु यार्? उलगङ्गळैप् पिरळङ्गॊळ्ळादबडि तिरुवयिऱ्‌ऱिले वैत्तु नोक्किऩवऩ् यार्? ऎल्लावगै रक्षणङ्गळुञ् जॆय्दवऩ् ऎम्बॆरुमाऩे यॆऩ्ऱु तॆळिवित्तबडि। आळवन्दार् इप्पासुरत्तैये तिरुवुळ्ळम्बऱ्‌ऱि स्तोत्रत्नत्तिल् “क:…॥कस्योदरे“ ऎऩ्ऱ मूऩ्ऱु च्लोगङ्गळरुळिच् चॆय्दऩ रॆऩ्ऩलाम्। ‘कार्क्कण्डऩ् नाऩ्मुगऩोडु उलगोडु उयिर् उण्डाऩ् आर्‘ ऎऩ्ऩुमळवुम् ऒरु वाक्कियमाग योजित्तु उरैक्कवुमाम्। “अऩ्ऱॆल्लारुमऱियारो ऎम्बॆरुमाऩुण्डुमिऴ्न्द ऎच्चिल् तेवर्“ (पॆरिय तिरुमॊऴि ११-६-२) ऎऩ्गै।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+Just as [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) mentioned in the previous pAsuram “*ennoppArkkuth thAnAyuLan*”, he demonstrates through varied examples in this pAsuram as to how [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) helped those who are without any means, just like him \[AzhwAr\].
+
+Let us go through the pAsuram and its meanings:
+
+*imayap perumalai pOl indhiranArkkitta*  
+*samaya virundhu uNdu Ar kAppAr samayangaL*  
+*kaNdAn avai kAppan kArkkaNdan nAnmuganOdu*  
+*uNdAN ulagOdu uyir*
+
+****Word for Word Meanings****
+
+imayap perumalai pOl – being like a huge himAlaya mountain  
+indhiranArkkitta – cooked for the sake of indhra (lord of celestial entities)  
+samayam virundhu – usual worship  
+uNdu – when he was eating
+
+(from the danger of hailstorm which happened)  
+Ar kAppAr – who saved?  
+samayangaL – philosophies based on sacred texts  
+kaNdAn – one who saw (in the beginning)  
+Ar – who?  
+avai kAppAn – one who protects (without their being ruined)  
+Ar – who?  
+kArkkaNdan nAnmuganOdu kAppAn Ar – who protects brahmA and Siva (from huge dangers)?  
+ulagOdu uyir uNdAn Ar – (during deluge) who swallowed and protected the worlds and the creatures (in the world)?
+
+(Is it not [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who did all these?)
+
+****vyAkyAnam****
+
+**imayap perumalai pOl indhiranArkkitta samaya virundhu uNdku Ar kAppAr** – every year, the herdsmen at gOkulam used to offer food to indhra as a way of expressing their gratitude for giving them good rain, as mentioned by [periyAzhwAr](http://acharyas.koyil.org/index.php/periyazhwar/) in his periyAzhwAr thirumozhi “*attukkuvi sORRup paruppadhamum thayir vAviyum neyyaLaRum* ”(food cooked and heaped like a mountain, with a stream of curd and rice made with ghee (clarified butter)). One year, the food, which was as huge as the himAlaya mountain, was denied to indhra and eaten by someone else \[krishNa himself\]. Out of anger of being denied the annual food, indhra started raining hailstorm on gOkulam. Who ate the food and lifted the hill gOvardhana for seven days, protecting the herdsmen from the hailstorm?
+
+**Ar kAppAr** – when a favourable person such as indhra himself turned into an unfavourable person and rained hailstorm, did the herdsmen protect themselves or did [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) save them? Can this not be analysed?
+
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) shows through the subsequent incidents that it was not only here that emperumAn became a protector to those who are without means, like himself (AzhwAr) but in other places too.
+
+**samayangaL kaNdAn Ar** – just as it has been mercifully mentioned in SrI rangarAja sthavam 2-1 “*mAnam pradhIpamiva kAruNikO dhadhAthi* ” ([sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is like an ocean of mercy offers vEdhas (sacred texts) like a lamp), who has seen the philosophy of vEdhas and spread it in the world?
+
+**samayangaL** – instead of saying it in the singular (*samayam*) why is [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) saying it in plural (*samayangaL*)? Since the sacred texts show that there are different end goals such as *aiSvaryam* (going after wealth), *kaivalyam* (AthmA enjoying itself) and *bhagavath prApthi* (attaining [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)) and there are different means to attain them such as *bhakthi* (devotion towards emperumAn), *prapaththi* (surrendering to emperumAn), *thirunAma sangIrththanam* (reciting the divine names of emperumAn) etc, these can be considered as a collection of different philosophies and usage of plural noun is acceptable. Since this is quoted as proof of helping those without any means, we cannot construe this to mean other religious beliefs.
+
+**avai kAppAn Ar** – who protects these philosophies so that they do not get ruined? This act is also carried out to protect those who are helpless.
+
+**kArkkaNdan nAnmuganOdu kAppAn Ar** – Who protects brahmA, rudhra et al when they are troubled by rAvaNa et al and become helpless and who removes their sorrows? Alternatively
+
+**kArkkaNdan nAmuganOdu uNdAn ulagOdu uyir** – [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says that during deluge, when very knowledgeable people such as brahmA, rudhra et al, along with other jIvAthmAs (souls) were caught and were wandering here and there \[not knowing how to protect themselves\] without any distinction between them, it was [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who kept them safely in his stomach and protected them. [thirumangai AzhwAr](http://acharyas.koyil.org/index.php/thirumangai-azhwar/) mentioned mercifully in his periya thirumozhi 11-6-2 “*ellArum aRIyArO emperumAn uNdumizhndha echchil dhEvarallAdhAr thAmuLarE*” (doesn’t everyone know that there is no deity who has not been swallowed during deluge and has later been spat out?)
+
+**ulagOdu uyir uNdAn Ar** – Who kept all the worlds and the chEthanas \[and achEthanas\] living in those worlds in his stomach and protected them? It was based on this that [ALavandhAr](http://acharyas.koyil.org/index.php/alavandhar/) (one of our preceptors) wrote mercifully in his [sthOthra rathnam 11](https://divyaprabandham.koyil.org/index.php/2016/12/sthothra-rathnam-11/) “*kasyOdharE haravirinchimukha: prapancha:*” (in whose divine stomach brahmA, rudhra, the universe took shelter).
+
+We will take up the 88^(th) pAsuram next.
+</details>
 </details>
 
 ## ८८ उयिर् कॊण्डुडलॊऴॆय
@@ -4787,6 +11919,97 @@ The life of those who belong to other religions is a waste:
 “अयर् वु ऎन्ऱ तीर् प्पान्” – मरॆवु, दुःख, सङ्कट मुन्ताद्दवॆल्लवन्नू नीगिसुववनू, शाश्वतवाद आनन्दवन्नु दयॆनीडुववनू भगवन्त. 
 
 आळ्वाररु हेळुत्तारॆ- यमभटरु बन्दु, पाशवन्नु बीसि, देहवन्नु हाळागलु बिट्टु, जीवनन्नु तम्मॊडनॆ सॆळॆदुकॊण्डु यमसदनक्कॆ बेग कॊण्डॊय्युवुदु हुट्टिद ऎल्लरिगू तप्पदॆन्दु अरितुकॊण्ड मनुष्यनु, तन्न देहदल्लि बल आरोग्यगळु इरुवागले, ऎल्ला बगॆय दुःखसङ्कटगळन्नू नीगिसि शाश्वतानन्दवन्नु दयॆ नीडुव भगवन्तनन्नु निश्चलवागि आश्रयिसबेकु. अवनु तन्न कर्मबन्धवन्नु तीरिसॆन्दु भगवन्तनल्लि प्रार्थिसुत्ता, भगवन्नाम सङ्कीर्तनॆयल्लिये काल कळॆयबेकु. हीगॆ बाळुववने, निजवागियू इह परगळॆरडल्लू बाळुववनु. मताचारक्कॆ अण्टिकॊण्डिरुव अल्पकर्मगळ बन्धनक्कॆ सिक्किकॊण्डु बाळुववन बाळु निरर्थकवादद्दु.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**उडल् ऒऴिय** = सरीरत्तैप् पोट्टु विट्टु  
+**उयिर् कॊण्डु** = आत्मावैप् पिडित्तुक्कॊण्डु  
+**ओडुम्बोदु** = (यमबडर्गळ्) ओडुम्बोदु  
+**ओडि** = (ऎम्बॆरुमाऩागिय ताऩे) ओडिच् चॆऩ्ऱु  
+**अयर्वु ऎऩ्ऱ** = कष्ट मॆऩ्ऱु सॊल्लप् पडुगिऱ ऎल्लावऱ्‌ऱैयुम्  
+**तीर्प्पाऩ्** = तीर्क्कुमवऩाऩ ऎम्बॆरुमाऩुडैय  
+**पेर्** = तिरुनामङ्गळै  
+**पाडि** = वाय्विट्टुप् पाडि  
+**सॆयल् तीर** = पेऱ्‌ऱुक्काग नाम् सॆय्य वेण्डिय सॆयल् (प्रव्रुत्ति) ऒऩ्ऱुमिल्लै यॆऩ्ऱु  
+**सिन्दित्तु** = स्वरूबत्तै युणर्न्दु  
+**वाऴ्वारे** = वाऴनिऩैप्पवर्गळे  
+**वाऴ्वार्** = वाऴ्च्चि पॆऱुवर्;  
+**सिऱु समयम् पन्दऩैयार्** = अऱ्‌पङ्गळाय् पल नियमङ्गळोडु कूडिऩवैयाय् संसारबन्दत्तिऱ्‌के कारणमागवुळ्ळवैयाऩ उबायङ्गळैप् पऱ्‌ऱिऩवर्गळुडैय  
+**वाऴ्वु एल्** = वाऴ्च्चियो वॆऩ्ऱाल्  
+**पऴुदु** = उबयोगमऱ्‌ऱदु।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+प्रव्रुत्तिदर्म निष्टरॆऩ्ऱुम् निव्रुत्तिदर्म निष्टरॆऩ्ऱुम् इरुवगै यदिगारिगळुण्डु, आयासप्पट्टुच् चॆय्युम् स्वप्रव्रुत्तिगळालऩ्ऱिप् पलऩ्बॆऱ मुडियादॆऩ्ऱॆण्णि विरिवाग उबायङ्गळै अनुष्टिक्कुमवर्गळ् प्रव्रुत्ति तर्मनिष्टरॆऩप् पडुवर्, (स्वरूबोसिदङ्गळाऩ) तिरुविळक्कॆरिक्कै तिरुमालैयॆडुक्कै मुदलाऩ प्रव्रुत्तिदर्मङ्गळैयुम् उबायबुत्तियिऩ्ऱिये स्वयम् पुरुषार्त्तबुत्तियुडऩ् अनुष्टित्तु, ऎम्बॆरुमाऩुडैय निर्हेदुगक्रुबैयऩ्ऱिप् पेऱ्‌ऱुक्कु उबायमावदु वेऱॊऩ्ऱुमिल्लै, नम्मुडैय उबायप्रव्रुत्तिगळॆल्लाम् ऎम्बॆरुमाऩ् ताऩे सॆय्युम् रक्षणत्तुक्कु विलक्कडियागुम् ऎऩ्ऱु तुणिन्दु १। “काम्बऱत्तलै सिरैत्तु उऩ्गडैत्तलैयिरुन्दु वाऴुञ्जोम्बर्“ ऎऩ्गिऱबडिये अगिञ्जनरायिरुक्कुमवर्गळ् निव्रुत्ति तर्मनिष्टरॆऩप् पडुवर् (पगवत्॥॥निष्टर्) इव्विरुवगै यदिगारिगळुळ्, सॆयल् तीरच्चिन्दित्तु वाऴ्बवराऩ निव्रुत्ति तर्मनिष्टर्गळे उण्मैयाग वाऴ्वरॆऩ्ऱुम्, अनर्त्तगरङ्गळाऩ काऱ्‌कट्टुगळैप् पूण्डुगॊळ्ळुम् प्रव्रुत्ति तर्मनिष्टर्गळ् इप्पडि वाऴ्वदु अरिदु ऎऩ्ऱुम् इप्पाट्टा लरुळिच्चॆय्यप्पडुगिऱदु। (उयिर्गॊण्डु इत्यादि) यमबडर्गळ् वन्दु आत्माक्कळैच् चरीरङ्गळिल् निऩ्ऱुम् इऴुत्तुक्कॊण्डु कालबासत्ताऱ्‌कट्टि नलियक् कॊण्डुबोऩाल् ताऩे नेरिल् ओडिच् चॆऩ्ऱु अयर्वुगळैत् तीर्प्पवऩाऩ ऎम्बॆरुमाऩुडैय तिरुनामङ्गळै मगिऴ्न्दुबाडि, तम्मुडैय पारदन्दिरिय स्वरूबत्तै उऱ्‌ऱुनोक्कि उबाय प्रव्रुत्तिगळै यॊऴित्तिरुप्पवर्गळुडैय वाऴ्वे वाऴ्वु, मऱ्‌ऱैयोरुडैय वाऴ्वु ताऴ्वुदाऩ् ऎऩ्ऱारायिऱ्‌ऱु। अयर्वॆऩ्ऱ – इरण्डऩुरुबुदॊक्क विऩैयालणैयुम् पॆयर्। “तीर्प्पाऩ् पॆयर्बाडि“ ऎऩ्ऱबुदिय पाडत्तिल् वॆण्डऩै पिऱऴुम्, ‘पेर्बाडि‘ ऎऩ्ऱ पिरासीनबाडमे कॊळ्ग।पन्दऩैयार् “पन्दना“ ऎऩ्ऱ वडसॊल् पन्दऩै यॆऩत् तिरिन्ददु, अदऩैयुडैयार् पन्दऩैयार्। काऱ्‌कट्टुगळै युडैयार् ऎऩ्ऱवाऱु। सिऱु समयम् ऎऩ्ऱ विसेषणङ्गळ् पन्दऩैयिल् अन्वयिक्कुम्।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) continues with the benefits that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) carries out for his followers who are without any means, in this pAasuram.
+
+Let us go through the pAsuram and its meanings:
+
+*uyir koNdu udalozhiya OdumpOdhOdi*  
+*ayarvenRa thIrppAn pEr pAdi seyal thIrach*  
+*chindhiththu vAzhvArE vAzhvAr siRu samayap*  
+*pandhanaiyAr vAzhvEl pazhudhu*
+
+****Word for Word Meanings****
+
+udal ozhiya – leaving the body behind  
+uyir koNdu – taking the *prANa* (vital air)  
+Odum pOdhu – when (this AthmA) runs  
+Odi – ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) himself) runs  
+ayarvu enRa – everything which is considered as a difficulty  
+thIrppAn – emperumAn who removes  
+pEr – divine names  
+pAdi – reciting heartily  
+seyal thIra – there is nothing that we need to do (*pravruththi*) as means  
+sindhiththu – understanding the basic nature  
+vAzhvArE – only those who comtemplate to live  
+vAzhvAr – will prosper  
+siRu samayam pandhanaiyAr – those who hold on to means which are lowly, which are conditional and which are the reason for being bound to samsAram (materialistic realm)  
+vAzhvu El – any prosperity that it may beget  
+pazhudhu – is useless
+
+****vyAkyAnam****
+
+**uyir koNdu udal azhiya OdumpOdhu** – when this AthmA, propelled by the messengers of yama (deity of righteousness), runs with its vital airs, after shedding the body
+
+**Odi** – there is an entity \[[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\] who will be witnessing the troubles of his followers. Instead of sending his servitors to remove the troubles (just like a person appoints a representative to carry out deeds ordained by SAsthram such as sandhyAvandhanam etc), this entity will run to remove the troubles of his followers, himself.
+
+**Odi** – his (that entity’s) deed will be one with which his followers will be involved, as mentioned by [SrI paraSAra bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/) in SrI rangarAjasthavam 2-57 “*bhagavathas thvarAyai nama:*” (I salute the speed of emperumAn) \[reference here is to the act of emperumAn who came running to save the life of his follower gajEndhra (an elephant) who was troubled by a crocodile\].
+
+**ayarvenRa thIrppAn** – he will remove all the troubles of his follower who is under the control of messengers of yama. He removes the trouble undergone by his follower when he is shivering at the mere sight of yama’s messengers, when he is dragged out of his body by yama’s messengers etc.
+
+**ayarvenRa** – The opinion here is that , in reality, only that which is experienced by the follower at the hands of messengers of yama is apt to be termed as trouble. All the others are joyous experience only, when compared to this.
+
+**thIrppAn pEr pAdi** – heartily reciting the divine names of the entity who removes the trouble.
+
+**seyal thIrach chidhiththu vAzhvArE vAzhvAr** – only those who live considering [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) himself as the means \[for attaining him\], rejecting all other means which are to be carried out by them, will prosper.
+
+**seyal thIrach chindhiththu vAzhvAr** – these are the people who think that there is nothing that they can do in order to get rid of their troubles and to experience utmost happiness. These are the people who think that only emperumAn, who comes running to protect them when they are at the hands of yama’s messengers, is the means. These are the people who have been referred to by [thoNdaradippodi AzhwAr](http://acharyas.koyil.org/index.php/thondaradippodi-azhwar/) in his [thirumAlai 38](https://divyaprabandham.koyil.org/index.php/2016/12/thirumalai-38-part-3/) as “*kadaiththalaiyirundhu vAzhum sOmbar*” (those who have given the responsibility of looking after them to emperumAn).
+
+Till now, [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) has been talking about the greatness of those who are without any means. Now he talks about the lowliness of those who attempt to attain [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) on their own.
+
+**siRu samayap pandhaniyAr vAzhvEl pazhudhu** – there is no benefit to those who attempt to follow the lowly means of *karma yOgam* (path of carrying out ordained deeds), *gyAna yOgam* (path of knowledge leading to carrying out those deeds), *bhakthi yOgam* (path of devotion towards emperumAn) which are to be observed over very long periods of time, referred to as “*janmAnthara sahasrEshu*” (thousands of successive births) and which lead to cultivation of ego in the mind of samsAri. This is opposite of his *svabhAvam* (basic quality) of being a dependent servitor.
+
+**siRusamayam** – lowly means unlike SrIman nArAyaNa as mentioned in nArAyaNa sUktham “*nArAyaNam pArAyaNam*” (nArAyaNa who is the superior means).
+
+**samayap pandhanai** – the opinion here is that these are means which bind the jIvAthmA (soul) to samsAram (materialistic realm) but which go in the name of being the means for attaining mOksham; in reality, these means take the jIvAthmA far away from matters relating to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) for a very long time, just as [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mentioned in periya thiruvandhAdhi 6 “*neRi kAtti nIkkudhiyO*” (will you reject me by showing me other means?)
+
+**vAzhvEl pazhudhu** – if one analyses, it would be clear that there is no benefit for these jIvAthmAs by following such means.
+
+**samayam** – [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) refers to these means as *samayam* since they have been classified based on the interest of each jIvAthmA. It should be understood here that these jIvAthmAs, who are *siRusamayap pandhanaiyAr,* are firmly engaged with *pravruththi mArgam* (the path of carrying out deeds on one’s own efforts to attain [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)) as opposed to *nivruththi mArgam* (in which the jIvAthmA entrusts the responsibility of making him attain [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) with emperumAn himself) which is indicated by the words *seyal thIrach chindhiththu vAzhvAr*. It should not be taken here that AzhwAr is talking about jivAthmAs who are following other philosophies since AzhwAr has already corrected these jIvAthmAs who are following other philosophies through his instructions and there is no need to talk ill of them now. One of the vyAkyAthas for this prabandham, SrI appiLLai, says here that through the verse *pandhanaiyAr vAzhvEl pazhudhu* AzhwAr is rejecting the other means since even for those who follow *karmayOgam* etc, unless emperumAn is convinced, he will not grant mOksham and also due to the fact that many persons such as *kshathrabandhu*, *gantAkarNan* et al reached mOksham without carrying out any karmayOgam.
+
+We will move on to the 89^(th) pAsuram next.
 </details>
 </details>
 
@@ -4845,6 +12068,84 @@ and they will go to Vaikuṇṭam and stay there happily:
 
 भागवत सेवॆयु भगवन्तन नेरवादि सेवॆयष्टे फलप्रदवादद्दु ऎन्दन्तॆ.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**पऴुदु आगादु ऒऩ्ऱु** = पऴुदुबडाद (सिऱन्द) ओरुबायत्तै  
+**अऱिन्देऩ्** = तॆरिन्दु कॊण्डेऩ् (अदु ऎऩ्ऩवॆऩ्ऱाल् केण्मिऩ्)  
+**पाल् कडलाऩ् पादम्** = क्षीराप्ति नादऩुडैय तिरुवडिगळै  
+**वाऴुवा वगै निऩैत्तु** = तप्पादबडि अनुसन्दित्तु  
+**वैगल् तॊऴुवारै** = ऎप्पोदुम् वणङ्गुमवर्गळै  
+**कण्डु इऱैञ्जि** = कण्डु वणङ्गि  
+**वाऴ्वार्** = वाऴ्बवर्गळ् (पागवद पक्तर्गळ्)  
+**कलन्द विऩैगॆडुत्तु** = आत्मावोडु सेर्न्द तीविऩैगळैत् तॊलैत्तु  
+**विऩ् तिऱन्दु** = परमबद वासलैत् तिऱन्दु  
+**मिक्कु** = सिऱप्पुडऩे  
+**वीऱ्‌ऱिरुप्पार्** = ऎऴुन्दरुळियिरुक्कप् पॆऱुवर्
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+ऎम्बॆरुमाऩै नेरे आच्रयिप्पदिऱ्‌काट्टिलुम् पागवदर्गळैप् पणिदल् पाङ्गु ऎऩ्गिऱ परमरहस्यार्त्तत्तै वॆळियिडुम् पासुरम् इदु। इव्वर्त्तत्तैक् कीऴ् “मऱायदाऩवऩै“ ऎऩ्ऱ पदिऩॆट्टाम्बाट्टिलुम् काट्टियरुळिऩर्। अडुत्त मेऱ्‌पाट्टिलुङ्गाट्टुवर्। “सित्तिर्प् पवदि वा नेदि संसयोच्युदसेविनाम्, न संसयोस्ति तत्पक्तबरिसर्यारदात्मनाम्“ (ऎम्बॆरुमाऩैप् पऱ्‌ऱिऩवर्गळुक्कुप् पेऱ्‌ऱिल् सन्देह  मुण्डु, पागवदर्गळैप् पऱ्‌ऱिऩवर्गळ् सन्देहप्पडामल् मार्विल् कैवैत्तु उऱङ्गलाम्) ऎऩ्गिऱबडिये, करुमङ्गळुक्किणङ्ग संसारियाक्कवुम् अरुळाक्किणङ्ग संसारनिव्रुत्तियैप् पण्णित् तिरुवडिगळिले सेर्त्तुक्कॊळ्ळवुम् वल्ल स्वदन्द्रऩाऩ ईच्वरऩैप् पऱ्‌ऱुगैयाऩदु संसारबन्दत्तिऱ्‌कुम् मोक्षप्राप्तिक्कुम् पॊदुवायिरुक्कुम्, अङ्ङऩऩ्ऱिये पागवदरैप् पऱ्‌ऱुगै संसारबन्दत्तिऱ्‌कु ऒरुगालुम् हेदुवागादे मोक्षप्राप्तिक्के उऱुप्पायिरुक्कुमॆऩ्ऱु तेर्न्दवरागैयाले पाट्टुत् तॊडङ्गुम् पोदे ‘पऴुदाग तॊऩ्ऱऱिन्देऩ्‘ ऎऩ्ऱु कम्बीरमाग अरुळिच् चॆय्गिऱार्। श्रीवसनबूषणत्तिऩ् मुडिविल् – “पऴुदागा तॊऩ्ऱऱिन्दे ऩॆऩ्गिऱबाट्टैप् पूर्वोबायत्तुक्कु प्रणमाग अनुसन्दिप्पदु। नल्लवॆऩ्दोऴि, माऱायदाऩवऩै ऎऩ्गिऱ पाट्टुक्कळै॥। इदुक्कु प्रमाणमाग अनुसन्दिप्पदु“ ऎऩ्ऱरुळिच् चॆय्दुळ्ळ इरण्डु सूत्रङ्गळै नोक्कुमिडत्तु, कीऴ्प् पदिऩॆट्टाम् पासुरत्तिऱ्‌कुम् इप्पासुत्तिऱ्‌कुम् विषयबेदम् विळङ्गुम्। अन्द नुट्पमाऩ विषयङ्गळै रहस्य प्रस्तानङ्गळिले आराय्न्दु कॊळ्वदु नऩ्ऱु। पाऱ्‌कडलाऩ् पादत्तै कण्डिऱैञ्जुगै यऩ्ऱिये पाऱ्‌कडलाऩ् पादन्दॊऴुवारैक् कण्डिऱैञ्जुवर् नल्वाऴ्च्चि पॆऱुवर् ऎऩ्ऱदायिऱ्‌ऱु।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+Unlike means such as *karmayOgam* which are of no use, is there any means which is without any fault? [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) responds saying that attaining [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and attaining emperumAn’s followers are faultless means. He says that of the two, attaining emperumAn’s followers is superior.
+
+Let us go through the pAsuram and its meanings:
+
+*pazhudhAgAdhonRaRindhEn pARkadalAn pAdham*  
+*vazhuvA vagai ninaindhu vaigal thozhuvArai*  
+*kaNdiRainji vAzhvAr kalandha vinai keduththu*  
+*viNdiRandhu vIRRiruppAr mikku*
+
+****Word for Word Meanings****
+
+pazhudhu AgAdhu onRu – faultless (superior) means  
+aRindhEn – I knew
+
+(Hear me, as to what it is)  
+pAl kadalAn pAdham – the divine feet of *kshIrAbdhinAtha* (lord of milky ocean)  
+vazhuvA vagai ninaindhu – meditating without any error  
+thozhuvArai – those who constantly worship  
+kaNdu – (reaching and) having *dharSan* of (seeing)  
+iRainji – worshipping  
+vAzhvAr – those who live (devotees of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)’s followers)  
+kalandha vinai keduththu – getting rid of the bad deeds connected with [AthmA (soul)](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)  
+viN thiRandhu – opening the entrance to paramapadham (SrIvaikuNtam)  
+mikku – with greatness  
+vIRRiruppAr – will be residing
+
+****vyAkyAnam****
+
+**pazhudhAgAdhonRu aRindhEn** – I knew of the superior means which will not go useless. The means which will not go useless are: 1. Attaining [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/); 2. Attaining followers of emperumAn; 3. Taking shelter under the wisdom of followers of emperumAn. All these three means are very distinguished. Of these three, [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) is mercifully describing the second means (of attaining the followers of emperumAn) in this pAsuram and the first (attaining emperumAn) and third means (totally devoted to the wisdom of emperumAn’s followers ) in the next pAsuram.
+
+What is the means which is faultless?
+
+**pARkadalAn pAdham** – the divine feet of the entity who, leaving aside paramapadham which is the place for enjoyment, takes residence in the milky ocean in order to get his followers.
+
+**vazhuvA vagai ninaindhu** – meditating without slipping on it. In other words, keeping them as both the means and the benefit for attainment. Isn’t asking for lowly materials from [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), after attaining him, a faulty way of asking, much similar to asking for loin cloth from *kaRpaga vruksham* (wish fulfilling tree)? Isn’t begging for other benefits a wrong methodology? Instead, thinking of those divine feet as means and goal.
+
+**vaigal thozhuvArai** – will not the sweetness of the matter (the divine feet of emperumAn) be such that if they are worshipped once, they will make the [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) to worshsip every day?
+
+**thozhuvAraikkaNdu** – seeking the followers of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), on their own. With this, the difference between these people and the distinguished entities who will be mentioned in the next pAsuram is indicated. Just as the saying goes “*prajApathim thvO vEdha*” these people will go on their own and attain the followers of emperumAn. The ones who will be mentioned in the next pAsuram are those who will be worthy of being under the wisdom of emperumAn’s followers.
+
+**kaNdu iRainji vAzhvAr** – those who prosper by heartily seeing the followers of emperumAn and worshsipping them. appiLLai, one of the vyAkyAthas for this prabandham will say that *iRainji* would mean those who bow down their heads fully.
+
+**kalandha vinai keduththu viN thiRandhu vIRRipruppAr mikku** – getting rid of the sins which are inseparably intertwined with AthmA, these people will be servitors to nithyasUris who are the heads of those who carry out kainkaryam to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), and who have unlimited knowledge and devotion (towards emperumAn), in paramapadham.
+
+**mikku vIRRiruppar** – they will reside such that their knowledge and devotion will be explicitly manifested.
+
+**vIRRruppar** – they will reside with their excellence fully displayed. They will be fully servile to the great followers of emperumAn who will be superior to nithyasUris in carrying out kainkaryam to emperumAn.
+
+We will move on to the 90^(th) pAsuram next.
+</details>
 </details>
 
 ## ९० वीऱ्ऱिरुन्दु विण्णाळ
@@ -4899,6 +12200,77 @@ They are the real devotees of the lord:
 
 भक्तनादवनु परमपदवन्नु गळिसिकॊन्दरू सह भगवन्तनिगॆ नित्य किङ्करनागिये बाळबेकॆम्बुदु इल्लिय ध्वनि.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**विण्** = परमबदत्तिल्  
+**वीऱ्‌ऱिरुन्दु** = पॆरुमै पॊलिय इरुन्दु  
+**आळ वेण्डुवार्** = आट्चिसॆय्य विरुम्बि अप्पडिये पेऱु पॆऱ्‌ऱवर्गळ्  
+**वेङ्गडत्ताऩ् पाल्** = तिरुवेङ्गड मुडैयाऩ् पक्कलिल्  
+**पल् मलर्गळ्** = पलवगैप्पट्ट मलर्गळै  
+**तिरुन्द** = नऩ्ऱाग  
+**वैत्तारे** = समर्प्पित्तवर्गळे यावर् (पगवाऩै आरादित्तवर्गळे विण् आळ्वर् ऎऩ्गै)  
+**वरुम् मदि पार्त्तु** = (ऎम्बॆरुमाऩुडैय तिरुवुळ्ळत्तिल्) ओडुगिऩ्ऱ करुत्तै यऱिन्दु  
+**अऩ्बिऩर् आय्** = पक्तियै युडैयवर्गळाय्  
+**मऱ्‌ऱवऱ्‌के** = अन्द ऎम्बॆरुमाऩुक्के  
+**ताऴ्वु आय् इरुप्पार्** = अडिमैप्पट्टिरुप्पवर्गळुक्कु  
+**तमर्** = अडिमैप्पट्टवर्गळ्  
+**मेल् तिरुन्द वाऴ्वार्** = मुऩ्ऩडिगळिऱ्‌ सॊल्लप्पट्टवर्गळिऱ्‌ काट्टिलुम् विलक्षणराग वाऴ्बवराम्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+पागवदराले अङ्गीगरिक्कप् पॆऱुमवर्गळ् ऎल्लारिलुम् मेऱ्‌पट्टवर्गळॆऩ्गिऱार्। ऎम्बॆरुमाऩ् तिरुवडिगळिल् मलर्गळैत् तूवि अडिमै सॆय्दवर्गळे विण्णाळ्बवर्, आयिऩुम्, ऎम्बॆरुमाऩुक्कु अडिमैयायिरुक्किऩ्ऱ पागवदर्गळाल् ‘इवर्गळ् नम्मुडैयवर्गळ्‘ ऎऩ्ऱु अङ्गीगरिक्कप्पडुमवर्गळ् मुऩ्ऩडिगळिऱ्‌ सॊल्लप्पट्ट अदिगारिगळिऱ्‌ काट्टिलुम् सिऱन्दु वाऴ्वर् ऎऩ्ऱारायिऱ्‌ऱु। इरण्डामडियिऩ् मुदलिलुम् मुडिविलुम् ‘तिरुन्द‘ ऎऩ्ऩादे ‘तिरुन्दु‘ ऎऩ्ऱे ओदिवरुमवर्गळिऩ् पाडम् मऱुक्कत्तक्कदु। वरुम् मदिबार्त्तु अऩ्बिऩराय् – ऎम्बॆरुमाऩुडैय तिरुवुळ्ळक्करुत्तैप् पिऩ् सॆऩ्ऱु अऩ्बु कॊण्डिरुप्पवर्गळॆऩ्गै।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+AzhwAr mentioned about attaining emperumAn’s followers as one of the faultless means \[for attaining emperumAn\] in the previous pAsuram. When asked “could you not mercifully tell us the other faultless means too?” AzhwAr says in this pAsuram that “those who attain emperumAn and those who are in the *charamOpAyam* (ultimate means) of being fully engaged with the followers of emperumAn are distinguished people”. In matters relating to followers of emperumAn, *svagatha svIkAram* (attaining through one’s own efforts) was mentioned in the [previous pAsuram](https://divyaprabandham.koyil.org/index.php/2018/09/nanmugan-thiruvandhadhi-89/). *paragatha svIkAram* (attaining through the causeless mercy of emperumAn) in the matters relating to followers of emperumAn is mentioned in the [18^(th) pAsuram](https://divyaprabandham.koyil.org/index.php/2018/07/nanmugan-thiruvandhadhi-18/) of this prabandham (*mARAya dhAnavanai*) and in this pAsuram. Has it not been mentioned in bhAradhwAja samhithai that just as in the matter related to emperumAn, there are also the same two types, namely *svagatha svIkAram* and *paragatha svIkAram* in matters related to emperumAn’s followers and that these two are faultless means through the verse “*guruNA yO’bhimanyEtha gurum vA yObhimanyathE* I *thAvubhau paramAm sidhdhim niyamAdhubhagachchatha:* II ” (both the one who is respected by the teacher and the one who respects the teacher attain the ultimate benefit of mOksham without fail)!
+
+Let us go through the pAsuram and its meanings:
+
+*vIRRirundhu viNNALa vENduvAr vEngadaththAn*  
+*pAl thirundha vaiththArE panmalargaL mEl thirundha*  
+*vAzhvAr varumadhi pArththu anbinarAy maRRavarkkE*  
+*thAzhvAy iruppAr thamar*
+
+****Word for Word Meanings****
+
+vIRRirundhu – being with greatness (in this world)  
+viN – paramapadham (SrIvaikuNtam)  
+ALa vENduvAr – one who wishes to rule  
+vEngadaththAn pAl – towards thiruvEngadamudaiyAn (lord of thiruvEngadam)  
+pal malargaL – different types of flowers  
+thirundha – in a good manner \[following the procedure mentioned in SAsthras\]  
+vaiththArE – offered  
+varum madhi pArththu – knowing the thoughts (in emperumAn’s divine mind)  
+anbinar Ay – being with devotion  
+maRRavarkkE – to that emperumAn only  
+thAzhvu Ay iruppAr – being servitors  
+thamar – those who are thought of with respect  
+mEl thirundha vAzhvAr – will live with more distinction than those who have been mentioned in the earlier part.
+
+****vyAkyAnam****
+
+**vIRRirundhu viNNALa vENduvAr** – they will be fully immersed in being a servitor to emperumAn’s followers, with their eminence fully on display, with a desire to get the benefit of carrying out service to those in *paramapadham*.
+
+**vEngadaththAn pAl thirundha vaiththArE panmalargaL** – they are the people who have kept different types of flowers, without slipping on the procedure mentioned in SAsthras (sacred texts) and worshipped thiruvEngadaththAn who has taken residence in thiruvEngadam in order to uplift simple people. They have carried out service to emperumAn \[here\] and will get to serve him in paramapadham too.
+
+Next AzhwAr mercifully says that engaging with followers of emperumAn fully is superior to this attainment through emperumAn (as mentioned in the earlier verse).
+
+**varu madhi pArththu** – Just as it is mentioned in the *vEdhavAkhyam* (line from vEdhas) “*yEna yEna dhAthA gachchathi thEna thEna saha gachchathi*” (in whichever way emperumAn thinks, he \[one who has reached *paramapadham* after getting liberated from materialistic realm\] also thinks in the same way, knowing forehand what emperumAn thinks in his divine mind).
+
+**anbinarAy maRRavarkkE thAzhwAyiryuppAr** – they will be devoted to appropriate kainkaryam to emperumAn and be servile to him.
+
+**thAzhvAy iruppAr thamar mEl thirundha vAzhvAr** – they are the people who are respected as “he is our person” by emperumAn’s followers. AzhwAr says that more than attaining emperumAn, they will lead a very happy life serving the followers of emperumAn, which is much superior to the former. The opinion here is that those who are fully engaged with emperumAn’s followers will get to serve the followers of emperumAn, in line with the saying “*yathOpAsanam thathA palam*”( benefit is related to one’s devotion).
+
+We will move on to the 91^(st) pAsuram next.
+</details>
 </details>
 
 ## ९१ तमरावार् यावर्
@@ -4952,6 +12324,83 @@ the lotus feet of the dark-colored lord:
 
 आळ्वाररु हेळुत्तारॆ- अत्याकर्षकनाद भगवन्तन पादकमलगळन्नु पडॆदुकॊळ्ळुव उद्देशदिन्द भूमियल्लि अर्चावतारियाद भगवन्तन तिरुवडिगळिगॆ तावरॆ हूगळन्नु भक्तियिन्द समर्पिसि पूजिसुववरु परमपदवन्नु गळिसिकॊळ्ळुत्तारॆ. अल्लियू सह, साक्षात्तागि भगवन्तन तावरॆयन्तॆ कोमलवाद तिरुवडिगळिगॆ सेवॆयन्नु सल्लिसुव नित्यसूरिगळु भगवन्तन नाभिकमलदल्लि हुट्टि आ कमलदल्लिये वासिसुव चतुर्मुख ब्रह्मनिगिन्तलू, सर्पभूषणनाद शिविनिगिन्तलू, परमपदवासिगळाद नित्यसूरिगळिगिन्तलू – ऎल्लरिगिन्तलू श्रेष्ठराद नित्यसूरिगळु.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**माल् वण्णऩ्** = करियमेऩियऩाऩ ऎम्बॆरुमाऩुडैय  
+**ताळ् तामरै** = तिरुवडित् तामरैगळिल्  
+**मलर्गळ् इट्टु** = पुष्पङ्गळै समर्प्पित्तु  
+**इऱैञ्जि** = वणङ्गि  
+**ताळ् तामरै अडैवोम् ऎऩ्ऱु** = अत्तिरुवडित्तामरैगळै यडैवोमॆऩ्ऱु  
+**तमर् आवार्** = पक्तरायिरुक्कुमवर्गळ्  
+**तामरै मेलाऱ्‌कुम्** = तिरुनाबिक् कमलत्तिऱ्‌ पिऱन्द पिरमऩुक्कुम्  
+**आडु अरवु आर्त्ताऱ्‌कुम्** = आडुगिऩ्ऱ सर्प्पङ्गळै (आबरणमाग उडम्बिले) कट्टिक् कॊण्डिरुक्कुम् सिवऩुक्कुम्  
+**अमरर्क्कुम्** = नित्यसूरिगळुक्कुम्  
+**यावर्क्कुम्** = मऱ्‌ऱुमॆल्लार्क्कुम्  
+**अमरर्गळ्** = मेऱ्‌पट्टवरावर्
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+ऎम्बॆरुमाऩ् तिरुवडिगळे उबायोबेयङ्गळॆऩ्ऱु उऱुदिगॊण्डिरुक्कुम् श्रीवैष्णवर्गळ् उबयविबूदियिलुळ्ळार्क्कुम् निर्वाहगराम् पडियाऩ पॆरुमैयै युडैयवर्गळॆऩ्गिऱार्। ‘आडरवत्ताऱ्‌कुम्‘ ऎऩ्ऱुम् ओदुवर्। सिवबॆरुमाऩ् अरवम् पूण्ड वरलाऱु, ऒरु कालत्तिल् सिवबिराऩ् तऩ्ऩै मदियाद तारुगवऩत्तु मुऩिवर्गळुडैय करुवत्तैप् पङ्गञ्जॆय्यवुम् अवर्गळिऩ् मऩैविमार्गळदु कऱ्‌पुनिलैयैप् परिसोदिक्कवुङ् गरुदित् ताऩ् ऒरु कामुगबुरुषवडिवङ् गॊण्डु अवरिल्लन्दोऱुञ् जॆऩ्ऱु पिक्षाडऩञ् जॆय्दु तऩ्ऩै नोक्किक् कादल् कॊण्ड अम्मुनिबत्निगळिऩ् कऱ्‌पुनिलैयैक् कॆडच् चॆय्य, अदुगण्डु कोबम्मूण्ड अम्मुऩिवर्गळ् अबिसारयमाग मॊऩ्ऱु सॆय्दु अव्वोम्द् तीयिऩिऩ्ऱु ऎऴुन्द नागङ्गळ् पूदङ्गळ् माऩ् पुलि मुयल्गळ् वॆण्डलै मुदलियवऱ्‌ऱैच् चिवऩैक् कॊऩ्ऱु वरुम्बडियेव, सिवबॆरुमाऩ् तऩ्मेऱ्‌ पॊङ्गिवन्द नागङ्गळै आबरणङ्गळागवुम् पूदङ्गळैत् तऩदु कणङ्गळागवुङ् गॊण्डु माऩैक् कैयिलेन्दिप् पुलियैत् तोलैयुरित्तु उडुत्तु मुयलगैऩ मुदुगिऱ्‌ कालाल् ऊऩ्ऱि वॆण्डलैयैक् कैयाऱ्‌पऱ्‌ऱिच् चिरमेलणिन्दु इङ्ङऩमे अवऱ्‌ऱैयॆल्लाम् पयऩिलवागच् चॆय्दुविट्टऩ्ऩॆऩ्बदाम्।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says that for those who follow these three means (please refer to the introduction given under pAsurams 89 and 90), devotion to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is a common denominator and that these people are superior to those who dwell in both nithya vibhUthi (spiritual realm) and leelA vibhUthi (materialistic realm).
+
+Let us go through the pAsuram and its meanings:
+
+*thamarAvAr yAvarkkum thAmarai mElArkkum*  
+*amararkkum AdaravArththARkum amarargaL*  
+*thAL thAmarai malargaLittiRainji mAlvaNNan*  
+*thAL thAmarai adaivOm enRu*
+
+****Word for Word Meanings****
+
+mAlvaNNan – [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) with dark complexion  
+thAL thAmarai – at his divine, lotus-like feet  
+malargaL ittu – offering flowers  
+iRainji – worshipping  
+thAL thAmarai adaivOm enRu – will attain those divine, lotus-like feet  
+thamar AvAr – those who are followers  
+thAmarai mElArkkum – to brahmA who was born in the lotus shooting out of \[emperumAn’s\] navel  
+Adu aravu ArththARkum – to Siva who has tied (to his body) snakes which are dancing  
+amararkkum – to nithyasUris (permanent dwellers of SrIvaikuNtam)  
+yAvarkkum – and to all others  
+amarargaL – will be deities
+
+****vyAkyAnam****
+
+**thAL thAmarai malargaL ittu** – without looking at what type of flower it is, offering any type of flower at the divine feet of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/). Just as it is mentioned in [thiruvAimozhi 1-6-1](https://divyaprabandham.koyil.org/index.php/2015/08/thiruvaimozhi-1-6-1-parivathil-isanai/) “*purivadhum pugai pUvE*” there is no flower which is disliked by emperumAn. Alternatively, this can be construed as “superior lotus flower for the superior, divine feet of emperumAn”. This activity (of offering flowers to emperumAn) is one involving the body, also called as *kAyika seyal* (serving emperumAn through the body) \[malargaL ittu\].
+
+**iRainji** – praising him whole heartedly. This is an activity of speech (praising).
+
+**mAl vaNNan thAL thAmarai adaivOm enRu thamarAvAr** – those who are totally devoted to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) thinking that they would attain the divine lotus-like feet of emperumAn who has a dark complexion. This is the activity of mind (thinking).
+
+**adaivOm enRu thamarAvAr** – meditating through the mind, keeping only emperumAn who said “surrender to me” as the means.
+
+**thamarAvAr** – these people will be servile to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) through all three faculties of mind, speech and body \[as mentioned above\].
+
+**thAmarai mElARkum** – brahmA who stayed on the lotus and created the worlds; the lotus, which is the origin for creation of all the worlds.
+
+**AdaravArththARkum** – Siva, the deity for annihilation, who has tied down many snakes, which keep dancing, as ornaments.
+
+**yAvarkkum** – to all the other dhEvas (celestial entities) such as indhra, chandhra et al and to all the people. This indicates all the entities who are in *leelA vibhUthi* (materialistic realm)
+
+**amararkkum** – to the indefatigable nithyasUris. This indicates all the entities in the *nithya vibhUthi* (spiritualistic realm).
+
+**amarargaL** – these people are superior to all the entities in both the realms.
+
+**amarargaL** – deities; very pious people. Didn’t [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) too praise such people in his thiruviruththam 79 “*sIdhanaiyE thozhuvAr vinnuLArilum sIriarE*” (those who worship only [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) are superior to even nithyasUris who dwell in paramapadham) and in thiruvAimozhi 7-10-11 “*dhEvar vaigal thIrththangalE enRu pUsiththu nalgi uraippar tham dhEviyarkkE* ” (nithyasUris will tell their consorts constantly, and with joy that such people are very pious)!
+
+We will take up the 92^(nd) pAsuram next.
+</details>
 </details>
 
 ## ९२ ऎन्ऱु मऱन्दऱि
@@ -4989,6 +12438,76 @@ the lotus feet of the dark-colored lord:
 ई पाशुरदल्लि आळ्वाररु तम्म निश्चलवाद भक्तियन्नु कुरितु हेळुत्तारॆ-
 
 आळ्वाररु हेळुत्तारॆ- सकलैश्वर्यवन्नु नीडुव श्रीदेविये यार वक्षस्थलदल्लि नित्यवासमाडुवळो, आ श्रीधरने नन्नन्नु कनिकरिसि, नन्न अन्तरङ्गदल्लि बन्दु ऎलसिद्दानॆ. नानु गर्भवासक्कॆ तॊडगिद दिनदिन्दलू अवनु नन्नन्नु रक्षिसुत्तिद्दानॆ. आ सर्वेश्वरनन्नु नानॆन्दॆन्दिगू मरॆयॆनु. हागॆ मरॆयुवुदन्नू नानरियॆनु.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**करु इरुन्द नाळ् मुदला** = (नाऩ्) कर्प्पत्तिलिरुन्द नाळ् तॊडङ्गि  
+**काप्पु** = (ऎम्बॆरुमाऩाले) रक्षैबॆऱ्‌ऱवऩागैयाले  
+**तिरु ऎऩ्ऱुम् इरुन्द मार्वऩ् सिरीदरऩुक्कु** = पिराट्टि नित्यवासम् पण्णप्पॆऱ्‌ऱ तिरुमार्वै युडैय अन्दत्तिरुमालुक्कु  
+**आळ् आय्** = आट्पट्टवऩाय्  
+**नॆडु मालै** = (अन्द) सर्वेच्वरऩै  
+**ऎऩ् नॆञ्जत्तु** = ऎऩ्ऩुडैय ह्रुदयत्तिले  
+**वैत्तु** = स्ताबित्तु  
+**निऩ्ऱुम् इरुन्दुम् ऎऩ्ऱुम्** = निऱ्‌ऱल् इरुत्तल् मुदलिय ऎल्ला निलैमैगळिलुम्  
+**मऱन्दऱियेऩ्** = मऱवामल् (अवऩैये) सिन्दिप्पवऩा यिरुक्किऩ्ऱेऩ्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+नाऩ् कर्प्पवासम् पण्णुम्बोदे तॊडङ्गि ऎम्बॆरुमाऩ् ऎऩ्ऩै रक्षित्तुक् कॊण्डु वरुगैयाले ऒरु कालुम् नाऩ् अवऩै मऱन्दऱियेऩॆऩ्गिऱार्। इव्वाऴ्वार् कीऴ्क्कऴिन्द कालङ्गळिल् पल समयङ्गळिलुम् पुगुन्दु पल तॆय्वङ्गळैयुम् वऴिप्पट्टवरा यिरुन्दु वैत्तु, तिरुमालै ऒरु नाळुम् मऱन्दऱियेऩॆऩ्ऱु सॊल्वदु पॊरुन्दुमो? ऎऩ्ऱु सङ्गिप्पर् सिलर् उण्मै केण्मिऩ्, ऎम्बॆरुमाऩुक्कु आट्पट्टिरुक्कुन् दऩ्मैयाऩदु सगल आत्माक्कळुक्कुम् इयऱ्‌कैयागवे युळ्ळदु, ऊऴ्विऩैयिऩ्बयऩाग अव्वडिमैयै इडैयिल् इऴन्दिरुन्दु ऒरु कालविसेषत्तिल् एऱ्‌ऱुक् कॊण्डालुम् १। “अल्वऴक् कॊऩ्ऱुमिल्ला अणिगोट्टियर्क्को ऩबिमादुङ्गऩ् सॆल्वऩैप्पोलत् तिरुमाले! नाऩुमुऩक्कुप् पऴवडियेऩ्“ ऎऩ्ऱाऱर्बोले अडिमै अनादियागवे उळ्ळदाग अनुसन्दिक्कक् कुऱैयिल्लै। माणिक्कत्तिऩ् ऒळि अऴुक्किऩाल् मऴुङ्गियिरुन्दु ऒरु नाळळविल् अऴुक्कु नीङ्गि विळङ्गिऩालुम् अव्वॊळि इयऱ्‌कैयॆऩ्ऩत् तट्टिल्लैये। इडैयिल् अडिमैयै इऴन्दिरुन्द्तऱ्‌कु वयिऱॆरिन्दु “पऴुदे पल पगलुम् पोयिऩ वॆऩ्ऱञ्जियऴुदेऩ्“ ऎऩ्ऱुम् “पावियेऩ् उणरादु ऎत्तऩै पगलुम् पऴुदुबो यॊऴिन्दऩ नाळ्गळ्“ ऎऩ्ऱुम् पेसुवर्गळ्। इव्वाऴ्वार्दामे तिरुच्चन्द विरुन्दत्तिल् “अऩ्ऱुनाऩ् पिऱन्दिलेऩ्“ ऎऩ्ऱार्। निऩ्ऱुमिरुन्दुम् ऎऩ्ऱदु ऎल्ला निलैमैगळिलु मॆऩ्ऱबडि। “निऱ्‌कुम्बोदु मिरुक्कुम्बोदुम् नडक्कुम् पोदुम् पडुक्कुम् पोदुम् नरायणा! ऎऩ्ऱाल् उङ्गळ् तलैयिल् इडिविऴुमो?“ ऎऩ्ऱाऩाम् प्रह्लादऩ्।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+[AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) affirms that he is one of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)’s followers. He says that he has never forgotten emperumAn at any time, since emperumAn has been protecting him from the time that he (AzhwAr) has been in the womb.
+
+Let us go through the pAsuram and its meanings:
+
+*enRum maRandhaRiyEn en nenjaththE vaiththu*  
+*ninRum irundhum nedumAlai enRum*  
+*thiruvirundha mArban sirIdharanakku ALAy*  
+*karu irundha nAL mudhalAk kAppu*
+
+****Word for Word Meanings****
+
+karu irundha nAL mudhalA – from the time I was in the womb  
+kAppu – since I received protection (from [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/))  
+thiru enRum irundha mArvan sirIdharanukku – to that thirumAL who has pirAtti (SrI mahAlakshmi) residing permanently on his chest  
+AL Ay – being a servitor  
+nedu mAlai – that supreme being  
+en nenjaththu – in my heart  
+vaiththu – firml establishing  
+ninRum irundhum enRum – in all states such as standing, sitting etc  
+maRandhaRiyEn – I kept thinking (of him) without forgetting
+
+****vyAkyAnam****
+
+**enRum maRandhaRiyEn en nenjaththE vaiththu ninRum irundhum** – keeping sarvESvaran in my heart without any distinction between whether I am standing or sitting, i.e. at all times, and not forgetting him ever. This is similar to [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully saying in thiruvAimozhi 9-6-10 “*ennil munnam pAriththuth thAn ennai muRRum paruginAn* ” (before I could enjoy him, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) devoured me fully) and in thiruvAimozhi 10-10-10 “*adhanil periya en avAvaRach chUzhndhAyE* ” (emperumAn made his desire to be with [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) much bigger than the desire of AzhwAr, and joined AzhwAr with his consorts, primordial matter, nithyasUris et al ).
+
+**ninRum irundhum** – just as it is mentioned in nAradhIyam “*AsInA vA SayAnA vA thishtanthO yathra kuthra vA* I *namO nArAyaNEthi manthraika SaraNA vayam* II ” (we have taken thirumanthram as our refuge whether we are sitting anywhere, or standing or lying down, without any disctinction), this implies that even when carrying out normal activities such as standing or sitting, [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) is fully meditating on nArAyaNa.
+
+Is it only that AzhwAr did not forget [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) ever? He says further that he was engaging himself fully with service to emperumAn ….
+
+**enRum thiruvirundha mArvan sirIdharanukku ALAy** – SrIdhEvi (SrI mahAlakshmi) is always residing in the divine chest of emperumAn as mentioned in [SrI vishNu sahasranAmam](https://divyaprabandham.koyil.org/index.php/2017/06/srivishnu-sahasranamam/) “*nithya SrI:*” (always with SrI mahAlakshmi) and in [thiruvAimozhi 6-10-10](https://divyaprabandham.koyil.org/index.php/2018/06/thiruvaimozhi-6-10-10-agalagillen-part-1/) “*agalagillEn iRaiyum enRu alarmEl mangai uRai mArbA*” (Oh emperumAn who has on your chest SrI mahAlakshmi, who says that she will not separate from you even for a moment!) in order to ensure that followers attain the divine feet of emperumAn the moment they cry out for it. [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says that he was able to carry out service to [SrIdharan](http://acharyas.koyil.org/index.php/sriman-narayanan/), the
+one who has [SrI mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) on his divine chest.
+
+**enRum thiruvidundha mArvan sirIdharan** – while other entities may be called as SrImAn as a term of respect even though they have no connection with SrI mahAlakshmi (just as a worm, which has no connection with the fruit mango is called as mango-worm), in the case of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), pirAtti (SrI mahAlakshmi) is always residing in his chest and hence he is aptly called as sirIdharan.
+
+**sirIdharanukku ALAy** – just as [thiruppallANdu 11](https://divyaprabandham.koyil.org/index.php/2015/11/thiruppallandu-11-al-vazhakku/) says “*thirumAlE nAnum unakkup pazhavadiyEn*” (Oh Sriman nArAyaNa! I have been your servitor for a very long time) [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) implies that the meaning of receptacle of kainkaryam is only the couple \[in other words, kainkaryam (service) is carried out only to emperumAn and pirAtti together) and that the reason for his attaining such distinction is only because of pirAtti’s mercy.
+
+What is the reason for not forgetting [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and for carrying out service to him?
+
+**karu irundha nAL mudhalAk kAppu** – AzhwAr says that right from the time when he was inside (his mother’s) womb, emperumAn had blessed him, made him as his follower and protected him.
+
+**karu irundha nAL mudhalAk kAppu** – I received this huge distinction because [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) showered his mercy on me from the time I was in the womb, and protected me. Has it not been mentioned in mahAbhAratham mOksha parvam “*jAyamAnam hi purusham yam paSyEth madhusUdhana:* I *sAthvikas sa thu vigyEya: sa vai mOkshArtha chinthaka:* II ” (the one who is blessed by emperumAn even as he is born is known to be full of sAthvika (composed of purely good qualities); only he will think about mOksham)! Did not [poygai AzhwAr](http://acharyas.koyil.org/index.php/poigai-azhwar/) and [bhUdhaththAzhwAr](http://acharyas.koyil.org/index.php/bhuthaththazhwar/) too mercifully proclaim that they were blessed even when they were inside the womb, as mentioned in [mudhal thiruvandhAdhi 6](https://divyaprabandham.koyil.org/index.php/2017/06/mudhal-thiruvandhadhi-6/) “*karuvarangatkidandhu kai thozhudhEn kaNdEn*” (while lying inside the womb, I saluted emperumAn and saw him) and in [iraNdAm thiruvandhAdhi 87](https://divyaprabandham.koyil.org/index.php/2018/02/irandam-thiruvandhadhi-87/) “*karukkOttiyutkidandhu kai thozhudhEn kaNdEn*” (same as mentioned above)!
+
+We will move on to the 93^(rd) pAsuram next.
 </details>
 </details>
 
@@ -5049,6 +12568,85 @@ they will never leave you, the highest lord:
 
 इतररिगॆ उपदेश माडलिच्छिसुववरु तावे हागॆ नडॆदु मार्गदर्शकरागबेकष्टॆ\! आळ्वाररु अदक्कॆ निदर्शनवागुत्तारॆ.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**अङ्गु** = अन्दप् पिरळय कालत्तिल्  
+**पल् उयिर्क्कुम्** = ऎल्ला आत्माक्कळुक्कुम्  
+**आप्पु ऒऴियवुम्** = सरीरङ्गळ् अऴिन्दु पोयिरुन्दालुम् (मऱुबडियुम्)  
+**आक्कै कॊडुत्तु** = सरीरङ्गळैक् कॊडुत्तु  
+**अळित्त** = अरुळ्सॆय्द  
+**कोऩे** = स्वामिन्!  
+**काप्पु** = (नी सॆय्दरुळुम्) रक्षैणै  
+**मऱन्दऱियेऩ्** = ऒरुनाळुम् मऱक्कमाट्टेऩ्;  
+**कण्णऩे ऎऩ्ऱु इरुप्पऩ्** = ऎल्लाम् कण्णऩे ऎऩ्ऱु उऱुदिगॊण्डिरुप्पेऩ्;  
+**कुणम्** = तिरुक्कुणङ्गळिऩाल्  
+**परऩे** = सिऱन्द पॆरुमाऩे!  
+**मॆय् तॆळिन्दार् ताम्** = उळ्ळबडि (स्वरूबत्तैत्) तॆळिवाग अऱिन्दवर्गळ्  
+**उऩ्ऩैविड तुणियार्** = उऩ्ऩै विड माट्टार्गळ्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+काप्पुमऱन्दऱियेऩ् ऎऩ्ऱदऱ्‌कु इरुवगैयागप् पॊरुळ् कॊळ्ळ इडमुण्डु। ऎम्बॆरुमाऩ् ऎऩ्ऩैक् कात्तरुळिऩदै मऱक्कमाट्टेऩ् ऎऩ्ऱुम्, नाऩ् ऎम्बॆरुमाऩुक्कुक् काप्पिडुवदै (मङ्गळासासनम् पण्णुवदै) मऱक्कमाट्टेऩ् ऎऩ्ऱुम्। आप्पङ्गॊऴियवुम् पल्लुयिर्क्कुमार्क्कै कॊडुत्तळित्त कोऩे – पिरळयदसैयिल् इऱगॊडिन्द पऱवैयोले करणगळे परङ्गळैयिऴन्दु तडुमाऱुगिऩ्ऱ आत्माक्कळुक्कु मऱुबडियुम् करणगळेबरङ्गळैक् कॊडुत्तमै सॊल्लुगिऱदु। “असिदविसे॥॥नमना:“ ऎऩ्ऱ श्रीरङ्गराजस्तवमुङ् गाण्ग। इव्वाऴ्वार् वाऴ्न्दगालत्तिल् कुणबरऩ् ऎऩ्ऩुमोररसऩ् इरुन्ददागवुम्, ऎम्बॆरुमाऩुक्के एऱ्‌ऱिरुक्कत्तक्कदाऩ अन्द नामत्तै अव्वरसऩ् तरित्तिरुप्पदु पॊरुन्दादॆऩ्ऱु अदिल् वॆऱुप्पुक्कॊण्डु, “अह्दु अऩन्द कल्याणगुण परिबूर्णऩाऩ ऎम्बॆरुमाऩुक्कॆ उरियदाम्“ ऎऩ्ऱ तिरुवुळ्ळत्तै वॆळियिड वॆण्डि इप्पासुरत्तिल् “कोऩे कुणबरऩे“ ऎऩ्ऱु ऎम्बॆरुमाऩै इवर् अऴैत्तिरुप्पदागवुम् इक्कालत्तुच् चिल आराय्च्चिक्कारर्। कूऱुगिऩ्ऱऩर्। इक्कूऱ्‌ऱिऩ् पॊरुत्तमिऩ्मैयैत् तऩिप् पुत्तगत्तिल् विरित्तुरैप्पोम् निऱ्‌क। मॆय्दॆळिन्दार्दाम् उऩ्ऩै विडत् तुणियार् – उऩ्ऩोडुण्डाऩ उऱवैयुम् उऩदु अरिय पॆरिय तिरुक्कुणङ्गळैयुम् उळ्ळबडि उणरुमवर्गळ् उऩ्ऩै विडमाट्टार्गळ् ऎऩ्ऱविदऩाल् ताम् ऎम्बॆरुमाऩै विडमाट्टामैयैत् तॆरिवित्तारावर्।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) asks of [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) “AzhwIr! You are talking about past when you say *maRandhaRiyEn*. Is it not possible to forget in the future?” AzhwAr responds “Oh benefactor! For those who know your protection and your nature, is it possible to ever forget you?”
+
+Let us go through the pAsuram and its meanings:
+
+*kAppu maRandhaRiyEn kaNNanE enRiruppan*  
+*Appangazhiyavum palluyirkkum Akkai*  
+*koduththaLiththa kOnE guNaparanE unnai*  
+*vidhath thuNiyAr mey theLindhAr thAm*
+
+****Word for Word Meanings****
+
+angu – during the time of that deluge  
+pal uyirkkum – for all AthmAs (souls)  
+Appu ozhiyavum – even if the body and the senses had got destroyed
+
+(once again)  
+Akkai koduththu – giving physical forms  
+aLiththa – one who gave mercifully  
+kOnE – Oh benefactor!  
+kAppu – the protection (that you are giving mericully)  
+maRandhaRiyEn – I will never forget  
+kaNNanE enRiruppan – I will be very firm that it is only kaNNan (krishNa) \[who is both means and goal\]  
+guNam – by the auspicious qualities  
+paranE – Oh the supreme lord!  
+mey theLindhAr thAm – those who know (the basic nature) truly and clearly  
+unnai vida thuNiyAr – will not let go of you
+
+****vyAkyAnam****
+
+**kAppu maRandhaRiyEn** – Oh [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)! Did you think that I have forgotten the protection that you have been giving me right from the time that I was inside the womb? Is there any way by which I can forget you when you have been my protector from the day that I was formed?
+
+When asked whether he would not forget if he goes after other means and worldly matters…
+
+**kaNNanE enRiruppan** – Is there any possibility for me to go after other means and other goals when you, who incarnated as krishNa, are the means and the goal? [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) asks further whether it is possible to give up emperumAn if one meditates on the benefits that he has given and his auspicious qualities.
+
+**Appangu ozhiyavum palluyirkkum Akkai koduththu aLiththa kOnE** – Oh swAmy (lord)! You gave forms to all the souls and protected them when they were struggling after losing their bodies and senses \[during the time of deluge\]. *Appu* – the body and senses are referred to by the term *Appu* since they are the implements with which the soul is bound to samsAram (materialistic realm).
+
+**kOnE** – This implies that since he is the ‘owner’ he has protected the owned.
+
+**Appangaozhiyavum . . . .kOnE** – Is it possible to go away from you after seeing the way you had been protecting from the initial days? Is it possible to go away from you after seeing your being the lord?
+
+**guNapparanE** – Just as it is mentioned in [thiruvAimozhi 1-1-1](https://divyaprabandham.koyil.org/index.php/2015/03/thiruvaimozhi-1-1-1-uyarvara-uyarnalam/) “*uyarvaRa uyar nalam udaiyavan*” one who is much superior to all due to your auspicious qualities! Is it possible to leave you after seeing your auspicious qualities?
+
+**unnai vidath thuNiyAr mey theLindhAr thAm** – those who know you truly, will never think of leaving you ever.
+
+**unnai . . . thAm** – can we leave you saying that you are not the protector? Can we leave you saying that you are not the benefactor? Can we leave you saying that you have faulty qualities? Can we leave you saying that you are not the ordained lord? How do we leave you?
+
+We will move on to the 94^(th) pAsuram next.
+</details>
 </details>
 
 ## ९४ मॆय् तॆळिन्दारॆन्
@@ -5105,6 +12703,89 @@ Give your grace to me, your slave:
 “वेम्बुङ्गऱियाहुमेन्ऱु” – सत्यवन्नुकण्डुकॊण्डवरु एनु बेकादरू माडबहुदु ऎम्बुदक्कॆ मत्तॊन्दु निदर्शन इदु. बेवुकहि ऎम्बुदु सत्य. आदरॆ अदन्नु आदरदिन्द कच्चि तिन्नुवुदिल्लवे? बेविन कहि अदक्कॆ अड्डिबरुत्तदॆये? 
 
 आळ्वाररु हेळुत्तारॆ- शेषशयननाद श्रीमन्नारायणने, नीनु नन्न बगॆगॆ सत्यवन्नु अरितवनु. नानु आ किञ्चननु. पापपूर्णनु. इदु निनगॆ गॊत्तु. बेवुकहियॆन्दु अदन्नु त्यजिसुत्तारॆये? अदर कहियन्नु सहिसिकॊण्डु आदरदिन्द तिन्नुवुदिल्लवे? हागॆये, नन्न मेलॆ नीनु कृपॆदोरि, वात्सल्यदिन्द कैहिडिदु, उद्धरिसि, निन्नवनन्नागि माडिको.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**वेऱु आऩार्** = वेऱुबट्टवर्गळाऩ (पगैवर्गळाऩ) तुरियोदनादिगळ्  
+**नीऱु आग** = साम्बलाय् ऒऴिन्दु पोम्बडियाग  
+**तॆळिन्दु** = (आच्रिद विरोदिगळैक् कॊल्लुदल् तरुममे ऎऩ्ऱु) तेऱि  
+**कैगाट्टि** = (पाण्डवर्गळुक्कु) वेण्डिय उदविगळैच् चॆय्दु  
+**कळम् पडुत्तु** = (अन्द ऎदिरिगळैप्) पोर्गळत्तिल् कॊऩ्ऱॊऴित्तु (इव्वगैयाले मण्णिऩ्बारम् नीक्कि)  
+**तॆळिन्द पै पाम्बु इऩ्अणैयाय्** = विळङ्गुगिऩ्ऱ पडङ्गळै युडैय आदिसेषऩागिऱ इऩिमैयाऩ पडुक्कैयैच् चॆऩ्ऱु सेर्न्द पिराऩे!  
+**अडियेऱ्‌कु** = अडियेऩुक्कु  
+**अरुळाय्** = अरुळ्बुरिय वेणुम्;  
+**ऎऩ्ऱु** = वेणुमॆऩ्ऱु विरुम्बिऩाल्  
+**वेम्बुम् कऱि आगुम्** = वेप्पिलैयुम् कऱियागच् चमैत्तुक् कॊळ्ळ कूडियदे;  
+**मॆय् तॆळिन्दार्** = उळ्ळदै उळ्ळबडियऱियुमवर्गळ्  
+**ऎऩ् सॆय्यार्** = ऎदुदाऩ् सॆय्यमुडियादवर्गळ् (ऎदु निऩैत्तालुम् सॆय्यक्कूडियवर्गळे)
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+अडियेऩ् सीलमिल्लाच् चिऱियेऩायिऩुम् अडियेऩ् पक्कल् अरुळ्सॆय्यवेणुम्, कुऱ्‌ऱमे वडिवागवुळ्ळवर्गळै इगऴ्न्दॊऴिय वेण्डुमेयऩ्ऱिक् कैक्कॊळ्वदु तगादु ऎऩ्ऱु तिरुवुळ्ळम् पऱ्‌ऱलागादु, वेप्पिलै कैक्कुमॆऩ्ऱालुम् इदैक् कऱियागच् चमैत्तु उट्कॊळ्ळ वेणुमॆऩ्ऩुम् विरुम्बुडैयार्क्कु अदु कऱियागिऩ्ऱदऩ्ऱो, अप्पडिये कुऱ्‌ऱवाळरैक् कैक्कॊळ्वदे सीरियदु ऎऩ्ऱु तॆळिन्दवर्गळ् ऎऩ्बोल्वारै एऩ् अङ्गीगरिक्कमाट्टार्गळ्? अङ्गीगरित्तुत् तीरुवर्गळ्। स्वामिन्! अडियेऩुडैय कुऱ्‌ऱङ्गळै नऱ्‌ऱमागवे कॊण्डो अल्लदु अवऱ्‌ऱिल् तिरुक्कण् सॆलुत्तामलो अडियेऩै विषयीगरित्तरुळवेणुम् ऎऩ्ऱारायिऱ्‌ऱु। वेऱाऩार् – अडियवर्गळाऩ पाण्डवर्गळोडु वेऱुबट्ट तुरियोदऩागियरैच् चॊल्लुगिऱदु। आच्रिदविरोदिगळॆऩ्ऱ कारणत्तिऩाल् ऎम्बॆरुमाऩ्ऱऩक्के विरोदिगळॆऩ्ग।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) asks [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) “Even if you do not give me up, what will you do if I give you up, after seeing your faults?” AzhwAr responds saying “Oh emperumAn! You are speaking forgetting your basic nature. If you were to analyse yourself, the epitome of protecting those who have attained you, not only have you been protecting me all this time, but you will continue to protect me until the entity called time exists. If one knows that it is the reason for good health, even the \[bitter\] leaves of neem would be eaten as a desirable vegetable. In the same way, you must also consider me in your divine mind”
+
+Let us go through the pAsuram and its meanings:
+
+*mey theLindhAr enseyyAr vERAnAr nIRAga*  
+*kai theLindhu kAttik kaLappaduththu paitheLindha*  
+*pAmbin aNaiyAy aruLAy adiyERku*  
+*vEmbum kaRiyAgum EnRu*
+
+****Word for Word Meanings****
+
+vERu AnAr – dhuryOdhana et al, who are different from the rest (being inimical)  
+nIRu Aga – to be annihilated to become ashes  
+theLindhu – deciding (that it is correct to kill them in the matter relating to followers)  
+kai kAtti – providing all assistance (to the pANdavas)  
+kaLam paduththu – killing those enemies (in the war)
+
+(thus reducing the heavy load on earth)  
+theLindha pAmbin aNaiyAy – Oh Lord, who reached the sweet mattress of AdhiSEshan who has well spread hoods  
+adiyERku – for me, your servitor  
+aruLAy – show your grace  
+EnRu – if one desires to have it  
+vEmbum kaRiyAgum – even the leaves of neem tree are fit to be cooked and eaten  
+mey theLindhAr – those who know the truth ‘as it is’  
+en seyyAr – what will they not do? (they will accomplish whatever they think of)
+
+****vyAkyAnam****
+
+**mey theLindhAr en seyyAr** – What will those, who know the truth as it is and who know as to what will complement their qualities, not do? Oh [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)! Would protecting those without any fault bring you laurels or would protecting someone like me, with faults, bring you laurels? Once you analyse this, what protective action will you not do for me? Alternative meaning: If you analyse your nature of protecting those who attain you, what will you not do for me? Aren’t you one who desires to protect those with faults, just as you did for rAvaNa, as mentioned in SrI rAmAyaNa yudhdha kANdam 18-3 “*yadhivA rAvaNa: svayam*” (if it is rAvaNa himself) so that you would get the fame for protecting those with faults?
+
+emperumAn further asks [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) “Where did you see that I protect those who surrender to me?” AzhwAr says further that he had seen it in the case of protecting pANdavas . .
+
+**vERAnAr** – dhuryOdhana et al who hate pANdavas, and whom [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), who is the father for all the words, out of disgust, called as “*enemies*”
+
+**vERAnAr nIRAga** – making dhuryOdhana et al to become a fistful of ashes
+
+**theLindhu kaikAtti** – instead of feeling agitated thinking “Oh, I have to kill them”, deciding firmly that enemies of those who attain him are fit to be killed and helping the followers by conducting the army (in the warfront) etc.
+
+**kaikAtti** – it can also be construed as “revealing their secrets”
+
+**kaLappaduththu** – making them lose their lives in the battlefield.
+
+**pai theLindha pAmbin aNaiyAy** – Oh one who reclined on his divine mattress in order to rest awhile after removing the hurdles of his followers! Oh one who reclined on the divine mattress of AdhiSEsha whose hoods became cool and comfortable on contacting with [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)!
+
+**aruLAy adiyERku** – just as you protected those “apt five” (the five pANdavas), who are with good qualities and who had something in them, you should also protect me who has no good qualities and who has nothing in him. You will win more laurels in protecting me than in protecting them.
+
+When [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) asks “But how can I desire you, who have faults?” . . . .
+
+**vEmbum kaRiyAgum EnRu** – if one were to analyse its qualities such as being good for health etc, even the bitter leaves of neem tree \[which are liked by no one\] would be cooked and eaten.
+
+**mey theLindhAr en seyyAr** – if one knows your true nature, what is amazing about what you will do in future just as there is nothing amazing in what you have done in the past! This is similar to what has been mentioned in SrI rAmAyaNam yudhdha kANdam 18-36 “*kimathra chithram dharmagya lOkanAtha sukhAvaha* I *yath thvamAryam prabhAshEthA: sathvavAn sathpathE sthitha:* II” (Oh one who knows what is righteousness! Oh the lord of the world! Oh one who gives comforts! What is amazing about your saying such a good word when you are standing in the correct path!)
+
+We will take up the 95^(th) pAsuram next.
 </details>
 </details>
 
@@ -5165,6 +12846,83 @@ leaving this earth without my karma:
 
 आळ्वाररु हेळुत्तारॆ- भगवन्त, नानु हुट्टिन सङ्कटदिन्द दूरवाग बयसिद्देनॆ. ननगॆ स्वर्गवू बेड. बेरॆ लोकगळू बेड. ऎल्लक्किन्तलू मिगिलाद नित्यानन्ददायकवाद परापदवन्नु पडॆदुकॊळ्ळुवुदरल्लि ननगॆ आसक्ति. अल्लि निन्न दास्यवन्नु मात्रवे नानु बेडुवुदु.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**अडिमै** = अडिमैयै  
+**ऎऩ्ऱेऩ्** = एऱ्‌ऱुक् कॊण्डेऩ्;  
+**पिऱप्पु इडुम्बै** = संसारदुक्कङ्गळिल् निऩ्ऱुम्  
+**इऴिन्देऩ्** = नीङ्गिऩेऩ्;  
+**अमरर्क्कु** = पिरमऩ् मुदलिय तेवर्गळुक्कुम्  
+**अमरामै** = ऎऩ् अरुगु नाडावॆण्णादबडि  
+**आऩ्ऱेऩ्** = (ञाऩम् पक्ति मुदलिय वऱ्‌ऱाल्) निरम्बिऩेऩ्;  
+**कडऩ्नाडुम्** = स्वर्क्कम् मुदलिय लोगङ्गळैयुम्  
+**मण् नाडुम्** = इप्पूलोगत्तैयुम्  
+**कै विट्टु** = उबेक्षित्तु  
+**मेले** = ऎल्लावऱ्‌ऱुक्कुम् मेऱ्‌पट्टुळ्ळदाय्  
+**इडम्** = (अडियार्गळ् कुऴाङ्गळुक्कुत् तगुदियाग) इड मुडैत्ताऩ  
+**नाडु** = तिरुनाट्टै  
+**काण** = कण्डु अनुबविक्कलाम्बडि  
+**इऩि** = इप्पोदु  
+**आऩ्ऱेऩ्** = (परम पक्ति) निरम्बप् पॆऱ्‌ऱेऩ्
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+इप्पाट्टुम् मेऱ्‌पाट्टुम् सात्तुप्पासुरङ्गळ्, एऩ्ऱेऩडिमै – अडिमैयॆऩ्ऱाल् मरुन्दुबोले मुगंसुळिक्कुम्बडियिरादे “अहम् सर्वम् करिष्यामि“ ऎऩ्ऱ इळैयबॆरुमाळैप्पोले उत्साहङ्गॊण्डु पारिप्पवऩायिऩेऩ् ऎऩ्गै। इप्पडियागवे, अडिमैक्कु विरोदियायिरुन्द ताबत्रयत्तिल् निऩ्ऱुम् विट्टु नीङ्गप् पॆऱ्‌ऱेऩॆऩ्गिऱार् इऴिन्देऩ् पिऱप्पिडुम्बै ऎऩ्बदऩाल् “मीट्चियिऩ्ऱि वैगुन्दमानगर् मऱ्‌ऱदु कैयदुवे“ ऎऩ्ऱार्बोले परमबदम् सित्तम् ऎऩ्गिऱ उऱुदियिऩाल् इङ्ङऩे यरुळिच्चॆय्गिऱार्। अऩ्ऱिये “वैगुन्दमागुम् तम् मूरॆल्लाम्“ ऎऩ्ऱार्बोले तामिरुक्कुमिडत्तैये परमबदमाग अत्यवसित्तु अरुळिच् चॆय्गिऱारागवुमाम्। अमरर्क्कु अमरामै आऩ्ऱेऩ् – पिरमऩ् मुदलिय तेवर्गळुम् ऎऩ्ऩैक् कण्डाल् कूसि अगलवेण्डुम्बडि पॆरुम्बदम् पॆऱ्‌ऱेऩॆऩ्गै। (कडऩामित्तियादि) कडऩ्बट्टदाऩदु ऎप्पडि अवसियम् तीर्त्तेयाग वेण्डुमो अप्पडि पण्णिऩ पुण्णियङ्गळुक्कु अवसियम् पलऩ् अनुबवित्ते तीरवेण्डुमिडमाऩ स्वर्क्कलोगम् “कडऩ्नाडु“ ऎऩप् पडुगिऱदु। पुण्यबलऩ्गळै यनुबविक्कुमिडमाऩ सुवर्क्कत्तैयुम् पुण्णियम् तिरट्टुमिडमाऩ पूलोगत्तैयुम् वॆऱुत्तु अऩैत्तुक्कुम् मेऱ्‌पट्ट इडमागिय तिरुनाट्टैच् चेर्वदऱ्‌कुप् पाङ्गागप् परमबक्ति निरम्बप् पॆऱ्‌ऱेऩॆऩ्ऱारायिऱ्‌ऱु।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+Just as [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) showers his grace on [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) as requested (in the previous pAsuram), AzhwAr speaks about how he got *ishta prApthi* (granting of desirables) and *anishta nivruththi* (removal of undesirables), in this pAsuram.
+
+Let us go through the pAsuram and its meanings:
+
+*EnREn adimai izhindhEn piRappidumbai*  
+*AnREn amararkku amarAmai AnREn*  
+*kada nAdum maNNAdum kaivittu mElai*  
+*ida nAdu kANa ini*
+
+****Word for Word Meanings****
+
+adimai – servitorship  
+EnREn – I took upon  
+piRappu idumbai – *ahankAram* (ego) and *mamakAram* (possessiveness) which result from birth  
+izhindhEn – I got rid of  
+amararkku – for dhEvas such as brahmA et al  
+amarAmai – not to approach anywhere near me  
+AnREn – I was filled up (with knowledge, devotion etc)  
+kadan nAdum – places such as *svarga* (heaven) etc  
+maN nAdum – and this earth  
+kai vittu – ridding of them  
+mElai – superior to everything else  
+idam – place (appropriate for followers)  
+nAdu – the divine paramapadham (SrIvaikuNtam)  
+kANa – to see and enjoy  
+ini – now  
+AnREn – I am filled up (with paramabhakthi (inability to live if separated from [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)))
+
+****vyAkyAnam****
+
+**EnREn adimai** – I established myself firmly in carrying out servitude to emperumAn without any break. Even though there was an inclination towards servitude even earlier, it was limited due to connection with *prakruthi* (samsAram), similar to the inclination of a patient towards medicine. Now the inclination towards servitude has become unbounded.
+
+What is the reason for being inclined towards servitude now?
+
+**izhindhEn piRappidumbai** – I was able to remove the hurdles of *ahankAram* and *mamakAram* (ego and possessiveness respectively)
+
+**izhindhEn** – [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) says that *ahankAram* and *mamakAram* were like a huge mountain and he climbed down from that mountain.
+
+**AnREn amararkku amarAmai** – I filled myself with knowledge and devotion to such an extent that instead of my going to other dhEvathAs (deities), now the other dhEvathAs would feel shy to approach me.
+
+**kadanAdum maNNAdum kaivittu mElai ida nAdu kANa ini** – giving up *svarga* (which is the land for enjoying the results of virtuous deeds carried out in earlier birth) and earth, which is the place for carrying out sacred deeds, I filled myself with *paramabhakthi* (this is the ultimate state among three states of devotion in which the person will not be able to live even for a moment if separated from [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)) so that I could see the ancient and spacious paramapadha*m*. *kadan nAdu* – svargam (heaven) wherein one has to necessarily enjoy the result of *puNya* (virtuous deeds) just as one has to necessarily repay the loan taken from someone. *idanAdu* – paramapadham as mentioned in SrI rangarAja sthavam 1-38 “*sarvAthma sAdhAraNa nAthagOshI pUrE’pi dhushpUra mahAyakASam* ” (even if all the groups of emperumAn’s followers, which are common to all AthmAs, get together, there will still be space in paramapadham).
+
+We will next move on to the last pAsuram in this prabandham.
+</details>
 </details>
 
 ## ९६ इनियऱॆन्दे नीशऱ्
@@ -5206,5 +12964,198 @@ leaving this earth without my karma:
 आळ्वाररु हेळुत्तारॆ- भगवन्त, नीनु ईशनिगू चतुर्मुखनिगू दैव. ऎल्लक्कू आदियू कारणनू नीनु. इदुवरॆगॆ तिळिदिरुव, इन्नु मुन्दॆ तिळियबहुदाद, वस्तु विषयगळू नीनॆ. नीनु सकलगुणसम्पन्न, निन्न आश्रितर विषयदल्लि निनगॆ यावागलू कनिकर. अवरिगॆ बॆम्बलिगनागि ऒळ्ळॆयदु माडुवुदे निन्न कॆलस, आश्रितवत्सलनू, सर्वेश्वरनू श्रीमन्नारायणनू आग निन्नन्नु नानुआश्रयिसिद्देनॆ. नन्न कोरिकॆगळन्नु ईडेरिसु. नन्नन्नु निन्न नित्यकिङ्करनन्नागि माडिको. नन्नल्लि कृपॆदोरु. 
 
 \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**ऎम्बॆरुमाऩ्** = ऎम्बॆरुमाऩे!  
+**उऩ्ऩै** = उऩ्ऩै  
+**ईसऱ्‌कुम्** = रुत्रऩुक्कुम्  
+**नाऩ् मुगऱ्‌कुम्** = पिरमऩुक्कुम्  
+**तॆय्वम्** = तॆय्वमाग  
+**इऩि अऱिन्देऩ् इऩि अऱिन्देऩ्** = इप्पोदु तिट्टमागत् तॆरिन्दु कॊण्डेऩ्;  
+**कारणऩ् नी** = सगल जगत्तुक्कुम् कारणबूदऩ् नी;  
+**कऱ्‌ऱवै नी** = इदऱ्‌कु मुऩ्बु अऱियप्पट्ट पॊरुळ्गळॆल्लाम् नी;  
+**कऱ्‌पवै नी** = इऩिमेलऱियप्पडुम् पॊरुळ्गळुम् नी; (ऎऩ्गिऱ इदऩैयुम्)  
+**नल् किरिसै** = निर्हेदुगरक्षण मागिऱ नल्ल व्याबारत्तै युडैयऩाऩ  
+**नारणऩ् नी** = नारायणऩ् नी;  
+**नाऩ् नऩ्गु अऱिन्देऩ्** = नाऩ् नऩ्ऱागत् तॆरिन्दु कॊण्डेऩ्
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+महोबनिषत्तिल् ओदिऩगट्टळैयिले, पिरमऩ् सिवऩ् मुदलाऩ सगलप्रबञ्जङ्गडुगुम् कारणऩाऩ नारायणऩे परदॆय्वमॆऩ्ऱु इप्परबन्दत्तिऩ् मुदऱ्‌पाट्टिल् पिरदिज्ञै पण्णि, सरुदिस्मरुदि इदिहासम् मुदलियवऱ्‌ऱालुम् तक्क नियायङ्गळालुम् च्रियबदित्वम् मुदलिय सिऩ्ऩङ्गळालुम् अदै नॆडुग उबबादित्तुक् कॊण्डुवन्दु, अडियिल् पण्णिऩ पिरदिज्ञैक्कुत् तगुदियाग श्रीमन्नारायण परत्वत्तै नाट्टित्तलैक्कट्टुगिऱार्। आगवे, तेवदान्दरङ्गळिऩिडत्तु उण्डागक्कूडिय परत्वप्रमत्तैत् तविर्त्तु श्रीमन्नारायण ऩिडत्तिलेये परत्वत्तै स्ताबिप्पदे इप्पिरबन्दत्तिऩ् मुऴुनोक्कु ऎऩ्ऱु अऱियप्पट्टदागुम्।
+</details>
+</details>
+
+<details><summary>सारथिदासः (En)</summary>
+
+****avathArikai****
+
+The root cause for knowing everything, for [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/), at the time of attaining liberation, is blossoming of knowledge. [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) mentions how he got that and brings this prabandham to its end.
+
+Let us go through the pAsuram and its meanings:
+
+*iniyaRindhEn IsaRkum nAnmugaRkum dheyvam*  
+*iniyaRindhEn emperumAn unnai iniyaRindhEn*  
+*kAraNan nI kaRRavai nI kaRpavai nI naRkirisai*  
+*nAraNan nI nangaRindhEn nAn*
+
+****Word for Word Meanings****
+
+emperumAn – Oh emperumAn! (my Lord)  
+IsaRkum – to rudhra  
+nAnmagaRkum – to brahmA  
+dheyvam – as Lord  
+iniyaRindhEn – now, I know (you) firmly  
+ini – now  
+unnai aRindhEn – I know your basic nature (truly)  
+kAraNan nI – you are the causative entity (for the universe)  
+kaRRavai nI – you are all the entities learnt before  
+kaRpavai nI – you are all the entities to be learnt in future  
+nal kirisai – one who carries out protecting all without any reason  
+nAraNan nI – you are nArAyaNa
+
+(all these)  
+nAn nangu aRindhEn – I knew very well
+
+****vyAkyAnam****
+
+**iniyaRindhEn IsaRkum nAnmugaRkum dheyvam** – I have now seen that you are the Lord for Siva, who is famously known as Isan (one who controls) and brahmA, who has four heads. I have seen now something which I had known only through SAsthras (sacred texts). In any literary composition, since there is a rule that the beginning and end should be congruent, [AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) speaks about the same context that he had started with in the first pAsuram “*nAnmuganai nArAyaNan padaiththAn nAnmuganum thAn mugamAy sankaranaiththAn padaiththAn* ” (nArAyaNa created brahmA and brahmA, with nArAyaNa as his indwelling soul, created siva).
+
+**iniyaRindhEn emperumAn unnai** – now I have seen you, as you are, directly.
+
+What did you see?
+
+**kAraNan nI** – I knew that you are the causative entity for all the universe.
+
+**kaRRavai nI kaRpavai nI** – whatever entities I have known before and now, after having my knowledge blossomed (due to your grace), whatever entities I will know in future, are all following your commands.
+
+**naRkirisai nAraNan nI** – I knew that you are nArAyaNa, carrying out the great deed of protecting all, without any reason, and that you are the lord of all. *nAraNan* – one who has the quality of being the lord for all entities which cannot be obliterated.
+
+Haven’t you known this before?
+
+**nangaRindhEn nAn** – while I had the knowledge about this through SAsthram (sacred texts) now I have known this well, by seeing it directly.
+
+This brings us to the end of this prabandham.
+
+[periya pirAttiyAr](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) samEdha [periya perumAL](http://acharyas.koyil.org/index.php/sriman-narayanan/) thiruvadigaLE SaraNam  
+[thirumazhisai AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/) th iruvadigaLE SaraNam  
+[emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) thiruvadigaLE SaraNam  
+[periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/) thiruvadigaLE SaraNam  
+[jIyar](http://acharyas.koyil.org/index.php/mamunigal/) thiruvadigaLE SaraNam  
+[appiLLai](http://acharyas.koyil.org/index.php/appillai/) thiruvadigaLE SaraNam
+
+
+## 
+
+
+## 
+
+
+**thiruvAimozhi – 6.10 – Audio**
+
+[thiruvAimozhi](https://divyaprabandham.koyil.org/index.php/2015/08/thiruvaimozhi-audio/ "thiruvAimozhi – audio") –\> [thiruvAimozhi 6th centum](https://divyaprabandham.koyil.org/index.php/2017/10/thiruvaimozhi-6th-centum-audio/ "thiruvAimozhi – 1st centum – audio")
+
+
+[Meanings](https://divyaprabandham.koyil.org/index.php/2018/06/thiruvaimozhi-6-10-ulagamunda/)
+
+-ahzwar](https://divyaprabandham.koyil.org/wp-content/uploads/2016/08/srinivasan-ahzwar.jpg)](https://divyaprabandham.koyil.org/wp-content/uploads/2016/08/srinivasan-ahzwar.jpg)
+
+**[Full rendering](http://yourlisten.com/sarathy.thothathri/thiruvaimozhi-6-10-full-rendering)**
+
+**[pAsuram 1](http://yourlisten.com/sarathy.thothathri/thiruvaimozhi-6-10-1)**
+
+**[pAsuram 2](http://yourlisten.com/sarathy.thothathri/thiruvaimozhi-6-10-2)**
+
+**[pAsuram 3](http://yourlisten.com/sarathy.thothathri/thiruvaimozhi-6-10-3)**
+
+**[pAsuram 4](http://yourlisten.com/sarathy.thothathri/thiruvaimozhi-6-10-4)**
+
+**[pAsuram 5](http://yourlisten.com/sarathy.thothathri/thiruvaimozhi-6-10-5)**
+
+**[pAsuram 6](http://yourlisten.com/sarathy.thothathri/thiruvaimozhi-6-10-6)**
+
+**[pAsuram 7](http://yourlisten.com/sarathy.thothathri/thiruvaimozhi-6-10-7)**
+
+**[pAsuram 8](http://yourlisten.com/sarathy.thothathri/thiruvaimozhi-6-10-8)**
+
+**[pAsuram 9](http://yourlisten.com/sarathy.thothathri/thiruvaimozhi-6-10-9)**
+
+**[pAsuram 10](http://yourlisten.com/sarathy.thothathri/thiruvaimozhi-6-10-10)**
+
+**[pAsuram 11](http://yourlisten.com/sarathy.thothathri/thiruvaimozhi-6-10-11)**
+
+**ఆర్తి ప్రబంధం – 26**
+శ్రీః శ్రీమతే శఠకోపాయ నమః శ్రీమతే రామానుజాయ నమః శ్రీమత్ వరవరమునయే నమః
+
+[ఆర్తి](https://divyaprabandham.koyil.org/index.php/2016/09/arththi-prabandham-telugu/) [ప్రబంధం](https://divyaprabandham.koyil.org/index.php/2016/09/arththi-prabandham-telugu/)
+
+
+![ramanuja_vaibhavam_8_per](https://divyaprabandham.koyil.org/wp-content/uploads/2015/08/ramanuja_vaibhavam_8_per.jpg)
+
+****ప్రస్తావన****
+
+ఈ పాశురములో మణవాళ మామునులు, శ్రీ రామానుజుల హృదయమును తెలిసిన వారై, వారి తరపున మాట్లాడుచుండెను. మణవాళ మామునులకు శ్రీ రామానుజులు ఏ విధముగా అలోచిస్తునారని ఎరిగి, ఈ పాశురము వాటి తో నింపెను. తమను త్వరగా పరమపద ఆరోహణమును ప్రసాదించమని కొరెను. ” మణవాళ మామునులు అను ఇతను మా చెంత చేరిన రోజు నుండి ఎన్నో పాపములను చెసెను. నేను కాకపోతె, ఇంకెవరైన తనయొక్క, ఇంతటి పాపపు మూటనుండి రక్షించెదరు? ఎవ్వరు లేరు కావున మనమే ఏదైనను చేయ వలెను.” అని శ్రీ రామానుజులు తలెచెను. శ్రీ రామనుజుల ఈ విచారమునే మణవాళ మామునులు తన హృదయమునుంది వచ్చినట్లుగా ఈ పాశురమున పునర్ఘటించెను. మణవాళ మామునులు దీనిని కొనసాగిస్తు, శ్రీ రామానుజులు తప్ప ఇంకెవ్వరి వలన తన వంటి ఏవిధమైన ఆశ్రయము లేని వారికి ఒకే శరణ్యము శ్రీ రామానుజులే అని చెప్పెను. కరుణే స్వరూపమైన పెరియ పెరుమాళు మొదలగు వారికైనను మమ్ము రక్షించుట సాద్యమా? శ్రీ రామానుజులే తమకు అత్యంత గమ్యమైన పరమపదమును చేరవలెనని వాంఛను కలుగ జేసినవారని మణవాళ మామునులు పేర్కొనెను. కావున తనకు పరమపదము యందు స్తానమును శ్రీ రామానుజులే నిశ్చయ పరచ వలెనని మణవాళ మామునులు ప్రార్ధించెను. మరియు తను ప్రతిదినము చేసె ఎన్నడగలేని ఆపరాధములను యేమైనను క్షమించెదనని శ్రీ రామానుజులు తలచునని మణవాళ మామునులు చెప్పెను. తనను పెరియ పెరుమాళ్ మొదలగు వారేవ్వరు రక్షించుటలేదు, శ్రీ రామానుజులే అన్ని పాప కర్మములనుండి తన రక్షణ కొరకు కృంశించుచుండెనని మణవాళ దృఢముగా నమ్ముచున్నారు.
+
+**పాశురం 26**
+
+తెన్నరంగర్క్కామో? దేవియర్గట్కామో?  
+సేనైయర్కోన్ ముదలాన సూరియర్గట్కామో?  
+మన్నియసీర్ మాఱన్ అరుళ్మారి తమక్కామో?  
+మఱ్ఱూం ఉళ్ళ దేశిగర్గళ్ తన్గళుక్కుమామో?  
+ఎన్నుడైయ పిళై పొఱుక్క యావరుక్కు ముడియుం?  
+ఎతిరాసా ఉనక్కు అన్ఱి యాన్ ఒరువరుక్కు ఆగేన్  
+ఉన్ అరుళాల్ ఎనక్కు రుచి తన్నైయుం ఉణ్డాక్కి  
+ఒళివిసుమ్బిల్ అడియేనై ఒరుప్పడుత్తు విరైన్దే!!!
+
+****ప్రతి పద్ధార్ధం****
+
+ఎతిరాసా – ఓ ఎమ్పెరుమానారే!!!  
+తెన్నరన్గర్క్కామో?- (మా దోషములను క్షమించుటకు ) పెరియ పెరుమాళ్ సమర్ధులా? లేదా  
+దేవియర్గట్కామో? – వారి దివ్య దేవేరులగు పెరియ పిరాట్టి మొదలుగొను వారికి సాద్యమగునా? లేదా  
+సేనైయర్కోన్ ముదలాన సూరియర్గట్కామో? – సేనాపతియాళ్వాన్ మొదలగు నిత్యసూరులు సమర్దులా? లేదా  
+మన్నియ సీర్ – భాగవతుల యందు ఎల్లప్పుడు వాత్సల్యమను కలిగి ఉండు  
+మాఱన్ – నమ్మాళ్వార్లకు అది చేయుట సాద్యమా? లేదా
+
+అరుళ్మారి తమక్కామో? – చేతనులందరి యందు కరుణను కురిపించు తిరుమన్గై ఆళ్వార్లకు అది సాద్యమా?  
+మఱ్ఱూమ్ ఉళ్ళ – ఇంకెవరికైనను  
+దేసిగర్గళ్ – నాధమునిమొదలగు ఆచార్యులు  
+తన్గళుక్కుమామో? – ఇది చేయగలరా?  
+యావరుక్కు ముడియుమ్? – ఎవరికి సాద్యమగును?  
+పిళై పొఱుక్క – అపరాధములను క్షమించుటకు  
+ఎన్నుడైయ – నా యొక్క  
+యాన్ – నేను  
+ఒరువరుక్కు ఆగేన్ – ఇంకెవ్వరికి దాసుడనుకాను  
+ఉనక్కు అన్ఱి – మీకు తప్ప  
+ఉన్ అరుళాల్ – మీ కృపా కటాక్షముతో  
+రుచి తన్నైయుమ్ ఉణ్డాక్కి – ప్రాప్యమందు (పరమపదం) రుచిని పెంపొందించి  
+ఎనక్కు – నాలో  
+ఒరుప్పడుత్తు అడియేనై – (మీరు) చేర్చ వలెను  
+ఒళివిసుమ్బిల్ – అత్యంత దేదీప్యమైన పరమపదం.  
+విరైందే– మిక్కిలి వేగముగా
+
+****సామాన్య అర్ధం****
+
+మణవాళ మామునులు శ్రేష్ఠులలో శ్రేష్ఠులైన పెరియ పెరుమాళ్, వారి దివ్య దేవేరులు, నిత్యసూరులు, ఆళ్వారులు మరియు శ్రీ రామానుజులను తప్ప ఇతర ఆచార్యులు మొదలగు వారి గూర్చి ఈ పాశురమున మాట్లాడుచుండెను. వారెవ్వరికి తన అపరాధములను క్షమించి తనను రాక్షించు సాధనము లేదు. శ్రీ రామానుజులకు మాత్రమే ఆ దక్షత మరియు కారుణ్యము ఉన్నది. శ్రీ రామానుజుల ఈ ఆలోచనను మణవాళ మామునులు వివరించుచు తనను పరమపదమునకు చేర్చి అక్కడ వారిలో ఒకరిని చెయ్యవలెనని ప్రార్ధిస్తూ పాశురమును ముగించెను.
+
+**వివరణ**
+
+మణవాళ మామునులు ” ఓ యతిరాజా! సర్వ శక్తుడైన, ఎవ్వరి లేద దేని యొక్క సాయము లేకుండ అన్నియూ తెలుసుకో గలిగిన ఎమ్పెరుమాన్లు కూడ మా యొక్క పాపముల కొలత వెయ్యలేరు. మా ఈ పాపములను మన్నించు వారు ఎవ్వరు ఉన్నరు? “దోషాయద్యభితస్యస్యాత్” మరియు “ఎన్ అడియార్ అదు సెయ్యార్ సెయ్దారేల్ నన్ఱు సెయ్దార్ (పెరియాళ్వార్ తిరుమొళి 4.9.2)” అను వాక్యములచే వర్ణించబడు పెరియ పెరుమాళ్ మా ఈ పాపములను మన్నించెదరా? మా యొక్క ఈ పాపములచే వారు వారి శాంతమును కోల్పోయెదరు. “నకస్చిన్ నపరాద్యతి (శ్రీరామాయణం)” మరియు “కిమేతన్ నిర్దోశః ఇహజగతి (శ్రీ గుణ రత్న కోసం)” అను పదములతొ వివరించ బడిన గుణములు గల పెరియ పిరాట్టితొ మొదలుకొని పిరాట్టి యులందరైనను మా పాపములను సహనముతొ క్షమించగలరా? మిక్కిలి కాంక్షతో పెరియ పెరుమాళ్, పిరాట్టియుల కైంకర్యములను పొందిన విశ్వక్శేనులు మొదలగు నిత్యసూరులైనను మా ఈ పాపములను మన్నించు సమర్ధత గలరా? “అస్మాభిస్ తుల్యోభవతు” చే చెప్పబడిన యట్లు పేరుమాళ్ పిరాట్టులకు కైంకర్యము చేయు విషయములో నిత్యసూరులందరు సమానులే. “విశ్వక్సేన సంహిత” మరియు “విహకేంద్ర సంహిత” లో ప్రపత్తి గూర్చి తెలియ పరచినది ఈ నిత్యసూరులే. ఏ ఒక్క నిత్యసూరులైన నన్ను క్షమించరా? ఎల్లప్పుడు వాత్సల్యమును కళ్యణ గుణముతో సంపూర్ణమై, “పయనన్ఱాగిలుం పాంగల్లరాగిలుం సెయల్ నన్ఱాగత్తిరుతి పణికొళ్వాన్ (కణ్ణినున్ చిరుత్ తామ్బు 10)” అను వాక్యమునకు రూపముగా ఉన్న నమ్మాళ్వార్లైనను మా పాపములనుండి మమ్ము విముక్తులను చేయగలరా? చేతనులందరి మీద తన కృపను కురుపించు తిరుమంగై ఆళ్వార్లైనను మా పాపములను మన్నించగల సమర్ధుల? ఆళ్వార్ల అనుగ్రహమునకు పాత్రులైన, క్రుపా మాత్ర ప్రసన్నాచార్యులగు నాథముని, యామునముని మొదలగు వారికైనను సాధ్యమా మా ఈ పాపములను క్షమించుటకు? ఏవిధమైన పాపములైనను భరించి, సహనముతొ క్షమించు గుణముగల శ్రీ రామానుజులైన మిమ్ము తప్ప పై చెప్పబడిన శ్రేష్ఠులలో ఎవ్వరైనను మా పాపములను మన్నించుట సాధ్యమా? వారెవ్వరికిని మా పాపములను క్షమించుట సాధ్యము కాదు. “నిగరిన్ఱి నిన్ఱవెన్నీసదైక్కు నిన్ అరుళిన్గణన్ఱిప్ పుగలొన్ఱుమిల్లై (రామానుస నూఱ్ఱందాది 48)” పాశురమున మిమ్ము వర్ణించినట్లు మీరు కరుణా సముద్రులు మరియు ఎంతటి పాపముల మూట్ట ఉన్నవారినైనను క్షమించి రక్షించెదరు. కావున మేము మీకు చెందిన వాడను, ఇంకెవ్వరివాడనుకాను” అని చెప్పను.  
+” మీ యొక్క అనుగ్రహముచే మేము మీ పాదపద్మములను ఆశ్రయించుట సాధ్యమైఎను. అదే విధముగా మేము శరణాగతి చెసిన తరువాత, మాలో ప్రాప్యమును చేరు చింతన మీ కృప చేతనే అంకురించెను. “సుడరొళియాయ్ నిన్ఱ తన్నుడైచోది (తిరువాయ్ మొళి 3.10.5)” మరియు “తెళివిసుమ్బు (తిరువాయ్ మొళి 9.7.5)” అను ప్రబంద వాక్యములలో చెప్పినట్లు మమ్ము మీరు పరమపదమున చేర్చి అక్కడి వారిలో ఒక్కరిగా చేయవలెనని మిమ్ము ప్రార్ధిస్తున్నాను. “అన్గుఱ్ఱేన్ అల్లేన్ (తిరువాయ్ మొళి 5.7.2)” లో పేర్కొన్న విధముగా, పరమపదములో ని వారినుండి బహిష్కృతుడగునులోపు, మమ్ము త్వరగా అక్కడకి చేర్చుము. “ఉనక్కన్ఱి” (మిమ్ము తప్ప) అను పదము, “తెన్నరన్గర్…..ఎతిరాస” మరియు “యాన్ ఒరువరుక్కు ఆగేన్” అను రెండిన్టికీ సంబంధము చూపును. (అనగా ఇది ” శ్రీ రామానుజులు తప్ప ఇంకెవ్వరు మణవాళమామునుల పాపములను క్షమించలేరు” మరియు ” మణవాళమామునులు శ్రీ రామనుజుల వారు తప్ప ఇంకెవ్వరి వారు కారు” అను రెండింటి అర్థమును చెప్పును) ” అని మామునులు కొనసాగించెను.  
+పై చెప్పబడి శ్రేష్ఠులందరూ ఎందులకు మణవాళ మామునుల పాపములను ఓర్చి, మన్నించి మరియు రక్షించలేరని క్రింద వివరిస్తున్నారు. శ్రీమన్ నారాయణులు నిరంకుస స్వాతంత్రియం ( ఏ కారణమునకు కట్టు బడక, సర్వస్వాతంత్రియము) అను గుణముతో ఉన్నవారు. కావున వారు ఎవరినైనను ఎప్పుడైనను, “క్షిపామి” మరియు “నక్షమామి” అని తెలియపరిచినట్లు వారు చెసిన పాపములకు దండించ వచ్చును. ఇంక పిరాట్టులు “క్షామా లక్ష్మీ భృంగీసకల కరణోన్మాతనమదు” మరియు “తిమిర్ కొణ్డాళ్ ఒత్తు నిఱ్క్కుమ్ (తిరువాయ్ మొళి 6.5.2)” లో చెప్పినట్లు వారి నాధునకు పూర్తిగా కట్టుబడి ఒక శిలను పోల్చి ఉండును. అనగా వారు మన పాపములను మన్నించు స్థితిలో లేకుండెను. తరువాత ఎల్లప్పుడు ఎమ్పెరుమాన్లు మరియు పిరాట్టి యులకు కైంకర్యము చేయు నిత్యసూరులు, కాల నిమ్మిత్తము లేని పరమపదమున కూడ దివ్య దంపతులకు ఏ హాని కలుగునో అన్న చింతనలోనే ఉండును. వారు “ఆంగరవారం అదు కేట్టు అళలుమిళుం (నాన్ముగన్ తిరువందాది 10)” లొ తెలిపినట్లు నిత్యసూరులు శ్రీమన్ నారాయణునకు మరియు దివ్య దెవేరులకు ఏ విధమైన ఆపద పొంచి ఉన్నదెమో అని నిరంతరము వ్యాకులత చెందెదరు. కావున వారు మాణవాళ మామునుల పాపములను క్షమించి రక్షించలేరు. తరువాత వారు నిత్యము ఎమెరుమాన్ మరియు పిరాట్టుల చరణ కమలము యందు కైంకర్యమున కోసం కాంక్షించు ఆళ్వార్లు. వారు “సిన్దై కలన్గి తిరుమాళ్ ఎన్ఱళైప్పన్ (తిరువాయ్ మొళి 9.8.10)”, “ఉన్నైకాణుమ్ అవావిల్ వీళ్న్దు (తిరువాయ్ మొళి 5.7.2)”, “ఉన్నైక్కాణుమ్ ఆసై ఎన్నుమ్ కడలిల్ వీళ్న్దు (పెరియ తిరుమొళి 4.9.3)” అన్డ్ “భక్తి పారవశ్యత్తాలె ప్రపన్నర్గళ్ ఆళ్వార్గళ్ (శ్రీ వచన భూషణం 43)” అను వాక్యములలో వర్ణించినట్లు భక్తికి మారు రూపు. కావున వారికి మమ్ము మా పాపములను క్షమించలేరు. తుదిగా ఈ దేహమునందుడువరకు ఆచారనియమములను తప్పక పాటించు ముమ్ముక్షులు ( పరమ పదమును / మొక్షమును పొందుటకు ఆకంక్షించు వారు). వారు ఈ దేహాంతమువరకు మొక్షము కొఱకు అపేక్షిస్తూ, వారి కర్మములను చెస్తూ ఉండును. అందున ఇతరులకు సదుపదేశములు చేయుట, వారి పాపములను తొలగించుట వంటి కర్మములు వారికి సంబందించినవి కావు. కాని శ్రీ రామానుజులు , ఎవ్వరినైను పాప కర్మములను క్షమించి రక్షించు విషయమున ఎట్టి నియంత్రణ లేని వారు. వారు తమకొచ్చు దొషము గూర్చి తలవక, సంసారుల యొక్క దౌర్భాగ్యామును చూచి, వారిని రక్షించెదరు. వారు సంసారుల ఙ్ఞానాఙ్ఞానముల గూర్చి చింతించరు. ఏ ఒక్కరినైనను రక్షించి వారి యొక్క అన్ని పాపములను క్షమించును. వీటితొపాటు ఆ సంసారికి “ఆళుమాళర్ ఎంగిఱవనుడైయ తనిమై తీరుంపడి (తిరువాయ్ మొళి 8.3.3)” లొ పెర్కొనట్లు ఎమ్పెరుమాన్లను మంగలాశాసనము పాడు గుణము వచ్చునట్లు వారు కరుణించును. కావున వారొక్కరే “అదు తిరుతలావదే (పెరియ తిరువన్దాది 25)” లో చెప్పినట్లు ” సంస్కరించలేము” అను వారిని కూడ సంస్కరించ గలవారు. మరియు వారు “తిరుమగళ్ కేల్వన్” అని కీర్తించబడు శ్రీమన్ నారయణులకు కైంకర్యము చేయునట్లు ఆ సంసారిని మర్చును. తిరువరంగత్తు అముదనార్ కూడ “మరుళ్ కొణ్డిళైక్కుమ్ నమక్కు నెన్జే ఇరామానుసన్ సెయ్యుమ్ సేమన్గళ్ మఱ్ఱుళార్ తరమో (ఇరామానుస నూఱ్ఱందాది 39)” అని ఇదే విషయము గూర్చి చెప్పెను.
+
+అడియేన్ వైష్ణవి రామానుజదాసి
+
+మూలము :<https://divyaprabandham.koyil.org/index.php/2016/09/arththi-prabandham-26/>
+
+పొందుపరిచిన స్థానము – <https://divyaprabandham.koyil.org/>
+
+ప్రమేయము (గమ్యము) – [https://koyil.org](https://koyil.org/)  
+ప్రమాణము (ప్రమాణ గ్రంథములు) – <http://granthams.koyil.org>  
+ప్రమాత (ఆచార్యులు) – <http://acharyas.koyil.org>  
+శ్రీవైష్ణవ విద్య / పిల్లల కోసం – [http://pillai.koyil.org](https://pillai.koyil.org/)
 </details>
 </details>

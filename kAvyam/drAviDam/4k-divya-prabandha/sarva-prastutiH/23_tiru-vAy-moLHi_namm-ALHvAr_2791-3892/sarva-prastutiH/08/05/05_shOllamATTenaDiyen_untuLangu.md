@@ -34,6 +34,21 @@ Tell us why, or tell us how to remove the sufferings of life.
 
 म? समुद्रदिन्द सुत्तुवरियल्पट्ट भूमि ऎल्लवन्नु व्यापिसिद प्रळय जलवन्नु ऎल्लवन्नू कुडिद मोडदन्तॆ बण्णमळ्ळवने\! अपारसौन्दर्यमळ्ळ निन्नऎरडु पदकमलगळू ऎरडु बालसूर्य नन्तॆ नन्न मनस्सिनल्लि प्रकाशमानवागि हॊळॆयुत्तिवॆ . अहो अद्भुत\! नन्नन्नु इष्टु बाधिसुत्तिरुव निन्न दिव्यशरीरद सौन्दर्यम नन्नन्नु बहळ दुःखपडिसुत्तिदॆ . अदन्नु मरॆयुमदक्कॆ अज्ञानवॆम्ब कत्तलॆयु सहकारि ऎन्दे ननगॆतोरुत्तदॆ. आदरॆ लोकद जनरु अज्ञानवन्नु कॆट्टदॆन्दु भाविसुत्तारॆ. आदरॆ ननगॆ निन्न दिव्यरूपवन्नु मरॆयलु मङ्कु अथवा अज्ञानवे बेकु अदन्नु पडॆयलु एनु उपायवॆन्दु नीने हेळबेकु ऎन्नुत्तारॆ . इदॊन्दु विपरीतवाद प्रार्थनॆ ऎनिसुत्तदॆयल्लवे? सदा निन्नन्नु नॆनॆयबेकु, निन्न रूप वन्नु नोडुत्तिरबेकु ऎन्नुव प्रार्थनॆगॆ व्यतिरिक्तवागि निन्न रूपवन्नु मरॆयुवन्थ अज्ञानवन्नु कॊडु ऎन्दु केळुमदु अवर प्रीतिय अतिशयदिन्दले.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+भुक्ताखिला ब्धिवृत भूमितलोऽसि हि त्वं नीलाब्दवर्ण न हि वक्तुमहं तु शक्तः । त्वत्पादयुग्ममिह भास्वरमस्ति सक्तं  
+चित्ते ममाद्य रवियुग्ममिवास्य निट् का ? ||
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Oh, Lord, You are like unto a water-laden cloud,  
+The worlds, by oceans surrounded, You did in Your stomach hold,  
+The radiance within me, shed by Your dazzling feet superfine,  
+Like unto a pair of rising Suns, I just can’t define,  
+Say then, how I can the affliction dark, of forgetfulness, attain.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३६११ - ०५</summary>
@@ -59,7 +74,7 @@ Tell us why, or tell us how to remove the sufferings of life.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
 
@@ -77,6 +92,7 @@ Tell us why, or tell us how to remove the sufferings of life.
 [^5_5_1]: 'मां बाधमानयो:' इति पाठो मूलानुसारी ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
 
@@ -84,7 +100,6 @@ Tell us why, or tell us how to remove the sufferings of life.
 
 + समुद्र से परिवेष्टित विशाल भूमि को ( प्रलयार्णव से बचाने के लिये ) पूर्णतः निगलने वाले हे निर्मल जल से पूर्ण मेघ सदृश विग्रह प्रभो ! आपके अतिशय प्रकाशमान युगल श्रीचरण, असीम सौन्दर्य से विशिष्ट दो बालसूर्य के समान हो मेरे मनमें निवास करके जो पीड़ा पहुँचा रहे हैं, उसे दास मैं वर्णन नहीं कर सकता; अतः लोक में हेय रूप से प्रसिद्ध अन्धकार रूपी अज्ञान की प्राप्ति ( आपको भूलने) का उपाय क्या है ? ॥ ५ ॥
 
-</details>
 </details>
 </details>
 
@@ -127,5 +142,31 @@ Tell us why, or tell us how to remove the sufferings of life.
 उबायम् ऎऩ्ऩे? - कारणम् एदु? (सिऱिदुम् अज्ञाऩ मिल्लै; मऱक्कवऴि तेडिऩालुम् पॆऱप्पडादु)  
 अडियेऩॆऩ्ऱु सॊल्लुम् नाऩ् उऩ् अडिमै मऱक्क ऎव्वळवु मुयऩ्ऱालुम् मऱक्कवागुमो। इरु सूर्यर्गळ् पोले ऎऩ्ऩुळ्ळे विळङ्गुमिवै इरु वगैयाऩ अज्ञाऩविरुळैयुम् पोक्कुगिऩ्ऱऩ। ऒऩ्ऱु तेहात्मप्रमम्। मऱ्ऱॆऩ्ऱु स्वदन्द्रात्मप्रमम्। अल्लदु ओर् अज्ञाऩम्—तॆळिवाऩ ञाऩम् पिऱक्कामलिरुक्कै; मऱ्ऱोर् अज्ञाऩम् पिऱन्द ञाऩम् ऒऴिगै-मऱदि। ‘यन्मुहुर्त्त क्षणम् वाबि वासुदेवो न सिन्द्यदे सा हाऩि: तन्महच् चित्त्रम् सा प्रान्दि: सा स विक्रिया' ऎऩ्गिऱ कणक्किले ऒरु नॊडि ञाऩमिल्लैयागिलुम् पलवगै अल्लले। कडल् सूऴ्न्द ञालमॆल्लाम् उट्कॊण्डु अदऩुडैय अळवैक् कॊण्डु अदऱ्केऱ्प मऴै पॆय्वदऱ्काग मानीर् कॊण्डल् वण्णऩाऩ नी ताऩागवे ऎल्लोरुक्कुम् हिदम् सॆय्गिऩ्ऱवऩागैयाले पाऱ्कडलुळ् पळ्ळिगॊण्डु पल अमरर्गळुक्कु मट्टुम् हिदम् सॆय्गिऱवऩल्लै। आगैयाल् ऎऩक्करुळवेणु मॆऩ्ऱबडि। उळ्ळ उळ्ळेयिरुक्किऱ उळ्ळम् आउळ्ळवा उळ्ळत्तिलिरुक्कुम् वगै ऎऩ्ऩलाम्। उळ् अ उळ्ळैच् चेर्न्द ऎऩ्ऩलुमाम्। उबायमॆऩ्ऱ सॊल्लिऩ् स्वारस्यत्तिऱ्कु इणङ्ग उरैगळिल् मऱुदियॊऩ्ऱे मॊऴियप् पॆऱ्ऱालुम् ऎल्ला अञ्ञाऩमुम् कॊळ्ळप्पडलामॆऩ्ऱु अदऱ्किणङ्गप् पासुरच् चॊऱ्कळ् सुवैक्कप् पाङ्गाम्बडि अवदारिगैयॊरुबडि वैत्तुरैत्तऩम्। मल्लल् ऎऩ्ऱे पाडमाऩाल् महत्ताऩ ऎऩ्ऱ पॊरुळ् स्पष्टम्। उरैगाररिऩ् पाडम् अदुवे। मल्लै यॆऩ्ऱ पाडत्तिल् वट्टवडिवमाऩ ऎऩ्बदु पॊरुळ् स्पष्टम्। महत्ताऩ ऎऩ्बदुमाम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+ता॥ समुद्र परिवृतवाद महाप्रपञ्चवन्नु भक्षिसिद नीलमेघ वर्णने 1 दासनाद नानु निन्न महिमॆयन्नु वर्णिसलारॆनु, निन्न तेजोविशिष्टवाद पादगळु ऎरडू ऎरडु बालसूररन्तॆ अत्यन सुन्दरवागि नन्न मनस्सिनल्लि प्रकाशिसुत्तिवॆ. हीगिरुवल्लि विस्कृतियु उण्टागबेकादरॆ उपायवु यावुदो नीने हेळबेकु. (नानु अवुगळन्नु ऎन्दिगू मरॆयलारॆनु ऎन्दु भाववु
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+*Āḻvār to the Lord*:
+
+“My Lord, Your enchanting Form is tormenting my mind without respite; I can survive only if I forget all about this. I can, however, never forget this and I, therefore, pray unto You, my great benefactor, to suggest ways and means of forgetting You altogether”.
+
+*Lord*: “Āḻvār, You haven’t gained my physical presence as yet. It should, therefore, be possible for you to forget me easily”.
+
+*Āḻvār*: “Oh, Sire, have I not told You already (in I-10-10) that I can never more forget You, firmly lodged in my heart? Having cut out my nescience, *in toto*, through Your redemptive grace, Your dazzling feet are in my mind firmly implanted. It is up to You now to solve this riddle and find out some means by which I can forget You and be spared all this misery”.
+
+So then, here is a peculiar problem for the frustrated Āḻvār who can’t have the external enjoyment, intensely longed for by him and is yet continually tormented by the radiance of the Lord’s dazzling feet, shining in his head. The Āḻvār prays unto the Lord to put out this light and induce darkness that can make him forget Him altogether. In Nampiḷḷai’s Īṭu commentary, two interpretations have been set out:
+
+According to Parāśara Bhaṭṭar, the Āḻvār prays unto the Lord:
+
+> “If You are intent upon tormenting me by withholding from me Your
+> physical presence, better induce in me the dark nescience, rather
+> suggest how I can acquire it”.
+
+Ācārya Ammaṅki Ammāl would say: “With Your dazzling feet illumining my mind all the time, there is no room whatever for nescience, the distressing darkness; if such darkness could, however, be induced in me, I can safely align myself with the worldlings and run after food and raiment like them, forgetting You altogether.”
 </details>
 </details>

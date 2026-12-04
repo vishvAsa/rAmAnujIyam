@@ -31,6 +31,20 @@ he is truly Narayanan, our dear lord.
 
 “ऒन्दु श्रीनामवे अदर अर्थवन्नु साविर रीतियल्लि, निर्वाह माडुमदादरॆ, साविर नामगळू अमगळ अर्थगळू ऎष्टिरबहुदु\! इन्था साविर नामगळुळ्ळ अद्वितीयनाद स्वामियु एळुलोकगळल्लिरुव ऎल्लरन्नू ऒब्बॊब्बरन्नागि रक्षिसदे, ऎल्लरन्नू सेरिये रक्षिसुवन्थवनु. हीगॆ साविर श्रीनामगळुळ्ळवनू, अदरिन्द असमानवाद, साटियेइल्लद महिमॆयुळ्ळवनू आदवनू, मळॆतुम्बिद मोडदन्तॆ नीलबण्णदवनूआद अप्राकृतवाद दिव्यशरीरमळ्ळ, नारायणने नमगॆ रक्षकनु. अवने नमगॆल्ल स्वामियु ऎम्बुदक्कॆ बेराव कारणवू बेकिल्ल.” ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+एकैकनाम बहुधा जगतां च रक्षां  
+कतु क्षमं भवति ! नामसहस्रवाच्यः । नीलाम्बुदाभसुतनुश्शुभदिव्यरूपो नारायणोऽप्रतिम एव किल प्रभुर्नः ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Nārāyaṇaṉ is our sole Benefactor Who bears  
+A thousand names and the seven worlds succours;  
+Indeed, each name of the cloud-hued Lord of exquisite form  
+Will the functions fulfil of a thousand names.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३६९५ - ०१</summary>
@@ -57,7 +71,7 @@ he is truly Narayanan, our dear lord.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
 
@@ -81,6 +95,7 @@ he is truly Narayanan, our dear lord.
 [^402_3_1]: अयं स्वामी स्वपुत्रस्य भट्टार्य इति नामधेयं चकार स बालको मृतः, तदा [[आत्तान्|आर्त्तान्]] स्वाचार्य-समीपं गत्वा रुरोद भट्टार्यस् तम् उवाच - "भो! मन्नामानं किल पुत्रम् अकार्षीत्, मयि जीवति सति भवान् कुतो दुःख्यति" - इत्य् उक्त्वा स्वमूर्तिं निर्माप्य तस्मै ददौ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
 
@@ -89,7 +104,6 @@ he is truly Narayanan, our dear lord.
 + जिनका एक-एक नाम (व्युत्पत्ति और निर्वचन के भेद से ) हजारों प्रकार से सातों लोकों अर्थात् समस्त चेतनाचेतनों की रक्षा करने में समर्थ है - ऐसे हजार शुभ नाम वाले, अद्वितीय महिमा से विशिष्ट, नीलमेघ के समान विलक्षण (अप्राकृत) विग्रह वाले भगवान् नारायण ही हमारे रक्षक रूप उपकारक हैं ।।  ।
  ॥ १ ॥
 
-</details>
 </details>
 </details>
 
@@ -134,5 +148,19 @@ he is truly Narayanan, our dear lord.
 इप्पडिप्पट्ट नामङ्गळैयुडैयऩाऩबडियाले तेवो नामसहस्रवाऩ् इत्यादियिऩ्बडियिले मिग प्रसित्ति अवऩुक्केयागिऱदु। अन्दन्दप् पॆयर्गळिऩ् पॊरुळ्गळै यारायुम्बोदु अवऩदु कल्याण कुणङ्गळिऩ् विरिवु ऎण्णऱ्ऱु निऱ्कुम्। इव्वळवु कुणङ्गळिलुम् सॊऱ्कळिलिरुन्दु सिऱ्सिल तॆरियलाम्। अवऩ् तिरुमेऩिगळै नेरागक् कण्डोमागिलुम् ऒव्वॊऩ्ऱिऩिऩ्ऱुम् ऎल्ला कुणङ् गळुम् पॆरुम्बालुम् काणलाम्। अवऩ् तिरुमेऩियऴगै ऎऩ्ऩवॆऩ्ऱु सॊल्वदु कारॆऩ्ऱ मेगम्बोऩ्ऱदॆऩ्ऱाल् नीसोबमै यागुम्। मेगमे अदु ऎऩ्ऩलाम्। अप्पोदु मेगत्तैप् पोल् ऎऩ्बदऱ्कु मेलाग सौसात्रुच्यम् तोऱ्ऱुम्। कारायिऩ तिरुमेऩि यॆऩ्ऱाल्, अवऩ् तिरुमेऩियिऩ् ओरंसम् कारागिऱदॆऩवुम् पॊरुळ्बडुमागैयाल् कारैक्काट्टिलुम् पऩ्मडङ्गु पॆरुमैयुडैयदॆऩवुम् कुऱित्तदाम्। इप्पडि वात्सल्य स्वामित्वादिगळाऩ आत्म कुणङ्गळोडु सौन्दर्यलावण्य सौगुमार्यादिगळाऩ मेऩि कुणङ्गळुम् अऩुबविक्कप् पडुगिऱबोदु नारायणऩुक्कु मेल् तॆय्व मॊऩ्ऱिल्लै यॆऩ्बदु नऩ्गु विळङ्गुम्। इन्द कुणङ्गळै यॆल्लाम् उडैयवऩ् यारॆऩ्ऱाल्, वासुदेवऩ्, कोविन्दऩ्, पगवाऩ्, अच्युदऩ् ऎऩ्ऱवाऱु पल नामङ्गळाले अवऩैक् काट्टलाम्। आऩाल् अच्चॊऱ्कळॆल्लाम् ऎप्पडियो पगुबदमाय् वेऱु तेवदैयैयुम् सॊल्लुमॆऩ्ऱु सर्च्चै सॆय्गिऩ्ऱवर्गळुम् नारायणऩ् ऎऩ्ऱ सॊल्लाले अवऩैक् कुऱित्तबोदु वाळाविरुप्पर्। नारायण सप्तम् वेऱॊरुवरैच् चॊल्लवागादॆऩ्ऱु वियागरणत्तिऩिऩ्ऱे वियक्तमाऩबडियाले नारायणबदमुळ्ळ तिरुवष्टाक्षरत्तिऱ्कु मऱ्ऱ मन्द्रङ्गळैविड मेऩ्मै मिक्कदॆऩ वाराय्न्दे तिरुवष्टाक्षरत्तैयुम् नारायणबदत्तैयुम् अदर्व - सु-पाल- तैक्तिरीयादि उबनिषत्तुक्कळ् आदरिक्किऩ्ऱऩ। नारायणऩ् पिराऩॆऩ्ऱु सास्त्रम् सॊऩ्ऩाल् नारायणऩ् अवऩे यागिऱाऩ्। कीऴे करुमाणिक्कमलैयिले "कुट्टनाट्टुत् तिरुप्पुलियूररु मायऩ्बेरऩ्ऱि' पॊदुविले ऎल्लाप् पॆयर्गळुम् कॊळ्ळलामागैयाल् प्रणव नमस्सुक्कळोडु सेर्न्द ऎल्लात् तिरुनामङ्गळुमे तिरुवष्टाक्षरम्बोल् अवऩुक्कु मन्द्रमागिऩ्ऱऩवाऩालुम् नारायण पदत्तिऩ् पॆरुमैयैयुम् पॊरुट्चुवैयैयुमुणर्न्दार्क्कुत् तिरुवष्टाक्षरत्तिऩ् सिऱप्पुत् तडैयिऩ्ऱि तॆळियप्पॆऱुमॆऩ्ग।  
 अळिक्कु मॆऩ्बदु पेरायिरत्तिऱ्कु विसेषणम्। कारायिऩ। कार्बोऩ्ऱ ऎऩ्ऱाल् उवमैयाम्। कारे ऎऩ्ऱबोदु रूबगम्; इदऩाल् पूर्ण सात्रुच्यम् किडैक्कुम् इवऩ् मेऩिये कारायिऩ ऎऩ्ऱाल् मेऩियिऩ् ओर् अंसम् कार् ऎऩ्ऱदा मागैयाले कारैविड मेऩ्मैयैक् कुऱित्तदुमाम्। नऩ्मेऩि नल् ऎऩ्ऱदाले कार् मुदलाऩवै नीसङ्गळाऩबडियाले उवमैयागा। आऱ्ऱुप्पॆरुक्किलिऴिवार् तॆप्पत्तैक् कॊण्डु इऴिगिऩ्ऱदुबोल् अळवऱ्ऱ मेऩ्मैयुळ्ळ पॊरुळिले इऴिवदु ऎळिदागैक्काग इत्तगैय पऴगिय वस्तुक्कळै उवमैयागक् कॊळ्गिऱदॆऩ अऱिवित्तबडि। नङ्गळ्बिराऩ्। किडन्दिरुप्पवऩै ऎऴुन्दिरु, वीऱ्ऱिरु,सोदि वाय्दिऱ, कूवु, वन्दरुळ् ऎऩ्ऱॆल्लाम् वेण्डिऩेऩ्। ऎल्लाम्दाऩे सॆय्य नीऩैत्तिरुक्किऱाऩॆऩ्ऱदै इप्पोदु याऩ् अऱिन्देऩ्। आगवे नमक्कु अवऩ् पिराऩाऩाऩॆऩ्ऱवाऱु।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र ओर्-ऒन्दॊन्दु नामवू, आयिरमाय्-सहस्र सहस्रवागि, उलकु ए--सप्तलोकगळन्नू (सकल लोकगळन्नू), अक्कुम्- रक्षिसतक्क, पेर्-नामधेयगळु, आयिरम्-सहस्रवन्नू, कॊण्णदु- पडॆदिरुव, ओर्- अद्वितीयवाद, पीडु-महिमॆयन्नु, उडैर्य - उळ्ळवनाद, काळ कारायिन-काळमेघश्यामनाद, न-श्लाम्यवाद (अप्राकृतवाद), मेनियर्न दिव्य विग्रहवुळ्ळ, नारायर्ण अवने- सर्वमूलभूतनाद नारायणने, नळ् पिर्रा-नम्म स्वामियु
+
+ता॥ ऒन्दॊन्दु नामवू सहस्र सहस्रवागि सकललोकगळन्नू रक्षिसलु शक्तवाद सहस्रनामगळुळ्ळ महामहिमनाद नीलमेघ श्यामनाद दिव्य विग्रहवुळ्ळ नारायणने नम्म (महोपकारकनाद) स्वामियु
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) When it is said that the Supreme Lord bears a thousand names, “Devo nāmasahasravān”, it only means ‘many’ and not literally limited to a bare thousand. When it is said, pointing to a band of valiant warriors of established fame, that each one of them is equivalent to a thousand fighters, we don’t take this figure literally but understand that each one possesses the strength and skill of many. Even so, the Lord bears innumerable names, each of which has the potentiality of several other names and fulfils the multifarious functions of the Lord. Indeed, the holy names of the Lord are most endearing and soothing to a great degree. Koyilāyttāṉ a staunch disciple of Śrī Parāśara Bhaṭṭar had a son, named after the Ācārya, out of love for him. The son, however, passed away, plunging Koyilāyttāṉ in inconsolable grief. Bemoaning his great loss, he cast himself at the feet of the Ācārya who consoled him thus: “I know your grief is so great, because your son bore my name, which is very dear unto you. Now, I ask you not to grieve any more, for I bear that name and am alive to comfort you”, So saying, the compassionate Ācārya got an image made like himself and handed it to the bereaved disciple, to dwell upon lovingly, as a holy Souvenir.
+
+\(ii\) The Lord’s exquisite Form helps one to see. in Him the aggregate of the excellences denoted by His numerous names and enjoy them, all at once. His Form thus impounds His names like the embankment which contains the flooding waters, preventing their erosive excursions in different directions.
 </details>
 </details>

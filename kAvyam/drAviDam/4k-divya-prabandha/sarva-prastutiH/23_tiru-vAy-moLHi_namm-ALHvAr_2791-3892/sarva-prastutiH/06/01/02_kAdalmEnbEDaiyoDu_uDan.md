@@ -34,6 +34,26 @@ Bow to his feet and tell him how I suffer from his love:”
 
 प्रेमपूर्णवाद मृदुस्वभावद हॆण्णुकॊक्करॆयॊडनॆ ऒट्टिगे इरुव \(आहारवन्नुण्णुव\) पुट्टकॊक्करॆगळे, वेद मत्तु यज्ञगळ घोषगळु मॊळगुत्तिरुव तम्पाद तिरुवण् वण्डूरिननाथनू, ऎल्ला लोकगळन्नू नुङ्गिदवनू आद नम्म परमपुरुषनन्नु कण्डु, अवन पादगळिगॆ कैमुगिदु, पादसेवकळाद नन्न \(विरहद\) विषयवन्नु कुरितु हेळिरि. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+त्वं मे ( ३ ) श्यामल नारपक्षिवर ते कान्तामनु प्रेमत- श्राहारानुचर श्रुतिध्वनिमये यज्ञादिकोलाहलैः । रम्ये श्रीमधुकृत्पुरे मम विभुं श्रीरी जगद्रक्षकं दृष्ट्वा साञ्जलिरङ्घ्रिपद्मयुगले दीनां दशां मे वद ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Oh, Stork of complexion fine, move you do in search of food,  
+With your beloved mate; go and report my condition, with hands folded.  
+Unto my Lord, Master of the Universe, Who sustained the worlds  
+During deluge and now in cool Tiruvaṇvaṇṭūr resides  
+Amid vedic chantings and rituals with a flourish of trumpets loud.
+
+### Notes
+
+\(i\) The Nāyakī is commissioning a stork to go and reverently report her condition at the feet of the Lord who stands pledged to redeem His ardent votaries, but now remains wholly absorbed in the vedic chantings and rituals put through with great eclat in Tiruvaṇvaṇṭūr by its pious brahmins. It is said of Śrī Rāma that He would be present wherever vedic chantings and ritualistic proceedings were going on.
+
+\(ii\) It is noteworthy that the Nāyakī advises her emissary to prostrate at the feet of the Lord. This could either reflect her attitude, already commented upon, in para (iii) of the notes below the preceding song or stress the correct code of conduct. It is no use paying obeisance without actually prostrating before the worship-worthy. The great Nañcīyar used to say: “Whenever I saw a devotee of Viṣṇu and I fell at his feet with my head touching them, it was only then, I felt as if I ate my fill and all my hunger vanished”.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३३४४ - ०२</summary>
@@ -70,7 +90,7 @@ Bow to his feet and tell him how I suffer from his love:”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
 
@@ -97,13 +117,13 @@ Bow to his feet and tell him how I suffer from his love:”
 [^1_2_1]: सर्वं वक्तव्यम् इत्येव कथनीयं किम् ? इदं वक्तव्यम् इदं वक्तव्यम् इति शब्दं प्रयुज्य न वक्तव्यं किम् ? ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
 
 भावार्थ — इस गाथा में, 'आर्त जनों की रक्षा में दीक्षित श्रीप्रभु को मेरा दुख सुना दो' यह एक नारद पक्षी से प्रार्थना की जा रही है ।
 + अपनी प्यारी कोमलाङ्गी प्रियतमा के साथ संचार करने वाले है सुन्दर नारद पक्षी ! वेदा- ध्ययन और यज्ञ की ध्वनि से व्याप्त तिरुवण्वण्डूर दिव्यदेश के नाथ, समस्त भूमण्डल को निगलने . वाले हमारे स्वामी का दर्शन कर, करबद्ध श्रीचरणों में प्रणाम कर, मुझ दासी की दशा को सुना दो ॥ २ ॥
 
-</details>
 </details>
 </details>
 

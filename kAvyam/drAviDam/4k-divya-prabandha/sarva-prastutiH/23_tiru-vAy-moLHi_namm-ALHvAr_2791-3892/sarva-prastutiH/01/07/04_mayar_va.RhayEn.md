@@ -32,6 +32,21 @@ how could I allow him to leave me?
 
 नन्न अज्ञानवु तॊलगुवन्तॆ नन्न मनदल्लि नॆलसिरुववनागि, महोन्नतवाद कर्मगळन्ने उण्टु माडुव साटियिल्लद तेजोराशियन्नु, मरॆवु ऎम्बुदे इल्लद नित्यासूरिगळिगॆ आदिकारणनाद \(मूल\) शिशुवन्नु, ननगॆ तक्क सामर्थ्यवन्नु इत्तवनन्नु, एनन्नु हेळि नानु बिट्टुबिडलि\! 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+मोहं प्रणाश्य मम यो हृदि नित्यवास ज्ञानादिवृद्धिकृदसौ महसां च राशिः । देवाधिदेवमपि मेऽनुमतिं दधानं चेतोहरं मम कथं बत ! सन्त्यजेयम्  
+१९२०
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Oh! what pretext can I find, from Him to part,  
+The first Lord of Celestials ever alert,  
+**A** beautiful bundle of brilliance, heaping on me continually,  
+Torrents of knowledge and wisdom, who brought me  
+Round and to root out my ignorance lodged in me firmly?
+</details>
 </details>
 
 <details><summary>मूलम् - DP_२८६० - ०४</summary>
@@ -99,7 +114,7 @@ how could I allow him to leave me?
  (ऎऩ्ऩिसैविऩै) नाऩ् “अल्लेऩ्” ऎऩ्ऱु अगलादबडि ऎऩ् इसैवु ताऩाय्प् पुगुन्दवऩै (ऎऩ्सॊल्लि याऩ् विडुवेऩो) “सिऱिदु मयर्वु किडन्ददु” ऎऩ्ऱु विडवो? “मयर्वैप्पोक्कि, ताऩ् कडक्कविरुन्दाऩ्” ऎऩ्ऱु विडवो? “ऎऩक्कु मेऩ्मेलॆऩ नऩ्मैगळैप् पण्णित्तन्दिलऩ्” ऎऩ्ऱु विडवो? “ताऩ् पण्णिऩ उपकारत्तुक्कु प्रत्युबगारम् कॊळ्ळविरुन्दाऩ्” ऎऩ्ऱु विडवो? वडिवऴगिल्लै ऎऩ्ऱु विडवो? “मेऩ्मै पोरादु” ऎऩ्ऱु विडवो? “इप्पेऱ्ऱुक्कु क्रुषिबण्णिऩेऩ् नाऩ्” ऎऩ्ऱु विडवो? ऎत्तैच् चॊल्लि नाऩ् विडुवदु? ऎऩ्गिऱार्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
 
@@ -120,13 +135,13 @@ how could I allow him to leave me?
 [[P161]]
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
 
 भावार्थ — पूर्व में श्रीप्रभु की इच्छा का पालन किया, अब ऐसी स्थिति प्राप्त कर उन्हें कैसे छोड़ सकता हूं, यह, इस गाथा से वर्णन कर रहे हैं ।
 
 + अज्ञान को समूल नष्ट करने के लिये मेरे मन में विराजमान, ज्ञान, विश्वास और भक्ति को देने वाले, मनोहर तेजोमय, नित्यसूरियों के नायक, मेरी अनुमति से प्रवेश पाने वाले भगवान् को, मैं किस प्रकार छोड़ सकता हूं ॥ ४ ॥
-</details>
 </details>
 
 <details><summary>Rangaswami - ईडु (en)</summary>
@@ -233,5 +248,23 @@ Apart from the above stated thinking, the Āḻvār goes further and inquires by
 परुगिप् परुगि मयर्वऱुत्तेऩॆऩ्ऱेऩ्। अदु ऎऩ् मुयऱ्सियालाऩदऩ्ऱु। अवऩ् अव्वाऱु ऎऩ् मऩत्तिल् मऩ्ऩिऩमैयाले। मऩत्तिल् मऩ्ऩादे अरुगिल् मऩ्ऩियिरुन्दाल् ऒरु समयम् अवऩै निऩैयादॊऴिय नेरुम्, अह्दिल्लै, मऩत्ते मऩ्ऩिऩाऩ्। अच्चम् मिगुम्बडि कंस मारीसादिगळुक्कुम्, त्वेषम् वळरुम्बडि सिसुबालादिगळुक्कुम् मऩत्तिले मऩ्ऩिऩ वण्णमिऩ्ऱि मयर्वऱ मऩ्ऩिऩाऩ्। इत्तगैय अदिगारिगळिलुम् सिलरुक्कु मुऩ् विऩैप्पयऩाग तुऩ्बम् विळैत्तु विलगुवदुण्डु। अदुवुमिऩ्ऱि उयर्विऩैबये तर सङ्गल्प्पम् मेऩ्मेल् सॆय्दुगॊण्डु अदै तऩक्कागवाक्कि अदऩाल् मिक्क पुगर्बॆऱ्ऱु अदऩैयुम् ऎऩदु अऩुबवत्तिऱ्कुक् कॊण्डु वरुगिऱाऩ्। (इप्पोदु सुडर् ऎऩ्ऱु तिरु मेऩिप् पुगरैयुम् कुणङ्गळैयुम् कूऱिऩदाम्।) इऩि नित्यसूगळिऩ् अऩुबवत्तिऱ्कुम् ऎऩदु अऩुबवत्तिऱ्कुम् वासियिल्लै यॆऩ्ऩुम्बडि सॆय्गिऩ्ऱवऩागिऱाऩ्। अवर्गळो अप्पोदैक्कप्पोदु आदिक्कॊऴुन्दाय् पुदिय वस्तुवागवे अऩुबविक्किऩ्ऱऩर्। इप्पडियिरुक्क अवऩ् नाऩ् विडुम्बडि सॆय्वदिल्लै। नाऩुम् वेऱॊऩ्ऱै विट्टु ऎऩ् मुऴुवासैयुम् अवऩे ऎऩ्ऩुम्बडि विरुम्बियुळ्ळेऩ्। आगैयाल् विडक् कारणमॊऩ्ऱुमिल्लै। वळवेऴुलगिल् मुऩ् सॊऩ्ऩवण्णम् सॊल्वदऱ्कु ऒऩ्ऱुमिल्लै आऩदाल् विडेऩॆऩ्ऱबडि।  
 उयर्विऩैये। उयर्वु-उच्च्रायम्; अदऩै। ‘एष एव साधु कर्म कारयति तं, यमेभ्यो लोकेभ्य उन्निनीषति' ऎऩ्ऱदे। इङ्गे 'कर्म' ऎऩ्ऱ सॊल्लुक्किणङ्ग उयर्विऩै = उयर्न्द विऩै, नल्विऩैयॆऩप् पॊरुळ् कॊण्डालुम् कॊळ्ग। तरुमवऩै ऎऩ्ऩामे तरुम् ऎऩ्ऱदाल् इदु सुडर् ऎऩ्ऱदोडु सेरुम्। सुडर् तेजस्सु, अदु 'मम तेजोऽंशसम्भवम्' ऎऩ्ऱ विडत्तिऱ्पोल् सङ्गऱ्पमाम्। इदऩाल्, 'ददामि बुद्धियोगं तम्', 'यमेवैष वृणुते' ऎऩ्ऩप्पट्ट पल सङ्गऱ्पङ्गळैच् चॊऩ्ऩबडि। इत्तदैय सङ्गल्प्प समुदायमुडैयवऩै यॆऩ्ऱदाम्। अऩ्ऱि, तेजस् ऎऩ्ऱु तिरुमेऩिप्पुगरैक् कॊण्डाल् उयर्वैत् तन्दु उगन्दु पॆऱ्ऱ मिक्क पुगरुडैयवऩॆऩ्ऱदाम्। आदिक्कॊऴुन्दै। आदियॆऩ्ऱदाले अवर्गळुडैय सत्तै इवऩुक्कु अदीऩमॆऩ्ऱदु कॊऴुन्दॆऩ्ऱु इवऩ् सत्तै अवर्गळुक्कु अदीऩ मॆऩ्गिऱदु। नवम् नवमाग अऩुबविक्कप् पडुगिऱाऩॆऩ्ऩलुमाम्। इसैविऩै। इच्चैयिल् वेऱॊऩ्ऱु विषयमिल्लै ऎऩ्बदऱ्काग इव्वाऱु कूऱिऩदु। 'ऎऩ् सॊल्लि याऩ् विडुवेऩ्' ऎऩ्ऱदे अमैयुम्। ओ ऎऩ्बदु तऩियागलाम्। अल्लदु विडुवेऩो ऎऩ्ऱु सेर्प्पदुमाम्, ऎऩ् ऎऩ्ऱ विऩाच्चॊल् उळ्ळ विडत्तिलुम् इत्तगैय प्रयोगम् इरुप्पदागक् कॊळ्ग। 'ऎदैच् चॊल्लिविडुवेऩो अदु इल्लै' ऎऩ्ऱु सॊऩ्ऩबडि। (सॊल्लु ऎऩप् पिरित्तु 'यव्वरिल् इय्याम्' ऎऩ्ऱ इलक्कणप्पडि 'सॊल्लियाऩ्' ऎऩवुळ तॆऩ्ऱाक्कि, ऎऩ् इसैविऩैयाऩ् विडुवेऩो? ऎऩ्ऩ सॊल्लु ऎऩ्ऱु ऎदिरिलुळ्ळवरुडऩ् पेसुवदुमाम्)। इसै ऎऩ्ऱ सगरमुम् यगरत्तिऱ्कु इणङ्गुमागैयाल् ऎदुगैयिऩ्बत्तिऱ्कुक् कुऱैयिल्लै। (४)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र। मयव-अज्ञानवु, अ-नाशहॊन्दुवन्तॆ ऎमन नन्न मनस्सिनल्लि, मन्निर्नात-नित्यवासमाडुववनागियू, उय‌ विनैयॆ-(ननगॆ) ज्ञान क्ताद भिवृद्धियन्ने, तरुम – तरुववना गियू, ऒण्-अत्यन्तरम्यवाद, शुडर् कणय्य - तेजोराशियाद मूर्तियागियू, अयर्वु-विस्कृतियु, इल्-इल्लद, अमर‌ कळ् नित्यसूरिगळिगॆ, आदि - कारणभूतनाद अधिपतियागियू, ऎ इश् एनै-(तन्नन्नु आश्रयिसुवुदक्कॆ नन्न सम्मतियन्नु ताने उण्टु 
+सप्तम दशक. 
+
+77 
+माडुववनागियू, ( इरुव सर्वेश्वरनन्नु ) ऎ९ कॊल्लि – याव न्यूनतॆयन्नु (अवनल्लि) हेळि, र्या- नानु (अवन पादवन्नु आश्रयिसि अनुभवरसवन्नु तिळिद नानु, एडुवेनो - बिडुवॆनो ? (ऎन्दिगू बिडलारॆनु.)
+
+ता॥ (इष्टु सरसनाद इवनन्नु नानु ऎन्दिगू बिडलारॆनॆन्दु हेळुत्तारॆ. नन्न अज्ञानवु नाशहॊन्दुवन्तॆ नन्न मनस्सिनल्लि नित्यवा सव माडुत्तॆ, ननगॆ ज्ञानक्कागि वर्धकनागिद्दु, दिव्यतॆबोराशि यागि, नित्यसूरीश्वरनागि, ननगॆ तन्न आमुख्यवन्नु०टुमाडुवव नागिरुव सर्वेश्वरनन्नु (अवन यावविधवाद न्यूनतॆयन्नु हेळि) नानु बिडुवॆनो ? (ऎन्दिगू बिडलारॆनॆन्दु तात्पय्य.)
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) In the preceding song, the Āḻvār acknowledged the Lord’s benevolence in rooting out all his ignorance. This is exactly what he had prayed for in his supplication to the Lord in the very first song of his first work (Tiruviruttam). Having achieved his purpose, can the Āḻvār now afford to forget the Lord? No, having removed all the vestiges of ignorance in the Āḻvār, the Lord continually resides in his mind, shutting out effectively the further growth of nescience in him. And what more? He is continually heaping upon the Āḻvār torrents of wisdom (Jñāna) and love (Bhakti). A beautiful bundle of brilliance, He is also the first Lord of the ‘Nitya Sūrīs’ (Eternal Heroes). How can the Āḻvār get himself divested of One, so great and so charming, ever inducing in him a passionate desire to be very close to Him? Thus, nothing is wanting on the Lord’s side to admit of a divorce from Him. If at all one wishes to throw odium on such a loving Lord, it can only be a sin-contrived dodge, like the one in the following anecdote:
+
+\(ii\) A peasant boy who visited his father-in-law, was asked by the latter to help him to work a water-lift. The two of them started the work early in the morning and the boy who was high up on the lift, naturally felt tired when it was past mid-day. The father-in-law did not, however, have the courtesy to give the young son-in-law the much-needed relief. There upon, the latter, in sheer exasperation, spat on the back of the elder, just to provoke him. “How cool!” exclaimed the elder and went on with the work. The boy sharply jumped down, saying, “Better get hold of one who will spit on you hot!”
 </details>
 </details>

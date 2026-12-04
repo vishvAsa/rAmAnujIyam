@@ -4,6 +4,14 @@ title = "+०८ ओडुम् पुळ्ळेऱि,"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+सूरीणां स्वैर-**सेव्ये**, स्वयम् **अवतरति**, क्षुद्र-दिव्यैक-नेत्रे  
+गोपाद्यर्थं धृताद्रौ, श्रित-तनु-रसिके, वामनी-भाव-दृश्ये ।  
+सच्-चित्तानन्य-वृत्तौ, विभव-समतनौ, स्वायुधारूढ-हस्ते  
+नीचोच्च-ग्राह्य-पादे निरुपधिम् **ऋजुतां** नीर-वर्णे **जगाद** ॥ (1-8) 19
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 कौटिल्यवत्सु करण-त्रितये ऽपि जन्तुष्व्  
@@ -32,7 +40,7 @@ title = "+०८ ओडुम् पुळ्ळेऱि,"
  “इत्तिरुवाय्मॊऴिदाऩ् – सर्वेश्वरऩुडैय ऐश्वर्यत्तैच् चॊल्लुगिऱदु” ऎऩ्बारुम् उण्डु; अऩ्ऱिक्के “ईश्वरत्व लक्षणम् सॊल्लुगिऱदु” ऎऩ्बारुम् उण्डु। अऩ्ऱिक्के, “कीऴे, ‘पाडि इळैप्पिलम्’ (१।७।१०) ऎऩ्ऱार्; अप्पडिये पाडि अनुभविक्किऱार्” ऎऩ्बारुम् उण्डु, “आर्जवगुणम् सॊल्लुगिऱदु” ऎऩ्ऱु भट्टर् अरुळिच्चॆय्युम्बडि। “बद्धर्, मुक्तर्, नित्यर्” ऎऩ्ऱु सचेतनर्क्कु ऒरु त्रैविध्यम् उण्डिऱे; त्रिविधचेतनरोटुम् परिमाऱुमिडत्तिल्, अवर्गळ् तऩ् निऩैविले वरुम्बडि पण्णुगैयऩ्ऱिक्के, नीरेऱा मेडुगळिले विरगाले नीर् एऱ्ऱुवारैप्पोले तऩ्ऩै अवर्गळुक्कु ईडाग अमैत्तुप् परिमाऱुम् ऎऩ्ऩुम् अव्वऴियाले इवऩुडैय आर्जवगुणम् सॊल्लुगिऱार्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ८</summary>
 
@@ -50,12 +58,12 @@ title = "+०८ ओडुम् पुळ्ळेऱि,"
 [[P171]]
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ८</summary>
 
 श्रीशठकोप सूरि ने सातवें दशक में भगवान् की परम भोग्यता का अनुभव किया। अब इस दशक में श्रीप्रभु के आर्जव गुण का अनुभव करते हैं। आर्जव का तात्पर्य है - सीधापन । मन, वचन और कर्म में एकरूपता का होना ही आर्जव है । भगवान् श्रीवैकुण्ठनाथ होकर भी संसारिचेतनों के मध्य अवतार लेकर सुलभ बनते हैं; इससे उनके सौलभ्य एवं शीलगुण प्रस्फुटित होते हैं । साथ ही इस संश्लेष में प्रभु के मन, वचन और कार्य में एकरूपता झलकती है; यही उनका आर्जव है । यह भी भक्तों के लिए अनुभव योग्य गुण है । अतएव श्रीयामुनाचार्य स्वामी ने स्तोत्ररत्न के 'वशी वदान्यो गुणवान् ऋजुः शुचिः' इस श्लोक में 'गुणवान्' पद से शील गुण का निर्देश कर 'ऋजु:' पद से भगवान् के आर्जव गुण का पृथक् उल्लेख किया है । इस गुण का चिन्तन कर भक्तजन, भगवान् की वाणी और कार्य में पूर्ण विश्वास कर सकते हैं ।
 
-</details>
 </details>
 
 <details><summary>Rangaswami - ईडु (en - प्रवेशम्)</summary>
@@ -91,5 +99,12 @@ Some of the Śrīvaiṣṇava scholars describe that, this decade glorifies the 
 
 [^1_8_5]: Śrī Parāśara Bhaṭṭar, by considering the lines like, nīrpurai vaṇṇaṉ ‘the ocean-hued Lord’ (TVM 1.8:11), confirms that, this decade glorifies the Lord’s ārjavaguṇa only.
 </details>
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+In this decad, the Āḻvār brings to the fore the Lord’s quality of ‘Uprightness’ (*ārjava* or *rujuḥ*), His transparence in word, deed and thought, free from sophistry, duplicity, mental reservation, mischievous distortion etc. The Lord would not mean one thing, say another and do a third thing. When Sūrpaṇakhā saw Śrī Rāma at Pañcavaṭi and interrogated Him about His personal history, there would have been nothing wrong if He had tactfully withheld the truth from the demoness. But it was not in His grain to do so and hence He gave out the actual fact with remarkable sincerity.
+
+Tirukkurukaippirāṉ Piḷḷāṉ, the earliest glossator on ‘Tiruvāymoḻi,’ holds that this decad highlights the Lord’s wealth (*Aiśvarya*). The other commentators, Periyavāccāṉ Piḷḷai and Vaṭakku Tiruvīti Piḷḷai, however, prefer to bring into focus the Lord’s ‘*ārjava*’ in this decad, as stated at the outset.
 </details>
 </details>

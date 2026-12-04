@@ -34,6 +34,17 @@ they will reach moksha:
 
 बॆळगुव आकाश, अग्नि, वायु, जल, भूमि – इवुगळल्लि श्रेष्ठवाद शब्द, सामर्थ्य, बल, तम्पु, शान्ति सहनॆगळागि इरुव ’पर’ वस्तुविन \(परमपुरुषन\) तिरुवडिगळन्नु कुरितु तिरुक्कूरुहूर् शठगोपन मातुगळु ऒप्पुवन्तॆ समनागिरुव ताळबद्धवाद \(लयबद्धवाद\) साविरपाशुरगळल्लि ई हत्तु पाशुरगळू कूड बिडुगडॆ माडतक्कवे.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+सूक्ष्माकाशतलानल|निलजलावन्यात्मकास्तद्गुणा- इश्लाघ्याश्शब्दसुतापशक्तिधरताशैत्यानि चाधारता । एवं सर्वविधात्मकस्य परमस्यास्यैव पादाम्बुजे साहसे दशकं शठारिरचिते चैतत्स्वभक्तयाऽर्पितम् ॥  
+- (0) -
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+The foregoing ten stanzas, out of the thousand, rich alike in sound and substance (matter and manner of expression), sung by Caṭakōpaṉ of Kurukūr, in adoration of the Glorious Feet of the Supreme Lord, the great Contriver and Controller of the five elements, the spatial ether, air, fire, water and earth, with their respective basic qualities of sound, force, heat, chillness and endurance, shall lead (the chanters on) to ‘Mōkṣa’ (final emancipation from the bondage of ‘Saṃsāra’, the terrific cycle of birth and death).
+</details>
 </details>
 
 <details><summary>मूलम् - DP_२८०१ - ११</summary>
@@ -205,7 +216,7 @@ they will reach moksha:
 **आऴ्वार् ऎम्बॆरुमाऩार् जीयर् तिरुवडिगळे शरणम्**
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
 
@@ -220,14 +231,6 @@ they will reach moksha:
 [[P45]]
 
 [[P46]] वत् अज्ञान-निवृत्तिमत्य् आनन्दं प्राप्तस्योपरितनं सर्वं भासते। वाचः क्रमवर्तित्वात् क्रमेणोच्यते; अतः सहस्रम् अनभिधाय स्थातुमशक्यस्वभावतया सहस्र इत्याह। एतद्-दशकं मुक्तम् — एतद्-दशकं परस्य चरणयोस् समर्पितम्। यद्वा 'एतत्-क्षेत्रं सर्वं व्रीहिर्' इत्युक्तौ व्रीहि फलयतीति ज्ञायते; तथा, एतद्-दशकं मुक्तम् — अत्र धात्व्-अर्थ-मात्रस्य विवक्षायां मुक्तं मोक्ष इति मोक्षप्रदम् इत्य् उच्यते। भगवत्प्रसादेन स्वस्य परत्वज्ञानोत्पत्तिप्रकारं, तस्य ज्ञानस्य फलं मोक्ष इति च, अत्र प्रबन्धे येन केनापि प्रकारेणान्वितानां फलम् एव फलम् इति चोक्त्वा न्यगमयत् ॥ ११ ॥
-
-</details>
-
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
-
-भावार्थ — इस दशक के अनुसन्धान करने वालों के लिये फल के रूप में स्वयं द्वारा प्राप्त फल का वर्णन, श्रीसूरि इस गाथा में कर रहे हैं ।
-
-+ सूक्ष्म आकाश, अग्नि, वायु, जल और पृथिवी रूपी पंचमहाभूत तथा इनके गुण क्रमशः श्रेष्ठ शब्द, दाहशक्ति, बल, शीतलता और क्षमा रूप होकर, अर्थात् इन सबके नियामक, उभय- विभूति नायक भगवान् नारायण के चरणारविन्द में समर्पित, शब्दपूर्ति और अर्थपूर्ति से युक्त, श्री- कुरुकापुरी निवासी श्रीशठकोप सूरि द्वारा विज्ञापित सहस्रगीति के अन्तगत यह दशक, अनुभव कर्ताओं को मोक्ष प्रदान करने वाला है ॥ ११ ॥
 
 </details>
 
@@ -296,6 +299,14 @@ they will reach moksha:
 [ प्रथम गाथा ]
 
 </details>
+</details>
+
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+
+भावार्थ — इस दशक के अनुसन्धान करने वालों के लिये फल के रूप में स्वयं द्वारा प्राप्त फल का वर्णन, श्रीसूरि इस गाथा में कर रहे हैं ।
+
++ सूक्ष्म आकाश, अग्नि, वायु, जल और पृथिवी रूपी पंचमहाभूत तथा इनके गुण क्रमशः श्रेष्ठ शब्द, दाहशक्ति, बल, शीतलता और क्षमा रूप होकर, अर्थात् इन सबके नियामक, उभय- विभूति नायक भगवान् नारायण के चरणारविन्द में समर्पित, शब्दपूर्ति और अर्थपूर्ति से युक्त, श्री- कुरुकापुरी निवासी श्रीशठकोप सूरि द्वारा विज्ञापित सहस्रगीति के अन्तगत यह दशक, अनुभव कर्ताओं को मोक्ष प्रदान करने वाला है ॥ ११ ॥
+
 </details>
 
 <details><summary>Rangaswami - ईडु (en)</summary>
@@ -436,5 +447,39 @@ As such, by realizing the greatness of Nammāḻvār’s utterances, the Saint M
 (१) उयर्वऱवुरै मुऱ्ऱिऱ्ऱु।  
 आऴ्वार् तिरुवडिगळे सरणम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र॥ करविशुवु - सूक्ष्मवागि नीलवाद आकाशवु, ऎं-अग्नि, वळि-वायु, नीर-जल, निलम्-भूमि (इवुगळु), इवैमि-इवुगळ न्नाश्रयिसिरुव (गुणगळाद), वरनविल्-श्रेष्ठवाद शब्दवु, आल्- दाहकत्ववु, वरि-बलवु, अळि-शैत्यवु, प्रॊ-धारकत्ववु (इवुगळॆल्ला), आय नि-ताने आगि निन्तिरुव पर्र-सर्वेश्वरन, अडिमेल्-पादार विन्दवन्नु कुरितु, कुरुकू‌ शडकोर्स-कुरुकापुरियल्लि अवतरिसि शठराद बाह्य कुदृष्टिगळन्नु जयिसिरुव शतारियॆम्ब नम्माळ्वार, शूल्- श्रीसूक्तियाद, निर -शब्दार्थ गान स्वर ताळादिगळु सङ्गत वागि पूर्णवागि सेरिरुव, आरत्तु-सहस्रपद्यात्मकवाद प्रबद्धदल्लि, इ पत्तु-(पर प्रतिपादकवाद) ई दशकवु, विडे (भगव तादारविन्ददल्लि) समर्पिसल्पट्टिदॆ. (मोक्षफलप्रदवागिदॆयॆन्दू तात्पर )
+
+ता!! (ई पद्यदल्लि ई दशकवु नोपुद्रदवॆन्दु दशकद फलवु सूचिसल्पट्टिदॆ. पञ्चभूतगळू, अवुगळ गुणगळू ताने ऎम्बन्तॆ प्रकारियागि निन्तिरुव सर्वेश्वरन पादारविन्द स्तुतिरूपवागि श्रीशठारि मुनिवरिन्द विरचितवागिरुव सहस्र पद्यात्मक प्रबभदल्लि भक्तियिन्द अर्पितवाद ई दशकवु फलप्रदवॆन्दु तात्पय्य, 
+3 
+18 
+प्रथम शतक. 
+(दविडोपनिषत्सङ्गति) 
+(श्री नादिकेसरि अकियमणवाळजियरिन्द एरचितवादुदु.) 
+तादिमेतु शतके दशक तवाद्य सरगु णाकृति निभूति समेतारन । अध्यक्षर्यपरमसुग्रतयात्सदा स्मयोचितमनाद भून ॥ 
+विडोपनिषत्तात्ररत्नावळि. 
+(श्री वेदान देशिकरिन्द विरचितवादुदु) सिद्यष्टुणक्कादमितरसतयानन्नलीलास्पद- 
+फ्ल्याया शेषसातिय नभदा वैभवा, रूख्यात् । तक्षब्रह्मात्म भावात्सव'वनगळे स्पर्वत 
+पूर्ते 
+र्प योगी परं तत्पदकमलनतान शावात्म चित्रव ! 
+ई प्रथमदशकद सारांश. 
+ई प्रथमशतकद प्रथमदशकदल्लि श्रीशारमुनिवरनु सश्वरन कल्याणगुणगळन्नू परादि विभूतिद्द यादि माहात्मवन्नू वर्णिसि अवन चरणारविनयुगळदल्लि तम्म मनस्सन्नु नित्य सक्तनागिरुवन्तॆ प्रेरिसिरुत्तारॆ,
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) This sets the pattern of the entire work, the last stanza of each decad indicating the benefits accruing to one who chants the songs in the decad and/or learns the meanings thereof. One might wonder how the Saint could refer to the size of the work, as comprising, thousand stanzas right at the start. Well, there are two ways of looking at it, namely,
+
+> (*a*) as one whose knowledge was fully inspired by God, he knew that
+> he would reel off a thousand stanzas; and
+>
+> (*b*) the poet could not sustain himself except by singing a thousand
+> songs in adoration of the Lord, and thus it was a matter already
+> contemplated by him, a resolution, as it were, to sing as many songs.
+
+\(ii\) Summing up, in this stanza, the decad as a whole, the Saint has made it abundantly clear that our salvation lies in seeking refuge at the Lord’s Feet, the path of loving surrender to God being the central theme of the whole work, otherwise known as ‘*Dīrgha Śaraṇāgati*’. Actually, the first decad is the epitome of the entire hymnal, even as the first three stanzas of this, decad sum up the topic of the whole decad while the-first stanza is the quintessence of the first three stanzas and the opening Jine of the first stanza, the; brilliant summary thereof.
 </details>
 </details>

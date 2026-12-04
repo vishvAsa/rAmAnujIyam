@@ -29,6 +29,19 @@ they will have the grace of the lord.
 
 अत्यन्त महिमॆयुळ्ळ लक्ष्मीपतिय कृपॆयन्नु, पुष्पवन्नु तलॆयल्लि धरिसुवन्तॆ, शिरसावहिसि कॊण्डु अनुभविसुव आऴ्वाररिन्द हेळल्पट्ट पद्यगळाद साविरपद्यगळल्लि ई हत्तुपद्यगळन्नु आगाग हेळुव शक्तियुळ्ळवरिगॆ आ स्वामिय कृपॆय लाभम निश्चयवागियू सिगुमदु. ऎम्बुदु ई हत्तु पद्यगळ फलश्रुति. \-०००-
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+श्रीपतेः करुणापात्रं शठारिरवदन्मुनिः । साहले दशकं चेदं भक्तानां फलमुत्तमम् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+These songs ten, out of the thousand of Caṭakōpaṉ,  
+Who basks in the grand sun-shine  
+Of the grace galore of the Lord Supreme,  
+Will put the chanters on a par with him.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८३७ - ११</summary>
@@ -61,7 +74,7 @@ they will have the grace of the lord.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
 
@@ -72,14 +85,6 @@ they will have the grace of the lord.
 <details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११</summary>
 
 महत इत्य् आदि - सर्वेश्वर-कृपा-पात्रीभवन-स्वभावस्य सूरेः । अयम् अर्थः - 'सहनयोग्यान् समीचीन-प्रकारान् प्रदर्शयन् स्वामी' (स॰ ४.५.५) इति स्व-गुण-चेष्टितानि जीर्णे जीर्णे ऽनुभावयतः स्वभावम् अनुसन्धाय विस्मितो ऽभवत् पूर्वम्; इदानीं तेन दत्तां कृपां सर्वां भुक्त्वा जरयितुं समर्थो जातः । एतद्-दशकं दासानां कृपा-लाभ एव -- इदं दशकं स्वयम् एव इदम् अभ्यस्तवतां, 'महतः कृपां धारण-स्वभावस्ये'त्य् अनेन लब्धम् एव फलं कुर्यात् । दासानाम् - अभ्यस्तवताम् । कृपा-लाभः - प्रसाद-लाभः । ईश्वरेण दत्तं साधर्म्यं सूरिर् दातुं न शक्नोतीति नास्ति किल ॥ ११ ॥
-
-</details>
-
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
-
-भावार्थ — उपसंहार में यह बता रहे हैं कि यह दशक, अपना अभ्यास करने वाले को सूरि के समान भगवत्कृपा का पात्र बना देगा ।
-
-+ सर्वेश्वर की कृपा का पात्र होने के स्वभाव वाले श्रीशठकोप सूरि की सहस्रगीति के अन्तर्गत यह दशक, अपना अभ्यास करने वाले भक्तों के लिये कृपा का प्रसाद ही है, अर्थात् भगवत्कृपा का लाभ कराने वाला है ॥ ११ ॥
 
 </details>
 
@@ -97,6 +102,14 @@ they will have the grace of the lord.
 ।। १०८॥
 
 </details>
+</details>
+
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+
+भावार्थ — उपसंहार में यह बता रहे हैं कि यह दशक, अपना अभ्यास करने वाले को सूरि के समान भगवत्कृपा का पात्र बना देगा ।
+
++ सर्वेश्वर की कृपा का पात्र होने के स्वभाव वाले श्रीशठकोप सूरि की सहस्रगीति के अन्तर्गत यह दशक, अपना अभ्यास करने वाले भक्तों के लिये कृपा का प्रसाद ही है, अर्थात् भगवत्कृपा का लाभ कराने वाला है ॥ ११ ॥
+
 </details>
 </details>
 
@@ -132,5 +145,27 @@ they will have the grace of the lord.
 पिरबन्दरक्षैयिल् १० - ५ कण्णऩ् कऴलिणैयुरै मुऱ्ऱिऱ्ऱु।  
 आऴ्वार् तिरुवडिगळे सरणम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+ता॥ सर्वॆश्वरन कृपॆयन्नु शिरसावहिसुव श्री शठारिमुनियु रचिसिद सहस्र पद्यावळियल्लि ई दशकवु भगवन्नन भक्तरिगॆ अनुग्रहद फलवागिरुवुदु, 
+(1-ev-2011)- 
+कृष्णस्य पादगळं प्रतिभावनीयं जिज्ञासितं जगति भक्ति समुत्तु कानाम् । प्रात्वरातिशयर्वा मितसूक्तिजालै- र्भक्तश्चरमसि स मतो जगाद । 
+षष्ठ दशक, 
+( द्र- उ-ता-र ॥ - 
+557 
+नाल्कां सर्तनेन स्वपरिबृढतया भावनातो७नुवेलं संस्कृत्या पुष्पदानाध्ययननिवचनैः स्तोत्र कृतादि कृत्यः । धर्वणर्ाश्रमोक्कॆ र्बहुविधभजनप्रक्रियो दीर्घबन्नु श्रीमान्नारायणश्वेत्य कथयदखिलदानिडब्रह्मदर्शि ॥ 
+(ई पञ्चमदशकद सारांश) 
+ई ऐदनॆय दशकदल्लि-श्री शठारिमुनिवररु भक्तियोगनिष्ठॆय प्रकारवन्नु निरूपिसलारम्भिसि, नारायणनामवे स्मरणीय वॆन्तलू, नारायणने अवतरिसि कृष्णनागि दुष्टगजवन्नु कॊन्द नॆन्तलू, अवने सकललोक सृष्टि स्थितिलयादिगळन्नु माडुत्तिदा नॆन्तलू, शेषशायियाद अवनन्ने भक्तियिन्द आराधिसबेकॆन्तलू अवन नामगानवन्ने माडबेकॆन्तलू, अवने वेङ्कटाद्रिनाथ नॆन्तलू, अवन नामस्मरणवुळ्ळ भक्तरिगॆ याव पापवू सम्भविसलार दॆन्तलू, अवन भक्तरिगॆ संसारबन विमोचनवागुवुदॆन्तलू वर्णिसि, ई दशक पठनदिन्द अनुग्रहफलप्राप्तियॆन्दु प्रतिपादिसि इरुत्तारॆ.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The Āḻvār ends up this decad by stating that the chanters of these ten songs will be blest, like him, with the Lord’s spontaneous grace, in super-abundance.
+
+\(ii\) Rāmāyaṇa, the great Ithihāsa, took birth in the grace of the four-headed Brahmā who is anything but steady, while ‘Viṣṇu Purāṇa’, the ‘Purāṇa-Rātna is the outcome of the benedictive grace of ‘Puḷasthya [Pulastya] one of the four disciples of Śiva of tāmasik temperament and habits. On the other hand, Tiruvāymoḻi flowed from the loving grace of Lord Mahā Viṣṇu, the Puruṣottama of unalloyed purity. Herein lies the overwhelming superiority of Tiruvāymoḻi over Rāmāyaṇa, the epic of top-ranking excellence and Viṣṇupurāṇa which occupies the pride of place among the Purāṇas.
+
+\(iii\) The Āḻvār could himself declare that he was the recipient of the Lord’s grace galore, because he was quite conscious of its great impact on him.
 </details>
 </details>

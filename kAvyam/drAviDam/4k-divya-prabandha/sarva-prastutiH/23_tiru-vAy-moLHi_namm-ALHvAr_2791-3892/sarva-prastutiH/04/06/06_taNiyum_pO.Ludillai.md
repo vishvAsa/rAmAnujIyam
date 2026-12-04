@@ -34,6 +34,22 @@ nothing else will help her:”
 
 \(यातनॆ\) तीरितु ऎम्ब कालवे इल्ल. नीवु हुच्चुहुच्चागि कुणियदिरि, तायन्दिरे. आशॆयु नाशवायितु ऎम्बुदिल्ल. अदक्कॆ बदलागि \(अदु\) वृद्धिहॊन्दुवुदु. नीलमणिगिन्तलू सुन्दरवाद बण्णद आश्चर्यकारिय भक्तर पादधूळियन्नु तॆगॆदुकॊण्डु लेपिसुव प्रयत्नक्किन्तलू ई हॆण्णुमगळिगॆ बेरॆ इल्ल कण्डिरा? 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+गोवर्धनोद्धरणकृत्स्वयमेव चाहं सप्तर्षभानपि विनाश्य जगत्मसिद्धा । क्षेत्रेषु वत्सनिवहानपि घासयन्ती सर्वानहं पशुगणानपि तानरक्षम् ॥ गोपालबालनिवहाधिपतां गताऽहं त्वित्येव वक्ति तनया मम सम्प्रविष्टा ।१२०  
+सहस्रगाधारत्नावली ।  
+देवेश्वरेण खलु तेन कथं वदेयं शीलन्तु वोऽद्य ललिताङ्गय इहोत्पलाक्ष्याः
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Ye, mothers, pity it is, in wrong methods you persist,  
+It does only aggravate the malady; I insist  
+That you on this young lady smear the dust  
+Off the feet of devotees of the Lord Who excels  
+The blue gem rare; no other remedy can work so well.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३१८३ - ०६</summary>
@@ -100,7 +116,7 @@ nothing else will help her:”
 ‘पॊडिबड’त् तीरुम्। (मऱ्ऱ इत्यादि) – इदल्लदु परिहारमिल्लादबडियाऩ वैलक्षण्यत्तैयुडैय इवळुक्कु इत्तैये परिहारमागप् पारुङ्गोळ्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
 
@@ -116,6 +132,7 @@ nothing else will help her:”
 [^6_6_2]: नामोच्चारणेन ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
 
@@ -123,7 +140,6 @@ nothing else will help her:”
 
 + हे माताओं ! आप लोग, बीच में विराम लिये बिना निरन्तर, देवाविष्ट हो नृत्य कर रहीं हो, अर्थात् साधनान्तर का अनुष्ठान आरम्भ कर रही हो। इस से इस की व्याधि हट नहीं रही है; किन्तु बढ़ती जा रही है। अतः नीलमणि के समान सुन्दर वर्ण वाले, आश्चर्य गुण व चेष्टा युक्त भगवान् के भक्तों की चरणधूली लेकर उस का प्रक्षेप करने के प्रयत्नमात्र से, दिव्य स्वभाव वाली इस कुमारी का रोग मिट जायेगा, इसके समान अन्य कोई परिहार नहीं है ॥ ६ ॥
 
-</details>
 </details>
 </details>
 
@@ -164,5 +180,26 @@ nothing else will help her:”
 ऒरु जीवऩुक्कु ऒरु जीवऩ् तञ्जमल्लऩ्। इव्वणङ्गुक्कु अव्वणङ्गुगळ् मेलाऩवैयल्ल। इप्पडियिरुक्क ओयामल् नीङ्गळ् नडत्तुम् अवऱ्ऱैप् पऱ्ऱिऩ आट्टम् इवऩुक्कुप् पोल् उङ्गळुक्कुम् आयासम् विळैविप्पदेयाम्; नऩ्मैयिल्लै। मणिवण्णऩिऩ् तिरुमेऩि अऴगिलुम् मऱ्ऱुम् कुणङ्गळिलुम् सॆयल्गळिलुम् ईडुबट्टिरुक्कुम् महात्माक्कळिऩ् तिरुवडि तूळैक् कॊणर्न्दु सात्तिऩाल् उडऩे तॆळिवु पॆऱुवाळ्। पिणियुम् पोम्, सुगमुम् सित्तिक्कुम्। तूळैक् कॊणर्न्दुवरवुम् वेण्डा। इव्वाट्टत्तै विट्टु अदऱ्कु मुयऩ्ऱाल्गूड वाट्टमॆल्लाम् पोगुमे। आबिमुक्यम् मट्टुमे महालाबत्तै विळैक्कुम्। आगैयाल् नीङ्गळ् इत्तॊऴिल्गळै ऎल्लाम् विट्टु अवऩ् तिरुनामम् सॊल्लुम् श्रमत्तैयुम् कॊळ्ळामल् महाऩ्गळिऩ् तिरुवडित् तूळुक्कु मुयऱ्च्चियै मात्तिरम् कॊळ्ळुङ्गळ् ऎऩ्ऱबडि।  
 तणियुम् पॊऴुदिल्लै इत्यादिक्कु नीङ्गळ् आट्टत्तिऩिऩ्ऱु ओय्वदिल्लै आडिक्कॊण्डे इरुक्किऱीर्गळ् ऎऩ्ऱ पॊरुळ् नञ्जीयर् मुदलाऩोरिऩ् उरैगळिलाम्। उरैयिल् पॊऴुदिल्लै ऎऩ्ऱविडत्तिल्, 'पॊऴुदिऩ्ऱि' ऎऩ्ऱे पाडम् कॊण्डदु काण्गिऱदु। उच्चिवेळैयिल्गूड विडामल् आडुगिऱीर्गळे ऎऩ्ऱबडि। पॆरुगुमिदु ऎऩ्बदऱ्कु पॆरुगुगै ऎऩ्ऱे पॊरुळ् आगरत्तिल् स्पष्टम्। उरैयिल् - 'इदु - इदु कारणमाग पिणियुम् पॆरुगुमल्लाल् - पॆरुगुगिऩ्ऱ तॊऴिय' ऎऩ्ऱु उरैयुळदु। अणङ्गाट्टमे नोयिऩ् वळर्च्चिक्कुक् कारणमॆऩ्ऱु स्पष्टमाक्क इव्वाऱु उरैत्तऩर् पोलुम्। मुयलिऩ्। मुयल् ऎऩ्बदऱ्कु मुयऱ्सि ऎऩ्ऱ पॊरुळिल्लै। विऩै इदु। मुयलिऩ् - मुयऩ्ऱाल्। मुयलुगै - प्रयत्ऩम् सॆय्गै। सङ्गल्प्पिक्कै। नल्लदैच् चॆय्याविट्टालुम् सॆय्य वेण्डुमॆऩ्ऱु निऩैत्तालुम् पोदुम्। तीयदैच् चॆय्यामलिरुक्क वेण्डुमॆऩ्ऱु निऩैप्पदु मात्तिरम् पोदादु। सॆय्यामलुम् इरुक्कवेण्डुम्। आगैयाल् नीङ्गळ् इन्द अणङ्गाट्टत्तै निऱुत्तवेण्डुम्। तमरडिप् पॊडियिड मुयऩ्ऱालुम् पोदुम्। आडुवदु नोयिऩ् वळर्च्चिक्कुक् कारणमाऩबडियाल् विट्टेयाग वेण्डुम्। नऩ्मुयऱ्सियुम् नोयिऩ् परिहारत्तिऱ्कुक् कारणमागुम्। इदऩै विळक्क, 'आनुकूल्यस्य सङ्कल्पः प्रातिकूल्यस्य वर्जनम्' ऎऩ्गिऱ प्रबत्ति विषयमाऩ श्लोगम् इ-पडियिलुम् ईट्टिलुम् उदाहरिक्कप् पॆऱ्ऱदु। नल्ल विषयत्तिल् सङ्गल्प्पत्तैच् चॊल्लुम् इन्द वसऩम् प्रदिगूल विषयत्तिल् तविरुगैयैये सॊल्लुगिऱदु, सङ्गल्प्पत्तैयल्ल ऎऩ्गिऱ करुत्तिऩाल्। मुयऱ्सि ऎऩ्बदु उण्मैयायिरुप्पिऩ् अदु मेऩ्मेल् सॆयल्गळै नडत्तिवरुम्। नडत्तुम् विदत्तै अऱिविप्पदु मेऱ्पासुरङ्गळ्। (६)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र अन्नै मार् - जननियरे !, तणियुम् पॊदिनि - शान वागुव वेळॆये इल्लदॆ, नीर्-नीवु, अणप्पाडुदिर्-भूताविष्टरन्तॆ आडुत्तीरि. इदु इदु, पिणियु म्-इवळ नोवु, पॆरुकुम् अल्लाल् हॆच्चुवन्तॆ माडुत्तिदॆयल्लदॆ, ऒङ्किन दिक्षॆ - शास्त्रवागुवुदिल्ल. (आदुदरिन्द) मर्णि-नीलरत्नक्किन्त, अणि-अति विलक्षणवाद, निम् 
+
+चतुर्थ शतक. 
+431 
+वर्णवुळ्ळ, मार्य - आश्चर चेष्टितनाद कृष्णन, तमर् - भक्तर, आडिनीत-पादधूळियन्नु, कॊण्णु अणिय-तन्दु इवळिगॆ प्रयोगिसलु, मुयलिल्- प्रयत्न पट्टरॆ, इ अणु क्कु-ई दिव्यस्वभाववुळ्ळ कण्णिगॆ, म-(इदक्कॆ समानवाद) बेरॊन्दु परिहारवु, इल्लि कण्णीर् इल्लवष्टॆ !
+
+ता॥ (बेरॆ यावचिकित्सॆयू बेड; भागवतर पादधूळिये इवळ व्याधिगॆ परिहारवॆन्दु हेळुत्ताळॆ. जननियरे! नीवु भूता विष्टरन्तॆ माडुवुदॆल्ला इवळ रोगवन्नु हॆच्चिसुत्तिदॆये हॊरतु कम्मि माडुवुदिल्ल. आदुदरिन्द नीलमणिवर्णनाद श्रीकृष्णन भक्तर पादधूळियं तन्दु इवळिगॆ प्रयोगिसिदरॆ इदे परमषदवु. इदक्कॆ समानवादुदु बेरॆ यावुदू इल्लवष्टॆ !. 
+न
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The elders pay no heed to the advice of the mate and persist in propitiating the inferior deity, which only aggravates the malady of the Nāyakī. An exasperated mate now asks them to stop their activities forthwith and smear the Nāyakī with the dust from the feet of Śrī Vaiṣṇavas. When the women plead that it is beyond them to collect the dust in question, the mate advises them to think of it, at least, as even the mere thought of doing so will cure the Nāyakī. Resolving to do the right thing and giving up the wrong things are two of the six pre-conditions for ‘Prapatti’ or loving surrender to the Lord’s grace, as laid down in ‘Śrī Pāñcarātra’. Whereas even the mere resolve to do what is right is enough, the evil or wrong things have to be necessarily given up. And so, the elderly women are asked to give up their unwholesome activities and just contemplate the right step, namely, smearing Parāṅkuśa Nāyakī with the dust off the devotees’ feet.
+
+\(ii\) Here is an anecdote to prove the efficacy of the dust from the holy feet of devotees, by way of removing the contamination from inferior deities. Two devout followers of Śrī Rāmānuja accompanied Akaḻaṅka nāṭṭāḷvāṉ, a prince, while going to some place. On the way, the Prince pointed to a jain temple with images of lion in front, and jokingly asked his followers to prostrate, saying that it was their favourite Viṣṇu temple. It was dark and they couldn’t clearly make out which temple it was but they took the Prince at his word and reverently prostrated in front of the temple. When, however, a little later, they came to know that it was a jain temple, the shock was too great for them and they fainted. It was only when Piḷḷai-uraṅkāvilli Tācar, a very intimate disciple of Śrī Rāmānuja, arrived on the spot and smeared them with the dust from his feet, that they recovered their consciousness and got up. (The greatness of Tācar has already been alluded to, in the notes under IV-6-2).
+
+\(iii\) Once, when Nañcīyar and his disciples were assembled in an enclosure, near the holy pavilion inside the temple of Lord Raṅganātha, this very theme of smearing the dust of holy men on the God-sick came up for discussion. One of the disciples wished to be enlightened as to how the foot-dust of the holy men is prescribed as the cure for a malady induced by the Lord Himself, instead of the very cause (the Lord) being also looked upon as the cure for the God-afflicted. The illustrious Preceptor elucidated that there are two distinct stages, namely, initial recovery through first-aid and then the Sovereign remedy. If buttermilk, the antidote for fits is not ready at hand, ginger-powder is applied to the patient’s nostrils, as a preliminary measure. The sprinkling of the dust of the holy men corresponds to the application of ginger-powder to the patient’s nostrils and when the patient recovers his breath somewhat, then the butter milk, the sovereign remedy, the beatific vision of Lord Kṛṣṇa (the Divine Charioteer, longed for, vide IV-6-1) will be administered.
 </details>
 </details>

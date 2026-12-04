@@ -4,6 +4,14 @@ title = "+०८ अरुक्कुम्विनैयायिन आग�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+वल्लीमध्यत्वयोगाज् जगति सुविधित श्रीवचोवाच्यभावाद्  
+भूम्याद्यैश्वर्ययोगाद् अवतरणदशासाहचर्यात् स्वभर्तुः ।  
+सन्धातृत्वात् सुबोधप्रददुरितहरत्वात् समासन्नभावाद्  
+लक्ष्म्याः कान्तं शठारिः प्रथयति च सुमज्जानिभावेन नाथम् ॥ (9-8) 110
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 ईशे समाजिगमिषत्य् अपि दूतवाक्यैस्  
@@ -14,7 +22,7 @@ title = "+०८ अरुक्कुम्विनैयायिन आग�
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००, प्रवेशम्)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ८</summary>
 
@@ -23,6 +31,7 @@ title = "+०८ अरुक्कुम्विनैयायिन आग�
 [^8_0_1]: * सदृष्टान्तं संग्रह-सङ्गतिर् उच्यते - मारुतिर् इत्यादिना । × श्रीयामुनाचार्यः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ८</summary>
 
@@ -30,5 +39,9 @@ title = "+०८ अरुक्कुम्विनैयायिन आग�
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+In the last decad, the Saint despatched several messengers to the Lord at Tirumūḻikkaḷam and yet, he could hardly contain the effervescence of God-love in him. He could not patiently await the return of the emissaries from the Lord and so, he tried to sustain himself by meeting the Lord enshrined in Tirunāvāy (another pilgrim centre in Kerala State, the number of such pilgrim centres in that State adding up to thirteen.) But, in his present state of desolation and debility, he could not make the trip to that pilgrim centre. The next best he could do was, therefore, to meditate on the Lord at Tirunāvāy, right from where he was. This is precisely what he does, in this decad. As Nampiḷḷai puts it, the Āḻvār was now in the same mental state as Sītā was, during the period intervening Hanumān’s visit to her in Aśokavana and her eventual restoration to Lord Rāma.
 </details>
 </details>

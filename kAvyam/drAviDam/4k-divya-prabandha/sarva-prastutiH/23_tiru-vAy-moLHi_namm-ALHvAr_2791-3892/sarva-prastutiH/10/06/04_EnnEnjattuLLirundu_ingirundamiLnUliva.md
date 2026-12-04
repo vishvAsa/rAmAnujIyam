@@ -33,6 +33,21 @@ truly gives his grace to us.
 
 "नानो अनेक अवगुणगळिन्द मनस्सिनिन्दलू, अशुद्धनादवनु. हीगिरुव नन्नन्नू प्रीति सि, नन्नॊळगॆ हॊक्कु अदरल्लि नॆलॆयागि नि०तवनु. ई तमिळुशास्त्र ग्रन्थवाद (तिरुवाय् मॊऴि यन्नु) नन्नन्नु ऒन्दु उपकरणवागिट्टुकॊण्डु ईलोकदल्ले तानेरचिसिदनु. हिन्दॆ, द्वेषदिन्द लू, गर्वदिन्दलू, कठिणवाद मनस्सुळ्ळ हिरण्यकशिपुविन ऎदॆयन्नु बगॆदवनू, महाभारत युद्ध दल्लि राजरॆल्ल भयपट्टु ओडुवन्तॆ, पाण्डवरिगॆ सहायमाडि, तानु ऎत्तुमदिल्लवॆन्दु हेळिद्द सुद र्शन चक्रवन्नुऎत्ति शत्रुगळन्नु हॆदरिसि, पाण्डवरन्नु रक्षिसिदनु, ईग ऎल्लरू, ऎल्ला कालदल्लू तन्नन्नु काणुवन्तॆयू, आपत्कालदल्लि नमगॆल्ला सहायमाडुवन्तॆ, तिरुवायिपाडियल्लि नॆलॆसि द्दानॆ. भगवद्विषयदल्लि चॆन्नागि शास्त्राभ्यासमाडिद नन्न ऒळ्ळॆय मनस्से \! नन्न विषयदल्लि इष्टॊन्दु प्रीतियिरुव सर्वेश्वरनु नमगॆ वैकुण्ठवन्नु कूडदिरुवने? (नन्नन्नु केवल ऒन्दु उपकरणवागिट्टुकॊण्डु, तिरुवाय्मॊऴियॆम्ब ग्रन्थवन्नु रचिसिदवनू अवने) आगिद्दानॆ. इद क्किन्तदॊड्डउपकारबेके?"ऎन्नुत्तारॆआऴ्वाररु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+हे सच्चित ! खलं हिरण्यकशिपुं भित्वा च वक्षस्स्थले श्रीवाट्टार्-प्रभुरेष भाति समरे तान् पाण्डवान् भारते । धृत्वा रक्षितुमायुधं च परमस्स्वामी स्थितो मे हृदि प्राकाश्यं द्रविडागमस्य रचयन् दिव्यं कृपावान्मयि ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Note, Ye, my sweet mind, the Lord, in Tiruvāṭṭāṟu enshrined,  
+Tore into twain Iraṇyaṉ’s heart of steel and, in the war  
+Of Mahābhārata, took up arms for Pāṇṭavas’ sake, a terror  
+He was unto the kings ranged opposite; firmly fixed in my mind,  
+These fine songs were by Him sung and heaps He on me evermore  
+Favours fresh, indeed an act of grace galore!
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८४१ - ०४</summary>
@@ -58,7 +73,7 @@ truly gives his grace to us.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
 
@@ -90,6 +105,7 @@ truly gives his grace to us.
 [^6.4.10]: स्वामिनम् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
 
@@ -97,7 +113,6 @@ truly gives his grace to us.
 
 + हे श्रेष्ठ मन ! कठोर हृदय वाले हिरण्यकशिपु के वक्ष को भेदन करने वाले, तिरुवाट्टार क्षेत्र के स्वामी ने राजाओं को भयभीत करने वाले महाभारत युद्ध में पाण्डवों के निमित्त आयुध उठाया था, वे इस हृदय के भीतर विराजमान होकर इस विशाल द्राविडप्रबन्ध (सहस्रगीति) का गान करके हमारे स्वामी आगे भी हम पर स्वयं कृपा करेंगे । यह निश्चित है ॥ ४ ॥
 
-</details>
 </details>
 </details>
 
@@ -139,5 +154,26 @@ truly gives his grace to us.
 नमक्कु ताऩ् सॆय्वाऩ्।-नमक्कुत् ताऩे सॆय्वदु तिण्णम्।  
 विण्णुलगत्तै नमक्कु अदीऩमाक्कुगिऱाऩागिल् अदु नमक्कॆदऱ्कु? अवऩ् अडिमैदाऩे नमक्कु वेण्डुम् ऎऩ्गिऱायो नॆञ्जे। नऩ्नॆञ्जाऩ नी इदु निऩैप्पदु नियायम्, ऎऩक्कुम् अदु वेण्डा। अवऩ् ऎऩ्ऩुळ्ळिरुन्दु इदुवरैयिल् सॆय्ददु पोल् अव्वाऱुम् सॆय्वदिल् वियप्पॊऩ्ऱिल्लै। इदऱ्कुक् कारणम् अवऩ् सॆयलॆल्लाम् ऎऩक्कु नॆञ्जुरुगुम्बडि सुवैक्कवाऩदाले अवऩ् नम् पॆरुमाऩाऩमैयाल्। पॆरिय पॆरिय सॆयल्गळैच् चॆय्दवऩुक्कु ऎऩक्कु विण् णुलगम् तरुवदिल् ऎऩ्ऩ पिरयासै युळ्ळदु, उलगिलुळ्ळ प्रजैगळिल् तेवर्षिगळ् पोऩ्ऱ पल्लायिरक्कणक्काऩ महात्माक्कळ् विळङ्गियिरुक्क ऒरुवरिडम् ऒऩ्ऱुम् कऱ्काद सिऱु पिरायमाऩ ऎऩ् नॆञ्जिऩुळ् ताऩे वन्दु पुगुन्दु। वेदम् मुदलाऩवै वडमॊऴियिलिरुप्पदाल् अच्चॊऱ्कळैये कॊण्डु वेदार्त्तत्तै वॆळियिडुवदिल् विसेषप् पिरयासैयिरादु। एदेऩुम् ऊर्क्कदै सॊल्वदागिल् तमिऴिल् ऎळिदिलागुम्। अव्वाऱिऩ्ऱि नूल्मॊऴिदल्, अदिलुम् इरुमैयाऩ नूल् मॊऴिदल्, वेदान्दत्तिल् तॆळिवुबॆऱवागाद पॊरुळ्गळैत् तॆळिवु पड ऎडुत्तु विरित्तु मॊऴिदल् अदऱ्काग ऒप्पऱ्ऱ सॊऱ्कळै आय्न्दॆडुत्तुच् चॊल्लुदल् अव्वरुमैयाऩ विषयङ्गळैयुम् तमिऴर् इसैगारर् पत्तर् मुदलाऩार् सुवैक्कुम् नडैयिलेयऱिवित्तल् ऎऩ्ऱिवै ऎळिदिल् आगक्कूडियऩवा? उलगॆल्लाम् वसप्पडुत्तिय वरबल पुजबलादिगळ् निऱैन्द इरणियऩदु वलिय नॆञ्जै ऒरु प्रह्लादऩॆऩ्ऱ पक्तऩुक्कागप् पिळन्दॆऱिय अवऩ् सॆय्द तोऱ्ऱम् ऎळिदिलामा। तऩदु प्रदिज्ञैयुम् विट्टु पक्तराऩ पीष्मरिऩ् प्रदिज्ञैयै निऱैवेऱ्ऱत् तिरुवाऴियै ऎडुत्तुच् चॆऩ्ऱाऩ्। सत्य सङ्गल्बऩाऩ सर्वेच्वरऩिडम् अञ्जि पीष्मरुम् तऩ् पिरदिज्ञैयै निऱैवेऱ्ऱियदऱ्कु नऩ्ऱि पाराट्टित् तम्मै तेरिऩिऩ्ऱु तळ्ळियऴिक्क वेण्डिऩार्। तिरुवाऴियाल् सिसुबालऩ् पोले तामुम् मोक्षम् पॆऱलामॆऩ्ऱु निऩैत्तार् पोलुम्। अवऩ् पक्तियिऩाल् पिऱगु पलऩ् पॆऱक् कूडियवरॆऩ्ऱु पॆरुमाऩ् विट्टाऩ्। कण्णऩ् कूऱियबडि सॆय्यादवऩॆऩ्ऱु ऎण्णि तुर्योदनादिगळाऩ मऩ्ऩर्गळुम् अञ्जिऩार्गळ्। आऩालुम् पक्तऩाऩ अर्जुऩऩुक्कु अगौरवम् अदिगम् नेरुमॆऩ्ऱु निऩैत्तुप् पडैयैत् तॊट्टदु मट्टुम्; प्रयोगित्ताऩल्लऩ्। इत्तगैय सॆयल्गळै यॆल्लाम् पोक्यमाग निऩैत्तु नैगिऩ्ऱ ऎऩक्कुत् तिरुवाय्मॊऴि वायिऩिऩ्ऱु वर अरुळिऩदऱ्कु मेलागादु वैगुन्दम् अरुळ्वदु। अदुवे ऎऩक्कु अरुळप्पट्ट पोदु इदिल् ऎऩ्ऩ ऐयम्। आयिऩुम् नमक्कु वेण्डुवदु मोक्षमेयल्लदु अङ्गे वेऱु ऐच्वर्यमिल्लै। नऩ्नॆञ्जे नमक्कु इष्टमे नाम् पॆऱुवो मॆऩ्ऱबडि पाण्डवर्क्का ऎऩ्ऱ पाडमिरुक्क आय् ऎऩ्ऱ पाडम् ईट्टिलुळ्ळदु।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र नल्लि नॆ-ऒळ्ळॆ मनस्सि! वल् नॆत्तु-प्रबलवाद दुष्ट मनस्सुळ्ळ, इरणियनै-हिरण्यकशिपुवन्नु, मार्वु इडन्न- अवन वक्ष ओलवन्नु सीळि नाशपडिसिद, वाट्टाणर्णा - तिरुवाट्टामिस्वामि यादवनु, र्म अ-ई लोकद अरसरॆल्लरू नडुगुवन्तॆ, पारदत्तु भारतयुद्धदल्लि, पावर् काय् - पाण्णवरिगागि, पडैतॊर्ट्टा - 
+षष्ठ दशक, 
+A 
+561 
+शस्त्रधारियागि निन्त, नम् पॆरुर्मा-नम्म स्वामियु, ऎन्न नॆत्तु इरुन्नु नन्न मनस्सिनल्लि स्थिरवागि निन्तु, इट्टु - ई दशॆयल्लि, इरु तमिनल्- महाद्राविड प्रबद्धवाद, इवै मॊन्नु-ई ग्रगळन्नु ताने रचिसि, नमक्कु - नमगॆ अरुळ् - कृपॆयन्नु (उपकारवन्नु) र्तारॆ नाने ताने माडुववनागिद्दानॆ.
+
+ता॥ ऒळ्ळेमनस्से! अतिदुष्ट चित्रनाद हिरण्य कशिपुविन वक्षस्सल वन्नु सीळिद तिरुवाज्ञास्वामियु ई लोकद अरसरॆल्लरू नडुगु वन्तॆ, भारतयुद्धदल्लि पाण्णवरिगागि शस्त्रधारियागि निन्तु इद्दु, नन्न मनस्सिनल्लि ईग स्थिरवागि निन्तु ई महा द्राविडबस्थरूपवाद ग्रगळन्नु ताने रचिसि, ननगॆ मपकारवन्नु ताने माडुव वनागिद्दानॆ. 
+पणिवकैये,
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The great Ordainer that the Supreme Lord is, He has been depicted in songs one and three of this decad, as the ordained, carrying out the dictates of the Āḻvār or at least wanting to do so. The present song dispels the doubt, possibly entertained by some persons as to whether the Sovereign Lord would ever descend to such depths and play a subservient role. Did not the Lord keep Himself ready all over the place, as Narasiṅga, so as to respond immediately to the call of His young devotee, Prahlāda? And then, He served the Pāṇṭavas in ever so many ways and did the meanest of jobs, such as running errands, driving Arjuna’s chariot and so on.
+
+\(ii\) The Āḻvār’s mind, steeped, for ages, in sensual pleasures, was taken possession of. by the Lord, at the appropriate moment, and there He established Himself firmly lest He should be denied re-entry into the Āḻvārs mind, once He got out of it. Well, what was all this herculean effort for, on the part of the Lord? Here is the answer: It was from this vantage point that the Lord sang ‘Tiruvāymoḻi’, these songs, *par excellence*, chaste and elegant, syntactically perfect, setting the pace for future grammarians to emulate and enjoy. The authorship of ‘Tiruvāymoḻi’ is thus clearly ascribed to the Lord Himself.
+
+\(iii\) Lord Kṛṣṇa controlled and conducted the military strategy of the great war of Mahābhāratha, at every turn. Once, it so happened that the horses of the Pāṇḍava army were almost dying of thirst and there was no water near at hand. The Lord, who could divine the presence of water even in rocky soil, drew forth plentiful supply of water from the bosom of the earth and retrieved what seemed to be a forlorn situation beyond remedy. Naturally, the Lord’s presence on the battlefield, as a partisan of the Pāṇḍavas, ever ready to surmount difficulties of whatever magnitude, struck terror in the hearts of the kings ranged on the side of the Kauravas, and they sank down, with diffidence.
 </details>
 </details>

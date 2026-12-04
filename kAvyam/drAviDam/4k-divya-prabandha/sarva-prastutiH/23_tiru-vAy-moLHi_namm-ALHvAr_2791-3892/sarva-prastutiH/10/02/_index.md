@@ -4,6 +4,14 @@ title = "+०२ कॆडुम्इडरायवॆल्लाम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+ऊचे श्रीकेशवत्वाद्भुतचरितखगाधीशकेतुत्वयोगाद्  
+आसन्नत्वात् पतित्वाद् अमरपरिषदाम् आदिभूतत्वभूम्ना ।  
+व्यापारैः सृष्टिमुख्यैरपि च भुजगशायित्वमुख्यैश् चरित्रैर्  
+अध्वक्लेशापहर्ता भवति च भगवानित्यनन्यः शठारिः ॥ (10-2) 115
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 वैकुण्ठम् एत्य करणीयम् अशेषदास्यम्  
@@ -14,7 +22,7 @@ title = "+०२ कॆडुम्इडरायवॆल्लाम्"
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००, प्रवेशम्)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - २</summary>
 
@@ -22,6 +30,7 @@ title = "+०२ कॆडुम्इडरायवॆल्लाम्"
 
 इत्याशा-प्रकारेण तैस् सह सङ्गतिर् अपि स्यात्, ततः परं गमनस्यावश्यकत्वे ऽपि 'महतः कदापि विश्लेष्टुं न शक्नोमि (पेरियति॰ मो॰ ७.४.४) इत्य् उक्त-प्रकारेण तैस् सह गमनम् अपि सम्भवेत् किल - अभिमत-स्थलेषु स्थितिश्च प्रथमं भगवद्-विषये रुच्युत्पत्तेर् निदानं स्यात्, रुच्युत्पत्य् अनन्तरम् 'ये यथा मां प्रपद्यन्ते' (गी॰ ४.११) इत्य् उक्त-प्रकारेण सौलभ्यस्य सीमा-भूमित्वादुपाय-भावश् च पूर्णः प्राप्य-भूमि-प्रापण-समये, आतिवाहिकेषु प्रधानेन स्वेनैव 'हार्दानुगृहीतः' (ब्र॰ सू॰ ४.२.१६) इत्य् उक्त-प्रकारेण मार्गे प्रतिबन्धक-निवृत्ति-पूर्वक-नयनस्य निदानं तत्र स्वस्य प्राथम्यस्यापि निदानं, संसार-सम्बन्ध-निवृत्त्य् अनन्तरं ततः परं गमने सति कर्तव्यस्य दास्यस्य विरोधिनि सत्य् एव कादाचित्क-करणस्य निदानं भवति किल । एवञ्च, 'रुच्युत्पत्तेर् निदानत्वात्, रुच्युत्पत्तौ तदानीम् एवोपाय-भावस्य निदानत्वात्, ज्ञान-भक्ति-वर्धकत्वात्, विरोधिनि सत्य् एव दास्य-करणस्य च निदानत्वात्, श्रीमद्-अनन्तपुरम् एव परम-प्राप्य'म् इति निश्चित्य अस्मद्-सम्बन्ध-वन्तो ऽनुकूल-जनाः ! सर्वे तत्र गत्वा सङ्घीभवतेत्य् आह । इदं चान्यैर् दिव्य-देशैः समानं न भवति किम् ? 'यावद्भिर् आगत्य सेव्यमानम् उद्यान-वत् तिरुवारन्विलै दिव्य-देशं तं प्राप्य प्रदक्षिणं कृत्वा हस्ताभ्यां प्रणामः सिद्धयेत् किम् इति वदति मम चेतः' (स॰ ७.१०.८) इत्यादीन्य् अपि सन्ति हीति चेत्, सर्वस्यापि सर्वम् अस्ति तथाप्य् एकैक-स्थलेष्व् एकैकानुसन्धान-सत्त्वे तदनुरूपतया वार्ता वक्तव्या किल ।
 
+</details>
 </details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - २</summary>
@@ -37,5 +46,11 @@ title = "+०२ कॆडुम्इडरायवॆल्लाम्"
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+In this decad, the Āḻvār lauds the glory of the Lord, in His worshippable form at Tiruvaṉantapuram (in Kerala State). As we go on, we will find the Āḻvār calling successively at the holy centres of Tiruvāṭṭāṟu, Tirumāliruñcōlai, Tiruppēr and adoring the Lord enshrined in those places. A similar treatment is noticeable in the case of Tirumaṅkai Āḻvār also. He is found calling on the Lords of many holy places, all of them in a single decad of the tenth Centum (X-l) of his grand apocalypse (Periya Tirumoḻi). When asked by Nañcīyar to elucidate this visiting spree on the part of that Āḻvār, Bhaṭṭārya brought home the import, in a very telling manner. He said: “Don’t you know, Son, when a girl is given in marriage, there comes a time when she has to leave her parental roof for that of her husband and that it is but natural that she then goes about visiting her relations and friends at this end, to take leave of them. So does the Āḻvār, as the time for departing to Heaven draws near; on the eve of his departure from this abode, he takes leave of the Lord in His worshippable form, at the various shrines over here, who did, as a matter of fact, instil and enrich his love for God in Heaven.”
+
+Having been assured of his ascent to Heaven at the end of the current span of life, (9-10-5), Saint Nammāḻvār quite well knew that the day of his ascent was near at hand. And that is why he has actively embarked on a programme of leave-taking.
 </details>
 </details>

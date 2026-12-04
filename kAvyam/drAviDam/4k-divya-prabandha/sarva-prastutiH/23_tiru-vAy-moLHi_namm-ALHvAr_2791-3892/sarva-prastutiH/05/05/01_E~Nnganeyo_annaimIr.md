@@ -35,6 +35,27 @@ discus, lotus eyes and his sweet red fruit-like mouth:”
 
 तायन्दिरे, नन्नन्नु कुरितु नीवु कोपिसिकॊळ्ळुवुदु एतक्कागि? \(याव कारणक्कागि?\) शङ्खदिन्दलू चक्रदिन्दलू कॆन्दावरॆयन्तॆ आकर्षकसुन्दरवाद कण्णुगळिन्दलू, कॆम्पनॆय हण्णिनन्तिरुव ऒन्दु बायियिन्दलू कूडिद तिरुक्कुरुङ्गुडि क्षेत्रदल्लि नॆलसिरुव नन्न सुन्दरस्वामियन्नु नानु कण्ड बळिक नन्न मनस्सॆल्ला अवन हिन्दॆये होगुत्तिदॆयल्ल\! 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+पञ्चम शतक.  
+मां किं निन्नथ यमध्य जननीवर्गा४! प्रियं सुन्दरु दृष्टा पूर्णममुं कुरनगरीनाथं कुलेन्द्रं च नः । चित्तं मे ननु शचक्रयुगळे बिट्टादरे श्रीहरे- नेत्रान्नॊजयुगे च सक्तमनिशं तैरेव याति स्वयम्  
+n
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Lift I can’t my mind from Nampi, the Lord exquisite,  
+I beheld at Tirukkuṟuṅkuṭi, the conch and discus  
+In His hands, His lotus eyes and red lips, peerless;  
+With me how can you, elders, find fault?
+
+### Notes
+
+\(i\) This pilgrim centre, deep south in Tamil Nadu, is also known as *Vaiṣṇava Vāmana Kṣetra*. The end-stanza of this decad also says that those who learn this decad will become Vaiṣṇavas. Further, it was at this particular shrine that Kāriyār, the father of Māṟaṉ (who later became Saint Nammāḻvār), prayed tor an issue and the Lord signified to him through the temple priest that He would Himself incarnate as his son and blessed the couple with temple honours. At the Lord’s command, His high Chamberlain, Śeneśa, otherwise known as Viṣvakeśena, incarnated as Nammāḻvār, the Saviour of mankind. And so, this pilgrim centre is intimately linked up with the advent of Nammāḻvār.;
+
+\(ii\) The query, as in the last line of this verse, serves to bring out the fact that the Nāyakī has only followed in the footsteps of the elders who had initiated her in the worship of the Lord and, far from being blamed, she is really praise worthy. Be they one’s sons or disciples, when they stand launched into the domain of God-love, they become worthy of worship. In this context, Īṭu cites the following apt anecdote. When Kūrattāḻvāṉ lost his mother, Naṅkayār, the father wavered for a while whether he should marry again and lead the life of a householder as ordained by the Śāstras. Seeing, however, the way step-mothers generally behave, the bereaved father’s sympathy was on the side of the son, the more so, when the latter was advancing spiritually. The father, therefore, decided to lean more on the son than on the Śāstras and thus be more serviceable to the son than be a slavish stickler to the ordinary rules for one’s own gratification, rather than edification.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३२७७ - ०१</summary>
@@ -76,7 +97,7 @@ discus, lotus eyes and his sweet red fruit-like mouth:”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
 
@@ -98,6 +119,7 @@ discus, lotus eyes and his sweet red fruit-like mouth:”
 [^5_2_1]: अधररूपे पात्रे वागमृतरसं सूरिशंखावुभावप्यनुभवत इति भावः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
 
@@ -105,7 +127,6 @@ discus, lotus eyes and his sweet red fruit-like mouth:”
 
 + हे माताओं आप लोग, मुझ से कैसे नाराज हो रही हो ? हमारे अति सुन्दर श्रीकुरङ्गपुर के स्वामी कल्याण गुणों से परिपूर्ण नम्बिनारायण का मेरे द्वारा दर्शन करने के बाद, मेरा मन, 'शंख, चक्र तथा नयनारविन्दों और बिम्ब फल सदृश अद्वितीय लाल अधर के साथ संचार कर रहा है ॥ १ ॥
 
-</details>
 </details>
 </details>
 
@@ -154,5 +175,14 @@ discus, lotus eyes and his sweet red fruit-like mouth:”
 अऩ्ऩैमीर्! नीङ्गळ् ऎऩ्ऩिडम् कोबम् कॊण्डिरुक्किऱमै ऎऩक्के वियप्पागिऱदु। ऎऩ्ऩैप् पॆऱ्ऱमट्टिले नीङ्गळ् अऩ्ऩैमीरल्लीर्; ऎऩक्कु नम् नम्बि विषयमाग अऩ्बै उण्डुबण्णिऩवर्गळुम् नीङ्गळे। अवऩदु अऴगु, अणि, आयुदम् मुदलियवऱ्ऱै ऎऩक्कुप् पल काल् ऎडुत्तुरैत्तु ऎऩक्कु अवऩिडम् पऱ्ऱैप् पिऱप्पित्तीर्गळ्। उङ्गळुक्काग नाऩ् विलगवेण्डुमॆऩ निऩैत्तालुम् ऎऩ् नॆञ्जु ऎऩ्ऩै मीऱि अङ्गे सॆल्वदाल् ऎऩ्ऩै मुऩिवदॆऩ्? नॆञ्जिऩ्मेल् कोबम् वैक्कवागिऱदिल्लैयागिल् अव्वाऱु नॆञ्जै नियमिक्कुम् नम्बियै मुऩिवदु कूडुम्। ऎऩ्ऩै मुऩिवदै विडक् कॊण्डाडुवदे तगुम्। नास्तिगर्गळ् ऎऩ् निलैयिले मुऩिदल् कूडुम्। नीङ्गळ् मुऩिवदु तगादु। इन्द नम्बि नमक्कॆल्लोरुक्कुम् कुल तॆय्वम्। नीङ्गळुम् ऎऩ्ऩैप् पोल् अवऩिडम् ईडुबडवेण्डुम्। उलगुक्के तिरुक्कुऱुङ्गुडि अलङ्गारमायिरुप्पदुम्, इङ्गु नम्बि तऩक्कुळ्ळ अऴगै मुऴुदुम् अऩुबविक्कुम्बडि विळङ्गुवदुम् कल्याणगुणङ्गळ् ऎल्लाम् निऱैन्दिरुप्पदुम् इदऱ्कागवेयागुम्। नीङ्गळ् इन् नम्बियैक् काणवागादबडि ऎऩ्ऩै इल्लत्तिऩुळ्ळे अडक्कियिरुन्दाल् इव्वाऱु नाऩ् आयिरुक्कमाट्टेऩ्। नीङ्गळ् काणवैक्क, नाऩ् कण्डेऩ्। इरु पक्कङ्गळिलुम् सङ्गुम् सक्करमुम् तिगऴ अवऩ् तिरुमुगमण्डलत्तै सेविक्कुम्बोदु तिरुक्कण्गळाल् कडाक्षित्तु अवऩ् ऎऩ्ऩैप् पार्त्तु, 'ऎऩ्ऩ इडैयूऱु उण्डागिलुम् तिरुवाऴियाल् पोक्कुवेऩ्; ऎऩदु शङ्गम्बोले तिरुप्पवळत्तिऩ् सुवैयऩुबविक्कच् चेरलाम्' ऎऩ्ऱु इऩिदागप् पेसुगिऱाऩॆऩ्ऱे ऎण्णिऩेऩ्। अन्द निलै ऎऩ् नॆञ्जै विट्टु नॊडियुम् अगल्वदिल्लै। अङ्गे ऎऩ् मऩम् सॆऩ्ऱवण्णमे इरुक्किऱदु। अऩुबवित्तायिऱ्ऱॆऩ्ऱु निलैक्कवागाद मेऩ्मैयुडैयदाऩ पडियाले मेऩ्मेल् अदुविषयत्तिले पऱ्पल सिन्दैगळैये नॆञ्जम् सॆय्या निऱ्किऱदु। नाऩ् ऎऩ् सॆय्वेऩॆऩ्ऱबडि।  
 कोलमॆऩ्बदु ऊरुक्कुम् विशेषणमाम् ऎऩ्ऱऩर् उरैगारर्। मेऱ्पासुरङ्गळिल् अव्वाऱु विशेषणङ्गळ् इरुप्पदाल् अदुवुम् तगुम्। कण्डबिऩ्। नीङ्गळ् कूऱुम्बोदु नॆञ्जुक्कु इत्तऩै अवा इल्लै। कण्डबिऩ् विडामलिरुक्किऩ्ऱदु। ऒऩ्ऱिऩोडुम्। नीङ्गळुम् सङ्गु नेमि तिरुक्कण्गळिल् ईडुबडुगिऱीर्गळ्। ऎऩक्कु अङ्गे ईडुबाडु कऩिवायिलुळ्ळ ईडुबाट्टुक्कु शेषमाऩदु। कादलियाऩ ऎऩक्कु अवऩ् सुवैयिले नोक्कु। अदै नीङ्गळ् अऱियविल्लै यॆऩ्ऱबडि। (१)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति अमार् काळ्- जननियरे ! नीर्-नीवु, ऎन्नै-नन्नन्नु कुरितु, मुनिवदु-कोपमा डोणवु ऎने ओ हेगॆ उचितवागि वुदु ? नङ्गळ्-नम्म, कोलत्तिरुक्कुब्बु डि नम्मिय्य-दर्शनीय नाद तिरुक्कुब्बुडि दिव्यदेशद स्वामियन्नु, र्ना-नानु, कण्णर्पि कण्डमेलॆ, शम्मि नोडु शङ्खदॊडनॆयू, नेमियोडुम्-चक्र दॊडनॆयू, तामरैक्कण् कळोडुम्-तावरॆयन्तिरुव नेत्रगळॊड नॆयू, शब्द निवायॊ नोडुम्-अद्वितीयवाद बिमृ फलसदृशवाद वक्र (अधर) दॊडनॆयू, ऎ९ नॆ -नन्न मनस्सु, शॆल्‌न दु अवुगळल्ले सक्तवागि नडॆयुत्तिदॆ. (अवुगळन्नु बिट्टु इरलारदु). 
+8 
+548
+
+ता॥ ऎलै जननियरे ! नीवु नन्नन्नु कुरितु कोपमाडोणवु उचितवल्ल ! नीवे परिशीलिसिनोडिरि. नम्म तिरुक्कु ब्बुडि नम्बियॆम्ब सुन्दरमूर्तियन्नु नानु कण्डमेलॆ, अवन शङ्ख चक्र गळॊडनॆयू, पद्मसदृशवाद नेत्रगळॊडनॆयू, बिम्बफलसदृशवाद अधरदॊडनॆयू नन्न मनस्सु यावागलू सञ्चरिसुत्तिदॆ. (अवुगळन्नु बिट्टु इरलारदु.
 </details>
 </details>

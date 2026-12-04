@@ -35,6 +35,24 @@ who destroyed the terrible Asurans and their cruel deeds.
 
 निम्म बळि सम्पत्तिद्दुदन्नु कण्डरॆ, ओडिबन्दु, निम्मन्नु हॊगळि “नीम चॆन्नागि बाळि”. ऎन्दु आशीर्वादवन्नु माडि, नीम कॊट्टधनवन्नु तगॆदुकॊण्डु ओडिहोगिबिडुवरु. अदे नीम कष्टदल्लि द्दु दुःखपडुत्तिद्दरॆ, अथवा नीम दारिद्र्यदिन्द क्लेशपडुत्तिद्दरॆ, निम्मन्नु केळुववरे यारूइरु मदिल्ल. आद्दरिन्द, ऎल्लर मनस्सन्नु दुःखपडिसुवन्थ क्लेशपडिसुवन्था राक्षसरन्नु नाशपडिसुवन्था, उत्तरद मथुरॆयल्लि अवतरिसिद श्रीकृष्णनन्नु आश्रयिसि, अवन कृपॆगॆपात्रराद दसजनरन्नु नीवू आश्रयिसि, ऒळ्ळॆयरीतियल्लि जीविसबेकेहॊरतु, बेरॆरक्षकरारू नमगिल्लवॆम्बुदन्नु नीम अरियि रि. ऎन्दु ऎच्चरिसुत्तारॆ आऴ्वाररु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+अष्टमशतकम् ।  
+२१३  
+सौवर्णाद्रौ महाम्भोधरवदयमभूत्वं हि तार्क्ष्यधिरूढः स्वामी श्रीशङ्खचक्राद्यसि- सहित - गदा - शार्ङ्गधारी सुमौलिः । क्रूरं माली सुमालीत्यभिहितमसुरद्वन्द्वमाजौ निहत्य ध्वंसी रोष द्विपूणां ! विपदुपशमनो नः पुलिङ्गुड्यधीशः ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+When men behold money in your hands, you they hail and court  
+And secure one thing or the other ere from you they depart;  
+However, none in pity will unto you come  
+When chill penury casts on you its terrific gloom;  
+There’s indeed no other way for your salvation  
+Except the grace of the Lord Who, in North Maturai, was born  
+To quell the Asuras, who did on all inflict pain.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३६७५ - ०३</summary>
@@ -60,7 +78,7 @@ who destroyed the terrible Asurans and their cruel deeds.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
 
@@ -81,6 +99,7 @@ who destroyed the terrible Asurans and their cruel deeds.
 [^365_1]: झोला - इति भाषायाम् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
 
@@ -88,7 +107,6 @@ who destroyed the terrible Asurans and their cruel deeds.
 
 + हाथ में धन रहने पर, उसे इधर-उधर चलते हुए देख लें तो भी लोग 'मंगल हो' ऐसा कहेंगे, और (उसके द्वारा प्रदत्त ) धन को लेकर उठ जायेंगे; परन्तु अज्ञान -प्रद व दुःख का हेतु दरिद्रता उसमें दीखने पर 'हाय' यह कहने वाले भी कोई नहीं हैं । सबको कष्टप्रद कर्म करने वाले असुरों के विनाश के लिए उत्तर मथुरा में [[अवत्तीर्ण|अवतीर्ण]] श्रीकृष्ण का दयापात्र दास वनकर आत्मा का उद्धार करना चाहिए; विचार कर देखो दूसरा कोई रक्षक नहीं है ॥ ३ ॥
 
-</details>
 </details>
 </details>
 
@@ -135,5 +153,21 @@ who destroyed the terrible Asurans and their cruel deeds.
 ताङगळ् पॆऱुम्बडि ताम् कॊडुक्कुम्बडि नम् कैयिल् पणम् सित्तमायिरुक्किऱदु, इऩि तामदित्ताल् सॆऩ्ऱु विडुमॆऩ्बदै अऱिन्दार्गळागिल्, अदु वरैयिल् नॆरुङ्गादवर्, मेलेयुम् नॆरुङ्गामलिरुक्कप् पोगिऱवर् नडुवे वन्दु पुगुन्दु, नाम् ऐच्वर्यमुडैयरागैये तङ्गळुक्कुप् पुरुषार्त्तम्बोल् पेसि, मेऩ्मेल् नमक्कु ऐच्वर्यत्तिऱ्काग मङ्गळासासऩमुम् सॆय्दु कॊण्डु अरुगिल् उट्कार्न्दु नाम् कॊडामलिरुक्कुम् वरैयिल् अप्पाल् सॆल्लामल् कात्तिरुप्पर्। कडैसियिल् केट्टावदु पॆऱ्ऱुविडुवर्। तङ्गळ् कैयिल् एऱ्ऱ पिऱगे ऎऴुवर्। इप्पडि नम्मै एऴैयाक्किऩवर्गळे, नामे इऩ्मैयिऩाल् पल तुऩ्बङ्गळुक्कुम् पसियिऩाल् कण्णिरुट्टुक्कुम् अज्ञाऩत्तिऱ्कुम् आळागियिरुक्कक् कण्ड पिऱगुम् ऐयो ऎऩ्ऩमाट्टार्गळ्। ताङ्गळ्, 'अडे ऎऩ्ऩ ऎप्पडियिरुक्किऱाय्' ऎऩ्ऱु केट्टाल् कूड पोदुम्; ऒऩ्ऱुम् अळिक्कवेण्डा। ताम् अबिमाऩिप्पदैक् कण्डाल् यारावदु तम्मैच् चार्न्दवर्गळ् ताम् कूऱामलिरुन्दालुम् कवऩिप्पर्’ ऎऩ्ऱु तॆरिन्दिरुन्दुम् अङ्ङऩ्गूड केट्क मुऩ्वारार्। इप्पडियिरुक्क, ऎदऱ्कागप् पॊरुळ् सेगरिप्पदुम् पिऱर्क्कुक् कॊडुप्पदुमाय् कालत्तैक् कऴिप्पदु ऎऩ्ऱु कवऩियुङ्गळ्। 'तेहमे आत्मा, अर्त्तमे पुरुषार्त्तम्' ऎऩ्ऱिरुक्कुम् असुरर्गळ् अऴियवुम् अवर्गळिऩ् सॆय्गैगळाल् महाऩ्गळुक्कु विळैन्द मरुळ्गळै माय्क्कवुमे वडमदुरैयिल् अवदरित्तरुळिऩ श्रीगिरुष्णऩुक्कु आळागि अवऩदु अरुळ् कॊळ्वदे नमक्कु वेण्डुवदु। अवऩैविड वेऱु अरणिल्लै। आवा वा ऎऩ्ऱाराय्न्दरुळुम् अवऩै विट्टु, 'ऎऩ्ऩे' ऎऩ्ऩादारै ऎदऱ्काग अरणागक्कॊळ्वदु ? अवर्गळ् अरणाग मुऩ्वन्दालुम् ऎव्वळवुक्कु अरणावार्? आदरेण यदा स्तौदी तऩवन्दम् तऩेच्चया | तदा सेत् विस्वगर्दारम् को न मुच्येद वन्दऩात् | नम्मैच् चिलर् पोऱ्ऱि ऎऩ्ऩ अदऱ्कु नाम् मगिऴ्वदुम्, नमक्कु इरुळ्गॊळ् तुऩ्बत्तु इऩ्मै नेरुमॆऩ्बदै कवऩियामल् नाम् पिऱरैप् पोऱ्ऱि यॆऩ्ऩप् पुऱप्पडुवदुमॆल्लाम् तगा। तऩम् पन्दऩम् तन्दऩम् ऎम्बॆरुमाऩै ऎत्तसैयिलुम् पोऱ्ऱि यॆऩ्ऱु पुगऴ्न्दु अरणाऩ अवऩरुळ् पॆऱ्ऱु आळागि अवऩरुळैये कॊळ्वदे तगुमॆऩ्ऱबडि।  
 ऎऩ्ऩे ऎऩ्बार्। ऐयो ऎऩ्गिऩ्ऱवरिल्लै ऎऩ नञ्जीयर् अरुळिऩ तॆऩ्ऱुम्, पिळ्ळैत् तिरुनरैयूरऱैयर् 'ऎऩ्' ऎऩ्ऱु केट्टारुमिल्लै ऎऩ उरैत्तऩरॆऩ्ऱुम् इ-पडि मुदलाऩवऱ्ऱिलुळ्ळदु। इन्द इरण्डाम् पक्षत्तिल्, ऎऩ् ? ए (अडे) ऎऩवुम् पिरिक्कलाम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र! कैपॊरुळ उणाय् - कैयल्लि द्रव्यवु उण्टागि, शॆल्लक्का बॆल्-नडॆयुत्तिरुवन्तॆ कण्डरॆ, पोयॆनु - (निमगॆ स्वस्ति-ऎन्दु) स्तोत्रमाडि, एु - कॊट्टिद्दन्नु तॆगॆदुकॊण्डु, ऎवर् – ओडि होगुवरु, इरुळिकॊळ्” – अज्ञानान्य काराधिक्यदिन्द, तुत्तु- दुःखरूपवाद, इन्नॊ-दारिद्रवु, काणिल्-कण्णिगॆ कण्डरॆ, ऎन्नॆ ऎन्यारुमि - अय्यो ! ऎन्दु कृपॆमाडुववरे इल्ल. मरुळ् कॊळ् - ऎल्लर मनस्सन्नू केशपडिसुवन्तह, शॆ कै - घोर कृत्य गळुळ्ळ, आशरर्-राक्षसरु, मण्ण-नाशहॊन्दुवन्तॆ, वडमदुरैप्पि नाल्कु-उत्तरमधुरॆयल्लि अवतरिसिद कृष्णनिगॆ, अरुळ् कॊळ्-कृष्णा पात्रराद, आळाय्-किङ्कररागि उय्यल् अल्लाल् - उद्बविस बेकल्लदॆ, अरणॆ' इल्लि - बेरॆ रक्षणवु इल्ल, कण्णीर् – नोडिरि 
+(इदन्नु तिळियिरि).
+
+ता!! निम्म कैयल्लि द्रव्यवु इद्दाग निम्मन्नु स्तोत्रमाडि सिक्किद्दन्नु तॆगॆदुकॊण्डु ओडिहोगुवरु. दुःखरूपवाद दारिद्रवु उण्टादरॆ “अय्यो!” ऎन्दु हेळि कृपॆमाडुववरे इल्ल. आदुद रिन्द घोरराक्षस ध्वंसकनाद उत्तरमधुरापुरियल्लि अवतरिसिद कृष्णन कृपॆगॆ पात्ररागि अवन किङ्कररागि उद्बविसबेकल्लदॆ बेरॆ उपायवे इल्ल ; तिळियिरि, 
+P
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The worldly men are essentially selfish and they befriend only those who possess money and lavish praises on them. The latter easily succumb to these sycophants and are misled into believing that they are all genuine well-wishers, with no personal ends in view. The confidence-tricksters will then have no hesitation in fleecing the wealthy men, cheating them, right and left, all the time, and deserting them altogether, once their money is drained off.
+
+\(ii\) It is with supercilious disdain that the world looks on poverty. Piḷḷai Tirunaraiyūr Araiyar used to relate thus: A man grew rich with the help of a friend who, however, became poor in the process. The latter invited the former for dinner, on a certain occasion. The rich man would not, however, condescend to respond nor even care to enquire of the welfare of the poor man, lest, by doing so, he might (1) suffer in the estimation of the world, as having kinship with a poor man and (2) let the poor man rise in the estimation of the world, as one favoured by a rich friend. In dire contrast to this, the supreme Lord readily responds to the call of the destitute. All that one needs to do is to invoke His redemptive grace and not to shrink away from it, as and when it descends. It is, therefore, no use hankering after lesser persons, for protection; by doing so, one would be asking for trouble, like unto the little babe wanting to touch fire, mistaking it for a red seed (used for weighment of Gold).
 </details>
 </details>

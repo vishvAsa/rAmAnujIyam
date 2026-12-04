@@ -30,6 +30,22 @@ carrying a shining discus gave nectar to the gods:
 
 अमृतवन्नु अमररिगॆ \(देवतॆगळिगॆ\) ऒदगिसिकॊट्टवनू, बॆळॆदु हरडुव तीक्ष्णवाद तेजोमयवाद चक्रायुधवन्नु हिडिदवनू, सर्वेश्वरनादवनू, अमृतक्किन्तलू अधिकवागि भोग्यनादवनू, ऎत्तरवाद अलॆगळुळ्ळ विस्तारवाद कडलल्लिरुववने. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+यश्चामृतं तु वितरन्नमरान् प्रतुष्टान्  
+कुर्वन्महोज्ज्वलसुदर्शनभृत्परात्मा ।  
+कल्लोलवैभवविशालसुधाब्धिशायी  
+तत्रामृताच्च मधुरान्नितरां हि भोग्यः ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Of limitless glory, Neṭumāl, holding the discus  
+Of mounting radiance and reclining on the spacious  
+Milk-Ocean of surging waves, is more appetising indeed  
+Than the ambrosia which unto Amarars (Devas) He once delivered.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_२८५१ - ०६</summary>
@@ -94,7 +110,7 @@ carrying a shining discus gave nectar to the gods:
  (अमुदिलुम् आऱ्ऱविऩियऩ्) इवर्गळ् वासियऱिवर्गळागिल् इवऩैक् किडीर् पऱ्ऱ अडुप्पदु। नम्बि तिरुवऴुतिनाटुदासर्, “इद्देवजाति वॆऱुम् मरैयो? ‘उप्पुच्चाऱु किळऱुवदु ऎप्पोदो?’ ऎऩ्ऱु कविऴ्न्दु पार्त्तुक् किडप्पदे, इवऩ् अऴगैयुम् भोग्यतैयैयुम् विट्टु!” ऎऩ्बराम्। आऱ्ऱ इऩियऩ् – मिगवुम् इऩियऩ्। (निमिर्दिरै नीळ्गडलाऩे) “असन्निहितऩ्” ऎऩ्ऱुदाऩ् विडुगिऱार्गळो? अव्वम्रुदम् पडुगिऱ कडलिलेगिडीर् अवऩ् साय्न्दरुळिऱ्ऱु। तऩ् वासियऱियादिरुप्पार्क्कुम् ऎऴुप्पिक् कार्यङ् गॊळ्ळलाम्बडि कण्वळर्न्दरुळुगिऱवऩ्। “ताळुम् तोळुम् मुडिगळुम् समऩिलाद पलबरप्पि” (८-१०-८) ऎऩ्गिऱबडिये कण्वळर्न्दरुळुगैक्कु ईडाऩ परप्पैयुडैत्ताय्, स्वचन्निधानत्ताले तिरैक्किळप्पत्तैयुडैत्ताऩ कडलिलेयायिऱ्ऱु साय्न्दरुळिऱ्ऱु। “मालुम् करुङ्गडले! ऎऩ् नोऱ्ऱाय्” (मुदल् तिरु। १९) ऎऩ्ऩक्कडवदिऱे।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
 
@@ -111,6 +127,7 @@ carrying a shining discus gave nectar to the gods:
 [[P142]]
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
 
@@ -118,7 +135,6 @@ carrying a shining discus gave nectar to the gods:
 
 + समुद्र का मथन कर देवों को अमृत पिलाने वाले, जाज्वल्यमान चक्र को धारण करने वाले, असीमित वैभव वाले तरङ्गों से आवृत सागर पर शयन करने वाले भगवान् अमृत से भी अत्यन्त भोग्य हैं ॥ ६ ॥
 
-</details>
 </details>
 
 <details><summary>Rangaswami - ईडु (en)</summary>
@@ -199,5 +215,17 @@ So, the Āḻvār praises the Lord, ‘glowing radiant discus’. ‘He, the Ne�
 आऱ्ऱ इऩियऩ् - मिक्क पोक्यमाऩवऩ्।  
 पक्तर्गळायिरुन्दुम् तेवदैगळ् अनन्यबक्तरागविल्लै। मिगवुम् नीण्डुम् अगऩ्ऱुम् इरुत्तलालुम् अवऩदु सेर्क्कैयालुम् मेऩ्मेल् अलैगळ् किळर्न्दोङ्गुम् तिरुप्पाऱ् कडलिल् ताळुम् तोळुम् मुडिगळुमाऩ समऩिलाद पल अवयवङ्गळाऩ तिरुमेऩियै नऩ्गु परप्पिप् पळ्ळिगॊण्डरुळुम् नॆडुमालै अवर्गळ् तिरुप्पळ्ळि यॆऴुप्पिऩार्गळ्। ऎऩ्ऩवॆऩ्ऱाऩ् ऎम्बॆरुमाऩ्। तङ्गळुक्कु अमुदम् वेण्डुमॆऩ्ऱऩर्। अदऱ्काग अक् कडलैक् कडैन्दरुळक् केट्टुक् कॊण्डऩर्। अवऩुम् अवर्गळिऩ् पक्तिक्कु वसप्पट्टुप् पल उरुवङ्गळ् कॊण्डु पडादऩ पट्टु अवर्गळ् कैगळिल् अमुदम् मुऴुवदुम् विऩियोगम् सॆय्दरुळिऩाऩ्। इडैयिऱ् पङ्गु कॊळ्ळ वन्द असुरऩैत् तुण्डिक्कत् तिरुवाऴियै एवि राहु केदुवागच् चॆय्दाऩ्। इन्द पक्तिक्के इव्वळवु नीण्ड वियामोहम् कॊण्डाऩे, अऩऩ्य पक्तरिडम् ऎप्पडि इरुक्कमाट्टाऩ्? अदै अवर्गळ् अऱियविल्लैये। पळ्ळिगॊण्डबडि अऩुबविप्पदु पो'क्यमायिरुक्क, कडैय ऎऴुप्पुदलामो। कडैन्ददै विडक् किडन्ददे पोक्यमामे। कडैन्दु पॆऱ्ऱ अमुदत्तिऩुम् किडन्दरुळुम् आरावमुदमेयऩ्ऱो मिगवुम् पोक्यमाऩदु। अदऩाल् पॆऱ्ऱ अमरत्वत्तै विड इदऩाल् पॆऱप्पडुम् अमरत्वमे यऩ्ऱो कुऱैयऱ्ऱदु। तिरुवाऴियै विरोदियै वदैक्क विट्टुप् पिरिक्क वेण्डादबडि तिरुवाऴियुम् तिरुक्कैयुमाऩ तिरु मेऩिमुऴुदुम् अऩुबविप्पदैये प्रदाऩमागक् कॊळ्गिऩ्ऱवरिडम् अवऩ् नॆडुमाल् ऎऩ्बदै अन्दो! तॆळियविल्लैये। इव्वळवु पाक्यहीऩरुक्कुम् अवऩ् सुगमाय् आरात्यऩाऩबोदु मऱ्ऱवर्क्कुक् केट्कवेण्डुमो ऎऩ्ऱबडि। इन्द तेव जादि मिगवुम् मूडमाऩ मिरुगमागुम्। इवऩऴगैयुम् पोक्यदैयैयुम् विट्टु उप्पुच्चाऱु किळरुवदु ऎप्पोदॆऩ्ऱऩ्ऱो कविऴ्न्दु कॊण्डिरुन्ददॆऩ्बराम् नम्बि तिरुवऴुदि नाडुदासर्। (६)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति अमर‌ कळ्ळु-देवतॆगळिगॆ, अमुदम्-अमृतवन्नु, तन्न- तन्नु कॊट्टवनागियू, निमिर-प्रवर्धमानवाद, शडर्-तेजस्सुळ्ळ, आनि-चक्रवन्नु धरिसिरुववनागियू, नॆडुमाल्-अमित महिमॆ युळ्ळवनागियू (इरुव), निमिर् तिरै-उन्धिसुत्तिरुव अलॆगळुळ्ळ, नी कडर्ला विशालवाद क्षीरसमुद्रदल्लि निद्रिसुत्तिरुव भगवनु, अमुदिलुम्-(अल्लि उण्टाद) अमृतक्किन्तलू आथि इनिर्य-आतन मधुरवागि भोग्यनागिरुववनु,
+
+ता॥ (अन्नह भोग्यतमनाद भगवन्ननन्नु बिट्टु अमृतवन्नु पानमाडलु अपेक्षिसिद प्रयोजनानरपरराद देवतॆगळन्नु गर्हण माडुत्तारॆ.) देवतॆगळिगॆ अमृतवन्नु तन्दुकॊट्टवनागियू, चक्र पाणियागियू, अपारमहिमॆयुळ्ळवनागियू इरुव परार्णव शायियाद सर्वॆश्वरनु आ अमृतक्किन्त अन्न भोग्यनागिरुववनु,
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+The Āḻvār has nothing but contemptuous pity for the Devas who sought the ‘amṛt’ obtained by churning the Milk-Ocean, instead of the far more delicious Lord holding the effulgent discus, enchanting beyond words. Although the Āḻvār’s contempt for the Devas is not explicit from the text of the song, the episode of delivering the “amṛt” to the Devas, referred to, in the first line of the song, pales into insignificance before the Lord’s own nectarean presence and exquisite charm enjoyed by the Āḻvār in the second line of the song and thus indirectly exhibits the Devas at a disadvantage. The Āḻvār has given yet another name to the Lord, namely, ‘*One who is more appetising than ambrosia* Nampi Tiruvaḻutināṭu Tācar remarked that the Devas were no better than the bovine species, not looking up and beholding the exquisite charm of the Lord churning and moving around with His thousand sinewy shoulders and the beautiful garlands adorning them. Instead, they were gazing at the ocean, with their heads bent down, content with a mere extract from the salt-water, what a pity!
 </details>
 </details>

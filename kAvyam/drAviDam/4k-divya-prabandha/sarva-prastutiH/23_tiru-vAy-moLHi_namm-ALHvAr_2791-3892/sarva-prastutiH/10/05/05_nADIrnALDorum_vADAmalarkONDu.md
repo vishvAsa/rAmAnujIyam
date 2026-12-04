@@ -30,6 +30,19 @@ and you will reach moksha.
 
 ई लोकदल्लि इरुववरे \! अत्यन्त प्रीतियिन्द प्रतिदिनवू बाडद पुष्पगळन्नु तन्दु अवन अडिदावरिगळल्लि समर्पिसि. मुक्तरु वैकुण्ठदल्लि सामगानवन्नु माडिकॊण्डिरुवन्तॆ नीम अवन श्रीनामगळन्नु हाडि. हीगॆमाडिदरॆ संसारचक्रम पूर्तियागि नाशवागि, अवन अडिदावरॆ गळन्नु हॊन्दबहुदु. मोक्षवन्नू शाश्वतवाद अवन वैकुण्ठवॆम्ब मनॆयन्नू पडॆयबहुदु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+नव्यैः प्रतिदिन पुष्पैराराधयत तं हरिम् । तन्नाम गायत प्रीत्या ! मोक्ष एव भवेद्ध्रुवम् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Attain you shall emancipation  
+If you worship the Lord daily  
+With fresh flowers and sing gaily  
+His holy names, set to nice tunes.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८३१ - ०५</summary>
@@ -53,7 +66,7 @@ and you will reach moksha.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
 
@@ -71,6 +84,7 @@ and you will reach moksha.
 [^5_5_2]: व्यापार इति शेषः ।
 [^5_5_3]: कैंकर्यस्येत्यर्थ: 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
 
@@ -78,7 +92,6 @@ and you will reach moksha.
 
 + प्रतिदिन नवीन पुष्पों को लेकर प्रभु का समाश्रयण करो और उनके नाम का गान ( संकी- र्तन) करो; मोक्ष का लाभ होगा ॥ ५ ॥
 
-</details>
 </details>
 </details>
 
@@ -108,5 +121,20 @@ and you will reach moksha.
 वीडु ए - तुर्लबमाऩ परमबदत्तैये कूड  
 पॆऱलाम्। - अडैवीर्गळ्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र नाळ् 
+तोम्- प्रतिदिनवू वाडा- बाडदॆ इरुव मलर् कॊट्टु-पुष्पगळन्नु ऎत्तिकॊण्डु, नाडीर्-(नीवु) आराधिसिरि. (मत्तु) अर्वनाम - अवन नामधेयवन्नु, पाडीर् - हाडिरि, अदे (आसामगानवे), वीडे मोक्षवागि, पॆलामे - फलवन्नु हॊन्द बहुदष्टॆ !
+
+ता॥ प्रतिदिनवू नीवु बाडदॆ इरुव (नूतनवाद) पुष्पगळिन्द भगवानन्नु आराधिसिरि, अवन नामधेयवन्नु सङ्कीर्तन माडि हाडिरि, अदे सामगानवागि मोक्षफलवागुवुदष्टॆ ! 
+551 
+दशम शतक.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+When one renders service unto the Lord, in keeping with one’s essential nature, as the exclusive vassal of the Lord, solely dependent on Him, one is sure to attain Heaven, the final emancipation from the terrific cycle of birth and death and eternal service unto the Lord in Heaven, in close proximity. The worship of the Lord has to go on, all the time, even as one satiates one’s hunger by taking food with regular frequency. It is not mere spelling out the Lord’s names that the Āḻvār speaks of here but singing the names tunefully.
 </details>
 </details>

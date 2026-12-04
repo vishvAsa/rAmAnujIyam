@@ -33,6 +33,23 @@ and made us join him for all our seven births:
 
 गोविन्दनु, कॊडद कुणितदवनु, गोवळनु, ऎन्दॆन्दे नम्रनागिये देवत्ववन्नू तन्न सौलभ्य \(सहज\) गुणवन्नू हाडि, कॊण्डाडि, कुणिदाडुवन्तॆ तिद्दि, नन्नन्नु स्वीकरिसि, नन्न पापगळन्नॆल्ल बिट्टोडुवन्तॆ माडि, नम्मवर एळेळु जन्मगळल्लू तन्नन्नु कूडिकॊण्डिरुव स्वभाववुळ्ळवरन्नागि माडिदवनु समर्थनू नम्म स्वामियू आद विष्णुवे. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+पुलनैन्दु मेयुम्  
+पञ्चेन्द्रियैर्विषयपञ्चकभुक्तिसक्तैः  
+मुक्ताः परं पदमनन्तसुखं विशन्तः ।  
+यूयं भवेत सकलासुरनाशकस्य श्रीशस्य सन्ततबलादिगुणाब्धिममाः ||
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Kōvintaṉ, the pot-dancer, cowherd, the Supreme Lord,  
+So do I His glory sing and dance, by Him enthralled  
+And blest, my sins were chased out and those  
+With me connected for generations, recipients of His grace,  
+He has made; how potent is Viṣṇu, my benefactor great.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_२९७० - ०४</summary>
@@ -106,7 +123,7 @@ and made us join him for all our seven births:
 (तिरुत्ति) तरिसुगिडन्द तरैयैच् चॆय्गालाम्बडि तिरुत्तुवारैप्पोले, नित्यसूरिगळ् यात्रैये यात्रैयाम्बडि तिरुत्ति। (ऎऩ्ऩैक्कॊण्डु) ऎऩ्ऩैक् कैक्कॊण्डु। ओर् उपायानुष्ठानत्तैप् पण्णुवित्तु ऎऩ्ऩिल्, इप्पोदु इवर्क्कु अपसिद्धान्तमाम्; भगवत्प्रसादत्ताले पॆऱ्ऱारागच् चॊल्लुमदुक्कुम् सेरादु। आऩाल् ऎऩ् सॊल्लुगिऱदु? ऎऩ्ऩिल्; सेऱ्ऱिले विऴुन्द माणिक्कत्तै ऎडुत्तुक् कऴुवि विनियोगम् कॊळ्ळुमाबोले, ऎऩ्ऩै स्वीकरित्तु, ऎऩ्ऩाल् पोक्किक् कॊळ्ळवॊण्णाद पाबङ्गळैयुम् उरुमाय्न्दु पोम्बडि ओट्टि। (ऎमर् इत्यादि) इदुदाऩ् ऎऩ्ऩॊरुवऩळवऩ्ऱिक्के ऎऩ्ऩोडु सम्बन्ध मुडैयार् एऴेऴु पिऱप्पुम् तऩ्ऩैक् किट्टुगैये स्वभावमाक वुडैयोमाम्बडि पण्णिऩाऩ्। (ऎम्बिराऩ् विट्टु वल्लऩ्) ऎऩक्कु उपकारकऩाऩ सर्वेश्वरऩ्, निऩैत्त कार्यम् सॆय्दु तलैक्कट्टवल्लऩ्। सर्वशक्ति माट्टाददुण्डो? व्याप्तियुम् तमक्काग ऎऩ्ऱिरुक्किऱार्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
 
@@ -125,6 +142,7 @@ and made us join him for all our seven births:
 [^7_4_3]: भगवदनुभव-कैंकर्यम् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
 
@@ -134,7 +152,6 @@ and made us join him for all our seven births:
 
 स्वीकार करके मेरे समस्त पापों को मिटाकर, मेरे साथ सम्बन्ध रखने वाली सात-सात पीढ़ियों तक का उद्धार किया है ॥ ४ ॥
 
-</details>
 </details>
 </details>
 
@@ -184,5 +201,21 @@ and made us join him for all our seven births:
 वल्ल ऩॆम्बिराऩ् विट्टुवे। विष्णु ऎऩ्ऱ सॊल्लुक्कु ऎङ्गुम् वियाबित्तवऩॆऩ्ऱदु पॊरुळ्। अव्वाऱु अवऩ् वियाबित्तदु ऎम्बिराऩागैक्काग, ऎऩक्कु उदव, ऒरुवऩैप् पिडिक्क ऊरै वळैयुमाबोले ऎऩ्ऩै वसप्पडुत्त अवऩ् ऎङ्गुम् परविऩाऩ्। ऎऩ्ऩैये कॊळ्ळ अवऩ् वल्लऩाऩबोदु ऎऩ्ऩैच् चार्न्दारैयुम् कॊळ्वदिल् अवऩुक्कु वल्लमैयिल् ऎऩ्ऩ वियप्पु? आग इवऩ् ऎम्बिराऩ् विट्टुवाऩ पडियाले इदिलुम् वल्लऩे। विट्टुवाय् अवर्गळिडम् पुगुन्दु अवर्गळैयुम् ऎमराक्कि ऎम्बिराऩाऩमै कारणमाग ऎमर् पिराऩुमागिऱाऩ् ऎऩ्ऱबडि। वल्लऩ् इत्यादियैत् तऩि वाक्यमागक् कॊण्डमै आगरत्तिलुम् नञ्जीयरुरैयिलुम् काण्गिऱदु। अप्पोदु आक्किऩाऩ् ऎऩ्बदऱ्कु ऎऴुवायॊऩ्ऱु वेण्डुम्। कीऴ्प्पाट्टिलुळ्ळ ऎऴुवाय्क्कु विऩैमुऱ्ऱिल्लै। अङ्गु, मादवऩॆऩ्ऱदे कॊण्डु' ऎऩ्ऱदे इप्पाट्टिल् 'पाडियाडत् तिरुत्ति ऎऩ्ऩैक् कॊण्डु' ऎऩ्ऱु सॊऩ्ऩदऱ्कुम् कारणमाग वेण्डुम्। आगैयाल् अप्पाट्टिल् उळ्ळ कोविन्दऩॆऩ्ऱदे आक्किऩाऩॆऩ्बदऱ्कु ऎऴुवायागलाम्। इऩि, अङ्गु तऩि ऒरु विऩैमुऱ्ऱैच् चेर्त्तुप् पिरित्तुविट्टु, इङ्गे उरैगारर् कॊण्डबडि, 'वल्लऩ् ऎम्बिराऩ् विट्टु' ऎऩ्बदैये मुऩ्ऩे पडित्तु ऎऴुवायाक्कुवदाम्। सिलर् 'वल्लऩ्' ऎऩ्बदैत् तऩियाक्किविट्टु ऎम्बिराऩ् विट्टु ऎऩ्बदै ऎऴुवायाक्कुवर्। (४)  
 ==
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र॥ वर्ल्ल - सर्वशक्तनाद ऒट्टु विष्णुवु (सर्वव्यापकनु), ऎम् पिर्रा - नम्म स्वामिय, गोए - पशुसमृद्धियुळ्ळवनु, कुडक्कू घटलीला लोलनु, कोवर्ल-गोपालकनु, ऎन्नु -ऎन्दु अनेकावृत्ति हेळि कुसित्तु - नर्तनमाडि तेवु - परत्व नन्नू, तन्नॆुम्- तन्न सौशील्यवन्नू, पाडि स्तोत्रमाडि हाडि, आड- सञ्चरिसुवन्तॆ, तिरुत्रि-परिष्करिसि, ऎ नन्नन्नु, कॊण्डु-स्पीक रिसि, ऎण्णॆ-नन्न, पावयुम् - पापगळन्नू, पा-ओडुवन्तॆ, कैत्तु दूर होगलाडिसि, ऎमर् - नम्मवरु, एनॆ सिप्पु म्- एळेळु जन्मगळल्लू, मेवु - तन्नन्ने हॊन्दुव, तन्नॆ- स्वभाववुळ्ळवरागुवन्तॆ र्आ-माडिदरु.
+
+ता॥ सर्वशक्तनाद विष्टुवे नम्म स्वामियु, पशुसमृद्धि युळ्ळवनु, घटलीलालोलनु, गोपालकनु' ऎन्दु अनेकावृत्ति हेळि नर्तनमाडि नानु अवन परत्ववन्नू सौशील्यवन्नू हाडि आडुवन्तॆ नन्नन्नु परिष्करिसि अङ्गीकरिसि, नन्न पापगळन्नॆल्ला ओडिसि, एळु जन्मगळल्लि नम्म वंशदवरॆल्ला तन्नन्नॆ हॊन्दुवन्तॆ अवर विषयदल्लू परमानुग्रहवं माडिरुत्तानॆन्दु तात्पय्य,
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The Āḻvār is lost in admiration of the immense prowess of Lord Viṣṇu, in redeeming him and placing him on a par with the Evcr-free angels in Heaven (*Nitya Sūrīs*), a literal transformation of a base metal into gold. All his sins destroyed, he has been endowed with a mind steeped in the hilarious enjoyment of the Lord’s glory. His amazing simplicity (*Saulabhya*) as Govinda and His transcendence (*Paratva*), side by side. And what more? All those connected with him, Seven generations, back and forth, have been blest likewise. They have been rendered worthy of His grace, looking upon Him as the Sole Refuge, true *to their essential nature*. Sage Vaśiṣṭa who accompanied Bharata to Chitrakūṭa to persuade Śrī Rāma to get back to Ayodhyā, told Śrī Rāma: ‘ātmānaṃ nāti vartetā’ This literally means ‘Don’t exceed yourself’. Some interpret ‘ātmānaṃ’ as Bharata, dear to Rāma like his own life. Śrī Parāśara Bhaṭṭar, however, interprets it as ‘Don’t exceed or give up your essential nature of doing the bidding of your devotees (āṣṛta pāratantriya)’.
+
+\(ii\) ‘Govinda’ has been repeated twice in Śrī Viṣṇu Sahasranāma, yielding two different meanings, viz. (i) The recipient of praise and (2) The redeemer of the Earth (hidden by an Asura). The better known meaning is one possessing cows. Śrī Kṛṣṇa was coronated as ‘Govinda’ by Devendra, after the former’s glorious protection and preservation of the pastoral life of the whole community *in tact*, by holding aloft Mount Govardhana for a whole week. This is indeed a unique wealth acquired by the Lord, come down to Earth, which cannot be had even in the Eternal Land,. Śrī Vaikuṇṭha.
+
+\(iii\) *Pot-dancing*: Even as the affluent Brahmins resort to the performance of ‘Yāgas’, the Shepherds, in affluence, indulge in sports like pot-dance-with pots piled one over the other, on the head and both the shoulders. The dancers will throw up pots alternately using both hands, without disturbing the equilibrium of the piled-up pots. Lord Kṛṣṇa, as a member of the cowherd community, naturally participated in all such sports and revelled, rather excelled!.
 </details>
 </details>

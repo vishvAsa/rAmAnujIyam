@@ -4,6 +4,14 @@ title = "+०१ ऒरुनायहन् ऒरुनायहमाय्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+श्रीमान्नारायणः स्वाम्यनुगुणमकुटः वीरदामाङ्कमौलिर्  
+दुर्दान्तारातिहन्ताऽद्भुतनियततनुः कल्पपाथोधितल्पः ।  
+विश्वाद्यं ज्योतिरुर्वीधरफणिशयनो वेदरूपस्वकेतुर्  
+निर्धूताशेषदोषः प्रभुरथ कथितः सुस्थिरैश्वर्यसीमा ॥ (4-1) 45
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 आद्ये चतुर्थशतके दशके शठारिस्  
@@ -32,7 +40,7 @@ title = "+०१ ऒरुनायहन् ऒरुनायहमाय्"
 कीऴ् मूऩ्ऱुबत्तालुञ् जॊऩ्ऩ पुरुषार्त्तत्तुक्कु उपायत्तै अडियिले अऱुदियिडुगिऱार्। इव्वडियऱियादारिऱे उपायान्दरङ्गळागिऱ विलक्कडिगळिऱ् पोगिऱवर्गळ्। इवर्क्कु निरवदिगप्रीतियोडेयिऱे, कीऴिल् तिरुवाय्मॊऴियिऱ् सॆऩ्ऱदु। तामुम् कुऱैवऱ्ऱु, पऱ्ऱिऩार् कुऱैयुम् तीर्क्कवल्लराम्बडियिरुन्दार् कीऴ्। संसारिगळैप्पार्त्तु, \`नीङ्गळ् पऱ्ऱिऩ विषयङ्गळ् तण्णिदाऩबिऩ्बु अवऱ्ऱैविट्टु स्रियःपदियैप् पऱ्ऱुङ्गोळ्’ ऎऩ्ऱु परोपदेश प्रवृत्तरागिऱार्। “वीडुमिऩ् मुऱ्ऱ\*त्तिलुम् परोपदेशम् पण्णिऩार्; “सॊऩ्ऩाल् विरोद\*त्तिलुम् परोपदेशम् पण्णिऩार्; इत्तिरुवाय्मॊऴियुम् परोपदेशमाय् इरुन्ददु; इवैयॆल्लावऱ्ऱिलुम् ऎल्लावर्त्तङ्गळुम् उण्डेयागिलुम् ऒऩ्ऱुक्कु ओरर्त्तत्तिले नोक्कायिरुक्कुम्। “वीडुमिऩ्मुऱ्ऱ\*त्तिल् \`इतरविषय वैराक्यपूर्वकमाग भगवत्पक्तियैप् पण्णुङ्गोळ्’ ऎऩ्ऱार्; “सॊऩ्ऩाल्विरोद\*त्तिल् ‘भगवदर्हमाऩ करणङ्गळैक्कॊण्डु पिऱरै स्तुदियादे सर्वेश्वरऩै स्तुदिक्कप् पारुङ्गोळ्’ ऎऩ्ऱार्; इदिल् ‘इवर्गळ्दाऩ् इतरस्तोत्रम् पण्णुगिऱदु सिलप्रयो जनत्तुक्कागवायिरुक्कुमिऱे’ ऎऩ्ऱु अवऱ्ऱिऩुडैय अल्बास्त्तिरत्वादि दोषबूयस्तैयै अरुळिच्चॆय्गिऱार्। ऐश्वर्यम् अल्बास्तिरत्वादि दोषत्तै युडैत्तागैयाले तण्णिदु; आत्मलाबम् अबुरुषार्त्तमाय्क्कॊण्डु निलैनिऱ्कुमागैयाले तण्णिदु; इप्पडि ऐश्वर्य कैवल्यङ्गळुक्कु उण्डाऩ तण्मैयैच् चॊल्लि, \`सर्वेश्वरऩागिऱाऩ् समस्तकल्याणगुणात्मगऩाय् सर्वापेक्षिदप्रदऩायिरुप्पाऩॊरुवऩ्; आऩबिऩ्बु, अवऱ्ऱैविट्टु भगवत्पजनम् पण्णप्पारुङ्गोळ्’ ऎऩ्ऱु इङ्ङऩे भगवत्समास्रयणत्तुक्कु उण्डाऩ नऩ्मैयै उबबादियानिऩ्ऱुगॊण्डु, परोपदेशप्रत्रुत्तरागिऱार्। इवर्दाम्, संसारिगळ् तान्दराय् वन्दु \`ऎङ्गळुक्कु हितञ्जॊल्लवेणुम्’ ऎऩ्ऩ, सॊल्लुगिऱारऩ्ऱे; पिराट्टियुम् श्रीविबीषणाऴ्वाऩुम् रावणऩै नोक्कि हितञ्जॊऩ्ऩाऱ्पोलेयिरुप्पदॊऩ्ऱिऱे; (प्रदीप्तम् सरणम् यथा) – वॆन्दु अऱ्ऱ क्रुहत्तिले \`ऒरुगम्बागिलुम् किडैक्कुमो?’ ऎऩ्ऱु अविक्कप् पार्प्पारैप्पोले।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - १</summary>
 
@@ -48,6 +56,7 @@ title = "+०१ ऒरुनायहन् ऒरुनायहमाय्"
 "प्रदीप्तं शरणं यथा ॥" दग्ध-गृहे "एकं काष्ठं वा लभ्येत किम् ?" इति गृहं यथा श्लथयन्ति ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - १</summary>
 
@@ -55,5 +64,15 @@ title = "+०१ ऒरुनायहन् ऒरुनायहमाय्"
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+The last centum ended on a very happy note, an exuberant Āḻvār, gratefully conscious of the felicities showered on him by a loving Lord, declaring that he is above wants of any kind and free from afflictions of any kind. Just the opposite is, however, the plight of the ‘Saṃsāris’ (worldlings), and it was out of an irrepressible fellow-feeling and deep compassion that the Āḻvār tried to bring them all, on a par with him and advised them in III-9 (coṉṉāl virōtam) to give up running after the petty humans and their petty wealth. The desired response was, however, not forthcoming presumably because the men whom the Āḻvār then addressed were thinking in terms of somehow enriching themselves by waiting on the so called earthly potentates. And yet, the Āḻvār’s tender solicitude turns his attention on to them once again, and that too, so soon. In this decad, he impresses upon his addressees that, for all their mountainous labours, they get much less than a mouse, in return, the so-called wealth they acquire being after all much-too-flimsy and fleeting. So saying, the Āḻvār calls upon these straying subjects to realise the importance of holding on to the Supreme Lord as an end in itself, the wealth supreme and everlasting.
+
+In VII-16 of Bhagavad Gītā, the Lord has referred to four types of votaries propitiating Him. These are: (1) Ārta, the sorrow stricken ones who wish to get back their lost wealth; (2) *Arthārthī*, the poor men craving for wealth and power, (3) Jijñāsu, the seeker of the self, that is, emancipation from the cycle of birth and death and enjoyment of the disembodied soul in the ultra-mundane sphere, known as ‘Kaivalya Mokṣa’ and (4) Jñāni, the gnostic, fully alive to the essential nature of the Individual Soul as the sole servitor of the Lord, seeking the Lord as the final goal and looking upon Him as the sole Means for attaining the end in view.
+
+All the four categories of supplicants have, however, been labelled as ‘Sukṛts’ (persons with good deeds to their credit) although all but the ‘Jñānis’ would, strictly speaking, deserve to be termed as ‘Dhuṣkṛt’, craving, as they do, for the lower or inferior fruits. This is because all of them seek whatever they want from the Supreme Lord, instead of committing the further transgression of cooling their heels elsewhere, that is, at the door steps of the minor deities or the so-called earthly magnates. Of course, the Lord would no: mince matters any more, and He brings out, in un-ambiguous terms, the special greatness and glory of the ‘Jñāni’ in the three succeeding ślokas (7-17 to 19). The Jñāni, engrossed in the Lord as the highest goal, is dear to the Lord beyond words, and is looked upon by the Lord as His very self. The Āḻvār is only echoing this theme in this decad, pointing out the Superior stance of the Jñāni, which the people of the world should strive after, and deprecating the pursuit after the intransient riches and the inferior goal of ‘Kaivalya Mokṣa’.
+
+For facility of recapitulation it may be pointed out that the Āḻvār has been similarly addressing the world, off and on, with an eye on its uplift and deliverance, vide 1-2, II-8, IIḷ-6 and III-9.
 </details>
 </details>

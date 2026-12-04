@@ -33,6 +33,20 @@ who carries a discus and rests on five-headed Adisesha?”
 
 नम्म हागॆ, सङ्कटक्कॊळगाद पूर्णचन्द्रने, नीनु इदुवरॆगॆ करिय आकाशद इरुळन्नु तॊलगिसिदॆ ऎन्दु भ्रमॆगॊण्डु \(हॆम्मॆपट्टु\) क्षीणीसुत्तिरुवॆ. आद्दरिन्द, ऐदु हॆडॆगळ सर्पद हासुगॆय मेलॆ इरुव चक्रायुधधारियाद भगवन्तन सत्यवाद मातुगळन्नु केळि निन्न देहद प्रकाशवन्नु तोर्पडिसुत्तिरुवॆयल्लवे? 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+हे चन्द्र ! किं क्षयवशोऽसि कलावशेष- स्त्वं मादृशोऽद्य गगने न तमोऽपहारी । किं त्वं द्विजिह्नशयनस्य सुचक्रिणस्तत् सत्यं वचो बत ! निशम्य कलाविहीनः ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Worn out like us, you withering Moon!  
+These days, the dark sky you don’t illumine;  
+You have, it seems, lost your erstwhile sheen,  
+Misled by the utterance of the Lord who the discus holds,  
+Reclining on the serpent with its five hoods.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_२९०६ - ०६</summary>
@@ -109,7 +123,7 @@ who carries a discus and rests on five-headed Adisesha?”
 “आऴिप्पॆरुमाऩार् मॆय्वाचकम्” ऎऩ्ऩवे “पॊय्” ऎऩ्ऱु प्रसिद्धमायिरुक्कुम्पोले काणुम्! पॊय्यॆऩ्ऩादॊऴिवाऩॆऩ्ऩॆऩ्ऩिल्; “पॊय्” ऎऩ्ऩिल् – नाट्टार् पॊय्योबादियामे। अवर् “एतद्व्रतम् मम” ऎऩ्ऱ वार्त्तै केट्टे नीयुम् इप्पडि अगप्पट्टदु? इप्पोदु उदवामैयाले “पॊय्” ऎऩ्ऱिरुक्किऱाळिऱे। रामावतारत्तिल् मॆय्युम् कृष्णावतारत्तिल् पॊय्युमिऱे आश्रितर्क्कुत् तञ्जम्। (उऩ् मॆय्न् नीर्मै तोऱ्ऱाये) उऩ् वडिविल् ऎऴिल् इऴन्दायागादे? दर्चनीयमाऩ तण्णळियेयाय् लोकोबगारगमाऩ उऩ् उडम्बिऩ् ऒळियै यागादे इऴन्ददु?
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
 
@@ -136,6 +150,7 @@ who carries a discus and rests on five-headed Adisesha?”
 [^1_6_4]: लक्षणया ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
 
@@ -143,7 +158,6 @@ who carries a discus and rests on five-headed Adisesha?”
 
 + हे पूर्णचन्द्र ! शारीरिक शिथिलता वाली हम लोगों के समान, तुम इस समय आकाश में विद्यमान प्रबल अन्धकार का निरास करने में समर्थ नहीं हो रहे हो, अपितु अपनी कान्ति घटने से क्षीण हो गये । तथा पञ्चमुखी शेषशय्या पर शयन करने वाले चक्रस्वामी भगवान् के 'सत्यवचन' को सुनकर अपने शारीरिक सौन्दर्य खो चुके हो । ( यहाँ पर सत्यवचन का व्यंग्यार्थ असत्यवचन विवक्षित है ) ॥ ६ ॥
 
-</details>
 </details>
 </details>
 
@@ -186,5 +200,22 @@ who carries a discus and rests on five-headed Adisesha?”
 इङ्गु नालाम् अडिवेऱु पट्टिरुक्किऱदु। 'विश्रुत्य भोः स्थगितगौः विच्रुत्य पो: स्तगिद कौ:' ऎऩ्ऱवाऱु वेऱुबाडमुमिरुक्कलाम्। (६)  
 ==
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र नैवु आय - कैथिल्यवे स्वभाववागि उळ्ळ, ऎम्मॆपोल - नम्महागॆये नामदियॆ-(दिनगळु अतीतवागि कलामात्रवाद चन्द्रने नि-तेजोरूपियाद नीनु इन्नु - ई कालदल्लि, मै- काडिगॆयन्तिरुव, र्वा-आकाशदल्लिरुव, इरुळ्-कत्तलॆयन्नु, आक शराय्-नाशपडिसुवुदिल्ल, माानु निस्तेजनागि, तम्मुदि क्षीण नागुत्तिद्दीयॆ, आल्-आदुदरिन्द ऐनाय्-बहुमुखगळुळ्ळ (आ नालिगॆ 
+द्वितीय शतक. 
+123 
+युळ्ळ), अरव मेल्-शेषनॆम्ब शयनदमेलॆ, आ-चक्रधरनाद, पॆरुमानार् - स्वामिय, मॆय्-सत्यवाद (भावदल्लि-बरी सुळ्ळाद), वाशकम-मातन्नु केट्टु-केळि, र्उमॆय्-निन्न शरीरदल्लि, नी तेजस्वित्ववन्नु, तोणाये होगलाडिसिकॊण्डॆयो?
+
+ता॥ ऎलै चने !, नीनू नन्न हागॆये शैथिल्यवन्नु हॊन्दि कलामात्रनागिद्दीये, आकाशदल्लिरुव अन्धकारवन्नु नीनु नाशपडिस लारॆ, निजस्कनागि क्षीणनागुत्तिद्दीयॆ, इदन्नॆल्ला नोडिदरॆ सुळ्ळु प्रतिज्ञॆगळन्नु माडिद आ शेषशायियाद चक्रपाणिय मातन्नु सत्य वॆन्दु नम्बि नन्न हागॆये नीनू निन्न तेजस्सन्नॆल्ला नाशपडिसिकॊण्डिरु वन्तिदॆ-ऎन्दु भाववु.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The Moon waxes and wanes because of its different phases, but Parāṅkuśa Nāyakī attributes the waning of the Moon and the resultant diminution of its brightness to a mental malady, on a par with her own.
+
+\(ii\) In her present state of mental depression, the Nāyakī is so sore with the Lord that she says that the Lord’s utterances should not be taken at their face value. No doubt, Śrī Rāma averred that his tongue shall never lie. Unfortunately, however, the Āḻvār reproaches the Lord as being double-tongued like the serpent on which He reclines. The serpent has a double-forked tongue in each of its hoods and here is a serpent with five hoods. And then, it was with His discus that the Lord covered the Sun and converted day into the illusory night; thus, the discus was a pawn in the game, an accomplice of the Lord for carrying out the strategy. If, as Śrī Rāma, the Lord scrupulously adhered to truth, as Śrī Kṛṣṇa, He would not mind swerving from it, if thereby He could do a good turn to His devotees. It could not, therefore, be said that the Lord was guilty of falsehood, merely sticking to the letter with academic zeal, without going into the spiritbehind His actions. The Lord is beneficial to His is devotees both ways, by adhering to the truth, as Śri Rāma did, and swerving from it, as Śrī Kṛṣṇa did. Nunipiḷḷai observed: “We seek shelter alike in Rāma’s truthfulness and Kṛṣṇa’s diplomacy (seeming falsehoods).
 </details>
 </details>

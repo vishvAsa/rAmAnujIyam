@@ -36,6 +36,23 @@ I am your servant, what should I do?
 
 वैकुण्ठ ऎम्बुदु ऎल्लो दूरदल्लिदॆ. ऎल्लोऎष्णु दूरवो यारिगॆगॊत्तु? आद्दरिन्द ई कलियुगदल्लि भगवन्तने अर्चामूर्तिगळ रूपदल्लि अनेक दिव्यदेशगळल्लि नॆलॆसि नमगॆ इल्ले, ई भूलोकदल्ले वैकुण्ठदल्लि इरुवन्तॆ दर्शनवीयुत्तिद्दानॆ. अन्तह ऒन्दुक्षेत्रवे केरळदल्लिरुव तिरुक्काट्करै. आ दिव्यक्षेत्रदल्लि कन्नैदिलॆयपुष्पम बीदिबीदिगळल्लू परिमळबीरुत्तिवॆ. अल्लि ऊर सुत्तलू कॊळगळल्लि आपुष्पगळु अरळिवॆ, अल्लिस्वामियु विराजमाननागिद्दानॆ. अवन सौन्दर्य वन्नू, कल्याणगुणगळन्नू, अवनॊडनॆ नानु सेरिद ऒन्दॊन्दु क्षणवू नन्न मनवन्नु करगिसुत्तिदॆ. अवनन्नु मरॆयोणवॆन्दरॆ, अवन विषयदल्लिरुव नन्नप्रीतियु नन्निन्द तडॆयलारदष्टु उक्कि हरि युत्तिदॆ. अय्यो\! अवन गुणगळन्नु अनुभविसुव नन्नचपलवन्नु हेगॆ नियन्त्रिसलि?” ऎन्दु आऴ्वाररु दुःखपडुत्तारॆ.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+उरुकु मालू नेअम्  
+वीधीषु दिव्यकुसुमावलिसौरभश्री-  
+पूर्ण च कालकरै - महापुरमाश्रितं तम् ।  
+नवमशतकम् ।  
+स्मृत्वा ऽस्ति मायिन मिदं मम चित्तमार्दै ! संवर्धतेऽभिलषितं मम किन्नु कुर्याम् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+What can this doting vassal do, whose love knows no bounds  
+Unto the mystic Lord, Who in Tirukkāṭkarai resides lovingly,  
+Whose streets are perfumed with scarlet lily?  
+As I do His wondrous traits contemplate, my heart thaws down
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३७२८ - ०१</summary>
@@ -62,7 +79,7 @@ I am your servant, what should I do?
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
 
@@ -86,6 +103,7 @@ I am your servant, what should I do?
 [^6_1_2_2]: प्लवसाहाय्येन बाहुभ्यां तरणे प्रवृत्तस्य प्लवे भिन्ने बाहुतरणे यथाऽशक्यं तथा ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
 
@@ -93,7 +111,6 @@ I am your servant, what should I do?
 
 + छोटी-बड़ी सब वीथियों में जहाँ नील कमलों की सुगन्ध व्याप्त है, ऐसे तिरुक्काट्करै दिव्यदेश में सप्रेम विराजमान आश्चर्यस्वरूप परमात्मा के आश्चर्यमय सौन्दर्य, शीलादि गुणों का चिन्तन करते समय हाय ! प्रत्येक चिन्तन में मेरा हृदय पिघल रहा है । मेरा मनोरथ, आत्मा में न समाता हुआ ऊपर वह रहा है, अर्थात् बढ़ रहा है । हाय ! चपल चित्त मैं अब क्या करूँ ? ॥ १ ॥
 
-</details>
 </details>
 </details>
 
@@ -137,5 +154,17 @@ I am your servant, what should I do?
 ऎऩ् सॆय्गेऩ् - ऎऩ्ऩ सॆय्य मुडियुम्?  
 इरुत्तुम् वियन्दु (८।७) ऎऩ्ऱ तिरुवाय्मॊऴियिल् मॊऴिन्दबडि अवऩ् मिक्क प्रणयत्तोडु ऎऩ्ऩुडऩ् कलन्द कलवियै निऩैक्क निऩैक्क - अवऩ् मायमयक्कुगळुम्, मणिक्कुऩ्ऱमॊऩ्ऱे यॊत्त तिरुमेऩियऴगुम् सॆव्वाय् मुऱुवलुम् सुडर्क्कुऴैयुम्, कळिऱ्ऱुक्करुळ् सॆय्यवाऩ विरैवुमिव्वाऱाऩ रूबगुण सेष्टिदङ्गळ् ऎल्लाम् निऩैवुऱ नॆञ्जम् उरुगा निऱ्किऱदु। निऩैक्काम लिरुक्कलामॆऩ्ऱाल् वेट्कै वळर्न्दु निऩैक्कच् निऩैक्कच् चॆय्गिऱदु। ऎऩ्सॆय्गेऩ् ? नॆञ्जै उऱुगामल् निऱुत्तवो, वेट्कैयैक् कुऱैक्कवो, अवऩ् कुणङ्गळैक् कादिल् कॊळ्ळामलिरुक्कवो, ऎऩ्ऩालागादे ऎऩ्ऱबडि।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र तॆरुवु ऎल्लाम्-बीदिगळल्लॆल्ला, कावि-शॆनीरॆम्ब पुष्पद कम्म-परिमळदिन्द भरितवाद, तिरुक्काळ-तिरुक्काळरॆयॆम्ब दिव्य क्षेत्रदल्लि, मरुविय आदरदिन्द वासमाडुव, मार्यत्र – आश्चय्य भूतनाद स्वामिय, माय-मायाचेष्टितगळन्नु, निनै तॊड स्मरिसुववरॆगू नॆ -मनस्सु, उरुकु-द्रवीभूतवागुवुदु. उयिरिगॆ परमनि-आत्माविगॆ सहिसलारदहागॆ, वेयुम्-प्रीति शयवू, पॆरुकुम् – उक्कि बरुत्तिदॆ. आल्-अय्यो ! तॊर्नॆ- अत्यन्त चपलनाद नानु, ऎण्णॆ कॆर्य-एनु माडलि?
+
+ता॥ बीदिगळल्लॆल्ला शॆणै नीर्‌ पुष्पद परिमळदिन्द भरितवाद तिरुक्काळ्ळरैयॆम्ब दिव्य क्षेत्रदल्लि आदरदिन्द वासमाडुव स्वामिय मायाचेष्टितगळन्नु स्मरिसुवागलॆल्ला नन्न मनस्सु द्रवीभूत वागुवुदु. नन्न आत्माविगॆ प्रेमातिशयवू उक्कि बरुत्तिदॆ. अय्यो! अत्यन्त चपलनाद नानु एनुमाडलि ?
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+The Āḻvār wants to know how to stem the on-rush of his Godlove and the resultant melting down of his heart, so as to remain steady and stable and enjoy the Lord at Tirukkāṭkarai. But this is next to impossible because he is overwhelmed by the Deity’s extra-ordinary love and condescension. The heart is the principal functionary for enjoyment and if it gives way, no enjoyment would be possible, like unto the predicament of a man, launched into a river in spate, whose rubber raft starts leaking, right at the commencement. How can the poor little thing, the Āḻvār’s soul, smaller than a spec, contain his God-love, full and flooding? The streets of the pilgrim centre are full of fragrance all over, without distinction of main roads and by-roads and lanes and if this is the case with the exterior, what to say of the interior, the Sanctum where the Deity, the very embodiment of fragrance, ‘Sarva gandaḥ’ as the scriptures put it, stays!
 </details>
 </details>

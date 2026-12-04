@@ -4,6 +4,14 @@ title = "+०७ पिऱवित्तुयरऱ ञानत्तुळ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+सच्-चित्ताकर्ष-हेतोर् अघ-शमन-निधेर् नित्य-भोग्यामृतस्य  
+त्यागे हेतूज्झितस्य, **प्रवहद्**-उपकृतेर् **दुस्त्यज**-स्वानुभूतेः ।  
+त्यागाकाङ्क्षा-**निरोद्धुः** श्रित-हृदय-पृथक्-कार-**नित्याक्षमस्य**  
+स्वात्म-श्लिष्टस्य गायच्-**छ्रम-हर**-यशसः **सेवनं** स्वाद्व् **अवोचत्** ॥ (1-7) 18
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 पुंसः, श्रियः, प्रणयिनः, पुरुषार्थ-सीम्नः  
@@ -35,7 +43,7 @@ title = "+०७ पिऱवित्तुयरऱ ञानत्तुळ�
  श्रियःपदियाय्, समस्तकल्याण गुणात्मकऩाय्, सकलात्माक्कळुक्कुम् शेषियाय्, निरतिशयानन्दयुक्तऩाय्, “एष ह्येवानन्दयाति” ऎऩ्गिऱबडिये तऩ्ऩैक् किट्टिऩारैयुम् आनन्दिप्पिक्कक्कटवऩाय्; मोक्षदशैयिल् अनुभवम् इऩिदागिऱदुम् अवऩैप्पऱ्ऱि वरुगैयाले यिऱे; अप्पडिये आश्रयणमुम् अवऩैप्पऱ्ऱि वरुगैयाले भोगरूपमा यिरुक्कुमिऱे। इप्पडि साधनसमयमे तॊडङ्गि इऩिय विषयत्तैप् पऱ्ऱानिऱ्कच् चॆय्दे, अवऩैविट्टु क्षुद्रप्रयोजनत्तैक् कॊण्डु अगलुवदे! ऎऩ्ऱु केवलरै निन्दियानिऩ्ऱु कॊण्डु इत्तैयॊऴियिल् ताम् उळरागादबडि तमक्कु इऩिदायिरुक्कैयाले इव्वाश्रयणत्तिऩुडैय इऩिमैयैच् चॊल्लित् तलैक्कट्टुगिऱार्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ७</summary>
 
@@ -52,6 +60,7 @@ title = "+०७ पिऱवित्तुयरऱ ञानत्तुळ�
 [[P155]]
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ७</summary>
 
@@ -59,7 +68,6 @@ title = "+०७ पिऱवित्तुयरऱ ञानत्तुळ�
 
 भगवान् गीताचार्य कहते हैं - 'हे अर्जुन ! इस आराधन रूपी धर्म के प्रति विश्वास पूर्वक त्वरा रहित पुरुष, किये गये अपराधों को क्षमा कर चेतनों को सन्मार्ग पर चलाने वाले मुझ सर्वेश्वर को छोड़कर, अपने स्वरूप का विनाशक संसार का आदर करके पतन की ओर अग्रसर हो रहे हैं ।' इस धर्म में अप्रत्यक्ष परमात्मा भी साधक के प्रत्यक्ष गोचर हो जाते हैं, एवं आराध्य रसमय होने से उनका आराधन भी आरम्भ से ही सरस होता है । आराध्य श्रीप्रभु श्रियः पति समस्त कल्याण गुणों के आश्रय सर्वशेषी एवं असीम आनन्द से युक्त होने से अपने आश्रित भक्तों को भी वैसा ही आनन्द प्रदान करते हैं । परम प्रेमास्पद भगवान् का आराधन, लौकिक पुरुष के आराधन के के समान दुःखरूप न होकर सुख रूप है तथा मोक्ष दशा में भी प्रार्थनीय होने से परम पुरुषार्थ है । इस प्रकार साधन दशा से सुमधुर भगवत्समाराधन के प्राप्त होने पर भी अहो ! कुछ लोग, स्वल्प फल, लेकर उसे छोड़ देते हैं । स्वयं आल्वार के लिये जीवनाधार होने से यह परमभोग्य है ।
 
-</details>
 </details>
 
 <details><summary>Rangaswami - ईडु (en - प्रवेशम्)</summary>
@@ -104,5 +112,10 @@ The Āḻvār through this decade disregards the kevalars ‘one who is situated
 
 [^1_7_7]: By thinking of the line, eṉṉuḷ irāṉ eṉil, piṉṉai yāṉ [[oṭṭvēṉō?|oṭṭuvēṉō?]] ‘the Lord has entered into my heart, will I ever let Him go?’ (TVM 1.7:6), the Commentator observes as, ‘Nammāḻvār sustains himself because of the sweetness of being associated with the Lord’.
 </details>
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+Easy worshippability apart, the Lord should also be adorable.. We see around quite a few persons whom it is easy to please but we don’t like to court as there is nothing attractive or prepossessing in them. This decad shows that the Lord is highly adorable because of His extraordinary sweetness. As Nampiḷḷai would have it, the Lord is adorable to such an extent that He grows envious of His devotees and wants to adore them, in turn, having Himself tasted the sweetness of adoration. In śloka ‘manujatva tiroitena.........’ of Pādukā Sahaśram, Śrī Vedānta Deśika observes that, unlike the previous Avatāras when the Lord came all alone, He assumed four forms when He came down as Śrī Rāma and the three younger brothers. The purpose behind this was to adore His own pair of sandals which have a high reputation of their own. This He did in His other form as Bharata. Had Rāma come alone, He couldn’t have achieved this purpose.
 </details>
 </details>

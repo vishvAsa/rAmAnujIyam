@@ -4,6 +4,14 @@ title = "+०२ मिन्निडैय मडवार्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+पूर्णत्वाद् गोपनारीजनसुलभतया लोलनादम्बुराशेर्  
+न्यग्रोधाग्रेशयत्वाद् अरिसुभगतया श्रीमहीवल्लभत्वात् ।  
+निर्दोषोत्तुङ्गभावान् निरवधिकयशस्सद्वशीकारिदृक्त्वान्  
+मोक्षस्पर्शेच्छया च स्वयमभिसरतीत्याह कृष्णं शठारिः ॥ (6-2) 71
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 तावद्विलम्बम् असहन् प्रणयेन रोषात्  
@@ -14,7 +22,7 @@ title = "+०२ मिन्निडैय मडवार्"
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००, प्रवेशम्)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - २</summary>
 
@@ -100,6 +108,7 @@ title = "+०२ मिन्निडैय मडवार्"
 [^2_0_4_8]: श्री रामस्य ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - २</summary>
 
@@ -124,5 +133,11 @@ title = "+०२ मिन्निडैय मडवार्"
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+In this decad, the Āḻvār strikes an entirely new note, making a bold departure, rather, in refreshing contrast to the earlier ones. The Saint, who was hitherto pining for the Lord’s presence and crying out his heart, now keeps Him at bay, when He eventually turns up in post-haste (even as He rushed to Gajendra’s aid) in response to the Nāyakī’s piteous appeal in the last decad, conveyed to the Lord through her special emissaries. The Nāyakī resents the Lord’s delayed appearance and arraigns Him for having strayed elsewhere, making love to the damsels of His special preference and He is being asked to go back to them. The door is shut against Him, a movement in the contrary direction indeed! But there is nothing uncommon about this, as this is a natural ingredient of convivial love, which is super-sensitive to, and extremely intolerant of the lapses on the part of either partner, the overzealous female, in particular, being critical of the remotest risk of alienation of the male from her, by his getting under the spell of any other lady-the characteristic feminine jealousy, keen and cruel. Actually, the Nāyakī’s pangs of separation even egged her on to the extreme step of putting an end to her life, rather than eking out a miserable existence.
+
+Of the nine kinds of relationship subsisting between the Lord (Super Soul) and the Individual Soul, as set out in the Śloka “Pitā ca rakṣakaḥ Śeṣī, Bharthā Jñeyo Ramāpatiḥ.....” the husbandwife relationship is attracted here. The strained relationship such as the one exhibited in this decad, did subsist, as a temporary phase, between Lord Kṛṣṇa and the Gopīs. The Nāyakī would now seem to have got into the mood of the Gopīs. Similar treatment is noticeable in Kulaśekara Āḻvār’s Perumāḷ Tirumoḻi (of Ērmalar Pūṅkuḻal) and Tirumaṅkai Āḻvār’s Periya Tirumoḻi (Kāṭil Kaṭippiṭṭu).
 </details>
 </details>

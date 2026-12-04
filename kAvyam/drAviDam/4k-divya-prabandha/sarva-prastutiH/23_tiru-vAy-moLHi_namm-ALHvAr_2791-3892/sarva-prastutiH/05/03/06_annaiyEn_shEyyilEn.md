@@ -37,6 +37,26 @@ the king of rich Dwarapuri, the ancient god of gods:”
 
 गॆळतियरे, शाश्वतवाद नित्यसूरिगळ ऒडॆयनू, सुन्दरवाद द्वारकापुरिय ऒडॆयनू, नीलमणिवण्णनू, आद, वासुदेवन बलॆयल्लि नानु सिक्किबिद्दिद्देनॆ. इन्नु नन्न तायि एनु माडिदरेनु? नीवू नन्न आशॆयन्नु बिडि \(निमगू नन्नआशॆ बेड\) 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+हे! सख्यः ! प्रथम सूरिसरणे द्वारकाधीशितुः पाशे७हं कलिता७स्ट्हो ! मणिनिभश्रीवासुदेवात्मनः । आशा मास्तु ततो७त्र मां प्रति तु वः किं  
+मातृकृत्याद्भवेत् ? किं स्यारजनप्रवादवचनात्सर्वं वृधा भाति मे ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+It matters not, my mate, what the mother says  
+Or the folks around, leave me alone, will you?  
+Ensnared am I by Vācutēvan of sapphire hue  
+Prince of Tuvārakai, the city beautiful, chief of ‘*Nityas*’.
+
+### Notes
+
+\(i\) *Nityas*—the ‘Nitya Sūrīs’ or the Eternal Heroes, the ever-free angels in heaven.
+
+\(ii\) Finding the Nāyakī implacable, her mates tried to impress upon her that, by her conduct, she would only imperil the life of her mother and it would be a terrible loss, all round—the Lord hasn’t come to her, her mother would die and the folks around would heap abuses on her. But the Nāyakī tells them that, entranced as she is by the bewitching looks of Lord Kṛṣṇa, Prince of Dvārakā, all the above considerations would be of no avail and that they would do well not to pin their hopes on her any more. Actually, she has lost alike her vision and heart unto her Lord.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३२६० - ०६</summary>
@@ -79,7 +99,7 @@ the king of rich Dwarapuri, the ancient god of gods:”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
 
@@ -105,6 +125,7 @@ the king of rich Dwarapuri, the ancient god of gods:”
 [^261_3]: भरत कैकेयीवत् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
 
@@ -112,7 +133,6 @@ the king of rich Dwarapuri, the ancient god of gods:”
 
 + हे सखियो ! इस से आगे आप लोग, मेरे प्रति अपनी आशा छोड़ दो; क्योंकि अब मैं, नित्यसूरियों के निर्वाहक, आदिपुरुष, द्वारिकाधीश, नीलमणि के समान कान्ति वाले वसुदेवनन्दन के जाल में फँस गई हूँ । अतः माँ कुछ भी करें, अर्थात् जीवित रहें या मरें; तथा ग्रामीण लोग, कुछ भी कहें, मुझे कोई प्रयोजन नहीं ॥ ६ ॥
 
-</details>
 </details>
 </details>
 
@@ -161,5 +181,10 @@ the king of rich Dwarapuri, the ancient god of gods:”
 तुवराबदि। त्वारवदि ऎऩ्ऱ सॊल्लिऩ् तिरिबाम् इदु।   
 वलैयुळ् 'कल्याण कुणङ्गळागिऱ वलैयुळ्ळे' ऎऩ्ऱ आगरत्तिऱ्किणङ्ग, मुऩ्ऩै इत्यादियिऩाल् कुऱिप्पिट्ट कुणङ्गळिल् ईडुबाट्टैक् कॊळ्ग। 'अवऩ् ऎऩ्ऩैक् कुऱित्तु नोक्किऩ नोक्किलुम् पुऩ्मुऱुवलिलुम्' ऎऩवुम् ईट्टिलुळदु। "'कमलक्कण् ऎऩ्ऩुम् नॆडुङ्गयिऱु' (नाच्। १४।४।) ऎऩ्ऱबडि ऎम्बॆरुमाऩार् तिरुक्कण्गळैक्काट्टि अरुळिऩार् आऴ्वार्दिरुवरङ्गप्पॆरुमाळरैयर् वलैयाग अबिनयित्तुप्पाडुम्बोदु" ऎऩवुम् अङ्गे ऐदिह्यम् अऱिविक्कप्पॆऱ्ऱदु। (६)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+ता॥ प्रियसखियरे! नित्यसूरिगळिगॆ अधिपतियागियू, द्वारका धीश्वरनागियू, मणिवर्णनागियू इरुव वासुदेवन बलॆयॊळगॆ नानु सिक्कि बिट्टॆनु नन्नन्नु कुरितु निमगॆ आशॆयु बेड (ई दशॆयल्लि) तायियु एनुमाडिदरॆ एनु प्रयोजन ? ऊरिनवरु एनु हेळिदरॆ एनु फल ? (सर्ववू व्यर्थवॆन्दु भाववु)
 </details>
 </details>

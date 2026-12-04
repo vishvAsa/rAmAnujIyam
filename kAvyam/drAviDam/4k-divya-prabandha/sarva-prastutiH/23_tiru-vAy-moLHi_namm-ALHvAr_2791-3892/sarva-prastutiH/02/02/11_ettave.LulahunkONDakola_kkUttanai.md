@@ -32,6 +32,21 @@ they will have no trouble in their life:
 
 स्तुतिसलु, एळु लोकगळन्नू अळॆदुकॊण्ड \(उद्धरिसिद\) सुन्दरवाद नाट्यनिपुणनन्नु कुरितु तिरुक्कूरुहूरिन शठगोपन मातुगळाद सुप्रसिद्धवाद ऒन्दु साविर पाशुरगळल्लि ई हत्तु पाशुरगळिन्द स्तुतिसतक्कवरिगॆ यावॊन्दु कॊरतॆयू \(न्यूनतॆयू\) इरुवुदिल्ल. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+व्यं समस्त जगतामपि मानवलं रम्याकृतिं शतरिपुः कुरुकापुरीशः ।  
+खं सहस्रमनदद्दशकं च दिव्यं  
+तदनत्र पठतां न हि दोषगः ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+For those who learn and laud these songs ten,  
+Out of the thousand bequeathed unto us, by Kurukūr Caṭakōpaṉ,  
+In adoration of the enchanting Lord, who did span  
+With ease, the worlds seven, drawbacks there will be none.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_२९२२ - ११</summary>
@@ -146,7 +161,7 @@ they will have no trouble in their life:
 **\*\*\*\*\***
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
 
@@ -170,15 +185,6 @@ they will have no trouble in their life:
 [[P244]]
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
-
-भावार्थ — इस दशक का पाठ करने में समर्थ प्रेमियों की अन्य देवों में ईश्वरत्व बुद्धि नहीं होगी, वह विषय इस गाथा से बता रहे हैं ।
-
-+ समस्त जनता के द्वारा स्तुति करते समय सातों लोकों को अपने श्रीचरण से नापने वाले, सुन्दर नट स्वरूप भगवान् को लक्ष्य कर, श्रीकुरुकापुरी के निवासी शठकोपमुनि द्वारा गायी गयी, यथार्थ वस्तु प्रतिपादक सहस्रगीति के अन्तर्गत इस दशक को प्रेमपूर्वक पाठ करने में समर्थ जनों के
-सभी प्रकार के दोष दूर हो जायेंगे ॥ ११ ॥
-
-</details>
-
 <details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
 
 द्रविडोपनिषत्सङ्गतिः
@@ -190,6 +196,15 @@ they will have no trouble in their life:
 रुद्रादिस्तुत्यलीलं व्यवृणुत ललितोसुङ्गभावेन नाथम् ॥ १४ ॥ ॥
 
 </details>
+</details>
+
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+
+भावार्थ — इस दशक का पाठ करने में समर्थ प्रेमियों की अन्य देवों में ईश्वरत्व बुद्धि नहीं होगी, वह विषय इस गाथा से बता रहे हैं ।
+
++ समस्त जनता के द्वारा स्तुति करते समय सातों लोकों को अपने श्रीचरण से नापने वाले, सुन्दर नट स्वरूप भगवान् को लक्ष्य कर, श्रीकुरुकापुरी के निवासी शठकोपमुनि द्वारा गायी गयी, यथार्थ वस्तु प्रतिपादक सहस्रगीति के अन्तर्गत इस दशक को प्रेमपूर्वक पाठ करने में समर्थ जनों के
+सभी प्रकार के दोष दूर हो जायेंगे ॥ ११ ॥
+
 </details>
 </details>
 
@@ -229,5 +244,28 @@ they will have no trouble in their life:
 तिण्णऩ् वीडु उरै मुऱ्ऱिऱ्ऱु।  
 आऴ्वार् तिरुवडिगळे सरणम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र! एत्त- लौकिकरु, स्तोत्रमाडलु, कुम् – समस्यॆ लोकगळन्नू, कॊण्ड-अळॆदुकॊ०ड, कोलक्कू - सौक्षरवन्नू आनन्नलीलॆयन्नू उळ्ळ, सर्वॆश्वरनन्नु, कुरुकूर् कडकॊ र्प- कुरु कापुरिय श्रीशतारिमुनियु, कूल्-स्तुतिसिद वाक्ष - श्चात्यतवु वाद, आरतु-सहस्रपद्यगळॊळु, इवैपत्तु- ई वशकवन्नु, उर्ड- अर्थसहितवागि, एत्तवल्लवर्‌ु - स्तुतिरूपवागि पतनमाडबल्लवरिगॆ, ओक् ऊनव - ऒ०दु न्यूनतॆयू (यावदोष), इच्छॆये - इल्लवॆ इल्ल.
+
+ता॥ सर्वलोकगळि०दलू स्तोत्रमाडल्पडुवन्तॆ, सकल लोक गळन्नू अळॆदुकॊण्ड दिव्यसौन्दय्य लादि विशिष्टनाद भगवनन्नु स्तोत्र माडलु श्री शतारिमुनिविरचितवाद सहस्रपद्यगळॊळु अवन सर्वॆश्वर प्रतिपादकवाद ई दशकवन्नु अर्थदॊडनॆ अनुसान माडुववरिगॆ (देवतार भजनादि दोषगवू उण्टागुवुदे 
+इल्ल. 
+( 25-10-2011) 
+संस्कृष्ट दुःखशमनन्नुतः प्रसङ्ग-- तन्मूलमब्बनयनस्य महेश्वरत्वम् । आहास्वियादितरतो७सि मनुष्यभावे पौराणिकक्तनयतरजिद्वितीये ॥ 
+138 
+द्वितीय शतक. 
+( द्र- उ- ता-र ॥ ) 
+पूर्कैश्वय्यावतारं भवदुरितहरं वामन महां नाभीपद्रोत्मविश्वं तदनुगुणदृशं कल्प तकृताब्बिम्। सुप्तं गॊधपत्र जगदवनधियं रक्षणायावतीर्ण रुद्रादिस्तुत्यलीलं व्यवृणुत ललितोत्तुङ्ग भावेन नाथम् ॥ 
+(ई द्वितीयदशकद सारांश) 
+ई २नॆय दशकदल्लि श्री शतारिमुनिवररु पुण्डरीकाक्षनाद (श्रीम स्नारायणने) 'श्रीकृष्ण रूपियाद भगवने ब्रह्मरुद्रादि देवतॆ गळिगॆल्ला आश्रयनागियू स्तव्यनागियू रक्षकनागियू सकल लोक सृष्टि स्थिति लयकर्तनागियू इरुवुदरिन्द इवने सर्वॆश्वरनॆन्दु इवन परत्ववन्नु स्थापिसिरुत्तारॆ.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) Those, who learn these ten songs and enter into their spirit will be firm in their conviction that Mahā Viṣṇu is the Supreme Lord; they will thus be free from the drawbacks of (i) not looking upon Mahā Viṣṇu as the Supreme Lord and (ii) looking upon Deities other than Mahā Viṣṇu, as Supreme, For the matter of that, the solitary episode of Trivikrama, of charming beauty, measuring effortlessly all the worlds in just three strides, is enough to assert Mahā Viṣṇu’s Supremacy.
+
+\(ii\) The Lord’s Supremacy has been set out, in this decad, under various counts, namely, destruction of the sins of devotees and ridding them of distress, being lotuseyed, friend-in-need, achieving the impossible and blending the incompatibles, laudation by the exalted celestials, Rudra, Brahmā and others, control of all the three functions of creation, sustentation and dissolution and so on.
 </details>
 </details>

@@ -4,6 +4,14 @@ title = "+०६ मालुक्कू वैयमळन्द"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+पारम्याद्यैश्च पञ्चायुधविधृतिमुखैर् ब्रह्मणः स्रष्टृभावाद्  
+देवानां स्वामिभावाद् अतिसुभगतयाऽलङ्कृतेः कुन्दभङ्गात् ।  
+प्रादुर्भावैश्च सर्वान्तरनिलयतयाऽहम्ममेत्यादिधैर्यं  
+चातुर्यादीनि नॄणामपहरति हरिश् चेत्यभाणीत् शठारिः ॥ (6-6) 75
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 तस्मान् मुनिः प्रवणता विभवात् परस्मिन्  
@@ -14,7 +22,7 @@ title = "+०६ मालुक्कू वैयमळन्द"
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००, प्रवेशम्)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ६</summary>
 
@@ -23,6 +31,7 @@ title = "+०६ मालुक्कू वैयमळन्द"
 [^6_0_2]: विभीषणस्य ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ६</summary>
 
@@ -30,5 +39,9 @@ title = "+०६ मालुक्कू वैयमळन्द"
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+The last decad was put in the mouth of the mates of Parāṅkuśa Nāyakī, while, in the current decad, it is her mother who speaks out the desperate condition of her love-lorn daughter. The manner in which the Nāyakī is dwindling down, losing, one by one, her feminine charms and embellishments, is set out, stanza by stanza. As a matter of fact, in IV-8 ante, these very things which now get dropped off, were despised by the Nāyakī, as not worth possessing, insofar as they had no bearing on Divine Service. As she meditates on the wondrous deeds, performed by the Lord, in each of His various Incarnations and the special traits then exhibited by Him, the Nāyakī goes into raptures and her body thaws down and dwindles.
 </details>
 </details>

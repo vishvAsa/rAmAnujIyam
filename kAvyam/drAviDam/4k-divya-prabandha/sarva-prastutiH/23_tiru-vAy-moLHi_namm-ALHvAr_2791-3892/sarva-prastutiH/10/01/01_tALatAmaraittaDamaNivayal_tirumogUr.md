@@ -34,6 +34,20 @@ I have no refuge but the dark cloud-colored god.
 
 गतियिल्लदवरु नामगळु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+दिव्यश्रीतुलसीसुमावलिधरस्साहस्त्रनाम्नां प्रभु-- बीच्यो वेदचतुष्टयप्रवचनैर्विप्रोत्तमैरन्विते । श्रीमन्मोहपुरे चकास्ति हि हरिस्तस्यैव पादाम्बुज- च्छायारूप- महातटाकसालले मग्ना वयं सर्वदा ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Escort have we none but the cloud-hued Lord,  
+With shoulders four that shall the Asuras smite,  
+Curly locks, lotus eyes and lips, red and bright,  
+Who does for ever dwell with great delight  
+In Tirumōkūr with strong-petalled lotus ponds and rich paddy fields.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३७८३ - ०१</summary>
@@ -64,7 +78,7 @@ I have no refuge but the dark cloud-colored god.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
 
@@ -81,6 +95,7 @@ I have no refuge but the dark cloud-colored god.
 [^1_1_1_2]: कलिवैरिदासेन पृष्टो वेदान्तीमां वार्ताम् अवोचद् इत्य् अर्थः।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
 
@@ -88,7 +103,6 @@ I have no refuge but the dark cloud-colored god.
 
 + पुष्पभार को सहन करने में सक्षम नाल से युक्त कमलों से अलंकृत सरोवर और समृद्ध खेतों से परिवृत तिरुमोहूर दिव्यदेश में आदर व प्रीति के साथ नित्य निवास करने वाले, असुरों के संहार में समर्थ चार भुजा वाले, काले घुंघुराले केश वाले, कमल के समान नयन वाले, स्निग्ध लाल अधर वाले कालमेघ से अतिरिक्त अन्य किसी मार्गसहायक से हम शून्य हैं; अर्थात् कालमेघ प्रभु ही हमारे मार्ग का एकमात्र सहारा हैं ॥ १ ॥
 
-</details>
 </details>
 </details>
 
@@ -136,5 +150,31 @@ I have no refuge but the dark cloud-colored god.
 तिरुमोगूरिऩ् तामरैगळ् तडम् अळवुक्कुम् परन्दु विळङ्गुगिऩ्ऱऩ। अवऱ्ऱैत् ताङ्गुवदऱ्कुत् तक्क ताळ्गळिऩ् ताळ्गळिऩ् उरमे आच्चर्यमाऩदु। नीर् वळत्तिऱ्कु मेलाऩदु निलवळमुम्। इदऱ्कॆल्लाम् कारणमॆऩ्ऩ ऎऩ्ऱु पार्क्कुम्बोदु काळमेगम् काणलायिऱ्ऱु। ऎल्ला नाळुम् ऒरेविदमाग निऩ्ऱिरुक्कुम्बोदु इदॆऩ्ऩ कालमेगमॆऩ्ऱु आरायवेण्डियिरुन्ददु। नाऩ्गु पुजङ्गळ् तोऱ्ऱमळित्तऩ। अवऱ्ऱिले पऱ्पल असुरर्गळैप् पोरिल् माळ्वित्तबोदु उण्डाऩ व्रणङ्गळिऩ् वडु पल वियक्तमायिरुन्दऩ। परमबदत्तिऩिऩ्ऱु सदुर्बुजऩ् इङ्गे तुष्टनिक्रहम् सॆय्दु सादुबरित्राणत्तिऱ्कु वन्दाऩॆऩ्ऱु निऩैत्तवुडऩ् आमॆऩ्ऱु तऩ् सुरिगुऴल् असैयत् तलैयसैत्तु तिरुक्कण्गळाल् मलर्न्दु कडाक्षित्तुत् तिरुप्पवळमुदु तोऩ्ऱ निऩ्ऱाऩ्। इप्पडियरुळ् सॆय्यवे इङ्गु वन्दु निलैत्तेऩ् ऎऩ अऱिवित्तेऩ्। इवऩ् इङ्गेयिरुन्दु ऎऩ्ऩैप् पोल् सिलरैयाक्कित् तऩ् तिरुनाट्टिऱ्कु अऩुप्पुगिऩ्ऱवऩॆऩ्ऱदु तॆरियवन्ददाल् इवऩे कदियॆऩ्ऱऱुदियिट्टेऩ्। सरियाऩ तुणैयागवुम् आऩाऩ्। इङ्गे ऎल्लाम् पाङ्गागच् चॆय्दऩुप्पुम् पन्दुवुमाऩाऩॆऩ्ऱबडि,  
 नाळुम् मेवि। अत्य मे सबलम् जऩ्म सुप्रबादा स मे निसा | यदुऩ् नित्राप्जबत्राक्षम् विष्णोर्त्रक्ष्याहम् मुगम् | ऎऩ्ऱु अक्रूरर्बोले अवऩै यऩुबविक्कप् पॆऱ्ऱ नाळैप् पुगऴ्वर् पक्तर्गळ्। अवऩो ऒव्वॊरु नाळुम् पुदिय पुदिय पक्तर्गळैप् पार्क्क इन्द इडम् पाङ्गाग अमैन्ददॆऩ्ऱु तिऩन्दोऱुम् सुप्रबादम् सॊल्बवऩागिऱाऩ्। काळमेगत्तै। तिरुमोगूर्प्पॆरुमाऩुक्कु काळमेगमॆऩ्ऱु तिरुनाममाम्। अव्वूरिऩ् सॆऴुमैक्कु इदु कारणमॆऩ्बदु मट्टुमल्ल; परमबदत्तिऩिऩ्ऱु वरुम्बोदु इन्द मेगम् वऴियॆल्लाम् नमक्कु अऩुगूलमाग अमैन्दु वन्दिरुक्किऩ्ऱदाम्। कऩियुम् कमलमुम् ऎङ्गुम् किडैक् कुम्। अवऩ् कमलक्कण् कऩिवायऩाय् कूडवे वन्दु ताबमॆल्लाम् तीर्त्तु अऴैत्तुच् चॆल्वाऩे। । कदिये। वऴि कडक्कु मिवरुक्कु वेण्डुवऩ ऎल्लाम् अवऩे यागैयाले अवऩे कदि।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र॥ 
+प्र ताळताम‌ - ऒळ्ळेताळुगळुळ्ळ तावरॆगळॊडनॆ कूडिद्र तडम् - तटाकगळन्नु, आणि - अलङ्करिसुव, तिरुकूर्-श्री मोहपुरियल्लि, नाळुव 
+
+वयल् - क्षेत्रगळुळ्ळ 
+ए-नित्यवू वासमाडि, 
+502 
+दशम शतक. 
+ननु- चॆन्नागि, अम‌न्नु निनु-हॊन्दिकॊण्डु निन्तु, अशुर-राक्षस रन्नु, तकर् कुम्-नाशपडिसुव, नानु तोळु चतुर्भुजगळुळ्ळ, शुरिकुल्-निबिडकेशगळुळ्ळ, कमलक्कण्-कमलनेत्रनाद, कनिवाय् बिम्बाधरवुळ्ळ, कळमेक अनि-कळमेघस्वरूपनाद स्वामियन्नु हॊरतु, मल ऒनु - बेरॆ ऒन्दू, कदि इलमे - नमगॆ गतिय इल्लवष्टॆ ! 
+69
+
+ता॥ रम्यवाद सस्यक्षेत्रगळिन्द परिवृतवाद श्री मोहपुरियल्लि निन्तु राक्षस ध्वंसकनागिरुव चतुर्भुजनाद रम्यकेशनाद पद्मनेत्र नाद बिम्बाधरनाद काळमेघस्वरूपनन्नु बिट्टरॆ इन्नु यारू नमगॆ गतियिल्लवष्टॆ !
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) It is but natural that a person, roasted by gruelling heat, looks for relief through a deep plunge into a cool pond or showers from the sky. The Āḻvār, about to be rid of the parching heat of Saṃsāra, has likewise got hold of Lord ‘Kāḷamēgam enshrined in Tirumōkūr. This Deity has also been referred to, later in this decad-vide eighth song, as the pond, cool and lovely, yielded by king Daśaratha, the safe Refuge, rather the one and only Refuge.
+
+\(ii\) The lotus ponds and the paddy fields allude to the great ones, characterised by plain living (lying low, in utter humility, like the paddy crops studded with grains) and high thinking (like the lotus flowers, displayed majestically on the tall stalks sprouting from the watery depths).
+
+\(iii\) The Lord resides in this sportive universe, with greater delight than in Heaven, because it is here that His auspicious traits of easy accessibility, tender solicitude etc., shine with greater splendour, like unto a lamp lit at night, as distinguished from one commissioned in broad day-light.
+
+\(iv\) Even in His Area or Iconic manifestation at Tirumōkūr, the Lord’s sinewy shoulders proclaim the valorous deeds performed by them during His Avatāras (Incarnations), like unto the ear lobes, though not decorated with earrings at present, telling the tale of their erstwhile decoration.
 </details>
 </details>

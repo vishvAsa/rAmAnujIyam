@@ -6,6 +6,14 @@ title = "+०२ कङ्गुलुम्पगलुम्कण्तुय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+श्रीरङ्गे सन्निधानान् निखिलजगदनुस्रष्टृताद्यैः शुचित्वाद्  
+विध्वस्तानिष्टभावाद् उरगशयनतः पुंसु कर्मानुरूपम् ।  
+शर्माशर्मप्रधानाज् जलदतनुतयोपक्रियातत्परत्वात्  
+स्वामी स्वानां विगर्हामुपशमयति चेत्याह धीमान् शठारिः ॥ (7-2) 82
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 आत्मप्रबन्धम् असमाप्य हितं जनानाम्  
@@ -16,7 +24,7 @@ title = "+०२ कङ्गुलुम्पगलुम्कण्तुय
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००, प्रवेशम्)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - २</summary>
 
@@ -31,6 +39,7 @@ title = "+०२ कङ्गुलुम्पगलुम्कण्तुय
 त्वया क्रियमाणः प्राकारः स्वामिनो रक्षक इति मा तिष्ठ, अत्र विद्यमानानि चत्वारि कुलानि भोः ! स्वामिनो रक्षा; तथा च सति त्वया क्रियमाणं सर्वं सुन्दरम् 'एतत्-सर्वम् अहं कुर्याम्' इति मा तिष्ठ, 'स्वामी कारयती'ति तिष्ठ, तव सन्मार्ग-गमनस्यानुकूलं स्यात्" इत्य् अवोचत् । इयं श्रीमातापि सर्वभरांस् तस्य शिरसि न्यस्य [[पुत्रों श्रीशैकतस्तंभयोरं तनिधाय|पुत्रीं श्री-शैकत-स्तम्भयोर् अन्तर्निधाय]] तस्याशरण्य-शरण्यत्वादि-गुणान् विज्ञापयन्ती सती, एकां [[निर्यात|काल-नियतिम्]], देश-नियतिम्, [[नियति|अधिकारि-नियतिं]] विना सर्व-समाश्रयणीयता-प्रकारं चानुसन्धाय, स्वपुत्र्या दशां श्री-हृदय-गोचरां करोत्य् अनेन दशकेन ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - २</summary>
 
@@ -38,5 +47,13 @@ title = "+०२ कङ्गुलुम्पगलुम्कण्तुय
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+Towards the end of the sixth centum, we saw the Āḻvār surrendering himself at the feet of the Lord at Tiruvēṅkaṭam. Finding, however, that he was still lingering in this material world, dominated by the unruly senses, he cried out his fears in the last decad. like unto a child crying out from the tiger’s jaws, facing the mother standing in front. The Lord was, no doubt, well aware of the intensity of the Āḻvār’s God-love and his deep yearning to get out of the material shackles with no further delay. And yet. He deliberately prolonged the Āḻvār’s stay in this abode and his resultant uneasiness, just to do lasting good to the world at large through him. Of course, this is like starving one’s children and entertaining the guests. Actually, the Āḻvār wrought the miracle of transforming the very duds and the deluded, given up as incorrigibles even by the Omnipotent Lord and every moment of his stay in this abode would certainly enrich the world through the scintillating hymns flowing from his lips, both by way of adoring the Lord and advising the world.
+
+But then, the Āḻvār, in deep anguish, is once again (figuratively) transformed as the Nāyakī (Mistress), weighed down by melancholy too deep for words. The critical condition of the speechless Nāyakī and her various moods are narrated in this decad by the (Imagined) mother to Lord Raṅganātha, enshrined in Śrīraṅgam (Tamilnadu), bending over her daughter, right in the Sanctum. The mother enquires of Lord Raṅganātha, the Sole Saviour, as to what His intentions are and how exactly He would like to deal with her lovetom daughter.
+
+Whenever Śrī Parāśara Bhaṭṭar discoursed on this decad, he would place both his palms over his head, charged with emotion, and cry, “How can we, hard-hearted people, incapable of feeling the pulse of Parāṅkuśa Nāyakī, her sentiments and yearning do justice to the words of deep love uttered by her in this decad?” How can any one indeed enter into the spirit of the Nayakī whose torrential tears were bailed out by her palms? It was like attempting to drain off the oceanic waters with a tiny leaf. c.f. Hanumān’s enquiry as soon as he met Sītā in Aśoka vana how it was that tears kept flowing from her lovely eyes like a cascade.
 </details>
 </details>

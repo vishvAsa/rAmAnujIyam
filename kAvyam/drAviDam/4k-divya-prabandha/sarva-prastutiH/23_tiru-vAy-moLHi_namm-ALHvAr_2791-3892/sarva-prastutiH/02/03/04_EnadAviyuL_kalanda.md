@@ -33,6 +33,22 @@ You gave me life and you took it as your own:
 
 नन्न आत्मद ऒळगॆ सेरिकॊण्डिरुव महोपकारक्कॆ प्रत्युपकारवागि, नन्न आत्मवन्ने निनगॆ अर्पण मादि मुगिसुत्तेनॆ. इन्नु नन्निन्द हिन्दक्कॆ पडॆदुकॊळ्ळबेकु ऎन्नुवुदु बेरॆ एनादरू इदॆये? नन्न आत्मनु नीने. एळुलोकगळन्नुण्डवनाद नन्न स्वामिये, नन्न आत्म यारु? नानु यारु? सृष्टिसिद नीने स्वीकरिसिकॊण्डवनल्लवे? 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+नाथ ! त्वं जठरे समस्तभुवनान्यादौ प्रवेश्य स्वयम् त्राता मामा रक्षसीति कृतविस्वात्मार्पणं चाचरम् । न स्यादस्य निवृत्तिरात्मन इह त्वं भासि चात्मा मम ! स्वात्मा को मम! कोऽस्म्यहं ! स्वयमिहस्वीयं हि दाताऽवृणोः ॥  
+३४
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+My Sire, Who did in your stomach sustain  
+The worlds seven, you dissolved into my soul;  
+For this great good, my soul I offer you, in return,  
+There isn’t any going back; but what is my soul?  
+Who am I? what is yours indeed, you have taken,  
+You are the Giver great, the Soul of my soul.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_२९२६ - ०४</summary>
@@ -103,7 +119,7 @@ You gave me life and you took it as your own:
 (पॊऴिलेऴुम् उण्ड ऎन्दाय्) स्वाभाविकमाऩ शेषित्वङ्गॊण्डु सॊल्लवेणुमो? प्रळयाबत्तिले वयिऱ्ऱिले वैत्तु नोक्किऩ अदु पोरादो “नी शेषि” ऎऩ्गैक्कु? (ऎन्दाय्) प्रळयाबत्तिले नसियादबडि जगत्तै रक्षित्ताऱ्पोले, पिरिन्दु नसियादबडि ऎऩ्ऩोडे कलन्दु अडिमै कॊण्डवऩ् ऎऩ्ऱुमाम्। (ऎऩदावियार्याऩार्) प्रदेयमाऩ वस्तु आरदु? प्रदाता आरुडैयवऩ्? “नाऩ् ऎऩ् आत्मावै समर्प्पित्तेऩ्” ऎऩ्ऩक् कडवेऩो? (तन्द नी कॊण्डाक्किऩैये) मुदलिले इत्तै उण्डाक्किऩ नीये कॊण्डायाऩाय्। उण्डाक्कुगैयावदॆऩ् नित्यवस्तुवै? ऎऩ्ऩिल्; “इच्छात एव तव विश्वपदार्थसत्ता” ऎऩ्ऱु अवऩुडैय नित्येच्छै यालेयिऱे इदिऩुडैय नित्यत्वम्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
 
@@ -130,6 +146,7 @@ You gave me life and you took it as your own:
  
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
 
@@ -137,7 +154,6 @@ You gave me life and you took it as your own:
 
 + अनादि काल से संसार में भटकने वाली मेरी आत्मा के साथ अन्तरङ्ग संश्लेषरूपी इस महान् उपकार के प्रत्युपकार (बदले) में, मैं अपनी आत्मा को भगवच्चरणों में समर्पित कर आनन्दित हो रहा हूँ, अब इससे आगे अपहरण नहीं होगा । अथवा, प्रलय काल में सातों लोकों को अपने भीतर रखकर रक्षा करने वाले, मेरी आत्मा के भी अन्तरात्मा स्वामी आप ही हैं; फिर 'मैं' देने वाला कौन हूँ ? आपने अपनी दी हुई वस्तु को स्वयं ग्रहण किया है ॥ ४ ॥
 
-</details>
 </details>
 </details>
 
@@ -193,5 +209,27 @@ You gave me life and you took it as your own:
 पॆरुनल्लुदवि। नल्लुदवि-कारणमिऩ्ऱि उबगरिक्कै। पॆरु उदवि- तऩ्बेऱाग - उबगरिक्कै ऎऩ्बदुमुण्डु। पॊऴिप्पुरैयिल् पगर्न्ददु वेऱु। कैम्माऱु-कॊडैक्कु: प्रदियागक् कॊडुप्पदु। प्रत्युबगारम्। ऎऩदावियावियुम्। ऎऩदु आवियुम् - आविक्कुम् आवि नी ऎऩ्ऱदु उरैयिल् योजऩै। ईट्टिऩ् पडि ऎऩदु आविक्कु आवियुमाय् नी ऎऩ्बदे स्वरसमाम्। पॊऴिलेऴुमुण्ड ऎन्दाय्। पॊऴिलेऴुम् उळ्ळे कात्तदाल् उबगारगऩागत् तीर्न्दवऩे! पॊऴिलेऴैक् काप्पदु पोल् ऎऩ्ऩैक् कात्तवऩे! पॊऴिलेऴैयुम् संसरिक्कच् चॆय्बवऩायिरुन्दु ऎऩक्कु अदिल्लादबडि उबगारगऩे ऎऩ्ऱवाऱु पॊरुळाम्। आवियार् याऩार्। आर् ऎऩ्बदऱ्कु ऎत्तगैयदॆऩ्ऱु पॊरुळाम्। यारुडैयदॆऩ्ऱदाग मुडियुम्। कॊण्डाक्किऩैये। 'कॊण्डरुळिऩायत्तऩै' ऎऩ्ऱ आगारत्तिऩ्बडि इदुवे पाडमाम्। नञ्जीयरुरैयुम् इ-पडियुम् पार्त्तु ‘कॊण्डाय्क्किऩिये’ ऎऩ्ऩवुम् पडिप्पर्। ईडुम् उरैयुम् आगरत्तै अऩुसरिक्कुम्। इऩि ऎऩविरुप्पिऩ्, मेऱ् पासुरवन्दादिक्कु नऩ्गु पॊरुत्तमाम्। 'कॊण्डाक्किऩिये' ऎऩवुमिरुक्कलाम्। इऩि इप्पडियाऩ पिऩ्बु नाऩ् समर्प्पणम् सॆय्वदियलादॆऩ्ऱु तेर्न्द पिऱगु, तन्द नीये कॊण्डाक्कु-ऎऩ्ऩै ऎऩक्कु मुऩ् तन्द नीये, अल्लदु इव्वऱिवै ऎऩक्कुत् तन्द नीये उऩक्के कॊण्डु उऩदु किङ्गरऩाक्कुवायाग ऎऩ्ऩलाम्। (४)  
 ==
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र॥ प्रॊटलेम् – सप्तलोकगळन्नू, उण्ण - उदरदल्लिट्टु रक्षिसिद, ऎन्साय्-नन्न स्वामिये, ऎनदु आवियुळ्-नन्न आत्मनॊळगॆ, 
+4 
+142 
+कलन्नु-ऒ 
+
+द्वितीय शतक. 
+-ऒन्दागि सेरिद, नन्‌पॆरु उदवि-ऒळ्ळॆय महोपकारक्कॆ कैम्या-प्रत्यु सकारवागि, ऎन्दु आवि- नन्न आत्मनन्नु, तन्नॊंर्न्द -(निनगॆ) समर्पिसिबिट्टॆनु. इनि-इन्नु मेलॆ, माळ्वदु ऎन्नदु-हिन्तिरिगि बरोणवॆम्बुदु, उण्डे उण्टो -(इल्लवे इल्ल.) ऎनदानि आवि यु-नन्न आत्मनिगॆ आत्मनू, नी-नीने, ऎनदु आवियार् -नन्न आतायारु ? र्या आर्-नानु यारु ? तन्ननीने सृष्टिसिद नीने, कॊण्णाकि पुनः स्वीकरिसिरुत्तीयॆ,
+
+ता॥ समस्त लोकगळन्नू प्रळयकालदल्लि उदरदल्लिट्टु रक्षिसिद नन्न स्वामिये ! नन्न जीवतत्त्वदॊळु ऒन्दागि सेरि नीनु माडिद महोपकारक्कॆ नानु आत्मसमर्पणवन्ने (प्रत्युपकारवागि माडि बिट्टॆनु. इन्नु मेलॆ नन्न आत्मतत्त्ववु हिन्तिरिगि बरलारदु, परा लोचिसि नोडिदरॆ-नन्न आत्मनु यारु ? नानु यारु ? (ननगॆ सव र्पण कर्तृत्ववू इल्ल ; नन्न आत्मनिगॆ करत्ववू इल्ल. ऎल्लवू निनगॆ सेरिदुदे) निन्न स्वत्तन्नु नीने स्वीकरिसिरुत्तियॆ, (इष्टु मात्रवे आदुदरिन्द नीनु माडिद उपकारक्कॆ प्रत्युपकारवे इल्लवॆन्दु तात्पर. (५) इनि यार् नङ्गळबलॆडुक्कलॆद वॆन्याय, कनिवार् वीट्विस्टम् र्यॆ कडल्‌पडा वमुदे तनिर्ये वाटॆ मुदले पॊतिलेमेनमोन्हाम्, नुनियार् कॊट्टिल् मैतायुनपादव शेर्'नेने, 
+* आळवनार-ममनाथयद.............अथवा किं नु समर्प यामिते” ऎम्ब श्लोकद अर्थवू इदक्कनुसारियागिदॆ. 
+तृतीय दशक,
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+For all the good done to him by the Lord, the Āḻvār wanted to recompense Him and so, he offered his soul to the Lord, adding, with extra gusto, that it was a firm offer from which he would not recant. A little introspection, however, made him realise that there is hardly anything which does not belong to God and there is, therefore, no question of surrendering the soul to the Lord to whom it rightly belongs. What is it that is being surrendered and whose was it before the surrender? To surrender to the Lord that which already belongs to Him would be tantamount to the assumption of an ill-conceived right of ownership of the thing surrendered, in derogation of the divine right of ownership.
+
+These very sentiments were echoed by Saint Yāmuna in ślokas 52 and 53 of ‘Stotra Ratna’ (hymnal gems). Well, the dilemma in which Saint Nammāḻvār and Saint Yāmunācārya were caught up, is bound to present itself to every one of us, as long as we live in this abode. Scared by the horrors of earthly existence, one is tempted to surrender one’s soul to the Lord, as if it is one’s own and could be bartered away in this manner, and. then the correction follows, based on the realisation of one’s essential nature and the inter-relationship between Man and God. Surrendering oneself unto the keeping of the Lord, with the full awareness and awakening of one’s essential nature (svarūpa), as the Lord’s own, solely dependent on Him, stands, however, on a different footing.
 </details>
 </details>

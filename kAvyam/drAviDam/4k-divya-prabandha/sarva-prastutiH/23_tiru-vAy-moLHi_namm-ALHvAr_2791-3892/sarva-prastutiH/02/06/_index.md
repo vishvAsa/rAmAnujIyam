@@ -4,6 +4,14 @@ title = "+०६ वैहुन्दा मणिवण्णने"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+स्वास्वाद-ख्यापकत्वात्, श्रित-नियत-दृशेर्, नैक-भोग-प्रदानात्,  
+त्यागानर्ह-प्रकाशात्, स्थिर-परिचरण-स्थापनात्, पाप-भङ्गात् ।  
+दुस्-साधार्थस्य सिद्धेर्, विरह-भय-कृतेर् दुर्-विभेदात्म-योगान्  
+नित्यानेकोपकारात्, स्व-विरह-चकितं **प्रैक्षताम्भोरुहाक्षम्** ॥ (2-6) 28
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 "**नीचं** च माम् **अधिगतो** ऽयम्" इति स्व-सूक्त्या  
@@ -32,7 +40,7 @@ title = "+०६ वैहुन्दा मणिवण्णने"
 “वैदेहि! रमसे कच्चिच्चित्रगूडे मया सह” ऎऩ्ऱाऱ्पोलेयायिऱ्ऱु इदिल् रसमुम्; मैथिलि! उऩ्ऩैयऱिन्दाये, नम्मैयऱिन्दाये, कलक्किऱ देशमऱिन्ताये ऎऩ्ऱारिऱे पॆरुमाळ्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ६</summary>
 
@@ -49,6 +57,7 @@ title = "+०६ वैहुन्दा मणिवण्णने"
 
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ६</summary>
 
@@ -56,5 +65,13 @@ title = "+०६ वैहुन्दा मणिवण्णने"
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+As set out, in the last decad, the Āḻvār is experiencing the Supreme bliss of Union with the Lord, like Heaven transplanted right here. And what about the Lord? In the supreme joy of His union with the Āḻvār, the Lord, is exploring new avenues of regaling him as well as those associated with him. What a fine reciprocity?
+
+In II-3, the Āḻvār pined, for the company of the Lord’s devotees and now the Lord’s love for the Āḻvār extends to his devotees as well. But at the same time. He also apprehends the possibility of the Āḻvār slipping back to his old ways and shrinking away from Him, overwhelmed by His transcendent glory. The Āḻvār feels the Lord’s pulse all right and hastens to assure Him that he would not give up his Lord on any account and that his present grip on Him is very tight indeed.
+
+Śrī Nampiḷḷai likens the Lord’s apprehension, referred to above, to Śrī Rāma’s apprehension whether the extremely happy days, he and Śīta [Sītā] had in Citrakūṭ [Citrakūṭa] in each other’s delightful company, would at all go on for all time, being too good to last long.
 </details>
 </details>

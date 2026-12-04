@@ -35,6 +35,19 @@ This is the only thing I always want from you:
 
 नन्न काडिगॆयन्नु सुरिसुवन्थ ज्योतिये. इन्द्रनीलमणिय बण्णदवनाद नन्न स्वामिये, इदन्ने नानु निन्नन्नु ऎन्दॆन्दिगू बेडुवुदु. समीपिसलागदन्थ निन्न तिरुवडिगळन्नु नानु सेरुवन्तॆ \(पडॆदुकॊळ्ळुवन्तॆ\) ज्ञानवॆम्ब साधनवन्नु\(रॆक्कॆयन्नु\) करुणिसु. कालवन्नु कळॆयुवन्तॆ माडबेड. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+मन्नाथ ! नीलमणिवर्ण ! भवन्तमेव- मेतावदेव सततं किल हन्त ! याचे । त्वत्पादलाभशरणं मम भक्तियोगं त्वं देहि मे ! न कुरु कालविलम्बमत्र ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+My lovely Lord, lustrous like the dark blue gem,  
+All that I pray unto you now and at all times.  
+Is that you do lend me the hand of wisdom,  
+To reach your feet, difficult to attain, with no loss of time.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_२९९२ - ०२</summary>
@@ -102,7 +115,7 @@ This is the only thing I always want from you:
 (ञाऩक्कै ता) अङ्ङऩऩ्ऱिक्के, “अदुबिऩ्ऩै परभक्ति परज्ञान परम भक्तिकळै उडैयार् पॆऱुम् पेऱऩ्ऱो?” ऎऩ्ऩ (ञाऩक्कै ता) अवऱ्ऱैयुम् तेवरे पिऱप्पित्तु, तेवर् तिरुवडिगळैप् पॆऱवेणुम् ऎऩ्ऩवुमाम्। “अप्पडि सॆय्गिऱोम्” ऎऩ्ऩ (कालक्कऴिवु सॆय्येले) “ऒल्लै” ऎऩ्ऱदुदाऩेयऩ्ऱो ऎऩक्कु ऎप्पोदुम् वार्त्तै।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
 
@@ -123,6 +136,7 @@ This is the only thing I always want from you:
 [^9_2_4]: वार्ता - दाशरथेः शिष्यः कश्चन, गोविन्दार्यं समाश्रयत्; तस्य दाशरथिराचार्य इत्यजानन् गोविन्दार्यो वैष्णव-दीक्षामदात् । कालान्तरे गोविन्दार्यः स्व-कृतमपचारं विज्ञाप्य, दाशरथिं क्षमामर्थयत् । तदानीं दाशरथिनोक्ता वार्तेयम् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
 
@@ -130,7 +144,6 @@ This is the only thing I always want from you:
 
 + हे नीलमणि सदृश सुन्दर विग्रह वाले मेरे स्वामिन्! मैं आपसे सर्वदा यही प्रार्थना करूंगा कि -- आप अपने दुर्लभ चरणारविन्द प्राप्त करने के लिये, मुझे ज्ञानरूपी हाथ प्रदान करते की कृपा करें; विलम्ब मत कीजिये ॥ २ ॥
 
-</details>
 </details>
 </details>
 
@@ -175,5 +188,34 @@ This is the only thing I always want from you:
 ञाऩक्कै ऎऩ्ऱविडत्तिल् पाट्टिऩ् पॊरुळुडऩ् सम्बन्दमिराविडिऩुम् ओर् ऐदिह्यत्तैक् कुऱिप्पर्-मुदलियाण्डाऩै एऱ्कऩवे आच्रयित्तिरुन्द ऒरु वैष्णवर् ऎम्बार् कोष्टियिले कलन्दिरुन्दबोदु अवरिडम् मीण्डुम् पञ्ज संस्कारङ्गळै प्रार्थित्तु सॆय्दु कॊण्डाराम्। पिऱगु अवर् मुदलियाण्डाऩिडमुम् कैङ्गर्यङ्गळ् सॆय्दिरुन्दबोदु कण्डु ऎम्बार् मुऩ्ऩे मुदलियाण्डाऩ् सिष्यरिवर् ऎऩ्बदै अऱिन्दुगॊण्डु, अबसारत्तैप् पॊऱुत्तरुळ वेण्डुमॆऩ्ऱु वेण्डिऩाराम्। अदऱ्कु  
 अवर्, किणऱ्ऱिले विऴुन्दवऩुक्कु इरण्डु पेर् कैगॊडुत्ताल् ऎडुक्कुम् अवर्गळुक्कुम् ऎळिदाय् एऱुमवऩुक्कुम् ऎळिदायिरुक्कुमे। अप्पडिये आगिऱदु' ऎऩ्ऱऩराम्। अदै निऩैप्प तॆऩ्ऱवाऱु। मुदलियाण्डाऩ् तत् कालत्तिल् समत्कारमागच् चॊऩ्ऩदे ऒऴिय इरण्डु पेरुम् पञ्जसंस्कारम् सॆय्यलामॆऩ्ऱु इसैन्दारॆऩ्ऱदिल्लै। करैयेऱिऩवऩै मीण्डुम् एऱ्ऱुवदॆऩ्? अवरुक्के एऱ्ऱ मुडियविल्लैयागिल् नामॆङ्ङऩम् वल्लरॆऩ्ऱु इङ्गे ऎम्बार् निऩैत्तिरुप्पदाम्। ञाऩम् पोऩ्ऱदु कैयॆऩ्ऩप्पडुम् ऎऩ्बदऱ्कु मट्टुम् इव्वुदारणम् सॊऩ्ऩदु - इप्पडि इदैक् कैयॆऩ्ऱदाले इदु सादनमॆऩ्ऱदायिऱ्ऱु। ऎदऱ्कु सादऩमॆऩ्ऱबोदु इवरुक्कु वेण्डुवदु तिरुवडि सेर्त्तलाऩबडियाले अदऱ्के सादऩमॆऩ्बदुम् वियक्तम्। आगैयाल् मुऩ् सॊऩ्ऩदऱ्कु उबायमिङ्गे सॊल्लप्पडुमॆऩ्गिऱ आगर योजऩैये स्वरसमॆऩ्ऱऱियलाम्। (२)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र। ऎ-नन्न, मै तोय् - नीलवर्णदिन्द तुम्बिद, शोदि- ज्योतिस्सुळ्ळ, मणि - माणिक्यदन्तॆ, वण्ण - देहकानियुळ्ळ, ऎनाय्-नन्न स्वामियॆ, उ - निन्नन्नु, र्या-नानु, ऎ सुम-यावागलू, कॊळ्ळदु प्रार्थिसि हॊन्दबेकादुदु, ईदे इदे ; ऎल्ला-हॊन्दलशक्यवाद, र्नि कल्-निन्न पादगळन्नु, र्या- नानु, ऎद्दु-हॊन्दुवुदक्कॊस्कर, इन-ज्ञानवॆम्ब हस्तवन्नु, ता-(ननगॆ कॊडु ; कालक्कवु-कालहरणवन्नु, शिले माडले 
+बेड.
+
+ता॥ नीलमणिवर्णनाद नन्न स्वामिये ! निन्नन्नु नानु यावागलू प्रार्थिसि कॊ०डबेकादुदु यावुदॆन्दरॆ, निन्न पाद गळन्नु नानु हॊन्दुवन्तॆ ननगॆ ज्ञानवन्नु (भक्तियोगवन्नु) अनु ग्रहिसु ; कालविलम्म माडदॆ ई नन्न प्रार्थनॆयन्नु नॆरवेरिसु- ऎन्दु तात्सर. 
+210 
+द्वितीय शतक,
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) In the preceding song, the Āḻvār had categorically stated that he wanted nothing more than the Lord’s lovely pair of lotus feet being set firmly on his head. And yet, the Lord tempts the Āḻvār and asks him whether he would want anything more. The Āḻvār, however, stands his ground, all right and reaffirms that he wants nothing else.
+
+*Lord*: Well, how long will you persevere in this attitude?” *Āḻvār*: “As long as you and I exist”.
+
+*Lord*: “What made you so steadfast?”
+
+*Āḻvār*: “Your exquisite charm”.
+
+*Lord*: “And what should I do now?”
+
+*Āḻvār*: “Pray, deign to make this vassal, your sole dependent, get at your lovely pair of feet, difficult to attain”.
+
+\(ii\) About the lending of the hand of wisdom, here is an anecdote, very instructive.
+
+Mutaliyāṇṭāṉ and Empār were colleagues and co-disciples of Śrī Rāmānuja. During a fairly long spell of absence of the former from Śrīraṅgam, a disciple of his stayed with Empār. One of those days, quite a few disciples of Empār were administered by him the five-fold sacraments enjoined for Śrī Vaiṣṇavas. The aforesaid disciple of Mutaliyāṇṭāṉ also got the sacraments from Empār along with the others. To an enquiry by Empār, whether the disciple in question had spiritual relationship with any other Preceptor, the answer was assuring enough and indicated that there was no other spiritual mentor. But then, when Mutaliyāṇṭāṉ returned to Śrīraṅgam, this particular disciple went back to him, and served him as before. When Empār got to know of this, he hurried to Mutaliyāṇṭāṉ and expressed regret for the administration of the Sacraments to the disciple in question during Āṇṭāṉ’s absence from the station. But Āṇṭāṉ’s magnanimity put Empār at ease, in no time. The former observed: “If two persons stretch out their hands to one fallen into a well, it is so much the easier both for the riser and the raisers”. The helping hand, in this case, refers to the spiritual knowledge imparted by both the preceptors.
 </details>
 </details>

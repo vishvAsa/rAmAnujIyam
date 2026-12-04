@@ -32,6 +32,30 @@ placed in my heart has grown as large as the sea:”
 
 ऊरवर अपवादवॆम्ब ऎरुवन्निट्टु, ताय हितवचनवॆम्ब नीरन्नु हरिसि, प्रेम\(ज्ञान\)वॆम्ब \(ऒद्दॆय\) बत्तवन्नु बित्ति, मॆळॆयिसिद मनस्सॆम्ब विस्तारवाद गद्दॆ बयलल्लि बलवागि बेरुबिट्टु, प्रेम \(भक्ति\) ऎम्ब पयिरन्नु कडलिनन्तॆ एकाकारवागि बॆळॆयिसिद कार्मुगिलन्नु होलुव देहकान्तियन्नुळ्ल नम्म अत्याकर्षकनु \(नम्म कण्णनॆम्ब रैतनु\), गॆळति, कठिणने? 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+तृतीय दशक.  
+लोकानां परिवाददोहदभरान्मातुर्वचद कं धारारूपमिदं प्रकल्प नितरामुप्पा च कामात्मक । बीजं क्षेत्रसमे मनश्यतितरां संवर्ध नाना विधु- माकां पूरयितामृुदः किमिह मे कृष्ण ६३ निन्न सखि?॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Kaṉṉaṉ, my cloud-hued Lord, has indeed done me so much;  
+The rebukes of the folks around He made the manure rich,  
+My mother’s sobering counsel, the channel of irrigation  
+And sowed He the seed of devotion that raised the crop rich.  
+Of God-love, in the spacious field of my heart, big as the ocean;  
+Could such a one, my mate, be dubbed cruel devoid of compassion!
+
+### Notes
+
+\(i\) *Mate to the Nāyakī*: “I don’t mind your being indifferent to public opinion, if the Lord were at least with you, but now, you are neither here nor there. Why not give up the Lord who seems to treat you as of no consequence?”.
+
+*Nāyakī to the Mate*: “Is it you speaking like this? How can I at all blame the Lord Who has kindled in me the undying flame of love? Smitten I am, no doubt, by the reproof of these folks, on one side and the poignance of my separation from the Lord on the other. But, don’t you see that my mind dwells not on any but Him, under all circumstances?”
+
+\(ii\) This song indicates the manner in which God-love of such magnitude was generated in the Nāyakī. The earthlings tried to nip her God-love right in the bud but their admonitions only intensified her love and thus proved a blessing in disguise. The constant attention of her mother and her wholesome counsel tended and nurtured this God-love in the Nāyakī, like unto a steady flow of water irrigating the fields. Having created such a fertile background, the Lord, as an indefatigable cultivator, sowed the seed of devotion in the Nayakī’s heart and there sprouted the rich crop of God-love, sustained further by the vision of His exquisite Form, like unto the rain-cloud. The precise manner in which the Lord reclaims the sense-buried Soul and eventually takes it on to His exalted abode has been admirably set out in aphorism 104 of Ācārya Hṛdayam.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३२५८ - ०४</summary>
@@ -72,7 +96,7 @@ placed in my heart has grown as large as the sea:”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
 
@@ -95,6 +119,7 @@ placed in my heart has grown as large as the sea:”
 [^256_3_4_5]: क्षेत्ररूपं सूरिहृदयम् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
 
@@ -102,7 +127,6 @@ placed in my heart has grown as large as the sea:”
 
 + हे सखि ! ग्रामिणों के निन्दावचन रूपी खाद डालकर, माता के हितवचन रूपी जल भरकर, आशारूपी बीज बोकर हृदयरूपी विशाल खेत में, अंकुरित अभिनिवेश (अनुराग) रूपी सस्य को अगाध समुद्र के समान बढ़ा दिया; ऐसे वरसने वाले हमारे श्रीकृष्ण क्या कठोर हैं ? अर्थात् कभी नहीं ॥ ४ ॥
 
-</details>
 </details>
 </details>
 
@@ -151,5 +175,12 @@ placed in my heart has grown as large as the sea:”
 कारमर्। कारोडु अमर्न्द - कारुक्कॊप्पाऩ। अऩ्ऱि, अमर्दल् पॊरुदलाय्, कारोडु पोर्सॆय्गिऱ - कारुक्कॊप्पाऩ ऎऩ्ऱदाम्।   
 कडियऩ्। लुप्तऩ् ऎऩ्ऱदु आगरम्। निर्क्रुणऩ् - तयैयिल्लादवऩॆऩ्ऱऩ मऱ्ऱ उरैगळ्। मेऱ्पासुरत्तिल् कॊडियऩ् ऎऩ्बदऱ्कु अप् पॊरुळ् सर्वसम्मदमाम्। अङ्गे कडियऩॆऩ्बदऱ्कु, तऩ् लाबत्तिलेये नोक्कुडैय लोबि ऎऩ्ऱ पॊरुळे ऎल्लोरुम् इसैन्दिरुप्पदाल् अदे इङ्गुमाम्। (४)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति ऊरवर – ऊरिनवर, कप्पॆ - निन्दोक्तियॆम्ब, ऎरुवु- गॊब्बरवन्नु, इट्टु हाकि, अशोल् - मातृवचनवॆम्ब, नीर्- नीरन्नु, पडुत्ति-(गद्दॆगळल्लि तुम्बि) निल्लिसि, ईरम्-आशॆयॆम्ब, नॆल् बत्तवन्नु, ऎत्ति बित्ति, मुलै - (मॊळकॆबिट्टु) बॆळॆद, नॆम्-मन सैम्ब, वॆरु शॆय्युळ - महाक्षेत्रदल्लि, वेर् अमर् – महा लोकवादवुळ्ळ, कादल्-अभिनिवेशवन्नु, कडुरैय-समुद्रदन्तॆ समृद्धवागि, विळ्ळॆवित्त - बॆळॆसिद कार् - नीलमेघ स्वभाववन्नु, अमर्- हॊन्दिरुव, मेनि-दिव्यशरीरवुळ्ळ, नमकर्ण्ण- नम्म कृष्णनु, तोरि-ऎलै सखिये !, कडियने-कूरहृदयनो ? (लुब्दनो ?) (इह महोदारनन्नु निन्दिसबहुदो ?-ऎन्दु भाववु.)
+
+ता॥ ऊरिनवर निन्दोक्तियॆम्ब गॊब्बरवन्नु हाकि, मातृवचन वॆम्ब नीरन्नु तुम्बि, आशॆयॆम्ब बत्तवन्नु बित्ति, मनस्सॆम्ब क्षेत्रदल्लि नानाविधवाद आशॆयन्नु बॆळॆसिद (सफलमाडिद) नीलमेघदन्तॆ (उदार स्वभावनागि) दिव्य शरीर कान्तियुळ्ळ नम्म कृष्णनन्नु लुब्ध नॆन्दु निन्दिसबहुदे ? ऎलै सखिये ! (नीने हेळु-ऎन्दु तात्प
 </details>
 </details>

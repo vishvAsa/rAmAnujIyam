@@ -36,6 +36,20 @@ that are like flowers that drip with honey:
 
 जिङ्कॆयन्नु होलुव नोटवुळ्ळवळाद साध्वियन्नु ऎदॆयल्लिरिसिकॊण्डवने, लक्ष्मीपतिये, \(माधवने\) बग्गिद बिल्लिन रीतियल्लिरुववळ गूनॊन्दन्ने नाशपडिसुवन्तॆ नॆट्टगॆ माडिदवने, गोविन्दा, बानॆल्लवू तुम्बिरुव ज्योतिये, इन्द्रनीलमणिय बण्णदवने, मधुसूदना, जेनन्ने सुरिसुवन्तॆ अरळिरुव \(निन्न\) पवित्रपादगळन्नु सेरुवन्तॆ नीनु करुणिसु. नानु कडुपापियल्ल\! 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+प्रथमशतकम् ।  
+लक्ष्मीं तो मृगलोचनां शुभगुणां धृत्वा स्वयं वक्षसिं श्रीमन् ! चापमिव स्वयं किल हरे ! कुब्जामृजूकृत्य ताम् । गोविन्दो मधुसूदनो मणिनिभस्त्वं ज्योतिषां भास्वर- स्त्वत्पादाब्जयुगं कथं बत! सुधास्यन्दि त्वधी प्राप्नुयाम्! ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+On your winsome chest, you hold doe-eyed Mother, Oh, Mātavā,  
+With perfect ease, you remove *the hunch* (i) off a damsel, oh, Kōvintā,  
+Your sapphire hue radiates the entire heaven, oh, *Matucūtā* (ii)  
+Your *grace* (iii), this sinner invokes to reach your lotus feet, shedding honey.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_२८३९ - ०५</summary>
@@ -119,7 +133,7 @@ that are like flowers that drip with honey:
  (वाऩार् सोदिमणिवण्णा) अदुक्किडक्क; “भक्तानाम्” ऎऩ्ऩुम् वडिवु पडैत्तवऩल्लैयो? कुप्पियिल् माणिक्कम्बोले त्रिपाद्विभूतियिलुम् अडङ्गादे विम्मुम्बडियायिऱ्ऱु वडिविल् पुगरिरुप्पदु। (मदुसूदा) अव्वडिवै अनुभविप्पार्क्कु वरुम् विरोधियैप् पोक्कुवायुम् नीयऩ्ऱो; मधुवाकिऱ असुरऩैप् पोक्किऩाऱ्पोले ऎऩ् विरोधियैप् पोक्किऩवऩे! (उऩ् तेऩे(य्) मलरुम् तिरुप्पादम्) इवै ऒऩ्ऱुमिल्लैयाऩालुम् अडियिल् उऩ् भोग्यतैयैप् पार्त्ताल्दाऩ् विडप्पोमो? “विष्णोः पदेपरमे मध्व उत्सः” ऎऩ्ऩक्कडवदिऱे; इवर्, ‘पॆरुनिलङ्गडन्द नल्लडिप्पोदिऱे’ (१। ३।१०) आसैप्पट्टदु; इवर् आसैप्पट्टबडिये “तिसैगळ् ऎल्लाम् तिरुवडियाल् तायोऩ्” (१।५।³) ऎऩ्ऱु अत्तिरुवडिगळैये काट्टिच् चेरविट्टाऩ्। “उऩ्देऩे(य्) मलरुम् तिरुप्पादम्” ऎऩ्ऱु अत्तैये अपेक्षिक्किऱार्। (सेरुमाऱु विऩैयेऩे) कलत्तिलिट्ट सोऱ्ऱै विलक्कुवारैप्पोले, नी वन्दु किट्टक्कॊळ्ळ अगलुगैक्कडियाऩ पाबत्तैप् पण्णिऩ नाऩ् सेरुमाऱु अरुळवेणुम्। ताम् इसैन्दबिऩ्बुम् किडैयामैयाले “विऩैयेऩ्” ऎऩ्गिऱार्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
 
@@ -141,13 +155,13 @@ that are like flowers that drip with honey:
 [[^5_5_3]]: उरुक्रमस्य विष्णोः परमे पदे = सर्वोत्कृष्टे श्रीपादे, मध्व उत्सः = मधुनः प्रवाहः, मध्व उत्सः = मधुवद् भोग्यभूतपादद्वयम्
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
 
 भावार्थ — इस गाथा में, भगवान् की ओर अभिमुख होने के पश्चात् 'प्रभो ! दास का कैङ्कर्य स्वीकार करें' यह प्रार्थना की जा रही है ।
 
 + हरिणी के नेत्र समान नेत्र वाली आत्मगुणयुक्त महालक्ष्मी जी को वक्षस्थल पर धारण करने वाले हे माधव ! खिलौने के धनुष के समान कुब्जा के कूबर को अनायास सीधा करने वाले विरोधि-निवर्तक हे मधुसूदन ! हे गोविन्द ! परमपद में सर्वत्र व्याप्त कान्तिमय हे मणिवर्ण ! मुझ पापी को मधु प्रवाहित करने वाले अपने विकसित चरणकमल की प्राप्ति का उपाय प्रदान करने का अनुग्रह करें ॥ ५ ॥
-</details>
 </details>
 
 <details><summary>Rangaswami - ईडु (en)</summary>
@@ -282,5 +296,26 @@ After the Āḻvār wishfully became the friendly devotee[^1_5_43] of the Lord �
 मणिवण्णा-मणियिऩ् स्वबावम् कण्डबोदे कॊळ्ळ विरुम्बप्पडुगै, - मुन्दाऩैयिल् ऎडुत्तु मुडियलाम्बडियिरुक्कै, विऩै विलक्कुगै, पॆरुमै पॆऱुविक्कै, कुप्पैयिलिरुन्दालुम् माणिक्कम् माणिक्कमे' ऎऩ्ऱबडि नीसरोडु सेर्त्तियिलुम् निलैमै माऱामै, पडिप्पु प्रम्मवित्यै पोलऩ्ऱि पामरऩुक्कुम् पऴैय पुण्यत्ताल् तिडेरॆऩ्ऱु पॆऱुम्बडियागै ऎऩ्ऱवाऱाम्; पल कुणङ्गळुळ् इवै सौसील्यत्तैक् काट्टुमवै। तेऩेमलरुम्। 'विष्णोः पदे परमे मध्व उत्सः' ऎऩ्ऱु अवऩदु सिऱन्द पदत्तिल् तेऩिऩ् प्रवाहम् इरुप्पदु ओदप्पॆऱ्ऱदु। इदै कङ्गाप्रवाहयॆऩ्बर् सिला। परमबदत्तिल् अवऩदु अऩुबव प्रवाहमॆऩ्बर् सिलर्। अवऩ् तिरुवडियिल् सॆय्युम् कैङ्गर्याऩुबव प्रवाह मॆऩ्बर् सिलर्। तेऩे। तेऩ् पोऩ्ऱ-पोक्यमाऩ ऎऩ्ऩलुमाम्। ' मलरुम् ऎऩ्ऱदाले त्रिविक्रमावदार मलर्च्चियुम् करुदप् पॆऱ्ऱदाम्। सेरुमाऱु विऩैयेऩ्। विऩैयुडैय नाऩ् सेरुवदै, अल्लदु सेर्वदऱ्कु वेण्डुम् उबायत्तै। आऱु-उबायम्। तिरुवडियिऱ् सेरुगैयावदु कैङ्गर्यम्। इदैविट्टु वेऱु विदमाऩ सम्च्लेषम् इवर् विरुम्बविल्लै। वेऱु वगैयाग सम्च्लेषमागिल् पिरिविऱ् पोले अङ्गुम् विऩैयुण्डॆऩ्ऱु ऎण्णि विऩैयेऩ् ऎऩ्ऱार् पोलुम्। इन्द नाऩ्गामडियिऩ् करुत्तु पॊऴिप्पुरैयिलुम् अवदारिगैयिलुम् सॊल्लप्पट्टदु कण्डुगॊळ्ग, उऩ्ऩोडु सेर नाऩ् तगादवऩॆऩ्ऱु ऎऩ्ऩै नाऩ् निऩैत्तदे विऩै। अव्विऩैयै इऩि विलक्कॆऩ्ऱदुमाम्। (५)  
 ==
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र मानेट्-हुल्लॆय कण्णिगॆ सदृशवाद नोर्क्कि-कण्णुग ळुळ्ळ, मडवाळ्य-भव्ययाद नारीमणियन्नु लक्ष्मीदेवियन्नु) मार' बिल्-नक्षलदल्लि, कॊण्डाय् धरिसिदवनागियू, माधवा -आदुद रिन्द माधवनॆन्दु हॆसरुळ्ळवनागियू, कूने-कूनिय (कुट्टॆय) गूनु मात्र, शिदॆय-होगुवन्तॆ, उण्डैल् निअल्-बग्गिद धनु सृन्नु नॆट्टगॆ माडुवन्तॆ, तॆवॆत्ताय्-नॆट्टगॆ माडिदवनागियू, 
+पञ्चम दशक. 
+55 
+गोविना-पशुगळि रक्षकनागियू, र्वा आर्-परमपददल्लू व्यापिसि पूर्णवाद, शोदि-कान्तियुळ्ळ, मणिवण्णा-माणिक्य वर्णनागियू, इरुव, मदुसूदा-आश्रितविरोधियाद मधुवॆम्ब राक्षसनन्नु ध्वंस माडिदवने ! नी-नीनु, र्उ-निन्न, तेनेनलरु तिरुप्पाद मधुस्यन्दियाद पादारविन्दगळन्नु, निनैर्य-पापियाद नानु, शेरुम् आट-सेरुव प्रकारवन्नु, अरुळाय्-ननगॆ कृपॆमाडि अनु ग्रहिसु.
+
+तागि ऎलै मधुसूदनने ! मृगनयनॆयाद लक्ष्मीदेवियन्नु निन्न वक्षस्सिनल्लि धरिसि माधवनॆन्दु प्रसिद्धनागि कुज्जियगूनन्नु निवारण माडि, पशुगळन्नु रक्षिसि गोविल्लनॆम्ब नामवुळ्ळवनागि मणिवर्णना गिरुव निन्न तेजस्सु परमपददॊळगू व्यापिसिरुत्तष्टॆ. इन्तह निन्न मधुस्यन्दियाद पादारविद्दगळन्नु पापियाद नानु हॊन्दुव प्रकार तन्नु ननगॆ अनुग्रहिसु,
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The underlying episode could be either the one stated here, pertaining to Kṛṣṇāvatāra or yet another pertaining to Rāmāvatāra. The former is: As Kṛṣṇa was wending His way through the main road of Mathura along with Balarāma, Tṛvakrā, the hump-backed young woman with handsome features, was passing along with a vessel containing sweet-smelling sandal paste, specially prepared by her for King Kaṃsa. Kṛṣṇa accosted her and demanded of her some of that excellent preparation. Entranced by Their bewitching looks, she gave the Divine Brothers the thick aromatic paste, with all her heart. Greatly pleased with the service, Śrī Kṛṣṇa deftly transformed her at once into a straight-backed damsel, erect and elegant.
+
+The episode in Rāmāyaṇa relates to Śrī Rāma having hit, out of a boyish prank, the hump on the back of the hunch-backed Mantarā, the maid-servant of Queen Kaikeyī, with unerring aim and caused her great pain. She then bore her suffering silently but wreaked her vengeance on Rāma, at the crucial moment, by poisoning the mind of Kaikeyī. But then, this mischief is attributed to Govinda, that is, Kṛṣṇa in this stanza, which is apparently a misfit. There is, however, the following explanation for this in Nampiḷḷai’s ‘Īṭu’: ‘Govinda’ could also mean, ‘Protector of the Earth’, in which case, the address could fit in with Rāma, as well. Alternately, Kṛṣṇa, with so many mischievous pranks up His sleeves, could easily be made the butt for each and every frolic, whether perpetrated by Him or not, even as the saying goes, “All sins shall be heaped on Amana’s head”. And now, who is this poor Amaṇa, earning such vicarious notriety? Amaṇa or Śamaṇā is an ascetic of the jain religious order. A complaint went to the King who was a simpleton. The complaint arose from the mud wall of a Brahmin’s house giving way and killing a thief who broke into it. When the thief’s friends demanded of the Brahmin compensation, both parties appealed to the King for justice. The King asked the Brahmin to pay compensation, as the thief died because of the wet wall. The Brahmin, however, put the blame on the mason who built the Wall. The mason appeared in court and pleaded that it was all the mistake of the waterman who had poured too much water. The waterman blamed the potter who had made the pot big. The potter excused himself by putting the blame on a dancing girl, who passed along and diverted his attention while making the pot. The dancing girl, in turn, blamed the washerman, who failed to bring her clothes in time, and necessitated her visit to his house. The dhoby too trotted out an excuse that the stone on which he washed the clothes was occupied by a Śamaṇa who wouldn’t budge from it for quite a long time, and so the return of clothes to the customers was got delayed. And now, the Śamaṇa kept quiet, on account of his vow of silence and the stupid King construed this silence as admission of guilt and ordered the Śamaṇa to be hanged. Our pity rather goes to Kṛṣṇa at whose door every fault is laid, in this fashion.
+
+\(ii\) ‘Matucūta’, the Sanskrit word being ‘Madhusūda’ means: Slayer of the demon called Madhu.
+
+\(iii\) The grace which could condone the sin of the Āḻvār, attempting to run away from the Lord like unto the ruthless rejection of the food served at the dining table.
 </details>
 </details>

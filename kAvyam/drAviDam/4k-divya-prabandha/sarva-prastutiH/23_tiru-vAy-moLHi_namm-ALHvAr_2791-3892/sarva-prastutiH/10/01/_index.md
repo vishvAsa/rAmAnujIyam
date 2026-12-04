@@ -4,6 +4,14 @@ title = "+०१ ताळतामरैत्तडमणिवयल् त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+दैध्यानां नाशकत्वाद् विधृततुलसिकामौलिभावाज् जयित्वात्  
+सर्पाधीशेशयत्वान् निरवधिकपरञ्ज्योतिरुल्लास्यभावात् ।  
+लोकानां स्रष्टृभावाद् दशरथसुतता श्रान्तिहारित्वमुख्यैर्  
+आकारैः सद्गतिः स्याज् जलदतनुरुचिश्चेति तेनाभ्यधायि ॥ (10-1) 114
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 आद्ये अन्तिमस्य शतकस्य मुनिः स्वयात्रां  
@@ -14,7 +22,7 @@ title = "+०१ ताळतामरैत्तडमणिवयल् त�
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००, प्रवेशम्)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - १</summary>
 
@@ -30,6 +38,7 @@ title = "+०१ ताळतामरैत्तडमणिवयल् त�
 [^1_0_8_note]: ८ — अत्र लौकिक-दृष्टान्तः केवलं दृष्टान्त एव द्राष्टान्तिके पुनः स्वाधीनीकरणं नाम किमपि नास्ति ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - १</summary>
 
@@ -43,5 +52,11 @@ title = "+०१ ताळतामरैत्तडमणिवयल् त�
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+The declaration, made by the Saint in the preceding decad, that the Lord is the great Benefactor Who would grant ‘Mokṣa’ (eternal emancipation) when this body of ours falls off, is with reference to the clear assurance given to him by the Lord, to this effect. What looked earlier like an indefinite prospect has now acquired a concrete shape, time-bound, the farthest limit being the fall of the body at the end of the current span of life. Well, that he was fast nearing the end of his soul’s journey, the Āḻvār was quite conscious of. His body had worn out to an extent that gave clear indication of its falling off very soon and the Āḻvār knew quite well that the day of his promised ascent to Heaven was near at hand. So then, the Āḻvār set about preparing for the final lap of his journey to the Celestium and sought the good offices of the Lord, in His worshippable form at Tirumōkūr, to escort him through. Finding the Lord at Tirumōkūr, as the super-abundant Benefactor, with profound knowledge and prowess, capable of steering through all obstacles, the Āḻvār got hold of Him as the unfailing escort, during his onward march to yonder Heaven.
+
+But then, it might be questioned whether, during the soul’s ascent to Heaven, the Lord’s good offices should be specially requisitioned as above, seeing that the ‘Arcis’ and other functionaries do conduct the Heaven-bound souls and take charge of them at the various stages of the journey, in all their details. The answer to this poser can, however, be found in the Lord’s own declaration in the carama śloka, delivered during His advent as Varāha Nāyaṉār (The Great Boar)—“Ahaṃ smarāmi Mad bhaktaṃ *nayāmi* paramāṃ gatim”. The word in italics reveals that the Lord Himself conducts the liberated souls to the highest abode, namely, Heaven. This “Mārga Bandhu”, the Āḻvār could spot out in the Lord at Tirumōkūr (near Maturai, in Tamil Nāḍu) and he, therefore, extols Him, in this decad. Apart from the Lord’s attainments, His bewitching beauty is enough to make the Āḻvār follow Him, enjoying His exquisite charm, all along.
 </details>
 </details>

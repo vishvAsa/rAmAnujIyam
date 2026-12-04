@@ -34,6 +34,21 @@ and fought and destroyed the cruel Asurans.
 
 यौवनविद्दाग, तानिष्टपट्ट स्त्रीगळन्नॆल्ला वशमाडिकॊळ्ळुव सामर्थउळ्ळवरॆन्दु तम्मन्नु तावे हॊगळिकॊण्डु आस्त्रीयरन्नु, मधुरभाषिणियरन्नु, चॆन्नागि अनुभविसुववरू कालक्रमदल्लि यौवनम कळॆदुहोदमेलॆ, अवमानादि दुःखगळन्नु हॊन्दुवरु. हिन्दॆ सिहियाद मातुगळ न्नाडिद स्त्रीयरे नन्तर कटुवाद मातुगळिन्द निन्दिसुवरु. भयङ्करवाद कृत्यगळन्नु माडुव राक्षसरु नष्टवागुवन्तॆ उत्तरदमथुरॆयल्लि जनिसिद कृष्णनन्नु ऎदुरुगॊळ्ळुवन्तॆ अवनिगॆ अभिमु खरागि इरुव भक्तरिगॆ दासरागि नाम जीविसबेके हॊरतु, नमगॆ बेरॆ आनन्दवे इल्ल. तिळियिरि.” ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+रम्यश्रीताम्रपर्णीतटभुवि च पुलिङ्गुव्यभिख्ये शयान ! श्रीश ! त्वं ताक्ष्यवाहस्सपदि करुणयाऽभूर्गजस्यार्तिहन्ता । ज्योत्स्नामुक्ताभमन्दस्मित ! शुचिरदन ! त्वं प्रवालाधरोऽसि ! प्रेम्णा मामभ्युपैहि स्वनयनयुगलाम्भोजभास्वद्विकासैः !
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Alas! they that did of their ability boast and revel  
+In dalliance with the sweet-tongued damsels,  
+Will some time be by them put to shame and ridicule;  
+There’s no greater bliss indeed than being the loving vassal  
+Of the Lord Who, in North Maturai, was born to quell  
+The fell Asuras who did perpetrate deeds abominable.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३६७७ - ०५</summary>
@@ -59,7 +74,7 @@ and fought and destroyed the cruel Asurans.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
 
@@ -80,13 +95,13 @@ and fought and destroyed the cruel Asurans.
 [^1_5_6]: विदुर इति सुवचम् । [[P366]] विना ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
 
 भावार्थ — 'आपके बिना मैं रह ही नहीं सकती' इस प्रकार प्रेम प्रगट करने वाली स्त्रियों के द्वारा भी आपत्ति आने पर निन्दा के पात्र बन जाते हैं; इसलिए एक रूप से ही स्नेह करने वाले सर्वेश्वर का आश्रय लेना छोड़कर अन्य कोई सुख नहीं है; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 + अपने को स्वयं ही चतुर मानने वाले, एवं मधुरभाषिणी सुन्दरियों के साथ मधुर भोग का अनुभव करने वाले वे ही लोग, कालान्तर में ( बुढ़ापा या निर्धन दशा में ) दूसरा ही कुछ प्राप्त करेंगे; अर्थात् उन्हीं स्त्रियों के अपमान या अनादर के पात्र बन जायेंगे । भयङ्कर कार्य करने वाले असुरों का नाश करने के लिए उत्तर मथुरापुरी में [[अवत्तीर्ण|अवतीर्ण]] भगवान् कृष्ण के अभिमुख होने योग्य स्वयं दास बनकर आत्मकल्याण किये बिना, सुख नहीं है; विचारकर देखो ॥ ५ ॥
 
-</details>
 </details>
 </details>
 
@@ -129,5 +144,22 @@ and fought and destroyed the cruel Asurans.
 पॆण्डीर् इऩिमैयागप् पेसुवदैक् कण्डमात्तिरत्तिले तम्मिडम् कऩत्त कादलुडैयरॆऩ्ऱु ताङ्गळाग निऩैत्तुक्कॊण्डु, इप्पडि इवर्गळै वसीगरिक्कप् पॆऱ्ऱोमे ऎऩ्ऱु तमक्कुळ्ळे ताम् मगिऴ्न्दुगॊण्डु, पिऱर्गळिडम् इदैच् चॊल्लुम्बोदु सिलर् परिहासमागप् पेसुवदैक् कण्डु, 'इवर्गळोडु सॊल्लि 'यॆऩ्'। 'इवर्गळ् सम्मदिक्काविडिल् नमक्कॆऩ्' ऎऩ्ऱु तमक्कुत् तामे सम्मदित्तुक् कॊण्डु ताम् सॊल्वदुम् निऩैप्पदुमे सरियॆऩ्ऱु तम्मैत् तामे प्रामाणिग राग वैत्तुक्कॊण्डु कबडमऱ्ऱ कादलाल् कबडमाऩ स्त्रीगळुडऩ् पुणर्न्दु पोगङ्गळैप् पॆरुक्किक्कॊण्डे सिल कालम् कऴित्तवरुम्, पिऱगु मदु तिष्टदि वासियोषिदाम् ह्रुदि हालाहलमेव केवलम् ऎऩ्ऱबडि इन्द स्त्रीगळिऩिडम् मुऩ्बुम् पेच्चिल् मट्टुमे तेऩ् इरुन्ददु। हिरुदयत्तिले विषमेयॆऩ्ऱु पिऱ्कालत्तिल् तॆळियुम्बडि पल तीमैक्कु आळावर्। इप्पडि असुर स्वबावराऩवरिडम् अन्दिम कालत्तिल् अगप्पट्टुप् पडादबडि, उलगुक्के अच्चम् तरुम् असुरर्गळ् अऩैवरैयुम् अऴिप्पदऱ्कागवे ताऩे वडमदुरैयिल् तोऩ्ऱि अङ्ङऩे सॆय्दरुळिऩ कण्णऩै यऩुबविप्पदे नऩ्ऱॆऩ्ऱु तॆळिन्दु अवऩदु कुणङ्गळि लीडुबट्टुत् तामे ऎदिर् कॊण्डुसॆऩ्ऱु पणिन्दु वेण्डिप्पल अडिमैगळिलिऴियुम् अडियार्गळैप् पोलागि, नाम् ऒऩ्ऱुम् अळिक्कामऱ्पोऩालुम् अन्यत्पूर्णादबाम् कुम्बात् अन्यत् पादावऩे जऩात्| अन्यत् कुसलस म्ब्रस्ऩात् न सेच्चदि जनार्दऩ; ऎऩ्गिऱबडि 'पूर्णगुम्बम् कॊण्डु निऩ्ऱाल् पोदुम्; अव्वळवु तीर्त्तमिल्लैयागिल् तिरुवडिक्कुत् तीर्त्तम् कॊणर्न्दाल् पोदुम्; अदुवुमिल्लैयागिलुम् वॆऱुमऩे ऎदिर् कॊण्डालुम् पोदुमॆऩ्ऱु कॊण्डु अव्वळविले अबारमाऩ आऩन्दत्तैये अळिप्पवऩै अणुगि निऱ्पदे इऩ्बमागुम्, मऱ्ऱ सिऱ्ऱिऩ्ब वाऴ्क्कै इऩ्बवाऴ्क्कैयागा तॆऩ्ऱबडि।  
 सदुरम्। सदिरम्; सदिरैयुडैयरागिऱोम् ऎऩ्ऱु विऩैमुऱ्ऱागक् कॊळ्वर्। उय्यल् ऎऩ्ऱविडत्तिल् उज्जीविक्किल् ऎऩ्ऱ उरैक्केऱ्प उय्यिलॆऩ्ऱु पाडमुम् कॊळ्वर्। तम्मैत् तामे सम्मदित्तु ऎऩ्ऱदु तुऱ्ऱुवर् ऎऩ्ऩप्पट्ट पुरुषर् कळिऩ् सॆयलाम्। इऩि, इऩ्मॊऴियार् ऎऩ्ऱ विडत्तिल् इऩियमॊऴियैयुडैय स्तिरीगळ् ऎऩ्ऱ पॊरुळिले उडैय ऎऩ्ऱदोडु अन्वयमाम्। अप्पोदु स्त्रीगळ् तङ्गळैत् ताङ्गळे, निर्बन्दत्तिऱ्कागवऩ्ऱि, तङ्गळुक्कावे सम्मदित्तु इऩिय पेच्चुडऩ् कलन्दिरुन्दमै कूऱप्पॆऱ्ऱदागुम्। अप्पोदु मुदलिल् उण्मैयिल् कादलुडैयारुम् पिऱगु मोदल् सॆय्वदे ऎङ्गुम् कण्डदॆऩ्ऱ तागुम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र॥ शदिरमॆनु (शदुरम् ऎन्नु)-सामर्थ्यवुळ्ळवरॆन्दु, तम्मॆ ताने - तम्मन्नु तावे, शम्मदित्तु-गौरविसि (स्तुतिसि), इमॊनि यार्-मधुर भाषिणिगळाद स्त्रीजनर, मदुर पोकम्-प्रियवाद भोगवन्नु, तुणवरे - पूर्णवागि अनुभविसिदवरे, वैकि - काल क्रमेण, मनु - अवमानादि दुरवस्थॆयन्नु, उटवर् - हॊन्दुवरु. अदिर् कॊळ् - (लोकक्कॆ) भयजनकवाद, शिय कै- नडतॆयुळ्ळ, अशुर‌-राक्षसरु, मज्-नष्टरागुवन्तॆ, वडमदुरै पिनाल्कु-उत्तरमधुरापुरियल्लि हुट्टिद स्वामिगॆ, ऎदर्‌ कॊळ् आभिमुख्यवन्नु माडुव, आळाय्-कि०कररागि, उय्यल् अल्लाल् - उजीविसबेकल्लदॆ, इकण्णीर् इन्समॆ - बेरॆ आनन्नवे इल्ल 
+नोडिरि.
+
+ता॥ ऒळ्ळे चातुरवुळ्ळवरॆन्दु तम्मन्नु तावे प्रशंसॆ माडि मधुरभाषिणिगळाद स्त्रीजनर प्रियभोगवन्नु चॆन्नागि अनुभविसि दवरू कूड कालक्रमेण (दारिद्ररोगादिगळिन्द) अवमानादि दुरवस्थॆयन्नु हॊन्दुवरु. आदुदरिन्द असुरध्वंसक्कागि उत्तर मधुरापुरियल्लि हुट्टिद स्वामिगॆ किङ्कररागि उद्बविसबेकल्लदॆ नमगॆ बेरॆ आनन्नवे इल्ल, तिळियिरि,
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) With their youthful vigour and wealth drained off, the erstwhile heroes, the dynamic centre of attraction for the voluptuous women of rare beauty, fade out miserably. And yet, these men try, in vain, to trade on their past reputation and are beaten back and unrelentingly repelled by those very women on whom they had lavished their love and lucre. The necessity for alluding to the inconstancy of these base women arises from the fact that, in this decad, the Āḻvār not only impresses the need for our giving up dependence on all our earthly relations and clinging to the Lord instead, but also brings home the grim truth that the world is steeped in ingratitude and is thus prone to spurn the erstwhile donors and benefactors. All these lead to the logical compulsion of our pinning our faith solely in Him, Who will stand by us, under all circumstances and salve us. The bliss, derived from God-love, is not only far superior to that sought in the company of the fair ladies but also everlasting.
+
+\(ii\) As Nampiḷḷai puts it, all that we have to do to win the love of God is not to repel the influx of His sweet grace, as and when it descends on us. On hearing that Śrī Kṛṣṇa would be visiting Hastinapur [Hastinapura] shortly, as an emissary of the Pāṇḍavas, King Dhṛtarāṣṭra did some loud thinking, as follows: “Kṛṣṇa, the partisan of the Pāṇḍavas will be going over here shortly, to mediate on their behalf. Let us try to square him up, by giving him land and gold.” The pious Sañjaya, however, cut to size the hapless old king and disabused him of his wrong notions about Lord Kṛṣṇa, by saying: “All that Kṛṣṇa would need and care for is the simple courtesy normally extended to an ordinary sojourner, namely, cool water for washing the weary feet and kind words of enquiry. Anything else, you might like to offer Him. should be out of an innate love for Him and not by way of winning Him over; in the latter case, He would just spurn it all”.
+
+\(iii\) The so-called earthly pleasures are always tinged with sorrow, like unto a man right on the gallows, about to be hanged, quenching his thirst and feeling satisfied or like shelter from the gruelling heat of the Sun, in the shade cast by the outstretched hood of an infuriated cobra. On the other hand, the bliss enjoyed, in the service of the Supreme Lord, is unalloyed, an end in itself, fraught with felicity.
 </details>
 </details>

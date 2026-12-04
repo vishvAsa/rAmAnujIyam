@@ -36,6 +36,19 @@ has lovely eyes like shining kendai fish.
 
 “स्वामियु तन्न कैयल्लि सुदर्शनचक्रवन्नु सदा धरिसिकॊण्डु नन्न विरोधिगळन्नु नाश माडि, नन्नन्नु तनगॆ ऎल्लाविधवाद कैङ्कर्यगळन्नु माडुवन्तॆ नेमिसिकॊण्डिद्दानॆ. हीगॆ सर्वे श्वरनु नन्नन्नु रक्षिसुत्तिरुवाग ननगॆ यारिन्द कॊरतॆ. इन्नुमेलॆ संसारक्कॆ मरळि बरुमदिल्ल. जन्म मुप्पु मृत्यु मुन्तादम इन्नु ननगिल्ल. कत्तियन्तॆ चूपादवू, मीनिनन्तॆ सुन्दरवू आद कण्णुगळिरुव नीळादेविगॆ नायकनादवन दिव्यपादगळु नन्नतलॆय मेलॆ पुष्पगळन्नु इडु वन्तॆये मृदुवागि इट्टुकॊण्डॆनु. बहळदिनगळिन्द आसॆ पडुत्तिद्द अवन्नु कण्णारकण्डु तलॆय मेलॆधरिसिद नानु संसारक्कॆ मत्तॆ एकॆ मरळुत्तेनॆ.” ऎन्दु निश्चयदिन्द हेळुत्तारॆ आऴ्वाररु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+चक्रं बिभर्ति ! ननु रक्षति नस्ततोऽद्य ध्वस्तं समस्तभवदुःखमाप क्षणानः । हानिर्न काचिदपि नः किल जातु च स्या- नीलापतेस्तु चरणौ शिरसा वहामः ||
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+The Lord, Who the discus wields, did us liberate  
+From the miseries of birth, once for all; there’s none else  
+Whose help we need, my head I do decorate  
+With the lovely feet of the bright, fish-eyed Piṉṉai’s Spouse.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८१८ - ०३</summary>
@@ -61,7 +74,7 @@ has lovely eyes like shining kendai fish.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
 
@@ -79,6 +92,7 @@ has lovely eyes like shining kendai fish.
 [^4_3_1]: यदि परमात्मा चेतनं न स्वीकुर्यात् तदा स नीलाकटाक्ष-रूप-भोजन-रहितो भवेत् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
 
@@ -86,7 +100,6 @@ has lovely eyes like shining kendai fish.
 
 + चक्रधारी भगवान् मेरा पालन कर रहे हैं, सांसारिक दुख को मैं दूर कर चुका, (अथवा मैं जन्म प्रयुक्त दुखों का नाश कर चुका हूँ), अब मुझे किस की कमी है ? कान्तियुक्त मत्स्य के समान सुन्दर नेत्र वाली, आत्मगुणों से परिपूर्ण नीलादेवी के प्रियतम प्रभु के चरणारविन्दों का दर्शन कर मैंने उन्हें अपने शिर पर धारण कर लिया है ॥ ३ ॥
 
-</details>
 </details>
 </details>
 
@@ -130,5 +143,17 @@ has lovely eyes like shining kendai fish.
 ऒळियुम् अऴगुम् निऱैन्द कण्गळैयुडैयळाय् तिरुमेऩि कुणम् निऱैन् दाऱ्पोले आत्म कुणमुम् निऱैन्द नप्पिऩ्ऩैयिऩ् कण्णोट्टत्तिऱ्किणङ्गि अवळ् पेच्चैक् केट्पवऩाय् तऩ्दाळै नाऩ्बॆऱच् चॆय्दाऩ्। नाऩुम् सिरसा तरित्तेऩ्। ऎऩ् विरोदिगळै यॆल्लाम् विलक्क अवऩुम् तिरुवाऴियेन्दि निऩ्ऱाऩ्। इऩि याराल् ऎऩ्ऩ वेण्डुवदु। वैगुण्डम् पोऩ वैदिग पुत्रर्गळ् मीण्डुम् इव्वुलगुक्के तिरुम्बवाऩाऱ् पोले नमक्कुम् अबायमॆऩ्ऱु निऩैक्क वेण्डा। इरुमैविऩै कडिन्द पिऱगु अवऱ्ऱिऩ् पलऩाऩ तुक्कत्तिऱ्काम् पिऱविक्कु इडमे यिल्लैये। तवनॆऱियिऩ् मेऩ्मै इत्तगैयदु। पक्तियोगम् सॆय्य वियलादार्क्कु प्रबत्तियुम् पॆरुम् तवनॆऱियागिऱदु।  
 आऴ्वार् प्रबत्ति निष्टराऩबडियाले 'ताळ्गण्डु कॊण्डु तलैमेऱ् पुणैन्देऩे' ऎऩ्ऱ विडत्तिल् इदुवुम् करुदप् पॆऱलाम्। तलैमेऱ् पुणैन्ददु इवर् ऒरुवरेयाऩालुम्, इवरैच् चार्न्दारुम् इवर्बोल् पलऩ् पॆरुगिऱबडियाल् कडिन्दोम् ऎऩ्ऱ पऩ्मैयाम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+ता॥ भगवन्ननु चक्रधरनागि नम्मन्नु रक्षिसुत्तिद्दानॆ. आदुद रिन्द नावु सकल जन्मदुःखगळन्नू निवारणमाडिदॆवु. इन्नु मेलॆ अवु पुनः उण्टागुवुदे इल्ल. यारिन्द नमगॆ कॊरतॆयण्टागु वुदु ? मानलोचनॆयाद सुशीलॆयाद नीळादेविगॆ प्रियवल्लभ नाद श्रीकृष्णन पादगळन्नु कण्डु अवुगळन्नु नन्न तलॆयमेलॆ धरिसि इरुत्तेनॆ. 
+544 
+दशम शतक.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+The Āḻvār’s mind is now absolutely clear about the immediate prospect of his ascent to Heaven and so sanguine is he that he asserts that his age-long misery of birth and rebirth is gone and that there is no question of his getting caught up in the dreadful cycle, any more. Even so, a little later, that is, X-10-2, he pleads vehemently with the Lord for the quick consummation of their deeply-longed-for union and even goes to the extent of binding Him and His Consort (Mahā Lakṣmī) on oath, for the accomplishment of the goal in question. Questioned by the Lord Himself, in that context, regarding the propriety of the Āḻvār binding Him and the Divine Mother on oath, the Āḻvār is quick to justify his conduct because of the exuberance of his God-love and his impatience to get at Him.
 </details>
 </details>

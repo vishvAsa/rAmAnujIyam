@@ -4,6 +4,14 @@ title = "+०३ अङ्गुमिङ्गुम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+श्रीभूमीनायकत्वाद् अरिसुकरतया कल्पसिन्धौ शिशुत्वात्  
+श्रीस्थाने सन्निधानात् सुरहितकरणात् श्रीनिवासत्वयोगात् ।  
+विक्रान्त्या विष्टपानां विधिदुरधिगमात् स्वेषु सौलभ्यभूम्ना  
+चैकाकी स्वाश्रितानां विहरणसमये श्रीधरः प्रत्यपादि ॥ (8-3) 94
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 प्रेमाधिकेन विवशः सुकुमारमूर्तेः  
@@ -14,7 +22,7 @@ title = "+०३ अङ्गुमिङ्गुम्"
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००, प्रवेशम्)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ३</summary>
 
@@ -25,6 +33,7 @@ title = "+०३ अङ्गुमिङ्गुम्"
 स्वस्यासहायताया अप्रीतो भवति । शेषवस्तुनः "शेष्य् एव रक्षकः" इति विशदावभासो ज्ञानस्य प्रथमावधिः; शेष-वस्तु चेत्, शेषिणो ऽतिशयाधानस्य स्वरूपसिद्धिरूपत्वात् "स रक्ष्यो ऽहं रक्षकः" इत्य् एतत्-पर्यन्त-ज्ञानं स्वरूपस्य यथावत्स्थितस्य ज्ञानं स्यात् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ३</summary>
 
@@ -32,5 +41,9 @@ title = "+०३ अङ्गुमिङ्गुम्"
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+It was indeed a grand poetic imagery of the Āḻvār, conjuring up the vision of the Lord, as an emerald mountain, tall and lovely, moving along, bearing on its crest the radiant Sun and the silvery Moon all at once vide VIII-2-10. The Āḻvār could not lift his mind off this spectacular grandeur and, at the same time, this made him apprehensive of the safety of the Lord, so charming, who in this exquisite Form, moves about alone and unattended in this wicked world peopled by the ungodly and the selfish. The Āḻvār, felt vexed that there was none else to share his anxiety in this regard. While the Celestials in Heaven are soaked in ‘Brahmānubhava’, drinking deep of that perennial nectarean spring, namely, the Lord in that glorious transcendent setting, the worldlings are engrossed with sensual pleasures, Brahmā and other Devas would not hesitate to secure their selfish ends involving the Lord in battling against the ungodly Asurās and making Him the target of the arrows of the hostile hordes. When the Saint voiced forth his fear, as above, the Lord set him at ease, by pointing out that there was hardly any room for such fears, surrounded as He always is by the ‘Nityās’, ‘Muktās’ and the devout seekers of salvation. The Āḻvār then regains his composure, rid of his erstwhile fears. The initial disquietude is reflected in the third song of this decad and its clearance is revealed in the tenth song.
 </details>
 </details>

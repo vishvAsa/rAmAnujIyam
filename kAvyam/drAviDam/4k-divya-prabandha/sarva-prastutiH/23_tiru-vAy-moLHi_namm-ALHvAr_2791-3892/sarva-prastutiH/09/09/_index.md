@@ -4,6 +4,14 @@ title = "+०९ मल्लिगैकमळ्तॆन्रलीरुम
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+पद्माक्षत्वप्रसिद्ध्या जगदवनतया भव्यताद्यैश्च सार-  
+ग्राहित्वाद् वेणुनादैर् हृषितजनतया स्वाङ्गदानादजादेः ।  
+श्यामत्वाद् गव्यचोरत्वत उत सरसस्मेरचेष्टत्वभूम्ना  
+नः कूटस्थोऽत्र सिद्ध्युन्मुखसमयतया ख्यापयामास कृष्णम् ॥ (9-9) 111
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 स्वप्राप्तिकालम् अविभावयत्य् इन्दिरेशे  
@@ -14,7 +22,7 @@ title = "+०९ मल्लिगैकमळ्तॆन्रलीरुम
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००, प्रवेशम्)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ९</summary>
 
@@ -36,6 +44,7 @@ title = "+०९ मल्लिगैकमळ्तॆन्रलीरुम
 [^9_0_13]: कृष्णावतारे।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ९</summary>
 
@@ -43,5 +52,15 @@ title = "+०९ मल्लिगैकमळ्तॆन्रलीरुम
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+Our great preceptors used to call this decad, as the ‘Evening brawl’ and the third decad in the next (tenth) centum, as the ‘Morning squabble’. In the latter decad, the Āḻvār enters the vein of the Gopis, the damsels of Virundāvaṉ, who quarrelled with Kṛṣṇa early in the morning when he was about to take the cattle to the pastures for grazing, dissuading him from going to the outlying fields, in view of their inability to brook separation from him for a whole day, not to speak of the lurking danger from Kaṃsa’s spies and evil agents. In this decad. the Āḻvār experiences the pangs of separation, undergone by the Gopīs during those evenings, when Kṛṣṇa was a little late in returning home after tending the grazing cattle, by day. On certain evenings, Kṛṣṇa would return at the head of the cattle, sounding the bugle, while, on other days. He would allow the cattle to go ahead and walk behind them. Well, during those evenings, when Kṛṣṇa did not make His appearance first but chose to walk behind the cattle, even that little prolongation of Kṛṣṇa’s absence upset the Gopīs who suffered the anguish of an age. The Āḻvār is found in this decad. experiencing, singly, the pangs experienced by all of them in the above context.
+
+It is evening when the cool southerly breeze wafts the sweet fragrance of the Jasmine, in full bloom and the lovely Moon is up in the Sky. Then there is the roaring of the sea, the tuneful cooing of the warbling birds, the distant sound of the bugle and a host of other things which make that part of the day highly delectable. But all these normal instruments of happiness affect the frustrated Āḻvār adversely, as he could not gain access to Tirunāvāy, much as he longed for. All these remind him of the Lord, making his separation from Him, all the more poignant. A striking parallel to this can be found in Sītā during her captivity in Laṅkā, surrounded by an uncouth band of Rākṣasīs, tormenting and torturing her. What was it she had longed for while following Lord Rāma into exile and what was it she got herself landed in? Well, She thought that she could have her Lord all unto herself, without the distractions of the Palace where he would have had to divide his time among so many parents, subjects, ministers and so on. But she found herself in the gruesome predicament of a captive on whom miseries of aḷl kinds were unleashed by those unrelenting monsters, set upon her by Rāvaṇa, their king. She was even driven to the very edge of the extreme step of strangling herself with her long locks of hair.
+
+Nampi Tiruvaraṅka Nārāyaṇa Tācar, a disciple of Nampiḷḷai attended the latter‘s discourses of Tiruvāymoḻi. One day, Tācar happened to meet Peṟṟi, a disciple of Nañcīyar, the preceptor of Nampiḻḷai. Asked about the particular decad. currently discoursed upon delightfully by Nampiḷḷai, Tācar told Peṟṟi, “Today, the learned lecturer completed the decad commencing with the words ‘Arukkum viṉai’ (9-8); tomorrow we shall listen to the discourse on the next decad, known as the evening brawl.”
+
+When Emperumāṉār (Śrī Rāmānuja) was studying this decad under Tirumālai Āṇṭāṉ, the latter said, Āḷavantār used to say that the Āḻvār suffered as much as all the cowherdesses of Virundāvan did suffer in one night, due to Lord Kṛṣṇa’s desertion of them”, “No”, interrupted Emperumāṉār, “Sire, please say that he suffered all those pangs in the space of an evening, as a whole night is too long a period to keep him alive despite the pangs of separation from the Lord”. Indeed, a moment’s absence from God is an age of pangs to the love-lorn Saints; time seems stretched into an eternity and, during such moments, the very objects which cater to one’s pleasures seem to be the instruments of torture, wantonly designed to aggravate their sufferings.
 </details>
 </details>

@@ -37,6 +37,22 @@ or a tall Karpaga creeper or a tender shoot.”
 
 आऴ्वारर कण्णमुन्दॆ, कृष्णन मुखवे सुत्तलू, ऎल्लॆल्लू काणुत्तिवॆ. हिन्दिन पद्यदल्लि अवन आकर्षक कण्णुगळन्नु वर्णिसिदरु. ई पद्यदल्लि अवन सुन्दर मूगन्नु वर्णिसुत्तारॆ. “ऎरडुकण्गळू ऎरडुसमुद्रगळन्तॆ. अमगळ अलॆगळिन्द ऎत्तरवागि बॆळॆदुदो ऎम्बन्तॆ यू, घ्राणशक्तिये (वासनॆयन्नु मूसुवशक्तिये) ई रूपवन्नॆत्तिरुमदो ऎम्बन्तिरुव मूगु स्वामियदु. अदु ऎष्टु सुन्दरवागिदॆ ऎन्दरॆ, ऎरडु समुद्रगळ मध्यॆ बॆळॆद कल्पवृक्षद बळ्ळियो अथवा चिगुरो ऎम्बन्तॆ, ननगॆ भासवागुत्तिदॆयल्ल\! नानरियॆ. अदो आगताने कडॆद बॆण्णॆयन्नु तिन्नुवाग, आ नासिकवू अष्टिष्टु बॆण्णॆयन्नु तिन्दिदॆयल्लवे? आ मूगिन सौन्दर्य नन्न मनदल्लि आळवागि बेरूरिद्दु, दीपद ज्वालॆयन्तॆ प्रज्वलिसुत्तिदॆ. हीगिरुवाग नन्नन्नु अल्लल्लि सुत्तिसि, बळलिसु मदरिन्द निमगेनु प्रयोजन?”. ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+आट्टियुम् तूतियुम् निनु  
+हे मातरः किमु फलं मम निन्दनाः किं कल्पवल्ल्युत लताङ्कुर एव पार्श्वे । नो यहं हि नवनीतहरस्य नासा वित्ते ममास्ति किल दीपशिखेव दीप्रा ||  
+सप्तमशतकम् ।  
+१७३
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Ye, elders, there’s no use your prodding and rebuking me,  
+I know not whether ‘tis the creeper or the leaf of ‘kaṟpaka’ tree.  
+That does the Lord’s eyes adjoin or the nose of the One that ate  
+Butter by stealth, blazing like a steady flame bright, in my heart.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३५२० - ०२</summary>
@@ -62,7 +78,7 @@ or a tall Karpaga creeper or a tender shoot.”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
 
@@ -81,6 +97,7 @@ or a tall Karpaga creeper or a tender shoot.”
 [^135_2]: कान्तिः।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
 
@@ -88,7 +105,6 @@ or a tall Karpaga creeper or a tender shoot.”
 
 + प्रिय परायणा हे माताओं ! आप लोगों के द्वारा स्वयं निन्दावचनों से तथा स्थिर होकर दूसरों में उसका प्रचार कर मुझे पीड़ा पहुँचाने से क्या लाभ ? प्रभु के दो नेत्रों के समीप विद्यमान ऊँची नासिका कल्पवृक्ष की लता है, अथवा पल्लव है - यह निश्चय नहीं कर पा रही हूँ ! मक्खन का लोदा भोग लगाने वाले ( माखन चार ) प्रभु की नासिका का सौन्दर्य, मेरे मन के भीतर जलती हुई दीपज्वाला बनकर स्थिर होकर मुझे पीड़ा पहुँचा रहा है ॥ २ ॥
 
-</details>
 </details>
 </details>
 
@@ -133,5 +149,15 @@ or a tall Karpaga creeper or a tender shoot.”
 ==१६/१०/२२  
 १७/१०/२२
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+ता॥ जननियरे ! नीवु नन्नन्नु अल्लल्लि सुत्तिसि निन्दिसुवुदरिन्द एनुप्रयोजन ! नन्न पार्श्वदल्लि उन्नतवागि बॆळॆदिरुव कल्पवल्लिये लताबुरवो ननगॆ तिळियदु, नवनीतभक्षकनाद श्रीकृष्णन मूगु नन्न मनस्सिनल्लि उन्नतवागि स्थिरवाद दीपशिखॆयन्तॆ प्रकाशिसुत्तिदॆ.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+Now it is the Lord’s charming nose, in between the pair of lotus-eyes, that torments the Nāyakī. At first sight, it looks like a ‘Kaṟpaka’ creeper or leaf adjoining the Lord’s eyes. It is only on a closer examination, it turns out to be the Lord’s nose. The nose instantly reminds the Āḻvār of Kṛṣṇa, as a child, having eaten the stored-up butter stealthily and exposed Himself by smearing the nose with the stolen butter, a tell-tale. The Nāyakī relates that incident as if she has perceived it with her eyes; actually, even the characteristic smell of butter she appreciates now in her mental vision. The elders, therefore, asked the Nāyakī to point out to them the Lord’s nose with which she was so much obsessed, but she said it was shining forth in her heart (mind’s eye) like a flame, steady and bright, as if to torment her with a vengeance.
 </details>
 </details>

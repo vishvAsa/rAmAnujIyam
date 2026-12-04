@@ -4,6 +4,14 @@ title = "+०९ नण्णादार् मुऱुवलिप्प"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+स्वानां निर्वाहकत्वाद् अहिपतिशयनाद् अब्धिवर्णस्वभावाद्  
+अत्यन्तोदारभावाद् वलभिदुपलवद् दर्शनीयत्वयोगात् ।  
+सन्मौलित्वात् तुलस्या प्रियकरणमुखैरण्डसृष्टौ पटुत्वात्  
+सुप्रापत्वादिभिस् तं फलमतुलमवैद् भेजुषामेष नाथम् ॥ (4-9) 56
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 शोचन् मुनिः स्वसदृशं च सहायम् इच्छन्  
@@ -24,7 +32,7 @@ title = "+०९ नण्णादार् मुऱुवलिप्प"
 **ईडु--** ‘उडम्बु वेण्डा, उयिर्वेण्डा’ ऎऩ्ऱु इवऱ्ऱै उपेक्षित्तुप्पार्त्तार्; ताम् ‘वेण्डा’ ऎऩ्ऱवाऱे तविरुमागक् कॊण्डु; अवै तविर्न्दऩविल्लै; ऒऩ्ऱैप् पॆऱुगैक्केयऩ्ऱिक्के मुडिगैक्कुम् उऩ् तरवु वेणुमागिल् अत्तैत्तन्दरुळवेणु मॆऩ्गिऱार्। इत्वमङ्गळ शप्तत्तैत् तिरुमुऩ्बे विण्णप्पञ् जॆय्यवेण्डुम्बडियागक् काणुम् इवर् संसारत्तै वॆऱुत्तबडि। ऎम्बार्, ‘उऩ्ऩैप्पिरिन्दिरुन्दु पडुगिऱ क्लेशत्तिऩळवल्ल उऩ्ऩैयॊऴियप् पुऱम्बे पेऱुम् इऴवुमायिरुक्किऱ संसारिगळ् नडुवेयिरुक्किऱ इरुप्पाल् पडुगिऱ क्लेशम्; इत्तैत् तविर्त्तरुळ वेणुमॆऩ्गिऱार्’ ऎऩ्ऱु अरुळिच्चॆय्वर्। “उत्पपादगदापाणिः” – रावणऩोडु पॊरुन्दामै पिऱन्दबिऩ्बु, नॆरुप्पुप्पट्ट तरैयिल् काल्बावादाप्पोले अत्विडम् अडिगॊदित्तुप् पोन्दाऩायिऱ्ऱु; “गदा” – अङ्गुळ्ळारिल् “न नमेयम्” ऎऩ्ऩाददु तडियॊऩ्ऱुमेयायिऱ्ऱु “चतुर्भिः” – अदुवुम् ऎडुत्तुत्तोळिले वैक्कवेणुमे। अदुवुम् वेण्डादार् नाल्वरुमेयायिऱ्ऱु। इत्ताल् ऒरुवऩ् ‘भगवत्विरोदत्तिले निलैनिऩ्ऱाऩ्’ ऎऩ्ऱु अऱिन्दाल् तऩ्ऩैक्कॊण्डु अगलविऱे अडुप्पदु। आऴ्वाऩ् अङ्ङऩऩ्ऱिक्के, “एऱाळुमिऱैयो” (⁴।८)ऩिल् ‘तम्मुडैय आऱ्ऱामैक्कुक् कूट्टावार् उण्डो?’ ऎऩ्ऱु लोकत्रुत्तान्दत्तै अन्वेषित्तु संसारिगळैप् पार्त्तार्; अवर्गळ्, ताम् इत्विषयत्तिल् प्रवणरायिरुक्किऱाप्पोले शप्तादि विषयङ्गळिले प्रवणराय्, अवऱ्ऱिऩुडैय पेऱिऴवुगळे लाबालाबमाम्बडियिरुन्दार्गळ्; वाळेऱुगाणत् तेळेऱुमाय्न्दु, अत्तैक्कण्डवाऱे तम् इऴवै मऱन्दार्; इवर्गळुडैय इऴवे नॆञ्जिले पट्टदु; सर्वेश्वरऩैप् पार्त्तार्; अवऩ् सर्वज्ञऩाय् सर्वशक्तियाय्प् परमोदारऩाय् ऎल्लारुडैयरक्षणत्तिले तीक्षित्तिरुक्कुमवऩाय् सर्वाबरादसहऩाय् सर्वनियन्तावायिरुन्दाऩ्; अवऩ्बडि इदुवायिरुक्क, इवै इप्पडि नोवुबडुगैक्कु इत्विडम् तऩ्ऩरसुनाडो? ऎऩ्ऱु पार्त्तु, ‘नी सर्वेश्वरऩाय् परमकृपावाऩाय् प्राप्तऩुमाय् इवऱ्ऱिऩ् क्लेशम् अऱिन्दु परिहरिक्कैक्कु ईडाऩ ज्ञानशक्तियै उडैयैयुमायिरुक्क, इवै इङ्ङऩे किडन्दु नोवुबडुगै पोरुमो? इवऱ्ऱैक् करैमरञ्जेर्क्क वेणुम्’ ऎऩ्ऱु अवऩ् तिरुवडिगळैप्पिडिक्क, ‘नम्माल् सॆय्यलावदुण्डो? इवै सचेतनराऩ पिऩ्बु इवैदऩक्के रुचियुण्डागवेणुमे; नाम् कॊडुक्किऱ इदु पुरुषार्त्तमाग वेणुमे; पुरुषऩ् अर्थिक्कक् कॊडुक्कुमदिऱे पुरुषार्त्तमावदु; अचित्ताय् नाम् निऩैत्तबडि कार्यङ्गॊळ्ळुगिऱोमल्लोमे; इवऱ्ऱुक्कु नम्बक्कलिले रुचि पिऱक्कैक्कु नाम् पार्त्तु वैत्त वऴिगळैयडैयत् तप्पिऩबिऩ्बु नम्माऱ् सॆय्यलावदिल्लैगाणुम्; नीर् इत्तैविडुम्’ ऎऩ्ऱु समादानम्बण्ण, “नी पण्णिऩ इदु परिहारमाय् नाऩ् समाहितऩावदु ‘इवै तङ्गार्यत्तुक्कुत् ताम्गडववाय् नोवुबडुगिऱऩ’ ऎऩ्ऱु उऩ्ऩाल् सॊल्ललामऩ्ऱऩ्ऱो?” ऎऩ्ऩ, “इवै सचेतनरागैयाले इवऱ्ऱिऩ् वासियऱियवेणुमॆऩ्ऱु नम्मै ऒरुदट्टुम् शप्तादिगळै ऒरु तट्टुमागवैत्तु उङ्गळुक्कु वेण्डिऱ्ऱॊऩ्ऱैक् कॊळ्ळुङ्गोळ्” ऎऩ्ऩ, शप्तादिगळ् इरुन्द तट्टु ताऴ्न्दिरुक्कैयाले अत्तट्टै ‘अमैयुम्’ ऎऩ्ऱु पऱ्ऱिऱ्ऱिऩ; “नामुम् आन्दऩैयुम्बार्त्तु मुडियामैगाणुम् कैवाङ्गिऱ्ऱु; इऩि नम्माऱ् सॆय्यलावदिल्लै; इऩिनीरुम् इत्तैविडुम्” ऎऩ्ऩ, “आगिल्, उऩ्ऩैयॊऴियप् पुऱम्बे पेऱुम्इऴवुमायिरुक्किऱ इवर्गळ् नडुविल् निऩ्ऱुम् ऎऩ्ऩै मुऩ्ऩम् वाङ्गवेणुम्” ऎऩ्ऩ, “मुऩ्बे उम्मै वाङ्गिऩोमे; संसारिगळोडु पॊरुन्दादबडि पण्णिऩोमागिल्, संसारानुसन्दानत्ताले वन्द क्लेशमॆल्लाम् पोम्बडि उम्मुडैय इरुप्पु इदुगाणुम्” ऎऩ्ऱु परमबदत्तिल् ‘अयर्वऱुमरर्गळ्’ अडिमैसॆय्यप् पॆरियबिराट्टियारुम् नामुमाग त्यात्रुत्तमाग इरुक्किऱ इरुप्पैक् काट्टित्तन्दु ‘अङ्गे उम्मुडैय नॆञ्जु प्रवणमाम्बडि पण्णिऩोमागिल्, इऩि उमक्कुप् पेऱ्ऱुक्कुक् कुवालुण्डो? नाम् सॆय्यवेण्डुवदॆऩ्?’ ऎऩ्ऩ, इवैयिरण्डैयुम् अनुसन्दित्तु धरित्तु कृतार्त्तराय्त् तलैक्कट्टुगिऱार्” ऎऩ्ऱु पणिक्कुम्। (\*मैयगण्णाळ् मलर्मेलुऱैवाळुऱैमार्बिऩऩ् सॆय्यगोलत्तडङ्गण्णऩ् विण्णोर् पॆरुमाऩ् तऩ्ऩै” ऎऩ्ऱुगण्डु अनुबवित्तारिऱे।) आऴ्वाऩ् ताऩ् ओरिडत्ते वऴिबोगानिऱ्क, ओरु सर्प्पम् तवळैयैप् पिडित्तुक् कूप्पिडानिऱ्क, ‘इदु आर् अऱियक् कूप्पिडुगिऱदु?’ ऎऩ्ऱु मोहित्ताऩाम्; इव्वाऴ्वाऩ् प्रकृतिक्कुच् चेरुमे इवर् निर्वाहमुम्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ९</summary>
 
@@ -46,6 +54,7 @@ title = "+०९ नण्णादार् मुऱुवलिप्प"
 [^9_0_2_2]: भगवद्वाक्यमिदम् । ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ९</summary>
 
@@ -57,5 +66,18 @@ title = "+०९ नण्णादार् मुऱुवलिप्प"
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+In the last decad, the Āḻvār got terribly vexed with himself and his possessions and wanted to give up his body, life, that and the other. But, even for this kind of dissolution, he had to depend upon the Lord’s help, as in the case of salvation. And so, he prays to the Lord to finish him off altogether. The Āḻvār’s ardour in this respect is remarkable. His longing to get out of this world is due to (1) frequent interruptions in communion with the Lord and the resultant pangs of separation, (2) intolerance of contacts with the worldlings, straying away from Him and (3) the cruel impact of the five senses and the domineering sense-organs, with the serious risk of his straying back into the domain of the sensual pleasures.
+
+In the last decad, we saw the Āḻvār’s pangs of separation from the Lord; in VII-1, he dwells upon the cruel impact of the sense, while, in this decad, he displays his intolerance of living in the midst of the worldlings.
+
+It would indeed be some consolation if the Āḻvār who had the misfortune of not being able to see God, lived at least in the midst of those who were not averse to seeing Him. But even this bit of solace, the Āḻvār felt, he was being denied, having to live in the midst of the worldlings, watching their scramble for food and raiment and their stupid pursuits after sensual pleasures, farther away from God. How then could he tolerate this agonising state of affairs? Did not Tirumaṅkai Āḻvār declare that he shall not think, even for a moment, about those who do not meditate on the Lord reclining on the seashore at the pilgrim centre, called ‘Kaṭaṉmallai’ in the Bay of Bengal? Conveying the same sentiment, in a slightly different manner, that Āḻvār also said that sweet were the moments when he didn’t think of those miserable humans who would not cherish in their hearts the Lord enshrined at Tirukkaṇṇamaṅkai and bear His lovely feet on their heads. Vibhīṣaṇa abandoned Laṅkā and flew towards Rāma’s camp on the other shore, determined to get out of the territory of Rāvaṇa, the heinous offender, whatever be the prospects of his (vibhīṣaṇa) admission into Rāma’s camp. Saint Nammāḻvār would likewise want to get out of this wretched abode but even this could be got done only at the Lord’s volition. Therefore it is, he appeals to Him, in this decad, in such moving terms as, ‘pray, deign to take me unto Your feet expeditiously’, ‘Pray, hasten my death that I may unto Your feet attain’, “when will you clear me out of this fortress and lift me unto Your feet in Heaven?” etc. Life in the midst of blazing fire is indeed preferable to staying in the company of the sinners who just do not know what it is to think of God.
+
+The genesis of this decad is appreciated by Empār and Kūrattāḻvāṉ in two different ways. According to Empār, it is like this: The Āḻvār prays unto the Lord, “My Lord, I could, in a way, put up with my grief due to my separation from you. But it is very much beyond me to bear the misery of staying in the midst of the worldlings who do not reckon with you at all, and wallow in sex and sensuality; you would, therefore, do well to put an end to this kind of misery which can neither be cured nor endured and take me out of this abode”.
+
+Kūrattāḻvāṉ’s elucidation is, however, as follows: The Āḻvār’s attention turned on the world around in search of like-minded persons with whom he could share his grief due to separation from  
+God and secure some relief. But he found them all steeped in sensual pleasures, as intensely as he himself was in the realm of God-love and God enjoyment. This was, according to the Āḻvār, far more calamitous than his own privation and he, therefore, forgot his own misery, like unto a person stung by a scorpion not minding his own agony so much, when he sees another in greater distress, smitten by a sword. The Āḻvār, therefore, enters into a dialogue with the Lord and pleads for the redemption of the worldlings but the Lord asks the Āḻvār not to worry about them who are sense-buried, totally oblivious of Him and leave them to their fate. Thereupon, the Āḻvār insists that he should no longer be kept in their midst. The Lord, however, consoled the Āḻvār by pointing out to him that he was already on a pedestal of his own, unattached to the world. As a further concession, by way of curing the Āḻvār’s grief caused by his looking at the world, the Lord revealed to him the glorious setting in Heaven where He is seen along with the Divine Mother, Lakṣmī, surrounded by the exalted Celestials. Beholding this heavenly splendour with great joy, the Āḻvār ends this decad on a jubilant note. Such an approach is only indicative of the melting tenderness of heart of Kūrattāḷvāṉ and his extraordinary solicitude for fellow-beings. It is said that once he saw, as he was passing along, a frog in the jaws of a snake, croaking piteously in agony. He sighed, “Alas! to whom does this frog appeal and who will hear it and come to its rescue?” and fainted.
 </details>
 </details>

@@ -39,6 +39,22 @@ Put your lovely lotus hands on our heads to adorn them.”
 
 कृष्णा नीनु हगलल्लि पूर्तियागि हसुगळन्नु मेयिसलु काडिगॆ होगुवाग निन्न विनय पूर्वकवाद मातुगळन्नु नॆनॆयुव ऒन्दॊन्दु क्षणदल्लू नन्नआत्मवू बॆन्दु होगुमदु. मद हिडिद आनॆयन्तिरुव सन्ध्याकालम बन्दुबिट्टितु . अदु नीनु मनॆगॆ हिन्दिरुगुव हॊत्तु. आगले मल्लिगॆय मॊग्गुगळु अरळुवहॊत्तु. कौस्तुभमणियु निन्न वक्षस्थळदल्लिद्दरू तन्न कान्तियन्नु ऎल्लॆल्लू पसरिसुत्तदॆ. मॊल्लॆहूगळन्नु धरिसिरुव निन्न वक्षस्थळदिन्द हगलिनल्लॆल्ला निन्नन्नुबिट्टु अगलिद दुःख वॆल्लवू तीरुवन्तॆ सुन्दरवाद नन्न स्तनप्रदेशगळल्लि आ वासनॆयन्नु उण्टुमाडबेकु. अन्दरॆ नीनु नन्नन्नु आनन्दिसबेकु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+त्वत्स्वादूतिस्मृतिर्मा दहति बत ! दिन कृष्ण ! गोघासकाले मल्लो सौगन्ध्यवातान्वितमहह ! समायाति सायं च सन्ध्या । रत्नाद्भासे तवोरस्यभिनवकुटजैः कुट्मलैर्वासितं मे भूयाद्वक्षोजयुम्मं त्वधरमधुरसो मेऽस्तु ! हस्तोsस्तुमस्ते ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Your soothing words put our hearts in jitters  
+As we recollect them Oh, Kaṇṇā, You did the cows go after  
+The whole day; the evening has arrived with gusto great  
+And it does the fragrance of Jasmine, in full bloom, waft,  
+Let my comely breasts enjoy the lavender scent on Your winsome chest  
+And my lips the nectar from yours, put Your lovely lotus hand  
+On our lowly heads and affirm, the cows You’d no more tend.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८०९ - ०५</summary>
@@ -64,7 +80,7 @@ Put your lovely lotus hands on our heads to adorn them.”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
 
@@ -88,6 +104,7 @@ Put your lovely lotus hands on our heads to adorn them.”
 [^3_5_10]: कालस्य मूर्तिं दान-रूपेण स्वीकृत्य तयाऽङ्गुलीयकं निर्माय दधाना इव ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
 
@@ -95,7 +112,6 @@ Put your lovely lotus hands on our heads to adorn them.”
 
 + हाय ! आपके कपटपूर्ण विनम्र वचनों का स्मरण करते-करते हर समय प्राण जल रहा है, अर्थात् मेरी आत्मा सन्तप्त हो रही है; सारे दिन गायों को चराने जाने वाले हे कृष्ण ! बन्धन से विमुक्त मल्लिका पुष्प की सुगन्ध-युक्त उत्तरी वायु बह रही है, हाय ! मदमत्त यह सन्ध्या भी आ गई है । कौस्तुभ मणि से अलंकृत श्रीवक्षःस्थल पर सुशोभित मल्लिका पुष्पमाला से मेरे सुन्दर कुचों को सुवासित करके अपना वचनामृत पिलाकर, अति सुन्दर कर-कमल हम दासियों के मस्तक पर आप रख दीजिये ॥ ५ ॥
 
-</details>
 </details>
 </details>
 
@@ -147,5 +163,22 @@ Put your lovely lotus hands on our heads to adorn them.”
 इदऱ्कु मऱ्ऱॊरु करुत्तावदु-इदु उदयगाल मॆऩ्बदु अवळुक्कुत् तॆरियुम्। अवऩ् मेय्त्तु विरैविल् वरुवदागच् चॊऩ्ऩाऩ्। मालैयिल्दाऩ् वर मुडियुम्। अप्पोदावदु अरुळ्वाया ऎऩ्गिऱाळ् ऎऩ्बदाम्। इप्पोदु वन्दऩ्ऱु ऎऩ्बदऱ्कु वन्ददु ऎऩ्ऱ पॊरुळिल्लै। वन्दबोदु ऎऩ्ऱु पॊरुळाम्। वन्दिऩ्ऱु ऎऩ्ऱ पाडत्तिल् इऩ्ऱे वन्दु ऎऩवुरैक्कलाम्।  
 वेऱु करुत्तुमाम्--उऩ् पणि मॊऴिगळाल् आवि वेम्। नी मेय्क्कप् पोय् वन्दावदु अणैन्दु अमुद मळित्तु सिरसिल् कै वैत्तरुळ् ऎऩ्ऱु सॊऩ्ऩाल् अवऩ् इवळ् अऩुमदि कॊडुत्ताळॆऩ्ऱु पुऱप्पडुगिऱाऩा, अल्लदु निऱ्किऱाऩा ऎऩ्ऱु परीक्षैक्काग पोय्वर अऩुमदि यळिक्किऱदुबोल् विरिवागप् पेसुगिऱाळॆऩ्बदाम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र पणिमॊति - निन्न सूक्तिगळन्नु, निनै तॊ 
+
+– स्मरिसिदाग लॆल्ला, आविवेम् - मनस्सु सन्मप्तवागुत्तिदॆ. पकल् - हगलॆल्ला, निरैमेय्क्किय - पशुगळन्नु मेयिसुवुदक्कागि, पोय - होद, कण्णा-कृष्णने !, पिणि बन्मनदल्लिसिक्कि, आवि-विकसितवाद, मल्लिकै- मल्लिगॆय हूगळन्नु वादैव - वायुवु उदुरिसिदाग, पॆरुमद - महामद (दिव्य परिमळ) दॊडनॆ, मालैयुम् - सन्मा कालवु, वनु बन्दुबिट्टितु. मणि-कौस्तुभरत्नवु, मिकुम्-महालावण्य दॊडनॆ प्रकाशिसुव, मार्पिनिल् (निन्न) वक्षस्थलदल्लिरुव, मु 
+तृतीय दशक. 
+531 
+मैदु-मॊल्लॆय मॊग्गुगळु, ऎवनमुलै नन्न रम्यवाद स्तनगळल्लि, कम्रवित्तु - परिमळिसुवन्तॆ माडि, उ९ वायमु दम्-निन्न अधरा मृतवन्नु, तन्नु तन्दु अणि मिकु-अलङ्कारदिन्द चॆन्नागि भरितवागि रुव तामर् तावरॆयन्तॆ इरुव, कैय्य-(निन्न) हस्तवन्नु, अडिच्चि यो तलैमिशै-दासभूतराद नम्म तलॆय मेलॆ, नी अणियाय्- नीनु अलङ्कार रूपवागि इडु अन्नो अय्यो ! ( ई प्रकार नावु प्रार्थिसबेको ? ऎन्दु भाववु)
+
+ता॥ निन्न मधुरवाद सूक्तिगळन्नु स्मरिसिदागलॆल्ला नन्न मनस्सु सप्तवागुत्तिदॆ. हगलॆल्ला पशुगळन्नु मेयिसुवुदक्कॆ होद कृष्णने ! विकसितवाद मल्लिगॆय पुष्पगळन्नु गाळियु उदुरिसिदाग दिव्य परिमळदॊडनॆ महा मदयुक्तवाद सन्ध्याकालवु बन्दुबिट्टितु कौस्तुभरत्नदिन्द प्रकाशिसुव निन्न वक्षस्सलदल्लिरुव मॊल्लॆयमॊग्गु गळु नन्न रम्यवाद स्तनगळल्लि परिमळिसुवन्तॆ माडि, निन्न अधरामृत वन्नु तन्दु, अलङ्कारभरितवाद निन्न पद्महस्तवन्नु निन्न दासि याद नन्न तलॆयमेलॆ भूषणवागि इट्टु अनुग्रहिसु. (इदन्नु नानु प्रार्थिसबेको ? अय्यो! निनगॆ तिळियदो निन्न कर्तव्यवु?)
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+Even when Kṛṣṇa is by their side, the Gopis say that He has gone already to the grazing meadow. What is even worse, they fancy that He has teen away from them for a whole day and it is evening already, with its characteristic environments. In their exuberance of love, they find what actually is the early morn, transposed into the evening with the chill breeze, laden with the fragrance of the jasmine. No wonder, they now pass through all those pangs experienced by them, in IX-9 ante. The sudden appearance of the evening breeze, cruel and tormenting, is likened to Rāvaṇa, come in the disguise of a hermit, before Sītā at Pañcavaṭi-Finding the Gopi in such a plight, Lord Kṛṣṇa asks her what exactly He should do by her and her reply is, as in the last three lines of this song. Śrī Kūrattāḻvāṉ’s “Manmūrti hantha! karapallava thallajamte Kurvan Kathā Kṛtamanoratayiṣyase mām”, in his “Śrīvaikuṇṭa Sthava”, is the exact reproduction of “put your lovely lotus hands on our lowly heads”, occurring in this song.
 </details>
 </details>

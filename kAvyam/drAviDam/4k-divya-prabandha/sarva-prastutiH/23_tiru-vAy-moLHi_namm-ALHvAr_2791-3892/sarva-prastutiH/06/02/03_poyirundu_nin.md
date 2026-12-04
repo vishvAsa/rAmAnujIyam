@@ -33,6 +33,27 @@ You are the highest god who churned the large milky ocean:”
 
 बलु विस्तारवू आळवू श्रेष्ठवाद कडलन्नु कडॆद महनीयने, निन्न वञ्चनॆयु तिळियदवरिगॆ हेळु. निन्न तुटिगळॆम्ब ऎरडु श्रेष्ठवाद हण्णुगळू, आकर्षकवाद कण्णुगळू इत्तीचॆगॆ तुम्ब प्रतिकूलवागिवॆ. बिदिरिनन्तॆ सरळवागियू उद्दनागियू इरुव तोळुगळुळ्ळवरु. ई कृपॆयन्नु पडॆदुकॊळ्ळुववरु यारिद्दारो? 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+भो भोः कृत्रिमपूर्ण याहि वद ते वाचं हरे कृत्रिमां त्वन्मायाद्यनभिज्ञसन्निधितले मे भाति सर्वं च ते । सौन्दर्य प्रतिकूलमेव नयने बिम्बाधरे श्रीपते विस्तीर्णाम्बुधिमन्थ सुन्दरभुजा नार्यः प्रियास्तेऽद्य काः ॥  
+B. आलिनीलिले येलुलकुमुण्डु-  
+सुप्तस्त्वं वटपत्र के किल पुरा भुवत्वा च लोकानिमान् मायां ते न विदन्ति हन्त दिविषद्वर्गाश्च विद्मः कथम् । शक्तस्त्वं पशुघासने हि ललनालीलास्थले सैकते किं वाग्भिस्तव कृत्रिमाभिरधुना सर्वे च विद्मो वयम् ॥  
+-१३६
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Oh, Sire, better keep off from us and try Your viles  
+On girls unwary; indeed Your red fruit-like lips and eyes  
+Are more charming than ever before; I know not who are those,  
+With bamboo-like shoulders fine that shall be blest  
+To enjoy this great Churner of the ocean, deep and vast.
+
+### Note
+
+The Lord who was asked to go and fend the cows and play the flute, as in the last song, affirmed that He could play the flute and give vent to His love all right, only in the company of His beloved ones, of which the Nāyakī was indeed the crown jewel. But the Nāyakī was adamant and retorted that she would not be led away by His guiles any more and that He would rather play His pranks on unwary customers elsewhere and get on with them. The Lord appealed to her once again, asking her to behold His eagerness to taste the bliss of kissing her lips and gazing at her charming figure. Lo! she found His lips and eyes even more charming than ever before. Overpowered that she was by the Lord’s exquisite charm, she couldn’t help giving expression to it, even in the midst of her feminine rancour. She thought within herself, who those blessed damsels would be, that shall have the most enviable rapport with the charming Lord, like unto the Divine Mother who got at Him through the churning of the Milky ocean.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३३५६ - ०३</summary>
@@ -71,7 +92,7 @@ You are the highest god who churned the large milky ocean:”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
 
@@ -92,6 +113,7 @@ You are the highest god who churned the large milky ocean:”
 [^2_3_5]: श्रीकृष्णः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
 
@@ -99,7 +121,6 @@ You are the highest god who churned the large milky ocean:”
 
 + हे परिपूर्ण ! आपके कपट व्यवहार को न जानने वाली सुन्दरियों के समक्ष अपनी वाक्चा- तुरी को दिखाओ । अहो ! आपके परिपक्व विम्बफल सदृश लाल- अधर और नेत्रयुगल क्या इस समय बदल गये हैं ? अगाध व विशाल समुद्र का मथन करने वाले सर्वेश्वर के द्वारा इस विलक्षण कृपा को प्राप्त करने वाली, बाँस के समान लम्बी एवं परिपुष्ट भुजा वाली जो हैं, वे दर्शनीय हैं ॥ ३ ॥
 
-</details>
 </details>
 </details>
 
@@ -145,5 +166,15 @@ You are the highest god who churned the large milky ocean:”
 पञ्जवडियिल् पिराट्टि अणैन्दबोदुम् पाऱ्कडलैक् कडैन्दरुळिऩ पोदुम् उऩक्किरुन्द तिरुप्पवळम् तिरुक्कण्गळिऩ् पुगरुक्कुप् पऩ्मडङ्गु मेम्बट्ट पुगरै इप्पोदु काण्गिऱोम्। इदु पुळ्ळुवम् पेसिप् पिऱरै वसप्पडुत्त नी ताऩे कॊण्ड पुगरागुमल्लदु, ऎङ्गळुडऩ् सेर्क्कैक्कुच् चिऱिदु वाय्प्पुक् किडैत्तदालाऩदल्ल। आगवे पॆरिय पिराट्टियारुम् कडल् कडैन्द कालत्तिले इदऩैप् पॆऱ्ऱाळल्लळ्। इदऩैक् कण्डु एमाऱ्ऱमुऱ्ऱुत् तङ्गळ् वेयिरुन्दडन् दोळ्गळाल् अणैत्तु अरुळ् पॆऱुवार् पिराट्टिक्कुम् मेलाग यार् उळरो? पुळ्ळुव मऱियादारिडमे इप् पुगर् विलै पॆऱुम्। इव्वळवु पुळ्ळुवम् पेसुमवऩैयुम् अऱियादार् उलगिलुळरो ऎऩ्ऱबडि।  
 पॆरुमाऩाले - पॆरुमाऩाऩ उऩ्ऩाले। इऩि, मुदल् इरण्डडिगळ् नम्बियै विळित्तुच् चॊऩ्ऩ वार्त्तैयागवुम्, मेलडिगळ् मुगत्तैत् तिरुप्पित् तऩ् तोऴिगळुडऩ् अवऩ् विषयमागच् चॊऩ्ऩ सॊल्लागवुम् कॊळ्ळलाम्। (३)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र ना- पूर्णने !, पो-होगि, इरुन्नु (निन्न प्रियॆ गळ समासदल्लि इद्दु, नि९ निन्न, पुळ्ळु वम्-कळ्ळतनवन्नु, अतियाद वर् क्कु तिळियदवरिगॆ, उरै हेळु. र्नि-निन्न, शॆय्यवाय्-कॆम्पाद वक्रवॆम्ब, इरुकनियुम् - श्लाम्यवाद (तॊण्डॆय) हण्णू, कण् कळु- नेत्रगळू, इन्ना-ईग, विपरीतम्-बाधकवागिवॆ. मा अगाधवाद, इरुम् - विस्तीर्णवाद, कडलैसमुद्रवन्नु, कन- कडॆद, पॆरुमानाले - स्वामियिन्द इत्तिरुवरुळ् - ई श्लाम्यवाद कृपॆयन्नु, पॆणुवार्-हॊन्दिरुववराद, वेय्- बॊम्बिनन्तॆ, इरु- गुण्डागि पुष्टवाद, तड - दीर्घवाद, तोळिनार् - भुजगळुळ्ळ स्त्रीयरु, यवर् कॊल् - यारु ? (अवरुगळन्नु कण्डरॆ नानू अवरन्नु श्लाघिसबहुदॆन्दु प्रणयरोषदिन्द हेळुत्ताळॆ.
+
+ता॥ पूर्णने ! नीनु होगि निन्न प्रियॆगळ सविापदल्लिद्दु निन्न कळ्ळतनवन्नु तिळियदवरिगॆ हेळु. निन्न कॆम्पाद वक्रवॆम्ब बिम्ब 
+द्वितीय दशक 
+17 
+फलवू नेत्रपद्मगळू ईग नमगॆ बाधकवागिवॆ. समुद्रमथनवं माडिद स्वामियाद निन्न कृपॆगॆ पात्रराद सुवृत्त बाहुगळुळ्ळ भाग्यशालिगळाद रमणीजनरु यारु? (अवरन्नु कण्डरॆ नानू अवरन्नु श्लाघिसबहुदु ऎन्दु तन्न प्रणय कोपवं तिळिसुत्ताळॆ.)
 </details>
 </details>

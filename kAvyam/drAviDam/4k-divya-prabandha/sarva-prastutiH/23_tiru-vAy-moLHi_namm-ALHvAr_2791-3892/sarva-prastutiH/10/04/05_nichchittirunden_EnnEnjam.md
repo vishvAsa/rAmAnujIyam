@@ -33,6 +33,22 @@ and no one knows what he is doing.
 
 ये इद्दानॆ.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+मच्चित्तवासिनमिमं सततं मुरारिं  
+निश्चित्य चक्रधरमेव च मायिवृत्तम् । जानामि दूरगमिमं हि हरिं परेषां  
+सत्यं त्वसत्यमपि शेषशयं प्रियं नः ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Sanguine am I that the Lord stays firm in my heart,  
+My Sire, holding the discus, has many a secret plan I know not.  
+Disclose He shan’t to the impious His qualities great,  
+True unto the devout, He shall the otherwise delude,  
+He is our goal indeed, the One lying on serpent-bed.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८२० - ०५</summary>
@@ -63,7 +79,7 @@ and no one knows what he is doing.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
 
@@ -78,6 +94,7 @@ and no one knows what he is doing.
 इति चेत् । नागशयनः – अस्मद्विजातीयेषु कृतम् आदाय किं कर्तव्यम् ? अस्मत्सजातीयेषु कृतो विनियोगः किल् अस्मासु दृष्टान्तः स्यात् । अस्माकं फलस्य मूलेन अस्माकं सजातीयेन च क्रियमाणस्य विनियोगस्य प्रकारो ऽयं किल ॥ ५ ॥
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
 
@@ -85,7 +102,6 @@ and no one knows what he is doing.
 
 + भगवान् मेरे मन का परित्याग कर कभी नहीं जायेंगे -- यह निश्चय करके मैं निर्भय हो गया हूँ । हाथ में चक्र को धारण करने वाले सर्वेश्वर ( आश्रितों को कभी नहीं छोड़ते) बड़े कपट से युक्त हैं, अर्थात् हमारे जानने में अशक्य अनेक विचार करते हैं । वे दूसरों की स्तुति के विषय नहीं बनते, अर्थात् अभक्तों के दुष्प्राप्य हैं । वे सच्चा व्यवहार करने वालों की भांति रहकर असत्य व्यव- हार करने में समर्थ हैं, ऐसे शेषशायी प्रभु हमारी अभिलाषा के विषय हैं ॥ ५ ॥
 
-</details>
 </details>
 </details>
 
@@ -127,5 +143,22 @@ and no one knows what he is doing.
 नाऩ् ऎदिर्बार्त्तबडि ऎऩ्ऩै आदिसेषऩैप्पोले नित्य सेषमागक् कॊण्डाऩ्। इदु ऎळिदिऱ् पॆऱमुडियुमा। तिरुवाऴियैत् तिरुक्कैयिऱ् कॊण्डिरुप्पदाले अवऩै नॆरुङ्ग ऎल्लोरुम् अञ्जुवर्। कळ्वमुम् पॆरिदु उडैयऩ्। सक्रत्तैक् कॊण्डे इरुळ् मूडच् चॆय्दवऩ्। पोरिल् ताऩ् सम्बन्दप्पडादवऩ् पोलिरुन्दु पाण्डवर् जॆयिप्पदऱ्कागप् पोरिले पल सॆयल्गळ् सॆय्दवऩ्। नॆरुङ्गि वन्दवर्क्कुम् एदेऩुम् पलऩळित्तुप् पुऱम्बोगच् चॆय्गिऩ्ऱवऩ्। पल तुर्गुणङ्गळुम् तुष्ट वियाबारङ्गळुम् तऩ्ऩिडम् काण्बित्तु यारुम् तऩ्ऩै मॆच्चादबडि सॆय्दुगॊळ्ळुगिऱवऩ्। अर्जुऩऩुक्कुप् पोल् तुर्योदऩऩुक्कुम् नडन्दुगॊळ्ळुगिऱवऩागवुम् अमुदम् कडैयुम्बोदु तेवर्गळुक्कुप् पोल् असुरर्गळुक्कुम् नऩ्मै सॆय्गिऩ्ऱवऩ् पोलुम् सीमालिगऩुक्कुच् चक्रप्रयोगम् नऩ्गु सिक्षिक्किऱवऩ् पोलुमिप्पडियॆल्लाम् ऎऩ्बित्तुप् पगैवरुक्कु अऩर्त्तम् विळैविप्पवऩ्। अविवेगिगळै अर्त्तगामङ्गळैयळित्तु संसारत्तिले मूऴ्विक्किऱवऩ्। तऩ्ऩिडत्तिल् पक्ति योगम् सॆय्गिऩ्ऱवरिलुम् पलरुक्कु अऱ्प पलऩ्गळिले मोहम् विळैविप्पवऩ्। ताऩागवे ऎऩ्ऩिडम् आसैवैत्तुत् तऩ्ऩाल् नच्चप्पट्ट ऎऩक्कु आदिसेषऩिडत्तिल् वैत्त अऩ्बळवु अऩ्बुवैत्तु नित्य सेषत्वत्तै यळिक्किऱाऩ्। अहो पाक्यमॆऩ्ऱबडि।  
 ऎऩ् नॆञ्जम् कऴियामै निच्चित्तु। इदऱ्कु मुऩ् पलगाल् माऩसाऩुबवत्तिऱ्कुक् कलक्कम् सॆय्य नेरिट्टदुबोल् इऩि आगादॆऩ्ऱु तॆळिन्दॆऩ्ऩलाम् । नच्चप्पडुम् ऎऩ्बदै विऩैमुऱ्ऱागक् कॊण्डु आच्रयिक्कलाम्बडियिरुक्कुम् ऎऩ्ऱु पॊरुळ् कॊळ्वर्। आसैप्पडुबॊरुळ् उरैप्पदु परिसीलिक्कप्पड वेण्डुम्। आसै वैक्कुमॆऩ्ऱ पॊरुळे अच् चॊल्लुक्कु उलगिल् प्रसित्तमाम्। तऩ्ऩाल् नच्चप्पडुगिऩ्ऱ नमक्कु ऎऩ्ऱाल् अवऩ् ऎळियऩाऩमै आगरत्तिऱ् सॊऩ्ऩदु अऱिविक्कप्पट्टदागुम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र ॥ ऎन्नॆइ -नन्न मनस्सन्नु, कणियामै-बिडदॆ इरोण वन्नु, निच्चित्तिरुर्न्- निश्चयिसि इद्दॆनु. कृशरत्तु हस्तदल्लि चक्र वन्नु धरिसिरुव, अण्ण-स्वामियाद, कळपॆरिदु उर्डो- महा वञ्चनॆयन्नुळ्ळवनाद, पिर्‌क्कु वॆच्चप्पर्डा- अन्यरिन्द स्तुतिसल्प डदॆ इरुववनागियू, मॆय् पोलुम्-आश्रितरिगॆ सत्यशीलनागिरुवन्तॆ, पॊड्‌वल्डन्-अनाश्रितरिगॆ असत्यशीलनागियू इरबल्लवनाद, नाकत्त हैयाने-शेषशायियादवने, नमक्कु-नमगॆ नच्चप्पडु-प्रीति 
+पात्रनादवनु,
+
+ता ॥ अवनु नन्न मनस्सन्नु बिडदॆ इदानॆन्दु नानु निश्चयिसि इरुत्तेनॆ. चक्रपाणियाद आ स्वामियु अनाश्रितरिगॆ वञ्चकनागियू, तन्न भक्तरिगल्लदॆ इतररिगॆ स्तोत्रार्हनागदॆ सत्यासत्यरूपियागि, शेषशायियागिरुव सर्वॆश्वरनादुदरिन्द अवने नमगॆ प्रियतमनु.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The Āḻvār is jubilant that the Lord, Who did all that austere penance for getting at him, namely, lying on the bosom of the waters and standing on the hill-top, is now firmly entrenched in his heart. And what more? There is still so much that the Lord is intending to do for him, which he will get to know, only in due course.
+
+\(ii\) Whereas the Lord is incessantly pouring unto His devotees, in super-abundance, marvellous communications of His divine nature and the devotees shall, all the time, discover something new, He shall conceal His great qualities of head and heart, so far as the ungodly, impious persons are concerned. While the Saint sings His glory in such a prolific manner, the deluded duds and the ungodly persons hardly possess the necessary equipment for meditating on Him or singing His glory. Though looking impartial and inclined to extend the same treatment to Arjuna and Duryodhana alike, Lord Kṛṣṇa did, in the final analysis, punish the wicked Duryodhana and reward the righteous Arjuna.
+
+\(iii\) If the Lord rests on Ādiśeṣa, a fellow-devotee of ours and is so intimate with him, it only inspires in us hopes of the possibility of His being intimate with us, as well.
 </details>
 </details>

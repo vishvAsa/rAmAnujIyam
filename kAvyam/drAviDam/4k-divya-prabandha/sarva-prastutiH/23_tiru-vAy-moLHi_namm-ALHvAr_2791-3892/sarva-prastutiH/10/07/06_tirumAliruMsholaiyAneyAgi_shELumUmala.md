@@ -38,6 +38,22 @@ worshiped him and he gave his grace to them.
 
 तन्न दासनागिसिकॊळ्ळुवनु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+सहस्रगाथारत्नावली |  
+आराधिताश्श्रुतिमुखैस्सुकृतैश्च धूपै- स्सौगन्ध्यवद्भिरपि काहल - शङ्खनादैः । भक्तास्सुचक्रिण इदं पदमाश्रितास्स्थे- त्यभ्यर्थिता बहुतां च सुराङ्गनाभिः ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+The Supreme Lord Whom even Civaṉ and Piramaṉ couldn’t attain,  
+Did on them shed His grace, when they intensely adored  
+His lovely feet; He did in his stomach unique sustain  
+The three worlds bright, at the end of each epoch and delivered;  
+That Tirumāl stands now in Tirumāliruñcōlai and is very keen  
+To enlist me as His vassal, shedding on me His love supreme.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८५४ - ०६</summary>
@@ -68,7 +84,7 @@ worshiped him and he gave his grace to them.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
 
@@ -87,6 +103,7 @@ worshiped him and he gave his grace to them.
 [[P645]]
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
 
@@ -94,7 +111,6 @@ worshiped him and he gave his grace to them.
 
 + स्वस्व मर्यादा से व्यवस्थित तीनों लोकों को अपने अनुपम शक्तियुक्त छोटे उदर में रखकर प्रत्येक कल्प में प्रधानरूप ( प्रशंसनीय रूप ) से रक्षा करने वाले जो श्रीपति हैं, तथा जो ब्रह्मा और रुद्र के स्वतः अदृश्य होते हुए भी विलक्षण भक्तियुक्त उन्हें अपने चरणारविन्द की स्तुति करने के लिये कृपा करने वाले सर्वेश्वर हैं, वे ही प्रभु तिरुमालिरुंशोले क्षेत्र के निवासी होकर मेरी सेवा स्वीकार करते हुए व्यामुग्ध हैं, अर्थात् अतिशय उन्माद से युक्त हो गये हैं ॥ ६ ॥
 
-</details>
 </details>
 </details>
 
@@ -138,5 +154,22 @@ worshiped him and he gave his grace to them.
 इव्वळवु करुत्तैक् कॊण्डाल् पाट्टु तरम् पॆऱु मॆऩ्ग।  
 ऒरुमा वयिऱ्ऱिऩ्। मा ऎऩ्बदऱ्कु महत्ताऩ ऎऩ्ऱ पॊरुळ् पॊरुन्दादु। मिगच् चिऱिय वयिऱायिऱ्ऱे। आगैयाल् सक्तियिऩ् मिक्क ऎऩ्ऱ पॊरुळागलाम्। अल्लदु मा अळवाय्। ओर् अळवु उडैयदु पॆरिदायिरुन्दाल् सिऱिय अळवुगळ् पल सेर्न्दु ऒऩ्ऱायिऱ्ऱॆऩलाम्, मिगच् चिऱियदादलाल् उट्पट्ट अळवु वेऱिल्लामैयाल् ओर् अळवे उडैयदु। तऩक्कुक् कीऴाऩ अळविल्लाददॆऩ्ऱु उलग मुऴुमैयुम् कॊळ्ळलागामैयैक् कुऱित्त तॆऩ्ऩलाम्। आळुम् ऎऩ्बदु विऩै मुऱ्ऱु। अदऩ् मेल् माल् ऎऩ्ऱु पिरिक्क।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र शिवनु-शिवन्नू पिरमनु ब्रह्मनू, काणादु-काणदॆ, अरुमाल् ऎदि दुर्लभवाद भक्तियन्नु हॊन्दि, अडिपरव-अवन पादगळन्नु स्तोत्रमाडलु, अरुळ्ळि ईन् - अवर इष्टार्थगळन्नु कॊट्ट, अर्मा - स्वामियु शै मूवुलकुम् - रमणीयवाद मूरु लोकगळन्नू, र्त- तन्न, ऒरुमा-अद्वितीयवागि विशालवाद, वरिगॆ सुळ्ळे वैत्तु-उदरदल्लिट्टु, ऊ ऊ- प्रतिकल्पदल्ल, तलैयळिक्कुम् - रक्षिसुववनागि, तिरुमाल् - श्रीयःपतियादवनु, तिरुमालिरु० शोलैयाने आकि - श्रीवनगिरियन्ने आश्रयिसि, ऎन्नॆ आळु-नन्नन्नु वशीकरिसुव, माल्-महा व्यामोहवुळ्ळवनु. 
+( स-ग-र !! - 
+भक्ता ... 
+सप्तम दशक,
+
+ता॥ विधिरुद्रादिगळिगू दुर्लभवाद भक्तियन्नुण्टुमाडि, अवरु माडुव स्तोत्रगळिन्द सन्मष्टनागि अवर इष्टार्थगळन्नु अनुग्रहि ओद स्वामियु फैलोक्यवन्नू तन्न उदरदल्लिट्टु प्रतिकल्पदल्लि रक्षि सुववनागि, श्रीपतियाद भगवनु श्री वनगिरियन्ने आश्रयिसि नन्नन्नु वशीकरिसुव महा व्यामोहवुळ्ळवनागिद्दानॆ.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The Lord, who sustained inside His little stomach all the worlds during the deluge, now wants to sustain Himself by clinging to the Āḻvār of whom He is passionately enamoured.
+
+\(ii\) The Lord, who is well beyond the reach of even the exalted Śiva and Brahmā, is now after the Āḻvār and it is only to get at him that He has come down to Tirumāliruñcōlai.
 </details>
 </details>

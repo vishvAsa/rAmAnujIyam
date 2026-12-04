@@ -31,6 +31,21 @@ and removing the karma that causes confusion.
 
 जेनु तुम्बिद तोटगळिन्द सुत्तुवरिदिरुव सुन्दरवाद तिरुप्पेर् नगरदल्लि नॆलॆसिरुव सर्वेश्वरनु लोकगळॆल्लवू अवरिगॆतक्कवल्ल ऎन्दुऎणिसि, वैकुण्ठवन्ने कॊडुववनागि, ”मांस दिन्दकूडिद नन्न सण्णशरीरदल्लि नीनुसेरबेड,” ऎन्दु हेळिदरू, ”नानु सेरिये तीरुवॆनु”. ऎन्दु प्रतिज्ञॆमाडि, वैकुण्ठवन्नु ननगॆकॊडुमदक्कॆ तडॆयागिरुव पुण्यवॆन्दू, पापवॆन्दू हेळ ल्पट्ट कर्मगळन्नु ताने होगलाडिसिदनु. इन्नुनाम चिन्तिसुमदेनू इल्ल. ऎन्दु समाधान पडुत्तारॆ आऴ्वाररु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+भ्रा वृतैरपि वनैस्सहिते च र  
+मोक्ष प्रदो जयति नामपुरे हरिर्वॆ । एवं प्रतिश्रुतियुतो मम चदेहं क्षिप्र प्रविश्य हतवा करराशिम् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+The Lord dwelling in Tiṛuppēr city, with orchards fine,  
+Where honey bees hum gaily, is intent on putting me in Heaven;  
+Pledged, as it were, He has unto me come, on His own  
+And, entering this fleshy body of mine,  
+Rid me of all impediments, the fruits of my past actions.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८६४ - ०५</summary>
@@ -56,7 +71,7 @@ and removing the karma that causes confusion.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
 
@@ -80,6 +95,7 @@ and removing the karma that causes confusion.
 [^8_5_5]:  विरोधिनिवृत्तावपि ममानुकूल्यं न जातम् । अयम् एवकारार्थः ।
 [^8_5_6_Star]: का वा तस्य न्यूनताऽस्ति यया ह्येवम् अक्लिश्यत् ।
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
 
@@ -87,7 +103,6 @@ and removing the karma that causes confusion.
 
 + अत्यधिक मधु युक्त उद्यानों से परिवृत तिरुप्पेर नगर के निवासी सवश्वर ने मुझे प्रकाशमय परमपद प्रदान करने के लिये मेरे साथ ( मुझ से ) प्रतिज्ञा कर मांसमय इस शरीर के भीतर स्वयं प्रवेश करके आज दुःखदायक समस्त पापों को निवृत्त कर दिया ॥ ५ ॥
 
-</details>
 </details>
 </details>
 
@@ -127,5 +142,22 @@ and removing the karma that causes confusion.
 आ - आच्चर्यम्।  
 तेऩ् सॊरियुम् पॊऴिल्गळ् मिक्कदाऩ तिरुप्पेर्नगरिल् ऎऴुन्दरुळियिरुप्पवऩुक्कु इन्द उडऱ् कुरम्बै ऎप्पडि इष्टमायिऱ्ऱो- नगरवासि कूट्टिल् वसिक्कवागुमो। तेऩ् सॊरिदऱ्कु माऱाग ऊऩेय् उडलऩ्ऱो इदु। तुर्गन्दम् मिक्कदाऩ इव्वुडलिऱ् पुगुन्दाऩॆऩ्ऱाल्, ऎऩ्ऩिडम् अबिमाऩम् ऎव्वळवॆऩ्ऱु तॆळियलामे। वाऩैत् तरुवदाग मुडिवु सॆय्दुविट्टबडियाल् अदु विऩैगळै नीक्कामलागादागैयाले अवऱ्ऱैत् तविर्त्ताऩ्। आगैयाल् कैवल्यमॆऩ्ऱ केट्टिऱ्कु इडमिल्लै यॆऩ्ऱबडि।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र तेनेय्-दुम्बिगळिन्द कूडिद, प्रॊफॆल्-उद्यानगळुळ्ळ, र्तॆ-रम्यवाद, तिरुप्पे‌नकरानॆ - श्रीनामपुरियल्लि वासमाडुव वनु, ऎनक्कु ननगॆ, नाने तरुवानाय्-परमपदवन्नु तरुवुदागि उद्देशिसि, ऎन्नोडु ऒट्टि-नन्नॊडनॆ प्रतिज्ञॆ माडि, ऊनेय- मांस पुष्पवाद, कुर इदनु- ई शरीरदल्लि, इनु-ईग, ताने पु कुल्लु-ताने प्रवेशिसि, तडुमा तन्नन्नु अगलि केशपडुवुदक्कॆ हेतुभूतवाद, निनैकळ् – पुण्यपाप कर्मगळन्नु, तविरा 
+निवारणमाडिदनु,
+
+ता॥ दुम्बिगळिन्द कूडिद उद्यानगळुळ्ळ रमणीयवाद श्री नानपुरियल्लि वासमाडुव स्वामिय ननगॆ परमपदवन्नु तरलु उद्देशिसि, नन्नॊडनॆ प्रतिज्ञॆ माडि, नन्न ई मांसपुष्टवाद शरीर दल्लि ताने प्रवेशिसि, नन्न पुण्य पापरूपवाद कर्मगळन्नु निवारण माडिदन
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The Āḻvār exclaims that the Lord, enshrined in Tiruppēr, not only took a vow that He would take him to Heaven but also rid him of all impediments, the ‘Puṇya’ and ‘Pāpa’, merit and demerit respectively, the fruits of his actions, good and bad. As a matter of fact, the Lord has, all along, been very keen on taking the Āḻvār to Heaven but nevertheless kept him on, in this abode, only to get all these hymns, sung by him for the edification and enjoyment of the devotees over here. Now that this purpose of the Lord has been achieved, the Āḻvār is on the very verge of his ascent.
+
+\(ii\) The Lord’s ardent fervour in taking the Āḻvār to Heaven is admirably elucidated here. He has taken a vow to grant the Āḻvār, the high Heaven, failing which He would forfeit His commanding position as the Lord of Heaven. This is indeed comparable with the solemn pledges the Lord had made during His incarnation as Rāma, once in regard to His crossing over to Laṅkā, through the sea, along with His army, and again, during His encounter with Rāvaṇa. The first oath was: “Adhya me maraṇam vāpi tharaṇam Sāgarasya vā” (either I get across the ocean or give up my life); the second one was: ‘Arāvaṇamarāmaṃ vā’ (either Rāvaṇa or Rāma shall cease to be).
+
+\(iii\) No doubt, the Lord was intent upon taking the Āḻvār bodily to Heaven but He had to yield to the Āḻvār’s persistent demand to give up the idea. The next best He could do was to delve, with great delight, into the foul, fleshy body of the Āḻvār and cut out, *suo moto* (of His own accord) the ills and evils, separating the Aḻvār from Him. ‘puṇya’ (merit, accrued by dint of one’s good deeds) is but a gold fetter while ‘Pāpa’ (sin or demerit devolving from bad deeds) is an iron fetter. A gold fetter is a fetter, all the same, and thus it is as much an impediment as the iron fetter, which sin is.
 </details>
 </details>

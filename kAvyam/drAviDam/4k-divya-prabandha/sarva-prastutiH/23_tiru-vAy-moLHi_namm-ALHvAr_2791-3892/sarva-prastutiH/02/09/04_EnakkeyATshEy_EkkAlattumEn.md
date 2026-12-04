@@ -33,6 +33,21 @@ and that is the most wonderful thing I could ever have:
 
 ननगेये दास्य नडॆसु, ऎल्ला कालगळल्लियू ऎन्दु नन्नमनस्सिनॊळक्के बन्दु, नडुवॆ स्वल्पवू कालावकाशविल्लदन्तॆ \(ऎडॆबिडदन्तॆ\) नॆलसि, तनगागिये आगिरुवन्तॆ नन्नन्नुस्वीकरिसुव \(अङ्गीकरिसुव\) इदन्ने, ननगे आगिरुव \(ननगॆ तक्कवनागिरुव\) आकर्षकनल्लि \(श्रीकृष्णनल्लि\) नानु बयसुव, उत्तमवाद प्रयोजनवे. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+त्वं सन्ततं च मम दास्यरतो भवेति चित्ते मम स्थिरममुं किल हन्त ! कृष्णम् । एतावदेव हि फलं परमन्तु याचे !  
+त्वं मां विधेहि सततं च तवैव दासम् ॥  
+४९सहस्रगाथारत्नावली ।-
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+The greatest good I desire from Kaṇṇaṉ, my Lord,  
+True to my essential nature, is that command He shall,  
+That I serve Him wholly and at all times, and own He shall  
+Me as His exclusive vassal, in my mind firmly lodged.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_२९९४ - ०४</summary>
@@ -100,7 +115,7 @@ and that is the most wonderful thing I could ever have:
 (ऎऩक्के कण्णऩै) “तऩक्केयाग” ऎऩ्ऱबिऩ्बुत्तै ‘ऎऩक्के’यिऱे; पुरुषार्थमाकैक्काकच् सॊल्लुगिऱार्। “ऒरु सचेतनऩिऱे अपेक्षिप्पाऩ्; नीर् अपेक्षिक्किऱ इदु सॆय्वोमागप् पार्त्ताल् ऎल्लार्क्कुम् सॆय्यवेणुङ्गाणुम्” ऎऩ्ऩ (याऩ्गॊळ्) स्वरूपज्ञानत्तै नी पिऱप्पिक्क, अत्ताले स्वरूप ज्ञानमुडैय नाऩॊरुवऩुम् पॆऱुम्बडि पण्णवेणुम्। ‘उमक्कुम् ऎप्पोदुम् नम्माऱ्सॆय्यप्पोगादु’ ऎऩ्ऩ – (सिऱप्पे) पलगाल् वेण्डा; ऒरुगाल् अमैयुम्; अदुदऩ्ऩिलुम्, तिरुवासलैत् तिरुक्काप्पुक्कॊण्डु ऒरुवरऱियादबडि सिऱब्भागच् चॆय्यवुम् अमैयुम्। सिऱब्भागिऱदु – एऱ्ऱम्। अदावदु – पुरुषार्थम्। स्वरूपानुरूपमाऩ पुरुषार्थत्तैक् कॊण्डरुळ वेणुम् ऎऩ्ऱबडि। सिऱप्पावदु – मुक्तियुम्, सम्बत्तुम्, नऩ्ऱियुम्। इवऱ्ऱिल्, नाऩ् उऩ्बक्कल् कॊळ्ळुम् मोक्षम् उऩक्केयाग ऎऩैक्कॊळ्ळुमदुवे। उऩ्बक्कल् नाऩ् कॊळ्ळुम् सम्बत्तु ऎऩ्ऩवुमाम्। नऩ्ऱि ऎऩ्ऩवुमाम्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
 
@@ -117,6 +132,7 @@ and that is the most wonderful thing I could ever have:
 [^9_4_2]: त्वदर्थमेव ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
 
@@ -124,7 +140,6 @@ and that is the most wonderful thing I could ever have:
 
 + प्रभो ! 'मेरा ही दास्य- कैंकर्य करो' इस प्रकार प्रेरित करते हुए, मेरे हृदय में आकर, सुस्थिर विराजमान होकर, आप अपने प्रयोजन के लिये ही मुझे स्वीकार करें। स्वरूपज्ञ मेरे द्वारा, श्री प्रभु से स्वीकार योग्य, यही उत्तम पुरुषार्थ है ॥ ४ ॥
 
-</details>
 </details>
 </details>
 
@@ -168,5 +183,21 @@ and that is the most wonderful thing I could ever have:
 आगरत्तिल्, 'ऎम्बॆरुमाऩैक् कऱ्पिक्किऱार्' ऎऩ्ऱु मुदलिऱ् कूऱिऩदु सर्वज्ञऩुम् सर्वेच्वरऩुमाऩवऩ् अबिनिवेसत्ताले कलङ्गिऩालुम् अवऩुक्कुम् कऱ्पिक्कुम्बडि आऴ्वारुक्कु इदु विषयत्तिल् तॆळिवुळ्ळदु ऎऩ्बदऱ्काग। इन्द सेषत्व विषयत्तिले इत् तॆळिवु वेण्डुमॆऩ्बदै, 'पारार्थ्यं स्वं श्रुतिशतशिरस्सिद्धम् अध्यापयन्ती' ऎऩ्ऱदिलुम् काण्ग। इव्वाऱु कूऱि मेले पडर्क्कैयागवे ऎल्लाम् अरुळिऩदाल्, ऎम्बॆरुमाऩ् केट्पदुम्, नाट्टारुक्कु इवर् कऱ्पिप्पदुम्, अदु अवऩ् केळ्विक्कु विडैयाऩबडियाले अवऩैक् कऱ्पिप्पदु पोलावदुम् करुदप्पडुमॆऩ्ऱु तत्तुवस्त्तिक्कुत् तगुन्दबडि अवदारिगै कूऱिऩम्। आग इप् पाट्टाल् मुऩ्सॊऩ्ऩ मुक्करण व्याबारङ्गळुम् तऩक्काग वागामल् अवऩुक्के उवप्पुक्काग अवऩ् नियमित्तबडिये आगुमॆऩ्ऱदायिऱ्ऱु।  
 मऩक्के। मऩत्तुक्के। अत्तुच्चारियै ऒऴिन्ददु। मऩऩ् ऎऩ्ऱ सॊल् मऩऱ्कु ऎऩ्ऱाय् मऩक्कॆऩ्ऱायिऱ् ऱॆऩ्ऩलुमाम्। (४)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति ऎक्कालत्तु व-सर्वकालदल्लियू, ऎनक्कॆ - ननगॆ, आ शेर्वॆ-कैरवन्नु माडु, ऎल्लु ऎन्दु हेळि, ऎ मनक्कॆ - नन्न मनस्सिनल्लि वन्नु-बन्दु, इद्रॆ वीडि-स्वल्पवू ऎडॆबिडदॆ, मन्नि- चॆन्नागि स्थिरवागि निन्तु, तनक्कॆ आक - तनगॆ वशवागुवन्तॆ, ऎनैक्कॊ इव नन्नन्नु अङ्गीकरिसोणवॆम्ब ईदॆ- इदॆ, ऎनक्कॆ - ननगॆ अनुरूपवागि, कण्ण-श्रीकृष्णनन्नु, र्याकॊळ-नानु प्रार्थिसुव, शि प्पु- प्रयोजनवु.
+
+ता! * यावागलू नन्न कैङ्करवन्नॆ नीनु माडुत्तिरु ऎन्दु उपदेशिसि, नन्न मनस्सिनल्लि नीनु स्थिरवागि निन्तु, नानु निनगॆ ऎन्दिगू (चन्नन कुसुमादिगळन्तॆ) शेषभूतनागि भोग्यवागिरुवन्तॆ नन्नन्नु नीनु अङ्गीकरिसबेकु. इदे नन्न प्रार्थनॆ-ऎन्दु श्री कृष्णनन्नु कुरितु विज्ञापिसुत्तारॆ.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) This song is the quintessence of this decad, determining, as it does, the greatest good for the individual soul, in keeping with its essential nature, namely, abject dependence on the Lord as His exclusive vassal for all time. For abiding in such a state without the slightest aberration at any time, the Āḻvār seeks the Lord‘s Grace.
+
+\(ii\) Śrī Nampiḷḷai appreciates this decad as the most outstanding, of all the hundred decads (Tiruvāymoḻis) and even so, this song is the best, in this decad, That is because the Āḻvār prays unto the Lord that He should stay inside him, firm and for ever, and take from him service, service exclusively unto Him and at all times, rendered solely for His pleasure, eschewing the slightest tinge of personal egoism, absolutely selfless like the Moon, Southerly breeze, sandal paste and water.
+
+\(iii\) In the learned assembly presided over by Empār, Piḷḷai Tirunarayūr Arayar enquired why the Āḻvār, endowed with full and complete knowledge, clear and concise, should at all make a request of this kind to the Lord, instead of resigning himself wholly to His grace, leaving Him to do whatever He liked. While agreeing with the Arayar that it was a pertinent question, Empār elucidated that it was the innate charm of the destined goal, namely, selfless service unto the Lord for His exclusive enjoyment that drew the Āḻvār out in this manner and made him long for it, even as the Divine Mother, inseparably poised on the Lord’s winsome chest, keeps on saying, “I shall not get parted from my Lord even for a trice”.
 </details>
 </details>

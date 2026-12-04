@@ -4,6 +4,14 @@ title = "+०७ पयिलुञ्जुडरॊळि मूर्त्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+स्फीतालोकातिभूम्ना पृथु-बहु-भुजया दिव्य-माल्यास्त्र-भाजा  
+सद्-वस्त्राकल्प-कॢप्त्या त्रि-दश--रस-कृता रक्षणौन्मुख्य-वत्या ।  
+मुक्तैर् उत्तंसिताङ्घ्र्या स्थिर-धृत-रमया श्यामया नित्य-सत्या+++(=??)+++  
+शौरेः कान्त्या **जितानां** स्व-बहु-मत-जन--स्वामिताम् **अन्वमंस्त** ॥ (3-7) 40
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 तत् शोक-शान्ति-विधये हरिणा प्रसादाद्  
@@ -21,7 +29,7 @@ title = "+०७ पयिलुञ्जुडरॊळि मूर्त्�
 इस्स्लोकम्। \_(मादुलगुलम् गच्छता भरधेन नीदः) – मादुलगुलम् उत्तेस्यमाय्प् पोऩाऩ् अवऩ्; अवऩ्दाऩ् उत्तेस्यमाय्प् पोऩाऩ् इवऩ्; युदाजित्तु अऴैत्तदु श्रीबरदाऴ्वाऩैयिऱे। (गच्छता) – इत्वर्त्तमान निर्त्तेसत्ताल्, पूर्वक्षणत्तिलुम् तऩ्ऩॆञ्जिलुम् इल्लै; पॆरुमाळुक्कु विण्णप्पञ्जॆय्दमैयुम् इल्लै; सक्रवर्त्तियैक् केळ्विगॊण्डमैयुम् इल्लैयॆऩ्गै। (भरतेन) – पॆरुमाळुम् पॊगट्टुप्पोय्, इळैयबॆरुमाळुम् अवरै अनुवर्त्तित्तुप्पोय्, सक्रवर्त्तियुम् तुञ्जि, श्रीसत्रुक्नाऴ्वाऩुम् तऩ्ऩैयल्लदु अऱियादेयिरुक्क, पॆरुमाळदाऩ राज्यत्तैप् भरित्तुक्कॊण्टिरुक्कैयाले – परदऩॆऩ्गिऱदु; (भरत इदि राज्यस्य भरणात्)। (तदा) – ताऩुम् राजबुत्रऩाय् नाळुम् वेऱुबट्टिरुन्दाल्, पिरित्तुत् तऩक्कुप्पॊरुन्दुम् मुहूर्त्तत्तिले पोग प्राप्तमिऱे; अदुसॆय्यादे अवऩ्बुऱप्पट्टदे तऩक्कु मुहूर्त्तमागप् पोऩाऩ्। (अनघ🙂 – अबाबः; अप्पडैवीट्टिल्, अल्लादारदॆल्लाम् पाबमिश्रजीवनम्बोले काणुम्। अदावदु – रामभक्ति कलन्दिरुक्कुमे। अत्तैप् पाबमॆऩ्ऩलामो? ऎऩ्ऩिल्, – पाबत्तिऱ्काट्टिल् पुण्यम् उत्तेस्यमायिरुक्कच्चॆय्देयुम्, इरण्डुम् त्याज्यमागानिऩ्ऱदिऱेः मोक्षविरोदित्वात्; इङ्गुम् उत्तेस्यविरोदि यागैयाले सॊल्ललामिऱे। इदु पिऩ्ऩै उत्तेस्य विरोदियो? ऎऩ्ऩिल्, प्रदमावदियिल् निलै विरोदियिऱे सरमावदियैप् पऱ्ऱ। (चत्रुघ्नः) – पिऱन्दबोदे ‘ऎदिरिगळ् मण्णुण्णुम्बडि वळरुम्’ ऎऩ्ऱु तोऱ्ऱियिरुक्कैयाले इप्पडि तिरुनामञ्जाऱ्ऱिऩाऩ् वशिष्टऩ्। (नित्यचत्रुघ्नः) – पाह्यसत्रुक्कळै वॆल्लुगैयऩ्ऱिक्के आन्तरसत्रुक्कळाऩ इन्द्रियङ्गळैवॆऩ्ऱिरुक्कुम्। अदावदु – (पुंसाम् दृष्टिचित्तापहारिणम्) ऎऩ्गिऱ विषयत्तिल् कण्वैयामै; अङ्गुम् ‘इवऩुक्कु इऩिदु’ ऎऩ्ऱु इव्वऴियाले पुगुमित्तऩै। (अनघ🙂 ऎऩ्गिऱ इदुक्कुम्, (नित्यचत्रुघ्नः) ऎऩ्गिऱ इदुक्कुम् वासियॆऩ्? ऎऩ्ऩिल्, – पावनत्वत्तिल् श्रीबरदाऴ्वाऩै ऒव्वार् पॆरुमाळ् ऎऩ्गिऱदु – अनगः ऎऩ्गिऱ इत्ताल्; (नित्य सत्रुक्नः) ऎऩ्गिऱ इत्ताल् – भोग्यतैक्कु श्रीबरदाऴ्वाऩै ऒव्वार् पॆरुमाळ् ऎऩ्गिऱदु। (नीदः) – ऒरु कुऱ्ऱुडैवाळ्, सायै उळ्ळिट्टवैयो पादियाय्प् पोऩाऩ्। द्रव्यत्तुक्कु द्रव्यान्तरसम्योकम् उबयनिष्टमायिऱेयिरुप्पदु; त्रव्यमायिरुक्कच् चॆय्देयुम् जादिगुणङ्गळोबादि परतन्त्रऩाय्प् पोऩाऩ्। (प्रीतिबुरस्कृतः) ‘तमैयऩ्बिऩ्ऩे तम्बि पोगक्कडवऩ्’ ऎऩ्ऩुम् मुऱैयाले तेवैबोलेयिरुक्कुमो? ऎऩ्ऩिल्, – अङ्ङऩऩ्ऱु; ‘पडैवीट्टिले इरुन्दाल् ऒरुवऩ्सोऱ्ऱैप् पगुन्दु उण्णुमाबोले पडैवीडागप् पॆरुमाळुक्कु अडिमैसॆय्वर्गळ्ः ‘एकान्तस्तलत्तिले नमक्कु ऎल्लावडिमैयुम् सॆय्यलाम्’ ऎऩ्ऱु (अहम् सर्वम् करिष्यामि) ऎऩ्ऱु इळैयबॆरुमाळ् काडेऱप् पोऩाऱ्पोले, इवऩुम् ‘नमक्कु ऎल्लावडिमैयुम् सॆय्यलाम्’ ऎऩ्गिऱ प्रीति पिडरि तळ्ळत् तळ्ळप् पोऩाऩ्\_। ऎम्बॆरुमाऩार् इस्स्लोकत्तुक्कु वाक्यार्त्तमाग, ‘श्रीसत्रुक्नाऴ्वाऩ् पॆरुमाळुक्कु नल्लऩाऩबडि – पॆरुमाळैक् काऱ्कडैक्कॊण्डु, पॆरुमाळुक्कु नल्लऩाऩ श्रीबरदाऴ्वाऩै यल्लदु अऱियादबडियाऩाऩ्’ ऎऩ्ऱु अरुळिच्चॆय्दार्। इदु प्रयोजगमाऩबिऩ्बु, सॊऩ्ऩ मिगैयॆल्लाम् पॊऱुक्कुमिऱे; अल्लदु, ऒरुसचेतनऩुक्कु ऒरुसचेतनऩ् उत्तेस्यऩागैयावदु – ओट्टैयोडत्तोडु ऒऴुगलोडमिऱे; (अनन्याः) – ऎऩ्गिऱ निलै इवर्गळुक्कु उण्डाऩाल्, इवर्गळै यनुवर्त्तिक्कुमदु अवऩैयनुवर्त्तित्तदामिऱे। ब्राह्मणजादि ऒऩ्ऱायिरुक्कच् चॆय्दे कुलचरणगोत्रातिकळाले पिरित्तु सम्बन्दिक्कुमाबोले वैष्णवर्गळुक्कु निरूपगम् – अवऩुडैय कुणसेष्टिदादिगळिऱे; अत्वऴियाले, अवऩुडैय वडिवऴगिले तुवक्कुण्डिरुक्कुमवर्गळ्, कुणङ्गळिले तुवक्कुण्डिरुक्कुमवर्गळ्, सेष्टिदङ्गळिले तुवक्कुण्डिरुक्कुमवर्गळ् ऎऩ्ऱु इत्वऴियाले अवर्गळैप् पिरित्तु, अवर्गळॆल्लारोडुम् तमक्कु ऒरु सम्बन्दत्तै आसैप्पट्टु, अवर्गळॆल्लारुम् ऎऩक्कु स्वामिगळ् ऎऩ्गिऱार्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ७</summary>
 
@@ -45,6 +53,7 @@ title = "+०७ पयिलुञ्जुडरॊळि मूर्त्�
 [^7_0_3_1]: 'मम मद्भक्तभक्तेषु प्रीतिरभ्यधिका मता' इति भगवदुक्तिः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ७</summary>
 
@@ -56,5 +65,13 @@ title = "+०७ पयिलुञ्जुडरॊळि मूर्त्�
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+Despite his earlier disappointments, it was his extraordinary fellow-feeling that egged the Āḻvār on, to address the worldlings once more, as in the last decad, pretty sure of bringing them round. Even the amazing simplicity of the Lord in His ‘Arcā’ manifestation, the sure plank, according to the Āḻvār, for weaning them, made no visible impact on the unfortunate fellows wallowing in the sty of worldly life, much to the chagrin of the Āḻvār. The Āḻvār, however, drowns his disappointment, in this decad in the blissful contemplation of service unto the Lord’s devotees, the logical conclusion of service unto the Lord, in keeping with the essential nature of the Individual soul.
+
+In ‘Periya Tirumoḻi’ (8-10-3), Tirumaṅkai Āḻvār has declared that, as a result of learning the eight-lettered ‘Tirumantra’, he became a vassal of the devotees of the Lord, enshrined in Tirukkaṇṇapuram. Service unto the Lord’s devotees, as well, is implied in the middle part of ‘Tirumantra’, viz, ‘namaḥ’. It is held by some that service unto the Lord’s devotees is implicit in letter *A* of ‘Praṇava’ (Aum), with its discarded dative caseending, which brings into focus the soul’s dependence on the Lord; others say that the middle letter *U* of ‘Praṇava’ emphasises the exclusive dependence of the soul on the Lord and that the farthest point upto which dependence on the Lord could go, by virtue of His unbounded love for His devotees, would be the individual soul’s utter devotion to those devotees as well. This is readily borne out by our common experience in the world of human affairs also. It, however, matters not whether this particular meaning goes with the word ‘namaḥ’ or letter ‘A’ or letter ‘U’ of the Praṇava (AUM). All the same, our great preceptors have thought it fit to link this concept with the word ‘namaḥ’ which helps to discard the rags of ‘I-ness’ and ‘My-ness’, enveloping and disfiguring the individual soul.
+
+Śatrugna provided the shining example of unflinching service marked by extraordinary devotion to Bharata, a great devotee of Śrī Rāma. Soon after the marriage of the four Princes, in Mithilā, Bharata had an invitation from his uncle, king Yudājit of Kekaya (perhaps, modern Greece) to go with him to that country. Bharata set out on the said journey, on an auspicious day, appropriate to his birth star. The inseparable Śatrugna also accompanied Bharata, out of his dutiful love for the latter, although the former had no invitation, as such, from King Yudājit nor did the day of the commencement of the journey suit his (Śatrugna’s) birth star. According to Śatrugna whose devotion to Bharata was of such a high order, there was hardly any need for all these, as he considered himself no mo re than a part and parcel of Bharata and not as a separate entity.
 </details>
 </details>

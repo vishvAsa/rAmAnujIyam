@@ -38,6 +38,22 @@ and weary with fascination and love for him.”
 
 विष्णुभक्तरन्नु कण्डाग, उत्सायदिन्द विस्तारवाद ’लोकगळन्नुण्डवने’ ऎन्नुत्ताळॆ. दॊड्ड कप्पु मोडगळन्नु कण्डाग ’अत्याकर्षकनु \(श्रीकृष्ण ऎन्दु\)’ मेलक्कॆ एरुवुदक्कॆ हारतॊडगुत्ताळॆ. सुन्दरवाद दॊड्ड हसुविन मन्दॆगळन्नु कण्डाग, ’भगवन्तने इद्दानॆ’ ऎन्दु हिन्दक्कॆ सरियुत्ताळॆ. तुम्ब ऎळॆय हरॆयद \(हॆरलु आगद\) ई हॆण्णन्नु मायकारियु अरचिकूगाडुवन्तॆ व्यामोहगॊळिसुत्तानल्ल\! 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+सेयं हन्त निशा हि सान्द्रतमसा शीता हिमेनावृता- ऽप्येवं मां दहति स्वयं दहनवन्नाद्यापि दृश्यो रथः । भानोरुत्तमतेजसा मम विभुः कृष्णस्तु नायात्यहो पद्माक्षः किल भाग्यवानिह महत्को मेऽद्य दुःखं हरेत् "
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+This daughter of mine, difficult to attain, is made to cry out,  
+Mad with love for her wondrous Lord; if ascetics she met.  
+She would with devotion exclaim, “Oh, Saviour great,  
+Who did the sprawling worlds in your stomach sustain,”  
+She would want to leap up to the dark-cloud, dense,  
+Saying, “Tis Kaṇṇaṉ, my Lord”; after cows, hefty and nice,  
+Run she would, hoping to meet her Lord, the Cow-herd divine.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३१६४ - ०९</summary>
@@ -106,7 +122,7 @@ and weary with fascination and love for him.”
 राजेन्द्रसोऴऩिले तिरुवाय्क्कुलत्ताऴ्वारॆऩ्ऱॊरुत् तरुण्डु; अवर् वर्षाविले ‘पयिर्बार्क्क’ ऎऩ्ऱु पुऱप्पट्टु मेगदर्शनत्तिले मोहित्तु विऴुन्दार्; इवर् विऴुन्ददैक् कण्डु निऩ्ऱ कुडिमगऩ् ओडिवन्दु अवरैयॆडुत्तुक् कॊण्डुवन्दु क्रुहत्तिले विट्टु, ‘इवर्प्रकृतियऱिन्दिरुन्दुम् इन्नाळिले इवरै वयल्बार्क्कप् पुऱप्पडविडुवा रुण्डो?’ ऎऩ्ऱाऩ्। (पॆरुम् पुलम् इत्यादि) – अळवुबट्टिरुक्कैयऩ्ऱिक्के पॆरुत्तु तर्सनीयमायिरुक्किऱ पसुनिरैगळैक् काणिल्। ऎऩ्दसैयऱिन्दु वन्दु उदवुगैक्कागक् कडैक्कूऴैयिले वारानिऩ्ऱा ऩॆऩ्ऱु, अवऱ्ऱुक्कुप्पिऩ्बु एऱप् पोगानिऱ्कुम्। अऩ्ऱिक्के, अवऱ्ऱिऩ् तिरळुक्कुळ्ळे अवऩैयुम् काणलामॆऩ्ऱु अवऱ्ऱिऩ् पिऩ्ऩे पोगानिऱ्कु मॆऩ्ऱुमाम्। (अरुम्बॆऱल्बॆण्णिऩै) (महदादबसाराम) ऎऩ्ऱु तम्मैप् पॆऱ्ऱवर्गळ् पट्ट वरुत्तमल्लगिडीर् नाऩ् इवळैप् पॆऱप्पट्टदु; ‘अडि’यिले नॆडुङ्गालमुम् तपस्सुबण्णियिऱे इवळैप्पॆऱ्ऱदु इवळ्। (मायोऩ्) (कुरवःकिङ्गरिष्यन्दि) ऎऩ्ऱु पॆऱ्ऱवर्गळैक् कैविडुम्बडि पण्ण वल्लवऩ्। (अलऱ्ऱि अयर्प्पिक्किऩ्ऱाऩ्) – ऎप्पोदुम् तऩ्ऩैये वाय्वॆरुवुम्बडि पण्णि, अव्वळविलुमऩ्ऱिक्के मोहिक्कुम्बडि पण्णानिऩ्ऱाऩ्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
 
@@ -125,6 +141,7 @@ and weary with fascination and love for him.”
 [^4_9_1]: पक्षाभ्यां पातः प्रीतिश्च ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
 
@@ -132,7 +149,6 @@ and weary with fascination and love for him.”
 
 + यह नायिका, ज्ञानादि गुण-युक्त संन्यासियोंको देखती है तो, आदर पूर्वक ये प्रलयकालीन आपत्ति में जगत् को अपने उदर में सुरक्षित रखने वाले सर्वेश्वर हैं' ऐसा कहती है; नीले महान् मेघों को देखने पर 'ये तो श्रीकृष्ण हैं' यह कहकर उछलने लगती है । असंख्य दर्शनीय गोसमूह को देखने पर 'मेरे उपकारक प्रभु आ रहे हैं' यह सोचकर उस के पीछे दौड़ती है; कठिन तपस्या से प्राप्त इस दुर्लभ पुत्री को आश्चर्य चेष्टावाले भगवान् ने अपने विषय में ही प्रलाप कराकर मोहित कर दिया है ॥ ९ ॥
 
-</details>
 </details>
 </details>
 
@@ -183,5 +199,21 @@ and weary with fascination and love for him.”
 अरुम् पॆऱल्। अरुमैयाऩ पॆऱलैयुडैय; पॆऱवरिय; ऎऩक्कुम् पॆऱवरियवळ्; ऎम्बॆरुमाऩुक्कुम् पॆऱवरियवळ् ऎऩ्ऱबडि। आऴ्वारैप् पॆऱुवदुम् ऎळिदिलावदऩ्ऱु।  
 मायोऩ्। पॆरियोर्गळैयुम् विट्टुत् तऩ्ऩिडम् कोबिगळै इऴुत्ताऱ्पोले इऴुक्कुम् विसित्रशक्तियुडैयऩ्। (९)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र पकवळ्ळि-सन्यासिगळन्नु, काणिल्-कण्डरॆ, विरु-अत्यादरवं माडि, वियल्इडम् - विस्तीर्णवाद जगत्तन्नु, उण्णाने उदर दल्लिट्टु रक्षिसिदवने, ऎन्नुम् ऎन्नुत्ताळॆ. करुम् पॆरुगळ्- नीलवाद महामेघगळन्नु, काणिल्-कण्डरॆ, कर्ण्ण-कृष्णनु, ऎनु- ऎन्दु, ए - मेलॆ ऎद्दु होगलु, सक्कुम् - हारुत्तिरुवळु. पॆरुम् - दॊड्ड, पुल दर्शनीयवाद, आनिरै - पशुगळ गुम्पन्नु, काणिल्-कण्डरॆ, पिर्रा (इवुगळन्नु मेयिसिद) स्वामियु, उर्ळ- (इवुगळ जॊतॆयल्लि) बन्दिरुवनु, ऎनु-ऎन्दु, र्पि-अवुगळ हिन्दे, शॆल्लु-होगुत्तिरुवळु. स्टैल् अरु-हॊन्दलशक्यळाद, पॆण्णिन्नॆ -ई हॆण्णन्नु, मार्यो - मायाचेष्टितनाद अवनु, अल - साप पडिसि, अयनाने-मोहिसुवन्तॆ माडिरुत्तानॆ.
+
+ता॥ (श्लाघियाद ई नन्न कनैयन्नु अवनु सत्तापपडिसि मुग्ध यागुवन्तॆ माडिद्दानॆन्दु हेळुत्ताळॆ. सन्यासिगळन्नु कण्डरॆ इवळु जगद्बक्षकनाद स्वामिये ऎन्नुत्ताळॆ, नीलमेघगळन्नु कण्डरॆ श्रीकृष्णनु-ऎन्दु मेलक्कॆ हारुत्तिरुवळु. दॊड्ड पशुगळ गुम्पन्नु नोडि अवनु इल्लि बन्दिरबहुदॆन्दु अवुगळ हिन्दॆ होगुत्तिरुवळु, ई प्रकार (अत्यन्न दुर्लभॆयागि श्लामैयाद) ई नन्न मगळन्नु भानॆयागुवन्तॆ अवनु मोहपडिसि इरुत्तानॆ.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) Indeed, Parāṅkuśa Nāyakī is a daughter, rare of attainment, who has enriched the world she lived in, with her lofty thoughts and noble conduct, surcharged with God-love of a unique order.
+
+\(ii\) Seeing the water-laden cloud, the Nāyakī felt that Lord Kṛṣṇa presented Himself before her and she would want to reach Him, high up there. Here is an anecdote to illustrate how devotees felt entranced by the rain-clouds, seeing their likeness to the Lord’s complexion.
+
+Tiruvāykulattāḻvār, a resident of Rājendra Cōḷaṉ,went to the fields during a rainy season to inspect the crops. As he approached the fields, he saw the clouds above, which instantly put into his mind the cloud-hued Lord Viṣṇu. In a fit of ecstasy, he fell down unconscious. One of the cultivators, standing nearby, gathered him up and escorted him to his house. The escort, however, blamed the inmates of the house for having allowed one of such saintly temperament to go out for fieldinspection during the rainy season.
 </details>
 </details>

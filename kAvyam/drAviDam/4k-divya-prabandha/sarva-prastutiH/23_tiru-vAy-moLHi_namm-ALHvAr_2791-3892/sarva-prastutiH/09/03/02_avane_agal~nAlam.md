@@ -34,6 +34,24 @@ We know this.
 
 “नारयणने ई विशालवाद भूमियन्नु सृष्टिसि, अदु प्रळय जलदल्लि मुळुगिरुवाग अदन्नु ताने वराहनागिमेलॆत्ति, हॊरतन्दअवने मत्तॊन्दु प्रळय कालदल्लि तानेसृष्टिसिद लोकगळन्नू तन्न हॊट्टॆयल्लिट्टुकॊण्डु रक्षिसिद मत्तॆ अवने अमगळन्नु हॊरतॆगॆदु सृष्टिसिद ऒन्दुकालदल्लि अवने आ भूमियन्नु अळॆदु महाबलियिन्द अदन्नु पडॆदु इन्द्रनिगॆ मरळिसिद. आद्दरिन्द अवने ऎल्लर अन्तरात्मनादवनु ब्रह्मावू, रुद्रनू, इन्द्रनू. ऎल्ला लोकगळल्लिरुव सकलवस्तुगळूअवने, आद्दरिन्द अवने सर्वेश्वरनु ऎन्दु अरितॆनु” ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+पृथ्वीमिमां च विततामयमेव सृष्ट्वा चोद्धृत्य भक्षणकरोऽपि पुनश्च सृष्ट्वा । माता च पादतलतस्स्वयमेव सृष्टि - स्थित्यन्तकृच्च ! सकलं च तमेव विद्मः ॥  
+अष्टमशतकम् ।  
+२१५
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+‘Tis He Who did ordain the spacious Universe  
+And pulled it out from beneath the deep waters
+
+‘Tis He Who the said Universe did gulp once,  
+Then spat and spanned; he (Brahmā), he (Śiva) and he (Indra), He is,  
+And all other things and beings, He is besides;  
+[This] we learn (thro’ knowledge by Him bestowed).
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३६९६ - ०२</summary>
@@ -59,7 +77,7 @@ We know this.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
 
@@ -75,6 +93,7 @@ We know this.
 [^3_2_2]: नारायणोपनिषत् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
 
@@ -84,7 +103,6 @@ We know this.
 
 + उन्होंने ही (प्रलय में) उसे निगलकर फिर उगल दिया और त्रिविक्रमावतार से उसको नापा । ब्रह्मा, रुद्र और इन्द्र भी वे ही हैं, अर्थात् उनके स्वरूप स्थिति और प्रवृत्ति उनके अधीन हैं । वे ही समस्त चेतनाचेतन स्वरूप हैं, अर्थात् सर्वान्तर्यामी हैं । इस अर्थ को हम जान गये ॥ २ ॥
 
-</details>
 </details>
 </details>
 
@@ -119,5 +137,19 @@ We know this.
 अऱिन्दऩम् ए-पिरह्मादिगळ् परमराग माट्टार्। प्रबञ्जमुम् नारायणऩुम् ऒऩ्ऱागिऱदु पोलवे अवर्गळुक्कु नारायणऩोडु उडलागैयाम् ऐक्यमे यॆऩ्ऱु तॆळिन्दोम्।  
 आदियिल् पडैत्तदुम्, पिरमऩिऩ् ऒव्वोरिरविलुम् उण्डु ऒव्वॊरु पगलिलुम् उमिऴ्वदु सॆय्ददुम् इडैयिल् इडन्दु अळन्दरुळिऩदुमॆल्लाम् नारायणबदत्तिऩाले नऩ्गु अऱिविक्कप्पडुगिऱऩ। नरात् जादम् नारम् ऎऩ्ऱदाले पडैप्पुप् पणिक्कप्पट्टदु। नारमाऩ ञालत्तुक्कु विऴुन्दॊऴियादे अयनम् मेल् सत्ताऩ प्राप्ति ऎवऩालो, नारत्तिऱ्कु प्रळयङ्गळिल् ऎवऩ् तिरुवयिऱु आदारमो,मीण्डुम् स्रुष्टियिल् अदऱ्कु ऎवऩिडमिरुन्दु तोऱ्ऱमो, नारत्तिले अडि वैत्तु अयऩम् - कदियै ऎवऩ् सॆय्दाऩे ऎऩ्ऱॆल्लाम् नारायण पदत्तिऱ्कुप् पॊरुळ् कूऱलामे। इवऩुक्कुप् प्रह्म सिवादिगळोडु ऐक्यमाऩदु असेदऩमाऩ उलगुक्कुम् अवऩुक्कुम् 'विच्वम् नारायण:' ऎऩ्ऱु सॊल्लप्पट्ट ऐक्यम् पोलवे यागुम्। ऒरे वगैयाऩ पॊरुळ् तॆळिवायिरुक्क मुरणाग वेऱु पॊरुळ् कॊळ्ळवेण्डुवदिल्लै। इदऩै 'अन्दर्बहिच्च तत्सर्वम् व्याप्य नारायण : स्त्तिद:' ऎऩ्ऱु अन्द नारायणानुवागमे तॆरिवित्तु ऐक्य निर्वाहम् सॆय्दिरुक्किऩ्ऱदे। इन्द नारायणानुवागत्तिऩ् पॊरुळ् तॆळिन्द पिऱगु परदत्तुवमिऩ्ऩदॆऩ्ऱु यार् अऱियमाट्टिलर्? नाम् अनादिबाबवास्नैयाले तूषिक्कप्पट्ट मऩमुडैयरागामल् अवऩ् नम्मै वरिक्कुम्बडियाऩ पक्तियुडैयराऩोमॆऩ्ऱु इव्वऱिवाले स्त्तिरप्पट्टदु। इत्तगैय प्रबञ् जैक्यत्ताले, अवऩुडैय सौसील्यादिगळ् अऱियप्पडुगिऩ्ऱऩ। तऩ् परत्वम् निऩैक्कुमळवुक्कु अवऩ् तऩ्ऩै इङ्गु मऱैप्पदुम् अवऩदु सौसील्य वगैये।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र अकल्-विस्तीर्णवाद, लम्-प्रपञ्चवन्नु, पडॆत्तु- सृष्टिसि, इडना(प्रळयदल्लि) उद्धरिसिद, अवने अवने, अवने अवने, अ., दु-आ भूमियन्नु, उण्णु-भक्षिसि, उमिर्स्टा – उगि दवनू, अळा-(त्रिविक्रमनागि) आळॆदवनू अवनु अवनु अवनु- प्रसिद्धराद ब्रह्मरुद्रेश्चरू, अवने-आवने; म मत्तू ऎल्ला मुम्-सकल चेतनाचेतनगळू, अवने-अवने ऎन्दु, अवननमे-तिळिदॆवष्टॆ. 
+( स-ग-र । 
+तृतीय दशक.
+
+ता॥ विस्तीर्णवाद प्रपञ्चवन्नु सृष्टिसि, प्रळयदल्लि (वराह रूपियागि) उद्धरिसिदवने आ भूमियन्नु भक्षिसि पुनः उगिदु अळॆदु ब्रह्मरुद्रेना दिरूपियागियू, सकल चेतनाचेतनात्मकनागियू इदानॆन्दु तिळिदु इदेवष्टॆ !
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+The Supreme Lord, as the great Ordainer of the Universe, combines in Himself all the three causes of creation, the material, the operative and the instrumental. He is also ṭhe Universal Saviour Who sustained the Universe inside His stomach, during the deluge, rescued it from the oceanic depths after encountering the formidable Hiraṇyākṣa, the golden-eyed demon and so on. The lands expropriated by the powerful Mahābali were reclaimed by the Lord by spanning all the worlds, in just three strides, and restored to the Devās. The Lord is the Internal Controller of one and all, without distinction of high and low; the original text of the song runs as “He is he, he and he....”, in the Vedic pattern of ‘*Sa* Brahmās *sa* Śivas *sa* Indras sokṣaraḥ Paramaśvarāṭ....” (Puruṣa Sūkta). The pronoun ‘He’, occurring seven times, in the original text of this song, is indicated by ‘Saḥ’ (He) occuring in the above vedic text. The exalted Brahmā, Śiva, Indra and other Celestials as well as the ordinary denizens elsewhere are all dominated by the Lord, as their Internal Controller, a fact revealed to the Āḻvār by the Lord Himself, vide I-1-1.
 </details>
 </details>

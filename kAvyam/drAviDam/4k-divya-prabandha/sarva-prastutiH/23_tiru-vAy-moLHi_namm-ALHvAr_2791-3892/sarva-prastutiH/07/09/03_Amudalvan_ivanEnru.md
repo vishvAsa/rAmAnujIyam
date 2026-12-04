@@ -31,6 +31,20 @@ He is my father. How could I forget him?
 
 “श्रीमन्नारायणने जगत्तिगॆल्ला कारणनादवनु ऎन्दु तन्नन्नु तिळियपडिसिदवनू अवने, हीगॆ तन्नन्नु तिळियपडिसिदवनू अवने. हीगॆ तन्नबगॆगिन ज्ञानवन्नु ननगित्तवनु नन्न नालिगॆयल्ले बन्दिळिदु तन्न परवाद स्तोत्रगळन्नु नन्निन्दले हाडिसिद. ब्रह्मन अप्पणॆय मेरॆगॆ, सरस्वतिये बन्दु वाल्मीकिय नालिगॆयमेलॆ कुळितु रामायणवन्नु हाडिसिदळन्तॆ. आदरीग नन्न स्वामिये बन्दु नन्ननालिगॆयल्लि निन्तु अवन कुरिताद ई हाडुगळन्नु नन्निन्द हाडिसिद. आ पद्यगळु अवन भक्तराद नित्यसूरिगळिगॆ इम्पादद्दू, अनुभव तरुवन्थद्दू आगिरुमदु अवन कृपॆयिन्दले. हीगॆ नन्नवाक्किगॆ बन्दु महत्ववन्नु कॊट्टु. कारणीभूतनागि, ननगॆ उपकार माडिद तन्दॆयाद नन्न स्वामियन्नु नानुऎन्दिगादरू मरॆवॆने? छे\! खण्डित ऎन्दिगू मरॆयलारॆनु.” ऎन्नुत्तारॆ
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+सो७यं कविर्भवति मे स्तुतिकृत किलेति स्वज्ञान कृन्मम पुरा रसनां प्रविष्टः । दिव्यं कवित्व मिह भक्तजनाय कुर्व  
+अध्यक्षं स्वविषयं ! किमु विस्मरेयम् ? ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Shall I ever forget my Lord Who desired, I would better  
+Become Chief of Prapannas’ clan and on me clarity bestowed,  
+Entered my tongue to sing songs delicious which unto the pious cater,  
+The Benefactor great, Who unto me the gift of speech endowed?
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३५४३ - ०३</summary>
@@ -61,7 +75,7 @@ He is my father. How could I forget him?
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
 
@@ -76,6 +90,7 @@ He is my father. How could I forget him?
 पूर्ववत सन्नागत्य | कारणत्वेनागत्य प्रविश्येत्यर्थः । समीचीनभोग्यं काव्यम् - लक्षणो- पेतानि, तस्मिल्लक्षणे सत्यपि वाक्यभोग्यतयैवाकर्षकाणि भोग्यानि काव्यानि । परिशुद्ध- प्रथमभक्तानाम् — अस्पृष्टसंसारगन्धानां नित्यसूरीणाम् । 'श्रुत्वा न तृप्यन्ति दिविषदः (रा॰ बा॰ २.३०) ' इत्युक्तप्रकारेण तेषां श्लाघायोग्य मुक्तवन्तमित्यर्थः । संसारे शिरोभूतानां मुमुक्षूणामिति वा । स्वयं स्वमुक्तवन्तम् — स्वयमेवोक्तवन्तमिति मयैव कथंचिदभिधानं विना, मम जिह्वायां प्रथममागत्य प्रविश्य स्वयं स्वात्मानमुक्तवान् । मम सुसम्पन्नकारणं पितरम् - मम फलितकारणभूतं महोपकारकमित्यर्थः; 'मम जिह्वाया' मित्येतस्यैवानुभाषणं वा, मम वाचः कारणभूतं पितरमित्यर्थः । कदा विस्मरिष्यामि – पूर्वमनादिकालं विस्मरणे जाते- ऽपीतः परं स्मृतिनिदानकालस्य सर्वस्य विस्मरणहेतुत्वसम्पादनेऽपि विस्मरिष्यामि किम् ? पूर्व स्मरणे यावात् प्रयासस्तावानितः परं स्मरणे प्रयासो भवेत् । इतः परं यदा कदा - वैकस्मिन्दिने मया विस्मर्तु शक्यते किम् ॥ ३॥
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
 
@@ -83,7 +98,6 @@ He is my father. How could I forget him?
 
 + 'ये शठकोपसूरि, प्रपन्नजनों में अग्रगण्य हो जायें' ऐसा संकल्प कर, मुझ में अपने ( भगवान् के) स्वरूप रूप-गुण- विभूतियों का विशद ज्ञान उत्पन्न करके मेरी जिह्वा में प्रथम आकर प्रवेश कर, संसार में सर्वश्रेष्ठ मुमुक्षुओं के भोग्यतम लक्षणयुक्त काव्य का, अपने विषय में स्वयं ही गान करने वाले, मेरी वाणी के कारणभूत महोपकारक भगवान् को क्या मैं भूल सकूँगा ? ॥ ३ ॥
 
-</details>
 </details>
 </details>
 
@@ -124,5 +138,19 @@ He is my father. How could I forget him?
 २२/१०/२२  
 २४/१०/२२
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति मुर्द कारणभूतनाद तानु, इर्व-इवन्नु, आम् ऎन्नु- कवित्ववन्नु माडलु शक्तनॆन्दु, र्त ते तन्नन्नु नन्न पक्कदल्लि विशदपडिसि, मुदल्-मुञ्चॆ, ऎं ना- नन्न नालिगॆयल्लि, वन्नु पुकुनु- बन्दु प्रवेशिसि, नल्-शब्दार्थ वैलक्षण्यदिन्द श्लान्यवाद, र्इ कवि- मधुरवाद कवित्ववन्नु, तूमुदल्-सत्यशुद्धि मॊदलाद, पर् - भक्तिगुण योगवुळ्ळवरिगॆ अनुभव योग्यवागुवन्तॆ, र्ता-ताने, तन्नॆ तन्नन्नु, तॊन्न-स्तुतिसुवन्तॆ माडिद, ऎं वाय्-नन्न वाग्वा पारक्कॆ, मुदल् कारणभूतनाद, अप्पनै - उपकारकनाद स्वामि यन्नु, ऎनु-ऎन्दिगॆ, मप्पनो-मरॆयुवॆनु ?
+
+तागि कवित्ववम्माडलु इवनु शक्तनॆन्दु तन्नन्नु ननगॆ व्यक्तपडिसि, मुञ्चितवागि नन्न नालिगॆयल्लि ताने बन्दु प्रवेशिसि, दिव्यवाद मधुर कवित्ववन्नु रचिसि, सात्विकराद भक्तरिगॆ अनुभाव्यवागुवन्तॆ, ताने तन्नन्नु स्तोत्र माडिद-नन्न वागृतिगॆ कारणभूतनाद-महो पकारकनन्नु नानु ऎन्दिगॆ मरॆयुवॆनु ?
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The Āḻvār gratefully acknowledges the Lord’s assignment to him of the role of redeeming the worldlings, sunk in sorrow and despair, by instilling in him, as a preparatory measure, clarity of knowledge and understanding that He is the Supreme Lord of the Universe, the Sole Refuge of all His subjects. Bent upon redeeming the subjects in the ‘Līlā Vibhūti’ (Sportive Universe) and bringing them on a par with the denizens of Heaven, the Lord inspires His chosen few, His messengers. Tradition has it that, during his sojourn at Śrī Kāñci, the great Āḷavandār (Saint Yāmunācārya) spotted out, by mere insight, young Rāmānuja, seen in the company of Yādavaprakāśa, at the holy shrine of Lord Varadarāja, as the great religious reformer, the Chief Personage, who would, in the coming days, spread the gospel of Viśiṣṭādvaita actually known as ‘Emperumāṉār Darśana’. Āḷavandār had no acquaintance with Rāmānuja nor did the latter know the former.
+
+\(ii\) In the very manner of its birth, this hymnal (Tiruvāymoḻi) scores over Rāmāyaṇa. While the Lord stepped on to the Āḻvār’s tongue and straightaway produced this great hymnal, Rāmāyaṇa had to pass through a number of intermediaries in succession, namely, Lord to Brahmā Brahmā to Sarasvatī and from her to Vālmīki, in the sense that she entered Vālmīki’s tongue to enable the latter to sing the great epic.
 </details>
 </details>

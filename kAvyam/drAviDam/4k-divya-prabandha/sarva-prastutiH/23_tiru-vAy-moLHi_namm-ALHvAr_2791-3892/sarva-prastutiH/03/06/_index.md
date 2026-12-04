@@ -4,6 +4,14 @@ title = "+०६ शॆय्यतामरैक्कण्णनाय्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+पद्माक्षीं पाप-हन्त्रीं मणि-रुचिम् अमराधीश-चिन्त्याङ्घ्रि-पद्मां  
+तत्-तादृक्-कुन्तल-श्री--सुघटित-मकुटां भावुक-प्राप्य-पादाम् ।  
+शुद्धास्वाद्य-स्वभावां यम-भट-मथनीं भक्त-धी-वृत्ति-भ(ा)व्यां  
+नीचोच्चाभीष्ट-वृत्तिं हरि-तनुम् **अवदन् निर्मलार्चानुरक्तः** ॥ (3-6) 39
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 तान् **निन्दितान्** अपि **विहातुम्** असाव् **अशक्तः**  
@@ -21,7 +29,7 @@ title = "+०६ शॆय्यतामरैक्कण्णनाय्"
 \_तमरुगन्ददॆत्वुरुव मत्वुरुवन्दाऩे\_ (मुदल्।तिरुव। ⁴⁴) इत्यादि। \_(ये यथामाम् प्रपद्यन्ते) – यावर्सिलर् अदिगारिगळ् यादॊरुबडियाग वेणुमॆऩ्ऱु नम्मै पजिक्किऱार्गळ्, अवर्गळैक् कुऱित्तु अप्पडि किट्टलाम्बडिक्कु ईडाग नम्मै अमैत्तुक्कॊण्डु निऱ्पोम्; (मम वर्त्मानुवर्त्तन्दे) इत्यादि – इप्पडि अवर्गळ् निऩैवे नमक्कु निऩैवाम्बडियिरुक्कैयाले अवर्गळॆल्लाम् नंवऴि पोऩारावर्गळिऱे\_। \_(स्म्रुदम् सङ्कल्पनामयम्) – परमबदत्तिल् असादारण विक्रहत्तोडुम् कुणङ्गळोडुम् इरुक्कुम्; विबवङ्गळिल् वन्दाल् अदुदऩ्ऩै इतरसजातीयमाक्किऱ्ऱायिरुक्कुम्; इङ्ङऩऩ्ऱिक्के, आश्रितऩ् ताऩ् उगप्पदु एदेऩुम् ऒरु त्रत्यत्तैत् तिरुमेऩियागक् कोलिऩाल्, अत्तैये तऩक्कुत् तिरुमेऩियागक् कॊण्डु, अदिले असादारणविक्रहत्तिल् पण्णक्कडव अबिमानत्तैप् पण्णि, इत्वऴियाले मुगङ्गॊडुक्कुम्बडियायिऱे इन्निलै इरुप्पदु।\_ स्वत्यदिरिक्त समस्तवस्तुक्कळिऩुडैयवुम् स्वरूप स्तिदि प्रत्रुत्ति नित्रुत्तिगळडैय स्वादीनमाम्बडियिरुक्किऱवऩ्, तऩ्ऩुडैय स्वरूपस्तित्यादिगळ् आश्रितादीनमाम् पडियाय्, अवर्गळुक्कु ग्रुहक्षेत्रातिकळोपाति कूऱुगॊळ्ळलाम्बडि निऩ्ऱ निलैयिऱे। इवऩुक्कु रुचि पिऱन्दबोदु मऱ्ऱॊरुविडत्तिले पोगवेण्डादे इङ्गे अनुबविक्कलाम्बडि निऱ्किऱ निलैयाय्, इस्शरीर सम्बन्दमऱ्ऱु ऒरुदेशविशेषत्तिले पोय् अदुक्कु ईडायिरुप्पदॊरु शरीरत्तैप् पॆऱ्ऱुच् चॆय्यक्कडवदाऩ अडिमैगळै इतरविषयप्रावण्यत्तुक्कु उऱुप्पाऩ इत्वुडम्बोडे सॆय्यलाम्बडियाय्, इवऩ् अन्यबरऩाऩ अऩ्ऱुम् इवऩ्गैयैये पार्त्तिरुक्कक्कडवऩाय्, इवऩ्दाऩ् पचित्तबोदु पुजिक्कुम् त्रव्यत्तै ‘अमुदुसॆय्यवेणुम्’ ऎऩ्ऱु अपेक्षित्ताल् अप्पोदे अमुदु सॆय्यक्कडवऩाय्, आसनशयनबूषणादिगळॆल्लाम् इवऩिट्ट वऴक्काक्कि, स्रियःपदियाय् अवाप्तसमस्तकामऩाऩवऩ् आश्रितबरादीनऩाय्, इवऩ् एदेऩुम् ऒरु त्रव्यत्तैयिट्टाल् अत्तैत् तिरुवाय्प्पाडियिल् यसोदादिगळ् वॆण्णॆयोबादि विरुम्बक्कडवऩाय्, इप्पडि तऩ्ऩै अमैत्तुक्कॊण्डु निऱ्किऱ इडमिऱे अर्च्चावतारमावदु। परत्वमे तॊडङ्गि अवतारङ्गळिले वर अवऩ्गुणङ्गळैच् चॊल्लिक्कॊण्डुबोन्दु अर्च्चावतारपर्यन्तमाऩ सौलप्यगाष्टैयै उपदेशिक्किऱार्। इप्पोदु सौलप्यमागिल् उपदेशिक्कप् पुगुगिऱदु – परत्वमे तॊडङ्गि उपदेशिक्क वेण्डुवाऩॆऩ्? ऎऩ्ऩिल्; – ‘मेऩ्मैयैयुडैयवऩ् ताऴनिऩ्ऱाऩ्’ ऎऩ्ऱालिऱे कुणमावदु; ताऴ्वु प्रकृतियाऩवऩ् ताऴनिऩ्ऱाल् स्वरूपमा मित्तऩैयिऱे; इप्पडि ताऴनिऱ्किऱवऩ् मेऩ्मैयैयुडैयवऩ् ऎऩ्गैक्कागच् चॊल्लिऱ्ऱु। उपायङ्गळिल् प्रपत्तिबोले सौलप्यङ्गळिल् अर्च्चावतार सौलप्यम्। जननिक्कुम् स्त्री सामान्यम् ऒत्तिरुक्कच्चॆय्दे पण्णुगिऱ उपकारङ्गळै प्रत्यक्षिक्कैयालुम्, शास्त्रञ् जॊल्लुगैयालुमिऱे कौरविक्किऱदु; अप्पडिये प्रामाणिगऩाऩवऩुक्कु आस्रयणीयस्तलम् अर्च्चावतारम्बोक्कि इल्लैयॆऩ्ऱु इत्वळवाऩ सौलप्यगाष्टैयै उपदेशिक्किऱार्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ६</summary>
 
@@ -58,6 +66,7 @@ title = "+०६ शॆय्यतामरैक्कण्णनाय्"
 जनन्याः स्त्रीत्वस्याविशिष्टत्वे ऽपि क्रियमाणानाम् उपकाराणां प्रत्यक्षाच् छास्त्रेणाभिधानाच् च तत्र गौरवं क्रियते; तथैव प्रामाणिकस्यास्याश्रयणीय-स्थलम् अर्चावतार-व्यतिरिक्तं नास्तीत्य् एतत्-पर्यन्तं सौलभ्य-काष्ठाम् उपदिशति ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ६</summary>
 
@@ -66,5 +75,11 @@ title = "+०६ शॆय्यतामरैक्कण्णनाय्"
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+In the preceding decad, the Āḻvār extolled the devotees thrown into a state of ecstasy, enraptured by the contemplation of the Lord’s wondrous deeds and auspicious traits, moving about, all the time singing and dancing. In the same breath he spoke disparagingly of those who do not exhibit this kind of behaviour but remain callously indifferent, unmoved by and impervious to the glory of the Lord. But then, the Āḻvār, known for his deep compassion and love for the fellow-beings, wished to bring round even those in the latter category and impress, in their mind, the Lord’s extraordinary trait of tender solicitude and easy accessibility. No doubt, the Āḻvār had already expatiated on this in 1-3, but that was in terms of the Lord’s incarnations (Vibhava aspect). And now, in this decad, the Āḻvār expounds the Lord’s ‘Saulabhya’ easy accessibility in His Iconic Form which is not only the most easily accessible but also the very embodiment of every known and conceivable good quality in a perfect measure, a complete enumeration whereof would be beyond the capacity of the omniscient Lord Himself. Verily, the Lord’s Arcā (Iconic) manifestation is the very acme, the farthest limit of His wonderful trait of ‘Saulabhya’. Nampiḷḷai likens the Āḻvār’s great gesture to that of Sītā, the captive in Laṅkā, who tendered wholesome advice to the lustful Rāvaṇa who desired to have promiscuous relation with the Divine Mother, mistaking her for a mere woman. Even as the Āḻvār made no secret of his vexation, in the last decad, of callous indifference and aloofness of men devoid of God-love, Sītā too got vexed with Rāvaṇa’s amorous advances and the dearth of wholesome counsellors in the land, who could bring round this fiend of a fellow, terribly love-smitten. But, being grace personified, she herself counselled him to befriend Rāma and avoid a gruesome death.
+
+The ninth song is the crucial one high-lighting the theme of this decad.
 </details>
 </details>

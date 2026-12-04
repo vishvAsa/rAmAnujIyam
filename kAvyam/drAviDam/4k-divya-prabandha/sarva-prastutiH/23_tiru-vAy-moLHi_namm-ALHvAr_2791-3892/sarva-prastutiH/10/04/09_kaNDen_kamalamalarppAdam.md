@@ -33,6 +33,21 @@ from ancient times.
 
 ऎल्लरिगिन्तलू श्रेष्ठनाद परमपुरुषनु कृष्णनागि अवतरिसि अर्जुननिगॆ उपदेशिसिद गीतॆ यल्लि हेळिद चरम श्लोकदन्तॆये अवन अनुग्रहदिन्द अवन पादगळल्लि शरणागतियन्नु माडि, अवन पादगळल्लि ऎडॆबिडदॆ आसॆयन्नुहॊन्दि, ऎल्लाविधवाद कैङ्कर्यगळन्नु माडिदॆनु. आ कैङ्कर्यगळन्नु माडलु अनुकूलवागुवन्तॆ सन्मार्गदल्ले नडॆयुत्तिरुमदक्कागि अवन तावरॆ यन्थ पादगळन्नु काणलु वेगवागिहोदॆनु. कण्डॆनु\! ऒडनॆये नन्न पुण्यपापगळॆम्ब कर्म गळू नाशवागिबिट्टम.” ऎन्दु शरणागतियन्नु माडिद आऴ्वाररु सन्तोषपडुत्तारॆ.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+भक्त्या भजन्तु सततं च जना इतीं प्रागेव हि प्रकटितं परमेण पुंसा । वेदान्ततत्त्वमिति तत्क्रमतोऽद्य दृष्टं तत्पादपद्मयुगलं सकला घशान्त्यै ॥  
+१०.. वकैयाल मनमोनि-  
+सम्पूजनाय च यथाविधि चित्तदात् श्रीमाधवस्य सततं शुभधूपदीपैः । पुष्पैश्च तीर्थसहितैरमरा हि सज्जा- स्स्युस्तस्य पादयुगलं भजतां शरण्यम् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Beheld have I the Lord’s lotus feet and the moment I saw them,  
+Root and branch have all my sins been cut out and unto Him  
+Deep love in me has been engendered; Him I do adore  
+With no break, true to His dictates, as of old.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८२४ - ०९</summary>
@@ -58,7 +73,7 @@ from ancient times.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
 
@@ -74,6 +89,7 @@ from ancient times.
 भक्तिम् एव कृत्वा सर्वदा नत्वा मार्गेण  गमनार्थम् – स्वरूपे नित्ये सति स्वरूपानुरूपाया वृत्तेर् अपि नित्यतया वर्तनार्थम् । पूर्वम् एव परमेणोक्तोक्ति-प्रकारेण - अपश्यं कमल-कुसुम-पादम् - तेन "माम् एकं शरणं व्रज"(गी॰ १८.६६) इति` उक्तत्वाद् अहम् तस्य श्री-चरणयोर् दर्शनम् अलभे ॥ ४ ॥
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
 
@@ -81,7 +97,6 @@ from ancient times.
 
 + भगवद्विषय में भक्ति करके सर्वदा शेषवृत्ति ( कैंकर्य ) करते हुए तदनुसार उत्तम मार्ग से चलने के लिये पूर्वकाल में परमात्मा के द्वारा मन्त्ररहस्य में उक्त प्रकार से मैंने कमल पुष्प के समान परमभोग्य श्रीचरण का दर्शन किया; दर्शन करते ही सब पाप निर्मूल होकर निवृत्त हो गये । ( गीता के चरमश्लोक में भगवान् ने कहा 'तुम मेरी ही शरण में आजाओ, मैं तुम्हें सब पापों से मुक्त कर दूँगा' यही रहस्यार्थ यहां विवक्षित है ) ॥ ९ ॥
 
-</details>
 </details>
 </details>
 
@@ -120,5 +135,15 @@ from ancient times.
 'मामुबेत्य तु कौन्देय पुऩर्जऩ्म न वित्यदे, स्ताऩम् प्राप्स्यसि साच्वदम्, सर्वबाबेप्यो मोक्षयिष्यामि' ऎऩ्ऱाऱ्पोऩ्ऱ ऎम्बॆरुमाऩ् अरुळिच्चॆयल्गळिऩ् पडियिले ऒऴुविल् कालमॆल्लाम् उडऩाय् वऴुविला वडिमै सॆय्य वाय्त्तदु, अवऩ्, तिरुवडित्तामरैयै इप्पोदु कण्डदाल्। इदऱ्काग नाऩ् पट्ट तुयरङ्गळॆल्लाम् इऩि वारादबडि विलगिऩ ऎऩ्ऱबडि।  
 आगरप्पडि नालामडि मूऩ्ऱामडि मुदलडि इण्डामडि ऎऩ्ऱ क्रमत्तिले पाट्टिल् सॊऱ्कळुक्कु अन्वयमागुम्
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+ता॥ चेतनरु तन्नन्नु भक्तियिन्द सेविसि कृतार्थरागलि - ऎन्दु पूर्वकालदल्लि सर्वॆश्वरनु उपदेशिसिद मन्मरहस्यद रीतियल्लि अवन पादारविगळन्नु कण्डॆनु. कण्ड ऒडने अहङ्कार ममकारादि सकल दोषगळू निशेषवागि नष्टवादुवु.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+The Āḻvār gratefully acknowledges the Lord’s spontaneous grace, which enabled him to behold His lotus feet which are not accessible even to the exalted Celestials in the upper regions, despite rigorous penance for ages. The moment he saw the Lord’s lovely feet, all his accumulated sins of ages got blotted out, *in toto*, true to His promise, “Ahaṃ tvā sarva pāpebhyo mokṣayiṣyāmi” (Bhagavad Gītā XVIII—66). Although Lord Kṛṣṇa had said, in His ‘Song Celestial’, no more than this, the Āḻvār, endowed by the Lord himself with spiritual knowledge, full and complete, elucidates the full import of the Lord’s promise in question. He says that the word “Mokṣayiṣyāmi” does not mean mere emancipation from bondage, the dreadful cycle of birth and rebirth, but eternal service unto the Lord, as well, in keeping with the subject’s essential nature, as the Lord’s exclusive vassal.
 </details>
 </details>

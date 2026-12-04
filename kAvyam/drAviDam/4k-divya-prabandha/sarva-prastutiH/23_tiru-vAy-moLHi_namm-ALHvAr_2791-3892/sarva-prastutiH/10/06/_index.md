@@ -4,6 +4,14 @@ title = "+०६ अरुळ्पॆरुवारडियार्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+चक्रित्वात् केशवत्वादिभिरपि च तथा श्रीशनारायणत्वात्  
+स्नेहित्वात् पाण्डवानाम् अभिमततुलसीपूजनीयत्वभावात् ।  
+अम्भोजाक्षत्वगोविन्दत उत सुयशः श्रीपतित्वादिभावैः  
+श्रीमान् तीव्रोद्यमोऽयं स्वपदवितरणे चेति तेनाभ्यधायि ॥ (10-6) 119
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 वैकुण्ठधामनि विवेशयिषुं स्वमीशं  
@@ -19,12 +27,13 @@ title = "+०६ अरुळ्पॆरुवारडियार्"
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००, प्रवेशम्)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ६</summary>
 
 असत्ये स्थितम् (तिरुविरुत्तम् १) ज्ञानम् आरभ्यैतत्-पर्यन्तम्, ईश्वरं सूरिर् अनुससार इत्य् एतद् उक्तम्; एतद् आरभ्य, सूरिः सर्वेश्वरो ऽनुसरति इत्य् एतद् उच्यते । एवं भक्ति-स्वरूपम् उपदिश्य निर्व्यापारो ऽभवत् । अनन्तरं स्वस्मिन्नस्य तृष्णां प्रवाह-रूपेणागच्छन्तीम् अवलोक्य, अस्मात् पूर्वम् एव अभिनिवेशवान् सन् तिरुवाट्टा-दिव्यदेशे प्रस्थानं कृत्वाऽऽगत्य तिष्ठत्य् अतो ऽस्य नयने तस्य त्वराधिका जाता । एतत्-परिमाणको न भवति किल तस्याभिनिवेशः; 'न जीवेयं क्षणम् अपि' (रा॰ सु॰ ६६.१०) इत्य् उक्तम् आधिक्यम् अस्ति किल । 'सूरिणाऽस्माभिश्चानुभवः कर्तव्यः' इति मनोरथं कृत्वा, तत्-करण-समये, तस्यानुभवस्यैको विच्छेदो यथा न स्यात् तथा तथैकान्ततया वर्तमान एकस्मिन् देश-विशेषे नीत्वा स्थापयित्वाऽनुभवः कर्तव्यः' इति मनोरथं कृत्वा, 'तत्-करण-समये, अस्य परतन्त्रो भूत्वाऽस्य नियमन-प्रकारेण कर्ता भवेयम्' इति विचार्य अस्यानुमति विना कर्तुम् अशक्तो ऽतिष्ठत्; सर्वेश्वरं स्वयं न नियमयेत् खलु स्वस्य पारतन्त्र्येण; एवं स्व-विषये ऽभिनिवेशम् अधिकं कुर्वाणस्य महत्त्वं, तादृश-महत्त्ववतः स्व-विषये परतन्त्रतया ऽधो वर्तमानस्य प्रकारं चानुसन्धाय, अस्य संलाप-सहायार्थं संसारिणो ऽवलोकयत्, ते शब्दादि-विषयेष्व् अन्य-पराः सन्तः तैः पूर्ण-वृत्तयो ऽतिष्ठन्, तम् अवलोकयत्, तदा सो ऽभिनिवेशातिशयवान् सन् न भात-पुरः-पदो ऽतिष्ठत्, तस्मात् सो ऽस्य अधिकारी भवितुम् अशक्तो ऽभवत्, अथैतद्-विषयीकारस्य लक्ष्य-भूतः स्वः स्वेन समान-सुख-दुःखं मनश् च इति स्थितम्, तन्-मनः प्रति, 'तस्य महत्त्व-प्रकारं, तथाविध-महत्त्ववतो ऽस्मद्-विषये ऽधः-स्थितिम् अस्माभिः प्राप्तस्य फलस्य गौरवं सर्वम् अपश्यः खलु, अस्मत्-कार्यस्य सुसम्पन्नत्व-प्रकारम् अपश्यः खलु' इति, इदं स्वस्य श्री-हृदयेन सहानुसन्धाय प्रीतो भवति । एतत्-पूर्व सर्वदा, 'सर्वेश्वरस् तु सर्व-नियन्ता स्वतन्त्रः सन् वर्तमानः एकः' इत्य् अतिष्ठत्; इदानीं, तथा न भवति, आश्रित-पारतन्त्र्यम् एव तस्य स्वरूपम् इत्याह । पूर्व सर्वदा, स्वेन पारतन्त्र्याच् च्युतो ऽभवत्; इदानीं तेन पारतन्त्र्याच् च्युतो भवति । तच् च स्थापयेद् विस्मितेनोक्तम्(स॰ ८.७ दशकेनोक्तम्) किम् ? इति चेत्, ततो ऽस्य वैलक्षण्यम् अस्ति - 'दासानां स्वदासस्य मम' इति हेतुना सहानुसन्दधाति ।
 
+</details>
 </details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ६</summary>
@@ -34,5 +43,20 @@ title = "+०६ अरुळ्पॆरुवारडियार्"
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+As the great Nampiḷḷai would put it, in his inimitable diction, the stage has now been reached when the Lord is in hot pursuit of the Āḻvār. The position hitherto, commencing from the opening song of the Āḻvār’s first hymnal (Tiruviruttam) was, however, just the reverse, that is, the Āḻvār was seeking out the Lord and pursuing Him doggedly. The Āḻvār, who was the supplicant before, is now vigorously sought after by the Lord Whose love for the great savant knows no bounds, vide the 3rd song of this decad, which highlights the speed with which the Lord wishes to take the Āḻvār, to the heavenly abode. In the exuberance of His love for the Āḻvār, the Lord would even think in terms of lifting him bodily to heaven. The Āḻvār had to plead with the Lord to give up His overambitious project and he advised Him not to defile the sanctity of Heaven by introducing therein his physical body. What is even more astounding is the Lord’s extreme fascination for the Āḻvār’s physical body, the last of the staggering number of bodies, tenanted by him, that led Him on to seek the Āḻvār’s permission to enjoy his body, limb by limb. For this purpose, the Lord would assume a number of Forms, as He did during the famous ‘*RĀSAKRĪḌĀ*’ dance with the damsels of Vrindāvan and again, when He married sixteen thousand pretty ladies and led the life of a typical householder with each one of them, all at once, in the holy island of Dvāraka, a township raised by Lord Kṛṣṇa Himself from the bed of the Sea.
+
+If we probed a little into the relative stance of the Āḻvār and the Lord, it can easily be discovered that the Āḻvār’s yearning for the Lord dwindles down to insignificant proportions, as compared to the all-conquering love, which the Lord bears for him. Actually, this has already been succinctly brought out in IX-6-10. Well, if the Lord bore such inordinate love for the Āḻvār, defying description, and still kept him on in this abode, it was only in the larger interests of mankind, as a whole, their uplift through the Āḻvār’s scintillating, soul-stirring songs. Now that this purpose has been achieved, the Lord can no longer resist the deep urge in Him to expedite the Āḻvār’s uplift to Heaven. As a matter of fact, the Lord is already well on the move, having come to nearby Tiruvāṭṭāṟu, the vantage point for lifting the Āḻvār to Heaven. Of course, the Lord could as well confer on the Āḻvār, heavenly bliss, right here, but, in the very nature of things, this land of dark nescience is not the place for the Lord’s uninterrupted enjoyment of the Āḻvār. Even so, He would want the Āḻvār to command Him to take him to Heaven. In other words, He wishes to confer on him heavenly bliss and beatitude, in a spirit of service unto the Āḻvār and not as a matter of grace.
+
+The Āḻvār is, however, not the one who would make any gesture of the kind which militates against his creed of complete self-abnegation, resulting from his total dependence on the Lord Whose will is paramount. Put in a nutshell, the position is like this:
+
+> *Lord to Āḻvār*: “Oh, Āḻvār, won’t you beckon Me to take you on to the
+> heavenly abode?”
+
+The Āḻvār ponders within himself: “How amazing and how incredible that the Sovereign Lord seeks my permission and wants to play a subordinate role! Shall I not meet my fellow-men and talk to them about this and make them also appreciate and admire the Lord’s simplicity galore and tender solicitude? But then, these fellows are hardly available to me for sharing my wonderful experience, immersed, as they are, in wordly pleasures. And how about the Lord? Shall I not pour out my mind to the Lord Himself, expatiating on this wonderful gesture of His? Alas! He too is heavily pre-occupied, fiercely concentrating on how best He can expedite my ascent to heaven. Let me, in the last resort, open up a dialogue with my own God-bent mind and impress upon it the amazing simplicity of the Supreme Lord, the immensity of the love borne by Him unto me and the resultant benefits accrued to me”.
+
+In short, the Āḻvār had hitherto looked upon the Lord, as the sole ordainer, of unbridled independence, but now he realises that the Lord is but the abject servant of His devotees and gives vent to his hearty appreciation of the Lord’s tender solicitude and amazing simplicity.
 </details>
 </details>

@@ -30,6 +30,20 @@ Trust in this and you will be taken to the feet to the god.
 
 कृष्णन ऎरडु पादकमलगळन्नु सेरबेकॆन्दु मनसुळ्ळवरे\! नीम अवन श्रीनामवाद नारायणनॆम्ब श्रीनामवन्नु ध्यानमाडि. आग अवन अडिदावरॆगळन्नु हॊन्दुमदु निश्चयवे.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+कृष्ण पादमु जद्वं प्रापुं कुतुकिनन्नु वः । चिन्ननीयं सदा नाम नारायण इति ध्रुव ॥  
+दशम शतक.
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Nāraṇam [Nāraṇa] is the holy name You have to meditate upon;  
+Besides this, let me affirm, there’s none to reckon,  
+Take note, Ye, men, yearning for the lovely pair of feet  
+Of Kaṇṇaṉ, our Lord, [Who is easily accessible to the devout].
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८२७ - ०१</summary>
@@ -53,7 +67,7 @@ Trust in this and you will be taken to the feet to the god.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
 
@@ -72,6 +86,7 @@ Trust in this and you will be taken to the feet to the god.
 [^5_1_1]: आजगाम मुहुर्तेन यत्र रामः सलक्ष्मणः । 
 [^5_1_3]: सर्वविध-भोग्यम् ।
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
 
@@ -79,7 +94,6 @@ Trust in this and you will be taken to the feet to the god.
 
 + श्रीकृष्ण के युगल पादारविन्द के समीप पहुँचने की इच्छा से युक्त मन वाले हे भक्तों ! आपके द्वारा स्मरण करने योग्य नाम नारायण ही है; यह निश्चित है । ( इस गाथा में नारायण पद से अष्टाक्षर मन्त्र विवक्षित है, तथा उसको प्राप्त और अनुसन्धान करने की इच्छा ही योग्यता है ) ॥ १ ॥
 
-</details>
 </details>
 </details>
 
@@ -114,5 +128,17 @@ Trust in this and you will be taken to the feet to the god.
 सर्वक्षेमङ्गळुक्कु निर्वाहगऩाऩ कण्णऩे मोक्ष निर्वाहगऩ्। अवऩुडैय तिरुवडिगळैप् पॆऱुदले मोक्षम्। अदिले ऊऱ्ऱमुडैय नीङ्गळ् पक्ति सॆय्युम्बोदु मन्द्र पूर्वगमाग त्याऩम् सॆय्यवेण्डुम्। अन्द मन्द्रम् मोक्षम् अळिक्कुम् कण्णऩ् विषयमायिरुक्कवेण्डुम्। 'नाऩ्य: पन्दा अयनाय वित्यदे' ऎऩ्ऱदाल् अवऩै विट्टाल् मोक्षम् पॆऱवागादु। पक्ति मार्क्कङ्गळ् पल उबनिषत्तुक्कळिलुम् मऱ्ऱुम् पलविडङ्गळिलुम् ओदप्पट्टिरुक्किऩ्ऱऩ। अवऱ्ऱिल् एदेऩुमॊऩ्ऱिलिऴिन्दाल् मोक्षम् पॆऱलाम्। ऎदिलिऴिन्दालुम् नारायणऩैये त्याऩम् सॆय्यवेण्डुम्। इदु तैत्तिरीयत्तिले नारायणानुवागत्तिले निर्णयिक्कप्पट्टदागुम्। अन्दन्द पक्तिमार्क्कत्तै विदिक्कुम् अन्दन्द वेद वाक्यङ्गळिले नारायण सप्तमे ऎङ्गुम् कुऱिक्कप् पट्टिरुन्दाल् ऐयत्तिऱ्कु इडमिरादु।  
 परदत्तुवम्, परज्योदिस्, परमात्मा परप्रह्मम् ऎऩ्ऱुम् सहस्रसीर्ष सम्बु अक्षर प्रबु प्रह्म रुत्र इन्द्र इत्यादि सॊऱ्कळैक् कॊण्डुम् पक्ति मार्क्कविदिगळ् उळ। अन्दच् चॊल् ऎदाऩालुम् पॊरुळ् नारायणऩैये पजऩम् सॆय्यवेण्डियिरुप्पदाले अवऩै नेरागक् कुऱिक्कुम् मन्द्रत्तैये त्याऩत्तिऱ्कु उदवियागक् कॊळ्ळवेण्डुम्। पॆरुम् पालुम् उबनिषत्तिल् प्रणवमे मन्द्रमागक् कुऱिप्पिडप्पट्टिरुक्किऱदु। अदऱ्कु नाम् पॊरुळाग एदेऩुमॊऩ्ऱैक् कॊळ्ळवागादॆऩ्ऱु मूऩ्ऱु वियाबगमन्द्रङ्गळ् प्रणवत्तोडे सेर्न्द मन्द्रङ्गळागि विष्णु वासुदेवऩ् पगवाऩ् ऎऩप्पडुम् नारायणऩैये काट्टुगिऩ्ऱऩ। सहस्रनामङ्गळ् प्रसित्तङ्गळायिरुक्किऩ्ऱऩवे। अवऱ्ऱिऱ् कॆल्लाल् रामनाममे ईडागुमॆऩ्ऱाल् ऒव्वॊरु तिरुनाममुम् उयर्न्ददॆऩ्बदु सॆव्वऩे विळङ्गुम्। नामङ्गळिल् अवऩैच् चॊल्वदाग प्रसित्तमाऩवै तिरुनामङ्गळागुम्। मऱ्ऱ नामङ्गळुक्कु ऎप्पडियावदु वेऱु ऒरु व्यक्तियैक् कुऱिक्कुम्बडि पॊरुळ् कॊळ्ळवाऩालुम् नारायण ऎऩ्ऱ सॊल् तिरुमालुक्के सम्ज्ञैयागिऱदु। अदऩालेये नारायणानुवागत्तिले अवऩै विळक्क इच् चॊल्ले आदरिक्कप् पॆऱ्ऱदु। अदऩाल् इच् चॊल् सेर्न्द मन्द्रम् उयर्न्ददॆऩ्ऱु कॊळ्ळलाम्। इच् चॊल्लिल् अवऩ् विबूदियाऩ सेदनासेदङ्गळोडु अवऩ् सॊल्लप्पडुगिऱाऩ्। प्रह्मसूत्रम् नालु अत्यायङ्गळाय् इरण्डु पागङ्गळायिरुन्दु ऎप्पॊरुळै अऱिविक्किऱदो, अप् पॊरुळॆल्लाम् नार- अयन ऎऩ्ऱ इरण्डु पागङ्गळिल् अडङ्गियुळ्ळदाग अरुळिऩार् श्रीदेसिगऩ्। इन्द मन्द्रम् वेदप्रसित्तमॆऩ्ऱ सिऱप्पुम् उडैदागुम्। नारायणाय ऎऩ्ऱ विडत्तिले कडैप्पागत्तैक् कऴित्ताल् सिल अदिगारिगळुक्कु इदु मन्द्रमागुमॆऩ्ऱु आऩ्ऱोर् अऱुदियिट्टिरुप्पदाल् लोगसङ्ग्रत्तिऱ्काग अवर्गळुक्कुम् अऩुगूलमाऩ नारायण मन्द्रमे अऱिञरुम् आदरित्ताऱ्पालदॆऩ्ऩलाम्। आगैयाल् इदऩैक् कॊण्डु मूर्त्ति त्याऩम् अवऩ् कऴलिणै नण्णुङ्गळॆऩ्ऱरुळिऩार्। तिरुमन्द्रमॆऩ्ऩामे पाट्टिले तिरुनाममॆऩ्ऱदु इन्दत् तिरुनामप्रबावत्तालेये इन्दत् तिरुमन्द्रम् सिऱन्द तायिऱ्ऱु, मऱ्ऱुम् प्रणवादिगळालल्लवॆऩ्ऱु तॆळिविप्पदऱ्काग नाराणय नामत्तैच् चेर्त्तु अवऩ् इऩ्ऩाऩॆऩ्ऱु तॆळिन्दु उबासिक्क वेण्डु मॆऩ्ऱ तायिऱ्ऱु।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति कण्ण(सर्वसुलभनाद) कृष्णन, कूल् इण्-पादगळॆर डन्नू, नण्णु म्-आश्रयिसुव, मनम् – मनस्सन्नु, उडैयार्- उळ्ळवराद नीवु, ऎण्णुम्- स्मरिसलु योग्यवाद तिरुनाम नामधेयवु, तिण्ण-निश्चयवागि, नारणमे-नारायणशब्दवे,
+
+ता॥ सर्वसुलभनाद कृष्णन पादगळॆरडन्नू आश्रयिसलु मन सुळ्ळवराद नीवु स्मरिसुवुदक्कॆ योग्यवाद नामधेयवु नारायण नामवे.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+In 1-2-10, the Āḻvār taught his fellow-beings how to pray, by giving out the substance of the eight-syllabled ‘Tirumantra’. The Subject of this ‘Mantra’ is none other than the Supreme Lord, Nārāyaṇa (used, in short form, as Nāraṇam), the abode of countless souls, of vast excellence and an inexhaustible fountain of bliss. That Nārāyaṇa is the sole Refuge unto those who are desirous of attaining Him, is now re-iterated by the Āḻvār in his valedictory address to the world, at large. No other qualification is needed than the yearning to attain the Lord’s lovely pair of feet, for chanting this holy name of His, the great Mantra. As a matter of fact, even the highest degree of attainments, one can have with the utmost exertion, will by-no-means be commensurate with the end in view, namely, enjoyment of heavenly bliss in that Eternal Land whence there is no returning. So then, the only qualification, if at all, is the earnest desire, on the part of the votary, to achieve this highest goal and the one, thus qualified, becomes eligible to chant the holy name, Nārāyaṇa, which delivers the goods, all right. Even so, the Lord is referred to, as Kṛṣṇa in this song, so as to attract the subjects by virtue of His amazing simplicity, instead of scaring them away by emphasising His Supremacy and Sovereignty over the entire universe, His overlordship.
 </details>
 </details>

@@ -6,6 +6,14 @@ title = "+०५ ऎङ्ङ्गनेयोवन्नैमीर् ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+शङ्खाद्यैर् यज्ञसूत्रादिभिरपि च तथा शार्ङ्गमुख्यैस् तुलस्या  
+बिम्बोष्ठाद्यैः सुनासाव्रतति निरवधि ज्योतिरूर्जस्विमूर्त्या ।  
+नेत्राब्जाद्यैरशेषाभरणसुषुमया स्वैश्च भक्तैर्मनोज्ञः  
+देवः स्वानामजस्रं स्मृतिविषयतया भाति चेत्यभ्यधायि ॥ (5-5) 63
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 तादृक् स्वमोहगलने सति भावनाया  
@@ -16,7 +24,7 @@ title = "+०५ ऎङ्ङ्गनेयोवन्नैमीर् ह�
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००, प्रवेशम्)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ५</summary>
 
@@ -39,6 +47,7 @@ title = "+०५ ऎङ्ङ्गनेयोवन्नैमीर् ह�
 [^5_0_2_3]: ( ) कुण्डलितं मूले न दृश्यते ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ५</summary>
 
@@ -47,5 +56,11 @@ title = "+०५ ऎङ्ङ्गनेयोवन्नैमीर् ह�
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+In the last decad, the Āḻvār felt miserably handicapped by darkness and dew, the inner meaning whereof is that this land of nescience is enveloped in ‘tamas’ or darkness. The Nāyakī’s irresistible urge for the speedy attainment of the Lord, witnessed in V-3 (Mācu aṟu cōti), violently disturbed her firm conviction in the Lord as the Sole Means for attaining Him and made her contemplate the devious indulgence in self—effort, such as embarking on the technique of ‘maṭal’. The dark, dewy night, presented in V-4 (Ūrellām tuñci), only typifies the Saṃsāra, with its characteristic nescience, into which one is thrown back, when one loses track of one’s essential nature and with that, the correct perspective. In śloka 49 of the ‘Stotra Ratna’, Saint Yāmunācārya only echoed this, when he likened a person, entangled in ‘Saṃsāra’, to one badly caught up in foul weather, with dark, dense clouds gathering in, losing the sense of direction, beaten continually by ever-expanding miseries pouring in like the torrential rain. The sun-rise symbolises the removal of darkness, that is, ignorance and the influx of spiritual light (Satva) or purity. The Āḻvār could, with the return of light, enjoy, in his mind’s eye, the glorious vision of the Lord, enshrined in Tirukkuṟuṅkuṭi.
+
+This decad is sung by the Āḻvār, while still in the feminine state. The elders who tried to bring the Nāyakī round by admonishing her, are hit back. The Nāyakī questions the propriety of their admonishing her whose heart stands rivetted to the exquisite form of the Lord at Tirukkuṟuṅkuṭi.
 </details>
 </details>

@@ -35,6 +35,24 @@ O father with a shining crown on your dark hair.
 
 नानु काणुवन्तॆ बारोऎन्दु आऴ्वाररु हलमबारि करॆयुत्तले इद्दारॆ . निन्न सौन्द र्यवन्नु नानु काणबेकु, अनुभविसबेकु ऎन्दु ऎष्टोबारि आसॆपट्टु करॆदरू नीनु बरुत्तिल्ल करॆदू करॆदू नन्न कण्णू बायू ऒणगिहोगिदॆ. हीगॆ निन्न दासनादनानु निन्नन्नु काणलॆन्दु दिक्कुकाणदे अलॆयुत्तिरुमदु ननगे लज्जॆ यागुत्तदॆ. नीनु नन्न करॆगॆ ओगॊट्टु बारदुदरिन्द जनरु निन्नन्नु करुणयिल्लदवनु ऎन्दु हेळुवरेनो ऎन्दू ननगॆ नाचिकॆयागुत्तिदॆ . अदुसरि लोकदल्लि बेरारू नन्नन्तॆ निन्नन्नु हीगॆ करॆयलिल्लवल्ल प्रायशः, अवरॆल्ल ईगागले निन्नन्नु नोडुत्ता सुखवागिरुवरेनो .इन्था देश दल्लि नानॊब्बनु निन्नन्नु काणलिल्लवॆन्दु परितपिसुत्तिद्दरॆ, नीनु बरबेडवो? अप्राकृतवाद प्रभॆ युळ्ळ कप्पाद कूदलुगळुळ्ळ शिरसन्नु होदिरुव स्वामिये\! मृदुवाद माणिक्यद बॆट्टवॊन्दु तन्न शिखरदल्लि कप्पाद उदयकालद सूर्यनन्निट्टुकॊण्डु बरुवन्तॆ नीनु नडॆदु बरबेकु\! हीगॆ नीनु नडॆदुबरुव सौन्दर्यद महिमॆयु निनगॆतिळियदे इद्दरू, नानु दुःख पडुत्तिरुमदाद रू निनगॆ तिळिय बेडवे? ऒन्देऒन्दु बारि नीनु बन्दरॆसाकु नानेनु निन्नन्नु बेरॆ यामदो प्रयोजनक्कागि करॆयुत्तिद्देनॆये इल्लवल्ल\! निन्नन्नु काणुमदे ननगॆ परम उद्देश प्रयोजनवॆन्दु नानु ऎणि सिरुवॆनल्ला\! ऎन्दु हलुबुत्तारॆ आऴ्वाररु .
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+अत्यन्तनीलमणिपर्वत ! दीप्रमौले ! स्वाभिन्नुपेहि पुरतस्त्विति वाचि नेत्रे | शोषोऽस्ति मेऽत्र तृषया ! त्रपया किलाहं क्लिन्नोऽस्मि ! हन्त न हि जातु च मामुपैषि ॥  
+अष्टमशतकम् ।  
+१९३
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Many a time did I call you out, with dried up eyes  
+And lips parched up, that You do before me appear  
+Like unto a dark, rising Sun, shedding the lustre rare,  
+Like the saphire grand, sporting Your radiant crown, neatly poised  
+On locks beaming like a lovely mountain, just sprung up;  
+Alas! for me to behold but once, You don’t turn up,  
+Stricken with shame, fatigued do I on this good Earth languish.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३६०८ - ०२</summary>
@@ -60,7 +78,7 @@ O father with a shining crown on your dark hair.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
 
@@ -75,6 +93,7 @@ O father with a shining crown on your dark hair.
 [^5_2_2]: नरके पच्यमानस्तु यमेन परिभाषितः । किं त्वया नार्चितो देवः केशवः क्लेशनाशनः ॥ (वराहपुराणे)
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
 
@@ -82,7 +101,6 @@ O father with a shining crown on your dark hair.
 
 + नील सूर्य का उदय जिस पर हो रहा हो -- ऐसे बहुमूल्य नीलरत्नमय सुन्दर तरुण पर्वत के समान, अधिक उज्ज्वल केशपाश से अलंकृत शिर वाले हे स्वामिन् ! ' दर्शन देने आइये' इस प्रकार पुकारते हुए मेरे नयनों व अधरों में शुष्कता आ गई है अर्थात् वे सूख गये हैं; इस अनुभव योग्य देश में ( आपका अनुभव न मिलने से ) दास मैं लज्जित होकर व्याकुल हो रहा हूँ । हाय ! आप कृपा करके एक दिन दर्शन देने नहीं आते ॥ २ ॥
 
-</details>
 </details>
 </details>
 
@@ -129,5 +147,17 @@ O father with a shining crown on your dark hair.
 वाराय्। -वन्दरुळवेणुम्।  
 वेण्डिऩाल् वरक्कूडियवऩ्, आच्रिदसुलबऩ्, आच्रिदरुक्कु अबायम् वरामल् पार्क्किऱवऩ्, आच्रिदरै विट्टुप् पिरिन्दिरुक्क माट्टादवऩ्, तऩ् पेर् कॆडुम्बडि नडन्दुगॊळ्ळादवऩ् ऎऩ्ऱॆल्लाम् पुगऴ्बॆऱ्ऱ उऩ्ऩै मिक्क आवलोडु अऴैत्तु अऴैत्तुक् कण्णुम् वायुम् उलर्न्दॊऴिन्देऩ्। उलगिल् उऩ् पेर् कॆडुमे ऎऩ्ऱु सेषऩाऩ नाऩ् सेषियिऩ् मेऩ्मैक्कुक् कुऱै कूडादॆऩ्ऱु वॆट्क मुऱुगिऱेऩ्। ऎऩ् अळवुक्कु इङ्गे कष्टप्पडुगिऱवर् ऒरुवरुमिल्लै। इन् नाट्टैप् पार्त्ताल् इदु सुगत्तिऱ्केऱ्पट्ट नल्ल नाडागवे काण्गिऱदु। वेऱेदेऩुम् सुगमा, उऩ्ऩैये कुऱैयिऩ्ऱि अऩुबविप्पदाल् सुगमा जऩङ्गळुक्कु ऎऩ्ऱु नाऩ् अऱिगिलेऩ्। इन्द निलैयिल् नी इरङ्गामलिरुप्पदो। अन्दो! उऩ् तऩ्मै, ऎऩ् तऩ्मै, उलगिऩ् तऩ्मै ऒऩ्ऱुमे उऩक्कुत् तोऱ्ऱविल्लैयो? तामरैत् तडागम् पोल् वरवेणुमॆऩ्ऱेऩ्; इप्पोदु करुमाणिक्कमलै पोल् वरवेणुमॆऩ्ऱु वेण्डुगिऩ्ऱेऩ्। ऎङ्गुम् करुमैयॊळि वीसुम् पॆरिय मयिर्मुडि उऩदु सिरस्सिल् ऒरु करुमाणिक्क मलैयिऩ् कॊडुमुडियिल् उदित्त करिय कदिरवऩ् पोल् तोऱ्ऱुम्बडि नी वरवेणुम्। ऒरुनाळावदु वरवेणुमॆऩ्ऱबडि। अलमन्दालॆऩ्गिऱदु अन्दो ऎऩ्गिऱविडत्तिल् वरुत्तत्ताले विडप्पट्टदाऩ 'वरुगिऱिलै' ऎऩ्ऱ विऩैयोडु सेरुम्। इल्लैयेल् मेऱ्पासुरत्तिऱ्पोल् वारायॆऩ्बदऱ्कु वरुगिऱिलै ऎऩ्ऱ पॊरुळ् कूऱि अत्तुडऩ् सेर्प्पदु। ऒरु नाळ्-ऒरु नाळावदु। इल्लैयेल् अलमन् दाल्-अलमन्दिरुप्पदाल् ऒरुनाळ् वरवेणुमॆऩ्ऱे पॊरुळाम्। अन्दो ऎऩ्बदु तऩि।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+ता॥ (नानु हीगॆ निन्नन्नु कूगि कूगि कण्णू बायियू ऒणगि लज्जॆयिन्द अलॆयुत्तिद्दरॆ नीनु कृपॆमाडि नानु काणुवन्तॆ जाज्वल्य मान नीलाळ बण्णबनु रोमाङ्ग नागियू, नीलज्योतिर्मय दिव्यरूपनागि उद्यलगभस्ति मालिविलसितनागियू, पुष्पहास सुकुमारवाद नीलमणि पर्वतवु नडॆदुबरुवन्तॆ नन्न समीपक्कॆ ऒन्दु दिन बरुवुदिल्लवल्ला ! अय्यो ! एनु माडलि ऎन्दु भाववु.)
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The eyes have become dry and worn out, looking for the Lord in all directions, hoping that He might come from any direction; the lips have become parched up, by calling Him out frequently. The Āḻvār’s stinging shame is due to the Lord not turning up, even though he had not called him for trivial personal gains but merely for the pleasure of beholding Him. This might make the worldlings look at him askance, in a derisive spirit, that it is such an unresponsive Lord, he is madly after. The expression ‘Good Earth’ could either be in the ironical sense, indicating its notriety indirectly, or might mean, as Piḷḷān would put it, that the Earth is really a good place for all but the Āḻvār, inasmuch as all others presumably enjoy the Lord, quietly as could be iṉferred from their not calling Him out, as the Āḻvār does. It seems the Āḻvār is the solitary soul, left without such enjoyment and, therefore, crying out, as he has been doing.
+
+\(ii\) The Sun, rising over the emerald mount, appears to be dark and the Lord’s person is like an emerald mountain and hence, the imagery.
 </details>
 </details>

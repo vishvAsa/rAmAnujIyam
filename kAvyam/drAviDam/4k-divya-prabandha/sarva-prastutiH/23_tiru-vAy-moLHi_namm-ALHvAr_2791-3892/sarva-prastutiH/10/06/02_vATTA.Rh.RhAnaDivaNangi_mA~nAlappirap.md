@@ -35,6 +35,25 @@ and we have joined him.
 
 तिरुवाट्टारिनल्लि नॆलॆसिरुव स्वामियन्नु दर्शिसि, अवन पादगळिगॆ नमस्करिसिदॆम. “ ई संसारदल्लि मत्तॆ जनिसि बारदन्तॆमाडु ऎन्दु, केशियॆम्ब असुरनन्नु कॊन्दवनाद नम्म स्वामि यन्नु हलमविधवाद हाडुगळन्नु हाडि, ननगॆदर्शन नीडुवन्तॆ माडिदॆनु. अवनु नम्म अनादि याद कर्मगळन्नू वासनॆगळॊन्दिगॆ होगलाडिसि, नित्यसूरिगळू मुक्तरू, देवतॆगळू नारा यणनाद तन्नन्नु अनुभविसुवन्तॆ, नानू अनुभविसुवन्तॆयू माडिदनु. ई उपकारगळन्नु ननगॆमाडिदनु. आ स्वामियु. तिळिदॆया मनस्से\!” ऎन्दु तन्न मनस्सन्नु केळुत्तारॆ आऴ्वाररु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+श्रीवाट्टार - पुरनायकस्य चरणौ नत्वा भवध्वंसका- नाथं केशवमच्युतं वयममी सङ्कीर्त्य गीतैश्च तम् ।  
+दशमशतकम् ।  
+ध्वस्तप्राक्तनकर्मपाशनिवहा स्त्यक्त्वा च संसारिभि-  
+स्स श्रीहरिमाश्रिताश्शृणु मनो ! नारायण श्रीधरम् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Many indeed are the favours on us conferred;  
+Better take note, my docile mind, our contacts were severed  
+With the world around and gone are our age-long sins,  
+To cut our moorings with this land of dark nescience,  
+Thro’ many a song we did laud Kēcavaṉ, our Lord,  
+The lovely feet of our Sire in Tiruvāṭṭāṟu, we adored  
+And Nāraṇaṉ, Our Liege-Lord, we have attained.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८३९ - ०२</summary>
@@ -60,7 +79,7 @@ and we have joined him.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
 
@@ -91,6 +110,7 @@ and we have joined him.
 
 [^6_2_13]: एवं रूपं ज्ञान-शून्यत्वमाश्रयसि किम् ? 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
 
@@ -98,7 +118,6 @@ and we have joined him.
 
 + इस विशाल भूतल पर जन्म मिटाने की इच्छा से तिरुवाट्टार दिव्यदेश के स्वामी के श्री- चरणों को प्रणाम करके हमारे नाथ केशव को लक्ष्य कर बहुत गुणगान करके ( हजारों गीतियों का गानकर ) अनादि पापों को वासनाओं के सहित उच्छेद कर, विषयासक्त संसारिजनों का सहवास छोड़कर हम, नारायण प्रभु को प्राप्त कर चुके हैं; हे विधेय या सुन्दर मन ! तुमने सुन लिया न, कैसा विलक्षण फल है ॥ २ ॥
 
-</details>
 </details>
 </details>
 
@@ -140,5 +159,17 @@ and we have joined him.
 सर्वेच्वरऩाय् नमक्कुम् स्वामियाऩवऩैक् कुऱित्तुप् पल प्रबन्दङ्गळैप् पाडिऩोम्। उऩ् तुणैयालाऩ अन्द वासिग कैङ्गर्यत्तिऩाले पऴैय विऩैगळ् पोऩदोडु वासऩैयुम् विलगवे, परमबदम् सॆल्ल विरुप्पम् वळर्न्ददु। केसवऩैप् पाडिऩ नमक्कु आदिगेसवप् पॆरुमाळाऩ वाट्टाऱ्ऱाऩ् वाऩेऱ वऴि नडत्त आऩाऩॆऩ्बदै अऱिन्दवुडऩे अवऩै वणङ्गि मीण्डुम् पिऱप्पिऩ्ऱि पुऱप्पड मुऩ् वन्देऩ्। इन्नाट्टिलिरुन्दालॆऩ्ऩ ऎऩ्बदऱ्किल्लैयो। नाट्टारिऩ् इयल्बु नऩ्गु पुलऩागिऱदे। पिणिबसि मूप्पुत् तुऩ्बम् पडाद उडल् उण्डो। नम्मै नॆरुङ्गिऩ नाट्टार्गळिल् यारैयावदु अवैयिल्लादवरागक् काणमुडियुमा। अवै ऎल्लांविट्ट नमक्के अवऩैप् पूर्णमाग अऩुबविक्कक् कूडविल्लै यॆऩ्ऱाल् अवर्गळ् ऎव्वळवुक्कु वल्लवरावार्गळ्। अवर्गळोडु कलन्दु नाम् ऎङ्गे नऱ्पोदु पोक्कुवदु। आगैयाल् वैगुन्दम् सॆल्ल मुऩ् वन्दोम्। नीयुम् सॊऩ्ऩबडि सॆय्वदाल् इऩि नण्णिऩम् नारायणऩै यॆऩ्ऱे सॊल्लला मॆऩ्ऱबडि।  
 केट्टाये, नाऩ् सॊऩ्ऩदु कादिल् विऴुन्ददा। अल्लदु नाऩ् सॊऩ्ऩदैक् केट्टु इसैन्दाये ऎऩप्पॊरुळाम्। मडम्। सॊऩ्ऩदऱ्कु माऱाग नडक्कामैक्कु आम् कुणम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति माल-महा प्रप दल्लिरुव, पिप्पु-जन्मपरस्परॆयन्नु, अप्पा-भेदिसुवुदक्कागि, वाल्वार्ला तिरुवाट्टा स्वामिय, अडिवण-पादगळल्लि नमस्करिसि, केशर्व ऎम् पॆरुमान्य-केशियॆम्ब असुरनन्नु कॊन्द आ नम्म स्वामियन्नु कुरितु, पलपाट्टु आय- अनेक गीतगळन्नु, पाडि-जाडि, पविनैकळ- अनादि कर्मगळन्नु, सख अत्तु-समूलवागि नाशपडिसि, नाटालोडु संसारिगळाद लौकिकरॊडनॆ, इयल्‌वु - स्नेहवन्नु, ऒट्टु- बिट्टु, नारण - श्रीमन्नारायणनन्नु, नण्णिनम्-नावु आश्रयिसिदॆवु. मडनॆ चपलवाद मनस्से !, केट्टाये - (नीनु) ई उपकार क्रमवन्नु केळिदॆयष्टॆ ।
+
+ता॥ महा प्रपञ्चदल्लिरुव जन्मपरम्परॆयन्नु छेदिसुवुदक्कागि तिरुनाट्टाय स्वामिय पादगळल्लि नमस्करिसि, केशवनॆम्ब नम्म स्वामि यन्नु कुरितु अनेक गीतॆगळन्नु हाडि, अनादि कर्मगळन्नु समूल वागि नाशपडिसि, संसारिगळाद लौकिकरॊडनॆ सहवासवन्नु बिट्टु श्रीमन्नारायणनन्नु नावु आश्रयिसिदॆवु. ऎलै चपलवाद मनस्से ! ई उपकार क्रमवन्नु नीनु केळिदॆयष्टॆ !
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+This song is but a continuation of the Āḻvār’s dialogue with his mind, Questioned by the mind as to why the Āḻvār gloated over the grace of the Lord, as if it was something extra-ordinary, instead of looking upon it merely as the Lord’s response, rather belated, to the request made by him, right from the opening song of his very first hymnal, namely, Tiruviruttam, the Āḻvār disabuses it of its wrong notions, Well, the Āḻvār had merely prayed for deliverance from this foul body, purged of all his grossness, while what actually materialised, due to the influx of the Lord’s extraordinary grace, is, as listed in this song, namely, eradication of his age-long sins, lauding the Lord through a spate of songs, comprised in his four hymnals, severance of contacts with the worldlings and attainment of Lord Śrīman Nārāyaṇa. The Āḻvār would want his mind to take due note of all these and acknowledge the immensity of the Lord’s bounty. By exhibiting the enthralling charm of His locks of hair, the Lord attracted the Āḻvār and the latter poured out his heart unto Him through many a scintillating song. Was it not the Lord’s unique grace which made the Āḻvār laud Him, instead of falling in line with his fellow-beings, in this land, rampant with rant and adulation, glorifying the frail humans, with all their dirt and devilry? The sycophants themselves are fully aware of the unworthiness of the men they adore and yet they indulge in such unpardonable white lies, all for the sake of petty gains and eking out their livelihood. And what more? To the list of favours conferred on the Āḻvār has also been added his complete severance from the men around, steeped miserably in the erroneous notions of ‘I-ness’ and ‘My-ness’. And then, the finale comes, namely, the attainment of the Eternal Friend and Relation, the Supreme Lord—Śrīman Nārāyaṇa, to the rigid and total exclusion of those parasites, the artificial, earthly relations.
 </details>
 </details>

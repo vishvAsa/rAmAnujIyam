@@ -34,6 +34,25 @@ they will not become the devotees of any god except Kaṇṇan.
 
 वरो? ई पद्यदल्लि मार्कण्डेयन कथॆयन्नू, अवनन्नु अनुग्रहिसिद श्रीमन्नारयणन महिमॆ यन्नू आऴ्वाररु कॊण्डाडुत्तारॆ. मार्कण्डेयऋषि तन्दॆ, तायियरिगॆ मुद्दिन मगनागिद्दवनु. अवनिगॆ अकालमरण ऎन्दु हेळलागित्तु. अवनु महारुद्रदेवनन्नु परिहारक्कागि आश्रयिसिद. ई समयदल्लि मार्कण्डेयनु दुम्बिगळु जेनिगागि मुत्तुव हूगळिन्दमाडिद मालॆयन्नु धरिसिद्द नन्तॆ. रुद्रदेवनू जटामकुटधारि, अन्दरॆ जटॆयेअवनिगॆ किरीट. अदे शोभॆ. मार्कण्डेय नु दीर्घायुष्यवन्नु नीडुवन्तॆ रुद्रदेवनन्नु प्रार्थिसिद. आग रुद्रदेव हेळिदनन्तॆ. “नाने श्रीमन्नारायणनन्नु शरणुहॊन्दिदवनु. नीनू अवनन्ने आश्रयिसु.” ऎन्दु हेळि अवनन्नु करॆदु कॊण्डु श्रीमन्नारायणन बळिगॆ होदनन्तॆ.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+कण्डुम् तेन्दुम् कत्तार्  
+सप्तमशतकम् ।  
+मार्कण्डेयमसौ जटामकुटभृगुद्रस्स्वयं पालया-  
+१६९  
+म्येवेत्युक्तिवरप्रदश्च सहसा तेनागतश्चाच्युतम् । सम्प्रार्थ्याभज दिष्टसिद्धिमिति सञ्चिन्त्यापि दृष्ट्वा च ये ज्ञातारः किममी भवन्ति विबुधाः कृष्णं विनाऽन्यं श्रिताः ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Ican, with matted locks pronounced, led the little lad,  
+Mārkaṇṭēyaṉ, with lovely garland bedecked, unto the Lord,  
+Who blessed the youngster with long life and unto His fold  
+Admitted him; having heard all these by the great sages told,  
+Will those that ponder over the Lord’s grace galore  
+Adore any but Kaṇṇaṉ, with their vision clear?
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३५०३ - ०७</summary>
@@ -64,7 +83,7 @@ they will not become the devotees of any god except Kaṇṇan.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
 
@@ -82,6 +101,7 @@ they will not become the devotees of any god except Kaṇṇan.
 [^5_7_3]: अपेक्षितं सम्पादयितुमशक्यम् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
 
@@ -89,7 +109,6 @@ they will not become the devotees of any god except Kaṇṇan.
 
 + भ्रमरों के द्वारा रसपान की जा रही पुष्पमाला से युक्त बालक मार्कण्डेय की दीर्घायु के लिये माला सदृश लम्बी जटा वाले शंकर जी द्वारा साथ ले जाकर प्रार्थना करने पर, उसी समय उन्हें स्वीकार करके नित्य किंकर बनाने का वृत्तान्त ( पुराणों से ) जानकर, तथा देवतान्तरों से वैलक्ष्यण्य को ( भगवान् में) देखकर, फिर विशद् रूप से जानकर, पश्चात् गुरुमुख से शास्त्र का अभ्यास करने घाले विज्ञजन, श्रीकृष्ण को छोड़कर अन्य किसी के क्या सेवक बनेंगे ? ॥ ७ ॥
 
-</details>
 </details>
 </details>
 
@@ -137,5 +156,19 @@ they will not become the devotees of any god except Kaṇṇan.
 ==९/१०/२२  
 १०/१०/२२
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+ता॥ मार्कयनन्नु रक्षिसुत्तेनॆन्दु हेळि प्रतिज्ञॆ माडि, अवनॊडनॆ बन्द जटामकुटधरनाद रुद्रनु तन्नन्नु स्तोत्रमाडलु, 
+पञ्चम दशक. 
+187 
+भगवन्ननु अवनन्नु तन्नॊडनॆ सेरिसिकॊण्डु रक्षिसिद प्रकारवन्नु केळि तिळिदु परिशीलिसिद प्राज्ञरु आ श्रीकृष्णनन्नु बिट्टु, इन्नु यारि गादरू दासरागुवरो ? 
+مع
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+In the preceding song, Indra and other Devas who sought refuge in the Lord, were blessed by Him. But that is nothing when compared with His shedding grace on Mārkaṇṭēya, a votary of Śiva. Here then is yet another poof of the Lord’s infinite grace. As regards Mārkaṇṭēyā’s episode and the relative role of Śiva and Mahāviṣṇu in redeeming that great initial votary of Śiva, see the elaborate notes under IV-10-8.
 </details>
 </details>

@@ -4,6 +4,14 @@ title = "+०९ इवैयु मवैयुमुवैयुम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+पर्यन्ते ऽत्के+++(=अङ्गे)+++ च दृष्टं, स्वविरह-विधुरं, डिम्भवत् पार्श्वलीनं,  
+चित्ते कॢप्त-प्रवेशं, भुज-शिखर-गतं, तालु-सिंहासनस्थम् ।  
+चक्षुर्-मध्ये निविष्टं, स्थितम् अलिक+++(=भाल)+++-तटे, मस्तके तस्थिवांसं,  
+प्रत्याहारोक्त-रीत्या विभुम् **अनुबुभुजे** सात्म्य-भोग-प्रदानात् ॥ (1-9) 20 +++(5)+++
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 आत्मार्जवानुभव-कौतुकिनो ऽस्य शौरिर्  
@@ -29,7 +37,7 @@ title = "+०९ इवैयु मवैयुमुवैयुम्"
 **ईडु** – कीऴिल् तिरुवाय्मॊऴियिले अवऩुडैय आर्जवगुणानुसन्धानम् पण्णिऩार्; इप्पडि अनुसन्धित्तार् विषयत्तिल् सर्वेश्वरऩ् इरुक्कुम्बडियै अरुळिच्चॆय्गिऱार् इदिल्। सर्वे­श्वरऩाय्, श्रियःपदियाय्, परमरसिगऩायिरुक्किऱवऩ्, आऴ्वार्भक्तियिले तुवक्कुण्डु इवरोडे एकरसऩायिरुन्दाऩ्; आऴ्वारागिऱार् – कीऴिल् आर्जवगुणानुसन्धानत्ताले अवऩ्बक्कलिले पॆरियविडायैयुडैयराऩार्; “इदु नमक्कु नल्ल वाय्प्पा यिरुन्ददु” ऎऩ्ऱु पार्त्तु, अर्जुऩऩ् विभूतिश्रवणत्ताले “विभूतिमाऩाऩवऩैक् काणवेणुम्” ऎऩ्ऱु अपेक्षिक्क, अदुक्कु उऱुब्भाग “दिव्यम् ददामि ते सक्षुः” ऎऩ्गिऱबडिये दिव्यचक्षुस्सैक् कॊडुत्तु वैश्वरूप्यत्तैक् काट्टिऩाऱ्पोले, इवर्क्कुम् तऩ्ऩै अनुभविक्कैक्कीटाऩ विडायैप् पिऱप्पित्तुत् तऩ्ऩै अनुभविप्पिक्किऱाऩ्, नित्यविभूतियिलुळ्ळारोटु परिमाऱुमाबोले परिमाऱक् कोलि; अदावदु – पिराट्टिमारोडु परिमाऱुवदु महिषिगळाऩ मुऱैयाले; तिरुवडियोडु परिमाऱुवदु वाहनमाऩ मुऱैयाले; तिरुवनन्दाऴ्वाऩोडु परिमाऱुवदु पडुक्कैयाऩ मुऱैयाले; इप्पडि अवर्गळोडु ओरो मुऱैयाले परिमाऱुम् परिमाऱ्ऱमॆल्लाम् इवरॊरुवरोडु परिमाऱुगिऱाऩाय्, अदुदऩ्ऩै, कुळप्पडियिले कडलै मडुत्ताऱ्पोलेयऩ्ऱिक्के, पॊऱुक्कप् पॊऱुक्कप् परिमाऱ, इवरुम् अवऩै सर्वेन्द्रियत्तालुम् सर्वगात्रत्तालुम् यथामनोरथम् अनुभवित्तु, अव्वनुभवजनितप्रीतियाले अवऩैप् पेसि अनुभविक्किऱार्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ९</summary>
 
@@ -40,11 +48,11 @@ title = "+०९ इवैयु मवैयुमुवैयुम्"
 
 [[P182]]
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ९</summary>
 
 श्रीशठकोप सूरि ने पूर्व दशक में भगवान् के आर्जव गुण का अनुसन्धान किया । इस प्रकार अनुसन्धान करने वाले भक्तों के प्रति भगवान् का भाव, कैसा रहता है; यह इस दशक से वर्णन कर रहे हैं । जिस प्रकार अर्जुन द्वारा, भगवद् विभूति का श्रवण कर 'अब मैं विभूतिमान् आपका दर्शन करना चाहता हूँ' ऐसी प्रार्थना करने पर, भगवान् ने उन्हें दिव्य चक्षु प्रदान कर श्रीविश्वरूप का दर्शन कराया; उसी प्रकार वे श्रीसूरि के लिये भी प्रथम उत्कट अनुराग उत्पन्न कर, पश्चात् अपना अनुभव कराते हैं । शिशु को आहार देने की इच्छा वाली मां, जिस प्रकार आरम्भ में उसे थोड़ा-थोड़ा आहार देकर पाचन शक्ति के अनुसार क्रमशः बढ़ाते हुए अन्त में पूर्ण आहार देती हैं; उसी प्रकार भगवान् भी अनन्त गरुड़ादि नित्यमुक्तों को दिया जाने वाला अनुभव, श्रीसूरि के लिये एक साथ देने की इच्छा रखते हुए भी उनके पचाने की शक्ति को देखते हुए क्रमशः प्रदान करते हैं । श्रीप्रभु, सर्वप्रथम आल्वार के सामने प्रगट हुए, समीप आये, पास बैठ गये, गोद पर चढ़ गये, तथा ऊपर-२ चढ़ते हुए क्रमशः वक्ष, कन्धा, जिह्वा, नेत्र, ललाट को पार करते हुए अन्त में सिर पर विराजमान हो गये । श्रीसूरि भी समस्त इन्द्रिय तथा शरीर के प्रत्येक अवयवों से श्रीप्रभु का परिपूर्ण अनुभव कर, तज्जन्य प्रीति से उसका गान करते हैं ।
-</details>
 </details>
 
 <details><summary>Rangaswami - ईडु (en - प्रवेशम्)</summary>
@@ -88,5 +96,12 @@ In the above said context, the Lord’s treatment with others shall be pointed o
 
 [^1_9_7]: The Commentator, by thinking of the Āḻvār’s words, eṉ neñciṉ [[ūḷāṉē|uḷḷāṉē]] ‘My Lord has now raised to my heart’ (TVM 1.9:5), eṉ kaṇṇiṉ uḷāṉē ‘the Lord is in my eyes’ (1.9:8), etc., commented as, ‘all the indriyas’. He, by minding eṉ okkalaiyāṉē ‘He has raised to my lap now’ (1.9:4), eṉ neṟṟiyuḷāṉē ‘He (the Lord) is in my forehead’ (TVM 1.9:9), etc., comments as, ‘all the indriyas and parts of the śarīra’.
 </details>
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+If the Lord’s flow of grace unto the hitherto starved Soul were to be full and flooding, all of a sudden, the Subject cannot stand it and will just get swept off his feet. It is a matter of common knowledge how babes are fed through a graded course, beginning with breast milk, a little gruel some time later, and then, small bits of rice and so on. If, out of misplaced love, a parent fed the young one straightaway on adult scale-rice, curry and all that—the result would be disastrous. As in the case of food, in the matter of imparting education also, one goes step by step. Little wonder then, the omniscient Lord regulates the influx of His grace in such a manner that the recipient is able to stomach it all right.
+
+As is oft repeated in these pages, the Lord’s grace is the sole means for attaining Him and yet, against the above background, the Āḻvār was not straightaway conferred the final bliss right at the beginning when he prayed to the Lord (opening song of Tiruviruttam) for the termination of existence in his foul body. The Āḻvār had to pass through a course of shock treatment, experiencing alternately the bliss of Divine presence and union and the cruel pangs of separation, whetting his appetite and enriching his Divine love and wisdom all the time. Before wearing a heavy ornament in the ear which is pretty delicate, one has to gradually prepare the ground by enlarging the ear-hole by stages, first inserting a small piece of string, then a thin metallic ring or chip and so on. Again, one who has been on a month’s fast, either due to sickness or as a matter of penance, has to restart taking food only by stages, rice ground into a paste being smeared on the body, oral administration of gruel of low consistency, so on and so forth. The Lord, according to the Āḻvār’s own admission in this decad as well as 1V-5-5, unfolds unto the Āḻvār His glorious traits and deeds by stages, consistent with his capacity for in-take. (See aphorism 115 of Ācārya Hṛdayam). It would indeed be too much for the Āḻvār to bear if he were conferred, all at once, bliss enjoyed by the Eternal Angels in the Lord’s close proximity in Heaven. No doubt, the Lord covets the Āḻvār’s body, being the last of the series of bodies donned by him, in which the Lord has now been able to reclaim him. And yet He would not straightaway jump into the crown of his head, much as He would like to. If He did so, it would doubtless bring about the sudden collapse of the Āḻvār, like unto the pauper from birth, who suddenly comes by a sizable treasure, succumbing to the shock. He would first get near the Āḻvār, stand close to him, get into his hip, thence move upwards, to the region of his heart from there, step on to the shoulder, enter his tongue, peep through his eyes, pause for a while on the forehead and then reach the head, His ultimate destination. It is this trait of a well-regulated flow of the Lord’s grace that the Āḻvār admires and brings out in this decad.
 </details>
 </details>

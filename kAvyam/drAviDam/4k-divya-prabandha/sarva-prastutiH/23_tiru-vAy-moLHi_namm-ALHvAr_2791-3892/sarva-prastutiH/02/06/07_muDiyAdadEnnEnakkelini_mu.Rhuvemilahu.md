@@ -33,6 +33,22 @@ and I will not go to cruel hell in all my seven births:
 
 ननगॆ साध्यविल्लद्दु एनिदॆ? इन्नु नानु बेडुवुदादरू एनिदॆ? एळु लोकगळन्नू पूर्तियागि उण्डवनु आशॆपट्टु बन्दु दासनाद नन्न \(पादसेवकनाद नन्न\) अन्तरङ्गवन्नु प्रवेशिसिद्दानॆ. \(अल्लिन्द\) इन्नु मेलॆ अगलुववनू अल्ल. तुम्बिरुव पापगळन्नू, दुःखसङ्कटगळन्नू ऎल्लवन्नू नम्मवरु हिन्दिन मत्तु मुन्दिन एळेळु जन्मगळन्नू, कॊनॆगाणदन्थ कडुक्रूरवाद नरकदल्लि सेरुवुदन्नु ऎन्दॆन्दिगू तप्पिसिकॊण्डरल्ल\!
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+सहस्रगाथारत्नावली |  
+सर्वेषां जगतां च भक्षणकरस्सम्यक् प्रविष्टो मयि श्रीशो नैव हि मां त्यजे त्पुनरसौ ! महान्धवाश्वाखिलाः । तेऽमी सप्त च पूरुषाः कुलभवाः प्रध्वस्तपापास्स्वयं हत्वा नारकदुर्गतिं प्रमुदिताः ! किंवाऽस्त्यसाध्यं मम ? በ
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+What is there, this vassal cannot henceforth attain?  
+The Lord, who gulped down all the worlds seven,  
+Entered my mind with great relish, never again  
+To part from me; those unto me connected for generations,  
+Seven above and seven below, will from their sins dense  
+Be freed, and never again shall they enter the cruel abyss, bottomless.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_२९६२ - ०७</summary>
@@ -105,7 +121,7 @@ and I will not go to cruel hell in all my seven births:
 (विडियावॆन्नरगत्तु) ऒरुनाळ् वरैयिले कर्मक्षयम् पिऱन्दवाऱे विडियुमदिऱे यमऩ्दण्डल्। इदु विडियावॆन्नरगमिऱे। “नरगम्” ऎऩ्ऱु बुद्ति पिऱक्कुम् अदिल्; तण्मै तोऱ्ऱाद नरगम् इदु। (ऎऩ्ऱुम् सेर्दल् माऱिऩरे) ऎऩ्ऱुम् किट्टक्कडवदाऩ तण्मै तविर्न्दार्गळ्। नाऩुम् प्रार्द्दिक्क वेण्डिऱ्ऱिल्लै, अवऩुम् निऩैप्पिड वेण्डिऱ्ऱिल्लै। ऎत्ताले यॆऩ्ऩिल्; ऎऩ्बक्कल् अवऩ्बण्णिऩ पक्षबादराजगुलत्ताले माऱिक्कॊण्डुनिऩ्ऱार्गळ्; मुडियाददॆऩ् ऎऩक्केल् इऩि? ऎऩ्ऱु अन्वयम्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
 
@@ -126,6 +142,7 @@ and I will not go to cruel hell in all my seven births:
 [^6_7_3]: यथा स्वस्य राज-सम्बन्ध-भ्रमं जनयित्वा कश्चन केनचिद् विरोधं शमयति तद्वद् इत्य् अर्थः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
 
@@ -133,7 +150,6 @@ and I will not go to cruel hell in all my seven births:
 
 + प्रलय दशा में, सातों लोकों को अपने उदर में सुरक्षित रखने वाले भगवान् आकर, दास के हृदय में सादर प्रविष्ट हो गये, तथा आगे भी इसे नहीं छोड़ेंगे। मेरे पीछे और आगे की सात-सात पीढ़ी के सभी लोग, लता की भाँति व्याप्त अपने समस्त पापों को दूर कर, अन्त रहित घोर नरक प्रवेश को छोड़ चुके हैं; फिर मेरे लिये इससे आगे अशक्य क्या है ? ॥ ७ ॥
 
-</details>
 </details>
 </details>
 
@@ -178,5 +194,27 @@ and I will not go to cruel hell in all my seven births:
 एल्-असै। ऎऩक्केल् - ऎऩक्कोवॆऩ्ऱाल्, ऎऩक्कागिल् ऎऩ्ऱवाऱुम् उरैप्पर्। कीऴ्मेल्। आऴ्वारुक्कु मेले सन्ददि उण्डो ऎऩ्ऩ वेण्डा। उण्डागिल् अवऩ् काक्क सित्तमॆऩ्बदे करुदिऩदाम्। पिऱर् विषयत्तिल् इदु कूडुम्। मेल् सन्ददि यॆऩ्ऱदु सिष्य सन्ददियुमाम्। इप्पडिये अवदारमाऩ आऴ्वार् माऱि माऱिप् पल पिऱप्पुडैयवरल्लर्; नम् अऩुसन्दाऩत्तिऱ्काग अव्वाऱु कूऱिऩदॆऩ्ऱदु पदिऩॆण्णायिरप्पडि। अवर् संसारि सेदऩरल्लरॆऩ्बदऱ्कु, कुरुगाबुर माहात्म्य वसऩङ्गळ् अङ्गे उदाहरिक्कप्पट्टुळ्ळऩ। (७)  
 ==
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति मुनिलकुम-पूर्णवाद एळुलोकगळन्नू, उण्णा 
+भक्षिसिदवनु, उकन्नु - आरॆपट्टु, 
+अडिर्ये उ-नन्न हृदयदल्लि, 
+मेलॆ-कॆळगू मेलू, ऎपि 
+वन्नु सुकुना-बन्दु प्रवेशिसिदनु. इनि इन्नु मेलॆ, अकल्वानुम् अर्ल्ल-बिट्टु होगुववनू अल्ल; कि 
+178 
+द्वितीय शतक, 
+
+अप्पुम्-एळुजन्मगळल्लियू, ऎमर् - नम्मवरु (नम्म वंशदवरु), शॆडियार्-वृक्षगळन्तॆ बॆळॆद (पापभरितवाद), नोय् कळ् ऎल्लाम्- सर्वव्याधिगळन्नू, तुरन्नु ओडिसि ऐडिया - अन्यविल्लद वॆम् नर कत्तु अतिसन्नापकरवाद (संसार) नरकदल्लि ऎन्नम् - यावागलू, शेर्दल् सेरोणवन्नु मातिनर् निवारणमाडिकॊण्डरु (दाटिदरु). इनि-इन्नु मेलॆ ऎनल्-ननगू, मुडियाददु साध्यवल्लदॆ इरु वुदु, ऎ-यावुदादरू उण्टो ?
+
+तागि सप्तलोकगळन्नू भक्षिसि नन्न हृदयदल्लि बन्दु प्रवेशिसि दवनु इन्नु मेलॆ बिट्टु होगलारनु. नन्न वंशदवरॆल्ला कॆळगू मेलू एळेळु जन्मगळुळ्ळवरू समस्त दुःखरहितरागि संसारसागर वन्नु दाटिदरु. हीगिरुवल्लि ननगू असाध्यवादुदु यावुदादरू
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The bottomless (endless) abyss or eternal hell, referred to here, is the ‘Saṃsāra’, the stye of worldly life, in which the worldlings are wallowing, caught up in its interminable labyrinth.
+
+\(ii\) In the preceding song, the Āḻvār declared that there was nothing he could not attain. When asked by some persons whether he had got everything, the Āḻvār affirmed that the Lord’s benevolent grace did ṇot stop with him alone but extended to all those connected with him, the preceding and succeeding generations alike—that being the case, what mote would he need?
 </details>
 </details>

@@ -33,6 +33,22 @@ and so I have become your slave and reached your divine feet:
 
 नोडि, केळि, मुट्टि, मूसि, उण्डु, चलिसुव पञ्चेन्द्रियगळु कण्डुकॊण्ड आनन्दवन्नु \(सुखवन्नु\), तिळिवु नाश मिति इल्लद अल्पानन्दवन्नु, सुन्दरवाद कैबळॆगळन्नु धरिसिदवळाद श्रीदेवियू नीनू कूडिये ऎडॆबिडदन्तॆ इरुवुदरल्लि कण्डु बन्द अपरूप सुन्दरवाद नोटवन्नु नोडि नानिल्लदवनादॆ. निन्न पवित्रवाद तिरुवडिगळन्ने पडॆदुकॊण्डॆ. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+पञ्चमशतकम् ।  
+नित्यं चाप्युपकारको ऽस्त्ययमिति द्यावापृथिव्योरमुं  
+शंसन्त्येव हि तत्र दिव्यनगरे भक्तोसमास्सात्त्विकाः । साहस्रैः कृपया वसन्ति सततं श्रीभाग्यवृद्ध्याह्वये दिष्ट्या तं तु भजेम नामशतकैस्तख्योऽद्य नारायणम् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+I beheld you, my Lord, in the glorious company  
+Of Tirumakaḷ, wearing on her wrist bangles lovely  
+And I abjured the pleasures lowly  
+Of the sense-organs five besides the Kaivalya state  
+Of bliss limitless, yet inferior and attained your feet.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३२२० - १०</summary>
@@ -103,7 +119,7 @@ and so I have become your slave and reached your divine feet:
 इऩित्ताऩ् “निऱ्पऩवुम् तिरिवऩवुम् नीये मऱ्ऱॊरुबॊरुळुमिऩ्ऱि” (⁴।९।७) ऎऩ्ऱु वैत्तु ‘कॊडुवुलगङ्गाट्टेल्’ ऎऩ्ऱवोबादि, अवर्गळिरुवरुमे ऎऩ्ऱ विडत्तिल् – अवर्गळबिमानत्तिले अडङ्गिक् किडप्पदॊरु विबूदियुण्डागच् चॊल्लत् तट्टिल्लैयिऱे। अदुदाऩ् इदुवाऩालो? ऎऩ्ऩिल्; असादारण विक्रहत्तोडे, “भवांस्तुसहवैदेह्या” ऎऩ्गिऱबडिये ताऩुम् पिराट्टियुमाग इरुन्दु “क्रियदाम्” ऎऩ्ऱु सॊल्लुगिऱबडिये इळैय पॆरुमाळै अडिमैगॊण्डाऱ् पोले, इवरै अडिमैगॊळ्ळुवदॊरु तेशविशेषत्तिले यायिरुक्कुमिऱे।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
 
@@ -122,6 +138,7 @@ and so I have become your slave and reached your divine feet:
 [^9_10_10]: परमपदे, न तु लीलाविभूतौ; तस्याः सुतरां नित्यं विभूतिविरुद्धस्वरूपत्वात् । [[P175]]
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
 
@@ -130,7 +147,6 @@ and so I have become your slave and reached your divine feet:
 + कंकणयुक्त महालक्ष्मी और आप युगल दम्पती के अभिमान का विषयभूत त्रिपाद्विभूति
 ( वैकुण्ठ ) की अनुरूपता के साक्षात्कार के पश्चात् हे प्रभो ! देखकर, सुनकर छूकर सूंघकर और खाकर, संचार करने वाली चक्षुरादि पांच इन्द्रियों से अनुभूत विषयानन्द, दुर्ज्ञेय तथा ब्रह्मानन्द की अपेक्षा अत्यल्प कैवल्यसुख को भी मैंने त्याग दिया । ॥ १० ॥
 
-</details>
 </details>
 </details>
 
@@ -170,5 +186,12 @@ and so I have become your slave and reached your divine feet:
 अडैन्देऩ् - आच्रयित्तेऩ्।  
 तॆरिवरिय। वॆळि इन्दिरियङ्गळालाऩ अऱिवाल् पॆऱप्पडाद इऩ्बम् ऎऩ्ऱदु पॊरुळ्। अदऱ्कु अळविल्लामै ऎङ्ङऩम्। आत्माऩन्दम् परमात्माऩन्दत्तिऱ्कुक् कीऴाय् अळवुळ्ळदायिऱ्ऱे' यॆऩ्ऩिल्, विषय पोगङ्गळुक्कु मेलाऩदु ऎऩ्ऱ मट्टिले नोक्कम्। तॆरिवरिय ऎऩ्बदऱ्कु ऎम्बॆरुमाऩ् विषयमाऩ अऱिवु सिऱिदुम् पॆऱमाट्टाद ऎऩवुम् पॊरुळाम्। इऩि, कीऴे इऩ्बम् विषय सुगम्। आत्मावे इऩ्बमागैयाले मेले इऩ्बमॆऩ्ऱु आत्मावैये सॊल्लिऱ्ऱाम्। अप्पोदु तॆरिवरिय इन्दिरिय ज्ञाऩङ्गळुक्कु विषयमागाद, अळविल्ला। कालवळविल्लाद, सिऱु - अणुवाऩ इऩ्बम् आऩन्दमुमाऩ आत्मावै ऒऴिन्देऩ् वेट्कैक्कु विषयमाक्कुगिऱेऩल्लेऩ् ऎऩ्ऱदाम्। इऩ्बम् ऎऩ्ऱ सॊऱ्कळिरण्डुम् ऒऴिन्देऩ् ऎऩ्बदोडु इयैयुम्। अवऱ्ऱिऩ् ऒऴिवुक्कु तिव्य तम्बदिगळिऩ् निर्वाहत् तिऱमैयैक् काण्बदु कारणमागिऱ पडियाले इडैयिले कण्डु ऎऩ्ऱवरै सेर्क्कप् पॆऱ्ऱदु। 'जुष्टं यदा पश्यति अन्यमीशम् अस्य महिमानम् इति वीतशोकः' ऎऩ्ऱु सदिर् काण्बदैयुम् सॊल्लिऱ्ऱे। ऒऩ्दॊडियाळ्। - सर्वालङ्गारङ्गळुक्कुम् अलङ्गारमाऩ पिराट्टि ऎप्पोदुम् आबरणम् अणिन्द वण्ण मिरुप्पदऩ्ऱो ऎम्बॆरुमाऩ् इसैवदु (रा। अ। ३९) 'वासांसि च महार्हाणि भूषणानि वराणि च । वर्षाण्येतानि सङ्ख्याय वैदेह्याः क्षिप्रमानय ॥' ऎऩ्ऱु सक्करवत्तियुम् वनवासत्तिऱ्कुप् पुऱप्पडुम् पोदु अणिगळै अळिक्क आज्ञै सॆय्दार्। पिराट्टियुम्, 'भूषयामास गात्राणि तैर्विचित्रैः विभूषणैः' ऎऩ्ऱबडि अणिन्दु कॊण्डाळ्। ऎप्पोदुम् ऎम्बॆरुमाऩै विट्टुप् पिरियामैयाले तिरुक्कैयिऩिऩ्ऱु कैच्चरि सरिवदिल्लैयागैयाल् ऒण्दॊडियाळॆऩ्ऱु विसेषित्तु अरुळिऩदाम्। नीयुमे ऎऩ्ऱ एगारम् इरुवरे ऎल्ला कैङ्गर्यत्तिऱ्कुम् इलक्कागिऱव रॆऩ्गैक्काग। कण्ड ऎऩ्ऱदाल् नित्यसूरिगळ् काण्बदु कूऱप्पॆऱ्ऱदु। कण्डु नित्यसूरिगळुक्कु सममाग याऩुम् कण्डेऩ्। 'सर्वं ह पश्यः पश्यति' ऎऩ्ऱदे। अडैन्देऩ्। वासऩै पोऩबिऱगु अडैवदऱ्कुत् तडै यॆऩ्ऩ वुळदॆऩ्ऱबडि। (१०)
 </details>
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) Besides the Lord and Lakṣmī, the Divine Consort, there are millions of ‘Muktas’ (Released Souls) and ‘Nityas’ (Eternal Heroes) in Heaven, in constant attendance on the Divine Couple. Reference to the Lord and the Divine Mother only, in this song, goes to show that all the other denizens of Heaven literally merge in the patronising love of the Divine Couple and do not require to be mentioned separately.
+
+\(ii\) The bangles rest well on the wrists of the Divine Mother, as She is inseparably planted on His winsome chest, unlike the lady-love, separated from her love, who thins down alarmingly and her wrists cannot, therefore, keep the bangles on. Beholding the Lord, in conjunction with the Divine Mother, the Āḻvār naturally pines for uninterrupted bliss of service unto the Couple, eschewing all else on both sides-the sensual pleasures over here and the limitless self-enjoyment (Kaivalya) on the yonder side.
 </details>
 </details>

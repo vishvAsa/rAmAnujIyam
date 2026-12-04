@@ -4,6 +4,14 @@ title = "+०५ इन्नुयिर्च्चेवलुम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+प्राणत्वाद् अद्भुतत्वाद् अपि च सुविधितत्वेन भव्यत्वयोगाद्  
+लक्ष्मीवक्षस्कभावाद् रघुकुलजननान् नीलरत्नाभमूर्त्या ।  
+कृष्णत्वाद् अब्जदृक्त्वात् परमपतितया चेश्वरं संश्रितानाम्  
+ऊचे धीमान् शठारिः स्वगुणगरिमसंस्मारकं सर्वदर्शी ॥ (9-5) 107
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 आलोकनं च तदचाक्षुषम् इत्यथार्तः  
@@ -14,7 +22,7 @@ title = "+०५ इन्नुयिर्च्चेवलुम्"
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००, प्रवेशम्)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ५</summary>
 
@@ -31,6 +39,7 @@ title = "+०५ इन्नुयिर्च्चेवलुम्"
 [^5_0_3]: इदं दशकं श्रीरामानुजाचार्याणां प्रियमिति वररङ्गप्पेरुमाल रैयरवोचत् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ५</summary>
 
@@ -38,5 +47,13 @@ title = "+०५ इन्नुयिर्च्चेवलुम्"
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+The Lord pulled the Āḻvār out of his erstwhile dejection, by reminding him of the great felicity, conferred by Him. This refers to the Āḻvār’s great role in singing these hymns for the delectation of the devout. The Āḻvār also felt gratified that it was indeed a great gift of the loving Lord and this sustained the Āḻvār for the time being, as we saw in the last decad. But then, in the eighth song of that decad, the Āḻvār referred to his having got the vision of Lord Kṛṣṇa, a by-gone Avatāra (Incarnation). This led him on to the desire for external perception of the Lord as well, without being confined to a mere mental vision. It did not, however, materialise, as the Lord was intent upon rousing theĀḻvār’s appetite for Him to still further heights, before He would eventually present Himself physically. Worn out by dejection, due to this seeming desertion by the Lord, the Āḻvār tried to divert his mind by seeking the fellowship of things around, bearing the Lord's likeness. But the very things, chosen for diversion, served only as incentives to remind the Āḻvār, all the more, about the Lord and thus torment him. The Āḻvār’s sad predicament in IV-4 is worth recalling, in this context.
+
+In his present love-smitten mood, the Āḻvār is like unto a female-lover, separated from the Lord after their erstwhile union, trying to sustain herself in the sweet environments of a lovely garden. But there, the warbling koel and the blue peacock remind the forlorn lover of the Lord’s sweet accents and charming complexion and she at once concludes that the Lord has set these creatures on her, just to make her collapse, pining for Him. She, therefore, asks them why they are at such great pains to put an end to her life which she would as well part with, at her own volition. Even so, the Nāyakī manages to pull through, recounting, in this decad, the Lord’s auspicious traits.
+
+Here is an interesting anecdote, revealing how fascinating this decad was for Saint Rāmānuja. Once a misunderstanding arose between him and the temple minstrel-in-chief, Āḻvār Tiruvaraṅkapperumāḷ Araiyar, resulting in the Saint’s discontinuance of his visits to the Temple of Lord Raṅganātha at Śrīraṅgam. The Araiyar, who was anxious to appease Rāmānuja, hit upon a special device whereby the Saint could be brought round and made to visit the temple. News was sent to the Saint that, on a certain day, this particular decad would be featured in the day’s service at the temple. Rāmānuja promptly attended the service and peace between him and the Araiyar was thus restored. So great was the hold, this decad had on the Saint.
 </details>
 </details>

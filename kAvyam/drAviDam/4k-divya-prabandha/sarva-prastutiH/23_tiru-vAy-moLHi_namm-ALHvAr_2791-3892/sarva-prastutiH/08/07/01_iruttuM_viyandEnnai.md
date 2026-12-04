@@ -33,6 +33,20 @@ He is happy to be with me.
 
 वन्तॆ दर्शन नीडुत्तिद्दानॆ.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+शठकोपमुनिः । )  
+विस्मित्य मां स्वचरणाम्बुजयोः करोत्वि - त्यभ्यर्थ्य तं सुचिरमेव किलाह्वयामि । सोऽयं प्रविश्य हृदये मम वामनोऽद्य प्रीत्या चकास्ति ननु सन्ततसाक्षिभूतः ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Vāmaṉaṉ, my Lord, Whose grace I invoked, days on end,  
+To lift me unto His golden feet, has, I find,  
+Been very Keen Himself to get hold of me and now come  
+Right inside me, looking at me, all the time.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३६२९ - ०१</summary>
@@ -65,7 +79,7 @@ He is happy to be with me.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
 
@@ -84,6 +98,7 @@ He is happy to be with me.
 "अयं प्रणयित्वम् अजानन्, विलम्बम् अकरोत्, स्वयम् अभिनिविष्ट इति च विचार्याक्रुश्य किं कार्यम् अकुर्म इत्य् आह भोः !" इति [[तच्छिसि|तच्छिष्ये]] प्रणयित्वे ऽनुसंहिते, अर्थित्वम् आरभ्याधिकं किल भवति; वर्धेमहीत्य् एतद् अधिकं खलु वर्तते । स्नेहवान् — एवं स्नेहवन्तं किल "अयम् एव किं पक्षपातः" (स॰ ८.५.२६) इत्य् उक्तवान् । वामनः - अहम् [[अथितवानिति|अर्थितवान् इति]] किम् अकरवम् । स्वस्य स्वं लब्धुं स्वयम् अर्थी भवति । स्वयं प्रविश्य - [[P300]] मां स्वयं लब्धुम् अर्थी सन्नागत्य प्रविश्य । मम मनोरथं लब्धुम् - "स्वार्थम् एव मां [[स्वीकुवि- दमेवे|स्वीकुर्व् इदम् एव]]" (स॰ २.६.४) इति मदभिप्रायं स्वयम् अङ्गीकृतवान् । वैलक्षण्येनातिष्ठत् - एतस्य लाभेन संजातं वैलक्षण्यं विग्रहे यथा भासेत तथा कृतकृत्यो ऽतिष्ठत् । वीक्षमाणः - [[निवृत्त महाव्याधि|निवृत्त-महाव्याधिं]] पुत्रं मातापितरौ यथा वीक्षमाणौ तिष्ठेताम्, तथा माया-नटे क्लेशेन विमुक्तो ऽयम् इति वीक्षमाणः सन्नतिष्ठत् ॥ १ ॥
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
 
@@ -91,7 +106,6 @@ He is happy to be with me.
 
 + 'मुझे अपने पादारविन्द के नीचे ( मेरे प्रावण्य से ) विस्मित होकर बैठालें' इस प्रकार प्रार्थना कर प्रतिदिन पुकारने वाले मेरे विषय में अतिशय स्नेह रखने वाले वामन प्रभु ( मुझे प्राप्त करने के लिये ) स्वयं यहाँ प्रवेश करके मेरे अभिप्राय को स्वयं स्वीकार कर अर्थात् मेरी भावना जैसी भावना के साथ, मुझे देखते हुए विराजमान हो गये हैं ॥ १ ॥
 
-</details>
 </details>
 </details>
 
@@ -136,5 +150,15 @@ He is happy to be with me.
 वीऱ्ऱिरुन्दाऩ्।-वीऱुबॆऱ्ऱु निलैत्तिरुक्किऱाऩ्।  
 ऎम्बॆरुमाऩ् वामऩवडिवॆडुत्तु "असुरऩैयुम् वसप्पडुत्तिऩवऩ् अवऩदु अडि पॊऩ्ऩडि। अवऩडियाल् अळन्द उलगैत् तेवर्गळ् केट्टुप् पॆऱ आसैप्पट्टदु पोल् उलगॆल्लाम् अवऩडि पणिन्दु वेऱु पलऩै विरुम्बुगिऱार्गळेयल्लदु पॊऩ्ऩडिये पोदुमॆऩ्बारिल्लै, अदऩाल् स महात्मा सुदुर्लब: ऎऩ्ऱु वियन्दु अवसियम् तिरुवडियिल् इरुत्तुवाऩॆऩ्ऱु निच्चयित्ते, ऒरुनाळ् इरण्डु नाळल्ल, ऒरुनाळ् विसेषमाग, मऱु नाळ् कुऱैवाग ऎऩ्बदल्ल, ऎत्तऩैयो नाळ् ऒरे विदमाग अऴैत्तुक् कॊण्डिरुन्देऩ्। अन्द आयासत्तिले इदुवो पॊरुत्तमॆऩ्ऱुम् सॊऩ्ऩेऩ्। इप्पडि सॊऩ्ऩ ऎऩदु करुत्तैक् कण्डु, इदऱ्कु मॆच्चि, नाऩ् ऒरुक्काल् वॆऱुत्तु विलगि विट्टाल् ऎऩ् सॆय्वदॆऩ्ऱु अञ्जिऩाऩाय् वामऩऩ् पोल् ऎऩ्ऩै ऎऩ्ऩिडमे वेण्डिप् पॆऱवाम् पॊरुत्तमुडैयऩाऩ्। नाऩ् सॆय्ददऱ्कुप् पॊरुत्तमागुम् ताऩ् सॆय्वदु ऎऩ्ऱु निऩैत्ताऩ्-इल्लै, परमोदारऩाय् स्वामियायिरुप्पदु ऎऩक्कुप् पॊरुन्दादु, वामऩावदारत्तिऱ् पोले वेण्डिप् पॆऱुवदे ऎऩक्कु पक्तर्गळिडमिरुक्कुम् अऩ्बुक्कुप् पॊरुन्दु मॆऩ्ऱु निऩैप्पाऩाय् ऎऩ् मऩत्तै विडामलिरुक्क वेण्डुमॆऩ्ऱ मुडिवोडु इङ्गे वीऱ्ऱिरुक्किऱाऩ् ऎऩ्ऱबडि।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+ता॥ विस्मयदॊडनॆ नन्नन्नु तन्न रम्यवाद पादगळ कॆळगॆ इरिसुव नॆन्दु नानु प्रार्थिसि, अनेक काल प्रतिदिनवू अवनन्नु करॆदुदरिन्द अवनु प्रावण्यदिन्द वामनरूपियागि बन्दु नन्न मनस्सिनल्लि स्थिरवागि निन्तिरुवन्तॆ पूर्णावलोकनदिन्द बिजय माडि इद्दनु.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+The Āḻvār was beseeching the Lord all along, panting and craving for Him, to come and reign in his heart. This was indeed superfluous for the Lord is even more enamoured of the Āḻvār and He has, all the time, been looking forward to getting hold of the Āḻvār and being firmly lodged in his heart. And now, He has got inside the Āḻvār and He keeps looking at him with doting love, like unto a father who keeps looking at his beloved son, just recovered from a dire disease generally known to be fatal. As a matter of fact, the Āḻvār has survived the deep yearning of his, in VIII-5 (Māyakkūttā) to which he could have as well succumbed. Even as the Lord, as Vāmana, sought out Mahābali and snatched away his possessions, the Lord sought the Āḻvār and took over from him, his deep longing, and with a longing of even greater intensity, He took hold of the Āḻvār and got inside him.
 </details>
 </details>

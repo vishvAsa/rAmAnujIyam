@@ -32,6 +32,21 @@ give me your grace and make me join your beautiful feet.
 
 स्वामिये\!
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+सप्ताद्रि सप्तजल मध्यगतान्तरीपैः  
+क्रान्त्वा त्वमेव जितवान् किल सप्तलोकीम् । श्रीश ! त्वदीय शुभ-सुन्दर पादपद्म दासं दयाकर ! कदा कुरुषे च दास्ये ? ||
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Oh, Tirumāl, wielding the discus, when will You deem me fit  
+To get a lift unto your extremely lovely feet  
+And serve You firm and steadfast, for ever?  
+Merely standing on Your feet tall, you did cover  
+The worlds seven, islands seven, mountains seven and the oceans round about.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३५९२ - ०८</summary>
@@ -62,7 +77,7 @@ give me your grace and make me join your beautiful feet.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
 
@@ -75,6 +90,7 @@ give me your grace and make me join your beautiful feet.
 कदा वा — तव कार्यं कुर्याम किलेत्य् उक्तः ; तच् च कदा वेत्य् आह । माम् — त्वयि स्नेहं विनाऽसद्भूतं माम् । त्वद् इत्य् आदि - तव [[सौन्दर्याधिकालङ्करालङ कृत|सौन्दर्याधिकालङ्कारालङ्कृत]]-चरणयोर् अधस्तात् । ययोर् [[ययोमंङ्गलाशासनमकृत्वा|मङ्गलाशासनम् अकृत्वा]] स्थातुं न शक्यते तयोश् चरणयोः । स्थित्वैव दास्य-करणाय -- "देहि मे ददामि ते" (यजुषि १८८) इत्य् उक्त-प्रकारेण प्रयोजनम् आदाय गमनम् अन्तरा, निरन्तर-कैङ्कर्य-करणाय । त्वं स्वीकर्तुम् - मम शयान-गजारोहणं यथा न स्यात् तथा कैङ्कर्यं कुर्याद् इति हृदयेनाङ्गीकर्तुम् । इच्छसि -- स्थित्वैव कैङ्कर्य-करणाय - इच्छसि । तस्येच्छाया एव फल-व्याप्तिर् अस्ति, स्वस्याभिनिवेशो ऽप्रयोजक इति तिष्ठति । पर्वतैः सप्तभिर् इत्य् आदि — "वण परिसारे स्थितस्ये (स॰ ८१३७) ति" तत्र वर्तमानस्य स्थितेर् मङ्गलाशासने कर्तव्ये सति, अतिमानुष-चेष्टितानि कुर्याच् चेन् मङ्गलाशासनं कुर्वतैव स्थातव्यं न किम् ? सप्तकुल-पर्वतान्, सप्तद्वीपान्, [[तनावृण्वत्सप्तसमुद्रम्|तान् आवृण्वत्-सप्त-समुद्रम्]], तेनावृतां सप्तविधां भूमिं सर्वां स्थित-स्थले स्थित्वा मितवन्तौ दीर्घौ यौ चरणौ तद्वन् ! श्रीसुदर्शन-हस्त-श्रियः पते ! । शङ्ख-चक्रादि-दिव्यायुध-विशिष्टः [[सञश्रियः|सञ् श्रियः]] पतिः सन् काननोच्च-स्थान-मय-भूमिं सर्वाम्, तत्रैव स्थित्वा सुकुमाराभ्यां श्री-चरणाभ्यां [[P250]] मितवतः श्रम-निवृत्तये शिशिरोपचार-करण-लाभः कदेति वार्थः । दुष्करं कर्तुं समर्थस् त्वम्, अहं त्वच्-चरणाव् उपगम्य स्थित्वा कैङ्कर्यं कुर्यां यथा तथेच्छां कृत्वाऽनुगृहाणेति वा ॥ ८ ॥
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
 
@@ -82,7 +98,6 @@ give me your grace and make me join your beautiful feet.
 
 + सात कुलपर्वत और सात द्वीपों को घेरने वाले सात समुद्र से आवृत सात प्रकार की समस्त भूमि (सात लोकों) को एकत्र स्थिर रहकर नापने में समर्थ लम्बे चरणारविन्द वाले, चक्रधारी हे लक्ष्मी- नाथ ! आप अपने दर्शनीय अलङ्कारों से अलंकृत पादारविन्दों की छाया में खड़े रहकर ही कैङ्कर्य ( मङ्गलाशासन ) करने के लिये मुझे कब स्वीकार करना चाहते हैं ? ॥ ८ ॥
 
-</details>
 </details>
 </details>
 
@@ -126,5 +141,17 @@ give me your grace and make me join your beautiful feet.
 निऩैप्पदु ताऩ्-सङ्गल्बिक्कै ऎऩ्बदु? (सङ्गल्प्पम् सॆय्दाल् उडऩे पॆऱलाम्)!  
 अडियार् अल्लल् तविर्त्त असैवु पोक्क आसैप्पट्टेऩ्। इप्पडि ताऩ् नीण्डुदाविय असैवुक्कुप् परिहारमागप् पणिविडै सॆय्य वासैप्पडुगिऱेऩ्। ओरेऴा, इरण्डेऴा, ऎत्तऩैयो एऴ्गळै निऩ्ऱ इडत्तिले निऩ्ऱे तावियरुळुमाऱु तऴैत्तुत् तिरुवडिगळालळन्दाय्। अक्कालत्तिल् आऴियॆऴच्चङ्गुम् विल्लुमॆऴ ऎऩ्ऱबडि ऎल्लाम् तिरुमेऩि यवयवङ्गळुक्कुत् तगुमाऱु वळर्त्तुच् चुमन्दायेयल्लदु अडियेऩिडम् अळित्तुवैत्तायल्लै। अळन्दबोदु तिरुवडिक्केऱ्पट्ट च्रमम् पोग अवऱ्ऱिऱ्कु अऴगु निऱैयुम् पडियुम् अणिगळॆल्लाम् सॆव्वऩे विळङ्गुम्बडियुम्, कळैदीर्न्दु तिरुन्दि तिगऴुम्बडियुम् ऎप्पोदुमे अडियार् विषयत्तिल् तिरुन्दिऩवण्णमिरुक्किऱ तिरुवडिक्कु अरुगिलिरुन्दु उबसारंसॆय्य वासैप्पडुम् ऎऩ्ऩै ऎप्पोदु नी स्वीगरिक्क सङ्गल्प्पिक्कप् पोगिऱायो, तॆरियविल्लै। वरुवार् सॆल्वार् सॊल्ल वेण्डियदॆदऱ्कु? नी सर्वज्ञऩ्; नाऩ् वरुन्दुवदु सॊल्लामले काणप्पडुगिऱदे। सत्यसङ्गल्प्पऩागैयाल् नी निऩैत्ताल् उडऩे पलऩॆऩ्ऱबडि। ऎऩ्ऱे ऎऩ्बदै आट्चॆय्य ऎऩ्बदोडु सेर्प्पदु नऩ्ऱागुम्। कॊण्डरुळ निऩैप्पदु विषयीगरित्तरुळ निऩैप्पदॆऩ्ऱदु आगरम्। कॊण्डु विषयीगरित्तु अरुळ निऩैप्पदु। अऩुक्रहिक्क निऩैप्पदु ऎऩ्ऱुम् इदऱ्कु उरैयाम्। कॊण्डरुळि ऎऩ्ऱ पाडम् इ-पडियिल्। इरण्डु पाडङ्गळुम् उरैयिल्। तिरुवुळ्ळत्तिले स्वीगरित्तुप् पिऱगु आट्चॆय्य सङ्गल्बिप्पदु। कॊण्डरुळ स्वीगरिक्कवेण्डुमॆऩ्ऱु निऩैप्पदु। ईट्टिल् कॊण्डरुळ ऎऩ्ऱे पाडम्। आऴि ऎऩ्ऱ सॊल् ऎदऱ्कॆऩ्ऩिल् पदवुरै पॊऴिप्पुरै काण्ग। तिरु ऎऩ्ऱ सॊल् मूऩ्ऱु पासुरङ्गळिलुम् विडामल् सेर्क्कप्पट्टुळ्ळदु।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र॥ एकुनु - सप्त कुलपर्वतगळन्नू, पार् - सप्त द्वीप गळन्नू, शू कडल्-अवुगळन्नु सुत्ति इरुव समुद्रगळन्नू, ए इलमुम्-(भूमि मॊदलाद) सप्तलोकगळन्नू, मु-सर्ण वागि, निन्ने निन्तस्थलदल्लि निन्ते, ताविय आक्रमिसि अळॆद, नीळ् कूल्- दीर्घप दगळुळ्ळ, आण-चक्रधरनाद, तिरुमाले - श्रीयःपतियाद स्वामिये !, ऎन्नॆ-नन्नन्नु, उव-निन्न, एर् आर्-सौन्दर परिपूर्ण वाद, कोल-आभरण कायुळ्ळ, तिरुन्नु दिव्यवाद (सुन्दरवाद), अडिक्कि - पादगळ कॆळगॆ, नि-स्थिरवागि निन्तु, आळशॆय्य-सेवॆ माडलु, नीकॊण्णूरुळ-नीनु अ०गीकरिसलु, निन्नॊदुर्ता तक्क सङ्कल्प वन्नु माडोणवु, ऎने-ऎन्दिगो ?
+
+ता॥ साद्रि-सप्तद्वीप-सप्त समुद्र - सप्तलोकादिगळन्नॆल्ला आक्रमिसि अळॆदुकॊण्ड चक्रधरनाद श्रीयःपतिये ! नन्नन्नु निन्न सुन्दरवाद आभरणालङ्कृतवाद पादगळ कॆळगॆ निन्तु सेवॆमाडलु अङ्गीकरिसुवुदु ऎन्दिगो ?
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+Seeing that there is none to plead with the Lord on his behalf, the Āḻvār himself now enquires of the Lord what exactly His intentions are in the matter of taking service from him. The Āḻvār sees in front of him the Lord, full of love, ready to concede his wish and yet, the Āḻvār can brook no further delay. He impresses upon the Lord his rapturous love unto His ornamental feet, so very alluring that He cannot bear being apart from Him, any longer. The Āḻvār longs to render selfless service unto the Lord, with single-minded devotion and with no break, remaining by His side always. The Lord, however, keeps silent and this makes the Āḻvār suspect whether the Lord insists on the necessary attainment in him to warrant such an aspiration. Reference to the Lord measuring all the worlds, setting his feet on all and sundries, is, therefore, significant. Did He not set His feet on one and all, high and low, unsolicited, caring least for their attainments? As a matter of fact, the Āḻvār is bound to serve the Lord, out of gratitude for His condescending to come all the way to Tiruvaṇparicāram. It further behoves him to go the whole hog out to serve the Lord and get Him fully relaxed after His arduous spanning of the worlds, setting His tender feet over hill and dale, full of rubbles and brambles. And yet, the initiative for this should come from the Lord and the Āḻvār is eagerly awaiting the day when He would invite him to do His bidding.
 </details>
 </details>

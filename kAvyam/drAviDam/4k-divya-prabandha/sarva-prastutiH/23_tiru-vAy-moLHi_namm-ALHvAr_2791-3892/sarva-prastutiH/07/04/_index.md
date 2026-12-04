@@ -4,6 +4,14 @@ title = "+०४ आळियॆळच्चङ्गुम्विल्लु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+विक्रान्त्या विष्टपानाम् अमृतमथनतश् चोद्धृतेर्भूतधात्र्याः  
+कल्पे लोकादनाच्च क्षितिभरहरणाद् दैत्यराजप्रहारात् ।  
+लङ्कासङ्कोचकत्वाद् असुरभुजवनच्छचेतनाद् लोकसृष्टेर्  
+धृत्या गोवर्धनाद्रेः स्फुटजगदवनप्रक्रियं श्रीशमाह ॥ (7-4) 84
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 आतन्वता हितमथात्मदशानुरूपम्  
@@ -14,7 +22,7 @@ title = "+०४ आळियॆळच्चङ्गुम्विल्लु
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००, प्रवेशम्)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ४</summary>
 
@@ -26,6 +34,7 @@ title = "+०४ आळियॆळच्चङ्गुम्विल्लु
 [^4_0_1]: पुरावृत्तम् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ४</summary>
 
@@ -33,5 +42,11 @@ title = "+०४ आळियॆळच्चङ्गुम्विल्लु
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+Just when the Nāyakī was attempting to go to Tiruppēreyil where the Lord had gone for game-hunting, He returned victorious, like Śrī Rāma back home from exile, after vanquishing Rāvaṇa and his formidable horde of Rākṣasas. It may be recalled that Sītā locked Śrī Rāma in her sweet embrace by way of nursing wounds on His person after His remarkable victory over Kara, Dhūṣaṇa, Triśiras and the fourteen thousand Rākṣasas under them, singlehanded and in an amazingly short space of time. Even so, Parāṅkuśa Nāyakī, exceedingly jubilant over the Lord’s quick return from His victorious hunting expedition, gets locked up in His sweet embrace, by way of relieving His fatigue. In her festive mood, she also goes on recounting the Lord’s wondrous deeds and benefaction, vast and varied, as set out in this decad, exclaiming, “What a marvel!” “what a wonder!” and so on.
+
+(Āṟāyirappaṭi Commentary)
 </details>
 </details>

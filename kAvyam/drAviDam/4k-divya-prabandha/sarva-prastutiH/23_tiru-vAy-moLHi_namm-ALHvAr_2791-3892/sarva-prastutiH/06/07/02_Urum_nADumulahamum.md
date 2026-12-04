@@ -39,6 +39,28 @@ Tell me—I have done bad karma:”
 
 मैनाहक्किगळे, पापिष्ठळाद नन्न मगळु ऊरन्नू, देशवन्नू, लोकवन्नू तन्न \(निन्न\) हागॆ अवन \(भगवन्तन\) दिव्यनामगळन्ने, दिव्यलाञ्छनगळन्ने ऒदरुवुदक्कॆ, स्त्रीसहजवाद मर्यादॆगळन्नॆल्ला तॊरॆदु, कॆसरिन उत्तमवाद गद्दॆगळु, तुम्बिद नीर्नॆलॆगळ तिरुक्कोळूरिगे सेरि होगुत्ताळो हेगो? हेळिरि. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+ऊरुम् नाडुमुलकमुम्  
+सहस्रगाथारत्नावली ।  
+तन्नामानि च तत्स्रजोऽपि च भुवि ग्रामाश्च देशास्स्वयं लोकाश्चाप्यखिला ब्रुवन्त्विति किल स्त्रीत्वं त्यजन्ती निजम् । श्रीकोरिति तत्पुरं मम सुता सस्यादिपूर्ण गता ! किं वाऽऽयाति पुनश्च हन्त । वदत प्रेष्ठाश्च तत्पक्षिणः ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Ye, Pūvai birds, this sinner’s daughter, who makes  
+The whole world, hall and hamlet, prattle like herself the Lord’s names  
+And His insignia, breaking the bounds of modesty, has it seems  
+Reached Tirukkōḷūr, rich and fertile; will you unto me utter  
+If she would at least for your sake come back here?
+
+### Notes
+
+\(i\) The mother enquiries of the little pūvai birds, the playmates of Parāṅkuśa Nāyakī, whether she would come back, at least for their sake. She is so dazed that she is not conscious of the fact that she can’t expect a reply from the speechless birds.
+
+\(ii\) The mother is at a loss to understand why her daughter should at all go elsewhere, in search of the Godly, having herself induced God-consciousness in one and all, in her native place itself, where every one keeps uttering the Lord’s holy names and attributes like her. It is noteworthy that, to saints, the utterance of the holy name of God is so preciously sweet that they imagine, the whole world sings forth like themselves. The world is indeed acceptable to them when they invest it with their own divine sentiments and see God everywhere; otherwise, it becomes detestable, just like the Kingdom of Ayodhya itself, detested by Bharata, when Rāma was not there. Śrī Nampiḷḷai puts it that the mother questions the necessity for the Nāyakī going all the way to Tirukkōḷūr, while she could as well enjoy all that felicity in her native surroundings, the mutual enlightenment and entertainment in the domain of God-love, in the company of kindred souls.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३४१० - ०२</summary>
@@ -75,7 +97,7 @@ Tell me—I have done bad karma:”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
 
@@ -92,6 +114,7 @@ Tell me—I have done bad karma:”
 [^7_2_3_2]: पोषितानां शुक-शारिकादीनाम् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
 
@@ -103,7 +126,6 @@ Tell me—I have done bad karma:”
 समृद्धियुक्त केदारों से परिवेष्टित तिरुक्कोलूरू को ही पहुंचने वाली, मुझ पापिनी की लतासदृश यह
 कुमारी, फिर लौटकर यहाँ आयेगी क्या ? जरा बोलो ॥ २ ॥
 
-</details>
 </details>
 </details>
 
@@ -147,5 +169,12 @@ Tell me—I have done bad karma:”
   
 उलगमुम् ऎऩ्बदे पोदुमायिरुक्क ऊरुम् नाडुम् ऎऩ्ऱदु - मुदलिल् ऊर् पिदऱ्ऱ पिऱगु नाडु पिदऱ्ऱवागि, पिऩ्ऩे उलगत्तिल् परविऱ्ऱॆऩ्गैक्काग। पिदऱ्ऱ। अवळ् पिदऱ्ऱ अन्द त्वऩियिऩ् ऎदिरॊलि ऎङ्गुम् किळर्न्ददॆऩ्ऩलुमाम्। अवळैप् पोले अवऩ् कुणङ्गळिलीडुबट्टु अवैयुम् पिदऱ्ऱवायिऩ ऎऩ्ऩलुमाम्। पिदऱ्ऱ - पिदऱ्ऱियिरुक्कुम्बोदु। वॆळिये पुऱप्पट्टालल्लदु ऎल्लारुम् पिदऱ्ऱवागादॆऩ्ऱु पिदऱ्ऱुम्बडिक्कु इवळ् पुऱप्पट्टाळ् पोलुम् ऎऩ्ऱदुमाम्, पूवैगळिऩ् पिदऱ्ऱलैक् केट्टदऩ् मेल् वन्द सॊऱ्कळ् इवै कऱ्पु वाऩिडऱि - वाऩ् पॆरिय कडक्कत्तगाद। कऱ्पु - वरम्बु। पडि ताण्डा पत्ऩियॆऩ्बर्। कऱ्पुक्कु अडैयाळम् वीट्टै विट्टुच् चॆल्लामै। इवळ् पुऱप्पडुम् पोदु, कल्लुम् पुल्लुम् कालिल् तडुक्किऱाप् पोले अदु इवळैत् तडुत्तेयिरुक्कुम्। अप्पोदु निऱ्कामल् इडऱियुम् सॆऩ्ऱाळाग वेऩ्डुम्। तडैयिरुन्दुम् सॆऩ्ऱोमे ऎऩ्ऱु सगुऩक् कुऱैवाल् मीण्डुम् वरुवळो? इडऱिऩ कुऱैयाले पोय्च् चेरामले इरुन्दुविडुवाळो ऎऩ्ऱदाम्। सेरुम्। तिरुक्कोळूर्क्के सेरुम् कॊडि पोरुङ्गॊल् ऎऩ अन्वयमाम्। सेरुम्। पॊरुन्दिय - तऩक्कु ऒत्त नल्वळत्तुडऩ् सेर्न्द पऴऩवूरॆऩवुमुरैप्पर्। अप्पोदु, पोरुङ्गॊल् ऎऩ्बदऱ्कु 'पोवाळा ऎऩ्बदु पॊरुळ्। कॊडियेऩ् कॊडि कॊडियॆऩ्ऱ सॊल्लुक्कुच् चिऱिदु ऎऩ्ऩिडमुम् सम्बन्दमुण्डु। नाऩ् मिगप् पावि, कॊडियवळ्। अदऩाल् ऎऩ्ऩै अवळ् विट्टाळ्। अवळै नाऩ् अऴैत्तुच् चॆल्वदायिरुन्दाल् विडुवाळो । कॊडि कॊऴुगॊम्बै विट्टिरादॆऩ्ऱु नाऩ् तॆळियविल्लै। पॊऱ्कॊडियाण पॆण् सॊऩ्ऩबडि नडप्पाळ् नाऩ् हिदमाय् इरुन्दालॆऩ्ऱबडि। (२)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति ऊरुम् - (तानु वास माडुव) ग्रामवू ना डुव'- देशवू, उलक मुम-लोकवू, तन्नॆल्-तन्न०तॆये, अवनु डैय-अवन, पेरु – नामधेयगळन्नू, ताळुमे-मालिकॆ गळन्नू (हारगळन्नू), सिद - स्तुतिसुवन्तॆ, र्वा - आकाशदन्तॆ अति विस्तीर्णवाद, कट्टु - स्त्रीत्व मय्यादॆ यन्नु, इडी -अतिक्रमिसि, नलवळम् - विलक्षणवाद समृद्धियॊडनॆ, शेर्-सेरिद, पन-सस्य क्षेत्रगळुळ्ळ, तिरुक्कोळूर - तिरुक्कोळूरिगे, शेरुम्-होगि सेरुववळाद, कॊडिये कॊडि अति कठिनहृदयॆयाद नन्न ई लताङ्गि याद कन्नॆयु, पोरुल्-पुनः बरुवळे ?, पूवैकळे-पूवै यॆम्ब पक्षिगळे!, उरैयार्-(नीवु) हेळिरि, (निमगॆ तिळिदिरबहुदष्टॆ!)
+
+ता॥ तानु वास माडुव ग्रामवू, देशवू, लोकवू - ऎल्लवू तन्नन्तॆये अवन नामधेयगळन्नू मालिकादि चिह्नॆगळन्नू स्तुतिसु वन्तॆ, तन्न प्रीत्व मय्यादॆयन्नु अतिक्रमिसि, समृद्द सस्यक्षेत्रभरित वाद तिरुक्कोळूरिगे होगि सेरुववळाद नन्न ई लताङ्गियाद कनैयु पुनः बरुवळे? अवळिगॆ प्रियवाद पूवैपक्षिगळे ! नीवु हेळिरि, (निमगॆ तिळिदिरबहुदष्टॆ !)
 </details>
 </details>

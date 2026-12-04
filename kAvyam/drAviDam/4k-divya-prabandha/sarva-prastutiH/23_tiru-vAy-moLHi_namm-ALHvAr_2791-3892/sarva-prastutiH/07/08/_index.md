@@ -4,6 +4,14 @@ title = "+०८ माया\\! वामनने\\!"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+भूतैश्चन्द्रार्यमाद्यैः सकलयुगगतैर् वस्तुभिश् चेतनाद्यैः  
+स्वैर्लोकानां नियत्या स्मरणतदितरोत्पादनान् माननाद्यैः ।  
+दुर्ज्ञेयत्वात् स्वभाजां बहुशुभकरणाद् वेदसंवेद्यभावात्  
+श्रीमानाश्चर्यनानाविभव इति ततः श्रीधरः प्रत्यपादि ॥ (7-8) 88
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 सङ्गं निवर्त्य मम संसृतिमण्डले मां  
@@ -14,7 +22,7 @@ title = "+०८ माया\\! वामनने\\!"
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००, प्रवेशम्)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ८</summary>
 
@@ -27,6 +35,7 @@ title = "+०८ माया\\! वामनने\\!"
 इति वदन् यथाऽऽश्वर्यम् अवाप, तथा ऽयम् अपि तस्य विचित्र-जगदाकारताम् अनुसन्धाय विस्मितो भवति ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ८</summary>
 
@@ -36,5 +45,9 @@ title = "+०८ माया\\! वामनने\\!"
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+In the last decad, the Alvar felt tormented by the mental vision of the Lord’s limbs, one after the other, rousing his appetite for God-enjoyment all the more. The Lord would not, however, fulfil the Āḻvār’s aspiration even now and is obviously waiting for the appropriate moment of consummation. The Āḻvār knows the Lord’s mind all right but still he is egged on by the exuberance of his God-love to crave for immediate union. So great was his ardour that non-fulfilment thereof should have normally resulted in his immediate extinction. He was, however, still kept alive, much to his surprise and he enquired of the Lord how exactly He enacted this wonder. “Well,” said the Lord “this is not the only wonder wrought by Me, better behold My kaleidoscopic cosmic wealth”. The Lord thus exhibited unto the Āḻvār many wonders, as against just one on which he sought elucidation. Overawed by the amazing magnitude of the Lord’s wealth and wonders, even as sage Akrūra beheld with dismay the Divine Brothers (Balarāma and Kṛṣṇa) inside the running water of river Yamunā, as well as on the river bank, the Āḻvār voices forth in this decad, his mental reactions to the wonderful phenomena in front of him. It might be recalled that the Lord had displayed unto the Āḻvār His cosmic wealth and splendour earlier also in III-4 and VI-3. In III-4, however, the Āḻvār just didn’t know where to begin and what to say, unable to express himself with any degree of precision; in VI-3, the Lord revealed His extra-ordinary capacity to/achieve the impossible and compose, with perfect ease, the incompatibles, the opposites, within His fold. And now, we see an over-awed Āḻvār attempting to describe the wonderful phenomena before him and seeking clarification from the Lord in respect of the bewildering complexities, baffling intellectual comprehension.
 </details>
 </details>

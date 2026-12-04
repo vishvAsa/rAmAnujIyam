@@ -4,6 +4,14 @@ title = "+०६ उरुगुमाल्नॆञ्जम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+आश्चर्येहान्वितत्वाद् अखिलपतितया चान्तरात्मत्वभूम्ना  
+अशक्ये शक्तत्वभूम्ना जलदतनुतया भव्यताकर्षकत्वात् ।  
+औदार्यादेर्विशिष्टादपि च भवभृतां रक्षणे तीव्रसङ्गाद्  
+विस्मर्तुं नैव शक्यो हरिरिति शठजित् कंसजेतारमाह ॥ (9-6) 108
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 स्वस्यात्मताम् अगणयन् स्वयमर्थयित्वा  
@@ -14,7 +22,7 @@ title = "+०६ उरुगुमाल्नॆञ्जम्"
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००, प्रवेशम्)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ६</summary>
 
@@ -42,6 +50,7 @@ title = "+०६ उरुगुमाल्नॆञ्जम्"
 [^6_0_3_2]: पूर्वाचार्याः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ६</summary>
 
@@ -52,5 +61,19 @@ title = "+०६ उरुगुमाल्नॆञ्जम्"
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+In the tenth song of the last decad, the Āḻvār’s declaration that he had joined his Lord in Heaven and that his physical frame, left behind, would also fall off in a day or two, might make one feel that it marked the end of his stay in this abobe. And yet, the Āḻvār remained inside the hollow of the sacred tamarind tree for quite some time and sang some more of these nectarean hymns. How and what indeed sustained him and kept him on, in this abode? Could it be that the Lord obliged him with His sweet vision and sustained him? No, He did not. It was only the Āḻvār’s vivid, rather, absorbing recollection of the immensity of the Lord’s love during their erstwhile union, experienced by him in VIII-7, that warmed him up. This is how the contemplation, in retrospect, of her uninterrupted and exclusive enjoyment of Lord Rāma’s sweet company and auspicious traits for twelve long years in the Palace at Ayodhyā, helped to sustain Sita, during her captivity in Laṅkā. Actually, it is the Supreme Lord, Who, as the Internal Controller, induced this kind of reminiscence and the resultant effervescence of love in the Āḻvār and got, out of him, the further songs of this illuminating hymnal.
+
+The illustrious Nampiḷḷai would explain the prolongation of the Āḻvār’s stay in this abode even at this crucial stage, as follows:
+
+\(i\) The Āḻvār having resolved, as it were, to sustain himself by singing a thousand hymns, as seen from the end-song of each decad, right from the beginning, the Lord is also keen that the Āḻvār keeps it up and helps him indirectly, by not snatching him away earlier;
+
+\(ii\) The Lord’s own eagerness to listen to these thousand songs, in their entirety; and
+
+\(iii\) It is the great good fortune of the ‘Samsārīs’, caught up in the vortex of worldly life, that the Āḻvār stays on and continues to feed them with these nectarean hymns.
+
+It is evident that the Lord, enshrined in the pilgrim centre, called Tirukkāṭkarai (in Kerala), kindled in the Āḻvār this kind of reminiscence and made him revert to the mental state, as in VIII-7, seeing that this decad lauds the glory and greatness of that Deity.
 </details>
 </details>

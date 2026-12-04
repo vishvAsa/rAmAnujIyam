@@ -8,6 +8,14 @@ title = "+०२ श्रीः श्रीयै"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+**स्रष्टा क्रान्ता** च लोकान्, **हृत**-धरणि-भरो, ऽनन्य-भोग्याङ्घ्रि-युग्मश्  
+चित्तोद्यन्-नील-रूपः निरवधि-रस-द--स्वाङ्घ्रिर् अध्यक्ष-मूर्तिः ।  
+नित्योपास्य-स्व-पादः निखिल-वसुमती-गोपन-स्वाङ्घ्रि-वृत्तिर्  
+**मुष्णन्** मूर्ति-**प्रतीत्या** यम-पर-वशतां, **प्रैक्षि** लोकैक-नाथः ॥ (3-2) 35
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 सङ्कोचित-स्व-करणः स हरिं यथेष्टम्  
@@ -25,7 +33,7 @@ title = "+०२ श्रीः श्रीयै"
 तॆऱ्कुत्तिरुमलैयिले निऱ्किऱनिलैयै अनुबविक्कक् कोलिप् पॆऱादे नोवुबट्ट इवरै, वडक्कुत्तिरुमलैयिल् निऱ्किऱनिलैयैक् काट्टि समादानम्बण्णिऩबडि ऎऩ्ऩॆऩ्ऩिल्; मुलैवेण्डियऴुद प्रजैक्कु मुलैयैक्कॊडुत्तुप् परिहरिक्कुमित्तऩैयिऱे। ‘इऩ्ऩमुलैयैत् तरवेणुम्’ ऎऩ्ऱु अऴुदाल् अम्मुलैयैये कॊडुत्तु आऱ्ऱवेण्डावो?, ऎऩ्ऩिल्; वेण्डा; इवर्दाम् वऴिदिगैत्तलमरुगैयाले ‘अदुवे वेणुम्; अदुवऩ्ऱु इदु’ ऎऩ्गिऱ तॆळिविल्लैयायिऱ्ऱु। इऩ्ऩमुन्दाऩ्, ऒरुवस्तुदाऩे ऒरुबोदु तारगमाय्, मऱ्ऱैप्पोदु अदुदाऩे पादगमागक् काणानिऩ्ऱोमिऱे; आमत्तिल् पादगमाऩ सोऱुदाऩे अदुगऴिन्दवाऱे तारगमागा निऩ्ऱदिऱे; ‘इवर्क्कु इऩ्ऩदु इऩ्ऩबोदु तारगमाम्; इऩ्ऩदु इऩ्ऩबोदु पादगमाम्’ ऎऩ्ऱु तॆरियादु; कुणाविष्कारत्ताले तरिप्पित्तुक्कॊण्डु पोरुगिऱ ईश्वरऩुक्कुम् तरित्त इवरुक्कुम् तॆरियुमत्तऩै इदुदाऩ्। आरियर्गळिऴन्द म्लेच्चबूमियिलुळ्ळार्क्कु मुगङ्गॊडुत्तुक् कॊण्डिरुक्किऱ नीर्मैयिऱे अङ्गु; ‘काऩमुम् वाऩरमुम् वेडुम्’ (नाऩ्।तिरु।४७) आऩवऱ्ऱुक्कु मुगङ्गॊडुत्त नीर्मैयुण्डिऱे इङ्गु।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - २</summary>
 
@@ -42,6 +50,7 @@ title = "+०२ श्रीः श्रीयै"
 [^2_0_2]: वनाद्रौ, वेंकटाद्रौ ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - २</summary>
 
@@ -49,5 +58,33 @@ title = "+०२ श्रीः श्रीयै"
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+We have only to imagine the pangs of a person unable to quench his extreme thirst, notwithstanding the availability of plenty of water near at hand, just because his mouth is sealed up (like Tantalus in the Greek legend). We will then be able to appreciate the most unenviable predicament in which the Āḻvār found himself, suffering from the figurative lock-jaw. Here is the Lord in His worshiṛpable form, of insatiable beauty, near at hand, and yet, the Āḻvār is not able to comprehend and enjoy Him as well as He would like to, severely handicapped as he is, by the heavy limitations inherent in his earthly existence, tethered to this material body. No doubt, the Lord, in His unbounded mercy, has dowered on us limbs and sense-organs to impart mobility and put us on a career of gainful activity. Not stopping with this alone, He condescended to present Himself before the Subjects during His Avatāras and mixed with them freely. And yet, all these benefits do not currently fill the Āḻvār’s bill. On the other hand, he is regretting his inability to enjoy the Lord, in His ‘Arcā’ (Iconic manifestation), *in toto*, and give the fullest expression to such enjoyment. God is limitless but the Saint has his limitations although his craving is very great.
+
+The present agony of the Āḻvār is thus due to his inability to limit the limitless, rather, the small range of the powers of his mind and the senses vis-a-vis the enjoyment of the boundless beatific vision of the Lord. It is, however, seen that, towards the end of this decad, the Lord consoles the Āḻvār by telling him that the Celestials, shorn of material contacts, are also on the same footing as the Āḻvār and they too have their limitations. The Āḻvār is, however, beckoned by the Lord to enjoy His iconic form at Tiruvēṅkaṭam, to his heart’s content. Thus consoled, the Āḻvār ends this decad on a happy note.
+
+When Śrī Parāśara Bhaṭṭar discoursed on this song, his younger brother, Śrīrāmappiḷḷai raised the following point.
+
+> “I find that the Āḻvār’s distress is neither due to his longing for
+> the heavenly bliss, right from here, nor due to his craving for the
+> enjoyment of God in His incarnations in by-gone times. His distress
+> seems to have arisen after the Lord was pleased to grant him the
+> enjoyment of His worshippable (Arcā) form as Aḻakar, in ‘Tirumāliruñ
+> Cōlai’, when, in fact, one should have expected him to go on revelling
+> in the enjoyment of the Lord, so sweet and exquisite. It is indeed
+> puzzling in this context how the anguish has, at all, arisen”.
+
+The illustrious Bhaṭṭārya elucidated, as follows:
+
+> “The different manifestations (Para, Vyūha, Vibhava, Antaryāmi and
+> Arcā) of one and the same God cannot affect His Solidarity. God is
+> immense and infinite. When His beatific vision was presented to the
+> Saint through the medium of Aḷakar he could enjoy it only as much as
+> his limited capacity could permit, even as one visualises the vast
+> ocean, only as much as the eye apprehends. Here then is the tussle
+> between the Āḻvār’s limited capacity, on the one hand, and his
+> enormous longing on the other, and the resultant mental agony”.
 </details>
 </details>

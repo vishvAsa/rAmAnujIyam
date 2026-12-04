@@ -41,6 +41,23 @@ who have made her fall in love with you.”
 
 तायि तन्न मगळ स्थितियन्ने नॆनॆदु मत्तॆ हेळतॊडगुत्ताळॆ. “इवळु निन्न सौन्दर्यवन्नु अवरॊडनॆ हिन्दॆ तानूसेरि, सन्तोषवागिद्दन्नू ईग आ स्थिति इल्लवागिरुमदन्नू ननॆदु, मूर्छॆ होगुत्तिद्दाळॆ. ऎच्चरवाद मेलॆ, तनगॆ बेकादुदन्नु पडॆयलु, अन्दरॆ, निन्नन्नु सेरुमदक्कागि कैगळन्नु मुगिदु, (ऎल्ल दिक्कुगळिगू) नमस्करिसुत्तिद्दाळॆ. तन्न दुःखवन्नु सहिसलारदॆ. “इल्ले श्रीरङ्गदल्लि हत्तिरविद्दू नन्नॆडॆगॆ नीनु बरलिल्लवल्ला.” ऎन्दु हेळुत्तिद्दाळॆ. नीने अवळिगॆ नाथनागि द्दु ईग आदळु अनाथॆयन्तॆ तन्न दुःखवन्नु तोरि, अळुत्तिद्दाळॆ. हीगॆ, ऒम्मॆ ऎद्दु मत्तॆ बिद्दु, मत्तॆ मेलॆद्दु तन्न सुन्दर कण्णुगळल्लि नीरु तुम्बिकॊण्डु, ”बरबेकु”. ऎन्दु निन्नन्नु कण्डन्तॆ भ्रमॆ गॊळ्ळुत्तिद्दाळॆ. निन्नल्लिरुव प्रेमदिन्द कष्टपडुववर ऎल्ला लक्षणगळल्ला, अवस्थॆगळल्ला इवळिगू इदॆ. ऒन्दूमिक्किल्ल. आदरॆ, “बदुकिद्दरॆ, ऒम्मॆयादरू, निन्नन्नुकाणबहुदु.” ऎम्ब आसॆयिन्द दृढवागि द्दाळॆ. इवळन्नु नीनु इष्टु कष्ट पडिसबहुदे? “हिन्दॆ प्रह्लादन विषयदल्लि नीनु ऎष्टॊन्दु वात्सल्यमळ्ळवनागिद्दॆ? अवनतन्दॆ हिरण्य कशि पुविन हॊट्टॆयन्नु निन्न उगुरुगळिन्दले सीळिदॆ. ईग इवळ विषयदल्लि आ वात्सल्यवन्नेकॆ तोरु त्तिल्ल? ओ\! अदन्नु नीनु सन्ध्याकालदल्लि माडिदॆ. “ईग अन्तह कालवल्ल.” ऎन्दु हेळुवॆया? “आश्रि तरन्नु रक्षिसलु इन्तहदे वेळॆयॆम्बुदुण्टो? हिन्दॆ इन्द्रादिगळन्नु पॊरॆयलु, क्षीरसमुद्र वन्नु नीने कडॆयलिल्लवे? देवतॆगळू, असुररू आ कडलन्नु तडॆयलु साध्यवागद कैचॆल्लि कुळि ताग, नीने, अल्लवे अवर जॊतॆगूडि कडॆदॆ? अवरिगॆ अमृतवन्नू कॊट्टॆ? ईग नन्न मगळु नीने परिपूर्ण अमृतवॆन्दु निन्न सङ्गबेकॆन्दु आसॆपडुत्तिद्दाळॆ. इवळ विषयदल्लि नीनेकॆ वात्सल्यवन्नु तोरुत्तिल्ल? ऎन्दु तायि केळुत्ताळॆ.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+कोपातं शकटं प्रमद्ये कुमतिं तां पूतनां ध्वंसयन् मध्ये वृक्षयुगस्य यस्स्म विशति क्षिप्त्वा च वत्सासुरम् । कृष्णं तं प्रति मे मनोऽस्ति सततं लज्जाविहीनं ततः किं मय्याग्रहतः फलं त्यजत मां श्रीबेरपुर्या क्षणात् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Oh, Lord, Avuṇaṉ’s body you tore off at twilight,  
+You are the Nectar insatiable that churned the ocean,  
+You have the heart of this lady stolen,  
+With resolve firm to join you and stay at your feet,  
+Dwindles she in contemplation of her erstwhile union;  
+Suddenly rallies round and with joined palms and head bent,  
+She calls out, “Oh, Lord in Tiruvaraṅkam”, and tears from her eyes do rain,  
+“You haven’t come, You haven’t come”, she utters and faints.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३४६८ - ०५</summary>
@@ -68,7 +85,7 @@ who have made her fall in love with you.”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
 
@@ -86,6 +103,7 @@ who have made her fall in love with you.”
 [^2_5_1]: "मुक्तानां लक्षणं ह्येतत् श्वेतद्वीपनिवासिनाम्" इति पूर्वार्धम्; भारते मोक्षधर्मे ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
 
@@ -93,7 +111,6 @@ who have made her fall in love with you.”
 
 + सन्ध्याकाल में हिरण्यकशिपु के शरीर को चीरने वाले हे नरसिंह ! हे तरङ्गयुक्त समुद्र को मथने वाले परिपूर्ण अमृत स्वरूप ! आपकी सन्निधि में पहुँचकर श्रीचरणों के समाश्रयण का ही दृढ़ निश्चय करने वाली अबला को मोहित करने वाले हे नाथ ! यह पुत्री, आपके सौन्दर्यादि, तथा पूर्व संश्लेष का स्मरण करती है, फिर तत्काल दर्शन न मिलने से मूर्च्छित होती है, एकाएक प्रसन्न होती हुई हाथ जोड़ती है, हे श्रीरङ्ग के निवासिन् ! इस प्रकार पुकारती है, फिर स्तुति करने लगती है और तत्काल आँखों से अश्रुधारा बहाती हुई आओ नाथ ! इस प्रकार बोलकर मूर्छित हो जाती है ॥ ५ ॥
 
-</details>
 </details>
 </details>
 
@@ -146,5 +163,27 @@ who have made her fall in love with you.”
   
 पिरमऩ् मुदलाऩ सादारण तेवदैगळिऩ् वरऩळिप्पुक्कुम् विरोदम् - वरादबडि इरवैयुम् पगलैयुम् विट्टुच् चन्दियिले, अन्दन्द योऩियैयुम् विट्टु नरसिङ्गऩाय्त् तोऩ्ऱिऩ नी उऩ्ऩै वेण्डुगिऱ परमैगान्दियाऩ पॆण्णिऩ् कादलुक्कु अरुळ् सॆय्यामलिरुप्पदो? आरमुदाऩ उऩ्ऩैये परुगिप् पेराऩन्दम् पॆऱ वेण्डियिरुक्क अदै विट्टु क्षुत्रमाय् प्राक्रुदमाऩ अमरत्वत्तैप् पॆऱ आसैप्पट्ट तेवर्गळुक्काग अलैगडलैक् कडैय नी पट्ट पाडुगळ् ऎऩ्ऩे! आमैयायुम् मलैमेलॊरु मूर्त्तियायुम् मोहिऩियायुम् पऱ्पल रूबमॆडुत्ताये। ओर् उरुवमॆडुत्तु इत् तैयलिऩ् ऎदिरिल् निऩ्ऱु इवळ् उऩ् सरणम् सार्वदे पलऩाग निऩैत्तिरुप्पदै निऱैवेऱ्ऱलागादो? इवळ् पडुगिऱ पाडुगळ् उऩक्कुत् तॆरियादॆऩवामो? तिरुवरङ्गत्तिऩुळ्ळे इरुन्दालुम्। नी सर्वञ्ञऩ् ताऩे ऎऩ्ऱबडि। (५)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र॥ अन्नोदु - साकालदल्लि, आवर्ण असुरनाद हिरण्य कशिपुविन, उडल्-शरीरवन्नु, इडाने सीळिदवने, आ कडल अलॆगळॊडनॆ कूडिद क्षीरसमुद्रवन्नु कन्न - मथनमाडिद, आरमुदे-अमोघवाद अमृतदन्त भोग्यनादवने, शत्तु बाह्य संश्लेषवन्नु पडॆदु, उळि शरणमेशार्वदु - निन्न चरणगळन्ने सेरोणवॆम्ब आकॆयन्नु, वलित्त बलवागि हिडिदिरुव, तैयलै-ई कनैयन्नु, मैयल् किट् दाने - मोहपडिसि भानॆयागुवन्तॆ माडिदवने !, शिक्कुम् - (इवळु) पूर्व संश्लेष प्रकारवन्नु चॆनिसुवळु, निश्चिक्कु - बुद्धिहीनॆयागि मोहितॆयागुवळु, तेलम् - (हागॆये) बुद्धिवन्तॆय हागॆ (तिळिदवळन्तॆ) आगुवळु. कै कूप्पुम् - (नीनु बन्दिरुवुदागि भ्रमिसि) अञ्जलिमाडुवळु. तिरुवरत्तुळ्ळाय् ऎन्नु-श्रीरण्ण नाल्कने ऎन्नुवळु वश्चिक्कुम्- नमस्करिसुवळु. आ-अल्लिये निन्तु, मध्य-शीघ्रळ वाद (मळॆयन्तॆ धारॆयागिरुव), कण्णी‌मल्‌ कण्णु नीरु सुरियुवन्तॆ, वडाम्- बन्दुबिडु, ऎनॆने - ऎन्दु हेळि हेळि, मय - मोहनं 
+हॊन्दुवळु.
+
+ता॥ सन्याकालदल्लि हिरस्यासुरन शरीरवन्नु सीळिदवने ! क्षीराभिमथनवम्माडिद पूर्णामृतप्रायने! (पूर्णामृत सदृ याद लक्ष्मियन्नु पडॆदवनॆ !) निन्न बाह्य संश्लेषवन्नु अपेक्षिसि निन्न चरणगळन्ने सेरबेकॆन्दु हतं हिडिदिरुव ई कनैयन्नु हीगॆ 
+द्वितीय दशक. 
+145 
+मोहपडिसि इरुत्तीयॆ. इवळु पूर्व संश्लेषवं स्मरिसि मोहितॆ यागुवळु; पुनः तिळिदवळन्तॆ आगुवळु. कैमुगिदु निन्तु श्रीरङ्ग नाथने यॆन्नुवळु, नमस्करिसि निन्तु कण्णु नीरु सुरिसि -बन्दु बिडु” ऎन्दु मॊरॆयिडुत्त मोहन हॊन्दुवळु. (इवळ अवस्थॆय हीगिदॆयॆन्दु भाववु )
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) Turning the searchlight inward, the Nāyakī finds that a soul, badly caught up in the vortex of worldly life, with its terrific involvement in a recurring cycle of birth and death, was attracted by the Lord’s bewitching eyes, had the blissful union with Him for a while, only to be deserted by Him as at present. Contemplating thus, she breaks down and even then, her palms are joined in reverence, a unique feature of hers, under all circumstances.
+
+\(ii\) Despite the Lord having taken up His abode in Tiruvaraṅkam, in His worshippable (Iconic) Form, it is indeed distressing that He hasn’t obliged the Āḻvār with His presence. Did He not assume the Form of Narasinga and keep Himself ready for emergence at the precise moment, where and when His presence would be demanded, all for the sake of the young lad, Prahlāda, son of Avuṇaṉ (Hiraṇya)?
+
+\(iii\) *Stealing the heart of this lady*: It was just because a mere crow inflicted a slight injury son the person of His beloved consort, Śrī Rāma sent ‘Brahmāstra’, a super-missile, in hot pursuit of the little creature, literarally applying heroic remedies for petty maladies. Even so, He took great pains to enthral a petty soul like the Āḻvār’s and the latter gave away her heart unto Him, in sweet contemplation of this great gesture on His part.
+
+\(iv\) The three successive stages of love to God, indicated in this song, are worth noting. These are *Recollection, Trance* and *Rallying—recollection* of all the past ravishments vouchsafed by the benign Lord, trance, fainting in desolation caused by such recollection in the light of the present state of non-enjoyment and *rallying*, that is, the sudden lucidity while in the trance state considered to be very dangerous indeed. The momentary lucidity in a delirious state, is akin to the sudden lighting up of consciousness in a person under the spell of death-coma or the sudden flicker of the dying light. That was the reason why Nañciyar exclaimed, with great fright, when Uyntapiḻlai, cīyar’s disciple, recited this song, “Woe unto her (Saint’s) lucidity! I am undone”.
 </details>
 </details>

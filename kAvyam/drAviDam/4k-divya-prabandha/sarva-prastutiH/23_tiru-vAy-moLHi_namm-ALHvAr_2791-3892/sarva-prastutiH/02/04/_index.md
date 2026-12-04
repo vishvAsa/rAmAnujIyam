@@ -4,6 +4,14 @@ title = "+०४ आडियाडि अहङ्करैत्तु,"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+प्रह्लादार्थे नृसिंहं, क्षपित-विपद्-उषा-वल्लभं क्षिप्त-लङ्कं,  
+क्ष्वेल+++(=कम्प)+++-प्रत्यर्थि-केतुं, श्रम-हर-तुलसी-मालिनं धैर्य-हेतुम् ।  
+त्राणे दत्तावधानं, स्व-रिपु-हति-कृताश्वासनं, दीप्त-हेतिं,  
+सत्-प्रेक्षा-रक्षितारं, व्यसन-निरसनं, व्यक्त-कीर्तिं **जगाद** ॥ (2-4) 26
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 तत्-प्रार्थितानधिगमेन समुत्थितार्तिर्  
@@ -36,7 +44,7 @@ title = "+०४ आडियाडि अहङ्करैत्तु,"
 “कदान्वहम् समेष्यामि भरतेन महात्मना । चत्रुघ्नेन स वीरेण त्वया स रघुनन्दन ॥” श्री भरताऴ्वाऩोडुम् श्री चत्रुघ्नाऴ्वाऩोडुम् कूडप्पॆऱाद किऴिक्कुऱैयाले, कूडनिऱ्किऱ इळैयबॆरुमाळोडुम् कूडिऱ्ऱाय्त् तोऱ्ऱिऱ्ऱिल्लैयिऱे पॆरुमाळुक्कु; “गुहेन सहितो रामः लक्ष्मणेन स सीदया” कूडप्पोऩ इळैयबॆरुमाळोडुम् पिराट्टियोडुम् कूडिऱ्ऱाय्त् तोऱ्ऱिऱ्ऱु श्रीगुहप्पॆरुमाळोटु कूडिऩ पिऩ्बिऱे; इप्पडियिऱे अवऩ्दऩक्कुम् अन्वयव्यदिरेगङ्गळिरुक्कुम्बडि; तदीयसंश्लेषत्तै आसैप्पट्टुप् पॆऱामैयाले वन्द इऴवु, पॆऱ्ऱ भगवत्संश्लेषम् इऴन्दु अडिये पिडित्तु प्रार्थिक्क वेण्डुम्बडियाय् वन्दु विऴुन्ददु। वायुन्दिरैयुगळिल् (²-१) आर्त्ति तीर वन्दु संश्लेषित्त संश्लेषम् मुऱ्ऱुवदऱ्कु मुऩ्ऩे वन्द पिरिवागैयालुम् आऱ्ऱवॊण्णादिऱे।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ४</summary>
 
@@ -56,13 +64,20 @@ title = "+०४ आडियाडि अहङ्करैत्तु,"
 श्री-भरतेन शत्रुघ्नेन च संश्लेषाभाव-रूपाप्रीत्या, सह-स्थितेन श्री-बालस्वामिना सह संश्लेषो ऽपि न भासते खलु स्वामिनः; "गुहेन सहितो रामो लक्ष्मणेन च सीतया (सं॰ रा॰ ३०) ।" स्वेन सहागतेन बाल-स्वामिना स्वामिन्या च सह संश्लेषो भातस् तदा, यदा गुहेन सह संश्लेषो जातः; एवम् एव खलु तस्याप्य् अन्वय-व्यतिरेकौ भवतः; तदीय-संश्लेषाशां कृत्वा तद्-अलाभेन जातेन क्लेशेन, प्रालब्ध-भगवत्-संश्लेषस्य अपि विगमेन प्रथमम् आरभ्य प्रार्थनीयं जातम् । "उच्चलद्-गङ्गाक्रान्ते" दुःखस्य निवृत्तिर् यथा स्यात् तथा कृतस्य संश्लेषस्य परिपाकात् प्रागेवागतो ऽयं विश्लेषो ऽतो न सहन-क्षमः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ४</summary>
 
 पूर्व दशक में श्रीशठकोप सूरि को भगवान् से मिलकर ब्रह्मानन्द का अनुभव हुआ; साथ ही उसकी दसवीं गाथा में आकर परमपद निवासी नित्यसूरियों की गोष्ठी में पहुंचकर 'बोधयन्तः परस्परम्' के अनुसार उस अनुभव की चर्चा करने की उन्हें इच्छा हुई । पर उसका लाभ, तत्काल न होने से वे अत्यन्त दुःखी हो गये और यह दुःख क्रमशः बढ़ते हुए प्रकृत दशक के रूप में प्रकट हुआ । श्रीसूरि का दुःख इतना बढ़ गया कि वे अपने स्वरूप को खोकर एक विरहिणी नायिका की दशा को प्राप्त हो गये, एवं अपनी आन्तरिक वेदना को, अपनी वाणी से व्यक्त करने में असमर्थ होकर माता की वाणी से प्रकट करने लगे । यद्यपि इस विरह दशा का पूर्व में भी दो बार उल्लेख हो चुका है, तथापि उन दोनों से यहाँ की अवस्था सर्वथा भिन्न है । कारण- इस ग्रन्थ के प्रथम शतक के चतुर्थ दशक में आल्वार, भगवान् के पास दूत भेजने में समर्थ थे, तथा द्वितीय शतक के प्रथम दशक में भी, दृष्टिगोचर समस्त पदार्थों को, अपने समान श्रीप्रभु के वियोग में सन्तप्त जानकर, उनके निमित्त भी स्वयं क्लेश उठाने में वे समर्थ हुए; किन्तु इस चौथे दशक में आकर उनका यह विरह-विषाद, समस्त मर्यादाओं को पार कर गया। इस प्रकार भगवद्विरह से सन्तप्त शठकोपनायिका की माताश्री, पुत्री की अवस्था का अनुसन्धान कर भगवान् से निवेदन करती हैं कि प्रभो ! श्रीराम कृष्णादि अवतार लेकर, आर्तजनों की समस्त पीड़ाओं का निवारण करने में समर्थ स्वभाव वाले आप, आपकी प्राप्तिकी अभिलाषा से तड़फती हुई इस पुत्रीको देखकर भी कृपा क्यों नहीं करते | भगवदाश्रित प्रपन्नों का स्वरूप है कि- प्रभु पर पूर्ण विश्वास रखकर उनकी प्रतीक्षा करें; पर माता से पुत्रों की दशा भी देखी नहीं जा रही है । अतः पुत्री को श्रीचरण में समर्पित करती हुई पूछती हैं- भगवन् ! आप इस पुत्री के विषय में क्या विचार कर रहे हैं ? इस तरह श्रीशठकोप नायिका, मां की वाणी से अपनी विरह दशा को प्रकट कर रही हैं। आल्वार ने प्रथम नायकी दशा में श्रीत्रिविक्रम अवतार के अनुभव की अभिलाषा की और उसकी अप्राप्ति से क्लेश हुआ। दूसरी बार अर्चावतार को लक्ष्य कर, मनोरथ पूर्ण न होने पर उन्हें वेदना हुई। किन्तु अब भगवान् के प्राणस्वरूप नित्यमुक्तों के साथ अनुभव की आशा कर, उसके तत्काल अलाभ से उन्हें क्लेश हो रहा है, अतः यहाँ का दुःख पूर्व की अपेक्षा अधिक है ।
 </details>
-
-[[P265]]
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+In the penultimate song of the last decad the Āḻvār expressed his desire to sing profusely the glory of the Lord in a chorus. Looking around, he, however, found the prospect of mustering persons from the rank and file of the worldlings for this purpose pretty bleak. He had, therefore, no option but to shift the venue of his enjoyment to the high Heavens and sing the Lord’s praise in the company of the ‘Nitya Sūrīs’ there. This ardent longing of the Āḻvār was, however, not realised there and then and once again the Āḻvār was thrown into deep dejection assuming the overtones of a frustrated feminine lover in a state of despondency. The Āḻvār had got into such a state on two earlier occasions, namely I-4 and II-1. On the first occasion he sent some birds as his emissaries to the Lord, while, on the second occasion, all things around seemed to suffer, like him, the pangs of separation from the Lord and he, therefore, wept along with those comrades-in-distress. But now his grief is so deep and poignant that all that is said in this decad is put in the mouth of the mother who questions the Lord how He could reduce her love-intoxicated daughter to such a parlous state and asks Him to clarify His intentions as to what exactly He proposes to do about the poor little victim.
+
+No doubt, it is the Āḻvār who sings, and yet, this assumes the form of a mother’s dialogue with the Lord indicating aṅ extremely critical state so far as the Āḻvār is concerned. This is like the swollen river Kāverī or Gangā branching off into rivulets, going by different names but carrying the same water as in Kāvērī or Gangā. The necessity for the mother’s intervention here, in this decad, unlike the two earlier decads referred to above can be understood if we probe into the genesis of each of these three decads. It is a matter of common knowledge that the grief over the loss of a thing varies in direct proportion to the value one attaches to the thing lost. For example, as between the loss of a silver piece and a gold piece, the latter causes a far more grievous feeling of privation. If the same person, later oṇ, lost a necklace set with costly gems and rubies it would be the worst blow. And now let us analyse the cause of the Āḻvār’s grief at the commencement of each of the two earlier decads. In I-3-10 the Āḻvār wanted to adore and embrace the Lord’s pair of feet which spanned the entire Universe during His Avatār as Trivikrama. But he couldn’t get at those feet and, in the grief that ensued, he sent the birds on an errand to the Lord as in I-4. Again, in I-10-9, the Āḻvār devoutly longed for communion with the Lord in His Iconic form in the pilgrim centre,. Tirukkuruṅkuṭi (deep south in Tamiḷ Nādu). Non-materialisation of this ardent desire brought on grief far more intense than on the earlier occasion in view of the relatively greater importance of the thing now lost, namely, communion with the Lord in His Iconic manifestation, a veritable ocean of innumerable excellances vis-a-vis His Incarnate form which is like the river, once in spate, now turned dry or turgid. And now what is the position? In II-3-10 the Āḻvār pined for entry into the gatherings of the devotees and singing profusely the glory of the Lord in their steadfast company. But this did not happen immediately, and naturally, the loss is the worst so far on the analogy of the successive loss of silver,. Gold and gem-studded necklace. So great is the importance attached to the company of the Godly. This accounts for the induction of the mother into the scene.
+
+It might be questioned why this decad complains at the door of the Lord instead of being couched as an appeal to the band of the devotees on the Yonder side, whose company the Āḻvār pines for but could not have. Well, the complaint was always lodged with the King, the aggrieved party rushing to the Palace gate even though the gems and rubies were looted by robbers in the jungle. As a matter of fact it is only the Lord who grants us all felicities including participation in the gatherings of the Godly and hence, the appeal at His door.
 </details>
 </details>

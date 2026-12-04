@@ -37,6 +37,24 @@ when it is upset because you ate mud?
 
 हिन्दॆ प्रारम्भदल्लिये एळु लोकगळन्नू उण्डवने- \(अदन्नु मत्तॆ\) हॊरहाकिदवने; \(मत्तॆ\), मायॆयिन्द ई लोकवन्नु प्रवेशिसि \(अवुगळल्लि प्रवेशिसि\)दवने, अल्पराद मानवर हेयवाद \(तुच्छवाद\) देहद स्थितियन्नु पडॆदु बॆण्णॆयन्नुण्डवने; उण्डाग्गू सह मण्णल्लवे जारि होगुवुदु? मनुष्यरिगॆ उण्टागुव अञ्जिकॆयु स्वल्पवादरू उण्टागदॆ \(अण्टदॆ\) इरुव हागॆ, मण्णु करगि होगुवुदक्कागि, तुप्पद उणिसु\(अदक्कॆ\) औषधियी? आश्चर्यकारिये\! 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+मायाचेष्टित ! पूर्वमेव हि भर्वा भुज लोका  
+निर्मा  
+सप्तापि स्वयमुद्दि रन्नपि पुनर्जातो मनुष्यात्मना । एवं किं नवनीतभुक् पुनरभूः ! पूर्वोक्त मृध्यक्ष णा - चोषं किं द्रवयेस्सि तत्वहाये दिवौषधं किं कृत?॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Wondrous Lord, Once you ate up all the worlds seven  
+And then spat them out, You then came at your volition  
+Into this world, assuming the frail form of a human  
+And ate all the butter (in Gokul) leaving no remnant;  
+Could it be that you thus sought to dissolve the remnants  
+Of mud still sticking inside and keep off indigestion.  
+The fell sickness that befalls humans? (I think it wasn’t that).
+</details>
 </details>
 
 <details><summary>मूलम् - DP_२८४२ - ०८</summary>
@@ -101,7 +119,7 @@ when it is upset because you ate mud?
  इक्ष्वागुवंश्यरिले ऒरुवऩ् यागम् पण्णानिऱ्क, पिबासै वर्धित्त वाऱे मन्द्रबूदमाऩ जलत्तैप् पानम्बण्ण, गर्भमुण्टायिऱ्ऱदु, शुक्लशोणिदरूपत्ताले परिणदमायऩ्ऱिऱे; शक्त्यदिशयत्ताले इप्पडि कूडक्कण्डबिऩ्बु, सर्वशक्तिक्कुक् कूडाददिल्लै ऎऩ्ऱु कॊळ्ळत्तट्टिल्लै यिऱे। मण्णै अमुदुसॆय्ददु – अदिऩ् सत्तैक्काग; वॆण्णै अमुदु सॆय्ददु – उऩ् सत्तैक्काग। (मण्दाऩ् इत्यादि) भूमियैत् तिरुवयिऱ्ऱिले वैत्तु उमिऴ्न्दबोदु शेषित्तदु एदेऩुम् मण्णुण्डागिलुम्, पिऱ्पट्ट मनुष्यर्क्कु अत्यल्बमुम् शेषियादबडि नॆय्यमुदुसॆय्ददु अदुक्कु मरुन्दो? ऒऩ्ऱुम् शेषियादबडि अमुदुसॆय्यिलो मरुन्दावदु? अऩ्ऱिक्के, “पीर्” ऎऩ्ऱु वैवर्ण्यमाय्, मण्णिले सिऱिदु शेषित्ताल् मनुष्यर्क्कु वरक्कडवदाऩ वैवर्ण्यम् सिऱिदुम् वारादबडि नॆय्यूण् मरुन्दो? अऩ्ऱिऱे। “आऩाल् ऎदुक्कागच् चॆय्दोम्?” ऎऩ्ऩिल्, (मायोऩे) आश्रिदस्पर्शमुळ्ळ द्रव्यत्तालल्लतु धारणमिल्लातपटियाऩ आश्रिदव्यामोहत्ताले सॆय्दायित्तऩैयऩ्ऱो।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
 
@@ -116,13 +134,13 @@ when it is upset because you ate mud?
 [[P135]]
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
 
 भावार्थ — श्रीशठकोप सूरि को दूर हटते देखकर भगवान् ने कहा- हे सूरि ! आपका संश्लेष, मेरे गोकुल निवास काल में मक्खन के समान जीवन का धारक है। अतः आप स्वयं को मुझ से दूर कर, मक्खन के भोग से वंचित करने वाले के लिये प्राप्य लोक को प्राप्त करोगे; इस अभिप्राय को प्रस्तुत गाथा से अभिव्यक्त किया जा रहा है ।
 
 + हे आश्चर्यमय गुण-चेष्टा वाले भगवन् ! आपने प्रलयकाल में सातों लोकों को निगलकर पश्चात् सृष्टिकाल में उगलकर उसे बाहर किया । तथा अपनी संकल्पशक्ति से क्षुद्र मनुष्यों के हेय शरीर के समान, विग्रह धारण पूर्वक इस लोक में प्रवेश कर मक्खन का भोग लगाया । यह कैसे हो सकता है कि — उक्त लोकों के उगलते समय थोड़ी मिट्टी रह जाने पर भी साधारण मनुष्यों के सदृश अजीर्ण होने से, उसको मिटाने के लिये औषधि रूप में आपने माखन खाया ॥ ८ ॥
-</details>
 </details>
 
 <details><summary>Rangaswami - ईडु (en)</summary>
@@ -226,5 +244,20 @@ At that time, I thought that, there would be some remnant in my stomach. So, you
 उरैयिऩ्बडि अन्वयमावदु- मायोऩे! मुऩ्ऩमे उलगेऴुम् उण्डाय्। उमिऴ्न्दु सिऱु मऩिसर् उवलैयाक्कै निलै ऎय्दि मायैयाल् पुक्कु वॆण्णॆय् उण्डाय्। (इदु) मण्दाऩ् सोर्न्ददु उण्डेलुम् मऩिसर्क्कु आगुम् पीर् सिऱिदुम् अण्डा वण्णम् मण्गरैय नॆय्यूण् मरुन्दो ऎऩ्ऱदाम्। (वॆण्णॆयुम् नॆय्युम् वेऱिल्लै)। (८)  
 ==
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र! मायोने-आश्चय्य भूतने, मुन्न मे- पूरैकालदल्लिये, उलके-सप्तलोकगळन्नू, उण्डाय्-(नीनु) भक्षिसिदॆ, उम्मिन्नु -(अवुगळन्नु) पुनः उगिदु( सृष्टिसि), श्री मनिशर्-अल्पराद मनुष्यर, उवलै-हेयवाद, आ-शरीरद, निलै-स्थितियन्नु, ऎय्दि-हॊन्दि, मायॆयाल्-कृत्रिमदिन्द, पुक्कु-प्रवेशिसि, वॆण्णॆ-बॆण्णॆयन्नु, उण्णाय्-(नीनु) भक्षिसिदॆ, मजर्ता-आ कालदल्लि भक्षिसिद मण्णिन लेशांशवू, शोर्‌ दुलुम् जीर्णवागदे निन्तिद्दरू मनॆ श‌कु-मनुष्यरिगॆ, आकुम्-आगुव, पीर्-बिळेमान्दवॆम्ब रोगवु, शिदुम्-अल्पवू, अण्णावण्ण-बारदन्तॆ, मण्-आ मण्णु, करॆय -करगिहोगुवन्तॆ माडुवुदक्कॆ नॆट् ऊण्-(बेरॆ अवतारदल्लि) तुप्पवन्नु भक्षिसोणवु, मरुनॆ-औषधवो ? (अल्लवष्टॆ).
+
+ता। ऎलै मायाचेष्टितने ! नीनु पूत्वदल्लि एळु लोकगळन्नू भक्षिसि पुनः अवुगळन्नु उगिदु मनुष्य शरीरदल्लू प्रवेशिसि बॆण्णॆयन्नु 
+पञ्चनु दशक. 
+59 
+कद्दु भक्षिसिदॆयष्टॆ. हिन्दॆ नीनु लोकगळन्नु भक्षिसिदाग जीर्णवा गदॆ निन्तिद्द मण्णिनशेषवु एनादरू इद्दरॆ बिळी मान्दवॆम्ब अजीर रोगवु स्वल्पवू निनगॆ उण्टागदॆ इरुवन्तॆ आ मण्णु करगिहोगुवु दक्कॆ मत्तॊन्दु अवतारदल्लि (कृष्णावतारदल्लि) तुप्पवन्नु भक्षिसोणवु औषधवो ? (अल्लवष्टॆ ऎन्दु परिहासमाडुत्तारॆ. इदरिन्द आश्रित रॊडनॆ संश्लेषमाडुवुदे निन्न स्वभाववादुदरिन्द नीनु कृष्णावतार दल्लि हीगॆ माडिदॆयल्लवॆ? ऎन्दु तात्पय्य.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+We are indeed under a deep debt of gratitude to those intellectual stalwarts, our great *Pūrvācāryas*, which we can hardly repay. Look at how they have delved in and unfolded the genesis of this song, from the way it has been worded. The Lord was bent upon having a rapport with the Āḻvār and hit upon a plan which would work well and bring round the Āḻvār, shaking off his inferiority complex. There ensued a dialogue wherein the Lord wanted to elicit from the Āḻvār the purpose of His having come down to Gokul, as a cowherd and gobbled up all the available butter. When the Āḻvār pleaded ignorance, the Lord Himself gave out that it was just an antidote against the ill-effects of the mud, if any, still sticking inside His stomach, which had once kept all the seven worlds within and thrown them out after some time. The Āḻvār could hardly swallow such a fantastic explanation, firstly, because of the heavy time-lag between the two events and secondly, because there was no reason why He should have appropriated to Himself all the butter produced in that pastoral village, if it was to be a mere medicine. The Āḻvār opined that the Lord ate up avidly all that butter because it was produced by the loving hands of His devotees, a produce which He coveted very much and would not mind taking even stealthily, when not given for the asking. Precisely here, the Āḻvār fell into the Lord’s trap. The Lord was quick to point out that the Āḻvār was dear to Him for the same reason and, by trying to keep aloof from Him, he would only join the rank and file of those who tried to keep the butter from Him.
 </details>
 </details>

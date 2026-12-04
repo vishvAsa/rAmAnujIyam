@@ -30,6 +30,19 @@ and worship him every day.
 
 न्नु आश्रयिसिरि.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+शेषे स्तोत्रासद्वक्त्रे शयानं कारणार्णवे । रक्षकं प्राप्य तत्यादौ पुष्वैरर्चयतानिशम् ||
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Reclining on the serpent, strong and smart,  
+The Lord holds sway over the Universe vast;  
+Him may You adore, all the time,  
+Placing at His lovely feet flowers fine.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८३० - ०४</summary>
@@ -58,7 +71,7 @@ and worship him every day.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
 
@@ -71,6 +84,7 @@ and worship him every day.
 नियन्तुः - एतेषां सर्वेषां दास्यं स्वीकर्ता । सागर-जले नियन्तुः - दास्य-स्वीकारस्य प्रकारो ऽयम् । कारण-जले सृष्ट्यन्मुखः शयित्वा तस्यां दशायां चेतन-समष्टिं रक्षतः । बलवदास्य - अधिकं बलवदास्येति वा प्रतिकूलानां मृत्युभूतमुखेत्यर्थः । उरग-शयनस्य चरणमुखे पुष्पाणि समर्प्य - स्वाराध इत्युक्तम् । अनन्तशायिनश् श्रीचरणयोश् छविमत्पुष्पाणि समर्प्य । अह-मुखे मृगयताम् - प्रतिदिनम् आश्रयतः तस्य श्रीमदनन्तसूरेः फलं युष्माकं लभ्यं स्यात् ॥ ४ ॥
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
 
@@ -78,7 +92,6 @@ and worship him every day.
 
 + सर्वनियन्ता, कारणजल में - बलिष्ठ मुख वाले शेषजी पर शयन करने वाले भगवान् के श्रीचरणों में पुष्पों को समर्पण कर, सर्वदा आश्रय लो । ( इस गाथा में कैंकर्य - प्रार्थना रूप, चतुर्थी विभक्ति का अर्थ प्रतिपादित किया गया है) ॥ ४ ॥
 
-</details>
 </details>
 </details>
 
@@ -110,5 +123,21 @@ and worship him every day.
 कोळ् वाय्, कोळ्-मिडुक्कु, वाय्-वाक्कु ऎऩ्ऩवुमाम्। मुदलिल् वाय्  
 एऴाम् वेऱ्ऱुमै।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति आति निर्- एकार्णववाद कारण जलदल्लि कॊळ वाय बलिष्ठनागि स्तोत्रमाडलु अनेक वस्त्रगळुळ्ळवनाद, अरवु-आदिशेष नन्नु, अथैर्या - शयनवागि उळ्ळ आर्ध्वा - जगन्निर्वाहकनाद स्वामिय, ताळवाय्-पादगळल्लि, मलर् इट्टु-पुष्पगळन्नु सम र्पिसि, नाळवाय्- प्रतिदिनवू नाडीरे भक्तियॊडनॆ आश्रयिसिरि. 
+-(11 p-eu-x) 
+शेष स्तोत्रार्हसद्दक्कॆ शयानं कारणार्णवे । रक्षकं प्राप्य तत्पा पुष्प रर्च कानिशम् ॥
+
+ता॥ एकार्णववाद कारण जलदल्लि तन्नन्नु स्तोत्र माडुवुदक्कॆ तक्क अनेक वस्त्रगळुळ्ळ आदिशेषनमेलॆ शयनमाडिरुव जगन्नाथनाद स्वामिय पादगळल्लि पुष्पगळन्नु समर्पिसि प्रतिदिनवू भक्तियॊडनॆ आराधिसिरि.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+‘Āya’, the dative ending of the last word of Tirumantra, that is, ‘Nārāyaṇāya’ reveals the deep urge of the subject to render service unto the Lord in every conceivable manner, like that of ‘Ādiśesa’ (first servant), rather the factotum who serves the Lord in a number of ways, as umbrella, throne, footwear, bed etc., etc. Therefore it is, that the Āḻvār calls upon the worldlings to render service unto the Lord, in keeping with the above elucidation of the meaning of the word ‘Nārāyaṇāya’.
+
+The Lord reclines on Ādiśesa, in the Milk ocean, the seat of His creative activity, well within the ear-shot of the appeal of ardent devotees, so as to fulfil His role, as the Universal Protector. He is also easily worshippable, with whatever flowers the votary can get hold of.
 </details>
 </details>

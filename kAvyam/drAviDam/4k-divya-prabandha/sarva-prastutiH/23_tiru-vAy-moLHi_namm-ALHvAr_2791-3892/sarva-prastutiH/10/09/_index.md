@@ -4,6 +4,14 @@ title = "+०९ शूळ्विशुम्बणिमुगिल्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+स्वामित्वात् श्रीशनारायण इति यशसा विक्रमाद्विष्टपानां  
+श्रीमत्त्वाच् चक्रवत्त्वाज् जलनिधिशयनाच्चापि गोविन्दभावात् ।  
+वैकुण्ठस्वामिभावादपि च निजजनान् अर्चिराद्याख्यगत्या  
+स्वं लोकं प्रापयेत् श्रीपतिरिति कथयां श्रीशठारिर् बभूव ॥ (10-9) 122
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 सत्कारम् अध्वनि सुरैरपि सन्निकृष्टे  
@@ -19,13 +27,14 @@ title = "+०९ शूळ्विशुम्बणिमुगिल्"
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००, प्रवेशम्)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ९</summary>
 
 परमयोगिनाम् उत्पत्तियोग्यायां परभक्ताव् अस्योत्पन्नायां तत्प्रकारान् एतद्-दशकं पर्यन्तम् अनुभूय, इतः परम् अत्र स्थितेनाननुभाव्यत्वात् 'परमपदारोहणम् कर्तव्यम्' इति मनोरथं कुर्वाणस्य अस्य, एतस्माच् छीघ्रं नयनं कर्तव्यम् इति त्वरमाण ईश्वरः, तत्रत्यानुभवस्य अनुरूपम् अत्यन्त-श्रान्त्य्-उत्पत्तये, स्वस्य स्वरूप-रूप-गुण-विभूतीर् नेत्रेण अवलोक्यमाना इव यथा विशदं प्रकाशेरंस् तथा कृतवान् । अयम् अर्थः - वेदान्तेषु प्रसिद्धम् अचिरादिमार्गम्, शरीर-विश्लेष-समये आगच्छतां क्लेशानां सर्वेषां निवृत्तिर् यथा स्यात् तथा स्वयम् आगत्य सुखप्रदर्शनप्रकारम्, मार्गस्थ-पुरुषाणां सत्कारान्, तन्मार्गेण गत्वा प्रवेशस्य योग्यं परमपदं नित्यसूरिभिर् आगत्य क्रियमाणस्य आदरस्य प्रकारम्, श्रीदेवीभिः श्रीवैकुण्ठ-नाथेन च सम्मुखम् आगत्य क्रियमाणस्य आदरस्य प्रकारं, नित्यसूरिषु सेवमानेषु स्वामिनीभिस् सह वैलक्षण्येन या स्थितिस् तां परमप्राप्याणां नित्यसूरीणां मध्ये स्वस्थानन्दनिर्भरतया ऽवस्थानं च प्रादर्शयद् दृष्ट्वा प्रीतो भूत्वा तद्-अन्यापदेशेन उक्त्वा ऽनुभवति । स्वस्य तेन कृत्वा दत्तं[^9_0_1] फलं वैष्णवाः सर्वे प्राप्ता इत्य् अभिधानम् - अन्यापदेशः, तस्य प्रयोजनम् - अत्रत्यानाम् 'अस्माकं सूरेः फलम् अवश्यं भवेद्' इति निश्चयः ।
 
 [^9_0_1]: वचन-भङ्गीयम्, दत्तम् इत्येव विवक्षितम् । 
+</details>
 </details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ९</summary>
@@ -35,5 +44,11 @@ title = "+०९ शूळ्विशुम्बणिमुगिल्"
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+In the last decad, the Āḻvār had put the Lord, a very inconvenient question and thereby put Him in quite an embarrassing predicament. Shorn of all quibblings, the Lord would have had to say, in reply, that it was in the exercise of His unbridled independence that He had kept the Āḻvār, deep down in the mire of Saṃsāra for ages, and now, invoking the self-same trait of His, He has been pleased to extend all the favours, currently enjoyed by the Āḻvār. It would, however, be hardly appropriate for Him to say so, especially at this crucial juncture. For Him, it was now a veritable battle of wits and He skilfully tried to tide over this unenviable situation, rather, cover it up by calling upon the clouds and the oceans to roar like an orchestra, heralding the Āḻvār’s ascent to Heaven and the inhabitants of all the seven islands to bestow on him their choicest offerings. This is how the errant priest, officiating at marriage ceremonies, covers up his inadvertent mistakes in regard to the recital of the Mantras, that is, mixing up the wrong texts pertaining to the funeral obsequies, in between. On such occasions, which might, of course, be few and far between, the clever priest covers his awkwardness by vociferously commanding the piper and the drummer to play their notes in a crescendo, thereby drowning his egregious blunder in that babel.
+
+The sweet music and the fanfare of trumpets etc., from the land of the Kinnaras, the Gandharvas and the Garuḍas in the upper regions, hailing the Āḻvār’s ascent to Heaven, are made to fall on the ears of the Āḻvār; the chanks and bugles sound all over, beautiful damsels with spear-shaped eyes sing in chorus the Āḻvār’s glory and the ‘Maruth Gaṇas’ and the ‘Aṣṭa Vasus’ keep chanting the ‘Stotras’, the laudatory hymns continually. The upward journey of the Āḻvār to Heaven through the famous “Arcirādi Mārga”, the propitiation of the Āḻvār by the Angels, *en route*, the Āḻvār’s entry into Heaven and the grand ovation accorded to him by the denizens on the yonder side, his access to the gem-set hall where Lord Mahāviṣṇu holds His ceremonial Durbar, duly conducted by the guides nominated for the purpose, and attainment of the Lord’s lotus feet—the whole panorama is brought by the Lord within the Āḻvār’s mental comprehension. The Āḻvār voices forth his experience, in this decad, in an esoteric manner, making it appear that the devotees of the Supreme Lord Śrīman Nārāyaṇa, Who ascended Heaven through this exalted route exclusively earmarked for them, were greeted all along the route and received with special honours by the denizens of the upper regions, showering praises on the new-comers, so on and so forth. It could also be deduced that the Āḻvār thereby intended to infuse confidence in the Śrī Vaiṣṇavas, the ardent devotees of Lord Mahā-Viṣṇu, that they too shall surely attain the bliss, currently experienced by the Āḻvār.
 </details>
 </details>

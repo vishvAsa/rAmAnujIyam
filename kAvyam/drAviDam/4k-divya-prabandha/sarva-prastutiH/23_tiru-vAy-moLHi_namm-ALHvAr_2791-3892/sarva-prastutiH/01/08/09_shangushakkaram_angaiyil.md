@@ -28,6 +28,17 @@ in his beautiful hands:
 
 ऎल्लॆडॆयल्लियू ताने आगिरुववनु नम्म रक्षकनाद नम्म स्वामिये\! अवनु तन्न सुन्दरवाद कैगळल्लि शङ्ख चक्रगळन्नु धरिसिद्दानॆ. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+शङ्खचक्रधरो भाति रम्ये मुजयुगे स्वयम् । मम प्रभुरसौ दीप्रस्सर्वतोऽप्यवतारतः ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Conch and discus, our Lord holds in His lovely hands  
+No matter where and in what form He descends.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_२८७६ - ०९</summary>
@@ -86,7 +97,7 @@ in his beautiful hands:
 (नङ्गळ् नादऩे) नम्मै ऎऴुदिक् कॊळ्ळुगैये प्रयोजनमाग।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
 
@@ -105,6 +116,7 @@ in his beautiful hands:
 [^8_9_5]: दासत्वेनेत्यर्थः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
 
@@ -112,7 +124,6 @@ in his beautiful hands:
 
 + हमारे नाथ, देव मनुष्यादि योनियों में स्वयं अवतीर्ण होकर, शंख-चक्र सुन्दर को करकमलों में धारण किये रहते हैं ॥ ९ ॥
 
-</details>
 </details>
 
 <details><summary>Rangaswami - ईडु (en)</summary>
@@ -185,5 +196,18 @@ Nammāḻvār in this stanza says, ‘when the Lord Śrīman Nārāyaṇa takes 
 अङ्गै ऎऩ्बदऱ्कु उळ्ळङ्गै ऎऩ्ऱ पॊरुळुण्डागिलुम् अम् ऎऩत् तऩिये पिरिप्पर्, सङ्गुसक्करम् ऎऩ्ऱवऱ्ऱोडुम् सेर्प्पदऱ्काग। अर्च्चैयिल् उळ्ळङ्गैयिल् तरिक्कामल् विरलिल् तोऱ्ऱुविप्पदैयुम् विडामैक्कागवुमाम्। ऎङ्गुम् ताऩाय ऎऩ्बदऱ्कु ऎल्ला योऩिगळिलुम् पिऱप्पॆऩ्ऱदैयऩ्ऱि, सर्ववस्तुक्कळिलुम् परमात्मस्वरूबम् वियाबित्तिरुक्किऱमैयैयुम् पॊरुळाक्कुवर्। ऎम्बॆरुमाऩुडैय स्वरूबम् ऎङ्गुम् परविऩदुम् तमक्काग ऎऩ्गिऱार्। 'ऒरुवऩैप् पिडिक्क ऊरै वळैक्कुमा पोले ऎऩक्काग ऎम्बॆरुमाऩ् ऎङ्गुम् परविऩाऩ्, वडिवैयुम् काण्बित्ताऩ्; तऩक्कु असादारणमाऩ तिव्यायुदङ्गळैयुम् काण्बित्तरुळिऩाऩ्' ऎऩ्ऱबडि। (९)  
 ==
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र! ऎष्टु म् - ऎल्ला प्रदेशगळल्लि, र्ता आय-अवतारद्वारा ताने प्रकाशिसिद, नळ-नम्म, नादने-स्वामिये, अम्-रम्यवाद, कैयिल् - हस्तगळल्लि, शब्द शक्करम् - शङ्खचक्रगळन्नु, कॊण्णा 
+धरिसिदनु.
+
+ता॥ (हीगॆ अवतरिसुवाग तन्न ईश्वरत्वसूचकवाद शब्बचक्र गळन्नु धरिसिकॊण्डे अवतरिसुत्तानॆन्दु हेळुत्तारॆ. अवतारगळमूलक ताने ऎल्ला प्रदेशगळल्लू प्रकाशिसुत्त, नम्म स्वामियाद भगवन्ननु रमणीयवाद तन्न हस्तगळल्लि शङ्खचक्रगळन्नु धरिसिकॊण्डे अवतरिसु तानॆन्दु भाववु.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+The Lord who thus incarnates, for my sake, through different gates of birth, always bears the inseparable Conch and Discus, like unto the potion carried by some to entice people. These may, however, be visible only to some Godly souls and not all. The Lord’s descent could be likened to the Earthly Kings moving round their cities during nights, disguised in black clothes, to study men and matters at first hand, and locate miscreants operating under cover of darkness. The security forces or bodyguards also keep stirring about during those occasions, suitably masked, ready at hand, in an emergency call from the King. The Conch and Discus and other intimate attendants of the Lord, likewise, keep Him company during the Avatāras.
 </details>
 </details>

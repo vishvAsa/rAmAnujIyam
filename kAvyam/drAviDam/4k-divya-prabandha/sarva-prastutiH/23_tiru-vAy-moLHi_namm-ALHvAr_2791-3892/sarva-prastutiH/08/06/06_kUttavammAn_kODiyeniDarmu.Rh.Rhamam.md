@@ -33,6 +33,23 @@ Keep this in your mind.
 
 “अद्भुतवाद लीलॆगळन्नु माडुववनू, नन्नमुन्दॆ काणिसिको ऎन्दु अप्पणॆमाडिद क्रूर वाद नन्न ऎल्लादुःख, कष्टगळन्नू नाशमाडिदवनू, तन्न आश्रितर विरोधिगळन्नू (शत्रुगळन्नू) नाशमाडिदन्तॆ, ननगॆ अवन विरहदिन्द उण्टाद दुःखवन्नु तन्न लीलॆ, कल्याणगुणगळन्नू तोरि तॊलगिसिदवनू आद स्वामियु बिजयमाडिसिरुव स्थळवे तिरुक्कडित्तानं ऎम्ब दिव्यदेश. हू गळिन्द भरितवाद तोटगळिन्द सुत्तुवरियल्पट्ट ई ऊरु संसार तापवन्नू होगलाडिसुव स्वभावमळ्ळद्दु. इल्लि बन्दु स्तोत्रमाडि, हीगॆ बन्दुसेवॆ माडिदॊडनॆये, निम्म दुःखवॆल्लवू ओडिबिडुमम. ननगू इवॆल्लवू अन्दरॆ मनःशान्ति, समृद्धि ऎल्लवू दॊरकिरुमदु इदरिन्दले. नानु हेळुमदेनू अतिशयवल्ल. आ परात्पर वस्तुवाद स्वभाववन्ने नानु हेळुत्तिद्देनॆ.” ऎन्नु
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+षष्ठदशकम् ( एल्लियुम् कालैथुन )  
+तिरुक्कडित्तानम् = श्रीकटिस्थानम् ।  
+( केरलमण्डले ' तिरुक्कडित्तान' नाम्नि दिव्यदेशे भगवतस्सन्नि -  
+धानमनुसन्धाय प्रहृष्यति शठारिः ।
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Tirukkaṭittāṉam, the holy centre, cool and nice, amid orchards, in full bloom,  
+Where resides my Lord of wondrous deeds, Matucūtaṉ, my Sire,  
+Who did, in full, destroy the miseries of this sinner dire,  
+Will set at naught our miseries, one and all, be sure,  
+The moment we adore it, with love supreme.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३६२३ - ०६</summary>
@@ -63,7 +80,7 @@ Keep this in your mind.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
 
@@ -78,6 +95,7 @@ Keep this in your mind.
 [^6_19_1]: २ (मूलपाठः) ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
 
@@ -85,7 +103,6 @@ Keep this in your mind.
 
 + घट नर्तनादि मनोहर चेष्टाओं से युक्त सर्वेश्वर, मुझ पापी के सब दुःखों को दूर करने वाले मेरे स्वामी, विरोधि निवर्तक मधुसूदन प्रभु का नित्य वासस्थान, पुष्पित उद्यानों से परिवृत, शीतल तिरुक्कडित्तान दिव्य क्षेत्र की स्तुति करने पर दुःख नहीं टिकेगा । यह स्वीकार करो ॥ ६ ॥
 
-</details>
 </details>
 </details>
 
@@ -123,5 +140,17 @@ Keep this in your mind.
 कुऱिक् कॊण् मिऩ् - इदै कवऩित्तुक् केट्टु नम्बुङ्गोळ्  
 वैगुण्डऩ् मायक्कूत्ताऩ अवदारङ्गळै यॆल्लाम् सॆय्गिऩ्ऱवऩ् मुदऩ् मुदल् सॆय्ददु मदुगैडबसम्हारम्। अप्पोदु कॊण्ड हयक्रीवावदारम् मिगच् चिऱन्ददु। अन्द सम्हारत्तिऱ्कु मेलागुम् ऎऩ्ऩुडैय इडर्गळैप् पोक्कुवदॆऩ्बदु। एऩॆऩिल्, पिरमऩैविड ऎऩक्कु विऩैगळ् मिक्कऩवागुम्। ऎऩक्के विऩैगळुम् इडर्गळुम् पोयिऩ ऎऩ्ऱाल् उङ्गळुक्कु ऎऩ्ऩ सन्देहम्? आगैयाल् ऎऩ्विऩै पोक्किऩ तिरुक्कडित्ताऩत्तै नीङ्गळुम् एत्तुङ्गोळ् इदु उण्मैयॆऩ्ऱबडि॥।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र। कूत्र - दिव्यलीलालोलनाद, अर्म्मा - सर्वॆश्वरनु, कॊडिये-महापापियाद नन्न, इद‌-मनःकोशवन्नु, माय्- नाशपडिसिद, अर्मा-स्वामिये, मदुसूद अर्मा-मधुवॆम्ब राक्षस नन्नु कॊन्द स्वामियु, उप-अवनु नित्यवासमाडुव पूत्त पॊल् - विकसित पुषोद्यानगळिन्द भरितवाद, तण् - शीतळवाद, तिरुक्कडित्तान-श्री कटस्थानवन्नु, एत्र-स्तोत्रमाडिद क्षणदल्लि, इड‌ मुख्य वुम्-कोशगळॆल्ला, निल्ला-निल्लदॆ नाशवन्नु हॊन्दुवुवु. कुटक्कू इदन्नु चॆन्नागि मनस्सिनल्लि इट्टु कॊळ्ळिरि.
+
+ता । दिव्यलीलालोलनाद सर्वॆश्वरनु पापियाद नन्न मनः केशवन्नु नाशपडिसिद स्वामिये आगि मधुसूदननागियू इदानॆ. अवनु नित्यवासमाडुव रम्य पुष्प द्यानभरितवाद श्रीकटस्थानवन्नु स्तोत्रमाडिद क्षणदल्ले मनःक्षेशगळॆल्ला नष्टवागुवुवु. इदन्नु चॆन्नागि मनस्सिनल्लिडिरि.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+Lest the preceding song should give some the impression that the pilgrim centre, known as Tirukkaṭittāṉam, has ceased to exist as such, having entered the Āḻvār’s heart, *en masse* the Āḻvār now calls upon his fellow-beings to worship the holy centre. As already elaborated upon in the notes below the second song of this decad, the pilgrim centres acquire importance, firstly, as places adored by the Lord’s devotees and hence loved by the Lord as well, and secondly, as the centres of attraction helping the Lord to reclaim His subjects, by making them God-bent and hence gratefully loved by the Lord.
 </details>
 </details>

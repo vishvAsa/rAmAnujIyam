@@ -36,6 +36,26 @@ they will become his devotees:
 
 शास्त्रज्ञानदिन्दलू मनस्सिनिन्दलू स्मरणॆयिन्दलू चिन्तिसलागद लक्ष्मीवल्लभनिगॆ अतिश्रेष्ठराद \(अनन्यार्ह शेषभूतराद\) भक्तर भक्तर भक्तनाद शठगोपनु \(नम्माळ्वाररु\) लोकिगरिगॆ तिळियुवन्तॆ हेळिद ऒन्दु साविरदल्लि ई हत्तु पाशुरगळु अत्यन्त श्रेष्ठराद भक्तरन्नागिसुवुदु. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+दूरं श्रुतैश्च ममनस्य दृढस्मृतेश्व  
+श्रीशं तदीयचरणाश्रितदासदासः ।  
+स्तोतुं शठारिरवदच्च सहस्रमेत-  
+द्भक्तान् करोति दशकं जगदीशदासान् ॥  
+षष्ठशतकम् ।  
+अथ षष्टशतके
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Those that learn these songs ten  
+Out of the profound thousand, composed by Caṭakōpaṉ,  
+The vassal of the vassals’ vassals, the eternal Servants  
+Of Tirumāl Whom mere learning or contemplation  
+Or meditation cannot gauge, will become the exclusive servants  
+Of the Lord Supreme, Who did all the worlds gulp down.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३४४१ - ११</summary>
@@ -77,7 +97,7 @@ they will become his devotees:
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
 
@@ -99,14 +119,6 @@ they will become his devotees:
 
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
-
-भावार्थ — उपसंहार में, इस दशक के अभ्यास करने वाले सज्जन, भगवान् के अन्तरंग सेवक बनेंगे; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
-
-+ श्रवण मनन और निदिध्यासन से परिपूर्ण रूप में जानने में अशक्य श्रियःपति भगवान् के दासानुदास श्रीशठकोपसूरि द्वारा विशद रूप ( तत्त्व-हित पुरुषार्थ बोधक रूप ) से विरचित सहस्र- गीति के अन्तर्गत यह दशक, अपने पाठकों को, सर्वरक्षक सर्वेश्वर का अनन्य भक्त बना देगा ॥ ११ ॥
-
-</details>
-
 <details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
 
 द्रविडोपनिषत्सङ्गतिः
@@ -119,6 +131,14 @@ they will become his devotees:
 मोक्षेच्छोत्पादकत्वाद्धरिमथ शठजिद् वक्त्यनर्हद्वियोगम् ||६८ ||
 
 </details>
+</details>
+
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+
+भावार्थ — उपसंहार में, इस दशक के अभ्यास करने वाले सज्जन, भगवान् के अन्तरंग सेवक बनेंगे; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
+
++ श्रवण मनन और निदिध्यासन से परिपूर्ण रूप में जानने में अशक्य श्रियःपति भगवान् के दासानुदास श्रीशठकोपसूरि द्वारा विशद रूप ( तत्त्व-हित पुरुषार्थ बोधक रूप ) से विरचित सहस्र- गीति के अन्तर्गत यह दशक, अपने पाठकों को, सर्वरक्षक सर्वेश्वर का अनन्य भक्त बना देगा ॥ ११ ॥
+
 </details>
 </details>
 
@@ -163,5 +183,25 @@ they will become his devotees:
 पिरबन्दरक्षैयिल् ६-९। नीराय् उरै मुऱ्ऱिऱ्ऱु।  
 आऴ्वार् तिरुवडिगळे सरणम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति तॆरिदल्-(श्रवणदि०द) तिळियोण, निनैदल् - (मननदिन्द) चिन्नन, ऎल् - (निदिध्यासनदिन्द) ध्रुवस्मृतियॆम्ब सन्न हध्यान (इवुगळन्नॆल्ला माडिदाग्यू), आका-इवुगळिगॆ गोचरवागदॆ अपरि आद्यस्वरूपनाद, तिरुमालुक्कु - श्रीयःपतिगॆ, उरियतॊर् - अनन्यार्हराद दासभूतरिगॆ, तॊट्टर्-दासभूतरादवरिगॆ, तॊण्ण -दासभूतनाद, शडकोर्प-श्री शठारिमुनियु, तॆरिय-(भगवन्महिम यन्नु) विशदवागि, तॊन्न - हेळिद, ओरायिरुळ्-ऒन्दु सहस्र पद्य मालॆयॊळु इप्पत्तु म्-ई दशकवु (पठिसुववरन्नु, उलकमु ८ - सर्व जगद्रक्षकनाद स्वामिगॆ, उरियतॊण्णूरुक्कुम्-आन न्यार्हदासभूतरन्नागि माडुवुदु.
+
+ता॥ श्रवण-मनन-निदिध्यासनगळिन्दलू अपरिच्छेद्यमहिमनाद श्रियःपतिगॆ अनन्यार्हदासरादवरिगॆ दासानुदासभूतराद श्री शठारि मुनिवररिन्द रचिसल्पट्ट सहस्र पद्य मालॆयॊळु ई दशकवु पठन माडुववरन्नु (सकल जगद्भक्षकनागि सर्व जगद्रक्षकनाद स्वामिगे अनन्यार्हदासरन्नागि माडुवुदु, 
+( द्र-उ-सं 1 ) 
+आलोकने७पि विषय नृशं विभगॊ रूपे हरेस्ट कललोकमये निराशः । अप्राकृते वरषि लोलमना मुच्च राकारयत्नपिर्नवमे शठारिः ॥ 
+( द्र-उ-ता-र ॥ 
+सर्वात्यत्याज्यगत्या क्रमणत उत संरक्षणा द्विष्टपानां शुध्वंसात् परत्वाद्यभिमतदशया पधानवस्थितत्वात् । निर्वाहादण्ण कोट्या बुधदयिततया सर्वशीर्षा मोक्षेच्चत्पादकत्वाद्धरिमथ शठजनर्हद्वियोगम् ॥ 
+(ई नवमदशकद सारांश)- 
+दानात् 
+ई ऒ०बत्तनॆय दशकदल्लि- श्री शठारिमुनिवररु भगवन्न नन्नु काणदॆ अत्यन खिन्नरागि परमपददिन्दलादरू बन्दु नन्न कण्णिगॆ दृश्यनागि ननगॆ निन्न कैङ्कय्यरसद आनानुभववन्नु उण्टुमाड बेकॆन्दु परमार्तियॊडनॆ प्रार्थिसुत्तारॆ.110 
+नष्ट शतक.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+The Lord is, no doubt, to be realised through learning, contem plation and meditation but all these, by themselves, will be of no avail, unless accompanied by deep love for Him. The Āḻvār plunges himself down to the bottom-most depth of service, like unto the extremely thirsty diving into the deep pocket of water in the river bed. This is the only way by which he could ward off the postures of the worldlings on the one hand, and the intensity of his longing for communion with the Lord, on the other. In this very vein, the Āḻvār spells out the benefit accruing from the recital of the songs in this decad, namely, getting absorbed in the intimate service of the Supreme Lord.
 </details>
 </details>

@@ -4,6 +4,14 @@ title = "+०५ मॊय् म्माम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+ग्राह-ग्रस्तेभ-मोक्षे, सुर-रिपु-दमने, गो-कुल-त्राण-कार्ये  
+गोदार्थोक्षावमर्दे+++(=??)+++ सद्-अहित-मथने सिन्धु-पर्यङ्क-योगे ।  
+क्षोणी-भार-व्यपोहे क्षिति-धर-वसतौ निर्जराराध्यतायां  
+विश्वारम्भे च शौरेः शुभ-तनु-सुषमोन्मादकत्वं **जगाद** ॥ (3-5) 38
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 पूर्वेण दास्य-विधिना पुरुषार्थ-सीम्ना  
@@ -20,7 +28,7 @@ title = "+०५ मॊय् म्माम्"
 ‘नामागिऱोम् कण्डार्क्कु ऒळिक्कवेण्डुमवैयाय्, शास्त्रङ्गळॆल्लाम् ऒरुमुगञ्जॆय्दु निषेदिक्किऱवैयाय्, मुदल्दऩ्ऩिले किडैयादवैयाय्, किडैत्तालुम् निलैनिल्लादवैयाय्, अनन्तरम् नरगत्तिले मूट्टि अनर्त्तत्तै विळैक्कक्कडवदाऩ इतरविषयङ्गळुडैय लाबालाबङ्गळिल् पिऱक्कुम् सोगहर्षङ्गळे यायिऱ्ऱु अऱिवदु।’ ‘वीदरागराय् सात्त्विगाक्रेसररायिरुक्किऱ इवर्क्कु, शास्त्रङ्गळ् ‘आगादु’ ऎऩ्ऱु निषेदित्त शोगहर्षङ्गळ् कूडिऩबडि ऎङ्ङऩे?’ ऎऩ्ऩिल्, – इवरदु, शास्त्रङ्गळिले निषेदित्त सोगहर्षङ्गळऩ्ऱु; समस्तकल्याणगुणात्मगऩाऩ सर्वेश्वरऩै अनुबवित्तु, अत्वनुबवजनित प्रीतियायिऱ्ऱु – इवर्क्कु हर्षमागिऱदु; \_इप्पडि वगुत्तविषयत्तै अनादिगालम् इऴन्दु इतरविषयप्रवणराय् अनर्त्तप्पडुवोमे\_ ऎऩ्ऩुमदायिऱ्ऱु सोगम्। \_कामम् आगादु\_ ऎऩ्ऱु निषेदियानिऱ्कच् चॆय्देयुम्, (निदि३त्४यासिदत्यः) ऎऩ्ऱु कॊण्डुबगवत् कामत्तै शास्त्रङ्गळ् विधियानिऩ्ऱदिऱे; इऩि मुक्तरुम् भगवदनुबवत्ताले (अहमन्नमहमन्नमहमन्नम्) ऎऩ्ऱु कळियानिऱ्पर्गळिऱे; (सर्वसंशयनिर्मुक्तो नारदस्सर्वत४र्मवित्) ऎऩ्ऱु सॊल्लप्पडुगिऱ नारदादिगळुम् भगवत्सन्निदियिले वन्दवाऱे आडुवदु पाडुवदागानिऱ्पर्गळिऱे; विरक्तरिल् तलैयाऩ तिरुवडियुम् पिराट्टियैक्कण्डुवन्द हर्षत्ताले मुदलिगळैप् पार्त्तु \_नीङ्गळ् मदुवनत्तै यऴित्तु पुजियुङ्गोळ्; (अहमावारयिष्यामि युष्मागम् परिपन्थिनः) ऎऩ्ऱु कात्तिरुन्द तदिमुगादिगळै नाऩ् तॊट्टुत्तरुगिऱेऩ्\_ ऎऩ्ऱाऩिऱे; महाराजर्क्कु ‘उम्मुडैय कावऱ्काडु अऴिन्ददु’ ऎऩ्ऱुअऱिविक्क, ‘नम्मोडु पण्णिप्पोऩ समयमुन् दप्पि, नान्दाम् ‘तीक्ष्णदण्डर्’ ऎऩ्ऱु अऱियच्चॆय्देयुम्, इवर्गळ् कावऱ्काट्टै यऴिक्कुम्बोदु, (नैषामकृतकृध्याना मीद्रुचस्स्यादु– पक्रमः) ऎऩ्ऱु सर्वदा पिराट्टियैत् तिरुवडिदॊऴुदार्गळाग वेणुमॆऩ्ऱु, अप्पोदु पिऱन्द हर्षम् इरुन्दविडत्तिलिरुक्कवॊट्टामे, वालाऩदु रुस्यमूगबर्वदत्तिऩ् कॊडुमुडियिले सॆऩ्ऱु अऱैन्ददायिऱ्ऱु; नडुवे ‘कावऱ्काडु’ ऎऩ्ऱु ऒऩ्ऱु उण्डायिऱ्ऱु राजबुत्रर्गळुडैय जीवनात्रुष्टमायिऱ्ऱुः अऩ्ऱागिल् मुदलिगळुडैय हर्षम् राजबुत्रर्गळ् मुदुगोडे पोमायिऱ्ऱु। अल्बम् वॆऱ्ऱिलैच्चाऱु, मिडऱ्ऱुक्कुक्कीऴेयिऴिन्दवऩ्, तऩ्ऩैत्ताऩ् अऱिगिऱिलऩ्; ‘उळ्गलन्दार्क्कु ओर् अमुदमाय्’ (१-६-५), ‘अमुदिलुमाऱ्ऱ विऩियऩाय्’ (१-६-६), ‘ऎऩक्के तऩ्ऩैत् तन्द कऱ्पगमॆऩ्ऩमुदम्’ (२-७-११) ऎऩ्ऱु तामे मुऱ्ऱूट्टाग इत्वम्रुदत्तै पुजित्त इवर्क्कु हर्षमुण्डागच् चॊल्लवेण्डाविऱे। इप्पडिप्पट्ट भगवदनुबवत्ताल् वन्द प्रीतिप्रकर्षत्ताले – मुदलिले इदिल् अऱिविल्लादारैयुम्, अऱिवुण्डाय्प् पुऱम्बे अन्यबररायिरुप्पारैयुम्, –ष्टाबिमानङ् गॊण्डाडि \_अनुष्टानगालङ्गळिल् तिरुनाळ् सेविक्कलागादु\_ ऎऩ्ऱु इरुप्पारैयुम्, अऱिवुण्डाय्, पुऱम्बे परबरक्कऱ्ऱु ‘अदुक्कुम् इदुक्कुम् वासियॆऩ्?’ ऎऩ्ऱु समानबुत्ति पण्णियिरुप्पारैयुम्, तङ्गळै आस्तिगराग पुत्तिबण्णि अत्वास्तिक्यत्तुक्कुप् ‘पुऱम्बे विनियोगम्’ ऎऩ्ऱु इरुप्पारैयुम्, रजस्तमस्सुक्कळुक्कु अनुरूपमाऩ क्षुत्र पलङ्गळैक्कॊण्डु पोवारैयुम्, तदर्त्तमागत् तामसदेवदैगळै आस्रयिप्पारैयुम् ऎडुत्तु, \_अवर्गळुक्कुप्पुऱम्बे ऎल्लानऩ्मैगळुमुण्डेयागिलुम्, भगवत्कुणङ्गळै अनुसन्दित्ताल् अविकृतरागिल् ‘अवर्गळ् अवस्तुक्कळ्’\_ ऎऩ्ऱु अवर्गळै निन्दित्तु, \_ऒरु जन्मत्रुत्त ज्ञानङ्गळिऩ्ऱिक्के यिरुक्कच्चॆय्देयुम् भगवत्कुणानुबवम्बण्णि विकृतरामदु उण्डागिल् अवर्गळुक्कु नाऩ् अडिमै\_ ऎऩ्ऱु अवर्गळैक् कॊण्डाडि प्रीदरागिऱार्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ५</summary>
 
@@ -39,6 +47,7 @@ title = "+०५ मॊय् म्माम्"
 तद्-अर्थं तामस-देवता आश्रयतो निर्दिश्य, तेषां बहिः सर्वोत्कर्ष-सत्त्वे ऽपि भगवद्-गुणानुसन्धानेन विकृत्य् अभावे तेन अवस्तु-भूता इति तान् विनिन्द्य, किंचिज्-जन्म-वृत्त-ज्ञानानि विना स्थितानाम् अपि भगवद्-गुणानुभवाधीन-विकृति-सद्भावे तेषाम् अहम् दास इति तान् श्लाघित्वा प्रीतो भवति।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ५</summary>
 
@@ -46,5 +55,11 @@ title = "+०५ मॊय् म्माम्"
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+In the last decad, we saw the Āḻvār enjoying the Lord’s immanence in quite a marvellous way. So ecstatic and love-smitten did he become on beholding the Lord’s ‘Vibhūti’, vast and varied, immense and interesting, defying description, that he was thrown into the rapturous state of singing and dancing. One has only to witness a Saint in his moments of rapturous ravishment in union with God, moments when his whole being thrills with love and his eyes swim with the pearls of tears of delight. This also reflects the behaviour of the exalted denizens of the high heavens, who drink deep incessantly from that inexhaustible fountain of bliss, the Lord. No wonder then, Sage Nārada and other celestial bards always dance as they sing, and sing as they dance, in the immediate presence of the Lord, completely swayed by God-love of extraordinary intensity. As a matter of fact, the hands and feet as well as the other limbs, graciously dowered on us by the Lord, can prove their worth only in this way. Naturally, the Āḻvār felt disappointed, rather distressed when he found that, barring a handful, the bulk of the worldlings around was very far from such intoxicating God-love. While he is all praises for the few kindred souls, he is unsparing in his condemnation of the otherwise. This provides the theme of this decad.
+
+In the second decad of this centum, the Āḻvār was in dire distress but the gloom was dispelled by the joy of contemplation of unremitting service unto the Lord at Tiruvēṅkaṭam, the meeting ground of the Celestials and the Earthly men. (3-3). In the fourth decad, the Āḻvār’s joy knew no bounds, as we have just seen. To the superficial observer, such alternating moods of the Āḻvār may seem objectionable in as much as they appear to come into conflict with the general principles laid down for the pursuit of the discipline, known as ‘Bhakti’. Of the seven steps leading to ‘Bhakti’, the first is ‘Viveka’ and the last two are ‘anavasāda [*anavasādaḥ*]’ (non-depression) and ‘anuddharsa [*anuddharsaḥ*]’ (non-elation). The practicians of ‘Bhakti’ are prohibited from getting unduly depressed or unduly elated. These prohibitions, however, apply only to material things of the mundane world under the impact of physical pain and pleasure, commonly experienced by the Souls in bondage. These injunctions cannot contain the ultra-mundane happiness of the Saints and other Godly men resulting from their constant communion with the Lord and joyful contemplation of His wondrous trails and deeds or their grief arising from the aloofness of the worldlings from God-thirst and God-hunger.
 </details>
 </details>

@@ -36,6 +36,21 @@ he is in the hearts of all:
 
 अद्भुताश्चर्यकरनू, नन्न अन्तरङ्गदल्लिरुववनू, बेरॆयारिगादरू अदे आगुववनू, देहवू जीववू ताने आगिरुववनू, वायुवू अग्नियू ताने आगिरुववनू, अत्यन्त दूरदल्लिरुववनू, अत्यन्तसमीपदल्लिरुववनू, यारिगू ऎन्थ चिन्तनॆगू गोचरनागदवनू, परिशुद्धनू, सन्देहवन्नुण्टुमाडुववनू, भ्रान्तिकारकनू, नन्न तोळुगळ तॆक्कॆयल्लिरुववने. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+मायी मे हृदयस्थितः किमितरैरेवंविधस्स्यादसौ ! देहे चात्मनि मे शरीर्यनिलवयात्माऽपि दूरेऽसताम् । भक्तानां सुलभश्च दृप्तमनसां चिन्ताद्यतीतस्स्वयं शुद्धस्संशयमोहकृच्च जगतां बाहूपरिष्ठो मम ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Ha! right in my heart is Māyaṉ (the wonderful Lord),  
+As in the case of none else; body and soul, wind and fire,  
+He at once is; near (unto some) and yet far (unto others).  
+Beyond mental reach of one and all is my impeccable Lord,  
+(Unto the unfortunate sceptics), elusive and confounding,  
+He is now on my shoulders firmly mounted.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_२८८४ - ०६</summary>
@@ -111,7 +126,7 @@ he is in the hearts of all:
  (तुयक्कऩ् मयक्कऩ्) उगवादार्क्कु संशय विबर्ययङ्गळैप् पिऱप्पिक्कुम्। (तुयक्कऩ् मयक्कऩ्) तुयक्कु – मऩन्दिरिवु। “अरुविऩैयेऩ्” (१-५-१) ऎऩ्ऱु अगऩ्ऱ ऎऩ् मनस्सैत् तिरियविट्टु – “उऩ् तेऩे मलरुम् तिरुप्पादम् सेरुमाऱु” (१-५-५) ऎऩ्ऩुम्बडि। तिरियविट्टु – ऎऩ्ऩुडऩे कलन्दवऩ्। मयक्कम् – कलत्तलुम्, कूडलुम्। (ऎऩ्ऩुडैत् तोळिणैयाऩे) ऎऩ्ऩळविल् अङ्ङऩऩ्ऱिक्के,तिरुवडिदिरुत्तोळिले इरुक्कुमाबोले इरानिऩ्ऱाऩ्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
 
@@ -132,6 +147,7 @@ he is in the hearts of all:
 [^9_6_2]: 'संशय-विपर्यय-हेतुः' इत्यत्र, एकदा श्रीपराशरभट्टार्यस्वमिनः प्रवचनं शुश्रुषुः कश्चन विद्वान् प्रतिदिनमागच्छति स्म । तं दृष्ट्वा श्रीभट्टार्याः 'आगताः', उपविशत' इति सामान्येन व्यवहरन्ति स्म । अल्पज्ञं कस्मिंश्चिच्छ्री-वैष्णवे आगते, 'विराजताम्; आसनमलंकुर्वन्तु' इत्य् आदरेण प्रवदन्ति, तद् दृष्ट्वा समीपस्थाः केचन पण्डिता अज्ञ-विज्ञयोर् एतादृशादरे को विशेषः ? इत्यपृच्छन् । अपरेद्युर् यदा स पण्डित आगतः, श्रीपराशर-पादाः तमुपवेश्य 'किं परत्त्वम्' ? इति पप्रच्छुः । स तु विद्वान् 'शास्त्रे परिशीलने कृते क्वचिद् ब्रह्मणः, क्वचिद्रुद्रस्य च परत्त्वमिति दृश्यते, अतो वयं झटिति निश्चेतुं न पारयामः' इत्युक्त्वा गतः । एतस्मिन् श्री-वैष्णवे - आगते सति, तं प्रति भट्टार्या इममेव प्रश्नमकुर्वन् । स च 'श्रीमतां मुखाम्बुजात् बहुवारं श्रुत्वा नारायण एव परत्त्वमिति निश्चिनोमि; स एव उपायोपेयश्चेति निश्चितवानस्मि ; तस्मिन् विषये मम सन्देह एव नास्ति' इत्यब्रवीत् । एतदुभयविधमुत्तरं शृण्वतां वैष्णवानां पुरस्तात् 'अयमेवाऽऽदरतारतम्ये विशेषः' इत्यवोचन् ।  
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
 
@@ -139,7 +155,6 @@ he is in the hearts of all:
 
 + अत्याश्चर्य चेष्टा वाले भगवान् मेरे हृदय में अवस्थित हैं; क्या यह सौभाग्य अन्य किसी को प्राप्त है ? देव मनुष्यादि शरीर, जीवसमूह, वायु अग्नि प्रभृति पंचभूतों को स्वाधीन रखने वाले, अपने यत्न से देखने की इच्छा वालों के दूरवर्ती, उनकी कृपा पर निर्भर प्रेमियों के हस्तगत, सब प्रकार से उत्कृष्ट ज्ञानियों के भी चिन्तन से परे, परम पवित्र, प्रीति विहीन जनों को संशय एवं विपरीत ज्ञान देने वाले प्रभु, मेरे दोनों कन्धों पर विराजमान हैं ॥ ६ ॥
 
-</details>
 </details>
 
 <details><summary>Rangaswami - ईडु (en)</summary>
@@ -232,5 +247,23 @@ Nammāḻvār, in this stanza adds, ‘the Lord Śrīman Nārāyaṇa is the sar
 यवर्क्कुमह्दे ऎऩ्ऱदु ओदुम् पाडम्। 'यवर्क्कु मदुवे ऎऩ्ऱु मऱ्ऱोर् उरैगळिल् पाडम् काण्गिऱदु। अह्दे ऎऩ्बदऱ्कु अदुवो - अदु उण्डो ऎऩ्ऱदु पॊरुळ्। ऎल्लोरुक्कुम् अदे वेण्डुवदॆऩवुम् उरैक्कलाम्। मुऩ् पिऩ् पाट्टुक्कळिलिल्लामल् इङ्गे इन्द वाक्यम् अरुळिऩदु एऩॆऩिल्-ऒक्कलै मुदलाऩ इडङ्गळिल् इरुन्दाल् यसोदादिगळुक्कुप् पोले अहङ्गारादिगळ् एऱ्पट्टुच् चिऱिदु निलैगुलैवाम्। सेष सेषिबावम् तॆळिवागिऱ इन्निलै, स्वरूबत्तिऱ्कुत् तक्कदाऩबडियाले मॆच्चत् तगुमॆऩ्ऱ करुत्तिऩालाम्। ईट्टिल्, 'स्वयत्ऩत्ताले काण्बार्क्कु तूरस्त्तऩायिरुक्कुम् अवऩाले अवऩैक् काण्बार्क्कु अणियऩ्' ऎऩ्ऱ तऩ् करुत्तावदु, 'नाऩ् ऎऩदु मुयऱ्सियाल् काण्बेऩ्' ऎऩ्ऱ अहङ्गारिक्कुम् तूरस्त्तऩावाऩ्। ताऩ् ऎव्वळवु सॆय्दालुम् ईच्वरऩिडत्तिल् अर्प्पणम् पण्णिच् चॆय्दालणियऩावाऩॆऩ्ऱवाऱाम्। (६)  
 ==
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र। मार्ज-आश्चरभूतनादवने, ऎनॆञ्जिनुळ्ळा-नन्न मनस्सि नल्लिरुववनु, मम् यवरुम्-मिक्क ऎल्लरिगू, अदुवे-हागॆये इरुत्तानो ? (इल्ल.) कायमुम्-शरीरवू, शिवनु-जीवनू, ताने तानॆ, कालुम्-वायुवू, ऎरियुम् -अग्नियू, अवने- अवने. शीर्य-(अनाश्रितरिगॆ) दूरस्थनागियू, आणिय (आश्रितरिगॆ) समिपनागियू, यवर्क्कु-ऎन्तह ज्ञानाधिकरिगू शिक्कुम् चिन्निसुवुदक्कू (मनस्सिगू), गोचरमर्ल्ल गोचरवल्लदॆ इरुवनु, तूर्य-परिशुद्धनागियू, तुयक्ष-असाश्रितरिगॆ मनःकोभवन्नुण्टु माडुववनागियू, मयर्क्ष - भ्राजनकनागियू, इरुववनु (इन्तह भगवने, ऎन्नुडैय-नन्न, तोळ् इ.र्या ऎरडु तोळु गळमेलू व्यापिसिद्दानॆ. 
+13 
+98
+
+ता॥ (सर्वान्यरात्मनादवनु नन्न तोळुगळल्लियू सेरिद्दानॆन्दु हेळुत्तारॆ. मायाचेष्टितनाद भगवन्नने नन्न हृदयदल्लि वास माडुत्तिद्दानॆ. हीगॆये इतरर विषयदल्लि इरुत्तानो ऎन्दरॆ (इल्ल.) ताने शरीर-देव वायु-अग्नि-इत्यादि रूपनागियू, अना श्रितरिगॆ दूरस्थनागियू आश्रितरिगॆ समीपस्थनागियू, मनोवागतीत नागियू, परिशुद्धनागियू, अन्य पररिगॆ मनःशोभ, सनेह, मोहादि जनकनागियू इरुवनु इन्तह सर्वॆश्वरने, ईग नन्न ऎरडु तोळ गळमेलू कुळितिद्दानॆन्दु भाववु.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The Supreme Lord controls the bodies of the different species of beings and the Souls inside them, the elements and all. Easily accessible to the devout who depend solely on His voluntary grace, He is beyond the comprehension of those who seek to know Him through their own efforts. Of easy grasp by the recipients of His grace, He is elusive unto others, who, by dint of their Kārmik influence, either doubt His very existence or comprehend Him the wrong way, as one on a par with other minor deities, as one without form and attributes, so on and so forth.
+
+\(ii\) Speaking about clarity and copfusion, precision and prevarication, in the above context, it is worth mentioning the following incident by way of illustrating that devotion and conviction go hand in hand and where devotion is wanting, there doubt, ignorance and bewilderment prevail.
+
+\(iii\) Among the many listeners of Śrī Parāśara Bhaṭṭar’s scintillating discourses, there was a learned Pandit whom Bhaṭṭar, however, treated with no more than the barest ordinary courtesy. On the other hand, there was an aged Śrī Vaiṣṇava without any academic learning, whom Bhaṭṭar received with great respect and attention. A third party who felt puzzled over this marked disparity in treatment, and that too, in the reverse order, reverently approached Bhaṭṭar and prayed for clarification. Bhaṭṭar coolly replied, “You may come tomorrow as usual and watch. The parties in question will also come and I will tell you what it is”. The morning came, the Pandit first came and paid obeisance to Bhaṭṭar who, however, received him as usual with ordinary politeness; the third party was also with them by now, when Bhaṭṭar asked the learned Pandit: “Whom have you settled in your mind as the ‘Paratattva’ (ultimate Truth)?” The Pandit went about it, in a ponderous manner, full of doubts and uncertainty, quoting certain texts in favour of the Supremacy of Brahmā (who is but the demi-urge, the appointed agent for creation), some in favour of the overlordship of the All-pervading Viṣṇu and some others, establishing the Sovereign sway of Rudra (the appointed agent for destruction). Ultimately, he wound up by betraying his helplessness that, in the face of these conflicting texts, it would not be possible to arrive at any conclusion. At this stage, the aforesaid elderly person also arrived. Receiving him with great reverence, Bhaṭṭar asked: “Pray, who to you is the Ultimate Truth?” Pat came the reply, with pin-point precision: “I know of none other than Lord Śrīman Nārāyaṇa, whom you discourse about, all these days; I also know of no other truth than what you preach to us daily, namely, Śrī Rāmānuja is my sole Saviour, the Means as well as the End of my salvation”. Turning to the questioner of the previous day (third party) Bhaṭṭar said “I do hope You are now convinced that my attention to the elderly person is not misplaced. Now say, to whom I should bend”. Need it be added that the questioner was fully satisfied?
 </details>
 </details>

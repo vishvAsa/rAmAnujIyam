@@ -14,6 +14,12 @@ title = "०४ यानुन्तानायॊळिन्दानै य
 
 <details><summary>अनुवादाः</summary>
 
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+
+अहम् अपि स्वयम् एव भूत्वा निर्वृत यावद् यावतां चादिं स्वयं शिवो ब्रह्मा च भूत्वा विस्तृतमद्वितीय-कारणं ।  
+मधु-क्षीरेक्ष्व्-अमृतानि भूत्वा मधुरीभूतो मम शरीरे प्राणे ज्ञाने च स्थितम् एकं ज्ञातवान् ॥ ४ ॥
+</details>
+
 <details><summary>Hart - DP_३६४३</summary>
 
 He, the ancient lord of all things and all people,  
@@ -27,6 +33,21 @@ I know him who is in my body, my life and my awareness.
 <details><summary>गरणि-गद्यानुवादः - DP_३६४३ - ०४</summary>
 
 “नानु” ऎम्ब विशेषणदिन्द कॊण्डाडल्पडुववनू ताने ऎन्दू ननगॆ तोरिसिकॊण्डद्दु मात्रवल्ल. समस्त जिवात्मरिगू कारणनादवनु आ स्वामिये ऎन्दु अरितॆनु ऎन्दु आऴ्वाररु हेळुत्तारॆ. चिगुरेइल्लद ऒन्दु मरम ऎलॆगळन्नु तुम्बिकॊण्डद्दु आगुवन्तॆ, प्रळयकालदल्लि यारू इल्लदे ऒब्बने इद्दवनु ताने ब्रह्मनू, शिवनू आगि, हलम चेतनरू, हलम वस्तुगळू आगि, हीगॆ जगत्तिगॆ अद्वितीयनाद कारणीभूतनागिरुव स्वामियु मधुवू, हालू, कल्लुसक्करॆ, अ मृतवू सेरिदन्तॆ भोग्यवागि, नन्न शरीरदल्लू, नन्न प्राणदल्लू, नन्नज्ञान ऎम्ब गुणदल्लू इरुव आत्मस्वरूपम तनगॆ हितवागिरुमदॆन्दु ननगॆतोरिसिद. हीगॆ, अवनन्नु नानु अरितु कॊण्डॆ” ऎन्नुत्तारॆ आऴ्वाररु.
+</details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+जीवाजीव समस्तमूलमपि तं विष्णु शिवाब्जासना- द्यात्मानं प्रथमं सुधारस-मधु-क्षीरेक्षुसारात्मकम् । बुद्धि- प्राण शरीरगं मम हरिं चात्मान्तरात्मानम - प्येवं गुप्तमिमं मयीह विशदं वेद्मि स्वयं श्रीधरम् |
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Realised have the one unto whom I stand indissolubly bound;  
+My soul, which does thro’ my body, spirit and intellect extend,  
+Is His body, delectable unto Him like honey, milk, candy and nectar,  
+To things and beings, one and all, He is anterior,  
+The Primate unique, who did the Trinity compose and stand  
+Alongside Civaṉ and Piramaṉ, whose functions He ordained.
 </details>
 </details>
 
@@ -58,7 +79,7 @@ I know him who is in my body, my life and my awareness.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ४</summary>
 
@@ -109,5 +130,20 @@ I know him who is in my body, my life and my awareness.
 ऎऩक्कु सेषत्वज्ञाऩत्तैयुण्डाक्किऩाऩ्। इप्पडि ऎल्लोरुक्कुम् सेषत्वज्ञाऩम् ऊट्ट निऩैत्तुम् अवरवर्गळिऩ् कर्मानुगुणमाग पोक्य पोक्ताक्कळैप् पडैत्ताऩ्। आरात्यऩाऩ तऩक्कु सममाऩ मूर्त्तिगळैयुम् स्रुष्टित्तु उबयबावऩराग अवर्गळैच् चॆय्गिऱ इवऩ् तऩ्ऩै ऎऩक्कु प्राप्यमाग अऱिविक्किऩ्ऱवऩायिरुन्दु कॊण्डे ऎऩ्ऩै, अहमन्नम् अहमन्नम् ऎऩ्ऱबडि तऩक्कुत् तेऩ् पाल् कऩ्ऩल् अमुदॆऩ्ऱ मदुर वस्तुक्कळैप्पोल् पोक्यमागक् कॊण्डाऩ्। ऎप्पडिप्पट्ट ऎऩ्ऩै यॆऩ्ऩिल्, तेह इन्दिरिय मऩ प्राण ज्ञाऩङ्गळुक्कु आदारमाय् वेऱुबट्टवऩै, अन्नमय प्राणमय मनोमयङ्गळुक्कु मेम्बट्टवऩै, ऎल्ला असेदऩङ्गळुक्कुम् मेम्बट्ट ऎऩ्ऩै- इप्पडि अवऩुक्कु सर्वविद पोक्यमायिरुप्पदाल् अवऩै विट्टगल्वदु तगादॆऩ्ऱबडि, ऒऩ्ऱै ऒरुवऩै ऎऩ्ऩामे ऒऩ्ऱै ऎऩ्ऱदाल् ऎम्बॆरुमाऩैविड वेऱॊऩ्ऱे इदऩ् पॊरुळाम्। अन्द सन्दर्प्पत्तैयॊट्टि जीवात्म स्वरूबमागुम्। वेऱाऩ जीवात्मावुक्कुत् अवऩोडु ऐक्यम् सरीरात्म पावत्तालेयाम्। ऒऩ्ऱै ऎऩ्ऱ विडत्तिले यन्वयिप्पदाल् तेऩुम्बालु मॆऩ्ऱवाऱु निऩैक्कप्पट्टदु जीवात्म स्वरूबमे। ऎम्बॆरुमाऩुक्कु जीवात्मा तेऩुम् पालुमागिऱदॆऩ्ऱु सन्दर्प्पत्ताल् तॆळियलागुम्। मुदलिरण्डडिगळिल् तऩिमुदलुक्कु ऎऩ्ऱु आऱाम् वेऱ्ऱुमैयिल्लैयागैयाल् ऒऩ्ऱै ऎऩ्बदऱ्कु जीवात्म स्वरूबत्तै मट्टुम् पॊरुळाक्कामल् अन्दर्यामि वरैयिलाऩ पॊरुळैक्कॊण्डदु। ऎऱ्कऩवे सरीरात्मबावम् उणरप्पट्टिरुप्पदाल् तेऩुम् पालुमॆऩ्ऱु पुदिदागच् चॊल्लप्पट्ट पोक्यदैयिलेये इप्पाट्टुक्कु नोक्कु। सर्व कारणमाय् ऎऩक्कु सेषियुमाऩ परमात्मावुक्कु ऎऩ्ऩैच् चिऱन्द पोक्यमागवुम् उणर्न्दु कॊण्डेऩॆऩ्ऱबडि।  
 इन्द आत्मस्वरूबमाऩदु लोगाऩुबवत्तिलुळ्ळ हेयोबादेयङ्गळैप् पोऩ्ऱदऩ्ऱागैयाल् अऱियवरिदाऩ इदऩैयुम् अऱियच्चॆय्द परम कारुणिगऩ् अवऩ् ऎऩ्ऱु आत्मञाऩत्तिऩ् अरुमैयै अरुळ्गिऱार्-
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति यादु यवर्‌ुम् - सकलविधवाद अचेतनगळिग चेतनरिगू, मुनै - कारणभूतनन्नु तानु शिवनुम् पिरमनु आकि-तानू रुद्रन ब्रह्मन आगि, पत-विस्तीर्णवा द तनिमुदलै - प्रधानकारण वस्तुवादवनन्नु, तेनु पालुव 
+कन्न लुम् अवुदुमाकि-जेनुतप्पवू हालू कब्बिनरसवू अमृतवू ऎन्दु स्वीकरिसि, तित्तित्तु-भोग्यवागि ऎण्णॆ ऊनिल्-नन्न शरीरदल्ल, उयिरिल्- प्राणदल्ल, उणर्विनिल्-ज्ञानदल्ल, निन-निन्त, ऒळ्ळॆ-नन्न -आत्मनिगॆ आप्तरात्मनाद अद्वितीयनन्नु, यानुम् तानाय् ऒन्हा नै-नानू ताने आगिबिट्टिरुववनन्नु, उणर्‌न्द्र-तिळिदुकॊण्डॆनु.
+
+ता॥ सकलविध चेतनाचेतन पदार्थगळिगू कारणभूतनागियू, ब्रह्म विष्णु शिवात्मकवाद मूलकारण वस्तुवागियू इरुववनन्नु मधु रेकु सारसुधारसात्मकवॆन्दु स्वीकरिसि, नन्न शरीरदल्लू प्राण दल्लू ज्ञानदल्लि भोग्यवागि निन्तु नन्न अन्नरात्मनागि नाने ऎम्बन्तॆ आगिरुववनन्नु नानु तिळिदुकॊण्डॆनु, 
+344 
+अष्टम शतक
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+The Lord has now made the Āḻvār aware of the fact that his soul is indeed extremely delectable to Him. No doubt, all things and beings, with different forms and names, were ushered in by Him alone, and yet, in the process, He pursued different modes of operation. The ungodly and those not bent towards Him were created solely in the light of their past actions; Brahmā, Rudra and other Devas, hankering after wealth and power, were assigned positions where they could wield such power and command wealth; in the case of the Āḻvār, however, He demonstrated unto him the fact of his soul being exclusively His, highly enjoyed by Him, thereby making him realise that he is not apart from Him, being but His body, an attribute to Him, as whiteness is to a white wall or white cloth. Prior to the dawn of this knowledge, the individual relished the soul as his own and now he relishes the soul as the Lord’s, even as the Lord lavishes his affections on it as His attribute.
 </details>
 </details>

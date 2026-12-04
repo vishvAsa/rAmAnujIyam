@@ -34,6 +34,24 @@ give us your grace, O lord of Thiruppulinguḍi.
 
 “तिरुप्पुळियङ्गुडियल्लि मलगिरुववने\! नीनु मलगिरुव सौन्दर्यवन्नु निन्न भक्तरु नोडुवन्तॆ ऎष्टोकालदिन्द हीगेमलगि अवरिगॆ दर्शनकॊडुत्तिद्देयॆ. निन्न दिव्यशरीरम मृदु वागिरुमदरिन्द निनगॆ ऎष्टु नोवागिरुमदो\! हीगे इन्नॆष्टु काल मलगिरुत्तीयॆ? इदॆल्लवन्नू नीनु निन्नआश्रितरिगागि माडुत्तिद्दीयॆ, हीगॆ मलगिरुमदू अवरिगागिये ऎन्दरू, नीनिन्नु मलगि द्दु साकु. नानू निन्न आश्रितने, आद्दरिन्द इन्नुमेलॆ नीनु ननगोस्कर, निन्ननिद्दॆयिन्द ऎद्दु निनगॆ अनुकूलॆयाद पत्नि लक्ष्मीदेवियॊन्दिगॆ ननगॆ दर्शननीडु, निन्नपत्नि लक्ष्मीदेवियु कमलद हूवि नल्लि जनिसिदवळु. नीनु सुन्दरवाद हागू विशालवाद तावरॆकॊळवन्नू नाचिसुवन्तिरुव कण्णु गळुळ्ळवनु. नीविब्बरू, मूरु लोकगळू निम्मन्नु सेविसुवन्तॆ बिजमाडिसि, नम्मन्नु अनुग्रहिसि, ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+शेषे त्वं दीर्घकालादिह शयनमिदं ते कियन्नं च कालं ध ? श्रीर्म !पुळिट्टु ड्यभिधपुरशयानारज् तु शेषाः । नित्यं चामा वयं ते ! सरसिजनयन ! कृत्यर्प  
+कटाक्ष - रुत्याय श्रीसमेतस्सपदि च जगतां सेव्य एवास पीठे ॥  
+द्वितीय दशक,
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+How is it, my Lord! You do in Tiruppuḷiṇkuṭi repose  
+In one and the same posture ever since You came there,  
+Not minding the pain on Your body exquisite? how long more  
+Will You in this manner lie? May You shed Your grace  
+On us, grown gray in Your service hoary and turn on us  
+Your lotus eyes large; may You with Your lotus-born Spouse  
+Remain seated so as to be adored by the three worlds spacious!
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३६८६ - ०३</summary>
@@ -59,7 +77,7 @@ give us your grace, O lord of Thiruppulinguḍi.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
 
@@ -78,6 +96,7 @@ give us your grace, O lord of Thiruppulinguḍi.
 [^383_2_3_4_2]: द्वयमन्त्रे पूर्वार्धनिश्चयप्रकारेण.
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
 
@@ -85,7 +104,6 @@ give us your grace, O lord of Thiruppulinguḍi.
 
 + हे तिरुप्पुलिगुडि दिव्यदेश में शयन करने वाले नाथ ! ( शयनकालिक सौन्दर्य की दर्शन है चाहने वाले किसी एक भक्त के निमित्त) आप उस शयन समय से लेकर ऐसे ही सो रहे हैं, आगे और कितने दिनों तक सोते ही रहेंगे ? आपके सुकुमार दिव्य विग्रह के हिलने - चलने पर उसका अनुसरण कर अन्तरङ्ग सेवा करके अनादि दास्यभाव से चलने वाले हम सेवकों पर कृपा करें, सरोवर में व्याप्त कमल के समान अपने नेत्रों को खोलकर, कमलवासिनी लक्ष्मीजी के सहित उठकर विशाल, तीनों. लोकों से नमस्कृत होते हुए (दिव्य सिंहासन पर ) विराजमान होने की कृपा कीजिये ॥ ३ ॥
 
-</details>
 </details>
 </details>
 
@@ -134,5 +152,20 @@ give us your grace, O lord of Thiruppulinguḍi.
 नी पळ्ळिगॊण्डिरुक्कुम् अऴगैक् कण्डु, 'किडन्ददोर् किडक्कै' यॆऩ्ऱु कॊण्डाडुगिऱार्गळॆऩ्ऱु अवर्गळुक्काग नी सयऩित्तुक् कॊण्डिरुक्किऱाय्। इप्पडिये यिरुप्पदाल् उऩ् तिरुमेऩि ऒरुबुऱम् तेय्न्दु पुण्बट्टु नोवुऱुमॆऩ्ऱु नाङ्गळ् वरुन्दुगिऱोम्। काट्टिले तवम् पुरिन्दु वरुन्दुवदैये इसैन्द पॆरुमाळिऩ् निलैयैप् पॊऱुक्कामल् तॊडर्न्दु इळैयबॆरुमाळ् तॊण्डु सॆय्ददुबोल् उऩ् तॊण्डै सॆय्दुगॊण्डु परम्बरैयागप् पऴैय वऴि तवऱामलिरुक्कुम् ऎङ्गळुक्कुम् मऩक्लेसम् तीरुम्बडि नी सॆय्यवेण्डुवदु ऎऩ्ऩवॆऩ्ऱाल्, सयऩिक्कामले ऎङ्गळै अऩुक्रहिक्क इरुक्कुम् पिराट्टियैप् पोले नी कण्मलर्न्दवऩागवेयिरुन्दु उडऩे ऎऴुन्दु अवळ् तिरुवुळ्ळत्तिऱ्किणङ्ग अवळोडु वीऱ्ऱिरुन्दरुळ्वदे। अन्दक् काट्चियै इक् किडक्कैक्कु मेलाग ऎल्लावुलगुम् विरुम्बुगिऱबडियाल अदुवे आदरिक्कप्पडवेणुमॆऩ्ऱबडि  
 मुदऱ्पाट्टिले इरुवरुडैय तिरुवरुळैच् चॊऩ्ऩदु उबायदसैयैक् करुदि; इङ्गे इरुवरैच् चॊऩ्ऩदु कैङ्गर्यत्तिऱ्कु इलक्काग ऎऩ्बर्। मङ्गैयुम् नीयुम् ऎऩ्ऱु इरुवरैक्कूऱि इरुन्दरुळायॆऩ्ऱु ऒरुमैयागच् चॊऩ्ऩदाल् अवळ् एऱ्कऩवे वीऱ्ऱिरुप्पदु तोऱ्ऱुम्। अदऱ्कागवे मुदलिलुम् कण्विऴित्तु नी ऎऩ्ऱु तऩियागक् कुऱिप्पिट्टदुमाम्। इप्पडि पिराट्टिक्कुळ्ळ सिऱप्पैक् कुऱिक्कवुम् अवळैयुम् सेर्त्तुच् चॊऩ्ऩदाम्। इम्मूऩ्ऱु पासुरङ्गळिलुम् अऩादियागत् तॊण्डिलीडुबट्टिरुप्पदागत् तम्मैच् चॊऩ्ऩदाल् तम्मैक् कॊण्डाडिऩदागादु। अनन्य कदिगर्गळै अरुळ्वदु अवसियमॆऩ्ऱु वेण्डिऩदागुम्। मुदलिल् अन्दप्पुर परिजऩङ्गळ् तामॆऩ्बदै यऱिवित्तार्। अडिमैयाऩदु सिऱिदुम् तन्नलम् करुदामल् पिऱन्ददु तङ्गळुक्कॆऩ्ऱदैप् पिऱगु तॆरिवित्तार्। इप्पाट्टिल् अवऩ् नोवुऱ्ऱिरुप्पाऩो ऎऩ्ऱ परिवाल् तुणिन्दु वेण्डुगिऩ्ऱमैयै वॆळिप्पडुत्तिऩार्, कण्विऴिप्पदु। तिरुवडिगळैत् तलैयिल् वैत्तरुळ्वदु, वीऱ्ऱिरुन्दरुळ्वदॆऩ्ऱवै मुऱैये वेण्डप्पॆऱ्ऱऩ।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति तिरुप्पुळिद्दु डि - श्री पुळिङ्गुडि क्षेत्रदल्लि, किडाने-शयन माडिरुववने!, किडन्न नाळ्-शयनमाडिद दिन मॊदलु, किडस्टाय्- शयन माडिये इरुत्तीयॆ. र्उ-निन्न, तिरु उडु-दिव्य शरीरवु, अकैयचलिसुवन्तॆ, ऎत्तनै कालम्-इन्नू ऎष्टु काल, किड-शयन माडुवॆयो ! तॊडर् न्नु अनुसरिसिहोगि, कुजीवल्-अन्यरङ्ग कैङ्करवन्नु, शॆय्दु-माडि, तॊल् अनादिसिद्धवाद, अडिमै व.. शेषत्वमार्गदल्लि वरु-बरुव, तॊण्णरो‌ कु-दासभूतराद नमगॆ, अरुळि-कृपॆमाडि, तडकॊळ्-विशालवाद, तामरैन्- तावरॆयन्तॆ इरुव कण्णुगळन्नु, वित्तु-चॆन्नागि तॆरॆदु, नी-नीनु, ऎन्नु - शयनदिन्द ऎद्दु, उ९ - निनगॆ अनुरूपियाद, ताम मुम्-पद्मवॆयाद लक्ष्मीदेवियू, नीरुम्-नीनू, इडकॊळ् मूवुलकुम् - विस्तीर्णवाद मूरु लोकगळू, तॊ-(निन्नन्नु) सेविसुवन्तॆ इरुवरुळाय्-बिजयमाडिरु.
+
+ता॥ श्री पुळिङ्गुडि क्षेत्रदल्लि शयनमाडिरुववने ! नीनु शयन माडिद दिन मॊदलु इदुवरॆगॆ शयनमाडिये इरुत्तीय, हीगॆ ऎष्टु काल पठ्यन्त शयनमाडुवॆयो ? निनगॆ अरङ्ग कैङ्करवन्नु माडुव दासभूतराद नमगॆ नीनु कृपॆमाडि निन्न नयनारविन गळिन्द नम्मन्नु कटाक्षिसि, शयनदिन्द ऎद्दु, निनगॆ अनुरूपॆयाद लक्ष्मीदेवियू नीनू सेरि, मूरुलोकगळिगू सेरागुवन्तॆ 
+बिजयमाडिरि.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) Having set out, in the two preceding songs, his descent from a lineage of devout men engaged unremittingly in the self-less service of the Lord, the Āḻvār now prays unto Him to concede his wish, as follows: The Lord should rise up and turn His sweet glances on him, be seated along with Mahālakṣmī, so as to take service from him and be incidentally worshipped by the denizens of all the three worlds. It is, no doubt, a matter well within the knowledge of the Āḻvār that the Lord, in His Iconic Form, remains, for all intents and purposes, static, without altering the posture, initially assumed by Him. And yet, the Āḻvār would want the Lord to get up, be seated and so on. Actually, his predecessor Tirumaḻicai Āḻvār had similarly entreated Lord Ārāvamutaṉ, enshrined in Tirukkuṭantai (Kumbakonam, in Tamil Nāḍu) to get up and address a few words to him. However, when, in response, the Lord rose from bed a little, the Āḻvār would not be a party to the Lord disturbing Himself from His much-needed rest and therefore, requested Him to speak without getting up. The Lord is seen there, down to this day, in a posture midway between lying and sitting.
+
+\(ii\) The Āḻvār would appear to have been thinking on these lines: “It is just possible that the Lord in Tiruppuḷiṅkuṭi assumed the lying posture, in response to the request of an ardent devotee. And now, the Āḻvār finds that the Lord has been lying in the same posture far too long, much to His discomfort, and very much wishes that He should certainly readjust the posture, so as to secure physical relief, the more so, when a request to this effect is made by a devotee of his calibre.” Did not Āṇṭāḻ and her confreres request Lord Kṛṣṇa to get up from bed and walk down to the drawing room to grant them audience, duly seated on the throne?
 </details>
 </details>

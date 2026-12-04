@@ -38,6 +38,21 @@ at the feet of the dear lord in these three big worlds.
 
 आऴ्वाररु मत्तॆ तिविक्रमवतारवन्नु कॊण्डाडुत्तारॆ. मूरु लोकगळन्नु व्यापिसुवन्तॆ बृहत्तागिबॆळॆद वामनब्रह्मचारियु तानुआरम्भिसिद कार्यम, अन्दरॆ देवतॆगळन्नु रक्षिसुव कार्यम सफलवागि मुगिदिद्दरिन्द दॊड्डरूपवन्नु तळॆदु बॆळॆदनन्तॆ. अदरिन्द तानु बहळ सन्तोषपट्टनन्तॆ .
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+त्रैलोक्यव्यापि - दिव्य- स्वतनुरयमहो ! वामनो ब्रह्मचारी मन्नाथोऽम्भोधिमन्थो मणिनिभ इह भात्येव शित्तार् तटेऽसौ ॥ श्रीरम्याद्रीश - पुर्यां क्रमुकसुकदली-नारिकेलादि-रम्ये देशे ऽस्याङ्घ्रिद्वयं मे शरणमिह हरेनीन्यदित्येव सत्यम् ॥  
+* मलै पालदेशे प्रसिद्धमिदं शेमूकु नूरु दिव्यक्षेत्रम् |
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Refuge have I none but the pair of feet of my Lord,  
+Who stays in Tirucciṟṟāṟu with orchards, fine and fertile,  
+In all His true splendour, the Benefactor great, Who did unto me reveal  
+His emerald Form lovely, Vāmana, my Sire, Who grew big and spread  
+All the worlds over, who the bellowing ocean once churned.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३५९९ - ०४</summary>
@@ -68,7 +83,7 @@ at the feet of the dear lord in these three big worlds.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
 
@@ -86,6 +101,7 @@ at the feet of the dear lord in these three big worlds.
 [^4_4_1]: परत्वमिति मूले दृश्यते ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
 
@@ -93,7 +109,6 @@ at the feet of the dear lord in these three big worlds.
 
 + विशाल तीनों लोकों में व्याप्त महास्वरूप होकर बढ़ने वाले वामन ब्रह्मचारी मेरे नाथ, गरजने वाले समुद्र को मथने वाले, सुन्दर नीलमणि सदृश विग्रह वाले मेरे स्वामी, सघन फल पुञ्जों से युक्त केला सुपारी और नारियल के वृक्षसमूहों से परिवेष्टित तिरुच्चङ्गनूर के अन्तर्गत तिरुच्चित्तार दिव्य- देश में भक्तों के द्वारा विदित होकर पूर्णरूप से विराजमान मेरे स्वामी के युगल चरणारविन्द को छोड़- कर अन्य एक भी मेरा रक्षक नहीं हैं ॥ ४ ॥
 
-</details>
 </details>
 </details>
 
@@ -135,5 +150,23 @@ at the feet of the dear lord in these three big worlds.
 मिगप्पॆरिय मूवुलगैयुम् निऱैयुम्बडियाऩ तिव्यत्रिविक्रमावदारत् तिले प्रह्मरुत्रादिगळुक्कुम् मेम्बट्टवऩागत् तऩ्ऩैक् तॆळिवित्तु अदऩ् मूलम् सर्वस्वामियाऩवऩ् मिगच् चिऱिय माणियाय् मावलियै आळाक्किक् कॊण्ड वण्णम् ऎऩ्ऩैयुम् आळाक्किक्कॊण्डाऩ्, अदुबोल् तेवासुरर् कळ् कडल् कडैय माट्टामे किडन्द पोदु ताऩे कडैन्दु तऩ् अऴगिय करुमाणिक्कवुरुविऩ् निऴल् पाऱ्कडलॆल्लाम् परवुम्बडियिरुन्द मूर्त्तियिलुम् ऎऩक्कु स्वामियागत् तोऩ्ऱिऩाऩ्। इदु इमैयवरप्पऩ् मूर्त्तियाऩबडियाले। पॆरिय मरत्तिऩ् किळै इलै पऴम् मुदलाऩ अंसम् नुण्णिय विदैयिऱ् पोल्, इदिल् ऎल्ला मूर्त्तियुम् तोऱ्ऱुम्। अन्दन्द कालङ्गळिल् अवऩ् पट्ट पाडुगळुक्कु वरुन्दि, नाऩ् अरुगिलिरुन्दाल् ऎऩ्ऩालियऩ्ऱ अडिमै सॆय्दिरुप्पेऩे, तेवादिगळ् अवऩिडम् वेलै वाङ्गिक् कॊळ्गिऱार्गळल्लदु अवऩदु मॆऩ्मैयुम् सेषित्वत्तैयुम् निऩैत्तु वॆऱुमऩे इरुक्कवेण्डुगिऱार्गळल्लर्। ऎल्लाम् तङ्गळ् पलऩिल् नसैयिऩालेये ऎऩ्ऱु निऩैत्तिरुन्देऩ्। अवऩ् ऎऩ् मऩम् अऱिन्दु, ताऩ् सॆय्युम् इन्द लीलैगळॆल्लाम् तऩक्कु मिगवुम् इष्टमॆऩ्ऱुम्, इवऱ्ऱैच् चॆय्वदाल् सिऱिदुम् कळैप्पिल्लैयॆऩ्ऱुम् तम् मॆय्म्मैयै इन्दत् तिरुच्चॆङ्गुऩ्ऱूर् मूर्त्तियैक्कॊण्डे अऱिवित्ताऩागैयाल् इन्द मूर्त्तियिऩ् अडियिणैये ऎऩक्कुत् तञ्जमुम् प्राप्यमुम्। उण्मैयाय् अम्मूर्त्तियिऩ् सन्निदाऩत्ताले यऩ्ऱो इव्वूर्, कुलैगळ् निऱैन्द वाऴै पाक्कुत् तॆऩ्ऩै मरङ्गळ् माडन्दोऱुम् विळङ्ग तॆऩ्दिक्कुक्कुत् ताऩ् अणियॆऩ्बदु मॆय् ऎऩ्ऱऱिविक्किऱदु। इप्पडि ऎऩक्कु उदविऩवऩ् तिरुवडियै नाऩ् विडेऩॆऩ्ऱबडि।  
 मॆय्मैये ऎऩ्ऱ विडत्तिल् मॆय्मॆये ऎऩ्ऱ पाडामागिल् मॆय् ऎऩ्बदै इरण्डु तरमागच् चॊऩ्ऩदाय्, इदे माऱाद उण्मै यॆऩ्ऱु तिडप् पडुत्त वामॆऩ्ऱु साक्षात्स्वामियुरै। पिऱिदिल्लैयॆऩक्कु ऎऩ्बदैप् पासुरक्कडैच् चॊऱ्कळोडु पूट्टुग। अडियिणैयल्लदोर् पिऱिदु अरणिल्लै। आसार्यादि कळाऩ अरण् वेऱु उण्डॆऩ्ऱालुम् अवै इव्वडियिणैबोल् ऒप्पऱ्ऱऩवल्ल। इवै मूलमे अवैयुम् अरणागुम्। अडियिणै। तिरुच्चॆङ्गुऩ्ऱूर् तिरुच्चिऱ्ऱाऱु ऎऩ्ऱ इरण्डैप् पोल् इव्वडिगळुम् इणैन्दु ओररणागिऩ्ऱऩ।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र पॆरियमूवुलकुम् - विशालवाद मूरु लोकगळू, निष्क्रिय पूर्णवागुवन्तॆ, पेर् उरुवम् आय्-महारूपवुळ्ळव नागि, निमिर्‌ - बॆळॆद, कुतियमाण् - वामन ब्रह्मचारियाद, ऎर्मा-नन्न स्वामियाद, कुरै कडल्-घोषिसुत्तिरुव समुद्रवन्नु, कन-कडॆद, कोल-रमणीयवाद, माणिक्क -माणिक्य वर्णनाद, ऎन्न र्मा - नन्न स्वामियाद, शॆटिकुलै-निबिडवाद (हण्णिन) गॊनॆ युळ्ळ, व्याघ्र-बाळॆयू, कमुकु-अडिकॆयू, तु-तॆङ्गू, अणिशू- 
+
+298 
+अष्टम शतक, 
+सालुगळागि अलङ्कारवागि सुत्तलू इरुव, तिरुच्चॆ ब्यानर्-श्री रम्याद्रीशपुरियल्लि, तिरुच्चि - श्री लघुनदीतीरदल्लिरुववरु, अतिय-तिळियुवन्तॆ, मॆय्‌ये-सत्यवागिये, निन-निन्तिरुव, ऎम्पॆरुर्मा - नम्म स्वामिय, अडियि-पादयुगळवु, अल्लदु- अल्लदॆ, पिरिदु-बेरॆ, ऎनक्कु ननगॆ, ओर् अरण् इल्लि-ऒन्दुरक्षक वस्तुविल्ल.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) If, as a tender Babe, the Lord could hold in His stomach all the worlds, where was the need for Him to grow big and span all the worlds in three strides, instead of doing it in His diminutive Form as Vāmana, with which He had demanded the gift of land from Bali? The great Nampiḻḷai has a ready answer, admirable as usual. The expansion of the Lord’s Form into Tṛvikrama, was due to the exuberance of His joy in having accomplished the mission for which He incarnated.
+
+\(ii\) Whenever the episode of the churning of the ocean is alluded to, the Āḻvār invariably feels why the Lord, of remarkable tenderness, should have under taken all the trouble, when there were large numbers of Devas and Asuras, rugged enough, for the job. Actually, those guys, with all their complement, were not equal to the task and the Lord had to assume two different forms and join both the groups, so as to put His own shoulders to the wheel and deliver the goods.
+
+\(iii\) The Lord of such great prowess has manifested Himself in all His pristine splendour in the Iconic Form in which He stays at Tirucceṅkuṉṟūr Tirucciṟṟāṟu, so that every one could recognise Him as the Supreme Lord.
 </details>
 </details>

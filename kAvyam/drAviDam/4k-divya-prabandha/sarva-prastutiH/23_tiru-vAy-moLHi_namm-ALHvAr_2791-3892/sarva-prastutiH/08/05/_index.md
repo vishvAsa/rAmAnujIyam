@@ -4,6 +4,14 @@ title = "+०५ मायक्कूत्ता\\! वामना\\!"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+आश्चर्येहान्वितत्वात् शुभमकुटतया स्वाम्यतोऽब्धौ शयित्वाज्  
+जीमूतश्यामलत्वात् श्रितसुलभतया पद्मसूर्योपमाङ्गात् ।  
+सारथ्यात् पाण्डुसूनोर् अवनिभरहृतेर् अन्तरात्मत्वयोगाज्  
+जीवापेक्षाप्रतीक्षो भवति तदवने श्रीधरश् चेत्यभाणि ॥ (8-5) 96
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 सुक्षेम सुन्दरतनुम् परिलिप्सुरीशं  
@@ -14,12 +22,13 @@ title = "+०५ मायक्कूत्ता\\! वामना\\!"
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००, प्रवेशम्)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ५</summary>
 
 पूर्व द्वाभ्यां दशकाभ्यां भगवत्-तत्त्वम् अन्यैर् नश्येद् इत्य् अप्रीतो जातः; अत्र स्वस्यार्तनादेन तन् नाशयितुम् इच्छति । पूर्वस्मिन् दशके तस्य स्नेहिनः सन्तीति निवृत्तभयो विग्रह-सौन्दर्यम् अन्वभवत्; तत्-सौन्दर्यम्, मनसि 'उज्ज्वलतया मन्-मनस्य् अन्तः स्थितम्' (स॰ ८.४.८) इत्य् उक्त-प्रकारेण [[स्त्रोतोरूपेण|स्रोतोरूपेण]] स्थितं, बाह्य-संश्लेषापेक्षा जाता, तस्यालाभेन, 'पूर्वम् अनुभूताः क्लेशाः सर्वे ऽपि किंचिद् अपि न, अत्र कला-मात्रं न भवतीति वक्तुं योग्या जाताः, एवम् अवसन्नो दवानल-कवलिता इव तप्तः, स्वस्माद् अधिक-व्याकुलैः करणैर्युक्तः, 'मम श्रमः सर्वो ऽपि यथा निवर्तेत तथा दिव्यायुधैः सहागन्तव्यम्, सुन्दरेण श्री-किरीटेन सहागन्तव्यम्, मेघवद् आगन्तव्यम्, सुन्दर-विग्रहेण सहागन्तव्यम्, उदय-समये आदित्यवन् महत्या कान्त्या सहागन्तव्यम्' इतीवाक्रुश्य, पुनर् अपि तेन आगत्य मुखाप्रदर्शनात्, वयम् अनेन क्लेशेन सह नक्ष्याम इति क्लेशेन समापयति ।
 
+</details>
 </details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ५</summary>
@@ -28,5 +37,9 @@ title = "+०५ मायक्कूत्ता\\! वामना\\!"
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+In the third decad of this centum, the Āḻvār grew apprehensive of the safety of the Lord of exquisite charm, moving along in this wicked land alone and unattended. The Āḻvār could, however, regain his composure, shaking off the fear in question, on the assurance given by the Lord, vide VIII-3-10. The following decad revealed an Āḻvār, fully relieved of his erstwhile fears, but the intense mental enjoyment of the Lord’s regal Form, enchanting every inch, resorted to by the Āḻvār in VIII-4-7, once again resulted in a deep yearning, an insatiable longing for external perception of the Lord’s Form, as envisioned by him and getting locked in His sweet embrace. Non-fulfilment of his longing has consigned the Āḻvār to the bottom-most depths of dejection, the like of which has not been witnessed in the earlier decade. He cries out, like unto one bodily trapped in a forest fire and his limbs appear to be even more worn out than their owner. The Saint beckons the Lord to appear before him in all His regal splendour, wearing His crown, tall and majestic and moving along, like the exhilarating rain-cloud, the rising Sun, so on and so forth. The Lord did not, however, respond and so, this decad ends on a despondent note, the Āḻvār being led to believe that he would just pass away, immured in grief.
 </details>
 </details>

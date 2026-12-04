@@ -32,6 +32,20 @@ How can I describe the tricks of my dark-colored Kaṇṇan?
 
 नन्नन्नु दासनागि स्वीकरिसि, अदन्नु दॊड्ड उपकारवॆन्दॆणिसिद स्वामियु नन्न मेलॆ कृपॆ यन्नु सुरिसुत्ता नन्न मनस्सिनल्लि हॊक्कु, नन्न शरीरवन्नू, आत्मनन्नू प्राणगळन्नू सेरिये उण्डु अनुभविसिदनु. नानुअल्पनु. आदरू अदन्नु परिगणिसदे नन्नन्नु स्वीकरिसिदनु सम्पद्भरित वाद हागू सुन्दर तोटगळिन्द कूडिद तिरुक्काट्करैयल्लिरुव नन्नस्वामिये नीलमेघ श्याम नाद कृष्णनु. अवनु माडिद चेष्टॆगळु ऒन्देऎरडे? मॊदलु नन्नन्नु तन्न दासनागिसि कॊळ्ळु वन्तॆ बन्दवनु, नन्तर ननगॆ दासनागिरुवन्तॆ, तोरिकॊण्डु नन्नआत्मावन्न प्रीतिसि अनुभविसि द्देनो सरि. आदरॆ अवन अनुभवक्कॆ विरोधवाद ई शरीरवन्नू प्राणगळन्नू तन्न वशवन्नागि ये माडिकॊण्ड, अवन चेष्टितगळन्नु नानु हेगॆ वर्णिसलि.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+चित्र प्रविश्य मम कारुणिकशरीरं चात्मानमप्यहह! मे स्वयमेव भुक्ता । रम्याढकारॆ विभुर्जलदाभमूर्ति! कृष्णस्य तस्य विविधा हि चकास्ति माया ।
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+How stealthy indeed are the ways of the dark-hued Lord!  
+Kaṇṇaṉ, my Sire, Who in Teṉkāṭkarai dwells amid lovely orchards,  
+Entered my heart as if to bestow on me His grace  
+And reclaim me, His vassal, but He did on me pounce,  
+My body foul and soul dear alike, with delight immense,
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३७३२ - ०५</summary>
@@ -57,7 +71,7 @@ How can I describe the tricks of my dark-colored Kaṇṇan?
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
 
@@ -76,6 +90,7 @@ How can I describe the tricks of my dark-colored Kaṇṇan?
 [^448_5]: प्रारम्भे ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
 
@@ -83,7 +98,6 @@ How can I describe the tricks of my dark-colored Kaṇṇan?
 
 + कृपा करने का अभिनय करते हुए मेरे भीतर प्रवेश कर, मेरे शरीर और आत्मा दोनों का एक साथ भोग (अनुभव) करने वाले, शोभा -समृद्धि से युक्त उद्यानों से परिवृत सुन्दर तिरुकाट्करै दिव्यदेश में विराजमान मेरे स्वामी, श्यामलविग्रह ( श्यामसुन्दर ) मेरे कृष्ण की कपटपूर्ण चेष्टायें कैसी विचित्र हैं ? ( सेवा कराने के बहाने हृदय में प्रवेश कर स्वयं सेवा में लग जाना यही कपट है ) ॥ ५ ॥
 
-</details>
 </details>
 </details>
 
@@ -123,5 +137,18 @@ How can I describe the tricks of my dark-colored Kaṇṇan?
 कळ्वङ्गळ् ए।-क्रुत्रिमङ्गळे इवै।  
 तऩ्मै पॆऱुत्तित् तऩ् ताळिऩैक्कीऴ् कॊळ्ळुमप्पऩ् वल्विऩैयाराऩ उयिर्गळुक्कु अवर्गळिऩ् सुयनिलैमैक्केऱ्प ऎव्वळवु अरुळ् सॆय्यक्कूडुमो अव्वळवु सॆय्वदागिल् तिरुवरुळाम्। अदऩैच् चॆय्बवऩ्बोल् तोऩ्ऱि ऎऩ्ऩुळ् पुगुन्दाऩ् - अवऩुक्कु ऎऩ्ऩै अव्विदमाक्कामल्, इन् निलैयिलेये इव्वुयिर् अरुमैयागवुम् इप्राक्रुद उडले पोक्यमागवुम् तोऩ्ऱिऩदाल् इवऱ्ऱैत् ताऩ् सिऱप्पाग अऩुबविक्कलाऩाऩ्। अन्द अऩुबवत्तिऩाल् उण्डाऩ पुगर् तोऱ्ऱत् तिरुक्काट्करैयिल् विळङ्गुगिऱाऩ्। इप्पुगराल् अवऩ् तिरुमेऩि करुमै वळरप् पॆऱ्ऱदु। अवऩ् तिरुमेऩिये पिराट्टियिऩ् करुनैदल् पोऩ्ऱ कण् पार्वैगळ् कालमॆल्लाम् पडिवदालुम् पसुन्दुऴाय् मालैगळिऩ् सेर्त्तियालुम् नाबिक्कमलम् वनमालै मुदलिय पुष्पङ्गळिऩ् तेऩ् अरुन्दत् तिरण्डु तिरिगिऩ्ऱ वण्डुगळिऩ् ऒळिगळालुम् एऱ्कऩवे कऩमाऩ करुनिऱम् कॊण्डदॆऩ्बर्। 'लक्ष्मी नेत्रोत्पलच्री' ऎऩ्ऱ श्रीदेसिग च्लोगम् काण्ग। इप्पोदु ऎऩदु सेर्क्कैयालाऩ कऩमाऩ कळिप्पिऩाल् वळर्च्चियुऱ्ऱदु इदऩ् सेर्त्तियिऩाल् अव्वूर् सोलैगळ् सॆऴित्तुत् तिरु वळर्न्दु विळङ्गुगिऩ्ऱऩ काण्मिऩ्। एऩ् ऎऩक्कु उबगारम् सॆय्गिऩ्ऱवऩ् पोल् वरवेणुम्; नेर्माऱाग इरुप्पदैये उण्डु एऩ् कळिक्कवेण्डुम्। इक्कळ्वङ्गळैक् काणुम्बोदु इवऩ् नङ्गण्णऩ् ताऩे- अवऩुक्कॆल्लाम् तगुमॆऩ्ऱे तॆळिन्देऩॆऩ्ऱबडि। तिरुवरुळ् सॆय्बवऩ् पोल ऎऩ्बदै (७) मेले 'आट्कॊळ्वाऩॆत्तु' ऎऩ विरिप्पर्
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र। तिरुवरु-महोपकारवन्नु, शॆम्‌बर्वपोल - माडुव वनन्तॆ, ऎन्नुळ्पुकुन्नु - नन्न मनस्सिनल्लि प्रवेशिसि, उरुवमुम्- शरीरवन्नू, आरुयिरु-आत्मवस्तुवन्नू, उडनॆ उर्ण्णा (विभाग विल्लदन्तॆ) भक्षिसिदनु. (इवॆल्ला) तिरुवळर्-सौरभरितवाद, शोलॆ- उद्यानगळुळ्ळ, र्तॆ-रम्यवाद, कारॆ - तिरुक्काळरैयल्लिरुव, ऎं अर्प्प-नन्न स्वामियाद, करुवळ मेनि-नीलवर्णदिन्द भरितवाद मूर्तियुळ्ळ, ऎ कर्ण्ण- नन्न कृष्ण स्वामिय, कळे-माया 
+चेष्टितगळे अल्लवॆ !
+
+ता॥ महोपकारवन्नु माडुववनन्तॆ नन्न मनस्सिनल्लि प्रवेशिसि नन्न शरीरवन्नू आत्मवस्तुवन्नू कूड ऒट्टिगॆ भक्षिसिदनु. इवॆल्ला सुन्दरोद्यान भरितवाद तिरुक्काळरैयल्लि वासमाडुव नन्न नाथ नाद नीलमेघवर्णनाद कृष्णस्वामिय मायाचेष्टितगळे अल्लवॆ !
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+The Lord sheds His grace, according to the Āḻvār, when He takes service from him, true to his essential nature. The Āḻvār welcomed the Lord’s entry into the interior of his heart, thinking that it would help to sustain his basic stance, as His exclusive vassal from time immemorial. But what actually transpired sent him aghast. Prior to the dawn of true knowledge of his essential nature and his relationship unto the Lord, the Āḻvār mistook his body for the soul and lavished his affections on it (body). But the spiritually regenerated Āḻvār would hate it, as something foul, full of dirt, as set out in the opening song of his very first hymnal (Tiruviruttam). And yet, the Lord, in His unbounded love for the Āḻvār, took to his body also with great relish, making the Āḻvār look on Him with bewildering excitement.
 </details>
 </details>

@@ -4,6 +4,14 @@ title = "+०४ पुहऴुनल्लॊरुवनॆन् हो"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+भूतैस् तत्-कार्य-भूतैः, शुभ-निज-वपुषा, दीप्तिमद्भिः पदार्थैः,  
+पथ्याऽऽस्वादोपपन्नैः, श्रुति-मुख-सुभगाशेष-शब्द-प्रपञ्चैः ।  
+नानाकारैः पुम्-अर्थैर् जगद्-अधिपतिभिश् चेतनाचेतनौघैर्  
+**जुष्टं**, दोषैर् अदुष्टं, निखिल-तनुतया **सम्प्रतुष्टाव तुष्टः** ॥ (3-4) 37
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 सर्वं जगत् **समवलोक्य** विभोः शरीरं  
@@ -26,7 +34,7 @@ title = "+०४ पुहऴुनल्लॊरुवनॆन् हो"
 अनुबात्यत्तिले अन्तर्प्पूदमायिरुक्किऱबडियैयुम् अनुसन्दित्तु कृतार्त्तराय्, पारित्तबडिये ऎल्ला अडिमैयुम् सॆय्यमाट्टामैयालुम्, अवऩ्दाऩ् \_कोवैवाया\_(४-३)ळिऱ्पडिये ऒऩ्ऱैये ऎल्ला अडिमैयुमागक् कॊळ्ळुम् स्वबावऩागैयालुम्, वासिगमाऩ अडिमैयिले प्रत्रुत्तराय्, महावादत्तिल् फलोपातानम् पण्णुवारैप्पोले, अत्तैच्चॊल्लुवेऩो? इत्तैच्चॊल्लुवेऩो? ऎऩ्ऱु इङ्ङऩे अलमरुगिऱार्। आग, इत्ताल् – \_वऴुविला अडिमैसॆय्यवेण्डुम् नाम्\_ (३-३-१) ऎऩ्ऱु ताम् पारित्तबडिये अडिमैसॆय्दु तलैक्कट्टुगिऱार्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ४</summary>
 
@@ -45,6 +53,7 @@ title = "+०४ पुहऴुनल्लॊरुवनॆन् हो"
 एतज् जगति प्रधाना ब्रह्मादयः, तेषां सर्वेषां कारण-भूतौ प्रकृति-पुरुषौ, एतत्कृत्स्नविभूतिकः, एतद्-अन्तरात्मतयाानुप्रविश्यैतैर् मिलित्वा स्थितो ऽप्य् एतद्-गत-दोषैर् असंस्पृष्टः, "अनश्नन् अन्यः" (मु॰ ३.१) इत्युक्त-प्रमाण-बलेनास्य चेतनस्य अवश्यम्भाविभिः सुखित्व-दुःखित्वादिभिस् संस्पर्श-मात्रेण विना, नियामकत्व-प्रयुक्तौज्ज्वल्यवान्; विभूतौ तत्तत्-पदार्थ-वाचक-शब्दानाम् अचित्-तदभिमानि-जीव-प्रदर्शन-द्वारा तदन्तर्यामि-परमात्मानं प्रदर्श्यैतत्-सङ्घात-वाचकत्वेन तस्मिन् पर्यवसानात्, असाधारण-नारायणादि-शब्दे विभूति-वाचक-शब्दैश् चाविशेषेण सर्व-शब्दः स एव प्रतिपाद्यते इत्य् एतान् आकारान् इयं च विभूतिर् बहिर्गता तम् अतिक्रम्य न भासते, किन्तु कण्ठ-धृत-मालेवानुरूपानुभाव्यो ऽन्तर्भूता वर्तते इतीमम् अर्थं चानुसन्धाय कृतार्थः सन् मनोरथ-प्रकारेण सर्वं दास्यं च कर्तुम् अशक्ततया तस्य च "बिम्बाधरायै" (स॰ ४.३.१) प्रकारेणैकस्यैव सर्व-दास्यत्वेन स्वीकर्तृत्व-स्वभावत्वाद् वाचिक-कैङ्कर्ये प्रवृत्तः, महावाते फलोपादान-कृद् इव तद् वदाम्य् एतद् वदामि किम् इत्य् एवं व्याकुली भवति । तथा च, अनेन "अप्रच्युति-कैङ्कर्यं कर्तुं वाञ्छामो वयम्" (स॰ ३.३.१) इति स्वकृत-मनोरथ-प्रकारेण दास्यं कृत्वा समापयति ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ४</summary>
 
@@ -54,5 +63,11 @@ title = "+०४ पुहऴुनल्लॊरुवनॆन् हो"
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+In the preceding decad, the Āḻvār was all agog to serve the Lord, at all times and in every conceivable manner, without break or blemish. Profoundly impressed by the intensity of the Āḻvār’s yearning for Divine service, the Lord very much wished to make his task easy and so threw into focus His unique faculty of omnipresence, *pervading all things, all over* and *at all times*. Coming face to face with the Lord’s immense ubiquity in various forms, the Āḻvār was in the same predicament as the one gathering the fruits dropped down the trees in a violent gale, finding it difficult to pick and choose. The phenomenon before him was so amazing and of such astounding dimensions that the Āḻvār, who resorted to singing the Lord’s glory (which is also a form of service, namely, service by word of mouth—Vācika Kaiṅkarya), just didn’t know where to begin and what to say. It is the Lord’s immanence that the Āḻvār attempted to sing about, in this decad.
+
+One of the Lord’s several names is ‘Ananta’, the endless. He is limitless and immeasurable, not being circumscribed by space and time. The unique feature about the Supreme Lord, Mahāviṣṇu is that He is not only not circumscribed by space and time but He also abides in all, without any exception, the sentient beings and non-sentient things, one and all, constituting, as it were, His bodies. This is, in fact, the keynote of Viśiṣṭādvaita philosophy. The ‘Śarīṛa-Śarīri bhāva’. This was mentioned in passing, in the first decad of the first centum itself. And now, this is being elaborated upon, in this decad.
 </details>
 </details>

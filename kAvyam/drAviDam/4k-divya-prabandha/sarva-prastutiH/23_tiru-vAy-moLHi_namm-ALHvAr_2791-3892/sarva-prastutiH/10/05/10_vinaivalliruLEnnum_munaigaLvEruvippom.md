@@ -30,6 +30,19 @@ will give you no trouble and disappear.
 
 प्रीतियिन्द ध्यानमाडि.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+पलायन्ते हि पापानि चाज्ञान- रुचि - वासनाः । आराध्य नूतनैः पुष्पैर्नाथं चिन्तयतानिशम् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Sins in their multitude and nescience dense,  
+Shall, in sheer fright, clear out,  
+When you on the Lord Supreme meditate  
+And worship Him with nice flowers, fresh from ponds.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८३६ - १०</summary>
@@ -58,7 +71,7 @@ will give you no trouble and disappear.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
 
@@ -73,6 +86,7 @@ will give you no trouble and disappear.
 [^5_10_2]: वाराहे, 'धातुसाम्ये स्थिते स्मर्ता' इत्यादि ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
 
@@ -80,7 +94,6 @@ will give you no trouble and disappear.
 
 + सरोवर में उत्पन्न उत्तम पुष्पों को समर्पण कर सर्वेश्वर का स्मरण करो; पुण्य-पाप रूपी कर्म, घोर अन्धकार (प्रबल अज्ञान) देह-सम्बन्ध, रुचि-वासना ये सब डरकर भाग जायेंगे ॥ १० ॥
 
-</details>
 </details>
 </details>
 
@@ -117,5 +130,23 @@ will give you no trouble and disappear.
 मुऩै ऎऩ्बदऱ्कु तिरळ् ऎऩ्ऱु पॊरुळ् उरैप्पर् इदऱ्कु पगै पगैप् पुलमॆऩ्ऱ पॊरुळ् उण्डु। नञ्जीयरुम् 'प्रदिबन्दङ्गळाय् मिक्किरुन्दुळ्ळ ऎऩ्ऱुरैत्तार्। मुऩै  
 ऎऩ्ऱु मुगमाय् मुगम् कॆट्टुप्पो मॆऩ्ऱुम् ईट्टिलुरैत्तार्, नॆडियाऩ्, नीण्डवऩ् सर्वेच्वरऩ् तीर्क्कमाऩ अऩ्बुडैयऩ्
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति एनै-पापगळू, वल् इरुळ् - प्रबलवाद अज्ञानवू ऎन्नु म्-ऎम्ब मुनैकळ् - संसारबन् रुचि वासनादिगळु, वॆरुवि 
+556 
+दशम शतक. 
+प्रोम्-तावे भयदिन्द ओडिहोगुवुवु. शुनै - जल प्रदेशगळल्लि रुव, न मलरिट्टु- ऒळ्ळे पुष्पगळन्नु समर्पिसि, नॆडियाने - भक्त वत्सलनाद स्वामियन्ने, निनैर्वि-स्मरिसिरि,
+
+तागि सकल पापगळू, प्रबलवाद अज्ञानवू, संसारबद्ध रुचि वासनादिगळू-ऎल्लवू तावे भयदिन्द ओडिहोगुवुवु, नीवु जलप्रदेशगळल्लिरुव ऒळ्ळे पुष्पगळन्नु समर्पिसि भक्तवत्सलनाद स्वामियन्ने स्मरिसि आराधिसिरि, 
+e
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) While the first song of this decad is in elucidation of ‘Tirumantra’ and the seventh deals with ‘Dvaya’, the ‘Mantra Ratna’ the later songs of this decad have a bearing on ‘*CARAMA ŚLOKA*’ (Bhagavad Gita XVIII-66), wherein Lord Kṛṣṇa assured Arjuna of release from all sins (Sarva pāpebhyo mokṣayiṣyāmi).
+
+\(ii\) The Āḻvār calls upon people to worship the Lord with flowers, easily procured from ponds, and even if this slight effort is not possible, they will do well to just meditate on the Lord Who keeps thinking of His subjects all the time and leads them on to exalted positions (Ahaṃ smarāmi Madbhaktaṃ nayāmi paramāṃ gathiṃ).
 </details>
 </details>

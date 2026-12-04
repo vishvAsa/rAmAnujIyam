@@ -38,6 +38,21 @@ their karma will go away:
 
 मळॆ तप्पदिरुव तम्पाद मत्तु सुन्दरवाद पर्वतवाद तिरुवॆङ्कटगिरिय स्वामियन्नु कुरितु नीरु तप्पदिरुव \(जलसमृद्धवाद\) सुन्दरवाद हूगळ उपवनगळिन्द सुत्तुवरिदिरुव तिरुक्कूरु हूर् नगरिय कारिमार दम्पतिगळ मगनाद शठगोपनु \(नम्माळ्वाररु\) हेळिद ऒन्दु साविरदल्लि ई हत्तरिन्द परिमळ तप्पदिरुव हूविनल्लि वासिसुववळु पापगळन्नु तीरिसुत्ताळॆ. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+ज्ञातुं दुश्शकमच्युतं हि जगतो नाथे हरिं श्रीधर स्तोतुं चक्रधरं च दिव्य कुरुकापुर्याश्शठारिः प्रभुः । साहस्रं शुभदिव्यपच कुसुमावल्यात्मकं व्यातनो- तत्रेदं दशकं कुरङ्गपुरगं ज्ञात्वा जना वैष्णवाः ॥  
+अथ पञ्चमशतके
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Lakṣmī, the lotus-born, of perpetual fragrance, will help those that learn  
+These songs ten, out of the thousand composed by Caṭakōpaṉ,  
+Of Kurukūr, with perennial water and big gardens,  
+Full of flowers lovely, lauding the Lord at Vēṅkaṭam, the mountain  
+Cool and lovely, with continual rain, to get rid of all sins.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३१७७ - ११</summary>
@@ -181,7 +196,7 @@ their karma will go away:
 **\*\*\*\*\*\***
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
 
@@ -197,14 +212,6 @@ their karma will go away:
 
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
-
-भावार्थ — उपसंहार में, इस दशक के अभ्यास करने वाले सज्जनों को श्रीमहालक्ष्मीजी, अपने ही आश्रित मानकर उनके समस्त दुःखों को दूर करदेंगी; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
-
-+ निरन्तर बरसने वाले मेघों से आच्छादित शीतल सुन्दर वेंकटाचल के स्वामी भगवान् को लक्ष्य कर, सजल विकसित पुष्पोद्यानों से परिवेष्टित श्रीकुरुकापुरी के कारितनय, मारसंज्ञक श्रीशठकोप मुनि के द्वारा निर्मित सहस्रगीति के अन्तर्गत इस दशक के अभ्यास से नित्य सुगन्धयुक्त कमल पुष्प में निवास करने वाली महालक्ष्मीजी, पाठकों के भगवदनुभवविरोधी समस्त प्रतिबन्धकों को निवृत्त कर देंगी ॥ ११ ॥
-
-</details>
-
 <details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
 
 द्रविडोपनिषत्सङ्गतिः
@@ -217,6 +224,14 @@ their karma will go away:
 कृष्णे स्तुत्यादिभाजां शठरिपुरवदद्धभ्यतां निन्दिताभ्यः ॥३६॥
 
 </details>
+</details>
+
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+
+भावार्थ — उपसंहार में, इस दशक के अभ्यास करने वाले सज्जनों को श्रीमहालक्ष्मीजी, अपने ही आश्रित मानकर उनके समस्त दुःखों को दूर करदेंगी; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
+
++ निरन्तर बरसने वाले मेघों से आच्छादित शीतल सुन्दर वेंकटाचल के स्वामी भगवान् को लक्ष्य कर, सजल विकसित पुष्पोद्यानों से परिवेष्टित श्रीकुरुकापुरी के कारितनय, मारसंज्ञक श्रीशठकोप मुनि के द्वारा निर्मित सहस्रगीति के अन्तर्गत इस दशक के अभ्यास से नित्य सुगन्धयुक्त कमल पुष्प में निवास करने वाली महालक्ष्मीजी, पाठकों के भगवदनुभवविरोधी समस्त प्रतिबन्धकों को निवृत्त कर देंगी ॥ ११ ॥
+
 </details>
 </details>
 
@@ -267,5 +282,26 @@ their karma will go away:
 प्रबन्दरक्षैयिल् ४। ५। वीऱ्ऱिरुन्दु उरै मुऱ्ऱिऱ्ऱु।  
 आऴ्वार् तिरुवडिगळे सरणम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र मारिमाड्तिद-वृष्टियु अविच्छिन्नवागिरुवन्तॆ तण्-अति शीतळवागि, अम्-रमणीयवाद, मलै-पर्वतवाद वे डत्तु- 
+चतुर्थ शतक. 
+423 
+वेङ्कटाद्रियल्लि सत्व सेव्यनागि निन्तिरुव, अण्णल्य-स्वामियन्नु कुरितु, वारिमाणद-जलसमृद्धियु अविच्छिन्नवागिरुव, पैम्‌पूम्‌ पोल्- दर्शनीयवागि पुष्प समृद्धियुळ्ळ उद्यानगळिन्द, शू-परिवृतवाद, कुरुकूर् नक‌- कुरु कापुरियल्लि, कारि-कारि ऎम्ब महात्मरिगॆ पुत्रराद, र्मा-र्मा ऎम्ब नामधेयवुळ्ळ, शडकोर्प - नम्मा ारु, शोल्-हेळिद (रचिसिद), आयिरत्तु-सहस्रपद्यमालॆयॊळु, इप्पत्ताल् -ई दशकदिन्द, वेरिमाणद-मधुप्रवाहवु अविच्छिन्नवागि स्रविसुव पूमेल्-तावरॆहूविन मेलॆ, इरुप्पाळ्-नित्यवासमाडुव लक्ष्मियु, विन्य-सलक पापगळन्नू, तीर कुम् तन्न कटाक्षदिन्द नाशपडिसि आश्रित रन्नु रक्षिसुवळु.
+
+ता! (ई दशक पठनदिन्द लक्ष्मीदेवियु सुष्टॆयागि आश्रितर पापगळन्नॆल्ला निवारणमाडुत्ताळॆन्दु हेळुत्तारॆ. अविच्छिन्न वर्ष दिन्द शीतळवागि रमणीयवागिरुव वेङ्कटाद्रिय स्वामियन्नु कुरितु कुरुका पुरीश्वरराद कारिमा' ऎम्ब श्री शठारिमुनिवर रिन्द स्तोत्ररूपवागि रचिसल्पट्ट सहस्र पद्यमालॆयॊळु ई दशक वन्नु पठनमाडुववर पापगळन्नॆल्ला लक्ष्मीदेवियु निवारणमाडि, अवरन्नु रक्षिसुवळु, 
+(3-ev-2011)— 
+आन निर्भरमधीनविभूतियुक्तं वैकुनाथमथ वीक्ष मुनिसुर्व सः । नान्य मो७ मम नाट्यनवाद्यम त्यानन्नपूरमधिसममाससाद ॥424
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) There is no mention in any of the ten preceding songs, about the Lord enshrined in Tiruvēṅkaṭam, and yet, in this end-song, the Lord, in His iconic Form, has been referred to. This only shows that the emphasis rests on ‘Arca’ throughout ‘Tiruvāymoḻi’. In the eighth stanza of this decad, the amazing extent of God’s condescending love, giving precedence to the worldlings over even the Divine Mother, was alluded to. The Lord at Tiruvēṅkaṭam is the very personification of such condescending love, and He has, therefore, been referred to in this end-stanza. Continual rains in Tiruvēṅkaṭam ensure the abundance of water for all time in Kurukūr (Tirunakarī), the birth place of the Āḻvār, and because of this plentiful supply of water, the fragrance of the lotus-flower on which Lakṣmī, the Divine Mother is seated, is undiminishing. (Grand poetic imagery indeed!)
+
+\(ii\) The text, as in the original, is misconstrued by some as placing the Divine Mother on a par with the Lord, in regard to the grant of ‘Mokṣa’. Hers is only a recommendatory role and she can only be instrumental in our attaining Mokṣa at the hands of the Lord whose indivisible and inalienable prerogative is ‘*Mokṣa pradatva*’ (grant of Mokṣa). The following is the elucidation of Śrīmān Nigamānta Deśika, in his commentary on Saint Yāmuna’s Catuś Ślokī’ in regard to this point. “It is the sole prerogative of the Lord to reward or punish the subjects, in the light of their ‘Karma’, the good and bad deeds. The Merciful Mother, however, makes admirable use of her position and privilege and gets the reward magnified and the punishment minimised through her good offices.”
+
+The chanters of this decad are thus quite safe under the apron of the Divine Mother, the sure deliverer of the goods.
 </details>
 </details>

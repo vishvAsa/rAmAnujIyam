@@ -37,6 +37,21 @@ Pitiful, I long for you and call you saying,
 
 तन्दॆये, सुप्रसिद्धवाद\(बलिष्ठ\) चक्रायुधवन्नु धरिसिदवने, आळवाद \(गम्भीरवाद\) कडलन्नुकडॆद चतुरने \(समर्थने\), निन्न नाल्कु तोळुगळन्नू कण्डुकॊळ्ळबहुदॆन्दु ऎल्ला कालगळल्लू कण्णीरु सुरिसुत्ता प्राणगळु सॊरगि सॊरगि, ईगले बन्दुबिडु ऎन्दु बडवनाद नानु निरीक्षिसुत्तिद्देनॆ.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+क्रन्दाम्येवार्चयामि स्वयमहमनिशं नर्तनैश्चापि गानै-  
+श्रान्तोऽस्मि त्वां दिदृक्षुर्मम कलुषभरात्पार्श्वतो लज्जितस्याम् । रम्यायां कुम्भपुर्यां सुरुचिस्महित क्षेत्रसस्यावृतायां पद्माक्ष त्वां शयानं श्रितमिममधुना तारय त्वं हरे माम् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Oh, Benefactor great, my potent Lord, holding the discus valiant.  
+The ocean deep you did churn and delivered the nectar,  
+Eager to behold your lovely shoulders four, I want  
+You to come up to me right now; tears welling up for ever.  
+Greedily do I look around my Soul drying up, again and again,
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३१९३ - ०५</summary>
@@ -106,7 +121,7 @@ Pitiful, I long for you and call you saying,
 (ऎप्पॊऴुदुम्) – किडैक्कैक्कु सम्बावनैयुळ्ळ निलम्बोले कण्णनीर् पायानिऱ्परायिऱ्ऱु। (आवि) – ऎऩ्ब्राणऩाऩदु। (तुवर्न्दु तुवर्न्दु) – पसैयऱ उलर्न्दु; इङ्ङऩे उलर्न्दु मुडिन्दुबोगवुम्बॆऱादे, कुणादिगविषयमागैयाले ‘काणलाम्’ ऎऩ्ऩुम् नसै मुडियवुम् ऒट्टामैयाले; धरिप्पतु तिरिय उलरुवदाऩ निलै उरुवच्चॆल्लुमायिऱ्ऱु; ‘सॆऩ्ऱऱ्ऱदु, सॆऩ्ऱऱ्ऱदु’ ऎऩ्ऩुम्निलै उरुवच्चॆल्लुमायिऱ्ऱु। (इप्पॊऴुदे वन्दिडायॆऩ्ऱु) – तम् आर्त्तिये सॆप्पेडाग अरैक्षणम् ताऴादे वरवेणुमॆऩ्ऱु। (नोक्कुवऩे) – वर सम्बावऩैयुळ्ळ तिक्कैप् पारानिऱ्पऩ्। वरुगैक्कु अवऩ्बक्कलिलुम् एदेऩुम् निऩैवु उण्डायो इवर् इप्पडि सॆय्गिऱदॆऩ्ऩिल्, (एऴैयेऩ्) – अदॊऩ्ऱिल्लै; ऎऩ्साबलमेयिऱे उळ्ळदु। आऴ्वाऩ् पणित्त वरदराज स्तवत्तिले ऒरु स्लोकत्तैक् केट्टु ऎम्बॆरुमाऩार् ‘इप्पासुरङ्गेट्टाल् पॆरुमाळ् इरङ्गामैयिल्लै; आऴ्वाऩ्, उऩ्मुगत्तैक् काट्टिक्काणाय्’ ऎऩ्ऱु पार्त्तरुळिऩार्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
 
@@ -121,6 +136,7 @@ Pitiful, I long for you and call you saying,
 [^7_6_2]: 'नीलमेघनिभमञ्जनपुञ्ज' इत्यादि (वरदरा॰ २३) ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
 
@@ -128,7 +144,6 @@ Pitiful, I long for you and call you saying,
 
 + हे नाथ ! हे विरोधिनिरासक चक्रधर ! हे अथाह सागर को मथने में समर्थ ! आप के चार भुजाओं का दर्शन मिलेगा क्या ? इस सम्भावना से सर्वदा नेत्रों में आंसू भरकर, प्राण सुखा- कर 'इसी क्षण (प्राण निकलने के पूर्व ) [[अप आजायें|आप आ जायें]]' इस अभिलाषा से चपलतावश मैं चारों ओर देख रहा हूँ ॥ ५ ॥
 
-</details>
 </details>
 </details>
 
@@ -171,5 +186,25 @@ Pitiful, I long for you and call you saying,
 आवि तुवर्दलुक्केऱ्प, कण्णीरुम् उष्णमेयाम्। एऴैयेऩ् एऴैयाऩ नाऩ्, सबलऩाऩ नाऩ्, आवि तुवर्न्दु प्राणऩ् उलर्न्दु ऎऩ्बर्। तुवर्दल् - पिरिदल्। मूच्चॆऱिदलाम्। आवि आत्मा तुवर्न्दु - पिरिन्दु - निरासऩागि ऎऩ्ऩलुमाम्। आसै अऱ्ऱमैयुम् नोक्कुगैयुमाऩ मुरणाऩ सॆयलुडैयेऩ् ऎऩ्ऱबडि। मेऱ्पाट्टिलुम् मुरणावदै अरुळ्वर्। अन्दादिक्केऱ्प अप्पऩे ऎऩ्ऱु तॊडङ्गिऩदाम्; आग मूऩ्ऱाम् अडियै मुदलडियाग अन्वयित्तुप् पदवुरैप्पडियाम्। कण्डिडक् कूडुमॆऩ्गिऱ ऎण्णम्, इप्पॊऴुदे ऎऩ्ऱु सॊऩ्ऩदऱ्कुक् कारणमागुमे। 'कूडुङ्गॊल्' ऎऩ्ऱु कूडामैक्काऩ अम्शङ्गळुम् निऩैक्कप्पडुवदाल् कण्णनीर् मुदलाऩवै; कूडुगैक्काऩवै निऩैक्कप्पडुवदुबऱ्ऱि इप्पॊऴुदे इत्यादि ऎऩ्ऱु कॊळ्वदाऩाल् पासुरप्पडिये अन्वयमाम्।  
 इङ्गोर् ऐदिह्यम् साबल्य विषयत्तिऱ्कु उदारणमाग अरुळ्वर् - शिवबक्तऩाऩ सोऴराजऩ् सदस्सिले वीरवैष्णवराऩ कूरत्ताऴ्वाऩुडैय कण्गळैक् कळैन्दु विट्टाऩ्। अदऩ्मेल् उडैयवर् अवर् कष्टत्तैप् पॊऱादवराय् वरदऩ् विषयमाग ऒरु स्तोत्रम् सॆय्युम्बडि कूरत्ताऴ्वाऩैये नियमित्तार्। अवरुम् वरदराजस्तवम् सादित्तरुळिऩार्। कण् वरविल्लै। नीर् सॆय्द स्तोत्तिरत्तिल् इदु विषयमाऩ प्रार्त्तऩैयै अऱिविक्कुम् श्लोगम् इरुप्पदैच् चॊल्लुमॆऩ्ऱार्। अदऩ्मेल्, २२-आवदु २३आवदु श्लोगङ्गळ्, 'त्वाम् उदार – दृङ्मे' 'नीलमेघ - सदा मे' ऎऩ्ऱ इरण्डैयुम् विज्ञाबिक्क, 'इरु कण्गळुम् वन्दिरुक्क वेण्डुमे, मुगत्तैक् काट्टुम् काणलाम्' ऎऩ्ऱरुळि मुगत्तैक् कण्डु वियसऩमुऱ्ऱाराम् उडैयवर्। इङ्गे अवरुक्कुक् कण्गळ् वरविल्लैयॆऩ्ऱु तॆरिन्दिरुन्दुम्, श्लोगङ्गळिले उळ्ळ मदिप्पाले कण् पॆऱप् पॆऱ्ऱदा इल्लैया ऎऩ्ऱु तम् कण्णाऱ् काण वेण्डुमॆऩ्ऱु साबलम् उडैयवरुक्कु एऱ्पट्टदे, इदु उदारणम् ऎऩ्ऱवाऱु - इन्द ऐदिह्यम् उण्मैया! उडैयवर् इप्पडि नियमित्तिरुप्पारा, परमैगान्दियाऩ आऴ्वाऩुम् क्षुत्र पलऩुक्काग स्तोत्रम् ऎऴुदियिरुप्पारा ऎऩ्ऱु सिलर् आराय्न्दु, आऴ्वाऩ् तिरुक्कण्गळ् इरुक्कुम्बोदे इन्द स्तोत्रम् सादित्तिरुक्कलाम्। 'ऎप्पोदुम् उऩ्ऩैये ऎऩ् कण् काण विरुम्बुगिऱदु' ऎऩ्ऱदैक् कॊण्डे कण्गळ् वेण्डुमॆऩ्ऱु केट्टदागक् कूऱ मुडियुमा। कण्गळ् इरुक्किऩ्ऱऩ, अवै उऩ्ऩैये कण्डुगॊण्डे यिरुक्कवेणुमॆऩ्ऱे विज्ञाबित्तिरुक्कलाम् ऎऩ्बर्। इऩि, आऴ्वाऩे ८९, ९० आवऩ श्लोगङ्गळिल् ('वरद यदिह वस्तु -', 'तदपि किमपि') अडियेऩ् केट्पदु उऩ् तिरुवडियैप् पॆऱुदऱ्कु विरोदमा यिल्लैयागिल् तन्दरुळ वेणुम्, विरोदमुण्डागिल् तिरुवडियैये तन्दरुळवेणुम्, एदो तुर्वासऩैक्कुप् परवशप्पट्टु उऩ्ऩैक् केट्किऱेऩ्॥। मिक्क पॊऱुमैयुडैयऩे? तन्दरुळ वेणुम्। इष्टमो अनिष्टमो। नी ऎदै अळिक्किऩ्ऱायो, अदऩैप् पुसिप्पदे परन्यासम् सॆय्दुळ्ळ ऎऩक्कुत् तगुम्' ऎऩ्ऱॆल्लाम् विज्ञाबित्तिरुप्पदाल् तगाददैयुम् केट्टिरुप्पदु तॆळिवागिऱदु ऎऩ्ऩल् वेण्डुम्। (५)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति अप्पने - उपकारकनाद स्वामिये !, अडलायाने विरोधिनाशकवाद चक्रवन्नु धरिसिरुववने, आकड-अगाधवाद समुद्रवन्नु, कन-मथनमाडिद, तुप्पने-महाबलिष्ठने, उ९ तोळ् कळ्ळि नानु निन्न तोळुगळु नाल्कन्नू, कण्णिड कूडुल् कण्डुबिडबहुदो ?, ऎनु-ऎन्दु भाविसि, ऎन्नॊदुम्-यावागलू, कण्णनीर् कॊण्णु-कण्णु नीरु सुरिसि, आवि-प्राणवु, तुवर्‌न्नु तुवर्‌न्नु -शुष्क शुष्कवागि ऒणगिहोगि, इन्नॊन्दे ईगले, वडाय्-बन्दु बिडु, ऎनु-ऎन्दु त्वरॆयॊडनॆ कूगि, एर्य चपलनाद नानु, नोक्कुर्व (नीनु बरुत्तीयॆ ऎन्दु निरीक्षिसुत्तिरुवॆनु.
+
+ता!! (महोपकारकने ! चक्रपाणिये ! समुद्र मथनमाडि देवतॆगळिगॆ अमृतवन्नु कॊट्ट महाबलिष्ठने ! निन्न नाल्कु तोळु गळन्नू नोडि नावु हेगॆ बिडुवॆवु ?-ऎन्दु भाविसि यावागलू 
+चतुर्थ शतक. 
+443 
+कण्णु नीरु सुरिसि, नन्न प्राणवु शुष्कवागि-नीनु ईगले बा'- ऎन्दु निन्नन्नु कूगि कूगि अतिचपलनाद नानु नीनु बरुत्तीयॆन्द दिक्कुगळं नोडि निरीक्षिसुत्तिरुवॆनु. 
+युक्कार्स्टा यानॆनदावियुळ्ळ 
+नळितोुमॆन्नु डैय,
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The Āḻvār exclaims how greedy he is trying to see the Lord, inaccessible even to the exalted Brahmā and other Devas, and that too, right now. But then, he longs to see the Lord's shoulders unlike the Devas who were, all the time, looking at the ocean for the nectar to come up, foregoing the pleasure of beholding the Lord moving around with His thousand shoulders, gaily bedecked with exquisite garlands. With the prior knowledge of  
+His condescending love unto Gajendra and Prahlāda, the Āḻvār is so certain of the Lord’s unfailing response that he keeps looking around for Him all the time.
+
+\(ii\) *The greedy looks*: Here is a thrilling anecdote. Krimikaṇṭa, a cōḻa king, was a rash bigot of Śaivism. He launched a crusade of religious persecution and forcibly compelled every one to sign a bull, he had proclaimed, to the effect that there was no other God but Śiva. Kūrat-tāḻvāṉ, an intimate disciple of Śrī Rāmānuja, was also ordered to sign the declaration in the Royal court. He not only declined to do so but vindicated the supremacy of Lord Viṣṇu, quoting chapter and verse. The enraged king, however, ordered Āḻvāṉ’s eyes to be gouged but Āḻvān plucked out his eyes himself, exclaiming that the pair of eyes which had the misfortune to see the wicked king, weren’t worth having any more. When Śrī Rāmānuja got to know about this later, his heart bled at this catastrophe and he intensely longed for the restoration of Āḻvāṉ’s eye-sight. At the Master’s command, the blinded Āḻvāṉ composed hymns lauding Lord Varadaraja, enshrined in Kāñchīpuram, known as ‘Varadarāja Stava’ when the verses were read out by Āḻvāṉ to Śrī Rāmānuja, the latter rejoiced, in particular, when he came upon the twenty-second verse, and burst out, “Āḻvāṉ, when the Lord listens to this particular verse, He cannot but grant you the vision to behold Him. Well, turn this side, let me scan your face, right now”. This anecdote illustrates the firm belief of the devotees that the Lord will surely respond to such a moving submission.
 </details>
 </details>

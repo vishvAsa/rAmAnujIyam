@@ -6,6 +6,14 @@ title = "+०७ नोऱ्ऱनोन्बु नोऱ्ऱनोन्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+सर्पाधीशेशयत्वाद् अरिदरभरणात् सानुकम्पत्वयोगात्  
+सत्साहाय्यादशेषान्तरनिलयतया भूसमुद्धृत्युदन्तैः ।  
+सर्वेषां तातभावाद् इतरजनदुराधर्षतादेः शरण्यं  
+दीनानां प्राह विष्णुं शठजनमथनो देवतासार्वभौमम् ॥ (5-7) 65
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 एवं च सो ऽनधिगताभिमतस् तदाप्तौ  
@@ -16,7 +24,7 @@ title = "+०७ नोऱ्ऱनोन्बु नोऱ्ऱनोन्�
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००, प्रवेशम्)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ७</summary>
 
@@ -36,6 +44,7 @@ title = "+०७ नोऱ्ऱनोन्बु नोऱ्ऱनोन्�
 [^7_0_1]: गजेन्द्रादीनाम् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ७</summary>
 
@@ -43,5 +52,9 @@ title = "+०७ नोऱ्ऱनोन्बु नोऱ्ऱनोन्�
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+For the nonce, the Āḻvār attempted to sustain himself by impersonating the Lord, even as the damsels of Vṛndāvan did, during that oppressive break in the middle of the rapturous ‘Rāsa Krīḍā’. But there, Lord Kṛṣṇa reappeared in an even more enchanting form than in the earlier session. But here, the Lord is still keeping Himself away from the Āḻvār, although, on the previous occasions, He obliged the Āḻvār with His appearance, mental vision of course, whenever the Āḻvār’s longing for such communion was far too intense. Pondering within himself, the Āḻvār apprehends that the Lord might either want him to adopt other means such as karma, Jñāna, Bhakti yogas or intend to give him up on the ground that he was pursuing other means, instead of looking upon Him, as the sole Means. The Āḻvār, therefore, hastens to clarify his true stand at the feet of the Lord, enshrined in Vāṉamāmalai. This pilgrim centre, also known as (irīvara Maṅkai, Cirīvara Maṅkalam and Nāṅkuṉēri, is deep south in the Tamiḻ Nādu. In each of the various pilgrim centres, the Lord displays one of His numerous auspicious traits prominently. In Vāṉamāmalai (Cirīvaramaṅkalam) shines, with extra-brilliance, the Lord’s generosity, whereby He gives out to the devotees seeking Him with single-minded devotion, His very feet as their Sole Refuge, (vide aphorism 163 of Ācārya Hṛdayam).
 </details>
 </details>

@@ -34,6 +34,22 @@ You are like Yama to my life.”
 
 ईग आऴ्वाररु नायकियागि आकाशदल्लि काणुत्तिरुव मोडगळ गुम्पिनॊडनॆ माताडुत्ति द्दारॆ. स्वामियु तन्नॊडनॆ सेरिद्दु सन्तोषवन्नु अनुभविसि बिट्टु होगिद्दानॆन्दे अवर अळलु. आ विरह तापवॆल्ला अवरिगॆ मात्र. अद्भुतवाद लीलॆगळन्नु माडुव मायावियाद अवनिगॆ आ तापद लवलेशवू इल्लवन्तॆ, नीलमणियन्तॆ बण्णमळ्ळ कृष्णनन्तॆये बण्णमळ्ळ श्रीरामन बागिद बिल्लिनन्तॆयू मिनुगुव मोडगळन्नुनोडि हेळुत्ताळॆ पराङ्कुशनायकि, “हे मोडगळ गुम्पु गळे\! निम्म ई रूपवन्नु ननगॆ तोरिसबेडि. ननगॆ निम्मन्नु नोडिदागलॆल्ल नन्नस्वामिय नॆनपे आगुत्तदॆ. निम्म रूपम नन्नपालिगॆ प्राणवन्नु तॆगॆयुव मृत्युवेआगिदॆ. एकॆन्दरॆ, निम्म रूपम अवन सुन्दरवाद रूपवन्ने होलुत्तदॆयल्लवे\! हॊरटु होगि\!” ऎन्नुत्ताळॆ.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+सङ्गत्यैव मया सहाद्य तु गतो दूरं सरोजाम्बकः कृष्णो नीलमणिप्रभः प्रियतमो मायी च बिम्बाधरः । विद्युच्चापलसत्पयोदनिवहा यूयं समाना हि मे कान्तस्येति ममासुहारि तदिदं ! युष्मद्वपुर्गोप्यताम् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Ye bunches of clouds with lightning streaks that gleam  
+Like silvery bows, well bent! show me not your form,  
+Which unto my life is like Kālaṉ,the angel of Death, one dreads,  
+For you bear the likeness of Kaṇṇaṉ, my mystic Lord,  
+Who after His erstwhile union with me has fled,  
+Whose sapphire hue, lotus eyes and lips red  
+Are, however, in my thoughts for ever.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३७२३ - ०७</summary>
@@ -59,7 +75,7 @@ You are like Yama to my life.”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
 
@@ -77,6 +93,7 @@ You are like Yama to my life.”
 [^5_8_2]: मेघादाननं परावृत्य ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
 
@@ -84,7 +101,6 @@ You are like Yama to my life.”
 
 + मुझ से मिलकर बिछुड़ने वाले, सुन्दर कमल के समान नेत्र वाले, लाल अधर वाले, निर्दोष नीलमणि-तुल्य, आश्चर्य स्वरूप मेरे कृष्ण के सदृश, झुकाये हुए इन्द्र धनुष के सहित विद्युत् से युक्त हे मेघवृन्द ! अपना रूप मुझे मत दिखाओ । तुम्हारा वह रूप मेरे प्राण का काल ही है ॥ ७ ॥
 
-</details>
 </details>
 </details>
 
@@ -128,5 +144,22 @@ You are like Yama to my life.”
 अवऩ् कूडुवदऱ्कु मुऩ्ऩे इरुन्द पुगरुक्कु मेलागप्पुगरै ऎऩ्ऩुडऩ् कूडि कळित्तुप् पॆऱ्ऱाऩ्। इप्पडि तामरैक्कण्णुम् सॆव्वायुमाऩवऩ् मेलाऩ तिरुमेऩिप्पुगरुम् पॆऱ्ऱु करुमाणिक्कम् पोऩ्ऱु विळङ्गि ऎऩ्ऩै विट्टुप् पिरिन्ददऱ्कु वरुत्तम् सिऱिदुमिऩ्ऱि कैयुम् विल्लुमागक् कॆळत्तुवम् मुदलाऩवऱ्ऱैयुम् अणिन्दु वॆळियिले सॆऩ्ऱाऩ्। पिरिवाऱ्ऱामै सिऱिदुमिऩ्ऱि पुगरुडऩ् विट्टुप् पोऩवऩ् ऎळिदिल् तिरुम्बाऩ्। उङ्गळैप् पोलवेयिरुप्पाऩ्। मिऩ्ऩुम् विल्लुम् कलन्द उङ्गळ् करिय वुरुवैक् काणमाट्टामल् कण्णै मूडुगिऱेऩ्, विलगुगिऱेऩ्। तिडीरॆऩ वन्दु ऎऩक्कु उरुक् काट्ट वेण्डा। पिरिन् दिरुप्पदाल् अदु ऎऩक्कु म्रुत्युवागिऱदॆऩ्ऱबडि  
 अदु। काणमाट्टामल् कण्मूडि विलगिऩदाले इदु ऎऩ्ऩामे अदु ऎऩ्ऱदु।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र कॊट्टुण्णु-नन्नॊडनॆ सेरि, नी तामरैन् - रम्यवाद तावरॆ हूविनन्तॆ कण्णुगळुळ्ळ, शॆव्वा- बिम्बफलदन्तॆ अधरवुळ्ळ, वाट्ट मिल्-(बाडदॆ इरुव) रमणीयवाद र्ऎ करुमाणिक-नन्न नीलरत्न सदृशनाद, कर्ण-कृष्ण रूपियाद, मार्यपोल्- आश्चर चेष्टितनाद अवनहागॆ, कोट्टिय-बग्गि इरुव, विल्लॊडु-धनुस्सिनॊडनॆ, यन्नु म्-प्रकाशिसुव, मेकक्कुळ्काळ्- मेघ समूहगळे!, ऎ उयि‌कु-नन्न प्राणनिगॆ, अदुकाल अदु यमनहागॆ इरुवुदु. (आदुदरिन्द) नुम् उरु-निम्म रूपवन्नु, कार्ट्‌-तोरिसबेडिरि. 
+434
+
+ता॥ नन्नॊडनॆ सेरि बिट्टु होद पुण्यरीकाक्षनू, बिम्बाधरनू, रमणीय माणिक्य वर्णनू आद मायामयनाद कृष्णनिगॆ सदृश वाद (विद्युच्छापदिन्द प्रकाशिसुव मेघसमूहगळे! नन्न प्राण गळिगॆ निम्मरूपवु यमनहागॆ इरुवुदु. आदुदरिन्द अदन्नु तोरिस 
+बेडिरि. 
+अ
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) When the silvery lightning cleaves the bosom of the dark clouds, one cannot but recollect the exquisite form of Lord Kṛṣṇa of Sapphire hue, bedecked with dazzling ornaments. The Nāyakī, therefore, asks the clouds not to present themselves to her, as it would prove fatal to her.
+
+\(ii\) During their erstwhile union, when the Nāyakī and the Lord were locked in tight embrace, it looked as if they would never get parted. But then, the Lord deserted her and, in the process, He stood to gain. Already known for His exquisite charm, each one of His limbs, shone with even greater lustre after His union with the Nāyakī. On the other hand, the Nāyakī fared miserably. The Lord’s desertion has affected her mind and body so much, that the bangles would not rest on her wrists, grown terribly thin, and her natural complexion has faded out alarmingly, decoloration having set in.
 </details>
 </details>

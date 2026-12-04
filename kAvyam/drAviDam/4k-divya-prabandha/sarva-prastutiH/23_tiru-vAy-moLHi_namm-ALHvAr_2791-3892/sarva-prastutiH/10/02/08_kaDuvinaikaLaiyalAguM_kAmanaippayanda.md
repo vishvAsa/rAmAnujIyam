@@ -34,6 +34,20 @@ and your bad karma will go away.
 
 दॆम.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+पापं नश्यति । मन्मथस्य जनकः कृष्णो विभाति स्वयं दिव्ये ऽनन्तपुरे सदेति च जगुः ! शेषे शयानस्य च । तस्याङ्घ्रिद्वयदर्शनाय निरता यूयं समागच्छत ! भ्रान्तिर्मांऽस्तु च संशयोऽद्य ! विशदं सर्वं वदामो वयम् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Go and behold, my men! the lovely pair of feet of our Lord,  
+The mighty Sire of Kāman, Who has pretty Ānantapuram as His abode,  
+Who does on a Cobra with many a hood recline;  
+That you may be rid of your deadly sins,  
+I do, unto you all, make this known.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८०१ - ०८</summary>
@@ -64,7 +78,7 @@ and your bad karma will go away.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
 
@@ -82,6 +96,7 @@ and your bad karma will go away.
 [^2_8_1]: मरणान्तानि वैराणि प्रसवान्तञ् च यौवनम् । कुपितं प्रणतान्तञ् च याचनान्तञ् च गौरवम् ॥ इति पूर्णः श्लोकः।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
 
@@ -89,7 +104,6 @@ and your bad karma will go away.
 
 + श्रीमदनन्तपुर, कामदेव को पैदा करने वाले व नित्ययुवा सर्वेश्वर के द्वारा शयन करने के स्थान रूप में स्वीकृत है - ऐसा ज्ञानीजन कहते हैं । हे मेरे सम्बन्धियो ! अतिसुन्दर अनन्तपुर में विकसित फणयुक्त सर्प पर सोने में तन्मय भगवान् के श्रीचरणों का दर्शन करने के लिये जाओ । हम आप लोगों के सुबोध के लिए कह रहे हैं; इससे क्रूर पापों की निवृत्ति हो जायेगी ॥ ८ ॥
 
-</details>
 </details>
 </details>
 
@@ -130,5 +144,22 @@ and your bad karma will go away.
 अऴगिऱ् पेर् पोऩवऩ् मऩ्मदऩ्। अवऩैप् पॆऱ्ऱवऩ् अत् तऩ्मैक्केऱ्प अऴगायिरुप्पाऩॆऩ्बदु मट्टुमल्ल। मऩ्मद मऩ्मदऩाऩ इवऩऴगिल् - आयिरत्तिलॊऩ्ऱु अवऩऴगॆऩ्ऩलाम्। ऎत्तऩैबॆऱ्ऱालुम् तऩक्कुळ्ळ इळमै सिऱिदुम् कुऩ्ऱामल् काळैयॆऩप्पडुगिऱाऩ्। इप्पडि; पुंसाम् तिरुष्टि सित्ता पहारियाऩ वडिवऴगु पत्मनाबऩुक्कॆऩ्ऱु तर्सऩम् सॆय्दवरॆल्लोरुम् सॊल्लुगिऩ्ऱऩर्। पञ्जायुदम् पत्मनाबम् प्रणमाम्यर्गरोसिषम् ऎऩ्ऱु पत्मनाबऩुक्कु आयुदम् ऐन्दॆऩ्बर् केसवादि मूर्त्तिगळ् पऩ्ऩिरण्डिल् ऒव्वॊरु मूर्त्तिक्कु ऒव्वोर् आयुदमे सदुस्सक्र मॆऩ्ऱाऱ्पोले नालायिरुक्क इम् मूर्त्तिक्कुमट्टुम् आयुदङ्गळ् ऐन्दाम्। पञ्जबाणऩाऩ कामऩुक्कुत् तादै ऎऩ्बदऱ्केऱ्प इव्वॊऱ्ऱुमैयुमुळदु पोलुम्। आदिसेषवणैयिल् पोगत्ति लीडुबट्टु असैयामऱ् पळ्ळि कॊण्डिरुप्पदाल् ऎप्पोदुम् अव्वाऱे सेवै यळिक्किऱाऩ्। अऱियाद उङ्गळुक्कु अऱिवित्तेऩ् सॆल्लुङ्गळ्। उङ्गळ्विऩै नीङ्गळ् नमक्कु नॆरुङ्गिऩवर्गळागैयाले ऎत्तगैयऩवुम् कळैयप्पडुम्। इव्वाऱु सॊऩ्ऩेऩॆऩ्ऱबडि।  
 पादङ्गाण मरणाऩ्दाऩि वैराणि प्रसवान्दञ्ज यौवऩम्! कुबिदम् प्रणदान्दञ्ज यासिदान्दाञ्ज कौरवम् ऎऩ्ऱबडि अवऩ् तिरुवडिबणिन्दाल् निक्रहमॆल्लाम् नीङ्गुम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र॥ कडुविन्नॆ - क्रूरवाद पापगळन्नु, कळॆयलाकुम्-नाश पडिसबहुदु. कामनैप्पयक्ष - मन्मथनन्नु हॆत्त, काळ् - कृष्ण नादवनु, इडवक्कॆ कॊट्टिदु-वासस्थलवागि माडिकॊण्डिरुवुदु, ऎल् अणि-सौरदिन्द अलङ्कृतवाद, अनन्यपुरम् अनन्तशयनवॆम्ब दिव्य देशवु, ऎन्नरि-ऎन्दु हेळुवरु. पडमुडै - थणॆगळुळ्ळ, अरविल्- शेषरूपियाद शयनदल्लि, पळ्ळि पयिनर्व शयनमाडुवुदरल्लि आदर वुळ्ळवन, पादम्-पादगळन्नु, काण-काणलु (कण्डु अनुभविसुवु दक्कोस्कर), नम‌ ळ उर् - नम्मवरादवरे, नडर्मि - नीवु हॊरडिरि, नाम् - नावु, उमक्कु - निमगॆ, अतियन्नॊम् तिळियुवन्तॆ हेळॆ इरुत्तेवॆ. 
+L
+
+ता॥ क्रूरवाद पापगळन्नॆल्ला नावु नाशपडिसबहुदु. (हेगॆ दरॆ, मन्मथजनकनाद कृष्णन वासस्थलवु सौरदिन्द दिव्यालङ्कार वुळ्ळ अनन्य शयनवॆम्ब दिव्यदेशवु ऎन्दु हेळुवरु, अल्लि शेषशयनदल्लि आदरवुळ्ळ स्वामिय पादगळन्नु कण्डु अनुभविसुवुदक्कोस्कर नम्मवराद नीवुगळॆल्लरू हॊरडिरि. नावु निमगॆ ई रहस्यवन्नु चॆन्नागि तिळियुवन्तॆ उपदेशिसि इरुत्तेवॆ. 
+द्वितीय दशक. 
+521
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) Saint Nammāḻvār exhorts the pious Vaiṣṇavas around, to proceed to holy Aṉantapuram and behold the lovely feet of the Lord, reclining there on serpent-couch. The form, this exhortation assumes, is noteworthy; even as people are proceeding towards the holy centre, their deadly sins fall off, this is how the Āḻvār puts it.
+
+\(ii\) Here is an interesting anecdote; Maṇakkāl Nampi, the preceptor of Āḷavantār (Yāmunācārya) had taught the distinguished disciple all but Yoga Śastra, which was deliberately left over, to be taught by a great Yogi, by name Kurukaikkāvalappaṉ. When Āḷavantār approached the Yogi in question for learning from him the Yogic secrets, the latter fixed up a date on which Āḷavantār was to meet the preceptor again and start receiving instructions in Yoga. The appointed date was duly noted in a small scrap of paper and it was kept by Āḷavantār in safe custody. But then, the ‘Tirumoḷi’ and ‘Tiruvāymoḻi’ festivals, each of ten days’ duration, went on at a stretch in Śrīraṅgam, with the special service of the Arayar, the temple minstrel, in the holy presence of Lord Raṅganātha. Āḻavantār was an active participant, being at the head of the distinguished gathering of listeners. When this particular song was recited with great emphasis by the Arayar, facing Āḻavantār, the latter reacted so well that he at once set out for Aṉantapuram along with his disciples. As Nampiḷḷai would put it, Āḷavantār reacted, as above, because that was the surest way of securing contact, rather, becoming associated with Nammāḻvār, within the meaning of the phrase “My men” (Namarkaḷ), occurring in this song. Well, one of those days, when he was staying in holy Aṉantapuram worshipping Lord Padmanābha, Āḷavantār recollected that he was to meet Kurukaikkāvalappaṉ, the Yoga instructor and looked up the chit, in his custody. It so happened that it was the very day on which he had to meet the Yogi and Āḷavantār heaved a sigh of grief, saying, “What a pity! I have not got a special vehicle to transport me just now!”
 </details>
 </details>

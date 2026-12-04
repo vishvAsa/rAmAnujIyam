@@ -36,6 +36,20 @@ He shines and remains in my heart.
 
 प्रकाशिसुत्तिद्दानो \!
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+सौगन्ध्यान्वितमूर्तिरेष तुलसी भास्वकिरीटो हर वीरश्रीयुतचक्रपाणिरतुलो नीलाञ्जनाद्रिप्रभः । श्रीवाट्टार - पुरवासिनोऽस्य किमहं सत्कारकृत्यं शुभं कृत्वा ऽस्म्यद्य कृती ? सदाऽपि हृदि मे यस्माच्च बाभात्यसौ ||
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Oh, what is the merit in me, that in my heart beams the Lord  
+Who stays in Tiruvāṭṭāṟu, like unto a mountain of emerald,  
+Wearing on His crown, tuḷaci, full of fragrance that ever lasts  
+On my person, Who the warring discus wields that darts  
+At the target the Lord intends and gets back as victor smart?
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८४५ - ०८</summary>
@@ -66,7 +80,7 @@ He shines and remains in my heart.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
 
@@ -85,6 +99,7 @@ He shines and remains in my heart.
 [^6_8_4]: रावणावरोधेन ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
 
@@ -93,7 +108,6 @@ He shines and remains in my heart.
 + दिव्य मंगल विग्रह में रहकर सुगन्ध फैलाने वाली तुलसी की वासना से सुवासित किरीट वाले, अभिमत स्थल में पहुँच कर युद्ध करके लौटने वाले चक्र को हाथ में धारण करने वाले, नील जलधि और अञ्जनगिरि के समान श्रीविग्रह वाले, तिरुवाट्टार दिव्यदेश के स्वामी का मैंने कौनसा अनुकूल कार्य किया जिससे वे मेरे हृदय में प्रफुल्लित हो रहे हैं । (मैंने जटायु महाराज के समान
 । सीताजी का हरण करने वाले रावण को रोकने के साथ प्राण छोड़ने, या हनुमानजी के समान माँ का शुभ सन्देश लाने का जैसा कोई सत्कर्म नहीं किया, फिर भी प्रभु अपनी निर्हेतुक कृपा से मेरे हृदय में विराजमान होकर किसी अपूर्वलाभ का अनुसन्धान कर रहे हैं ) ॥ ८ ॥
 
-</details>
 </details>
 </details>
 
@@ -140,5 +154,23 @@ He shines and remains in my heart.
 तिरुवबिषेगमे निरदिसय सुगन्दमाऩदु। तुऴायुम् परिमळम् उळ्ळदु। ऎम्बॆरुमाऩ् तिरुमेऩि सर्वगन्दम्। तिरुमेऩियिल् तोळिणैमेलुम् नऩ् मार्बिऩ् मेलुम् ताळिणैमेलुम् अडङ्गलुम् पुऩैन्द तण्णन्दुऴायऩ् तिरुमुडिमेलुम् तुऴाय् सात्ति यिरुप्पदाले मुडियिऩ् परिमळत्तिऩ् मेलेऱुगिऱदु मुडियेऱिऩ तुळवत्तिऩ् परिमळम्। इवऩ् तऩ् तिरुमेऩिक्कुच् चिऱिदुम् आयासमिऩ्ऱि इरुन्द इडत्तिऩिऩ्ऱे तिरुवाऴियै यऩुप्प अदु अवऩ् करुदुमिडम् सॆऩ्ऱु सॆरुच् चॆय्दु मीण्डुम् अवऩ् तिरुक्कैये वन्दु निऱ्कुम्। इप्पडि ऎङ्गुम् सॆल्लादवऩ् आच्रिदर्गळ् अऩुबविक्क आसैप्पट्टबोदु अवऩ् ऎऴुन्दरुळ वेणुमॆऩ्ऱु पक्तर्गळ् निऩैत्त इडमॆल्लाम् वन्दु तिरुमेऩियैप् पॊरुन्दच् चॆय्गिऱाऩ्। अदु कडल्बोल् आऴमायुम् मैमलैबोल् मिगक् कऱुत्तु मिरुप्पदागुम्। वाट्टाऱ्ऱाऩ् पक्तर् करुदुमिडम् वरुगिऩ्ऱवऩ् नाऩ् करुदामलिरुक्कत् ताऩे करुदि ऎऩ्ऩिडम् पुगुन्दु पॊरुन्दियिरुक्किऱाऩ्। इवऩुक्कु ऎऩ्ऩ नाऩ् सॆय्देऩ् सीदाबहारत्तिले जडायु रावणऩोडु पोर् सॆय्दु पिराणऩैयुम् कॊडुत्तदु पोल् सॆय्ददुण्डा। इलङ्गैक्कुच् चॆऩ्ऱु वन्दु, कण्डेऩ् सीदैयै ऎऩ्ऱ हऩुमाऩ् पोल् नडन्ददु उण्डा। सॆय्दिरुन्दाल् ऒरुवरुक्कु मोक्षम् अळित्तु, ऒरुवरै 'एष सर्वस्व पूदो मे परिष्वङ्ग :' ऎऩ्ऱणैत्तदुबोल् इरण्डुम् ऎऩक्कुच् चॆय्दाऩॆऩ्ऩलाम्। अन्दप् पॆरिय तिरुवुडैयारुम् सिऱिय तिरुवडियुम् सॆय्ददुबोल् सॆय्यामऱ् पोऩालुम् वेऱॆव्विदमागवादु एदेऩु मुण्डो। अवाप्त समस्त कामऩुक्कु नाऩागच् चॆय्वदुदाऩ् ऎऩ्ऩ उण्डु। आहा ऎऩ् नॆञ्जिले अगलामल् तिगऴ्गिऩ्ऱाऩे ऎऩ्ऱु तमक्कुळ्ळे सॊल्लिक् कॊळ्ळुगिऱार्।  
 करुदुमिडम् पॊरुदु। पॊरु ऎऩ्बदिऩ् विऩैयॆच्चम् पोर्सॆय्दु निऩ्ऱ ऎऩ्ऱदोडु सेरुम्। इदॆल्लोरुम् इसैन्ददु। इदु सक्करत्तऩ् ऎऩ्बदऱ्कु मेले यिरुप्पदाल्। पॊरुदुदल् ऎऩ्बदऱ्कु पॊरुत्तल् ऎऩ्ऱ पॊरुळागैयाल् पोल ऎऩ्बदु पोल, पॊरुदु ऎऩ्बदुम् तिरुवुरुवुक्कु विसेषणमागलाम्। विऩैत्तॊगै विसेषण मिरण्डागैयाले पोलुम् ऎऩ्गिऱ उम्मैयुम् पॊरुन्दुम् ताऩो पक्तरो करुदिऩ इडमॆल्लाम् वन्दु पॊरुन्दच् चॆय्यप्पडु किऩ्ऱ ऎऩ्ऱदाम्। विरिवु पॊऴिप्पुरैयिल्। नऩ्ऱि अवऩ् नऩ्ऱिक्काऩ सॆयल् ऎऩ्ऩ सॆय्देऩ्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र॥ मॆ‍नु-शरीरदल्लॆल्ला निन्तु, कमतुळव परिमळिसुव तुळसिय, विद्यॆ एट - सुगत्त्वदिन्द भरितवाद, तिरुमुडिर्य-शिरस्सु, करुदुमिडम्-मनस्सु बन्द स्थलगळिगॆ होगि, पॊरुदु-युद्ध माडि, कैवशक्करर्त्त-पुनः हस्तदल्लि बन्दु निन्तिरुव चक्रवुळ्ळ स्वामियाद, पुनल्‌न - समुद्रदन्तॆ स्थिरवागि निन्तिरुव, मैवरै पोलुम्-नील वाद पर्वतदन्तॆ इरुव, तिरु उरुव-सुन्दरवाद दिव्यमङ्गळविग्रह वुळ्ळ, वाल्टा-तिरुवाट्टायस्वामिगॆ, ऎ ननि-याव उपकार वन्नु, शॆम् देना-नानु माडिदॆनॆन्दु ऎन्नॆइल्-नन्न मनस्सिनल्लि तिकूवदुवे (अवनु) प्रकाशिसुत्तिदानॆ ?
+
+ता। शरीरदल्लि निन्तु परिमळिसुव तुळसीमालॆयुळ्ळ चक्रपाणि याद स्वामियु नीलमणि पर्वतदन्तॆ दिव्यमङ्गळ विग्रहवुळ्ळवनागि तिरुवाा क्षेत्रदल्लि वासवागिरुत्तानागि अवनिगॆ नानु एनु उप कारमाडिदॆनॆन्दु तिळिदु नन्न मनस्सिनल्लि अवनु प्रकाशिसुत्तिदानॆ ?
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) There was hardly any merit in him as far as the Āḻvār could scan and yet the Lord has chosen to shower on him a plethora of benefits. No wonder then, the Āḻvār is amazed at the overwhelming grace of the Lord, bestowed on him with sweet spontaniety.
+
+\(ii\) The text, in this song, describing the pervasive fragrance of the tuḻaci garland worn by the Lord, lends itself to more than one interpretation. It could mean that the sweet fragrance of the tuḻaci, worn on the Lord’s crown, permeates the entire body of the Āḻvār by virtue of the Lord’s entry into his heart. It could also mean that the aroma of the tuḷaci migrated upwards from the Lord’s body and stuck to His crown.
+
+It is indeed interesting that the Lord’s discus performs its job with push-button precision; when the thought of punishing an adversary just crosses the Lord’s mind, it is as good as pressing the button, signalling to the discus the target in question. The discus darts with lightning speed, hits the target, all right and gets back to the Lord.
+
+\(iii\) Unable to discover any good in him even by extra-liberal standards, not even anything bearing the semblance thereof, the Āḻvār is aghast with wonder at the Lord’s great gesture.
 </details>
 </details>

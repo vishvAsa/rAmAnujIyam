@@ -14,6 +14,12 @@ title = "०१ कण्गळ् शिवन्दुपॆरियवाय
 
 <details><summary>अनुवादाः</summary>
 
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+
+नेत्रयो रक्तो महा-वक्त्रो ऽधरे ऽपि रक्तः [[निरर्थेऽतः शुक्कुरद-नप्रकाशमान|??]]-तेजः-कान्तिमान् चञ्चल-मकर-कुण्डलवान् ।  
+मेघ-वर्णः कान्तिमत्-किरीटश् चतुर्-भुजो नम्र-शार्ङ्ग उज्ज्वल-शङ्ख-गदासि-चक्रवान् एको दासस्य ममान्तः-स्थः ॥ १ ॥
+</details>
+
 <details><summary>Hart - DP_३६४०</summary>
 
 He has beautiful large eyes,  
@@ -27,6 +33,23 @@ that hold a bent bow, conch, club, sword and discus.
 <details><summary>गरणि-गद्यानुवादः - DP_३६४० - ०१</summary>
 
 आऴ्वाररु हिन्दिन पद्यगळल्लि स्वामियु तन्नल्लि हेगॆ स्थिरवागि निन्तिद्दानॆन्दु हेळिदवरु, ईग मत्तॆस्वामिय रूपवन्ने तन्नल्लिरुवन्तॆ मत्तॆमत्तॆ दृढपडिसिकॊळ्ळुत्तिद्दारॆ. तन्न ऎणॆयिल्लद सौन्दर्यवन्नु तोरिसि तन्नन्नु स्वामियु हेगॆ वशपडिसिकॊण्डनु ऎम्बुदन्नु मत्तॆमत्तॆ नॆनॆसु त्तले इद्दारॆ. हीगॆ तन्नल्लिबन्दु सेरिरुववनन्नु मत्तॆन्दू होगगॊडुमदिल्ल ऎन्दु तन्नल्ले बडब डिसिकॊळ्ळुत्तिद्दारॆ.
+</details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+दिव्याब्जायतलोचनश्च विलसद्दन्तश्च वक्त्राम्बुजे श्रोत्रद्वन्द्वविलोलकुण्डलयुगो नीलम्बुदाभो हरिः ।  
+अष्टम शतकन् ।.  
+श्रीमान् भास्वररत्नमौलिरसमो विष्णुश्चतुर्बाहुघृ-  
+-  
+वक्री शार्ङ्ग - गदासिशङ्ख- दसौ बाभाति चित्ते मम ||
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+The cloud-hued Lord of grandeur unique, with eyes, red and wide,  
+Reddened lips, teeth sparkling white, imposing pearl pendants,  
+Beaming crown, shoulders four, curvate bow, lovely conch, the sword,  
+The mace and discus majestic, stands, inside this vassal, resplendent.
 </details>
 </details>
 
@@ -99,5 +122,21 @@ that hold a bent bow, conch, club, sword and discus.
 ‘सॆव्वायुन्दि वॆण्बल् सुडर्क्कुऴै तम्मोडु ऎव्वाय्च् चुडरुम् तम्मिल् मुऩ्वळाय्क् कॊळ्ळच् चॆव्वाय् मुऱुवलोडु ऎऩदुळ्ळत्तिरुन्द’ (७) ऎऩ्ऱु मुऩ् तिरुवाय्मॊऴियिऱ् सॊऩ्ऩबडि ऎऩ्ऩोडे कलन्दमैयाल् इयऱ्कैयऴगु इरट्टित्तु विळङ्ग निऩ्ऱवऩुम्, ऎऩ् अऩुबवत्तैक् कण्ड कळिप्पाले कण्गळिल् रागमुम् मलर्च्चियुम् विञ्ज, तिरुप्पवळमुम् सर्वरसमाऩ तऩ्ऩैच् चुवैक्क वैक्कप्पोलुम्, कऩ्ऱु ऊट्ट नॆरुङ्गिऩबोदु पसुविऩ् मडि पूरिक्कुमाबोले, पूरित्तुप् पऴुत्तु विळङ्ग, अगवायिऩ् सिवप्पोडु कलन्द वॆण् मुत्तिऩ् ऒळि तिरुमुग मण्डलम् मुऴुमैक्कुमे ऒप्पऱ्ऱ अऴगुक्कुक् कारणमागि कण्डस्त्तलङ्गळिले कलन्दु अङ्गु प्रदिबलिक्किऩ्ऱ मगर कुण्डलङ्गळुक्कुम् पल निऱत्तै यळिक्क, इन्निलैयिले तिरुमुगम् असैवदाले मगर कुण्डलङ्गळ् असैन्दु ऒळियैप् परवच् चॆय्य, इव्वळवु नेर्त्तियाऩ तिरुमुगम् उडैयऩाय् अदऱ्कुत् तक्कवाऱु सर्वदाबङ्गळैयुम् पोक्कि अरुळ्बॊऴियुम् इरुण्ड मेगत्तिऩ् वण्णमुडैयऩाय्, तिरुमेऩिक्केऱ्ऱ तिरुवबिषेगम् मुदलाऩ ऎल्ला अणिगळैयुम् अणिन्दवऩाय्, तऩ् अणिगळैप् पोले तऩक्कु अऴगु अळिक्किऩ्ऱऩवुम् अऩुबविप्पार्क्कु पोक्यङ्गळुमाऩ तिव्यायुदङ्गळै तरिप्पदऱ्कागक् किळर्न्द नाऩ्गु तिरुत्तोळ्गळैयुडैयऩाय्, कत्तियै मरुङ्गिऱ् सॊरुगि मऱ्ऱ वायुदङ्गळैत् तिरुक्कैगळिऱ् कॊण्डु इष्ट प्राप्तियुम् अऩिष्ट निव्रुत्तियुम् ऎल्लोरुक्कुम् ऎऩ्ऩाले यॆऩ्ऱऱिविक्किऩ्ऱवऩुमागिऱाऩ् ऎवऩो, अवऩे ऎल्ला वुलगुक्कुम् अन्दर्यामियाऩ ऒरुवऩ्, अवऩे ऎऩदु आत्म स्वरूबत्तिऩुळ्ळुम् इरुन्दु ऎऩक्कु सेषियाऩमै इप्पोदु अऩुबविक्कप्पडुगिऱदॆऩ्ऱबडि।  
 पॆरियवाय्। पॆरिय आय्। 'करियवागिप्पुडै परन्दु मिळिर्न्दु सॆव्वरि योडि नीण्ड अप् पॆरियवाय कण्गळ्' ऎऩ्ऱदॆल्लाम् कॊळ्ग। वॆण् पल्लुम् मगर कुण्डलमुम् वर्णिक्कप्पडुम्बोदु इडैयिल् तिव्य कबोलङ्गळुम् इलगु विलगु ऎऩ्ऱविडत्तिले करुदप्पट्टिरुक्किऱदु। परमबदसोबानत्तिले तिरुमेऩियवयवङ्गळिले आऴ्वारिऩ् अऩुबवत्तै ऎडुत्तुक्काट्टुम्बोदु, “नाच्चिमारुक्कु लीला तर्प्पणङ्गळ् पोलेयिरुक्किऱ तिव्यगबोलङ्गळैप् पार्त्तु, वर्णिक्कैक्कु निलमऩ्ऱु ऎऩ्ऱु, 'कण्गळ् सिवन्दु पॆरियवाय् वायुम् सिवन्दु कऩिन्दुळ्ळे वॆण्बल् इलगु सुडर् इलगुविलगु मगर कुण्डलत्तऩ्" ऎऩ्ऱु सुऱ्ऱडिक् कॊळ्वदु" ऎऩ्ऱु कबोलङ्गळुक्कुच् चुऱ्ऱुळ्ळवऱ्ऱैच् चॊल्लुगिऩ्ऱाराय् कबोलङ्गळ् वर्णित्तु माळा ऎऩ अऱिविक्किऱार् आऴ्वा रॆऩ श्री तेसिगऩ् कुऱित्तरुळिऩार्। सङ्गदै ऎऩ्ऱविडत्तिले सङ्गु ऎऩ्ऱ कुगरम् कुऱैन्दिरुक्किऱदु। अडियेऩुळ्ळाऩे। आऴ्वार् ऎम्बॆरुमाऩोडु पेसुम्बोदु अडियेऩॆऩ्ऩलाम्; पॊदुवागच् चॊल्लुम् पोदुम् इव्वाऱु कूऱिऩदु, जीवऩुक्कु सेषत्वम् स्वरूब निरूबगमॆऩ अऱिविक्क। इदऩाल् ज्ञानानन्दादि तर्मङ्गळ् ऎम्बॆरुमाऩुक्कुमुण्डागैयालुम् ऎम्बॆरुमाऩै विट्टुप् पिरियामैयॆऩ्ऱदु अवऱ्ऱिऩिऩ्ऱु किडैक्काददालुम् सेषत्वमे स्वरूब निरूबगम्। इदु असेदऩत्तुक्कुम् उण्डाऩालुम् तासत्वम् ऎऩ्ऱु तॆरिगिऱ पोदु जीवऩुक्कु असादारणमागुमॆऩ्ऱदायिऱ्ऱु। उळ्ळाऩे ऎऩ्ऱविडत्तिले 'आत्मनि तिष्टन्' ऎऩ्गिऱ अर्त्तम् कॊळ्ग। मेऱ्पाट्टिल् उडलुळ्ळाऩ् ऎऩ्ऱु तऩिये अरुळप्पोगिऩ्ऱऩरे।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति कण्कळवन्नु - कण्णुगळु कॆम्पागि, पॆरिय आय्-दॊड्ड दागि, वायुम् शिवनु बायियू कॆम्पागि, कनिन्नु पक्वफलदन्तॆ आगि, उळ्ळ-ऒळगॆ, वॆण्' पल्-बिळी हगळ, इलकु शुडर् प्रकाश मानवाद कानियन्नू उळ्ळवनागि, इलकु-प्रकाशिसुव, विलकु - चलिसुत्तिरुव, मकरकुणल-मकरकुण्णलगळुळ्ळवनागि, कॊण्णल् वर्ण्ण-नीलमेघवर्णनागियू, शुड‌ मुडिर्य-उज्वलवाद किरीट वुळ्ळवनागियू, नानु तोर्ळ – चतुर्भुजगळुळ्ळवनागियू, कुनि शार्ङ्गम्-बग्गिरुव धनुस्, ऒक् शब्बु - रम्यवाद शब्बवू, गद्य- गदॆयू, वाळ्-खड्गवू, आर्या-चक्रवू इवुगळन्नॆल्ला धरिसिरुव, ऒरुर्व - अद्वितीयनागि इरुववने, अडियेनुळ्ळा-नन्न मनस्सिनल्लि प्रकाशिसुत्तिदानॆ.
+
+ता॥ कॆम्पाद कण्णुगळन्नू, बिम्बाधरवन्नू, शुभद कानियन्नू उळ्ळवनागि, चलिसुत्तिरुव मकरकुलगळुळ्ळवनागि, नीलमेघ वर्णनागियू, उज्वल किरीटधारियागियू, चतुर्भुजनागियू, शब्दचक्रगदासि शार्ङ्गधरनागियू इरुव अद्वितीयनाद स्वामिये नन्न मनस्सिनल्लि प्रकासुत्तिदानॆ.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) In this song, the Āḻvār goes into raptures on beholding the Lord’s exquisite Form displaying the rare charm acquired by Him on His union with the Āḻvār. In VIII-5-2, the Āḻvār was with eyes fully dried and lips parched up, when he beseeched the Lord to oblige him with His sweet presence. The Lord too had undergone such modifications then and He was also off colour and lack-lustre like the Āḻvār! It was only when His union with the Āḻvār materialised, that He regained His original complexion and composure, heightened by the extra lustre imparted by the exuberance of His joy in the coveted company of the Āḻvār. The Āḻvār, who took due note of this marvellous reciprocity on the part of the Lord, got choked down to a trance state, as he meditated on the Lord’s amazing simplicity and boundless love for him. This was the third and the last spell of suspended animation, passed through by the Āḻvār, who was struck dumb and insensate every time he contemplated the Supreme Lord’s extreme simplicity in bringing Himself down on a par with His devotees and some times, even relegating Himself lower still. Every time, this trance-state lasted six months, as seen from aphorism 58 of ‘Ācārya Hṛdayam’ and Śrī Maṇavāḷa Māmuṉi‘s glossary thereon; the two earlier stages pertain to I-3-1 and V-10-1.
+
+\(ii\) The description of the Lord and His mighty weapons, (which in the eyes of the Āḻvār loom, more as lovely jewels decorating the Lord) is that of the rejuvenated Lord, on His getting lodged in the Āḻvār’s heart. This could also fit in with line 2 of Śrīman Nāthamuni’s śloka, ‘Yadgosahaśraṃ apahanti..........’, in adoration of Saint Nammāḻvār, as per the former’s yogic comprehension. There it has been said that the Bakula-flowered (Narcissus) Nammāḻvār is the Sun, beaming through the thousand rays of Tiruvāymoḻi, where Lord Śrīman Nārāyaṇa resides, wielding His discus and conch and surrounded by His entire retinue, the region adored by the Brahmins learned in the Śrutis, the cynosure of the Celestials. (See also Introduction).
+
+\(iii\) What the Āḻvār envisaged within him was like unto what meets one’s eyes when a box full of sparkling diamonds is thrown open.
 </details>
 </details>

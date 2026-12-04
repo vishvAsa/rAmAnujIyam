@@ -34,6 +34,24 @@ and I am sure that no trouble will come to me.
 
 अवन दिव्यपादगळन्नु नन्न तलॆयमेलॆ अत्यन्त हितकरवागियू सुखवागियू इरुवन्तॆ धरिसिद्देनॆ. ई लाभवन्नु पडॆयलु नानेनु प्रयत्नपट्टॆ? प्रळयकालदल्लि ज्ञानविल्लदन्तिद्द नम्म न्नॆल्ल रक्षिसि तन्नहॊट्टॆयल्लिट्टु, नमगॆ देहवन्नू, इन्द्रियगळन्नू, कॊडुमदक्कागि बन्दु आलदॆलॆ यमेलॆ मलगिकॊण्डु बहुकालतपस्सुमाडिदवनु, नित्यसूरिगळू, देवतॆगळू, मुक्त रू, भक्तियिन्द तन्नन्नु नमस्करिसुवन्तॆ (जगत्तन्नु सृष्टिसिद नन्तर मनुष्यरू ) तिरुमलॆयल्लि ताने बन्दु निन्तु मत्तॆ तपस्सु माडुत्तिद्दानॆ. अन्तये अदे रूपदल्ले नन्न मनस्सिनल्लू बन्दु नॆलॆयागि निन्तिद्दानॆ. अवनन्नु नन्न मनस्सिनिन्द कदलिसलु यारिन्दलू साध्यविल्ल. इदन्नु चॆन्नागि अरितिरुमदरिन्दले नानु कृतकृत्यनागिद्देनॆ ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+धृत्वा च तस्य चरणौ शिरसाऽस्मि धन्य- स्तं सूरिभिश्च वटपत्रयं सुसेव्यम् ।  
+'  
+दशम शतकन् ।  
+श्रीशैलवासमपि मे हृदि नित्यवासं  
+निश्चित्य चास्मि कृतकृत्य इहाथ मान्यः ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Adorned have I my head with the feet of the Lord,  
+Who did on a fig-leaf repose, Who is by Celestials adored,  
+Right here, in Mount Tiruvēṅkaṭam, where He just stands,  
+For Him to secure a berth in my mind,  
+Where I am sure He now remains firmly enshrined.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८१९ - ०४</summary>
@@ -59,7 +77,7 @@ and I am sure that no trouble will come to me.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
 
@@ -77,6 +95,7 @@ and I am sure that no trouble will come to me.
 [^4_4_1]: प्रलयसमुद्रस्य ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
 
@@ -84,7 +103,6 @@ and I am sure that no trouble will come to me.
 
 + मैंने उनके चरणारविन्दों को अपने शिर पर धारण कर लिया । वट पत्र में शयन करने वाले, तथा नित्यसूरियों से वन्दित हो श्रीबेंकटाचल पर साक्षात् खड़े होकर ( तदनन्तर) मेरे मन में विराजमान भगवान् की स्थिति की निवृत्ति करना ( किसी से भी ) अब अशक्य है - यह निश्चय कर मैं निर्भय हो गया हूँ ॥ ४ ॥
 
-</details>
 </details>
 </details>
 
@@ -123,5 +141,21 @@ and I am sure that no trouble will come to me.
 प्रळयत्तिले ऒरु पवऩाऩ आलिलैयिले तऩ् तिरुमेऩियै उलगोडु ऒडुक्कि वैत्तुक् कॊण्डु तवत्तिलाऴ्न्दिरुन्दाऩ्। पिऱगु ऎल्लोरुम् वणङ्गुम्बडि यिरुक्कुम्बोदे तिरुमलैयिल् निऩ्ऱवण्णम् तवम्बुरिबवऩाऩाऩ्। ऎदऱ्काग? ऎऩ् मऩत्तुळ् निलैप्पदऱ्काग। तवनॆऱियाल् अडैवदु ऒरुबुऱमिरुक्क यस्य ञाऩमयम् तब: ऎऩ्ऱ अवऩ् तवत्तैयुम् पारुङ्गळ्। अवऩ् कुणङ्गळिलीडुबट्टु अवऩैत् तलैमेल् पुऩैन्देऩ् अवऩ् पलऩ् पूर्त्तियायिऱ्ऱु। अवऩ् तिरुवडि कैङ्गर्यमे ऎऩक्कु पुरुषार्त्तमागैयाल् इऩि अच् चरणङ्गळ् तलैयिऩिऩ्ऱु पिरिया। निलैबेर्क्कलागा ऎऩ्ऱबडि।  
 आगरत्तिल् ऎऩ् तलैयिऩिऩ्ऱुम् पेर्क्क वॊण्णा तॆऩ्ऱ पॊरुळे कॊळ्ळप्पट्टदु। मऱ्ऱवुरैगळिल् मऩत्तिऩिऩ्ऱु पेर्क्कलागामै पॊरुळागक् कॊळ्ळप्पट्टदु। अदु आऴ्वारुक्कुप् पॆरुम्बालुम् मुऩ्ऩमे उण्डु। आयिऩुम् इऩिच्चिऱिदुम् कलक्कमिल्लै यॆऩ्ऱु अवर्गळिऩ् करुत्तागलाम्। तिरुवडि तलैयैविडा ऎऩ्ऱाल् कैङ्गर्यत्तिऱ्कु इलक्कागवे यिरुक्कुमॆऩ्ऱु उबायत्तिऱ्कु सात्यत्तुडऩ् पॊरुत्तम् सॊऩ्ऩदाम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र। शरणङ्गळ्-अवन पादगळन्नु, तलैमेल्-नन्न तलॆय मेलॆ, पुनैन्-धरिसि इरुत्तेनॆ. आर्लि इलैमेल्-आलद ऎलॆय मेलॆ, तुयिर्ना - मलगिदवनागि, इमैयो - नित्यसूरिगळु, वण- नमस्करिसुवन्तॆ, मलै मेल् - तिरुपतिय बॆट्टद मेलॆ, र्ता-ताने, निनु-निन्तु, ऎ मनत्तु - नन्न मनस्सिनल्लि इरुस्थानै - स्थिरवागि निन्तवनन्नु कुरितु, निलैपे‌ल् आकामै- अवन स्थितियन्नु बदलायि सलु आगुवुदिल्लवॆम्बुदन्नु, निट्टित्तु - निश्चयिसि, इरुत्तेने-कृतकृत्य नागि इरुत्तेनॆ.
+
+ता॥ अवन पादगळन्नु नन्न तलॆयमेलॆ धरिसि इरुत्तेनॆ आलद ऎलॆयमेलॆ मलगिदवनागि नित्यसूरिगळिगॆ वननागि तिरुपतिय बॆट्टदमेलॆ बन्दु निन्तु नन्न मनस्सिनल्लि स्थिरवागि निन्तु इरुव आ स्वामियन्नु कुरितु अवन स्थितियन्नु बदलायिसलु आगुवुदे इल्लवॆन्दु निश्चयिसि नानु कृतकृत्यनागिद्देनॆ.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) the Āḻvār recounts the manner in which the Lord contrived to get Himself lodged firmly in his heart and how complacent He feels after reaching His coveted destination. The Lord, Who reposed on a tender fig-leaf over the vast expanse of water, stepped on to Mount Tiruvēṅkaṭam, the spring-board from which He jumped into the Āḻvār’s heart. When He sustained aḷḷ the worlds with their contents inside His stomach, resting on the fig-leaf, He was all alone and nobody knew the manner and extent of His benefaction. And so, He hit upon a plan by which He could demonstrate to all the worlds, His great benevolence and omnipotence, amazing simplicity and easy accessibility. It was in pursuance of this plan that He repaired to Mount Tiruvēṅkaṭam, along with the Nitya Sūrīs, the Eternal heroes in Heaven. Once this was accomplished, He moved into the Āḻvār’s heart-region and established Himself firmly therein, the ultimate destination of His long travail. Here then is the beautifully phased programme of the Lord’s journey to the Āḻvār’s heartcentre, which would have just given way under excessive joy, had the Lord stepped on to it straightway.
+
+As a matter of fact, the Lord’s attachment to the Gnostic’s (Jñāni’s) physical form even surpasses His love for the pilgrim centres where He has condescended to shed His grace on His votaries, in ‘Arca’ (worshippable, iconic Form). This is quite understandable, seeing that the very purpose of His manifestation in ‘Arca’ Form is only to get hold of His subjects, by some means or the other. And when He gets His catch all right and it is a big haul at that, as in the case of the Āḻvār, His gratification knows no bounds. The Lord’s stay in the pilgrim centres is, therefore, not an end in itself but only a means for the reclamation of His subjects, His ultimate destination being the heart-centre of the spiritually regenerated subjects. Once the destination is reached, the means employed for reaching it get relegated to a position of secondary importance. It is then the turn of a devotee like Pēyāḻvār to request the Lord not to relax His interest in the pilgrim centres, which operate as the spring-board whence the Lord could reach His devotees, His ultimate destination. It is now a case of the Lord loving the pilgrim centres, firstly, as places adored by His devotees and secondly, out of gratitude to those centres for helping Him to reclaim His subjects, by turning them God-ward.
+
+\(ii\) It is with such a deep yearning that the Lord is firmly ensconced in the heart-centre of the Saint. There is no question of His getting out on His own. Of course, the Āḻvār, endowed with a mind soaked in God-love, will do nothing to unsettle the Lord from His coveted position inside his heart and dislodge Him.
 </details>
 </details>

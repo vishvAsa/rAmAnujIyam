@@ -39,6 +39,34 @@ and are like his slaves are alone.”
 
 सिहोगबेकु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+तृतीयदशकम् (वेयूमरुतोलिणै )  
+अत्रापि तदेवोच्यते )  
+( नायिकावस्था --)  
+२४१  
+बाहुद्वन्द्वं कृशं हा ! बत ! तनुकुशतां मे न पश्येद्वियोगं कूजन्ती कोकिलालिस्सपदि बत ! मयूरावलिर्नृत्तसत्ता । गोसङ्घानुप्रयाते त्वयि मम हि दिनं कल्पसाहस्रमेव ! त्वन्नेत्राब्जद्वयं मां तुदति बत ! हरे ! कृष्ण ! न त्वं दयालुः ||  
+२, तकविले तकविलेये नी कण्णः--  
+३१  
+कारुण्यं ते न कृष्णास्त्यहह ! न हि न हि ! लेषकालेऽपि ते में वक्षोजद्वन्द्वमेतत्पृथु भवति ! महानन्दपाथोधिरेवम् । आकाशं चाप्यतीत्य भ्रमयति सुतरां बुद्धिमेवं दशा स्यात् स्वप्नावस्था हि ! जीवस्तव विरहसहो नैव ! गा नानुयाहि ||  
+२४२  
+३, वीव मित्र पशु निरै-  
+सहरुगाथारलावली |  
+धेनूना घासकाले तव विरहसहा नास्मि ! सीदामि ! हन्तो- च्छ्वासैस्सन्तप्तचित्ता ऽस्म्यहह ! न हि सहायोऽद्य मे नीलामूर्ते । सञ्चारस्ते न दृश्यो मम भवति ! दिनं चैकमेवं न याति ! त्वद्विश्लेषेऽश्रुपातो न विरमति । दशां तामिमां हन्म गोप्यः ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+When into the fields the cattle You follow, my life shall be gone,  
+The hot sigh of grief burns out my Soul,  
+Companion have I none but I keep lingering still,  
+I see not the movement of Your form of collyrium complexion,  
+When you are away, the day looks like ages drawn,  
+Tears swell up my eyes, may these lowly ones,  
+Born as shepherdesses in this clan,  
+Be rid of the pangs of separation!
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८०७ - ०३</summary>
@@ -73,7 +101,7 @@ and are like his slaves are alone.”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
 
@@ -97,6 +125,7 @@ and are like his slaves are alone.”
 [^3_3_6]: एक-कोटिक-कामा । 
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
 
@@ -104,7 +133,6 @@ and are like his slaves are alone.”
 
 + गौओं को चराने के लिए आपके वन जाने के कारण से मैं नहीं रहूंगी, अर्थात् मर जाऊँगी; लम्बी सांस छोड़ता हुआ मेरा प्राण जल रहा है, पर कोई भी सहायक नहीं हैं । मैं अकेली जीवित रहकर आपके अञ्जन सदृश श्रीविग्रह की चाल ( गमन) देख नहीं सकती, आपके बिछुड़ने पर वह एक दिन कब कटेगा, अर्थात् वह एक दिन कल्प के समान लम्बा हो जायेगा; मछली से स्पर्धा करने वाले दोनों नेत्रों में आँसू रुकता नहीं, अर्थात् मेरे दोनों नेत्रोंसे निरन्तर अश्रुप्रवाह होरहा है । इस गोप- कुल में गोपी होकर जन्म लेने वाली हम क्षुद्र अबलाओं की यह विरह दशा ही मुत्यु है । (हे नाथ ! आप जाना चाहें तो जाइये, परन्तु हमारी विरहदशा मिट जाये । ' अपने पति से मेरे सौ औरसपुत्र उत्पन्न हों, ऐसा यमराज से कहने वाली सावित्री के समान कैसी यह एक विचित्र प्रार्थना है ? ) ॥ ३ ॥
 
-</details>
 </details>
 </details>
 
@@ -154,5 +182,25 @@ and are like his slaves are alone.”
 पिरिवै यऩुबविक्कुम्बडि तौर्बाक्यमुम् सेर्न्दाल् ऎङ्गळैप्पोऩ्ऱ नीसर्गळ् यारुमिल्लै। नी कादलऱ्ऱवऩायिरुक्क नाङ्गळ् कादलुऱ्ऱदालाऩ इव्वॊरुदलैक्का तलिऩ् कॊडुमैयै ऎऩ्ऩवॆऩ्ऱु कूऱुवम्। इदु सावदे - मरणत्तिऱ्के इदु कारणमागिऱदु। तऩिमै सॆत्तु सेर्न्दिरुक्कै पिऱप्पदु ऎप्पोदो ऎऩ्ऱबडि।  
 सावदु तऩिमै। तऩिमै+यॊऴियवेण्डुम् अल्लदु तऩियाग नाङ्गळ् सॆत्तु वेऱिडम् पिऱक्कवेण्डुम्। माडु मेय्क्कुम् कुलत्तिल् उऩ्ऩोडु सेर्न् दिरुक्कवागा तॆऩ्ऱदाम्। अल्लदु सावदॆऩ्बदु वेऱिल्लै; तऩिमैये मरणत्तिऱ्कु मेलाऩ तुक्कम् इदिल्। अऩ्ऱि, तऩिमैयॊऴिन्दु नाङ्गळ् इरुप्पदु वेण्डुमॆऩ्ऱदाम्। पगवत् विच्लेषमे कैवल्यम्। अदे इऱप्पु। अवऩुडैय अऩुबवमे पिऱप्पुम् इरुप्पुम्। इत्तऩिमै सावदु। ऎङ्गळैयुम् पसु निरैमेय्क्क अऴैत्तुच् चॆल्लक् कूडुमागिल् पिऴैप्पोम्। 'यस्त्वया सह स स्वर्क्क: निरयो यस्त्वया विना !'
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र र्निपशुनिरॆ-निन्न पशुसङ्घवन्नु, मेम् क्कप्पोक्कु -(नीनु) मेयिसुवुदक्कॆ होगुवाग, वीर्व-नानु नाशहॊन्दुवॆनु. बॆन्न यि‌कॊण्णु - उष्णवाद उसुरुबिट्टु, ऎनदु आवि - नन्न आत्मवु, वेम् आल् - दग्धवागुवुदु. तुण्णॆ - (ननगॆ) सहायभूतरु, यावरु इ-यारू इल्ल. र्या इरुन्नु नानु इद्दुकॊण्डु, र्उ अनमेनिय्य - निन्न नीलवाद दिव्य शरीरवन्नु, आट्ट म् कार्णॆ-सञ्चारदल्लि कण्डिल्ल. नी आकनाल् - नीनु हॊरटुहोदरॆ, ऒरुपकल्-ऒन्दु हगलू, पोवदु अनु - कळॆयुवुदे इल्ल. पॊरु कयल् - परस्पर स्पर्धॆयुळ्ळ मानुगळन्तॆ इरुव, कण् इ-कण्णु गळॆरडू नीरु निल्ला - सुरियुव नीरु निल्लुवुदे इल्ल. इ आ‍ कुलत्तु- ई गोपकुलदल्लि, आय्‌च्चियोमाय् पिन्न-गोपिगळागि हुट्टिद, तॊयोम् - दोषवुळ्ळ नम्म इ तनि ताने-ई विश्लेषदरॆयु शावदु नष्टवागबेकु.
+
+ता॥ नीनु पशुसङ्घवन्नु मेयिसुवुदक्कॆ होगुवाग नानु बदुकलारदन्तॆ सन्तापवन्नु हॊन्दुवॆनु. नन्न आत्मवु दग्धवागु वुदु. ननगॆ सहायभूतरुयारू इल्ल. नानु निन्न दिव्यशरीरद सञ्चारवन्नु काणदॆ ऒन्दु हगलन्नु कळॆयुवुदे कष्टवागिदॆ मानु गळन्तॆ चलिसुत्तिरुव नन्न कण्णुगळॆरडू बाष्पभरितवागिरुवुदरिन्द कण्णु नीरिन प्रवाहवु निल्लुवुदे इल्ल. ई गोपकुलदल्लि गोपिगळागि हुट्टिद नम्म ई विरहवेदनॆयु (नष्टवागबेकु) निन्तुहोगबेकु
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) *Kṛṣṇa*: “You, girls, want me to stay at home all the time, but how can I do so, without discharging my duty, as a shepherd, namely, tending the cattle?”
+
+*Gopī*: “Could you, in the discharge of your so-called duty, kill us? Killing women is even more heinous than slaying men. Separation from you means certain death for us and perhaps, You, who slew Thāṭakā and Pūthanā, do not mind killing us, as well. You would surely realise our plight if you did but once behold your exquisite form, standing in front of a mirror”,
+
+\(ii\) “*Companion have I none*”: “Our unique guide, friend and companion that you are, You do not oblige us with your company; my mates are withering away like me while the Koels and peacocks are out to kill me.”
+
+\(iii\) “*I keep lingering still"*;: When the Lord is away, the Gopī just lingers behind, worn-out and emaciated. It was Lord Kṛṣṇa’s presence, by his side, that crowned Arjuna with fame and victory. But after the Lord went back to the Celestium, poor Arjuna, the famous archer, who was known to wield Gāṇḍīva, the bow, with great ease and success, could not even lift it and fared miserably in an encounter with some robbers. The ambidexter, that he was before, he has now lost the power of his arm with Lord Kṛṣṇa no more by his side.
+
+\(iv\) “*Let us be rid of the pangs of Separation*”: The Gopīs display the same ingenuity as Sāvitri did. When asked by Yama to demand anything except handing back Satyavān to her, Sāvitri outwitted Yama by making him grant her the boon of begetting a hundred sons through Satyavān, regaining her husband, Satyavān, in the process. Even so, the Gopī tells Kṛṣṇa: “It is up to you to graze the cows or stay at home. I don’t want to impose any condition and all that I want is that we, damsels, born in this clan of Yours, should be rid of separation from You”.
 </details>
 </details>

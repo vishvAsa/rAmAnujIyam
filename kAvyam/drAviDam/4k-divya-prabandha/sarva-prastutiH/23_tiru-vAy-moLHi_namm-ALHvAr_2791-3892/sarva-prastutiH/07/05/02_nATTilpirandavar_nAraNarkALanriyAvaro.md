@@ -34,6 +34,23 @@ after hearing of his heroic deeds?
 
 रिगॆ दासरागुवरो? श्रीमन्नारायणनु रामावतारवन्नॆत्तिद्दे आश्रितरन्नु रक्षिसुमदक्कागि हागू दुष्टरन्नु शिक्षि सुमदक्कागि. हागॆ अवनु अवतरिसिद्दु अयोध्यॆयॆम्ब सुन्दर, सुसज्जितवाद ऒन्दु नगरिय अरमनॆयल्लि. सामान्यरन्तॆ, गर्भवासादि दुःखगळन्नु अनुभविसिये भगवन्त धरॆगॆबन्द. हदि नारनॆय वर्षदल्लिये विश्वामित्ररहिन्दॆ काडिगॆनॆडॆद. मुन्दॆ, कॆलमवर्षगळु मात्र अयोध्यॆय ल्लिद्दु, मत्तॆ काडिगॆ नॆडॆद. अल्लि पट्ट कष्टगळु ऒन्दे, ऎरडे? गॆड्डॆगॆणसुगळन्नु तिन्नुत्ता बरिय नॆलद मेलॆमलगि, वनवासदुद्दक्कू, राक्षसरिन्द पीडिसल्पट्टु अवरॊडनॆकादाडि, वधिसुत्ता, कॊनॆगॆ पत्नि सीतॆयन्नु कळॆदुकॊण्डु दुःखपट्ट. रावणवन्नु हुडुकिकॊण्डु समुद्रतीरदवरॆगू होगि, समु द्रक्कॆ सेतुवॆयन्नुकट्टि लङ्कॆय राजनाद रावणनन्नु अवनअनुचररॊन्दिगॆ वधिसि, सीतॆयन्नु मरळिपडॆद. मुन्दॆ वृथापवादक्कॆ हॆदरि, सीतॆयन्नु मत्तॆ तॊरॆद अवतारदुदक्कू बरी कष्टव न्ने अनुभविसिद रामचन्द्र. कॊनॆगॆ अवतार समाप्ति माडुवकालदल्लि तन्नन्नु अत्यन्त प्रीतिसिद अयोध्यॆय जन रॊन्दिगॆ, हुल्लु मुन्ताद यःश्चित् वस्तुगळन्नु इरुवॆ मुन्ताद सण्ण प्राणिगळन्नू तन्नॊन्दिगे सान्तानिक ऎम्ब लोकक्कॆ करॆदॊय्द. इदल्लवे अवन करुणिगॆ साक्षि? “यारिन्दलादरू एनन्नदरू कलियबेकन्नुववरु श्रीरामन सहनॆयन्नू, सौलभ्य. सौशी ल्यगळु मुन्ताद सद्गुणगळन्नू नोडि तिळिदु कलियबेकल्लदे बेरारिन्द कलियलु साध्य?” ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+जातोऽस्मिन् जगति स्वयं च बहुसन्तापाकुलश्चाश्रित- त्राणार्थं तु निशाचरान् कुचरितान् प्रध्वंस्य विष्णुर्हरिः ।सहसंगाथारावली ।  
+लोकं यः परिपालयन् पुनरपि स्वं धाम सर्वैयया  
+तद्वृत्तं च निशम्य किं भुवि जना नारायणान्याश्रयाः ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Will those that to the land belong (where reigns supreme  
+The Lord’s glory), be the vassal of any one but (Him) Nāraṇar  
+Even after knowing how He unto this wicked land came  
+And suffered miseries untold for the sake of the humans,  
+Tormented by the Rākṣasas, how He sought and routed them,  
+Restoring peace and piety in the land and went back to the Celestium?
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३४९८ - ०२</summary>
@@ -59,7 +76,7 @@ after hearing of his heroic deeds?
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
 
@@ -83,6 +100,7 @@ after hearing of his heroic deeds?
 [^66_7]: परमपदे ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
 
@@ -92,7 +110,6 @@ after hearing of his heroic deeds?
 
 जगत् की रक्षापूर्वक उद्धार कर, फिर अपने धाम चले गये' ऐसे रामचरित को सुनकर मी, रामगुणों के प्रचार-स्थल में जन्म लेने वाले, श्रीरामरूपी नारायण प्रभु को छोड़कर क्या अन्य किसी के सेवक बन सकेंगे ? अर्थात् कदापि नहीं ॥ २ ॥
 
-</details>
 </details>
 </details>
 
@@ -140,5 +157,21 @@ after hearing of his heroic deeds?
 ==६/१०/२२  
 ७/१०/२२
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति नाल्कल्-(अज्ञरिगॆ वासस्थानवाद) ई लोकदल्लि, पिन्नु- आश्रितसंरक्षणक्कागि (करवश्यरन्तॆ तानू) हुट्टि, पडादनपट्टु-अति दुस्सहवाद क्षेशगळन्नु अनुभविसि, मनिशर् क्या - (तन्नन्ने निन्दिसु नन्तह) कृतघ्नराद मनुष्यरिगागि, नाट्टि-राष्ऱ्ऱवन्नॆल्ला, नलियुम्- हिंसिसुव, अरक्करै-राक्षसरन्नु, नाडि-हुडुकि, तडिट्टु- ध्वंसमाडि, नाटि अळित्तु.(अनेक सहस्र वर्षगळ परन्त) राज्य परिपालनवं माडि, उय्यचॆय्यु-अकालमरणादिभयविल्लदन्तॆ उजीवनवन्नुण्टु माडि, नडन मै-सशरीरनागियू सपरिवारनागियू ई लोकवन्नु बिट्टु श्रीरामनु प्रयाणमाडिद प्रकारवन्नु, केट्टु मे (श्री रामा यण मूलकवागि) केळि तिळिदु इद्दाग्यू नाटिल् पिनवर्-ई लोकदल्लि हुट्टिरुव जनरु, नारणु श्रीमन्नारायण रूपियाद श्रीरामनिगॆ, आळ-दास्य माडुवुदन्नु बिट्टु, आवरो – इतररिगॆ दासरागुवरो ?
+
+ता। आश्रित संरक्षणक्कागि ई लोकदल्लि हुट्टि, अतिदुस्सहवाद केशगळन्नु अनुभविसि, लोककण्टकराद राक्षसरन्नॆल्ला ध्वंसमाडि, चिरकाल राज्य परिपालनवम्माडि, प्रजॆगळन्नु उज्जिविसुवन्तॆ रक्षिसि, सशरीरनागि सपरिवारनागि श्रीरामनु प्रयाणमाडिद प्रकारवन्नु तिळिदु, ई लोकदजनरु श्रीमन्नारायण रूपियाद अवनिगॆ अल्लदॆ बेरॆ यारिगॆ दासभूतरागुवरु ?
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) Śrī Rāma stayed in this land for eleven thousand years although He slew Rāvaṇa and vanquished the monstrous hordes under him in His thirty-eighth year itself. During this long period, the Kingdom of Ayodhyā became saturated with love for Him and the subjects looked upon Him as their sole sustainer. No wonder, when He went back to the Celestium, He took them all with Him.
+
+\(ii\) In the text of this song, Rāma is referred to as Nārāyaṇa (Nāraṇaṉ) being an incarnation of the latter. After the overthrow of Rāvaṇa, Brahmā, Rudra and other Celestials assembled in outer space and sang Śrī Rāma’s praise in a chorus, when they said ‘Bhavān Nārāyaṇo Devaḥ’ etc. Brahmā requested Rāma to get back to the Celestium just then, but Rudra referred to by Vālmīki, as “Śaḍartha nayana Śrīmān” pleaded that He should deign to get back to Ayodhyā and restore happiness to His mothers, brothers and the subjects pining for Him and nurture them with His loving grace.
+
+\(iii\) Wasn’t it His condescending love and deep concern for the sorrowing mortals, down below, sunk in deep distress, that made Him come down to this hideous land which is abhorred even by us, mortals bound by Karma, and stay in the mother’s womb for full twelve months, a couple of months more than we do? And what more? No human ever suffered like Him, His separation from Sītā, His beloved Consort, like unto the Soul remaining on one side of the ocean and the body, on the other, loss of jaṭāyu, the vulture King, extremely dear unto Him etc., etc., and yet these very men for whom He underwent all the harrowing hardships are so ungrateful as to criticise and find fault with Him at this distance of time. Even the Devas, who would not deign to step on to this loathsmoe [loathsome?] soil and receive the libations offered to them by we men and over here, only from a distance, had no compunction while requesting the Lord to come down to Earth and slay Rāvaṇa, King of Laṅkā and rout the city. So very selfish, these Devas are.
 </details>
 </details>

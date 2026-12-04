@@ -38,6 +38,23 @@ and make you the kings of all the three worlds:
 
 नाशविल्लद \(शाश्वतवाद\) अद्वितीय कीर्तिय केशवनन्नु कुरितु \(दिव्यसुन्दर मूर्तियन्नु कुरितु\) तिरुक्कूरुहूरिन शठगोपनु \(नम्माळ्वाररु\) हेळिद, ऒन्दु साविर हाडुगळल्लि ई ऒन्दु हत्तन्नु पठिसतक्कवरिगॆ अवनु भूलोकवासिगळॆल्लरू काणुवन्तॆये आनन्दद स्थळक्कॆ एरुवन्तॆ माडि, तन्न मूरु लोकगळिगू ऒन्दु नायकत्ववन्नुण्टुमाडुवनु. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+निर्दोषं शुभसद्गुणामृतनिधिं तं केशवं श्रीहरिं स्तोतुं प्राह सहस्रमंत्र कुरुकाघीशश्शठारिर्मुनिः । तद दशकं पठन्ति भुवि ये तेषां हरिश्श्रीधर- स्स्वाराज्यं च निरङ्कुशं वितनुते श्रेयांसि मुक्ति पराम् ॥ इति श्रीपरमात्मना श्रीमत्कल्किसिंहमहाकवीन्द्रेण विरचितायां सहस्रगाधारत्नावल्यां  
+| तृतीयशतकं सम्पूर्णम् ॥  
+अथ चतुर्थशतके
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Those that can recite these songs ten,  
+Out of the ṭhousand composed by kurukūr Caṭakōpaṉ  
+In adoration of Kēcavaṉ of undying fame.  
+Will in His service be enlisted and granted by Him  
+Heavenly bliss, well in sight of the men of this world,  
+And made the sole *monarchs* of all His worlds.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३१२२ - ११</summary>
@@ -191,7 +208,7 @@ and make you the kings of all the three worlds:
 ****
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
 
@@ -207,14 +224,6 @@ and make you the kings of all the three worlds:
 नाश-रहितेत्यादि - नाश-रहित-सिद्धिमद्-गुणम् -- नित्य-सिद्ध-कल्याण-गुणम्, [[केशि- हंतारमयं|केशि-हन्तारम् अयम्]] काव्येनागायत् । कुरुकापुरी-शठकोपेनोक्त - "रघुवरचरितं मुनिप्रणीतम्" (रा॰ बा॰ २.४३) इत्य् उक्त-प्रकारेण, अवतारात् परं गन्तुम् अशक्तः सूरिः खलु काव्यम् अगायत् । गाथा ऽद्वितीय-सहस्रे --- "पाठ्ये गेये च मधुरम्" (रा॰ बा॰ ४.८) इतिवत् गानेन साकम् उत्पन्नम् । एतद् एकं दशकम् --- मुखाभिज्ञेन स्यूत-मुक्ताहारो यथा दर्शनीयो भवति, तथेदम् अप्य् एकं दशकम् इत्य् आह । अभ्यासयितुं समर्थानाम्[^10_11_star] --- वक्तुं समर्थानाम् । यद्वा, अभ्यासयितुं समर्थानाम् - णिजर्थाविवक्षया ऽभ्यास-समर्थानाम् इति वा । स दद्याद् इत्य् अन्वयः । जनपदाः - अविशेषज्ञाः । नगराणि - द्रव्य-विशेषाञ् जानन्तो विशेषज्ञाः । सम्यक् पश्यत्सु --- सामीचीन्येन पश्यत्सु "अयम् अप्य् एकः किल" इति श्लाघमानेषु । समीचीन-यात्रां कारयित्वा --- समीचीन-मध्ये यथा गच्छेत् तथा कृत्वा । समीचीनम् = श्रीवैष्णवश्रीः । पदं लम्भयित्वा --- परम-पुरुषार्थ-मोक्षं दत्त्वा । स्व-त्रिलोक्या दद्याद् एक-नायकत्वम् --- स्वीय-त्रिविधात्म-वर्गस्याप्य् अद्वितीय-नायकं कुर्यात् । स स्वीयम् ऐश्वर्यं यथा ऽयम् "मदीयम्" इति वदेत् तथा कुर्यात् । एतद् उक्तं भवति --- अस्यैश्वर्य-प्रदान-समये, तत्-स्वस्माद्-बहिर्भूतम् इति यथा न ज्ञायेत तथा तं स्वैश्वर्यान्तर्भूतं कुर्याद् इति ॥ ११ ॥  
 
 [^10_11_star]: * अभ्यसितुमित्यर्थः ।
-
-</details>
-
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
-
-भावार्थ — उपसंहार में, इस दशक का अभ्यास करने वालों को श्रीप्रभु, सर्वलोक प्रसिद्ध ज्ञान- भक्ति - वैराग्यरूपी सम्पत्ति में प्रवृत्त कर, परमपद प्राप्ति में, अपने ऐश्वर्य को भी उनके अधीन कर देगे; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
-
-+ नित्यसिद्ध कल्याणगुणशाली केशव भगवान् को लक्ष्य कर, श्रीकुरुकापुरी के निर्वाहक श्री शठकोप मुनि द्वारा विरचित सहस्रगीति के अन्तर्गत इस एक दशक के अभ्यास करने में समर्थ प्रेमियों के लिये प्रभु, इस लोक और परलोक निवासियों के समक्ष, उत्तम श्रीवैष्णव श्री को प्रदान कर, अन्त में परमपुरुषार्थ रूप मोक्ष देकर त्रैलोक्य का आधिपत्य भी प्रदान करेंगे ॥ ११ ॥
 
 </details>
 
@@ -654,6 +663,14 @@ and make you the kings of all the three worlds:
 
 </details>
 </details>
+
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+
+भावार्थ — उपसंहार में, इस दशक का अभ्यास करने वालों को श्रीप्रभु, सर्वलोक प्रसिद्ध ज्ञान- भक्ति - वैराग्यरूपी सम्पत्ति में प्रवृत्त कर, परमपद प्राप्ति में, अपने ऐश्वर्य को भी उनके अधीन कर देगे; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
+
++ नित्यसिद्ध कल्याणगुणशाली केशव भगवान् को लक्ष्य कर, श्रीकुरुकापुरी के निर्वाहक श्री शठकोप मुनि द्वारा विरचित सहस्रगीति के अन्तर्गत इस एक दशक के अभ्यास करने में समर्थ प्रेमियों के लिये प्रभु, इस लोक और परलोक निवासियों के समक्ष, उत्तम श्रीवैष्णव श्री को प्रदान कर, अन्त में परमपुरुषार्थ रूप मोक्ष देकर त्रैलोक्य का आधिपत्य भी प्रदान करेंगे ॥ ११ ॥
+
+</details>
 </details>
 
 <details><summary>कुम्भकोणाण्डवऩ्</summary>
@@ -705,5 +722,66 @@ and make you the kings of all the three worlds:
 कृष्टेः स्तुत्यतया हताघकतया श्लाघ्यं तृतीये जगौ ॥  
 श्री उत्तमूर्। तिरुमलै नल्लाऩ् सक्रवर्त्ति वीररागवासार्यऩ् इयऱ्ऱिय प्रबन्दरक्षैयिल् तिरुवाय्मॊऴि मूऩ्ऱाम् पत्तिऩ् उरै मुऱ्ऱिऱ्ऱु।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र। केडिल्-नाशरहितवागि, विक्षुक - महाकल्याणगुण प्रसिद्धियुळ्ळ केशवनॆ - केशिध्वंसकनाद कृष्णनन्नु, कुरुकूर् शडकोर्प, कुरुकापुरिय श्रीशठारिमुनियु, शून्न-स्तुतिसि रचिसिद, पाडल्-गानरूपवाद, ओरायिरुळ् – अद्वितीयवाद सहस्रपद्य मालॆयॊळु, ऒरु - ऒन्दु (भगवदनुभव प्रतिपादकवाद), इवैस तुम् - ई दशकवन्नु, पवल्ला‌गळु - अभ्यसिसबल्लवरिगॆ अर्व - आ कृष्णनु, नाडु – ग्रामगळल्लिरुववरू, नकरमुम - नगरगळल्लिरुववरू, नन्न र्डकाण - श्लाघारूपवाद श्रेयस्सिनॊडनॆ काणुवन्तॆ, नलनिडै-सम्पत्तिनॊडनॆ, ऊर् दि पण्णि-सद्वत्तियन्नु उण्टुमाडि, नीडु पॆरुत्ति - मोक्षानन्नवन्नु कॊट्टु, र्त मूवु लकुक्कु -तन्न मूरुलोकगळिगू (सकललोकगळिगू), ऒरुनाय कमे - अद्वितीयवाद नायकत्ववन्ने (साम्राज्यवन्नॆ), तरु- 
+कॊडुवनु
+
+ता॥ (ई दशकद पठनफलवु सकलसमृद्धियॊडनॆ कूडिद वैकुण लोकद स्वाराज्य प्राप्तियॆन्दु हेळुत्तारॆ. नित्यनिरतिशय सक कल्याणगुणाकरनाद केशवनन्नु स्तोत्र माडुवुदक्कागि श्री कुरुकापुरीनिर्वाहकराद शतारि मुनिवररु गानरूपवागि रचिसिद सहस्रपद्य मालॆयॊळु ई दशकवन्नु अभ्यसिसबल्लवरिगॆ आ केशवने ग्राम नगरादि सकललोकगळू कॊण्डाडुवन्तॆ समृमृद्धियन्नू उण्टुमाडि, मोक्षानन्नवन्नू कॊट्टु त्रिलोकसाम्राज्यवन्नू 
+तरुवनु. 
+-X:0: 
+दशम दशक. 
+(-ev-Lo)- 
+भूयो७वतीर भुवि दिव्यवपुस्सकीयं प्रत्यक्षयन मखिलांश्च गुणाननम् । स्तुत्या मुनिस्सचरितार्थतया न कि द्दुःखं ममेत्यतरां दशमे तुतोष 
+(2-ev-32-0)- 
+355 
+प्रादुर्भावानुभावात् परिजनविभवात् पावनालङ्कु यत्ता- 
+जैत्र व्यापारयोगादघटित घटनाद्दॆवभावप्रसिद्ध8 । आश्चर क्रीडनत्वात् सरसिजनिलयानन्ननात्म'वृत्त- रैश्वर व्यक्ति मत्तादघशमनतनुं केशवं व्याजहार ॥ 
+एवं सौन्द रम्या तनुविहितजगत्यसौभाग्ययोगात् स्वच्छा सेव्याकृतित्वाखिलतनु'योन्माददानार्हकान्ता । 
+लभ्यार्चावै भवाद्दु णरसिकग गोत्कर्षणादक्ष कृष्णा स्तुत्यत्वा ता विभन्हा चुभसुभगतनं प्राह नाथं तृतीये 
+(ई दशमदशकद सारांश) 
+शाय 
+ई हत्तनॆय दशकदल्लि श्री शठारिमुनिवरु-सर्वॆश्वरनागियू विरोधिनिवर्तकनागियू, सर्वरक्षकनागियू, आपन्निवारकनागियू, क्षीराशायियागि योगनिद्रापरवशनागियू, वटदळ यागियू, जगद्रक्षणदीक्षितनागियू इरुव स्वामियन्नु आश्र यिसिद ननगॆ याव भीतियू, यावदुःखवू याव अपायवू इल्लवॆन्दु हेळि, ई दशकपठनदिन्द सकललोक साम्राज्यवुण्टागुवु दॆन्दु फलवन्नू सूचिसिरुत्तारॆ. 
+(ई तृतीयशतकद सारंश) 
+ई तृतीय शतकदल्लि-(१) चेतननिगॆ शेषत्ववु स्वाभाविकवॆन्दू (२) देहसम्म नादिगळु निवर्तनीयवॆन्दू (३) शेषत्ववु प्रार्थनीय वॆन्दू (४) ई श्व रनॊडनॆ अपृथक्सिद्ध समृद्धवू शेषत्वरूपवॆन्दू 
+356 
+तृतीय शतक. 
+(५) शेषत्वद फलवु प्रेमातिशयवॆन्दू (६) शेषत्ववु अर्कावतार परनवादुदॆन्दू (२) शेषत्ववु तदीय शेषत्वपरवादुदॆन्दू (८) भगवदनुभववु तदीय पारत जनकवॆन्दू (९) वाचिका नुभववे विलक्षणवादुदॆन्दू (१०) भगवन अनुभवदिन्द सकल विरोधि निवृत्ति पूर्वक सर्वसाम्राज्यसिद्धियॆन्दू क्रमेण हत्तु दशकगळल्लू प्रतिपादितवागिदॆ. 
+
+ई प्रकार ई तृतीयशतकदल्लि भगवदेक नुभववु प्रतिपादितवागिदॆ 
+श्रीमद्यादनशैलशृ०गरविणा श्रीकल्लि सिंहात्मना श्रीमल्लेश्वरकृष्ण सन्निधिजुषा कल्याणपुरामिह । सर्वेषां जगतां तमश्यमयता कर्णाटवाह्याधुना व्याख्यातं शतकं तृतीयमतुलं गाधासहस्र मुनेः ॥ 
+सहसगाधारत्नावल्याख्या व्याख्या मया कृता । गोर्वाणी ! शतकं तत्र तृतीयं विवृतं शुभम् ॥ मम श्रीक सिंहस्य भक्ता भगवतो हरेः । शठारिवयं भोगा परमानन्न मापुयुः ॥ 
+इन्तु श्री शतारिमुनिवर विरचितवाद तिरुवायॊतियॆम्ब 
+सुप्रसिद्धवाद सहस्रगाधात्मक-द्राविड दिव्य प्रबद्धद ललितसरणियॆम्ब कर्णाटभाषा टीकॆयोळ् तृतीयशतकद व्याख्यानवु इल्लिगॆ सम्पूर्णवागिदॆ. 
+श्रीमते शठकोपाय नमः श्रीमते कलिसिंहाय भगवते नमः. 
+वॆ. बि. सुब्बय्य अण्ड् र्सस्, बॆङ्गळूरु सिटि.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+Those that can recite these ten stanzas will be blessed by the Lord, right here, with spiritual fervour of universal fame and, on their ascent to Heaven, He would invite them to rule over it.
+
+## Retrospective Summary
+(3-1): *In the opening decad oj this Centum*, the Āḻvār, who had expounded the glory of mount Māliruñcōḷai in the immediately preceding decad (11-10), drinks deep of the nectarean charm and enthralling beauty of Lord Aḻakar (The Beautiful), enshrined there;
+
+(3-2): *In the second decad*, we note the Āḻvār’s mental agony due to his inability to enjoy the Lord in His Iconic Form *in toto* and give the fullest expression to such enjoyment. God is limitless and to enjoy His boundless beatific vision in full, would be attempting the impossible, namely, limiting the limitless. The Āḻvār is, however, invited by the Lord to enjoy Hit Iconic Form at Tiruvēṅkaṭam to his heart’s content;
+
+(3-3): *In the third decad*, the Āḻvār seeks to render blemishless service unto the Lord at lovely Tiruvēṅkaṭam in ever so many ways, without break, even as a person, feeling the pinch of hunger and with food packet in hand sets the table, as soon as he comes across a suitable spot with plenty of shade and water;
+
+(3-4): Profoundly impressed by the intensity of the Āḻvār’s yearning for Divine Service, the Lord threw into focus His unique faculty of omnipresence, pervading all things, all over and at all times. It is the Lord’s immanence, the astounding phenomenon in front of him, that the Āḻvār attempts to sing *in the fourth decad*, with bewildering amazement;
+
+(3-5): *In the fifth decad*, the Āḻvār extols the kindred souls, thrown into a state of ecstasy, enraptured by the contemplation of the Lord’s wondrous deeds and auspicious traits, moving about singing and dancing, and condemns unreservedly those that remain callously indifferent, unmoved by and impervious to the Lord’s glory;
+
+(3-6): Expounding the Lord’s extreme ‘Saulabhya’ (easy-accessibility) in His Iconic manifestation, the Āḻvār exhorts, *in the sixth decad*, the fellowbeings out of deep compassion and love to worship the Lord in His Iconic Form and make good their lives;
+
+(3-7): The Āḻvār’s advice, as in the sixth decad, having once again fallen on deaf ears, he drowns his disappointment, *in the seventh decad*, in the blissful contemplation of service unto the Lord’s devotees, the logical culmination of service unto the Lord, declaring that he is the vassal of those that stand last in the chain of the Lord’s devotees, sure and steadfast, who are enthralled by the bewitching beauty of the Lord holding the charming discus in hand;
+
+(3-8): *In the eighth decad*, one witnesses a very extraordinary state of affairs, each one of the Āḻvār’s senses yearning for the delight experienced by the other senses; in its competitive exuberance to enjoy the Lord, each faculty aspires to transcend its functional limitations. Thus the hands would want to praise the Lord, the ears would long to drink deep of the nectarean charm of the Lord, the eyes would like to offer Him fruits and flowers, so on and so forth;
+
+(3-9): *The ninth decad* contains the Āḻvār’s exhortation to the poets of the world not to debase their rare poetic talents by eulogising the frail humans for the sake of petty gains, flimsy and fleeting, or the minordeities, but to elevate themselves to their legitimate stature as the Lord’s bards, soaring high, singing exclusively the Supreme Lord’s great glory in beautiful metrical compositions;
+
+(3-10): Once again, the worldlings would not listen to the Āḻvār’s advice as in the ninth decad and yet, it was no mean consolation for him that he could at least get back from them unscathed, without being contaminated by them. *In the concluding decad of this Centum*, the Āḻvār gives expression to the various benefits accrued to him through his total absorption in the Lord, namely, full and complete freedom from (1) want, (2) obstruction in the enjoyment of the Lord, (3) trouble, (4) Sorrow, (5) affliction, (6) fatigue etc.
 </details>
 </details>

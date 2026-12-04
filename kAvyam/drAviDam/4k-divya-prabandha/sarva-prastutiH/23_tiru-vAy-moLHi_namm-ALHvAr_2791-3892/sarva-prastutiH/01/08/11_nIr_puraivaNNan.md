@@ -30,6 +30,22 @@ they will become his matchless devotees.
 
 कडलिन हागॆ बण्णवुळ्ळवनन्नु कुरितु, भक्तिसम्पत्तन्नुळ्ळ शठगोपनु सहजवागि \(प्रामाणिकवागि\) नुडिद ऒन्दु साविरदल्लि परिशीलिसि तिळियतक्कवु इवुगळे. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+रक्षितुर्निम्नगान् विष्णोरार्जवं कीर्तयन्मुनिः । शठारिराह साहस्रं ! तत्रेदं दशकं शुभम् ॥  
+प्रथमशतकम् ।  
+प्रथमशतके  
+:
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+These songs ten, out of the thousand  
+Sung by Caṭakōpaṉ reveal his view profound  
+That the Lord of water—tint  
+Is like water, pliable and transparent.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_२८७८ - ११</summary>
@@ -145,7 +161,7 @@ they will become his matchless devotees.
 **आऴ्वार् ऎम्बॆरुमाऩार् जीयर् तिरुवडिगळे शरणम्**
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
 
@@ -167,14 +183,6 @@ they will become his matchless devotees.
 
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
-
-भावार्थ — सहस्र गीति के सभी दशकों में यह दशक ही, भगवान् के आजब गुण का बिचार कर कहा गया है; यह विषय, इस गाथा से बता रहे हैं ।
-
-+ शठकोप मुनि के द्वारा गाई गयी सहस्रगीति के मध्य यह दशक, जल के सदृश स्वभाव चाले भगवान् के आर्जव गुण को लक्ष्य कर विचार पूर्वक गाया गया है । यह दशक, संसारियों को चिन्तनीय है ॥ ११ ॥
-
-</details>
-
 <details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
 
 द्रविडोपनिषत्सङ्गतिः
@@ -184,6 +192,14 @@ they will become his matchless devotees.
 सूरीणां स्वैरसेव्ये स्वयमवतरति क्षुद्रदिव्यंकनेत्रे गोपाद्यर्थं धृताद्रौ श्रिततनुरसिके वामनोभावदृश्ये । सच्चित्तानन्यवृत्तौ विभवसमतनौ स्वायुधारू ढहस्ते नीचोच्चग्राह्यपादे निरुपधिमृजुतां नीरवर्णे जगाद ॥ & ॥सहस्त्रगीतौ प्रथमशतके नवमदशके
 
 </details>
+</details>
+
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+
+भावार्थ — सहस्र गीति के सभी दशकों में यह दशक ही, भगवान् के आजब गुण का बिचार कर कहा गया है; यह विषय, इस गाथा से बता रहे हैं ।
+
++ शठकोप मुनि के द्वारा गाई गयी सहस्रगीति के मध्य यह दशक, जल के सदृश स्वभाव चाले भगवान् के आर्जव गुण को लक्ष्य कर विचार पूर्वक गाया गया है । यह दशक, संसारियों को चिन्तनीय है ॥ ११ ॥
+
 </details>
 
 <details><summary>Rangaswami - ईडु (en)</summary>
@@ -271,5 +287,27 @@ The Saint Maṇavāḷamāmuni thought provokingly evaluates this decade and com
 आऴ्वार् ऎम्बॆरुमाऩार् तेसिगऩ् तिरुवडिगळे सरणम्।  
 ==
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र। नी‌ सुरै - समुद्रनन्तॆ, वण्ण-वर्णवुळ्ळ (गाम्भीरादि स्वभाववुळ्ळ), शिर् - आर्जवगुणवन्नु, सडकोर्प - श्री शठारिय्यु नेर्‌दल्-साक्षात्तागि (प्रीतियिन्द) हेळिद, आयिरत्तु-सहस्रपद, गळॊळु, इवै-ई (हत्तु) पद्यगळु, ओर्‌दल्-क्लाम्यवादुवुगळु,
+
+ता॥ आश्रितवात्सल्यवुळ्ळ भगवन्नन आर्जवगुणवन्नु ई दशकदल्लि श्री शठारिमुनियु वर्णिसिरुवुदरिन्द राधासहस्रदॊळु इदु श्लाघि वादुदॆन्दु भाववु. (इदे फलश्रुति) 
+(3-er-40!! 
+कौटिल्यवन्नु करणतये७सि जनु स्वायमेव करणत्रितय्य करूपन । सन्मर्त्य तानपि हरिसृवशीकरोति- 
+त्याचष्ट नानकरु 
+मुनिरष्टमेन ॥ 
+नवम दशक. 
+--(1-ev-a-8 ॥)-- 
+91 
+सूरीणां स्वरसेव्य स्वयमवतरति कुद्रदिव्य कनेत्र गोपाद्यर्थं धृतादौ श्रिततनुरसिके वामनीभावदृश्य । सच्चित्तानन्य विभवसमन् स्यायुधारूढह नीचोच्च ग्राह्यपादे निरुपधिमृ जुतां नीरवर्णॆ जगाद ॥ 
+(ई अष्टमदशकद सारांश) 
+ई दशकदल्लि, नित्यसूरि संसेव्यनाद परमपुरुषनु अवतार गळन्नू कूड संसारिचेतनोद्धारक्कागिये माडि इवरॊडनॆ तन्न करणत्रयदिन्द संश्लेषमाडि, इवरन्नू कूड वशीकरिसुत्तानॆन्दु स्वानुभवदिन्द श्री शठारिमुनिवररु भगवस्त्रन आटवगुणवन्नु वर्णि सिरुत्तारॆ.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+The terminal stanza in each of the preceding decads set forth the good results flowing from the study or recital of the stanzas in that decad. This end-song is, however, silent in this regard; instead, it says that, in this decad, the Āḻvār has expressed his considered view, the one that is crystal-clear to him from the entire hymnal, namely, the Lord is transparent, progressive and pliable like water whose complexion He bears.
 </details>
 </details>

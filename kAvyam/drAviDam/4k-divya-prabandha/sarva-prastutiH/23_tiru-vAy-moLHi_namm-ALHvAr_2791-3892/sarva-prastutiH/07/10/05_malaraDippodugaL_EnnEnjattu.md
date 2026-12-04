@@ -34,6 +34,22 @@ all my karma will be destroyed and go away.
 
 “अरळिद तावरॆयन्तॆ मृदुवागियू सुन्दरवागियू इंवन्था स्वामिय पादगळन्नु नन्न मनस्सिनल्ले यावागलू ऒत्तिट्टुकॊण्डु नमस्करिसुत्तिद्देनॆ.” ऎन्नुत्तारॆ. आऴ्वाररु सदा
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+सप्तमशतकम्  
+नित्यं मे मनसा विचिन्त्य चरणौ दिव्यौ तु पद्मायितौ व्यन्तुं मे प्रभुरच्युतो विलसति ग्राम नदीमातृके । भक्तानुग्रहकृच्च शेषशयनः पुष्पाढ्यसौधावृते । कीर्तिं तस्य जगत्ततां यदि वयं गायाम नश्येदवम् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+The moment we sing the glory great, spread far and wide.  
+Of the high-walled Tiruvāṟaṉviḷai where flowers abound,  
+The castles tall beam and the Lord reposes on serpent-bed,  
+Whose lotus feet lovely are for ever implanted in my mind,  
+Who chose me over many others and His grace on me shed  
+And made me wholly adore Him, all our sins will vanish indeed.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३५५६ - ०५</summary>
@@ -66,7 +82,7 @@ all my karma will be destroyed and go away.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
 
@@ -96,6 +112,7 @@ all my karma will be destroyed and go away.
 [^10_5_3]: कृमिकण्ठादीनाम्।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
 
@@ -103,7 +120,6 @@ all my karma will be destroyed and go away.
 
 + दूसरे अनेक प्रधान भक्तों के रहते हुए, अपने विकसित चरणारविन्दों को मेरे हृदय में प्रवेश कराकर सर्वदा उनका सेवन ( नमन, चिन्तन) करने के लिये कृपा-कटाक्ष करने वाले शेषशायी भगवान् के आदर पूर्वक निवास करने का स्थान भूत, पुष्पों से अलंकृत, मणिमय भवनों व ऊँचे प्राकारों से युक्त, तिरुवारन्विलै दिव्यदेश के जगद्व्याप्त शुभ गुणों का सप्रेम गान करने पर, हमारे ऊपर एक भी पाप नहीं रहेगा, पूर्णरूप से नष्ट हो जायेगा ॥ ५ ॥
 
-</details>
 </details>
 </details>
 
@@ -153,5 +169,46 @@ all my karma will be destroyed and go away.
 ==२६/१०/२२  
 २७/१०/२२
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र। वाय् कुम्-तुम्बि फलिसुव, करुम्भुम्-कट्टू, पॆरुं शॆन्नॆलुम् - अधिकवाद (दॊड्ड) कॆम्पु बवू उळ्ळ, वयल् शू- क्षेत्रगळिन्द परिवृतवाद, तिरुवार्यविळ्ळॆ-श्री नदीमातृक ग्रामदल्लि, 
+242 
+
+सप्तम शतक. 
+वाय् कुम्-सन्निहितनागि पडॆद, पॆरुम् पुक-महा कीर्तियुळ्ळ, मूवुलकु ईर्श – त्रिविध चेतना चेतन प्रपञ्चगळिगॆ स्वामियु, वडमदुरै- उत्तर श्री मधुरापुरियल्लि, पिऒळ-अवतरिसिद, वाय् 
+कु आश्रित सुलभवागि बॆळॆद, मणिनि-नीलमणिवर्णनाद, कण्ण पिर्रा र्त-श्री कृष्ण स्वामिय, मलरडिल्लॊदुकळे विकसितवाद पादा मुजगळन्नु, ईु - इल्लिन्दले, मनत्तु-मनस्सिनल्लि, निन्नॆ-स्मरिसलु, निच्चलुम्-प्रतिदिनवू, ऎन्नॊन्दु- प्रतिक्षणवू, प्र-भाग्यवन्नु पडॆयलु, वायकुम् कॊल्-अवकाशवु सम्भविसुवुदो ?
+
+ता॥ इक्षु-हि-समृद्धवाद महाक्षेत्रगळिन्द परिवृतवाद श्री नदीमातृक ग्रामदल्लि नित्यवासमाडुव अपार कीर्तियुळ्ळ त्रैलोक्याधिपतियाद उत्तर मधुरॆयल्लि अवतरिसिद नीलमणिवर्ण नाद श्रीकृष्णस्वामिय पादारविन्दगळन्नु इल्लिन्दले मनस्सिनल्लि स्मरिसुव भाग्यवु नमगॆ प्रतिदिनवू प्रतिक्षणवू उण्टागुवुदो ? (५) मलरडि पोदुकळॆन्नॆ इप्पोदुमिरुत्ति 
+पलरडियार् मुन्सरुळिय 
+वण 
+पाम्बयप्पनम‌न्नु अयुम्, 
+मलरिल् मणिनॆडुमाडङ्गळ् नीडुमदिळ् 
+तिरुवार्यविळ्ळ, 
+उलकमलिपुकट्टॆ पाड नम्‌मेन्य यॊन्नुनिल्ला 
+कॆडु 
+प्रति मलर् - विकसितवाद, अडिक-पादारविन्दगळन्नु, ऎं नॆत्तु नन्न मनस्सिनल्लि, 
+ऎदुम्-यावागलू इरुत्ति इट्टु, 
+
+दशम दशक. 
+1 
+243 
+वणङ्ग-नमस्करिसलु, पलर्-अनेकराद (नित्यसूरिगळे मॊदलाद), अडिया‌ मुन्नु-भक्तरमुन्दॆ, अरुळिय कृपॆमाडिद पान्नु अ- शेषशायियाद, अप्प-(उपकारकनाद) स्वामियु, अमर्‌ नु - आदरदिन्द, उत्कृयुम् - नित्यवासमाडुव, मलरिल् – देवतॆगळ पुष्प वृष्टियुळ्ळ, मणि-रत्नमयवाद, नॆडुमाडळ् उन्नतवाद उप्परिगॆगळू, नीडुमदिळ् उन्नत प्राकारगळू उळ्ळ, तिरुवा९विळ्ळॆ- श्री नदीमातृक ग्रामद, उलकम् मलिपु क – जगद्वापियाद कीर्तियन्नु, पाड-हाडलु, नममेल्-नम्म मेलॆ, एनै-पापगळु, 
+ऒनुम्-स्वल्पवू निल्ला-निल्लदन्तॆ, कडु-नष्टवागुववु. 
+( स-गा-र ॥ - 
+नित्यं ये मनसा विचि चरण् दिव्य तु पद्मायित नन्नु मे प्रभुरच्युतो विलसति ग्रामे नदीमातृके । भक्तानुग्रहकृच्च शेषशनः पुष्पाढसौधावृते कीर्तिं तस्य जगत्ततां यदि वयं गायाम नश्यदघम् ॥ 
+ता॥ अवन पादारविनगळन्नु नन्न मनस्सिनल्लि ऎन्दिगू इट्टु कॊण्डु ध्यानमाडि नमस्करिसुवन्तॆ अवनु कृपॆमाडि शेषशायियागि आदरदिन्द वासमाडुव दिव्य पुष्पभरित मणिमयसौध-महोन्नत प्राकार - परिवृतवाद श्री नदीमातृक ग्रामद दिव्य कीर्तियन्नु हाडलु, नम्म मेलॆ याव पापवू स्वल्पवू इल्लदन्तॆ नष्टवागुवुदु.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+The Āḻvār says, the Lord has shed His special grace on him, even as Śrī Rāma lavished special graces on Hanumān. See also notes under VII-9-6 in regard to the preferential treatment extended by the Lord to Nammāḻvār. Here is a fitting anecdote to illustrate how implicit faith in one’s masters works miracles.
+
+A Cōla king, named Kṛmikaṇṭha [Krimikaṇṭha] (the worm-necked) launched a crusade on Vaiṣṇavism, determined to break the images of Viṣṇu in the temples all over. On his, however, being warned by his advisers of the disaster that would befall him, if specially consecrated idols like those of Lord Raṅganātha were demolished, the King hit upon a safeguard, namely, the appointment of a competent sorcerer, who would, by special incantations, render the images efféte, destroying their spiritual power. The sorcerer would make himself invisible by applying to his eyes a magical collyrium and then enter the Sanctoria of the Viṣṇu temples, extract the power from the idols enshrined there and then throw them into the sea. Greatly depressed by this turn of events and apprehending the calamitous repercussions of such an unholy project, Saint Rāmānuja had serious consultations with his Guru, Periya Nampi.
+
+Periya Nampi decided that he shall pace round the periphery of the holy temple of Śrīraṅgam, thereby providing a cordon of protection and asked whether Śrī Rāmānuja could send a disciple to go with the great Master, literally as his shadow, with no thought of the self, as a separate entity. Śrī Rāmānuja very well knew that he had one such disciple, fully conforming to the specification of the master, in Kūrattāḻvāṉ and yet, he warted the choice to be made by the master himself. Śrī Rāmānuja, therefore, told his master, “Sire, I wonder whether there is any one answering to your description, a camp follower, who hardly feels that he is following another”. Periya Nampi was, however, quick to point out, “Well, Kūrattāḻvāṉ is surely one such. Let him be detailed for this service”.
+
+Even as Kūrattāḻvaṉ was spotted out by the master, out of so many, the Lord pitched upon Nammāḻvār for shedding on him the divine grace!
 </details>
 </details>

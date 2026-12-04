@@ -4,6 +4,14 @@ title = "+०२ पण्डैनाळालेनिन्तिरुवर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+लक्ष्मीसम्बन्धभूम्ना मितधरणितया पद्मनेत्रत्वयोगात्  
+स्थित्याद्यैः स्वैश् चरित्रैः स्वहृदपहरणात् श्रीगजेन्द्रावनाच्च ।  
+तार्क्ष्यांसौ चाधिरुह्यारिगणनिरसनाद् देवदुष्प्रापताद्यैर्  
+दुष्कर्मोन्मूलनाद्यैः सुचिरकृतदयः माधवश् चेत्यवोचत् ॥ (9-2) 104
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 बन्धुत्वतः स्वमनुकम्पितवन्तम् आदौ  
@@ -14,7 +22,7 @@ title = "+०२ पण्डैनाळालेनिन्तिरुवर
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००, प्रवेशम्)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - २</summary>
 
@@ -26,6 +34,7 @@ title = "+०२ पण्डैनाळालेनिन्तिरुवर
 [^2_0_5]: संजयस्य ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - २</summary>
 
@@ -33,5 +42,13 @@ title = "+०२ पण्डैनाळालेनिन्तिरुवर
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+The inviolable and eternal bond between us and the Supreme Lord, Who combines in Him the different facets of earthly relationship known to us, was stressed upon in the last decad, incidentally throwing overboard our so-called relationship with all the rest. The Upaniṣads proclaim that the Lord is “All-in-one”, “*Mātā Pitā, Brātā, Nivāsaś Śaraṇam Suhrut gathir Nārāyaṇa*”. Actually, He stays in His ‘Arca’ (iconic) Form, in the pilgrim centre known as Tiruppuḷiṅkuṭi, only to extend to His votaries all the benefits which they could expect from their earthly relations, mother, father, brother etc.
+
+Therefore it is, the Āḻvār now proceeds (mentally of course) to that holy centre, eager to become the recipient of the Lord’s love and attention, the aggregate of all that the numerous relations could bestow. But then, the Lord remained unresponsive, without so much as casting on the Āḻvār His sweet glances, uttering kind words of enquiry and so on. This did not, however, detract front the Āḻvār’s immense faith in Him, as his all. He could certainly await, with all that robust confidence, the descent of the Lord’s grace, the bestowal on him of the Lord's caressing love and attention, if not the same day, the next day or the day after. But what agitated the Āḻvār’s mind, meanwhile, was the manner in which the Lord was reclining in the holy centre, without changing even once, by way of readjustment, the posture assumed by Him right at the start, a very difficult thing indeed! As a matter of fact, the Āḻvār had already echoed his anxiety, rather uneasiness, in this regard, in VIĪI-3-5 and this is but a follow-up. The Āḻvār, closetted with the Lord in the shrine, would now plead with the Lord privately that He should deign to move about, come forward.a few paces in the company of His Divine consorts, greet him with His bewitching smiles and so on. The Āḻvār is thus seeking, in this decad, the benefits accruing from the attainment of the Lord, the final goal, lauded by him, in the preceding decad.
+
+Meaning apart, the diction of this decad is such as to melt even stony hearts. Those of us, who get caught up in the bewildering complexities of family life, will do well to chant this decad and feel relieved and refreshed. How soothing are these verses indeed!
 </details>
 </details>

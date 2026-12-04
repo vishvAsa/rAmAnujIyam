@@ -33,6 +33,20 @@ where crabs swim in the water in the fields.
 
 ओ\! भगवद्भक्तरे, समुद्रतीरदल्लि गण्डु हॆण्णु एडिगळु सेरिरुव तोटगळिन्द सुत्तु वरि यल्पट्ट, प्राकारगळिन्द कन्दकगळन्नु नाल्कूकडॆगळल्लि उळ्ळ, आकाशदल्लिरुव, शुक्रनन्नु मुट्टुत्तिरुव नो ऎम्बन्तॆ ऎत्तरवागिरुव, तिरुक्कण्णपुरदल्लि नॆलॆसि, विराजमाननागिरुव, अवन दिव्यपादगळ न्नु पूजिसि नमस्करिसि” ऎन्द आऴ्वाररु “मधुवन्नु सुरिसुत्तिरुव हूगळन्नु तॆगॆदुकॊण्डु अवन पादगळन्नु पूजिसुवाग अवनन्नु मनस्सिनिन्दले ध्यानिसिकॊळ्ळुत्ता पूजिसिरि. हीगॆ माडिदरॆ, नीम चॆन्नागि बाळुविरि” ऎन्दू सेरिसुत्तारॆ.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+भक्तश्च मधुना भजताच्युतं तं पुष्पस्तु रम्यवयेन च राजतेन । संशोभिते सपदि कण्णपरे वसं  
+भक्ता भजध्वमनिशं च पुर कृतार्था ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Ye, devout men, worship the Lord with flowers fine, studded, with honey.  
+And salvation do attain, lovingly meditating on Tirukkaṇṇapuram daily,  
+The holy place enclosed by stately walls reaching the very sky,  
+Whose moats the fields adjoin where female crabs go gay.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३७७३ - ०२</summary>
@@ -58,7 +72,7 @@ where crabs swim in the water in the fields.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
 
@@ -77,6 +91,7 @@ where crabs swim in the water in the fields.
 [^10_2_4a]: अमावास्यादि-काल-विशेषं विना ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
 
@@ -84,7 +99,6 @@ where crabs swim in the water in the fields.
 
 + हे भक्तो ! आप लोग मधु बहाने वाले पुष्पों को समर्पण कर आराधन करो । कर्कटियों से युक्त खेतों से घिरी खाई के समीप, रजत से निर्मित प्राकार से परिवेष्टित श्रीकृष्णपुर का स्मरण कर, प्रतिदिन प्रणाम करके आत्मकल्याण प्राप्त करो ॥ २ ॥
 
-</details>
 </details>
 </details>
 
@@ -122,5 +136,28 @@ where crabs swim in the water in the fields.
 समर्प्पिक्कुम्बोदु नल्ल मलर्गळाय् तेऩ् सॊरिगिऩ् ऱऩवायुळ्ळऩवऱ्ऱैप् पार्त्तु ऎडुत्तु समर्प्पिक्कवेण्डुम्। वयल्गळिल् ऎप्पोदुम् नीर् निऱैन्दिरुप्पदाल् नण्डुगळ् सन्ददि विरुत्तियागि यिरुक्कवाऩ अगऴिऩाल् सूऴप् पॆऱ्ऱदुम् आगासमळाविऩदुम् वॆळ्ळियिऩाले सॆय्यप्पट्टदुबोऩ्ऱदुमाऩ मदिळ्सूऴ्न्ददुमाऩ तिरुक्कण्णबुरत्तिऩ् सम्रुत्तियै निऩैत्तु अदऱ्कुक् कारणमाऩ पिराऩिऩ् कुणङ्गळिलीडुबट्टु अवऩ् तिरुवडियिणैयै ऎल्ला नाळिलुम् कालै मालै तॊऴुदॆऴुमिऩ् ‘अच्वत्तम् सिन्दुराजञ्ज नित्यम् सेवेद न स्प्रुसेत् मन्दवारे स्प्रुसेत् पूर्वमबरम् पर्वणि स्पुरुसेत् ऎऩ्ऱु अरसमरत्तैच् चॆव्वायिलुम्, अमावासयै पोऩ्ऱ पर्वत्तिल् कडलैयुम् तॊडलाम्, मीदि कालङ्गळिल् सेविक्कलाम्, तॊडलागादॆऩ्ऱाऱ्पोले इदऱ्कु कालव्यवस्तै यिल्लैयॆऩ्ऱबडि।  
 वॆळ्ळि यावदु नक्षत्तिरमॆऩ्ऱऩर् नञ्जीयर्। वॆळ्ळियॆऩ्ऱ उलोगमॆऩ्ऱऩर् पिऱर्। तॊण्डरे ऎऩ्बदु विळियुमाम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र तॊण्णूर्-भोगच पलराद, नीर-नीवुगळु, कळ् - मधु वन्नु, अविम् - स्रविसुव, मलरिट्टु - पुष्पगळन्नु समर्पिसि, इत्यउर्मि-आराधिसिरि. नळ्ळि - नळ्ळिगळु, शेरुम-तम्म सहित वागि सेरिकॊण्डु इरुव, वयल् - क्षेत्रगळिन्द, शू परिवृतवाद किर्ड- कनकगळ, पुडै-पार्श्वदल्लि, वॆळ्ळियन्न-बॆळ्ळियिन्द माड ल्पट्ट मदिळ्-प्राकारदिन्द, शू - परिवृतवाद, तिरुक्कण्ण पुर- श्रीकण्णपुरवन्नु, नाळु उळ्ळि-नित्यवू स्मरिसि, तॊन्दु ऎमिनो- (कैङ्कर माडि) सेविसि उद्बविसिरि. 
+E-
+
+ता॥ अवन भोगचापल्यवुळ्ळ भक्तराद नीवुगळु मधुष्य याद पुष्पगळन्नु समर्पिसि अवनन्नु आराधिसिरि. रजतमय प्राकार परिवृतवाद श्रीकपुरवन्नु नित्यवू स्मरिसि सेविसि उद्बविसिरि. 
+490
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) That there is no restriction on the flowers to be used for worshipping the Lord is brought out by reference, in this song, to honey-studded flowers, in general, and not merely the lotus, as mentioned in the preceding song. All that is needed is that the flowers should be fresh and not dried up. These flowers are only symbolic of the eight varieties of flowers to be employed by the votaries for worship, namely, ‘*Ahiṃsā*’ (non-violence), ‘*Indriya nigrahaḥ*’ (control over the Sensory organs), ‘*Sarva bhūta dayā*’ (compassion for one and all), ‘*Kṣamā*’ (forgiveness) ‘*Dhyāna* [*Dhyānam*]’ (Meditation), ‘*Tapaḥ*’ (penance or austerity), ‘*Jnāna* [*Jnānam*]’ (knowledge) and ‘*Satya* [*Satyam*]’ (Truth or veracity).
+
+This is brought out, in the following śloka:
+
+> “*Ahiṃsā* puṣpam pratamarh puṣpaṃ, puṣpaṃ *Indriya nigrahaḥ,
+> Sarvabhūtadayā* puṣpaṃ, *Kṣamā* puṣpaṃ viśeṣataḥ, *Dhyānam* puṣpaṃ,
+> *tapaḥ* puṣpaṃ, *Jñānam* puṣpaṃ tataivaca, *Satyam* aṣṭavidam puṣpaṃ
+> Viṣṇoḥ prītikaraṃ bhaveth”.
+
+\(ii\) Even loving meditation of this holy centre will secure one’s salvation. This could be done all the time, without restriction, unlike the dip in the oceanic waters, which is permissible only on certain specified days.
 </details>
 </details>

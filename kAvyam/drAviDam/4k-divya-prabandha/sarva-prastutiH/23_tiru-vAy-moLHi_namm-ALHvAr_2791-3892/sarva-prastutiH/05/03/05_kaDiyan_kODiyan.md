@@ -34,6 +34,29 @@ if she knows about my love?”
 
 सर्वेश्वरनु कठिणनु, क्रूरि लोकगळन्नॆल्ला वशपडिसिकॊण्ड तिरुवडिगळुळ्ळवनु, तिळिवळिकॆगॆ अरिदाद सम्मोहगॊळिसुव रूपवुळ्ळवनु. आदरू, नन्न कॆट्ट मनस्सु अवनल्ले दृढवागि नॆलसिदॆयल्ल\! एनाश्चर्य\! ऎलऎला\!\) बलु सण्ण नडुविनवळे, मृदुस्वभावदवळे, गॆळति \(नन्न\) तायि एनु माडुत्ताळॆ? 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+पञ्चम शतक,  
+क्षिप्रं कारकरो७यं दृढमति र्वश्वरक्कॆ धरो लोकानां वशकृच्च व कतमस्सर्वात्मचेतो७तिगः । सौन्द रेण च मोहनो७यमिति मे चित्तं तमेवाश्रितं किं कुड्यां सखि सुन्वरीह ? जननीवाचा७ किं मे भवेत् ? ।
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Agile and alert or cruelly indifferent could be the Lord,  
+Big beyond comprehension, His feet measured the worlds,  
+His form bewitching puts one in a daze and yet  
+My stubborn mind clings to Him alone, my thin-waisted, modest mate!  
+How can mother over me prevail [if you can’t]?
+
+### Notes
+
+\(i\) The Nāyakī reinforces her stand vis-a-vis the Lord, as set out in the preceding song, by stating that she would adore the Lord even if He were to be a callous despot, bereft of good qualities, and that it was, therefore, no use trying to draw her away from the Lord. Be it a matter of recounting the auspicious traits of the Lord or of cataloguing His oppressive methods and tactics as listed in this song, the Nāyakī was indeed far more competent than the mate. This is because it is the Nāyakī and not the mate who has alternately tasted the bliss of union with the Lord and suffered the pangs of separation from Him.
+
+\(ii\) If it suited His purpose, He could do a thing with the utmost speed and pounce upon the Subject, lulling the latter into a sense of false security that the union would last for ever; He would also not hesitate to leave the Subject in great distress by snapping Himself suddenly. Bent upon getting back the Kingdom lost by Indra, the Lord would leave no space for Bali and send him to the depths of the underworld. Knowing these oppressive tactics of the Lord as well as she did, the Nāyakī would nevertheless cling fast to Him. Drawbacks though these might be, still they are His drawbacks and the Lord’s contact with them is enough to make the Nāyakī feel attracted to them. The emphasis is on the Lord’s contact, as such and not the nature or quality of the contact c.f. aphorisms 108 to 110 of ‘Śrī Vacana Bhūṣaṇa’. Were it not disinterested love of God, love for its own sake, as distinguished from love induced by the Lord’s auspicious traits, there should be an end of such love during those moments when the devotee feels frustrated and thinks that God is bereft of all those endearing qualities, he pined for. The Lord might be anything, selfish, time-serving, elusive and so on, but He shall be the sole refuge of the Āḻvār, under all circumstances. In Periya Tirumoḻi, XI-8-7 Tirumaṅkai Āḻvār also picturesquely brings home the inalienability of the ‘Master-Servant’ relationship between God and Man, whatever be the vicissitudes. Addressing the Lord, he says: “My Lord! you are generally known to be sweet as sugar-cane; even if you turn bitter like the margosa fruit, I, Your eternal servant, will covet nothing else but Your comely feet, like unto the caterpillar, bred on margosa leaf, eating nothing but that.”
+
+\(iii\) It is worth recalling, in this context what transpired between Anasūya Devi, wife of Sage Atri, and Sītā. Felicitating Sītā on her fidelity to her husband (giving up the palace and all its wealth and relatives and following Śrī Rāma into exile) Anasūya Devi exhorted that the husband needs to be venerated as God Himself, be he in town or wood, well or ill. Swayed by modesty, the bashful Sītā stood with down-cast eyes and spoke out: “It is indeed difficult for one to prove that my fidelity to Rāma stands by itself without any external provocations or inducements, as Rāma and his excellence can never remain apart. My fidelity will remain constant even if he were the exact reverse of what he is”.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३२५९ - ०५</summary>
@@ -74,7 +97,7 @@ if she knows about my love?”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
 
@@ -98,6 +121,7 @@ if she knows about my love?”
 [^258_3_5_2_2]: चेतनस्य योग्यताम् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
 
@@ -106,7 +130,6 @@ if she knows about my love?”
 + परमात्मा, स्वार्थी, दुखदायी, सर्वोत्कृष्ट महिमाशाली, अपने चरणों से लोकको नापने वाले, अचिन्त्य शरीर वाले और आश्चर्य गुण चेष्टा वाले हैं। फिर भी मेरा क्रूर मन, उन्हीं का चिन्तन करता रहता है । हाय ! डमरु के समान पतली कमर वाली, आत्मगुणों से युक्त सखि ! अब माता का वचन भी मुझे क्या करेगा ? अर्थात् जब मैंने तुम्हारी बात नहीं सुनी, माँ की बात सुनूँगी क्या ?
 ॥ ५ ॥
 
-</details>
 </details>
 </details>
 
@@ -153,5 +176,14 @@ if she knows about my love?”
 सर्वशेषियाऩबडियाले ऎदिऩिऩ्ऱुम् ताऩ् पलऩ् पॆऱुवदु उण्डाऩालुम् आत्माक्कळुक्कुक् कूडुम् आऩन्दत्तै अळिक्कामलिल्लै। वल्विऩैगळ् सॆय्दारिडम् तऩदु अव्याजगरुणैयैक् काणवैक्कमाट्टिलऩाऩालुम् मऱ्ऱवरिडम् करुणैयाऩदु कडल्बुरैयदु ऎऩ्बदु तिण्णम्। तिरुवडियाल् ऎल्लाम् कॊण्डु, कॊडुत्तवऩैयुम् पादाळत्तिले पुगुवित्ताऩ् ऎऩ्ऱु निन्दिक्किऱाय्, तैवमाऩ सॊत्तै असुरमाक्क अवऩ् इयैवदु अऩुसिदमल्लैयो। केट्क वरुम्बोदु इवऩ् कॊळ्ळैयडिप्पवऩा, नियायमागप्पॆऱ्ऱु अरुळ्बवऩा ऎऩ्ऱु सन्देहत्तिऱ्कुक्कूड इडमिरादबडि मिक्क ऒऴुङ्गाग नडप्पवऩ् पोल नडऩम् सॆय्दवऩॆऩ्गिऱाय्। अवऩॆल्लाम् कॊळ्ळैगॊण्डालुम् अवऩ् तऩ्ऩै यॊरु नॊडि नऩ्ऱाग अऩुबविक्क अळित्तदऱ्कु ईडागुमो अवैयॆल्लाम्। ऎऩ् विषयत्तिलुम् अवऩदु तऩ्मैयै कुणमाग निऩैक्कवेण्डियदुण्डु। ऎऩ्ऩै मऱ्ऱॊरुवरुक्कु इडामल् ताऩे अऩुबविक्क लोबियाय् कडियऩागै तवऱा? आऩाल् ऎऩक्कुत् तऩ् अऩुबवत्तै अळिक्कविल्लैये; 'पेदै! निऩ्ऩैप् पिरियेऩ् इऩि' ऎऩ्ऱु कलन्दिरुक्कच् चॆय्दे, पिरिवै मऩदिल् सङ्गल्प्पित्तु, मेलुक्कु इल्लैयॆऩ्ऱु कूऱिक् कॊडियऩागिऱाऩे; पिरियुम्बोदु मडिबिडित्तुक् काऱ्कट्टि अवऩ् विलग वॊण्णादबडि सॆय्यवागाद मिक्क परत्वमुडैयऩागिऱाऩे; इदो वन्देऩ् ऎऩ्ऱु सॊऩ्मट्टुमाय् उयिर्मेऩि सायल् मणिमामैयॆल्लाम् इल्लै ऎऩ्ऱबडि कॊळ्गिऱाऩे; अवऩ् मेऩियैक् काणुम्बोदुम् अवऩदु स्वरूबस्वबावङ्गळै अऱियमाट्टादबडि मयक्कुगिऩ्ऱाऩे ऎऩ्ऱॆल्लाम् निऩैक्क वेण्डियिरुक्किऱदु पऱ्ऱि, अवऩुक्कु नी सॊऩ्ऩ तुर्गुणङ्गळुम्, तोषम् सॆय्वदऱ्के तीर्न्द शिशुबालादिगळैप् पोऩ्ऱार् सॊल्लुम् तोषङ्गळुमॆल्लाम् उण्मैयिलुळ ऎऩ्ऱे कॊण्डालुम् ऎऩ्ऩॆञ्जम् अवऩै विडादु। इन्द तोषङ्गळै ऎल्लाम् पुऱक्कणित्तु अवऩॆऩ्ऱु व्यक्तियिले ईडुबडुम्। इवऱ्ऱिऱ्कु मेलाऩ कुणङ्गळोडु अवऩै निऩैत्तु इवऱ्ऱैयुम् अन्द कुणङ्गळैक्कॊण्डु कुणमाक्कुम्। अदऩाल् उऩक्कु अवऩैप्पोल् ऎऩ्ऩॆञ्जत्तैयुम् कॊडियदाग निऩैक्कवागिऱदु कण्डेऩ्। ऎल्ले! इदऱ्काग नॆञ्जम् माऱादॆऩ्ऱु तॆरिन्दुगॊळ् - ऎऩ्ऱाळ् तलैवि। तोऴियुम् केट्टु, 'नाऩ् कूऱिऩदॆल्लाम् ऎऩ् नॆञ्जैक्कॊण्डु कूऱिऩदल्ल; ऎऩ्ऩै एविऩ अऩ्ऩैयिऩ् सॊल्लै अऩुवादम् सॆय्देऩत्तऩै' ऎऩ्ऱु तलैवि तॆळियुमाऱु तऩ् इडैयैत् तुडिक्कवैत्तु इङ्गिदमाग नडन्दुगॊण्डु एदो तुडिप्पागप् पेसवुम् मुऩैन्दाऱ्पोल् काणलुऱ्ऱाळ्। अदऩैक् कण्डु तलैवियुम् अवळुडैय मडप्पत्तैयुम्, तुडियॆऩ्ऱ उडुक्कैबोऩ्ऱ अवळिडैयैयुम्, अवळ् तुडिप्पाग नडन्दुगॊळ्वदैयुम्, तऩ्ऩिडत्तिले अवळुक्कुळ्ळ तोऴमैयैयुम् कॊण्डाडि, मुऩ् ऎल्ले ऎऩ्ऱु इगऴ्च्चियागक् कूऱिऩदै माऱ्ऱिक् कॊण्डु तुडिगॊळिडैमडत्तोऴि ऎऩ्ऱु विळित्तु, 'ऎल्लाम् तॆळिन्देऩ्; इप्पडि उऩ्ऩै एविऩ अऩ्ऩै इऩि ऎऩ्ऩ सॆय्युम्' ऎऩ्ऱु तऩ् उऱुदियै उणरवैत्ताळ्।  
 अवऩॆऩ्ऱे किडक्कुम्। 'इलक्षक्कणक्काऩ तोषङ्गळ् अवऩुक्कु इरुप्पिऩुम् ऎऩ् नॆञ्जम् अवऩॆऩ्ऱे किडक्कुम्' ऎऩ इव्वळवे आगरत्तिल् पॊरुळ्बडुगिऱदु। इङ्गे, 'इत् तोषङ्गळै उडैयवऩल्लऩो ऎऩ्ऱु अवऱ्ऱिऩ् सम्बन्दत्तैक् कॊण्डे मेल्विऴा निऱ्कुम्' ऎऩ्बर् पिळ्ळाऩ् ऎऩ्ऱुम्, 'विशेषणङ्गळिले करुत्तिऩ्ऱि विशेष्यमाऩ व्यक्त्तियिऩिडत्तिले ऊऱ्ऱम्गॊण्डु अवऩॆऩ्ऱे नॆञ्जम् किडक्कुम्; कुणङ्गळै ऒऴित्तु व्यक्तियै मट्टुम् कॊळ्ळुम्; इन्द नॆञ्जुक्कु निर्गुण प्रह्मत्तै इसैन्द मायावादत्तिले नोक्कुप्पोलुम् ऎऩ्बर् नञ्जीयर्' ऎऩ्ऱुम् इ-पडियिलुळ्ळदु। इदऩ् विरिवु ईट्टिल्। तोषङ्गळैक् कूऱिऩाल्, अवऩुडैयवैयल्लवो अवै ऎऩ्बाळ् ऎऩ्ऱु पिळ्ळाऩ् पणिक्कुम्बडि। अदावदु - उण्डागिल् अत्तोषत्तैक् काणवेणुम् ऎऩ्गिऱाळ् ऎऩ्ऱदु करुत्तॆऩ्बर्। नञ्जीयरिऩ् करुत्तुप्पडि, विशेषणम् एदेऩुमागुग। अवऩ् ऎऩ्ऱु अन्द व्यक्तिये तऩक्कु वेण्डुवदु ऎऩ्गिऱाऩ् ऎऩ्ऱदाम्। इङ्गे अनसूयैक्कुम् पिराट्टिक्कुम् नडन्द सम्बाषणै ईट्टिल् काट्टिऩदैच् चेर्त्तुक्कॊळ्ग। 'त्यक्त्वा ज्ञातिजनं सीते मानमृद्धिं च भामिनि । अवरुद्धं वने रामं दिष्ट्या त्वमनुगच्छसि ॥' पन्दुजऩम्, पेरैश्वर्यम्, पॆरुमदिप्पॆल्लांविट्टु, काट्टिले निऱुत्तप्पट्ट रामऩै पाक्यवशमाग नी पिऩ्दॊडर्न्दाय् ऎऩ्ऱवाऱॆल्लाम् अऩसूयै सॊल्लुम् पोदु, सीदैयुम्, 'यद्यप्येष भवेद्भर्ता ममाऽर्ये वृत्तवर्जितः । अद्वैधमुपचर्तव्यस्तथाप्येष मया भवेत् ॥' ऒऴुक्कम् सिऱिदुम् अल्लादवऩागिलुम् कणवऩ् सिऱिदुम् माऱुबाडिऩ्ऱि पूसिक्कप्पड वेण्डियवऩॆऩ्ऱॆल्लाम् सॊल्लुगिऩ्ऱाळाय्, इरामऩ् कल्याण कुणङ्गळुक्कॆल्लाम् कॊळ्गलमाऩमैयाल् अदऱ्काग आरादिप्पदागप् पिऱर् निऩैक्कवागिऱदु। कुणम् सिऱिदुम् इराविडिऩुम्, तोषमॆल्लाम् सेर्न्दिरुन्दालुम् पर्त्तावै विडेऩ्' ऎऩ्ऱॆल्लाम् विण्णप्पम् सॆय्दऩळे। अदुबोल् इप्पराङ्गुशनायगियुम् यार् ऎऩ्ऩ तोषत्तैच् चॊऩ्ऩालुम् कुणत्तिऱ्कागवऩ्ऱि, अवऩॆऩ्ऱे अवऩिडत्तिल् ईडुबडुगिऱदु इङ्गे करुदप्पडुगिऱदु ऎऩ्ऱबडि। इङ्गे पिळ्ळाऩ् वार्त्तैयिल् वेऱॊरु करुत्तुम् तोऩ्ऱुगिऱदु। तोषङ्गळै उरैत्तदु केट्टु ऎल्लाम् अवऩुडैयवैयल्लवो ऎऩ्गिऱाळ् ऎऩ्ऱाल्, 'गुणाः सत्यज्ञानप्रभृतय उत त्वद्गततया शुभीभूयं याता इति हि निरणैष्म श्रुतिवशात् ॥' ऎऩ्ऱु आऴ्वाऩ् अरुळिच्चॆय्दबडि परममङ्गळमाऩ परमात्मावै आश्रयित्तिरुप्पदाले कुणङ्गळुक्कुम् सिऱप्पाऩबडियाले अवऩिडम् सिल तोषङ्गळे इरुप्पदाग निऩैत्तालुम् अवैयुम् अवऩैच् चार्न्दऩवागैयाले पॆरुमै पॆऱुगिऩ्ऱऩ। आगैयाले अऩ्ऱो जारसोरशिगामणि ऎऩ्ऱाऱ्पोऩ्ऱवैयुम् कण्णऩैच् चार्न्दवैयाय् ऎल्लोरुक्कुम् मङ्गळगरमागिऩ्ऱऩ। अदऩाल् ऎदै तोषमागच् चॊऩ्ऩालुम् अवऩुडैयदॆऩत् तॆळिन्दाल् अदु सिऱन्द कुणमागवे कॊळ्ळऱ्पालदु। इदु पर्त्ता ऎऩ्गिऱ निऩैवोडु निऱ्कामल् ऎम्बॆरुमाऩागवुम् निऩैत्तुच् चॊल्लुम् वगैयाम्। निऱ्क। तुडिगॊळिडैमडत्तोऴी ऎऩ्बदऱ्कु, तऩ्ऩैक् कैगडन्दबडियैक् कण्डु मुगम् माऱिऩ तोऴियै, वारायॆऩ्ऱु कैयैप् पिडिक्किऱाळ् ऎऩ्ऱु करुत्तुरैयाम् इ-पडियिलुम् ईट्टिलुम्। पॊऴिप्पुरैयिल् इच्चॊल्लिऩ् उरैविरिवाम्। (५)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र कडिर्य-अतिसाहस प्रवृत्तियुळ्ळवन्नु कॊडिर्य-अत्यन दृढमनस्कनु, नॆडिय - अत्यधिकवाद माल - महिमॆयुळ्ळवनु, उलकम्‌ कॊण्ण-लोकवन्नॆल्ला वशीकरिसिद, अडिर्य-पादगळुळ्ळवनु, अवु अरु इन्तह स्वभाववुळ्ळवनॆन्दु तिळियलशक्यवाद मेनि-दिव्य शरीरद सौन्स्रदिन्द, मायत्तनाकिलु-लोक मोह ननागिद्दरू, कॊडिय ऎ नॆम्-सुदृढवाद नन्न मनस्सु, अवने ऎनु-अवने शरणवॆन्दु, किडक्कु म् - अवनन्ने आश्रयिसिरुवुदु ऎल्ले-ऎन्नह आश्चय्य ! तुडिकॊळ् इडै तनुमध्यॆयागिरुव, मड-स्त्रीगुण पूर्तियुळ्ळ सखिये ! अ (नन्नन्नु तडॆयलु वृधायत्निसुत्तिरुव) तायियु, ऎ९ कॆय्यु-नन्नन्नु एनुमाडबल्लळु ? 
+528
+
+ता॥ अवनु क्षिप्रकारियु, करिनहृदयनु, अपारमहिमनु, सर्वलोक वशीकरणमाडिदवनु, अचिन्नस्वभावनाद माया मोहननु. हीगिद्दरू नन्न ई मनस्सु अवनन्ने शरणवन्नागिहॊन्दि अऎनल्ले स्थिरवागि निन्तुबिट्टिदॆ. हीगिरुवल्लि - तायियु नन्नन्नु एनुमाडबल्लळु ? ऎलै तनुमध्यॆयाद प्रियसखिये ! नीने हेळु- 
+ऎन्दु भाववु
 </details>
 </details>

@@ -4,6 +4,14 @@ title = "+०४ कुरवैयाय् च्चियरोडु"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+रासक्रीडादिकृत्यैर् विविधमुरलिकावादनैर् मल्लभङ्गैर्  
+गोपीबन्धार्हभावाद् व्रजजननमुखैः कंसदैत्यादिभङ्गैः ।  
+प्रादुर्भावैर् निहीनेष्वसुरभुजवनच्छेदमुख्यैश् चरित्रैर्  
+आकर्षेत् सर्वचित्तं हरिरिति कथयामास कारेरपत्यम् ॥ (6-4) 73
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 आनन्द शीतलितवागनुसन्दधीय  
@@ -14,7 +22,7 @@ title = "+०४ कुरवैयाय् च्चियरोडु"
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००, प्रवेशम्)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ४</summary>
 
@@ -27,6 +35,7 @@ title = "+०४ कुरवैयाय् च्चियरोडु"
 [^4_0_3_b]: स्वात्मानं स्वस्यावशम् अनुभूय ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ४</summary>
 
@@ -34,5 +43,11 @@ title = "+०४ कुरवैयाय् च्चियरोडु"
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+In the last decad of the last centum, the Āḻvār wished to sustain himself by contemplating the Lord’s wondrous deeds during His Avatāras but literally broke down, overwhelmed by emotion. It was with deep sorrow, born of frustration, he then gave vent to his inability to steady himself and recount the Lord’s deeds, mighty and miraculous. But the picture which has now emerged, is vastly different, the erstwhile emotional break-down and exhaustion yielding place to exhilaration. In every song, the first two lines, (as in the original text), recount the Lord's glorious deeds and activities while the next two lines bespeak the Āḻvār’s extraordinary joy, resulting from such recital *cum* contemplation. In dire contrast to the appalling sense of worthlessness, betrayed by him quite often in the earlier songs, the Āḻvār now concludes each song by showering on himself praises like, “there is none equal to me in all the land”, “there is none above me” etc. These do not. however, smack of bravado or hauteur, being the expressions of an ecstatic mind dissolved in God-love, by-no-means comparable to the utterances of those who are in their normal senses, dominated by egoistic compulsions.
+
+In this decad, the Āḻvār confines himself exclusively to Kṛṣṇāvatāra. Stray references, here and there, to other Avatāras, such as the Lord spanning all the worlds as Trivikram, have also an ultimate bearing on Kṛṣṇāvatāra only. c.f. Periyāḻvār Tirumoḻi where Queen Yaśodhā beckons Baby Kṛṣṇa as “Come. Come, oh, Vāmaṉa Nampī! Come, my darling!”
 </details>
 </details>

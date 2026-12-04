@@ -33,6 +33,24 @@ is this, that, or in between. I have done bad karma.
 
 ई पाशुरदल्लि आऴ्वाररु स्वामियन्नु कालस्वरुपनागियू, सृष्टि, स्थिति, लयगळ कर्तनागि यू, निर्वाहकनागियू काणुत्तिद्दारॆ.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+अष्टम शतक.  
+क्षीरं चाज्यं तदीयं रसमपि जलरौ लब्ध मेनामृतं त्वं तस्यापि प्राप्त सारं मधुरमसि फलं तस्य सर्वं त्वमेव । नीळा संश्लेषभोगी सुमहितविभवो गोपसिं  
+७स्यतीतं भव्यं यद्वर्तमानं तदिदमद इति त्वं हि सर्वं च तत्त्वम् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Sweet as milk fresh-drawn and the ghee that from it ensues,  
+You are, my Lord, the very sweetness in ghee, the ambrosia.  
+That from the ocean emerged, with its sweet contents,  
+The joy that from such sweetness results; the charming Piṉṉai  
+You did wed, oh, Gopal, the past, the future and the present  
+You do control; this sinner is losing faith in You, even then,  
+As the Lord Supreme of all things, near, far and in between.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३५६९ - ०७</summary>
@@ -67,7 +85,7 @@ is this, that, or in between. I have done bad karma.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
 
@@ -84,6 +102,7 @@ is this, that, or in between. I have done bad karma.
 [^1_7_2]: मूले 'रसांश' इति पाठः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
 
@@ -91,7 +110,6 @@ is this, that, or in between. I have done bad karma.
 
 + हे दुग्ध स्वरूप ! हे घृतस्वरूप ! हे घृत के भोग्यभूत रसस्वरूप ! हे अमृत अमृत के अनुभव से उत्पन्न आनन्द स्वरूप! हे नीलादेवीके भुजाओंसे संश्लिष्ट गोपालकृष्ण ! भूत भविष्यत् और वर्तमानरूपी कालत्रय में विद्यमान समस्त पदार्थ स्वरूप आप ही हैं अर्थात् ये सभी पदार्थ आपके ही अधीन हैं; ऐसी स्थिति में, दूरस्थ समीपस्थ और मध्यस्थ ( न दूर, न समीपस्थ ) समस्त पदार्थ, आप सर्वेश्वर के शेष हैं । फिर भी पापवशात् मैं इस एक ज्ञान के विषय में सन्देह कर रहा हूं ॥ ७ ॥
 
-</details>
 </details>
 </details>
 
@@ -135,5 +153,19 @@ is this, that, or in between. I have done bad karma.
 विऩैयेऩ् सङ्गिप्पऩ्,-तवऱाऩदो ऎऩ्ऱु पाबियाऩ ऎऩक्कु निऩैक्कुम् पडियाम्॥  
 पेराया-- पिऩ्ऩैयिऩ् इडैत् तऩत्तिऱ्कु मेम्बट्ट इडैत्तऩ मुडैयवऩे! आऩाल् ऎऩ्बदऱ्कु आगैयाल् ऎऩ्ऱ पॊरुळ् कीऴे कूऱप्पॆऱ्ऱदायिऩुम् इङ्गे, आऩालुम् आगिलुम् ऎऩ्ऱ पॊरुळ् पॊरुन्दुम्। उलग वऴक्कु मुण्डे। सर्वगाल सर्वदेस सर्ववस्तु व्याप्तियै युडैयऩाय् सर्वविद पोक्यङ्गळुक्कॆल्लाम् मेम्बट्ट पोक्यमाऩ नी परमप्रेमैयिऩाल् पिऩ्ऩैयैप् पॆऱप् पट्टबाडु ऎऩ्ऩिडमुम् पडवागुम्। अप्पडियिरुन्दु ऎऩक्कु अरुळ् सॆय्याविडिल् इदु वरैयिल् नडन्ददु, नडप्पदॆल्लावऱ्ऱिलुम् ऐयम् एऱ्पडुगिऱदु। प्रमाणत्तैक् कडन्दु ऐयप्पडलामोवॆऩ्ऩिल्, अदु नाऩ् सॆय्द विऩैयिऩ् मूलम् वरुवदॊऩ्ऱु। इन्द ऐयम् किळरामैक्कावदु नी काणुमाऱरुळवेणु मॆऩ्ऱबडि:
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति कन्स पाल्-आगतानेकरॆद (शुद्धवाद) हालू, नॆय्य- अदर सारांशवाद तुप्पवू, नॆर्य्य र्इशुवैये-तुप्पद भोग्यवाद रसवू, कडलिनुळ अमुदमे - समुद्रदल्लि हुट्टिद अमृतवू, अमुदिल् सिस्ट आ अमृतदल्लि उत्पन्नवाद, र्इशुवैये लोकोत्तरवाद रसवू, शुवैयदु-आ रसदिन्द हुट्टिद, पयने प्रयोजनवाद सुखवू नीने आगि (मत्तू) पि-नप्पियॆम्ब नीळादेविय, तोणन्न - बाहुसंश्लेषवु (आलिङ्गनवं) पडॆद, पेराया-महाप्रभाववुळ्ळ गोपालकृष्णने! निनैर्ये पापियाद नानू, इनदुम् ऎदि‌ दुम् निक्दु - भूत भविष्यद्वर्तमान कालोपलक्षित सकल पदार्थगळू, नी-नीने (निनगे वश्यवादुवु). इन्ने आनाल् – हीगादरॆ, अदु - दूरवर्ति यागियू, इदु सविापवर्तियागियू, उडु-मध्यवर्तियागियू इरुव सकल पदार्थगळू, शिर्नि तन्नै विलक्षणवाद निन्न स्वभाव गळु, ऎनु-ऎन्दु, अवु ऒनुम्- ई परिज्ञानवॊन्दन्नू, शब् र्स्प नानु सन्देहपडुवॆनु. 
+ఆ 
+2262
+
+ता॥ आगताने करॆदहालू, अदर रसवाद तुप्पवू, अदर भोग्यतॆयू, अमृतवू, अदर रसवू, अदर फलवू नीने आगिरु आयॆ मत्तू नीळादेविय बाहुसंश्लेषवं पडॆद महा महिमॆयुळ्ळ श्री कृष्णने ! भूतभविष्यद्वर्तमानवाद सकल पदार्थ गळू, दूरवर्ति-समीपवर्ति-मध्यवर्ति-सकलपदार्थगळू नीने (निनगे वश्यवागिवॆ)-ऎन्दु हीगॆ तिळिदु इद्दाग्यू पापियाद नानु संशयपडुत्तिद्देनॆ.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+The Āḻvār says that the knowledge of the Lord being the Supreme Controller of all things and beings, abiding in all, which sustained him hitherto, is forsaking him now, the sinner that he is. Time, with its triple components of ‘Past’, ‘Present’ and ‘Future’ and all things and beings embraced within its folds, are but the Lord’s modes. The Āḻvār could, therefore, discern the hand of the Lord, in all happenings, at all times. The Lord is the quintessence of all that is delicious, the inner core of sweetness. This sweetness gets heightened manifold, when the Lord is in conjunction with His Divine Consort. The Āḻvār can, therefore, hardly subsist without partaking of such unalloyed and unlimited bliss and yet, in his present state of separation from Him, he is even led to suspect whether all this glory, attributed to the Lord, is at all real or a mere figment of imagination. The doubt expressed by the Āḻvār earlier in this decad, was about the Lord’s capacity to redeem His subjects. There at least, the Lord could escape by putting the blame on the supplicant’s inadequacy, failings etc. But here, the Āḻvār is led to suspect even the basic feature of the Lord, as the all-pervading, inner Controller of all things and beings, said to be but His modes or attributes.
 </details>
 </details>

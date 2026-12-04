@@ -33,6 +33,22 @@ and measured the earth and the sky? Tell us.
 
 ईग आऴ्वाररु भगवन्तनिगॆ आयासवागिदॆयॆन्दु भाविसि दुःखपडुत्तिद्दारॆ.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+कोलूर- पुरेऽपि च पुलिङ्गुडि - नाम्नि दिव्ये क्षेत्रे किलासि शयितो ! न किलागतोऽत्र । श्रान्तिः किमद्य तव भक्तजनार्तिभङ्गा- दाहोस्विदत्र जगदाक्रमणात्पदा ते ? |
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+How is it, my Lord, You lovingly repose and turn not this side or that,  
+In kōḷūr and Puḷiṅkuṭi where banners play on castles smart?  
+Is it due to the fatigue caused (during Your avatāras)  
+When you did many a feat perform to alleviate  
+Your devotees’ sufferings or the one that did result  
+From the long strides you took to span the world immense?  
+Which it is, may You unto me disclose.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३५८९ - ०५</summary>
@@ -67,7 +83,7 @@ and measured the earth and the sky? Tell us.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
 
@@ -80,6 +96,7 @@ and measured the earth and the sky? Tell us.
 [[ध्वज पूर्ण हर्म्य कोलूस्थले|ध्वज-पूर्ण-हर्म्य-कोलूर्-स्थले]] - [[ध्वजाधिक प्रासादविशिष्टे|ध्वजाधिक-प्रासाद-विशिष्टे]] [[तिरुक्कोलू दिव्यदेशे|तिरुक्कोलूर्-दिव्य-देशे ।]] [[शत्रवश्शयन- स्थलं|शत्रवश् शयन-स्थलं]] [[ज्ञात्वाऽभिचरेयुस्तथा|ज्ञात्वा ऽभिचरेयुस् तथा]] [[ध्वजलतां|ध्वज-लतां]] [[बध्वा|बद्ध्वा]] शयनं कर्तव्यं किम् ? [[लताया|लतायाः]] [[भयविषय|भय-विषये]] [[एतत्सदृशो|एतत्-सदृशो]] नास्ति । [[कंसभयेन|कंस-भयेन]] यथा ऽज्ञातो ऽवर्धथाः तथा कुतो न [[तिष्ठे|तिष्ठेः ?]] एतद्-भयं नास्ति किल [[पूर्वगाथायाम्|पूर्व-गाथायाम्]], [[अनुकूल प्रतिकूलविभागमन्तरा|अनुकूल-प्रतिकूल-विभागम् अन्तरा]] संहृतत्वात् । [[पुलिंगुडिस्थले|तिरुप्पुळिङ्गुडि-स्थले]] - [[इदमप्येको|इदम् अप्य् एको]] [[भयहेतुः|भय-हेतुः ।]] [[नानास्थलेषु|नाना-स्थलेषु]] [[शयनकरणं|शयन-करणं]] श्रमाधिक्येनेति तिष्ठति । परिवर्तनं विना - [[सव्यदक्षिणपरिवर्तनं|सव्य-दक्षिण-परिवर्तनं]] विनेत्य्-अर्थः; [[परिवर्तनशब्देन|परिवर्तन-शब्देन]] तन्द्रोच्यते तन्द्रां विनेत्य्-अर्थः । अयम् अर्थः - अस्मद्-अर्थम् अयं [[शेत|शेते]] इति ज्ञात्वा 'स्नेहं [[कर्तुमेकमपि|कर्तुम् एकम् अपि]] न लब्धवान्' इति [[शिथिलीभावं|शिथिली-भावं]] [[विनेति|विनेति ।]] [[एवमेव|एवम् एव]] — [[एवंप्रकारेणैव|एवम्-प्रकारेणैव]] । '[[शयितस्यैकं|शयितस्यैकं]] शयनम् १' इत्य् एव वक्तुं योग्यं, [[शब्दमेकं|शब्दम् एकं]] प्रयुज्य वक्तुम् अशक्यम् इति भावः । त्वं निद्रां प्राप्य नन्दसीतीदम् - अविकारी त्वम् एक-प्रकारेण निद्रां प्राप्य तेन प्रीतो [[भवसीत्यत्र|भवसीत्य् अत्र]] हेतुः कः ? अस्य मुखे प्रसन्नता वर्तते, [[तन्निदानं|तन्-निदानं]] पूर्व [[कस्यचिच्छ्रमस्य|कस्यचिच्-छ्रमस्य]] सद्-भाव एव स्याद् इति तिष्ठति; श्रान्तानां पुनः [[पुनर्निद्राकरणेन|पुनर् निद्रा-करणेन]] मुखे प्रसादस्य दर्शनात् । दासानां दुःखं निवर्तितवतः श्रमो वा - [[श्रीचरणयोः|श्री-चरणयोः]] [[शरणागतानामि- न्द्रादीनामर्थे|शरणागतानाम् इन्द्रादीनाम् अर्थे]] रावणादीन् विनाश्य, तेषां दुःखस्य [[निवर्तनात्तत्प्रयुक्तश्रमो|निवर्तनात् तत्-प्रयुक्त-श्रमो]] वा । अन्यथा -- आहोस्वित् । [[एतद्भूमीमित्यादि|एतद्-भूमिम् इत्य्-आदि]] - - तदानीम् एवोत्पन्नस्य तदानीम् एव विवृद्धस्य सुकुमाराभ्यां [[श्रीचरणाभ्यां|श्री-चरणाभ्यां]] [[काननोच्चस्थलानामपि|काननोच्च-स्थलाणाम् अपि]] मितत्वात् [[श्रीचरणयोः|श्री-चरणयोः]] पीडया वा । वद - - भुजयोः पीडया वा ? चरणयोः पीडया वा ? भुजयोः पीडा [[चेद्भुजौ|चेद् भुजौ]] संवहेयम्, चरणयोः पीडा [[चेच्चरणौ|चेच् चरणौ]] [[संवहेयमिति|संवहेयम् इति]] [[तद्वदेत्याह|तद् वदेत्य् आह ।]] [[स्वरसादेन२|स्व-रसादेन२]] ज्ञातुं [[शक्यमिति|शक्यम् इति]] पृच्छति । [[अभिमत- स्थलेष्वपि|अभिमत-स्थलेष्व् अपि]] कृत्वा [[पारयितुमशक्यं|पारयितुम् अशक्यं]] नास्ति, [[वक्तुमनिच्छंस्तिष्ठतीति|वक्तुम् अनिच्छन् तिष्ठतीति]] तिष्ठति ॥ ५ ॥
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
 
@@ -87,7 +104,6 @@ and measured the earth and the sky? Tell us.
 
 + ध्वजाओं से अलंकृत भवनों से युक्त तिरुक्कोलूर तथा तिरुप्पूलिंगुडि नामक दिव्यदेशों में ( दायें-बायें) करवट बदले विना इस प्रकार से आप निद्रा को पाकर (निद्राप्रिय होकर) जो आनन्द ले रहे हैं, वह क्या भक्तों के दुःख को दूर करने से उत्पन्न श्रम के कारण हैं ? अथवा (वामनावतार में) इस भूमि को तत्काल बड़े होकर नापने से उत्पन्न परिश्रम के कारण हैं ? बताने की कृपा करें । ( इस प्रकार ध्वजा लगाकर सोने से शत्रु लोग, पहचान कर अभिचार का प्रयोग कर, प्रभु का अनिष्ट कर सकते हैं; यही भय का कारण है ) ॥ ५ ॥
 
-</details>
 </details>
 </details>
 
@@ -127,5 +143,23 @@ and measured the earth and the sky? Tell us.
 पणियाय्-सॊल्ल वेण्डुम्।  
 इरु तिव्यदेसङ्गळिलुम् पुजङ्गसयऩमाऩ पडियाले सेर्त्तु अऩुसन् दाऩम्। वडबत्रसायियायिरुन्द पोदु नाऩ् सॆय्यवागविल्लै। अदु किडक्क। पल पक्तर्गळ् तऩदु कैङ्गर्यम् सॆय्दु क्रुदार्त्तराग वेण्डुमॆऩ्ऱे नी करुदि ऎप्पोदुम् उत्सवङ्गळुक्काऩ कॊडिगळ् निऱैन्द पॆरिय माडङ्गळ् सूऴ्न्द तिरुक्कोळूरिल् नडुविलुम् तिरुप्पुळिङ्गुडियिलुम्, आलिलैयिल् अऩ्ऩवसम् सॆय्गिऩ्ऱवऩाय् असैन्दु सिल नाळ् सयऩित्तिरुन्दाप् पोलऩ्ऱि, असैयामल् इडैविडामल् किडन्दवाऱु ऎऩ्ऩाल् ऎऩ्ऩवॆऩ्ऱु वर्णिक्कवागुम्। इप्पडि पळ्ळि कॊण्डु पॆरु मगिऴ्च्चियुऱुवदु इदऱ्कु मुऩ् उऩक्कु नेर्न्द कळै तीर वॆऩ्ऱु तोऩ्ऱुगिऱदु। अदु ऎदु? अडियार्गळुक्कु असुरर् अरक्कर् मुदलाऩार् मूलमाग नेर्न्द अल्ललॆल्लाम् तॊलैक्क अळवऱ्ऱ अवदारङ्गळैच् चॆय्दु नडत्तिऩ सॆयल्गळाल् नेर्न्द च्रमम् तीरवा, अप्पोदु तिरुवडियाल् उदैत्तदु, पल विडम् सॆऩ्ऱदु, तिरुक्कैगळाल् विल् पिडित्तु अम्बॆऱिवु मुदलाऩवऱ्ऱैच् चॆय्ददु, तिरुप्पवळत्तै वैत्तुप् पूदऩैयिऩ् पिराणऩै माय्त्तदु पोऩ्ऱ सॆयल्गळै योसित्ताल् तिरुमेऩियिल् ऎन्द अङ्गत्तिऱ्कु नाऩ् उबसरिक्क वेण्डुमॆऩ आरायलाम्, अल्लदु कीऴे ‘मण्णुम् विण्णुम् निऱैय मलर्न्द सेण्च्चुडर्त्तोळ्गळ् पल तऴैत्त तेवबिराऱ्कु' ऎऩ्ऱु सॊऩ्ऩबडि ऎल्ला अङ्गङ्गळैयुम् वळर्त्तित् तिरुवडिगळाल् उलगळन्ददालाऩ च्रमम् तीरवा, अरुळ वेण्डुम्। इऩ्ऩ च्रमम्, इप्पडि पणिविडै सॆय्य वेण्डुमॆऩ्ऱरुळिऩाल् एवल्देदै सॆय्य मुयल्वेऩ्-ऎऩ्ऱु इन्द वियाजमाग अवऩदु सम्श्लेषत्तै यबेक्षिक्किऱार्-उलगिल् पलविडङ्गळिल् तऩित्तऩिये सॆय्द पल अवदारङ्गळुक्कीडाऩदु उलगॆल्लाम् सूऴ्न्द उलगळन्द अवदारमॆऩ्ऱु तॆरिविक्क अऩ्ऱेल् इत्यादि
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र कॊडि आर्-ध्वजगळिन्द भरितवाद, माड-उप्परिगॆगळुळ्ळ, कोळूर्-तिरुक्कोळूरिन, अकत्तु म् ऒळगू, पुळिुडियु- तिरुप्पुळिगुडियल्ल, मडियादु हिन्तिरुगि बरदॆ, इन्नॆ- ई प्रकारवे, तुयिल्‌ मेवि - शयन माडिदुदरिन्द, नी-नीनु, मन्हदु र्ता सन्तुष्टनागिरोणवे, अडियार् - भक्तजनर, अल्ल- दुःखवन्नु, तवि‌-नाशपडिसिद, आशैवो-आयासदिन्दलो, अनेल~ अल्लदिद्दरॆ, इप्पडि र्ता- ई भूमियन्नु, नीणु -(नीनु) बॆळॆदु, ताविय- अळॆदु कॊण्ड, अशैवो-आयासदिन्दलो, पणियाय-हेळु.
+
+ता। तिरुळूरिनल्लि तिरुप्पुळिगुडियल्ल, नीनु शयन माडि इल्लिगॆ बरदॆ अल्लिये सभ्रष्टनागिरोणवु आश्रित दुःखनिवर्तनदिन्द उण्टाद आयासदिन्दलो, तिविक्रमावतारदल्लि भूमियन्नु अळॆदु कॊ०ड आयासदिन्दलो ? दयविट्टु हेळु.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) Seeing the Āḻvār’s disquietitude over His lying alone on a tender leaf during the deluge, the Lord hastens to reveal unto him a different setting altogether, pertaining to His Iconic Form where He is attended upon by the votaries in their full complement. Mention of just two pilgrim centres, in this song, should be taken as covering the numerous other pilgrim centres where the Lord is reposing on His serpent-bed, such as Śrīraṅgam, Tirumeyyam, Kaṭanmallai, Tiruppēr, Aṉpil, Tiruvekhā etc.
+
+\(ii\) The banners are displayed on house tops in the pilgrim centres, as a measure of decoration. But, in the eyes of the Āḻvār, this looms as a potential danger, helping the ungodly to easily locate this centre and invade it, intent upon harming the Lord enshrined there. Actually, the Āḻvār would want the Lord to remain out of reach of the devilish folks, even as Lord Kṛṣṇa grew up as a babe and then as a boy, in studious seclusion, fearing Kaṃsa’s machinations.
+
+\(iii\) The Lord, in His perfect Iconic Form, is seen reposing in the aforementioned pilgrim centres, since long, all for the sake of redeeming His straying Subjects over here. It is indeed noteworthy, rather praiseworthy that He has not changed His posture even once, by turning right or left and yet, for all this immense hardship undergone by Him, none seems to appreciate it. If the Lord has not got up in sheer disgust and gone back to the Celestium, it is because of His fond hope that, some day, some devotees might turn up and appreciate His great gesture.;
+
+\(iv\) The Lord appears to be relaxing after all the labours undertaken by Him on behalf of Indra, spanning, on the very day of His emergence as Vāmana, all the worlds, high and low, setting His tender feet on hill and dale. The Āḻvār enquires of the Lord whether He would not permit him to massage His shoulders or the feet, whichever needed relief from pain.
 </details>
 </details>

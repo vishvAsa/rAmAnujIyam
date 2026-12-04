@@ -4,6 +4,14 @@ title = "+१० नॆडुमार्कडिमैशॆय्वेन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+व्यामुग्धत्वात् स्वकीयेष्मवलघनरुचा वामनत्वेन चाप-  
+द्बन्धुत्वाश्चर्यभावाद् अहितनिरसनाद् लोकसृष्ट्यादिशक्तेः (द्युदन्तैः) 1 ।  
+अब्धौ (वार्धौ) 1 शायित्वयोगात् श्रितदुरितहृतेश् चातसीपुष्पकान्त्या  
+त्वाकृष्टेः स्वीयदास्यावधि विशदयतीत्याह नाथः स्वदास्यम् ॥ (8-10) 101
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 तां शेषताम् अपि तदीय तदीय सीमा  
@@ -14,7 +22,7 @@ title = "+१० नॆडुमार्कडिमैशॆय्वेन्
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००, प्रवेशम्)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - १०</summary>
 
@@ -29,6 +37,7 @@ title = "+१० नॆडुमार्कडिमैशॆय्वेन्
 [^10_0_2]: केचन — इति शेषः।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - १०</summary>
 
@@ -36,5 +45,19 @@ title = "+१० नॆडुमार्कडिमैशॆय्वेन्
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+The subject’s exclusive dependence on the Supreme Lord was emphasised in the last decad. But then, dependence on the Lord could extend upto the Lord’s devotees as well by virtue of His unbounded love for them. This is like our wearing on our heads, the holy sandals of the Lord and swallowing the water obtained by giving them a sacramental bath. Did not Tirumaṅkai Āḻvār declare in VIII-10-3 of his ‘Periya Tirumoḻi’ that, as a result of learning the eight-syllabled Tirumantra, he became a vassal of the devotees of the Lord, enshrined in Tirukkaṇṇapuram? Service unto the Lord’s devotees, the logical culmination of service to the Lord (which is implied in the word ‘namaḥ’, occurring in Tirumantra), is dealt with, in this decad. Actually, the end-song of the last decad has already set the pace for this decad. No doubt, the essential nature of the soul, with special emphasis on servanthood (śeṣatva), as the Lord’s vassal, extending upto the Lord’s devotees, was set out, as far back as III-7 ‘Payilum Cuṭaroḷi’. We, however, see in this decad, the Āḻvār intensely longing for the fulfilment of such service, constituting the final goal. Being the liege unto the Lord’s favourite apostles and Saints on Earth is deemd to be a greater virtue, carrying to greater value than direct allegiance to the Lord Himself. In ‘Īṭu’, mention has been made of an anecdote, shedding copious light on this topic.
+
+Ammuṉi Āḻvāṉ, a disciple of Śrī Parāśara Bhaṭṭar was greeted, as follows, by the illustrious master, on the former’s return to Srirangam from his sojourn in the Hoysala country (Mysore):
+
+> “Son, we learn with great pleasure about the service you have
+> rendered, during your sojourn in those parts, to the Śrī Vaiṣṇavas,
+> over there. In keeping with your spirit of service unto the Lord’s
+> devotees, you richly deserve a discourse from me on ‘Netumāṟkaṭimai’,
+> the decad of Tiruvāymoḻi, bearing on this very aspect.”
+
+The Āḻvār ends up this decad by praying unto the Lord, that this passionate longing of his to serve the Lord’s devotees should endure till the end of time and it should also be instilled in all those associated with him, generation after generation.
 </details>
 </details>

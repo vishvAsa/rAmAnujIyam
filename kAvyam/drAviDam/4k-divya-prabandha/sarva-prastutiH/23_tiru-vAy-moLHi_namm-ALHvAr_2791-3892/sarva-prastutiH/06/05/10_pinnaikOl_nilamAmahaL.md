@@ -39,6 +39,27 @@ and she worships him bowing her head:”
 
 नप्पिन्नैदेवियो, भूदेवियो, श्रीदेवियो हुट्टिबिट्टिद्दाळॆ. इवळु’सर्वेश्वरा’ ऎन्दे इल्लिद्दु कूगुवुदन्नु कण्डरॆ, अदेनु मायॆयो\(आश्चर्यवो\) काणॆ. अवनु बन्दु मुन्दॆ निन्तिरुत्ता नित्यवास मादुव तॊलैविल्लिमङ्गळक्षेत्रवन्नु तलॆयिन्द नमस्करिसुत्ताळॆ. आ ऊरिन पवित्रवाद हॆसरन्नु केळबेकॆम्बुदे इवळ चिन्तॆ. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+नीला किं धरणी किसु स्वयमियं श्रीरेव वा जन्मतः किं किं वाऽद्भुतमस्य मुग्धचरितं स्मृत्वाऽऽह्वयत्येव तम् । तद्वासं वरधन्विमङ्गलपुरं प्रत्र च मूर्ध्ना नम- न्त्येवेयं सततं च तत्पुरमहानामश्रुतिं चिन्तयेत् ||
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Perhaps this lady is Piṇṇai or Nilamakaḻ (Mother Earth), full of grace  
+Or Tirumakaḻ (Mahālakṣmī) herself, what a wonder it is, she keeps calling out  
+Neṭumāl (the all-pervading Lord) and bows before Tolaivillimaṅkalam where He stays,  
+And longs to hear the holy name of that place, by others spelt out!
+
+### Notes
+
+\(i\) Looking at the Nāyakī’s intense longing for Lord Kṛṣṇa, the mates guess that she might be Nappiṉṉā, reborn; and then, her rapturous meditation on the Lord’s advent as Varāha, the Great Boar, makes them inclined to think that she might be an incarnation of Mother Earth. But still, the mates could not make up their minds, as the Nāyakī’s devout contemplation of Lord Rāmā suggests the possibility of her being no less than Sītā, reborn. In his inimitable way, Nampiḷḷai would say that these divine consorts could, in certain respects, be compared to Parāṅkuśa Nāyakī, but she is of such incomparable excellence that one is left wondering whether she has taken this unique birth for the resuscitation of the whole world. What a wonder it is! Of course, anything can take place in the Lord’s Universe.
+
+\(ii\) Her own love for the Lord is of enormous dimensions and yet, the Nāyakī is overwhelmed by the Lord’s love for her and calls Him out, in terms of His tall love, the allconquering.
+
+\(iii\) The Nāyakī loves to hear the name of this pilgrim centre, uttered by some one instead of mouthing it herself. The Lord is said to have come down to Tolaivillimaṅkalam and taken up His residence there, well ahead of the Nāyakī, so as to prepare the ground for the generation, in her, of such intense God-love.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३३९६ - १०</summary>
@@ -77,7 +98,7 @@ and she worships him bowing her head:”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
 
@@ -95,6 +116,7 @@ and she worships him bowing her head:”
 [^5_11_1]: भूमिः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
 
@@ -102,7 +124,6 @@ and she worships him bowing her head:”
 
 + यह बाला, क्या नीलादेवी है ? या भूदेवी है ? अथवा महालक्ष्मी हैं ? यद्वा कोई विल- क्षण बाला उत्पन्न हुई है । भगवद्विभूति में अहो ! यह कैसा आश्चर्य है कि यह स्थिर होकर 'हे भक्तव्यामोहशाली !' यही पुकारती है । फिर यह तो सर्वप्रथम आकर विश्राम लेने वाले प्रभु का नित्यवासस्थान 'तुलैविल्लिमंगल हैं' यह कहती हुई शिर से प्रणाम करती है, तथा उस ग्राम का नाम सुनने के लिए इसकी अभिलाषा है ॥ १० ॥
 
-</details>
 </details>
 </details>
 
@@ -149,5 +170,13 @@ and she worships him bowing her head:”
   
 पिऱन्दिट्टाळ् ऎऩ्बदै पिऩ्ऩै इत्यादियोडु इयैत्तु कॊल् ऎऩ्बदैप् पिऱगु इणैत्तु, पिऩ्ऩैये इव्वाऱु पिऱन्दाळो, ऎल्लोर्क्कुम् एऱ्ऱङ्गळै अळिक्कुम् पॆरिय पिराट्टिये पिऱन्दाळो, अव्वाऱिऩ्ऱिये, इवळ् इवळॆऩ्ऱे सॊल्ललाम्बडि पिऱन्दाळो ऎऩ उरैयाम् इ-पडियिलुम् ईट्टिलुम्। अवर्गळुक्कुम् मेम्बट्टवळिवळ् ऎऩ्बदु सॊल्लिऩिऩ्ऱु विळङ्गुवदऱ्काग, पिऱन्दिट्टाळ् ऎऩ्बदऱ्कु पिऱन्दाळॆऩ्ऱवळवे पॊरुळ् कॊळ्ळामल् पिऱन्दु ऎऩप् पिरित्तु इट्टाळ् ऎऩ्ऱु वेऱागक् कॊण्डऩम्। कॊल् ऎऩ्ऱ ऒव्वॊरु सॊल्लिलुमे - वाक्यम् मुडिगिऱदागैयाल् पिऱन्दिट्टाळॆऩ्ऩ मायङ्गॊल् ऎऩ्बदु ऒरे वाक्यमाय्, इवळ् पिऩ्ऩैयो, पूदेवियो, श्रीदेवियो, ताऩ् पिऱन्दु अवर्गळै इट्टाळॆऩ्ऩवाऩ मायन्दाऩो ऎऩवुम् उरैयाम्। सॆऩ्ऩियाल्। ‘करङ्गळ् कूप्पि' ऎऩ्ऱु मुऩ् मॊऴिन्दमैक्कु मेलाऩ निलै इदु। (१०)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र । पिन्नैकॊल् - (अत्यन प्रियॆयाद) नीळादेवियो, निलमाकळ्कॊळ्-(श्लाघोयाद) भूदेवियो, तिरुमकळ् कॊल् (निरतिशय सम्रद्रूपियाद) लक्ष्मीदेवियो, पिअट्टाळ् - हीगॆ हुट्टिदाळॆ. (इदु) ऎन्न मायलो - एनुमायॆयो, इवळ्- इवळु, नॆडुमालॆ~अवन व्यामोहातिशयवन्नु हेळिये, निन्नु कूवुमाल् - निन्तु कूगुत्तिदाळल्लवे; (मत्तु) आर्व मुवन्नु - अवनु मुञ्चितवागि बन्दु, निरुन्नु निन्तु इद्दु, उद्घायु- नित्यवासमाडुत्तिरुव, तॊ विल्लिमलम् - श्रीवरधम लपुर 
+तॊलै वन्नु, शॆन्नि याल् - तलॆयिन्द वणण्णु - नमस्करिसुत्तिदाळॆ. अम्रर् - आ ऊरिन तिरुनाम - नामधेयवन्नु, केळ्ळदे - केळोणवे, शिक्षॆ- इवळिगॆ प्रियवाद नित्यस्मरणवागिदॆ.
+
+ता॥ नीळादेवियो भूदेविये श्रीदेवियो- हीगॆ हुट्टि दाळॆ, इदु एनुवा यॆयो ? इवळु अवन व्यामोहातिशयवन्ने केळि कूगुत्तिद्दाळॆ! मत्तु अवनु बन्दु निन्तु वासमाडुत्तिरुव वरधमङ्गलपुरवन्ने शिरसा नमस्करिसुत्तिदाळॆ आ ऊरिन नाम धेयवन्नु केळोणवे अवळिगॆ प्रियवाद स्मरणवागिदॆ.
 </details>
 </details>

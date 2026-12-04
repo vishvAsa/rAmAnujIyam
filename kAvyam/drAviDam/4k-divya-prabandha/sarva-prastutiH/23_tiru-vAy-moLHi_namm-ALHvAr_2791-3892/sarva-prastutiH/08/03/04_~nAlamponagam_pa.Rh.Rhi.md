@@ -32,6 +32,20 @@ time seems like a darkness that spreads for an eon.
 
 इरुत्तिदॆ.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+दिव्याकृतिस्त्वमखिलं परिभुज्य लोक पत्रे वटस्य शयित शिशुरेव मुग्धः । तत्सुन्दरं तव वपुश्च पयोदनीलं पापी दिक्षुरहमस्मि ! युगं क्षणं मे ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Oh, Sire, as a tender babe, You did on a fig-leaf repose,  
+Bearing in Your stomach the entire Universe;  
+Feast I would on Your Form exquisite like unto a rain-cloud,  
+And when this Sinner is from it precluded,  
+A split-second seems an age like unto the longish night.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३५८८ - ०४</summary>
@@ -64,7 +78,7 @@ time seems like a darkness that spreads for an eon.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
 
@@ -82,6 +96,7 @@ time seems like a darkness that spreads for an eon.
 [^3_4_1]: भवति सति ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
 
@@ -91,7 +106,6 @@ time seems like a darkness that spreads for an eon.
 क्षण-क्षण से बीतता हुआ काल
 अन्धकारमय कल्प सदृश ( लम्बा ) हो रहा है । ( आल्वार इस गाथा में, उस बालरूप का दर्शन कर, अनिष्ट निवारण के लिये मङ्गलाशासन करना चाहते हैं) ॥ ४ ॥
 
-</details>
 </details>
 </details>
 
@@ -135,5 +149,21 @@ time seems like a darkness that spreads for an eon.
 'किडक्किल् तॊट्टिल् किऴिय उदैत्तिडुम्” ऎऩ्ऱबडि कण्णऩाय्त् तॊट्टिलिलिरुन्द पोदु पूदनासगडादि सम्हारम् सॆय्ददऱ्कुम्, मण् उण्ण वायिल् वैयगत्तैक् कण्डुम्, यसोदै अञ्जिऩाळॆऩ्बार्गळ्। अन्दक् कुऴन् दैयुरुवम् सिऱिदु मुऱ्ऱिऩवुरुवागुम्। मुऱ्ऱावुरुवाय् आलिलै अप्पोदु इऩित् तळिरागप् पोगुम् निलैमैयिलिरुक्कुम् पोदु अदऩ् इडैयिलोरिडत्तिले अडङ्गुम् पडियाऩ मिगच्चिऱिदाऩ कुऴवियुरुविल्, कुऴन्दैगळ् ऊणिलुळ्ळ रुसियाले तिट्टम् तॆरियामल् उण्डु तडुमाऱुगिऩ्ऱबडि, उलगॆल्लाम् विरैन्दु उण्डु अदु जरिक्कामलिरुक्किऱ पडियाल् उडल् स्वादीऩप् पडामल् अच्चिऱिय आलिलैयिल् कैयुम् कालुम् नऩ्ऱाग नीट्टिप्पडुत्तु इडमुम् वलमुमागप् पुरण्ड पडियिरुन्दाये, ऎऩदु सेषिये! उऩ्ऩैक् काक्क अप्पोदु यारुमिल्लैये। सिऱ्ऱिलैयिल् पळ्ळिगॊण्ड उऩ्ऩै वेऱिडत्तिल् ऎडुत्तु विडवो अन्द इलै नीरिल् अमिऴ्न्दु पोगादबडि कीऴे इलैयैत् तूक्कवो, पुरळुम्, पोदु नीरिल् नी विऴुन्दिडादबडि उऩ्ऩैप् पिडिक्कवो, अऱियामल् मुऴुवुलगै उण्णत् तॊडङ्गिऩ पॊदु उण्ण विडामल् तडुक्कवो, उण्डदु उडऩे जरिक्कुम्बडि तगुन्द मरुन्दावदु अळिक्कवो नाऩुमिरुक्कविल्लैये। नी ऎप्पडि तवित्तायॆऩ्बदैक् काण आसैप्पट्टुक् काणामल् कष्टक्कडलिल् मूऴ्गिऩ ऎऩक्कु क्षणत्तिऩ् सन्दिगालमुम् मिग विरुण्ड महागाळरात्रियाऩ युगमागिऩ्ऱदे ऎऩ्ऱबडि  
 पोऩगम्। पोजऩमॆऩ्बदु माऱित् तिरिन्दु पोऩगमायिऱ्ऱु। पेरिलै। पेर्-पॆरिय वॆळ्ळत्तैच् चेर्न्द इलै। अल्लदु पेरुक्कु इलै; उण्मैयिल् इलैयॆऩ्ऱु सॊल्लवागाद मुऩ् तसैयिलुळ्ळ इलै, अल्लदु पेर्, पेरप् पोगिऱ इऩ्ऩुम् तळिरुम् पूर्णमागाद इलै। अऩ्ऩ वसम् सॆय्दल्, क्रमेण वामशय;' ऎऩ्ऱबडि मुदलिल् वलप्पुऱमागच् चिऱिदु कालम् पडुत्तिरुन्दु पिऱगु इडप्पुऱमागप् पडुत्तिरुक्कै अल्लदु उण्डदु जरिक्कादे पॊऱुक्क माट्टादे इडमुम् वलमुमागप् पुरण्डु अऩ्ऩत्तै जरिप्पिक्क मुयलुदल्। कॊडियेऱ्के, ‘मङ्गळासासऩत्तिऱ्कु उऩ् वडिवैक् काण आसैप्पट्टुप् पॆऱादे नोवु पडुगिऱ महाबाबियाऩ ऎऩक्कु संसार पयम् अवऩैयाच्रयिक्कप्पोम्। ऒरु कालत्तिलुम् मुडियादे नित्यमायिरुप्पदॊरु पयम् अऩुवर्त्तिक्कुम् पडियाऩ पाबत्तैप् पण्णिऩेऩ्। रक्षगऩुक्कु ऎऩ् वरुगिऱदो ऎऩ्गिऱ पयत्तुक्कु मुडिविल्लैये' ऎऩ्ऱदु इ-पडि
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति ओर् अद्वितीयवाद, महा-अति सुन्दरवागि मुग्धवाद, उर-वाकि-रूपवुळ्ळवनागि, इलम् - लोकवन्नॆल्ला, फोनकम् प- भोजनमाडि, आलम्-आलवॆम्ब, पेर्-हॆसरुळ्ळ विशालवाद, इलै-ऎलॆयमेलॆ, अन्नवशम् शॆयुम्-ऎडगडॆ बलगडॆ तिरुगुत्त शयन माडिरुव अम्माने-स्वामिये, कार् ऎल्-मेघदन्तॆ 
+5 
+286 
+अष्टम शतक. 
+सुन्दरवाद, र्उ कोलम्-निन्न (शरीरद अलङ्कारवन्नु, काणल् उ - काणबेकॆन्दु आसॆपट्टु, आम्म् - भयदल्लि मग्नॆयाद, कॊडिये महा पापवुळ्ळ ननगॆ पेर्वदु-प्रतिक्षणवू बदलायि सुत्तिरुव, कालम्- कावु, ओ‌ - - द्वितीयवाद, कार् इरुळ् - महा गाढान्य कारवुळ्ळ रात्रियाद, ऊ ऒत्तु-ऒन्दु कल्पक्कॆ समानवागि उळदु इरुत्तदॆ.
+
+ता॥ दिव्यरूपवुळ्ळ नीनु सकललोकगळन्नू भक्षिसि वटपत्रदल्लि शयनमाडिरुत्तीयॆ. नीलमेघदन्तॆ सुन्दरवाद निन्न देहालङ्कार वन्नु काणबेकॆन्दु आसॆपट्टु भयदल्लि मग्नॆयाद ननगॆ क्षणकालवू गाढतन्न कारवुळ्ळ, कल्पदन्तॆ तोरुत्तिदॆ.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+The Lord allays the fears of the Āḻvār by pointing out to him, His role as the Protector of the whole Universe and reminding him of how He sustained all the worlds with their numerous contents, right inside His stomach, during the deluge. Instead of allaying the Āḻvār’s fears, this episode only stirred up his thoughts in yet another direction, like unto a doting mother. On a vast expanse of water floats a tender fig-leaf on which reposes a tender babe and this babe holds in its stomach all the seven worlds with their massive contents. How incongruous and hence how frightful, the whole setting is! The Āḻvār can think of this babe only in terms of the turbulent One that slept in Yaśodhā’s cradle, after getting fed by her. Whether it was the result of immaturity, the work of a mere babe, the Āḻvār kept wondering. Could not the Lord have assumed a gigantic Form, sprawling far and wide on an equally spacious platform, so as not to frighten God-lovers of the calibre of the Āḻvār? His boundless love unto the Lord makes him lose all perspective of time-sequence and the Lord’s omnipotence itself, reducing Him to the abject position of a mere ward, under his loving protection. The Āḻvār’s anxiety is whether the Divine Babe lying on a tender leaf, alone and unaided, might slip into the deep waters; at least there was Yaśodhā keeping constant vigil when He slept in the cradle, but now there is none beside the Babe (īṭu).
 </details>
 </details>

@@ -37,6 +37,22 @@ Don’t play your tricks on me.
 
 हिन्दिन हत्तु पद्यगळल्लि आऴ्वाररु ताने वैकुण्ठवन्नु प्रवेशिसुवन्तॆ स्पष्टवागि हेळदिद्द रू भगवन्तनु भक्तराद, भागवतरु वैकुण्ठक्कॆहोगुव दारियल्लि अवरिगॆ नित्यसूरिगळिन्दलू इतरदेवतॆगळिन्दलू श्रीदेवि भूदेवियरिन्दलू दॊरकुव आदरातिथ्यगळन्नु स्वागतिसलु सङ्गी त वाद्यगळु, भेरिमुन्ताद वाद्यगळुघोषगळन्नु, शङ्खनाद, कहळॆय मॊळगुविकॆ, मुन्तादव न्नु केळुत्ता मुन्दॆसागुव भक्तरु, कॊनॆयल्लि भगवन्तने बन्दु वैकुण्ठद्वारदल्लि अवरन्नु ऎदुरु गॊण्डु, स्वागतिसिद्दनु. तम्म ऒळगण्णिनिन्द कण्डुअनुभविसिदरु. ताविन्नू ई संसारदल्ले इरुम दन्नु क्षणकाल मरॆतु, वैकुण्ठदल्लि इरुवन्तॆ अनुभविसुत्तिद्दरु. तानू नित्यसूरिगळन्तॆ स्वामिय सेवॆमाडुत्तिद्देनॆ ऎन्दुभाविसिकॊण्डु, इदुकनसो ननसो ऎन्दु तिळियदष्टर मट्टिगॆ तम्म भावनाप्रपञ्चदल्ले मुळुगिहोदरु. आदरॆ अदु वास्तववादद्दल्ल ऎन्दॊम्मॆ अरिवागि दुःखदिन्द कुसिदुहोदरु. तन्नन्नु आळवाद समुद्रदल्लि तळ्ळिबिट्टन्तॆ अवरिगॆ ईगदुःखवागिदॆ. हिन्दॆल्ला स्वामि यु ननगॆमोक्षवन्नु वैकुण्ठवन्नुकॊडुवॆनॆन्दुहेळि,वञ्चिसिद्दक्किन्तलू, ईबारि हॆच्चिन दुःखवा गिदॆ. ईग अर्चिरागि मार्गवन्नू, तानु अदरल्लि होगुत्तिरुव अनुभवगळन्नू उण्टुमाडिद मेलन्तू अवनु ईग माडिद, अदु बरी अनुभववष्टे वास्तववल्ल ऎम्बसत्यवन्नु मनगाणिसिद्दक्कॆ स्वामिय विषयदल्लि बहळ निरासॆगॊण्डिद्दारॆ. तनगेकॆ वैकुण्ठदल्लिरुमदु साध्यवागुत्तिल्ल ऎन्दु नॊन्दुकॊण्डु, स्वामियन्ने केळुत्तारॆ. मुनिऎन्दरॆ सदाध्यान चिन्तनॆयल्लिरुववरु, भगवन्तनु चिन्तनॆ माडुत्तले इरुत्तानन्तॆ, प्रळयकालदल्लि ई जीवराशिगळन्नु हॊट्टॆयल्लिट्टुकॊण्डिद्दरिन्द अमगळ उद्धारक्कॆ दारिये इल्लदन्तॆ माडिबिट्टॆनॆल्ल ऎन्दु मत्तॆ सृष्टि माडुमदर बग्गॆये सदा चिन्तिसुत्तिरुत्तानन्तॆ. आदरिन्द अवनु मुनि. चतुर्मुखब्रह्मनिगॆ अन्त्यरामियागिद्दु अवन मूल क सृष्टि माडुत्तिरुववनु, मूरु कण्णुगळुळ्ळ रुद्रदेवनिगू अन्तरात्मनागिद्दु प्रतियॊब्ब जीविय मरणकालक्कू कारणनु, साक्षियु आदवनू. अवने ऎन्दु अरित आऴ्वाररु, “स्वामि त्रिमूर्तिग ळू नीने, ब्रह्मनागि सृष्टि माडुववनू नीने, रुद्रनागि अवर शरीरगळन्नु इन्द्रियगळन्नू अळिसुववनू नीने, निन्न तॊण्डॆहण्णिनन्त कॆम्पुहवळद तुटिगळन्नु तावरॆयन्थ कण्णुगळन्नु यारिन्दलू अनुभविसलागद, इन्द्रनीलमणियन्तॆ दिव्यशरीरमळ्ळवनागिद्दु, नन्न आत्मवन्नु मन स्सन्नु अपहरिसि नन्नन्नु निन्न दासनागि माडिकॊण्डॆ. निन्नगुणगळन्नु नॆनॆसिकॊण्डु बेरॆयवरॊडनॆ अवन्नु अनुभविसुत्तिद्देनॆ. जॊतॆइल्लद एकाकियागिद्देनॆ. ननगॆ धारकनु, पोषकनु ऎल्लवू नीने हीगॆ नन्नआत्माविगॆ हलम विधवाद उपकारगळन्नुमाडि ननगॆ अत्यन्त प्रियनूआगि, नन्न मनस्सि न तुम्बा तुम्बिद्दु नन्नन्नु उपेक्षिसबहुदे? ईगष्टे अर्चिरादि मार्गवन्नु ननगॆ तोरिसिद्दी. इन्नुमेलॆ नन्नन्नुबिट्टु होगलु निन्नन्नु नानुबिडलारॆ. हिन्दॆनिन्नन्नु सेरबेकॆन्दु आसॆ पट्टागलॆल्ल एनेनो वञ्चनॆगळन्नुमाडि, लीलॆयिन्द नन्नन्नु मोसगॊळिसिदॆ. इन्नुमेलॆ हागॆ माडदॆ नन्नन्नु नीनिरुव वैकुण्ठक्कॆ करॆदॊय्यबेकु ऎन्दु बेडुत्तारॆ.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+मौनिन् ! हे चतुरानन ! त्रिणयन ! श्रीनाथ ! बिम्बाधर ! श्रीमाणिक्यसुरूप ! पद्मनयन ! त्वं वञ्चको भासि मे । एकस्मिन्मयि पूर्ण एव विलसस्यात्मा च शीर्षेऽसि मे ! त्वां मुञ्चामि न जातु चिच्च तदहं ! त्वं मां च मा वञ्चय ।
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Oh, Lord of fruit-like reddish lips and lotus eyes, You are the sage,  
+Contemplating the ways of creation; Internal Controller of all, You stay  
+Inside the four-headed Brahmā and Rudra, the triple-eyed; Your Form exquisite,  
+Like virgin sapphire, You did unto me exhibit  
+And covertly won me over, dear unto me exclusively like life,  
+You have on my head alighted and I shan’t let You go off;  
+Play not your wily pranks on me, in love with you, so deep.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८८२ - ०१</summary>
@@ -63,7 +79,7 @@ Don’t play your tricks on me.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
 
@@ -147,6 +163,7 @@ Don’t play your tricks on me.
 [^10_1_8]: एतद् एव विवृणोति जगत्सृष्ट्यादीत्यादिना ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
 
@@ -156,7 +173,6 @@ Don’t play your tricks on me.
 
 नयन वाले ! हे मेरे अभुक्त नीलमणि तुल्य श्रीविग्रह वाले ! हे मेरे चोर ! हे मुझ असहाय के पूर्ण- प्राण ! मेरे शिर में (भूषणरूप ) होते हुए आकर विराजमान होने के बाद आपको जाने की सम्मति मैं नहीं देता, अर्थात् अब मैं यहाँ से जाने नहीं दूँगा । आप मेरे विषय में किसी माया का प्रयोग मत कीजिये । ( प्रभो ! आप मुझे पहले जैसा विषयों में आसक्त मत बनाइये, और न किसी मङ्गल गुण का आविष्कार कर मुझे भुलाने की चेष्टा कीजिये; अपितु अपना दिव्य दर्शन देते रहिये । मुझे इस प्रकार अपना कर अब छोड़ जाना उचित नहीं है ) ॥ १ ॥
 
-</details>
 </details>
 </details>
 
@@ -212,5 +228,22 @@ Don’t play your tricks on me.
 ‘न हि पालऩसामर्त्यम् कच्चेत् सर्वेस्रम् हरिम्' ऎऩ्ऱबडि नीये रक्षिक्क वल्लऩागैयाले विष्णुमूर्त्तियागत् तोऩ्ऱि तिव्य रूबदर्सऩम् अळित्तु अनायासमाग अव्वुरुविल् मऩम् सॆलुत्तवैत्तु मुऴुरक्षणमाऩ मोक्षत्तिऱ्कु मुयऩ्ऱु वरुगिऱाय्। इप्पडिप्पट्ट नी ऎऩक्कुक् कळ्वऩाऩाय्। जीवर्गळै यॆल्लाम् कळ्वर् ऎऩ्बवऩ् नी। 'योऩ्यदा सन्दमात्माऩमऩ्यदा प्रदिबत्यदे | किम् तेऩ न क्रुदम् पाबम् सोरेणात्माबहारिणा:' ऎऩ्बरे। नी ऎऩ् आत्मावै यबहरित्तुविट्टाय्। मावलियिऩिडम् वस्तुक्कळै यबहारित्ताय् उऩ् वस्तुक्कळै अवऩऱियामल् अळिक्कवाऩाऩ्। नाऩुम् अऱियामले उऩक्कु अडिमैयाऩेऩ्। उलगत्तैविट्ट नाऩ् उऩ्ऩैयुम् पॆऱामल् तऩिये निऩ्ऱुम् उयिरोडिरुप्पदु नी उयिरायिरुन्दु काप्पदालॆऩ्ऩवेण्डुम्। नी विलगिऩाल् नाऩ् उयिर् पोऩवऩाय्विडुवेऩ्। आगैयाल् पोगवॊट्टेऩ्। कारणमिल्लामल् कॊडुक् कलामो ऎऩ्ऩवेण्डाम्। मयर्वऱमदि नलम् नीये यरुळिऩाय्। ऎऩ्नॆञ्जु निऱैन्दाय्। वाऩेऱ वऴि तन्दवऩ् नी। निऩ् ताळिणै ऎऩ् तलै मेलेयायिऩ। मुक्तर् सॆल्लुम् वऴियिलिट्टाय्। अवर् पॆऱुम् तेसत्तैयुम् काट्टिऩाय्। इप्पडि पेरवावै उण्डुबण्णबिऱगु मुऩ्बोले एदेऩुम् मोहऩमाऩ कुणत्तैक् काण्बित्तु इप्पोदु नाऩ् केट्पदै मऱन्दिरुक्कुम्बडियाऩ सॆयल् इऩित् तगादु। नी ऎऩ्ऩै विड याऩ् सम्मदिक्कमाट्टेऩ् ऎऩ्ऱबडि।  
 मुऩिये ऎऩ्बदु कारण वाक्यङ्गळैयुम्, नाऩ्मुगऩे ऎऩ्बदु पिरमऩुक्कुच् चॆय्युम् अरुळैयुम्, मुक्कण् ऎऩ्बदु रुत्रऩुक्कु अळिप्पदैयुम् मेले विष्णु मुदलाऩ अवदार विरुत्तान्दङ्गळैयुम् ऎऩ् कळ्वा इत्यादिगळ् तिरुविरुत्तम् मुदलाऩ तिव्यप्रबन्द विषयङ्गळैयुम् कुऱिप्पदाल् कडैत् तिरुवाय्मॊऴियिऩ् मुदऱ्पासुरमाऩ इदिल् अडङ्गाद विषयमेयिल्लै। नाऩ्मुगऩॆऩ्ऱ सॊल्, मुक्कण्णऩाले अवऩुक्कु ऒरु मुगम् तॊलैन्ददैयुम् मुक्कण् ऎऩ्ऱदु अदऱ्केऱ्ऱ कोबत्तैयुम् कुऱित्तु अवर्गळ् प्राक्रुद रूबमुडैयरॆऩ अऱिविक्कुम्। नम्मैप् पोऩ्ऱवर् ऎम्बॆरुमाऩै मऱन्दु पिरिन्दिरुप्पर्। नाऩ् मुगऩुम् मुक्कण्णऩुम् तङ्गळ् सॆयलॆल्लाम् अवऩुक्कु अदीऩ मॆऩ्ऱु अवऩै विट्टुप् पिरियाद मऩमुडैयरॆऩ्ऱ करुत्ताले आऴ्वार् अवर्गळैप् पॆरुमाऩोडु सेर्त्ते यऩुबविप्पाराय् अवर्गळ् मिगवुम् परादीऩरॆऩ्ऱु तॆरिविक्किऱार्। ऎऩ् ऎऩ्ऱ सॊल् प्रह्म रुत्रादि प्राक्रुद रूबङ्गळिले तमक्कु विरुप्पमिल्लामैयै व्यक्तमाक्कुम्। "रक्षार्त्तम् सर्वबूदानाम् विष्णुत्वम् उबजक्मिवाङ्" ऎऩ्ऱबडि नारायणऩे विष्णु ऎऩ्ऱदाले अन्द रूबम् इवरुक्कु पोक्यमायिऱ्ऱु। अव्वाऱे मऱ्ऱॆल्ला अवदारङ्गळुम्, पॊल्ला ऎऩ्ऱु त्रुष्टि तोषम् वारामैक्कुच् चॊऩ्ऩदु। पॊल्लाददु ऎऩ्ऱु मेलुक्कुच् चॊऩ्ऩालुम् नल्लदॆऩ्ऱ पॊरुळे करुत्तिलुळ्ळदाम्। इऩि प्रह्मरुत्रर्गळ् ऎळिदिल् पलऩ् अळित्तु सुलबर्गळागिऱदु पोलेयागामल् सुलबऩ्बोल् पलगाल् तोऱ्ऱि मुडिविल् इप्पडि तुर्बलऩागिऱाये ऎऩ्ऩलुमाम्। वेऱु पॊरुळ् पदवुरैयिल्। कऩिवाय् इत्यादिगळिऩ् पल करुत्तैप् पॊऴिप्पुरैयिल् काण्ग। ऎऩ्गळ्वा ऎऩ्ऱबोदु 'प्रणयाच्चाबिमाऩाच्च परिसिक्षेब रागवम्' ऎऩ्ऱ पिराट्टि इदै निलै तोऱ्ऱुम्। वन्दिट्टु ऎऩ्बदै वन्दु इट्टु ऎऩप् पिरिक्कलाम्। इदै पोगल् ऎऩ्बदोडु इणैप्पदु, अऩ्ऱि, वन्दिट्टु ऒऩ्ऱुम् मायम् सॆय्येल् ऎऩ्ऱु सेर्क्कलाम्। 'इऩि याऩ् पोगवॊट्टेऩ्' ऎऩ्बदु अप्पोदु इडैयिऱ् पुगुन्द तऩि वाक्यमागुम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र मुनिये - सृष्टादिकार चिन्न नसने । नानुकने – 
+!, चतुर्मुखनिगॆ अरामियादवने !, मुक्कण्ण ा-त्रिलोचननाद रुद्रनिगॆ आप्तरात्मने 1, ऎण्णॆ-नन्न, कनिवा- बिमाधरनाद, तामरै कैण्-पुणरीकाक्षनाद, पॊल्लाक्करुमाणिक्कमॆ परिशुद्धवाद नील रत्न दन्तॆ प्रकाशिसुव स्वामिये!, ऎ९कळ्ळा-नन्न मायाचेष्टितनाद व कने!, तनिर्ये-एकाकियाद नन्न, आरुयिरे परिपूर्ण प्राण भूतने ! ऎतलैमिशैयाम् - नन्न तलॆयमेलॆ, वन्निट्टु -नीनु बन्दु निन्तमेलॆ, इनि-इन्नु मेलॆ, ना-नानु, पोकलॊट्टॆ निन्नन्नु अगलि इरलु बिट्टिरलारॆनु; ऎन्नॆ-इन्तह नन्नन्नु, ऒनुम् ऒन्दुप्रकारदल्ल, मायम् शॆणैल्- मायॆयिन्द वञ्चिसबेड.
+
+ता॥ कृष्णादि काव्य चित्रनसक्तनागियू ब्रह्मरुद्ररिगॆ आप्तरात्म नागियू इरुव नन्न बिष्टाधरनाद पुण्ण रीकाक्षनाद नीलमणि वर्णने ! मायाचेष्टितनाद व कने ! एकाकियाद नन्न प्राण भूतने ! नन्न तलॆय मेलॆ नीनु बन्दु निन्तमेलॆ नानु निन्न न्नु बिट्टु इरलारॆनु. इन्तह नन्नन्नु नीनु याव प्रकारदल्लू
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The Āḻvār pleads lustily that the Lord should no longer keep him in bondage, after having spontaneously induced in him God-love and God-hunger of this magnitude. The Lord is addressed, in this song, as the Sage (Muni), Who contemplates and conceives the projects pertaining to the creation of the Universe, its sustenance and dissolution and gets the work of creation and dissolution, discharged by Brahmā and Rudra respectively, permeating their souls as the Internal Controller. There is absolutely no question of parity among Brahmā, Viṣṇu and Rudra and, at any rate, the Āḻvār would be the last person to think in terms of such parity and, much less, throw the slightest hint or suggestion to this effect, seeing that he has already expounded indubitably the supremacy of Lord Viṣṇu, in I-1, II-2 and IV-10. If the Lord has been addressed in this song (as per the original text) as, “Oh, four-headed Brahmā,” “Oh, triple-eyed Rudrā,” it only connotes the body-soul relationship of the Lord and His subjects, the entire Universe and all beings therein constituting, as it were, His bodies, Himself pervading them all, as the Inner Controller, the Super Soul, c.f. also VI-9-1 where the Āḻvār has referred to the Lord as pervading the five elements, Sun and Moon, Śiva and Brahmā, as the Inner Controller of them all.
+
+\(ii\) The Lord’s ‘Viśvarūpa’ (Universal Form) apart, the Āḻvār dotes on His unique Form (Divya Maṅgala Vigraha) of exquisite charm. It is by exhibiting this enchanting Form that the Lord enticed the Āḻvār and made him God-bent, a great gesture of spontaneous grace, bestowed on the Āḻvār, unasked and unsolicited, at a time when he was least inclined towards God. And now, the Āḻvār, so transformed, cannot subsist without Him and he will have nothing to do with the worldlings either, in whose wretched company he was wallowing all along. He would, therefore, be neither here nor there, if the Lord too gave him up, after having kindled in him God-love of such astounding proportions that he is seen to possess.
+
+\(iii\) “*I shan't let You go off*”: “Ofcourse, *not at this stage*, when You have weaned me away from my erstwhile plight as a ‘Samsāri’, earth-bound and sense-buried and, on the top of such reclamation, made me partake of the supreme bliss of intimate intercourse with you. Well, you have also been pleased to bring within my comprehension the heavenly bliss and the exhilarating route leading to Heaven. You shall not give me up, any more.” The Āḻvār thus compels and binds the Lord, by reason of his inordinate longing for Him and His inescapable obligation to redeem him. c.f. Bharatā’s behaviour in Citrakūṭ, in an all-out effort to induce Śrī Rāma to curtail his exile and go back to Ayodhyā, to take over the reins of the kingdom.
 </details>
 </details>

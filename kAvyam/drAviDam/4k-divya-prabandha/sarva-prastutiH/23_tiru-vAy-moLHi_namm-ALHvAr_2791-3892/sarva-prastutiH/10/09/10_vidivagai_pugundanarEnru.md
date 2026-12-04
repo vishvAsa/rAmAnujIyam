@@ -32,6 +32,23 @@ and shining pots with water to welcome them .
 
 बॆळगि, उपचरिसिदरु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+भाग्यानि ता इति च वेदविदां स्वकीय स्टानेषु पूजिततमाः पद पद्मशुद्धा ॥ श्रीपादुका निधि. सुचूर्ण-सुपूर्ण कुमॆ - र्दीपैश्च दिव्यलनाभिरभिप्रयाताः ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+The eternal angels, by the sacred vedas adored, did deem  
+It their fortune great that these men have to Heaven come,  
+And so, they did receive them with honours great  
+And with due ceremonies washed their feet;  
+Came forward the damsels bright whose faces did like the moon shine,  
+In their pretty hands, they held the Lord’s foot-rest fine,  
+The vermilion powder which is on the devotees’ fore-heads worn,  
+Vessels, full of water with coconut lids, and lamps auspicious.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८८० - १०</summary>
@@ -62,7 +79,7 @@ and shining pots with water to welcome them .
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
 
@@ -75,6 +92,7 @@ and shining pots with water to welcome them .
 विधिप्रकारेण प्राविशन्न् इति — 'वैकुण्ठ-प्रवेशो भूमिस्थानां विधिर्' इत्य् एतैर् उच्यमाना वार्ता न भवतीति, अन्ये केचन 'एतेषाम् अत्रागत्य प्रवेशस्य लाभो ऽस्माभिः कृतस्य भाग्यस्य फलं खल्व्' इति वदेयुः । विषयाणां प्रचारस्य स्थाने संसारे स्थिता अनन्यप्रयोजना भूत्वा, भगवद्गुणानुभवं प्राप्ता महापुरुषाः, 'व्योमस्थेभ्यो ऽपि श्रीमन्तः' (तिरुविरुत्तम् ७९) इत्य् उक्ता एते ऽत्रागत्य प्रवेशम् अलभन्त इत्य् एतद् अस्माभिः कृतस्य भाग्यस्य फलं खल्व् इति वदेयुः । 'वैकुण्ठप्रवेश' इत्य् उक्तः तत्र, अत्र 'प्राविशन्न् इत्य् उक्तत्वात् — स्वेषां भाग्यं प्रदर्श्यते । समीचीन-वेदविदः — 'यत्रर्षयः प्रथमजा ये पुराणाः' (यजुषि कां॰ ४) । 'यत्र पूर्वे साध्याः सन्ति देवाः' (पुरुषसूक्ते १६), 'तद्विप्रासो विपण्यवो जागृवांसः समिन्धते (ऋग्वेदे ।)' इति वेदे ऽप्य् उपनिषद्भिः प्रतिपाद्याः । स्थानेषु — अनन्तवैनतेयादयः स्वेषां श्रीगृहेषु प्रवेश्य । सोपचारम् इत्य् आदि — 'अयम् एकसंसारिचेतनः, वयम् अस्पृष्टसंसारगन्धा' इति वैलक्षण्यम् अनवलोक्य, एतान् सिंहासने उच्चैर् उपवेश्य, एतेषां सोपचारं स्वयं स्थित्वा श्रीचरणौ प्रक्षालयेयुः । निधिम् इत्य् आदि — तस्मिन् समये, भगवत्परिचारिका आगत्याभिमुखे भवेयुः । श्रीवैष्णवानां निधिम् — श्रीपादुके, श्रीचूर्णप्रसादं, पूर्णकुम्भान्, मंगलदीपांश् च धृत्वा । चन्द्रमुखा मुग्धांगनाः — देशान्तरगता प्रजा प्रत्यागता चेन् मातुर् मुखं शीतलं भवेत्, तथा हर्षेण, पूर्णचन्द्रनिभमुखं बिभ्राणा आगत्याभिमुखं स्वीकृतवत्यः ॥ १० ॥
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
 
@@ -82,7 +100,6 @@ and shining pots with water to welcome them .
 
 + वेदान्त वाक्यों से प्रतिपादित नित्यसूरिजन 'अहा ! ये तो हमारे भाग्य से ( वैकुण्ठ में ) पधारे हैं' यह कहते हुए अपने-अपने घरों में ले जाकर उपचार के सहित स्वयं चरण धोने लगे । तथा चन्द्रमुखी रमणीय ललनायें निधि ( चरणपादुका) उत्तम श्रीचूर्ण, जलपूर्ण कुम्भ और मङ्गलदीपों को धारणकर स्वागत करने आईं ॥ १० ॥
 
-</details>
 </details>
 </details>
 
@@ -129,5 +146,20 @@ and shining pots with water to welcome them .
 इन्द मडन्दैयर् कौषीदगि उबनिषत्तिल् तम् पञ्जसदाऩ्यप्सरसाम् प्रदिदावन्दि ऎऩ्ऱु मालै, मै, कन्दप्पॊडि, वस्त्रम् आबरणम् ऎऩ्ऱवऱ्ऱै नूऱु नूऱु पेराग ऎडुत्तुक् कॊण्डु वरुवदागक् कुऱिक्कप्पट्ट ऐन्नूऱु तिव्याप्सरस् सुगळा, वेऱा ऎऩ्ऩिल्, वेऱु; पिराट्टिगळ् मुदलाऩारॆऩ्ऱे आगरादिगळिल् तॆळिवागुम्। अङ्गे विरजैयाऱ्ऱैक्कडन्दवुडऩ् अप्सरस्सुक्कळ् सॆय्युम् अलङ्गारम् ओदप्पॆऱ्ऱदु। अव्वलङ्गारत्तुडऩ् अबराजिदैयॆऩ्ऱ तिव्यनगरियिऩ् अरुगिल् वन्दु मुडियुडैवाऩवराल् ऎदिर् कॊळ्ळप् पॆऱ्ऱु वासलिल् वाऩवरै यणुगि, अवर्गळ् विलगि अऩुमदि सॆय्य उळ्ळे पुगुन्दु, नल्वेदियर् पादङ्गळ् विळक्क, मदिमुग मडन्दैयर् उबसरिक्क, प्रह्मयसस्सोडे परवासुदेवऩिऩ् तिरुमामणि मण्डबत्तिऱ्कुच् चॆल्लुगिऱाऩ् ऎऩ्ऱ अडैवै परमबदसोबाऩत्तिले श्री तेसिगऩ् अरुळिच् चॆय्ददु काण्ग।  
 आगरत्तिल् आऴ्वारिऩ् सॊल्लाऩ वाक्यत्तिल् नडुविले श्री सडगोबऩ् ऎऩ्ऱरुळिऩदाल् तिरुवडिनिलैक्कु सडगोबऩ् ऎऩ्गिऱ तिरुनामम् आऴ्वार् अवदरिप् पदऱ्कु मुऩ्ऩमे उण्डॆऩ्ऱु कॊळ्वदु स्वरसमाम् पोलुम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र विदिव-नम्म भाग्यरूपवाद भगवदाज्ञॆय प्रकारदल्लि पुकुन्दनं ऎनु बन्दु प्रवेशिसिदरॆन्दु आदरदॊडनॆ, नल् वेदियर्- विलक्षणराद वेदान वित्तमराद सूरिगळु, पदियिनि- तम्म तम्म स्थानगळल्लि, पानिल्-उपचारदॊडनॆ, पादळ् कविनर्- अवर पादगळन्नु तीर्थदिन्द शोधिसिदरु. निदियुम्-आश्रितरिगॆ निधियाद पादुकॆगळन्नू, नन् तुण्ण मुम-दिव्यवाद सुगन्धवुळ्ळ श्रीचूर्ण वन्नू, निकुड- पूर्णकुगळन्नू, एळक्क मुम्- मक्कळ दीप गळन्नू, मदिमुक, चन्नमुखियराद, मडयर्-अप्परस्त्रीगळु, वन्नुऎदुरिगॆ बन्दु, एनर्-धरिसिकॊण्डु तन्दु उपचरिसिदरु.
+
+ता॥ नम्म भाग्यरूपवाद भगवदाज्ञॆयिन्द इवरु ऎ०दु प्रवेशिसिदरॆन्दु अदरदॊडनॆ वैदिकोत्तमराद सूरिगळु तम्म तम स्थानगळल्लि उपचारदॊडनॆ अवर पादगळन्नु तीर्थदिन्द शोधिसिदरु. आश्रितरिगॆ निधियाद पादुकॆगळन्नू दिव्य श्रीचर्णवन्नू पूर्ण कुमगळन्नू मुदीपगळन्नू चॆन्नमुखियराद अरस्त्रीगळु ऎदुरिगॆ तन्दु उपचरिसिदरु. 
+नवम दशक.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The ‘Nitya Sūrīs’, the Eternal Angels, who never passed through the gruelling mill of Saṃsāra and are, therefore, known as⁴ aspriṣṭa Samsārīs’, honour the ‘Released Souls’ just entering Heaven on such a grand scale, without the slightest tinge of superiority complex. What makes them admire the new entrants and honour them, by enthroning them and washing their feet, is the fact that these men come from the land of dark nescience, affording very little scope for God-love and yet they are steeped in selfless love of God, too deep for words, and thus have an edge over the ‘Nityās’ themselves. If the ‘Nityās’ are pure and uncontaminated, it is by-no-means surprising for there is hardly any risk of contamination in Heaven, where they have been all along. On the other hand, it is indeed praiseworthy that those on Earth, situated as they are, should ever be able to turn their attention God-ward and, much less, love Him solely for His sake, with no strings attached.
+
+\(ii\) The faces of the damsels in Heaven brighten up, all the more, due to sheer joy at the sight of these new-comers, like unto the jubilant mother, regaled by the home-coming of the way-Ward son who had strayed, for long, in distant lands.
 </details>
 </details>

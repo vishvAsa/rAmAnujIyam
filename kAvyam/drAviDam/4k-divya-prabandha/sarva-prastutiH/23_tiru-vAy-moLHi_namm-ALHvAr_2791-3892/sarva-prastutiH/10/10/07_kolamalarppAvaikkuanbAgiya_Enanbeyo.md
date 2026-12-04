@@ -34,6 +34,23 @@ I have you—how could I leave you.
 
 बिडुववॆने\! खण्डित बिडलारॆ.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+सौ ल्यान्वित पद्मवासभवन-श्री-वल्लभो मत्रियॆ  
+नीलार्द्रित बालचन्द्रयगळॊ भार्स्वा यथा त्वं तथा । दङ्ख्यातो७सि वराह उतधर- बिम्बस्सु रम्याकृति- स्तद्रक्षं जलधेश मानकरं किं त्वां त्यजाम्यच्युतम् ?॥  
+२४॥ सौरवुळ्ळ पद्योद्भवॆयाद लक्ष्मीदेविगॆ प्रियवल्लभ ता॥ नाद नन्न प्रेममूर्तिये ! नीलमणि पर्वतवु ऎरडु चन्नरन्नु कच्चिकॊण्डु मेलक्कॆ ऎद्दन्तॆ अद्वितीय वराहमूर्तियागि भूमि यन्नु दंष्ऱ्ऱाग्रदिन्द मेलक्कॆ ऎत्ति रक्षिसिद नन्न स्वामिये ! समुद्र मथनवं माडि अमृतवन्नु देवतॆगळिगॆ कॊट्टवने ! इन्तह रक्षक नाद निन्नन्नु आश्रयिसिदमेलॆ, इन्नु निन्नन्नु नानु बिडुवॆनो ? (ऎन्दिगू बिडलारॆनु
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Loved am I by You, Oh, Lord, as the one dear  
+Unto Your Consort, Lakṣmī, the lotus-born;  
+You did pull the Earth out, on Your tusks, oh, Sire,  
+As the blissful Boar unique, like a sapphire mountain  
+Rising up, gripping two Moons,; the ocean blue You did churn,  
+Once having gained You, shall I now let you slip down?
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८८८ - ०७</summary>
@@ -64,7 +81,7 @@ I have you—how could I leave you.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
 
@@ -82,6 +99,7 @@ I have you—how could I leave you.
 [^10_7_3]: अलंकृतः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
 
@@ -89,7 +107,6 @@ I have you—how could I leave you.
 
 + कमलवासिनी लक्ष्मीजी में प्रेम करने वाले ( उनका दासभूत) मुझ से अतिशय प्रेम करने वाले हे नाथ ! एक नीलपर्वत दो चन्द्रकलाओं को मुख से पकड़कर मानो उठ रहा हो - इस प्रकार एक विलक्षण सुन्दर वराह बनकर भूमि को अपनी दाढ़ के अग्रभाग में धारण करने वाले हे स्वामिन् ! हे नील समुद्र को मथने वाले प्रभो ! आपको प्राप्त कर लेने के बाद क्या मैं छोड़ सकूँगा ? अर्थात् क्या जाने दूँगा ? । ( यद्यपि क्षीरसागर उज्ज्वल है तथापि मथने वाले भगवान् के नीलविग्रह की कान्ति उस में छा जाने से वह नीला प्रतीत हो रहा है, इसी कारण 'नील समुद्र' कहा गया ) ॥ ७ ॥
 
-</details>
 </details>
 </details>
 
@@ -133,5 +150,23 @@ I have you—how could I leave you.
 कोलवराहम्। सेऱ्ऱोडिरुप्पदु कोलम् कोलप्पिराऩुक्कु, नीलक्कडल्। ऎम्बॆरुमाऩ् ऒळियाले नीलमागिऱदु, नीलरत्ऩङ्गळ् निऱैन्द कडल्, कडैवदऱ्कु मुऩ् पल ऒळषदिगळैच् चेर्त्तदाले वन्दनिऱ वेऱुबाडु, अल्लदु अवदरित् तॆऴुम् पिराट्टियिऩ् नीलनेत्रोत्पलच्रीयिऩ् परप्पालाऩ नीलवर्णम् ऎऩ्ऱुम् तोऩ्ऱुम्।  
 अनाव्रुत्ति: सप्तात् ऎऩ्गिऱ सूत्रत्तिले श्री पाष्यत्तिले परमबदम् सेर्न्दबिऱगु ऎम्बॆरुमाऩै जीवऩुम् विडक्कारणमिल्लै। अवऩ् विडवुम् कारणमिल्लैयॆऩ्ऱु सॊऩ्ऩ युक्तिगळै इप् पासुरङ्गळिले तगुन्दवाऱु पॆऱलाम्। अऩ्बिऩ् कुऱैवाल् विड प्रसक्तियिल्लैयॆऩ्ऱार् इङ्गु अऩुबवत्तिल् पोगत्तिल् कुऱैवाल् विड प्रसक्तियिल्लै यॆऩ्बदै मेले मॊऴिवर्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र। कोल-सौल्यवुळ्ळ, मलर्-पद्मब्बवॆयागि भोग्यतॆ युळ्ळ, पावैक्कु-लक्ष्मी देविगॆ, अन्याकिय - प्रियवल्लभनाद ऎं अनैयो नन्न प्रेममूर्तियाद, नीलव-ऒन्दु महा नील610 
+दशम शतक. 
+मणि पर्वतवु, इरण्णु सिप् - ऎरडु चॆन्सरन्नु, कव्व - बायिन्द कच्चिकॊण्डु, निमिर्‌स्पदु ऒप्प-मेलक्कॆ ऎद्दन्तॆ, कोल-सौल्यवुळ्ळ वराकम् ऒनाय् - अद्वितीयवाद वराहमूर्तियागि, निलम् 
+5 
+भूमियन्नु, कोट्टडैकॊट्ट तन्न दंष्माग्रदिन्द मेलक्कॆ ऎत्ति रक्षिसिद, ऎन्साय् - नन्न स्वामिये ! नीलक्कडल् - नीलवाद क्षीर समुद्रवन्नु, कडॆनाय्-कडॆदु देवतॆगळन्नु रक्षिसिदवने !, उन्नॆ इन्तह रक्षकनाद निन्नन्नु पैजु आश्रयिसि, इनि - इन्नू, पोक्कु वनो (निन्नन्नु) बिडुवॆनो ? (ऎन्दिगू बिडलारॆनु.)
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) It is a simple, yet irresistible argument, advanced by the Āḻvār. He said: “My Lord, what a mighty exploit You undertook, assuming the form of a great boar with gigantic tusks, protruding miles long, for reclaiming Mother Earth from the deep waters of the deluge! Again, You did chum the very ocean for getting at my other Mother, Mahālakṣmī, the lotus-born. They are exceedingly dear to You and likewise, I am dear unto them. Therefore it is, You are dear to me and it was no mean effort on Your part to get at me, sunk deep in the ocean of Saṃsāra, a mighty effort, comparable with your aforesaid exploits. Once bound to You, in this manner, I am indeed very secure; neither You can shake me off nor I can let you slip off”.
+
+\(ii\) *The Lord’s advent as the Blissful Boar*. In Tiruviruttam, the first of the four hymnals of the Āḻvār, he banks upon the grace of ‘Varāha Mūrthi’, the Lord’s incarnation as the Blissful Boar and ends up by reinforcing this point. It is but appropriate that he should revert to this, as he concludes ‘Tiruvāymoḻi’, the last of his hymnals. The Earth having got submerged under the deep waters of the great deluge, the Lord pulled it out on His tusks; and here is a grand poetic imagery. The Lord, in the form of the magnificent Boar, with two protruding tusks gleaming white, rising from beneath the waters, picking up Mother Earth, is compared to a sapphire mountain rising up, gripping two Moons. While the Lord is compared to a Sapphire mountain and His two white protruding tusks are compared to two Moons, there is no mention of the Earth mounted on the Lord’s teeth, as it just faded out of sight in that moon-shine (the gleaming tusks).
+
+\(iii\) *Churning the blue ocean*: No doubt, it was the Milkocean that was churned but it is referred to, by the Āḻvār, as the blue ocean, due to the blue shade cast on it by the Lord of bluish hue. c.f. śloka 45 of Śrī Parāśara Bhaṭṭar’s “Śrī Raṅgarāja Sthavaṃ” (apipaṇipathi bhāvāth......) wherein the illustrious author describes the dome (vimāna), just above the Sanctum Sanctorum where Lord Raṅganātha reposes on serpent-bed. Although the dome is white, symbolising, as it does, Ādi-Śeṣa of white complexion, yet it gleams splendidly, says the author, like the blue sea, because of the upward dispersal of the rays of bluish tint from the Lord’s resplendent form of sapphire hue, down below.
 </details>
 </details>

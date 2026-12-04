@@ -35,6 +35,22 @@ Or is it just that I am confused to be in an illusory world?
 
 मरुळो?
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+माणिक्यभूभृदुपरि प्रतताम्बुजाभा - न्यस्याङ्घ्रि-नेत्र-कर- हृद्वदनानि नाभिः । मह्यं च किञ्चिदिह वस्तु ददाति चेत्स- स्वात्मानमेव वितरेत ! तर्हि कस्मै ? ||  
+शेव्वायुन्दि वेण्पल्-  
+वक्त्राम्बुजं दशनकुट्मलनाभिपद्मं तेजस्वि च श्रवणयुग्ममिहास्य शोभा । सर्वत्र चाप्यहमहं त्विति भाति ! सोऽयं मन्दस्मितैर्हृदि ममास्ति ! न वेद्मि चान्यत् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Indeed, I know of no grace but that of the Lord.  
+Who does inside me stay, dispelling the darkness within;  
+It seems I am unto Him the sole concern,  
+He values not so much even His overlordship of the three worlds.  
+Is it yet another mystery of His or a mere illusion?
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३६३१ - ०३</summary>
@@ -65,7 +81,7 @@ Or is it just that I am confused to be in an illusory world?
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
 
@@ -87,6 +103,7 @@ Or is it just that I am confused to be in an illusory world?
 आश्चर्य-भ्रम-भ्रम एव - अथवा, स स्वस्याश्चर्य-भ्रम-साधनानि प्रयोज्याभ्रामयद् वा । दीर्घकालं प्रकृतिं प्रयोज्य बुद्धिम् अनाशयत्, इदानीं स्वस्य व्यामोहेन माम् अभ्रामयत् ॥ ३ ॥
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
 
@@ -95,7 +112,6 @@ Or is it just that I am confused to be in an illusory world?
 + इससे अधिक किसी कृपा को मैं नहीं जानता । वे प्रभु, अज्ञान रूपी अन्धकार को दूर करने के लिए मेरे हृदय में अपनी विलक्षणता को प्रकाशित करते हुए विराजमान हो गये हैं । इसे छोड़कर अर्थात् मेरे हृदय में रहने के अतिरिक्त भी कोई पुरुषार्थ है ? यह कहें तो त्रैलोक्य का ऐश्वर्य भी
 कुछ नहीं है, अर्थात् इस स्थिति को छोड़कर त्रिलोकी के ऐश्वर्य को भी वे पुरुषार्थ नहीं मान रहे हैं। यह क्या मेरा भ्रम है ? अथवा उनकी अद्भुत भ्रामक शक्ति से उत्पादित भ्रम ही है ॥ ३ ॥
 
-</details>
 </details>
 </details>
 
@@ -136,5 +152,19 @@ Or is it just that I am confused to be in an illusory world?
 इदऱ्कु मेल् अरुळिल्लैयॆऩ्ऱु मुऩ् सॊऩ्ऩेऩ्, इऩि वेऱागत् तोऩ्ऱुगिऱदु - अवऩ् ऎऩ् नॆञ्जुक्कुळ्ळ साबलमुम् पञ्जेन्दिरियङ्गळिऩ् कॊडिय सॆयलुम् तॊलैयुम्बडि इरुळॆल्ला मॊऴिय नॆञ्जुक्कुळ् वीऱ्ऱिरुक्किऱाऩॆऩ्गिऱ इदऱ्कु मेलाऩ अरुळिल्लैयॆऩ्ऱुम्, अवऩुक्कु इप्पडि वीऱ्ऱिरुक्कै मेलाऩ पुरुषार्त्तमिल्लैयॆऩ्ऱुम् ऎऩक्कु एऱ्पट्ट इव्वऱिवु एदो ऎऩ् कवऩगुऱैवाल् वन्द मरुळा, अल्लदु अवऩे मायऩाऩबडियाले इप्पडियॊरु मयक्कु उण्डु पण्णिऩाऩा? एऩॆऩिल् ऎऩक्कु इदुउण्मैयाम्बडि पाक्यम् एदेऩ्ऱदाम् अदु।  
 इऩि ऎऩ्ऱ सॊल्लै मुक्कियमाऩ वाक्यार्त्तत्तिले सेर वैत्तु मुदल् मूऩ्ऱडिगळैयुम् नाऩ्गाम् अडियोडु इऴैत्तुप् पॊरुळ् कूऱिऩम्। वेऱुविदम् उरैप्पदुमुण्डु। अदावदु- याऩ् अरुळ्दाऩ् इऩियऱियेऩ् - इदऱ्कु मेलऱि येऩ् ऎऩ्ऱु मुऩ् सॊऩ्ऩदैक् सॊल्लि अदै मेले उबबादिक्किऱार्। मुऩ् सॊऩ्ऩ कार्यत्तिऩ् कारणत्तै कूऱि स्ताबिक्किऱार्। मुऩ् सॊऩ्ऩ कार्यम् नॆञ्जुम् ऐवरुम् तम् सॆयलै विडुगै। अदऱ्कुक् कारणम् इरुळ् अऱुगै इदुवल्लालॆऩ्बदु मूऩ्ऱाम् अडियिले सेरुम्। इदु- इप्पडि वीऱ्ऱिरुक्कैयल्लदु मूवुलगुमॆऩ्ऱ पॊरुळ् पॊरुळल्ल। इप्पडि तम् अबिप्पिरायत्तैच् चॊल्लि विट्टु, इदऱ्कुप् पिऱगु विमर्सिक्कत् तॊडङ्गिऩाराय् मरुळ्दाऩीदो इत्यादियैच् चॊल्लुगिऱा रॆऩ्ऱवाऱु आगरत्तिल् मुदलिरण्डडियुम् सेर्न्दु ऒरुवाक्यमागत् तॆरिगिऱबडियाल् इदु वल्लाल् ऎऩ्बदुम् मुऩ्वाक्यत्तिले सेरलाम्। मेल्वाक्कियत्तिलुम् सेरवेण्डियदु ताऩ्। मयक्कुम् मरुळुक्के कारणमायिरुक्क मरुळ् वेऱु मयक्कु वेऱाग मॊऴिन्ददु, मरुळै उण्डु पण्णुवदिल् अवऩ् विसेष मुयऱ्सि कॊळ्ळामै, मुयऱ्सि कॊळ्गै ऎऩ्गिऱ पेदत्तिऩालाम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र॥ अर्व आ सर्वॆश्वरनु, ऎं उ-नन्न मनस्सिनल्लि इरुव, इरुळ र्ता- अज्ञानाध्यक्षकारवॆल्ला, अ नष्टवागुवन्तॆ, वीलु इरुना-बिजयमाडि इद्दनु. (अवनिगॆ) इदु अल्लाल्- ई स्थितियन्नु हॊरतु, पॊरु४ता९ - बेरॆ पुरुषार्थवु, ऎनिल्- उ०टो ऎन्दरॆ, मूवुलकुम्-त्रिविध चिञ्चिषत्ववू, पॊरुळल्ल - ऒन्दु वस्तु वे अल्ल. इनि-हीगादमेलॆ (इदन्नु) अरुळ् र्ता-ऒन्दु उपकारवॆन्दु, र्या अत्तिर्ये - नानु भाविसुवुदिल्ल, ईदुर्ता. इदू, मरुळो- (नन्न) भानियो ; (अवनु ताने) माय-आश्चर करवाद, मयक्कु- विस्मयचेष्टितगळिन्द, मय-भ्रमजनकनागिद्दानॆये ?
+
+ता॥ आ सर्वॆश्वरनु नन्न मनस्सिनल्लिरुव अज्ञानाद्यस्थ कारवॆल्ला नष्टवागुवन्तॆ बिजय माडि इद्दनु. अवनिगॆ ई स्थितियन्नु हॊरतु बेरॆ पुरुषार्थवुण्टो ? - ऎन्दरॆ त्रैलोक्यशेषत्ववू अवनिगॆ ऒन्दु वस्तुवे अल्ल. हीगिरुवल्लि इदन्नु अवनिगॆ उपकारवॆन्दु नानु भाविसुवुदिल्ल. इदु नन्न भायो ? अवन मायाचेष्टित गळिन्द उण्टाद भानिये ?
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+Overwhelmed by the immensity of the Lord’s love unto him, the Āḻvār feels it to be too good to be true and even suspects that it might be just an illusion.
+
+In the preceding song, the Āḻvār deemed it an incomparable act of grace galore, on the part of the Lord to have subjugated his unrelenting senses and destroyed them. But now, he says even that dwindles down before the loving condescension with which He has got Himself lodged in the Āḻvār’s heart, dispelling its erstwhile darkness. What is more, the Lord’s condescension is full and complete, seeing that, in His boundless love for the Āḻvār, He has relegated even His overlordship of the Universe to a secondary place. In his unique diction, Nampiḻḷai puts it, that the Āḻvār says here “Alas! the Lord had kept me in a state of bewilderment all along, caught up in the vortex of ‘Prakṛti’ (Māyā) and now again. He keeps me bewildered by His extra-ordinary love unto me.”
 </details>
 </details>

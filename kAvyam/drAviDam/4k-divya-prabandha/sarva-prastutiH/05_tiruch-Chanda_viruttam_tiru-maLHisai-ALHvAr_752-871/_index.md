@@ -518,6 +518,68 @@ For those with supreme devotion He himself becomes everything that they desire.
 
 ऊऱु- touch ओचै- sound
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**पू निलाय ऐन्दुम् आय्** = (ऎम्बॆरुमाऩे) पूमियिल् तङ्गियिरुक्किऱ (सप्तम् मुदलिय) ऐन्दु कुणङ्गळुक्कुम् निर्वाहगऩाय्।  
+**पुऩल् कण् निऩ्ऱ नाऩ्गुम् आय्** = नीरिले उळ्ळ नाऩ्गु कुणङ्गळुक्कुम् निर्वाहगऩाय्  
+**ती निलाय मूऩ्ऱुम्आय्** = तेजस्सिले उळ्ळ मूऩ्ऱु कुणङ्गळुक्कुम् निर्वाहगऩाय्,  
+**सिऱन्द काल् इरण्डुम् आय्** = (सर्वप्पिराणिगळुक्कुम् जीव हेदुवागैयाले) च्रेष्टमाऩ वायुविले उळ्ळ इरण्डु कुणङ्गळुक्कुम् निर्वाहऩाय्।  
+**मी निलायदु ऒऩ्ऱुम् आगि** = आगासत्तिले उळ्ळ सप्तगुणमॊऩ्ऱुक्कुम् निर्वाहगऩाय्  
+**वेऱु वेऱु तऩ्मै आय्** = परस्परम् विलक्षणमाऩ तेवादि पदार्त्तङ्गळुक्कुम् आत्मावाय्  
+**नी निलाय वण्णम्** = नी निऱ्‌किऱ पडियैयुम्  
+**निऩ्ऩै** = उऩ्ऩैयुम्  
+**आर् निऩैक्क वल्लर्** = स्वप्रयत्नत्तिऩाल् यार् ताऩ् सिन्दित्तऱियक् कडवर्?
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+अण्डङ्गळुक्कुक् कारणमाय् कुणङ्गळोडु कूडिय निलम् नीर् ती काल् विसुम्बॆऩुम् ऐम्बूदङ्गट्कु अन्दरात्मावाय्  निऱ्‌किऱ नीये उबादान कारणम्; इप्परमार्त्तमाऩदु वेदान्दप्रमेयम् कैप्पडाद पाह्य कुत्रुष्टिगळुक्कु नॆञ्जिल्बुग वऴियिल्लैयॆऩ्गिऱदु, इप्पाट्टु, इदु ऎम्बॆरुमाऩै मुऩ्ऩिलैयाक्किच् चॊल्लुम् पारसुमायिरुत्तलाल् विळि वरुवित्तुक् कॊळ्ळप्पट्टदु। इप्पाट्टिऩ् मुऩ् इरण्डरैयडिगळाल् पिराक्रुदस्रुष्टि सॊल्लप्पडुगिऱदु, सादारणमाय् प्रुदिविक्कु मणम् कुणमॆऩ्ऱुम्, अप्पुक्कु रसम् कुणमॆऩऱुम्, तेजस्सुक्कु रूबम् कुणमॆऩ्ऱुम्, वायुवुक्कु स्पर्सम् कुणमॆऩ्ऱुम्, आगासत्तिऱ्‌कु  सप्तम् कुणमॆऩ्ऱुम् इङ्ङऩे ऒव्वॊरु पूदत्तिऱ्‌कु ऒव्वॊऩ्ऱु कुणमागच् चॊल्लप्पट्टिरुन्दालुम्, ‘कारणवस्तुविलुळ्ळ कुणङ्गळ् कारियत्तिल् वन्दु सेरुगिऩ्ऱऩ’ ऎऩ्ऱ नियायप्पडि पूमिक्कु ऐन्दु कुणङ्गळुम्, जलत्तिऱ्‌कु नाऩ्गु कुणङ्गळुम्, तेजस्सुक्कु मूऩ्ऱु कुणङ्गळुम्, वायुवुक्कु इरण्डु कुणङ्गळुम् उण्डु। तैत्तिरीयोबनिषत्तिल्- “आगासात्वायु; वायोरक्नि; अक्नेराब: अत्प्य: प्रुदीवी,” ऎऩ्ऱु आगासत्तिल् निऩ्ऱुम् वायुवुम्, वायुविल् निऩ्ऱुम् अक्नियुम्, अक्नियिल् निऩ्ऱुम् जलमुम्, जलत्तिल् निऩ्ऱुम् प्रुदिवियुम् उण्डावदाग ओदप्पट्टिरुक्किऩ्ऱदु। आगासत्तिल् निऩ्ऱुम् पिऱक्किऱ वायुवाऩदु तऩ् कुणमागिय स्पर्सत्तोडुगूड स्वगारणमाऩ आगासत्तिऩ् कुणमागिय सप्तत्तैयुम् उडैत्ताऩदाम्। वायुविऩ् निऩ्ऱुम् पिऱक्किऱ अक्नियाऩदु तऩ्गुणमागिय रूबत्तोडु कूड स्वगारणमाऩ वायु विऩिडत्तुळ्ळ सप्तस्पर्सङ्गळैयुम् उडैत्ताऩदाम्। अक्नियिल् निऩ्ऱुम् पिऱक्किऱ जलमाऩदु तऩ्गुणमागिय रसत्तोडुगूड स्वगारणमाऩ अक्नियिडत्तुळ्ळ सप्तस्पर्सरूबङ्गळैयुम् उडैत्ताऩदाम्। जलत्तिल् निऩ्ऱुम् पिऱक्किऱ पूमियाऩदु तऩ् कुणमागिय कन्दत्तोडुगूड स्वगारणमाग जलत्तिलुळ्ळ सप्तस्पर्रूबरसङ्गळैयुम् उडैत्तदाऩदाम्। आगवे, पूमियाऩदु ऐन्दु कुणङ्गळै उडैत्ताऩदागवुम्, जलमाऩदु नाऩ्गु कुणङ्गळै उडैयदागवुम्, अक्नियाऩदु मूऩ्ऱु कुणङ्गळै युडैयदागवुम्, वायुवाऩदु इरण्डु कुणङ्गळै युडैयदागवुम्, आगासमाऩदु ऒरु कुणत्तै उडैयदागवुम् आयिऱ्‌ऱु। इन्द प्रक्रियैयैत् तिरुवुळ्ळम् पऱ्‌ऱिये “पूनिलायवैन्दुम्” इत्यादिगळ् अरुळिच्चॆय्यप्पट्टऩवॆऩ्ग। इप्पडि ऒरु पूदत्तिल् निऩ्ऱुम् मऱ्‌ऱॊरु पूदमुण्डावदागच् चॊल्लप्पट्ट प्रक्रियै तविर, तन्मात्रत्तिल् निऩ्ऱुम् तन्मात्रम् पिऱक्कै, पूदत्तिल् निऩ्ऱुम् तन्मात्रम् पिऱक्कै मुदलिय प्रगारान्दरङ्गळुम् उण्डायिऩुम्, अदुवुमऩ्ऱि, पञ्जीगरण प्रक्रियैयाले ऎल्लाप्पूदङ्गळिलुम् ऎल्लाक् कुणङ्गळुमे एऱ्‌ऱत्ताऴ्वाग इरुक्कुमॆऩ्गिऱ कोट्पाडु मुण्डायिऩुम्, इङ्गे *आगासात् वायु:* ऎऩ्ऱु कीऴे उदाहरिक्कप्पट्ट च्रुदिच् चायैयाले अरुळिच् चॆय्यप्पट्टिरुक्किऱदॆऩ्ऱुणर्ग। इन्दप्रक्रियै श्रीविष्णु पुराणत्तिलुम् (मुदल् अंसम्, इरण्डामत्तियायम्, च्लो ५०।) स्पष्टम्। (१)। पूमियिल्- सप्तम्, स्पर्सम्, रूबम्, रसम्, कन्दम्; (२) पुऩऱ्‌कण् -सप्तम्, स्पर्सम्, रूबम्, रसम्; (३) तीयिल्- सप्तम्, स्पर्सम्, रूबम्; (४) काऱ्‌ऱिल् - सप्तम्, स्पर्सम्; (५) आगायत्तिल्- सप्त मॊऩ्ऱे। आग इप्पञ्जबूदगुणङ्गळ् ऎम्बॆरुमाऩायिरुक्कैयावदॆऩ्? ऎऩिल्; पञ्जबूदङ्गळ् ऎप्पडि ऎम्बॆरुमाऩिट्ट वऴक्कायिरुक्किऩ्ऱऩवो, अप्पडिये अवऱ्‌ऱिऩ् कुणङ्गळुम् अव्वॆम्बॆरुमाळिट्ट वऴक्कायिरुक्किऩ्ऱऩवॆऩ्ऱवाऱु। “वेऱु वेऱु तऩ्मैयाय्” ऎऩ्ऱदु अण्डत्तुक्कु उट्पट्टवैयाय् ऒऩ्ऱुक्कॊऩ्ऱु विलक्षणङ्गळायुळ्ळ तेवादि पदार्त्तङ्गट्कॆल्लाम् आत्मावायिरुक्कुम्बडियैच् चॊल्लुगिऱदु। आत्माक्कळ् अऩैवरुम् ज्ञात्रुत्वादिगळाले वेऱ्‌ऱुमैयिऩ्ऱि ऒरु पडिप्पट्टिरुन्दालुम् कर्मादीनमाग वरुगिऱ तेवत्वमनुष्यत्वादिगळागिऱ उबादिगळ् वॆव्वेऱुबट्टऩवादल्बऱ्‌ऱि “वेऱु वेऱु तऩ्मैयाय्” ऎऩप्पट्टदॆऩ्ब। आर् निऩैक्कवल्लर्? ऎऩ्ऱदु- निऩैक्कवल्लार् ऒरुवरुमिल्लै यॆऩ्ऱ कुऱिप्पु। पेदाबेदिगळ् निऩैक्कवो? निर्विसेषवस्तुव्यदिरिक्तङ्गळ् अबरमार्त्त मॆऩ्ऩुम् मायावादिगळ् निऩैक्कवो? ऎऩ्गिऱार्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+Becoming the five qualities that naturally abide in earth; becoming the four that abide in water; becoming the three that abide in fire; becoming the two belonging to the excellent wind; becoming the one that abides in the upper expanse; and yet existing with a nature distinct from each of these - who indeed is capable of conceiving You as You thus abide?
+
+**Commentary:**
+
+The Supreme Person whose supremacy was determined in *Nāṉmukan Tiruvantāti* shows affection toward the Āḻvār and causes His essential nature, forms, and other modes to become manifest. Seeing them, the Āḻvār is overwhelmed, as though dancing in ecstasy, and graciously gives forth this prabandham. For one plunged into divine experience, however many times the Lord's qualities and deeds are experienced they appear wondrous, as though something entirely new were being experienced. Thus one must sweetly repeat again and again even what has already been said. When the same object is experienced in association with different objects, it becomes the cause of many distinct flavors of experience. Such experience may be said to be especially abundant in this Āḻvār, even in comparison with the other Āḻvārs.
+
+Marveling at the Lord's sovereignty in the *līlā-vibhūti*, the greatness of the *bhoga-vibhūti* or transcendent realm of enjoyment, the varieties of His divine auspicious form, the excellences of His qualities, and the many kinds of His wondrous activities, the Āḻvār begins by experiencing the principal doctrine of the relation of body and self (*śarīra-ātma-bhāva*) between the universe and the Lord. He goes further: not only are other substances related to Him, but the qualities residing in those substances themselves possess existence only in dependence upon Him. Hence even the words that denote those qualities can, through their supports, denote Him. He teaches this clearly at the outset, both from direct realization and from authorities such as the Gītā statement, "I am the taste in the waters, O son of Kuntī, and the pure fragrance in the earth." The very character of this opening reveals the firmness of his determination regarding reality.
+
+**Word-by-word gloss.** "Abiding in earth" means naturally present in earth; "becoming the five" means becoming the five qualities beginning with smell. "In water, becoming the four" means the four qualities beginning with taste that abide there. "In fire, becoming the three" means the three qualities beginning with form or color. "The excellent wind" is wind distinguished by giving life to living creatures; "becoming the two" means touch and sound. "That which abides above" refers to ether; "becoming the one" means sound. "Being of different, different natures" means being distinct from them and remaining untouched by the defects of sentient and insentient entities. "The manner in which You abide" means Your actual mode of existence. "Who can think of You?" means: other than true Vedāntins, who has the capacity to establish You as You really are? No one.
+
+On *pū nilāya*: *bhū* is a Sanskrit word meaning earth. *Nilāya* is "having pervaded" or "abiding." In *puṉal-kaṇ*, *kaṇ* is the suffix of the seventh case, "in water."
+
+From *prakṛti* arises *mahat*, and from it *ahaṅkāra*. From the sāttvika aspect of *ahaṅkāra* arise the mind and the eleven senses, while from its tāmasa aspect arise the elements. The sequence is: tāmasa-ahaṅkāra, the subtle element of sound (*śabda-tanmātra*), ether (*ākāśa*), the subtle element of touch, air, the subtle element of form, fire or *tejas*, the subtle element of taste, water, the subtle element of smell, and earth. The subtle elements have no special function other than producing the succeeding gross elements. The five gross elements are the causes of the physical universe. Thus, without separately counting the intervening *tanmātras*, the Taittirīya Upaniṣad concisely describes creation as ether giving rise to air, air to fire, fire to water, and water to earth.
+
+Because ether is produced from the subtle element of sound, sound alone is its quality. Each gross element possesses the quality corresponding to the *tanmātra* from which it arose and, successively, also the qualities of the preceding element. Air therefore has two qualities, touch and sound. Fire adds form and has three. Water adds taste and has four. Earth has those four together with a fifth, smell. Since all these qualities are in every way dependent upon the Lord, the verse speaks of Him as being these very qualities.
+
+The elements are substances, and therefore they are bodies (*śarīras*) of the Lord. A word denoting a body naturally also extends to its indwelling self. On that basis one may say that He "is" the elements. The qualities just enumerated, however, are not substances and therefore cannot themselves be bodies of Him. Nevertheless, there is a rule that a word denoting something inseparably connected with another can also indicate the latter, its support. Thus the word "blue," while directly denoting blueness, can denote the thing possessing that blue color; and words such as "cow" and "man," though denoting their respective universal classes, are used of the bodies that are the loci of those classes. In the same manner words denoting sound, touch, form, taste, and smell can finally indicate the Supreme Self.
+
+One should not therefore think that the Lord is the immediate substrate of those qualities. Their immediate substrates are the respective great elements. The Supreme Self is the substrate and supporter of those elements. Yet the elements themselves possess their capacity to support their qualities only because the Supreme Self supports the elements; without Him that capacity would not arise. Hence, though not their immediate substrate, the Supreme Self is their supporting ground through the mediation of the elements, and words denoting those qualities can accordingly extend to Him.
+
+A further point requires attention. The rule that a word denoting an inseparable attribute can also denote the substance qualified by it does not operate in the same way for certain expressions. Such words are called *niṣkarṣaka-śabdas*, words that isolate and precisely specify their immediate referent. Terms such as sound, touch, form, taste, smell, body, and so on belong to this class. Thus, for example, the word "sound" cannot simply be used to mean ether. How then can these words denote the Supreme Self? There is nevertheless no word whose extension to the Lord is absolutely barred. A word such as "blue" can denote blueness, the body possessing it, the individual self supporting that body, and finally the Supreme Self supporting that individual self. The word "form" does not have power to denote all the intermediate supports in that manner, but it can denote the color or form itself and, by an ultimate relational extension, the Supreme Self who is the final support of it. The Gītā's statement "I am the taste in the waters" and similar declarations teach precisely this. These matters become intelligible only to one with at least some familiarity with the *Bhāṣya*, the *Tātparya-candrikā*, and related works.
+
+Thus the Āḻvār firmly establishes this precise Viśiṣṭādvaita conclusion. While declaring the Lord to be these qualities in the stated sense, he adds "who can think of You?" to show how difficult it is to acquire knowledge of such a subtle distinction.
+
+On *mī nilāyatu*: the elders take *mī* to be a modified form of *mītu*, "above." It may also simply be accepted as a word for ether.
+
+On "being of different, different natures": the insentient entities such as the elements are differentiated into distinct classes corresponding to the different qualities whose supports they are; sentient substances are in turn different from those insentient things. By beginning with earth, the last member in the order of creation, and then proceeding upward, the verse distinguishes the higher insentients and then the sentient beings above them.
+
+Alternatively, the expression means that although He exists as all these qualities in the mediated sense already explained, He Himself is also one who does not possess these material qualities directly. The Lord supports them through the elements and thus may be spoken of as them, but He is not directly characterized by them. Hence the Kaṭha Upaniṣad says: "That which is soundless, touchless, formless, undecaying, likewise tasteless, eternal and without smell, beginningless and endless, beyond the great principle and steadfast - having realized That, one is freed from the mouth of death." *Prakṛti*, although without sound and the other manifest qualities in its subtle condition, possesses them in the gross state. The Lord, by contrast, is eternally free from material sound, touch, and the rest. This is why the text teaches Him as "eternally soundless" and "eternally touchless." The same principle is to be seen in the Akṣara-vidyā and similar passages.
+
+Again, taking seriously the word "nature" in "different, different natures," it is also appropriate to understand the phrase as including all the other properties of the elements besides the principal qualities just mentioned - hardness, fluidity, unctuousness or cohesion, the capacity to illuminate other things, motion, and the like. When the Lord is described as these qualities, it can be understood without separately stating that He is also the substances that support them.
+
+Another explanation of the expression is: He is the Self of the mutually distinct entities such as gods and others, even though the individual selves, as selves, are of one common essential nature. Some parse *vaṇṇa ninnai* as "Your manner and You." The sense is that, in a world where it is itself rare to find one who truly thinks upon You, it is still more difficult to find one who can contemplate the manner in which You exist in all these ways.
+
+Buddhists accept only qualities such as sound but do not independently accept substances such as earth. Logicians admit sound as belonging only to ether. Many deny a Lord altogether. Some who admit Him make Him devoid of qualities and deny even His cosmic manifestation. Others accept those but do not accept the relation of *apṛthak-siddhi*, inseparable dependence, between Him and them. Even among those who admit that relation, many do not know the supreme secret that words denoting these entities can, through them, also denote Him. The Vedāntic method is able to say "Brahman is all" while clearly maintaining that Brahman does not literally transform into the world: Brahman is one reality; the elements and sentient beings are distinct realities; their material qualities do not directly inhere in Brahman. This ancient Vedāntic procedure becomes especially clear in Sanskrit through the divine works of Bhagavad Rāmānuja, who illuminated the old Vedānta. The Tamil Vedas that underlie those works are pāsurams such as this one.
+</details>
 </details>
 
 ### ००५ आकाशद ऒन्दु
@@ -797,6 +859,87 @@ being thus present in both the cosmic and the eternal manifestation
 
 who can see the Lord as He is in His cosmic and the eternal manifestation by self effort alone? Neither the devas, Brahma nor sages like Sanaka can see Him by self- effort alone.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**आऱुम् आय्** = (अत्ययनम् मुदलिय) आऱु करुमङ्गळुक्कुम् निर्वाहगऩाय्  
+**आऱुम् (आय्)** = (अक्करुमङ्गळै अनुष्टिप्पदऱ्‌कु उरिय कालमागिय वसन्दम् मुदलिय) आऱु रुदुक्कळुक्कुम् निर्वाहगऩाय्।  
+**आऱुम्(आय्)** = (आक्नेयम् मुदलिय) आऱु यज्ञङ्गळाले आरादिक्कत्तगुन्दवऩाय्  
+**ओर् ऐन्दुम् आय्** = पञ्जमहा यज्ञङ्गळाल् आरात्यऩाय्  
+**ऐन्दुम् (आय्)** = पञ्जाहुदिगळाले आरात्यऩाय्,  
+**ऐन्दुम् (आय्)** = (कार्हबत्यम् मुदलिय) पञ्जाक्निगळैच् चरीरमागक् कॊण्डवऩाय्,  
+**एऱु सीर्** = मिक्क अदिसयत्तैयुडैय  
+**इरण्डुम् (आय्)** = (ज्ञान विरक्तिगळागिऱ) इरण्डैयुम् अळिक्कवल्लऩाय्  
+**मूऩ्ऱुम् (आय्)** = (अन्द ज्ञानविरक्तिसात्यमाऩ) परबक्ति परज्ञान परम पक्तिगळागिऱ मूऩ्ऱैयुम् अळिक्कवल्लऩाय्  
+**एऴुम् (आय्)** = (विवेगादिगळाऩ) एऴुक्कुम् निर्वाहगऩाय्,  
+**आऱुम् (आय्)** = (ज्ञानसक्तियागि) आऱु कुणङ्गळुक्कुम् निर्वाहगऩाय्,  
+**ऎट्टुम् आय्** = (अबहदबाप्मत्वम् मुदलिय) ऎट्टुक् कुणङ्गट्कुम् निर्वाहगऩाय्,  
+**वेऱु वेऱु ञाऩम् आगि** = पाह्यसमयमॆऩ्ऱुम् कुत्रुष्टि समयमॆऩ्ऱुम् पलबलवागच् चॊल्लप्पडुगिऱ समयङ्गट्कु प्रवर्त्तगऩाय्,  
+**मॆय्यिऩोडु पॊय्युम् आय्** = यदार्त्त ञाऩिगळुक्कु मॆय्यऩाय्, अल्लादार्क्कुप् पॊय्यऩाय्  
+**ऊऱॊडु ओसै आय ऐन्दुम् आय** = स्पर्सम् सप्तम् मुदलिय पञ्ज विषयङ्गळुमागक् कडवैयाय्  
+**आय!** = कोबालसजादीयऩाय् वन्दु पिऱन्दवऩे!  
+**निऩ्ऩै** = उऩ्ऩैयुम्  
+**आर् निऩैक्क वल्लर्** = स्वप्रयत्नत्तिऩाल् यार् ताऩ् सिन्दित्तऱियक् कडवर्?
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+आऱुम् = अत्ययनम्, अत्याबनम्, यजनम्, याजनम्, तानम्, प्रदिक्रहम्- ताऩ् ओदुदल्, पिऱरै ओदुवित्तल्, ताऩ् वेळ्वि सॆय्दल्, पिऱरै वेळ्वि सॆय्वित्तल्, ताऩ् कॊडुक्कै, पिऱर् कॊडुप्पदै एऱ्‌ऱुक्कॊळ्ळुगै- ऎऩ आऱु करुमङ्गळ् अन्दणर्गट्कुक् कूऱप्पट्टुळ्ळऩ। अक्करुमङ्गट्कु ऎम्बॆरुमाऩ् निर्वाहगऩॆऩ्गै। आऱुम् = वसन्दम्, क्रीष्मम्, वर्षा, सरत्, हेमन्दम्, सिसिरम् ऎऩ आऱु रुदुक्कळुण्डु। इरण्डु मादङ्गळ् कॊण्डदु। ऒरु रुदु ऎऩप्पडुम्। इऩ्ऩ; इऩ्ऩ वरुणत्तवर् इऩ्ऩ इऩ्ऩ रुदुविले इऩ्ऩ इऩ्ऩ करुमङ्गळै अनुष्टिक्कक्कडवर् ऎऩ्ऱु सास्त्रङ्गळिले कालविबागम् कूऱप्पट्टुळ्ळदु। अन्द रुदुक्कळुक्कु ऎम्बॆरुमाऩ् प्रवर्त्तगऩ् ऎऩ्ऱबडि। आऱुम् = आक्नेयम्, अक्नीषोमीयम्, उबांसुयाजम्, ऐन्द्रम् इरण्डु ऐन्द्राक्नम् ऎऩ्ऱ आऱु यागङ्गळ्। (इवऱ्‌ऱुळ् मुदल् मूऩ्ऱु यागङ्गळ् पौर्णमियिल् सॆय्यप्पडुगिऱबडियाल् “पौर्णमासम्” ऎऩ्ऱुम्, मऱ्‌ऱ मूऩ्ऱुम् अमावास्यैयिल् सॆय्यप्पडुगिऱबडियाल् ‘तर्सम्’ ऎऩ्ऱुम्, इव्विरण्डुम् स्वर्क्कमागिय ऒरे पलत्तिऱ्‌कु सादनमागैयाल् ‘तर्सबौर्णमासम्’ ऎऩ्ऱु ऒरे पॆयरागच् चॊल्लप्पडुगिऱदु ऎऩ्ऱऱिग।) इङ्गे इन्द आक्नेयम् मुदलिय आऱु पागङ्गळैच् चॊल्लियदु मऱ्‌ऱ ऎल्लाक् करुमङ्गळुम् उबलक्षणमॆऩ्ऱु कॊळ्ग। “आऱुमाय्” ऎऩ्ऱदु- ऎम्बॆरुमाऩे सर्वदेवदैगळुक्कुम् सरीरियायिरुन्दुक्कॊण्डु ताऩे सर्वयज्ञ पोक्तावागिऱाऩॆऩ्ऱवाऱु। ऐन्दुम् = तेवयज्ञम्, पित्रुयज्ञम्, पूदयज्ञम्, मनुष्य यज्ञम्, प्रह्मयज्ञम् ऎऩ्बवै पञ्जमहायज्ञङ्गळॆऩप् पडुम्। पञ्ज महायज्ञबोक्ता ऎम्बॆरुमाऩॆऩ्गिऱदु। ऐन्दुम् = प्राण, अबान, व्यान, उदान, समानङ्गळॆऩ्गिऱ ऐन्दुक्कुम् सॆय्यप्पडुगिऱ पञ्जाहुदिगळ्। “प्राणाय स्वाहा” इत्यादि पञ्जवाक्यङ्गळाले सॆय्यप्पडुगिऱ प्राणाय स्वाहा, अबानाय स्वाहा” इत्यादि पञ्ज वाक्यङ्गळाले सॆय्यप्पडुगिऱ प्रणाहुदिगळ् ऐन्दुम् अन्दर्यामियाऩ परमात्मावुक्कुच् चेरुम् आरादनङ्गळॆऩ्ग। ऐन्दुम् = कार्हबत्यम्, आहवनीयम्, तक्षिणाक्कि, सप्यम्, आवसत्यम् ऎऩ्बवै पञ्जाक्निगळ्। इन्द पञ्जाक्निगळै सरीरमागक् कॊण्डवऩ् ऎम्बॆरुमाऩ् ऎऩ्गिऱदु। कार्हबत्यम् मुदलिय मूऩ्ऱु अक्निगळे च्रौदाक्निगळाम् ऎऩ्ऱु सत्याषाडरुम् परत्वाजरुम् कूऱुवर्; सप्यम्, आवसत्यम् ऎऩ्ऱ इरण्डैयुम् कूट्टिप् पञ्जाक्निगळॆऩ्बर् मऱ्‌ऱ सूत्र कारर्गळ्; प्राह्मणर्क्कु मुदल् मूऩ्ऱु अक्निगळे यामॆऩ्बदु हिरण्यगेसिमदम्। एऱु सीरिरण्डुम् = “माऱ्‌पाल् मऩञ्जुऴिप्प मङ्गैयर्दोळ् कैविट्टु” ऎऩ्ऱबडि* ऒण्दामरैयाळ् केऴ्वऩॊरुवऩैये नोक्कुमुणर्वाऩ ज्ञानमुम् कडैयऱप्पासङ्गळ् विडुगैयागिऱ विरक्तियुम्, सगलसास्त्रङ्गट्कुम् इव्विरण्डिल्दाऩ् मुक्किय नोक्कादलाल् एऱुसीर् ऎऩच् चिऱप्पित्तुक् कूऱप्पट्टदॆऩ्ग। मूऩ्ऱुम् = मुऱ्‌कूऱिय ज्ञानविरक्तिगळिल् पयऩाग विळैगिऩ्ऱ परबक्ति परञ्ञान परमबक्तिगळ्, अऩ्ऱिये, उबासनबलमाऩ ऐच्वर्य, कैवल्य, पगवत्प्राप्तिगळागवुमाम्। इवऱ्‌ऱैक् कॊडुप्पवऩ् ऎम्बॆरुमाऩ् ऎऩ्बदु सामानादिगरण्यत्तिऩ् करुत्तु। एऴुम् = कीऴ्च्चॊल्लप्पट्ट कर्मयोगम् मुदलागप् परम पक्तिबर्यन्दमाऩ अळवुगळैप् पिऱप्पिक्कक् कडवराऩ मनोनैर्मल्यत्तुक्कु अडियाऩ विवेगादिगळ् एऴैयुम् निर्वहिक्कुमवऩ् ऎम्बॆरुमाऩ् ऎऩ्ग। विवेगम्, विमोगम्, अप्यासम्, क्रियै, कल्याणम्, अनवसादम्, अनुत्तर्षम् ऎऩ्बववै एऴुम् विवेगादिसप्तगम् ऎऩप्पडुम्। इवऱ्‌ऱिऩ् विवरणम् वरुमाऱु: १। विवेगमावदु- जादिदुष्टमुम्, आच्रयदुष्टमुम्, निमित्त तुष्टमुमऩ्ऱिये यिरुन्दुळ्ळ आहारत्तालुण्डाऩ कायसुत्ति, मूऩ्ऱुवगैयाऩ तोषमुमिल्लाद आहारत्तिऩ् विवेसनबलमाऩ कायसुत्ति यिले विवेगसप्तम् औबसारिगम्। इङ्ङऩऩ्ऱिये। विविक्ताहारसेवैयाले राजस तामसा हाराप्यायिद तेहत्तिऱ्‌काट्टिल् स्वदेहत्तिऩुडैय विवेसनम् विवेग मॆऩ्ऩवुमाम्। २। विमोगमावदु-‘विमोग: कामानबिष्वङ्गा’  ऎऩ्ऱबडि कामत्तिल् अनबिष्वङ्गम्, विषयत्तैप् पुसित्तल्लदु निऱ्‌कमाट्टाद विगारत्तिऱ्‌कु अबिष्वङ्गमॆऩ्ऱु पॆयर्; अदु इल्लामै अनबिष्वङ्गम्। ‘कामात् क्र्दोबि जायदे’ इत्यादि वसनत्ताले क्रोदादिगळिऩ् इल्लामै इव्विडत्तिले पलिदम्। ३। अप्यासमावदु- ‘आरम्बण संसीलनम् पुन: पुनरप्यास:’  ऎऩ्ऱबडि सुबाच्रयमाऩ वस्तुविले पलगालुम् परिसीलनम् पण्णुगै। ४। क्रियैयावदु- पञ्जमहायज्ञम् मुदलिय नित्य करुमङ्गळै वल्लवळवु अनुष्टित्तल्। ५। कल्याणमावदु- सर्वबूदहिद माऩ सत्यमुम्, मऩमॊऴिमॆय्गळ् ऒरुबडिप्पट्टिरुक्कै यागिऱ आर्जवमुम्, परदुक्कदुक्कित्वमागिऱ तयैयुम्, लोबमऱ्‌ऱिरुक्कैयागिऱ ताऩमुम्  करणत्रयत्तालुम् परबीडैयै निवर्त्तिक्कैयागिऱ अहिंसैयुम्, पिऱर् सॆय्द अबगारत्तैच् चिन्दियामैयागिय अनबुत्यैयुमागिऱ इवऱ्‌ऱुक्कु कल्याणमॆऩ्ऱु पॆयर्। ६। अनवसादमावदु- ऎऩ्ऱैक्को कऴिन्द मक्कळ् मुदलियोरदु मरणत्तैयुम् मऱ्‌ऱुम् पल सोगनिमित्तङ्गळैयुम् सिन्दित्तु मऩदै मऴुङ्गच् चॆय्यामै। ७। अनुत्तर्षमावदु- सन्दोषनिमित् तङ्गळुण्डाऩालुम् तलैगाल् तॆरियामल् पॊङ्गादिरुक्कै। आग इप्पडिप्पट्ट कुणङ्गट्कु विवेगादि सप्तगमॆऩ्ऱु व्यबदेसम्। ऎम्बॆरुमाऩैच् चिन्दिप्पदऱ्‌कुक् कारणमाऩ मऩत्तॆळिवुक्कु इवै इऩ्ऱियमैयादऩवादलाल् इवै निष्पन्नमागुम्बडि ऎम्बॆरुमाऩ् अरुळ् सॆय्बवऩॆऩ्गिऱदु। आऱुम्- ज्ञानम्, पलम्, ऐच्वर्यम्, वीर्यम्, सक्ति, तेजस् ऎऩ्गिऱ आऱु कुणङ्गट्कुम् निर्वाहगऩॆऩ्गै। ऎट्टुम् = सान्दोक्य उबनिषत्तिल् ऎट्टावदु प्रबाडगत्तिल् (५) *एष आत्मा॥॥सङ्गल्ब*  ऎऩ्ऱु ओदप्पट्ट ऎट्टु कुणङ्गळैयुडैयवऩ् ऎऩ्गै। अबहदबाप्मा= पाबसम्बन्दमऱ्‌ऱवऩ्; विजर:-किऴत्तऩमऱ्‌ऱवऩ्, नित्ययुवावायिरुप्पवऩ् ऎऩ्ऱवाऱु। विम्रुत्यु:- मरणमऱ्‌ऱवऩ्; विसोग:- स्वार्त्तमाऩ सोगमऱ्‌ऱवऩ्। (अडियार्गळुडैय सोगत्तैक् कण्डु अदु अडियाग सोगिक्कै कल्याणगुणवर्क्कत्तिले पडिक्कप् पट्टिरुप्पदाल्, इङ्गु  विसोग:- ऎऩ्ऱदु- स्वार्त्तमाऩ सोगमऱ्‌ऱवऩ् ऎऩ्ऱबडियाम्।) विजिगत्स:- पसियऱ्‌ऱवऩ्; अबिबास:- ताहमऱ्‌ऱवऩ्; सत्यगाम: आच्रिदर्क्कु अनुबाव्यमाऩ कुणविबूदिगळैयुडैयवऩ्। सत्यसङ्गल्ब:- ऒऩ्ऱिलुम् वीणागाद सङ्गल्बत्तैयुडैयवऩ्। “ऎट्टुमाय्” ऎऩ्गिऱ सामानादिगरण्यम्- इन्द अबहदबाप्मत्वादिगुणाष्टगत्तैत् * तम्मैये नाळुम् वणङ्गित् तॊऴुमडियार्क्कु विळैक्कवल्लवऩ् ऎऩ्बदु पऱ्‌ऱियुमाम्। *तम्मैयेयॊक्क अरुळ्सॆय्युमवऩिऱे ऎम्बॆरुमाऩ्। *स्वेऩ रूबेण अबिनिष्पत्यदे*  ऎऩ्गिऱबडिये इदु प्राप्यान्दर्गदमिऱे  ऎऩ्ऱ वियाक्कियाऩ श्रीसूक्तियुङ् गाण्ग। वेऱुवेऱु ञाऩमागि = “वणङ्गुन्दुऱैगळ् पलबलवाक्कि, मदिविगऱ्‌पाल् पिणङ्गुञ्जमयम् पलबलवागि” ऎऩ्ऱबडि वेऱुवेऱु वगैयाऩ ज्ञान मार्क्कङ्गळैयुण्डाक्किऩवऩ् ऎऩ्गै। पाह्यर्गळ् कुत्रुष्टिगळ् ऎऩ्ऩप्पडुगिऱ- पुलैयर्गळिऩ् पुऱच्चमयङ्गट्कुम् ऎम्बॆरुमाऩेयिऱे प्रवर्त्तगऩ्। “कळ्ळ वेडत्तैक् कॊण्डुबोय्प् पुऱम्बुक्कवाऱुम्” ऎऩ्ऱु- ओरॊरु कारणार्त्तमाग “कळ्ळवेडत्तैक् कॊण्डुबोय्प् पुऱम्बुक्कवाऱुम्” ऎऩ्ऱु- ओरॊरु कारणार्त्तमाग पौत्तावदारमुम् ऎडुप्पवऩिऱे ऎम्बॆरुमाऩ्। मॆय्यिऩोडु पॊय्युमाय् = मॆय्यऩायुम् पॊय्यऩायुम्” ऎऩ्ऱबडि, “मॆय्यर्क्के मॆय्यऩागुम् विदियिलावॆऩ्ऩैप् पोलप्, पॊय्यर्क्के पॊय्यऩागुम् पुट्कॊडियुडैय कोमाऩ्” ऎऩ्ऱार्प्पोल - आस्तिगर्गट्कुत् तऩदु स्वरूबरूबगुणादिगळैक् काट्टिक् कॊडुप्पऩायुम्, नास्तिगर्गट्कु अवऱ्‌ऱैग काट्टित्तारादिरुप्पवऩायुम् उळ्ळवऩिऱे ऎम्बॆरुमाऩ्। मॆय्यऩ्बु पूण्ड मुमुक्षुक्कळुक्कु मॆय्याऩ परमबुरुषार्त्तत्तैक् कॊडुप्पवऩाय्, पॊय्याऩ प्रयोजनान्दरङ्गळै विरुम्बुगिऩ्ऱ क्षुत्रबुरुषर्गट्कु क्षुत्रबलऩ्गळैक् कॊडुत्तुविट्टुत् ताऩ् अगल निऱ्‌पवऩाय् इरुप्पवऩ् ऎऩ्ऱुम् कॊळ्ळत्तगुम्। ऊऱॊडोसैयाय ऐन्दुमाय- ‘स्पर्सम् सप्तम्’ ऎऩ्गिऱ इरण्डु विषयङ्गळैच् चॊऩ्ऩदु मऱ्‌ऱ रूबरसगन्दङ्ग ळुक्कुमुबलक्षणम्। इवै ऎम्बॆरुमाऩागैयावदु- “उण्णुञ्जोऱु परुगुनीर्त् तिऩ्ऩुम् वॆऱ्‌ऱियुमॆल्लाङ् गण्णऩ्” “सेलेय्गण्णियरुम् पॆरुञ्जॆल्वमुम् नऩ्मक्कळुम् मेलात्ताय् तन्दैयुम् अवरेयिऩियावार्” ऎऩ्ऱबडि  विषयान्दरङ्गळिल् नसैयॊऴिन्दु तऩ्ऩैये सर्वविदबोक्यमुमाग पऱ्‌ऱलाम्बडियायिरुक्कै। *कण्डु केट्टुऱ्‌ऱुमोन्दुण्डुऴलुमैङ्गरुवि कण्डविऩ्बम् ऎम्बॆरुमाऩे यिऱे मॆय्प्पॊरुळ्गण्डार्क्कु। आयमायऩे!- ऎऩ्ऱविडत्तु, आयऩ् ऎऩ्ऱुम् पदम् पिरियुम्: आयऩागिय मायऩे! ऎऩ्ऱबडि। ताऩ् निऩ्ऱ निलैयिले निऩ्ऱु अडियार्गळै अनुक्रहिक्कैयऩ्ऱिये तिव्यमङ्गळ विक्रहत्तै संसारि सजादीयमाक्कि वन्दुबिऱन्दु उदविऩ आच्चरियम् इङ्गु विवक्षिदम्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+Becoming one six, another six, and another six; becoming one five, another five, and another five; becoming the exalted two, the three, the seven, the six, and the eight; becoming many different forms of knowledge, both true and false; becoming the five beginning with touch and sound - O cowherd, O wondrous Lord!
+
+**Commentary:**
+
+Among the three matters - reality (*tattva*), the means (*hita*), and the supreme goal (*puruṣārtha*) - the first pāsuram declared that it is difficult to know Bhagavān as the Reality. In the second, the Āḻvār says that it is difficult to know Him as the means. In the third he will reveal the difficulty of knowing Him as the supreme goal.
+
+**Word-by-word gloss.** "One six, six, six" means several distinct sets of six. "One five, five, five" similarly means several distinct sets of five. "The exalted two" means two eminent means; likewise the three, seven, six, and eight are further sets connected with the means. "Becoming different kinds of knowledge" means other forms of knowledge besides those already stated. "Together with truth" means as realities; "becoming falsehood" means also as what is non-real or non-literal. "Becoming the five that are touch and sound" means the group of five objects that includes touch and sound. "O cowherd! O wondrous one!" addresses the amazing Person who became the cowherd Kṛṣṇa. The implied continuation is, "Who can truly think of You?"
+
+The expression *or aintu* is to be divided as "one five." The *hitas* may be disciplines to be performed, forms of knowledge, and the scriptures that are their sources. Since this Āḻvār had penetrated all the śāstras, it is extremely difficult to determine with certainty every set he intended here. According to the knowledge of each interpreter, many different groups of six, five, and the other numbers can present themselves. We shall report the explanations given by the elders and first offer another explanation of our own. Because the verse admits many possible senses, the initial word-by-word gloss has deliberately been kept general.
+
+One first interpretation is as follows. The first six are the six duties assigned to brāhmaṇas: sacrificing for oneself (*yajana*), officiating for another (*yājana*), Vedic study (*adhyayana*), teaching the Veda (*adhyāpana*), giving gifts, and receiving gifts. The second six are the duties of kṣatriyas: sacrifice, Vedic study, giving, receiving revenue or tribute from subjects, governing the kingdom, and fighting righteous wars. The third six are those assigned to vaiśyas: sacrifice, Vedic study, giving, increasing wealth through trade and lending, agriculture, and tending cattle.
+
+The first five are the regular rites such as those enumerated in the Muṇḍaka Upaniṣad: *aupāsana*, *agnihotra*, the new- and full-moon sacrifices (*darśa-pūrṇamāsa*), the seasonal *cāturmāsya* rites, and *āgrayaṇa*. The second five are rites performed with one's food: *vaiśvadeva*, the sacrifice to the gods, the sacrifice to the ancestors, the sacrifice to beings, and the sacrifice to human guests. The third five are the five daily modes of worship: *abhigamana*, *upādāna*, *ijyā*, *svādhyāya*, and *yoga*.
+
+"The exalted two" are karma-yoga and jñāna-yoga, the principal preliminaries to bhakti-yoga. The three are the firm determinations of exclusive servitude (*ananya-śeṣatva*), exclusive reliance upon the Lord as means (*ananyopāyatva*), and exclusive acceptance of Him as the goal (*ananya-prayojanatva*). The seven are the seven disciplines beginning with *viveka* and *vimoka* that are taught at the beginning of the Śrībhāṣya's discussion: discrimination or purity of food and conduct, freedom from attachment, repeated practice, performance of prescribed works, cultivation of auspicious virtues, freedom from dejection, and freedom from excessive elation. The six are *prapatti* understood as six-limbed surrender, and the eight are bhakti understood through the eight limbs of yoga. The fact that prapatti is mentioned before bhakti may suggest that, like other auxiliaries, surrender too can function as an aid in relation to bhakti-yoga.
+
+"Different kinds of knowledge" may then mean the upāsanās that are auxiliaries of bhakti-yoga, other meditations performed for desired results, meditations involving a superimposed vision of Brahman (*brahma-dṛṣṭi*), and other true contemplations and *dṛṣṭi-vidyās*. "True and false" can refer to the fact that some meditations contemplate a thing exactly as it is and are therefore literally true, whereas in certain *dṛṣṭi-upāsanās* one thing is deliberately contemplated as another and the identification is therefore non-literal. Alternatively, "true and false" can mean the means taught by authoritative śāstra on the one hand and the alleged means invented by non-Vedic thinkers and distorted interpreters on the other.
+
+On "the five, touch together with sound": touch can be divided into five kinds - hot, cold, neither hot nor cold, soft, and hard. Likewise sound, represented by the Sāman, has five parts: *hiṅkāra*, *prastāva*, *udgītha*, *pratihāra*, and *nidhana*. Another possibility is that the sounds that are the basis of all knowledge are called five because, in our system, sound is admitted not only in ether but also in the four tangible elements earth, water, fire, and air. Since there are thus five material causes in which sound occurs, the phrase "the five consisting of touch and sound" can be understood as indicating fivefold sound as well.
+
+"O cowherd, O wondrous one!" The Lord is the ruler of all and the marvelous Being who brings everything about exactly as He wills, yet He assumed the human class and became a cowherd. That appearance is, as it were, "false" in the sense of not revealing His full divine status. Thus the juxtaposition "cowherd and wondrous one" can illustrate how some scripturally prescribed modes are literally true while other scriptural contemplations employ non-literal identification.
+
+There is another broad interpretation. The words "becoming different knowledges, true and false" may indicate the many systems of doctrine, some true and some false, spoken of in the Mahābhārata: "Know these knowledges, O royal sage, to be the various doctrines." On that understanding, the elders have distributed the numbered groups among the sources by which these systems are known.
+
+The first six are the six Vedic philosophical systems: Sāṅkhya, Yoga, Nyāya, Vaiśeṣika, the Jaiminīya or Pūrva-Mīmāṃsā system, and the Vyāsa or Vedānta system. The second six are the non-Vedic systems: Cārvāka, Jaina, and the four Buddhist schools - Sautrāntika, Vaibhāṣika, Yogācāra, and Mādhyamika. The third six are the Vedāṅgas: phonetics (*śikṣā*), grammar, meter, etymology, astronomy/astrology, and ritual procedure (*kalpa*).
+
+The first five are the four Vedas together with the Ekāyana branch. The second five are Dharmaśāstra Smṛtis, Gṛhya-sūtras dealing with conduct, Itihāsa, Purāṇa, and Pāñcarātra. The third five are *vārttā* or practical economics, statecraft and punishment (*daṇḍanīti*), Āyurveda, Dhanurveda, and Gandharvaveda.
+
+The second line can then indicate various divisions of Śruti. "The exalted two" are mantra and brāhmaṇa. The three are the Ṛg, Yajus, and Sāman mantras. The seven are injunction (*vidhi*), explanatory praise or narrative (*arthavāda*), mantra, naming statement (*nāmadheya*), prohibition, Āraṇyaka, and Upaniṣad. If the Upaniṣad is included within the Āraṇyaka, or prohibition under injunction, or *nāmadheya* is not separately counted, these become six. They become eight if *arthavāda* in the sevenfold division is split into blame and praise corresponding to prohibition and injunction, or if it is divided into independent *arthavāda* and *vākya-śeṣa*.
+
+In this interpretation "touch together with sound" can refer jointly to the realities mentioned in the preceding pāsuram and the words used in the present pāsuram as names of those realities. "Touch" is then an indicative term for the category of realities. Five such realities may be counted as *prakṛti*, the eternal transcendent realm (*nitya-vibhūti*), time, the sentient self, and attributive consciousness (*dharma-bhūta-jñāna*).
+
+A further interpretation is possible from the many kinds of evidence discussed in Pūrva-Mīmāṃsā. The first six are the six proofs of distinct ritual acts taught in the second chapter: difference of wording (*śabdāntara*), repetition (*abhyāsa*), number (*saṅkhyā*), technical designation (*saṃjñā*), qualifying attribute (*guṇa*), and difference of context (*prakaraṇāntara*). The second six are the six instruments of application taught in the third chapter: direct statement (*śruti*), indicatory mark (*liṅga*), sentence unity (*vākya*), context (*prakaraṇa*), position (*sthāna*), and title or etymological designation (*samākhyā*). The third six are the ordering principles taught in the fifth chapter: direct text, purpose or meaning, recitation, position, principal status, and procedure or commencement.
+
+One set of five can be the modes discussed in the later six chapters: transference based on name, transference based on an explicit statement, inferential transference, adaptation (*ūha*), and cancellation (*bādha*). Another five are the five organs of knowledge. A further five are mind, intellect, ego, *citta*, and the self-luminous entity. The exalted two are perception and inference. The three are perception, inference, and verbal testimony. Seven pramāṇas may be counted as perception, inference, comparison, verbal testimony, presumption, inclusion or possibility (*sambhava*), and non-cognition or absence (*abhāva*). When *sambhava* is not separately counted, the Mīmāṃsakas accept six; when traditional report (*aitihya*) is added to the seven, the count becomes eight.
+
+Yet another arrangement is possible. The three sixes together are the eighteen Purāṇas. One five consists of the Mahābhārata, Rāmāyaṇa, Mīmāṃsā, Dharmaśāstra, and Vaikhānasa. Another five are astrology, legal procedure, expiation, medicine, and yoga. These are among the disciplines that, as the saying has it, immediately cause harm to people if one teaches them without mastering them properly: "astrology, legal procedure, expiation, and medicine..." A third five consists of the Vedāṅgas other than astrology. The exalted two are the Veda and Ekāyana. The three are the sciences of dance, song, and instrumental music. The seven are Sāṅkhya, Vaiśeṣika, Jaina, and the four Buddhist schools. The six are the Vedic divisions Ṛg, Yajus, Sāman, Brāhmaṇa, Āraṇyaka, and Upaniṣad. The eight are the four Paśupati-related systems - Kāpālika, Kālāmukha, Śaiva, and Pāśupata - together with the four Pāñcarātra classifications called Āgama-siddhānta, Mantra-siddhānta, Tantra-siddhānta, and Tantrāntara-siddhānta. Since authoritative Vedāntins do not accept as valid all the texts and divisions that can be counted in this way, the Āḻvār appropriately says "becoming different knowledges, true and false."
+
+We shall also record the explanation given by earlier commentators. Their first six are the duties beginning with Vedic study and sacrifice already mentioned above. Their second six are the six seasons beginning with spring, fit for the performance of rites. Their third six are the six sacrifices beginning with Āgneya that make up the Darśa-Pūrṇamāsa complex. Their first five are the five great sacrifices; the second five, the five oblations to the vital breaths; the third five, the five Vedic fires - Gārhapatya, Āhavanīya, Dakṣiṇāgni, Sabhya, and Āvasathya. The two are knowledge and detachment. The three are lordly prosperity, isolated self-realization, and mokṣa; alternatively, *parabhakti*, *parajñāna*, and *paramabhakti*. The seven are the disciplines beginning with *viveka* and *vimoka* already described. The six are the Lord's six qualities of knowledge, power, strength, sovereignty, heroic energy, and splendor. The eight are the eight qualities associated with the supreme Self - freedom from sin, old age, death, sorrow, hunger, and thirst, together with true desire and true resolve.
+
+On this elder interpretation, "different knowledge" can mean Smṛtis of outsiders and distorted schools. "True together with false" can mean that the Lord is true and present to those who take refuge in Him, but seems absent or "false" to others because He remains remote from them. "The five, touch together with sound" means touch and sound together with the other three objects - form, taste, and smell - making five in all.
+
+It is true that in this older explanation some item falling under one count appears again under another more often than in our own explanation, and that in some places one must take a stated division as merely indicative and supply additional members not explicitly named. Even so, the interpretation is possible. We, however, have taken the pāsurams in sequence as concerning *tattva*, *hita*, and *puruṣārtha* and therefore explained this verse differently so as to fit that progression. This very plurality of possible interpretations also reveals the greatness of the verse. Other meanings too may be investigated.
+
+If every subject alluded to here were explained in full, the treatment would become as extensive as the Mahābhārata itself; therefore we have stated matters only briefly. Those who desire complete detail should learn these subjects from teachers who have studied the śāstras. Greater elaboration can come elsewhere.
+</details>
 </details>
 
 ### ००३ ऐन्दुम् ऐन्दुम् ऐन्दुम् आगि अल्लवऱ्‌ऱु उळायुमाय्
@@ -848,6 +991,56 @@ and the four organs of knowledge,
 mind, ego, knowledge, and ignorance.  
 You who stay in the sky are all these and more.  
 O Māyan, who can see you?  
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**ऐन्दुम्** = आगासादि पूदङ्गळ् ऐन्दुम्  
+**ऐन्दुम्** = ज्ञानेन्दिरियङ्गळ् ऐन्दुम्  
+**ऐन्दुम्** = करुमेन्दिरियङ्गळ् ऐन्दुम्  
+**ऐन्दुम्** = तन्मात्रैगळ् ऐन्दुम्  
+**मूऩ्ऱुम्** = प्रक्रुदि, महान्, अहङ्गारम् ऎऩ्ऱ मूऩ्ऱुम्  
+**ऒऩ्ऱुम्** = मनस्सागिय ऒऩ्ऱुम्  
+**आगि** = (आग इप्पडिप्पट्ट इरुबत्तिऩालु तत्तुवङ्गट्कु) निर्वाहगऩाय्  
+**अल्ल वऱ्‌ऱुळायुम् आय् निऩ्ऱ** = कीऴ्च्चॊल्लप्पट्ट असित्तुप् पोलऩ्ऱिये सेदनरायुळ्ळवर्गट्कुम् अन्दर्यामियाय् ऎऴुन्दरुळियिरुक्किऱ  
+**आदिदेवऩे!** = मुऴु मुदऱ्‌कडवुळे!  
+**अन्दरत्तु अणैन्दु! निऩ्ऱु** = परमबदत्तिले पॊरुन्दि निऩ्ऱु  
+**ऐन्दुम् ऐन्दुम् ऐन्दुम् आगि** = अप्राक्रुद पञ्जसक्तिगळुक्कुम् ज्ञानेन्दिरियङ्गळैन्दुक्कुम्, करुमेन्दिरियङ्गळैन्दुक्कुम् निर्वाहगऩाय्  
+**ऐन्दुम् ऐन्दुम् आय निऩ्ऩै** = सप्तादिबोक्यङ्गळैन्दुमाय्, पोगस्तागम्, पोगोबगरणम्, वैगुन्दत्तमरर् मुऩिवर् मुक्तर् ऎऩ्ऱ ऐन्दु वगुप्पुगट्कु नियामगऩुमा यॆऴुन्दरुळियिरुक्किऱ उऩ्ऩै।  
+**यावर् काण वल्लर्** = यार् अऱियवल्लर्? (यारुमऱियगिल्लार्।)
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+लीलाविबूदि विसिष्टऩायुम् नित्यविबूदिवि सिष्टऩायुम् नी ऎऴुन्दरुळियिरुक्कुमिरुप्पै निर्हेदुगक्रुबैयाले ऎऩक्कु नी काट्टियरुळ नाऩ् ऎळिदिऱ्‌ कण्डाप्पोल् स्वसामर्त्तियत्ताऱ्‌ काणक्कूडियवर्गळ् यारुमिल्लै यॆऩ्गिऱार्। मुऩ्ऩिरण्डडिगळाल् लीलाविबूदियोगमुम्, पिऩ्ऩिरण्डडिगळाल् नित्यविबूदियोगमुम् अरुळिच्चॆय्यप्पडुगिऩ्ऱऩ। मुदलडियिल्, ऐन्दुम्- प्रुदिवि। अप्पु, तेजस्, वायु, आगासम् (निलम् नीर् ती काल्विसुम्बु) ऎऩ्ऱ पञ्जबूदङ्गळ्। ऐन्दुम् = त्वक्कु, सक्षûस्, च्रोत्रम्, जिह्वा, क्राणम् (सॆव् वाय् कण् मूक्कु उडल्) ऎऩ्ऱ पञ्जज्ञानेन्दिरियङ्गळ्। ऐन्दुम्- वाक्कु’ पाणि, परदम्, पायु, उबस्तम् (वाय्,कै, काल्, कुदम्,कुऱि)ऎऩ्ऱ पञ्जगर्मेन्दिरियङ्गळ्। इरण्डामडियिल्, ऐन्दुम् = सप्तदन्मात्रै, स्पर्सदन्मात्रै,रूबदन्दमादरै, रसदन्मात्रै, कन्ददन्मात्रै ऎऩ्ऩुम् पञ्जदन्मात्रैगळ्। मूऩ्ऱुम् = अलिबक्तदमस्ळॆऩ्ऱुम् अक्षरमॆऩ्ऱुम् सिल अवस्तैगळै युडैन्दायिरुक्किऱ प्रक्रुदि (१), अन्दप्रक्रुदियिल् निऩ्ऱुम् कुणवैषम्यमडियागप् पिऱक्किऱ विगारङ्गळुळ् मुदलदाऩ महाक् (२), अन्द महत्तत्वत्तिल् निऩ्ऱुम् पिऱक्किऱ अहङ्गारम् (३), आग मूऩ्ऱु, ऒऩ्ऱु- मनस्सु। आग इरुबत्तिऩालु तत्तुवङ्गळ् सॊल्लप्पट्टऩ। (मुदलडियिल् पदिऩैन्दु; इरण्डामडियिल् ऒऩ्बदु, आग-२४।) आगिनिऩ्ऱ ऎऩ्ऱ सामानादिगरण्यम्- इत् तत्तुवङ्गळुक्कुम् ऎम्बॆरुमाऩुक्कुमुळ्ळ सम्बन्दङ्गळॆल्लावऱ्‌ऱैयुम् उळप्पडुत्तियदाम्। अल्लवऱ्‌ऱुळायुमाय्- इप्पडि इरुबत्तिऩालाग वगुक्कप्पट्ट प्रक्रुदियिले संस्रुष्टराऩ जीवात्माक्कळुक्कु अन्दर्यामियाय् ऎऩ्ऱबडि, अल्लावै ऎऩ्ऱाल् जीवात्माक्कळै ऎङ्ङऩे कुऱिक्कुम्बडियॆऩ्ऩिल्; अल्लवै ऎऩ्बदऱ्‌कु ‘अप्पडियागादवै’ ऎऩ्ऱु पॊरुळ्। प्रगरणानुगुणमाग ‘असित्तागादवै’ ऎऩ्ऱु पॊरुळाय् असेक्नव्याव्रुत्तराऩ सेदनर्गळैक् कुऱिक्किऱबडि। इऩि पिऩ्ऩडिगळिल्, तिव्यमङ्गळ विक्रहत्तैयुम् नित्यविबूदि योगत्तैयुम् तमक्कुक् काट्टित्तन्दरुळिऩबडियै अरुळिच्चॆय्गिऱा। (१) ऐन्दुम् = *पञ्ज सक्तिम्॥॥परमात्मन:*  पञ्जसक्तिगळावऩ - “परमेष्टी पुमाऩ् विच्वोनि व्रुत्तस्सर्व एवस*  ऎऩ्ऱु सॊल्लप्पडुगिऱवैयाय् नित्यविबूदियिलुळ्ळवैयाऩ पञ्जबूदङ्गळ्। वासुदेवऩुडैय तिव्यमङ्गळविक्रहम् पञ्ज सत्तिमयमॆऩ्ऱु वेदान्द नूऱ्‌कॊळ्गै। ऐन्दुम्, ऐन्दुम्, ऐन्दुम् - अप्राक्रुदङ्गळाऩ ज्ञानेन्दिरियङ्गऩैन्दुम्, करुमेन्दिरियङ्गळैन्दुम्, सप्तादि पोक्यङ्गळैन्दुम्। ऐन्दुम् = पोगस्तानङ्गळॆऩ्ऱ वगुप्पु (१), पोगोबरणङ्गळॆऩ्ऱ वगुप्पु (२), “वैगुन्दत्तमररुम् मुऩिवरुम्” ऎऩ्ऱ इरण्डु वगुप्पुगळ् (४), मुक्तर् ऎऩ्ऱ वगुप्पु (५०)- अग ऐन्दु कोडिगळ्। अन्दरम् = आगासम्; परमागासमॆऩप्पडुगिऱ परमबदम्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+Becoming five, five, and five, and dwelling also in all that is other than these; becoming five, three, and one - O Primal Deity who thus abides! Becoming five, five, and five, drawing near and standing in the transcendent realm; becoming five and five - who is able to behold You?
+
+**Commentary:**
+
+The first pāsuram stated the Reality that is the cause of the universe. The second spoke of the means. The third now teaches the supreme human goal: rejoicing in the direct vision of the Lord together with both His realms of manifestation.
+
+**Word-by-word gloss.** The first "five" means the five great elements beginning with ether; the second, the five organs of knowledge; the third, the five organs of action. "Dwelling also in the others" means being present in all the remaining entities whose number is less or greater than five. The next five are the five subtle elements; the three are the qualities sattva, rajas, and tamas; the one is primordial *prakṛti*. "Standing" means abiding as one wholly opposed to every defect and full of auspicious qualities. "O Primal Deity" means the Supreme Being who, as the cause of the universe, enjoys the play of creation.
+
+The next five are the bound souls, liberated souls, eternally free souls, attributive consciousness (*dharma-bhūta-jñāna*), and time. The next five are the five non-material elements corresponding to earth and the rest in the transcendent realm; the next five are the five qualities there beginning with sound. "In the interior/upper realm" means in Paramapada; "having approached and stood" means eternally seated there in inseparable union with Periya Pirāṭṭiyār. The next five are the five Upaniṣadic powers, and the final five are the five divine modes - *para*, *vyūha*, *vibhava*, *hārda*, and *arcā*. "You" are the Lord of both vibhūtis; "who can behold You?" means: who, without taking hold of the true means among those spoken of earlier, can attain the capacity to see You?
+
+In the first pāsuram the words "who can think of You?" taught that He is one who must be known only through the scriptural tradition. The second explained at length that, because many systems of knowledge have arisen in the world, acquiring that correct knowledge is difficult. Now the Āḻvār teaches that unless one, through extraordinary good fortune, becomes the recipient of the Supreme Reality's supreme compassion and learns through the authentic tradition, one cannot obtain the great attainment of seeing Him. Therefore he says here, "who can behold You?"
+
+"Dwelling also in the others" includes all transformations of *prakṛti* that cannot neatly be grouped in fives: *mahat*, *ahaṅkāra*, mind, the ten vital airs, and the many physical products. The identity expressed by "becoming" is not a literal transformation of Brahman into inert matter. It is identity in the relation of controller and controlled (*niyantṛ-niyāmya-bhāva*). To make clear that Brahman does not Himself transform into insentient entities, the Āḻvār says "the Primal Deity who stands." "Standing" means remaining distinct from those entities and untouched by any defect arising from association with them. It can also be explained as standing in the causal condition qualified by subtle sentient and insentient realities.
+
+On *allavaṟṟuḷ āyum āy*: Periyavāccāṉ Piḷḷai divides the phrase as "within those other things," so *āyum āy* appears to carry the sense "being their indwelling controller." *Āy* can be taken as "mother" or as an entity that examines; alternatively the words can simply mean "being one who exists in the other entities." Tamil *uḷāy* is the second-person form corresponding to "you are," just as *uḷāṉ/uḷaṉ* means "he exists." Thus the sense is simply "becoming one who is present in them."
+
+The five Upaniṣadic powers are those referred to in the formula beginning *parameṣṭhī pumān viśvo nivṛttiḥ sarva eva hi...* The Lord's divine auspicious body is described as constituted of these five powers.
+
+The elders also give an alternative syntactic arrangement of the verse: "becoming five, five, five; becoming five, five, three, and one; dwelling also in the others..." On their interpretation the first four groups of five are taken as previously indicated; the three are *prakṛti*, *mahān*, and *ahaṅkāra*; the one is mind. "Dwelling in the others" then means that He is also the indwelling controller of sentient beings, who differ from the insentient entities named before and after. The later three groups of five are the five non-material elements, the five powers, the five organs of knowledge, and the five organs of action; another five are the five objects beginning with sound; and the final five are the place of enjoyment, the instruments of enjoyment, the divine attendants in Vaikuṇṭha, the contemplative sages there, and the liberated souls. Among the eternal residents of Paramapada, those especially devoted to service are called *amaras*, while those whose state is characterized chiefly by enjoyment and contemplation are called *munis*. As before, *antaram*, literally the upper or intervening expanse, is understood as Paramapada.
 </details>
 </details>
 ### ००४ मून्ऱुमुप्पदाऱिनोडु ऒरैन्दुमैन्दु
@@ -1027,6 +1220,66 @@ Bhagavat Geetha.(10-33)
 
 "Of the letters I am the letter 'a' ''.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**मूऩ्ऱु मुप्पदु** = मुप्पत्तु मूऩ्ऱु हल्लॆऴुत्तुगट्कुम्  
+**आऱिऩॊरु ऒरु ऐन्दुम् ऐन्दुम्** = पदिऩाऱु अच्चॆऴुत्तुगट्कुम्  
+**ऐन्दु** = ळगारादि पञ्जाक्षरङ्गट्कुम्  
+**आय्** = निर्वाहगऩाय्  
+**मूऩ्ऱु मूर्त्ति आगि** = रुक्कु, यजुस्, सरमम् ऩऎ“किऱ वेदत्रय स्वरूबियाय्  
+**मूऩ्ऱु मूऩ्ऱु मूऩ्ऱु मूऩ्ऱुम् आय्** = त्वादसाक्षरी प्रदि पात्यऩाय्  
+**मूऩ्ऱु तोऩ्ऱु सोदि आय्** = मूऩ्ऱु ट्अषरमागिय प्रणवत्तिले विळङ्गुम् ज्योदिरिमयऩाय्  
+**तुळक्कम् इल् विळक्कम् आय्** = ऎऩ्ऱु मऴिवऱ्‌ऱ विळक्कागिय अगारत्तुक्कु वाच्यऩाय्  
+**ऎम् ईसऩे** = ऎमक्कु निरुबादिग सेषियायिरुप्पवऩे!  
+**ऎऩ्ऱु** = (ऎऩ् कारियङ्गळैयॆल्लाम् नीये उऩ् तलैच्चुमैयाग) एऱिट्टुक्कॊण्डु  
+**ऎऩ् आवियुळ्** = ऎऩ्ऩुडैय ह्रुदयत्तिऩुळ्ळे  
+**पुगुन्ददु** = पुगुन्दिरुप्पदु  
+**ऎऩ् कॊल्?** = ऎऩ्ऩ नीर्मै!
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+वेदङ्गळैयुम् मन्द्र रहस्यङ्गळैयुम् तेवरीर् उण्डाक्कि वैत्तिरुक्कच् चॆय्देयुम् अडियेऩ् अव्वऴियाले अऱिन्दु उबासियादे यिरुक्क तेवरीरे अडियेऩुयैड ह्रुदयत्तिऩुळ्ळे पुगुन्दॆऴुन्दरुळियिरुक्किऱविदु ऎऩ्ऩ नीर्मै! ऎऩ्ऱु ईडुबट्टुप् पेसुम् पासुरम्, इदु। मूऩ्ऱु मूर्त्तियागि = रुक्कु, सामम्, यजुस् ऎऩ्ऱु मूऩ्ऱु उरुक्कॊण्ड वेदङ्गळुक्कु प्रदिबात्यऩ् (अल्लदु) प्रवर्त्तगऩ् ऎऩ्ऱबडि, मूऩ्ऱु मूऩ्ऱु मूऩ्ऱु मूऩ्ऱुमाय् = नालुमूऩ्ऱुगळ् कूडियप् पऩ्ऩिरण्डाय्, “ओम् नमो पगवदे वासुदेवाय’ ऎऩ्गिऱ तव्यादसाक्षरियाले प्रदिबात्यऩ् ऎऩ्ऱदागिऱदु। तोऩ्ऱु सोदि मूऩ्ऱुमाय् = ‘मूऩ्ऱु तोऩ्ऱु सोदियाय्’ ऎऩ्ऱु मॊऴिमाऱ्‌ऱि इयैक्कवेणुम्। मूऩ्ऱिले तोऩ्ऱुगिऱ सोदियाय् ऎऩ्ऱबडि। मूऩ्ऱु ऎऩ्गिऱदु- मूऩ्ऱु तिरुवक्षरमाऩ प्रणवत्तै। इदु सम्हिदागारत्ताले एगाक्षरमायिरुन्दालुम् उट्पिरिविले अ, उ, म् ऎऩ मूऩ्ऱु तिरुवक्षरमाय् मूऩ्ऱु अर्त्तङ्गळैप् पिरदिबादिक्कवऱ्‌ऱायिरुक्कुमिऱे। इप्पडिप्पट्ट ओङ्गारत्तिले तिगऴ्गिऩ्ऱ ज्योदिर्मयऩ् ऎम्बॆरुमाऩिऱे। “ओङ्गारो पगवान् विष्णु।” ऎऩ्ऱदुम् काण्ग। तुळक्कमिल् विळक्कमाय् = अन्द प्रणवत्तिले प्रदमाक्षरमाऩ अगारत्तैत् “तुळक्कमिल्विळक्” कॆळ्गिऱदु। सगल वेदङ्गट्कुक् कारणमाऩ प्रणवत्तुक्कुङ् गारणमाय्, तऩक्कॊरु कारणमऱ्‌ऱिऱे अगारमिरुप्पदु। आगैयाय् तुळक्कमऱ्‌ऱ विळक्कुप् पोऩ्ऱदाय्त्तु। आग इव्वऴियाले नाऩ् अऱिन्दु उबासिप्पदऱ्‌कु नी विषयमाग वेण्डियिरुक्क, अङ्ङऩागादे नीये ऎऩदु अज्ञाग असक्तिगळैक् कण्डऱिन्दु इप्पडिप्पट्ट उऩ् स्वरूबत्तै ऎऩक्कु साक्षात्करिप्पित्तु ऎऩ्ऩै इडैविडादु अडिमैगॊण्डऩैये! ऎऩ्गिऱ उरुक्कम् ईऱ्‌ऱडियिल् तोऱ्‌ऱुम्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+O our Lord! Becoming the three together with the thirty and six, and becoming five, five, and five; becoming the three embodied forms, and four groups of three; becoming the three radiant manifestations that shine forth, and the unwavering Lamp - having taken all these forms, why have You entered into my very life? What a wonder!
+
+**Commentary:**
+
+The Āḻvār now divides and describes the Lord's forms in many ways.
+
+**Word-by-word gloss.** "O our Lord!" - O Master of us all. "Three with thirty and six" means thirty-nine varieties of *vibhava* manifestation. "Five, five, five" means three principal groups of five among those manifestations. "Becoming three forms" means assuming forms in the Milk Ocean, the solar orb, and Śrī Viṣṇu-loka. "Three, three, three, three" means the twelve secondary *vyūha* forms beginning with Keśava. "The three radiant manifestations" are the luminous forms Saṅkarṣaṇa, Pradyumna, and Aniruddha, from which those others proceed. "The unwavering Lamp" is the imperishable *para* form. "Taking upon Yourself" means accepting all these forms. "Entering my life" means entering and shining in my heart as the *hārda* form. "Why?" can mean "for what reason?" or simply "what an astonishing wonder!"
+
+In the *Tattva-trayādhikāra* of the *Śrīmad Rahasya-traya-sāra*, it is stated that the *vibhavas* are "some thirty and more forms beginning with Padmanābha." That sacred statement appears to have this pāsuram in view. Commentaries such as the *Sārāsvādinī*, relying on Pāñcarātra passages from the Sātvata and other Saṃhitās, explain which forms these are. They also note that different Saṃhitās speak of six, eight, or nine beyond the thirty, and therefore Deśika used the general expression "thirty and some." From this a count of thirty-nine *vibhavas* can be established, and we have accordingly used that count here.
+
+The same work further says, to show the special prominence of Matsya, Kūrma, and similar descents, that "among these, the incarnations beginning with Matsya and Kūrma are specially mentioned because of particular purposes." Following this, we explain the three fives in the verse. The first five are the forms named in the first half of the traditional list: Matsya, Kūrma, Varāha, Narasiṃha, and Vāmana. The next five are the forms that, unlike those, appeared by taking human parents: the three Rāmas - Paraśurāma, Rāma, and Balarāma - together with Kṛṣṇa and Kalki/Janārdana as indicated by the traditional enumeration. The third five are forms especially manifested for the promotion and preservation of sacred knowledge: Haṃsa, Hayagrīva, Nara, Nārāyaṇa, and Dattātreya. The greatness of Dattātreya is praised by the statement that when the Vedic dharma had been destroyed by the heterodox followers of Kaṇāda and the Śākya, Viṣṇu, previously appearing as the bearer of the triple staff, protected the threefold Veda.
+
+"Becoming three forms" may alternatively mean that the Lord becomes the threefold divine manifestation by entering Brahmā and Rudra as their inner Self. The Keśava and other forms are grouped as four sets of three because the four principal *vyūhas* - Vāsudeva, Saṅkarṣaṇa, Pradyumna, and Aniruddha - each have three derivative forms connected with their respective functions.
+
+On "becoming three": although the primary *vyūhas* are four, Deśika explains that Pāñcarātra sometimes speaks of a threefold *vyūha*, not separately counting Vāsudeva, because there is no difference in the plenitude of qualities between this Vāsudeva and Para-Vāsudeva. Hence the Āḻvār can say "three" rather than "four." In this way the verse teaches the *para*, *vyūha*, *vibhava*, and *hārda* modes. Since the *para*, *vyūha*, and *vibhava* forms also become manifest as *arcā*, the *arcā* mode too is implicitly included. If desired, either the phrase "three forms" or the "three" in the third line can also be taken as the three renowned arcā forms at Kōyil (Śrīraṅgam), Tirumalai (Tiruvēṅkaṭam), and Perumāḷ Kōyil (Kāñcī). Since the Āḻvār directly addresses the visible arcā Lord as "our Lord," just as later he says "O Lord of Araṅgam," one may also say that *arcā* is explicitly intended.
+
+The word "taking upon Yourself" explains why He assumes all these forms. You dwell within sentient beings and govern everything merely by resolve; yet, in order to fulfill the desires of devotees, You consent to manifest in manifold forms. The scriptural sentiment is: "You have no material form, no fixed shape, no material weapons or abode; nevertheless, for the sake of Your devotees You reveal Yourself in such forms."
+
+"Within my life": if Your forms existed only outside me, I could not see them at all times. Some are in higher worlds. Some appeared in former ages and have disappeared. Arcā forms too can generally be served only by going to the places where they are established, and many kinds of obstacles can intervene. Therefore, wishing always to remain with me and show Yourself whenever I desire, You also shine within me as the indwelling *hārda* form. Your parental tenderness (*vātsalya*) and loving infatuation with Your devotee cannot be adequately described. Since "within my life" explicitly speaks of the *hārda* manifestation, the rest of the verse may be understood as elaborating the external forms mentioned at the end of the preceding pāsuram; the terms "form" and "radiance" fit this interpretation especially well.
+
+We shall also record the explanation of the elders. Since in the second, *hita*-oriented pāsuram we interpreted the numbers as many branches of knowledge, it is fitting here to take the letters that underlie those disciplines. "Three and thirty" then means the thirty-three consonants. One must supply an understood conjunction here. "With six, one five, and five" gives sixteen vowels. The next five are the special letters beginning with ḷa. "Three forms" are the three Vedas, Ṛg, Yajus, and Sāman. "Three, three, three, three" is the twelve-syllabled Vāsudeva mantra. If it is asked why the Āḻvār speaks of the Dvādaśākṣara rather than the Aṣṭākṣara, the answer is that he wishes to teach that this mantra too possesses greatness; elsewhere he speaks of it again. One cannot therefore arbitrarily make every number in the verse denote a mantra, for no such interpretations are traditionally well established.
+
+"The threefold appearing radiance" is the radiance manifest in the three syllabic constituents of the Praṇava. The syntax can be rearranged to yield this sense. Although the simple word "three" might have sufficed, the expression emphasizes the special glory of the Praṇava. "The unwavering Lamp" then refers to the letter *a*. On this reading, the concluding sense is: You who are of such a nature have taken my affairs upon Yourself as Your own responsibility and entered my life - what an astonishing condescension!
+
+The thirty-three consonants are the twenty-five mute consonants in the five classes beginning with *ka*, *ca*, *ṭa*, *ta*, and *pa*; the four *ya, ra, la, va*; and the four sibilant/aspirate letters *śa, ṣa, sa, ha*. If one asks why the latter eight are distributed in an unusual manner in some counts, it may be because *śa, ṣa,* and *sa* are regarded as approximately one class. The sixteen vowels are those from *a* through *aṃ* and *aḥ*, counting the additional vocalic forms according to the traditional alphabetic scheme.
+
+The five special letters are counted in the traditional grammatical discussions as ḷa and certain compounded or special sounds such as *kṣa*, jihvāmūlīya, upadhmānīya, and *jña*. Though *kṣa* is formed from *k* and *ṣ*, it is separately counted because compounded vowels such as *e* are likewise formed from simpler vowels but are counted distinctly, and because in recitation it exhibits special behavior after visarga. The special signs before *ka* and *pa* are termed *jihvāmūlīya* and *upadhmānīya* in phonetic texts. Some elementary alphabets replace these with conjunct representations; proverbial joking questions about variant forms arise from such traditions. *Jña* too is historically a conjunct but is counted separately because its pronunciation is distinctive. Similar pronunciation changes occur in conjuncts such as *hma* and *hya*; why those are not likewise counted requires investigation, and the scheme should not be taken as universally obligatory.
+
+If it is asked why the twelve-syllabled mantra is not stated according to its ordinary word divisions but as four groups of three, one may say that the Āḻvār intentionally veils the mantra. All contextually suitable interpretations should be carefully considered.
+</details>
 </details>
 
 ### ००५ निन्ऱयङ्गुमॊन्ऱला उरुक्कडोऱमावियाय्
@@ -1179,6 +1432,81 @@ www.azhwar.org यो प्3रह्माणम् वित3ता4ति �
 
 Being the material cause (36) of Brahma, the navel of the Lord can not be described or non-material, at the same time the way Brahma arose from the navel of the Lord as opposed to from a mother's womb like all other beings, that navel can not be described as 5 or material. Thus this wondrous nature of the Lord is beyond all understanding of even the most intelligent beings.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**निऩ्ऱु** = स्तावरमायुम्  
+**इयङ्गुम्** = जङ्गममायुमिरुक्किऱ  
+**ऒऩ्ऱु अला रुक्कळ् तोऱुम्** = पलवगैयाऩ सरीरङ्गळ् तोऱुम्  
+**आवि आय्** = आत्मावाय्  
+**ऒऩ्ऱि** = पॊरुन्दि  
+**उळ् कलन्दु निऩ्ऱ** = परिसमाप्य वर्त्तियानिऩ्ऱ  
+**निऩ्ऩ** = उऩ्ऩुडैय  
+**तऩ्मै** = स्वबावम्  
+**इऩ्ऩदु ऎऩ्ऱु** = इत्तगैयदॆऩ्ऱु  
+**ऎऩ्ऱुम्** = ऎक्कालत्तिलुम्  
+**यार्क्कुम्** = ऎप्पडिप्पट्ट ञाऩिगट्कुम्  
+**ऎण् इऱन्द** = सिन्दिक्क मुडियादिरुक्किऱ  
+**आदियाय्** = आदिगारणबूदऩऩाऩ ऎऩम्बॆरुमाऩे! (नी)  
+**अऩ्ऱु** = मुऱ्‌कालत्तिले  
+**निऩ् उन्दिवाय्** = उऩदु तिरुनाबियिल्  
+**नाऩ् मुगऩ्** = सदुर्मुगप्रह्मावै  
+**पयन्द** = पडैत्त  
+**आदिदेवऩ् अल्लैये** = मुऴु मुदऱ्‌ कडवुळल्लैयोर्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+ऎम्बॆरुमाऩ् आऴ्वारै नोक्कि “आऴ्वीर्! नम्मै उळ्ळबडि अऱिविक्कवऱ्‌ऱाऩ वेदङ्गळुम् मन्द्र रहस्यङ्गळुम् पलबल उण्डायिरुक्क ‘यावर् काणवल्लरे’ ऎऩ्बाऩेऩ्?” ऎऩ्ऩ; अन्दर्यामित्वत्तालुम् जगदेग कारणत्वत्तालुम् सगलादारऩायिरुक्किऱ स्वबावत्तै स्तूलत्रुष्टियाले समुदायरुबे अऱियिल् अऱियलामत्तऩैयॊऴिय, तेवरीर् काट्ट नाऩ् अलगलगागक् कण्डाऱ्‌पोले ऒरुवर्क्कुङ् गाण मुडियादॆऩ्गिऱार्- इदिल् निऩ्ऱु ऎऩ्ऩु- निलैबेरादे निऱ्‌कुम् मलैमुदलिय स्तावर पदार्त्तङ्गळैच् चॊल्लुगिऱदु;  इयङ्गुम् ऎऩ्ऱु- असैयक्कूडिय पसुबक्ष्यादि जङ्गम पदार्त्तङ्गळैच् चॊल्लुगिऱदु; इयङ्गुम् ऎऩ्ऱु- असैयक्कूडिय पसुबक्ष्यादि जङ्गम पदार्त्ङ्गळैच् चॊल्लुगिऱदु। ऒऩ्ऱु अला = ऒऩ्ऱु अल्लाद ऎऩ्ऱाय्, पलबलवॆऩ्ऱबडि। निऩ् उन्दिवाय् इत्यादि। तेवरदि सगल पदार्त्तङ्गळुम् अऴिन्दु किडन्द अक्कालत्तिल् उऩ्ऩुडैय तिरुनाबिक्कमलत्तिले पिरमऩैप् पडैत्त जगदेग कारणऩल्लैयो नी उन्दिवाय् = वाय्- एऴऩुरुबु। नाऩ् मुगऩ् + पयन्द, नाऩ्मुगऱ्‌पयन्द।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+As the inner Self in every one of the many forms that stand and move, You are joined with them and remain mingled within. Who, at any time, can fully think out and say, "Such precisely is Your nature"? O incomprehensible Primal Cause! Are You not that First Deity who, in the beginning, produced four-faced Brahmā from the mouth of Your sacred navel?
+
+**Commentary:**
+
+An introductory dialogue may be imagined. The Lord asks: "Why are you so astonished, saying, 'Why has He entered my life?' Is it not four-faced Brahmā, the creator of the world, who creates the gods and others and causes Me to enter them? In the same fashion he has made Me enter your life. What have I done in this?" The Āḻvār replies: as taught in the adhikaraṇa concerning the assignment of names and forms, You are the principal agent of total creation, individual creation, and every other act of creation, and You are the creator even of that Brahmā. Therefore everything is in truth Your doing. Since Your nature cannot be exhaustively conceived by me or by anyone else, there is nothing surprising in my astonishment.
+
+Another introductory explanation is also given. If the Vedas and their secrets exist, one might ask, how could the Āḻvār have said "who can behold You?" The answer is: no one sees, as I have been enabled by Your grace to see, the nature of You who are the Inner Controller of all.
+
+**Word-by-word gloss.** "Standing" - when Your resolve is absent, nothing can act at all. "Moving" - only when You resolve does anything become active. "Not one" - not a single uniform kind but many diverse forms. "In every form" - in bodies extending from those of gods down to immobile plants. "Being the life and becoming one with them" - fitting Yourself to them as their inner Self. "Standing mingled within" - being inwardly associated also with the individual selves who are the selves of those bodies. "Your nature" - Your essential mode. "Such as this" - capable of being defined as exactly so. "At any time, to anyone" - at no time and for no person. "Beyond thought" - transcending the completion of conceptual determination. "O Primal One" - the cause even of individual or differentiated creation. "Then" - after creating the aggregate universe, performing the threefold combination of the elements, and reclining upon the waters as Nārāyaṇa. "From the mouth of Your navel" - from Your divine navel. "Producing four-faced Brahmā" - creating Brahmā. "Are You not the First Deity?" - You are the God of gods, the source of all.
+
+Even when Brahmā, using the Veda given by You, creates the gods and other beings, he does nothing independently. Because he resolves in accordance with the resolve of You who have entered within him, You are the true agent. Moreover, since You are the Self both of those bodily forms and of the individual selves who animate them, You alone everywhere are also the material cause of all. Brahmā has no such capacity at all. This is established by the words "as the life in every form, becoming one, standing mingled within."
+
+Some explain "standing and moving" simply as "the immobile and mobile beings." In that case one would grammatically expect forms equivalent to "what stands and what moves." One might instead take "standing" adverbially - "You, being present as an immobile thing" - and connect it with "being the life." But then the statement that He is the Self of that entity would not be as directly expressed. Therefore we have included both stationary and moving beings under the word "forms" and interpreted "standing and moving" in relation to their dependence upon His will. The expression may also mean "remaining manifest in accordance with the individual souls' experience of the fruits of karma," comparable to an expression such as "remaining and becoming weary." Since "standing and moving" itself shows that these things have no independent power, we have not adopted for "not one" an alternative sense such as "not constituting even one means for their own deliverance," but have followed the other explanation of the elders.
+
+"Being the life, becoming one, standing mingled within" can distinguish two modes taught in the statement "He Himself is body and life": the Lord's indwelling in bodies and His interior pervasion of the individual soul. Periyavāccāṉ Piḷḷai glosses the passage in terms equivalent to "pervading completely, entering, and remaining so mingled that it may be spoken of as one substance." There the notion of *samāpti* - complete presence - is taught with respect to every form.
+
+The word *samāpti* has more than one sense: "termination or limitation" and "complete attainment or complete pervasion." Complete pervasion means not merely being spread through a thing as ether is, but pervading it together with the power of governance. This can be seen in the explanation of the Gītā statement, "You completely pervade all; therefore You are all." It can also mean being related to every part of a thing rather than being connected to one part and absent from another. Again, the pervading entity may completely attain one thing without depending upon another thing in order to attain it; this too can be called a kind of completion. Another kind of "completion" is the absence of partiality on the side of the pervader: it is not that only one portion of the pervader relates to the object while another portion remains unrelated. There are also ordinary forms of limitation, such as existing at one time and not another, or being in one place and not another. Just as *samāpti* may describe the pervader's relation to every part of the pervaded object, it may also describe the pervader as present with its whole reality. The latter is connected with the spatial issue just mentioned.
+
+When we ask what kind of *samāpti* belongs to the Lord in each entity, it cannot be a limitation by which the all-pervading Supreme Being, present always and everywhere, terminates in one place and is absent elsewhere. Śrī Deśika therefore teaches that the Lord's complete presence must be of a different sort.
+
+The term *samāpya* in Periyavāccāṉ Piḷḷai's commentary is itself general, and thus can stand in the sense explained by Śrī Deśika. If one takes *samāpti* as "limitation," what sort of limitation is intended? If it means "He is only here and not elsewhere," can that apply to the all-pervading Lord? Can absence elsewhere be predicated of one who is present elsewhere too? Some reply, "What is impossible for the omnipotent Lord? Does He not possess the capacity to make the impossible possible (*aghaṭita-ghaṭanā-śakti*)?" But if that license were accepted without qualification, every mutually contradictory predicate could be attributed to Him. Our teachers could then, without any effort to explain the body-self relation, have casually affirmed both absolute identity and absolute difference between the individual soul and the Lord.
+
+The same issue arises with Periyavāccāṉ Piḷḷai's word "entering." If one insists on a literal, ordinary meaning, "to enter" means to perform a motion and arrive at a place with which one had previously no connection, and then remain specifically inside it. When a non-contradictory sense of the more general term *samāpya* is available, can one reject it and, amid noisy sectarian controversy, insist on a contradictory literal meaning? If one says the literal sense of "enter" must be abandoned because an all-pervading Lord cannot previously have been unrelated, cannot newly acquire motion, and cannot be confined only within, then why not similarly abandon the impossible sense of spatially limited *samāpti*? One cannot simply invoke omnipotence and *aghaṭita-ghaṭanā-śakti* for one expression but refuse the same reasoning for the other.
+
+Many scriptural passages do say "having entered within, He rules," "He who moves within the earth," and the like. If one took "He who moves within the self" literally, one would be forced to imagine the all-pervading Supreme Self physically walking about inside the atomic individual self. Rāmānuja did not take such a crude sense there. The same reason he gave there must be applied here. Thus both "entering" and *samāpti* require contextually appropriate non-material meanings.
+
+One may object that Rāmānuja and others, in works such as the *Vedāntasāra*, use as an illustration the view of those who accept universals such as cowness. They seem to say: if you consider the claim that a universal is "completely present" in an individual to be reasonable, why can you not similarly accept that the Supreme Self is completely present? Does that not show that the elders admitted *samāpti* of the Supreme Self? Certainly they did. The issue is not whether the word may be used but what that *samāpti* means.
+
+Do theorists of universals mean that the universal "cowness" exists in one cow and is therefore absent from another? No. A universal is not a property that has *vyāsajya-vṛtti*, whose presence in one locus depends upon simultaneous presence in another, as duality does. When we say "two pots," the property "twoness" exists only by relation to both pots; the word "two" cannot denote just one. A universal is not like that. Cowness can be present in one cow without depending upon another cow for that presence. In calling this cow "a cow," we do not have to include some other cow in the same usage. In the same way, the Supreme Self's presence in one entity does not depend upon His presence in another entity. This is the kind of *samāpti* that Rāmānuja admits. Similarly, just as a partless universal does not admit the alternative "present wholly or present only in one part," such a whole-part dilemma does not apply to partless Brahman either. This is Rāmānuja's intention. Let the matter rest there.
+
+Where, then, has Śrī Deśika rejected *samāpti* in this valid sense? Some people write that "Śrī Deśika rejected it in the *Śrīmad Rahasya-traya-sāra*, but he himself accepted it in the *Nyāya-siddhāñjana*," and thereby mislead readers as though Deśika contradicted himself. Both works teach the same doctrine. Would Śrī Deśika contradict himself when a single consistent meaning readily fits both texts? Those who lack the capacity to investigate the passages misunderstand them and then impose their misunderstanding upon Śrī Deśika. What a reversal! What obstinacy!
+
+In the *Nyāya-siddhāñjana* itself Deśika enumerates and rejects several improper alternatives concerning *samāpti*. In the *Śrīmad Rahasya-traya-sāra* he criticizes only a type of *samāpti* accepted by rival systems and requiring appeal to an unrestricted "power to accomplish contradictions"; he never says that the very word *samāpti* is impermissible. One should also consult the *Tātparya-candrikā* on "You pervade all." The true sense of fullness (*pūrṇatva*) is not a spatially bounded *samāpti*; it is as Śrī Deśika explains. This may also be seen in Śrī Bhaṭṭar's commentary on the Viṣṇu-sahasranāma and in the *Śrutaprakāśikā*.
+
+We have stated this briefly so that everyone may understand. It is not ordinarily appropriate to give so extended a discussion in a Tamil commentary. We have done so here because some, seeking to consider themselves accomplished by criticizing Śrī Deśika, even drag the elders of their own line - who actually stood in agreement with him - onto a wrong path, and their polemical display, produced by sectarian fixation rather than necessity, continues to grow. This clarification is meant to expose that problem.
+
+The phrase "standing mingled within" further teaches that the Lord remains beside the individual soul as its companion while the soul experiences the fruits of karma, and that He interiorly pervades the partless substance that is the self, being present throughout the locus in which that self exists. Further details may be learned from our works such as the *Ācārya-bhāṣya-tātparya*.
+
+On "O incomprehensible Primal One": grammatically this is the vocative of "the primal one." Calling Him the beginning or source establishes that He, not Brahmā, is the principal cause even of differentiated creation. Because the Lord is the Inner Controller everywhere, as another pāsuram says, "all that stands is the Tall Lord." For the wise, therefore, whatever entity is directly apprehended, the Lord stands as the principal reality in that very apprehension. There is also an interpretation that the word "Primal" suggests this semantic primacy: whatever word is spoken, the learned finally take Him to be its highest and principal referent.
+</details>
 </details>
 
 ### ००६ नाहमेन्दुमेरुवॆऱ् पैनाहमेन्दुमण्णिनै
@@ -1322,6 +1650,59 @@ waning of the moon and the movement of the sun are all the results of the spell 
 (Taittiriya - Maha Narayanopanishad)
 
 "Remaining as the axle as it were of the wheel of the world, He supports everything"
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**नागम् एन्दुम् आग!** = तिरुवऩन्दाऴ्वऩाले तरिक्कप्पट्ट तिरुमेऩियैयुडैय ऎम्बॆरुमाऩे!  
+**नागम्** = सवर्क्कलोगत्तै  
+**एन्दु** = तरिक्किऱ  
+**मेरु वॆऱ्‌पै** = मेरु पर्वदत्तैयुम्  
+**नागम्** = तिरुवऩन्दाऴ्वाऩ् (अल्लदु) तिक्कजङ्गळाले  
+**एन्दु** = तरिक्कप्पट्ट  
+**मण्णिऩै** = पूमियैयुम्  
+**मागम्** = परम पदत्तैयुम्  
+**मागम् एन्दु वार्बुऩल्** = आगासत्ताले तरिक्कप्पट्ट सिऱन्दगङ्गळैयुम्  
+**मा कम् एन्दु मङ्गुल्** = आगासत्ताले तरिक्कप्पट्ट मेग मण्डलत्तैयुम्  
+**ओर् ती** = वैच्वानराक्कियैयुम्  
+**ऐन्दु वायु** = पञ्जव्रुत्ति प्राणङ्गळैयुम्  
+**अमैन्दु कात्तु** = पॊरुन्दि रक्षित्तरुळि  
+**एगम् एन्दि निऩ्ऱ नीर्मै** = (ऎल्लावऱ्‌ऱैयुम्) ऒरु वस्तुवे तरित्तुक्कॊण्डु निऱ्‌किऱदॆऩ्ऱु (उबनिषत्तक्कळिल्) सॊल्लप्पट्टुळ्ळ स्वबावम्।  
+**निऩ्गणे** = उऩ्ऩिडत्तिल् नाऩ्  
+**इयऩ्ऱदु** = इरुक्किऩ्ऱदु।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+सगलवस्तुक्कळुक्कुम् ऎम्बॆरुमाऩ् अन्दर्यामियायिरुन्दु कॊण्डु अऩैत्तुक्कुम् आदारामगिऱाऩ् ऎऩ्ऩुमर्त्तम् कीऴ्बाट्टिऱ्‌ सॊल्लप्पट्टदु; उलगत्तिल् ऒऩ्ऱुक्कॊऩ्ऱु तारगङ्गळागत् तोऱ्‌ऱुम् पदार्त्तङ्गट्कुम् इंवॆम्बॆरुमाऩे तारगऩ् ऎऩ्गिऱदु इप्पाट्टु। इरण्डामडियिलुळ्ळ “नागमेन्दुमाग!” ऎऩ्बदु सम्बोदगम्। अरवणैमेऱ्‌ पळ्ळिगॊण्ड पॆरुमाऩै! ऎऩ्ऱु विळित्तबडि। मेरुबर्वदम् स्वर्क्कत्तै ऎङ्ङऩे तरिक्किऱदॆऩ्ऱाल्, तऩ् सिगरत्तिलुळ्ळ तेज्स्सिऩ् वऴियाले ऎऩ्बर्। मुदलडियिऩ् मुदलिलुळ्ळ नागम्- नासा” ऎऩ्ऱ वडसॊल्लिगारम्। *सुवर्गोवै लोगो नाग:*-  ऎऩ्बदु च्रुदि। अदऱ्‌कु मेल् नागम्- नाहा ऎऩ्ऱ वडसॊल् विगारम्। अन्द पदत्तिऱ्‌कु सर्प्पमॆऩ्ऱुम्, याऩैयॆऩ्ऱुम् इरण्डु पॊरुळ्गळुण्डु । इरण्डु पॊरुळुम् इङ्गु एऱ्‌कुम्।  पूमियाऩदु आदिसेषऩालुम्, तिक्कजङ्गळालुम् ताङ्गप्पडुवदाल्। इरण्डावडियिलुळ्ळ नागमुम् - नाहा ऎऩ्ऱ वडसॊल् विगरम् (“नागमेन्दुमागऩ्” ऎऩ्बदऩ् अण्मैविळि।) इरण्डामडियिल्, मागम् इरण्डुम् होवा ऎऩ्ऱ वडसॊल् विगारम्। मुदल् मागम्- परमागासवासगम्। इरण्डावदु मागम्- प्रसित्तागासवासगम्। मूऩ्ऱामडियिलुळ्ळ मागमुम्- होवा। ऎऩ्ऱ वडसॊल् विगारमे। एगमेन्दि निऩ्ऱ नीर्मै- “स तादार प्रुदिवीम् त्यामुदेमाम्” “एगएव स इदम् पिबर्दि विच्वम्” ऎऩ्ऱिवैमुलाऩ वेदान्द वाक्कियङ्गळिल् ओदप्पट्टुळ्ळ अर्त्तम् उऩ् पक्कलिल्दाऩ् पॊरुन्दियिरा निऩ्ऱदॆऩ्ऱबडि। एगम्- वऩ्गम्। निऩ् कण्= कण्- एऴनुरुबु।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+You alone bear the Meru mountain that reaches heaven, the earth borne by the serpent, heaven itself with its great delight, the vast mid-region, the streaming waters borne through the heavens, the cloud that bears abundant water, the peerless fire and peerless wind - harmoniously preserving these five. This power of standing alone as the bearer belongs naturally to You alone.
+
+**Commentary:**
+
+The preceding verse described the Lord as the inner Self and as the cause of the creation and continuance of everything. This verse now says that the whole universe is supported by Him so that its constituents neither collide with one another nor fall from their appointed places.
+
+**Word-by-word gloss.** "Meru that bears heaven" - Mount Meru, whose height reaches the heavenly region. "The earth borne by the serpent" - the earth sustained by Ādiśeṣa. "The serpent/heaven that bears great delight" - heaven, which affords abundant pleasure. "Great *kham*" - the vast intermediate region or atmosphere. "The flowing water borne by the heavens" - the great current of the Gaṅgā supported in heaven and the sky. "The cloud that bears the great water" - the cloud abiding in the sky and carrying excellent waters. "The one fire, the one wind" - the incomparable fire and wind. "The five" - the five great elemental realities thus indicated. "Having fitted together and protected them" - harmoniously preserving them. "Standing as the one bearer" - alone bearing the entire arrangement. "This nature" - the natural power called *vīrya*. "In You alone" - it belongs inherently to You.
+
+As the traditional verse says, "Heaven with moon, sun, and stars; ether, the directions, the earth, and the great ocean - all are upheld by the power of the great Vāsudeva," the entire universe remains in its proper place and performs its proper function without its parts colliding, solely because of His innate quality called *vīrya*. The Īśāvāsya tradition likewise states that "in Him Mātariśvan assigns or sustains the waters," teaching that air moving through space and water and the rest remain supported because He is their indwelling ruler. In his commentary there Śrī Deśika explains that "waters" can indicate water, clouds, planets, stars, and related entities.
+
+On "Meru that bears heaven": the height of Mount Meru is said to be eighty-four thousand yojanas. The solar sphere is at a distance of one hundred thousand yojanas above the earth, and the region up to it is called the atmosphere. From the solar sphere up to Dhruva is called heaven; beyond that are the four worlds beginning with Maharloka and ending with Satyaloka. Since Meru rises eighty-four thousand yojanas toward the heavenly region, it is poetically said to reach heaven and even to support it. Alternatively, because the inhabitants of heaven come comfortably to dwell upon Meru's summit, Meru may be said to bear heaven. Periyavāccāṉ Piḷḷai explains that Meru serves as a support to heaven through the brilliance of its summit. Since the radiance of that golden mountain, which lies so near, extends up to heaven, this explanation is appropriate.
+
+The second occurrence of *nāgam* can carry the Sanskrit sense *nāga*, "serpent." There are also the directional elephants, which are called *dig-gajas*.
+
+On *nāgam ēntum māgam*: it can mean "the heaven possessed of the great delight that is borne," or "heaven that bears great delight." *Māgam* may be analyzed as *mā*, great, plus *kam*, happiness. This gives an etymological explanation of *nāgam*: *kam* means happiness and *akam* its absence; *nāgam* may be interpreted as that in which the absence of happiness is absent. Alternatively, *agam* can be taken as sorrow, giving "that which is without sorrow." Since heaven is not literally free from all sorrow, the phrase "bearing great delight" indicates that, unlike the earthly world, it is predominantly pleasurable. Some understand "the heaven borne by *nāga*" as Paramapada, the supreme ether that bears nothing but bliss. Since *āgam* can mean body, others parse the words as a vocative: "O Lord whose divine body is borne by Ādiśeṣa!" As in several later pāsurams, however, the verse can also stand without an explicit vocative.
+
+The later *mā-kam* is *mahā-kham*, the great intermediate region, namely the sky. The following occurrences likewise can denote sky, while the final word in the phrase denotes water. Since the verse thus alludes to the five great elements, "five" sums them up; it may also include all physical products composed of the five. Some take "fire" as the Vaiśvānara fire in the stomach and "five winds" as the five vital breaths, though the reading "five winds" is not the one preferred by the commentator.
+
+*Ekam* can mean "the whole" or "alone." Some of the entities just named appear to support others. In reality You alone are the support. By Your power those other things act like auxiliary props supporting a temple tower and therefore receive the conventional designation "supports." "In You alone" excludes Brahmā, Rudra, and the others: they do not possess this independent sustaining power.
 </details>
 </details>
 
@@ -1519,6 +1900,51 @@ CLOTC2553 (Matsya-puranam 67-41)
 
 "One obtains knowledge from Lord Siva and liberation from Lord Narayana"
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**ऒऩ्ऱु इणर्डु मूर्त्ति आय्** = प्रदानमाऩ ऒरु मूर्त्तियुम् अप्रदानमाऩ इरण्डु मूर्त्तियुमाय्  
+**उऱक्कमोडु उणर्च्चि आय्** = अज्ञानत्तुक्कुम् सत्ज्ञाऩत्तुक्कुम् नियामगऩाय्  
+**ऒऩ्ऱु इरण्डु कालम् आगि** = मूऩ्ऱु कालङ्गळुक्कुम् निर्वाहऩाय्  
+**वेलै ञाम् आयिऩाय्** = कडल्सूऴ्न्द पूमण्डलत्तुक्कु प्रवत्तगऩाय्  
+**ऒऩ्ऱु इरण्डु तीयुम् आगि** = मूऩ्ऱु अक्निगळुक्कुम् निर्वाहऩाय्  
+**आयऩ् आय** = कोबालसजादीयऩाय् अवदरित्त  
+**मायऩे!** = आच्चर्यबूदऩाऩ ऎम्बॆरुमाऩे!  
+**ऒऩ्ऱु इरण्डु कण्णिऩालुम्** = मुक्कण्णऩाऩ सिवबिराऩुम्  
+**उऩ्ऩै** = उऩ्ऩै  
+**एन्द वल्लऩे** = तुदिक्क वल्लवऩे!
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+प्रह्मरुत्रादिगळैच् चरीरमागक्कॊण्डु अवर्गळुक्कु नियामगऩाय् ऎऩ्गिऱदु मुदलडैमॊऴि। “मुऩिये नाऩ्मुगऩे मुक्कण्णप्पा” इत्यादिगळिऱ्‌पोल इङ्गुम् सामानादिगरण्यम् सरीर सरीरि पावत्तैप् पऱ्‌ऱियदाम्। उऱक्कमोडु उणर्च्चियाय्= इलक्कणैयाल् अज्ञाऩत्तै उऱक्कमॆऩ्गिऱदु। ञाऩमऱ्‌ऱवऩुक्कु उऱक्कम् तविर वेऱु तॊऴिलिलामै अऱियत्तक्कदु। अज्ञानम्, अन्यदाज्ञानम्, विबरीदज्ञानम्, संसयम्, मऱप्पु इवैयॆल्लाम् उऱक्कमेयाम्। उऱक्कत्तुक्कुम् उणर्च्चिक्कुम् ऎम् पॆरुमाऩ् निर्वाहगऩागैयाव तॆऩ्ऩॆऩ्ऩिल्; तऩ् स्वरूब यादात्मियत्तैच् चिलर्क्कु उळ्ळबडि सक्षात्करिक्कच् चॆय्बवऩुम् ताऩे; त्रिमूर्त्तिसाम्य व्यामेहादिगळाले सिलरै मयङ्गुबवऩुम्दाऩे ऎऩ्गै। ऒऩ्ऱिरण्डु कालमागि = इऱन्दगालम्, निगऴ्गालम्, ऎदिर्गालम्  ऎऩ्ऱु मूऩ्ऱु कालङ्गळुक्कुम् निर्वाहगऩ् ऎऩ्बदु सामान्यमाऩ अर्त्तम्। सत्वगुणम् मिगुम्बडियाऩ सात्विग कालत्तुक्कुम्, रजोगुणम् मिगुम्बडियाऩ राजस कालत्तुक्कुम्, तमोगुणम् मिगुम्बडियाऩ तामस कालत्तुक्कुम् कडवऩ् ऎऩ्गै विसेषार्त्तम्। ऒऩ्ऱिरण्डु ती = आहवनीयम्, कार्हबत्यम्, तहिणाक्नि ऎऩ्बवै। एत्तवल्लऩे ऎऩ्ऱदु- एत्तवल्लवऩल्लऩ् ऎऩ्ऱबडि।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+Becoming the one and the two forms; becoming sleep together with waking; becoming the one and two divisions of time; becoming the ocean and the earth; becoming the one and two fires - O cowherd, O wondrous Lord! Is even the three-eyed one capable of praising You as You truly are?
+
+**Commentary:**
+
+The Lord may be imagined saying: "Even if the capacity to harmonize, preserve, and bear the five elements belongs to Me, consider the superiority of Śiva, the eight-formed Lord, who regards these five elements, the moon, the sun, and the sacrificer as his own forms." The Āḻvār replies with this verse. Another introduction is: if one asks how he can say "who is able to behold You?" when there are beings endowed with complete knowledge, he answers that even the omniscient Rudra cannot adequately know or praise Him.
+
+**Word-by-word gloss.** "Becoming the one and two forms" - becoming Viṣṇu and, as their inner Self, the forms of Brahmā and Rudra. "Becoming sleep and waking" - governing both sleep and wakefulness. "Becoming one and two times" - being the Self of present, past, and future. "Becoming ocean and earth" - being the Self of sea and land. "Becoming one and two fires" - becoming the three Vedic fires. "Becoming a cowherd" - appearing as Kṛṣṇa. "O wondrous Lord!" - O astonishing Being. "Even he of one and two eyes" - even three-eyed Rudra. "Can he praise You?" - can he truly praise You according to Your real nature? He cannot.
+
+You are not merely the form called Viṣṇu. Because You are the Inner Controller of Brahmā and Rudra, You are also the inner Self of those forms. Thus even the so-called eightfold manifestation of Rudra is in fact a manifestation dependent upon You, and whatever lordship he possesses has been obtained through Your grace. Sleep and waking are under You. Just as knowledge and ignorance are sometimes symbolically spoken of in relation to Your sword Nandaka and its sheath, sleep and waking - particular states associated with knowledge and non-knowledge - are dependent on You. Therefore night and day, their causes, and the moon and sun who preside over them are also subject to You.
+
+The present and the other two times are You in the sense that You are their inner Self; what doubt then can there be that night and day are dependent upon You? The same is true of the five elements. The sacred fires through which the sacrificer receives ritual eligibility are also You. Thus the eight forms attributed to Rudra are themselves included within Your cosmic form. He is merely called "eight-formed"; You are the wondrous one, the truly universal form.
+
+On "becoming one and two times": the logicians hold that past and future are indicated by relation to the present; the details may be seen in the Nyāya system. Since there is no need to isolate one of the three times merely on that account, no forced alternative meaning is necessary. Some nevertheless interpret the three as times dominated respectively by sattva, rajas, and tamas. "Ocean-earth" may also be understood as "the earth surrounded by the ocean." Some restrict it to Bhārata-varṣa, which is particularly designated for the performance of dharma.
+
+The Viṣṇu form is mentioned separately at the beginning because it is a direct divine manifestation. Among the Vedic fires, the Gārhapatya is the source from which the others are produced; yet because the principal oblations are mostly offered in the Āhavanīya, that fire too is said to be chief. Rudra's forehead-eye, unlike his other eyes, is fiery; hence it is counted separately to yield the expression "one and two eyes."
+
+"O cowherd, O wondrous one!" Let all the cosmic matters stand aside. Rudra is not even capable of adequately praising the single, apparently insignificant marvel of Your having become a cowherd. How then could he finish telling the wonder of Your true majesty? In the Kṛṣṇa incarnation, when You fought Bāṇāsura, what did the three eyes of the three-eyed Rudra and all his other equipment accomplish? It is enough merely to remember that defeat. Such is the intended force.
+</details>
 </details>
 
 ### ००८ आदियान वानवर्
@@ -1654,6 +2080,56 @@ The Chatur (four) Yugas namely Satya, Treta, Dwapara and Kali are made up of 4,3
 'O' Child, In the beginning, this (the Universe with names and forms) was Existence (Sat) alone, One only without a second
 
 66
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**आदि आऩ काल** = आदिगालत्तुक्कु निर्वाहगऩाऩवऩे!।  
+**आदि आऩ** = जक्त्स्रुष्टि मुदलिऩवऱ्‌ऱुक्कुक् कर्त्ताक्कळाऩ  
+**वाऩवर्क्कुम्** = (पिरमऩ् मुदलिय) तेवदैगट्कुम्।  
+**अण्डम् आय अप्पुऱत्तु आगि आऩ वाऩवर्क्कुम्** = अण्डमॆऩ्ऱु पॆयर् पॆऱ्‌ऱ अप्परमबदत्तिलुळ्ळ प्रदानगर्गळाऩ नित्यसूरिगळुक्कुम्  
+**आदि आऩ** = निर्वाहगऩाऩ  
+**आदि** = अदिबदि  
+**नी** = नीयागिऱाय्;  
+**आदि आऩ** = जगत्तुक्कुक् कडवर्गळाग एऱ्‌पट्टिरुक्किऱ  
+**वाऩम् वाणर्** = (पिरमऩ् मुदलिय) मेलुलगत्तवर्गळिऩुडैय  
+**अन्द कालम्** = मुडिवु कालत्तै  
+**नी उरैत्ति** = नी अरुळिच्चॆय्य निऩ्ऱाय्।  
+**आदि कालम आऩ निऩ्ऩै** = आदिगालत्तुक्कु निर्वाहगऩाऩ उऩ्ऩै।  
+**यावर् काणवल्लर्** = परिच्चेदिक्क वल्लार् यार्?
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+उबय विबूदियिलुमुळ्ळ सगल पदार्त्तङ्गळिऩुडैयवुम् सत्तादिगळ् ताऩिट्ट वऴक्कागप् पॆऱ्‌ऱ उऩ्ऩै रुत्रऩ् ऒरुवऩैयो परिच्चेदिक्कमाट्टाऩ्? उबयविबूदियिलुम् परिसेदिक्क वल्लर् इल्लैयॆऩ्गिऱार्। प्रह्मा, तक्षप्रजाबदिगळ्, सप्तरिषिगळ्, आदित्यर्गळ् आगिय इवर्गळ् स्रुष्टिगर्त्ताक्कळ्; इन्दिरऩ्, सदुर्त्तस मनुक्कळ् आगिऱ इवर्गळ् स्तिदिगर्त्ताक्कळ्; रुत्रऩ्, अक्नि, यमऩ् मुदलाऩविवर्गळ् सम्हार कर्त्ताक्कळ्, आगिय इवर्गळैच् चॊल्लुगिऱदु- मुदलडियिल् “आदियाऩवाऩवर्” ऎऩ्ऱु। ‘अण्डमायवप्पुऱत्तादि याऩवाऩवर्’- नित्यसूरिगळ्। “अण्डमाळ्वदाणै” “अण्डम्बो याट्चि अवर्क्कदऱिन्दोमे” इत्यादिगळिल् अण्ड सप्तम् परमबदवासगमाग वरुदल् काण्ग। इव्विडत्तुप् पॆरियवाच्चर्ऩ्बिळ्ळै वियाक्कियाऩत्तिल् “अण्ड सप्तवाच्यमाऩ “लीलाबूदिक्कु अप्पुऱत्तिल् अण्ड सप्तवाच्यमाऩ परमबदत्तिल् वर्त्तिक्किऱ” ऎऩ्बदु सुत्तबाडम्। जगत्तुक्कु निर्वाहमाऩ कालदत्तुवमुम् अवम्बॆरुमाळिट्ट वऴक्कॆऩ्गिऱदु- मूऩ्ऱामडि। ऎम्बॆरुमाऩ् प्रवर्त्तिप्पित्त सास्त्रङ्गळिले *सहस्रयुगबर्यन्द महर्यत् प्रह्मणो विदु:* इत्यादिगळाले प्रह्मादि तेवर्गळुक्कु अवसानगालम् कूऱप्पट्टिरुन्दलाल् “अन्दगालम् नीयुरैत्ति” ऎऩप्पट्टदु। अन्द कालम् = *अन्द काल:* ऎऩ्ऱ वडसॊल् विगारम्। प्रह्मादिगळुडैय आयुस्सुक्कु ओर् ऎल्लै एऱ्‌पट्टिरुप्पदालुम् ऎम्बॆरुमाऩुक्कु अदु इल्लामैयालुम् इवऩे मुऴुमुदऱ्‌ कडवुळ् ऎऩ्बदु स्पष्टम्। आदि आऩ कालम्निऩ्ऩै = आदि कालम् आऩ निऩ्ऩै ऎऩ माऱ्‌ऱियुरैक्कप्पट्टदु;- कार्यरूबमाऩ जगत्तुक्कळॆल्लाम् लयमडैन्दु पोऩवळविले *सदेव सोम्येदमक्र आसीत्* ऎऩ्ऱबडि आदिगालत्तुक्कु निर्वाहगऩायिरुन्द उऩ्ऩै ऎऩ्ऱवाऱु।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+You are the beginning of those celestial beings who are creators, and of the cosmic egg itself; You are the beginning also of the eternal dwellers beyond that sphere. You are the Beginning that is the cause of all and has no prior cause. O One who is the inner ruler even of Time, the beginning of all! You have ordained the end-time of the celestial beings who themselves are agents of dissolution. Who can fully behold You, the primordial source?
+
+**Commentary:**
+
+The previous pāsuram taught the Lord's causality with respect to preservation. The Āḻvār now says that He is also the cause of the very beings who function as agents of creation and destruction, and the Inner Controller of Time, which conditions all such processes. Thus He cannot be fully comprehended even by beings superior to Rudra.
+
+**Word-by-word gloss.** "For those who are beginnings" - for Brahmā, the Prajāpatis, and the other creators. "The cosmic egg" - that which develops into the Brahmāṇḍa. "Beyond it" - beyond that sphere. "For the primordial celestials" - for the eternally existing residents of Paramapada. "The Beginning that is their beginning" - You are the cause of their essential existence, continuance, and activity. "You, the Beginning" - You are the cause who has no cause of Your own. "O Beginning of time" - O inner ruler even of Time, which is causal with respect to all conditioned processes. "The celestial lords who are beginnings" - Rudra and others who act as agents of dissolution. "Their ending time You have declared" - You have fixed the limit of their lifespan. "Who can behold You?" - who can completely comprehend You who are the root of all?
+
+For the first line one may recall the passage beginning "Brahmā, Dakṣa, and the others..." and for the third the passage beginning "Rudra, Kāla, Antaka, and the others...."
+
+On "beyond the cosmic egg": some explain "the cosmic egg" as Paramapada itself, but the elders understand the phrase as "in Paramapada, which lies beyond the *līlā-vibhūti* denoted by the word 'egg'." Some textual discussions invert the wording, but the printed reading can itself be understood clearly. The word "beyond" naturally demands a spatial point of reference; therefore "the cosmic egg" can denote the realm of *prakṛti*, beyond which lies Paramapada. One may also say that the Āḻvār intends the *līlā-vibhūti* itself by "becoming the egg." Just as elsewhere a case-relation is understood in an expression like "becoming the fruit that gives," "becoming the egg" can carry the sense "with reference to the cosmic egg, the *līlā-vibhūti*." If "cosmic egg" were merely an adjective of Paramapada, it would be redundant; its natural function is to specify that beyond the domain of *prakṛti* lies the transcendent realm. The verb "becoming" is also significant: the reference need not be confined to one Brahmāṇḍa but may indicate the whole root *prakṛti* from which such worlds arise.
+
+In the second line, if "being a beginning" is taken as "being a cause," it may refer to certain eternal attendants who, according to the chapter on divine weapons and ornaments in the Viṣṇu Purāṇa that underlies Śrī Deśika's teaching, participate causally in functions connected with the *līlā-vibhūti*. If all the Nityasūris are intended, "being primordial" can simply mean "existing from beginningless time."
+
+Since creation has already been mentioned in the opening, the third line naturally turns to the causes of dissolution, which fits the phrase "time of the end." There "beginning" may therefore signify an agent of destruction. In the Brahma-sūtra passage interpreted as teaching the consumer or destroyer, Śrībhāṣyakāra derives from a verbal root the sense "eater," that is, the agent of dissolution; that semantic possibility may also be remembered here.
+
+Even if all the celestial beings are included, no difficulty follows. "You have declared their ending time": You have fixed their lifespans by statements such as "those who know the day of Brahmā understand it as lasting a thousand yugas" and "all worlds up to Brahmā's are subject to return, O Arjuna; but having reached Me, O son of Kuntī, there is no rebirth." Because You have made a common law for all celestial beings rather than letting each act however he pleases, none can escape that limit.
+
+Alternatively, instead of taking "O beginning of time" as a vocative, one may divide it as "the time that has become the beginning" and read the phrase as "You who are primordial Time." Parāśara too declares Bhagavān, the inner ruler of time, to be "beginningless Time."
 </details>
 </details>
 
@@ -1802,6 +2278,59 @@ those virtuous beings who having analysed the results of karma, seeking out thos
 34шш (Brhadaaranyaka Upanishad 6-5-6)
 
 "The Self is to be heard, thought about and meditated upon and to be seen"
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**तादु उलावु** = तादुगळ् उलावुगिऩ्ऱ  
+**कॊऩ्ऱै मालै** = कॊऩ्ऩैप्पू मालैयैयुम्  
+**तुऩ्ऩु सॆम् सडै** = नॆरुङ्गिय सिवन्द सडैयैयुडैय  
+**सिवऩ्** = रुत्रऩ्  
+**नीदियाल्** = मुऱैमैप्पडि  
+**वणङ्गु** = वणङ्गप्पॆऱ्‌ऱ  
+**पाद** = तिरुवडिगळैयुडैयवऩे!  
+**निऩ्मला!** = निर्मलस्वरूबिये!  
+**निलाय सीर्वेदम् वाणर्** = निरम्बिय कुणङ्गळैयुडैय वैदिगर्गळॆऩ्ऩ  
+**कीदम् वेळ्वियार्** = सामगाऩम् मिगुन्द यज्ञयागङ्गळै नडत्तुमवर्गळॆऩ्ऩ  
+**नीदि आऩ केळ्वि यार्** = सिरमप्पडि च्रवण मननङ्गळै च् चॆय्गिऱ महाऩ्गळॆऩ्ऩ (इवर्गळ्)  
+**नीदियाल्** = सास्त्रविदिप्पडि  
+**वणङ्गु निऩ्ऱ नीर्मै** = वणङ्गुगैक्कु उरिय तऩ्मै।  
+**निऩ् कण्णे निऩ्ऱदु** = उऩ् पक्कलिल्दाऩ् उळ्ळदु।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+प्रयोजनान्दरबार्गळिल् मुदल्वऩाऩ सिवऩुम् अनन्यप्रयोजनराऩ वैदिगोत्तमर्गळुम् उऩ्ऩैये आच्रयिक्कक् काण्गैयाले नीये सर्व साच्रयणीयऩ् ऎऩ्गिऱार्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+O Stainless One, whose feet Śiva - with dense red matted hair and garlands of blossoming koṉṟai - worships according to proper rule! The settled greatness of being worshiped according to the ancient norm by Vedic masters, by those devoted to Sāman-song and sacrifice, and by great men versed in disciplined inquiry, abides in You alone.
+
+**Commentary:**
+
+One might object: "The Vaiṣṇava religion is not the only tradition that flourishes with prestige in the world; Śaivism too is widely honored. How then can such unique superiority be assigned to You?" The Āḻvār replies that the matter can easily be determined from the conduct of authoritative elders themselves.
+
+**Word-by-word gloss.** "Garland of koṉṟai in which the flower-parts move and shine" - garlands made of koṉṟai blossoms. "Śiva with close, red matted hair" - Śiva whose dense locks are reddish. "By rule" - according to the proper method. "O One whose feet are worshiped" - whose divine feet are bowed to by him. "O stainless One" - One opposed to every defect. "With established excellence" - possessing stable qualities and predominance of sattva. "Vedic masters" - those devoted to studying and teaching the Veda. "Song and sacrifice" - great sacrifices accompanied by Sāman chant. "Those whose learning is governed by reason" - eminent persons who have heard and mastered Mīmāṃsā and related disciplines supported by sound reasoning. "By rule" - according to the ancient tradition of valid authority. "The condition of being worshiped" - the status of being reverently adored. "In You alone" - it is firmly established only in You.
+
+It is true that many people worship Śiva. Yet Śiva himself, through his own conduct, continually teaches that he is not to be regarded as the Supreme Reality. Considering the loftiest flowers appropriate only for You, the Lord of the entire universe, he has chosen the relatively humble koṉṟai as the flower suitable for his own adornment and worship. By intense austerity he also makes known to the world that he himself performs service to You. From this one understands that he is not inherently free from all defects, that he performs severe austerities in order to remove defects belonging to him, and that for this purpose he rejects as far as possible even enjoyments that come to him and practices detachment. You, whom he worships, are the truly Stainless One, and even his impurities are removed by Your grace.
+
+One should not object: "If he is thus a Śrīvaiṣṇava devotee, should he not display the appropriate marks? How can he smear himself with ashes and exalt himself?" He worships according to the rule applicable to his own office. Because he follows a particular devotional path taught in the Atharvaśiras, his use of ashes is legitimate within that discipline. His teaching of other doctrines likewise occurs because You, the Supreme Lord, have appointed him as an authorized functionary to bewilder those of demonic disposition. The command is expressed in a traditional verse to the effect: "O mighty-armed Rudra, create deluding scriptures; show a path requiring little effort and quickly display its fruit." He acts in obedience to that divine assignment. Thus no fault belongs either to him in fulfilling his appointed function or to You who remain stainless.
+
+Although many people, either relying on such delusive teachings or acting independently, propagate Śaivism, Your superiority is firmly established by the noblest authorities who speak the truth. Śaiva Āgamas are the source of specifically Śaiva doctrine. The Vedas, however, repeatedly proclaim You as the Supreme Deity. For those who have truly studied the Vedas, this determination is easy. When some fail to reach it, the causes are absence of predominating sattva, refusal to remain impartial and enter into proper determination, obstinate attachment to a prior position, and desire for limited fruits.
+
+The Vedic masters of established excellence know the matter clearly. As the Gītā says, "Among the Vedas I am the Sāmaveda," they perform, without desire for personal reward, great sacrifices such as the Soma rites accompanied by Sāman chant, which is itself a manifestation of You. Through such practice sattva becomes predominant. Equipped with sound reasoning, having correctly heard and understood disciplines such as Karma-Mīmāṃsā and Brahma-Mīmāṃsā, and conducting themselves in accordance with the knowledge of reality they have acquired, such Vedic persons all know and worship You alone as the Supreme Deity. Therefore there is no basis for accepting, on the strength of Śaiva Āgamas contrary to the Veda, the assertion that Śiva is the Supreme Deity.
+
+In this connection one should contemplate Yamunācārya's teaching to the effect: "Those of demonic disposition cannot refute You, whose supremacy is established by Your character, form, deeds, supreme purity of sattva, by the powerful sāttvika scriptures, and by the judgments of renowned knowers of the highest divine truth." One should also recall sayings attributed to Vyāsa, Parāśara, and others: "There is no scripture higher than the Veda, and no deity higher than Keśava"; "For those who seek to know reality by reasons facing every side, the one Supreme Reality is the great yogin Hari, Nārāyaṇa"; and "From Viṣṇu the universe has arisen, and in Him alone it abides."
+
+The introductory explanation given by earlier teachers may also be accepted: because the Lord is worshiped both by persons such as Rudra who desire other fruits and by *paramaikāntins* who desire the Lord alone, the verse intends to establish Him as the Supreme Deity.
+
+If "established excellence" is taken as qualifying the Veda, the phrase teaches the superiority of the Veda as something stable and permanent, unlike inference or sectarian Āgamas that can vary, and as free from human defects. "Learning" (*kēḷvi*) may mean inquiry (*jijñāsā*), including the Mīmāṃsā beginning with "the desire to know dharma"; more generally it may mean what has been heard and thus the disciplines that must be received through tradition. "Governed by reason": Mīmāṃsā is famously structured by reasoning, and the separate emphasis on *nīti* may also indicate the assistance of a purified Nyāya discipline. It is equally fitting to understand "learning according to rule" as hearing and the other spiritual disciplines performed in the manner taught by the Veda. When the Vedas are properly studied and investigated by the principles taught by Vyāsa and the other sages, it becomes certain beyond doubt that Viṣṇu, the cosmic-form Lord, is the object worshiped in all sacrifices and that He alone is the Supreme Deity.
 </details>
 </details>
 
@@ -1966,6 +2495,58 @@ In Thee (they) rest नीर्मै निऩ्कणे निऩ्ऱत�
 
 this nature is seen in Thee alone.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**तऩ्ऩुळ्ळे तिरैत्तु** = तऩ्ऩिले किळर्न्दु  
+**ऎऴुम्** = परवुगिऩ्ऱ  
+**तरङ्गम्** = अलैगळैयुडैत्ताय्  
+**वॆण्दडम्** = वॆळुत्त प्रदेसङ्गळैयुडैत्ताऩ  
+**कडल्** = कडलाऩदु  
+**तऩ्ऩुळ्ळे तिरैत्तु ऎऴुन्दु** = तऩक्कुळ्ळे किळर्दुलावि  
+**अडङ्गुगिऩ्ऱ तऩ्मैबोल्** = (मऱुबडियुम्) सान्दमावदुबोल।  
+**निऱ्‌पवुम्** = स्तावरजङ्गमरूबमाऩ प्रबञ्जमॆल्लाम्  
+**निऩ्ऩुळ्ळे** = उऩ् स्वरूबत्तुक्कुळ्ळे  
+**पिऱन्दु** = उत्पन्दमाय्  
+**इऱन्दु** = लाबमडैन्दु  
+**निऩ्ऩुळ्ळे अडक्कुगिऩ्ऱ नीर्मै** = (इप्पडि) उऩ् स्वरूबत्तुक्कुळ्ळेये ऒडुङ्गिप्पॊरुगैक्कु उरिय तऩ्मै  
+**निऩ् कण्णे निऩ्ऱदु** = उऩ् पक्कलिल् ताऩ् उळ्ळदु।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+अदर्वसिगैयिले “कारणदुत्येय:“  - ऎऩ्ऱु ओदप्पट्टिरुक्किऱदु। ‘जगत्तुक्कु ऎदु उबादान कारणमो अदुदाऩ् उबास्यम्’ ऎऩ्बदु अन्द च्रुदि वाक्यत्तिऩ् पॊरुळ्। अप्पडि उबादाग कारणत्व प्रयुक्तमाऩ आच्रयणियत्तुवमुम् ऎम्बॆरुमाऩिडत्ते युळ्ळदु ऎऩ्गिऱदु इप्पाट्टु। अलैयॆऱिवु ओय्न्दुगिडन्द कडलाऩदु वायुसञ्जारत्ताले ऎङ्गुम् अलैयॆऱियप्पॆऱ्‌ऱु, मीण्डुम् काऱ्‌ऱु ओय्न्दवाऱे अव्वलैयॆऱिवु अडङ्गि, कडलाऩदु सान्दमावदुबोल- ऎऩ्बदु मुऩ्ऩडिगळिऩ् करुत्तु। पिऩ्ऩाडिगळिऱ्‌ कूऱप्पडुम् अंसत्तिऱ्‌कु इदु त्रुष्टान्दम्। तार्ष्टान्दिगत्तिल् वायुविऩ् स्ताऩत्तिलो पगवत् सङ्गल्बत्तैक्कॊळ्ग। सङ्गल्बमिल्लादबोदु पगवत्स्वरूबम् सान्दमायिरुक्कुम्। *पहुस्याम् प्रजायेय* ऎऩ्ऱाऱ्‌ पोऩ्ऱ सङ्गल्बम् उण्डाऩवाऱे स्तावर जङ्गमात्मगमाऩ प्रबञ्जङ्गळ् तोऩ्ऱुदलुम् पिऩ्बु अऴिदलुमाऩ अवस्तैगळैयडैन्दु कडैसियाग *तम: परेदेव एगीबवदि* ऎऩ्ऱबडि ऎम्बॆरुमाऩळविले उयसम्ह्रुदङ्गळाय्प् पोगिऱबडियै सॊल्लुगिऱदु। निऱ्‌पवुम् तिरिबवुम्- निऱ्‌पऩवुम् तिरिबऩवु मॆऩ्ऱबडि।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+Just as the vast, pure ocean rises within itself as surging waves and those very waves subside again within itself, so all that stands and all that moves is born within You, dies, and finally subsides within You. This nature of being the place into which all dissolves abides in You alone.
+
+**Commentary:**
+
+In the eighth pāsuram, saying that the Lord is the cause of dissolution could still have been understood merely in the sense that, like Rudra and others, He is an efficient cause of destruction. This verse therefore explicitly teaches that the Lord is also the material ground into which everything dissolves. He is not merely the impeller of Rudra and others when they perform acts of destruction; He alone possesses the status, which they do not possess, of being the substrate or material cause of final reabsorption.
+
+Therefore one cannot infer from Vedic statements such as "Rudra alone stood, there was no second" that Śiva is the Supreme Deity, as though the world in the great dissolution actually became Śiva or Brahmā. Rudra, who is not the Self of all, cannot be the place of dissolution of all. The Subāla Upaniṣad and related texts clearly teach that Nārāyaṇa alone is the Self of all. Since there must be a material ground of dissolution distinct from Rudra, one cannot say that Rudra alone exists in the final dissolution. The Śruti states very explicitly, "Nārāyaṇa alone existed; not Brahmā, not Īśāna." Thus the text excludes Rudra and teaches that Nārāyaṇa alone remains at the time of dissolution. To show that this is what the Vedic masters can establish without controversy, the Āḻvār declares Nārāyaṇa to be the place of final reabsorption.
+
+**Word-by-word gloss.** "Rising in itself in waves" - swelling and surging within itself. "With waves" - possessed of billows. "Pure, spacious ocean" - the clear and vast sea. "Within itself" - in itself alone. "Rising in waves and subsiding" - surging as waves and then becoming still again. "Like that" - in the same manner. "Those that stand and those that move" - immobile plants and moving beings. "Within You" - in You alone. "Being born and dying" - coming into existence and perishing. "Within You" - again, in You alone. "The nature of subsiding" - the essential capacity to be the locus of their dissolution. "In You alone" - that nature abides only in You.
+
+Following the sense of the latter half, the opening half should be understood as "just as the waves that rise in the ocean subside in the ocean." The ocean is the illustration for the Lord; the mobile and immobile beings are illustrated by waves. Rising corresponds to birth; subsiding corresponds first to death and then to final dissolution. The wind that causes the waves to rise can be taken as the illustration for the Lord's resolve that causes sentient beings to enter manifested creation.
+
+The expression "the vast pure ocean whose waves rise within itself" is carefully chosen. The single word "ocean" includes both the upper aspect that appears as waves and the deeper body of water beneath them. In the same way the word "You" can denote Brahman qualified by subtle sentient and insentient beings in the causal state. Just as waves qualify the ocean, the entities that stand and move qualify Brahman. The adjective "vast" can point especially to the lower, stable body of the sea beneath the waves; that aspect is the closest illustration for the Lord as sustaining ground. "Pure" expresses the stainlessness of the unchanging depth and thereby indicates that the Lord remains free from defects and transformations.
+
+Some take "pure/white" literally as the color white and ask how this can illustrate the dark, ocean-hued Lord. One reply is that whiteness is natural to water. It may then be objected that even if pure, undifferentiated water has such a color, the actual ocean commonly appears otherwise. Although deep sea appears blue, water thrown upward in spray looks white. Yet the more important point here is not color but purity: the word is best understood as emphasizing the stainlessness already described. The repetition of "rising in waves" clarifies that when the ocean is said to become calm, it is specifically its wave-aspect that subsides.
+
+In applying the illustration, the Āḻvār does not say "You become those that stand and move and then subside within Yourself." He deliberately uses a different construction in order to reject doctrines such as those of Bhāskara and Yādava which fail to preserve the distinction of the three realities and suppose that the substance Brahman itself literally becomes the sentient and insentient universe, just as ocean-water becomes a wave. The natural sense here is instead: You are one reality, and the things that stand and move are realities distinct from You, though wholly dependent upon You. According to our doctrine, words such as "standing" and "moving" ultimately extend through the individual selves to Brahman as their Inner Controller; this will become clearer later.
+
+"Dying" refers to the intermediate dissolutions that occur during the manifested creation, when beings lose gross bodies and remain associated with subtler elemental conditions. "Subsiding" refers to the later aggregate dissolution. Thus both forms of dissolution occur in the Lord. Even if Rudra functions as an agent of death within creation, beings do not dissolve into Rudra's own essential nature. After Rudra himself reaches his end, the final aggregate dissolution is into Nārāyaṇa; there is no room for doubt on this point.
+
+The Upaniṣadic comparison says, "As flowing rivers enter the ocean...." When many rivers fall into the sea, the waters remain in reality distinct in origin yet become undifferentiated in appearance. Likewise the Lord is distinct and the individual souls are distinct. As the lower body of water supports the water above it, the Lord supports the souls. As the upper water, governed by wind, assumes many forms as waves, souls, governed by the Lord's resolve in accordance with their karma, receive many names and forms. Wave after wave rises; when the wind ceases, the sea becomes calm and wave-less. In the same way, when the Lord does not exercise the resolve for creation, the succession of births that had risen again and again ceases and the sentient beings remain withdrawn. Then, as the lower still sea alone visibly remains when the waves subside, at the great dissolution Nārāyaṇa alone remains in the condition in which He can be manifestly spoken of. This is the intended meaning.
+</details>
 </details>
 
 ### ०११ शॊल्लिनाऱ्ऱॊडर् च्चिनी
@@ -2112,6 +2693,53 @@ He who created Brahma in the beginning and who indeed,delivered Vedas to him,-
 www.azhwar.org
 in that very Deity, who is the revealer of the knowledge regarding the Self, I, being verily desirous of Liberation, seek refuge."
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**सॊल्लिऩाल्** = वेदान्द सास्त्र मुगत्ताले  
+**तॊडर्च्चि नी** = (एगान्दिगळुक्कु) उऱवै उण्डु पण्णुमवऩ् नी;  
+**सॊलप्पडुम् पॊरुळुम् नी** = (सिल पुराणादिगळिल् आच्रयणीयरागच्) चॊल्लप्पडुगिऱ तेवादि पदार्त्तङ्गळुक्कु अन्रात्मा नी;  
+**सॊल्लरिऩाल् सॊल्लप्पडादु तोऩ्ऱुगिऩ्ऱ सोदि नी सॊल्लिऩाल्** = नी काट्टिक्कॊडुत्त वेदत्तिऱ्‌ सॊल्लियबडि  
+**पडैक्क** = (उलगङ्गळै) उण्डाक्कुवदऱ्‌काग  
+**नी पडैक्क वन्दु तोऩ्ऱिऩार्** = उऩ्ऩाले स्रुष्टिक्कप्पट्टु वन्दु पिऱन्दवर्गळाऩ प्रह्मादिगऩ्  
+**सॊल्लिऩाल्** = सप्तङ्गळैक् कॊण्डु  
+**सुरुङ्ग** = सुरुक्कमावावदु  
+**निऩ् कुणङ्गळ्** = उऩदु कल्याण कुणङ्गळै  
+**सॊल्लवल्लरे।** = वर्णिक्क सक्तर्गळो? (अल्लर्।)
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+प्रह्मरुत्रादिगळ् आच्रयणीरल्लर्गळॆऩ्ऱुम् ऎम्बॆरुमाऩॊरुवऩे आच्रयणीयऩॆऩ्ऱुम् सॊल्लिविडलामो? वेदङ्गळिल् *एग एव रुत्रो॥।एवगेवल:* इत्यादिगळाऩ सिल वाक्कियङ्गळ् सिवबारम्यत्तैयुम्  *हिरण्यगर्ब॥॥आसीत्* इत्यादिगळाऩ सिल वाक्यङ्गळ् प्रजाबदि पारम्यत्तैयुम् सॊल्लिक्किडक्किऩ्ऱऩवे; अवर्गळ्- आच्रयणीयरागत् तडैयॆऩ्ऩ? ऎऩ्ऱु सिलर्क्कु सङ्गैयुण्डाग अन्द प्रजाबदि पसुबदिगळ् ऎम्बॆरुमाऩुक्कुप् पुत्रबौत्तर्गळाऩ वेदङ्गळ् मुऱैयिडा निऱ्‌पदुन् दविर, अवर्गळ् ऎम्बॆरुमाऩुडैय तिरुक्कल्याण कुणङ्गळै विरिवागप् पेसमाट्टामैयऩ्ऱिक्के सुरुक्कमागवुम् पेसमुडियादवर्गळॆऩ्ऱु प्रमाण प्रसित्तमायिरुक्क, इप्पडि स्रुज्यर्गळागवुम् अज्ञर्गळायुमुळ्ळ अवर्गळ् आच्रयणीयरागैक्कु प्रसक्तियेयिल्लै यॆऩ्ऱायिऱ्‌ऱु।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+You are the continuity and combination of words; You are also the meaning expressed by them. You are the Radiance that shines forth, yet cannot be exhausted by words. Because You created, Brahmā and the other creators appeared and, using Vedic words, came forth to create. Even if they employed every word, could they describe even briefly all Your qualities?
+
+**Commentary:**
+
+Having thoroughly described Śrīman Nārāyaṇa as the Inner Controller of all, the promoter of every true means, Lord of both vibhūtis, the One who incarnates in many ways in the world, creator of Brahmā and the whole universe, supporter of all, vastly superior even to Śiva, cause even of the Nityasūris and of Time, the One whose greatness is known through the gods, Veda, and Vedic authorities, and the material ground of the birth, continuance, and dissolution of the entire universe, the Āḻvār now reflects: "How much can I possibly say of such a You in this prabandham?" He declares that even Brahmā, Rudra, and the others cannot adequately speak of Him.
+
+**Word-by-word gloss.** "The continuity of words is You" - all compositions formed by joining words are ultimately You. "The meaning expressed by them is You" - all the objects denoted by them are You in the qualified sense already explained. "Not expressed by words" - unable to be completely spoken by all forms of speech. "The Radiance that appears" - the Supreme Light apprehended through the manifestation of its own nature and qualities. "Because You created" - because You brought creation into being. "They appeared to create by words" - Brahmā and the other creators, dwelling in the cosmic egg, emerged to create the world by employing the words of the Veda. "Even with words, could they speak Your qualities in brief?" - even by uttering innumerable expressions, do they possess the power to summarize Your auspicious attributes? They do not.
+
+In the phrase "continuity of words," the instrumental ending can be merely metrical. Earlier teachers also explain it as: "You are the One who, through Vedānta-śāstra, creates the continuing relation with Yourself." Unlike those who become attached to lordly prosperity or isolated self-enjoyment, persons who truly understand the supreme purport of Vedānta are made by You to enter into ever-deepening relation with You.
+
+"You are the meaning expressed." As the maxim says, "name-words extend as far as their objects," all things have names and there are people who know those names. Yet they do not necessarily know that You, the Inner Controller of every object, are the ultimate referent. Each word directly denotes an object in the world and, through that object, denotes You as well. In accordance with Jaimini's principle that there is no contradiction in direct reference where appropriate, words can also denote You directly in contexts whose primary purport is the Lord.
+
+"Not expressed by words" can first mean that because people do not know this extension of words to You, You remain unspoken by them. Moreover, You who establish and bear names are not Yourself confined by a name. The Upaniṣadic statement teaches: "Space is indeed the bearer of name and form; that which is within/beyond them is Brahman." Thus You are not subject, as ordinary persons are, to injunctions and prohibitions tied to social names and classifications, such as "a brāhmaṇa should sacrifice" or "a brāhmaṇa should not drink liquor."
+
+Again, "not expressed by words" can mean that even if all the Vedas and all living beings speak to the utmost of their ability, Your greatness cannot be finished in speech.
+
+"To create by words": the traditional teaching says that at the beginning Brahmā creates the names and forms of beings and the whole world of ritual actions from the very words of the Veda, and creates the gods and other classes accordingly. Thus Brahmā and the other creators, examining the descriptions received in the Veda, produce gods, sages, and the rest by uttering and applying the words appropriate to them.
+
+"Could they speak?" Even if they formed innumerable sentences from an infinity of words, they could not finish describing all Your auspicious qualities. That is the force of the question.
+</details>
 </details>
 
 ### ०१२ उलहुतन्नै नी
@@ -2236,6 +2864,50 @@ and yet remain separate in Thy divine form being their 'Aatma' (inner soul) and 
 चूऴल् उळ्ळ निऩ्ऩै-
 
 the unfathomable wondrous nature of Thine?
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**उलगु तऩ्ऩै** = लोगङ्गळै  
+**नी पडैत्ति** = नी स्रुष्टियागिऩ्ऱाय्;  
+**उळ् ऒडुक्कि वैत्ति** = (नित्यसनमित्तिगादि प्रळयाबत्तुक्कळिले अव्वुलगङ्गळैत्) तिरुवयिऱ्‌ऱिऩुळ्ळे ऒडुङ्गवैत्तु नीये नोक्का निऩ्ऱाय्।  
+**मीण्डु** = अदुमऩ्ऱियिल्  
+**उलगु तऩ्ऩे** = इव्वुलगत्तिऩुळ्ळे  
+**पिऱत्ति** = वन्दु अवदरिया निऩ्ऱाय्;  
+**ओर् इडत्तै अल्लै** = ओरिडत्तै इरुप्पिडमागवुडैयै ऎऩ्ऱु निर्णयिक्क मुडियादवऩायिरा निऩ्ऱाय्;  
+**उलगु** = प्रबञ्जम् मुऴुदुम्  
+**निऩ्ऩॊडु ऒऩ्ऱि निऱ्‌क** = (सरीरियाऩ) उऩ्ऩोडु (सरीरमाय्) अणैन्दु निऱ्‌क  
+**वेऱु निऱ्‌ऱि** = असादारण विक्रहगत्तोडु कूडि व्याव्रुत्तऩायिरा निऩ्ऱाय्;  
+**आदलाल् उलगिल्** = आदलाल् लोगत्तिले  
+**कुऴल् उळ्ळ निऩ्ऩै** = आच्चरियमाऩ पडिगळैयुडैय उऩ्ऩै  
+**यावलर् उळ्ळ वल्लवर्** = अऱियवल्लारार्?
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+जगत्कारणबूदऩाय्निऩ्ऱु नोक्कुमळवे यऩ्ऱिक्के असादारण विक्रहत्तोडुङ् गूडिवन्दवदरित्तु नोक्कुगिऩ्ऱ उऩ्बडिगळै अऱियवल्लार् आरुमिल्लै यॆऩ्गिऱार्। नाऩ्गामडियै, सूऴल् उळ्ळ निऩ्ऩै  उलगिल् यावरुळ्ळवल्लर्” ऎऩ माऱ्‌ऱि अन्वयित्तुक् कॊळ्ग। आच्चर्यमाऩ पडिगळैयुडैय उऩ्ऩै लौगिग पुरुषर्गळिल् अऱियवल्लार् आरुमिल्लै यॆऩ्ग। इऩि, निऩ्ऩै ऎऩ्बदऱ्‌कु ‘उऩ्ऩिडत्तिले’ ऎऩ्ऱु पॊरुळ्गॊण्डु उऩ्ऩिडत्तिले उळ्ळ सूऴलै आर् अऱियवल्लार्? ऎऩ्ऩवुमाम्। पडैत्ति-, वैत्ति, पिऱत्ति, निऱ्‌ऱि= इवै मुऩ्ऩिलै यॊरुमै विऩै मुऱ्‌ऱुक्कळ्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+You Yourself create the world; You draw it in and keep it within Yourself; then, astonishingly, You are born again within the very world You created. You are not confined to any one place. The world remains inseparably dependent upon You, yet You stand within it in another mode as though dependent upon it. Because of this, who can comprehend Your wondrous strategy with respect to the world?
+
+**Commentary:**
+
+The Āḻvār now begins to enjoy the glory of the Lord's incarnations.
+
+**Word-by-word gloss.** "You create the world" - You Yourself bring the universe into existence. "You draw it in and keep it within" - at dissolution You contract it and hold it within Your own body. "Again, within the world" - reversing that relation, within the very world created by You. "You are born" - You take birth as one of its inhabitants and descendants. "You are not one place" - You have all things as Your place and are not confined to a single locus. "The world stands one with You" - it remains inseparably established in dependence upon You through *apṛthak-siddhi*. "Yet You stand separately" - in incarnation You stand in it in a distinct embodied condition as though You were a dependent resident. "Therefore, Your design concerning the world" - this astonishing mode of Your relation to the universe. "Who can think it?" - no one can fully comprehend it.
+
+You are the creator of all the beings in the world; yet You Yourself are produced, as though a child, through Daśaratha, Vasudeva, and others who belong to the very class of creatures You created. That is one wonder. You place the whole world inside Your belly; yet within that world You accept particular places as Your dwelling. That is another wonder. Because the world is thus united with and dependent on You, and You in turn unite Yourself with it in incarnation, Your true nature is not easy to comprehend. In the previous pāsuram the Āḻvār said that You cannot be fully spoken; here he says that You cannot even be fully conceived.
+
+For "You are not one place," some give the philosophical interpretation: You cannot simply be called the cause, nor can You simply be called an effect. The first line stated two relations, and the second line gives two striking reversals of them. "You stand separately" is also explained as: You remain distinguished from the world by possessing an extraordinary, non-material divine auspicious form.
+
+In the fourth line the elders read "world" just as in the first three and understand "in the world." The case ending in "You" can be metrically inert, like the ending in the second line; or one may understand "because" in the earlier ending and here read "the wondrous strategy that exists in You." The elders also accept the syntax: "Who can inwardly comprehend You who possess this wondrous strategy?"
 </details>
 </details>
 
@@ -2417,6 +3089,47 @@ so it is
 
 www.azhwar.org
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**इऩ्ऩै ऎऩ्ऱु** = ‘नी इप्पडिप्पट्टवऩ्’ ऎऩ्ऱु  
+**सॊल्ललावदु** = सॊल्लक्कूडियदु  
+**यादुम् इल्लै** = ऒरु पडियुमिल्लै;  
+**उऩ् पिणक्कु उणर्न्द पॆऱ्‌ऱियोर्** = उऩ्ऩुडैय अवदारादि विषयङ्गळिल् आच्रिदर्क्कुम् अनाच्चरिदर्क्कु मुळ्ळ विवादत्तै अऱिन्दिरुक्कुम् महाऩ्गळ् (उऩ्ऩै)  
+**आदियुम्** = (विक्रक्षबरिक्रक्षम् पण्णिऩदऱ्‌कुक्कु) कारणत्तैयुम्  
+**नीर्मैयाल् निऩैक्किल् (अल्लदु)** = उऩ्ऩुडैय किरुबैयिऩाले नी अऱिविक्क इऱियुमदॆऴिय  
+**इट्टिडै पिऩ्ऩै केळ्वऩ् ऎऩ्बर् निऩ्ऩै** = नुण्णिय इडैयै युडैयळाऩ नप्पिऩ्ऩैप्पिराट्टिक्कु वल्लबऩाऩगक् कूऱुवर्गळ्; उऩ्ऩुडैय  
+**पिऩ्ऩै आय कोल मोडु** = सर्वविलक्षणमाऩ तिव्विय मङ्गळ विक्रक्षत्तैयुम्  
+**पेरुम् ऊरुम्** = तिरुनामङ्गळैयुम् तिव्यस्ताऩङ्गळैयुम्  
+**आर् निऩैक्क वल्लर्** = (मऱ्‌ऱैप्पडि) अऱिय वल्लारार्?
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+ऎम्बॆरुमाऩुडैय वैलक्षण्यत्तैयुम् अवदार रहस्यङ्गळैयुम् अवऩ् ताऩे काट्टिक्कॊडुक्किल् काणुमदॊऴिय स्वप्रयत्नत्ताले आर्क्कुम् काणमुडियादॆऩ्गिऱार्। “आगियञ्जोदियुरुवै अङ्गु वैत्तिरुङ्गुप्पिऱन्द” ऎऩ्ऱबडि तऩ्बडिगळिल् ऒऩ्ऱुम् कुऱैयामॆ ऎल्लावऱ्‌ऱोडुङ् गूडिवन्दु तिरुववदरित्तु निऱ्‌किऱ निलैयिले उऩ्बडिगळिल् एदावदॊरुबडियैयुम् परिच्चेदित्तु अऱिय मुडियादॆऩ्बदु मुदलडियिऩ् करुत्तु। उऩ्ऩाले *मयर्वर मदिनल मरुळप्पॆऱ्‌ऱ उऩ् विषयङ्गळै यॆल्लाम् नऩ्गऱिन्दुळ्ळ महाऩ्गळ् “मिदुनमे आच्रसणीयम्” (अदावदु पॆरुमाळुम् पिराट्टियुमाग इरुवरुमाऩ सेर्त्तियिले अडिमै सॆय्गै मुऱै) ऎऩ्ऱु सॊल्लुवार्गळ्- ऎऩ्बदु इरण्डामडियिऩ् करुत्तु। पिणक्कावदु - “पेरुमोरुरुवमुम् उळदिल्लै” ऎऩ्ऱु अनाच्रिदर्गळ् कूऱुवदुम्, “पेरुमोरायिरम् पिऱबलवुडैय वॆम्बॆरुमाऩ्” ऎऩ्ऱु आच्रिदर् कूऱवदुमाऩ इप्पडिप्पट्ट विवादम्: इदऩैयऱिन्दवर्गळॆऩ्ऱाल्, अनाच्रिदर्गळ् कूऱुवदु असम्बत्तमॆऩ्ऱुम् आच्रिदर्गळ् कूऱुवदे पॊरुत्तमुडैत्तॆऩ्ऱुम् सोदित्तऱिन्दवर्गळॆऩ्गै। “पिळ्ळैयायगोलम्” ऎऩ्ऱदु- इदर व्याव्रुत्तमाऩ विक्रहमॆऩ्ऱबडि। अऩ्ऱि, माऩिडसादिक्कुम् ” पिऱ्‌पट्टदाऩ् (हेयमाऩ) तिर्यक्कादि जादियिलेयाऩ तिरुमेऩि यॆऩ्ऩवुमाम्। “जन्म कर्मस मे तिव्यम्* ऎऩ्ऱु कीदैयिले अऱिवित्ताप्पोले नीऱे अऱिविक्किल् अऱियुमत्तऩैयॊऴिय मऱ्‌ऱैप्पडियाग अऱियमुडियादॆऩ्बदु ईऱ्‌ऱडियिऩ् करुत्तु। इप्पाट्टिऩ् मुडिविल् निऩैक्किले ऎऩ्ऱविडत्तु अल्लदु ऎऩ्ऱु कूट्टिक् कॊळ्ळवेणुमॆऩ्बर्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+There is no way at all to say, "You are precisely such-and-such." Those of mature understanding who have grasped the world's disputes concerning You call You the beloved husband of slender-waisted Nappiṉṉai. Yet Your form, Your sacred name, Your divine abode, and the primordial form that lies behind them - who can truly conceive these? If anyone does conceive them as they are, it is only by Your gracious nature.
+
+**Commentary:**
+
+The Āḻvār says that however apparently small or ordinary the births You assume may be, Your unique transcendence never leaves You.
+
+**Word-by-word gloss.** "There is no way to say 'such is He'" - no one can define You in any single manner. "Those who have understood Your controversy" - learned persons of sattvic disposition who know the disputes in the world concerning You. "They call You the husband of slender-waisted Piṉṉai" - they speak of You as the beloved of Nappiṉṉai Pirāṭṭi. "Then the form that is Yours" - Your uniquely distinguished divine auspicious body. "Name, town, and beginning" - Your sacred name, divine abode, and primordial causal form. "Who can think of them?" - who has the power to know them exactly as they are? "If one thinks" - if someone reflects on the truth in the manner of scripture. "By Your nature alone" - such cognition occurs solely through Your grace.
+
+You possess an essential nature, qualities, and majesty that no one can reach, and at the same time You assume forms resembling those of ordinary beings and mingle among them. Who, then, can define You by saying, "He is only such a one"? Yet there are people who deny You altogether and engage in quarrel about You. Persons of mature understanding, aware of that dispute, become captivated by Your *sauśīlya* and other qualities and say that You are the heroic cowherd, the lover of Nappiṉṉai, the simple maiden of the cowherd clan.
+
+Once this is understood, one must also recognize that Your divine body, sacred names, supreme abode, and original form there are all unlike the material counterparts found here, and that You descend without abandoning that distinctive nature. Even if the secret of incarnation is established again and again through many scriptural authorities, who can truly hold it in mind? If firm and believing cognition arises in this matter, that too must occur only through Your grace. We have stated the point briefly; it may be expanded with the relevant authorities.
+
+Some connect *yātum* with what follows and interpret: "Leaving everything else, they call You the beloved of Piṉṉai with the slender waist, the lover belonging to the cowherd community." The third line is also explained either with reference to all incarnations generally or specifically to the *vyūha* manifestations. The accusative ending in "You" can be merely metrical; it can also be understood as possessive, "Your...." Some supply an understood "unless" with the last line: "Unless one thinks through Your own gracious nature, who could otherwise think of You?"
+</details>
 </details>
 
 ### ०१४ तूय् मैयोहमायिनाय्
@@ -2543,6 +3256,55 @@ Puraanam)
 त्4रुतलङ्क3 चक्र (Naarasimha
 
 "Narayana who is in the center of the sun, seated on the lotus, adorned by beautiful armlets, ear rings, crown and garland, who has a golden physical form, who carries the conch and the discus, is to be meditated upon always"
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**तूय्मै योगम् आयिऩाय्** = संसारिगळ् अऴुक्कुडम्बु नीङ्गिप् परिसुत्तमाऩ अप्राक्रुद सरीरम् पॆऱुम्बडि अरुळ् सॆय्युमवऩे!  
+**तुऴाय् अलङ्गल् मऴैयाय्** = तिरुत्तुऴाय्मालै यणिन्दुळ्ळवऩे!  
+**आमै! आगि! आऴ्! कडल्! तुयिऩ्ऱ! आदिदेव!** = कूर्मरुबियाय् आऴ्न्द कडलिले तिरुक्कण् वळर्न्दरुळिऩ आदि तेवऩे!  
+**निऩ् नामदेयम्** = उऩदु तिरुनामङ्गळुक्कु वाच्यमाऩ कुसेष्टिदङ्गळ्  
+**इऩ्ऩदु ऎऩ्ऩ** = इऩ्ऩिऩ्ऩवै यॆऩ्ऱु सॊल्ल  
+**वल्लम् अल्ल आगिलुम्** = याम् समर्त्तर्गळल्लो मायिलुम्  
+**साम वेद कीदऩ् आय** = सामवेदत्तिले प्रदिबादिक्कप्पट्टवऩाऩ  
+**सक्र साबि अल्लैये** = कैयिले तिरुवाऴि यणिन्द परमबुरुषऩ् नीयेयिऱे (ऎऩ्ऱु सॊल्लवल्लोम्)
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+“नम् अवदार रहस्यत्तै नीर् अऱिन्दबडि यॆऩ्?” ऎऩ्ऱु ऎम्बॆरुमाऩ् तिरुवुळ्ळमाग, “प्रयोजनान्दरबरर्क्काग इदरसजादीयरागत् तिर्यक्योनियिले तिरुववदरित्तरुळिऩ तेवरीरुडैय कुणसेष्टिदङ्गळै अडियेऩ् परिच्चेदित्तु अऱियमाट्टेऩेलुम् अव्वडिवऴगु *वेदैगसमदिगव्यम्* ऎऩ्ऱऱिन्देऩ्” ऎऩ्गिऱार्। तूय्मै योगमायिऩाय्! = असित्संसर्क्कत्ताले असुत्तऩाऩ संसारिक्कु उऩ् “क्रुबैयाले अन्द असित्संसर्वर्क्कत्तै यऱुत्तु नित्यसूरिगळोडे सेर्त्तु उऩ्ऩै अनुबविप्पिक्कवल्ल सुत्तियोगत्तैयुडैयवऩे! ऎऩ्बडि। (निऩ्नामदेयम् इत्यादि।) नामदेयमावदु- कुणङ्गळैयुम्, सेष्टिगळैयुम् सॊल्लुगिऱ तिरुनामम्। आयिऩुम् इच्चॊल् इङ्गु इलक्कणैयाल् तिरुनामवाच्यमाऩ कुणसेष्टिदङक्ळैये सॊल्लक्कडवदामॆऩ्बर्। “निऩ्ऩामदेयमॆऩ्ऱु-वाच्यमाऩ कुणसेष्टिदङ्गळै तत्वाडगमाऩ सप्तत्ताले लक्षिक्किऱदु” ऎऩ्ऱ वियाक्कियाऩ सूक्ति काण्ग। उऩ्ऩुडैय ऎण्णिल् पल्गुणङ्गळैयुम् इऩ्बुऱु मिव्विळैयाट्टुगळैयु इवै यिवैयॆऩ्ऱु पगुत्तुच् चॊल्ल अडियेऩ् अमसमर्त्तऩेयागिलुम् ऎऩ्ऱवाऱु। सामवेद कीदऩाय सक्रबाणियल्लैये = नी परिक्रहित्तरुळिऩ कूर्मविक्रहम् सामान्यमाऩदल्लवॆऩ्ऱुम् साक्षात् सान्दोक्यसित्तमाय्क् कैयुन्दिरुवाऴियुमाऩ अदिरमणीय हिरण्मय विक्रहम् ऎऩ्ऱुम् अऱिन्देऩॆऩ्गै।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+You have become the pure Yoga; You wear the garland of sacred tulasī. Becoming a tortoise, O Primal Deity who reclines in the deep ocean, we are not capable of defining and declaring the sacred name that embraces all Your modes. Even so, are You not the wielder of the discus, the One sung in the Sāmaveda?
+
+**Commentary:**
+
+The Āḻvār says that even when You appear in an animal form, Your greatness cannot be finished in speech.
+
+**Word-by-word gloss.** "You became pure yoga" - You are the perfectly pure yoga. "You who wear a garland made of sacred tulasī leaves." "Becoming a tortoise" - taking the Kūrma incarnation. "In the deep ocean" - in the profound sea. "O Primal Deity who reclines" - O God who is the cause of all and who graciously rests in yogic sleep. "Your name" - the sacred designation of You who are thus manifold. "We are not able to say 'it is exactly this'" - we have no power to define it exhaustively. "Even so, are You not the wielder of the discus sung in the Sāmaveda?" - at least this much can be said: You are the Lord with the divine discus, celebrated by the Sāman chanters.
+
+"Pure yoga" can mean yoga performed without desire for limited reward, yoga directed to liberation. *Yoga* may mean meditation or a saving means: bhakti and prapatti. Because such yoga is a cause of purification for the individual self, it is itself described as pure. The tulasī garland, by contrast, indicates the Supreme Self as Lord of both vibhūtis and as the attainable goal. Thus the opening describes Him as both means and goal. One may also take *yoga* to mean the already-established saving means (*siddhopāya*), namely the Lord Himself. The second line then speaks of His incarnations undertaken to bestow various benefits.
+
+On "becoming a tortoise": in pāsuram 35, Periyavāccāṉ Piḷḷai, citing a Śruti phrase concerning a moving tortoise, explains a tortoise-form at the time of dissolution. Here, however, the commentator understands specifically the Milk-Ocean Kūrma incarnation.
+
+One may ask: "The Lord already reclined in the deep ocean before becoming the tortoise. How can the verse say 'becoming the tortoise, reclining in the ocean'?" Such non-chronological conjunction is common throughout the prabandhams: actions from different times are joined without intending temporal sequence; compare expressions such as "splitting the horse's mouth, passing between the twin trees, measuring the earth." Yet a temporal connection can also be found here, as Śrī Deśika's *Daśāvatāra Stotra* makes clear.
+
+Deśika poetically prays that the worlds be protected by the waves produced by the breath of the Supreme Lord sleeping immovably in the tortoise form while Mount Mandara rotates upon His back; the Milk Ocean, set in motion by those waves, becomes like a swing, and upon His serpent couch within it the Lord sports eternally together with Śrī. Thus Kūrma and the Lord's oceanic repose are poetically continuous.
+
+"O Primal Deity": the sense is that the Primal God assumed such an incarnation in response to the petitions of Brahmā and the other gods.
+
+On "we cannot say what Your name is": here "name" is explained as including the qualities and activities of the Lord in the tortoise form. Even if the opening lines state only some names, who can know and define a designation that comprehensively communicates all Your forms, qualities, and deeds during the churning of the Ocean of Milk - pressing down Mandara from above, supporting it from below, encouraging the gods and demons, and Yourself participating in the churning? If we cannot adequately tell the history of even this single incarnation, how could we know a "name" capable of expressing all the qualities and activities of Your long-lasting manifestations and of Your primordial state?
+
+"Are You not the discus-wielder sung in the Sāmaveda?" Since the Chāndogya Upaniṣad's meditation on the Person within the sun speaks of the lotus-eyed Lord, and that very Lord is the wielder of the discus, the expression can be understood in that way. In addition, the earlier portion of Sāmavedic tradition itself may directly celebrate Him as the discus-bearer. Śrī Deśika, in the *Saccaritra-rakṣā*, cites a Sāmavedic Upaniṣadic passage meaning: "O Lord even of Brahmā and all beings! Your purifying discus is spread everywhere; You, the Lord of the worlds, surround the bodies of all devotees through it." Other passages may likewise be consulted.
+
+The verse may also recall the story that, when the nectar obtained from churning the ocean was being distributed to the gods, the disguised Siṃhikeya entered among them; the Lord severed his head with the discus, producing the being known as Rāhu.
 </details>
 </details>
 
@@ -2732,6 +3494,51 @@ Sri Rama, the foremost of those upholding the cause of righteousness replied
 
 Thus it is extremely hard to comprehend fully the greatness of the Lord.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**अङ्गम् आऱुम्** = सीक्षै मुदलिय आऱु अङ्गङ्गळॆऩ्ऩ  
+**वेदम् नाऩ्गुम्** = (अङ्गियाऩ) नाऩ्गु वेदङ्गळॆऩ्ऩ (इवऱ्‌ऱुक्कु)  
+**आगि निऩ्ऱु** = प्रवर्त्तगऩाय् वेदङ्गळिऩुळ्ळे  
+**तङ्गुगिऩ्ऱ तऩ्मैयाय्** = सुप्रदिष्टिदमायुळ्ळ स्वरु पस्वाबङ्गळैयुडैयवऩे!  
+**तड कडल्** = महा समुत्तिरत्तिले  
+**पणम् तलै सॆम् कण् नाग अणै** = पडङ्गळिऩ् तलैयिले सिवन्द कण्गळै युडैयऩाऩ तीरुवऩन्दाऴ्वाऩागिऱ अणैयिले  
+**किडन्द** = कण्वळर्न्दरुळुगिऱ  
+**मल्गुसॆल्वम् सीरिऩाय्** = निऱैन्द सॆल्वत्तैयुम् कुणङ्गळैयुडैयवऩे!  
+**सङ्ग वण्णम् अऩ्ऩमेऩि** = सङ्गिऩुडैय वर्णम् पोऩ्ऱ तिरुमेऩियैयुडैयऩाय् (किरुदयुगत्तिल् तिरुववदरित्तु)  
+**सार्ङ्गबाणि अल्लैये** = (त्रेदायुगत्तिल् इक्ष्वागु कुलत्तिले) कैयुम् विल्लुमाय् वन्दु पिऱन्दवऩ् नीयेयऩ्ऱो?
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+वेदङ्गट्कुम् अवऱ्‌ऱिऩ् अङ्गङ्गट्कुमे विषयमागवल्ल स्वरूब स्वबावङ्गळैयुडैय नी आच्रिदर्गळै अनुक्रहिक्कैक्कागत् तिरुप्पाऱ्‌कडलिलेये तिरुक्कण् वळर्न्दरुळि, अदुदाऩुम् परदसै यॆऩ्ऩुम्बडि अङ्गु निऩ्ऩुम् पुऱप्पट्टु आच्रिदर् उगन्द रूबत्तैये उऩक्कु रूबमागक् कॊण्डु वन्दवदरित्ताय् ऎऩ्गिऱार्। अङ्गम् आऱुम् = सीक्षै, व्यागरणम्, सन्दस्, निरुक्तम्, ज्योदिषम्, कल्बम् ऎऩ वेदाङ्गळ् आऱु। अच्चुक्कळ्, हल्लुक्कळ् ऎऩ्ऩुम् अक्षरङ्गळै उच्चरिक्क वेण्डिय मुऱैगळुम्, अवै ऒऩ्ऱोडॊऩ्ऱु सेर वेण्डुम् मुऱैगळुम् सीक्षैयिल् सॊल्लप्पडुम्; प्रक्रुदि प्रत्ययङ्गळिऩ् पागुबाडुम्, अवऱ्‌ऱिऩ् अर्त्त विवेगमुम् वियागरणत्तिलुम् निरुक्तियिलुम् निर्णयिक्कप्पडुम्; कायत्री, त्रिष्टुप्, जगदी इत्यादि सन्दोबेदङ्गळ् सन्दङ्गळिल् कूऱप्पडुम्; वेदोक्त कर्मङ्गळैक् कालमऱिन्दु अनुष्टिक्क वेण्डुगैयाले अक्कालङ्गळै यऱिविक्कुम् ज्योदिषम्: आच्वलायनर्, आबस्तम्बर् मुदलिय महर्षिगळाल् सॆय्यप्पडट् कल्बङ्गळिल् वैदिग करुमङ्गळै अनुष्टिक्क वेण्डिय मुऱैमैगळ् विळक्कप्पडुम्। इप्पडिप्पट्ट आऱु अङ्गङ्गळोडु कूडिय वेदङ्गळ् नाऩ्गु। रुक्, यजुस्, सामम्, अदर्वणम् ऎऩ्बऩ। आग इन्द साङ्गवेदङ्गळालुम् ऎम्बॆरुमाऩुडैय स्वरूबस्पावङ्गळे प्रदिबादिक्कप्पडुगिऩ्ऱमै ऒऩ्ऱरैयडिगळाऱ्‌ कूऱप्पट्टदायिऱ्‌ऱु।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+Becoming the six limbs and the four Vedas, and abiding as the meaning within them; reclining upon the serpent-bed whose hoods and red eyes spread wide in the vast Milk Ocean; O One whose auspicious qualities overflow through the presence of Śrī, whose body is like the hue of a conch - are You not the wielder of Śārṅga?
+
+**Commentary:**
+
+The Āḻvār now turns with delight to the form that reclines in the Ocean of Milk.
+
+**Word-by-word gloss.** "Six limbs" - the six Vedāṅgas beginning with phonetics. "Four Vedas" - the Ṛgveda and the other three. "Having become and stood as these, abiding within them" - appearing as these scriptures and being their inner meaning; alternatively, being the One who must be known through them alone. "The vast ocean" - the expansive Milk Ocean. "The serpent-bed" - the beautiful body of Ādiśeṣa, with hoods spread and red eyes. "One who lies there" - the Lord reclining upon that couch. "One whose excellence overflows with wealth" - the One whose auspicious qualities become full through Periya Pirāṭṭiyār. "A body like the color of the conch" - a divine form comparable to a white conch. "Are You not Śārṅgapāṇi?" - You are indeed the bearer of the Śārṅga bow.
+
+In Paramapada the Lord is praised by countless divine utterances. When He comes to the Ocean of Milk, He makes Himself accessible to the verbal service of Brahmā and the other gods by becoming, as it were, the very words of the six Vedāṅgas and four Vedas. He is also the cosmic-form Inner Controller of all the deities spoken of by those texts. In order that those gods may have an opportunity to submit their difficulties, He graciously reclines in the Milk Ocean.
+
+Ādiśeṣa spreads his hoods above Him like a canopy, his eyes reddened and blazing with protective vigilance: countless fierce demons and rākṣasas have obtained enormous boons, and Śeṣa, as it were, fears what offense they might attempt against our Lord. On the lovely body of that serpent, made into a couch, the Lord shines, highly honored by Periya Pirāṭṭiyār and therefore overflowing in auspicious glory. That very Lord is Śārṅgapāṇi.
+
+On "overflowing with wealth": as in expressions such as "the wealthy Nārāyaṇa," *wealth* here means Pirāṭṭi herself. In the Milk Ocean it is necessary to mention His union with her.
+
+One might ask how the Lord famed for His dark form can be said to have a body resembling the color of a conch. The Lord is also described as white in the Kṛta age. Furthermore, as in the poetic description "whose charming form is starred by showers of spray from the waves of the Milk Ocean," the whiteness of milk spread all around Him can make His form appear conch-colored. Another interpretation takes "conch-colored swan" as alluding to His Haṃsa incarnation. Since scripture establishes that in the Haṃsa incarnation He taught the Vedas, the opening phrase "becoming the six limbs and four Vedas" fits that sense as well.
+
+Some understand "Śārṅgapāṇi" as recalling the Rāma incarnation. It is equally possible to take it as the famous reclining Śārṅgapāṇi of Kuḍantai.
+</details>
 </details>
 ### ०१६ तलैक्कणत्तुकट् कुऴम्बु
 
@@ -2870,6 +3677,60 @@ by either direct meaning of words or by the implied purport or significance, can
 मलैक्कणङ्कळ् पोल् उणर्त्तुम् माट्चि निऩ्ऱऩ् माट्चिये
 
 Thy avataaras and their beauty, like the mountains are hard to scale and essentially reflect Thy greatness.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**तलैक्कणम्** = मुदऩ्मैबॆऱ्‌ऱ तेवगणमॆऩ्ऩ  
+**तुगळ्** = क्षुत्रमाऩ सदावरगणमॆऩ्ऩ  
+**कुऴम्बु सादि** = मिच्रयोऩिगळाऩ मनुष्य तिर्यक्जादिगळॆऩ्ऩ इवऱ्‌ऱिले  
+**सोदि** = अप्राक्रुदमाऩ तेजस्सोडे कूड  
+**तोऱ्‌ऱम् आय्** = तिरुववदरित्तु  
+**निलैक्कणगङ्गळ् काण** = (तेवादिगळ् मात्तिरमे यऩ्ऱिये) स्तावरङ्गळुम् (उऩ्ऩै) अऩुबविक्कुम्बडि  
+**वन्दु निऱ्‌ऱि** = वन्दु निऱ्‌किऱायागिलुम्  
+**एलुम् नीडु इरुम् कलै कणङ्गळ्** = नित्तियमाय् विरिन्दवैयाऩ वेदसास्तिर समूहङ्गळ्  
+**सॊल् पॊरुळिऩाल्** = अबिदानव्रुत्तियालुम्  
+**करुत्तिऩाल्** = ताम्बर्य व्रुत्तियालुम्  
+**निऩैक्क ऒणा** = (उऩ् पॆरुमैगळै) निऩैक्कवुम् माट्टामल्  
+**मलै कणङ्गळ् पोल् उणर्त्तुम् माट्चि** = पर्वद समूहङक्ळ्बोल् अबरिच्चेत्यमाग अऱिविक्कुम् वैलक्षण्यमाऩदु  
+**निऩ् तऩ् माट्चिये** = उऩ्ऩुडैय वैलक्षण्य मॆऩ्ऩुमित्तऩै
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+तिरुप्पाऱ्‌कडलिल् निऩ्ऱुम् तेव मनुष्यादि योनिगळिले अवदरित्तु रक्षिप्पदु मात्तिरमेयऩ्ऱि स्तावरबर्यन्दमाऩ नाल्वगै स्रुष्टिगळिलुम् अवदरित्तु नी उऩ्ऩै सर्वानुबयोक्यऩाग, आक्किऩालुम् सास्त्तिरङ्गळाऩवै परिच्चेदित्तु अऱियमाट्टादबडियऩ्ऱे उऩ्ऩुडैय अवदार वैक्षैण्य मिरुप्पदु ऎऩ्गिऱार्। मनुष्यादिगळुक्कु मेऱ्‌पट्ट तेवगणत्तैत् तलैक्कणमॆऩ्गिऱदु क्षुत्रगणङ्गळागिय स्तावरादिगळैत् तुगळ्गण मॆऩ्गिऱदु। मनुष्यगणङ्गळुम् तिर्यक्कणङ्गळुम् कुऴम्बु सादि यॆऩप्पडुम्। तेवगणङ्गळ् पुण्ययोनियाय्, स्तावरङ्गळ् पाबयोनियाय् इरुप्पदु पोऩ्ऱिये मनुष्य तिर्यक्जादिगळिरण्डुम् पुण्यबाब मिच्रयोनिगळागैयाले कुऴम्बुसादि ऎऩ्गै उसिदम्; आग इन्नाऩ्गु योनिगळिलुम् *अजायमानो पहुदा विजायदे* ऎऩ्ऱबडि पिऱन्दरुळुमिडत्तु “आदियञ्जोदि युरुवै यङ्गुवैत्तिङ्गुप् पिऱन्द” ऎऩ्ऱबडि अप्राक्रुद तिव्यसंस्तानत्तोडे पिऱन्दरुळिऩबडियैक् कूऱुवदु मुदलडि। स्तावर जादियिल् ऎम्बॆरुमाऩ् पिऱन्दऩै युण्डोवॆऩ्ऩिल् उण्डु; कुम्जाम्रमाय् (-अदावदु सिऱियदॊरु मामराय्)त् तिरुववदरित्त वरलाऱु पुराण प्रसित्तम्। इप्पडि तिववदरित्तु, निलैक्कण्गळ् काणवन्दु निऱ्‌ऱियेलुम् = तेवादिगळ् मात्रमिल्लामल् स्तावरङ्गळुम्गूड उऩ्ऩै अनुबविक्कुम्बडि नी वन्दु निऩ्ऱायागिलुम्, निलैक् कणगङ्गळ् - असैयामल् निलैनिऱ्‌कुम् रासिगळ्, स्तावर समूहङ्गळ्। नी इप्पडि ताऴनिऩ्ऱालुम् वेदम् मुदलिय सास्त्रङ्गळाऩवै उऩ् वैभवत्तै ऒरुबडियालुम् परिच्चेदिक्कमाट्टामल्, पर्वद समूगङ्गळै वर्णिक्कप् पुगुन्द वॊरुवऩ् अवऱ्‌ऱैप् परिच्चेदित्तु वर्णिक्कमाट्टादे ऒरु समुदाय रूबेण वर्णिक्कुमाबोले वर्णिक्कुमित्तऩै यल्लदु वेऱिल्लै यॆऩ्गिऱार् नीडिरुङ् गलैक्कणगङ्गळ् इत्यादियाल्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+Appearing as a radiant manifestation among the highest hosts, the minute, the mixed middle orders, and the various classes, You descend so that even the groups of stationary beings may behold You. Even when You stand thus among them, Your greatness is like ranges upon ranges of mountains: the vast assemblies of sciences, whether by the direct meanings of their words or by their intended purport, can only indicate it, never fully conceive it. Such indeed is the majesty of Your majesty.
+
+**Commentary:**
+
+The Āḻvār says that even the magnificence present in the Lord's seemingly smallest incarnations is as unreachable by speech as that of His great incarnations.
+
+**Word-by-word gloss.** "The highest host" can mean the excellent class, namely the hosts of gods. "The particle/minute" means the exceedingly small or low. "The mixed mass" means an intermediate class. "Class" indicates these various species. "Appearing as light" means appearing within such births outwardly as individual selves do. "The stationary groups come to see" means even immobile plants are given occasion to experience Him when He descends to this world. "Even when You stand so" - even in such a lowly manifestation. "Your majesty" - Your greatness. "Long and vast assemblies of arts/sciences" - the great masses of śāstras. "By the intended sense of their verbal meanings" - by both direct denotation and the purport derived from it. "Unable to conceive" - incapable of measuring it as 'so much and no more.' "Like ranges of mountains" - they can only reveal immense piled-up masses that no one can survey in every detail. Such is the greatness they indicate.
+
+You appear like the many kinds of individual souls born among divine hosts, among stationary species such as the aśvattha tree, and among human and animal classes, each experiencing the fruits of its karma. Though You are unknowable even to the unfailing immortals, You make Yourself perceptible even to plants, whose awareness is so hidden and slight that one might almost call them devoid of knowledge. Even while standing in such an apparently low condition, all the disciplines spread through every time and region of the world could assemble together and devote themselves solely to speaking of You, yet they would not finish. Seeing that direct verbal statement is insufficient, they may attempt at least to indicate Your greatness through implication and intended purport; still they can only point to it like mountain piled upon mountain, never display every part without remainder. Who then can know Your greatness as it really is?
+
+In the Rāma incarnation the Lord even concealed His divine status from Himself in the mode expressed by "I regard Myself as a man." Yet in that very condition, trees and waters without manifest intellectual life are described as languishing when deprived of His presence: "even the trees are withered, though bearing flowers and shoots," "the rivers have heated waters," and the pools and lakes likewise suffered. Therefore when He was near, they must have flourished and rejoiced. If even such beings experienced the accessibility and gentle condescension of that incarnation, can the greatness produced by those qualities be fully known or spoken?
+
+Among gods, animals, humans, and plants, the divine host is highest; hence it is called the "head-host." There are many divine groups - Vasus, Rudras, Ādityas, Maruts, Sādhyas, Siddhas, Gandharvas, Kinnaras, and others - so the plural idea of a host is appropriate. *Tukaḷ*, "dust" or a tiny particle, may indicate the beings smallest in manifest intelligence, such as plants whose faint cognitive manifestation is like the light of a firefly. The "mixed mass" may then denote the animal and human classes. The word "class" can be carried backward over all of them.
+
+Alternatively, "mixed class" can mean births produced by a mixture of merit and sin; "particle/blemish class" a sinful birth; and "head-host" a meritorious birth. Or "mixed class" can mean species produced by union of male and female, in contrast to higher divine hosts not born in that fashion, while "particle" denotes the still lower order. Our doctrine accepts that even individually formed earth, water, and the like in differentiated creation are presided over by selves. Bhagavān can even manifest as a great mountain or as sacred waters such as Puṣkara. "Appearing as light" then means that He enters these births without outwardly appearing different from the jīvas inhabiting such forms.
+
+Only the confused middle class, one might say, becomes confused about these incarnations; hence perhaps it is called the "mixed/confused class." In fact some animals possess natural discrimination, for example knowing what is proper food and what is not, in ways that can surpass human behavior. Even the still lower stationary beings seem to have been granted by the Lord a hidden power of responding to His presence.
+
+Some take "appearing as light" to teach that in every incarnation the Lord appears with His non-material divine auspicious body. If one then says that even when He is born in a low species He shines as pure radiance and makes even trees aware, the conclusion that His majesty cannot be exhausted is certainly true. Yet the following phrase "even if You stand [thus]" is less natural on that reading. The intended contrast is rather: though You are in truth radiant, You stand within various classes in a manner resembling beings that know only a little of immediate necessities and nearby things and are described as possessing merely internal, obscured awareness together with pleasure and pain; even then Your majesty is immeasurable.
+
+On "by the verbal meaning and purport": a word has its directly established meaning, or an extended meaning reached by *lakṣaṇā*; that is its verbal meaning. Beyond this lies the intended import or implication. Even where the stated meaning is one, many consequences can be understood from it. If scripture says that the Lord is the cause of the world, it follows without explicit repetition that He is omniscient and omnipotent. If it says that serving Him is liberation, one understands also the abode in which Lord and servants dwell, their divine bodies, the enjoyable objects and instruments of enjoyment, blissful experience, and other details. The Vedas cannot state everything explicitly and therefore convey many matters by intended purport, just as the sacred Aṣṭākṣara implies service to Bhagavān's devotees, dependence, and forms of *kaiṅkarya*.
+
+"Unable to think" is a phonetic contraction of "unable to conceive." Some construe it adverbially, "because it cannot be conceived" or "without being able to conceive," and end the sentence with "the assemblies of sciences cannot conceive." More naturally it qualifies the mountain ranges: Your greatness is indicated as though by ranges that themselves cannot be mentally encompassed. "Your majesty" is the subject; "a majesty that makes known [only in such fashion]" is the predicate.
 </details>
 </details>
 
@@ -3033,6 +3894,60 @@ www.azhwar.org
 
 "That form desired by the devotees, which destroys effects of all unrighteous actions, that lotus eyed Lord's divine face I am going to see today"
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**आदि तेवऩे** = सर्वगारण पूदऩाऩ पॆरुमाळे!  
+**एगमूर्त्ति आय्** = (परमबदनिलयऩाऩ) परवासु तेवमूर्त्तियाय्  
+**मूऩ्ऱु मूर्त्ति आय्** = सङ्गर्षण, प्रत्यम्न, अनिरुत्तर्गळागिऱ मूऩ्ऱु मूर्त्तियाय्  
+**मुदलायिरम्** = तिरुच्चन्द विरुत्तम्  
+**नालु मूर्त्ति आय्** = प्रदागम्, पुरुषऩ्, अव्यक्तम्, कालम् ऎऩ्ऩुमिवऱ्‌ऱै सरीरमागक्कॊण्ड नालु मूर्त्तियाय्  
+**नऩ्मै सेर् पोगम् मूर्त्ति आय्** = विलक्षणमाय्प् पोगत्तक्कु अर्हमाऩ मूर्त्तियाय्  
+**पुण्णियत्तिऩ् मूर्त्ति आय्** = पुण्यमे वडिवुगॊण्डदॊरु मूर्त्तियाय्  
+**ऎण् इल् मूर्त्ति आय्** = (इप्पडि) ऎण्णिऱन्द (पल पल) मूर्त्तियाय्  
+**नलम् कडल्** = नल्ल तिरुप्पाऱ्‌कडलिल्  
+**कागम् मूर्त्ति सयऩम् आय् किडन्दु** = तिरुवऩन्दाऴ्वाऩुडैय तिरुमेऩियैप् पडुक्कैयाग वुडैयवऩाय्क् कण् वळर्न्दरुळि  
+**मेल्** = अदुक्कुमेले  
+**आग मूर्त्ति आय वण्णम्** = अडियार्गळ् उगन्द उरुवमागिय अर्च्चरवदारमाय् अवदरित्त तऩ्मै  
+**ऎऩ् कॊल्** = ऎऩ्ऩायिरुन्ददु।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+परवासुदेव मूर्त्तिया यिरुन्दुगॊण्डु नित्यविबूदियै निर्वहित्तुम्, व्यूहम् मुदलाग स्तावर जन्मबर्यन्दमागत् तिरुववदरित्तु लीलाविबूदियै निर्वहित्तुम् पोरुगिऱ इवै ओरॊऩ्ऱे सास्त्रङ्गळुक्कु अविषमायिरुक्क, अदुक्कुमेले तमरुगन्द तॆव्वुरु मव्वुरुवन्दाऩाय् सर्वसुलबऩाय् सर्वसहिष्णुवाय् सर्वजन समारात्यऩाय् अर्च्चावदार रूबियाय्त् तऩ्ऩै अमैत्तु निऩ्ऱ तऩ्मै ऎऩ्ऩे! ऎऩ्ऱु अदु तऩ्ऩिले उळ्गुऴैगिऩ्ऱार्। “मेल् आगमूर्त्तियाय वण्णम् ऎऩ्गॊल्!”- कीऴ्क्कूऱिय पऱ्‌पल तिरुवुरुवङ्गळै एऱ्‌ऱुक् कॊण्डदुमल्लामल् इप्पडिप्पट्ट सर्वात्मना परदन्द्रमाऩ तॊरु निलैमैयै एऱ्‌ऱुक्कॊण्डविदु ऎऩ्ऩ सौलप्प परमगाष्टै! ऎऩ उळ्गुऴैगिऱबडि आदिदेवऩे! = जगत्तुक्कॆल्लाम् आदिगारणमायिरुक्किऱ नी कार्यवर्क्कत्तुक्कुळ्ळे अदिक्षुत्रऩायिरुप्पाऩॊरु सेदनऩुडैय विरुप्पत्तुक्किणङ्गि नडप्पदु ऎऩ्ऩ वित्तगम्! ऎऩ्ऱु केट्किऱबडि।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+O Primal Deity, cause of the universe! Reclining in the good Milk Ocean with the body of the serpent as Your couch, You then become the auspicious single form, the three forms, the four forms, forms for enjoyment, forms connected with merit, and forms without number - and finally become the arcā form. What is the wonder of this mode of Yours?
+
+**Commentary:**
+
+This pāsuram turns to contemplation of the Lord's *arcā* manifestations.
+
+**Word-by-word gloss.** "O Primal Deity" - O Lord of all, cause of the universe. "With the serpent's body as the couch" - using the bodily portion of Ādiśeṣa as a bed, or possessing that serpent couch. "In the good ocean" - the auspicious Milk Ocean. "Reclining there." "Above/beyond that" - proceeding further. "The auspicious single form," "three forms," "four forms," "a form for enjoyment," "a form of merit," and "countless forms" - all the many divine manifestations. "Becoming an *arcā* form" - assuming the worshipful installed image. "What is this manner?" - why, or what a wonder, that You do so.
+
+Earlier teachers explain the first three lines as an expansion of *para*, *vyūha*, and *vibhava*, after which the verse marvels: "Having become all these forms, why also become the arcā form?" That explanation may certainly be accepted, and with it the syntax through the word "above" is straightforward.
+
+Yet those manifestations have already been treated in earlier pāsurams. We therefore understand this verse as taking them as the background for introducing *arcā*, and the first two lines as enumerating the many incarnational forms now present in arcā. That is appropriate in a pāsuram specifically about worshipful images. The forms installed as arcā are not unrelated new beings; the same *para*, *vyūha*, and *vibhava* forms graciously consent to stand as arcā.
+
+Thus the "single form" can be Para-Vāsudeva. There is a reckoning of "three forms" as Saṅkarṣaṇa, Pradyumna, and Aniruddha. Since Vāsudeva also has a distinct *vyūha* manifestation in addition to Para-Vāsudeva, one can count four *vyūha* forms, yielding "four forms." The elders also explain "four forms" as the four principles connected with the functions of the *vyūhas*: Pradhāna, Puruṣa, Avyakta, and Time.
+
+"Joined with goodness": unlike other manifestations that appear for a limited historical period, arcā forms remain permanently accessible for all people to serve. Scripture and Ācārya teaching describe the Lord in arcā as "worthy of worship, enduring all, the worshiped Self whose condition is wholly dependent on the worshiper." He tolerates all offenses and bestows sanctifying grace; therefore "joined with goodness" can qualify all arcā forms. Some attach it only to the "form of enjoyment."
+
+The *vibhava* forms too possessed a special goodness because they could be seen with ordinary eyes in a human-like manner. Because such historical manifestations are accessible especially to those possessing accumulated merit, they can be called "forms of merit." Others restrict that phrase to the most eminent *vibhavas*, Rāma and Kṛṣṇa. Still others say the incarnations are "forms of merit" because, through their own conduct, they established dharma. The expression "form of enjoyment" can denote those manifestations whose very fruit is the enjoyment of the Lord.
+
+"Countless forms" includes, in accordance with the Gītā's "As people approach Me, so do I respond to them," all forms such as Śrīnivāsa, Varada, Raṅganātha, and innumerable others.
+
+The verse can also be interpreted wholly within arcā practice. In a household one may have a single worshipful form; in a public temple there can be distinctions such as the fixed principal image (*mūla-mūrti*), festival image (*utsava-mūrti*), reclining image, and others. A "bhoga-mūrti" is a form such as Bhoga Śrīnivāsa. In worship we offer various kinds of enjoyment: bathing and anointing directly touch the divine body; waving of lamps and similar acts are offered from a distance as ceremonials; food offerings are presented for consumption. Thus there are tactile, honorific, edible, and other modes of enjoyment. Some divine forms receive all these services; some are adorned and brought forth to grant merit to those who behold them; some repose upon a ceremonial couch. The categories may be examined in this fashion.
+
+"Serpent body" specifies the bodily portion of Ādiśeṣa other than the hooded canopy. *Cayanam āy* means "becoming the couch"; *āy* is an absolutive form and may even bear a causative nuance, "making [it] into a couch." "Āga-mūrti" can be read through *yāga*, worship, hence "the form for ritual worship," the arcā-mūrti.
+</details>
 </details>
 
 ### ०१८ विडत्तवायॊरायिरम् इरायिरङ्गण्
@@ -3176,6 +4091,58 @@ in the ocean of milk
 पटुत्त पायल् -
 
 on the spread bed
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**वेलै वण्णऩे** = करुङ्गडल् वण्णऩाऩ ऎम्बॆरुमाऩे!  
+**विडत्त** = विषत्तैयुडैत्ताऩ  
+**ऒरु आयिरम् वाय्** = ओरायिरम् वाय्गळिऩिऩ्ऱुम्  
+**इरु आयिरम् कण्** = ईरायिरम् कण्गळिऩिऩ्ऱुम्  
+**वॆम् तऴल्** = वॆव्विय तऴलै  
+**विडुत्तु** = पुऱप्पडविट्टुक्कॊण्डु,  
+**वीऴ्वु इलाद पोगम्** = ऒरु कालुम् विच्चेदमिल्लाद पगवनऱुबवत्तैयुडैयऩाय्  
+**मिक्क सोदि** = मिगुन्द ज्योदिस्सैयुडैयऩाय्  
+**विदाऩम् आय्** = मेऱ्‌कट्टिबोऩ्ऱ पडङ्गळिऩुडैय  
+**मेल्** = मेऱ्‌पुऱत्तिले  
+**तॊक्क** = तिरळ्दिरळायिरुक्किऱ  
+**सीर्** = अऴगै  
+**तॊडुत्तु** = तॊडुत्तु  
+**पौवम् नीर्** = समुत्रजलत्तिले  
+**पडुत्त** = पडुक्कैयाग अमैन्द  
+**अरा अणै पायल् पळ्ळि कॊळ्ळदु** = तिरुवऩन्दाऴ्वाऩागिय सयगत्तिले पळ्ळिगॊण्डरुळुम् तऩ्ऩै  
+**ऎऩ् सॊल्** = ऎत्तिऱम्!
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+कीऴ् “नागमूर्त्ति सयऩमाय्” ऎऩ्ऱुम् “तडङ्गल्बणत्तलैच् चॆङ्गणागणैक् किडन्द” ऎऩ्ऱुम् क्षीरसागरसयनम् प्रस्तुदमाऩवाऱे तिरुवुळ्ळम् अङ्गे आऴङ्गाऱ्‌पट्टु अन्निलैयिले अबिनिवेसादिसयम् तोऱ्‌ऱ अरुळिच्चॆय्गिऱार्। “विडत्तवायॊरायिर मिरायिरङ्गण् वॆन्दऴल् विडुत्तु” ऎऩ्ऩुमळवाल् “आङ्गारवारमदु केट्टु अऴलुमिऴुम् पूङ्गाररवु” (नाऩ्मुगऩ् तिरुवन्दादि।) ऎऩ्ऱ अर्त्तत्तै अरुळिच्चॆय्दबडि। आबत्तु नेरुवदऱ्‌कु प्रसक्तियऱ्‌ऱ इडत्तिलुङ्गूड आदरादि सयत्तिऩाल् आबत्तै अदिसङ्गित्तुक् काप्पिडुन्दऩ्मै नित्यसुरिगळुक्कॆल्लाम् उण्डायिरुक्कच् चॆय्देयुम् तिरुवऩन्दाऴ्वाऩुक्कु अदु विसेषित्तिरुक्कुमाय्त्तु। वीऴ्वु इलाद पोगम् = “सॆऩ्ऱाल् कुडैयाम् इरुन्दाल् सिङ्गासऩमाम् निऩ्ऱाल् मरवडियाम्। नीळ्गडलुळ्- ऎऩ्ऱुम्, पुणैयामणिविळक्काम् पूम्बट्टाम् पुल्गु मणैयान् दिरुमाऱ्‌करवु।” ऎऩ्ऱबडि पहुमुगमागत्तिरुमाल् तिऱत्तिल् किञ्जित्करिक्कुम् तऩ्मैयिऩाल् पगवदनुबवमागिऱ पोगत्तिऱ्‌कु ऎप्पोदुम् विच्चेदमिल्लादवऩ् ऎऩ्गै। मिक्क सोदि = पगवदनुबवम् माऱादे सॆल्लुमवर्गट्कु विलक्षणमाऩदॊरु जेस्सु उण्डागक् कडवदिऱे; अदऩैच् चॊल्लुगिऱदु।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+O Lord dark as the ocean! Above You, from a thousand poison-bearing mouths and two thousand eyes, hot flames pour forth; the body that does not fall below as the couch is arranged with masses of splendor and brilliant jewels, forming a canopy. Why do You choose to recline upon the spread-out bed of that serpent-couch in the ocean waters?
+
+**Commentary:**
+
+The Āḻvār had just marveled that the Lord who reclines upon the serpent in the Milk Ocean becomes the many arcā forms. Now, when he examines the very manner of the serpent-couch itself, he finds that equally astonishing and turns to it directly.
+
+**Word-by-word gloss.** "O ocean-colored One" - O Lord with the dark hue of the sea. "Above" - high over You as You recline. "A thousand venomous mouths" and "two thousand eyes" - the mouths and eyes of Ādiśeṣa. "Releasing fierce flame" - emitting hot fire. "The unfailing body" - the portion of the serpent's body not lying below as the couch. "With abundant radiance" - adorned with highly luminous jewels. "Accumulated beauty" - beauty densely arranged in a cluster. "Joined and made into a canopy" - the hoods spread above as a ceiling. "The serpent-couch." "In the waters of the ocean." "The bed spread out" - the lower bodily portion stretched as a mattress. "Why do You lie there?" - what astonishing reason is there for this repose?
+
+You hear the pleas of the immortals and resolve to descend in order to free them from danger. Yet why do You Yourself lie in the middle of the Milk Ocean while Your bed, Ādiśeṣa, pours venom and flame from a thousand mouths and two thousand eyes? If You recline upon the serpent in the cool Milk Ocean to soothe the heat of Your divine body, which suffers out of compassion on seeing the distress of the jīvas, how can You endure a couch that emits poison and fire from so many mouths? Is the cool Milk Ocean a remedy for the heat of the flame, or is the flame somehow a remedy for the coldness of the Milk Ocean?
+
+What danger could threaten You, the omnipotent giver of fearlessness? Why require the fortress of the Milk Ocean? Why must Ādiśeṣa use blazing fire to keep enemies such as demons and rākṣasas from approaching? Why lie as though asleep at all? The Āḻvār marvels at all these apparent contradictions. He also delights in the striking contrast between the Lord's dark divine body and the whiteness of the Milk Ocean around it.
+
+"Unfailing enjoyment/body" could in another context mean one whose enjoyment of Bhagavān never ceases. Here, however, because the phrase is connected with the formation of the canopy, it is more fitting to understand *bhogam* as the serpent's body. That sense of *bhoga* is well known. "Abundant radiance" refers to the jewels on his heads. The radiant gems flash so as to dispel darkness, and the foreheads marked with clustered designs shine together; this dense ornamental beauty is "accumulated splendor." The ornamental mark can be understood as the *svastika*-like marking on the hood.
+
+Some take "becoming a canopy" with an ellipsis of case relation and construe it as "above the hoods that became the canopy." But because Ādiśeṣa with one portion of his body becomes the couch and with another the canopy, it is quite natural simply to read "the serpent who became the canopy." Similar direct syntactic relations should be preferred where possible.
+
+The verbal participles "releasing" and "arranging" both culminate in the final action of spreading out the couch. "O ocean-colored One" may mean not only "One with the color of the sea" but also "One whose very nature is ocean-like in depth and gravity." In that sense the Āḻvār says: how could someone like me ever understand the intention of One whose nature is as unfathomable as the ocean?
 </details>
 </details>
 
@@ -3340,6 +4307,56 @@ www.azhwar.org
 
 The Lord has Garuda the eagle on His flag to indicate to all sufferers that "He is the protecter- ". Aside from this, He also assumes Garuda as His vehicle so that He can reach the devotees when they need Him.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**मिऩ्गॊळ् नेदमियाय्** = तेजस्वियाय् विळङ्गानिऩ्ऱुळ्ळ तिरुवाऴियैयुडैय पॆरुमाऩे!  
+**पुळ् अदु आगि** = हंसरूबियाय् अवदरित्तु  
+**वेदम् नाऩ्गुम्** = नाऩ्गु वेदङ्गळैयुम्  
+**ओदिऩाय्** = उबदेसित्तरुळिऩाय्,  
+**अदु अऩ्ऱियुम्** = अदुवुमल्लामल्,  
+**पुळ्ळिऩ् वाय् पिळन्दु** = (उऩ्ऩै विऴुङ्गुवदाग वायैत् तिऱन्दुगॊण्डु वन्द) पगासुरऩुडैय वायैक् किऴित्तु (अवऩै मुडित्तु विट्टु)  
+**पुळ्गॊडि पिडित्त पिऩ्ऩरुम्** = पॆरिय तिरुवडियै त्वजमागप् पिडित्तदुमल्लामल्  
+**पुळ्ळै** = अप्पॆरिय तिरुवडियै  
+**ऊर्दि** = वरहनमागक्कॊण्डु सॆल्ला निऩ्ऱाय्  
+**आदलाल्** = इप्पडि पलवगैयाऩ रक्षणोबायङ्गळैच् चॆय्दरुळा निऱ्‌कच् चॆय्देयुम्  
+**कडल्** = तिरुप्पाऱ्‌कडलिले  
+**पुळ्ळिऩ् पगै मॆय्** = करुडजादिक्कुप् पगैयॆऩ्ऱु तोऱ्‌ऱुम्बडियाऩ तिरुवळर् ताऴ्वाऩुडैय तिरुमेऩियिले  
+**किडत्तल्** = पळ्ळिगॊळ्वदै  
+**कादलित्तदु** = विरुम्बिप्पोवदागिय  
+**ऎऩ्गॊल्** = ऎऩ्ऩ तिरुवुळ्ळत्ताले?
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+कीऴ्प् पाट्टिल् “पौवनीररावणैप् पडुत्तबायल् पळ्ळिगॊळ्वदॆऩ्गॊल्?” ऎऩ्ऱु- एदुक्कागत् तिरुप्पाऱ्‌कडलिल् कण्वर्ळन् दरुळानिऩ्ऱाय्? ऎऩ्ऱु ऎम्बॆरुमाऩै नोक्कि विऩविय आऴ्वारैक् कुऱित्तु अप्पॆरुमाऩ् “आऴ्वीर्! संसारिगळै रक्षिप्पदऱ्‌कागत्ताऩ् नाम् इक्किडै किडैक्किऱोम्” ऎऩ्ऱरुळिच् चॆय्य; अदुगेट्ट आऴ्वार्, ‘पहुमुगमाग संसारिसेदनर्गळै रक्षित्तरुळिऩ नी रक्षणक्रुत्यत्तिले इऩ्ऩुम् सेषम् वैत्तिरुक्किऱायो? पण्डै ऎल्लाम् सॆय्दरुळिऱ्‌ऱे! आयिरुक्क, ऒऩ्ऱुम् सॆय्यादवऩ् पोलवुम् इऩ्ऩुम् पल सॆय्यक् कूडियवऩ् पोलवुम् तिरुप्पाऱ्‌ कडलिले वन्दु कण्वळर्न्दरुळ्वदु ऎऩ्ऩो? ऎऩ्गिऱार्। “पुळ्ळदागि वेदाऩ्गु मोदिऩाय्” ऎऩ्ऱु- प्रमाणत्तैक् कॊडुत्तबडियैयुम्, “पुळ्ळिऩ्वाय् पिळन्दु” ऎऩ्ऱु - प्रमेयबूदऩाऩ तऩ्ऩैक् कॊडुत्तबडियैयुम् सॊल्लिऱ्‌ऱायिऱ्‌ऱु। इप्पडिप्पडट् रक्षणम् ऎऩ्ऱैक्को सॆय्यप्पट्टदागिल् इऩ्ऱैक्कुम् मेलुळ्ळ कालत्तुक्कुम् ऎऩ्ऩायिऱ्‌ऱु? ऎऩ्ऱु सङ्गिप्पार्क्कु इडमऱुम्बडियरुळिच् चॆय्गिऱार्। पुट्कॊडियित्यादि, ताऩ् रक्षणत् तॊऴिलॊऩ्ऱिलेये तीक्षिदऩ् ऎऩ्बदु तोऩ्ऱक् कॊडिगट्टिक् किडक्किऱबडि आबत्तु अडैन्दवर्गळ् अऩैवरुम् तऩ्बक्कलिले वन्दु कारियङ् गॊळ्ळुम्बडि रक्षण तर्मत्तैत् तॆरिविक्कैक्कागविऱे पॆरिय तिरुवडियै तव्जमागक् कॊण्डिरुक्किऱदु। करुडऩै त्वजमागक् कॊण्ड मात्तिरत्ताल् ऎऩ्ऩागुम्? ऎऩ्ऱु सङ्गिप्पार् तॆळियुमाऱु अरुळिच् चॆय्गिऱार् पुळ्ळैयूर्दि ऎऩ्ऱु। आच्रिदर्गट्कु आबत्तु नेर्न्दाल् पऱवैयेऱिक् कडिदोडिक् काप्पिडुमवऩ् यल्लामल्; पुळ्ळै ऊर्दि- आच्रिदर् आबन्नराय् इरुन्दविडङ्गळिले वन्दु उदवुगैक्कु अवऩै वाहनमागक्कॊण्डु नडन्दा निऩ्ऱाय्,  ऎऩ्गै। ऊर्दि- ऊर्गिऩ्ऱाय् ऎऩ्ऱबडि। “पुट्कॊडिप् पिडित्त पिऩ्ऩरुम्” ऎऩ्ऱु इप्पोदैय पाडमिरुन्दालुम् “पुट्कोडिप् पिडित्ति पिऩ्ऩरुम्” ऎऩ्ऱे प्रासीनमुम् सुत्तमुमाऩ पाडमॆऩ्ऱु अऴगिय मणवाळच् चीयर् अरुळिच् चॆय्यक्केट्टिरुक्कै। ऊर्दि ऎऩ्ऱदु पोलवे पिडित्ति ऎऩ्ऱदुम् ‘पिडिक्किऩ्ऱाय्’ ऎऩ्ऱ पॊरुळुडैय मुऩ्ऩिलैयॊरुमै निगऴ्गाल विऩैमुऱ्‌ऱु। आगवे, “पुळ्ळदागि वेद नाऩ्गुमोदिऩाय्,अदऩ्ऱियुम् पुळ्ळिऩ्वाय् पिळन्दु पुट्कॊडिबिडित्ति, पिऩ्ऩरुम् पुळ्ळैयूर्दि” ऎऩ्ऱिङ्ङऩे मूऩ्ऱु वाक्यार्त्तमागक् कॊळ्ळुदल् सिऱक्कुमॆऩ्ग। पिऩ्ऩरुम् ऎऩ्ऩदु- अऩ्ऱियुम् (अबिस) ऎऩ्ऱबडि। आदलाल् ऎऩ्ऱदु- इप्पडियॆल्लाम् सॆय्दिरुक्कच् चॆय्देयुम् ऎऩ्ऱबडि- अर्त्त स्वारस्यत्तुक्काऩ सप्तत्तै सॆरुक्कुवदु उसिदमेयामॆऩ्ग। इप्पडि पहुमुगमाग रक्षगत्वत्तै वॆळिप्पडुत्तिक्कॊण्डु रक्षणैग तीक्षिदऩाय् ऎऴुन्दरुळियिरुक्कच् चॆय्देयुम् तिरुप्पाऱ्‌कडलिले वन्दु कुळिरिले किडप्पदेऩ्? ऎऩ्ऱु हार्द तात्पर्यम्। पॆरियवाच्चाऩ् पिळ्ळै वियाक्कियाऩत्तिल् इप्पाट्टिऩ् अन्वयक्रमम् सिऱिदु माऱुबट्टिरुप्पिऩुम् सुगुमारमदिगळिऩ् सौगरियत्तुक्काग इङ्ङऩे याम् उरैत्तोमॆऩ्ऱुणर्ग। कीऴुम् मेलुम् इङ्ङऩे यामॆऴुदु मिडङ्गळिल् इदुवे समादागमॆऩ्ऱु कॊळ्ग। कडल् पुळ्ळिळ् पगै मॆय् किडत्तल् कादलित्तदु ऎऩ्गॊल्?- ऎऩ्ऱु माऱ्‌ऱि अन्वयित्तुक्कॊळ्ग। नित्यसूरिगळिल् तलैवरायुम् ऎम्बॆरुमाऩुक्कु अन्दरङ्ग किङ्गरर्गळायुमुळ्ळ पॆरिय तिरुवडि तिरुवनन्दाऴ्वाऩ्गळुक्कु उण्मैयिल् पगैमैयॆऩ्ऩ प्रसक्तिदाऩुमिल्लैयेयागिलुम् करुडजादिक्कुम् सर्प्पजादिक्कुम् उलगवियऱ्‌कैयिले पगैमै काणप्पडुवदुबऱ्‌ऱि “पुळ्ळिऩ्बगै” ऎऩ्ऱु अरुळिच् चॆय्दार्। वियाक्कियाऩत्तिलुम्- “सामान्य त्रुष्टियाल् पार्त्ताल् तिरुवडिक्कु सहजसत्रुवॆऩ्ऩलायिरुक्किऱ तिरुवऩन्दाऴ्वाऩ्मेले” ऎऩ्ऱु अरुळिच्चॆय्दुळ्ळमै काण्ग।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+O wielder of the radiant discus! You became that very bird, the Swan, and taught the four Vedas. Beyond that, though You split open the beak of the bird Bakāsura, You take the bird Garuḍa as Your banner, and thereafter make that bird Your vehicle. Since You show such affection for birds, why did You delight in reclining in the ocean upon the serpent, the bird's true enemy?
+
+**Commentary:**
+
+The Āḻvār marvels once more, in another fashion, at the Lord's reclining upon the serpent.
+
+**Word-by-word gloss.** “O wielder of the radiant discus!” — O One who possesses the divine discus filled with splendor. “Becoming that bird” — incarnating as that bird, the Swan. “You taught the four Vedas” — You instructed Brahmā in all four Vedas. “And not only that”: “the bird’s mouth” — the beak of the bird Bakāsura; “splitting it” — tearing it into two and destroying him. Yet “You hold a bird as Your banner” — You take Garuḍa himself as Your standard. “And afterwards,” furthermore, “the bird as Your vehicle” — You make Garuḍa Your mount. “Therefore,” when You possess such affection for a bird, “why is that?” — why is there something seemingly contrary to it? Namely, “toward the bird’s true enemy,” the serpent, “reclining in the ocean”: why did You become exceedingly fond of lying upon him in the ocean?
+
+You did not remain one thing while the bird was another; You actually incarnated as a bird and taught all the Vedas to Brahmā. Thus You, the embodiment of the Veda, made a bird that too is identified with the Veda Your own banner. It is true that, despite such attachment to birds, You once split a bird’s beak. Let that instance stand aside. In general Your special affection for the bird is clear, for You also delighted in making Garuḍa Your vehicle. Why then, with all this, did You show such great love for the bird’s enemy and lie upon him in the ocean? Will You say that the serpent is not really his enemy? No: he is indeed described as the bird’s “true enemy,” as though enmity itself had taken bodily form. This is a poetic, relish-filled utterance (*rasokti*).
+
+The Āḻvār’s deeper intent is this. You make Your whereabouts known at all times to Brahmā and the other gods and to those in this world by taking as Your banner Garuḍa, who flies at immense height; You stand bearing the divine discus in Your hand; You incarnate in forms such as the Haṃsa to give instruction; and You incarnate with astonishing strength of arm to destroy the wicked. What benefit, then, did You intend by reclining on the king of serpents in the Milk Ocean? Can fatigue incurred by one divine body be relieved by another divine body that lies down elsewhere? Indeed, can fatigue arise for You at all? Does reclining in the middle of the ocean itself confer some benefit on the subjects of the world? Who can even enjoy the sight of You there, when the immortals themselves cannot easily approach You? The pāsuram marvels through questions such as these.
+
+In the expression *atanriyum*, the conjunctive particle *-um* is to be connected with “having split.” Some great teachers have stated that the preferable reading is *piṭitti* (“You hold”), and that reading deserves acceptance. Even if the text is read *piṭitta*, it can mean “even after having taken [him as Your banner].” The point is: not content merely to make Garuḍa Your standard, You also made him Your vehicle so that You might hasten swiftly to bestow grace.
+
+“Meyppakai” means one who is genuinely an enemy. Since both Periya Tiruvaḍi, Garuḍa, and Ādiśeṣa are Nityasūris, one might doubt whether real hostility can exist between them; “true enemy” forestalls that doubt at the level of their assumed bodily species: once one appears as a bird, why should there not be the conventional hostility between bird and serpent? In reality there is no enmity between those Nityasūris. The inner sense is that the *mey*, the bodily form, merely appears in the guise of an enemy.
+
+When did the Haṃsa incarnation occur? Just as the Lord assumed the form of Hayagrīva in order to destroy Madhu and Kaiṭabha and restore the Vedas to Brahmā, so, when an asura named Gomukha had stolen those Vedas from Brahmā, the Lord incarnated as a Fish, recovered them, then appeared as a Swan and, possessing the capacity symbolized by the swan to separate essence from what is non-essential, taught them in a beautiful voice. This account may also be seen in places such as Periyāḻvār Tirumoḻi 1.9.10.
+</details>
 </details>
 
 ### ०२० कूशमॊन्ऱु मिन्ऱि
@@ -3464,6 +4481,53 @@ The waters of the ocean containing the deity Varuna's weapons, alternatively the
 एचवऩ्ऱु -
 
 The devotees of the Lord being ridiculed by those who do not know His true Greatness saying that "your Lord became a turtle".
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**मुऩ्** = अनादिगालमाग।  
+**वेलैनीर्** = समुत्रजलत्तिले  
+**कूसम् ऒऩ्ऱुम् इऩ्ऱि** = सिऱिदुम् कूसादे  
+**मागणम्** = तिरुवऩन्दाऴ्वाऩै  
+**पडुत्तु** = पडुक्कैयाग विरित्तु  
+**पोगिऩ्ऱदेवर् वन्दु पाडक् किडन्ददुम्** = स्तोत्तरम् पण्णुवदऱ्‌कॆऩ्ऱु अमैन्द प्रह्मादि तेवर्गळ् वन्दु पाडुम्बडि समनित्तरुळिऩबडियैयुम्  
+**अऩ्ऱु** = तेवर्गळुक्कागक् कडल् कडैन्द अक्कालत्तिल्  
+**पासम् निऩ्ऱ नीरिल् वाऴुम् आमैयाऩ केसवा (ऎऩ्ऱु) एस नी किडन्द आऱुम्** = “वरुण पासङ्गळ् किडक्किऱ कडलिलेवाऴ्गिऩ्ऱ आमैयॆऩ्ऩुम् क्षुत्र जन्दुवागप् पिऱन्द केसवऩे!” ऎऩ्ऱु (अविवेगिगळ्) एसुम्बडि किडन्दबडियैयुम्  
+**तेऱ** = अडियेऩ् नऩ्गुदॆरिन्दु कॊळ्ळुम्बडि  
+**कूऱु** = (ऎऩक्कु) अरुळिच् चॆय्यवेणुम्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+प्रयोजनान्दबरराऩ नाऩ्मुगऩ् मुदलाऩोर् ऎन्दत् तिरुप्पाऱ्‌कडलिले तिरुक्कण् वळर्न्दरुळुगिऱ मेऩ्मैदाऩे नीर्मैक्कु ऎल्लै निलमायिरानिऩ्ऱदु; अमरर्क्कु अमुदमळिक्कक् कडल् कडैन्दबोदु मन्दरमलैयैत् ताङ्गुवदऱ्‌काग आमैयाग उरुवॆडुत्त नीर्मैदाऩे मेऩ्मैक्कु ऎल्लै निलमायिरागिऩ्ऱदु; इवऱ्‌ऱैप् पिरित्तु ऎऩ्नॆञ्जिले नऩ्गुबडुम्बडि अरुळिच्चॆय्यवे अरुळिच् चॆय्यवेणुमॆऩ्गिऱार्। क्षीरसागरसयनव्रुत्तान्दम् मुऩ्ऩडिगळिल् कूऱप्पडुगिऱदु; कूर्मावदाग व्रुत्तान्दम् पिऩ्ऩडिगळिल् कूऱप्पडुगिऱदु। क्षीरसागरसयनम् परत्वप्कासगमायिऩुम् प्रयोजनान्दाबर्गळुम् वन्दु किट्टित् तुदिक्कलाम्बडि ऎम्बॆरुमाऩ् तऩ्ऩै अमैत्तुक्कॊण्डु किडक्किऱबडियै नोक्किऩवाऱे “इप्पडियुम् ऒरु ऎळिमै उण्डो?” ऎऩ्ऱु उळ्गुऴैयुम्बडि यिरुन्दलालुम्, आमैयाय्प्पिऱन्द पिऱवि ऎल्लार्क्कुम् एसुगैक्किडमायिरुन्दालुम् तेवदेवादि तेवऩाऩ परमबुरुषऩ् *अजायमानो पहुदा विजायदे* “पल पिऱप्पाय् ऒळिवरु मुऴुनलम्” इत्यादिप्पडिये तण्णिय पिऱवियिऱ्‌ पिऱन्द विडत्तुम् परत्वम् कुऩ्ऱामऱ्‌ पॊलियनिऱ्‌पदे! ऎऩ्ऱु ईडुबडुम्बडियायिरुत्तलालुम्, मऱ्‌ऱुळ्ळार्क्कुप् परत्वम् तोऩ्ऱुमिडत्तिल् ऎळिमैयुम्, ऎळिमै तोऩ्ऱुमिडत्तिल् परत्वमुम् इव्वाऴ्वार्क्कुत् तोऩ्ऱा निऩ्ऱदाय्त्तु। ऎल्ला अवदारङ्गळिलुम् परत्वसौलप्यङ्गळ् ऒऩ्ऱुक्कॊऩ्ऱु तोलादे वीऱु पॆऱ्‌ऱिरुक्कुमॆऩ्बदुवे इप्पाट्टिऩ् उळ्ळुऱै। सौलप्यत्तोडु इणङ्गाद परत्वमुम्, परत्वत्तोडु इणङ्गाग सौलप्यमुम् ऒरुबॊरुळाग मदिक्कत् तक्कवैयल्लवागैयाल् इरण्डॊडुङ् गूडि निऱ्‌कुम् निलैये मॆच्चत्तक्कदामॆऩ्ग। पासम् निऩ्ऱ  नीरिल्- जलरासिक्कु अदिष्टान तेवदै वरुणऩागैयालुम्, अव्वरुणऩुक्कुप् पासम् आयुदमागैयालुम् “पासम् निऩ्ऱ नीर्” ऎऩप्पट्टदु। “पासऩ् निऩ्ऱ” ऎऩ्ऱुम् पाडमुण्डाम्; पासऩ् =वरुणऩ्। इऩि, “पासम् निऩ्ऱ नीरिल्” ऎऩ्बदऱ्‌कु, “परमबदत्तिऱ्‌काट्टिल् प्रेमस्तलामऩ कडलिले” ऎऩ्ऱुम् पॊरुळ् अरुळिच् चॆय्वर्। पासम् ऎऩ्ऱदु आसै; ‘परमबत्तिऱ्‌काट्टिलुम् इन्द नीर्निलमे नमक्कु पोक्यमाऩ इडम्’ ऎऩ्ऱु ऎम्बॆरुमाऩ् आसैप्पडत्तक्क नीर् ऎऩ्ऱबडि।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+O Keśava, who became the turtle that lives in the waters it loves! Without the slightest hesitation, You once spread the excellent serpent in the waters of the ocean and reclined there while the gods, celebrated by the world as its lords, came and sang Your praise. But in that turtle-incarnation You lay in a way that invited ridicule. Tell me how You lay so, that I may understand it clearly.
+
+**Commentary:**
+
+Let it be that He reclined there in such majesty that all the gods came and praised Him. The Āḻvār now marvels instead: why did He assume a lowly birth and lie beneath the mountain as a turtle?
+
+**Word-by-word gloss.** “O Keśava who became a turtle” — O Lord of Brahmā and Rudra, who incarnated as the Kūrma. “Living in the water that is beloved” — dwelling within the waters with attachment to them. “Without even a little shrinking or embarrassment.” “The ocean-water”; “the excellent serpent” — the noble serpent Ādiśeṣa; “spreading him out.” “The gods who stand so that the world speaks of them [as lords]” — Brahmā, Rudra, and the others who are celebrated as rulers of the worlds; “coming and singing” — approaching the shore and praising You. “You formerly lay” — You reclined there in the Milk Ocean. “But then,” in the Kūrma incarnation, “in a manner fit to be mocked” — lying in a way that all could deride. “Tell me the manner in which You lay, so that I may understand it clearly.”
+
+“Without any hesitation” admits several shades of relish. You had no fear because You knew that no deceitful asura, however magical, could do anything to You, the supreme master of māyā. You had no concern that lying upon a serpent who emits poison and flame could injure You. You did not shrink from sleeping for however long in cold water. Your divine body is so delicate that even the touch of the flower-like hand of Lakṣmī can make it seem to wilt, yet You did not hesitate to let the roaring ocean’s waves and spray strike it. Nor did You feel any reluctance at abandoning immersion in the supreme bliss of Paramapada and floating in this little pool of an ocean within the realm of prakṛti. The phrase “without shrinking” may be carried syntactically forward and connected with each successive action.
+
+“Pēca ninra” may be understood as in expressions like “Śiva who stands so as to be spoken of,” that is, those gods whose eminence the world proclaims. Earlier teachers also give another construction: “while the ocean-water spoke,” i.e. while the sea roared. On that reading, the roar of the ocean and the praise of the gods sound together, and the Lord is shown lying there with affection even for the sea itself.
+
+The conjunctive *-um* in “having lain” normally calls for another corresponding *-um*. Accordingly some supply it mentally in “the manner in which [You also] lay.” Or one may understand the idiom as one does in a sentence such as “as soon as he went, he returned.” Then the sense is: no sooner had You lain in a way that all the great ones praised than You subsequently lay in a contrary way that made You liable to ridicule.
+
+“Pāca ninra” may be construed as “in waters that became the object of Your affection, even more than Your Paramapada.” Alternatively it may qualify the turtle: “the turtle that became an object of special affection to me.” Another explanation takes *pāśa* literally as the noose, the weapon of Varuṇa, the presiding deity of water: “in the water where the noose-bearing Varuṇa abides.”
+
+“O Keśava who became a turtle”: even if that particular turtle-form is no longer before me now, You who once became that turtle are here; therefore tell me what it meant. It is fitting enough that You reclined while Brahmā and the others bowed and praised You, without any diminution of Your transcendence. But a birth as a turtle, a creature unable to remain apart from water and apparently regarding life in water as its highest good, and Your lying in that condition, are outwardly matters that anyone might mock. “What is the meaning of this?” asks the Āḻvār. Compare the reference to the sleeping turtle in pāsuram 14.
+
+Even when You came into the Milk Ocean and became supremely accessible, Your *saulabhya* was manifest but Your *sauśīlya*, Your gracious mingling with the lowly, had not yet appeared in its fullest brilliance. Therefore You were born as a turtle, went underneath wherever the churning mountain Mandara was ordered to move, supported it from below, and even delighted to be commanded and directed in that fashion by gods and asuras alike. The pāsuram is to be savored with this deeper intention.
 </details>
 </details>
 
@@ -3640,6 +4704,54 @@ Puranam 1-9-65)
 
 "O' Lord, all of us devas who have been vanquished by the asuras, take to Thee as our only refuge, engrossed as we are in praying to Thee only"
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**कुरङ्गै** = वाऩरप्पडैगळै  
+**आळ् उगन्द ऎन्दै !** = उगन्द आट्कॊण्ड नायऩे!  
+**अरङ्गऩे** = श्रीअरङ्गनादऩे!  
+**अऩ्ऱु** = (तुर्वास महर्षियिऩ् साबत्तिऩाले तेवर्गळ् सॆल्वमिऴन्दु वरुन्दि उऩ्ऩैच् चरणम् पऱ्‌ऱि निऩ्ऱ) अऩ्ऱु  
+**तरङ्गम् नीर् कलङ्ग** = अलैगळैयुडैय समुत्रमाऩदु कलङ्गवुम्  
+**मा निलम् कुलङ्ग** = पॆरिय पूमियाऩदु कुलुङ्गवुम्  
+**मागणम् नॆरुङ्ग कलाय्** = वासुगि यॆऩ्ऩुम् नागत्तै अऴुन्दच् चुऱ्‌ऱि  
+**नी कडैन्द** = (कडलै) नी कडैन्दरुळिऩ कालत्तिले  
+**निऩ्ऱ** = अरुगे निऩ्ऱु कॊण्डिरुन्द  
+**सूरर्** = मिक्क पराक्रमसालिगळॆऩ्ऱु पेर्बॆऱ्‌ऱ तेवासुर प्रप्रुदिगळ्।  
+**ऎऩ् सॆय्दार्** = ऎऩ्ऩ कारियम् सॆय्दार्गळ्  
+**इदु** = इव्विषयत्तै  
+**वेऱु** = विसेषित्तु  
+**तेऱ** = नाऩ् तॆरिन्दु कॊळ्ळुम्बडि  
+**कूऱु** = अरुळिच् चॆय्यवेणुम्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+इन्दिरऩ् मुदलिय तेवर्गळिऩ् वेण्डुगोळुक्किणङ्ग मन्दर मलैयैमत्ताग  नाट्टि- वासुगि नागत्तैक् कडैगयिऱागच् चुऱ्‌ऱिक्कडल् कडैन्दबोदु तेवर्गळ् असुरर्गळ् मुदलियोर् ताङ्गळ् कयिऱ्‌ऱै वलित्तुक् कडैवदागक् कैवैत्तु क्षणगालत्तिऱ्‌कुळ् इळैदबुदुप्पोय् कैवाङ्गिऩवाऱे ‘नीङ्गळ् वॆऱुमऩे इरुङ्गळ्’ ऎऩ्ऱु अवर्गळैच् चुगमाग उट्कारवैत्तु विट्टु ऎम्बॆरुमाऩ् ताऩे असहायऩाय्क् कडैन्दु तलैक्कट्टियिरुक्कच् चॆय्देयुम् “तेवदैगळ् कडल्गडैन्दार्गळ्” ऎऩ्ऱु नाट्टार् तेवदैगळुक्कु विजयप्पुगऴ् कूऱुमाऱु अवर्गळै अबिमानित्तदुम्, - अदिमानुषक्रुत्यङ्गळैच् चॆय्दु इरावणऩैत् तॊलैत्तदॆल्लाम् तऩ्ऩुडैय तिव्यसेष्टिदमायिगच्रुक् सॆय्देयुम्। ‘वानर वीरर्गळ् इलङ्गैयैप् पॊडिबडुत्तिऩार्गळ्’ ऎऩ्ऱु उलगत्तार् अवर्गळ् तलैयिले विजयप्पुगऴै एऱिट्टुगूऱुमाऱु अवर्गळै अबिमानित्तदुम्- ऎऩ्ऩ आसरिद पक्षबादम्! ऎऩ्ऱु विस्मप्पडुगिऱार्गळ्। कडल् कडैन्दविदम् मिगवुम् पयङ्गरमायिरुन्ददु ऎऩ्गैक्काग, “तरङ्ग नीर् कलङ्ग, कुऩ्ऱुसूऴ् मरङ्गळ् तेय, मानिलम् कुलुङ्गक् कडैन्दबोदु” ऎऩ्गिऱार्। सर्प्प जादिक्कु वासगमागिय मासुणम् ऎऩ्ऱसॊल् इङ्गु वासुगि यॆऩ्ऱु सिऱप्पुप् पॊरुळैत् तन्ददु। कलाय् = सुलावि ऎऩ्ऱबडि: सुलावुदल्- सुऱ्‌ऱुदल्। इप्पडि नी कडैन्द कालत्तिले, “नाङ्गळ् पराक्रमसालिगळ्” ऎऩ्ऱु सॆरुक्कि मार्बुदट्टिक् किडप्पवर्गळाऩ तेवर्गळ् “कडलिल् निऩ्ऱुम् अमुदम् किळर्न्दु वरुवदु ऎप्पोदो!” ऎऩ्ऱु ताङ्गळ् उणवु पॆऱुङ्गालत्तै ऎदिर्बार्त्तु अक्कडलैये नोक्किक् कॊण्डिरुन्ददु तविर समुत्रमदन कारियत्तुक्कु उऱुप्पाग ऒरु कारियमुम् सॆय्यविल्लै; सॆय्ददुण्डागिल् पिराऩे! नीये सॊल्लिक्काण्; मन्दरमलैक्कु अदिष्टानमा यिरुन्दार्गळा? वासुगिक्कु नल्लसक्तियुण्डाम्बडि वरमळित्तार्गळा? अल्लदु कडै कयिऱ्‌ऱैत्ताऩ् सऱ्‌ऱुप्पिडित्तु वलित्तार्गळा? ऎऩ्ऩदाऩ् सॆय्दार्गळ्? अवर्गळ् सॆय्ददु ऒऩ्ऱुमिल्लै। (अप्पडि यिरुक्कच् चॆय्ददेयुम् ‘तेवर्गळ् कडल् कडैन्दार्गळ्’ ऎऩ्ऱु नाडॆङ्गुम् पुगऴुम्बडि अवर्गळै अबिमानित्तदु ऎऩ्ऩ आच्रिद पक्षबादम्! ऎऩ्ऱ वियप्पु उळ्ळुऱै।)
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+O Raṅganātha! O my Father who delighted to take the monkey host as Your army! On that day, when You wound the serpent tightly around the mountain, so that the billowing ocean churned, the trees around the mountain were ground away, and the great earth itself trembled—when it was You who churned, what did those heroes, the gods and asuras who stood there, actually do? Tell me distinctly, so that I may understand. This gracious manner of Yours is indeed extraordinary!
+
+**Commentary:**
+
+The preceding Kūrma episode already suggests this truth: the work was really Yours, yet through Your extraordinary *sauśīlya* You arranged that the glory should accrue to those who had sought Your help. Recollecting the Rāma incarnation, in which the same gracious trait shone forth, the Āḻvār becomes delighted.
+
+**Word-by-word gloss.** “O Raṅganātha!” — O Lord of Śrīraṅgam. “O my Father who delighted to rule/take the monkeys” — O my Lord who lovingly accepted the vānaras as Your army. “On that day,” when the gods prayed to You, “the excellent serpent,” Vāsuki, “winding him tightly around” — wrapping him firmly as the churning-rope; “the water with waves being agitated” — so that the ocean was churned into confusion; “the trees surrounding the mountain being worn away” — all the trees around Mandara being ground down; “the great earth trembling” — shaken by the force of the churning. “When You churned” — when You Yourself were the actual churner of the ocean — “what did the heroes who stood there do?” What, in truth, did the gods and asuras, the supposedly heroic participants, accomplish? “Tell me, so that I may understand.” “This is different indeed” — this gracious mode of Yours is singular and extraordinary.
+
+In the previous pāsuram the Āḻvār called “Keśava!” and asked a question, but no reply came. He may then have reflected: “The Lord of Brahmā and Rudra is somewhere with that transcendent form; even if He answers, the sound may not reach my ears. Yet the very One who reclines in the Milk Ocean now reclines here before me as Raṅganātha. I shall ask Him directly here, and ask at greater length.” Hence the address “O Raṅganātha!”
+
+It was You who placed Mandara on Garuḍa and brought the mountain to the ocean. It was You who wound the serpent around it. It was You who supplied such strength that neither the mountain nor Vāsuki would perish before the task was finished. Could the gods and asuras themselves really have churned with instruments possessing such power? Without You the mountain would not even have moved and no waves would have risen. Therefore You Yourself went beneath as the Tortoise and supported the mountain; above it You assumed an immense form and pressed it down; You entered into the bodies of the gods and asuras and empowered them; and, at the final point, You directly seized the churning-rope with Your own divine hands, churned vigorously, and brought forth the nectar. Those “heroes” merely stood there and witnessed it. Yet who received the fame? The story spread as though the gods had churned the ocean and as though they were the heroes. That was Your grace.
+
+The Rāma incarnation offers the same example. In Janasthāna You destroyed Khara and the fourteen thousand rākṣasas with him in half a *muhūrta*. What monkey assisted You then? Later, because the monkeys wished to become Your army in gratitude for the immense benefit You conferred through their search for Sītā, You assigned them a great share in the battle and thereby glorified them. You even said in effect, “O lord of the monkey-host, if I wished, I could slay all of them with the tip of My finger.” The intent is: “I require no one. I alone can accomplish the entire destruction with the tip of My finger. Even now, if you wish, you may return with your army to Kiṣkindhā. Or enter the enemy army with this entire host and oppose it; I am capable of destroying them all even with you included.” Such was Your own power. Yet You honored those who had attached themselves to You, because Your great quality is to care not whether Your own independent glory seems diminished, so long as greatness comes to those who have sought refuge in You. The Āḻvār savors precisely this.
+
+Some also construe “tell me—different indeed” as “tell me this in a specially distinct and detailed way.”
+</details>
 </details>
 
 ### ०२२ पण्डुमिन्ऱुमेलुमायोर् पालनाहि
@@ -3795,6 +4907,52 @@ The Lord of the mother earth
 www.azhwar.org
 " For Thee, Bhoo Devi and Sri Devi are two consorts" The second (conjunction) indicates indirectly also Neela Devi.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**पण्डुम् इऩ्ऱुम् मेलुम् आय्** = मूऩ्ऱु कालङ्गळिलुम् कैविडादे निऩ्ऱु रक्षित्तरुळुमवऩागैयाले  
+**ञाऩम् ऎऴुम्** = उलगङ्गळैयॆल्लाम्  
+**मण्डि उण्डु** = (प्रळय वॆळ्ळम् कॊळ्ळादबडि) विरुम्बि अमुदु सॆय्दु  
+**ओय् पालऩ् आगि** = ऒप्पऱ्‌ऱ सिऱु कुऴन्दैयाय्  
+**आलिलै तुयिऩ्ऱ** = आलन्दळिरिले कण्वळर्न्दरुळिऩ  
+**आदिदेवऩे !** = मूल पुरुषऩे!  
+**वण्डु** = वण्डुगळाऩवै  
+**किण्डु** = (मदुवुक्काग वन्दु) कुडैयुम्बडियाऩ  
+**तण्दुऴाय् अलङ्गलाय्** = कुळिर्न्ददिरुत्तुऴाय् मालैयै अणिन्दवऩे!  
+**सीर् कलन्द पुण्डरीग पावै सेरुम्मार्ब!** = अऴगु सेर्न्द तामरै मलरिऱ्‌पिऱन्द पॆरिय पिराट्टियार् वन्दु पुणरुम्बडियाऩ तिरुमार्बैयुडैयवऩे!  
+**पूमि नादऩे!** = पूमिप्पिराट्टिक्कु नादऩे! (ऎऩ्ऱु ईडुबडुगिऱार्।)
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+ऎल्ला वुलगङ्गळैयुम् कॊळ्ळै कॊळ्ळ वन्द प्रळय कालत्तिले वसिष्ट सण्डाळ विबागम् पारामल् ऎल्लारैयुम् तिरुवयिऱ्‌ऱिले वैत्तु नोक्किऩ उऩक्कु आच्रियदर्गळ् विषयत्तिले वात्सल्यमुळ्ळमै ऒरु वियप्पो? ऎऩ्गिऱार् इप्पाट्टिल्। अनाच्रिदर्गळ् ऎऩ्ऱु ऒरुवरैयुम् विलक्कामल् आच्रिदर्गळोडु मैयमागवे अवर्गळैयुम् वयिऱ्‌ऱिऱ्‌ कॊण्डवऩ् आच्रिद विषयत्तिल् काट्टुम् पक्षबादम् उण्मैयिल् वियप्पऩ्ऱे। ऎम्बॆरुमाऩुडैय रक्षगत्वम् मूऩ्ऱु कालङ्गळिलुम् कुऱैयऱ्‌ऱ तॆऩ्गिऱार्- पण्डुम् इऩ्ऱुम् मेलुम् ऎऩ्ऱु। पण्डुम् ऎऩ्ऱदु स्रुष्टिक्कु मुऱ्‌कालत्तिले ऎऩ्ऱबडि। इऩ्ऱुम् ऎऩ्ऱदु- स्रुष्टिगालत्तैच् चॊऩ्ऩबडि। मेलुम् ऎऩ्ऱदु प्रळयगालत्तैच् चॊऩ्ऩबडि। स्रुष्टिक्कु मुऱ्‌कालत्तिल् ऎम्बॆरुमाऩुडैय रक्षगत्वम् ऎप्पडिप्पट्ट तॆऩ्ऩिल्; ऒऩ्ऱु ऒऩ्ऱिले  लयिक्किऱदॆऩ्ऱु सॊल्लिक्कॊण्डु वरुमिडत्तु इऱुदियाग “अक्षरम्॥॥पवदि* ऎऩ्ऱु सॊल्लियिरुक्कैयाले तऩ् पक्कलिले एऱिट्टुक्कॊण्डु नोक्कुम् विदम् अऱियत्तक्कदु। स्रुष्टि तसैयिल् ऎल्ला वुयिर्गट्कुम् एगगालत्तिल् करण कळेबरङ्गळ् कॊडुत्तरुळियदुम्, प्रळय तसैयिल् अऩैत्तैयुम् वयिऱ्‌ऱिले वैत्तु नोक्कियदुम् रक्षणप्रगारङक्ळ्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+O Primal Deity, existing in the past, present, and future, who became a little infant, eagerly swallowed all seven worlds, and slept upon a banyan leaf! O wearer of a cool garland of holy basil into which bees burrow for honey! O One whose auspicious excellences are perfectly joined! O Lord whose chest is the abiding home of the lotus-maiden! O Lord of Bhūmi!
+
+**Commentary:**
+
+Is it merely a matter of protecting a few particular beings when they ask? We see that He protects all seven worlds as though they were His own possession. The Āḻvār celebrates that universal tenderness.
+
+**Word-by-word gloss.** “In the past and now” — in past and present time; “and above/beyond,” that is, in future time also, ever-existing. “Becoming one little child.” “All seven worlds,” “eagerly swallowing” — taking them joyfully into His stomach. “Upon a banyan leaf,” “sleeping” — graciously entering yogic sleep. “O Primal Deity!” — O cause of the universe. “A cool holy-basil garland into which bees burrow” — a fresh and cooling garland of *tulasī* whose honey the bees pierce into the flowers to drink. “O One adorned with that garland!” “Joined excellences” — One possessing auspicious qualities perfectly consonant with You. “O chest sought and inhabited by the lotus-maiden” — O One whose divine chest is the permanent dwelling of Śrī, who lives on the lotus. “O Lord of Bhūmi!” — O Lord also of Bhūdevī. Everywhere Your love overflows.
+
+At every subordinate dissolution that occurs during Brahmā’s night, You become the infant on the banyan leaf and preserve all the worlds within Your divine stomach. The form that is eternally Yours thus appears at that time as a tiny baby. Some explain the verbal form “being” as “being the protector”: because You are the protector at all times, You assume this form.
+
+Each feature is an object of wonder. The immeasurably great form becomes tiny. Within one portion of that tiny form the seven worlds are swallowed and kept exactly as they are, so that they may be protected. A form carrying so vast a weight is itself supported by a tender banyan shoot floating on the flood of dissolution. And at that moment You sleep upon it without the least fear or anxiety. O Lord! Your play alone deserves the name “play.” Even in that condition the bees enter and move about in the *tulasī* garland that adorns You, and this itself becomes an object of delight to You. Is it not precisely so that this tenderness (*vātsalya*) may grow and overflow that the divine Consorts remain united with You?
+
+The word *alaṅgal* can mean either petals/leaves or a garland. In an earlier expression, “tulasī-alaṅgal garland,” because the separate word “garland” was present, the elders took *alaṅgal* there as “leaves/petals.” Here it itself may mean the garland.
+
+“Joined excellences”: *cīr* means auspicious qualities; their “being joined” means that they coexist in perfect mutual harmony. An older explanation instead takes the phrase as describing Śrī: “she whose nature is to remain forever inseparably united with the Lord.” Some understand it as “joined with beauty.”
+
+The pāsuram comes to an end simply by addressing the Lord in many ways. The Āḻvār has plunged so deeply into the experience of the Lord’s *vātsalya* that he can no longer articulate what is in his heart. Bhaktisāra merely gives one hint of it in the middle through the word *maṇṭi*, “eagerly, impetuously,” describing the Lord’s swallowing of all the worlds, and then falls silent in immersion.
+</details>
 </details>
 
 ### ०२३ वानिऱत्तोर् शीयमाय्
@@ -3944,6 +5102,52 @@ the Lord Padmanabha with all "kalyana gunas" (one with the lotus on His navel) r
 
 "(Hay Ravana!) Sri Rama is a reputed knower of all virtues and fond of those who have sought shelter with him. Let your friendship be established with him if you seek to survive."
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**वाल् तिऱन्दु** = वॆळुत्त निऱत्तैयुडैय  
+**ओर् सीयम् आय्** = ऒप्पऱ्‌ऱ नरसिङ्ग मूर्त्तियायवदरित्तु  
+**वळैन्द वाळ् वयिऱ्‌ऱिऩऩ्** = वळैन्दुम् ऒळिबॆऱ्‌ऱुमिरुक्किऱ पऱ्‌कळैयुडैयऩाऩ इरणियऩुडैय  
+**ऊऩ् निऱत्तु** = सरीरत्तिल् मर्म स्ताऩत्तिले  
+**उदिर् तलम् अऴुत्तिऩाय्** = कै नगङ्गळै अऴुत्तिऩवऩे!  
+**उलाय सीर्** = उलगमॆङ्गुम् उलावुगिऩ्ऱ सीर्मैयैयुडैय  
+**काल् निऱत्त वेदम्** = उदात्तम्, अनुदात्तम्, स्वरिदम्,प्रसयम् ऎऩगिऱ नाल्वगै स्वरङ्गळैयुडैय वेदङ्गळै  
+**नावर्** = नाविले उडैयवर्गळ् (च्रोत्रियर्गळ्)  
+**नल्ल योदिऩाल्** = विलक्षणमाऩ उबायत्तिऩाले  
+**वणङ्गु** = वणङ्गुवदऱ्‌कु इडमाऩ  
+**पाल्निऱक् कडल्** = तिरुप्पाऱ्‌ कडलिले  
+**किडन्द** = पळ्ळिगॊण्डरुळिऩ  
+**पऱ्‌पनरबऩ् अल्लैये** = पत्मनाबऩ् नीयेयऩ्ऱो
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+प्रळय कालत्तु आबत्तैप्पोक्कि वडदळसायियाग अमैन्ददु मिगवुम् अऱ्‌पुदमाऩ सॆयल् ऎऩ्ऱु अदिले ईडुबट्टुप् पेसिऩार् कीऴ्प्पाट्टिल्। इन्द अगडिद कडनासामर्त्तियमाऩदु नरसिङ्गवुरुवङ्गॊण्ड सामर्त्तियत्तिऩ् मुऩ्ऩे ऒरु पॊरुळाग मदिक्कत्तक्कदो?  *नरस्या॥॥तदा*  ऎऩ्गिऱबडिये सरीरत्तिल् एगदेसत्तै मनुष्य सजादीयमाक्कियम् एगदेसत्तैत् तिर्यक् सजादियमाक्कियुम् इप्पडि इरण्डु जादियै एगविक्रहमाक्कित् तुणिले वन्दु तोऩ्ऱिय वित्तगम् सामान्यमाऩदो? इदऩैप् परिसोदिक्क वल्लार्? ऎऩ्गिऱार् इप्पाट्टिल्। वाल् निऱत्तोर् सीयमाय् = पुरुषोत्तमऩ् तऩ्स्रूबत्तै अऴित्तु सिम्हसजादीयऩाऩदु पोलवे काळमेगम्बोऩ्ऱ तऩ् निऱत्तैयुम् माऱ्‌ऱ वॆण्णिऱत्तै एऱिट्टुक्कॊळ्वदे! ऎऩ्ऱु ईडुबडुगिऱार्। वाल् वॆण्मै। इऩि, वाऩ् निऱम्” ऎऩप् पिरित्तु, तिव्यमाऩ तऩ्मैयैयुडैय ऎऩ्ऱु पॊरुळ् कॊळ्ळुदलुम् नऩ्ऱे। सीयम् = सिङ्गम्। “वळैन्दवाळॆयिऱ्‌ऱवऩ्” ऎऩ्ऱदऩाल् इरणियऩुडैय पयङ्गरमाऩ वडिवुडैमै तोऩ्ऱुम्। ऊऩ्निऱम्- सरीरत्तिऩ् मर्मस्तानम्- ह्रुदयमॆऩ्ग। उगिर्त्तलम् ऎऩ्ऱ विडत्तु, “तलम्” ऎऩ्ऱदु वार्त्तैप्पाडु। ‘उलाय” ऎऩ्ऱदु ‘उलाविय’ ऎऩ्ऱबडि।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+You became the incomparable Lion of immense splendor and pressed the whole surface of Your claws into the flesh-filled chest of the curved, sword-bright-fanged Hiraṇya. Are You not that Padmanābha who reclines in the milk-white ocean, worshiped by those whose tongues bear the fourfold Veda of far-spreading glory through the excellent means of true yoga?
+
+**Commentary:**
+
+Greater even than the tenderness He showed toward the seven worlds was the tenderness He bore toward a single child born in an asura family. Without that child even asking Him, He assumed a supremely wondrous form in order to remove the child’s enemy and protect him. The Āḻvār marvels at this.
+
+**Word-by-word gloss.** “Of vast hue/splendor,” “becoming one unique lion” — assuming the incomparable Narasiṃha form. “The curved, sword-bright teeth” — the shining fangs of Hiraṇyāsura. “In the flesh-filled chest” of that asura, “the surface of the claws,” all of Your nails, “You pressed in.” “Of glory spread everywhere”; “those whose tongues bear the fourfold Veda”; “by excellent yoga” — by the superior means; “worshiped.” “The milk-colored ocean” — the ocean possessing both milk and greatness; “reclining there.” “Padmanābha” — the Supreme Lord whose navel bears the lotus from which four-faced Brahmā arises. “Are You not that very One?”
+
+Some divide *vāṉiṟattu* as *vāl-niṟattu*, “of a white color,” taking *vāl* to mean whiteness. How can the cloud-dark Lord become white? They answer that just as He changed His form into that of a lion, He changed His color as well. If scriptural authority were produced for a lion’s color being white, this explanation could be admitted. Yet there is no need to prefer that division. Just as *ūṉ-niṟattu* in the second line means “in the flesh-filled [place],” so *vāṉ-niṟattu* can be divided naturally. *Vāṉ* can mean greatness: “of a majestic/divine character.” If the human portion of Narasiṃha is cloud-colored, *vāṉ* may even carry its familiar sense “cloud.” If *niṟam* means radiance, the expression gives “shining with immense brilliance.”
+
+In the second line some explain *niṟam* in “ūṉ-niṟattu” as a vital region. Since *niṟam* can also mean the chest, and the tearing of the asura’s breast is celebrated, it is simpler to understand “in the flesh-filled chest.” By the same possibility, *niṟam* in the first line could refer to Narasiṃha’s divine chest. In “the surface of the claws,” *talam* means the inner or broad area; the word indicates that the nails were extended and spread wide.
+
+“Far-spreading glory” may be connected with “Veda,” with “those whose tongues bear the Veda,” or with “Padmanābha.” The “fourfold character of the Veda” has several possible explanations. The elders say it may denote the four accents: *udātta*, *anudātta*, *svarita*, and *pracaya*. *Pracaya* is described as a special form of *udātta* occurring after a *svarita* syllable. Or the four are simply Ṛg, Yajus, Sāman, and Atharvan. These four have distinct functions corresponding respectively to the Hotṛ, Adhvaryu, Udgātṛ, and Brahman priests who assist the sacrificer. Again, the fourfold division may be injunction (*vidhi*), prohibition (*niṣedha*), explanatory praise or censure (*arthavāda*), and mantra; or mantra, Brāhmaṇa, Āraṇyaka, and Upaniṣad. It can also refer to the four human aims—dharma, artha, kāma, and mokṣa—or to the four classes mentioned in the Gītā, “the distressed, the seeker of knowledge, the seeker of wealth, and the knower.” Other fourfold schemes too are possible. The broader implication is that He who bears tenderness toward all grants every legitimate human goal to those who seek Him.
+
+“By yoga”: *yōku* is *yoga*, here meaning the means or discipline. “Good yoga” is the true means uncontaminated by connection with other deities: devotion to Bhagavān and surrender (*bhakti* and *prapatti*). The third line indicates that the destruction of Hiraṇyāsura was carried out as a subsidiary act for the protection of the Veda-bearing worshipers. The fourth line simply recalls the same reclining manifestation treated in the preceding pāsurams.
+</details>
 </details>
 
 ### ०२४ कङ्गैनीर् पयन्द
@@ -4071,6 +5275,53 @@ This special attachment of the Lord to His devotee Prahlaada, not only draws the
 तम् त्3रुष्ट्वा त्रुहन्तारम् महर्षीणाम् सुका2 वहम् 13 पू व ह्रुष्टा वैते3ही प4र्त्तारम् परिषस्वजे (Ramayanam -Aaranya Kaandam 30-39)
 
 "Seeing her husband, who had made short work of his enemies and brought happiness to the great sages, Seeta, the princess of Videha kingdom, felt rejoiced and embraced him"
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**कङ्गै नीर्** = कङ्गा तीर्त्तत्तै  
+**पयन्द** = उण्डाक्किऩ  
+**पाद पङ्गयत्तु ऎम् अण्णले** = तीरुवडित् तामरैयैयुडैय ऎम्बॆरुमाऩे!  
+**अम् कै** = अऴगिय तिरुक्कैयिले  
+**आऴि सङ्गु तण्डुम् विल्लुम् वाळुम्** = पञ्जायुदाऴ्वारक्ळै  
+**एन्दिऩाय् !** = एन्दिक् कॊण्डिरुप्पवऩे!  
+**सिङ्गम् आय** = नरसिम्म मूर्त्तियायवदरित्त  
+**तेव तेव!** = तेवादि तेवऩे;  
+**तॆऩ् उलावुम् मॆल्मलर् मङ्गै** = तेऩ् पॊरुन्दिय सुगुमारमाऩ तामरैप् पूविऱ्‌ पिऱन्द पिराट्टि  
+**मऩ्ऩिवाऴुम् मार्ब** = (अप्पूवै विट्टु वन्दु) पॊरुन्दि वाऴुम्बडियाऩ तिरुमार्बैयुडैयवऩे!  
+**आऴि मेऩि** = कडल् पोऩ्ऱ तिरुमेऩियैयुडैय  
+**मायऩे** = आच्चर्य पूदऩे! (ऎऩ्ऱु ईडुबडुगिऱार्।)
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+अहङ्गारिगळिल् तलैवऩाऩ रुत्रऩुक्कुम् श्रीबाद तीर्त्तत्तै तन्दरुळि अवऩैप् पावऩञ् जॆय्दरुळिऩवऩऩ्ऱो नी; *पादु॥॥पिप्रत्* ऎऩ्ऱबडि- इडर्प्पट्टु वरुम् अडियार्गळैत् तुयर्नी क्कि रक्षिप्पदिल् कालदामदम् नेरिडामैक्कागप् पञ्जायुदाऴ्वार्गळै ऎप्पोदुम् तिरुक्कैयिले ऎन्दिक् कॊण्डिरुप्पवऩऩ्ऱो नी: अन्द आच्रिदरक्षण तीक्षैयै इरुसमय विसेषत्तिले नरसिङ्गमाय्त् तोऩ्ऱि वॆळियिट्टवऩऩ्ऱो नी; इप्पडिप्पट्ट कुणङ्गळुक्कुत् तोऱ्‌ऱुप् पॆरिय पिराट्टियार् उऩ्ऩै विडमाट्टादे ऎप्पोदुम् मार्बिल् मऩ्ऩियिरुक्किऩ्ऱा ऎऩ्ऱो; करुङ्गडलैक् कण्डवाऱे कण्गळुङ् गुळिर्न्दु सगल ताबङ्गळुम् आऱवदुबोल उऩ् तिरुमेऩियै सेवित्तवाऱे ऎऩ् कण्गळ् कुळिर्न्द ताबत्रयमुम् आऱम्बडिया यिरानिऩ्ऱदे! ऎऩ्ऱु ईडुबडुगिऱार्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+O our Lord whose lotus-feet brought forth the waters of Gaṅgā! You bear in Your beautiful hands the discus and conch, the mace, the bow, and the sword. O God of gods who became the Lion! O Lord whose chest is the permanent dwelling of the Maiden of the delicate honey-haunted lotus! O wondrous One whose body is dark like the ocean!
+
+**Commentary:**
+
+The following pāsurams turn to the Vāmana incarnation. This pāsuram, however, deliberately brings Vāmana/Trivikrama and Narasiṃha together so that their flavors may be enjoyed in conjunction.
+
+**Word-by-word gloss.** “The waters of Gaṅgā brought forth” — the divine feet that produced the Gaṅgā-tīrtha, or that produced the sacred water for Gaṅgā herself. “Lotus-feet.” “O our Lord!” — O our Master. “In the beautiful hands” You bear “the discus and conch,” “the mace” called Kaumodakī, and “the bow and sword,” Śārṅga and Nandaka. “O God of gods who became the Lion” — O Supreme Deity who assumed the Narasiṃha form. “Honey roaming” — bees moving about in quest of nectar; “the delicate flower” — the soft lotus; “the Maiden,” the great Goddess Śrī who shines upon that lotus; “abiding,” “living” — O One whose divine chest is the place where she permanently dwells. “O wondrous One with an ocean-like body!” — O astonishing Lord whose divine body is dark like the sea.
+
+This pāsuram may be construed together with the following one. Otherwise, at “O chest where she lives—may [Your body] flourish,” divide *vāḻi* as the benedictive “may it live/flourish,” and complete the sentence: “O wondrous Lord, may Your body flourish!” The first half concerns Vāmana’s growth into Trivikrama; the latter half repeats the Narasiṃha incarnation mentioned earlier, precisely in order to relish the two incarnations together. The next pāsuram makes this linkage clearer.
+
+“Brought forth the Gaṅgā-water.” In the Trivikrama incarnation Brahmā poured water in worship upon the Lord’s divine foot, and that water flowed as Gaṅgā. Thus one may say the foot “brought forth the water of Gaṅgā.” One may also construe it as “brought forth water for Gaṅgā.” When Brahmā’s ritual water was not sufficient for the immeasurably extended foot, Dharma-devatā is said to have flowed as additional holy water; and when the nail-tip of the great toe of Viṣṇu’s foot pierced the shell of the cosmic egg, the water of the outer cosmic covering entered through that opening and greatly swelled the Gaṅgā.
+
+“O our Lord!” Without anyone’s prayer, merely because all beings happened to be subjects of the supremely generous Mahābali, He disregarded high and low, touched every sentient being with His divine feet, and manifested His lordship over them all. Praising this, the Āḻvār says, “You are the Master of all of us.” As the Lord grew to cosmic dimensions, His five weapons too grew proportionately, beautifying His divine hands; this underlies “in the beautiful hands, discus…” The same wonder is expressed in Nammāḻvār’s lines such as “the great, long battle-weapons” (Tiruvāymoḻi 1.10.1) and “the discus rose, the conch and bow rose, the cosmic sphere opened… as He measured the worlds” (Tiruvāymoḻi 7.4.1).
+
+A question may arise: how could five weapons be borne in four hands? Perhaps to suggest the answer, the coordinating particle *-um* is attached only to “bow” and “sword”: those two may be understood as borne together in one divine hand. This interpretive principle may be retained in some later pāsurams as well.
+
+Because Vāmana appeared as a brahmacārin, one should not imagine that He was thereby separated from Śrī; nor, because Prahlāda approached Narasiṃha before the Goddess did, should one suppose that Śrī was absent from that incarnation. Hence the pāsuram declares through “the Maiden…abiding on the chest” the inseparable union of the Goddess who says, in the celebrated phrase, “I will never leave.” “Ocean-like body” may be common to both manifestations. As noted above, because of the alliteration with *vāḻum-mārba*, one may alternatively divide the next phrase as *vāḻi mēṉi*, “may the divine body flourish.”
 </details>
 </details>
 
@@ -4237,6 +5488,55 @@ For Mahabali's generosity to become true, He should have given something which w
 
 "By pouring water (as a sign of his gift) on Whose holy hands, Mahabali obtained all enjoyments while still in this world such as the celestial nature, the rulership of the devas, a life time full like that of Manu free of all enemies".
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**वरत्तिऩिल्** = (पिरमऩ् कॊडुत्त) वरत्तिले  
+**सिरत्तै मिक्क** = अदिगमाऩ नम्बिक्कैयुडैयवऩाय्  
+**वाळ् ऎयिऱु** = वाळ् पोऩ्ऱ (पयङ्गरामऩ) कोरप्पऱ्‌कळैयुडैयवऩाऩ  
+**मऱ्‌ऱवऩ्** = आच्रिद सत्रुवाऩ इरणियऩुडैय  
+**उरत्तिऩिल्** = मार्विले  
+**करत्तै वैत्तु** = तिरुक्कैगळै वैत्तु  
+**उगिर्त्तलत्तै** = नगरङ्गळै  
+**ऊऩ्ऱिऩाय्** = अऴुत्तिक् कॊऩ्ऱाय्;  
+**नी** = इप्पडिप्पट्ट नी  
+**इरत्ति** = (ऒरु सयम् मावलियिडत्ते सॆऩ्ऱु) यासिक्किऱाय्;  
+**इदु ऎऩ्ऩ पॊय्** = इदु ऎऩ्ऩ इन्दिरजालम्!  
+**इरन्द मण्** = यासित्तुप्पॆऱ्‌ऱ उलगत्तै  
+**वयिऱ्‌ऱुळे करत्ति** = (ऒरु काल्) तिरुवयिऱ्‌ऱुक्कुळ्ळे ऒळित्तु वैक्किऱाय्;  
+**कण्णऩे** = कण्णबिराऩे!  
+**उऩ् करुत्तै** = (इप्पडियॆल्लाम्, सॆय्गिऱ) उऩ्ऩुडैय करुत्तै  
+**यावर् काण वल्लर्** = यार्गण्डऱिवल्लार्! (यारुमिल्लै।)
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+अनन्यप्रयोजनऩाऩ (उऩ् अनुक्रहन्दविर वेऱॊऩ्ऱैयुम् पयऩागक् करुदादवऩाऩ) प्रह्लादाऴ्वाऩुडैय विरोदियैक् कऴित्तरुळिऩाय् ऎऩ्बदु ऒरुबुऱमिरुक्कट्टुम्; प्रयोजनान्दरबरऩाऩ इन्दिरऩुक्काग यासग वेषम् पूण्डु वन्दाये इदॆऩ्ऩ मायम्? अव्वळवेयो? इन्दिरऩळवु आबिमुक्यमुमिल्लामल् विमुगराऩ संसारिगरी॥। प्रळयाबत्तिले तिरुवयिऱ्‌ऱिल् वैत्तु रक्षित्ताये, इदऱ्‌कुत्ताऩ् ऎऩ्ऩ करुत्तु? पारमार्त्तिगऩाऩ आच्रिदऩैयुम् क्रुत्रिमऩाऩ आच्रिदनामत्तारियैयुम् रावण हिरण्यादिगळिऩ् वरिसैयिले कणक्किडत्तक्क संसारिगळैयुम् ऒरु समयमागक् कात्तरुळ्गिऩ्ऱ उऩ्ऩुडैय उट्करुत्तु ऎऩ्ऩ? नीये ऎऩक्करुळिच् चॆय्य वेणुमॆऩ्गिऱार्। नी नरसिम्हावदार मॆडुत्तवऱ्‌ऱैप् पार्त्तालो ‘अबार सक्तियक्तऩ्’ ऎऩ्ऱु तोऩ्ऱुगिऱदु; अडुत्तबडियाग, इन्दिरऩदु वेण्डुगोळुक्किणङ्गि वामनऩाय् वन्दु यासगम् सॆय्दवाऱ्‌ऱैप् पारत्तालो ‘असक्तऩ्’ ऎऩ्ऱु तोऱ्‌ऱानिऩ्ऱदु; प्रळयाबत्तुक्कु उदवुन्दऩ्मैयैप् पार्त्तालो ‘इवऩुक्कु मेऱ्‌पट्ट सर्वज्ञऩुम् सर्वसक्तऩुम् ऎव्वुलगत्तिलुमिल्लै’ ऎऩ्ऱु ऎऩ्ऩुम्बडियायिरुक्किऱदु। इप्पडि सक्तियैयुम् असक्तियैयुम् माऱि माऱिक् काट्टिक् कॊण्डु नी पलबलमायच् चॆयल्गळ् सॆय्वदऱ्‌कुक् करुत्तु ऎदुवो? ऎऩक्कुत् तॆरिय वरुळिच् चॆय्यवेणुमॆऩ्गिऱार्- ऎऩ्ऱुङ् गॊळ्ळलाम्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+You pressed Your hand upon the chest of that other one—Hiraṇya, with sword-bright teeth, greatly confident in the boon he had obtained—and drove the full surface of Your nails into him. You who are such a One then beg! What is this—truth or deception? And the very earth You begged for, You hide within Your own belly at dissolution. O Kṛṣṇa! Who can fathom Your intention?
+
+**Commentary:**
+
+**Word-by-word gloss.** “In the boon” — in the boon obtained from Brahmā; “greatly firm in confidence” — placing immense trust in it; “with sword-bright teeth”; “that other one” — the hostile Hiraṇya. “Upon his chest,” “placing Your hand,” and there “the surface of Your nails,” “You drove in.” “You,” such a mighty One, “beg” — You ask Mahābali for land. “What is this? Is this falsehood/deception?” “The earth that You begged and received,” at the time of dissolution “within Your very belly,” “You conceal.” “O Kṛṣṇa!” — O Śrī Kṛṣṇa, vessel of all these wonders. “Your intention—who can see it?” Who can understand what is in Your divine mind?
+
+“The boon” was the famous boon that Hiraṇya should not be destroyed by day or by night, by any species, by any weapon, and under the several other stipulated conditions. “Greatly confident”: the Supreme Lord is the father even of Brahmā, omnipotent and true in resolve; He can overcome even a boon granted by Brahmā. Yet Hiraṇya failed to understand Brahmā’s limited power and, relying firmly on that boon, opposed the Supreme.
+
+“That other one” means one unlike Prahlāda, not belonging to the class of those who have sought refuge—the one who stands apart from the Lord’s dependents. The word “other” may also be taken as an indeclinable filler. Another possibility is a division yielding “one possessed of great strength and austerity,” or “one whose austerity itself was powerful.”
+
+“Placing Your hand”: though outwardly Hiraṇya fought with great ferocity, perhaps there might still have been fear hidden in his heart. The Lord as though tested him by placing His hand upon his breast. Discovering that he was not frightened even then, He next drove in His nails. Such is the dramatic relish of the wording.
+
+“You beg.” If You could destroy a Hiraṇya such as this, what is Mahābali to You? Why did You stretch out Your hand like a destitute beggar before him? Whose property was the earth in the first place? Should He whose chest is the permanent residence of the lotus-Goddess become a mendicant?
+
+“The earth You begged…” Why did You stand as a dwarf-student, apparently casting aside Your dignity, and beg for the land? If the answer is that You desired to live upon the earth, You later placed that very earth inside Your stomach. Did You beg for earth merely in order to put it into Your mouth? More fundamentally, when You are capable of hiding the whole earth within Your belly, why should You need to beg at all? The One who tore Hiraṇya certainly cannot be unable to conquer Mahābali. Nor did the earth become Mahābali’s property merely because You had previously protected him by keeping him within Your own stomach. Or did You, who make even Yourself subordinate to Your devotees, lovingly regard Your own earth as Mahābali’s property? Your transcendent majesty toward opponents and Your astonishing humility toward those who stand before You in reverence are both beyond description.
+</details>
 </details>
 
 ### ०२६ आणिनोडुपॆण्णुमाहि अल्लवोडुनल्लवाय्
@@ -4387,6 +5687,47 @@ transparent and revealed to the devotees like the Pandavas.
 
 refers to the divine dwarf
 "as thief who went undercover" celebate Vamanaa avataara. The Lord performed the most wonderful confidence trick on demon king Mahabali by charming him by His looks and talks to the extent that Mahabali did not even heed the advice of his preceptor Sukraachaarya. He did not reveal to anyone that He was the Lord of all and made it look as if Mahabali owned the land which was truly His and begged for three spaces by showing small feet and when granted His wish, changed His form to the most unexpected cosmic proportions.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**आणिऩोडु पॆण्णुम् आगि** = पुरुषजादि, स्त्रीजादि ऎऩ्ऱ इरण्डु सादिक्कुम् प्रवर्त्तगऩाय्  
+**अल्लवोडु नल्ल आय्** = मेऱ्‌सॊऩ्ऩ इरण्डु जादियिलुम् सेराद नबुंसग पदार्त्तङ्गळॆऩ्ऩ इम्मूऩ्ऱु वगुबबिलुम् सिऱन्दवैयॆऩ्ऩ इवऱ्‌ऱुक्कॆल्लाम् निर्वाहगऩाय्  
+**ऊणॊडु ओसै कूऱुम् आगि** = रसम्, सप्तम्, स्पर्सम् मुदलिय विषयङ्गळुक्कु नियामगऩाय्  
+**ऎऩ्ऱु अलाद मायै आय्** = उलगिलुळ्ळ ऎल्लाप् पॊरुळागवुम् परिणमिक्किऩ्ऱ प्रक्रुदिक्कु निर्वाहगऩाय्  
+**पूणि पेणुम्** = पसुक्कळै मेय्गिक्किऱ  
+**आयऩ् आगि** = इडैयऩाय्  
+**पॊय्यिऩोडु मॆय्युम् आय्** = पॊय्यराऩ तुर्योदनरदिगऩ् पक्कलिले पॊय्यऩाय् मॆय्यराऩ पाण्डवर् पक्कलिले मॆय्यऩाय्  
+**काणिप्पेणुम् माणि आय्** = (मूवडि) निलत्तै आसैप्पट्ट पिरमसारियागि  
+**करन्दु सॆऩ्ऱ कळ्वऩे!** = (महाबलियिऩ् याग पूमियिले) क्रुत्रिममाग ऎऴुन्दरुळिऩ् मायऩे!  
+**उऩ्ऩै यार् मदिक्कवल्लर्!** = उऩ्ऩै अळविडक्कूडियवर्गळ् यार्?
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+ऎल्लावऱ्‌ऱिऱ्‌कुम् निरवाहगऩाऩ नी नित्यसूरि पोक्यमाऩ उऩ्वडिवै आच्रिदर्गट्काऩ तेवसजादीयमाक्कियुम् कोबालसजादीयमाक्कियुम् अवदरित्तुप् पण्णिऩ आच्चरियसेष्टैगळै यार् अऱियवल्लार् ऎऩ्गिऱार्। वामनावदारमुम् क्रुष्णावदारमुम् ऒरुबुडै ऒत्तिरुक्कैयाले अव्विरण्डवदारङ्गळैयुम् सेर्त्तु अनुसन्दिक्किऩ्ऱारॆऩ्ब। प्रजैगळै अदिगप्पडुत्ति लीलाविबूदियै विस्तारमाक्क वेणुमॆऩ्ऱ तिरुवुळ्ळत्तिऩाल् स्त्रीजादिगळैयुम् पुरुष जादियैयुम् एराळमागप् पडैत्तु अवऱ्‌ऱिले ताऩ् अन्दरात्मावाय् निऩ्ऱु परस्पर सम्बन्दत्तै उण्डु पण्णि इव्वगैयाले निर्वहिक्किऩ्ऱाऩ् ऎऩ्ऱ करुत्तु आणिऩोडु पॆण्णुमागि ऎऩ्बदऱ्‌कु, आऩाल् ऒऩ्ऱुक्कु मुदवाद नाऩ्। सगजादिक्कु ऎम्बॆरुमाऩ् निर्वाहगऩल्लऩोवॆऩ्ऩ, अदऱ्‌कुम् इवऩे निर्वहागऩॆऩ्गिऱदु अल्लवोडु ऎऩ्ऱु। अल्ल= स्त्रीजादियुम् पुरुषाजादियुमागादवै; अवैयावऩ- नबुंसगव्यत्तिगळ्। नल्लवाय्= नल्ल पार्त्तङ्गळागैयावदॆऩ्ऩॆऩ्ऩिल्; पगवत्कीदैयिल् पत्तावदु अत्यायत्तिल् *यत्य॥॥पवम्* अदावदु- ऎन्द ऎन्द वस्तुवाऩदु सॆल्वम् मिक्कदायुम् अऴगु मिक्कदायुम् नऱ्‌कारियङ्गळिल् मुयऱ्‌सि मिक्कदायुम् विळङ्गुगिऩ्ऱदो अव्वप्पॊरुळॆल्लाम् ऎऩदु तेजस्सिऩ् एगदेसत्तिऩुडैय इयैबुगॊण्डदॆऩ अर्जुनऩे! नी तॆरिन्दुगॊळ्! ऎऩ्ऱु अरुळिच् चॆय्दबडि उलगत्तिलुळ्ळ सर्वबदार्त्तङ्गळिलुम् सिऱप्पु पॆऱ्‌ऱ वस्तुक्कळिल् ऎम्बॆरुमाऩुडैय तोऱ्‌ऱम् मिक्क वीऱुबॆऱ्‌ऱिरुक्कुमॆऩ्गै। इदऩाल्, हेयमाऩ वस्तुक्कळिल् ऎम्बॆरुमाऩुडैय तोऱ्‌ऱम् इल्लैयॆऩ्ऱबडि यल्ल; ऎल्लावऱ्‌ऱिलुम् समामान्यमागत् तोऱ्‌ऱमिरुन्दालुम् सिऱन्द वस्तुक्कळिल् तोऱ्‌ऱम् अदिसयित्तिरुक्कुमॆऩ्ग। ऒऩ्ऱलाद मायैयाय् = ऒऩ्ऱलाद - ऒऩ्ऱु अल्लाद; पलवागप् परिणमिक्कक्कूडिय ऎऩ्ऱबडि, ऎल्लाप् पॊरुळुमाय्क्कॊण्डु परिणमिक्कक्कूडियदु प्रक्रुदिदत्वमेयागैयालुम्, *मायान्दु प्रक्रुदिम् वित्यात्* ऎऩ्ऱबडि मायैयॆऩ्ऱु प्रक्रुदिदत्वत्तुक्कुप् पेरागैयालुम्, सर्ववस्तुवायुम् परिणमिक्कवल्ल प्रक्रुदि तत्तुवत्तुक्कु नियामगऩाऩवऩे! ऎऩ्ऱु पॊरुळुरैक्कप्पट्टदु। अऩ्ऱिये, मायै ऎऩ्ऱु आच्चर्यत्तैयुम्, सॊल्लुवदुण्डादलाल्, ऒऩ्ऱिरण्डु वस्तुक्कळुक्कु मात्तिरम् निर्वाहगैयऩ्ऱिक्के सगलप्तार्त्तङ्गळैयुम् सेदनऩुडैय कर्मानुगूलमाग निर्वहिक्कवल्ल आच्चर्यत्तैयुडैवऩे! ऎऩ्ऱदागवुमाम्। सङ्गल्बत्तिऩालेये सगलत्तैयुम् निर्वहिक्कवल्लऩा यिरुक्कच् चॆय्देयुम् सादु परित्राणत्तुक्काग असादारणविक्रहत्तै कोबाल सजादीयमाक्किक्कॊण्डु अवदरित्तु, तऩ्ऩैप्पेणामल् पसुक्कळैप् पेणिऩाऩॆऩ्गिऱदु पूणिबेणुमायऩागि ऎऩ्ऱुम् अप्पडि श्रीक्रुष्णऩाय्त् तिरुववदरित्तु रक्षित्तरुळुङ्गालत्तुप् पॊय्यरायिरुन्द तुरियोदनादिगळुक्कुत् ताऩुम् पॊय्यऩेयागवुम्, मॆय्यरायिरुन्द पाण्डवर्गट्कुत्ताऩुम् मॆय्यऩेयागवु मिरुन्दबडियैच् चॊल्लुगिऱदु पॊय्यिऩोडु मॆय्युमाय् ऎऩ्ऱु।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+Becoming male together with female, becoming what is not good together with what is good, becoming taste, sound, and touch, and becoming the primordial māyā that is not any single evolved thing; becoming the cowherd who lovingly tends the cattle, becoming both false and true; becoming the brahmacārin who desired a plot of land, You went concealing Yourself—O thief!
+
+**Commentary:**
+
+The Āḻvār thinks: when You appeared as the dwarf-student and concealed who You were, this was only another instance of the way You hide Yourself within all the entities of the universe. Such concealment is natural to You.
+
+**Word-by-word gloss.** “Becoming male together with female” — being all the males and females in the world. “Together with what is not good, becoming what is good” — being both bad and good things. “Together with food/taste, sound, and touch” — being the sense-objects such as taste, sound, and tactile quality. “Becoming māyā that is not one [evolved] thing” — also being the primordial Prakṛti which, in that condition, has not evolved into any particular effect. “Tending with affection,” “becoming a cowherd” — becoming the herdsman who loves and protects the cows. “Becoming both false and true.” “Desiring a plot of land,” “becoming a brahmacārin” — the young religious student who sought the three paces of earth. “Going while concealed” — going to Mahābali while hiding Your true greatness. “O thief!” — O wondrous deceiver.
+
+This pāsuram is to be syntactically connected with the preceding one. Pervading everywhere, You have as though hidden Yourself by means of the very entities in which You dwell. The learned, whenever they see anything, primarily perceive You and see that particular entity only as something dependent upon You. Those who do not possess that capacity see merely the object and fail to see You. Was Your concealment in the body of the dwarf only like this cosmic concealment? The worldly bodies are material, while the dwarf-form is non-material and divine. But those who can recognize You even within a material form will hardly fail to recognize You in a non-material divine form. They recognized You even when You became the cowherd Kṛṣṇa. This is one line of interpretation.
+
+Alternatively, there is a deliberately Kṛṣṇa-centered reading. You were born as a male child, Kṛṣṇa, and at the same time You were born in Yaśodā’s house as a female child. Everything connected with You became good for some and the opposite for others. Your touch, Your speech, and the nectar-like flavor of Your coral-red lips became objects of supreme enjoyment. You also appeared as an incomprehensible *māyā*, manifesting and disappearing. Though born as a kṣatriya, You became a cowherd. If anyone asked, “Are You not Devakī’s son?” You could reply, “No.” In one sense that would be false; yet when one reflects that in truth no one can literally be the father or mother of the unborn Supreme, it is also true. The pāsuram thus plays on how difficult it is to determine the truth of Your manifestations.
+
+Some explain “what is not [male or female]” as the neuter, thus: male, female, and those who are neither. They also explain “false” and “true” as “false to some, true to others,” recalling that the Lord makes Himself fully real to those who seek Him and seemingly unavailable to others. Another interpretation is ontological: the entities in the first two lines are forms of the *līlā-vibhūti* and, because material transformations contain defects and perish, they may be called “false”; the cowherd-form, being non-material, faultless, and full of auspicious qualities, is “true.”
 </details>
 </details>
 
@@ -4550,6 +5891,53 @@ as a mendicant Vamana (dwarf) celebate मण् कटन्त वण्णम
 The way the Lord measured this earth.
 
 This pertains to the real purpose behind His action. The apparent purpose was to redeem the rulership of the three worlds to Indra who had lost it to the demon king Mahabali. The real purpose was to bless with His holy lotus feet on all jeevas (without any distinction) in all the fourteen worlds.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**विण् कडन्द सोदियाय्** = विबुवाऩ मूलप्रक्रुदि उऩक्कुळ्ळेयाम्बडि अदऩै अदिक्रमित्त स्वाम्ब्रगासऩे!  
+**विळङ्गु** = स्वयम्ब्रगासऩाऩ  
+**ञाऩम्** = जीवात्मावै  
+**मूर्त्तियाय्** = सरीरमाग वुडैयवऩे!  
+**पण्गडन्द तेसम् मेवु** = वेदङ्गळालुम् अळविड मुडियाद परमबदत्तिले नित्यवासम् पण्णुमवऩाय्  
+**पावनास नादऩे!** = हेयप्रत्यनीगऩाऩ सर्वेच्वरऩे!  
+**ऎण् कडन्द योगिऩोडु** = ऎण्णमुडियाद आच्चर्य सक्तियोडु कूडिऩवऩाय्क् कॊण्डु  
+**माणि आय्** = वामऩाय्  
+**इरन्दु सॆऩ्ऱु** = (मूवडिमण् वेणुमॆऩ्ऱु) यासित्तुच् चॆऩ्ऱु  
+**मण् कडन्द वण्णम्** = पूमियै यळन्दुगॊण्ड विदत्तैयुम्  
+**निऩ्ऩै** = उऩ्ऩैयुम्  
+**आर् मदिक्क वल्लर्** = अळविडक्कूडियवर्गळ् यार्?
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+“विण्गडन्दसोदियाय्!” ऎऩ्ऱदु-  विबुवाऩ मूलप्रक्रुदियाऩदु उऩक्कुळ्ळेयाम्बडियाऩ स्वरूवैभवत्तैयुडैय स्वयम्ब्रगास वस्तुवाऩवऩे, ऎऩ्ऱबडि। विण् ऎऩ्ऱाल् आगासमॆऩ्ऱु पॊरुळामे यल्लदु मूलप्रक्रुदियॆऩ्ऱु पॊरुळागक् कूडुमोवॆऩ्ऩिल्; आम्; प्रुहदारण्यग उबनिषत्तिले (५-८-७) “आगासे ओदम् स प्रोदम् स” ऎऩ्ऱविडत्तिल् आगास सप्तत्तै मूलप्रक्रुदिबरमाग वियाक्कियाऩित्तुळ्ळार्गळ्; “सुररऱिवरुनिलै विण्” ऎऩ्ऱु तिरुवाय्मॊऴियिलुम् विण् ऎऩ्ऱु मूलप्रक्रुदियै अरुळिच्चॆय्दिरुक्किऱार्। “विळङ्गु ञाऩ मूर्त्तियाय्” ऎऩ्ऱदु - स्यम्ब्रगासमाय् ज्ञानसप्तवाच्यमाऩ आत्मस्रूबत्तै सरीरमागवुडैयवऩे! ऎऩ्बडि। आग, मुदलडियिलुळ्ळ इरण्डु सम्बोदनङ्गळालुम् ऎम्बॆरुमाऩुक्कु ‘अणोरणीयान् महदोदहीयान्” ऎऩ्ऱु सॊल्लप्पट्टुळ्ळ विबुत्व सूक्ष्मत्वङ्गळ् सॊल्लप्पट्टऩवॆऩ्ग। “विण्गडन्द सोदियाय्” ऎऩ्ऱ मुदल् सम्बोदनत्तिल् * महदोदहीयान्* ऎऩ्ऩुमिडम् सॊल्लुगिऱदु; विळङ्गु ञाऩमूर्त्तियाय्” ऎऩ्ऱ इरण्डावदु सम्बोदनत्तिल् * अणोरणीयान्* ऎऩ्ऩुमिडम् सॊल्लुगिऱदु। (पण् कडन्द इत्यादि।) पण् ऎऩ्ऱु स्वरत्तुक्कुप् पेरागिलुम् इङ्गु स्रप्रदमाऩ वेदत्तै लक्षणैयाल् कुऱिक्कुम्। पण्गडन्द = वेदत्तै अदिक्रमित्त- वेदत्तिऱ्‌कु विषयमागाद ऎऩ्गै; वेदङ्गळाले परिच्चेदिक्क मुडियाद अप्राक्रुद स्तलमाऩ परमबदत्तिले नित्यवासम् सॆय्दरुळ्गिऩ्ऱ परमबुरुषऩे! पावनासनादऩ् - वड मॊऴित्तॊडर्। आग इरण्डु अडिगळम् सम्बोदनमाय् मुडिन्दऩ; इऩि पिऩ्ऩडिगळिल् उलगळन्द सरिदम् अळविड मुडियाद ऒप्पऱ्‌ऱदॊरु सरिदमॆऩ्गिऱार्। योग = योह’ ऎऩ्ऱ वडसॊल् ‘योगु’ ऎऩक् कुऱैन्दु किडक्किऱदु। योरुमॆऩ्ऱु कल्याण कुणत्तुक्कुम् उबायत्तुक्कुम् पॆयर्।  इङ्गु अव्विरण्डु पॊरुळुम् आगलाम्। यासगवेषत्तुक्कुम् उबायत्तुक्कुम् पॆयर्। इङ्गु अव्विरण्डु पॊरुळुम् आगलाम्। यासग वेषत्तोडु ऎऴुन्दरुळच् चॆय्वदेयुम् मऱ्‌ऱबडि कल्याण कुणयोगत्तिल्  कुऱैयिल्लै यॆऩ्गै। महाबलियिऩ् सॆरुक्कै यडक्कुवदऱ्‌कु नल्ल उबायमऱिन्दु सॆय्दु सॆयलादलाल् उबायप् पॊरुळुम् पॊरुन्दुमॆऩ्ग।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+You are the self-luminous Radiance that transcends Prakṛti, the embodied Lord whose body consists of the conscious selves endowed with manifest knowledge; O Master who dwells in the realm beyond the reach of Vedic melody and destroys the sins of devotees! Though joined with qualities and powers beyond all counting, You became a brahmacārin, went begging, and then strode beyond the worlds. Who can ever measure You by the lowliness of that guise?
+
+**Commentary:**
+
+Even if You became the “thief” who concealed Yourself as a dwarf desiring a little land, who could truly estimate You by that appearance? Your greatness as Lord of both vibhūtis cannot be hidden.
+
+**Word-by-word gloss.** “Transcending the sky” — pervading beyond the unmanifest “space,” namely primordial Prakṛti. “Being Radiance” — being the self-luminous Self. “Manifest knowledge,” “having as Your body” — possessing as Your body the bound, liberated, and eternal selves, who are themselves conscious and self-revealing and possess *dharma-bhūta-jñāna*. “Beyond melody” — beyond what the Vedas, whose recitation is marked by tonal accent, can exhaustively reach. “Dwelling in that realm” — delighting in the Nitya-vibhūti. “Destroyer of sin” — One who removes the sins of devotees. “O Master!” — the Lord who is sought and prayed to. “You,” the Lord of all, “joined with yoga beyond enumeration” — possessing incalculable conjunctions of qualities and powers; “becoming a brahmacārin,” “going and begging” from Mahābali, and “crossing/measuring the earth.” “Who can measure You?” Who can confine or diminish their estimation of You because of this apparently lowly condition? Even when You conceal Yourself, Your greatness cannot be concealed.
+
+“Viṇ,” sky, can denote ordinary ether, heaven, primordial Prakṛti, or Paramapada. Here it denotes Mūlaprakṛti. In the dialogue of Gārgī and Yājñavalkya the Upaniṣad uses *ākāśa* in this higher sense: “in that ākāśa this [universe] is woven lengthwise and crosswise.”
+
+“Manifest knowledge” refers collectively to all jīvas—bound, liberated, and eternal. “Paṇ” is melodic tone, and by extension the Veda whose recitation is governed by *svara*. The Veda indeed teaches Paramapada extensively, but cannot verbally exhaust all its particular excellences; therefore that realm is described as “beyond Vedic melody.”
+
+“Destroyer of sin.” Since He destroys the sins of others, it follows without separate statement that no sin can ever touch Him. “Nātha” means Lord or Master. By the derivation from the root “to seek or supplicate,” it can mean “He who is sought for every desired result”; more highly, “He who is sought as the supreme human end itself.”
+
+“Joined with yoga beyond counting” may simply mean “while possessing this innumerable union of qualities, powers, and vibhūtis.” Or it may mean that, in order to bewilder Mahābali into granting the three paces without refusal despite the many reasons he might have for refusing, the Lord employed countless means and strategies; and that He possessed innumerable devices by which, without killing Mahābali, He could arrange the outcome so as to remain dear to both gods and asuras.
+
+Periyavāccāṉ Piḷḷai, while giving substantially the same overall meaning, assigns different meanings to several individual expressions. He takes “sky” as Paramapada. “Having a form of manifest knowledge” then refers to the six principal divine attributes signaled by “knowledge”: *jñāna, śakti, bala, aiśvarya, vīrya,* and *tejas*. These six belong to the very nature of the Supreme Self. The *mūrti* is the divine auspicious body fashioned so that those qualities become manifest; the phrase thus means “He who possesses that divine auspicious body.” “A realm beyond melody” may then mean a radiance inaccessible even to the Veda.
 </details>
 </details>
 
@@ -4876,6 +6264,66 @@ Art not Thou who has the victorious bow.
 
 Ravana and other asuras were terrified at the mere sight of Sri Rama carrying His bow in His arms. 6o refers to victory and valour.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**पौवम् नीर्** = (अण्डङ्गळुक्कुक् कारणमाऩ) एगार्णवत्तै  
+**पडैत्तु** = स्रुष्टित्तु  
+**पडैत्त** = (पिऱगु, अण्डप्रह्मस्रुष्टि पूर्वमाग) स्रुष्टिक्कप्पट्ट  
+**पार्** = पूमियै  
+**इडन्दु** = (श्रीवराहमूर्त्तियाय् अण्डबित्तियिल् निऩ्ऱुम्) ऒट्टुवित्तॆडुत्तु  
+**अळन्दु** = (त्रिविक्रमऩाय्) अळन्दु  
+**उण्डु** = (प्रळयगालत्तिल्) तिरुवयिऱ्‌ऱिल् वैत्तु नोक्कि  
+**उमिऴ्न्दु** = (प्रळयङ्गऴिन्द पिऩ्बु) वॆळिप्पडुत्तियुम्।  
+**पौवम् नीर्** = (इलङ्गैक्कु अऴगाऩ) कडलै  
+**अडैत्तु** = सेदुगट्टित् तूर्त्तु।  
+**मुऩ् अदिल् किडन्दु** = मुऩ्बॊरुगाल् अक्कडलिऱ्‌ कण्वळर्न्दरुळि  
+**कडैन्द** = (ऒरुगाल् अमुदमॆडुप्पदऱ्‌काग अदऩैक्) कडैन्दरुळिऩ  
+**पॆऱ्‌ऱिबोय्!** = (इप्पडिप्पट्ट अळवऱ्‌ऱ पॆरुमैगळैयुडैयवऩे!  
+**मिडैत्त** = सॆरुक्कि वन्द  
+**मालि** = मालि ऎऩ्ऱगिऱ राक्षसऩॆऩ्ऩ  
+**विलङ्गु माऩ् मालि** = अदिक्षुत्रऩाऩ सुमालियॆऩ्ऩुम् राक्षसऩॆऩ्ऩ इवर्गळ्  
+**कालऩ् ऊर् पुग** = यमलोगम् पोय्च् चेरुम्बडियाग  
+**पडैक्कलम् विडुत्त** = आयुदङ्गळै प्रयोगित्तरुळिऩ  
+**पल् पडै तडगै मायऩे!** = पलवगैप्पट्ट तिव्यायुदङ्गळै विसालमाऩ तिरुक्कैयिले युडैयऩाऩ पॆरुमाऩे! (उऩ्ऩैयार् मदिक्कवल्लर्? ऎऩ्ऱु कीऴ्प्पाट्टिऩ् क्रियैक् कूट्टिक्कॊळ्वदु)
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+“मालिमाऩ्” ऎऩ्ऱदै ‘माऩ् मालि’ ऎऩ्ऱु माऱ्‌ऱि अन्वयित्तु सुमालियॆऩ्ऱु पॊरुळ्गॊळ्ळप्पट्टदु। ‘सु’ ऎऩ्बदऩ् स्तानत्तिल् माऩ् ऎऩ्ऱदु महान् ऎऩ्बदऩ् विगारम्। अऩ्ऱि, ‘मालियवाऩ्’ ऎऩ्बवऩै ‘मालि माऩ्’ ऎऩक् कूऱिक्किडप्पदागवुङ् गॊळ्ळलाम्। अङ्ङऩुमऩ्ऱि, मालि, मालि, माऩ् विङ्गु- मालियॆऩ्ऩ, सुमालियॆऩ्ऩ, मारीस मायामिरुगमॆऩ्ऩ इवर्गळ् कालऩूर्बुग-ऎऩ्ऱु मुरैक्कलाम्। विलङ्ग ऎऩ्ऱदु मालि सुमालिगट्कु अडैमॊऴियाऩबोदु, अदिक्षुत्रर्गळाऩ ऎऩ्ऱु पॊरुळ् कॊळ्ग। इप्पाट्टिल् विऩैमुऱ्‌ऱु इल्लैयागिलुम् कीऴ्प्पाट्टोडेयावदु मेऱ्‌पाट्टोडेयावदु कूट्टिक् कॊळ्ळलाम्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+O wondrous Lord of broad hands that bear many weapons! You created the earth, raised it up, measured it, swallowed it, and emitted it again; You created the ocean-waters, dammed them, lay in them before, and churned them. You discharged Your weapons so that the charging rākṣasa Māli and the golden-garlanded deer-form would enter the city of the shining Lord of Death. O One possessed of such astounding deeds!
+
+**Commentary:**
+
+Having spoken of His incarnations as Lion and as dwarf-student, the Āḻvār now begins to enjoy His incarnation as a human. First he gathers together the Lord’s various deeds in relation to the earth measured as Vāmana and to the ocean, using them to lead into the deeds of the Rāma incarnation. This pāsuram forms a single syntactic movement with the following pāsuram, which explicitly speaks of His human birth.
+
+**Word-by-word gloss.** “The earth You created”; “raising it up” — in the Śrī Varāha incarnation tearing it free from the cosmic wall with Your tusk; “measuring it” — striding over it as Trivikrama; “swallowing it” — keeping it within Your divine stomach at the intermediate dissolution; “emitting it” — bringing it forth at the beginning of creation. “The ocean-water”: “creating” it; “damming” it — building the bridge as Śrī Rāma; “before that, lying in it” — reclining in the Milk Ocean; “the greatness of having churned it” — incarnating as Kūrma for the nectar and churning. “The charging Māli,” the rākṣasa who entered battle and pressed close; “the garlanded/golden deer”; “so that [they] entered the city of the shining Lord of Death” — so that they went to Yama’s city. “Weapons of battle,” “discharging them.” “Many weapons,” “broad hands” — O One whose vast divine hands bear many weapons. “O wondrous One!”
+
+The participle “created” is an adjective on the earth, indicating that creation itself is one deed among the subsequent acts of raising, measuring, swallowing, and emitting it. After serially recounting His acts with respect to the earth previously introduced in connection with Vāmana, the pāsuram says that He has likewise performed many deeds with respect to the ocean-water; this serves to introduce Rāma through the mention of the bridge.
+
+Some say that, because the ocean was created before the earth, “creating the ocean-water” ought logically to be moved to the beginning of the syntactic order. Others distinguish the flood-water of dissolution from the later ocean that was dammed and therefore take the first “ocean-water” as the single mass of dissolution-water. But there is no rule here that earlier deeds must be stated before later deeds; the method is to collect all acts concerning each object together. Therefore it is best to keep “creating and damming the ocean-water” together. The ocean in question may simply be the sea within the Brahmāṇḍa.
+
+The phrase concerning Māli admits several textual analyses. Earlier teachers read it in a way that yielded Māli, Sumāli, and a great animal/deer. Later teachers explain it as Māli; *māli* = Sumāli; and *māṉ-vilaṅgu* = Mārīca in the form of a deer. Another possibility is that *Mālimān* is a phonetic variation of Mālyavān. “Animal” is the generic term and “deer” the specific one.
+
+The historical background is given in the Uttarakāṇḍa of the Śrīmad Rāmāyaṇa. Sumāli, father of Kaikasī (Rāvaṇa’s mother), his younger brother Māli, and elder brother Mālyavān were sons of the rākṣasa Sukeśa. Empowered by austerity, they made Laṅkā, constructed by Viśvakarman, their capital, conquered the gods, and lived proudly as though supreme over all. When, at the gods’ request, Bhagavān Viṣṇu resolved to destroy them, they themselves marched upon Devaloka to humiliate the gods who had provoked the intervention. The fuller account is found in the Uttarakāṇḍa.
+
+When Mālyavān, Sumāli, and Māli were attacked by Viṣṇu, Māli advanced against Him, was struck by many weapons, and was beheaded by the discus. Sumāli’s charioteer was also beheaded, while Sumāli and Mālyavān, severely wounded, abandoned the battle, fled to Laṅkā, and, afraid even to remain there, hid in the netherworld. Since the text therefore cannot straightforwardly say that Sumāli and Mālyavān “entered Yama’s city,” it is preferable here to take only Māli as the rākṣasa who was killed. The second word *māli* can then qualify him as “garlanded.” Because *māl* can also signify delusion, some Tamil scholars suggest “one who causes delusion”; it can equally qualify Mārīca.
+
+The Rāmāyaṇa says of Mārīca, after he was struck by Rāma, that the rākṣasa fell in his own form adorned with gold: “the great-fanged rākṣasa, wearing a golden garland, fell struck by the arrow.” Mārīca is mentioned together with Māli in order to bring the Rāma narrative into the verse, just as “damming” in the preceding line does. The point is to celebrate that the slayer of ancient Māli and the slayer of Mārīca are one and the same Supreme Lord. This episode is also treated near the end of the eighth sarga of the Uttarakāṇḍa.
+
+Pāsuram 107 explicitly names Sumāli; the interpretive issue there should be considered when we reach it. One could posit another occasion on which Sumāli was slain, but the present wording does not explicitly say Sumāli. If *Mālimān* is taken as Mālyavān, he in fact survived into the Rāma-Rāvaṇa war and offered Rāvaṇa salutary counsel. A different syntactic analysis is then possible: “Death, from whom Mālyavān had escaped, shone forth as Māli entered his city.”
+
+The interpretation involving Mārīca is nevertheless the most natural. Even there, rather than treating *vilaṅgu* merely as “animal,” one can make it qualify Death/Yama. *Vilaṅgu* can mean obstacle, throwing, or shining. Yama, previously obstructed and made to tremble by figures such as Māli and Mārīca, now shone with delight when, after the Lord destroyed them, they arrived in his city to undergo the paths he administers. “Paṭaikkalam” means an implement of battle, a weapon; “many *paṭai*” likewise means many weapons.
+</details>
 </details>
 
 ### ०२९ परत्तिलुम् परत्तैयादि
@@ -5100,6 +6548,57 @@ Azhwar's love of the Lord is total and he indicates clearly that he desires noth
 
 devotion).
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**नाद** = स्वामिन्!  
+**ञाऩम् मूर्त्ति आयिऩाय्** = ज्ञानस्वरुबियाऩवऩे!  
+**परत्तिलुम् परत्तै आगि** = परात्परऩायिरानिऩ्ऱाय्।  
+**ऒरुत्ति तऩ्ऩै** = ऒप्पऱ्‌ऱ पॆरिय पिराट्टियारै  
+**उरत्तिल्** = तिरुमार्बिले  
+**वैत्तु** = पिरियामल् अणैयवैत्तु  
+**उगन्दु** = मगिऴ्न्दु  
+**पौवम् नीर् अणै किडन्दु** = तिरुवाऱ्‌कडलागिय सयनत्तिले कण्वळर्न्दरुळि  
+**अदु अऩ्ऱियुम्** = इप्पडिगळाले आच्रिरक्षणम् सॆय्वदु मल्लामल्  
+**नरत्तिलुम्** = हेयमाऩ माऩिड सादियिलुम्  
+**पिऱत्ति** = वन्दु पिऱक्किऩ्ऱाय्;  
+**निऩादु तऩ्मै** = उऩ्ऩुडैय अनुक्रह स्वबावत्तै  
+**ऒरुत्तरुम्** = यारागिलुम्  
+**इऩ्ऩदु ऎऩ्ऩ वल्लरे?** = इप्पडिप्पट्टदॆऩ्ऱु परिच्चेददिक्क समर्त्तर्गळो? (यारुमिल्लै।)
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+मेऩ्मै ऎल्लै काण मुडियादाप्पोले नीर्मैयुम् ऎल्लैगाण वॊण्णादबडि यिरुक्कुमाऱ्‌ऱै अनुबवित्तु ईडुबडुगिऱार्। क्षीरसागरसायित्वमुम् लक्ष्मीबदित्वमुम् परात्परत्वप्रगासगमादलाल् “परत्तिलुम् परत्तैयादि” ऎऩ्ऱदऱ्‌कु उबबादगमाग अव्विरण्डैयुम् अरुळिच्चॆय्दार्। पॆरियवाच्चाऩ्बिळ्ळै वियाक्कियऩत्तिऱ्‌कु अरुम्बदवुरै वरैन्द वॊरुवर्- “परत्तैयादि यॆऩ्ऱदु- ‘परत्तैयागि’ ऎऩ्ऱु पाडमाग वेणुमॆऩ्ऱु कण्डु कॊळ्वदु” ऎऩ्ऱॆऴुदि वैत्तदु मऱुक्कत्तक्कदु। आदि ऎऩ्बदु ‘आ’ ऎऩ्ऩुम् विऩैप्पगुदियडियाप् पिऱन्द निगऴ्गाल मुऩ्ऩिलै यॊरुमै विऩैमुऱ्‌ऱु ऎऩ्बदै अवर् अऱिन्दिलर्। आदि= आगिऩ्ऱाय् ऎऩ्ऱबडि। परत्तै = मुऩ्ऩिलै; पडर्क्कैयिल् परत्तऩ् ऎऩ्ऱाम्। मेऱ्‌पट्ट वस्तुक्कळिलुम् मेऱ्‌पट्ट वस्तुवाग इरानिऩ्ऱा यॆऩ्गै। नरत्तिलुम् पिऱत्ति = रामगिरुष्णादिरूबेण मऩुष्य जादियिलुम् पिऱक्किऩ्ऱा यॆऩ्गै। निऩादु = निऩदु ऎऩ्ऱदऩ् नीट्टल्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+You are supreme even over those who are themselves above Prakṛti. You recline upon the serpent-couch in the Milk Ocean, joyfully keeping the incomparable Goddess upon Your chest; and not stopping even with that accessibility, You are born among human beings. O Master, embodiment of knowledge! Who is capable of saying, “Such and such is Your nature,” and defining it?
+
+**Commentary:**
+
+**Word-by-word gloss.** “Even over the higher” — You possess supremacy over the sentient selves who stand above Prakṛti. “You are the Supreme.” “In the Milk Ocean,” “reclining on the couch,” the serpent-bed. “The one incomparable Lady,” “placing her also upon Your chest,” and “rejoicing” in complete bliss. “And not only that” — not stopping even with so much accessibility. “Among human beings also,” “You are born.” “O Master!” “You became the embodiment of knowledge” — O One whose very nature is consciousness. “Your nature”: who can say “it is precisely this” and adequately characterize it? Is even one person capable?
+
+As scripture says, “higher than the imperishable,” You are above all jīvas, who themselves are above Prakṛti. As the Gītā says, “There is nothing higher than Me,” nothing exists above You. The Upaniṣadic expressions “in the supreme imperishable,” “in the supreme space,” and “beyond darkness” point to Your abiding manifestation in luminous Paramapada beyond Prakṛti. Yet You descend from there into the Milk Ocean and recline upon the serpent-bed solely in order to become accessible to Your creatures.
+
+Even then, fearing that creatures burdened by sin might hesitate to approach You, You make the incomparable Goddess the *puruṣakāra*, the mediatrix who recommends them to You, place her permanently upon Your own chest, and thereby proclaim that You are ready to protect at every instant. When, after all this, You saw that such accessibility was still of use principally to the gods and not to ordinary human beings, You were born as a man in forms such as Rāma and Kṛṣṇa. Nor did You merely take birth and destroy the wicked; You taught saving knowledge in order to establish the beneficial path in the world. Who can describe the extraordinary qualities of You, whose tenderness is utterly without ulterior cause (*avyāja-vātsalya*)?
+
+“Parattai āti.” *Parattan* means one who is supreme; in direct address or second-person predication it can become *parattai*. It may also derive from *parastha*, “one who abides in the supreme realm.” In that case it harmonizes especially well with the movement of the verse: “You who dwell in Paramapada descended from there into the ocean within Prakṛti.” The form *āti* is a present-tense second-person finite verb derived from the verbal base *ā*, “to become/be.” Such usages occur from the beginning of this Āḻvār’s hymns; compare “You are born” (*piṟatti*) later in this very pāsuram.
+
+Periyavāccāṉ Piḷḷai explains the conjunctive particle in “upon the chest also” as coordinating the Goddess’s inclusion within the Lord’s very essential nature as well. That is: just as she embraces and is inseparable from His divine form, her divine self is inseparably united with His divine Self. Āḷavandār says in effect, “The śrutis speak of those forms and manifestations as deeply embraced by Your own counterpart,” and another celebrated statement says, “Because she is included within You, even scripture does not name her separately.”
+
+In accordance with the sentiment, “Wherever I cry out, You are already before me,” the Supreme Self, through compassion, is everywhere inseparably conjoined with the divine Self of Śrī, the mediatrix. Both are all-pervasive and everywhere united; beyond this, the Lord has also arranged His divine form so that her divine form may visibly take refuge upon His chest.
+
+“One woman”: the incomparable One. She is superior to all the other divine Consorts and, in a certain functional sense, stands even one step above the Lord, because in addition to sharing all His greatness she possesses the unique eminence of *puruṣakāratva*, intercession on behalf of the dependent soul. Even in bodily beauty she is preeminent, as the Rāmāyaṇa’s phrase “this dark-eyed lady” suggests. Recall Periyavāccāṉ Piḷḷai’s statement that the Lord’s status as the Husband of Śrī is itself the cause both of the distinctiveness of His nature described below and of the excellence corresponding to it.
+
+“Born among men.” Scripture itself speaks of Him as the *nara* joined to the divine. “You became the embodiment of knowledge” may recall the teachings delivered in the Rāma and Kṛṣṇa incarnations. Or it may mean that He took His stand as the locus of devotion-shaped knowledge and protected those who surrendered. Another interpretation is that He incarnates as the many Ācāryas and teaches *tattva*, *hita*, and *puruṣārtha*. “Ninātu” is an extended phonetic form of *ninatu*, “Your.” “Can anyone?” means: no one can; is there even one who is capable?
+</details>
 </details>
 
 ### ०३० वॆण्डिरैक्करुङ्गडल् शिवन्दु
@@ -5232,6 +6731,65 @@ where people from eight directions come to worship and bathe in its purifying wa
 मऩ्ऩु चीर् अरङ्कमे -
 
 Srirangam with full eternal beauty and holiness.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**वाऩगमुम्** = वाऩुलगत्तिलुळ्ळळारयुम्  
+**मण्णगमुम्** = मण्णुलगत्तिलुळ्ळारैयुम्  
+**एऴ् वॆऱ्‌पुम्** = सप्तगुलबर्वदङ्गळैयुम्  
+**एऴ् कडल्गळुम्** = सप्तसागरङ्गळैयुम्  
+**पोऩगम् सॆय्दु** = अमुदु सॆय्दु  
+**आल् इलै तुयिऩ्ऱ** = आलन्दळिरिले कण्वळर्न्दरुळिऩ्  
+**पुण्डरीगऩे!** = तामरै पोऩ्ऱ अवयवङ्गळैयुडैय पॆरुमाऩे!  
+**तेऩ् सॆय् अगम्** = तेऩ् निऱैन्द उट्पुऱत्तै युडैत्ताय्  
+**तण्** = कुळिर्न्ददाय्  
+**नऱु** = परिमळिदमाऩ  
+**मलर् तुऴाय्** = तिरुत्तुऴायै  
+**कल् मालैयाय्!** = नल्लमालैयाग अणिन्दवऩे! (नी)  
+**कूऩ्** = (कूऩियिऩुडैय) कूऩाऩदु  
+**अगम् पुग** = उळ्ळे यॊडुङ्गुम्बडि  
+**तॆऱित्त** = विट्टॆऱिन्द  
+**कॊऱ्‌ऱम् विल्लि अल्लैये** = वॆऱ्‌ऱि विल्लै युडैयवऩाऩ्ऱो
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+विळक्कवुरै
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+O unsurpassed, pure Lord who swallowed as food the heavenly realm, the earth, the mountains, and the seven oceans, and then slept upon a banyan leaf! O wearer of the excellent cool, fragrant garland of flowering tulasī that gives a dwelling to honey-bees! Are You not the victorious archer who shot so that the hunch sank back into the body?—the peerless master of the bow!
+
+**Commentary:**
+
+As the Gītā declares, “Among wielders of weapons I am Rāma,” the Rāma incarnation displayed the full power of the use of missiles and weapons. The Āḻvār therefore savors His distinction as the incomparable archer.
+
+**Word-by-word gloss.** “The heavenly world” — the upper realm where the gods dwell; “the earthly world” — the earth where humans live; “the mountains”; “the seven oceans”: swallowing all of them “as food,” taking them into Himself; “upon a banyan leaf,” “sleeping.” “O Puṇḍarīka!” — O pure, spotless, supreme One. “Making a home for honey” — or for bees; “cool and fragrant,” “flowering,” “holy basil”; “O wearer of the excellent garland” made of that tulasī. “So that the hunch entered within” — so that the deformity sank into the body; “shooting.” “Are You not the victorious bowman?” — are You not the triumphant wielder of the bow, the incomparable master of archery?
+
+You swallow the entire universe without any weapon at all and then sleep effortlessly. Once You have come bearing a bow in order to kill insignificant enemies such as Rāvaṇa, what possible doubt can there be about Your victory? Another sense is: You preserve indiscriminately gods and humans, sentient and insentient beings alike, keeping them all within Your stomach; therefore You are the One who helps everyone in time of danger.
+
+The expressions “heavenly world,” “earthly world,” and so forth denote both the places and all the living beings contained within them. This is like the ordinary instruction “protect the curd from the crow,” which is understood to include protection from cats and other possible thieves too. To show the general linguistic principle that mention of a container or support can include what rests in it, the elders cite the classical example, “the beds cry out,” meaning the people lying on the beds cry out.
+
+“Mountains and seven oceans.” Some explain this as “the seven mountains and seven oceans.” The seven great mountain-ranges are well known. The earth is described as containing seven island-continents: Jambū, Plakṣa, Śālmala, Kuśa, Krauñca, Śāka, and Puṣkara. Each is surrounded by its own ocean—of salt water, sugarcane juice, liquor, ghee, curds, milk, and pure water respectively. Jambūdvīpa lies at the center, with golden Mount Meru in its middle.
+
+Jambūdvīpa itself is divided into seven regions or *varṣas*: Bhārata, Kimpuruṣa, Hari, Ilāvṛta, Ramyaka, Hiraṇmaya, and Uttarakuru. Mountain-ranges mark the divisions between them. On this side of central Meru are Niṣadha, Hemakūṭa, and Himālaya; on the other side are Nīlagiri, Kailāsa, and Śṛṅgin, also called Uttara-Vindhya. Together with Meru these make seven and are the *varṣa*-mountains. Other island-continents likewise have, for the most part, seven mountain ranges. Within Bhārata-varṣa too seven traditional mountains are counted, including Mahendra, Malaya, Sahya, Śuktimān, Vindhya, and Pāriyātra; the transcript is defective at the final name. These are called the *kula-parvatas*. Since there are many possible sets of mountains, perhaps the pāsuram deliberately says simply “mountains” in general and applies the number seven explicitly only to the oceans.
+
+“Banyan leaf.” The marvel is precisely that, after making all of this His food and keeping it within His stomach, He appears as a baby resting on a single tender leaf. What are we to think of such divine wonder?
+
+“Puṇḍarīka.” In Veda and Mīmāṃsā usage *puṇḍarīka* famously denotes the red lotus; this is also discussed in our refinement of the Chāndogya Bhāṣya. The Lord appears as though He were a forest of lotuses: lotus-like face, lotus-eyes, red fruit-like mouth, lotus-palms, lotus-feet, and the navel-lotus. Hence He may be called Puṇḍarīka. Alternatively, the Sahasranāma Bhāṣya cites “Puṇḍarīka is the supreme abode,” using the term for Paramapada; then “O Puṇḍarīka” can mean “O One who abides in that Puṇḍarīka.” In the Bṛhadāraṇyaka tradition of solar contemplation, a prayer asks to become “the one puṇḍarīka among human beings,” showing that the word can signify something outstanding or excellent. It is also a name of certain varieties of elephant and tiger. In the present verse it can therefore carry the sense “O supremely excellent, pure, spotless One.”
+
+“Making a home for honey.” *Tēṉ* can mean honey or bee; thus the phrase may also mean “made a dwelling-place by bees.” The tulasī garland establishes itself in absolute exclusive service such that it belongs to no one but the Lord. It wards off all inauspiciousness and is supremely delightful. Its mention also reveals Him as Lord of the Nitya-vibhūti, complementing the preceding description of Him as Lord of the Līlā-vibhūti.
+
+“So that the hunch entered within, He shot.” Kṛṣṇa’s straightening of the hunchbacked Trivakrā is famous. The point here is that, before that later human incarnation in which His divine sovereignty became more overt, He had already incarnated as Rāma in such a way that His lordship did not visibly obtrude: He appeared simply as a man and shone as the victorious archer.
+
+There is also a later narrative, not found in the Vālmīki Rāmāyaṇa but said to underlie traditions such as Kampaṉ’s Rāmāyaṇa: while playing with a toy-bow in childhood, Rāma shot an arrow playfully at Mantharā’s hump, and for that reason she later incited Kaikeyī to deprive him of the kingdom. Some take that episode here. Yet the hump did not literally disappear “inside” her body; one could say it was struck inward and later rose again because it still had much work to perform. Another wordplay takes “the hunchback entered the interior” to mean that Mantharā entered Kaikeyī’s palace; because of that, Rāma entered the forest, loosed His bow, won victory, and became renowned as the victorious archer. Or the sense may be that when the hunchback who had intended Rāma’s destruction by sending Him to the forest heard that He had instead conquered Khara, Dūṣaṇa, Rāvaṇa, and the rest and become the triumphant bowman, shame made her very hump seem to sink back into her body.
 </details>
 </details>
 
@@ -5366,6 +6924,56 @@ The Lord gets rid of all cravings of other uш (Praapya- that which is to be obt
 (Paramasamhithai)
 
 "Just as the cow follows the calf, the calf follws the cow and just as the shadow of oneself follows oneself, similarly the liberated being follows the Paramaatma"
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**कालनेमि कालऩे!** = कालनेमियॆऩ्ऩुम् असुरऩदुक्कु यमऩाऩवऩे!  
+**कणक्कु इलाद कीर्त्तियाय्** = ऎण्णिऱन्द पुगऴैयुडैयवऩे!  
+**पण्डु** = मुऩ्बॊरुगाल् (प्रळय कालत्तिले)  
+**ञालम् ऎऴुम् उण्डु** = एऴुलगङ्गळैयुम् अमुदु सॆय्दु  
+**पाट्टु** = मिऩ्ऩऱदॆयिऱ्‌ऱरक्कऩ् वीऴ  
+**ओर् पालऩ् आय** = ऒरु सिऱुगुऴन्दैवडिवमॆडुत्त  
+**पण्बऩे!** = आच्चर्यबूदऩे  
+**वेलैवेव** = कडल्नीर् वॆन्दु पोम्बडि  
+**विल्वळैत्त** = विल्लै वळैत्त।  
+**वॆल् सिऩत्त वीर!** = ऎदिरिगळै वॆऩ्ऱेविडुम्बडियाऩ सीऱ्‌ऱत्तैयुडैय वीरऩे!  
+**निऩ्बालर् आय पक्तर् सित्तम्** = उऩ्बक्कल् अऩ्बु पूण्डवर्गळिऩ् सित्तत्तिऩ्बडि  
+**मुत्ति सॆय्युम्** = (अवर्गट्कु) मोक्षम् तन्दरुळ्गिऱ  
+**मूर्त्तिये!** = स्वामिये!
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+कालनेमि ऎऩ्बवऩ् इरावणऩुडैय मादुलऩ्; इवऩ्, तारगासुर युत्तत्तिल् ऎम्बॆरुमाऩाऱ्‌ कॊल्लप्पट्टवऩ्। वेलै- कडऱ्‌करैक्कुप् पॆयर्; इलक्कणैयाल् कडल्नीरैक् कुऱिक्कुम्। वॆल्सिऩन्दवीर! = सिलरुडैय कोबम् कालक्रमत्तिल् तऩ्ऩुडैये सान्दमावदुण्डु; अङ्ङऩऩ्ऱिये समुत्रराजऩ् मीदु पॆरुमाळुक्कुण्डाऩ कोबम् वॆल्सिऩमाय्त्तु; वॆऩ्ऱालऩ्ऱित् तीराद कोबमॆऩ्ऱबडि। निऩ्बालरायबत्तर्=निऩ् पाल् अर्-उऩ्ऩिडत्तु उळ्ळवर्गळ्। उऩ् पादच्चासैयिले ऒदुङ्गिवर्त्तिक्किऱ पक्तर्गळ् ऎऩ्गै। मुत्तिसॆय्दल्- वेऱु विषयङ्गळिल् आसैयऱ्‌ऱदागच् चॆय्दल्। मूर्त्ति- स्वामि; तिव्यमङ्गळ विक्रहमागवुमाम्; वडिवऴगैक् काट्टित् तऩ्बक्कल् आऴङ्गाऱ्‌पडुत्तिक् कॊळ्ळुमवऩे! ऎऩ्ऱवाऱु।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+O death of Kālanemi—or Lord who drives the wheel of Time! O One of immeasurable fame, whose nature it is to swallow all seven worlds at dissolution and become the peerless infant! O mighty hero of victorious wrath who bent Your bow so that the ocean itself would boil! O Lord whose manifested form removes distress from the minds of devotees who belong to You!
+
+**Commentary:**
+
+The next three pāsurams make explicit the title “victorious bowman” used above. This first one asks: when the bow that once shot at opponents is later directed toward someone who comes to refuge, what does the Lord do?
+
+**Word-by-word gloss.** “O death of Kālanemi!” — O destroyer of the asura Kālanemi; alternatively, O One who sets the wheel (*nemi*) of Time in motion. “O One of uncountable fame!” “Long ago,” at the beginning of dissolution, “swallowing all seven worlds” and “becoming one infant” — O One whose wondrous nature is to become that incomparable child. “So that the ocean boiled,” “bending the bow”; “O hero of conquering wrath!” — O great warrior whose anger always achieves victory. “Those who belong to You,” “devotees,” their “mind,” “liberation” — freedom from distress; “O manifest Lord who causes [that freedom]!”
+
+Since these hymns characteristically contemplate the Lord’s transcendence and accessibility together, the verse first recalls His transcendent greatness. Kālanemi was an asura, maternal uncle of Rāvaṇa, who was killed by the Lord in the war involving Tārakāsura. One may also remember the Bhāgavata account that the being formerly born as Kālanemi was later born as Kaṃsa. Because *nemi* means a wheel, the phrase can also be interpreted generally as “the One who turns the wheel of Time.” The following reference to dissolution makes this especially apt: He is the regulator of the times of creation and dissolution. He Himself is beyond destruction by time, the One whom time cannot prematurely consume. Scriptural statements express the idea: He cooks or consumes Time itself; there Time has no mastery, for He is its Lord. Hence, when all else dissolves, He remains and even appears as the infant.
+
+“Making the ocean boil…” Rāma first employed the conciliatory means toward the Ocean-king and, as an act of surrender, lay upon the shore seeking passage, but the Ocean gave no response. Then Rāma reflected, in the famous words, “The gentle person is indeed despised,” grew intensely angry, bent His bow, and resolved to shoot so as to dry up the billowing ocean and allow the vānaras to cross on foot. At the very instant the arrow was about to be released, the Ocean himself appeared and sought refuge at His divine feet. Immediately Rāma did not make the Ocean the target of the already-nocked missile. Instead He destroyed the Ocean’s enemies elsewhere and thereby freed the Ocean’s mind from anxiety.
+
+Thus the pāsuram teaches that even those who have been favorable to the Lord may, through some temporary confusion, behave in a way that makes Him angry; yet the very anger of the Lord, once they regain clarity and turn to Him, becomes the cause of immense benefit to them.
+
+“Those who belong to You.” The Ocean-king had already been favorable to Rāma, born in the line of Sagara; this is evident from his sending Maināka mountain to give Hanumān a place to rest. Such a one became confused for some intervening reason and then again became a devotee; hence the compound “those who belong to You and [again] are devotees.” *Ninpāl* means “toward You”; *ninpālar* means “those who are on Your side,” those favorable to You.
+
+Because the third line specifically concerns the Ocean-king, the fourth line is generalized while keeping him in mind. Earlier pāsurams showed the bow’s prowess against genuine enemies. Here its very different operation toward one who returns to refuge is made clear.
+
+The elders also interpret the fourth line in a liberation-centered way: “O One who causes the minds of those devotees who seek You alone, with no independent end, to be freed from attachment to anything else.” On that interpretation surrenderers such as Vibhīṣaṇa can also be intended. “Mūrti” may mean Master. If it means the divine auspicious body, the sense is that He incarnated precisely to produce this freedom: on merely seeing that divine form, the mind no longer wanders toward other objects. The word thus praises the unsurpassed attraction of His body.
 </details>
 </details>
 ### ०३२ कुरक्किनप्पडैकॊडु कुरैकडलिन्
@@ -5508,6 +7116,59 @@ www.azhwar.org
 पऱ्प पातऩ् अल्लैये - Art not Thou who had those lotus feet?
 
 Azhwar expresses his wonderment of the Lord's action in this avataara. For He did not mind - the softness of His lotus feet, the roughness of the mountains and rocks on the earth, the generosity of Mahabali, not even the fact that Indra desired not the Lord but just the rulership of the worlds- but He had only one consideration and that was Indra had sought His help.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**कुरङ्गु इऩम् पडैगॊडु** = वानगर्गळिऩ् तिरळाऩ सेऩैयैत् तुणैगॊण्डु  
+**कुरै कडलिऩ् मीदु पोय्** = कोषिक्किऩ्ऱ कडलिल् (अणैगट्टि) ऎऴुन्दरुळि  
+**अङ्गु** = अव्विलङ्गैयिलुळ्ळ  
+**अरक्कर्** = रावणादि राक्षसर्गळ्  
+**अरङ्ग** = अऴियुम्बडि  
+**वॆम् सरम्** = तीक्ष्णमाऩ अम्बुगळै  
+**तुरन्द** = अवर्गळ् मेल् पिरयोगित्त  
+**आदि** = वीरर्गळिल् तलैवऩ्  
+**नी** = (ऎम्बॆरुमाऩे;) नीये काण्ग;  
+**इरक्क** = नी वामनऩाय्च् चॆऩ्ऱु यासिक्क  
+**मण्गॊडुत्तवऱ्‌कु** = उऩक्कु मूवडि निलम् ताऩङ् गॊडुत्त महाबलिक्कु  
+**इरुक्क** = कुडियिरुप्पदऱ्‌कु  
+**ऒऩ्ऱुम् इऩ्ऱिये** = ऒरुसाण्निलमुम् मिगादबडि  
+**परक्क वैत्तु** = (तिरुवडियै) मिगवुम् विस्तारमाग वैत्तु  
+**अळन्दु कॊण्ड** = (मूवुलगङ्गळैयुम्) स्वादीगप्पडुत्तिक् कॊण्ड  
+**पऱ्‌पबरदऩ् अल्लैये** = तामरैबोऩ्ऱ तिरुवडिगळैयुडैय पॆरुमाऩुम् नीये काण्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+यासगवेषत्तैप् पूण्डुगॊण्डु सॆऩ्ऱु यासिप्पदुम्, पिऱगु यासगङ् गॊडुत्तवऩुक्कुक् कुडियिरुक्क ऒरु अडिनिलमुम् मिगादबडि सर्वस्वाबहारम् पण्णुवदुम् उऩक्कुत्ताऩ् एऱ्‌ऱिरुक्कुमॆऩ्गिऱार् पोलुम्। “इरक्कमॊऩ्ऱु मिऩ्ऱिये” ऎऩ्ऱे पॆरुम्बालुम् पाडम् वऴङ्गुम्; पॆरियवाच्चाऩ्बिळ्ळै यरुळिच्चॆय्द वियाक्कियाऩत्तिल् “पूमियिल् अवऩुक्कु ऒरु पदयासमुम् सेषियादबडि” ऎऩ्ऱरुळिच् चॆय्दिरुन्दलाल् “इरुक्क ऒऩ्ऱुमिऩ्ऱिये” ऎऩ्ऱु पाडमिरुन्दिरुक्क वेणुमॆऩ्ऱु पॆरियोर् कूऱुवर्। “इरक्कमॊऩ्ऱुमिऩ्ऱिये” ऎऩ्ऱ पाडत्तिलुम् वियाक्कियाऩ वाक्कियत्तैप् पॊरुन्दविडलामॆऩ्बर्। इदिल् आक्रहमुडैयोमल्लोम्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+Taking an army of the monkey race, You crossed over the roaring ocean and there discharged fierce arrows so that the rākṣasas of Laṅkā were destroyed. You, foremost among heroes, are not You also the lotus-footed One who, when Mahābali gave the earth You begged for, showed not the slightest pity but spread Your foot everywhere and measured it all for Yourself?
+
+**Commentary:**
+
+The Āḻvār explains “victorious bowman” in another way.
+
+**Word-by-word gloss.** “Taking the monkey race as an army,” “going over the roaring ocean” — crossing by the bridge; “there,” in Laṅkā, “so that the rākṣasas were destroyed,” “discharging fierce arrows.” “You, the foremost” — You, the chief among heroes. Earlier, “when You begged for earth,” “toward the one who gave it” without hesitation, Mahābali, “without even one measure of compassion,” “spreading” [Your foot] over all the worlds, “placing and measuring,” and thereby “taking” everything—“are You not the One with lotus-like feet?”
+
+Because this pāsuram belongs to the Rāma section, we construe it as one sentence so that Rāma’s role is primary rather than breaking the opening lines into an independent sentence and supplying an unstated “You remain.”
+
+To protect the gods who had sought refuge in You, You crossed the ocean with the monkeys massed as Your army, not leaving even one of them behind. Yet after crossing, You did not truly need to give those monkeys room to fight: before Rāvaṇa’s own eyes You personally destroyed the central forces and the other armies so that he trembled. Why marvel at this? On a former occasion, at the request of those same gods, You went as Vāmana to beg from Mahābali. That great donor gave despite the objections of his priest Śukrācārya, yet You did not leave him even a little place on the earthly realm to stand. Without apparent softheartedness You took mountains, oceans, and the entire earth.
+
+Did You, because You appeared as a little Vāmana brāhmaṇa, fear the heroic men attached to Mahābali? Did compassion make You leave even a tiny portion unmeasured? Did You consider that placing Your lotus-soft feet over forests, rough ground, and hills might hurt them? Both Indra and Mahābali desired the sovereignty of the three worlds; both were in some sense devotees. Did You divide the realm into two shares for them? Born as a brāhmaṇa, the very class traditionally associated with compassion, You displayed no such leniency; then, born as the heroic kṣatriya Rāma, You acted as described. The apparent contradiction is the object of wonder.
+
+“Aranga.” The elders note that where one might expect *arakka*, “to wear away/destroy,” the consonant has softened to *aranga*. *Arakkal* can mean rubbing or wearing away; *araṅgal* itself can bear the sense of perishing. “Āti” means principal or foremost—foremost among warriors.
+
+“Without even one compassion, spreading…” It is improper, ordinarily, to ruin one who has given to you. Yet You did not think, “Let me leave him at least one pace and take the rest.” Without apparent pity You expanded Your foot and measured everything. A variant reading, “without leaving anything for him to remain in,” is found, but there is not sufficient basis to reject the received reading “without any compassion” in favor of that conjecture.
+
+“Lotus-footed.” The Āḻvār is enraptured that for the sake of favoring the gods You even forgot the tenderness of Your own lotus-feet.
 </details>
 </details>
 
@@ -5703,6 +7364,61 @@ Implying that just as Nappinai Piraati is pleasing to the Lord so is Sri Vibhish
 
 (Parama Purusha is the controller of all things, has splendour like gold, and is to be known by wondrous and rare knowledge as in dream)
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**मिऩ् निऱत्तु ऎयिऱु अरक्कऩ्** = मिऩ्ऩल् निऱत्तैयॊत्त पऱ्‌कळैयुडैयऩाऩ इरावणऩ्  
+**वीऴ** = माळुम्बडि  
+**वॆम् सरम्** = कॊडिय अम्बुगळै  
+**तुरन्दु** = अवऩ् मेल् पिरयोगित्तु (अवऩै मुडित्तरुळि)  
+**पिऩ्ऩवऱ्‌कु** = अवऩदु तम्बियाऩ विबीडणऩुक्कु  
+**अरुळ् पुरिन्दु** = क्रुबै सॆय्दरुळि  
+**अरसु अळित्त** = पट्टाबिषेगम् सॆय्दु वैत्त  
+**पॆऱ्‌ऱियोय्!** = पॆरुमाऩे!  
+**नल् सिऱत्तु** = नल्ल निऱत्तैयुडैयवळाय्  
+**ओर् इऩ् सॊल्** = ऒप्पऱ्‌ऱ मदुरमाऩ वाक्कैयुडैयवळाय्  
+**एऴै** = उऩ्बक्कल् साबल्यमुडैयवळाऩ  
+**पिऩ्ऩै** = नप्पिऩ्ऩैप् पिराट्टिक्कु  
+**केळ्वि** = नायगऩाऩवऩे!  
+**मऩ्ऩु सीर्** = नित्यळित्त कल्याण कुणङ्गळैयुडैयऩाय्  
+**पॊऩ् निऱन्द वण्णऩ् आय** = पॊऩ्बोऩ्ऱ तिव्यमङ्गळ विक्रहत्तैयुडैयऩाऩ  
+**पुण्डरीगऩ् अल्लैये** = पुण्डरीगाक्षऩॆऩ्बवऩ् नीये काऩ्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+इरावणऩैक् कॊऩ्ऱॊऴित्तु श्रीविबीषणाऴ्वाऩै इलङ्गैयरसऩाक्कि अरुळ्बुरिन्दवाऱ्‌ऱैच् चॊल्लिप् पुगऴ्गिऱार् मुऩ्ऩडिगळिल्। इरावणऩ् पार्क्कुम् पोदे पयङ्गरमाऩ वडिवुडैयवऩ् ऎऩ्बदु तोऩ्ऱ मिऩ्ऩिऱत्तॆयिऱ्‌ऱरक्कऩ् ऎऩ्गिऱार्। वीऴ - विऴ ऎऩ्बदऩ्  नीट्टल्। पिऩ्ऩवऩ् - तम्बि। वॆऱ्‌ऱि - पॆरुमै।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+O One of wondrous greatness who discharged fierce arrows so that the rākṣasa Rāvaṇa, with teeth flashing like lightning, fell, and who then bestowed grace upon his younger brother and gave him the kingdom! O beloved of Nappinnai, the incomparable maiden of lovely complexion and sweet speech, who stands needy only for You! You are indeed the Puṇḍarīka, possessing an enduringly auspicious form suffused with golden radiance.
+
+**Commentary:**
+
+By describing the principal slaying of Rāvaṇa, the Āḻvār continues to explain why Rāma is the “victorious bowman,” and at the same time begins the transition from the Rāma incarnation to Śrī Kṛṣṇa.
+
+**Word-by-word gloss.** “With lightning-colored teeth,” “the rākṣasa” Rāvaṇa; “so that he fell,” “releasing fierce arrows.” “To the one after him,” his younger brother Vibhīṣaṇa, “showing grace” and “giving the kingdom” of the rākṣasas—O One of such greatness! “Of beautiful complexion,” “one incomparable [maiden],” “sweet in speech,” “needy” — without any independent resource, desiring You alone; “Nappinnai”; “O her beloved!” “Abiding excellences” — permanent auspicious qualities. “Having a form of golden hue”; “are You not the Puṇḍarīka?”
+
+The preceding pāsuram indicated that, in response to the prayer of the immortals, the Lord destroyed not only the rākṣasa who abducted the Goddess but also his relatives, sons, and forces; for that very purpose the gods themselves had assembled in monkey forms. Here the focus is more direct: the rākṣasa who personally offended the Goddess is destroyed. The phrase “teeth like lightning” evokes Rāvaṇa’s ferocity: though his great minister Vibhīṣaṇa and even elders such as his maternal grandfather Mālyavān urged him to take the right course, he rejected their counsel, grinding and baring his teeth in anger.
+
+Since “gave the kingdom” is stated separately, “showed grace” must refer to another favor. As Śrī Deśika explains in *Abhayapradāna-sāra*, Vibhīṣaṇa desired liberation and service to the Lord alone; the Lord granted him precisely that. The kingdom was then bestowed incidentally, as a secondary benefit. Periyavāccāṉ Piḷḷai likewise marvels: “Though he had no desire for a kingdom,” he had been driven out “humiliated like a servant,” and yet the Lord proceeded to give him the kingdom of Laṅkā. What sort of nature is this?
+
+Mentioning grace to the younger brother (*pinnavan*) naturally brings to mind the help rendered for Pinnai, Nappinnai; hence the verse turns to her. Just as He subdued the seven bulls for Nappinnai, one may relish the killing of Rāvaṇa as ultimately serving the purpose of giving the kingdom to Vibhīṣaṇa. Until Vibhīṣaṇa arrived, Rāvaṇa’s death was thought of as being for Sītā’s sake; once Vibhīṣaṇa surrendered, it was as though the same death also became the means of giving him the kingdom.
+
+The third line can alternatively continue to refer to Rāma. Vedavatī later incarnated as Sītā, so she too could be indicated by a term such as *Pinnai*. Or *Pinnai* can be a general name for Lakṣmī. “Golden-hued, sweet-spoken” fits Sītā beautifully, who is described in the Rāmāyaṇa as a charming lady of exceedingly sweet speech.
+
+“Having a golden-hued form.” Since *vaṇṇam* follows *niṟam*, one may take *vaṇṇam* here to mean bodily form: “possessing a form whose hue is golden.” Others reverse the semantic assignment—*niṟam* as form and *vaṇṇam* as color—so that both the splendor of the limbs and the beauty of the complexion are praised. Another interpretation is: “the cloud-dark Lord whose complexion has taken golden radiance into itself.” Gold is thus mingled with His familiar dark hue.
+
+This is especially beautiful when the Āḻvār contemplates the Lord together with Śrī. The statement “I saw Śrī; I saw the golden body” and the Upaniṣadic “the golden Person is seen” support such a vision. It also answers the question, “How can the dark-bodied Lord be described as golden?” Śrī Deśika speaks of this under the expression “eternal Śrī,” and in the *Tātparya-candrikā* he also observes that high-quality refined gold itself can display a dark-cloud tinge.
+
+“Puṇḍarīka.” In the same Upaniṣadic passage about the golden Person, His divine eyes are described as lotus-like (*puṇḍarīka*). For the broader senses of the word *puṇḍarīka*, see the discussion under pāsuram 30.
+</details>
 </details>
 
 ### ०३४ आदियादियादिनी ऒरण्डमादियादलाल्
@@ -5877,6 +7593,57 @@ jeevas.
 
 www.azhwar.org
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**आदि आदि आदि नी** = मूऩ्ऱु विदमाऩ कारणमुम् नीये यागिऱाय्:  
+**ऒरु अण्डम् आदि** = अण्डत्तुक्कुट्पट्ट सगल पदार्त्तङ्गळुक्कुम् निर्वाहगऩुमागिऱाय्;  
+**आदलाल्** = इप्पडियिरुक्कैयाले  
+**सोदियाद सोदि नी** = परीक्षिक्कवेण्डाद परम्बॊरुळ् नी नीयेयागिऱाय्;  
+**अदु उण्मैयिल्** = अन्द सोदियाऩदु प्रमाणसित्तामगैयाले  
+**विळङ्गिऩाय्** = (वेऱॊऩ्ऱालऩ्ऱिक्के) ताऩागवे नी विळङ्गुगिऩ्ऱाय्;  
+**वेदम् आगि** = वेदङ्गट्कु निर्वाहगऩाय्  
+**वेळ्वि आगि** = यज्ञ्गळाले आरात्यऩाय्  
+**विण्णिऩोडु मण्णुम् आय्** = उबय विबूदिक्कुम् नियामगऩाय्  
+**आदि आगि** = इप्पडि सर्वगारण पूदऩायिरुन्दु वैत्त  
+**आयऩ् आय मायम्** = इडैयऩाय्प् पिऱन्दामयम्  
+**ऎऩ्ऩ मायम्** = ऎऩ्ऩ आच्चरियमोदाऩ्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+उलगत्तिल् ऒरु कारियम् पिऱक्क वेणुमाऩाल् अदऱ्‌कु मूऩ्ऱु वगैयाऩ कारणङ्गळ् उण्डु: उबादानगारणम्, सहगारिगारणम् , निमित्तगारणम्। कुडम् ऎऩ्गिऱ ऒरु कारियम् पिऱक्क वेण्डुमिडत्तु मणल् उबादाऩ कारणमॆऩ्ऱुम्, सक्करम् तडि तण्णीर् मुदलियवै सहगारिगारणमॆऩ्ऱुम्, कुयवऩ् कालम् अत्रुष्टम् मुदलियवै निमित्त कारणमॆऩ्ऱुम् कॊळ्ळप्पडुम्; अप्पडिये जगत्तागिऱ कारियत्तुक्कु मूवगैक् कारणङ्गळ् अमैयवेण्डुमे। अवऱ्‌ऱिल् ऎम्बॆरुमाऩ् ऎव्वगैक् कारणमागिऱाऩॆऩ्ऱाल्, मूवगैक् कारणमुम् इवऩॊरुवऩे यॆऩ्गिऩ्ऱार् आदियादियादिनी ऎऩ्ऱु। आदि ऎऩ्ऱदु कारणम् ऎऩ्ऱबडि। आदिसप्तत्तै मूऩ्ऱु तडवैप् पिरयोगित्तदऩाल् मूवगैक् कारणमुम् नीये ऎऩ्ऱदागिऱदु। ओरण्डमादि = अण्डमॆऩ्ऱदु जात्येग वसनमागक् कॊळ्ळत्तक्कदु। अण्डरासिगळै स्रुष्टित्तु अवऱ्‌ऱुळ् पिरमऩ् मुदल् ऎऱुम्बळवाऩ सगल पदार्त्तङ्गळैयुम् स्रुष्टित्तु अवऱ्‌ऱुक्कु अन्दर्यामियायिरुक्किऱाय् ऎऩ्ऱबडि। इव्विडत्तिल् आदि ऎऩ्ऱदु- आगिऩ्ऱाय् ऎऩ्ऩुम् पॊरुळैयुडैयदाऩ निगऴ्गाल मुऩ्ऩिलै यॊरुमैविऩैमुऱ्‌ऱु। आ- पगुदि;  ति- विगुदि। आदलाल् सोदियाद सोदि नी = कार्यवर्क्कङ्गळिले ऒरुवऩायिरुन्दाल् नी परञ्जोदिया अऩ्ऱा ऎऩ्ऱु सोदित्तुप् पार्क्क वेण्डियदागुम्; अप्पडियऩ्ऱिये सगलजगत् कारणबूदऩाग अमैन्दयागैयिऩाल् ज्योदिच्चप्त वाच्यऩ् नीदाऩ् ऎऩ्ऱु ऎळिदाग निर्णयिक्कलायिरानिऩ्ऱदु ऎऩ्बडि। जगत्कारणबूदमाऩ पॊरुळ् ऎदुवो अदुदाऩ् उबासिक्कत् तगुन्ददॆऩ्ऱुम् अदुदाऩ् परङ्सोदियॆऩ्ऱुम् तोन्दङ्गळिऱ्‌ कूऱप्पट्टिरुत्तलाल् उऩ्ऩैप् पऱ्‌ऱि सोदिक्क वेण्डिय वरुत्तमिल्लैयॆऩ्गिऱार्। “नारायण परोज्योदि:* ऎऩ्ऱदु काण्ग।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+You are the primary cause, the efficient cause, and the material cause; therefore You also become the incomparable cosmic egg, the effect. You are the Light that cannot be reached by probing thought, and in that very reality You manifest as Light. Becoming the Veda, becoming the sacrifice, becoming heaven and earth, and becoming the source of all these—what a wonder, what an immeasurable wonder, that You became a simple cowherd!
+
+**Commentary:**
+
+From here many pāsurams are devoted to the Lord of the cowherds.
+
+**Word-by-word gloss.** “Cause, cause, cause are You” — You Yourself are all three kinds of cause. “Therefore,” specifically because You are also the material cause, “You become one cosmic egg” — You become even the effect, the unique Brahmāṇḍa. “You are the Light not reached by investigation” — the supreme radiance inaccessible to mere reasoning. “In that reality You manifested” — while remaining in precisely that state, You appeared as luminous *vyūha* forms; there is no loss of Your nature. “Becoming the Veda,” the highest authority; “becoming the sacrifice,” the worship of You taught in it; “becoming heaven together with earth,” the places of liberation and enjoyment attained as fruits of worship; “becoming the source” of all of these. Yet “the wonder of becoming a cowherd” — appearing as an apparently ignorant herdsman. “What a wonder! What a māyā!”
+
+Every produced thing in the world is explained through three types of cause: *upādāna* (material cause), *nimitta* (efficient cause), and *sahakārin* (auxiliary or instrumental cause). For a pot, clay is the material cause, the potter is the efficient cause, and the various tools required by the potter are auxiliary causes. Vedānta teaches that all the causes required for the universe are the Lord Himself.
+
+Some schools, such as certain logicians, admit God only as an efficient cause analogous to the potter. That is not the Vedāntic truth. Since He is also the material cause, just as clay itself becomes the pot, the Lord—through the sentient and insentient reality constituting His body—becomes the effect called the Brahmāṇḍa. No ordinary being possesses this condition of being every kind of cause and also the effect.
+
+Even while appearing as all this universe, You remain the immense Radiance untouched by the defects present in the world. No one can discover such a One by merely reasoning You out. The Upaniṣad says, “This understanding is not to be attained by reasoning,” and the *Śāstra-yonitva* section of the Brahma-sūtras establishes precisely this point. Remaining in such supreme greatness without diminution, You manifest as Vāsudeva, Saṅkarṣaṇa, Pradyumna, Aniruddha, and the other *vyūha* forms. That is fitting; one may say that You manifested similarly in the Rāma incarnation.
+
+But then You, such a Lord, appeared as a cowherd who outwardly “knows nothing,” the crown-jewel of playful lovers and butter-thieves, in a birth that seems contrary to Veda, sacrifice, and exalted divine status and that onlookers could deride—yet because Your body is non-material and intrinsically pure, no defect adheres to You. What words can describe this māyā? The fact that one Being is every cause, becomes the whole effect without acquiring its faults, and yet remains transcendent is already astonishing; but even beyond those wonders, this becoming of the cowherd is the wonder that cannot be exhausted by description.
+
+The repeated “ādi ādi ādi nī” can alternatively be parsed: *ādi* = primary or fundamental; *ādi* = as the cause; *nī āti* = You become. The form *āti* contains the verbal root *ā* with the second-person singular ending *-ti*. Some connect “therefore” with the upper line as well.
+
+“Light not investigated/reached.” Śrī Rāmānuja, in the *Jyotir-adhikaraṇa*, teaches the unsurpassed brilliance implied by His being the cause in every way. It may also mean a self-luminous light that needs no other illuminator. Or it can designate the self-luminous Nitya-vibhūti. After the preceding reference to insentient forms, this may also indicate the conscious reality.
+
+For “You manifested in that reality,” another explanation treats the locative ending with an instrumental force: “because that Light is established by valid revelation, You shine as the utterly distinctive One.”
+</details>
 </details>
 
 ### ०३५ अम्बुलावु मीनुमाहि
@@ -6018,6 +7785,56 @@ Sausheelya guna You had captivated all of us " Azhwar by using the word in plura
 
 other Azhwars also.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**ऎऩ् इसऩे** = ऎम्बॆरुमाऩे! (तेवरीर्)  
+**आऴियार् तम् पिराऩुम् आगि** = तिरुवाऴियाऴ्वाऩैयुडैय परमबुरुषऩायिरुन्दु वैत्तु  
+**अम्बु उलावुम् मीऩुम् आगि** = जलत्तिल् उलावुगिऩ्ऱ मीऩागियुम्  
+**आमै आगि** = आमैयागियुम् (अवदरित्तु)  
+**मिक्कदु** = अदिसयत्तै अडैन्दरुळिऱ्‌ऱु  
+**अऩ्बु मिक्कदु** = मिगुन्द अऩ्बैयुम् काट्टियरुळिऱ्‌ऱु;  
+**अऩ्ऱियुम्** = इदऱ्‌कु मेलुम्  
+**कॊम्बु अरावु नुण्मरुङ्गुल् आयर् मादर् पिळ्ळै आय्** = वञ्जिक्कॊम्बु पोलुम् अरवु पोलुम् नुट्पमाऩ इडैयैयुडैय इडैप् पॆण्णुक्कुप् पिळ्ळैयाय्प् पिऱन्दु  
+**ऎम्बिराऩुम् आय वण्णम् ऎऩ् कॊल्** = ऎम्बिराऩुमाग निऩ्ऱ निलैयुम् ऎऩ्ऩ अऱ्‌पुदम्!।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+“आऴियार् तम्बिराऩागियुम् अम्बुलावु मीऩुमागि आमैयागि” ऎऩ्ऱु अन्वयित्तुक्कॊळ्ळ वेणुमॆऩ्बर्। सक्करत्ताऴ्वारै अडक्कि आळुमवऩ् ऎऩ्ऱाल् परत्वत्तिऱ्‌कु अदऩिल् मेऱ्‌पट्ट लक्षणमिल्लै; सक्करक्कैयऩ् ऎऩ्बदुम् परात्परऩ् ऎऩ्बदुम् परियायमागक् कॊळ्ळत्तक्कवै; आगवे, “आऴियार् तम्बिराऩागियुम्” ऎऩ्ऱदु- परात्परऩा यिरुन्दुवैत्तुम् ऎऩ्ऱबडियाम्- परत्वत्तैप् पेणामल् मीऩावुम् आमैयायुम् पिऱन्दवाऱु ऎऩ् कॊल्? ऎऩ्गिऱार्। मिक्कदु = इप्पडि क्षुत्रयोनिगळिऱ्‌ पिऱन्ददैप् पाविगळ् ताऴ्वाग निऩैत्तालुम्  ञाऩिगळ् “पल्बिऱप्पायॊळिवरु मुऴुनलम्” ऎऩ्ऱु- पिऱक्कप् पिऱक्क ऒळि वळर्वदाग अरुळिच् चॆय्वरागैयाले अप्पडिये इवरुमरुळिच् चॆय्गिऱार्। मिक्कदु- ताऴ्न्दु पिऱन्दालुम्  मेऩ्मैये विळङ्ग निऩ्ऱीर् ऎऩ्गै। इदु मुऩ्ऩिलैप् पॊरुळिल् वन्द पडर्क्कै; *पवान् अबवत्* ऎऩ्ऱु वडनूलार् पिरयोगिप्पदुबोल: इप्पिरयोगम् कौरवादिसयत्तैक् काट्टुम्। अऩ्बुमिक्कदु ऎऩ्ऱ विडत्तुम् इङ्ङऩमे। ताऴ् पिऱन्दागिलुम् अडियार्गळिऩ् कारियत्तैक् कुऱैयऱच् चॆय्दु मुडिक्क वेणुमॆऩ्ऩुम् अऩ्बिऩाल् इप्पडि पिऱन्दाय् ऎऩ्ऱु करुत्तु।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+O our Lord! You became the Fish that moves in water; You became the Tortoise; yet in all this You remained the Lord even of the sovereign Discus. And not merely because Your overflowing love became so great: You were born as the child of the cowherd-women whose exceedingly slender waists outdo both vine-shoot and serpent, and thereby became our own Benefactor. Why did You assume such a condition?
+
+**Commentary:**
+
+The Lord seems to answer the preceding question: “I have taken births even as very lowly animals such as fish, turtle, and boar. Why then do you call My birth as a human cowherd the greatest wonder?” The Āḻvār explains why.
+
+**Word-by-word gloss.** “O our Master!” “Becoming the Lord even of the Discus” — remaining the beneficent Master of the divine Sudarśana. “Becoming a turtle,” incarnating as Kūrma; “becoming the fish that moves through the waters,” incarnating as Matsya. “Love overflowing” — such immense *vātsalya*. “Not merely that it became so great”: there was something still more. “Whose slender waist” is like—or surpasses—“a tender vine and a serpent”; “the cowherd-women”; “being born as their child.” “And becoming our benefactor/Lord.” “Why was Your state like this?”
+
+Even when You incarnated as fish and turtle, Your condition remained exalted like that of the Lord of the divine Discus. Why? Because though You assumed animal forms, You did not appear in such a way that anyone could say, “He is the child of this fish” or “the child of this turtle.” You manifested independently. But when You appeared as the cowherd, You did not appear in that way. You remained ten months in the womb of a cowherd woman whose waist was slender as vine and serpent, emerged as though born from her, and made everyone say, “This is her child.” Why should the Supreme be born in the same fashion as ordinary living beings?
+
+If You had to be born to bring Devakī’s austerity to fruition, why was it necessary to make Yourself famous specifically as the child of the women of the cowherd settlement? In truth all these acts were only to steal the hearts of people like me. If there is some other reason, tell me what it is.
+
+“Moving in water” grammatically could qualify the tortoise too, but it is connected specifically with the Fish to evoke the Matsya narrative. When the Lord became the Fish, He successively moved and grew in the joined palms of King Satyavrata while he performed his daily rite in the river Kṛtamālā, then in a water-pot, a larger vessel, a great pool, and finally the vast ocean.
+
+“Lord of the Discus.” The phrase respectfully pluralizes the divine Discus as “Āḻiyār,” honoring Sudarśana as king of all weapons, and says that even he has Bhagavān as his Lord. It thus reveals the greatness of the Lord’s transcendent nature. Grammatically “Āḻiyār-tam pirān” is “the Lord belonging to the Discus.” Alternatively, “Āḻiyār” can denote the Nityasūris who eternally bear the conch and discus; He is their Lord too. This is mentioned here to show that such sovereignty is never lost even in incarnations such as the Fish.
+
+“Became great.” The animal incarnations came from overflowing love, and therefore even there His superiority, rather than abasement, is what shines. The verbal form *mikkatu* can be construed predicatively: “You became exceedingly great,” just as in “you came” or “you spoke.” It may also be nominal: “apart from the greatness that was [already Yours].” Periyavāccāṉ Piḷḷai separates the expression as “that which became great; love; overflowing; that; apart from.” Some explain: “Your greatness increased; Your love too You caused to appear greatly”—a third-person-like form applied to the second person, comparable to Sanskrit *bhavān abhavat*.
+
+“The slender waist that outdoes vine and serpent.” The compound contains an omitted conjunction: “like both the tender vine and the serpent.” *Aravu* means serpent, and *arāvu* is a lengthened form; compare Tiruvāymoḻi 1.10.3. Tamil grammarians note a rule under which final *u* can disappear and the preceding vowel lengthen; here the *u* is retained alongside lengthening in the transmitted form. Alternatively, following the *Īṭu*, “the waist that *arāvu*—makes light of, puts to shame—the vine-shoot,” means one even more beautiful than the creeper.
+
+Some may say there is no need to inquire about His being carried in the womb, because that is not literally true of the divine body. Yet His being visibly carried at the side or hip of cowherd women is certainly true; unlike the Fish and Turtle He did not keep growing beyond them. The plural “cowherd women” celebrates this fortune: many women held Him at their sides and raised Him as though He were each one’s own child.
+
+“Our Benefactor.” Seeing Your accessibility as You grew among cowherd women who scarcely knew left from right, we too have gained the courage to approach You without fear. “Our” includes all who, like the Āḻvār, boldly immerse themselves in You—sages, Āḻvārs, and others. The inner purport is that He took precisely this birth for their sake.
+</details>
 </details>
 
 ### ०३६ आडहत्तपूण् मुलै
@@ -6154,6 +7971,51 @@ suckled with the poisonous breasts intent to kill (Thee) ऐय पाल् -
 79
 
 www.azhwar.org
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**आडगन्दबूण् मुलै** = स्वर्णमयमाऩ आबरणङ्गळैयणिन्द स्तमङ्गळैयुडैयळाऩ  
+**असोदै आय्च्चि पिळ्ळै आय्** = यसोदैयॆऩ्ऩुम् कोबिगैक्कु पुत्तिरऩाय्प् पिऱन्दरुळि  
+**साडु उदैत्तु** = सगडासुरऩैत् तिरुवडिगळाल् उदैत् तॊऴित्तु  
+**ओर् पुळ्ळदु अवि कळ्ळ तायबेय् मगळ्** = सिऱु कुऴन्दैगळै अऩुङ्गप् पण्णुवदॊरु पऱवैयिऩ् वडिवुगॊण्डु वन्दरुत्रिम मादावागिय पूदऩैयाऩवळ्  
+**वीड** = नी उयिर्विट्टु माळुम्बडि  
+**वैत्त** = उऩ् तिरुप्वळत्तिले वैत्त  
+**वॆय्य कॊङ्गै** = (विषम् तीऱ्‌ऱिऩ) कॊडिय मुलैयिलुळ्ळ  
+**ऐय पाल्** = सूक्ष्ममाऩ पालै  
+**अमुदुसॆय्दु** = उऱिञ्जियुण्डु  
+**आडगम् कै मादर्** = पॊऩ्वळैगळ् अणिन्द कैगळैयुडैय स्त्रीगळिऩुडैय  
+**वाय् अमुदम् उण्डदु** = अदरत्तिलुळ् अमुदत्तैप् परुगिऩदु  
+**ऎऩ्गॊल्** = ऎऩ्ऩ वित्तगम्!
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+आडगक्कै मादर्वा यमुदमुण्डदु ऎऩ्गॊल्?  = “उऩ्ऩैयुम् ऒक्कलैयिऱ्‌ कॊण्डु तमिल्मरुवि उऩ्ऩोडुदङ्गळ् करुत्तायिऩ सॆय्दुवरुङ् गऩ्ऩियरुम् मगिऴ” ऎऩ्ऱबडि तिरुवाय्प्पाडियिलुळ्ळ कऩ्ऩिगैगळ् इवऩै यिडुप्पिल् ऎडुत्तुक्कॊण्डु तङ्गळ् तङ्गळ् मऩैगळिले कॊण्डुबोग, यौवन तसैयैप् परिक्रहिन्दु वित्तगऩाय्क् कलन्दु  अवर्गळदु वायमुगत्तै उण्बऩ्; अदऩैच् चॊल्लुगिऱार्। आडगक्कै मादर् ऎऩ्ऱदु- पॊऩ्वळैगळाले अलङ्गरिक्कप्पट्ट कैयैयुडैय पॆण्गळ् ऎऩ्ऱबडि। (आडगम् ऎऩ्ऱ कारणच्चॊल् कारियत्तिऱ्‌कु इलक्कणैयाल् वासगमायिऱ्‌ऱु।) कण्णबिराऩ् पिडिक्कुम् कैयॆऩ्ऱुम्, कण्णबिराऩ् अणैक्कुङ् गैयॆऩ्ऱुम् अलङ्गरिप्पवर्गळाम्। वायमुदमुण्डदु ऎऩ्गॊल्! = पूदऩै पक्कल् उण्ड विषत्तिऱ्‌कु इव्वमुदम् परिहारमो? ऎऩ्ऱवाऱु।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+Born as the child of the cowherdess Yaśodā, whose breasts were adorned with golden ornaments, You kicked the cart; then from the scorching breast of the demoness who came deceitfully as a mother, with the intent of a fierce swooping bird, You drank the subtle milk that had been prepared to kill You. Why then did You also drink the nectar of the mouths of the cowherd-women whose hands bore golden ornaments?
+
+**Commentary:**
+
+Having spoken of His being raised at the hips of the cowherd women, the Āḻvār now describes how He grew by drinking breast-milk and the nectar of their mouths.
+
+**Word-by-word gloss.** “Breasts adorned with ornaments of gold”; “the cowherdess Yaśodā”; “being her child” — appearing as her son. “Kicking the cart” — when He cried for milk, kicking Śakaṭāsura with His divine foot and destroying him. “With the spirit/intention of one fierce bird” — possessing the murderous intent of a uniquely cruel swooping bird. “The demoness,” Pūtanā, “deceitfully becoming a mother.” “The hot breast” — the poison-filled, burning breast “set in place for [His] death.” “The delicate/subtle milk,” “making it nectar,” drinking it as though delightful. “The women whose hands bear gold” — cowherd women wearing golden ornaments on their hands; “the nectar of their mouths,” “drinking it.” “Why indeed?”
+
+Yaśodā, wearing splendid ornaments, lovingly fed You the nectar of her breast as You grew. Yet while crying for milk You kicked and in an instant destroyed the rolling cart. That is one kind of divine wonder. Pūtanā came as swiftly and unexpectedly as a bird swooping down and, disguised as a loving mother, offered You her poisoned breast; You drank her milk with apparent affection. That too is wondrous. But the greatest wonder is that You assumed different playful guises and delighted in drinking the nectar of the lips of the cowherd women who carried You at their sides. What purpose did all this serve?
+
+In the preceding pāsuram “cowherd women” was plural because their slender waists were mentioned and many women could be intended. Here the specific mention of the breast points especially to Yaśodā. *Āṭakam* is Sanskrit *hāṭaka*, gold; “āṭakatta” means made of or connected with gold.
+
+The kicking of the cart is introduced because the child was crying for milk. “Puḷḷatu āvi.” Since everywhere the tradition says that the demoness merely assumed the deceptive appearance of a mother, it is not being claimed that she literally came in bird form. Rather, she came like a predatory bird that descends upon children. Periyavāccāṉ Piḷḷai gives *āvi* the sense “intention, thought.” *Āvi*, self, mind, and intention can overlap semantically.
+
+The phrase “one bird-like [spirit]” may evoke the Vedic example used for the Śyena sacrifice: “just as a hawk swoops down and seizes, so this [rite] swoops upon and seizes the enemy.” Pūtanā arrived with just such unseen suddenness, as a hawk falls upon a fish. *Vīṭa* is an extended form of *viṭa*, “to let go,” here “to cause to die.”
 </details>
 </details>
 
@@ -6294,6 +8156,58 @@ Unlike this state in the eternal transcendental realm with no hunger and thirst,
 At the beginning of this Kalpa, came as a matchless divine boar (Sri Varaha), O' Sri Vamana!
 
 In Sri Varaha avataara, the Lord protected the earth by lifting it out of the deluging waters. In Sri Vamana avataara, he came as a mendicant dwarf celebate and re-obtained the earth by begging. In both these avataaras, the Lord exhibits His saulabhya as in Sri Krishna avataara.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**काय्न्द** = काय्गळ् निऱैन्ददुम्  
+**नीळ्** = उयर्त्तियैयुडैयदुमाऩ  
+**विळङ्गऩि** = (असुराविष्टमाऩ) विळामरत्तिऩ् कऩिगळै  
+**उदिर्त्तु** = उदिरच्चॆय्दु (अव्वसुरऩैक् कॊऩ्ऱु)  
+**ऎदिर्त्त पू कुरुन्दम्** = ऎदिरिट्ट वडिवङ्गॊण्डु वन्द केसियॆऩ्ऩुमसुरऩै इरु तुण्डमागप् पिळन्दु  
+**साय्त्तु** = मुडित्तु  
+**मा पिळन्द** = कुदिरै वडिवङ्गॊण्डु वन्द केसियॆऩ्ऩुमसुरऩै इरु तुण्डमागप् पिळन्द  
+**कैत् तलत्त** = तिरुक्कैगळैयुडैय  
+**कण्णऩ् ऎऩ्बर्** = कण्णऩ् ऎऩ्ऱु (उऩ्ऩै अऱिवुडैयार्) सॊल्लुवार्गळ्।  
+**आय्च्चि पालै** = यसोदैप् पिराट्टियिऩुडैय मुलैप्पालै  
+**उण्डु** = अमुदु सॆय्दु  
+**वॆण्णॆय् उण्डु** = नवनीदत्तै अमुद सॆय्दु  
+**पेय्च्चिबालै उण्डु** = पूसदऩैयिऩुडैय मुलैप्पालै उण्डु  
+**पिऩ्** = कल्प्पत्तिऩ् मुडिविल्  
+**मण्णै** = पूमियै  
+**उण्डु** = तिरुवयिऱ्‌ऱिले वैत्तु  
+**पण्डु** = कल्बत्तिऩ् आदियिले  
+**ओर् एऩम् आय** = ऒप्पऱ्‌ऱ वराहरुबियाय् अवदरित्त  
+**वामऩा** = वामन मूर्त्तिये!
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+विळक्कवुरै
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+They say You are Kṛṣṇa, whose great palms made the densely ripened fruits of the tall wood-apple tree fall, felled the flowering kuruntu tree that confronted You, and split the horse-demon. Yet You drank the cowherdess’s milk, ate earth, ate butter, and afterwards even drank the demoness’s milk—O Vāmana who long before had become the incomparable Boar!
+
+**Commentary:**
+
+**Word-by-word gloss.** “Drinking the cowherdess’s milk” — in this incarnation, drinking Yaśodā’s breast-milk. “Eating earth” — as a child, naturally putting earth into His mouth. “Eating butter” — stealing and eating the butter throughout the cowherd settlement. “Then drinking the demoness’s milk” — not stopping there, even drinking Pūtanā’s milk as though it were nectar. “Long before,” at the beginning of the cosmic cycle, “becoming one incomparable Boar.” “O Vāmana!” — O One who also performed the Vāmana incarnation. “The tall wood-apple tree bearing dense ripe fruit,” “making [the fruits] fall”; “the flowering kuruntu tree that opposed [You],” “felling it”; “with the great palm that split [the horse],” Keśin. “They call [You] Kṛṣṇa” — the wise identify You as Kṛṣṇa, the One who sustains and governs us.
+
+Because the present sequence concerns the events of the Kṛṣṇa incarnation, the purpose of this pāsuram is not primarily to relish the Varāha and Vāmana incarnations independently. It praises the fact that the very One who appeared in those forms long ago has now become Kṛṣṇa: one Lord appears again and again in many forms.
+
+The acts of eating in the latter half all belong to Kṛṣṇa’s childhood and could have been linked directly with the acts of His hands in the first half. Yet the verse instead says “having eaten… long ago becoming a Boar, O Vāmana!” linking the eating to earlier incarnations. The implication is that these Kṛṣṇa episodes too have already been mentioned and are now recalled like the Varāha and Vāmana episodes; the principal new focus is the greatness of the hands described in the first two lines. No strict chronological sequence is intended between the acts of eating and His becoming Varāha. To make clear that only identity of agent matters, the word “long ago” appears after “having eaten.”
+
+Some explain “eating earth” as preserving the worlds in His divine stomach at dissolution. But because the surrounding acts are specifically Kṛṣṇa’s childhood eatings, the natural meaning is the familiar episode in which the child Kṛṣṇa actually ate soil. The mention of eating earth then calls to mind His earlier taking possession of the earth, and so Varāha and Vāmana are brought into the pāsuram.
+
+The playful sequence can be savored thus: Yaśodā’s milk was not enough, so You ate earth. Perhaps to digest the earth You ate all the butter. Even that did not suffice, so You drank the milk of the demoness who had entered with apparent affection like a cowherdess. In earlier Varāha and Vāmana incarnations You took possession of the earth; now You actually ate earth and drank milk. And You did not stop there. Demons came in forms that outwardly seemed favorable, like trees offering fruits and flowers, just as Pūtanā came like a tiger in cowhide; You used Your hands to destroy them too. Keśin, who came openly spewing hostility in horse form, You likewise slew with Your hand. Thus You destroyed every wicked one and made the name “Kṛṣṇa” fully meaningful.
+
+The proper reading appears to be “making [the fruits] fall, [the tree] opposing.” A variant reads “making [them] fall by throwing.” On that reading some explain that He finished the wood-apple demon and threw him. There may also be an allusion to the episode of Vatsāsura: Kṛṣṇa seized the calf-demon, whirled him around, and threw him upon the wood-apple tree; all its fruits fell and Vatsāsura died. Tradition sometimes speaks of both the calf and the wood-apple tree as asuric manifestations. One need not object that the text does not elsewhere explicitly say He broke the tree: the demon within the tree could have perished when the calf was thrown into it and the fruits fell. This topic is also discussed in our commentary on Periyāḻvār Tirumoḻi.
 </details>
 </details>
 
@@ -6442,6 +8356,53 @@ Whose chest is adorned by the vanamaala called "Vaijayanthi" (a thick garland ma
 ш 3 (Chaandogyam 3-14-2)
 
 "Paramaatma is devoid of speech and free from hankering" meaning that the Lord is full (GOT)
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**कडम् कलन्द** = मदजलत्ताल् व्याप्तमाऩ  
+**वऩ् करि** = वलिय (कुवलयाबीडमॆऩ्ऱ) याऩैयिऩुडैय  
+**मरुप्पु** = कॊम्बै  
+**ऒसित्तु** = मुऱित्तॆऱिन्दु  
+**ओर् पॊय्गै वाय्** = ओर् मडुविऩ् तुऱैयिले  
+**विडम् कलन्द पाम्बिऩ् मेल्** = विषमऩाऩ काळियनागत्तिऩ् मेल्  
+**नडम् पयिऩ्ऱ** = नर्ददऩम् सॆय्दरुळिऩ  
+**नादऩे!** = स्वामिये!  
+**कुडम् कलन्द कूत्तऩ् आय** = कुडक्कूत्ताडिऩ  
+**कॊण्डल् वण्ण!** = काळमेगम् पोऩ्ऱ कण्णबिराऩे!  
+**तण् तुऴाय् वडम् कलन्द मालै मार्ब** = कुळिर्न्द तिरुत्तुऴाय् वडत्तोडु कूडऩ मालैयै अणिन्द तिरुमार्बैयुडैयवऩे!  
+**कालनेमि कालऩे!** = कालनेमियॆऩ्ऩुम् असुरऩुक्कु म्रुत्युवाऩवऩे! (ऎऩ्ऱु ईडुबडुगिऱार्।)
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+विळक्कवुरै
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+O Lord who broke the tusk of the mighty rut-filled elephant and practiced Your dance upon the heads of the venom-filled serpent in that peerless pool! O cloud-hued One who became the dancer amid the pots! O Lord whose chest bears garlands mingled with strands of cool tulasī! O death of Kālanemi!
+
+**Commentary:**
+
+Entranced by the deeds of Kṛṣṇa’s hands, the Āḻvār now moves to deeds performed by His feet in conjunction with them and celebrates several of His sports.
+
+**Word-by-word gloss.** “Filled with rut-fluid,” “the strong elephant” Kuvalayāpīḍa; “breaking its tusk.” “In one peerless pool,” the Yamunā pool; “the venom-filled serpent,” Kāliya; “upon [his heads],” “practicing the dance.” “O Lord!” — O Master of all. “Becoming the dancer joined with pots” — dancing the *kuṭa-k-kūttu*. “O cloud-colored One!” “Strands of cool tulasī,” joined with other “garlands”; “O One whose chest wears them!” “O death of Kālanemi!” — O destroyer of the asura Kālanemi.
+
+“Filled with rut” also hints at Kṛṣṇa’s running between the legs of the elephant and playing there in order to inflame Kuvalayāpīḍa’s rage until its rut overflowed even more.
+
+“Dance with pots.” A traditional cowherd dance is performed with pots stacked on the head and also placed upon the hands and shoulders. Kṛṣṇa entered into that dance and delighted everyone at the crossroads. In the same way He delighted all through the subjugation of Kāliya.
+
+The cowherd men and women had crowded on the bank in anguish, thinking, “He has been caught by Kāliya, who rises hissing and spitting poisonous fire!” Yet Kṛṣṇa made them forget that terror. He pressed every one of the serpent’s heads down with His feet so that not a single hood could rise and performed a marvelous dance. Was not the very purpose of His sport to immerse those terrified spectators in the aesthetic joy of witnessing that dance?
+
+“O Lord.” A proprietor must protect what belongs to him; hence You did this even though no one formally asked You. How is He their Lord? Because He is the Lord of all. The words about the cool tulasī garlands indicate this sovereign status.
+
+“O cloud-colored One.” The pots used in the dance, Kāliya under His feet, and Kṛṣṇa Himself could all be savored as sharing a dark coloration. He resembles the cloud not merely in hue but in raining down delight and aesthetic sweetness.
 </details>
 </details>
 
@@ -6608,6 +8569,51 @@ CLD 6216001 600T GOT AUCE - Art not Thou the Lord with the
 hue of the dark clouds?
 
 meaning "beautiful form which has a refreshing effect on tired on-lookers".
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**वॆऱ्‌पु ऎडुत्तु** = मन्दर पर्वदत्तैक्कॊण्डु  
+**वेलै नीर्** = कडल् नीरै  
+**कलक्किऩाय्** = कलङ्गच् चॆय्दाय्  
+**अदु अऩ्ऱियुम्** = अदुवु मल्लामल्  
+**वॆऱ्‌पु ऎडुत्तु** = मलैगळैक्कॊण्डु  
+**वेलै नीर्** = (तॆऱ्‌कुक्) कडलिले  
+**वरम्बु कट्टि** = तिरुवणैयैक्कट्टि  
+**वेलैसूऴ्** = कडलाले (अगऴागच्) चूऴप्पट्टदायुम्  
+**वॆऱ्‌पु ऎडुत्त इञ्जि सूऴ्** = मलैयाऩ मदिऩाले सूऴप्पट्टदायुमुळ्ळ  
+**इलङ्गै** = लङ्गैयिऩुडैय  
+**कट्टु** = अरणै  
+**अऴित्त** = अऴियच् चॆय्द  
+**नी** = तेवरीर्  
+**वॆऱ्‌पु ऎडुत्तु** = कोवर्त्तऩमलैयैक् कुडैयाग वॆडुत्तु  
+**मारि कात्त** = मऴैयैत् तडुत्त  
+**मेगम् वण्णऩ् अल्लैये** = काळमेग निबच्यामरऩ्ऱो!
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+मुदलडियिल्,वॆऱ्‌पु- मन्दरमलै, इरण्डामडियिल्,वॆऱ्‌पु = पलवगै मलैगळ्; कण्डमलैयुङ्गॊण्डऩ्ऱो अणैक्कट्टिऱ्‌ऱु। मूऩ्ऱामडियिल्,वॆऱ्‌पु= त्रिगूड पर्वदम्। नाऩ्गामडियिल् वॆऱ्‌पु = कोवर्त्तऩमलै।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+You lifted a mountain and churned the ocean-waters. Nor only that: bringing mountains, You built a causeway through the ocean-waters, and You destroyed the fortifications of Laṅkā, surrounded by the sea and enclosed by the lofty walls raised upon its mountain. Are You not that cloud-hued One who later lifted a mountain and protected the cattle from the rain?
+
+**Commentary:**
+
+Entering into the wonder of the lifting of Govardhana, the Āḻvār combines it with several other sports involving mountains.
+
+**Word-by-word gloss.** “Lifting a mountain” — placing Mount Mandara in position; “the ocean-water,” “You churned” — turning what was above to below and below to above. “And not only that.” “Taking up mountains” — having the vānaras bring many mountains; “in the ocean-water,” “building a boundary/causeway,” the bridge. “Surrounded by the sea”; “the mountain,” Trikūṭa; “the raised wall” — the lofty fortification constructed upon it; “Laṅkā surrounded [by that wall]”; “You destroyed its structure” with Your arrows. Then, in the Kṛṣṇa incarnation, “lifting the mountain,” Govardhana, on Your finger, “protecting from the rain.” “Are You not the cloud-colored One?”
+
+*Iñci* means a fort-wall. Some also use “mountain” itself metaphorically for a wall. In accordance with the word “raised,” the elders explain the phrase as “Laṅkā encircled by the wall built by Viśvakarman upon Mount Trikūṭa.”
+
+“O cloud-colored One.” There is special wonder in the cloud-colored Lord protecting His devotees from the very cloud and its rain.
 </details>
 </details>
 
@@ -6799,6 +8805,53 @@ LOTILO 660T 60T LOLCL -
 
 this act is amazing making one fill with wonder.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**आऩै कात्तु** = कजेन्द्राऴ्वाऩैक् कात्तरुळि  
+**अदु अऩ्ऱि** = अव्वळवेयल्लामल्  
+**आयर्बिळ्ळै आय्** = कोबालगुमारऩागि  
+**ओर् आऩै कॊऩ्ऱु** = कुवलयाबीडमॆऩ्ऱ ऒरु याऩैयैक् कॊऩ्ऱु  
+**आऩै** = पसुक्कळै  
+**मेय्त्ति** = मेय्त्तरुळा निऩ्ऱाय्;  
+**आ नॆय्** = पसुक्कळिऩ् नॆय्यै।  
+**उण्डि** = अमुदु सॆय्या निऩ्ऱाय्;  
+**अऩ्ऱु** = इन्दिरऩ् विडामऴै पॆय्वित्तगालत्तिल्  
+**कुऩ्ऱम् ऒऩ्ऱिऩाल्** = कोवर्त्तनमॆऩ्ऱ ऒरु मलैयैक् कॊण्डु  
+**आऩैक् काट्टु** = पसुक्कळै रक्षित्तु  
+**मै अरि कण् मादरार् तिऱन्दु** = मैयणिन्दु सॆव्वरि पडर्न्द कण्णैयुडैयळाऩ नप्पिऩ्ऩैप् पिराट्टिक्काग  
+**अऩ्ऱु** = अक्कालत्तिले  
+**मुऩ्सॆऩ्ऱु** = अवळॆदिरे निऩ्ऱु  
+**आऩै अडर्न्द मायम् ऎरुदुगळेऴैयुङ् गॊऩ्ऱ आच्चरियम्** = ऎरुदुगळेऴैयुङ् गॊऩ्ऱ आच्चरियम्  
+**ऎऩ्ऩ मरयम्** = ऎऩ्ऩ आच्चरियम्!
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+इरण्डामडियिल्, आऩै= आऩ् ऐ;  आऩ्- पसु जादि; ऐ- इरण्डाम् वेऱ्‌ऱुमैयुरुबु। मेय्त्ति। उण्डि = मुऩ्ऩिलैयॊरुमै विऩैमुऱ्‌ऱुक्कळ्। मूऩ्ऱामडियिल् “आऩैक्कात्तु” ऎऩ्ऱु सन्दियाग वेण्डुमिडत्तु ‘आऩैगात्तु’ ऎऩ इयल्बाग निऩ्ऱदु ऎदुगै नयम् नोक्कियॆऩ्ग। आ ऎऩ्ऱुम् आऩ् ऎऩ्ऱुम् कोक्कळुक्कुप् पॆयर्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+You protected an elephant and slew an elephant; then, becoming a cowherd-child, You tended the cattle and ate cow’s ghee. On that day You protected the cattle with a single mountain. And earlier, for the sake of the dark-lined, red-streaked-eyed maiden of perfect excellence, You went forth and subdued the seven bulls. What a wonder—what an astonishing māyā!
+
+**Commentary:**
+
+The Āḻvār now celebrates Kṛṣṇa’s subduing of the seven bulls.
+
+**Word-by-word gloss.** “Protecting an elephant” — saving Gajendra. “Slaying one elephant” — destroying the fierce Kuvalayāpīḍa after incarnating as the cowherd-boy. “And not only that.” “Tending the *āṉ*” — grazing the cattle. “Eating cow-ghee.” “On that day,” during His life as herdsman, “with one mountain,” Govardhana, “protecting the cattle.” “On that day,” when the bride-price condition had been established, “for the sake of the maiden whose eyes are lined with collyrium and spread with red streaks,” Nappinnai, “whose excellence is full and complete”; “going before/going forward,” “the *āṉ*” — the seven bulls; “subduing [them].” “What a marvel! What a māyā!”
+
+In the first line the occurrences of *āṉai* mean elephant. In the later occurrences, *āṉ* is the stem meaning cow or bull and *-ai* is an ending. In the fourth line it specifically denotes the bulls. Likewise the *ā* in “cow-ghee” means cow. In the forms *mēytti* (“You grazed”) and *uṇṭi* (“You ate”), *-ti* is a second-person singular verbal ending. Because a present-tense sense is unsuitable in context, they are interpreted with past reference.
+
+“Going before the maiden’s excellence” means proving Yourself superior in capability to her standard or challenge. In “the maiden’s full excellence,” the element *ār* qualifies *tiṟam*, excellence or capacity: *ārutal* means to be full or to fit, so her excellence was complete. If one simply takes “for the maiden” as “for Nappinnai,” then “going before” may mean going before everyone else, going in front of the bulls, or stepping forward in Nappinnai’s presence.
+
+“What a wonder!” Even if the seven bulls stood one behind another in support of each other, or stood arranged side by side, it was an extraordinary feat to subdue all seven in a single effort.
+</details>
 </details>
 
 ### ०४१ आयनाहियायर् मङ्गै
@@ -6939,6 +8992,64 @@ The first word "maya" here refers to the destruction wrought by the jeevas on "t
 
 Thy wonderful will results in many wonders only.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**माय !** = आच्चरियबूदऩे। (नी)  
+**अयऩ् आगि** = इडप्पिळ्ळैयाय्प् पिऱन्दु  
+**आयर् मङ्गै** = इडैप्पॆण्णाऩ नप्पिऩ्ऩैप्पिराट्टियिऩुडैय  
+**वेय तोळ् विरुम्बिऩाय्** = वेय्बोऩ्ऱ तोळ्गळै विरुम्बिप् पुणर्न्दाय्;  
+**अम्बरत्तोडु इम्बराय्** = मेलुलगत्तवर्गळुम् इव्वुलगत्तवर्गळुमा युळ्ळवर्गळिल्  
+**यावर्** = यार्दाऩ्  
+**निऩ्ऩै आयवल्लर्** = उऩ् स्वरूबत्तै आराय्न्दु अऱियवल्लर्? (यारुम् अऱिय किल्लार्।)  
+**मायम् मायै कॊल्!** = (इप्पडि अऱियमाट्टाददु) पिरगिरुदियैप् पऱ्‌ऱिऩ अज्ञागत्तलल्ल। (सर्वज्ञरायिरुन्दालुम् उऩ् स्वरूबम् अऱियमुडियाददे।)  
+**अदु अऩ्ऱि** = अदु अप्पडियिरुक्कट्टुम्;  
+**नी** = सर्वसक्तऩाऩ नी  
+**वगुत्तलुम्** = (उऩ्ऩै वणङ्गि वऴिबडुवदऱ्‌कु उऱुप्पागक् करणगळे परादिगळै) उबगरित्तिरुक्कच् चॆय्देयुम्।  
+**माय** = (सेदगर्गळ् अवऱ्‌ऱैक्कॊण्डु नल्वऴियिल् पुगामल्) माय्न्दुबोग (अन्द विनासत्तै नी सहिक्कमाट्टामल्)  
+**मायम् आक्किऩाय्** = (इवरक्ळै सम्हरिप्पदे क्षेममॆऩ्ऱु) प्रक्रुत्यवस्तैयिले कॊण्डु निऱुत्तिऩाय्;  
+**उऩ् मायम् मुऱ्‌ऱुम्** = उऩ्ऩुडैय सङ्गल्बमॆल्लाम्  
+**मायमे** = आच्चरियमायिरुक्किऩ्ऱऩ।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+ऎम्बॆरुमाऩे! नी उगन्दारैत् तत्सजादीयऩाय् वन्दवदरित्तु स्वरूबानुरूबमाग रक्षित्तरुळुम्बडियैयुम्,विमुगराऩ संसारिगळै सङ्गल्बत्ताले कर्मानुगूलमाग रक्षित्तरुळुम्बडियैयुम् अनुसन्दिक्कप्पुगुन्दाल् परिच्चोदिक्क मुडियाद आच्चर्मायिरुक्किऱदे! ऎऩ्गिऱार्। (नी वगुत्तलुम् इत्यादि।) संसारिगळुडैय इऴवैक्कण्डु इरङ्गुमवऩाऩ नी अवर्गळ् उऩ्ऩैयडैन्दु उय्वदऱ्‌काग अवर्गट्कु नी करणगळेबरङ्गळैक् कॊडुत्तिरुक्कच् चॆय्देयुम् अवर्गळ् अवऱ्‌ऱैक्कॊण्डु नऩ्मै तेडिक्कॊळ्ळामल् विषयान्दरप्वणराय् अऴिन्दुबोग, ‘इवर्गट्कु इऩि सम्हारमे नल्लदु’ ऎऩ्ऱु तिरुवुळ्ळम्बऱ्‌ऱि अवर्गळै प्रक्रुत्यवस्तैयिले कॊण्डु निऱुत्तिऩाय्; उऩ्ऩुडैय मानसव्याबाररूबमाऩ सङ्गल्बज्ञानमडङ्गलुम् आच्चर्यगरमायिरुक्किऩऱ्‌तु काणॆऩ्गिऱार्। नल्वऴि तविर्न्दु तीयवऴियिऱ्‌सॆऩ्ऱ संसारिगळै सम्हरिप्पदुम् कर्मानुगुणमाऩ रक्षणमॆऩ्ऱु तिरुवुळ्ळम्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+Becoming a cowherd, You desired the bamboo-like shoulders of the cowherd-maiden. Who in the upper world or this lower world can ever be capable of comprehending You? Is this the wondrous māyā that itself is a marvel? And beyond that, O wondrous One, even what You Yourself have apportioned and ordered You make into a wonder. Your māyā in its entirety is nothing but wonder!
+
+**Commentary:**
+
+Reflecting on the fruit of Kṛṣṇa’s subduing the bulls, the Āḻvār asks: when You are fully capable of winning Nappinnai by Your power, why did You first become a cowherd at all?
+
+**Word-by-word gloss.** “The cowherd-maiden,” Nappinnai; “her bamboo-like shoulders”; “becoming a cowherd, You desired [them].” “Together with the upper world,” “and being in this lower world,” “who is capable of [examining] You?” “Is it a māyā that has itself become a marvel?” “Beyond that,” “even Your apportioning/ordering,” “O wondrous One,” “You have made wondrous.” “All Your māyā,” Your entire mode of divine contrivance, “is wonder indeed.”
+
+Why should You, Lord of all, have to become a cowherd? One might answer: in order to embrace the shoulders of Nappinnai, a cowherd-maiden. Yet it was only after becoming a cowherd that You saw her bamboo-like shoulders and desired them; it is not as though You first desired them and therefore became a cowherd. If that explanation were literally the whole truth, why in turn did Nappinnai herself have to be born as a cowherd-girl?
+
+When You could obtain her effortlessly merely by subduing the seven bulls, why was a cowherd birth needed? What was Your age? Why did You, the eternal Lord, enter into a marriage arrangement requiring the breaking of seven bulls? If one is determined on marriage without waiting upon rites such as *upanayana*, what significance can caste difference have for that Lord? Even while remaining a kṣatriya You could, according to ordinary social possibilities, have married a beautiful woman of a lower varṇa. Who can reason out all these deliberate arrangements of Yours?
+
+You are the One who manifests here after coming from the Nitya-vibhūti. Even Brahmā and the others in the upper worlds lack the power to investigate Your acts fully; those in the lower world certainly lack it. Even one who could somehow enter both worlds would find this nature difficult to know. The Upaniṣads say in effect: “If you think, ‘I know Brahman well,’ you know only a small aspect of Its form—whether in yourself or among the gods; therefore it still remains for you to inquire into It,” and, “It is unknown to those who think they know It [as an object]; it is known in the proper way to those who recognize that it is not so objectifiable].”
+
+Two distinct things are called *māyā* in connection with You. One is Prakṛti, the material cause of the universe, together with its capacity to conceal the real nature of things or make one thing appear as another. The other is Your own *māyā* in the sense of sovereign resolve, *saṅkalpa*, the wondrous power by which You manifest as You will. We jīvas are subject to the first māyā; You are not. Therefore You cannot say, “I became a cowherd because I was deluded by Prakṛti.” Since this manifestation occurred by Your own sovereign resolve, only You can know its final reason. It is Your own wondrous māyā, a marvel wrought by Yourself.
+
+Let even that stand aside. It is admittedly difficult for ordinary people to investigate deeds that are unique to You. But more than this, even the ordinary order of things that You Yourself have assigned to the world becomes inexplicable and marvelous through Your involvement. How then could Your greatness ever be measured?
+
+The phrase “māyam-āya māyai kol” admits two explanations. It may ask, “Can this be the māyā of ignorance—Prakṛti?” Answer: no. Or it may mean, “It must be that wondrous māyā which is Your own *saṅkalpa*.” In the fourth line, *māya!* is a vocative: “O wondrous One!”
+
+“You make even what You have apportioned into a wonder” can mean: even the domain You assigned not for Yourself but for bound souls is made astonishing when You enter it; the actions normally performed by saṃsārins become wondrous through You and cannot be definitively reduced to a simple explanation. Many examples could be given; the next pāsuram gives one.
+
+Periyavāccāṉ Piḷḷai’s introductory connection permits substantially this sense, though his detailed gloss differs slightly. He takes *māya* in the third line as a vocative and “is it the māyā of ignorance?” as a question answered negatively. “Though You have apportioned [things]” means: even after You created and provided bodies and instruments so that the jīvas could function, the jīvas follow whatever occurs to them and perish; thus “You make [them] disappear,” causing all to dissolve back into Prakṛti. On this explanation “apportioning” denotes creation and “making disappear” denotes dissolution.
+
+Because creation and dissolution are thus mentioned, the next pāsuram removes a possible doubt that Rudra, the agent of dissolution, might therefore be the supreme deity. This also explains why the Śiva episode appears in the middle of a sequence otherwise devoted to Kṛṣṇa. In the second line *āy* can also be read as the verbal participle of “to investigate.” *Ambaram* is the sky/upper world; *imbar* is “here,” this world.
+</details>
 </details>
 
 ### ०४२ वेऱिशैन्द शॆक्कर्
@@ -7074,6 +9185,61 @@ Sri Periya Vaachaan Pillai states that Azhwar knows the true nature of the Lord 
 
 "I am not a deva, gandharva, Yaksha or an asura. I am born as a relative of yours. You ought not to consider my birth otherwise").
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**कूसम् इऩ्ऱिये सॆऩ्ऱु एऱु अडर्न्द ईस** = कूसामल् सॆऩ्ऱु (नप्पिऩ्ऩैप् पिराट्टिक्काग) ऎरुदुगळै वलियडक्किऩ पॆरुमाऩै!  
+**वेऱु** = वेऱाग  
+**इसैक्क** = सम्हारत्तॊऴिलुक्कुत् तगुदियाऩ  
+**सॆक्कर् मेऩि** = सिवन्द उडलैयुडैयऩाय्  
+**नीऱु अणिन्द** = पस्तारियाय्  
+**पुण् सडै कीऱु तिङ्गळ् वैत्तवऩ् कै वैत्त** = हेयामऩ जडैयिले सन्दिरगलैयै वैत्तुक् कॊण्डिरुप्पवऩाऩ रुत्तिरऩ्  
+**कै वैत्त** = तऩ्गैयिल् वैत्तुक् कॊण्डिरुन्द  
+**वल् कबाल् मिसै** = वलिदाऩ कबालत्तै  
+**ऊऱुसॆम् कुरुदियाल्** = उळ् तिरुमेऩियिले ऊऱा निऩ्ऱुळ्ळ सिवन्द रत्तत्ताले  
+**निऱैन्द कारणम्दऩै** = निऱैन्द कारणत्तै  
+**पेसु** = अरुळिच् चॆय्यवेणुम्।  
+**पाट्टु** = पालिऩीर्मै
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+“अरऩुडैय कबालत्तै निऱैन्ददु ऎदऱ्‌काग? सॊल्” ऎऩ्ऱु केट्पदऱ्‌कुक् करुत्तु- नी सर्वस्मात्परऩाय् अवऩ् उऩ् आट्चिक्कुक् कीऴ्प्पट्टवऩायिरुक्कैयाले अवऩ् यासिक्कवुम् नी अवऩै अनुक्रहिक्कवुम्  नेर्न्ददॆऩ्ऱु नाङ्गळॆल्लारुम् निऩैत्तिरुक्किऱोम्; इप्पडि उऩदु परत्वत्तै वॆळियिडुदल् तविर वेऱु कारणमुण्डागिल् अरुळिच्चॆय्यवेणुम् ऎऩ्गै। “कूसमिऩ्ऱिये पेसु” ऎऩ्ऱावदु, “कूसमिऩ्ऱिये एऱु सॆऩ्ऱडर्त्तवीस!” ऎऩ्ऱावदु अन्वयिक्कलाम्। “एऱु सॆऩ्ऱडर्त्तवीस! पेसु” ऎऩ्ऱ सम्बोदन् स्वारस्यत्ताल्- नी सास्त्रत्तुक्कु वसप्पडाद जन्मत्तिले पिऱन्दु एऴु को (को) हत्यै पण्णच् चॆय्देयुम् ईच्वरत्यम् निऱम् पॆऱनिऩ्ऱाय्; रुत्रऩ् तऩ् ईच्वरत्वत्ताल् वन्द मेऩ्मै कुलैयामल् निऱ्‌क सॆय्देयुम् पादगियाऩाऩ्; अन्दप् पादगत्तै उऩदु तिरुवरुळाल् पोक्किक् कॊण्डाऩ्; इन्द नॆडुवासियै अऱियवल्लारार्; ऎऩ्बदाग उट्करुत्तुत् तोऩ्ऱुम्। वेऱु इसैन्द सॆक्कर् मेऩि = ऎम्बॆरुमाऩ् सर्वरक्षगऩायिरुक्कुन् दऩ्मैक्कु एऱ्‌प अवऩुक्कुक् कडल् पोऩ्ऱ अऴगिय वडिवम् अमैन्दाल्, सिवऩ् सर्व सम्हारगऩायिरुक्कुन् दऩ्मैक्कु एऱ्‌प अवऩुक्कुक् कोबावेस सूसगमाय्च् चॆन्निऱमाऩ उडल् अमैन्ददाम्। कबाल्- ‘कबालम्’ ऎऩ्ऱ वडसॊल्लिऩ्गुऱै। ऎव्वळवु प्रयासप्पडुम् अक्कबालम् कैयै विट्टु नीङ्गादिरुन्ददऩाल् वऩ् कबाल् ऎऩप्पट्टदु।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+O Lord of all who went to where the seven bulls stood and subdued them! Tell me without embarrassment the reason why You filled the hard skull held in the hand of that Rudra—who delights in being different, whose body is red, who adorns himself with ash, and who keeps the crescent moon in his lowly matted hair—with the red blood that welled from Your own divine body.
+
+**Commentary:**
+
+Let the wondrous conduct shown toward Nappinnai, who like You took a special incarnation, stand aside. Even Your dealings with ordinary saṃsārins are equally marvelous. To establish this by example, the Āḻvār recalls the story of the release of Śiva from the skull that clung to his hand: You who went and subdued the bulls rendered a supreme favor to one who rides a bull. This Śiva narrative occurs amid the Kṛṣṇa episodes precisely to illustrate the statement, “even what You have apportioned You make wondrous.”
+
+**Word-by-word gloss.** “O Lord who went forth and subdued the bulls!” — O Lord of all who went to the place of the seven bulls and crushed them. “One who delighted in difference” — Rudra, who desired to make himself distinct from others in every way. “Of red body”; “wearing ash” as ornament; “in lowly matted hair,” “placing the sliced/crescent moon,” one lunar digit appearing like a line. “By him, in his hand, held”; “the hard skull.” “Upon/above it,” “with the red blood that oozed” from Your divine body, “the reason for filling it” — tell me what that reason was. “Without shrinking/embarrassment,” speak openly.
+
+“Delighting in difference.” Rudra desired in every respect to distinguish himself from others; his red body, ash-ornament, and matted hair make that disposition visible. Unlike all others he accepted destruction as his special cosmic function. Further, thinking it inappropriate that both he and his father Brahmā should possess five heads, he chose difference by plucking off one of Brahmā’s heads, reducing Brahmā to four. That skull then clung to his hand and would not come away.
+
+His severe austerity and yoga—performed while smeared with ash, wearing rough matted locks, and cooling his heat with the crescent moon—could not remove the sin of brahmahatyā. The gods and sages assembled and, out of compassion for his distress, advised him: “Go forth for alms. When this skull is filled by begging, it will release you and the sin will depart.” He wandered everywhere begging, but the skull would not fill.
+
+At last he went to Badarikāśrama and cried out to the cloud-colored Lord in the spirit of the Tamil prayer, “O cloud-hued One! Even the sea, mountains, and seven worlds together are not enough to fill this skull—alas!” Then You, Kṛṣṇa, showed compassion. You caused blood to well up continuously from Your own divine body, filled the skull with it until it overflowed and broke apart, and freed Rudra from that terrible sin.
+
+What are we to make of this wonder? Why did the skull cling at all? Why should a vessel that was supposed to be filled with alms become full through blood? Why did filling it cause it to burst? Why could nothing else fill it? How can there be “blood” in Your non-material divine body? Why did it continue welling up? Every stage is a marvel.
+
+A further paradox is that You removed the sin caused by another’s violence through what looks like injury to Your own self. Perhaps, as it were, You rebuked Rudra: “When one ought to endure harm to oneself for the sake of benefiting another, how did you descend instead into harming an elder?” The episode displays Your own self-sacrificing compassion.
+
+“Red body.” *Cekkar* can mean redness or the red evening sky, a form symbolically suited to the function of destruction. “Wearing ash.” See the discussion in our *Atharvaśiras-sāra* for the intended doctrinal significance. “Lowly matted hair.” Because Rudra is so intent on austerity that he pays no attention to grooming, one can picture the locks as filled with lice and stray flowers and therefore described as poor or unsightly.
+
+“Upon the skull.” *Kapāl* is the skull and syntactically connects with “filled”: You filled the skull. *Misai* may indicate filling it so that the contents overflowed above, or the repeated upward welling of the blood. *Misai* can also mean food or cooked rice, giving an additional poetic suggestion: You filled it with blood in place of food.
+
+“O Lord who subdued the bulls.” The Lord who merely rides a bull is not the Supreme Lord; the One who went and subdued the bulls is. There is also a playful relish: if one asks, “Who removed one brahmahatyā?” the answer is, “The One who slew seven bulls”—as though seven acts of cow-killing removed one brahmahatyā. The real point is that You stage such marvels precisely to make the world understand that Your nature is wholly opposed to every defect (*akhila-heya-pratyanīka*).
+
+“Without embarrassment.” Do not conceal Your supremacy here as You concealed it among the cowherds, fearing that people would not come near if they knew. One should not hide from those who already know. So tell me without hesitation. Nor need You feel, “Would it be improper for Me to praise Myself?” Even if others take it as mere self-praise, I will not. Some connect the phrase differently: “O Lord who, without shrinking, went and subdued the bulls.”
+</details>
 </details>
 
 ### ०४३ वॆञ्जिनत्तवेऴवॆण् मरुप्पॊशित्तुरुत्तमा
@@ -7203,6 +9369,48 @@ Breaking the white tusks of the horrific mad elephant (Kuvalayaapeeda)
 
 "At the centre of that lotus heart, is the resplendent divine form of the Lord, small and looking up. It shines like the lightning of the dark clouds"
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**वॆंसिऩन्द** = उक्रमाऩ कोबत्तैयुडैय  
+**वेऴम्** = कुवलयाबीड मॆऩ्ऩुम् याऩै यिऩुडैय  
+**वॆण् मरुप्पु** = वॆण्णिऱमाऩ तन्दत्तै  
+**ऒसित्तु** = ऒडित्तु (अन्द याऩैयै मुडित्तु)  
+**उरुत्त** = कोबिष्टऩायुम्  
+**मा** = पल्ष्टऩायुमिरुन्द  
+**कञ्जऩै** = कंसऩै  
+**कडिन्दु** = वदैसॆय्दु  
+**वञ्जऩत्तु वन्द पेय्च्चि आवि** = वञ्जऩैयाल् वन्द पूदऩैयिऩ् उयिरै  
+**पालुऩ् वाङ्गिऩाय्** = मुलैप्पालुण्गिऱ पावऩैयिऩाल् आगर्जित्तवऩे!  
+**मण् अळन्दु कॊण्ड कालऩे!** = (त्रिविक्रमऩाय्) पूमियॆल्लामळन्दुगॊण्ड तिरुवडियैयुडैयवऩे! नी।  
+**अञ्जऩन्द वण्णऩ् आय** = मैबोऩ्ऱ कान्दियैयुडैयऩाऩ  
+**आदिदेवऩ् अल्लैये** = आदिबुरुषऩऩ्ऱो?
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+रुत्रऩुडैय पादगत्तैप् पोक्किऩवळवेयऩ्ऱिक्के क्रुष्णऩाय् वन्दवदरित्त मण्णिऩ् पारमाऩ कंसऩैक् कूण्डोडु कळैत्तरुळुगैयालुम्, अन्द रुत्रादिगळोडु क्रिमिगीडोदिगळोडु वासियिऩ्ऱि ऎल्लार् तलैगळिलुम् त्रिविक्रमऩाय्त् तिरुवडिगळै वैत्तु सर्वेषित्वत्तै विळक्किक्कॊण्डबडियालुम् जदत्कारण पूदऩ् नीयेयॆऩ्गिऱार्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+O One whose feet measured and took the earth! You drew out the life of the deceitfully approaching demoness together with her milk. Breaking the white tusk of the elephant raging with fierce anger, You then destroyed the mighty Kaṃsa who raged like that elephant. Are You not the Primal Deity who shines in the dark hue of collyrium?
+
+**Commentary:**
+
+The preceding pāsuram was an appendix to the story of subduing the bulls. The Āḻvār now speaks of the killing of Kaṃsa.
+
+**Word-by-word gloss.** “O One of the foot that measured and took the earth!” — O Lord whose divine feet took possession of the world in the Vāmana incarnation. “Coming in deceit,” the demoness Pūtanā; “her life,” “together with the milk, You drew in” — sucking away her very life through the breast-milk. “The elephant of fierce rage,” Kuvalayāpīḍa; “breaking its white tusk.” “The mighty Kaṃsa who raged” like that elephant; “destroying him.” “Becoming of the color of collyrium”; “are You not the Primal Deity?” — are You not the Supreme God Himself?
+
+If the verb “destroyed” is connected syntactically with “O One who took the earth,” strict chronology becomes disordered, and one would have to say the poet disregards temporal sequence. It is more fitting to connect it with “becoming collyrium-colored”: after destroying Kaṃsa and gaining the splendor of victory, Kṛṣṇa’s dark divine body shone with the deep brilliance of collyrium.
+
+“Are You not the Primal Deity?” His destruction of Pūtanā and similar enemies did not by itself make everyone recognize Him as the Supreme Deity. The killing of Kaṃsa did. Only then did all understand that He was the son of Devakī foretold by the disembodied heavenly voice, and that the prophecy had been fulfilled.
+</details>
 </details>
 
 ### ०४४ पालिनीर् मैशॆम्
@@ -7321,6 +9529,52 @@ www.azhwar.org
 In Kali Yuga, the Lord does not take on any other colour since it would not matter since people of this age are not turned towards the Lord. Therefore He remains in His natural form.
 
 मुऴुतुम् निलै निऩ्ऱ पिऩ्ऩै वण्णम् कॊण्टल् 61600 600D (Periya Thirumozhi 4-9-8) of Thirumangai Azhwar.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**पालिऩ् नीर्मै** = पालिऩ् निऱम्बोऩ्ऱ वॆण्मैयॆऩ्ऩ  
+**सॆम्बॊऩ् नीर्मै** = सिवन्द पॊऩ्ऩिऩ् निऱम् पोऩ्ऱ सॆम्मैयॆऩ्ऩ  
+**पासियिऩ् पसुम्बुऱम् पोलुम् नीर्मै** = पासियिऩुडैय पसुम्बुऱम् पोऩ्ऱ पसुमै निऱमॆऩ्ऩ  
+**पॊऱ्‌पु उडै तडत्तु वण्डु विण्डु उलाम् नीलम् नीर्मै** = अऴगैयुडैय तडागत्तिलेयुळ्ळ वण्डुगळ् सिऱगु विरित्तु परवानिऱ्‌कुम् करुनॆय्दल् पूविऩ् निऱम्बोऩ्ऱ करुनिऱमॆऩ्ऩ।  
+**ऎऩ्ऱु इवै निऱैन्द** = ऎऩ्गिऱ इन्द नाऩ्गु निऱङ्गळुम् निऱैयप्पॆऱ्‌ऱ  
+**कालम् नाऩ्गुम् आम् माविऩ् नीर्मै** = नाऩ्गु युगङ्गळुक्कुम् निर्वाहगऩाऩ ऎम्बॆरुमाऩुडैय सौलप्यगुणत्तै  
+**वैयगम्** = इव्वुलगत्तिलुळ्ळवर्गळ्  
+**मऱैत्तदु** = तिरस्करित्तदु  
+**ऎऩ्ऩ नीर्मै** = ऎऩ्ऩ स्वबावम्!
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+कीऴ्प्पाट्टिऩ् “अञ्जऩत्तवण्णऩाय्” ऎऩ्ऱु तिरुमेऩि निऱम् प्रस्तुदमागवे, क्रुदम् मुदलिय युगङ्गळिल् सेदनर् तमदु सत्वम् मुदलिय कुणङ्गट्कुत् तगुदियाग च्वेदम् मुदलिय वर्णङ्गळै विरुम्बुगैयाले अव्वक् कालङ्गळिले अन्दन्द निऱङ्गळैप् परिक्रहित्तु मुगङ्गाट्टिऩबडियै अनुसन्दित्तु, इप्पडि मुगङ्गाट्टच् चॆय्देयुम् संसारिगळ् काऱ्‌कडैक् कॊळ्ळुगिऱार्गळे! इदॆऩ्ऩ तुर्वासनाबलम्!! ऎऩ्ऱु वरुन्दुगिऱार्। “पासिबोलुम् नीर्मै” ऎऩ्ऩादे “पासियिऩ् पसुम्बुऱम्बोलु नीर्मै” ऎऩ्ऱदु- पसुमै निऱत्तिऩ् सिऱप्पुत्तोऱ्‌ऱलाम्; पासियिऩ् पसुमै कुऱैन्द पुऱमुम् उण्डिऱे। “नीलनीर्मै” ऎऩ्ऩुमळवे पोदुमायिरुक्क “पॊऱ्‌पुडैत्तडत्तु वण्डुविण्डुलल्” ऎऩ्ऱु नीलत्तिऱ्‌कु अडैमॊऴि कॊडुत्तदु- उबमेयत्तिल् पोक्यदैयैत् तोऱ्‌ऱुविक्कैगाग वॆऩ्ग। मूऩ्ऱामडियिऩ् मुडिविल् “नाऩ्गुमाय्” ऎऩ्ऱु पॆरुम्बालुम् पाडमोदुवार्गळेऩुम् अदु उबेक्षिक्कत्तक्कदाम्। “नाऩ्गुमाम् मालिऩ्” ऎऩ्ग।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+In the four fulfilled ages You possess respectively the nature of milk, the nature of red gold, a nature like the fresh green surface of moss, and the nature of the dark blue water-lily in a beautiful pond where bees spread their wings and roam. Yet what strange nature has this world, that it can conceal the very nature of the Lord whose love for beings is so great?
+
+**Commentary:**
+
+The description of the *vibhava* incarnations reaches a kind of conclusion here. Having contemplated the collyrium-dark radiance of Kṛṣṇa who slew Kaṃsa, the Āḻvār longs to see that color. Scripture teaches that the Lord’s manifested form has a distinct color in each age, and those colors come to mind: “In the Kṛta age He is white and four-armed; in Tretā He is red; in Dvāpara Bhagavān is dark; in Kali He is Kṛṣṇa, dark in luster,” and similar statements. Though He assumes different colors to mark the different ages, in Kali He keeps His natural dark hue unobscured, in keeping with the very name Kṛṣṇa, so that those who wish to see Him may recognize Him readily. Yet even then the world conceals Him; the Āḻvār grieves that the eye fails to see One who is near.
+
+**Word-by-word gloss.** “The nature of milk”; “the nature of red gold”; “a nature like the green surface of moss”; “possessing beauty,” “in a pond,” “where bees open their wings and roam,” “the nature of the blue water-lily.” “The four times” — the four yugas — “becoming filled with these [colors].” “The nature of Māl” — the special gracious nature of the Lord who is passionately attached to living beings. “The world concealed [it]” — prevented people from seeing Him. “What sort of nature is that?” What a strange quality belongs to this world!
+
+By naming not merely white, red, green, and black but milk, gold, moss, and the blue water-lily, the pāsuram indicates more than color. His divine body is delightful like milk, precious like gold, cooling like moss, and endowed like the blue lily with beauty, fragrance, softness, and other excellent qualities.
+
+It is not enough merely to say “the nature of moss,” because one side may be soiled or discolored. Hence the verse specifies “like its fresh green surface.” “Possessing beauty” indicates visual loveliness that delights the mind. “In a pond” suggests coolness pleasing to the sense of touch. “Where bees spread their wings and roam” evokes nectar relished by the greatest devotees and thereby delights ear and tongue through sound and taste. The “blue lily” itself evokes color, fragrance, and softness, pleasing eye, nose, and other senses. Thus, in accordance with scriptural descriptions such as “all fragrance, all taste,” the verse unfolds the extraordinary nature of a form to be enjoyed by every sense.
+
+The choice of the broader word “nature” (*nīrmai*) rather than simply “color” is intentional: as far as possible, the associated qualities are to be taken together with the hue.
+
+“The world concealed it.” The Lord, out of infatuated love, assumes these many appropriate colors so that all may enjoy Him; yet the bad “nature” of this world proves stronger in practical effect. It makes people plunge into its own attractions so that they do not see Him, and even when they hear the truth and intellectually understand it, it prevents their thoughts from going toward Him. The nature of worldly māyā is famously described as “the curtain, Māyā, that deludes the world.”
+
+Some explain “the world concealed Him” as: “By what evil habituation do the people of the world reject Him?” Then the Āḻvār is grieving over the condition of persons such as the asuras. “World” must in that case stand for such persons within it.
+
+A variant reading has “the four are” rather than “becoming the four.” On that reading the syntax is: “the Lord who is the four fully established times,” that is, the regulator of the ages. Since the transmitted reading commonly recited and printed is “becoming the four,” it is preferable to take *āy* as an absolutive, “having become,” in accordance with the gloss above.
 </details>
 </details>
 
@@ -7492,6 +9746,54 @@ O'Lord, who made me pure by preventing me from committing unrighteous acts like 
 
 "He who considers this Self which is the possession of the Lord as his, the stealer of that Self- what unrighteous action is not possible for that thief?"
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**अऩन्दऩ् मेल् किडन्द** = तिरुवऩन्दाऴ्वाऩ्मेले साय्न्दरुळ्गिऩ्ऱ  
+**ऎम् पुण्णिया** = ऎङ्गळुडैय सुक्रुद स्वरूबियाऩ ऎम्बॆरुमाऩे!  
+**पुऩम् तुऴाय् अलङ्गल्** = तऩ्ऩिलत्तिले वळर्न्द तिरुत्तुऴायाले सॆय्यप्पट्ट मालैयैयुडैय  
+**अम् पुऩिदऩे** = परमबावगऩे!  
+**मण् उळाय्** = लीलाविबूदियिल् अवदरित्तिरा निऩ्ऱाय्;  
+**विण् उळाय्** = परमबदत्तिल् ऎऴुन्दरुळियिरा निऩ्ऱाय्;  
+**मण्णुळ् मयङगि निऩ्ऱु ऎण्णुम् ऎण् अगप्पडाय्** = इन्निलत्तिले विबरीदज्ञानिगळायिरुक्किऱ संसारिगळुडैय ऎण्णङ्गळुक्कु विषयमागादिरुक्किऱाय्;  
+**निऩ् तमर्** = उऩ्ऩुडैयवर्गळाऩ अनन्य प्रयोजनर्गळुक्कु  
+**कण्णुळाय्** = सक्षुर्विषयमागानिऩ्ऱाय्;  
+**सेयै** = (मऱ्‌ऱैयोर्क्कु) तूरस्तऩायिरा निऩ्ऱाय्;  
+**ऎऩ्ऩ मायै** = इदु ऎऩ्ऩ आच्चरियम्!
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+“मालिऩ् नीर्मै वैयगम् मऱैत्तदु ऎऩ्ऩ नीर्मैये!” ऎऩ्ऱु संसारिगळिऩ् कॊडुमैयै निऩैत्तु वरुन्दिऩार् कीऴ्प्पाट्टिल्। अप्पडिप्पट्ट संसारिगळिले तामुम् ऒरुवरायिरुक्कच् चॆय्देयुम् ताम् अवर्गळैप् पोलऩ्ऱिये ऎम्बॆरुमाऩुडैय परत्वम्, सौलप्पम् मुदलिय कुणङ्गळिले ईडुबट्टु अवऱ्‌ऱै वाय्वॆरुवुदले पोदुबोक्कायिरुक्कप् पॆऱ्‌ऱमै अरुळिच् चॆय्गिऱार्। “मण्णुळाय्” “विण्णुळाय्” इत्यादि पदङ्गळुक्कु अडुत्तबडियाग उळ्ळ (सॊल्) ऎऩ्ऱ इडैच्चॊऱ्‌कळॆल्लाम् वाक्यालङ्गारमाग निऩैक्कत् तक्कऩ। ‘मण्णुळाय्, ऎऩ्ऩ मायैगॊल्? विण्णुळाय्, ऎऩ्ऩ मायैसॊल्?” ऎऩ्ऱिङ्ङऩे योजिक्कवुमाम्। अप्राक्रुदमाय् अदीन्द्रियमाऩ तिव्य मायैसॊल्?” ऎऩ्ऱिङ्ङऩे योजिक्कवुमाम्। अप्राक्रुदमाय् अदीन्द्रियमाऩ तिव्य विक्रहत्तै प्राक्कुद सजादीयमाक्किक् कॊण्डु अवदरित्तुक् कण्णुक्कु विषयमाक्का निऩ्ऱाय्; संसार नाऱ्‌ऱमे तॆरियाद नित्यसूरिगट्कुम् अबरिच्चेत्यऩाग विण्णिले उळ्ळाय्;  प्रक्कुरदि सम्बन्दत्ताले वन्द विबरीदज्ञादत्तैयुडैयराय् प्रयोजनान्दबाराऩ संसारिगळ् मनोरदिक्कुम् मनोरदङ्गळुक्कु अविषयमायिरानिऩ्ऱाय्; उऩ् तिरुवडिगळिले अनन्यप्रयोजनरायिरुप्पार्क्कुम् उऩदु  निजस्वरूबत्तै साक्षात्करिप्पिया निऩ्ऱाय्; आच्रिद विरोदिगळ् उऩ्ऩै अऱियवॊण्णादे ऎदिरिट्टु मुडिन्दुबोम्बडि अवर्गट्कु तूरस्तऩायिरानिऩ्ऱाय्; इप्पडि पल्वगैयागप् परन्दु निऱ्‌कवल्ल आऱ्‌ऱल् उऩक्के उळ्ळदु- ऎऩ्ऱु ईडुबडुगिऱार्
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+O our blessed Treasure who reclines upon Ananta! O supremely pure One adorned with a garland of forest-grown tulasī! Are You in the earth—or in heaven? Do You refuse to enter the thought of those who, deluded within the world, stand absorbed in worldly objects, yet become visible to the eyes of Your devotees? Are You then also far away? What an immeasurable wonder is this!
+
+**Commentary:**
+
+A possible objection arises. If one admits that the Lord possesses a form, He should be visible only where that form is located. Instead of saying “the world conceals Him from everyone,” why not simply say that He has a form of such-and-such color in one particular place and therefore is not seen elsewhere? The pāsuram answers by showing that ordinary spatial limitations do not apply to Him.
+
+**Word-by-word gloss.** “Upon Ananta,” Ādiśeṣa, “reclining”; “O our blessed One!” — O embodiment of our accumulated good fortune. “Forest-grown tulasī garland”; “O beautiful supremely pure One!” “Are You in the earth?” — You are indeed in this world. “Are You in heaven?” — You are also in the higher world. “Being deluded within the earth,” those who stand absorbed in worldly objects and “think” only of them: “are You not caught within their thought?” — You do not dwell in such minds. “Your people,” Your devotees: “are You within their eyes?” — You become directly perceptible to them. “Are You far away?” — at the same time You remain remote from others. “What a māyā!” Your wondrous capacity cannot be described.
+
+The interrogative particle *kol* highlights apparent contradiction. Ordinarily, if a person is in one place, he cannot at that very time be somewhere else. You, however, are simultaneously in Paramapada and in the realm of Prakṛti. Again, what cannot even be grasped by thought should not become an object of sight; yet You, while transcending conceptual capture, become visible to the eye.
+
+The Lord’s essential nature as Supreme Self pervades everywhere and therefore is in both earth and heaven. Further, because He can assume many forms, there can be one divine manifestation here and another there at the same time. How can the One who cannot be grasped by thought nevertheless be seen? The wording itself resolves the matter by specifying two classes: “those who stand deluded in the world and think [only of worldly objects]” do not grasp Him even mentally, whereas “Your devotees” have Him before their eyes.
+
+Recall the traditional verses: “For those turned away from Govinda, whose minds are attached to sense-objects, that Supreme Brahman stands farther than the farthest. But for those whose minds are placed in Govinda in complete identification and who have abandoned sense-objects, that Reality is to be known as near.” See also the benedictory verse of the *Vedānta-dīpa*.
+
+After four mutually contrasting properties have been stated, what new idea is added by “are You far away?” It teaches not merely that He fails to enter the minds of those deluded by sense-objects, but that in places populated only by such persons He does not even choose to manifest in special incarnations, and that their attaining Him will not occur in any short span of time. It may also indicate degrees among devotees: to some He becomes exceedingly near and visible; to others He is accessible only through hearing and reflection and is not yet directly present.
+
+“Reclining upon Ananta” can indicate His being directly visible; “forest-grown tulasī garland” can indicate that even when unseen He may be inferred or recognized through its fragrance. “O blessed One” marks Him as the cause of attainment of what is desired; “O pure One” marks Him as the cause of removal of what is undesired. *Punam* means forest or uncultivated land; wild tulasī is especially fragrant. *Punam* can also mean ornament.
+
+Thus He can bear many forms, exist in many places, and become directly visible to many devotees even within this world. His colors therefore cannot be denied on the ground that a form must be local and inaccessible. The statement that “the world conceals Him” must be understood as applying in the predominant case of worldly people, not absolutely to every person.
+</details>
 </details>
 
 ### ०४६ तोडुपॆऱ्ऱतण्डुऴाय् अलङ्गलाडुशॆन्नियाय्
@@ -7606,6 +9908,52 @@ wings which forms the vaahana
 
 - indicates Azhwar's great sorrow due to him missing all those previous advents of the Lord.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**तोडु पॆऱ्‌ऱ** = इदऴ्गळैयुडैय  
+**तण् तुऴाय्** = कुळिर्न्द तिरुत्तुऴायिऩालागिय  
+**अलङ्गल्** = मालैयाऩदु  
+**आडु** = विळङ्गप्पॆऱ्‌ऱ  
+**सॆऩ्ऩियाय्** = तिरुमुडियैयुडैवऩे!  
+**कोडु** = श्रीबाञ्जजक्याऴ्वाऩै  
+**पऱ्‌ऱि** = तरित्तु  
+**आऴि** = तिरुवाऴियाऴ्वाऩै  
+**एन्दि** = एन्दिक्कॊण्डु  
+**अम् सिऱैबुळ्** = अऴगिय सिऱगैयुडैय पॆरिय तिरुवडियै  
+**ऊर्दि** = वाहगमाग नडन्दानिऩ्ऱार्;  
+**नाडु पॆऱ्‌ऱ नऩ्मै** = मऱ्‌ऱ पेर्गळ् पॆऱ्‌ऱ नऩ्मैयै  
+**कण्णम् इल्लैयेऩुम्** = नाऩ् पॆऱ्‌ऱिलेऩागिलुम्  
+**कायिऩेऩ्** = नीसऩाऩ अडियेऩ्  
+**वीडुबॆऱ्‌ऱु** = मोक्षत्तैप् पॆऱ्‌ऱु  
+**इऱप्पॊडुम् पिऱप्पु अऱुक्कुम् आ** = इऱप्पदुम् पिऱप्पदुमाऩ संसारत्तैत् तॊलैक्कुम् वगैयै  
+**सॊल्** = अरुळिच् चॆय्यवेणुम्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+अनादिगालम् इऴन्दॊऴिन्द नाऩ् इऩियागिलुम् उय्युमाऱु अरुळ् सॆय्य वेणुमॆऩ्गिऱार्। नाडुबॆऱ्‌ऱ नऩ्मैयावदु- तिरुत्तुऴाय् मालैयुम् तिरुमुडियुमाग विळङ्गनिऩ्ऱ मैयत्तैयुम् तिव्यायुदबाणियाय्प् पॆरिय तिरुवडियिऩ् मीदेऱि ऎऴुन्दरुळिऩ समयत्तैयुम् अनबविक्कप्पॆऱ्‌ऱ नऩ्मै। अन्द नऩ्मैयै अडियेऩ् पॆऱादिरुन्दालुम् इऩियागिलुम् इन्द संसारबन्दम् अऱुम्बडियाऩ पाक्कियम् पॆऱ्‌ऱु नित्यसूरिगळुडैय तिरुवोलगत्तिले पुक्कुत् तिऩैक्कुम्बडियाग अरुळ्सॆय्य वेणुमॆऩ्ऱु वेण्डुगिऱार्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+O Lord whose crown is stirred by the cool tulasī garland with its flower-petals! Holding the conch and bearing the discus, You ride the beautiful-winged King of Birds. Though I, low as a dog, did not attain the blessed fortune enjoyed by those who lived in the lands of those incarnations, tell me the way by which I may attain liberation and cut off both death and birth.
+
+**Commentary:**
+
+The Lord is thus near and is even seen by some, yet the Āḻvār laments that he himself has not seen even one of those divine colors. He grieves that he did not have the fortune to be born in the times when the Matsya, Kūrma, and other *vibhava* manifestations were present, and asks in bewilderment how he can now attain the Lord.
+
+**Word-by-word gloss.** “Possessing petals,” “the cool tulasī garland,” “dancing upon the crown” — O One whose divine head is adorned by the swaying garland. “Holding the horn/conch” — placing Pāñcajanya in one divine hand; “bearing the discus” in another. “The beautiful-winged bird,” the King of Birds, Garuḍa; “as vehicle,” whom You cause to move whenever needed. “I, dog-like and lowly,” although “without attaining” “the good fortune obtained by the people of those lands” — the blessings enjoyed by people alive at the times of Your incarnations — “tell [me] the way” by which, “obtaining liberation,” I may “cut off death together with birth.”
+
+When You nodded Your crowned head in grace toward those who sought You, they saw the beauty of the swaying tulasī, the beauty of the conch and discus, and the grandeur of the great wings of Garuḍa, and thereby obtained immense benefit. Others in later times too may obtain it. But I was born in the interval—neither in those earlier incarnational times nor in some future direct manifestation—and seem destined simply to die after this middle birth. Therefore tell me what path remains by which my cycle of death and birth can cease.
+
+*Naṇṇam* means approaching or attainment. “I, a dog” means “I, one lowly like a dog.” Under pāsuram 110 Periyavāccāṉ Piḷḷai explains the expression vividly: “I whose nature is like one who enters every open doorway, is despised at every doorway entered, and is of such a kind that even if Your Reverence lovingly touches me, disgrace seems to accrue to that very place.”
+</details>
 </details>
 
 ### ०४७ कारॊडॊत्तमेनिनङ्गळ् कण्ण
@@ -7718,6 +10066,53 @@ Azhwar indicates here indirectly that the Vibhava avataara of Sri Krishna is una
 113-62)
 
 -
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**कारॊडु ऒत्त मेऩि** = काळमेगत्तोडु ऒत्त तिरुमेऩियैयुडैयऩाय्  
+**नङ्गळ् कण्ण** = ऎङ्गळुक्कु अनुबाल्यऩाऩ कण्णऩे!  
+**विण्णिऩ् नादऩे** = नित्यसूरिगट्कुत् तलैवऩे!  
+**नीर् इडत्तु** = (नीदि) तिरुप्पाऱ्‌कडलिले  
+**अरा अणै** = तिरुवऩन्दाऴ्वाऩ् आगिऱबडुक्कैयिले  
+**किडत्ति** = पळ्ळिगॊण्डरुळा निऩ्ऱाय्  
+**ऎऩ्बर्** = ऎऩ्ऱु (ञाऩिगळ्) सॊल्लुवार्गळ्  
+**अऩ्ऱियुम्** = अदु तविरवुम् (नी)  
+**ओर् इडत्तै अल्लै** = ओरिडत्तै इरुप्पिडमागवुडैयैयल्लै।  
+**ऎल्लै इल्लै** = (नी उऱैयुमिडङ्गट्कु) ऎल्लै इल्लै।  
+**ऎऩ्बर्** = ऎऩ्ऱुम् सॊल्लुवार्गळ्  
+**आदलाल्** = इप्पडि उऩ् इरुप्पिडम् सुल पमल्लामैयाले  
+**कायिऩेऩ्** = मिगवुम् नीसऩागिय अडियेऩ्।  
+**सेर्वु इडत्तै तॆरिन्दु** = आच्रयिप्पदऱ्‌कु उरियस्तलत्तै (इऩ्ऩदॆऩ्ऱु) तॆरिन्दुगॊण्डु  
+**इऱैञ्जुम् आ** = आच्रयिक्कलाम्बडियै  
+**सॊल्** = अरुळिच् चॆय्यवेणुम्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+कीऴ्प्पाट्टिल् “वीडुबॆऱ्‌ऱिऱप्पॊडुम् पिऱप्पऱुक्कुमा सॊल्” ऎऩ्ऱु पिरार्त्तित्त आऴ्वारै नोक्कि ऎम्बॆरुमाऩ्, “आऴ्वीर्! परव्यूह विबवङ्गळॆऩ्ऱ नमदु निलैगळ् आच्रयिक्कत्तक्क स्तलङ्गळऩ्ऱो? अवऱ्‌ऱिल् ऒरु निलैयैप् पऱ्‌ऱि याच्रयित्तु नऩ्मै पॆऱ्‌ऱुप्पोम्” ऎऩ्ऱरुळिच्चॆय्य; अन्द निलैगळ् अडियेऩुक्कु आच्रयऩार्हमाऩ निलङ्गळल्ल; मिगवुम् निहीनऩाऩ अडियेऩ् प्रदिबत्ति पण्णि आच्रयिक्कत्तक्कदोरिडत्तै अरुळिच् चॆय्यवेणुमॆऩ्गिऱार्। ओरिडत्तै अल्लै= इऩ्ऩस्तलमॆऩ्ऱु कुऱिप्पिडक्कूडिय ओरिडत्तै इरुप्पिडमागवुडैन्दायिरुक्किऩ्ऱायिल्लै। ऒरुवर् कण्णुक्कुम् पुलप्पडादबडि अन्दर्यामियाय् सर्व वस्तुक्कळिलुम् व्याप्तऩाय् इरानिऩ्ऱाय् ऎऩ्ऱबडि। ऎल्लैयिल्लै ऎऩ्बर् = तहरवित्यै,साण्डिल्यवित्यै, वैच्वानरवित्यै, उबगोसलवित्यै ऎऩ्ऱाप्पोले सॊल्लप्पडुगिऱ वित्यैगळुक्कु ऎल्लैयिल्लामैयाले अवऱ्‌ऱिल् सॊल्लप्पडुगिऱ आच्रणिय स्तलङ्गट्कुम् ऎल्लै ऎऩ्गै। आगैयाल् = इप्पडि, परमबदम् तेसत्ताल् विप्रक्रुष्टमाय्, क्षीराप्ति अदिक्रुदादिगारमाय्, अन्दर्यामित्वम् प्रदिक्के ऎट्टाददाय् आच्रयणीयस्तलम् अबरिच्चेत्यमायिरुक्कैयाले ऎऩ्ऱवाऱु। अयोक्यऩाऩ अडियेऩ् “इदु नमक्कु आच्रयणार्हमाऩ स्तलम्” ऎऩ्ऱु ओरिडत्तै निष्कर्षित्तु आच्रयित्तु उज्जीवित्तुप्पोम्बडियाग ओरिडत्तैक् काट्टिक्कॊडुक्क वेणुमॆऩ्ऱु तलैक्कट्टुगिऱार्। ओरिडत्तै = ‘ओरिडत्तऩ्’ ऎऩ्बदऩ् मुऩ्ऩिलैयुरुवम्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+O our Kṛṣṇa whose body is like a dark rain-cloud! O Lord of the supreme heaven! They say You recline upon the serpent-couch in the midst of the waters; and they also say You are not confined to any one place and that there is no limit to Your locations or manifestations. Therefore tell me how I, low as a dog, am to determine the place where I may reach You and worship.
+
+**Commentary:**
+
+There are many divine forms, yet the Āḻvār feels that none presents itself as a readily attainable foothold for one as sinful as himself. He therefore asks: which form am I to choose as the object into which I can plunge?
+
+**Word-by-word gloss.** “Body like the cloud” — O One whose divine body resembles the dark rain-cloud. “Our Kṛṣṇa” — our Kṛṣṇa who was born in this age. “O Lord of heaven” — O resident and Master of Paramapada. “In the water,” in the midst of the ocean, “on the serpent-couch,” Ādiśeṣa, “they say You lie.” “And not only [there].” “You are not [One] of one place” — You do not possess only a single location. “There is no limit” — there is no boundary such as “this many forms for this long in each place,” they say. “Therefore,” because Your manifestations are innumerable, “determine the place of approach” — decide which among them is the place I should reach. “Tell me how I, dog-like and lowly, may worship.”
+
+Among the four colors recalled in pāsuram 44, the phrase “body like the cloud” shows that the Āḻvār’s attraction has become especially fixed upon the Lord’s natural dark hue appropriate to this age.
+
+Some explain “there is no limit” through contemplative forms such as the Dahara, Śāṇḍilya, and Vaiśvānara *upāsanās*: the scriptural loci in which the Lord may be contemplated are themselves without simple numerical limit.
+
+The emotional implication of this whole stretch of pāsurams is that the Āḻvār has found none of the *para, vyūha, vibhava,* or *hārda* manifestations sufficiently suited to his present need for immediate access. This prepares the turn to *arcā*.
 </details>
 </details>
 
@@ -7874,6 +10269,52 @@ C536 (Taittiriya- Narayana Sooktam 11)
 
 (With thousand heads stands Lord Narayana the inner meaning of the word "deva")
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**कुऩ्ऱिल् निऩ्ऱु** = तिरुवेङ्गडमलैयिल् निऩ्ऱुम्  
+**वाऩ् इरुन्दु** = परमबदत्तिल् वीऱ्‌ऱिरुन्दुम्  
+**नीळ् कडल् किडन्दु** = पॆरिदाऩ तिरुप्पाऱ्‌कडलिले तिरुक्कण्वळर्न्दरुळियुम्  
+**मण् ऒऩ्ऱु सॆऩ्ऱु** = इप्पूमण्डलत्तै ऒरुगाल् (त्रिविक्रमऩाय्) वियाबित्तुम्  
+**ऒऩ्ऱु अदै उण्डु** = मऱ्‌ऱॊरुगाल् अप्पूमियै विऴुङ्गियुम्  
+**ऒऩ्ऱु अदु पऩ्ऱि आय् इडन्दु** = मऱ्‌ऱॊरुगाल् अप्पूमियै वराहरुबियाय् इडन्दुम्  
+**कऩ्ऱु सॆऩ्ऱ नाळ् अवऱ्‌ऱुळ्** = कऩ्ऱाय् सॆऩ्ऱ नाट्कळिले  
+**नल् उयिर् पडैत्तु** = नल्ल उयिराऩ मऩिदर्गळै स्रुष्टित्तुम्  
+**अऩ्ऱु** = अप्पोदु  
+**अवर्क्कु** = अन्द मऩिदर्गट्कु  
+**तेवु** = (तङ्गळ् तङ्गळ् कुणङ्गळुक्कुत् तक्कबडि आच्रयिक्कत्तक्क) तेवदैगळै  
+**अमैत्तु** = एऱ्‌पडुत्तियुम् (इप्पडिगळाले)  
+**अळित्त** = नऩ्मै सॆय्दरुळिऩ  
+**आदिदेवऩ् इल्लैये** = परमबुरुषऩ् नीयेगाण्।  
+**पाट्टु** = मऩ्ऩुमामलर्
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+विळक्कवुरै
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+Standing upon the sacred hill, abiding in heaven, reclining in the vast ocean, entering one earth, swallowing that same one, and, becoming the Boar, raising that same one up—are You not the Primal God who, in the good days that thus pass, creates worthy souls and on each such day establishes and grants them the divine form suited to their capacity?
+
+**Commentary:**
+
+When the Āḻvār concludes that none of the previously contemplated forms gives him a stable place of access, the Lord turns his mind toward the *arcā* forms. Fixing upon one such form, the Āḻvār recalls the forms already contemplated, praises the Lord’s supremacy, and lovingly reveals His supreme beneficence: in every age He grants many manifestations suited to the capacities of those who live then.
+
+**Word-by-word gloss.** “Standing on the hill” — graciously standing in divine posture at Tiruvēṅkaṭam. “Abiding in heaven” — remaining in Paramapada. “Reclining in the long ocean” — lying in the vast Milk Ocean. “Going into one earth” — incarnating at a particular place on land just as He manifests in the waters. “Swallowing that same one” — keeping the world caught in dissolution within His divine stomach. “Becoming the Boar,” “raising that same one” — lifting the earth oppressed by Hiraṇyākṣa. “Among the days that pass well in this manner,” “creating good souls” — producing qualified persons who devote themselves to You. “Then,” on each respective occasion, “for them,” the persons so produced, “establishing a deity/form and granting it” — providing a manifestation suited to their qualification. “Are You not the Primal Deity?” — are You not the God of gods who does all this?
+
+It is fitting to turn away from *vibhavas*, which disappear swiftly like floodwater under the open sky, and become established in the enduring *arcā*. You who govern the Līlā-vibhūti never abandon Your sporting hill, Tiruvēṅkaṭam. Even at cosmic dissolution, that non-material holy hill is placed elsewhere beyond destruction and You remain manifest there. Thus, while standing at Tirumalai itself, You perform all functions concerning both vibhūtis. This makes the arcā there supremely excellent.
+
+You who manifest in each era also establish the mode by which persons of different capacities can resort to a divine form appropriate to them. The implied prayer is therefore: “For this present age and for me too, devise and grant some path. If Your intention is, ‘Worship Me at Tirumalai,’ that is well; if it is some other manifestation that issues from there, that too is well. Only grant me a form I can approach.”
+
+Alternative explanations are also given. “Going into the earth” may mean measuring the earth in the Trivikrama incarnation. “Among the days that went well” may mean the exalted days of the Varāha-kalpa. And “deity” may, in a secondary reading, denote other deities established for persons pursuing particular desired fruits (*kāmya* ends), within the cosmic order arranged by the Supreme.
+</details>
 </details>
 
 ### ०४९ कॊण्डै कॊण्ड कोदै मीदु तेऩ् उलावु कूऩि कूऩ्
@@ -7965,6 +10406,53 @@ The action of the Kendai fish reflects the state of the Prapannas (those that ha
 
 —
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+विळक्कवुरै
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+The Lord whose heart rejoiced after driving away the hunch of the hunchbacked woman—bees roaming for honey over the flower-garland set upon her coiffure—as effortlessly as a pellet flies from a pellet-bow, has His abode here: Śrīraṅgam, with beautiful cool waters where the heron, having eaten the shore-crabs, moves away; the vāḷai fish leaps in fear; and the keṇḍai fish grazes securely with the dark water-lily as its shelter.
+
+**Commentary:**
+
+When Tiruvēṅkaṭam comes to the mind of the Āḻvār, who is seeking a form distinct from the transient *vyūha* and *vibhava* manifestations, his longing for *arcā* forms surges forth. Every arcā manifestation appears exalted to him. Among them he first becomes deeply absorbed, in several pāsurams, in Periya Perumāḷ, Lord Raṅganātha.
+
+The fact that Tiruvēṅkaṭam was contemplated before great arcā forms such as Periya Perumāḷ calls to mind an explanation attributed to Piḷḷai Tirunaṟaiyūr Araiyar. Asked why Tiruppāṇāḻvār, while singing of “the Lord of lofty-walled Raṅgam” in *Amalan Ātipirān*, first praises “the Lord of fragrant-groved Veṅkaṭam,” he replied: “When composing poetry about a person, one should narrate his history. He came from Śrī Vaikuṇṭha, stayed at Tirumalai, and only then came to Kōyil, Śrīraṅgam.”
+
+**Word-by-word gloss.** “The coiffure,” the tied hair; “upon the garland placed [there],” “bees roaming” for honey; “the hunchback,” Trivakrā; “her hunch,” the bodily crookedness. “Taking it as a pellet” from a pellet-bow, “driving it completely away,” and “rejoicing inwardly.” “The abode of that Lord,” Kṛṣṇa, is this place. “Having eaten the crabs” moving near the bank, “the heron moves away”; “the vāḷai fish leaps” in fear. “Taking only the dark water-lily as its nearby shelter,” “the keṇḍai fish grazes.” Possessing such “beautiful cool waters,” the place is Śrīraṅgam itself.
+
+The Āḻvār had been absorbed in Kṛṣṇa—“our Kṛṣṇa whose body is like the dark cloud”—and now, searching for the place where that same Kṛṣṇa abides in another form after the *vibhava* period, declares that His dwelling is Śrīraṅgam.
+
+Trivakrā was hurrying to carry sandal-paste to Kaṃsa, adorned with an excellent flower-cluster over which bees wandered for honey. Kṛṣṇa won her over, received the sandal-paste from her with delight, and immediately decided to straighten her hunch and make her body as beautiful as the flower-adorned hair above it. He pressed her feet with the toes of His divine foot, placed two fingers beneath her chin, and raised her body. The hunch vanished. The image is of a pellet released from a pellet-bow: once shot, one cannot see where it has gone, while the bow itself springs straight again; so her hunch disappeared and her body became erect.
+
+The Lord thus takes the initiative in favoring one who has approached Him, regards even the slightest service as immense, and, as the emperor of gratitude (*kṛtajña-sārvabhauma*), bestows grace that makes the person flourish permanently. The divine place where such a Lord abides is Śrīraṅgam.
+
+The natural scene can itself be read as an evocative allegory of the Kṛṣṇa episode. The heron, like Kaṃsa, eats the shore-crabs, comparable to the Yādavas, and then moves about in apparent kingship. The vāḷai fish move fearfully under his dominance. Trivakrā, like the keṇḍai fish, though driven away with the rebuke “Will you give Kaṃsa’s sandal to this thief?”, found the dark-blue Lord as the keṇḍai finds the dark-blue water-lily for shelter and grazed joyfully under His protection. It is as though the flowing Kāverī itself recalls and reenacts that history. Hence this truly is His city.
+
+Some explain the first lines instead with reference to Rāma. The story is that in childhood, while playing with a pellet-bow, Rāma shot a pellet at Mantharā’s hunch, and she later retaliated by working to deprive him of the kingdom. That story is not in the Vālmīki Rāmāyaṇa but is found in traditions such as Kampaṉ’s. One might suppose that Nammāḻvār’s line “You shot from the pellet-bow so that the hunch was shattered, O Govinda!” and this pāsuram serve as sources for the tradition.
+
+Yet, as teachers observe, the Tiruvāymoḻi context does not fit that Rāma story especially well. Its words “so that it was shattered,” “with the skill [of the pellet-bow],” and especially “O Govinda” accord better, in the manner of the traditional six-thousand-word commentary, with Trivakrā. The same preference applies here. It is not fitting to set aside the Lord’s loving favor toward a dependent and instead make canonical a story of conduct that seems less consonant with Rāma’s character, then treat that as the chief object of contemplation.
+
+Moreover, though “with the pellet” would be grammatically possible, “driving the hunch thoroughly away” does not fit Mantharā: the story says he struck her hump, not that he removed it. One could, of course, invent a relish in which Rāma inwardly rejoiced because the hunch remained firm enough to perform its later role in sending him to the forest. But that is not the natural force of the line.
+
+If the Trivakrā episode is retained, how should “taking the pellet” be connected? One possibility is to understand “receiving the ball/lump of sandal-paste from her.” Or *uṇṭai* can be the lump of the hunch itself, grasped with the left hand: while His right hand raised her chin, He struck or pressed the hunch inward with the left. Another possibility is that Nammāḻvār’s “with the skill of the pellet-bow” later made explicit the simile latent in the present “taking it like a pellet.”
+
+If one nevertheless insists on the Rāma story, the verse can be read humorously: “The place of Rāma, whose behavior once frightened those nearby, is clearly Raṅgam; for here too one sees crabs eaten by herons, vāḷai fish trembling, and keṇḍai fish sheltering.” Perhaps for this reason Periyavāccāṉ Piḷḷai makes the inner allegorical meaning rather than the literal episode central to the first lines, saying that the hunch is egoism and the Lord effortlessly removes it.
+
+One might further defend the Rāma story by saying that, intending ultimately to protect His dependents by going to the forest, He committed a small childish mischief that would provide a chain of causes, and also demonstrated that childhood play before the age of moral responsibility is not sinful. The neighboring sequence alternates Rāma and Kṛṣṇa themes, so the verse may intentionally admit a shared resonance.
+
+Periyavāccāṉ Piḷḷai also gives an inner meaning for the latter half to answer the question, “Is it fitting for the Āḻvār to spend attention describing herons eating crabs?” The heron is egoism, which consumes saṃsārins. The vāḷai fish are striving devotees who fear egoism. The keṇḍai are those who have surrendered and live by taking refuge in the Lord in a way that gives no room either to egoism or to anxious self-effort.
+
+That inner meaning may stand. There is no inherent impropriety in describing crabs and herons while depicting a holy place: to describe a river naturally includes its living ecology. Some say even the animals in divine places are to be regarded, according to the elders, as Nityasūris who have come from the Nitya-vibhūti. Others reply that if one fully assimilates them to Nityasūris, one would expect only singing, dancing, and delightful divine acts to be mentioned, not herons eating crabs and fish trembling. The simplest answer is that a river-scene is being described as it naturally appears. Still, when one asks why the Āḻvār lovingly selected precisely these details rather than more conventionally exalted ones, a deeper symbolic interpretation is both legitimate and beautiful. We have therefore also offered our own interpretive connection above.
+</details>
 </details>
 ### ०५० वॆण् तिरैक् करुङ् गडल् सिवन्दु वेव मुऩ् ऒर् नाळ्
 
@@ -8014,6 +10502,27 @@ is famous Srirangam
 surrounded by groves swarming with bees  
 where the divine water of the Kaviri flows  
 in all the eight directions.  
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+विळक्कवुरै
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+The abode to which that great Hero comes—the One who, on a former day, discharged an arrow from His mighty bow-hand so that the dark ocean with its white waves reddened and boiled—is Śrīraṅgam of enduring glory, encircled by groves humming with bees and possessing the pure waters of the sacred Kāverī in which hosts from all eight directions bow and bathe.
+
+**Commentary:**
+
+**Word-by-word gloss.** “The dark ocean,” deep and dark in appearance, “with white waves”; “so that it reddened and boiled.” “On one former day,” with “the bow-hand of firm strength,” “releasing an arrow.” “The Hero,” the great warrior Śrī Rāma; “the city He joins,” the place where He now graciously abides. “The groups in all eight directions,” every assembly from the eight quarters, “bowing” and “bathing in the sacred water” — the pure Kāverī. “With grove-walls where bees hum”; “of abiding excellence”; that place is Śrīraṅgam itself.
+
+A very deep sea looks dark. When waves rise upon it, the water appears white both because water is naturally pale and because the rays of the blazing sun strike the crests. When the Ocean refused to yield, the arrow released from the bow in the hand of our Hero made even those two colors disappear and the sea become red. Rāma, intending to dry the ocean, employed the fiery *āgneya-astra*, so that the wave-beaten sea appeared to catch fire and burn.
 </details>
 </details>
 ### ०५१ शरङ्गळैइत्तुरन्दु विल्
@@ -8158,6 +10667,33 @@ desires in his mind one was to create the fourteen worlds and the second was the
 
 "Obtains delight there, hence called Rangam"
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+विळक्कवुरै
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+The golden place where the wealthy Lord, the Husband of Sītā, eternally abides—the One who bent His bow, discharged His arrows, cut off, and made fall all ten heads of the king of Laṅkā—is the temple once worshiped by four-faced Brahmā: Śrīraṅgam, where the broad flood of the Kāverī spreads everywhere, flows full, pushes along gold, and surges into every side.
+
+**Commentary:**
+
+Having described in the preceding pāsuram the burning anger directed against the ocean, the Āḻvār now recounts the later event in which that anger reached its full fruit.
+
+**Word-by-word gloss.** “Bending the bow,” setting the string and drawing it; “discharging arrows,” many kinds of shafts; “the king of Laṅkā,” Rāvaṇa; “his ten heads,” “cutting and making them fall.” “The wealthy Lord” — Śrīmān, the Lord accompanied by the wealth of victory and by Sītā. “The golden place where He permanently abides.” “Four-faced Brahmā,” “the temple he worshiped.” “Spreading,” “coming full and abundant,” “pushing gold along,” “surging/striking” everywhere; “the broad flood.” That place, they say, is Śrīraṅgam.
+
+The word “wealthy” (*celvar*) indicates both the Goddess of victory and Sītā united with the victorious Lord. “Golden place”: it is as though the gold driven and deposited by the waves of the Ponni, the Kāverī, accumulated here and became Śrīraṅgam itself. Moreover, since Tiruvāraṅgam has gained the pre-eminent title simply “Kōyil,” “the Temple,” it is itself a golden and supremely precious place.
+
+“The Ponni pushes gold.” Driving gold before itself is a fitting ceremonial gift offered by the river to the divine Bridegroom. When the flood becomes great, earth and sand are stirred up and carried in the Kāverī; that soil is mixed with particles having a golden luster. Hence the river gained names such as “Suvarṇa-nadī,” the Golden River, and “Ponni.”
+
+“The temple worshiped by Brahmā.” The Lord who was worshiped by four-faced Brahmā, together with the divine *vimāna* called Śrīraṅga, later became the object of worship of the Ikṣvāku kings in Ayodhyā. Through Vibhīṣaṇa, Śrī Rāma caused that same Lord to come and abide upon the bank of the Kāverī. Therefore Śrīraṅgam is rightly called the temple worshiped by Brahmā.
+</details>
 </details>
 
 ### ०५२ पॊऱ्ऱैयुऱ्ऱमुऱ्ऱल् यानै
@@ -8265,6 +10801,37 @@ By this is indicated that Lord Sri Ranganatha removes all obstacles befalling th
 "Friends, Look at the lotus eyed face of Sri Krishna which beats the beauty of the blossomed lotus of the winter, covered with dew drops. Obtain the fulfillment of your eye sight" युवेव वसूते3वोअपू4त् (Vishnu Puraanam 5-20-52) "Vasudeva became like a youth (after seeing the lotus eyes of his son Sri Krishna)"
 
 चिऱ्ऱु ऎयिऱ्ऱु मुऱ्ऱल् मूङ्किल् मूऩ्ऱु तण्टर्- Sanyaasees (recluses, monks) who carry the sturdy trident bamboo staff with small teeth like nodes
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+विळक्कवुरै
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+The abode of the young Kṛṣṇa who seized the fully grown, mountain-like elephant that came against Him for battle, engaged it at close quarters, and then broke its tusk, is Śrīraṅgam of beautiful cool waters, around which live detached ascetics bearing three staffs of mature bamboo with close-set joints, together with those who have joined themselves to such Bhagavatas.
+
+**Commentary:**
+
+The previous verse praised the sacred river in which assemblies from all eight directions bow and bathe for desired fruits. Now the Āḻvār points to an even greater source of sanctity: those foremost, single-minded Bhagavatas who, carrying the Lord within, make sacred places themselves sacred, in accordance with the saying, “They make the tīrthas into tīrthas through the Club-bearing Lord dwelling in their hearts.” The place where such devotees abide is the abode of the Supreme who transformed persons such as Akrūra into supreme Bhagavatas.
+
+**Word-by-word gloss.** “Having the character of a mountain,” or “belonging to the elephant-forest,” “the fully matured, exceedingly strong elephant,” Kuvalayāpīḍa; “coming against [Him] for battle.” “Seizing it,” taking hold of its trunk; “engaging closely” — entering and moving repeatedly between its legs and exhausting it; “further,” when it became still more enraged, “its tusk,” “breaking it.” “The abode of the boy,” the young cowherd Kṛṣṇa. “Small joints,” bamboos with close-set nodes, and “mature” canes; “three-staff bearers” — ascetics who carry a *tridaṇḍa* of such bamboo. “Those who have joined [them]” — those attached to such Bhagavatas. “Those whose attachments are cut off,” the detached. “Living around” [the place]. “Beautiful cool water”; the place is Śrīraṅgam itself.
+
+*Poṟṟai* can mean a mountain. Some say it denotes an elephant-forest, a forest in which herds of elephants gather. “A mature elephant of the poṟṟai” therefore indicates one foremost among all elephants. Or “joined to the mountain” can mean mountain-like in bulk.
+
+*Pākan* is sometimes interpreted “one who knows everything like a mahout.” More naturally, a lexicon gives *pota/pāka* and related forms in the sense of a young child, and that suits the dramatic contrast. When Kuvalayāpīḍa came to battle, Devakī, Vasudeva, and the others trembled on seeing a ferocious adult elephant rush upon what looked like a little boy. The verse deliberately calls the elephant “mature” and Kṛṣṇa “the boy” to evoke precisely that fear and His effortless victory.
+
+“Small joints” means that the bamboo nodes stand close together. “Three-staff bearers” shows that these are renunciants who practice *saṃnyāsa-dharma* according to scripture. Since such renunciants themselves are already *paramaikāntins*, it is not satisfactory to make “those who are one” simply mean another class of *paramaikāntins*; “ekāntin” too would be almost the same. We therefore take the word to mean persons who have attached themselves to these Bhagavatas. Alternatively, because saṃnyāsins normally wander, “those who have become one [with the place]” may denote renunciants who, for the sake of permanent residence in the sacred field, remain settled there.
+
+“The detached” explains why they live around the outskirts rather than seeking residence amid the bustle of the central city. In accordance with the discipline “resorting to solitary places,” they abandon crowds so that yoga and contemplation may flourish and live along the banks of Kāverī.
+
+The verb “live” can grammatically be joined not only with those devotees but also with the water: the beautiful cool water “lives” or flourishes through association with them. On that reading, their presence makes the river itself a sacred *tīrtha*, which is why the adjective “beautiful” is especially apt.
 </details>
 </details>
 
@@ -8404,6 +10971,62 @@ Caш-esteemed (famous) temple
 
 - abundant in waters (from Sahya parvam)
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**मोडियोडु** = काळियुम्  
+**इलच्चै आय साबम् ऎय्दि मुक्कणाऩ्** = वॆट्कत्तै विळैप्पदाऩ साबत्तैयडैन्द रुत्रऩुम्  
+**मक्कळोडु** = स्वजऩङ्गळोडु  
+**कूडु** = तिरण्ड  
+**सेऩै** = सेऩैयै  
+**कॊण्डु** = अऴैत्तुक्कॊण्डु  
+**वॆम् समत्तु** = पयङ्गरमाऩ पोर्क्कळत्तिलिरुन्दु  
+**मण्डि ओड** = वेगमाग ओडिप्पोऩ वळविले  
+**वाणऩ्** = पाणासुरऩदु  
+**आयिरम् करम्** = आयिरम् कैगळै  
+**कऴित्त** = अऱित्तॊऴित्त  
+**आदि माल्** = परमबुरुषऩुडैय  
+**पीडुगोयिल्** = पॆरुमैदङ्गिय कोयिल्  
+**नीर् कूडु** = कावेरियोडु कूडिऩ  
+**अरङ्गम् ऎऩ्ऱबोदु** = तिरुवरङ्गमॆऩ्ऩुम् तिरुनाममुडैयदाम्
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+इलच्चै- ‘लज्जा’ ऎऩ्ऱ वडसॊल् तिरिबु; वॆट्कमॆऩ्ऱु पॊरुळ्। लज्जावहमाऩ साबत्तै यडैन्द मुक्कण्णऩ् ऎऩ्ऱवाऱु। साबमॆय्दि = विऩैयॆच्चमल्ल; पॆयर्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+Śrīraṅgam is the glorious temple of the Primal Māl, Kṛṣṇa—the source even of Brahmā and Rudra—who made three-eyed Rudra, carrying his bow and accompanied by the bashful, cursed Moḍi, his sons, and the assembled army, rush away from the fierce battle, and who then cut down Bāṇa’s thousand arms. Its sacred waters are filled with gathered multitudes and supreme devotees.
+
+**Commentary:**
+
+After praising Śrīraṅgam through the greatness of its sacred water and through the Bhagavatas who sanctify that water, the Āḻvār now declares that even the Bhagavatas derive their greatness from their relation to Bhagavān. He identifies that Bhagavān as Kṛṣṇa, who made clear the subordinate status of other deities and their followers, and who then graciously arranged that they should live with devotion toward Him and toward those connected with Him.
+
+**Word-by-word gloss.** “Having obtained a *cāpa*” — bearing a bow; “becoming ashamed”; “the three-eyed one,” Rudra. “Together with Moḍi,” who is either a fierce goddess or a personified power, “having been cursed,” “embodiment of shame”; “together with his sons,” Gaṇapati, Subrahmaṇya, and others; “the gathered army” that came with them; “taking [them] along,” “rushing,” and “fleeing from the fierce battle.” “Bāṇa,” Bāṇāsura; “his thousand arms,” “cutting them off” with the discus. “The Primal Māl” — Kṛṣṇa-Viṣṇu, cause even of Brahmā and Rudra. “The temple of greatness.” “With waters in which crowds assemble” — sacred waters where multitudes and *paramaikāntins* gather; bearing the name “Śrīraṅgam.”
+
+The narrative is as follows. Uṣā, daughter of Bāṇāsura, received through Pārvatī’s grace the knowledge that the man who appeared to her in a dream would be her husband. Her friend Citralekhā, skilled in painting, identified the dream-man from portraits as Aniruddha, the divine grandson of Kṛṣṇa. By yogic power Citralekhā secretly brought Aniruddha into Uṣā’s inner apartments, where the two lived together in delight.
+
+The guards eventually discovered this and informed Bāṇa. He fought Aniruddha and finally bound him with serpent-missiles. Nārada reported everything to Kṛṣṇa, who came with a massed army to subdue Bāṇāsura.
+
+Rudra had granted Bāṇa boons, a thousand arms, and immense strength; had stationed his companion Agni as though he were a fortification around Bāṇa’s city; and continuously guarded him together with his retinue. Thus Rudra entered the battle with his sons, Moḍi, and a great host. Kṛṣṇa’s forces humiliated them in many ways. Rudra became ashamed and fled swiftly with those who had accompanied him. Kṛṣṇa then used the divine discus to cut off nearly all the arms that Rudra’s boon had bestowed on Bāṇa, thereby stripping away the pride of Śiva and Śaiva followers. The temple of such Viṣṇu is Śrīraṅgam, filled with waters in which the foremost Vaiṣṇavas gather and bathe.
+
+“Moḍi” can mean Durgā, who is certainly capable in battle and may therefore be pictured as coming with Rudra. Strictly, however, *moḍi* can also denote a hatchet-like fierce female power, Koṭarī. “Embodiment of shame” can qualify both Moḍi and the three-eyed Rudra.
+
+Some explain “having obtained a curse” literally: Durgā is “cursed” in the sense that supreme single-minded devotees do not worship her, while Śiva was cursed by Brahmā to become a skull-bearer. But those curses have no immediate connection with this battle. Therefore in the principal gloss we take *cāpam* in its other sense, “bow”: Paśupati fled with the bow he had brought grasped in one hand, and Durgā in the other, along with his sons and troops.
+
+When “cursed” is connected specifically with Moḍi, however, the elders’ interpretation gains strong textual support. In Śrī Viṣṇucitta’s commentary on Viṣṇu Purāṇa, while explaining the episode of Bāṇa’s war, a passage from the Gomanta section of the Harivaṃśa is cited concerning the naked Koṭarī who stood before Kṛṣṇa. Bhagavān curses her in substance: “The great fruit obtained by one who worships Me with devotion for twelve years shall be destroyed by bowing once to you. May you always remain naked; stand or go before Me so.” The text thus explicitly describes Koṭarī as cursed so that bowing to her destroys accumulated merit, and as doomed always to nakedness. The same commentary identifies this Koṭarī as a power of Gaurī. Hence Koṭarī can well be the “Moḍi” of the pāsuram.
+
+“Three-eyed” also hints that the fire residing in Rudra’s third eye served him, forming a wall around Bāṇa’s city and participating in the battle. “Fierce battle” is *veñ-camam*; *camam/samaram* can itself mean war.
+
+“Primal Māl.” The name *Māl* not only identifies Viṣṇu/Kṛṣṇa but evokes His overflowing affection. After Kṛṣṇa had crushed Rudra’s forces and cut away most of Bāṇa’s arms, the three-eyed god bowed at His feet and begged Him to forgive the offenses and show grace to his devotee. Immediately Kṛṣṇa again displayed the same old affectionate concern toward Rudra and, for Rudra’s sake, toward Bāṇa, allowing Bāṇa to remain alive with four arms. The narrative thereby also suggests that Rudra and his followers afterward conducted themselves devotedly toward Kṛṣṇa and those connected with Him, such as Aniruddha; they honored Kṛṣṇa and His retinue and gave Uṣā in marriage. *Pīḍu* means greatness or dignity.
+</details>
 </details>
 
 ### ०५४ इलैत्तलैश्शरन्दुरन्दु इलङ्गैकट्टऴिइत्तवन्
@@ -8529,6 +11152,54 @@ dragging and breaking
 "The ocean of milk is father. I am his wife and therefore the mother. Sriranga Naayaki is my daughter. The groom is the Lord of Sriangam. How would I show the honours befitting the couple" thinking thus Cauvery flowed carrying Chaamara, sweet camphor, sandal wood, precious gems and pearls in her surging waves (the hands). That Cauvery is to be immersed in".
 
 This sloka of Sri Paraasara Bhattar is referred to by Sri Periya Vaacchaan Pillai here. He further concludes that the distance Cauvery travels to serve the Lord is much shorter (from Sahya hills to Srirangam) than the distance that the Lord takes to recive her service. This is because of His partiality towards His devotees. In this samsara (mundane life), to induce love in those who do not have love for Him, to be easily accessible to those who love Him as well as to remove the obstructing ego, the Lord has taken His abode in Srirangam.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**इलै तलै** = इलैबोऩ्ऱ नुऩियैयुडैय  
+**सरम्** = अम्बुगळै  
+**तुरन्दु** = पिरयोगित्तु  
+**इलङ्गै** = ऎल्लैयिऩुडैय  
+**कट्टु** = अरण्गळै  
+**अऴित्तवऩ्** = अऴियच्चॆय्द इरामबिराऩ्;  
+**मलैत्तलै** = (सह्यमॆऩ्ऩुम्) मलैयिले  
+**पिऱन्दु** = पिऱन्दु  
+**इऴिन्दु** = अङ्गु निऩ्ऱुम् प्रवहित्तु  
+**वन्दु** = नॆडुग ओडिवन्दु  
+**सन्दऩम्** = सन्दऩ मरङ्गळै  
+**नुन्दु** = (पोर्त्तुत्) तळ्ळानिऩ्ऱदायुम्,  
+**कुलैत्तु** = (कुङ्गुमप्पडर्गॊडियै सिदिलप्पडुत्ति  
+**अलैत्तु** = अलसि  
+**इऱुत्तु** = मुऱिक्क  
+**ऎऱिन्द** = (अक्कॊडिगळ् तम्मिलिरुन्दु) वॆळिप्पडुत्तिऩ  
+**कुङ्गुमम् कुऴम्बिऩोडु** = कुङ्गुमत् तुगळ्गळिऩालाय कुऴम्बुडऩेगूड  
+**अलैत्तु ऒऴुगु काविरि** = अलैमोदिक्कॊण्डु पॆरुगा निऩ्ऱदायुमुळ्ळ तिरुक्कावेरियुडैय  
+**अरङ्गम्** = कोयिलिले  
+**मेय** = ऎऴुन्दरुळियिरुक्किऱ  
+**अण्णऩ्** = स्वामियावर्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+श्रीवैष्णवर्गळ् नाडोऱुम् नीराडुम् पोदु इप्पाट्टै अनुसन्दिप्पदु सम्ब्रदायम्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+O Lord who fittingly abides in Śrīraṅgam, beside the Kāverī that is born high upon Sahya mountain, descends and flows a long distance, pushes along sandal trees, batters, breaks, and casts them into its waters, and surges onward mingled with the paste of saffron creepers—You are that Rāma who discharged broad leaf-headed arrows and destroyed the defenses of Laṅkā.
+
+**Commentary:**
+
+The Āḻvār has declared, chiefly through Rāma and Kṛṣṇa, that Śrīraṅgam is the place where the Lord is available for present experience. Āṇḍāḷ seems to follow this very mode when she says, “The city cherished by the Lord of the Lady is great Raṅgam.” Having first enjoyed “His place is Raṅgam,” the Āḻvār now reverses the emphasis for two pāsurams: “The One who abides in Raṅgam is that very Lord.” The first of the two contemplates Him as Rāma.
+
+**Word-by-word gloss.** “Leaf-headed arrows” — shafts with broad tips shaped like leaves; “discharging [them].” “Laṅkā,” “its defensive arrangement,” the military fortification; “the One who destroyed it,” Śrī Rāma. “At the head of the mountain,” Sahya; “being born and descending,” the Kāverī arising there and flowing downward; “coming” over a long distance. “Pushing sandalwood”; “battering,” “agitating,” “breaking,” and “casting” into its current both the sandal trees and the saffron growths; “together with the paste of saffron,” and the sandal paste produced by their grinding; “surging and flowing.” O Master who fittingly abides in Śrīraṅgam upon that Kāverī!
+
+The sequence “battering, agitating, breaking, and casting” can be connected with both sandalwood and saffron. The Kāverī thus appears to serve the emperor’s son Rāma with sandal paste, in the manner of the Rāmāyaṇa description of the Lord anointed with the most precious sandal. Having destroyed the king of Laṅkā and thereby gained Sītā, who is an incarnation of the daughter of the Ocean-king, He is ceremonially honored by Kāverī with these fragrant substances. “Mēya” means fitting, appropriate, or graciously dwelling.
 </details>
 </details>
 
@@ -8684,6 +11355,51 @@ Since many parts of the Lord's physical form (like the eyes, mouth, hands and fe
 
 The physical form of the Lord became even more beautiful like a blossoming lotus not only from the soothing environment at Thiruvarangam but also due to the association with Azhwar's (His devotee's) heart.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**मा मलर् मऩ्ऩु किऴत्ति** = सिऱन्द तामरैप्पूविल् पॊरुन्दिय पिराट्टुक्कुम्  
+**वैयम् मङ्गै** = श्रीबूमिप्पिराट्टिक्कुम्  
+**मैन्दऩ् आय्** = (विरुम्बत्तक्क) युवावाय्,  
+**पिऩ्ऩुम्** = मेलुम्  
+**आयर् पिऩ्ऩै** = (कोबालराऩ श्रीगुम्बरुडैय मगळाऩ नप्पिऩ्ऩैप् पिराट्टियिऩुडैय  
+**तोळ्** = तोळोडे  
+**मणम् पुणर्न्दु** = सम्च्लेषित्तु (विळङ्गुमवऩाय्)  
+**अदु अऩ्ऱियुम्** = अदुक्कु मेलुम्  
+**उऩ्ऩ पादम्** = उऩ्ऩुडैय तिरुवडिगळै  
+**ऎऩ्ऩ सिन्दै** = ऎऩ्ऩुडैय नॆञ्जिऩुळ्ळे  
+**मऩ्ऩै वैत्तु** = पॊरुन्दवैत्तु  
+**कल्गिऩाय्** = अरुळ्सॆय्द पॆरुमाऩे!  
+**पॊऩ्ऩि सूऴ् अरङ्गम् मेय** = (नी) काविरि सूऴ्न्द कोयिलिले ऎऴुन्दिरुळियिरुक्किऱ  
+**पुण्डरीगऩ् अल्लैये** = तामरैबोऩ्ऱ अवयङ्गळैयुडैय तेवऩऩ्ऱो।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+लक्ष्मीबूमिनीळादेविगळुक्कु नायगऩायिरुन्दुवैत्तु उऩक्कु अवर्गळिडत्तिले अऩ्बु मट्टम् ऎऩ्ऱु विळङ्गुम्बडियाग ऎऩ्ऩै अङ्गीगरित्तरुळिऩ महोबगारम् ऎऩ्ऩे! ऎऩ्गिऱार्। तामरैप् पूविले पिऱन्द पॆरिय पिराट्टियारॆऩ्ऩ, पूमिप् पिराट्टियॆऩ्ऩ, नप्पिऩ्ऩैप् पिराट्टियॆऩ्ऩ इवर्गळुक्कु कॊऴुनऩाय् इवर्गळोडु तिव्यानुबवङ्गळै इडैविडादु अनुबविक्कच् चॆय्देयुम् अव्वनुबवम् असारम् ऎऩ्ऱिट्टु, सूरिबोक्याऩ उऩ् तिरुवडिगळै नित्य संसारियायिरुक्किऱ ऎऩ्ऩुडैय ह्रुदयत्तिले नॊडिप्पॊऴुदुम् विच्लेषमिऩ्ऱि वैत्तरुळि ऎऩ् पक्कलुळ्ळ प्रीदि विसेषत्तैक् काट्टियरुळिऩाय्; उऩ्ऩुडैय वैलक्षणियत्तैप् पार्त्तालुम् ऎऩ्ऩै विषीगरिक्क प्राप्तियिल्लै; ऎऩ्ऩुडैय पुऩ्मैयैप् पार्त्तालुम् विषयीगरिक्क प्राप्तियिल्लै; इप्पडियिरुक्कच् चॆय्देयुम् वात्सल्यादिसयमऩ्ऱो इप्पडि सॆय्वित्तदु। ऎऩ्ऩॊरुवऩै विषयीगरित्तदु मात्तिरमेयो? काविरि सूऴ्न्ददॆऩ् तिरुवरङ्गत्तिले  किडन्दरुळिप् परमयोक्यमाऩ तिव्यावयङ्गळै सर्वजन सेव्यमागक् काट्टिक् कॊडुक्कुम् महोबगारगऩमायिरुक्किऩ्ऱायिऱे। पुण्डरीगऩ् = पुण्डरीगम् पोऩ्ऱ अवयङ्गळ् निऱैन्दु किडक्किऩ्ऱमै पऱ्‌ऱिप् पुण्डरीगऩ् ऎऩ्ऱु ऎम्बॆरुमाऩैये सॊल्लुगिऱार्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+You are the ever-youthful beloved of the great lotus-Lady who abides eternally upon the thousand-petaled flower and of the earth-maiden; and beyond that, You joyfully united with the shoulders of Nappinnai of the cowherd clan. Not stopping even there, You graciously placed Your own feet permanently within my mind. Are You not the supreme Puṇḍarīka who fittingly dwells in Śrīraṅgam, encircled on both sides by the Ponni?
+
+**Commentary:**
+
+**Word-by-word gloss.** “The great flower,” the thousand-petaled lotus; “the Lady who abides” there eternally, the rightful Mistress, Śrī Mahālakṣmī; “the earth-maiden,” Bhūdevī; “being the young beloved” of both. “And further,” “Nappinnai of the cowherds”; “uniting in marriage with her shoulders” in intense delight. “And not only that”: “Your feet,” “within my thought,” “causing them to remain permanently,” “You graciously bestowed [them].” Why? Because You are “the Puṇḍarīka,” the supremely excellent Lord “who fittingly dwells in Raṅgam,” surrounded on both sides by the Ponni/Kāverī.
+
+In the transcendent form You are the object of enjoyment of both the Lotus-Lady and the Earth-Lady. When You incarnated as Kṛṣṇa, You additionally united with Nappinnai, the cowherd maiden. Had You stopped with only these divine Consorts, it would not have been possible for me even to contemplate You. But now You have shown affection toward me without drawing a distinction between me and those Goddesses and have established Your divine feet in my mind. This immense gain has come because You chose to abide in Śrīraṅgam.
+
+“Granted” (*nalkināy*) is the finite verb, and the fourth line states the reason for that grant. Some instead construe: “O You who granted them! Not stopping even with this, You also became the Puṇḍarīka dwelling in Raṅgam.”
+
+The feminine *kiḻatti* corresponds to masculine *kiḻavaṉ*. The latter can mean an elderly man, but it can also mean one who possesses or has rightful claim; here the feminine means “the rightful Lady.” The deeper sense is the Mistress who never abandons the Lord and who is also sovereign Lady of the whole world.
+
+Here You are the *maintan*, the ever-young beloved, of the Lady and the Earth-maiden. Yet Your affection seems continually to move toward someone still “younger”: first Nappinnai, and now, the Āḻvār playfully suggests, the maiden that is my own mind. That maiden-mind has become a fully suitable recipient of the love of You, the Puṇḍarīka.
+</details>
 </details>
 
 ### ०५६ इलङ्गैमन्ननैन्दॊडैन्दु पैन्दलैनिलत्तुह
@@ -8797,6 +11513,58 @@ His abode in Thirukkudanthai in order to receive the prayerful worship of His de
 heads
 
 तोन्त्3रियाननम् को4रम् (Saatvata Samhitai 12-51)
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**अऩ्ऱु** = मुऱ्‌कालत्तिल्  
+**इलङ्गै मऩ्ऩऩ्** = इरावणऩुडैय  
+**ऐन्दॊडु ऐन्दु** = पत्तागिय  
+**पै तलै** = वलिय तलैगळ्  
+**नीलत्तु उलग** = पूमियिले विऴुन्दॊऴियवुम्  
+**कलङ्ग** = (अव्वरक्कऩ् अञ्जिक्) कलङ्गवुम्  
+**सॆऩ्ऱु** = इलङ्गैयिऱ्‌ पुगुन्दु  
+**कॊऩ्ऱु** = (अवऩैक् कूट्टत्तोडु) कॊलै सॆय्दु  
+**वॆऩ्ऱि कॊण्ड** = विजयम् पॆऱ्‌ऱ  
+**वीरऩे** = महावीरऩे!  
+**विलक्कु नूलर्** = उडम्बिले यज्ञोबवीदत्तैयुडैयवरुम्  
+**वेदम् नावर्** = वेदङ्गळै नाक्किऩ् नुऩियिलो उडैयरुम्  
+**नीदि आऩ केळ्वि यार्** = (नल्लासिरियर् पक्कलिले) सारमाऩ अर्त्तङ्गळैक् केट्टुणर्न्दवर्गळुमाऩ वैदिगर्गळ्।  
+**वलम् कॊळ** = वऴिबाडुगळ् सॆय्युम्बडियाग  
+**कुडन्दैयुळ्** = तिरुक्कुडन्दैयिले  
+**किडन्द** = तिरुक्कण् वळर्न्दरुळा निऩ्ऱ  
+**मालुम् अल्लैये** = सर्वेच्वरऩुम् नीयऩ्ऱो
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+इप्पाट्टुमुदल् मेल् आऱु परसुरङ्गळाले, तिरुक्कुडन्दैयिल् तिरुक्कण् वळर्न्दरुळुगिऱ पडियै अनुबविक्किऱार्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+O Hero who, going forth on that day, destroyed Your enemies and won victory so that the ten youthful, powerful heads—five and five—of the king of Laṅkā fell to the ground and his mind was thrown into confusion! Are You not also the loving Lord who reclines at Tirukkuḍandai so that wearers of the sacred thread, whose tongues bear the Veda and whose hearing of scripture proceeds rightly with reasoning, may gain strength and benefit?
+
+**Commentary:**
+
+The Āḻvār, who had not been able to experience the incarnations extending through the *vibhava* forms, became absorbed in *arcā*, first taking hold of Periya Perumāḷ and praising seven-walled Raṅgam through seven pāsurams. He now reflects, “Is this the only arcā? You have manifested in many arcā forms.” In the next six pāsurams he delights in the thought that the same Māl has appeared as Ārāvamudan at Tirukkuḍandai.
+
+**Word-by-word gloss.** “The king of Laṅkā,” Rāvaṇa; “five and five,” his ten; “fresh/young heads” — heads full of youth and strength; “so that they fell to earth,” and “so that he became confused.” “On that day going forth” — during the forest exile, going to Janasthāna; “slaying” enemies there and in Laṅkā according to Your resolve; “winning victory,” obtaining Victory-Śrī. “O Hero!” “Wearers of the crosswise thread” — those who wear the sacred thread upon the body; “those whose tongue bears the Veda”; “those whose hearing is proper and orderly” — persons who study śāstra in due method, including reasoning. “So that they obtain strength/benefit”; “reclining in Kuḍandai”; “are You not also that Māl,” the Lord passionately attached to devotees?
+
+Because the Lord reclining at Tirukkuḍandai is Śārṅgapāṇi, the Bearer of Śārṅga, the Āḻvār begins by contemplating Him as Rāma, the divine wielder of that bow.
+
+“Fresh heads.” Calling them “green” or fresh means heads possessing youth and vigor. *Paittal* can also indicate raging anger. “Going so that they fell and he was confused”: Rāma’s going to Janasthāna threw Rāvaṇa’s mind into confusion, and that confusion continued until his ten heads finally fell.
+
+Why say “five and five” rather than simply “ten”? Periyavāccāṉ Piḷḷai explains that the wording hints at the spiritual interpretation of the Rāmāyaṇa in which Rāvaṇa’s ten heads symbolize the five organs of knowledge and the five organs of action. One can also understand the count in an ordinary visual way: taking two central heads as reference, five heads on the right and five on the left. The former explanation is more significant.
+
+“Obtain *valam*.” Eminent Vedic persons directly experience Ārāvamudan and thereby gain strength and efficacy in their observances; they obtain many favorable results. The usage is comparable to “obtaining a boon.” Another explanation is reflexive from the Lord’s side: He abides there “in order to accept their *valam*,” their favorable conduct and growth in devotion.
+
+The conjunctive particle in “Māl also” includes the arcā at Śrīraṅgam already contemplated: the same affectionate Lord who is Māl at Raṅgam is also the One who lies at Kuḍandai.
 </details>
 </details>
 
@@ -8920,6 +11688,54 @@ In this verse, Azhwar says that the Lord reclines in Thirukkudantahi to help eli
 
 मटन्तैमार् - women
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**सङ्गु तङ्गु मुऩ् कै नङ्गै** = (नित्य सम्च्लेषत्ताले) सङ्गु वळैगळ् पॊरुन्दियिरुक्कप्पॆऱ्‌ऱ पिराट्टियिऩुडैय  
+**कॊङ्गै** = तिरुमुलैत्तडत्तिले  
+**तङ्गल् उऱ्‌ऱवऩ्** = विहारत्तै विरुम्बिऩ पडुबावियिऩुडैय (इरावणऩुडैय)  
+**अङ्गम्** = सरीरमाऩदु  
+**मङ्ग** = माळवेणुमॆऩ्ऱु  
+**अऩ्ऱु सॆऩ्ऱु** = मुऩ्बु (इलङ्गैक्कु) ऎऴुन्दरुळि  
+**अडर्न्दु** = अव्वूरै आक्रमित्तु  
+**ऎऱिन्द** = (अवऩ् तलैगळै) अऱुत्तॊऴित्तवऩाय्।  
+**आऴियाऩ्** = कडल्बोऩ्ऱ च्रमहरामऩ तिरुमेऩियैयुडैयवऩाऩ इरामबिराऩ्  
+**कॊञ्गु तङ्गुवार् कुऴल्** = नीण्ड कून्दलैयुडैयवर्गळाऩ  
+**मडन्दैयार्** = तिव्यसुन्दरिगळ्  
+**कुडन्दै** = अवगाहिक्कप्पॆऱ्‌ऱ  
+**नीर्** = तीर्त्तमाऩदु  
+**पॊङ्गु** = व्रुत्तियडैन्दिरुक्कप्पॆऱ्‌ऱ  
+**तण् कुडन्दैयुळ्** = कुळिर्न्द तिरुक्कुडन्दैयिले  
+**किडन्द** = पळ्ळिगॊण्डिरानिऩ्ऱ  
+**पुण्डरीगऩ्** = सुन्दराङ्गऩ्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+“कॊङ्गैदङ्गु वार्गुऴल् मडन्दैमार्” ऎऩ्ऱदु लौगिग स्त्रीगळैयल्ल; “मदिमुग मडन्दैय रेन्दिऩर् वन्दे” ऎऩ्ऱु आऴ्वाररुळिच् चॆय्दबडि परमबदत्तिले ऎदिर्गॊण्डऴैक्कु मलर्गळाऩ तिव्यसुन्दरिगळैच् चॊल्लुगिऱदु।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+The supreme Puṇḍarīka who reclines in cool Tirukkuḍandai—where the sacred water swells as young women with long, fragrant hair plunge and bathe—is that wielder of the discus who, on a former day, went forth, pressed hard, and destroyed the body of the one whose desire was obstructed in relation to the breast of the noble Lady whose forearms bear bangles.
+
+**Commentary:**
+
+The preceding verse prepares the thought that just as Kṛṣṇa favored the wives of the sages even more directly than the sages themselves, the Lord shows special grace toward women who approach Him in devotion.
+
+**Word-by-word gloss.** “The noble Lady whose forearms bear conch-like bangles”; “in relation to her breasts,” “the one who encountered obstruction,” or the one whose mind became fixed there; “so that his limbs/body perished”; “on that day going,” “pressing hard and casting him down”; “the Lord of the discus who hurled [it].” “With fragrance abiding,” “long hair”; “young women,” “the water in which they plunge and bathe,” “swelling.” “In cool Kuḍandai,” “reclining”; “the Puṇḍarīka,” the supremely excellent Lord.
+
+Earlier teachers take the first line as referring to Rāvaṇa’s destruction by Rāma. Then the preceding pāsuram emphasized Rāvaṇa’s imperial power, while this one stresses the crime that merited his death. But how is “the wielder who hurled the discus” to be reconciled with Rāma, who did not kill Rāvaṇa with the discus? One may say that all weapons are portions or manifestations of Sudarśana, so an arrow may be referred to through the lordship of the discus. Or, following an older gloss, take “Āḻiyān” as “the One whose body is like the ocean,” and connect “hurled” with an arrow rather than the discus: the ocean-bodied Lord cut and cast [Rāvaṇa] down with His arrows.
+
+A more natural alternative is Śiśupāla. Prevented from marrying Rukmiṇī, he remained mentally agitated and later, at the Rājasūya sacrifice, poured forth abusive words. Kṛṣṇa, no longer tolerating this, caused figures such as Sahadeva to confront him and finally destroyed his body with the divine discus. On this reading, “whose desire was obstructed regarding the Lady’s breast” evokes the maiden Rukmiṇī and her marriage. The previous pāsuram concerned Rāma; this one can shift to the Kṛṣṇa narrative for the sake of the divine Lady.
+
+The latter half paints even young women as coming in groups before the service of Śārṅgapāṇi, plunging into the Kāverī without concern that the fragrance of their long hair might be disturbed by the water. Commentators say that *maṭantai*, “young women,” may even signify divine women from Paramapada.
+</details>
 </details>
 
 ### ०५८ मरङ्गिडनडन्दडर् त्तु
@@ -9033,6 +11849,45 @@ in eliminating the pride of the mad elephant by controlling it, hitting on its b
 
 Azhwar in this and the next verse, experiences the valour and beauty of Lord Krishna in Sri Aaraa-amudan of Thirukkudanthai. In this verse he says that the Lord out of love for His devotees, has taken His abode in Thirukkudanthai.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**मरम् कॆड कडन्दु** = यमऩार्जुन स्रुक्षङ्गळ् मुडियुम्बडि कडैगऱ्‌ऱु।  
+**मत्त याऩै अडर्न्दु** = (कुवलयाबीडमॆऩ्ऩुम्) कॊऴुत्त याऩैयै मद मॊऴित्तु  
+**मत्तगत्तु** = (अव्वाऩैयिऩ्) तलैमेल्  
+**उरम्गॆड पुडैत्तु** = (अदऩ्) वलिमाऩ प्रहारङ्गळ् कॊडुत्तु  
+**ओर्गॊम्बु ऒसित्त उत्तमर्** = (अदऩ्) तन्दत्तै मुऱित्तॆऱिन्द परमबुरुषऩे!  
+**तुरङ्गम्** = कुदिरै वडिवङ्गॊण्डु वन्द केसियॆऩ्ऩुमसुरऩुडैय  
+**वाय्बिळन्दु** = वायैप्पिळन्दु (अवऩैयॊऴित्त पॆरुमाऩे)  
+**मण् अळन्द पाद!** = उलगङ्गळै यळन्दु कॊण्ड तिरुवडिगळैयुडैयोऩे! (नी।)  
+**वेदियर् वसम् कॊळ** = वैदियर्गळ् तङ्गळ् तङ्गळुडैय विरुप्पङ्गळैप् पॆऱ्‌ऱुक्कॊळ्ळुमाऱु  
+**कुडन्दैयुळ्** = तिरुक्कुडन्दैयिले  
+**किडन्द** = तिरुक्कण् वळर्न्दरुळा निऩ्ऱ  
+**माल् अल्लैये** = सर्वेच्वरऩुम् नीयऩ्ऱो
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+विळक्कवुरै
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+O Supreme Person who crawled so that the twin maruta trees were destroyed, fought the rut-maddened elephant and struck its forehead until its strength failed, then broke off its peerless tusk and rejoiced! O Lord whose feet measured the earth after You split the mouth of the horse-demon! Are You not also that Māl who reclines at Tirukkuḍandai so that knowers of the Veda may obtain the boons they seek?
+
+**Commentary:**
+
+The Āḻvār now wishes to experience Śārṅgapāṇi more intensely as Kṛṣṇa than as Rāma.
+
+**Word-by-word gloss.** “The trees,” the twin maruta trees; “crawling so that they perished,” breaking them while moving as a child. “Fighting,” “the rut-maddened elephant,” Kuvalayāpīḍa; “upon its frontal globes,” “striking” until “its strength was destroyed”; “breaking one incomparable tusk,” and “rejoicing.” “O Uttama,” O Supreme Person! “Splitting the horse’s mouth,” Keśin’s; “O One whose foot measured the earth” in the Vāmana incarnation. “Those who know/study the Veda,” “so that they obtain desired boons”; “reclining in Kuḍandai”; “are You not also that Māl,” the Lord of overflowing love for devotees?
+
+The pāsuram gathers Kṛṣṇa’s childhood feats, His destruction of Keśin, and the ancient Trivikrama stride and sees them all in the same Lord who now lies accessible at Tirukkuḍandai. The title “Uttama” is especially apt: even while acting like a crawling child or a cowherd youth in combat with animals, He remains the Supreme Person. His lying in Kuḍandai is for the benefit of Vedic persons who approach Him and obtain the boons appropriate to them.
+</details>
 </details>
 
 ### ०५९ शालिवेलि तण्
@@ -9124,6 +11979,48 @@ O' Krishna! Thou for ever reside in cool Thirukkudanthai, with beautiful and nic
 
 In this verse, Azhwar actually experiences Lord Krishna (Who took avataara in Dwaapara age to eliminate the adversaries of His devotees), as reposing in beautiful Thirukkudanthai in order to fulfill the wishes of the devotees of kali age.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**सालिवेलि** = सॆन्नॆऱ्‌ पयिर्गळै वेलियागवुडैय  
+**तण् वयल् तडम् किडङ्गु** = कुळिर्न्द कऴऩिगळॆऩ्ऩ पॆरिय अगऴिगळॆऩ्ऩ  
+**तण्** = कुळिर्न्ददाऩ  
+**कुडन्दै** = तिरुक्कुडन्दैयिले  
+**मेय** = ऎऴुन्दरुळियिरानिऩ्ऱ  
+**कोवला** = क्रुष्णऩे!  
+**कालनेमि** = कालनेमियॆऩ्ऩ  
+**वक्करऩ्** = तन्दवक्रऩॆऩ्ऩ  
+**पूबॊऴिल् कोलम् नीडु माडम्** = पुष्पित्त सोलैगळॆऩ्ऩ अऴगाग ओङ्गिऩ माडङ्गळॆऩ्ऩ इवऱ्‌ऱैयुडैत्ताय्  
+**करऩ् मुरऩ्** = कॊडियवऩाऩ मुरऩॆऩ्ऩ इवर्गळुडैय  
+**सिरम् अवै** = तलैगळाऩवै  
+**कालऩोडु कूड** = यमलोगम् पोय्च् चेरुम्बडियाग  
+**विल्गुऩित्त** = विल्लै वळैत्त  
+**विल् कै** = अऴगिय तिरुक्कैयैयुडैय  
+**वीरऩे** = तऩि वीरऩे! (ऎऩ्ऱु एत्तुगिऱार्)
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+कालनेमि यॆऩ्बवऩ् इरावणऩुडैय मादुलऩ्; इवऩ्, तारगासुर युत्तत्तिल् ऎम्बॆरुमाऩाऱ्‌ कॊल्लप्पट्टवऩ्, वक्करऩ् - तन्दवक्रऩ्; तत्तुवक्त्रऩ् ऎऩ्ऱु सॊल्वदुमुण्डु। कण्णबिराऩ् रुक्मिणिप्पिराट्टियै स्वीगरित्तरुळिऩबोदु ऎदिर्त्तु वन्दु पोर् सॆय्द अरसर्गळिल् इवऩॊरुवऩ्, मुरण् = नरगासुरऩुडैय मन्दिरि। करऩ् ऎऩ्ऱु ऒरु राक्षणुण्डागिलुम् अवऩ् इङ्गे विवक्षिदऩल्लऩ्; अवऩ् रामावदारत्तिल् कॊल्लप्पट्टवऩ्; इप्पाट्टिल् क्रुष्णावदार सरिदङ्गळ् अनुसन्दिक्कप्पडुवदाल् करऩ् ऎऩ्बदु मुरऩुक्कु अडैमॊऴियायिऱ्‌ऱु। कर: ऎऩ्ऱ वडसॊल् क्रूरऩॆऩ्ऱ पॊरुळैयुमुडैयदु। “सिरमवै कालऩोडुगूड” ऎऩ्ऱविडत्तु “अऱुत्तु” ऎऩ्ऱॊरु विऩैयॆच्चत्तै वरुवित्तुक्कॊण्डु उरैत्तलुमॊऩ्ऱु।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+O cowherd Lord who lovingly dwells in cool Tirukkuḍandai, long and beautiful with fields hedged by ripened rice, cool paddies, broad tanks, betel gardens, flower-groves, and splendid lofty mansions! O heroic master of the bow whose hand bent it so that the heads of Kālanemi, Dantavakra, and Mura went to join the Lord of Death!
+
+**Commentary:**
+
+**Word-by-word gloss.** “Long-extended,” “rice” — rich *sāḷi/sambā* crops; “cool fields,” “broad ponds,” “betel plots,” “flowering groves,” and “beautiful mansions” — all these characterize “cool Kuḍandai.” “O cowherd who lovingly dwells there!” “Kālanemi,” the asura associated with the Tārakāsura battle; “Vakkaran,” understood as Dantavakra; and “Mura,” the asura connected with Narakāsura. “Their heads,” “so that they joined Kāla,” the realm of Yama; “bending the bow.” “O heroic wielder whose hand bears the bow!” — O unsurpassed master of archery.
+
+The Āḻvār usually states the Lord’s deeds in the earlier lines and the glory of the divine place in the later ones. Here he reverses the order, perhaps because he wished first to spread out the praise of Kuḍandai as fully as needed and then, with the space remaining, gather as many defeated enemies as possible into the concluding line.
+
+The adjective “long/extended” may grammatically qualify all the features: long rice-fields, extensive cool paddies, broad ponds, lengthy betel gardens, flower-groves, and tall houses. The transcript’s *vakkaran* is understood as a form of *vakran/vaktran* and is traditionally identified here with Dantavakra.
+</details>
 </details>
 
 ### ०६० शॆऴुङ्गॊऴुम् पॆरुम्
@@ -9210,6 +12107,57 @@ Art not Thou the loving Lord, Who stands in Thiruvenkatam, where the large tall 
 the Sun and Who reposes in Thirukkudanthai with plush gardens full of flowers and hovering bees and fresh water pools?
 
 In this verse, Azhwar says that the Lord out of His great love for His devotees, takes His abode in various holy shrines on this earth so that they can experience Him right here on this earth. Thus He stands in Thiruvenkatam and reclines in Thirukkudanthai so that His devotees can enjoy His beauty in whichever pose they like.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**सॆऴुम् कॊऴुम् पॆरुम्बणि** = इडैविडादे तारैगळाय् विऴुगिऱ कऩत्त मूडुबऩियाऩदु।  
+**पॊऴिन्दिड** = पॊऴिन्दवळविले  
+**उयर्न्द वेय् विऴुन्दु** = मुऩ्बु ओङ्गियिरुन्द मूङ्गिऱ्‌पणैगळ् (अप्पणियिऩ् कऩत्ताले) तरैयिले साय्न्दु  
+**उलर्न्दु ऎऴुन्दु** = (पिऱगु सूर्यगिरणङ्गळाले अप्पऩि) उलर्न्द पिऩ्बु  
+**ऎऴुन्दु** = (अम्मूङ्गिऱ्‌पणैगळ्) उयरक् किळम्बि  
+**विण् पुडैक्कुम्** = विण्णुलगत्तै मुट्टुम्बडियाऩ उन्नदियै युडैय  
+**वेङ्गडत्तुळ्** = तिरुवेङ्गडमलैयिले  
+**निऩ्ऱु** = निऩ्ऱरुळि  
+**तेऩ्** = वण्डुगळाऩवै  
+**ऎऴुन्दु इरुन्दु पॊरुन्दु** = मेले किळम्बुवदुम् कीऴे पडिन्दिरुप्पदुमाऩ निलैमैगळो पॊरुन्दियिरुक्कप् पॆऱ्‌ऱ  
+**पू पॊऴिल्** = पुष्पङ्गळ् निऱैन्द सोलैगळ्  
+**तऴै कॊऴुम्** = तऴैत्तोङ्गा निऱ्‌कप्पॆऱ्‌ऱदाय्  
+**सॆऴुम्गडल्** = सॆऴुमै तङ्गिय तडागङ्गळैयुडैत्ताऩ्  
+**कुडन्दैयुळ्** = तिरुक्कुडन्दैयिले  
+**किडन्द** = तिरुक्कण्वळर्न्दरुळा निऩ्ऱ  
+**माल् अल्लैये** = पॆरुमाळ् नीयिऱे।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+“निलैयार निऩ्ऱाऩ् तऩ् नीळ्गऴले यडैनॆञ्जे” ऎऩ्ऱु निलैयऴगिले ईडुबडुवार्क्कुम् “किडन्ददोर् किडक्कैगण्डु मॆङ्ङऩम् मऱन्दु वाऴ्गेऩ्?” ऎऩ्ऱु सयनत् तिरुगोलत्तिले ईडुबडुवार्क्कुम् पोक्यमागत् तिरुवेङ्गडमलैयिल् निऩ्ऱरुळियुम् तिरुक्कुडन्दैयिल् साय्दरुळियुम् पोरुगिऱदु। अडियार् पक्कलुळ्ळ व्यामोहत्तिऩ् कारियमऩ्ऱो वॆऩ्गिऱार्। उलर्न्दु= पणि उरै; ऎच्चत्तिरिबु।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+Are You not also the loving Māl who, after standing at Veṅkaṭam where the tall, luxuriant, thick bamboos are cast down by the heavy, dense mist and then, when dried by the sun, rise again to strike the sky, reclines in fertile Tirukkuḍandai of great tanks and flower-groves with luxuriant leaves, where bees emerge from closing flowers and settle in those that open, dwelling there every day?
+
+**Commentary:**
+
+The Āḻvār now gathers standing, moving, and reclining forms together and praises the Māl who lies at Kuḍandai.
+
+**Word-by-word gloss.** “Luxuriant and stout,” “exceedingly tall,” “bamboos”; “the dense, luxuriant great mist” pouring down repeatedly; because of it the bamboos “fall” to the ground in the night; then “dry,” as the sun’s rays rise and the mist clears; “rise” again to their former height and “strike the sky.” “Within Veṅkaṭam,” “standing” in the standing posture. “Honey/bees”: “emerging” from flowers that close, “remaining” in flowers as they open, and “joining” them day after day; “flowering groves” with “thick luxuriant foliage”; “great tanks”; “within fertile Kuḍandai,” “reclining.” “Are You not also that Māl,” the Lord infatuated with His devotees?
+
+The cowherd Lord who stands on Tiruvēṅkaṭa hill in order to bless gods and humans is the very One who lies in Tirukkuḍandai.
+
+Through the fertility of Tiruvēṅkaṭam’s earth and the divine glance of Lakṣmī’s Lord, the bamboos grow upward to the sky as though calling the immortals to come. When thick fog presses them down upon the mountain, they seem to say, “You too perform full prostration!” At dawn, when the sun dries them, they rise again.
+
+Upon that mountain, where bamboos as high as mountains repeatedly fall and stand, the Lord remains standing in accordance with the scriptural image, “He stands in heaven, firm like a tree, the One.” Because there are beings who have not yet bowed, He seems to remain standing until all have been made to bow; and meanwhile, as though bowing in gracious condescension to all, Lakṣmī’s Lord shines there in the standing posture. This is the sense of the first half.
+
+In the latter half, the word “honey” also suggests the Nityasūris who come and sport in the groves. Because the text inserts the description of the mist between “luxuriant/thick” and the tall bamboos, earlier teachers naturally attached those adjectives first to the mist itself: *ceḻumai* indicates its long duration, *koḻumai* its dense, heavy fall. A fog strong enough to bend tall bamboo implicitly establishes the luxuriance and thickness of the bamboo even without separately adjectivizing it.
+
+If “rising and remaining” is connected with “reclining,” the phrase recalls in another way the familiar paradox “rising from the manner in which He lay,” which appears later in the work. *Taḻai* here is a noun, leaf or foliage; if it were a verb meaning “to flourish,” the consonantal form in the compound would differ. *Taṭam* means pond or tank.
 </details>
 </details>
 
@@ -9371,6 +12319,62 @@ Lord Sri Aaraamudan did not respond to Azhwar since the Lord wanted to enjoy som
 
 ("Kaeshava with beautiful long hair, who removes all sorrows, was He not worshipped by you?" asked Yama of a jeeva caught in the Naraka.)
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**विलङ्गु** = नीर् पॆरुगवॊण्णादबडि तडैयायिरुक्किऱ  
+**माल् वरै** = पॆरुप्पॆरुत्त मलैगळैयुम्  
+**करम्** = पालैनिलम् मुदलिय अरुवऴिगळैयुम्  
+**कडन्द** = (वेगत्तिले) कडन्दुगॊण्डु वरुगिऩ्ऱ  
+**काल् परन्द** = विस्तारमाऩ वाय्क्काल्गळैयुडैय  
+**काविरि** = तिरुक्कावेरि नदियिऩुडैय  
+**कूरै** = कूरैमीदु  
+**कुडन्दैयुम्** = तिरुक्कुडन्दैयिले  
+**किडन्द आऱु** = तिरुक्कण् वळर्न्दरुळुगिऱबडियाऩदु  
+**नडन्द काल्गळ् नॊन्दवो** = उलगळन्द तिरुवडिगळ् नॊन्ददऩालो? (उलगळन्द वीडाय् तीरवो?)  
+**ञालम्** = पूमिप्पिराट्टियाऩवळ्  
+**नडुङ्ग** = (पादाळत्तिले उरुमाय्न्दु नम्मै यॆडुक्क वल्लार् आरुमिल्लैये’ ऎऩ्ऱु) नडुङ्गिक् किडन्द कालत्तु)  
+**एऩम् आय्** = महावराहमूर्त्तियागि  
+**इडन्द** = अप्पूमियै अण्डबित्तियिल् निऩ्ऱुम् विडुवित्तु उत्तरिप्पित्त  
+**मॆय्** = तिरुमेऩि  
+**कुलुङ्गवो?** = च्रमप्पट्टदऩालो? (एऩमाय् उलगिडन्द विडाय्दीरवो?)  
+**कोऩे** = कोवऩे!  
+**ऎऴुन्दिरुन्दु पो** = (ऎन्दविडाय् तीरक् किडक्किऱायॆऩ्बदै) ऎऴुन्दिरुन्दु अरुळीच्चॆय्ग;  
+**वाऴि** = इक्किडैयऴगु ऎऩ्ऱुम् वाऴ्ग।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+इप्पडि आरवामुदाऴ्वार् तिरुवडिगळिले अनुबविक्क इऴिन्द इव्वाऴ्वारै नोक्कि अप्पॆरुमाऩ् वाय्दिऱन्दु ऒरु वार्त्तै यरुळिच् चॆय्यामलुम् कैगोवि अणैत्तरुळामलुम् एगागारमागक् कण्वळर्न्दरुळक् काण्मैयाले ‘इदु अर्च्चावदारसमादि’ ऎऩ्ऱु इवर् तिरुवुळ्ळम् पऱ्‌ऱामल्, एदो अळवऱ्‌ऱ च्रमत्तिऩाल् इप्पडि तिरुक्कण् वळर्न्दरुळ्गिऱारॆऩ्ऱु अदिसङ्गै पण्णि, “वडिविऩैयिल्ला मलर्मगऩ् मऱ्‌ऱै निलमगळ् पिडिक्कुम् मॆल्लडि” ऎऩ्गिऱबडिये परमसुगुमारमाऩ तिरुवडिगळैक् कॊण्डु उलगङ्गळै अळन्ददऩालुण्डाऩ आयासत्तालो? अऩ्ऱि, पूमियैप् पायागच् चुरुट्टि ऎडुत्तुप् पोऩ हिरण्याक्षऩै महा वराहमूर्त्तियाय्क् सॊऩ्ऱु अप्पूमियैक् कॊणर्न्दु पऴैयबडि विरित्तदऩालुण्डाऩ आयासत्तालो इङ्ङऩे तेवरीर् आडादु असङ्गादु तिरुक्कण्वळर्त्तरुळ्गिऱदु?; इदै ऎऩक्कुत् तॆरियवरुळिच् चॆय्यवेणुम् ऎऩ्गिऱार्। उलगळन्द च्रममागिल् तिरुवडिगळैप् पिडिक्कवुम् उलगिडन्द च्रममागिल् तिरुमेऩियैप् पिडिक्कवुम् पार्क्किऱार् पोलुम्। (विलङ्गुमाल् इत्यादि।) पल मलैगळैयुम् पल पालै निलङ्गळैयुम् कडन्दुगॊण्डु,पॆरुमाळुक्कु सीदोबसारम् पण्णवेणुमॆऩ्ऩुम् अबिनिवेसत्ताले कावेरि ओडि वरुगिऩ्ऱाऩॆऩ्ग। ऎऴुन्दिरुन्दु पोसु = कण् वळर्न्दवगैयिऩ् कारणत्तै सयऩित्तुक् कॊण्डे अरुळिच् चॆय्यलागादु; ऎऩ्ऩुडैय अच्चम् तीरुम्बडि ऎऴुन्दिरुन्दु अरुळिच्चॆय्यवेणुम् ऎऩ्गिऱार्। ऎऴुन्दिरुक्कुम् पोदु उण्डागक्कूडिय सेष्टिदङ्गळैक् काणवुम् अरुळिच्चॆय्युम्बोदै स्वरत्तैक्केट्कवुम् विरुम्बुगिऱबडि। वाऴि - *स मया पोदिद: श्रीमाऩ् सुगसुप्त: परन्दब:*- ऎऩ्ऱु- सित्रगूडत्तिले तिरुक्कण्वळर्न्दरुळिऩ इरामबिराऩैप् पिराट्टि तट्टियुणर्त्तियॆऴुप्पिऩदऱ्‌कागप् पिऩ्बु अनुदाबप् पट्टाऱ्‌पोल्, आच्चरियमाऩ इन्द सयनत्नदिरुक्कोलत्तैक् कुलैत्तु अडुत्तनक्षणत्तिले नामुम् अनुदाबप्पडुम्बडि नेर्न्दुविडुमो वॆऩ्ऱञ्जिऩ आऴ्वार् वाऴियॆऩ्ऱु अन्द सयऩत्तिरुक्कोलत्तुक्के उगन्दु मङ्गळासासगम् सॆय्दरुळ्गिऱार्। ऒरु तीङ्गु इल्लामे कण्वळर्न्दरुळुगिऱ इव्वऴगु नित्यमाय्च् चॆल्लवेणुमॆऩ्गिऱार्। तिरुमऴिसैप्पिराऩ् आरावमुदाऴ्वारै नोक्कि “किडन्दवाऱॆऴुन्दिरुन्दु पेसु” ऎऩ्ऱु पिरार्त्तिक्क, पॆरुमाळुम् पक्तबारदीगऩागैयाले अप्पडिये ऎऴुन्दिरुक्कप्पुग अदु कण्ड आऴ्वार् अर्च्चावदारसमादि कुलैय वॊण्णादॆऩ्ऱु तिरुवुळ्ळम् पऱ्‌ऱि वाऴिवाऴि ऎऩ्ऱु मङ्गळासासन मुगत्ताल् अप्पडिये किडन्दरुळुम्बडियै विरुम्ब, आरावमुदाऴ्वारुम् अव्वण्णमे तऩ्ऩुडैय ऎऴुच्चि मुयऱ्‌सियै निऱुत्तिक् कॊण्डारॆऩ्ऱुम्, इप्पोदैय अर्सावदार निलैमैयिल् इव्वंसम् विळङ्गुमाऱु उत्तानसायियाग सेवै सादिप्पदुम् इदुबऱ्‌ऱियेयॆऩ्ऱुम् पॆरियोर् ऐदिह्यङ्गूऱक् केट्टदुण्डु।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+O Keśa, O Lord of beautiful hair! In Tirukkuḍandai on the bank of the Kāverī—which crosses obstructing great mountains and forests and deserts and spreads into many broad channels—why do You lie in this manner? Did the feet that walked so far in incarnations such as Rāma become sore? Or did Your body grow weary when, as the Boar, You raised up the trembling earth? Rise and sit up and tell me! Yet—may You flourish just as You lie!
+
+**Commentary:**
+
+The Āḻvār beautifully suggests that one can infer from the very way Ārāvamudan lies at Kuḍandai that He is the same Lord who performed the immense labors of the other incarnations.
+
+**Word-by-word gloss.** “O Keśa!” — O One distinguished by beautiful hair. “Crossing” the “great mountains” that stand as obstacles, and “forests/deserts”; “with channels spread wide,” the Kāverī possessing many broad distributaries; “on the bank,” “within Kuḍandai.” “The manner in which You lie”: was it because “the feet that walked” great distances in the Rāma and other incarnations “became sore”? Or, when “the world trembled” because Hiraṇyākṣa had carried it away, You “became the Boar” and “raised it”—did “Your body tremble/become exhausted” from that effort? “Rise and sit, and speak,” so that I may know. Yet, “may You live!” — remain flourishing in the very reclining posture.
+
+Some include the Trivikrama measurement under “the feet that walked.” In general every incarnation in which true walking occurred may be intended. The second possibility is greater still: not merely the feet but the whole body may have become weary. Walking over a stony and thorny earth is strenuous; lifting the entire earth is far more so.
+
+“Rise, sit, and speak.” If You answer while continuing to lie down, I will fear that Your pain is severe. If You rise and sit while speaking, I can take comfort that the fatigue is less. Such is the Āḻvār’s tender concern.
+
+Tradition says that Ārāvamudan originally reclined fully, like Raṅganātha. Hearing the Āḻvār’s command “rise and sit and speak,” He began to rise, breaking the immobility proper to the arcā image in order to bless His devotee. The Āḻvār, seeing the beauty of that very act, immediately interrupted with the benediction “may You flourish!” and thus made Him stop midway. Hence He gives darśana in the distinctive *utthāna-śayana*, the reclining posture as though in the act of rising. This also answers the question, “The Āḻvār asked Him to rise—why did He not?” He did begin to rise; the Āḻvār’s own *maṅgalāśāsana* stopped Him.
+
+Another version says: He was already reclining in this semi-risen posture. On hearing “rise and sit,” He intended to rise fully; the Āḻvār then said “may You flourish [as You are]” to prevent it. Yet another construction joins “rise and sit” with “the way You lie”: “Why do You lie as though partly risen?” The Āḻvār interprets the pose as an eagerness to rise obstructed by fatigue and blesses Him so that the fatigue may vanish.
+
+Elsewhere the Lord commonly breaks the stillness of arcā, speaks with the Āḻvār, approaches, and interacts. Ārāvamudan alone seemed to remain silently reclining, and this may be why the Āḻvār questions Him so. Compare the earlier “Tell me so that I may understand how You lay there” in pāsuram 20.
+
+*Nontha* is a past plural finite form from the verb “to suffer/be sore,” without the usual personal ending. *Kuluṅga* is a verbal participle. *Curam* can mean forest or desert. “Keśa” may be used as a shortened form corresponding to *Keśava*, with a suffix taught in grammar. A theological derivation is also possible: O inner ruler of Rudra, who is himself the inner-ruler-dependent of Brahmā designated by the syllable *ka*.
+</details>
 </details>
 
 ### ०६२ करण्डमाडुपॊय् हैयुळ्
@@ -9496,6 +12500,49 @@ www.azhwar.org When Azhwar asks the Lord to state the reason behind His repose i
 (Nrsimhatapinee -nrsimhamantram)
 
 "I bow to Nrsimha Who is intense, valourous, all pervasive, effulgent, with faces everywhere, terrifying, beautiful and end to the deity of death"
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**करण्डम् आडु पॊय्गैयुळ्** = नीर्क्काक्कैगळ् उलावुगिऩ्ऱ पॊय्गैयिले  
+**करु पऩै पॆरु पऴम्** = करिय पॆरिय पऩम्बऴङ्गळाऩवै  
+**पुरण्डु वीऴ** = विऴुन्दुबुरळ (अवऱ्‌ऱैक् कण्डु नीर्क्काक्कैगळाग प्रमित्तु अञ्जिऩ)  
+**वाळै** = मीऩ्गळ्  
+**पाय्** = तुळ्ळियोडि यॊऩिक्किऩ्ऱ  
+**कुऱुङ्गुडि** = तिरुक्कुऱुक्कुडियिले ऎऴुन्दरुळियिरुक्किऱ  
+**नॆडुन्दगाय्** = महादुबावऩे!  
+**तिरण्ड तोळ्** = तिरण्डदोळ्गळैयुडैयवऩाऩ  
+**इरणियऩ्** = हिरण्यऩुडैय  
+**सिऩम्गॊळ् आगम् ऒऩ्ऱै** = मात्सर्यम् विळङ्गुगिऱ कडुमैयिऩ् अत्विदीयमाऩ सरीरत्तै  
+**इरण्डु कूऱु सॆय्दु** = इरुबिळवागप् पिळन्दु  
+**उगन्द** = मगिऴ्न्द  
+**सिङ्गम् ऎऩ्बदु** = नरसिम्ह मूर्त्तियॆऩ्ऱु सॊल्वदु  
+**उऩ्ऩैये** = उऩ्ऩैयो? (सुगुमारऩाऩवुऩ्ऩै मुरट्टुच् चिङ्गमॆऩ्ऩत्तगुमो?।)
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+नीर्क्काक्कैगळ् सञ्जरिक्कुम् पॊय्गैयिले पॆरिय करिय पऩम्बऴङ्गळ् विऴुन्दु पुरळ, अवऱ्‌ऱै नीर्क्काक्कैयाग प्रमित्त वाळैगळाऩवै अञ्जिप् पायुम्बडियै अरुळिच्चॆय्गिऱार् ऒऩ्ऱरैयडिगळिल्। मॆय्याऩ नीर्क्काक्कैयैक् कण्डु पयप्पडामल् पोलियाऩदॊऩ्ऱैक् कण्डु पयप्पट्टदाग अरुळिच्चॆय्दविदु- तिरुक्कुऱुङ्गुडियिलुळ्ळार् नम्बिबक्कळिल् प्रेमत्तिऩ् मिगुदियाल् अस्ताने पयसङ्गै पण्णुम्बडिक्कु सूसगम् ऎऩ्ग। नॆडुन्दगाय्- ‘नॆडुन्दगै’ ऎऩ्बदऩ् विळि; पॆरुन्दऩ्मै पॊरुन्दिऩवऩे! ऎऩ्ऱबडि। इप्पोदुम् तिरुक्कुऱुङ्गुडिनम्बि सन्निदियिलुळ्ळ पुष्करिणिक्कुक् करण्डमाडु पॊय्गै ऎऩ्ऱु तिरुनामम् वऴङ्गि वरुदलुम्, आऴ्वार् “करुम्बऩैप् पॆरुम्बऴम्” ऎऩ्ऱु पणित्तदु पऴुदागामैक्काग अप्पुष्करिणियिऩ् करैयिल् ऒरु तिरुप्पऩैमरम् नम्बियिऩ् कडाक्षमेदारगमाग नाळैक्कुम् वळर्न्दु वरुदलुम् अऱियत्तक्कऩ। सिऩम् ऎऩ्ऱु विम्मुदलुक्कुम् वासगमागैयाले, सिऩङ्गॊळ् आगम्- विम्म वळर्न्द सरीरम् ऎऩ्ऱ ऎऩ्ऱलुमाम्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+O Lord of great excellence at Tirukkuṟuṅkuṭi, where dark, great palmyra fruits fall and roll into ponds in which water-crows play, making the vāḷai fish leap away thinking them birds! They say that the Lion who delighted after splitting into two the single wrath-filled body of Hiraṇya, whose shoulders were massive with strength and training, is none other than You.
+
+**Commentary:**
+
+After enjoying Ārāvamudan, the Āḻvār becomes absorbed in another arcā manifestation, the Lion-Lord at Tirukkuṟuṅkuṭi.
+
+**Word-by-word gloss.** “Water-crows,” “in the pond where they play and dive.” “The dark, great palmyra fruit,” “rolling and falling” into the pond; the “vāḷai fish leaps” elsewhere, mistaking it for a water-crow. “O One of great stature/excellence at Kuṟuṅkuṭi!” “With massive shoulders” — Hiraṇya’s shoulders thickened by strength and training. “His wrath-filled body,” “that one incomparable body also,” “making two portions,” splitting it in two. “The Lion who delighted,” rejoicing because the danger to Prahlāda and the devotees had ended—“they say that is You alone.”
+
+“Great excellence” (*neḍuntakai*) can indicate greatness, beauty, or graciousness; compare *peruntakāy* in Tiruvāymoḻi 3.8.10. When one sees the way You now stand manifest here, it becomes evident that You Yourself were the One who tore Hiraṇya apart. The marvel is that Hiraṇya, though strong-shouldered, failed to fear even when he actually saw before him the One capable of splitting him into two and was therefore destroyed.
+
+The pond scene follows the proverb “to the frightened man, everything dark is a ghost”: the vāḷai fish, seeing a fallen palmyra fruit roll in the water, mistakes even that for a predatory water-crow and darts away.
 </details>
 </details>
 
@@ -9638,6 +12685,58 @@ In
 Thiruppaadakam and Thiru Oorakam, which are full of large
 
 houses
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**नऩ्ऱु इरुन्दु** = (योगप्पयिऱ्‌सिक्कु उरिय आसऩत्तिले मुऱैप्पडि निलैत्तिरुन्दु  
+**योगम् नीदि** = योगमागियु उबायत्तै  
+**नण्णुवार्गळ्** = सादिक्किऩ्ऱ योगिगळुडैय  
+**सिन्दैयुळ्** = ह्रुदयत्तिऩुळ्ळे  
+**सॆऩ्ऱु इरुन्दु** = प्रवेसित्तिरुन्दु  
+**ऊरगत्तुम्** = तिरुवूरगत्तिलुम्  
+**वॆह्ह³ऩै** = तिरुवॆह्हा³विलुम्  
+**ती विऩैगळ् तीर्त्त** = (अवर्गळुडैय) ती विऩैगळैत् तॊलैत्तरुळिऩ  
+**तेव तेवऩे!** = तेवादि तेवऩे!  
+**कुऩ्ऱु इरुन्द नीडु माडम्** = मलैगळैक् कॊणर्न्दु सेर्त्तु वैत्ताऱ्‌पोऩ्ऱिरा निऩ्ऱ ओङ्गिऩ माडङ्गळैयुडैय  
+**पाडगत्तुम्** = तिरुप्पाडगत्तिलुम्  
+**इरुन्दु निऩ्ऱु किडन्ददु** = (क्रमेण) वीऱ्‌ऱिरुक्क तिरुक्कोलमागवुम् निऩ्ऱ तिरुक्कोलमागवुम् सयऩत्तिरुक्कोलमागवुम् ऎऴुन्दरुळियिरुप्पदु  
+**ऎऩ्ऩ नीर्मै** = ऎऩ्ऩ सौहार्त्तमो!
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+तेवरीर् सौगुमार्यत्तैक् कणिसियामल् पक्तसिगामणियागिय प्रह्लादऩ् तिऱत्तिलुळ्ळ वात्सल्यमे कारणमाग मुरट्टवदारमॆडुत्तु इरणियऩै अऴियच् चॆय्ददु पॊरुन्दलाम्; सर्वप्कारत्तालुम् विमुगराऩ संसारिगळुडैय अबिमुक्यत्तै ऎदिर्बार्त्तु उम्मुडैय मेऩ्मैयैप् पारादे कोयिल्गळिले निऱ्‌पदु इरुप्पदु किडप्पदागिऱ विदु अन्दो! ऎऩ्ऩ नीर्मै! ऎऩ्ऱु ईडुबडुगिऱार्। ऊरगम् - आदिसेषऩॆऩ्ऩुम् पॊरुळैयुडैय उरगमॆऩ्ऱ वडसॆल् ऊरगमॆऩ्ऱु नीण्डु किडक्किऱदु; पॆरुमाळ्गोयिलिल् उलगळन्द पॆरुमाळ् सन्निदि ऊरगमॆऩ वऴङ्गुम्। अङ्गे तिरुवऩन्दाऴ्वाऩुडैय वरप्रसादित्वम् प्रसित्तम्। वॆह्ह³णै- वेगवणै’ ऎऩ्बदु वॆह्ह³णैयॆऩ्ऱु किडक्किऱदु। *वेगासेदु*  ऎऩ्ऱु वडसॊल् वऴक्कम्; श्रीयदोक्तगारि सन्निदि।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+O God of gods who enters and abides firmly in the minds of those who sit well established, approach the righteous discipline of yoga, and thereby destroys their evil karmas! What wondrous nature is Yours: in Kāñcī, among lofty mansions rising mountain upon mountain, You sit at Tiruppāḍagam, stand at Tiruvūrakam, and lie at Tiruveḵkā as the dam that checked the flood!
+
+**Commentary:**
+
+Having contemplated the southern divine places through Tirukkuṟuṅkuṭi, the Āḻvār turns to several sacred sites in Kāñcī.
+
+**Word-by-word gloss.** “Sitting well,” being properly established in excellent yogic posture and disciplines such as yama and niyama; “those who approach the righteous way of yoga.” “Entering their thought” as the object of contemplation and “abiding” steadily there; “destroying their evil deeds,” uprooting their harmful karmas. “O God of gods!” Then, in the city whose “lofty mansions stand like mountains,” “at Pāḍagam” and “at Ūragam,” “sitting and standing”; “at Veḵkā, lying as the dam.” “What a nature!” What a great gracious quality!
+
+The Āḻvār had separately enjoyed the Lord’s different postures in different holy places. Now he delights in seeing that within the one city of Kāñcī the Lord has taken several postures in several shrines, and gathers them into one pāsuram.
+
+You eternally enjoy Yourself with the Nityasūris in the heavenly world where there is no place at all for karma. Yet You show affection even toward those who still possess karmas, provided they have labored through many births, passed successively through karma-yoga and jñāna-yoga, and entered *parabhakti*. You enter their hearts, remain there, and, rather than withdrawing in disgust on seeing the defects that still cling to them, bless them and eradicate those evils. This graciousness is magnificent.
+
+But what can I say of Your further nature? To bless even foolish human beings who build mountain upon mountain of mansions and plunge into worldly prosperity, You have taken many arcā postures in places such as Pāḍagam and made Yourself an object of sight for everyone, cutting away both kinds of karma merely by being seen.
+
+“Pāḍagam” is Tiruppāḍagam, the shrine of Pāṇḍava-dūta Kṛṣṇa. A traditional story relates that when Kṛṣṇa came as the envoy of the Pāṇḍavas, Duryodhana prepared a subterranean chamber filled with killers and troops, covered it, placed a jeweled throne above it, and intended Kṛṣṇa to fall into the trap when He sat. Bhagavān assumed the cosmic form there and frustrated the scheme. When He stood as the universal form, the underground area around His feet looked merely like a *pāḍagam*, an anklet ornament, and the shrine acquired that name. Alternatively, *pāḍu + agam* yields “the place where greatness becomes manifest.”
+
+“Ūragam” is the shrine of Ulagāḷanda Perumāḷ, the Lord who measured the world. *Ūr* can mean world, which He made His *agam*, dwelling or interior domain, by measuring it in the Trivikrama incarnation. Since Ādiśeṣa is also famous there as a granter of boons, some derive the name from Sanskrit *uraga*, serpent, with phonetic development to Ūragam.
+
+“Veḵkā-dam.” This is the Yathoktakārī shrine at Tiruveḵkā. When Sarasvatī came rushing as the river Vegavatī to obstruct Brahmā’s sacrifice, the Lord reclined across her like a dam; hence in Sanskrit He is called Vegā-setu. Śrī Deśika praises Him: “Victorious is the vast Vegā-setu, the unique cause of the protection of the universe.” On this meaning, “lying as the Veḵkā dam” is literal. Others simply take Veḵkā as the name of the place where He reclines.
+
+The sequence in the text says “standing and sitting” for metrical alliteration, but in geographic/shrine order it is to be understood “sitting [at Pāḍagam], standing [at Ūragam].” The next pāsuram makes the order explicit.
 </details>
 </details>
 
@@ -9804,6 +12903,54 @@ Thus until right devotional knowledge develops, even if one exists, it is like b
 
 Unlike those who practise other means as described in the previous verse, since Azhwar has taken the Lord for both as the means and the goal urmuшb and urmus, the Lord takes residence in his heart in various ways.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**ऎन्दै** = ऎम्बॆरुमाऩ्  
+**ऊरगत्तु** = तिरुवूरगत्तिले  
+**निऩ्ऱदु** = निऩ्ऱरुळिऩदुम्  
+**पाडगत्तु** = तिरुप्पाडगत्तिले  
+**इरुन्ददु** = वीऱ्‌ऱिरुन्ददुम्  
+**वॆह्ह³ऩै** = तिरुवॆह्हा³विल्  
+**किडन्ददु** = तिरुक्कण्णै वळर्न्दरुळिऩदुम् (ऎप्पोदॆऩ्ऱाल्)  
+**ऎऩ् इलाद मुऩ् ऎलाम्** = नाऩ् पिऱवादिरुन्द मुऱ्‌कालत्तिलेयाय्त्तु  
+**अऩ्ऱु** = अप्पोदु  
+**नाऩ् पिऱन्दिलेऩ्** = नाऩ् ज्ञाऩजऩ्मम् पॆऱ्‌ऱेऩिल्लै  
+**पिऱन्दबिऩ्** = अदुबॆऱ्‌ऱ पिऩ्बु (अऱिवु पिऱन्दबिऩ्बु)  
+**मऱन्दिलेऩ्** = मऱक्कविल्लै  
+**निऩ्ऱदुम् इरुन्ददुम् किडन्ददुम् ऎऩ् नॆञ्जुळे** = आदलाल् अवऩ् ऊरगम् मुदलिय तिरुप्पदिगळिल् पण्णुम् सॆयल्गळैयॆल्लाम् ऎऩदु नॆञ्जिऩुळ्ळे सॆय्या निऩ्ऱाऩ् काणीर्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+उलगत्तिले ऒरुवऩुक्कु ऒरुवऩ् कडऩ् कॊडुत्तिरुन्दाल् अन्दक् कडऩैत् तिरुप्पि वाङ्गिक् कॊळ्वदऱ्‌कागक् कडऩाळि वीट्टिले वन्दु केट्कुम्बोदु मुदलिल् सिलनाळ् निऩ्ऱुगॊण्डे केट्टुविट्टुप् पोय्विडुवऩ्: अव्वळविल् कारियम् आगादे; मऱुबडियुम् वन्दु सिलनाळ् वरैयिल् तिण्णैमीदु उट्कार्न्दु कॊण्डु कडऩै निर्बन्दित्तुप् पोवऩ्; अव्वळविलुम् कैबुगाविडिल् ‘कडऩैत् तीर्त्तालॊऴियप्पोव तिल्लै’ ऎऩ्ऱु पडुक्कैबडुत्तु निर्प्पन्दिप्पऩ्; इप्पडियागवे ऎम्बॆरुमाऩुम् अस्मदादिगळ् सॆलुत्तवेण्डिय कैङ्गरियक् कडऩैप् पॆऱ्‌ऱुक् कॊळ्वदऱ्‌काग ओरिडत्तिल् निऩ्ऱु पार्क्किऱाऩ्। मऱ्‌ऱोरिडत्तिल् वीऱ्‌ऱिरुन्दु पार्क्किऱाऩ्; इऩ्ऩुमोरिडत्तिल् साय्न्दु पार्क्किऱाऩ्- तिरुवूरगत्तिले नीऱ्‌किऱाऩ्, तिरुप्पाडगत्तिले इरुक्किऱाऩ्; तिरुवॆह्हा³विले किडक्किऱाऩ्; इप्पडि निऱ्‌पदु इरुप्पदु किडैप्पदागिऱविवै ऎप्पोदॆऩ्ऩिल्; नाऩ् आबिमुक्यम् पण्णप्पॆऱाद कालत्तिलेयाय्त्तु। उबयविबूदिनादऩाऩ ताऩ् संसारियाऩ वॆऩक्कु रुसिबिऱवाद कालमॆल्लाम् रुसिबिऱक्कैक्काग निऩ्ऱाऩिरुन्दाऩ् किडन्दाऩ्; ऎऩक्कु रुसियैप् पिऱप्पिक्कै अळवुक्कु रुसिबिऱक्कैक्काग निऩ्ऱाऩिरुन्दाऩ् किडन्दाऩ्; ऎऩक्कु रुसियैप् पिऱप्पिक्कै अवऩुक्कु सात्यम् (पलऩ्): अदऱ्‌कु सादनम्- निऱ्‌ऱविरुत्तल् किडत्तल्गळ्, पलऩ् कैबुगुन्दवाऱे तिव्य तेसङ्गळिले निऱ्‌ऱलिरुत्तल् किडत्तल्गळैत् तविर्त्तु (“अरवत्तमणियिऩोडु मऴगिय पाऱ्‌कडलोडुम्। अरविन्दप्पावैयुन्दाऩु  मगम्बडि वन्दु पुगुन्दु” ऎऩ्ऩुमाप्पोले) अव्विरुप्पुगळैयॆल्लाम् ऎऩदु नॆञ्जिले सॆय्दरुळिऩाऩॆऩ्गिऱार्। इरण्डामडियिल्, नाऩिलाद ऎऩ्ऩ वेण्डुमिडत्तु ऎऩ्ऩिलाद ऎऩ्ऱदै वडमॊऴियिल् आर्षप्रयोगङ्गळैप् पोलवुम् सान्दसप्रयोगङ्गळैप्पोलवुम् कॊळ्ग: ‘अप्पऩैयॆऩ्ऱु मऱप्पऩ् ऎऩ्ऩागिये” ऎऩ्ऱ तिरुवाय्मॊऴिप् पिरयोगमुम् नोक्कत्तक्कदु।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+My Father stood at Ūragam; my Father sat at Pāḍagam; and long ago He lay at Veḵkā as the dam. In all the time before I existed in this true birth, I was not born. But after I was born, I never forgot. Now His standing, His sitting, and His lying are all within my own heart.
+
+**Commentary:**
+
+Having marveled that the Lord made Himself suitable even for those who are not yogins by taking these various local arcā forms, the Āḻvār shows their fruit through his own experience.
+
+**Word-by-word gloss.** “Before me,” throughout the former time when “my [true] being was not”; “my Father stood” in Tiruvūrakam; “my Father sat” in Tiruppāḍagam; “He lay” long ago “at Veḵkā as the dam,” at the time of Brahmā’s sacrifice. “At that time I had not been born” — I had not yet obtained the true birth consisting in knowledge that I am the Lord’s dependent. “After being born,” after that knowledge arose, “I have not forgotten” even for a single day or moment. Therefore now my Father’s “standing, sitting, and lying” are “within my heart alone.”
+
+“Veḵkā-dam” may also simply mean “at Tiruveḵkā.”
+
+The Lord’s intention from the beginning was that I should place Him in my heart. Because He is my Father, my Master, He considered it His duty to do what is beneficial for me and to protect His own property; therefore long ago He came and stood, sat, and lay in shrines such as Ūragam. When I did not know Him as He truly is, He could not yet stand permanently in my heart.
+
+Even if I had approached Him merely like some other deity, bowing only when a temporary fruit was wanted, He would still not remain in my heart; He would have to continue waiting in Ūragam and the other places. But now I have understood Him. Moreover I have not been “born” like one who resorts to Him for some other benefit: I know Him to be both the goal to be attained and the means of attainment, *prāpya* and *prāpaka*, and I do not forget this. Why then should He remain merely in those external shrines? He has become firmly established within my heart itself.
+
+“Before *en* was.” In context the elders take *en* to mean “I,” though the surface form ordinarily means “my” or “why.” One could attempt a different interpretation: “Why were those acts of standing, sitting, and lying, which otherwise would not have existed? For what purpose did they occur?” Or “Throughout the time when I did not exist [in this realized condition], why did He stand, sit, and lie in those places?” Answer: solely to bless me in advance, though unfortunate I was born into realization only later.
+
+The next pāsuram explicitly says “before I was,” supporting the interpretation “I” here. Because the jīva as a substance is eternal and never literally comes into existence, we preserve the word *en* and supply “my true nature”: what was absent was not the self but the manifested awareness of its essential servitude (*śeṣatva-jñāna*).
+</details>
 </details>
 
 ### ०६५ निऱ् पदुमोर्
@@ -9902,6 +13049,46 @@ www.azhwar.org
 अऱ्पुतऩ् अऩन्तचयऩऩ् आतिपूतऩ् मातवऩ् -
 
 The wondrous Lord Who has all the glorious attributes such as Jnana, Bala, Aiswarya and others and Who is the Lord of Sri.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**अऱ्‌पुदऩ्** = (ञाऩम् सक्ति मुदलियवऱ्‌ऱाल् आच्चरियबूदऩुम्  
+**अऩन्द सयऩऩ्** = अरवणैमेऱ्‌ पळ्ळि कॊळ्बवऩुम्  
+**आदिबूदऩ्** = जगत्कारणबूदऩुम्  
+**मादवऩ्** = च्रियाबदियुमाऩ पॆरुमाऩ्  
+**ओर् वॆऱ्‌पु अगददु निऱ्‌पदुम् वीण्** = विलक्षणमाऩ तिरुवेङ्गडमलैयिले निऩ्ऱरुळ्वदुम् परमागासमॆऩ्ऩुम् तिरुनाट्टिले  
+**इरुम्बुम्** = वीऱ्‌ऱिरुप्पदुम्  
+**नल् पॆरुदिरै कडलुळ् किडप्पदुम्** = नल्ल पॆरिय अलैगळैयुडैय तिरुप्पाऱ्‌कडलिले साय्न्दरुळ्वदुम्,  
+**नाऩ् इलाद मुळ् ऎलाम् :** = नाऩ् मुऱैयऱियादे अऩत्ताय्क् किडन्द कालत्तिलेयाम्; (इप्पॊऴुदोवॆऩ्ऱाल्)  
+**निऱ्‌पदुम् इरुप्पदुम् किडप्पदुम् ऎऩ् नॆञ्जऩे।** = आदलाल् अवऩ् ऊरगम् मुदलिय तिरुप्पदिगळिल् पण्णुम् सॆयल्गळैयॆल्लाम् ऎऩदु नॆञ्जिऩुळ्ळे सॆय्या निऩ्ऱाऩ् काणीर्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+तम्मुडैय तिरुवुळ्ळत्तिऩिऩ्ऱुम् ऎम्बॆरुमाऩ् पेरामल् इङ्गेये स्तावरप्रदिष्टैयायिरुक्किऱ इरुप्पिले मिगवुम् ईडुबट्टु, ऎम्बॆरुमाऩ् तिरुवेङ्गड मलैयिल् निऱ्‌पदुम् तिरुनाट्टिले इरुप्पदुम् तिरुप्पाऱ्‌कडलिले किडप्पदुमॆल्लाम् तऩ्ऩोडुण्डाऩ मुऱैयै अऱियादे नाऩ् असत्कल्बऩायिरुन्द कालत्तिलेयाम्: नाऩ् मुऱैयऱिन्दु परिमाऱिऩ पिऩ्बु अव्वॆम्बॆरुमाऩुडैय परिमाऱ्‌ऱमॆल्लाम् ऎऩदु नॆञ्जिऩुळ्ळे याय्त्तु ऎऩ्गिऱार्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+Before the time when I, in this realized sense, existed, He stood within the incomparable sacred hill, sat in the supreme heaven, and lay in the good, great, wave-filled Milk Ocean. But now that wondrous Mādhava—Ananta-śayana in the ocean and the Primal Being in heaven—His standing, sitting, and lying are all within my heart.
+
+**Commentary:**
+
+The Āḻvār now says that it is not merely that the Lord presently manifests within his heart in the same three postures found in the shrines just mentioned. Long before the Āḻvār acquired the “birth” of knowledge of servitude, the Lord had already established Himself there as the inner goal of that future realization. By giving opportunities to see Him externally, He stabilized the Āḻvār’s awareness so that it would never be forgotten, and thereby made His ancient standing, sitting, and lying forms manifest within the heart.
+
+**Word-by-word gloss.** “Within one incomparable hill,” Tirumalai, “standing.” “In heaven,” Paramapada, “sitting.” “Within the good and great wave-filled ocean,” the Milk Ocean, “lying.” All this belonged to “the whole former time when I was not” — before my realized birth. “The wondrous One,” at Tirumalai; “Ananta-śayana,” lying upon Ādiśeṣa in the Milk Ocean; “the Primal Being,” the original Vāsudeva in heaven; “Mādhava,” the Lord on whose chest the Lotus-Lady dwells. Now His “standing, sitting, and lying” are “within my heart alone.”
+
+A reading “the sitting in heaven” is also transmitted, explicitly preserving the conjunctive particle. When the Āḻvār first began turning toward arcā he said, “standing on the hill, abiding in heaven, lying in the long ocean.” After contemplating many divine places in standing, sitting, and reclining postures, he closes the movement by again recalling Tirumalai together with the heavenly and oceanic abodes. This deliberate framing is noteworthy.
+
+Tradition sees a special greatness in Tirumalai comparable in one respect even with Paramapada and the Milk Ocean. The Upaniṣadic expression “beyond the waters, in the midst of the world, on the back of heaven” is traditionally connected with these three loci. Nammāḻvār too joins them: “the ocean, the mountain, and the sky seek [Him] as we do” (Tiruvāymoḻi 2.3.4).
+
+The three titles in the third line correspond respectively to the three locations: “the wondrous One” to Tirumalai, “Ananta-śayana” to the Milk Ocean, and “Primal Being” to the heavenly Vāsudeva. The word *Ananta* especially conveys the great spread of Ādiśeṣa’s form, with many hoods and coils, on which the Lord reclines at ease. In “Primal Being,” *bhūta* is used in the Upaniṣadic sense seen in “of this great Being,” indicating the Supreme who possesses an extraordinary form. “Mādhava,” Lord of Śrī, is common to all three manifestations.
 </details>
 </details>
 
@@ -10097,6 +13284,52 @@ www.azhwar.org
 
 "Those who know the Vedas and those who have realized their inner selves consider Krishna alone as the ancient Dharma"
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**इऩ्ऱु सादल् निऩ्ऱु सादल्** = पिऱन्दाऩॆऩ्गिऱ क्षणत्तिले सॆत्तुप्पोवदो सिलगालमिरुन्दु सॆत्तुप् पोवदो  
+**अऩ्ऱि** = इव्विरण्डत्तॊऩ्ऱु तविर  
+**यारुम्** = मेऩ्मक्कळाऩ प्रह्मादिगळुम्  
+**वैयगत्तु** = इन्निलत्तिले  
+**ऒऩ्ऱि निऩ्ऱु** = सिरञ्जीवियायिरुन्दु  
+**वाऴ्दल् इऩ्मै कण्डुम्** = वाऴ मुडियादॆऩ्बदै प्रत्यक्षमागप् पार्त्तिरुन्दुम्  
+**नीसर्** = अऱिविल्लादवर्गळ्  
+**अऩ्ऱु पार् अळन्दबादबोदै उऩ्ऩिसॆऩ्ऱु** = मुऩ्बु पूमि मुऴुवदैयुम् अळन्दरुळिऩ पादारविन्दत्तैच् चिन्दित्तु  
+**सॆऩ्ऱु** = अर्च्चिरादिमार्क्कत्ताले सॆऩ्ऱु  
+**वाऩिऩ्मेल् सॆऩ्ऱु** = परमबदत्तेऱप् पुगुन्दु  
+**तेवर् आय् इरुक्किलाद वण्णम् ऎऩ् कोल्** = नित्यसूरिगळोडॊक्क इराददु एऩो?
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+करुविलेये सिलवुयिर्गळ् माण्डॊऴिगिऩ्ऱऩ; करुविल् निऩ्ऱुम् कीऴे विऴुन्दवाऱे सिलवुयिर्गळ् माण्डॊऴिगिऩ्ऱऩ; सिल कालम् जीवित्तिरुन्दु सिलर् माळ्वर्; इप्पडियल्लदु, ऎऩ्ऱैक्कुम् अऴिविल्लादवर्गळॆऩ्ऱु सॊल्लुम्बडियाग इन्निलत्तिल् सिरञ्जीविगळायिरुप्पार् आरुमिल्लै ऎऩ्ऩुमिडत्तैक् कैविलङ्गु नॆल्लिक्कऩियाग प्रत्यक्ष्करित्तु वैत्तुम्, अऩ्ऱॊरुनाळ् कुणदोष निरूबणम् पण्णामल् सगललोगङ्गळिलुमुण्डाऩ कैल सेदनर् तलैयिलुम् पॊरुन्दि मुऱैयैयुणर्न्ददिऩ सर्व सुलबमाऩ तिरुवडित्तामरैगळै आच्रयित्तु अर्च्चिरादि मार्क्कत्ताले सॆऩ्ऱु मीट्चियऱ्‌ऱ वैगुन्द मानगरैक् किट्टि निर्यसूरिगळोडु ऒरु कोवैयायिरुप्पदऱ्‌कु मुयल्वार् आरुमिल्लैये! इह्दु ऎऩ्ऩ पावम्!! ऎऩ्गिऱार्। “पादबोदै यॊऩ्ऱि” ऎऩ्ऱुम् पाडमुण्डु।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+In this world, everyone—however great—must die either today or after remaining for some time; none can remain joined to this body and live here forever. Though they see this directly, why do these ignorant ones not contemplate the lotus-feet that measured the earth on that day, set their aim upon the heaven beyond, go there in due time, and remain like the eternal gods?
+
+**Commentary:**
+
+The Āḻvār had marveled that the Supreme Person descends into so many sacred places in this kṣetra-like world and assumes many postures, and he rejoiced at the immense benefit he himself received. He now marvels at the opposite fact: even after the Lord has made Himself so available, the world still wanders without taking the way to salvation.
+
+**Word-by-word gloss.** “In this world,” the realm of Prakṛti; “anyone,” however exalted; “dying today,” immediately, or “standing and dying,” dying after some delay—apart from these, “remaining joined and living” permanently “does not exist.” Though “seeing” this directly, why do “the low/ignorant” not “think upon the lotus-foot” that “measured the earth on that day,” in the Trivikrama incarnation; “set the upper heaven” as the goal; “go,” and in due course “go there,” “becoming gods,” remaining equal in status to the Nityasūris? “Why is it that they cannot be so?”
+
+This pāsuram arises from the Āḻvār’s anguish when, after enjoying the Lord’s accessibility within his own heart, he looks at the suffering of other beings. “Why do my people not simply think of this Lord and attain the supreme human end? I cannot understand it.” Whatever one’s birth or status, death is certain. It may come today or after some span of time, but it comes. No one is ignorant of this.
+
+Even the smallest creature trembles when the slightest danger occurs, fearing that life may be lost. The Mahābhārata’s famous reflection says: “Day after day beings enter the abode of Yama; those who remain nevertheless desire permanence. What could be more astonishing than this?”
+
+Could people have abandoned the Lord because they suppose He lacks tenderness? That cannot be. Without anyone asking, He became Trivikrama, measured all the earth, touched everyone with His lotus-feet, and purified them—a Lord of boundless generosity. Nor can they say that the means is too difficult. Merely thinking upon that foot is enough. Nor can they say there is no stable goal: the supreme “heaven” exists, as scripture says, “in the supreme imperishable space.” Nor can they say that suffering continues even after reaching it: they become godlike, attaining full manifestation of their essential nature and supreme similarity to the Lord. Why then do they not proceed?
+
+“Low ones” can simply mean the utterly ignorant or greatly sinful. Another nuance is: those who recognize themselves as *nīca*, lowly, have all the more reason to bow; for, as the saying goes, “It is the nature of both the low and the high that the former should bow and the latter be bowed to.” If they only understand this relation and bow, that itself suffices.
+
+“Thinking of the foot and going to the heaven above.” Those who meditate on the divine feet should recognize the superiority of that heaven over every other fruit and take it as their sole goal rather than seeking lesser rewards. *Kilāta* is from a verbal form meaning ability or capability.
+</details>
 </details>
 
 ### ०६७ चण्डमण्डलत्तिनूडु शॆन्ऱुवीडु
@@ -10226,6 +13459,51 @@ O' Sri Piran of Thirumazhisai. You took your incarnation in the month of Thai on
 4
 
 www.azhwar.org
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**सण्डऩ् मण्डलत्तिऩूडु सॆऩ्ऱु वीडु पॆऱ्‌ऱु** = सूर्यमण्डल मत्यमार्क्कत्ताले पोय्  
+**वीडु पॆऱ्‌ऱु** = परमबदत्तै अडैन्दु (अव्विडत्तिल्)  
+**मेल्वीडु इलाद** = पक्तियिऩ् पयऩाऩ कैङ्गर्य  
+**कादल् इऩ्बम्** = सुगत्तै नित्तियमागप् पॆऱ  
+**नाळुम् कण्डु** = विरुप्पमुडैयवर्गळे!  
+**ऎय्दुवीर्** = (मुमुक्षुक्कळे)  
+**पुण्डरीग पादऩ्** = तामरैबोऩ्ऱ तिरुवडिगळैयुडैऩाऩ पॆरुमाऩुडैय  
+**पुण्य कीर्त्ति** = परिसुत्तमाऩ तिरुप्पुगऴ्गळै  
+**नुम् सॆवि** = उङ्गळुडैय कादुगळिले  
+**मडुत्तु** = तेक्कि  
+**उण्डु** = अनुबवित्तु।  
+**नुम् उऱु विऩै तुयरुम् नीङ्गि उय्म्मिऩ्** = उङ्गळुडैय प्रबल पाबङ्गळिऩ् पलऩै तुक्कङ्गळिऩ् निऩ्ऱुम् नीक्कि उज्जिवित्तुप्पोङ्गोळ्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+इदु मुदल् मेलेऴुबाट्टाले परोबदेसम् पण्णियरुळुगिऱार्। संसारिगळ् तङ्गळुक्कु हिदमाऩदै अऱिन्दु कॊळ्ळाविडिलुम् नामावदु अऱिवित्तु अवर्गळै उय्विप्पोमॆऩ्ऱु तिरुवुळ्ळम्बऱ्‌ऱि, अवर्गळुडैय तुर्गदियैक् कण्डु पॊऱुत्तिरुक्कमाट्टाद क्रुबाविसेषत्ताले उबदेसत्तिले मूळुगिऱबडि। अर्च्चिरादिमार्क्कत्ताले सॆऩ्ऱु निलैनिऩ्ऱ पुरुषार्त्तत्तैप्पॆऱ विरुप्पुमुडैयीर्! प्राप्यमुम् प्राबगमुमाऩ पगवत् विषयत्तै आच्रयित्तु उङ्गळुडैय विरोदिगळैप् पोक्किक्कॊण्डु उज्जीवित्तुप् पोङ्गळ् ऎऩ्गिऱार् इप्पाट्टिल्। वडमॊऴियिल् सूर्यऩुक्कु *अम्बा॥सण्ड:** ऎऩ्ऱु पॆयर्; अदिल् एगदेसत्तैक् कॊण्डु सण्डऩ् ऎऩ्गिऱारिङ्गु। कादलिऩ्बम्- कादल् ऎऩ्ऱु पक्तिक्कुप्  पॆयर्: पक्तियिऩ् पलमाऩ इऩ्बमावदु कैङ्गर्यसुगम्। “सॆविमडुत्तुण्डु” ऎऩ्ऱविडत्तु, “सॆविक्कुणविल्लादबोदु सिऱिदु, वयिऱ्‌ऱुक्कु मीयप्पडुम्” ऎऩ्ऱ कुऱळ् निऩैक्कत्तक्कदु।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+You who are destined to pass through the fierce solar orb, traverse the entire Arcirādi path, attain liberation, behold Him there, and forever obtain the unceasing bliss of love—place in your ears and consume as food the holy fame of the Lord whose feet are red lotuses. Escape the sorrow produced by the karmas that cling to you, and be saved!
+
+**Commentary:**
+
+Up to this point the Āḻvār has chiefly spoken of his own experience. Seeing that others fail to obtain the same gain, he cannot remain indifferent. When correction is necessary, one who knows the truth has the duty to teach; genuine knowledge cannot simply neglect others. Desiring that they too obtain what he has obtained, the Āḻvār begins a direct instruction that continues through pāsuram 81.
+
+**Word-by-word gloss.** “Through the fierce orb” — through the blazing solar sphere; “going through [its middle],” then traversing the full Arcirādi path; “obtaining the Home,” Paramapada. “Seeing above,” seeing the Lord there. “Love-bliss that has no departure,” supreme bliss joined with *parabhakti*, never to be lost; “every day/for all time,” “you shall attain.” O people born for this destiny! “The holy, meritorious fame of the Lord whose feet are lotuses”; “place [it] in your ears,” “eat it,” experience it as nourishment. “Your clinging karma,” the deeds you have done that do not let you go; escaping “the sorrow” produced by them, “be saved.”
+
+“Fierce orb” is the blazing solar disc, *caṇḍāṃśu-maṇḍala*, not the lunar sphere. *Caṇḍa* itself can denote the sun. Some understand “you shall attain” as “you who desire to attain,” but since the Āḻvār is now actively trying to make ordinary people into seekers of liberation, it is especially fitting to address them as beings born for this great destiny.
+
+Some connect “seeing” with the “bliss”: “seeing and experiencing that bliss.” In any case, the point is that the supreme result is already available to you; do not throw it away. You keep going to the lunar sphere and returning. If instead you enter the solar path of *arcirādi*, you need not return. Its bliss has no end and continually intensifies through devotion.
+
+What must you do for it? Hear the teaching. Hear with devotion about Him, the beauty of His divine body, and the majesty of His deeds. That very hearing and experience is true food; other food is ultimately futile. Without it the karma you have accumulated will not leave you and sorrow will not cease. Therefore listen to the instruction and live.
+
+This is an especially remarkable pāsuram, compressing in a wondrous way the whole range of essential meanings.
 </details>
 </details>
 
@@ -10364,6 +13642,62 @@ www.azhwar.org Lord for material things will lead to liberation from the Samsaar
 "This one assuredly alone causes blessedness"
 
 meaning that Paramaatma alone is capable of bringing the Supreme bliss to the jeeva.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**मूत्तिऱन्दु** = मूऩ्ऱु वगैप्पट्ट (सात्वीग, राजस, तामसङ्गळाऩ) पल्गळुक्कुळ्ळे  
+**इरण्डिल्** = (सात्विगमॊऴिन्द) मऱ्‌ऱैयिरण्डु पलऩ्गळिल्  
+**ऒऩ्ऱुम्** = विरुप्पमुडैयराऩ  
+**नीसर्गळ्** = नीसराऩ मऩिसर्गळ्  
+**अदिल् इट्टु** = अन्द लोगत्तिले अन्दक् करुम पलऩ्गळैयॊऴित्तु  
+**इऱन्दु** = अवऱ्‌ऱै यनुबविप्पदऱ्‌कागप् पूण्डुगॊण्ड सरीरत्तै मुडित्तु  
+**पोन्दु** = (मऱुबडियुम् कर्प्पवाऩ वऴियाले) पूलोगत्तिल् वन्दु  
+**मत्तर् आय्** = “तेहमे आत्मा” ऎऩ्गिऱ प्रमत्तैयुडैयराय्  
+**मयङ्गुगिऩ्ऱदु** = मोहित्तुप्पोवार्गळ्; (अप्पडिप्पट्टवर्गट्कु)  
+**उय्वदु ओर् उबायम्** = उज्जीव्नोबायम्  
+**ऎत्तिऱत्तुम् इल्लै** = ऎव्वऴियालुमिल्लै, (मेलेऱुवदुम् कीऴिऱङ्गुवदुमाय्त् तिरित्लॊऴिय निलैनिऩ्ऱ पुरुषार्त्तम्बॆऱ विरगिल्लै)  
+**उय्गुऱिल्** = (उङ्गळुक्कु) उज्जीविक्क विरुप्पमुण्डागिल्  
+**कॊत्तु इऱुत्त** = कॊत्तुक्कॊत्तागच् चॆऱिन्द  
+**तण् तुऴाय्** = कुळिर्न्द तिरुत्तुऴाय् मालैयै युडैयऩाऩ  
+**नम् मालै** = परमबुरुषऩै  
+**वाऴ्त्ति** = तुगित्तु  
+**वाऴ्विऩ्** = उज्जीवित्तुप् पोङ्गोळ्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+संसारिगळ् सत्व कुणमॊऩ्ऱैये मेऱ्‌कॊळ्ळामल् रजस् तमोगुणङ्गळुक्कुम् वसप्पट्टिरुप्पदाल् अक्कुणङ्गट्कुत् तगुदियाऩ राजस तेवदैगळैयुम् अवर्गळ् आच्रयिक्कक् कूडुमादलाल् अप्पडि मदिगॆट्टुप् पोगादबडि सर्वादिगऩाऩ पुऩत्तुऴाय् मालैयाऩैये आच्रयित्तु उज्जीविक्कच् चॊल्लुगिऱार्। उलगत्तिल् अवरवर्गळ् पॆऱुम् पलऩ्गळ् मूऩ्ऱु वगैप्पडुम्;  सात्वीग तेवदैयै आच्रयित्ताल् सात्विगबलऩ् पॆऱलागुम्; राजसदेवदैगळै आच्रयित्ताल् राजसबलऩ्; तामस तेवदैगळै आच्रयित्ताल् तामसबलऩ्; इम्मूवगैप्पट्ट पलऩ्गळिऩुळ् सात्विग पलऩैप्पेणादु मऱ्‌ऱ इरुवगैप् पयऩ्गळै विरुम्बि अव्वऴियिले ऊऩ्ऱित्तिरिगिऩ्ऱ नीस मऩिसर्गळ् नित्यसुगत्तै अडैयमाट्टार्गळ्; अन्दप् पलऩ्गळैच् चिल तेसविसेषङ्गळिल् अनुबविप्पदुम् मीण्डुम् इव्वुलगत्तिले पिऱन्दुऴल्वदुमाय् इप्पडिये तेहात्माबिमानिगळाय् नसित्तुप्पोवर्गळेयऩ्ऱि ऎव्विदत्तिलुम् उज्जिविक्कक् कडमैप्पट्टवर्गळल्लर्। उज्जीविक्क वेण्डिल्, सर्वरक्षगऩॆऩ्ऩुमिडत्तुक्कु प्रगासमागत् तिरुत्तुऴाय् मालैयै यणिन्दुळ्ळ पॆरुमाऩैप् पणिन्दु वाऴ वेण्डुम्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+Among the three kinds of gains, the lowly who attach themselves to one of the other two, maddened and deluded, cast themselves into the means for that fruit, die and go forth, only to remain confused. In any such result there is no true means of salvation. If you would be saved, praise the excellent Māl adorned with cool tulasī broken in clusters, and live!
+
+**Commentary:**
+
+The Āḻvār teaches that among the three broad classes of results, mokṣa—the attainment of Bhagavān—is the truly great fruit.
+
+**Word-by-word gloss.** “Of three kinds,” “among the gains/trades.” “In the two” other than the principal one, “lowly people who join themselves to one [of them].” “For that [fruit],” “casting themselves” into the required means; “dying and going forth.” Remaining “intoxicated,” with identifications such as body-as-self and self-as-independent, they “remain deluded.” “In any other kind [of result],” “there is no one means of being truly saved.” “If you wish to be saved,” “the cool tulasī broken in clusters,” “the excellent Māl” who wears it; “praising” Him, “live.”
+
+*Vāṇiyam* is related to Sanskrit *vāṇijya*, trade or commerce, and in Tamil can mean business or gain. Here it stands generally for the fruit sought by living beings.
+
+What are the three kinds of fruit? One proposal is sāttvika, rājasa, and tāmasa results. If these mean respectively fruits enjoyed under the dominance of sattva, rajas, and tamas, all three remain material. Or, in accordance with the Gītā—“sāttvika persons worship the gods, rājasa persons Yakṣas and Rākṣasas, and tāmasa persons ghosts and hosts of spirits”—the three can be fruits obtained through three corresponding classes of worshiped beings; again all would be material.
+
+If instead one divides results according to the kind of renunciatory disposition accompanying action—sāttvika renunciation versus rājasa and tāmasa—mokṣa can enter the first class. Another possible threefold division is: fruits attained here by one’s own capacity; fruits obtained through other jīvas such as gods; and the fruit that must be obtained through the Supreme Lord Himself. Most naturally, however, the familiar three are *aiśvarya* (worldly/celestial sovereignty), *kaivalya* (isolated self-experience), and *mokṣa* (Bhagavad-attainment). Then “the other two” includes everything except mokṣa.
+
+“Maddened and deluded.” The grammatical construction “the lowly ones’ being deluded” can be understood like an impersonal or abstract *bhāva* usage. They obtain a small and impermanent result and form a completely inverted estimate of it. Even in *kaivalya* one can become so absorbed in the gain that one thinks, in the spirit of the Gītā’s phrase, “having attained which, one considers no other gain superior to it,” though the highest Bhagavad-experience is in fact still beyond it.
+
+“Going forth.” The Tamil form *pōntu* is variously explained. In some usages it appears to mean “coming,” perhaps through phonetic development from a compound meaning “enter and come”; elsewhere it retains a sense from “going.” Here the latter is natural: carrying with them the learning and karmic merit they have accumulated, they go to the region where the chosen fruit is experienced.
+
+“There is no means of true salvation.” Merely attaining one of those fruits must not be mistaken for being saved. When one later falls from it and returns to saṃsāra, it becomes evident that the means previously performed were not means to genuine salvation.
+
+“If you wish to be saved.” The form is contracted from “if you desire to be saved.” “The excellent Māl”: here *Māl* directly denotes the Lord and is the object of the verb “praise.” Some explain “praising” as the means and “living” as the result. More contextually, praising the Lord alone—abandoning other deities—is itself the true life; no lesser fruit deserves to be called life.
 </details>
 </details>
 
@@ -10541,6 +13875,55 @@ www.azhwar.org
 
 "Now the individual soul becomes fearless only when it obtains a firm and peaceful ground in that invisible, self-less, unutterable, supportless Reality."
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**काणिलुम्** = कण्डालुम्  
+**उरु पोलार्** = विगारमाऩ उरुवत्तैयुडैयरायुम्  
+**सॆविक्कु इऩाद कीर्त्तियार्** = कादुक्कुक् कडूरमाऩ सरित्तिरङ्गळैयुडैयरायुम्  
+**पेणिलुम्** = (इप्पडिप्पट्ट विगारमाऩ उरुवत्तैयुम् हेमयमाऩ सरिदैयैयुम्, कवऩियामल्) आच्रयित्तालुम्  
+**वरम् तर** = (आच्रयित्तवर्गट्कु) इष्टत्तैक् कॊडुक्क  
+**मिडुक्कु इलाद** = सक्तियऱ्‌ऱवर्गळायुमुळ्ळ  
+**तेवरै** = तेवदैगळै  
+**आणम् ऎऩ्ऱु** = सरणमॆऩ्ऱुगॊण्डु  
+**अडैन्दु वाऴुम्** = अवऱ्‌ऱैयडैन्दु कॆट्टुप्पोगिऱ  
+**आदर्गळ्** = कुरुडर्गळे!  
+**ऎऩ् आदिबाल्** = सर्वगारणबूदऩाऩ ऎम्बॆरुमाऩिडत्तु  
+**पेणि** = वऴिबाडुगळैच् चॆय्दु  
+**नुम्** = उङ्गळुडैय  
+**पिऱप्पु ऎऩुम्** = संसारमागिऱ  
+**पिणक्कु** = पॆरुम्बुदरै  
+**अऱुक्क किऱ्‌ऱिरे** = अऱुत्तॊऴिक्क वल्लीर्गळे?
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+तेवदान्दरङ्गळिऩुडैय अयोक्यदैगळै नऩ्ऱागच् चॊल्लि, इप्पडिप्पट्ट तेवदान्दरङ्गळै उदऱित् तळ्ळिविट्टु सर्व जगत्कारण पूदऩाऩ ऎम्बॆरुमाऩै यडिबणिन्दु मुक्तर्गळाय् पोगलागादा? ऎऩ्गिऱार्। काणिलुम् उरुप्पॊलार्- अन्दत् तेवदान्दरङ्गळैक् काणवे कूडादु; कण्डाल् वडिवावदु कण्णुक्कु नऩ्ऱायिरुक्कुमोवॆऩ्ऱाल्, इरादु। महागोरमायिरुक्कुम्: ‘विरबाक्षऩ्’ ऎऩ्गिऱ पॆयरे पोरादो वडिविऩ् पॊल्लाङ्गैक् काट्टुरैक्कु। अङ्गुप् पुवियिऩदळुमाऩ कोलम् काणप्पॊल्लादायिरुक्कुमे। वडिविऩ् पॊल्लाङ्गु इरुक्कट्टुम्; सरित्तिरमाऩदु कादुगॊडुत्तुक् केट्क इऩिदायिरुक्कुमोवॆऩ्ऩिल्; सॆविक्कु इऩाद कीर्त्तियाय्- तगप्पऩ् तलैयैक् किळ्ळिऩाऩ्; कबालदारियाय् उलगमॆङ्गुन्दिरिन्दु पिच्चैयॆडुत्ताऩ्; यागत्तैक् कॆडुत्ताऩ्; मामऩारै माय्त्ताऩ्; ऎऩ्ऱिप्पडिप्पट्ट सरिदैगळ् कादुगॊण्डु केट्कक् कूडादवैयिऱे। ‘इवऱ्‌ऱैयॆल्लाम् सहित्तुक्कॊण्डु वरुन्दि आच्रयित्तालुम् इष्टत्तै निऱैवेऱ्‌ऱित्तरवल्ल सक्तियावदु उण्डोवॆऩ्ऩिल्; पेणिलुम् ‘वरन्दर मिडुक्कु इलाद तेवर्- कण्डा कर्णऩुडैय सरित्तिरत्तै आराय्न्दाल् इदु तॆरियुम्। इप्पडिप्पट्ट तेवदैगळैच् चरणमागप् पऱ्‌ऱि निऩ्ऱ अऱिवुगेडर्गळे! नमक्कॆल्लार्क्कुम् कारणबूदऩाऩ परमबुरुषऩ् पक्कलिले आदरत्तैप्पण्णि, ऒरुवरालुम् अऱुक्कप्पोगाद उङ्गळुडैय पिऱवियॆऩ्ऩुम् तुऱ्‌ऱै अऱुत्तुक्कॊळ्ळ माट्टीर्गळो?। ‘वरन्दरुम् मिडुक्किलाद” ऎऩ्ऱुम् पाडमुण्डु। आणम्- सरणम्। अडैन्दु वाऴुम् = अयोक्य तैवङ्गळैयडैन्दु पाऴाय्प् पोगिऱीर्गळे! ऎऩ्ऱु क्षेबिक्किऱबडि। आगवे, वाऴुम् ऎऩ्ऱदु विबरीदलक्षणै। आदर्- कुदुरुम्, अऱिवुगेडरुम्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+Blind ones! You take as your refuge and live by gods whose forms are dreadful to see, whose fame is unpleasant to hear, and who, even when lovingly worshiped, lack the power to grant the highest boon. Instead, cherish our Primal Lord, the Cause sought by us; then you will be able to cut off the affliction called repeated birth.
+
+**Commentary:**
+
+One may accept that mokṣa is the supreme fruit yet reason: “Scripture itself praises other deities. Let us investigate their nature, forms, qualities, and powers, take them as refuge, and obtain mokṣa through them.” The Āḻvār teaches that neither hearing, reflection, meditation, nor vision of their forms and activities is inherently delightful in the way Bhagavān is, and that even if one nevertheless worships them, mokṣa cannot be obtained from them.
+
+**Word-by-word gloss.** “Even if seen,” their “forms are unpleasant/dreadful.” “Their fame is not pleasing to the ear.” “Even if cherished,” worshiped with affection, “they lack prowess to grant the boon,” the desired supreme result. Such “gods,” Brahmā, Rudra, and others, you “approach as the authority/refuge,” saying “You alone are my protection,” and suppose yourselves to “live.” “O blind ones!” Instead “cherish our Primal One,” the cause of the universe whom we have taken as refuge, and you “will be capable of cutting” “the knot/affliction called your birth,” the chain of repeated rebirth.
+
+What are their visible forms? Five heads, or three fierce eyes, matted hair, ash, elephant-skin, and at times nakedness. What is the fame one hears? Cutting off the father’s head, slaying the father-in-law, favoring asuras and rākṣasas, and making destruction itself one’s cosmic occupation. Who will eagerly plunge into hearing such exploits? Having contemplated them, who will long to see those fearsome forms directly?
+
+Even satisfying such deities is not easy: narratives portray them as gratified by terrible offerings such as giving one’s own head. Suppose one were willing to endure all that because the fruit is great. Are they capable of bestowing mokṣa? Leave mokṣa aside—can they even grant every lesser major boon exactly as requested? They cannot.
+
+What is the reason? None of those deities is the primal source. They themselves stand subordinate to the Primal Lord and receive their forms, fame, powers, and offices according to their karma and His arrangement. The true Primal One is our Master Kṛṣṇa. Every one of His forms is supremely beautiful to the eye; He is adorned with lovely garments and ornaments. His histories are nectar to the ear. He never abandons one who seeks Him and bears all their offenses. As the Gītā says, “a leaf, a flower, a fruit, or water” offered with devotion suffices: He is easily worshiped.
+
+Some explain “our Primal One” as “the One who is the cause of us.” Why speak of the cause of the entire universe as though He were especially our cause? The relish is: “His creating us has borne fruit, for we have become seekers of liberation and turned to Him; the creation of those who do not become *mumukṣus* seems, from this loving perspective, to have gone fruitless.”
+</details>
 </details>
 
 ### ०७० कुन्दमोडु शूलम्
@@ -10662,6 +14045,48 @@ www.azhwar.org
 क्रुष्ण क्रुष्ण महापा3हो जाने त्वाम् पुरुषॊत्तमम् परेम् परमात्मानम् अति3 नित4नम् परम् (Vishnu Puranam 5-33-41)
 
 "O' Krishna with large arms, O' Krishna! I know (now) that You alone are the Supreme Person, the head of all the devas, the Paramaatma, the highest and without beginning or end." (so addressed Lord Siva, to Sri Krishna in these words after this episode).
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**कुन्दमोडु कुलम् वेल्गळ् तोमरङ्गळ् तण्डु वाळ्** = ईट्टिगळॆऩ्ऩ सूलङ्गळॆऩ्ऩ वेलायुदङ्गळॆऩ्ऩ इरुप्पुलक्कैगळॆऩ्ऩ कदैगळॆऩ्ऩ वाळ्गळॆऩ्ऩ (इवऱ्‌ऱोडु कूड)  
+**पन्दम् आऩ तेवर्गळ्** = कूट्टङ् गूट्टमायिरुन्द रुत्रादिदेवदैगळ्  
+**परन्दु** = (पल तिक्कुगळिलुम्) सिदऱिप् पोय्  
+**वाऩगम् उऱ** = तङ्गळ् तङ्गळिरुप्पिडमाऩ मेलुलगङ्गळिऱ्‌ सॆऩ्ऱुसेर  
+**वन्द वाणऩ्** = (पिऱगु तोळ्गळै वीसिक्कॊण्डु) ऎदिर्त्तु वन्द पाणासुरऩुडैय  
+**ईर् ऐनूऱु तोळ्गळै** = आयिरन्दोळ्गळै  
+**तुणिन्द नाळ्** = अऱुत्तुत् तळ्ळिऩबोदु (अत्तॆय्वङ्ळ्)  
+**अन्द अन्द अगुलम्** = वायाऱ्‌सॊल्ल मुडियादबडि वियागुलप्पट्टमैयै  
+**अमररे अऱिवर्** = (नाम् अऱियोम्;) अत् तॆय्वङ्गळ् तामे अऱिवर्। (अवर्गळैये केट्टुक् कॊळ्वदु।)
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+“वरन्दरमिडुक्किलाददेवर्” ऎऩ्ऱु कीऴ्प्पाट्टिऱ्‌ कूऱियदैक् केट्ट सिलर्, ‘इप्पडिच् चॊल्ललामो? अवर्गळुक्कु सक्ति इल्लैयो? अवर्गळै आच्रयित्तु इष्ट सिक्ति पॆऱ्‌ऱवर्गळ् पलबेर्गळिल्लैयो?” ऎऩ्ऩ; रुत्रऩै याच्रयित्तु अवऩुक्कु अन्दरङ्गऩायिरुन्द पाणासुरऩ् पट्टबाडुम्, अन्द रुत्रऩ् ताऩुम् कण्गलङ्गिऩबडियुम् अप्पोदु उडऩ्बट्ट तेवर्गट्के तॆरियुमत्तऩैयॆऩ्गिऱार्। पन्दमाऩ तेवर्गळ् = पन्दमावदु सम्बन्दम्; रुत्रऩोडु सम्बन्दमुडैयवर्गळाऩ सुप्रह्मण्यऩ् मुदलाऩ तेवदैगळ् ऎऩ्ऱबडि वाणऩुक्कु उऱवाऩ रुत्रादिगळ् ऎऩ्ऱुमाम्। इङ्ङऩऩ्ऱिक्के, “कुन्दमोडु सूलम् वेऱ्‌कळ् तोडरङ्गळ् तण्डुवाळ् पन्दमाऩ” ऎऩ्ऱु सेर्त्तु अन्वयिक्कवुमाम्; कुन्दम् मुदलाऩ आयुदङ्गळ् काऱ्‌कट्टागप् पॆऱ्‌ऱ तेवर्गळ् ऎऩ्ऱदागिऱदु। रक्षगमाग वेण्डिय आयुदङ्गळ् काऱ्‌कट्टाऩबडि; इरावणऩुक्कुप्पोल।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+The very gods whom you seek know well the turmoil of that day when, though Rudra and the assembled gods were armed with spears, tridents, lances, javelins, clubs, and swords, they scattered through the sky and entered their homes, while Bāṇa nevertheless came on; and the Lord cut away his thousand—two times five hundred—arms.
+
+**Commentary:**
+
+Those deities themselves know very well that they lack the strength even to grant many small boons independently. The Āḻvār therefore says: if you insist on cherishing them, learn the truth directly from their own experience, with an unmistakable example.
+
+**Word-by-word gloss.** “Together with spears,” “tridents,” “lances,” “javelins,” “clubs,” and “swords”; gods “equipped/arrayed” with these weapons. “Scattering across the sky,” defeated by Kṛṣṇa; “entering the interior,” their homes. Even after that, “Bāṇa came” into battle. “His two times five hundred shoulders,” all one thousand arms; “on the day [the Lord] cut them off,” mostly destroying them. “That turmoil that came then”—“the immortals themselves know it,” or certainly have not forgotten it.
+
+Rudra, together with his son Subrahmaṇya, commander of the divine armies, and with Agni and the entire retinue headed by the elder brother Gaṇapati, worked desperately to protect his devotee Bāṇāsura. They suffered a crushing defeat and scattered in flight. Yet Bāṇa, intoxicated with pride, still thought he could win by himself. Kṛṣṇa then cut away the very arms that had produced that arrogance—arms obtained through Rudra’s boon. Look at this and decide who is truly supreme.
+
+The full extent of the distress suffered by those gods may not even be completely known from Purāṇic accounts. Ask them themselves and learn. We, having received knowledge free of delusion through the Lord’s grace, could state all the details; but if we tell you aspects not explicitly found in the Purāṇas, you may dismiss them as invented stories. If the gods themselves tell you, you will believe. This is the force of the verse.
+
+“Equipped/arrayed” can qualify both the gods and Bāṇa’s arms: Bāṇa came against the Lord of the five weapons with a thousand weapon-bearing hands, leaving not one hand idle. “Scattering through the sky and entering home” may be divided as “spreading through the sky, entering the interior,” or taken together as “reaching their heavenly homes.”
+
+If one reads “he came after they had fled and hidden,” that itself shows that even Bāṇa had learned their weakness. In “that turmoil that came,” the second element is the verb “came” and “day” goes with it. If the phrase is divided instead as “that, that turmoil,” one must mentally supply “which occurred on that day.” The turmoil includes all stages: Rudra and the others being humiliated and fleeing, then returning in fear after offending the Lord, taking Kṛṣṇa Himself as refuge, and thereby escaping danger.
 </details>
 </details>
 
@@ -10785,6 +14210,54 @@ For did He not protect even the demon who came in the form of a crow and assault
 133
 
 www.azhwar.org
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**वण्डु उलावु कोदै मादर् कारणत्तिऩाल्** = (मगरन्दत्तिऱ्‌काग) वण्डुगळ् उलावप्पॆऱ्‌ऱ पूमालैयै अणिन्दिरुन्द उषैयिऩ् निमित्तमाग  
+**वॆगुण्डु** = कोबङ्गॊण्डु  
+**इण्ड** = सॆऱित्तुवन्द  
+**वाणऩ्** = पाणागरऩुडैय  
+**ईर् ऐ नूऱु तोळ्गळै** = आयिरन्दोळ्गळै  
+**तुणित्तनाळ्** = कऴित्तबोदु  
+**मुण्डऩ् नीऱऩ्** = मॊट्टैत्तलैयऩाय् नीऱु पूसिऩवऩाऩ रुत्तिरऩुम्  
+**मक्कळ्** = अवऩुडैय कुमारर्गळुम्  
+**वॆप्पु** = ज्वरदेवदैयुम्  
+**मोडि** = पिडारियुम्  
+**अङ्गि** = अक्नि तेवदैयुम् (मऱ्‌ऱुमुळ्ळवर्गळुम्)  
+**ओडिड** = (पाणासुरऩै वञ्जित्तुविट्टु। तङ्गळुयिरैक् कात्तुक् कॊळ्ळ) ओडिप्पोऩ वळविले  
+**कण्डु** = पार्त्तु  
+**नाणि** = (इन्द मुदुगुगाट्टिप् पयल्गळोडु पोर् सॆय्यवा नाम् वन्दोमॆऩ्ऱु) वॆट्कप्पट्टु  
+**वाणऩुक्कु** = पाणागरऩ् विषयत्तिल्  
+**इरङ्गिऩाऩ्** = किरुबैबण्णिऩवऩ्  
+**ऎम्मायऩे** = आच्चरिय सक्तियुक्तऩाऩ ऎम्बॆरुमाऩेयावऩ्। (‘ऎम् आयऩे’ ऎऩ्ऱु पिरिक्कवुमाम्। आयऩ् कण्णबिराऩ्।)
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+रुत्रऩाऩवऩ् पाणऩै रक्षिप्पदागप् पिरदिज्जै पण्णिवैत्तु, परिगारङ्गळोडु कूड रक्षिक्क मुयऱ्‌सियुञ् जॆय्दु रक्षिक्क मुडियामल् ऎदिरिगैयिले अवऩैक् काट्टिक् कॊडुत्तुत् तप्पिप्पोऩबडियालुम्, कण्णबिराऩ् क्रुबै पण्णि अवऩडैय सत्तैयै नोक्किऩबडियालुम् अन्दच्चिवऩ् रक्षगऩल्लवॆऩ्ऱुम् कण्णबिराऩे रक्षगऩॆऩ्ऩुम् प्रत्यक्षसित्तमायिऱ्‌ऱॆऩ्गिऱार्। तऩ्ऩुडैय पॆण्णाऩ उषैयाऩवळ् तऩ् आसै तीर अनिरुत्ताऴ्वाऩोडु कलवि सॆय्दिरुक्कच्चॆय्दे अदऩैयुणर्न्दु सन्दोषियामल् कोबङ्गॊण्डवऩाय् युत्तत्तिले वन्दु मेल् विऴुन्द वाणऩुडैय आयिरत्तोळ्गळै यऱुत्तवक्कालत्तिल्, मॊट्टैत् तलैयऩुम् साम्बलाण्डियुमाऩ सङ्गरऩुम् अवऩदु पुदल्वराऩ षण्मुगादिगळुम्, ज्वरदेवदै, पिडारि, नाऱ्‌पत्तॊऩ्बदु अक्निगळुक्कुक् कूडस्तऩराऩ अक्नि इवर्गळुम् तङ्गळ् तङ्गळ् पिराणऩैक् काप्पाऱ्‌ऱिक्कॊण्डाल् पोदुमॆऩ्ऱॆण्णि मुदुगु काट्टि ओडिप्पोग, उयिरिऴक्कवेण्डियवऩाऩ वाणऩ् मीदु परम किरुबैयैच् चॆय्दरुळि नाऩ्गु तोळ्गळैयुम् उयिरैयुम् कॊडुत्तरुळिऩाऩ् ऎम्बॆरुमाऩ्; आऩबिऩ्बु इवऩ् रक्षगऩो! मऱ्‌ऱैयोर् रक्षगरो? आराय्न्दु काण्मिऩ् ऎऩ्ऱवाऱु।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+Because of the maiden Uṣā, whose garland was roamed by bees, Bāṇa became enraged and came near for battle. On the very day when our wondrous Lord cut away his thousand - two times five hundred - arms, the shaven-headed, ash-smeared one, his sons, the fever-deity, Moḍi, and Agni all fled in rout. Seeing this, and ashamed, our wondrous Lord nevertheless pitied Bāṇa and spared him.
+
+**Commentary:**
+
+**Word-by-word gloss.** *vaṇṭu ulāvu* - where bees move about; *kōtai mātar kāraṇattināl* - because of the maiden Uṣā, who wore a flower-garland; *vekuṇṭu iṇṭa* - angrily drawing near for battle; *vāṇaṉ* - Bāṇāsura; *īr aiññūṟu tōḷkaḷai* - his one thousand shoulders or arms; *tuṇitta nāḷ* - on the very day when they were severed. *Muṇṭaṉ* - the shaven-headed one; *nīṟaṉ* - the ash-smeared one: these designate Śiva. *Makkaḷ* - his sons, such as Vināyaka; *veppu* - the fever-deity; *mōṭi* - Durgā; *aṅki* - Agni, one of the attendants. *Ōṭiṭa* - when all these were defeated, turned their backs, and fled. *Kaṇṭu nāṇi* - seeing this, and also seeing Bāṇa's deity Koṭarī stand naked before Him, He became ashamed; *em māyaṉē* - our wondrous Lord whom we take as refuge; *vāṇaṉukku iraṅkiṉāṉ* - He took pity on Bāṇāsura and protected him.
+
+Uṣā had been secretly united in the women's apartments with Aniruddha, who had been brought there without anyone knowing. She wore her bee-haunted flower-garland and delighted in that clandestine union. Bāṇāsura saw this, became furious, bound Aniruddha, and came to war against Kṛṣṇa accompanied by a great host headed by Paramaśiva. When it became clear that Bāṇa's life could no longer be preserved, Koṭarī, the tutelary deity of his clan, stood naked before Kṛṣṇa. Seeing her - and, as it were, thinking, "What sort of warriors are these? We are fighting against such frightened fugitives!" - Kṛṣṇa felt ashamed and did not cut away Bāṇa's natural arms; He left him alive. Who other than Kṛṣṇa could show compassion in precisely this way?
+
+The expressions "the shaven-headed one" and "the ash-smeared one" refer to Śiva himself; there is no need to imagine some separate attendant of those descriptions. Kṛṣṇa discharged the Jṛmbhaka weapon against Śiva and made him sit there yawning. Subrahmaṇya and the others likewise had their pride destroyed, some through Garuḍa and some through Kṛṣṇa's mere roar. "The fever" refers to the Māheśvara-jvara, described as having three feet and three heads. Kṛṣṇa produced from His own divine body the Vaiṣṇava-jvara; the Māheśvara fever was tormented by it, lost its strength, fell at Kṛṣṇa's feet, received a boon, and fled away.
+
+Some explain "seeing and becoming ashamed" simply as: Kṛṣṇa felt ashamed that He had considered such weak opponents worth fighting. The *Viṣṇu Purāṇa*, however, says in substance: "When Madhudviṣ was about to release His discus for Bāṇa's destruction, the naked Daitya-vidyā Koṭarī appeared before Hari. Seeing her before Him, Hari closed His eyes and released Sudarśana toward Bāṇa in order to cut down the forest of his arms." Because this places Koṭarī's appearance before the cutting of the arms, it may seem difficult to connect "seeing and becoming ashamed" with what happened afterward.
+
+The *Bhāgavata* too narrates that Koṭarī stood without clothing in order to preserve Bāṇāsura's life, that she was Bāṇa's mother, and that when Kṛṣṇa turned His face away upon seeing her, Bāṇa escaped. A tutelary deity can indeed be spoken of as a mother. Elsewhere, in the sixth skandha, Bāṇa's mother is said to bear the name Aśanā; that tradition too can be considered in interpreting "seeing and becoming ashamed." Both Purāṇas further relate that, after the arms had been cut, Maheśvara himself came and pleaded, and because of that Kṛṣṇa showed mercy to Bāṇa. The point is that, however hostile a person may have been, our wondrous Lord's aim is finally to subdue him, remove his hostility, and protect him. *Vekuṇṭu* means "having become angry."
 </details>
 </details>
 
@@ -10916,6 +14389,63 @@ www.azhwar.org
 
 "In that lotus which arose from the Lord previously, Brahma was born. It is to be known that Siva arose from Brahma alone. From Siva came Skanda. These are (the first) four creations." This is as recorded in the dialogue of Suparna Vaikunta in MahaBharatham.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**पोदिल् मङ्गै** = पूमगळाऩ लक्षिमियुम्  
+**पूदलम् किऴत्ति** = पूमिप्पिराट्टियुम्  
+**तेवि** = तेविमारावर्;  
+**अऩ्ऱियुम्** = मेलुम्  
+**पोदु तङ्गुनाऩ् मुगऩ्** = पूविले पॊरुन्दिरुप्पवऩाऩ पिरमऩ्  
+**अवऩ् मगऩ्** = पेरऩायिरा निऩ्ऱाऩ्;  
+**ऎऩ्ऱु** = इव्वण्णमाग  
+**वेदम्नूल्** = वेद सास्त्रम्  
+**ओदुगिऩ्ऱदु** = उरैप्पदाऩदु  
+**उण्मै** = सत्यम्  
+**मगऩ्** = पुत्तिरऩायिरा निऩ्ऱाऩ्;  
+**सॊलिल्** = मेलुम् सॊल्लप्पुक्काल्  
+**मादु तङ्गु कूऱऩ्** = ऒरु पक्कत्तिले पार्वदि तङ्गप् पॆऱ्‌ऱवऩाय्  
+**एऱु अदु ऊर्दि** = ऎरुदै वाहऩमाग वुडैयऩाऩ सिवऩ्  
+**मऱ्‌ऱु** = इङ्ङऩऩ्ऱिक्के  
+**अल्लदु** = इप्पडियल्लाद वेऱॊरु अर्त्तत्तै (सिवबारम्यत्तै)  
+**उरैक्किल्** = (सैव आगमादिगळैक् कॊण्डु) सॊल्लप्पार्क्किल्  
+**इल्लै** = अदु असत्यम्
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+ऎम्बॆरुमाऩुडैय परत्व हेदुवाऩ पॆरुमैगळैप् पेसुगिऱार्। पूविले पिऱन्द पॆरियबिराट्टियारुम्; श्रीबूमिप्पिराट्टियारुम् तेविमाराग इरुक्किऱार्गळ्; नाबिक्कमलत्तिले पिऱन्द नाऩ्मुगऩ् पुत्तिरऩाग अमैन्दिरुक्किऱाऩ्; साम्बमूर्त्तियाय् व्रुषबत्वजऩाऩ रुत्तिरऩ् पौत्तिरऩाग अमैन्दिरुक्किऱाऩ् - इदु नाऩ् सॊल्लुम् वार्त्तैयल्ल; वेदङ्गळिल् मुऱैयिडप्पडुम् पॊरुळ् इदुवेयाम्। इदु यदार्त्तमेयऩ्ऱि प्रशंसावाक्यमल्ल। श्रिय:पदि ऎऩ्ऩुमिडमुम् पिरमऩुक्कुप् पिदा ऎऩ्ऩुमिडमुम् सिवऩुक्कुप् पिदामहऩ् ऎऩ्ऩुमिडमुम् ऎम्बॆरुमाऩुडैय परत्तुवत्तै स्ताबित्तुक्कॊडुत्तु सिवादिगळुडैय अवरत्वत्तैयुम् निलैनाट्टित्तरुमॆऩ्ग।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+The maiden dwelling upon the lotus and the Lady of the earth are His divine consorts. And beyond this, the four-faced one who dwells upon the lotus is His son; if one goes on speaking, that son's son is the one who bears a woman in half his body and has the bull for his vehicle. What the scripture called the Veda proclaims in this way alone is truth; if one interprets otherwise, there is no truth in that contrary account.
+
+**Commentary:**
+
+**Word-by-word gloss.** *pōtil maṅkai* - Periya Pirāṭṭi, the maiden who dwells on the lotus; *pūtala-k-kiḻatti* - the Lady belonging to the earth, Bhūdevī; *tēvi* - these are His consorts. *Aṉṟiyum* - apart from that; *pōtu taṅku nāṉmukaṉ* - four-faced Brahmā who dwells on the lotus from the Lord's navel; *makaṉ* - is His son. *Colil* - if we speak still further; *mātu taṅku kūṟaṉ* - the one in whose one half Pārvatī resides; *ēṟu atu ūrti* - Śiva, whose vehicle is the bull; *avaṉ makaṉ* - he is the son of that son. *Vēta-nūl eṉṟu ōtukiṉṟatu* - what the authoritative scripture called the Veda teaches in this manner; *uṇmai allatu* - that alone is true; *uraikkil maṟṟu illai* - if an interpretation is given, no contrary doctrine is true.
+
+The Upaniṣads, in teachings such as the *Sad-vidyā*, declare liberation to come through knowledge of the Supreme Person who is the material cause (*upādāna-kāraṇa*) of the universe. Even those other Āgamas do not accept Paśupati as the material cause. The Person who is the material cause is also the efficient cause (*nimitta-kāraṇa*), that is, the one who actually creates all worlds. This is broadly taught both in the causal passages already cited and in the *Puruṣa Sūkta*.
+
+A scriptural statement says in substance: "Having contemplated, desiring to create manifold creatures, He created them from His own body; He created the waters..." Since it says that everything is created from His own body, the *Puruṣa Sūkta* too clearly teaches that He is both material and efficient cause. The *Skanda Purāṇa* further says that the word *puruṣa* is properly a name of Viṣṇu, just as the word *Śaṅkara* is a name of Śiva.
+
+Nor is this all. The later section called *Uttara-Nārāyaṇa* identifies the Puruṣa praised in the *Puruṣa Sūkta* as Nārāyaṇa through the sentence, "Hrī and Lakṣmī are Your wives" (*hrīś ca te lakṣmīś ca patnyau*). The first line of the pāsuram says precisely that Periya Pirāṭṭi and Bhū Pirāṭṭi are His consorts.
+
+An objection may then be raised: "But does not the Veda also say that Rudra existed at the beginning of creation?" The following lines answer. The scriptural tradition declares that four-faced Brahmā arose from Nārāyaṇa's navel-lotus and Rudra arose from Brahmā, while at dissolution Brahmā, Rudra, and the rest do not independently remain. How, then, can Rudra, who stands in the position of the grandson, be made the supreme causal principle? The Āḻvār deliberately says "if one speaks" to indicate: "We have examined this carefully and are stating it with certainty; take it as firmly established."
+
+Suppose one asks, "Then what is the meaning of passages saying Rudra is the cause?" The fourth line answers: such passages must be interpreted in a manner that does not contradict the meaning already clearly established. That alone is a true interpretation. In various places the Upaniṣads speak of ākāśa, prāṇa, water, and other entities one by one as though each were the first cause. Just as those passages are interpreted in harmony with the final teaching, so too the Rudra passages must be interpreted.
+
+Rudra himself becomes "Rudra" only through the Lord's grace; therefore the Supreme Lord who indwells and empowers Rudra may Himself be denoted by the word *Rudra*. Likewise, in accordance with the expression "the auspiciousness of all auspicious things," the Lord of Śrī, who is supreme auspiciousness itself, is properly called *Śiva*, for *śiva* means auspiciousness. Rudra is a derivative or ordinary "śiva"; he became auspicious by bearing in his matted hair the Gaṅgā that flowed from Tirumāl's foot at the Trivikrama incarnation. Nārāyaṇa is the unfailing, intrinsic Śiva.
+
+In connection with "the four-faced one who dwells on the lotus," one may remember scriptural passages such as: "Upon the divine lotus, radiant like the sun, having produced even me from His navel..."; "the four-faced one was born"; "From his forehead, from the furrowed brow blazing with anger, Rudra then arose, shining like the midday sun, with a body half woman and half man, fierce and of enormous form"; and "That lotus which existed first - there Brahmā was born; and from Brahmā too Śiva was born: know this decisively."
+
+The expression "Vedic scripture" is used in order to exclude Śaiva Āgamas that conflict with the Veda. The final line may also be construed: "What the Veda thus teaches is truth. If *maṟṟu*, something contrary to this, is *uraikkil*, stated as an alternative meaning, it is *illai*, not true."
+</details>
 </details>
 
 ### ०७३ मरम् पॊदच्चरन्तुरन्दु
@@ -11021,6 +14551,51 @@ Azhwar indicates through this incident in Ramayana, that the Lord in the case of
 - the Lord of the eternal stars or the nitya suris and 6- Our Lord Who won us all over by His action of protecting Sugriva
 
 वरम् कुऱिप्पिल् वैत्तवर्क्कलातु – Being a recipient of the grace of the Lord
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**मुऩ् ओर् नाळ्** = मुऩ्ऩॊरु कालत्तिले  
+**मरम् पॊद** = सम्बसालव्रुहङ्गळ् तुळैबडुम्बडियाग  
+**सरम् तुरन्दु** = अम्बैप् पिरयोगित्तु (अदऱ्‌कुप् पिऱगु)  
+**वालि वीऴ** = वालियाऩवऩ् मुडियुम्बडियुम्  
+**उरम् पॊद** = अवऩदु मार्बिले पॊत्तुम् पडियुम्  
+**सरम् तुरन्द** = पाणत्तैप् पिरयोगित्त  
+**उम्बर् आळि ऎम् पिराऩ्** = तेवादि तेवऩाऩ ऎम्बॆरुमाऩ्  
+**वरम् कुऱिप्पिल्** = (तऩ्ऩुडैय) सिऱन्द तिरुवुळ्ळत्तिले  
+**वैत्तवर्क्कु अलादु** = यारै विषयीगरिक्किऱाऩो अवर्गट्कुत् तविर;  
+**वाऩम् आळिऩुम्** = मेलुलगङ्गट्कु अदिबदिगळायिरुन्दालुम्  
+**यार्क्कुम्** = मऱ्‌ऱवर्गट्कुम्  
+**निरम्बु नीडु पोगम्** = साच्वदमाय्प् पर्बूर्णमाऩ कैङ्गर्यसुगम्  
+**ऎत्तिऱत्तुम्** = ऎव्वऴियालुम्  
+**इल्लै** = किडैक्कमाट्टादु।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+अन्दप् परमबुरुषऩै इरामबिराऩागत् तिरुववदरित्तऩ ऩॆऩ्ऱुसॊल्लि अन्द महानुबावऩाल् तिरुवुळ्ळम्बऱ्‌ऱप्पडादवर्गळ् उत्तमादिगारिगळायिरुन्दालुम् नित्य सुगानुबवत्तिऱ्‌कु उरियरल्लर् ऎऩ्गिऱार्। सप्त सालव्रुक्षङ्गळैत् तुळैत्तदुबोलवे वालियिऩ् मार्बैयुम् पाणत्तिऩाल् तुळैत्तु अवऩुयिरै माय्त्त महानुबावऩदु तिरुवुळ्ळत्ताले विषयीगरिक्कप्पट्टवर्गळुक्कऩ्ऱि मऱ्‌ऱॆवर्क्कुम् नित्यमाऩ मोक्षत्तैप्पॆऱ वऴियिल्लै। मूऩ्ऱाबडियिल्, अलादु = ‘अल्लदु’ ऎऩ्बदु अलदु ऎऩत् तॊक्कि नीट्टल् पॆऱ्‌ऱदु। वाऩम् आऩिलुम् = सिऱन्द ञाऩत्तैयुडैयराय्प् पदिऩाऩ्गु लोगङ्गट्कुम् निर्वाहगराऩ प्रह्मादिगळायिरुन्दालुम् ऎऩ्ऱबडि।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+On a former day He shot an arrow that pierced through the trees; then He shot another through Vāli's chest so that Vāli fell. Our beneficent Lord, who even while incarnate rules the higher worlds - except for those whom He has placed within the choice of His gracious intention, no one, even though he rule heaven itself, can in any way possess the full and everlasting enjoyment.
+
+**Commentary:**
+
+**Word-by-word gloss.** *muṉ oru nāḷ* - once, in the Rāma incarnation, when Sugrīva had become Rāma's friend with fire as witness; *maram pota* - so that the seven śāla trees were bored through; *caram turantu* - He discharged a single arrow, thereby producing great confidence in His friend; *vāli vīḻa* - so that Vāli fell and died; *uram pota* - in order that his chest be pierced; *caram turanta* - He discharged one arrow. *Umpar āḷi* - He who, even in an incarnate condition, rules the upper world; *em pirāṉ* - our great benefactor. *Varam kuṟippil vaittavarkku alātu* - except those whom He has placed in His excellent intention, His disposition of grace; *vāṉam āḷilum* - even if they rule Satyaloka and the other heavens; *nirampu nīṭu pōkam* - enjoyment supreme in fullness and lasting for all time; *ettiṟattum illai* - it cannot be obtained by any means whatsoever.
+
+Sugrīva lacked confidence. Rāma first produced confidence in him and then sent him out to fight Vāli and fulfilled his desire. In the same way, we must place affection in Him so that He may create in us faith and the other dispositions required for attainment. Therefore abandon attitudes such as attachment to other deities and hostility toward this Lord. The thought that one can obtain the supreme goal without becoming the object of His gracious intention will never succeed.
+
+Even those who possess immeasurable sovereignty and yogic power cannot obtain that supreme result without His grace. Conversely, those who possess nothing at all can obtain it through even the slightest pretext that He, in His grace, accepts from them. Therefore affection for Him must be firmly established. The sign of such affection is living under His command. The Vedic scripture that proclaims Him has fully set forth that command.
+
+"Ruler of the upper world." Even while Rāma's complete human self-conception was outwardly operative, He forgot it, as it were, under the force of limitless affection and said to the bird Jaṭāyu, "With My permission, go to the unsurpassed worlds" (*mayā tvaṃ samanujñāto gaccha lokān anuttamān*), thus granting him the supreme abode. Consider what sovereignty belongs to the One who could do this.
+
+"Even if he rules heaven." Do not look at the greatness of worldly or celestial sovereignty and imagine that the supreme abode too must lie in the hands of those who possess it. "By any means." Nor, seeing someone capable of hearing, reflection, and meditation, should one imagine that mokṣa can be attained independently of Bhagavān's favor. "To anyone." Nor should one adopt the mistaken idea of equality among the Trimūrti and suppose that Brahmā and Rudra do not require Viṣṇu's grace. All these possibilities are excluded.
 </details>
 </details>
 
@@ -11154,6 +14729,60 @@ Azhwar indicates here that He is the loving (6) Lord. पऱिन्तु ऎ�
 www.azhwar.org attached to the self for ages will leave along with all their
 
 tendencies.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**वामणऩ्** = उलगळन्द पॆरुयामऩुडैय  
+**अडि इणै** = अडियिणैगळै  
+**अऱिन्दु अऱिन्दु** = उबायमॆऩ्ऱुम् उबेयमॆऩ्ऱुम् तॆरिन्दु कॊण्डु  
+**वणङ्गिऩाल्** = नमस्करित्ताल्  
+**सॆऱिन्दु ऎऴुन्द ञाऩमॊऴि** = परम च्लाक्यमागक् किळर्न्द ञाऩमुम्  
+**सॆल्वमुम्** = पक्तियागिऱ सॆल्वमुम्  
+**सॆऱित्तिडुम्** = परिबूर्णमाग विळैयुम्  
+**मऱिन्दु ऎऴुन्द** = परम्बिक्किळर्न्द;  
+**तॆऩ् तिरैयुळ्** = तॆळिन्द अलैगळैयुडैय तिरुप्पाऱ्‌कडलिले  
+**मऩ्ऩु** = निदय्वासम् सॆय्दरुळ्गिऩ्ऱ  
+**मालै** = सर्वेच्वरऩै  
+**वाऴ्दिऩाल्** = सङ्गीरत्तगम् पण्णिऩाल्  
+**ऎऴुन्द तीविऩैगळ्** = आत्मस्वरूबत्तिले वळर्न्दु किडक्किऱ कॊडु विऩैगळ्  
+**पऱ्‌ऱु अऱुदल्** = वासऩैयुम् मिगादबडि नसित्तुप्पोदल्  
+**पऩ्मैये** = इयऱ्‌कैयेयाम् (अनायाऩमाग नसिक्कुमॆऩ्गै।)
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+परमबुरुषऩुडैय तिरुवुळ्ळम्बऱ्‌ऱल्दाऩे मोक्षसादनमागिल् मुमुक्षुवाऩ अदिगारि सॆय्य वेण्डियदु ऒऩ्ऱुमिल्लैयोवॆऩिल्; अव्वॆम्बॆरुमाऩुडैय तिरुवडित्तामरैगळै वणङ्गुदलुम् अवऩदु तिरुप्पुगऴ्गळै वायार वाऴ्त्तुदलुम् इवऩुक्कुक् कालक्षेबमागक् कडवदु; इवऱ्‌ऱाल् इवऩुडैय पावङ्गळै तॊलैन्दु नल्ल ञाऩबक्तिगळ् तऴैक्कुम् ऎऩ्गिऱार्। ऎम्बॆरुमाऩ् तऩ्ऩुडमैयैप् पॆऱुवदऱ्‌कुत् ताऩे यासगऩाय् निऱ्‌पवऩ् ऎऩ्बदैयुम्, अडियारै आट्कॊळ्ळुमिडत्तिल् वसिष्ट सण्डाळ विबागम् पारामल् ऎल्लार् तलैयिलुम् ऒरु सममागत् तिरुवडिगळै वैत्तु आट्पडुत्तिक् कॊळ्बवऩ् ऎऩ्बदैयुम् सास्त्र च्रवणैत्तालुम् आसार्य उबदेसत्तालुम् नऩ्गु तॆरिन्दुगॊण्डु अत्तिरुवडिगळै वणङ्गिऩाल् ञाऩ सम्बत्तुम् पक्ति सम्बत्तुम् कुऱैविऩ्ऱि उण्डागुम्; तिरुप्पाऱ्‌कडलिले तुयिल्गिऩ्ऱ अप्पॆरुमाऩुडैय तिरुनामङ्गळै वायाले सॊऩ्ऩाल् अवऩैप् पॆऱुदऱ्‌कु प्रदिबन्दगङ्गळायुळ्ळ पावङ्गळ् अवलीलैयाग अऱ्‌ऱॊऴियुम् ऎऩ्गै। पाऩ्मै- इयऱ्‌कै; पावङ्गळै प्रयासप्पट्टुप् पोक्किऩदुबोलागामे तऩ्ऩडैये पोऩदागप् पोमॆऩ्ऱबडि।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+Knowing again and again the truth, if one worships the twin feet of Vāmana, profound knowledge and prosperity will both excel. If one praises Māl who abides in the clear waves that rise and turn upon themselves, evil karmas are uprooted and their grasp falls away: this is their very nature.
+
+**Commentary:**
+
+**Word-by-word gloss.** *aṟintu aṟintu* - knowing each desired result and the way in which the Lord Himself is the means to it; or knowing that, both directly and as the indwelling ruler of other deities, the Lord Himself is the actual giver of the fruits attributed to them. *Vāmaṉaṉ aṭi-iṇai* - the two feet of the Lord who helps even by taking the Vāmana incarnation; *vaṇaṅkiṉāl* - if one takes refuge in them seeking what is desired. *Ceṟintu eḻunta ñāṉam* - knowledge that has risen to fullness, containing the meanings of all śāstras and directed toward the supreme Reality; *celvamum* - prosperity as well; *ciṟantiṭum* - will become excellent. *Maṟintu eḻunta* - rising in overturning waves; *teṇ tirai uḷ* - within the milk-ocean of clear waves; *maṉṉu Māl* - Tirumāl who permanently abides there; *vāḻttiṉāl* - if one sings auspicious praise to Him. *Paṟintu eḻuntu* - being torn up from the root and expelled; *tī viṉaikaḷ* - our evil karmas; *paṟṟu aṟutal* - abandoning the grasp by which they cling to us; *pāṉmaiyē* - this is their natural course.
+
+Statements that one obtains wealth or knowledge by resorting to Agni, Śaṅkara, and others must be understood as referring to the fact that these deities give results only after receiving the power to do so from the Lord. Once you understand this, you may seek the corresponding result directly from the Lord Himself and receive it from Him. Moreover, the result so obtained will not merely be equal to what is obtained through another deity; it will be superior.
+
+Its superiority consists in being greater in its own nature, growing for a long period, producing a special kind of happiness, gradually generating detachment, and finally establishing the recipient in the highest human goal. This is the distinction between a result gained through some other deity and the same class of result gained from Him directly.
+
+"Vāmana" is itself the proof. He measured the whole universe with His foot, took possession of it, and then gave it to Indra. What greater wealth could there be than that? Again, the brahmacarya āśrama is entered precisely for the acquisition of knowledge. Vāmana appeared as a solitary brahmacārin; therefore it is certain that knowledge too arises through His grace. By touching everyone with His lotus foot He removed their sins; when the sins that obstruct knowledge depart, knowledge naturally arises. And one who contemplates the strategy by which He brought the entire universe under His control can, if such a lesser result is sought, acquire even the worldly intelligence by which affairs in the world are mastered.
+
+The traditional reading is *ciṟantiṭum*, "will excel," not *ceṟintiṭum*, "will become dense/full"; earlier teachers therefore explain *ciṟappu* as increase or superiority.
+
+The latter two lines direct one away from lesser results toward mokṣa. Why does the Āḻvār first say "Vāmana" and then speak of the Lord reclining in the milk-ocean? The idea is this. He reclines upon the fitting serpent-couch in the milk-ocean, whose clarity is not diminished however much its waves rise, with a divine body soft as a blossoming flower. We ought simply to experience Him in that form and drown joyfully in that flood of bliss. Is it fitting instead to develop great greed for tiny semblances of pleasure mixed with many sorrows, and thereby make Him rise from His couch and wander about in many ways to satisfy our petitions?
+
+If we pray, He will indeed comply. He will put aside all His majesty, come forth more destitute than the destitute devotee, as it were, and bring our request to completion. Yet such behavior on our part is not beautiful or appropriate to the true nature of the self. Therefore the verse does not merely say "worship Him" in this second half but "praise Him."
+
+"Being uprooted." The root of sin is its residual impression (*vāsanā*). All sins depart together with their vāsanās. Formerly they clung to us as though determined never to let go; now, even if we wanted them to remain, they cannot. See the greatness of service performed without seeking a separate reward. "It is their nature." If acts such as worship of Bhagavān naturally remove our sins even before we ask, then for one who embraces service itself as the goal, without desiring any other result, it is only natural that the service remove the sins obstructing that service. It is likewise natural for the sins themselves to leave. The cessation of the Lord's punitive intention and the arising of His gracious intention are not two independent things; the presence of the latter itself entails the former.
+
+Another explanation takes "knowledge and wealth" here not as worldly goods but as knowledge of Bhagavān and devotion to Bhagavān. For one who has made *bhara-nyāsa* at the Lord's feet, knowledge and devotion arise; and by merely uttering His sacred name, all sins obstructing attainment of Him disappear.
 </details>
 </details>
 
@@ -11316,6 +14945,50 @@ separation from the Lord
 
 well as all those who follow him)
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**ऒऩ्ऱि निऩ्ऱु** = मऩम् सलियामल् निलैत्तु निऩ्ऱ  
+**नल् तवम्** = विलक्षणमाऩ तबस्सै (अदावदु कर्मयोगत्तै)  
+**ऊऴि ऊऴिदोऱु ऎलाम् सॆय्दु** = पलबल जन्मबरम्बरैगळिले अनुष्टित्तु  
+**अवऩ् कुणङ्गळ्** = अप्पॆरुमाऩुडैय तिरुक्कुणङ्गळै  
+**निऩ्ऱु निऩ्ऱु उळ्ळि** = सात्मिक्क सात्मिक्क अनुसन्दित्तु  
+**उळ्ळम् तूयर् आय्** = कल्मषमऱ्‌ऱ नॆञ्जै युडैयराय्  
+**सॆऩ्ऱु सॆऩ्ऱु** = मेल्मेल् पडिगळिले एऱि (च्रवणम् मननम् निदित्यासदम् ऎऩ्गिऱ पर्वङ्गळिऱ्‌ सॆऩ्ऱु)  
+**उम्बर् उम्बर् उम्बर् आय् अऩ्ऱि तेवदेवर्** = परबक्ति युक्तराय् परज्ञान युत्तराय् परम पक्तियुन्दराय् इप्पडि यॆल्ला माऩाल्लदु  
+**तेवदेवर्** = (मऱ्‌ऱबडि) तेवदेवरायिरुन्दालुम्  
+**ऎङ्गळ् सॆम् कण् मालै** = सॆन्दामरैक् कण्णाले ऎम्मै विषयीगरित्तरुळुम् पॆरुमाऩै  
+**यावर् काणवल्लर्** = यार् काणक्कूडियवर्गळ्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+विसालमाऩ विषयान्दर वऴिगळिले ओडक्कडवदाऩ नॆञ्जै अवऱ्‌ऱिल् निऩ्ऱुम् वरुन्दि मीट्टुप् पगवत्विषयत्तिले निलै निऱुत्ति नॆडुङ्गालम् कर्मयोगत्तै यनुष्टित्तु अव्वॆम्बॆरुमाऩुडैय तिरुक्कल्याण कुणङ्गळै क्रमेण अनुसन्दित्तु, आगविप्पडि कर्मयोगानुष्टानत्तालुम् कुणानुसन्दानत्तालुम् मऩम् परिसुत्तमागप् पॆऱ्‌ऱु, क्रमत्तिल् अनवरदबावऩैयळविऱ्‌ सॆऩ्ऱु परमबक्ति तलैयॆडुत्तुप् परमबदत्तिऱ्‌ सॆऩ्ऱु सरणागदवत्सलऩाऩ पुण्डरीगाक्षऩै सेविक्कप्पॆऱला  मत्तऩैयॊऴिय वेऱु ऎव्वऴियाले अवऩै साक्षात्करिक्क मुडियुम्? ऎऩ्गिऱार्। ऎङ्गळ् पॆरुमाऩै यॆऩ्ऱावदु, ऎङ्गळीसऩै यॆऩ्ऱावदु अरुळिच्चॆय्यादु “ऎङ्गळ् सॆङ्गण्मालै” ऎऩ्ऱरुळिच् चॆय्द तऩ् उट्करुत्तैप् पॆरिय वाच्चाऩ्बिळ्ळै यरुळिच्चॆय्गिऱार्। काण्मिऩ्- *जिदन्दे पुण्डरीगाक्ष* ऎऩ्गिऱबडिये रुसिये तॊडङ्गिप् परमबक्ति पर्यन्दमाग अत्तलैयिल् विसेष कडाक्षत्ताले सित्ति यॆऩ्ऱु तोऱ्‌ऱुगैक्कागच् चॆङ्गण्माल् ऎऩ्ऱदु ऎऩ्ऱु।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+Who can behold our red-lotus-eyed Māl unless, fixing themselves on Him, they remain steady, perform excellent austerity through age after age, dwell successively in the stages of hearing and reflection, contemplate His qualities until the heart becomes pure, advance again and again in meditation, become venerable even to the gods, and rise ever higher and higher in that sustained loving vision?
+
+**Commentary:**
+
+**Word-by-word gloss.** *oṉṟi* - placing the mind upon red-eyed Māl; *niṉṟu* - remaining without swerving toward another object; *ūḻi ūḻi tōṟu elām* - always, through many births; *nal-tavam ceytu* - performing karma-yoga and the like without desire for fruit. *Niṉṟu niṉṟu* - successively abiding in the stages of hearing (*śravaṇa*), reflection (*manana*), and mature understanding (*pāṇḍitya*); *avaṉ kuṇaṅkaḷ uḷḷi* - mentally investigating His auspicious qualities; *uḷḷam tūyarāy* - purifying the mind with obligatory duties as auxiliaries. *Ceṉṟu ceṉṟu* - repeatedly renewing meditation day by day; *tēva-tēvarāy* - becoming worthy of worship even by the gods, rather than, like those gods, directing devotion toward some additional fruit; *umpar umpar umpar āy aṉṟi* - unless one advances higher and higher, with the practice becoming suitable, deeply assimilated, extending for a long period, taking the form of love, and becoming like direct vision; *eṅkaḷ ceṅkaṇ Mālai* - the red-lotus-eyed Lover who bestows such grace even on us; *yāvar kāṇa vallar* - who otherwise can acquire the ability to behold Him? There is no other way within this bhakti-yoga discipline.
+
+Do not imagine that by worshiping other gods for intermediate results, obtaining their vision, and then asking them for a boon, one can easily gain the vision of the Supreme Lord. To behold Him through the path of bhakti one must steadily perform karma-yoga and jñāna-yoga without selfish desire, gradually acquire fitness, remain for a long time in meditation, and bring it to completion without interruption.
+
+For instruction, it is essential to resort to an ācārya - the sort described in the traditional expression "the Lord clad in yellow garments came as the teacher of Brahman." Once knowledge has arisen through that path, one must enter the corresponding discipline; why then go and seek other deities? Those who are to become "gods of the gods" cannot attain that by worshiping ordinary gods. One must instead bow to the Lord of those gods and proceed step by step under Him.
+
+"Our red-eyed Māl." Because He is *Māl*, one passionately attached to His devotees, because He watches carefully to see who is holding fast to Him, and because unlike in the matter of lesser fruits He is not indifferent in this supreme matter, there is no reason to leave Him and ask another deity. His extraordinary generosity is evident from the fact that He grants the supreme abode even to destitute persons like us without demanding bhakti-yoga as a prerequisite.
+
+One cannot object, "Then why does He not also bestow full bhakti immediately in the same way?" The very nature of that desired state prevents it. Saṃsārin jīvas are joined to weak, defective bodies. For devotion to become assimilated into such a condition, it must be produced gradually. Even Mādhava does not choose to overturn the intrinsic capacities of things arbitrarily.
+
+Some construe the text as "the red-eyed Māl who is the God of gods." Others take "even if they are gods of gods, [they must seek] our red-eyed Māl." *Umpar umpar umpar āy* is also explained as being endowed successively with *parabhakti*, *parajñāna*, and *paramabhakti*. One should consider whether the "seeing" spoken of here is vision in this life or vision in the supreme abode. Vision in the supreme abode belongs to prapannas too; this is clear even in the older commentaries. The remaining details may be examined in the same way.
+</details>
 </details>
 
 ### ०७६ पुन् पुलवऴियडैत्तु
@@ -11435,6 +15108,58 @@ prevent even any tendencies from rising).
 नल् पुल वऴि तिऱन्तु - opening the spiritual avenues (towards Aatma and Paramaatma)
 
 राजवित्3या राजकु3ह्यम् पवित्रमित3मुत्तमम् (Geetha 9-2) "This is the royal science, royal mystery, the supreme purifier".
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**पुल्** = क्षुत्रङ्गळाऩ  
+**पुलऩ् वऴि** = सप्तादिविषयङ्गळिले इन्दिरियङ्गळ् ओडुवदऱ्‌कुरिय वऴियै  
+**अडैत्तु** = अडैत्तु  
+**अरक्कु इलच्चिऩै सॆय्दु** = (विषयमार्न्द त्वारत्तिले) अरक्कु मुत्तिरैयिट्टु  
+**नऩ् पुलऩ् वऴि तिऱन्दु** = सत्विषय मार्क्कत्तैत् तिऱन्दु विट्टु  
+**ञाऩम्** = ञाऩमागिय  
+**नल्सुडर्** = विलक्षमाऩ प्रबैयै  
+**कॊळी इ** = कॊळुत्ति (ञाऩत्तै नऩ्गु पिरगासिक्कच् चॆय्दु)  
+**ऎऩ्बु इल्** = ऎलुम्बु वीडागिय सरीरम्  
+**ऎऩ्गि** = सिदिलमागि  
+**नॆञ्जु उरुगि** = नॆञ्जु उरुगि (इप्पडिप्पट्ट निलैमैयिल्)  
+**उळ् कऩिन्दु** = नॆञ्जु उरुगि (इप्पडिप्पट्ट निलैमैयिल्)  
+**उऩ् कऩिन्दु ऎऴुन्ददु ओर् अऩ्बिल् अऩ्ऱि** = परिबक्कुवमाय्क् किळर्न्द यिलक्षणमाऩदॊरु प्रेम मुण्डाऩलल्लदु  
+**आऴियाऩै** = तिरुवाऴियैक् कैयिलेन्दिऩ पॆरुमाऩै  
+**यावर् काणवल्लर्** = यार् काणक्कूडियवर्गळ्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+क्षुत्र विषयङ्गळैप् पऱ्‌ऱियोडुगिऱ इन्दिरियङ्गळिऩ् ओट्टत्तैत् तडुत्तु अव्विषयमार्क्कमे पुल्मूडिप् पोम्बडि अडैत्तु अरक्कु मुत्तिरैयिट्टु वासऩैयुम् मऱुवलिडादबडि पण्णि, विलक्षण विषयत्तिल् इन्द्रियङ्गळैप् परवविट्टु विलक्षणमाऩ ज्ञानप्रबैयै नऩ्ऱाग विळक्कि ऎम्बॆरुमाऩुडैय स्वरूबरूब कुणविबूदिगळै स्वज्ञानत्तुक्कु विषयमाक्कि, अस्तिमयमाऩ सरीरम् सिदिलमाय् ह्रुदयम् उरुगिक् कऩिन्द प्रेम मुण्डाऩवल्लदु सक्रबाणियाऩ ऎम्बॆरुमाऩै यार् साक्षात्करिक्कवल्लर्?- “ऎप्पोदुङ् गैगऴला नेमियाऩ् नम्मेल् विऩैगडिवाऩ्” ऎऩ्गिऱबडिये- विषयान्दरङ्गळिले अवगाहिप्पदऱ्‌कु अडियाऩ पाबत्तैयुम् ऎम्बॆरुमाऩ् तिऱत्तिल् वैमुक्कियत्तुडऩिरुक्कैक्कु हेदुवाऩ पाबत्तैयुम् कैयिल् तिरुवाऴियाले इरु तुण्डमाग वॆट्टि, कैयुन् दिरुवाऴियुञ् जेर्न्द सेर्त्तियैक् काट्टित् तऩ् विषयमाऩ पक्तियै वळरच्चॆय्द अप्पॆरुमाऩै नाऩ् कण्डाप्पोऩे वेऱुयार् काणवल्लारॆऩ्ऱवाऱु। पुऩ्बुलवऴिगळिल् अरक्किलच्चिऩै (सील्) वैक्क मुडियुमो वॆऩ्ऩिल्; मऱुबडियुम् अन्द वऴि काणवॊण्णादबडि नऩ्ऱाग अदऩै मऱन्दु ऎऩ्ऱबडि, ऎऩ्बिलॆऩ्गि = ऎऩ्बु- ऎलुम्बु; ऎलुम्बुगट्कु, इल्- इरुप्पिडम्, सरीरम् ; अदु ऎऩ्गुमो वॆऩिल् “कडल्निऱक्कडवुळॆन्दैयरवणैत्तुयिलुमा  कण्डु, उडलॆऩक् कुरुगुमालो” ऎऩ्ऱारे तॊण्डरडिप् पॊडियाऴ्वार्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+Closing the paths that lead to base objects and sealing them as with lacquer, opening the path to the excellent object, kindling through knowledge the good radiance of the self, until the bony frame grows lean, the heart melts, and the inner mind ripens - apart from the unique love that rises in this way, who can behold the Bearer of the discus?
+
+**Commentary:**
+
+**Word-by-word gloss.** *puṉ-pulam* - petty or inferior objects; *vaḻi aṭaittu* - closing the pathways of the senses that run toward them; *arakku ilacciṉai ceytu* - sealing them with the "lacquer" of firm determination. *Nal-pulam* - the excellent object; *vaḻi tiṟantu* - opening the pure mind, which is the path to it; *ñāṉam* - by jñāna-yoga; *nal-cuṭar* - the jīva-self, whose nature is consciousness and bliss; *koḷīi* - making it shine forth. *Eṉpil eḷki* - the skeletal frame becoming emaciated; *neñcu uruki* - the heart melting; *uḷ kaṉintu* - the mind becoming ripe; *eḻuntatu ōr aṉpil aṉṟi* - except through the incomparable love that then rises ever more strongly; *āḻiyāṉai kāṇa yāvar vallar* - who can behold the discus-bearing Lord by any other path?
+
+"Closing the path to base objects." One must practice the yogic limb called *pratyāhāra* and prevent the senses from running toward their objects. "Sealing it with lacquer." The Upaniṣadic principle says that objects are stronger than the senses. Even when the senses have been brought under control, external objects can still pull them outward. Therefore the doorway must be sealed so it cannot reopen. If the mind and the faculty of determination are mastered, the objects can do nothing. One must repeatedly reflect on the defects present in all sense-objects, establish a firm determination to turn away, and eradicate even their residual impressions.
+
+"Opening the path to the good object." The mind is the pathway by which the excellent reality that must necessarily be known - the self - is seen; this is familiar from expressions such as "when the impurity of the mind has departed." Any self can be apprehended only by a purified mind, not by the external senses.
+
+"The good flame of knowledge." The adjective "good" indicates that the self, whose very nature is consciousness, is favorable and blissful. *Jñāna* here means jñāna-yoga.
+
+Some interpret the second line differently: making Bhagavān the object of the senses and kindling the flame of knowledge concerning the Lord's essential nature, form, qualities, and manifestations. In the introductory remarks the earlier teachers too take this pāsuram as related to jñāna-yoga; therefore the present commentary explains the line primarily with reference to realization of the jīva. If the entire pāsuram is taken as describing the direct practice of bhakti-yoga, the alternative explanation is also suitable. Even one who practices karma-yoga alone must sit in a yogic posture and contemplate in order to see the self. Thus the first two lines may also be taken as elaborating the "excellent austerity" of the preceding verse.
+
+The compounds containing *pulam* may be divided as *pulam vaḻi*, where *pulam* means an object; hence the explanation "inferior object" and "superior object." Some divide them as *pulaṉ vaḻi*, "the path of the sense faculty." In that case one may still interpret the referent as the object or, equally, as the sense organ itself.
+
+"In the bones." *Eṉpu* means bone. *Il* can mean the place in which it is found, hence the body. Why say "the abode of bones" rather than simply "body"? To imply that the body has become so dried through discipline that almost nothing remains but the bones. *Neñcu* is the heart; *uḷ* is the internal organ, the mind.
+
+"In love." The meditation born from the repeated inward recollection spoken of previously must grow until it takes the form of love. "The Bearer of the discus." Everything may indeed become possible through the grace of the divine discus, the presiding deity of the mind; nevertheless, on the path here under discussion, time and strenuous effort are unavoidable. Thus the pāsuram establishes that direct vision of the Lord in this world is not obtained without great exertion.
 </details>
 </details>
 
@@ -11597,6 +15322,55 @@ www.azhwar.org
 
 नराज्जातानि तत्वानि नाराणीति ततो वितु3
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**ऎट्टुम् ऎट्टुम् ऎट्टुम् आय्** = इरुबत्तिऩाऩ्गु तत्तुवङ्गळुक्कु निर्वाहगऩायुम्  
+**ओर् एऴुम् एऴुम् आय्** = सप्तत्वीबङ्गळुक्कुम् स्पद कुलबर्वदङ्गळुक्कुम् स्पद सागरङ्गळुक्कुम् निर्वाहगऩावुम्  
+**ऎट्टुम् मूऩ्ऱुम् ऒऩ्ऱुम् आगि निऩ्ऱ** = त्वारदसादित्यर्गळुक्कु अन्द रात्मावायुमिरुक्किऱ  
+**आदि तेवऩै** = परमबुरुषऩै  
+**ऎट्टियैप् पोदमोडु इरञ्जि निऩ्ऱु** = साष्टाङ्गप्रणामम् पण्णि  
+**अवळ् पॆयर् ऎट्टु ऎऴुत्तुम्** = अव्वॆम्बॆरुमाऩुक्कु वासगमाऩ तिरुवष्टाक्षरमन्द्रत्तै  
+**ओदुवार्गळ्** = अनुसन्दिक्कुमवर्गळ्  
+**वाऩम् आऩ वल्लर्** = परमबदत्तै आळवल्लवर्गळावर्
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+ऎट्टुम् ऎट्टुम् ऎट्टुमाय् = मूवॆट्टु इरुबत्तिऩाऩ्गु; करुमेन्दिरियङ्गळ् ऐन्दु; ञाऩेन्दिरियङ्गळ् ऐन्दु; सप्तादि विषयङ्गळ् ऐन्दु; निलम् नीर् मुदलिय पूदङ्गळ् ऐन्दु; मनस् , महान्, अहङ्गारम्, प्रक्रुदि - आग इरुबत्तिऩाऩ्गु तत्तुवङ्गळुण्डिऱे; अन्दत् तुवङ्गळुक्कु अन्दरात्मावायिरुक्कुम्बडियैच् चॊल्लुगिऱदु। (ओर् एऴुम् इत्यादि। “जम्बूत्वीबम् मुदलिय एऴु तीवुगळॆऩ्ऩ, एऴु कुलबर्वदङ्गळॆऩ्ऩ, एऴु कडल्गळॆऩ्ऩ इवऱ्‌ऱुक्कु निर्वाहगऩॆऩ्गिऱदु। ऎट्टुम् मूऩ्ऱुम् ऒऩ्ऱुम् कूडिऩाल् पऩ्ऩिरण्डाम्; त्वादसादित्यर्गळुक्कु अन्दर्यामियाऩव ऩॆऩ्ऱबडि, इप्पडिप्पट्ट सर्वजगत्कारणबूदऩाऩ ऎम्बॆरुमाऩै अष्टाङ्ग प्रमणामबूर्वमाग आच्रयित्तुत् तिरवष्टाक्षरत्तै ओदुमवर्गळ् परमबदत्तै आळप्पॆऱुवार्गळॆऩ्गिऱार्। ऎट्टिऩाय पेदमोडिऱैञ्जुगैयावदु- “मऩोबुत्ति॥॥।पञ्जमम्” ऎऩ्ऱबडि साष्टाङ्गप्रणामम् पण्णुगै। पेदम् - पेदमॆऩ्ऱ वडसॊल् विगारम्। पेदमावदु प्रगारम्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+He stands as eight and eight and eight, as seven and seven and seven, as eight, as three, and as one - the Primal Lord. Those who bow to Him with the distinctions that make up the eightfold surrender, stand without seeking another means, and recite the eight syllables that are His name, are capable of ruling the supreme heaven itself.
+
+**Commentary:**
+
+**Word-by-word gloss.** *oru eṭṭum eṭṭum eṭṭum āy* - becoming the twenty-four principles in three sets of eight; *oru ēḻum ēḻum ēḻum āy* - becoming the twenty-one worlds in three sevens; *eṭṭu mūṉṟum oṉṟum* - appearing as an eightfold division of reality, a threefold division, and one ultimate Reality; *āki niṉṟa āti tēvaṉai* - the Lord, cause of all, who stands in these manifold modes. *Eṭṭiṉ āya pētamōṭu* - with the distinctions constituted by eight; *iṟaiñci niṉṟu* - bowing in surrender and remaining without entering another means; *avaṉ peyar* - the expression that directly names Him; *eṭṭu eḻuttum* - the sacred Aṣṭākṣara; *ōtuvārkaḷ* - those who learn, recite, and repeat it; *vāṉamē āḷa vallar* - they are capable of ruling the supreme abode itself; Paramapada comes under their possession.
+
+One may attain Paramapada by properly bowing to Tirumāl, Lord of both manifestations of His glory. Bhakti-yoga is sufficient even for beholding Him here only after enormous exertion. For those who have entered prapatti, the supreme abode itself becomes as though held in the hand. Therefore, since there is a fitting path by which the knot called birth may be cut, you need not be anxious.
+
+"Eight, eight, and eight." There is no inherent reason why the twenty-four insentient principles must be divided into three eights. The poetic purpose is to prepare for the "eight syllables" later in the verse. Yet one may also give a conceptual explanation. When one counts the five qualities beginning with sound, one can join to them the ear, nose, and tongue, which apprehend only those corresponding qualities, making one group of eight; the other sense faculties, which apprehend substance together with qualities, together with the organs of action, can supply the remaining groups. Or one may simply recall the familiar "eight prakṛtis" - primordial matter, mahat, ahaṃkāra, and the five great elements - and divide the remaining sixteen into two groups of eight for verbal elegance.
+
+"Seven and seven and seven." One seven consists of the upper worlds from Bhūloka to Satyaloka. A second seven consists of the subterranean regions situated one below another within the cosmic earth - Atala, Vitala, Sutala, Rasātala, Talātala, Mahātala, and Pātāla - which are enjoyment-realms of asuras, rākṣasas, and the like. The third group of seven may be the hell-realms such as Raurava, counted under the Brahma-sūtra's indication "and seven also," lying below the great waters beneath the entire earth. According to subdivisions, the *Viṣṇu Purāṇa* and other texts enumerate these in larger numbers, and some passages speak of twenty-one in total. Others interpret the three sevens as the seven islands, seven family-mountains, and seven oceans.
+
+"Eight, three, and one." Brahman or the totality of reality can be divided in eight ways, in three ways, and finally comprehended as one. When the enumeration is primordial prakṛti, nitya-vibhūti, time, bound selves, liberated selves, eternal selves, dharma-bhūta-jñāna, and Paramātman, there are eight. When divided according to the Upaniṣadic teaching "the experiencer, the experienced, and the impeller," there are three: sentient, insentient, and Lord. When all are understood as modes forming the body of the Lord, Brahman qualified by all modes is the single ultimate Reality.
+
+Alternatively, "eight and three" may denote means, while "one" denotes the one goal, in accordance with the principle that distinct alternatives can yield an equivalent result. The eight may be aṣṭāṅga-yoga as culminating in *parabhakti*; the three may be forms of prapatti - *sva-niṣṭhā*, *ukti-niṣṭhā*, and *ācārya-niṣṭhā* - or the three forms of surrender, of one's essential self, burden, and fruit. Some also take the expression as referring to the twelve Ādityas divided as eight, three, and one, or as an allusion to the twelve-syllabled mantra.
+
+"Bow with the distinctions made of eight." If *iṟaiñcutal* is understood simply as prostration, the eight distinctions may be the eight-limbed prostration. A traditional verse describes it: placing the four limbs and the head upon the ground like a tortoise and directing the three internal faculties - mind, intellect, and self-reference - toward the Lord. Together these make eight.
+
+Alongside that inherited explanation, another is possible. The five limbs of surrender are: resolve to act favorably (*ānukūlya-saṅkalpa*), abandonment of what is unfavorable (*prātikūlya-varjana*), great trust (*mahā-viśvāsa*), choosing the Lord as protector (*goptṛtva-varaṇa*), and helplessness (*kārpaṇya*). Together with the three acts of self-surrender - surrender of the self, surrender of the burden, and surrender of the fruit - the act of prapatti can be spoken of as having eight divisions. When the internal subdivisions of surrender are not separately counted, the same prapatti is described as *ṣaḍaṅga-yoga*, the six-limbed means. By introducing prapatti here, the Āḻvār teaches that one need not labor in the difficult path of bhakti described below.
+
+"His name." Because what exceeds the name is common to many mantras, the Aṣṭākṣara is called simply "the name" to show the primacy of the divine name. The verse says "having bowed" first and then adds "and the eight syllables" with the conjunction. This suggests that the Aṣṭākṣara is not here being treated as the formal mantra by which prapatti itself is performed. Rather, since knowledge of one's essential servitude arises through the Aṣṭākṣara, the mantra is to be recited throughout life so that this knowledge of *śeṣatva* remains continuously present. In that understanding, the Dvaya or a similar mantra may serve as the formal prapatti-mantra. The connective particle in "the eight syllables also" can further include all scriptures concerning Bhagavān.
+
+Earlier teachers also say that from this pāsuram onward the Āḻvār teaches Bhagavad-worship in the manner of the Itihāsas and Purāṇas, and that the next pāsuram points to the auspicious divine body required as the support of such worship.
+</details>
 </details>
 
 ### ०७८ शोर् विलाद
@@ -11746,6 +15520,49 @@ www.azhwar.org
 
 "Whether seated, lying down or somewhere standing, we hold the mantra "namo Naaraayanaaya" alone as the means.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**नीर्** = तिरुप्पाऱ्‌कडलिले  
+**अरा अणै** = तिरुवऩन्दाऴ्वाऩागिऱ पडुक्कैयिले  
+**किडन्द** = कण् वळर्न्दरुळ्गिऱ  
+**निऩ्मलऩ्** = अगिल हेयप्रत्यनीगऩाऩ ऎम्बॆरुमाऩुडैय  
+**नलम् कऴल्** = नऩ्मैबॊरुन्दिय तिरुवडिगळै  
+**आर्वमोडु** = अऩ्बुडऩ्  
+**इऱैञ्जि निऩ्ऱु** = अच्रयित्तु  
+**सोर्वु इल्लाद कादलाल्** = विषयान्दरप्पऱ्‌ऱिऩाल् तळराद कादलोडु  
+**तुडक्कु अदु मऩत्तर् आय्** = विच्चेदमिल्लामल् एगान्रमाऩ मऩमुडैयवर्गळाय्  
+**अवळ् पॆयर् ऎट्टु ऎऴुत्तुम्** = अव्वॆम्बॆरुमाऩुक्कु वासगमाऩ तिरुवष्टाक्षरमन्द्रत्तै  
+**वारम् आग** = इदुवे नमक्कुत् तञ्जम् ऎऩ्गिऱ अत्यवसायत्तोडु  
+**ओदुवार्गळ्** = अनुसन्दिक्कुमवर्गळ्  
+**वाऩम् आऩ** = परमबदत्तै आळ्वदऱ्‌कु  
+**वल्लर्** = समर्त्तरावर्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+ऒरुवऩ् पगवत्विषयत्तिल् मिक्क प्राण्यमुडैयऩायिरुन्दालुम् अवऩुक्कु विष्यान्दरप्पऱ्‌ऱुम् सिऱिदु किडक्कुमागिल् अदुवाऩदु पगवत् विषयप्रवण्यत्तै विरैविल् कुलैत्तुविडुम्। अङ्ङऩल्लामल् पगवत्विषयमॊऩ्ऱिलेये एगाक्रमाऩ कादलाऩदु सोर्विलाद कादलॆऩप्पडुम्। अप्पडिप्पट्ट प्रेमत्तिऩाल् पगवदनुसन्दानम् माऱाद नॆञ्जैयुडैयराय्क् कॊण्डु,  क्षीरसागर सेषसायियिऩुडैय तिरुवडिगळै पोक्यदाबुत्तियोडे आच्रयित्तुत् तिरुवष्टाक्षारत्तै अऩ्बुडऩ् अदिगरिक्कवल्लवर्गळ् परमबदत्तुक्कु निर्वाहगरागप् पॆऱुवार्गळ्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+With unfailing love and a mind whose bond does not loosen, eagerly surrendering to the delightful feet of the stainless Lord who reclines upon the serpent-couch in the waters, and remaining there, those who regularly recite the eight syllables that are His name are indeed capable of ruling the supreme heaven.
+
+**Commentary:**
+
+**Word-by-word gloss.** *nīr arā-aṇai kiṭanta* - reclining in the ocean upon the serpent that serves as His bed; *niṉmalaṉ* - the supremely pure Lord; *nalam kaḻal* - His delightful, auspicious feet; *ārvamōṭu* - with intense longing to obtain Him alone; *iṟaiñci* - performing prapatti; *niṉṟu* - remaining without entering another means. *Cōrvu ilāta kātalāl* - through love that never weakens; *tuṭakku aṟā maṉattarāy* - having minds whose bond with Him does not break; *avaṉ peyar eṭṭeḻuttum* - the sacred Aṣṭākṣara containing His divine name; *vāramāka ōtuvārkaḷ* - those who repeat it in a regular, ordered manner; *vāṉam āḷavē vallar* - they are capable even of ruling Paramapada.
+
+For prapannas who expect mokṣa when they are released from the body, pleasure and pain still occur during the remaining lifetime as results of karmas that have already begun to bear fruit. By the principle expressed in the Lord's words, "When I desire to show special favor to someone...," difficulties such as loss of wealth or separation from relatives may sometimes be brought about by the Lord Himself from a disposition of grace. Blind people, even if outwardly living correctly, become resentful in such times. With ego and possessiveness they think, "It is improper that He should treat me like this," and step by step lose their love for Him.
+
+The Āḻvār says "with love that does not weaken" to teach the opposite: one should rejoice that evil karmas are being exhausted and remain in love. When love does not diminish, the bond too remains firm; hence "with minds whose bond does not break." The thought also includes the opposite danger: if periods of prosperity and power arise, the mind must not run toward those things and their associated persons and possessions and thereby forget Him.
+
+Some interpret the pāsuram not specifically of prapannas but more generally of those engaged in Bhagavad-worship. In that case, the Aṣṭākṣara is understood as one of the mantras required in the discipline of bhakti.
+</details>
 </details>
 
 ### ०७९ पत्तिनोडुपत्तुमाय् ऒरेऴिनोडॊरॊन्बदाय्
@@ -11880,6 +15697,51 @@ www.azhwar.org
 His divine births
 except for those who know in truth
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**पत्तिऩोडु पत्तुम् आय्** = पत्तु तिक्कुगळुक्कुम् पत्तु तिक्पालगर्गळुक्कुम् अन्दर्या मियाय्  
+**ओर् एऴिऩोडु ओर् ऒऩ्बदु आय्** = सप्तस्वरङ्गळॆऩ्ऩ नवनाट्य रसङ्गळॆऩ्ऩ इवऱ्‌ऱुक्कुप् प्रवर्त्तगऩाय्  
+**पत्तु नूल् तिसै कण् निऩ्ऱ** = पदिऩाऩ्गु वगैप्पट्ट  
+**नाडु** = लोगङ्गळिलुळ्ळवर्गळ्  
+**पॆऱ्‌ऱ** = पॆऱक्कूडिय  
+**नऩ्मै आय्** = नऩ्मैक्काग  
+**पत्तिऩ् आय तोऱ्‌ऱमोडु** = तसावदारङ्गळोडु (आविर्प्पवित्तु)  
+**आऱ्‌ऱल्मिक्क** = पॊऱुमैयिऩाले पूर्णऩाऩ  
+**ओर् आदि पाल्** = ऎम्बॆरुमाऩ् विषयत्तिले  
+**पक्तर् आमवर्क्कु अलादु** = क्तियुडैयवरायिरुप्पवर्गळुक्कऩ्ऱि (मऱ्‌ऱैयोर्क्कु)  
+**मूर्त्ति** = मोक्षबुरुषार्त्तम्  
+**मुऱ्‌ऱल् आगुमे** = परिबक्वमागुमो?
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+पत्तु तिक्कुगळुक्कुम् अवऱ्‌ऱुक्कु अत्यक्षर्गळाऩ तेवर्गळ् पदिऩ्मर्क्कुम् निर्वाहगऩाय्, सप्तस्वरङ्गळुक्कुम् ऒऩ्बदु  नाट्टिय रसङ्गळुक्कुम् निर्वाहगऩाय्, पदिऩाऩ्गु वगैप्पट्ट उलगङ्गळि लुळ्ळार्क्कु पोक्यऩागैक्काग तसावदारङ्गळ् सॆय्दरुळि अव्ववदारङ्गळिल् संसारिगळ् पण्णुम् परिबवङ्गळैयॆल्लाम् पॊऱुत्तु रक्षिक्कुमवऩाऩ ऎम्बॆरुमाऩ् तिऱत्तिल् पक्तियुळ्ळवर्गळायिरुप्पार्क्कल्लदु मोक्षबलम् पक्कुवमागैक्कु वऴियिल्लै। पदिऩाऩ्ऱिसैक् कण्निऩ्ऱ = पत्तोडु कूडिय नाऩ्गु - पदिऩाऩ्गु; तिसै - प्रगारम्; पदिऩाऩ्गु वगैयिलेयिरुक्किऱ नाडुगळावऩ - सदुर्त्तस पुवऩङ्गळ्। आगुबॆयराल्, नाट्टिलुळ्ळवर्गळॆऩप् पॊरुळ्बडुम्। अवर्गळ् पॆऱुम् प्रयोजनमागैक्काग- (अदावदु) पयऩ् पॆऱ्‌ऱोमॆऩ्ऱु कळित्तु अनुबविप्पदऱ्‌काग; मीऩोडामै केऴलरि कुऱळाय् मुऩ्ऩुमिरामऩाय्त् ताऩाय्प् पिऩ्ऩुमिरामऩाय्त् तामोदरऩाय्क् कऱ्‌कियुमाऩाऩ्” ऎऩ्गिऱबडिये तसावदारङ्गळ् सॆय्दरुळिऩ सर्व जगत्कारणबूदऩऩाऩ ऎम्बॆरुमाऩ् तिऱत्तिले नऩ्ऱियऱिवुडैयार्क्कऩ्ऱि मऱ्‌ऱैयोर्क्कु मोक्षबलऩ् पक्कुवमाग वऴियिल्लै। आऱ्‌ऱल् मिक्क - आऱ्‌ऱलावदु पॊऱुमै; *अवजानन्दु माम् मूडा:* ऎऩ्ऱबडि संसारिगळ् पलवगैगळिले तिरस्कारङ्गळ् पण्णिऩालुम् अवऱ्‌ऱैक् कणिसियादु पॊऱुमै पाराट्टुबवऩॆऩ्गै।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+As ten together with ten, as one seven together with one nine, He has appeared in manifold incarnations - the good fortune obtained by the worlds that stand in the fourteen regions. Those manifestations arise through the devotion of their inhabitants, and the Primal Cause is great in His incomparable forbearance. Can liberation ever ripen for any except those who become devoted to Him?
+
+**Commentary:**
+
+**Word-by-word gloss.** *pattiṉōṭu pattum āy* - becoming one ten together with another ten; *oru ēḻiṉōṭu oru oṉpatu āy* - with another seven and another nine. *Pattiṉāṉṟu isaikkaṇ niṉṟa nāṭu* - the countries or worlds situated in the fourteen regions; *peṟṟa naṉmai āy* - being the good fortune they obtained. *Pattiṉ āya tōṟṟamōṭu* - appearing in incarnations brought about, as it were, by the devotees' devotion; *oru āṟṟal mikka āti-pāl* - toward the Primal One who excels in unparalleled patience and forbearance; *pattar āmavarkku alātu* - apart from those who become His devotees; *mutti muṟṟal ākumē?* - can liberation become fully ripe? It cannot.
+
+Earlier teachers take the first line as referring to the ten directions, ten guardians of the directions, seven notes beginning with niṣāda, and nine rasas beginning with śṛṅgāra. Their intention is that, because the universe is the Lord's body, all these too may be called Him. They interpret "being the good" as "for the welfare [of the world]."
+
+Here, however, the introduction has stated that the focus is upon incarnations. Accordingly, the first line is taken as enumerating thirty-six manifestations. The second line then says that these manifestations constitute the fortune obtained by the worlds. *Naṉmaiyāy* is joined with the *āy* in *pattiṉāy*. The phrase that literally expands "fourteen" is *pattiṉāṉṟu isaikkaṇ niṉṟa*. Since the incarnations have already been indicated in the first line, *pattiṉāya* in the third line should not be read as "tenfold" but as "arising from devotion" - that is, brought about through the devotion of the great persons living in those times.
+
+Thus the third line describes incarnation as universally enjoyable, as occurring in response to the devotees' love, and especially as displaying supreme forbearance. The point is that, compared with His transcendent condition, the incarnate state makes Him even more approachable by persons burdened with faults.
+
+What are the thirty-six incarnations indicated in the first line? They are the same group referred to earlier in pāsuram 4 by the expression "three and thirty-six." Sages have said, "All the forms beginning with Padmanābha are manifestations of the *vibhava* mode; they are counted principally as thirty-six," and again, "The forms beginning with Padmanābha are differentiated into thirty-six divisions." The qualification "principally" implies both that other incarnations exist and that these are being singled out because of a special importance. Therefore this does not contradict the earlier count of thirty-nine. To show the special status of the ten famous incarnations, the Āḻvār begins with a group of ten and then divides the remainder accordingly. There may be additional reasons for the precise division of thirty-six; one should accept them where appropriate.
+
+The verse thus teaches that one may become devoted to the Lord in any of His incarnate forms. The devotion here is the common affection that belongs both to practitioners of bhakti-yoga and to prapannas, as already explained.
+</details>
 </details>
 
 ### ०८० वाशियाहि नेशमिन्ऱि
@@ -11993,6 +15855,52 @@ The story of the demon Denuka who came as a zebra named "Vaaji" and his destruct
 www.azhwar.org प्रुतिव्याम् पातयामास महावातो क4नानिव (Vishnu Puranam 5-8-9-10)
 
 "The Lord got hold of that demon who came as a zebra, hurled him over the skies and his dead body fell over the date palm tree. When that unrighteous demon was thrown over the tree, he made many fruits to fall from the tree on to the ground like the great wind would release the rain drops from the clouds"
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**वासि आगि** = (कोवेऱु) कऴुदैयिऩ् वडिवङ्गॊण्डु  
+**नेसम् इऩ्ऱि वन्दु** = पक्तियऱ्‌ऱवऩाय् वन्दु  
+**ऎदिन्द** = ऎदिरिट्ट  
+**तेऩुगऩ्** = तेनुगासुरऩै  
+**नासम् आगि नाऩ् उलप्प** = आयुळ् सुमाण्डु अऴिन्दु पोम्बडियाग  
+**मेल् निमिर्न्द तोळिऩ्** = उयर्त्तूक्कप्पट्ट तोळाले  
+**नऩ्मै सेर् पणङ्गऩिक्कु वीसि** = अऴगिय पणम्बऴङ्गळिऩ् मेले तूक्कियॆऱिन्दु  
+**इल्लै आक्किऩाय् कऴऱ्‌कु** = (अव्वसुरऩै) ऒऴित्तरुळिऩ तेवरीरुडैय तिरुवडिगळुक्कु  
+**आसै आमवर्क्कु अलाल्** = नेसिक्कुवमर्गळुक्कऩ्ऱि मऱ्‌ऱैयोर्क्कु  
+**अमरर् आगल्** = नित्यसूरिगळोडु ऒप्पडैत्तल्  
+**आगुमे** = कूडुमो?
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+कीऴ्प्पाट्टिल् “पत्तिऩायदोऱ्‌ऱमोडु” ऎऩ्ऱु प्रस्ताविक्कप्पट्ट तसरावदारङ्गळुळ् श्रीगिरुष्णावदारत्तै अनुसन्दित्तु अव्ववदार सेष्टिदङ्गळुऩ् ऒऩ्ऱाऩ तेनुगासुर निरसन विरुत्तान्दत्तैप् पेसि, इप्पडिप्पट्ट आच्रिद विरोदि निवादगऩाऩ ऎम्बॆरुमाऩ् तिरुवडिगळिले आसैयुडैयार्क्कऩ्ऱि मऱ्‌ऱैयोर्क्कु नित्यसूरिबोगम् किडैक्कमाट्टादॆऩ्गिऱार्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+Dhenuka had made the palm-grove his dwelling and, without any friendly welcome, came forth to oppose You, destroying himself and bringing his own span of life to an end. For the sake of the blessed palm fruits You whirled him and, with Your upraised arm, made him cease to be. Apart from those who possess love for the feet of that Lord, can anyone become deathless - truly liberated?
+
+**Commentary:**
+
+**Word-by-word gloss.** *vāci āki* - having made the palm-forest his settled residence; *nēcam iṉṟi* - without affection, unwilling to welcome those who came; *vantu etirnta* - coming forward himself to fight; *Tēṉukaṉ* - the ass-demon Dhenuka. *Nācam āki* - having lost all sound judgment and bringing about his own destruction; *nāḷ ulappa* - in order to terminate his own lifespan; *naṉmai cēr paṉaṅ-kaṉikku* - for the sake of the fortunate, supremely enjoyable palm fruits; *vīci* - having flung him; *mēl nimirnta tōḷiṉ* - with the arm then raised upward; *illai ākkiṉāy* - You made him nonexistent, destroyed him; *kaḻaṟku ācai ām avarkku alāl* - apart from those who possess love for His sacred feet; *amarar ākal ākumē?* - can anyone become deathless, that is, liberated?
+
+*Vāci* is understood as a Tamilized form of the Sanskrit *vāsin*, "one who dwells." The narrative is that Dhenukāsura had taken that palm-grove as his own dwelling and lived there with his retinue. Therefore, when the cowherd boys asked for palm fruits and Kṛṣṇa entered with Balarāma, Dhenuka opposed them. Some derive *vāci* from *vāji*, "horse." But the horse-demon is Keśin, whereas Dhenuka is an ass. If one follows that derivation, the earlier teachers must be understood to have loosely called the ass a horse on account of some perceived similarity between the two animals.
+
+One may also make Kṛṣṇa the agent of the verb *ulappa*, "bringing the lifespan to an end." Then *nācamāki* must be treated as a verbal form meaning "causing destruction" or as a grammatical transformation. In the word-by-word interpretation adopted above, however, the syntax is: Dhenuka himself came forward "to bring his own days to an end."
+
+"Blessed palm fruits." These were not like the wood-apples that fell through the use of Vatsāsura as a projectile; these palm fruits were specifically shaken down because the cowherd boys desired to eat them.
+
+The received text has *vīci mēl*, not *vīca mēl*. Thus *vīci* may be taken as an adjectival verbal form applying to Kṛṣṇa. One could construe it as "the arm raised after throwing," but that is less satisfactory. The phrase can also mean "throwing with the arm raised high." Yet the Purāṇic narrative says Dhenuka was not killed after being thrown. Kṛṣṇa first seized him in His hands, whirled him around repeatedly until he died, and only then threw his corpse into the palm tree so that the fruits would fall. A Sanskrit verse says in substance: "Having seized and whirled him, when the ass had lost his life in the sky, He flung Dhenuka into that palm tree. Then many fruits fell from the palms; the falling ass caused them to fall upon the earth like a mighty wind casting down clouds." Therefore the proper sense is: He killed Dhenuka with His upraised arm while whirling him, and afterward hurled the body toward the palms for the fruit.
+
+"At the feet of You who made him cease to exist." The form *ākkiṉai* can appear as *ākkiṉāy*, second-person singular, so the natural meaning is "at Your feet - You who did this." Yet an important textual question arises. We have already said that from pāsuram 67 through pāsuram 81 the Āḻvār is primarily instructing others. Earlier teachers, though not always making the division with complete explicitness, also recognize a section of public instruction; and at the following pāsuram, seeing the imperative "be saved," they say that the Āḻvār is "bringing the instruction to its conclusion." In the middle of such a sequence, directly turning to the Lord and saying "You made [him perish]" is somewhat awkward. It is therefore possible that the original reading was *ākkiṉāṉ*, "He made," rather than *ākkiṉāy*, "You made."
+
+This resembles the textual question in the next pāsuram over the phrase referring to Vāli's younger brother. If *ākkiṉāy* is retained as the authentic reading, one must seek some other syntactic explanation. One possibility is to divide differently: *ākku in āy* - "the sweet mother who produced [the fruit]" - taking Kṛṣṇa as a mother because He gives the desired fruits; then "to His feet." One should adopt whichever explanation proves most coherent with the established text and context.
 </details>
 </details>
 
@@ -12115,6 +16023,58 @@ Vaali
 
 For servants, it means living in devotional service of the Lord (of Thiruvenkatam) always
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**कडैन्द** = (कूर्मावदारत्तिले) कडैयप्पट्ट  
+**पाल् कडल्** = तिरुप्पाऱ्‌कडलिले  
+**किडन्दु** = कण्वळर्न्दरुळियुम्  
+**कालनेमियै** = कालनेमियॆऩ्ऩुमसुरऩै  
+**कडिन्दु** = ऒऴित्तरुळियुम्  
+**उडैन्द** = नडुङ्गिक् किडन्द  
+**वालि तन्दऩुक्कु** = वालियिऩ् तम्बियाऩ सुक्रीवऩुक्कु  
+**उदव** = उबगारम् सॆय्य  
+**इरामऩ् आय् वन्दु** = इरामबिराऩाय् वन्दु तोऩ्ऱि  
+**मिडत्तै** = ऒऩ्ऱॊडॊऩ्ऱागप् पिणैन्दु किडन्द  
+**एऴ् मरङ्गळुम्** = सप्तसाल व्रुक्षङ्गळैयुम्  
+**अडङ्ग** = एऴेऴागवुळ्ळ सप्तगुलबावदादिगळाऩ मऱ्‌ऱवऱ्‌ऱैयुम्  
+**ऎय्दु** = पाणत्ताले तुळैबडुत्ति  
+**वेङ्गडम् अडैन्द** = तिरुवेऱ्‌कडमलैयिले ऎऴुन्दरुळियिरुप्पवाऩ  
+**माल** = ऎम्बॆरुमाऩुडैय  
+**पादमे** = तिरुवडिगळैये  
+**नाळुम्** = नाळ्दोऱुम्  
+**अडैन्दु** = आच्रयित्तु  
+**उय्म्मिऩ्** = उज्जिवियुङ्गळ्
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+(उडैन्दवालि तन्दऩुक्कु।) ‘उडैन्द’ ऎऩ्ऱ अडैमॊऴि वालिक्कुम् आगलाम्; वालिदम्बिक्कुमागलाम्। उडैदल्- तळर्वु। वालि, ‘नमक्कुप् पगैयाऩ सुक्रीवऩ् नाम् पुगवॊण्णाद रिच्यमूगमलैयिले हऩुमाऩैत् तुणै कॊण्डु वाऴानिऩ्ऱाऩ्; ऎन्द समयत्तिले नमक्कु ऎऩ्ऩ तीङ्गै विळैप्पाऩो’ ऎऩ्ऱु उडैन्दु किडप्पवऩ्। सुक्रीवऩुडैय उडैदल् सॊल्ल वेण्डा। “वालि तऩ्बिऩुक्कु” ऎऩप् पाडमिरुन्दिरुक्क मॆऩ्बर्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+He reclined in the churned Milk Ocean and destroyed Kālanemi; becoming Rāma, He came to aid Vāli's broken and refuge-less younger brother and pierced all seven closely standing trees with a single arrow. Now Māl has taken His abode at Veṅkaṭa. Take refuge in those very feet of Māl, every day, and live - be saved.
+
+**Commentary:**
+
+**Word-by-word gloss.** *kaṭainta pāl-kaṭal* - the Milk Ocean that was churned for nectar; *kiṭantu* - reclining there; *Kālanēmiyai kaṭintu* - destroying the demon Kālanemi; *Irāmaṉāy* - incarnating as the son of the emperor Daśaratha; *uṭainta Vāli-taṉ tampikku* - for the younger brother of Vāli, Sugrīva, whose body and spirit had been broken and who had become one having no other recourse; *utava vantu* - coming to help him, even ascending Ṛśyamūka; *miṭainta ēḻ maraṅkaḷum aṭaṅka eytu* - piercing with one arrow all seven sāla trees that stood close together; *Vēṅkaṭam aṭainta* - now abiding permanently at Tiruvēṅkaṭam; *Māla-pātamē aṭaintu* - taking refuge only in the feet of Tirumāl; *nāḷum uymmiṉ* - live and be saved every day, or at least on whatever day you are able to reach Him.
+
+The Lord who was reclining in the Milk Ocean arose to fulfill the request of the gods and even allowed His own dwelling-place to be disturbed for their sake. He did not reason, "If the milk is churned it will be spoiled, it will acquire an unpleasant smell, and will it still deserve the name Milk Ocean afterward?" He submitted to all the trouble of the churning. Why? Because He is *Māl*, one overcome by love for His dependents.
+
+The transmitted expression concerning Vāli's brother is difficult and has attracted several explanations. The compact wording *vālitaṉtaṉukku* may, through contraction, yield the sense "for Vāli's younger brother." Yet, if each word is separately analyzed, one may ask how *tantaṉ* can itself mean "younger brother." Some read *Vāli taṉ-taṉakku*. Others suppose an older reading such as *taṉ-piṉṉukku* or *taṉ piṉukku*, "for the one born after Vāli." With the reading *Vāli-taṉ taṉakku*, the meaning would be "for that one belonging to Vāli," namely his brother. If *tanta* could mean the summit of a mountain, one might even investigate whether Sugrīva is described as "the one whose station was the peak" of Ṛśyamūka, the mountain to which the accursed Vāli could not climb. Since Sanskrit *tanu* can signify smallness, one may also understand a form such as *Vāli-tan-tanu* as "one smaller or younger than Vāli." The dative *taṉukku* could then stand as *atukku* does in Tamil. Other readings such as *vālitaṃ* or *vālitaṉtaṉukku* have likewise been proposed. The word *uṭainta*, "broken," appropriately describes Sugrīva, whose mind and body had both been shattered by his plight; indeed, Vāli himself was distressed that Sugrīva remained on Ṛśyamūka beyond his reach.
+
+The phrase "He came to help as Rāma" should not unnaturally be transposed as "He came and, for the sake of helping, became Rāma." The straightforward sense is that He had incarnated as Rāma and then came to Sugrīva's aid.
+
+"Piercing them all." Some explain that just as He pierced the seven sāla trees, His arrow also pierced the seven great mountains and the seven subterranean regions. The evidence for that extension should be examined carefully. A celebrated Sanskrit expression, *sālāṃś ca sapta sagirīn sarasātalān yaḥ*, does not by itself make it completely clear that seven mountains and seven netherworlds were all separately pierced. It is therefore safest to preserve the direct reference to the seven trees.
+
+*Māla* means "of Māl"; the final *-a* functions as a genitive marker. *Aṭaintu nāḷum* may be construed as "reaching Him every day." Since the *arcā* form remains steadily available, it can also carry the compassionate sense: "At least on some day, reach Him!" Thus the instruction begun for the benefit of others is brought to its conclusion: when the historical incarnations are not visible, the stable *arcā* at Tiruvēṅkaṭam is the accessible refuge.
+</details>
 </details>
 
 ### ०८२ ऎत्तिऱत्तुमॊत्तुनिन्ऱु उयर्न्दुयर्न्द
@@ -12235,6 +16195,49 @@ The origin of all the glories and the grace of the various Vibhava avataaraas ar
 
 www.azhwar.org
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**ऎत्तिऱत्तुम् ऒत्तु निऩ्ऱु** = ऎन्द जादियिल् अवदरित्तालुम् सजादीयऩ् ऎऩ्ऱ कारणत्ताल् सेदना सेदनङ्गळोडु ऒत्तिरुक्कच् चॆय्देयुम्  
+**उयर्न्दु उयर्न्द पॆऱ्‌ऱियोय्** = (कुणविसेषत्ताल्) मेऩ्मेलुमुयर्न्द प्रबावत्तैयुडैयोऩे!  
+**मूत्तिऱत्तु मूरि नीर्** = तिरुप्पाऱ्‌कडलिले  
+**अरा अणै तुयिऩ्ऱ** = सेषसयऩत्तिले तिरुक्कण् वळर्न्दरुळ्गिऩ्ऱ  
+**निऩ्** = तेवरीर् विषयत्तिले  
+**पत्तु उऱुत्त सिन्दैयोडु निऩ्ऱु** = पक्ति अऴुन्दिऩ नॆञ्जोडु कूडियिरुन्दु  
+**पासम् विट्टवर्क्कु ऎत्तिऱत्तुम् इऩ्बम्** = विषयान्दरप् पऱ्‌ऱुक्कळै विट्टवर्गट्कु सर्वविद सुगमुम्  
+**इङ्गुम्** = इव्वुलगत्तिलुम्  
+**अङ्गम्** = अव्वुलगत्तिलुम्  
+**ऎङ्गुम्** = मऱ्‌ऱॆव्वुलगत्तिलुम्  
+**आगुम्** = ऎळिदाम्।  
+**पाट्टु** = पिऩ्बिऱक्कवैत्तऩऩ् कॊल्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+तेवजादियिलुम् मनुष्यजादियिलुम् तिर्यक्जादियिलुम् स्तावरजादियिलुम् सजादीयऩाय् अवदरित्तु तज्जादियर्गळै अन्दन्द जादियाले ऒरुबुडैयॊत्तिरुन्दालुम् कुणप्पॆरुमयालुण्डाऩ मेऩ्मैयैयुडैयवऩे! तिरुप्पाऱ्‌कडलिले तिरुवऩन्दाऴ्वाऩ् मीदु तिरुक्कण् वळर्न्दरुळानिऩ्ऱ उऩ्बक्कल् पक्ति मिगुन्द मनोरदत्तोडे निऩ्ऱु विषयान्दरङ्गळिल् पऱ्‌ऱै अऱुत्तुक्कॊळ्बवर्गट्कु इम्मण्णुलगत्तिलुम् वाऩुलगत्तिलुम् मऱ्‌ऱॆव्वुलगत्तिलुम् सर्वप्कारङ्गळालुम् आनन्दम्- निरम्बुमॆऩ्गिऱार्। मुन्निऱत्तु मूरिनीर्, ऊऱ्‌ऱुनीर्, मऴैनीर् ऎऩ्ऱु मूऩ्ऱुवगैप्पट्ट नीरैयुडैयदु कडल्। “मुन्नीर्’ ऎऩ्ऩक्कडवदिऱे। मूरि- पऴैयदाऩ; पॆरिदाऩ ऎऩ्ऱुमाम्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+O You whose nature is to stand on equal terms in every condition and yet thereby become higher and higher! You sleep upon the serpent-bed in the ancient, mighty ocean of threefold waters. For those whose minds have been firmly formed by devotion to You and who have abandoned every other attachment, bliss arises in every way - here, there, and everywhere.
+
+**Commentary:**
+
+The Lord's extraordinary *sauśīlya* and *saulabhya* are indicated first. Whatever lowly birth or social condition He enters in an incarnation, He stands as though equal to those around Him. He does not merely tolerate their level from a distance. He assumes the same kind of birth, moves among them, befriends persons such as Guha and the cowherds, and conceals the majesty that would otherwise separate Him from them. Yet precisely through this condescension His excellence rises higher and higher. His greatness is not diminished by accessibility; accessibility itself becomes a still greater greatness.
+
+*Muttirattu mūri-nīr* can be taken as the ocean made up of three kinds of waters - waters arising from springs, from rain, and from rivers. *Mūri* may mean ancient, mighty, or abundant. In that vast ocean He reclines upon the serpent couch.
+
+The distinction between *pattu* and *pācam* is deliberate. *Pattu* is attachment in the noble sense - devotion or *bhakti* directed to the Lord. *Pācam* is the binding attachment that ties one to other objects. Hence "a mind in which *pattu* has become firm" means a mind formed and stabilized by devotion to Him; "abandoning *pācam*" means releasing the bonds of other goals and objects. One may recall the familiar expression describing those devotees who possess attachment to the Lord's feet.
+
+For such a person, Bhagavad-anubhava is bliss "in every way." It is not restricted to one geographical place or one state of existence. "Here, there, and everywhere" may first contrast this world and the other world: the devotee tastes Him here and in Paramapada there. But an intense devotee can experience Him wherever he happens to be, because the Lord, out of love, makes Himself present where His devotee is. The wording therefore also establishes an equality between "here" and "there" so far as the essential sweetness of the Lord's experience is concerned.
+
+Yet the abandonment of other attachments does not arise independently. The mind stands firmly in Him because He has made Himself accessible in this astonishingly condescending way. Since His own accessibility produces the devotion that displaces worldly bonds, the resulting bliss is secure.
+</details>
 </details>
 
 ### ०८३ मट्टुलावु तण्डुऴाय्
@@ -12351,6 +16354,51 @@ Eight and two adding to ten
 Similar statement by Sri Nammazhwar.
 
 "नेरिय कातल् अऩ्पिलिऩ्पीऩ् तेऱल् अमुतवॆळ्ळत्ताऩाम् चिऱप्पु विट्टु ...
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**मट्टु उणवु** = तेऩ् नित्यायिरुक्कबॆऱ्‌ऱ  
+**तण्** = कुळिर्न्द  
+**तुऴाय्** = तिरुत्तुऴायिऩाल् तॊडुक्कप्पट्ट  
+**अलङ्गलाय्** = तिरुमालैयै अणिन्दुळ्ळवऩे!  
+**पुलऩ् कऴल् विट्टु** = (उऩ्ऩुडैय) विलक्षणमाऩ तिरुवडिगळै (इन्निलत्तिलेये अनुबविप्पदै) विट्टु  
+**विण्णिल् एऱि** = परमबदत्तिऱ्‌ सॆऩ्ऱु  
+**वीऴ्वु इलाद पोगम् कण्णिलुम्** = अऴिविल्लादॊरु पोगत्तै अडैयप्पॆऱ्‌ऱालुम्। (अदु किडक्कट्टुम्) (इन्निलत्तिल् इरुन्दुगॊण्डे)  
+**ऎट्टिऩोडु इरण्डु ऎऩुम् कयिऱ्‌ऱिऩाल्** = पत्तु ऎऩ्गिऱ पक्तियागिऱ पासत्तिऩाले  
+**मऩम् तऩै** = मनस्सै  
+**कट्टि** = कट्टुप्पडुत्ति  
+**वीडु इलादु** = विच्चेदमिल्लाबडि  
+**वैत्त** = अमैक्कप्पट्ट  
+**कादल्** = प्रेमत्तिऩालुण्डागक् कूडिय  
+**इऩ्बम् आगुमे** = आनन्दत्तै ऒक्कुमो अप्परमबदानुबवम्!
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+ऎट्टिऩो टिरण्डॆऩुङ् गयिऱ्‌ऱिऩाल् - ऎट्टोडु इरण्डु सेर्न्दाल् पत्तु; इव्विडत्तिल् पत्तु ऎऩ्गिऱ ऎण् विलक्षिदमल्ल। ‘पत्तुडैबडियवर्क्कॆळियलऩ्” ऎऩ्ऱबडि पक्तिक्कुम् पत्तु ऎऩ्ऱु पेरुण्डादलाल् अप्पॊरुळे इङ्गु विवक्षिदम्। वैत्तगादलिऩ्बमागुमे- वैत्तगादले इऩ्बमागुम् ऎऩ्ऱु अन्वयित्तु, उऩ् तिरुवडिगळिल् वैक्कुम् प्रेममाऩदु ऒरु सुगत्तुक्कु सादगऩमागैयऩ्ऱिक्के स्वदस्सुगमायिरुक्कमॆऩ्ऱुमाम्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+O Lord adorned with a cool tulasī garland in which honey and bees abound! Even if, leaving the feet that are perceptible here, one ascends to heaven and attains an enjoyment that never falls away, can it equal the bliss of love by which the mind is tied fast, never released, with the rope called "eight together with two"?
+
+**Commentary:**
+
+The Lord's cool tulasī garland overflows with honey, and bees immerse themselves in it. One might almost say that the bees prefer the tulasī touched by Him even to the Lord Himself. In the same manner, embodied devotees here are able to experience His accessible form with these very bodily senses and eyes. Some might nevertheless hasten toward the imperishable bliss of Paramapada. The Āḻvār asks whether even that surpasses the distinctive sweetness of holding the mind fast to Him here.
+
+In Paramapada there is no need for these material organs, nor for the strenuous restraint of an unruly mind. Here, however, body, senses, and mind are required for worship, while those very instruments continually run toward other objects. Of them, the mind is especially difficult to control. To bind such a mind to the Lord and prevent its departure is therefore an astonishing achievement, and the love that accomplishes it has a special relish.
+
+"Eight together with two" gives ten. The expression deliberately avoids the direct word for ten, *pattu*. Once the hearer arrives at *pattu* by calculation, the identical-sounding word *pattu*, "attachment, devotion," is suggested. The literary device resembles riddling expressions in which an object is indicated indirectly through an equivalent expression. The hidden form also conveys reverence for *bhakti*: so exalted a thing is not tossed out casually by name. Moreover, a rope strong enough to bind the mind must be twisted out of many strands, and the numerical wording suggests that labor.
+
+The earlier teachers offer several further interpretations of the numbers. "Eight" may be the eight syllables of the *Aṣṭākṣara*, and "two" the two members of the *Dvaya*; thus mantra-anusandhāna itself becomes the rope. Or the eight may be eight virtues of the self - compassion toward all beings, forbearance, freedom from envy, purity, freedom from exhausting strain, auspiciousness, freedom from despondency, and detachment. They may instead be the eight excellences of intelligence: apprehension, retention, recollection, exposition, inference, exclusion or discrimination, understanding of meaning, and knowledge of reality. One may also take the eight limbs of yoga. Another traditional enumeration is the eight "flowers" offered in worship: non-injury, control of the senses, compassion, patience, knowledge, austerity, meditation, and truth.
+
+The "two" can likewise be taken in more than one way: *śravaṇa* and *manana*; *pāṇḍitya* and *mauna*; or karma-yoga and jñāna-yoga. The point common to these explanations is the arduous discipline required to form an unbreakable attachment of the mind to the Lord. Thus the verse need not be reduced to only one numerical scheme.
 </details>
 </details>
 
@@ -12485,6 +16533,50 @@ The embodied life of the jeeva (the lack of true knowledge regarding the Lord an
 
 www.azhwar.org
 and its uplifment comes from being endowed with superior devotion.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**आऴियाऩ्** = सक्रहस्तऩाऩ ऎम्बॆरुमाऩ्  
+**पिऩ् पिऱन्द वैत्तऩऩ् कॊल्** = नाऩ् इऩ्ऩुम् सिल पिऱविगळ् पिऱक्कुम्बडियागत् तिरुवुळम् पऱ्‌ऱि यिरुक्किऱाऩो!  
+**अऩ्ऱि** = अल्लदु  
+**तऩ् कऴऱ्‌कु** = तऩ् तिरुवडिगळिले  
+**निऩ्ऱु** = निलैत्तुनिऩ्ऱु  
+**अऩ्बु उऱैक्क वैत्तु** = (ऎऩक्कु) अऩ्बु ऊर्जिदमाम्बडियाग सङ्गल्बित्तु  
+**अन्नाळ् अऱिन्दऩऩ् सॊल्** = परमबदत्तिले सॆऩ्ऱु अनुबविक्कुमॊरु नाळैत्तिरुवुळ्ळम् पऱ्‌ऱियिरुक्किऱाऩो!  
+**तऩ् तिऱन्दु** = तऩ् विषयत्तिले  
+**ओर् अऩ्बु इला** = सिऱिदुम् अऩ्बु इल्लादवऩुम्  
+**अऱिवु इलाद** = विवेगमिल्लादवऩुम्  
+**नायिऩेऩ्** = नीसऩुमागिय  
+**ऎऩ् तिऱत्तिल्** = ऎऩ् विषयत्तिले  
+**ऎम्बिराऩ्** = ऎम्बॆरुमाऩ्  
+**कुऱिप्पिल् वैत्तदु** = तिरुवुळ्ळम्बऱ्‌ऱि विरुप्पदाऩदु  
+**ऎऩ् सॊल्** = ऎदुवो (अऱियेऩ्)
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+कीऴ्प्पाट्टिले प्रस्तावित्त पक्तियाऩदु तम्मिडत्तिल् इल्लामैयालुम्  ताम् प्रक्रुदि परवसरायिरुक्कक् काण्गैयालुम्, ऎम्बॆरुमाऩ् केट्पारऱ्‌ऱ स्वदन्दरऩागैयालुम्-, अवऩ् तिरुवुळ्ळमुगन्दालल्लदु पेऱु पॆऱ मुडियादागैयालुम् इक्कारणङ्गळैयॆल्लाम् करुदि ‘ऎम्बॆरुमाऩ् ऎऩ्ऩैत् तऩ् तिरुवडिगळिले परमबक्तऩाम्बडि पण्णियरुळ निऩैत्तिरुक्किऱाऩो! अऩ्ऱि नित्य संसारियाक्क निऩैत्तिरुक्किऱाऩो? ऎऩ् तिऱत्तिल् ऎऩ् नादऩ् तिरुवुळ्ळप्पऱ्‌ऱियिरुप्पदु ऎऩ्ऩो! ऎऩ्गिऱार्। इन्द सरीरम् मुडिन्द पिऩ्बुम् कूड इऩ्ऩुम् सिल सरीरङ्गळैयुम् नाऩ्  कॊळ्ळुम्बडियाग निऩैत्तिरुक्किऱाऩो? अऩ्ऱिये, तऩदु तिरुवडिगळिल् इडैयऱाद अऩ्बै ऎऩक्कु उऱैक्क वैत्तु अत्तिरुवडिगळै  यनुबविप्पेऩाम्बडि ऒरु नल्ल कालमुण्डाग निऩैत्तिरुक्किऱाऩो? अवऩ् विषयत्तिले अणुमादरमुम् अऩ्बिल्लाद अज्ञऩुम् नीसऩुमागिय ऎऩ् विषयत्तिले ऎदु सॆय्वदागत् तिरुवुळ्ळमो तॆरियविल्लैये! ऎऩ्ऱु अलमरुगिऩ्ऱार्। “पिऩ् पिऱक्कवैत्तऩऩ् कॊल्” ऎऩ्ऱविडत्तु, ‘पिऩ्बु इऱक्कवैत्तऩऩ्’ कॊल् ऎऩ्ऱुम् पिरिक्कलाम्; इऱप्पाऩदु मऱुप्पु; (ऎम्बॆरुमाऩै मऱन्दिरुप्पदे आत्मावुक्कु इऱप्पु।) तऩ् पक्कलिले ऎऩक्कु ञाऩम् पिऱन्द पिऩ्बुम् तऩ्ऩै मऱक्कुम्बडियाक्कि वैक्किऱाऩो? ऎऩ्ऱवाऱु।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+Does the bearer of the discus intend to make me be born again? Or does He know that the day has arrived when, without another birth, I shall stand and love will remain fixed at His feet? I am a dog-like creature with not even a little love or knowledge concerning Him. What, regarding me, has my beneficent Lord placed in His divine intention?
+
+**Commentary:**
+
+If knowledge and love were certain to increase continually and, through birth after birth - even seven times seven births - one would remain exclusively His, then however many such births occurred could themselves be welcome. But those who cannot confidently expect such a condition see that they possess hardly any knowledge or love, perform prapatti, and seek at least to reach Paramapada and serve Him there.
+
+The Āḻvār therefore says: "I do not know whether He intends to give me further births so that my experience of Him may continue and deepen here, or whether He sees that the exhaustion of my *prārabdha* is near and intends to bring me to Paramapada without another birth." If he considers himself one devoid of sufficient love and knowledge, then reaching Him through prapatti becomes especially praiseworthy. Although the Āḻvār in truth possesses ample spiritual power to be absorbed in the Lord through devotion, he does not display that qualification ostentatiously. For the benefit of the world he speaks gravely from the standpoint of the helpless soul.
+
+"Has He made me be born afterward?" can also mean: "Has He resolved to grant me a succession of excellent births in which devotion may grow ever more intensely?" Or, from the opposite standpoint: "Does He intend still to give a lowly person like me births in which I must suffer further pains?" If those painful births come without knowledge of Him, they are scarcely worthy of the name birth; as the Āḻvār elsewhere says, "That day I was not born." Since even the small measure of knowledge present now would then disappear, such a birth may be regarded as a kind of death. On that basis some divide the words as *piṉpu iṟakka*, "has He made me perish afterward?"
+
+An objection may be raised: if the Āḻvār has already performed *bhara-nyāsa* seeking mokṣa at the end of this body, how can he seriously wonder whether he will be born again? The answer is that the verse dramatizes the movement of the heart before the decisive adoption of the means: "Will He place me in bhakti-yoga? Will He leave me to the sufferings of saṃsāra without bringing me into either bhakti or prapatti? Or will He graciously establish me in some powerful means that yields mokṣa at the end of this body?" It is this pre-surrender uncertainty that is being exhibited for instruction.
 </details>
 </details>
 
@@ -12649,6 +16741,53 @@ In Raghu Vamsa, Sri Kalidasa, is seen to use the puranic lore about Prahlada as 
 www.azhwar.org
 (Indumati earlier had married Aja, a descendent of Raghu by swayamvaram)
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**नञ्जु अरा अणै** = (आच्रिद विरोदिगळ्मेल्) विषत्तै उमिऴ्गिऩ्ऱ तिरुवऩन्दाऴ्वाऩागिऱ सयऩत्तिले  
+**किडन्द** = तिरुक्कण् वळर्न्दरुळ्गिऱ  
+**नाद** = स्वेच्वरऩे!  
+**पाद पोदिऩिल्** = (उऩ्ऩुडैय) तिरुवडित् तामरैगळिले  
+**वैत्त** = (इप्पोदु) वैक्कप्पट्टुळ्ळ  
+**सिन्दै** = मगस्सै  
+**वाङ्गुवित्तु** = अदिल् निऩ्ऱुम् तिरुप्पि  
+**नीङ्गुविक्क** = वेऱु विषयङ्गळिल् पोक्क  
+**नी** = स्वदन्द्रऩाऩ नी  
+**इऩम्** = इऩ्ऩमुम्  
+**मॆय्त्तऩ्** = मॆय्यागवे  
+**वल्लै आदल्** = समर्त्तऩायिरुक्किऱाय् ऎऩ्बदै  
+**अऱिन्दऩऩ्** = अऱिन्दिरुक्किऱेऩ्  
+**मायऩे!** = आच्चरियसक्तियुक्तऩे!  
+**ऎऩ्ऩै** = अडियेऩै  
+**निऩ् मायमे उय्न्दु** = उऩ्ऩुडैय मायच्चॆयलैये कडत्ति  
+**मयक्किऩिल्** = प्राक्रुद पासङ्गळिले (वैत्तु)  
+**मयक्कल्** = मयक्कवेण्डा
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+अडियेऩ् विषयत्तिले ऎम्बॆरुमाऩ् तिरुवुळ्ळम् ऎप्पडिप्पट्टदो वॆऩ्ऱु सन्देहित्तार् कीऴ्प्पाट्टिल्; ऎऩ्ऩै उऩ् स्वादन्दिरियत्तिऩाल् संसारप् पडुगुऴियिले इऩ्ऩमुम् तळ्ळामल् किरुबैबण्णियरुळवेणुमॆऩ्ऱु इरक्किऱार् इप्पाट्टिल्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+O Lord reclining upon the poisonous serpent-bed! Even now You truly possess the power to draw away the mind that has been placed upon Your lotus feet and make it depart from You. I have understood this power of Your māyā. Therefore, O wondrous Lord, do not deploy Your māyā and bewilder me among the objects that lie under Your power.
+
+**Commentary:**
+
+Why does the Lord who reclines choose a serpent as His bed, and why a thousand-headed serpent filled with venom? The Āḻvār playfully suspects that even this is part of the Lord's mysterious strategy: "Those who see it, grow frightened, and withdraw may withdraw!" The Lord certainly leads the worthy higher and higher and has declared, *dadāmi buddhiyogaṃ tam* - "I grant that discipline of understanding." Yet before one reaches the mature condition in which such grace is fully enjoyed, many obstacles and examinations remain.
+
+Thus even one who has learned that the Lord's lotus feet are filled with nectar and are the sole desirable goal may, through the Lord's governance of karma, have the mind temporarily pulled away toward other objects and only later be recovered. Concerning the fallen yogin the Gītā says, in substance, that after attaining the worlds of the meritorious and dwelling there for long years he is born again and resumes the path. Since the Lord possesses this power to turn the mind away and later restore it, the Āḻvār begs Him not to exercise that power in his own case by sending forth the delusive objects of māyā.
+
+The request is therefore: "Do not place me among worldly objects and use them to bewilder me. I know that You are truly capable of doing so; precisely because You are capable, I seek Your protection from that possibility."
+
+The phrase interpreted above as "because You are capable" follows the earlier teachers, who take *ātalāl* causally. Others treat the final *-āl* as an expletive and construe the words as "I have understood that You are capable." This also gives an elegant sense. *Mayakkal* is a negative imperative: "do not delude."
+</details>
 </details>
 
 ### ०८६ शाडुशाडुपादने शलङ्गलन्द
@@ -12772,6 +16911,52 @@ Caш- The Lord with arms carrying the Conch (Sri Panchajanya)
 
 5600T GOOT C60T - Azhwar addresses the Lord as Sri Kannapiran (Sri Krishna), pointing out to the Lord that He took this avataaram mainly to induce love in the all the jeevas towards Him so that they can even attain the state of Parama Bhakti and become liberated.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**साडु नाडु पादऩे** = सगडासुरऩै उदैत्तॊऴित्त तिरुवडियैयुडैयवऩे!  
+**सलम् कलन्द पॊय्गै वाय्** = (विषमे अदिगमागि अत्तुडऩ् सिऱिदु) जलमुम् कलन्दिरुक्कप्पॆऱ्‌ऱ ऒरु मडुविले  
+**आडु अरविऩ्** = (सॆरुक्किऩाल् पडमॆडुत्तु) आडिक्कॊण्डिरुन्द काळियनागत्तिऩुडैय  
+**वऩ्बिडर्** = वलियदाऩ पिडरियिले  
+**नडम् पयिऩ्ऱ** = नर्त्तऩम् सॆय्द  
+**नादऩे!** = स्वामिये  
+**कोडु नीडु कैय** = श्रीबाञ्जजन्यत्तिऩाल् नित्रासङ्ग्कुदामऩ तिरुक्कैयैयुडैयवऩे!  
+**कण्णऩे** = कण्णबिराऩे!  
+**सॆय्य पादम्** = (उऩदु) सॆन्दामरैबोऱ्‌ सिवन्द तिरुवडिगळै  
+**नाळुम्** = नाळ्दोऱुम्  
+**उऩ्ऩिऩाल्** = अडियेऩ् तियाऩित्तुक् कॊण्डिरुक्कुम्बोदु  
+**मॆय्** = मॆय्यागवे  
+**वीडऩ् आग सॆयाद वण्णम् ऎऩ् कॊल्** = (अडियेऩै) मुत्तऩाक्काददु एऩो!
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+ऎम्बॆरुमाऩ् विरोदि निरसनत्तिल् समर्त्तऩ् ऎऩ्ऩुमिडत्तै निरूबित्तुक् कॊण्डु इप्पडि समर्त्तऩाऩ नी ऎऩ् विरोदियै मात्तिरम् निवर्त्तिप्पियामल् उबेक्षै पण्णुवदु तगुदियोवॆऩ्गिऱार्। सलम् कलन्द पॊय्गै = अप्पॊय्गैयिले विषमे विञ्जिऩदॆऩ्ऱुम् अत्तोडु कूड जलमुम् सिऱिदु सेर्न्दिरुक्कुमॆऩ्ऱुम् उणर्ग। वीडऩ् = वीट्टैयन्दवऩ्, मुक्तऩ्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+O Lord whose foot struck down the cart-demon! O Master who repeatedly danced upon the hard hoods of the writhing serpent in the water-filled pool! O You whose hand ever bears the conch! Kṛṣṇa, if I keep Your red feet within my thought every day, why do You not truly make me one who is freed?
+
+**Commentary:**
+
+It is the Lord's nature to remove the enemies of those who have sought Him. He kicked and destroyed the cart because He wished to preserve those whose very life consisted in enjoying Him. He danced on Kāliya's powerful hoods in order to remove the serpent that had ruined the deep pool. In the same way, why should He not free the Āḻvār from karmas that obstruct the enjoyment of Him?
+
+*Cāṭu* may denote the cart, yielding "the foot that struck the cart"; the verb *cāṭutal* can also mean killing. *Calam kalanta* means a pond continually filled with water, but the wording can suggest how completely Kāliya's poison had entered it: not merely poison mixed into water, but as though water itself had become only a small admixture in poison. The word *āṭu*, "dancing or moving," can grammatically qualify either the serpent or its hood. A reading *arāviṉ* for *araviṉ* is also possible. *Kōṭu* means the conch, and *nīṭu* means to remain or stand permanently.
+
+"Your red feet." They have become red from kicking the cart and from dancing for so long upon the serpent's hard hoods. Out of tender concern the devotee almost wishes to hide those feet safely inside his own heart rather than leave them exposed outside. "If I hold even those feet inwardly and You still disregard me, what am I to do?"
+
+*Vīṭaṉāka* can mean freed from sins; it may also mean released from prakṛti and established in Paramapada. The pāsuram therefore asks that the karmas which are the root cause of future delusion be removed.
+
+"If I think daily" does not yet signify the perfect, uninterrupted meditation later requested explicitly. It means remembering the feet whenever possible, day after day, even while obstacles to full meditation remain. Another implication is possible: "Why, even when persons think of You, do You sometimes bewilder them by granting such fruits as aiśvarya or kaivalya rather than Yourself?"
+
+Parāśara says: *prāyaścittāny aśeṣāṇi tapaḥ-karmātmakāni vai | yāni teṣām aśeṣāṇāṃ kṛṣṇānusmaraṇaṃ param* - "Of all expiations, consisting of austerities and rites without remainder, remembrance of Kṛṣṇa is supreme." The Āḻvār's implication is: "What expiation could exceed remembrance of Your feet? The sin must therefore be removed." Remembering the word *Kṛṣṇa* in that śloka, he fittingly ends this pāsuram by calling, "Kṛṣṇa!" *Anusmaraṇa* is precisely such repeated, daily remembrance.
+</details>
 </details>
 
 ### ०८७ नॆऱ्ऱिपॆऱ्ऱकण्णन् विण्णिनाद
@@ -12887,6 +17072,45 @@ The third eye on the forehead is used for destruction by Rudra.
 पतिम् विल्वस्यात्मेस्वरम् पाय्वतम् लिवमच्युतम् नारायणम् (Taittiriya Narayanasooktam 11)
 
 "One Who is the Lord of the universe, the Lord of His self, Who is eternally auspicious and Who does not let go His devotees, is Narayana"
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**नॆऱ्‌ऱिबॆऱ्‌ऱ कण्णऩ्** = नॆऱ्‌ऱियिले कण्णैप् पॆऱ्‌ऱवऩाऩ सिवऩुम्:  
+**विण्णिऩ् नादऩ्** = तेवेन्दिरऩुम्  
+**पोदिऩ् मेल् नल् तवत्तु नादऩ्** = तामरैप्पूविले पिऱन्द नल्ल तबासऩाऩ नाऩ्मुगक् कडवुळुम्  
+**मऱ्‌ऱुम् उळ्ळ वाऩवर्** = मऱ्‌ऱुमुण्डाऩ पल तेवदैगळुम्  
+**कऱ्‌ऱ वॆऱ्‌ऱियाल्** = ताङ्गळ् ताङ्गळ् अप्पयणित्तुळ्ळ मुऱैमैक् किणङ्ग  
+**वणङ्गुबाद!** = वन्दु वणङ्गप्पॆऱ्‌ऱ तिरुवडिगळै युडैयवऩे!  
+**नाद!** = नायगऩे!  
+**वेद!** = वेदप्रदिबात्यऩे!  
+**उरैक्किल्** = (ऎऩ् अत्यवसायत्तैच्) चॊल्लप्पुक्काल् (सॊल्लुगिऱेऩ् केळाय्।)  
+**निऩ् पऱ्‌ऱु अलाल्** = उऩ्ऩैये आच्रयमागक् कॊण्डिरुप्पदु तविर  
+**मऱ्‌ऱदु ओर् पऱ्‌ऱु** = वेऱॊर् आच्रयत्तै  
+**उऱ्‌ऱिलेऩ्** = नाऩ् नॆञ्जालुम् स्पर्सिक्कविल्लै।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+मुक्कण्णऩ् मुदलिय तेवदैगळुङ्गूडत् तङ्गळुडैय अबीष्ट सित्तिक्कु तेवरीरुडैय कैयैये ऎदिर्बार्त्तिरुक्कऱार्गळागैयाले अडियेऩुक्कुम् तेवरीरॊऴिय वेऱु पुगलिल्लैयऩॆऩ्ऱु तम्मुडैय अनन्यगदित्वत्तै विळम्बुगिऱार्। नॆऱ्‌ऱिक्कण्णऩाऩ सिवऩॆऩ्ऩ, स्वर्क्कत्तुक्कु निर्वाहगऩाऩ इन्दिरऩॆऩ्ऩ, तिरुनाबिक्कमलत्तिले पिऱन्दु महादबस्वियाऩ पिरमऩॆऩ्ऩ इवर्गळुम् मऱ्‌ऱुमुळ्ळ पऱ्‌पल तेवदैगळुम् तङ्गळ् तङ्गळऱिवुक्कुत् तगुदियाऩत् तिरुवडि पणियप्पॆऱ्‌ऱवऩे! उलगङ्गट्कॆल्लाम् तऩि नायगऩाऩ वेदङ्गळिल् पिरदिबादिक्कप्पट्टुळ्ळवऩे! “कलैवाय् तुऩ्बङ् गळैयादॆऴिवाय् कळैगण्मऱ्‌ऱिलेऩ्” ऎऩ्ऱाऱ्‌पोल उऩ्ऩैये सरणमागप् पऱ्‌ऱियिरुक्कुमदॊऴिय वेऱॊरु सरणमुम् अडियेऩुडैय नॆञ्जिऩाल् कॊळ्ळप्पडविल्लै यॆऩ्गिऱार्। इरण्डामडियिल् ‘नऱ्‌ऱवत्तु” ऎऩ्ऱुम् “नऱ्‌ऱवत्त” ऎऩ्ऱुम् पाडबेदङ्गळुण्डु। “कऱ्‌ऱ पॆऱ्‌ऱियाल्” ऎऩ्ऱविडत्तु “तङ्गळऩ्बारत् तमदुसॊल् वलत्ताल् तलैत्तलैच् चिऱन्दु पूसिप्प” ऎऩ्ऱु तिरुवाय्मॊऴि निऩैक्कत्तक्कदु।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+Rudra with the eye gained upon his forehead, the lord of heaven Indra, the lord Brahmā who performs exalted austerity upon the lotus, and all the other gods worship Your feet according to the measure of what they have learned. O Master! O One who is the import of the Veda! To speak plainly, apart from taking hold of You I have entered into no other refuge whatsoever.
+
+**Commentary:**
+
+Beginning with Brahmā, Rudra, and Indra, all the deities worship the Supreme Lord. They do not know Him in His completeness; each worships according to the measure of the qualities and truth he has learned. How then could the Āḻvār leave the One whom even these exalted gods worship and seek those gods themselves?
+
+"O Veda!" means "O supreme object known and celebrated by all the Vedas." The expression *uraikkilē*, "if one speaks of it," allows another subtle observation. Even if one happened to utter the name of another deity, that name, at its deepest level, can still refer to the Supreme Lord because He is the inner ruler of all deities. Thus even their names ultimately terminate in Him. When the Āḻvār knowingly thinks of Him with words that directly and unambiguously denote Him, how could that possibly count as taking another deity as refuge? To suppose otherwise would be like hearing the name "Kaṇṇan" - Kṛṣṇa - and claiming that it denotes the deity who possesses an eye on his forehead merely because *kaṇ* means eye.
+
+There is also a stricter interpretation of *uraikkil*: the Āḻvār is so exclusively dependent that even verbally formulating, "I do not take those other deities as refuge," is distasteful to him, because directly bringing them into the discourse at all feels contrary to his exclusive orientation. The very act of speaking about such an alternative is unwelcome.
 </details>
 </details>
 
@@ -13015,6 +17239,51 @@ compressing the waves
 158
 
 www.azhwar.org
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**वॆळ्ळै वेलै** = वॆण्गडलागिय तिरुप्पाऱ्‌कडलिले  
+**वॆऱ्‌पु** = मन्दरमलैयै  
+**नाट्टि** = नट्टु  
+**वेळ् ऎयिऱु अरर्** = वॆळुत्त पऱ्‌कळैयुडैय वासुगि नागत्तै  
+**अळाय्** = (कडैगयिऱागच्) चुऱ्‌ऱि  
+**अळ्ळल् आ** = अलैगळ् सॆऱियुम्बडि  
+**कडैन्दअऩ्ऱु** = (कडलैक्) कडैन्दरुळिऩ कालत्तिल्  
+**अरुवरैक्कु** = ताङ्ग मुडियाददाऩ अम्मलैक्कु  
+**ओर् आमै नॆय्** = (तारगमाऩ) ऒरु आमैयागि  
+**वाऩवर्गळुक्कु** = तेवदैगळुक्कु  
+**उळ्ळ नोय्गळ् तीर् मरुन्दु** = एऱ्‌पट्टिरुन्द नोय्गळैत् तीर्क्कवल्ल मरुन्दागिय अम्रुदत्तै  
+**अळित्त** = (कडलिऱ्‌ कडैन्दॆडुत्तु) अरुळिऩ  
+**ऎम् वळ्ळलारै** = उदारऩाऩ ऎम्बॆरुमाऩै  
+**अऩ्ऱि** = यऩ्ऱि  
+**मऱ्‌ऱु ओर् तॆय्वम्** = वेऱॊरु तेवदैयै  
+**नाऩ् मदिप्पवऩे** = नाऩ् (ऒरुबॊरुळाग) मदिप्पऩो!
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+वॆळुत्तगडलिले मन्दरमलैयै मत्तागनाट्टि वॆळुत्त पऱ्‌कळैयुडैय वासुगियॆऩ्ऩुम् नागत्तैक् कडै कयिऱाग अदिलेऱ्‌ऱि अन्द मागडलै “कडल्माऱु सुऴऩ्ऱऴैक्किऩ्ऱ वॊलि” ऎऩ्ऩुम्बडिये तिसैगळ् ऎदिरे वन्दु सॆऱियुम्बडियागक् कडैन्दरुळिऩ कालत्तु अम्मलै आऴन्दु पोगामल् तऩ् मुदुगिले निऩ्ऱु सुऴलुम्बडि कूर्मरूबियाय्त् ताङ्गिक् किडन्दु, तेवदैगट्कु एऱ्‌पट्टिरुन्द तुऩ्बङ्गळॆल्लाम् तीरुम्बडियाऩ मरुन्दागिय अम्रुदत्तै अवर्गट्कु ऎडुत्तरुळि परमोदाऩाऩ परमबुरुषऩैयऩ्ऱि वेऱॊरु तॆय्वत्तै आच्रयणीयमाग निऩैप्पऩो नाऩ् ऎऩ्गिऱार्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+In the white ocean You planted the mountain as the churning staff and wound round it the white-fanged serpent; when You churned the sea into a turbulent mass, You became the incomparable tortoise beneath that mountain, so difficult to support, and gave the gods the nectar that cured their inner afflictions. Apart from our munificent Lord who did all this, shall I esteem some other deity?
+
+**Commentary:**
+
+Who planted the mountain? Who wound the serpent around it? Who churned? Who became the tortoise beneath the mountain? Who finally distributed the nectar? Our generous Lord performed all of these. The other gods, powerless to accomplish the undertaking themselves, remained involved chiefly so that they might receive and consume the result. Did they then become *mumukṣus*, desiring from this infinitely affectionate benefactor the medicine that would cure the disease of saṃsāra itself? They did not. Why should the Āḻvār esteem them as independent refuges?
+
+The tradition and śāstra teach that *paramaikāntins* keep apart from those who are primarily seekers of worldly fruits, as though saying, "You remain you; we remain we." Their goals and orientations are different.
+
+"White-fanged serpent." The commentator playfully suggests that Vāsuki may have held his poison in, lest it spill into the Milk Ocean, and thus his teeth appeared white. *Aḷḷal* signifies a thick, churned slush or mire; alternatively *aḷḷalā* may describe the waves rising densely under the churning. The ending *-ā* is understood as a contracted form of *āka*, "becoming."
+
+The title *vaḷḷal*, "generous giver," reveals a still subtler generosity. The Lord Himself grants all fruits, yet in the Gītā He calls those who approach Him *udārāḥ sarva evaite* - "all these are generous." In ordinary human life, when we give someone a donation, merit may later return to us many times over; on that ground we might flatter the recipient as our benefactor. But what future profit can the Lord possibly gain from those to whom He gives? None. Even so, He calls the recipients "generous," as though their acceptance had given Him something. He treats the fame, "He is the giver of all fruits," which their receiving makes manifest, as a gift they have bestowed upon Him. Such is the nature of the true *vaḷḷal*. This pāsuram too may be read as a direct address to the Lord.
 </details>
 </details>
 
@@ -13196,6 +17465,52 @@ www.azhwar.org
 
 पॊऱि इलेऩ् - have been housed inside the trap (caught in the net of the material world)
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**मुऩ्** = मुऱ्‌कालत्तिल्  
+**पार् मिगुन्द परम्** = पूमियिले अदिमागवुण्डाऩ सुमैयागिय तुष्टवर्क्कत्तै  
+**ऒऴिच्चुवाऩ्** = ऒऴिप्पदऱ्‌काग  
+**अरुच्चुऩऩ् तेर् मिगुत्तु** = अर्जुऩऩुडैय तेरै नऩ्ऱाग नडत्ति  
+**मायम्** = (पगलै इरवाक्कुगै मुदलाऩ) आच्चरियच् चॆयल्गळै  
+**आक्कि निऩ्ऱु** = उण्डाक्कि  
+**कॊऩ्ऱु** = (ऎदिरिगळैक्) कॊऩ्ऱु  
+**वॆळ्ळिसेर् मारदर्क्कु** = ऐयम्बॆऱुवदाग निऩैत्तिरुन्द महारदर्गळाऩ तुर्योदनादिगळुक्कु  
+**वाऩ् कॊडुत्तु** = वीरस्वर्क्कत्तैक् कॊडुत्तु  
+**वैयम्** = पूमण्डलत्तै  
+**ऐवर् पालदु आम्** = पञ्जबाण्डवर्गळुडैयदाग अक्कुवित्त  
+**सीर् मिगुन्द** = पुगऴ् मिगुन्द  
+**निऩ् अलाल्** = उऩ्ऩैत्तविर  
+**ओर् तॆय्वम्** = मऱ्‌ऱॊरु तॆय्वत्तै  
+**नाऩ् मदिप्पऩे** = नाऩ् आदरिप्पेऩो!
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+(मारदर्क्कु।) अदिरदर्, महारदर् , समरदर्, अर्त्तरदर् ऎऩत् तेर्वीरर् नाल्वगैप्पडुवर्; असहायराय्त् ताम् ऒरु तेरिऩ् मेलिरुन्दु तमदु रदगज तुरगबदादिगळुक्कु अऴिवुवरामल् कात्तुक्कॊण्डु पल्लायिरम् तेर् वीरर्गळोडु पॊरुदु वॆल्लुम् वल्लमैयुळ्ळार् अदिरदर् ऎऩ्ऱुम्, कीऴ्सॊऩ्ऩबडिये तामिरुन्दु पदिऩोरायिरम् तेर् वीररोडु पॊरुबवर् महादरर् ऎऩ्ऱुम्, ऒरु तेर्वीररोडु तामुमॊरुवराय् निऩ्ऱु ऎदिर्क्कवल्लवर् समरदर् ऎऩ्ऱुम्, अङ्ङऩमे पॊरुदु तम् तेर् मुदलियवऱ्‌ऱै इऴन्दु विडुबवर् अर्त्तरदर् ऎऩ्ऱुम् सॊल्लप्पडुवर्। इप्पाट्टिल् मारदर् ऎऩ्ऱदु महारदर् ऎऩ्ऱबडि, पोर्क्कळत्तिले मडिन्द वीरर्गट्कु स्वर्क्कम् किडैप्पदाग सास्तिरम् कूऱुवदु पऱ्‌ऱि “मारदर्क्कु वाऩ् कॊडुत्तु” ऎऩ्ऱार्। तोऱ्‌ऱॊऴिन्द मारदर्गट्कु वॆऩ्ऱिसेर् ऎऩ्ऱ अडैमॊऴि तरुमोवॆऩिऩ्; ऐयम् पॆऱुदऱ्‌कु योक्यदैयुडैयवर्गळ् ऎऩ्ऱु पॊरुळेयल्लदु वॆऱ्‌ऱिबॆऱ्‌ऱवर्गळॆऩ्ऱु पॊरुळल्ल; आगवे,वॆऩ्ऱिसेर्- ऐयमुण्डावदाग निऩैत्तिरुन्दु- ऎऩ्ऱदायिऱ्‌ऱु।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+To remove the unparalleled burden that had increased upon the earth, You mounted Arjuna's chariot, became greater than the warrior Himself as his guide and teacher, performed wondrous stratagems, stood unfailingly beside him and slew; You granted heaven to the victorious great warriors and gave the earth into the keeping of the five Pāṇḍavas. Apart from You, whose excellence so surpasses all, shall I esteem another deity?
+
+**Commentary:**
+
+*Oḻiccu-vāṉ* is a purposive form: "in order to remove." Though Arjuna was the warrior seated in the chariot and the Lord outwardly only his charioteer, when Arjuna became confused through misplaced affection, compassion, and erroneous judgment and bowed before Him, the Lord rose above him as his *ācārya*. In that sense He "became greater upon Arjuna's chariot."
+
+"Making wondrous devices." The Mahābhārata war contains many examples. For the killing of Jayadratha He used the radiance of Sudarśana to conceal the sun and create apparent darkness. In the encounter with Bhīṣma He appeared to break His own vow and rushed forward wielding Sudarśana. For Droṇa's fall He arranged the declaration "Aśvatthāmā is slain" and had Pāñcajanya sounded so that the qualifying word *kuñjaraḥ*, "the elephant," would not be heard. These and similar acts are the "māyā" or extraordinary stratagems intended here.
+
+"Great warriors joined to victory" can mean warriors such as Bhīṣma and Droṇa who had until then known victory everywhere. It need not mean that they won this particular war. Alternatively, because the Lord sent such heroes to heaven through extraordinary means, their death itself may be regarded as a victory.
+
+The wicked party had declared, in effect, *sūcyagraṃ na pradāsyāmi* - "I shall not give even so much land as can be pierced by the point of a needle." The Lord destroyed those who refused even that much and bestowed the whole earth upon the five Pāṇḍavas, who were like the five vital breaths. What greater generosity toward human beings could be asked?
+
+The forms meaning "exceeded" in the three lines all indicate surpassing excellence. Earlier interpreters also take some of them in senses such as "caused to proceed" or understand the enemy warriors as those who confidently imagined victory to be theirs. Whatever the grammatical refinement, the doctrinal conclusion of these three pāsurams is one: other deities do not possess independent power to bestow fruits. Even if some limited fruit is received through them, the Āḻvār, established in *ananya-gatitva*, refuses such mediation and takes only the Supreme Lord as refuge.
+</details>
 </details>
 
 ### ०९० कुलङ्गळायवीरिरण्डिल् ऒन्ऱिलुम्
@@ -13326,6 +17641,56 @@ of the relationship of the Paramaatma and the Jeeva.. The Azhwar expresses this 
 
 The second work of the Azhwar is तिरुच्चन्त विरुत्तम् (Thirucchanda viruttam). The word
 refers to beautiful rhythm. Vedic meters are referred to by this term. Thus Thirucchanda viruttam means a beautiful rhythmic poetry. It is a unique composition among the verses of the Divya Prabandham. Through these verses, Azhwar sings the glories of the "" the Ancient Lord, the primordial cause. Azhwar himself states the reason for his beautiful poetry.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**पुऩिद** = परिसुत्तमाऩ  
+**ऎम् ईसऩे** = ऎम्बॆरुमाऩे!  
+**कुलङ्गळ् आय ईर् इरण्डिल्** = (प्राहङ्मणादि) नाऩ्गु वर्णङ्गळुक्कुळ्  
+**ऒऩ्ऱिलुम्** = ऒरु वर्णत्तिलुम्  
+**पिऱन्दिलेऩ्** = नाऩ् पिऱक्कविल्लै  
+**कलङ्गळ् आय नल्गलैगळ् कालिलुम्** = (सेदनर्क्कु) नऩ्मैयैक् काट्टुवदाऩ नल्ल नाऩ्गु वेदङ्गळिलुम्  
+**नविऩ्ऱिलेऩ्** = पयिऱ्‌सि सॆय्यविल्लै;  
+**पुलऩ्गळ् ऐन्दुम्** = पञ्जेन्दिरियङ्गळैयुम्  
+**वॆऩ्ऱिलेऩ्** = जयिक्कविल्लै।  
+**पॊऱियिलेऩ्** = पच्तागि विषयङ्गळिल् अगप्पट्टिरुक्किऱेऩ्; (आऩबिऩ्बु)  
+**निऩ्** = उऩ्ऩुडैय  
+**इलङ्गु पादम् अऩ्ऱि** = ऒळिमिक्क तिरुवडिगळैत् तविर  
+**मऱ्‌ऱु ओर् पऱ्‌ऱु इलेऩ्** = वेऱॊरु आच्रयत्तै युडैयेऩल्लेऩ्
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+कीऴ्प्पाट्टुक्कळिल्, ताम् वेऱुगदियऱ्‌ऱवर् ऎऩ्ऩुमिडत्तै वॆळियिट्टदुबोल इप्पाट्टिल् वेऱु उबायमॊऩ्ऱुमिल्लागैयै वॆळियिट्टरुळ्गिऱार्। आगिञ्जन्यमुम् अनन्यगदित्वमुमाग इरण्डु मुण्डाग वेणुमे; अवऱ्‌ऱुळ् अनन्यगदित्व मुण्डाऩमै कीऴे सॊल्लिऱ्‌ऱायिऱ्‌ऱु। आगिञ्जन्यञ् जॊल्लुगिऱदु इदिल्। आग इरण्डालुम्। उबायमुम् उबेयमुम् ऎम्बॆरुमाऩे ऎऩ्ऱदागिऱदु। प्रह्म क्षत्रिय वैच्य सूत्ररूबमाऩ नाऩ्गु वरुणङ्गळुळ् ऒरु वरुणत्तिलुम् जनिक्कप् पॆऱ्‌ऱिलेऩ्; सेदनर्गळुडैय अदिगारङ्गट्कुम् कुणङ्गट्कुम् तक्कबडि प्रियहिदङ्गळै विदिक्कुम् विलक्षणमाऩ सास्त्रङ्गळैयुम् अदिगरिक्कप् पॆऱ्‌ऱिलेऩ्; इन्दिरियङ्गळ् ऎऩ्ऩैत् तम् वसमागप् पिडित्तिऴुत्तुक् कॊण्डुबोग नाऩ् अवैयिट्ट वऴक्काय्त् तिरिन्दॊऴिन्देऩे यॊऴिय अवऱ्‌ऱिले ओर् इन्दिरियत्तैयुम् सिक्षिक्क समर्त्तऩागप् पॆऱ्‌ऱिलेऩ्; आगवे सप्तादि विषयप्रवणऩाय्प् पोन्देऩ्; आगैयाले ऒरुविद उबायमुम् अनुष्टिक्कैक्कु अयोक्यऩायिरुन्देऩॆऩुम् “उऩ् तिरुवडिगळे उबायम्” ऎऩ्ऱ अत्यवसायम् मात्तिरम् कुऱैयऱ्‌ऱरा निऩ्ऱदु ऎऩ्गिऱार्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+I have not been born in any one of the four distinguished social orders. I have not mastered even one among the four auspicious bodies of sacred learning. I have not conquered the five senses; I possess no worthy mark or resource, but have become a lodging for their objects. O Purifier! O our Lord! Apart from Your radiant feet I possess no other refuge.
+
+**Commentary:**
+
+**Word-by-word sense.** The "two times two" distinguished *kulas* are the four *varṇas*. To one born in any of them, śāstra provides appropriate ways of removing sin. Because the Āḻvār regards himself as not securely established in any such qualified social condition, he says he has not duly studied the corresponding sacred disciplines either. Without such disciplined learning, how could he have conquered the five senses? Instead, he finds himself crowded by sense-objects, almost as though he were their proprietor or dwelling-place. Lacking eligibility, knowledge, and power, how could he perform separate expiations for each accumulated sin? For one who is *akiñcana*, possessing nothing to offer as an independent means, the Lord's shining feet alone are the support. The implication is that surrender to them is the means.
+
+The syntax may also be reversed: "I possess no *poṟi*; why? because I have not conquered the senses; why? because I have not studied; why? because I lack the requisite birth." The wording *nālilum*, rather than merely *nālum*, means "not even one among the four," and the word "one" from the first line may mentally be carried into the second.
+
+One might object that only the first three *varṇas* possess authority for Vedic study and for the Vedic disciplines of karma-yoga and bhakti-yoga; why, then, does the Āḻvār speak of all four? Precisely this shows that the verse need not be restricted to eligibility for bhakti-yoga. Its immediate subject is the many forms of expiation. Alternatively, the later discussion supplies the answer: even the fourth *varṇa* has prescribed *pāka-yajñas* and disciplines employing the namaskāra-mantra according to authorities such as Yājñavalkya, so "good learnings" may denote the forms of sacred knowledge appropriate to each order rather than simply the four Vedas.
+
+Can *kula* mean *varṇa*, when lineage and social order are not identical? Here *kula* signifies a distinguished, unmixed line of descent. Just as learning and observance lend excellence to a lineage, freedom from *varṇa-saṅkara* does so as well. One born from mixed conditions would not ordinarily boast, "I was born in a distinguished kula." When the four principal categories are sought, the four *varṇas* are therefore intended.
+
+A biographical difficulty also arises. The Āḻvār is traditionally connected with the Bhārgava brāhmaṇa line. How can he say that he was not born in any of the four? One explanation is that although born in that line he was reared in the household of a bamboo-working cultivator family; just as Kṛṣṇa, though born in the Yadu line, grew up among cowherds and is called Gopāla, the Āḻvār speaks from the social condition in which he was raised. Another traditional account says that the Bhārgava sage, while engaged in austerity, was distracted by the celestial woman Kanakāṅgī and that the Āḻvār arose from that union. On such a narrative he may lament that he lacks an unimpeachably distinguished birth. This also explains why he says not merely "the four varṇas" but "the four that are distinguished kulas."
+
+The second line can, in one interpretation, refer directly to the four Vedas. A further reconciliation is possible: even if the Āḻvār, as the son of Bhārgava, could in principle enter brāhmaṇa status - just as Śakuntalā, though of unusual birth, entered kṣatriya status - his unusual upbringing prevented the timely performance of *upanayana* and systematic Vedic study. The lament is then not a metaphysical denial of ancestry but a statement that neither his birth circumstances nor his education gave him the conventional qualifications upon which ordinary expiatory disciplines depend.
+
+*Poṟi ilēṉ* admits several nuances. A *poṟi* can be a device or hook by which a fish is caught; the Āḻvār may be saying that he is like a fish caught by sense-objects. The word can also mean mark, intelligence, wealth, merit, or distinguishing qualification; thus "I have none of the identifying excellences of a proper servant." Since *veṉṟilēṉ*, "I have not conquered," points to commissions of prohibited conduct, *poṟiyilēṉ* may additionally suggest failure in required duties.
+
+Some take the verse as a statement of incapacity for bhakti-yoga. Others, more immediately in accord with the preceding pāsurams, take it as incapacity to carry out a vast catalogue of separate *prāyaścittas*, making prapatti itself the comprehensive expiation. Scriptural statements such as "by dharma one casts off sin" and the requirement that the contemplative be peaceful, self-controlled, and withdrawn show why sins obstruct the higher disciplines. The Gītā's final teaching, as explained in the tradition, likewise supports surrender as the refuge of one unable to perform all other duties separately. The *arcā*-like radiance of the Lord's feet thus stands in the place of all other means for one who has acknowledged *ākiñcanya* and *ananya-gatitva*.
 </details>
 </details>
 
@@ -13514,6 +17879,56 @@ Thee (Who is All powerful)
 
 676 – ever (implying, do not let me go after other ways ever).
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**पण् उलावुम् मॆऩ्मॊऴि** = (कुऱिञ्जि कान्दारम् कामरम् मुदलिय) रागङ्गळ् विळङ्गुगिऩ्ऱ इऩिय पेच्चै युडैयवळुम्  
+**पडै तडम्गणाळ् पॊरुट्टु** = वाळ् पोऩ्ऱु पॆरिय कण्गळैयुडैयवळुमाऩ पिराट्टिक्काग  
+**ऎण् इला अरक्करै** = कणक्किलाद राक्षसरै  
+**नॆरुप्पिऩाल्** = अम्बुगळिऩ् तीयिऩाल्  
+**नॆरुक्किऩाय्** = तॊलैत्तरुळिऩवऩे!  
+**कण् अलाल्** = (ऎऩक्कु नी) निर्वाहगऩेयॊऴिय  
+**ओर् कण् इलेऩ्** = वेऱॊरु निर्वाहगऩे काणुडैयेऩल्लेऩ्;  
+**कलन्द सुऱ्‌ऱुम्मऱ्‌ऱु इलेऩ्** = नॆञ्जु पॊरुन्दिऩ उऱवुम् वेऱिल्लै;  
+**ऎण् इलाद माय!** = अनन्दमाऩ आच्चरिय सक्तियैयुडैयवऩे!  
+**निऩ्ऩै** = उऩ्ऩै  
+**ऎऩ्ऱुम्** = ऎक्कालत्तिलुम्  
+**ऎऩ्ऩुळ् नीक्कल्** = ऎऩ्ऩैविट्टुप् प्रिक्कवे कूडादु।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+विळक्कवुरै
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+For the sake of that lady of broad, weapon-like eyes and soft speech moving like melody, You pressed down and destroyed countless rākṣasas with the fire of Your arrows. O immeasurable wondrous Lord! I have no other eye, path, or refuge than You, and no other kindred truly joined to me. Never, at any time, remove Yourself from within me.
+
+**Commentary:**
+
+Rāma was captivated by Sītā's speech and eyes. The epic represents Him remembering her sweet utterance and declaring that He could not live even for a moment without the dark-eyed lady. Her eyes and words had such force because she was not a stranger: she was His wife, joined to Him by an established relationship - *dārāḥ pitṛkṛtā iti*, a union ratified by the fathers. For her sake He destroyed an innumerable host of rākṣasas with arrows blazing like fire.
+
+The Āḻvār says, "Protect me in that same way." He too offers, according to his capacity, gentle words filled with musical cadence, but all of them concern the Lord. He too wishes to see with the inner eye. In relation to the Supreme Person the whole remaining universe is, as the traditional expression has it, *strī-prāyam itaraj jagat* - "the rest of the universe is, as it were, feminine." Thus even a male devotee stands toward Him in the receptive position represented by Sītā.
+
+The Āḻvār too has rākṣasas blocking his way: the terrible mind with its ten sense-faces, as suggested by the expression *daśendriyānanaṃ ghoraṃ yo mano rajanīcaram*. These inner enemies must be scorched by the fire of knowledge whose source is the Lord Himself. Just as He was Sītā's "eye" or sole protector, He is the Āḻvār's eye and refuge.
+
+There is, however, a difference that makes the Āḻvār's need greater. Sītā possessed power. She says to Rāvaṇa:
+
+*asandeśāt tu rāmasya tapasas cānupālanāt |  
+na tvā kurmi daśagrīva bhasma bhasmārha-tejasā ||*
+
+"Because I have no command from Rāma, and because I preserve the discipline of my austerity, I do not, O ten-headed one, reduce you to ashes with the fire that could fittingly burn you." She refrained from protecting herself by her own power because, having taken refuge in Rāma, she would not diminish His glory as protector. The Āḻvār, by contrast, says he possesses no such independent power at all.
+
+There is another difference. While Sītā was in the Aśoka grove she had at least some well-disposed connections through Vibhīṣaṇa, such as Trijaṭā; and Rāma sent Hanumān to help her. When she was on the verge of abandoning life, Hanumān came near and revived her with Rāma's message. The Āḻvār says: "I have no truly congenial relative concerned for my spiritual welfare. There may be innumerable persons called relatives whose minds do not agree with mine; of what use is that? You must therefore protect me Yourself."
+
+A final distinction sharpens the prayer. Sītā wanted to come and remain where Rāma was. The Āḻvār asks the Lord to come and remain inside him without departure. If Sītā merely had to be brought to Rāma, Rāma could in principle have sent someone to escort her, yet in accordance with her heart He Himself came. But if the Lord must be placed inside the Āḻvār, where can the Āḻvār go to accomplish that? The Lord Himself must come. Hence: "Never remove Yourself from within me."
+</details>
 </details>
 
 ### ०९२ विडैक्कूलङ्गळेऴडर् त्तु
@@ -13661,6 +18076,54 @@ Even so Sruti had declared previously:
 
 www.azhwar.org
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**वेलै नीर्** = जलदत्तुवमागिय कडलै  
+**पडैत्तु** = (मुदल्मुदलाग) स्रुष्टित्तुम्  
+**अडैत्तु** = (श्रीरामावदारत्तिले अक्कडलिल्) अणैगट्टियुम्;  
+**अदिल् किडन्दु** = (तङ्गळ् तङ्गळ् आबत्तै मुऱैयिट्टुक् कॊळ्वार्क्कु मुगङ्गॊडुक्क) अक्कडलिल् पळ्ळिगॊण्डळियुम्  
+**मुऩ्** = मुऩ्ऩॊरुगालत्तिले  
+**कनैडबुदु** = (तेवदैगळुक्काग अदैक्) कडैन्दुम् (इप्पडियॆल्लाम् सॆय्ददु मल्लामल्)  
+**एऴ्विडै कुलङ्गळ्** = नानावर्णमाऩ एऴु रिषबङ्गळैयुम्  
+**अडर्न्दु** = कॊऴुप्पडक्कि  
+**वॆऩ्ऱिवेल् मण्मादरर्** = जयसीलमाऩ वेल्बोऩ्ऱ कण्गगळैयुडैयळाऩ नप्पिऩ्ऩैप् पिराट्टियिऩुडैय  
+**कडि कलन्द** = परिमळम् मिक्क तिरुत्तोळोडे  
+**पुणर्न्द** = सम्च्लेषित्त  
+**कालि आय** = कोबालगिरुष्णऩे!  
+**निऩ् तऩक्कु** = उऩ् पक्कलिले  
+**अडैक्कलम् पुगुन्द ऎऩ्ऩै** = सरणम् पुगुन्द ऎऩ्ऩै नोक्कि  
+**अञ्जल् ऎऩ्ऩ वेण्डुम्** = “पयप्पडादे” ऎऩ्ऱॊरु वार्त्तै यरुळिच्चॆय्य वेणुम्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+श्रीविबीषणाऴ्वाऩुक्कु अबयप्रदानम् सॆय्दरुळिऩाऱ्‌ पोलवुम् अर्जुनऩै नोक्कि “मासुस:” ऎऩ्ऱाऱ्‌पोलवुम् अडियेऩै नोक्कि अञ्जेल् ऎऩ्ऱरुळिच् चॆय्यवेणुम् पिराऩे! ऎऩ्गिऱार्। “मुऩ्गडैन्द निऩ्ऱऩक्कु” ऎऩ्ऱुम् पाडमुण्डु। अञ्जल्- ऎदिर्मऱै विऩैमुऱ्‌ऱु।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+O cowherd who subdued seven noble bulls and embraced the fragrant shoulders of the lady whose victorious eyes are spears! You first created the ocean, reclined upon it, churned it, and later dammed it with a bridge. I have entered into You as a thing entrusted for protection, taking refuge in You alone. You must say to me, "Do not fear."
+
+**Commentary:**
+
+The Āḻvār had spoken of the Lord destroying the rākṣasas for the sake of the Great Goddess. But He performed far more for Her. He did not merely bridge the ocean in order to reach Sītā. He churned that same ocean, reclined upon it, and, if one examines the matter in the spirit of divine love, one may say that He created the ocean itself so that He might recline there together with Her. Nor is His infatuated effort restricted to Śrī alone. For Nappinnai He labored to subdue seven terrible bulls. More than laboring, He altered His very social appearance and became a cowherd in order to win and embrace her. The Āḻvār therefore reasons that he too can become a recipient of such grace.
+
+The phrase *aṭaikkalam pukutal* is especially important. Periyavāccāṉ Piḷḷai explains it as *bhara-samarpaṇa*: "My affair, my burden, is Yours alone." To enter refuge is to place oneself before Him as the object that must be protected and to transfer the burden of protection to His feet. This also clarifies the preceding example of the Great Goddess. The Lord's protection there is not cited to establish that He saves those who never seek Him in any manner whatsoever; rather, Her own relation of refuge is presupposed. Surrender consists in placing one's burden at His feet.
+
+*Kulaṅkaḷ* means kinds or breeds, not merely a collection. Each of the seven bulls was a distinguished bull of its own formidable type. Those who take *kula* in the sense of class or *varṇa* arrive at essentially the same idea of distinguished kinds.
+
+In *mātarār*, the ending *-ār* can simply be honorific, without assigning it a separate lexical meaning. One may also construe *kaṇ-mātar* as "the lady distinguished by the beauty of her eyes."
+
+The accepted reading is *kaṭaintu*, "having churned," which is both widespread and contextually natural. A conjectural reading *kaṭainta*, adopted merely to simplify syntactic transposition, is not found in the received copies examined by the commentator.
+
+*Añcal* is a negative imperative of the same grammatical type as the earlier *mayakkal*, "do not delude," and *nīkkal*, "do not remove." It means *añcēl*: "Do not fear." The Āḻvār wants not only protection but the audible divine assurance that removes the fear of future abandonment.
+</details>
 </details>
 
 ### ०९३ शुरुम् परङ्गु
@@ -13795,6 +18258,62 @@ The valour and beauty of Lord Sri Rama are to be found in the Lord of Srirangam 
 168
 
 www.azhwar.org
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**करुम्बु इरुन्द कट्टिये** = करुप्पङ् गट्टिबोले परम पोक्यऩायिरुन्दवऩे!  
+**कडल् किडन्द कण्णऩे** = तिरुप्पाऱ्‌कडलिले तिरुक्कण् वळर्न्दरुळुम् सुलबऩे!  
+**इरुम्बु** = इरुम्बुबोल् वलिय राक्षससरीरङ्गळ्  
+**अरङ्ग** = अऴियुम्बडि  
+**वॆंसरम्** = तीक्ष्णमाऩ अम्बुगळै  
+**तुरन्द** = पिरयोगित्त  
+**विल्** = श्रीसार्ङ्गविल्लैयुडैयवऩे!  
+**इरामऩे** = इरामबिराऩे!  
+**अरङ्गम् वाणऩे** = कोयिलिल् वाऴ्बवऩे  
+**करुम्बु** = वण्डुगळाऩवै  
+**अरङ्गु** = पडिन्दिरुक्कबॆऱ्‌ऱ  
+**तण् तुऴाय्** = कुळिर्न्द तिरुत्तुऴाय्  
+**तुदैत्तु** = नॆरुङ्गि  
+**अलर्न्द** = विसुसित्तिरुक्कप्पॆऱ्‌ऱ  
+**पादमे** = (उऩदु) तिरुवडिगळैये  
+**विरुम्बि निऩ्ऱु** = स्वयम्ब्रयोजगमाग आसैप्पट्टु  
+**इऱैञ्जु वेऱ्‌कु** = तॊऴुगिऩ्ऱ अडियेऩ् पक्कल्  
+**इरङ्गु** = क्रुबैबण्णियरुळ्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+कीऴ्प्पाट्टिल् “अञ्जलॆऩ्ऩवेण्डुमे” ऎऩ्ऱु अबयप्रदान मात्रत्तै वेण्डिऩायिऩुम् अव्वळविऩाल् त्रुप्ति पॆऱक् कूडियवरल्लरे; पॆरियबॆरुमाळ् तिरुवडिगळिले नित्यानुबवम् अबेक्षिदमायिरुक्कुमे; अव्वनुबवम् वाय्क्कुमाऱु किरुबै सॆय्दरुळवेणुमॆऩ्गिऱार् इदिल्। “नाऩ्गामडियिल्, इरुम्बु पोल् वलिय नॆञ्जिऩराऩ अरक्कर् ऎऩ्ऩ वेण्डु मिडत्तु इरुम्बु ऎऩ्ऱु अबेदमागच् चॊऩ्ऩदु रूबगादिरयोक्तियाम्। अरङ्गुदल्- (इङ्गु) अऴिदल्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+O Lord of Raṅgam, have compassion on me, who stands desiring and surrendering only to the feet where cool tulasī grows thick and blossoms, while bees sink into it! O primordial block of sweetness like sugar itself! O Kṛṣṇa reclining in the Milk Ocean! O Rāma, bowman who shot fierce arrows that made even iron split and perish!
+
+**Commentary:**
+
+The Lord who is supremely enjoyable in Paramapada reclined in the Milk Ocean for the protection of those who seek Him. Still not satisfied with that accessibility, He assumed incarnations such as Rāma and Kṛṣṇa. Still not satisfied, He now lives at Śrīraṅgam so that persons like the Āḻvār may see and enjoy Him directly. Therefore the Āḻvār addresses precisely the Lord of Raṅgam and asks Him to show compassion.
+
+The bees that sink into the tulasī at His feet are a model for the devotee. By contact with those sacred feet, the tulasī becomes cool, tender, flowering, and overflowing with honey. The bees treat it as their entire enjoyment and lose themselves in it. Likewise the Āḻvār desires nothing beyond those feet and has surrendered there.
+
+"The block of sugar that has existed." If one merely said "a sugar lump," that would ordinarily be a lump processed out of sugarcane. Here the wording suggests an impossible but expressive comparison: an uncreated, beginningless block of sweetness, not something manufactured from another source. The Lord's sweetness is original and self-existent.
+
+"Kṛṣṇa reclining in the ocean." A traditional Sanskrit verse says:
+
+*eṣa nārāyaṇaḥ śrīmān kṣīrārṇava-niketanaḥ |  
+_nāga-paryaṅkam utsṛjya hy āgato madhurāṃ purīm ||*
+
+"This glorious Nārāyaṇa, whose dwelling is the Milk Ocean, abandoned the serpent couch and came to the city of Mathurā." Thus the One reclining in the Milk Ocean is the very One who appeared as Kṛṣṇa.
+
+Because Brahmā could not repeatedly obtain leisure to visit the Milk Ocean for worship, that same Lord was established for him in an *arcā* form in Brahmā's own realm. He then came to Ayodhyā, and ultimately to the midst of the Kāverī, where He is known as Raṅganātha. The forms are not unrelated deities; the same Supreme Lord moves through these modes of accessibility.
+
+"So that iron should be destroyed" may refer to iron forts, armor, weapons, or to the iron-hard bodies of the rākṣasas. His arrows were so fierce that whatever they penetrated became heated and split apart. Thus Rāma's martial power and Raṅganātha's tender accessibility belong to one and the same Lord whom the Āḻvār approaches.
 </details>
 </details>
 
@@ -13984,6 +18503,45 @@ Thirumozhi 10-10)
 
 "O' king of vultures (Jataayu)!, duly permitted by me, ascend you to unsurpassed realms, attain the destiny which is the lot of those given to the performance of sacrifices, and which is attained by him who has maintained the sacred fire, which is reserved for those who have no return (of birth), and which is intended for those who gift lands."
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**इरामऩे** = इरामबिराऩे!  
+**ऊऩिल् मेय आवि नी** = सरीरत्तिले पॊरुन्दियिरुक्किऩ्ऱ पिराणऩ् नीयिट्ट वऴक्कु  
+**उऱ्‌ऱमोडु उणर्च्चि नी** = ज्ञानमुम् अज्ञाऩमुम् नी विट्ट वऴक्कु।  
+**आऩिल् मेय ऐन्दुम् नी** = पसुक्कळिडत्तु उण्डाऩ पञ्जगव्यमुम् नी;  
+**अवऱ्‌ऱुळ् निऩ्ऱ तूय्मै नी** = अप्पञ्ज कव्यङ्गळुक्कुळ्ळ परिसुत्तियुम् नी सङ्गल्बित्तदु;  
+**वाऩिऩोडु मण्णुम् नी** = नित्य विबूदि लीला विबूदियॆऩ्ऱ उबय विबूदियुम् नीयिट्ट वऴक्कुम्  
+**वळम् कडल् पयऩुम् नी** = अऴगिय समुत्तिरत्तिलुण्डाऩ (अम्रुदम् रत्ऩम् मुलाऩ) पिरयोजऩङ्गळुम् नी;  
+**याऩुम् नी** = अडियेऩु“ उऩ् अदीगऩ्;  
+**अदु अऩ्ऱि** = इप्पडि पलवाऱु पिरित्तुच् चॊल्वदल्लामल्  
+**ऎम्बिराऩुम् नी** = सर्वेच्वरऩुम् नी काण्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+ऎम्बॆरुमाऩ् सर्वप्रगारि ऎऩ्ऩुमिडत्तै यरुळिच्चॆय्गिऱार्। उऱक्कमोडु उणर्च्चि नी = तमोगुणत्तिऩ् कारियमाऩ उऱक्कमुम् सत्वगुणत्तिऩ् कारियमाऩ पुत्तिय विगासमुम् नीयिट्ट वऴक्कु; सिलर् विषयान्दा प्रवणराय् अऱिवुगेडराय्क् किडप्पदुम्, सिलर् उऩ् पादमे परविप्पणिन्दु किडप्पदुमॆल्लाम् नी सङ्गल्बिक्कुम् वगैगळेया मॆऩ्ऱवाऱु। वळङ्गडऱ्‌पयऩुम्नी = सिऱन्द कडलिलुळ्ळ पयऩ्- अम्रुदम् रत्ऩम् मुदलियवै; अवैयुम् उऩ् सङ्गल्बादीनमॆऩ्ऱबडि, पिरयोजनान्दर परर्गळाऩ तेवर्गळुक्कुक् कडलिऩिऩ्ऱुम् अमुदमागिऱ पिरयोजनान्दरत्तै यॆडुत्तुक् कॊडुत्तरुळिऩदुबोल् मऱ्‌ऱुळ्ळ पिरयोजनान्दर परर्गट्कुम् नीये अप्पिरयोजगङ्गळै अळिक्कवल्लै ऎऩ्बदु उट्करुत्ताम्। (आऩिऩ्मेय इत्यादि।) सुत्तियै विऩैक्कक्कूडिय पदार्त्तङ्गळुळ् मुदऩ्मैयागक् कूऱप्पडुगिऱ पञ्जगव्यमुम्, अवऱ्‌ऱिलुण्डाऩ परिसुत्तियुम् उऩदु सङ्गल्बत्तिऩालायदु। ऊऩिऩ्मेय आलिनी ऎऩ्ऱदु - सरीरम् निऩ्ऱिरुप्पदुम् नसित्तुप् पोवदुम् उऩ्ऩुडैय इच्चादीनमॆऩ्ऱबडि। वाऩिऩोडु मण्णुम् नी ऎऩ्ऱदु- आलम्बनमऱ्‌ऱ आगासत्तिले पलबल तेवदैगळ् सञ्जरिक्किऱदुम्, नीरिले किडक्किऱ पूमियाऩदु करैयामल् सगलत्तुक्कुम् आदारमायिरुप्पदुम् उऩ्ऩाले ऎऩ्ऱबडि, याऩुम् नी ऎऩ्ऱदु- ऎऩक्कु उऩ् पक्कल् रुसि पिऱवाद कालत्तिलुम् ऎऩक्कु नल्ल मदियै यळित्तु रुसियैप् पॆरुक्किऩदुम् नीयॆऩ्ऱबडि।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+O Rāma! You are the vital breath that excels within this fleshly body; You are sleep and waking awareness. You are the five products that are excellent in the cow, and You are the purifying efficacy abiding in them. You are heaven and earth; You are the fruits obtained from the abundant ocean. I too am You - yet beyond all such unity, You are also our Lord.
+
+**Commentary:**
+
+It is certain that one living in the world cannot simply stop perceiving the world. Moreover, one who undertakes yoga for the experience of the Lord requires a body and vital breath, sleep and waking in proper measure - as the Gītā says, *yukta-svapnāvabodhasya* - and also means such as *pañcagavya* for removing ritual and bodily impurities. When examined carefully, all these things are necessary within embodied practice.
+
+But if the Lord is firmly established in the mind, every object can be received with the understanding expressed in *brahmārpaṇaṃ brahma havir brahmāgnau brahmaṇā hutam*: the offering, the oblation, the fire, and the offerer are all dependent upon Brahman. Worldly things are then not grasped as autonomous objects for private enjoyment; their experience is understood as governed by Him and ordered to Him. That is the foundation of the experience the Āḻvār seeks.
+
+"The vital breath that excels in the body." The Upaniṣads explicitly teach the superiority of *prāṇa* among body, senses, and other functions. The "five that excel in the cow" are the five *pañcagavya* substances, and the Lord is not only those substances as their inner ruler but the purifying power associated with them.
+
+The final words are crucial: "I too am You; and besides that, You are our Lord." They prevent the preceding identifications from being misunderstood as absolute identity in which the world literally becomes the substance of Brahman or Brahman transforms into the world. The unity intended is the Viśiṣṭādvaita relation of body and self, *śarīra-ātma-bhāva*. The world and the individual self are His body: sustained by Him, governed by Him, existing for His purposes. Even their properties are dependent upon Him. Yet He remains their Lord and inner Self, distinct from them as their ruler. Thus the verse simultaneously affirms unity and preserves the real distinction required by lordship.
+</details>
 </details>
 
 ### ०९५ अडक्करुम् पुलन्
@@ -14117,6 +18675,50 @@ O' my Lord ! (By nature Thou art my Lord
 
 and therefore I would not let go of Thee no matter what- even if Thou let me go).
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**ऎम् अण्णले!** = ऎम्बॆरुमाऩे!  
+**अडक्क अरु** = अडक्क मुडियाद  
+**ऐन्दु पुलऩ्गळ्** = पञ्जेन्दिरियङ्गळै  
+**अडक्कि** = पट्टिमेयादबडि नियमित्तु  
+**आसै अरुम् अवै** = विषयन्दरप् पऱ्‌ऱुक्कळै  
+**तुडक्कु अऱुत्तु वन्दु** = सवासगमागत् तॊल्लैत्तु विट्टु वन्दु  
+**निऩ् तॊऴिल् कण्** = उऩ् कैङ्गरियत्तिले  
+**निऩ्ऱ** = निष्टऩायिरुक्किऱ  
+**ऎऩ्ऩै** = अडैयेऩे  
+**नी** = इव्वळवु आळाक्किऩ नी  
+**विड करुदि** = उबेक्षिक्कत् तिरुवळ्ळम्बऱ्‌ऱि  
+**मॆय् सॆयादु** = ऎऩ् उज्जीवनार्त्तमाऩ क्रुषियै मॆय्याग नडत्तामल्  
+**मिक्क ओर् आसै आक्किलुम्** = विषयान्दरप्रावण्यत्तै अदिगरिप्पित्तालुम्  
+**कडल् किडन्द निऩ् अलाल्** = क्षीरसागर सायियाऩ उऩ्ऩैयल्लदु  
+**ओर् कण् इलेऩ्** = वेऱॊरु स्वामियैयुडैय ऩल्लेऩ्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+पुऱम्बुण्डाऩ विषयङ्गळिल् विरुप्पत्तै विलक्कि उऩ्ऩळविल् अबिनिवेसत्तैप् पिऱप्पित्तु कैङ्गर्यत्तैप् पिरार्त्तिक्कुम्बडि अडियेऩै इव्वळवु नल्ल निलैमैक्कुक् कॊण्डु वन्द नीदाऩे ऎऩ्ऩै उबेक्षित्तु विषयान्दर प्रवणाऩगक् कॆट्टुप्पोगुम्बडि ऒरुगाल् कैविट्टबोदिलुम् उऩ्ऩैयॊऴिय वेऱॊरु कदि इल्लै यॆऩक्कु ऎऩ्ऱु तम्मुडैय अत्यवसायत्तै अरुळिच्चॆय्गिऱार्। आसार्यऩुडैय नल्ल उबदेसङ्गळैक् कॊण्डुम् सास्त्र परिसयत्तैक् कॊण्डुम् इन्दिरियङ्गळै अडक्कप् पार्त्ताल् अडक्क मुडियाद इव्विन्दिरियङ्गळै उऩ् तिव्यमङ्गळ विक्रहवलक्षण्यत्तैक् काट्टि ईडुबडुत्ति विषयान्दरङ्गळिल् पोगादबडि तगैन्दु पुरुषार्त्तङ्गळिऩ् मेलॆल्लैयागिय कैङ्गर्य प्रार्त्तऩैयिलेये निलैनिऱ्‌कुम्बडि उऩ् तिरुवरुळुक्कुप् पात्तिरमागि निऩ्ऱ ऎऩ्ऩै नी उबेक्षिप्पदागत् तिरुवुळ्ळम्बऱ्‌ऱि ऎऩदु उज्जीवनक्रुषियै मुट्टमुडिय नडत्तामल् इऩ्ऩुम् विषयान्दरङ्गळिलेये रुसियैप् पिऱप्पित्तु उऩ्ऩैविट्टु नीङ्गुम्बडि नी सॆय्दायागिलुम् ऎऩ् मऩम् उऩ्ऩैविट्टु नीङ्गादु ऎऩ्ऱवाऱु। “ऎऩ्ऩै नॆगिऴ्क्किलुम् ऎऩ्ऩुडै नऩ्ऩॆञ्जन्दऩ्ऩै अगल्विक्क ताऩुङ् गिल्लाऩिऩि” ऎऩ्ऱ नम्माऴ्वारैप्पोल अरुळिच् चॆय्गिऱबडि। मॆय्सॆयादु= ऎऩ्ऩै उज्जिविप्पिक्क वेणुमॆऩ्ऱ तिरुवुळ्ळत्तुडऩ् तॊडङ्गिऩ क्रुषिगळै मॆय्यागत् तलैगाट्टामल् ऎऩ्गै।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+O our Lord! I have restrained the five senses that are so difficult to restrain, cut off at the root the desires that arise for their objects, come to You, and stood in Your service. Even if You should intend to let me go and, instead of causing the true course to occur, produce in me some other overpowering desire, I have no refuge whatever apart from You who recline in the Milk Ocean.
+
+**Commentary:**
+
+The preceding pāsuram established that the Lord is the inner Self of body, senses, vital breath, self, and all auxiliary instruments. With that knowledge, the practitioner performs action with *sāttvika-tyāga*: the understanding that the Lord, as inner ruler, causes all action for His own purpose, and that the individual is not an independent agent or proprietor of the fruit. The senses, which drag one toward the fruits of action, must therefore be restrained, and desire for their objects must be severed together with its *vāsanā* or latent root.
+
+The Āḻvār says that even after one has come this far, the Lord may, in accordance with karma, allow some new desire to arise, just as He has allowed various experiences in the past. Such a desire may in turn bring pleasure or pain. Even then, the Āḻvār has no second remedy: the same Lord must remove the obstacle. Therefore he asks the omnipotent inner ruler to remain unmistakably present within him, so that His service may proceed properly, the senses may not enter contrary objects, and the knowledge of Him as the inner Self may remain stable.
+
+*Tuṭakku* can mean entanglement, connection, or the beginning of something. Here it indicates the subtle beginning or root of desire - the *vāsanā* that must be cut away.
+
+"You who recline in the ocean" reminds the Lord of the very purpose of His accessible manifestation: He has taken that position in order to fulfill the needs of those who seek Him. "Our Lord" likewise expresses the natural relation: asking belongs to the dependent self; protecting belongs to the omniscient Master. The individual is *śeṣa*, a dependent servant; He is the *śeṣin*, the one to whom that servant belongs.
+</details>
 </details>
 
 ### ०९६ वरम्बिलाद मायमाय
@@ -14249,6 +18851,48 @@ Thiruvandadhi 60) The Lord is very eager to seek His devotees. So Azhwar request
 www.azhwar.org
 By addressing the Lord like this, Azhwar indicates to the Lord that all He has to do is to turn His lotus like eyes towards him.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**वरम्बु इलाद माय** = अळविऱन्द स्वरूबत्तैयुडैय पिरगिरुदिदत्तुवत्तै स्वादीगमागवुडैयवऩे  
+**माय!** = आच्चरियसक्तियुक्तऩे!  
+**वैयम् ऎऴुम्** = एऴुलगत्तिलुमुळ्ळ जऩङ्गळुम् (कूडि)  
+**मॆय्म्मैये** = मॆय्यागवे  
+**वरम्बु इल् ऊऴि** = पलबल कऱ्‌पगङ्गळ् वरैयिलुम्  
+**एत्तिलुम्** = तोत्तिरम् पण्णिऩालुम्  
+**वरम्बु इलाद कीर्त्तियाय्** = ऎल्लैगाण मुडियाद पुगऴैयुडैयोऩे!  
+**पुण्डरीगऩे** = पुण्डरीगाक्षऩे! (अडियेऩ्)  
+**वरम्बु इलाया** = मुडिविल्लामल् नेरक्कूडियवऩाऩ  
+**पल् पिऱप्पु** = पऱ्‌पल जऩ्मङ्गळै  
+**अऱुत्तु** = इऩ्ऱोडु मुडित्तुविट्टु  
+**निऩ् कऴल् वन्दु** = उऩदु तिरुवडिगळैक् किट्टि  
+**पॊरुन्दुम् आ** = अवऱ्‌ऱिलेये सक्तऩायिरुक्कुम्बडि  
+**तिरुन्द** = नऩ्ऱाग  
+**नी वरम् सॆय्** = अनुक्रहित्तरुळ वेणुम्
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+“अञ्जलॆऩ्ऩवेण्डुमे” ऎऩ्ऱुम् “इरङ्गु अरङ्गवाणऩे!” ऎऩ्ऱुम् पॊदुप्पड अरुळिच्चॆय्ददै विवरियानिऩ्ऱुगॊण्डु, “संसारत्तै वेरऱुत्तु उऩ् तिरुवडिगळिले पॊरुन्दुम्बडियाग अनुक्रहम् पण्णियरुळवेणुम्” ऎऩ्ऱु तम्मुडैय प्राप्यत्तै स्पष्टमागप् पिरार्त्तिक्किऱार्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+O Lord of boundless māyā! O wondrous One! O Puṇḍarīka, pure and supreme! Even if all seven worlds praised You truthfully through limitless aeons, Your fame would still have no boundary. Cut off my boundless succession of many births, bring me to You, reform me so that I may remain fitted to Your feet, and grant me that boon.
+
+**Commentary:**
+
+There is no lower boundary to the abyss called primordial prakṛti, nor is there a terminus in time from the soul's point of view so long as bondage continues. Because this māyā consists of the three *guṇas*, experiences of pleasure, pain, and delusion cannot be wholly avoided while one remains bound to it. The soul has wandered in it from beginningless time, and its powerful karmas are themselves without a beginning that can be located. Accordingly it falls without end among divine, animal, human, and immobile births. If a boundary is ever to be placed upon that process, the boon must come from the Lord who transcends māyā and is therefore the great wondrous *Mahāmāyin*.
+
+His fame is as unbounded as His power. Suppose all seven worlds, through every limitless kalpa, praised Him exactly as He is, with each worshipper always finding something not already said by another. Even then they could never reach the shore of His greatness. No one therefore obtains His grace by first completing an exhaustive and adequate praise. Rather, He magnifies some tiny utterance of praise into a great pretext and, on that slight occasion, cuts away the series of births Himself.
+
+The prayer is thus: "Take this small act of praise as Your pretext; terminate the births that would otherwise be endless; bring me to Paramapada; remove every contrary taste and deficiency; make me fully fit; and establish me at Your feet in service." Having tasted service to the Lord here and discovered its obstacles, the Āḻvār now desires service in the higher world where those obstacles do not arise.
+</details>
 </details>
 
 ### ०९७ वॆय्यवाऴिशङ्गुतण्डु विल्लुम्
@@ -14355,6 +18999,47 @@ www.azhwar.org
 
 -
 The supreme Lord! (Azhwar implies here that he needs the Lord's protection since he is after all His possession).
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**वॆय्य आऴि** = (ऎदिरिगळ्मेल्) तीक्ष्णमाऩ तिरुवाऴियैयुम्  
+**सङ्गु तण्डु विल्लुम् वाळुम्** = तिरुसङ्गैयुम् कदैयैयुम् श्रीसार्ङ्गत्तैयुम् नन्दगवाळैयुम्  
+**सेरुम् मार्ब** = नित्यवाऩम् पण्णुगिऱ तिरुमार्बैयुडैवऩे!  
+**नादऩे** = सर्वस्वामिये!  
+**ऐयिल् आय आक्कै नोय्** = सिलेष्यम् मुदलियवऱ्‌ऱुक्कु इरुप्पिडमागिय सरीरमागिय वियादियै  
+**एन्दु सीर् कैय!** = तरित्तुक् कॊण्डिरुक्किऱ अऴगिय तिरुक्कैळैयुडैयवऩे  
+**सॆय्यबोदिल् मादु** = सॆन्दामरै मलरिल् पिऱन्द पिराट्टि  
+**अऱुत्तु वन्दु** = तॊलैत्तु वन्दु  
+**निऩ् अडैन्दु** = उऩ्ऩै अडैन्दु  
+**उय्वदु ओर् उबायम्** = नाऩ् उज्जीविक्कुम्बडियाऩवॊरु उबायत्तै  
+**ऎऩक्कु** = अडियेऩुक्कु  
+**नी नल्गवेण्डुम्** = अरुळ वेणुम्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+विळक्कवुरै
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+O You whose beautiful hands bear the terrible discus, conch, mace, bow, and sword! O You whose chest is joined forever by the Lady who dwells in the red lotus! O Master! Cut away the diseases of this body, which is an abode of phlegm, bring me to You, and grant me one means by which I, in precisely my condition, may reach You and truly live.
+
+**Commentary:**
+
+The Lord cannot plead lack of instruments for removing obstacles. His sacred hands perpetually bear the five weapons, even though four hands carry five weapons in differing arrangements. What is needed is only the divine intention to employ His power. Nor is there any lack of the *puruṣakāra*, the mediating compassion that awakens such an intention, because the Goddess is already present.
+
+Why has She abandoned the exceedingly delicate red lotus and taken permanent residence on His chest, declaring in effect, "I will not leave even for an instant"? If She were elsewhere, the Lord might say, "First ask the Goddess; then I shall unite with Her and show grace." To prevent even that delay, She never separates from Him. She brings Him into the condition of being the saving means; and since the goal is to attain the divine Couple together, She too joins Him as part of the means to that goal. Thus nothing is lacking except their gracious resolve.
+
+He is also the *nātha*, the responsible Master to whom the work of protection belongs. His willingness to receive prayer despite possessing all power displays His innate *vātsalya*. Everything on His side is therefore ready.
+
+On the Āḻvār's side, the body, subject to vāta, pitta, and śleṣma and their diseases, continually supplies the detachment that makes release desirable. He has also understood that śāstra requires some slight act serving as a *vyāja*, a pretext, on the part of the soul. Scripture teaches two great means, bhakti and prapatti. Which one is proper for him? Since he has confessed, "I was not born in the four qualified kulas," and declared his *ākiñcanya*, is it prapatti? Or, because yogic power inherited from former births is visibly active in him, is it bhakti? "You know my exact condition; therefore You Yourself grant me the one means suitable *for me*." The emphatic "for me" is intentional.
 </details>
 </details>
 
@@ -14478,6 +19163,68 @@ so as to free
 
 LOM (the supreme goal of human life) service to the Lord 6760- to me who is incapable (of getting rid of the effects of all my unrighteous acts)
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**माय!** = आच्चरिय सक्ति युक्तऩाऩ पॆरुमाऩे!  
+**मऱम् तुऱन्दु** = कोबत्तै ऒऴित्तु  
+**वञ्जम् माऱ्‌ऱि** = कऩ्ऩङ्सुवडुगळैत् तविर्त्तु  
+**ऐम्बुलऩ्गळ् आसैयुम् तुऱन्दु** = पञ्जेन्द्रियङ्गळिऩुडैय विषयान्दरप् पऱ्‌ऱैयुम् ऒऴित्तु  
+**निऩ् कण्** = उऩ् पक्कलिल्  
+**आसैये तॊडर्न्दु निऩ्ऱ कायिऩेऩ्** = पक्तिये मेऩ्मेलुम् पॆरुगि वरप्पॆऱ्‌ऱ अडियेऩ्  
+**पिऱन्दु इऱन्दु** = पिऱप्पदु इऱप्पदुमाऩ विगारङ्गळैयडैन्दु कॊण्डु  
+**पेर् इडर् कऴिक्कण् निऩ्ऱुम्** = महादुक्क मण्डलाऩ संसुरत्तिल् निऩ्ऱुम्  
+**नीक्कुम् आ** = नीङ्गुम् पिरगारत्तैयुम्  
+**मऱ्‌ऱु** = अदऱ्‌कु मेऱ्‌पट्टुप् परमानन्द मडैयुम् पिरगारत्तैयुम्  
+**ऎऩक्कु** = अडियेऩुक्कु  
+**मऱन्दिडादु** = मऱवामल्  
+**कल्ग वेण्डुम्** = अरुळवेणुम्
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+पिऱर्क्कु ऒरु एऱ्‌ऱमिरुन्दाल् अदऩै पॊऱुक्कमाट्टामैयुम् पिऱर्क्कुत् तीङ्गु विळैविप्पदैये सिन्दिक्कैयुम् मऱम् ऎऩप्पडुम्। अदऩै यॊऴित्तु, वञ्गमावदु- अनुगूलऩ् पोलत् तोऱ्‌ऱि मुडिविल् पिरदिगूलऩाय् निऱ्‌ऱल्; अदऩैयुम् तॊलैत्तु, इन्दिरियङ्गळुक्कु विषयान्दरङ्गळिलुण्डाऩ आसैयैयुम् अगऱ्‌ऱि उऩ्बक्कल् आसैये मेऩ्मेलुम् तॊडर्न्दु पॆरुम्बडियाऩ निलैमैयिलेये निऩ्ऱ अडियेऩ्, पिऱप्पदुम् इरप्पदुमाऩ महा तुक्कसक्करत्तिल् निऩ्ऱुम् नीङ्गुम् विदत्तैयुम् अदऱ्‌कुप्पिऱगु प्राप्तमागक् कूडिय परमानन्द साम्राज्यत्तैयुम् नीये तन्दरुळवेणुम्। मऱ्‌ऱु ऎऩ्बदै असैच्चॊल्लागक् कॊण्डु,पेरिडर् सुऴिक्कणिऩ्ऱु नीङ्गुदलै मात्तिरमे पिरार्त्तिक्किऩ्ऱा रॆऩ्ऩवुमाम्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+I have abandoned anger, removed deceit, renounced the desires of the five senses, and through many births have stood following only desire for You. Yet I am a dog-like creature who has incurred the sin of birth. O wondrous Lord, after this birth and death, do not neglect me: grant me another way by which I may escape the great whirlpools of suffering and never revolve in them again.
+
+**Commentary:**
+
+To become established in bhakti-yoga, a person must already have performed disciplines such as karma-yoga through many births, ceased to be prey to anger and agitation, removed the hypocrisy in which one thing is thought, another spoken, and a third done, conquered enslavement to each sense, and transferred every attachment from worldly objects to the Lord. The Āḻvār can recognize these marks in himself. Even so, he laments as "this dog-like one": he does not regard his present birth as a secure platform upon which the discipline can simply be developed indefinitely.
+
+Nor does he confidently say, "If it is incomplete now, I will arrange everything properly in another birth." Why should the next birth not be worse than this one? What if he falls again into the enormous whirlpools of saṃsāra? He therefore asks: "Whether by the devotion already present or by some other means, do not neglect me; grant that I no longer revolve in those vortices."
+
+When pāsurams 98-100 are examined together, it becomes clear that the speaker is already a yogin and asks in a manner appropriate to that condition. The commentary therefore prefers the more exact reading given above. Earlier teachers also give a simpler exposition: the Āḻvār reports whatever spiritual capital he possesses and asks generally to be removed from the whirl of repeated birth and death. On that interpretation *maṟṟu*, "another/besides," may add the positive half of mokṣa - attainment of *kainkarya* - rather than merely cessation of saṃsāra.
+
+The thought of this pāsuram is strikingly refined and expanded in a verse of Kulaśekhara Āḻvār (Perumāḷ Tirumoḻi 1.7), which deliberately echoes some of its vocabulary:
+
+**Original Tamil quotation**
+
+மறந்திகழுமனமொழித்து வஞ்சமாற்றி ஐம்புலன்களடக்கி யிடர் பாரத்துன்பம்  
+துறந்திருமுப்பொழுதேத்தி யெல்லையில்லாத் தொன்னெறிக்கண் நிலைநின்ற தொண்டரான  
+அறந்திகழு மனத்தவர்தம் கதியைப் பொன்னி யணியரங்கத் தரவணையிற் பள்ளிகொள்ளும்  
+நிறந்திகழு மாயோனைத் கண்டென் கண்கள் நீர்மல்க வென்றுகொலோ நிற்கு நாளே.
+
+**IAST transliteration**
+
+*maṟam tikaḻum maṉam oḻittu vañcam āṟṟi aimpulaṉkaḷ aṭakki iṭar-pārat tuṉpam*  
+*tuṟantu iru-muppoḻutum ētti ellaiyillāt toṉṉeṟikkaṇ nilai-niṉṟa toṇṭarāṉa*  
+*aṟam tikaḻu maṉattavartam katiyaip poṉṉi aṇi araṅkattu aravaṇaiyiṟ paḷḷikoḷḷum*  
+*niṟam tikaḻu māyōṉaik kaṇṭeṉ kaṇkaḷ nīrmalka eṉṟukolō niṟku nāḷē.*
+
+**English translation of the quotation**
+
+"Casting away the mind in which anger flourishes, removing deceit, restraining the five senses, abandoning the heavy suffering of distress, praising Him at the appointed times, and standing established in the beginningless, boundless ancient path - when shall the day come when my eyes, overflowing with tears, stand beholding the radiant wondrous One who reclines upon the serpent couch at beautiful Raṅgam on the Kāverī, the refuge of those servants whose minds shine with righteousness?"
+
+In Kulaśekhara's verse the second segment especially praises distinction in actual observance, while the first describes freedom from fault. This may imply that when Tirumaḻisai Āḻvār says here that he has removed anger and deceit yet calls himself a dog, his grief is that he lacks the kind of birth and circumstance in which exceptional observance can be brought to its fullest visible perfection. The special implications of Kulaśekhara's verse belong to its own commentary, but the verbal and doctrinal connection should not be forgotten.
+</details>
 </details>
 
 ### ०९९ काट्टिनान् शॆय्वल्
@@ -14597,6 +19344,48 @@ with Thee
 Azhwar reminds himself of his "aatma samarpanam" which he had earlier done to the Lord (due to the grace of the Lord). निऩ् तऩक्कु अटैक्कलम् पुकुन्त ऎऩ्ऩै (verse 92) निऩ्ऩलाल् ओर् कण्णिलेऩ् - (verse 95),
 
 66160076001 CT - O'Lord of the hue of Poovai flower!
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**पूवै वण्णऩे** = कायाम्बूप्पोऩ्ऱ निऱमुडैयवऩे!  
+**पिऩ्ऩैगेळ्व!** = ! नप्पिऩ्ऩैप् पिराट्टिक्कु नादऩे  
+**नाऩ् सॆय् वल्विऩै काट्टि** = नाऩ् सॆय्द पिरबलमाऩ पावङ्गळै ऎऩक्कु ञाबगप्पडुत्ति  
+**पयऩ् तऩिल्** = अप्पावङ्गळिऩ् पलऩ्गळै अनुबविप्पदिल्  
+**मऩम् तऩै** = ऎऩदु मनस्सै  
+**नाट्टि वैत्तु** = तुणियुम्बडि सॆय्वित्त  
+**नल्ल अल्ल** = असह्रयमाऩ हिंसैगळै  
+**सॆय्य ऎण्णिऩार्** = सॆय्य निऩैत्तिरुक्किऱार्गळ्  
+**ऎऩ केट्टदु अऩ्ऱि** = ऎऩ्ऱु नाऩ् केट्टिरुक्किऱ पडियागैयामैक्काग  
+**उऩ्ऩदु आवि** = ऎऩ्ऩुडैय आत्मावै  
+**निऩ्ऩॊडुम् पूट्टिवैत्त ऎऩ्ऩै** = उऩ् पक्कलिल् समर्प्पित्तु नीर्प्परऩायिरुक्कि ऎऩ्ऩै
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+नाऩ् कणक्कु वऴक्किल्लादबडि सॆय्दिरुक्कुम् पावङ्गळुक्कुप् पलऩ् अऩुबवित्ते तीरवेण्डियदागुम्; नाऩ् सॆय्द पावङ्गळ् इव्वुलगत्तिल् अन्दन्द क्षणङ्गळिल् अऴिन्दुबोय् विट्टालुम् अवऱ्‌ऱै नाऩ् मऱन्दॊऴिन्दालुम् पाबबलऩ्गळै ऊट्टुवदऱ्‌काग एऱ्‌पडुत्तप्पट्टुळ्ळ यमगिङ्गरर्गळ् ऎऩ्ऩुडैय ऒव्वॊरु पावत्तैयुम् ऎडुत्तॆडुत्तुक् कूऱि ‘इवऱ्‌ऱिऩ् पलऩै अनुबवित्ते तीरवेणुम्’ ऎऩ्ऱु वऱ्‌पुऱुत्तक् कडमैप्पट्टिरुक्किऱार्गळॆऩ्बदै नाऩ् पॆरियोर् मुगमागवुम्, सास्तिरमुगमागवुम् केट्टिरुक्किऱेऩ्; अप्पडिप्पट्ट पयङ्गरामऩ यमगिङ्गरयादऩैगळ् अडियेऩुक्कु नेरक्कूडादॆऩ्ऱु एऱ्‌कऩवे तेवरीर् पक्कल् आत्मसमर्प्पणम् पण्णियिरुक्किऱेऩ्; इव्वडियेऩै अन्दरङ्गबूदऩाग तेवरीर् तिरुवुळ्ळत्तिल् कूट्टिक्कॊण्डरुळिऩाल् *परिहि मदुसूदऩप्रबन्नान्* ऎऩ्ऱबडि अन्द नरगवेदऩैगट्कु आळागदॊऴियलाम्; आगैयाले तेवरीर् अडियेऩै अविनाबूदऩागक् कॊण्डरुळ वेणुम् ऎऩ्ऱु पिरार्त्तिगिऱार्। सॆय्यवॆण्णिऩार् ऎऩ्ऱ विऩैमुऱ्‌ऱुक्कु एऱ्‌प “नमऩ् तमर्” ऎऩ्ऱ ऎऴुवाय् वरुवित्तुक् कॊळ्ळवेणुम्। ऎऩ्ऱैक्को सॆय्दु मुडिन्दुबोऩ वल्विऩैगळैक् काट्टुवदावदु- निऩैप्पूट्टुगै; इऩ्ऩ इऩ्ऩ पावङ्गळैच् चॆय्दायॆऩ्ऱु तॆरिवित्तल् “पयऩ्ऱऩाल्” ऎऩ्बदुम् सिलरुडैय पाडम्। पयऩ्ऱऩिल् मऩन्दऩै नाट्टि वैक्कयावदु - पिऱरै वञ्जित्तु एगान्दामगप् पावङ्गळैच् चॆय्दु तीर्त्तोम्; अवऱ्‌ऱिऩ् पलऩ्गळै इप्पोदु अनुबवित्ते तीर वेण्डुम्; इप्पोदु यमबडर्गळै वञ्जिक्क मुडियादु ऎऩ्ऱु तीर्माऩित्तुक् कॊळ्ळुगै। यमबडर् सॆय्यक्कूडिय हिंसैगळिऩ् कॊडुमैयै निऩैत्तु इऩ्ऩ हिंसैयॆऩ्ऱु सॊल्ल अञ्जि नल्लवल्ल ऎऩ्ऱु पॊदुविले अरुळिच्चॆय्गिऱार्: नल्लदागाद सॆयल्गळैयॆऩ्गिऱार्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+O Lord of Nappinnai! O One of kāyā-flower hue! I heard that, showing me the powerful karmas I myself have done, You might fix my mind upon their fruits and intend that I undergo things that are not the true good. From the time I heard this, I have fastened my very self together with You. Do not remove me from within You.
+
+**Commentary:**
+
+When the Āḻvār wondered what the divine intention behind this birth might be, learned persons examining horoscopic and karmic indications could say: "The Lord will show you certain powerful karmas. Because they are *prārabdha* and have begun to bear fruit, they must be exhausted by experience. He will therefore show their corresponding results, fix your mind upon them, and for a time keep you away from exclusive absorption in Himself." Having heard such a possibility, the Āḻvār became afraid and deliberately fastened his mind to the Lord so that it would not unite with those fruits. His prayer is: "Do not remove me from Yourself."
+
+A traditional interpretation takes *valviṉai* specifically as powerful sins, their fruit as hell, and "those who intended to make me undergo what is not good" as the servants of Yama. On that account the Āḻvār asks not to be cast into hell. But difficulties arise. "Fixing my mind upon the fruit" is not an obvious way to describe being dragged unwillingly to hell. One can rescue the syntax by saying that Yama's servants fix *their* minds upon administering the results, but the subject is not expressed.
+
+Moreover, *valviṉai* need not mean sin alone; it can simply mean powerful karma. "Things not good" can therefore include heavenly and other non-mokṣa fruits. For a *paramaikāntin* who desires only the Lord, even Svarga is "not good." Scriptural tradition also states that the mere utterance of the Lord's names drives away the servants of Yama and that the path to hell is blocked even before higher yogic disciplines are complete. Since this Āḻvār has already renounced anger and other faults and placed the Lord within himself, it is not especially necessary to make this pāsuram merely a prayer to avoid hell. Nor, after asking in the previous verse for the ending of birth itself and deliverance from all great whirlpools, is there need to single out hell once more. The more general interpretation therefore fits better.
+
+*Kēṭṭataṉṟi* may be divided as *kēṭṭu atu aṉṟi*: "having heard this, and apart from that fruit..." Others explain it as "having abandoned what I had heard." The adopted construction follows the first possibility.
+
+The contrast with pāsuram 91 is deliberate. There the Āḻvār said, "Do not remove *You* from *within me*." Here he says, "Do not remove *me* from *within You*." Mere remembrance of the Lord could theoretically be used to obtain aiśvarya or another subordinate fruit. Now the Āḻvār clarifies his intention: "I have offered this self solely for Your enjoyment. Do not connect it to any other fruit." Periyāḻvār similarly says, "I took You and placed You within me; and I placed myself before You." Thus the focus is exclusively mokṣa as belonging to and enjoying the Lord.
 </details>
 </details>
 
@@ -14779,6 +19568,65 @@ unfettered mind full of devotion. Those who know Him become free."
 
 67607 160 C1600CLD Please bestow that supreme devotion, Bhakti.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**पॆऱऱ्‌कु अरिय मायऩे** = (ऒरुवर्क्कुम् स्वयत्तक्कदाले पॆऱुवदऱ्‌कु मुडियाद ऎम्बॆरुमाऩे!  
+**पिऱप्पिऩोडु पेर् इडर् कऴिक्कऩ् निऩ्ऱुम्** = पिऱप्पु मुदलिय पॆरुप्पॆरुत्त तुक्कङ्गळै निऩैक्किऩ्ऱ संसारत्तिल् निऩ्ऱुम्  
+**नीङ्गुम् अह्दु** = नीङ्गुवदऱ्‌ कुऱुम्बाऩ तत्व हिदरङ्गळ्  
+**इऱप्प वैत्त** = मऱन्दॊऴिन्द  
+**ञाऩ नीसरै** = सर्वज्ञरागत् तङ्गळै निऩैत्तुक्कॊण्डिरुक्किऱ नीसर्गळै  
+**करै कॊडु एऱ्‌ऱम् आ** = करैयिले कॊण्डु सेर्क्कुम्बडियाग  
+**पॆऱऱ्‌कु अरिय** = तुर्लबमाऩ  
+**सिऩ्ऩ पादम् पत्ति आऩ** = उऩ् तिरुवडिगळिल् पक्तियागिऱ  
+**पासऩम्** = मरक्कल (ओड) त्तै  
+**ऎऩक्कु नल्ग वेण्डुम्** = अडियेऩुक्कु अरुळवेणुम्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+‘ऎऩ्ऩै निऩ्ऩुळ् नीक्कल्’ ऎऩ्ऱ आऴ्वारै नोक्कि ऎम्बॆरुमाऩ् ‘अऴ्वीर्! अविच्चिन्नमाऩ तिव्य सम्च्लेषत्तैप् पिरार्त्तिक्किऩ्ऱीरे; अदु पॆऱवेणुमाऩाल् नीर् परमबक्तियोडु कूडियिरुक्क वेणुमे’ ऎऩ्ऩ; अप्पडिप्पट्ट परमबक्तियैयुम् नीये तन्दरुळवेणुमॆऩ्ऱु इरक्किऱार्। तेवरीरुडैय पादारविन्दत्तिले पक्तियुण्डावदु सामान्यमल्ल; अह्दु अऩैवर्क्कुम् ऎळिदिल् पॆऱुदऱ्‌कु अरिदु; अदऩै अडियेऩुक्कु निर्हेदुगक्रुबैयिऩाल् तन्दरुळवेणुमॆऩ्ऱु पिऩ्ऩडिगळिल् पिरार्त्तिक्किऱार्। अप्पडिप्पडट् पक्ति अडियेऩुक्कु तेवरीर् अरुळिऩाल् अह्दु ऎऩ्ऩॊरुवऩुडैय उज्जीवनत्तुक्कु मात्तिरम् उबयुक्तमागादु; अदऩैक् कॊण्डु पलनीसर्गळै नाऩ् करैयेऱ्‌ऱप् पार्प्पेऩॆऩ्गिऱार् मुऩ्ऩडिगळिल्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+O wondrous Lord who are so difficult to attain! Grant me that rare vessel called devotion to Your feet - the means capable of destroying the very recurrence of birth together with the great whirlpools of suffering and of carrying even persons poor in spiritual knowledge across to the farther shore.
+
+**Commentary:**
+
+To transcend primordial prakṛti and attain the Lord who rules it is not easy. Even learned devotees who know the greatness of bhakti often pray merely, "In whatever birth I receive, grant that I may remember You," because they chiefly wish to avoid the terrible whirlpools of suffering. They do not necessarily add, "Let birth itself cease." From the Āḻvār's present standpoint, such persons become "poor in knowledge" precisely because they have failed to ask for the ending of birth as well.
+
+The Āḻvār therefore asks: "Whatever form of devotion You regard as a vessel capable of carrying such persons across, ending not only suffering but birth itself, grant that to me. I do not ask merely for painless birth. I do not want distress; and whether a birth causes obvious distress or not, I do not want another birth at all." No embodied condition can in fact be guaranteed wholly free of pain.
+
+This may indicate devotion combined with contemplation of the secret of the Lord's incarnations. The tradition teaches that a devotee who truly knows the divine nature of His birth and deeds can reach mokṣa without another birth. The Gītā says:
+
+*janma karma ca me divyam evaṃ yo vetti tattvataḥ |  
+_tyaktvā dehaṃ punarjanma naiti mām eti so 'rjuna ||*
+
+"One who knows in truth My divine birth and action, on leaving the body is not born again; he comes to Me, O Arjuna."
+
+The word "together with birth" is therefore not redundant. It expressly rejects even an apparently favorable birth produced by good karma. "I do not want merely the removal of pain while another good birth is supplied."
+
+Other interpretations are also transmitted. The difficult phrase concerning the "knowledge-poor" may mean those who have forgotten the *tattva* and *hita* that enable escape yet imagine themselves omniscient; the Āḻvār asks for the special devotion that can carry even such people across and confesses that he too remained in such poverty of knowledge until now. Earlier teachers sometimes introduce the pāsuram by imagining the Lord saying, "Only *paramabhakti* can yield direct experience," whereupon the Āḻvār asks Him to grant that very *paramabhakti*. Another compatible reading is: if a yogically qualified person who has performed prapatti nevertheless asks for no further birth, there must be a form of devotion capable of producing precisely that result.
+
+Still another explanation deserves special respect in the Śrīvaiṣṇava tradition. All the Āḻvārs are understood as *prapannas* who regard the Lord's compassion itself as the true saving means, as expressed in the line *kṛtinaḥ kamalāvāsa kāruṇyaikāntino bhaje* - "O abode of Lakṣmī, I worship those blessed ones who are exclusively dependent upon compassion." On this view, the bhakti requested here need not be *upāya-bhakti*, devotion functioning as an independently cultivated means. It can be *phala-bhakti*, devotion desired simply as the enjoyment and natural condition of the liberated servant. The word *bhakti* in this pāsuram may even denote prapatti itself in an extended sense.
+
+The tradition also cites:
+
+*svatantrāṅga-prapattibhyāṃ prapannāv atra tāv ubhau |  
+phala-sādhanaṃ bhaktibhyāṃ bhaktāv api ca darśitau ||*
+
+and
+
+*sādhya-bhaktis tu sā hantrī prārabdhasyāpi bhūyasī.*
+
+The doctrinal point drawn from such statements is that the "bhakti" which uproots the entire succession of birth, even the already-operative karmic course, is effectively the surrender that entrusts liberation to the Lord. Thus the pāsuram deliberately leaves room for the relation between bhakti, prapatti, and the Lord's own compassion without flattening them into one undifferentiated notion.
+</details>
 </details>
 
 ## १०१ इरन्दुरैप्पदुण्डुवाऴि ऎमनीर्
@@ -14915,6 +19763,51 @@ Sri Kulashekara Azhwar calls this 'अटि चूटुम् अरचु" (P
 
 (for only Thine will prevails and my effort and will do not yield results)
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**एमम् नीर् निऱत्तु** = महाजलमाऩ कडल्बोऩ्ऱ निऱत्तैयुडैय  
+**अम्मा !** = स्वामि!  
+**इरन्दु उरैप्पदु उण्डु** = (तेवरीरै) यासित्तुच् चॊल्लुम् वार्त्तैयॊऩ्ऱुण्डु  
+**वाऴि** = पल्लाण्डु पल्लाण्डु;  
+**मऩ्ऩु सीर्वरम् तरुम् तिरुक्कुऱिप्पिल्** = (सेदनर्क्कुच् ) चिऱन्द वरङ्गळैयरुळ्वदे इयल्वाऩ (तेवरीरुडैय) तिरुवुळ्ळत्तिल्  
+**वैत्तदु आगिल्** = अडियेऩुक्कु एदावदु वरङ्गॊडुक्क निऩैवुण्डागिल् (इन्द वरम् कॊडुक्क वेणुम्।)  
+**परन्द** = कण्ड विडङ्गळिल् अलैन्दु तिरिगिऱ  
+**सिन्दै** = ऎऩदु नॆञ्जाऩदु  
+**ऒऩ्ऱि निऩ्ऱु** = (तेवर् विषयत्तिलेये) स्तिरमायिरुन्दुगॊण्डु  
+**निऩ्ऩ** = तेवरीरुडैय  
+**पादबङ्गयम्** = तिरुवडित्तामरैगळै  
+**निरन्दरम्** = इडैविडामल्  
+**निऩैप्पदु आग** = तियाऩित्तिरुक्कुम्बडियाग  
+**नी निऩैक्क वेण्डुम्** = तेवरीर् तिरुवुळ्ळ मिरङ्ग वेणुम्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+कीऴ्प्पाट्टिल्, पक्तियैत् तन्दरुळ वेणुमॆऩ्ऱु पिरार्त्तित्त आऴ्वारै नोक्कि ऎम्बॆरुमाऩ्, ‘उमक्कु नाऩ् पक्तियैक् कॊडुप्पदावदॆऩ्ऩ? विषयान्दरङ्गळिल् निऩ्ऱुम् मीट्कप्पट्ट इन्दिरियङ्गळैक् कॊण्डु नम्मै निरन्दरमाग निऩैत्ताल् अदुवे परमबक्तियागत् तलैक्कट्टुगिऱदु; कारियम् उम् कैयिले किडक्क ऎऩ्ऩै निर्बन्दिप्पाऩेऩ्?’ ऎऩ्ऩ; पिराऩे! अप्पडि निरन्दर सिन्दऩै पण्णुवदु ऎऩ् मुयऱ्‌सियिऩालेये तलैक्कट्टि विडुमो? तेवरीर् सङ्गल्बियादवळविल् अदुदाऩुम् नडैबॆऱुमो? आगैयाले अडियेऩ् तेवरीरैये निन्दरम् निऩैप्पेऩाम्बडि तिरुवुळ्ळम्बऱ्‌ऱि यरुळवेणुमॆऩ्गिऱार्। मुदलडियिऩ् मुडिविल्, अमा ऎऩ्ऱदु अम्मा! ऎऩ्ऱबडि: तॊगुत्तल्, स्वामिन्!  ऎऩ्गै। ‘इरन्दुरैप्पदुण्डु” ऎऩ्ऱवाऱे ऎम्बॆरुमाऩ् मुगङ्गाट्टविल्लै; ‘इव्वाऴ्वार्क्कु कारियमॊऩ्ऱुमिल्लै; तिरुप्पित्तिरुम्बि ‘अरुळाय्, इरङ्गु’ ऎऩ्ऱु पिरार्त्तित्तुक् कॊण्डिरुप्पार्; इवर्क्कु नाम् मुगङ्गॊडुक्कलागादु’ ऎऩ्ऱु निऩैत्तु पारामुगऩायिरुन्दाऩ्; अङ्ङऩिरुन्ददुगण्डु, वाऴि ऎऩ्ऱु कम्बीरमाऩ मिडऱ्‌ऱोसैयोडे पेसिऩार्; अन्द मङ्गळासासऩ सप्तम् सॆविप्पट्टवाऱे ऎम्बॆरुमाऩ् परवसऩाय् आऴ्वारै नोक्किऩाऩ्; नोक्कुदलुम् अबरिच्चिन्नमाऩ कडल्बोले च्रमहरमाऩ तिव्य विक्रहत्तै सेवित्तु ‘एमनीर् निऱत्तु अम्मा!” ऎऩ्ऱु पॆरुमिडऱु सॆय्दु कूप्पिडुगिऱार् ऎऩ्ऱु विवरित्तुक् कॊळ्ग।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+Live forever, O Lord whose hue is like gold and the deep sea! I have one thing to beg and submit. If in Your gracious intention, which grants boons to those who seek You, You have stored enduring good for me, then You Yourself must resolve that my mind, now wandering everywhere, become one-pointed, remain fixed, and remember Your lotus feet without interruption.
+
+**Commentary:**
+
+Ordinary affection for the Lord may be obtained comparatively easily. But to meditate upon Him without interruption is not easily achieved. The Āḻvār therefore introduces the request solemnly: "I have something to beg and say."
+
+"Live!" or "May You flourish!" indicates that even the fruit of the requested blessing belongs to the Lord. The Āḻvār is asking for continuous remembrance so that he may continue to praise and serve Him; the supposed beneficiary of the gift is therefore, in the devotee's understanding, the Lord Himself.
+
+*Ēma-nīr* may evoke the mixed brilliance of gold (*hema*) and the dark sea, recalling descriptions in which both are used for the Lord's body. *Ēmam* can also suggest vastness or depth, yielding "the One whose color is like the great ocean." Other lexical possibilities include agitation, joy, or surging movement, all of which can enrich the image of the sea-colored body.
+
+The "enduring excellences" placed in His intention are qualities and blessings that accompany one toward mokṣa rather than perishing as worldly gains do.
+
+The essential request is not merely, "I shall remember You continuously." It is: "You must think, 'Let this person remember Me continuously.'" The Āḻvār openly confesses that without the Lord's resolve he possesses no power to establish such meditation by himself. This is why, whether the adopted discipline is bhakti or prapatti, the Lord remains the principal saving means: even the capacity to perform the subordinate means comes from Him.
+</details>
 </details>
 
 ## १०२ विळ् विलाद
@@ -15041,6 +19934,51 @@ fixing the mind on the
 183
 
 www.azhwar.org
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**तॆऴिक्कुम् नीर्** = कॊन्दळिक्किऩ्ऱ कडलिले  
+**पळ्ळि** = सयऩङ्गॊण्डिरुक्किऱ  
+**माय** = सर्वेच्वरऩे!  
+**पऩ्ऱि आय** = महावराहमागक् तिरुववदरित्त  
+**वॆऩ्ऱि वीर** = जयसीलऩाऩ वीरऩे!  
+**तुळ्ळुम् नीर्** = तुळ्ळिऩ कडलिले  
+**कुऩ्ऱिऩाल्** = मलैगळैक् कॊण्डु  
+**उळ्ळु वेऩदु** = (अत्तिरुवडिगळैये तञ्जमाग) अनुसन्दित्तिरुक्किऱ ऎऩ्ऩुडैय  
+**ऊऩम् नोय्** = सरीर सम्बन्दमाऩ नोय्गळै  
+**वरम्बु सॆय्द** = अणैगट्टिऩ  
+**तोऩ्ऱल्** = स्वामिये!  
+**यिलवु इलाद कादलाल्** = नीक्कमिल्लाद अऩ्बिऩाल्  
+**विळङ्गु पाद पोदिल् वैत्तु** = (उऩदु) विळङ्गुगिऩ्ऱ पादारलिङ्गत्तिले (नॆञ्जै) वैत्तु  
+**ऒऴिक्कुम् आ** = ऒऴिक्कुम् वऴिगळिल्  
+**ऒऩ्ऱु** = ऒरुवऴियै  
+**सॊल्लिविडु** = अरुळिच् चॆय्ग
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+‘निऩ्ऩबादबङ्गयम् निरन्दरम् निऩैप्पाग नी निऩैक्क वेण्डुमे” ऎऩ्ऱु पिरार्त्तित्त आऴ्वारै नोक्कि ऎम्बॆरुमाऩ् “आऴ्वीर्! इन्द सरीरम् उळ्ळवरैयिल् अप्पडिप्पट्ट निरन्दर सिन्दऩै कूडमाट्टादु काणुम्; सरीर सम्बन्दम् अऱ्‌ऱॊऴिन्द पिऩ्बुदाऩ् अदु वाय्क्कुम्” ऎऩ्ऱ, ‘पिराऩे! इन्द सरीरम् तॊलैय वेणुमॆऩ्गिऱ रुसियो ऎऩक्कुप् पूर्णमायिरानिऩ्ऱदु; इदऩैत् तॊलैत्तरुळत् तट्टुण्डो; वाय् तिऱन्दॊरु वार्त्तै अरुळिच् चॆय्यवेणुम्” ऎऩ्गिऱार्। विळ्विलाद कादल्= विळ्वावदु पिरयोजनान्दरङ्गळै नच्चि नॆगिऴ्न्दु पोगै; अह्दु इल्लाद कादल्- अनन्यप्रयोजगऩाय्क् कॊण्डु पण्णुम् प्रेमम्। अप्पडिप्पट्ट प्रेमत्ताले तिरुवडित् तामरैगळिले नॆञ्जै वैत्तु अवऱ्‌ऱैये सरणमाग अनवरदम् अनुसन्दित्तुक् कॊण्डिरुक्किऱ अडियेऩुक्कु ऊऩत्तै विळैक्कुम् सरीर सम्बन्दमागिय नोयैप् पोक्कियरुळुम् वगैयिल् ऒरुवगै अरुळिच् चॆय्यवेणुम्। ‘इऩ्ऩ कालत्तिले इदऩैप् पोक्कुगिऱेऩ्’ ऎऩ्ऱु सॊऩ्ऩालुम् पोरुमॆऩ्ऱु तिरुवुळ्ळम्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+O wondrous One reclining in the roaring ocean! O victorious hero who became the Boar! O noble Lord who made a boundary in the tossing sea with mountains! I wish, with love that never departs, to place my mind upon Your radiant lotus feet and contemplate them. Tell me one way by which the diseases belonging to this body may be removed.
+
+**Commentary:**
+
+It is not natural to interpret the pāsuram as asking the Lord to destroy the body itself merely because uninterrupted remembrance is difficult while embodied. The more fitting sense is narrower and more practical: a body tormented by disease cannot function as an instrument of continuous contemplation, so the Āḻvār asks for the illnesses to be removed.
+
+*Ūṉa-nōy* means "the disease of the flesh/body," with the intervening *-a* functioning like a genitive. Some explain *ūṉam* itself as the body and then take the expression as "the body's disease"; others say the body itself can be called a disease because embodiment is inherently defective. But in the present context the direct request is for the removal of the illnesses that obstruct meditation.
+
+The examples chosen in addressing the Lord prove that no obstacle is too great. He reclines calmly in the roaring ocean. As Varāha He raised the earth and won victory over the crisis that had submerged it. As Rāma He crossed the tossing sea by constructing a boundary of mountains - the bridge to Laṅkā. If He can stabilize oceans, lift the world, and make a road through the sea, He can surely remove the bodily disturbance that prevents His devotee from fixing the mind.
+
+Periyāḻvār's teaching in the decad beginning with the image of the "pot of ghee" is relevant: when the Lord enters and takes up His residence, illnesses flee. That same theological confidence operates here. The Āḻvār therefore does not turn away from the body in disgust; he asks that it be made a serviceable instrument until its appointed end.
 </details>
 </details>
 
@@ -15190,6 +20128,51 @@ Implying that the Lord took the avataara of Sri Krishna becomimg easily accessib
 www.azhwar.org
 - along with Thine beautiful form
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**तिरु कलन्दु सेरुम्** = पॆरिय पिराट्टियार् नित्यसम्च्लेषम् पण्णि वाऴप्पॆऱ्‌ऱ  
+**मार्बु** = तिरुमार्बैयुडैयऩे!  
+**तेवर् तेवर् तेवऩे** = प्रह्मादिगळिऱ्‌ काट्टिलुम् मेऱ्‌पट्ट नित्यसूरिगळुक्कुम् तलैवऩे!  
+**इरुक्कु कलन्द वेदम् नीदि आगि निऩ्ऱ** = (पलवगैप्पट्ट) रुक्कुक्कऩ् सेर्न्दिरुक्किऱ वेदङ्गळाल् पिरदि पादिक्कप्पडुगैयै स्वबावमागवुडैयऩाऩ  
+**निऩ् मला** = परिसुत्तऩे  
+**करु कलन्द** = पॊऩ्ऩोडु सेर्न्द  
+**काळमेगम् मेऩि** = काळमेगम्बोऩ्ऱ तिरुमेऩियैयुडैय  
+**आय** = कण्णबिराऩे!  
+**निऩ् पॆयर्** = उऩ् तिरुनामङक्ळै  
+**ऒऴिवु इलादु** = निरन्दरमाग  
+**उरु कलन्दु उरैक्कुम् आऱु** = तिव्यमङ्गळविक्रहत्तोडु सेर्न्दु अनुसन्दिक्कुम् वगैयै  
+**उरैसॆय्** = अरुळिच् चॆय्यवेणुम्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+आऴ्वार् तम्मुडैय सरीरबन्दत्तै अऱुत्तु तन्दरुळ वेणुमॆऩ्ऱु ऎम्बॆरुमाऩैप् पिरार्त्तित्तालुम् अवऩ् इप्पोदे अदु सॆय्यमाट्टाऩे; इन्द सरीरत्तोडे इवरैच् चिऱिदु कालम् वैत्तु अनुबविक्क विरुप्पमुडैयवऩादलाल् ‘वेर्सूडुवार् मण्बऱ्‌ऱै उगुक्कुमाबोले’ इन्द प्राक्रुद सरीरत्तैये मिगवुम् विरुम्बियिरुप्पवऩिऱे; अदऩाल्, ‘आऴ्वीर्! नीर् पिरार्त्तिक्किऱबडि सरीरबन्दत्तै इप्पोदे अऱुत्तुत् तर मुडियादु; अदऱ्‌कु ऒरु कालविसेषम् उण्डु; पॊऱुत्तिरुम्’ ऎऩ्ऩ; अप्पडियागिल् तेवरीरुडैय मेऩ्मैक्कुम् नीर्मैक्कुम् वडिवऴगुक्कुम् वासगमाऩ तिरुनामङ्गळैयावदु अडियेऩ् इडैविडादु अनुसन्दित्तुक् कॊण्डिरुक्कुम्बडि अरुळ्बुरिय वेणुमॆऩ्ऱु पिरार्त्तिक्किऱार्। इरुक्कु+कलन्द = इरुक्कलन्द; “सङ्गु - कदै, सङ्गदै” पोल। मूऩ्ऱामडियिल्, आय! ऎऩ्बदु ‘आयऩ्’ ऎऩ्बदऩ् विळि। हिरण्यवर्णैयाऩ पिराट्टि सेर्न्द करिय तिरुमेऩिक्कुक् करुक्कलन्द काळमेगत्तै ऒप्पुच् चॊल्लिऱ्‌ऱु ऒक्कुम्। करु- पॊऩ्; मिऩ्ऩलैच् चॊल्लिऱ्‌ऱागक् कॊळ्ग। करु ऎऩ्ऱु कर्प्पत्तैच् चॊल्लिऱ्‌ऱागवुमाय्; नीर् निऱैन्द काळमेगमॆऩ्ऱबडि। उरुक्कलन्दु = तिरुनाम सङ्गीर्त्तगम् पण्णुम्बोदु तिव्यमङ्गळ विक्रहानुबवम् नडैबॆऱवेण्डुमॆऩ्ऱ आसै विळङ्गुम्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+O You whose chest is inseparably joined by Śrī! O God even of the gods of gods! O stainless One who stands as the true conclusion established by Vedic reasoning joined with the Ṛks! O You whose body is like a dark rain-cloud filled with majesty! Teach me how to utter Your names without interruption, joining each name with the contemplation of Your form.
+
+**Commentary:**
+
+The Tamil *iruk* is a phonetic adaptation of Sanskrit *ṛk*. The Upaniṣads characteristically cite Ṛgvedic verses as evidence for the truths they teach; the phrase therefore emphasizes not merely "the Veda" in the abstract but the Vedic method of establishing doctrine through revealed testimony.
+
+"Standing as the rule or conclusion of the Veda" means that proper inquiry through Vedic reasoning establishes the Lord's supremacy. The commentary recalls the sense of a verse: "For those who inquire into reality from every side, the one supreme reality is the great yogin Hari, Nārāyaṇa." When the Veda is investigated in that manner, He shines as "the God of the gods of gods." Since *Devadeva* can be used as a title of Rudra, saying that the Lord is the God of *Devadeva* also pointedly expresses His supremacy over Rudra.
+
+"The chest joined by Śrī" indicates that the Goddess is not an occasional associate but inseparably united with Him in every mode in which He is encountered. The form in which the devotee meditates is therefore never the Lord isolated from Śrī.
+
+*Karuk kalanta* may mean filled with greatness or density, giving the image of a massive dark rain-cloud. Since *karu* can also carry the sense of gold in some usage, earlier interpreters also imagine a black cloud lit by golden lightning - a fitting image for the Lord's dark body adorned by the golden Goddess.
+
+"Joining the name with form." When a name such as "Nārāyaṇa" or "Kṛṣṇa" is pronounced, one should not leave it as a bare sound. The form denoted by the name is to be contemplated at the same time, as when one remembers "a body like a great green mountain." One may broaden the explanation: while uttering the name, contemplate His qualities and divine sports as well and combine the name with words that evoke those attributes, so that the recitation blossoms into meaningful praise.
+
+In yogic terminology *uru kalantu* can also indicate *ālambana-saṃśīlana*: repeated familiarization with the supporting object of meditation. Thus nāma-saṅkīrtana, form-contemplation, and yogic recollection are integrated rather than treated as unrelated exercises.
+</details>
 </details>
 
 ## १०४ कडुङ्गवन्दन् वक्करन्
@@ -15303,6 +20286,48 @@ should destroy and eliminate all obstacles in the form of my paapa karmas (unrig
 किटन्तु इरुन्तु निऩ्ऱु इयङ्कु पोतुम्- whatever may be my state, whether lying down, seated, standing or moving about नल्कवेण्टुमे - Please bless me with.
 
 - ceaseless (without interruption)
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**कडु** = क्रूरऩाऩ  
+**कवन्दऩ्** = कबन्ददॆऩ्ऩ  
+**वक्करऩ्** = तन्दवक्त्रऩॆऩ्ऩ  
+**करऩ्** = करऩॆऩ्ऩ  
+**मुरऩ् सिऱै अवै** = मुरऩॆऩ्ऩ (इवर्गळुडैय तलैगळै  
+**इडन्दु कूऱु सॆय्द** = सिन्नबिन्नमाक्किऩवऩुम्  
+**पल्बडै तडगै** = पलवगैप्पट्ट आयुदङ्गळैप् पॆरिय तिरुक्कैगळिले उडैयऩुमाऩ  
+**मायऩे** = पॆरुमाऩे!  
+**किडन्दु इरुन्दु निऩ्ऱु इयङ्गुबोदुम्** = पडुक्कै इरुक्कै निऱ्‌कै तिरिगै मुदलिय सर्वावस्तैगळिलुम्  
+**निऩ्ऩ** = तेवरीरुडैय  
+**पॊऩ्गऴल्** = अऴगिय तिरुवडिगळैये  
+**तॊडर्न्दु वीळ्वु इलाददु ओर् तॊडर्च्चि** = इडैविडादु अदुवर्त्तित् तिरुक्कैयागिऱ ऒरु तॊडर्बै  
+**नलक् वेण्डुम्** = तन्दरुळवेणुम्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+सर्वावस्तैगळिलुम् ऎम्बॆरुमाऩुडैय तिरुवडिगळिलेये निरन्दर सिन्दऩै नडैबॆऱवेणुमॆऩ्ऱु पिरार्त्तिक्किऱार्। (किडन्दिरुन्दु इत्यादि।) *आसी ना॥॥॥ केसवम्* ऎऩ्ऱ च्लोगम् इङ्गु अनुसन्दिक्कत्तक्कदु। पडुत्तुक्कॊण्डिरुक्कुम् पोदुम् उट्कार्न्दिरुक्कुम् पोदुम् निऱ्‌कुम् पोदुम् तिरियुम् पोदुम् आग ऎल्ला ववस्तैगळिलुम् तेवरीरुडैय पादारविन्द सिन्दऩैये मेऩ्मेलुम् कडन्दु वरुमाऱु अरुळ् पुरियवेणु मॆऩ्ऱु पिरार्त्तित्तारायिऱ्‌ऱु।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+O wondrous Lord of broad hands bearing many weapons, who tore apart fierce Kabandha and the heads of Vakra, Khara, and Mura! While I lie down, sit, stand, and move about, grant me an incomparable continuity of thought that follows Your golden feet and never breaks away.
+
+**Commentary:**
+
+Kabandha and Khara belong to the Rāma incarnation. Dantavaktra - also called Dantavakra or simply Vakra - was the brother or close associate of Śiśupāla, and Mura was the demon connected with Narakāsura; their destruction belongs to the Kṛṣṇa incarnation. The verse gathers enemies from different incarnations in order to invoke the Lord's power to remove all obstacles to remembrance.
+
+Kabandha's story requires grammatical care. Cursed by the sage Sthūlaśiras, he possessed a grotesque form and an exceedingly long life. When at one time he opposed Indra, the thunderbolt drove his head into his torso; an eye remained in his chest, and his arms extended for a yojana so that he could seize lions, elephants, and other animals and devour them effortlessly. Rāma and Lakṣmaṇa were caught between those arms and each cut off one arm. They did not at that moment split his head. Therefore *Kabandha* should not automatically be joined syntactically with "the heads" in the first line. If one insists upon that connection, one may recall that after his arms were cut he was thrown into a pit and burned, so his head too ultimately perished.
+
+*Vakkaraṉ* is most naturally a Tamil form of *Vakra*, referring to Dantavaktra/Dantavakra. A reading *vakkiraṉ* is also conceivable.
+
+Some manuscripts or reciters use a form corresponding to *vīḷvu*, but the meaning required is "departure, falling away," equivalent to *vīḻvu* or *viḷvu*. The first *toṭarntu* describes the constant following of the meditative support - *ālambana-saṃśīlana*. The phrase "an unbroken continuity" then specifies the true continuity of *dhyāna* within yoga. The Āḻvār asks the Lord to make the preparatory recollection and the formal meditation flow into one another without rupture.
 </details>
 </details>
 
@@ -15432,6 +20457,48 @@ which conquers everyone
 कॊङ्कै तङ्कु - resident in the bosom of
 
 67600760010 6216007 600CLD- The reason for my mental desire to experience Thine beauty
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**मण्णै उण्डु** = पूमियैप् पिरळयगालत्तिले तिरुवयिऱ्‌ऱिल् वैत्तु नोक्कियुम्  
+**पिऩ् उमिऴ्न्दु** = पिरळयम् कऴिन्द पिऱगु वॆळिप्पडुत्तियुम्  
+**इरन्दुगॊण्डु** = (महाबलियिडत्तिल्) पिक्षैयेऱ्‌ऱुप् पॆऱ्‌ऱु  
+**अळन्दु** = अळन्दुगॊण्डुम्।  
+**मण् कण्णुळ् अल्लदु इल्लै ऎऩ्ऱु** = ‘इव्वुलगमाऩदु नमदु कडाक्षत्तालऩ्ऱि सत्तै पॆऱ्‌ऱिरुक्कमाट्टादु’ ऎऩ्ऱु तिरुवुळ्ळम्बऱ्‌ऱि  
+**वॆऩ्ऱु** = (अव्वुलग मुऴुवदैयुम्) स्वादीगप्पडुत्तिक् कॊण्डुम् पोन्द  
+**कालम् आयिऩुम्** = सर्वगाल निर्वाहगऩे!  
+**पण्णै वॆऩ्ऱ इऩ्सॊल् मङ्गै** = पण्गळैत् तिरस्करित्त इऩिमैयाऩ पेच्चैयुडैय पिराट्टियिऩुडैय  
+**कॊङ्गै** = तिरुमुलैत्तडत्तिले  
+**तङ्गु** = पिरियादु वाऴ्गिऱ  
+**पङ्गयक्कण्ण** = पुण्डरीगाक्षऩे!  
+**निऩ्ऩ वण्णम् अल्लदु** = उऩ् वडिवऴगुदविर  
+**ऎण्णुम् वण्णम् इल्लै** = तियाऩिक्कक्कूडिय वडिवु मऱ्‌ऱॊऩ्ऱुमिल्लै।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+अडियेऩ् पिरार्त्तित्तबडि नी अरुळ्वाय्, अरुळादॊऴिवाय्; ऎऩ्ऩुडैय अत्यवसायम् ऎप्पडिप्पट्टदु तॆरियुमो? उऩ्ऩुडैय तिव्य मङ्गळ विक्रहगत्तिऩ् अनुबवमल्लदु वेऱॆऩ्ऱुमिल्लै। नॆञ्जिल् नडवादॆऩ्ऱु तमदु उऱुदियै वॆळियिडुगिऱार्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+You swallowed the earth, brought it forth again, later begged it from Bali, received it, and measured it, establishing that the earth is nowhere outside Your domain and glance. You are the ruler of every such age and circumstance. O lotus-eyed Lord whose gaze rests upon the bosom of the Lady whose sweet speech surpasses music itself! The form my mind contemplates is none other than Your form.
+
+**Commentary:**
+
+He is the administrator of every age in which the earth is swallowed at dissolution, emitted again at creation, begged from Bali, received, measured, and brought completely under His manifest sovereignty. "The earth is not outside the eye" admits two related explanations. It can mean, "The whole earth lies within our domain or under our glance," the triumphant declaration of the sovereign Lord. *Kaṇ* may therefore mean glance or sphere of control. It can also be understood more spatially as "place." On either reading, the point is the same: all these actions occur because He is the ruler of the world and of the time in which they occur.
+
+Why does He swallow, emit, beg, receive, and measure? To display in each cosmic and historical circumstance that the earth never ceases to be dependent upon Him. Even when He begs as Vāmana, the apparent littleness does not cancel ownership; the begging itself becomes a līlā through which His ownership is revealed.
+
+The second half turns from cosmic action to the paired divine forms. The Goddess possesses speech sweeter than musical modes. The Lord's red lotus eyes rest lovingly upon Her breasts. This is the form the Āḻvār says he contemplates; not an abstract Brahman devoid of form, nor a Lord separated from Śrī, but the beautiful divine Couple.
+
+One may take these pāsurams not merely as descriptions of meditation functioning as an *upāya* but as direct enjoyment that is already a self-sufficient goal. *Vaṇṇam* then signifies the beauty of the divine body whether no enemy is present, whether the Lord remains tranquil even in the presence of an enemy, or whether He enters into active līlā. All such states of His form are objects of loving contemplation.
 </details>
 </details>
 
@@ -15572,6 +20639,46 @@ Similar statement of Sri Thondaradippodi Azhwar in his Thirumaalai (verse 36)
 
 -
 Although the Lord simply lifted the hill as if in sport effortlessly, Azhwar uses the term "bore". This is because Azhwar thinks of the softness of the arms of the young Krishna.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**अऩ्ऱु** = मुऩ्ऩॊरु कालत्तु  
+**कऱुत्तु ऎदिर्न्द कालनेमि** = कोबित्तु ऎदिरियिट्ट कालनेमियाऩवऩ्  
+**कालऩोडु कूड** = यमलोगम् पोय्च्चेरुम्बडियाग  
+**अऱुन्द** = अवऩ् तलैयै अऱुत्त  
+**आऴिसङ्गु तण्डु विल्लुम् वाळुम् एन्दिऩाय्** = पञ्जायुदाऴ्वार्गळै  
+**एन्दिऩाय्** = तिरुक्कैयिले अणिन्दु कॊण्डिरुक्कुम् पॆरुमाऩे!  
+**तॊऱु कलन्द ऊऩम् अह्दु** = पसुक्कळुक्कु नेर्न्द अप्पडिप्पट्ट आबत्तै  
+**अऩ्ऱु ऒऴिक्क** = अप्पोदे पोक्कुवदऱ्‌काग  
+**मुऩ्** = ऎल्लारुडैयवुम् कण्मुऩ्ऩे  
+**कुऩ्ऱम् पॊरुत्त नी** = कोवर्ददऩमलैयै (कुडैयागत्) तूक्किऩॆयेडुत्त तेवरीरुडैय  
+**पुगऴ्क्कु अलाल्** = तिरुक्कुणङ्गळुक्कुत् तविर (मऱ्‌ऱॆव्विषयत्तिलुम्)  
+**नॆञ्जम्** = ऎऩदु नॆञ्जुक्कु  
+**ओर् केसम् इल्लै** = सिऱिदुम् प्रदियिल्लै।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+तेवरीरुडैय तिव्यसेष्टिदङ्गळैप् पुगऴ्न्दु पेसुवदिलेये अडियेऩुक्कु अबिनिवेसम् पॆरुगुगिऩ्ऱ तॆऩ्गिऱार्। कालनेमियै मुडित्तरुळिऩबडियैयुम् कोवर्त्तऩ मलैयैक् कुडैयाग वॆडुत्तुक् कोनिरैयैत् कात्तबडियैयुम् कूऱिप् पुगऴ्न्दाराय्त्तु।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+You bear the discus that once cut down the enraged Kālanemi and sent him to join Death, together with the conch, mace, bow, and sword. And when harm came upon the cows, You stood before all and bore the mountain to remove it. O my mind, you possess no love whatsoever for any fame other than His.
+
+**Commentary:**
+
+The first line may allude to the ancient battle associated with Tārakāsura or another divine conflict in which Kālanemi angrily opposed the Lord and was cut down by the discus, thus being sent to Yama. The same Lord continually bears the five weapons - Sudarśana, Pāñcajanya, the mace, Śārṅga, and the sword.
+
+*Toṟu* means cow or cattle. When Indra became angry because the cowherds did not worship him, perhaps one might understand - though not approve - his wish to punish the cowherds themselves. But why inflict suffering upon the innocent cows? The Āḻvār is moved by the Lord's compassion in standing before them all and holding Govardhana to remove that harm.
+
+The phrase concerning the mind may be taken verbally: "the mind examines no other love," with *ōr* from *ōrtal*, to investigate. If *neñcam* is understood as "for the mind," then *ōr* may simply mean "one" - "for my mind there is not a single attachment apart from Your glory." Either way, the mind's exclusive affection is the point.
 </details>
 </details>
 
@@ -15807,6 +20914,52 @@ the glories of the Lord (Who measured all the three worlds as Trivikrama)
 
 "The Lord Who showered His grace by spanning the worlds by His feet (as Trivikrama) and Who at that time was worshipped by the hosts of devas in the heavens above, in this world by all humans and in the skies by those who move about there, may that Lord Hari be always for me and allow auspiciousness to grow." The sages like Saunaka and others praise the Lord thus.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**ऎम् ईसऩे** = ऎम्बॆरुमाऩे!  
+**काय् सिऩन्द कासिमऩ्ऩऩ्** = महा कोबियाऩ कासिराजावुम्  
+**वक्करऩ्** = (रुक्मिऩि विवाह कालत्तिल् वन्दु पोर् सॆय्द) तन्दवक्त्रऩुम्  
+**पवुण्डिरऩ्** = पौण्ड्रग वासुदेवऩुम्  
+**मा सिऩन्द मालि** = अदिगोबिष्टऩाऩ मालियुम्  
+**मा कमालि** = महाऩाऩ सुलिमालियुम्  
+**केसि** = (कुदिरै वडिवङ्गॊण्डु कॊल्ल वन्द) केसियुम्  
+**तेऩुगऩ्** = तेनुगासुरऩुम्  
+**नासम् उऱ्‌ऱु वीऴ** = तुक्कत्तैयनुबवित्तु माण्डु पोम्बडियाग  
+**नाळ् कवर्न्द** = (अवर्गळुडैय) वाऴ्नाळै मुडित्त  
+**निऩ्** = तेवरीरुडैय  
+**कऴऱ्‌कु अलाल्** = तिरुवडिगळुक्कुत् तविर  
+**ऎत्तिऱन्दुम्** = वेऱु ऎव्विषयत्तिलुम्  
+**नेस पासम्** = आसाबासत्तै  
+**वैत्तिडेऩ्** = वैक्कमाट्टेऩ्
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+विळक्कवुरै
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+O our Lord! The furious king of Kāśī, Vakra, Pauṇḍraka, the greatly enraged Māli and mighty Sumāli, Keśin, and Dhenuka - You took away their days so that they fell into destruction and disappeared. Apart from Your feet, I will in no manner place the bond of my love anywhere else.
+
+**Commentary:**
+
+*Kāy ciṉam* means blazing or severe anger; both *kāytal* and *ciṉam* convey anger, so the compound intensifies the sense.
+
+Except for Māli and Sumāli, the figures listed here are naturally connected with Kṛṣṇa's incarnation. Mālyavān, Sumāli, and Māli were rākṣasa brothers who occupied Laṅkā before Rāvaṇa. When they afflicted the gods and rose against Viṣṇu, He routed them; Māli was killed, while Sumāli and Mālyavān are said in one account to have hidden in Pātāla and escaped with their lives.
+
+Accordingly *nāśa* should not automatically be restricted to physical death. Its basic Sanskrit sense can be disappearance or loss from sight. Expressions such as "Sītā is lost" or "recovery of lost property" show that *naṣṭa* need not always mean destroyed into nonexistence. Thus the phrase "You took their day/life" too must be interpreted as suits each narrative rather than rigidly forcing literal death upon every name.
+
+A reading *Mālimān Sumāli* also occurs. If accepted, *Mālimān* might be a transformed form of Mālyavān, or the words could mean "Māli and the great (*mān/mahān*) Sumāli." The Uttara Rāmāyaṇa is cited for an account in which Sumāli was killed by the Vasu Sāvitra. The commentator therefore preserves the variants rather than suppressing them.
+
+Whatever the narrative details, the Āḻvār's conclusion is unaffected: the feet that overcame every hostile force have become the only place in which he will fasten the bond of love.
+</details>
 </details>
 
 ## १०८ केडिल् शीर्
@@ -15906,6 +21059,47 @@ except to be with you:
 (Supreme
 
 Azhwar grants freedom from fear to his mind and indirectly to all of us.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**केडु इल् सीर् वरत्तऩ् आम् अयऩ्** = अऴिविल्लाद सम्बत्तै युडैयवऩाम्बडि वरम्बॆऱ्‌ऱवाऩ पिरमऩॆऩ्ऩ  
+**कॆडुम् वरत्तु अरऩ्** = ऎल्लावऱ्‌ऱुक्कुम् मुडिवै उण्डु पणिणुवऩाग वरम् पॆऱ्‌ऱ सिवऩॆऩ्ऩ (इवर्गळुडैय)  
+**नाडिऩोडु कूड** = नाडुगळोडु कूड  
+**कूडुम् आसै अल्लदु** = ऎम्बॆरुमाऩोडु सेरवेणुम् सेरवेणुम् ऎऩ्ऱु मनोरदत्तिरुक्कै तविर  
+**नाट्टम् आयिरत्तऩ् नाडु** = आयिरङ्गण्णुडैय इन्दिरऩुडैय नाट्टैयुम्  
+**कण्णीरुम्** = अडैयप्पॆऱुवदायिरुन्दालुम्  
+**वीडु आऩअदु पोगम् ऎय्दि वीऱ्‌ऱिरुन्द पोदिलुम्** = मोक्षमागिय अव्वनुबवत्तैये पॆऱ्‌ऱु (आनन्दमयमाय्) वीऱ्‌ऱिरुक्क पॆऱुवदाऩालुम्  
+**ऒऩ्ऱु कुऱिप्पिल् कॊळ्वऩो** = मऱ्‌ऱॊऩ्ऱै नॆञ्जिऩुळ् निऩैप्पेऩो।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+ऎम्बॆरुमाऩैक् किट्टि अऩुबविप्पदिलुङ्गाट्टिल् अव्वनुबवत्तैप् पऱ्‌ऱिऩ मनोरदमे नित्यमाय्च् चॆल्लुमागिल् अदुवे सिऱक्कुमॆऩ्बदु आऴ्न्द पक्तियुडैयवर्गळुडैय सित्तान्दम्; अदऩै यरुळिच् चॆय्गिऱार् इप्पाट्टिल्। नाट्टम् ऎऩ्ऱु कण्णुक्कुप् पॆयर्; नाट्टमायिरददऩ् ऎऩ्ऱु सहस्राक्षऩुडैय इन्दिरऩुक्कु नामदेयमागिऱदु। इदऩैयुणरादु, “काडिऩोडु नाट्टमाय् इरत्तऩोडु कण्णिलुम्” ऎऩ्ऱु ओदुमवर्गळुडैय ञाऩप्पॆरुक्कै ऎऩ् सॊल्वोम्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+Even if I reached the realms of Brahmā and Rudra, who possess boons - some excellences imperishable and some lordly grants destined to perish - and the heaven of the thousand-eyed Indra; even if I attained the enjoyment that is mokṣa itself and sat there in sovereign glory, would my intention contain anything other than the desire to be ever joined with You?
+
+**Commentary:**
+
+The stations of Brahmā, Rudra, and Indra are regarded as exceedingly great. Their occupants are in a double condition. On one side, their experience of the Lord can be immense. On the other, because of the offices they hold within saṃsāra, they can also become deeply entangled in delusion. Among the boons they receive from the Lord, Bhagavad-anubhava is an imperishable excellence; it grows higher and higher and can culminate in mokṣa. But the powers of creation, destruction, and cosmic administration are perishable grants tied to office.
+
+Therefore, even if the Āḻvār were to reach those worlds, become like their rulers, or obtain a form of *sāyujya* with them, the attendant dangers and limitations would prevent desire for the Lord from disappearing. Then he makes the comparison even stronger: suppose he attained the very sovereignty of mokṣa, where no perishable boon remains. Even there, the Lord's *svarūpa*, form, qualities, and infinite manifestations appear ever new as they are enjoyed. The more they are experienced, the more desire grows rather than becoming exhausted. This is why the tradition speaks of *parabhakti*, *parajñāna*, and *paramabhakti* even in relation to the ever-fresh experience of Paramapada.
+
+The Āḻvār therefore says: "I will never stop this so-called babbling of desire. You are not a goal whose enjoyment ends by satisfying desire once and for all." Nammāḻvār expresses the same inexhaustibility: "At every moment, through day, month, year, aeon after aeon, You are nectar that is fresh at that very moment and can never be exhausted." The Lord is *ārā-amudu*, nectar from which one can never become satiated.
+
+The grammatical distribution of "imperishable excellence" and "perishable boon" admits alternatives. Both qualifications may be applied to the offices beginning with Brahmā. Some assign the first especially to Brahmā and the second to Rudra: Brahmā's boon is exalted, while Rudra's power is associated with destruction and therefore is a "destroying boon." Others say Brahmā has imperishable excellence together with the power of granting boons, while Rudra has power of destruction together with boon-bestowal. If *keṭum* is taken transitively, it must mean "causing destruction" rather than "itself perishing." Certain constructions may also favor the variant *varattaṉām* over *varattaṉāy*. The singular can be explained by allowing the phrase to connect separately with the thousand-eyed Indra. The commentary deliberately records these possibilities.
+
+Some interpreters say the verse teaches that desire for divine experience is itself sweeter than the experienced object. That raises the question: why not cultivate desire alone without ever attaining the object? The better emphasis is that the Āḻvār, who has already rejected aiśvarya and prayed to have boundless births ended, is not now returning to worldly sovereignty or disparaging mokṣa. He uses the greatest conceivable temporal sovereignty as an analogy to show that even in mokṣa the longing inherent in divine experience continues at every moment because its object is inexhaustibly new.
+
+*Nāṭṭam* means eye; "the thousand-eyed one" is Indra. Since both "their worlds" and Indra's "world" are named, the verse can be heard as gathering all three exalted destinations before surpassing them with the desire for the Lord. With this pāsuram the Āḻvār is understood to have asked the Lord for what he required for mokṣa and to have received it.
 </details>
 </details>
 
@@ -16023,6 +21217,48 @@ xiii
 www.azhwar.org Naanmukan Thiruvandhadhi and Thirucchanda viruttam with great delight. The beautiful outcome of that trip was that I learnt of the Azhwar's Nandavanam in Thirukkudanthai for the first time that day. Since then I became quite attracted to this holy shrine, visiting the same whenever possible.
 
 While one can write about many beautiful aspects of this work of the Azhwar, one theme seems to stand out from others. The Azhwar clearly indicates that the transcendental Lord is ever so easily accessible in His ancient Archa form enshrined in Srirangam. This seems to play out through Azhwar's own experience reflected in the verses. Azhwar requests the Lord to show him the place where he can seek Him with understanding.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**सुरुङ्गुवारै इऩ्ऱिये** = सुरुङ्गच्चॆय्वदऱ्‌कु हेदुवाऩ करुममम् मुदलियवै ऒऩ्ऱुमिल्लामले  
+**सुरुङ्गिऩाय्** = (श्रीवामऩागच्) चुरुङ्गिऩ पॆरुमाऩे!  
+**सुरुङ्गियुम् पॆरुक्कु वारै इऩ्ऱिये** = अप्पडिक् कुऱुगिऩबिऩ्ऩुम् पॆरुगच् चॆय्वदऱ्‌कु हेदुवाऩ करुमम् मुदलियवै ऒऩ्ऱुमिल्लामल्  
+**पॆरुक्कम् ऎय्दु** = (त्रिविक्रमऩागत्) तिरुवळर्त्ति  
+**पॆऱ्‌ऱियोय्** = पॆऱ्‌ऱ पॆरुमाऩे  
+**सॆरुक्कुवार्गळ्** = अहङ्गारिगळाय्त् तिरिन्द महाबलि पोल्वारुडैय  
+**ती कुणङ्गळ्** = अहङ्गार ममगारङ्गळागिऱ तीयगुणङ्गळै  
+**तीर्त्त तेवदेवऩ्!** = तॊलैत्तरुळिऩ तेवादिदेवऩे!  
+**ऎऩ्ऱु** = इव्वाऱु पल सम्बोदगङ्गळैयिट्टु  
+**इरुक्कुवाय् मुऩि कणङ्गळ् एन्द** = वेदमोदुम् वायैयुडैयराऩ महरिषिगळिऩ् तिरळ् तुदिक्क (अदैक्कण्डु)  
+**याऩुम् एत्तिऩेऩ्** = अडियेऩुम् तुदित्तऩित्तऩै।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+ऎम्बॆरुमाऩे! उऩ्ऩुडैय वडिवऴगु, तिरुक्कल्याण कुणङ्गळ्, तिव्य सेष्टिदङ्गळ् मुदलियवऱ्‌ऱैप् पऱ्‌ऱि नाऩ् पेसुवदॆल्लाम् नाऩागवे कण्डऱिन्दु पेसुवदल्ल, सिऱ्‌ऱऱिविऩऩागिय ऎऩक्कु ऒऩ्ऱुम् तॆरियादु। वैदीग पुरुषर्गळ् स्तोत्रम् पण्ण कगण्डु काणुम्, अनुवादरूबमाग एदो पेसिऩेऩत्तऩै ऎऩ्ऱु नैच्याऩुसन्दानम् पणिक्कॊळ्ळुगिऱार्। “ऎप्पडि ऊरामिलैक्कक् कुरुट्टामिलैक्कु मॆऩ्ऩुम् अप्पडियाऩुञ् जॊऩ्ऩेऩ्, अडियेऩ् माऱ्‌ऱियादॆऩ्बऩे” (तिरुविरुत्तम्) “इरैत्तु नल्ल मेऩ्मक्कळेत्त याऩुमेत्तिऩेऩ्” (तिरुवाय्मॊऴि।) ऎऩ्ऱ नम्माऴ्वाररुळिच् चॆयल्गळुङ् गाण्ग।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+Without anyone or anything causing You to contract, You contracted Yourself; and even after becoming tiny, without anyone causing You to grow, You expanded beyond measure. O Lord of such nature, who removed the evil qualities of the arrogant and became the God of gods! Hosts of sages, with the Ṛks upon their lips, praise You in this way - and I too have praised You.
+
+**Commentary:**
+
+The bodies of ordinary souls become small or great as effects of their karma. They cannot, in a fraction of a moment, become unimaginably minute and then instantly expand beyond the cosmos. The Lord, however, became the tiny Vāmana by mere resolve, and as soon as Bali gave the requested gift He grew beyond the cosmic sphere as Trivikrama. No external cause contracted or expanded Him.
+
+By this and similar līlās He humbled the pride of persons such as Śukra, removed the harmful qualities of Bali and others, and supplied them with good qualities. He fulfilled the wishes of the gods and even granted *daivī-sampad*, divine disposition, to asuras; in that sense He turns all into "devas" and is therefore *Devadeva*, the God of gods.
+
+Groups of sages praise this very event. The Ṛks, which are the revealed utterances associated with the seers, explicitly celebrate the strides of Trivikrama. The Āḻvār says: "The Lord whom those hosts of sages praise, I too have praised in these 108 pāsurams."
+
+One might ask: "Where are those great sages, and where am I?" Yet the Lord is equal in His receptivity toward all who love Him, and the Āḻvār's love for Him is not less than theirs - indeed, from the standpoint of exclusive love it may be greater. Another interpretation is that unlike sages who may praise for a desired result, the Āḻvār praises as a self-sufficient act of service without a separate fruit. There is also a deliberate suggestion of the dignity of this Tamil Veda: the same Vedic meaning voiced in the Ṛks has been manifested in Tamil through this prabandha.
+
+*Eytu* means to obtain or attain: He "attained expansion" without an external agent causing it.
 </details>
 </details>
 
@@ -16156,6 +21392,51 @@ Thou Who art supreme, all purifying and enjoyed by the eternal stars
 www.azhwar.org
 them
 Also Thou Who art merciful by nature, must forgive
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**करुम्बु उलावु** = वण्डुगळ् उलावप्पॆऱ्‌ऱ  
+**तण् तुऴाय्** = कुळिर्न्द तिरुत्तुऴाय् मालैयैयुडैय  
+**माय!** = आच्चर्य सन्दियुक्तऩाऩ पॆरुमाऩे!  
+**नायिऩेऩ्** = नीसऩाऩ अडियेऩ्  
+**तूयऩायुम्** = परिसुत्तऩागवो  
+**अऩ्ऱियुम्** = परिसुत्तऩल्लादवऩागवो  
+**निऩ्ऩै** = तेवरीरै  
+**वणङ्गि** = सेवित्तु  
+**वेलै नीर् पायलोडु** = तिरुप्पाऱ्‌कडलागिऱ पडुक्कै योडुङ्गूड  
+**पक्तर् सित्तर्** = पक्तर्गळुडैय ह्रुदयत्तिले  
+**मेय** = कुडियिरुक्किऩ्ऱ  
+**वेलैवण्णऩे!** = कडल्वण्णऩे!  
+**वाऴ्त्तुम् इदु ऎलाम्** = तुदिप्पदागिऱ इदऩैयॆल्लाम्  
+**नीयुम्** = (सर्वसहिष्णुवाऩ) तेवरीरुम्  
+**निऩ् कुऱिप्पिऩिल् पॊऱुत्तु** = तिरुवुळ्ळत्तिले क्षमित्तिरुळ्  
+**नल्गु** = अनुक्रहम् सॆय्य वेणुम्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+तूयऩायुम् अऩ्ऱियुम् = ऎऩ्ऩै ऒरुविदत्तिले पार्त्ताल् परिसुत्तदॆऩ्ऩलाम्; मऱ्‌ऱॊरुविदत्तिले पार्त्ताल् अबरिसुत्तऩॆऩ्ऱुम् सॊल्ललाम्;- तेवरीरैप् परम परिसुत्तराग अनुसन्दिप्पदे ऎऩक्कु सुत्तियादलाल् अन्द विदत्ताले अडियेऩ् सुत्तऩागवुमाम्; अहङ्गार ममगारङ्गळाल् निऱैन्दिरुक्ऱेऩादलाल् अन्द विदत्ताले अबरिसुत्तऩागवुमाम्; सुत्तऩायो असुत्तऩायो तेवरीरै वणङ्गित् तुदित्तुविट्टेऩ्; इऩि क्षमिप्पदे नलम्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+O wondrous One wearing cool tulasī where bees roam! O ocean-colored Lord who, together with Your ocean couch, has made the hearts of devotees Your dwelling! All this bowing and praise that I, a dog-like one, have offered to You - sometimes in purity and sometimes otherwise - You must, in Your gracious intention, bear with and accept, and then grant Your blessing.
+
+**Commentary:**
+
+The ocean-colored Lord departed from Paramapada, took residence in the Milk Ocean, and from there came, as it were carrying even His couch with Him, to establish Himself within the hearts of devotees. The Āḻvār was overwhelmed by this *saulabhya* and by the sweetness of the Lord adorned with cool tulasī. He found no leisure to calculate at every moment, "Is it formally proper for me to praise now or not? Have I fulfilled every preliminary condition?"
+
+During the composition and recitation of praise, the many required kinds of purity may have been present at some times and absent at others. The most important purity is performance with *sāttvika-tyāga*, relinquishing egoistic agency and ownership. Some portions of the hymn may therefore count as proper *upacāra*, reverential service, while some accidental element may amount to *apacāra*. The Āḻvār asks: "Forgive the element of offense and grant fruit for the service. Even if association with a fault were judged to contaminate the whole, then at least regard the favorable intention behind it and grant grace on that account."
+
+*Pāyalōṭu* can be construed in more than one way. The Lord came to the couch in the Milk Ocean and also came to the devotees' hearts. Or it may poetically suggest that when He came to the devotee He brought with Him the whole environment of His oceanic repose - shore, water, and couch. In either case the point is the startling intimacy of His indwelling presence.
+
+The two verbs in the prayer, "bear with" and "grant," are unpacked separately by the next two pāsurams. Pāsuram 111 explains what it means for Him to "bear with" the fault; pāsuram 112 explains the "granting" that follows.
 </details>
 </details>
 
@@ -16291,6 +21572,60 @@ www.azhwar.org the fire of the Lord's anger. Azhwar refers to the combat that Va
 "Loosed from the bow of Sri Rama, that missile, brought to him (Vaali) the supreme state."
 
 आतलाल्- therefore
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**निऩ्ऩै वैदु** = तेवरीरै निन्दित्तु  
+**वल्लआ पऴित्तवर्क्कुम्** = सक्तियुळ्ळवरैक्कुम् अबवादङ्गळै सॊऩ्ऩ सिसुबालादिगळुक्कुम्  
+**माऱु इल्बोर् सॆय्दु** = ऒप्पिल्लाद युत्तम्बण्णि  
+**निऩ्ऩ सॆऱ्‌ऱुम्** = तेवरीरुडैय  
+**तीयिल्** = कोबाक्नियिल्  
+**वॆन्दवर्क्कुम्** = वॆन्दुबोऩ वालि मुदलाऩोर्क्कुम्  
+**उऩैवन्दु ऎय्दल् आगुम् ऎऩ्बर्** = तेवरीरैक् किट्ट उज्जीविक्कप्पॆऱलागुमॆऩ्ऱु (महरिषिगळ्) सॊल्लानिऩ्ऱऩर्;  
+**आदलाल्** = आगैयाले  
+**ऎम् माय!** = ऎम्बॆरुमाऩै!  
+**ञाऩम् नादऩै** = सर्वलोग सम्रक्षगऩे!  
+**नायिऩेऩ्** = अडियेऩ् पण्णिऩ  
+**सॆय्द कुऱ्‌ऱम्** = कुऱ्‌ऱङ्गळै  
+**नऱ्‌ऱम् आगवे कॊळ्** = कुणमागवे कॊळ्ळल् वेण्डुम्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+तम्मुडैय अबसारत्तैप् पॊऱुत्तरुळुम्बडि पिरार्त्तित्तार् कीऴ्बाट्टिल्; ऎम्बॆरुमाऩुडैय वात्सल्यमॆऩ्ऩुम् कुणविसेषत्तै आराय्न्दु पार्त्तार्; ऎऩ्ऩडियारदु सॆय्यार् सॆय्दारेल् नऩ्ऱु सॆय्दार् ऎऩ्ऱु कुऱ्‌ऱत्तैयुम् कुणमागक् कॊळ्ळुगिऱ ऎम्बॆरुमाऩुडैय तिरुवुळ्ळम् पुण्बडुम्बडि “पॊऱुत्तुनल्गु” ऎऩ्ऱु पिरार्त्तिप्पदु महाबसारमॆऩ्ऱु अनुदबित्तु,अव्वॆम्बॆरुमाऩुडैय वात्सल्य कुणत्तुक्कुत् तगुदियायप् पेसुगिऱार्-“नायिऩेऩ् सॆय्द कुऱ्‌ऱम् नऱ्‌ऱमागवे कॊळ्” ऎऩ्गिऱार्। “कऱ्‌ऱिऩम् मेय्क्कलुम् मेय्क्कप् पॆऱ्‌ऱाऩ् काडुवाऴ् सादियुमागप् पॆऱ्‌ऱाऩ्। पऱ्‌ऱियुरविडैयाप्पु मुण्डाऩ् पाविगाळ् उङ्गळुक्केच्चुक्कॊलो?” ऎऩ्ऱु आण्डाळ् वयिऱॆरिन्दु पेसुम्बडियाग तेवरीरै विसेषमागत् तूषित्तु तेवरीरोडे ऎदिरम्बु कोत्तुम् पोर् पुरिन्दु कडैसियाग तेवरीरुडैय कोबत्तुक्कु इलक्कागि नीऱायॊऴिन्द सिसुबाल वालिप्रप्रुदिगळुम् तेवरीरुडैय पदत्तैप् पराप्तराऩार्गळॆऩ्ऱु महर्षिगळ् सॊल्लिवैत्तिरुक्किऱार्गळ्: महा त्रोहिगळाऩ अवर्गळुडैय अबरादङ्गळैप् पॊऱुत्तरुळिऩ तेवरीर्। अवर्गळैप्पोले प्रदिगूलऩल्लाद अडियेऩुडैय कुऱ्‌ऱङ्गळैयुम् पॊऱुत्तल् विसेषमॆऩ्! आच्रिदरुडैय कुऱ्‌ऱङ्गळै सुऱ्‌ऱमागक् कॊळ्वदऩ्ऱो सिऱप्पु ऎऩ्गिऱार्। वैदुवल्लवा पर्त्तवऩाऩ सिसुबालऩुक्कु मोक्षम् किडैत्तदॆऩ्बदैप् परासरर् सॊल्लिवैत्तार्,  “पगवत्॥॥उबययौ“ ऎऩ्बदु श्रीविष्णुबुराणम्। “केट्पार् सॆविसुडु कीऴ्मै वसवुगळे वैयुम् सेट्पाल् पऴम्बगैवऩ् सिसुबालऩ्, तिरुवडि ताट्पालडैन्द तऩ्मैयऱिवारैयऱिन्दुमे” ऎऩ्ऱार् नम्माऴ्वारुम्। माऱिल् पोर् सॆय्दु सॆऱ्‌ऱत्तीयिल् वॆन्दवऩाऩ वालिक्कु मोक्ष प्राप्तियै वाल्मीगिमुऩिवर् कूऱिऩर्, “रामबाणा॥।कदिम्“ ऎऩ्बदु श्रीरामायणम्। वैदलावदु ऎऩ्ऩ? पऴित्तलावदु ऎऩ्ऩ? ऎऩिल्, इल्लाद सॆय्दिगळैच् चॊल्लि तूषिप्पदु वैदल्, उळ्ळ सॆय्दिगळैये इऴिवागच् चॊल्लि तूषिप्पदु पऴित्तल् ऎऩ्ऱु कॊळ्ग।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+O our wondrous Lord! O Lord of the world! The sages say that even those who reviled You as forcefully as they could, and those who fought You without retreat and were burned by the fire of Your wrath, nevertheless came and attained You. Therefore regard the fault committed by this dog-like me as though it were a good act itself.
+
+**Commentary:**
+
+*Ceṟṟa tī* may mean "the fire of wrath," since *ceṟṟam* means anger; or *ceṟṟa* may be taken verbally, "the fire that destroys."
+
+The Lord is imagined to object: "If what you did lacked the required purity and was therefore faulty, how can I simply forgive it? If all faults are to be forgiven in this manner, would I not have to grant mokṣa to everyone in the world immediately, no matter what they do?" The Āḻvār answers that the sages themselves have established forgiveness of the faults of dependents as natural to Him.
+
+Śiśupāla heaped false defects upon the Lord. He said that Kṛṣṇa was not a proper kṣatriya, was merely a cowherd, was unfit to marry Rukmiṇī, and was unworthy to receive the first honor at the Rājasūya. He also turned divine acts done for the grace of the cowherd women - the theft of butter and the rāsa sport - into grounds for abuse. What fruit did all that hostility finally produce? Śiśupāla was touched by the Lord's Sudarśana and attained the Lord's own feet. He reviled the Lord and yet reached Him.
+
+Dantavaktra, Vidūratha, and others fought without retreat, were consumed by the Lord's fire of wrath, and likewise reached Him. The Āḻvār argues: "If even those who deliberately abused or opposed You could be brought to You, surely You can show grace to me."
+
+A possible divine reply is anticipated: "Śiśupāla and the others had formerly been My devotees. Through a curse they acquired hostility toward Me. When the period of the curse ended, I reclaimed them. Because their offenses arose as the fruit of that curse, I did not assign further hellish punishments beyond the suffering already undergone. Their hostile acts themselves became the events through which the curse terminated, and in that restricted sense they functioned like favorable acts."
+
+The Āḻvār answers that his own case is stronger: "I entered this hymn with the good intention of offering You fitting praise. Because I call myself a dog and am ignorant, some defects contrary to purity may have entered unknowingly; fault may have become mixed with praise. If You search for a way to forgive even consciously committed offenses in the special cases just mentioned, it is all the more fitting to forgive faults that occurred unknowingly in an act undertaken for Your pleasure. Treat this praise, though defective, as a good service."
+
+A serious doctrinal clarification follows. Some have proposed a "tradition" according to which the Lord positively enjoys the faults of devotees, so that even deliberate transgressions committed after becoming a devotee count as virtues equivalent to scripturally prescribed good deeds; on that theory a devotee could behave however he wished and every act would produce grace. The commentator rejects this as a new and unsound doctrine, contrary both to the Āḻvār's repeated instruction to "bow and praise" and to the earlier commentary of Periyavāccāṉ Piḷḷai.
+
+Periyavāccāṉ Piḷḷai's introduction explains the principle much more narrowly: a fault that arises incidentally in the course of an activity favorable to the Lord, undertaken for passing one's time in His service, or a fault committed through inadvertence (*pramāda*), is to be treated as a quality. His gloss addresses the Lord as the wondrous One who has revealed astonishing qualities such as compassion and forbearance toward the offenses of dependents, and explains: "I, having no other refuge and looking only to Your hand, have accidentally committed a fault; regard even that as a quality." Thus the doctrine is not that every fault of a devotee is acceptable, still less that the Lord takes pleasure in sin. Only a defect arising accidentally in an otherwise favorable service can, through His gracious acceptance, be counted as *naṟṟam*, a good act.
+
+The expression "battle without retreat" also requires care in choosing examples. Jarāsandha and others repeatedly fought but also fled on many occasions; even if they were eventually killed through the Lord's wrath, they do not fit the specific description and did not immediately attain Him. Bāṇāsura fought fiercely but, because Rudra and others interceded, became the object of the Lord's mercy and was not consumed by that wrath. Dantavaktra and similar enemies fit the wording more directly.
+
+Earlier interpretation has also used Vāli as an example. Vāli did not actually fight Rāma and had not developed prior hostility toward Him before Rāma's arrow entered his chest; Rāma punished him for his offense rather than burning him in anger. Nevertheless scripture says, *rāma-bāṇāhataḥ kṣipram āvahat paramāṃ gatim* - "struck by Rāma's arrow, he quickly attained the supreme state." On account of that declared supreme attainment, he too can illustrate the breadth of the Lord's grace, though he is less exact as an example of the phrase "battle without retreat."
 </details>
 </details>
 
@@ -16466,6 +21801,54 @@ Azhwar therefore entreats his mind to do the same for the remainder of the life 
 
 www.azhwar.org
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**नाळ्गळ्** = तिऩङ्गळाऩवै  
+**वाळ्गळ् आगि सॆल्ल** = (नमदु आयुळै अऱुक्कुम्) वाळ्गळ्बोऩ्ऱु कऴिय  
+**नोय्मै** = पलवगै वियादिगळाले  
+**कुऩ्ऱि** = उडल् पलक्कुऱैबट्टु  
+**मूप्पु ऎय्दि** = किऴत्तऩमुम् वन्दु सेर्न्दु  
+**माळुम् नाळ् अदु** = मरणमडैवदोर् नाळ् नॆरुङ्गिविट्टदु;  
+**आदलाल्** = म्रुत्युगालम् कुऱुगिविट्टबडियाल्  
+**ऎऩ् नॆञ्जमे** = ऎऩदु मऩमे!  
+**आऩदु नऩ्मै आगुम् ऎऩ्ऱु** = ऎम्बॆरुमाऩुक्कु आट्पट्टिरुप्पदे नऩ्मैयॆऩ्ऱु  
+**नऩ्गु उणर्न्दु** = त्रुडमाऩ अत्यवसायङ्गॊण्डु  
+**वणङ्गि वाऴ्त्तु** = (अव्वॆम्बॆरुमाऩैत्) तॊऴुदु एत्तुवायागा;  
+**अदु अऩ्ऱियुम्** = अदऱ्‌कु मेले  
+**माल पादमे** = अप्पॆरुमाऩुडैय तिरुवडिगळे  
+**मीळ्वु इलाद पोगम्** = मऱुबडि तिरुम्बि वरुदलिल्लाद नित्यबोगत्तै  
+**नल्ग वेण्डुम्** = अळिक्कक्कडवदु
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+“मिऩ्ऩिऩ्ऩिलैयिल मऩ्ऩुयिराक्कैगळ्” ऎऩ्ऱबडि नमदु वाऴ्नाळ् इऩ्ऩ पोदु मुडियुमॆऩ्ऱु तॆरियाददागैयाल् वाऴ्नाळुळ्ळ वरैयिल् ऎम्बॆरुमाऩै वणङ्गि वाऴ्त्तवेणुमॆऩ्ऱु तमदु तिरुवुळ्ळत्तैक् कुऱित्तु उबदेसिक्किऱार्। नाळ्गळो कडुङ्गुदिरैबोल् विरैन्दोडिक्कॊण्डेयिरुक्किऩ्ऱऩ; ‘आयुस्सै अऱुक्किऱ वाळ्गळो इवै ऎऩ्ऩुम्बडियाग नाळ्गळ् पऴुदे कऴियानिऱ्‌क, यौवनप् परुवत्तिलुण्डागक् कूडिय रोगङ्गळाले उडल् कुऩ्ऱिप्पोय् इडिविऴुन्दाऱ्‌पोल् तिडीरॆऩ्ऱु किऴत्तऩमुम् वन्दु सेर्न्दु सॆत्तुप्पोगुम् नाळ् अणुगिविट्टदु; आयुस्सु अस्तिरमागैयालुम्, उळ्ळ आयुस्सिल् विक्कङ्गळ् पलवु मुण्डागैयालुम्, ‘नाळैक्कुत् तॊऴुवोम्’ ऎऩ्ऱिरामल् इप्पोदे तिरुवडिगळिले वणङ्गि वाऴ्त्तप्पाराय् नॆञ्जे!; आऩदु नऩ्मैयागुम् ऎऩ्ऱु नऩ्गु उणर्न्दु वणङ्गि वाऴ्त्तु ऎऩ्ऱु अन्वयम्। पोदैप् पोक्कुवदऱ्‌कागवऩ्ऱिये ‘अडिमै सॆय्वदुदाऩ्। पुरुषार्त्तम् ऎऩ्गिऱ अत्यवसायत्तुडऩे वणङ्गि वाऴ्त्तु’ ऎऩ्गिऱार्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+O my mind! The days pass like swords cutting away life; the body loses strength through disease, reaches old age, and the day that makes one die is near. Therefore bow and praise! Understand well that this itself is the good of becoming one who belongs to Him and serves Him. And beyond that, the feet of Māl themselves intend to grant the enjoyment from which there is no return.
+
+**Commentary:**
+
+The Āḻvār had already said, "All this bowing and praise of mine - forgive its defects and grant." He now warns the mind not to conclude that the praise already offered is enough. One must continue bowing and praising.
+
+Nor should the mind postpone service until the final stage of life. At that time the body will be weakened by disease, then by old age; knowledge and power of action will diminish. Childhood has already passed without mature understanding. One cannot safely say, "I shall begin before youth ends," for the days of youth themselves move silently like swords, cutting away the remaining span of life without our noticing. Even all one's days together are scarcely sufficient for praising Him.
+
+Why offer such extensive praise? If it is performed with *sāttvika-tyāga*, without possessiveness toward the act or its result, then asking "What separate benefit will I get?" is inappropriate. Praise is itself *kainkarya*, the natural purpose of one who belongs to Him. That is the first meaning of "understand that it is the good of becoming one who is ruled by Him."
+
+Nevertheless there is also a fruit beyond the act itself. The devotee wishes to attain in Paramapada the enjoyment from which there is no return. The Lord's feet grant that fruit. Hence, if one asks, "Why praise the feet?" the answer is: the feet themselves are the true saving means. Praise, the devotion that grows from it, and prapatti are in this perspective only *vyāja-mātra*, slight occasions or subordinate means; the principal upāya is the Lord's feet themselves. Yet that does not make the prescribed response of the soul meaningless, for the fruit is not ordinarily given while the soul deliberately refuses every such favorable turning.
+
+The emphatic particle in "the feet alone" can therefore be taken not as a mere metrical ending but as an assertion that there is no independent second principal means. At the same time the words "and besides that" show that praise has an instrumental relation, at least mediately, to the result. Scripture and tradition recognize praise, prostration, and recitation as elements of *bhajana* and hence as entering the discipline of the means.
+
+If the Āḻvār is understood to lack eligibility to develop bhakti-yoga further and therefore to adopt prapatti, the praise before surrender may be what brings him to surrender, while praise after surrender can serve as expiation for later consciously committed sins and thereby remove delays to Paramapada. Another explanation is more general: praise possesses two characters - it is intrinsically a goal and service in itself, and for some persons it also functions within the means to mokṣa. The pāsuram need not insist that it is itself the Āḻvār's independent saving cause.
+</details>
 </details>
 
 ## ११३ शलङ्गलन्द शॆञ्जडैक्कऱुत्तकण्डन्
@@ -16598,6 +21981,54 @@ In the 42nd verse, Azhwar described this fragrant water which sprang from the fo
 
 अटुत्तचीर् नलङ्कॊळ् मालै
 नलङ्कॊळ् मालै - the Supreme Lord with glories associated with all His auspicious attributes natural to His (resplendent) form
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**नॆञ्जमे!** = ऎऩ्मऩमे  
+**वाऴि** = उऩक्कुप् पल्लाण्डु, (नाऩ् सॊल्वदैक् कुऱिक्कोळ्  
+**सलम् कलन्द सॆंसडै** = कङ्गै नीरोडु वडिऩ सिवन्द जडैयैयुडैवऩुम्  
+**कऱुत्त कण्डऩ्** = (विषत्तिऩाल्) कऱुत्त कऴुत्तैयुडैयऩुम्  
+**पुलऩ् कलङ्ग** = सर्व इन्दिरियङ्गळुम् कलङ्गुमाऱु  
+**वॆण्दलै** = वॆळुत्तुप्पोऩ कबालत्तिले  
+**उण्ड** = पिच्चैवाङ्गियुण्डु जीवित्त  
+**पादगत्ताऩ्** = कोरमादगियुळ्ळ सिवबिराऩुडैय  
+**वऩ्दुयर्गॆट्** = वलिदाऩ तुक्कम् तीरुम्बडि  
+**अलङ्गल्** = तिरुत्तुऴाय् मालैयैयणिन्द  
+**मार्विल्** = तिरुमार्बिऩिऩ्ऱुम्  
+**वासम् नीर्** = तिव्यबरिमळमाऩ तीर्त्तत्तै  
+**कॊडुत्तवऩ्** = अवऩुक्कु प्रसादित्तरुळि  
+**अडुत्त सीर्** = ऎऩ्ऱुंविट्टु नीङ्गाद तिरुक्कल्याण कुणङ्गळैयुडैय  
+**नलम्गॊळ् मालै** = आनन्दमयऩाऩ ऎम्बॆरुमाऩै  
+**कण्णुम् वण्णम्** = अणुगुम् वऴियागिऱ अवऩदु तिरुवरुळैये  
+**ऎण्णु** = अनुसन्दित्तु
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+विळक्कवुरै
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+O my mind, live by thinking upon the way to reach Māl, who is full of bliss and whose noble qualities attach themselves to those who seek Him - He who, to end the terrible suffering of that great sinner with red matted locks containing the Gaṅgā, dark throat, and white skull from which he begged and ate until his senses reeled, gave fragrant water from His garlanded chest.
+
+**Commentary:**
+
+The Lord removes every kind of suffering in others. He is not merely free from suffering Himself; He is supreme bliss, and He possesses an astonishing attachment toward other beings. To "reach" such a Lord must be understood correctly. It is not that our own effort is completely unnecessary and His compassion alone acts while we refuse every appropriate response. Nor is it that His compassion is unnecessary and our independent prowess produces the result. One must know the proper mode of approach: the soul performs the slight, fitting *vyāja* that belongs to its dependent nature, while His compassion remains the decisive saving cause.
+
+The description of Rudra illustrates this. "Matted hair joined with water" recalls his greatness in holding the mighty Gaṅgā in his locks. Tradition says, *tīrthena mūrdhni vidhṛtena śivaḥ śivo 'bhūt* - "Śiva became auspicious by holding that sacred water upon his head." Thus the Gaṅgā is both a sign and a cause of purification and power. His red matted hair likewise signals power. The black throat produced by drinking the poison that arose during the churning of the ocean is an effect of that power and endurance.
+
+Yet this powerful Rudra became proud, tore off Brahmā's head in fierce anger, and was afflicted by the sin of brahmahatyā. The flesh of the severed head disappeared until only the white skull remained stuck to him. He wandered begging food into that skull, his senses distressed, unable to find release from the terrible sin, and cried out to the cloud-colored Lord. Immediately Tirumāl caused sacred liquid to flow from His own chest, filled the skull, and freed Rudra from the affliction.
+
+Pāsuram 42 spoke of the skull being filled with red blood. The fragrant sacred water mentioned here and that blood can be understood as two descriptions of the same divine effusion. The Harivaṃśa says in substance, *tatas tena svakaṃ pārśvaṃ nakhāgreṇa vidāritam* - "Then He tore open His own side with the tip of His nail." The "side" may well be the side of the chest. Periyāḻvār too appears to remember this tradition when he joins the ideas of filling the skull and the mark upon the Lord's chest: "He filled the skull - ah! ah! - O One with the mark upon Your chest!"
+
+"Think the way of reaching" can mean: "Think of Him continuously in such a manner that the thought itself brings you near." It can also mean: "Investigate and understand the means by which He is to be reached." Both senses suit the context - sustained remembrance and correct knowledge of dependence must come together.
 </details>
 </details>
 
@@ -16745,6 +22176,62 @@ refers to the divine form of the Lord with all the six attributes namely ज्�
 6- that gracious Lord Who is my master (captivated by His graciousness)
 
 LID6000 6001C - considering firmly that His holy feet are the real means. (Being firm with the understanding that He would uplift us from the ocean of "Samsaara" like He -as Sri Varaha - lifted the whole Earth and saved it from the deluging waters of the dissolution).
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**ऎऩ् नॆञ्जमे** = ऎऩदु मऩमे  
+**ईऩम् आय** = (अऱिवुक्कुक्) कुऱैवै विळैक्कवल्ल  
+**ऎट्टुम्** = अवित्यै। करुमम्, वासगा, रुसि, पिरगिरुदि सम्बन्दम्, ताब त्रयम् आगिय ऎट्टैयुम्  
+**नीक्कि** = पोक्कि  
+**एदम् इऩ्ऱि** = संसार तुक्कङ्गळॆल्लाम् पोय्  
+**मीदु पोय्** = (अर्सिरादि मार्क्कत्ताले लीला विबूदिक्कु) मेले सॆऩ्ऱु  
+**वाऩम्** = परमबदत्तै  
+**आळविल्लै नूल्** = अनुबविक्क वेण्डियिरुन्दायागिल्  
+**ञाऩम् आगि** = आत्मञाऩत्तै यळिप्पवऩायुम्  
+**ञायिऱु आगि** = सूरियऩैप्पोले इन्दिय ञाऩत्तै अळिप्पवऩायुम्  
+**एऩम् मूर्त्तिआय्** = महा वराहमूर्त्तियाय्  
+**ञालम् मुऱ्‌ऱुम्** = पूमि मुऴुवदैयुम्  
+**ओर् ऎयिऱु** = ऒरु कोट्टिऩाले  
+**इडन्द** = अण्डबित्तियिल् निऩ्ऱुम् ऒट्टु विडुवित्तॆडुत्तु रक्षित्त  
+**ऎन्दै** = ऎम्बॆरुमाऩदु  
+**पादम्** = तिरुवडिगळै  
+**ऎण्णि** = सिन्दित्तु  
+**वणङ्गि** = नमस्करित्तु  
+**वाऴ्त्तु** = तुदिक्कक्कडवै
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+ईऩमायवॆट्टुम् ऎऩ्ऱु- आत्मावुक्कुप् पॊल्लाङ्गैप् पण्णुवदाऩ कामम्, क्रोदम्,कोबम्, मोहम्, मदम्,मात्सर्यम्, अज्ञाऩम्,असूयै ऎऩ्ऱ ऎट्टुम् सॊल्लिऱ्‌ऱागवुमाम्। (इन्द निर्वागहम् आसार्य ह्रुदय वियाक्कियाऩत्तिलुळ्ळ।) काममावदु-विरुम्बिऩ पदार्त्तत्तै अनुबवित्ते तीरवेण्डुम्बडियाऩ अवस्तै क्रोदमावदु- अप्पडि विरुम्बिऩ पदार्त्तम् किडैयादॊऴियिल् अणुगिऩवर्गळ् मेल् पिऱक्कुम् सीऱ्‌ऱम्। लोबमावदु- कण्ड पदार्त्तङ्गळिलुम् अळवऱ्‌ऱ अबेक्षै। मोहमावदु- कार्यमिऩ्ऩदु अगार्यमिऩ्ऩदु ऎऩ्ऱु आरायमाट्टामै। मदमावदु-पॊरुळ् मुदलियवै किडैप्पदऩाल् उण्डागुम् कळिप्पु। मात्सर्यमावदु-पिऱर्मिऩुक्कम् पॊऱामैयै अनुष्टानबर्यन्दमाग नडत्तुगै। अज्ञानमावदु- इवऱ्‌ऱाल् मेल्वरुङ् गॆडुदियै निरूबिक्कमाट्टामै। असूयैयावदु- कुणङ्गळिले तोषत्तै आविष्करिक्कै। इवै यॆट्टुम् नीङ्गिऩाल् एदम् कऴियुमादलाल् एदुमिऩ्ऱि ऎऩप्पट्टदु। ञाऩमागि ञायिऱागि = ञाऩत्तैयळित्तु उळ्ळिरुळै नीक्कुवाऩुम् ऎम्बॆरुमाऩे; सूर्यऩै युण्डाक्कि अवऩ् मूलमाग पुऱयिरुळै यॊऴिप्पाऩुम् ऎम्बॆरुमाऩे ऎऩ्ऱ करुत्तु उणरत्तक्कदु। आच्मज्ञानत्तुक्कुम् इन्द्रियज्ञानत्तुक्कुम् निर्वाहगऩॆऩ्ऱवाऱु श्री वारहमूर्त्तिक्कु ञाऩप्पिराऩ् ऎऩ्ऱ तिरुनामम् प्रसित्तमादलाल् अदऩैत् तिरुवुळ्ळम् पऱ्‌ऱिये ञाऩमागि ञायिऱागि ऎऩ्गिऱार्बोलुम्। पिरळयक् कडलिल् अऴुन्दिक् किडन्द पूमिप्पिराट्टियै उत्तरित्तरुळिऩदुबोलवे संसारक् कडलिल् अऴुन्दिक्किडक्किऱ नम्मैयुम् उत्तरित्तळ्वाऩ् ऎऩ्ऱु अनुसन्दिक्क वेणुमॆऩ्बदु तोऩ्ऱ “ञालमुऱ्‌ऱुमोरॆयिऱ्‌ऱेऩमायिडन्दमूर्त्ति ऎऩ्गिऱार्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+O my mind, if you desire the ability to remove the eight degrading bonds, go upward without distress, and rule in the supreme heaven, then contemplate the feet of my Father and bow and praise Him - the Supreme Person who becomes saving knowledge, becomes the Sun on the upward path, and, becoming the Boar, lifted the whole earth with a single tusk.
+
+**Commentary:**
+
+One interpretation emphasizes selfless praise: "If you wish to become capable of ruling heaven, praise Him as an act valuable in itself and understand that our own independent effort is nothing; my Father's feet alone are the true means." Another, following the surface syntax, says that if the mind wishes to reach Paramapada, it should meditate upon and praise the Lord's feet. The latter sounds naturally from the verse, while other passages clarify that the acts of thinking and praising are not the independent principal cause of liberation.
+
+The "eight degradations" admit several traditional enumerations. One list is: ignorance, karma, latent impression (*vāsanā*), taste or inclination (*ruci*), connection with prakṛti, and the three forms of suffering - *ādhyātmika*, *ādhibhautika*, and *ādhidaivika*. Another is the eight inner defects: desire, anger, greed, delusion, pride, jealousy, ignorance, and envy.
+
+A third reckoning takes the gross body composed of the five elements together with merit, demerit, and wealth. Wealth is included in light of the scriptural statement: "His sons inherit his property, his friends inherit his good deeds, and his enemies inherit his evil deeds." When liberation occurs, all such appropriated connections are relinquished.
+
+Yet another interpretation concerns the subtle body: the five subtle elemental components, an external sensory complex, mind, and vital breath - eight in all. This is connected with Brahma-sūtra discussions summarized in statements such as "speech merges in mind, from observation and scripture," "that mind [merges] in prāṇa," and "it [proceeds] into the elements, according to scripture." On this explanation the previous imagery concerned leaving the gross body, whereas here the relinquishment of the subtle body is indicated.
+
+The commentator also notes that the Āḻvār himself soon lists eight troublesome factors: fear, bodily disease, mental distress, repeated births, danger, old age, the thought that contains these, and the body in which they are established. These too can supply the intended eight.
+
+"Going above without distress" includes freedom from suffering on the upward *arcirādi* path and the effortless crossing of Virajā. The mind itself, as a material internal organ, does not literally rule Paramapada. The sense is: "O mind, my companion, if you wish to acquire for me the fitness by which I shall rule the supreme realm..."
+
+The Lord "becomes knowledge" because saving knowledge in the forms of bhakti and prapatti is dependent upon Him and granted by Him. He "becomes the Sun" because the Sun is a principal station of the path of ascent, recalled in the expression *sūryadvāreṇa te virajāḥ prayānti* - "through the gate of the Sun those stainless ones proceed." Knowledge removes inner darkness; the sun removes outer darkness. The primordial Varāha raised the whole earth so that embodied beings might once again acquire knowledge and move upward on the ordained path. Hence this Varāha is celebrated as the Lord of knowledge.
+
+Some interpret *mūrti* here specifically as Para-Vāsudeva, in whom the six divine qualities are fully manifest. In every case, the feet contemplated are those of the Supreme Person who alone makes the entire ascent possible.
 </details>
 </details>
 
@@ -16910,6 +22397,48 @@ Moksha Bhoomi"
 ऎत्तिऩाल् इटर्क्कटल् किटत्ति - for what reason, you are
 
 immersed in the ocean of sorrow?
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**मुत्तऩार्** = संसार सम्बन्दमिल्लादवरुम्  
+**मुगुन्दऩार्** = मोक्षबूमियै अळिप्पवरुमाऩ पॆरुयामऩ्;  
+**ऒत्तु ऒव्वाद पल् पिऱप्पु ऒऴित्तु** = ञाऩमुडैमैयाल् ऒत्तुम् योनिबेदत्ताल् ऒव्वामलुमिरुक्किऱ पलवगैप्पट्ट पिऱविगळैप्पोक्कि  
+**नम्मै आट्कॊळ्वाळ्** = नम्मै अडिमै कॊळ्वदऱ्‌काग  
+**अत्तऩ् आगि** = पिदावायुम्  
+**अऩ्ऩै आगि** = मादावयुम्  
+**आळुम् ऎम्बिराऩुम् आय्** = अडिमैगॊळ्ळुम् स्वामियायुम्  
+**नम्मुऩ्** = नम्मिडत्तिले  
+**पुगुन्दु मेविऩार्** = पुगुन्दु ऒरु नीरागप् पॊरुन्दिऩार्; (आऩबिऩ्बु)  
+**एऴै नॆञ्जमे** = मदिगॆट्ट मऩमे  
+**ऎत्तिऩाल्** = ऎदुक्काग  
+**इडर् कडल्** = तुक्कसागरत्तिले  
+**किडत्ति** = अऴुन्दिक् किडक्किऱाय्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+अऩ्ऱु तिरुत्तेर्त्तट्टिले निऩ्ऱु कण्णबिराऩ् अर्जुऩऩै नोक्कि ‘मासुस:- तुक्कप्पडादे” ऎऩ्ऱु सरमच्लोग मरुळिच् चॆय्दाप्पोल, इव्वाऴ्वार् तमदु तिरुवुळ्ळत्तैनोक्कि “मासुस।” ऎऩ्गिऱार्। इप्पाट्टिल्। मुमुक्षुप्पडियिऩ् मुडिविले “वार्त्तैयऱिबवर् ऎऩ्गिऱ पाट्टुम्! * अत्तऩागि ऎऩ्गिऱ पाट्टुम् इदुक्कु अर्त्तमाग अनुसन्देयम्।” ऎऩ्ऱु पिळ्ळैयुलगासिरियर् अरुळिच्चॆय्दमै नोक्कत्तक्कदु। “मुत्तऩार् मुगुन्दऩार् - ऒत्तॊव्वाद पल्बिऱप्पॊऴित्तु नम्मै याट्कॊळ्वाऩ्। अत्तऩागि अऩ्ऩैयागि आळुम् ऎम्बिराऩुमाय्प् पुगुन्दु नम्मुऩ् मेविऩार्। एऴै नॆञ्जमे! ऎत्तिऩाल् इडर्क्कडल् किडत्ति?” ऎऩ्ऱु अन्वयिप्पदु, अगिलहेय प्रत्यनीगरागैयाले संसार नाऱ्‌ऱमे कण्डऱियादवराय् मोक्षबूमियैत् तन्दरुळ्बवराऩ पॆरुमाऩ् पल वगैप्पट्ट पिऱविगळैप् पोक्कि नित्य संसारिगळाऩ नम्मै नित्यसूरिगळैप्पोल अडिमैक्कॊळ्ळत् तिरुवुळ्ळम्बऱ्‌ऱि, पिदावायुम् मादावायुम् नम्मुडैय कैङ्गर्य प्रदिसम्बन्दियाऩ स्वामियायुम् इप्पडि सर्वविद पन्दुवायुम् नम्मुडैय सिऱुमैयैयुम् तम्मुडैय पॆरुमैयैयुम् पारादे नम्मुडैय सगलमाऩ पारङ्गळैयुम् तामे एऱिट्टुक् कॊण्डु सॆय्दुमुडिप्पदाग नम्मुऩ्ऩे पुगुन्दु ऒरुनीरागप् पॊरुन्दिऩार्। अऱिवुगॆट्ट नॆञ्जे! सर्वज्ञऩायुम् सर्वसक्तऩायुम् प्राप्तऩायुम् तऩ्मेऩ्मै पारादे ताऴ निऩ्ऱु उबगरिक्कुमवऩायुम् अवऩ् नमक्कु वाय्दिरुक्क, ऎत्ताले  नी तुक्कक्कडलिल् किडक्किऱदु? इऩि तुक्कप्पडादे कॊळ् ऎऩ्गिऱार्। “ऒत्तॊव्वाद पल्बिऱप्पु” ऎऩ्बदऱ्‌कु मऱ्‌ऱॊरु वगैयागवुम् पॊरुळ् कूऱुवर्; ऎल्लाप् पिऱविगळुम् हेयमायिरुक्कच् चॆय्देयुम् ऒरुवऩुक्कु प्रियमाऩदु जऩ्मम् मऱ्‌ऱॊरुवऩुक्कु अप्रियमागिऱदु; ऒरुवऩुक्कु अप्रियमाऩ जऩ्मम् वेऱॊरुवऩुक्कु प्रियमागिऱदु। ओरात्मावुक्कु मनुष्यज्न्मम् प्रियमायिरुन्दाल्, इऩ्ऩुमोरात्मावुक्कु वराहजऩ्मम् प्रियमागिऱदु। इप्पडि आत्मबेदेन मऩस्सुक्कु ऒत्तुम् ओव्वामलुमिरुक्किऱ पल्वगैप् पिऱप्पुक्कळॆऩ्ऱवारऱाम्। मुत्तऩार् = मुक्त: ऎऩ्ऱ वडसॊल्लुक्कु “विडुबट्टवऩ्” ऎऩ्ऱु पॊरुळ्; अदावदु संसारत्तिलिरुन्दु विडुबट्टवऩ् ऎऩ्गै; संसारियायिरुन्द जीवात्मा ऒरु कालत्तिल् वीडुबॆऱ्‌ऱाल् अवऩ् मुक्तऩॆऩप्पडुवाऩ्; अदुबोल ऎम्बॆरुमाऩुक्कु संसारबन्दम् ऎऩ्ऱैक्कुमे यिल्लामलिरुक्क अस्प्रुष्ट संसार्राऩ पॆरुमाऩै मुत्तऩार् ऎऩ्ऩलामो ऎऩिऩ्; संसार सम्बन्दम् इरुन्दु कऴिन्दवर् ऎऩ्ऱु इव्विडत्तिल् पॊरुळ् कॊळ्ळुयादु संसारप्रदिबलर् ऎऩ्ऱु मात्तिरमे पॊरुळ्गॊळ्ळ वेणुम्। वेद पुरुषऩ् ऎम्बॆरुमाऩै “*** ऎऩ्ऱु सॊऩ्ऩविडत्तिऱ्‌कुच् चॊल्लिक्कॊळ्ळ वेण्डिय  उबबत्तिगळ् इङ्गे अनुसन्देयम्; विरिप्पिऱ्‌पॆरुगुम् मुगुन्दऩार् = मु। मुक्तियागिय कु।- पूमियै ता- कॊडुप्पवर्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+O poor, unsteady mind! The faultless Mukunda has become our father, become our mother, and become our ruling benefactor. In order to end our many births, alike in some ways and unlike in others, and take us as His servants, He has entered within us and dwells there in love. For what reason, then, do you lie fallen in the ocean of distress?
+
+**Commentary:**
+
+The Lord is truly our Master and intends to protect us. He wants beings to become, so far as their nature permits, like Himself in freedom from defect and fullness of knowledge. Desiring to end birth, He performs every function performed by father, mother, and teacher: He stands as the inner ruler of those external helpers, acts directly through incarnations, and produces within us the knowledge that their instruction communicates.
+
+If He is doing all this, why has the mind remained until now in the ocean of saṃsāra? One answer is: because the appropriate means or favorable response had not yet been performed. The Lord does not simply send everyone indiscriminately to mokṣa without any relation of willing dependence; He looks for the soul's *vyāja*, its small consent and turning toward Him. Bowing, praising, and surrender belong to that response. The verse therefore teaches that although His ownership and grace are primary, there remains something fitting for the dependent soul to do.
+
+The pāsuram can also be read chiefly as consolation: "Since the Lord has entered us under every possible relation and is intent on saving us, do not grieve. He Himself will grant mokṣa." On that reading, "father" may be explained through the maxim that the father who gives Brahman-knowledge is greater than the physical father: He produces the knowledge that becomes the means. As mother, He nourishes and increases that knowledge. As the Master who rules us, He resolves upon the *kainkarya* that is the fruit of knowledge. With such a Lord determined to take possession of us, the mind should remain confident: "Why do you grieve whether we shall obtain mokṣa?" - the spirit of *mā śucaḥ*, "do not sorrow."
+
+A lexical objection is considered. *Muttanār* might appear to mean "one who was bound and later became liberated," which would be inappropriate for the eternally unbound Lord. But *mukta* can mean one from whom sins and defects are completely absent; they never approach Him. The title therefore declares His absolute faultlessness. *Mukunda* then states that He grants liberation to those who depend upon Him. Another interpretation hears *muttanār* as "one superior even to the liberated" and *mukuntanār* as "one superior even to the eternally free." Either way His transcendence and saving power are maintained.
 </details>
 </details>
 
@@ -17100,6 +22629,51 @@ www.azhwar.org
 
 C5C-One Who is sung thus in the Vedas.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**माऱु सॆय्द** = ऎदिरिट्ट  
+**वाळ् अरसर्गळ्** = आयुदबाणियाऩ इरावणऩुडैय  
+**नाळ् उवप्प** = वाऴ्नाळ् मुडियुम्बडियाग  
+**अऩ्ऱु** = मुऱ्‌कालत्तु  
+**इलङ्गै** = लङ्गाबुरियै  
+**सॆऩ्ऱु** = अडैन्दु  
+**नीऱु सॆय्दु** = नीऱाक्कि  
+**कॊऩ्ऱु** = अवऩैक् कॊऩ्ऱु  
+**वॆऱ्‌ऱि कॆणण्ड** = जयम्बॆऱ्‌ऱ  
+**वीरऩार्** = महावीरराऩ पॆरुमाळ्  
+**ऎऩ्ऩै** = अडियेऩै  
+**तम्मुळ् वेऱु सॆय्दु वैत्तिडामैयाल्** = तम्मिल् वेऱुबडुत्ति वैक्कामैयिऩाल् (ऎऩ्ऩै अन्दरङ्ग पूदऩागक् कॊण्डरुळिऩबडियाल् ) (इऩि)  
+**नमऩ्** = यमऩाऩवऩ्  
+**कूऱुसॆय्दु कॊण्डु** = (ऎऩ्ऩै अम्बॆरुमाऩिडत्तिऩिऩ्ऱुम्) पिरित्तु  
+**इऱन्द कुऱ्‌ऱम्** = नाऩ् सॆय्दु कऴित्त पावङ्गळै  
+**ऎऩ्ऩ वल्लऩे** = नॆञ्जालुम् निऩैक्कक् कडवऩो।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+मेल्वरुम् पिऱविगट्कु अडियाऩ करुमङ्गळैक् कऴित्तुत् तम्मै अडिमैगॊळ्ळ ऎम्बॆरुमाऩ् मुऱ्‌पट्टमैयैक् कीऴ्प्पाट्टिल् अरुळिच् चॆय्दार्; “नाम् नरगवेदऩैगळै अनुबविप्पदऱ्‌कु हेदुवाऩ पावङ्गळैप् पण्णि किडक्किऱोमागैयाले यमऩुक्कु वसप्पट्टुत् तुऩ्बप्पडादॊऴिय मुडियुमो” ऎऩ्ऱु कवलैयऱ्‌ऱ तिरुवुळ्ळत्तैक् कुऱित्तु नमक्कु तञ्जमाऩ सक्रवर्त्ति तिरुमगऩार् तम्मोडे नम्मैक् कूट्टिक् कॊण्ड पिऩ्बु नाम् सॆय्द कुऱ्‌ऱम् यमऩाल् आराय मुडियुमो ऎऩ्गिऱार्। “ऎण्णवल्लऩे ऎऩ्ऱदु- पाबम् पण्णिणाऩॆऩ्ऱु तऩ् क्रुहत्तिले यिरुन्दु निऩैक्कवुम् सक्तऩल्लऩॆऩ्ऱबडि” ऎऩ्ऱु वियाक्कियाऩ श्रीसूक्ति काण्ग।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+The heroic Rāma, in order to end the lifespan of the sword-bearing rākṣasa who set himself in opposition, went to Laṅkā, reduced it to ashes, slew him, and won victory. Since that Hero will not separate me from Himself and refuse to place me among His own, can Yama possibly take up the faults that have died away, divide them into classes, and calculate their punishments?
+
+**Commentary:**
+
+The Āḻvār's intention is to remain favorable to the Lord. Rāvaṇa's settled intention was the opposite: to remain perpetually hostile. He abducted the Goddess herself and acted as a direct adversary. Having worshipped another deity and obtained the sword Candrahāsa, he was filled with the arrogance, "Who can equal me?"
+
+The Lord decided that such a Rāvaṇa should no longer continue his long life. Yet even toward him Rāma remained disposed toward grace, as expressed in the famous declaration that refuge would be granted "even if it were Rāvaṇa himself." Rāma went all the way to Laṅkā and first destroyed what surrounded Rāvaṇa, still allowing opportunity for change. Only when Rāvaṇa continued in opposition did He kill him and complete His victory.
+
+Will such a universally gracious Rāma abandon the Āḻvār, who seeks to be favorable? The Lord has already treated his offenses as dust cast into fire. Can Yama now take these burned remnants, inspect them layer by layer, separate them into categories, and decide which suffering should be assigned at what time? The Āḻvār speaks as though every result produced by merit or demerit that would divert him from the Lord belongs to Yama's road and therefore to the condition he has escaped.
+
+The final lines also admit another construction. "Because He does not make me different within His own" may mean that He does not separate me from Himself and put me elsewhere. Or *tammuḷ* can mean "within His divine thought": He never thinks, "This one is an outsider unrelated to Me." If the Lord refuses even mentally to classify the devotee as alien, Yama cannot sit in his own realm and think, "This man is a sinner whose unexpiated offense I may judge." The sins are "dead" because remorse, expiation, surrender, and above all the Lord's forgiveness have deprived them of the power to separate the soul from Him.
+</details>
 </details>
 
 ## ११७ अच्चनोयॊडल्लल् पल्
@@ -17276,6 +22850,51 @@ In the first verse, he describes his adoration of Thirumazhisai, the holy birthp
 
 The distress comes from indulgence in material things being lost to the Divine. Another type of loss is due to the fact that people coming under the influence of non-vedic paths, become slaves of others and fall prey to material things.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**अच्चम्** = पयमॆऩ्ऩ  
+**नोयोडु अल्ललि** = वियादियोडु कूडिऩ मगो वियादियॆऩ्ऩ  
+**अवायम् मूप्पु** = अबायङ्गळुक्कु इडमाऩ किऴत्तऩमॆऩ्ऩ  
+**पल् पिऱप्पु** = पलवगैप् पिऱप्पुगळॆऩ्ऩ  
+**इवै** = आगिय इवऱ्‌ऱैयुम्  
+**वैत्त सिन्दै** = इवऱ्‌ऱै यऩुबविप्पदऱ्‌कागक् कण्ड नॆञ्जैयुम्  
+**वैत्त आक्कै** = कीऴ्सॊऩ्ऩवऱ्‌ऱुक्कु आच्रमागक् कण्ड सरीरत्तैयुम्  
+**माऱ्‌ऱि** = पोक्कडित्तु  
+**वाऩिल्** = (नम्मैप् श्रीबरमबदत्तिले कॊण्डु सेर्प्पवऩ् (आरॆऩ्ऩिल्)  
+**अच्चुदऩ्** = अडियारै ऒरुनाळुम् कैविडादवऩुम्  
+**अऩन्द कीर्त्ति** = ऎल्लैयिल्ला कीर्त्तिगळैयुडैयवऩुम्  
+**आदि अन्दम् इल्लवऩ्** = मुदलुम् मुडिवुम् मिल्लादवऩुम्  
+**नञ्जु नाग अणै किडन्द नादऩै** = (विरोदिगळ्मीदु) विषत्तै उमिऴ्गिऩ्ऱ आसिदेषऩागिऱ सयऩत्तिले किडन्दरुळुम् स्वामियुम्  
+**वेद कीदम्** = वेदङ्गळिऩाल् पिरदिबादिक्कप्पट्टदुमाऩ पॆरुमाऩाम्
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+यमऩुक्कु वसप्पट्टु वरुन्दुगैक्कु हेदुवाऩ पाबङ्गळ् पोऩालुम् मेऩ्मेलुम् तेह सम्बन्दत्तैक् कॊडुक्कवल्ल प्राप्तगरुमम् किडक्कविल्लैयोवॆऩ्ऩ; अन्द प्राप्त करुमत्तैयुम् अदऱ्‌कु आच्रयमाऩ तेहत्तैयुम् पोक्किप् परमबदत्तिले नम्मै ऎम्बॆरुमाऩ् कॊण्डु पोवाऩाऩ पिऩ्बु नम् पेऱ्‌ऱुक्कु ऒरु कुऱैयिल्लै यॆऩ्गिऱार्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+Acyuta, of endless fame, without beginning or end, the Lord reclining upon the poisonous serpent-couch, the One sung by the Vedas - He will remove fear, bodily disease, mental affliction, many births, dangers, old age, the mind in which these are lodged, and the body that houses them all, and He will raise me to the supreme heaven.
+
+**Commentary:**
+
+The latter half consciously gathers Vedic descriptions such as *śāśvataṃ śivam acyutam* - "eternal, auspicious, unfailing" - and *anantam avyayaṃ kavim...* - "infinite, undecaying, the seer" - and therefore calls Him "the One sung by the Vedas." He is Acyuta because He does not let those who have sought Him slip away.
+
+Fear is absent for one whose saving relation to Him has become established; for one who neglects the means, fear can arise along countless paths. Fear itself is the present suffering produced by anticipating future suffering. Bodily disease is distinct from *allal*, mental affliction. Then come repeated birth, danger or death, and old age.
+
+The preferred reading joins *piṟappu* with *avāyam*, "many births and dangers," where *avāyam* represents *apāya*, peril. A variant is read as though *āya* belongs with "these," yielding "birth, old age, and things of this kind," but the commentator considers the first reading superior. *Cintai* can stand by synecdoche for the whole complex of internal and sensory functions.
+
+The body is the locus in which all these conditions have been placed. The Lord will remove not merely individual symptoms but the embodied condition that sustains them, and then raise the soul to Paramapada.
+
+Thus the pāsuram declares that Śrīman Nārāyaṇa, exactly as proclaimed in the Veda, certainly frees the soul from every misfortune and carries it to the supreme realm. The syntax can also be deliberately read in sequence: "Who is the one who raises me to heaven? Acyuta... the Lord sung by the Veda." This makes explicit that no other deity shares the decisive role. Bhakti and prapatti are ways by which His grace is received, not independent principal causes replacing Him. The verse is especially about the Āḻvār's own assured ascent.
+</details>
 </details>
 
 ## ११८ शॊल्लिनुम् तॊऴिऱ्
@@ -17403,6 +23022,49 @@ Thus the Lord becomes the focus of attention for all the three "karanas" П, 6, 
 Cш - never retracted (from that experience
 
 of the divine holy feet)
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**वल्लि नाळ् मलर् किऴत्तिनाद!** = पडर्न्द सॆव्वित् तामरैप्पूविले पिऱन्द पिराट्टिक्कु नादऩे!  
+**उळ्ळम्** = ऎऩदु नॆञ्जाऩदु  
+**सॊल्लिऩुम्** = वाक्किलुम्  
+**तॊऴिल् कणुम्** = कायिगव्यबारङ्गळिलुम्  
+**तॊडक्कु अऱाद अऩ्बिऩुम्** = पिच्चेदमऱ्‌ऱ अऩ्बिलुम् (ऒरुबडिप्पट्टु)  
+**अल्लिऩोडु आऩ मालैयुम्** = रात्रियोडु कूडिऩ सायंसक् त्यैयिलुम्  
+**नल् पगविऩोडु आऩ कालैयुम्** = नल्ल अहस्सोडु कूडिय प्रादस् सन्द्यैयिलुम् (आग सर्वगालङ्गळिलुम्)  
+**पादम् पॊदिऩै** = उऩ्ऩुडैय तिरुवडित् तामरैयै  
+**पुल्लि** = अऩैत्तु  
+**विळैवु इलादु** = (ऒरु नॊडिप्पॊऴुदुम्) विच्चेदमिल्लामल्  
+**पूण्डु** = अत्तिरुवडिगळैये मेऱ्‌कॊण्डु  
+**मीण्डदिल्लै** = निलैत्तु निऱ्‌किऩ्ऱदु।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+तिरुवुळ्ळत्तै नोक्कि अरुळिच् चॆय्दुगॊण्डु वन्द आऴ्वार् इप्पाट्टिल् ऎम्बॆरुमाऩैयो नोक्कित् तम् तिरुवुळ्ळत्तुक्कुण्डाऩ प्राप्य रुसियै वॆळियिडुगिऱार्। पूवार् तिरुमामगळ् पुल्गिय मार्बऩाऩ पॆरुमाऩे! ऎऩ्ऩुडैय ह्रुदयमाऩदु उऩ्ऩुडैय तिरुवडित्तामरैयै सर्वगालङ्गळिलुम् परिबूर्णमाग अणैन्दु मऱुबडि पोक्कुम् पगवत् विषयमॊऩ्ऱे विषयमागप् पॆऱ्‌ऱमैयैक् कूऱुवदु मुदलडि। सिन्दैयालुम् सॊल्लालुम् सॆय्गैयालुम् अवगाहिक्कप् पॆऱ्‌ऱमैयैक् कूऱियवाऱु। वल्लिनाण्मलर्गिऴत्तिनाद! - वल्लियॆऩ्बदै मवर्क्कु विसेषण माक्कुदलुम् मलर्क्किऴत्तिक्कु विसेषण माक्कुदलुम् ओङ्गुम्। मुदऱ्‌पक्षत्तिल्, पडर्न्द सॆव्वित्तामरैप्पू ऎऩ्ऱागिऱदु। इरण्डाम्बक्षत्तिल् वल्लिबोल-कॊडिबोले यिरानिऩ्ऱ नाण्मलर्क् किऴत्तियुण्डु- पॆरियबिराट्टियार्; अवट्कुनादऩे! ऎऩ्ऱागिऱदु
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+In the activities of speech, in bodily action, in the love that never loses its connection, at night, throughout the good day, and at the appointed evening and morning junctions, my heart embraced the lotus feet of the Lord of the Lady who belongs to the tender lotus on the vine-like stalk; having taken those feet as its very attainment, it never loosened its hold and never turned back.
+
+**Commentary:**
+
+The pāsuram can be read as the Āḻvār's inward recollection, like the following verse, or as a direct statement to the Lord, like the preceding one. On the latter interpretation *nāta* is vocative: "O Lord!" On the former, *nāta-pāta* is one compound, "the feet of the Lord [of the Goddess]." This pāsuram describes the mind's never leaving Him; the next describes the self itself joining Him without separation.
+
+*Aṉpiṉum* denotes mental activity, but because that mental activity has assumed the form of love and because speech and bodily acts too are suffused by love, the Āḻvār says "love" rather than the colder term "meditation." Love here is bhakti.
+
+For yogins, meditation can be easier at night, when external contacts are reduced. During the day many encounters and duties create interruption. The Āḻvār therefore calls it "good day": even during that usually distracting period, remembrance continues. Readings corresponding to "the day joined with" or "and together with the day" are both transmitted. The conjunction may be carried forward to "evening."
+
+Some people spend night and day in innumerable unrelated activities and remember the Lord only at the two twilight junctions. The Āḻvār says that his condition is different: his mind clings to the feet at all times. Evening and morning are mentioned because śāstra especially designates them for worship, not because remembrance is confined to them. One may also construe "evening joined to night" and "morning joined to day," thereby covering every temporal transition. Another possible grouping says that some worship during daytime, evening, and morning and merely sleep at night, whereas he remains connected through night as well. All readings converge on uninterrupted attachment.
+
+"Having embraced and worn them without departure" presents the feet not only as a means but as the *prāpya*, the attainment itself. A variant form corresponding to *vīḷvu* is also recited, but the required sense remains "without falling away or separating."
 </details>
 </details>
 
@@ -17532,6 +23194,52 @@ attributes and 4
 
 निऩ्ऱते - spread or pervaded.
 manifestations)
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**अरङ्गम्** = तिरुवरङ्गत्तिले  
+**पॊऩ्ऩिसूऴ्** = काविरिसूऴ्न्द  
+**मेय** = नित्यवासम् सॆय्दरुळ्गिऱ  
+**पूवै वण्ण** = कायम्बूप्पोऩ्ऱ तिरुमेऩियैयुडैय  
+**माय!** = आच्चर्यबूदराऩ पॆरिय पॆरुमाऩे!  
+**केळ्** = (इव्विण्णप्पत्तैक्) केट्टरुळ वेणुम्;  
+**ऎऩ्ऩदु** = ऎऩ्ऩुडैयदु  
+**आवि ऎऩ्ऩुम्** = आत्मा ऎऩ्गिऱ  
+**वल्विऩैयिऩुळ्** = वलिय पाबरासियिले  
+**कॊऴुन्दु ऎऴुन्दु उळ्ळ** = (तेवरीर् विषयमाऩ अनुरागमागिऱ) कॊऴुन्दु किळर्न्दु उळ्ळ तेवरीरुडैय  
+**पादऴ् ऎऩ्ऩ निऩ्ऱु** = तिरुवडियॆऩ्गिऱ  
+**ऒण्सुडर् कॊऴुमलर्** = अऴगिय सुडर्मिक्क पुष्पत्तिले  
+**मऩ्ऩवन्दु पूण्डु** = स्तिरमाग वन्दु पडिन्दु  
+**ऎङ्गुम्** = तेवरीरुडैय विबूदिगळ् ऎल्लावऱ्‌ऱिलुम्  
+**वाट्टम् इऩ्ऱि निऩ्ऱदु।** = कुऱैयामल् वियाबिया निऩ्ऱदु
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+‘आऴ्वीर्! परम विलक्षणमाऩ इप्पडिप्पट्ट अबिनिवेसम् उमक्कु नम्बक्कलिल् उण्डाऩमै आच्चरियमायिरानिऩ्ऱदे! इदऱ्‌कु अडि ऎऩ्?’ ऎऩ्ऱु ऎम्बॆरुमाऩ् केट्टरुळ; वडिवऴगैयुम् सीलत्तैयुम् काट्टि तेवरीर् पण्णिऩ क्रुषि पलित्त पलमऩ्ऱेविदु ऎऩ्गिऱार्बोलुम्। काविरि सूऴ्न्द तिरुवरङ्गम् पॆरियगोयिलिले नित्यवासम् सॆय्दरुळ्गिऱ विलक्षणमाऩ तिरुमेऩि पडैत्त मायोऩे! उऩ्ऩुडैय अऴगालुम् सीलत्तालुम् ऎऩक्कुप् पिऱन्द रुसिविसेषत्तैक् केट्टरुळवेणुम्; उबगारम् सॆय्दरुळिऩ तेवरीर् मऱन्दॊऴिन्दालुम् नऩ्ऱियऱिवुडैय नाऩ् सॊल्लक् केट्क वेणुम्; सॊल्लुगिऱदु ताऩ् ऎऩ्ऩॆऩ्ऩच् चॊल्लुगिऱार्- ऎऩ्ऩदावि यित्यादियाल्। *ज्नानन्दमयस्वात्मा* ऎऩ्ऱु ज्ञास्वरूबियायुम् आनन्दस्वरूबियायुम् सास्त्रङ्गळुळ् सॊल्लप्पट्टिरानिऩ्ऱ आत्मा ऎऩ्ऩळविल् अप्पडिप्पट्टदऩ्ऱु; कॊडिय पाबरासिगळिऩ् पिण्डमे आत्म वस्तुवाग निऱ्‌किऱदॆऩ्ऩलाम्। अप्पडिप्पडट् ऎऩ् आत्मवस्तुविल् तेवरीरैप्पऱ्‌ऱिय अनुरागम् किळर्न्दु अव्वनुरागमाऩदु तेवरीरुडैय पादारविन्दत्तिले परिबूर्णमाग अवगाहित्तु तेवरीरुडैय स्वरूबरूबगुण विबूदिगळैयॆल्लाम् कबळीगरित्तु विळङ्गानिऩ्ऱदु ऎऩ्गिऱार् इव्वाऴ्वार्क्कु आवियॆऩ्ऱुम् वल्लिऩैयॆऩ्ऱुम् पर्यायम् पोलुम्। नैच्यानुसन्दान परमगाष्यै यिरुक्किऱबडि “*** ऎऩ्ऱ अनुसन्दानम् मुदिर्न्दबडि। तम्मुडैय आविक्कु वल्विऩै ऎऩ्ऱु पॆयरिट्टाऱ्‌पोल पगवत् विषयानुरागत्तिऱ्‌कुक् कॊऴुन्दु ऎऩ्ऱु तिरुनामम् साऱ्‌ऱिऩर्। ऎऩ्ऩ तावियॆऩ्ऩुम् वल्विऩैयिले कॊऴुन्दु ऎऴुन्ददाऩदु नॆरुप्पिले तामरै पूत्तदुबोलुम् ऎऩ्ऱ तिरुवुळ्ळन्दोऱ्‌ऱ अरुळिच् चॊल्गिऱबडि पारीर्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+O wondrous One of kāyā-flower hue who dwells in Raṅgam encircled by the Kāverī, listen! The tender shoot called my self, which lay buried within powerful karma, has risen. It came to the rich, radiant flower that stands as what is called Your sacred foot, wore it and remained in it; without any withering or contraction, it now stands everywhere in fullness.
+
+**Commentary:**
+
+When a seed is planted, a shoot emerges. The shoot's constituents were already present within the seed, yet they lay covered by other aspects of the seed so that their proper form was not visible. After planting, what was hidden becomes manifest. A shoot can mean a tender sprout, a young branch, and in another image even a flame.
+
+So too the Āḻvār's self had been enveloped by powerful merit and demerit. The Viṣṇu Purāṇa speaks of the conscious power being wrapped or covered by the force that binds the knower of the field. The self's true nature seemed almost destroyed beneath karmic concealment. Now that soul-shoot has risen free of the body-centered covering.
+
+It does not stop merely by emerging. It receives the fortune of reaching the Lord's foot, the luxuriant flower of beautiful, enjoyable radiance. It comes there, abides there, and "wears" that flower as its own adornment. Thereafter it no longer withers. "Without withering" means in particular that the contraction of knowledge characteristic of bondage is gone; the self stands with its nature fully manifest in both realms, wherever the Lord's glory is enjoyed.
+
+In this primary construction, the *āvi*, the self, is the shoot. Pāsuram 118 described *ananya-bhakti*: the heart embraced the feet and did not depart. Here the very nature of the self is described as joining those feet in inseparable affection.
+
+The earlier commentators preserve another construction. One can take "the self" itself rhetorically as "powerful karma," going even beyond the confessional statement "I am the abode of his offenses" and saying, "I am nothing but a mass of sin." Within that mass a new shoot rises: the attachment that has come to Tirumāl's feet. First it grasps the feet; through them it takes as favorable objects the entire divine body, the Supreme Self who is the support of that body, His qualities everywhere, and the vastness of His two *vibhūtis*. Thus devotion spreads everywhere without withering. The commentator allows this older interpretation while preferring the former in which the self itself is the shoot.
 </details>
 </details>
 
@@ -17726,5 +23434,122 @@ I seek refuge at the holy feet of Sri Thirumazhisai Piran. I seek refuge at the 
 216
 
 www.azhwar.org
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**उयक्कॊळ्** = (नम्बोल्वारै) उज्जीविक्कच् चॆय्बवऩाऩ  
+**मेगवण्णऩ्** = काळमेग निबच्यामऩाऩ पॆरुमाऩ्  
+**इऩ्ऱु** = इऩ्ऱैक्कु (निर्हेदगमाग)  
+**इयक्कु अऱाद पल् पिऱप्पिल्** = तॊडर्च्चिमाऱामल् नॆडुगच् चॆल्लुम्बडियाऩ पलवगैप् पिऱप्पुगळिऩिऩ्ऱुम्  
+**ऎऩ्ऩै** = अडियेऩै  
+**माऱ्‌ऱि** = माऱ्‌ऱुगैक्कुत् तिरुवुळ्ळम् पऱ्‌ऱि  
+**वन्दु नण्णि** = इङ्गेयॆऴुन्दरुळि नॆरुङ्गि  
+**तऩ्ऩिल् आय ऎऩ्ऩुळ्** = तऩ्ऩोडु अविगाबूदमाऩ ऎऩ्ऩुळ्ळे  
+**तऩ्** = तऩ्ऩुडैय  
+**मऩ्ऩुसोदि** = नित्य ज्योदिर्मयमाऩ तिव्य मङ्गळ विक्रहत्तै  
+**मयक्किऩाऩ्** = सम्च्लेषिप्पित्ताऩ्!  
+**आदलाल्** = इप्पडि पुरैयाऱक् कलन्दरुळुगैयाले  
+**ऎऩ् आवि ताऩ्** = ऎऩदु आत्म वस्तुवाऩदु  
+**इयक्कु ऎल्लाम् अऱुत्तु** = ऒऩ्ऱोडॊऩ्ऱु इणैन्दु किडन्द अवित्यादिगळै वेरऱुत्तु  
+**अऱाद इऩ्बम् वीडु:** = ऒरुनाळुम् मुडियाद इऩ्बमागिय मोक्षसुगत्तै  
+**पॆऱ्‌ऱदु** = पॆऱ्‌ऱादयिऱ्‌ऱु
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+स्वगदस्वीगारम्बोल् तोऱ्‌ऱुम्बडियऩ्ऱो कीऴ्प्पाट्टिल् अरुळिच् चॆय्दार्; अङ्ङऩऩ्ऱिक्के, परगदस्वीगारम् परिमळिक्कप्पेसुगिऱार्। इदिल् निर्हेदुगमागप् पॆरिय पॆरुमाळ् तम्मुडैय तिव्यमङ्गळ विक्रहत्तै ऎऩ्ऩुळ्ळे पिरियादबडि वैत्तरुळिऩबडियाले प्रदिबन्दग समूहङ्गळै यॆल्लाम् निच्चेषमागप् पोक्कि अन्दमिल् पेरिऩ्बमाऩ सगङ्गर्य साम्राज्यत्तैप् पॆऱ्‌ऱोऩॆऩ्ऱु उबागर स्मरुदियोडे तलैक्कट्टुगिऱार्। ऎऩक्कु अन्दादियाग निगऴ्न्दुवङ्द पलवगैप् पिऱविगळैत् तविर्त्तरुळ तिरुवुळ्ळम्बऱ्‌ऱि इऩ्ऱु निर्हेदुग क्रुबैयिऩाले नाळिरुन्दविडत्ते वन्दु किट्टित् तऩक्कु प्रगारबूसमाऩ ऎऩ्ऩुडैय ह्रुदयत्तिले तऩदु ज्योदिर्मयमाऩ तिव्यमङ्गळ विक्रहत्तैप् पिरिक्कवॊण्णादबडि ऎऩक्कु ऒरुक्षण कालमुम् सॆल्लादबडि पण्णियरुळिऩबडियाले इव्वात्म वस्तुवाऩदु ऒऩ्ऱोडॊऩ्ऱु पिणैन्दुगिडन्द अवित्यागर्मवासानारुसि प्रक्रुदि  स्र्बन्दङ्गळैयॆल्लाम् वेरऱ नीक्कि ऎञ्ञाऩ्ऱुम् इडैवीडिल्लाद विलक्षणानन्दरूबमाऩ कैङ्गर्य साम्राज्यमागिऱ मुक्तियैप् पॆऱ्‌ऱॊऴिन्ददॆऩ्ऱायिऱ्‌ऱु। (मयक्किऩाऩ्) मयक्कुसल् – अऱिवुगॆडुत्तलुम् कलत्तलुम्, इङ्गे, कलत्तल् तऩ्मऩ्ऩुसोदि – “अऩग ॥॥तेजा“ (सुन्दरबाहुदवम्) ऎऩ्ऩुम्बडि विलक्षणमाऩ तिव्यमङ्गळ विक्रहत्तै जोदि ऎऩ्ऱुम् सोदि ऎऩ्ऱुम् सॊल्लक्कडवदु “आदियञ्जोदियुरु“ ऎऩ्ऱारे नम्माऴ्वारुम्।
+</details>
+</details>
+
+<details><summary>उत्तमूर् वीरराघवाचार्यः (En)</summary>
+
+**Translation:**
+
+The cloud-hued Lord who takes the soul in order to raise it had, through an unbroken succession of many births, caused me to change from one condition to another. Now He came joyfully, approached, and within His own place that abides in me He overwhelmed me with His enduring radiance. Because of this act of His, my very soul has cut away every karmic disorder that had lodged in it and has attained the liberation of bliss that can never cease.
+
+**Commentary:**
+
+*Māṟṟi* recalls the expression "being born, changing again and again through many births." Since the Lord, as inner ruler and dispenser of karma, is the one who causes the changing sequence, the verb is causative: He has made the soul pass through changing births until now. One can also interpret "change me from birth" purposively, "intending to remove me from birth," even though the text uses the completed verbal form; Tamil sometimes permits such a construction.
+
+*Iṉṟu vantu* is also debated. Some interpret *iṉṟu* adverbially in the sense "without a cause supplied by me," emphasizing *nirhetuka* grace. The words can simply be divided "today/now, having come." Since *naṇṇi*, "approaching," follows, another attractive division is *iṉṟu uvantu*: "now, rejoicing, He approached." On this reading the phrase gives the loving motive of His approach, perhaps at the point where previously unknown merit or a gracious pretext has become manifest.
+
+The phrase *eṉṉil āya taṉṉuḷē* is especially subtle. Earlier teachers sometimes transpose it as *taṉ nilaiya eṉ uḷḷē*: "within me, who stand as His mode/body," that is, within my heart. *Nilaiya* is then taken to indicate *śarīra-ātma-bhāva*. They say that this helps disclose the Viśiṣṭādvaita meaning of statements such as *ahaṃ brahmāsmi*: the self belongs to Brahman as His body or mode, not by erasing the distinction between dependent self and Supreme Self. Once such unity-through-dependence is accepted, expressions such as "His standing within me" and "my standing in Him" can both be meaningful.
+
+Yet the words can also yield a satisfactory meaning without transposition. Scripture calls the body the "city of Brahman" and describes the heart as His palace: *daharaṃ puṇḍarīkaṃ veśma; daharo 'smin antarākāśaḥ* - "the small lotus is the dwelling; within it is the small inner space." Thus "His own inner place that is in me" can directly mean the heart. Or: "that which is established in me and supported by me" can refer to the body, within which the heart is the Lord's chosen interior dwelling.
+
+The Lord is present in every body as inner Self through His divine essence. But the special grace shown to the Āḻvār is more than that universal hidden presence. He also manifests the enduring radiance of His auspicious divine form and uses it to "bewilder" or enchant the Āḻvār. The phrase recalls the "inner light" cherished by yogins. The Lord's radiance abides in human bodies without discriminating in its ontological presence between yogin and non-yogin; what is special here is that He uncovers this hidden treasure to the Āḻvār and overwhelms him with it.
+
+Another interpretation construes the words as: "He, whose enduring radiance is His very form, mingled me within the condition belonging to Himself." *Mayakkal* can mean mingling as well as deluding; accordingly "He bewildered me" can signify that He caused His radiance to unite intimately with the Āḻvār's heart.
+
+"Bliss-liberation" states both halves of salvation. What is unwanted is removed and does not return; what is desired is obtained and does not cease. Pāsuram 119 already said "without withering," establishing the end of knowledge-contraction and distress. Here the positive fullness of bliss is added. Just as a Vedic sacrificer who has completed the rite may declare with certainty, "We have reached heaven; we have reached heaven," the Āḻvār speaks with firm assurance of the liberation and endless bliss he has obtained. The prabandha therefore closes not in uncertainty but in realized confidence grounded primarily in the Lord's own action.
+
+# Concluding Retrospect of the Commentary
+
+The commentator now surveys the architecture of the whole prabandha.
+
+In the first three pāsurams the Āḻvār taught the three great matters of *tattva*, *hita*, and *puruṣārtha*. He then described the Lord's various divine forms, His being the cause of the creation, maintenance, and dissolution of the entire universe, His superiority to Brahmā, Śiva, and the other deities, and the impossibility of any ordinary person adequately expressing such a Lord.
+
+Thereafter he began to relish the magnificence of the incarnations. He showed that even an apparently very small incarnation is filled with immeasurable majesty and extended the account of the Lord's descent all the way to *arcā*. He spoke widely of the greatness of the Haṃsa, Kūrma, Narasiṃha, Vāmana, Kṛṣṇa, and other incarnations.
+
+At one stage he lamented that none of those past manifestations seemed available for immediate experience. Finally he realized that the *arcā* form itself can be enjoyed now. Beginning with Tiruvēṅkaṭam, he took up Śrīraṅgam, Kuḍandai, and several other sacred places, describing the Lord's standing, reclining, and sitting postures.
+
+Seeing that the Lord had thus become supremely accessible and stood ready to grant the human goals all the way up to mokṣa, the Āḻvār was astonished that beings nevertheless drown in the ocean of the created world. He therefore undertook to instruct them. Keeping in mind the Veda, Purāṇas, and other authoritative sources, he taught at length and with great beauty: "Take refuge in the Lord of Śrī, who is superior to Brahmā and Rudra and is present in the accessible *arcā* form; be saved through bhakti or prapatti."
+
+After giving this teaching to others, he turned to submit his own certainty to the Lord. He declared that he would approach no deity apart from Him. He desired uninterrupted service in this very life; but if the obstacles inherent in embodied existence made such service impossible, he wished to attain the supreme abode and perform *kainkarya* there.
+
+He therefore examined the appropriate means, reflected that he was already possessed of devotion, and asked to attain the Lord through some effective means without another birth. Having made this request, he began to conclude the prabandha. He prayed that the Lord forgive whatever offense had entered the hymn, consoled his own mind, and finally declared how he would cross the ocean of becoming, enter the ocean of supreme bliss, and shine with expanded knowledge, power, and joy.
+
+The ability to reject contrary doctrines and to clarify in detail the truths concerning the Supreme Reality and the saving means shines with special brilliance in this Āḻvār.
+
+# Concluding Sanskrit Śloka
+
+### Original Text
+
+अनर्घ भक्तिभावित श्रुतिस्मृति प्रकृष्ट धी-  
+महिष्ठ भक्तिसारसूरि सूक्तयः सुदुर्ग्रहाः ।  
+अथापि भव्यदेशिक प्रसत्ति दर्शिते पथि  
+स्थितो विमृश्य साध्विति व्यधत्त वीरराघवः ॥
+
+### IAST Transliteration
+
+*anargha-bhakti-bhāvita-śruti-smṛti-prakṛṣṭa-dhī-*  
+*mahiṣṭha-bhaktisāra-sūri-sūktayaḥ sudurgrahāḥ |*  
+*athāpi bhavya-deśika-prasatti-darśite pathi*  
+*sthito vimṛśya sādhv iti vyadhatta vīrarāghavaḥ ||*
+
+### English Translation
+
+The inspired utterances of the eminent Bhaktisāra Sūri, whose exalted intellect was steeped in priceless devotion and in Śruti and Smṛti, are exceedingly difficult to grasp. Nevertheless Vīrarāghava, standing upon the path shown through the favor of worthy teachers, reflected upon them and composed this exposition, judging it to be sound.
+
+# Colophon
+
+### Original Text
+
+ஸ்ரீரங்கராமாநுஜ மஹாதேசிகன் திருவடியான உத்தமூர் வாத்ஸ்ய வீரராகவாசார்யன் இயற்றிய  
+திருச்சந்தவிருத்தப்ரபந்தரக்ஷை  
+முற்றிற்று.  
+திருமழிசையாழ்வார் திருவடிகளே சரணம்.  
+ஆழ்வார் எம்பெருமானார் தேசிகன் திருவடிகளே சரணம்.  
+சுபமஸ்து.
+
+### IAST Transliteration
+
+*śrīraṅgarāmānuja mahādēśikaṉ tiruvaṭiyāṉa uttamūr vātsya vīrarāghavācāryaṉ iyaṟṟiya*  
+*tiruccantavirutta-prabandha-rakṣai*  
+*muṟṟiṟṟu.*  
+*tirumaḻisaiyāḻvār tiruvaṭikaḷē caraṇam.*  
+*āḻvār emperumāṉār tēśikaṉ tiruvaṭikaḷē caraṇam.*  
+*śubham astu.*
+
+### English Translation
+
+Thus ends the *Tirucchanda Virutta Prabandha Rakṣā* composed by Uttamūr Vātsya Vīrarāghavācārya, servant at the sacred feet of Śrī Raṅgarāmānuja Mahādeśika.
+
+The sacred feet of Tirumaḻisai Āḻvār alone are refuge.  
+The sacred feet of the Āḻvārs, Emperumānār, and Deśika alone are refuge.  
+May there be auspiciousness.
 </details>
 </details>

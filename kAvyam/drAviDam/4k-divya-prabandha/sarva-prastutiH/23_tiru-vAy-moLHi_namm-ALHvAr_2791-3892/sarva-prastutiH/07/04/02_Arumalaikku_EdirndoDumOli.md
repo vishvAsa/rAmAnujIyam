@@ -33,6 +33,20 @@ and the loud sound of the snake Vasuki all spread everywhere.
 
 द्रम अलॆगळॊन्दिगॆ हिन्दॆयू मुन्दॆयू तूगुत्ता, अल्लल्ले सुत्तुत्तिरलु उण्टागुव शब्दवू अन्दु केळिसितु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+सर्वेश्वरेण विबुधोत्सवसन्थ का के दिव्यामृतार्जनविधौ सरितो गिरींस्तान् । प्रत्युद्गता इति च वासुकिमन्दरोत्था मन्थे च शब्दसरणिर्महती महाब्धौ ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+During the festive days when the great Sire for Devas gave  
+The nectar from the ocean churned, the great noise came  
+Of rivers bound for the ocean running back to the mountains,  
+Of the mighty snake rustling round the gigantic mountain  
+And of the oceanic water whirling round and round.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३४८७ - ०२</summary>
@@ -63,7 +77,7 @@ and the loud sound of the snake Vasuki all spread everywhere.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
 
@@ -79,6 +93,7 @@ and the loud sound of the snake Vasuki all spread everywhere.
 [^4_2_2]: असारम् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
 
@@ -86,7 +101,6 @@ and the loud sound of the snake Vasuki all spread everywhere.
 
 + सर्वेश्वर ने देवताओं के सन्तोषार्थ जब समुद्र का मथन किया उस समय नदियों के अपने उद्भव स्थल पर्वत की ओर उल्टे लौटने की ध्वनि, वासुकिनाग को मन्दराचल में लपेट कर मथने की सरसरध्वनि तथा समुद्र के दाएँ-बाएँ घूमने से उत्पन्न ध्वनि होने लगी ॥ २ ॥
 
-</details>
 </details>
 </details>
 
@@ -129,5 +143,23 @@ and the loud sound of the snake Vasuki all spread everywhere.
 पॆरिय मलैयैक् कडलिल् नुऴैत्तबोदे कडल् विम्मि आऱुगळॆल्लाम् तिरुम्बि ओडत् तॊडङ्गिऩ। वासुगियैच् चुऱ्ऱि इऴुत्तुक् कडैयुम् पोदु सरसर वॆऩ्ऱ ऒलि उण्डायिऱ्ऱु। वासुगि तेयविल्लै। मलै तेय्दलुऱ्ऱदॆऩवायिऱ्ऱु। इडम् वलमाग मलै सुऴलुम् पोदु ताऴि पोऩ्ऱ कडलिऱ् कडैवदालाऩ ओसै अदऩ् पिऩ् आयिऱ्ऱु। इत्तगैय ऒलिगळॆल्लाम् ऎङ्गुम् परवुम्बडि ऎऩ् अप्पऩ् ऎऩ्ऩ पिरयासै ऎडुत्तुक् कॊण्डाऩ्। अमुदम् कॊळ्वदऱ्काग इव्वॊलिगळ् उण्डाम्बडि अवऩे विरैवागक् कडैयविल्लैयागिल् साऱु पडुमो ऎऩ्ऱबडि।  
 साऱुबड। मऱ्ऱ नीर् असारमाम्बडि। साऱु उत्सवम्, तेवदैगळुक्कु सन्दोषम्, अदु उण्डाग ऎऩवु मुरैप्पर्। (२)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र॥ अर्तृ - सर्वॆश्वरनु शालु पड- महोत्सववु उण्टागु वन्तॆ, अमुदम् कॊण्ण - (समुद्रमथनमाडि) अमृतवन्नु तन्दु 
+TI 
+170 
+62 
+सप्तम शतक. 
+कॊट्ट, नानु-कालदल्लि (आ मथनवेगदिन्द) आडु नदिगळु, मलैक्कु- (तम्म उत्पत्ति स्थानवाद) पर्वतगळन्नु कुरितु, ऎदर्‌न्नु ओडुम्- अभिमुखवागि ओडुत्तिरुव, ऒलि-घोषवू, अरवु - वासुकिय ऊ - शरीरवन्नु, कुलाय् - सुत्ति, मलै -मन्दरपर्वतवन्नु, तेय कुम-ऎळॆदु कडॆयुव, ऒलि-घोषवू (मथनदिन्द) कडल् -समुद्रवु, मातु -बदलायिसि अल्लोलकल्लोलवागि, शुनु अ किन - सुळिगळिन्दलू अलॆगळ परस्पराघातगळिन्दलू उण्टागिरुव, ऒलि-घोषवू (उण्टादवु).
+
+ता॥ (समुद्रमथनद वैभववन्नु वर्णिसुत्तारॆ) देवतॆगळिगॆ महोत्सववुण्टागुवन्तॆ समुद्रमथनवम्माडि सर्वेश्वरनु अमृत वन्नु तन्दुकॊट्टाग नदिगळु आ मथन वेगदिन्द तम्म उत्पत्ति स्थान वाद पक्वतगळन्नु कुरितु हिन्दक्कॆ ओडुव घोषवू, वासुकिय शरीर वन्नु सुत्ति मनरपर्वतन्नु समुद्रदल्लिट्टु कडॆयुव घोषवू समुद्रदनीरु अल्लोलकल्लोलवागि सुळिगळिन्दलू अलॆगळ परस्परा घातगळिन्दलू उण्टागुव घोषवू-इवुगळॆल्ला एककालदल्लि उद्भविसिदवु. 
+तानत्तवे. पिन्नु म
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+When the momentous churning of the Milk-ocean took place, so great was the upheaval of the ocean that the rivers bound for the ocean were repulsed so fast that they had to swirl back to the mountains whence they sprang. And then, there was the mighty serpent, Vāsukī functioning as the rope churning the great mountain, making all the noise that the tremendous friction could produce; and to cap it all was the roaring of the oceanic water whirling with great momentum. What an astounding scene indeed! It is even more astonishing that the Āḻvār could visualise it in such graphic details at this distance of time. As already mentioned elsewhere, the Lord assumed multifarious roles in this breath-taking project.
 </details>
 </details>

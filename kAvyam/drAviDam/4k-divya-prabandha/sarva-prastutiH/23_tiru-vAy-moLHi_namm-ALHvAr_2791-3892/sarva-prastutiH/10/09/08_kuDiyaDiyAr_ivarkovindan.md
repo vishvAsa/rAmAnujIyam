@@ -33,6 +33,23 @@ with towers and tall beautiful walls where flags fly.
 
 वैकुण्ठक्कॆ होगुत्तिरुव ई भागवतरु गोविन्दनिगॆ सेरिद दासर कुलदवरु ऎन्दु सन्तोषपट्टरु. अवरन्नु स्वागतिसलु सालुसालागि निन्त किरीटधारिगळाद नित्यसूरिगळु प्रीति यिन्द उपचरिसिदरु. इवरु बरुमदन्नु ऎदुरुनोडुत्तिद्द नित्यसूरिगळु नोडुत्तिरुवन्तॆये आ भागवतरु वैकुण्ठवन्नु सेरुमदक्कागि अन्दवाद ध्वजगळिन्द अलङ्करिसल्पट्ट ऎत्तरवाद प्राकार गळु गोपुरगळु इरुव स्थळवन्नु समिपिसिदरु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+गोविन्द बक्तनिवहा इति कीर्तिता  
+र्दिव्य 3 किरीटसहितैरभिगळु तपै1 । श्रीमाधवस्य परमं मेव गन्नुं  
+तदॆ पुरं रुचिरकेतुयुतं प्रतिष्टाः ॥  
+नवम दशक.
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+The crowned denizens of Heaven spared no pains  
+And came forward to welcome these devotees, from generations,  
+Of Lord Kōvintaṉ, when they did the main entrance gain  
+Of ‘Vaikuntam the abode of Mātavaṉ of form exquisite,  
+Bound by stately walls which lovely banners decorate.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८७८ - ०८</summary>
@@ -58,7 +75,7 @@ with towers and tall beautiful walls where flags fly.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
 
@@ -73,6 +90,7 @@ with towers and tall beautiful walls where flags fly.
 'कुलदासा एते गोविन्दस्ये'ति किलात्रोक्तम् । एते विभवेष्व् आश्रयं कृतवन्तः, एते ऽभिमत-स्थलेष्व् आश्रिता' इति हि ते श्लाघेरन् । किरीटवत्सु दिविषत्सु — स इव महनीयतायां न्यूनारहिताः खल्व् एतान् आद्रियेरन् । किरीटं तेषामस्य च तुल्यं चेद् वैलक्षण्यं कथम्? इति चेत्, स रक्षणस्य किरीटं धृत्वा तिष्ठेत्, एते दास्यस्य किरीटं धृत्वा तिष्ठेयुः । पर्यायेण पर्यायेणाभिमुखम् आगच्छत्सु — 'यत्र पूर्वे साध्याः(पुरुषसूक्ते ।)' इति 'दासानां संघैर् (स॰ २.३.१०)' इति चोक्त-प्रकारेण — स्वेषाम् उद्देश्यभूतानाम् उद्देश्या भवन्ति किलैते । ध्वजेत्यादि — एत आगच्छन्तीति, ध्वजैर् अलंकृतानाम् औन्नत्यवतां परमपदस्य सीमाभूतानां श्रीप्राकाराणां श्रीगोपुराणां च समीप आगताः । विग्रहवन्-माधव — 'युवेव वसुदेवो ऽभूद् (वि॰ पु॰ ५.२०.५२)' इति — कंसवधाद् अनन्तरं पुत्रं पश्यन् वसुदेव इव देवकीव च, स्वामिनो दर्शने चक्रवर्तीव च 'पुनर् युवेवे' (रा॰ अ॰ १२.१०३) त्युक्तः । विग्रहवन्-माधव-वैकुण्ठ-प्रवेश-समये — स्वेषाम आगमनेन संजातेन हर्षेण नव्यतां प्राप्तेन विग्रहेण युक्तस्य श्रियः पत्युः परमपदे प्रवेष्टुम् आगत्य सन्निहिता इत्य् अनन्तरं स्वस्य श्रीलक्ष्म्याश्च श्रीविग्रहो ऽतिविलक्षणो भवेदिति भावः ॥ ८ ॥
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
 
@@ -80,7 +98,6 @@ with towers and tall beautiful walls where flags fly.
 
 + सुन्दर दिव्यमङ्गल विग्रह से विशिष्ट लक्ष्मीनाथ के श्रीवैकुण्ठ में प्रवेश करने के लिये (मुक्तों के) ध्वजाओं से अलंकृत ऊँचे प्राचीरों से युक्त गोपुरों के समीप पहुँचने पर, दिव्य किरीटधारी नित्य- सूरिगण, क्रमशः 'ये तो गोविन्द के वंशपरम्परा से भक्त हैं' यह कहते हुए स्वागत करने लगे ॥ ८ ॥
 
-</details>
 </details>
 </details>
 
@@ -121,5 +138,19 @@ with towers and tall beautiful walls where flags fly.
 'आदियञ्जोदियुरुवै इङ्गु वैत्तु अङ्गुप् पिऱन्द नम्बॆरुमाऩुडैय मुयऱ्सि पलित्तदु अवऩुक्कुक् कुडियडियराऩवर् इङ्गे वरुगिऩ्ऱऩर्। उबय विबूदि नादऩॆऩ्बदऱ्काग मुडिसूडिय पिराऩुक्कु अडिमैक्काग अनादि कालमाग मुडिसूडिय नाम् अवर्गळै नम्बिराऩ् तिरुवुळ्ळमुगक्कुम्बडि ऎदिर्गॊळ्ळ वेण्डुम्' ऎऩ्ऱु नित्य सूरिगळ् ऒऩ्ऱु सेर्न्दु मुडिवु सॆय्दु ताम् वगुत्तुक् कॊण्ड मुऱैबडि सिलर् पिऩ् सिलराग वन्दु, नित्यम् ऎङ्गळाल् अऩुबविक्कप्पडुम् (मादवऩ्)-पिराट्टियुम् पॆरुमाऩुम् इप्पोदु तेवरीर्गळुडैय सेर्त्तियै ऎदिर्बार्त्तुप् पुगर्गॊण्ड तिव्य मेऩियराऩार्गळ्। मदिळ्गोबुरमॆल्लाम् 'कॊडि मुदलिय अणिगळ् अणियप्पॆऱ्ऱऩ ऎऴुन्दरुळवेणुम्' ऎऩ्ऱु वरवेऱ्क, अदऩ्मेल् विरैन्दु वैगुन्द नगरत्तिऱ्कु वॆळियिलिरुक्कुम् कोबुरत्तिऩ् अरुगिऱ्कु मुक्तर्गळ् सॆऩ्ऱऩर् ऎऩ्ऱबडि।  
 कोबुरम्। परमबदत्तिऱ्कुम्, अङ्गुळ्ळ जऩबदम्-तेसम् ऎऩ्गिऱ पागत्तिऱ्कुम्, अदऱ्कुळ्ळाऩ नगरत्तिऱ्कुम् वैगुन्दमॆऩ्ऱु पॆयराम्। अङ्गे जऩ पदत्तिऱ्कु मुऩ्ऩिरुक्कुम् कोबुरम् पॆरिय कोबुरम्। अदु इङ्गे करुदप्पॆऱुमॆऩ्बर्, नॆडुमदिळ् ऎऩ इरुप्पदाल् नगरत्तिऱ्के मदिट्चुवर् प्रसित्तमल्लदु तेसत्तिऱ्कु मदिट्चुवर् प्रसित्तमल्लवागैयाल् नगराबुरमे इङ्गु करुदप् पॆऱुम्। पॆरिय कोबुरमॆऩ्बदुम् अदेयागुम्। तिरुवन्दादिगळिल् ऒऩ्ऱु पॆरिय तिरुवन्दादियावदुबोल् कोबुरङ्गळिल् पॆरिय कोबुरम् अदु। इप्पडि नगरगोबुर मॆऩ्ऱु परमबदसोबाऩत्तिऱ्किणङ्गि उरैप्पर्। वडिवुडै ऎप्पोदुमे अगुमारयुवावायिरुप्पिऩुम् पिराऩ्, तऩ्मक्कळिल् सिलराऩ जीवर्गळ् मुक्तराय् नॆरुङ्गुवदु तॆरिन्दु प्रीदियिऩाल् इप्पोदे इळमैप् पुदिदागप् पॆऱ्ऱवऩ् पोलाऩाऩ्। इङ्गे, कंसवदत्तिऱ्कुप् पिऱगु कण्णऩैक् कण्णागक् कण्डु कळित्त वसुदेवर् विषयमाऩ, महोत्सवमिवासात्य पुत्रानन विलोगनम् | युवेऩ वसुदेवोšपूत्विहायाप्यागदाम् जराम्। ऎऩ्बदैयुम्, इरामऩैक् कण्डु कळित्त तयरदऩे सॊऩ्ऩ ‘अहम् पुनर्देवगुमार रूबम् अलङ्गुदम् तम् सुदमाव्रजऩ्दम्। नऩ् तामि पच्यऩ्ऩबि पवामि त्रुष्ऱ्ऱुवैव पुऩर्युवेव ‘ऎऩ्ऱ च्लोगत्तैयुम् उदाहरिप्पर् इन्द इरण्डाम् च्लोगत्तिले तयरदऩ् करुत्तिल् इल्लामऱ्पोऩालुम् वेऱॊरु पॊरुळुम् तोऱ्ऱुम्। रामऩैप् पार्त्त नाऩ् वसुदेव कुमाररूबऩाऩ कण्णऩैक् कण्ड नन्द(कोब)ऩ् पोल् युवावागिऱेऩ् ऎऩ्बदु, इप्पडि मुक्तर्गळ् वैगुण्ड कोबुरम् कुऱुगिऩदु कूऱप्पॆऱ्ऱदु।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+ता॥ इवरु गोविन्दनिगॆ दासभूतरॆन्दु दिव्य किरीटधारिगळाद नित्यसूरिगळु तम्म तम्म स्थानगौरवक्कॆ अनुगुणवागि अभिमुखरागि बरलु, दिव्यमण्ण विग्रहयुक्तनाद श्रियःपतिय वैकुलोकदल्लि प्रवेशिसुवुदक्कॆ तक्क ध्वजगळिन्द अलङ्करिसल्पट्ट उन्नत प्राकार गळुळ्ळ गोपुरगळॊळगॆ इवरु प्रवेशिसिदरु.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The ‘Nityas’, in Heaven, now come forward, in their strength, to greet the devotees from Earth, of Lord Govinda, who were enthralled by His amazing simplicity and loving condescension, during His advent on Earth. The venue where the two groups meet is just outside the main entrance to Heaven (Śrī Vaikuṇṭa). It may be noted that, while the previous song reflected the Lord’s glory in His ‘Arcā’ (iconic) manifestation, this song highlights the Lord’s trait of amazing simplicity, freely exhibited by Him during His ‘Vibhava’ (incarnate) state on Earth, the only place where this great trait of His could shine most.
+
+\(ii\) The Lord (Śrīman Nārāyaṇa), ‘Nityas’ (Eternal Heroes) and ‘Muktas’ (Released Souls) are all decorated with crowns. But there is a difference; the Lord’s crown betokens His sovereignty, His role as the Protector of one and all, while the crowns of others are their badges of śeṣatva (servant-hood) or dedicated service unto the Lord.
+
+\(iii\) The Heaven wears a festive look, with festoons and banners, hung across and lovely wall-decorations. Even the exceedingly charming Lord and the Divine Mother shine with special lustre, at the sight of these spiritually regenerated souls, reclaimed at long last. It is said that, when Vasudeva and Devakī saw Kṛṣṇa after Kaṃsa was slain, they looked years younger, overwhelmed with joy. King Daśaratha felt rejuvenated whenever he saw or thought of Rāma. Actually, the king gave expression to this sentiment, in the course of his lusty pleadings with the unrelenting Kaikeyi not to insist upon Rāma being sent into exile. (Vālmīki Rāmāyaṇa 11.12.103).
 </details>
 </details>

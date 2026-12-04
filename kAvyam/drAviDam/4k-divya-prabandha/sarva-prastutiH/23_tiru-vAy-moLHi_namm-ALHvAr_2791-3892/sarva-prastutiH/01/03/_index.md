@@ -4,6 +4,14 @@ title = "+०३ पत्तुडैयडि यवर्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+बन्धार्हत्वात् स्व-भक्तैर्, अधिकतर-गुणानन्त-दिव्यावतारात्  
+सर्वेष्व् आसक्तिमत्त्वात्, नत-**सुगमतया** स्व-**प्रबोध-प्रदत्वात्** ।  
+ख्याताभिख्यादि-चिह्नात् स्व-रुचि-**वितरणात्** सर्व-कालाश्रयत्वात्  
+शर्वादेः स्वाङ्ग-**दानात्**, **प्रहित**-पदतया ऽनन्त-**सौलभ्यम् आह** ॥ (1-3) 13
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 दूर-स्थम् अप्य् अथ मुनिः कमला-सहायम्  
@@ -41,7 +49,7 @@ title = "+०३ पत्तुडैयडि यवर्"
  अवतारङ्गळै मुऩ्ऩोट्टुक्कॊण्डु, अवतारङ्गळिलुम् नीर्मैक्कु ऎल्लैयाऩ कृष्णावतारत्तिले इऴिन्दु, अदुदऩ्ऩिलुम् परत्वत्तोडु ऒक्कच् चॊल्लाऩ निलैगळैक् कऴित्तु, नवनीदसौर्य नगरक्षोभत्तिले अगप्पट्टु इळमणऱ्पाय्न्दु, “ऎत्तिऱम्” ऎऩ्ऱु मोहित्तुक्किडक्किऱार्; परत्वत्तै अनुसन्धित्तार्, तॆळिन्दिरुन्दु परोपदेशम् पण्णिऩार्; सौलभ्यत्तै अनुसन्धित्तार्, “ऎत्तिऱम्” ऎऩ्ऱु मोहित्तुक् किडक्किऱार्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ३</summary>
 
@@ -53,6 +61,7 @@ title = "+०३ पत्तुडैयडि यवर्"
 [[P69]]
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ३</summary>
 
@@ -61,7 +70,6 @@ title = "+०३ पत्तुडैयडि यवर्"
 श्रीराम-कृष्णादि अवतार काल में भगवान् के परत्व एवं सौलभ्य - ये दोनों गुण, प्रकाशित होते हैं । सेतुबन्धन गोवर्धनोद्धारण, जटायु-पूतनामोक्ष आदि प्रसङ्ग' में परत्व प्रकाशित हुआ है, तथा माखनचोरी, दामोदर लीला आदि प्रसङ्ग, सौलभ्य के प्रकाशक हैं । परमात्मा में केवल परत्व ( सर्वेश्वरत्व) प्रकाशित होने पर उन्हें दुर्लभ समझ कर, कोई अधिकारी ही न मिलते; तथा केवल सौलभ्य भी तिरस्कार का हेतु बन जाता । अतः आश्रयण सौकर्य के लिए दोनों गुणों का प्रकाश अत्यावश्यक है । इसी निमित्त राम कृष्णादि अवतार लेकर वे प्रभु, अति सुलभ बनते हैं, जिससे आश्रयण भी सम्भव होता है ।
 भगवान् के परत्व का अनुभव, चिरकाल तक किया जा सकता है, जबकि कोमल चित्त रसिक भक्तों के लिए सौलभ्य का चिन्तन भी असह्य प्रतीत होता है । ऐसे भक्तों में अग्रगण्य श्री शठकोप सूरि, 'सहस्रगीति' के पूर्व दो दशकों में भगवान् के परत्व का अनुभव कर परोपदेश करते रहे; जबकि तृतीय दशक के आरम्भ में ही श्रीकृष्णावतार की माखन चोरी एवं दामोदर लीलारूपी सौलभ्य का अनुभव कर मूर्छित हो गये और छः महिने तक उसी व्यामोह में निमग्न रहे ।
 
-</details>
 </details>
 
 <details><summary>Rangaswami - ईडु (en - प्रवेशम्)</summary>
@@ -152,5 +160,10 @@ The Commentator, after elaborately delineated the above said truth, by criticall
 
 [[P364]]
 </details>
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+In the first decad of this centum, the Āḻvār spoke of the Super-eminent glory of the Lord and, in the very next decad, he exhorted the worldlings to turn their minds God-ward and get absorbed in Him, with whole-hearted devotion. But then, they felt that they were no better than the man, lame of both hands, being required to mount an elephant. Now, in this decad, the Āḻvār puts them at ease by depicting the disarming simplicity of the Lord, like unto an elephant making itself so pliable as to enable even such a lame man to mount it easily. Speaking about the Supreme Lord’s easy accessibility (saulabhya), the Aḻvār at once conjures up the vision of His being tied down to a mere pounder, when He, as Kṛṣṇa, the cowherd boy, got caught in the act of stealing butter—the very antithesis of His transcendent glory as the consort of Śrī Mahā Lakṣmī, residing on His winsome chest. Oh, what a contrast and what an amazing simplicity, which literally struck the poet dumb, nay, sent him into a deep trance, lasting six months! Here is an episode of episodes, melting down the hearts of the true devotees into running rivulets. As Śrī Vedānta Dēśika says, in his rapturous composition ‘Yādavābhyudaya mere contemplation of this episode leads to our release from bondage.
 </details>
 </details>

@@ -34,6 +34,25 @@ that he does out of love for the earth goddess?
 
 पवडिसि योगनिद्दॆयल्लिरुवन्थ, निन्तु अळॆदुकॊळ्ळुवन्थ, महावराहनागि कडल अडियल्लि प्रवेशिसि, हिडिदु इडुवन्थ, तन्न ऒळगडॆये मरॆमाडि इट्टुकॊळ्ळुवन्थ, मत्तु हॊरक्कॆ हाकुवन्थ, विस्तारवाद दॊड्ड तोळुगळिन्द पूर्तियागि भूमि ऎम्ब कन्यॆयन्नु आलिङ्गिसुवन्थ, सर्वेश्वरनु माडुत्तिरुव हिरिय कार्यगळन्नु यारु कण्डुकॊळ्ळुत्तारॆ? 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+E  
+शां गतोपविशन्नपि चात्र तिर्ष्ट पादेन चाक्रमणतो७पि वराहवेषात् ।  
+चापि जठरे पृथिवीं दधान  
+उद्द  
+७प्याक्लिष्ट बाहुभिर  
+बहुधा७ मुग्धः ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Lying, sitting and standing, measuring the worlds,  
+Getting into the waters deep and lifting up the Earth,  
+As the Boar gigantic, holding with Him all the worlds  
+And then spitting them out, embracing dame Earth  
+On His broad shoulders complacent, who can comprehend His love for Mother earth?
+</details>
 </details>
 
 <details><summary>मूलम् - DP_२९८६ - ०७</summary>
@@ -111,7 +130,7 @@ that he does out of love for the earth goddess?
 (उमिऴुम्) “इवै ऎऩ्बट्टऩ” ऎऩ्ऱु पार्क्कैक्कागप् पिऩ्ऩै वॆळिनाडुगाण उमिऴुम्। (तडम्बॆरुम् तोळारत् तऴुवुम्) मिगप्पणैत्त तिरुत्तोळ्गळाले, आरुम्बडियागत् तऴुवुम्। (पारॆऩ्ऩुम् मडन्दैयै) श्रीभूमिप्पिराट्टियै। भूमियै प्रकारमागवुडैयळागैयाले तद्वाचक चब्दत्ताले सॊल्लुगिऱदु। तऩ् विभूतियिऩुडैय रक्षणम् ऒरुदलैयाऩाल् अवऩ् पडुम् पाट्टै अनुसन्धित्तु ह्रुष्टैयाय्, अदुक्कु अभिमानिऩियाऩ श्रीभूमिप्पिराट्टि अणैक्कुम्; अत्ताले ताऩुम् ह्रुष्टऩाय् अणैया निऱ्कुम्। (माल्) सर्वाधिकऩाऩ सर्वेश्वरऩ्। (सॆय्गिऩ्ऱ माल्) अवऩ् एऱुगिऱ पिच्चै। (आर् काण्बारे) ऒरुवराले “इव्वळवु” ऎऩ्ऱु परिच्छेदिक्कलायिरुन्ततो?
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
 
@@ -129,6 +148,7 @@ that he does out of love for the earth goddess?
 भूमिसंज्ञस्त्रियम् - श्री-भूमि-देवीम्। भूमि-प्रकार-कत्वात् तद्-वाचक-शब्देनोच्यते। स्व-विभूति-रक्षणे उपस्थिते, तद्-वस्थाम् अनुसन्धाय हृष्टा तद्-अभिमानिनी श्री-भूमि-देवी। आलिङ्गेत् - तेन स्वयम् अपि हृष्ट आलिङ्गेत्। स्वामिना - सर्वाधिक-सर्वेश्वरेण। क्रियमाण-व्यामोहम् - तदारूढोन्मादम्। को वा पश्यति - केनाप्य् एतावान् इति परिच्छेदस्य योग्यो ऽस्ति किम् || ७ ||
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
 
@@ -136,7 +156,6 @@ that he does out of love for the earth goddess?
 
 + भगवान्, शयन कर, बैठकर, खड़े होकर अपने चरण से नापकर, एवं वराहरूप धरकर प्रलयसागर में प्रवेश करके भूदेवी का उद्धार करते हैं । तथा उन्हें अपने उदर में सुरक्षित रखकर, पुनः बाहर निकालते हैं; एवं अपनी लम्बी भुजाओं से वे आलिंगन करते हैं । इस प्रकार श्रीप्रभु के द्वारा, भूदेवी के प्रति किये गये व्यामोह को, पूर्णरूप से कौन जान सकता है । (उपर्युक्त व्यापार से भगवान् का, भूमिनायकत्व एवं परात्परत्व, स्पष्टतः परिलक्षित होता है ।) ॥ ७ ॥
 
-</details>
 </details>
 </details>
 
@@ -179,5 +198,47 @@ that he does out of love for the earth goddess?
 आर् काण्बर्? - यार् अळविट्टऱियवल्लर् ?  
 किडन्दिरुन्दु निऩ्ऱु। किडत्तल् मुदलाऩ ऎल्लावगै स्पर्समुम् पूमिक्कु पोक्यमाम्। इरामबिराऩ् समुत्रराजऩैक् कुऱित्तु सयऩित्तदु, काट्टिल् आच्रमत्तिल् वीऱ्ऱिरुन्ददु, रावण वदत्तिऱ्कुप् पिऱगु प्रह्मादिगळ् तुदिक्क निऩ्ऱदॆऩ्बर्। इदु उदारण मात्तिरम्। अर्च्चै उळ्बड मत्स्यादि- ऎल्ला अवदारङ्गळिलुम् ऎल्ला वगैयुमाऩ किडत्तल् इरुत्तल् निऱ्ऱलॆऩ्ऱवऱ्ऱैक् कॊळ्ग, अळत्तल् तिरिविक्रमावदारत्तिल्। अदुबोल् सिल इडङ्गळिले मऩैयळत्तल्; विळैयाट्टुक्काग इडमळत्तल् पोऩ्ऱवऱ्ऱैयुम् कॊळ्ग। इडन्ददुम्, तऴुवुदलुम् वराहावदारम् ऒऩ्ऱिले ऎऩ्ऱु केऴला ऎऩ्ऱार्। पारॆऩ्ऩुम्। पार्-पूमि। इच्चॊल् इदऱ्कु अबिमाऩि तेवदैयाऩ पूमिप् पिराट्टियैच् चॊल्लुगिऱदु। इऩि किडत्तल् मुदलाऩवै पूमि विषयमॆऩ्बदु स्पष्टमागैयाल्, मडन्दैयैत् तऴुवुम्; तऴुविक्कॊण्डु, पार्- ऎऩ्ऩैक् काण् ऎऩ्ऩुम्-ऎऩ्ऱु वेण्डुगिऱाऩ् ऎऩ्ऩवुमाम्। किडन्दिडुम् इत्यादिगळै विऩैमुऱ्ऱाक्कामल् विसेषणमागवुम् कॊळ्वदाम्। (७)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र । किडन्नु - समुद्रतीरदल्लि (दारिगोस्कर) दर्भशयनदल्लि मलगियू, इरुु-चित्रकूटदल्लि इद्दु वासमाडुत्तलू, निन्नु रावण वधानन्नर देवता सान्निध्यदल्लि बिल्लन्नु हिडिदुकॊण्डु निन्तू (अथवा अर्चावतारदल्लि शयनमाडि, कुळितू, निन्तू), अळन्नु-त्रिविक्रम नागि लोकगळन्नु अळॆदू, कॆलाय वराहरूपियागि, कि- प्रळय महाजलद कॆळगॆ, पुक्कु-प्रवेशिसि, इरडुम्-भूमियन्नु कित्तु ऎत्तियू, तन्नु -तन्न उदरदल्लि करक्कुम् मरॆसि इट्टु कॊण्डू, उमि ऎम्-उगिदू (पुनः आविर्भविसुवन्तॆ माडिय), तडम् निशालवाद 
+अष्टम दशक. 
+3 
+203 
+पॆरुव तोळ्-महाभुजगळु, आर-तुम्बुवन्तॆ, तुवुम्-आलिङ्गन माडियू, (ईप्रकार) पारॆन्नुव-भूमियॆम्ब, मडक्कि- देवि यन्नु, माल्-ईश्वरनु, शॆयन - माडुव, माल्-मोहनकृत्य वन्नु, काणार्-तिळियबल्लवरु, आर्- यारु ?
+
+ता॥ मलगियू, कुळितू निन्तू कालिनिन्द अळॆदू, वराह रूपदिन्द मेलक्कॆ ऎत्तियू, उदरदल्लिट्टु धरिसि, पुनः आविर्भ विसुवन्तॆ माडियू, बाहुगळिन्द आलिङ्गन माडिय (ई प्रकार) भूदेवियन्नु नानाविधवागि मोहपडिसि वशीकरिसुव सर्वॆश्वरन महिमॆयन्नु यारुताने तिळियबल्लरु ?
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) Many indeed are the wondrous deeds of the Lord, done out of His great love for Mother Earth, the Sportive universe (*Līlā vibhūti*).
+
+\(ii\) *Lying, sitting and standing*:
+
+There are several ways of appreciating these postures of the Lord. These are set out below:
+
+> \(a\) *Reclining* on the Milk-ocean, the centre of creative activity,
+> surrounded by the band of celestials;  
+> *Sitting* on the serpent couch in the High Heaven;  
+> *Standing* firm on Mount Tirūvēṅkaṭam, His favourite resort.
+>
+> (*c) Lying* prostrate in front of the Ocean, Śrī Rāma’s supplication
+> to the king of the ocean;  
+> *Sitting* (Staying) in the Āśramas of the Mahaṛṣīs during His exile;  
+> *Standing* victorious at the gates of Laṅkā after slaying Rāvaṇa (may
+> also refer to Śrī Rāma standing victorious after slaying vāli).
+>
+> \(c\) *Lying* in the pilgrim centre known as Puḷiṅkuṭi.  
+> *Sitting* in the pilgrim centre known as Varakuṇamaṅkai.  
+> *Standing* in the pilgrim centre known as *Śrīvaikuṇṭam*.
+>
+> \(a\) above refers to the Lord’s transcendent glory;  
+> (b) above refers to the Lord’s ‘Saulabhya’ (easy accessibility) in His
+> Incarnate form,  
+> (c) refers to the Lord’s iconic manifestation in these different
+> postures in the respective pilgrim centres. See also notes under
+> V-10-6.
 </details>
 </details>

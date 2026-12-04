@@ -31,6 +31,21 @@ come to Thirukadithanam to worship him, our father who dances on a pot.
 
 “ ऎल्ल देवतॆगळिगू ऒन्दॊन्दु प्रत्येक देवस्थानगळिवॆ. आदरॆ आ ऎल्ल देवतॆगळू तनगॆ सेवॆमाडुवन्तॆ आ ऎल्ल देवतॆगळिगू अल्ले स्थळवन्नू कॊट्टु वैकुण्ठवन्ने तन्न वासस्थानवन्नागि माडिकॊण्डनु, इन्थास्वामियु कृष्णावतारवन्नु माडिदाग, बॆण्णॆ, मॊसरुगळुळ्ळ गडिगॆयन्निट्टु कॊण्डे नवनीतचोर ऎम्ब बिरुदन्नुहॊत्तु अनेक लीलॆगळन्नु माडिदवनु, ईग ई तिरुक्कडि त्तानवॆम्ब दिव्यदेशवन्नु तन्नवासस्थानवन्नागि माडिकॊण्ड. अदर जॊतॆगे नन्नमनस्सन्नू तन्नदे मनॆयॆन्दु भाविसि, वासस्थानवन्नागियू देवस्थानवागियू माडिकॊण्ड” ऎन्दु आऴ्वाररु
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+लीलापरः प्रभुरसौ मम पापिनो ऽस्मिन् चित्ते वसन् व्यसनहा मधुसूदनो मे । अत्रास्ति सस्यभरिते महिते कटिश्री- स्थाने ! पुरं तदिदमस्त्यखिलार्तिहन्तृ ||
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+The Lord Who is by the exalted Celestials adored,  
+Who has the high Heavens as His abode,  
+Who (as Kṛṣṇa) did the wondrous pot-dance perform  
+Is the One Who made Tirukkaṭittāṉam His home,  
+And has, along with that home, moved now into my heart,  
+Making it His new habitat.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३६२२ - ०५</summary>
@@ -61,7 +76,7 @@ come to Thirukadithanam to worship him, our father who dances on a pot.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
 
@@ -76,6 +91,7 @@ come to Thirukadithanam to worship him, our father who dances on a pot.
 [^6_16_1]: १ (मूलपाठः) ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
 
@@ -83,7 +99,6 @@ come to Thirukadithanam to worship him, our father who dances on a pot.
 
 + अपने-अपने मन्दिर वाले सब देवों (नित्यसूरियों) के द्वारा वन्दित होकर श्रीवैकुण्ठ को निज मन्दिर ( निवास स्थान ) रूप में स्वीकार करने वाले, ( श्रीकृष्णावतार में) घटनर्तन करने वाले सर्वेश्वर ने तिरुक्कडित्तान को अपने मन्दिर रूप में स्वीकार किया, तदनन्तर उस क्षेत्र के सहित उन्होंने मेरे मन को अपने मन्दिर रूप में स्वीकार कर लिया है ॥ ५ ॥
 
-</details>
 </details>
 </details>
 
@@ -120,5 +135,22 @@ come to Thirukadithanam to worship him, our father who dances on a pot.
 कोयिल् कॊण्डाऩ्।- कोयिलागक् कॊण्डु विट्टाऩ्।  
 वैगुन्दमे पॆरिदाग निऩैत्तिरुन्दवऩ् वडमदुरैयिऱ् पिऱन्दु तिरुवाय्प्पाडिक्कुच् चॆऩ्ऱु अङ्गुळ्ळ कोबगोबिगळोडु कलन्दु कुडक् कूत्ताडि पॆरिय पॆरिय कोयिल्गळिले सिऱप्पाग विळङ्गुम् तॆय्वङ्गळॆल्लाम् पुवियिऱ् पुगुन्दु तॊऴुम्बडियिरुन्दवऩ् स्त्तिरवासत्तिऱ्कु अदु तगादॆऩ्ऱु तोऩ्ऱवे तिरुक्कडित्ताऩम् वन्दु इदु तऩ्ऩुडैयदॆऩ्ऱु कॊण्डाऩ्। 'ऎऩ्ऩिडम् वरुवदऱ्कुत् ताऩे तिरुक्कडित्ताऩम् वन्दाय्, ऎप्पोदु ऎऩ्ऩिडम् वरुवदु, ऎऩ नाऩ् निऩैक्कवे तऩदाऩ अदऩैयुम् विडामल् ऎऩ् नॆञ्जिले पुगुन्दाऩ्। इऩि नॆञ्जै विडाऩ्। एऩॆऩिल्, ऎङ्गिरुक्क निऩैत्तालुम् अत्तुडऩ् ऎऩ्नॆञ्जिलिरुक्कलामे ऎऩ्ऱबडि। तिरुक्कडित्ताऩत्तोडु नॆञ्जिल् निऱ्कैयावदु-तिरुक्कडित्ताऩत्तैयुम् नॆञ्जु विडामल् निऩैप्पदाम्। तॊऴ ऎऩ्ऱवरैयिलुळ्ळदै इरण्डाम् अडियिल् कोयिल् कॊण्डाऩॆऩ्ऱदोडुम् सेर्क्क।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र कोयिल् कॊळ् - विलक्षणवाद विमानगळुळ्ळ, दॆड्‌न मॆल्लाम् - नित्यसूरिगळॆल्लरू, तॊ - नमस्करिसुवन्तॆ, वैकु परमपदवन्नु, कोयिल्‌ - वासस्थानवागि माडिकॊण्डिरुव, कुडक्कू अम्माने-कुम्भलीलालोलनाद स्वामिये (श्रीकृष्णनॆ), तिरुक्कडित्तान - श्रीकटस्थानवन्नु, र्त कोयिल् कॊर्णा तन्न दिव्य देशवन्नागि माडिकॊण्डवनु; अदनोडु-अदरॊडनॆ, ऎ नॆञ्च कम् - नन्न मनस्सन्नू, कोयिल् कॊर्ण्णा तन्न नित्यवासस्थल 
+वागि माडिकॊण्डनु.
+
+ता॥ विलक्षण विमानसहितराद नित्यसूरिगळिगॆ सेव्यवाद परव पदवन्नु तन्न वासस्थानवागि माडिकॊण्डिरुव कुम्भलीलालोल नाद श्रीकृष्णने श्रीकटस्थानवन्नु तन्न दिव्य क्षेत्रवन्नागि माडिकॊण्डु नन्न मनस्सन्नू कूड तन्न नित्यवासस्थलवागि माडिकॊण्डिद्दानॆ. 
+324 
+अष्टम शतक.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) As already elucidated, Tirukkaṭittāṉam was but the stepping stone, the spring-board whence the Lord could get into the Āḻvār‘s heart. The Lord initially thought of entering the Āḻvār’s heart, all alone, without His retinue and all that. But then, He changed His mind and entered the Alvar’s heart along with that pilgrim centre itself c.f. Periyāḻvār Tirumoḻi V-2-10, where Peryāḻvār says that the Lord resorted unto his body with His entire retinue, the serpent-bed, the Milk-ocean and the Divine Consort and rested on the cool crest of the ocean, to grant him the necessary protection.
+
+\(ii\) The Lord incarnated as Kṛṣṇa, among the cowherds and performed the pot-dance; to get over the resultant fatigue, He released Himself at Tirukkaṭittāṉam and thence shifted to the Āḻvār’s heart, along with that pilgrim centre.
 </details>
 </details>

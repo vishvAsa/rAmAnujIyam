@@ -32,6 +32,22 @@ and will not leave me night or day: He is always with me:
 
 सम्पद्युक्तनाद नारायण \(श्रीमन्नारायण, चॆलुवनारायण\) ऎम्ब मातन्नु केळिद कूडले कण्णीरु तुम्बुवुदु \(उक्कि बरुवुदु\). आ स्वामियन्नु हुडुकुत्तेनॆ. इदेनाश्चर्यवो? रात्रिगू ऒळ्ळॆय हगलिगू स्वल्पवू अवकाशविल्लदन्तॆ कृपॆदोरि, परिपूर्णनाद सर्वेश्वरनु नन्न कैबिडनु. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+प्रथमशतकम् ।  
+बाष्पावलिर्मम किल प्रवहत्यहो ! श्री. - नारायणेति वचनं तु निशम्य नेत्रात् । चित्रं ! कथं न्विदमसौ मयि सादरोऽस्ति श्रीमान् दिवानिशमतो न निअं त्यजेन्माम् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+‘Celvanāraṇaṉ,’ the word uttered by some one.  
+Heard I, and lo! with tears my eyes did run;  
+Searched I whither He is gone, oh, what a marvel!  
+Thro’ friendly days and nights with no interval.  
+The perfect Lord, full of grace, tries to win  
+My love and elects with me ever to remain.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_२८९७ - ०८</summary>
@@ -99,7 +115,7 @@ and will not leave me night or day: He is always with me:
 नम्बि, अल्लुम् नऩ्बगलुम् इडैविडिऩ्ऱि नल्गि, नम्बि ऎऩ्ऩै विडाऩ्; मायमे! (नम्बिये) इवऩैये परिपूर्णऩॆऩ्गिऱदु? संसारिसचेतनऩैप् पॆऱ्ऱु, पॆऱाप्पेऱु पॆऱ्ऱाऩायिरुक्किऱ इवऩैये परिपूर्णऩ् ऎऩ्गिऱदु लोकत्तार्?
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
 
@@ -115,6 +131,7 @@ and will not leave me night or day: He is always with me:
 [^10_8_2]: नारायण-शब्दे ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
 
@@ -122,7 +139,6 @@ and will not leave me night or day: He is always with me:
 
 + 'श्रीमत्रारायण' इस दिव्य नाम के श्रवणमात्र से मेरी आँखें आंसू बहाने लगतीं हैं और मन श्रीप्रभु को ढूँढ़ने लगता है । अहो ! आश्चर्य ! शुभ गुणों से परिपूर्ण भगवान् भी, रात-दिन विच्छेद के बिना, मुझ पर स्नेह तथा विश्वास कर मुझे छोड़ते नहीं हैं ॥ ८ ॥
 
-</details>
 </details>
 
 <details><summary>Rangaswami - ईडु (en)</summary>
@@ -210,5 +226,18 @@ Within the above stated situation, if asked, ‘what the Lord did after spiritua
 मल्गुम् कण् पऩि।कण्णैक् करुत्तावागक् कूऱिऩदाल् इवर् अगऩ्ऱिरुक्क निऩैत्तिरुप्पदु तेऱुम्। नाडुवऩ् ऎऩ्ऱु मेले ताम् नाडुवदैच् चॊल्वदाल् इवरुम् करुविगळुक्कु वसप्पट्टदैत् तॆरिवित्तदाम्। नाडुवऩ् ऎऩ्ऱ सॊल्, नाऩ् नाडुवेऩ् ऎऩ्ऱ पॊरुळदे। आगरादिगळिलुम् अव्वाऱे उरैयाम्। इ-पडियिल् 'ऎङ्गुऱ्ऱाय् ऎम्बॆरुमाऩ' ऎऩ्ऱु ऎऩ मुऩ्ऩोरैप् पोले कूऱि, नॆञ्जाऩदु तेडत् तॊडङ्गिऱ्ऱु ऎऩवुरैक्कप्पट्टदु। ईडुम्। इव्वऴिये सॆऩ्ऱदु। आत्मावैक् करुत्तावाक्कि, ऒरु वाक्कियम् वरैयप्पडविल्लै। 'इदु ऒरु आच्चरियमॆऩ्' “इदु ऒराच्चरियमिरुन्दबडियॆऩ्", ऎऩ्ऱुम् मेले अव्वुरैगळिलिरुप्पदु-आसैयाल् 'नाडुमॆऩ मायमे' ऎऩ्ऱ पाडङ् गॊण्डु नॆञ्जैक् कर्त्तावाक्किऩरो ऎऩ ऊहत्तिऱ्कु इडमेऱ्पट्टदु। आऩाल् नाडुवऩ् ऎऩ्ऱ आगरादिगळिलुम्, 'ऎऩ्ऩ आच्चरियम्, आच्चरियम् इरुन्दबडियॆऩ्' ऎऩ इरुप्पदाल् अदऱ्कागप् पुदुप् पाडम् कल्प्पिप्पदऱ्किल्लै। नॆञ्जु नाडिऱ्ऱु ऎऩ्बदु आत्मा नाडिऩदिऩिऩ्ऱु सित्तिक्कुम् विषयमत्तऩै। कीऴ्प् पाट्टिल् सिन्दै सॊल्लप्पट्टदाल् इङ्गुम् अदु वेण्डुम्। ताम् विट्टालुम् नॆञ्जु विडादॆऩ्ऱ इवर् - करुत्तु इङ्गे तोऩ्ऱ वेण्डुम्। कादु केट्कक् कण् नीर् मल्गुवदाल् नॆञ्जु नडुवे पुगुवदु तॆरियलामॆऩ्ऱु अव्वाऱु उरैत्तऩ रॆऩ्ग। अल्लु नऱ्पगलुम्। नाडुगिऩ्ऱ इवरुक्कु अल्लु - इरुळ् विरोदियॆऩ्ऱु पगलुक्कु नल् ऎऩ्ऱ विसेषणम्। अल्लिलुम् पगलिलुम् देहळीदीपन्यायमाग नल् ऎऩ्बदु अन्वयिप्पदुमाम्। ऎम्बॆरुमाऩ् ऎप्पोदुम् इवरै विडामल् नल्गियिरुन्ददाल् अवऩुक्कु इरण्डुमे नल्लवैयायिऩ। अवऩुम् पगलिल् इवर् मीण्डुम् तऩ्ऩैये पासुरमियऱ्ऱिप् पिऱर् केट्कुम्बडि नाडुवर् ऎऩ निऩैत्तु नऱ्पगलॆऩ्ऱु परवित्ताऩॆऩ्बदुमाम्। नम्बि। विऩैयॆच्चम्। नम्बिक्कै वैत्तु। नम्बि पॆयर्च् चॊल्। परिबूर्णऩ् ऎऩ्ऱदु पॊरुळ्। विडादबडियाल् नम्बियाऩवऩ् नम्बि यॆऩ्ऱ पॆयरैप् पॊरुळ्बडक्कॊण्डाऩ्। आग नम्बि नम्बिये ऎऩ्ऱु इरण्डुम् पॆयर्च् चॊल्लुमाम्। आऴ्वारै विडाददाल् अवऩ् पूर्णऩाऩाऩ्। (८)  
 ==
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र॥ शिल्पनारणनॆ-श्रीमन्नारायणनॆम्ब, शोल - नामधेय वन्नु, केट्टलु – केळिदक्षणदल्लिये, कण्- कण्णु, पनि-नीरन्नु, मलकुव सुरिसुवुदु. नाडु(नानू अवनन्ने) हुडुकुत्तिरुवनु. मायवॆ-इदॊन्दु आश्चरवे सरि. नम्मि-कल्याणगुणपरिपूर्णनाद अवनु, नल-ऒळ्ळॆयदाद (अवन संश्लेषक्कॆ अनुकूलवाद), अल्लु म् -रात्रियू, पकलुम् - हगलू, इडैवीडि-विच्छेदविल्लदॆ (सन्नत वागि), नलकि-कृपॆमाडि, ऎ-नन्नन्नु, नम्मि-स्वकीयवस्तुवॆन्दु भाविसि) नम्बि, विर्डा बिडदॆ इरुत्तानॆ.
+
+ता! (हागॆ हिञ्जरियुत्तिद्द श्री शठारि मुनिवररु हठात्तागि श्री मन्नारायणन नामश्रवणदिन्द आनन्द बाष्पवुळ्ळवरागि तम्म अनु भववन्नु हेळि विस्मितरागुत्तारॆ.) कल्पनारनॆम्ब नामधेयवन्नु केळिद क्षणदल्लिये नन्न कण्णिनिन्द नीरु प्रवहिसुत्तिदॆ. नानो अन नन्नॆ हुडुकुत्तिद्देनॆ. इदॊन्दु आश्चरवेसरि, सकलकल्याणगुण परिपूर्णनाद अवनु दिवारात्र सन्नतवागि नन्नल्लि कृपॆमाडि नन्नन्ने नम्बि (नन्नन्नु बिडदॆ इरुत्तानॆ. 
+112
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+“How unworthy and unbecoming,” the Āḻvār rattled, “would be the union of one so vile and abject like me and the Supreme Lord, pure and exalted beyond words!” And so, he fled away and hid himself behind a ruined wall, in a remote corner, with little or no scope of hearing and talking about God-head. Thus he would forget all about God and, as a further precaution against possible detection and intrusion on his privacy, he even put a veil over his head. But what happened? A wayfarer, with a heavy headload, rested a while there, after unburdening himself. While discharging the load, he ejaculated ‘Śrīman Nārāyaṉa [Nārāyaṇa]’! in a relaxing mood. The moment this magic word struck the ears of the Āḻvār, he got himself transformed into the ecstatic state, described in this stanza, as above. The Saint was indeed most agreeably surprised that the Lord should shed on him His grace and affection in such super-abundance and reclaim him despite his determination to forget all about Him, for fear of tainting Him. Oh, what a grip the Lord has over His chosen subjects!
 </details>
 </details>

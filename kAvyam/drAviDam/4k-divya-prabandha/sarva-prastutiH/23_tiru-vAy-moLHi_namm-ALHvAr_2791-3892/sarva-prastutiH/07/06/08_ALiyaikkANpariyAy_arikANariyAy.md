@@ -34,6 +34,21 @@ When will I see my lord?
 
 याळि ऎम्ब प्राणियन्नुकण्डरॆ कुदुरॆयु ओडुवन्तॆयू, सिंहवन्नु कण्डुहॆदरिद नरि यन्तॆयू, हिन्दॊन्दुकालदल्लि युद्धमाडुत्तिरुवाग, राक्षसरु भयदिन्द कूगिकॊण्डु, बिलद्वार दल्लि प्रवेशिसि पाताळलोकदल्लि तलॆमरॆसिकॊण्डरु. आग, तनगॆ विरुद्धवादवरिगॆ मृत्युवागियू, सुन्दरवादपक्षि गरुडनन्नु वेगवागिनडॆसि, बलिष्ठनाद मालिऎम्ब राक्षसनन्नु कॊन्द रामचन्द्र नागि अनुकूलरादवरिगॆ, आश्रितरिगॆ तोरुवनु नन्तर आ अतिशूरराद राक्षसरन्नु कॊन्दु, अवर शरीरगळन्नल्ला ऒट्टुमाडि, पर्वतदन्तॆमाडिद आ स्वामियन्नु नानॆन्दिगॆ काणुवॆनो ऎन्दु आऴ्वाररु हलुबुत्तारॆ.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+भीता निशाचरगणास्तु बिलं प्रविष्टा लङ्कापुरात्सपदि मालिमुखांश्च शूरान् । हत्वाऽधिरूढगरुडे तु हरावुपेन्द्रे  
+त्वय्यत्र भास्वति कथं नु विलोकये त्वाम् ||
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+When shall I behold my Lord Who did mount the lovely bird (Garuḍa)  
+And annihilate the Asuras who from Laṅkā fled and hid  
+Inside the underworld, like the horse by the Dinosaur scared.  
+And the fox by the lion, slew the formidable Māli and his hordes  
+Throwing up the corpses into heaps of mountains tall?
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३५१५ - ०८</summary>
@@ -59,7 +74,7 @@ When will I see my lord?
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
 
@@ -79,6 +94,7 @@ When will I see my lord?
 [^125_3]: ग्रन्थान्तरम् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
 
@@ -86,7 +102,6 @@ When will I see my lord?
 
 + वन्य भैंस को देखने वाले घोड़े के समान, एवं सिंह को देखने वाले सियार के समान राक्षस लोग, ( भगवान् के भय से ) लङ्का को छोड़कर पाताल में जाकर जिस प्रकार छिप जायें उस प्रकार गरुड़ को प्रेरित कर अर्थात् गरुडारूढ होकर बलवान् माली, सुमाली, माल्यवान् प्रभृति असुरों का संहार कर, फिर उनके अनुयायी राक्षसों का संहार कर ऊँचे पर्वत सदृश ढेर लगा देने वाले भगवान् का क्या हम दर्शन पायेंगे ? ॥ ८ ॥
 
-</details>
 </details>
 </details>
 
@@ -132,5 +147,27 @@ When will I see my lord?
 ==१४/१०/२२  
 १५/१०/२२
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति आळि काण्-व्याळियन्नु कण्ण, परि आय् - कुदुरॆयन्तॆ यू, अरिकाण्-(हरि) सिंहवन्नु कण्ड, नरि आय्-नरियन्तॆयू, अरक्कर् -राक्षसरु, अनु- आ युद्धकालदल्लि, ऊळ्ळॆयिट्टु-भयदिन्द कूगिकॊण्डु, इल-लङ्कॆयन्नु, कडन्नु बिट्टु, पिलम्‌ पुक्कु- बिलद्वारदल्लि प्रवेशिसि, ऒळप्प-(पाताळदल्लि) मरॆसिकॊळ्ळलु, माळॆ- महाबलिष्ठनाद, अव-रम्य रूपियाद, पु-गरुडनन्नु, कडाय्- नडॆसि, विल्-प्रबलनाद, मालिय्य-मालियॆम्ब राक्षसनन्नु, कॊन्नु कॊन्दु, पिन्नु म् अनन्तरॆ, आनु-अति शूररादवरन्नु कॊन्दु, 
+200 
+सप्तम शतक. 
+उयर्-उन्नतवाद, कुनळ्-पर्वतगळन्तॆ, शॆय्दु-माडि, अडत्ता 
+नैयुम् - नाशपडिसिद काणुवॆनो ? 
+उपेन्द्रनन्नू, काण्णु म्कॊलो - 
+–
+
+ता॥ व्याळॆयन्नु कण्ड कुदुरॆयन्तॆयू, सिंहवन्नु कण्ड नरियन्तॆयू, राक्षसरु आ युद्ध कालदल्लि भयदिन्द कूगिकॊण्डु बिलद्वारदल्लि प्रवेशिसि पाताळदल्लि मरॆसिकॊळ्ळलु, (महा बलिष्ठनाद गरुडनन्नु नडॆसि) प्रबलनाद मालियन्नु श्रीरामरूपियागि कॊन्दु अनन्यर अति शूररन्नु कॊन्दु उन्नत पर्वताकारवागि माडिद उपेननन्नु काणुवॆनो ?
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+The incidents, set out in chapters 5 to 8 of Rāmāyaṇa, Uttara Kāṇḍa, are alluded to in this song:
+
+Mālyavān, Māli and Sumāli, the three sons of Śukeśa, a Rākṣasa, acquired enormous strength through terrific penance, settled in Laṅka and raised a huge population giving endless trouble to the Devas. The Devas, who sought the help of Lord Śrīman Nārāyaṇa, were vouchsafed by Him, protection. This enraged the Asuras who invaded the upper worlds, surrounded the Lord who appeared there, mounted on Garuḍa and engaged Him in a pitched battle. When Mali was slain by the Lord, his brothers Mālyavān and Sumāli encountered Him and were also beaten off. The two Asura chiefs then retreated, along with the remaining followers, into the Pāthāla (underworld) and hid themselves there. Sumāli’s daughter, named, Kaikaśi gave birth to Rāvaṇa and others.
+
+The Āḻvār would want to know when he can enjoy the supreme bliss of beholding the Lord who can undoubtedly cut out all his foes (impediments) even as He destroyed these formidable demons. In the first two songs of this decad, the Lord has been set out as the goal, the next five songs reveal that He is also the ‘Means’ for attaining Him while in this and the next two songs, He is shown as the great Redeemer, vanquishing the forces of evil and thus cutting out all our sins.
 </details>
 </details>

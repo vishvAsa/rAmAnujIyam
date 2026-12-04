@@ -4,6 +4,14 @@ title = "+०३ कोवैवायाळ् पॊरुट्टु"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+चेतोगन्धानुलेपः स्तुतिवचनकृतस्रक्पटोऽञ्जल्युपात्ता-  
+लङ्कारः प्राणवासी कलितवरशिरोभूषणश्चेतनेन ।  
+शीर्ष्णा सत्पादपीठः स्वतनुचेतनतामात्मरूपे वितन्वन्  
+अन्योन्यात्मत्वयोगात् प्रभुरगणि मिथःश्लिष्टभावोऽथ तेन ॥ (4-3) 47
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 प्रीतः परं हरिर् अमुष्य तथा स्वभावाद्  
@@ -25,7 +33,7 @@ title = "+०३ कोवैवायाळ् पॊरुट्टु"
 सर्वेश्वरऩुडैय ‘पालऩायेऴुलगु’ – इत्तिरुवाय्मॊऴि। इदुदऩक्कु मूऩ्ऱुबडियाग निर्वहिप्पर्गळ् नम् मुदलिगळ्; ऎम्बार्, ”‘अम्बुलियम्माऩैप् पिडित्तुत् तरवेणुम्’, ऎऩ्ऱु अऴुद प्रजैक्कुत् तेङ्गायैक्कॊडुत्तु अऴुगैयै आऱ्ऱुवारैप्पोले, वेऱॊरुगुणाविष्कारत्तैप् पण्णि अनुबविप्पिक्क अनुबविक्किऱार्” ऎऩ्ऱु अरुळिच्चॆय्वर्। तिरुमलैनम्बि, “ऒरुवऩ् ऒऩ्ऱै अपेक्षित्ताल्, अवऩुम् अदुसॆय्वाऩागत् तलैदुलुक्किऩाल्, पॆऱ्ऱाऩाय्प् पिऩ्बु पिऩ्ऩिलिऴवुदोऩ्ऱुम्बडियऩ्ऱु इरुप्पदु; आगैयाले, अवऩुम् \`अप्पडि सॆय्गिऱोम्’ ऎऩ्ऩक् कीऴिलिऴवै मऱन्दु ऎल्लाम् पॆऱ्ऱाराय् अनुबविक्किऱार्” ऎऩ्ऱु; श्रीगौसल्यैयार्, \`पॆरुमाळ् वनत्तुक्कु ऎऴुन्दरुळुगिऱबोदु \`एकबुत्रैयाऩ नाऩ् उम्मैप्पिरिन्दिरुक्कमाट्टेऩ्; कूडप्पोमित्तऩै’ ऎऩ्ऩ, \`आच्ची, नीर् सॊल्लुगिऱ इवै धर्महानिगिडीर्’ ऎऩ्ऱु मुगत्तैप्पार्त्तु ऒरुवार्त्तै अरुळिच्चॆय्य, इऴवैमऱन्दु मङ्गळासासनम्बण्णि मीण्डाळिऱे; कृष्णऩ् (मासुसः) ऎऩ्ऱु ऒरुवार्त्तै अरुळिच्चॆय्य, अर्जुनऩ् (स्थितोस्मि गतसन्देहः) ऎऩ्ऱु तरित्ताऩिऱे। पट्टर्, “कालत्रयत्तिलुळ्ळत्तैयुम् इप्पोदे पॆऱवेणुमॆऩ्ऱु विडाय्त्त इवर्क्कु अप्पडिये अनुबविक्कलाम्बडि, कालसक्करत् ताऩागैयाले कालोबादियैक् कऴित्तु। वर्त्तमानगालत्तिऱ्पोले अनुबव योक्यमाम्बडि कालत्तै ऒरुबोगियाक्किक्कॊडुक्क अनुबविक्किऱार्” ऎऩ्ऱु अरुळिच्चॆय्वर्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ३</summary>
 
@@ -38,6 +46,7 @@ title = "+०३ कोवैवायाळ् पॊरुट्टु"
 [^4]: प्रणयित्व-गुणम् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ३</summary>
 
@@ -46,5 +55,17 @@ title = "+०३ कोवैवायाळ् पॊरुट्टु"
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+This decad would appear to have been appreciated in three different ways by the ‘Pūrvācāryas’ (Preceptors of yore), as indicated below:
+
+**Notes**
+
+\(i\) According to Empār, the Lord did not, as such, fulfil the aspiration of the Āḻvār, as set out in the preceding decad, but focussed his attention on some of His auspicious traits enjoying which the Āḻvār remains oblivious of his erstwhile longing. This is like the baby crying for the Moon being appeased by a substitute, say, a Coconut.
+
+\(ii\) Tirumalai Nampi would have it that the Āḻvār could be placated by a mere assurance from the Lord to fulfil his aspiration. According to this preceptor, the Lord would seem to have told the Āḻvār to his face that his aspiration would be duly met and this assurance was enough to make the Āḻvār forget his erstwhile misery and exult as in this decad.
+
+\(iii\) Śrī Parāśara Bhaṭṭar does not seem to have been satisfied with such half-hearted compliance by the Lord. Time being at the beck and call of the Supreme Lord, He could certainly meet the demand of the Āḻvār and regale him. It is a fully satisfied Āḻvār who, according to Bhaṭṭarya, gives expression to the resultant joy in this decad.
 </details>
 </details>

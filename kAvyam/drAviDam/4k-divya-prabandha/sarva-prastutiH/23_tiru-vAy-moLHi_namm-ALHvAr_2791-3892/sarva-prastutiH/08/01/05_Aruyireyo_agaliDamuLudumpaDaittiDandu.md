@@ -35,6 +35,24 @@ Where can I come to see you?
 
 निन्नन्नु नानु हेगॆ बन्दु सेरुवॆवो.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+यानुम् नीताने  
+याथात्म्यादस्म्यहं च त्वमिह भवमहानारकादित्वमेवे- त्येवं चेत्किं फलं स्यात्परमपदगतेः किं भयं नारकाद्वा ? | एवं चिन्ताकुलोऽहं त्वमिति किल यदा तत्त्ववित्स्यां तदाऽपि स्थाद्भीतिर्नारकान्मे ! परमपदमहानन्द ! मे देहि तेऽङ्घ्री ।
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+You are my life dear, oh Lord! You did create  
+The spacious worlds, one and all, pulled them out  
+From beneath the waters deep, during the deluge ate  
+And later spat them out, the Supreme Lord that You are,  
+You spanned the worlds, reposed on the vast sheet of water,  
+Churned the ocean once, then bunded it and broke the bund later;  
+Could You unto Devas be what they are unto men, oh, great One,  
+You, the unique Soul of all the worlds, where shall I attain?
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३५६७ - ०५</summary>
@@ -71,7 +89,7 @@ Where can I come to see you?
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
 
@@ -84,6 +102,7 @@ Where can I come to see you?
 पूर्ण-प्राण अहो – [[त्विाय|त्वयि]] प्राणे तिष्ठति, अहम् किं साधनम् अनुष्ठाय् आगत्य प्राप्नुयाम् ? शरीर-रक्षणम् आत्मनः किल, शरीरं स्वयं स्वं रक्षेत् किम् ? सम्बन्ध एव किम् ? अनुष्ठानं नास्ति किम् इति आह । विस्तीर्णां भूमिं सर्वां सृष्ट्वा - "बहु [[स्या|स्याम्]]" (छां॰ ६.२.२) इति भूमि-विस्तारं सर्वं सृष्ट्वा, प्रलये क्लेशे जाते महावराहरूपः सन्न् उद्धृत्योपरि आरुह्य, पुनरपि प्रलये आगते उदरे निधाय रक्षित्वा, अन्तः स्थित्वा क्लेशो यथा न स्यात् तथा ७८६/५९/१० बहिर्लोक-प्रकाशम् उद्गीर्य, महाबलिना ऽपहार-दशायां सीमा-चंक्रमणं कृत्वा प्रत्यावर्त्य, एवं तासु दुर्दशास्व् अपेक्षा-निरपेक्षं ज्ञात्वा रक्षता त्वयैव, अस्य प्राप्तेर् उपायो नावलोकनीयः किम् ? | महा-प्राण अहो -- महापुरुष । महा-जलम् इत्यादि -- सर्व-विषयतया क्रियमाणस्य व्यापारस्य, स्वामिनी-विषये क्रियमाणस्य व्यापारस्य च तारतम्यं नास्ति । महा-जलं सृष्ट्वा तत्र शयित्वा - एकार्णवं सृष्ट्वा, सृष्ट्य्-अर्थं तत्र [[निद्राय|निद्रायै]] । तं मथित्वा - श्रियो लाभाय तं मथित्वा तत्-संश्लेषाय तत्र सेतुं [[बध्वा|बद्ध्वा]], तत्-तीरे विद्यमानाः राक्षसाः आगत्य् आश्रितान् यथा न बाधेरन् तथा तं [[भिन्नवन्|भिन्नवान्]] । शीलवद्-त्प्राणाहो - नित्याश्रितामन्यांश्चाविशेषेण विषयीकुर्वत्पौष्कल्यवन् । मनुष्याणामित्यादि - ऐश्वर्येण गौरव्यतया च मनुष्याणां यथा देवा भवन्ति, तथा देवताभ्यस्सर्वेश्वर स्तिष्ठति । एकप्राणाहो लोकानां सर्वेषाम् - केवलं शरीरं वा, आत्मा वा हितचिन्तां कुर्यात् ? ; अहं त्वां प्राप्तुं साधनानुष्ठानं कुर्याम् त्वमिव तिष्ठदेकं तत्त्वान्तरमस्ति चेद्वद । प्राणभूतं त्वां शरीरभूतोऽहं किं साधनमनुष्ठायागत्योपगच्छामि । आत्मा शरीरस्य हितचिन्तां कुर्यादि- त्येतद्विहाय, शरीरं स्वरक्षणं कुर्यादित्येकमस्ति किम् ? आधारं नियन्तारं शेषिणं त्वां विना, आधेयं नियाम्यं शेषमिदं स्वरक्षणं कुर्यात्किम् ? आधाराधेयनियन्तृनियाम्यभावाभ्यां शरीरलक्षणेऽस्य विद्यमाने, अल्पचैतन्यमपि त्वमेव निर्वाहक:' इति प्रतिपत्तेरनुकूलम्, एता- वद्विना साधनानुष्ठानं कर्तुं जानाति किम् ? ॥ ५ ॥
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
 
@@ -93,7 +112,6 @@ Where can I come to see you?
 अर्थात् नहीं | |
 : द्वादशसहस्रादुद्धृतम् ।
 
-</details>
 </details>
 </details>
 
@@ -144,5 +162,21 @@ Where can I come to see you?
 आरुयिरॆऩ्बदै ऎल्लोरुक्कुम् आदारमॆऩ्ऱुरैत्तार् उरैगारर्: मऱ्ऱवर् मुऩ्बासुर मुडिवुबडि आऴ्वारिऩ् उयिरॆऩ्ऱ पॊरुळ् कॊण्डऩर्। सीरुयिर् ऎऩ्ऱ पाडम् मुऩ्बिऩ्ऩुक्किणङ्गच् चिऱक्कुम्: नञ्जीयर् मुदलाऩार् सीरियर् ऎऩ्ऱु कॊण्डऩर् पोलुम्। पऩ्मै पॊरुन्दामलुमिरुक्किऱदु। उऩ्ऩै ऎऩ्ऱु मेले कूऱुगिऩ्ऱऩरे। सीरियवऩे ऎऩ्ऱु ऒरुमैयाग उरैत्तऩर् इ-पडियिल्, सीर् उयिरॆऩ्ऱविडत्तिले उयिरॆऩ्बदऩ् करुत्तुम् पॊऴिप्पुरैयिल् कूऱप् पॆऱ्ऱदु। आरुयिर् ऎऩ्ऱु तॊडङ्गि तारगत्वम्, नियन्द्रुत्वम्, सेषित्वम् ऎऩ्ऱ मूऩ्ऱै मूऩ्ऱु सॊऱ्कळाल् कुऱित्तु इम् मूऩ्ऱिऩालुम् ऒऩ्ऱुक्के सित्तमाऩ आत्मत्वम् ऒरुयिरॆऩ्ऱु सॊल्लप्पट्टदॆऩ्ऱुम् उरैगळिऩिऩ्ऱु तोऱ्ऱुम्।  
 ऎम्बॆरुमाऩै ऎल्लावऱ्ऱिऱ्कुम् उयिरॆऩ्ऱार् कीऴ्। उयिरॆऩ्ऱदु वॆऱुम् अबिमाऩत्तिऩाले, 'ज्ञानी त्वात्मैव मे मदम्' ऎऩ्ऱाऱ्पोले ऎऩ्ऩ वेण्डा उण्मैयागवे उयिरॆऩ्बदै स्त्ताबिप्पदऱ्काग सरीरत्तैच् चॊल्लुम् सॊऱ्कळ् सरीरियैच् चॊल्लुमॆऩ्गिऱ नियायत्तिऩाले कीऴ्च्चॊऩ्ऩ कार्यङ्गळैयुम् अवऱ्ऱिऩ् तर्मङ्गळैयुम् कारणङ्गळैयुम् कूऱुम् सॊऱ्कळोडु, ऎम्बॆरुमाऩैक् कूऱुम् सॊल्लुक्कु सामानदिगरण्यम् अदावदु विसेषण विसेष्यबावम् आदरिक्कप्पडुगिऱदु। ऒरु तसैयिले मट्टुम् विट्टुप् पिरियामलिरुन्दाल् उयिरागमाट्टादागैयाले मुऩ्बिऩ् तसैगळ् ऎल्लावऱ्ऱिलुम् आत्मा ऎऩ्ऱु विवरिक्कप्पडुगिऱदु। इप्पडि ऎल्लाम् ऎप्पोदुम् उऩक्कु अदीऩ मायिरुक्क नाऩ् मट्टुम् ऒरु समयमावदु स्वन्द्रऩावऩो? आगैयाल् ऎऩ्ऩाल् सॆय्वदॆऩ्ऩ ऎऩ्ऱु कुऱित्तरुळुगिऱार्-
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र॥ आर् उयिरे परिपूर्णवाद प्राणरूपने!, अकलिडम्- विशालवाद भूमियन्नु, मुन्दु पदैत्तु-समग्रवागि सृष्टिसि, इदन्नु-(वराहरूपियागि) मेलक्कॆ ऎत्ति, उण्णु - (प्रळयकालदल्लि) भक्षिसि, उमीनु-(सृष्टि कालदल्लि) पुनः उद्भविसुवन्तॆ माडि, अळन्न- (त्रिविक्रमरूपियागि) अळॆद, पेर् उयिरे - सर्वाधिकनाद परमा त्मने!, पॆरियनीर् पडॆत्तु-महाजलवाद एकार्णववन्नु सृष्टिसि, अष्टु उच्छिन्नु – अदरल्लि शयन माडि, अदु कडैन्नु - क्षीराब्बियन्नु मथनमाडि, अष्टॆत्तु-सेतुबद्धनमाडि, उत्पत्त-(सेतुवॆम्ब स्नान तीर्थवागुवन्तॆ) धनुषोटियिन्द हॊडॆद, शीरियरे-श्रेष्ठनाद पर मात्मने!, मनिशु तेवर्‌ल मनुष्यरिगॆ देवस्वरूपियादन्तॆ, तेवरक तेवावो-देवतॆगळिगू स्वामियादवने!, उलकळु ऎल्लाम्-लोकगळिगॆल्ला, ओर् उयिरेयो-ऒन्दे आत्मनादवने! उर्ना ऎल्लु - निन्नन्नु नानु ऎल्ल वन्नु - बन्दु, उटुको- आश्रयिसुवॆनु ?
+
+ता॥ पूर्णवाद प्राणस्वरूपने! विशालवाद भूमियन्नु सृष्टिसि, उद्धरिसि, भक्षिसि, पुनः उद्भविसुवन्तॆ माडि, अळॆद सर्वॆश्वरने! महार्णववन्नु सृष्टिसि अदरल्लि शयनमाडि, क्षीराब्बि मथनवं माडि, सेतुबन्धनवम्माडि, धनुषोटियिन्द हॊडॆदु तीर्थवागु वन्तॆ माडिद श्रेष्ठनाद परमात्मने, मनुष्यरिगॆ देवरूपियागिरुव सर्व देवाधिदेवने सर्वलोकारात्मने! निन्नन्नु नानु ऎल्लि हेगॆ आश्रयिसुवॆनु? 
+260 
+अष्टम शतक.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) In the preceding song, the Āḻvār would appear to have provoked the Lord into questioning him, how one, so ill-equipped as he, could think of attaining Him and on the top of that, doubt His greatness and bonafides. The Āḻvār’s answer is that he is but the body and the Lord, the life within, whose bounden duty it is to take care of him. There was hardly any question of the body pursuing a path of its own, by way of practising austerity, discipline etc. Actually, it was He who did, from time to time, all that had to be done, by way of creating the worlds, sustaining them within His stomach during the deluge, refunding them later on to their former sistuations [situations?], rescuing the worlds from Mahā Bali, the usurper, by spanning them all, in just three strides, so on and so forth. And then, He lay on the ocean where came the Divine Mother through His churning; He also bunded the ocean to cross over to Laṇkā, to get at the Mother and later demolished the bund, so as to prevent the entry of the Rākṣasas into the mainland.
+
+\(ii\) The humans could subsist on mere food and water while the Devas need ‘Amrut [Amṛta]’ (ambrosia) for their subsistence. If this marks the distance between the mortals and the immortal Devas, well, there is not only that much distance but very much more between the Devas and the Supreme Lord, the ‘Devādi Deva’ and the comparison is thus not on all fours. While the ratio between Man and Deva is a definite quantum, that between the Deva and the Lord would baffle even the wildest imagination and cannot be put in finite terms.
 </details>
 </details>

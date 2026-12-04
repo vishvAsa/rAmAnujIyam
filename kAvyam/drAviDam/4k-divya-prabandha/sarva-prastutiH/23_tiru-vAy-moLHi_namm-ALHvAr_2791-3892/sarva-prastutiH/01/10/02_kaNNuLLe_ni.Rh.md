@@ -31,6 +31,20 @@ what do I need more than seeing him?
 
 नॆलवू, नीरू, बॆङ्कियू, ऒळ्ळॆय गाळियू, आकाशवू, ताने आगि व्यापिसिकॊण्डिरुव सर्वेश्वरनन्ने भक्तियिन्द ऎरगि, पूजिसि, सेवॆमाडिदरॆ, \(अवनु\) कण्णिनल्लिये इरुत्तानॆ. चिन्तनॆयल्लियू बरुत्तानॆ. इन्नु नानु एतक्कागि बेडलि? 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+स्तं प्राप्य भक्तिभरिता यदि सोऽस्ति दृश्यः । सञ्चिन्तयन्ति यदि तं स तदाऽपि वश्य- स्स्याद्भक्तियुक्तमनसां ! किमितोऽस्ति कृत्यम् ?  
+૨૬
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+My Lord hath as His body the elements five  
+And as the sprawling Universe expands; worshipped with love  
+He makes Himself visible, nay, for the mere count.  
+What more does one (for salvation) want?
+</details>
 </details>
 
 <details><summary>मूलम् - DP_२८९१ - ०२</summary>
@@ -100,7 +114,7 @@ what do I need more than seeing him?
 प्रथमैयै द्वितीयैयाक्कि, “ऎम्बिराऩै” ऎऩ्ऱु किडक्किऱदु।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
 
@@ -117,6 +131,7 @@ what do I need more than seeing him?
 [^10_2_1]: चिन्ता यथा पश्चात् स्यात् तथाऽऽगच्छेत्; चिन्तायाः पूर्वम् एव आगच्छेदिति यावत्।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
 
@@ -124,7 +139,6 @@ what do I need more than seeing him?
 
 + पृथ्वी, जल, अग्नि, वायु और आकाश में अन्तर्यामी रूपसे अवस्थित होकर, जगत् रूप में विकसित होने वाले, हमारे परम उपकारी भगवान्, यदि परभक्ति से युक्त होकर समाश्रयण करें, तो भी नेत्र के विषय बनते हैं; तथा केवल छब्बीस तत्त्व की गणना करें तो भी आ जाते हैं । चेतन हित में इससे आगे और क्या चाहिये ॥ २ ॥
 
-</details>
 </details>
 
 <details><summary>Rangaswami - ईडु (en)</summary>
@@ -233,5 +247,23 @@ Once Vēlveṭṭi Nambiyār enquired Nampiḷḷai, ‘when Śrī Rāma surrend
 नल्वायु। पिरुहदारण्यगत्तिले (५-८-५) याज्ञवल्क्यर् कौदमरुक्कु विडैयळिक्कुम्बोदु सूत्रमुम् अन्दर्यामियुम् तमक्कुत् तॆरियुमॆऩ्ऱार्। तॆरियुम् तॆरियुमॆऩ्ऱॆल्लोरुम् सॊल्वर्, तॆरियुमाऩाल् सॊल्लुमॆऩ्ऱार् कौदमर्। उडऩे, 'वायुर्वाव गौतम तत् सूत्रम्' वायुदाऩ् सुत्रमॆऩप्पडुगिऱदु ('सूत्रे मणिगणा इव' ऎऩ्ऱबडि) वायुदाऩ् ऎल्लावऱ्ऱैयुम् तरिक्किऱदॆऩ्ऱु अऱिवित्तार्। इप्पडि ऎम्बॆरुमाऩुक्कु ऒप्पाऩ कुणम् अदऱ्कु ओदप्पट्टदाल् अदु नल्वायु। अदुवुम् प्राणऩ्; परमात्मावुम् प्राणऩ्। पिराणऩैप् पुगऴ्न्दु कूऱुवदे ऎङ्गुम् उबनिषत्तिऩ् सॆयलाम्। ऎम्बिराऩैये। इन्द इरण्डाम् वेऱ्ऱुमैक्कु अन्वयमिल्लैयॆऩ्ऱुम्, निऱ्कुम्, वरुम् ऎऩ्बदऱ्कु ऎऴुवाय् वेण्डियदागिऱदॆऩ्ऱुम् आराय्न्दु पिराऩ् ऎऩ्ऱु मुदल् वेऱ्ऱुमैयागवे ऎल्ला उरैयिलुम् कॊण्डऩर्। 'आगरत्तिलुम् मेलिरण्डडिगळिऩ् पॊरुळै, 'सर्वजगदीच्वरऩाऩ ऎम्बॆरुमाऩ्' ऎऩ्ऱु सङ्ग्रहित्तिरुप्पदाल् अङ्गुम् मुदल् वेऱ्ऱुमैयागक् कॊळ्वदे करुदप्पट्टदु पोलुम्। अदऩैये कॊळ्ग। सन्दर्प्पत्तैयॊट्टि ऎऴुवाय् किडैक्कुमागैयालुम्, इरण्डाम् वेऱ्ऱुमैयै माऱ्ऱवेण्डावॆऩ्ऱुम्, आगरम् करुत्तुरैयॆऩ्ऱुम् करुदि, पदवुरैयिल् ऎम्बिराऩै ऎऩ्बदै वेण्डुवम् ऎऩ्ऱदोडु सेर्त्तऩम्, ‘ऎऩ् इऩि वेण्डुवम्' ऎऩ्ऱु केट्टुक्कॊण्डु, 'ऎम्बिराऩैये वेण्डुवम्; इदऱ्कु मेलॆऩ्ऩ उळदु' ऎऩ्ऱु अनन्यऩायिरुक्कैयै अरुळिच् चॆय्वदागवुम् योजिक्कलाम्। (२)  
 ==
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र॥ मण्णु - भूमियू, नीरु-नीरू, ऎरियु-अग्नि यू, नल्‌नायुवुम् - ऒळ्ळॆ (धारकवाद वायुवू, विण्णु - 
+14 
+106 
+प्रथम शतक, 
+आकाशवू, आय्-आगि, निरियुन - (प्रपञ्चरूपवागि विस्तरिसुव, ऎम् पिरानॆ नम्म स्वामियन्नु, इनि इन्नु मेलॆ, ऎण्णु नम् यावुदन्नु प्रार्थिसोण ? कादयाल्-भक्तियॊडनॆ, तॊटल्- नमस्कारादिगळं माडिदरॆ, (अवनु) कण्णुळ्ळ निम्-कण्णिगॆ गोच रनागिये निल्लुवनु, ऎण्णिलु-ध्यानमाडिदरू, वरुम्-स्वाधि ननागि समीपक्कॆ बरुवनु.
+
+ता॥ पञ्चभूतात्मकनागियू सकलजगदात्मकनागियू व्यापिसि रुव नम्म स्वामियन्नु नावु प्रार्थिसबेकादुदेनु इदॆ ? भक्तियॊ डनॆ नावु नमस्करिसि सेविसिदरॆ अवनु कण्णिगॆ दृश्यनागुवनु; ध्यान माडिदरू वश्यनागुवनु. (इदक्किन्त नमगॆ इन्नेनु बेकागिदॆ ?)
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) It is by no means surprising that the Lord Who is bound by the deep love of the devotees, always keeps Himself in their vicinity. But the Āḻvār now touches upon the Lord’s overwhelming generosity in presenting Himself even to those who utter the number twenty-six, in the course of casual enumeration. The non-sentient body has 24 ingredients, such as Mind, senses, tanmātrās etc; the sentient soul which takes possession of the body and directs it, is the 25th tattva (principle) and the Lord is the 26th tattva, controlling, as He does, both the body and the Soul which constitute, as it were, His bodies. This explains the significance of number 26, denoting the Lord.
+
+\(ii\) The Āḻvār exclaims: “When the Lord can be got at even by casual enumeration, what more do we need for our salvation?” By this, he means that God’s grace is the sole means of salvation and nothing is needed on our part. There are no special conditions supporting His grace which operates unasked and unaided. What is wanted is non-resistance or nonrejection when Grace is offered. When it was pointed out to the great Ācārya, Nampiḷḷai, by one of his disciples, named, Vēlveṭṭippiḷḷai that Śrī Rāma offered Śaraṇāgati to the king of the oceans, facing east and observing other ritualistic formalities, the learned Preceptor elucidated that it was done so by Śrī Rāma as a matter of course, in keeping with his orthodox background and not as something mandatory. As a matter of fact, Śrī Rāma resorted to the said ‘Śaraṇā-gati’ only on the advice of Vibhīṣaṇa who, however, did not have a single dip in the ocean before he sought asylum at the feet of Śrī Rāma. The lesson to be learnt from this contrasting picture is that ‘Śaraṇāgati’ (surrender to the Lord’s loving grace) could be performed iṇ any manner, with or without a bath, the one who hasn’t had his bath already, not being under any compulsion to take a bath and, conversely, the one who has had his bath already, need not defile himself by way of emulating the former.
 </details>
 </details>

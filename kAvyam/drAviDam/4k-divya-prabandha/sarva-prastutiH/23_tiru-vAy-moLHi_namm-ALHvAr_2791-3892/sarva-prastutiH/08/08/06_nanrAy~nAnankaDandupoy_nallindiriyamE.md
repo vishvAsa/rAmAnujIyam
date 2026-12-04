@@ -33,6 +33,21 @@ Being in that state is truly moksha, liberation.
 
 “योगदिन्दले आत्मस्वरूपवन्नु काणबेकु, अरियबेकु” ऎन्दु आऴ्वाररु हिन्दॆ हेळि दरु. इदक्कॆकारण, आ आत्मस्वरूपवन्नु काणुमदु बहळप्रयासवाद कॆलस. एकॆन्दरॆ, आत्मवा दुदु प्रकृतियॊडनॆ सेरिकॊण्डिद्दु, स्वामिय अनुग्रहदिन्दलल्लदे आ प्रकृतियिन्द आत्मवन्नु बिडिस लागदु. अवन स्वरूपवन्नु नम्मिन्द बिडिसुमदे आ प्रकृतियु अवन अनुभवक्कॆ विरोधियागिये प्रकृति इरुमदु. आ प्रकृतियु नीडुवसुखम अल्पकालद्दागिद्दु कॊनॆयल्लि दुःखदिन्द कूडिद्दे आगिदॆ. हीगॆ ई प्रकृति तत्ववन्नु तिळिदु अदरल्लि सेरिदरॆ संसारबन्धगळल्लू अदर आकर्षणॆयल्लू सिक्किहाकिक्कॊळ्ळदे इन्द्रियगळन्नु जयिसि, अदरिन्दुण्टाद सुखदुःखगळिन्दलू विचलितनागदे इद्द आ क्षणदल्ले आत्मानुभवमण्टागि कॊनॆगॆ, मोक्षमण्टागुमदु” ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+नानाज्ञानमतीत्य शुद्ध मनसा सर्वॆयाणां जया- क्षुवर्तरामिक सत्पधान विविधज्ञानात् स्वयं चात्मनः । निर्मूल्यापि सुखं च दुःखमखिलं सज्जाच्च मुक्त यदि स्यान्मुक्ति- क्षणतः कियमपि च प्राव मुक्तिः क्वचित्  
+अष्टम शतक.
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+If one can the cruel senses discard, going well beyond.  
+The sense-objects and the sprawling domain of matter transcend,  
+Discern the soul as a distinct entity and its true natu e comprehend.  
+Abjure, with all one’s heart, the fruits of actions, good and bad,  
+There and there lies the realisation of the soul from bondage freed.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३६४५ - ०६</summary>
@@ -58,7 +73,7 @@ Being in that state is truly moksha, liberation.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
 
@@ -72,6 +87,7 @@ Being in that state is truly moksha, liberation.
 तद्-अर्थं कर्तव्यं नास्ति । मोक्षो भवेत् — तस्य प्रकारतया ऽऽत्म-वस्त्व्-अनुसन्धाय तन्-मार्गेण इदं प्राप्यतया किल् अयम् अनुसन्दधाति । तावत्-पर्यन्तम् अगत्वा, अत्र सामीचीन्यम् अवलोक्य [[अवलोक्यात्रंवावरुद्धपादानाम्|अवलोक्यात्रैवावरुद्ध-पादानाम्]] अप्य् अलं भवतीत्य् आह । स्वस्योद्देश्यस्यैक-देशस्य पुरुषार्थ-चरमावधित्वेन स्वीकारात् किल प्राग् अयम् अमुं परिहसन्न् अतिष्ठत् ॥ ६ ॥
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
 
@@ -79,7 +95,6 @@ Being in that state is truly moksha, liberation.
 
 + इन्द्रिय गोचर शब्द स्पर्शादि विषयों को पार कर, विषय-ग्रहण में समर्थ सब इन्द्रियों को भी जीतकर, अनादिकाल से आत्मा के साथ मिलकर रहने वाली अति दुस्तर तथा महत् अहङ्कारादि रूप से विस्तार को प्राप्त एवं नाशरहित जो प्रकृति तत्त्व, उसे ( श्रवण - मननादि द्वारा) भली-भाँति जानकर उससे भी आगे ( आत्मस्वरूप तक ) पहुँचकर, आत्मविषयक सुख-दुःखों के कारणभूत पुण्य- पापरूप कर्मों को दूर करके उनकी रुचि और वासना की निवृत्ति होने पर, उसी दिन और उसी क्षण प्रकृति - प्राकृत पदार्थों का भान छूट जायेगा । वही प्रकृतिसंग से मोक्ष ही ( कैवल्यार्थियों का ) मोक्ष है ॥ ६ ॥
 
-</details>
 </details>
 </details>
 
@@ -126,5 +141,17 @@ Being in that state is truly moksha, liberation.
 (पसैयऱ्ऱुप् पॆऱुदले प्रयासैयालाम्।)  
 ` नऩ्ऱाय् ञाऩम् कडन्दु ऎऩ्ऱु मुऩ् पाट्टिल् ऒरे अन्वयमुमाम्। नञ्जीयर् अरुळिच्चॆय्दबडि नऩ्ऱाय् ऎऩ्बदु सॆऩ्ऱु ऎऩ्ऱविडम् कॊण्डु सेर्प्पदुमाम्। ऒव्वॊरु विऩैयच्चत्तिलुम् नऩ्ऱायॆऩ्बदु सेरुमॆऩ्ऩलुमाम्। अऩ्ऱे- इडैविडादु आत्माऩुबवत्तै इव्वुलगिऱ् पॆऱ्ऱ नाळिले। अऩ्ऱि, अऩ्ऱे ऎऩ्बदै अऩ्ऱो ऎऩक्कॊण्डाल्, पसैयऱ्ऱालऩ्ऱो अप्पोदे वीडागुम्। मूऩ्ऱडिगळिलुम् सॊऩ्ऩ कार्यङ्गळैच् चॆय्यवागाद पोदु वीडेदु ऎऩ्ऱु अदऩ् अरुमै स्पष्टमागच् चॊल्लिऱ्ऱॆऩ्ऩलाम्। वीडु ऎऩ्ऱ मूऩ्ऱु सॊऱ्कळ्, इङ्गु आत्माऩुबवम्, कैवल्यत्तिल् आत्माऩुबवम्, मोक्षत्तिल् आत्माऩुबवमॆऩ्ऱ मूऩ्ऱैच् चॊल्लुम्। मुदल्वीडु मिक्क प्रयासैयालागुम्। मेलेयॆल्लाम् सुगमाय्प् पॆऱलामॆऩ्ऱुम्, परमबदत्तिल् ऎम्बॆरुमाऩिऩ् अऩुबवमेयऩ्ऱि स्वात्माऩुबवम् किडैयादॆऩ्ऱु निऩैक्कवेण्डामॆऩ्ऱुम् मेले इरुदरम् वीडु ऎऩ्ऱु सॊऩ्ऩदऩ् करुत्ताम्। इदऩाल् मुऩ् पाट्टिल् उणर्न्देऩुक्कु ऎऩ्ऱ विडत्तैयुम् कॊण्डु कूऱिऩाल्-नाऩ् ऎऩ्ऩैयडियोडु उबेक्षित्तु ऎम्बॆरुमाऩिऩ् अऩुबवत्तिलेयाऴ्न्देऩ्। प्राक्रुद वस्तुक्कळैप् पोले आत्मावैयुम् विट्टेऩ्। इप्पोदु, 'नाऩ् अगलामैक्काग अवऩ् ऎऩ् स्वरूबत्तै युणर्त्तिऩदाल् इव्वऩुबवमुम् नाम् पॆऱवेण्डिय वीट्टिऱ्सेर्न्ददु; इदै उबेक्षिक्कलागादु। अवऩै विट्टगलवागाद उयर्न्द वस्तु इदु ऎऩ्ऱऱियप्पॆऱ्ऱदॆऩ्ऱ करुत्तु वॆळियिट्टदागुम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र ननाय्-शुद्ध ज्ञानदॊडनॆ कूडि, नम् कडन्नु पोय्- विषयज्ञानवन्नु अतिक्रमिसि होगि, नल् इरिय मॆल्ला म् ई‌त्तु-ऒळ्ळॆ इन्नियगळन्नॆल्ला ध्वंसमाडि, ऒनु आय् किडन्- आत्मवस्तुवॊडनॆ सेरि इरुव, आरुम्-दाटलशक्यवाद, पॆरुम्-अपरि च्छिन्नवाद, उलप्पु इल्- असङ्ख्यातवाद, प्रां अदनै-प्रकृति तत्त्व वन्नु, उणर'न्नु उणरन्नु - श्रवणमननादिगळिन्द अनेकावृत्ति तिळिदु तिळिदु, तॆनु-होगि, आज्जु -आ आत्मविषयदल्लि, इन्नत्तु ४- सुखदुःखगळन्नु, शैखुक्कन्नु - निर्मूलवागि नाशपडिसि, पश्य अन्सिपाल् - अवुगळ विषयवासनारुचिसम्पन्धवु नष्टवादरॆ, अने- आ कालदल्ले, अप्पोदे आ क्षणदल्ले, वीडु – सकल संसारबद्ध मोक्षवु उण्टागुवुदु, अदुवे वीडु-आ आत्मानुभव मोक्षवू, वीडामे-भगवदनुभवक्कॆ अनुकूलवागुवुदष्टॆ !
+
+ता॥ शुद्ध ज्ञानदॊडनॆ सेरि विषयज्ञानातीतवागि, आत्मवस्तुवि नॊडनॆ सेरि इरुव अपरिच्छिन्ना सङ्ख्यातप्रकृतितत्त्ववन्नु श्रवणमन नादिगळिन्द तिळिदु, आत्मसुखदुःखगळन्नु ध्वंस माडि वासनारुचिरहित नादरॆ आ क्षणदल्ले संसारबनमोक्षवागुवुदु. अदे आ आत्मानुभव वॆम्ब मोक्षवु ; अदु भगवदनुभवक्कॆ अनुकूलवागुवुदष्टॆ !
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+The Āḻvār sets out here the enormous effort needed for the perception of one’s soul, dissociated from its material moorings, through the Yogic practices, aimed at the conquest of the senses etc. The practicant has to discern, first of all, the soul as a separate entity, apart from the inert natter with which it is intricately wound up, like oil in seeds, fire in wood etc. The next step will be to get oneself weaned away from the sensual pleasures, the Prakṛti or matter-oriented desires, which are little better than one aspiring for a rich harvest in a vast desert area, a huge waste land, non-cultivable and, therefore, lying fallow. Even after giving up the inert matter as unavailing, the acts giving rise to the fruits, know as ‘Puṇya’ and ‘Papa’ will get one stuck up in worldly life. Therefore, these should also be given up with no chance of their revival, by striking at the roots and cutting out the age-long propensities and the odours driven underground. The soul, thus released from bondage, could, unless the practicant was short-sighted, merely looking upon such emancipation as the final goal, be steeped in the eternal service of the Lord without let or hindrance, the destined goal. The other alternative will be to get lost in self-enjoyment, the disembodied soul enjoying itself, without turning its attention on the service of the Lord. Of course, this alternative which the Āḻvār has elsewhere, in this hymnal, referred to as a great disaster, is indeed farthest from his mind.
 </details>
 </details>

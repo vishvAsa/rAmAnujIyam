@@ -4,6 +4,14 @@ title = "+०३ नल् करवुञ्जॆल्वुम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+सम्पद्दारिद्र्यभावाद् असुखसुखकृतेः पत्तनग्रामभावात्  
+पुण्यापुण्यादिभावात् कपटऋजुतया सर्वलोकादिभावात् ।  
+दिव्यादिव्याङ्गवत्त्वात् सुरदितिजगणस्निग्धशत्रुत्वकीर्त्या  
+छायाच्छायादिभावाद् अघटितघटनं प्राह कृष्णं शठारिः ॥ (6-3) 72
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 कोपम् मम प्रणयजम् प्रशमय्य कृष्णः  
@@ -14,7 +22,7 @@ title = "+०३ नल् करवुञ्जॆल्वुम्"
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००, प्रवेशम्)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ३</summary>
 
@@ -29,6 +37,7 @@ title = "+०३ नल् करवुञ्जॆल्वुम्"
 [^39_5]: सूरेः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ३</summary>
 
@@ -40,5 +49,9 @@ title = "+०३ नल् करवुञ्जॆल्वुम्"
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+In VI-1, the Saint sent messages to Lord Rāma at Tiruvaṇvaṇṭūr but He responded, rather late. This made the Nāyakī furious and she enacted, in the preceding decad, all that tussle, which ensued between Śrī Kṛṣṇa and the Gopīs. Ultimately, the Lord proved victorious, as seen in VI-2-10, and the reunion between Him and the Saint materialised. The Saint now keeps musing over the superior might of the Lord, in having weaned him round, despite his stout resolve not to have anything to do with that malingering defaulter any more. The Lord reveals to the Āḻvār His extraordinary capacity for achieving the impossible besides the glorious Iconic Form in which He stays in Tiruviṇṇakar (In Tamil-nadu, near Tirukkuṭantai, covered by V-8). The Āḻvār recounts this experience, in the current decad.
 </details>
 </details>

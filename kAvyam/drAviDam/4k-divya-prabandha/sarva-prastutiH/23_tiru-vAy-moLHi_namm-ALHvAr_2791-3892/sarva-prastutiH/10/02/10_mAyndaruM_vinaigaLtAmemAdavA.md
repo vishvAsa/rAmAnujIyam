@@ -35,6 +35,22 @@ they will have endless fame.
 
 स्वामिय श्रीनामगळल्लि माधवा ऎम्बुदु विशेषवादुदु. लक्ष्मिपति ऎन्दु ई श्री नामद अर्थ. अवनन्नु ई श्रीनामदिन्द पूजिसि नॆनॆदरॆ नम्मपापगळु तावे हॆसरिल्लदन्तॆ नाशवागि होगिबिडुमम. प्रतिदिनवू ऎत्तरवाद बङ्गारद प्राकारगळुळ्ळ अनन्तपुरवन्नु स्वामिय वास स्थानवॆन्दुऎणिसि चन्दनदॊन्दिगॆ दीपदूपगळन्नू सेरिसि तावरॆपुष्पगळल्लि दोषविल्लदमगळन्नु आरिसिकॊण्डु पूजिसि स्तोत्र माडुव शक्ति उळ्ळवरु कॊनॆये इल्लदष्टु कीर्तियन्नु सम्पादिसुव रु. नम्म पूजॆयन्नु अवनु ऒप्पिकॊण्डरॆ अवनु नम्मन्नु अनुग्रहिसिदन्तॆये.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+भक्ताश्चेदिह माधवेति सकृदप्याहुस्स्वयं भक्तितः पापानि महतानि तानि ! कनकप्राकारसंशोभिते ।  
+दशम शतकम् ।  
+दिव्येऽनन्तपुरे हरेर्भुवि तु ये स्तोत्रं च नाथस्य नः कुर्युर्धूप- सुदीप- गन्ध-कुसुमैस्ते यान्ति कीर्ति पराम् ||
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+All your sins will go off, on their own, when you utter  
+The name ‘Mātavaṉ’; undying fame shall in them vest that offer  
+With ardour great, fine sandal paste, lamp and incense and gather  
+Lotus flowers nice, for the diurnal worship of the Lord  
+At holy Aṉantapuram, the city bounded by walls of solid gold.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८०३ - १०</summary>
@@ -60,7 +76,7 @@ they will have endless fame.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
 
@@ -73,6 +89,7 @@ they will have endless fame.
 क्षीणानि नश्येयुः कर्माणि स्वयम् एव माधवेत्य् उक्तौ — माता-पित्रोर् नाम्न्य् अभिधीयमाने ऽनादि-कालाद् अर्जितानि दुःखानि स्वयम् एव निवर्तेरन् । माधवेत्य् उक्तौ — क्षीणानि नश्येयुः कर्माणि — तातेत्य् उक्तौ शिरश् शीतलं भवेद् भोः ! । सदृशेत्य् आदि — तस्यानुरूपेण स्वर्ण-प्राकारेण युक्ते श्रीमद्-अनन्तपुरे वर्तमानस्य मम स्वामिन इति पुष्पादीन्य् उपकरणान्य् आदायाश्रयितुं समर्थाः । अन्त-शून्य-कीर्तय एव — "अमरा भवेदुर् इत्य् एतावद् एव न, दिविषदो ऽपि श्रीमन्तो भवेयुः" इत्य् आह ॥ १० ॥
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
 
@@ -80,7 +97,6 @@ they will have endless fame.
 
 + 'हे माधव !' यह कहते ही सभी पापकर्म अपने आप नष्ट हो जायेंगे । उनके योग्य सुवर्णमय प्राचीर से परिवृत अनन्तपुर नगर में वर्तमान मेरे स्वामी के आराधन लायक हैं - ऐसा संकल्प करके चन्दन के साथ धूप दीप और कमलपुष्प ले जाकर प्रतिदिन स्तुति ( आराधन) करने में समर्थजन, अक्षय कीर्ति वाले बनेंगे ॥ १० ॥
 
-</details>
 </details>
 </details>
 
@@ -120,5 +136,22 @@ they will have endless fame.
 पुगऴिऩार्। - पुगऴै उडैयरागिऱार्।  
 तिरुवऩन्दबुरम् सॆऩ्ऱु मादवा ऎऩ्ऱु विळित्ताले अव्वळविले पॆरिय पिराट्टियिऩ् तुणैयिल् पत्मनाबऩ् अऩुक्रहत्ताल् नम् विऩैगळॆल्लाम् तामे पोम्। अव्वाऱु विऩैबोवदु अवर्गळुक्कु नाम् सॆय्यवेण्डुम् सेष विरुत्तिक्कुक् कारणमागिऱदु। ऒरु नाळ् अवऩै यारादित्तालुम् पुरुषार्त्तम् पॆऱ्ऱदागुम्। इप्पडि यिरुक्क ऒरुनाळुम् विडामल् सिऱन्द कन्द पुष्प तूबदीबङ्गळैप् परिवुडऩ् नम् अप्पऩुक्कॆऩ्ऱु कॊण्डु सॆऩ्ऱु तामरैमलर्गळाल् तिव्य तम्बदिगळै यलङ्गरित्तु अर्च्चिक्किऩ्ऱवर्गळुक्कु इव्वुलगिलुम् ऎऩ्ऱुम् पुगऴेयाम्। अङ्गे सॆऩ्ऱु पॆऱवेण्डुम् अन्दमिल्लाद सेषव्रुत्तियै इङ्गे पॆऱ्ऱोरिऩ् पॆरुमैये पॆरुमै ऎऩ्ऱबडि।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति मादवा ऎन्न - माधव ! (श्रियःपतिये!) ऎन्दु हेळिद ऒडने, विनैकळ् - पापगळॆल्ला (प्रतिबद्धकगळॆल्ला), ताने - तावे, माय्न्नु अलुम् नाशहॊन्दुवुवु. नाळु - प्रतिदिनवू, 
+
+एय्‌- उन्नतवागि व्यापिसिरुव, र्पॊमदिक् - स्वर्णमय प्राकार गळिन्द कूडिद, अनन्य पुरनकर्- अनन्तशयनवॆम्ब नगरद, ऎन्नॆक्कु- नम्म स्वामिगॆ, ऎनु-ऎन्दु सङ्कल्पिसि, नल्ल-श्लान्यवाद, शान्नॊडु चन्ननदॊडनॆ, विळक्कम्-दीपवन्नू, तपम्- धूपवन्नू, ताम‌ मलकळ्- तावरॆहूवुगळन्नू, अ‌न्नु कॊण्णु - सम्पादिसिकॊण्डु बन्दु, एत्तवल्लार्- स्तोत्र माडि आराधिसबल्लवरु, अन्समिल् - अन्न विल्लद (अपारवाद), पुकसार्-महायशस्सुळ्ळवरागि आगुवरु.
+
+ता॥ माधव! -ऎन्दु हेळिद ऒडने सकलपापगळू तावे नष्ट वागुवुवु, उन्नत स्वर्णमय प्राकारगळुळ्ळ अनन्य शयनद स्वामिगॆ- ऎन्दु उद्देशिसि प्रतिदिनवू श्लाम्यवाद चन्दन-दीपधूप-पद्मगळन्नु सम्पादिसिकॊण्डु बन्दु स्तोत्र माडि आराधिसबल्लवरु अपारवाद महायशस्सळ्ळवरागि (परमपददल्लि बाळुवरु 
+द्वितीय दशक,
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The name, ‘Mātavaṉ’, (Mādhava) denotes the Lord, in conjunction with Mahālakṣmī, the Divine Mother and it is but natural that all our miseries die off, when we ejaculate the Lord’s name, betokening this highly benevolent combination of our eternal Father and Mother.
+
+\(ii\) Serving the Lord with due ceremonies and worshipping Him uninterruptedly, free from distractions, in the High Heavens, is by-no-means a matter of surprise, because that is the land of unalloyed bliss and beatitude, rid of all impediments to the continual meditation and worship of the Lord. Unlike the denizens of the High Heavens, who hold an unbroken rapport with the Lord, the inexhaustible fountain of bliss, here, in this land of darkness and nescience, with its numerous distractions, if there are at least some who procure, with great care and devotion, choice materials with which to worship the Lord in His worshippable Form, it is indeed a matter for great surprise; surely, these are men of undying fame, indeed.
 </details>
 </details>

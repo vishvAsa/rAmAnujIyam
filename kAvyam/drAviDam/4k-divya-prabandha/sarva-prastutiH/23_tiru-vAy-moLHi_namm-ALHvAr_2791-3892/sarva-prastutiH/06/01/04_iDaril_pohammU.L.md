@@ -34,6 +34,20 @@ who suffers and melts with love for him:”
 
 अगलिकॆय सङ्कटविल्लदॆ, नीरिनल्लि मुळुगि कूडिकॊण्डु भोगवन्नु अनुभविसुव \(आनन्दिसुव\) सुन्दरवाद हंसपक्षिगळे, ऎडॆबिडदन्तॆ वेदघोषवु मॊळगुत्तिरुव तम्पाद तिरुवण् वण्डूरिनल्लि नॆलसिरुव कडलिनन्तॆ देहकान्तियुळ्ळ अत्याकर्षकनाद सर्वेश्वरनन्नु कण्डु, देहवन्नु कृशगॊळिसि ऒब्बळु करगिहोगुत्तिद्दाळॆ ऎम्बुदन्नु ज्ञापकॊडि. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+षष्ठशतकम् ।  
+भो भो हंसगणाः प्रियासहचराः कान्तं मम श्रीधरं रम्ये श्रीमधुकृत्पुरे श्रुतिरवैस्सौम्ये वसन्तं हरिम् । दृष्ट्वाऽम्भोधिनिभं प्रभुं मम विभुं कृष्णं प्रियं ब्रूत का चित्त्वद्विरहातुराऽतिशिथिला शोकद्भुतेत्येव माम् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Ye, modest swans, in joy immersed and to misery unknown!  
+Go and meet the Lord Supreme, the sea-hued Benefactor great,  
+Who, in cool Tiruvaṇvaṇṭūr resides, where do reverberate  
+Vedic chantings and report, ‘Here’s a woman dwindling down’.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३३४६ - ०४</summary>
@@ -68,7 +82,7 @@ who suffers and melts with love for him:”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
 
@@ -86,6 +100,7 @@ who suffers and melts with love for him:”
 [^12_5]: स्वाध्याय-यज्ञ-प्रधानं किल जनक-कुलम् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
 
@@ -93,7 +108,6 @@ who suffers and melts with love for him:”
 
 + विश्लेषदुखरहित नित्यसंश्लेषसुख में निमग्न होकर विचरण करने वाले हे सुन्दर हंसों ! तुम लोग, निरन्तर वेदोच्चारण की ध्वनि से व्याप्त सुशीतल तिरुवण्वण्डूर दिव्यदेश में विराजमान समुद्रसदृश नीलविग्रह वाले महोपकारक, भक्तों में अतिशय प्रीति रखने वाले श्रीकृष्ण प्रभु का दर्शन कर उनसे यह निवेदन करना कि कोई एक नायिका विरहदुख से शरीर में शैथिल्य प्राप्त कर हृदय से द्रवित हो रही है ॥ ४ ॥
 
-</details>
 </details>
 </details>
 
@@ -140,5 +154,12 @@ who suffers and melts with love for him:”
   
 मडवऩ्ऩङ्गाळ्। आण् पट्चियुम् पेडैक्कु मिगवुम् पव्यप्पट्टिरुप्पदाले अदैयुम् मडमुळ्ळदागच् चॊऩ्ऩदाम्। पेडैगळै प्रदाऩमाक्किच् चॊऩ्ऩदुमाम्। वेदवॊलि। वेदत्तै वगुक्क अऩ्ऩमाय् अवदरित्ताऩ् पिराऩ्। वेदङ्गळै नाऩ्गु मुगङ्गळालुम् ओदुम् पिरमऩुक्कु अऩ्ऩम् वाहऩम्। आग अऩ्ऩङ्गळुक्कु अदु पिरियमागुम्। ‘पिऱङ्गिरुळ् निऱम् कॆड ऒरुनाळ् अऩ्ऩमाय् अऩ्ऱङ्गु अरुमऱै पयन्दाऩ्' (पॆरि।ति। ५-७।३।) वेदोदन्वद्विभजनविदो वंशजं विश्वमूर्तेराहुः सिद्धाः कमलवसतेरौपवाह्यं भवन्तम् “वेदोदऩ्वत्विबजऩविदो वम्शजम् विच्वमूर्देराहु: सित्ता: कमलवसदे रौबवाह्यम् पवन्दम्" (हंस सन्देसम्) ऎऩ्ऱदु काण्ग। कडलिऩ् मेऩि कडल् मेऩि ऎऩ्ऱ पाडम् ऎङ्गुम् काणविल्लै। कडलिऩ् मेऩि, कडलिल् मेऩि ऎऩ्ऱ पाडङ्गळे काणलागिऩ्ऱऩ। इसैयिऩ्बम् इरण्डावदु पाडत्तिऱ्केयुळ्ळदु। इल् ऎऩ्बदु उवमैयुरुबु। उरैगळिल् कडलिल् ऎऩ्ऱु ऎडुत्तिरुक्क लि ऎऩ्ऱ ऎऴुत्तु विडप्पट्टिरुक्कुम्। इऩ् ऎऩ्ऱु पिरित्तु इऩिय ऎऩवुम् उरैयाम्। कडलमेऩि यॆऩवुम् कॊळ्वर्। (४)
 </details>
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+Addressing the swans who always move in strength and have never, therefore, known the pangs of separation from each other, the Nāyakī asks them to go to Tiruvaṇvaṇṭūr and tell her Lord that here, at this end, is a woman languishing miserably, due to separation from Him.
+
+The swans, immersed in joy and flocking together, denote those in incessant communion with the Lord, speaking the same language (*i.e*.) the language of rapturous devotion, as the Āḻvārs did.
 </details>
 </details>

@@ -35,6 +35,26 @@ O my father, I saw you there:
 
 ऎन्दॆन्दिगू तृप्तितारद अमृतवे, पादसेवकनाद नन्न देहवु निन्न विषयदल्लि प्रेमवे आगि करगिरुवन्तॆ करगिसुव स्वभावद सर्वेश्वरने, सम्पत्तु तुम्बिद कॆम्बत्तवु चवरियन्तॆ बीसुव परिशुद्धवाद तीर्थगळिन्द कूडिरुव पवित्रवाद नेगिलुगळु तुम्बिरुव कुम्भकोन क्षेत्रदल्लि सुन्दरवाद तेजस्सिनिन्द इरुववने, \(पवडिसुववने\), स्वामिये कण्डॆनु. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+पञ्चम शतक  
+स्वार्मि! पूर्णामृत! त्वत्पदकमलयुगे भक्ति हर्ष प्रकर्षा- नित्यं सत्यं द्रुतं स्यान्मम वपुरखिलं संस्रवव दास्यात्। श्रीमत्यां कुम्म पुण्यां सुरुचिरबहुळहिसंवीजितायां दिव्यालस्कारशय्यामधिशयितवि दं ते७ रूपं हि दृष्टम ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Oh, non-satiate Nectar, Your form enchanting does enthral  
+And thaw my body down; in Tirukkuṭantai, the land fertile.  
+With bracing climate, paddy fields rich and plenty of water.  
+I’ve seen you reclining, my Lord, sweet indeed are you beyond measure.
+
+### Notes
+
+\(i\) This decad which opens by addressing the Lord as ‘non-satiate Nectar’, has always had a special fascination for the great Ācāryas of yore. The Supreme Lord is an inexhaustible fountain of bliss and it was but meet that Nammāḻvār addressed the Lord at Tirukkuṭantai as above. All the same, this appellation sounded unique unto one Lōkaśāraṅga mahāmuni who lived in North India. When he enquired of a sojourner from South India as to whether there was any special news from the South, the latter said that, in that part of the country, people were chanting Saint Nammāḻvār’s Tiruvāymoḻi. When called upon by the Mahāmuni to cite a verse from the said work, the traveller said that he knew but one phrase, namely, “Ārā Amutē!” (non-satiate Nectar!). On hearing this sweet epithet, the Mahāmuni exlcaimed: “What! do they have an epithet like this also, when there are several others such as Nārāyaṇa etc.?” So saying, there and then, the Mahāmuni left for the holy land where this grand epithet of the Lord was current.
+
+\(ii\) It is noteworthy that the Lord’s enthralling Form at Tirukkuṭantai makes even the Āḻvār’s body which is non-sentient, melt down in ecstasy, competing, as it were, with the Soul inside. Even as He is reclining on the Serpent-bed with eyes closed, it is very enchanting and one would want to enjoy it all the time. This is in dire contrast to us, humans, who present a trim appearance when we are up and moving, while, during sleep, we look very awkward indeed.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३३१० - ०१</summary>
@@ -75,7 +95,7 @@ O my father, I saw you there:
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
 
@@ -100,6 +120,7 @@ O my father, I saw you there:
 [^8_1_2_2]: चामरं वीजयन्तीव ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
 
@@ -107,7 +128,6 @@ O my father, I saw you there:
 
 + हे अपर्याप्त अमृत ! मुझ दास का शरीर, आप के प्रति प्रेमरूपी चंचल जल बनकर स्थिर न होकर पिघल रहा है; आप उसे पिघला कर नष्ट कर रहे हैं । हे आश्रितव्यामोहशालिन् ! सोन्दर्यपूर्ण नीवाररूपी चामरों से सुसेवित समृद्ध जलयुक्त श्रीकुम्भकोण दिव्यदेश में सौन्दर्य से परि पूर्ण अलंकार जिस प्रकार प्रकाशित हों उस प्रकार शयन कर रहे हैं, हे नाथ ! मैं आपका दर्शन कब प्राप्त करू ॥ १ ॥
 
-</details>
 </details>
 </details>
 
@@ -163,5 +183,10 @@ O my father, I saw you there:
 आरावमुदे ! पल तिव्यदेशङ्गळै अऩुबविक्कुम्बोदु ऎम्बॆरुमाऩिऩ् तिरुनामत्तै इऩ्ऩदॆऩ्ऱु कुऱिक्कामलुम् इरुप्पदुण्डु। कुऱित्तविडत्तिलुम् कडैयिलो इडैयिलो कूट्टुवदुण्डु। अव्वाऱिऩ्ऱि तॊडङ्गुम्बोदु तऩित् तिरुनामत्तोडु तॊडङ्गुगिऱार्। अवऩैप् पोले अत् तिरुनाममुम् आरावमुदायिऱ्ऱु आऴ्वारुक्कु। तिरुमेऩिक्कुत् तक्क तिरुनामम्।  
 लोगसारङ्गमा मुऩिगळ् ऎऩ्बार् ऒरुवर् वडदेशत्तिल् इरुन्द कालत्तिले तॆऩ्देशत्तिऩिऩ्ऱु अङ्गु वन्दाऩ् ऒरुवऩैप् पार्त्तु, 'तॆऩ्देशत्तिल् ऎऩ्ऩ विशेषम् इप्पोदु' ऎऩ्ऱु विऩविऩार्। 'तिरुवाय्मॊऴि ऎऩ्ऱदॊरु तिव्यप्रबन्दम् अवदरित्तिरुक्किऱदु। शिष्टर्गळ् पोरक् कॊण्डाडि अऩुबविक्किऩ्ऱार्गळ्' ऎऩ्ऱाऩ् अवऩ्। अदिल् उऩक्कुत् तॆरिन्ददॊऩ्ऱु सॊल्लवामो ऎऩ्ऱार्। 'आरावमुदे' ऎऩ्ऱिव्वळवे ऎऩक्कुप् पोम् ऎऩ्ऱाऩ्। 'आहा! नारायणादि नामङ्गळ् पलविरुक्क इङ्ङऩे विळित्तु ईडुबडुगिऩ्ऱमै! इच्चॊल् सुवैक्कु मिडमे सॆल्वोम्' ऎऩ्ऱाराय् अप्पोदे तॆऩ् तेशत्तिऱ्कुत् तिरुम्बिऩार् ऎऩ्ऱु ईट्टिलुळ्ळदु। इप्पडि अऩुबविप्पारै अऩुबविप्पदु पॆरुम्बलऩाम्। ऎम्बॆरुमाऩ् तऩक्कुत् ताऩुम् आरावमुदागिऱाऩ् ऎऩ्बदै, 'सह पत्न्या विशालाक्ष्या नारायणमुपागमत्' ऎऩ्ऱदिल् काणलाम्। इरामबिराऩ् कोयिल्गॊण्डु ऎऴुन्दरुळियिरुक्कुम् अरङ्गऩै, पट्टाबिषेगत्तिऱ्कु नाळिट्टिरुक्कुम्बोदु सॆऩ्ऱु सेविक्कुम्बोदु सीदैप्पिराट्टियैयुम् अऴैत्तुच् चॆऩ्ऱार्। ताऩ् पिराट्टियोडु इरुन्दु पिराट्टियुडऩ् पॆरुमाळै अऩुबवित्तार्। नीरिल् इऱङ्गुगिऱवर्गळ् ऒरुवर् कैयैप् पिडित्तुक् कॊण्डिऱङ्गुमा पोले तुणैयाग सीदैयै वैत्तुक्कॊण्डु इऴिन्दार्। पिराट्टिक्कु, अरङ्गऩाऩ तऩ्ऩैत्ताऩ् अऩुबविक्कुम् पर्त्ताविऩ् निलैयिल् ईडुबाट्टिऩाल् तिरुक्कण्गळ् मिगवुम् अगऩ्ऱऩवॆऩ्ऱु इदऩ् करुत्ताम्। सीरार् सॆन्नॆल्। आरावमुदाऴ्वाऩुक्कु अमुदुबडि आगवेण्डुमॆऩ्ऱ सीर्मै यॆऩ्बर्। नित्यसूरिगळ् 'अहमन्नम्' ऎऩ्ऱु निऩैत्तुच् चॆन्नॆलागिऩ्ऱऩर् पोलुम्। कोलम् तिगऴक् किडन्दाय्। इङ्गु ईडु, नाट्टार् उलावित् तिरियुम्बोदु अङ्गङ्गळिलुळ्ळ पॊल्लाङ्गुगळ् मऱैन्दिरुक्कुम्। ओरिडत्तिले इरुत्तल् किडत्तल् सॆय्युम्बोदु विगारमॆल्लाम् तोऱ्ऱिक् कण् कॊण्डु पार्क्कवॊण्णादबडि इरुप्पार्गळ्। अङ्ङऩऩ्ऱि, 'स मया बोधितः श्रीमान्सुखसुप्तः' ऎऩ्ऱबडि किडन्द किडैक्कु आलत्ति वऴिक्कुम्बडियुम्, इवऩ् उणरिल् सॆय्वदॆऩ्' ऎऩ्ऱु वयिऱु पिडिक्क वेण्डुम्बडियुमाम् ऎम्बॆरुमाऩ् विषयत्तिल्' ऎऩ्ऱवाऱु। (१)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+ता॥ स्वामिा ! नित्यपूर्णामृत नामधेयनाद भगवन्तने ! नन्न शरीरवु निन्नल्लि उत्कटप्रीतियिन्द द्रवीभूतवागि करगिहोगु वन्तॆ नीनु ननगॆ भोग्यतमनागिरुत्तीयॆ ह्यादि सस्यभरितवाद श्री कुम्भपुरी (तिरुक्कु डन् :) क्षेत्रदल्लि शयनमाडिरुव निन्नन्नु नानु कण्डु अनुभविसिदॆनु (नन्न भाग्यवु ऎन्तहुदु !)
 </details>
 </details>

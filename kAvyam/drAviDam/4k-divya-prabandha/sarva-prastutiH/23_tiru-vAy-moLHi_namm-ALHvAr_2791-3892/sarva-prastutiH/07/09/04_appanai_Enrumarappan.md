@@ -33,6 +33,19 @@ How could I forget my father?
 
 आऴ्वाररु, तन्निन्द स्वामियु बहळ दॊड्ड कैङ्कर्यवन्नु माडिसिकॊण्डिद्दानॆन्दु बहळ सन्तोषगॊण्डिद्दारॆ, तृप्तरागिद्दारॆ, आ अनुभूतियन्ने ई हत्तू पद्यगळल्लि हञ्चिकॊळ्ळुत्तिद्दारॆ. “नन्नन्नु तन्न सनिहदल्ले इट्टुकॊण्डु तिद्दि, तिद्दि तन्न उपकरणवन्नागि माडिकॊण्ड नन्न स्वामिये\! तन्न कवित्वदल्लि ऒन्दू तप्पिल्लदन्तॆ निन्नन्नुकुरितु, नन्निन्द हाडिसिदॆ, नन्नष्टु पापमाडि, ननगॆ समरारू पापिगळु इल्लदन्था नन्नन्नुउद्धरिसलु नीनेस्वीकरिसि, निन्न दासनागि माडि कॊण्डॆ, नन्नन्नु मत्तष्टु, इन्नष्टु पक्वमाडि, नन्नन्तॆये इरुव अनेकरन्नु उद्धरिसलो ऎम्बन्तॆ, अल्लू अन्दरॆ वैकण्ठदल्लू, इल्लू ई भूलोकदल्लू, एळु लोकगळल्लू सञ्चरिसुत्तिद्दीयॆ. नीनु माडिद इन्थ दॊड्ड उपकारवन्नु ऎन्दिगादरू नानु मरॆयुवॆने?” ऎन्नुत्तारॆ.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+पार्श्व मम स्थित इमां कवितां च कुर्व स्वस्य स्तुतिं य इह मापि पाशील । उर्व गुणयुतं कुरुते पराता तं नायकं मम कथा बत! विश्वरेयम ? ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+How can I, at anytime, forget my Benefactor great,  
+Seeing His great love unto me, the sinner great,  
+Redeeming me, tending me all along and singing His glory great  
+Thro’ me, taking care to see no blemish creeps in, at that?
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३५४४ - ०४</summary>
@@ -58,7 +71,7 @@ How could I forget my father?
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
 
@@ -73,6 +86,7 @@ How could I forget my father?
 सोऽपकारं कुर्याच्चेत् किं विस्मर्तु शक्यते ? तव विस्मरणाशक्तेस्तेन कृत उपकारः कः ? इति चेत्, अहं भूत्वैवावद्यं विना स्वं काव्यं स्वयमुक्त्वा - मामुपकरणत्वेन स्वीकृत्य काव्य- गानविषये । मत्स्पर्शप्रयुक्तो दोषो यथा न स्यात्तथा काव्यमगायत् । अहं भूत्वैव - मयि स्वयं भूत्वा । अत्र गोविन्दाचार्यैरुच्यमानः प्रकारः - 'स्वयं गायति चेन्निरवद्यं समाप्तिः स्यात्, अहं काव्यं गायामि चेदपि कथंचिदेकेन प्रकारेण समाप्तिः स्यात्, मामुपकरणत्वेन स्वीकृत्य काव्यं गायन्नपि मत्स्पर्शप्रयुक्तदोष स्पर्शो यथा न स्थानथा काव्यं गीत्वा समापय'- दिति । स्वं काव्यं स्वयमुक्त्वा -- विषयानुरूपं काव्यभगापयत् । अनुपमदुष्कर्माणं मामु- ज्जीव्य - मामुपकरणत्वेन स्वीकृत्यैवं काव्यमगायत् पूर्वावस्थितेरहं कियद्दूरं प्राविश- मिति; अहं पूर्वस्थितेः पदमेकमागत्यातिष्ठं किम् ? । अनुपमदुष्कर्माणं मामुज्जीव्य -- अहमपि तेन सदृश इत्याह । सर्वज्ञत्वसर्वशक्तित्वाभ्यां तस्य सदृशो यथा नास्ति तथा, अज्ञा- नाशक्तिभ्यां मम सदृशो नास्ति । उज्जीव्य - - ' सन्तमेनं ततो विदु' (स॰ १०.६.११) रित्युक्तप्रकारेण मामुज्जीवनं यथा स्यात्तथा स्वीकृत्य | आर्जवमेव कृत्वा संचरतः — कुटिल हृदयेन मया, अस्पृष्टसंसारगन्धैनित्यसूरिभिरिवार्जवेन विनियोगं स्वीकृतवान्; मम रक्षणं कृत्वेति वा । गुणान् दृष्ट्वा - एवंभूतान शीलादिगुणाननुसन्धाय - पितरं कदा विस्मरिष्यामि ||४||
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
 
@@ -80,7 +94,6 @@ How could I forget my father?
 
 + मुझे काव्यगान के साधन रूप में स्वीकार करके सर्वथा दोष रहित स्वविषयक काव्य का स्वयं गान कर, सदृश रहित मुझ पापी का उद्धार कर ( ज्ञान युक्त करके) मेरी रक्षा करने वाले सर्वेश्वर के शील प्रभृति गुणों का अनुसन्धान कर उन महोपकारक को मैं कभी भूल सकूँगा ? अर्थात् कभी नहीं ॥ ४ ॥
 
-</details>
 </details>
 </details>
 
@@ -118,5 +131,21 @@ How could I forget my father?
 ऎऩ्ऱु मऱप्पऩ् - ऒरुनाळुम् मऱक्क माट्टेऩ्।  
 सर्वज्ञऩुम् सर्व सक्तऩुमाऩ ताऩ् तऩ् रूबत्तिले निऩ्ऱु सॊऩ्ऩाल् ऎव्वाऱामो अव्वाऱे ऒरु तप्पुमिऩ्ऱि, तऩक्केऱ्ऱवाऱु अगिल हेयप्रत्यनीग कल्याण कुण निदियाऩ कविगळै कल्याण कुण लवलेसमिल्लामल् अगिल हेयास्पदमाऩ ऎऩ्ऩुळ् पुगुन्दे सॊल्लि। मऱ्ऱॊरुवरुक्कु ऒप्पिलात् तीविऩैयेऩाऩ नाऩ् वेऱु वऴियाग उय्यमाट्टिलऩ् ऎऩ्ऱु पार्त्तु अदऱ्कागत्ताऩे इव्वळवु सॆय्दु ऎऩ्ऩै उय्यक् कॊण्डु कुऱ्ऱङ्गळ् कऴिन्दऩवॆऩ्ऱु कुणङ्गळैये मेऩ्मेल् सॆय्दु वरुगिऩ्ऱाऩ्। इत्तगैय - सीरैक् कण्डबिऱगु मऱक्कत्ताऩागुमो ऎऩ्ऩप्पऩै यॆऩ्ऱबडि। ॥। (४)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र। ऎ आकिये नन्न पक्कदल्ले इद्दु, तप्पुदल् इनि-तप्पदे तन्य-तन्नन्नु, र्ता-ताने, कविशॆल्लि- कवित्वदिन्द स्तुतिसि, ऒप्पु इला समानरिल्लदन्तॆ, तीवियो-महापापवुळ्ळ नन्नन्नु, उय्यकॊट्टु- उद्बविसुवन्तॆ स्वीकरिसि, तॆप्पमे शॆयदु - सरियागिये परिशुद्धनागि माडि, तिरिकिन-सञ्चरिसुव, शीघ्र कण्णु - शीलवन्नु नोडि, अप्पनै- इन्तह उपकारकनन्नु, ऎनु मर्व-ऎन्दिगॆ मरॆयुवॆनु ? (x-ni-8 ॥ )—-
+
+ता॥ नन्न पक्कदल्ले इद्दु ऒन्दु तप्प इल्लदन्तॆ दिव्यकवितॆयिन्द तन्नन्नु ताने स्तुतिसि, महापापियाद नन्नन्नू उजीविसुवन्तॆ स्वीकरिसि परिशुद्धनागुवन्तॆ सरिमाडि सञ्चरिसुव स्वभाववुळ्ळ महोप कारकनाद स्वामियन्नु नानु ऎन्दिगॆ मरॆयुवॆनु ?
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) It is not a matter for any wonder if the Lord sang poems of His great glory Himself. But the real wonder is, He chose Caṭakōpaṉ, ill-equipped for hymning, to sing the songs and ensured, at the same time, their perfe-ectin [perfection?], eliminating the risk of contamination through his association. “It is because of His omniscience and omnipotence that He could achieve this through me” says the Āḻvār, “notwithstanding my absolute incompetence and my sins galore, involving a good deal of reclamation”.
+
+\(ii\) Empār would reinforce the purport of this song, by saying: “when the Lord preaches directly, as He did, in His Song Celestial (Bhagavad Gītā), such gospel is indeed absolutely free from blemishes. On the other hand, when our human ingenuity is called into play, in bringing out laudatory hymns, it is laboured out, bearing the mark of our limitations. But when God chooses us as His select instrument for the propagation of His message to the world at large, He Himself speaks, untainted by the imperfections of His medium. As a matter of fact, He rids the medium of all imperfections and it is this that the Āḻvār gratefully acknowledges in this song”.
+
+[c.f. Milton’s exclamation in his swan-song:—“Give me now my lyre, I feel the stirrings of a gift divine, within my bosom blows unearthly fire, Lit by no skill of mine”.]
 </details>
 </details>

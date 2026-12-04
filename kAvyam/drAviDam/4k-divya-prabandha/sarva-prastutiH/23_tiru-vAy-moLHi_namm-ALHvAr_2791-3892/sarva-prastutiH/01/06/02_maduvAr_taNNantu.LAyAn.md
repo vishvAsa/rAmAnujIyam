@@ -33,6 +33,22 @@ that is the best service you can give him:
 
 तम्पागि, जेनु तुम्बिद, सॊबगिन तुलसिय हारवन्नु धरिसिरुव, अनादियाद वेदगळ मूलकारणनाद सर्वेश्वरनिगॆ यावुदु? एकॆ? हेगॆ? ऎन्नदॆ इरुवुदे \(यावुदु आगुवुदो अदन्ने\) अवन सेवॆगॆ सरिसमवॆन्नतक्कद्दु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+सुस्वादुगन्धतुलसीघरमप्रमेयं  
+वेदैश्व वेद्यमनघं पुरुषं पुराणम् । आरा यामि कथमित्यपि माऽस्तु चिन्ता ! सर्व करोम्यहमितीह हि दास्यकृत्यम् ॥  
+प्रथमशतकम् ।  
+१७
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+“What service is there, and that too, for poor me,  
+Appropriate to the Primate, the colossal Lord, by Vedas revealed,  
+Wearer of nice, cool, ‘tulacī’ garland, shedding honey?”  
+If one doesn’t think so (and shrink), by him is the Lord well served indeed.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_२८४७ - ०२</summary>
@@ -99,7 +115,7 @@ that is the best service you can give him:
  (ऎदुवेदु इत्यादि) मुदुवेद मुदल्वऩुक्कु ऎदु पणि? ऎऩ् पणि एदु? ऎऩ्ऩाददुवे, आट्चॆय्गैक्कु अधिकारमावतु; “नित्यसूरिगळऩ्ऱो अवऩुक्कु ईडाऩ अडिमै सॆय्यवल्लार्, नाऩ् सॆय्युमदु एदु?” ऎऩ्ऱु तऩ्ऩैक्कॊण्डु कैवाङ्गादॊऴियुमदुवे। अऩ्ऱिक्के, “मुदुवेद मुदल्वऩुक्कु ऎदु पणि? एदु ऎऩ् पणि?” ऎऩ्ऩाददुवे – “इदु अवऩुक्कु ईडऩ्ऱु” ऎऩ्ऱु सिलवऱ्ऱै विडादे, सकल कैङ्कर्यत्तिलुम् अन्वयिक्कुमदुवे आट्चॆय्गैक्कु अधिकारमावतु ऎऩ्ऩुदल्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
 
@@ -116,6 +132,7 @@ that is the best service you can give him:
 यद्वा, अनादि-वेद-कारणस्य किं कैङ्कर्यम्, किं मम कैङ्कर्यम् इति विचाराभाव एव इदम् अस्याननुरूपम् इति कानिचिद् अपरित्यज्य सकल-विध-कैङ्कर्ये ऽन्वय एव कैङ्कर्य-करणे ऽधिकारः ॥ 
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
 
@@ -123,7 +140,6 @@ that is the best service you can give him:
 
 + सुगन्धित, सुन्दर सुशीतल तुलसी की माला से अलंकृत, नित्य अपौरुषेय वेद से प्रतिपाद्य तथा उसके कारण भगवान् के अनुरूप सेवा को ढूँढ़ने का प्रयत्न छोड़कर, हर प्रकार से कैंकर्य करना ही उत्तम अधिकार है ॥ २ ॥
 
-</details>
 </details>
 
 <details><summary>Rangaswami - ईडु (en)</summary>
@@ -205,5 +221,23 @@ Nammāḻvār in the previous stanza declared, ‘seeking no personal good, burn
 मदुवार्। अन्दादियाऩ तिरुवाय्मॊऴियिल् इङ्गु मगरम् मुदलिवॆङ्ङऩम्? मुऩ् पाट्टिऩ् ईऱ्ऱॆऴुत्तो, असैयो, सीरो, अडियो मेऱ्पाट्टिऩ् मुदलाऩाल् अन्दादियाम्। इङ्गे 'पुरिवदुवुम् पुगैबूवे' ऎऩ्ऱे मुऩ्बाट्टिऩ् मुडिवॆऩ्ऩिल्- अन्दादियावदु पॊरुळिसैयन्दादि, इयलिसैयन्दादि ऎऩ इरुवगैप्पडुम् इङ्गे पॊरुळिसैयन्दादि यॆऩ्बर्। इदऩ् मेलुम् पू ऎऩ्बदऱ्कुम् मदु ऎऩ्बदऱ्कुम् पॊरुळॊऩ्ऱो ऎऩ्ऩिल्, पूवुम् मदुवुम् वेऱाऩालुम् पूविऱ्कुम् मदुवुक्कुम् सेर्त्ति इरुप्पदे पोदुमॆऩ्बर्। वदुवार् ऎऩ ओदि पोरच्चेरुमॆऩ्बदुमुण्डु। वदु ऎऩ्बदु वदुवै ऎऩ्बदऩ् कडैक्कुऱैत्तलाय् मणम् ऎऩ्ऱ पॊरुळदॆऩ्बर्। वदु ऎऩ्ऱ सॊल्लुक्कु मदु पॊरुळॆऩ्बारुमुळर्। इप्पोदु ‘पूवे' ऎऩ्ऱविडत्तिलुळ्ळ वगरम् तॊडङ्गप् पॆऱ्ऱदाम्। इन्द वगरम् पोले, 'पुरिवदुवुम् पुगै पूवे' ऎऩ्ऱविडत्तिलुळ्ळ मगरमे तॊडङ्गप्पॆऱ्ऱु मदुवारॆऩ्ऱे पाडमागलामेयॆऩ्बर् सिलर्। 'पुरिवदु मावदु पूवे ऎऩ्ऱ पाडत्तै मुऩ्बाट्टिऱ् कॊण्डु, अङ्गुळ्ळ मगरमो, वगरमो इङ्गु मुदलिलॆऩ्बर् मऱ्ऱोर्। पऩ्ऩीरायिरप्पडियिल् पुरिवदुमामदु ऎऩ्ऱदे पुरिवदुमावदु ऎऩप् पिऴैयागप् पडिक्कप्पडुगिऱ तॆऩ्ऩलाम्। 'कऱ्पऩै सॆय्बवर् पुगैमदुवे' ऎऩ्ऱु मुऩ् पाट्टिलुम् कऱ्पऩै सॆय्यलाम्। मदु ऎऩ्ऱालुम् पू ऎऩ्ऱालुम् मदुनिऱैन्ददुऴाय्प् पूवे पॊरुळ् ऎऩ्बदाम्। २।  
 ==
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र॥ अर्म-रमणीयवाद, मदु आ‌-मधुपरिपूर्णवाद, तण्‌ तुार्या-शीतलवाद तुलसीमालॆयन्नु धरिसिरुववनागि, मुदु वेद-प्राचीनतमवाद वेदगळिन्द सङ्कीर्तितनागिरुव मुदनुक्कु जगत्कारणभूतनाद भगवनिगॆ, ऎदु एदु- यावुदु यावुदु, र्ऎपणि-नानु माडबेकाद कैङ्करवु, ऎन्नादु-ऎन्नदॆ, अदुवॆ-सर्व विध कैङ्करदल्लि उण्टाद आ प्रीतिये, आळ तॆय्यु-कैङ्करवन्नु माडलु, डु-(अधिकारसवृत्तियन्नुण्टुमाडलु) तक्कुदु,
+
+ता॥ दिव्य तुलसीमालाधरनागि वेदप्रतिपाद्यनागिरुव पुराण पुरुषनिगॆ नावु याव याव कैङ्करवन्नु माडबल्लॆवॆन्दु चिन्निसि भीतरागदॆ सर्वविधक्केकवन्नू नावु माडुवॆनॆन्दु कैङ्करदल्लि आदरातिशयवन्नु तोरिसोणवॆ निमगॆ कैङ्कय्यदल्लि अधिकारस यन्नुण्टुमाडुवुदॆन्दु तात्पय्य,
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) Having ruled out, in the preceding song, the restriction regarding the thing to be offered to the Lord, the Āḻvār now stresses the fact that there is also no restriction regarding the persons eligible to serve Him. If one does not shrink back from the Lord’s service, in bewildering amazement that there is hardly any service that can be rendered, appropriate to the colossal stature of the Lord and, that too, by one with serious limitations, it is as good as having served the Lord. In other words, there is hardly any scope for such a feeling of aloofness.
+
+\(ii\) Even a faded garland coming in contact with the Lord’s person will become fresh again and shed copious quantities of honey. That being so, the devotee need not have any qualms in regard to the offerings to be made.
+
+\(iii\) As Bādarāyaṇa (*Sage Vyāsa*) has pointed out in his ‘Brahma Sūtra,’[^sm_01_06_1] the Lord can be known only through the authority of the Vedas, as distinguished from Ocular and inferential knowledge. The Supreme Lord is revealed by the Vedas, as the first and foremost.
+
+[^sm_01_06_1]:  ‘lakṣmyā saha hṛśīkeśo devyā kāruṇya rūpayā’ (Śrī Pāñcarātra.)
 </details>
 </details>

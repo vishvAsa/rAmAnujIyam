@@ -4,6 +4,14 @@ title = "+०६ परिवदिलीशनैप्पाडि,"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+अ-क्रीतैर् अर्च्य-भावाद् अ-नियत-विविधाभ्य्-अर्चनाद् अल्प-तुष्टेः  
+प्रह्वा-वर्ज्येश-भावात्, स्व-विषय-नियतेष्व् आदरात्, स्वादु-भूम्ना ।  
+पादासक्त-प्रसत्तेः+++(←सद्)+++, सकृद्-उपचेतने मोक्षणाद् धर्मसौस्थ्यात्  
+क्षिप्र-क्षिप्ताहितत्वात् सु-कर-भजनतां **माधवस्याभ्यधत्त** ॥ (1-6) 17
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 दास्येषु देश-समयाङ्ग-कर्तृ-  
@@ -40,7 +48,7 @@ title = "+०६ परिवदिलीशनैप्पाडि,"
 “शिरसा प्रतिग्रुह्णाति” – इवऩ् कालाले पॊगट्टवऱ्ऱैयुम् अवऩ् तलैयाले सुमक्कुम्। “देवः” – कालाले कॊळ्ळप् पिऱन्दवऩ्। “स्वयम्” – सॆल्वक्किडप्पु उण्डॆऩ्ऩा, महिषीस्वेदत्तुक्कु आळिड वॊण्णादे। आग इप्पडिगळाले, अवऩुडैय स्वाराधतैयैच् सॊल्लुगिऱार् इत्तिरुवाय्मॊऴियाले।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ६</summary>
 
@@ -62,6 +70,7 @@ title = "+०६ परिवदिलीशनैप्पाडि,"
 [^6_0_2_Star]: "पत्रं पुष्पं फलं तोयम्" इत्य् अत्र गीता-श्लोकस्य अयं विशेषार्थो ऽनुसन्धेयः । अत्र पत्र-शब्देन संस्कृत-वेदः, द्राविड-वेदः, तत्-समानार्थकाः स्तोत्रादयश् च विवक्षिताः । "छन्दांसि यस्य पर्णानि" इति श्रीकृष्ण-परिभाषायाम् "छन्दांसि यस्य पर्णानि" इत्य् उक्त्या एते सर्वे पत्रत्वेन व्यवह्रियन्ते । पुष्पम् — "अहिंसा प्रथमं पुष्पं पुष्पम् इन्द्रिय-निग्रहः । सर्व-भूत-दया पुष्पं क्षमा-पुष्पं विशेषतः । ज्ञानं पुष्पं तपः पुष्पं ध्यानं पुष्पं तथैव च । सत्यम् अष्ट-विधं पुष्पं विष्णोः प्रीति-करं भवेत् ।" इति प्रमाण-श्लोकानुरोधेन नारायणस्य प्रिय-भूतानि एतानि पुष्पाणि ग्राह्याणि । फलम् = "सर्व-कर्म-फल-त्यागं ततः कुरु यतात्मवान्" इति भगवदुक्त-रीत्या फल-समर्पणम् उच्यते । तोयम् = "आह्लाद-शीत-नेत्राम्बुः पुलकीकृत-गात्रवान् । सदा पर-गुणाविष्टो द्रष्टव्यस् सर्व-देहिभिः ।" इति भक्ति-पारवश्य-कार्यं तोयम् उच्यते ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ६</summary>
 
@@ -69,7 +78,6 @@ title = "+०६ परिवदिलीशनैप्पाडि,"
 पूर्व दशक में, अपनी अयोग्यता का ख्याल कर दूर हटने वाले हठात् गले लगाया - यह विषय, प्रतिपादित हुआ । यद्यपि क्षुद्र चेतन के
 श्रीसूरि को भगवान् ने द्वारा क्षुद्र उपकरणों से परिपूर्ण परमात्मा के प्रति कुछ परिचर्या करने से उनको किसी अप्राप्त वस्तु की प्राप्ति नहीं होती, तथापि इसके द्वारा अपने शेषत्व स्वरूप लाभ के लिये किया गया जो कुछ भी कैंकर्य है - उसे, प्रभु अपना ही प्रयोजन मानते हैं । लोक में देखा जाता है कि किसी बड़े पुरुष को प्रसन्न करने के लिये बड़ी कठिनाई का सामना करना पड़ता है, परन्तु परमात्मा को प्रसन्न करने में कोई विशेष क्लेश नहीं होता है । इस बात को स्वयं भगवान् ने गीता के 'पत्रं पुष्पं फलं तोयम्' इस श्लोक में स्पष्ट किया है । इस पद्य में भक्ति शब्द दो बार प्रयुक्त है। इससे यह तात्पर्य अभिव्यक्त हुआ है कि भगवान् अपने लिये दी जाने वाली वस्तु का ख्याल न करके देने वाले की भक्ति को ही देखते महाभारत मोक्ष धर्म में कहा गया है कि – अनन्य भक्ति वाले जो सेवा करते हैं उन सबको भगवान् शिर से धारण करते हैं। इसी प्रकार उद्योग पर्व में पाण्डव दूत बनकर आते समय धृतराष्ट्र के प्रति श्रीविदुरजी कहते हैं कि भगवान् जनार्दन स्वागतार्थ सजाये गये पूर्णकुम्भ, पादप्रक्षालन और कुशल प्रश्न के अतिरिक्त कुछ नहीं चाहते । इसी प्रसङ्ग में श्रीयामुनाचार्य कृत स्तोत्ररत्न का ' त्वदङ् घ्रिमु- द्दिश्य कदापि केनचित्' इत्यादि पद्य भी अनुसन्धेय है ।
 
-</details>
 </details>
 
 <details><summary>Rangaswami - ईडु (en - प्रवेशम्)</summary>
@@ -145,5 +153,12 @@ This Lord’s quality is interpreted in another way. As the devotee offers the t
 
 [^1_6_12]: The Commentator, by using the phrase, ‘mahiṣī svedam’, explains the context properly. Mahiṣīsvedam - wife’s sweat.
 </details>
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+Following the pattern, hitherto noticed, of bringing to the fore a particular auspicious trait of the Lord in each decad (Tiruvāymoḻi), ‘Swārādatva’ (i.e.) easy worshippability of the Lord is emphasised in this decad. Unlike the minor deities whom it is very hard to propitiate, what with the sacrifice of goats and hens and other such harsh demands on their votaries, the Lord is pleased with whatever is offered to Him lovingly, with pious will. Being above wants of any kind, it is unthinkable that He would want from us any offering at all. God sets greater value upon the devotion of the heart than the material value of outward offerings. He hates hypocrisy and estimates the sincerity of the soul. In His song Celestial, He has affirmed: ‘Whoever offers Me in faith and love, a leaf (as Draupati [Draupadi] did), a flower (as Gajendra did), a fruit (as Sabhari did), water poured forth (as Ambariṣā did), that offering I accept, lovingly made with pious will. Things, easy of procurement for all, including the poorest of the poor, offered, not for expiation of sins or securing other ends but considering giving to Me as an end in itself and out of sheer inability to exist without making a lovegift to Me are indeed acceptable. In the absence of the devotee’s inability to offer anything for eating, I consume even the leaves and flowers offered. Vidura gave me plantain skins and Kuchela gave me but poor beaten rice and yet, I devoured them all with great avidity, like a famished fellow”.
+
+The outward offerings may be trifles but, in God’s eye, they carry much weight, when offered in humility and devotion. Once some Princes had a desire to offer campaka flower to Lord Jagannatha at Pūri, knowing that it is His favourite flower. On going to the flower market, they found that all but a single flower had already been sold out. Each one of the Princes was keen on buying it and offered competitive price. One of them staked his entire fortune, bought the flower and offered it to the Lord. That night, God appeared in the Prince’s dream and said, “The debt of thy flower is very heavy. I cannot bear its weight”, thus showing His gracious acceptance of the sincerely made offering. As already stated, the Lord is above wants of any kind, and yet He greedily grabs at the selfless service rendered unto Him by the devotees disinterestedly, as an end in itself. In this decad, the Āḻvār enjoys and extols this great trait of the Lord.
 </details>
 </details>

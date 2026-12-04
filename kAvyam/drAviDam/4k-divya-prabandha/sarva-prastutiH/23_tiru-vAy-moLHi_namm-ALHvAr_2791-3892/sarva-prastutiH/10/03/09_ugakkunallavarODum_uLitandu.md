@@ -35,6 +35,24 @@ Dear one, listen to what I say.”
 
 नीनु प्रीतिसुव सद्गुणॆयराद स्त्रीयरॊडनॆ सेरिदागलॆल्ल निन्न दुःखम तीरि अवरूसह आनन्द पडुवागलॆल्ल नाम सन्तोषपडुवॆम. नीनु नम्मॊडनॆ इरुवाग पडुमदक्किन्तलू हॆच्चु सन्तोषवन्नु पडुवॆम. बेरॆ स्त्रीयरॊडनॆ नीनु इरुमदन्नु सहिसलारद स्त्रीत्वम नमगॆ बेड. (नमगॆ अवर विषयदल्लि) असूयॆ इल्ल. स्वामी\! नीनु हसुगळन्नु मेयिसलु काडिगॆ होगबेड. अल्लि कंसदिन्द कळिसल्पट्ट राक्षसरु अवरिगॆ बेकाद रूपगळन्नु धरिसिकॊण्डु अलॆयुत्तिरुत्तारॆ. कंसनिगॆ भयपट्टु एनु बेकादरू माडबल्लरु. अवर कैयल्लि नीनु सिक्किकॊण्डरॆ अवरिगू निन गू जगळवागुमदु. निन्नदु बॆण्णॆतिन्द मृदुवाद शरीर. आ जगळ ऎल्लिगॆ होगि मुगियुमदो? इन्नू एनेनु अनर्थगळु उण्टागुमदो? आद्दरिन्द नन्न मातुगळन्नु केळु अय्यो\! काडिगॆ होगबेड.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+उकक्कु नल्लवरोडुम्  
+प्रीताभिः कामिनीभिर्यदि चरसि सुखं प्राप्नुषे वीतदुःख-  
+स्त्वं मे नाथ ! प्रियं मे महदिति विदितं ! माऽस्तु मे स्त्रीत्वदोषः । विश्लेषो दुस्सहा मे ! पशुगणमनु मायाहि ! कंसेरितैस्तें नानायुद्धानि च स्युर्निशिचरनिवहैर्हन्त ! मेऽनुव्रजोक्तिम् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+My Lord, we are not the jealous sort that shall disdain  
+Your making love unto others; when you do in their company revel,  
+Elated we too shall be; You shall, therefore, refrain  
+From grazing the cows, there is also the lurking evil  
+Of Kaṃsa’s agents roaming about in forms unknown,  
+When You are with them in encounter locked, what will happen,  
+Alas! I can’t say; do not follow the cows, unto my advice do listen.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८१३ - ०९</summary>
@@ -60,7 +78,7 @@ Dear one, listen to what I say.”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
 
@@ -79,6 +97,7 @@ Dear one, listen to what I say.”
 [^3_9_2]: कंसमीपे ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
 
@@ -86,7 +105,6 @@ Dear one, listen to what I say.”
 
 + हे श्यामसुन्दर ! हम से भी अच्छी प्रेमिकाओं के साथ विहार करके आपके हृदय के दुःख को दूर होते देखकर हम सर्वदा अधिक सुख पायेंगी । आपकी प्रीति से बहिर्भूत अपने स्त्री-स्वभाव को हम वर्दास्त नहीं कर सकतीं, अतः आप गाय चराने के लिए मत जाइये । कंस के प्रेरित बहुत से असुर लोग इच्छानुसार रूप स्वीकार कर सदा संचार करते रहते हैं; वे यदि आक्रमण करेंगे तो उनका और आपका वहाँ पर कुछ न कुछ अनर्थ होगा, इसलिये मेरी बात स्वीकार कीजिये ॥ ९ ॥
 
-</details>
 </details>
 </details>
 
@@ -134,5 +152,20 @@ Dear one, listen to what I say.”
 कॊळ् - नी इसैय वेण्डुम्।  
 नी प्राक्रुद मऩिदऩल्लै। ऎम्बॆरुमाऩ्। ऎङ्गळुक्कु स्वामि। नाङ्गळ् अडिच्चिगळ्। सेषर्गळुक्कु सेषियऩ् उवप्पुक्किणङ्ग नडप्पदे कडमै। 'आत्माबिमानानुगुण पुरुषार्त्त व्यवस्त्तया' ऎऩ्बर्। आगैयाल् उऩ् अबिमाऩत्तिऱ्कु यावर् पात्रमागिऩ्ऱऩरो, अवरे पूर्वजऩ्मङ्गळिऱ् सॆय्द महा सुक्रुदङ्गळाले नल्लवर्गळ्। इडरिऩ्ऱि अवर्गळोडु नी सॆय्युम् लीलै कळाल् उऩक्कु आऩन्दमॆऩ्ऱाल्, इदऱ्कु मेलाऩ मगिऴ्च्चि ऎङ्गळुक्कु ऎऩ्ऩ उळ्ळदु ? ? अदे वेण्डुम्। इदऱ्कु माऱाग नीयुम् अन्द नल्लवर्गळुम् नाङ्गळुम् कष्टङ्गळुक्कु आळाम्बडि असुरक्कूट्टत्तिऱ्कु वसप्पडुगै उऩक्कुत्तगादु। ऎऩ्ऩ वीर्यमुळ्ळवऩायिऩुम् ऎऩ् सॊऱ्कॊण्डु निऱ्क वेण्डुमॆऩ्ऱबडि। विरिवु पदवुरैयिल्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र। उकक्कु-नीनु आदरिसुव, नल्लवरॊडुम् - ऒळ्ळॆ स्त्री जनरॊडनॆ उत्तितन्नु- सञ्चरिसि, उर्ततिरुवुळ्ळ-निन्न हृदयदल्लि उण्टाद, इडर् कॆडुम् तोटु-दुःखवु तीरुवागलॆल्ला, नाण्णु नावु, वियक्क-अधिकवागि, इन्नु दु-सनोषपडुवॆवु. ऎम् पॆद्म-नम्म स्त्रीत्ववन्नु, आम्-सहिसलारॆवु. ऎम्मॆरुर्मा नम्म स्वामिये!, पशुमे पोकेल्-हसुगळन्नु मेयिसुवुदक्कॆ होगबेड. कण्ण एव - कंसन प्रेरणॆयिन्द, पल अशुरर् कळ् अनेक राक्षसरु, वेण्णु रुवम् कॊण्णु - (कामरूपिगळादुदरिन्द) निनगॆ इष्टवाद वञ्चकरूपगळन्नु धरिसि, मिक - प्रबलवागि, निनु उतरुव‌ अल्लल्लि निन्तु सञ्चरिसुवरु. अकप्पडिल् - कैगॆ सिक्किदरॆ, अवरॊडु-अवरॊडनॆयू, निन्नॊडु-निन्नॊडनॆयू, आ-अल्लिये, अवत्तङ्गळ्-अवद्यकरवाद कूटियुद्धगळु, विळ्ळॆ युम्-बॆळॆयुवुवु. र्ऎ शोल् - नन्न मातन्नु, कॊळ्-अ०गीकरिसु, अन्नो - अय्यो !
+
+ता॥ नीनु आदरिसुव ऒळ्ळॆ जनरॊडनॆ नीनु सञ्चरिसि, निन्न हृदयदल्लिद्द दुःखवु तीरुवागलॆल्ला नावु बहु सषपडुवॆवु. नावु नम्म स्त्रीत्ववन्नु सहिसलारॆवु. नम्म स्वामिये ! हसुगळन्नु मेयिसुवुदक्कॆ नीनु होगबेड, कंसन प्रेरणॆयिन्द अनेक राक्षसरु माया वेषगळन्नु धरिसि अल्लल्लि सञ्चरिसुवरु. कैगॆ सिक्किदरॆ अवरिगू निनगू घोरयुद्धगळु सम्भविसुवुवु. नन्न मातन्नु केळु, अय्यो ! (नीनु ऎल्लू होगबेड,) 
+तृतीय दशक
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) Kṛṣṇa was in no mood to swallow the Gopī’s statement, in the preceding song, that she would allow Him to flirt with other ladies, right in front of her. He thought it was a mere ruse to keep him back, as it was against their grain to suffer gladly Kṛṣṇa making love to other ladies, and that too, in their presence. He put it straight to the Gopī that He couldn’t bring Himself to believe their so-called tolerance and accept their statement, at its face value. The Gopī now avers that the pleasure, derived by beholding the bliss enjoyed by Him in the company of those other ladies, was indeed much greater than what they could have by their union with Him. If the Lord takes greater delight in mingling with those other ladies than with the Gopīs, the latter would also share the Lord’s delight which is paramount. In short, the Lord’s delight is theirs and they have no delight of their own. It is of course a natural failing of any woman, judged by common place standards, to be terribly intolerant of her Lord sharing the connubial love with any other lady. But here, in the case of the Gopis, their God-love transcends their feminity when the latter clashes with the Lord’s own delight which, it may be reiterated, is of paramount consideration. So then, here again is a clear enunciation of the highest moral value, in its crystallised form, vide also II-9, III-3 and VIII-10. These have been juxtaposed in aphorism 211 of Ācārya Hṛdayam.
+
+\(ii\) Kṛṣṇa, however, insisted that He went into the forests to graze the cows, purely as a matter of religious duty and that He had no love-affair with any one on the way, as they apprehended. The Gopīs were sporting enough to accept the Lord’s statement and even so, they could not but emphasise the danger to His life at the hands of Kaṃsa’s aides, as Kaṃsa deployed agents all over the place, capable of assuming, at will, any form by way of eluding Kṛṣṇa, their target. The Gopīs would want Kṛṣṇa to stay back, at least on this ground.
 </details>
 </details>

@@ -34,6 +34,23 @@ in their beautiful jewel-studded maṇḍapams.
 
 अवनगुणगळ ध्यानदल्लि मग्नरागिरुववरे आगुवरु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+सर्वॆश्वरेशप्पभिमुखे स्वयमागते र्७ दिव्य च भक्तनिवर्मणिमपे तैः । आनन्दसिद्धि मनदत्परमां शतारि-  
+साहसकेत्र दशकान्मुनयो दिवि स्युः ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Those that can recite these songs ten,  
+Out of the thousand Veda-oriented songs of Caṭakōpaṉ  
+Of Kurukūr, abounding in many a flower garden fine,  
+Recounting his enjoyment in Heaven of beatific bliss eternal,  
+In the company of the devotees great, in the gem-set hall,  
+Greeted by the Lord Supreme and the Divine Mother,  
+Will become sages, steeped in the Divine, for ever.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८८१ - ११</summary>
@@ -73,7 +90,7 @@ in their beautiful jewel-studded maṇḍapams.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
 
@@ -90,14 +107,6 @@ in their beautiful jewel-studded maṇḍapams.
 
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
-
-भावार्थ — उपसंहार में यह बता रहे हैं कि - इस दशक के अभ्यास करने वाले महानुभाव, नित्यसूरियों के समान बनेंगे ।
-
-+ श्रीमहालक्ष्मी के सहित भगवान् स्वयं पधारकर (मुक्तात्मा का ) स्वागत करने पर, आनन्द- मय महामणिमण्डप में असीम आनन्द वाले भक्तों के साथ (एक होकर) रहने के प्रकार का वर्णन करने वाले, विकसितपुष्पों के गुच्छों से सुशोभित उद्यानों से परिवृत श्रीकुरुकापुरी के श्रीशठकोपसूरि द्वारा विज्ञापित छन्दोमय सहस्रगीति के अन्तर्गत इस दशक का अभ्यास करने वाले सज्जन, भगवद्गुणों का सर्वदा अनुभव करने वाले मुनि ही हैं, अर्थात् उस प्रकार के नित्यसूरि सदृश बनेंगे ॥ ११ ॥
-
-</details>
-
 <details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
 
 द्रविडोपनिषत्सङ्गतिः
@@ -110,6 +119,14 @@ in their beautiful jewel-studded maṇḍapams.
 स्वं लोकं प्रापयेच्छ्रीपतिरिति कथयां श्रीशठारिर्बभूव ॥ ११२ ॥
 
 </details>
+</details>
+
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+
+भावार्थ — उपसंहार में यह बता रहे हैं कि - इस दशक के अभ्यास करने वाले महानुभाव, नित्यसूरियों के समान बनेंगे ।
+
++ श्रीमहालक्ष्मी के सहित भगवान् स्वयं पधारकर (मुक्तात्मा का ) स्वागत करने पर, आनन्द- मय महामणिमण्डप में असीम आनन्द वाले भक्तों के साथ (एक होकर) रहने के प्रकार का वर्णन करने वाले, विकसितपुष्पों के गुच्छों से सुशोभित उद्यानों से परिवृत श्रीकुरुकापुरी के श्रीशठकोपसूरि द्वारा विज्ञापित छन्दोमय सहस्रगीति के अन्तर्गत इस दशक का अभ्यास करने वाले सज्जन, भगवद्गुणों का सर्वदा अनुभव करने वाले मुनि ही हैं, अर्थात् उस प्रकार के नित्यसूरि सदृश बनेंगे ॥ ११ ॥
+
 </details>
 </details>
 
@@ -155,5 +172,36 @@ in their beautiful jewel-studded maṇḍapams.
 पिरबन्दरक्षैयिल् १० - ९ सूऴ्विसुम्बु उरै मुऱ्ऱिऱ्ऱु।  
 आऴ्वार् तिरुवडिगळे सरणम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र अवर-लक्ष्मिनाथराद अवरे, वन्नु ऎदि‌ कॊळ्ळ - बन्दु ऎदुरिगॆ निल्ललु, मामणिमण्णपत्तु - श्रीमहामणिमण्ण पदल्लि, अन्न मिल्-अनवधिकवाद, सेरित्तु - परमानवुळ्ळ, अडियरोडु- नित्यसूरिगळॊडनॆ, इरुमै- कूडि इरुव महाभाग्यद प्रकारवन्नु, कॊन्नु अलर् - पुष्पगुच्छगळु विकसिसुव, पॊल् - उद्यानगळुळ्ळ, कुरुकूर्- कुरु कापुरिय, शडकोर्प-श्री शतारिमुनियु, शूल्- रचिसिद, शन्गळ् - छन्नस्सुगळुळ्ळ, आयित्तु - सहस्रपद्यावळियल्लि, इवल्ला. ई हत्तु पद्यगळन्नु बल्लवरु, मुनिवरे-(परमपददल्लि) भगवद्गुणगळ मननदल्लि आसक्तरागुवरु.
+
+ता॥ लक्ष्मीनाथनाद सर्वॆश्वरने अभिमुखनागि बन्दु निल्ललु, श्री महामणिमण्णपदल्लि अनवधिकवाद परमानवुळ्ळ नित्यसूरि गळॊडनॆ कूडि इरुव महाभाग्यवन्नु वर्णिसलु - दिव्य पुष्पद्यान भरितवाद कुरुकापुरिय श्री शतारिमुनियु रचिसिद सहस्रपद्यमालॆ यॊळु ई हत्तु पद्यगळन्नु बल्लवरु परमपददल्लि गुणानुभवनिष्ठ राद मुनिगळागुवरु, 
+602 
+दशम शतक. 
+(-ev-To 11)- 
+सत्कारमध्वनि सुरैरपि सन्नि कृष्ण 
+प्रत्यद्ध तिं परमधाम्मि जनैस्तदीय । तत्र स्थितिं सुखमय ां च हरिप्रियाणा मासादितो मुसम्भून्नवने शठारिः ॥ 
+( द्र-उ-ता-र । 
+स्वामित्वाशनारायण इति यशसा विक्रमाद्विष्टपानां श्रीमताचक,वा ज्जलनिधिशयनाडिपि गोविन्नभावात् । वैकुण्य स्वामिभावादपि च निजजनानर्चिराद्याख्यगत्या 
+3 
+स्वं लोकं प्रासयेचि पतिरिति कथयां श्रीशठारिर्ब भूव ॥ (ई नमदशकद सारांश ...) 
+ई ऒ०बत्तनॆय दशकदल्लि मुक्तरिगॆ अर्चिरादि मार्गदल्लि उण्टागुव अतिथिसत्कारगळु वर्णिसल्पट्टिवॆ. मेघगळ वाद्य घोष गळू समुद्रगळ अलॆगळू अलङ्कृतवाद सप्त द्वीपगळू पर्वत रूप वाद तोरणगळू इवरन्नु अभिनन्दिसुत्तिरलु, आया लोकगळल्लिरुव वरु धूपकुसुमादिगळिन्द आराधिसि अञ्जलिमाडिदरु. मुनिगळू कूड तम्म मौनवॆम्बिट्टु इवरन्नु अभिनन्दिसि आह्वानमाडिदरु. मत्तु देवतॆगळू द्वादशादित्यरू सत्करिसिदरु. आतिवाहिकराद सूरिगळू वैदिकरू किन्नररू गरुडरू उपचरिसि स्तुतिसिदरु. अल्लल्लि सुगन्न वुळ्ळ धूपगळु व्यापिसि इद्दुवु. काळॆगळ शब्दगळू दक्षिणावर्तशब्दगळ ध्वनिगळू भेरीनादगळू मॊळगिदुवु, देवगळू इवरन्नु आह्वानमाडि अभिनन्दिसिदरु. मरुत्तुगळू अष्टवसुगळू स्तुतिसिदरु. नित्यसूरिगळु अभिमुखरागि बरलु ई मुक्तरु श्री कुण्णलोकद गोपुरगळॊळगॆ प्रवेशिसिदरु. अनन्तर दिव्यसूरिगळु इवर पाद गळन्नु तीर्थोदकदिन्द शोधिसि आदरिसिदरु. अप्परस्त्रीयरू इवरन्नु ऎदुरुगॊण्डु पादुका-दिव्यश्रीचर्ण पूर्णकुवादि गळन्नु तन्दु उपचरिसिदरु. अनन्तर इवरु सर्वॆश्वरनिन्द अभि नन्दिसल्पट्टु श्री महामणि मण्णपदल्लि नित्यसूरिगोष्ठियल्लि सेरि परमानन भरितरादरु, 
+दशम दशक.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) This end-song sets out the benefit, accruing to the chanters of this decad, as being their elevation on a par with the sages in the high Heaven, immersed in incessant contemplation of the auspicious attributes of the Lord.
+
+\(ii\) Oh, what a glorious ascent! How exciting, exhilarating and entertaining is this special Heaven-bound route, exclusively earmarked for the ardent devotees of Lord Mahāviṣṇu! And there, at the other end, what a glorious reception by the Celestials, *en masse*, headed by their Chief, the Lord Himself, accompanied by the Divine Mother! And then, sitting in the grand gemset hall of Heaven, of incomparable excellence, in that august assembly, presided over by the Lord and the Divine Mother sharing His throne, is indeed the very acme of that inexhaustible bliss and beatitude.
+
+Well, the Āḻvār has, at long last, achieved what he had pined for, all along, namely, the enjoyment of the Lord in Heaven, in the holy company of the great ones.
+
+\(iii\) The Āḻvār has now entered the second stage, namely, ‘Para Jñāna’, in the ascending scale of God-love, which falls into the three distinct compartments of ‘Para Bhakti’, ‘Para Jñāna’ and ‘Parama Bhakti The first of these three stages became pronounced when the Supreme Lord, with lotus eyes, got into the Āḻvār’s eyes, (1-9-8) and thus blessed the Āḻvār with His glorious vision. This ‘Para Bhakti’ gathered momentum and got intensified to its farthest limit in X-8-7, where the Āḻvār referred to the Lord’s continuous stay in his full view, for his eyes to feast upon. The intensity of divine love, surging within, is such that it seeks to break its bounds and launch into external perception and enjoyment of the Lord, the grand vision, outstripping the narrow limits of mental comprehension (Darśana). And now, this glorious darśan, given expression to, by the Āḻvār, by way of referring to his blissful participation in the grand galaxy of the ‘Nityas’ and ‘Muktas’ in Heaven, the eternal land of inexhaustible bliss, marks the second stage of his Godlove, namely ‘Para Jñāna’, in full swing (vide aphorisms 230 and 231 of Ācārya Hṛdayam).
+
+\(iv\) *The bliss eternal*: The eternal land (Heaven) is the abode of unalloyed bliss interminable, the diametrically opposite of Earth, the harrowing abode of endless misery and nothing but that. The so-called enjoyment, resorted to and indulged in, by the folks over here is nothing but misery under the cloak of enjoyment, pain in the garb of pleasure. When King Pāṇḍu aimed an arrow at a deer, the dying deer exclaimed: “A Rṣi that I am, my wife and I could snatch just a little time for sexual enjoyment and we disguised ourselves as deers, for this purpose. And this rare moment, one in a thousand, alas! You didn’t allow us to avail of. So, this is life!”
 </details>
 </details>

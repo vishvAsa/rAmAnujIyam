@@ -33,6 +33,20 @@ and my red mouth and dark eyes have become pale:”
 
 गॆळति, इन्नु मेलॆ नम्म विषयदल्लि ऊरिनवर हास्यदूषणॆगळु एनु माडुवुवु? नन्न कॆन्दावरॆयन्तॆ कण्णुळ्ळ नायकनु नन्नन्नू आशापूर्णवागि स्वाधीनपडिसिकॊण्डिद्दानॆ. नन्न मुञ्चिन सुन्दरवाद कॆम्पनॆय देहकान्ति अळिदुहोगि, देहवु कृशवागि, नन्न चॆन्दुटिगळू करिय कण्णुगळू हळदियागिवॆ. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+तृतीय दशक,  
+पद्माक्षः किल मां विजित्य नितरां भाति स्वयं चॊल संश्लेषविवर्जिता७स्मि वपुषि ग्लान्या दृशं कर्शिता । वक्त नेत्रयु, च मे धवळता चाव वैवर्ण्यतः । किं वा स्यात्सखि' नः प्रजल्पवचनैर्लोके नृणां मौड्यतः?॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+My Lord with red-lotus eyes robbed me of my modesty.  
+With my complexion gone, my body is thinning down,  
+The hue of my red lips and eyes black is also going down  
+What indeed is the reproof of these folks unto me?
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३२५६ - ०२</summary>
@@ -67,7 +81,7 @@ and my red mouth and dark eyes have become pale:”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
 
@@ -103,6 +117,7 @@ and my red mouth and dark eyes have become pale:”
 [^3_2_6_5]: शरीरसत्तामेव प्रार्थये किम् । [[P251]]
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
 
@@ -110,7 +125,6 @@ and my red mouth and dark eyes have become pale:”
 
 + हे सखि ! कमलनयन भगवान् ने मेरा सर्वस्व हरण कर लिया है; मेरा पूर्व सौन्दर्य नष्ट हो गया और शरीर कृश हो गया है तथा लाल होंठ एवं काली आँखों में विवर्णता छा गयी है, अर्थात् वे फीके पड़ गये हैं । अब इस से आगे ग्रामिणों का निन्दावचन क्या करेगा ? ॥ २ ॥
 
-</details>
 </details>
 </details>
 
@@ -158,5 +172,18 @@ and my red mouth and dark eyes have become pale:”
 ऎऩ् सॆय्य। ऎऩदु सिवन्द। तऩ्ऩैत् तुदिप्पदऱ्कागच् चॊऩ्ऩदल्ल; इप्पोदुळ्ळ माऱुबाट्टैक् कूऱुवदऱ्काग मुऩ् निलैयै युणर्त्तिऩदु मट्टुम्। इऩि, ऎऩ् सॆय्य - ऎऩ्ऩ सॆय्वदऱ्कागवो इङ्ङऩम् पयप्पूर्न्दमै ऎऩ्ऩलाम्।   
 ऊर्न्द। परन्दऩ। अह्ऱिणैप्पऩ्मै। (२)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र शॆय्य ता-रै - कन्दावरॆयन्तॆ इरुव, कर्ण्ण-कण्णुगळुळ्ळ स्वामियु, ऎण्णॆ-नन्न वनागि (ननगॆ भव्यवागि), ऎन्नॆ-नन्नन्नु, नित्य कॊर्ण्णा - पूर्णवागि अपहरिसिदनु. र्मु - मुन्दॆ तोरुत्तिद्द, शिय्यमामै-विलक्षणवाद शरीरकान्तियू, इन्नु नष्टवागि, मेनि- शरीरवू, मलिवु ऎम्दि - कार्श्यवन्नु हॊन्दि, ऎ - नन्न, शॆय्य वायुम् - कॆम्पागिद्द वस्त्रवू, करुम् कण्णु - नीलवागिद्द 
+- नेत्रवू, पयप्पु - बिळुवरि वैवर्ण्यवु, ऊर्‌ - हरडिकॊण्डन्तॆ आदुवु. तो-सखिये !, इनि - इन्नु मेलॆ, नम्म-नम्मन्नु, ऊरवर् कट्टॆ-ऊरिनवर निन्दावचनवु र्ऎशॆयुम् - एनुमाड बल्लुदु?
+
+ता॥ पद्माक्षनाद स्वामियु ननगॆ भव्यनादन्तॆ इद्दु नन्नन्नु पूर्णवागि अपहरिसिबिट्टनु नन्न शरीरकान्तियू नष्टवागि, नन्न शरीरवू कृशवागि, नन्न बिम्बाधरवू नीलनेत्रवू बिळुपेरि वैवर्ण्य वं हॊन्दि, नानु ई स्थितिगॆ बन्दिरुवाग नन्नन्नु ऊरिनवर हरटॆयु (निन्दावचनवु एनुमाडबल्लुदु ? सखिये ! नीने हेळु ऎन्दु भाववु
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+Queried by her mates as to how she could afford to ignore public opinion and be indifferent to it, the Nāyakī says that she is well past that stage, having lost all sense of awareness of the world long ago, when the Supreme Lord of exquisite charm stole away her heart. Pining for Him, she has thinned down alarmingly and is terribly off-colour. When she recounts these disquieting changes, it is not by way of stating her own loss; these were the things which had once attracted the Lord and the loss is, therefore, His and not hers.
 </details>
 </details>

@@ -37,6 +37,29 @@ and that is all I want to do:
 
 एळु कडलुगळू, एळु पर्वतगळू, एळु लोकगळू अस्तव्यस्तवागलु, ऎल्लवन्नू दाटि होगि, पूर्तियागि तेरन्नु नडॆसि, होगि, आश्चर्यवन्नु नडॆसिद्दन्नू, अन्थवन्नॊळगॊण्ड इन्नू हलवारु प्रसङ्गगळन्नु नडॆसिद, बलगैयल्लि चक्रायुधवन्नू ऎडगैयल्लि शङ्खवन्नू धरिसिरुव नीलवर्णनन्नु, स्वाधीनदल्लिरिसिकॊण्डिरुव नालगॆयुळ्ळवरिगॆ ई भूमण्डलदल्लिये साटियिदॆये? 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+सप्ताम्भोधिततिं च सप्त च गिरीन् लोकांश्च सप्त स्वयं बीऽतीत्यापि रथं नयन्नतितरां मायाक्रियां चाकरोत् ॥ यश्चकं च बिभर्ति दक्षिणकरे वामे तु शङ्ख च तं स्तोतुं श्यामवर्ण मस्मि हि कृती कस्स्यात्समो मे सुवि  
+१४२-
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+By my tongue (love-inspired) I captivate the cloud-hued Lord  
+Who the discus wields in right hand and the conch in His left,  
+Who (as Kṛṣṇa) drove to the regions afar, in a chariot deft,  
+Across the seas seven, the mountains seven and the seven worlds  
+And many such wonders did perform; equal unto me  
+Could there, in all the land, any one be?
+
+### Notes
+
+\(i\) The episode of Śrī Kṛṣṇa going in a chariot, along with a Brahmin and Arjuna, to the ultra-mundane region and restoring to the Brahmin, his missing children, reclaimed from Heaven, has been set forth, in detail, in the notes below III-10-5.
+
+\(ii\) Saint Nammāḻvār is also known as Parāṅkuśa, the goad weaning round his spiritual antagonists through his scintillating hymns and making the Lord Himself pliable, enraptured by these sweet, love-laden hymns. The significance of this name has well been brought out. in this song. The discus and conch in the Lord’s hands typify ‘Time’ and ‘space’ or ‘infinity’ and ‘immensity’, respectively. As Śrī Parāśara Bhaṭṭar elucidated, while discoursing on this song, it is indeed impossible to enclose and entrap a God of this nature, but the prodigality of a Saint’s love does exceed these limits and encompasses even the Infinite. Verily, a God of ‘Space’ and ‘Time’ is like a wayward Elephant, roaming at liberty, unrestrained and even such an  
+Elephant, Saint Nammāḻvār, rather Parāṅkuśa, in this context, claims to curb and restrain. That is why he is significantly referring to the cloud-hued Lord along with His attributes, namely, ‘Discus’ and ‘Conch’.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३३८४ - ०९</summary>
@@ -75,7 +98,7 @@ and that is all I want to do:
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
 
@@ -90,6 +113,7 @@ and that is all I want to do:
 [^4_9_1]: कलिवैरिदासः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
 
@@ -97,7 +121,6 @@ and that is all I want to do:
 
 + सात समुद्र, सात कुल पर्वत, और सात लोकों को पार करने के लिये, समान गति से रथ पहुंचाकर सर्वत्र उस रथ के साथ जाने वाले सवेंवर की अद्भुत चेष्टा और अन्य अनेक व्यापारों का चिन्तन करते हुए, दक्षिण व वाम हस्त में क्रमश: चक्र और शंख धारण करने वाले घनश्याम को भी क्षुब्ध करने में समर्थ जिह्वा से युक्त मेरे समान, भू-मण्डल में दूसरा कोई है क्या ? अर्थात् नहीं ॥ ९ ॥
 
-</details>
 </details>
 </details>
 
@@ -143,5 +166,10 @@ and that is all I want to do:
 कलक्क। कडलुम् मलैयुम् कलन्दिरुक्क; कलङ्ग ऎऩ्ऱुमुरैप्पर्। कडाय् विऩैयॆच्चम्। कडात्तल् नडत्तल्। उलक्क। उलत्तल् ऒऴिदल्। समष्टियुम् परक्रुदि मण्डलमुम् विलग ऎऩ्ऱबडि। मुडिय ऎऩ्ऱुमुरैप्पर्। अऩायासमाग ऎऩ्ऱदु करुत्तुरैयाम्। मायमुम् मऱ्ऱुमुट्पड ऎऩ्ऱु अन्वयमामॆऩ्बदु कीऴे कूऱप्पॆऱ्ऱदु। पल ऎऩ्बदुम् उडै ऎऩ्ऱदोडु सेरुमॆऩ्बदु उरैयिल् वियक्तम्। पल ऎऩ्बदऱ्कुमेल् पेसि ऎऩ्ऱ सॊल् ऒऩ्ऱैच् चेर्क्कलाम्। ना ऎऩ्ऱु मेले इरुप्पदाल्' ऎऩ्बदुमुण्डु, आगरत्तिऱ् करुदिय अन्वयम् इङ्गु - इवैयुडै माल्वण्णऩै मलक्कु नाविल्, मायमुम् उट्पड मऱ्ऱुम् पल वलक्कै आऴि इडक्कै सङ्गम् ऎऩ्बवऱ्ऱै उडैय ऎऩक्कु - ऎऩ्ऱदाम्। अवऱ्ऱै उडैत्तायिरुक्कैयावदु नाविऩाल् अवऱ्ऱै एत्तुगैये।  
 इङ्गे, ‘माल्वण्णऩै मलक्कु नावुडैयेऱ्कु' ऎऩ्ऱदे पोदुमायिरुक्क, आऴि सङ्गमॆऩ्ऱवऱ्ऱै ऎदऱ्कुक् कूऱिऩदॆऩ्ऱु कञ्जऩूरिल् पट्टरै वण्डुवरैप्पॆरुमाळ् ऎऩ्बवर् केट्क, पट्टरुम्, अवाकी अनातरः' अवागी अनादर:' ऎऩ्गिऱ सर्वादिग वस्तुवैक् कलक्कुम् नावीऱुडैयेऩ् ऎऩ्गिऱार्" ऎऩ्ऱरुळिच् चॆय्दारॆऩ्ऱऩर् इ-पडियिलुम् ईट्टिलुम्। तमसः परमो धाता शंखचक्रगदाधरः तमस: परमो तादा सङ्गसक्र कदादर: ऎऩ्ऱ परवासुदेव लक्षणमुम् कण्णऩ् लक्षणमुम् ऒऩ्ऱॆऩ्ऱऱिविक्कवुम्, सङ्गु सक्रङ्गळुक्कुम् वैदिगबुत्र वरलाऱ्ऱिल् ऒरुवगैयाग सम्बन्दमिरुप्पदै निऩैत्तुमॆऩ्ऱु पॊऴिप्पुरैयिले सॊऩ्ऩदुम् कॊळ्ग। वलक्कै इडक्कै ऎऩ्बदु ऎदऱ्काग वॆऩ्ऩिल्। इक्केळ्वियॆऩ्? कैयुम् तिरुवायुदमुमाऩ अऴगै अऩुबविक्किऩ्ऱवरिऩ् ईडुबाट्टैक् कण्डु आऴ्वारिडम् नामीडुबड वेण्डुम्। ऎम्बॆरुमाऩदु नाऩ्गु कैगळिले मुऩ्ऩिरण्डु कैगळुक्कुप् पल तॊऴिल्गळ् इरुन्दालुम् पिऩ्गै इरण्डुम् इप्पडैगळैत् तरिक्क वॆऩ्ऱेयमैन्दुळ ऎङ्गुमॆऩ्ऱु इवऱ्ऱिल् अवऩुक्कुळ्ळ प्रीदिविसेषमुम्, आगैयाल् इवऱ्ऱै श्रीवैष्णव सिऩ्ऩमाग ऎल्लारुम् अणिय वेण्डुमॆऩ्बदुम् इङ्गे करुदप्पॆऱुम्। इदऱ्केऱ्प, वैष्णव लक्षणमाग वलक्कैयाऴि इडक्कै सङ्गम् इवैयुडैयवऩाऩ ऎऩक्कु ऎऩ्ऱुम् अन्वयम् तोऱ्ऱुम् पोलुम्। इवैयुडै माल्वण्णऩै ऎऩ्ऱु परमबद नादऩैयुम्, वलक्कै इत्यादियाल् कण्णऩिऩ् तिरुक्कैगळिल् अवऱ्ऱिऩ् इरुप्पुम् कूऱिऩदुमाम्। माऱु। ऎदिर्; सममाऩवर्। (९)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+ता॥ सप्त समुद्रगळन्नू सप्तपर्वतगळन्नू सप्तलोकगळन्नू सेरुवन्तॆ माडि अण्ण कपालदिन्द आचॆगॆ होगुवन्तॆ रथवन्नु बहु दूर नडॆसिद आश्चरवे मॊदलाद अनेक व्यापारगळुळ्ळ शङ्ख चक्र धरनाद श्यामळमूर्तियन्नू कूड भ्रमिसुवन्तॆ माडुव वागित्व वुळ्ळ ननगॆ समानरु ई भूमियमेलॆ यारादरू उण्टो ?
 </details>
 </details>

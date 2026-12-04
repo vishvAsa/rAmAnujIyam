@@ -4,6 +4,14 @@ title = "+०८ पॊन्नुलहाळीरो पुवनिमु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+लोकस्रष्टृत्वशक्त्याऽऽयुधसुभगतया जिष्णुसारथ्ययोगात्  
+स्रग्भ्राड्देवेशभावाद् गरुडरथतया स्वाश्रिते पक्षपातात् ।  
+कान्त्या साम्राज्ययोगाद् अवतरणदशास्पष्टपारम्यतश्च  
+स्वीयायत्तस्वभूतिद्वयमथ कथयामास देवं शठारिः ॥ (6-8) 77
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 अप्येवम् आत्मफलदानविलम्बवन्तम्  
@@ -14,7 +22,7 @@ title = "+०८ पॊन्नुलहाळीरो पुवनिमु�
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००, प्रवेशम्)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ८</summary>
 
@@ -36,6 +44,7 @@ title = "+०८ पॊन्नुलहाळीरो पुवनिमु�
 [^8_0_5]: अयं भट्टार्य-निर्वाहः । * निवृत्तिर्यथा स्यात्तथा ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ८</summary>
 
@@ -45,5 +54,11 @@ title = "+०८ पॊन्नुलहाळीरो पुवनिमु�
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+This is yet another decad, where the Āḻvār sends messages to the Lord through birds, bees etc, the two earlier ones being I-4 and VI-1. This is the third such decad and the fourth and the last decad of this kind is IX-7, The technique, in this regard, having been already elucidated in the preamble to I-4, it would suffice if the distinguishing feature of this decad is brought out, namely, the message is now sent to the Lord in His ‘Para’ or transcendent and ‘Antaryāmi’ or hidden Form, as Internal Controller of all, as could be gathered mainly from Stanzas 4 and 5 of this decad. It may be recalled that the messages in I-4 and VI-1 were conveyed to the Lord in His ‘Vyuha’ and ‘Vibhava’ aspects, respectively.
+
+The Nāyakī, who set out for the coveted Tirukkōḷūr, couldn’t reach the place; as apprehended by her mother, she got bogged down *en route*, due to her intense God-love and, stranded half way through, she sends the messages, as in this decad. The trait of the Lord, invoked by the Nāyakī, is ‘compassion’ as Piḷḷāṉ would put it, as could also be seen from the oft-repeated rerain of the songs, in this decad. According to Śrī Parāśara Bhaṭṭar, the Lord’s feeling of oneness with His devotees (aikarasya), His sense of identity with them, is invoked, vide the sixth stanza.
 </details>
 </details>

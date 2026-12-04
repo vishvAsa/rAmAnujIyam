@@ -37,6 +37,27 @@ O Nambi, give me back my ball and dice and then go:”
 
 मिञ्चिन बळ्ळियन्तॆ बळुकुव नडुवुळ्ळ सुदतियरु, हिन्दॆ ऒन्दु कालदल्लि, पडॆदुकॊण्डरु. अदन्नु नॆनॆदाग ननगॆ अञ्जिकॆयागुत्तदॆ. सुभद्रवाद लङ्कॆय कोटॆयन्नु नुच्चुनुरि माडिद आश्चर्यकारिये, निन्न तुण्टतनवन्नु नानु अरितिरुवॆ. इन्नु अदन्नु स्मरिसिकॊण्डु माडुवुदेनु? पुरुषोत्तमने, नन्न चॆण्डन्नू, काल्गडगवन्नू \(काल्गॆज्जॆयन्नु\) कॊट्टु होगु. \(कॊडलु बारय्य\).
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+तद्वारणमुच्यते 1 )  
+अग्रं ते रमणी जनस्य तु तटिन्मध्यस्य च त्वत्प्रिय- स्यैवं दुष्टविचेष्टितं तव कथं वच्मीति शङ्काऽस्ति मे । लङ्कावप्रविनाशकोऽसि भगवन् मायी भवान् वेद्यहं चेष्टां ते किमतः फलं व्रज विभो दत्वा च मे कन्तुकम् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+I am afraid, You and I, the thin-waisted favourites of Yours  
+Will scold, all Your mischief do I know, yet it no longer matters.  
+The ramparts of Rāvaṇa’s Laṅkā, You pulled down in anger great,  
+You, perfect One of wondrous deeds, from here You better depart  
+And go anywhere You like but leave my playthings here, all right.
+
+### Notes
+
+\(i\) Reference to playthings, in this song, would make it appear that Parāṅkuśa Nāyakī and the Lord were playing some game and the latter suddenly left. The Nāyakī felt piqued by this sudden departure of the game-partner so that, when He presented Himself later on, she would keep mum. And now, the Lord tried to coax her, in ever so many ways: He lavished epithets on her describing her as a thin-waisted beauty and so on. Even then, she would not respond and the frustrated Lover got hold of the games-materials lying on the ground (Ball etc.) and addressed them amorously. Well, the farthest limit of provocation had been reached and the Nāyakī could no longer resist coming out of her shell. She rebuked the Lord, saying that she was not the thin-waisted beauty referred to by Him and He would do well to go back to those beauties with whom He had been indulging prior to coming down to her. She also cautioned Him that, in case those ladies got to know of His having come over to her, they would scold both Him and her. But then, she was severing her connections with Him and the displeasure of those other ladies was, therefore, of no consequence to her. As the Lord was about to leave the place, picking in hand the games-materials, the Nāyakī sternly asked Him to leave her playthings and go. It may be recapitulated that, in the preamble to this decad, the Nāyakī was stated to be in a desperate mood, ready even to put an end to her life. What else is it but (spiritual) death when she spells out anything as hers, in His presence? That Savant Ciṟiyāttāṉ would point out that the notion of ‘mine’ and ‘not mine’ reigned supreme in Dhṛtarāṣṭra’s mind and this eventually led to the destruction of his race. Right at the commencement of Bhagavad Gitā, he asked Sañjaya: Say, Sañjaya, say what wrought *my people* (māmakā) and the Pāṇḍavas”.
+
+\(ii\) The Lord’s destruction of Rāvaṇa’s Laṅkā is also taken by the Nāyakī with a pinch of salt. She sees in it an attempt on His part to draw into His broad net, the numbers of the weaker sex, by making it appear that He did so much, ate no food, spent sleepless days and nights, bunded the ocean, fought a pitched battle with the formidable Rāvaṇa and destroyed his citadel, all for the sake of a woman. The Nāyakī spitefully declares that she could very well see through His game.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३३५४ - ०१</summary>
@@ -77,7 +98,7 @@ O Nambi, give me back my ball and dice and then go:”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
 
@@ -117,6 +138,7 @@ O Nambi, give me back my ball and dice and then go:”
 [^2_1_1]: यामुनाचार्याणाम् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
 
@@ -128,7 +150,6 @@ O Nambi, give me back my ball and dice and then go:”
 जानती हूं । अब आगे आप इस कपट व्यवहार
 से क्या करोगे ! हे पूर्ण ! मेरी गेंद और गोटी देकर यहाँ से चले जाओ ॥ १ ॥
 
-</details>
 </details>
 </details>
 
@@ -183,5 +204,15 @@ O Nambi, give me back my ball and dice and then go:”
   
 नम्बी! नी कुऱ्ऱमऱ्ऱु कुणबूर्त्ति उडैयऩागिल् इङ्गॆऩ्ऩ वेलै? ऎदऱ्कु ऎऩ् पन्दैयुम् कऴलैयुमॆडुक्किऩ्ऱाय्? उऩक्कु एऱ्ऱु मिऩ्ऩिडै मुदलाऩ मेऩियऴगॆल्लाम् उडैयरुम् मडप्पम् मुदलाऩ आत्म कुणङ्गळ् निऱैन्दवरुम् नी अवर्गळुक्कु वसप्पट्टु इरुप्पदाले अवर्गळुम् उऩ् कुणङ्गळुक्कीडुबट्टु उऩ् अरुळ् पॆऱुदलैये पॆरियदाग निऩैप्पवरुमाऩ पल्लायिरक्कणक्काऩ पॆण्मणिगळुम् ऎदिरिले नी पोय् निऩ्ऱाल् नी सॆय्युमिच् चॆयलैक् कॊण्डु उऩ्ऩै वॆऱुप्पार्गळे। संभावितस्य चाकीर्तिः सम्बाविदस्य सागीर्दि: ऎऩ्ऱबडि अप्पडिप्पट्टवऩुक्कु ऎदऱ्कु इन्द तुर्दसै ऎऩ्ऱु नाऩ् अञ्जुगिऱेऩ्। पिऱर् केट्टैत् तऩ् केडाग निऩैक्कुम् ऎऩ्ऩैप् पोऩ्ऱार्क्कु अदु वरुत्तत्तै विळैक्कुम्।' ऎऩ्ऩ, मिऩ्ऩिडैयाय्! इप्पडि ऎऩ्ऩै निऩैक्किऱाय्। नाऩ् एगबत्ऩी व्रदम् उडैय इरामऩॆऩ्ऱु अऱियायो? उऩ्ऩैत् तविर्त्तु वेऱिडम् एदॆऩक्कु'। मायवऩे! उऩ् सॆयल् ऎऩक्कुत् तॆरियुम्। नी इल्लाद तरुणत्तिल् पञ्जवडियिल् आच्रमत्तिऱ्कु वन्दु उऩक्कु अरणाऩ जडायुवै वदैत्तुक् कॊळ्ळै कॊण्ड रावणऩिडम् सिऩमुडैयऩाय्, नी, मऩ्ऩाऩ अवऩै उडैयदायिरुक्कुम् पोदे इलङ्गैयै मुऱ्ऱुगैयिट्टु अवऩुक्कु अरणाऩवऱ्ऱैयुम् अवऩैयुमॆल्लाम् अऴित्तवऩागैयाले आच्चर्य पुरुषऩॆऩ्बदिल् ऐयमिल्लै। आयिऩुम् नी अङ्गु, स्त्रीभिस्तु मन्ये विपुलेक्षणाभिः त्वम् रंस्यसे वीतभयः कृतार्थः ‘स्त्रीबिस्तु मन्ये विबुलेक्षणाबि: त्वम् रंस्यसे वीदबय: क्रुदार्त्त:' ऎऩ्ऱु पिराट्टिये सॊल्लुम्बडि इरुन्दवऩल्लैयो? देशेदेशे कळत्राणि ‘तेशेदेशे कळत्राणि' ऎऩ्ऱु नीये सॊऩ्ऩाये। इलङ्गैयिल् पिराट्टि नॆरुङ्गिऩ पोदुम्। विदितश्चास्तु ते भद्रे योऽयं रणपरिश्रमः स तीर्णः, सुहृदां वीर्यात् न त्वदर्थे मया कृतः विदिदस् सास्तु ते पत्रे योयम् रणबरिस्रम: स तीर्ण; सुह्रुदाम् वीर्यात् न त्वदर्दे मया क्रुद:, ऎऩ्ऱाय्। अवळैप् पॆऱुदऱ्काग नीयाग इलङ्गैयै अऴित्तदाग निऩैक्क वेण्डा ऎऩ्ऱाय्। इप्पडि सॊल्लिये पिऱगु तव हेतोर्विशालाक्षि नलसेतुः सुदुष्करः । तव हेदोर्विसालाक्षि नलसेदु: तुष्कर; उऩक्कागवे नाऩ् नळऩैक् कॊण्डु सेदुवैक् कट्टिऩेऩ् ऎऩ्ऱाय्। आगैयाल् मायऩाऩ उऩदु करुत्तै यार् अऱिवर्? एदेऩुमिरुक्कट्टुम्। अन्द एगबत्ऩी नाऩल्लेऩ्। आगैयाल् नी कण्डविडम् कादल् वैप्पवऩॆऩ्ऱ उऩदु सुण्डायम् नाऩऱिवेऩ्। इत्तगैय सहवासम् तगादॆऩ्ऱु तगुन्द पादुगाप्पिलिरुक्कुम् आयच् चिऱुमियाऩ ऎऩ्ऩिडम् इन्द सुण्डायम् पयऩ्बडादु। सीदैक्काग अव्वळवु पाडुबट्टदुम् अदै मदित्तु उऩक्कु नाऩ् वसप्पडुवेऩॆऩ्ऱु निऩैत्तु नी सॆय्ददाग वेण्डुम्। इप्पडि नाऩ् अऱिन्द पिऱगु नी ऎऩ्ऩै वसप्पडुत्त वागादु; तगादु, इप्पडि नाऩ् सॊल्लक् केट्टुम् ऎऩ्ऩ नी पन्दैयुम् कऴलैयुम् कैयिलेये वैत्तुक्कॊण्डु पोवदुम् तिरुम्बुवदुम् निऱ्पदुमायिरुक्किऱाय्। कीऴे वैत्तुविट्टु निऱ्कामल् सॆल्। नी मिऩ्ऩिडैयर्गळाऩ मऱ्ऱवरिडम् नडन्दु कॊळ्ळुमदै मऱैविलिरुन्द नाऩ् अऱिन्द वण्णम् इङ्गे वन्दु नी सॆय्युमदै अवर्गळुम् ऒरु नॊडियिल् अऱिवार्गळ्। पिऱगु ओरिडमुम् पुगलिऩ्ऱि तडुमाऱुवाय्; इप्पोदे सॆल् ऎऩ्ऱबडि। नाऩदञ्जुवऩ्, इङ्गे आगरत्तिल् उऩ्ऩै उबेक्षिप्पारॆऩ्ऱु पार्त्तु नाऩ् अञ्जा निऩ्ऱेऩ्' ऎऩ्ऱ उरैयाम्। (१)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति मि९ - मिञ्चिनहागॆ हॊळॆयुव, इडै - मध्य प्रदेशवुळ्ळ मडवार् कळ् - स्त्रीयर (गुण पूर्तियुळ्ळवर), र्नि अरुळ्-निन्न कृपॆयन्नु, शूडुवार्-शिरसावहिसिरुववर, मुन्नुमुन्दुगडॆ, र्ना- नानु, अदु-निन्न विषयदल्लि अवरु माडुव कोपवन्नु कुरितु, अण्णर्व-भयपडुवॆनु, मन्नु इल - ऐश्वर समृद्धियुळ्ळ 
+- ऎ - लङ्का पुरिय, अरण काय् न-प्राकारवन्नु नाशपडिसिद, मायवने कृत्रिम चेष्टि तने !, (अदु), उन्नु डैय-निन्न, शुण्णायम-स्वार्थ परत्ववु, (ऎन्दु) नान...र्व-नानु तिळिदिरुत्तेनॆ. इनि इन्नु मेलॆ, अदुकॊट्टु शॆय्यर्दॆ-अदर विचारदल्लि कर्तव्यांशवुण्टो? (इल्लवष्टॆ !) नम्या-परिपूर्णने!, ऎन्नुडैय-नन्न, पन्नु म्-चॆण्डन्नू, कलुम् (ऐदु) गॆज्जिगगळन्नू, तन्नु तन्दुकॊट्टु, पोकु-होगु,
+
+ता॥ मिञ्चिन हागॆ हॊळॆयुव मध्यवुळ्ळ निन्न कृपॆगॆ पात्रराद जनर मुन्दुगडॆ नानु निन्न ई दुश्चरितवन्नु हेळलु भयपडु तेनॆ. लङ्कापुरीनाशकनाद मायाचेष्टितने ! अदॆल्ला (नीनु माडिद कृत्य वॆल्ला) निन्न स्वार्थ परत्ववॆन्दे नानु तिळिदिरुवॆनु, इन्नु मेलॆ अदन्नॆल्ला हेळि एनुफल? नानु एनु माडबल्लॆनु? नन्नन्तह अनेक स्त्री जनरॊडनॆ भोगिसुव भाग्यदिन्द परिपूर्णनादवने ! नीनु नन्न चॆण्डन्नू कूलन्नू तन्दुकॊट्टु निन्न प्रियॆगळ कडॆगॆ होगु ऎन्दु प्रणयरोषदिन्द नायकियु हेळुत्ताळॆ. (मेलिन श्लोकदल्लि अक्षा'-ऎम्ब पदवु, कल् ऎम्बुदक्कॆ प्रतियागि प्रयोगिसल्पट्टिदॆ.) 
+द्वितीय दशक, 
+15
 </details>
 </details>

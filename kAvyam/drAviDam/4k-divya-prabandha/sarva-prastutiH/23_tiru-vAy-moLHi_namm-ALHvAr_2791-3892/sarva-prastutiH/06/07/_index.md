@@ -4,6 +4,14 @@ title = "+०७ उण्णुञ्जोऱु परुहुनीर्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+पारम्याद् भव्यभावात् स्रगभिहितिमुखैः श्रीशतैश्वर्यभूम्ना  
+स्नेहित्वादाभिरूप्यात् श्रितपरवशतासर्वलोकेशताद्यैः ।  
+धृत्यादेरादिहेतुं मुरमथनमथ व्याहरत् संश्रितानां  
+वेदानागस्त्यभाषावपुष उदधरत् श्रेयसे देहिनां यः ॥ (6-7) 76
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 कृष्णेन धारयितृपोषकभोग्ययोगी  
@@ -14,7 +22,7 @@ title = "+०७ उण्णुञ्जोऱु परुहुनीर्"
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००, प्रवेशम्)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ७</summary>
 
@@ -34,6 +42,7 @@ title = "+०७ उण्णुञ्जोऱु परुहुनीर्"
 [^7_0_3]: माता ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ७</summary>
 
@@ -45,5 +54,9 @@ title = "+०७ उण्णुञ्जोऱु परुहुनीर्"
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+The mother continues her narration, in this decad also. She lay beside her love-lorn daughter, soothing her, as best as could be done. But suddenly, the mother groped the bed next to hers and discovered that her daughter was not in it. The former searched for the latter, high and low, but in vain. The mother was, however, well aware of her daughter’s exuberance of love for the Lord, enshrined at Tirukkōḷūr and, therefore, rightly concluded that the Nāyakī should have gone there. The Nāyakī’s extraordinary devotion to that pilgrim centre is now voiced forth by the mother. Actually, the Āḻvār’s longing for incessant communion with the Lord at Tirukkōḷūr finds expression, in this decad, the mother functioning as but the mouthpiece.
 </details>
 </details>

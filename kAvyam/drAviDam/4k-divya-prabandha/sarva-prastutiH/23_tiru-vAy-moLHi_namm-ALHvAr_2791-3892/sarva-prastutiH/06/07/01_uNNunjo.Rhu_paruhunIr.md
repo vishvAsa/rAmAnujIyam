@@ -38,6 +38,34 @@ and will surely go to Thirukkoḷur:”
 
 उण्णुव अन्नवू, कुडियुव नीरू, मॆल्लुव वीळॆयवू, ऎल्लवू अत्याकर्षकनाद भगवन्तने ऎन्नुत्त ऎन्नुत्तले, कण्णुगळल्लि नीरन्नु हरिसुत्ता, भूलोकदल्लि कीर्ति सम्पत्तु सौन्दर्यादिगळु अतिशयवागिरुव अवनिरुव दिव्यदेशवन्नु केळिकॊळ्ळुत्तले, सत्यवागियू, ऎळॆयजिङ्कॆयन्तिरुव नन्न मगळु सेरिद ऊरुतिरुक्कोळूरु. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+उण्णु हो  
+जननी निश्चिनोति ।  
+भोज्यं पेयमपीह भाति किल मे ताम्बूलवींटी च स श्रीकृष्णः प्रभुरेव सर्वमिति यत्साश्रुस्तदीयान् गुणान् । भूम्यामत्र तु तत्पुरीं च कथयन्त्येव स्वयं में सुता श्रीकोलूरिति तत्पुरं सुविदितं नूनं प्रविष्टाऽधुना ॥१४८
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+‘Tis certain that my daughter like unto the doe young,  
+Who, with tears welling up her eyes, always keeps saying,  
+Kaṇṇaṉ is unto her the food of the hungry, beverage of the thirsty  
+And the betel chewed for pleasure, has, after due enquiry.  
+Gone to Tirukkōḷūr where resides the Lord, grand and majestic.
+
+### Notes
+
+\(i\) The famous author of ‘Ācārya Hṛdayam’ has succinctly brought out the superior excellence of the Āḻvār vis-a-vis the Ṛṣis. Whereas the Ṛṣis subsisted on the forest produce, such as roots, fruits etc, Lord Kṛṣṇa was the sole Sustainer for Nammāḻvār, the very food needed for appeasing hunger, the water required for quenching thirst and the betels one chews for pleasure, the one and only source catering to his God-hunger, God-thirst and Godlove. The Āḻvār was ‘Kṛṣṇa tṛṣṇā tatva’, the very personification of God-love. Unto him, Vāsudeva was all, “Vāsudevas sarvamiti”, The gnostic mother was, therefore, quite sure that her daughter of such a disposition would have found her way, after due enquiry, to Tirukkōḻūr, the place where the Lord exhibits the exuberance of His wealth and auspicious qualities, in super-abundance.
+
+\(ii\) An interesting question was posed by Āḷavantār (Saint Yāmunācārya) to his audience, as to which of the two, Saint Nammāḻvār who looked upon God as his food etc., or Saint Tirumaṅkai Āḻvār who exclaimed that the Lord had stolen away his soul, they had to be more apprehensive about. They observed. “We have indeed to fear more, the former’s precipitate flight, alone and unaided, to the shrine at Tirukkōḷūr, than for the latter who is already in the company of the Lord at Tiruvāli. no matter how the union came about, stealth or otherwise. Our sympathies are naturally with Parāṅkuśa Nāyakī, on her lone journey, in quest of the Lord of her heart”, The great master, however, thought otherwise: according to him, there was the fear of Tirumaṅkai Āḻvār and the Lord getting into a state of delirium on account of their rapturous reciprocation of ravishing love, a state of inebriation or stupor, such as the addicts of dōtura-narcotic fall into. The plight of Saint Tirumaṅkai Āḻvār, drowned in love, therefore, excited their fear more than that of Saint Nammāḻvār who was yet lonely and self-conscious, full of ardent expectation of meeting his beloved Lord.
+
+\(iii\) The eyes of the Saints, soaked in God-love, swim with pearls of tears of delight. As Mahābhārata puts it, even God-Science, such as Upanishads, is remote from the ambrosia of Lord Hari’s narratives, if it fails to melt the heart, wet the eye and thrill the frame. Nañcīyar used to say: “Thrice did I go over the treatise of Tiruvāymoḻi with Tirunaraiyūr Araiyar but none of the teachings did affect and melt my heart so much as when I actually witnessed him once, when explaining a passage, transported into the region of ecstasy, with tears rolling down the cheek”,
+
+\(iv\) A native of Tirukkōḷūr left the holy land and employed himself elsewhere, tilling the land. Anaṉtāḻvān, a great devotee, who happened to see him, enquired where he came from. On learning that the man hailed from Tirukkōḻūr, Anantāḻvāṉ grew furious and exclaimed that one could as well graze a couple of asses, staying in that holy land and eke out one's livelihood, rather than forsake the land of eternal living where the Eternal Master stays, in all His splendour. Similarly, when Saint Rāmānuja was proceeding to Tirukkōḷūr, he saw a woman coming from the opposite direction and elicited from her that she was actually coming from holy Tirukkōḷūr. The Saint exclaimed, in great surprise “What, is it at all possible for those who have once taken their abode in that holy place to leave it?”
+
+\(v\) Tirukkōḷūr is one of the eighteen pilgrim centres of Pāṇḍiya nādu. It is also the birthplace of Maturakavi Āḻvār.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३४०९ - ०१</summary>
@@ -83,7 +111,7 @@ and will surely go to Thirukkoḷur:”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
 
@@ -100,6 +128,7 @@ and will surely go to Thirukkoḷur:”
 [^7_1_5_2]: मरणहेतुर्भवति ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
 
@@ -107,7 +136,6 @@ and will surely go to Thirukkoḷur:”
 
 + 'खाया जाने वाला अन्न, पिया जाने वाला जल और चबाया जाने वाला ताम्बूल - ये सभी पदार्थ, मेरे लिए श्रीकृष्ण स्वामी ही हैं; अर्थात् मेरे लिये धारक, पोषक और भोग्य ये सब पदार्थ, भगवान् वासुदेव ही हैं' इस प्रकार बारम्बार रटती हुई, नेत्रों से आंसू बहाती हुई, प्रभु के कल्याणगुणों व धन-धान्य से परिपूर्ण ग्राम को पूछ कर, मेरी मृगनयनी पुत्रीके द्वारा गन्तव्य दिव्यदेश, भू-मण्डल में तिरुक्कोलूर ही है; यह बात निश्चित है ॥ १ ॥
 
-</details>
 </details>
 </details>
 
@@ -164,5 +192,10 @@ and will surely go to Thirukkoḷur:”
 कण्गळ् नीर्मल्गि। पिळ्ळै तिरुनऱैयूररैयरोडु मूऩ्ऱु तिरुवाय्मॊऴि केट्टेऩ्। तिरुवाय्मॊऴियैत् तॊडङ्गुम् पोदे कण्णुङ् गण्णीरुमायिरुप्पर् ऎऩ्बराम् नञ्जीयर्। अत्तगैय महाऩुबवर्गळैक् काण्बदे नमक्कु वेण्डुवदु – आह्लादशीतनेत्राम्बुः पुलकीकृतगात्रवान् । सदा परगुणाविष्टो द्रष्टव्यः सवदेहिभिः आह्लाद सीद नेत्राम्बु: पुलगीक्रुद कात्रवाऩ्। सदा परगुणविष्टो त्रष्टव्य: सर्वदेहिबि:॥ ऎऩ्ऱदु काण्ग। इङ्गे कण्गळ् नीर्मल्गि ऎऩ्बदु अवऩैप् पॆऱामैयाल् पिऱन्द वरुत्तत्तालाऩदॆऩ्ऱे पॆरुम्बालुम् कॊण्डऩर्। अप्पोदु अदु इवळ् ऊरिलिरुक्कुम् पोदु इरुन्द निलैयाऩबडियाले, मल्गि ऎऩ्बदऱ्कु मल्गियिरुन्द ऎऩ्ऱदु पॊरुळ्। इ ऎऩ्बदु कर्त्ताप्पॊरुळिल् वन्द विगुदियाम्। ऎम्बॆरुमाऩार् तिरुक्कोळूरुक्कु मङ्गळासासऩत्तिऱ्कु ऎऴुन्दरुळुम्बोदु अङ्गु निऩ्ऱु पुऱप्पट्टु वऴियिल् वन्द ओर् अम्मै ऎम्बॆरुमाऩारैत् तॆण्डऩिट्टिरुक्क, ‘ऎङ्गु निऩ्ऱुम्' ऎऩ्ऱु ऎम्बॆरुमाऩार् केट्टरुळिऩाराम्। 'तिरुक्कोळुरिऩिऩ्ऱु' ऎऩ्ऱऩळाम्। अव्वूरिल् पुगुन्दवर् वॆळिप् पोवरो ऎऩ्ऱऩराम्। 'तिरुक्कोळूर् पुगुमूरे यऩ्ऱि, वॆळिवरुम् ऊरागादु; अवऩ् सीर्वळम् मिक्कदायिऱ्ऱे' ऎऩ्ऱु इप्पासुरत्तैत् तिरुवुळ्ळत्तिऱ् कॊण्डु सादित्त पडि। अऩन्दाऴ्वाऩ्, ऒरु श्रीवैष्णवऩ् ओर् ऊरिल् पयिर्त् तॊऴिलिलिऴिन्दिरुप्पाऩैक् कण्डु, उमदु ऊर् ऎदु ऎऩ्ऱु केट्क, तिरुक्कोळूर् ऎऩ्ऱाऩाम् अवऩ्। अदऩ् मेल् अव्वूरिल् कऴुदैयै मेय्त्तुप् पिऴैत्तालुम् तगुमे। इह्दु एऩ् ऎऩ्ऱाराम्।  
 ऎऩ् इळमाऩ्। नाऩ् तिरुक्कोळूरिल् अबिमाऩमुडैयाळ् आगैयाल् ऎऩ् माऩुम् अप्पडिदाऩिरुक्कुम्। मातृकं द्विपदा इति ख्यातो लोकप्रवादोऽयम् ‘मात्रुगम् त्विबदा इदि क्यादो लोगप्रवादोयम्’। मऩिदर्गळ् तायिऩ् कुणम् पॆऱुवरॆऩ्बदु पऴमॊऴि ऎऩ्ऱऩरे इळैय पॆरुमाळ्। अदऩालऩ्ऱो ऎल्लाम् अऱिन्द परत्वाज महर्षियुम् परदाऴ्वाऩिडत्तिले ऐयप्पट्टु, कच्चन्न दुष्टो व्रजसि कच्चिऩ्ऩ तुष्टो व्रजसि ऎऩ्ऱदु। पॆरुमाळिडत्तिले रिषिक्कुळ्ळ अऩ्बु इव्वाऱु ऐयत्तैक् किळरियदु। इन्निलै उऩक्कु माऱियिरुप्पदु वियप्पॆऩ्ऱु ऒरुवाऱु परदाऴ्वाऩैप् पुगऴ्न्ददु इदऩ् पलऩाम्। वस्तुस्वबावत्तैक् कुऱिप्पदिले इदऱ्कु नोक्कु। आगवे पॆरुमाळुम् परत्वाजाच्रमत्तिल् तिरुम्बित् तङ्गिऩबोदु परदऩैक् कण्डु वर अऩुमऩै अऩुप्पि, पितृपैतामहं राज्यं कस्य नावर्जयेन्मनः पित्रुबैदामहम् राज्यम् कस्य नावाजयेऩ्मन: ऎऩ्ऱु अर्त्त (सॆल्व) स्वबावत्तै वॆळियिट्टार्। इदुवुम् परत्वाजरिऩ् करुत्तागुम्। (१)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+ता॥ भोज्यवाद अन्नवू, पेयवाद जलवू, अगियबेकाद ताम्बूलवू-सर्ववू श्रीकृष्णने (नन्न स्वामिये) ऎन्दु अनेका वृत्ति हेळि, कण्णुगळल्लि नीरु तुम्बिकॊण्डु, भूमियल्लि अवतरिसिद अवन कल्याणगुणगळन्नू अवन ऊरन्नू कीर्तनवाडि विचारिसुत्त, ई तरुण हरिणीसदृशॆयाद नन्न कनैयु प्रवेशिसुव ऊरु तिरुक्को रे, (इदु निश्चय.)
 </details>
 </details>

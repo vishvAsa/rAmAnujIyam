@@ -4,6 +4,14 @@ title = "+१० शन्मम् पलपलशॆय्दु"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+प्रादुर्भावानुभावात् परिजनविभवात् पावनालङ्क्रियत्वाज्  
+जैत्रव्यापारयोगाद् अघटितघटनाद् देवभावप्रसिद्धेः ।  
+आश्चर्यक्रीडनत्वात् सरसिजनिलयानन्दनाच् छन्दवृत्तेर्  
+ऐश्वर्यव्यक्तिमत्त्वाद् अघशमनतनुं केशवं व्याजहार ॥ (3-10) 43
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 भूयोऽवतीर्य भुवि दिव्यवपुः स्वकीयम्  
@@ -20,13 +28,14 @@ title = "+१० शन्मम् पलपलशॆय्दु"
 तित्यायुदङ्गळ् सेर्न्द सेर्त्तियैयुम्, अघटितघटना सामर्त्यत्तैयुम् इवऱ्ऱैयॆल्लाम् अनुबविक्कप् पॆऱ्ऱेऩ्; ऎऩक्कु ऒरु कुऱैगळुम् इल्लै’ ऎऩ्गिऱार्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - १०</summary>
 
 पूर्वदशके ऽन्येषां काव्यं गायतो भगवद्विषये योजयितुं विचारितवान् तेष्व् [[तेष्वनिवृत्ते- वहमेत|अनिवृत्तेर् अहम् एत]] इव न जातः प्रप्रथमम् इतर-स्तोत्रानर्ह-करणो जात इत्य् आह; इतर-स्तोत्रानर्ह-करणो जात इत्य् एतद् एव न, भगवत्-स्तोत्रार्ह-करणो ऽपि जात इत्य् आहैतद्-दशके । "किरीटिन" स्वयं तमनुभवितुं मनोरथं कृत्वा तद्-अलाभेन स्व-स्व-करण-ग्रामेण सह अतीव [[श्रांत|श्रान्तः]] आक्रोशत्; स्वयं यथा अस्मिन् [[विषय|विषये]] आक्रोशति तथा संसारिण इतर-विषयान् आश्रित्य आक्रोशन्ति; तद्-अनुसन्धाने कृते, तेषम् अनर्थे दृष्टे स्वस्य "किरीटिन" संजातो ऽवसाद एव लाभ इति भाति । तद्-उपर्य् आश्रितार्थ-कर्म-वश्य-वत् संसारिणां मध्ये तत्-सदृश-विग्रहैर् अवतीर्णस्य दिव्यावताराः, अवतार-सिद्धानि दिव्य-चेष्टितानि तद्-विग्रह-सौन्दर्यम्, भूषणानां [[सौघटयम्|सौघट्यम्]], दिव्यायुध-[[सौघटयम्|सौघट्यम्]], अघटित-घटना-सामर्थ्यम्, एतेषां सर्वेषाम् अनुभवं प्राप्तस्य मम [[काश्वन|काश्चन]] न्यूनता न सन्तीत्य् आह ।  
 (स॰ ३३८)
 
+</details>
 </details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - १०</summary>
@@ -35,5 +44,9 @@ title = "+१० शन्मम् पलपलशॆय्दु"
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+The Lord is most eminently suited for laudation by virtue of His innumerable auspicious traits, wondrous deeds and vast possessions. And yet, the worldlings would not listen to the Āḻvār’s advice, as in the preceding decad, to praise Him exclusively and desist from praising others. The Āḻvār, however, felt happy that he could at least get back from them unscathed without following in their footsteps. That spirit of complacence tuns through this decad also with an extra gusto. The Āḻvār gives expression to the various benefits accrued to him through his total absorption in the Lord, namely, full and complete freedom from (1) want, (2) obstruction in the enjoyment of the Lord, (3) trouble, (4) sorrow, (5) affliction. (6) hindrance, (7) fatigue etc.
 </details>
 </details>

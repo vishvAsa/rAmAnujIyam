@@ -37,6 +37,20 @@ that shines as the thilagam of the southern land.
 
 स्वामियु नन्न शरीरम चॆन्नागिदॆयॆन्दु कॊण्डु अदरल्लि हॊक्कु अदन्नु अनुभविसिदन्नु, ऎल्लालोकगळिगू, अमगळल्लिरुव प्राणिगळिगू आत्मावागिद्दु, आयारीतियल्लि तोरुत्तिरुवनु. ई नन्न शरीरवन्नु बन्दुक्षणवू अवन्नुबिडुमदिल्ल. हीगॆ नन्नन्नु सेरुमदक्कॆ सरियाद जाग याम दॆन्दु हुडुकुमदक्को ऎम्बन्तॆ, त्रिविक्रमनागि अवतरिसि, बॆळॆदु, अळॆदवनु, भूमियल्लॆल्ला नोडि तन्नदिव्यपादगळिन्द तुळिदुनोडि, दक्षिणदेशक्कॆ तिलकदन्तॆ भूषणवागिरुव तिरुमालिरुं शोलैऎम्ब सुन्दर बॆट्टवन्नु तक्कुवाद जाग ऎन्दु निश्चयिसिदनु. प्रतिकूलराद राक्षसरन्नु इन्नु सहिसलार ऎम्बन्तॆ अवरन्नु नाशमाडि , अल्लिद्दे नन्न शरीरवन्नु बिडुववनन्तॆ अदन्नु ऒन्दु क्षणवू अगललु शक्ति इल्लवनागिद्दानॆ. स्वामिय सौशील्य ऎन्था अद्भुतवादद्दु\!
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+भक्तान् मुदाऽप्यनिमिषास्स्थलतोऽर्चयन्तः । ते द्वादशापि खयः किरणैः करैस्स्वै- र्भेरोनिनाद उदभूज्जलधेश्च घोषैः ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+What indeed is the extent of my Sire’s lovely grace!  
+Unto my body He holds on with love supreme and the sacred Mount,  
+Tirumāliruñ Cōlai He sticks to likewise, the crest jewel of the South,  
+The Soul Supreme of all things and beings, He did traverse  
+The whole Earth so as to crush the ungodly Asuras.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८५२ - ०४</summary>
@@ -62,7 +76,7 @@ that shines as the thilagam of the southern land.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
 
@@ -81,6 +95,7 @@ that shines as the thilagam of the southern land.
 [^7_4_7]: अनुभाव्यं स्थलम् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
 
@@ -88,7 +103,6 @@ that shines as the thilagam of the southern land.
 
 + समस्त लोक और सब प्राणीरूप होकर (समस्त पदार्थों के अन्तर्यामी होकर ) भूतल पर ( अवतार लेकर ) विचरण करते हुए चरण विन्यास करके आश्रय में न आये हुए ( विरोधी ) असुरों का विनाश करने के लिये दक्षिण देश के तिलक रूप में विद्यमान हमारे तिरुमालिरुं शोले पर्वत को कैसी नहीं छोड़ रहे हैं, तथा मेरे शरीर को भी सर्वथा नहीं छोड़ रहे हैं । अहो ! मेरे स्वामी की यह विलक्षण कृपा है ? ॥ ४ ॥
 
-</details>
 </details>
 </details>
 
@@ -132,5 +146,33 @@ that shines as the thilagam of the southern land.
 अवऩ् सॆय्द अरुळ्गळ् ऎत्तऩै पारुङ्गळ्। ऎऩ्ऩुळ् पुगुन्दवुडऩे तऩक्कु जगदीच्वरऩागै निलैत्तदॆऩ्ऱु निच्चयित्तु ऎल्लाम् पोक्यमागक् कॊण्डाऩ्। अवऩ् सॆयलॆल्लाम् नाऩ् अऩुबविप्पदऱ्काग ऎऩ्ऱु निऩैप्पवऩ् याऩ्। इन्द्रऩुक्कु राज्यम् अळित्तदुम्, अदऱ्काग मावलियै महोदारऩाक्किऩमैयुम् कण्डु ऎऩ्ऩ अरुळ् ऎऩ्ऱु वियप्पवऩ् नाऩ्। इप्पडि ऎदैयुम् नऩ्गैयाग निऩैक्कुम् ऎऩ् उडलै इदे नऩ्गॆऩ अवऩ् आदरित्तु इऩि विडमाट्टाऩ्। अर्च्चारूबमागवुम् ऎऩ् उडलै ऎङ्गुम् वैत्तुक् काण्बाऩॆऩ्ऱु निऩैक्किऱेऩ्। अदऩाल् ऎऩ्ऩैप् पिरिन्ददाग वियसऩम् नम्मैच् चार्न्दार्क्कुम् इरादु। ऎङ्गे निलैत्तिरुन्दु ऎऩ्ऩिडम् अबिमाऩम् वैप्पदॆऩ्ऱु वडदेसम् मुदल् ऎङ्गुम् नडन्दु ऒव्वोरिडत्तैयुम् मिदित्तुप् पार्त्ताऩ्। 'कलॆळ जगत्पदिम् विष्णुम् सर्वस्रष्टारम् ईस्वरम्, नार्सयिष्यन्दि मैत्रेय पाषण्डोबहदा जना: ऎऩ्ऱु परासरमुऩिवर् अरुळियबडि पाषण्डिगळ् पॆरुगुम् इक् कलियिले अवर्गळ् कण्डु पॊऱुक्कमाट्टामे तरैप्पडुम्बडि सॆय्यवेण्डुमॆऩ्ऱु तॆऩ् तेसत्तै तिरुत्तवेण्डुमॆऩ्ऱुम् तॆऱ्किले 'त्रमिडेषु स पूरिस:' ऎऩ्ऱबडि श्रीवैष्णव सम्रुत्तियुण्डामॆऩ्ऱुम् करुदि अत् तॆऱ्किलुम् तिरुमालिरुञ् जोलैये पूमिदेवियिऩ् सिरस्साऩ तॆऱ्किल् तिलगमागत् तिगऴुमॆऩ्ऱुम् पार्त्तु इदैक् कैविडामलिरुक्किऱाऩ्। कडैयॆल्लैयाऩ अत्तिरुप्पदियिऩिऩ्ऱु पदरि वरैयिल् तऩ्ऩुडैय परत्वम् परव अवऩ् ऎऩ् उडलिले पुगुन्दु वॆळियिट्ट तिव्यप्रबन्दम् कारणमागुमॆऩ्ऱु कळिक्कुम् अवऩुडैय अरुळ्गळै ऎव्वळविऱ् सॊल्वे ऩॆऩ्ऱबडि। इदऩ् विरिवु मेऱ्पासुरम्।  
 नऩ्गु ऎऩ्बदऱ्कु नऩ्ऱाग ऎऩप् पॊरुळादलाल् कीऴे ताऩेयाग ऎऩ्ऱ तोडु अदु इयैयुम्। कैविडाऩॆऩ्बदिलुम् सेरलाम्। सिऱिदुम् कैविडमाट्टाऩॆऩ्ऱदागुम्, नडन्दु उऴक्कि इत्यादि विऩैगळिलुम् अदु सेरुम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र॥ उलकुम् उयिरु - सकल लोकगळू सकलात्मवर्ग गळू, ताने आय्-ताने आगुवन्तॆ अन्तरात्मनागि, नण्णा अशुरर्- तन्नन्नु आश्रयिसदॆ इरुव राक्षसरु, नलियवे - नाशहॊन्दुवन्तॆ, इलडे- भूमियॊळगॆ, नडन्नु उक्कि - नडॆदु (त्रिविक्रमनागि) बॆळॆदु, र्तॆकॊ-दक्षिणवॆम्ब, तिक्कु-दिक्किगॆ, तिलदमाय् निन-तिलक वागि इरुव, तिरुमालिरुंशोलॆ-श्री वनगिरियॆम्ब, नल्लि ४ कुन -नम्म प्रीतिपात्रवाद पर्वतवन्नु, कैविर्डा- कैबिडुवुदिल्ल, अम्मा 
+es 
+
+सप्तम दशक 
+
+573 
+स्वामियाद अवन, तिरुवरुळ् ळ् – उपकारगळाद शीलगळु, र्ऎकॊल्-ऎ०तवुगळो !
+
+ता। सकललोकगळू सकलात्मवर्गगळू ताने ऎम्बन्तॆ अवु गळिगॆ अन्तरात्मनागि, अनाश्रितराद राक्षसरन्नु ध्वंसमाडि भगवनु (त्रिविक्रमनागि) भूमियॊळगॆ नडॆदु बॆळॆदु, दक्षिणदिक्किगॆ तिलकप्राय वाद श्रीवनगिरियन्नु आश्रयिसि कै बिडदॆ इदानॆ. स्वामियाद अवन उपकारगळु ऎन्तवुगळो !
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The text of the song, in original, refers to the Lord’s peregrination on Earth but the inner meaning thereof seems to be that, under the pretext of spanning the entire universe as Trivikrama, the Lord was actually in search of a favourite spot where He could hold uninterrupted rapport with the Āḻvār and enjoy him to His heart’s fill. Tirumāliruñcōlai was the beauty spot, thus chosen by the Lord and it is there that the Lord lavished His a ections on the Āḻvār. The Lord’s love of that place stems from the realisation of the fact that it is there that He could enjoy the Āḻvār, in the manner He did. In other words, the Lord thoroughly enjoyed the Āḻvār, body and Soul and Mount Tirumāliruñcōlai also, as the breeding ground of the Lord’s enjoyment of the Āḻvār. Incidentally, this special felicity of the Lord floored the hostile Asuras down, with envy.
+
+\(ii\) The Sovereign Lord, above wants of any kind, is so madly in love with the Āḻvār and hankers after his material body, like unto a wayward prince lavishing his affections on a low-caste woman, literally bound to her feet. The Āḻvār euphemistically refers to the Lord’s bewilderment, as His grace, instead of curtly naming it as delusion or mental aberration.
+
+\(iii\) As already elucidated in X-4-4, the Lord’s stay in the pilgrim centres is not an end in itself but only the means for the reclamation of His subjects, His ultimate destination being the heart-centre of the spiritually regenerated subjects.
+
+\(iv\) *Crushing the ungodly Asuras*: This is interpreted in two ways:
+
+(*a*) The Asuras, who prattle heresies, that is, go about shouting that the Lord is devoid of form and attributes, dwindle down with shame the moment they see the Lord in His worshippable Form in Tirumāliruñcōlai, in all His splendour.
+
+(*b*) Those, that hitherto belittled the greatness of Saint Nammāḻvār, in terms of his parentage and all that, also shrink down with shame, when they see the Lord’s profusion of love for the Āḻvār.
 </details>
 </details>

@@ -41,6 +41,20 @@ What can I tell the good people of this world about my daughter?
 
 ईग माडुवदॆल्लवू नाने ऎन्नुत्ताळॆ. मुन्दॆ माडबहुदादवॆल्ला नाने ऎन्नुत्ताळॆ. हिन्दॆ माडियादद्दॆल्ला नाने ऎन्नुत्ताळॆ माडुव कर्मकर्मद फलवन्नुण्णुववनू नाने ऎन्नुत्ताळॆ. कर्ममाडुववरन्नु सृष्टिसिदवनू नाने ऎन्नुत्ताळॆ. कॆन्दावरॆयन्तॆ विशालवू आकर्षकवू आद कण्णुळ्ळवने आवाहनॆगॊण्डिद्दानो हेगो? कर्मदल्लि तॊडगिरुव लोकिगरिगॆ, कॆम्पगॆ हण्णिनन्तिरुव जिङ्कॆयन्तॆ चञ्चलळागिरुववळ विषयदल्लि इवुगळन्नु एनॆन्दु हेळलि? 
 </details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Says this tender girl with lips like red fruit,  
+‘Tis she that dominates all acts, past, present and future.  
+And she ‘tis that creates the authors of those acts.  
+And again, ‘tis she that enjoys their fruits,  
+It seems, the Lord of red lotus eyes has into her got;  
+Of her, what indeed can I tell you, an innocent lot?
+
+### Note
+
+The Lord is referred to as the enjoyer of the fruits of all actions which He controls, both the performance and the performers, c.f. śloka IX-24, Bhagavad Gītā, where the Lord has said that it is He that is propitiated by the various acts, rites and rituals. The Nāyakī, possessed by God, speaks as though she is God. Not having the faintest idea of this strange malady, the poor, innocent kinsfolk foolishly insist upon having more and more details.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३२९१ - ०४</summary>
@@ -75,7 +89,7 @@ What can I tell the good people of this world about my daughter?
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
 
@@ -90,6 +104,7 @@ What can I tell the good people of this world about my daughter?
 [^05_06_4_1]: यागादिक्रिया ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
 
@@ -98,7 +113,6 @@ What can I tell the good people of this world about my daughter?
 + मेरी पुत्री कहती है कि- भूत, भविष्य और वर्तमान में किये जाने वाले समस्त यज्ञादि कर्म, मेरे ही अधीन हैं; तथा उन सब क्रियाओं का फलभोक्ता भी मैं ही हूँ, एवम् तत्तत्कर्म कर्ताओं का रचयिता या प्रेरयिता भी मैं ही हूं। क्या लाल कमल के समान नेत्रवाले भगवान् इस में आविष्ट हो गये हैं ? बिम्ब फल के समान अधर वाली इस बालहरिणी के विषय में, अति भोले लोगों के
 प्रति मैं क्या बताऊँ ? ॥ ४ ॥
 
-</details>
 </details>
 </details>
 

@@ -34,6 +34,22 @@ who took away the affliction of Shiva, the father of Kumaran.
 
 बेकु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+गोविन्दः किल षण्मुखस्य जनकं सम्मोचयन् पातका - देवानामपि चादिरेव परमो योऽनन्तपुर्याश्रयः । तं सेनापतिरर्चयत्यनुदिनं नित्यैश्च मुक्तैस्स्वयं भक्तास्तेऽपि च बान्धवा इति वयं भूयास्म तै सङ्गताः
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Worship the Lord, Who the distress did dispel  
+Of Kumaraṉ's sire, Chief of the Immortals chuckling with pride,  
+Who in holy Aṉantapuram does lovingly dwell,  
+Sēṉāpathi Āḻvāṉ, as the head of the Celestials, does lead  
+And him others from Heaven do ably support;  
+Ye, my men, listen to what f state,  
+We too shall that holy band join and adore the Lord.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३७९९ - ०६</summary>
@@ -64,7 +80,7 @@ who took away the affliction of Shiva, the father of Kumaran.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
 
@@ -80,6 +96,7 @@ who took away the affliction of Shiva, the father of Kumaran.
 [^2_6_2]: देवानाम् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
 
@@ -87,7 +104,6 @@ who took away the affliction of Shiva, the father of Kumaran.
 
 + अमर होकर विचरण करने वाले देवों के भी आदिकारण सर्वेश्वर का निवासस्थान श्री- अनन्तपुर में अमरों के सेनापति विष्वक्सेनजी आकर अर्चना करते हैं, तथा परमपद निवासिजन वहाँ अन्तरङ्ग सेवा करते हैं । हे मेरे सम्बन्धियो ! मेरी बात सुनो; देवसेनापति स्कन्द के पिता ( शिवजी ) का दुःख मिटाने वाले गोविन्द की हम भी वहाँ जाकर सेवा करें ॥ ६ ॥
 
-</details>
 </details>
 </details>
 
@@ -132,5 +148,20 @@ who took away the affliction of Shiva, the father of Kumaran.
 नणुगवेण्डुम् - नॆरुङ्ग वेण्डुम्।  
 तिरुप्पाऱ् कडलिले सयऩित्तिरुक्कुम् पिराऩै आच्रयित्तु अमुदम् कडैयप् पॆऱ्ऱु तेवर्गळ् अमरर्गळाऩबडियाले यदेष्टम् तिरिगिऩ्ऱारायिऩर्। इवर्गळ् पूवुलगिल् तांवन्दु वणङ्गलाम् ऎऩ्ऱु तिरुवुळ्ळम् कॊण्डु ऒरु समयम् कोविन्दऩ् ऎऩ्ऱ कण्णऩाय् वन्ददुबोल तिरुवऩन्दबुरत्तिऱ्कुम् ऎऴुन्दरुळिऩाऩ्। पूमिक्कु वन्ददाले कोविन्दऩाऩाऩ्। ऎम्बॆरुमाऩिऩ् कुणङ्गळिलीडुबट्टु- नित्य सूरिगळुक्कॆल्लाम् निर्वाहगऩाय्, 'विष्वक्सेने विन्यस्त समस्तात् मैच्वर्यम्' ऎऩ्ऱबडि सेऩै मुदलियारागै मट्टुमिऩ्ऱि मऱ्ऱॆल्ला निर्वाह मुम् सॆय्गिऩ्ऱवर् इङ्गे अवऩुक्कुत् तिरुवारादऩम् सॆय्य इऴियुम्बोदु कन्द पुष्प तूबदीबादिगळैक् कॊणर्न्दु समर्प्पित्तु अवर् मूलमाग आरादऩत्तै नित्य सूरिगळ् अऩैवरुम् सेर्न्दु नडत्तुगिऩ्ऱऩर्। इवऩदु तिरुनामम् पत्मनाबऩॆऩ्बदाम्। अमरर्गळैप् पडैक्कुम् पिरमऩैयुम् नाबिबत्मत्तिल् पडैत्तवऩागैयाले इवऩे अवर्गळुक्कु आदि। अदऩाले सूरिसेनादिबदियाऩ पत्मनाबऩै वणङ्गि तेवसेनादिबदियाऩ कुमरऩिऩ् पिदावाऩरुत्रऩ् तुऩ्बङ्गळ् पल पोक्किक् कॊण्डाऩ्। कबाल मोक्षम्। पस्मासुर नासम्, त्रुबुर सम्हारम् पोऩ्ऱ पल उण्डु इप्पडि मेलुळ्ळारॆल्लारुम् वणङ्गुमवऩै, नम्मिडम् ऎऴुन्दरुळियिरुन्दुम् नाम् नणुगामलिरुप्पदु नियायमो। नऩ्मैयिल्लामैयोडु कॊडिय कुऱ्ऱमुमाम्। ऎऩ्ऩैच् चार्न्दवर्गळुक्कु याऩ् सॊल्लुम् हिदम् इदुवेयागुम्। नणुगुङ्गळॆऩ्ऱबडि।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र। कुमरनार् तानॆ - सुब्रह्मण्यनिगॆ तन्दॆयाद रुद्रन तुनम् तुडै – (पातकदिन्द बन्द) दुःखवन्नु निवारणमाडिद, गोविन्द नारे - कृष्णरूपियादवने, अमरराय् तिरिकिनार् गळु- देवतॆगळागि सञ्चरिसुववरिगॆ, आदि- आदिकारणभूतनादवनु शेर्- सेरि वास माडुव, अनन्यपुरत्तु - अनन्य शयनदल्लि, अमर‌ को- नित्यसूरीश्वरनाद सेनापतियु, अर्चिक्किनु - अराधिसुव क्रमक्कॆ अण्णु अकप्पणि शियवर् - आ परमपददल्लि अन्यरङ्गङ्कर माडुव, विक्टोर्-परमपदवासिगळाद नित्यसूरिगळु, नम‌ कळो-नम्मवरे शूल्लर्क्के-नावु हेळुवुदन्नु सत्यवॆन्दु केळिरि, नामु-नाव पोड् नणुकवेणु -होगि (अवरॊडनॆ सेरबेकु.
+
+ता॥ सुब्रह्मण्यनिगॆ तन्दॆयाद रुद्रनिगॆ पातकगळिन्द उण्टाद केशवन्नु निवारण माडिद श्री कृष्ण स्वामिये देवतॆगळिगॆल्ला आदि कारणभूतनागि ईग अनन्यशयनदल्लि नित्य वासमाडुत्त परमपद वासिगळाद सेनाधिपतिप्रकृतिगळाद नित्यसूरिगळिन्द अर्चितनागिरु तानॆ. अवरॆल्लरू नम्मवरे, नावु हेळुव इदन्नु सत्यवॆन्दु तिळियिरि नावू अवरॊडनॆ होगि सेरबेकु, 
+द्वितीय दशक,
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) Holy Aṉantapuram is to be coveted even more than Heaven, inasmuch as the former attracts even the exalted denizens of Heaven who move down from those dizzy heights and serve the Lord enshrined here. Here then is a pilgrim centre, where parity is enjoyed by the ‘Nitya Sūrīs’ of Heaven and the ‘Nitya Samsārīs’, down here. The Lord’s face, navel and feet are seen through three separate doors of the Sanctum, catering to three different categories of worshippers, namely, (1) the band of Celestials headed by Sēṉāpathi Āḻvāṉ to whom the Lord reveals His face through the doorway at one end, (2) Brahmā and other Devas who catch sight of the Lord’s navel region through the passage in the middle and (3) people of this world, who worship the Lord’s lovely pair of feet through the doorway at the other end. vide aphorism 183 of ‘Ācārya Hṛdayam’. As a matter of fact, Sēṉāpathi Āḻvāṉ, who has been assigned the portfolio of administration of the Universe, has to necessarily look at the Lord’s face and obtain His approval for the proposals submitted by him, either by word of mouth or merely by His gestures and looks. Again, Brahmā, who emerged from the Lord’s navel, sees the Lord’s navel region at Aṉantapuram through the middle gate. We, worldlings, seeking refuge at the Lord’s feet, see His feet through the end-gate.
+
+\(ii\) Surely, the Lord, Who dispels the distress of even Śiva, the father of Subrahmaṇya and the other Devas, full of egotism, will certainly deliver us, the selfless lovers.
 </details>
 </details>

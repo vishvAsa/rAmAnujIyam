@@ -35,6 +35,19 @@ I received you into my life as soon as I was born:
 
 आश्रितर घोरपापगळिगॆ क्रूरवाद विषवागिरुववनन्नु, निश्चितवाद बुद्धि \(वास्तववाद ज्ञान\) प्रदनन्नु, पक्वगॊण्डवर मनस्सिनिन्द अगलिहोगदॆ, अवर आत्मवागिये इरुववनन्नु, सॊरगि बेसत्तु दूरसरियलु \(अगलिहोगलु\) अवकाशकॊडदन्थ ज्योतिस्वरूपनन्नु, राक्षसिय मूगन्नु कुय्दुवनन्नु पादसेवकनाद नानु मॊट्टमॊदलल्लिये सेरिदॆनु. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+पापध्वंसकरो७सि संश्रितवनां दिव्यां मतिं प्रापर्य त्वं विश्लेषविवर्जितः किल सदा७नर्न्या करोव ताह् तेजोरूपधरश्च तामसरुचिं सर्वां प्रहत्य स्वयं क्रूरां शूर्पणखामिवासि भगर्व ! प्राक् त्वामहं संश्रितः॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Unto your devotees, you vouchsafe a mind steady and bright.  
+Never apart from the devout, you are their very life and beacon light.  
+A deadly poison for their sins, the devil’s (Sūrpaṇakhā’s) nose you smote,  
+From the earliest time this vassal is at your feet.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_२९२८ - ०६</summary>
@@ -96,7 +109,7 @@ I received you into my life as soon as I was born:
 (अडियेऩ् इत्यादि) चेषभूतऩाऩ नाऩ् पण्डे अडैन्देऩे यऩ्ऱो। (अडियेऩ् अडैन्देऩ् मुदऩ्मुऩ्ऩमे) अनादिकालम् इऴन्द इऴवै मऱक्कुम्बडि वन्दु कलक्कैयाले इऩ्ऱो पॆऱ्ऱदु, इव्वात्मा उळ्ळवऩ्ऱे पॆऱ्ऱेऩल्लेऩो? ऎऩ्ऱुमाम्। ‘वायुम् तिरैयुगळिल्’ (²-१) कीऴ् संश्लेषित्त तेऱ्ऱम् पोय्क् कलङ्गि विश्लेषमेयाय्च् चॆऩ्ऱाऱ्पोले, इङ्गु कलवियिऩ् मिगुदियाले अत्तै मऱन्दु मुऩ्बे पॆऱ्ऱेऩल्लेऩो? ऎऩ्गिऱार् ऎऩ्ऱुमाम्। मुदल् मुऩ्ऩमे – पऴैयदाग ऎऩ्ऱबडि।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
 
@@ -117,6 +130,7 @@ I received you into my life as soon as I was born:
 [^3_6_2]: अयं ग्रन्थो मूले नास्ति ।
 [^3_6_3]: विश्लेषम् ।
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
 
@@ -124,7 +138,6 @@ I received you into my life as soon as I was born:
 
 + भक्तों के प्रतिबन्धक कर्मों के निवर्तक विषस्वरूप तथा उन्हें सुदृढ़ मति देने वाले, प्राप्य और प्रापक दोनों भगवान् को ही मानने वाले प्रपन्नों को अपने वियोग से क्लेश न हो, इस विचार से उनके हृदय में नित्य निवास करने वाले धारक आत्मस्वरूप, उनके क्षुद्र विषय - कामनाओं को दूर करने वाले ज्योतिस्वरूप, राक्षसी सूर्पणखा की नाक छेदन करने वाले श्रीप्रभु को यह दास अनादि काल से प्राप्त कर चुका है ॥ ६ ॥
 
-</details>
 </details>
 </details>
 
@@ -167,5 +180,28 @@ I received you into my life as soon as I was born:
 मुदऩ् मुऩ्ऩमे। वायुन् दिरैयिल् पॆऱविल्लैये ऎऩ्ऱु परिदवित्तवर् मुऩ्ऩमे अडैन्ददागक् कूऱुदल् कूडादॆऩ्ऩ वेण्डा। ऎप्पोदु ऎम्बॆरुमाऩ् सिऱिदु अऩुगूलिक्कत् तॊडङ्गिऩाऩो, अप्पोदाऩ अव्वुदविये इप्पोदु अडैदऱ्कुप् पडिप्पडि पाक्क कारणमाऩमैयाल् अप्पोदे अडैन्ददाग निऩैत्तारॆऩ्ग। अऩ्ऱि, कलवियिलाऩ कळिप्पाल्, 'प्राचीनदुःखमपि मे सुखयन्निव त्वत्पादारविन्दपरिचारमधुप्रवाहः' ऎऩ्ऱबडि अव्विऩ्बम् पऴैय तुक्कत्तैयुम् सुगमाक्कुवदु पोऩ्ऱदागैयाल् पऴैय कष्टमॆल्लाम् मऱन्द इवरुक्कु ऎल्लाम् सुगमागवे कडन्ददागत् तोऩ्ऱिऱ्ऱॆऩ्ग। मुऩ्ऩमे ऎऩ्ऩामे मुदल्मुऩ्ऩमे ऎऩ्ऱदाल् अनादिगालमाग ऎऩ्गिऱ आगरप्पॊरुळे पॊरुन्दुम्। (६)  
 ==
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र शे‌ स्टार् -(निन्नन्नु आश्रयिसिदवर, तीविगळु - क्रूर वाद पापगळिगॆ, अरुन दुस्सहवाद विषवागियू, तिक्मदियॊ 
+144 
+द्वितीय शतक, 
+दृढवाद बुद्धिस्वरूप (अदक्कॆ जनक) नागियू, तीर् स्टार् तम्-आ बुद्धियुळ्ळवर, मनत्तु-मनस्सिनल्लि, पिरियादु बिडदॆ, अवर् उयिरै -अवर आत्मवस्तुवागियू, शो‌ तन्नन्नु बिट्टु, पोकल् कॊडा होगदन्तॆ माडुव, शुड-तेजस्सागियू (इरुव), अरक्कि-राक्षसि याद शूर्पणखियन्नु, मूक्कीर्‌ स्टाय्कॆ - नासिकाचेदमाडि छङ्ग पडिसिद निन्नन्नु, अडिर्ये-निनगॆ दासनाद नानु, मुदल् मुन्न मे- अनादिकालदिन्द, अडैनेने हॊन्दिदॆनल्लवे ?
+
+ता॥ आश्रितर पापगळन्नॆल्ला ध्वंसपडिसि, दिव्यज्ञानवन्नु उण्टु माडुत्त, अवरन्नु बिडदॆ हृदयदल्लि निन्तु आत्मस्वरूपनागि अवरु अनन्याश्रयरागुवन्तॆ माडुव तेजोनिधियागियू, शूर्पणखा नासिकाच्छेदवं माडिदन्तॆ तामस रुचियन्नु नाशपडिसुववनागियू इरुव नन्न स्वामियाद निन्नन्नु नानु अनादिकालदिन्द मॊदले आश्रयिसिदॆनल्लवे !
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The Āḻvār affirms that he always belonged to the Lord and rejoices, now that he is in the Lord’s company, forgetting all the pangs of the earlier separation.
+
+\(ii\) It is said that one has to inevitably pass through the reactions of one’s past actions. But this is true only in the case of those who are not devoted to the Supreme Lord, while, in respect of the devout, He operates as a deadly poison, destroying all their sins.
+
+\(iii\) Steadfastness of mind is indeed one of His great gifts. Here is a nice illustration.
+
+When king Ambaṛṣa was doing *Tapas*, in devout contemplation of Lord Mahā Viṣṇu, the Lord appeared before him, disguised as Indra and insisted that the King should ask of him boons. As Indra was not the Deity the King was meditating upon, the latter resented the former’s intrusion and requested him to get away, his exalted position notwithstanding
+
+\(iv\) When a lustrous gem is reclaimed from the slush into which it had got sunk for long, it shines again as before, as this sheen is nothing new and the lustre always belonged to it. Similar is the case with the Āḻvār who always belonged to the Lord, but stands reclaimed only now.
 </details>
 </details>

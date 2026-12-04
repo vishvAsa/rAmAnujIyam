@@ -35,6 +35,19 @@ and he will never leave my heart.
 
 स्वामिय तनगॊप्पुव चिरयुवतियाद लक्ष्मीदेवियु तन्न तेजस्सुळ्ळ वक्षस्थलदल्लिद्दुदरिन्द इन्नू प्रकाशमानवागि हॊळॆयत्तिरुवनु. आ देविय विषयदल्लि अत्यन्त प्रीतियुळ्ळ स्वामियु सेरिरुव स्थळम तम्पागिरुव तिरुवाट्टारु क्षेत्रम. ऎल्ला सेवॆगळन्नू अवनिगॆ माडुवनॆम्ब कीर्ति यन्नुळ्ळ गरुडपक्षियन्नु वाहनवागि उळ्ळवनु. युद्धगळल्लि राक्षसरन्नु निर्नाम माडि, आश्रितराद देवतॆगळन्नु रक्षसिदवनॆम्ब कीर्तियळ्ळ अवनु अल्लनाद नन्नन्नु उपेक्षॆमाडदे नन्नन्नु बिट्टिर लागदवनन्तॆ नन्न मनस्सिनल्लि बन्दुनिन्तु सन्तोष पडुत्तिरुवनल्ला\! इदु एनाश्चर्य इदे सशील्यवॆम्ब गुण\!
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+लक्ष्म्या वक्षसि भास्वरो ऽयमधुना वाहार - पुरे श्रीधर- स्ताक्ष्यरूढ इहास्ति शीतलगुणे नित्यं सुसेव्यो नृणाम् । युद्धे राक्षससङ्घनाशकृदसौ चित्ते ममास्ति स्वयं निश्चिन्तो विलसत्यहो ! न किल मां त्यक्त्वा प्रयात्यन्यतः ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+How is it, Tirumāl on Whose resplendent chest does Tirumaṅkai beam,  
+Who dwells in cool Tiruvāṭṭāṟu, Who plies the bird of standing fame,  
+As His vehicle, Who the militant Asuras did blast,  
+Stays forever in my despicable heart, with no disgust?
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८४६ - ०९</summary>
@@ -60,7 +73,7 @@ and he will never leave my heart.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
 
@@ -78,6 +91,7 @@ and he will never leave my heart.
 
 [^6_9_Star]: आभरणादि-रहितेऽपि ।
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
 
@@ -85,7 +99,6 @@ and he will never leave my heart.
 
 + शोभायमान श्रीवक्षस्थल में विराजमान श्रीजी के साथ प्रकाशमान श्रीपति भगवान् का नित्यनिवासस्थान सुशीतल तिरुवाट्टार दिव्यदेश में कीर्तिमान् गरुड़ पर सवार होकर क्रूर राक्षसों कुल का संहार करने वाले वे प्रभु, निरादर किये विना मेरे हृदय को सर्वदा नहीं छोड़ रहे हैं । (मेरे हृदय से क्षण भर भी अलग नहीं हो रहे हैं ॥ ९ ॥
 
-</details>
 </details>
 </details>
 
@@ -124,5 +137,18 @@ and he will never leave my heart.
 पिरियाऩ् पिरिगिऱाऩल्लऩ्।  
 'अरवत् तमळियिऩोडुम् अऴगिय पाऱ्कडलोडुम् अरविन्दप् पावैयुम् ताऩुम् अगम्बडि वन्दु पुगुन्दु' ऎऩ्ऱबडियुम्, 'पऩिक्कडलिल् पळ्ळि कोळैप् पऴगविट्टु ओडिवन्दु ऎऩ् मऩक् कडलिल् वाऴवल्ल माय मणाळ नम्बि' ऎऩ्ऱबडियुम् ऎऩ् नॆञ्जिले पिरियामल् निऩ्ऱाऩॆऩ्ऱदाम्। तिगऴ्गिऩ्ऱ ऎऩ्बदु तिरुमङ्गैक्के विसेषणमागलाम्। तिरुमार्बिल् ऎऩ्बदु एऴाम् वेऱ्ऱुमै यॆऩ्ऩ लुमाम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+ता॥ तन्न वक्षस्थलदल्लि लक्ष्मी समेतनागि प्रकाशिसुव श्रीय पतियु नित्यवासमाडुव स्थलवु तिरुवाल्वा ऎम्ब दिव्यदेशवु. शेषत्वभरितनागि महा कीर्तियुळ्ळ गरुडनन्नु वाहनवागि माडि कॊण्डु युद्धदल्लि राक्षसध्वंसकनाद स्वामियु नन्न मनस्सिनल्ले 
+यावागलू बिडदॆ वासमाडुत्तिद्दानॆ.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) Surely, it is the farthest limit up to which the Lord’s love for His devotees could go; the Lord has chosen to stay firmly and, for ever, in the Āḻvār’s despicable heart, without the slightest disgust or uneasiness.
+
+\(ii\) The Lord, Who has got lodged on His winsome chest Lakṣmī, the Goddess of affluence, stays in cool Tiru-vāṭṭāṟu, with Garuḍa, famed as the very embodiment of Vedas, as His favourite mount. And yet, one of such peerless eminence has chosen to stay, firm and fast, in the Āḻvār’s heart, as if He has nowhere else to go, rather, does not like to go anywhere else. What is at the bottom of this massive love of the Lord? Well, this is what is exercising the Āḻvār’s mind at the moment.
 </details>
 </details>

@@ -34,6 +34,21 @@ My heart has lost its modesty and chastity for our lord.”
 
 ईग मत्तॆ पराङ्कुशनायकि हेळुत्तिद्दाळॆ”. हे सखी\! नीनॊब्बळे तिरुप्पेरै नगरक्कॆ होगुमदु निन्नलज्जास्वभावक्कु सन्न्नडतॆगू शीलक्कू ऒप्पुमदिल्ल.” ऎन्दु हेळि तडॆदिरल्ल\! अम गळन्नु अन्दरॆ, नाचिकॆयन्नू सन्नडतॆयन्नु नानु तॊरॆदु, ऎष्टो समयवायितु, ऒन्दॊन्दु तिङ्गळल्लू प्रतिदिवसवू सदाउत्सवम नडॆयुत्तिरुव, दक्षिणदतिरुप्पेरै नगरदल्लि अर्चामूर्ति यागि विराजिसि, नमगॆल्ला सुलभवागि दर्शननीडुत्तिरुवनल्ला\! नन्नमनस्सु तॊण्डॆहण्णिनन्था अवन तुटिगळल्लू हवळदकान्तियुळ्ळ अवन बायल्लू नॆट्टिदॆयल्ला\! एनु माडलि? आ हवळद तुटिग ळिन्द कण्णन्नु कित्तु मेलॆ नोडुत्तिद्दरॆ, अवनु धरिसिरुव ऎत्तरद किरीटवन्नु नोडुत्तिद्दरॆ, कण्णु अल्ले नॆडुत्तदॆ. अवनु धरिसिरुव चक्रवो, शङ्खवो ऎल्लवू सुन्दर मनस्सु अल्लियू निल्लदॆ अवन मखदत्त चलिसिदॆ. अल्लि अवन सुन्दर तावरॆकण्गळ सौन्दर्यवन्नु नोडि नन्न कङ्गळू अल्ले निन्तु बिट्टिवॆ. ईग अवन बेरॆअवयवगळत्त नन्न मनस्सु होगुत्तलेइल्ल. हीगिरुवाग, नन्नन्नु अवनॆडॆगॆ होगदन्तॆ तडॆदरॆ, निमगेनु प्रयोजन? नन्न लज्जॆयू, शीलवू अवनन्नु कण्डॊडनॆ ऎन्दो होगिबिट्टवॆ. अथवा नाने अवन्नु तॊरॆदुबिट्टॆ.” ऎन्नुत्तारॆ प्रेयसी भावदल्लि आऴ्वाररु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+तृतीय दशक.  
+मच्चित्तं सततं च समधरे बिट्टायिते श्रीहरे र्भास्वनौळितले च पद्मतॆयने श्रीकचक्रद्वये । चित्तं न सखि मासवासरमहादिवोत्सरवृते श्रीबेराख्यपुरे स्थिते भगवति स्तं हि लज्जां विना ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Come, ye, mate, enthralled by the Lord’s fruit-like lips red,  
+Enamoured of His tall resplendent crown, glowing red,  
+Enticed by His conch and discus and by His lotus eyes enslaved  
+My mind has unto the Lord, in Teṉtiruppēreyil enshrined,  
+With its fanfare of festivals unbroken, lost its reserve and refinement.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३४७७ - ०३</summary>
@@ -59,7 +74,7 @@ My heart has lost its modesty and chastity for our lord.”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
 
@@ -75,6 +90,7 @@ My heart has lost its modesty and chastity for our lord.”
 [^58_2]: देवेषु, असुरेषु, वासुकौ, मन्दरे चान्तर्यामित्वेन चत्वारि कूर्मोऽन्तरिक्षावतार उपेन्द्रः पर्वतस्य वक्रत्वाभावाय चैक इति चत्वारि, एवमष्टौ रूपाणि भवन्ति ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
 
@@ -82,7 +98,6 @@ My heart has lost its modesty and chastity for our lord.”
 
 + हे सखि ! भगवान् के बिम्बफल सदृश अधरों के सौन्दर्य में निमग्न, लालकान्ति युक्त ऊँचे किरीट में लग्न, एवं शंख सहित चक्र को दर्शन कर सन्तुष्ट, तथा कमल के समान नेत्रों के अधीन बना हुआ यह मेरा मन, प्रतिदिन व प्रतिमास होने वाले उत्सवों से युक्त तिरुप्पेरै दिव्यदेश में विलक्षण रूप ( अर्चा रूप ) में विराजमान हमारे महोपकारक प्रभुके विषय में लज्जा और गुणपूर्तिको खो चुका है ॥ ३ ॥
 
-</details>
 </details>
 </details>
 
@@ -129,5 +144,20 @@ My heart has lost its modesty and chastity for our lord.”
   
 सॆञ्जुडर्। तिरुप्पवळत्तिऩ् ऒळिये कॊऴुन्दुविट्टु मेल् नोक्कि वळर्न्ददो ऎऩ्ऩवाऩदु तिरुवबिषेगम्। अऱ्ऱुत् तीर्न्दुम्। इऩि वेऱोर् अवयवम्, अल्लदु अणिक्कुच् चॆल्लादबडि अवऩदु कडाक्षम् तऩ् मेलाग वेणुमॆऩ्ऱुम् कडाक्षिक्कामल् पोऩालुम् ताऩ् अदै विडुवदिल्लै ऎऩ्ऱुम् उऱुदि कॊण्डदु। नङ्गळ् पिराऩुक्कु ऎऩ्। ऎल्लोरुक्कुम् अवऩ् पिराऩ्दाऩ्। आगिलुम् पिराऩुक्कुम् ऎऩक्कुमुळ्ळ सेर्त्तियिऩ् मेऩ्मै अवऩुम् नाऩुमे अऱिवोम्। ‘राघवोऽर्हति वैदेहीम्‘, ‘रत्नं समागच्छतु काञ्चनेन‘, ‘रागवोर्हदि वैदेहीम्', ‘रत्नम् समागच्चदु काञ्जनेन'। नाणुम्। उम्मैयाल् मऱ्ऱुमॆल्लाङ् गूड विडप्पट्टदु। उऩ्ऩैत् तविर्त्तु मऱ्ऱ तोऴिमार्गळैयुम् अऩ्ऩैमारैयुम् अयलारैयुङ्गूड ‘यूयं यूयं वयं वयं‘ ‘नास्ति सङ्गतिरस्माकं युष्माकं च परस्परम्‘ ‘यूयम् यूयम् वयम् वयम्‘, ‘नास्ति सङ्गदिरस्मागम् युष्मागम् स परस्परम्' ऎऩ्ऱु विट्टु विट्टदु। निऱै। अऱिवु निऱैन्दार् पूर्णगुम्बम् पोले अडक्कमायिरुप्पार्गळ्। स्तिरीगळ् अडक्कमायिरुप्पदिऩिऩ्ऱु अवर्गळ् विवेगिगळाऩ पडियाले एदेऩुम् परबरप्पुडऩ् स्पषडमागप् पेसुवदु पोऩ्ऱ सॆयलिल् तुणियामल् इरुक्किऱार्गळॆऩ विळङ्गुम्। इप्पोदु ऎल्लाम् विट्टुत् तुणिन्दु सॆय्वदायिऱ्ऱु। आगैयाल् निऱैयावदु अडक्कमॆऩ्ऱालुम् ९-वदु पासुरत्तिऱ् पोल् नियायम् तैर्यम् सादुर्य मॆऩ्ऱालुम् करुत्तॊऩ्ऱेयाम्। (३)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र शॆम् कनि - कॆम्पाद बिम्बफलदन्तॆ, इ-भोग्यवागिरुव, वाय्- अधरदल्लि, तित्त दायम्-सक्तवागियू, शॆम् शुडर्-रम्य वाद कायुळ्ळ सीळ्- उन्नतवाद, मुडि किरीटदल्लि, तान्हदा युम्-वश्यवागि निन्तिरुवुदागियू, शडुशक्करम्-शङ्खचक्र गळन्नु, कण्णु उकन्नु कण्डु सन्नुष्टवागि, तामरै कण्कळु क्कु - तावरॆयन्तॆ इरुव कण्णुगळिगॆ, अखुर् स्टुम् (अनन्यार्हवागि) आत्मनवश्यवागियू इरुव, ऎ नॆच्चु म् – नन्न मनस्सु, तोनी सखिये ! तिब्बळुमनाळु मासगळल्लियू दिनगळल्लियू अविच्छिन्न वागि, वि-उत्सवगळु, अदतप्पदॆ नडॆयुत्तिरुव र्तॆ तिरुप्पॆ 
+यि - श्रीबेरपुरदल्लि, वीरु - वासमाडुत्तिद्द, नल्लि ळ् पिरा नुक्कु-नम्म स्वामिगॆ, नाणुम्-लज्जॆयन्नू, नित्यायु-शीलवन्नू, इन्नु दुवे-ऒप्पिसि (बिट्ट) बिट्टितु (नानु ईग ल लज्ञाशीलादिगळन्नु बिट्टे इरुत्तेनॆन्दु भाववु)
+
+ता। ऎलै सखिये ! नन्न मनस्सु अवन बिम्बाधरदल्लू, दिव्यू न्नत किरीटदल्लू, शङ्खचक्रगळल्ल, नेत्राव जद्वयदल्ल, अनवरत सक्तवागिदॆ. ईग नन्न मनस्सु मासोत्सव-दैनन्निनोत्सव-शोभित वाद श्रीबेरपुरद स्वामिय विषयदल्लि अत्यन प्रवणवागि लज्जॆयन्नू शीलवन्नू अवनिगे ऒप्पिसि बिट्टिदॆ. (ईग ननगॆ लट्टा शीलादिगळु इल्लवे इल्लवॆन्दु भाववु )
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The elders and neighbours having retreated from the scene, giving up the task of reclaiming the Nāyakī as hopeless, only the mate stays on, for further counselling. When she points out how unbecoming of the feminine rank and position the conduct of the Nāyakī is, the latter indicates in this song what indeed brought her to this pass. Actually, the Nāyakī’s mind is getting exclusively absorbed in each one of these features of the Lord, even as He pervades all things, *in toto*, inside out. It is worth recalling, in this context the anecdote of Śaubhari. Great indeed was the spiritual prowess of sage Śoubhari. One day he went to a pond and noticed the fish playing about, huddled together. This fascinated the mind of the sage, steeped in renunciation till then, to lead a married life and rear up a large family, as in the fish pond. Learning that king Māndhāthā had fifty charming princesses, all unmarried, the sage asked the king to give him one of his daughters in marriage. The King evaded the issue by asking the sage to propose to the Princesses directly so that whosoever liked him could be taken as his bride. The sage knew the trick of the King quite well and, therefore, transformed himself into a charming young man whom the Princesses vied with one another to marry. The powerful sage took on fifty forms, on account of his great tapasya, and married all of them. Similar is the intensity of the Āḻvār’s longing to enjoy the Lord, in minute details, assuming different forms.
+
+\(ii\) The Lord is enshrined in His Iconic (Worshippable) Form for the sake of us, the bound souls lingering in this world, even as His transcendent Form in Heaven is for the enjoyment of the ‘Nityas’ (Eternal heroes) and ‘Muktas’ (Released Souls) there, the ‘Vyūha’ (Operative Form) in the Milky ocean is for those akin to ‘Muktas’ and the Incarnate Forms are for the fortunate ones, who existed in those good olden times. This being the case, how could the Nāyakī keep away from the Lord in His ‘Arca’ (iconic) form at Tiruppēreyil?
 </details>
 </details>

@@ -34,6 +34,20 @@ Those tender shoot-like ears burn me without stopping.”
 
 ईग आऴ्वाररु भगवन्तन सुन्दरकिविगळन्नु नोडि आनन्दिसुत्तिद्दारॆ. भगवन्तन मुखमं डलदल्लिरुव ई ऎरडू अङ्गगळु यामम? ऎन्दु तम्मन्ने केळिकॊळ्ळुत्तारॆ. मीनिनकारद कुण्ड लगळन्नु धरिसिरुव तावू सुन्दरवागिद्दु स्वामिय सौन्दर्यवन्नु हॆच्चिसुत्तिवॆ. आ सौन्दर्यवन्नु कण्डु असुररू देवतॆगळल्लदवरु भयपट्टु ऎल्लिहोगुमदॆन्दु तिळियदे ओडिहोगुत्तारॆ. अदे अवनल्लि प्रीतियुळ्ळ स्त्रीयरु आकिविगळ सौन्दर्यदल्लि आकर्षितरागि, तम्मन्ने मरॆतु मुळुगि होगुत्तारॆ. ई किविगळो बळ्ळिय हॊसचिगुरुगळो ऎम्बन्तॆयू बासवागुत्तिदॆ. आ किविगळन्नू स्वर्शिसुववनु तन्नहॆडॆगळल्लि विषवन्नु तुम्बिकॊण्डु, स्वामिगॆ विरोधियादवरु बन्दरॆ, फूत्करिसि अवरन्नु दूर तळ्ळुववनाद आदिशेषनॊब्बने. अवने नम्म स्वामिगॆ हासिगॆयागिरुववनु. अवन मेलॆ मलगिरुमदरिन्द स्वामिय सौन्दर्य इन्नुहॆच्चागि शोभिसुत्तिदॆ. अवन किविगळल्लि तूगुत्ता प्रकाशमानवागिरुव मकर कुण्डलगळु (मीननाकारद आभरणगळु) ऎल्लॆल्लू ननगॆ काणुत्ता नन्नन्नुहंसिसुत्तवॆ. काणिरे\! सखियरे\! तायन्दिरे\! ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+नारीजनासुर गणादिनिवासभूमिः कुत्रेति भाति मकराकृतिरेव सेयम् । श्रोत्रद्वयी रुचिरकुण्डलशोभितेयं  
+कृष्णस्य शेषशयनस्य तुदेत्सदा माम् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Are these the leaves fish-shaped? No, these are the ears,  
+Bedecked with rings, studded with pearls, of the Lord Who has  
+As His bed, the hooded serpent poisonous, which finish off alike  
+Womenfolks, asuras and demons and torment me with no break.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३५२४ - ०६</summary>
@@ -59,7 +73,7 @@ Those tender shoot-like ears burn me without stopping.”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
 
@@ -77,6 +91,7 @@ Those tender shoot-like ears burn me without stopping.”
 [^7_6_2]: उच्चलद्भङ्गाक्रान्ते १ सूरिः - इति पाठः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
 
@@ -87,7 +102,6 @@ Those tender shoot-like ears burn me without stopping.”
 + 'अबला, असुर और राक्षसों के विनाश का स्थल कौन है ?" यह विचार कर प्रकाशमान ये क्या मकराकार पल्लव हैं ? अथवा विस्तृत फण और विष से युक्त शेष पर शयन करने वाले सर्वेश्वर के मकरकुण्डल
 से विभूषित युगल कर्ण (कान) ही हैं । देखो तो सही ये, एकक्षण भी छोड़े बिना मुझे बाधा पहुँचा रहे हैं । ( असुरादिक, सौन्दर्य को देखकर ईर्ष्यावश नष्ट होते हैं, तथा नेयसी अबलायें उन के अलाभ से नष्ट होती हैं; इसीसे दोनों का नाशक बताया गया ) ॥ ६ ॥
 
-</details>
 </details>
 </details>
 
@@ -128,5 +142,17 @@ Those tender shoot-like ears burn me without stopping.”
 कादलुळ्ळवर्गळ् अऴगैक् कण्डु पॆऱामल् तरिक्कमाट्टामे मुडिवर्। पगैवर्गळ् पॊऱुक्कमाट्टामे असूयैयाल् अऴिवार्। मगरन्दऴैक्कुम् तळिर्। मगरत्तिऩ् ऒळिये कादाग अमैन्दऩ पोलुम्। तिरुमगर कुण्डलम् तळिर्क्किऩ्ऱ तळिरो ऎऩ्ऱे ऎल्लोरुम् उरैत्तऩर्। उरैगारर् मगरागारमाय् तऴैत्त तळिर् ऎऩ्ऱार्। कैविडल्। कैसळैत्तल्। विडले। काण्मिऩ्गळ् नाऩ् पडुवदैक् काण्गिऱीर्गळ्। पडुत्तुम् अवऱ्ऱैयुम् अवऱ्ऱिऩ् सॆयलैयुम् कण्डीर्गळाऩाल् ऎऩ्ऩैत् तूऱ्ऱमाट्टीर्। मुडियुमाऩाल् काण्मिऩ्गळ्।  
 तिरुक्कण्गळ्, अवऱ्ऱिऩिडैयेयुळ्ळ मूक्कु, अदऩ् कीऴेयुळ्ळ तिरुप्पवळम्, तिरुप्पुरुवम्। तिरुमुत्तु इवऱ्ऱै अऩुबवित्तु तिरुप्पवळत्तिऩ् अरुगे प्रदिबलिक्कुम् कुण्डलङ्गळैक् कण्डु, अवऱ्ऱै अणियुम् तिरुक्कादुगळिल् कण् सॆलुत्ति अवऱ्ऱैयरुळिऩाळ्। ॥॥(६)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति एयर् कुम्-स्त्रीजनरिगू, अशुरर् कुम्- असुररिगू, अरक्क‌ळ्ळुम् - राक्षसरिगू, उ‌वु इडम्-उजीवन स्थलवु, ऎडम् ऎन्नु-याव स्थलवु ऎन्दु, इल प्रकाशिसि, मकर- मकर (मॊसळॆ) रूपियागि, तक्कुम्-चिगुरुव तळिर कॊल्-पल्लव गळो, पै-फणॆगळुळ्ळ विड विषवुळ्ळ, पाु अर्या- शेषनन्ने शयनवागि उळ्ळ स्वामिय, तिरुकुल-कुण्णलगळन्नु धरिसिरुव, कादु कळे-शोत्रगळे, ऒनुम्-ऒन्दु प्रकारदल्ल, कैविडल् इनि- कै बिडदॆ, अडुकिन्नन हिंसिसुत्तिवॆ. काण् र्मिकळे-नोडिरि.
+
+ता॥ नारीजनरिगू असुररिगू राक्षसरिगू निवासस्थलवॆम्बन्तॆ प्रकाशिसुव मकररूपिगळाद पल्लवगळॊ इवु ऎम्बन्तॆ शेषशायि याद स्वामिय कुण्णलधरवाद शोत्रगळु कैबिडदॆ सन्नतवागि नन्नन्नु हिंसिसुत्तिवॆ-नोडिरि.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+The ears of the Lord leave no chance of survival for the Asuras and Rākṣasas who will die of jealousy on beholding the charming lobes, and again, the weaker sex (women) would pine for the Lord and collapse due to the non-fulfilment of their aspirations. The Āḻvār feels tormented because he could not enjoy the Lord there and then, much as he pined for such enjoyment. It is not merely the natural charm of the Lord’s ear-lobes that torments the Nāyakī but it stands heightened by the pearls worn on them and the back-drop of Ādiśeṣa on whom the Lord is reclining. So then, the poignancy of oppression from this source makes the earlier tormenters pale into insignificance, and they even appear comparatively as benefactors like charitable persons setting up booths to quench the thirst of the weary sojourners.
 </details>
 </details>

@@ -36,6 +36,22 @@ Does he think this is something good?”
 
 “पूवै पक्षिगळे\! निमगॆ नानु एनुकॆडुकन्नु माडिदॆ? नीम गुम्पुगुम्पागि बन्दु प्रया सप्पट्टु नन्नन्नु क्लेशपडिसलु निमगॆ इन्नुमेलॆ याव अवकाशवूइल्ल. नन्नबळि स्थळवूइल्ल. आद्द रिन्द नीम नन्न स्वामिय श्रीनामगळन्नु हेळुत्ता मनस्सु बन्दन्तॆ हेळबेडि.” ऎन्दु हेळुत्तले
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+२२१  
+यूयं पक्षिगणाः ! कथं मम पुरो हा ! हन्त ! नानावै- नृत्यन्तोऽद्य तुदेत मां ? स हि हरिमीयेन्द्रजालाकुलः । जित्वा सप्त जगन्ति भाति च वहन् लक्ष्मीं च वक्षस्स्थले !  
+भोक्तुं मे सकलानसून् कृतमतिर्हा ! हन्त ! सम्यक् स्वयम् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+My pet Pūvai birds, You don’t have to sing and torment me,  
+For the Lord, Who on His chest holds Tiru (Mahālakṣmī)  
+Has indeed planned well ahead to finish me off,  
+Even as He did the seven worlds get hold of,  
+Playing many a wily trick (on Mahābali).
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३७२१ - ०५</summary>
@@ -66,7 +82,7 @@ Does he think this is something good?”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
 
@@ -83,6 +99,7 @@ Does he think this is something good?”
 [^5_5_1]: मम नाशनस्य ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
 
@@ -90,7 +107,6 @@ Does he think this is something good?”
 
 + बीच में आकर व्यर्थ ही इधर-उधर घूमने वाली हे मेरी शारिकाओं ! तुम्हारे परिश्रम का यहाँ कोई फल नहीं है; अतः प्रणयध्वनि मत करो । कपट व्यवहार को प्रदर्शित करके (वामना- वतार में) इस सप्तलोकी अर्थात् सातों लोकों को ग्रहण करने वाले, हमारे लक्ष्मीवल्लभ (लक्ष्मी समा- श्रित वक्ष वाले) प्रभु ने मेरे प्राण हरण करने के लिए यह अच्छा उपाय ढूँढ़ लिया है ॥ ५ ॥
 
-</details>
 </details>
 </details>
 
@@ -133,5 +149,16 @@ Does he think this is something good?”
 पूवैगळैक् कॊण्डु तऩ्ऩै उण्ण अवऩ् निऩैत्तिरुप्पदै इव्वडिगळ् सॊल्लुगिऱबडियाल् इदु पूवैगळैप् पार्त्तुच् चॊल्वदागादु। मुऩ्ऩमे ताऩ् मुडिन्ददागवऩ्ऱो। पूवैगळिडम् इवळ् सॊल्वदु अवै कुऴऱामलिरुक्कट्टुमॆऩ्गैक्काग। मऱ्ऱवुरैप्पडियिल्-ऎल्लाम् पूवैगळैप् पार्त्तुप् पगर्वदेयाम्। अवऩ् ताऩ् मुऩ्ऩमे तऩ् मायमयक्कुक्कळैक् कॊण्डे ऎऩ्ऩै उण्ण नऩ्गु ऎण्णिविट्टाऩे; इऩि उङ्गळुक्कु एदु इ मॆऩ्ऱवाऱु। आगा अल्लदु नऩ्गॆण्णिऩाऩ्। ऎऩ्ऩै एऱ्कऩवे उण्डु। विट्टु, नाऩ् उयिरुडऩ् इरुक्किऱवण्णम् उङ्गळुक्कुत् तोऩ्ऱवैत्तु उङ्गळैक् कुऴऱ एवि ऎऩ्ऩ पाडुबडुत्तुगिऱाऩ्। उङ्गळैयुमिप्पडि वरुत्तुगिऱाऩ् ऎऩ्ऩलाम्। ऎम् ऎऩ्ऩामे नम् नम् ऎऩ्ऱदाले तमक्कुळ् नॊन्दु सॊल्वदाग आगरनोक्कुप्पोलुम् पिऱरोडु पेसुम् पोदे ऎम् ऎऩ्बदागुम्।  
 इन्द्रञालङ्गळ्। इन्द्रजालङ्गळ् विदै मुळैत्तु वळर्न्दु पूवुम् कायुमाग ऒरुनॊडियिलावदागत् तोऱ्ऱुवित्ताल् ऎल्लाम् पॊय्ये। अदुबोल् कुऱळ् माणियाऩदु, पेसिऩदु, त्रिविक्रमऩाऩदॆल्लाम् पॊय्यागवुमिरुक्कलाम्। ‘ऎऩक्कु अवऩ् सिल कालम् तोऱ्ऱिऩदु पॊय्याऩबडियाले ऎल्लाम् अप्पडिये ऎऩ्ऱु इवळ् नॊन्दु सॊऩ्ऩदाम्। ऎल्लाम् तेवेन्द्रऩुडैय ञालङ्गळाग वेण्डुमॆऩ्ऱॆण्णि इन्द्रऩॆऩ्ऱ परमेच्वरऩाऩ तऩ्ऩुडैय ञालङ्गळैये काट्टि अङ्गे मूवडि मण्गेट्टु ऎल्लाम् कॊण्डवऩ् ऎऩवुम् तोऱ्ऱुम्। नऩ्गु, एऱ्कवे पूर्णमाग। अल्लदु अऴगाग ऎऩ्ऱु विबरीद लक्षणैयागच् चॊऩ्ऩदुमाम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+ता॥ अल्लल्लि सञ्चरिसुत्तिरुव पूवै पक्षिगळे नन्नन्नु केशपडिसलु निमगॆ याव अवकाशवू इल्ल. मनस्सु बन्दन्तॆ कूगबेडिरि. इन्न जालविद्यॆगळन्नॆल्ला तोरिसि सप्तलोकगळन्नू वशीकरिसिद लक्ष्मी धरनाद स्वामियु चॆन्नागि नन्न प्राणवन्नु भक्षिसलु हेगॆ आलोचिसिदनो !
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+The Nāyakī points out to her pet birds, the futility of their attempts to torment her, as she already stands tormented by her beloved Lord, well set on the path of ending her altogether. In her present state of discomfiture, the  
+Nāyakī puts some strange construction on the Lord bearing Mahālakṣmī, His principal Spouse, on His broad chest. This was just to lull the Nāyakī into a sense of false security, by an outward display of His connubial affections. Likewise, she lashes at the Lord, as a downright strategist who seized all the worlds from Mahābali, on the sly. Did He not extend false hopes to her of ever-lasting companionship, during His erstwhile union with her? If this was the ruse, set up by no less than the omnipotent Lord to finish off the Nāyakī, should He need the help of any one else and much less, the help of these tiny birds, to accomplish His task?
 </details>
 </details>

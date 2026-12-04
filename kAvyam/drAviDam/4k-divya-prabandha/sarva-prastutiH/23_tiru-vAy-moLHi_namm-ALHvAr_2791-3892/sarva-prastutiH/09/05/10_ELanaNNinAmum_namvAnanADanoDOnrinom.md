@@ -34,6 +34,20 @@ Let this world flourish and people have their pleasure.”
 
 गलि.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+वैकुण्ठाधिपतिं तमेव परमं प्राप्तुं हि सज्जाऽस्म्यहं ! यूयं हन्त ! बका विहाररसिकांः क्षेत्रोदकेषु स्वयम् । किं स्यादद्य विचारतः फलमहो ? रम्यं वपुर्मेऽधुना सीदत्येव ! समस्तलोकसरणिस्सौख्यं परं प्राप्नुताम् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Ye, herds of herons, roaming in water-logged fields,  
+There’s no use your conspiring against me any more;  
+Joined have I my Lord in Heaven, having given up this abode,  
+This body with jewels bedecked will stay here no more,  
+May this land prosper and enjoy lasting happiness, all over!
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३७२६ - १०</summary>
@@ -65,7 +79,7 @@ Let this world flourish and people have their pleasure.”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
 
@@ -84,6 +98,7 @@ Let this world flourish and people have their pleasure.”
 [^5_10_2]: जीवनप्रयत्नम् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
 
@@ -91,7 +106,6 @@ Let this world flourish and people have their pleasure.”
 
 + जलाशय में रहने वाले हे समर्थ बक पक्षियों ! हम भी संसार छोड़कर जाने का निश्चय कर, परमपद के नाथ से सहमत हो गये हैं; इससे आगे तुम्हारी इस सामूहिक मन्त्रणा का क्या फल होगा ? आभरणों से सुशोभित सुन्दर शरीर भी क्रमशः जाना आरम्भ कर दिया है । समस्त संसार सर्वत्र अच्छा आनन्द प्राप्तकर समृद्धि के साथ जीवित रहे । ( मेरे नष्ट होने पर, मेरी पीड़ा को देखकर भी सभी लोग दुःख पाये विना, जीवित रहें; यह आशीर्वाद दिया जा रहा है ) ॥ १० ॥
 
-</details>
 </details>
 </details>
 
@@ -136,5 +150,23 @@ Let this world flourish and people have their pleasure.”
 कडैयडिक्कु आळवन्दार् अरुळिऩ पॊरुळावदु- इप्पडि ऎऩ्ऩै नलिन्द वाऩनाडऩुक्कु नाडॆङ्गुम् ऎल्लाविदमाऩ इऩ्बमुम् तऴैक्क ऎऩ्ऩै मुडिय निऩैप्पारिऩ् वैभवम् वळम्बॆऱुग ऎऩ्ऱु अवऩैप् पऴिक्कुम् करुत्तिले पेसुगिऱा ळॆऩ्ऱदु। ऎम्बॆरुमाऩार् अरुळियदावदु- ऎऩ्ऩैप्पोल् पडामल् नाडु वाऴ्न्दाल् पोदुमॆऩ्ऱदाम्। पट्टर् अरुळिऩदु-नाऩ् मुडियादवरै ऎऩ् कष्टत्तैक् कण्डु नाडु तुयरमुऱ्ऱदु। इऩिनाऩ् मुडिन्दु विट्टदाल् नाट्टिऩ् वियसऩमुम् मुडिन्ददु। इऩ्बम् इऩित् तऴैक्क ऎऩ्ऱदाम्। ऎङ्गुम् ऎऩ्ऱ सॊल्लाऩदु ऎऴनण्णिऩ अवऩुक्कुम्, नलिगिऩ्ऱ नारै पोऩ्ऱवऱ्ऱुक्कुम्, तऩ्ऩैक् कण्डु वरुन्दियिरुन्दवर्गळुक्कुम्, अवऩैप् पॆऱ्ऱु वाऴप् पयऩ्बडाद उडलै विडत्तुणिन्द तऩक्कुम् इऩि इऩ्बमे ऎऩ्ऱ करुत्तैक् कुऱिप्पदागुम्।  
 । पुयक्कऱ्ऱदु ।पुयक्कु। आगर्षगम्-पसुमै। अदै अऱ्ऱदु विट्टॊऴित्तदु। अल्लदु पुयत्तल् पोदलाय्। पुय कऱ्ऱदु-ऒऴिवदै अप्यसित्तदु; ऒऴियलायिऱ्ऱॆऩ इरुवगैयाग ईट्टिलुरैक्कप्पट्टदु।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र॥ नामुम्-नावू, ऎ नण्णि - होगबेकॆन्दु उद्देशिसि, नम्- नम्म वाननाडनोडु - परमपदनाथनॊडनॆ, ऒनिनोम्- होगि ऒन्दागि सेरिदॆवु. प्रन जलप्रदेशगळल्लि, नल्-रम्यवाद, नारैक्कुाळ् काळ् - सारै पक्षिसमूहगळिरा !, इनि - इन्नु मेलॆ, पयिनु ऎ-कूडि विचारमाडिदुदरिन्द एनुप्रयोजन ? इस्सिनल्ल- अवनिगॆ आभरणदन्तॆ रमणीयवाद, आयुम-(नन्न) शरीरवू, पैयवे-क्रमेण, पुयक्क ऐदु - शिथिलवागुत्तिदॆ. (इन्नु मेलॆ) ऎष्टु म् - ऎल्ला देशवू, तत्र - विस्तीर्णवागि, नल्ल - श्लाम्यवाद, इन्सम् - सुखवन्नु, तप्पॆयु - पडॆदु, तत्त्वक्कवे - समृद्वि, शिष्टवागलि !
+
+ता॥ नावू होगबेकॆन्दु उद्देशिसि नम्म परमपदनाथनॊडनॆ होगि ऒन्दागि सेरिदॆवु. जलप्रदेशगळल्लिरुव रम्यवाद नारै पक्षि समूहगळिरा ! इन्नु मेलॆ कूडि विचारमाडिदुदरिन्द एनु प्रयो जन? अवनिगॆ आभरणदन्तॆ रमणीयवाद नन्न शरीरवू क्रमेण शिथिलवागुत्तिदॆ. (इन्नु मेलॆ) ऎल्ला देशवू श्लाम्यवाद सुखवन्नु हॊन्दि समृ द्विशिष्टवागलि!
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) Seeing a band of herons moving about, the Nāyakī felt that they had assembled together just to hatch a conspiracy against her, with a view to ending her life. She, however, hastened to tell them that there was hardly any need for it, as she had already gained access to the high Heaven. Questioned by the herons as to how she could make such a daring statement, while still in this abode, the Nāyakī enlightens them by asserting that her soul had already ascended Heaven and what they were beholding was only her body which too would fall off, in a day or two.
+
+\(ii\) The last line of this song has been interpreted in three different ways by the great Ācāryas: (*a*) According to Saint Yāmunācārya, the great souls, bound for Heaven, would bless, on the eve of their ascent, the people over here, with all joy and prosperity. The Āḻvār just followed in their footsteps, when he made this benedictory statement.
+
+(*b*) Saint Rāmānujācārya, however, thought that the Āḻvār only wished that the worldlings should be spared all the miseries and vicissitudes, gone through by him, soaked in God-love. Ironically speaking, the Āḻvār wished the men of this world, all joy, by keeping their hands off God-love.
+
+(*c*) Parāśara Bhaṭṭārya opined that the people around were moved to pity, on seeing the Āḻvār’s sad plight and very much wished that the Lord be pleased to hasten his delivery. But the Āḻvār retorted and told them that they need not commiserate with him any more, as he was at the fag end of his heaven-ward journey, the consummation of his God-love being near at hand and wished them all joy.
 </details>
 </details>

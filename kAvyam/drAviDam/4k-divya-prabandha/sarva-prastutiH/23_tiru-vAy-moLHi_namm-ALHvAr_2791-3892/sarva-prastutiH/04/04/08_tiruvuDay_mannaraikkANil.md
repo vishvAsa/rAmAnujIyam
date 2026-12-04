@@ -40,6 +40,21 @@ she wants the ankleted feet of Kaṇṇan:”
 
 सकलसम्पत्तुगळन्नुळ्ळ राजरन्नु कण्डाग, ’लोकगळन्नळॆदवनु’ ऎन्दु उत्साहगॊळ्ळुत्ताळॆ. विग्रहगळुळ्ळ देवमन्दिरगळॆल्ला ’कडल् वण्णन देवालयवे’ ऎन्नुत्ताळॆ. भयदल्लियू अपजयदल्लियू \(व्यामोहदल्लियू\) उत्तमनाद आकर्षकन \(श्रीकृष्णन\) पादगळन्ने आशिसुत्ताळॆ. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+देवाः किं करवाणि रात्रिरधुना मे सप्तकल्पायते प्राणान् मे कृशयत्यहो बहुतमाम भवन्ती स्वयम् । नायात्येव मम प्रभुः प्रियतमः कृष्णस्तु चक्री हरि- ममन्विष्य हि चन्द्रिकाऽपि दहति ज्वालामयी भाति मे ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+On seeing the wealthy Kings (of the Earth), says my daughter,  
+She has seen ‘Tirumāl’; nice things with gay colours,  
+She jumps at, seeing in them her Lord, who did measure  
+The worlds; any temple she sees, with idol inside, she adores  
+As the temple of her cloud-hued Lord; pines she for ever,  
+Kaṇṇaṉ’s feet, be she amorous or in a state of fear.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३१६३ - ०८</summary>
@@ -111,7 +126,7 @@ she wants the ankleted feet of Kaṇṇan:”
 (उरुवुडैवण्णङ्गळ्गाणिल्) – नीलम् कुवळै काया उरुप्पॆऱ ऎऴुदिऩसित्रम् इवऱ्ऱैक् काणिल्, निऱम्मात्रत्तैयुम् मांससक्षुस्सुक्कु विषयमाऩ सौलप्यत्तैयुङ् गॊण्डु, कुणागुण निरूपणम्बण्णादे ऎल्लार्दलैयिलुम् तिरुवडिगळै वैत्तवऩॆऩ्ऱु, पसुविऩरुगे कट्टिवैत्त कऩ्ऱु तुळ्ळुमाबोले ससम्ब्रमत्याबारत्तैप् पण्णानिऱ्कुम्। (करुवुडै इत्यादि) – कल् पुदैत्तुक्किडक्कुम् स्तानङ्गळ् काणिल्, अवैयॆल्लाम् पॆरियबॆरुमाळ् पळ्ळिगॊण्डरुळुगिऱ कोयिले ऎऩ्ऩुम्। इवऱ्ऱुक्कु उळ्ळीडु सर्वेश्वरऩागैयाले, इवऱ्ऱै ‘करु’ ऎऩ्गिऱार्। “तिसैमुगऩ्गरुवुळ् वीऱ्ऱिरुन्दु पडैत्तिट्ट करुमङ्गळुम्” (५।१०।८) ऎऩ्गिऱबडिये। (करुवॆऩ्ऱु – कर्प्पत्तुक्कुम्, कर्प्पादारत्तुक्कुम् पेर्। प्रदिमैयैयुडैत्ताऩ, तेविल्गळ् – तेवालयङ्ग ळॆल्लाम् कण्डाल्)। (वॆरुविलुम् इत्यादि) – तॆळिवुडैयळाय् पन्दुक्कळैक् कण्डु अञ्जियिरुक्कुम्बोदोडु अऱिवऴिन्दु मोहित्त समयत्तोडु वासियऱ, इडैविडादे कृष्णऩ् तिरुवडिगळै विरुम्बानिऱ्कुम्। इदु ऎऩ्ऱुम् एकरूपमायिरुक्कुम्। माऱाडिवरुवदु मोहमुम् उणर्त्तियुम्; स्तायियायिरुप्पदु इदुवे। इत्ताल् – भगवत्प्रावण्यम् इवर्क्कु सत्ताप्रयुक्तमॆऩ्गै।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
 
@@ -131,6 +146,7 @@ she wants the ankleted feet of Kaṇṇan:”
 [^4_8_4]: हृदयस्थाने ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
 
@@ -138,7 +154,6 @@ she wants the ankleted feet of Kaṇṇan:”
 
 + यह मेरी पुत्री ऐश्वर्ययुक्त राजाओं को देखती है तो 'मैंने श्रियःपति का साक्षात्कार किया' यह कहती है; श्रीप्रभु के आकार सदृश अंतसी, नीलकमल इत्यादि पदार्थों को देखती है तो 'ये, त्रिविक्रम भगवान् हैं' यह कहती हुई नाचने लगती है। मूर्तियुक्त देवालयों को देखती है तो 'ये सभी, समुद्र सदृश वर्णवाले श्रीरङ्गनाथ भगवान् के ही मन्दिर हैं' यह कहती है; इस प्रकार भय और मोह-इन दोनों अवस्थाओं में भी निरन्तर श्रीकृष्णचन्द्र के चरणारविन्दों का ही आदर करती है ॥ ८ ॥
 
-</details>
 </details>
 </details>
 
@@ -188,5 +203,24 @@ she wants the ankleted feet of Kaṇṇan:”
 वॆरुवु - अच्चम्। वीऴ्वु - मयक्कम्। इदु मूर्च्चैयागिल्, अप्पोदु विरुप्पत्तैच् चॊल्वदिल् पिरयासैयुण्डु। आगैयाल् 'कालाऴुम्' ऎऩ्ऱाऱ्पोले मिगवुम् सोर्न्दु विऴुन्दिरुक्कैये वीऴ्वाम्।  
 ओवा ऎऩ्ऱ पाडम्, 'तविरादे' ऎऩ्ऱ आगरत्तिऱ्कुम् इणङ्गिऩदु। उरैगारर् ओवाळ् ऎऩ्ऱु पडिप्पर्। (८)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+ता॥ (सर्वकालदल्लू अवनल्लिये सक्तचित्तॆयागिद्दाळॆन्दु हेळु ताळॆ.) ऐश्वर परिपूर्णराद राजरन्नु नोडि इवळु श्रीयःपति यन्नु कण्डॆनॆन्दु हेळुत्ताळॆ. विलक्षणवाद नानापदार्थगळन्नु कण्डरॆ सकललोकगळन्नू अळॆद (त्रिविक्रमनाद) स्वामियॆन्दु सम्भ्रम 
+चतुर्थ शतक. 
+407 
+दिन्द नर्तनमाडुत्ताळॆ, याव विग्रहगळादरू उळ्ळ आलयगळन्नु नोडि सर्वॆश्वरन दिव्य क्षेत्रगळॆन्दु हेळुत्ताळॆ. (हीगॆ) बण्णुगळ भयदिन्द शास्त्रियागिरुवागलू आर्तियिन्द मोहाविष्टॆयागिरु वागलू सन्नतवागि श्रीकृष्णन पादगळन्ने आदरिसुत्तिदाळॆ (अपेक्षिसु तिदाळॆ.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) Beholding the earthly kings, the Nāyakī says she has seen her Lord. As the Śāstras put it down, none can become a King without the grace of Lord Viṣṇu. The king is, therefore, said to contain an element of Lord Viṣṇu.
+
+\(ii\) The Nāyakī visualises Lord Trivikrama in all things gay and colourful, and any stone-image in any templelike structure, she looks upon as the Iconic Form of Lord Viṣṇu and His temple respectively. As a matter of fact, salutation made to minor deities also reaches Him, as the Internal Controller of one and all. Indeed, the divine consciousness in her has developed to such an extent that she perceives Divinity in all external objects.
+
+It is said that Saint Nāthamuni once saw a King mounting an elephant, by planting one foot on the head of a subordinate prince standing nearby, and exclaimed: “Well, this is how my universal Lord mounts His vehicle, Garuḍa, stepping on the heads of Brahmā, the demi urge and others”.
+
+During those periods when she is steeped in God-love, the Nāyakī is said to be in an amorous state while, at other times, she is seized with fright, at the sight of the earthly relations around.
 </details>
 </details>

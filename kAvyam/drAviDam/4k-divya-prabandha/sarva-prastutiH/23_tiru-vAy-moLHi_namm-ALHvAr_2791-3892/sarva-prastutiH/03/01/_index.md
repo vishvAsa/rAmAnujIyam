@@ -4,6 +4,14 @@ title = "+०१ मुडिच्चोडियाय् उनदु"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+सुश्लिष्टाकल्पम् अङ्गैर् अन्-उपम-सुषमं **वक्ति** निस्सीम-दीप्तिं  
+स्वान्त-स्वादु--स्व-देहं सुख-भजन-पदं मण्डिताङ्गं महिष्या ।  
+स्तोत्रातिक्रान्त-कीर्तिं मलिनिम-रहितौज्ज्वल्यम् इष्टौपवाह्यं  
+वीताश्चर्य--त्रि-णेत्र--प्रभृति-सुर-नुतिं चित्र-सौन्दर्य-विद्धम् ॥ (3-1) 34
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 आद्ये तृतीयशतकस्य वनाद्रि-भर्तुर्  
@@ -32,7 +40,7 @@ title = "+०१ मुडिच्चोडियाय् उनदु"
 तिरुमलैयै अनुबवित्तुक्कॊण्डु वारानिऱ्कच्चॆय्दे, “वडमामलैयुच्चियै” (तिरुमॊऴि ७।१०।३) ऎऩ्ऩुमाबोले तिरुमलैयिल् एकदेशमॆऩ्ऩलाम्बडियाय्, कल्पगदरु पहुसागमागप् पणैत्तुप् पूत्ताप्पोले निऱ्किऱ अऴगरुडैय सौन्दर्यत्तै अनुबवित्तार्; वेदङ्गळोडु वैदिग पुरुषर्गळोडु प्रह्मरुत्रादिगळोडु वासियऱ स्वयत्नत्ताल् काणुमऩ्ऱु काणवॊण्णादबडि यिरुक्किऱ इरुप्पैयुम्, ताऩेगॊडुवन्दु काट्टुमऩ्ऱु जन्म त्रुत्तादिगळाल् कुऱैयनिऩ्ऱार्क्कुम् काणलायिरुक्किऱ इरुप्पैयुम् अनुसन्दित्तु विस्मिदरागिऱार्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - १</summary>
 
@@ -59,6 +67,7 @@ title = "+०१ मुडिच्चोडियाय् उनदु"
 दर्शनोद्योगे द्रष्टुम् अशक्यां स्थितिम् स्वयम् एवागत्य दर्शयति चेज्-जन्म-वृत्तादिभिर् निकृष्टैर् अपि द्रष्टुं योग्यां स्थितिम् अनुभूय विस्मितो भवति ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - १</summary>
 
@@ -66,5 +75,11 @@ title = "+०१ मुडिच्चोडियाय् उनदु"
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+In the end-stanza of the preceding decad, the Āḻvār had referred to himself as one possessed of a clear vision, absolutely free from doubt and despair, discrepancies and deviations. But in the very next song, that is, the first song of this decad, he seeks clarification of certain doubts and thus betrays his ignorance. Well, ignorance is of four different kinds, namely (1) *Non-comprehension*. (2) *comprehension, halfway beset with doubts*, (3) *miscomprehension and* (4) *lapse of memory resulting in not remembering a thing previously known*. In the present case, the Āḻvār is assailed by doubts and yet, it transcends the above types of ignorance to which those still relatively unevolved and in the grip of nescience resulting from Karma, are susceptible. Here it is the bewitching splendour of Lord Aḻakar which defies description and baffles correct and complete comprehension. Enthralled by the charming personality of the Lord, the Āḻvār enquires of the Lord, “Sire, has the effulgence of your face expanded itself upwards into the dazzling crown and Your dazzling feet likewise expanded into the lotus seat on which they are poised?” It is the exuberance of their God-love, too deep for words, that throws the Āḻvārs into an ecstatic state of mental imbalance and this only redounds to their glory.
+
+The Āḻvār who expounded the glory of Mount ‘Māliruñcōlai’ in the last decad, now proceeds to drink deep of the nectarean charm and enthralling beauty of Lord Aḻakar (The Beautiful), enshrined there.
 </details>
 </details>

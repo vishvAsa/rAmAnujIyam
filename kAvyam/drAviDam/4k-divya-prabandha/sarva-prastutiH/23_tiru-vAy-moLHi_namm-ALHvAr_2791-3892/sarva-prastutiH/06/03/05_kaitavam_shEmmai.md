@@ -28,6 +28,34 @@ title = "०५ कैतवम् शॆम्मै"
 
 वक्रतॆयू ऋजुवू आगि, कप्पू बिळुपू आगि, निजवू सुळ्ळू आगि, यौवनवू मुप्पू आगि, हॊसदू हलतू आगि, कुशलकर्मिगळिन्द दृढवागि कट्टल्पट्ट कोटॆयिन्द सुत्तुवरिदिरुव तिरुविण्णहर् क्षेत्रवन्नु सेरिरुव स्वामियु सृष्टिसिद उपवनगळन्नु कण्डिरा, ब्रह्मने मॊदलाद देवतॆगळन्नुळ्ळ मूरु लोकगळे अवु. 
 </details>
+
+<details><summary>Hart - DP_३३६९</summary>
+
+He is bad and good.  
+He is black and white.  
+He is truth and falsehood.  
+He is youth and age.  
+He is new and old.  
+Our god stays in Thiruviṇṇagar surrounded by strong walls.  
+He is the great god of the three worlds,  
+and see, he will protect all the worlds.
+</details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+कैतवम् शेम्मै—'  
+-  
+कौटिल्यं च तथाऽऽर्जवं च सकलं नीलत्वधावलयके सत्यासत्यमयं च यौवन-जरे नूलं च जीर्णे च यत् । तत्सर्वं स्वयमेव यो मम विभुरश्रीदिव्यपुर्यां हरि- स्तस्योद्यानमिदं जगत्त्रयमहो ! ब्रह्मादिदेवाश्रितम् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+The triple worlds where reside the exalted Devas (Brahmā and others)  
+Are but the orchards raised by the benevolent Lord in Tiruviṇṇakar,  
+With its ramparts, robust and lovely, who directs  
+Truth and falsehood, the sneaky and the erect,  
+The young and the old, old and new, black and white.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३३६९ - ०५</summary>
@@ -64,7 +92,7 @@ title = "०५ कैतवम् शॆम्मै"
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
 
@@ -77,6 +105,7 @@ title = "०५ कैतवम् शॆम्मै"
 कैतवार्जवे - अनार्जवार्जवे । नील-श्वेतौ - नील-श्वेत-रूपे । सत्यानृते - सत्यासत्ये । बाल्य-वार्धक्ये । नूतन-पुरातने - अद्यतन-पुरातने । निर्मितेत्यादि - काले व्यतीते ऽप्य् इदानीं निर्मितवन्-निर्माण-नव्यतोच्यते । निर्मितम् आरामं पश्यन्तु - आरोप्य वर्धितम् उद्यानं जानन्तु । [[महद्भिर्देवैयु का|महद्भिर् देवैर् युक्ता]] त्रिलोकी - [[ईश्वराभिमानिभिर्देव- र्युक्ता|ईश्वराभिमानिभिर् देवैर् युक्ता]] त्रिलोकी । अनेन किम् उक्तमिति चेत् - तद्-उद्यानं स्वस्यापेक्षितां रक्षां न ज्ञापयितुम् अलम्, स्व-स्थाने स्थित्वा म्लानेन प्रदर्शनं कुर्यात्, अनन्तरम् आरोप्य [[वर्धितवर्तवापेक्षिता|वर्धितवतो ऽपेक्षिता]] रक्षाः क्रियन्ते -- इत्य् एवम्-आदयः; [[तथेशेशितव्य|तथेशेशितव्य]]-विभागम् अन्तरा सर्वं तद्-बुद्ध्य्-अधीनम् इत्य् उच्यते ॥ ५ ॥
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
 
@@ -84,7 +113,6 @@ title = "०५ कैतवम् शॆम्मै"
 
 + कुटिलता और सरलता, नील और श्वेत, सत्य और असत्य, बाल्य और वृद्धावस्था, नया और पुराना, स्वयं बनकर, अच्छी तरह निर्मित सुदृढ प्राकारों से परिवेष्टित तिरुविष्णगर में विराज- मान महोपकारक सर्वेश्वर के द्वारा निर्मित, ईश्वराभिमानी अनेक देवों से युक्त त्रिलोकी उन का लीलोद्यान है; इसे देखो ॥ ५ ॥
 
-</details>
 </details>
 </details>
 
@@ -125,5 +153,26 @@ title = "०५ कैतवम् शॆम्मै"
   
 नाऩ्गु वगैयाऩ जीवरासिगळिल् अगप्पट्टवरे प्रह्मादि तेवर्गळुम्, अवर्गळिडमुम् कैदवम् सॆम्मै ऎल्लामुण्डु। पलवगैयाऩ मरम् सॆडि कॊडिगळ् वैत्तु, अरसऩुम् अवऩ् मऩैवियुम् तोट्टम् अमैक्किऩ्ऱ वण्णम् तिरुमाल् इम्मूवुलगैच् चॆय्दु इङ्गे उलावुगिऩ्ऱाऩ्। अवऩुक्कु ऎदु तगुमॆऩ्ऱु तोऩ्ऱुगिऱदो अदुबडि सॆडिगळैप् पऱिप्पदुम् नडुवदुम् वळर्प्पदुम् आगुमॆऩ्ऱबडि। मूवुलगु-क्रुदगम्, अक्रुदगम्, क्रुदगाक्रुदगम्। अवान्दर प्रळयत्तिऱ् सिल मीण्डुम् पडैक्कप्पडुगिऩ्ऱऩ; सिल पडैक्कप् पडामले इरुक्किऩ्ऱऩ। (५)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र। कृतवम्- कौटिल्यवू कॆम्मॆ आर्जववू, करुमै-कप्पु बण्णवू वॆळुमैयुमाय् - बिळुवू आगि, मॆय् पॊय्-सत्यवू अनृतवू, इळमै मुदुमैयवन वार्धकगळू, पुदुमै मैयु माय्-नूतनत्व पुरातनत्वगळू ताने आगि कॆय्द-चॆन्नागि रचिसल्पट्ट, तिण्मदि- सुदृढ प्राकारगळिन्द, शू-परिवृतवाद, तिरुविण्णकर्- श्रीदिव्यपुरियल्लि, शे‌न्न-सेरि नित्यवासमाडुव, पिर्रा-सर्वॆश्वरनु, पॆय्द-माडि इट्ट, कावुकण्णी-लीलोद्यानवल्लवे, पॆरुवु- महनीयराद ब्रह्मादि देवतॆगळुळ्ळ, मूवुलके-त्रैलोक्यवू, 
+32
+
+ता॥ कौटल्याजवगुणगळू, नीलत्वदवळगळू, सत्यासत्यगळू, यौवन वार्धकगळू, नूतन पुरातनत्वगळू ताने आगि, सुदृढ प्राकारपरिवृतवाद श्रीदिव्यपुरियल्लि नित्यवासमाडुव सर्वॆश्वरनु माडि इट्टिरुव लीलोद्यानवल्लवे ब्रह्मादिदेवतॆगळिगॆ वासस्थान वाद ई त्रैलोक्यवु ।
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) From Brahmā down to the smallest insect, all are His wards, without distinction of high and low. Some are forthright and straightforward while there are others who are nothing but crooked and who can never be erect in word, deed or thought. Well, all these are controlled by the Supreme Lord who also combines in Himself these contrary traits. For instance, as Kṛṣṇa, the cowherd boy. He would search for His missing calf inside the butter pots while, as Śrī Rāma, He wouldn’t mind speaking out the bare truth even to a demoness like Sūrpanakhā who met Him at Pañcavaṭi and enquired about Him.
+
+\(ii\) *Black and white*: The Lord incarnated as Balarāma, of white Complexion and as Kṛṣṇa, of black complexion. When they moved, side by side, it looked as if a black mountain followed a white mountain.
+
+\(ii\) *Truth and falsehood*: As Śrī Rāma, the Lord was the great apostle of truth while, as Śrī Kṛṣṇa, He was a bundle of apparent contradictions, truthful unto the devout and the opposite of it to the otherwise.
+
+\(iv\) *The young and the old*: The ageless Lord incarnated as a Babe, still retaining His stature as the Primate, the oldest of all (Purāṇa Puruṣa).
+
+\(v\) *Old and New*: Ageless and hence old He, no doubt, is but, all the same, He retains the youthful freshness, exhilarating beyond measure.
 </details>
 </details>

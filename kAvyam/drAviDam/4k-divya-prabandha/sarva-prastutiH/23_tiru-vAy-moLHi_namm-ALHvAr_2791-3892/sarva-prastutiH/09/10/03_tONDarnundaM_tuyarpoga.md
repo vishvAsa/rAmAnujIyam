@@ -32,6 +32,20 @@ surrounded by groves where bees sing.
 
 भक्तरुगळे\! मुक्तरू, नित्यसूरिगळू, वैकुण्ठदल्लि सामगानवन्नु माडुवन्तॆ, सन्तोष दिन्द, दुम्बिगळु, हूमगळल्लिरुव मधुवन्नु पानमाडि झेङ्करिसुत्ता, हाराडुत्तिरुव तोटग ळिन्द सुत्तुवरियल्पट्ट तिरुक्कण्णपुरदल्लि ऎल्लरू आश्रयिसुवन्तॆ नॆलॆसि दर्शनवीयुत्तिरुव सर्वेश्वर नू, नित्यसूरिगळ नायकनूआद स्वामियन्नु संसारदल्लि निमगॆ उण्टाद दुःखवन्नु नाशपडिसु मदक्कागि, आगष्टे अरळिद, बाडदे इरुवन्थ हूमगळन्नु समर्पिसि, आराधिसि. अन्दरॆ, ऎन्दू बाडदन्था निम्म हृदयवॆम्ब पुष्पवन्ने समर्पिसि. हागॆ माडुवाग, सेवॆ ऎम्बुदे भक्तराद निम्म हागू नम्मॆल्लर स्वरूप ऎम्बुदन्नु नॆनॆदु भक्तियिन्द पूजॆमाडि. नाम अवन दासभूतरु, शेषरु ऎम्बुदन्नु नॆनॆदु नाम बेरॆयाव उपायगळन्नू हुडुकदे अवनन्नु सेवॆ माडुमदे नम्म परम पुरुषार्थवॆम्बुदन्नु मनगाणिरि.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+उद्यानशोभिशुभकपुराधिनाथं वैकुण्यनाथममराधिपतिं मुरारि । भक्ता भजन्नु मिळितास्तु भवन्न एनं भक्ता 8 समर्थ्य कुसुमानि च वीतदुःखाः ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Ye, devout men, worship with devotion supreme  
+And offer flowers in fresh bloom  
+Unto the Sovereign Master of the Universe, Who dwells  
+In Tirukkaṇṇapuram amid orchards where humming bees revel  
+And thus all your ills and evils dispel.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३७७४ - ०३</summary>
@@ -57,7 +71,7 @@ surrounded by groves where bees sing.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
 
@@ -74,6 +88,7 @@ surrounded by groves where bees sing.
 [^10_3_2]: 'सर्वत्र समदर्शिनाम्' इत्युत्तरवाक्यम् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
 
@@ -81,7 +96,6 @@ surrounded by groves where bees sing.
 
 + हे भक्तो ! आप लोग अपना दुःख दूर करने के लिये सब मिलकर, भ्रमरों की गुञ्जार से युक्त उद्यानों से परिवृत श्रीकृष्णपुर में विराजमान, ब्रह्माण्ड के नायक और नित्यसूरियों के अधीश्वर (उभयविभूति - नाथ) को कान्तियुक्त अभिनव पुष्प समर्पित करके (आप लोग) उनकी आराधना करो ॥ ३ ॥
 
-</details>
 </details>
 </details>
 
@@ -119,5 +133,19 @@ surrounded by groves where bees sing.
 इऱैञ्जुमिऩ्। - वणङ्गुङ्गळ्।  
 ऒरे पॊरुळिल् नीरॆऩ्ऱ सॊल् इरण्डिरुप्पदु - उङ्गळुक्कु ताऴ्च्चियै निऩैत्तु अगलामल् नीर् नीरागवे यिरुन्दु इऱैञ्जलामॆऩ्बदऱ्काग, नीर् तॊण्डर् ऎऩ्ऱु तऩिवाक्यमुमाम्। नीर् नीरैयुम् मलरैयुमिट्टु ऎऩ्ऩलुमाम्। अल्लदु नीर् नीरागि अदावदु कर्मयोगादिगळाले जीवात्म स्वरूबत्तै उळ्ळबडि तॆळिन्दु ऎऩ्ग। मुदल् नालु पासुरङ्गळ् पक्तिये विषयमागैयाले इप् पॊरुळ् इङ्गे पॊरुन्दुम् वाडामलरिट्टु ऎऩ्ऱदु पक्तियोगत्तिऱ्कु मुऩ्ऩाऩ मत्कर्मबरमो पव ऎऩ्ऱु कीदैयिऱ् सॊऩ्ऩ निलैयाम्। अण्डवाणऩ्। परमबदत्तिले वाऴ्गिऩ्ऱवऩ्। अमरर्बॆरुमाऩ् - नित्यसूरिगळिऩ् स्वामि। अल्लदु अगण्डम् प्रह्माण्डम् अल्लदु प्राक्रुद वुलगुगळ् अङ्गॆल्लाम् वाऴ्गिऩ्ऱवऩ् निर्वाहऩ् सर्वलोगेच्वरऩॆऩ्ऱबडि। नीङ्गळ् आरादिप्पदऱ्कागवे उबयविबूदिनादऩ् तिरुक्कण्णबुरत्तिलॆऴुन्दरुळि यिरुक्किऱाऩॆऩ्ऱदाम् । तॊण्डर् ऎऩ्बदु विळिच् चॊल्लुमाम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+ता॥ भ्रमरगळु हाडुत्तिरुव उद्यानगळिन्द परिवृतवाद श्री कण्ण पुरदल्लि परमपदवासियाद दिव्य सूरीश्वरन विषयदल्लि कैङ्कय्य रुचियुळ्ळ भक्तरे! निम्म केशवु तीरुवन्तॆ नीवु एकाग्रचित्तरागि नूतन दिव्य कुसुमगळन्नु समर्पिसि आराधिसिरि,
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The highest love to God is love rendered with no personal end in view but culminating in benediction or glorification of God. Love, so disinterestedly rendered, is love of purity and virginity, which carries with it the highest reward, namely, possession of God Himself. It is this kind of loving worship that the Āḻvār is preaching to the world around, now addressed by him with his characteristic solicitude and tenderness of heart.
+
+\(ii\) The bees allude to the knowledgeable savants, with a keen sense of discrimination, capable of picking up the essentials (honey) and discarding the otherwise.
+
+\(iii\) The Sovereign Master of the Universe, the overlord of the Celestials has condescended to come down to our midst, taking up abode in Tirukkaṇṇapuram where His dispensation operates both ways. The Lord not only dispels our age-long sins but also confers on us heavenly bliss, right here, in His immediate presence. Unlike the infirmary for the blind, where the sighted do not have to go for treatment, even the Celestials, well beyond the mischief of dark necescience, have to come to this dark land, to taste the Lord’s amazing simplicity (Saulabhya) which is far more pronounced here than in heaven.
 </details>
 </details>

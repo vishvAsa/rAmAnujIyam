@@ -38,6 +38,23 @@ the feelings of their senses and mind will be removed.
 
 य बग्गॆयेहाडल्पट्टम.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+वन्दवरेदिककल  
+सर्वेश्वरेऽप्यभिमुख स्वयमागते ऽस्मिन् दिव्ये च भक्तनिवहैर्मणिमण्टपे तैः । आनन्दसिद्धिमवदत्परमां शठारि- स्साहस्रके sx दशकान्मुनयो दिवि स्युः ॥  
+२५९  
+अथ दशमशतके
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+These songs ten, out of the thousand composed by Caṭakōpaṉ  
+Of Kurukūr, abounding in orchards lovely, which mention  
+How the Lord did his body and soul lovingly enter,  
+Become one with him and did his material contacts sever,  
+Do unto Mount Tirumāliruñcōlai pertain.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८५९ - ११</summary>
@@ -77,7 +94,7 @@ the feelings of their senses and mind will be removed.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
 
@@ -98,14 +115,6 @@ the feelings of their senses and mind will be removed.
 
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
-
-भावार्थ — उपसंहार में यह बता रहे हैं कि - महत्, अहङ्कारादि तत्त्वोंके दोष का प्रतिपादक यह दशक, श्रीवनाद्रि के विषय में कहा गया है ।
-
-+ (प्रकृति) महान्, अहङ्कार और मन की निवृत्ति के लिये तथा प्रबल श्रोत्रादि पांच ज्ञाने- न्द्रियों को क्षीण करने के निमित्त स्वयं मेरे अभिमानी बनकर ( मेरे शरीर के भीतर ) प्रवेश करके मेरी आत्मा और आत्मीय वस्तु स्वयं बनकर (मेरे अभिमान को मिटाकर ) विद्यमान भगवान् को लक्ष्य करके भ्रमरों की गुञ्जार से युक्त उद्यानों से परिवेष्टित श्रीकुरुकापुरी के श्रीशठकोपमुनि के द्वारा प्रसादित सहस्रगीति के अन्तर्गत, महान् एवं अहङ्कार के विषय में वर्णित यह दशक, तिरुमालिशोलै पर्वत के विषय में उक्त है ॥ ११ ॥
-
-</details>
-
 <details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
 
 द्रविडोपनिषत्सङ्गतिः
@@ -119,6 +128,14 @@ the feelings of their senses and mind will be removed.
 सञ्जगाद ॥ ११०॥
 
 </details>
+</details>
+
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+
+भावार्थ — उपसंहार में यह बता रहे हैं कि - महत्, अहङ्कारादि तत्त्वोंके दोष का प्रतिपादक यह दशक, श्रीवनाद्रि के विषय में कहा गया है ।
+
++ (प्रकृति) महान्, अहङ्कार और मन की निवृत्ति के लिये तथा प्रबल श्रोत्रादि पांच ज्ञाने- न्द्रियों को क्षीण करने के निमित्त स्वयं मेरे अभिमानी बनकर ( मेरे शरीर के भीतर ) प्रवेश करके मेरी आत्मा और आत्मीय वस्तु स्वयं बनकर (मेरे अभिमान को मिटाकर ) विद्यमान भगवान् को लक्ष्य करके भ्रमरों की गुञ्जार से युक्त उद्यानों से परिवेष्टित श्रीकुरुकापुरी के श्रीशठकोपमुनि के द्वारा प्रसादित सहस्रगीति के अन्तर्गत, महान् एवं अहङ्कार के विषय में वर्णित यह दशक, तिरुमालिशोलै पर्वत के विषय में उक्त है ॥ ११ ॥
+
 </details>
 </details>
 
@@ -166,5 +183,31 @@ the feelings of their senses and mind will be removed.
 पिरबन्दरक्षैयिल् १० - ७ सॆञ्जॊल् उरै मुऱ्ऱिऱ्ऱु।  
 आऴ्वार् तिरुवडिगळे सरणम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+ता॥ महदहब्बारचित्रगळु नशिसुवन्तॆ, प्रबलवाद पस्ट्य गळु नशिसुवन्तॆ ताने अभिमानियागि प्रवेशिसि, आत्मात्मीयवन्नु गळॆल्ला ताने आद स्वामियन्नु मधुकररु ख्यारभरितोद्यान परिवृत वाद कुरुकापुरिय शठारिमुनियु स्तुतिसलु रचिसिद सहस्रपद्यावळि यल्लि महदहब्बारनिवृत्ति परवाद ई दशकवु श्री वनगिरिय वैभव 
+एषयकवादुदु, 
+(3-en-to 11)- 
+अस्मिन्नु पैन्यमुमिति स्वशरीरलोल- तदोषमुग्ध मसि तत्त्व जने स्वयाज्ञान । सार्था० चिकीर्षन्धिगम्य हरिं तदीये शीले मुनिस्स खलु समतो 
+( द्र- उ-ता- र !! )- 
+ममज्ज ॥ 
+अत्याश्चरस्वभावादयगततया स्वस्तुत प्रेरकत्वात् स्वामित्वात् सर्वभूतान्तरनुगततया स्वस्तुत् कर्तृभावात् । आपद्धन्नुत्तयोगाद हुविध सविधस्थानवन देव श्रीमानत्यादरस्यात्‌ स्वजनपरि करेष्टित्यथ्! सञ्जगाद । 
+(ई सप्तमदशकद सारांश) 
+ई एळनॆय दशकदल्लि-श्री शठारिमुनिवररु भगवन्ननिगॆ आश्रित विषयदल्लिरुव प्रेमातिशयवन्नु वर्णिसलु आरम्भिसि, श्रीवनगिरिय वैभववन्नु स्तुतिसि अल्लि नित्यवासमाडुव स्वामियन्नु सेविसुवन्तॆ तम्म मनस्सिगॆ प्रेरिसि, अवनु माडिद महोपकारगळन्नॆल्ला विवरिसि, अवने तम्म दिव्य कवितॆयन्नू माडि गीतॆगळन्नू हाडि तम्मल्लि अत्यन्त व्यामोहवुळ्ळवनागिद्दानॆन्दु विशदीकरिसि, अवन माय चेष्टितगळन्नॆल्ला प्रतिपादिसि, आज्जिवनक्कागि अवनन्ने प्रार्थिसि आश्रयसि इरुत्तारॆ. 
+-::- 
+अष्टम दशक.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+That this decad pertains to the holy centre of Tirumāliruñcōlai is evident from every song in this decad. The special significance of this fact being mentioned in this end-song can, however, be appreciated in two ways, as indicated below:
+
+\(i\) In 11-10, the Āḻvār had referred to this holy centre, abounding in orchards, young and gay, as one of bewildering charm. The nature of the soil is such that even Nammāḻvār, endowed with knowledge, clear and perfect, by no less than the Omniscient Lord Himself, was thrown off his feet by the exquisite charm of Lord Aḻakar, enshrined in this centre and he entertained doubts whether the Lord’s glowing crown was but the upward expansion of His facial glow and the lotus seat on which He appeared to be standing was but the reflection of His dazzling feet and so on. And now, it is but the corrupting influence of that very soil that made the Lord hanker after the physical body of the Āḻvār with fantastic fascination.
+
+\(ii\) Again, it Was due to the Lord's contact with this particular soil, that He could overcome His fascination for the Āḻvār’s material frame. The object underlying the Lord’s manifestation on this soil, in His worshippable Form as Aḻakar, is to highlight His creed of subserving His devotees. It was in pursuance of this creed that He yielded to the Āḻvār’s advice, not to caress his body any longer.
+
+The benefit, accrued to the chanters of this decad, could be taken as the severance of the material contact with their bodies, comprising the twenty-four principles, enumerated in the tenth song, as the Āḻvār prays unto the Lord, in this decad, for such severance.
 </details>
 </details>

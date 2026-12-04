@@ -39,6 +39,25 @@ and reach and abide in moksha in the wide sky:
 
 भक्तरे, तिरुवडिगळ बळियल्लि सेरि, शरणुहॊक्कु, उज्जीवनगॊळ्ळिरि ऎन्दु हेळि कृपॆमाडुव, होलिकॆये इल्लद हिरिमॆय परमपुरुषनन्नु नीर्नॆलॆगळ तिरुक्कूरुहूरिन शठगोपनु \(नम्माळ्वाररु\) इहजीवनवन्नु मुगिसुवुदक्कागि हेळिद ऒन्दु साविरदल्लि तिरुवॆङ्कटगिरियन्नु कुरित ई हत्तन्नु दृढवागि हिडिदवरु, शरणुहॊक्कवरागि, पराकाशदल्लि \(परमपददल्लि\) स्थिरवागि नॆलसिरुववरे आगुत्तारॆ.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+लोका उज्जीवितास्स्त स्वयमिह मम पादाब्जयुग्मे श्रितास्स्ते- त्युक्त्वा नित्यं प्रसन्नं प्रभुमिह कुरुकापत्तनेशश्शठारिः । स्तोतुं श्रीवेङ्कटेशं दशकमिदमपि प्राह मुक्त्यै सहसे ज्ञातॄणामस्य भक्ता अपि परमपदे नित्यवासं भजन्ते ॥  
+इति श्रीकल्किसिंह भगवद्विरचितायां सहस्रगाथा रचावल्यां  
+षष्ठशतकं सम्पूर्णम् ॥  
+अथ सप्तमशतके
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Those that recite or listen to these songs ten,  
+Which unto holy Tiruvēṅkaṭam pertain,  
+Out of the thousand sung by Kurukūr Caṭakōpaṉ,  
+To cut out worldly ties, in sweet adoration  
+Of the peerless Lord, Who His feet exhibits for ever,  
+Exhorting the devotees to take refuge therein,  
+Will in High Heaven for ever remain.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३४५२ - ११</summary>
@@ -104,7 +123,7 @@ and reach and abide in moksha in the wide sky:
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
 
@@ -117,18 +136,6 @@ and reach and abide in moksha in the wide sky:
 चरणयोर् [[अध|अधः]] इत्यादि — युष्माकम् उद्देश्यम् अपश्यत किल, एताव् आश्रित्य [[वृद्धि|वृद्धिं]] प्राप्य कृत-कृत्या गच्छतेति । दयां ददतं प्रकारेण सदृश-रहितं स्वामिनम् — आश्रित-विषये कृपा-[[प्रेदत्व|प्रदत्व]]-स्वभावेन सदृश-शून्यं सर्वेश्वरम् । "मा शुचः" इत्य् उक्तवान् कृष्णो ऽपि सदृशो न भवेद् अस्य प्रकारस्य । केदारवत्-कुरुकापुरी-शठकोपेन — समीचीन-जलद-प्रदेशवत्या कुरुकापुर्या निर्वाहकेण शठकोपेन । निनाशयिषुणा प्रणीते — "बहु त्वं [[प्रदश्यं|प्रदर्श्य]] नाशयसि किम्" (स॰ ६.६.६) इत्य् उक्त-संसार-विरोधस्य नाशने ऽभिप्रायेणोत्साहपूर्वकम् अभिहिते [[सहस्र|सहस्रे]] एतद्-दशकं श्री-पर्वतम् उद्दिश्योक्तम् । "रत्नहारी च पार्थिवः" (रा॰ बा॰ ५३.६) इत्य् उक्त-प्रकारेण ।
 
 आश्रितानाश्रिताः — एतद्-दशकं य आश्रिताः तान् आश्रिताः । वैलक्षण्यं प्राप्य स्थित्वा — "स स्वराड् भवति" (छां॰ ७.२५) इत्य् उक्त-प्रकारेणोभयोर् अपि समाना किल वैलक्षण्येन स्थितिः । स्व-व्यतिरिक्त-समस्त-शेषकत्व-प्रयुक्तानन्दवत्तया स्थिते तस्मिन्, "एष ह्य् एवानन्दयाति" (तै॰ आ॰ ७) इत्य् उक्त-प्रकारेणानन्दयत्य् आनन्दी भवेद् अयम् । महत्य् आकाशे तिष्ठेयुः — "महारवम्" इति, "परमाकाशः" इत्य् उच्यमाने परम-पदे वर्तेरन् । इन्द्रादयो यत्र तिष्ठन्ति तत्रैतत्-प्रदेशे न । उत्तरोत्तरानुभवं विना प्राप्तेः प्रपत्तिर् यत्र न कर्तव्या तत्र देशे गत्वा प्रवेशं प्राप्नुयुः । अनेन कृता प्रपत्तिर् एवास्माकम् सर्वेषाम्, प्रत्य् एकं नापेक्षिता, अमू गाथाम् उक्त्वा फले ऽन्वयं प्राप्नुयुः । सत्यवत्से कृपां कुर्वाणा चर्मवत्से कृपां कुर्याद् इव, इमं स्मृत्वैतद्-दशकाभ्यास-वत्स्व् अपीश्वरः प्रसन्नो भवेत् । श्री-विभीषण-सूरिणा सहागतानां चतुर्णाम् अपि तत्-कृता प्रपत्तिर् एव पर्याप्ता जाता । "अस्यायम्" इति प्रतिकोटेर् भानम् एवापेक्षितम् ॥ ११ ॥
-
-</details>
-
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
-
-भावार्थ — उपसंहार में, इस दशक के अभ्यास करने वाले महानुभाव, परमपद में प्रवेश कर, दास्यभाव में अभिषिक्त होकर नित्यकैंकर्य करेंगे; यह विषय, प्रतिपादित किया जा रहा है ।
-
-+ 'हे भक्तों ! आप लोग, अपने उद्देश्य स्वरूप इन चरणों का आश्रय लेकर उज्जीवन को प्राप्त करो' इस प्रकार उपदेश देकर कृपा करने वाले, उपकार में सदृश रहित सर्वेश्वर को लक्ष्य कर, जलपूर्ण केदारों से परिवृत श्रीकुरुकापुरी के श्रीशठकोपमुनि द्वारा संसारबन्धन छुड़ाने के उद्देश्य से विरचित सहस्रगीति के अन्तर्गत, श्री वेंकटाद्रिविषयक इस दशक का अवलम्बन लेने वाले महानुभावों का आश्रयण करने वाले जन, विलक्षण महिमा को प्राप्त कर, श्रीवैकुण्ठ में नित्य निवास करेंगे ॥११॥
-
----
-
-इस प्रकार श्रीशठकोपसूरि की कृति सहस्रगीति के छठे शतक पर्यन्त का, मधुसूदनाचार्य वेदान्ती द्वारा लिखित हिन्दी भावार्थ पूर्ण हुआ ।
 
 </details>
 
@@ -743,6 +750,18 @@ and reach and abide in moksha in the wide sky:
 
 </details>
 </details>
+
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+
+भावार्थ — उपसंहार में, इस दशक के अभ्यास करने वाले महानुभाव, परमपद में प्रवेश कर, दास्यभाव में अभिषिक्त होकर नित्यकैंकर्य करेंगे; यह विषय, प्रतिपादित किया जा रहा है ।
+
++ 'हे भक्तों ! आप लोग, अपने उद्देश्य स्वरूप इन चरणों का आश्रय लेकर उज्जीवन को प्राप्त करो' इस प्रकार उपदेश देकर कृपा करने वाले, उपकार में सदृश रहित सर्वेश्वर को लक्ष्य कर, जलपूर्ण केदारों से परिवृत श्रीकुरुकापुरी के श्रीशठकोपमुनि द्वारा संसारबन्धन छुड़ाने के उद्देश्य से विरचित सहस्रगीति के अन्तर्गत, श्री वेंकटाद्रिविषयक इस दशक का अवलम्बन लेने वाले महानुभावों का आश्रयण करने वाले जन, विलक्षण महिमा को प्राप्त कर, श्रीवैकुण्ठ में नित्य निवास करेंगे ॥११॥
+
+---
+
+इस प्रकार श्रीशठकोपसूरि की कृति सहस्रगीति के छठे शतक पर्यन्त का, मधुसूदनाचार्य वेदान्ती द्वारा लिखित हिन्दी भावार्थ पूर्ण हुआ ।
+
+</details>
 </details>
 
 <details><summary>कुम्भकोणाण्डवऩ्</summary>
@@ -805,5 +824,69 @@ and reach and abide in moksha in the wide sky:
 विश्लेषानर्हमात्म प्रबदऩ विषयम् प्राह षष्टे शरण्यम्।  
 श्री उत्तमूर् तिरुमलै नल्लाऩ् सक्रवर्त्ति वीररागवासार्यऩ् इयऱ्ऱिय पिरबन्दरक्षैयिल् तिरुवाय्मॊऴि आऱाम्बत्तु।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र अडियार्- दासभूतरादवरे !, अडिक्कि-नम्म पादगळ कॆळगॆ, अम‌न्नु - सेरिकॊण्डु, पुकुन्नु - (निर्भयवागि प्रवेशिसि वालि- बाळिरि, ऎनु ऎनु ऎन्दु हेळि हेळि, अरुळ् कॊडुक्कु- तन्न अनुग्रहवन्नु कॊडुव, पडि-रीतिगॆ, केल्ला समानविल्लद पॆरुमान्य - सर्वॆश्वरनन्नु स्तुतिसलु, प्रन - सस्यक्षेत्रभरितवाद कुरुकूर्-कुरुकापुरिय, शडकोर्प-श्री शठारिमुनियु, मुडिस्टा- पूर्तिमाडबेकॆन्दु, शून्न-रचिसिद, आयिरत्तु - सहस्र पद्यमालॆ यॊळु, तिरुवे डुक्कु- श्रीवेङ्कटाद्रिगॆ सेरिद, इवॆ पत्तुम् ई हत्तु पद्यगळन्नु, सिडित्ता‌-आश्रयिसि पठिसुववरन्नु, पिडित्तारॆ- आश्रयिसुववरू कूड, पॆरियनानु - परमपददल्लि, नीरुन्नु- नित्यवासमाडि, निलावुवरे शाश्वतवागि अनुभविसुत्तिरुवरु.
+
+ता॥ “दासभूतरादवरे! नम्म पादगळ कॆळगॆ सेरिकॊण्डु निर्भयवागि बाळिरि'' ऎन्दु हेळि हेळि तन्न अनुग्रहवन्नु कॊडु 
+16 
+122 
+षष्ठ शतक 
+असदृशनाद सर्वॆश्वरनन्नु स्तुतिसलु, सस्यक्षेत्रभरितवाद श्री कुरु का पुरिय शठारिमुनियु उद्देशपूर्वकवागि रचिसि इरुव सहस्र पद्या वळियल्लि श्रीवेङ्कटाद्रिगॆ सेरिद ई.दशकवन्नु पठिसुववर भक्तरु परम कदरल्लि नित्यवासव माडि शाश्वतवाद अनस्थानुभववं पडॆयुवरु. 
+(-ev-2011)- 
+आर्तस्तथागततया मनिरब्बवासा- मात्य सज्जटनकरणि जागरूकाम । आवेद्य चाधिदशमं स्वमकि नं श्रीवेण्य बेशचरण् शरणं प्रपेदे ॥ 
+(द्र-उ-ता- र ॥ - 
+अपत्यं रक्षणा पपकरण तया मेघसाम्यादि भूम्या स्वानं विश्वासदानात् सुरगण भजनाद्दिव्यदेशपसत्ता । प्राप्राप्रास्यत्व योगात् स्वजनविजनयोसृत पत्रव्यभावा- चे नाथं शरण्यं श्रुतिशतविदितं वेटेशं शठारिः ॥ इत्थं सारगम्यं स्वयमितन सहायिनां योजनार्ह कर्षं सैरिर्विघटितविजनं स्वाद्वितस्थॆयदीक्षम् । धृत्यादीनां निधनं घटकवशमहाभूतियुं कठारि- र्वैसट्यस्थानर्क० प्रसदनसुलभं प्राह षष्टे शरण्यम् ॥ 
+दशमदशकद सारांश)- 
+ई मनॆय दशकदल्लि - श्री शठारिमुनिवररु - श्रीभगवन् नल्लि तम्म प्रार्थनॆयु सफलवागलिल्लवॆन्दु खिन्नरागि, तन्न आकिन्यवन्नु पुरुषकारभूतॆयाद लक्ष्मीदेविय मूलक तिळियपडिसि अवन कृपॆगॆ पात्ररागबेकॆ०दु निर्णयिसि, श्री वेटाद्रीश्वरनल्लि शरणागतियन्नु माडि आ नन्निसिरुत्तारॆ, 
+दशम दशक 
+(ई षतृशतकद सारांश) 
+123 
+ई षष्टशतकदल्लि - (१) सर्वॆश्वरन अखिल जगद्रक्षकत्ववू (२) अत्युच्चल दिव्यायुधत्ववू (३) अनुभाव्यतातिशयवू (४) विरोधि निवर्तकश्रीमत्तवू (५) अनायास व्यापारवू (६) सर्वाराध्यत्ववू (अ) सरस्यातिशयवू (८) सर्वदेवाधिदेवत्ववू (f) अवयप कस्तियू (१०) सर्वाश्रयणीयत्ववू क्रमेण १० दशकगळल्लियू श्री शठारिमुनिवरिन्द नडॆसल्पट्टिवॆ. 
+INING 
+ई प्रकार ई आरनॆय शतकदल्लि सिहिय स्वीकार क्रमवु प्रतिपादितवागिदॆ. 
+श्रीमदादनशैलकृज्ञरणा श्रीकल्लि सिंहात्मनु श्रीमल्लेश्वर कृष्ण सन्नि धिटुषा कल्याणपुामिह । सर्वेषां जगतां तमम ऋता कर्णाट वाण्याधुन व्याख्यातं शतकं च षष्ठमतुलं गाधार मुने ॥ 
+ललितसरणिनाम्या कोमला दिव्यभावा 
+जयतु जगति टीका मे७त्र कर्णाटनाण्या । 
+शठरिपुमुनिगाधादिव्य साहसमाला 
+विवृतिरमृतपूर्णा लोकसवियुवु
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The thousand songs were sung by Saint Nammāḻvār, stung by the severe fright of the worldly distractions and the mischief of the unruly senses, in order to cut out the worldly ties, vide also VI-9-9.
+
+\(ii\) These ten songs are made over to Tiruvēṅkaṭam, out of the thousand, meant, as a whole, to adore Lord Raṅganātha, enshrined in the walled city of Śrīraṅgam.
+
+\(iii\) The Lord at Tiruvēṅkaṭam stands in a unique pose, His right hand pointing to the dazzling feet below, to show that there and there alone lies our salvation. It is worth recalling, in this context, sloka 110 of the first centum, in Śrī Parāśara Bhaṭṭar’s Śrī Raṅgarāja Stavam, “Kirīṭaṃ Śrī Raṅge śayithuḥ........................”.
+
+It is said that, in His reclining posture, Lord Raṅganātha is touching the crown on His head with one hand, while the other hand, stretching down to His knee, points to His lotus feet; the former proclaims His overlordship, the supreme sovereignty over Brahmā, Śiva and all else, while the latter reveals His easy accessibility, offering His lotus feet, as the sole Refuge of His devotees.
+
+## Retrospective Summary
+(6-1): *In the opening decad of this centum*, the Lord seeks out the Lord, in His worshippable Form at Tiruvaṇvaṇṭūr (in Kerala State). Being too feeble to reach that place, the Āḻvār, once again transformed as the Nāyakī, in a forlorn state, sends some birds and bees to convey her message to the Lord, in His Incarnate Form (a gathered from the tenth song of this decad), invoking His pledge to extend protection to His devotees;
+
+(This is the second of the four decads in the whole work, where the Āḻvār (*transformed as Nāyakī*) sends emissaries to the Lord at various destinations, to convey her message to Him; the earlier one is I-4 and the later ones are VI-8 and IX-7).
+
+(6-2): In response to the message sent, as in the opening decad, the Lord eventually presents Himself before the Nāyakī who is, however, seen, *in the second decad*, resenting His delayed appearance. With the characteristic feminine jealousy and rancour, the Nāyakī arraigns the Lord for having apparently strayed elsewhere, making love to the damsels of His special preference, and asks Him to go back to them. This is virtually a re-enactment of Kṛṣṇa-Gopīs episode of Śrīmad Bhāgavatam; the rancour of the overzealous Gopīs would obviously not last long, being but an interim facet of connubial relationship, culminating in the reunion of the all-conquering Lover and His beloveds;
+
+(6-3): The Saint keeps musing over the superior might of the Lord, in having got him round, despite his stout resolve not to have anything to do with that malingering defaulter, any more. The Lord reveals to the Āḻvār His extraordinary capacity for achieving the impossible and reconciling the incompatibles besides the glorious Iconic Form in which He stays in Tiruviṇṇakar (in Tamil Nadu, near Tirukkuṭantai, already covered in V-8). The Āḻvār recounts his current experience, *in the third decad*;
+
+(6-4): His erstwhile emotional break-down and exhaustion having yielded place to exhilaration, we see the Āḻvār recounting, *in the fourth decad*, the Lord’s glorious deeds and activities besides giving vent to his extraordinary joy, resulting from such recital *cum* contemplation. The Āḻvār concludes each song, in this decad, by showering on himself praises like “There is none equal to me in all the land”, “There is none above me” etc., expressions of an ecstatic mind, dissolved in God-love;
+
+(6-5): *In the fifth decad*, the Nāyakī’s (Āḻvār’s) mates tell the elderly women around about the profusion of the Nāyakī’s love unto the Lord, enshrined in Tolaivillimaṅkalam (deep south in Tamil Nadu). The mates keep guessing whether the Nāyakī could be but Nappiṇṇai (Lord Kṛṣṇa’s favourite Consort) reborn or an Incarnation of Mother Earth, full of grace or Mahālakṣmī Herself;
+
+(6-6): The gnostic mother speaks out, *in the sixth decad*, the desperate condition of her love-lorn daughter (Āḻvār); the manner in which the latter is dwindling down, losing, one by one, her feminine charms and embellishments. As the Nāyakī meditates on the wondrous deeds performed by the Lord in each of His various incarnations and the special traits, then exhibited by Him, she goes into raptures and her body thaws down and dwindles;
+
+(6-7); The mother continues her narration—*in the seventh decad* also, voicing forth the Nāyakī’s extraordinary devotion to the Lord at Tirukkōḷūr (a pilgrim centre, also deep south, in Tamil Nadu), her inordinate longing for incessant communion with Him;
+
+(6-8): The Nāyakī, who set out for the coveted Tirukkōḷūr, could not reach the place, bogged down, *en route*, due to her intense God-love; stranded half-way through, she sends messages through birds etc., *as in the eighth decad*, to the Lord in His ‘Para’ (transcendent) and ‘Antaryāmi’ (hidden form as Internal Controller of all beings), invoking His trait of ‘aikarasya’ (feeling of oneness with His devotees);
+
+(This is the third decad of this pattern, the earlier ones being I-4 and VI-1; one more, namely, IX-7 will follow).
+
+(6-9): His errands, as in the eighth decad, not having evoked the desired response, the Āḻvār raises, *in the ninth decad*, his own clarion call of deep yearning, reaching the very heaven, with robust faith in the fruition of his full-throated call for deliverance;
+
+(6-10): In the ninth decad, the Āḻvār voiced forth, in deep anguish, his inordinate longing for communion with the Lord, so as to be audible to Him, right in the high Heaven. And yet, there has been no response from the Lord, reducing the Āḻvār to a state of extreme mental distress and physical debility. Heis, however, quick to realise that the Lord stays, in His worshippable Form, in holy Tiruvēṅkaṭam (Andhra Pradesh), the common meeting ground of ‘Nitya Sūrīs’ (ever-free angels in Heaven), the ‘Samsārīs’ (worldlings) on Earth, birds and beasts. *In the first nine songs of the concluding centum of this decad*, the Āḻvār dwells upon the glory and grandeur of the Lord, the great Saviour and, *in the tenth*, he seeks refuge at the feet of the Lord, through the good offices of Lakṣmī, the Divine Mother, inseparably poised on His winsome chest, voicing forth his sole dependence on Him.
 </details>
 </details>

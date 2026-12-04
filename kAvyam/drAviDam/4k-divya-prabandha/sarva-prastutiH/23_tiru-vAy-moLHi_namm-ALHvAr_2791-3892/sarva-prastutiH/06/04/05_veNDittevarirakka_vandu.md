@@ -42,6 +42,29 @@ How could there be any enemy for me?
 
 \(तम्म कष्टक्कॆ\) ऒदगि बरलेबेकॆन्दु, देवतॆगळु प्रार्थिसलु, भूलोकक्कॆ बन्दु अवतरिसिद्दन्नू, प्रबलवाद कत्तलल्लि, अन्दु, तायियु \(यशोदॆयु\) गोळाडलु, होगि अल्लि प्रसिद्धवाद गोवळर कुलवन्नु सेरिद्दन्नू, काणान्तॆबॆळॆदु, कंसनन्नु संहरिसलु कपटवन्नु माडिद्दन्नू, नानु इल्लिये हलुबि, पडॆदुकॊण्डिद्देनॆ. ननगॆ एनु कॊरतॆ इदॆ? 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+देवैरर्थित एव जन्मभूदिह श्रीरार्णवादर्शितो मात्रा यस्तमसि स्वयं यदविशोषणं श्रीहरिः पुष्टस्तत्र हि गुप्त एव तु रिपुं कसं यथा चावधीत सर्वं कृत्रिमचेष्टितं तु तदिदं वच्मीहू! किं मे भ्रयम् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Full-throated do I recount, right here, the deeds golden,  
+Of my Lord Who incarnated (as Kṛṣṇa) at Devas’ request,  
+And to set at naught the mother’s fears did retreat.  
+Under cover of night, into the shepherd clan and hidden  
+From enemies grew, outwitted Kañcaṉ and him did slay;  
+Is there for me any want that needs to be allayed?
+
+### Notes
+
+\(i\) The Lord's incarnation is ostensibly at the request of the Devas but intrinsically to fulfil His own urge to mingle freely with the devout, over here, and feed them with His exquisite charm and exhilarating traits—the ‘Sādhu paritrāṇāṃ’ (Sustenance of the devout), in its true sense.
+
+\(ii\) King Kaṃsa, simulating affection for Balarāma and Kṛṣṇa, his nephews, invited them to attend the festival of archery so that they could be vanquished by the one or the other agency, set up by him for the purpose and then openly bemoan their loss, to avoid public suspicion. But, alas! he was outwitted by the Omniscient Kṛṣṇa, who was well aware of Kaṃsa’s nefarious designs on Him, and put an end to him and his evil intentions.
+
+\(iii\) Having lost all the earlier babes, right at emergence from her womb, Devaki caught hold of the Divine Babe’s feet and begged of Him, both, out of maternal love and fear of the tyrant of a brother (Kaṃsa), to retreat elsewhere and remain safe.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३३८० - ०५</summary>
@@ -84,7 +107,7 @@ How could there be any enemy for me?
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
 
@@ -103,6 +126,7 @@ How could there be any enemy for me?
 [^4_5_8]: भगवत्पादम् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
 
@@ -110,7 +134,6 @@ How could there be any enemy for me?
 
 + देवों की सविनय प्रार्थना पर आकर जन्म लेना, तथा उसी रात गाढ़ अन्धकार में रोती हुई माता देवकीको छोड़कर गोपकुल ( गोकुल ) में प्रवेश करना, कंसकी दृष्टिसे ओझल हो, बड़े होकर उसका नाश करने के लिए छल करना - इत्यादि अद्भुत चरित्र का इस समय संकीर्तन करने का, सौभाग्य मिला है; अब मुझे कौन-सा क्लेश है ? अर्थात् कोई नहीं ॥ ५ ॥
 
-</details>
 </details>
 </details>
 
@@ -157,5 +180,11 @@ How could there be any enemy for me?
   
 काण्डल् काणल्। ईण्डु इङ्गु। इव्वण्णम्। इगल् तुक्कम् अल्लदु पगै; अदावदु अलऱ्ऱलुक्कुत् तडै। तेवगिक्कु अऩुबवत्तिऱ्कुत् तडैयिरुन्ददु, ऎऩक्किल्लै यॆऩ्ऱबडि। (५)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+ता॥ देवतॆगळु प्रार्थिसलु तन्न इच्छॆयिन्द बन्दु अवतरिसि दुदू, आगले देवकियु ऎत्तिकॊण्डु मॊरॆयिडलु आ रात्रियल्ले गोकुलदॊळु प्रवेशिसिदुदू, अल्लि कंसन दृष्टियिल्लदन्तॆ बॆळॆदु, कंसनु नाशहॊन्दुवन्तॆ वञ्चनॆ माडिदुदू इवुगळन्नॆल्ला नानु 
+बायिन्द हेळुवष्टु भाग्यशालियादॆनु. ननगॆ यावुदु विरोधि यागिरुवुदु ? (यावुदू इल्लवष्टॆ !)
 </details>
 </details>

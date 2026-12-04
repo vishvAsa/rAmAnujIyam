@@ -36,6 +36,20 @@ that he wears on his chest and that touches his feet?”
 
 गोळुतगलिरुव चिन्तनॆये आगिरुव दीनवागि कूगुत्तिरुव क्रौञ्चपक्षिये, दीर्घवाद यामगळन्नु हासुगॆ सेरदॆये दुःखिसुत्तिरुवॆयाद्दरिन्द, सेवॆयल्लि तॊडगिरुव नम्म हागॆये नीनू सह शेषशायिय तिरुवडिगळ सम्बन्धवन्नु पडॆदिरुव तम्पाद तुलसिय हारवन्नु आशिसिरुवॆया? 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+हे ! सुन्दरद्विजे महार्तरवोऽसि दीनो यामेषु सन्ततमहो ! विलपन् किल त्वम् । अस्मादृशोऽस्ति विरहार्तिवशो भवान् किं श्रीशेषशायिपदसत्तुलसीस्पृहार्द्रः ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Ye Aṉṟil with beak sharp, down-hearted that you are,  
+Your voice is feeble and without sleep you suffer  
+During long spells of night; did you also covet  
+As I do, the cool tulaci garland at the feet  
+Of the Lord, reclining on His serpent couch?
+</details>
 </details>
 
 <details><summary>मूलम् - DP_२९०२ - ०२</summary>
@@ -107,7 +121,7 @@ that he wears on his chest and that touches his feet?”
 (अरवणैयाऩ् इत्यादि) “तिरुमालाल्” (१) ऎऩ्ऱदिऱे कीऴे; इरुवरुमाऩाल् इरुप्पदु पडुक्कैयिलेयायिरुक्कुमे; “अवऩुम् अवळुमाय्त् तुगैत्त तिरुत्तुऴाय्मालै पॆऱवेणुम्” ऎऩ्ऱु अत्तैयो नीयुम् आसैप्पट्टदु? (ताट्पट्ट तण्डुऴाय्त्तामम्) सुडर्मुडिमेल्(१-९-७) तुऴायॊऴिय, अवर्गळिरुवरुम्गूडत् तुगैत्त तुऴायैयो नीयुम् आसैप्पट्टदु? पुऴुगिले तोय्त्तॆडुत्ताऱ्पोले परिमळत्तिले तॆरियुमे; कलम्बगऩ् नाऱुमे। “ताळिणैमेल् अणिदण्णन्दुऴाय्” (⁴–²-५) ऎऩ्ऱिऱे ताऩ् किडप्पदु। तामम् – ऒळियुम्, मालैयुम्। (कामुऱ्ऱाये) सङ्गत्तळविले निऩ्ऱिलैयागादे? पॆऱिल् जीवित्तल्, पॆऱाविडिल् मुडिदलाऩ अवस्थैयै प्राबित्तायागादे?
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
 
@@ -132,6 +146,7 @@ that he wears on his chest and that touches his feet?”
 [[P218]]
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
 
@@ -140,7 +155,6 @@ that he wears on his chest and that touches his feet?”
 + हे चुराये गये, चित्तवाली, कठोर वचन वाली कुररी ! तुम बहुत समय से निद्रा लिये बिना शिथिल हो रही हो । दास बनने के इच्छुक हमारे समान क्या तुम भो शेषशायी भगवान् के पादार-
 । बिन्द में समर्पित शीतल सुन्दर तुलसी की अभिलाषा कर रही हो ॥ २ ॥
 
-</details>
 </details>
 </details>
 
@@ -186,5 +200,15 @@ that he wears on his chest and that touches his feet?”
 दास्यं गता वयमिवाच्युतपादजुष्टां किं वा स्रजं स्पृहयसे कबरेण वोढुम् ॥ (२)  
 ==
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+ता॥ ऎलै ! एरहसप्तवागि गदस्वरवुळ्ळ अपक्षिये अत्यन्तदीर्घवागि तोरुव यामगळल्लॆल्ला (हासिगॆयल्लि सेरदॆ) निद्रॆये इल्लदॆ प्रलाप माडुत्तिरुव निनू नम्म हागॆये (दास्य दिन्द) ई दुर्दशॆयन्नु हॊन्दि श्री शेषशायियाद भगवन्नन पाद मर्दितवाद (भोगकालदल्लि चरणमर्दितवागि भोग्यवागिरुवु तुळसीमालॆयन्नु अपेक्षिसि सन्मान पडुत्तीयो
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+Just as he was addressing the stork, the Āḻvār heard the Aṉṟil birds in the neighbouring palmyra tree, crying out their agony of separation, as and when their bills got unlocked during sleep, vide also the preamble to this decad. The Āḻvār extends his sympathy to these birds, looking upon them as comrades-in-distress.
 </details>
 </details>

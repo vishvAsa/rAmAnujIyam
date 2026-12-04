@@ -33,6 +33,22 @@ and stays with me without leaving me:
 
 कॊरतॆयिल्लदन्तिरुव बलु दॊड्ड कीर्तियुळ्लवनू, अमरर \(नित्यसूरिगळ\) मुख्य निर्वाहकनू \(ऒडॆयनू\), कप्पनॆय इन्द्रनीलमणिय श्रेष्ठवाद देहकान्तियुळ्ळवनू, कॆन्दावरॆयन्तॆ कण्णुगळुळ्ळवनू, परस्पा स्पर्धिसुव रॆक्कॆगळुळ्ळ पक्षियन्नु उत्साहदिन्देरुववनु, श्रीदेविय साटियिल्लद गण्डनू, ऒन्दु रीतियल्लि माधुर्यवन्नु तन्दुकॊट्टवनू, नाशविल्लदवनू, नन्नॊडनॆ कूडिकॊण्डिद्दानॆ. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+अरुकलिलाय पेरुम्शीर  
+p  
+नित्यानन्तसु निर्मलात्मविभवस्सूरीन्द्रनाथस्स्वयं चादिर्नीलमणिप्रभस्सुरुचिराम्भोजाक्षियुग्मो हरिः । दीव्यत्पक्ष गरुत्मदाश्रय इह श्रीदेव्युपेतस्स्वयं संश्लिष्याद्य मया सहाद्भुतरसं दत्वा न मान्तु त्यजेत् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Of auspicious qualities, undiminishing and eternal,  
+Of sapphire hue, the Primal Lord of the Celestials,  
+Of red-lotus eyes, with the bird (Garuḍa) as His vehicle, of hefty wings  
+Pūmakaḷār’s (lotus-born Lakṣmī’s peerless Consort stays)  
+Inside me, regaling me in a number of ways.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_२८८१ - ०३</summary>
@@ -101,7 +117,7 @@ and stays with me without leaving me:
 इदिल्, अव्विभूतियिलुळ्ळारोटु परिमाऱुम्बडियै ऎऩ्ऩॊरुवऩोडु परिमाऱिऩाऩ् ऎऩ्गिऱार्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
 
@@ -116,6 +132,7 @@ and stays with me without leaving me:
 [[P185]]
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
 
@@ -123,7 +140,6 @@ and stays with me without leaving me:
 
 + नित्य निर्दोष कल्याण गुणों से विभूषित, नीलमणि के समान शुभ विग्रह वाले, लाल कमल के समान नैल वाले, गरुड़ वाहन. लक्ष्मीनाथ, मेरे साथ ही विराजमान हैं ॥ ३ ॥
 
-</details>
 </details>
 
 <details><summary>Rangaswami - ईडु (en)</summary>
@@ -231,5 +247,29 @@ Nammāḻvār in this stanza declares, ‘the Lord, who engages differently with
 आय। वडमॊऴियिल् सुजाद, पूद ऎऩ्ऱ सॊऱ्कळ् पोल् नल्ल, परमार्त्तमाऩ ऎऩ्ऱ पॊरुळदु। नील ऎऩ्बदे पोदुमायिरुक्क, करुगिय ऎऩ्ऱदु मेऩ्मेल् करुमैयैक् कुऱिक्कवाम्। 'लक्ष्मीनेत्रोत्पलश्री' ऎऩ्ऱ श्रीदेसिग च्लोगम् काण्ग। पॊरु सिऱै। पॊरुदल्- पोर्सॆय्दल् अल्लदु पॊरुन्दल्। केळ्वऩ्। ऎऩ्ऩ वेण्डुमॆऩ्ऱु केट्टु नडक्किऱवऩाऩ। अल्लदु सॊऩ्ऩबडि केट्किऱवऩाऩ पदि। ऒरु कदि, ऒरु नडै, अल्लदु ऒरु प्रगारम्। पॊऴिप्पुरैयिल् इप्पॊरुळ्गळॆल्लाम् अडङ्गियुळदु। (३)  
 ==
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र॥ अरुकलिल्-न्यूनतॆयिल्लद, आय-नित्यवाद, पॆरुम-अपरि च्छिन्नवाद, शीर्-कल्याणगुणगळुळ्ळ, अमर‌क - नित्यसूरिगळिगॆ, आदि-कारणभूतनाद, मुर्द-प्रधानपुरुषनु, करुकिय-करि, नील- नीलरत्नदन्तॆ, नमॆनिर्व-रम्यवाद देहकान्तियुळ्ळवनु, श मरैक्कण्ण. कॆन्दावरॆयन्तॆ इरुव कण्णुगळुळ्ळवनु, पॊरु-सेरिकॊण्डि रुव, शिष्य-रॆक्कॆगळुळ्ळ, पुर-गुद पत्नियन्नु, उवनु-प्रीतियॊडनॆ, एम्-हत्तुववनाद, मकळा‌-पद्रोद्यवॆयाद लक्ष्मी देविगॆ, तर्नि- अन्यादृशनाद नायकनादवनु, ऎन्नॊडु उडने-नन्नॊ डनॆ सेरि संश्लेषिसि, ऒरुकविर्य - ऒन्दु मार्गदल्लिरुव, शुवैरस वन्नु (भोग्यतॆयन्नु), तन्दिट्टु उण्टुमाडि, ऒवु इर्ल बिट्टु होगदॆ इरुत्तानॆ.
+
+ता (नन्न पार्श्वदल्लि निन्तु इरुवुदु मात्रवल्लदॆ नन्नॊडनॆ सर्व प्रकारगळल्लियू संश्लेषिसि रसानुभववन्नु इटुमाडुत्तिबानॆन्दु हेळु तारॆ.) निर्दोषवाद समस्यॆ कल्याणगुणगळिगू आश्रयनागि, नित्य सरीश्वरनागि, नीलमणिवर्णनागि, रक्तास्फोजनेत्रनागि, गरुडा रूढनागिरुव श्रीवल्लभनॆ, ईग नन्नॊडनॆ सर्व प्रकारगळल्लू बिडदॆ संश्लेषिसुत्त नन्नन्नु आनन्न पडिसुत्तिदानॆ, 
+नवम दशक.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+It is a rich and varied fare that the Lord serves to the Āḻvār, having taken possession of him and shifted unto his body which now constitutes the seat of His entire cosmic activities.
+
+The Lord exhibits:
+
+\(a\) His auspicious qualities, eternal and unlimited;  
+(b) His Overlordship of the Celestials in Heaven;  
+(c) His exquisite form of sapphire hue;  
+(d) His bewitching looks emanating from the red-lotus eyes, full of grace;  
+(e) Garuḍā, His mighty vehicle, with tough plumes;  
+(f) His Lordship of ‘Śrī’, the Divine Mother, the Goddess of affluence.
+
+These correspond to the six rasas (appetisers) which enter our dishes, forming a well-integrated meal.
 </details>
 </details>

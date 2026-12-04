@@ -34,6 +34,22 @@ and though you stay in Vaikuṇṭam, you are with me:
 
 वैकुण्ठपतिये, इन्द्रनीलमणियन्तॆ प्रकाशिसुववने, नन्न \(नानुअनुभविसतक्क\) परिशुद्धनाद श्रीवामनने, नन्न अन्तरङ्गदल्लि नॆलसिरुववने. ऎल्ला कालदल्लू अमृतस्वरूपनागिरुववने नित्यसूरिगळ ऒडॆयने, निन्न भ्कतर भरिसलागद महापापगळन्नु तॊलगिसुववने, आसुरी प्रकृतियुळ्ळवरिगॆ कॆडकुगळन्नु माडुववने, पवित्रने, निन्नन्नु नानु दृढवागिये हिडिदिद्देनॆ, स्वीकरिसु. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+वैकुण्ठयसि मणिप्रभः किल मम श्रीवामन ! त्वं प्रिय- स्संश्लेषं मयि सन्दधासि सततं दिव्यामृतात्मा महान् । सम्पूर्णोऽसि फलप्रदश्च नमतां घोराधहन्ता हरे ! दुष्टानामसि कुन्तवत्प्रमथनस्त्वां सथितोऽस्मि स्थिरम् ॥  
+४१
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Of sapphire hue, oh, Vaikunta! (Lord of Heaven)  
+My lovely midget (Vāmana)! in my heart, steadfast you remain.  
+Oh, Chief of celestials! unto me You are nectarean,  
+Every fleeting moment; You redeem Your devotees’ dire sins  
+And to the Acuras You just pass them on.  
+Kuntā (Immaculate Lord)! firm unto You I hold on, please note.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_२९५६ - ०१</summary>
@@ -115,7 +131,7 @@ and though you stay in Vaikuṇṭam, you are with me:
 “अपूर्वङ्गाण्, सक्तिगाण्, फलानुभवम् पण्णुविक्किऱदु” ऎऩ्बदिल्, ऒरु सर्वज्ञऩ् सॆय्विक्किऱाऩ् ऎऩ्गै; अऴगु इदिऱे। कुन्दमॆऩ्ऱु – गुरुन्दम् ऎऩ्ऱबडियाय्, अदिऩ् पू वॆळुत्तायिऱ्ऱु इरुप्पदु। अव्वऴियाले शुद्धियै निऩैक्किऱदु। अऩ्ऱिक्के, “कुन्दा” ऎऩ्ऱु तिरुनामम्; “कुमुदः कुन्दरः कुन्दः” ऎऩ्गिऱबडिये। (उऩ्ऩै) आश्रितबक्षबादियाऩ उऩ्ऩै। (नाऩ्) ‘आडियाडि’ (²–⁴)यिल् विडाय्त्त नाऩ्। नी उज्जीविप्पिक्क, उऩ्ऩाले उळेऩाऩ नाऩ्। (पिडित्तेऩ् कॊळ्) पिडित्तेऩागवे तिरुवुळ्ळम्बऱ्ऱु। मुऩ्बुम् सॊल्लिप्पोरुम् वार्त्तैयऩ्ऱो इदु? ऎऩ्ऩ; अङ्ङऩल्ल (सिक्कऩवे पिडित्तेऩ् कॊळ्) ऎऩ्ऩैप् पॆऱुगैक्कुप् ‘पूर्वज’ (जिदन्दे १-१)ऩाऩ नी विडिलुम् विडादबडि नाऩ् पिडित्तेऩागवे तिरुवुळ्ळम्बऱ्ऱवेणुम्। अवऩै “मा सुसः” ऎऩ्गिऱार्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
 
@@ -143,6 +159,7 @@ and though you stay in Vaikuṇṭam, you are with me:
 [^6_1_4]: परमात्मानं प्रति सूरिः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
 
@@ -150,7 +167,6 @@ and though you stay in Vaikuṇṭam, you are with me:
 
 + हे वैकुण्ठ ! हे नीलमणि सदृश वर्णवाले ! हे मेरे वंचक दिव्य वामन ! हे मेरे हृदय में नित्य निवास कर क्षण-क्षण अपूर्व भासित होने वाले अमृत स्वरूप ! हे नित्यसूरियों के अधिनायक ! आश्रितों के क्रूर-पापों को, आसुरिप्रकृति वालों के पास पहुंचाने वाले हे शुद्ध स्वरूप ! यह जान लीजिये कि मैंने आपको अच्छी तरह पकड़ लिया है। आप शोक मत कीजिये ॥ १ ॥
 
-</details>
 </details>
 </details>
 
@@ -200,5 +216,20 @@ and though you stay in Vaikuṇṭam, you are with me:
 सॆय्गुन्दा वरुम् तीमै। सॆय्, कुन्दा, अरु तीमै ऎऩप् पदप् पिरिवाम्। सॆय्गुम्, तावु, अरु ऎऩवुम् पिरिक्कलाम्; सॆय्गुम्- सॆय्यप्पडुगिऩ्ऱ, तावु कडत्तलुक्कु-विलगुवदऱ्कु अरु - अरुमैयाऩ तीमै ऎऩ्ऱबडि। तीर्त्तु। तीर्प्पाय् ऎऩ्ऱु तऩियाग विळिक्कामल् विऩैयॆच्चमाक्किऩदाल् इन्द तीमै त्वेषिगळुक्कु- असुरर्गळुक्कुच् चेरुवदु करुदप्पडुम्। मेले तीमैगळ् ऎऩ्ऱ पऩ्मै, मुऩ् तीमैयोडु अवर्गळिऩ् तीमैयैयुम् सेर्क्कवाम्। समुत्रराजऩै अडिक्कत् तॊडुत्त अम्बाऩदु अवऩदु पगैवरै वादित्तुप् पयऩ् पॆऱ्ऱदु ऎऩ्ऱदु पोऩ्ऱऩ निऩैवुऱ कुन्दा ऎऩ्ऱु सेर्त्तदु। तीमैगळ् सॆय्गिऩ्ऱ कुन्दमॆऩ्ऱ आयुदमुडैयवऩे ऎऩ्ऱुम् कॊळ्ळलामे। कुन्दा ऎऩ्ऱदै कुन्द ऎऩ्ऱ वडसॊल्लिऩ् तिरिबागक् कॊण्डु वेऱु पॊरुळुम् उरैप्पर्। कुन्दमावदु कुरुन्द मलर्। अदुबोल् वॆण्मैयाय् सुत्तमायिरुप्पवऩे! इप् पॊरुळ् कॊळ्वदिल् पिरयासैयुळदॆऩ्ऩ वेण्डा, इदु पिऱरुम् कैयाण्ड पॊरुळाम्। 'कुमुदः कुन्दरः कुन्दः' ऎऩ्ऱ सहस्र नामत्तिले सङ्गर पाष्यत्तिले कुन्द मलर् पोऩ्ऱवऩॆऩ्ऩप् पट्टदे। अङ्गे अऴगुक्कुच् चॊऩ्ऩ उबमाऩम् इङ्गे सुत्तिक्कुक् कॊळ्ळप् पट्टदु। सिलर्क्कुत् तीमै तीर्त्तुच् चिलर्क्कुत् तीमैगळ् सॆय्गिऱाऩाऩॆऩ्ऱाल् वैषम्यादि तोषङ्गळ् वरुमॆऩ्ऩ वेण्डा ऎऩ्बदऱ्काग सुत्तियैच् चॊऩ्ऩदु। इदऱ्कागवे, कुन्द ऎऩ्बदऱ्कु पूमियैक् कॊडुक्किऱवऩ्, पूमियैप् पिळक्किऱवऩ् ऎऩ्ऱु सङ्गर पाष्यत्तिलुळ्ळ पॊरुळो, पट्टर् पाष्यत्तिलुळ्ळ पॊरुळो कॊळ्ळप्पडविल्लै। अङ्गे पट्टर् पाष्यत्तिलुळ्ळऩ- पूमियॆऩ्ऱदु परबक्ति परज्ञानादि निलैगळै; अवैगळैक् कॊडुप्पवऩ् ; अऩ्ऱि, कुम् ऎऩ्ऱ अव्ययत्तिऱ्कुप् पाबम् पॊरुळाय् अदै सवासनमागत् तॊलैप्पवऩ् ऎऩ्ऱवैयाम्। कुन्दम् कुन्तम् ईट्टियॆऩ्बदै विड कुन्दम् कुरुन्दप्पू अदु पोऩ्ऱवऩॆऩ्ऱ पॊरुळे सिऱन्ददॆऩ्ऱुम् कॊळ्ळलाम्। अडियार्गळुक्कु नेरुम् तीमैयै असुरर्गळिडम् सेर्प्पाऩ्। इल्लैयेल् ताऩावदु अऩुबविप्पाऩ्। अर्जुऩऩैक् कुऱित्तु पगदत्त (भगदत्त) ऩॆऩ्बवऩ् ऎऱिन्द सक्तियै, ‘उरसा धारयामास पार्थं सञ्छाद्य माधवः' ऎऩ्ऱबडि अर्जुऩऩै मऱैत्तु, इदु तऩ् तिरुविऩ् इडमायिऱ्ऱे ऎऩ्ऱु कूड निऩैयामल् तिरुमार्बिले कॊण्डाऩे ऎऩवुम् कूऱुवर्। अवदारत्तिलुम् इत्तगैय तीमैगळै मात्तिरम् इदऩाल् कॊळ्ळलामऩ्ऱि इदुबोल् पक्तरिऩ् पाब पलऩाऩ तुक्कत्तैयुम् ताऩे अऩुबविप्पदु उण्मैयिल् उण्डॆऩ्ऱु निऩैक्क वेण्डा। रसोक्तियागच् चॊल्वदु वेऱु; उण्मै वेऱु। अदैयुम् ताऩ् कॊळ्ळुगिऱ विषयम् इङ्गे पाट्टिलुमिल्लै। कॊळ् ऎऩ्बदऱ्कु नी ऎऩ्ऩै स्वीगरिक्क वेण्डुमॆऩ्ऱ पॊरुळैविड, अऱिन्दु कॊळ् ऎऩ्बदे सन्दर्प्पत्तिऱ्कु इयैन्ददु। (१)  
 ==
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+ता॥ ऎलै वै कुणनाथने! मणिवर्णनॆ ! दिव्यवामनस्वरूपने ! नन्नल्लि नित्यसंश्लेषनम्माडिरुव अमृतस्वरूपियाद नित्यसूरीश्वरने आश्रितराद भक्तरिगॆ सकल पापध्वंसकनागियू दुष्टराद असुररिगॆ अनर्थ जनकनागियू इरुव निन्नन्नु नानु दृढवागि आश्रयिसिरुत्ते नॆम्बुदन्नु नीनु नम्बु-(ऎन्दु तम्म मनोदार्थ्यवन्नु भगवनिगॆ 
+तिळियपडिसुत्तारॆ.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) In the last decad, even while enjoying the bliss of the Lord’s union with him, the Āḻvār referred to himself as worthless (2-5-5) and as being lowly without limit, even as there is no limit to the Lord’s greatness (2-5-8). Naturally, expressions such as these roused the suspicion of the Lord that the Āḻvār, whose company He covets so much, might once again be caught up in a vein of abject humility and want to run away from Him. But the Āḻvār assures an agitated Lord that He could trust him, when he says that he won’t think of leaving Him at all. Here is a picture, in the reverse order, if one recalls a similar assurance held out by Lord Kṛṣṇa to an agitated Arjuna. (Gītā XVIII-66).
+
+\(ii\) Reference to Vāmana, in the second line of this stanza, is given a beautiful turn by Nampiḷḷai. Vāmana Mūrti’s charming personality and wonderful comportment, baffling description, were lost on all else except the Āḻvār, who was enthralled by these qualities of the Lord and could get Him lodged in his heart. This was indeed a great loss to Indra, who was mindful of his only gain merely, the return of his lost kingdom and to Mahābali, whose only concern was to maintain his reputation as a great donor. There was absolutely no question of the others then on the scene, the ungodly Śukrācārya, who was made to lose his eye, and Namuṣi, who was hurled, high up in the sky, having been attracted by Vāmana’s enthralling charm. The sole beneficiary is, therefore, Nammāḻvār, in whom such a charming Lord now stands enshrined.
+
+\(iii\) The grip of the Āḻvār on the Lord is said to be so tight that even the Lord cannot shake him off, if He wished to do so.
 </details>
 </details>

@@ -35,6 +35,24 @@ the god who swallowed the large world and spat it out.
 
 एनु कॊरतॆ?
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+पृथ्वीं य स्सकलामिमां ननु पुरा भुक्त्वाऽपि चोद्गीर्य च स्वामी बिम्बफलाधरस्सुरुचिराम्भोजाक्षियुग्मो हरिः ।  
+अष्टम शतकम् ।  
+तत्कल्याणगुणास्तु वाचि यदि मे चिचे च रूपं शुभं हस्ते पुष्पचयश्व चेद्भुवि किमस्त्यत्रापि मे शोच्यता ! ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+What would be wrong indeed, if I abjured heaven  
+And stayed on, in this abode, my tongue spelt out  
+The radiant glory of the lotus-eyed Lord with lovely lips, who gulped down  
+All the worlds once and then spat them out,  
+I did in my heart implant His form exquisite  
+And my hands worshipped Him with choice flowers,  
+In the foot-steps of His devotees of great fervour?
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३६६५ - ०४</summary>
@@ -69,7 +87,7 @@ the god who swallowed the large world and spat it out.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
 
@@ -85,6 +103,7 @@ the god who swallowed the large world and spat it out.
 [^10_4_4]: मधुरकवेः।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
 
@@ -93,7 +112,6 @@ the god who swallowed the large world and spat it out.
 
 + पूर्वकाल में (प्रलयदशा में ) अत्यधिक विशाल पृथिवी को निगल कर फिर उगलने वाले, सुन्दर लाल प्रवाल के सदृश अधर तथा लाल कमल के समान नेत्र वाले हमारे स्वामी के सर्वत्र व्याप्त सुन्दर गुण अगर मेरी वाणीके विषय हो जायें, एवम् इन्द्रियों से ग्राह्य उनका श्रीविग्रह मेरे मन में विरा- जमान हो जाये, उनके योग्य पुष्प मेरे हाथ में मौजूद रहें, कंङ्कर्यमार्ग से चलने की अगर मुझ पर कृपा हो जाये अर्थात् मन वचन और काय से निरन्तर (भागवतों का प्रिय) भगवत्कैंकर्य करने के लिए मुझ पर- प्रभुकृपा हो जाय तो इस संसार में रहते हुए भी मेरी क्या न्यूनता रहेगी ? ॥ ४ ॥
 
-</details>
 </details>
 </details>
 
@@ -140,5 +158,15 @@ the god who swallowed the large world and spat it out.
 तिरिन्देऱ्कु। पागवदगैङ्गर्यत्तिऱ्कागप् पलविडम् तिरिगिऩ्ऱ ऎऩक्कु। उण्डुमिऴ्न्द ऎऩ्ऱु अवऩदु वात्सल्यत्तै निऩैत्तु वर्णित्तबोदु उण् पदऱ्कुक् करुवियाऩ वायिऩ् कोलमुम् निऱमुम् निऩैवुऱवे सॆङ्गोलत्त पवळ वायॆऩ्ऱदु। उमिऴ्न्दबिऱगु कडाक्षिक्किऩ्ऱमैयै कूऱवुम्, वायिऩ् अरुगि लिरुप्पदाले उडऩे निऩैवुऱ्ऱदालुम् मेले तिरुक्कण्गळै वर्णित्तदु। पॊङ्गेऴ् पुगऴ्गळ्। पुगऴ् ऎऩ्बदु कुणमागिल् 'क्रुबे त्वम् तत्तात्रुक् प्रुदिम व्रुषप्रुत्वी तरबदि स्वरूबत्वैगुण्य त्विगुण निजबिन्दु:' ऎऩ्ऱबडि आच्रिद विषयत्तिले पऱ्ऱाले अवऩदु स्वरूबत्तिऱ्कुम् मेलाग अवऩ्क्रुबादिगळ् परप्पैयुडैयऩवागिऩ्ऱऩ ऎऩ्ऱदाम्। नाळ् एऱ एऱ अङ्गङ्गु प्रजैगळै अवऩ् रक्षिक्कुम् वगैगळ् पलविदङ्गळागिऱबडियाल् ऒव्वॊरु कल्याणगुणमुम् पॊङ्गुगिऩ्ऱदुम् पलविडत्तिऱ्कु ऎऴुगिऩ्ऱदुमागिऱदु। अदऩाल् अवऩ् कुणत्तैप् पऱ्ऱिय कीर्त्तऩमागिऱ पुगऴुम् मेऩ्मेल् वळरुगिऩ्ऱदॆऩ्ऩलुमाम्। मऩदु परवसमाग पक्ति परिवाहमागप् पॊङ्गि उलगिलुळ्ळार् कुऴामागक् कूडिक् केट्कुम्बडि उच्चत्वऩियिल् ऎऴुगिऩ्ऱ पुगऴ्गळ् वायवायॆऩ्ऩलु माम्। वाय वाय्। वाय् ऎऩ्ऱ सॊल् अ विगुदि पॆऱ्ऱदु: कण्ण नीर्ऎऩ्ऱविडत्तिऱ्पोल, आय् आग। वायैच् चेर्न्दवैयाग ऎऩ्ऱबडि। इप्पडिये कैय ऎऩ्ऱविडत्तिलुम्। अङ्गेय् ऎऩ्ऱ विडत्तिल् अङ्गे ऎऩ्ऩुम् पाडमाम्।  
 इऩि इदऩ् पॊरुळैयाराय्ग। अङ्गु ऎऩ्बदऱ्कु ऎम्बॆरुमाऩ् तिरुमेऩिक्कु ऎऩ्ऱु इरण्डाम् अडिक्किणङ्गप् पॊरुळ् कॊळ्वर्। अडियारडि मैयैच् चॊल्लुम् तिरुवाय्मॊऴियिल् सेर्त्तिक्किणङ्ग अव्वडिमैयैक् कुऱिक्कुम् सॊल् इङ्गु वेऱु इल्लामैयाल् पासुरप्पॊरुळ् कूऱत्तॊडङ्गुम् पोदे अङ्गु ऎऩ्बदैक् कॊण्डु, अदऱ्कु-इप्पडि अडियार्गळुक्कु अडिमै सॆय्युमळविले, सॆय्वदऱ्कु विरोदम् वारादबडि, सॆय्वदु मेऩ्मेल् वळरुम्बडि, अडियार् अऩुक्रहम् नाऩ् पॆऱुम्बडि मुक्करणङ्गळाल् पॆरुमाळ् विषयमाग वऴिबट्टोड वरुळिल् ऎऩ्ऱु उरैक्कलाम्। इऩि, अङ्गु वऴिबट्टु पागवदर् विषयत्तिले वऴिबाडुसॆय्दु मिगुन्दगालत्तिल् मुक्करणङ्गळाल् अवऩिडम् ओड अरुळिल् - विरैवाग एदो एऱक्कुऱैय आरादऩम् सॆय्य अरुळिल् इऴुक्कुऱ्ऱॆऩ्, पगवत्कैङ्गर्यत्तै अऱैगुऱैयाय् तर्मिलोबमिरादबडि सॆय्दु कॊण्डु पागवदगैङ्गर्यत्तै नऩ्ऱागच् चॆय्वदे नऩ्ऱु ऎऩ्ऩलाम्। इप्पोदु, अङ्गे वऴिबट्टु पॊङ्गेऴ् इत्यादि ओड अरुळिल् ऎऩ अन्वयमाम्। पागवद कैङ्गर्यत्तैये प्रदाऩमाग नडत्तुवदाऩाल् सास्त्रविहिदङ्गळाऩ पगवदारादन रूबङ्गळाऩ नित्यगर्माक्कळ् कॆडुमे ऎऩ्ऱ सङ्गैयैप् पोक्क इप् पासुरम् पिऱन्ददॆऩ्ऱु इप्पोदु कॊळ्ग। अऩ्ऱि, ऎऩ्ऩम्माऩ् विषयमाग अवऩडियार्गळ् मूलम् पॊङ्गि ऎऴुन्द पुगऴ्गळाऩ श्री सूक्तिगळै नाऩ् वायिलुडैयऩाय् अवऱ्ऱिऱ्कु विषयमाऩ अवऩ् तिरुमेऩियैयुम् मऩत्तिल् वैत्तुक्कॊण्डु अङ्गु एय्-अन्द अडियार्गळुक्कुप् पॊरुन्दिऩ - अवर्गळ् सॆय्युम् आरादऩत्तिऱ्काऩ मलर्गळै अवर्गळिल्लम् कॊण्डु सेर्प्पदऱ्कागक् कैयिलुडैयऩाय् अवर्गळुक्कु वऴि पट्टु अवर्गळ् सन्निदाऩत्तिऱ्कु नाऩ् ओडुम्बडि ज्ञाऩसक्ति आरोक्यादिगळै ऎऩक्कु अरुळिल् इङ्गे तिरिन्देऱ्कु इऴुक्कुऱ्ऱॆऩ् ऎऩवुम् उरैक्कलाम्। ‘
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+ता॥ विस्तीर्णवाद भूमियन्नॆल्ला प्रळयकालदल्लि भक्षिसि पुनः सृष्टिसिद बिम्बाधरवुळ्ळ पद्माक्षनाद नन्न स्वामिय कल्याणगुण गळन्नु वाक्सिनिन्द स्तुतिसि, दिव्यविग्रहवन्नु मनस्सिनिन्द ध्यानमाडि, अवन आराधनक्कॆ तक्क पुष्पगळन्नु हस्तगळल्लि धरिसि भागवतर सन्मार्ग दल्लि सञ्चरिसुवन्तॆ भाग्यवु ननगॆ उण्टादरॆ ननगॆ एनु कॊरतॆ ? (इदक्किन्त भाग्यवु लोकान्तरदल्लि ताने एनु इरुवुदु ?)
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+It is but meet that the ‘carama parva niṣṭā’, that is, one who adores the Lord’s devotees much to the delight of the Lord, should adore Him also for the gratification of the devotees. Matura Kavi Āḻvār, who knew no God other than Parāṅkuśa (Nammāḻvār), said, in the third stanza of ‘Kaṇṇiṇuṇ Ciṟuttāmpu,’, that there was nothing wrong in his adoring the cloud-hued Lord, for the delectation of Nammāḻvār, His staunch devotee. That song of his would appear to have been inspired only by this song of his master. The Āḻvār’s tongue, which should sing the glory of the Lord’s devotees, now sings His praise; his mind, where the devotees are to be enshrined, now holds the Lord and his hands which should offer flowers at the feet of the great apostles of the Lord, now place those flowers at His lovely feet. This does not, however, constitute any deviation from his arrowed stance of being the vassal of His devotees (Bhāgavata śeṣatva). Verily, it. is but an extension of that, directed towards the pleasure of those devotees themselves, c.f. Śatrugna’s devotion to Śrī Rāma, as but a corollary to the former’s devotion to Bharata, by-on-means detracting from it. See also the elucidation in aphorism 127 of ‘Acārya Hṛdayam’.
 </details>
 </details>

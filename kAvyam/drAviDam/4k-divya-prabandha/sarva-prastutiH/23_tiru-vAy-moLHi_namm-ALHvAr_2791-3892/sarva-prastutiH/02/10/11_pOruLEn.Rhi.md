@@ -35,6 +35,23 @@ they will reach his feet.
 
 फलप्रदवाद सत्यवस्तुवॆन्दु ई लोकवन्नु सृष्टिसिदवन \(हिरिमॆयन्नु\) कीर्तियन्नु कुरितु भ्रान्तनल्लद \(साटियिल्लद\) सॊबगिन तिरुक्कूरु हूरिन औदार्यगुणवुळ्ळ \(नुरितनवनाद\) शठगोपनु, \(जनरु\) चॆन्नागि अरितुकॊळ्ळुवुदक्कागि हेळिद अद्वितीयवाद ऒन्दु साविरदल्लि ई हत्तुपाशुरगळु संसारबन्धनवन्नु नीगिसि परमकृपाळुविन तिरुवडिगळन्नु सेरिसुत्तवॆ. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+भूयाच्च सार्थकमिति स्वयमेव लोक- स्रष्टुर्हरेस्सकलदिव्यगुणान् विशुद्धान् । स्तोतुं शठारिरवदच्च सहस्रमेत - : दिव्यं कृपालुचरणौ दशकं नयेद्वः ॥  
+કરે  
+सहस्रगाथारत्नावली  
+अथ तृतीयशतके
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+These ten songs out of the thousand imparted  
+By mighty Caṭakōpaṉ of famous Kurukūr, with clarity great,  
+Shedding on us knowledge, clear and concise, about the Lord  
+Of many an auspicious trait, Who the worlds did hopefully create.  
+Will cut out *Saṃsāra* and put us at His merciful feet.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३०१२ - ११</summary>
@@ -186,7 +203,7 @@ they will reach his feet.
 **\*\*\*\*\*\***
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
 
@@ -197,14 +214,6 @@ they will reach his feet.
 <details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - ११</summary>
 
 पदार्थ इत्य् आदि - प्रयोजनवद् भवेद् इति एतांल् लोकान् उत्पादितवतः कल्याण-गुण-विषये, अज्ञान-गन्ध-शून्येन सूरिणोक्तम् इदम् । एतान् उत्पाद्य करण-कलेवराणि ददाति तदा तद्-दत्तान्य् उपकरणानि आदाय शब्दादि-विषय-प्रावण्येन निवर्तन्ते चेत्, "अस्मद्-अभिप्रायो ऽन्यथा जातः" इति ग्लात्वा हस्तं नापकर्षति, किन्तु "एकदा ऽभावे एकदा वा प्रयोजनवद् भवेद्" इति बहु-कालम् उत्पादयति; "अज्ञान-निवृत्तिमत्य्-आनन्द" प्राप्तत्वात् तद्-गुण-विषये ऽज्ञान-शून्यो ऽयं सूरिः । प्रबन्धस् तु, वैशद्योत्पादनार्थम् उक्तम् अद्वितीय-सहस्रम् - अज्ञानस्य प्राक् सतो निवृत्तिर् अस्यापेक्षिता, अस्य प्रबन्धम् अभ्यसतां प्रथमम् एवाज्ञानं नास्ति । शृण्वतां वैशद्योत्पत्तिर् यथा स्यात् तथोक्तम् । स्वस्य ज्ञानस्य निदानम् ईश्वरः, एतेषां स्वेन हेतुना हेतुनागतम्, स प्रबन्धः किं कुर्यात् ? इति चेद् आह - कृपावत इत्य् आदि; कृपाम् आदाय वस्तु निरूप्यते । कृपावतश् चरणयोर् योजयेत् । तत्-करण-समये - विनाश्यैव - संसार-सम्बन्धं वासनया सह निवर्त्य, चरणयोर् योजयेत् । किंचिज्-ज्ञान-लाभं कृत्वा न त्यजेत्, अर्थ-क्रियाकारी भवति ।
-
-</details>
-
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
-
-भावार्थ — यह दशक ही, इसका अभ्यास करने वालों के जन्मों को छुड़ाकर, सुन्दरबाहु भगवान् के चरणारविन्दों में मिला देगा; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
-
-+ 'यह मेरा प्रयत्न कभी तो सफल होगा ही, ऐसा सोचकर, जगत् की सृष्टि करने वाले भगवान् के कल्याण गुणों के विषय में भ्रम रहित, श्रीकुरुकापुरी के उदार शठकोपमुनि के द्वारा, विशुद्ध ज्ञान को उत्पन्न करने के उद्देश्य से रचित सहस्रगीति के अन्तर्गत यह दशक, अपने पाठकों के संसार-बन्धन को, वासना सहित मिटाकर, परम कृपालु, श्रीप्रभु के चरणारविन्दों में, उन्हें मिलायेगा ॥ ११ ॥
 
 </details>
 
@@ -226,6 +235,14 @@ they will reach his feet.
 कैंकर्योद्देश्यभावाच्छुभनिलयतया चातिभोग्यं द्वितीये ॥२३॥ 
 
 </details>
+</details>
+
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+
+भावार्थ — यह दशक ही, इसका अभ्यास करने वालों के जन्मों को छुड़ाकर, सुन्दरबाहु भगवान् के चरणारविन्दों में मिला देगा; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
+
++ 'यह मेरा प्रयत्न कभी तो सफल होगा ही, ऐसा सोचकर, जगत् की सृष्टि करने वाले भगवान् के कल्याण गुणों के विषय में भ्रम रहित, श्रीकुरुकापुरी के उदार शठकोपमुनि के द्वारा, विशुद्ध ज्ञान को उत्पन्न करने के उद्देश्य से रचित सहस्रगीति के अन्तर्गत यह दशक, अपने पाठकों के संसार-बन्धन को, वासना सहित मिटाकर, परम कृपालु, श्रीप्रभु के चरणारविन्दों में, उन्हें मिलायेगा ॥ ११ ॥
+
 </details>
 </details>
 
@@ -296,5 +313,67 @@ they will reach his feet.
 श्री उत्तमूर् तिरुमलै नल्लाऩ् सक्रवर्त्ति वीररागवासार्यऩ् इयऱ्ऱिय प्रबन्द रक्षैयिल् तिरुवाय्मॊऴि इरण्डाम् पत्तु उरै मुऱ्ऱिऱ्ऱु।  
 आऴ्वार् तिरुवडिगळे सरणम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति पॊरुळ् ऎन्नु-प्रयोजनवुण्टॆन्दु, इलकुम् पडैर्व- ई लोकवन्नु सृष्टिसिद भगवन, पुकमेल्-कल्याणगुणगळ विषय दल्लि मरुळ् इल् - अज्ञानविल्लद, वण् कुरुकू‌-सुन्दरवाद कुरु कापुरिय, वशडकोर्प-उदारहृदयराद श्री शतारियु, तॆरुळ कॊळ्ळ - चेतनरिगॆ दिव्यज्ञानवुण्टागुवन्तॆ, तॊन्न - हेळिद (रचिसिद), ओ‌-अद्वितीयवाद, आयिरुळ्-सहस्रपद्यमालॆयॊळु, इप्पत्तु- ई दशकवु, मुडित्तु-संसारबवन्नु नाशपडिसि, अरुळुडैयर्व- कृपानिधियाद सुरबाहुमूर्तियु, ताळ् - पादगळन्नु, अणॆ विक्कुम्-सेरुवन्तॆ माडुवुदु.
+
+ता॥ सार्थकवागुवुदॆन्दु लोक सृष्टियं माडिद भगवन्नन कल्याणगुणगळ स्तोत्रवं माडुवुदक्कागि अज्ञानगन्धरहितराद (दिव्यज्ञानपरिपूर्णराद) श्री कुरुकापुरी निर्वाहकराद शठारि मुनिवररु रचिसिद दिव्यवाद सहस्रपद्यमालॆयॊळु, ई दशकवु संसारसाशन नाशपडिसि, कृपानिधियाद सुष्परबाहु (आङ्कर्) मूर्तिय पादारविन्दगळन्नु सेरुवन्तॆ माडुवुदु. 
+दशम दशक. 
+(-en-2011) 
+229 
+एतन्नि जार्थितमिहैव हरिः प्रदातु मासेदिर्वा वनमहीधरमित्यवेक्ष 
+प्राप्यं तमेव च तदन्वयिनं च सर्वरि प्राचीकश दशमे दशक मुनीन ॥ 
+(2-ev-33-811)— 
+दीपाश्चरस्वभावं मुखरितजलजं वर्षुकामोदवर्णं शैलज्ञताभिगुप्राश्रितमतिविलसतिमापीतगव्यम् । संरत् क्षिप्तभूमिं प्रणमदनुगुणं पूतनाचेतनानं पूर्वाचारं श्रुतीनां शुभसविधगिरिस्टानतो निर्विवेश ॥ इत्यबूतात्म सह क्षणविरहतया मानुष परात् सर्वास्वादत्वभूम्या व्यसनहरतया स्वाप्ति सम्प्रीतिमत्याक् वैमुख्यतासयोगान्नि जसुहृदवनान्मुक्ति सारस्यदानात् कैङ्कद्देशभावाच्यु भनिलयतया चातिभोग्यं द्वितीये॥ 
+(ई दशमदशकद सारांश) - 
+ई हत नॆय दशकदल्लि श्री शकारिमुनिवररु तम्म इष्टार्थ ऎम्ब श्रीवनगिरि क्षेत्रदल्लि सुन्दरबाहुरूपियागि नित्यवासवमाडुत्तिदानॆन्दुतिळिदु, ई क्षेत्र वन्नू इदक्कॆ समृद्ध पट्ट पर्वतादिप्रदेशगळन्नू सेविसोणवे परमपुरुषार्थवॆन्दु सर्वरिगू उपदेशमाडिरुत्तारॆ. 
+वन्नु कॊडलु भगवन्ननु तिरुमालिरुं शो 
+(ई द्वितीयशतकद सारांश) 
+ई द्वितीयशतकदल्लि (१) भगवन विश्लेषदल्लि कोशवू, (२) अवन उत्तुङ्गललितत्ववू, (३) भोग्यतातिशयवू, (४) आर्तिनाशन दिन्द रक्षकत्ववू, (५) सौन्दरातिशयवू, (६) भक्त विश्लेषभीरुत्ववू, (७) भक्तसन्मान पररारक्षणवू, (८) मोक्षप्रदत्ववू, (९) मोक्ष दल्लि मुक्तनिगॆ उण्टागुव नित्य कैङ्कय्य रूपवाद पारतवू, (१०) 
+230 
+द्वितीय शतक, 
+भगवनिगॆ असाधारणवाद श्रीवनगिरियॆम्ब क्षेत्रदल्लि भोग सानिध्य 
+-क्रमेण १० दशकगळल्लियू प्रतिपादितवागिवॆ. 
+ई प्रकार ई द्वितीयशतकदल्लि भगवन्नन निरतिशय भोग्यतॆयु प्रतिपादितवागिदॆ. 
+श्रीमादवशैलशृङ्गरविणा श्रीक सिंहात्मना श्रीमल्लेश्वरि कृष्ण सन्निधिजुषा कल्याणपुामिह । सर्वेषां जगतां तमश्यमयता कर्णाटवाग्याधुना व्याख्यातं शतकं द्वितीय मतुलं गाधासह 
+सहस्रगाधारत्नावल्याख्या व्याख्या मया कृता । गोर्वाणी शतकं तत्र द्वितीयं निवृतं शुभम् ॥ 
+मुने 
+मम श्रीक सिंहस्य भक्ता भगवतो हरेः । शठारिवयं भोग्याः परमान मापुयुः ॥ 
+इन्तु श्रीशतारिमुनिवरविरचितवाद तिरुवाणि ऎम्ब 
+सुप्रसिद्धवाद सहस्रगाधात्मक द्राविडदिव्य प्रबद्धद 
+ललितसरणियॆम्ब कर्णाटभाषाटीकॆयो 
+द्वितीयशतकद व्याख्यानवु इल्लिगॆ सम्पूर्णवागिदॆ. 
+श्रीमते शरकोपाय नमः श्रीमते कल्लिसिंहाय भगवते नम 
+वॆ, बि, सुब्बय्य अण्ड् सन्स्‌, बॆङ्गळूरु सिटि,
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) As already explained in II-9-11, what is meant here again is that the Lord will be immensely pleased with those who learn these ten songs and confer on them the benefits referred to here.
+
+\(ii\) The Lord endowed us with limbs and sense-organs so as to capacitate us into a career of gainful activity. This is what is meant by creation and He goes on with it, undaunted by adverse results, always hoping for better luck, an indefatigable Cultivator, with robust optimism.
+
+## Retrospective Summary
+(2-1): The traumatic experience of the Saint, longing for the external (physical) perception of the Lord and stung by the poignancy of separation from that priceless blue-gem, the darling of the celestials, described by him in I-10-11, is set out in vivid colours *in the first decad*; thrown into a state of deep dejection, the Āḻvār stands transformed once again as a forlorn female lover;
+
+(2-2): The erstwhile gloom of the God-lover, sunk deep in dejection, is found to have vanished, *in to to, in the second decad*, consequent upon his exhilarating union with the Lord, the pendulum having swung to the other end; in such an exultant mood, the Saint highlights the Lord’s supremacy vis-a-vis Brahmā and Rudra, the possible contenders for this position of eminence, in the light of the wondrous deeds performed by the Lord during His incarnations;
+
+(2-3): *In the third decad*, the Saint gives vent to the joy of his reunion with the enchanting Lord, an inexhaustible fountain of bliss;
+
+(2-4): *In the fourth decad*, we sec the Āḻvār, thrown into deep dejection back again, inasmuch as his longing for entry into the gatherings of the devotees and singing profusely the glory of the Lord in their steadfast company, did not materialise; assuming once again the overtones of a frustrated lover. The Nāyaki’s grief is too deep for words and the gnostic mother comes on the scene and seeks clarification from the Lord as to what He proposes to do with the poor little victim, her daughter;
+
+(2-5): Beholding, once again, the joyous Lord in all His splendour and paraphernalia, the Saint feels immensely delighted and narrates his ecstatic experience, *in the fifth decad*; the Lord meets the aspiration of the Āḻvār by conferring on him the heavenly bliss longed for by him, right here;
+
+(2-6): *In the sixth decad*, the Āḻvār hastens to assure the Lord that he shall not part from Him any more, finding Him at the height of His joy of union with him but nevertheless apprehensive of the possibility of his slipping away, overwhelmed by His transcendent glory;
+
+(2-7): *In the seventh decad*, the Āḻvār expatiates on the extraordinary benevolence of (he Lord, in extending His grace to all those associated with him, seven generations back and forth;
+
+(2-8): *In the eighth decad*, the Āḻvār, swayed by boundless compassion for the suffering humanity, turns round and advises them to get into the Divine fold, taking due note of the fact that the Lord is the one and only granter of Mokṣa, the bind bliss, ridding them of their terrific involvement in the dreadful cycle of birth and death; (This is the second time the Āḻvār addresses the world, the first was in I-2.)
+
+(2-9): *In the ninth decad* the Āḻvār pinpoints the concept of ‘Puruṣārta’, the ultimate value or final goal of every individual, the emphasis resting on the Lord’s voluntary dispensation, out of His free will and spontaneous grace, individual gratification of one’s own desire receding to the background altogether; what a lofty train of thought, totally bereft of egoistic impulses and putting the entire weight on the Lord!
+
+(2-10): *In the concluding decad of this Centum*, the Āḻvār exhorts people to propitiate the hilarious Mount Tirumāliruñcōlai (near Mathurai, in Tamil Nāḍu) his predilections extending, even to the other hills, in and around and the very route leading thereto; the Āḻvār advises people to go to this pilgrim centre, while still young and before the sensual pleasures get hold of the rising youth and distract it.
 </details>
 </details>

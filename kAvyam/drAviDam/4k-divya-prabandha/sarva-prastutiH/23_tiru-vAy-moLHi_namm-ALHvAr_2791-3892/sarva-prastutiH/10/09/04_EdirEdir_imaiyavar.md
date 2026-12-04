@@ -36,6 +36,22 @@ adorned with thulasi garlands dripping with honey in his hair.
 
 दल्लि घोष मॊळगितु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+श्रीमाधवस्य तुळसीरुचिराढ मळे र्भउन्मुदा७ह्यनिमिष सुलतॆ७र्चयः । ई द्वादकापि रवयः किरकृति करै - र्भरीनिनाद उदभज्वलधेश घोषोः ।  
+॥ मधुभरितवाद तुलसीमालॆयॊडनॆ कूडिद शिरस्सुळ्ळ श्रीयःपतिय भक्तरिगॆ देवतॆगळु मुन्दॆ नडॆदु वासस्थानगळन्नु एर्पडिसिदरु. द्वादशादित्यरु तम्म किरणगळॆम्ब कैगळिन्द आदरदॊडनॆ सत्करिसिदरु. भेरिगळु प्रतिध्वनियळ्ळ घोषगळॊडनॆ समुद्र घोषगळन्तॆ शब्द माडिदुवु.
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+The Celestials marched ahead of the devotees of Mātavaṉ  
+Who does on His crown wear honey-studded tuḷaci garland,  
+And put up inns to lodge *en route* these souls Heaven-bound;  
+The twelve Katiravars and other escorts took them along,  
+Showing things around, the drums they played, bellowing  
+Like the roaring of the seas with surging waves.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८७४ - ०४</summary>
@@ -66,7 +82,7 @@ adorned with thulasi garlands dripping with honey in his hair.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
 
@@ -87,6 +103,7 @@ adorned with thulasi garlands dripping with honey in his hair.
 [^9_4_3]: श्री-वैकुण्ठात् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
 
@@ -94,7 +111,6 @@ adorned with thulasi garlands dripping with honey in his hair.
 
 + मधु वहाने वाली तुलसी से अलंकृत किरीटधारी माधव (लक्ष्मीपति) के भक्तों के निमित्त देवगण आगे-आगे निवासस्थान की रचना करने लगे, आदित्यगण अपने किरणरूपी हाथों को बढ़ाकर मार्ग दिखाने लगे; मुरजवाद्य का घोष, तरङ्गशालिसमुद्र के गर्जन के समान होने लगा ॥ ४ ॥
 
-</details>
 </details>
 </details>
 
@@ -138,5 +154,25 @@ adorned with thulasi garlands dripping with honey in his hair.
 मुक्तिक्कुच् चॆल्लुमवर्गळ् तङ्गळ् इडङ्गळिल् वॆगु नाऴिगैयिरुक्क माट्टार्गळाऩालुम् ताङ्गळ् मण्डबङ्गळै अऴगाग अमैत्तु अवऱ्ऱिऩ् उळ्ळे पुगुवित्तु विरैविल् सत्कारम् सॆय्दऩुप्पुवदे तगुमॆऩ्ऱु अदु विषयत्तिले मिगवुम् इमैयवरायिरुन्दु नॊडि कण्डु नडत्ति आदिवाहिगर्गळ् कौरवित्तऩर्। अप्पोदु मुरसम् मुदलिय वात्यङ्गळ् विसेषमाग ऒलित्तऩ ऎऩ्ऱबडि।  
 इरुप्पिडम् वगुत्तऩर् ऎऩ्बदऱ्कु सिल प्रबन्नर्गळ् विषयत्तिले, ‘य एवम् वित्वानुदगयऩे प्रमीयदे, तेव नामेव महिमाऩम् कत्वा आदित्यस्य, सायुज्यम् कच्चदि, अद यो तक्षिणे प्रमीयदे पित्रुगामेव महिमाऩम् कत्वा सन्रत्मस: सायुज्यम् कच्चदि ऎऩ्ऱु उत्तरायण मरणत्तिल् सूर्यसायुज्यम् पॆऱ्ऱु इळैप्पाऱि यिरुप्पदुम्, तक्षिणायऩ मरणत्तिल् अव्वाऱु सन्द्रसायुज्यमुम् ओदप्पट्टिरुप्पदाल् अदैयुम् पॊरुळागक् कॊळ्ळलाम्। अदऩालेये अक्न्यादिगळैविट्टु कदिरवर् ऎऩ्ऱु मुदलिल् आदित्यर्गळैक् पॊदुवागक् कॊळ्ळिलुम् अन्द मार्गत्तिले सूर्यऩै प्रदाऩमाक्किच् चॊल्वदु कूऱिऩदाम्। वऴक्कमागैयाल् कदिरवर् ऎऩ्ऱु कूऱि मऱ्ऱवरै अवरवर् ऎऩ्ऱदॆऩ्ऩलाम्। कदिर् ऎऩ्ऱु किरणमाय् अर्च्चिस् ऎऩ्ऱ अक्ऩियैयुम् अऱिविक्कुम्। अक्ऩि, पगल्, सुक्लबक्षम्, उत्तरायणम् सूरियऩ्, सन्दिरऩ् मिऩ्ऩल् ऎऩ्ऱ तेवदैगळै यॆल्लारैयुमे कदिरवर् ऎऩ्ऩलाम्। कदिरवर् सूरियर् मट्टुमल्लर्, अक्ऩि मुदलाऩोरुम् ऎऩ्ऱऱिविक्कवे अवरवर् ऎऩ्ऱरुळिऩदु। अऩ्ऱि, अक्ऩिगळिऩ्, इप्पडिये सूर्यादिगळिऩ् ऎण्णिक्कै ऎव्वळवो अव्वळवुबेरुम् सेर्न्दु वन्दु वऴिनडत्तुवदाग सर्वार्त्तसित्तियिल् श्रीदेसिगऩ् ऎडुत्त वसऩम् सॊल्लुम्। मदुविरि। वरुम्मुक्तरुक्कु तर्सऩम् अळिप्पदऱ्काग अप्पोदैक्कप् पोदु च्रिय: पदिसॆय्दु कॊळ्ळुम् अलङ्गारत्तिऱ्कु इदु कुऱिप्पागुम्। मादवऩ् तमर्क्के-इङ्गे ईट्टिल् ऐदिह्यम्-श्रीवैष्णवर्गळॆऩ्ऱाल् उबेक्षिक्कुमिडमागुम् इप्पूमि। इदे मेलार्क्कु इप्पोदु कौरविप्पदऱ्कुक् कारणमागिऱदु। मिळगाऴ्वाऩॆऩ्बवर् अगरमॆऩ्ऱ विडत्तिऱ्कुच् चॆऩ्ऱाराम्। नी आन्दराळिगऩ् इडैयिलिरुप्पवऩ् उमक्कुप् पङ्गिल्लै ऎऩ्ऱु सॊल्लि ऒऩ्ऱुम् कॊडामलिरुन्दार्गळाम्। तमक्कु वैष्णवदत्तुवत्तिल् कुऱैवो ऎऩ्ऱु इवर् निऩैक्क, अवर्गळ्- नीर् पूर्ण श्री वैष्णवरायिरुप्पदे विट्टदऱ्कुक् कारणमॆऩ्ऱार्गळाम्। अदऩ् मेल् अवरुम् तुणियॆऱिन्दु कैदूक्किक् कूत्ताडि मगिऴ्न्दाराम्। श्री वैष्णवर्गळ् ऎल्लाम् वाङ्गिक्कॊळ्ळ माट्टार्गळ्।पराऩ्ऩम्-कण्डविडत्तिल् पुसिप्पदुमिल्लै, आगैयाल् इवर्गळै लौगिगर्गळ् पॊदुवाग पुरस्कारम् सॆय्य मुऩ्वरुवदिल्लै। पॆऱविऩासयारॆऩ्ऱ करुत्तिऩाले। अऱियादार् अवमदिप्पदुम् कालक्रमत्तिल् एऱ्पडुगिऱदु। तेवदैगळ्गूड वैष्णवऩॆऩ्ऱाल् मुदलिल् त्वेषम् वैप्पार्गळ्। 'संसारऩ्यूनदाबीदास्त्रिदसा: परिबऩ् तिन:' ऎऩ्बरे। पिऱगु पगवाऩ् अबिमाऩित्तिरुप्पदै अऱिन्ददु मुदल् अडिबणिन्दु आदरिप्पर्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र॥ मदुविरि-मधुभरितवाद, तुाय् - तुळसी मालॆयॊडनॆ कूडिद, मुडि-शिरस्सुळ्ळ, मादर्व-श्रीयःपतिय, तम‌-भक्तरिगॆ, इमैयवर्-देवतॆगळु, ऎदिरॆदिर् - मुन्दॆ मुन्दॆ, इरुप्पिडम्- वासस्थानगळन्नु, वकुनर् -एर्पडिसिदरु; कदिरवर् - द्वादशादित्यरु, अवरवर्-तम्म तम्म कैनि काट्टि सर्-किरणगळॆम्ब कैगळिन्द आदरॆ दॊडनॆ सत्करिसिदरु. मुरशळ-भेरिगळु, अदिर् कुरल्-प्रतिध्वनि युळ्ळ घोषगळॊडनॆ, अकडल् -- चलिसुत्तलिरुव समुद्रगळ, मुक्कु ऒत्त-घोषगळिगॆ समानवागि शब्बिसिदुवु.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The Devas in the upper regions, are said to manifest their great joy over the heavenly ascent of the devotees of Mādhava, by playing music, *en route*, and putting up nice halting camps in enchanting surroundings, where the distinguished marchers might possibly alight and relax themselves. Even if these special camps, studiously set up by the Devas in their eagerness to serve the Heaven-bound souls, are not eventually used by the latter, the former will have the immense satisfaction of having discharged their duty, in keeping with their essential nature. There is no element of exaggeration in this, as will be borne out by those
+
+of us who are aware of the fact that pots of money are lavished on the face-lift of buildings and thoroughfares. which our top state-dignitaries are likely to pass through, just one after-noon. It has also turned out, in a few cases, that the V.I.P. for whose approbation or at least the avoidance of his or her displeasure, lakhs of rupees were spent overnight towards repairs and renovation of roads, erection of buntings and festoons, etc., *en route*, did not visit the place at all, due either to the cancellation of the proposed visit or last minute changes entailing the adoption of a different route altogether.
+
+\(ii\) In his famous Īṭu Commentary, Nampiḷḷai deplores how these very Śrī Vaiṣṇvas, who are given such V.I.P. treatment by the denizens of the upper worlds, are, during their stay in this abode, despised and neglected by men over here. Well, the Śrī Vaiṣṇavas have nothing to worry. On the other hand, they shall rejoice if they were put down by those who hated them merely on the ground of their being the worshippers of Lord Viṣṇu, as the episode of Miḷakāḻvāṉ, already set out in the notes below III-5-5 and reproduced here as well, will show.
+
+A certain Rājā, a rabid opponent of Vaiṣṇavism, built a number of houses for being gifted away to the poor. When Miḷakāḻvāṉ approached the Rājā for the grant of one of these houses to him, the Rājā flatly declined. When asked by the supplicant the grounds on which he was refused the hospitality, the Rājā made no secret of his aversion for Vaiṣṇavāites and broke out: “No doubt, You are worthy in other respects, but as a Śrī Vaiṣṇava and a disciple of Śrī Rāmānuja, You stand disqualified.”
+
+So great was Miḷakāḻvāṉ’s love of his religion and his great preceptor that he exclaimed:
+
+“Oh, is that so? I am mighty glad, you recognise me as a Vaiṣṇava, although I thought I was not worthy of being called one”, So saying, he gathered up his garment, threw it up in the air and danced in sheer joy. This goes to show that the frowns of men, over here, are of no consequence to those souls, consumed by the fire of divine love. Did not the unrelenting repulsion of Vibhīṣaṇa, as the family traitor by the irate Rāvaṇa, prove a great blessing to the former?
 </details>
 </details>

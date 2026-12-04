@@ -40,6 +40,18 @@ Worship his shining feet that take away all sorrows.
 आयास, निश्शक्ति, मरॆवु इल्लद नित्यसूरिगळिगॆ यारु ऒडॆयनो,  
 दुःख सङ्कटगळन्नु तॊडॆदु हाकुवन्थ अवन प्रकाशिसुव तिरुवडिगळन्नु पूजिसुवुदक्कॆ ऎद्देळु. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+श्रीमानप्रमेय निरतिशयमहान मूर्तिः प्रभावा  
+दज्ञानध्वानभानुर्मतिविनतिकरो नित्य रीन सेव्यतॆ । ज्योतिस्तं परं तत्सकलजनिजुषां सर्वसन्तापहारि श्रीशस्याव पादाम्बुजयुगळॆ महो! मानस! त्वं भजेथाः  
+वुळ्ळ
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+My mind, lift yourself up to the dazzling, *distress-dispelling* feet of the One, who is the Lord of the ever alert *Eternal Heroes*, who is the natural repository of super-excellent traits which cut out all fatigue, and who unto me vouchsafed *wisdom-love*, ridding me of *ignorance*, leaving no trace of it behind.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_२७९१ - ०१</summary>
@@ -56,14 +68,6 @@ Worship his shining feet that take away all sorrows.
 यश् चाज्ञान-निवृत्तिमन्-मति-महानन्द-**प्रदोऽभून्** मम ।  
 यश् चाविस्मृति-दीप्त-सूरि-निवहाधीशस्, सदैवोज्ज्वलं   
 **तस्यानम्य** पदं भव-ज्वर-हरं मच्-चित्त ! **वर्धस्व** भोः ॥ १ ॥   
-</details>
-
-<details><summary>कल्कि-नरसिंहः - ०१</summary>
-
-श्रीमान् **अस्त्य्** अ-प्रमेयो निरतिशय-महानन्द-मूर्तिः प्रभावाद्  
-अज्ञान-ध्वान्त-भानुर् मति-विनति-करो नित्य-सूरीन्द्र-सेव्यः ।  
-ज्योतिस् तत्त्वं परं तत् सकल-जनि-जुषां सर्व-सन्ताप-हारि  
-श्रीशस्यास्यैव पादाम्बुज-युगलम् अहो! मानस! त्वं **भजेथाः** ॥ 
 </details>
 
 <details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
@@ -644,7 +648,7 @@ Worship his shining feet that take away all sorrows.
 “ऎऩ्मऩऩे” ऎऩ्गैयाले – परिशुद्धान्तःकरणऩे अधिकारि ऎऩ्ऩुमिडम् सॊल्लिऱ्ऱु।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - मङ्गलम्</summary>
 
@@ -723,6 +727,7 @@ Worship his shining feet that take away all sorrows.
 [^2_pg26]: द्रविड-कलम-शब्द: खलपरः, खले धान्योपरि वृषभ-भ्रामणे कृते यथा तृणं नश्यति तथेत्य् अर्थः।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
 
@@ -730,7 +735,6 @@ Worship his shining feet that take away all sorrows.
 
 + हे मेरे मन ! सीमारहित उत्कृष्ट आनन्द वाले, अज्ञान-निवृत्ति पूर्वक भक्तिरूपी ज्ञान के प्रदाता, असंकुचित ज्ञान वाले नित्यमुक्तों के भी अधिपति जो भगवान् नारायण हैं, उनके दुःख निवर्तक प्रकाशमय चरणारविन्द का आश्रय लेकर उज्जीवन को प्राप्त कर ॥ १ ॥
 
-</details>
 </details>
 
 <details><summary>Rangaswami - ईडु (en)</summary>
@@ -1078,5 +1082,50 @@ Finally, the crux of this verse is placed. Through it, it is authoritatively den
 वसत्ताले तास्यम् पॆऱ्ऱेऩॆऩवुम् पॊरुळाम्। तास्यम् इरण्डु, कुणक्रुददास्यमुम्, स्वरूबप्रयुक्तदास्यमुम्, अवऱ्ऱिले स्वरूबप्रयुक्तदास्यम् सिऱन्ददॆऩ्बर्। ऒरुवरुक्कु तासऩागुगै अवरुडैय कुणक्रुदमॆऩ्ऱाल् कुणमिल्लादबोदु अदैयिऴन्ददाम्। नास्तिगादिगळिडत्तिले सिल कुणङ्गळैक् कण्डु तास्यम् नेर अदऩाल् सास्तिर विरोदमाम्। पर्त्तावुक्कु पार्यै सुच्रूषै सॆय्वदुबोल् ऎम्बॆरुमाऩुक्कु नाम् तास्यम् ऎप्पोदुम् सॆय्यवेण्डुम्, नमक्कुप् पयऩ्बडुम् वगैयिले अवऩ् कुणङ्गळ् इरुन्दालुम् इल्लाविट्टालुम् तास्यत्तै इऴक्कलागादु, ‘अस्यावरो भ्राता’ 'अस्यावरो प्रादा' ऎऩ्ऱदाले अवरुक्कुत् तम्बि ऎऩ्ऱ मुऱैयैच् चॊऩ्ऩदोडु, तास्यमुबागद: ऎऩ्ऱदैच् चेर्त्ताल् स्वरूबक्रुददास्यम् सॊऩ्ऩदाम्। पॊऩ्ऩुमाय् नाऱिऩाऱ् पोले कुणङ्गळुम् सेर्न्ददाले मिग प्रियमाग अन्द तास्यम् वळर्गिऱदॆऩ अऱिविक्क कुणैर्दास्यमॆऩ्ऱदु। स्वरूबक्रुद तास्यम् प्रदाऩमायिरुक्क कुणक्रुद तास्यत्तैयुम् उबसर्जऩमागप् पॆऱ्ऱेऩॆऩ्ऩलुमाम्। इप्पडि ‘दासोऽहं कोसलेन्द्रस्य’ ‘तासोऽहम् कोसलेन्द्रस्य' ऎऩ्ऩप्पोगिऱवरिडम् तम्मैयुम् तास्यमुबागद: ऎऩ्ऱु सॊल्लिक्कॊण्डार्। 'अस्यावर:' ऎऩ्बदऱ्कु इवरॆण्णप्पडि नाऩ् तम्बियॆऩ्ऱाल् इळैयबॆरुमाळ् ऎण्णप्पडि तम्बियावदिल्लैयो ऎऩ्ऱ केळ्वि पिऱक्कुम्। आग स्वरसमाऩ मुदल् पॊरुळ् इवरुडैय तम्बियॆऩ्बदे। इवरुक्कु= इवरॆण्णप्पडि ऎऩ्बदु ऒरुविद स्वारस्यत्तैक् काट्ट मऱ्ऱॊरु पॊरुळागक् कॊळ्ळप्पट्टदु। इव्वाऱु उदारण वसऩङ्गळै विमर्सित्तुक् कूऱिऩाल् पासुरत्तिऩ् अऩुबवम् कुऱैयुम्; उरैयुम् विस्तरिक्कप् पट्टदागुम्। निऱ्क।  
 इप्पासुरत्तिल् कुणङ्गळै मुऩ्ऩे अरुळिऩदु निर्गुण प्रह्मवादत्तिलुळ्ळ वॆऱुप्पिऩालुम्, कुणविक्रहङ्गळैक् कॊण्डु ऎम्बॆरुमाऩ् वसीगरित्तु स्वरूबक्रुददास्यत्तिल् निऱुत्तुवदालुम्, अवऱ्ऱाल् अदु मिग पोक्यमागुगैयालुमॆऩ्ग। इप्पडि कुणङ्गळुक्कुप् पोले ऎल्ला अंसङ्गळुक्कुम् च्रुदिमुदलाऩ प्रमाणङ्गळैप् पार्त्तुक् कॊळ्ग। (१)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र॥ ऎ मनने-नन्न मनस्से, उयर्वु-(इतरर) उच्छायवु, अर-नशिसुवन्तॆ, उयर् - (वाक्सिगू, मनस्सिगू गोचरवागदन्तॆ) उच्छायवन्नु पडॆद, नलम् आनन्नवन्नु, उयर्व पडॆदिरुववनु, यर्व-यारो, अर्व-आ (पुराणप्रसिद्धनाद) भगवन; मयवु अज्ञानवु, अर-नशिसुवन्तॆ मदिनलमज्ञानभक्तिगळन्नु, अरुळिन- (तन्न कारुण्यदिन्द) अनुग्रहिसिदवनु यर्व-यावनो, अर्व अवन; 
+a 
+8 
+अयवु अरुम्-स्कृतियिल्लद, अवर‌ र्क-नित्यसूरिगळिगॆ, अधिपति- नायकनादवनु, यवः - यावनो, अर्व-अवन ; तुयर्-दुःख वन्नु, अरु - ध्वंसमाडतक्क, शुडर् - (नित्यवाद दिव्य तेजस्सुळ्ळ, अडि-पादगळन्नु, तॊळुदु - (मनोवाक्कायगळिन्द) भजिसि, ऎळु- उद्बविसु.
+
+(तात्सर)-ऎलै (नन्न) मनस्से ! अप्रमेयवाद माहात्म 
+निरतिशयानन्द मूर्तियागियू, अज्ञानात्मकारध्वंसकनागि दिव्य तेज प्रभावदिन्द चेतनरिगॆ ज्ञानभक्तादिगळन्नु अनुग्रहिसुव वनागियू, विस्कृति (ज्ञानसङ्कोच) लेशवू इल्लद दिव्य ज्ञानवुळ्ळ नित्यसूरिगळिगॆ नायकनागियू इरुव परन्त-परञ्ज्योति-ऎन्दु प्रसिद्धनाद श्रीयःपतियाद भगवन सर्वचेतन सापहरवाद 
+पादारविन्दगळन्ने भजिसि उल्लेखिसु.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) *Distress-dispelling feet*: Tradition has it that this has a pointed reference to the comely feet of Lord Devarāja, enshrined in Śrī Hasti Śailam (Kāñcīpuram). Whereas all the other Ācāryas before Śrī Rāmānuja interpreted this phrase as “The feet that relieve the distress of the yearning votaries”, Śrī Rāmānuja held that the Lord’s feet relieve His own erstwhile distress over the sad plight of His subjects, sunk deep in the miserable mire of ‘Saṃsāra’, the dreadful cycle of birth and death, after relieving the distress of the latter.
+
+\(ii\) *Eternal Heroes*: The ‘Nitya Sūrīs’, Ananta, Garuḍa, Viṣvaksena and other celestials, ever alert in the Lord’s intimate service in Yonder Heavens, and ever free, in the sense that they never passed through the gruelling mill of ‘Saṃsāra’ the cycle of birth and death.
+
+\(iii\) ‘*Matinalam*’ in the original text means ‘wisdom-love’ which can be expanded as follows:
+
+> (*a*) God granted me ‘wisdom’ as well as ‘love’.[^sm_01_01_1]
+>
+> (*b*) The second interpretation ascribed to Śrī Parāśara Bhaṭṭar is:
+> “God gave me loving wisdom or wisdom partaking of the nature of love
+> to God, vigorous from the very root like the ‘*Karuṅkāli*’ (a heavy
+> wood—*Acasia catechu*). Whereas, in the case of others, love of God is
+> a growth from acts of virtue, in the case of the Āḻvārs, such love was
+> induced in them by God’s spontaneous grace, and love to God, in this
+> context, is none other than the heart and mind, perfectly blended and
+> attuned to the loving service of God.
+>
+> (*c*) Queried whether Nammāḻvār was one characterised by love to God
+> (bhakti) or characterised by surrender to the will of God (prapatti),
+> the great preceptor, Empār, replied that the saint had surrendered his
+> will entirely to God and that love to God, in his case, was merely a
+> habit by which he sustained himself, very different from the
+> generality of us, who, while ostensibly resigned to His will, seek
+> employment, too, for obtaining food, etc. In the Saint’s case, Lord
+> Kṛṣṇa was unto him everything—food, drink and every other luxury.
+
+[^sm_01_01_1]:  “na sampadam samāhare vibhatām vinivartane, samartho dhriśyate kaścit tam vinā puruottamaṃ.”
+
+\(iv\) *Rid of ignorance*: Clear-cut knowledge, absolutely free from non-apprehension (*ajñāna*) or the error of mistaking the body for the soul, wrong apprehension (*anyatha-jñāna*) or the error of owing allegiance to other than the Supreme Lord (minor deities) and ‘*viparita-jñāna*’ (mis-apprehension or inverted apprehension), the error of thinking that the individual soul is the independent master and can enjoy itself (like the *kaivalya* class) whereas it is the sole servitor of the Lord, in whom vests the inviolable right to enjoy the former—such blemishless knowledge was dowered on the saint by the Lord’s free Grace—an act of Grace galore!
 </details>
 </details>

@@ -39,6 +39,22 @@ and think of it as the divine heaven of my lord.”
 
 निर्मलवाद आकाशदल्लि वेगवागि सञ्चरिसिकॊण्डु, बॆङ्कियवृत्तदन्तॆ तोरुव मिञ्चिन्नन्थ कान्तियुळ्ळ\! मोडगळे\! निर्मलवाद आकाशदल्लिरुव वैकुण्ठदल्लि वासवागिरुवन्तॆये नन्न मनस्सॆम्ब अन्तरङ्ग वैकुण्ठदल्लू वासवागिरुव स्वामियु मधुवन्नु तॊट्टिक्किसुत्तिरुव हू गळिन्द तन्नकेशपाशवन्नु इन्नू सुन्दरवागि अलङ्करिसगॊण्डिद्दानॆ. तिरुमूऴिक्कळन्नल्लि वासवा गिरुव अवनिगॆ नीम हेळुव सन्देशइदे.” केशवनॆम्ब निन्ननामम नम्म क्लेशगळन्नु नाश माडदे इरुमदु?” इदन्नु अवनिगॆ तिळिसिरि. ऎन्नत्तारॆ आऴ्वाररु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+मणालनू मलर्मङ्गैक्कुम्  
+भर्ता श्रियोऽपि च भुवोऽपि च देवतानां सर्वात्मनां प्रभुरसौ परमे पदे ऽपि । नावाय्-पुरे वसति सादरमच्युतोऽमुं दृष्ट्वा कदाऽक्षियुगलेन सुखं भजेयम् ? ||
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Ye, lovely clouds, speeding across the immaculate sky,  
+Holding in your bosom, lightning like unto the arc fiery!  
+Convey my message, will you unto the Lord resplendent,  
+Who is in Tirumūḻikkaḷam resident,  
+Whose locks shed honey in plenty and Who in this sinner’s heart dwells  
+With all the affection He bestows on the heaven impeccable.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३७४३ - ०५</summary>
@@ -64,7 +80,7 @@ and think of it as the divine heaven of my lord.”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
 
@@ -91,6 +107,7 @@ and think of it as the divine heaven of my lord.”
 [^7_6_9]: प्रणयकलहाद्यवसरे ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
 
@@ -98,7 +115,6 @@ and think of it as the divine heaven of my lord.”
 
 + निर्मल आकाश में शीघ्र संचार कर, अलातचक्र के समान चमकती हुई बिजली से युक्त हे सुन्दर मेघों ! तिरुमुलिक्कल दिव्यदेश में नित्य निवास करने वाले, सुन्दर तेजोमय, मुझ पापिनी के मनमें शुद्धसत्वमय परमपद की तरह सादर विराजमान, मधुविन्दुओं को वर्षाते हुए केशपाश वाले स्वामी को मेरा सन्देश सुनादो ॥ ५ ॥
 
-</details>
 </details>
 </details>
 
@@ -141,5 +157,25 @@ and think of it as the divine heaven of my lord.”
 मेगङ्गळे! नीङ्गळ् पोम् वेगत्तैयुम् मिऩ्ऩलॊळि वीसि ऎङ्गुम् ती वळैप्पदैयुम् काणुम्बोदु उङ्गळैत् तडुप्पवर् यारुमिल्लै। अऩुमाऩ् अऩ्ऱु सॆऩ्ऱाऱ् पोले सॆऩ्ऱॆल्लाम् सॆय्वीरॆऩ्ऱु नम्बिक्कैक् कॊण्डेऩ्। मऩत्तिल् मट्टुम् निऩ्ऱु नीर् वॆळियिऱ् काणप् पडामलिरुप्पदाले तऩ्ऩैत् तीविऩैयाळाग  
 निऩैत्तु अवळ् वरुन्दुगिऱाळे यार् अवळॆऩ्ऩिल्, नीर् ऎवळुडैय मऩत्तैत् तॆळिविसुम्बु तिरुनाडागप् पारित्तुत् तिरुनाट्टै विट्टु अङ्गे उऱैगिऩ्ऱीरो अवळे - नीर् इङ्गे तेऩ् सॊरियुम् पूमालैगळैयणिन्द तिरुक्कुऴलुडऩिरुक्किऱीर्। अवळो सूट्टिऩ पूवॆल्लाम् सरुगाम्बडि पिरिवाऱ्ऱामैयाले, मिऩ्ऩित् तीवळैत्त ऎङ्गळ् उडल् पोले ताबम् मेलिट्टिरुक्किऱाळ्। अवळैक् कण्डवुडऩ् ऎङ्गळुक्कु इत् ती वळैप्पु विळैन्ददु। नीर् मऩत्तिलिरुप्पदाले ऒरु वगैयिल् नीरुळ्ळ ऎङ्गळैप् पोले उळ्ळम् कुळिर्न्दे यिरुक्किऱाळॆऩ्ऱालुम् मेऩि माऱिऱ्ऱे। तिरुनाट्टै विट्ट नाऩ् मऩत्तैयुम् विट्टुत् तिरुमूऴिक्कळत्तिलेये निऱ्पेऩॆऩ्ऩामे अङ्गुत् तङ्गियिरुप्पदिल् अवळुक्कु प्रीदिये। आगिलुम् अवळ् ताबम् तीरवेण्डु मॆऩ्ऩुङ्गळॆऩ्ऱबडि तॆळिविसुम्बुदिरुनाडा। इङ्गे सिऱ्ऱाल् कॊण्डाऩॆऩ्बवर् - कॊम्बिले परुत्तियैक् कण्ड मट्टिले अङ्गाडि पारित्तु (अदावदु अङ्गडि ऎऩ्ऱु तॆलुङ्गिल् कडैक्कुप् पॆयर्। पुडवैगळ् कडैयिल् परप्पप् पट्टऩवागक् कॊण्डु) वरुवारिडम् विलै पेसुगिऩ्ऱवऩ् पोलेयाऩाऩॆऩ्ऱु करुत्तुरैत्ताराम्। अऴगिलीडुबट्टु अडक्क वॊडुक्कमागप् पेसुबवळ् वॆऱुत्तुच् चॊल्वदागादॆऩ्ऱु मऩत्तैत् तिरुनाडागक् कॊण्डाडिऩदाग अवऩैप् पुगऴ्वदे तगुमॆऩ्ऱु ऎम्बॆरुमाऩार् अरुळिच् चॆय्दारॆऩ इ-पडि मुदलाऩवऱ्ऱिलुळदु।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र। तॆळिविशुवु-निलवाद आकाशदल्लि कडिदु ओडि-त्वरॆयिन्द ओडि, तीवत्तु - अग्निपर्वतदन्तॆ, र्ख इलकुम् - मिञ्चिनॊन्दिगॆ प्रकाशिसुव, ऒळि - शरीरकायुळ्ळ, मुकिल् काळ् - मेघगळे 1, तिरुमूलिक्कळत्तु – तिरुमक्कळदल्लि, उच्छयुम् – नित्यवास माडुव, ऒण् शुडर् क्कु - गुणप्रकाशवुळ्ळ स्वामिगॆ, तिळिविशुवु विमलवाद दिव्याकाशवन्नु, तिरुनाडु आ - निरतिशयवाद परमपद 
+आ वागि माडि, तीविनैर्ये-महापापवुळ्ळ नन्न, मनत्तु-मनस्सिनल्लि, उच्छयुम् - अन्यरङ्गवासमाडुत्त, तुळिवार्‌ळ् - स्वल्पस्वल्प वागि स्रविसुव मधुवुळ्ळ कुलार्‌ - केशपाशवुळ्ळ स्वामिगॆ, र्ऎ तूदु उरैल् - (केशवनॆम्ब निन्न नामवु नम्म क्षेशनाशन दिन्द अल्लवो ? - ऎन्दु ) नन्न ऒन्दु दूतवाक्यवन्नु, शिप्पुर्मि 
+हेळिरि.
+
+ता॥ निम्मलवाद आकाशदल्लि त्वरॆयिन्द ओडि अग्नि पर्वतदन्तॆ मिञ्चिनिन्द प्रकाशिसुव मेघगळे । तिरुमक्कळदल्लि वासमाडुव गुणोज्वलनाद स्वामिगॆ, परमपदवासियागिद्दाग्यू पापिनियाद नन्न मनस्सिनल्लू अन्यरङ्गवासियाद दिव्य केशपाशवुळ्ळ स्वामिगॆ- “ केशवनॆम्ब निन्न नामवु नम्म देशनाशनदिन्द अल्लवे” ऎन्दु नन्न ऒन्दु दूतवाक्यवन्नु नीवु हेळिरि.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) Seeing that the clouds were rather diffident of being heard by the Lord, the Nāyakī assures them of positive response by the Lord. The Nāyakī’s confidence stemmed from the fact that the Lord got Himself lodged in her heart with all the affection He bestows on His transcendent abode, called Heaven.
+
+\(ii\) The lightning appears in the clouds only when they are about to rain. The rain clouds, referred to, in this song, however, denote the great preceptors, resplendent like the Lord Himself, showering knowledge on the disciples, all over.
+
+\(iii\) *This Sinner’s heart*: The sin, alluded to, is the Nāyakī’s inability to envision the Lord, although He is very much in her heart. One Ciṟṟāḻkoṇṭāṉ would say: “It is indeed a long distance between the actual realisation of God and the mere inward mental conception of the Lord. To aspire for the former, right when God-love blooms in one’s heart, is like opening a cloth-shop and announcing to the public that clothes are ready for sale while the cotton for these clothes is still lying raw in its pods on the tree.” [As the Englishman would put it this is like attempting to sell the lion-skin even before the lion is hunted].
+
+\(iv\) *Convey my message*: The message from one, on whose locks the flower has dried down to a mere shred, to Him whose, locks are bedecked with flowers, shedding honey profusely.
 </details>
 </details>

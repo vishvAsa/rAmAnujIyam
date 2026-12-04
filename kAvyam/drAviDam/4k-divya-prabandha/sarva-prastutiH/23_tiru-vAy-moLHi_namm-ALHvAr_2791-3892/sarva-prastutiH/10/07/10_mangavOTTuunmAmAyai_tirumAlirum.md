@@ -38,6 +38,23 @@ are all only you.
 
 अनुग्रहिसु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+स्थानेषु पूजिततमा पदपद्मशुद्धया ।  
+दशमशतकम् ।  
+श्रीपादुकानिधि - सुचूर्ण-सुपूर्णकुम्भै- दीपैश्च दिव्यललनाभिरभिप्रयाताः ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+My Lord in Tirumāliruñcōlai, You are my Saviour great,  
+Become one with me; from your mysterious tangle, the agglomerate  
+Of the surging senses five, the five sensory organs,  
+The motor organs five, the elements five, the spirit in conjunction  
+With the primordial matter, the great principle, called ‘mahān’,  
+Ego and the mind, do disentangle me and deliver.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८५८ - १०</summary>
@@ -68,7 +85,7 @@ are all only you.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
 
@@ -83,6 +100,7 @@ are all only you.
 [[P650]]
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
 
@@ -90,7 +108,6 @@ are all only you.
 
 + हे तिरुमालिरुंशोले में निवास करने वाले मेरे नाथ! मुझे अपने में समाविष्ट कर (मेरे संकल्प से विशिष्ट होकर ) मेरी रक्षा करने वाले हे स्वामिन् ! उत्तरोत्तर बढ़ने वाले शब्दादि पाँच विषय, पाँच ज्ञानेन्द्रिय, पाँच कर्मेन्द्रिय, आकाशादि पंचमहाभूत, यहाँ पर रहते इस आत्मा के साथ सम्बद्ध प्रकृति, महत्तत्त्व, अहङ्कार और मन रूपी आपकी इस दुस्तर महामाया के नाश का अनुमोदन कीजिये, अर्थात् इसे छुड़ाने की कृपा कीजिये ॥ १० ॥
 
-</details>
 </details>
 </details>
 
@@ -133,5 +150,21 @@ are all only you.
 ओट्टु। - अऩुमदि सॆय्यवेणुम्।  
 ऎऩक्कागत् तिरुमालिरुञ्जोलै ऎऴुन्दरुळिऩाय्? मयर्वऱमदिनलम् ऎऩक्कु नीये यळित्ताय्। नाऩ् उऩ्ऩै वेण्डिऩेऩा? इल्लै, नीयागवे ऎऩ्ऩुळ् पुगुन्दु इन्द सूक्तिगळैप् पाडि ऎऩ्ऩै अऩुक्रहित्ताय्। इप्पडि ऎऩक्कु हिदत्तै नीये सॆय्दु वन्दिरुक्कुम्बोदु आवि तिगैक्कक् कुमैक्कुम् ‘ऐवर्’ मुदलाऩ – अवऱ्ऱिऱ्कुक् कारणमुम् तुणैयुम् विषयमुमाऩ इरुबत्तिऩालु तत्तुवङ्गळागप् पिरिन्द इन्द मायैयिऱ् सिक्कुण्डिरुक्क ऎऩ्ऩैच् चॆय्यलामा? नीयाग अरुळाविट्टालुम् नाऩ् केट्ट पिऱगु वाळाविरुप्पदो? 'ऎऩ्ऩैक् केट्पदॆऩ्? उऩक्कु वेण्डुमदै नीये सॆय्दुगॊळ्। ऎऩक्कु वेण्डुमदै नाऩ् उऩ्ऩिडम् सॊल्लामले सॆय्दु कॊळ्ळविल्लैया' ऎऩ्गिऱाया। इदु तगादु। नी स्वदन्द्रऩ्। 'तैवीह्येषा कुणमयी मम मया तुरत्यया' ऎऩ्ऱु सॊल्लिविट्टु 'मामेव ये प्रबत्यन्दे माया मेदाम् तरन्दि ते' ऎऩ्ऱरुळिऩाये। कट्टिऩ नी अविऴ्त्तालॊऴिय वीडिल्लैये। नाऩ् उऩ्ऩै प्रात्तिप्पदऱ्कु नी इणङ्गुगिऱिल्लै पोलुम्। नीयागवे सॆय्वदु इत्तगैय विषयत्तिलागादॆऩ अऱिन्दे याऩ् वेण्डुगिऱेऩॆऩ्ऱबडि। तमक्कुत् तुणैयायिरुक्क वेण्डिक् कॊण्डिरुक्कुम् मऩमुम् मङ्गक् केट्टुक्कॊळ्ळ मऩम् वरामल् ऎल्लाम् सॊऩ्ऩबिऱगु माऩाङ्गार मऩङ्गळे ऎऩ्ऱु मुडिविले मऩत्तैच् चेर्त्तरुळिऩार्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+ता॥ श्री वनगिरियल्लि नित्यवासमाडुव नम्म स्वामिये ! नाने नीनागि नन्नन्नु रक्षिसिदवने ! शब्दादि पट्ट विषयगळू, पज्ञाने यगळू, पञ्चकगळू, पट्टभूतगळू, प्रकृतिमह दहारमनगळू ई निन्न महामायात्मकवाद पदार्थगळॆल्ला नशिसुवन्तॆ माडु (इवुगळन्नॆल्ला नाशपडिसि आजीवनवनु उण्टुमाडु)
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) In the preceding song, the Āḻvār pleaded lustily with the Lord that He should no longer desire his foul body but despise it. But the Lord could not desist from lavishing His affections on the Āḻvār’s body. In order to remedy this state of affairs, the Āḻvār had to bring home to the Lord the unwholesome composition of his
+
+physical body and argue his case for the discarding of this body. The Lord would not, however, easily give in; if the Āḻvār’s soul was very dear to the Lord, so was the body containing that soul. Does any one break the jar containing the costly cosmetics? Surely, the container derives its importance from the thing contained. Finding the Lord arguing along these lines, the Āḻvār had perforce to expatiate on the imperative necessity of the Lord despising his material body which, if at all any eminence could be attributed to it, is eminently fit to be discarded. This is how the Āḻvār successfully argued his case for the Lord discarding the former’s Prākṛti (material) body, right here:
+
+“My Lord, have You not Yourself stated, in Your Song Celestial, that it is impossible for anyone to cross beyond ‘Māyā’, the ‘Prakṛti’ set up by You, which usually hinders liberation by concealing Your real nature and helps only those who have taken refuge in You? May it, therefore, please you to desist from lavishing Your affections on this prākṛtik nest, You have woven around me. I need hardly remind You that the very purpose of Your coming down here, from the high Heavens, is to bring to the fore Your special trait of subservience to Your devotees and get it stabilised. You could as well have stayed on in the yonder land, if you mean to assert Your independence even at this end, without listening to my oft-repeated request not to cling to my foul body anymore; You need not have taken the trouble to secure a foot-hold on Mount Tirumāliruñcōlai. If ‘You’ have become ‘I’ and thus established perfect identity between us, what is not palatable to me should be equally so to You. But then, You seem to be in no mood to give up Your morbid fascination for my material body. Let me now restate my case, in greater detail, so as to impress upon you the despicability of this material body, You are doting on.”
+
+\(ii\) So saying, the Āḻvār enumerates the twenty-four principles, comprised in this material body of ours, with all its dirt and stench, but nevertheless inducing the illusory attachment to it, with its meretricious charms. In VIII-8, the Lord had impressed upon the Āḻvār, rather imparted to him the experience or realisation of the true nature of the ‘Jīva the individual soul, too subtle to be comprehended even by the enlightened yogis through strenuous mental effort. Now, it is the turn of the Āḻvār to draw the attention of the Lord to the characteristics of ‘Acit’, the inert matter, a reversal indeed of the master-disciple relationship!
 </details>
 </details>

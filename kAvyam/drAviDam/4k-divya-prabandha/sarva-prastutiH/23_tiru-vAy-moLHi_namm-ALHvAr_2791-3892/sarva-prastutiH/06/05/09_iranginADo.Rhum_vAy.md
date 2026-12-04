@@ -40,6 +40,25 @@ who split open the mouth of the Asuran that came as a horse:’”
 
 तायन्दिरे, इवळु सदाकालवू व्यथॆपडुत्ता, हलुबुत्ता, कण्णीरु सुरिसुत्ता व्याकुलपडुवुदन्नु कण्डु मरगळु सह व्यथॆपडुव बगॆयल्लि ’ओ मणिवण्णा’ ऎन्दु कूगुत्तवॆ, अय्यो\! कुदुरॆय बायन्नु सीळिदवनु नॆलसिरुव तॊलैविल्लि मङ्गळ क्षेत्रद हॆसरन्नु कलित बळिक, आ हॆसरन्नु हेळि अदर हिन्दॆये तन्न कैगळन्नु जोडिसि नमस्करिसुत्ताळॆ, कण्डिरा. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+नित्यं साशभरा हृदि भ्रमवका वाचि स्वयं चापला ज्वल्प च तरनपि द्रवयति ध्यात्वा मणेन्द्रप्रभव । आहूयापि च केशवक्क दळनस्यावासभूतं शुभं सेयं शिवरधम लपुरं सर्त्य बालिः ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Ye, mothers, this young lady calls out, “oh, gem-hued Lord!”  
+Day in and day out, with her mind deeply absorbed,  
+And tears splashing down her eyes, moving trees besides;  
+Ever since she learnt the name of that city, Tolaivillimaṅkalam, where resides  
+The Lord who tore open the mouth of the demoniac horse,  
+In that direction she turns and with joined palms adores.
+
+### Note
+
+Having been initiated into this pilgrim centre, the Nāyakī keeps on reciting the Lord’s name, in such a manner that even the inanimate beings, like trees, are moved. If these hymns can move even the stony hearts of the uninitiated men of the present day, what doubt could there be about their impact on the contemporary men and things, when the songs flowed from the Āḻvār’s rapturous lips! When Lord Kṛṣṇa played on the flute, Periyāḻvār would have it, that the trees shed honey in copious quantities, the flowers started falling down and the boughs bent down, in admiration. The voice of the yearning soul of the Āḻvār, with its mellifluity galore, would have doubtless made things around him react likewise. In fact, the mate says ‘that city in line 4 of the song, because she cannot reproduce the sweetness with which the Nāyakī spells out ‘Tiruttolaivillimaṅkalam.’
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३३९५ - ०९</summary>
@@ -78,7 +97,7 @@ who split open the mouth of the Asuran that came as a horse:’”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
 
@@ -96,6 +115,7 @@ who split open the mouth of the Asuran that came as a horse:’”
 [^5_9_3]: प्रवन्धस्यः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
 
@@ -105,7 +125,6 @@ who split open the mouth of the Asuran that came as a horse:’”
 
 जोड़कर प्रणाम करती है ॥ ९ ॥
 
-</details>
 </details>
 </details>
 
@@ -152,5 +171,16 @@ who split open the mouth of the Asuran that came as a horse:’”
   
 तॊलैविल्लिमङ्गलम् अऴैत्तुच् चॆऩ्ऱु ऎम्बॆरुमाऩिऩ् पॊलिवैयुम् अऴगैयुम् काट्टि, इप्पडि तॊलैक्किऩ्ऱ विल्लाळियाल् मङ्गळम् पॆऱुविक्कुम् ऊराऩबडियाले तॊलैविल्लिमङ्गलमॆऩ्ऱु अदऩ् पॊरुळै नीङ्गळ् कऱ्पिक्क इवळ् तॆळिन्ददु मुदल् ऒरु नाळ् विडामल् तॊलैविल्लिमङ्गलम् ऎऩ्ऱ तिरुनामत्तैत् तऩक्के तॆरियामऱ् सॊल्लि कॊण्डे इरुप्पाळाय्, अवऩैक् काण वाय्क्कविल्लैये ऎऩ्ऱु कण्णीर् सॊरिन्दु अक् कण्णीर् इङ्गुमङ्गुम् पुरण्डु इवळुडैय अलमरुदलै अऱिविक्क गोविन्देति यदाक्रन्दत् कृष्णा मां दूरवासिनम् कोविन्देदि यदाक्रन्दत् क्रुष्णा माम् तूरवासिऩम् ऎऩ्ऱ कणक्किले वॆगु तूरत्तिलिरुप्पवऩुक्कुच् चॆवियिल् विऴवेण्डुमॆऩ्ऱु ओ ऎऩ्गिऱाळ्। मरङ्गळुम् मऱ्ऱॆल्लामुम् कूड मणिवण्णवो ऎऩ्ऱु ऎदिरॊलि कॊडुत्तु इवळुक्काग अवऩै अऴैक्किऩ्ऱऩ पोलागिऩ्ऱऩ। अवऩ् वरुगिऱाऩल्लऩ्। अनिष्ट निव्रुत्ति पण्णुगिऱवऩ् अव्वूरिलेये वसिक्किऩ्ऱाऩे ऎऩ्ऱु वरुन्दि अञ्जलि सॆय्दु अऴैक्कलामो ऎऩ्ऱु निऩैत्तुत् तॊऴुगिऩ्ऱाळॆऩ्ऱबडि। अव्वूर् तिरुनामम्। ऒरु तरम् तिरुनामत्तैच् चॊल्लिविट्टबडियाल् अव्वूरॆऩ्ऱदु। ऊर्बॆयर्गळ् वायाऱ् सॊऩ्ऩाल् अव्वळवु इऩिमैयायिरादॆऩ्ऱऱिविक्क अव्वूर् ऎऩ्ऱाळॆऩ्बर्। कऱ्ऱदऱ् पिऩ्ऩै। कीऴे ऊरुक्कु अऴैत्तुच् चॆऩ्ऱ पिऱगे इवळ् माऱिऩाळॆऩ्ऱु मॊऴिन्दिरुप्पदाल् अदऱ्कु मुरणागामैक्काग इङ्गुम् अऴैत्तुच् चॆऩ्ऱ पिऱगे इक् कऱ्पित्तलैक् कॊळ्ळ वेण्डुम्। तुरङ्गम् (वडमॊऴि) कुदिरै। (९)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र! इवळ्--इवळु, नाळटम्- प्रतिदिनवू, इर मनः कोभवंहॊन्दि, वाय् वॆरीइ- बायिन्द कनवरिसि, कण्ण नीर् कळ्- कण्णु नीरुगळु, अलमर - सुरियुत्त भायागि, मरळुम् - 
+62 
+षष्ठ शतक, 
+
+मरगळू कूड, इरु ववक्कॆ - मोहवश्यवागुवन्तॆ, मणिवण्ण ओ-मणिवर्णने ! ऎनु ऎन्दु, कूवु-कूगुत्तिदाळॆ. तुरम वाम् - (केशियॆम्ब) कुदुरॆय बायन्नु, पिळर्ना - सीळिदवनु (श्रीकृष्णनु), उ - नित्यवासमाडुव, तॊलॆ विल्लिमलम्-श्री वरधमङ्गलपुर, ऎन्नु-ऎन्दु, अद्दूर् तिरुनाम – आ ऊरिन नामधेयवन्नु, कन्दॆये - कलितुकॊण्डवॊडनॆयॆ, र्त करळ् - तन्न कैगळन्नु, कूप्पि-अञ्जलि माडि, तॊम् सेविसु दाळॆ.
+
+ता॥ इवळु प्रतिदिनवू मनःक्षॆभदिन्द कनवरिसुत्त, कण्णु नीरु तुम्बि भाषॆयागि, मरगळू कूड मोहवश्यवागुवन्तॆ, “ऎलै मणिवर्णने ! ” ऎन्दु कूगुत्तिदाळॆ. केशवक्रदारकनाद श्रीकृष्णन नित्यवासस्थलवाद वरधमङ्गलपुर-ऎम्ब आ ऊरिन हॆसरन्नु इवळु कलितुकॊण्ड ऒडनॆये तन्न कैगळन्नु जोडिसि सदा अ०जलिमाडि सेविसुत्तिदाळॆ.
 </details>
 </details>

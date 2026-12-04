@@ -30,6 +30,19 @@ and no trouble will come to you.
 
 भक्तियोगवन्नु निम्मिन्द पूर्णवागि माडलागदिद्दरू, माधवा ऎम्ब श्रीनामवन्नादरू ऎडॆबिडदॆ जपिसिरि. निवे प्रीतियिन्द हेळलु शक्ति इल्लदवरागिद्दरॆ, भक्तियिन्द हेळुववरु ई श्रीनामवन्नु हेळुवाग निवू अदन्नु केळि अवरॊडनॆ हेळि. हीगॆ माडिदरॆ, निमगॆ भक्ति बॆळॆयलु विरोधवागिरुव ऎल्ला कारणगळू, पापगळू निम्म वळिगॆ सुळियलारम.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+एव शारावे याव पापकृत्यगळू निम्म  
+माधवस्य शुभं नाम र्सथ चेत् स्वयम् । भूतं भव्यं च पापं वस्सम्भवे व जातु चित् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Past sins shall not affect you at all  
+Nor shall sins taint you, in future, as well,  
+If that name, ‘Mātavaṉ’ you’d but spell
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८३३ - ०७</summary>
@@ -53,7 +66,7 @@ and no trouble will come to you.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
 
@@ -68,6 +81,7 @@ and no trouble will come to you.
 [^5_7_2]: चेतनस्य ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
 
@@ -75,7 +89,6 @@ and no trouble will come to you.
 
 + माधव ! माधव ! इस प्रकार ( नारायण मन्त्र के साथ द्वय मन्त्र का) उच्चारण करने में यदि आप समर्थ हैं तो पूर्व संचित पाप एक भी समीप नहीं आयेगा - अर्थात् सभी नष्ट हो जायेंगे; तथा आगामी कोई भी पाप स्पर्श नहीं करेगा । ( यद्यपि अष्टाक्षर और द्वय मन्त्र, पृथक्-पृथक् भी फल देने में समर्थ है; फिर दोनों को मिलाकर जपने वालों के लिए तो कहना ही क्या ? ) ॥ ७ ॥
 
-</details>
 </details>
 </details>
 
@@ -105,5 +118,28 @@ and no trouble will come to you.
 सारा। - नम्मै यणुगा।  
 पक्तियै वळर्प्पदऱ्कु विरोदियाऩ पासङ्गळॆल्लाम् तॊलैय अवऩ् तिरुवडिगळिल् समारादऩङ्गळैच् चॆय्दुवरत्तडैयॆल्लाम् विलग मादव नामोच् चारणम् सिऱन्दविरगागुम्। इदऱ्कु मा - लक्षिमी, अवळुडैय नादऩ् ऎऩ्ऱुम्, मा - पॆरिय - तवऩ् - स्रुष्ट्यादि सङ्गऱ्पञाऩमुडैयऩ ऎऩ्ऱुम्, पिराट्टियैप् पॆऱुदऱ्काग श्रीनिवासऩागैक्काग मा - पॆरिय तवऩ् - तवम् पुरिन्दवऩॆऩ्ऱुम्, मा - पॆरिय तवम् तवङ्गळ् अवऱ्ऱाल् आरादिक्कप्पडुगिऱवऩॆऩ्ऱुम्, तवम् ऎऩ्बवऱ्ऱिल् सिऱन्ददाऩ न्यासमेषाम् तबसामदिरिक्तमाहु: ऎऩ्ऩप्पट्ट प्रबत्तिक्कु विषयमाऩवऩॆऩ्ऱुम्, प्रबत्ति सॆय्दवर्गळैक् काप्पदै मादवमाग - पॆरिय व्रदमागक् कॊण्डवऩॆऩ्ऱुम्, मदुवंसमॆऩ्ऱ यदुवंसत्तिले कण्णऩागप् पिऱन्ददालुम् मादवऩॆऩ्ऱुम्, मदुविऩ् - तेऩिऩ् तऩ्मै युडैयवऩ् ऎऩ्ऱुम् तेऩ्बोऩ्ऱ पोक्य वस्तुक्कळ् निऱैन्दु वसन्दमादम् पोले पोक्यमाऩवऩॆऩ्ऱुम् पलबडि उरै कूडुम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति मादर्व - लक्ष्मीनाथनु, ऎनु ऎनु आश्रयणीयनू 
+पुरुषार्थभूतनू ऎन्दु अनेकावृत्ति, 
+
+وع 
+ओदवरेल् - नीवु हेळ 
+
+बल्लवरादरॆ, नीवु ऒनुम् - पापगळल्लि ऒन्दादरू, अडैया-निम्म 
+समीपक्कॆ बरलारदु 
+समीपक्कॆ बरलारवु.
+
+ता॥ लक्ष्मीनाथनाद स्वामिये सर्वाश्रयणीयनागियू पुरु षार्थ भूतनागियू इद्दानॆन्दु अनेकावृत्ति अवन नामवन्ने हेळ बल्लवरिगॆ ऒ०दु पापवू सविापिसलारदु. निम्म सविापक्कॆ याव पापकृत्यगळू बरलारवु, 
+पञ्चम दशक.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) Remarkable indeed is the magnitude of the Āḻvār’s compassion for the fellow-beings. Here is the Āḻvār’s recipe for those who are unable to seek out the Lord, in His worshippable image Form, and worship Him daily with choice flowers either at Tiruvēṅkaṭam or any other pilgrim centre. It will suffice if they chant ‘Dvaya’, the gem of a mantra, a couplet, the first part of which enjoins that the individual soul should seek refuge at the lotus feet of the Lord through the mediation of Mahālakṣmī while the second stipulates that service unto them both, in a state of conjunction, should be prayed for. Again, spelling the name, ‘Mādhava’, denoting this holy combination, need not be of one’s own longing to pronounce it; it would be enough if some one chanted it and these people merely followed suit.
+
+\(ii\) The holy name (Tirumantra) will, by itself, confer on its chanters salvation, and ‘Dvaya’, the gem of a mantra, would likewise procure salvation for those who utter it. Well, in that name, ‘Mādhava’, there is a combination of both ‘Tirumantra’ and ‘Dvaya’, with redoubled efficiency, keeping the votaries above all sins, past, present and future.
 </details>
 </details>

@@ -6,6 +6,14 @@ title = "+०८ आरावमुदे आरावमुदेयडिय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+निस्सौहित्यामृतत्वात् स्ववशजनितया अनन्यभावप्रधानान्  
+मर्यादातीतकीर्त्या नलिननयनतो नायकत्वात् सुराणाम् ।  
+सर्वश्रैष्ठ्यादियोगाद् अनितरगतिताद्यावहासन्नभावाद्  
+दास्ये स्वे स्थापयेत् स्वान् हरिरिति शठजित् स्थापयामास कृष्णम् ॥ (5-8) 66
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 आश्वास लब्धधृतिना मनसा समेत्य  
@@ -16,7 +24,7 @@ title = "+०८ आरावमुदे आरावमुदेयडिय�
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००, प्रवेशम्)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ८</summary>
 
@@ -29,6 +37,7 @@ title = "+०८ आरावमुदे आरावमुदेयडिय�
 [^8_0_1]: गमनसामर्थ्यम् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ८</summary>
 
@@ -36,5 +45,9 @@ title = "+०८ आरावमुदे आरावमुदेयडिय�
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+Despite the Āḻvār’s intense longing for communion with the Lord enshrined in Vāṉamāmalai, at whose feet he fell like an uprooted tree and sought refuge, he was not favoured with the Lord’s presence. The Āḻvār now turns his attention to the Lord gracing Tirukkuṭantai (Kumbakonam in Tamiḻnādu), hoping that He might be intending to grant him audience at that centre. The Āḻvār is contemplating with all the fervour at his command, the enchanting prospect of the Lord casting His sweet glances at him, conversing with him and gathering him up to His bosom, in sweet embrace. Akrūra was also in such a happy reminiscent mood during his journey to Vrindāvan to fetch Kṛṣṇa to Kaṃsa’s court. Whereas Akrūra had his ambition duly fulfilled, the Āḻvār has once again met with disappointment, like Bharata who could not prevail over Śrī Rāma to get back to Ayodhya from exile. Depressed like the babe, wanting to suck milk from the mother’s breast, being denied access by the mother, the Āḻvār ends this decad on a despondent note, exclaiming that he just doesn’t know how many more pilgrim centres he has still to knock at in this manner.
 </details>
 </details>

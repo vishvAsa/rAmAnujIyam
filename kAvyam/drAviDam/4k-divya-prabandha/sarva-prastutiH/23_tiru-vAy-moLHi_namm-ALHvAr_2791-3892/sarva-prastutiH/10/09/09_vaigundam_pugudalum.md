@@ -33,6 +33,24 @@ it is the good fortune of his devotees to enter Vaikuṇṭam.
 
 आऴ्वाररु ताम वैकुण्ठक्कॆ प्रवेशमाडिदकूडले तमगाद अनुभववन्नु लोकवासिग ळाद नमगॆ हेळुत्तिद्दारॆ. “वैकुण्ठक्कॆप्रवेशिसिद ऒडनॆये, गोपुरद्वारदल्लिये इरुव नित्यसूरि गळु, ओहो\! इवरु वैकुण्ठनाथनप्रियभक्तरु, अष्टेअल्ल, नमगॆसेरिदवरु, नमगू स्वामि गळु, नम्मस्थानदल्लि, प्रवेशिसलि” ऎन्दु, आश्चर्यपट्टु आदरिसिदरु, वैकुण्ठदल्लि, कैङ्कर्य माडु ववरू, सदाभगवन्तन गुणगळन्ने अनुभविसुत्ता ध्यानिसुत्तिरुव, नित्यसूरिगळु, भूमियल्लि इरुववरु, वैकुण्ठवन्नु बन्दुप्रवेशिसुमदु, महाभाग्यवे” ऎन्दु, आश्चर्यपट्टु आदरिसि सन्तुष्टरादरु. ऎन्दु हेळुत्तारॆ.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+वैकुण्णनाथपुर-सम्मुख-पाला- प्रायात सन्निधिमि हेति मुदा७र्किता । ताराष्ऱ्ऱ मुनयो सिरा प्रकृष्ट  
+भौमाः परं पदमिदं ननु या चेति ॥  
+ऒन्दु
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+The eternal angels did in front of the gates of Heaven wait  
+And with joy immense greeted these marchers great,  
+Saying unto them, “May you, our masters, devotees of the Lord  
+Of Vaikunta take over our duties and our positions hold”;  
+The Celestials, in the perpetual service of the Lord engaged.  
+And the sages, in meditation steeped, deemed it their privilege  
+That men from Earth should go all the way to Heaven.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८७९ - ०९</summary>
@@ -58,7 +76,7 @@ it is the good fortune of his devotees to enter Vaikuṇṭam.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
 
@@ -72,6 +90,7 @@ it is the good fortune of his devotees to enter Vaikuṇṭam.
 
 [^9_9_1]: द्वाररक्षकस्थितस्थले
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
 
@@ -79,7 +98,6 @@ it is the good fortune of his devotees to enter Vaikuṇṭam.
 
 + श्रीवैकुण्ठ में प्रवेश करते ही द्वार पर विद्यमान सूरिगण ( प्रसन्नता से ) कहने लगे - श्रीवैकुण्ठनाथ के भक्त हमारे स्वामी हैं, आप हमारे पद को स्वीकार कीजिये । श्रीवैकुण्ठ के वासी अमर और मुनिजन, 'भूलोकवासियों का श्रीवैकुण्ठ में पहुंचना महान् सौभाग्य है, यह कहते हुए अत्यन्त विस्मित हुए । (श्रीवैकुण्ठ में दो प्रकार के महानुभाव विराजते हैं - श्रीभरतसूरि के समान भगवद्गुणानुभवनिष्ठ, और श्रीबालस्वामी लक्ष्मणजी के समान कैंकर्यनिष्ठ । इस गाथा में अमरपद से कैंकर्य परायण भक्त, तथा मुनिपद से गुणानुभव परायण भागवत विवक्षित हैं, ऐसी आचार्यों की मान्यता है) ॥ ९ ॥
 
-</details>
 </details>
 </details>
 
@@ -122,5 +140,19 @@ it is the good fortune of his devotees to enter Vaikuṇṭam.
 वैगुण्ड कोबुरत्वारत्तिल् त्वारबालगर्गळिऩ् अऩुमदि पॆऱ निऩ्ऱ मुक्तर् कळैक् कॊण्डु अन्द वासऱ्काप्पार्गळ्, ऎम्बॆरुमाऩाऩ वैगुन्दऩ् पोले तेवरीर्गळुम् अडियोङ्गळुक्कु सेषिगळाऩबडियाले, नाङ्गळ् अऩुमदि सॆय्वदॆऩ्बदॆऩ्? ऎल्लोरुम् ऎल्ला अडिमैक्कुम् उरिमैयुडैवराऩबडियाल् कैङ्गर्यम् सॆय्य उळ्ळे पुगलाम्। अदु मट्टुमल्ल। उळ्ळे पुगुन्दु ऎम् पॆरुमाऩ् तिरुवरुळ् पॆऱ्ऱु इन्द त्वारबालऩ कैङ्गर्यत्तिऱ्कु वरुवदु उण्डागिल् इदऩैयुम् तेवरीर्गळिडम् समर्प्पिक्कक् कात्तिरुक्किऱोम्। 'अन्दो ! नम् अदिगारम् पोगिऩ्ऱदे' ऎऩ्ऱ वरुत्तम् प्रक्रुदि मण्डलत्तिलेयाम्। इङ्गे 'सेषि उगन्ददे कैङ्गर्यम्' ऎऩ्ऱु विण्णप्पम् सॆय्य, अदऩैक् केट्टु वियन्दु इवर्गळ् उळ्ळे पुगुमळविले, अङ्गुळ्ळारॆल्लारुम् 'अहोबाक्यम् वैगुण्ड पुरवर्त्तिनाम्-यत् पूमण्डलवास्तव्यै: जीवैरिह समागम: ‘ऎऩ्ऱु आच्चर्यप्पट्टऩर्। कैङ्गर्यम् सॆय्दु वरुगिऩ्ऱवर् आच्चर्यप्पडुवदु पॆरिदल्ल; सरीरत्तैक् कॊण्डु कैङ्गर्यम् सॆय्युम्बोदे वियप्पदुम् सॆय्यलामे ऎम्बॆरुमाऩिऩ् अऩुबवत्तिल् आऴङ्गाऱ्पट्टुक् कैङ्गर्यम् सॆय्य आगादबडि अदे नोक्किलिरुप्पवरुम् माऱि वियन्ददु वियप्पागुम्। पगवाऩुक्कु मेलाग पागवदरै निऩैक्क वेण्डिय निलैयुणर्न्दवरागैये अदऱ्कुक् कारणम्।  
 अमररुम् मुऩिवरुम् परमबदत्तिले सरीरमॆडुत्तुम् इरुक्कलाम्; सरीर मिल्लामलुमिरुक्कलाम्। सरीरमिल्लादबोदु अऩुबवम् मट्टुम् सॆय्गिऩ्ऱबडियाले मुऩिवरावर्। आयिऩ्; अवर्गळ् ऎप्पडि वैगुन्दम् पुगुवदु मण्णवर् विदिये ऎऩ्ऱु उरैत्तु वियप्पदु ऎऩ विऩा ऎऴुम्। इदऱ्कु-वियप्पदॆल्लाम् वायाल् सॊल्वदॆऩ्बदिल्लै। अदुवुम् तर्मबूदज्ञाऩत्तिऩ् ऒरुवगैयाऩ विगासमेयॆऩ विडैयाम्। मुऩिवरुम् इदऱ्काग सरीरमॆडुत्तुक् कॊण्डाडुगिऱार्गळॆऩ्ऩलाम्। अऩ्ऱि, ऎल्लारुमे अङ्गु अऴियामैयाल् अमररायिरुक्क, सिलरै अमररॆऩ्बदु वेऱु करुत्तालुमाम्। अदावदु-अनन्द करुडविष्वक्सेनादिगळैप् पोले अऴियाद तिरुमेऩियै अनादियाग उडैयवर् अमरर्; अप्पोदैक्कप् पोदु तिरुमेऩि पॆऱुगिऩ्ऱवर्गळ् अनादि मेऩियिल्लादवर्गळ् मुऩिवर्गळॆऩ्ऱवाऱु; वासलिल् वाऩवर् ऎऩ्ऱ सॊल् मुऩ् ऒरु पासुरत्तिले वऴियिल् वसिक्कुम् तेवर्गळैच् चॊल्लिऱ्ऱु; इङ्गे त्वारबालगर्गळै। ऎमदिडम् पुगुदु ऎऩ्बदऱ्कु नाङ्गळ् ऎदऱ्कुप् पालगर्गळाग नियमिक्कप्पट्टिरुक्किऱोमो, अन्द इडमाऩ वैगुन्द नगरिल् पुगुग ऎऩ्ऱे पॊरुळ् पॊरुन्दुमाऩालुम्, विसेषाबिमाऩम् तोऱ्ऱ, तङ्गळ् अदिगारत्तैयुम् तरुवदागप् पॊरुळ् कूऱुवदॆऩ्ग। आऩाल् एऩ् इवर्गळ् पॆऱामल् उळ्ळे पुगुन्दऩरॆऩ्ऩिल्, ऎम्बॆरुमाऩ् नियमऩमिऩ्ऱि कॊडुप्पदुम् वाङ्गुवदुम् इवर्गळे सॆय्यवागुमो? अवऩ् नियमऩम् उण्डागिल् कॊडुक्क नाङ्गळ् इसैन्दुळोमॆऩ्ऱे इवर् सॊऩ्ऩदाम् उळ्ळे सॆऩ्ऱे स्वरूबाविर्बावम् पॆऱुवर्। विरिवु पॊऴिप्पुरैयिल्। पुगुदु ऎऩ्ऱ सॊल् पुगुदुग ऎऩ्ऱ सॊल्लिल् ऒरॆऴुत्तिऩ् कुऱैवागुम्। ऎऩ्ऱु ऎऩ्ऱविडत्तिलुम् वियन्दऩर् ऎऩ्ऱ विऩैमुऱ्ऱैक् कूट्टिऩर् उरैगारर्। इन्द विऩैयॆच्चम् ऎऩ्ऩ ऎऩ्ऱ पॊरुळिले वरक्कूडुम्। इप्पडि पल प्रयोगङ्गळ् प्रसित्तम् विदिये ऎऩ्बदऱ्कु, मुक्ति पॆऱुवार्गळिऩ् पाक्यमॆऩ्ऱुम्, अवच्यम्, पगवत् सङ्गल्प्प सित्तम्, स्वरूबप्राप्तम् ऎऩ्ऱॆल्लामुम् पॊरुळ् कूऱुदलैविड तङ्गळ् पाक्यमाग सूरिगळिऩ् वियन्दुरैत्तलुक्केऱ्प उरै पोक्यमाऩदॆऩ ऎल्लोरुम् इसैन्दऩर्-
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र वैकुन्न पुकुदलु - श्री वैकुणदॊळगॆ प्रवेशिसिद मेलॆ, वाशलिल्-द्वारदल्लिद्द वानवर- सूरिगळु, वैर्कु तिमर्- श्री वैबण्ण नाथन भक्तरु, ऎमर् - ननगॆ उद्देश्यरादवरु, ऎनदिडव' पुकुदु ऎन्नु नन्न स्थानदल्लि प्रवेशिसलि ऎन्दु, वियन्न नर् आदरिसिदरु. वैकत्तु - वैकुण्ण लोकदल्लि, अमररुम् – कैर परराद नित्यसूरिगळू, मुनिवरु - गुणनुभवनिष्ठराद मुनिगळू, मण्णवर्-भूमियल्लि विषयप्राणरागिद्दवरु, वैकुनम् पुकुवदु - परमपददॊळगॆ बन्दु प्रवेशिसुवुदु, विदिये महाभाग्यवे ऎन्दु, वियन्नन‌-आदरिसि सन्नुष्टरादरु.
+
+ता॥ श्री वैकुणदॊळगॆ प्रवेशिसिदमेलॆ द्वारदल्लिद्द सूरिगळु- श्री वैकुण्यनाथन प्रियभक्तरु नमगॆ उद्देश्वरादवरु, नम्म स्थान दल्लि प्रवेशिसलि ऎन्दु आदरिसिदरु. वैकुणलोकदल्लि नित्यसूरिगळू600 
+दशम शतक. 
+मुनिगळू भूमियल्लिद्द विषयप्रवणरु हीगॆ परमपदक्कॆ बन्दु प्रवेशिसुवुदु महाभाग्यवॆन्दु आदरिसि सन्नुष्टरादरु.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+Tirumaṅkai Āḻvār was so steeped in the enjoyment of the Lord in His Arcā (Iconic) manifestation in the ‘Līlā Vibhūthi’ (Sportive Universe), easily worshipped in His image form of exquisite charm, that he even ridiculed the idea of men aspiring for Heaven, like unto the senseless pursuit after the flying crow, letting go the rabbit on hand. And so, there lies the special charm in this abode of ours. It is this aspect that made the denizens in Heaven wonder how the men from Earth did at all go over to Heaven and if they did, it Was only due to the former’s great, good fortune. While this is how the Celestials, engaged in the perpetual service of the Lord in that heavenly setting, and the sages, absorbed in the contemplation of His innumerable auspicious traits, reacted to the entry into Heaven of the new-comers, the ‘Nityas’, the Eternal Angels, holding key positions in the governance over there, invited the newcomers to take their places straightaway. For example, senāpathi, the Premier Chamberlain to the Lord, would hand over his baton, the symbol of his vast authority, a gracious gesture indeed! This was because the new-comers were looked upon, by them al), as their very masters, the hot-favourites, the vassals of Vaikunṭanātha [Vaikuṇṭhanātha] (Lord of Heaven), in deep love with Him. These new-comers and the denizens, already in Heaven, thrive alike on divine service and it is this very service that is being offered now by the latter to the former.
 </details>
 </details>

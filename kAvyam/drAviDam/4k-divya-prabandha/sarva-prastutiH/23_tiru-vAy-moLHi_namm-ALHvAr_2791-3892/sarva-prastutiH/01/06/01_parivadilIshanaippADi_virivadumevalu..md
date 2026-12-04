@@ -33,6 +33,20 @@ and not be separated from him:
 
 क्लेशगळिल्लद सर्वेश्वरनन्नु स्तुतिसि स्वरूपविकासवन्नु पडॆयबेकॆम्ब आसक्तियुळ्ळवरे, सर्वेश्वरनन्नु अगलुव रीतियिल्लदन्तॆये उत्तमवाद तीर्थवन्नु समर्पिसि, अदर तरुवाय् \(नीवु\) समर्पिसतक्कद्दु धूप मत्तु हूवन्ने. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+सङ्गाय पूर्णविभवं निरवद्यमीशं  
+ज्ञानादिपूर्तिमपि चेत्परिलब्धुकामाः । यूयं त्वनन्यशरणा भवताद्य बाथं धूपं च पुष्पमपि तत्र समर्प्य तीर्थेः ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Ye zealous seekers of salvation, rise to your full stature,  
+Singing the praise of our griefless God;  
+Serve Him with water pure, seeking no personal good,  
+Burn incense before Him and flowers do offer.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_२८४६ - ०१</summary>
@@ -119,7 +133,7 @@ and not be separated from him:
 (उळ्ळादार् उळ्ळत्तै उळ्ळमागक् कॊळ्ळोमे) (तिरुमॊऴि ११।७।६) “इप्पडि अनुसन्धियातारुटैय ह्रुदयत्तै ह्रुदयमाक निऩैत्तिरोम् नाङ्गळ् पदिऩ्मरुम्” ऎऩ्ऱु तम्मैयॊऴिन्द आऴ्वार्गळैयुम्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
 
@@ -142,6 +156,7 @@ and not be separated from him:
 [[P143]]
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
 
@@ -149,7 +164,6 @@ and not be separated from him:
 
 + पक्षपात से रहित, निर्दोष- कल्याण गुणाश्रय भगवान् का, अश्रुपात पूर्वक गानकर विकास रूपी फल प्राप्ति हेतु कटिबद्ध हे सज्जनो ! प्रभु को परिशुद्ध जल, चाहे जो पुष्प एवं धूप समर्पण करना ही उनकी पयाप्त पूजा है ॥ १ ॥
 
-</details>
 </details>
 
 <details><summary>Rangaswami - ईडु (en)</summary>
@@ -251,5 +265,22 @@ By hearing the above mentioned statement of Śrī Parāśara Bhaṭṭar, Nañj�
 परिवदिल्। ईऩमाऩ त्रव्यङ्गळै समर्प्पित्तल् ऎम्बॆरुमाऩुक्कु ऒरु कुऱैयै उण्डुबण्णुमॆऩ्बदिल्लै। अवऩ् हेयप्रत्यऩीदऩ्। इङ्गे परिवु तुयरमॆऩ्ऱदु ऒरु हेयमुमिल्लैयॆऩ्ऱु कुऱिक्कवाम्। परदुक्क तुक्कित्वम् ऎऩ्गिऱ तुक्सम् पगवाऩुक्कु इरुक्क तुक्कमे इल्लैयॆऩ्ऩलामो ऎऩ्ऱु नवीऩमाग ऒरु केळ्वि केट्टु, इदु तयैयॆऩ्ऱ महागुणमागैयाल् कूडुम्; तुर्गुणमे अवऩुक्किल्लै ऎऩ्ऱु विडैयळिप्पर्। तयैयावदु पिऱर् तुक्कत्तै ळहियामै, अदावदु अदऩै निवर्त्तिप्पिक्क विरुम्बुगै ऎऩ्ऱु सर्वदर्सऩङ्गळिलुम् इसैन्ददाम्। अदु तुक्कमऩ्ऱु। अवदारत्तिल् ऎम्बॆरुमाऩुक्कुत् तोऩ्ऱुम् तुक्कमॆल्लाम् अबिनयम् मट्टुमे अल्लदु उण्मैयल्ल ऎऩ्बदुम् सर्व सम्मदम्। तुक्कमॆऩ्बदऱ्कु प्रदिगूलमाय्त् तोऱ्ऱुमदु ऎऩ्ऱदु। पॊरुळ्, अवऩवऩुक्कु प्रदिगूलमाय्त् तोऱ्ऱु मदु अवऩवऩुक्कु तुक्कमागुम्। ऎम्बॆरुमाऩुक्कुप् पिऱर् तुक्कत्तिऩ् अऩुबवम् उण्डागिऱदे, अदु अवऩ् इष्टप्पडामल् अवऩुक्कु उण्डागादु। अवऩुक्कु अदु इष्टमागिल्, अऩुगूलमाऩदु अवऩुक्कु अदॆऩ्ऱदायिऱ्ऱु। आग अदऱ्कु अवऩैप्पऱ्ऱि तुक्कत्वम् कूडा। ‘स्वानिष्टं नेश्वरे हि प्रसजति न परानिष्टम् अस्य प्रतीपम्’ 'स्वानिष्टम् नेच्वरे हि प्रसजदि न परानिष्टम् अस्य प्रदीबम्' ऎऩवरुळिच् चॆय्ददु काण्ग। तऩदु तुक्कमुम्, पिऱर् तुक्कत्तै अदु नीङ्ग वेण्डुमॆऩ्गिऱ नोक्कम् मिगवायिरुन्दु काण्बदुम् कण्णीर् पॆरुक्कुप् पोऩ्ऱवऱ्ऱिऱ्कुक् कारणमाम्। अन् निलैयैप् पऱ्ऱि अदै तुक्कमॆऩ्गिऱ सॊल्लाले आगुबॆयराक्किच् चॊल्वदु। आगच् चिऱिदुम् ऎम्बॆरुमाऩुक्कु तुक्कमिल्लै ऎऩ्बदे मुऩ्ऩोरॆल्लोरुम् कॊण्डदाम्। परिवदु = पक्षबादम्। अदिल्लाद ऎऩवुमुरैप्पर्।- ईसऩै। पुऱम्बे ऒरुवऩुक्कु विरुन्दिडुसैयागिल्, ऎऩ्ऩ कुऱै सॊल्लप् पुगुगिऱाऩो ऎऩ्ऱु पच्चै तेडि विरुन्दिडुम्बडियाम्। पिदावुक्कु विरुन्दिडुमाबोले इदुवागैयाल् कवलैक्कु इडमिल्लै यॆऩ्ऱबडि। पाडि विरिवदु'। पाडि ऎऩ्बदै नाऩ्गाम् अडियिल् पुरिवदु ऎऩ्ऱदोडु, अल्लदु उऱुवीर् ऎऩ्ऱदोडु सेर्प्पदै विट्टु, विरिवदॆऩ्ऱ अडुत्त सॊल्लोडु इयैत्तले सर्व सम्मदम्। मोक्षत्तिल् सॆय्युम् सामगागाऩत्तै अदऱ्कुप् पॊरुळाक्किऩर्। आग विरिवदु ऎऩ्बदऱ्कु ळ्वबाव विगासम् पॆऱुवदॆऩ्ऱु उरैगारर् सॊऩ्ऩ पॊरुळागिल्, पाडि ऎऩ्ऱ विऩैयॆच्चम् समान कर्त्त्रुत्वत्तै मट्टुम् मॊऴिवदु; पाडुवदु मुऩ्ऩे, स्वरूबा विर्प्पावम् पिऩ्ऩे ऎऩ्ऩक् कूडामैयाल्। इऩि साक्षात् स्वामियरुळियबडि विरिवदावदु पऱ्पल कैङ्गर्यङ्गळैच् चॆय्वदॆऩ्ऩिल्, पूर्वोत्तर कालमुम् कूडुम्। पाडुवदिलुम् विरिवदिलुम् मेल् कॊळ्ळत्तक्कदाम्। पिरिवगै पिरिगिऩ्ऱवगै- पिरिदल्। ऎम्बॆरुमाऩिडम् एदो पलऩ् पॆऱ्ऱुप् पिरिगिऩ्ऱवर्गळ् इडुम् त्रव्यङ्गळिले तरादरम् अवऩ् पार्क्कवुम् सॆय्वऩागिलुम्, अवऩैये पऱ्ऱिऩार् विषयत्तिले अव्वाऱिल्लैयॆऩ्ऱबडि। अल्लदु अवदारिगैयिऱ् सॊऩ्ऩबडि अगलुदल् वेण्डा। आरादिक्कवुम् अणुगुङ्गळॆऩ्ऱदाम्। नन्नीर्। 'अन्यत् पूर्णादपां कुम्भात् अन्यत् पादावनेजनात् । अन्यत् कुशलसंप्रश्नात् न चेच्छति जनार्दनः ॥' ऎऩ्ऱदु काण्ग।  
 तूय्। सिल अर्च्चगर्गळ् अर्क्यम्, पात्यम्, आसमऩीयम् ऒव्वॊऩ्ऱु समर्प्पिक्कुम् पोदुम् इडैयिडैये सुत्तोदगत्तिऩाल् उत्तरणियै सोदिप्पदाग वैत्तु सुत्तोदग पात्तिरत्तिलुम् मऱ्ऱ पात्तिरङ्गळिलुम् विरैविल् तोय्त्तिट्टु समर्प्पिक्किऩ्ऱवराय् ऎङ्गुम् नीर् इरैत्त वण्णमाय् एदो सॆय्वर्। अदुवुम् अवऩुक्कु पक्तियोडु वरुमागिल् पोक्यमाम्। (१)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र परिवदु इल्- दुःखवु इल्लदन्तॆ माडुव, ईशन्य-सर्वॆश्वर `नन्नु, पाडि-स्तोत्रदिन्द गानमाडि, सिरिवदु-आनन्द बाष्पादि सूचित वाद स्वरूपज्ञानविकासवन्नु, नोवल्-हॊन्दुवुदरल्लि, उवीर्- आसक्तियुळ्ळवरे, पिरिदक्कॆ - प्रयोजनारपररागि (वैमुख्यदिन्द) बिट्टु होगोणवु, इ-इल्लदन्तॆ, नल्‌ नीर्-परिशुद्धवाद तीर्थ वन्नु, तूय्-चॆल्लि (समर्पिसि, पुरिवदुवुम्- (अदरमेलॆ) समर्पि सल्पडतक्कुदु, पुकै पूवे-धूपवू पुष्पवू मात्रवे 
+64
+
+ता॥ चेतनर दुःखवन्नॆल्ला परिहरिसुवन्तह सर्वॆश्वरनन्नु गान रूपवागि सङ्कीर्तनमाडि, स्वरूप ज्ञानविकासवं पडॆयलु आसक्ति युळ्ळवरे ! नीवुगळु प्रयोजनारपररागि अन्यत्र होगदॆ भग वन्ननन्ने आराधिसलुद्युक्तरागि, (अर्घपाद्यादिगळिगागि तीर्थवन्नु समर्पिसि अनन्यर धूपवन्नू पुष्पवन्नू समर्पिसिदरॆ निम्म उज्जि वनक्कॆ इष्टॆसाकागिदॆयॆन्दु तात्पर. (श्री भगवन्नन आराधनवु कष्ट साध्यवॆन्दु भ्राप्तरागदॆ नीवु इष्टु मट्टिगॆ माडिदरू अवनु सन्नुष्ट नागुवनॆन्दु भाववु )
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) This song is addressed to the seekers of salvation who should naturally rise to their full stature through complete expansion, rather, realisation of their true or essential nature.
+
+\(ii\) Being the repository of innumerable auspicious traits, a veritable fountain of inexhaustible bliss, the Lord is naturally free from grief of any kind, on His own. But then, He grieves over the woes of His countless subjects and this trait of commisseration with the miseries of others, with a complete sense of identity and deep compassion for them, is indeed praiseworthy. Actually, this heads the list of many good qualities noticed in Śrī Rāma by the Citizens of Ayodhyā and enumerated by them in King Daśaratha’s court. Even so, the question is asked, why the Almighty Lord who can jolly well quell all our miseries in no time, should grieve for us, as we weaklings do, merely expressing our grief over the miseries of others, being incapable of giving them any kind of relief. This erroneous impression can be set at naught if we take into account our own every day experience, the parents feeling distressed over the sufferings of the young ones, notwithstanding the active steps taken by the former promptly to administer the requisite relief to the latter. Draupati, in dire distress, was no doubt prevented from getting disrobed due to the plentiful supply of clothes arranged for by Lord Kṛṣṇa, and yet, He cried out His heart, lamenting that He remained a debtor unto Draupati, having failed to be present at the scene of the dastardly occurence and worse still, having failed to avert the incident altogether. When Gajendra, the elephant raised a piteous alarm for succour at the end of a titanic struggle with its mighty opponent, the crocodile, the Lord went post-haste to the scene of distress and retrieved the elephant. All the same, the Lord very much repented that He had not rushed to Gajendrā’s aid much earlier.
+
+\(iii\) Serving the Lord who is but our Father, should by-no-means be difficult, seeing that the son need have no qualms nor be fastidious and fretsome, in regard to the food served to his own father, by virtue of the natural bonds of Kinship and mutual concern. Discoursing on this song, Śrī Parāśara Bhaṭṭar pointed out that the text of the song bears cut that no flower is taboo, and in the name of burning incense, as part of worship, even waste wooden chips from the carpenter’s chisel could be burnt and smoke raised therefrom. There is no specification, as such, regarding the flower to be offered and the incense to be burnt. When his stalwart disciple, Nañcīyar, observed that there is a śāstraic injunction against the use of the flower, known in Samskṛit as ‘Kar ḍakārika’, for the Lord’s worship, Bhaṭṭārya elucidated that the injunction in question is solely weighted in favour of the worshipper, to eliminate the risk involved in plucking this flower from its thorny plant.
 </details>
 </details>

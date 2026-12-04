@@ -36,6 +36,23 @@ because you don’t want me to wait to see him.”
 
 सम्बन्धवू इल्ल.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+भक्तानामपहृच केशवविभुर्नारायणो माधवो  
+गोविन्दः परमः प्रभुः किल हरिर्वैकुण्ठ इत्येव च । स्तोताऽहं बहुनामभिश्व ! हरिणा त्यक्तोऽस्मि ! रूपं निजं साऽयं नैव च दर्शयेद्यदि शेर्पा ! मात्रालिसङ्गो न मे ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Ye, elders, with fragrant locks, flower-bedecked, Ye, my mates.  
+His names, my Lord has made me cry out,  
+As Māl, Ari, Kēcavaṉ, Nāraṇaṉ, Cīmātavaṉ, Kōvintaṉ, Vaikuṇṭaṉ, and so on,  
+But of Him no trace could I see; what shall be done?  
+Till the end of time, struggle shall I, on and on  
+And see Him, sure and certain, let me swear,  
+There’s indeed no link ‘tween you and me I am sure.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३५८० - ०७</summary>
@@ -68,7 +85,7 @@ because you don’t want me to wait to see him.”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
 
@@ -83,6 +100,7 @@ because you don’t want me to wait to see him.”
 [[P233]]
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
 
@@ -90,7 +108,6 @@ because you don’t want me to wait to see him.”
 
 + हे व्यामोहम्वभाव ! (प्रेमी) हे हरि ! हे केशव ! हे नारायण ! हे माधव ! हे गोविन्द ! हे वैकुण्ठ ! इस प्रकार निरन्तर पुकारने वाली मुझे बनाकर, फिर ( जल से मछली की तरह) अपने से अलग करके पश्चात् अचेतनवत् छोड़कर, पुनः किसी भी प्रकार से अपना विग्रह और वासस्थान का सूचक कोई चिह्न भी वे नहीं दिखाते । सुगन्धित पुष्पों से अलंकृत केशपाश वाली हे माताओं तथा मेरी सखियों ! एक भी चिह्न न देखने वाली मैं क्या करूँ ? मैं शपथ कर कहती हूँ कि बहुत काल बीत जाने पर भी, दर्शन करके ही रहूँगी । ( मुझे अपने निश्चय से विचलित करने वाली ) आप लोगों से मेरा कोई भी नाता नहीं है ॥ ७ ॥
 
-</details>
 </details>
 </details>
 
@@ -137,5 +154,23 @@ because you don’t want me to wait to see him.”
 इडै इल्लै। -उऱविल्लै।  
 माल् अरि ऎऩ्ऱ सॊऱ्कळ् सर्वमूर्त्तिक्कुम् पॊदुवाऩवै सादु परित् राणम् तुष्ट शिक्षणम् ऎऩ्ऱ पॊरुळै अडैवागक् कूऱुम्। केसवऩ् ऎऩ्ऱदु मयिर् मुडियऴगुम् प्रह्मरुत्तरादिगळुक्कुम् मेम्बट्ट तऩ्मैयुम् काट्टुम्। नारणऩॆऩ्ऱ सॊल् वात्सल्य स्वामित्वादि कुणक्कडलॆऩ्ऩुम् मादवऩॆऩ्ऱ सॊल्ले मा ऎऩ्गिऱ लक्ष्मियिऩ् तवऩ् केळ्वऩॆऩ्ऱ पॊरुळैक् कूऱुवदायिरुक्क सी ऎऩ्ऱ सॊल् ऎल्लात् तिरुनामङ्गळैविड इत् तिरुनामत्तिऱ्कुच् चिऱप्पैक् काट्टुम्। अच्चिऱप्पुम् पिराट्टिक्कु नादऩॆऩ्ऱ पॊरुळैप् पऱ्ऱिये। ‘श्रत्तया अदेवो तेवत्वमश्नुदे' ऎऩ्ऱु अवळाले अवऩुक्कु ऎल्ला मेऩ्मैयुम् इऩि अवऩ् श्रीक्कु श्रीयायिरुन्दु श्रीक्कु नादऩुमागिऱाऩ् ऎऩ्ऩ नी मादवऩॆऩ्ऱदॆऩ्ऩलाम्। यदुवंसमाऩ मदु वंसत्तिल् तोऩ्ऱियदाल् मादवऩ्; श्रीयुडऩ् सेर्न्द मादवऩ्; क्रुष्णावदारत्ताल् पॆरुमैयडैन्दवऩॆऩ्ऩलुमाम्। कोविन्दऩॆऩ्ऱु अवऩुक्कु मण्णुलगिलुळ्ळ अऩ्बैक् काट्टुगिऱदु इप्पडिप्पट्टवऩ् यार्? परञ्जोदियाऩ वैगुन्दऩ् ऎऩ्गिऱदु मेले। सुवडुम्। सित्रगूडत्तिल् पुगैयैक् कण्डु रामाच्रममॆऩ्ऱु ऱु परदाऴ्वाऩ् अऱिन्दबडि अवऩुळ्ळ विडमॆऩ्ऱु निर्णयम् सॆय्य ऒरु सुवडुम् काण्बिक्किऱाऩल्ल ऩॆऩ्ऱदु
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र माल्-आश्रितरल्लि वत्सलनागियू, आरि अवर पापहरनागियू इरुव, केशर्व-रम्यवाद केशपाशवुळ्ळवनू, नारर्ण नारायणनू, श्रीमादर्व-लक्ष्मीनाथनू, गोविन्९ - गोपालकनू, वैकु परमपदनाथनू, ऎनु ऎनु ऎन्दु अनेकावृत्ति हेळि, ओलम् इ- कूगिकॊळ्ळुवन्तॆ, ऎन्नै पण्णॆ-नन्नन्नु माडि, विट्टु इट्टु कै बिट्टु होगुवन्तॆ माडि, ऒनुम्- ऒन्दु प्रकारदल्लि, उरुवुम् - तन्न 
+276 
+अष्टम शतक. 
+रूपवन्नू, शुवडुम्-गुरुतन्नू, काल्टा-तोरिसुवुदिल्ल. एलम्- सुगन तैलवन्नू, मलर्- पुष्पगळन्नू धरिसिरुव, कुल्-केशगळुळ्ळ, अमार् काळ्-जननियरे !, ऎन्नुडै तोयर् काळ्-नन्न सखी 
+जनरे !, ऎण्णॆकॆय र्के-एनुमाडलि ?, कालकालम् शॆनुम्- अनेक कालवु कळॆदाग्यू अ-अवनमेलॆ आणॆये, कादु-काणुवुदु ; उडु-निम्मॊडनॆ ऎळ् इडै-नम्म सवु, इल्लॆ-इल्ल.
+
+ता॥ आश्रितरल्लि वत्सलनागियू अवर पापहरनागियू इरुव स्वामियन्नु केशव नारायण-श्री माधव-गोविन्न-वै कुण्णनाथ- ऎन्दु अनेकावृत्ति हेळि नानु कूगिकॊळ्ळुवन्तॆ माडि, कैबिट्टु होगुवन्तॆ नन्नन्नु इट्टु, अवनु ऒन्दु विधवागियू ननगॆ तन्न रूपवन्नू गुरुतन्नू तोरिसुवुदिल्ल. सुगन्न तैलवन्नू पुष्पगळन्नू धरिसिरुव जननियरे ! सखीजनरे ! नानेनु माडलि ? चिरकाल वादाग्यू अवनमेलॆ आणॆये काणुवुदु. निमगू ननगू समृन्यवु इल्ल.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) Even when the Lord keeps aloof, the subject cannot help pining for Him and uttering His sweet names, expressive of His auspicious attributes and wondrous deeds, as the sole means of subsistence. That is why Parāṅkuśa Nāyakī resent the advice tendered by her mates, not to attempt the unattainable but stay quiet. She would rather cut away from her kith and kin who can’t see eye to eye with her. (See the concluding para of the preamble to this decad) The Lord (Tirumāl) known to possess boundless love for His devotees, cannot keep away from them for long; He is Ari (Hari) the destroyer of all our sins which impede our union with Him; He is Keśava, whose dark, curly locks entrance the devotees and He should be fully aware that the Nāyakī would be musing over this sheer beauty, all the time; and then, He is Nārāyaṇā, of tender solicitude for the devotees, ‘Aśṛtavatsala’ and also ‘Mādhava’ (Cirīmātavaṉ) Who, by reason of His conjunction with the Divine Mother (Śrī), would never give up the devotees; He is Kōvintaṉ (Govinda) Who subserves those that take refuge in Him and all these qualities only go to embellish His transcendent glory as ‘Vaikuntaṉ’ residing in that super-eminent abode, known as Heaven.
+
+\(ii\) Although the Nāyakī called out the Lord’s names lustily, yet, He was nowhere in sight. When Bharata went to the forest to meet Śrī Rāma, the former could locate the latter’s residence with the aid of the smoke that shot up in the sky from the ritual-fire. But, in the Nāyakī’, case, currently there is no trace whatever of the Lord nor any clue regarding His whereabouts.
 </details>
 </details>

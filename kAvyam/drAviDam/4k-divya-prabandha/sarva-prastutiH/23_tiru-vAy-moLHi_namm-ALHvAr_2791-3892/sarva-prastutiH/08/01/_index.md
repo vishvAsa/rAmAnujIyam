@@ -4,6 +4,14 @@ title = "+०१ तेविमारावार् तिरुमगळ्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+श्र्याद्यैः पत्न्यादिमत्त्वाद् रघुयदुकुलयोरुद्भवात् स्वाश्रितेच्छा-  
+धीनेहाविग्रहत्वात् सकलचिदचितामन्तरात्मत्वभूम्ना ।  
+स्वामित्वात् स्वाश्रितावेध्यखिलगुणतया ज्ञानिनामप्यदुःख-  
+स्थानेच्छापादनाद्यैर् हरिरकथि परं दर्शनेच्छोः सुदृश्यः ॥ (8-1) 92
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 आद्येऽष्टमस्य शतकस्य यथेष्टसिद्धिम्  
@@ -19,7 +27,7 @@ title = "+०१ तेविमारावार् तिरुमगळ्"
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००, प्रवेशम्)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - १</summary>
 
@@ -33,6 +41,7 @@ title = "+०१ तेविमारावार् तिरुमगळ्"
 [^1_0_2]: आभिमुख्ये नोज्जीवनमजानताम् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - १</summary>
 
@@ -45,5 +54,11 @@ title = "+०१ तेविमारावार् तिरुमगळ्"
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+In the last decad, the Āḻvār longed for the pleasure of singing Tiruvāymoḻi before the Divine couple at Tiruvāṟaṉviḷai and rendering unto Them other kinds of service as well. But then, the project did not get off the ground and non-fulfilment of his cherished desire made the Āḻvār grow sceptical of the Lord’s bonafides and His ability to concede the wish of His devotees. This doubt is expressed in this decad.
+
+The Āḻvār feels vexed that he has been thwarted from achieving his desired objective even under the most propitious circumstances. The Divine consorts are beside the Lord, reclining on the serpentbed at Tiruvāṟaṉviḷai, ready to grant him audience and the ‘Nitya Sūrīs’ are also around; the Lord is omnipotent and can easily meet the aspirations of the devotees by assuming any Form, suited to the purpose and on his part, the yearning is much-too-deep. And yet, the Āḻvār could not achieve his objective, giving rise to frustration that casts doubts in his mind as to whether the well-known traits of the Lord such as His readiness to respond to the requests of His devotees, looking upon their woes as His own, in the sense that they are but His modes etc., have become ineffective, because of him. This was precisely how Sītā bemoaned her miserable lot during her captivity in Laṅkā, seriously suspecting Śrī Rāma’s intentions and inclinations towards her. As a matter of fact, the saint, subsist solely on the sweet contemplation of the Lord’s auspicious traits and once this vital communication is cut out, they will just cease to exist. The Lord apprehended that the Āḻvār, sunk in despair under the delusion that the Lord’s auspicious traits have dried up, might collapse altogether and, therefore, set at naught his doubts by calling upon him to ponder over all that He had done for him earlier and assuring Him of the due fulfilment of whatever He intended to do further for him. Thus consoled, the Āḻvār feels elevated from the erstwhile depression.
 </details>
 </details>

@@ -4,6 +4,14 @@ title = "+०४ वार्कडावरुवियानैमामलै
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+दुर्दान्तेभेन्द्रभङ्गात् शुभनिलयतया साम्यतश् चेतरेषां  
+स्वायत्तत्वेन भानात् श्रितहृदि सततं देवतद्द्वेषिसङ्घे ।  
+मित्रामित्रत्वयोगाज् जगदुदयकृतेर् देवतात्मत्वमुख्यैः  
+श्रीमान् वैकुण्ठनाथः श्रितविहितसमग्रत्वभूमाऽन्वभाषि ॥ (8-4) 95
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 क्षेमं स्वशौर्यम् अधिकं विमतैर् अधृष्यं  
@@ -14,7 +22,7 @@ title = "+०४ वार्कडावरुवियानैमामलै
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००, प्रवेशम्)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ४</summary>
 
@@ -28,6 +36,7 @@ title = "+०४ वार्कडावरुवियानैमामलै
 [^4_0_4]: ("न समं युद्धमित्याहुः...")
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ४</summary>
 
@@ -39,5 +48,22 @@ title = "+०४ वार्कडावरुवियानैमामलै
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+The Lord’s presence, in this dark land, alone and unaided, excited the reasonable fear of the Āḻvār that the worldlings would approach Him only to achieve their own selfish ends, with little or no care or love for Him. No doubt, the Lord allayed the Āḻvār’s fears, as we saw towards the end of the last decad. Still, the Lord has a lingering doubt that, in the exuberance of the Āḻvār’s love for Him, he might once again entertain similar fears about His safety and feel agitated. And so. He wanted to dispel the Āḻvār’s fears, with no chance whatever of their revival and revealed unto him His invulnerable abode in Tirucceṅkuṉṟūr Tirucciṟṟāṟu (in present Kerala State), out of bounds to the ungodly, attended by the mighty band of three thousand Vedic scholars, full of devotion. As a further precaution, the Lord also exhibited unto the Āḻvār, His wondrous deeds revealing His extra-ordinary strength and valour. With his fears thus eradicated *in toto*, the Āḻvār could whole-heartedly enjoy in this decad the Lord’s exquisite beauty.
+
+A striking parallel to this can be found in Lord Rāma’s exhortation to Sugrīva, the monkey king, by way of dispelling his fears regarding Vibhīṣaṇa’s admission into their camp. In the heated debate that was going on, opposition to the grant of asylum to Vibhīṣaṇa was mounting high. Interveningin the debate, the Lord asserted, *inter alia*, that He could, if He liked, destroy the Rākṣasas all the world over (not merely those in Laṅkā) with the mere tip of His thumb. This was enough to root out Sugrīva’s fears about the possible ill-effects of granting asylum to Vibhīṣaṇa, come down from Rāvaṇa’s Laṅkā.
+
+The reassured Sugrīva, the erstwhile leader of the opposition in the debate that preceded, exclaimed:
+
+> “Oh, Rāma, You have a thorough mastery over the subtleties of Dharma;
+> as the Protector of the entire universe, your creed is to instil
+> happiness in one and all and it is indeed praiseworthy. I am now quite
+> clear in my mind about the bonafides of Vibhīṣaṇa and it is but meet
+> that I myself go up to him, anchored in the mid-air, and bring him
+> here.”
+
+While Śrī Rāma quelled the fears of Sugrīva and others in His camp by a mere utterance, as above, Lord Kṛṣṇa set at naught the grim fears of the on-lookers through actual demonstration of His immense strength, making mincemeat of the monstrous wrestlers, set up by Kaṃsa, in no time.
 </details>
 </details>

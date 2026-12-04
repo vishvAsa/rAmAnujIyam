@@ -33,6 +33,24 @@ and let us praise Māyan, our god who likes to rest on the snake bed.
 
 होगोण प्रवेशिसोण.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+श्रीमत्केशवनामकीर्तनकृतां सर्वार्तिनाशो भवेत् ! क्रूरा हिंसनतत्परा यमभटा नैवोपसर्पन्ति तान् ।  
+‌  
+दशमशतकम् |  
+तस्माद्यूयमनन्तशायिपुरमेवाद्य स्वयं प्राप्नुत क्षेत्रः पुष्पवनान्वितैः परिनृतं, शेते च यत्राच्युतः ||
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Right this day shall we enter holy Aṉantapuram  
+In whose ponds and ḷḷelds fertile do merry bees hum.  
+Where the Lord reposes lovingly on His serpent-bed;  
+Your entry into the holy city, Yama’s agents dare not impede,  
+Though they are known to torment continually; if we do but utter  
+The holy name, ‘Kēcava’, all our sins shall forthwith disappear.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३७९४ - ०१</summary>
@@ -63,7 +81,7 @@ and let us praise Māyan, our god who likes to rest on the snake bed.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
 
@@ -97,6 +115,7 @@ and let us praise Māyan, our god who likes to rest on the snake bed.
 [^footnote_X]: नित्य-सूरिभिः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
 
@@ -104,7 +123,6 @@ and let us praise Māyan, our god who likes to rest on the snake bed.
 
 + 'केशव' इस नाम का उच्चारण करने पर सब दुःख दूर हो जायेंगे; क्रूर कार्य करने वाले यमराज के भट भी समीप नहीं आ सकेंगे । विषधर शेष की शय्या पर सादर शयन करने वाले, सर्वेश्वर का निवासस्थान, गुञ्जार करते भ्रमरों से युक्त तटाकों और खेतों से परिवृत तिरु अनन्तपुर नगर में आज ही प्रवेश करो ॥ १ ॥
 
-</details>
 </details>
 </details>
 
@@ -154,5 +172,21 @@ and let us praise Māyan, our god who likes to rest on the snake bed.
 आगवे केसवा पुरुषोत्तमा किळर्सोदिया ऎऩ्ऱाऱ्पोऩ्ऱ सॊऱ्कळ् नरगबडर्गळै तूरविलक्कुमळवुक्कु मेऩ्मै वाय्न्दऩवागैयाल् नाम् इडैयू ऱिऩ्ऱित् तिरुवऩन्दबुरम् पुगवामॆऩ्ऱबडि।  
 कूऱ्ऱिऩ्दमर्गळुम्। पट्टर् तिरुवूऱ्ऱङ्गरैयिले पेरोलक्कमायिरुक्क, 'सन्द्यागालम् वन्ददु' ऎऩ्ऱु सिलर् विण्णप्पम् सॆय्य, 'नाम् पॆरुमाळ् अऴगिले तुवक्कुण्डु इऩ्ऱॊरु नाळ् कर्त्तव्यत्तिले अऱ्पम् तवऱि निऩ्ऱो माऩाल् इदु कुऱ्ऱमागि यमऩ्गेट्कुमो' ऎऩ वरुळिऩारॆऩ्बर्-
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र! केशवा ऎन्न - केशव ! ऎन्दु करॆयलु, इडर् आय ऎल्ला-दुःखगळॆल्लवू, कॆडुम् – शान्नवागुवुवु. नाळु-प्रति दिनवू कॊडुविनै तॆय्यम् - महा क्रूर कृत्यगळन्नु माडुव र्कतम‌ कळु' - यमन भटरू, कुलु ककिल्लर्-समीपक्कॆ बरलाररु. (आदुदरि०द एडम् उडै-विषवुळ्ळ, अरविल्-सर्पवाद केषनल्लि, पळ्ळि विरुमैर्ना-शयनवन्नु अपेक्षिसिरुव स्वामिय, शुरुमु अलम् – भ्रमरगळु स्टेच्छॆयिन्द हाडुत्तिरुव तडम् उड्डॆ - पुत्रोद्यानगळुळ्ळ, वयल् - क्षेत्रगळिन्द कूडिद, अनन्यपुर नकर्‌- अनन्तशयनवॆम्ब दिव्य देशवन्नु, इने - ई दिनवे, पुकुदुम् - प्रवेशिसिरि.
+
+ता। केशवनामसङ्कीर्तनदिन्द सकल दुःखगळू शानवागु वुवु ; क्रूरहृदयराद यमभटरू समीपक्कॆ बरलाररु. आदुद रिन्द भ्रमर गानदिन्द रम्यवाद उद्यानगळिन्द कूडिद क्षेत्रगळुळ्ळ अनन्य शयनवॆम्ब दिव्य देशदल्लि शेषशायियाद नम्म स्वामियु वास माडुत्तिरुवुदरिन्द आ दिव्यदेशवन्नु ई दिनवे प्रवेशिसिरि,
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) There could possibly be quite a few things, standing in the way of one’s entry into the holy city of Aṉantapuram, (Tiruvaṉantapuram, the capital of Kerala State) which the Āḻvār now longs to laud and enjoy. But then, the Lord’s names are handy enough to dispel the sins of the chanters of these names and thus remove all the impediments in the way of their achieving the desired objective. Among the several meanings, conveyed by the holy name ‘Keśava’, the one which would be most apt in the present context, is: the destroyer of the horse-shaped fiend, named Keśi, set up by King Kaṃsa to kill Kṛṣṇa, the Divine Child. ‘Keśi’, the demon, typifies enemies in general and the mere mention of the name of the Lord, denoting His destruction of just one enemy, that is, Keśi, is enough to destroy all our enemies, that is all our sins, that stand between us and the Lord. Did not the single offender (Rāvaṇa) bring on the destruction of his entire race? It needn’t, for a moment, be doubted whether the sins already committed could at all be wiped off, in this manner, without the sinners getting into the clutches of Yama's hordes, determined to put the former through the tortures of hell. Well, here is the magic,, namely, spelling the word “Keśava”, which at once keeps Yama’s agents out of bounds and there is no question of their coming anywhere near us. Here is a single remedy, the panacea for all ills and evils, unlike the scriptural prescription of different methods of atonement of different types of sins.
+
+\(ii\) Yama is, no doubt, the agent appointed by God for punishing the law-breakers, the laws being the Śāstras, with their decrees and injunctions. But those, who are engaged in the service of the Lord in His worshippable form, wrapt in ecstatic contemplation of the Lord exquisitely manifest in His image, will certainly be out of the purview of Yama’s punishment, if they departed from the punctual and rigid observance of the Śāstraic routine. This was clearly elucidated by the illustrious Bhaṭṭārya. one evening when Lord Raṅganātha was moving by the river-side, during one of the annual festivals, entailing excursions outside the holy city of Araṅkam. When a few of the Brahmin attendants expressed their intention to retire for performing the evening prayer (Sandhyāvandhana), Bhaṭṭārya observed:
+
+“Brothers, in our present occupation, namely, absorbing attention to our Sovereign Lord Himself, of exquisite charm, visibly present here, if we skip the religious routine, just this evening, know that we are occupied with the Law-Giver Himself. Surely, Yama will not construe this as a transgression and accuse us as lawbreakers, liable for punishment. Supposing a king holds court to hear reports of the financial working of the various departments of his kingdom and, in the course of hearing, adverse mention is made of a favourite of the king. If the king orders the reporter to skip over that particular item and pass on to the next, will the reporter thenceforward dare to revert to that item, deliberately skipped over by the king, and point the accusing finger at the king’s favourite? When we are here, busy with the king directly, what other business can draw us away from Him? All ordinary law is set aside before the Lord Who is the highest Law Himself”.
 </details>
 </details>

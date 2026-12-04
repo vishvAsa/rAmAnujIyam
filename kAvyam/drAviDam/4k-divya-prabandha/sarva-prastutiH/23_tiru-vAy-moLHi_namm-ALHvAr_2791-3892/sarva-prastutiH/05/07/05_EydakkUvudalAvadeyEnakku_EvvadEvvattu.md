@@ -36,6 +36,30 @@ I want to reach you: How can I call you to come?
 
 निन्नन्नु सेरबेकॆन्दु \(निन्नन्नु\) कूगि करॆयुवुदु ननगॆ साध्यवागुवुदे? याव शत्रुसमूहदल्लियादरू सेरिकॊण्डु कृत्रिमगळन्नु माडुवन्थ करिय रूपवुळ्ळस्वामिये, यज्ञायागादि कर्मगळन्नु नडॆसि कृतकृत्यराद भूदेवतॆगळु ऎडॆबिडदन्तॆ तिरुशिरीवर मङ्गळनगरदल्लि कैमुगियुवन्तॆ नडॆसुवुदक्कागि नॆलसिरुववने, आ आशॆयन्नु \(अदन्नु\) नानू सह कण्डुकॊण्डिद्देनॆ. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+ता. किमहं च साधन परस्सां त्वं हि मायाविनां मध्यॆ कृत्रिमचेष्टितोम्मदनिभ स्वामिन्नभूः ख्यातिर्मा । लोकेर्७ कृतकृत्यतामुवग च दिव्य वर्स शेषी श्रीवरमट्ट लाह्वयपुरे ! दृष्टं मया७पि स्वयम् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Oh, dark-hued Lord, it isn’t proper that I make any effort  
+To attain you; you would with the ungodly mingle and pervert  
+Their minds and get their brute strength cut out;  
+Adored by Brahmins who the vedic rituals have put thro,  
+Reside you do in Cirīvaramaṅkalam, well, I have seen it too.
+
+### Notes
+
+\(i\) *The Lord to the Āḻvār*: “You cry out as if You haven’t received any benefit from me; haven’t You been shown my Iconic Form in Cirīvaramaṅkai?”
+
+*Āḻvār to the Lord*: “Sire, I don’t deny that, but that is hardly enough for me. I do long for perennial service at Your lotus feet”.
+
+Īśvara (God) is the ‘Svāmi’ (Master) while the Cetana (Jīva, the individual Soul) is the ‘Svuṃ’ (Property). It is this fundamental relationship that gives rise to the inescapable obligation of the Master in regard to His property, a matter of personal gain for Him indeed. It is against this back-ground that the Āḻvār points out, in this song, the impropriety of the property trying to get at the Master; it should actually be the other way round.
+
+\(ii\) By sheer eloquence and fallacious arguments, the Lord did, as Buddha, pervert the minds of the ungodly Asuras, bent upon torturing and tormenting others, and beat them back. If these methods did not succeed, He would, in the last resort, mystify them and render them defunct by exhibiting His exquisite charm, vide detailed notes under V-10-4
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३३०३ - ०५</summary>
@@ -76,7 +100,7 @@ I want to reach you: How can I call you to come?
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
 
@@ -95,6 +119,7 @@ I want to reach you: How can I call you to come?
 [^7_5_3]: सर्वज्ञात् त्वत्तोऽपि, अहं जानामीति पोक्तिः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
 
@@ -102,7 +127,6 @@ I want to reach you: How can I call you to come?
 
 + पुरुषार्थ प्राप्ति के लिये मेरे द्वारा आप को पुकारना सम्भव ( स्वरूपानुरूप ) है क्या ? अशक्य प्रवेश वाले शत्रुसमूह में प्रवेश कर, उन के बीच में रहकर, कृत्रिम वचनों (बुद्धावतार लेकर वैदिक कर्मों में अश्रद्धा उत्पन्न करने वाले मोहक वचनों ) को बोलने वाले हे श्यामल श्रीविग्रह वाले मेरे नाथ ! भगवदाराधन करने में निष्णात ब्राह्मणों से व्याप्त वरमङ्गलनगर में, भक्तों के हाथों से सेवा सम्पादन करने के लिये आप विराजमान हैं, उस कैंकर्यवृत्ति को मैंने भी देखा है ॥ ५ ॥
 
-</details>
 </details>
 </details>
 
@@ -151,5 +175,16 @@ I want to reach you: How can I call you to come?
 कूवुदल् आवदे। कूव सक्तियिल्लै ऎऩ्ऩलुमाम्। कूवल् तगादॆऩ्ऩलुमाम् ऎव्वदु - ऎव्वण्णमाऩदु; आग ऎव्व = ऎव्वण्णमाऩ - तॆव्वर् पगैवर्। तॆव्, तॆव्वु - पगै, पगैवर्। तॆव्वत्तु - पगैवरिऩ् तिरळिऩ्; आसुर प्रक्रुदिगळिऩ् ऎऩ्ऱबडि। ऎव्वमॆऩ्ऱु कुऱ्ऱत्तिऱ्कुम् इगऴ्च्चिक्कुम् पॆयरुमाम्। उळाय् ऎऩ्बदऱ्कु उळऩाऩ नी ऎऩ्ऱ पॊरुळुम् पणिप्पर्। उरैगारर् तॆव्वत्तुळ् ऎऩ्ऱु पिरित्तुप् पिऱगु आयुमाय् पुत्तादि विक्रहम् पण्णिक् कलन्दु ऎऩ्ऱुरैत्तदाल् आय् ऎऩ्ऱु तऩिये कॊळ्वदाम्। अप्पोदु ऎदिरिगळुक्कुळ् पुगुन्दवऩाऩवऩाय्, अल्लदु पुगुन्दवऩागियुम् तेवर्गळुक्कु अऩुगूलमाय् ऎऩ उरैक्कलाम्। पदवुरैयिऱ् सॊऩ्ऩदुमाम्। सॆय्द वेळ्वियरावार् अनुष्ठितक्रतुशतः अनुष्टिद क्रदुसद: ऎऩ्ऩप्पट्ट प्रबऩ्ऩर् ऎऩ्ऱरुळिऩार् श्रीदेसिगऩ्। विदुः कृष्णं   
 ब्राह्मणाः विदु: क्रुष्णम् प्राम्मणा: ऎऩ्गिऱ वसऩत्तै निऩैप्पूट्टुम् वैयत्तेवरॆऩ्बदु। तेवर् कैदॊऴ ऎऩ्ऩामै तेवरऱा नगर् कैदॊऴ ऎऩ्ऱदाले अवर्गळिऩ् सेर्क्कैयाल् नगरिल् ऎल्लोरुम् कैदॊऴुगिऩ्ऱमै सॊऩ्ऩदागुम्। नगर् ऎऩ्बदु नगरिलुळ्ळार् ऎल्लोरैयुम् कुऱिक्कुम्। सित्तोबायमाऩ उऩ्ऩैये उबायमाक्कि पक्ति योगादिगळै उबायमाग अऩुष्ट्टियाद पॆरियोर्गळ् वसिक्कुमिडत्तिल् ऎऴुन्दरुळियिरुक्कुम् नी उऩ्ऩै ऎय्द ऎऩदु कूवलै ऎदिर्बार्त्तल् तगादु। इप्पडि तॆळिन्दुम् तऩिये उबायत्तैप् पऱ्ऱिऩाल् उऩदु कैदवङ्गळुक्कु उळ्ळाऩ तॆव्वरैप् पोले यावरॆऩ्ऱु तोऱ्ऱुम्बडि उबायान्दरत्तिलुळ्ळ वॆऱुप्पैक् काण्बिक्क ऎव्व तॆव्वत्तु इत्यादियाले विळित्तदु। उण्मैयिल् अवऩ् पक्तर्गळिडम् कैदवम् सिऱिदुम् सॆय्याऩ् ऎऩत् तॆळिविक्क कैदॊऴ विरुन्दायॆऩ्ऱुम् अरुळिऩर्। (५)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र॥ ऎनक्कु ननगॆ, ऎल्ल-साधनवागि हॊन्दलु, कूवुदल् अपेक्षिसि कूगोणवु, आवदे – उचितवो ? ; ऎव्व - याव याव विधवाद, दॆव्वत्तु-आसुरवर्गगळल्लू, आयुमाय - आवेशदिन्द नीनु प्रवेशिसि, निन्नु-निन्तु कै तवळ्-कृत्रिमगळन्नु (मायाचेष्टित गळन्नु), शॆय्युम्-माडुव, करुमेनि-श्यामलविग्रहवुळ्ळ, अम्माने स्वामिये !, कॆय्द वेळ्वॆयर्-अनुष्ठितवाद वैदिक करगळुळ्ळ, वैय 
+सप्तम दशक. 
+
+583 
+तेवर्-भूसुरराद महनीयरु, अ-अविच्छिन्नवागि वासमाडुव, शिरीवरम लनकर्-श्रीवरमलनगरवॆल्ला, कृतो निन्नन्नु सेविसु वन्तॆ, इरुन्साय् - बिजयमाडि इरुत्तीये !. नानु - नानू अदु आ निन्न स्थितियन्नु, कण्णॆने कण्डे इदेनष्टॆ,
+
+ता। ननगॆ साधनवन्नु पडॆयलु हीगॆ कूगोणवु उचितवो ? यावयाव विधवाद आसुरवर्गगळल्लि नीने आवेशिसि नाना (कृतिम) मायाचेष्टितगळन्नू माडुव नीलमेघश्यामलनाद स्वामियागिरु तीय वैदिक कानुष्ठानतत्परराद भूसुररु नित्यवासमाडुव श्री वरमङ्गलनगरवॆल्ला निन्नन्नु सेविसुवन्तॆ नीनु अल्लि बिजयमाडि इरुत्तीयॆ. इदन्नु नानू कण्डॆनष्टॆ !
 </details>
 </details>

@@ -32,6 +32,25 @@ they will live happily with their wives and children on the earth.
 
 विस्तारवाद विलक्षणवूआद मूरू लोकगळल्लू ताने व्यापिसिरुवन्तॆ तुम्बिद, अरळिद तावरॆयन्तॆ सुन्दरवाद कण्णुगळुळ्ळ स्वामियन्नु कुरितु, अन्दवागियू, तम्पागियू, इरुव कुरुहूरिनल्लिरुव शटकोपनु स्तोत्रमाडि हाडिद साविरपद्यगळ मालॆयल्लि ई हत्तु पद्यगळन्नु तिळिदु हाडुववरु तम्मतम्म पत्नीपुत्रादि मक्कळॊन्दिगॆ, उत्तमराद भागवतरिगॆ कैङ्कर्य वन्नु माडुव श्रेष्ठवाद पदवियॊन्दिगॆ अदरल्लि आसॆयुळ्ळ तम्म कुटुम्बदॊन्दिगॆ चॆन्नागि बाळु वरु. इदु ई हत्तुपद्यगळ फलश्रुति. \-०००-
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+त्रैलोक्येऽपि विचित्रदिव्यरचने सर्वत्रगं श्रीहरि कृष्णं पद्मविलोचनं हि रुकापुर्याशठारिः प्रभुः । स्तोतुं चाह सहस्रमुत्तममिदं भक्ता विदुश्चेत् स्वयं दाराद्यैर्दशकं भवन्ति भवनेष्वेवात्र भाग्यान्विताः ॥  
+इति श्री कल्किसिंह - भगवद्विरचितायां सहस्रगाथा - रत्नावल्यां  
+अष्टमं शतकं सम्पूर्णम् ॥  
+नवमशतकम् ।  
+अथ नवमशतके
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Those that are well-versed in these songs ten,  
+Out of the thousand uttered by Kurukūr Caṭakōpaṉ,  
+Adoring the Lord with lotus eyes, large and lovely, who pervades  
+All the three worlds with wholesome creeds,  
+Will as householders flourish, with fervour great,  
+To serve unremittingly the Lord’s devotees aright.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३६७२ - ११</summary>
@@ -81,7 +100,7 @@ they will live happily with their wives and children on the earth.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
 
@@ -105,14 +124,6 @@ _॥ इति श्रीमद्भगवद्विषये षट्त�
 
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
-
-भावार्थ — उपसंहार में, इस दशक का अभ्यास करने में समर्थ जन, इसमें वर्णित भागवत- शेषत्व को प्राप्तकर अपने परिकरों के सहित उन्नत जीवन का लाभ प्राप्त करेंगे; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
-
-+ 'भागवतशेषत्व ही परमपुरुषार्थ है' इस उत्तम रीति से युक्त तीनों लोकों में स्वतः व्याप्त, विकसित कमल के समान नेत्र वाले भगवान् को लक्ष्य कर, सुन्दर सुशीतल श्रीकुरुकापुरी के शठकोप- मुनि के द्वारा प्रसादित सहस्रगीति के अन्तर्गत इस दशक का पाठ करने वाले महानुभाव, विवाहित स्त्री और पुत्रों के सहित भागवत शेषत्व रूप श्रेष्ठ आचारसे विशिष्ट होकर, गार्हस्थ्य धर्मका अनुष्ठान करेंगे ॥ ११ ॥
-
-</details>
-
 <details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
 
 द्रविडोपनिषत्सङ्गतिः
@@ -129,6 +140,14 @@ _॥ इति श्रीमद्भगवद्विषये षट्त�
 दास्यं स्वं तस्य निष्ठां तदवधिमपि चाप्यष्टमे स्वेष्वपश्यत् ॥ ६२ ॥ **
 
 </details>
+</details>
+
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+
+भावार्थ — उपसंहार में, इस दशक का अभ्यास करने में समर्थ जन, इसमें वर्णित भागवत- शेषत्व को प्राप्तकर अपने परिकरों के सहित उन्नत जीवन का लाभ प्राप्त करेंगे; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
+
++ 'भागवतशेषत्व ही परमपुरुषार्थ है' इस उत्तम रीति से युक्त तीनों लोकों में स्वतः व्याप्त, विकसित कमल के समान नेत्र वाले भगवान् को लक्ष्य कर, सुन्दर सुशीतल श्रीकुरुकापुरी के शठकोप- मुनि के द्वारा प्रसादित सहस्रगीति के अन्तर्गत इस दशक का पाठ करने वाले महानुभाव, विवाहित स्त्री और पुत्रों के सहित भागवत शेषत्व रूप श्रेष्ठ आचारसे विशिष्ट होकर, गार्हस्थ्य धर्मका अनुष्ठान करेंगे ॥ ११ ॥
+
 </details>
 </details>
 
@@ -188,5 +207,77 @@ _॥ इति श्रीमद्भगवद्विषये षट्त�
 तिरुवाय्मॊऴि ऎट्टाम् पत्तु मुऱ्ऱिऱ्ऱु  
 आऴ्वार् तिरुवडिगळे सरणम्
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र नल्ल-विलक्षणवाद, कोळ् पाट्टु विस्तीर्णवाद प्रदेश वुळ्ळ, उलकङ्गळ मनुळ्ळु-मूरुलोकगळल्लि, र्ता निन- तानु पूर्णनागिरुव, अल्लि कमलक्कण्ण - विकसितवाद कमलगळन्तॆ नेत्रगळुळ्ळ स्वामियन्नु कुरितु, अम् तण् कुरुकूर्- रम्यवागि शीतळवाद कुरुकापुरिय, शडकोर्प - श्री शठारिमुनियिन्द, कॊल्लप्पट्ट - सङ्कीर्तितवाद, आयिरत्तु - सहस्रपद्य मालॆयॊळु, इवैयुम् पत्तुम् - ई हत्तु पद्यगळन्नु, वल्ला‌ळ् - बल्लवरु, 
+ई कॊण्ण पॆण्णॆ‌ मक्कळे - तम्म पत्नि पुत्रादि परिवारगळॊडनॆ, नल्ल पदत्ताल्-तदीय शेष साम्राज्य दॊडनॆ, मनैवार्-तम्मतम्म गृहगळल्लि चॆन्नागि बाळुवरु.
+
+ता॥ पिस्तीर्णवाद मूरुलोकगळल्लू व्यापिसि परिपूर्ण नागिरुव विकचकमलनेत्रनाद स्वामिय विषयदल्लि स्तुतिरूपवागि श्री कुरुकापुरिय शठारिमुनियिन्द रचिसल्पट्ट सहस्र पद्य मालॆ यॊळु ई दशकवन्नु बल्लवरु तम्म पत्नि पुत्रादि परिवारगळॊडनॆ तदीयशेष साम्राज्यदिन्द चॆन्नागि तम्मतम्म गृहगळल्लि बाळुवरु. 
+-(110x-2-2) 
+तां शेषतामपि तदीयतदीयसीमा - शेषत्व पठ्यवसितां पुरुषार्थ सीमाम् । आविष्यतां भगवता मुनिरात्मरुच्या- माचष्ट धिकृततदन्य पुमर्थम ॥ 
+दशमु दशक. 
+(2-ev-sa-811)- 
+377 
+व्यामुग्धत्वात् स्वकीये मलघनरुचा वामनन चाप नः त्याश्चरभावादहितनिरसनाल्लोकष्टा दिशः । अबौ कायित्व योगा तदुरिततेक्षातपुष्प काना ताकृष्टे यदास्यावधि विशदयतीत्याह नाथदास्यम् । इत्थं सरिर्दि र्दृशिविषयमय्यर्निस्सरेव लभ्यं स्वानां विश्लेषभोग्यं श्रीतविहित समग्र त्वभूतिं शठारिः । स्वापेहासव्यपेक्षं स्ववितरणपरं कृष्ण तं स्पष्टयन्नं दास्यं स्वं तस्य निष्ठां तदवधिमपि चापष्टने स्वष्टवश्य 
+(ई दशमदशकद सारांश) 
+ई हत्तनॆय दशकदल्लि श्री शठारिमुनिवररु भागवत शेषत्व वन्नु वर्णिसलु आरम्भिसि, भागवतर पादसेवॆये तैलोक्य साम्राज्यक्किन्त श्रेष्ठवॆन्दू, कैवल्यादिपदविगिन्त उत्कृष्टवॆन्दू, श्री वामनमूर्तिय भक्तरु नित्यसूरि समानरॆन्दू, भागवतरन्नु करणत्रयदिन्द अनुवर्तिसोणवे परमभाग्यवॆन्दू, अवरॊडनॆ भगवद्दु णानुसन्मानवे परमप्राप्यवॆन्दू, भगवदनुभवक्किन्त भाग वत संश्लेषवे परमानन करवॆन्दू, शेषशायियाद स्वामिय भक्तरे नित्य सेव्यरॆन्दू, दिव्यायुध धारियाद मन्मथजनकन दासानु दास चरमावधि दासरे संसेव्यरॆन्दू, अन्नह किरवृत्तिये नित्यवू उण्टागबेकॆन्दू निरूपिसि पत्नि पुत्रादि समृद्रूपवाद पठनफलवन्नू सूचिसि इरुत्तारॆ. 
+(ई अष्टमशतकद सारांश) 
+ई अष्टमशतकदल्लि- श्री शठारिमुनिवररु (1) भगवन्नन कल्याणगुणानुभवदिन्द तमगॆ अतिशयु निवृत्तवायितॆन्दू (2) तमगॆ संसारनैराश्यवु उण्टायितॆन्दू (3) नित्य मुक्त रू कूड 
+378 
+अष्टम शतक. 
+मङ्गळाशासनपररागि इरुवुदरिन्द तमगॆ भयनिवृत्ति यायितॆन्दू (4) तिरुच्चॆच्चु रिन स्वामियु तन्न गुणगळन्नु तोरिसि भय निवारणल्लिं माडिदनॆन्दू (5) बाह्य संश्लेषापेक्षॆयिन्द प्रत्यक्षानु भववे तमगॆ उण्टागबेकॆन्दू (6) तिरुक्कडित्तानवॆम्ब दिव्य देश दल्लि भगवनु (संश्लेषक्कागि) तनगॆ प्रत्यक्षनागलु सिद्धनादनॆन्दू (7) ई प्रत्यक्षसंश्लेषवु सत्यवॆन्दू (8) श्रियःपतियाद भगवन्तने तमगॆ मोहकरनाद सर्वस्वामियॆन्दू (9) तिरुप्पुलियूरॆम्ब दिव्यदेशदस्वामिये तनगॆ प्रियतमनाद नायकनॆन्दू (10) भगव दनुभवक्किन्त भागवत शेषत्ववे तमगॆ प्राप्यवॆन्दू क्रमेण हत्तु दशकगळल्लि निरूपिसि इरुत्तारॆ. 
+ई प्रकार ई अष्टमशतकदल्लि विरोधिनिवृत्ति प्रकारवु प्रतिपादितवागिदॆ. 
+श्रीमद्याथवशैलशैब्द रविणा श्रीळ सिं हात्मना श्रीमल्लेश्वर कृष्ण सन्निधिजुषा कल्याणपुरा मिह । सर्वॆषां जगतां तमश्यमयता कर्णाटवाह्या७धुना व्याख्यातं शतकं किला ममिदं गाधा सहस्र मुने 
+:: 
+ललितसरणिनावि कोमला दिव्यभावा 
+जयतु जगति टीका मेत्र कर्णाटाण्या । 
+शठरिपुमुनिगाधादिव्य साहसमाला- 
+विवृतिरमृतपूर्णा लोकसविनीयम् ॥ 
+दशम दशक. 
+सहसगाधारत्नावल्याख्या वाख्या मया कृता । गोर्वादे! शतकं तत्रचामं विवृतं शुभम् ॥ मम श्रीकल्कि सिंहस्य भक्ता भगवतो हरेः । शठारिवत स्वयं भोग्याः परमानन्द माप्पु युः ॥ 
+इन्तु श्री शठारिमुनिवर विरचितवाद तिरुवायॊटियॆम्ब 
+सुप्रसिद्धवाद सहस्रगाधात्मक- द्राविडदिव्य प्रबन्मद 
+ललितसरणियॆम्ब कर्णाटभाषटीकॆयोळ् 
+अष्टमशतकद व्याख्यानवु इल्लिगॆ सवर्णवागिदॆ. 
+श्रीमते शठपाय नमः श्रीमते कसिंहाय भगवते नमः 
+मक्कळं कलिसिंहाय श्रीमते परमात्मने । श्री शठारिमुनीन्हाय ! सर्वॆषामस्तु मक्कळम् ॥ 
+379 
+वॆ. बि, सुब्बय्य अण्ड् र्सस्, बॆङ्गळूरु सिटि,
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The Āḻvār invests all the three worlds with his remarkable fervour to serve the Lord’s devotees, which has become,as it were, a creed with him. This is the wholesome creed with which he invests all the worlds also. As Śrī Nampiḷḷai puts it, the worlds settled down to orderly thinking, good conduct and behaviour, only after the Āḻvār sang this decad (Tiruvāymoḻi).
+
+\(ii\) Far from getting vexed with the Āḻvār for his by-passing Him and getting into the domain of ‘Bhāgavata-śeṣatva’ (Service to His devotees), the Lord gazes at him in great wonderment, seeing that he pines for this creed of his to trickle down to his futur generations also. In the process, the Lord’s eyes get widened further still, making them even more attractive than before and inviting the Āḻvār to take due note of it and give expression thereto in this end-song.
+
+\(iii\) The benefit accruing to the chanters of this decad, as set out in this end-song, sounds rather queer. To get consigned to the life of a house-holder would seem like getting into some thing the Āḻvār has been abhorring all along, and detests in the very next decad (IX-I). The point to be emphasised here is, however, the merit attaching to ‘Gṛhastāśrama’, life as a virtuous householder, ably supported by members having the common objective of serving the devout with unremitting zeal and sincerity, such as that of Kūrathāḻvāṉ, Aṉaṉtāḻvaṉ and other savants. It is only family life which does not conform to this ideal, that needs to be condemned and eschewed. In ‘Īṭu’ there is, as usual, a juicy anecdote to reinforce the wholesome aspect of family life. The great Ācārya, Śrī Rāmānuja, set out on a pilgrimage to ‘Aṉaṉtacayaṉam’ (Trivandrum in Kerala State), accompanied by a large number of disciples. On the way, they halted at the residence of Celva Nampi, an ardent devotee of remarkable excellence, (vide also the 11th stanza of Periyāḻvār’s Tiruppallāṇṭu) at Tirukkoṭṭiyūr. Although Nampi was out of station, at that time, his equally devoted wife lavishly entertained Śrī Rāmānuja and his huge entourage, overjoyed at the voluntary arrival of so many ‘Bhāgavatas’ (devotees), all at once, an act of grace galore on their part. The household granary which was full of paddy, recently harvested, was pounded into rice, *in toto*, with great jubilation and all that rice was consumed by the venerable guests. On Celva Nampi’s return home, he found the granary absolutely empty. Without the slightest disquietude, the perfect hostess, his wife was, she asssured Nampi that their granary in Heaven should indeed be full. Let it be noted that this is the kind of household that has been vouchsafed by the benign Āḻvār to the chanters of this decad.
+
+Toṇṭaṉūr Nampi, Eccān and a few other great savarts are also said to have dedicated their lives to the service of the devout (Bhāgavatas).
+
+## Retrospective Summary
+(8-1): In the concluding decad of the Seventh Centum, we saw how the Āḻvār was longing for the immense pleasure of singing these hymns (Tiruvāymoḻi) before the Divine Couple at Tiruvāraṉviḷai and rendering unto Them, other kinds of service, as well. But then, the project did not get off the ground and non-fulfilment of his cherished desire made the Āḻvār grow sceptical of the Lord’s *bona fides and attributes*, mainly. His traits of loving condescension and ability to concede the wishes of His devotees. And so, we see him giving expression to his misgivings, *in the opening decad of this Centum*. Apprehending, however, that the Āḻvār, sunk in despair, under the delusion that all His auspicious traits have dried up, might collapse altogether, the Lord set at naught his doubts by calling upon him to ponder over all that He had done for him, so far and assuring him of the due fulfilment of whatever He intended to do further for him. Thus consoled, the Āḻvār feels elevated from his erstwhile depression;
+
+(8-2): Although the Āḻvār’s misgivings were cleared up, in the last decad, he was still not happy because of his inability to achieve the external perception of the Lord’s exquisite charm and physical contact, ṭonged for, by him. This gave rise to yet another doubt in his mind, whether the Omniscient Lord still discovered in him traces of worldly desires and was, therefore, holding back. And so, the Āḻvār vindicates, *in the second decad*, his absolute detachment from all things ungodly, fiercely concentrating on the Lord, with no other thought crossing his mind. But then, he does this, not by means of a direct dialogue with the Lord but through argumentation between him, turned as Parāṅkuśa Nāyakī and the mates and elders;
+
+(8-3): The Āḻvār could not lift his mind off the vision of the Lord’s exquisite Form of spectacular grandeur, conjured up by him in VIII-2-10 and, therefore, he voices forth *in the third decad* his apprehension of the safety of the Lord who moves about, in all His heavenly splendour, alone and unaided in this wicked world, peopled by the ungodly and the selfish. In the exuberance of his God-love, the Āḻvār loses perspective of the sequence of time; he would like to move about as the Lord’s camp-follower, carrying His bows and arrows; he is anxious that the turbulent child, who slept in the cradle under Yaśodhā’s nose and is now reposing, as a tender Babe, containing all the worlds in His stomach, on a tender fig-leaf, over the vast expanse of water, with none to attend on Him, should not fall asleep and slip down, into the deep waters; seeing the Lord, in His Iconic manifestation, in a reclining posture in quite a few pilgrim Centres, the Āḻvār thinks that He is relaxing Himself after His strenuous endeavours, such as spanning all the worlds, setting His tender feet over hill and dale, rubbles and brambles etc, and offers to massage His shoulders and feet. Above all, he feels vexed, with his loneliness, not finding yet another, in the whole world, sharing his anxiety in this regard. Towards the end of the decad, we find that the Lord has set the Āḻvār at ease, by convincing him that there was hardly any room for such fears and made him regain his composure, cured of his erstwhile fears;
+
+(8-4): Apprehending that the Āḻvār might, in the exuberance of his God-love, once again entertain fears similar to those voiced forth by him, in the third decad, the Lord wanted to dispel the Āḻvār’s fears, with no chance whatever of their revival. He, therefore, revealed to the Āḻvār, His invulnerable abode in Tirucceṅkuṉṟūr Tirucciṟṟāṟu (Kerala State), out of bounds to the ungodly, attended by the mighty band of three thousand Vedic scholars, full of devotion. As a further precaution, the Lord also exhibited to the Alvār, His wondrous deeds, revealing His extra-ordinary prowess and valour. With his fears thus totally eradicated, the Āḻvār could whole-heartedly enjoy *in the fourth decad* the Lord’s exquisite beauty;
+
+(8-5): The intense mental enjoyment of the Lord’s regal Form, enchanting, every inch, resorted to, by the Āḻvār, in the seventh song of the fourth decad, once again resulted in a deep yearning, an insatiable longing for external perception of the Lord’s Form, as envisioned by him and getting locked in His sweet embrace. Non-fulfilment of his longing has consigned the Āḻvār to the bottom-most depths of dejection, the like of which has not been witnessed, in the earlier decads. He cried out his misery, *in the fifth decad*, like unto one bodily trapped in a forest fire and his limbs appear to be even more worn out than their owner. The Saint beckons the Lord to appear before him, in all His splendour, wearing His crown, tall and majestic and moving along, like the exhilarating rain-cloud, the rising Sun, so on and so forth. The Lord did not, however, respond and so, this decad ends on a despondent note, the Āḻvār being led to believe that he would pass away, immured in grief;
+
+(8-6): Stung by a deep sense of remorse over His laxity in not responding to the Āḻvār’s invitation, the Lord pondered over the steps to be taken by Him to placate the Āḻvār. But then, if He straightaway presented Himself before the Āḻvār, in his present state of mind, he would just collapse due to excessive joy. It was, therefore, expedient that the Āḻvār’s enjoyment of the Lord should be induced by stages, so as to be stable, without anything untoward happening. The Lord, therefore, stationed Himself in Tirukkaṭittāṉam (a pilgrim centre in Kerala State), so as to enable the Āḻvār to go over there and mingle with Him freely. The Āḻvār, who got scent of it, felt elated over the Lord’s overwhelming love for him and gave vent to his resultant joy *in the sixth decad-*,
+
+(8-7): The Lord’s desire to get at the subject, His coveted belonging, is very much more than that of the Āḻvār to get hold of Him. The Lord, therefore, mingles with the Alvār, with such an inordinate longing that the Āḻvār realises, with a stinging sense of shame, that he had tried to reverse the role, by begging of the Lord for his redemption, overlooking the fact that it was the Lord who was all along the supplicant for the Āḻvār’s love unto Him. It is an exceedingly grateful Āḻvār that acknowledges *in the seventh decad*, with great feeling, the enormous love bestowed by the Lord on the individual soul, as the indefatigable cultivator of God-love, in the latter. The bliss enjoyed by the Āḻvār, in this context, stands on a pedestal of its own and it can even be asserted that there is no comparable decad in the entire hymnal;
+
+(8-8): No doubt, the Āḻvār gave vent to his great jubilation, in the seventh decad and even so, in the eighth song of that decad, he referred to himself as a frail being with whom the great Lord of unlimited prowess has chosen to mingle freely and stay on. The Lord noticed, with great concern, the revival of the earlier tendency of the Āḻvār to shrink back from Him, with a frightful sense of his own pettiness, in contra-distinction to the Lord’s grandeur of unlimited dimensions. Therefore, He wanted to quell the Āḻvār’s notion of the Soul’s pettiness by revealing to him its real grandeur. But then, the soul, like unto a mere fire-fly, may not hold out any appeal to the Āḻvār, profoundly struck by the Lord’s exquisite charm. The Lord, therefore, revealed to the Āḻvār, His charm first, and then, the grandeur of the Āḻvār’s soul, in its relation of liegeship to the Sovereign Lord, as delectable unto Him as His ornaments. And so, *in the eighth decad*, the Āḻvār dwells on the intrinsic beauty of the soul, as the exclusive vassal of the Lord, as revealed by the Lord Himself;
+
+(8-9): Seeing that Parāṅkuśa Nāyakī (Āḻvār) has come off marriageable age, the parents make known to the folks, in the town, their intention to get her married to an eligible bachelor. The Nāyakī is, however, fiercely steeped in the Supreme Lord and, as a matter of fact, she has already had secret contacts with the Lord, enshrined in Kuṭṭanāṭṭu Tiruppuliyūr (Kerala State), of which her parents were not aware. The mate, who enjoys the Nāyakī’s confidence, however, knew about it from her speech and comportment but she was afraid of inviting the wrath of the elders, if she publicised the truth about the Nāyakī. At the same time, she did not want that the elders should go ahead, with their plans and so, as a *via-media*, the mate makes it appear that she has just got to know about the Nāyakī’s affair with the Lord, at the aforesaid pilgrim centre. The mate further impresses upon the elders that, in view of this development, it would no longer be feasible for them to pursue their former plans. This brings to the fore, the Nāyakī’s inalienability from the Lord to whom she stands solely dedicated, as the object of His exclusive enjoyment. Thus the essential nature of the soul, as set out in the eighth decad, gets crystallised still further, *in the ninth decad*.
+
+(This is the last of the three decads, in the entire hymnal, put in the mouth of Parāṅkuśa Nāyakī’s mate, the earlier ones being IV-6 and VI-5).
+
+(8-10): The subject’s exclusive dependence on the Supreme Lord was emphasised in the preceding decad. And now, service unto the Lord’s devotees, the logical culmination of service to the Lord, is dealt with, *in the concluding Centum of this decad*. No doubt, the essential nature of the soul, with special emphasis on the concept of servanthood (Śeṣatva), as the Lord’s vassal, extending up to His devotees, was already set out in III-7 (Payilum Cuṭaroḷi). We, however, see, in this decad, the Āḻvār intensely longing for the fulfilment of such service, constituting the final goal. Being the liege, unto the Lord’s favourite apostles and Saints on Earth, is deemed to be a greater virtue, carrying a greater value than direct allegiance to the Lord Himself.
 </details>
 </details>

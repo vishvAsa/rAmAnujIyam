@@ -4,6 +4,14 @@ title = "+०१ १ वायुन्तिरैयुहळुम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+निद्रा-**विच्छेदकत्वाद्** अ-रति-**जननतो** ऽजस्र-**सङ्क्षोभकत्वाद्**  
+अन्वेष्टुं **प्रेरकत्वाद्** विलय-**वितरणात्** कार्श्य-दैन्यादि-**कृत्त्वात्** ।  
+चित्ताक्षेपाद् **विसञ्ज्ञी-करणत**, उपसंशोषणावर्जनाभ्यां  
+**दृष्टास्वादस्य** शौरेः क्षण-विरह-दशा-दुस्-सहत्वं **जगाद** ॥ (2-1) 23
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 पूर्वानुभूत-मुर-वैरि-गुणाभिवृद्ध--  
@@ -43,7 +51,7 @@ title = "+०१ १ वायुन्तिरैयुहळुम्"
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००, प्रवेशम्)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - १</summary>
 
@@ -72,6 +80,7 @@ title = "+०१ १ वायुन्तिरैयुहळुम्"
 [^1_0_1]: 'त्वया पुत्रेण धर्मात्मा, न संवृत्तः पिता मम' इत्युक्त्यनुरोधेन लक्ष्मणं पितृहीनं वदति ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - १</summary>
 
@@ -79,5 +88,11 @@ title = "+०१ १ वायुन्तिरैयुहळुम्"
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+In the last stanza of the preceding decad, the Āḻvār who had already conjured up the vision of the Lord as having entered his body and gone right up to his head, referred to the Lord as the blue gem, overlord of the Celestials and a very attractive jewel, by himself. Each one of these features of the Lord was so fascinating that the Āḻvār could not resist the immediate urge to enjoy them outwardly. The enjoyment, longed for, did not, however, materialise instantly and the Āḻvār was thrown into a state of deep dejection, reduced to the abject position of a forlorn lover. The Āḻvār, thus transformed into a female lover (Parāṇkuśa Nāyakī), pining for her beloved Lord, moves into a garden on the sea-shore to bemoan her separation. It may be recalled that she was in a similar predicament earlier, when she sent the birds etc, as her emissaries to the Lord-See 1-4. But then, she is worse off now, not finding any one to carry her message to the Lord. The self-same stork which she had commissioned earlier now looms in her eyes as a comrade-in-distress. The stork’s natural complexion is white but the Āḻvār thinks that it is a case of decoloration due to the pangs of separation from the Lord, experienced by it. The Aṉṟil birds of opposite sex always stay together and even during sleep keep their bills locked in each other‘s mouth. The moment the bills get unlocked, they wake up and start crying. Unaware of this natural sequence, Parāṅkuśa Nāyakī thinks that these birds cry out their agony of separation from the Lord, like her. The wind, ever on the move, appears to the Āḻvār to go about frantically in search of the Lord; the clouds, unleashing rain-water, look like shedding tears of grief due to separation from the Lord; likewise, the waning of the Moon, the surging, up and down, of the waves, the burning of the lamp and all other natural phenomena are invested by the love-lorn Parāṅkuśa Nāyakī with her own poignancy and she bemoans their lot as well. This sets the pace and pattern of this decad, pin pointing the Lord’s quality of making his devotees mad with God-love.
+
+Here is an interesting comparison: Lakṣmaṇa, while pleading that he should be allowed to accompany Śrī Rāma into exile, cited the example of the fish failing to survive without water, thereby indicating that Śrī Rāma was unto Lakṣmaṇa what water is unto fish. But here is Parāṅkuśa Nāyakī who feels that the fish, water and all things subsist on the Lord and cannot brook separation from Him! The Āḻvār addresses these Comrades-in-distress commiserating with them in their sad plight. It is worth noting that Śloka 15 and the following few ślokas in the last chapter of the tenth Skanda of Bhāgavatam run in a similar vein.
 </details>
 </details>

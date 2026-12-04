@@ -34,6 +34,25 @@ they will join the gods in the sky.
 
 “पुण्य रूपवाद पवित्रवाद स्वामिय श्रीरामगळन्ने हेळिरि तिरुवनन्तपुरक्कॆ नीम होगलु इरुव अडॆतडॆगळॆल्ल नीगुमम. परिशुद्धवाद तीर्थवन्नू, सुवासनायुक्त हूगळन्नू, कॊण्डुहोगि अवनिगॆ समर्पिसिरि. अवन श्रीनामगळन्ने ध्यानिसिरि. अवनु निम्म संसार बन्ध वन्नु बेरु समेत कडिदु हाकुवनु. अवन तावरॆयन्थ दिव्यपादगळन्नु आश्रयिसिरि. हीगॆ माडि द नन्तर अवन कैङ्कर्यवन्नु नीम सदामाडुव नित्यसूरिगळन्तॆ आगुविरि. इदरल्लि किञ्चित्तू सन्देहबेड. ननगॆ तिळिदिरुमदरिन्द निमगू तिळियलि ऎन्दु हेळिरुवॆनु ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+यू सममुं समर्चयत सत्पु  
+भक्ता  
+तीर्थातै- स्तन्यामानि च गायत प्रियतमान्यतनिं नाशयेत' ।  
+ये तं नाथमन' कायिनगरे भक्ता भजन्ति स्वयं तत्पादप्रवणा भवन्ति सुदृढं सूरीश्वरा दिवि ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Meditate on the holy names of our Lord  
+And unto Him offer with devotion supreme,  
+Water, pure and simple, and flowers fine, to get rid  
+Of this fell bondage of Saṃsāra; let me affirm,  
+Those that get near the lotus feet of our Sire  
+At Aṉantapuram, with many a garden fine,  
+Are as good as the Eternal Angels in Heaven.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३७९८ - ०५</summary>
@@ -59,7 +78,7 @@ they will join the gods in the sky.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
 
@@ -80,6 +99,7 @@ they will join the gods in the sky.
 [^2_5_6]: भाषारूपस्य । [[P548]]
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
 
@@ -87,7 +107,6 @@ they will join the gods in the sky.
 
 + भक्तिपूर्वक निर्मल जल के सहित पुष्पों को समर्पण करके जगत्पिता भगवान् के शुभ नाम का स्मरण करो, अनन्तर वे इस जन्म (परम्परा) को मिटा देंगे । सघन उद्यानोंसे अलंकृत श्रीअनन्तपुर में शयन करने वाले पद्मनाभ स्वामी के पादारविन्द का आश्रय लेने वाले अमर हो जायेंगे, यह निश्चित है । हम सबको जनाने के लिए ही कह रहे हैं ॥ ५ ॥
 
-</details>
 </details>
 </details>
 
@@ -131,5 +150,18 @@ they will join the gods in the sky.
 ऎण्णुमिऩ् ऎन्दैनामम् ऎऩ्ऱविडत्तिले पट्टरै सीयर्, "तिरुनामम् सॊल्लुम्बोदु सुत्तऩायिरुन्दु सॊल्लवेणुमो" ऎऩ्ऱु केट्टदागवुम्, पट्टर्, “कङ्गैयिले मूऴ्गप् पोगिऩ्ऱवऩुक्कु वेऱॊरु कुऴियिले मुऴुगिप्पोग वेणुमो। मेलुण्डाऩ नऩ्मैयैत् तरुमदु अदिगारसम्बत्तियैयुम् तर माट्टादो" ऎऩ्ऱऩराम्। इदु ईट्टिलुळ्ळदु। वेऱॊरु सुत्ति वेण्डियदिल्लै यागिल् ऎण्णुमिऩ् ऎऩ्बदऱ्कु मुदलडियिऱ् सॊऩ्ऩदॆल्लाम् ऎदऱ्कॆऩ्ऱु सीयरिऩ् केळ्वियिऩ् करुत्तु। पट्टर् करुत्तॆऩ्ऩवॆऩिल्- पॊदुवाग नाम सङ्गीर्त्तऩत्तिऱ्कु ऒऩ्ऱुम् वेण्डा। प्रबत्ति सॆय्गिऩ्ऱवऩुम् तऩक्कु वेऱॊरु सुत्ति सॆय्द कॊळ्ळवागामैक्काग प्रबत्तियैच् चॆय्यामलिऴक्क वेण्डा। अवगासमिरुन्दु सुत्तराय् सॆय्यमुडिन्दबोदु जबादिगळुक्कुप्पोले प्रबत्तिक्कुम् पूर्वाङ्गमाग आरादऩमुम् अदऱ्कु अङ्गमाऩ नित्य कर्माऩुष् टाऩमुम् सॆय्वदु पॊरुन्दुम्। इदऩैत् तिरुवुळङ्गॊण्डे आऴ्वार् मुदलडि यरुळिऩारॆऩ्ऱवाऱाम्। निऱ्क, ऎण्णुमिऩ् ऎऩ्बदु पक्ति योगमागिल् मत्कर्म परमो पव ऎऩ्ऱु कीदैयिऱ् कूऱिऩ विषयम् मलर्गळ् तूवि ऎऩ्ऩप्पट्टदॆऩ्ऱु कॊळ्ग। अप्पालॆऩ्बदै पिऱप्पऱुक्कुम् ऎऩ्बदोडुम् सेर्क्कलाम्। ऎण्णिऩ पिऱगु पुनर्जऩ्मत्तैप् पोक्कुम् ऎऩ्ऱबडि। इरण्डाम् अडियै विरित्तुरैत्तु सादिप्पदु मेलीरडिगळि लॆऩ्ऩलामे।  
 तिण्णमित्यादि, नमक्कु परमबदम् ऎम्बॆरुमाऩ् अळित्तदऩ्मेल् अण्डैयिलिरुप्पारिडम् सॊल्लिक् कॊण्डु पुऱप्पडुमाऴ्वार् तांविडैबॆऱप् पोगुमिडत्तिलेयुळ्ळारैप् पार्त्तु, नीङ्गळुम् इवऩैयाच्रयित्ताल् इप्पेऱु पॆऱलामॆऩ्ऱु तम्मैये उदारणमाच्कि उरैत्तरुळिऩारॆऩ्ग।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+ता॥ भक्तियॊडनॆ नीवु परिशुद्धवाद तीर्थदॊडनॆ पुष्पगळन्नू तन्दु समर्पिसि नम्म तन्दॆयाद स्वामियन्नु आराधिसि अवन नाम गळन्नु स्मरिसिरि. इदे ई जन्मस'वॆम्ब संसारपाशवन्नु भेदि सुवुदु. दिवोद्यान परिवृतवाद अनन्तशयनद स्वामिय पादार विनगळन्नु आश्रयिसुववरु नित्यसूरिगळ दिव्यगोष्टियल्लि होगि सेरु वरु. इदु सत्यवॆन्दु दृढवागि नावु निमगॆ चॆन्नागि तिळियुवन्तॆ हेळिरुत्तेवॆ. 
+3 
+518 
+दशम शतक.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+The Āḻvār exhorts the people to approach the Lord at Aṉantapuram and adore His lotus feet, affirming that, by so doing, they will rise to the stature of the ‘Nitya Sūrīs’ in Heaven. By sacramental water for the Lord’s worship is meant only water, pure and simple, and not the one spiced and flavoured with cloves and cardamoms, the emphasis being on the easy worshippability of the Lord. Mere meditation on the holy names of the Lord will grind to a halt the dreadful cycle of birth and death. There is also no restriction whatsoever, in regard to the persons eligible to indulge in meditation. All that is needed is the mere desire to spell out the Lord’s holy names. There is scarcely a felicity which the recital of the holy names does not confer and he, who seeks separate means to enable him to recite the Lord’s names, is as ludicrous as the one attempting to cleanse himself in a petty pool of brackish water, preparatory to having a dip in the holy Ganga, as the illustrious Bhaṭṭārya would put it. When a man stumbles on the road, at once he cries out “Ammā!” To cry so, is any qualification needed? No; even so, no special qualification is needed to recite the Lord’s holy names.
 </details>
 </details>

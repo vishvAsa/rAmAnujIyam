@@ -41,6 +41,31 @@ and her eyes are filled with tears and she melts with love for him:”
 
 आर्भटदन्तिरुव गद्दलदिन्दलू, उत्सवकालद नानाबगॆय कोलाहलदिन्दलू तुम्बिरुव तॊलैविल्लि मङ्गलवॆम्ब दिव्यक्षेत्रक्कॆ अमृतदन्तॆ मृदुमधुरवाद मातिनवळाद इवळन्नु \(तायन्दिरे\) नीवु करॆदुकॊण्डु होगि, प्रवेशिसि, निमगॆ इन्निवळ आशॆयिल्लदन्तॆ इवळन्नु अट्टितॊलगिसिदिरि. इवळु भ्रमॆगॊण्डवळन्तॆ निल्लुत्ताळॆ. मत्तु देवदेव, सर्वेश्वर, ऎन्नुत्ताळॆ. नडुगुव \(अदुरुव\) बायिन्दलू, कण्णुगळल्लि नीरन्नु तुम्बिसि हरिसुत्तलू, स्वाधीनतप्पिदवळागि, कृशगॊण्डु, करगि होगुत्तिद्दाळॆ. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+कुमिरुमोश विलकोलि  
+पञ्चमशतकम्  
+यूयं श्रीवरधन्विमङ्गलपुरं प्रेत्वं प्रविश्यानया श्रीदिव्योत्सवघोषभूषितमिमां दिव्यामृतोक्तिं प्रति । आशावर्जितमानसास्स्त! यदियं भ्रान्ता च संस्मृत्य तं `देवानामधिदेवमेव सततं साश्रुर्द्धताङ्गा स्वयम् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Ye, elders, brought you have to a point of no return,  
+This lady with a tongue, sweet and soft, having taken  
+Her to Toḷaiviḻlimaṅkaḻam with its fan-fare of festivals;  
+Dazed she remains and mention of the name of the Lord universal  
+Twists her mouth and brings forth tears in abundance  
+From her eyes and keeps she withering down..
+
+### Notes
+
+\(i\) Even the normal environment of Tolaivillimaṅkalam is enticing enough and what to talk of the festivities, with their rich and varied fares! The elders having brought the God-bent Nāyakī during the festival going on there, they stand no chance whatever of weaning her away from the Lord and the allied attractions. Incidentally, we get at the Śāstraik meaning that we would do well to get initiated into God-head through our elders, rather than the direct approach.
+
+\(ii\) Could there be a tongue sweeter than that of the Lord's poet, singing the glory of that Insatiable Nectar? For the devout, the Āḻvār provides the nectarean hymrs to drink deep from.
+
+\(iii\) The Nāyakī stands speechless like the profound Brahma Jñāni who scarcely speaks out. In the sixth prapāṭaka of Cāndogyopaniṣad, Svetaketu comes home after undergoing a twelve-year course of instruction (Gurukulavāsa) and finding him tongue-tied, his father instantly perceives that the boy has acquired Brahma Jñāna.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३३८८ - ०२</summary>
@@ -79,7 +104,7 @@ and her eyes are filled with tears and she melts with love for him:”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
 
@@ -101,6 +126,7 @@ and her eyes are filled with tears and she melts with love for him:”
 [^528_4]: तन्नामको राजा ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
 
@@ -109,7 +135,6 @@ and her eyes are filled with tears and she melts with love for him:”
 
 + हे माताओं ! वेदध्वनि और वाद्यध्वनि से युक्त श्रीतुलैविल्लिमंगल क्षेत्र में, अमृत सदृश मीठीवाणी वाली कोमलांगी इस बाला को ले जाकर आप लोगों ने ही आशा तोड़ने योग्य बना दिया अर्थात् भगवान् के प्रति अनुरक्त और बंधुओं से विरक्त बना दिया । यह अनुभव करने योग्य विषयको अनुभव करने में असामर्थ्य से स्तब्ध रहती है, पुनश्च यह, देव देव ! हे महोपकारक ! इस प्रकार रटती हुई फड़कते हुए होठों के सहित नेत्रों में अश्र जल भरी हुई शिथिल व परवश हो पिघल रही है ॥ २ ॥
 
-</details>
 </details>
 </details>
 
@@ -154,5 +179,17 @@ and her eyes are filled with tears and she melts with love for him:”
 अव्वूरुक्कु नीङ्गळे अऴैत्तुच् चॆऩ्ऱीर्गळ्। पॆरुम् विऴाविल् अऴैत्तुच् चॆऩ्ऱीर्गळ्। अदु मुदल् अमुदत्तिऱ्कु मेलाय् कादुक्कुम् इऩिदाऩ इवळ् मॊऴि केट्क वाय्प्पिल्लै। मीण्डु नीङ्गळ् अऴैत्तु वन्दु विट्टालुम् अव्वऩुबवम् अऴिन्द वियसऩत्तिऩाल् तिमिर् कॊण्डवळ् पोलागि, ऒऩ्ऱुम् सॆय्य माट्टामल् अवऩ् तिरुनामत्तै मट्टुम् सॊल्लिक् कॊण्डे अन्दो! इऴन्दोमे ऎऩ्ऱु उदट्टै नॆळिक्किऩ्ऱवळाय् उळ्ळे ताबत्ताले कण्णीर् सॊरियत् ताऩुम् उरुगत् तॊडङ्गि, वॆण्णॆय् मुदलिऱ् सिऱिदु उरुग मेलुळ्ळ कॆट्टियाऩ पागम् पॆयर्न्दु विऴुन्दु उरुगुमा पोले मुऴुमैयुम् - उरुगा निऱ्किऱाळ्। अव्वूरिल् तिरुविऴाविल् पाडलुम्, पारायणमुम्, पजऩमुम् पलवगै वात्य कोषमुम्, पार्त्तुक् कळिक्कुम् जऩङ्गळिऩ् कोलाहलमुम् ऎल्लाम् अवऩ् तेवदेवबिराऩ् ऎऩ्बदै विळङ्ग वैक्किऩ्ऱऩ ऎऩ्ऱु अत् तिरुनाममॊऩ्ऱैये सॊल्ल उरुगि विट्टाळॆऩ्ऱबडि।  
 तिमिर् कॊण्डाल् ऒत्तु। अऩुबवच् चिऱप्पाल् वन्द तिमिर् ऎऩवुमुरैप्पर्। नेरिऱ् कण्डिऴन्दमैयाल् नेर्न्द वरुत्तमडियाऩ तिमिर् ऎऩ्ऱु आगरत्तिऱ् करुदियदाम्। च्वेदगेदुवुक्कु उबनिषत्तिले तिमिर् स्तप्तत्वम् सॊल्लप्पट्टदु। अदु पिरम्म ञाऩम् पॆऱामलिरुक्कुम् पोदे ऎल्लाम् अऱिन्ददागत् तऩ्ऩै निऩैत्त प्रान्दियिऩालाम्। एदेऩुम् कारणमागुग; ऒरुवऩ् तिमिर् कॊण्डाल् असैयामलिरुक्किऱ वण्णम् इवळुमिरुक्किऱाळॆऩ्बदु इङ्गे सॊल्लप्पडुगिऱदु। निमियुम्। निमिदल् - नॆळिदल्। (२)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र कुमिम् ओशॆ - गम्भीरवाद घोषवुळ्ळ, वि, ऒलि- उत्सवगळ कोलाहलवुळ्ळ, तॊलैविल्लि 
+मलम् - श्रीवरधमङ्गल पुरदल्लि, कॊण्णु पुक्कु करॆदुकॊण्डुहोगि अल्लि प्रवेशिसि, अमुदमॆ- अमृतदन्तॆ सरसवागि मृदुवाद, मॊयाळ्य -(सुकुमार) भाषण 
+54 
+षष्ठ शतक. 
+वुळ्ळ इवळन्नु, नीर्-नीवुगळु, उमक्कु आज्ञॆयन्नि -निमगॆ आशॆयिल्लदॆ इरुवुदरिन्द, अक्क नीर् -- निम्मन्नु बिट्टु होगुवन्तॆ माडिदिरि, इवळ- इवळु, तिमिर् कॊणालॊत्तु - भ्रमवुळ्ळवळन्तॆ, निल्कुम्- (मातनाडदॆ) निन्तिरुवळु, मनॆ - मत्तू तेवतेव पिरानॆने- 
+मत्तू, नित्यसूरिगळिगॆ अधिपतिगळाद विश्वक्केनादिगळिगू स्वामि यु, ऎने ऎन्दे निमियुम्नायॊडु-मधुर स्वरवुळ्ळ (परिहासवुळ्ळ) बायियुळ्ळव ळागि, कणकळ नी‌ल्‌क- कण्णुगळल्लि नीरु तुम्बिकॊण्डु, नॆक्कु -शिथिलॆ यागि, ऒतिनु-शानॆयागि, करॆयु-द्रवीभूतॆ यागुत्तिद्दाळॆ.
+
+ता॥ उत्सवकोलाहलद घोषवुळ्ळ श्रीवरधमब्बलपुरक्कॆ इवळन्नु करॆदुकॊण्डु होगि बिट्टु अमृतदन्तॆ सरसभाषणवुळ्ळ इवळ मेलॆ निमगॆ आशॆयिल्लदन्तॆ माडिकॊण्डिरि. इवळु हुच्चु हिडिदन्तॆ भान्सॆयागि निन्तिरुवळु मत्तु देवदेवाधीश्वरनॆन्दु तन्न मधुर स्वरदिन्द अवनन्ने कीर्तनमाडुत्त, कण्णु नीरु तुम्बि कॊण्डु शिथिलॆयागि, द्रवीभूतॆयागुत्तिद्दाळॆ.
 </details>
 </details>

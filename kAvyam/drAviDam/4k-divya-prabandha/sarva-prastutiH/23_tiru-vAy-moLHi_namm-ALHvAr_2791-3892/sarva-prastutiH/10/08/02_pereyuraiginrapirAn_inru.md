@@ -33,6 +33,20 @@ I have caught him tightly in my heart and he stays there.
 
 “सुन्दरवाद तिरुपॆर् नगरदल्लि नित्यवास माडुत्तिरुव स्वामियु नन्नमनदल्लि परिपूर्ण वागि हॊक्कु, इदन्ने तनगॆलाभवागि ऎणिसिकॊण्डु “इदन्नु बिट्टु अगललारॆ“ ऎम्बन्तॆ नन्नमनदल्लि नॆलॆयागिद्दानॆ. सर्वेश्वरनाद अवनु इदक्कॆमुञ्चॆ एळुमेघगळन्नू, एळुसमुद्रगळन्नू, एळु दॊड्डपर्वतगळन्नू, ऎल्ला लोकगळन्नू, प्रळयकालदल्लि रक्षिसि, तन्नहॊट्टॆयल्लिट्टुकॊण्डरु हॊट्टॆ तुम्बदवनन्तॆ तृप्तिहॊन्ददवनु, ईग नन्नमनदल्लि प्रवेशिसिद नन्तरवे कॊरतॆयन्नु नीगि, परि पूर्ण तृप्तिहॊन्दिदवनु, हीगॆ आगुवन्तॆ अवनन्नु नानु हिडिदुकॊण्डिद्देनॆ”. ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+श्रीनामपुरधिपतिः परमः प्रभुर्म चित्र प्रविश्य कृपया स्थिरमेव पूर्णः । सप्ता मुदम्युधिगिरिनपि सर्वलोर्का भुक ७पतृप्तमसि तं मयि धारयामि ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+My Sire, Who does in Tiruppēr dwell, has now come  
+Unto me, with delight immense and in my heart stands firm;  
+His fill He hadn’t although he gulped down the clouds seven,  
+The seven oceans, the seven mountains and the worlds seven,  
+But now He feels full, spreading Himself out inside me.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८६१ - ०२</summary>
@@ -58,7 +72,7 @@ I have caught him tightly in my heart and he stays there.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
 
@@ -75,6 +89,7 @@ I have caught him tightly in my heart and he stays there.
 [[P657]]
 प्रलयापद्य् अवरुद्धस्य जगत उद्धारो नाम - पुनरपि संसारस्य लोह-बन्धनेन दार्ढ्यापादनं किल; परमपद-पर्यन्तं गमनस्यानिवर्तितत्वान् न्यूनतावान् किल तिष्ठेत् । स मां तावत्-पर्यन्तं यथा नयेत् तथा मम परिपाकस्य जातत्वात् तस्याभिनिवेशो निवृत्तः । तस्य परिपूर्ण-विषयीकारस्य पात्र-भूतो जात इति भावः ॥ २ ॥
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
 
@@ -82,7 +97,6 @@ I have caught him tightly in my heart and he stays there.
 
 + तिरुप्पेर दिब्यदेश में नित्य निवास करने वाले सर्वेश्वर आज आकर 'मैं नहीं उठूंगा' यह कहते हुए मेरे मन में पूर्णतः प्रविष्ट हो गये । पुष्कलावर्तादि सातमेघ, सात सागर, सात पर्वत रूप समस्त जगत् को निगल कर भी अतृप्त परमात्मा को मैं पूर्णरूप में प्राप्त कर चुका हूँ । ( मेरे मनमें स्थान मिलने से वे तृप्ति का अनुभव कर रहे हैं ) ॥ २ ॥
 
-</details>
 </details>
 </details>
 
@@ -124,5 +138,23 @@ I have caught him tightly in my heart and he stays there.
 पुष्कलावर्त्तमॆऩ्गिऱ मेगम् मुदलाऩ मेगङ्गळ् मुदलाग ऎल्लावुलगुगळैयुम् प्रळयत्तिले तिरुवयिऱ्ऱिऱ् कॊण्डुम् तिरुप्तिबॆऱादवऩ् मीण्डुम् स्रुष्टि सॆय्दु तिरुप्पेर् वन्दरुळि, नाऩ् इन्निलैबॆऱ्ऱवुडऩ् ऎऩ्ऩिडम् पुगुन्दु तिरुप्पेरिऩिऩ्ऱु पेर्न्दालुम् उम् नॆञ्जिऩिऩ्ऱु पेरेऩ् ऎऩ्ऱु निऩ्ऱु आरावयिऱ्ऱाऩ् ताऩ् निऱैयुम्बडियाऩाऩ्। ऎऩ्नॆञ्जु निऱैन्दाऱ्पोले अवऩुम् निऱैन्दाऩ्। नाऩ् अवऩैप्पिडित्तेऩ् । निऱैन्दुविट्टबडियाले वेऱिडम् पेरादवऩायिरुक्क नाऩ् इङ्गेये वैत्तुक्कॊण्डु अवऩ् उवप्पैये पॆरिदागक्कॊण्डेऩ्। तिरुप्पेर् तिरुमूर्त्तियैप् पिडित्तवऩ् इऩि वेऱॊऩ्ऱैप् पिडिक्कप् पोगिऱदिल्लै। इदे उत्तममाऩदॆऩ्ऱबडि।  
 वेऱु विषयङ्गळिल् पऱ्ऱऱुम्बडि नॆञ्जु निऱैयप् पुगुन्दाऩ् तऩ्ऩोडु निऱ्कामल् तऩ् तिरुप्पेरिऩ् विबवत्तैयुम् नॆञ्जिल् निऱुत्तिऩाऩ्। अदोडु निऱ्कामल् ऎन्द प्रक्रुदिमाऩाङ्गारङ्गळै विड नाऩ् इरुक्किऱेऩो अवऱ्ऱालाऩ कारेऴ् कडलेऴ् मलैयेऴुलगुगळैयुम् तिरुवयिऱ्ऱिलडक्किक् कॊण्डु नॆञ्जिल् निऩ्ऱदाले अवैयुम् ऎऩ् अऩुबवित्तिऱ्कायिऩ। अवऩुडैय सम्बन्दत्तुडऩ् अवै अऩुबविक्कप्पडुम् पोदु अवऩुक्कुप् पोल् नमक्कुम् पोक्यमामागैयाल् परमबदम् सॆऩ्ऱु पॆऱुम् परिबूर्णाऩुबवम् इवैयॆल्लाम् उट् कॊळ्ळुमॆऩ्ऱऱिविक्किऱाऩ् पोलुम्, ऎऩदु पिरयाणत्तिल् इवऩै नाऩ् पिडित्तदु अऩुगूलमायिऱ्ऱु। उलगेऴुम् कडन्दु सॆल्विक्क अवऱ्ऱैत् तऩक्कुळ् अडक्किऩवऩ् ताऩे वेण्डुमॆऩ्ऱु मगिऴ्न्दरुळिगिऱार् इङ्गॆऩ्ग।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र सेरे - श्रीनावापुरियल्लि उकिन वास माडुत्तिरुव पिर्त-सर्वॆश्वरन्नु, इनुवन्नु - ईदिन ताने बन्दु पेर्रे ऎनु इन्नु मेलॆ बिडलारॆनॆन्दु, ऎ नॆट्टु -नन्न मनस्सिनॊळगॆ, निय परिपूर्णवागि, पुकुन्हा प्रवेशिसिदनु. कारे - सप्तमेघगळन्नू, कडलॆ-सप्तसमुद्रगळन्नू, मलैये-सप्तपर्वतगळन्नू उळ्ळ, उलकु उण्णु -सर्वलोकगळन्नू भक्षिसियू, आरावरान्य- तुम्बदॆ इरुव उदरवुळ्ळवनन्नु, अडज्जि - नन्नल्लि अडगि इरुवन्तॆ 
+पिडित्तेने हिडिदु आश्रयिसि अनुभविसिदनु
+
+ता॥ श्रीनामपुरियल्लि वासमाडुत्तिरुव सर्वॆश्वरनु ईदिन ताने बन्दु इन्नु मेलॆ बिडलारॆनॆन्दु नन्न मनस्सिनल्लि परिपूर्णवागि प्रवेशिसिदनु. सप्तमेघ - सप्त समुद्र - सप्त पर्वतगळन्नू सर्व लोकगळन्नू भक्षिसिदाग्यू तृप्ति हॊन्ददॆ इरुव उदरवळ्ळ आ स्वामि यन्नु नन्नल्लि अडगि इरुवन्तॆ नानु हिडिदु आश्रयिसि अनुभविसिदॆनु. 
+अष्टम दशक,
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The Supreme Lord did sustain, during the great deluge, all the worlds, with their vast contents and all beings, with no exception whatever. Even so, He did not feel full at all. This void was, of course, due to the absence of His contact with the Āḻvār and it was only to overcome this deficiency that the Lord stationed Himself along with His Divine Consort at Tiruppēr, on the south bank of the river Kāvēri, a vantage position from which He could enter the Āḻvār’s body, under the slightest pretext.
+
+\(ii\) Even as Lakṣmī, the lotus-born, gave up the lotus flower, the seat of her birth and got Herself implanted on the Lord’s chest, repeatedly saying, “I won’t from Him be apart, even for a trice”, the Lord. Who got inside the Āḻvār’s heart, went on saying, “I won’t depart from here”, as if some one had asked Him whether He intended to stay on there or go away after a while.
+
+\(iii\) The Lord’s entry into the Āḻvār’s body, heart and soul, gives one the impression of His full and complete pervasion of the Āḻvār but the fulness actually pertains to the Lord and it is He that has now become full.
 </details>
 </details>

@@ -36,6 +36,27 @@ They will take sticks and come to fight with you:”
 
 कडलिनिन्द सुत्तुवरिदिरुव भूमण्डलवन्नु कबळिसि रक्षिसिद निर्मलने, महोन्नतने, नम्म कैयल्लिरुव हक्कियन्नु कसिदुकॊळ्ळुवुदु \(ऒळ्ळॆय\) कॆलसवल्ल. इदु निनगॆ तक्कद्दादरू तप्पुतप्पे, कण्डॆया\! मार्मिकवाद मातुगळन्नाडि नम्मॊडनॆ नीनु आटवाडुत्ती. अदन्नु केळिदरॆ, नन्न अण्णन्दिरु धर्मपाप ऎन्नदॆ उद्दनाद कोलन्नु बलवागि सॆळॆदु प्रयोगिसुत्तारॆ. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+अस्माकं करतोऽद्य पुत्थहितिर्नैवोचिता ते हरे भुक्त्वा वारिधिमनमेव च जगत्संरक्ष्य शुद्धोऽसि हि । दोषोऽयं किल दोष एव तव चाप्यस्मासु लीलां च ते श्रुत्वा दण्डधरा भवन्ति करुणाहीना हि नस्सोदराः ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Oh, immaculate Lord, you once gulped down the worlds seabound,  
+It hardly befits You, oh, great One, to squeeze from our hands  
+Our playthings; a mistake is a mistake even if by You committed,  
+Words you whisper, we dare not repeat and with us you flirt;  
+Surely, our brethren, when they get to know, will feel hurt,  
+For good or bad they wouldn’t care and You they might hit.
+
+### Notes
+
+\(i\) Finding the Gopīs terribly vexed with Him, Śrī Kṛṣṇa bade good-bye to them, wishing them well and told them that He would, however, be taking with Him, His playthings. But the Gopīs lost no time in picking up those pieces, with a view to detaining Him and prolonging the controversy. This gave Śrī Kṛṣṇa the golden opportunity He was looking for, to come in physical contact with the Gopīs and snatch the materials from their hands. The Gopīs screamed that this was not the kind of job, expected of Him, to which He replied that this was too petty a job for Him Who had gulped down all the worlds. While conceding His great ability, the Gopīs pointed out that, however big He might be, mistakes committed by Him cannot be overlooked. Śrī Kṛṣṇa tried, in vain, to refute this by saying that He was immaculate and, therefore, above mistakes. At this stage, the Lord pretended to be non-plussed and whispered quite a few secrets into the ears of the Gopīs and they administered a stern warning that He would be belaboured by their brothers without any hesitation, if they got to know about His silly behaviour and the stupid things He spoke to them (Gopīs).
+
+\(ii\) The secrets whispered into the ears of the Gopīs by the Lord, referred to in (i) above, should, in the particular context of Saint Nammāḻvār re-enacting the cld scene of the days gone-by, be taken as *God's secrets with His Saints*. While [Em ār] [Empār?] was discoursing on this song, a few disciples asked him, “What are the secrets, Sire, which the Lord spoke to the Saint?” He replied: “When the Saint, illumined by God, has himself pronounced them as secret, how can you expect me to spell them out?’
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३३६० - ०७</summary>
@@ -82,7 +103,7 @@ They will take sticks and come to fight with you:”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
 
@@ -104,6 +125,7 @@ They will take sticks and come to fight with you:”
 [^2_7_3_2]: परत्वं विहाय ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
 
@@ -112,7 +134,6 @@ They will take sticks and come to fight with you:”
 + था उसी प्रकार यहाँ पर सर्वेश्वर ने श्रीशठकोप नायिका को मनाने के लिये अनेक प्रयास किया, फिर भी उन्हें सफलता नहीं मिली । फिर नायक ने उन लोगों के चित्रपट को उठा ले जाने की चेष्टा की; तब उन लोगों ने आकर उसे छुड़ाने का प्रयत्न किया; अन्त में थकने पर भय दिखाने लगीं - यह प्रसंग, इस गाथा से चित्रित किया जा रहा
 हे समुद्रपरिवेष्टित भूमि को निगलने वाले ! हे परिशुद्ध ! हे परात्पर ! हम अबलाओं के हाथ से चित्रपट छीनना आप का उचित कर्म नहीं है; आप का भी अनुचित कार्य तो अनुचित ही रहेगा । हमारे प्रति अति दुस्सह बचनों को बोलकर आप जो खेल, खेल रहे हो इसे हमारे भाई सुनेंगे तो पाप- पुण्य का ख्याल किये बिना, एक दिन डण्डे का युद्ध करेंगे ॥ ७ ॥
 
-</details>
 </details>
 </details>
 
@@ -158,5 +179,12 @@ They will take sticks and come to fight with you:”
   
 प्रळय कालत्तिले पूमि मुऴुदुम् पोगादबडि तिरुवयिऱ्ऱिले वैत्तु ऎल्ला जीवर्गळैयुम् कात्तेऩे। विच्वरूबमॆडुत्तुम् त्रिविक्रमऩायिरुन्दुम् ऎल्लोरुक्कुम् ऎल्ला नऩ्मैगळैयुम् सॆय्देऩे ऎऩ्बाय्, अदुबोल् इदुवुम् ऎङ्गळुक्कु प्रियमाऩ सॆयल् ऎऩ्ऱो, उऩक्कु मेऩ्मै विळैप्पदॆऩ्ऱो सॊल्वदऱ्किल्लै। नेर्माऱाग इदु उऩक्कुप् पिऴैयेयागुम्। निर्मलऩाऩ ऎऩक्कुप् पिऴैयुण्डो ऎऩ्बाय्। पिऴैयुण्डॆऩ्ऱु एऱ्पडिल् मऱ्ऱ वगैयिल् निऩ्मलऩाऩालुम् इप्पिऴै विडादु। ऎत्तऩैयो कुणङ्गळिरुप्पिऩुम् सन्दिरऩुक्कु अऴुक्कु इल्लैयॆऩ्बरो? वामऩऩाय् त्रिविक्रमऩागैक्कु मेलागच् चिऱु कुऴवियाय् प्रळयत्तिल् इरुन्दु, पॆरिय विच्वरूबऩाय् स्रुष्टियिलागिऩ्ऱाय्। इव्वळवु नऩ्मैयुडैयऩुक्कु इप्पिऴै तगादु। वॆण्मैयाऩ तुणियिल् ओरिडम् अऴुक्कुण्डागिल् अदे मुऩ्ऩे तोऱ्ऱुम्' ऎऩ्ऱाळ्। इप्पडि सॊल्लुम् पोदुम् अवऩ् अरुगिल् वन्दिरुप्पवऩाय् मर्ममाय् यारुक्कुम् कादिल् विऴादबडि कादलऩ् कादलियिऩिडम् कूऱुम् वगैयिल् एदो सॊऩ्ऩाऩ्। अदऩैच् चॆवि साय्त्तु उणर इसैयामल्, इदु ऎऩ्ऩादे अदु ऎऩ्ऱाळाय् अदु ऎऩ् उडऩ् पिऱन्दाराऩ आण्गळ् कादिल् ऎऩ्ऱु विऴुन्दालुम् पावम् पुण्यमॆऩ्ऱु सिऱिदुम् आरायामले मुऩिवर्। उडऩे तडियॆडुत्तु माडुगळै अडिप्पदु पोले उऩ्ऩै नलिवर्। वेलैप् पिडित्तु ऎऩ्ऩैमार्गळोट्टिल् ऎऩ्ऩ विळैयाट्टे! (नाच्।तिरु) ऎऩ्ऱऩळ्। वऩ्मम् मर्मम्। कादलऩ् कादलियुडऩ् कूऱुम् मर्मम् इऩ्ऩदॆऩ्ऱु ऎङ्ङऩम् पहिरङ्गमागक् कूऱलागुम्। (७)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+ता॥ नम्म कैयल्लिरुव बॊम्बॆयन्नु कित्तुकॊळ्ळुवुदु युक्तवल्ल. सर्वजगक्षकनाद निर्मलस्वभावने 1 निन्न महत्त्ववन्नु ऎल्लरिगू प्रकाशपडिसिकॊण्डिरुत्तीयष्टॆ. दोषवु (कृत्रिमवु) निनगू दोषवे (अनर्थकरवे), नीनु मर्मोक्तिगळन्नॆल्ला हेळि नम्मॊडनॆ लीलॆगॆ बन्दिरुत्तीयॆ नम्म सोदररिगॆ इदु तिळिदरॆ अवरु धर- करवॆन्दु दाक्षिण्यवन्ने नोडदॆ निन्नन्नु दण्डिसुवरु. ऒन्दुदिन कोलन्नू तन्दु जगळवाडि निन्नन्नु हॊडॆयुवरु (ऎन्दु भयपडिसुत्तारॆ). 
+22 
+षष्ठ शतक.
 </details>
 </details>

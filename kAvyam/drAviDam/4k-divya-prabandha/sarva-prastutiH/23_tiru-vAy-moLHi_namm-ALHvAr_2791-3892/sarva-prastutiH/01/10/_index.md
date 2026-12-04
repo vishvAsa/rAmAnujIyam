@@ -4,6 +4,14 @@ title = "+१० पॊरुम् नीळ्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+विष्वग्-विक्रान्ति-**दृश्यं**, विगणन-सु-**लभं**, व्यक्त-पूर्वोपकारं,  
+स्वान्त-स्वैकाग्र्य-हेतुं, स्वयम् उदय-**जुषं**, बन्ध-मात्रोपयातम् ।  
+चिन्ता-स्तुत्य्-आदि-**लक्ष्यं** नत-जन-सतत-श्लेषिणं **दर्शितार्चं**  
+स्मृत्यै चित्ते **मिषन्तं**+++(←छले)+++ स्व-वितरण-महौदार्य-तुष्टो **ऽभ्यचष्ट** ॥ (1-10) 21
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 इत्थं श्रियः-पति-कृत--स्व-समस्त-देह-  
@@ -31,7 +39,7 @@ title = "+१० पॊरुम् नीळ्"
  इवऩै मुदलिले सृष्टिक्किऱबोदु “इवऩ् तीयवऴियैत् तप्पि नल्ल वऴिबोगवेणुम्” ऎऩ्ऱु उपकरणङ्गळैक् कॊडुत्तुविडुगैयाले, इवऩ्दलैयाल् पिऱन्द नऩ्मैक्कुम् अडि अवऩायिरुक्कुमे; इऩि बुद्ध्यादिसकलपदार्थङ्कळुक्कुम् निर्वाहगऩागैयाले, अद्वेषम् तॊडक्कमाग, परिगणनै नडुवाग, परमभक्ति पर्यन्तमागत् ताऩे पिऱप्पिप्पाऩॊरुवऩ्; “नित्यसूरिगळ् पेऱ्ऱै अनादिकालम् संसरित्तुप्पोन्द नमक्कुत् तन्दाऩ्; ऒरु विषयीगारमिरुक्कुम्बडियॆऩ्!” ऎऩ्ऱु, कीऴिल् तिरुवाय्मॊऴियिल् उन्मस्तगमागप् पिऱन्द संश्लेष रसत्तै अनुसन्धित्तु निर्व्रुदरागिऱार् ऎऩ्ऱु।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - १०</summary>
 
@@ -42,12 +50,12 @@ title = "+१० पॊरुम् नीळ्"
 अस्य प्रथमं सृष्टिकाले दुर्मार्गं विहाय सन्मार्गे गमनार्थम् उपकरण-दानाद् अनेनानुष्ठितं समीचीनं तन्-निदानकम् एव। अथ बुद्धयादि-सर्व-पदार्थ-निर्वाहकत्वात्, अद्वेष-प्रभृति परिगणना-मध्यमं परम-भक्ति-पर्यन्तं स्वयम् एवोत्पादयत्य् अयम्। "नित्य-सूरीणां फलम् अनादि-कालं संसरतो ममादात् को ऽयं विषयीकारः?" इति पूर्वदशके उन्मस्तकम् उत्पन्नं संश्लेष-रसम् अनुसन्धाय निर्वृतो भवतीति। 
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - १०</summary>
 
 पूर्व दशक में आहवार श्रीशठकोप सूरि को भगवान् का जो सर्वांङ्ग अनुभव प्राप्त हुआ, वह वास्तव में अपूर्व ही था । कोई भी चेतन इससे अधिक मांग नहीं सकता, तथा सर्वशक्तिमान् भगवान् भी इससे बढ़कर नहीं दे सकते। आगे यह अनुभव अविच्छिन्न रूप से चलता रहे, बस यही मांग कर सकते हैं । इस दशक में श्रीसूरि पूर्वोक्त अनुभव का ही रोमन्थन करते हैं । जिस प्रकार गाय चरते समय घास-पात आदि अपने आहार को शीघ्रतावश बराबर चवाये बिना तालु या पेट में रख लेती है । बाद में पेड़ के नीचे या किसी एकान्त स्थल में उसे उगलकर आराम से चवाती रहती है, इसे रोमन्थन कहते हैं । यही दृष्टान्त श्रीसूरि पर भी घटता है। उन्हें पूर्व में जो अपूर्व अनुभव प्राप्त हुआ, उसका अब पूर्ण रसास्वादन कर रहे हैं । श्रीसूरि विचार करने लगे कि – अहो ! यह अपूर्व फल मुझे कैसे प्राप्त हुआ ? इसके अनुरूप मुझ में कोई साधन नहीं है । इस प्रकार विचार कर वे इसी निष्कर्ष पर पहुंचे कि यह तो करुणासागर श्रीप्रभु की निर्हेतुक कृपा का ही फल है; जिन्होंने सृष्टिकाल में चेतनों को असत्पथ से हटकर सन्मार्ग का अवलम्बन लेने के लिये अपनी निर्हेतुक कृपा से करण - कलेवर आदि प्रदान किया । अनादि काल से संसार में भटकते हुए मुझे, नित्यसूरियों के योग्य इस अपूर्व फल को उन्होंने प्रदान किया । अहो ! यह कैसी विलक्षण कृपा है । इस प्रकार पूर्व में अनुभूत संश्लेष रस का अनुसन्धान करते हुए वे, आनन्द सागर में निमग्न होते हैं । श्रीसूरि में दृष्ट अद्वेष व आभिमुख्य से लेकर ज्ञान भक्त्यादिपर्यन्त सब भगवत्कृपा से लब्ध हैं; अतः वे साधन कोटि में नहीं आते। आने पर भी इस महत्तम फल के समकक्ष नहीं हो सकते। यदि कोई व्यक्ति, नींबू को चढ़ाकर राजा से राज्य प्राप्त करे, तो क्या वह राज्य का उचित मूल्य होगा ? कदापि नहीं । अतएव इस अपूर्व आनन्द प्राप्ति का निर्हेतुकी भगवत्कृपा ही कारण है, जिसका यहाँ पर श्रीसूरि अनुभव कर रहे हैं । 
 
-</details>
 </details>
 
 <details><summary>Rangaswami - ईडु (en - प्रवेशम्)</summary>
@@ -82,5 +90,14 @@ When the Lord creates the individual, He provides the tools for him to pursue th
 
 [^1_10_4]: The assertion, ‘there is nothing from his side as reciprocation in par with this result’ shall be related with the other statement, ‘though as such, the Lord, out of His incomparable mercy blessed the all, who toiled themselves within the ocean of the samsāra (see the subtitle, ‘Nammāḻvār’s spiritual joyfulness upon the Lord Śrīman Nārāyaṇa’ [[P223]] (Introduction)). If so, within this background, the divine [[bless|bliss]] enjoyed by the samsāris are equated with the enjoyment of the nityasūris. Through this analyzes, the glory of the Lord is transparently understood.
 </details>
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+In this decad, the Lord‘s voluntary or spontaneous grace is prominently brought out and extolled by the Āḻvār. Some Ācāryas, however, hold that the Āḻvār gives vent to his boundless joy resulting from the Lord‘s contact with him, limb by limb, mentioned in the preceding decad. The remarkable approach of Śrī Parāśara Bhaṭṭar, that intellectual giant of extraordinary divine fervour to this decad is as follows:
+
+In the preceding decad, the Supreme Lord was shown to have finally got on to the Āḻvār’s head. Could there be any mystic experience more exalted than this? It was now up to the Lord to keep it up without once again snatching Himself away from the Āḻvār. That apart, the highest bliss, thus conferred by the Lord on the Āḻvār, led him on, to an introspection as to how he came by it. A thread-bare analysis of his own attainments reveals that he has none whatsoever and, at best, it could be said that he was God-bent and free from hatred for Him. Can it be said that a lemon fruit has secured a Kingdom, simply because a subject reverently placed a lemon fruit at the feet of a munificent King and got a liberal gift of territory, at the King’s pleasure? It is absolutely impossible, rather, it would be preposterous to correlate the slender means of the Individual, as good as non-existent, with the ‘End’, of mighty dimensions, as in the example cited above. Verily, the Lord is the root-cause even for the little merit, if any, acquired by the Individual, down the ages, as the latter was dowered with body and limbs, and put on a career of useful activity, only by Him. And so, the present ecstatic experience of the Āḻvār is traceable only to the Lord’s redemptive grace and, little wonder, the Āḻvār thaws down in grateful acknowledgement of the Lord’s benefaction, totally unrelated to the merit in him.
+
+It will be seen from the above exposition that Bhaṭṭar lays emphasis on the Lord’s redemptive grace besides sharing the view of the other Acāryas, so far as the Āḻvār’s ecstatic experience is concerned.
 </details>
 </details>

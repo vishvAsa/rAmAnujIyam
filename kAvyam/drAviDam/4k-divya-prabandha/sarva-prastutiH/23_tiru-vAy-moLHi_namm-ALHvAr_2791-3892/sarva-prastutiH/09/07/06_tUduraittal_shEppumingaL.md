@@ -38,6 +38,20 @@ and the band around my waist are becoming loose.”
 
 दुम्बिगळ गुम्पुगळे\! निम्म झेङ्कारध्वनिगॆ मारुहोगदवरे इल्ल. हागॆ ऎल्लरन्नू निम्म ध्वनियिन्दले आकर्षिसुव शक्तिनिमगिदॆ. आद्दरिन्द नीम तिरुमूऴिक्कळन्नल्लि वासवागिरुव अवन बळि होगि, “अवळु तन्न बळॆगळन्नू, वस्त्रगळन्नू कळॆदुकॊण्डिद्दाळॆन्दु हेळि. अन्दरॆ, अवळ बळॆगळु सडिलवागिवॆ. अष्टरमट्टिगॆ अवळु कृशळागिद्दाळॆ.’ ऎन्दु ऒत्तिहेळि, हागॆहेळिदरॆ, नीम तोटग ळिन्द सुत्तुवरिद तिरुमूऴिक्कळन्नल्लि निमगिष्टबन्दष्टु मधुपानमाडबहुदु. ऎन्दु हेळुत्ताळॆ पराङ्कुशनायकि.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+भृङ्गावली - भरित - पुष्पवनावृते श्री - नावायू - पुरे विजयसे सततं हरे ! त्वम् । गोपालनाथ ! तव सत्यमहं हि दासो ! नेत्रद्वयं मम हि दर्शनसौख्यकाङ्क्षि ||
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Ye, sweet-sounding bees, if you would unto my Lord fly down,  
+Who the Divine Mother bears on His winsome chest and goes gay,  
+Residing in Tirumūḻikkaḷam, full of flower gardens,  
+Shedding honey in plenty and unto Him my oral message convey,  
+My saree and bangles I shall indeed regain.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३७४४ - ०६</summary>
@@ -63,7 +77,7 @@ and the band around my waist are becoming loose.”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
 
@@ -81,6 +95,7 @@ and the band around my waist are becoming loose.”
 [^7_7_4]: नित्यसूरिभिः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
 
@@ -89,7 +104,6 @@ and the band around my waist are becoming loose.”
 
 + हें मधुर शब्द बोलने वाले भमरो ! जहाँ उद्यानों के पुष्पों में गुजार करते हुए मत्त मधु- कर मधुपान करते हैं, उस तिरुमूलिक्कल नामक दिव्य क्षेत्र में नित्य निवास करने वाले, लक्ष्मी को अपने वक्षस्थल पर बसाने वाले सर्वेश्वर के प्रति, मेरा वचनरूप दूतवाक्यको अगर बताना चाहो तो, मेरे कान्तियुक्त कङ्कण और वस्त्रों के शैथिल्य की बात बताओ । ( विरह दुःख से दुर्बल शठकोप- नायिका के कङ्कण और वस्त्र भूमि की ओर खिसक रहे हैं - यह बताना है ) ॥ ६ ॥
 
-</details>
 </details>
 </details>
 
@@ -133,5 +147,29 @@ and the band around my waist are becoming loose.”
 वण्डिऩङ्गळे! मेगङ्गळ् मुदलाऩवऱ्ऱैत् तूदुविट्टेऩ्। अवऱ्ऱिऱ्कु इऩिय कुरलुडऩ् सॊल्लत् तिऱमैयिल्लै, नाऩ् सॊऩ्ऩ सॊल्लै अव्वाऱे, मदुरा मदुरालाबा किमाह मम पामिऩी ऎऩ्ऱाऱ्पोले परिवुडऩ् केट्कुम्बडि सॊल्ल वाय्प्पुऱ्ऱ नीङ्गळ्, पोगुम्बोदु अङ्गे पॊऴिल्गळिले तङ्गि मिक्क कळिप्पुडऩ् ऎत्तऩैबोदु वेण्डुमाऩालुम् मदुवै नुगर्न्दु उङ्गळ् कुरलै मदुरमाक्किक् कॊण्डु अवर् तिरुमार्बिल् उऱैयुम् तिरुमगळारोडु सरसमायिरुक्कुम् समयम् पार्त्तु ऎऩ्सॊल्लैच् चॊल्लुगिऩ्ऱीर्गळाय् ऒळिनिऱैन्द वळैयैयुम् उडलैयुम् पऱ्ऱि विडामऱ् सॊल्लुङ्गळ्। एदो अऴुक्कुत् तुणि उडुत्त अवस्त्तैप्पडुगिऱाळ् सुडर्वळैयिऴन्दाळ्, नल्लवाडै तरिप्पदिल्लैयॆऩ्ऱवाऱु सॊल्लुङ्गळ्। तिरुमगळॆल्लाम् सॆय्वाळ् ऎऩ्ऱबडि तूमॊऴि संस्कारक्रम सम्बऩ्ऩामत्रुदाम विलम्बिदाम्: उच्चारयदि कल्याणम् वासम् ह्रुदय हारिणीम्।  
 सुडर्वळैयुम् कलैयुमे। कलै आडै, अणियविल्लैयॆऩ्ऱ सॊल्बाट्टि लिल्लै। एदो अणिन्दिरुक्किऱाळ्। ऎव्वळवु अवसियमो अव्वळवुक्कुमेल् अणियविल्लै। सुडर्वळैयुम् कलैयुम् नीरे कॊण्डीर् ऎऩ्ऱु विरित्तुच् चॊल्ल वेण्डुमॆऩ्बदऱ्काग विऩैमुऱ्ऱै विट्टदाम्, नीङ्गळ् अवरिडम् तूदु सॊल्वीर् कळागिल् अदुवे ऎऩक्कु वळैयुम् कलैयुमागुम् ऎऩवुम् पॊरुळ् उरैप्पर्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र॥ तूवॊनाय् 
+सप्तम दशक. 
+
+— 
+M 
+
+455 
+मदु - मधुवन्नु, पॊल् - उद्यान 
+— 
+
+रम्यवाद शब्दगळिन्द मातुगळन्ना डुव, मण्णु इनक्का४ - भ्रमर समूहगळॆ !, पोदु - पुष्पगुच्छ गळल्लि, इरैत्तु - कोलाहल शब्द वं माडि, नुकरुम् - पानमाडुवुदक्कॆ अनुकूलवाद वुळ्ळ, मूक्कळु - तिरुमूलक्कळदल्लि, उयुम् - वास माडुव, वादरॆ - श्री देवियन्नु, तम् - तम्म, मार्वक - वक्षस्थळदल्लि नित्यवासमाडुवन्तॆ, वैत्त‌ु - इट्टु कॊण्डिरुव स्वामिगॆ, र्ऎवाय माppम् - नन्न बायिमातुगळाद, तूदु उरैतल् - दूतवाक्यवन्नु, शॆप्पुदिरेश् - हेळुविरादरॆ, शुडर् - प्रकाशमानवाद, वळ्ळियु-बळॆगळन्नू, कलॆयुमॆ-वस्त्रगळन्नू कुरितु, तूदु उरैल् - नन्न मातन्नु दूतवाक्यरूपवागि माडि कॊण्डु शॆप्पु र्मिकळ्-(अवुगळु शिथिलवागुत्तिवॆयॆन्दु) हेळिरि.
+
+ता॥ रम्यवाद शब्दगळुळ्ळ भ्रमरसमूहगळे ! पुष्पगुच्छ गळल्लि मधुपानवं माडलु अनुकूलवाद उद्यानगळुळ्ळ तिरुमू कळदल्लि वासमाडुव लक्ष्मीवक्षस्कनाद स्वामिगॆ नन्न मातुगळन्नु नीवु दूतरागि होगि हेळुविरादरॆ, नन्न कै बळॆगळू वस्त्रगळू शिथिलवागुत्तिवॆयॆन्दु दूतवाक्यवन्नु हेळिरि.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The *Sweet-sounding* bees typify the Ācāryas who can win over the Lord through their *persuasive eloquence*.
+
+\(ii\) The Nāyakī does not even want the bees to come back and tell her what the Lord has to say in reply to her message. It would indeed be sufficient if they just conveyed her message to the Lord who is her avowed Saviour, pledged to protect her. What is even more assuring to the Nāyakī is the effective intercession and purposeful pleading of Śrī Mahālakṣmī, on behalf of the Nāyakī. All that the bees have got to do is to go to Tirumūḻik-kaḻam, where the flower gardens yield plenty of food (honey) for them and incidentally tell the Lord about her in the immediate presence of Lakṣmī. In that propitious setting, the Nāyakī is quite sanguine of the result, namely, the restoration of the Lord to her and that would mean, she will, once again, don her saree all right and the bangles will also rest well on her wrist.
 </details>
 </details>

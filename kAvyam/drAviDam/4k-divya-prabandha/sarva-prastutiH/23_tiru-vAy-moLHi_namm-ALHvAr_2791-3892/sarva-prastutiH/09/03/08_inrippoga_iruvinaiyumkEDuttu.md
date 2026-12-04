@@ -33,6 +33,19 @@ where the gods of the sky come to worship the lord.
 
 “तन्नन्नु आश्रयिसिदवर पुण्य, पाप ऎम्ब ऎरडू विधवाद कर्मगळू शेषविल्लदन्तॆ मत्तॆ जन्मवॆत्तदन्तॆ, बेकाद शरीरदल्लियू सेरदन्तॆ, शरीरबेरॆ, आत्मबेरॆऎन्दु भेदमाडि तोरिस लागदन्तॆ, ऎळ्ळिनल्लिऎण्णॆयू इरुवन्तॆ, अवनॊडनॆ ऒन्दागिद्दु उज्जीविसबेकॆन्दु स्वामियु आसॆ पडुत्तानॆ. आ स्वामियु नॆलॆयागिनिन्तु ऎल्लरन्नू रक्षिसुत्तिरुव स्थलवे वेङ्कटाद्रि, तिरुवेङ्गडं ऎन्दु करॆयल्पडुव तिरुमलॆयु, अदु ई भूमियल्लिरुव अत्यन्त महिमॆयुळ्ळ दिव्यक्षेत्रम अल्लि होगि स्वामियन्नु आश्रयिसि, कैङ्कर्यवन्नु माडुववरे नित्यसूरिगळु.” ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+प्रध्वंस्य च द्विविधकर्मफलं प्रवेश देहेषु चापि विविधेषु निवार्य चास्मान् । उज्जीवयन् जगति भाति च वेङ्कटाद्रौ सं प्राप्य साञ्चलिपुटाः किल सन्ति देवा ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Right in this sprawling world is the holy mount Vēṅkaṭam,  
+Where stands the Lord, Who the devotees awaits and salves them,  
+Clearing them of fruits, good and bad; Celestials they could be deemed,  
+That unto the holy Mount repair and worship the Lord Supreme
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३७०२ - ०८</summary>
@@ -58,7 +71,7 @@ where the gods of the sky come to worship the lord.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
 
@@ -71,6 +84,7 @@ where the gods of the sky come to worship the lord.
 अत्यन्ताभावायोभे कर्मणी विनाश्य — पुण्य-पाप-रूपे उभे कर्मणी, सवासनं यथा निवर्तेतां तथा कृत्वा। स्वयम् एव निवर्तयितुं विचारयेच् चेत् तदा किल केषुचित् सत्सु कानि — चिन् निवर्तेरन्। एकतया शरीरे प्रवेशाभावाय — पुनश् च रुचि-वासनयोः सत्त्वे, अचित्-तत्त्वेन सह मिलित्वा, शरीरे प्रवेशं कृत्वा, तत्-प्रयुक्त-क्लेशम् अवश्यम् अनुभवेत् किल; तदभावाय। उज्जीवयितेत्यादि — "आत्मनो रक्षिष्यन्" (रा॰ यु॰ ६०.३) इत्य् उक्त-प्रकारेण, सर्व-रक्षणार्थम् अवसर-प्रतीक्षः सन् यत्र तिष्ठति स श्री-पर्वतः। महापृथिव्याम् अस्ति — श्री-पर्वतवत्त्वाच् छ्लाघ्या या भूमिस् तत्रास्ति श्री-पर्वतः। तेन किं लब्धम्? गत्वेत्यादि — तावत्-पर्यन्तं [[पादर्गांत|पादगतिं]] लब्ध्वा गन्तुं समर्थाः भाग्याधिकाः किल; "न ते मनुष्या देवास् ते" (रा॰ सु॰ ३३.१७) इतिवत्, तस्य शीलादि-गुणम् अनुसन्धाय वदति। प्रेमान्धानां तत्-स्थलस्यैतत्-स्थलस्य च तारतम्यं नास्ति किलालभ्यतायाम् ॥ ८ ॥
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
 
@@ -78,7 +92,6 @@ where the gods of the sky come to worship the lord.
 
 + पुण्य और पाप रूपी दोनों कर्मों को वासना के सहितविनाश करके अचित्तत्त्व के साथ एक होकर ( आत्मा के ) शरीर में प्रवेश करने से प्राप्त क्लेशों को मिटाते हुए सबकी रक्षा करने वाला श्रीवेङ्कटाचल, इस विशाल पृथिवी पर ही विद्यमाम है, जहाँ जाकर देवता लोग करबद्ध होकर प्रणाम करते हैं; अर्थात् वहाँ पहुँचकर प्रणाम करने वाले देवतुल्य हैं । ( भगवान् के शीलादिगुणों का अनु- सन्धान करके प्रेमान्ध भक्तों के लिए परमपद और इस पवित्र धाम में कोई अन्तर नहीं है ) ॥ ८ ॥
 
-</details>
 </details>
 </details>
 
@@ -116,5 +129,27 @@ where the gods of the sky come to worship the lord.
 परमबदमॆऩ्ऱ वैगुण्डमाऩदु इरुविऩैयुम् पोऩवर्गळालेये पॆऱप् पडुव तॊऩ्ऱागुम्। इरुविऩै पोवदऱ्कु पक्तियॆऩ्ऱ उबायंवेण्डुम्; परम पदमे  
 विऩैगळैप् पोक्कुवदऩ्ऱु। अदु वॆगुदूरत्तिलुमुळ्ळदु। अव्वाऱिऩ्ऱि इप्पुवियिले यिरुप्पदु वेङ्गडम्। इत्तिरुमलैयिऩ् सेर्क्कैयाले इप्पुवि नीळ् निलमायिऱ्ऱु। मिक्क मेऩ्मैयुऱ्ऱदु इदुवे विऩैगळै यॆल्लाम् सवासऩमागप् पोक्कुवदाल् वेङ्गडमॆऩ्ऱु वऴङ्गप्पडुगिऱदु। वेङ्गडम् सॆऩ्ऱार्क्कु तेहात्म प्रममुम् अदऩ् मूलमाऩ पिऱवित् तॊडर्च्चियुम् पोय् विडुम्। इम्मलै इदऱ्कागवे परमबदत्तिऩिऩ्ऱु ऎम्बॆरुमाऩाल् कॊणरप् पॆऱ्ऱदॊऩ्ऱागुम्। आयिऩुम् इदऩैच् चॆऩ्ऱु एऱि अवऩैक् काण नमक्कु सक्तियिल्लैये। सॆऩ्ऱु तॊऴुगिऱवर्गळ् तेवर्गळॆऩ्ऱे सॊल्लवेण्डुम्। नित्य सूरिगळे अवर्गळॆऩ्ऩलाम्। 'न ते मनुष्या तेवास्ते ये सारुसुब कुण्डलम् | मुगम् त्रयन्दि रामस्य वर्षे पञ्जदसे पुन:' ऎऩ्ऱु तयरदऩ् तुयरमुऱ्ऱुच् चॊऩ्ऩदे नामुम् सॊल्वदाम्। इव्वळवरुगिल् इरुप्पवऩैयुम् पॆऱ पाक्कियमऱ्ऱ नॊण्डिगळ् नाम्। नमक्कु इऩि इरुविऩैयुम् पोऩाल् ताऩ् वेङ्गडम् पुगवागुम् पोलु मॆऩ्ऱबडि।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र ॥ इरुविनैयुम् - पुण्यपापरूप द्विविधकरगळन्नू, 
+प इनिवोक - इल्लदॆ होगुवन्तॆ, कॆडुत्तु ~ नाशपडिसि, ऒनि - प्रकृति यॊडनॆ सेरि, अक्कि - देवादि शरीरदल्लि, पुकाव्य - प्रवेशिसदॆ इरुवन्तॆ, उय्यक्कॊर्ळ्ळा - (चेतनर) उजीवनवन्नु उण्टुमाडुव वनु, निन्न - निन्तिरुव, वे डव - श्री वे टाद्रियु, नी निलत्तु - श्लाम्यवाद भूमियल्लि, उळ्ळदु इरुत्तिदॆ. शॆनु - अदर समीपक्कॆ होगि आश्रयिसि, कैतॊवा‌ क - अ०बलि माडुववरे, तेवर्‌कळ् देवतॆगळु (नित्यसूरिसदृशरु). 
+5 
+अ 
+414
+
+ता॥ पुण्य पापरूप द्विविधकरगळन्नू नाशपडिसि, नानाविध प्राकृतशरीर प्रवेशवन्नु निवारणमाडि, नम्म 
+उजीवनवन्नु उण्टुमाडुव स्वामियु निन्तिरुव श्रीवेटाद्रियु ई विशालवाद भूमियल्लि प्रकाशिसुत्तिदॆ. अदर समीपक्कॆ होगि आश्रयिसि अञ्जलि माडुववरे नित्यसूरिगळु (देवतॆगळिगॆ समानरु), 
+(८) तॊन्दु मामल‌ नीं शुडर् दूपण्णु, 
+ऎदुवॆन्नुविदु मिकै यादलिल्, पणदिल् तॊल्‌पुर्क पाम 
+तणवुमायेनुन ताळकळे,
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) In the preceding song, the Āḻvār longed for the vision of the Lord in Heaven but that would not be possible in this material body. The Lord, however, pointed out to the Āḻvār the possibility of his enjoying, right in this body, the Lord at Tiruvēṅkaṭam, in this very land. But the Āḻvār avers that it is only the stout-hearted Devas, who can remain stable and enjoy the Lord at Tiruvēṅkaṭam and that it would be next to impossible for men of his melting tenderness of heart, breaking down in ecstasy, eyes swimming with tears of delight and faltering legs, to steady themselves and worship Lord Veṅkaṭēśa. And so, according to the Āḻvār, Tiruvēṅkaṭam, though situated on Earth, affords little scope for worship, by one of his stance.
+
+\(ii\) It is the Lord’s spontaneous grace that extricates the subjects from the clutches of the fruits of their good and bad actions which consign them to Svarga and hell, respectively. The one is as much an impediment as the other, to the final emancipation of the individual. The upaniṣads declare that the fruits, either way, have to be enjoyed by the individual soul, unless the Lord, in His redemptive grace, cuts them out and puts the subject in Heaven, with a clean slate, unencumbered in any way, by one thing or the other, ‘merit’ as well as ‘demerit’.
 </details>
 </details>

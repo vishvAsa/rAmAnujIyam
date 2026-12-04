@@ -4,6 +4,14 @@ title = "+०४ शार्वे"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+श्रीमद्दामोदरत्वाद् अमरपरिषदामप्यगम्यत्वभूम्ना  
+चक्राधीशायुधत्वाद् वटदलशयनान् नागराजेशयत्वात् ।  
+मोक्षस्पर्शोन्मुखत्वात् परमपुरुषता माधवत्वादियोगाद्  
+दुष्प्रापोऽयं भजद्भिः सुगम इति दृढं माधवं सोऽभ्यधत्त ॥ (10-4) 117
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 आसक्तिनिश्चययुतः स्वफलागमस्य  
@@ -19,7 +27,7 @@ title = "+०४ शार्वे"
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००, प्रवेशम्)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ४</summary>
 
@@ -37,6 +45,7 @@ title = "+०४ शार्वे"
 [^footnote_X]: श्रीभाष्यकाराणां निर्वाहः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ४</summary>
 
@@ -48,5 +57,9 @@ title = "+०४ शार्वे"
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+In the preceding decad, the Āḻvār suffered the pangs of separation from the Lord, akin to those experienced by the Gopīs, even when the Lord was in their midst. Just as the Gopīs were placated by Lord Kṛṣṇa, the Āḻvār was pacified by the Lord and his fears were quelled when the Lord assured him that He would no longer get parted from him. Rid of the fear of prolongation of his bondage, the Āḻvār is now jubilant over the near prospect of his ascent to the Lord’s feet in Heaven. He, therefore, gets busy in giving the finishing touches, appropriate to this grand hymnal of unparalleled sweetness and grandeur. He has begun to realise the fruits of the devotion (Bhakti), preached by him to others, right from I-2 and onwards. It may be recalled that Rāvaṇa turned a deaf ear to Vibhīṣaṇa’s pious entreaty and advice but it only intensified the latter’s devotion which led him on to Rāma’s camp itself. This decad sets out how God is attainable through love.
 </details>
 </details>

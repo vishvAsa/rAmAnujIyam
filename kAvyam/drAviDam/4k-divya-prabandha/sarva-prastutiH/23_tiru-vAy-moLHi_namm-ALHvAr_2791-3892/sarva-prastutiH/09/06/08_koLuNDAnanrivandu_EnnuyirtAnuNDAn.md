@@ -35,6 +35,23 @@ where beautiful dark clouds float in the sky.
 
 नन्नन्नु ऒम्मॆयू अनुभविसिये इल्लवेनो, हॊसदागि नन्नन्नु काणुत्तिद्दानेनो ऎम्बं तॆ, स्वामियु नन्नबळि बन्दु नन्न श्रेष्ठवाद आत्मनन्नु अत्यन्त प्रीतियिन्द अनुभविसिदनु. ऒन्दु दिवस मात्रवल्ल\! प्रतिदिनवू ऒन्दॊन्दु बारियू हॊसदागि अनुभविसुवन्तॆये आसॆयिन्दले नन्नन्नु स्वामिअनुभविसिदनु. नन्नस्वरूपवन्नू गुणगळन्नू शरीरवन्नू अनुभविसुवाग अमगळल्लि यावव्यत्यासवन्नू अवनुकाणलिल्ल. अदु नन्नभाग्य, नीरुतुम्बिद मोडदबण्णद दिव्यरूप दॊन्दिगॆ तिरुक्काट्करैयल्लि नॆलॆसिरुव नन्नस्वामिगॆ, दास्यवन्नु माडलिल्लवो नानु ऒप्पिकॊण्डुदु\! हीगिरुवागलू नन्न आत्मवन्नु अवनु हीगॆ कष्टपडिसुत्तिद्दानॆ\! निन्न आत्मवू ईगागले अवनदे आगिदॆयल्ला\! ऎन्दु आऴ्वाररु मत्तॆ पराङ्कुशनायकियागि हलुबुत्तारॆ.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+भुक्त्वा च देहमपि मे स्वयमागतोऽयं चात्मानमप्यहह ! मेऽत्र दिने दिने च ।  
+।  
+निश्शेषमेव परिभुज्य चकास्ति मेघ-  
+श्रीकालकरै - प्रभुरहो ! मम दास्यमीदृक् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+There’s indeed nothing I could unto the Lord offer  
+And yet, He did out of His voluntary grace enter  
+My soul and day by day consumed it, in full;  
+Should my cloud-hued Lord, Who does in Kāṭkarai dwell,  
+Afflict thus my soul, simply because I am His vassal?
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३७३५ - ०८</summary>
@@ -60,7 +77,7 @@ where beautiful dark clouds float in the sky.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
 
@@ -75,6 +92,7 @@ where beautiful dark clouds float in the sky.
 "त्वम् एव किम् एवम् अन्वभवः, गुणानुभवेक-यात्राणां नित्य-सूरीणाम् अप्य् अनुभव-प्रकारो ऽयं किल ?" इत्य् उक्तः, ते वा मयाऽनुभूतम् अन्वभवन् किम् ? इत्याह ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
 
@@ -85,7 +103,6 @@ where beautiful dark clouds float in the sky.
 पाधिक बन्धु
 यह कैसा भोग है ? ॥ ८ ॥
 
-</details>
 </details>
 </details>
 
@@ -123,5 +140,32 @@ where beautiful dark clouds float in the sky.
 ऒरु नाळ् अऩुबवित्तु विट्टॊऴिन्दालुम् पूर्णाऩुबवम् कॊडामलिरुङ्दालुम् विड निऩैक्कलाम्। अव्वाऱिऩ्ऱि पऱ्पल नाळ् पुगुन्दु इदऱ्कु मुऩ् अऩुबवियाद वस्तुविल् पारिप्पदु पोल पारित्तुण्डाऩ्। ऎऩ्ऩुयिर् ताऩुण्डाऩ्। ऎऩ्ऩुयिरैप् पोले वेऱॊऩ्ऱै अदऱ्कु मुऩ् उण्डदागवे तॆरियविल्लै। अव्वाऱागिल् ऎऩ्ऩिडम् पारिक्कामाट्टाऩे। एदो ऒरुदरम् पारित्तु इऴन्दु पिऱगु विट्टुविट्टु वेऱु उयिरॊऩ्ऱैप् पऱ्ऱियिरुप्पाऩॆऩ्ऱु निऩैक्क। वेण्डा। नाळ्दोऱुम् वन्दुण्डाऩे। ऒव्वॊरु तडवैयिलुम् पुदियदॊऩ्ऱिले पारित्ताऱ् पोलेयऩ्ऱो ऎऩ्ऩिडम् अवऩ् अऩ्बु कॊण्डदु। नीर् कॊण्ड मेगम्बोल् इरुन्दु नऩ्गु वर्षित्तरुळिऩवऩ् ऒरु समयत्तिलुम् ऎऩ्ऩैयाट्पडुत्त विरुम्बामल् समानबोगमाक्कि पुसिप्पवऩागवे यिरुन्दाऩे। आगैयाल् अवऩिडम् ऎऩ्ऩुयिर् पट्टदेयागुम्। अवऩ् कुणङ्गळै अवऩ् कुणङ्गळै निऩैत्तुप् पडुमे यल्लदु विडादॆऩ्ऱबडि।  
 कोळुण्डाऩऩ्ऱि वन्दु ऎऩ्बदऱ्कु इदु वरैयिल् स्वीगरित्तु अऩुबवियादवऩ् पोल मिक्क आवलुडऩ् वन्दु ऎऩ्ऱ पॊरुळैप् पोल्, ऎऩ्ऩाल् कॊळ्ळप् पडादवऩायिरुन्दे ऎऩ्ऩैक् कॊण्डॆऩ्ऱुम्, ऎऩ्ऩिडमिरुन्दु उबगारम् वियाज मॊऩ्ऱैप् पॆऱामले निर्हेदुगमागक् कलन्दु ऎऩ्ऱुम् उरै सॆय्वर्। ऎऩ्ऩारुयिर् पट्टदे उयिर्बट्टदु पट्टदे। उडम्बु पट्टाल् मरुन्दालाऱ्ऱलाम्; उयिर् पट्टाल् परिहारमेदु। कुणङ्गळै निऩैत्तुप् पॆऱप्पट्ट नोय्क्कुप् परिहारम् एदु? निऩैत्तलऩ्ऱि प्रत्यक्षमाय् कुणङ्गळैक् कलन्दु अऩुबविप्पदाऩाल् इन् नोय्बडादॆऩ्ऩलाम्। अह्दिल्लैये। वाऴैयिलैक् कुरुत्तै वरुम्बोदे वॆट्टि वन्दाल् वाऴै पडुवदु पोलायिऱ्ऱु ऎऩदुयिर् पडुवदॆऩ्ऱबडि।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र। कोळुर्णा (नन्नन्नु भुजिसिदनु, अनि-अदू अल्लदॆ, वस्तु- निष्कारणवागि बन्दु, ऎ उयिर्-नन्न आत्मवस्तुवन्नु, र्ता उण्णा, ताने भुजिसिदनु. (मत्तू) नाळुनाळ्- प्रतिदिनवू वन्नु-अपूर्व वागि बन्दु, ऎन्नॆ-नन्नन्नु, मुखवु र्ता उण्णा-निश्लेषवागि ताने भुजिसिदनु. काळनीर मेक-नीलवाद नीरुळ्ळ मेघदन्तॆ, र्तॆ-रम्यवाद, काळरॆ - तिरुक्काळरैयल्लिरुव, ऎ९ अप्पु - नन्न स्वामिगॆ अल्पट्टदु अने-दास्यवन्नु माडुत्तिदॆयष्टॆ! इदे ताने ! ऎं आरुयि‌पट्टदु, नन्न आत्मवस्तुवु अनुभविसुत्तिरुवुदु !
+
+ता॥ अवनु नन्न शरीरवन्नु भुजिसिदुदु मात्रवे अल्लदॆ नन्न आत्मवस्तुवन्नु कूड निष्कारणवागि बन्दु भुजिसिदनु. मत्तु प्रति दिनवू अपूर्ववागि बन्दु नन्नन्नु निश्लेषवागि भुजिसिदनु. नील मेघदन्तॆ रम्यवाद रूपवुळ्ळ नम्म तिरुक्का क्षेत्रद स्वामिगॆ नन्न आत्मवस्तुवु दास्यवन्नु माडुत्तिदॆ. 
+इदेताने नन्न आत्मवन्नु 
+एन अनुभवप्रकारवु ! 
+9 
+446 
+नवम शतक.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) Even as the Āḻvār experiences the marvellous communications unfolded unto him from the Lord, an inexhaustible fountain of bliss, ever fresh, the Lord enjoys the Āḻvār with a similar feeling of reciprocity. The Āḻvār says:
+
+(*a*) The Lord lavished His affections on the Āḻvār’s soul, purely as a matter of spontaneous grace;
+
+(*b*) The Lord enjoyed the Āḻvār with an avidity which gave one the impression that He had never before come across one, so delicious and
+
+(*c*) The Lord got hold of the Āḻvār, out of His own free-will and sweet grace (Paragata Svīkāra), as distinguished from ‘Svagata Svīkāra (*i.e*.) the Āḻvār courting Him.
+
+\(ii\) It might be questioned how the all-pervading Lord is said to have feasted on the Āḻvār’s soul, smaller than a spec. What the Āḻvār emphasises here is the exuberance of the Lord’s love unto the Āḻvār, which makes even his tiny little soul loom large in His eyes. It was just a frugal fare that Vidura provided for Lord Kṛṣṇa and Yet, He ate it with such great relish that it looked like a number of courses, as indicated by the plural phraseology, ‘Vidurānnādhi’, in the text.
+
+\(iii\) What precisely does the Āḻvār refer to, when he says that his soul is afflicted? It is sheer God-enjoyment, the rapturous contemplation of His auspicious attributes, transporting the Āḻvār to the realm of ecstasy, where one can hardly remain steady and stable. It is indeed a unique experience, very different from that of the ungodly, pitted against the Lord and smitten by His unrelenting arrows; the former is the region of the mind while the latter is purely physical.
 </details>
 </details>

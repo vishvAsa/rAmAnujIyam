@@ -36,6 +36,21 @@ of the lord born in northern Mathura.
 
 सम्पत्तु नम्मन्नुबिट्टु होदाग इवरु नमगॆ आपत्तिगॆ ऒदगुवरु ऎन्दु अवरिगॆ नम्म कैलि द्द धनवन्नकॊट्टु नम्बिरुत्तेवॆ. अन्थवरु नमगॆ सङ्कट उण्टादाग नामकॊट्ट हणवन्नु सालव न्नु मरळिकॊडदे वञ्चकरेआगुवरु. अवरन्नु नाम दूरविट्टागलू अवरदु अदेबुद्धिये. अद न्नु हेळि एनुप्रयोजन? उत्तरद मथुरॆयल्लि अवतरिसिद श्रीकृष्णन उदार गुणगळन्ने नॆनॆदु अवने रक्षकनॆन्दु शरणुहॊन्दि जीविसबेकल्लदे बेरॆउपायवे इल्लकाणिरि.” ऎन्दु उपदेशिसु त्तारॆ, आऴ्वाररु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+शय्यां प्राप्तः पुलिङ्गुज्यभिहितनगरे यासि मच्चित्तवासिन् नित्यं चासीन एव त्वमिह वरगुणश्रीपुर श्रीसमेतः । तिष्ठन् वैकुण्ठपुर्यां ! मयि च करुणया ! विस्मिता वीक्ष्य शीलं भावत्कं नृत्तसत्ता वयमिह जलदाभैहि बिम्बाधर ! त्वम् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+The men we court and pamper, after reflection deep,  
+As our certain saviours, in times of dire need,  
+Are helpless themselves and will thus betray us indeed;  
+’Tis no use talking about these ungratefuls, we will do well instead,  
+To turn our thougpts on the glory great of the One,  
+In North Maturai born, for our salvation lies therein alone.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३६७६ - ०४</summary>
@@ -61,7 +76,7 @@ of the lord born in northern Mathura.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
 
@@ -86,6 +101,7 @@ of the lord born in northern Mathura.
 [^1_4_4]: सुलभमौषधम् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
 
@@ -94,7 +110,6 @@ of the lord born in northern Mathura.
 + 'हमारे धनाभाव काल में ये सहायक बनेंगे' इस आशा से धनादि देकर संग्रह किये
 हुए संसारिलोग, कर्ज को चुका देने वालों की तरह कृतघ्न बन जायेंगे । वे लोग धन के रहते और न रहते समय भी वैसे ही रहेंगे । ऐसे कृतघ्नों की बात करने से क्या लाभ ? देखो, उत्तर मथुरा मैं [[अवत्तीर्ण|अवतीर्ण]] सर्वेश्वर कृष्ण के 'उदार गुण ही हमारे रक्षक हैं' ऐसा निश्चय कर आत्मकल्याण प्राप्त करने के अतिरिक्त कोई चातुर्य नहीं है ॥ ४ ॥
 
-</details>
 </details>
 </details>
 
@@ -134,5 +149,19 @@ of the lord born in northern Mathura.
 इल्लै। - नमक्किल्लै।  
 पन्दुक्कळो अल्लादारो यारायिऩुम् ऒऴुङ्गाग व्यवस्तै सॆय्दु पलरै साक्षिगळाग वैत्तु आबत्कालत्तिल् उदववेण्डुमॆऩ्ऱु वासिगमागवो लिगिदमागवो एऱ्पडुत्ति अवर्गळिडम् पॊरुळैच् चेर्त्तु निम्मदियाग इरुप्पवर्गळुम् कष्टप्पडवेण्डियदेयाम्। एऩॆऩिल्, अप्पडि अमैक्कप्पट्टुप् पणम् पॆऱ्ऱवर् कॊडुत्त कडऩै मीण्डुम् पॆऱ्ऱवरैप्पोल् कण्णॆडुत्तुम् काण माट्टार्। पणम् पॆऱ्ऱीरे ऎऩ्ऱु केट्टाल्, 'नादत्तमुबदिष्टदे' ऎऩ्गिऱबडि मुऩ् जऩ्मत्तिले अवरिडम् नाऩ् कॊडुत्त पणमे इप्पोदु नाम् पॆऱ्ऱदागुम्। इल्लैयेल् अवर्गळ् एऩ् अळिप्पर्' ऎऩ्ऱु मऱुमॊऴियळिप्पर्। आग अप्पडि अमैप्पदुम् अमैक्काददुम् ऒऩ्ऱेयागुम्। ऒरुवगै एऱ्पाडु इऩ्ऱि, नाम् कॊडुत्तालुम् कॊडुक्कामलेयिरुन्दालुम् पिऱर् तरामलिरुप्पदुबोल् अमैन्दालुम् उदवामैये। इन्द विषयङ्गळिल् उलगिल् नडक्कुम् विसित्रङ्गळैप् पऩ्ऩियुरैक्किल् पारदमाम्। अदऩाल् पलऩॆऩ्ऩ? आगैयाल् आबत्कालत्तिल् तेवगीवसुदेवादिगळाऩ यदु वंसत्तारैयुम् नन्दादिगळैयुम् मऱ्ऱुम् महाऩ्गळैयुम् काप्पदऱ्कागत् ताऩे वडमदुरैयिल् तोऩ्ऱिऩ कण्णऩिऩ् कल्याणगुणङ्गळे नमक्कुक् कदियाम्। आबत्तऩमावाऩ् अवऩे । अवऩै नम्बिऩोरै अवऩ् कैविडुवदिल्लै। कैयिलुळ्ळ त्रव्यत्तैयुम् अवऩुक्कॆऩ्ऱे वैत्तु वाळाविरुक्कलाम् पल तर्मङ्गळैच् चॆय्दवर्क्कुम् अवऩ् मूलमे पलऩागैयाल् अवऩे तर्ममागिऱदुबोल् तऩमुळ्ळवर् अदऩ् मूलम् पॆऱुमदैयुम् अवऩ् सङ्गऱ्पमिऩ्ऱिप् पॆऱवागादागैयाल् तऩमिल्लादार्क्कुम् अदऩ् मूलम् वरुम् पलऩै अवऩेयळिक्कवागुमाऩबडियाले अवऩे आबत्तिलुम् ऎप्पोदुम् तऩमावाऩ्। इट्टालुम् इडाविट्टालुम्, अरणाग अमैत्तालुम् इल्लैयाऩालुम् अवऩे काप्पवऩागैयाले क्रुदज्ञऩुम् स्वामियुमाऩवऩैये अरणागप् पऱ्ऱ वेण्डुमॆऩ्ऱबडि। तॆप्पर्। तप्र ऎऩ्ऱ सॊल्लिऩ् सिदैवु। तप्रर्-तॆप्पर्-अऱ्पर्। इऩ्ऱियिट्टालुम् अह्दे। 'अनुबक्रुदरैप्पोले' ऎऩ आगरत्तिलुळ्ळदु। अमैक्कप्पडादवर् पोलवे यॆऩ्ऱबडि। नञ्जीयरुरैयिल् इत्तुडऩ् वेऱु पॊरुळुम् कॊळ्ळप्पट्टदु। अदावदु—अमैक्कप्पट्टार् उदवुदलिऩ्ऱि नडुवे अऴिन्दुबोऩालुम् पलऩिल्लै यॆऩ्ऱदाम्। इऩि, इऩ्ऱि- तॆप्परागामल् इट्टालुम् अवर्गळ् प्रत्युबगारम् सॆय्वराऩालुम् अह्दे सॊऱ्पमे ऎऩ्ऩलाम्। इऩ्ऱि-उदव वेण्डुमॆऩ्ऱु अमैक्कामल् इट्टालुम् पणम् अळित्तुवन्दालुम् अह्दे-तॆप्परागैये। अऩ्ऱि, अवर्गळुक्कॆऩ्ऱे अळिक्कामल् अऱ्ऱ कालैक्कु वट्टियुडऩ् पॆऱलामॆऩ्ऱु पणत्तै यिट्टिरुन्दालुम् अवर्गळ् तीर्क्कामल् तॆप्परागैये यॆऩ्ग। सदिरे। पडादऩ पट्टुप् पिऱरै नम्बियळित्तुप् पलऩ् सिऱिदु पॆऱुवदुम् असादुर्यम्। ऒऩ्ऱुमे यळिक्कामल् इलगुवाऩ वऴियाल् पॆरुम् पलऩैप् पॆरुमाऩिडम् पॆऱुवदिल् सादुर्यमुण्डु। वरुणित्तॆऩ्ऩे। तॆप्परागिऱवरिऩ् तुर्गुणङ्गळिऩ् वगै कळै नाऩ् विरित्तुरैप्पदालॆऩ्ऩ पलऩ्? अऩ्ऱि, तॆप्परागारॆऩ्ऱु नीङ्गळ् वरुवदु तॆरियामे विच्वसित्तु वरुणित्तालुम् अदु तवऱागैयाले अदऩालॆऩ्?
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र॥ अ कालैकु - कैयल्लिरुवुदॆल्ला नष्टवादाग, अरणम आव‌ - नमगॆ रक्षकरागुवरु, ऎनॆनु - ऎन्दु हेळि हेळि, अमैक्क पट्टार्- द्रव्यादिगळिन्द वशीकृतरादवरु, इरणम् कॊण्ण-सिक्किद्दन्नु तॆगॆदुकॊण्डु होगुव, तेप्पर् आवर् - (वञ्चकराद) क्षुद्रजनराग वरु. इसि इट्टालुम्- नावु अवरन्नु दूरदल्लि बिट्टाग्यू, अ... दे- अवर कृत्यवु अदे आगुवुदु, वरुणित्तु ऎन्नॆ अदन्नु वर्णिसि एनु प्रयोजन ? वडमदुरैप्पि नर्व - 'उत्तरमधुरॆयल्लि हुट्टिद स्वामिय, वण् पुक उदार गुणगळन्नॆ, शरण् ऎनु-रक्षकवॆन्दु नम्बि, उय्यक अल्लाल्-उद्बविसबेकल्लदॆ, इल्लि कण्णीर् शदिरॆ- बेरॆ उपायवे (उजीविसुव सामर्थ्यवे) इल्ल, नोडिरि.
+
+ता॥ नम्म कैयल्लिरुव द्रव्यवॆल्ला नष्टवादाग नमगॆ आपत्काल दल्लि रक्षकरागुवरॆन्दु हेळि द्रव्यादिगळिन्द वशीकृतराद बनु परिवार गळू कूड सिक्किद्दन्नु तॆगॆदुकॊण्डु होगुव क्षुद्रराद वञ्चकरे आगुवरु. अदे अवर कृत्य. अदन्नु वर्णिसि एनु प्रयोजन ? उत्तर मधुरापुरियल्लि अवतरिसिद स्वामिय उदारगुणगळन्ने रक्षकवॆन्दु नम्बि नावु उद्बविसबेकल्लदॆ बेरॆ उपायवे इल्ल. नोडिरि,
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) Even those, who are currently well off, apprehend the possibility of lean days overtaking them and, therefore, lean, right from now, on some one in whom they have great confidence. But that very person, looked upon as their prospective saviour and pampered heavily, miserably lets them down, at the crucial moment. In Taittirīya Saṃhitā, First Kāṇḍa, fifth praśna, it is said that, in an encounter with the Asuras, the Devas once attained victory. Apprehending, however, the probability of their suffering defeat, in their next encounter with the Asuras, the Devas deposited with ‘Agni’ (Fire-God) their choicest wealth, as a stand-by, to fall back upon, during those dark days of defeat. The Fire-God, however, appropriated all that wealth unto himself and deserted them. Actually, those persons who are chosen as our prospective guardians and unto whom we entrust all our precious hoardings, knock them off, as if it was but a repayment of the debt we owed them earlier. Even assuming that the person, in whom we pin such a robust faith, is one of great integrity and, therefore, highly dependable, it is just possible that he suddenly passes away and leaves us in the lurch, at the crucial moment, dreaded by us so much.
+
+\(ii\) Did not Śrī Rāma chide Lakṣmaṇa that the latter would do well to recount Bharatā’s greatness, any length of time, much to his (Rāma’s) delectation but desist from indulging in a tirade against Kaikeyi? Even so, the Āḻvār says that we will do well to meditate on the great qualities of the Lord, instead of wasting our breath in denouncing the ungrateful men of the world. There is no greater good than such sweet contemplation of the Lord, who bestows on us, the eternal reward of Heaven for the mere submission of ours to Him, “I belong to You, I am Yours”. On the other hand, the result achieved by hanging on to others will hardly be commensurate with the effort put in by the supplicant.
 </details>
 </details>

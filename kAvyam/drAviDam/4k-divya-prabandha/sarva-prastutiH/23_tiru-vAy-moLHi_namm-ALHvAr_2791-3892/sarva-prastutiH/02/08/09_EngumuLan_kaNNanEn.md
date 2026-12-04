@@ -35,6 +35,20 @@ who took the form of a lion?
 
 आकर्षकनाद भगवन्तनु \(कृष्णनु\) ऎल्लॆल्लियू इद्दानॆ ऎन्नुव मगन मेलॆ कोपिसिकॊण्डु, इल्लि इल्ल अल्लवे \(अय्यो\) ऎन्नुत्ता हिरण्यकशिपुवु कम्बवन्नु ऒदॆयलु, अल्लिये आ क्षणदल्ले \(आगले\) अवनु सायुवन्तॆ अवतरिसिद नन्न नरसिंहस्वामिय हिरिमॆयॆम्बुदु आलोचिसुवुदक्कॆ श्रेष्ठवादद्दे. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+तं नृसिंहमसमं बत! वृत्ति को वा ? ।
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+The son affirmed, ‘Kaṇṇaṉ is everywhere  
+Shouted back irate Iraṇiyaṉ, “If he be not here?”  
+And slapped the pillar hard; there and then  
+The Lord appeared and killed the demon;  
+Indeed, my Naraciṅka’s glory is beyond deliberation.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_२९८८ - ०९</summary>
@@ -100,7 +114,7 @@ who took the form of a lion?
 (अवऩ् वीयत् तोऩ्ऱिय) तऩ् तोऱ्ऱरविले अवऩ् पिणमाम्बडि तोऱ्ऱिऩ। अदिर्त्तुक्कॊण्डु पुऱप्पट्टबोदै अट्टहासमुम्, ना मडिक्कॊण्ड उदडुम्, नॆऱ्ऱियदु कण्णुम्, उच्चियदु पुरुवमुमाय्क्कॊण्डु तोऱ्ऱिऩबोदु पॊसुक्किऩ पऩ्ऱिबोले उरुगिऩाऩायिऱ्ऱु पॊऩ्ऩऩागैयाले। (ऎऩ् सिङ्गप्पिराऩ् पॆरुमै) आश्रितवर्क्गत्तुक्काक नरसिंहमाय् उपकरित्तवऩुडैय परत्वम्, इऩ्ऱु सिलराल् आरायुम्बडि इरुन्ददो?
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
 
@@ -117,6 +131,7 @@ who took the form of a lion?
 [^8_9_1]: पराङ्कुशः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
 
@@ -124,7 +139,6 @@ who took the form of a lion?
 
 + 'श्रीकृष्ण परमात्मा, सर्वत्र व्याप्त हैं, इस प्रकार कहने वाले पुत्र प्रह्लाद के प्रति कुपित हिरण्यकशिपु के द्वारा 'यहाँ नहीं हैं' यह कहते हुए, खम्भ में प्रहार करने पर, उसी खम्भे से प्रकट होकर, उस असुर का विनाश करने वाले मेरे नरसिंह स्वामी का परत्व, अन्य किसी से विचारणीय रूप में अवशिष्ट है क्या ? ॥ ९ ॥
 
-</details>
 </details>
 </details>
 
@@ -164,5 +178,24 @@ who took the form of a lion?
 ऎव्वळवो तऩ् कुरुक्कळ् मूलमाग सिक्षै सॆय्यप्पट्ट पिऱगुम्, ऎव्वळवो ताऩ् पिऱर् मूलम् तण्डऩैयाम् सिक्षैगळैच् चॆय्दु वदैत्त पोदिलुम् तऩ् उऱुदियैत् ताऩ् माऱ्ऱामले वैत्तिरुन्द प्रह्लादऩॆऩ्ऱ पुत्रऩैत् ताऩे नेरिल् तॊलैप्पदाग निऩैत्तु, पळ्ळिक्कूडम् विट्टिरुक्क, ताऩुम् पगऱ् कार्यमॆल्लाम् मुडिन्दु निऱ्क, अन्दिप् पॊऴुदुक्कुच् चऱ्ऱु मुऩ्ऩे इरणियऩ्, 'नी ऒरुवऩैच् चॊल्लुगिऩ्ऱाये, अवऩ् ऎङ्गुळऩ्' ऎऩ्ऱु वॆगुण्डु विऩविऩाऩ्। 'ऎङ्गुमुळऩ्' ऎऩ्ऱाऩ् मगऩ्। उळऩागिल्, ऎङ्गावदु ओरिडत्तिल् इरुक्क वेण्डुमॆऩ्ऱु अवऩ् करुत्तु। एऩ् इप्पडि पॊय् सॊल्लुगिऱाय्, इङ्गिल्लैये ऎऩ्ऱु तऩ् अरुगिलिरुन्द, ताऩ् अळन्दिट्ट, तऩ् इल्लत्तुत् तूणैत् तट्टिऩाऩ्। ताऩ् अळन्दिडाद तूणागिल् यारो नट्टवर्गळ् अवऩैयुळ् वैत्तु कट्टिरुप्परॆऩ्ऩलाम्। वेऱॊरुवर् तट्टिऩाल् तट्टुप् पोदु तऩ् कैयिलडक्किक् कॊणर्न्दु अवऩै उळ्ळे पुगुत्तिऩरॆऩ निऩैप्पदाम्। अवऩ् अळन्दिट्टदागैयाले अवऩे तट्टिऩाऩागैयाले अङ्गे तोऩ्ऱ इडमिल्लैयॆऩ्ऱु अवऩ् ऎण्णिऩाऩ्। आऩाल् ऎम्बॆरुमाऩ् उडऩे अङ्गु निऩ्ऱे तोऩ्ऱिऩाऩ्। पिऱगु तोऩ्ऱिऩाल् मगऩ् पिऱगु कॊणर्न्दु सेर्त्तदाग निऩैप्पाऩ्, तोऩ्ऱामऱ् पोऩाल् मगऩ् मॆय्यऩाग माट्टाऩ्' ऎऩ्ऱु उडऩे अङ्गे तोऩ्ऱिऩाऩ्। तोऩ्ऱि मऱैन्दालुम् पोदुम्। सॊऩ्ऩदु मॆय्यायिडुम्। आयिऩुम्, 'किंबलोऽत्यगाः' ऎऩ्ऩ पलत्तिऩ् मेल् ऎऩ् आणैयै मीऱिऩायॆऩ्ऱबोदु अवऩैये पलमागवुम् कुऱिप्पिट्टिरुप्पदाल् अदु मॆय्याग वेण्डुमॆऩ्ऱुम्, इऩि प्रह्लादऩै अवऩ् सॆय्युम् परिबवम् पॊऱुक्क माट्टादबडियाऩदालुम्, इरणियऩुम् पोर् सॆय्यप् पुऱप्पट्टदालुम् अवुणऩ् वीम्बडि तोऩ्ऱिऩाऩ्। मुऴुच् चिङ्गमागिल् ‘उळऩ्' ऎऩ्ऱ उयर् तिणै इणैयादॆऩ्ऱु नरसिङ्गम् - सिङ्गप्पिराऩाऩाऩ्। अवऩ् पॆऱ्ऱुळ्ळ वरऩ्गळुक्कु विरोदम् वारादबडि अवऩ् वीयवुम् सिङ्गप्पिराऩाय्त् तोऩ्ऱिऩाऩ्। परमात्मा इङ्गिल्लैये ऎऩ्ऱु अवऩ् तट्टिऩबोदु तोऩ्ऱविल्लैयागिल् मगऩैप् पॊय्यऩॆऩ्बाऩ्। आत्मस्वरूबम् कण्णुक्किलक्कागादॆऩ्ऱु मगऩ् सॊऩ्ऩाल् अदै नम्बमाट्टाऩ्। तेहात्मवादियाऩ असुरऩुक्कु तेहत्तैक् काण्बित्ते सॊऩ्ऩदु मॆय्यॆऩ अऱिविक्क वेण्डुम्। तेहम् ऎङ्गुम् इरुक्कक् कूडियदिल्लैये ऎऩ्ऱु पार्त्तु ऎम्बॆरुमाऩ् 'ऎङ्गुमुळऩ्' ऎऩ्ऱबोदु ऎङ्गुम् नरसिङ्गमाय् निऩ्ऱाऩ्। ऒरु नरसिङ्ग रूबम् ऎङ्गुम् वियाबित्तिरुन्दाल् असुरऩिल्लत्तिले मुऴु उरुवत्तुडऩ् तोऩ्ऱवियलादॆऩ्ऱु पॊरुळ् तोऱुम् वॆव्वेऱु उरुवैक् कॊण्डाऩ्। इदऩाल् ऎङ्गुमुळ्ळ परमात्म स्वरूबत्तिऱ्कु ऒव्वोरिडत्तिलुम् ऎल्लाम् सॆय्य सक्ति निऱैवुण्डॆऩ्बदुम् विळङ्गलायिऱ्ऱु। सर्व सक्कऩुडैय ऒरु सक्तियिऩ् ओरंसम् इप्पोदु अऱियलायिऱ्ऱु। मुऴुप् पॆरुमै यार् अऱिवार्। अदुवुम् ऎप्पोदुम् आरायुम् निलैमैयिलेये उळदाम् ऎऩ्ऱबडि।  
 ऎङ्गुमुळऩ् कण्णऩ्। हरि ऎङ्गुमिरुप्पदागत् ताऩे प्रह्लादऩ् पगर्न्ददु। कण्णऩॆऩ्ऩलामो ऎऩ्ऩिल्-हरियुम् कण्णऩुम् ऒऩ्ऱाऩदाल् अव्वाऱु सॊल्वदु। कजेन्द्राऴ्वाऩ् मूलमे ऎऩ्ऱे अऴैत्तिरुन्दालुम्, कण्णा कण्णा ऎऩ्ऱदागक् कूऱुवदुण्डे। अदुबोलॆऩ्ग। अऩ्ऱि, कण्णऩॆऩ्ऱु हरियै आऴ्वार् सॊऩ्ऩदाम्। कीऴुम् मेलुम् कण्णऩैये कूऱुमिवर्, मगऩाऩवऩ् 'हरि ऎङ्गुमुळऩ्' ऎऩ्ऱु कण्णऩ् ऎङ्गुमुळऩागैयैच् चॊऩ्ऩाऩॆऩ्गिऱारॆऩ्ऱु कॊळ्ग। इङ्गिल्लैयाल्। आल्-आम्। इल्लैयाम्। इल्लैयॆऩ्बदु तिण्णमॆऩ्ऱु अवऩ् सॊल्वदु। अवऩ् वीयत् तोऩ्ऱिय। “अदिर्त्तुक्कॊण्डु पुऱप्पट्ट पोदैयट्टहासमुम्, ना मडिक्कॊण्ड उदडुम्, नॆऱ्ऱियदु कण्णुम्, उच्चियदु पुरुवमुमाय्क् कॊण्डु तोऱ्ऱिऩबोदु, पॊसुक्किऩ पऩ्ऱिबोले उरुगिऩाऩायिऱ्ऱु पॊऩ्ऩऩागैयाले” ऎऩ्ऱु ईट्टिल् विवरित्तदु काण्ग। (९)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति कण्ण-सर्वश्वर, ऎष्टु म्-ऎल्लॆल्लियू, उर्ळ-इरुववनु, ऎ-ऎन्दु हेळिद, मक-मगनन्नु (प्रह्लादनन्नु), कायन्नु - कोपदिन्द धिक्करिसि, इन्नु इल्लि, इयाल्-इल्लवे इल्ल, ऎन्नु-ऎन्दु तूण्-स्तम्भवन्नु, इरणिय-हिरण्य कशिपुवु, पुड्प्प - ऒदॆयलु अ-आ स्तम्भदल्लि, अदे - आक्षणदल्ले, अर्व-आ हिरण्यनु, नीय-नाशहॊन्दुवन्तॆ, तोय अवतरिसिद, ऎ-नन्न, शिप्पिर्रा नरसिंहस्वामिय, पॆरु-माहात्मवु आरायुम् - इन्तहुदॆन्द निर्णयिसलु, शे‌-साध्यवाद स्वभाववुळ्ळदुदो ?(B-na-d II)- 
+अष्टम दशक 
+205 
+सर्वत्र सन्निहित एव हरिः किलेति 
+प्राप्त सुते७पि च रुषा स हिण्यनाम । सम्मे न हीवददस्य वधाय तत्व-
+
+ता॥ “सर्वेश्वरनु ऎल्लॆल्लियू इरुवनु''- ऎन्दु हेळिद तन्न मगनाद प्रह्लादन विषयदल्लि हिरण्य कशिपुवु आत्यन कॊपाक्रान नागि (अवनन्नु नानाविधवागि दण्डिसि) ऒन्दु स्वम्भवन्नु तोरिसि इदरॊळु ऎल्लिदानॆ ? इल्लवॆ इल्ल'' -ऎन्दु तन्न कालिन्द ऒदॆयलु, आ क्षणदल्लिये आ सम्भदिन्द अवतरिसि अवनन्नु ध्वंसमाडिद नम्म 
+नरसिंहस्वामिय महिमॆयु इन्तहुदॆन्दु निर्णयिसलु यारिगॆ तानॆ साध्यवादीतु ? (इदु अपरिच्छिन्नवादुदरिन्द यारिगू निर्णयिसलु साध्यवल्लवॆन्दु भाववु.)
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) In the preceding Song, the Lord’s immanence was referred to. Perhaps, it didn’t carry conviction with quite a few persons who doubted whether the Lord could pervade all over, in and out. This song is evidently addressed to those persons, warning them not to follow in the foot-steps of Hiraṇya and come to grief.
+
+\(ii\) Hiraṇya slapped, with his own hand, a pillar built under his own supervision. There was, therefore, hardly any question of magic or sleight of hand which produced the furious Narasiṅga, right from the bosom of that very pillar, from the very spot on which Hiraṇya slapped that very moment. The points to be pondered over in this context are: Had the Lord not appeared from the crucial spot tapped by Hiraṇya or if His appearance had been delayed by even a split second, His immanence at all places and at all times would be open to question. His omnipresence having been established, His omnipotence needs to be demonstrated. If it is said that Narasiṅga was born, He was not born in the generally accepted sense of impregnation, birth, growth and all that. He jumped out of the ripped-open pillar, as a full- grown adult, a peculiar combination of Man and Lion, more than a match for the formidable Hiraṇya. Strange indeed were the boons conferred on Hiraṇya by Brahmā—the devil was not to meet with death at the hands of a male, female or a hermophrodite, neither by Gods nor by man or beast or any of the five elements, neither by day nor by night, neither in space nor on the ground, neither inside the house nor outside, so on and so forth. The Strange Visitor who sprang forth engaged Hiraṇya, in a *hand to hand fight*, dragged him on to the *door-step*, laid him on His *lap* and tore open his bowels with the *finger nails* (spear-like claws), at *dusk*. Hiraṇya, the seemingly impregnable fortress, armed in a thousand and one ways against every conceivable source of danger, crashed, at long last, before the superior might of the Omnipotent Lord. The words in italics, as above, will show that none of the boons granted to Hiraṇya was violated.
 </details>
 </details>

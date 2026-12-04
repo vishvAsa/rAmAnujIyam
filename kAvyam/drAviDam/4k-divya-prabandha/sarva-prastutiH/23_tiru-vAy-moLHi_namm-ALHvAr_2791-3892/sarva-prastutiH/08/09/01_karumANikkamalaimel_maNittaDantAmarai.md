@@ -36,6 +36,23 @@ that flourishes with fields and good water.”
 
 इदु मत्तॆ प्रेयसीभावदल्लि आऴ्वाररु मुळुगि अवळतायि तन्नमगळाद पराङ्कुश नायकियन्नु कुरितु, हाडुव पाशुर.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+माणिक्याद्रितले महोज्वलसरोजानीव वक्षस्सलं वक्रं नेत्रकरान्त्रिनाभिवसनादीनि स्वयं भासय । नाथपतिरसदीश उदित क्षेत्रादि सस्यावृते  
+श्रीमद्वा घ्रपुरे न वक्ति हि हरेर्नाफ्ट्‌७न्यदेवा सुता ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+She utters not anything but the holy names  
+Of the wondrous Lord, difficult to attain, Who remains  
+In Kuṭṭanāṭṭu Tiruppuliyur, abounding in fields fertile,  
+Like unto lush forests which with large lotus flowers bristle,  
+Blooming over the crest of a mount of dark ruby, His lips lovely,  
+Chest, eyes, hands, feet, navel and robes, being red, one and all;  
+Ye, elders, I know not what I can do for her, at all.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३६५१ - ०१</summary>
@@ -67,7 +84,7 @@ that flourishes with fields and good water.”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
 
@@ -84,6 +101,7 @@ that flourishes with fields and good water.”
 [^9_1_1]: चरणयोः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
 
@@ -91,7 +109,6 @@ that flourishes with fields and good water.”
 
 + नीलमणिमय पर्वत के ऊपर निर्मल तालाब में विकसित कमलवन के समान सुन्दर वक्ष, अधर, युगल नेत्र, हाथ, नाभि और चरण वाले, दिव्य पीताम्बर को धारण करने वाले, इन सबकी कान्ति से रक्तवर्ण, महोपकारक, लक्ष्मी के प्रियतम, मेरे नाथ, सुन्दर जलपूर्ण खेतों से परिवृत कुट्ट- नाट्टु तिरुप्पुलियूर् दिव्यदेश में विराजमान, दुष्प्राप्य, आश्चर्यस्वरूप ( अर्चावतार ) भगवान् के नाम को छोड़कर अन्य कोई वचन यह बोलती नहीं । हे माताओं ! इसके बारे में मैं क्या करूँ ? ॥ १ ॥
 
-</details>
 </details>
 </details>
 
@@ -146,5 +163,22 @@ that flourishes with fields and good water.”
 पेरऩ्ऱि ऎऩ्बदऱ्कु इन्द अर्च्चैयिऩ् पेरऩ्ऱि परव्यूह विबवङ्गळुक् केयाऩ तिरुनामङ्गळैच् चॊल्लुगिऱिलळ् ऎऩ्ऱु इ-पडियिलुम् ईट्टिलुम् उरैयाम्। मेले, 'मूवुलगुण्डुमिऴ् तेवबिराऩ्', 'मूवुलगाळि', 'सॆऴुनीर् निऱक् कण्णबिराऩ्' 'पडवर वणैयाऩ्' ऎऩ्ऱॆल्लाम् सॊल्वदाल् ऎम्बॆरुमाऩैत् तविर्त्तु वेऱॊरुवऩ् पेरै यॆऩ्ऱवळवे पोदुमागिलुम् इप्पडियुरैत्तदु वेऱॊरु जीवऩ् पेरैच् चॊल्लामै कैमुदिगन्यायसित्तमॆऩ्ऱ करुत्तालाम्। मऱ्ऱ अर्च्चैयिऩ् पॆयरैक्कूड कॊळ्गिऱाळल्लळॆऩ्ऩलुम् सेर्त्तुक्कॊळ्ळलाम्।  
 कुट्टनाट्टुत्तिरुप्पुलियूर् तिरुप्पुलियूरिलुळ्ळ अबिमाऩत्ताले अदऩ् नाट्टैयुम् पुगऴ्न्दु पेसुगिऱाळ्। इन्द ऐच्वर्यत्तिऱ्कु ईडागादु मऱ्ऱ ऐच्वर्य मॆऩ्ऱुम् इवऩ् तिरुमेऩियऴगिऩ् सेर्क्कैयाले नाडे सॆऴुनीर् वयलागिऱबडियाल् इवऩदु अऴगु वर्णित्तु माळादॆऩ्ऱुम् करुदिऩबडि। आग अरु ऎऩ्बदु तिरुप्पुलियूर् तविर वेऱिडत्तिऱ्कु इन्द मूर्त्ति यरियदागिऱदॆऩ्ऱु इदऩैक् कॊण्डाडिऩदुमाम्। अरुमायऩ्बेर्। मायप्पिराऩॆऩ्ऱु अङ्गु ऎम्बॆरु माऩिऩ् तिरुनाममाम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र। करुमाणिक्य मलै मेल्-नीलमाणिक्य पर्वतदमेलॆ, मणि- रम्य कायुळ्ळ, तडम् - विशालवाद, तामलैक्काडुकपोल् तावरॆवनगळ हागॆ, तिरुमावु लक्ष्मीकौस्तुभ समेतवाद वक्षस्थलवू, वाण्‌ - अधरनेत्रहस्तगळू, उज्जिकाल्, नाभिय पादगळू, उडैयाडैक-धरिसिरुव वस्त्रगळू, (इवुगळ शोभॆयिन्द) शॆय्य – कॆम्पुबण्णवुळ्ळवनाद, पिर्रा-स्वामियु, तिरु माय्-श्रियःपतियाद, ऎर्मा-नम्म नायकनु, शनीर्‌यल्- निर्मलोदकवुळ्ळ सस्यक्षेत्रगळिन्द कूडिद, कुट्ट नाट्टुत्तिरुप्पुलि यूक्- कुट्ट नाट्टुत्तिरुप्पुलियूरॆम्ब (श्री व्याघ्रपुरियॆम्ब) दिव्य क्षेत्रदल्लि, अरुमार्य-दुर्लभवाद मायाचेष्टितन, पेर् आनि 
+नवम दशक. 
+353 
+धेयवन्नु हॊरतु, पेच्चिलळ्-(इवळु) बेरॆमाते इल्लदवळागिदाळॆ. अन्नमार्-जननियरे !, इदु - इदक्कॆ, ऎकॆ नो-एनु माडबल्लॆनो !
+
+ता॥ नीलमाणिक्य पर्वतदमेलॆ रम्यवागि विशालवाद तावरॆ वनगळन्तॆ प्रकाशिसुत्तिरुव लक्ष्मीकौस्तुभ समेतवाद नक्षलवू, अधरनेत्रहस्तगळू, नाभिपादवादिगळू इवुगळिन्द शोधितनागि कम्पुबण्णवुळ्ळ श्रियःपतियाद कुट्ट नाट्टुत्तिरुप्पुलियरॆम्ब क्षेत्र दल्लिरुव नम्म स्वामिय नामधेयवन्नु हॊरतु इवळु बेरॆ माते इल्लदवळागिदाळॆ. जननियरे ! इदक्कॆ नानेनु माडबल्लॆनु ?
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The mate says that the Nāyakī cannot fix her mind on anything else, having been enthralled by the exquisite beauty of the Lord enshrined in Tiruppuliyūr in Kuṭṭanāṭu (present Kerala State) and she keeps on uttering His names alone. This pilgrim centre is one of the thirteen centres, sung by the Āḻvārs, in Kerala State. There is another pilgrim centre bearing the same name in the territory comprised in the former Cōlā Kingdom (now Tamil Nāḍu), called Cōla Nāṭṭu Tiruppuliyūr. The pilgrim centre covered by this decad, is, therefore, distinctly mentioned as Kuṭṭanāṭṭu Tiruppuliyūr.
+
+\(ii\) There is nothing like a dark ruby, ruby being only red. And yet, the Āḻvār has used this expression, as poetic imagery, to project the picture of the Lord of bluish complexion, of generous dimensions, whose chest bearing the Divine Mother (Mahālakṣmī), lips, hands, navel, feet and silken robes are all red. This exquisite charm would indeed be beyond the purview of our enjoyment but for His coming and staying in ‘Arca’ (iconic) manifestation, out of condescending love, induced by Mahālakṣmī, the Divine Consort.
 </details>
 </details>

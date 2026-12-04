@@ -29,6 +29,16 @@ and you will join him:
 
 भगवन्तन सुन्दरवाद ऐश्वर्यवन्नु \(विभूतियन्नु\) सम्पूर्तियागि, ऒट्टागि कण्डु, भगवन्तने कूडिकॊण्डिरुव सॊबगु अदॆन्दु, आ सुन्दरॆ विभूतियल्लिये अडगिहोगु. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+ऐश्वर्यं सर्वमालोक्य रम्यं तस्य विभूतिगम् । ईशस्येत्येव मत्वा त्वं तत्र चैकीभवानिशम् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Realise that all this exceedingly enchanting cosmic wealth, you behold, is that of *Īcaṉ* [and that you are but a part of that]; [with this sense of belonging] it behoves you to blend yourself into it.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_२८०८ - ०७</summary>
@@ -98,7 +108,7 @@ and you will join him:
 (अडङ्गुग उळ्ळे) स्वस्वामिभाव सम्बन्धज्ञानमडियागत् ताऩुम् अवऩ् विभूतियिले ऒरुवऩाय् अन्वयिक्कलामिऱे; समुद्रम् अपरिच्छिन्नमाऩालुम् अदिऩुळ्ळिल् सत्वङ्गळुक्कु वेण्डिऩबडि पुगलामिऱे; अदुबोले सम्बन्धज्ञानमडियागक् किट्टलाम्; सम्बन्धज्ञानमिल्लात त्रुणत्तैयिऱे कडल् करैयिले एऱत् तळ्ळुवदु। सम्बन्धज्ञानम् पिऱप्पिक्कैयिऱे घटककृत्यम्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
 
@@ -116,6 +126,7 @@ and you will join him:
 कार्त्स्न्येनोज्ज्वलाम् इत्यादि-- कार्त्स्न्येन समीचीनां सम्पदं सर्वां दृष्ट्वा अस्माकं प्राप्तस्य स्वामिनः सम्पद् इदं सर्वम् इत्य् अनुसन्धाय तादृश-विभूतेर् अन्तः स्वयम् अप्य् एक इति तत्रान्वेतुं विचारः कर्तव्यः । तदा शेषिणो ऽतिशयं वर्द्धयेत्; शेष-भूतस्य स्वरूप-सिद्धिः शेषि-विषये किञ्चित्कारेण भवेत् । अन्तर्भव मध्ये - स्व-स्वामि-भाव-सम्बन्ध-ज्ञानेन हेतुना स्वस्यापि तद्-विभूताव् एकतया ऽन्वयः सम्भवेत्; समुद्रस्य अपरिच्छिन्नत्वे ऽपि तत्रत्य-सत्त्वानां यथेच्छं प्रवेशः सम्भवति खलु; तथा सम्बन्ध-ज्ञानेन अनुसर्तव्यः; सम्बन्ध-ज्ञान-रहितं तृणं हि समुद्रस् तीरं हठात् प्रापयति । सम्बन्ध-ज्ञानोत्पादनं खलु घटक-कृत्यम् ॥ ७ ॥
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
 
@@ -123,7 +134,6 @@ and you will join him:
 
 + पूर्ण रूप से परम भोग्य समस्त भगवदुविभूति का अवलोकन करके 'यह सब हमारे श्रीप्रभु की सम्पत्ति है, ऐसा चिन्तन कर तुम भी उसी में समाझाओ ॥ ७ ॥
 
-</details>
 </details>
 
 <details><summary>Rangaswami - ईडु (en)</summary>
@@ -208,5 +218,42 @@ If asked, ‘if the above mentioned situation is accepted, why today only the de
 इङ्गु मऱ्ऱॊऩ्ऱुम् तॆळियलाम्। अवऩुक्कु अडिमैयिल्लाद वस्तु एदेऩुमॊऩ्ऱु उण्डागिल् अदैप् पोल् नामुम् इरुक्कलामॆऩ्ऱु ऐयप्पडलाम्। अह्दिल्लै। सम्बत्तु अडङ्ग अवऩुडैयदे। आग ‘दासभूताः स्वतः सर्वे ह्यात्मानः परमात्मनः । अतोऽहमपि ते दास इति मत्वा नमाम्यहम् ॥' ऎऩ्ऱ रुत्रऩैप्पोले नामुम् तॆळिन्दु नडन्दु कॊळ्ळ वेण्डुम्, नाऩ्गामडियिल् इदुवुम् सॊऩ्ऩदाम्। अणुगुदलिल् ऎऩ्ऩ प्रयासैयुळ्ळदु? अवऩैयणुग ऎङ्गावदु सॆल्लवेण्डुमो? अवऩ् उळ्ळे इरुक्किऩ्ऱाऩे। नीयुम् वॆळिनोक्कै विट्टु उळ् नोक्काय् ह्रुदयत्तिऩुळ्ळे अडङ्गिऩाल् अवऩैप् परमबदत्तिलुम् पिऱगु पॆऱलाम्। 'यो वेद निहितं गुहायां परमे व्येमन् । सोऽश्नुते सर्वान् कामान् सह । ब्रह्मणा' ऎऩ ओदुगिऩ्ऱदे ऎऩ्ऱवाऱु। इव्वळवाल् अवऩालुम् मऱ्ऱॊऩ्ऱालुम् तडैयिल्लैयॆऩ्ऱु सॊल्लिऱ्ऱायिऱ्ऱु। (७)  
 ==
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र ॥ अडु ऎल् - सर्वत्र रम्यवाद, तमृत्तु सत्तन्नु अडपूर्णवागि, कण्णु सरिशीलिसि, ईर्श-सर्वेश्वरनिगॆ, आनि दु अदु, अडब्ल्युऎल्-आत्म रेषभूतवादम, ऎल्ल-ऎन्दु (ई सम्म वन्नु तिळिदुकॊण्डु, उळ्ळ अदरॊळगॆ, अडक नीनू सेरि इरु, ( 2-m-811)- 
+ऐश्वरं सर्वपालॆ रम्यं तस्य विभूतिगवर् । 
+ईशस्यॆत्येव मत्वा त्वं तत्र चैकीभवानिशम् ॥ ता॥लीलाविभूति-नित्यविभूतियॆम्ब ई महासमृत्तन्नॆल्ला नोडि इदॆल्ला नम्म स्वामियाद भगवन ऐश्वरवॆन्दु तिळिदुकॊण्डु नीनू अदरॊळगॆ सेरि अवनन्ने भचिसि सेविसुत्तिरु. 
+22 
+प्रथम शतक,
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) No doubt, it was duly emphasised in the preceding stanzas that the Lord’s native simplicity is far more pronounced than His overlordship, might and majesty. But the very thought of His majesty puts us, the insignificant tiny little beings nowhere, just like a bit of straw drifting on the bosom of the mighty ocean, being borne back to the shore by the curling waves. But all this fear would vanish when we realise that we form part of His possessions and are thus rightfully entitled to approach Him, in love, without fear of such vast distance existing between Him and us, as between the ocean and the straw.
+
+\(ii\) The miraculous change wrought by this sense of belonging has been happily illustrated by that great Preceptor, Nañcīyar, as follows:
+
+> (*a*) A merchant went overseas for trading leaving his wife behind in
+> an advanced state of pregnancy. A son was born to them and grew up
+> nicely. Years rolled on and yet the merchant did not come back home.
+> There was an exhibition in a neighbouring place at which the little
+> boy took up a stall and sold his wares. Just then, the aforesaid
+> merchant also returned from abroad and took up a neighbouring stall.
+> There arose a quarrel, one of those days, over the encroachment of
+> goods in their booths and when it grew violent a passer-by, who knew
+> them both, pointed out that the elderly merchant was quarreḷḷing with
+> his own son. Hostilities ceased immediately and gave place to mutual
+> remorse, with the happy *reunion* of father and son.
+>
+> (*b*) It was a lovely garden and the Prince had a great mind to enter
+> it. But then, he was afraid of trespassing into somebody’s garden and,
+> therefore, stood hesitatingly at the entrance. However, as soon as
+> some one said, “This garden belongs to your father, the King”, all
+> fear vanished and he dashed inside, roamed about and enjoyed to his
+> heart’s content. So does our fear to approach the Almighty vanish as
+> soon as we realise that we are His children, the natural objects of
+> His boundless love.
 </details>
 </details>

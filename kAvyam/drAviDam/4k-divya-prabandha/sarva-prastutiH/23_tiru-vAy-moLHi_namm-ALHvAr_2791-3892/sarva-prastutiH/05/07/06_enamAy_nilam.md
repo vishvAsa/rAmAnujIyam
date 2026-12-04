@@ -37,6 +37,25 @@ so I may worship you:
 
 महावराहनागि भूमियन्नु हिडिदॆत्तिद नन्न तन्दॆये, आकर्षकने \(श्रीकृष्ण स्वरूपिये\), नन्नन्नु ऎल्ल कालक्कू किङ्करनागि स्वीकरिसुव परमपदद ऒडॆयने, मणिमाणिक्यदन्तॆ बॆळगुव तेजस्सुळ्ळवने, जेनुतुम्बिद माविनतोपन्नुळ्ळ तम्पाद शिरीवर मङ्गळ नगरद निवासिगळु कैमुगियलु अल्लि वासिसुव वानमामलैस्वामिये ई दासनु कैङ्कर्यनडॆसुवन्तॆ बन्दु कृपॆ माडु. 
 </details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Oh, Lord Vāṉamāmalai, reside you do in cool Cirīvaramaṅkai,  
+Surrounded by mango-orchards with honey in plenty,  
+And adored by its residents; as the Boar huge You pulled  
+The Earth out and put it back in its place, my Lord,  
+Me you have enlisted as Your vassal, oh Lord of heaven,  
+Radiant like gem and ruby, oh, Kaṇṇā, Pray come down  
+Unto me here that this vassal may also offer Thee salutation.
+
+### Notes
+
+\(i\) ‘Vāṉamāmalai’ is alike the name of the Deity and the Pilgrim centre. It means, ‘mountain, sky-high’; so very imposing is the Lord’s Image there indeed and this description fits in admirably.
+
+\(ii\) The Lord’s incarnations are referred to by the Āḻvār, only to remind the Lord of the basic idea, namely, the elevation of the souls down below. ‘Avatāra’ means descent and He comes down to push up the subjects, working like a pulley system. The resuscitation of the Earth from under the waters of the Deluge, the Lord assuming the form of a Boar for this purpose, is specially mentioned by the Āḻvār to remind the Lord that he should also be similarly rescued from the bottomless ocean of Saṃsāra (worldly life).
+
+\(iii\) The Lord is required to walk down to the Āḻvār’s place, for the latter to enjoy His glorious gait.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३३०४ - ०६</summary>
@@ -79,7 +98,7 @@ so I may worship you:
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
 
@@ -96,6 +115,7 @@ so I may worship you:
 [^7_6_1]: गगनचुम्बिगिरिः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
 
@@ -103,7 +123,6 @@ so I may worship you:
 
 + वराह बनकर भूमि का उद्धार करने वाले हे मेरे स्वामिन् ! हे कृष्ण ! हे सदा मेरी सेवा स्वीकार करने वाले ! हे नित्यसूरिनाथ ! हे मणितुल्य कान्तिवाले ! हे मधु बहाने वाले पूर्ण आम्र वृक्षों के उद्यानों से सुशीतल वरमङ्गलनगर के निवासियों के स्वरूपानुरूप कैंकर्य के लिये नित्य- वास करने वाले ! हे वानमामले शुभ नाम वाले प्रभो ! मुझ दास की वाचिक सेवा ( मंगला शासन ) के निमित्त सम्मुख आकर अनुग्रह करें ॥ ६ ॥
 
-</details>
 </details>
 </details>
 

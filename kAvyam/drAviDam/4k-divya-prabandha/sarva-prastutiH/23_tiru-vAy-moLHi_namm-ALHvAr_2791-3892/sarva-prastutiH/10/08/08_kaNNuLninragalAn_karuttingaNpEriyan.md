@@ -34,6 +34,22 @@ studded with jewels and tall as a mountain.
 
 वाक्किनिन्दलू मनस्सिनिन्दलू हॊन्दलु साध्यवागदवनु, ताने अत्यन्त सूक्ष्मवागि एळु स्वरगळु सेरुवाग किविगॆ इम्पागिरुवन्तॆ, हितवागिरुववनु, हलम बण्णगळिन्द कूडिद रत्नगळिन्द कट्टिद मनॆगळुळ्ळ तिरुप्पेर् नगरदल्लि बिजयमाडिसिरुववनू आद, परमपुरुषनु नन्न कण्गळिगॆ गोचरनागिद्दु ऒन्दुक्षणवू अल्लिन्द हॊरगॆहोगलु तन्निन्दलू साध्यवागदन्तॆ सौन्दर्यवन्नू चातुर्यवन्नू हॊन्दिरुववनु अवनु. हीगॆ नन्नविषयदल्लि ऎष्टो उपकारगळन्नु माडिरुवव नादरू, ईग, नन्नन्नु रक्षिसलु, अवसरविरुवन्तॆ त्वरॆउळ्ळवनागिद्दानॆ नन्न विषयदल्लि ऎषु प्रीति \!
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+दशम शतक.  
+चक्षुः पुरो७स्ति मम ! नैव हि याति दूरं ! सङ्कल्पतः किल महानिति सूक्ष्मरूपः । सप्तस्वरादिरसवारिधिराढ-सौध श्रीनामपुरधिपतिकृदि मे प्रविष्टः ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Subtle beyond the comprehension of those who seek to comprehend  
+Is the Lord Supreme: the melodic essence of all music.  
+The Lord now in Tiruppēr, by glittering castles bound,  
+Is extra-keen on taking me to Heaven; He shan’t brook  
+Being from my eyes apart and now it is certain indeed  
+That He has firmly entered my mind.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८६७ - ०८</summary>
@@ -59,7 +75,7 @@ studded with jewels and tall as a mountain.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
 
@@ -73,6 +89,7 @@ studded with jewels and tall as a mountain.
 
 [^8_8_1]: अभिनिवेष्टुं योग्यः । 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
 
@@ -80,7 +97,6 @@ studded with jewels and tall as a mountain.
 
 + सर्वेश्वर मेरे नेत्र में स्थिर होकर निकल नहीं रहे हैं; ( मुझे परमपद ले जाने के विषय में) वे अधिक मनोरथ कर रहे हैं; स्वप्रयत्न से ध्यान करने पर वे दुर्ज्ञेय पदार्थ हैं; भोग्यता में स्वयं ही सात स्वरों के रसरूप हैं। वर्ण से अति सुन्दर मणिमय भवनों से परिवृत तिरुप्पेर नगर के स्वामी आज मेरे मन में सस्नेह प्रविष्ट हो गये, यह निश्चित है ॥ ८ ॥
 
-</details>
 </details>
 </details>
 
@@ -122,5 +138,20 @@ studded with jewels and tall as a mountain.
 नाऩ् ऎव्वळवो अंसङ्गळै निऩैक्क वासैप्पट्टु तॊऴुदॆऴु ऎऩ् मऩऩे ऎऩ्ऱु मुयऩ्ऱु मुडियामल् अवऩे तोऩ्ऱुवित्त सप्तस्वरङ्गळ् अडङ्गिय पासुरङ्गळाले मट्टुम् अवऩैच् चुवैत्तु वन्देऩ्। मुडिवाग अवऩ् तिरुप्पेराऩागि, सॊऱ्कळाले नीर् आरादित्तबडियाले आयिरम्बेर् उडैय नाऩ् पेराऩागिये पॆरुमगिऴ्च्चि युऱ्ऱेऩॆऩ्वऩ् पोलागि ऎऩ् कण्णिल् वन्दु निऩ्ऱेऩॆऩ्ऱेऩ्, अदऱ्कु मेले मऩत्तिलुम् पुगुन्दाऩ्। मुऩ्ऩे सादारण माग मऩत्तिल् पुगुन्दिरुन्दाऩ्। इप्पोदु सॆऱिन्दु पुगुन्दाऩ्। मुऩ् पुगुन्दिरुन्दवऩ् अप्पडिये सॆऱिन्दाऩ्। पाह्याऩुबवत्ताल् अऱियप्पट्ट विसेषङ्गळोडु सेर्न्दु मऩत्तालुम् अऩुबविक्कप्पडुगिऱाऩ्। इऩियुम् अवऩ् ऎऩक्कु अरुळक् करुत्तिऱ्कॊण्डिरुप्पऩ अळवऱ्ऱऩवागुम्। ऎऩ्ऩ किरुबैयॆऩ् ऱबडि।  
 अरुळिय अडैविले सॊऱ्कळुक्कु अन्वयम् कॊण्डु करुत्तै विळक्किऩम्। ऒव्वॊरु विसेषणत्तिऱ्कुम् पॊदुवागप् पॊरुळैक् कॊळ्वदै विडत् तमक्कुप्पडिप्पडियाय् एऱ्पट्टवऱ्ऱै वॆळियिडुगिऩ्ऱबडि तोऱ्ऱक् करुत्तु उरैप्पदु पोक्यमागैयाल् इव्वाऱु विळक्किऩदु। पुगुन्दुदाऩ् सॆऱिन्दु। सॆऱिन्दु पुगुन्दाऩ् ऎऩ्ऱु आगरत्तिल् माऱ्ऱिऩदु मुऩ्ऩमे पुगुन्दिरुन्दवऩ् इडैयिले विट्टु मीण्डुम् पुगुन्दाऩॆऩ्ऱु निऩैक्कवेण्डा ऎऩ्बदऱ्काग। मुऩ् सॆऱिवु इल्लै। इप्पोदु, सॆऱिवु ऎऩ्बदे सिऱप्पॆऩ्ऱबडि।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र! कण्णु निन्नु-कण्णिगॆ गोचरवागि निन्तु, अकर्ला बिडदॆ इदानॆ, करुर्तिकण्-इवन उद्देशवन्नु नोडिदरॆ, पॆरिया-महा सल्पवुळ्ळवनागिद्दानॆ, ऎण्णॆल्-चिन्निसिनोडिदरॆ, नुण्‌पॊरुळ् सूक्ष्मवस्तुवाद, ताने-ताने, ए इच्छॆर्यि- सप्त स्वरगळ, कुवै रसवुळ्ळवनागि, वण्ण - नाना वर्णगळुळ्ळ, र्नमणि माडल्गळ् शू- दिव्यरत्नगळिन्द निरितवाद सौधगळिन्द परिवृतवाद, तिरुप्पॆरा९ श्रीनामपुरिगॆ अधिपतियादवनागि, र्ऎ मनत्तु - नन्न मनस्सिनल्लि, तिण्ण-निर्देतुकवागि, इनु- ईदिन, शॆन्नु-दृढवागि, पुकुना- प्रवेशिसिदनु, 
+588
+
+ता॥ नन्न कण्णिगॆ गोचरवागि बिडदॆ निन्तिदानॆ. इवन उद्देश वन्नु नोडिदरॆ इवनु महासवुळ्ळवनॆन्दु तोरुत्तदॆ. नावु चिन्निसि नोडिदरॆ अति सूक्ष्मवस्तुवाद ताने सप्तस्वरगळ रसवुळ्ळव नागि दिव्यरत्न मयसौध परिवृतवाद श्रीनामपुरिगॆ अधिपतियागि नन्न मनस्सिनल्लि दृढवागि ईदिन बन्दु प्रवेशिसिदनु.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+The Lord, too subtle to be comprehended by those who seek to comprehend Him through strenuous efforts, is now fiercely concentrating on the elaborate arrangements to be made in connection with the ensuing journey of the Āḻvār to Heaven. The Lord’s vision stands continually in front of the Āḻvār, feasting his eyes, and he is enjoying right here the blessed rapport of ‘Sadā paśyanti Sūrayaḥ’, the incessant comnunion with the Lord, on the yonder side of Heaven, the marvellous experience gone through by the denizens over there, ever fresh and exhilarating.
+
+The Lord is subtle beyond comprehension and, in any case, none, not even the Āḻvār, can gauge and comprehend the depth of the Lord’s love unto him. The Lord’s aesthetic sense, His love for the art of music, can, at best, be summed up by saying that He is the melodic quintessence of the metrical sounds in their octaves. But then, the extent of His aesthetic delight, egging Him on to His profuse love for the Āḻvār and the manner in which He wants to exhibit it baffle all understanding.
 </details>
 </details>

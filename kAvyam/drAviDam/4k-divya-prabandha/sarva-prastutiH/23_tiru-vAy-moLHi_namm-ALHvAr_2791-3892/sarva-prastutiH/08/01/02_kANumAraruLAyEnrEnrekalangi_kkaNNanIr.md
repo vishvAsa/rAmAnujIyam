@@ -38,6 +38,25 @@ O Kakutstha, give me your grace—I long to see you.
 
 आऴ्वाररिगॆ स्वामियन्नु काणुव आसॆ बहळ तीव्रवागिदॆ. “पदे पदे नन्न मेलॆ कृपॆमाडि दर्शननीडु” ऎन्दु स्वामियन्नु केळुत्तले इद्दारॆ. आदरॆ, इल्लियवरगू स्वामि सुम्मनिद्दानॆ. इत्त आऴ्वाररु अत्तूअत्तू अवर मुखदल्लॆल्ला कण्णीरुहरिदु मलिनवागिदॆ. ईग मत्तॆ आऴ्वाररु हेळु त्तारॆ. “स्वामी नानुपापि आद्दरिन्दले नीनुननगॆ दर्शन नीडुत्तिल्लवेनो अदु सालदॆम्बन्तॆ नानु निन्नश्रीनामगळन्नु गट्टियागि हाडिकॊण्डु तिरुगुवन्तॆ माडिरुवॆ. आदरू निन्नन्नु याव याव रीतियल्लि काणबहुदो अदेरीतियल्लि काणबेकॆन्दु आसॆपट्टिद्देनॆ. अय्यो\! ककुत्स्थन वंशदल्लि अवतरिसिद श्रीरामने, कृष्णने, नानु चपलनू हौदु. मनस्सु ईगिद्दन्तॆ इन्नॊम्मॆ इल्ल.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+देहि त्वदर्शनं मे सपदि करुणयेत्यर्थिरूपोऽपि पापी  
+f  
+साश्रुश्चादृत्य च त्वां मुहुरकदमहं हन्त | नामानि तेऽत्र । किं बेहक् ते कृपा मम्यहह ! रघुपते ! कृष्ण मे कल्पकस्त्वं सिद्धं एक्वं फलं चामृतमवनिधर ! त्वां तु बोक्षे कथं वा ३ ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Agitated stands this sinner, tears flooding the eyes,  
+(For, many a time did I call you, eager to behold  
+Your Form exquisite), many a method did I adopt (which success defied)  
+Your grace rests merely on my prattling Your names (bad luck) alas!  
+Oh, Lord, You did, as Kākuttaṉ and Kaṇṇan, incarnate,  
+You are unto this vassal the fruit of the wish-yielding tree.  
+Nectar of the devout, You did redeem, oh, Benefactor great.  
+The big Earth from deep waters, cool, may You be visible unto me.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३५६४ - ०२</summary>
@@ -70,7 +89,7 @@ O Kakutstha, give me your grace—I long to see you.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
 
@@ -90,6 +109,7 @@ O Kakutstha, give me your grace—I long to see you.
 [^1_2_13]: आदरं कुर्वति सति ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
 
@@ -98,7 +118,6 @@ O Kakutstha, give me your grace—I long to see you.
 + 'मुझे अपना दर्शन कराने की कृपा कीजिये ' इस प्रकार कहते हुए क्षुब्ध होकर नयनों से आँशू बहाने वाले मुझ पापी को, इच्छानुसार मडलग्रहणादि सब कृत्यों को करके हाय ! आपके नामों को ही रटते रहने का मात्र अनुग्रह मिला । हे काकुत्स्थ ! हे कृष्ण ! मुझ भक्त
 के हे कल्पवृक्ष फल ! हे आशा रखने वालों के अमृत स्वरूप ! अतिशय शीतल जल से परिवेष्टित पृथिवी के उद्धारक हे महापुरुष ! आप अपने दर्शन के प्रति उपायस्वरूप कृपा को मुझ पर कीजिये ॥ २ ॥
 
-</details>
 </details>
 </details>
 
@@ -144,5 +163,18 @@ O Kakutstha, give me your grace—I long to see you.
 कऱ्पगम् कऩिये -ऎल्लामळिप्पवऩाय् पोक्यऩुमाऩवऩे! काणुमाऱरुळाय्  
 कागुत्तऩाय्त् तोऩ्ऱि अरक्करैयऴित्तु मुऩिवर्गळैक् कात्ताय्; कण्णऩाय्त् तोऩ्ऱि, असुरराक्षसांसराऩ अरसर्गळैयऴित्तु अन्दरङ्गर् कळाऩ पाण्डवादिगळैप् पादुगात्ताय्। असुरच्रेष्टऩाऩ हिरण्याक्षऩै वॆऩ्ऱु मुऴु पूमियैयुम् उत्तरित्ताय्। लङ्गात्वीबत्तैत् तिरुत्तिऩाय्। त्वार कात्वीबत्तैये ऎऴुवित्ताय्। ऎल्ला त्वीबङ्गळुमे अऴुन्दि अऴियुम् पोदु उत्तरित्ताय्। नाऩ् आसैप्पडामलिरुन्दाल् ऎऩक्कुत् तोऩ्ऱामलिरुक्कलाम्। इदऱ्कु मेलुम् वेण्डुवदॆप्पडि। इप्पडि वेण्डि नाऩुम् ऎऩदु कण्णनीर्क् कडलिले मूऴ्गिविट्टेऩ्। ऎऩ्ऩै उत्तरिक्क वेण्डावो? ऎऩक्कु मट्टुम् पिदऱ्ऱिक्कॊण्डु पडुवदे नी सॆय्युम् अरुळ्बोलुम्। इदु तगादु। काणुमाऱरुळ् ऎऩ्ऱबडि। पेराळा! मुऴुप्पूमियुम् उऩदु कोट्टिले ऒरु कोरैक्किऴङ्गु पोल् विळङ्गुम्बडि मिगप्पॆरियदोर् उरुवॆडुत्तु उऩदु परिवैक् काण्बित्त नी ऎऩ्ऩै ऎव्वाऱु उबेक्षिक्किऩ्ऱायॆऩ्ऱबडि।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति काणुवा-(नानु) निन्नन्नु काणुवन्तॆ, अरुळाय् कृपॆमाडु; ऎनु ऎनु-ऎन्दु हेळि हेळि, कलब् - (काणदॆ) मनः शोभवं हॊन्दि, कण्णनीर्-कण्णु नीरु, अलमर हरडिकॊण्डिरलु एनैय-पापियाद नानु, पेणु आल्लाम्-आदरिसुव प्रकार दल्लॆल्ला, पेणि-आदरिसि, र्नि पॆयरे-निन्न नामगळन्ने, दुम् आलु-कीर्तनमाडि उद्योषिसुवन्तॆ, ऎनक्कु-ननगॆ अरुळ् - (नीनु माडिद) कृपॆयु, अन्नो-अय्यो ! (आदुदरिन्द) काकुत्ता-काकु तने ! कण्णा-कृष्णने ! तॊण्णर्ने- चपलनाद ननगॆ, कक-कल्प वृक्षदन्तॆ उदारने ! कनिये-पक्वफलदन्तॆ मधुरवादवने ! पेणु वार्-आकॆयुळ्ळवरिगॆ, अमुदे-अमृतस्वरूपने ! पॆरिय-अपारवाद तण्-शीतळवाद, पुनल्-प्रळय जलदल्लि, शू-मग्नवागिरुव, पॆरु निलम् - महापृथिवियन्नु, ऎडुत्त - उद्धरिसिद, पेराळा-महा पुरुषने ! काणुमालु - निन्नन्नु कण्डु अनुभविसुव प्रकारवन्नु, अरुळाय्-कृपॆयिन्द हेळु.
+
+ता॥ “निन्नन्नु काणुवन्तॆ कृपॆमाडु” ऎन्दु हेळि हेळि, काणदॆ मनःक्षॆभवं हॊन्दि, कण्णु नीरु हरडिकॊण्डिरलु, पापियाद नानु निन्न नामगळन्ने अत्यादरदिन्द कीर्तन माडि उद्योषिसु 
+कीर्तनमाडि वन्तॆ नीनु ननगॆ कृपॆमाडिरुत्तीय, अय्यो ! काकुत्सने! कृष्णने! चपलनाद ननगॆ कल्पवृक्षदन्तॆ उदारने ! पक्वफलरूपने ! अमृत स्वरूपने ! प्रळयजलदिन्द भूमियन्नु उद्धरिसिद महापुरुषने । निन्नन्नु काणुव प्रकारवन्नु ननगॆ तिळिसु.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+No doubt, it is the Lord’s grace that makes the Āḻvār cry out for it all the time, till it actually descends on him, without indulging in any kind of aberration, egging him on to self-effort to induce His grace. An irrepressible longing for quick consummation, resulting from inordinate God-love, made an impatient Āḻvār attempt quite a few methods, aimed at acceleration of his union with the Lord but all these proved ineffective. And now, he does nothing more than mentioning the Lord’s names which again is, of course, due tot he Lord’s grace and stamps him out as one apart from the worldlings. But this is not enough and the Āḻvār pines for beholding the Lord’s bewitching Form and he invites Him to appear before him, even as He had come down as Rāma and Kṛṣṇa, in His incarnate Forms, making Himself visible to sages and shepherdesses and the inhabitants of the remote forests. Actually, the Lord has never been apart from Himself nor is He aware of those separated from Him; while the ‘Nitya Sūrīs’ (Ever-free angles) in Heaven, His proximate attendants know no separation from the Lord, the ‘Nitya Samsarīs’, wallowing in worldly life, are totally oblivious of Him and are, therefore, not conscious of their separation from Him. The Āḻvār is the solitary soul, at this end pining for the Lord, unable to bear the pangs of separation from Him.
 </details>
 </details>

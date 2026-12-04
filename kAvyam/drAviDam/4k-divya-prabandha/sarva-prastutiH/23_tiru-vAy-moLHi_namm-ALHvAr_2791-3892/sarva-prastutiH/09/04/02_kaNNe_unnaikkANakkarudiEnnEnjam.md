@@ -32,6 +32,19 @@ but I call you and think that I will not go away unless I join you.
 
 कण्णा\! नन्न कण्णागिरुववने\! ऎन्दु आऴ्वाररु दुःखदिन्द आतुररागि कृष्णनन्नु कूगि करॆयु त्तारॆ. अवनन्नु काणलू अवने दृष्टियन्नु कॊट्टरल्लवे ऎम्बुदे आऴ्वारर भाव, कण्णा\! निन्नन्नु काणलु नन्नमनवू यावागलू तुडियुत्तिदॆ, अष्टेअल्ल\! निन्नविषयदल्लि इन्नू एनेनो ऎणिसला गदष्टु आसॆगळु नन्नमनस्सिनल्लि तुम्बिवॆ. आदरॆ, मेलिन लोकगळल्लिरुव ब्रह्मामॊदलाद देवतॆ गळू निन्नन्नु सदाकाल काणलाररु. सनकादि महर्षिगळू निन्नन्नु सदा काणबयसिदरू अव रिन्द अदुसाध्यविल्ल. हीगिरुवाग, अल्पनादनानु निन्नन्नु काणलु यावयोग्यतॆयू इल्लदवनु आदरू निन्नन्नु ऒन्दल्लऒन्दुदिन काणदॆ इरलारॆ, निन्नन्नु आश्रयिसदॆयू इरलारॆनु. आद्दरिन्दले हीगॆ कूगि करॆयुत्तिद्देनॆ. ऎन्दु दीनरागि मॊरॆयिडुत्तारॆ आऴ्वाररु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+मन्नेत्ररूप ! तव दर्शनकाङ्क्षयेदं चित्तं मनोरथशतैर्मम सानुलापम् । देवादिभिश्च गुनिभिश्व न शक्यते यो द्रष्टुं तमप्सुरहमद्य किलावयामि ||
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Many a thought thinks my revolving mind,  
+Eager to behold You, virtually my pair of eyes;  
+I beckon You, even celestials and sages can’t visualise,  
+For, to attain You, I am fully deteimined.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३७०७ - ०२</summary>
@@ -57,7 +70,7 @@ but I call you and think that I will not go away unless I join you.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
 
@@ -75,6 +88,7 @@ but I call you and think that I will not go away unless I join you.
 [^4_2_3]: मनस इव ममापि चापल्यमस्ति ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
 
@@ -83,7 +97,6 @@ but I call you and think that I will not go away unless I join you.
 
 + मन, निरन्तर प्रलाप कर रहा है । ब्रह्मादि देवों तथा सनकादि मुनियों के द्वारा भी सर्वदा देखने में अशक्य आपको 'प्राप्त किये बिना नहीं रहूंगा' इस विश्वास से मैं पुकार रहा हूँ । ( इस गाथा में 'नेत्र' तथा 'त्वां द्रष्टुम् ' पदों से क्रमशः प्रापक और प्राप्य - दोनों ही परमात्मा को बताया गया है । साथ ही मन, अपना और नेत्र का कार्य भी स्वयं करना चाहता है ) ॥ २ ॥
 
-</details>
 </details>
 </details>
 
@@ -124,5 +137,24 @@ but I call you and think that I will not go away unless I join you.
 विसेष सक्तिवाय्न्द प्रह्म रुत्रादिगळुम् सनगादिगळुङ्गूड उऩ्ऩैक् काणलागादु। अवर्गळ् तङ्गळ् मुयऱ्सियाल् उऩ्ऩैक् काणवासैप्पट्टाल् अदु कैगूडुमा, अवर्गळैप्पोले नाऩुम् उऩ्ऩैक् काणप् पेरवा कॊण्डि रुक्किऱेऩ् ऎऩ्ऱु ऎऩदु नॆञ्जिऩ् निलैयैक् कण्डु सॊल्लुगिऱेऩ्। ऎऩदु नॆञ्जु उऩ्ऩैक् काण्बदु तिण्णमॆऩ्ऱु वैत्तु मेऩ्मेल् ऎऩ्ऩॆऩ्ऩवो कोट्टै कट्टिऩवण्णमिरुक्किऱदु, काणवेण्डुम्, काणामैयाल् नेर्न्द तुक्कम् तॊलैय वेण्डुम्। पूर्णाऩन्दम् पॆऱवेण्डुम्, इव्वुलगिलुम् मेलुलगङ्गळिलुम् ऎल्लोरुम् ऎन्दॆन्द विदम् उऩ्ऩै अऩुबविक्किऩ्ऱार्गळो, अव्वऩुबवङ्गळैयॆल्लाम् इङ्गे पॆऱवेण्डुमॆऩ्ऱु अदु आसैप्पडुवदाल् इव्वुलगिल् ऎऩक्कुत् तुणैयाऩ अदऩुडैय मऩोरदङ्गळुक्कु ऎण्णिक्कैयेयिल्लै। इन्द मऩोरदम् पलिक्कादो ऎऩ्गिऱ संसयमिऩ्ऱि निऩ्ऱु इयम्बुगिऱदु। वॆळि यिन्दिरियङ्गळैत् तऩक्कुत् तुणैयाक्किक् कॊळ्ळुगिऱदु। मेलारुम् पॆऱमाट्टादवऩै यॆप्पडि पॆऱुवदॆऩ्ऱु अदऱ्कु एऩ् तोऩ्ऱविल्लैयॆऩ्ऩिल्॥।नी कण् ऎऩ्गिऱ उऱुदियिरुप्पदाल्, इदुवरैयिल् ऎल्लाम् अरुळिऩ नीये मेलुम् अरुळ्वायागैयाल् ताऩाग ऒरु पॆरुमुयऱ्सि सॆय्वदॆऩ्ऩ उळदॆऩ्ऱु मुडिवु सॆय्दिरुक्किऱदु। आगैयाले नाऩ् तीरऩाय् उऩ्ऩैक् किट्टामऱ् पोगेऩ् ऎऩ्ऱ महा विच्वासत्तुडऩ् उऩ्ऩैये अऴैक्किऱेऩ् ऎऩ्ऱबडि।  
 विण्णोर् मुऩिवर्क्कु-विण्णोराऩ प्रह्मादिगळुक्कुम् सनगादि मुऩिगळुक्कुम् अल्लदु मुऩिवरुम् विण्णोरागैयाल् पिरह्म रुत्रर्गळुम् मऩ्ऩ सीलरागैयाल् विण्णोराऩ मुऩिवर्क्कु-प्रह्म रुत्र सनगादिगळुम् ऎऩ्ऩलाम्। कण्णे ऎऩ्बदाल् अवऩे उबायमॆऩ्बदुम्, उऩ्ऩैक् काण ऎऩ्बदाल् अवऩे उबेयमॆऩ्बदुम्, ऎण्णेगॊण्ड इत्यादियाल् अदिगारियिऩ् वैलक्षण्यमुम् नण्णादॊऴियेऩ् ऎऩ्ऱु महा विच्वासमुम् सॊल्लप् पडुम् आय्त्ताऩ् ऎऩ्बवर् नण्णादॊऴियेऩ् ऎऩ्बदऱ्कु नण्णादॊऴियिऩ् तरिक्क माट्टेऩॆऩ्ऱु तम् निलैयैक् कुऱित्तदाग उरैत्तऩराम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र कण्णॆ-ननगॆ दृष्टियन्तॆ श्चा धृतमने । उन्नै निन्नन्नु, काण सदा दर्शनमाडलु करुदि-अपेक्षिसि, ऎ नॆट्ट -नन्न मनस्सु ऎण्णॆ कॊण्ण - बहुसङ्ख्यॆगळुळ्ळ, शिक्षॆयाम्-मनोरथगळुळ्ळ दु दागि, निनु-निन्तु, इयन्नु- कूगुत्तिदॆ. र्ना नानु, विक्टोर् ब्रह्मादि देवतॆगळिगू, मुनिवरु-सनकादि मुनिगळिगू, ऎनु 
+चतुर्थ दशक. 
+419 
+यावागलू, काण्मु-काणुवुदक्कॆ, अरियाय्कॆ-अशक्यनाद निन्नन्नु नण्णादु ऒये-आश्रयिसदॆ इरलारॆनु ऎनु-ऎन्दु, अप्पने त्वरॆयिन्द करॆयुत्तिदेनॆ
+
+तागि ननगॆ नेत्रप्रायनादवने ! निन्न दर्शनक्कागि नन्न मनस्सु बहु मनोरथगळुळ्ळदुदागि निन्तु मॊरॆयिडुत्तिदॆ. ब्रह्मादि देवतॆ गळिगू सनकादि मुनिगळिगू काणलु अशक्यनाद निन्नन्नु नानु हॊन्दलु अपेक्षिसि त्वरॆयिन्द करॆयुत्तिदेनॆ.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) Having pointed out the longing of his eyes in the preceding song the Āḻvār now recounts the manner in which he and his mind yearn to get at the Lord. The Lord has been described as the Āḻvār’s pair of eyes. This follows the Vedic text, “Cakṣucca dhraṣṭavyañca Nārāyaṇaḥ”, declaring the Lord as the eyes; even as the eyes help us to see all things around, the Lord helps us to behold Him without whose loving grace, none can have so much as a glimpse of Him. When the Āḻvār says that his mind longs to look at the Lord, it only means that his eyes, confederate with his mind, long to see Him. The eyes, by themselves, cannot see a thing, even though they may be wide open, when the mind is pre-occupied with something else; hence, the necessity of the mind’s active conjunction with the eyes. In the case of the worldlings (Samsārīs), the mind and the eyes will be steeped in sensual pleasures. But here is the Āḻvār whose mind and eyes stand rivetted to the Lord, in the manner Lord Kṛṣṇa set out in His Song Celestial, “Yasyāṃ jāgrati bhūtāni Sā niśā paśyato muneḥ” (Gītā II.69).
+
+\(ii\) The many thoughts pondered over by the Āḻvār’s mind are but the different ways or facets of God-enjoyment, as set out by Saint Rāmānuja in ‘Śrī Vaikuṇṭha Gadya”, in the string of Ślokas from ‘Kadhā ahaṃ’, up to ‘āsām vartayitvā’. The Alvar’s mind cries out and thus discharges the function of the tongue as well.
+
+\(iii\) True it is, that the Lord is not easily attainable even by Brahmā and other Celestials and sages of the eminence of Sanaka, Sanandana etc. And yet, the Āḻvār is intent upon gaining access to the Lord, who could certainly break all precedents and get within the Āḻvār’s reach, even as He had dowered on him, out of His spontaneous grace, perfect knowledge, shorn of doubt, despair, discrepancies and deviations.
 </details>
 </details>

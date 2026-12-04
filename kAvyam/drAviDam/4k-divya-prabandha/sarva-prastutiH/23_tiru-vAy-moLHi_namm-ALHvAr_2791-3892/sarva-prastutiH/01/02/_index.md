@@ -6,6 +6,14 @@ title = "+०२ श्रीः श्रीयैनमः"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+स्वामित्वात् सु-**स्थिरत्वात्** निखिल-निरुपधि-स्वात्म-विद्-**ग्राह्य**-भावात्  
+तादृक्-सर्वानुकूल्याच् च्यवनवद्-इतर-प्राप्य-वैषम्यवत्त्वात् ।  
+सर्वत्राप्य् अक्षि-पातात् शुभ-विभवतया मानसाद्य्-अर्च्य-भावात्  
+सङ्कोचोन्मोचकत्वाज् जगद्-**अयनतयोपादिशत्** सर्व-योग्यम् ॥ (1-2) 12
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 संसारिणो ऽप्य् अनुजिघ्रुक्षुर् असौ दयालुर्  
@@ -46,7 +54,7 @@ title = "+०२ श्रीः श्रीयैनमः"
 इवर्गळै इवर् मीट्कप्पार्क्किऱ वऴिदाऩ् ऎऩ्ऩॆऩ्ऩिल्; इवर्गळ् सचेतनरायिरुन्दार्गळ्; शब्दादिविषयङ्कळिल् वासियऱिन्दु, तीयवै कऴित्तु, नल्लवै पऱ्ऱिप्पोरुगिऱदॊऩ्ऱु उण्डायिरुन्ददु। अवऱ्ऱिऩुडैय हेयदैयैयुम्, सर्वेश्वरऩुडैय उपादेयतैयैयुम् इवर्गळुक्कु अऱिवित्ताल् अवऱ्ऱैविट्टु इवऩैप्पऱ्ऱ अडुक्कुमॆऩ्ऱु पार्त्तु, सर्वेश्वरऩुडैय नऩ्मैयैयुम्, इवर्गळ् पऱ्ऱिऩ विषयङ्गळ् अल्पास्थिरत्वादिदोषदुष्टङ्कळ् ऎऩ्ऩुमिडत्तैयुम्, पऱ्ऱुमिडत्तिल् वरुम् अन्तराय परिहारत्तैयुम्, पऱ्ऱुमिडत्तिल् इऩ्ऱु पुदिदागच् चॆय्य वेण्डुवदॊऩ्ऱिल्लै – पऴैय सम्बन्धत्तै उणर अमैयुम् ऎऩ्ऩुमिडत्तैयुम्, पऱ्ऱुवार्क्कु अनुसन्धिक्कप्पटुम् मन्द्रम् इऩ्ऩ तॆऩ्ऩुमिडत्तैयुम्, अवऩुडैय भजनीयतैयैयुम् अरुळिच्चॆय्या निऩ्ऱुगॊण्डु, इतरविषय वैराग्यपूर्वकमाक भगवद्भक्तियैप्पण्णि आश्रयियुङ्गोळ् ऎऩ्ऱु परोपदेश प्रवृत्तरागिऱार्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - २</summary>
 
@@ -61,6 +69,7 @@ title = "+०२ श्रीः श्रीयैनमः"
 [^2_0_2]: आत्मसिद्धौ यामुनाचार्यस्य वचनम् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - २</summary>
 
@@ -68,7 +77,6 @@ title = "+०२ श्रीः श्रीयैनमः"
 तत्त्व-प्रतिपादक और उपासना - प्रतिपादक भेद से दशक में तत्त्वप्रतिपादक शास्त्र द्वारा प्रतिपाद्य विषय को
 मोक्षशास्त्र दो भागों में विभक्त है। पूर्व पूर्णरूप से निरूपण किया गया । तथा उपासना-प्रतिपादक शास्त्र द्वारा प्रतिपाद्य समस्त विषयोंका संग्राहक, यह द्वितीय दशक है । उपासना भक्तिविवक्षित है। वह भक्ति अन्य अधिकारियों में कर्म और ज्ञान के सहयोग से उत्पन्न होती है, किन्तु श्रीसूरि में भक्ति, भगवत्कृपा से जन्य है । जिसे वे आरम्भ में ही 'मुझे भक्तिरूपापन्न ज्ञान प्रदान किया' यह बताकर स्पष्ट कर चुके हैं । प्रथम दशक में भगवान् के परत्व का अनुभव कर श्री सूरि को अपार आनन्द प्राप्त हुआ, एवं वह 'अतृप्तामृत' स्वरूप होने से नित्य अपूर्व बना रहा । अपने द्वारा अनुभूत यह विषय, अति स्वादिष्ट होने से दूसरों के लिये भी वितरित करने की इच्छा, श्रीसूरि को हुई । तथापि इस विषय का अधिकारी कौन है ? यह सोचकर उन्होंने संसारियों की ओर दृष्टिपात किया । तब उन्होंने देखा कि - जिस प्रकार वे स्वयं भगवदुद्विषय में अनुरक्त हैं, उसी प्रकार संसारिलोग, शब्दादि प्राकृत विषयों के उपभोग में आसक्त हैं एवं तज्जन्य तापत्रय से संतप्त होकर भी अपने को सुखी मान रहे हैं। यह दुर्दशा देखकर आल्वार का हृदय द्रवीभूत हुआ  उन लोगों को भगवान् की ओर उन्मुख करने के उद्देश्य स वे उपाय सोचने लगे । वे मनमें विचार करने लगे कि - "ये संसारी लोग चेतन हैं, शब्दादि विषयों में अच्छाई और बुराई का परीक्षण कर, बुराई या प्रतिकूल विषय को छोड़कर अच्छी वस्तु का संग्रह करते हैं । यह विवेक गुण तो उनमें विद्यमान है ही । सम्भवतः इन लोगों को, सांसारिक विषयों को अल्पता और नश्वरता का ज्ञान नहीं है, तथा भगवदुविषय की स्थिरता और श्रेष्ठता से भी ये लोग परिचित नहीं हैं । अतएव भग- वत्समाश्रयण नहीं कर रहे हैं । उपर्युक्त गुण-दोष को समझने पर ये लोग, भगवान् की ओर अवश्य उन्मुख होंगे " - यह विचारकर श्रीसूरि, परोपदेश में प्रवृत्त होते हैं ।
 
-</details>
 </details>
 
 <details><summary>Rangaswami - ईडु (en - प्रवेशम्)</summary>
@@ -163,5 +171,33 @@ In this context, the Commentator, by putting the questions, ‘what is the cause
 
 [[P318]]
 </details>
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+The transcendental glory of the Supreme Lord, His Supremacy as the material cause as well as the efficient cause and final cause of all life and being, the fact of His being the one and only Giver, either directly or through other minor deities, whose favours their respective votaries seek. His lustrous Feet being the sure and certain means of salvation for one and all, all these having been revealed to the Saint by the Lord Himself, the Saint revelled in this blissful knowledge, in the preceding Tiruvāymoḻi. Far from being selfish and self-centred, he wanted to share all this knowledge with his fellow beings, as a matter of mutual joy and enlightenment. But, alas! he found them all steeped in worldly life, just the very reverse of what he was. And yet, He would not lose heart. Banking on their inherent capacity to discriminate between good and bad things, he now exhorts them to give up the elusive and obnoxious pleasures of worldly life, disengage themselves from the erroneous notions of ‘I’ and ‘Mine’ and dedicate themselves to the apprehension of the limitless wealth and splendour of the Supreme Lord and reap the rich harvest of eternal bliss and beatitude. In this decad, the Āḻvār also teaches that true renunciation is of the mind, as distinguished from mere bodily displacements, such as fleeing away from the haunts of men and living a secluded life in a forest. No place is safe and impregnable to the invasion of temptations which could molest the mind, as seen from the examples of Ādi-Bharata (Jaḍa-Bharata) and Śaubhari.
+
+The Āḻvār exhorts, in the third stanza of this decad, as follows:
+
+> “Pluck out the disease of ‘I-ness’ and ‘My-ness’, right from the roots
+> and join the Lord”.
+
+Renunciation, therefore, lies in disengaging one’s mind from the erroneous notions of ‘I’ and ‘Mine’ and surrendering oneself, *in toto*, to the will of God. Examples of such mental renunciation are found in King Janaka and Saint Kulacēkara, Did not the former say, unaffected by the illusory fire inducted by Sage Śuka, “mithilāyāṃ pradagdhāyāṃ na me kiñcitpradahyate?”[1]
+
+Kulacēkara Āḻvār sang, in his ‘Perumāḷ Tirumoḻi, IV decad:
+
+***Stanza* 5:**
+
+> “This realm, with all its wealth, I abjure,  
+> Riding the elephant in rut, frightful to behold;  
+> The blessing of being a shrub, I implore,  
+> At lovely Tiruvēṅkaṭam, abode of my Liege, Lord”.
+
+***Stanza* 7:**
+
+> “Little do I value being a King of Kings, all that name and fame,  
+> Holding sway under a single parasol, white as the full moon;  
+> Instead, ‘tis my earnest will that I should, as a jungle stream.  
+> Course through Tirumalai with its honey-studded flower gardens”.
 </details>
 </details>

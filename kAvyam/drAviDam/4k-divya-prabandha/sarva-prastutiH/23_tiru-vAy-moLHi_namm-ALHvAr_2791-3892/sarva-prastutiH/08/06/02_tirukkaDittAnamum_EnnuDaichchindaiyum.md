@@ -32,6 +32,19 @@ so that even his shape could no longer be seen.
 
 वने नन्न स्वामियु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+युद्धे महाबलमदाद्धमवश्यचित्तान् निर्मूल्य राक्षसगणानखिलान् शरौघैः । वीराग्रणीर्वसति मे हृदये कटिश्री- स्थाने च तुष्टहृदयस्सततं परात्मा ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+The Lord, who lovingly resides in Tirukkaṭittāṉam and my heart alike,  
+Is none but the Warrior great, Who arrows did rain  
+On the Asuras, who, filled with pride, had grown  
+Violent and war-mad, and destroyed them, in bulk.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३६१९ - ०२</summary>
@@ -62,7 +75,7 @@ so that even his shape could no longer be seen.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
 
@@ -76,6 +89,7 @@ so that even his shape could no longer be seen.
 तिरुक्कडित्ताने मम चित्ते च सहैव व्यापृत्य -- अविशेषेणोपगम्य । तुल्यतय मत्वेति यावत् । तिरुक्कडित्ताने मम हृदये च तुल्यम् आदरं कृत्वा । अन्तः-प्रतिष्ठितः - मनसि नित्यवासं करोति । विरोधीनि किमकुर्वन् ? तानि राक्षसैर् अनुभूतम् अन्वभवन् । [[गवं|गर्वं]] प्राप्य - संजात-युद्ध-कण्डूति-मताम् । तदा - "न नमेयम्" (रा॰ यु॰ ३६.११) इत्य् अभिधान-समये । भ्रान्तानां राक्षसानाम् — चक्रवर्ति-श्रीकुमारो जेतुं शक्य इत्य् अनुसन्दधतां मति-भ्रष्टानां राक्षसानाम् । शरीर-नाशाय – "छिन्न-भिन्न-शरैर् दग्धम्" (रा॰ यु॰ ६४.२२) । शरवर्ष-कृत् - "शरवर्षं ववर्ष हे" (रा॰ यु॰ ६४.१८) इत्य् उक्त-प्रकारेण । एकः - एकवीरः ॥ २॥
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
 
@@ -83,7 +97,6 @@ so that even his shape could no longer be seen.
 
 + प्राचीन काल में युद्ध की खुजली बाले भ्रान्तचित्त राक्षसों के शरीरों को छिन्न-भिन्न करने के लिये बाणों की वर्षा करने वाले, अद्वितीय वीर ( श्रीरामचन्द्र ) ही तिरुक्कडित्तान क्षेत्र और मेरे हृदय को एक समान मानकर, उपकार करते हुए दोनों के भीतर विराजमान हैं; ( उनको ) देखो ॥ २ ॥
 
-</details>
 </details>
 </details>
 
@@ -123,5 +136,19 @@ so that even his shape could no longer be seen.
 पोर्त्तिऩवु कॊण्डु परिदवित्त मूल पलमाऩ अरक्करै, वानरादिगळ् तऩक्कु इडम् कॊडामैयाल् ताऩुम् पोर्त्तिऩवु कॊण्डु वाऩरादिगळै विलक्कित् ताऩ् ऒरुवऩाग निऩ्ऱु, ऎल्लाम् सिऩ्ऩम्बिऩ्ऩमाक्किऩाऩे, अवऩे परदऩै अरुळ्वदऱ्कु मुऩ् परत्वाजाच्रमम् पुगुन्दाऱ् पोले मिऩ्ऩाऴिप् पडैयऩाय् एऱुमिरुञ् जिऱैप् पुळ्ळदुवे उयर्त्ताऩाय्प् पल सॆयलाक्कित् तिरुक्कडित्ताऩम् पुगुन्दु ऎऩ् सिन्दैयैयुम् अदऱ्कु ऒरुङ्ग अडुत्तिरुक्क ऎण्णिऩाऩॆऩ्ऱबडि,  
 ऒरुक्कॆडुत्तु सॆरुक्कॆडुत्तु ऎऩवुम् पडिप्पर्। ऒरुक्क ऒरुबडिप्पड, ऎडुत्तु क्रहित्तु, सॆरुक्कु-कर्वत्तै ऎडुत्तु-कॊण्डु ऎऩ अप्पोदु पॊरुळाम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र कॆरु-युद्धदल्लि, कडुत्तु-पराक्रमद आधिक्यदिन्द, अनु-आ कालदल्लि, तिकैत्त - यारन्नु जयिसोणवॆन्दु भ्रमिसिद, अरक्क- रावणादि राक्षसरन्नु, उरुकड अवर रूपवु (शरीरवु) नष्टवागुषष्ठ दशक. 
+321 
+वन्तॆ, नाळिपोलि-बाणवर्षवन्नु सुरिसिद, ऒरुव कण्णीर् ऒब्ब वीरनल्लवे, तिरुक्कडित्तानमुम्-श्री कटानवन्नू, ऎन्नुद्ध शिक्षॆ युम्- नन्न मनस्सन्नू, ऒरुक्कडुत्तु ऒन्दे पट्टागि हिडिदु, उळ्ळ ऎरडरॊळगू, उच्छयुम् - वासमाडुव, पिर्रा-महोपकारक नाद स्वामियु,
+
+ता॥ युद्धदल्लि महाबलिष्ठराद रावणादि राक्षसरन्नु बाण वर्षगळिन्द नाशमाडिद वीराग्रगण्यने श्री कटस्थानदल्लू नन्न मनस्सि नल्लू स्थिरवागि निन्तु नित्यवासवं माडुव महोपकारकनाद स्वामियु,
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+The Āḻvār acknowledges the Lord’s great gesture in quelling the Asuras, symbolic of the clearing up of all the evil forces in him, the impediments that stood in the way of the Lord reclaiming him and thereafter, stepping on to Tirukkaṭittāṉam, the spring-board, whence He was to land right in the Āḻvār’s heart, His ultimate destination. The Lord’s attachment to the Jñāni’s physical form even surpasses His love for the pilgrim centres, where He has condescended to shed His grace on the votaries in His ‘Arca’ Form. This is quite understandable, seeing that the very purpose of His manifestation in ‘Arca’ Form, is only to get hold of His subjects, by some means or the other. And when He gets His catch all right, and a big haul at that, His gratification knows no bounds. The Lord’s stay in the pilgrim centres is thus not an end in itself but only a means for the reclamation of His subjects, His ultimate destination being the heart-centre of the subjects, spiritually regenerated through His redemptive grace. Once the destination is reached, the means employed for reaching it get relegated to a place of secondary importance. It is then the turn of a devotee like Pēy Āḻvār to request the Lord not to relax His interest in the pilgrim centres which operate as the springboard whence the Lord could reach His devotees. It is now a case of the Lord loving the pilgrim centres, firstly, as places adored by His devotees, and secondly, out of gratitude to those centres for helping Him to reclaim the subjects, by making them God-bent (See aphorisms 169-174 of Śrī Vacana Bhūṣaṇam).;
 </details>
 </details>

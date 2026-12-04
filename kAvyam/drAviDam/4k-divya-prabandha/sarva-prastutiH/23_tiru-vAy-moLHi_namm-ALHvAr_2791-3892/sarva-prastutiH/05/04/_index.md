@@ -6,6 +6,14 @@ title = "+०४ ऊरॆल्लाम् तुञ्जि"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+आपद्बन्धुत्वकीर्त्या यदुकुलजननाद् धीरवीरत्वकीर्त्या  
+लोकानां विक्रमाच्च आश्रितदुरितहृतेर् अद्भुतैश्चेष्टितैश्च ।  
+चक्राद्यस्त्रान्वितत्वात् कमलनयनतासम्पदा वामनत्वात्  
+क्षीराब्धौ शेषशायी जगदवनमहाजीक्षितोऽज्ञायि तेन ॥ (5-4) 62
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 तां च त्वरां विदधती सकलेन्द्रियाणाम्  
@@ -16,7 +24,7 @@ title = "+०४ ऊरॆल्लाम् तुञ्जि"
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००, प्रवेशम्)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ४</summary>
 
@@ -35,6 +43,7 @@ title = "+०४ ऊरॆल्लाम् तुञ्जि"
 [^275_6]: कुण्डलितो भागः क्वाचित्कः, व्याख्यानास्पष्टश् चेत्य् अरूम्बदे |
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ४</summary>
 
@@ -43,5 +52,9 @@ title = "+०४ ऊरॆल्लाम् तुञ्जि"
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+In order to put through the proceedings contemplated by the Nāyakī in the preceding decad, she has to first of all draw a sketch of her lover (the accused) for public exhibition and arraignment. But it is pitch dark and she can’t draw the picture. It seems as if the Lord is afraid of being exposed by the Nāyakī and has deliberately induced darkness of such intensity, The whole world is fast asleep, and she has no company. In such a milieu, she has recourse to the contemplation ofthe Lord’s auspicious traits, soothing indeed unto her aching heart.
 </details>
 </details>

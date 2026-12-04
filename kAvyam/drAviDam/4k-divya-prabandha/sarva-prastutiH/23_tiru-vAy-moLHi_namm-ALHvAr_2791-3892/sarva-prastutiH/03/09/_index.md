@@ -4,6 +4,14 @@ title = "+०९ शॊन्नाल् विरोदमिदु"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+रम्यस्थानादियोगाद् अमितविभवतः सत्पथप्रापकत्वात्  
+सम्यक्सायुज्यदानाद् अनघवितरणात् सर्वशेषित्वचिह्नात् ।  
+प्रख्याताख्यासहस्रैर् अवतरणरसैर् भुक्तिमुक्त्याभिमुख्यात्  
+त्रैलोक्योत्पादनाच्च स्तुतिविषयतनुं व्याहरन्निन्दिधान्यः ॥ (3-9) 42
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 अन्यस्तवेन विषयान् अधिगन्तुम् इच्छून्  
@@ -20,7 +28,7 @@ title = "+०९ शॊन्नाल् विरोदमिदु"
 (³-९-५) ऎऩ्गिऱबडिये परमोदारऩाय्, अवर्गळुक्कुक् कॊडुक्कैक्कु उबय विबूत्यै •वर्यत्तैयुडैयऩाय्, ‘वल्लदोर् वण्णञ् जॊऩ्ऩाल् अदु उऩक्काम् वण्णम्’ (७-८-१०) ऎऩ्गिऱबडिये इवऩ् एदेऩुमॊऩ्ऱैच् चॊऩ्ऩालुम् तऩ्ऩैये सॊल्लिऱ्ऱाम्बडि सर्व शप्दवाच्यऩाय्, पाडिऩ कवि केट्पिक्क इरुन्दविडम् तेडिप्पोय् अरुमैप्पड वेण्डादे \_ऎङ्गुमुळऩ् कण्णऩ्\_ (²-८-९) ऎऩ्गिऱबडिये सर्वत्र सन्निहितऩाय्, सुलबऩुमाय्, कविबाडिऩवर्गळुक्कु भोगमोक्षाति सकल पुरुषार्त्त प्रदऩाय्, अवै कॊडाविडिलुम् तऩ्ऩैक् कविबाडुगैदाऩे प्रयोजनम् पोरुम्बडियिरुक्किऱ सर्वे•वरऩै विट्टु, कविबाडुगैक्कु \<टाऩ नऩ्मैगळॊऩ्ऱुमिऩ्ऱिये, तलैयिल् मयिरिल्लादा?ॆऩारुवऩै ‘पऩियिरुङ् गुऴलऩ्’ ऎऩ्ऱुम्, इळिगण्णऩै ‘पुण्डरीगाक्षऩ्’ ऎऩ्ऱुम् इप्पुडैगळिलेयायिऱ्ऱुक् कविबाडुवदु; कविबाडिऩाल् ताऩ् तरुवदॊऩ्ऱिल्लामैयाले नूऱुगऱ्ऱैयादल् ऒरु पॊय्त्तरवादलायिऱ्ऱु ऎऴुदुवदु; इवऩ्दाऩ् नॆडुनाळ् कूडि नॆञ्जुगऩ्ऱक् कविबाडि सहगारिगळैयुम् कूट्टिक्कॊण्डु केट्पिक्कच् चॆल्लुङ्गाट्टिल् \_‘अवरे माण्डार्’ ऎऩ्ऱु ऎदिरे वरुम्बडि निलैनिल्लादारुमाय्, आग, इरुन्दुम् इऴवाय्, पोयुम् इऴवाय्, इप्पडि अवऩुक्कु इऴवोडे तलैक्कट्टुम्बडियाय्; कविबाडि ऒरु प्रयोजनम् पॆऱादॊऴिगै यऩ्ऱिक्के, कविबाट्टुण्गिऱवऩुक्कु इल्लाद नऩ्मैगळैयिट्टु ‘इरुमरुङ्गुन् दुय्याऩ्’ ऎऩ्ऩुमाबोलेयिऱे कविबाडुवदु; आऩाल्, वरुवदॆऩ्? ऎऩ्ऩिल्-उत्पत्तियिले सिल कुऱैगळ् उण्डायिरुक्कुमे इवऩ् तऩक्कुः मऱन्दवऱ्ऱैयिऱे इदु केट्ट नाट्टार् निऩैप्पदु; अवऩुडैय दोषङ्गळै वॆळियिट्टु अत्वऴियाले अवत्यावहराय्, अप्राप्त विषयत्तैक् कविबाडुगैयाले मेल् नरगमाय्, ‘इऩ्ऩाऩैक् कविबाडिऩवऩऩ्?ेऱा इवऩ्’ ऎऩ्ऱु ‘तीण्डादे कडक्कप्पो’ ऎऩ्ऩुम्बडियायिरुक्किऱ क्षुत्ररैक् कविबाडित् तिरिगिऱबडियैक् कण्डु, ‘आत्मा \<•वरशेषमायिरुक्क, अनन्यार्हमाऩ उङ्गळुडैय करणङ्गळैक् कॊण्डु पिऱरै स्तुदिक्कै \<टल्ल’ ऎऩ्ऱु हितत्तै अरुळिच्चॆय्य, रावणऩुक्कु श्रीविबीष௰तिगळ् सॊऩ्ऩ हितम्बोले अदु फलियातॊऴिय, ‘हितंसॊल्लच् चॆय्देयुम् सॆविदाऴाद इवर्गळोडॊत्त प्राप्तियिऱे नमक्कु उळ्ळदु’ ऎऩ्ऱु पार्त्तु, ‘इवर्गळ् नडुवे इत्तेसत्तिल् इत्देहत्तोडे वर्त्तिक्किऱ नाम् मुन्दुऱ मुऩ्ऩम् भगवदर्हगरणरागप् पॆऱ्?ेऱामिऱे’ ऎऩ्ऱु, वऴि पऱिक्कुमिडत्तुत् तऩ् कैयिऱ्पॊरुळ्गॊण्डु तप्पिप्पोऩार् उगक्कुमाबोले, तमक्कु उण्डाऩ त्यात्रुत्तियै अनुसन्दित्तु स्वलाबत्तैप् पेसि प्रीतियोडे तलैक्कट्टुगिऱार्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ९</summary>
 
@@ -34,6 +42,7 @@ title = "+०९ शॊन्नाल् विरोदमिदु"
 [^9_0_11]: उभयकुलपरिशुद्धः, * काव्यविषयस्य ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ९</summary>
 
@@ -44,5 +53,31 @@ title = "+०९ शॊन्नाल् विरोदमिदु"
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+\(1\) Among the myriads of the Lord’s Creatures the human form is a rare gift of the Lord. Even so, the human form, thus dowered, has to be free from physical and mental handicaps. Even then, acquisition of a high degree of learning is rare and rarer still is the capacity for writing Verses. And then again, this extremely rare gift of verse-making has to be put to proper use but, more often than not, this talent is prostituted for the poet’s selfish ends, by indulging in praise of the petty humans, as, for example, the Sanskrit work, entitled ‘Pratāpa Rudrīyam [Rudṛyaṃ]’. The Āḻvār naturally deplores such misguided poets and advises them to give up their low base and elevate themselves to their legitimate stature, as the Lord’s bards, soaring high, singing exclusively His great glory, in beautiful, meTical compositions. The Āḻvār mostly bemoans his separation from the Lord during those moments when communion with Him gets snapped, for one reason or another. But now and then, he turns his attention on the worldlings around, moved by their sad plight. In this decad, he exhorts the poets to harness their literary excellence to useful purpose by singing the many auspicious traits and wondrous deeds of the Lord and not to go the wrong way, eulogising the frail humans.
+
+\(2\) The Āḻvār had addressed the worldlings earlier too, but with little success. In stanza 25 of his ‘Periya Tiruvantāti he exclaimed, in sheer disgust, that it was impossible to correct the worldlings and that he would, therefore, leave them severely alone, free to do whatever they liked. But then, his fellow-feeling asserts itself; his deep compassion for the suffering humanity wallowing in worldly life, was such that he just could not be indifferent to them and abandon them to their fate. That is why he turned his attention on them, now and then, in the midst of his own mystic experiences, alternating between union with and separation from God.
+
+The reasons prompting the Āḻvār to exhort the worldlings are three-fold, namely,
+
+> \(i\) the inter-relationship between Man and God is the same as that
+> between God and the denizens of the high heaven and yet, while those
+> in heaven partake of that perennial bliss emanating from the Lord, all
+> the time, the worldlings are straying away from Him, bogged down in
+> the difficult and miserable terrain of worldly life. The fundamental
+> relationship between them and God, therefore, needs to be impressed
+> upon the worldlings so that they may also be turned towards God;
+>
+> \(ii\) The Āḻvār’s inability to stand the sight of the suffering
+> humanity caught up in the unenviable meshes of worldly life and
+>
+> \(iii\) The Āḻvār’s tender solicitude for the Earthlings overflows its
+> continent and seeks to sustain itself by reclaiming even those given
+> up by the Almighty Lord, as ‘Incorrigibles’. (See aphorism 203 of
+> Ācārya Hṛdayam).
+
+\(3\) In the realm of God-love, the lovers’ thoughts are always rivetted to Him, their lives are nestled in Him and they sustain themselves through mutual joy and enlightenment derived by talking about His great glory and listening to it by turns. The Āḻvār turns round in search of such enlightened company but he is sadly disappointed. He advises the men around, hoping to bring them round to his way of thinking, but finds that his advice has once again fallen on deaf eats. He, however, ends up this decad on a complacent note, satisfied with his own role as God’s poet, unlike the Earthlings who misuse their poetic talents.
 </details>
 </details>

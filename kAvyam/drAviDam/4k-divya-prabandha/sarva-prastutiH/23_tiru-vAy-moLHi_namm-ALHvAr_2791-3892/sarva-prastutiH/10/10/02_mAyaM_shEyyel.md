@@ -34,6 +34,23 @@ Call me and join me with your feet.
 
 नन्नन्नु मोसगॊळिसबेड ऎन्दु आऴ्वाररु ऎष्टोबारि हिन्दॆ हेळिद्दरू, स्वामियु एनू हेळद्दरिन्द ईग आऴ्वाररु आणॆगळन्निडत्तारॆ. मॊदलिगॆ स्वामिय वक्षस्थलदल्लिद्दे अवनिगॆ सकल सम्प त्तुगळन्नू नीडुव सकल गुणभरितॆयाद हागू सुवासनॆयिन्दकूडिद, तलॆगूदलुळ्ळ लक्ष्मीदेवि य मेलॆ आणॆमाडुत्तारॆ. अवळ आङ्ञियन्नु नीनु शिरसावहिसि पालिसुमदरिन्द अवळन्ने बेडु त्तेनॆ, नन्नदेहम कृशवागिरुमदन्नु नन्न इतरदोषगळन्नू गमनिसदे, नीनुनन्नन्नु अङ्गीकरि सिद्दीये. ईग निन्नमेलाणॆ नन्न आत्मम निन्निन्द बेरॆयागिरुवन्तॆ ननगॆ तोरद हागॆ निन्नॊडनॆ अदु ऒन्दागिरुवन्तॆ तोरुवहागॆ नन्नन्नु अनुभविसिद्देयॆ. अय्यो\!नन्नन्नु नीने ऎदुरल्लि बन्दु करॆदुकॊळ्ळबेकु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+मां मा वञ्चय ! वक्षसीह तव या मालेव भांति स्वयं श्रीः पद्मा शुभगन्धिकेश्यनु च तां त्वां चानुं सत्यं शपे । कृत्वा स्नेहमहो ! मया सह भवानेकीभवन्मां हरे ! निश्शङ्कं वृतवान् किल ! त्वमधुना मामाह्वयागत्यभोः ॥  
+२६०
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+On oath do I put Your Consort Divine,  
+That perfect lady whose locks emit fragrance fine,  
+Like unto the garland You do on Your lovely chest don;  
+I put You also on oath, You did court me on Your own  
+And mingled with me freely as if You and I were one;  
+Play You shan’t Your wily pranks on me any more  
+But call me up to Your lovely feet, delaying no more.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८८३ - ०२</summary>
@@ -59,7 +76,7 @@ Call me and join me with your feet.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
 
@@ -81,6 +98,7 @@ Call me and join me with your feet.
 [[P691]]
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
 
@@ -88,7 +106,6 @@ Call me and join me with your feet.
 
 + मेरे विषय में माया का प्रयोग मत कीजिये । आपके सुन्दर वक्षःस्थल पर विराजमान माला के सदृश ( अलंकार स्वरूपा ) सकल गुण परिपूर्ण, ( आपके दिव्यमङ्गल विग्रह को भी) सुगन्धित करने वाले सुन्दर केशों से युक्त श्रीमहालक्ष्मी की सौगन्ध है, आपकी सौगन्ध है - देख लीजिये ; ( इसके बाद जा सकते हैं तो जाकर देखिये) । हे नाथ ! मुझ से स्नेह कर, अपने साथ मेरी आत्मा का भेद- भाव किये बिना, गाढ़ एकता पूर्वक संकोच रहित होकर ( मुझे ) अपनाया; अब सामने आकर मुझे बुलाकर स्वीकार कीजिये । ( शास्त्र से बोध कराने, किसी गुण का आविष्कार करके भुलाने, या मानससाक्षात्कार प्रदान करने से अब पर्याप्त नहीं, अपितु सामने आकर दर्शन दीजिये । हाय ! आप का कर्तव्य मुझे स्मरण कराना पड़ रहा है ) ॥ २ ॥
 
-</details>
 </details>
 </details>
 
@@ -139,5 +156,10 @@ Call me and join me with your feet.
 मुदल् तिरु सम्बत्तु, इरण्डाम् तिरु-पिराट्टि, तिरुवाणै निऩ्ऩाणै ऎऩ्बदऱ्कु तिरुविऩ् मेल् आणैये निऩ् आणैयॆऩ्ऱुम् तिरुविऩ् मेलुम् उऩ् मेलुम् आणैयॆऩ्ऱुम् इरुविदमागप् पॊरुळ् कॊळ्वर्। आगरत्तिल् ऒऩ्बदाम् पासुरत्तिले, 'पिराट्टि तिरुवाणैयैयुम् तऩ् तिरुवाणैयैयुमिट्टु' ऎऩ्ऱु इरण्डागवे कूऱप्पट्टदु। तिरुवाणै निऩ्ऩाणै कण्डा यॆऩ्बदु-उङ्गळ् इरुवरिऩ् आज्ञैयाऩ प्रबत्तिविदियऩुष्टाऩत्तै ऎऩ्ऩिडम् कण्डाये, एऩ् तामदमॆऩ्ऱुम् पॊरुळदागुम्। मूऩ्ऱाम् अडियिऩ् पॊरुळैप् पदवुरैयिल् तॆळिग।  
 इव्वळवाल् पोगलॊट्टेऩ् ऎऩ्बदऱ्कु उऩ्ऩोडु नाऩ् इङ्गे इरुक्क विरुम्बुगिऱेऩॆऩ्ऱ पॊरुळ् कॊळ्ळ सन्दर्प्पमिल्लै। नीयुम्, वा ऎऩ्ऱु ऎऩ्ऩैक् कॊण्डु ऎऩ्ऩुडऩ् अङ्गे पोगवेणुम्, ऎऩ्ऩै विट्टुप् पोगलागादॆऩ्ऱे नाऩ् कूऱुवदॆऩ्ऱु अऱिवित्तदायिऱ्ऱु
 </details>
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+There was no immediate response to the Āḻvār’s call, as in the last song. And so, he repeats that the Lord should not side-track him and keep him in bondage, as hitherto, on one pretext or another. The Āḻvār’s yearning is so deep that he even binds the Lord and His consort, the Divine Mother, irresistibly upon oath, to fulfil his longing, too deep for words. When the Lord turned round and called the Āḻvār’s attention to the impropriety of his binding Him on oath, cutting at the root his essential nature of total dependence on Him as His exclusive vassal, the Āḻvār justifies his stance quite well: The Lord mingled freely with him and loved him even more than His Consort, Mahā-lakṣmī, completely identifying Himself with him. The up-surge of love unto Him, thus generated in the Āḻvār, grew intense beyond words and it was the exuberance of this love that induced the Āḻvār to move to such incredible lengths for sheer survival through speedy restoration to Him.
 </details>
 </details>

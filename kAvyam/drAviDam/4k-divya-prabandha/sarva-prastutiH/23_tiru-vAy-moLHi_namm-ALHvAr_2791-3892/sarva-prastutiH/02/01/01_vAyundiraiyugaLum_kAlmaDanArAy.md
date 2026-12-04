@@ -36,6 +36,20 @@ Does Thirumāl give this suffering to you as he does to me?”
 
 ऎडॆबिडदॆ बरुत्तिरुव अलॆगळन्नु हाय्दु दाटुव काडिनयौवनद कॊक्करॆये आगियू सह, आशॆतुम्बिरुव लोकवॆल्लवू निद्रिसिदरू सह नीनु निद्रिसॆयाद्दरिन्द, सङ्कटवन्नू हळदिय \(कृशवाद\) देहवन्नू हॊत्तिरुव नम्म हागॆ नीनू सह लक्ष्मीनाथनिन्द निन्न मनस्सन्नु सूरॆगॊळ्ळल्पट्टिरुवॆया? लोकदल्लि कण्डुबरुव सामान्यविषयवॊन्दन्नु तॆगॆदुकॊण्डु, आळ्वाररु ई पाशुरदल्लि भगवद्विषयक्कॆ सम्बन्धिसिदन्तॆ, स्वारस्यवागि हॊन्दिसि हेळुत्तिद्दारॆ. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+स्थावरतिर्यगादिभिस्सह प्रलपति |  
+उद्यत्तरङ्गजलधौ बैंक ! सम्प्लवान ! क्लिष्टोऽसि किं ? किंमहहामरनिद्रयाऽपि । निर्निद्र एव हि भवान् ! किमु पीडितोऽसि ? किं पाण्डरोऽस्यहमिवाद्य हरेर्वियोगात् ? ||
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Sleep you don‘t, You young stork in the sea-shore garden!  
+Though my mother and Heavens too have into slumber gone;  
+The whole of your body is white with grief great;  
+Like me, have you unto Tirumāl lost your heart?
+</details>
 </details>
 
 <details><summary>मूलम् - DP_२९०१ - ०१</summary>
@@ -107,7 +121,7 @@ Does Thirumāl give this suffering to you as he does to me?”
 (नीयुम्) विरहव्यसनम् पॊऱुक्कमाट्टाद मार्द्दवत्तैयुटैय नीयुम्। “तत् तस्य सद्रुचम् भवेत्” ऎऩ्ऱिरुक्कमाट्टामैक्कु इरुवरुम् ऒत्तोमो? (तिरुमालाल् नॆञ्जम् कोट्पट्टाये) मानसव्यथैयुम् वैवर्ण्यमुम् इरुन्दबडि कण्डेऩुक्कु, नीयुम् नाऩ् अगप्पट्ट तुऱैयिले अगप्पट्टायागादे? मैन्दऩै मलराळ् मणवाळऩै(१-१०-⁴)यो नीयुम् आसैप्पट्टदु? (नॆञ्जम् कोट्पट्टाये) नॆञ्जु पऱियुण्डायागादे? तोऱ्पुरैयऩ्ऱिये मऱुबाडुरुव वेर्प्पऱ्ऱिले नोवुबट्टायागादे?
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
 
@@ -144,6 +158,7 @@ Does Thirumāl give this suffering to you as he does to me?”
 [[P217]]
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
 
@@ -151,7 +166,6 @@ Does Thirumāl give this suffering to you as he does to me?”
 
 + ऊपर उठते हुए तरङ्गों से आवृत समुद्र के तट पर निश्चल खड़ी हे बगुले की स्त्री ! तुम, मेरी माँ एवं नित्यसूरियों के सो जाने पर भी नहीं सो रही हो । क्या तुम भी मानसिक व्यथा और शारीरिक विवर्णता को प्राप्त कर, मेरे समान लक्ष्मीपति के द्वारा चित्त चुरा ली गई हो ॥ १ ॥
 
-</details>
 </details>
 </details>
 
@@ -203,5 +217,21 @@ Does Thirumāl give this suffering to you as he does to me?”
 तिरैयुगळुम् ऎऩ्बदै नारैक्कुच् चेर्त्तु नारै नीर्त्तिरैगळिऩ् मीदु पॊऱुत्तु अलैया निऱ्किऱदॆऩ वुरैप्पदुमुण्डु। (१)  
 ==
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति वायुम् - मेलुमेलॆ ऎद्दु बरुत्तिरुव, तिरॆ - अलॆगळु, उकळु-हायुत्तिरुव, कानल् - समुद्रतीरदल्लिरुव तोटगळल्लि मडम्-सुकुमारवाद (ऎळॆ), नाराय् साराय ऎम्ब पक्षिये (बकविशेष), आयुम् - (निन्न) तायियू, अमर् उलकुम-देव लोकवू, तुञ्जिलुम्-निद्रॆ माडिदरू, नी तुञ्जाय् - नीनु निद्रॆ माडुवुदिल्ल; आल् - आदुदरिन्द, नोयुम् - मनोव्याधियू (चिन्नॆयू), वयलैमैयुम्- ( अदरिन्द उण्टाद) देहवैवर्ण्यवू (बॆळ्ळिगॆ रक्त शोषदिन्द निस्सारवागिरोणवू), मादूर-मेलक्कॆ काणु तिरलु(काणुवुदरिन्द), ऎम्मॆपोल्-नम्मन्तॆये, नीयुम्-नीनू, तिरुमलाल्-श्रियःपतियाद भगवन्ननिन्द, नॆञ्जम् कॊळ्ळट्टाये अपहरिसल्पट्ट मनस्सुळ्ळदुदागिद्दीयो ?
+
+तागि मेलक्कॆ एळुत्तिरुव तरङ्गगळळ समुद्रदतीरदल्लि तोट दल्लिरुव नाराय् ऎम्ब (ऎइ) पक्षिये ! (नीनु निद्रॆ माडिदरू तानु निद्रॆ माडदॆ इरुव) निन्न तायिदॆ (ऎन्दिगू निद्रॆ माडदॆ इरुव) देवलोकवू निद्रॆ माडिदाग्यू नीनु निद्रॆ माडुवुदिल्ल. आदु दरिन्द निनगू नन्नन्तॆये (निरहदिन्द मनोव्याधियू ई देहद बिळी बण्णवू इरुवहागॆ तोरुत्तदॆ. नीनू नन्नन्तॆये श्रीयः पति याद भगवन्ननिन्द अपहृतचित्तवागिद्दीयो ? ( नानु भगवद्विरह सन्नष्ठॆयागि ई अवस्थॆयन्नु हॊन्दिरुवुदरिन्द नीनू नन्नन्तॆये आगिरुत्तीयो - ऎन्दु भाववु.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) Not falling within the mischief of ‘tamas’ (inertia), there is no question of the Heavens going into slumber. The wonder of it is that even the Heavens, never known to sleep, have gone to sleep, but the poor stork doesn’t sleep! The (gnostic) mother would not sleep because there was a time when she was agitating her mind about finding a suitable match for her highly evolved daughter (Parāṅkuśa Nāyakī), and now again, the mother cannot sleep when the daughter is in such a state of mental agony, separated from her Lord. Even such a mother has gone to sleep but the stork wouldn’t sleep. Surely, its affliction must be very heavy.
+
+\(ii\) The Āḻvār thinks that decoloration has set in throughout the body of the stork like the fast-spreading poison, and that is why it is white all over. About the decoloration of the lover due to the gloom of separation, see notes below 1-4-4.
+
+\(iii\) The soul can neither be split nor burnt, neither wetted nor dried up, and yet the Āḻvār has, in several places, referred to his getting split, burnt, wetted and dried up; the inanimate mind is raised by him to the status of an animate being and he extols it and denounces it alternately, recording to its tempo and behaviour; each sense-organ, each faculty, is made to acquire an independent stature of its own, as if it is a separate animate entity by itself and these compete with each other in the matter of God-enjoyment, exceeding and even transcending their functional limitations (3-8); God-love, engendered in the Āḻvār also acquires a similar stature and is said to thaw down like ice. And now, the Āḻvār sees the very elements, water, wind and lire, as comrades-in-distress, and weeps along with them, bespeaking the intensity of his God-thirst, not conforming to the conventional norms of thinking and behaviour, (aphorism 132 of Ācārya Hṛdayam).
 </details>
 </details>

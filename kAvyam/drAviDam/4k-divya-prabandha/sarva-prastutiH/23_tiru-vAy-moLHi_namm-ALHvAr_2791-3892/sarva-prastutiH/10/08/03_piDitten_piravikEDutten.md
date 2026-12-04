@@ -32,6 +32,20 @@ filled with palaces that have towers where flags fly.
 
 स्वामियन्नुबिट्टु इन्नॆन्दू अगलदन्तॆ नानुगट्टियागि हिडिदुकॊण्डॆनु. विधविधवाद शरी रगळल्लि मत्तॆ होगुमदु ऎम्ब पदेपदे जन्मवॆत्तुमदन्नु इन्नुमेलॆ हॊन्ददन्तॆ शाश्वतवागि होगलाडिसिदॆनु.शरीरदल्लि इरुमदरिन्द उण्टागुव व्यादिगळु इन्नु नन्नन्नु बाधिसम.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+श्रीगोपुरैर्ध्वजयुपि सौधर्गै- सृघोषिते वसति नामपुरे मुरारिः । तत्पादयुग्यभजनात्सुलभावां  
+सर दुःखरहितो७ निज मापाव ।
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+How easily could I my Lord attain, Who dwells  
+In Tiruppēr, enclosed by towers with banners aloft and castles tall!  
+Firm indeed is my grip of His feet which cut out pestilence,  
+My cycle of births and that elusive trap, the dark nescience.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८६२ - ०३</summary>
@@ -62,7 +76,7 @@ filled with palaces that have towers where flags fly.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
 
@@ -78,6 +92,7 @@ filled with palaces that have towers where flags fly.
 [^8_3_4]: माया-निवर्तन-तात्पर्येण निवर्तनम् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
 
@@ -85,7 +100,6 @@ filled with palaces that have towers where flags fly.
 
 + मैंने श्रीचरणों को सुदृढ़ ग्रहण किया, जन्म का हेतु नष्ट कर दिया, जन्ममूलक दुःख दूर हुआ, संसारसम्बन्ध का मूल कारण जो माया (प्रकृति) है उसे लौटा दिया ( पीछे आते हुए सर्प को लौटाने के समान अनुवर्तमान प्रकृति को लौटा दिया ) । ध्वज से विशिष्ट गोपुर एवं भवनों से परिवृत तिरुप्पेर दिव्यदेश में विराजमान सर्वेश्वर के चरणों का समाश्रयण, मुझे सुलभ होने का प्रकार अत्याश्चर्यमय है ॥ ३ ॥
 
-</details>
 </details>
 </details>
 
@@ -127,5 +141,24 @@ filled with palaces that have towers where flags fly.
 तिरुप्पेराऩ् ताऩे वन्दु नॆञ्जु निऱैयप् पुगुन्दाऩ्। वन्दवऩ् पोक्यमायिरुन्ददाल् ऎऩ् मऩत्तुक्कुप् पिडित्तदु। नाऩ् अवऩैप् पिडिक्क उडऩे पुऩर्जऩ्म कारणङ्गळ् कऴिन्देऩ्। इऩि तुक्कत्तिऱ्कु इडमिरामऱ् पोऩदोडु मायैयिऩ् सेर्क्कैयुम् विलगवायिऱ्ऱु। तुक्कङ्गळैयॆल्लाम् वाऴ्क्कैयागक् काण्बिक्किऱबडियाले अदु मायै क्रुहस्त्ताच्रममॆऩ्ऱगि मऩै वाऴ्क्कै पॆऱ्ऱारुक्कु तुक्कमे सुगम् पोलिरुप्पदु कण् कूडु, ऎन्द आच्रमत्तिलुम् ऒरुविद मऩैवाऴ्क्कै विडुवदिल्लै। उण्मैयिल् अदु तुक्कमे अन्द प्रगिरुदि सम्बन्दमुम् इऩिप्पोयिऱ्ऱॆऩ्ऩलाम्। एऩॆऩिल्, ऎऩ्ऩैत् तॊडरुम् मायैयैत् तिरुप्पिविट्टेऩ्। अदु पुण्य पाबङ्गळाग माऱि ऎऩ्ऩै विट्टु ऎऩ्ऩिडम् प्रीदित्वेष मुळ्ळारिडम् पोवदायिऱ्ऱु इऩि ऎम्बॆरुमाऩ् तिरुवडि सेर्वदु निलैप्पदिल् ऎऩ्ऩ सन्देहम्? इन्द साच्वदमाऩ पलऩ् इव्वळवु ऎळिदिलाऩदु वॆगु आच्चर्यम्। ऎल्लावऱ्ऱिऱ्कुम् अवऩ् नॆञ्जु निऱैयप् पुगुन्ददे कारणमॆऩ्ऱबडि।  
 पिडित्तेऩ् ऎऩ्बदु अनिष्टम् विलगिऩ पिऱगाऩ सम्बन्दम्। आऱे ऎऩ्ऱु वाक्य मुडिवु आच्चर्यत्तैक् कुऱिक्कुम्। उरैगारर् ऎळिदायिऩवाऱु पिडित्तेऩ् ऎऩ्ऱु कीऴुडऩ् सेर्त्तु उरैत्तार्। अऩिष्टम् विलगिऩ पिऱगाऩ सेर्क्कै ऎऩ्बदै ईट्टिल् विरित्तवगै पिऩ्वरुमाऱु-"अरुगम् पुल्लैयिट्टुक् कण्णैप् पुदैत्तुक् कॊळ्, साणगच् चाऱ्ऱैक् कुडि, तलैयैक् कीऴे नट्टु कालै मेले इडु’ ऎऩ्ऱवाऱाऩ सॆय्य मुडियाद तेवै सास्त्रम् सॊल्ला निऱ्क, ऎऩक्कु इदु ऎळिदिलायिऱ्ऱे। स्वयम्ब्रबा पिलत्तिल् अगप्पट्ट अऩुमार् मुदलाऩ वानरर्गळै अवळ् कण्णै मूडिक्कॊळ्ळच् चॊल्लि नॊडियिल् मेले कॊण्डु सेर्त्तदु पोलुम्, श्रीमदुरैयिल् इरुन्द प्रजैगळै श्रीक्रुष्णऩ् त्वारगैक्कुक् कण्मूडि तिऱप्पदऱ्कुळ् सेर्त्तदु पोलुमायिऱ्ऱु इप्पलऩ् ऎळिदिल् नाऩ् पॆऱ्ऱदॆऩ्ऱु वियप्पाम्। मऩैवाऴ्क्कै संसारम्, उलगिल् वाऴ्क्कैक्काऩ मऩैवियै - मऩैयिलिरुप्पवऩैये संसारमॆऩ्बर्। ऎम्बॆरुमाऩार् पिक्षैक्कुप्पिऱगु, नूऱडि नडमाडुम्बोदु इत्तिरुवाय्मॊऴियै अऩुसन्दि किऩ्ऱाराय् मडित्तेऩ् ऎऩ्ऱसॊल् वन्दबोदु तिरुम्बियरुळिऩार्। अव्वमयम् इप्पासुरङ्गळिऩ् अऩुसन्दाऩ मॆऩ्बदै ऎम्बार् कण्डु पिडित्तु, इदु ताऩे विण्णप्पम् सॆय्दार्। ऎम्बॆरुमाऩार् अदऱ्कु उवन्दारॆऩ्ऱ ऐदिह्यम् ऎऩ्ऱु ईट्टिलुळ्ळदु।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति कॊडि-ध्वजगळुळ्ळ, कोपुर-गोपुरगळिन्दलू, माडळ् उप्परिगॆगळॆ०दलू, शू१ - परिवृतवाद, तिरुप्पर्र-श्रीना मपुरियल्लि वासवागिरुववन, अडि-पादगळन्नु, शेर्वदु-आश्रयिसोणवु, ऎनक्कु- ननगॆ, ऎळिदु आयिन आवु, सुलभवाद प्रकारवु, पिर्डि-निर्हे तुकवागि अवन पादगळन्नु आश्रयिसिदॆनु. (आदुदरिन्द) पिनि कॆडुत्ते - जन्मपरस्परॆयन्नु छेदिसिदॆनु, पिणि - दुःखगळन्नु शार्रे - नानु हॊन्दलारॆनु. मनैवाकैयुळ् – संसारदल्लि, निदु निल्लोणवॆम्ब, ओ‌ मायॆ - अद्वितीयवाद अज्ञान 
+ओर् वन्नु, मर्डि निवारण माडिदॆनु.
+
+ता॥ ध्वजगळुळ्ळ गोपुरगळिन्दलू उप्परिगॆगळिन्दलू परिवृत वाद श्रीनावपुरियल्लि वासमाडुत्तिरुववन पादगळन्नु आश्रयि सोणवु ननगॆ सुलभवाद उपायवु. निर्हेतुकवागि नानु अवन पादगळन्नु आश्रयिसिदॆनु. मत्तु नन्न जन्मपरम्परॆयन्नू भेदिसिदॆनु आदुदरिन्द ननगॆ याव दुःखवू बरलारदु, संसारदल्लि निल्लोण ऎम्ब अज्ञानवन्नु नानु ध्वंसमाडिदॆनु, 
+584 
+दशम शतक.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The Āḻvār keeps musing over the manner in which the Lord has come and mingled with him, out of His spontaneous grace and wonders how the Lord became so easily accessible to him. Having got hold of the Lord’s feet, he is determined not to relax his grip over them hereafter. The benefits flowing from his attainment of the Lord’s feet are: (1) the dreadful cycle of birth and death, perpetuating his bondage, has ground to a halt; (2) with the cessation of birth, pestilence, its by-product, has also been wiped out and (3) severance of his age-long association with Māyā, the Primordial matter, which brings on the changes of state and the chain of miseries incidental thereto, keeping its victims earth-bound and sense-buried.
+
+\(ii\) An anecdote cited, in this contest, in Īṭu Commentary, is reproduced below:
+
+Saint Rāmānuja was having a stroll in the verandah of the mutt, just after a meal, as a constitutional exercise, but abruptly recanted without proceeding further on, as usual. This was because he was reciting this particular decad and as he dwelt on the line of this song, referring to the Āḻvār’s severance of his age-long association with ‘Māyā’ which had kept him in bondage from time immemorial, the Saint also abruptly stopped strolling on and entered the hall. Empār, the enlightened disciple, who was watching this through the small opening in the door of the hall, kept ajar, instantly sized up the situation and enquired whether the Saint was reciting, just then, this particular line and the latter affirmed it.
 </details>
 </details>

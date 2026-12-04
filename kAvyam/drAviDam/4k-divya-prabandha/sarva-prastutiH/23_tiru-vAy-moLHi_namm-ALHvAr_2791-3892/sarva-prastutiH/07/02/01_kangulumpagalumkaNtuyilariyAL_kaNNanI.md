@@ -38,6 +38,24 @@ what did you do to make her like this?”
 
 निन्न विरहदिन्द तॊय्दु होगि मतिभ्रमणॆयिन्द बडबडिसुत्तिरुव नन्न मगळ विषयदल्लि नीनेनु माडबेकॆन्दिरुवॆ? ऎन्नुत्ताळॆ तायि. निद्दॆयन्नेमाडिल्ल तन्नमगळु ऎन्दर्थ. स्वर्गदल्लिरुव देवतॆगळू वैकुण्ठदल्लिरुव नित्यसूरिगळू ऎवॆइक्कदे तॆरॆद कण्णुगळिन्द स्वामियन्ने नोडुत्तिरुवन्तॆ नन्न मगळू नोडुत्तिद्दाळ ऎन्दु तायिय अळलु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+तिरुप्पेरै — इति प्रसिद्धपुरम् ।  
+सप्तमशतकम् ।  
+सक्तं भात्यधरे हि बिम्बसदृशे नक्तन्दिवं श्रीपते-  
+श्रीराख्यपुरे स्थितस्य तु हरेः कृष्णस्य देवेशितुः ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Oh, Lord, reclining in Tiruvaraṅkam where flows water in abundance;  
+And the gay fish gambol, this lady knows no sleep, day and night,  
+Tears in torrents from her eyes do flow and she with her palms bails them out;  
+Utters she with joined palms, “Oh conch,”, “Oh discus”, “these are the lotus eyes”,  
+She says and reels, all earth she gropes for her Lord from whom she can’t bear  
+Being apart, what indeed do you intend doing with her?
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३४६४ - ०१</summary>
@@ -70,7 +88,7 @@ what did you do to make her like this?”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
 
@@ -90,6 +108,7 @@ what did you do to make her like this?”
 [^2_1_10]: अश्रुभिः सर्वा पृथिवी पंकिला जाता ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
 
@@ -98,7 +117,6 @@ what did you do to make her like this?”
 
 + यह बाला, रात-दिन आँखों में निद्रा नहीं जानती और दोनों हाथों से अश्रुधारा को पोंछती - फैलाती शंख-चक्र ऐसा कहती है । फिर हाथ जोड़ती है, कमलनयन ऐसा बोलकर थक जाती है; फिर आप के बिना मैं कैसे जीवित रहूंगी - ऐसा कहती है, विशाल पृथ्वी को हाथ से स्पर्श करने वाली आपकी इस नायिका के विषय में क्या करना चाहते हैं ? अर्थात् आप इसकी पीड़ा को हटाना चाहते हैं या और बढ़ाना चाहते हैं ? ॥ १ ॥
 
-</details>
 </details>
 </details>
 
@@ -156,5 +174,16 @@ what did you do to make her like this?”
 नीरिले वळरुम् मीऩ्गळ् उळ्बड ऎल्लाप् पिराणिगळुम् सॆम्मैयाग उयिर् तरित्तु वाऴुम्बडि तिरुवरङ्गत्तिले पळ्ळि कॊण्डरुळुम् परमोदारऩे! ऎऩ् मगळ् उऩ्ऩै विट्टुप् पिरिन्दु पडुम् पाडुगळै नाऩ् ऎऩ्ऩ ऎऩ्ऱु सॊल्वदु। उलगिल् कणवरोडु कळित्तिरुन्दु कङ्गुलैक् कऴिक्कुमवर्गळ् पगलिल् उऱङ्गुवर्। मऱ्ऱवर्गळ् इरविल् तुयिऩ्ऱु आयासम् तीर्न्दिरुप्पर्। इवळुडैय कण्गळिल् उऱक्कमॆऩ्बदै इवळ् ऎप्पोदुमे अऱिन्दिलळ्। इळैय पॆरुमाळ् जहौ निद्राञ्च तन्द्रीञ्च जहौ नित्राम् स तन्द्रीम् स' ऎऩ्ऱबडि कैङ्गर्यत्तिऱ्कुत् तडैयागुमॆऩ्ऱु पुत्ति पूर्वमाग उऱक्कत्तै विट्टार्। इवळुक्कु उऱक्कम् वरुवदेयिल्लै। अनिद्रः सततं रामः अनित्र: सददम् राम:' ऎऩ्ऱु पिराट्टियै विट्टुप् पिरिन्द पॆरुमाळिऩ् निलैयैक् केट्टिरुक्किऱोम्। नीयुम् अप्पडिये ऎऩ्ऱु निऩैत्तेऩ्। नेर्माऱाग, नी तिरुवरङ्गत्ताऩाय् पॊऩ्ऩियिऩ् पुऩिदमाऩ काऱ्ऱुप्पड तुयिऩ्ऱु वरुगिऱाय्। उऱक्क मॆऩ्बदु ऎऩ्ऩ ऎऩ्ऱे इवळुक्कुत् तॆरियादॆऩ्ऩलामॆऩ्ऱु तोऩ्ऱुगिऱदु। आऩाल् उऩ्ऩैप् पऱ्ऱिय निऩैवऱ्ऱ उलगम् उऱङ्ग नी उऱङ्गुवदैयुम् काण्गिऱाळागैयाल् इप्पोदुम् उऱक्कमॆऩ्बदै अऱिन्दवळे यावळ् - आयिऩुम् तऩ् कण्णिले अदऩै अऱिन्दाळल्लळ् ऎऩ्ऱे कूऱ वेण्डियदागिऱदु। उऱङ्गाद कण्गळिल् कडल् पोल् नीर् वॆळ्ळमिडा निऱ्क, इदु उऩ्ऩैक् काण्बदऱ्कु इडैयूऱागिऱदॆऩ वैत्तु इक् कण्णीर्क् कडलै इरुगैगळैयुम् सेर्त्तु इऱैत्तॊऴिक्कप् पार्क्किऱाळ्। कडलैक् कैयालिऱैक्कवागुमो? इदऩैयुम् अऱियाळ्। पिऱगु उऩ्ऩैप् पॆऱामैयाल् नी वरविल्लै ऎऩ्ऱु तॆळिन्दु, ’कूराराऴि वॆण् सङ्गेन्दिक् कॊडियेऩ्बाल् वाराय्' ऎऩ्ऱऴैक्क वेण्डुमॆऩ्ऱु वेण्डत् तॊडङ्गि सङ्गु सक्करङ्गळ् ऎऩ्ऱु सॊल्लि मेले मॊऴिय माट्टामे कैगूप्पुगिऱाळ्। वन्दाल् सॆय्य वेण्डुम् अञ्जलियै वरादबोदे सॆय्गिऱाळ्। मुऴुमैयुम् मॊऴिय माट्टिलेऩॆऩ्ऱु तऩ् असक्ति तोऱ्ऱ अञ्जलि सॆय्गिऱाळ्। मुऴुमैयुम् पेसमाट्टादार् सेष्टैयाल् अऱिविप्पदु पोल् तऩ् वेण्डुगोळै इङ्ङऩम् तॆरिविक्किऱाळ्। तिरुवेङ्गड मुडैयाऩैच् चॊऩ्ऩालऩ्ऱो सङ्गु सक्करङ्गळॆऩ्ऩत् तगुम्। तिरुवरङ्गम् पॆरिय पॆरुमाळैप् पेसुम्बोदु एऩ् अवऱ्ऱैच् चॊऩ्ऩेऩॆऩ्ऱु निऩैत्तुक् कैगूप्पुगिऩ्ऱाळ् पोलुम्। अदऩाल् इदऩै विट्टु स्वागतोदारनेत्रम् स्वागदोदारनेत्रम् ऎऩ्ऱबडि ऎल्लोरैयुम् अऩ्बुडऩ् अऴैत्तळिक्कुम् तिरुक्कण् कुणङ्गळिलीडुबट्टु, तामरैक्कण् ऎऩ्ऱाळाय्, ताऩ् अन्द कडाक्षम् पॆऱामैयालुम्, तामरैक् कण्गळाल् नोक्काय् ऎऩ्ऱु मुडियच् चॊल्ल माट्टामैयालुम् तळर्गिऱाळ्। जङ्गम स्तावरङ्गळाऩ सर्व जन्दुक्कळैयुम् ओर् अयोत्तियिऩिऩ्ऱु मऱ्ऱोर् अयोत्तिक्कुक् कॊण्डु सॆऩ्ऱवऩुम्, गुणैर्दास्यमुपागतः कुणैर्दास्य मुबागद: ऎऩ्ऱु इळैय पॆरुमाळाले पोऱ्ऱप्पट्टवऩुमाऩ सक्रवर्त्तित् तिरुमगऩुम् कुणैर्दास्यमुबागदऩाम्बडि विळङ्गिऩवऩुम्, अवऩाले सह पत्न्या विशालाक्ष्या नारायणमुपागमत् सह पत्न्या विसालाक्ष्या नारायण मुबागमत्' ऎऩ्ऱबडि आरादिक्कप्पट्टवऩुमाऩ सर्वगुण पूर्णऩे! तामरैक् कण्णऩे! सॆङ्गयल्बाय्नीर् तिरुवरङ्गऩे! नीरै विट्ट कयल् पोले नॊडिप् पॊऴुदुम् सॆम्मैयाय् इरुक्कमाट्टाद नाऩ् उऩ्ऩै विट्टु ऎङ्ङऩे तरिप्पेऩ् ऎऩ्गिऱाळ्। जलान्मत्स्याविवोद्धृतौ जलान्मत्स्याविवोत्त्रुदौ ऎऩ्ऱबडि ताऩ् तुडिक्किऩ्ऱदु तोऱ्ऱ इरुनिलम् कैदुऴावि अदैयुम् सॆय्यमाट्टामलिरुक्किऱाळ्। एदो उयिर् इरुप्पदु मट्टुम् तॆरिगिऱदु। कण्णीर् मिगुदियाल् काणवागविल्लै; अरुगिले नी इरुक्किऱायॆऩ्ऱु निऩैत्तुक् कैगळाल् तुऴावि उऩ्ऩै विडामलिरुक्कप् पार्त्तु, इल्लैयॆऩ उणर्न्दु वॆऱुमऩे निऱ्किऱाळ्। इन्निलैयाऩ पिऱगु नी ऎऩ्ऩ सॆय्य निऩैक्किऱाय्? नाऩ् इङ्गे अऴैत्तुवर वागादु। नीयुम् अवळै विडलागादु। वन्दु तेऱवैत्तु अऴैत्तुच् चॆऩ्ऱु पिऱगुत् तिरुवरङ्गत्ताऩावाय् ऎऩ्ऱबडि।  
 तिरुवरङ्गत्ताय्। तिरुवरङ्गत्ताऩॆऩ्बदिऩ् विळिच्चॊल् इदु। इऩि, नाऩ् ऎऩ् मगळुक्कुत् तायाऩाऱ् पोल् नीयुम् तिरुवरङ्गत्तिऱ्कुत् ताय्। ऎल्लावुलगुक्कुम् तायाऩ उऩदु अन्द: प्रवेसत्ताल् ताऩे नाऩुम् तायाऩेऩ्। निरुबादिगमाऩ सर्वविद पन्दुवाऩ नी सोबादिगमागत् ताय् मट्टुमाऩ ऎऩक्कु मेलागक् करुणै कॊळ्ळ वेण्डियवऩ् ऎऩ्ऱदुमाम्। इवळ् तिऱत्तिल् ऎऩ् सॆय्गिऩ्ऱाय् = ऎऩ्ऩ सॆय्यप् पोगिऱाय्। इप्पोदु एदो सॆय्गिऩ्ऱाये इदु नियायमा? इदु नऩ्मैया तीमैया। एऩ् इन्द निलैमैगळैच् चॆय्गिऱाय् ऎऩ्ऱवाऱाम्। (१)
 </details>
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The worldlings are steeped in sleep, both day and night, while the Celestials in Heaven have neither nights nor sleep. The Nāyakī also knows no sleep, like the Celestials. It is said that she knows no sleep instead of saying that she doesn’t sleep, because when in communion with the Lord, He wouldn’t allow her to sleep and, when away from Him, she is so disconsolate and dejected that she just can’t sleep. Either way, sleep is unknown to her.
+
+\(ii\) Tears trickling down the cheeks copiously could be a common occurrence in the case of devout contemplation of the Lord’s auspicious traits and heroic deeds. Bailing out the tears with the Nāyakī’s palms, denotes
+
+' the abundance of tears like the water in the river Cauvery flowing around. Reference to the fish joyfully dancing in the river waters carries with it the suggestion that even as the fish cannot stay out of water, the Nāyakī can’t stay apart from the Lord. Delirious that she is, she can still behold the Lord in His iconic Form right in front and suddenly she exclaims, “here is the conch, here ḷs the discus, here are the lotus-eyes” and so on. As one subsisting solely on Him, she can’t bear being apart from Him and she says so. Even then, she can’t find Him beside her and she runs her fingers through the whole Earth in search of Him, as if He is handy, like taking sandal paste from a porcelain cup.
+
+\(iii\) The mother exhibits the love-smitten Nāyakī even as the Ṛṣis of Daṇḍakāraṇya showed Rāma their emaciated bodies, tortured and tormented by the Rākṣasas and enquires of Lord Raṅganātha what He proposes to do with her daughter, as the Lord’s remembrance of the individual in the light of his ultimate redemption, is the only ‘Means’ for his salvation, (see also aphorism 66 of Śrīvacanabhūṣaṇa [Śrīvacanabhūṣaṇam]).
 </details>
 </details>

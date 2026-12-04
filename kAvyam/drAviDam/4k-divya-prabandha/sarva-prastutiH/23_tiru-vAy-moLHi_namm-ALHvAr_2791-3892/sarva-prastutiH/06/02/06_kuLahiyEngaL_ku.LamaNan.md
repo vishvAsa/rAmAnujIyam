@@ -36,6 +36,29 @@ You play like this because you are young:”
 
 परमपुरुषने, लल्लॆ मातुगळन्नाडि नम्म हरॆयद गौरववन्नु अपहरिसि, न्याय नीति इल्लदन्तॆ माडिद्दरिन्द, नीनु याव कॆलसवन्नू माडिदन्तॆ आगलिल्ल. नावु अनुभववुळ्ळवरु. निन्न ई बगॆय हिरिमॆय कृपॆयन्नु ई मूरु लोकगळिगू तुम्बिदवराद तुम्बु सॊबगिनदेवियरु निमगॆ तक्कवरागि हलवरिद्दारॆ. नम्मन्नु बलात्करिसि मेलेरि बरबेड. ई बगॆय कॆलस निनगू बेसर तरुवुदे अल्लवे? 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+अस्माकं परिगृह्य पुत्थलिमिमां किं वाऽसि मुग्धोऽधुना किं ते कार्यमितः पुरैव चरितं विद्मो वयं ते हरे । अस्माकं न किल क्षमार्हमिदमस्त्यास्ते तव प्रेयसी. गोष्ठी तेऽनुगुणा त्रिलोकमहिता माऽस्मानुपै हि स्वयम् |
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Oh, Sire, ‘tis no use Your riding rough-shod, fondling our dolls,  
+What You are, long association with you has shown us well,  
+Targets we aren’t for Your amorous advances, others there are indeed,  
+Fit to be Your consorts, of beauty surpassing in all the worlds;  
+Force You shall not into our group, verily Your deeds  
+Will put even You to shame and make You hang Your head.
+
+### Note
+
+Sensing the pulse of the Nāyakī, even the birds flew off' and now, only the dolls remain on the scene. The Lord starts fondling the dolls but the Nāyakī prods Him, saying that all this behaviour will not help Him. The Lord, however, swears that He is hers, contemplating her all the time. This draws forth a sharp rebuff from the Nayaki that she has known enough of Him and His white lies, coming off in an unbroken succession, with perfect ease. This again gives a handle to the Lord who remarks that, being used to His pranks so well, they would sorely miss them all, if He went away. So saying, He stays on hob-nobbing, much to the chagrin of the Nāyakī who burst out that all His silly pranks were more than she could endure and that He would do well to turn His attention on those other favourites of His, of matchless beauty. She further warns Him not to force Himself any more into their group. But even this curt warning would not deter Him and He lingers on, knowing as He does, in His heart of hearts, that although the Nāyakī’s longue utters such harsh words, inwardly she would want Him to stay on and bandy words like these, with her. And the Nāyaki frowns at Him, saying that He would fall low in His own estimation, if only He cared to examine the propriety of His conduct-literally, a re-enactment of the ‘Kṛṣṇa-Gopīs episode’.
+
+Śrī Parāśara Bhaṭṭar would exclaim:
+
+“Oh, what an amazing simplicity! the Lord of the Universe, the repository of all auspicious traits, the Supreme Controller of all, is feeling helpless before a handfull of shepherdesses, unable to move either way, neither go inside nor get out of the place. How strange it is that sages Vyāsa and Parāśara could not dwell on this astounding aspect of the Lord! Well, who else but these Āḻvār Saints, soaked in God-love, could comprehend and handle this theme which passeth all understanding of the common man who can’t readily bring himself to believe that the Supreme Lord could ever condescend to reduce Himself to such a strange pass?”
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३३५९ - ०६</summary>
@@ -68,7 +91,7 @@ You play like this because you are young:”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
 
@@ -89,6 +112,7 @@ You play like this because you are young:”
 [^2_6_3_2]: भगवन्तम् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
 
@@ -97,7 +121,6 @@ You play like this because you are young:”
 + हे नायक ! आकर्षक विविध चेष्टाओं को प्रदर्शित करके हमारे खिलौने हरण कर अनु- चित व्यवहार करते हुए तुम्हें कुछ भी लाभ नहीं है । हम तुम्हारे कपट व्यवहार से भली-भांति परिचित हैं । तुम्हारे अनुग्रहके विषय, हम हैं कहाँ ? परमसुन्दरी तथा इस त्रिलोकी के स्वामित्व के अनुरूप पटरानी होने के लायक तुम्हारी बहुत-सी स्त्रियाँ हैं । हे पूर्ण ! तुम हमारी गोष्ठी में प्रवेश मत
 + करो। तुम्हारी भी यह चेष्टा, बालकों की जैसी है ॥ ६ ॥
 
-</details>
 </details>
 </details>
 
@@ -144,5 +167,21 @@ You play like this because you are young:”
 सर्वेच्वरऩाऩ नी उऩदु स्वादन्द्र्यत्तैच् चिऱुमिगळाऩ ऎङ्गळिडमे काण्बिप्पदुम्, कुऴमणऩ् कॊण्डु विळैयाडुम् ऎङ्गळिडम् युवावाऩ नी कुऴगि इव्वाऱु सॆय्वदुम् तगुमो। केट्पारिल्लै ऎऩ्ऱु निऩैत्तायो। पल काल् नी इव्वाऱु सॊल्वदैप् पॊऱुत्तिरुक्किऱोम्। इव् विलासङ्गळुक्कु नाङ्गळ् आट्कळल्लोम्। उऩ् अरुळ् सूडुवर् वेऱु यारुमिल्लै ऎऩ्गिऱाय्। मऱ्ऱ स्तिरीगळै इल्लैयॆऩ्ऱु मऱुत्तालुम् श्री पूमि नीळैगळैक्कूड इल्लै ऎऩ्ऩवामो। अवर्गळुक्कु मेल् अऴगुवाय्न्दवर् यार्। उऩक्कु मेल् ईच्वरऩिल्लै आगैयाले नी ऎऩ्ऩ स्वदन्द्रऩाऩालुम् अवदरित्तिरुक्कुम् इडत्तिले माऩुष पावऩैक्कु माऱाग इप्पडियॆल्लाम् सॆय्वदु उऩ्ऩैप् पलर् निन्दिक्कवेयागुम्। सिऱुमिगळ् सेर्न्दु विळैयाडुम् इडत्तिले नी एऱलामो ऎऩ्ऱबडि।  
 "ऎऩ्ऩै नम्बि ऎऩ्गिऱीर्गळ्। नाऩ् सॆय्वदु ऎऩ् कुणत्तिऱ्केऱ्पवे इरुक्किऩ्ऱदु। कलन्दु परिमाऱुदल् ऎऩक्कु इयऱ्कै। यारुडऩ् सेरुगिऩ्ऱेऩो, अवर्गळुडऩ् ऒत्तिरुप्पेऩ्। सक्रवर्त्तियाय् नाऩिरुन्दबोदे नडन्दु कॊण्डमैयै कवऩियुङ्गळ्। इरामऩाय् पेरोलक्कत्तिले सिङ्गासऩत्तिले वीऱ्ऱिरुक्कुम् पोदु ऎल्लोरुम् सेर्न्दु कुसलवर्गळैक् कॊण्डु श्रीमत् रामायणम् पाडुवित्तबोदु, स चापि रामः परिषद्गतः शनैः बुभूषया सक्तमनाः बभूव ह स साबि राम: परिषत्कद: शऩै: पुबूषया सक्तमऩा; पबूव ह ऎऩ्ऱु वाल्मीगि महर्षि मॊऴिन्दु वियन्दारे। पेरासऩत्तिल् अमर्न्दिरुक्क वेण्डिय नाऩ् कीऴ् उट्कार्न्दिरुक्कुम् परिषत्तुडऩ् कलक्काद पोदु सत्तै पॆऱादवऩाय्, पॆऱुम् अऩुबवत्तै अऩुबवमाग निऩैक्कादवऩाय्, नाऩ् ऎऴुन्दु इऱङ्गि उट्कार्न्दाल् पलर् ऎऴ अदऩाल् अऩुबवत्तिऱ्कु इडैयूऱु आगुमॆऩ्ऱु यारुमॆऩ्ऩैक् कवऩियादबडि पडिप्पडियाग मॆदुवाग उट्कार्न्दबडिये इऱङ्गिप् परिषत्तिल् कलन्दु कॊण्डेऩ्। अन्द निलैमैयिले अप्पडियिरुन्द ऎऩदु सौसील्यत्तै इप्पोदु इडैयऩाय्च् चिऱुवऩायिरुक्कुम् पोदु विडुवेऩो' ऎऩ्ऱाऩ् अवऩ्। अदऩ्मेल् सॊल्लुगिऱाळ्, नम्बी! उऩक्कुम् इळैदे कऩ्ममे। सौसील्यमॆऩ्बदु पऴगक् कूडुमिडत्तिले काण्बिक्कप्पड वेण्डिय तॊऩ्ऱागुम्। नी पुरुषऩाय् याऩैक्कुट्टि पोलेयिरुक्क, नाङ्गळ् पॆरियोर्गळुक्कु पव्यप्पट्टु उऩ्ऩोडु इणैयुम् तऩ्मै पॆऱाद सिऱुमिगळुमायिरुक्क ऎङ्गळै नी नॆरुङ्गत् तगादागैयाले इङ्गे सौसील्यत्तिऱ्कु इडमेदु? सुसीलऩाऩ उऩक्कुम् इदु कुऱ्ऱमागुम्। आगैयाल् पुरुषर् ऒरुवरुमेऱत्तगाद इक् कऴगम् नी एऱलागादॆऩ्ऱवाऱु। (६)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति कुकि ऎब्ब कु- मर्णकॊट्टु-आटदल्लि नम्म बॊम्बॆयन्नु ऎत्तिकॊण्डु, कोयिलॆयु-एनो ऒ०दु प्रीतियन्नु नटिसिदरॆ, न्नु कमि - ऒन्दु प्रयोजनवू इल्ल. याम्-नावु, प्रक इरुफोम् - मॊदलिन्दले (निन्न सरसगळ कृत्रिमवन्नॆल्ला) तिळिदे इदेनॆ. इत्तिरुवरुळ् कळ् - ई (निन्न) अतिशयित कृपानटनगळु, परमॆ - नावु सहिसतक्कवुगळल्ल. अकियार् - रमणीयतॆयुळ्ळ, इ उलकुमूनुक्कुम् – ई मूरु लोकगळिगू, तेविमै-निन्नॊडनॆ देविगळागि चॆन्नागि बाळलु, तकुवार - तक्क योग्यतॆयुळ्ळवरु, फलर्-“देव्य सहस्रम्' ऎम्ब रीत्या अनेक मन्दि, उळ‌-इरुत्ता 
+-20 
+षष्ठ शतक, 
+रष्टॆ ! ना - नीनु अवरन्नु नम्बियल्लवॆ परिपूर्णनागिरुत्तीयॆ, ककम्-(नम्म) गुम्पिगॆ बन्दु, एपल्-हत्तबेड, उनक्कु म् (पररिगॆ वञ्चनॆयन्ने माडुव) निनगू, कन्ममे- ई कारवु, इनैदु- अत्यन्त लाघववन्ने (बालिशत्ववन्नॆ) सूचिसुवुदु.
+
+ता॥ नावु आटवाडुत्तिरुवाग नीनु नम्म बॊम्बॆयन्नु ऎत्ति कॊण्डु नम्मल्लि एनो ऒन्दु विधवाद प्रीतियन्नु नटिसिदरॆ एन प्रयोजन ? निन्न कृत्रिमवॆल्ला ननगॆ तिळिदे इदॆ. 
+ई निन्न कपट वाद कृपाविशेषगळन्नु नावु सहिसलारॆवु. निन्न त्रैलोक्य साम्रा ज्यक्कॆ निन्नॊडनॆ चॆन्नागि बाळलु अर्हराद सुस्पर स्त्रीजनरु अनेक सहस्रसङ्ख्यरागिरुत्तारष्टॆ ! नीनु अवरन्ने नम्बि पूर्णनागिरु श्रीये, नम्म गुम्पिगॆ प्रवेशिसि इन्नह काव्यवन्नु माडबेड, इदु निनगॆ युक्तवल्ल. अवमानवन्नु उण्टुमाडुत्तदॆ. (आदुदरि०द ई काव्यवन्नु बिडु ऎन्दु भाववु ) 
+(२) कन्मम्मण्णिङ्गळकैयिल् पावैपतिप्पदु 
+कडल्लमुट्टि, 
+निन्मला नॆडियायुनक्कॆ लुम् पिपिये, वन्यमे शोल्लि यॆम्मॆ नीविळ्ळॆयाडुदि 
+अदुकॊळ्ळिलॆन्स् मार्, 
+तन्न पावमॆन्नारॆरु नानु तडिपिण
 </details>
 </details>

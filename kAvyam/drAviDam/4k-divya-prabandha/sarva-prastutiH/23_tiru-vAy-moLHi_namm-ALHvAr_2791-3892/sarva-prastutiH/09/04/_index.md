@@ -4,6 +4,14 @@ title = "+०४ मैयार्करुङ्गण्णि कमलम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+लक्ष्मीवक्षस्कभावात् स्वजनसुलभता पर्वतोद्धारणाद्यैर्  
+दुर्ज्ञेयत्वात् सुरादेर् अखिलपतितया नाकिनां वृद्धभावात् ।  
+स्वेषां हृद्वासितायाः स्वजनवशतया तत्र चासक्तिभूम्ना  
+स्वस्वामित्वादिबन्धाज् जगदवति हरिश् चेत्यभाणीत् शठारिः ॥ (9-4) 106
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 शीलाधिकश्रियम् उरः स्थलतो दधानोप्य्  
@@ -14,7 +22,7 @@ title = "+०४ मैयार्करुङ्गण्णि कमलम�
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००, प्रवेशम्)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ४</summary>
 
@@ -26,6 +34,7 @@ title = "+०४ मैयार्करुङ्गण्णि कमलम�
 [^4_0_8]: भावरूपव्यापारेण ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ४</summary>
 
@@ -33,5 +42,9 @@ title = "+०४ मैयार्करुङ्गण्णि कमलम�
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+The ‘Śāstras’ (Scriptural texts) proclaim, on the one hand, that the Supreme Lord is One of unbridled independence, and on the other, depict Him as an embodiment of innumerable auspicious traits. The latter get submerged when the former holds sway. But when the Lord’s independence gets subdued through the irresistible spell cast by Mahā Lakṣmī’s personal magnetism and the persuasive eloquence of Her pleadings, the auspicious qualities denoted by His name, ‘Nārāyaṉa’, become pronounced. These are: Tender solicitude (Vātsalya), Sovereignty (Svāmitva), Loving condescension (Sauśīlya), Easy accessibility (Saulabhya), knowledge (Jñāna) and Power or Energy (Śakti). Fully aware that the Lord does possess, *inter alia*, the trait of loving condescension and that the Divine Mother is the fountain source of inspiration for the influx of this grand trait, the Āḻvār naturally grieved, all the more, over his erstwhile plight of separation from the Lord, despite his inordinate longing for incessant communion with Him. The Āḻvār pined for the on-coming of the Lord, in the manner He rushed to the rescue of Gajendra, the pious elephant in dire distress and sprang forth from the pillar to shed His unique grace on Prahlādha, the young devotee. The Lord, on His part, was keen to maintain His reputation as the Repository of all auspicious qualities and presented Himself to the Āḻvār; if He did not respond to the Āḻvār’s call even now, despite His deep yearning, all that is claimed for Him by the Scriptures would be of no more than academic value, mere words, high-sounding like the roaring of the sea. Overjoyed by the Lord’s presence (mental vision), the Āḻvār ends up this decad by giving vent ro his gratitude for the Lord having pressed him into service and got these hymns, sung by him, for the edification of the pious. “What a bliss and that too, bestowed on a single individual!” is how the Āḻvār revolves in his mind.
 </details>
 </details>

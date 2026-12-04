@@ -33,6 +33,20 @@ He cures the sicknesses of his devotees that can’t be cured.
 
 ईग आऴ्वाररु स्वामियु ई क्रूरवाद संसारदल्लि अवतरिसुमदन्नु कण्डु भयपडु त्तारॆ. अवनिगेनु केडागुमदो ऎन्दे ऎणिसुत्तारॆ.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+श्रीसूरिवर्यकुलवन्द्य उदारशील - श्श्रीशङ्ख-चक्रवर-भूषण-भूषिताङ्गः । लोकेऽत्र दुस्सहतमार्ति- तति - प्रशान्त्यै मच्चित्तविभ्रमकरो मणिवर्ण एति ||
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+The Supreme Lord, served and adored by the Celestials in Heaven.  
+Who know no Master other than He. has into this world come down,  
+Wielding the conch and discus, like unto lovely jewels,  
+Displaying His Form exquisite of saphire hue, the panacea for all ills;  
+Bewildered is my mind whether any evil shall on Him befall.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३५९० - ०६</summary>
@@ -63,7 +77,7 @@ He cures the sicknesses of his devotees that can’t be cured.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
 
@@ -80,6 +94,7 @@ He cures the sicknesses of his devotees that can’t be cured.
 [^3_6_2]: स्वरकम्पेन ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
 
@@ -87,7 +102,6 @@ He cures the sicknesses of his devotees that can’t be cured.
 
 + दूसरों का स्तवन नमन न करने वाले नित्यसूरियों की सेवा, तथा ज्ञानादि गुणों के स्वयं ही लक्ष्य बनकर रहने वाले, आभूषण स्वरूप चक्र और शंख को धारण करने वाले वे ही प्रभु, अपरि- हार्य तापत्रय रूपी व्याधि को मिटाने की इच्छा से नीलमणि सदृश सुकुमार दिव्यमङ्गलविग्रह के साथ, मेरे मन में आशङ्का उत्पन्न करते हुए, इस संसार में आये हैं ॥ ६ ॥
 
-</details>
 </details>
 </details>
 
@@ -132,5 +146,19 @@ He cures the sicknesses of his devotees that can’t be cured.
 प्रह्म रुत्रादि तेवदैगळुक्कु उलगिल् प्रजैगळाल् आरादिक्कप्पडु कैयुम् आरादऩत्तिऱ्केऱ्पप्पलऩळिक्कवाऩ ज्ञाऩसक्त्यादिगुणङ्गळुम् उळ। अदऩाल् अवर्गळ् ऒरुवरैप् पणिवदिल्लै। आऩाल् अन्द अंसङ्गळ् ऎम्बॆरु माऩुक्कु अदीऩङ्गळ्। अवर्गळ् ऎम्बॆरुमाऩैप् पणिन्द पिऱगु वन्दवै। इप्पडि अवर्गळ् मूलम् पल पलऩ्गळ् पॆऱवाऩालुम् अदऩाल् संसार विरुत्तियिऩाल् वॆन्नोय् तणियामल् विञ्जुगिऩ्ऱबडियाल् मोक्षत्तिऱ्कु वऴियिल्लै। ऎम्बॆरुमाऩिऩ् तिरुमेऩियऴगै नेरिऱ् काणादवरैयिल् उलगप्पऱ्ऱऱ्ऱु अवऩैये मोक्षत्तिऱ्काग उबासिक्कुमळवुक्कु अवा किळर्वदुमिल्लै। अदऩ् मेल्, तेवदैगळालुम् पोक्कवागाद पॆरुन्दुऩ्बङ्गळै असुरादिगळ् मूलमाग उलगुक्कुम् अवर्गळुक्कुम् विळैवित्तु, अवऱ्ऱैप् पोक्कत् तऩ्ऩैये अवदरिक्कुम्बडि तेवदैगळुम् सेर्न्दु वेण्डुम्बडि ऎप्पॆरुमाऩ् सॆय्दु वैक्किऱाऩ्। पक्तर्गळ् ऎम्बॆरुमाऩैक् कैयुम् तिरुवाऴियुमाग सेवित्तु ईडु पडुगिऱ पडियागैयाल् सङ्गसक्रादिगळ् अणियागिऩ्ऱऩ। तेवदैगळुक्कु। तुऩ्बङ्गळैप् पोक्कुम् इवै ऎऩ्गिऱ नोक्कम् अवऱ्ऱिल् एऱ्पडुगिऱदु। इप्पडि अणियाराऴियुम् सङ्गमुम् एन्दिक् कॊण्डे अऴगिय तिरुमेऩियोडु इङ्गे ऎऴुन्दरुळुगिऱाऩ्। अदऩाल् नाऩ् अडियार् अल्लल् तविर्त्त असैवो ऎऩ्ऱु पळ्ळि कॊण्डिरुक्कुम् निलैयै निऩैत्तवुडऩे निऩैत्तुक् केट्किऱेऩ्। अन्दत् तिरुमेऩिगळिलॊऩ्ऱैयावदु काण विरुम्बि वेदऩैप्पडुगिऱेऩ्, कण्डाल् अन्द सङ्गसक्रङ्गळै वाङ्गिच् चुमन्दुगॊण्डु पिऩ् सॆल्वेऩे ऎऩ्ऱबडि।  
 पणिया। वेऱॆवरै वणङ्गाद; अल्लदु ञाऩिगळाल् वणङ्गप्पडाद मुदलडि प्रह्मादिगळ् विषयमॆऩ्ऱदु आगरम्। नित्यसूरिगळ् विषयमाग नञ्जीयर् मुदलाऩोरै। अवर् वरुवारे ऎऩ्ऱ पऩ्मै अवदार मूर्त्तिगळ् पलवादलिऩ्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र पणिया-बेरॆ ऒब्बरन्नू नमस्करिसद, अमरर् - नित्यसरि गळ, पणिवु--नमस्कारक्कू, पण्मु-ज्ञानादिगुणगळिगू, ताने आम्-तावे विषयवागि, अणि-आभरणरूपवाद, आर्- भोग्यवाद, आथियुम्- चक्रवन्नू, शब्द मुम्-शङ्खवन्नू, एनु -धरिसिरुव अवर् कार्णि-अवरे ; उलकिल् लोकदल्लि, तणिया - शास्त्रवागद, वॆम्-क्रूरवाद, नोय्-व्याधिगळन्नु, तवि‌र्पा-नाशपडिसुवुदक्कॆ, तिरु आर्- सौन्दय्यादि समृ पूर्णवाद, नीलमणि-नीलरत्नदन्तॆ इरुव, मेनियोडु - दिव्यमङ्गळ विग्रहदॊडनॆ, ऎ मनशू- नन्न मनस्सु भ्रमिसुवन्तॆ, वरुवार्-बरुवरु,
+
+ता॥ नित्यसूरि संसेव्यनागि शङ्खचक्रधरनागिरुव स्वामिये ई जगत्तिनल्लि नानाविध व्याधिशानिगागि नीलमणिवर्णनागि नन्न मनस्सु भ्रमिसुवन्तॆ प्रत्यक्षनागि बरुवनु.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The Lord’s exquisite charm is such as to excite the fear, (needless, of course, in that holy Land of the Celestials in Heaven) in regard to His safety. As elucidated, time and again, such an attitude stems from the inordinate love borne by them for the Lord whose rare charm and effulgence, just like all good things loved and longed for, excite, rightly or wrongly, fears regarding their durability. Such being the case, it is no wonder, the Āḻvār grew apprehensive of the safety of the Lord, who has come down, in all His splendour, to this dark land of dirt and devilry.
+
+\(ii\) The Celestials, referred to, in the first line of this song, are the ‘Nitya Sūrīs’, the ever-free angles in heaven, as distinguished from the ‘Muktas’, the souls that reached heaven, after emancipation from the bondage of birth and rebirth, that dreadful cyclic operation. Unlike the latter, the former have the unique distinction of never having prostituted and defiled their head and tongue by bowing before the unworthy and singing their praise.
 </details>
 </details>

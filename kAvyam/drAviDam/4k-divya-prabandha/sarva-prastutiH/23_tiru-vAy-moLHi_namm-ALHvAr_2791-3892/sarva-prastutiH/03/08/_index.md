@@ -4,6 +4,14 @@ title = "+०८ मुडियाने मूवुलहुम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+चित्ताकृष्टि-प्रवीणैर् **अभिलपन**-सुखैः स्पर्श-वाञ्छां **दुहानैर्**  
+**आतन्वानैर् दिदृक्षां** श्रुति-हित-सहितैर् आत्म-नित्यादरार्हैः ।  
+**विश्लेषाक्रोश-कृद्भिः** स्मरद्-अरति-करैर् दत्त-सायुज्य-**शङ्कैः**  
+**कुर्वाणैर्** बाल-**लौल्यं** मिलित-गुण-गणैर् नित्य-**दृश्याङ्गम् आह** ॥ (3-8) 41
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 षष्ठे बहिर्नयनतो हरिमाप्तुमाशा  
@@ -24,7 +32,7 @@ title = "+०८ मुडियाने मूवुलहुम्"
 **ईडुः** – \_तेर्गडवियबॆरुमाऩ् कऩैगऴल् काण्ब तॆऩ्ऱुगॊल् कण्गळ्\_ (³-६-१०) ऎऩ्ऱु तम्मुडैय कण्गळ् अवऩैक् काणवेणुमॆऩ्ऱु विडाय्त्तबडि सॊऩ्ऩार्, \_सॆय्यदामरैक् कण्ण\_(³-६)ऩिल्; ‘निऴलुम् अडिदाऱुमाऩ’ (पॆरिय।तिरुव।³१) श्रीवैष्णवर्गळैक् काट्टिक्कॊडुक्क, अनन्तरम् प्रवृत्तमाऩ भागवदसंश्लेषम् पोदयन्दःपरस्परम्बण्णि तरिक्कैक्कु उडलऩ्ऱिक्के भगवत्कुणङ्गळुक्कु स्मारगमाय्क् कीऴ्प्पिऱन्द विडाय्क्कु उत्तम्बगमायिऱ्ऱु। कीऴे भागवदर्गळुडैय स्वरूपनिरूपगत्वेन अवऩैयुम् सॊल्लिऱ्ऱिऱे; वेऱॊऩ्ऱुक्कागप् पुगुन्दालुम् तऩ्ऩैयॊऴियप् पुऱम्बु ऒऩ्ऱुक्कु आळागादबडि तऩ्बक्कलिले तुवक्किक्कॊळ्ळवऱ्ऱायिऱे भगवत् विषयम् इरुप्पदु। अत्तालुम् अबिनिवेसम् करैबुरण्डु, \_ऎऩ्ऱुगॊल् कण्गळ् काण्बदु\_ (³-६-१०) ऎऩ्ऩुमळवऩ्ऱिक्के मऱ्ऱै इन्द्रियङ्गळुम् विडाय्त्तु, ओरिन्द्रियत्तिऩुडैय वृत्तियै मऱ्ऱैयिन्द्रियङ्गळुम् आसैप्पट्टुम्, मऱ्ऱैयिन्द्रियङ्गळिऩुडैय वृत्तियै मऱ्ऱैयिन्द्रियम् आसैप्पट्टुम्, अवैयॆल्लावऱ्ऱिऩुडैय वृत्तियैयुम् ताम् आसैप्पट्टुम्, तम्मिलुम् विडाय्त्त करणङ्गळुम् करणङ्गळिलुम् विडाय्त्त तामुमाय्, – क्षामगालत्तिले पहुप्रजऩाऩवऩ् तऩ्बसिक्कु आऱ्ऱमाट्टादे, प्रजैगळ् पसिक्कु आऱ्ऱमाट्टादे, अवऱ्ऱिऩ्वायिऱ् सोऱ्ऱैत् ताऩ् पऱित्तु जीविप्पदु, तऩ्वायिऱ् सोऱ्ऱै अवै पऱित्तु जीविप्पदाय्, ‘ऎऩ् पसिक्कु ऎऩ्सॆय्वेऩ्? ऎऩ्ब्रजैगळिऩ्बसिक्कु ऎऩ्सॆय्वेऩ्?’ ऎऩ्ऩुमाबोले, तामुम् तम्मुडैय करणक्राममुमाग नोवुबट्टुक् कूप्पिडुगिऱार्। (गात्रै स्चोकाभिकर्तैः) ऎऩ्ऱु सिलर् पट्टिऩिगिडक्कच् चिलर् जीविक्कुमोबादि, इत्वुडम्बैक् कॊण्डु अणैय आसैप्पट्टु इत्वासैयोडे मुडिन्दुबोय् इऩि ऒरुशरीरबरिक्रहम् पण्णि अवरै अनुबविक्क इरामे, आसैप्पट्ट इक्करणङ्गळैक् कॊण्डे नाऩ् अनुबविक्कुम्बडि पण्णित्तरवेणु मॆऩ्ऱाळिऱे पिराट्टियुम्; अप्पडि इवरुम् नोवुबट्टु, आयुदङ्गळैयुम्, आबरणङ्गळैयुम्, अवऱ्ऱुक्कु आस्रयमाऩ तिरुमेऩियैयुम्, कुणङ्गळैयुम् सेष्टिदङ्गळैयुमुडैय ऎम्बॆरुमाऩैक् काणवेणुमॆऩ्ऱु ‘मुऩ्बुबोले ईश्वरऩुक्कु ऒरु कु௰विष्कारादिगळाल् पट्टिऩि परिहरिक्कवॊण्௰तु’ ऎऩ्ऩुम्बडि, केट्टारॆल्लाम् नीराम्बडि, पॆरुन्दाऩत्तिले पॆरुमिडऱुसॆय्दु कूप्पिडुगिऱार्। \_(गुहेन सार्धम् तत्रैव स्त्थितोस्मि दिवसान् बहून्) – श्रीगुहप् पॆरुमाळोडे कूड, पॆरुमाळैप्पिरिन्द इडत्तिऩिऩ्ऱुम् काल्वाङ्ग माट्टादे निऩ्ऱाऩायिऱ्ऱु सुमन्द्रऩ्; अङ्गुनिऩ्ऱदु ऒऩ्ऱिरण्डुनाळायिरुक्कच् चॆय्दे (बहून्) ऎऩ्ऩा निऩ्ऱदायिऱ्ऱु, पिरिवाले कालम्नॆडुगिऩबडि\_। ‘श्रीगुहप्पॆरुमाळोडे निऱ्क, कालम् नॆडुगुवाऩॆऩ्?’ ऎऩ्ऱु मिळगाऴ्वाऩैक् केट्क, ‘स्मारगसन्निदियिल् आऱ्ऱामै इरट्टिक्कुमिऱे’ ऎऩ्ऱु अरुळिच्चॆय्दाराम्। \_मेगक्कुऴाङ्गळ्गाळ् काट्टेऩ्मिऩ् नुम्मुरु वॆऩ्ऩुयिर्क् कदु कालऩ्\_(९-५-७) ऎऩ्ऱारिऱे। चैतन्यप्रशृतित्वारमाऩ करणङ्गळ् विडाय्क्कैयावदु ऎऩ्? ऎऩ्ऩिल्, – आऴ्वारुडैय अबिनिवेसातिशयत्तैच् चॊऩ्ऩबडि। इन्द्रियङ्गळुम् तऩित्तऩिये सचेतनसमादियाले विडाय्क्कुम्बडियायिऱ्ऱु, भगवत्विषयत्तिल् इवर्क्कुप्पिऱन्द वासनै। इतरविषयङ्गळिल् वासनै विडायैप् पिऱप्पियानिऩ्ऱाल् कुणादिगविषयत्तिल् सॊल्लवेण्डाविऱे। भगवत्विषयत्तिल् वासऩै पण्णुगिऱार् पण्णुगिऱदु सादनबुत्यावल्ल, इतरविषयङ्गळोबादि इव्विषयम् रसिक्कवेणुमॆऩ्ऱु; (या प्रीतिरविवेकानाम्)। ‘ऒरु इन्द्रियत्तिऩ् वृत्तियै इन्द्रियान्दरम् आसैप्पडक्कूडुमो?’ ऎऩ्ऩिल्; ‘सक्षुस्स्रवाः कण्णाले काण्बदुञ्जॆय्दु केट्पदुञ्जॆय्यानिऩ्ऱदिऱे; अदुवुम् अवऩ्गॊडुत्तदे; अदु नमक्कुत् तट्टॆऩ्ऩ अवऩ् तन्दाल्?’ ऒरुदेशविशेषत्तिले तऩ्ऩैयनुबविप्पार्क्कुक् कॊडा निऩ्ऱाऩिऱे, तम्मैये ऒक्क अरुळवेण्डुगैयाले।\*तूदुसॆय्गण्गळ्गॊण्डु ऒऩ्ऱुबेसित् तूमॊऴियिसैगळ् कॊण्डु ऒऩ्ऱु नोक्कि’ (९-९-९)यिऱे अवऩ्दऩ्बडि। अदावदु – आऱु किण्णगमॆडुत्ताल् पलवाय्त्तलैगळालुम् पोगच्चॆय्देयुम् कडलिल्बुगुम् अंशम् कुऱैवऱ्ऱुप्पोमाबोले, इवरुडैय अबिनिवेशादिशयम् इवरुडैय करणङ्गळागिऱ वाय्त्तलैगळाले पॆरुगुगिऱबडि।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ८</summary>
 
@@ -38,6 +46,7 @@ title = "+०८ मुडियाने मूवुलहुम्"
 [^8_0_2_1]: तथेति शेषः;
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ८</summary>
 
@@ -45,5 +54,11 @@ title = "+०८ मुडियाने मूवुलहुम्"
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+While trying to sustain himself by recounting the glory of the Bhāgavatas (Lord’s devotees), as in the last decad, the Lord’s glorious traits and wondrous deeds were also dwelt upon, side by side, in each stanza of that decad, in view of the irresistible appeal of the latter. It may also be recalled that, in III-6-10 we could notice the Āḻvār’s deep anxiety to behold the Lord’s pair of legs dangling down the chariot on the battlefield at Kurukṣetra. And now, the other sense-organs of the Āḻvār compete with the eyes in the enjoyment of God. Each one of the Āḻvār’s senses, limbs and faculties, would appear to have acquired intelligence, the stature of sentient beings, on a par with the Āḻvār’s soul, with the result that there is the competitive exuberance on the part of the Āḻvār and his anatomical parts, come to life and capacitated for independent action, to get at the Lord individually and in the quickest possible manner and time. And, what is even more exciting is, each faculty aspires to transcend its functional limitations, resulting in an overlapping of functions as well. The hands would want to praise the Lord, the ears would long to drink deep of His nectarcan charm, the eyes would like to offer Him fruits and flowers, so on and so forth. Each sense yearning for the delight experienced by the other senses, is a very extraordinary state of affairs indeed! Does not the snake which does not have ears, as such, see and hear through the eyes only, the eyes performing the dual function of seeing and hearing, though not simultaneously? Again, the up-grading of the senses and limbs to the stature of sentient beings can only be compared to the Āḻvār being described, now and then, as melting down or getting dried up or cut into pieces, although the soul is beyond the mischief of the elements, cannot be burnt out by fire or drenched by water, or dried up by air or cleaved by weapons—vide Bhagavad Gītā 11-23 and 24.
+
+The Āḻvār’s plight, in this decad, is like that of the members of a family in a famine-stricken area, who try to snatch the little food that is available from each other’s mouth, each one of them, driven to extreme hunger, being mindful of his or her own appeasement. And here, the Āḻvār’s senses, limbs and other faculties are vying with him, like unto the members of the famished family in question, for the appeasement of their own God-hunger and Godthirst. The Saint’s yearning for the Lord’s beatific vision is of such great depth that every moment of separation from the Beloved seems an age. His cry of anguish in this decad, melting even stony hearts has to be appreciated against this background.
 </details>
 </details>

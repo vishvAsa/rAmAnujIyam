@@ -34,6 +34,23 @@ Do not forget him. He is in your body and soul.
 
 काल मॊदलाद ऎल्ला वस्तुगळिगू कारणनाद आदिदेवरु हिन्दॆ ऒब्बनेइद्दनॆन्दु वेदगळु हेळुत्तवॆ. (पतिरेकआसीत्) अवनिगॆ सरिसमरे इल्लदवनु. ऒन्दॊन्दु कल्पदल्लू लोकगळन्नु सृष्टिसि, रक्षिसि, कॊनॆगॆसंहरिसि, इदन्ने तन्नलीलॆयागि माडुत्तिरुववनु, समुद्रदन्तॆ गम्भीर वागिरुववनु नन्नॊडनॆ हीगॆ सेरिरुववनूआद स्वामिगॆकूड प्रियवागियू सुन्दरवागियू तम्पागियू इरुव तिरुमालिरुंशोलॆयन्नु नन्न मनवे, ऒन्दुघळिगॆयू कैबिडबेड. ई समृद्धि ऎल्लवू ननगॆ अदरिन्दले दॊरकिरुमदु. अदन्नु यावागलू नीनु अनुभविसुत्तिरु. ई अशाश्वतनाद शरीरदल्लिरुवागलू, नीनु निन्न आसॆयन्नु बिट्टुबिडु. आ शरीरदॊन्दिगॆ नन्नन्नु वैकुण्ठक्कॆ करॆदॊय्यबेड . अदू (शरीरद)प्राणम नाशवागि होगलि. तडॆयबेड हीगादरॆ मात्र नीनु चॆन्नागि बाळुत्तीय.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+वैकुन्दम् पुकुदलुम्  
+वैकुण्ठनाथपुर - सम्मुख-पालकैश्वा- प्यायात सन्निधिमिति मुदाऽर्चितास्ते । तत्रामराश्च मुनयो नितरां प्रहृष्टा भौमाः परं पदमिदं ननु यान्ति चेति ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Lose not your hold, my mind, on Mount Tirumāliruñcōlai, Cool and lovely,  
+The seat of my majestic Sire, the One and One only,  
+Who did all things create, at the appropriate times,  
+In sole exercise of His will, sustained and dissolved them,  
+Persevering thus, may you, my mind, prosper;  
+And may it please You, my Lord, to give up Your glamour  
+For my body and life and see that quickly they do wither.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८५७ - ०९</summary>
@@ -59,7 +76,7 @@ Do not forget him. He is in your body and soul.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
 
@@ -76,6 +93,7 @@ Do not forget him. He is in your body and soul.
 [[P648]]
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
 
@@ -83,7 +101,6 @@ Do not forget him. He is in your body and soul.
 
 + 'कालं से उपलक्षित सकल पदार्थों का आदिकारण एक ही है' इस प्रकार श्रुति में अद्वितीय कहे जाने वाले, प्रत्येक कल्प में समस्त पदार्थों को अपने संकल्प से उत्पन्न कर, रक्षा करके पश्चात् संहार करते हुए विहार करने वाले, सागर के समान गम्भीर स्वभाव वाले मेरे नाथ के सुन्दर, सुशीतल तिरुमालिरु शोल दिव्यदेश को हे शुभ मन ! कभी मत छोड़ना । हे प्रभो ! मेरे शरीर और प्राण के नाश का अनुमोदन कीजिये ॥ ९ ॥
 
-</details>
 </details>
 </details>
 
@@ -128,5 +145,15 @@ Do not forget him. He is in your body and soul.
 उलगुक्कॆल्लाक् कारणमुमाऩ पिराऩ् ऎदऱ्काग इव्वळवु उऴल्गिऱाऩो अदै आऴिवण्णऩाऩबडियाले सॆल्लमाट्टाऩ्। अऱियवियलादु - अवऩदु नोक्कु इप्पोदु तिरुवाय्मॊऴियैच् चॊल्वित्तदऩिऩ्ऱु विळङ्गिऱ्ऱु। तिरुप्पदिगळिलुळ्ळ तऩ् इरुप्पिले नम्बिक्कै निऱैन्दु जऩङ्गळ् क्षेममडैय वेण्डुमॆऩ्ऱे। इऩि नी अर्च्चैगळिले सॆऩ्ऱु अव्वऩुबवत्तै विडादे कॊळ्। तिरुवाय्मॊऴि ओदित्तिरुन्दुबवरुक्कु तिव्य तेसङ्गळिऱ् सॆऩ्ऱु सेवित्तिरुक्कत् ताऩे रुसियुण्डागुम्। अदे उऩक्कुम् वेण्डुमल्लदु ऎऩ् उडलिल् रुसियल्ल ऎल्ला तिव्य तेसङ्गळॆऩ्बदॆऩ्; इत्तिरुमालिरुञ्जोलैयै विडादिरुत्तले पोदुम्। इदे उऩक्कुप् पूरण वाऴ्क्कैयाम्-ऎऩ्ऱवाऱु तम् नॆञ्जुक्कुच् चॊल्लिप् पिऱगु आऴ्वार् तम् अम्माऩै नोक्कुगिऩ्ऱाराय् - उऩ् मऩोरदम् पूर्त्तियावदऱ्कागवल्लवो नी ऎऩ् उडलैयादरित्तदु; उडले स्वयम् पोक्यमायिरुप्पदालऩ्ऱे। इव्वुडल् मुदिर्न्दमैयालो कारणत्तिऩालो कॆट्टाल् वेऱु उडल् कॊडुक्किऱेऩॆऩ्बाय्, अदु वेण्डा। वेऱु उयिरुम् मङ्ग ऒट्टु। ऒव्वोर् उडलुक्कुम् ऎऩ्ऩोडु तॊडर्न्दुवरुम् प्राणवायुवुम् मङ्गुम्बडि सङ्गऱ्पिक्कवेणुम्। प्राणऩैयुम् विट्टु ऎऩ् आत्मा तऩियाग उऩ् अऩुबवत्तिल् आऴन्दिरुक्क अरुळवेणुम्। ऎऩ्ऩै ऒरुवऩैप् परमबदम् सेर्प्पदाले नी ऊऴि मुदल्वऩायिरुक्कैक्कु अऴिवु वरादु। ऎण्णऱ्ऱ जीवर्गळिले इङ्गु उऴल्गिऩ्ऱवरे पॆरुम्बालुमॆऩ्बदु तॆळिवायिऱ्ऱे। मेलुम् ऊऴियिऩिऩ्ऱु सेदऩर्गळै विडुविक्कवेयऩ्ऱो नी ऊऴि मुदल्वऩावदु। अव्वाऱु विडुबडुगिऱवर्गळिल् नाऩुम् ऒरुवऩाग वेण्डावो ऎऩ्ऱबडि।  
 कैविडेल् ऎऩ्ऱ वरैयिल् नॆञ्जै नोक्किच् चॊऩ्ऩदॆऩ्ऱुम्, उडलु मुयिरुम्मङ्ग ऒट्टु ऎऩ्ऱु ऎम्बॆरुमाऩैक् कुऱित्तुच् चॊऩ्ऩदॆऩ्ऱुम् आगरम् मुदल् ऎल्ला उरैगळिलुम् उरैत्तिरुक्क, उरैगारर् मट्टुम् इदैयुम् नॆञ्जैक् कुऱित्तुक् कूऱिऩदागवे कॊण्डार् ऒट्टु - आच्रयिक्कप्पाराय् ऎऩ उरैत्तार्। उयिर्मङ्ग ऒट्टु ऎऩ्ऱाल्, मऩम् मुदलाऩ इन्दिरियङ्गळॆल्लाम् प्राणवायुवुक्कु अदीऩङ्गळागैयाले अदु मङ्ग ऒट्टॆऩ्ऱाल् अदु मूलम् ऎल्ला इन्दिरियङ्गळुम् नीयुम् मङ्ग नी ओट्टु ऎऩ्ऱे मऩत्तैक् कुऱित्तुक् कुऱित्तु मॊऴिन्ददागुम्। इदुवुम् मऩत्तिऩ् वायिलागवे जीवऩ् सादित्तुक् कॊळ्ळ वेण्डियदायिऩुम्, अदऩैये नोक्कि उऩ् अऴिवुक्कु वऴि तेडु ऎऩ्ऱु सॊल्वदु अऴगागादॆऩ्ऱे ऎम्बॆरुमाऩै विळित्तुक् कूऱिऩदाग मुऩ्ऩोर्गळ् करुदिऩर् पोलुम्। 'पुरुष: पर:' ऎऩ्ऱबडि अवऩे मुक्कियम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+ता॥ सकल पदार्थगळिगू कारणभूतनु ऒब्बने ऎन्दु श्रुति प्रतिपादितवाद अद्वितीयनाद, सकल लोक सृष्टि स्थितिसंहारकर्त नाद समुद्रवर्णनाद नन्न स्वामिय रम्यवागि शीतळवागिरुव वास स्थलवाद श्रीवनादियन्नु - ऎलै मनस्से ! नीनु शरीरात्मलय वुण्टागुवन्तॆ आश्रयिसु, कैबिडबेड हीगॆ माडिदरॆ नीनु चॆन्नागि बाळुत्तीयॆ.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+In the seventh song of this decad, the Āḻvār adored Mount Māliruñcōlai itself, as the one from which all that bliss, currently experienced by him, flows. For that very reason, the Āḻvār now advises his mind not to relax its grip on this mascot of a mountain. On hearing the Āḻvār’s address to his mind, the Lord would appear to have addressed Himself not to give up the Āḻvār’s body, as it was in this body, out of the vast succession of bodies occupied by him, down the ages, He was able to get hold of the Āḻvār. This naturally frightens the Āḻvār who is terribly keen on the quick dissipation and disseverence of his material body. The Āḻvār, therefore, prays unto the Lord that He should no longer desire his foul body but despise it, so as to bring about the early extinction of his body and the current span of life over here. One thing is quite clear from this, namely, the Āḻvār’s prolonged existence in this abode is not due to his sins (Prārabda Karma) but due to the Lord’s overwhelming love for the Āḻvār’s physical frame, making the Āḻvār plead, as above.
 </details>
 </details>

@@ -4,6 +4,14 @@ title = "+०५ वीऱ्ऱिरुन्देऴुलहुम् त�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+आपन्नानन्यबन्धौ सरसिजनिलयावल्लभे सान्द्रमोदे  
+भक्ताघध्वंसशीले तदुचितसमयाश्वासदानप्नवीणे ।  
+कर्पूरालेपशोभे समधिकरहिते दोषके सर्वपूर्णे  
+कृष्णे स्तुत्यादिभाजां शठरिपुरवदद् धन्यतां निन्दिधान्यः ॥ (4-5) 49
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 आनन्द निर्भरम् अधीनविभूतियुक्तं  
@@ -26,7 +34,7 @@ title = "+०५ वीऱ्ऱिरुन्देऴुलहुम् त�
 ‘नीऱुसॆव्वेयिडक्काणिल् नॆडुमालडियारॆऩ्ऱोडिऩदुक्कु’, (⁴।⁴।७) “तूवियम्बुळ्ळुडैयाऩडलाऴियम्माऩ्” (⁴।५।⁴) ऎऩ्गिऱ नित्यचित्त पुरुषर्गळैक् काट्टिक्कॊडुत्ताऩ्; ‘सॆय्यदोर् नायिऱ्ऱैक् काट्टिच् चिरीदरऩ्मूर्त्ति यीतॆऩ्ऱदु’(⁴।⁴।²)क्कु, “मैयगण्णाळ् मलर्मेलुऱैवाळ् उऱैमार्बिऩऩ्” (⁴।५।²) ऎऩ्ऱु ताऩुम् पॆरिय पिराट्टियारुमाग इरुक्किऱ इरुप्पैक् काट्टिक्कॊडुत्ताऩ्। “तिरुवुडैमऩ्ऩरैक्काणिल् तिरुमाल्” (⁴।⁴।८) ऎऩ्ऱदुक्कु, उबयविबूदियुक्तऩाऩ तऩ् ऐश्वर्यत्तैक् काट्टिक् कॊडुत्ताऩ्; पिऱर्वायाले ‘ऎऩ्सॆय्गेऩ्’ (⁴।⁴।१०) ऎऩ्ऱत्तैत् तविर्त्तु, तम् वायाले “ऎऩ्ऩगुऱैयॆऴुमैयुम्” (⁴।५।१) ऎऩ्ऩप् पण्णिऩाऩ्; “विरुम्बिप् भगवरैक्काणिल् वियलिडमुण्डाऩ्” (⁴।⁴।९) ऎऩ्ऱु – आनन्दलेसमुडैयारैक् कण्डु प्रमित्तवर्क्कु, “वीविलिऩ्बमिग वॆल्लैनिगऴ्न्द नम्मच्चुदऩ्” (⁴।५।³) ऎऩ्ऱु – आनन्दमयऩायिरुक्किऱ इरुप्पैक् काट्टिक्कॊडुत्ताऩ्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ५</summary>
 
@@ -41,6 +49,7 @@ title = "+०५ वीऱ्ऱिरुन्देऴुलहुम् त�
 [^5_0_12]: अनवधिकानन्द-परमावधौ ... ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ५</summary>
 
@@ -48,5 +57,11 @@ title = "+०५ वीऱ्ऱिरुन्देऴुलहुम् त�
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+If the Āḻvār was seen in the last decad in a heavy state of depression, it was because the Lord intended it to be so. Even as hunger is the pre-requisite for consuming food, for God-enjoyment in its entirety, a consuming passion of the highest intensity, as seen in the climactic tenth decad of the tenth centum, is imperative. Meanwhile, what is happening is a course of Shock-treatment, working the Āḻvār up to the required pitch. By experiencing, alternately, the bliss of Divine presence and rapport and the cruel pangs of separation from Him, the Āḻvār’s appetite for God-enjoyment is whetted and his divine love and wisdom enriched all the time. If the Lord had stayed away from the Āḻvār altogether without obliging him with His vision, now and then, both the Lord and the world would have lost him. Apart from the afore-mentioned technique adopted by the Lord to enrich and intensify the Āḻvār’s God-love, his continued stay in this abode has enriched the world through his hymns of unparalleled excellence, a rich fare for the devotees revelling in sweet contemplation of the Lord’s auspicious traits and wondrous deeds. This is yet another purpose of the Lord in lengthening the Āḻvār’s stay in this abode. And so, we see in this decad the very antithesis of the Āḻvār’s harrowing experience in the last decad; his joy knows no bounds and leads him on to exclaim, “Could there be any want for me hereafter?”, “Is there any one equal to me in all the world?” and so on. The structure of this decad suggests that the Āḻvār is right at the peak of divine bliss and, in the opinion of Nañcīyar, this could as well have been the very last decad of this grand hymnal.
+
+Unlike the spurious objects which misled the Āḻvār in the last decad, he now visualises the Lord’s cosmic wealth in all its facts. The Lord seems to call upon the Alvar to sing His glory to his heart’s fill, adding that His cosmic wealth can acquire special lustre only through his laudation. Accordingly, the Āḻvār sings, with cymbals in hand, and goes into raptures.
 </details>
 </details>

@@ -38,6 +38,24 @@ I have joined him and I will not be separated from him:
 
 बलुकॆट्टवळू मितिमीरि मातनाडुववळू बलुदॊड्ड वञ्चकळू आद राक्षसियु मरणिसुवन्तॆ एनू अरियद \(परिशुद्धवाद\) शिशुवागि, \(अवळ\) विषद हालन्नु अमृतदन्तॆ कुडिदु बिट्ट आश्चर्यकारियन्नु, नित्यसूरिगळ साटियिल्लद ऒडॆयनन्नु, कमलद हूविनल्लि हुट्टिदवळ गण्डनन्नु, ऎल्ला जीवगळिगू तायियादवनन्नु, तनगॆ ताने स्वामियादवनन्नु, नन्न स्वामियन्नु, साटियिल्लद सुन्दरवाद मङ्गळमूर्तियन्नु सेरिये, नावु हाळागुवुदिल्ल. \(तप्पदॆ उद्धारगॊळ्ळुत्तेवॆ\). 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+मायां तामपि पूतनां विषमयी हन्तुं स्वयं निर्मलो बालोऽसौ विषमिश्रमप्यमृतवत्स्तन्यं महात्माऽपिबत् । देवानामपि देवमेव कमलाकान्तञ्च सर्वात्मनां  
+वात्सल्याम्बुनिधि प्रभुं मम विभुं संश्रित्य जीवाम तम् ॥  
+१५  
+१६
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+The unique Lord of celestials, *Malarāḷ’s* (the lotus-born Lakṣmī’s) Consort,  
+A veritable Mother (unto all) who His own Sovereign is,  
+As well as mine, the typical (but wondrous) babe that killed outright  
+The highly treacherous and loquacious demoness  
+Whose poisonous milk He sucked as if it were nectar (amṛt [amṛta])  
+Close unto the exalted one am I; may we never again be apart.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_२८४३ - ०९</summary>
@@ -108,7 +126,7 @@ I have joined him and I will not be separated from him:
 (अम्मा मूर्त्तियैच् चार्न्दे) विलक्षणमाऩ तिरुमेऩियैयुडैय अम्महाबुरुषऩैक् किट्टि मायक्कडवोमल्लोम्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
 
@@ -131,6 +149,7 @@ I have joined him and I will not be separated from him:
 [^5_9_3]: पर-वस्तुनो नित्यसूरिप्रभोः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
 
@@ -138,7 +157,6 @@ I have joined him and I will not be separated from him:
 
 + क्रूर हृदय, बहुत बकने वाली, अति कपटी, राक्षसी पूतना का विनाश करने के लिये विशुद्ध बालक होकर, उसके विष मिलाये दूध को अमृतरूप में पीने वाले, अत्याश्चर्य स्वभाव वाले, नित्यसूरियों के नायक, लक्ष्मी के पति, सब आत्माओं के प्रति माता के समान वात्सल्यभाव रखने वाले, सर्व स्वामी, मेरे रक्षक, दिव्य मंगल विग्रह वाले भगवान् का आश्रय लेकर, हम अपना उज्जी- वन करेंगे। उनसे दूर हटकर अपना विनाश नहीं ॥ ९ ॥
 
-</details>
 </details>
 
 <details><summary>Rangaswami - ईडु (en)</summary>
@@ -228,5 +246,19 @@ If asked, ‘who was great personality, who sucked the poisonous milk as it were
 तम्माऩ्। तम् ऎऩ्ऱदु तऱ्कात्तलाय् तऩ्ऩैत् ताऩे कात्तुक्कॊळ्ळुगिऱ माऩ्। तऩ्ऩैक् काक्क वेऱॊऩ्ऱै अबेक्षियादवऩ् 'आत्मेच्वरम्' ऎऩ्ऱोदप्पट्टवऩ्। - अम्मा मूर्त्तियै। अम्-अऴगिय अल्लदु। अ-अप्पडिप्पट्ट- अप्राक्रुदमाऩ, मा-करिय-अल्लदु, मेऩ्मै वाय्न्द - श्रीमत्ताऩ, तिरुमेऩियैयुडैयऩै। मेऩ्मैयिल् ज्ञानानन्द स्वरूबत्वादिगळुम् सेरुम्। मामूर्त्तिये तूय कुऴवियायिऱ्ऱु। सार्न्दे। सार्न्दे मायोम्। सारामऱ्पोऩाल् माय्वोम्। सेर्न्दाल् स्वरूबहाऩि ऎऩ्ऱु निऩैत्तदु तवऱॆऩ्ऱदायिऱ्ऱु। (९)  
 ==
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र तीय-कॆट्ट भावगळुळ्ळ, अलव- उन्मत्त, जल्पनवुळ्ळ पॆरु माव - अपरिमितवाद वञ्चनॆयुळ्ळ, पेम् -- (पूतनॆयॆम्ब) राक्षसियु, वीय-नाशहॊन्दुवन्तॆ, तूय - परिशुद्धवाद, कुवि याम् - बाल्यवुळ्ळवनागि, विषम् पाल् - विषमिश्रवाद हालन्नु, अमुदाय्-अमृतवागुवन्तॆ, आमुदु शॆट्टि-भक्षिसिद, मार्य- आश्चर स्वभावनागियू, नानोर् -- नित्यसूरिगळिगॆ, तनित्तलैर्व अद्वि तीय निग्राहकनागियू, मलराज्-कमलोद्भवॆयाद लक्ष्मीदेविगॆ, मैर्न्-(यौवनवुळ्ळ) नायकनागियू, ऎन्नुयिरुम् - सकलचेतन रिगू, तार्यो-तायियन्तॆ वत्सलनागियू, तम्मा तनगॆ ताने स्वामियागि - (सश्वरनागि) यू, ऎन्नर्मा ननगॆ स्वामियागियू इरुव, अम्मामूर्ति-विलक्षण विग्रहवुळ्ळ भगवन्ननन्नु, शा‌नु- आश्रयिसि, मायोम् च्युतियिल्लदन्तॆ आगुवॆवु. (उद्बविसुवॆवु60
+
+ता॥ अत्यन्तवञ्चनॆयुळ्ळ भूतनॆयॆम्ब राक्षसिय विषमिश्रवाद स्तन्यवन्नु अमृतदन्तॆ पानमाडिद आश्चर स्वभाववुळ्ळ नित्यसूरिनाद कनाद त्रियःपतियु सकलचेतनरिगू तायियन्तॆ वत्सलनागियू, सर्वेश्वरनागियू, ननगॆ स्वामियागियू इरुवुदरिन्द, विलक्षण विग्रह वुळ्ळ ई भगवनन्ने आश्रयिसि नावु उद्बविसुववु.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+Here is the continuation of the dialogue referred to in the preceding stanza. The Āḻvār observed that unlike the palatable butter, mixing with him, a terrible sinner, will be bitter like poison. But the Lord had a ready reply for this also. He pointed out that even the milk of the poisonous breast of Pūtaṉā, the evil-minded imposter of a mother, was sucked by Him, with great relish, as if it were nectar. So saying. He pounced upon the Āḻvār and got hold of him. The Āḻvār also responded by avowing that he will never again part from Him. The line in this song narrating that the Lord, typical of a tender babe, relished the poisonous milk tendered by Pūtaṉā like nectar, follows the text of ‘Harivaṃśa [Harivaṃśam]’.[^sm_01_05_1]
+
+[^sm_01_05_1]:  ‘sthanyaṃ tat viṣa sammiśraṃ rasyamāsīth jagad guro’.
 </details>
 </details>

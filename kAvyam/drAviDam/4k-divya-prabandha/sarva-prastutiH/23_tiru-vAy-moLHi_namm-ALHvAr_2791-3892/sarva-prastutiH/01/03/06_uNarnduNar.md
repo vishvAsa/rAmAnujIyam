@@ -37,6 +37,17 @@ that there is only one god:
 
 तिळियुत्ता, तिळियुत्ता, इळिदु, व्यापिसि, उन्नतिगॊण्डु, रूपदल्लिहिरिमॆपडॆद ई स्वरूपस्थितियन्नु, तिळिदु तिळिदु तिळिदरू, भगवन्तन \(परमात्मन\) स्वरूपस्थितियन्नु अरियुवुदु बलुकष्ट \(असाध्य\), चेतनरे, विचारमाडुत्ता माडुत्ता हरि, अज, हर ऎम्ब इवरन्नु तिळियुत्ता तिळियुत्ता \(निम्म\) मनस्सिगॆ हिडिदद्दु ऒन्दन्ने जपिसुत्ता जपिसुत्ता उपासनॆ माडिरि. 
 </details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+[Preamble:]—*Worldlings to the Āḻvār*: “Oh, Saint, to us with limited knowledge, the Trinity, standing in a row, *Brahmā, Viṣṇu* and *Rudra*, appear to be all of the same stature. Pray, enlighten us, as to whether it is actually so or one of them is Superior to the other two or there is yet another Power superior to all the three, so that we may worship that Supreme Authority”.
+
+The Āḻvār’s reply is as in this stanza, vide gist given below:
+
+**Translation**
+
+“For the *Jīvātmā* (individual Soul, with its innate intelligence and keen perception pervading far and wide), it is possible to know its own inherent nature and quality through a rigorous process of enquiry, intuition and contemplation. But a similar perception by the Individual Soul, of Iṟainilai (the Divine Nature, Īśvara Svarūpa) is hardly possible. (And yet) ye folks, better study intensely and dispassionately (the authoritative texts highlighting) the individual traits and course of conduct of *Ari* (Nārāyaṇa, *Ayaṉ* (Brahmā) and *Araṉ* (Rudra) and (in the process) fix your mind firmly on the one who impresses you as the Supreme Lord and worship Him (by reciting His names and the relative Mantras) with deep devotion. (Such a study will easily reveal that *Nārāyaṇa* is the Supreme, the Internal Controller of all, including *Brahmā* and *Rudra*, that He is wholly ‘*Sātvik*’ while *Brahmā* and *Rudra* have a blend of ‘*Rājasik*’ and ‘*tāmasik*’ traits, He is the great Ordainer and the others are the ordained, so on and so forth).
+</details>
 </details>
 
 <details><summary>मूलम् - DP_२८१८ - ०६</summary>
@@ -116,7 +127,7 @@ that there is only one god:
 इवर्गळै प्रतिपादिक्किऱ प्रमाणङ्गळै आराय्न्दु पार्त्तु, अवैदऩ्ऩैप् पलगालुम् सॊल्लिप् पार्त्तु, ‘लिङ्गत्तुक्के उत्कर्षम् तोऱ्ऱुम्बडियाय् इरुप्पदु ऒरु प्रबन्धम् पण्णित्तरवेणुम्’ ऎऩ्बारैप्पोले, ऒरु व्यक्तियिले पक्षबदिक्कप् पारादे, इवर्गळ् स्वरूप स्वभावङ्कळैप् पलगालुम् आराय्न्दु पार्त्तु, कोल्विऴुक्काट्टाले उत्कर्षम् किडन्द व्यक्तियैप् पऱ्ऱप् पार्प्पदु। इप्पडि आराय्न्दवाऱे ऒरु वस्तुवे प्रधानम् ऎऩ्ऱु उङ्गळ् नॆञ्जिले तोऱ्ऱुम्। अव्वस्तुवै श्रवणमननादिकळाले “कैप् पुगुन्ददु” ऎऩ्ऱु विश्वसिक्कला मळवुम् आश्रयिक्कप् पारुङ्गोळ्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
 
@@ -131,6 +142,7 @@ that there is only one god:
 [[P82]]
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
 
@@ -138,7 +150,6 @@ that there is only one god:
 
 + श्रवण, मनन तथा योगशास्त्रोक्त क्रम से जीवात्मा, देहविलक्षण अणु, ज्ञानस्वरूप, एवं ज्ञाता है; यह निश्चय होने पर भी, भक्तजनों के आश्रयणीय भगवत्स्वरूप का ज्ञान दुष्कर है । है चेतनों ! विष्णु और रुद्र नामक त्रिदेवों में प्रत्येक के स्वरूप स्वभाव एवं तदनुरूप प्रमाणों को अच्छी तरह मनन कर, जिस व्यक्ति में उत्कर्ष भासित हो - उस मनोग्राह्य एक देव की, श्रवण-मन- नादि द्वारा उपासना करो ॥ ६ ॥
 
-</details>
 </details>
 
 <details><summary>Rangaswami - ईडु (en)</summary>

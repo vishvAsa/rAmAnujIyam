@@ -36,6 +36,23 @@ The god of Thirukāṭkarai is not easy to see.
 
 आऴ्वाररिगॆ स्वामिय सेवॆयन्नु माडुमदरल्लि तीव्रवाद हम्बल. अदन्ने ई पद्यदल्लि हेळुत्तारॆ. “नानु अवनन्नु मॊदलुनोडिदाग.” अनन्त, गरुड मॊदलाद नित्यसूरिगळु माडु व ऎल्लाकैङ्कर्यगळन्नू अवरिगू स्पल्पवू मिगिसदे ऎल्ला सेवॆगळन्नू ताने माडबेकॆन्दु हम्बलिसुत्तिद्दॆ. आदरॆ, अदक्कूमुञ्चॆ, अवसरदिन्द नन्नन्ने अवनु इडियागि (नुङ्गि) आवरिसिकॊण्डु अनुभविसिबिट्टनु. नन्नआसॆयन्नु तीरिसि, अनुभविसलु, अवनु ननगॆ अवकाशवन्ने कॊडलिल्ल. अवनु ऎल्लॆल्लू इरुववनु. नानो ऒन्दुअणु. अवनु स्वतन्त्रनु. नानो परतन्त्रनु नानेनु माडलि? तिरुक्काट्करैयल्लि मळॆतुम्बिद मोडदन्तॆ सुन्दरवागि दर्शनवीयुत्तिरुववनु. अवनु त्वरॆ यिन्द कॆलसमाडुववनु. अदरल्लू तन्नभक्तर विषयदल्लि यामदन्नू विळम्बमाडदे बेग माडि बिडुववनु. आद्दरिन्दले नानु अवन सेवॆयन्नु माडलु आसॆपट्टॊडने अवने नन्नन्नु आसॆयिन्द पान माडुवन्तॆ अनुभविसिबिट्टनु. इन्नेनु मळॆ सुरिसलु सिद्धवागिरुव मोडदन्तॆ कप्पागिरुव अवनु तिरुक्काट्करैयल्लि बिजमडिसिद्दानॆ. पैरुगळन्नु आसॆयिन्द नोडि, अमगळिगॆ ऎष्टु बेको अष्टुमात्र मळॆसुरिसुव मोडदन्तॆ अवनु नन्नमेलॆ आगाग नानु तडॆदुकॊळ्ळलु साध्यवागु वष्टु प्रीतियन्नु मात्र तोरिसुत्तिरुत्तानॆ. अवन करुणॆयन्नु एनॆन्दु हेळलि?” ऎन्नुत्तारॆ आऴ्वा ररु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+पश्यामि चेदहमशेषमपि त्वदीय  
+मुझे किलेत्यभिलषन्तमतीत्य मां च ।  
+'नवमशतकम् ।  
+मेघायितः किल चिरात्तु निर्णय पूर्ण  
+श्री कालकर - प्रभुरसौ त्वरयाऽनुभुङ्क्ते ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Eager I was indeed to gather the Lord up and devour  
+If Him I could only behold but my cloud-hued Sire,  
+Ever alert, Who in Kāṭkarai has taken abode,  
+Did consume me, in full, going we'l ahead.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३७३७ - १०</summary>
@@ -61,7 +78,7 @@ The god of Thirukāṭkarai is not easy to see.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
 
@@ -76,6 +93,7 @@ The god of Thirukāṭkarai is not easy to see.
 [^454_2]: १ - ...
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
 
@@ -83,7 +101,6 @@ The god of Thirukāṭkarai is not easy to see.
 
 + 'यदि मैं आपको देख पाऊँ तो ( दोनों हाथों से ) उठाकर निगल जाऊँगा' ऐसा मनोरथ करने वाले मुझ को पीछे छोड़कर, मुझ से पहले ही सर्वेश्वर ने स्वयं मनोरथ करके मुझे पूर्णतया पान कर लिया । ऐसे मेघ के समान परमोदार तिरुक्का के स्वामी अत्यन्त शीघ्र कार्य करने वाले हैं । ( मेरा मनोरथ था कि 'भगवान् का दर्शन मिलने पर अकेले ही सब कैङ्कर्य करूंगा' परन्तु हुआ उल्टा कि - प्रभु ने ही ऐसा मनोरथ कर, अपने गुण, चेष्टाओं से मुझे द्रवित करके आत्मसात् कर लिया; वे कार्य करने में बड़े ही समर्थ हैं) ॥ १० ॥
 
-</details>
 </details>
 </details>
 
@@ -124,5 +141,17 @@ The god of Thirukāṭkarai is not easy to see.
 ऎऩ्ऩै परुगिऩाऩ्। - अवऩ् कुणत्तिल् उरुगिऩ ऎऩ्ऩैप् पुसित्ताऩ्,  
 वर्षागालत्तिल् नीर् कॊण्डु कऱुत्तॆऴुन्द मेगम् पॆय्यत् तामदिक्कुमो। अदैप् पोल् अवऩ् पारित्तु मुऩ्ऩमे पुजित्ताऩागैयाले-नाऩ् अवऩै वेऱिडम् अऩुप्पामल् अवऩुक्कु इडंविडामल् अवऩ् कळिक्कुम्बडि पुजिक्कलामॆऩ्ऱिरुन्दुम् पऱन्दुम् - ऎऩ् आर्वु पलिक्कविल्लै। कडियऩोडु पोट्टियिड ऎऩ्ऩालामो? पॆय्युम् मेगम् पयिरुक्कुत् तक्कबडि पॆय्दाल् पाङ्गायिरुक्कुम् अह्दिल्लै। अदऩ् वल्लमैयै यॆल्लाम् काट्टिऩाल् पयिर् इप्पडि पडवेण्डि यिरुक्किऱदॆऩ्ऱबडि।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+ता॥ निन्नन्नु कण्डरॆ स्वल्पवू अवशिष्टवागदन्तॆ परिपूर्णवागि कबळीकरिसि भुजिसुवॆनु' ऎन्दु अत्यादरदिन्द नन्नन्नु अवनु अनुभविसि, ननगिन्त मुञ्चॆ नन्नल्लि अतिप्रीति माडि नन्न न्नु पूर्णवागि पानमाडिबिट्टनु, नीलमेघ सदृशनाद तिरुक्काळरैयल्लिरुव स्वामियु समुद्रवन्नु पानमाडुव मेघदन्तॆ नन्नन्नु अनुभविसलु आतित्वरॆयुळ्ळवनागिद्दानॆ. 
+448 
+नवम शतक,
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+It can be firmly asserted that this song is indeed the very cream of the entire hymnal, yielding, as it does, the grand thesis that attainment of the individual soul is the Lord’s great gain. This incidentally sets at naught the oft-debated concept of the individual gaining the Lord and striving to that end. In the ‘Song Celestial’, Lord Kṛṣṇa said, in a tone of frustration, that the Saint who looked upon Him, as All-in-one, the great Redeemer and Sole Sustainer, was scarce indeed. The Lord was looking for one such but couldn’t get hold of any. Barely six weeks after He went to the Celestium. Nammāḻvār, answering to this description, came into this world. The Āḻvār was consumed by God-love, too deep for words. But the Lord forestalled him, being ever alert and consumed him with His all-conquering love, proving more than a match for the Āḻvār. The Lord had indeed made herculean efforts to reclaim the Āḻvār and little wonder then, that He literally pounced upon him, after having kindled in him God-love of such great magnitude.
 </details>
 </details>

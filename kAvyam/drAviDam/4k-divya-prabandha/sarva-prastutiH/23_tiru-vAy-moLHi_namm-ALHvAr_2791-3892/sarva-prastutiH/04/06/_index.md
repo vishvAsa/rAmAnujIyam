@@ -4,6 +4,14 @@ title = "+०६ तीर् प्पारैयामिनि"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+इच्छासारथ्ययोगात् प्रहरणनवनात् श्रीतुलस्याढ्यमौलेः  
+स्तुत्याङ्घ्र्योः पादधूल्या स्वजनभजनतत्पादधूलीनमोभिः ।  
+तन्मूलस्वाङ्घ्रिनुत्या तदितरभजनत्यागपूर्वोपसत्त्या  
+देवं प्राचिख्यपत् स्वप्रणयिषु भिषजं केसरस्रग्विभूषः ॥ (4-6) 50
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 स्वप्नोपमाद् अनुभवाद् अमुतोऽप्य् अलब्ध  
@@ -34,7 +42,7 @@ title = "+०६ तीर् प्पारैयामिनि"
 ‘रावणऩ् मायासिरस्सैक्काट्टिऩबोदु पिराट्टियुम् अल्लाद स्त्रीगळोबादि सोगित्तुक् कण्णनीर् विऴविट्टिरुन्दाळायिरुन्ददु; इदुक्कु अडि ऎऩ्? इदुगेट्टबोदे मुडियवऩ्ऱो प्राप्तम्’ ऎऩ्ऱु सीयरैक् केट्क, “अवतारत्तिल् मॆय्प्पाट्टाले ‘मॆय्’ ऎऩ्ऱे सोगित्ताळ्; ज्ञानमिऩ्ऱियिले जीविक्कैक्कु हेतु अवरुडैय सत्तैयागैयाले उळळायिरुन्दाळ्; इव्वर्त्तम् मॆय्यागिल् सत्तैयुमिल्लैयाम्” ऎऩ्ऱु अरुळिच्चॆय्दार्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ६</summary>
 
@@ -61,6 +69,7 @@ title = "+०६ तीर् प्पारैयामिनि"
 [^62_0_6_3]: कौशल्यादयः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ६</summary>
 
@@ -70,5 +79,11 @@ title = "+०६ तीर् प्पारैयामिनि"
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+In the last decad, the Āḻvār was seen at the acme of divine bliss, bubbling with joy and fully satisfied. The Lord has, however, since withdrawn Himself from the Āḻvār’s mental vision and he is now consigned to the bottom-most depths of dejection, transformed once again as a ‘Nāyakī’, unable to speak out her woe. It is her mate that speaks, in this decad. Parāṅkuśa Nāyakī is thinning down alarmingly, in her present state of extreme desolation. The elderly women around who notice this with great concern, seek the help of the professional sooth-sayer (a female gipsy) for divining the cause of the Nayaki’s malady and suggesting the remedies therefor. On being told by the gipsy that the Nāyakī is under the spell of a minor (inferior) deity, these women proceed to propitiate that deity with the customary offerings of meat, liquor etc, as advised by the concerned priest. This only aggravates the mental agony of the Nāyakī and, at this stage, her mate, who knows the real cause of the Nāyakī’s malady, is critical of the steps taken by the womenfolk and vehemently condemns them. Thus, this decad brings out the Āḻvār’s singular devotion to Lord Viṣṇu and his total abhorrence, rather intolerance of anything which smacks of allegiance to the minor deities.
+
+It is indeed puzzling that such a traumatic experience should at all overtake the Āḻvār, just after what we had seen of him in the last decad. If one searches for any link between these two consecutive decads and attempts to explain the violent fluctuations in the Āḻvār’s fortunes, lack of coherence seems to be the only coherence, as Empār would put it, ‘asaṅgathireva saṅgathiḥ’. Of course, ‘asaṅgathi’ could mean either lack of coherence or disunion (i.e.) Separation from the Lord (viśleṣa). As a matter of fact, the vicissitudes in the mystic experiences of the Āḻvār, alternating between the satiate and disconsolate states of mind, constitute the chief feature of ‘Tiruvāymoḻi’. The Lord’s purpose in bringing about such contrasting situations has already been elucidated, time and again.
 </details>
 </details>

@@ -4,6 +4,14 @@ title = "+०५ कर्पार् इरामपिरानैयल्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+साकेते मुक्तिदानात् स्थिरचरजनुषां सर्वशो रक्षकत्वाच्  
+चैद्ये सायुज्यदानाज् जगदुदयकृतेर् उद्धृतेर् भूमिदेव्याः ।  
+याच्ञार्थं वामनत्वात् शिवभजकमुनेर् मोक्षदानाद्युदन्तैः  
+स्नेहं सर्वाश्रयं स्वं प्रकटयति हरिश् चेत्यथाज्ञायि तेन ॥ (7-5) 85
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 आत्मैक रक्षणपरान् अवतार हेतून्  
@@ -14,7 +22,7 @@ title = "+०५ कर्पार् इरामपिरानैयल्�
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००, प्रवेशम्)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ५</summary>
 
@@ -31,6 +39,7 @@ title = "+०५ कर्पार् इरामपिरानैयल्�
 [^5_0_2]: ईश्वरस्य चेतनः सत्ताम् आरभ्य शेष-भूतो ऽस्ति ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ५</summary>
 
@@ -38,5 +47,9 @@ title = "+०५ कर्पार् इरामपिरानैयल्�
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+The Āḻvār, who revelled in the last decad, recounting some of the Lord’s glorious deeds, cites some more achievements of the Lord’s glorious deeds, cites some more achievements of the Lord in this decad, much to his own delectation. At the same time, he could not help wondering how the worldlings, whose birthright it is to share this enjoyment, kept aloof and he even felt vexed with them for their callous indifference. What a pity! Oblivious of the huge treasure of gold, buried within inches right in the centre courtyard of their houses, these folks struggle elsewhere with swollen feet in search of fleeting wealth of no consequence.
 </details>
 </details>

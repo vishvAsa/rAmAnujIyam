@@ -34,6 +34,22 @@ Go and be his slave:
 
 ओडुत्ता ओडुत्ता हलवारु हुट्टुगळन्नु हुट्टि, बेरॊब्ब दैव्वन्नु कुरितु हाडि नलिदाडि नमस्करिसि, अनेक हन्तगळ वंशद दारियन्नु हिडिदु, कण्डिरल्लवे? देवतॆगळु ऒट्टागि सेरि स्तुतिसल्पडुत्तिरुव आडुत्तिरुव गरुडध्वजनाद आदिकारणनाद मूर्तिगॆ शरणागुवुदु अदेयो \(उत्तम उपाय\).
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+:  
+चित्ते मेऽत्र विभासि नैव तु बहिस्ते रूपसन्दर्शनं तेजो भाति तमोयुतं किमहह त्वं दृष्टिवश्यो न मे । त्वद्व्यापारमिहाखिलं हृदि कथं वेद्मि स्वयं हे प्रमो रूपं ते कृपयाsद्य दर्शय मम श्रीनीलरत्नप्रभ ||
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Serve you did for ages and in many ways,  
+The lesser gods, passing thro’ several gates of birth,  
+Well have you seen the extent of their so-called grace;  
+Better seek refuge at the feet of Lord Ātināta,  
+With the bird (Garuḍa) on His banner, enshrined in Kurukūr,  
+For Devas, in their strength, to come and revere.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३२२८ - ०७</summary>
@@ -103,7 +119,7 @@ Go and be his slave:
 आडु – वॆऱ्ऱि, वॆऱ्ऱिप्पुळ्ळैक् कॊडियाग वुडैयवऩ्। ‘सर्वेश्वरवाहनम्’ ऎऩ्गिऱ हर्षप्रकर्षत्ताले मदित्तु आडानिऩ्ऱ पुळ् ऎऩ्ऱुमाम्। आश्रिदविरोदि निरसनत्तुक्कु सर्वेश्वरऩुक्कुच् चॆय्यवेण्डुवदिल्लै; तिरुवडि तिरुत्तोळिले सलियामल् इरुक्कुमत्तऩैये वेण्डुवदु। ‘करुडत्वजऩ्, करुडवाहनऩ्’ ऎऩ्ऱु सॊल्लप्पडुमवऩायिऱ्ऱु मोक्षप्रदऩावाऩ्। (आदिमूर्त्तिक्कु) – “कारणन्दु त्येयः” ऎऩ्गिऱबडिये जगत्कारणवस्तुवेयिऱे उपास्यमावदु। मोक्षप्रदऩुमाय् सर्वनियन्तावुमाऩ सर्वेश्वरऩुक्कु। (अडिमैबुगुवदुवे) – अडिमैबुगुमदुवे कर्त्तत्यम्। उङ्गळुक्कुच् चॆय्यवेण्डुवदॊऩ्ऱिल्लै; अवऩुडैमैयै अवऩुक्काग इसैय अमैयुम्। अवऩ् इत्तै ‘ऎऩ्ऩुडैमै’ ऎऩ्ऱिरुक्क, नीङ्गळुम् ‘ऎऩ्ऩुडैमै’ ऎऩ्ऱिरादे ‘अवऩदु’ ऎऩ्ऱु इसैय अमैयुम्। अडिमै पुगुवदु ऎऩ्गिऱ इडम् – विधियाय्, कण्डीरॆऩ्गिऱ इडम् – अदुवुम् सॆय्दु पार्त्तिगोळिऱे; इऩि इवऩ् तिरुवडिगळिले अडिमैबुगप्पारुङ्गोळॆऩ्गिऱार्। ययादिसरिदत्तै पट्टर् वाचित्तुप्पोन्दिरुक्कच् चॆय्दे, पिळ्ळैविऴुप्परैयरुम् आप्पाऩ् तिरुवऴुन्दूररैयरुङ्गूड ‘वेदोबप्रुम्हणार्त्तमाग प्रवृत्तमाऩ प्रबन्धङ्गळिल् इदु ऎव्वर्त्तत्तै विशदीगरिक्किऱदु?’ ऎऩ्ऱु केट्क, ‘क्षुत्रदेवदैगळ् तन्दामै आश्रयित्तुप् पॆऱ्ऱालुम् पिऱर्बक्कलिले ओर् उत्कर्षम् कण्डाल् अदु पॊऱुक्कमाट्टार्ग ळॆऩ्ऱुम्, सर्वेश्वरऩे ‘पिऱर्वाऴ्वु नम् वाऴ्वु’ ऎऩ्ऱु निऩैत्तिरुप्पाऩॆऩ्ऱुम् सॊल्लि, आऩबिऩ्बु, इतरदेवदैगळ् आश्रयणीयरऩ्ऱु, इवऩॊरुवऩुमे आश्रयणीय ऩॆऩ्ऩु मर्त्तत्तैच् चॊल्लुगिऱदु’ ऎऩ्ऱु अरुळिच् चॆय्दार्। “इमौस्म” ऎऩ्ऱु ताऴ निऱ्कवल्लाऩ् इवऩेयिऱे। ‘यादवर्गळ् मुडिविले वन्दवाऱे वाट्कोरैयै यिट्टु ऒरुवरै यॊरुवर् ऎऱिन्दु मुडिन्दु पोऩार्गळ्’ ऎऩ्ऱु केट्टवाऱे, ‘कृष्णऩ् इवर्गळ् विषयमाग शङ्गनिदि पत्मनिदि तॊडक्कमाऩवऱ्ऱैक् कॊडुवन्दु कॊडुत्तुच् चॆय्यादऩविल्लै; पिऩ्ऩैयुम् मुडिविले वन्दवाऱे इप्पडियेयायिरुन्ददु; ‘नम्मुडैय भगवत्समाश्रयणत्तुक्कुम् फलम् अङ्ङऩेयागिऱदो? ऎऩ्ऱु अञ्जियिरुन्दोम्’ ऎऩ्ऩ, ‘अङ्ङऩागादु; अञ्जवेण्डा; अवर्गळ्, ‘इवऩ् ऎऩ् तोऴऩ्, मैत्तुऩऩ्’ ऎऩ्ऱु देह सम्बन्दत्तैक्कॊण्डु विरुम्बुगैयाले अवर्गळुक्कु देहावदियाय् विट्टदु; नाम् स्वरूपज्ञानत्ताले, नित्यऩाऩ आत्मावुक्कु वगुत्त पेऱु पॆऱवेणुम् ऎऩ्ऱु पऱ्ऱुगैयाले पेऱुम् यावदात्माबावियायिरुक्कुम्’ ऎऩ्ऱु अरुळिच्चॆय्दार्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
 
@@ -138,6 +154,7 @@ Go and be his slave:
 [^10_7_4_c]: शरवणम्, [[P166]]
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
 
@@ -145,7 +162,6 @@ Go and be his slave:
 
 + आप लोग, स्वर्ग नरकादियों में भटकते हुए अनेक योनियों में जन्म लेकर, अन्य देत्रों को लक्ष्य कर, स्तुति, नमस्कार तथा नृत्यपूर्वक विविध प्रकार से उन का समाश्रयण करके देख चुके हो। अब उन देवताओं के द्वारा भी मिलकर, स्तुतिविषय, श्रीकुरुकापुरी में विराजमान, गरुडध्वज, मोक्ष- प्रद भगवान् के कैंकर्य में प्रवेश करना ही कर्तव्य कर्म है ॥ ७ ॥
 
-</details>
 </details>
 </details>
 
@@ -189,5 +205,35 @@ Go and be his slave:
 ऎम्बॆरुमाऩै विट्टु वेऱु तॆय्वमॆदैत् तॊऴुदालुम् नीङ्गळ् पॆऱुवदु - अन्दन्द लोगङ्गळुक्कु ओडुवदुम् पिऱप्पदुम्, मीण्डुम् अत्तगैय तॆय्वत्तिऱ्कुप् पाडियुम् आडियुम् पणिन्दुम् निऱ्पदुम्, मेऩ्मेल् अत्तॆय्वत्तिऩ् आरादऩै वऴिगळैप् पलविदमाग आराय्न्दु सॆय्वदुमेयागुम्। इवऱ्ऱिल् ऒव्वॊऩ्ऱुम् तुक्कमयमागवुम् उक्रमागवुम् इरुक्क, ऎल्लाम् ऎप्पडि उङ्गळुक्कु पोक्यमागिऱऩवो? नीङ्गळ् आरादिक्कुम् तॆय्वङ्गळिल् ऒऩ्ऱावदु स्वदन्द्रमागुमो। अवैगळ् तङ्गळुक्कुळ्ळ तुर्दसैगळैप् पोक्किप् पेऱु पॆऱ, वाऩत्तै विट्टु उङ्गळिऩ् इरुप्पिडमाऩ पूमियिले इव्वऴगिय तिरुक्कुरुगैप् पॊलिन्दु निऩ्ऱरुळुम् पिराऩै एत्ति वरुगिऩ्ऱऩवे। अङ्गु निऩ्ऱु वन्दु अवर् सॆय्वदैत् तॆरिन्दिरुन्दुम् इङ्गेयिरुक्कुम् नीङ्गळ् इवऩैत् तॊऴामलिरुप्पदो? संसारत्तिले उऴऩ्ऱु कॊण्डिरुप्पदे अत्तॆय्वङ्गळालाम् पलऩागुम्। वीडु पॆऱवागादु। ययादि ऎऩ्बवऩ् ऎव्वळवो नल्विऩै सॆय्दुम् मुडिवुऱ्ऱु वाऩत्तिऩिऩ्ऱु अवर्गळाले कीऴे तळ्ळप्पट्टाऩ्। अवर्गळुम् इवऩैत्ताऩ् नाडवेण्डुम्। 'न हि भिक्षुको भिक्षुकान्तरं याचते न हि पिक्षुगो पिक्षुगान्दरम् यासदे'। पिच्चै ऎडुप्पवऩिडत्तिले पिच्चै पॆऱलागुमो। नित्यसूरिगळुम् अडिमै सॆय्युमाऱु विळङ्गुबवऩुम्, सर्व जगत् कारणमागिऩ्ऱवऩुम्, नमक्कु स्वामियाय् प्राप्तऩुमाऩ श्रीमन्नारायणऩै विट्टु वेऱिडम् पुगलामो? इवऩै याच्रयिक्कुम् पोदुम् इवऩ् प्रबावम् तॆरिन्दु पऱ्ऱल् नलम्। यादवर्गळ् कण्णबिराऩोडु कूडिये कळित्तिरुन्दऩर्। सङ्गनिदि, पत्मनिदि मुदलाऩवऱ्ऱैयुम् अवर्गळुक्कागक् कॊणर्न्दु मिक्क ऐच्वर्यत्तिले अवर्गळै निऱुत्तिऩाऩ्। मुडिविल् ऎऩ्ऩवायिऱ्ऱु? वाट् कोरैगळैप् पिडुङ्गि ऒरुवरुक् कॊरुवर् अडित्तुक्कॊण्डु माण्डऩर्। एऩ्? कण्णबिराऩैत् तङ्गळुक्कु अण्णऩ्, तम्बि, अप्पऩ्, पाट्टऩ्, तायादि ऎऩ्ऱवाऱाग निऩैत्तार्गळे अल्लदु आदिमूर्त्तियाऩ आडुबुट्कॊडियाऩॆऩ्ऱु तॆळियविल्लै। युवां मां पुत्रभावेन ब्रह्मभावेन च असकृत् 'युवाम् माम् पुत्रबावेन प्रह्मबावेन् स असक्रुत्' ऎऩ्ऱु अवऩे ताय् तन्दैगळिडम् सॊऩ्ऩाऩ्। पिळ्ळैयॆऩ्ऱ पावऩै पोदादु, परप्रह्ममॆऩ्गिऱ पावऩैयुम् वेण्डुमॆऩ्ऱवाऱु। वेऱु विदमाऩ उऱवै विट्टुप् पऱ्ऱ वेण्डुमॆऩ्ऱे अवऩ् विबवत्तै विट्टु अर्च्चैयागत् तोऱ्ऱुवदाम्। इप्पडि पऱ्ऱिऩारुक्कु ऎम्बॆरुमाऩ् तऩदु साच्वदमाऩ अडिमै अरुळ्गिऩ्ऱाऩ्। इवऩुक्कुम् अडिमै सॆय्वोम्, वेऱु तॆय्वङ्गळैयुम् विडामल् इरुप्पोमॆऩ्ऱु निऩैप्पदुम् तवऱागुम्। अऩऩ्य पक्ति ऎऩ्बदु अवसियमागुम्। अम्बरीषऩिऩ् अनन्य पक्तियैप् परीक्षिक्क निऩैत्तु ऎम्बॆरुमाऩ् इन्द्र वेषम् पूण्डु आडुबुळ्ळै ऐरावदमाक्कि ऎदिरे वन्दु निऩ्ऱु, 'उऩक्कु ऎऩ्ऩ वेण्डुमॆऩ्ऱाऩ्। अम्बरीषऩो, त्वयापि प्राप्तम् ऐश्वर्यं यतः तं तोषयामि अहम्’ ‘त्वयाबि प्राप्तम् ऐच्वर्यम् यद: तम् तोषयामि अहम्' नीर् एत्तिप् पलऩ् पॆऱुवदु ऎत् तॆय्वत्तिऩिडमो, अन्द तॆय्वत्तैये नाऩ् आरादिप्पवऩ्; नीर् पोवदु नलम्' ऎऩ्ऱाऩ्। तिरुमऴिसैयाऴ्वार् तमदु किऴिन्द वस्त्रत्तैत् तैया निऱ्कुमळविल् पार्वदियुम् परमसिवऩुम् ऎदिरे वन्दु निऩ्ऱु, 'तॆय्वम् ऎदिरिले वन्दु निऱ्क मरियादैयाग नडन्दुगॊळ्ळाम लिरुक्किऱदॆऩ्' ऎऩ्ऱार्गळ्। इवरुम्, 'ऎऩक्कु वेण्डुवदु मोक्षम् अदऩै अळिक्क वल्लीरो' ऎऩ्ऱार्। वेऱु केळुम् ऎऩ्ऱार्गळ्। 'इऩ्ऱु मरणमडैगिऩ्ऱवऩै नाळैवरै उयिरुडऩ् इरुक्कच् चॆय्यलामे' ऎऩ्ऱार् इवर्। 'अदुवागादु; कर्मत्तिऱ्केऱ्प वऩ्ऱो पलऩ्' ऎऩ्ऱार्गळ्। 'आगिल् उङ्गळाल् आवदॆऩ्? नाऩ् इङ्गे तैय्त्तुक् कॊण्डिरुक्किऱेऩ्; ऊसि पोऩ वऴिये नूलुम् पोम्बडि अऩुक्रहिक्क वेणुमॆऩ्ऱु केट्कच् चॊल्लुगिऱीर्गळो' ऎऩ्ऱाराम्। मुक्कण्णऩ् नॆऱ्ऱिक्कण्णैत् तिऱक्क, इवर् तिरुवडियिले कण्गळैक् काट्टिऩाराम्। उडऩे पगवत् पक्त सिगामणि ऎऩ्ऱु पुगऴ्न्दु मऱैन्दार्गळ्। आग ऎल्लाम् विट्टु अवऩुक्कु अडिमै पुगुवदुवे उबायोबेयङ्गळॆल्लाम् आगुमॆऩ्ऱबडि।   
 आडु पुळ्। आडु = वॆऱ्ऱि; अदऩैयुडैय पुळ् ऎऩवुमुरै ईट्टिलुळ्ळदु। आडुगिऩ्ऱ ऎऩ्ऱ पॊरुळिलेये विऩैत् तॊगैयुमाम्। (७)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र मललु ओ‌ दॆय्यम्-बेरॆ ऒन्दु देवतॆयन्नु, पाडियाडि- हाडि नर्तन माडि, पणिन्नु नमस्करिसि, पल्पडिकाल्- अनेक प्रकार गळिन्दलू, व-आया तामस शास्त्रमार्गदिन्द, एति-मेलॆ मेलॆ आश्रयिसि, ओडि योडि-(गर्भनरकादिगळल्लि) प्रवेशिसि, पलसि प्पुम् पिऎन्नु-अनेकविद जन्मगळल्लि हुट्टि, कण्णीर् - नीवुगळु साक्षात्तागि अनुभविसिदिरष्टॆ. (आदुदरिन्द) वानवर्-देवतॆगळॆल्लरू कूडि सेरि; एत्त-आश्रयिसि स्तोत्र माडुवन्तॆ, तिरुक्कुरुकूरदनुळ्-श्रीकुरुका पुरियल्लि, निन- निन्त, आडुपुळ कॊडि - (भगवदनुभवदिन्द) आडुव गरुडनन्नु ध्वजवागि उळ्ळ, आदिमूर्तिक्कु - सर्वकारणभूतनाद स्वामिगॆ अडिमै पुकुवदु - कैङ्करवन्नु माडुवुदक्कागि नीवु प्रवेशिसिरि.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The text, “brahmāṇaṃ śitikaṇṭañ ca yās cānyā devatāḥ smṛtāḥ, pratibuddhā na sevante yasmāt parimitaṃ phalam” says that knowledgeable persons do not worship Brahmā, Śiva and other lesser deities, as the benefits derived thereby are much-too-slender and limited. The Āḻvār, therefore, exhorts people to seek refuge in Lord Ātinātha, in lovely Kurukūr. The very fact that these people have been worshipping the god-lings in myriads of ways through countless births and have still not been able to get rid of the dreadful cycle of birth and rebirth, shows that these deities could do precious little for their emancipation. What is even more noteworthy is that those very deities throng round the Lord, enshrined in Kurukūr and sing His praise to their hearts’ content.
+
+\(ii\) Actually, these deities derive all their power from Lord Viṣṇu, the Supreme Lord, see also 1-1-5; again, in spite of their internal bickerings, these deities join together in the face of a common danger and propitiate the Lord, in a body. The Āḻvār, therefore, advises his addressees to seek refuge at the Lord’s feet with immovable faith. In his scintillating commentary, Nam-piḷlai cites, as examples of such robust faith, king Ambarīṣa and Saint Tirumaḻicai Āḻvār.
+
+In order to test Ambarīṣa’s steadfastness the Lord appeared before the King, disguised as Indra, mounted on Airāvata, the white elephant (which again was but Garuḍa, the Lord’s mount, in disguise) and offered to grant him boons.
+
+Pat came the King’s admonition, as follows:
+
+> “Who are you and what is this insect you have brought with you? Don’t
+> you know that I am votary of Lord viṣṇu from whom all of you derive
+> your position and authority. Surely, I am not the one who would pay
+> homage to strollers like you, passing along the streets. May it please
+> you to depart from here”.
+
+Saint Tirumaḻicai Āḻvār (BC 4202) was sitting with his legs stretched, stitching his torn-out garments, when Śiva and Pārvati passed by. The Āḻvār’s nonchalance, unmindful of the presence of the exalted couple, provoked Pārvati and, at her insistence, an indignant Śiva demanded the Āḻvār’s explanation for his disrespectful behaviour. Calm and unruffled, the Āḻvār queried whether the distinguished visitor could grant him salvation (mokṣa) but the latter said, “No, it is beyond my jurisdiction; it can be attained only by resorting to Viṣṇu”. The considerate Āḻvār, thereupon asked Śiva whether he could postpone the death of creatures, at least by a day. On his betraying his helplessness once again, the Āḻvār jeeringly asked the visitor to decree that the thread, the former was holding, did follow the needle as he was sewing. Unable to brook this insult, Śiva opened up the third eye on his forehead but the Saint overpowered it by pointing to the innumerable such eyes in his leg.
+
+\(iii\) There is yet another anecdote, cited in Īṭu commentary, to illustrate the certainty of salvation through oneness of faith in the Supreme Lord.
+
+When Śrī Parāśara Bhaṭṭar was once reading that portion of Viṣṇu Purāṇa, dealing with the life of the meritorious King Yayāti whom Indra conspired to pull down apprehensive of the usurpation of his own position, two of the listeners, Piḻḷai Viḻupparaiyar and Appāṉ Tiruvaḷuntur Araiyar asked the learned discourser about the chief lesson to be learnt from the life-story of king Yayāti. Bhaṭṭarya elucidated: “Here is the lesson; the lesser gods, when propitiated, grant men their desires, but, side by side, envy rankles in the hearts of the former over the latter’s mounting stature and they seek an opportunity to pull the votaries down, to prevent their drawing level with those very gods. On the other hand, Lord Viṣṇu looks upon His creatures’ happiness as His own and He can never be swayed by such base passions as the lesser gods. One should not, therefore, resort to lesser gods but place all one’s faith in the Supreme Lord”.
+
+\(iv\) Bhaṭṭārya also cited the example of Lord Rāma and Lakṣmaṇa serving Sage Viśvāmitra as his humble servants. On being questioned at this stage how the Yādhavas came to grief, in spite of their close association with Lord Kṛṣṇa, Bhattārya pointed out that the Yādhavas had to share the fate they did, because of their irreclaimable ways, although Lord Kṛṣṇa did His very best for them, such as bringing from Kubera, the God of wealth, Treasures such as ‘Śaṅka nidhi’ and ‘Padma nidhi’. Further, they looked upon Kṛṣṇa, not as God but as a mere kinsman, companion and so on, an ephemeral passing relationship which automatically lapsed at the end of their lives.
 </details>
 </details>

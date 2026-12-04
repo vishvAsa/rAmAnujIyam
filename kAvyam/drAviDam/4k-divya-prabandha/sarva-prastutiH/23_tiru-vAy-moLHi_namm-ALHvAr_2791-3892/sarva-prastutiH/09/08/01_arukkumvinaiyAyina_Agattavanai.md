@@ -35,6 +35,20 @@ surrounded by fragrant cool blooming groves.
 
 दो? ईग आऴ्वाररु तिरुनावाय् ऎम्ब दिव्यक्षेत्रवन्नु कुरितु हाडुत्तारॆ. ई दिव्यक्षेत्रवू, हच्च हसुराद हूदोटगळिन्द सुत्तुवरियल्पट्टिदॆ. आ हूगळ परिमळवे साकु, स्वामियन्नु मन स्सिनल्लि निल्लिसबेकॆम्ब दृढवाद सङ्कल्पमळ्ळवरिगॆ पापकर्मगळन्नॆल्ला नाशपडिसुत्तदॆ. नानो आ ऊरिगॆ होगुव दारियन्नू तिळियदवनु. एकॆन्दरॆ, नानु अष्टॊन्दु पापगळन्नू माडिदवनु. ननगॆ ई ऊरिन दारि ऎन्दु तिळियुमदो? ऎन्दु आऴ्वाररु तपिसुत्तारॆ.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+चित्र निवेशयितुमच्युतमुत्तुकनां सर्वाघहारि च सुगवनाभिरामम । श्रीशस्य भोग्यमुचितं कथम सेवं नानायपुरं शुभतमं मम पापभाजः ? ।
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Can this fell sinner by any means draw near  
+Tirunāvāy, full of flower gardens, cool and fragrant,  
+Which roots out the ills of those, greatly intent  
+On retaining the Lord, [that great Nectar],  
+In their minds, with devotion unique?
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३७५० - ०१</summary>
@@ -60,7 +74,7 @@ surrounded by fragrant cool blooming groves.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
 
@@ -78,6 +92,7 @@ surrounded by fragrant cool blooming groves.
 [^8_1_b]: कुरुक्कुम् इति तद्देशीयभाषा ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
 
@@ -85,7 +100,6 @@ surrounded by fragrant cool blooming groves.
 
 + हृदय में परमभोग्य परमात्मा को विराजमान करने के दृढ़ निश्चय से युक्त मन वाले भक्तों के पाप - नामक समस्त विरोधियों को दूर करने में समर्थ, सुगन्ध युक्त शीतल पुष्पों से भरे हुए उद्यानों से परिवृत तिरुनावाय् दिव्यक्षेत्र में मुझ पापी के उपस्थित होने का क्या कोई उपाय है? ॥ १ ॥
 
-</details>
 </details>
 </details>
 
@@ -132,5 +146,24 @@ surrounded by fragrant cool blooming groves.
 अऱुक्कु मॆऩ्बदु नावाय्क्कु अडैमॊऴियाम्। नावाय् मरक्कलम्। अवऩैप् पोल् अव्वूरुम् संसारक्कडल् कडक्क उबायमागिऱदॆऩ्ऱु विऩैयऱुक्कु मॆऩ्ऱदाम्। विऩैयऱुक्कु मॆऩ्ऩामे विऩैयायिऩवऱ्ऱै अऱुक्कु मॆऩ्ऱदाले रुसि विरोदि, उबाय विरोदि, प्राप्ति विरोदि, ऎऩ्ऱाऱ् पोऩ्ऱ। ऎत्तगैय विऩैयैयुम् अऱुक्कुम्। विऩैयालाऩ तुक्कङ्गळै ऎऩ्ऩलुमाम् आगत्तु इत्यादि। ह्रुदयत्तिले अवऩै निऱुत्त वेण्डु मॆऩ्गिऱ तिडात्य वसायमे मऩमागुम्। अदिले ऒऩ्ऱिय सिन्दैयावदु मऩोरदम् ऎऩ्ऱुम्, मऩत्तिले निऱुत्तवासैये मऩम्। अदु वळरवेण्डुमॆऩ्ऱु सॆय्युमदु सिन्दै यॆऩ्ऱुम् पॊरुळाम्। उबाय विरोदि पाबत्तैयुम् रुसि विरोदि पाबत्तैयुम् पोक्कु मॆऩ्ऱदायिऱ्ऱु। आगत्तिले अवऩै निऱुत्त वल्लदाऩ विसुत्तमाऩ मऩत्तिले मेऩ्मेलाऩ पक्तियॆऩ्ऱ सिन्दैयुडैयार्क्कु ऎऩ्ऱ पॊरुळागिल् अदऩाल् मोक्ष प्राप्ति विरोदियैप् पोक्कुमॆऩ्ऱदाम्। आगत्तिले यिरुक्कुमऩै ऎदिरिले निऱुत्तिक् काणवेणुमॆऩ्गिऱ आसैयिऩाले अलैन्दुबडुगिऱवर्गळुक्कु अवऩै नेरिऱ् काण्बिक्कुम् तिरुनावायॆऩ्ऱाल् इङ्गे अवऩदु प्राप्तिक्कु विरोदियैप् पोक्कुमॆऩ्ऱदाम्। कुऱुक्कुम्। कुऱुगु ऎऩ्ऱदिऩ् पिऱ विऩै कुऱुक्कु। नॆरुक्कुम्; किट्टुमॆऩ्ऱबडि।  
 कोडियेऱ्कु ऎऩ्ऱबोदु कॊडियैप् पोऩ्ऱमैयुम् तोऱ्ऱुम्। कॊडि पडर्न्दिरुक्क सोलैगळे वेण्डुमागैयाले पोलुम् सोलैगळिऩ् वर्णऩम् इत्तिरुमॊऴियिल् मिगवाम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र आकत्तु - तम्म मनस्सिनल्लि, आवनै - आ सर्वॆश्वरनन्नु, नियत्तुम् - निल्लिसबेकॆम्ब, मनत्तु - मनस्सिनल्लि, ऒनिय - दृढ पडिसल्पट्ट, शिक्षॆयिना‌रु सङ्कल्पवुळ्ळवरिगॆ, एनैयायिन-अविद्या 
+11 
+462 
+
+नवम शतक. 
+करवासनारुचिगळॆम्ब विरोधिगळन्नु, अक्कुम् - नाशपडिसुव व-परिमळवुळ्ळ, तण्-शीतळवाद, मलर्-पुष्पगळिन्द भरितवाद, शोलैकळ् शू - उद्यानगळिन्द परिवृतवाद, तिरुनाराय् - तिरु नावाय् ऎम्ब क्षेत्रवु, कॊडिये क्रूरस्वभाववुळ्ळ ननगॆ, कुणु कुम् वकै उण्णु कॊलो-सविापिसुव मार्गवुण्टॆ ?
+
+ता॥ सर्वॆश्वरनन्नु हृदयदल्लि इडबेकॆन्दु दृढसङ्कल्पवुळ्ळ वरिगॆ विरोधिनाशकवाद दिव्यगन्धभरित पुष्पद्यानपरिवृतवाद तिरु सावाय क्षेत्रवु महापापियाद ननगॆ समापिसुव मार्गवु उण्टॆ?
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The Āḻvār wants to know the means by which he could abridge the distance between him and the pilgrim centre, called Tirunāvāy.
+
+\(ii\) The ills, referred to here, are of three distinct types, namely, (i) those which obstruct the path of knowledge of the essential nature of the individual soul (Svarūpa virodhi); (ii) those, which stand in the way of practising the means for attaining salvation (e.g.) not beseeching His redemptive grace but pinning all faith on one’s own self and resorting to self-protection (Upāya virodhi) and (iii) those, which hinder the final bliss in the yonder state (e.g.) rendering service unto the Lord in the final state in Heaven, with the egoistic tinge of self-enjoyment, without resigning, *in toto*, to His grace and pleasure (Upeya virodhi). Even if this Pilgrim Centre did not cut out all these ills and evils, it was by itself a very attractive place from which one could hardly lift one’s mind.
 </details>
 </details>

@@ -37,6 +37,24 @@ and we, your devotees, and the gods will be happy.
 
 निन्नल्लि विश्वास माडुवरु?
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+सप्तमशतकम् ।  
+१८३  
+प्राप्य त्वां नन्दगोपः पृथुविमलयशास्तस्य सूनुः मियस्त्वं प्राणात्मा वै यशोदाकुलमणि - परमानन्द - मत्तेभडिम्मः । विष्णुस्वामी ममत्वं खरनखर ! हिरण्याक्षवक्षोविदारिन् । वात्सव्र्याब्धे ! न हित्वं भवसि धृततनुश्चाय ! को विश्वसेदा
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+The little one dear as life unto Nantakōpan, the great Treasure-grasper,  
+Acōtai’s vicarious Joy personified, the elephant calf of that clan You are,  
+Oh, Benefactor great, Who did unto this vassal Your glory reveal,  
+An ocean of compassion unto the devout, You tore off with Your nails,  
+Avuṇaṉ, the battle-hungry, into halves and yet, now You appear not  
+Before me, taking up the Form You deem fit; (should you thus neglect),  
+How can devotees like me trust You (as the Protector great)?
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३५६५ - ०३</summary>
@@ -69,7 +87,7 @@ and we, your devotees, and the gods will be happy.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
 
@@ -87,6 +105,7 @@ and we, your devotees, and the gods will be happy.
 [^1_3_ast]: * इदं मूले न दृश्यते ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
 
@@ -94,7 +113,6 @@ and we, your devotees, and the gods will be happy.
 
 + निधि को उठाने वाले महापुरुष नन्दगोप के हे श्रेष्ठ प्राणस्वरूप बालक ! यशोदा माँ के समीपवर्ती होकर उनके निरतिशय आनन्द को बढ़ाने वाले हे गोपकुल के मत्तग्रजसदृश श्लाघ्य - स्वरूप ! मुझ दास को अपना माहात्म्य दिखाने वाले हे प्रभो ! युद्ध करने की खुजली से युक्त हिरण्यकशिपु के शरीर को दो फाक करने के लिये हाथ के नखों को नियन्त्रित करने वाले हे मेरे महासागर ( विशाल नरसिंह ! ) आप यदि आज मेरे पुकारने पर उचित रूप धारण कर नहीं आयेंगे तो आपके भक्त कैसे विश्वास करेंगे ॥ ३ ॥
 
-</details>
 </details>
 </details>
 
@@ -142,5 +160,28 @@ and we, your devotees, and the gods will be happy.
 तेवगियुम् वसुदेवरुम् सिऱन्द तवम् पुरिन्दु उऩ्ऩै मगऩागप् पॆऱ्ऱऩर्। नी सिऱुवऩायिरुक्क उऩ्ऩै ऎडुत्तुक्कॊण्डु कळिक्क अवर्गळुक्कु पाक्यमिल्लै। इऩि नमक्कुम् पिळ्ळैयिल्लै ऎऩ्ऱिरुन्दवऩुम् उऩ्ऩैये पिळ्ळैयागप् पॆऱत् तवम् सॆय्यादवऩुम् किऴवऩुमाऩ नन्दगोबऩ् उऩ्ऩैत् तऩ् कुमरऩॆऩ्ऱु ऎडुत्तुक् कॊळ्ळुम्बडि नडन्दुगॊण्डाय्। अवऩुम् उऩ्ऩिडम् परिवाले-नी पॆरुनिलत्तिऱ् परिविऩाल् अदऩैक् कोट्टालॆडुक्कप् पोदुमाऩ उरुवत्तोडु निऱ्कामल् मिगप्पॆरिदाऩ उरुवत्तै ऎडुत्तदु पोल्-उऩ् अरुगे एदेऩुम् ओर् सिऱ्ऱॆरुम्बु सॆऩ्ऱालुम् कूर्वेलॆडुत्तुक् कॊडुन्दॊऴिल् पुरियुम् पेराळऩा यिरुन्दाऩ्। अवऩुक्कुत् तऩ् उयिर् इऩिदागविल्लै। नीये इऩ्ऩुयिराऩाय्। ऎल्ला विदत्तिलुम् पेराळऩुक्कु पव्यप्पट्टुच् चिऱुवऩाय् नडन्दु कॊण्डाय्। इप्पडि कूर्वेऱ् कॊडुन्दॊऴिलऩ् नन्दगोबऩ् कुमरऩाऩमैयोडु एरार्न्द कण्णि यसोदै इळञ्जिङ्गमुमाऩाय्। नीयागवे अवळै अडुत्ताय्-नॆरुङ्गिऩाय्, अवळुक्कुप् पेरिऩ्बमाऩाय्। ताऩे नॆरुङ्गिय पेरिऩ्बमागि अवळ् कुलत्तिऱ्कु इळङ्गळिऱु पोलेयिरुन्दु इडैक्कुमरर्गळुक्कुम् कोबिगळुक्कुम् : पेरिऩ्बमळित्ताय्। श्रीगिरुष्णावदारत्तिले मदुरैयिऱ् सिऱैयिल् पिऱन्दमैयुम् कंस वदत्तिऱ्कुप् पिऱगु वाऴ्न्द विरुप्पुम् ऒरु पॆरिय करुम्बिऩ् वेर् पऱ्ऱुम् तलैप्पागमुम् पोलागि, नी कोगुल वासम् सॆय्दमै नडुक्करुम्बु पोल् नऩ्गु इऩियदायिऱ्ऱु। इप्पडि ऎदिर्बारादिरुन्द नन्दरुक्कुम् यसोदैक्कुम् एदो मुऩ् जऩ्म पाक्यत्ताले पूर्ण तर्सऩम् अळित्ताय्। इदऱ्कुम् मेलायिऱ्ऱु नी प्रह्लादाऴ्वाऩुक्कु उऩ्ऩैक् काण वैत्तदु। अवऩ् ऎङ्गुमुळऩॆऩ्ऱु सॊऩ्ऩाऩेयल्लदु काण विरुम्बविल्लै। अप्पऩै अऴिक्क वेण्डवुमिल्लै। नरमुम् सिङ्गमुम् कलन्दु वरुवायॆऩ्ऱु निऩैक्कवुमिल्लै। एऱ्पट्टिरुत्त वरऩुक्कुम् अवऩैयऴिक्कवुम् अऩुगूलमाऩ ऒप्पऱ्ऱ नरसिङ्गवुरुवागि, आयुदत्तिऩाल् अवऩै वॆल्ल मुडियादॆऩ्ऱु कैयुगिराल् किऴित्तॆऱिन्दाय्। अवऩुक्किरुन्द पोर्त् तिऩवॆल्लाम् पऴुदु पोयिऩ। इप्पडि ताङ्गळ् तॆरिन्दु प्रार्त्तऩै सॆय्याद पोदुम् नन्द यसोदा प्रह्लादादिगळुक्कुक् काणवाऩ उऩदु वात्सल्यादि कुणङ्गळै ऎऩ्ऩवॆऩ्ऱु वर्णिप्पेऩ्। कुणक् कडले! एऩ् प्रार्त्तिक्कुमॆऩक्कु मट्टुम् सुलबऩागामल् परत्वमात्रमुडैय पॆरियवम्माऩागिऱाय्? नी वारामऱ् पोऩाल् विच्वासम् ऎऩक्कुक् कुऩ्ऱुमो, कुऩ्ऱादो, इदु निऱ्क। उऩ्ऩैच्चार्न्द पक्तर्गळ् सङ्गिक्कुम्बडियामॆऩ्ऱे तोऩ्ऱुगिऱदु। काणुमाऱरुळायॆऩ्ऱबडि।  
 ऎडुत्त सादारणमायिरुन्द नन्दरुक्कु उऩ्ऩैप् पुत्रऩाग वळर्क्कुम्बडि पाक्यम् ऎऩ्ऩे। अदऩाल् ऎडुप्पॆडुत्ताऩ्। ऎल्लोरुम् तूक्किच्चॊल्लवाऩाऩ् उऩ्ऩैप् परिवुडऩ् ऎडुक्कप्पॆऱ्ऱाऩ्। पेराळऩ्, 'प्रवयस: प्रजा साया निव्रुत्तस्य' ऎऩ्ऱबडि वयदु मुदिर्न्द पिऱगु कण्णऩैप् पॆऱ्ऱवऩ्। सिऱ्ऱॆऱुम्बु सॆऩ्ऱालुम् सीऱिक्कूर्वेलॆडुत्तुक् कण्णऩैक् काप्पवऩॆऩ्ऩलुमाम्। पेरिऩ्बमॆऩ्बदऱ्कु पॆरिय आऩन्दमळिप्पवऩॆऩप् पॊरुळ् उरैप्पर्। असोदैक्कु परमाऩन्दमाऩ ऎऩ्ऱुरैक्कलाम्। असोदैक्कु ऎऩ्बदु अडुत्त ऎऩ्बदिल् सेरुमाऩाल् अडुत्त-पॊरुन्दिऩ ऎऩ्ऩ वेण्डुम्। असोदैक्कुक् कळिऱाऩवऩॆऩवुम् अन्वयमाम्। अडुत्तदोरुरुवाय् ऎऩ्बदु नरसिङ्गरूबत्तै सॊल्लि मुऩ्ऩडियोडु सेरुगिऱदु। इऩि, नाऩ् अबेक्षिक्किऱ-ऎऩक्कुत् तगुन्द ओर् उरुवमॆडुत्तु ऎऩ्ऩरुगे वरामलिरुप्पदो ऎऩ्ऱु मेले अन्वयमुमामॆऩ्ऱु उरैयिऩिऩ्ऱु विळङ्गुम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति ऎडुत्त(निन्नन्नु) ऎत्तिकॊण्ड, पेरार्ळ - महनीयनाद, नन्न गोर्प र्त-नन्दगोपनिगॆ, इ९ उयिर्-भोग्यवाद प्राणरूप नाद, शिवने कुमारने, अशोकु-यशोदादेविगॆ, आडुत्त- समीपिसिद, पेर् इन्स-निरतिशयानन्द रूपियाद, कुल - आ महा कुलक्कॆ, इळम् कळि-चिक्क आनॆयमरियन्तॆ इरुववने, अडियर्ने- दासनाद ननगॆ, पॆरिय-दुर्लभवागिरुव महापुरुषनाद, अम्माने- स्वामिये, कडुत्त फोर् - महा युद्दाभिलाषॆयुळ्ळ, अवुर्ण - हिरण्या सुरन, उडल्-शरीरव, इरुपिळवु आ-ऎरडु सीळागुवन्तॆ, कै उकिर्-कै उगुरु ऎम्ब आयुधवन्नु, आण्ण-उपयोगिसिद, ऎम् कडले(आश्रितषात्सल्यदल्लि नम्म समुद्रप्रायने, नी-नीनु, इनु- ई दिन, अडुत्तदु-तक्क, ओर् उरुवाय् - ऒन्दु रूपवुळ्ळवनागि, वाराय्-बरुवुदिल्ल. उमर् - निनगॆ आश्रितरादवरु, ऎण्णॆ नम् हेगॆताने, तेलुवर्-विश्वासमाडुवरु ? 
+ई
+
+ता॥ निन्नन्नु शिशुवॆन्दु ऎत्तिकॊण्ड महनीयनाद ननगो पनिगॆ प्राणरूपियाद कुमारने ! यशोदादेविगॆ निरतिशयान रूपि याद गोपकुल मत्तगजप्रायने ! दासनाद ननगॆ दुर्लभनाद महापुरुषने ! महा युद्धाभिलाषॆयुळ्ळ हिरण्यासुरन शरीरवु ऎरडु सीळागुवन्तॆ नखायुधवन्नु प्रयोगिसिद नम्म आश्रितवात्सल्य महामृधिये! नीनु आग बन्दन्तॆ ईदिन तक्क रूपदिन्द नम्म समीपक्कॆ बरुवुदिल्ल. निन्न आश्रितरु हेगॆ निन्नल्लि विश्वासमाडुवरु ?
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The Āḻvār’s enquiry, as above, could either point out to the Lord, how at all His devotees can sustain themselves if He doesn’t oblige them with His sweet presence, the great Elixir of life, but keeps away, as He is doing at present,
+
+or
+
+express the doubt as to how His reputation as the henchman of His devotees, aired through the Scriptures, the Itihāsa Purāṇas etc., with a great deal of fanfare and publicity, could be taken for granted, without the concrete proof thereof, especially when He is keeping aloof from the Āḻvār, despite his passionate longing for His immediate presence.
+
+\(ii\) Nandagopa is aptly referred to, as the great Treasuregrasper inasmuch as the Lord (Śrī Kṛṣṇa) crossed over to him on the very night of His descent into this world. Nanda hadn’t even dreamt of this windfall and yet, the Lord of the Universe, higher than the highest (Para Brahmam), at His sweet volition, courted Nanda’s courtyard, regaling him in a thousand ways, while the luckless Vasudeva had to be contented with a mere glimpse of the Divine Babe, born in the Prison-house, only to get out of it immediately. This makes all the difference between ‘Svagata svīkāra’ (i.e.) courting the Lord as the ‘Means’ and ‘Paragata svīkāra’ (i.e.) the condescending love of the Lord shed on some one of His choice, at His sweet volition. Is there indeed a greater Treasure than the Lord Who resides right inside every one and yet can be enjoyed only by the felicitous few? Nandagopa is, therefore, rightly acclaimed as the great Treasure-lifter, who didn’t have to lift the Treasure, as such, but could enjoy it like one who comes by a fabulous treasure-trove by sheer luck. Even so, the lion’s share of the enjoyment of this great Treasure went to Acōtai (Yaśodhā) who played the mother of the Divine Babe, a role which should have actually been filled by poor Devakī. The bliss enjoyed by Yaśodhā was indeed several times more than that enjoyed by the Celestials in the High Heavens.
+
+\(iii\) *The elephant calf*: A mighty animal though, the elephant meekly submits itself to be tethered to a peg which could be easily uprooted, with but a small jerk of the huge frame of the beast. The Almighty Lord submitted Himself to the yoke of Yaśodhā who tied Him fast to a pounder, as if He was such a helpless pigmy and then, the Gopīs (the damsels of Virundāvan [Vṛndāvana]) would order Him about. Oh, what an amazing submissiveness! The Āḻvār too seems to feel, according to Nampiḷḷai, that the Lord could have as well been directed and controlled by him even as Nandagopa and Yaśodhā did, assuming the ‘vātsalya’ stance instead of following the ‘Master-servant’ relationship, allowing Him to play the overbearing overlord who would not mingle freely with His subjects.
+
+\(iv\) ‘Avuṇaṉ’ is the Tamil word for Hiraṇya whom Lord Narasiṃha tore down, all for the sake of that little lad, Prahlāda. The Āīvār would seem to feel that he is not obliged by the Lord Who did so much for that young chap. The Āḻvār is even led to suspect whether the Lord had hired out all those Sages, Vyāsa, Parāśara etc., to lavish all those epithets on Him, which do not actually fit in with Him, At least to clear up such misgivings lurking in the Āḻvār’s mind, the Lord should appear before him, assuming an appropriate Form.
 </details>
 </details>

@@ -29,6 +29,16 @@ There is nothing equal or higher than he in life:
 
 नीवु, निम्मदु ऎम्ब इवुगळन्नु बेरु सहितवागि नाशपडिसि. इवुगळन्नु आत्मनॊडनॆ जॊतॆमाडि, अदक्कॆ समनाद पूर्णवादद्दु इल्ल. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+अहं ममेति सर्वं च प्रहृत्यैव समूलकम् । भजध्वं स्वामिनं विष्णुं । नात्मनः पूर्तिरीदृशी ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Cutting out, root and branch, all sense of ‘You’ and ‘Yours’ join the Lord; there is nothing as good as that for the Souls [there can be no greater felicity than that].
+</details>
 </details>
 
 <details><summary>मूलम् - DP_२८०४ - ०३</summary>
@@ -103,7 +113,7 @@ There is nothing equal or higher than he in life:
 “संसारार्णवमग्नानाम्” इत्यादि। “विष्णुबोदम्” – इक्करैयुम् अक्करैयुम् ऒऩ्ऱाय् निऩ्ऱु अव्वरुगु कडत्तुम् ओडम्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
 
@@ -126,6 +136,7 @@ There is nothing equal or higher than he in life:
 [^2_3_4]: व्याख्याकारः श्रीसूरेः "आश्रयत" इत्य् उपदेशे विद्धो ब्रूते — "भ्रष्टाया नावः तीरं प्राप्नुहि" इति वचनम् इव एभ्य आश्रयतेति वचनं भगवत्कृपाबलम् अवलम्ब्य।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
 
@@ -133,7 +144,6 @@ There is nothing equal or higher than he in life:
 
 + 5 1. देह एवं तत्सम्बन्धियों में अहंकार और ममकार का समूल विनाश कर भगवान् का आश्रय लो । आत्मा के लिये भगवदाश्रयण के समान और कोई सौभाग्य नहीं है ॥ ३ ॥
 
-</details>
 </details>
 
 <details><summary>Rangaswami - ईडु (en)</summary>
@@ -223,5 +233,17 @@ After this explanation, the Commentator criticizes about the elimination of egoi
 अदऩ् नेर्निऱैयिल्ले ऎऩ्ऱविडत्तिल् अदु ऎऩ्बदु मुऩ्सॊऩ्ऩ आच्रयणमागिऱ पक्तियोगमॆऩ्ऱु कॊण्डु इङ्ङऩम् उरैत्तदु। अदु ऎऩ्बदऱ्कु इऱैयागिऱ परदत्तुवम् ऎऩ्ऱ पॊरुळ् कूडुमागिल्, इऱैयै आच्रयिङ्गोळ्। आच्रयणमागिऱ सात्यो पायमुम् अप् परदत्तुवत्तिऩ् प्रसादमडियागवे पलऩै अळिप्पदागैयाल् अन्द सित्तो पायत्तिऱ्कु नेर्निऱै इल्लैयॆऩवुरैयाम्। 'इऱैसेर्मिऩ्' इत्यादिक्कु वेऱु पॊरुळुमाम् -'नाऩ्, ऎऩदु' ऎऩ्ऱ अहङ्गार ममगारङ्गळै माय्त्तु इऱैसेर्मिऩ्-इऱैयै आत्मावोडु सेर्मिऩ्-नाऩ् ऎऩ्ऱ सॊल्लिऩ् पॊरुळिल् सेर्त्तुक् कॊळ्ळुङ्गळ्। अप्पडि सेर्क्कामऱ् पोऩाल्, 'योऽन्यां देवताम् उपास्ते अन्योऽसौ अन्योऽहमस्मि इति, न स वेद' ऎऩ्ऱबडि, पिरित्तु उबासित्ताल् सरियाग अऱिन्दवऩागमाट्टिलऩ्, एऩॆऩिल्, अवऩिऩ्ऱि इवऩ् मट्टुम् मुऴु वस्तुवागाऩ्। 'अकृत्स्नो ह्येषः'। आग आक्कैयै विट्टु आत्मावै नाऩॆऩ्बदऩ् पॊरुळागक् कॊळ्वदोडु निऱ्कामल् इन्द उयिरैयुम् उडलाग उडैय परमात्मावे नाऩ् ऎऩ्बदऱ्कु मुऴुप्पॊरुळ् ऎऩ उणर वेण्डुम्। अदऩ् नेर्निऱै वेऱिल्लै यॆऩ्ऱबडि। इप्पोदे, 'कडल्ञालम् सॆय्देऩुम् याऩे यॆऩ्ऩुम् कडल्ञालम् कॊण्डेऩुम् याऩे यॆऩ्ऩुम्' (६-६-१।) ऎऩ्ऱवाऱु कूऱलाम्। ऎऩदु ऎऩ्बदऱ्कुम् अव्वण्णमे पॊरुळाम्। मत्तः सर्वम् अहम् सर्वं मयि सर्वम् सनातने' ऎऩ्ऱार् प्रह्लादाऴ्वाऩ् - इदऩ् पॊरुळे कडल् ञालमॆऩ्ऱदिल् मुऱैये अऱिविक्कप्पॆऱ्ऱदॆऩ्ग। (३)  
 ==
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति नीर्-नीवु, नुमद-निम्मदु, ऎन्न इवॆ-ऎम्बिवुगळन्नु, नेर मुद- बेरिनॊडनॆ माडु भेदिसि, इं-भगवन्न नन्नॆ, केरि-भणिसिरि; उयिर्कु आत्मनिगॆ, अर्दने अदक्कॆ समानवाद, नि-(इष्टार्थ) पर्तियु, इल्ए- इल्लवॆ इल्ल,
+
+ता॥ आत्मनाशकरवाद अहङ्कार ममकारगळन्नु समूलवागि बिट्टु भगवस्तनन्ने भजिसिरि, आजीवनक्कॆ इदरन्तॆ पूर्णवाद भाग्यवु यावुदू इल्ल
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+It would indeed be difficult to enumerate the thousand and odd things to be eschewed and discarded. And so, the poet just tackles the root causes of all the evils, which have to be eradicated *in toto*. Instead of wording as ‘I’ and ‘Mine the Āḻvār has cautiously put it in the second person, as ‘You’ and ‘Yours in this stanza, lest the very things he abhors and advises others to eradicate should corrupt him even at the mere mention thereof, in the first person—the risk of getting his tongue blistered, avoided.
 </details>
 </details>

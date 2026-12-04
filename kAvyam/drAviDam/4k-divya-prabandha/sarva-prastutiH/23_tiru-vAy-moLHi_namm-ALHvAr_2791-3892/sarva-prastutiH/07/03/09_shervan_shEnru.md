@@ -36,6 +36,22 @@ filled with flourishing paddy fields plowed by farmers.”
 
 पट्टणक्के.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+सखो ! मातर एवमद्य नतु मामाश्वासयेत स्वयं ! किं वाव्यमिहा वो? मम मनः पूर्शिश्च नाह हि । कृष्ण मळवर्ण एष भगवाना स्वयं श्रीधर -  
+बॆरापरे ओ सस्यभरिते तव यामि क्षणात् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Ye, mates and elders, make no attempt to reclaim me,  
+There’s hardly anything you can say, gone is my mind  
+And my modesty too, and now for Tiruppēreyil am I bound,  
+With its fields fertile, fed with water in plenty,  
+Where resides Kaṇṇaṉ, my Lord of blue tint,  
+Who the Sea-bound worlds did gulp.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३४८३ - ०९</summary>
@@ -66,7 +82,7 @@ filled with flourishing paddy fields plowed by farmers.”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
 
@@ -84,6 +100,7 @@ filled with flourishing paddy fields plowed by farmers.”
 [^3_9_1]: धान्यसमृद्धिः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
 
@@ -94,7 +111,6 @@ filled with flourishing paddy fields plowed by farmers.”
 को (प्रलय दशा में ) निगलने वाले, परमहितकारी श्रीकृष्ण प्रभु
 शित करते हुए जहाँ पर विराजमान हैं उस सुन्दर धान्य-समृद्धि वाले खेतों व जलाशयों से युक्त तिरुप्पेरै नामक महानगर में जाकर मैं अवश्य प्रवेश करूंगी ॥ ९ ॥
 
-</details>
 </details>
 </details>
 
@@ -140,5 +156,20 @@ filled with flourishing paddy fields plowed by farmers.”
   
 नीङ्गळ् तेऱ्ऱुवदु वीण्। ऎऩ्ऩुडैय अबिनिवेसत्तै इदऱ्कु मेलुम् वळर्क्कत् ताऩागुम् इदु। ऎऩ् नॆञ्जु पोऩविडत्तिले नाऩ् पोऩालल्लदु नाऩ् ऎऩक्कु इरुन्द अडक्कम्, तैर्यम्, सामर्त्तियम्, नियायमॆऩ्ऱवै पोऩ्ऱ निऱैवुगळै मीण्डुम् पॆऱमाट्टेऩ्। इङ्गिल्लाद इवै अङ्गुप् पोऩाल् वरुम्। तिरुप्पेरॆयिल् ऎऩ्ऱ तिव्य तेसमुम् अङ्गुळ्ळ कऴऩिप् पऴऩङ्गळालाऩ वळमैयुमिराद कडलुम् ञालमुम् ऎदऱ्कॆऩ्ऱु ताऩ् पोलुम् ऎल्लावऱ्ऱैयुम् उण्डु इवऱ्ऱैप् पडैत्तु इन्द तिरुप् पेरैयैये तऩक्कु इडमागक् कॊण्डाऩ्। कडल् सूऴ्न्द ञालत्तिल् इरुप्पारॆल्लोरुम् तिरुप्पेरॆयिल् पॆऱ वेण्डुमॆऩ्ऱु ऎल्लाम् कात्ताऩ्। वैगुण्ड नगरिलुम् इम् मानगरत्तिऱ्काम् मेऩ्मै - माट्चिमैयिल्लै यॆऩ्ऩलाम्। अन्द इडत्तै अवऩ् ऒरु नॊडि विडुवदैयुम् नाऩ् पॆऱेऩ्। अङ्गे सॆऩ्ऱु सेषियै उवप्पिप्पदे ऎऩक्कुम् उङ्गळुक्कुम् तगुम्। नाऩ् सेर्वऩ्। नीङ्गळ् तुणैयावदुम् आगामैयुम् उङ्गळुक्कु अदीऩ मॆऩ्ऱबडि। (९)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र ऎन्नुडै तोमार् काळ् - नन्न सखियरे !, अनैर् काळ् - जननियरे!, ऎन्नॆ - नन्नन्नु, तेवेण्णा - शिक्षिसि नीवु बोधिसबेकादुदिल्ल. इदु - ई अवस्थॆगॆ, नीर् कळ् - नीवु, ऎं उरैक्किनदु एनु हेळुवुदक्कादीतु ? नॆम्-मनस्क, नित्यवुम्- गुणपूर्तियू, ऎनक्कु-ननगॆ, इन्नु इल्लि-इल्लि इल्ल. कार्‌वण्ण- श्यामळवर्णनाद, कार् कडल् -नीलवर्णद समुद्रदिन्द परिवृतवाद, लम्उण्ण-प्रपञ्चवन्नु (प्रळयदल्लि भक्षिसिद, पिर्रा-स्वामियाद, कण्ण कृष्णनु, वन्नु वीरु-बन्दु बिजयमाडिरुव, एर्‌ळ वृषभगळ समृद्धिळ्ळ, ऒळ् कनि - रम्यवाद सस्यक्षेत्रगळू पनम् - जलप्रदेशगळू उळ्ळ, तॆगॆ तिर पैरैयिल् - श्री बेर पुरदल्लिरुव मानकर्-महानगरवन्नु, शॆनु प्रवेशिसि, शेर्व-नानु अल्लिये सेरुवॆनु.
+
+तागि नन्न सखियरे ! जननियरे ! नन्नन्नु नीवु शिक्षिसि बोधिस बेकादुदिल्ल. नन्न ई अवस्थॆगॆ तक्कन्तॆ नीवु एनु हेळलादीतु । 
+तृतीय दशक. 
+165 
+नन्न मनसू गुणवूर्तियू ईग इल्लि इल्ल. श्यामळवर्णनाद जगक्षकनाद श्रीकृष्णनु बन्दु बिजयमाडिरुव सस्यक्षेत्रादि जलसमृद्धियुळ्ळ श्री बेरपुरक्कॆ सेरिद महानगरदल्लि प्रवेशिसि नानु अल्लिये वासमाडुवॆनु-ऎन्दु भाववु,
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+The Nāyakī insists upon going to Tiruppēreyil, as the mates and elders counselled her patience and infused in her hopes of an early return of her Beloved Lord. The Nāyakī is, however, in no mood to listen to such hollow inducements. As a matter of fact, stripped of her mind, which has preceded her in its flight to the Lord, she can hardly be receptive to all that they say. At any rate, she did not have that type of mind, that would respond to their advice. Further, she stands enthralled by the exquisite charm of the blue-hued Lord, the great Redeemer.
 </details>
 </details>

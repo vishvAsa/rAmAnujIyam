@@ -37,6 +37,27 @@ that grow everywhere and wave in the breeze:”
 
 सुन्दरवाद मुखवन्नुळ्ळवरे, गाणवाडुवुदक्कॆ योग्यवाद, सिहियाद कब्बन्नू, हुलुसागि बॆळॆद कॆम्बत्तवन्नू, ऎल्लॆल्लू अक्कपक्कगळल्लि दट्टवाद हूविन तटाकगळन्नू उळ्ळ गद्दॆबयलुगळिन्द सुत्तुवरिदिरुव तिरुवल्लवाळिनल्लि नित्यवास माडुव स्वामिय भूमण्डलवन्नॆल्ला अळॆदुकॊण्ड तिरुवडिगळन्ने ऎडॆबिडदन्तॆ, मोक्षविल्लदन्तॆये, सेवॆ माडलु साध्यवागुवुदे? 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+مع  
+सर्वलिपेक्षु काण्ण विचयह्वादिसंशोभितैः केदारैस्सरसीतनेनु भरिते दिव्य महात्माश्रये । श्रीसंवृद्धिपुदे प्रभोः पदयुगं लोकाक्रमव्याकृतं  
+हे सख्यततं भजेम किमिमा क्याना वयं श्रीहरेः? ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Ye, mates with foreheads bright, shall I worship for ever  
+The feet of the Lord Who the worlds once spanned and now resides  
+In cool Tiruvallavāḻ with sweet sugar canes all over,  
+Ponds packed with flowers lovely and rich paddy fields alongside?
+
+### Notes
+
+\(i\) Reference to the bright foreheads of the mates is but wishful thinking on the part of the Nāyakī who expects the Lord in Tiruvallavāḻ to come down where she is, through the good offices of the mates. On the Lord’s arrival the faces of the mates will naturally brighten up by way of expressing their gratitude to Him.
+
+\(ii\) The Nāyakī pines for the continual worship of the feel of the Lord of loving condescension gracing Tiruvallavāḻ, cool and exhilarating.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३३२८ - ०८</summary>
@@ -71,7 +92,7 @@ that grow everywhere and wave in the breeze:”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
 
@@ -86,6 +107,7 @@ that grow everywhere and wave in the breeze:”
 [^9_8_1]: ऊषरभूमिशोधनार्थम् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
 
@@ -93,7 +115,6 @@ that grow everywhere and wave in the breeze:”
 
 + हे शुभ ललाटवाली सखियों ! रस निकालने योग्य पुष्ट इक्षु दण्डों और पके हुए नीवार धान्यों से व्याप्त तथा सर्वत्र सन्निकट में ही परस्पर सटे हुए पुष्पयुक्त खेतों से परिवेष्टित, सुशीतल श्रीवल्लभ क्षेत्र में नित्य निवास करने वाले, भूमि को नापने वाले, महोपकारक त्रिविक्रम भगवान् के चरणारविन्दों की प्रतिदिन अखण्ड सेवा हमें सम्भव होगी क्या ? ॥ ८ ॥
 
-</details>
 </details>
 </details>
 
@@ -138,5 +159,13 @@ that grow everywhere and wave in the breeze:”
   
 ऊरैप् पॊय्गैगळुम्, अवऱ्ऱै वयल्गळुम् सूऴ्न्दु विळङ्गुमिडम् तिरुवल्लवाऴ्। तलैविक्कु इसैन्दु इष्टमाय् नडन्दु कॊळ्ळ निऩैत्तु मुगवॊळि वीस निऩ्ऱ तोऴिगळैक् कण्डु कळित्तु नऩ्ऩुदलीर् ऎऩ्ऱु विळित्ताळ्। इदिल् करुत्तु 'प्रणामबांसुल परार्त्त्य ललाडैगळाग उङ्गळैक् काण्बदॆऩ्ऱो" ऎऩ्ऱु आगरत्तिल् विळङ्गप् पॆऱ्ऱदै अच्चॊल्लिऩ् इऩिमैयिलीडुबट्टु ऎल्लोरुम् अङ्ङऩमे अऩुवदित्तुच् चुवैत्तऩर्। नॆऱ्ऱियिल् नऩ्गु मण् पडियुम्बडि पिराऩै वणङ्गि अदऩाल् सिऱप्पाऩ नॆऱ्ऱियुडऩ् उङ्गळैक् काण्बदॆऩ्ऱो ऎऩ्ऱदु अदऩ् पॊरुळ्। निलन्दाविय ऎऩ्ऱविडत्तिले त्रिविक्रमावदारम् पोल् मऱ्ऱुम् पूमियिल् नडैयाडिऩ अवदारङ्गळॆल्लाम् कॊळ्ळप्पडुम्। इदु तोऱ्ऱ, 'आच्रिदर् इरुन्दविडत्तिले सॆल्लुम् तिरुवडिगळै" ऎऩ्ऱदु आगरम्। (८)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+ता॥ ऎलै सखियरे ! मधुरतमवाद कट्टू, कॆम्पु बत्तवू, समृद्धवागि बॆळॆदिरुव क्षेत्रगळू मत्तु पुष्पभरितवाद तटाकगळू उळ्ळ श्री संवृद्धिपुरदल्लि नित्यवासमाडुव स्वामिय (त्रिविक्रमाव तारद) दॊड्ड पादगळन्नु प्रतिदिनवू अविच्छिन्नवागि सेविसलु नमगॆ साध्यवागुवुदो ? 
+16 
+612 
+पञ्चम शतक.
 </details>
 </details>

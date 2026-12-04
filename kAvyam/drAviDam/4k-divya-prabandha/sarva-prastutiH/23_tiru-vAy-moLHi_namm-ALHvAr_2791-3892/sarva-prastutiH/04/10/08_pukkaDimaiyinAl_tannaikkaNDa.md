@@ -38,6 +38,23 @@ Why do you go to other places and search for other gods?
 
 तन्नन्नु शरणुहोगि, भक्तियिन्द कण्डुकॊण्ड मार्कण्डेयनन्नु नन्न देवराद शिवनु उज्जीवनगॊळिसिद्दु श्रीमन्नारायणन अनुग्रहदिन्दले. कॊक्करॆयन्तॆ \(उद्दनागि\) अरळुव दॊड्ड केदिगॆ \(ताळॆ\) मरगळ बेलियुळ्ळ तिरुक्कूरुहूरिनल्लि नॆलसिरुव अत्यन्त आदियाद स्वामियु इरलागि, इतर दैवगळन्नु प्रसिद्धिपडिसुत्तीरल्ल\!
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+पञ्चमशतकम् ।  
+दिव्यं ते शयनं च नाभिकमलात् सृष्ठं चतुर्वक्रम- प्यन्तर्यामितया प्रविश्य सकलं दृष्ट्यादिकर्मापि ते । निस्सीमं तव नायकत्वसमं श्रुत्वा द्रवीभूय मे चेतो हन्त ममाश्रुपूरसरणेर्मूलं हि कुर्यां किमु ॥ ९. अडियै मूनू - रिन्दवारुम् -  
+भूमिं च त्रिपदां तवार्थितवतश्चित्रं चरित्रं च तत् सर्वाम्भोधिधराद्युलोकसरणिं चाक्रम्य पद्भ्यां तव । प्राधान्यं च निरङ्कुशं तव हरेराकर्ण्य चेतो मम श्रीशाद्य द्रवरूपतत्त्रवति वै पापी कदा त्वां भजे ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+‘Tis the grace of Nārāyaṇaṉ Whom Nakkapirāṉ (Śiva) did invoke  
+That succoured Mārkkaṇṭēyaṉ (from Yama’s yoke)  
+And made the latter peep into His stomach and have a look  
+(At Śiva) inside; the Lord Supreme now stands enshrined  
+As Ātippirāṉ, in Kurukūr with lovely hedges, white as the crane;  
+Why then do you at all about other deities mention?
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३२२९ - ०८</summary>
@@ -111,7 +128,7 @@ Why do you go to other places and search for other gods?
 (मऱ्ऱैत् तॆय्वम् विळम्बुदिरे) – प्रकारङ्गळिले ऒऩ्ऱै ईश्वरऩागच् चॊल्लुगिऱिगोळे; अवऩुक्कु प्रकारमायल्लदु ऒऩ्ऱुक्कुम् वस्तुत्व मिऩ्ऱिक्केयिरुक्क, प्रकारियागच् चॊल्लि अनर्त्तप्पडुगिऱिगोळे कॆडुविगाळ्! (विळम्बुदिरे) – ‘त्यवहरिक्कैक्कुम् योक्यदै यिल्लै’ ऎऩ्ऱु इरुक्किऱारायिऱ्ऱु इवर्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
 
@@ -129,6 +146,7 @@ Why do you go to other places and search for other gods?
 [^10_8_1_a]: भट्टार्थः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
 
@@ -136,7 +154,6 @@ Why do you go to other places and search for other gods?
 
 + सेवा के द्वारा प्रवेश कर, अपना साक्षात्कार करने वाले पुराणप्रसिद्ध मार्कण्डेय ऋषि की, ज्ञानप्रदाता रुद्र ने आपत्काल में जो रक्षा की, वह भी नारायण प्रभु की कृपा का ही फल है । बगुले के समान श्वेतपुष्प युक्त विशाल केतकियों से परिवृत श्रीकुरुकापुरी में विराजमान, सर्वाधिक सर्वकारण आदिनाथ भगवान् के रहते हुए, आप लोग अन्य सापेक्ष देव की चर्चा ही क्यों करते हो ॥ ८ ॥
 
-</details>
 </details>
 </details>
 
@@ -182,5 +199,23 @@ Why do you go to other places and search for other gods?
 म्रुगण्डु ऎऩ्ऱ मुऩिवर् तम् पिळ्ळै पदिऩाऱु वयदुक्कु मेल् उयिरुडऩ् इराऩॆऩ्ऱु मिक्क कवलैयोडिरुप्पदै अऱिन्द मगऩ् मार्क्कण्डेयऩ् तन्दैयारिऩ् तुयरत्तैत् तीर्क्क मुडिवु सॆय्दु सिवबिराऩिऩ् पूसऩैयिल् ईडुबट्टदागवुम् सिवबिराऩुम् तर्सऩमळित्तु आयुळैयुम् कॊडुत्तदागवुम् पुराण प्रसित्तमागच् चॊल्वर्। उण्मै यॆऩ्ऩवॆऩिल् - मार्क्कण्डेयर् ऎऩ्ऱुम् पदिऩाऱु वयदाग प्रळयत्तिलुम् अऴियामल् विळङ्गुम्बडि अरुळ् सॆय्यत् तम्मालागादॆऩ निऩैत्तु नारायणऩै आच्रयिक्कच् चॆय्दार् सिवबिराऩार्। पिरमऩिऩ् इरवागिय प्रळयङ्गळिल् पिरमऩे उऱङ्गुम् पोदु सिवबिराऩारुम् ऎम्बॆरुमाऩिऩ् तिरुमेऩि वलप् पक्कत्तिलो वेऱिडत्तिलो इळैप्पाऱुगिऩ्ऱवर्, अक्कालत्तिलुम् अऴिक्कामल् मार्क्कण्डेयरैक् काक्क माट्टिलर् ऎऩ्ऩलाम्। अवर् उबदेसप्पडि नारायणऩै अडैक्कलम् पुगुन्दे आयुळैप् पॆऱ्ऱारिवर् ऎऩ्बदु महाबारदत्तिल् वन पर्वत्तिल् १९२-आम् अत्तियायत्तिले, पितृभक्तोऽसि विप्रर्षे मां चैव शरणं गतः, (२) ऎऩ्ऱ ऎम्बॆरुमाऩिऩ् सूक्तियिऩालुम्, 'यः स देवो मया दृष्टः पुरा पद्मायतेक्षणः । स एष पुरुषव्याघ्र! सम्बन्धी ते जनार्दनः ॥ अस्यैव वरदानात् हि स्मृतिः न प्रजहाति माम् । दीर्घम् आयुश्च कौन्तेय! स्वच्छन्दमरणं मम ॥' (५२) ऎऩ्ऱु मार्क्कण्डेयर् तम् सॊल्लालुम् तॆळिवागुम्। आगच् चिवबिराऩ् अरुळिऩदॆऩ्ऱदु सिवबिराऩैप् पूसऩै सॆय्ददऩ् मेल् नारायणऩ् अरुळिऩदॆऩ्बदेयागुम्। प्रळय जलत्तिले मिदन्दु प्रमित्तुक् किडन्द मार्क्कण्डेयरै आलिलैप् पळ्ळिक्कॊण्ड पालऩ् तऩ् तिरुमुगत्ताल् उट्पुगच् चॆय्दु, ऎन्द उलगिऩैक् काणामल् वरुन्दिऩारो अदैयॆल्लाम् अङ्गे काण वैत्तु आऱुदलळित्तु, पिऩ्ऩैयुम् वॆळियेऱ्ऱि अरुळिऩाऩॆऩ्ऱु अवर् तामे तर्मबुत्ररुक्कुच् चॊऩ्ऩ सन्दर्प्पत्तिलुळ्ळ च्लोगमागुम् अदु। इप्पडि पेसनिऩ्ऱ सिवबिराऩुक्कुम् मेम्बट्ट पिराऩ् नारायणऩॆऩ्ऱु तॆळिन्द पिऱगुच् चिवबिराऩैये विडवेण्डियिरुक्क वेऱु ऎदै नीङ्गळ् तॆय्वमागच् चॊल्लक् कूडुम्। सिवबॆरुमाऩुक्कुत् तऩ्ऩालाम् अऴगै = पॆरुमैयै अळिक्कवागादऩवाय्, कॊक्कैप् पोले वॆळुत्तु सत्तुवगुण मेम्बाट्टैक् कुऱिप्पऩवुमाऩ ताऴैमलर्गळ् मलिन्द तिरुक्कुरुगूरै, सिवबक्तरागामल् आदिबिराऩुक्के अदिसयमाम्बडि अडिमैयिल् ईडुबट्ट परमैगान्दिगळाऩ परम सात्तुविगर्गळ् सूऴ्न्द तिरुप्पदियागत् तॆळिन्दु, नीङ्गळुम् तेवदान्दर सम्बन्दत्तै अडियोडु विट्टिरुक्कप् पारुङ्गळ्। अवर्गळिऩ् पेच्चैयुम् ऎडुक्कलागादॆऩ्ऱबडि। परमसिवऩुक्कुत् ताऴैमलर् इडुवदिल्लै। इदैच् चैवरुम् इसैन्दऩर्। आऩाल् इदऱ्कु अवर्गळ् सॊल्लुम् कदै ऒऩ्ऱुण्डु। सिवबिराऩारिऩ् अडिमुडिवैक् काणप् पिरमऩुम्, मुडि मुडिवैक् काण विष्णुवुम् मुयऩ्ऱु ऎल्लै काणामे तिरुम्बिऩर्। अप्पोदु ताऴै मलराऩदु विष्णु सिवबिराऩिऩ् मुडियैक् कण्डदागप् पॊय् साक्षियम् सॊल्लिऱ्ऱु। अदऩाल् अदऩैच् चिवबिराऩार् अणिवदिल्लै ऎऩ्ऱदु अक्कदैयॆऩ्बर्। आऴ्वार् सिवबिराऩुक्कु आगाद ताऴैयै इङ्गु अरुळिऩदु अदऱ्कु अदुवे ऒरु पॆरुमैयॆऩ्ऱु करुदियॆऩ्ग। इक्कदै इसैयत् तक्कदऩ्ऱु। ताऴै पॆऱामैक्कुच् चॆय्द कऱ्पऩैये' ऎऩ्बर् वैष्णवर्।  
 नक्कबिराऩुम्। नक्कऩ्। नक्ऩऩ् तिगम्बरऩ्। तऩ्ऩै ऒरुवरुम् कादलिक्कादबडि उरुमाऱित् ताऩुम् विरक्तऩायिरुप्पवऩ्। पिराऩ्। तऩ् कोष्टियिलुळ्ळाराल् उबगारगऩॆऩ्ऱु सॊल्लप्पट्टवऩॆऩप् पॊरुळ् उरैप्पर्। मार्गण्डेयऩुक्कुप् पोले पलरुक्कु नऩ्मदियळिप्पदालुम् पिराऩॆऩ्ऩत् तडैयिल्लै। उम्मैयिऩाल् परदॆय्वमागच् चिलर् निऩैक्कविरुक्कुम् सिवबिराऩे नारायण पारम्यत्तै विळक्किऩ पिऱगुप् पिऱ तॆय्वङ्गळैप् पोऱ्ऱुवदॆऩ् ऎऩवऱिविक्कवाम्। कॊण्डदु। मार्क्कण्डेयऩै स्वीगरित्तदु; अरुळिऩदॆऩ्ऱबडि। सिवबिराऩिऩ् अरुळॆऩ्बदु नारायणऩरुळे। अदावदु सिवबिराऩिऩ् अरुळॆऩ्बदऱ्कुच् चिवबिराऩिऩ् अन्दर्यामियाऩ नारायणऩरुळॆऩप् पॊरुळागलामॆऩ्बर्। कार्य कारणङ्गळाक्कि 'पिराणऩ् अऩ्ऩमे' ऎऩ्ऱाऱ् पोल् सॊऩ्ऩदॆऩ्ऱुम् उरैप्पर्। अरुळे ऎऩ्बदै अरुळाले ऎऩवुम् उरैप्पर्। अवऩै ऎऩ्ऱ ऐ। असैयाय्, मार्क्कण्डेयऩवऩ् उय्युम्बडि नक्कबिराऩ् कॊण्डदु नारायणऩरुळै ऎऩवुमाम्। इप्पोदु अरुळै ऎऩ इरण्डाम् वेऱ्ऱुमै। इऩि, मार्क्कण्डेयऩ् सिवबिराऩै अडिमै पुक्कु निऱ्क, सिवबिराऩुम् अवऩिडम् उळ्ळ अऩ्बिऩाल् अवऩुक्कु उयिरळिक्कामऱ् पोऩाल् ताऩे उय्वदिल्लैयॆऩ वरुन्द, अप्पोदु नारायणऩरुळाऩदु नक्कबिराऩुम् मार्क्कण्डेयऩोडु अऩ्ऱु उय्युम्बडि मार्क्कण्डेयऩवऩैक् कॊण्डदु ऎऩ्ऱे उरैक्कलाम्। मऱ्ऱॆत् तॆय्वमॆऩ्ऱ पाडम् आगरम् उरै इरण्डुम् इसैन्ददु। मऱ्ऱैत् तॆय्वमॆऩ्ऱ पाडत्तैयुम् पिऱवुरैयिऱ् काण्ग। (८)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र अडिगैयिनाल् शेषवृत्तियिन्द (दास्यदिन्द), पुक्कु-ऒळगॆ प्रवेशिसि, तन्नॆ तन्नन्नु, कण्ड-साक्षात्करिसिद, मार्कय्र अवनै- मार्कण्डेयनॆन्दु प्रसिद्धनादवनन्नु, नक्कपिरानुम-दिगम्बरनाद रुद्रनू, अनु- आ प्रळयदरॆयल्लि, उय्यकॊट्टदु - उद्बविसुवन्तॆ माडिदुदु, नारायर्ण अरुळे, श्रीमन्नारायणन कृपॆये ; (आदुदरिन्द कॊक्कु अलर्-कॊक्करॆयन्तॆ अलरुव हूवुगळुळ्ळ तडम ताज्यवेलि-विशालवाद ताळ्मॆबेलिगळॊडनॆ कूडिद, तिरुक्कुरुकूरद नुळ-श्री कुरुकापुरियल्लि, मिक्क-सर्वाधिकनाद, आदिप्पिरा-आदिनाथ स्वामियु, निम्म-निन्तिरुवल्लि, ऎ मp तॆय्यम् - बेरॆ याव दैव वन्नु विळवुदिर्-स्तुतिसुविरि? (इन्नु यावुदन्नु दैववॆन्दु नीवु भान्यरागि हेळुविरि :)
+
+ता॥ दिगम्बरनाद रुद्रनन्नु मार्कण्डेयनु दास्य वृत्तियिन्द आश्रयिसिदाग आ कालदल्लि अवनिगॆ रक्षकवादुदु श्रीमन्नारायणन कृपॆये हॊरतु बेरॆयावुदू अल्ल. (आ रुद्रनिगॆ रक्षणशक्तियु इल्लदॆ होयितष्टॆ. आदुदरिन्द दिव्य केतकि पुष्पालङ्कृतवाद श्री कुरुकापुरिगॆ नाथनाद आदिमूर्तियन्नु हॊरतु बेरॆ यावुदन्नू दैववॆन्दु नीवु स्तुतिसबेडिरि.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+Some persons would appear to have objected to the Āḻvār under-rating Śiva, despite his fame as Mārkaṇṭēya’s Saviour, who successfully resisted Yama’s attempt to take away the devotee’s life, at the tender age of sixteen. The Āḻvār now disabuses them of their wrong notions about that episode by giving them the correct perspective in this regard. Sage Mṛkaṇḍu’s ardent prayers for the grant of a son were heard by Brahmā who, however, asked the Sage to opt for either a son, deformed and devilish, with a long life or one brilliant and beautiful, but short-lived, his term of life not extending beyond sixteen years. The Sage having indicated his preference to a son of the latter category, he was gifted with the gem of a son, Mārkaṇḍeya. As the little lad was approaching the end of his brief tenure of life, the parents were throbbing with painful anguish. The young one, however, placated them by asserting that he could surely overcome the ordeal through the good offices of Śiva whom he worshipping intensely. At the zero hour, when the boy completed sixteen years of age, Yama’s hordes came down to snatch him away but the aura of his piety for Śiva was such that they could not get anywhere near him. They went and reported this strange phenomenon to their boss who sent his Minister Kālaṉ who fared no better. The infuriated Yama himself came and threw his life-snatching cord along, which, however, encircled the idol of Śiva also, Mārkaṇḍeya was then embracing tight. Śiva meditated on Śrīman Nārāyaṇa and with His grace, he emerged forth from inside the idol, kicked yama out and blessed Mārkaṇḍeya with perpetual life and perennial youth. Although the superficial reader takes it that it was Śiva who rescued Mārkaṇḍeya from Yama’s clutches, the truth of the matter is that it was Śrīman Nārāyaṇa, as the Supreme Lord and Internal Controller of Śiva, among others, who did the job, as narrated by Mārkaṇḍeya himself to Yudhiṣṭira, (see Maha Bhārata, Āraṇya Parva, chapter 192[^sm_04_10_1] that he (Mārkaṇḍeya) sought refuge in Śrīman Nārāyaṇa. This is also corroborated by the eighth chapter of the twelfth Skanda of Śrī Bhāgavata which clearly says[^sm_04_10_2] that by propitiating Śrīman Nārāyaṇa, Mārkaṇḍeya defied Yama and conquered death.
+
+[^sm_04_10_1]:  Pitrubhaktosi Viprarṣe! māñcaiva śaraṇaṃ gataḥ.
+
+[^sm_04_10_2]:  Ārādhayan Hṛṣīkeṣam jigye mṛtyuṃ sudurjayam.
+
+As a matter of fact, Śiva who was immensely pleased with Mārkaṇḍeya’s devotion, wanted to reward him suitably and, therefore, put him on to Śrīman Nārāyaṇa, Whom he (Śiva) himself was worshipping. Mārkaṇḍeya, blessed with immortality, prayed intensely to Śrīman Nārāyaṇa that he might be allowed to witness the Deluge (Mahāpralaya). Swimming across the vast expanse of water, he could not merely have access to the Lord reclining, as a mere babe, on a tender fig-leaf afloat but he was also allowed to peep inside the Lord’s stomach. Seeing inside the Lord’s stomach, one and all, including Śiva, whom he had been worshipping for long, Mārkaṇḍeya had no longer any doubts about Śrīman Nārāyaṇa’s Supremacy. He took refuge in Him and was admitted by the Lord unto His fold.
 </details>
 </details>

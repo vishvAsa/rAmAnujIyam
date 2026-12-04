@@ -33,6 +33,19 @@ My eyes long to see you.
 
 “सहजवागिये काडिगॆ हच्चिदन्तिरुव कप्पुकण्गळुळ्ळवळू तावरॆहूविन मेलॆ कुळितिरुव वळू, बङ्गारद मैबण्णदवळूआद लक्ष्मीदेवियु सेरिद वक्षस्थलउळ्ळवने\! अवळ विषयदल्लि अत्यन्त प्रीतिउळ्ळवने\! श्रियःपतिये\! सुडुव शक्तियन्नुळ्ळ तेजस्सुळ्ळ सुदर्शनचक्रवन्नु ऒन्दु कै यल्लू, इन्नॊन्दरल्लि रेखॆगळू, सुळिगळू इरुव सुन्दरवाद बिळियपाञ्चजन्य शङ्खवन्नू धरिसि दवने, निन्न सौन्दर्यवन्नु काणलु नन्न कण्गळु आसॆयिन्द तवकिसुत्तिवॆ.” ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+नीलाञ्जनाक्तनयनां कमलोद्भवां तां लक्ष्मीं स्ववक्षसि बिभर्षि हि पद्मवर्णाम् । श्रीमन् ! सुदर्शनसुशङ्खधरं कराभ्यां त्वां द्रष्टुमिच्छति सदा मम नेत्रयुग्मम् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Oh, Lord holding the Conch lovely and the dazzling discus hot.  
+Long do my eyes to behold You; on Your winsome chest,  
+You bear, oh, Tirumāl, (Lakṣmī) the lotus-born of complexion red,  
+Whose dark eyes are with collyrium neatly dressed.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३७०६ - ०१</summary>
@@ -58,7 +71,7 @@ My eyes long to see you.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
 
@@ -76,6 +89,7 @@ My eyes long to see you.
 [^4_1_1]: अन्येन ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
 
@@ -83,7 +97,6 @@ My eyes long to see you.
 
 + काजल से अलंकृत काली आँख वाली, कमल पुष्प पर निवासिनी, लाल अङ्ग वाली ( हिरण्यवर्णा) श्रीवक्षस्थल में विराजमान लक्ष्मी पर व्यामुग्ध हे लक्ष्मीनाथ ! उग्र व उज्ज्वल सुदर्शन चक्र और दक्षिणावर्त शङ्खसे सुशोभित करकमल वाले हे प्रभो ! मेरी आँखें आपको देखनेकी अभिलाषा करती हैं ॥ १ ॥
 
-</details>
 </details>
 </details>
 
@@ -131,5 +144,26 @@ My eyes long to see you.
 अदुबोल् उऩक्कुळ्ळ करुमैयुम् मैयार् करुङ्गण्णियिऩ् कडाक्षम् निरम्ब उऩ् तिरुमेऩियिल् विऴुन्द वण्णमिरुप्पदा लॆऩ्ऩल् तगुम्। अवळ् उऱैवदु उऩदु तिरुमार्बिलाऩालुम् अवळदु कडाक्षम् उऩदु तिव्यावयवङ्गळिल् ऎङ्गुमे विऴुगिऩ्ऱऩ। इयऱ्कैयिल् मुगिल्वण्णऩाऩ उऩक्कु मिऩ्ऩल् पोऩ्ऱ अवळुडैय सेर्क्कैयिले अवळ् तिरुक्कण्णिऱत्ताल् करुमै कऩक्किऱदु। लक्ष्मी नेत्रोत्पल श्रीसदद परिसयादेष संवर्त्तमाऩ: ऎऩ्ऱबडि। तयामूर्त्तियाऩ अवळ् उऩ्ऩोडु सेर्न्ददाल् अवळ् उऩदु तयैयॆऩ्गिऱ पॆयरैप् पॆऱुगिऱाळ्, अवळदु सेर्क्कैयाले उऩक्कु वात्सल्यम् किळर्न्दु विळङ्गुगिऱदॆऩ्बदऱ्कु अऱिगुऱियाग इरुक्किऩ्ऱऩ अवळुक्कु उऩ्ऩाल् मलिन्द सिवप्पुम् उऩक्कु अवळाल् वळर्न्द कऱुप्पुम्। अवळ् ऎऩ्ऱुम् उऩ् तिरुमार्बिल् उऱैगिऩ्ऱवळाऩालुम् ऒव्वॊरु क्षणत्तिलुम् पुदिदागच् चेर्न्दवळ् पोले उऩ्ऩै अगलगिल्लेऩ् ऎऩ्ऱु अऩुबवित्तु वरुगिऱाळ्। नीयुम् अवळिडत्तिले पुदिदाग मणन्द पॆण्मणियिऩिडम् पोले परन्द प्रेमैयुडैयऩागिऱाय्। इच्चेर्त्तियिल् उङ्गळैयऩुबविक्कुम् तिरुवाऴियुम् तिरुच्चङ्गुम्, इच्चेर्त्तिक्कु ऎऩ्ऩ कुऱै नेरिडुमो ऎऩ्ऱु अस्ताऩत्तिले अऩ्बिऩालञ्जि उङ्गळैक्काक्क उऩ् अरुगे वन्दु निऱ्किऩ्ऱऩ। नीयुम् अवऱ्ऱिऩ् कुणम् अऱिन्दु कॊण्डाडि अवऱ्ऱै उऩदु तिरुक्कैगळाल् एन्दिक् कॊण्डाडुगिऱाय्। उऩ्ऩैप् पोल् पिराट्टियुम् अवऱ्ऱैक् कॊण्डाडुगिऱाळाऩालुम् अवळुक्कु अवऱ्ऱै एन्दुवदाल् वरुम् च्रमत्तै नी पॊऱामल् अवळुक्कु मुऩ्ऩे अवऱ्ऱै नीये (सामाऩ्य पोक्यमबि कौस्तुबवैजयन्दि पञ्जायुदादि रमण: स्वयमेव पिप्रत्तत् पारगेदमिवदे परिहर्दुगाम: श्रीरङ्ग ताम मणिमञ्जरि काहदे त्वाम्)। तरित्तु अवळुक्कु आऩन्दत्तै वळर्क्किऱाय्। उङ्गळुडैय सेर्त्तियऴगुम् उऩदु तिरुक्कैगळुक्कुम् तिरुवाऴि तिरुच्चङ्गुगळुक्कुम् उळ्ळ सेर्त्तियऴगुम्, तिरुवाऴि उऩ्ऩैक् काक्कप् परिविऩाल् कक्कुम् कऩलिऩ् सेर्त्तियऴगुम्, वेऱॊऩ्ऱुम् सॆय्यामल् तऩ् सुरिगळैक्कॊण्डे काण्बवर्गळिऩ् कण्णैक् कवर्गिऩ्ऱदुम् विरोदिगळै वसप्पडुत्तुवदुमाऩ सङ्गत्तिऩ् अमैप्पऴगुम् काणप्पडवेण्डु मॆऩ्ऱु कण्गळ् ऒरे करुत्तुडैयऩवागिऩ्ऱऩ। ऎऩ्ऩिडम् अऩ्बिराविडिऩुम् ऎऩदु कण्गळिडमावदु प्रेमै वैत्तु अरुळ् पुरिवायाग ऎऩ्ऱबडि।  
 ऎऩ् कण्णे। कीऴ् मुडियाऩे ऎऩ्ऱ तिरुवाय्मॊऴियिल् तॆरिवित्तबडि इवरदु ऒव्वोर् इन्दिरियमुम् अवऩदु सम्बन्दत्तिलेये नोक्कुडऩ् वरुन्दु किऩ्ऱदुम् ऒव्वॊऩ्ऱुम् ऎल्ला इन्दिरियङ्गळिऩ् सॆयलैच् चॆय्य आवलुडैयदु मायिरुक्किऩ्ऱबडियाले कण् ऎऩ्ऱदु ऎल्लावऱ्ऱैयुम् कुऱिप्पदागुमॆऩ्बदु ऎऩ् ऎऩ्ऱ सॊल्लिऩिऩ्ऱु तॊऩिप्पदागुम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र। मै आर् - अनदिन्द अलङ्कृतवाद करुवकण्णि-नीण वर्णवुळ्ळ नेत्रगळिन्द कूडिद, कमलमलमेल - तावरॆ हूविन मेलॆ वासमाडुव, शियाळ – पद्मवर्णॆयाद लक्ष्मीदेवियु, तिरु मार्विनिल् शेर्-वक्षस्थलदल्लि सेरुवन्तॆ तिरुमाले (व्यामोहवुळ्ळ) श्रीयःपतियादवने, वॆय् आर् सन्तापशक्तियिन्द कूडिद, शुगर्- ज्वालॆयुळ्ळ, आथि-चक्रवन, शरि - रेखारूपवाद सुळिगळुळ्ळ शब्द-शब्बवन्नू, एनु -धरिसिरुव, कैय्या-हस्तगळुळ्ळवने । उ-निन्नन्नु, र्ऎकण् नन्न कण्णुगळु, काण-सदादर्शन माडलु, 
+करुदुम्-आशसडु वुवु.
+
+ता॥ नीलाञ्जनालङ्कृतनयनॆयाद कमलवासिनियाद पद्म वर्णॆयाद लक्ष्मीदेवियु तन्न वक्षस्थलदल्लि सेरिरुवन्तॆ व्यामोह वुळ्ळ श्रीयःपतिये । शब्दचक्रगळन्नु हस्तगळिन्द धरिसिरुववने ! निन्नन्नु सदादर्शन माडलु नन्न कण्णुगळु आशॆपडुत्तिवॆ.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The Āḻvār longs to behold the grand assembly of the Divine Mother of exquisite charm and the powerful conch and discus on the Lord’s person, the former on His broad chest and the latter in His lovely hands.
+
+\(ii\) *The Divine Consort with coḻlyrium-dressed eyes*:
+
+It is imperative that Mahā Lakṣmī, the eternal Spouse of the Supreme Lord, the great intercessor between man and God, should always be in Conjunction with the Lord. The Divine Mother’s presence, beside the Lord, is necessary when the subject submits to His protection, so as to make him shed all fear of punishment at the hands of the strict and unrelenting judge and secure His succour, sure and certain, through the Mother’s recommendatory role. If, in the exercise of unbridled independence, the Lord, however, turned a deaf ear to the Mother’s entreaty, the beloved Spouse that she is, she unleashes her irresistible physical charms and casts a bewitching spell on Him; enthralled by her ravishing beauty, He then carries out her dictates, in full. Again, after the subject’s admission to the Lord’s sweet fold, the Mother’s presence is essential, so as to enable the subject to render the coveted service unto the Divine Couple. The enthralling charm of the Mother’s eyes being thus the main source of his sustenance, the Āḻvār naturally dwells on the beauty of Her eyes, right at the beginning of this song (as in the original text). The Mother’s dark eyes have a natural, built-in grace of their own and hardly need any make-up, by way of dressing them with collyrium, which is but an auspicious formality, gone through, as a matter-of-course.
+
+\(iii\) *Lakṣmī, the lotus-born of red complexion*: Emerging from the red lotus, the Divine Mother acquires its colour as well—“Padme sthitām padma varṇām”, as the Śrī-Sūkta says. The lotus-born Lakṣmī found even the lotus petals, known for their softness, a little too hard for her tender feet and chose to get herself lodged on the Lord’s winsome chest. It is indeed a case of mutual attraction, the Lord succumbing to the Mother’s charms and the latter, in turn, getting intoxicated by the Lord’s exquisite Form. As Nampiḷḷai would put it, the Mother feels drawn to the lovely conch and discus, gracefully held by the Lord, in His hands, even as the Lord is attracted by the lotus flower held by the Mother.
+
+\(iv\) Instead of saying straightaway that he pines for the Lord’s presence in sweet conjunction with the Divine Mother and the lovely weapons, the Āḻvār says that his eyes long to behold Him. This is like the hungry beggar pleading for the appeasement of his child’s hunger first.
 </details>
 </details>

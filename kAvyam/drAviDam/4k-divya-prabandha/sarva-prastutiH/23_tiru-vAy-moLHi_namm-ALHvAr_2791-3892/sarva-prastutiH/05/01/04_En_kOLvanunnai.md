@@ -39,6 +39,24 @@ O Kaṇṇan, take away my sins, call me and give me your grace:
 
 ’निन्नन्नु बिट्टु एनन्नु कैगॊळ्ळबल्लॆ’ ऎम्ब मातुगळन्नुआडियू सह, बलु कॆट्ट कपटि नानु. मनस्सन्नु बलगॊळिसि, कण्णीरु सुरिसि, निन्नल्लि दृढवागि इरिसिये नन्न प्राणवन्नु नीगलारॆ. नन्नल्लिन कॊळॆयन्नु तॊडॆदुहाकि, नन्नन्नु कूगि करॆदु कृपॆमाडु अत्याकर्षकने. 
 </details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Oh Kaṇṇā, I, a terrible thief, uttered words insincere  
+That I would think of none but you and now, may I implore  
+That you do forcibly reclaim my wayward mind with its woeful tears  
+And fix it on you besides ridding me of nescience dark  
+And lifting me up to you, away from the mesh intricate  
+(Of worldly life), whence my soul I am unable to extricate.
+
+### Note
+
+There are two ways of appreciating the genesis of this song. The first is: “My Lord, You have no doubt redeemed my mind but I am still apprehensive of slipping back to my old ways, because of the impact of this material body and the mundane surroundings. I, therefore, pray that you be pleased to steer me clear of the material contacts and lift me up to your feet in Heaven”. The other elucidation is: In the preceding song, the Alvar declared that he had attained the Lord from whom he could not be separated any more. But that was only a mental appreciation while the Āḻvār longed for physical contact as well and actually held out his hand to clasp the Lord. The Lord could not be got hold of physically and the Āḻvār was quick to realise that it was not possible because of his material shackles. Hence, he prays unto the Lord to cut these out and make him stay at His feet for ever.
+
+*Terrible thief*: The Āḻvār played the thief in two ways: While he was actually steeped in sensual pleasures, he addressed the Lord, professing great piety, that he thought of none but Him and things of that sort. Again, by holding himself as the Master of his soul which actually vested in the Lord, he had committed theft, a serious one, at that. The magnitude of a theft is determined by the value of the thing stolen and the rank and eminence of its owner. Seeing that the Jiva (Individual Soul) is the coveted possession of the Supreme Lord, the theft committed by the Āḻvār is terrible indeed.
+
+It is indeed a very difficult task to wean the mind away from its escapades and ungodly pursuits and the Āḻvār has given it up, as one much beyond his capacity. Only the Almighty Lord could do it and hence His intervention has been sought.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३२३६ - ०४</summary>
@@ -81,7 +99,7 @@ O Kaṇṇan, take away my sins, call me and give me your grace:
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
 
@@ -102,6 +120,7 @@ O Kaṇṇan, take away my sins, call me and give me your grace:
 [^1_4_7]: प्रपत्तिम् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
 
@@ -110,7 +129,6 @@ O Kaṇṇan, take away my sins, call me and give me your grace:
 
 + 'प्रभो ! मैं आप को छोड़कर, क्या अन्य फल को स्वीकार करूंगा' यह, वाणी से कहता हुआ भी, वंचक स्वभाव वाला में, विषयान्तर में आसक्त मन को उधर से लौटाकर, विषय के अलाभ से उत्पन्न आँसू को पोंछकर उसे ( मन को ) आप में निरन्तर लगाकर, अपनी आत्मा को छुड़ा नहीं पा रहा हूँ । हे कृष्ण ! मेरे प्राकृत शरीर सम्बन्ध को छुड़ाकर अपने श्रीचरणों में बुलाने की कृपा कीजिये ॥ ४ ॥
 
-</details>
 </details>
 </details>
 

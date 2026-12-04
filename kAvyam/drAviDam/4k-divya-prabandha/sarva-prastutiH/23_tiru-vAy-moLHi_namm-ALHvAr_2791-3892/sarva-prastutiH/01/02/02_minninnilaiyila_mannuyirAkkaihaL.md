@@ -29,6 +29,16 @@ If you know this, you will only think of him, the everlasting one:
 
 मिञ्चिन स्थितियल्लि इल्लदॆ, निलुकडॆयागिरुव आत्मदेहगळु ऎन्दु हेळुवुदन्नु नीवे स्वल्पयोचिसि \(गमनिसि\) नोडि. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+नित्यस्याप्यात्मनो देहास्तटितोऽप्यतिनश्वराः । अत एव स्वयं यूयं नित्यं स्मरत माधवम् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+You will do well to pause for a while and discover for your selves that the bodies the souls get into [and look upon as the media for the enjoyment of sensual pleasures] last no more than the (fleeting) lightning.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_२८०३ - ०२</summary>
@@ -92,7 +102,7 @@ If you know this, you will only think of him, the everlasting one:
 (ऎऩ्ऩुमिडत्तु) भगवद्गुणङ्कळैप् परिच्छेदिक्किलुम् परिच्छेदिक्कप् पोगादायिऱ्ऱु दोषप्परप्पु। इव्विडैयाट्टत्तु ऎऩ्ऱबडि। (इऱै युऩ्ऩुमिऩ्) इदिले अल्बत्तै आरायुङ्गोळ्। (नीरे) इदुदऩक्कु ऒरु प्रमाणापेक्षैयुम् इल्लै। सदाचार्योबतेशमुम् वेण्डा।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
 
@@ -109,6 +119,7 @@ If you know this, you will only think of him, the everlasting one:
 [^2_2_1]: "आत्मना दृढ-सम्बद्धा देहाः, यद्वा नित्यात्म-वस्तु गृहीता" इत्य् अर्थः इति मूलानुसारी पाठः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
 
@@ -116,7 +127,6 @@ If you know this, you will only think of him, the everlasting one:
 
 + नित्य आत्मा द्वारा स्थिरत्व बुद्धि से परिगृहीत ये शरीर, बिजली के समान अस्थिर है; यह आपलोग ही जरा विचार कर देखो ॥ २ ॥
 
-</details>
 </details>
 
 <details><summary>Rangaswami - ईडु (en)</summary>
@@ -199,5 +209,13 @@ In the first verse of this decade, Nammāḻvār advises us, ‘by leaving out t
 इप्पाट्टाल् ऎल्ला ऐच्वर्यत्तिऱ्कुम् ऎल्ला तोषङ्गळैयुम् कुऱित्तदाम्। अवऱ्ऱिऩ् सङ्ग्रहमावदु - 'दुःखमूलं दुःखमिश्रं दुःखोदर्कम् अथास्थिरम् । अल्पं देहात्मधीमूलं दायप्राप्तविरोधि च ॥ ऎऩ्ऱवाऱामॆऩ्ग। (२)  
 ==
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति उयि‌-आत्मनिगॆ, र्म-भोग्यवागि तोरुत्तिरुव, आक -शरीरगळु, र्म- मिञ्चिगिन्त, निलै इल-अस्थिरवादुवु; ऎन्नुम् इडत्तु-ऎन्दु हेळबेकागिरुवल्लि, नीरे नीवुगळे, इ - सर्वेश्वर नन्नु, उर्मि-स्मरिसिरि, 
+-(11 2-eu-x) 
+नित्यस्याप्यात्मनो देहाटितो७ष्यतिनश्वरः । 
+आत एव स्वयं यूयं नित्यं स्मरत माधवम् ॥ ता॥ नित्यनाद आत्मनिगॆ भोग्यवागि तोरुत्तिरुव प्राकृतशरीरादि गळु मिञ्चिगिन्तलू अति सरवादुदरिन्द इदन्नु नीवे चॆन्नागि परि शीलिसि भगवत्स रणवन्ने माडिरि.
 </details>
 </details>

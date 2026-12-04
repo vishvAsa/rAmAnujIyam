@@ -34,6 +34,23 @@ He has entered my heart:
 
 नन्न सॊबगिन तावरॆयन्तॆ कण्णुळ्ळवनु, अत्यल्पवाद अवकाशवू\(स्थळवू\) हॊरबीळद हागॆ ऎल्ला लोकगळन्नू ऒन्दे समनागि, भद्रवागि, नुङ्गि हाकि, नन्नल्लि प्रवेशिसिदनु. प्रवेशिसिद बळिक, बलु हॆच्चाद \(परिपूर्णवाद, अतिशयवाद\)ज्ञानद प्रवाहवाद तेजस्सिन दीपवागि \(साधनवागि\), सन्देहविल्लदन्थ अमृतवागि, ऎत्त कडॆयू तिरुगु नोटवन्नरियदन्तॆ इद्दानॆ.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+द्वितीयशतकम् ।  
+द्वाऽपि नहि त्यजेद्वहिरहो ! लोकानशेषान् वहन् स्वस्मिन्नेव किल स्वयं मयि विशन् ज्ञानप्रभाभास्वरः । तेजोराशिरुदार सद्गुणानिधिर्दिव्यामृतात्मा हरिः  
+पद्माक्षो मम नायको ऽन्यपरतां सन्त्यज्य मय्बास्थितः ||
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+With all the worlds in His stomach, neatly compressed  
+(And all His regal duties, duly disposed)  
+The resolute Lord has got inside me and thus transposed,  
+His radiant Knowledge, in spate, shines forth like the lamp bright;  
+Feeling firm and secure, with the assurance from me got,  
+My nectar, the lotus-eyed Lord, sees not This side or that (and is in me so rapt).
+</details>
 </details>
 
 <details><summary>मूलम् - DP_२९५७ - ०२</summary>
@@ -100,7 +117,7 @@ He has entered my heart:
 (ऎङ्गुम् पक्कनोक्कऱियाऩ्) “आऴ्वार्बक्कल् इवऩुक्कुण्डाऩ अदि मात्रप्रावण्यत्तैत् तविर्क्कवेणुम्” ऎऩ्ऱु नाय्च्चिमार् तिरुमुलैत् तडत्ताले नॆरुक्किलुम्, अवर्गळ् पक्कल् कण्वैक्कमाट्टुगिऱिलऩ्। इङ्गे, आळवन्दार्क्कुक् गुरुगैक्कावलप्पऩ् अरुळिच्चॆय्ददाग अरुळिच्चॆय्युम् वार्त्तै – “अप्पऩ् श्रीपादत्तिलेऒरु रहस्यविशेषमुण्डु” ऎऩ्ऱु मणक्काल्नम्बि अरुळिच्चॆय्य, अदु केट्कवेणुम् ऎऩ्ऱु आळवन्दारुम् ऎऴुन्दरुळ, कङ्गैगॊण्ड सोऴबुरत्तेऱ, अप्पऩुम् अङ्गे ऒरु कुट्टिच्चुवरिले योगत्तिले ऎऴुन्दरुळियिरुक्क, ‘इवरै समाधिभङ्गम् पण्णवॊण्णादु’ ऎऩ्ऱु सुवरुक्कुप् पुऱम्बे पिऩ्ऩे निऱ्क, अप्पऩुम् योगत्तिले ऎऴुन्दरुळियिरुक्किऱवर् तिरुम्बिप्पार्त्तु, “इङ्गुच् चॊट्टैक् कुलत्तिल् आरेऩुम् वन्दारुण्डो?” ऎऩ्ऱु केट्टरुळ, “अडियेऩ्” ऎऩ्ऱु आळवन्दारुम् ऎऴुन्दरुळिवन्दु कण्डु, “नाङ्गळ् पिऩ्ऩे तॆरियादबडि निऱ्क, इङ्ङऩ् अरुळिच्चॆय्गैक्कु हेतुवॆऩ्?” ऎऩ्ऩ, “नाऩुम् ताऩुमाग अनुभवियानिऩ्ऱाल्, पॆरियबिराट्टियार् तिरुमुलैत् तडत्ताले नॆरुक्कियणैत्तालुम् अवळ् मुखङ्कूटप् पाराद सर्वेश्वरऩ्, ऎऩ् कऴुत्तै अमुक्कि नालुमूऩ्ऱुदरम् अङ्गे ऎट्टिप्पार्त्ताऩ्; इप्पडि अवऩ् पार्क्कुम्बोदु सॊट्टैक् कुडियिले सिलर् वन्दारुण्डागवेणुम् ऎऩ्ऱिरुक्कवेणुम् ऎऩ्ऱिरुन्देऩ् काणुम्” ऎऩ्ऱु अरुळिच्चॆय्दार्। (ऎऩ् पैन्दामरैक् कण्णऩे) ‘आडियाडि’यिल् (²–⁴) आऱ्ऱामैयाल् वन्द ताबमुम् तीर्न्दु तिरुक्कण्गळुम् कुळिर्न्ददु।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
 
@@ -126,6 +143,7 @@ He has entered my heart:
 [^6_2_6]: भगवति ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
 
@@ -133,7 +151,6 @@ He has entered my heart:
 
 + भगवान् ने अतिसूक्ष्म एक भी पदार्थ बाहर न रह जाय उस प्रकार सम्पूर्ण लोकों को एक साथ अपने भीतर स्थापित कर, मेरे अन्दर निस्वार्थ प्रवेश किया। इसके बाद आप, अत्यधिक विकसित ज्ञान प्रवाह युक्त हो, प्रकाशमय दीपक की भाँति चमकते हुए, निर्भय अमृत के समान अति- भोग्य होकर, अपने मनोहर कमल सदृश नेत्रों के द्वारा अनन्यभाव से मेरा ही अनुभव कर रहे हैं ॥ २ ॥
 
-</details>
 </details>
 </details>
 
@@ -178,5 +195,24 @@ He has entered my heart:
 सिक्कॆऩ-विरैवाग अल्लदु उऱुदियाग; इदु विऴुङ्गि, पुगुन्दाऩ् ऎऩ्ऱविडम् सेरुम्। तऩ्ऩुळ्ळे युलगुगळ् ऒक्कवे विऴुङ्गि ऎऩ्ऱदऱ्कु तिरुवयिऱ्ऱिल् ऎल्लाम् वैत्तुक् कॊण्डु ऎऩ्ऱ पॊरुळ् सिलर् सॊल्लुवर्। अच्चॊऱ् पॊरुळै अव्वाऱे कॊण्डाल् प्रळयत्तैच् चॊऩ्ऩदाम्। प्रळयमात्तिरत्तैच् चॊऩ्ऩालुम् स्रुष्टि स्त्तिदिगळैयुम् सेर्त्तुक् कॊळ्वदॆऩ्बर्। ऎदऱ्कु इन्दप् पिरयासै? ऎल्लावऱ्ऱैयुम् अऴित्तुविट्टो आऴ्वार् तिरुवुळ्ळत्तिले पिराऩ् पुगुन्ददु? आगैयाल् मऱ्ऱ ऎल्ला उरैगळिलुम् कॊण्डबडि तऩ्ऩुळ्ळे ऎऩ्बदऱ्कु तऩ् सङ्गऱ्पत्तिले ऎऩ्ऱु ऎङ्गुम् पॆरुम्बालुम् कॊळ्ळुम् पॊरुळे तगुम्। 'तऩ् सङ्गऱ्पत्ताल् अन्दन्द कालत्तिल् अददु नडक्क एऱ्पाडु सॆय्दुविट्टु' ऎऩ्ऱबडि। ईट्टिलुम् इव्वाऱे उरैयिट्टदु काण्ग। इदऱ्कु इरुवगैयागप् पॊऴिप्पुरैयिल् करुत्तुरैत्तदु कॊळ्ग। पुगुन्दाऩ् ऎऩ्बदै विऩैमुऱ्ऱाक्कि तामरैक्कण्णऩ् ऎऩ्बदै ऎऴुवायाक्कलाम्। आगरत्तिल् अदै ऎऴुवायागक् कॊळ्ळविल्लै आदलाल् पुगुन्दाऩ् ऎऩ्बदै ऎऴुवायाक्कुवदिल् आगरम् मुरण्बडाददाल् अव्वाऱे उरैत्तदु। ऎङ्गुम् पक्क नोक्कऱियाऩ्। नोक्कु अऱियाऩ्- नोक्कऱियाऩ्। नोक्क अऱियाऩ् ऎऩवुम् पिरित्तुरैप्पर्। च्वेद त्वीबत्तिल् ऎम्बॆरुमाऩै सेविक्क नारद महर्षि पोयिरुन्द पोदु अवर्बक्कल् नोक्किऩ्ऱि अङ्गुळ्ळारिडमे अवऩ् कण्गळै वैत्तिरुन्ददु पोल् आऴ्वारिडमे वैत्तिरुन्दबडि, नरसिङ्गऩाय् अवदरित्तु इरणियऩै वदै सॆय्दिरुन्दबोदु, 'दनुजडिम्भदत्तस्तना सरोजसदृशा दृशा समुदिताकृतिः' ऎऩ्ऱबडि प्रह्लादाऴ्वाऩैये तिरुक्कण्गळ् नोक्कियिरुन्ददु पोलुमायिऱ्ऱु इदु। अदऩालल्लवो पिरमऩ् मुदलाऩोर् सिङ्गप् पिराऩैयणुगप् पिराट्टियैप् पुरुषगारमाग वरित्तुम् पिऱगु प्रह्लादाऴ्वाऩैये पुरुषगारमाक्किऩर्। इवळ् पक्कम् नोक्किरामल् अवऩैये कण्डिरुन्ददाल् अवऩे मुऩ् निऩ्ऱु ऎम्बॆरुमाऩै इरङ्गच् चॆय्य वेण्डियदायिऱ्ऱु।  
 पक्क नोक्कऱियाऩ् ऎऩ्ऱविडत्तिले नमदु मुऩ्ऩोरिडत्तिले ऎम्बॆरुमाऩ् पक्क नोक्कऱिन्दिरुन्ददॊऩ्ऱै ऎडुत्तुक् काट्टुवर्। नादमुऩिगळिडत्तिल् योग रहस्यम् कऱ्ऱु योगाप्यासम् सॆय्दु वन्द कुरुगैक्कावलप्पऩिडत्तिल् सिल रहस्यङ्गळै अऱिय मणक्काल् नम्बिगळ् ऎऩ्ऱ श्रीराममिच्ररागिऱ तम् आसार्यर् मूलम् तॆरिन्दु सॆऩ्ऱ आळवन्दार्, अवर् योगाप्यासम् सॆय्युम्बोदु इडैयिल् पङ्गम् विळैक्कलागादॆऩ्ऱु अरुगिल् कुट्टुच्चुवरिऩ् मऱैविले तम्मोडु वन्दारुडऩ् सेर्न्दु सत्तमिऩ्ऱि निलामिऱ्क, सिल निमिषङ्गळिले कुरुगैक्कावलप्पऩ् योगत्तै निऱुत्ति, 'इङ्गुच् चॊट्टैक् कुलत्तिऩर् ऎवरेऩु मुळरो' ऎऩ्ऱऩर्। उडऩे आळवन्दार् अरुगिऱ् सॆऩ्ऱु अडियेऩॆऩ्ऱु तॆरिवित्तुक्कॊण्डु, इदु ऎव्वाऱु अऱियप्पॆऱ्ऱदॆऩ्ऱु विऩव, अवर् अरुळिऩदाग ईट्टिलुळ्ळ वाक्यम्। 'नाऩुम् ताऩुमाग अऩुबविया निऩ्ऱाल्, पॆरिय पिराट्टियार् तिरुमुलैत्तडत्ताले नॆरुक्कि अणैत्तालुम् अवळ् मुगङ्गूडप् पाराद सर्वेच्वरऩ् ऎऩ् कऴुत्तै अमुक्कि नालु मूऩ्ऱु तरम् अङ्गे ऎट्टिप् पार्त्ताऩ्। अदऩाल् सॊट्टैक् कुडियिले सिलर् वन्दारुण्डाग वेण्डुमॆऩ्ऱिरुन्देऩ् काणुम्" ऎऩ्ऱदु। नादमुऩिगळ् कुलत्तिऱ्कुच् चॊट्टैक् कुलमॆऩ्ऱु पॆयर्। (२)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र श्रीदु ओ‌-अत्यल्पवाद, इडमुम्-स्थलवू सुस्पडा- हॊरगॆ आगदन्तॆ, उलकुर्क-लोकगळन्नु, तन्नु तन्नॊळगे, ऒक्क- समवागि, विऎ-अडगिसिकॊण्डु, शिक्कन-दृढवागि (स्थिरवागि), पुकु ना(नन्नॊळु) प्रवेशिसिदनु; पुकुनदर्पि प्रवेशिसिद अनन्तर, मिक्क-अपारवाद, नवॆ-ज्ञानपूर्तियॆम्ब शुडर्- तेजो मयवाद, एळक्काय् ज्योतिरूपनागि, तुळक्कवर्-कम्पवु (चां चल्यवु, अडु-होगि, अमुदमाय्-अमृतदन्तॆ भोग्यतवनागि, र्ऎ-नन्न, पै-रमणीयवाद, तामरै - तावरॆ हूविनन्तॆ इरुव, कण्ण-कण्णुगळुळ्ळवनु, ऎष्टु म्-ऎल्लियू पक्क-पार्श्वदल्लि नोक्क-नोडलु, अर्या-शक्तनल्ल (नन्नन्नु बिट्टु, इन्नु याव कडॆगू दृष्टियुळ्ळवनल्ल.) 
+3
+
+ता॥ सप्तलोकगळन्नू तन्नॊळु अडगिसिकॊण्डु नन्नॊळु दृढ वागि प्रवेशिसिद भगवन्ननु हीगॆ प्रवेशिसिदमेलॆ दिव्यतेजोमय नागियू, ज्ञानप्रभाभास्वरनागियू, कम्प्यनागियू, निरतिशया नन्नामृतस्वरूपनागियू प्रकाशिसुत्त, रमणीयवाद तन्न दिव्य नेत्रारएगळॆन्द नन्नन्ने कक्षिसुत्त अन्यत्र दृष्टिये इल्लदॆ नित्य सन्नुष्टनागिद्दानॆन्दु भाववु.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) In the original text of this stanza, mention has been made of the Lord having gulped down all the worlds and kept them secure in His stomach, before entering the Āḻvār’s body. What the poet intends to say is that the Lord attended not only to this particular duty but all His other regal duties, as well, so that, once He enters the Āḻvār’s body, His rapport with the Āḻvār may go on undisturbed, unlike the worshipper, ostensibly in front of the Deity in the Sanctum Sanctorum, but anxious, all the time, about the safety of the pair of new Sandals, left by him at the temple gate.
+
+\(ii\) The Knowledge of the Omniscient Lord is said to have acquired new dimensions after His entering the Āḻvār’s body and thus shines with extra brilliance.
+
+And then, so completely rapt and engrossed with the Āḻvār is the Lord that He wouldn’t turn His attention elsewhere, not even when Lakṣmī, the Lord’s favourite spouse, puts her fair arms round His neck and draws Him extremely close to her breast. The following anecdote is very apt and can easily drive home the point.
+
+\(iii\) On being informed by his preceptor, Maṇakkāl Nampi (Śrī Rāma Miśra), that one Kurukaikkāval Appaṉ had a Yogic secret to communicate, Āḷavantār (Yāmuna) journeyed all the way to Kaṅkaikoṇṭa-Cōḻapuram, to meet the said Yogi. As Appaṉ was seated, deeply engrossed in Yoga, facing a wall, Aḷavantār dared not disturb the Yogi and kept himself behind, at some distance. Lo! Appaṉ suddenly turned round and enquired whether some one belonging to the ‘Coṭṭai’ clan was standing behind. While humbly introducing himself as one of the said pedigree, Āḷavantār begged the Yogi to disclose how the presence of one staying well behind was at all perceived. Appaṉ revealed that, while holding a rapport with him, the Lord would not allow Himself to be disturbed by any one including His alluring and most-beloved spouse, Lakṣmī, and yet, pressing his neck, the Lord turned round, thrice or four times, in the hind direction. The Yogi was well aware that such an extra-ordinary preference was shown by the Lord only to members of the ‘Coṭṭai’ family and hence his enquiry, as above. Āḷavntār was the grandson of Śrīmaṉ Nāthamuṉi of ‘Coṭṭai’ pedigree (the family name). This shows that next to Nammāḻvār, affection of such great magnitude was lavished by the Lord, only on Śrīmaṉ Nāthamuṉi and his descendants.
 </details>
 </details>

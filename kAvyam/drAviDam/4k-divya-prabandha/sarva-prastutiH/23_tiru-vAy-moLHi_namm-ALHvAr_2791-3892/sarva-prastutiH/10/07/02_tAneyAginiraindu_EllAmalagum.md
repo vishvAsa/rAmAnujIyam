@@ -33,6 +33,24 @@ He swallowed all my life and went away.
 
 हिन्दॆ गीतॆयल्लि “ज्ञानी तुआत्मा’ ज्ञानी भक्तने ननगॆआत्मा. ऎन्दु हेळिदन्तॆ, तनगॆ आत्मा वागि, नन्नन्नु तन्नआत्मावागि ऎणिसि, पूर्णवागि अनुभविसिबिट्टनु. इदन्नु ताने माडिदुदागियू अदरिन्द ताने परिपूर्णनादवनन्तॆयू भाविसिद्दानॆ. ऎल्ला लोकगळिगू, ऒडॆयनागिद्दु, अम गळल्लिरुव ऎल्लाप्राणिगळल्लू आत्मावागिद्दु, अमगळन्नु नियन्त्रिसुव, आळुवसर्वेश्वरनागिरुम दू, अवन लीलॆये. नानु ऎम्ब वस्तुवू ताने आगि, नन्नन्नु परिपूर्णनागि अनुभविसियू, तृप्ति हॊन्दलिल्ल. लीलाविभूतियाद ई संसारक्कू, नित्यविभूतियाद वैकुण्ठक्कू स्टामियाद ताने नन्नॊळगू आत्मावागिद्दु, नन्न मातुगळन्नु ऒळगॊण्ड ई तिरुवाय्मॊऴियन्नु नन्निन्द हेळिसि द. इदु सालदॆम्बन्तॆ, अवनिगॆ नन्नमेलिरुव प्रीतियन्तॆ, ननगू अवनमेलॆ प्रीति उण्टागु वन्तॆ, ननगॆ, जेनन्नू, हालन्नू, कब्बिनरसवन्नू अमृतवन्नूकॊट्टु नन्नन्नु तनगॆ भोग्यवागु वन्तॆ, सिहियागिसिबिट्ट. इष्टॆल्ला आदमॆलॆये तिरुमालिरुंशोलैयल्लिरुमदु सफलवादन्तॆ ऎन्दु ऎणिसिद्दानॆ.” ऎन्दु आऴ्वाररु स्वामियु तन्नॊळगिरुमदन्नु अनुभविसुत्तारॆ.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+भक्तान् विलोक्य सजलो जलदः प्रहृष्टो नारायणस्य गगने ननु पूर्णकुम्भैः । सौवर्णकैर्कसति ! गर्जति चाब्धिमाला ! लोका भजन्ति गिरिभिर्दिवि तोरणैस्तान् ॥  
+३ तोलुदनरुलकर्क-  
+चिक्रान्तभूमिवलयस्य हरेस्तु भक्तान् धूपैश्च पुष्पसहितैः परितोऽर्चयन्तः । लोका उपर्यथ परं पदमेव गन्तुं मार्गोऽयमित्यपि मुदा मुनयोऽपि चाहुः ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Me the Lord did, in full, consume  
+And now full has He become;  
+The inner soul of worlds and beings, one and all  
+Stands now transformed into me, I do fed,  
+He lauds Himself thro’ me and sweet unto me  
+Like candy and nectar, milk and honey,  
+Lord of Tirumāliruñcōlai He has now become.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८५० - ०२</summary>
@@ -58,7 +76,7 @@ He swallowed all my life and went away.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
 
@@ -82,6 +100,7 @@ He swallowed all my life and went away.
 [^7_2_star]: निवृत्त इति मूलानुसारि-पाठः ।
 [^7_footnote_x]: सूरेर् भोग्यत्व-प्रकारः । 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
 
@@ -89,7 +108,6 @@ He swallowed all my life and went away.
 
 + परमात्मा मेरी आत्मा का परिपूर्ण उपभोग करके प्रधान बनकर, समस्त लोक और वहाँ निवास करने वाले मनुष्यादियों के अन्तर्यामी होकर तत्तत्पदार्थरूप भी स्वयं बन गये । अहं शब्दवाच्य भी ( अहं शब्द से कही जाने वाली मेरी आत्मा भी) स्वयं ही बनकर, ( मुझे माध्यम बनाकर ) स्वयं ही अपनी स्तुति करने वाले भगवान्, मेरे लिये मधु, दूध, शक्कर एवम् अमृत के समान सर्वविध भोग्य बने हैं । तथा तिरुमालिशोलै दिब्यदेश के स्वामी होकर वे कृतकृत्य हो गये । (स्तुतिकर्ता और स्तुत्य, तथा भोक्ता और भोग्य भी स्वयं बन गये) ॥ २ ॥
 
-</details>
 </details>
 </details>
 
@@ -129,5 +147,25 @@ He swallowed all my life and went away.
 निऩ्ऱु ऒऴिन्दाऩ् - इऩि ताऩ् सॆय्य वेण्डिय तॊऩ्ऱुमिल्लै। नाऩे ऎल्ला वुलगुक्कुम् उयिरुक्कुम् उयिरॆऩ्बदु सित्तित्तदु ऎऩ्ऱु त्रुप्तियडैन्दाऩ्।  
 ताऩे ऎऩ्ऱु तऩ् स्वरूबम् निलैत्तदुम्, निऱैन्दु ऎऩ्ऱु कुणविक्रह सत्तैयुम्, ऎल्ला इत्यादियाल् अन्दर्यामित्वागारम् पुष्कलमाग सित्तित्तदुम्, याऩॆऩ्बाऩागि ऎऩ्ऱु 'पूर्वोत्पन्देषु पूदेषूदेषु तेषु कलौ प्रबु: | अनुप्रविस्य कुरुदे यत्समीहिदमच्युद' ऎऩ्ऱबडि आऴ्वारिडम् विसेषमाऩ अनुप्रवेसमुम्, ताऩे तऩ्ऩै तुदित्तु ऎऩ्ऱु स्तवप्रिय : स्तव्य : स्तोदा ऎऩ्ऱ आगारङ्गळुम्, अदऱ्कुमेल् इव्वळवु आगारङ्गळोडे अवऩ् तऩ्ऩै इवरुक्कु पोक्यमाक्किऩमैयुम् तिरुमालिरुञ्जोलैयित्यादियाल् इन्द निलैयिल् इवरैक् कण्डु अवऩ् पूर्णबोक्तावाऩमैयुम् ; मुऱ्ऱुम् ऎऩ्ऱु इवर्बोल् इवर् करणगळेबरङ्गळुम् अवऩुक्कु पोक्यमाऩमैयुम्, उयिर् ऎऩ्ऱ सॊल्लाल् ‘ञाऩी त्वात्मैव मे मदम्' ऎऩ्ऱबडि अवऩ् इवरैत् तऩक्कु उयिराग पाविप्पदुम् पणिक्कप्पॆऱ्ऱऩ।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र। ऎ नन्नन्नु, मुख-समग्रवागि, उयिरुण्णॆ आत्म भोगवम्माडि, ताने आकि-ताने प्रधाननागि, निम्मन्नु- परिपूर्ण नागि, ऎल्ला उलकुम्-सकललोकगळू, उयिरुम्-सकलात्मवर्ग गळू, ताने आम्-ताने ऎम्बन्तॆ अवुगळिगॆ अनरात्मभूतनागि, यानर्न्या ताने आकि-नानॆम्ब वस्तुवू ताने आगि, तन्नॆ तन्नन्नु ताने तुदित्तु-ताने स्तोत्रमाडि, ऎनक्कु ननगॆ अदरिन्द उण्टाद, तेने-मधुवू पाले हालू, कन्नले - कब्बिनरसवू, अमुदे- अमृतवू आगि, तिरुमालिरुंशोलॆ कोने आकि - वनाद्रिय स्वामि यागि, निनु ऒटना-निन्तुबिट्टनु. 
+E 
+ස
+
+ता॥ भगवनु समग्रवागि नन्न आत्मभोगवम्माडि, तानॆ प्रधाननागि परिपूर्णनागि, सकल लोकगळू सकलात्मवर्गगळू ताने ऎम्बन्तॆ अवुगळिगॆ अन्तरात्मनागि, नानॆम्बवस्तुवू ताने आगि, तन्नन्नु ताने स्तोत्रमाडि, ननगॆ अदरिन्द भोग्यवाद मधु रे कुरसामृतरूपियागि, श्रीवनाद्रियस्वामियागि निन्तुबिट्टनु.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The Āḻvār finds that the Lord, Who mingled with him, completely displaced him and spread Himself out, in full, over the entire body of the Āḻvār; nay, He attained perfection and His sovereign stature only after this event. He could become God indeed only after the songs of His glory flowed from the sweet lips of the Āḻvār. It can be recalled that it is the Āḻvār who asserted the Supremacy of the Lord, vide II-2 and IV-10 of this hymnal.
+
+\(ii\) The present predicament, in which the Āḻvār, basically the Lord’s vassal, is being subserved by Him, has been aptly described by the great Nampiḻlai in his unique diction, as follows: Dislodged from his normal stance, the Āḻvār gropes in vain to get at himself; all that he could discover, in the process is that he is being carried aloft over the Lord’s head.
+
+\(iii\) The Lord is not merely the object of laudation but the very author of laudation, singing, as He does His own glory through the medium of the Āḻvār. If, in the endsong of each decad, it is said that it is Caṭakōpaṉ’s (Āḻvār’s) utterance, well, it is the Lord, Who made him say so.
+
+\(iv\) The Lord is exceedingly delicious to the Āḻvār, but instead of his drinking deep of that insatiable nectar, the Lord forestalled him and drank him up, leaving no trace of him behind.
 </details>
 </details>

@@ -38,6 +38,22 @@ he will have a reward that no one can obtain.
 
 हिन्दॊम्मॆ नरसिंहावतारवन्नु माडि, हिरण्यकशिपुविन शरीरवन्नु सीळिदवनु स्वामि. तन्नन्नु बिट्टु ऒन्दु क्षणवू अगलदन्तॆ नन्नन्नु माडि, "ननगे शेषनागि कैङ्कर्यगळन्नु माडु." ऎन्दुहेळि नन्नजन्मगळन्नु नीगि, तनगे दासनागिरुवन्तॆ नन्नन्नु इरिसिकॊण्डनु. दॊड्डवरिगॆ दास रागि, सेवॆमाडिदरॆ, असाध्यवाद प्रयोजनगळू नमगॆ सिगुववॆन्दु तोरिसि, आ कष्टवाद दारि यन्नु मैमेलॆरेखॆगळुळ्ळ, अनेक बायिगळुळ्ळ आदिशेषन मेलॆ तिरुवाट्टारिनल्लि मलगिरुव स्वामियु तोरिसिदनु
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+कैङ्कर्य सततं भवेदिति च तस्प्रत्यर्थि- जन्मापह-  
+इश्रीमान् भाति हिरण्यकासुर-तनुच्छेदी च शेषेशयः । सेवां प्राप्य परां तदा नरहरिर्भूत्वा च भक्तावनो यो वाट्टार नगरे ऽस्त्यसौ हि महतां सेवाफलं दर्शयन् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Blest am I with unremitting service unto the Lord,  
+Cut out from worldly bondage; my Sire who tore to shreds  
+Iraṇiyaṉ’s body as Ari of yore and does on serpent-bed  
+Now relax at Tiruvāṭṭāṟu, has indeed demonstrated  
+That by His sweet grace do accrue unattainable gains  
+Unto those that remain as vassals of the great ones.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८४७ - १०</summary>
@@ -63,7 +79,7 @@ he will have a reward that no one can obtain.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
 
@@ -81,6 +97,7 @@ he will have a reward that no one can obtain.
 महात्मनां संश्रयम् अभ्युपेतो नैवावसीदत्य् अतिदुर्गतो ऽपि [^6_10_1] ।" = महापुरुष-समाश्रयणे कृते, पश्चात् ते, स्वीकर्तुः नैच्यावलोकनं दीयमानस्य गुरुत्वस्यावलोकनं वा ऽकृत्वा दद्युर् इति लोक एवम् एकम् अस्ति ; तन् मद्विषये प्रादर्शयत् । प्रह्लादादीन् द्वारीकृत्य काव्यगानम् अकारयत् किम् ? ॥ १० ॥
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
 
@@ -88,7 +105,6 @@ he will have a reward that no one can obtain.
 
 + 'एक क्षण भी अलग हुए बिना निरन्तर सेवा करते रहो' यह कहकर प्रभु ने मेरी जन्म-परम्परा को छुड़ा कर (आज) नित्य कैंकर्य को स्वीकार किया; प्राचीन काल में उन्होंने नरसिंह रूप धारण कर हिरण्यकशिपु के शरीर को अनायास चीर डाला । तिरुवाट्टार दिव्यदेश में शेषशय्या पर शयन करने वाले स्वामी ने यह प्रत्यक्ष दिखा दिया कि महापुरुषों की सेवा करने पर, सेवक दुर्लभ फल प्राप्त कर सकता है ॥ १० ॥
 
-</details>
 </details>
 </details>
 
@@ -131,5 +147,23 @@ he will have a reward that no one can obtain.
 काट्टिऩऩ्।-इदऩिऩ्ऱु ऎऩक्कुत् तॆरिवित्ताऩ्  
 प्रह्लादाऴ्वाऩ्, 'न केवलम् मे पवदस्स राजऩ् स वै पलम्बलिनाञ्जे तरेषाम्', ऎऩ्ऱु हरिये पलिष्टऩ्। पलम् अळिप्पवऩॆऩ्ऱु अप्पऩुक्कुम् सॊल्लि उऱुदियाय् आच्रयित्तिरुन्दाऩ्। अप्पऩ् अवऩुक्कुच् चॆय्याद तीङ्गिल्लै। ऒरु तीङ्गुम् वरादबडि कात्ताऩ्। अव्वळवु मट्टुमा ! तीङ्गु विळैक्कुम् इरणियऩै इवऩ् केट्कामलिरुन्दबोदे किऴित्तॊऴित्ताऩ्। एऩ्? तऩ्ऩै प्रह्लादऩ् अण्डियिरुन्दाऩॆऩ्ऱु ताऩ् महाबुरुषऩागैयाले कात्ताऩ्। अदिऩिऩ्ऱे महदाच्रयणम् माबलऩैत् तरुमॆऩ्ऱु तॆळिन्देऩ्। पिऱगु ऎऩ्ऩिडमे अदु अवऩाल् काट्टप्पट्टदु। नाऩ् अवऩुक्के आट्चॆय् किऱवऩा यिरुक्किऱबडियाले अरुळ्बुरिन्दाऩ्। ऎऩक्कु इरणियऩायिरुन्ददु मऱुबिऱप्पे। अदऩाल् वरुम् तीङ्गॆल्लाम् तॊलैय अप्पिऱप्पैये अऱुत्तु पिरियादाट्चॆय्यॆऩ्ऱु उगन्दाऩ्। महदाच्रयणम् आट्पट्टवऩुक्के अनिष्टङ्गळ् इरुन्दाल् पोक्कि पॆरिय पलऩैयळिक्कुम्। अनिष्टम् ऒऩ्ऱुमिराविडिऩुम् अप्पलऩै अवसियम् अळिक्कुम्। इदऱ्कु उदारणम् वरिवाळर वागुम्। नित्यसूरियाऩ आदिसेषऩुक्कु अनिष्टम् वर इडमिल्लै। आच्रयित् तिरुन्दबडियाले महाबुरुषऩ् अवऩैत् तऩ्ऩुडऩ् पल वगैयिऱ् कलन्दु कळित्ते यिरुक्क अरुळ् पुरिन्दिरुक्किऱाऩ्। 'वेदाहमेदम् पुरुषम् महान्दमादि त्यवर्ण तमस: परस्तात्' सात्विग सीजऩ सार्व पौमऩॆऩवऱिन्देऩ्। विष्णु तर्मत्तिले क्षत्रबन्दु उबाक्कियाऩत्तिले, 'सोहम् प्रुसार्त्त: करुणाम् कुरु त्वम् संसारगर्दम् पदिदस्य विष्णो | महात्मऩाम् संस्रयमप् युबेदो नैवावसी तत्युदिदुर्गदोबि' ऎऩ्गिऱ च्लोगम् अऱिवित्त नीदि इदु
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र पिरियादु-अविच्छिन्नवागि, आळ्ळॆय ऎनु-सेवॆ माडु ऎन्दु हेळि, पिप्पु-जन्मपररॆयन्नु, अत्तु-छेदिसि, इरणियनै- हिरण्य कशिपुविन, आकम्-शरीरवन्नु, कीर्णा-सीळिदवनागि, वरि-रेखॆ गळन्नू, वाळवाय-कानियन्नू उळ्ळ, अरव मेल्- शेषरूपि याद शयनद मेलॆ, अ - अधिकवागि, आर्ण्णा - 
+* सेवॆयन्नु स्वीकरिसिदवनागि, अनु-आ हिरण्यासुरनिन्दप्रह्लादनु पीडिसल्पट्टाग, अरि आकि-नरसिंहरूपियागि, वाल्वा - तिरुवाल्टा स्वामियु, पॆरियाकु - महनीयरिगू, आ पट्टक्काल् - सेवॆमाडिदरॆ, पॆट्‌दपर्य-हॊन्दलु असाध्यवाद प्रयोजनगळन्नु, पॆम् आ-हॊन्दलु मार्गवन्नु कट्टि नने-तोरिसिदनष्टॆ 1
+
+ता॥ अविच्छिन्नवागि सेवॆमाडलु नम्म जन्मपरम्परॆयन्नु छेदिसि, हिरण्यकशिपु ध्वंसकनागि, शेषशायियागि, नम्म कैङ्करवन्नु 
+षष्ट दशक, 
+567 
+स्वीकरिसुव नरसिंहस्वामियागि, तिरुवाट्टा क्षेत्रदल्लि वासमाडु तिरुव भगवन्ननु महनीयरिगू असाध्यवाद मार्गवन्नु नमगॆ कैङ्करफलवागि तोरिसि अनुग्रहिसिदनष्टॆ !
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The Āḻvār’s great gains, far exceeding even the dreamiest of his expectations are: The Lord’s own utterance from His coral lips, inviting the Āḻvār to render unto Him unremitting service in close proximity and actually taking service from him; He has also halted the dreadful cycle of birth and death. Gains of this magnitude cannot be secured by one’s own efforts, however long and strenuous and only the Lord’s spontaneous grace, totally unrelated to one’s merit, can shower such immense benefits which the text of the song, as in the original, terms as the *attainment of unattainable gains*. And now, the Āḻvār even goes to the length of bringing within the purview cf this special category of gains, each one of the Lord’s past incarnations, as Ari [Naraśiṅga (Man-Lion) etc.] as if they were all directed towards salving the Āḻvār and catering to his exclusive enjoyment.
+
+\(ii\) It has been clearly elucidated in the episode of Kṣatrabandhu, occurring in ‘Viṣṇudharma’, how those blest by the ‘Mahātmās’, the great ones, are doled out rich benefits of rare magnitude. These mighty donors are not weighed down by considerations of either the pettiness of their recipients or the greatness of the benefits granted to them. In other words, these great souls do not shrink back and withhold their bounty, looking at the rich, intrinsic value of their gifts vis-a-vis the poor stature of the donees. As a matter of fact, even Prahlāda did not enjoy the proud privilege, conferred by the Lord on the Āḻvār, of singing ‘Tiruvāymoḻi’. Little wonder then, the Āḻvār deems it an unattainable gain attained by him, a rare piece of service, graciously assigned to him by the Lord.
 </details>
 </details>

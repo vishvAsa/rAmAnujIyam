@@ -31,6 +31,21 @@ He is the joy of seeing, tasting, hearing, touching and smelling:
 
 हाविन हासुगॆय मेलिरुववनिगॆ विधविधवाद आभरणगळिवॆ, हॆसरुगळिवॆ- विधविधवाद प्रकाशगळिन्द कूडिद रूपगळु गुणस्वभावगळु इवॆ. योचिसि ऎणिसि नोडिदरॆ, विविध रीतियल्लि नोडि, रुचिनोडि \(अनुभविसि\), केळि, माडि \(नडॆसि\), मूसिनोडि सुखवन्नू, ज्ञानवन्नू पडॆयुवन्थाद्दु आगिदॆ. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+दिव्यान्याभरणानि चाप्यगणितान्यस्यास्तिनामावलि - दिव्याचाप्यमिताऽस्ति रूपसरणिर्दिव्याऽप्यनन्ता हरेः । दिव्यं दृष्टिरुचिश्रुतिस्पृगुदितं प्राणेन्द्रियस्थं सुखं सर्वं चामितमेव शेषशयितुर्ज्ञानं च दिव्यं बहु ||
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+The Lord who on serpent bed reclines,  
+(Has acquired inside me dimensions new);  
+Were I to pause and examine His union  
+With me, an endless variety unto me He unravels,  
+Of jewels, Forms exquisite and how in me He revels  
+Thro’ the sensual channels many with appropriate Know-how.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_२९५० - ०६</summary>
@@ -95,7 +110,7 @@ He is the joy of seeing, tasting, hearing, touching and smelling:
 (पाम्बणैमेलाऱ्केयो) इवैयॆल्लाम् ऒरु विषयत्तिलेयुण्डाय् अनुभविक्कुम् ऎऩ्ऩुमिडत्तुक्कु उदाहरणम् काट्टुगिऱार्। स्पर्सेन्द्रियत्तुक्कु उण्डु; घ्राणेन्द्रियत्तुक्कु उण्डु; कण्णुक्कु इऩिदायिरुक्कुम्। इवै तॊडक्कमाऩवैयॆल्लाम् उण्डिऱे। पाम्बणै मेलाऱ्कु – पण्बॆण्णिल् – पल पलवेयाबरणम् इत्यादितॊडङ्गि, ओ! ऎऩ्ऱु अन्वयम्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
 
@@ -110,6 +125,7 @@ He is the joy of seeing, tasting, hearing, touching and smelling:
 [^5_6_1]: विषयशब्दः सर्वत्राध्याहार्यः, एतानि त्रीणि अन्यद्वयस्याप्युपलक्षणम् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
 
@@ -117,7 +133,6 @@ He is the joy of seeing, tasting, hearing, touching and smelling:
 
 + शेषनाग पर शयन करने वाले भगवान् के असंख्य आभूषण, असंख्य शुभ नाम और असंख्य प्रकाशमय अप्राकृत विग्रह हैं; तथा उनके प्रकारों का विवेचन करने पर वे, समस्त इन्द्रियों से अनुभव योग्य सुख स्वरूप एवं विभिन्न विषयों के ज्ञानों से युक्त हैं ॥ ६ ॥
 
-</details>
 </details>
 </details>
 
@@ -159,5 +174,12 @@ He is the joy of seeing, tasting, hearing, touching and smelling:
 तिरुमुडि मुदल् तिरुवडि वरैयिल् ऒव्वोरिडत्तिलुम् अणिय वेण्डुवऩवागैयाल् पलवाऩ आबरणङ्गळुमे पॊऩ्, मणि, मुत्तुक्कळिऩ् सेर्क्कैयिलुळ्ळ वेऱुबाट्टिऩालुम् उरुविऩ् वेऱुबाट्टिऩालुम् पलवागुम्। आबरणम् पलवागैक्कु अवऩदु पेर्गळ् पलवायिरुप्पदुम् कारणमाम्। कोविन्दऩ्, कोबीजनवल्लबऩ्, साणूरमर्त्तऩऩ्, सान्दीबनिसिष्यऩ्, रुक्मिणीगान्दऩ्, पार्त्तसारदि ऎऩ्ऱाऱ् पोऩ्ऱ तिरुनामङ्गळुक्कु एऱ्प कुणङ्गळुम् सॆयल्गळुम् अणिगळुम् वेऱल्लवो। इप्पडि केसव नारायणादि व्यूहान्दरङ्गळुम् राम क्रुष्णादि विबवङ्गळुम् मऱ्ऱुम् अवदारङ्गळुम् पऱ्पलवाऩ पडियाले आङ्गाङ्गु आयुदङ्गळ् आबरणङ्गळॆल्लाम् वॆव्वेऱागुम्। ऒव्वोर् अवदारत्तिलुम् अवऩ् तऩदु इन्दिरियङ्गळैक् कॊण्डु अऩुबविक्कुम् सिऱन्द पोक्य वस्तुक्कळाऩ पाल् तयिर् वॆण्णॆय् मुदलाऩवै पलवेयाम्। इव्वऩुबवङ्गळुक्काऩ पल ञाऩङ्गळ् पोले ऎप्पोदुम् सर्वज्ञऩाऩ अवऩुक्कु ऒळदार्य वात्सल्यादि मूलमाऩ सङ्गल्प्पादि ञाऩङ्गळुम् पऱ्पलवाम्। इदिल् ऎऩ्ऩ वियप्पु? अवऩुक्कु अणैयाय् विळङ्गुम् आदिसेषऩुक्कु आयिरम् तलैगळुम् अवऱ्ऱिऱ्केऱ्प आबरणङ्गळुम्, तलै मणिगळुम्, अऩन्दऩॆऩ्ऱ पॆयरैयुडैय अवऩदु कुणङ्गळुम्, योगम्, वैत्यम्, इलक्कणम्, सित्तान्द स्त्ताबऩम् इवऱ्ऱिऱ्काऩवैगळुम् मऱ्ऱुम् लक्ष्मण पलरामादिगळुमाऩ रूबङ्गळुम् ऎल्लाम् पऱ्पलवायिऩवे। इव्वळवु विसेषङ्गळुमुळ्ळ सोदिवडिवुगळॆल्लाम् ऎऩ्ऩोडु कलक्कुम्बडि इरङ्गिऩ इवऩदु विसेषङ्गळै ऎऩ्ऩाल् ऎण्णिच् चॊल्ल मुडियुमो ऎऩ्ऱबडि।  
 इऩ्बम् - सुगम्, ञाऩम् - ञाऩक् करुवियाऩ इन्दिरियम् ऎऩवुमुरैप्पर्। पोक्य वस्तुक्कळै आऩन्द सप्तत्ताऱ् सॊल्वदुबोल् इऩ्बम् ऎऩ्ऱ सॊल्लालुम् कॊळ्ळलामागैयाले आगरत्तिल् तिव्य पोक्यङ्गळैयु मॆऩ्ऱदु। तिव्य पोगङ्गळैयुम् ऎऩवुम् अङ्गे पाडमुण्डु। मेऱ्पासुरत्तिल् सॆयलैच् चॊल्वदाल् इङ्गे पण् पॆण्णिल् ऎऩ्ऱदऱ्केऱ्प कुणङ्गळै मुक्कियमागक् कॊळ्वदागैयाल्, इऩ्बम् ञाऩम ऎऩ्ऱ सॊऱ्कळ् कुणच् चॊल्लाग प्रसित्तङ्गळुमागैयाल् सुगम्, अऱिवु ऎऩ्ऱ पॊरुळे कॊळ्ळत्तगुम्। आगैयाल् अदैक्कॊळ्ग। (६)
 </details>
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The Āḻvār feels that the Lord, in union with him, is not satisfied with His assumption of a single form, a single set of jewels, a single method of enjoyment of the Āḻvār through the senses of seeing, smelling etc, or single type of knowledge bin wants to enjoy the Āḻvār in myriad ways, employing different techniques, assuming different forms, displaying different sets of jewels, so on and so forth.
+
+\(ii\) As Nampiḷḷai puts it, the Lord wants to enjoy the Āḻvār, assuming many forms, as Sage Śaubhari did, with regard to his umpteen wives. The Lord exhibits the same ardour iṇ His enjoyment of the Āḻvār as the emancipated soul does, on reaching Heaven, for enjoying the Lord.
 </details>
 </details>

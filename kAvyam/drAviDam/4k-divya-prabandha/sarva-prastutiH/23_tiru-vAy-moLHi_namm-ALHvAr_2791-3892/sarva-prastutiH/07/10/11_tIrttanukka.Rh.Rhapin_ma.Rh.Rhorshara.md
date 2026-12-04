@@ -34,6 +34,20 @@ and tell their dear wives about them.
 
 ई हत्तु पद्यगळ तिरुवाऱन्विळै ऎम्ब दिव्यक्षेत्रवन्नु कुरितु आऴ्वाररु हाडिद पाशुरगळ फलश्रुतिइदु. ई ऊरिनल्लि नॆलॆसिरुव स्वामिगे तानु शेषनॆन्दु आऴ्वाररु मनगण्डिद्दारॆ. आ स्वामियो परमपवित्रनु. अवनन्नु मनदल्ले पूजिसिहाडि, अवनिगे शेषनागिद्दरिन्द तानू पावननादॆ ऎन्दु आऴ्वाररु हेळुत्तिद्दारॆ. अवनन्नाश्रयिसिदमेलॆ तनगॆ बेराव उपायवू बेकिल्लवॆन्दु नमगे हेळुत्तारॆ. अदे ई हत्तु पद्यगळ सार. अदनन्नु अरितु दिनवू हाडुववरु देवतॆगळिगू, नित्यसूरिगळिगू प्रियरागुवरन्तॆ. आ देवतॆगळु तम्म पत्नियरिगॆ इवरन्नु तोरि सि अवरन्नु हॊगळुवरन्तॆ. इवरे महात्मरु पावनरु ऎन्दु अवरन्नु कॊण्डाडुवरन्तॆ. नावू ई पद्यगळन्नुहाडि देवतॆगळ प्रीतिगू, तिरुवाऱन्विळै ग्रामदल्लि नॆलॆसिरुव स्वामिय अनुग्रहक्कू पात्ररागोण.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+तीर्थं तं शरणं गतो७ सततं! नान्यं किलेति स्वयं तीर्थस्यॆव परस्य दास्यनिरतो विष्णतारिर्मुनिः । तीर्थप्रायमिदं सहस्रमकरोद्दि व्यं पठह ये तच्छेदं दशकं स्तु वन्नि किल र्ता देवा"देवीः प्रति ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Unto their spouses shall ever say the Celestials in Heaven,  
+That those well-versed in these songs ten  
+Out of the immaculate thousand of Kurukūr Caṭakōpaṉ,  
+Dedicated to the immaculate Lord, as the sole Means  
+Are indeed very pure, entitled to great reverence.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३५६२ - ११</summary>
@@ -83,7 +97,7 @@ and tell their dear wives about them.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
 
@@ -101,14 +115,6 @@ and tell their dear wives about them.
 
 [^10_11_1]: "तिरुवेलिकूत्तेरिक्कै" इति नामक-परकाल-प्रबन्धः।
 [^10_11_1_2]: श्रीगोष्ठीपुरस्थितो भगवान्।
-
-</details>
-
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
-
-भावार्थ — उपसंहार में, इस दशक का अभ्यास करने में समर्थ भक्तजन, असंकुचित ज्ञानवान् नित्यसूरियों के प्रशंसापात्र बनेंगे; इस विषय का वर्णन किया जा रहा है ।
-
-+ परम पवित्र भगवान् का अनन्य भक्त होने के बाद 'उनसे अतिरिक्त कोई भी रक्षक नहीं है' ऐसा निश्चय करके प्रभु के लिये ही समर्पित मन वाले, सुन्दर कुरुकापुरी के स्वामी श्रीशठकोपमुनि के द्वारा प्रसादित, तीर्थस्वरूप सहस्रगीति के अन्तर्गत इस दशक का अभ्यास करने वाले सज्जनों की प्रशंसा करते हुए अनन्त, गरुड, विष्वक्सेनादि नित्यसूरिगण 'ये तीर्थस्वरूप हैं' इस प्रकार अपनी महि- षियों से सर्वदा कहेंगे । ( जो स्वयं पवित्र होते हुए अपना स्पर्श करने वालों को भी पवित्र करे उसे तीर्थ कहते हैं) ॥ ११ ॥
 
 </details>
 
@@ -130,6 +136,14 @@ and tell their dear wives about them.
 स्तोत्रे युञ्जन्तमाह स्तुतिकृदघहरं सप्तमेऽनिष्टचोरम् ॥ ८१ ॥
 
 </details>
+</details>
+
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+
+भावार्थ — उपसंहार में, इस दशक का अभ्यास करने में समर्थ भक्तजन, असंकुचित ज्ञानवान् नित्यसूरियों के प्रशंसापात्र बनेंगे; इस विषय का वर्णन किया जा रहा है ।
+
++ परम पवित्र भगवान् का अनन्य भक्त होने के बाद 'उनसे अतिरिक्त कोई भी रक्षक नहीं है' ऐसा निश्चय करके प्रभु के लिये ही समर्पित मन वाले, सुन्दर कुरुकापुरी के स्वामी श्रीशठकोपमुनि के द्वारा प्रसादित, तीर्थस्वरूप सहस्रगीति के अन्तर्गत इस दशक का अभ्यास करने वाले सज्जनों की प्रशंसा करते हुए अनन्त, गरुड, विष्वक्सेनादि नित्यसूरिगण 'ये तीर्थस्वरूप हैं' इस प्रकार अपनी महि- षियों से सर्वदा कहेंगे । ( जो स्वयं पवित्र होते हुए अपना स्पर्श करने वालों को भी पवित्र करे उसे तीर्थ कहते हैं) ॥ ११ ॥
+
 </details>
 </details>
 
@@ -184,5 +198,77 @@ and tell their dear wives about them.
 इयऱ्ऱुम् पिरबन्दरक्षैयिल् तिरुवाय्मॊऴि एऴाम्बत्तु मुऱ्ऱिऱ्ऱु।  
 आऴ्वार् तिरुवडिगळे सरणम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति र्तीनुक्कु-परिशुद्धनाद स्वामिगॆ, अppर्पि- शेषभूत नॆन्दु निश्चयिसिकॊण्डिरुवाग, मण ओर्-बेरॆ ऒन्दु, शरण् इ- उपायविल्ल, ऎनु ऎण्णॆ - ऎन्दु भाविसि, तीर्तनुक्कॆ - आ पावन 
+250 
+सप्तम शतक. 
+मूर्तिगे, तीर्त-निर्णयिसल्पट्ट, मनत्तिर्न आकि-मनस्सुळ्ळवरागि, शैम् – रमणीयवाद -कुरुकूर् शडकोर्प - कुरुका पुरिय शठारिमुनिवररु, तॊन्न - रचिसिद, तीर्तळ् - आया विद्यास्थान गळाद (पावन प्रबनगळाद), आयिरतु- सहस्र पद्य मालॆयॊळु, इवै पत्तुम् - ई हत्तु पद्यगळन्नु, वल्लार्‌कळ्ळि-बल्लवरन्नु, तेवर्- नित्यसूरिगळु, वैकल् - प्रतिदिनवू (यावागलू), तम् तेविय‌ क्के -तम्म पत्नि जनरिगॆ, पूशित्तु – गौरवदॊडनॆ, नल्कि - प्रीतिसि, तीव्र इळे ऎनु - पावनराद महात्मरे ऎन्दु, उरैप्पर् - हेळुवरु.
+
+ता॥ पावननाद स्वामिगे शेषभूतनॆन्दु निश्चयिसिकॊण्डिरुवाग बेरॆ ऒन्दु उपायवू इल्लवॆन्दु भाविसि अवनिगॆ निर्णीतवाद मन सुळ्ळवराद कुरुकापुरिय श्री शठारिमुनिवररु रचिसिद पावनवाद सहस्रपद्यमालॆयॊळु ई दशकवन्नु पठन माडबल्लवरन्नु नित्यसूरि गळु गौरवदिन्द प्रीतिसि, तम्म पत्नि जनरिगॆ इवरे पावनराद महात्मरु ऎन्दु इवरन्ने श्लाघिसि हेळुवरु. 
+(-ev-to 11)- 
+आनन्य माकलयितुं कमलासखस्य 
+सङ्क्राव्य तत्करुणया स्वकृतं प्रबन्यम् । अर्ह तदादरणशालिनि दिव्यदेशे यात्रामनोरथवास् दशव चकार । 
+(-ev-8-8- 
+वैकुक्के नित्य योगाच्छि तविवशतया नन्नकीत्यु ज्वलत्पा षेकायित्व-रुक्किण्यभिमतसुरजिद्दाणदोःख नाद्यः । ग्राहग्रस्तभंहाभिरुचितविषये सन्निधानाच्चुचित्रात् 
+स्तोतृणां दुःखजातं विघटयति हरिर्थपादो७ भ्यधायि 
+दशम दशक. 
+251 
+काल्यातज्ञासहिष्णु प्रशमितजनकागर्हणं स्पष्ट रक्षं व्याकुर्वं स्वराक्रममखिलजनस्नेहि तां दर्शयम् । 
+याक नच्छि दोत्कं स्मरणसुविशदं विस्मयर्हद्विभूतिं स्तोत्र युन माह स्तुति कृदघहरं सप्तमेशनिष्टचोरम् 
+(ई दशमदशकद सारांश) 
+e 
+ई हत्तनॆय दशकदल्लि- श्री शठारिमुनिवररु मलयाळ देश दल्लिरुव तिरुवण९विळ्ळॆयॆम्ब श्री नदी मातृ कग्रामद स्वामिय पादारविगळल्लि नित्य कैरवं माडलपेक्षिसि, आ ग्रामवन्ने प्रद क्षिण माडबेकॆन्दू, आ ग्रामक्कॆ तीर्थसेचनवं माडबेकॆन्दू, अदन्ने नमस्करिसबेकॆन्दू, अदन्ने स्मरिसबेकॆन्दू अदन्ने हाडि सङ्कीर्तन माडबेकॆन्दू निश्चयिसि, श्री वामनावतार-गोपालक- मधुरापुरीश - शेषशायि - रुक्ष्मिणी पति - बाणासुर बाहुच्छेदि- गजेन्द्रपालक - इत्यादि रूपियाद भगवनु आ दिव्यदेशदल्लि नित्यवासव माडुत्तिरुवुदरिन्द अवनन्नॆ भजिसिदरॆ सर्वपाप विमो चनवुण्टागि सकलाभीष्ट सिद्धियागुवुदॆन्दु-निष्कर्षिसि इरुत्तारॆ. ( ई सप्तम शतकद सारांश) - 
+ई सप्तम शतकदल्लि (१) विरोधियागिरुव शरीरेयादि गळु भगवन्ननिगे वश्यगळॆन्तलू, (२) प्राप्य प्रावण्यवू आर्तिजनकवॆं तलू, (३) आर्तिशास्त्रियु दिव्यदेश प्राप्ति जन्यवॆन्तलू, (४) आर्तिहेतु वाद विरोधियु अवन विजयापदान सङ्कीर्तनदिन्द निवर्त्यवॆं तलू, (५) विभवावतार गुणगळु सर्व लोकोजीवनगळॆन्तलू, (६) साक्षात्कारद आलाभदिन्द आक्रष्णनवे फलकारियॆन्तलू, (७) सौन्स ल्यादि गुणगळू कूड विरहदशॆयल्लि दुःखवर्धकगळॆन्तलू (८) विचित्र विभूतियोगवे अनुभाव्यवॆन्तलू (९) वाचिक कैरदिन्द विरोधि निवृत्तियन्नु ईश्वरने नडॆसुत्तानॆन्तलू, (१०) अवन दिव्य देशद सेवॆये सर्वपापहरवागि सर्वाभीष्ट सिद्धिकरवॆन्तलू-क्रमेण हत्तु दशकगळल्लू श्रीशठारि मुनिवय्यरिन्द निरूपिसल्पट्टिदॆ. 
+ई प्रकार ई सप्रवशतकदल्लि विरोधिस्वरूपवु 
+प्रतिपादितवागिदॆ. 
+252 
+सप्तम शतक. 
+श्रीमद्यादवशैलकृष्णरविणा श्रीक सिंहात्मना श्रीमल्लेश्वर कृष्ण सन्निधिजुषा कल्याणपुरा मिह । सर्वेषां जगतां तमश्यमयता कर्णाटवाण्याधुना व्याख्यातं शतकं च सप्तममिदं गाधासहस्र मुने । 
+ललितसरणिन वि कोमला दिव्यभावा जयतु जगति टीका मेत्र कर्णाटवाण्या । शठरिपुमुनिगाधादिव्यसहस्रमाला- 
+विवृतिरमृत पूर्णा लोकसञ्चविनीय ॥ 
+2 
+सहस्रगाधारत्नावल्याख्या व्याख्या मया कृता । गोर्वाणी ! शतकं तत्र सप्तमं निवृतं शुभम् ॥ मम श्रीक सिंहस्य भक्ता भगवतो हरेः । शठारिवत् स्वयं भोगाः परमानन्न मापुयुः । 
+8. 
+इन्तु श्री शठारिमुनिवर विरचितवाद तिरुवायॊटियॆम्ब 
+सुप्रसिद्धवाद सहस्रगधात्मक द्राविड दिव्यप्रबद्धद 
+ललित सरणियॆम्ब कर्णाटभाषा टीकॆयोळ् सप्तमशतकद व्याख्यानवु इल्लिगॆ 
+समूर्णवागिदॆ. 
+श्रीमते शठकोपाय नमः श्रीमते कसिंहाय भगवते नमः. 
+
+मक्कळं कल्पिसिंहाय श्रीमते परमात्मने । श्री शठारिमुनीन्हाय सर्वॆषामस्तु मळम् ॥ 
+वॆ, बि, सुब्बय्य अण्ड् र्सस्, बॆङ्गळूरु सिटि,
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) It has been given out here, as the benefit accruing to those chanting this decad, that the Eternal Heroes (Nitya Sūrīs), in Heaven, shall honour them a great deal and refer to them as of great sanctity, while talking to their spouses at the height of their joy born of their blemishless service unto Lord Vaikuṇṭanātha (the transcendent Lord in Heaven, in His ‘Para’ aspect). It is then that they feel inclined to divulge the secrets to their dear ones, even as the redoubted saint Rāmānuja divulged to those, eagerly assembled in front, the purport of the ‘Carama Śloka’, notwithstanding the oath of secrecy administered to him by his master, Goṣṭipūrṇar. Garuḍa has two wives, by name, Rudrā and Sukīrti while the wife of Śenāpathi (Cēṉai Mutaliyār) is Sūtravati. These pre-eminent ‘Nityās’ would always speak in superlative terms about the chanters of this decad.
+
+\(ii\) *The Lord immaculate*: Himself of impeccable purity, He is also the great Sanctifier, Who renders His votaries also absolutely pure. River Gaṅgā got sanctified by the touch of His feet and Śiva, in turn, got sanctified by holding Gangā on his matted locks.
+
+\(iii\) *Immaculate thousand*: All the songs in this great hymnal are like unto as many sacred waters.
+
+## Retrospective Summary
+(7-1): *In the opening decad*, the Āḻvār follows up the trend of thought, as in VI-9-9, where he dreaded the mischief of the senses and the frightful possibility of his going astray in the event of the prolongation of his stay in this abode. If the Āḻvār dreads in this manner, despite his having taken a deep plunge into the ocean of divine consciousness, it is because this land is notorious for its corrupting influence, bringing within its dirty pale even the ‘Nitya Sūrīs’, the proximate attendants of the Lord in Heaven, should they *ever happen* to step on to this soil;
+
+(7-2): The Āḻvār, whose stay in this abode is being pṛolongued by the Lord, despite his protestation, is once again (figuratively) transformed as the Nāyakī (Mistress), weighed down by melancholy too deep for words. The critical condition of the Nāyakī and her various moods are narrated *in the second decad* by the gnostic mother to Lord Raṅganātha, enshrined in Śrīraṅgam (Tamil Nadu), bending over her daughter, right in the Sanctum. The mother enquires of the Lord, the Sole Saviour, as to what His intentions are and how exactly He would like to deal with her love-lorn daughter. This decad, however, ends on a happy note, the mother being mighty glad that her daughter has, after all, attained the benign feet of Lord Raṅganātha;
+
+(7-3): The bliss of the union of the Nāyakī and Lord Raṅganātha having overflown its continents, the Lord hits upon a method whereby the God-enjoyment of the Nāyakī could be stabilised, instead of her being swept off by it. The Lord goes to Teṉtiruppēreyil (near the Āḻvār’s birth place) on a hunting expedition, by way of relieving the distress of the people over there from the depredations of wild animals. Although the Nāyakī herself equipped Him with weapons and bid Him farewell, wishing Him success, yet she is all agog to go there herself, unable to brook separation from her Lord even for a short while. *In the third decad*, we see the Nāyakī insisting that she shall go, in the face of stiff opposition from her mother, mates and other kinsfolk. At best, she would allow them to escort her and leave her with the Lord, even if they cannot allow her to go alone;
+
+(7-4): Just when the Nāyakī was attempting to go to Tiruppēreyil where the Lord had gone for game-hunting, he returned victorious. Exceedingly jubilant over the Lord’s quick return from the victorious expedition, Parāṅkuśa Nāyakī gets locked up in His sweet embrace, by way of relieving His fatigue (mental experience of course). In his current festive mood, the Āḻvār recounts *in the fourth decad* the Lord’s wondrous deeds and benefaction, vast and varied, exclaiming, “What a marvel!” “What a wonder!” and so on.
+
+(7-5): *In the fifth decad*, the Āḻvār cites some more achievements of the Lord, much to his own delectation. At the same time, he could not help wondering how the worldlings whose birthright it is to share this enjoyment. kept aloof from God and he even felt vexed with them for their callous indifference to Him, in the face of His numerous deeds, good and great, bringing to the fore His benevolent dispensations and loving condescension, (Although it is all worded in the third person, this decad is indeed yet another address of the Āḻvār to the *wordly me*).
+
+(7-6): Despite his enormous yearning, of unimaginable depth, the Āḻvār has not been able to experience the bliss of lasting communion with the Lord. Alternating between ravishing joy and deep dejection, as seen all along, the Āḻvār, in his present disconsolate state laments loudly, *in the sixth decad*, so as to melt even the stony hearts of the ungodly. In the first two songs of this decad, the Lord has been set out as the goal, the next five songs reveal Him as also the ‘Means’ for attaining Him while the three following songs highlight Him as the Great Redeemer, destroying the ungodly and salving the devout through His voluntary grace, cutting out all their impediments (sins).
+
+(V1I-7): In response to the soul-stirring utterances of the Āḻvār, as in the sixth decad, the Lord enabled him to comprehend (mentally of course) His exquisite Form, limb by limb. Led away by the Lord’s charming beauty, the Āḻvār aims at external perception and physical enjoyment of the Lord’s enchanting Form, with outstretched hands but feels frustrated, when the experience longed for, is denied to him. The Āḻvār, once again transformed (figuratively) as Nāyakī, hits back the prodding mates and elders, overwhelmed by the Lord’s bewitching beauty. But it is a note of stinging regret that runs through the *entire seventh decad* as the Nāyaki could not envision the Lord’s Form as a whole, but perceive only one limb at a time, whetting her appetite all the more for the enjoyment of the Lord’s Form, in its entirety;
+
+(7-8): Cut out from the worldly moorings and with God-love welling up his boson, by leaps and bounds, the Āḻvār craves for immediate union with the Lord. So great is the Āḻvār’s ardour that non-realisation of his inordinate longing should have normally resulted in his collapse and extinction. It is, therefore, a matter of great wonder for him that he is still kept alive in this narrowing abode, with all its susceptibilities. When asked by him to elucidate this wonder wrought by the Lord, he exhibits unto the Āḻvār, many more wonders—His kaleidoscopic cosmic wealth. Thereupon, the Āḻvār voices forth *in the eighth decad* his mental reactions to the wonderful phenomena in front of him, besides seeking clarification from the Lord, in regard to the many bewildering complexities, baffling intellectual *comprehension*;
+
+(7-9): Perplexed over the prolongation of his stay in this cussed land with its sordid surroundings, the Āḻvār elicits from the Lord his intention tn this regard. The Āḻvār is informed that he has been kept in this abode in order to get from him, the soul-stirring hymns of unparalleled sweetness, for the edification and enjoyment of Himself and His devotees. Overawed by the Lord’s tender solicitude and loving condescension, in choosing him for this assignment, in preference to the eminent sages like Vyāsa, Parāśara and Vālmīki and the sweet singing divine bards, *par excellence*, the first three Āḻvārs, the Āḻvār gratefully acknowledges *in the ninth decad* the Lord’s great gesture, perplexed a great deal over his inability to recompense the Lord, A there was hardly anything he could call his own;
+
+(7-10): The Lord has indeed chosen an enchanting place, namely, Tiruvāṟaṉviḷai (Kerala State) from where He and His dear Consort (Mahālakṣmī) could enjoy listening to Tiruvāymoḻi recital by Saint Nammāḻvār. The Āḻvār, whom we saw, in the ninth decad, remaining perplexed over his inability to recompense the Lord for the extraordinary grace shed by Him, was, therefore, given a chance to fulfil his heart’s desire, by singing this great hymnal unto Him and His Consort, in that holy centre, much to Their dictation.—And so, *in the concluding decad of this Centum*, the Āḻvār attempts to render the service graciously assigned to him by the Lord. So great is his desire to reach this fascinating pilgrim centre, looking upon it as his ultimate destination, relegating even the high Heaven to the background.
 </details>
 </details>

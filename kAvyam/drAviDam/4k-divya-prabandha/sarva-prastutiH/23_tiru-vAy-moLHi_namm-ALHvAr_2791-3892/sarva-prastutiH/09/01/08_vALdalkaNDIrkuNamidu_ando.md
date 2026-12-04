@@ -34,6 +34,19 @@ and lovingly thinking of him as their refuge.
 
 इल्ल. “प्रपञ्चदल्लिरुव ऎल्लरू बाळबेकाद रीति इदुवे तिळियिरि\!” ऎन्नुत्तारॆ आऴ्वाररु. “अय्यो\! बाळुव ई रीतियन्नु नीम तिळियलारिरि\! नाने हेळुत्तेनॆ केळि”, ऎन्नुत्तारॆ. “माया लीलॆगळन्नुमाडुव अद्भुत कल्याणगुणगळुळ्ळ आ सर्वेश्वरन अडिगळन्नु स्तोत्रमाडि, चिन्तिसबल्ल वराद दोषरहितराद भक्तरु चॆन्नागि बाळुवन्तॆ सहायमाडुव ऒन्दुउपायविदॆ. अदे उत्त रद मथुरॆयल्लि अवतरिसिद कृष्णस्वामिय कल्याणगुणगळन्नु आसॆपट्टु हाडुमदु, इदक्किन्त हॆच्चिन दु यामदूइल्ल. आ गुणगळन्नु आसॆपट्टु हाडुव भक्तरिगॆ सहायवागि इरबेकॆन्दु मनस्सिनल्ले निश्चयिसिकॊण्डु बाळि- अदे सरियागि बाळुवरीति.” ऎन्नुत्तारॆ. “देवरन्नु नेरवागि स्तोत्रमा डुमदक्किन्तलू, अवन गुणगळन्नु स्तोत्रमाडि अवनन्नु प्रीतिसुव भागवतर सेवॆयन्नु माडु मदे जीवनद परम पुरुषार्थ.” ऎन्दु सरळवागि हेळिद्दारॆ आऴ्वाररु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+चन्द्रावासैश्च सौधैर्विलसति महिते श्रीपुलिङ्गुड्य भिख्ये क्षेत्रे वैकुण्ठपुर्यामपि कृतवसते ! देव ! लोका यथा त्वाम् । पादाम्भोजप्रणामैरसकृदुपरि चोत्थान- सम्प्रार्थनाच स्तोत्राद्यैस्संश्रितास्स्युस्त्वहमहमिकया त्वं तथा स्याश्च दृश्यः ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Alas! how ignorant of the art of living are men indeed!  
+No greater felicity there is unto the blemishless ones that think  
+Of living, in the real sense, than lovingly meditate and sing  
+The glory great of the One, born in North Maturai, the wondrous Lord.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३६८० - ०८</summary>
@@ -59,7 +72,7 @@ and lovingly thinking of him as their refuge.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
 
@@ -82,6 +95,7 @@ and lovingly thinking of him as their refuge.
 [^1_8_6]: नीचमार्गगमनमपाकृत्य, भगवदनुभवस्यैव ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
 
@@ -89,7 +103,6 @@ and lovingly thinking of him as their refuge.
 
 + देखो, भगवद्गुणों का अनुसन्धान कर जीवनयापन करना स्वरूपानुरूप गुण है; हाय इतना भी नहीं जानते । आश्चर्यमय भगवान् के पादारविन्द की स्तुति करके जीवित काल बिताने का निश्चय करने में समर्थ व प्रयोजनान्तर से रहित भागवतों के परित्राणार्थ उत्तर मथुरा में [[अत्रत्तीर्ण|अवतीर्ण]] श्रीकृष्ण के मङ्गलमय गुणों को ही अपेक्षापूर्वक अपना जीवन साथी बनाना चाहिए । इससे बढ़कर कोई श्रेष्ठ साधन नहीं है ॥ ८ ॥
 
-</details>
 </details>
 </details>
 
@@ -131,5 +144,22 @@ and lovingly thinking of him as their refuge.
 ऎऩ्बदु। काऴ् - कॊट्टै; अदिल्लाद कऩि - ऒरे रसमयमाऩ पऴम्। नायगियै मुन्दुऱत् ताम् आसैप्पट्टवर्गळ् अन्द नायगियुम् तम्मै विरुम्ब पाक्कियम् पिऱगु पॆऱ्ऱार्गळाय् (ळागिल्) कोदऱ्ऱ मुऴुरसमाऩ कऩियैच् चुवैत्तवरावार्गळ् ऎऩ्ऱदु अदऩ् पॊरुळ्। आग वीऴ्दल्-विरुप्पमाम्। पुगऴ् ताऩे नम्मै यासैप्पडुमदाय् तुणैयाय् ताऩे नम्मिडम् वन्दु विऴुम्-नेर् पडुम्; अवऩैप् परवि उळ्ळ मुयऩ्ऱाल् पोदुम् अदऩ् वीऴ्दऱ्कु ऎऩ्ऩलुमाम्।  
 मेऱ्पासुरम् ऎम्बॆरुमाऩैविट्टु वेऱॊऩ्ऱै रक्षगमागवुम् प्रयोजऩमागवुम् पऱ्ऱुमवर्क्कु वरुम् हाऩियैप् पॊदुवागच् चॊल्लुगिऱदॆऩ्ऱु नञ्जीयर् मुदलाऩोरिऩ् मुदल् निर्वाहमागुम्। आगरत्तैत् तऴुविये इरण्डावदु निर्वाहम्। आगरमाऩदु कैवल्यत्तै आसैप्पट्टारै विसेषित्तु निन्दिक्किऱदु इप्पासुरमॆऩ्ऱु विरित्तुळदु। मुऩ् पासुरत्तिल् पुऩ्मैयिरावर्क्कु ऎऩ्ऱदऩ् विरिवु इप्पासुरमॆऩ्ऱु नञ्जीयर् मुदलाऩारिऩ् करुत्तागलाम्। अऩ्ऱि, कीऴे पल पाट्टुक्कळाले पॆण्डिर् सुऱ्ऱार् उऱ्ऱार् पोऩ्ऱारै आबत्तिल् उदवुगिऩ्ऱवर्गळाग निऩैक्कामल् ऎम्बॆरुमाऩैये तुणैयागक् कॊळ्ळ वेण्डुमॆऩ्ऱु उबदेसित्तदे पॊदुवागच् चुरुक्कमागच् चॊल्लप्पडुगिऱदॆऩवुमाम्; मुदलिल् तॊडङ्गिऩदे मुऴुत् तिरुवाय्मॊऴिप् पॊरुळादलिऩ्। आगरत्तिऩ्बडि यावदु-अवऩ् तुणैयाग अवऩैप् पुगऴ्वदुम् सिन्दिप्पदुमे पोदुमॆऩ्ऱार्। अवऩैच् चिन्दिक्कवुम् पुगऴवुम् इऴियुम्बोदु अवऩ् ऎल्लाप् पलऩ्गळैयुम् अळिक्कुम् वळ्ळलाऩबडियाले वेऱु पलऩ्गळिले पुत्ति पुगुमॆऩ्ऱु अदु इल्लादार्क्के अवऩ् वाऴ्क्कैयै नडत्त वडमदुरैयिऱ् पिऱन्दाऩॆऩ्ऱु पलान्दरङ्गळिल् विरक्तियै मुऩ् पासुरत्तिल् पुऩ्मैयिलादवर्क्कु ऎऩ्ऱु कुऱिप्पिट्टार्। इम्मै मऱुमै ऐच्वर्यङ्गळॆल्लाम् हेयमाऩ प्राक्रुद वस्तुक्कळिऩ् पोगमागैयाले पुऩ्मैयाऩालुम् जीवात्म स्वरूबाऩुबवम् हेयमागादु। मेलुम् अन्द आत्मस्वरूबाऩुबवम् सम्बादिक्कादवर्गळ् ऎम्बॆरुमाऩैप् परबक्ति सॆय्दु अडैयमाट्टिलराऩबडियाले अदु अवसियमुमागुम्। आग ऎम्बॊरुमाऩैप् पोले प्राप्य कोडियिऱ् सेर्त्तुत् तॆळियवेण्डिय सुत्तात्मस्वरूब ञाऩत्तिऱ्काऩ उबायमुम् नमक्कु नऩ्मैक्कुत् तुणैयागुमॆऩ्ऱिरुप्पार्क्कु मऱुमॊऴियळिक्क मेले पासुरमॆऩलाम्। ऐच्वर्याऩुबवम् ऎन्द लोगत्तिल् पॆऱप्पट्टालुम् तुक्कमिच्चमागवे यिरुप्पदाले हेयमाऩालुम् कैवल्याऩुबवत्तिऩ् पोदु तुक्कत्तिऱ्कुच् चिऱिदु मिडमिल्लैयागैयाले अवऩै यबेक्षिप्पदु अऩुसिदमागादॆऩ्बर् तत्तुवज्ञाऩिगळुम्। मदान्दरस्त्तर्गळ् पगवत्तास्यमागिऱ मोक्षमुम् स्वर्क्कादिगळैप् पोऩ्ऱदेयॆऩ्ऱु कॊण्डु सुत्तात्माऩुबवमे मिक्क पुरुषार्त्त मॆऩ्ऱु प्रमित्तिरुक्किऩ्ऱऩर्। आगैयाले इक्कॊळ्गैयैक् कळैन्दॆऱियत् तऩिप् पासुरम् वेण्डुमॆऩवुम् तिरुवुळमाम्। करणगळेबरङ्गळैक् कॊण्डु पगवत् कैङ्गर्यत्तिल् ईडुबट्टु प्रक्रुदि सम्बन्दत्तै वीणाक्काम लिरुक्कवेण्डियिरुक्क अक्कैङ्गर्यत्तै इऴन्दिरुक्कैयाम् कैवल्यत्तै वेण्डलामो ऎऩ्ऱ करुत्ताले यरुळिच् चॆय्गिऱार् ऎऩ्ऱवाऱाम्-
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र वादल्- बाळुव, इदु गुणम् कण्णी‌-इदु (ऎल्लरिगू) श्रेयस्करवॆन्दु तिळियिरि. अन्नो- अय्यो । (ई बाळुव रीतियन्नू तिळियलारिरि 1) मायर्व - आश्चरगुणचेष्टितगळुळ्ळ सर्वेश्वरन, अडि-पादगळन्नु, परवि-स्तोत्रमाडि, पोदुपोक-कालक्षेपवं माडबेकॆन्दु, उळ्ळकिट्टुम्-चिन्निसबल्लवराद, पुयिलादवर्‌क्कु- दोषरहितरादवरिगॆ, वा चॆन्नागि बाळुवुदक्कॆ, तुणैया-सहाय भूतनागुवुदक्कॆ वडमदुरैप्पि 
+अन्नर्व-उत्तरमधुरॆयल्लि हुट्टिद स्वामिय, वण् पुक - उदारवाद कल्याणगुणगळन्ने, वी - आशॆपट्टु, तुयाम् इदनिल्-भोगसहायवागि नडॆयुव इदक्किन्तलू, मिक्कदु - अतिशयितवादुदु, यादु इ इ यावुदू इल्ल.
+
+ता॥ ऒळ्ळॆ बाळुविकॆये श्रेयस्करवॆन्दु तिळियिरि, अय्यो ! (इदन्नू नीवु तिळियलारिरा ?), मायाचेष्टितनाद सर्वॆश्वरन चरणार निन्न स्तुतियिन्दले कालक्षेपवं माडबेकॆन्दु उद्देशिसि इरुव निर्दोषराद भक्रोत्तमरिगॆ रक्षकनागि तानु सहाय भूतनागबेकॆन्दु उत्तरमधुरॆयल्लि हुट्टिद स्वामिय कल्याण गुणानुभवक्किन्तलू श्रेष्ठवादुदु यावुदू इल्ल.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) This is one of the several stanzas of the ‘Divya Prabandhas’ that lend support to Saint Rāmānuja’s elucidation, in the ‘Antarādhikaraṇa’ of his Śrī Bhāṣya, of the main purpose of the Lord’s incarnations. Although the triple functions of succouring the Saintly, vanquishing the wicked and re-establishment of the moral order of things could have as well been achieved by the mere ‘Saṅkalpa’ (resolve) of the Omnipotent Lord, the first part, namely, protection of the pious ones couldn’t have been put through effectively, except by the Lord’s actual descent into their midst. The great qualities of head and heart, freely displayed by the Lord during His Avatārs, sustain the Godly men down the ages, immersed in the sweet contemplation thereof, long after the Avatār was concluded and the Lord returned to the Celestium. This, in essence, is what ‘Sādhu paritrāṇam’ (protection of the pious ones) does connote. The age-long sins of appalling magnitude can get liquidated only through the contemplation of the Lord’s auspicious traits and wondrous deeds.
+
+\(ii\) The great Nampiḷḷai puts it that the Āḻvār deplores the callous indifference of the worldly men whom he has to invite, rather beg, to drink deep of the great delicacy that the Lord is, like unto hiring out people to come and taste the sweet sugarcane.
+
+\(iii\) “The blemishless ones”, mentioned in this song, are those who abide in the Lord, all the time, reading and writing about Him, listening to the pious ones and talking to them, resulting in mutual enlightenment and entertainment. This is in contradistinction to those who employ the reading, writing and talking about the Lord’s great glory, as a means for eking out their material existence in luxurious style, literally pawning away God for the enjoyment of worldly pleasures and earning their livelihood, as Parāśara Bhaṭṭārya would say.
 </details>
 </details>

@@ -4,6 +4,14 @@ title = "+१० इन्बम्पयक्क"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+वैकुण्ठे नित्ययोगात् श्रितविवशतया अनन्तकीर्त्युज्ज्वलत्वात्  
+शेषे शायित्व रुक्मिणण्यभिमतसुरजिद्बाणदोःखण्डनाद्यैः ।  
+ग्राहग्रस्तेभरक्षाभिरुचितविषये सन्निधानात् शुचित्वात्  
+स्तोतॄणां दुःखजातं विघटयति हरिस् तीर्थपादोऽभ्यधायि ॥ (7-10) 90
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 आनन्दम् आकलयितुं कमलासखस्य  
@@ -14,7 +22,7 @@ title = "+१० इन्बम्पयक्क"
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००, प्रवेशम्)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - १०</summary>
 
@@ -25,6 +33,7 @@ title = "+१० इन्बम्पयक्क"
 इत्य् एवम्, [[विरुवार|तिरुवारन्विलै]] दिव्य-देशे गत्वा प्रविश्य दास्य-कर्तव्यता-प्रकारेषु मनोरथं कृत्वा प्रीतो भवति । श्रीरामायणाद् अस्यायं विशेषः - गीतवान् एव श्रावयति इति, गानस्य विषय एव शृणोति इति च । "सीतायाश् चरितं [[महर' दित्युक्त|महद्" (रा॰ बा॰ ४.७) इत्य् उक्त]]-काव्य-विषयतां विना, एकाकी स्थित्वा किलाशृणोत् । गीतवाञ् श्रीवाल्मीकिर् भगवान्, [[अभावयतां|अश्रावयतां]] कुशीलवौ किल ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - १०</summary>पूर्व दशक में, श्रीशठकोपसूरि ने 'सर्वेश्वर ने मुझे माध्यम बनाकर इस प्रबन्ध का गान कराया' यह विचार कर उस उपकार का प्रत्युपकार करना चाहा, किन्तु कुछ भी न देखकर व्याकुल हो रहे थे । आल्वार, भगवद्वस्तु को भ्रमवश अपनी समझ कर दुःखी हो रहे थे; किन्तु विचार करने पर इनके द्वारा सर्वेश्वर को देने योग्य एक भी वस्तु नहीं है । उधर अवाप्तकाम सर्वेश्वर के लिये आल्वार से कुछ प्राप्त करके किसी न्यूनता को दूर करने की अपेक्षा भी नहीं है; यह वस्तुस्थिति है । फिर भी, भगवान् के उपकार का स्मरण करके प्रत्युपकार के लिये आल्वार आतुर हो रहे हैं । आल्वार विचार करने लगे कि — मैंने प्रभु के लिए कुछ दिया और उन्होंने उसे स्वीकार किया - इस प्रकार चिन्तन करने योग्य एक वस्तु तो है । मेरे द्वारा उनके प्रति स्वरूपानुरूप कैङ्कर्य करने पर, प्रभु उसे 'प्रत्युपकार रूप में किया है' ऐसा अनुसन्धान कर सकते हैं, क्योंकि वे महोदार
 
@@ -34,5 +43,9 @@ title = "+१० इन्बम्पयक्क"
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+In the last decad, the Āḻvār, who thought in terms of repaying the Lord’s kindness in choosing him, of all persons, for the sacred mission of singing ‘Tiruvāymoḻi’, was bewildered on finding nothing, he could offer unto the Lord, for there wasn’t anything he could call his own and the Lord, who is above wants of any kind, would need anything from him either. The merciful Lord would not, however, keep a devotee of such a high order in a state of mental torture. And so, He told the Āḻvār that he too would be given a chance to fulfil his desire by singing this hymnal in the pilgrim centre, called ‘Tiruvāṟaṉviḷai’ (Kerala State), unto Him and His Divine Consorts, much to Their delectation. It may be recalled, at this stage, that Śrī Rāma listened to His own story, Rāmāyaṇa, sung by Kuśa and Lava, the Divine lads, His own progeny. Even so, it was not on all fours with the assignment currently given to the Āḻvār by the Lord. There Śrī Rāma was alone when He granted audience to the young minstrels, having got separated from Sītā, the Divine Mother, whose story, (Sītāyāścaritam mahat) Rāmāyaṇa virtually is. But here, the Lord in His Iconic form, is looking forward to the ecstatic experience of listening to the rapturous songs of Tiruvāymoḻi, sung by the love-intoxicated Āḻvār, in the company of His Divine Consorts. The Āḻvār leaps with joy, finding that the Lord not only got the hymns sung by him but was also intent upon listening to his chanting them. How gracious of Him indeed! The Āḻvār, therefore, attempts to render the service assigned to him, at Tiruvāṟaṉviḷai in this decad, looking upon that holy place as his final goal, to the exclusion of all else, even as Hanumān said ‘Bhāvonānyatragacchati’, thereby expressing his stout determination not to forsake this land trodden upon by Lord Rāma and go elsewhere, not even the much-coveted Heaven. As a matter of fact, God would have nothing of our own and there is nothing we can call our own either. All that He expects from us, in return for all that He does, is to do His bidding and this is taken by Him as adequate expression of our gratitude.
 </details>
 </details>

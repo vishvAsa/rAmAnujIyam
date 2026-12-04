@@ -33,6 +33,24 @@ they will become good scholars:
 
 अत्युत्तमवाद रत्नवन्नु, नित्यसूरिगळ नाथनन्नु, तन्नदे आद साटियिल्लद आभरणवन्नुकुरितु, सॊबगिन तिरुक्कूरुहूरिन शठगोपन मातुगळॆम्ब कैङ्कर्यवाद ऒन्दु साविरदल्लि ई हत्तरॊडनॆ तृप्तियिल्लद हागॆ कलितुकॊळ्ळुववरादरॆ, ज्ञानवु समृद्धवागुवुदु. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+माणिक्यवर्णमपि सूरिवरेन्द्रनाथं कृष्णं तमप्रतिमसुन्दरमूर्तिमीशम् । स्तोतुं शठारिरतनोत्सुरसं सहस्रं ! तत्रेदमेव दशकं पठतां हि सिद्धिः ॥  
+इति श्रीपरमात्मना श्रीमत्कल्किसिंह महाकवीन्द्रेण  
+विरचितायां सहस्रगाथारत्नावल्यां  
+|| प्रथमशतकं सम्पूर्णम् ॥  
+(*)-
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Those that learn with zeal and thirst insatiable these songs ten,  
+Out of the thousand sung by Tenkurukūr Caṭakōpaṉ,  
+As a matter of service unto the Lord of sapphire hue,  
+Himself a jewel unique, overlord of the Celestials,  
+Will with knowledge divine be filled.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_२९०० - ११</summary>
@@ -195,7 +213,7 @@ they will become good scholars:
 **मुदल् पत्तु मुऱ्ऱिऱ्ऱु।**
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
 
@@ -226,19 +244,6 @@ they will become good scholars:
 
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
-
-भावार्थ — इस दशक के अभ्यास करने वाले प्रेमीजन, परम पुरुषार्थ स्वरूप नित्य भगवत्कैंकर्य को प्राप्त करेंगे; यह विषय प्रस्तुत गाथा से बताया जा रहा है ।
-
-+ नीलमणि सदृश, नित्यसूरियों के निर्वाहक, स्वयं अद्वितीय अलंकार स्वरूप भगवान् को लक्ष्य कर. श्री कुरुकापुरी के शठकोप मुनि द्वारा वाचिक कैंकर्य रूप से निर्मित सहस्रगीति के अन्तर्गत इस दशक को तृप्ति के बिना, अभ्यास करने वाले, विद्या के फलत नित्यकैंकर्य को प्राप्त करेंगे ||११||
-
-इस प्रकार आल्वार श्रीशठकोप सूरि ने सहस्रगीति में प्रथम शतक के अन्तर्गत पहले दशक से भगवान् के 'परात्परत्व' गुण का प्रतिपादन किया। दूसरे से उनकी भजनीयता, तीसरे से सौलभ्य, चौथे से क्षमा, पाँचवें से शील, छठे से आराधन की सरलता का वर्णन किया ।
-प्रभु
-तथा सातवें से की परम भोग्यता, आठवें से आर्जव गुण, नौवें से नित्यसूरि तुल्य भोगप्रदत्व, और दसवें दशक से निर्हेतुकी कृपा का निरूपण कर, अन्त में, 'हे मन ! ऐसे दुःख निर्वतक तेजोमय चरणारविन्द का आश्रय लेकर उज्जीवन को प्राप्त करो' यह कहते हुए प्रथम शतक का उपसंहार किया ।
-|| इस प्रकार प्रथम शतक पूर्ण हुआ ||
-
-</details>
-
 <details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
 
 द्रविडोपनिषत्सङ्गतिः
@@ -253,6 +258,19 @@ they will become good scholars:
 शतके माधवं सेवनीयम् ॥१२॥
 
 </details>
+</details>
+
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+
+भावार्थ — इस दशक के अभ्यास करने वाले प्रेमीजन, परम पुरुषार्थ स्वरूप नित्य भगवत्कैंकर्य को प्राप्त करेंगे; यह विषय प्रस्तुत गाथा से बताया जा रहा है ।
+
++ नीलमणि सदृश, नित्यसूरियों के निर्वाहक, स्वयं अद्वितीय अलंकार स्वरूप भगवान् को लक्ष्य कर. श्री कुरुकापुरी के शठकोप मुनि द्वारा वाचिक कैंकर्य रूप से निर्मित सहस्रगीति के अन्तर्गत इस दशक को तृप्ति के बिना, अभ्यास करने वाले, विद्या के फलत नित्यकैंकर्य को प्राप्त करेंगे ||११||
+
+इस प्रकार आल्वार श्रीशठकोप सूरि ने सहस्रगीति में प्रथम शतक के अन्तर्गत पहले दशक से भगवान् के 'परात्परत्व' गुण का प्रतिपादन किया। दूसरे से उनकी भजनीयता, तीसरे से सौलभ्य, चौथे से क्षमा, पाँचवें से शील, छठे से आराधन की सरलता का वर्णन किया ।
+प्रभु
+तथा सातवें से की परम भोग्यता, आठवें से आर्जव गुण, नौवें से नित्यसूरि तुल्य भोगप्रदत्व, और दसवें दशक से निर्हेतुकी कृपा का निरूपण कर, अन्त में, 'हे मन ! ऐसे दुःख निर्वतक तेजोमय चरणारविन्द का आश्रय लेकर उज्जीवन को प्राप्त करो' यह कहते हुए प्रथम शतक का उपसंहार किया ।
+|| इस प्रकार प्रथम शतक पूर्ण हुआ ||
+
 </details>
 
 <details><summary>Rangaswami - ईडु (en)</summary>
@@ -375,5 +393,71 @@ The Saint Maṇavāḷamāmuni, after studying the in depth subject matters and 
 सुबमस्तु।  
 ==
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र मणि-नीलरत्न दन्तिरुववनन्नु, वानव‌-नित्यसूरिगळिगॆ, कण्ण-निर्वाहकनादवनन्नु, तन्न दोर् अणियॆ तनगॆ ताने अद्वि तीयवाद आभरणरूपियादवनन्नु (इन्तह सर्वॆश्वरनन्नु), तॆ कुरुकूर् – श्रीकुरकापुरिगॆ निर्वाहकराद, शडकोर्प-श्री शठारि यॆम्ब अारु, कॊल्-सूक्तिगळिन्द, पणिलॆय्-स्तुतिसलु रचिसिद, आयिरत्तु- सहस्र पद्यगळॊळु, इपत्तु - ई हत्तु पद्यगळन्नु, उर्ड-अर्थसहितवागि, तणिवु इल‌-तामसमाडदवरागि (क्षिप्रवागि), करेल्-(गुरुमुखदिन्द) कलितरॆ, कल्वि-(आ) विद्यॆयु, वायुम्- 
+फलरूपवाद नित्यर दॊडनॆ सेरिदुदागुवुदु, (3-12-811)-
+
+ता! (ई दशकवन्नु कलितवरिगॆ निरतिशयपुरुषार्थवाद भगवत्तै बरवु सिद्ध फलवागुवुदॆन्दु-फलश्रुतियन्नु हेळुत्तारॆ.) नीलमणि वर्णनागियू, नित्यसूरीश्वरनागियू, स्वयं अद्वितीयाभरण रूपि यागियू इरुव सर्वॆश्वरनन्नु स्तोत्रमाडुवुदक्कागि श्री शठारि मुनिवररु वाचिक कैङ्कररूपवागि रचिसिरुव सहस्र पद्य मालॆयॊळु ई दशकवन्नु अर्थसहित कलितवरिगॆ श्री भगवङ्कय्य सिद्धियु क्षिप्र वागिये फलिसुवुदॆन्दु तात्पय्य, 
+-(3-en-2011)- 
+इत्थं श्रियःपतिकृत स्वसमस्तदेह- संश्लेषलक्षणफलस्य सुदुर्लभस्य । भक्तादिवत् स्वगणने७पिच तत्पसादा- निर्ह्रतुकत्वमवददृशमे शठारिः । 
+दशम दशक. 
+-( द्र-उ-ता-र 1)- 
+115 
+विष्य कादृश्यं विगणन सुलभं व्यक्तपूर्वोपकारं स्वास्थ्यकारहेतुं स्वयम दयजुषं बन्ध 
+माप 
+यातम् । 
+चिन्नास्तु त्यादिलक्षं नतजन सततश्लेषिणं दर्शितार्चं स्म चित्र मिषन्नं स्ववितरणमहौदार 
+तुष७ भचष्ट । आदावित्थं परत्वादखिलसमतया भक्त सौलभ्यभूमा निश्लेषागस्स 
+हत्वात्म पणसुघटनात्मक संराधनात् । स्वादुस्कोपासनत्वात् प्रकृतिऋजुतया साक्ष्य भोगप्रदत्वा दव्याजोदारभावादमनुतशतकी माधवं सेव्यमा ॥ 
+(ई दशमदशकद सारांश)- 
+श्रीयःपतियाद भगवन्नु हीगॆ तम्मॊडनॆ सर्वावयव संस्थॆ षवं माडिदुदक्कॆ कारणवेनॆन्दु श्री शठारिमुनिवररु तम्मॊळु विचारिसुत्त तम्म आकिञ्चन्यवन्नु तिळिदु, ईश्वरन निर्देतुकवाद महोपकारित्ववे आ संश्लेषक्कॆ कारणवॆन्दु निर्णयिसिरुत्तारॆ. 
+(ई प्रथमशतकद सारांश) 
+ई प्रथमशतकदल्लि सर्वेश्वरन ईगुणगळु क्रमेण वर्णिसल्पट्टिवॆ,- (१) सर्वस्मात्परत्व (२) सर्वसमाश्रयणीयत्व (३) सौलभ्य (४) अपराधसहत्व (1) सौशील्या तिशय (६) स्वाराधत्व (२) आश्रयण स्वारस्य (८) आर्जवगुण (९) साक्ष्यभोगप्रदत्व (१०) निर्हेतुक महोपकारित्व- ई प्रकार क्रमेण १० दशकगळ तात्पर सङ्ग्रह. 
+श्रीभगवङ्कर परवाद ई प्रथमशतकदल्लि रक्षकत्ववु 
+प्रतिपादितवागिदॆ. 
+116 
+प्रथम शतक 
+श्रीमद्यादवशैलशृज्ञरविणा श्रीकसिंहात्मना श्रीमल्लेश्वरकृष्ण सन्निधिजुषा कल्याणपुरा मिह । सर्वेषां जगतां तमश्यमयता कर्णाटवाणा७धुना व्याख्यातं शतकं किलादिममिदं गाधासहस्र मुनेः ॥ सहस्रगाधारत्नावत्या व्याख्या मयाकृत्ता गोर्वाणी प्रथमं तत्र व्याख्यातर शतकं शुभम् ॥ 
+मम श्रीकल्कि सिंहस्य भक्ता भगवतो हरेः । कठारिवत्सुयं भोग्याः परमान माुयुः ॥ 
+इन्तु श्रीशठारि मुनिवर विरचितवाद तिरुवायॊतियॆम्ब 
+प्रसिद्धवाद सहस्रगाधात्मक-द्राविड दिव्यप्रबन्मद ललितसरणियॆम्ब कर्णाटभपाटीकॆयॊळ प्रथमशतकद व्याख्यानवु इल्लिगॆ 
+सम्पूर्णवागिदॆ. 
+(ई सहस्रगाधाव्याख्यानवू, सहस्रगाधारत्नावळियॆम्ब संस्कृत परिवर्तनवू सकललोकॊजीवनक्कागि श्री कसिंह स्वामियवरिन्द विरचितवागिवॆ.) 
+श्रीमते शठकोपाय नमः  
+श्रीमते कल्लिसिंह स्वामिने नमः, 
+वॆ, बि. सुब्बय्य अण्ड् र्सस्, बॆङ्गळूरु सिटि,
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) In accordance with the text of the song, those that learn these ten songs will have their fill of knowledge. The ultimate aim of knowledge is Divine Service and so, this knowledge should blossom into service.
+
+\(ii\) The blue-gem is likened to the Lord in a number of ways. In it, there is a happy blending, as in the case of the supreme Lord, of ‘Paratva’ and ‘Saulabhya’, the two extremes of paramountcy and simplicity. With all its high intrinsic value, the gem can be easily carried, tied at one end of the garment”.
+
+\(iii\) It is common knowledge that jewels beautify the wearer. In the case of the Lord, however. He beautifies the jewels worn by Him and He is Himself the most attractive of all jewels.
+
+## Retrospective Summary
+(1-1): Right in the opening line of the first song of the first decad, Saint Nammāḻvār characterises God as one with perfections, ail of the nature of inexhaustible bliss and love, the natural repository of innumerable auspicious traits of unlimited dimensions. The Āḻvār gratefully revels in the blissful knowledge of the Supreme Lord, shorn of all doubts, discrepancies and deviations, dowered on him by the Lord Himself, in the exercise of His spontaneous grace and exhorts his mind to take refuge in the Lord’s distress-dispelling, dazzling feet, being the sure and certain means of salvation. The Lord’s greatness and transcedent glory, elucidated in the *opening decad* have been briefly set out below. He is at once the Material Cause as well as the Operative Cause and Instrumental Cause of all life and being; He is the one and only Giver either directly or through other minor deities, whose favours their respective votaries seek; He is all-pervading like the Soul inside the body;
+
+(1-2): Far from being selfish and self-centred, the Āḻvār wishes to share with his fellow beings, wallowing in the stye of wordly life, all that knowledge graciously dowered on him by the Lord. He, therefore, exhorts them, *in the second decad*, to give up the elusive and obnoxious pleasures of worldly life, disengage themselves from the erroneous notions of ‘I’ and ‘Mine’ and dedicate themselves to the appreciation of the limitless wealth and splendour of the Supreme Lord, thereby reaping the rich harvest of eternal bliss and beatitude. True renunciation is of the mind, as distinguished from mere bodily replacements, such as living a secluded life in a remote forest. In this, his first address to the fellow-beings, the Āḻvār also teaches them how and where to pray, by giving out the substance of the eight-syllabled ‘Tirumantra’—Aunt Namo (Nārāyaṇāya);
+
+(1-3): Lest his addressees in the preceding decad be scared of the Lord’s sovereignty as the Supreme Master of the whole universe, the Āḻvār puts them at ease by depicting, *in the third decad*, the Lord’s disarming simplicity and His easy-accessibility (Saulabhya) and emphasising that, to those who turn their minds unto Him, He is easily accessible but difficult of attainment by others;
+
+(1-4): *In the fourth decad*, the Āḻvār is seen transformed (figuratively of course) as a ‘Nāyakī’ (female lover) pining for immediate union with the Supreme Lord and sending some birds, as her emissaries, to the Lord reclining on the ‘Milk-ocean’, the seat of the Lord’s creative activity, invoking His trait of forgiveness (aparāda sahatva). (The winged birds typify the efficient preceptors, possessed of the mighty wings of knowledge (Jñāna) and conduct (anuṣṭāna), a happy blending of both. (This is the first of four such decads in the entire hymnal, the other three being VI-I, VI-8 and IX-7.)
+
+(1-5): The Saint brings into focus, the Lord’s trait of loving condescension (Sauśīlya) or mixing freely with the lowliest, *in the fifth decad*; the Lord, bent upon having a rapport with the Āḻvār, shakes off the latter’s inferiority complex inducing him, quite often, to retreat from the Lord for fear of defiling One, so exalted.
+
+(1-6): The Lord’s ‘Svārādhatva’ (easy worshippability) is emphasised *in the sixth decad*; the outward offerings may be trifles but, in God’s eyes, they carry much weight, when offered in humility, with loving devotion;
+
+(1-7): Easy-worshippability apart, the Lord is highly adorable because of His extraordinary sweetness; this is highlighted by the Āḻvār, *in the seventh decad*;
+
+(1-8): *in the eighth decad*, the Āḻvār brings to the fore, the Lord’s trait of uprightness (ārjava or rujuḥ) His transparence in word, deed and thought, free from sophistry, duplicity, mental reservation, mischievous distortion, etc.;
+
+(1-9): The Omniscient Lord regulates the influx of His grace in such a manner that the recipient is able to stomach it all right. *In the ninth decad*, as well as the fifth decad of the fourth centum, according to the Āḻvār’s own admission, the Lord unfolds unto him, His glorious traits and wondrous deeds, only by stages, consistent with his capacity for in-take (Sātmia bhoga pradatva). Being the last of the staggering series of bodies donned by the Āḻvār, in which alone the Lord could reclaim him, He naturally covets his body. And yet, He would not jump straightaway into the crown of the Āḻvār’s head; He would first stand close to him, get into his hip and thence move upwards, limb by limb. Had the Lord not adopted this process of gradual occupation of the Āḻvār’s body, the latter would have just collapsed, like unto a pauper from birth, who suddenly comes by a sizeable treasure;
+
+(1-10): *In the concluding) decad of this centum*, the Lord’s voluntary or Spontaneous grace (nirhetuka kṛpā) is brought out prominently and extolled by the Āḻvār who also gives vent to his boundless joy resulting from the Lord’s contact with him, limb by limb, as set out in the ninth decad.
 </details>
 </details>

@@ -35,6 +35,27 @@ stays in Thiruviṇṇagar and protects the southern direction:
 
 देवतॆगळिगॆ अत्युत्तमनाद आश्रयदातनागियू, असुररिगॆ क्रूर मृत्युवागियू, तन्न कृपाकटाक्षदडियल्लि लोकगळन्नु इरिसियू इरिसदॆयू, दक्षिणदिक्किनल्लिरुव मरॆहोगतक्क \(मरॆहोगलु योग्यवाद\) तिरुविण्णहर् क्षेत्रदल्लि नॆलसिरुव महोपकारियु ननगॆ शरण्यनु \(आश्रयदातनु\), नन्न चित्ताकर्षकनु मत्तु नन्नन्नु तन्न पादसेवकनन्नागि स्वीकरिसिरुव नन्न तन्दॆये \(स्वामिये\). 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+हन्ता ! चापि जगत्त्रयस्य शरणं सेव्यं न सेव्यं च यः । एवं दक्षिणदिक्प्रकाशि शरणं श्रीदिव्यपुर्यां हरिः कृष्णो मे प्रभुरस्ति! मेऽस्ति शरणं नित्यं च सेव्यो मम ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+In Tiruviṇṇakar, the Refuge of the southerly direction, stays  
+Kaṇṇaṉ, my Liege-Lord, my sole Refuge, the Devas haven safe,  
+The deadly opponent of the Asuras, Who caresses under His feet  
+And shelters the devout and leaves others in scorching heat.
+
+### Notes
+
+\(i\) The Lord is known to be absolutely impartial and yet, whenever the Devas are tormented by the Asuras, the former seek refuge in Him and He engages Himself in a pitched battle against the Asuras and vanquishes them. There is, however, no inconsistency, if looked at in the manner indicated below.
+
+\(ii\) In the tanks dug by charitable men, one man allays his thirst, while another drowns himself of death. The lamp is there to shed light during nights and make our movements easy. But then, the winged ants rush in and die. The Lord, by Himself, is not overzealous in protecting the Devas or hell-bent to put down the Asuras but none can help the latter category if they court destruction, as in the instances cited here.
+
+\(iii\) Unto those, who seek Him as the Sole Refuge, He grants cool shelter and makes them forgot all their erstwhile miseries. On the other hand, those who stray away from Him and run after the sensual pleasures, like unto trying to quench one’s thirst by swallowing the blazing flame or reposing under the shade cast by the swinging hood of the Cobra, are left severely alone, to wither away.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३३७२ - ०८</summary>
@@ -73,7 +94,7 @@ stays in Thiruviṇṇagar and protects the southern direction:
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
 
@@ -86,6 +107,7 @@ stays in Thiruviṇṇagar and protects the southern direction:
 दृढ-शरणं सुराणां भूत्वा -- देवानामर्थे स्वात्मानं [[शरगोचरं|शरण-गोचरं]] कृत्वा तान् रक्षन् प्रबल-रक्षको भूत्वा । असुराणाम् उग्र-मृत्युर् भूत्वा... आसुर-प्रकृतीनाम् "अन्तकः शीत-जलम्" इति यथा ब्रूयात् तथोग्र-मृत्युर् भूत्वा । स्वचरणेत्य् आदि --- स्वस्य पाद-च्छायायाम् अन्तः, अनुकूलान् अर्जुनादीन् संस्थाप्य सम्बन्ध-तौल्ये ऽपि, प्रतिकूलान् दुर्योधनादीन् बहिर्-निष्कास्य । दक्षिणस्याः शरणं दिशः -- "दक्षिणा दिक्-कृता येन शरण्या पुण्य-कर्मणा" (रा॰ आ॰ ११.८२) इत्य् उक्त-प्रकारेण, दक्षिण-दिशः शरण्य-भूतं तिरुविष्णगरं प्राप्य स्थित उपकारकः । मम शरणम् — मम शरण्यः । मत्-कृष्णः - मम भव्य-भूतः । मया [[दाखवान्|दासवान्]] - मया दास्यं कर्तुं प्राप्तः । मम पिता - ममोपकारकः । लोकशब्दः श्रेष्ठे वर्तते ॥ ८ ॥
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
 
@@ -93,7 +115,6 @@ stays in Thiruviṇṇagar and protects the southern direction:
 
 + देवों के प्रबल रक्षक और असुरों के क्रूर मृत्यु बनकर अपनी चरणछाया में अनुकूल अर्जुनादि भक्तों को बिठाकर तथा प्रतिकूल दुर्योधनादियों को उस से बहिष्कृत करके दक्षिण दिशा के रक्षक, तिरुविष्णगर का आश्रय लेने वाले, उपकारशील मेरे श्रीकृष्ण प्रभु, मेरे रक्षक, शेषी और पिता हैं ॥ ८ ॥
 
-</details>
 </details>
 </details>
 
@@ -136,5 +157,12 @@ stays in Thiruviṇṇagar and protects the southern direction:
   
 तेस मेवित्तॊऴुन् दिरुविण्णग रॆऩ्ऱुम्, विण्णोर् सिरङ्गळाल् वणङ्गुम् तिरुविण्णगरॆऩ्ऱुम् कीऴे कूऱियिरुक्क, पूमियिलॆल्लोरुक्कुम् सरणागैयिल् ऐयमॆऩ्? आयिऩुम् तॆऩ्दिसैक्कुच् चरण् ऎऩ्ऱदु, अवर्गळ् कण्डु कॊण्डिरुक्क पाक्यमुडैयराऩदालाम्। दक्षिणा दिक् कृता येन शरण्या पुण्यकर्मणा तक्षिणा तिक् क्रुदा येऩ सरण्या पुण्यगर्मणा। ऎऩ्ऱबडि अगत्तिय मुऩिवराले सीर्दिरुत्तम् सॆय्यप् पॆऱ्ऱ तिक्किलुळ्ळार् तङ्गळ् सॆन्दमिऴ् सॊऱ्कळाले तुदित्तुत् तॊऴुदॆऴप् पाङ्गाम्बडि तॆऩ्दिक्किले तिरुविण्णगर् सेर्न्दाऩागैयाले तिव्यप्रबन्दङ्गळैत् तोऩ्ऱुविक्कुम् कैङ्गर्यत्तिल् ऎऩ्ऩै इऴिय वैक्किऩ्ऱागुम्। ऎऩक्कु सरणाय् ऎऩक्कु मयर्वऱ मदिनलमॆऩ्ऱ कण् अळित्ताऩाय् ऎऩदु कैङ्गरियत्तैक् कॊण्ड ऎऩदु स्वामियागिऱाऩॆऩ्ऱदु मेलडियिऩ् करुत्तु। (८)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र॥ शुर‌ु - (अनुकूलराद देवतॆगळिगॆ, र्व(वल्) शरण्- प्रलवाद रक्षकवस्तुवागि, आम्म्-आगि, अशुरर् कु (प्रतिकूलराद) असुररिगॆ, वॆन- क्रूरवाद, कूमुम् आय्- मृत्युवागियू, उलकम्-अन्नह जनरन्नु, र्तशरण् निल् की - तन्न पादच्छायॆ यल्लि, वैत्तु व-(आश्रितरन्नु इट्टु कॊण्डू, वैयादु (अनाश्रित रन्नु इडदॆ, आ-इरुववनागि, तिरुविण्णकर्- श्रीदिव्य पुरियल्लि, शेर्-सेरिवासमाडुत्तिरुव, पिरा-स्वामियाद, ऎङ्कर्ण्ण-नन्न श्रीकृष्णनागि, ऎन्नॆ आळुडै-नन्नन्नु दासनागिमाडिकॊण्ड, ऎन्नप्पने नन्न स्वामिये, ऎशरण्-ननगॆ शरण्यनु.
+
+ता॥ देवतॆगळिगॆ शरण्यवागियू असुररिगॆ मृत्युवागियू, आश्रितरन्नु तन्न पादच्छायॆयल्लि इट्टु अनाश्रितरन्नु इडदॆ श्रीदिव्य पुरियल्लि वासमाडुत्तिरुव स्वामियाद नन्न श्री कृष्णरूपियाद भगवने नन्नन्नु दासनागि माडिकॊण्डिरुव नन्न शरण्यनु.
 </details>
 </details>

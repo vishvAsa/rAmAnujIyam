@@ -35,6 +35,26 @@ Go and bow to him, fold your hands and praise him for me also:”
 
 निद्दॆयिन्द ऎच्चरगॊळ्ळुवुदु, नडुवॆ उण्टाद प्रेमकलहगळन्नु बगॆहरिसिकॊळ्ळुवुदु मत्तॆ कूडि मेयुवुदु \(इरुवुदु\) आद शुद्धमनस्सिन हंसगळे, जालिसिद दडक्कॆ बडियुव अलॆगळ मेलॆ शङ्खगळु सेरुव तिरुवण् वण्डूरिनल्लि हूगळिन्दलू, तम्पाद तुलसियिन्दलू हॆणॆद किरीटवन्नुळ्ळ नम्मपरमपुरुषनन्नु कण्डु, कैगळन्नु जोडिसि, पादसेवकळाद नन्न परवागियू प्रार्थिसि. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+तं  
+संश्लेषातिशयप्रियाः प्रियतमासक्ताश्च हंसाः प्रियं रम्ये श्रीमधुकृत्पुरे मम विभुं दृष्ट्वा च कृत्वाञ्जलिम् ॥ दिव्यश्रीतुलसीस्रगञ्चितशिरोमौलि हरिं सादरे स्तोत्रेर्युक्ततमैर्ममाप्यनुगुणैर्युयं भृशं शंसत |
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Ye, inseparable swans, against the ill-effects of separation forewarned!  
+Go to our Sire, with cool tuḻacī garland on His crown adorned,  
+Who resides in Tiruvaṇvaṇṭūr, on whose soft sands  
+Conches converge and worship Him, on my behalf also, with folded hands.
+
+### Notes
+
+\(i\) Estrangement on some slight pretext, followed by reconciliation, culminating in union between the lover and the beloved, are factors which commonly characterise connubial relationship. The swans, moving always together, do not, however, have to pass through these vicissitudes.
+
+\(ii\) The Nāyakī’s request to the swans to worship the Lord on her behalf as well and sing the song of benediction unto Him, sets the pace for those who are not fortunate enough to visit the various pilgrim centres but keenly miss the bliss. These persons request the fortunate visitors to those places to worship on their behalf also. It is not exactly worship by proxy but the expression of one’s yearning for worship.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३३४७ - ०५</summary>
@@ -65,7 +85,7 @@ Go and bow to him, fold your hands and praise him for me also:”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
 
@@ -83,6 +103,7 @@ Go and bow to him, fold your hands and praise him for me also:”
 [^1_5_5]: विरक्तानां शङ्खानां वा ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
 
@@ -90,7 +111,6 @@ Go and bow to him, fold your hands and praise him for me also:”
 
 + प्रणयकलह और उस का समाधान करने के लिये दुख को पहले से ही जानकर अपनी प्रिया के साथ सदा विचरण करने वाले हे सुन्दर हंसों ! सघन पंक के ऊपर शंखों से व्याप्त तिरुवण्- वण्डूर दिव्यदेश में विराजमान सुन्दर शीतल तुलसीमाला से अलंकृत किरीटवाले मेरे स्वामी का दर्शन कर, करबद्ध हो मुझ दासी के कार्य का भी उन्हें बोध कराना ॥ ५ ॥
 
-</details>
 </details>
 </details>
 

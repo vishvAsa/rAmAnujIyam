@@ -8,6 +8,14 @@ title = "+०७ श्रीः श्रियै"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+सर्वादिः, सर्वनाथस्, त्रि-भुवन-जननी-वल्लभः, स्वाश्रितार्थी,  
+विष्वग्-व्याप्त्य्-आतिदीप्तः, विमत-निरसनः, स्वाङ्घ्रि-सद्-भक्ति-दायी ।  
+विश्वाप्त्यै वामनाङ्गः, स्व-विभव-रस-दः, स्वान्त-निर्वाह-योग्यः,  
+स्वार्थेहो, बन्ध-मोक्ता, स्व-जन-हिततया द्वा-दशाख्याभिर् **ऊचे** ॥ (2-7) 29
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 "ते केशवाभिमतताम् **अभजन्त** हन्त  
@@ -33,7 +41,7 @@ title = "+०७ श्रीः श्रियै"
 ऎम्बार् इत्तिरुवाय्मॊऴि अरुळिच्चॆय्यप्पुक्काल्, “श्रीवैष्णवऩाऩेऩ् ऎऩ्गिऱार्” ऎऩ्बराम्; वैष्णवत्वसिह्नमिऱे तिरुद्वादचनामम्। आऴ्वारुडैय नॆडुमाऱ्कडिमै(८-१०)युम्, ऎम्बॆरुमाऩुडैय नॆडुमाऱ्कडिमैयुम् इरण्डायिऱ्ऱु नॆडुमाऱ्कडिमै; अदिल् ऎम्बॆरुमाऩुडैय नॆडुमाऱ्कडिमै इत्तिरुवाय्मॊऴि।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ७</summary>
 
@@ -54,6 +62,7 @@ title = "+०७ श्रीः श्रियै"
 [^7_0_3]: ८.१० दशकम् । 'दीर्घ-व्यामोहः' इत्यस्य 'प्रीतिर्' इत्य् अर्थः; सा द्विविधा । प्रथमा भगवतः तद्-भक्त-भक्त-पर्यन्त-व्यापिनी, अस्मिन् दशके प्रथमम् उपपाद्यते । ८.१० दशके तु सूरेः प्रीतिः प्रतिपाद्यत इति विवेकः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ७</summary>
 
@@ -63,8 +72,16 @@ title = "+०७ श्रीः श्रियै"
 यहाँ पर दृष्टान्तोंसे दिखाया गया है, श्रीविभीषण, श्रीसुग्रीव, श्रीमालाकार, श्रीघण्टाकर्ण पर किया गया भगवत्कटाक्ष, उनके सम्बन्धियों तक पहुंचा है। इसका विवरण, मूलग्रन्थ में किया गया है ।
 
 </details>
-
-[[P316]]
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+In the seventh stanza of the last decad, the Āḻvār had mentioned that the Lord’s benevolent grace did not stop with him alone but overflowed its continents and extended to all those connected with him in the preceding and succeeding generations as well. Overwhelmed by this extraordinary benevolence of the Lord the Āḻvār expatiates on it in this decad.
+
+Of the numerous auspicious traits of the Lord extension of His love and care not only to His devotees but all those associated with them, is indeed exemplary.
+
+After Rāvaṇa was slain by Śrī Rāma, Vibhīṣaṇa was called upon to perform the funeral rites of his brother. But then Vibhīṣaṇa demurred, saying that he would not do any such thing for such a great sinner as Rāvaṇa. Śrī Rāma (the very personification of Grace) had, however, no bitterness towards Rāvaṇa and all the bitterness was only on the part of Rāvaṇa, an one-sided affair! Now that Rāvaṇa was dead he would no longer repel Śrī Rāma’s good offices, that is, if Vibhīṣaṇa performed the funeral rites at Śrī Rāma‘s bidding. If Vibhīṣaṇa still demurred and declined to act, Śrī Rāma would do it himself; if Vibhīṣaṇa was a brother unto Rāma, so was Rāvaṇa, as Vibhīṣaṇa’s brother. There are several other instances where the Lord extended the area of His benevolence, bringing within its purview all those associated with His devotees. This is being illustrated in this Tiruvāymoḻi.
+
+The Lord’s twelve principal names, Keśava, Nārāyaṇa etc., are dealt with in these stanzas, in the same order in which these names are recited by the devotees in the course of their diurnal prayers. There are, therefore, 13 stanzas in this decad (12+1 end-song), as against the usual 11 stanzas (10+1 end-stanza).
 </details>
 </details>

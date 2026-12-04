@@ -34,6 +34,21 @@ will they learn any other story about them except Rama’s?
 
 ई पद्यदल्लि आऴ्वाररु रामावतारवन्नु नॆनॆदु भावपरवशरागिद्दारॆ. “नावॆल्ल एनादरू कलियबेकॆन्दिद्दरॆ, अदन्नु श्रीरामचन्द्रनन्नु अवन नडतॆयन्नु नोडिये कलियबेकॆन्नुत्तारॆ. अवन पितृवाक्यपरिपालनॆ, जनप्रीति, आश्रितरिगॆ रक्षणॆकॊडुव दृढनिर्धार, भ्रातृप्रेम हीगॆ. अनेकआदर्शगळन्नु पालिसिद श्रीरामप्रभुविन अवतार चरित्रॆयन्ने नोडि, नाम हेगिरबेकॆन्दु तिळियिरि.” ऎन्नुत्तारॆ आऴ्वाररु. श्रीरामचन्द्रनु तन्न अवतार समाप्तिय कालदल्लि हुल्लु मुन्ताद अति सण्ण सस्यगळन्नू, इरुवॆ मुन्ताद पुट्ट प्राणिगळन्नू उपेक्षिसदे, तम्म उद्धारक्कॆ ऒन्दू उपायवन्नु अरियदे इद्द ऎल्लाजीवराशिगळन्नू तन्नॊडनॆये सान्तानिक ऎम्ब लोकक्कॆ करॆदॊय्दनष्टे\! अदक्कॆ कारण आ जीवराशिगळल्लि रामनन्ने सदानॆनॆसुत्तिरुव जनरु बाळुत्तिरुव अयोध्यॆयल्लि अवॆल्ल इद्दवॆम्बु दे. हीगॆ, अयोध्यॆयल्लिद्द, सण्ण, दॊड्ड, ऎम्ब भेदविल्लदे ऎल्लि जीवराशिगळन्नू तन्नॊडनॆये करॆ दॊय्द श्रीरामचन्द्रन करुणॆयेअपार, एनादरू ऒळ्ळॆयदन्नु कलियबेकॆन्नुववरु श्रीरामनिं दल्लदे बेरॆ यारिन्द एनन्नु कलियलुसाध्य? अवनन्नु प्रीतिसि, स्तोत्रमाडि, अवनु नडॆदन्तॆ नडॆदु अवनकृपॆगॆ पात्ररादरॆ मात्र अवनिन्द ऎल्लवन्नू कलियलु साध्य ऎन्दे आऴ्वारर भावनॆ.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+आ आ  
+सर्वॆ चापि चराचरास्सु महितायोध्यापुरे वासिन सर्वत्रापि पिपीलिकातृणमुखा च धातुस्सम् । मुक्त साधनवर्जिता आपि परं धामाव्ययं प्रापिता किं रामन्नु विना प्रभुं तदितरासक्कास्सु रेवोत्तु का?
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Will those in quest of Knowledge seek to Know any but Irāmapirāṉ,  
+Who did instil love great for Him even in the smallest ant  
+And tiny grass in Ayōtti, the blessed city (with God-love rampant),  
+Things still and mobile, with no effort on their part,  
+Of all the places in this world, created by Nāṉmukaṉ?
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३४९७ - ०१</summary>
@@ -60,7 +75,7 @@ will they learn any other story about them except Rama’s?
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
 
@@ -90,13 +105,13 @@ will they learn any other story about them except Rama’s?
 [^5_1_5_3]: चेतनम् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
 
 भावार्थ — प्रिय और हित का चिन्तन करने वाले सज्जन, श्री अयोध्या में विद्यमान समस्त पदार्थों को अपने संश्लेष और विश्लेष अवस्था में सुख और दुःख के भागी बनाकर निर्हेतुक कृपा करने वाले महोपकारक चक्रवर्ती दशरथकुमारको छोड़कर अन्यका, अपने योगक्षेमके लिये आश्रय लेंगे क्या ? यह विषय इस गाथा से वर्णन किया जा रहा है ।
 
 + ब्रह्मा की सृष्टि में, अयोध्या में किसी साधनानुष्ठान के बिना, निर्हेतुक कृपा के सहारे रहने वाले तृण से चींटी तक के चेतनाचेतन पदार्थों को परमपद पहुँचाने वाले उपकारशील श्रीराम को छोड़कर, सदा श्रीराम के गुणों की चर्चा से युक्त अभ्यास करने वाले भक्तजन किसी का अभ्यास (आश्रयण) करेंगे क्या ? अर्थात् नहीं ॥ १ ॥
-</details>
 </details>
 </details>
 
@@ -154,5 +169,23 @@ will they learn any other story about them except Rama’s?
 इप्पासुरत्तिल् नऱ्पालुक्कुय्त्तऩऩ् ऎऩ्बदऱ्कु आगरत्तिऱ् पोले नञ्जीयर् मुदलाऩार् उरैयिलुम्, इङ्गे नल्ल स्वबावत्तिऱ्कुच् चॆलुत्तिऩऩ् ऎऩ्ऱ पॊरुळे कॊळ्ळप्पट्टिरुप्पिऩुम् इरण्डाम् पाट्टिऩ् अवदारिगैयिले नञ्जीयर्, अवर्गळैयुम् कूडक् कॊण्डु तिरुनाट्टिऱ्कु ऎऴुन्दरुळिऩऩ्' ऎऩ्ऱदैयुम् इदऩ् पॊरुळागक् काट्टिऩार्। पिरिवाऱ्ऱामैयैप् पणित्ताल् अवऩोडु अन्द कारणत्तिऩाले अवैयुम् मेलुलगम् तॊडर्न्दऩ ऎऩ्बदु तॆळियलागुमे। उरैक्कारर् मेलुलगम् अडैवित्तदैये मुक्कियमाऩ पॊरुळागक् कॊण्डार्। आगरत्तिल् १०आवदु पाट्टिले अदु विषयम् सॊल्लप्पडुम्। आग मुदलिलुम् कडैयिलुम् इरामऩैक् कॊण्डदाल् राम कुणाऩुबवत्तैये इत्तिरुवाय्मॊऴिक्कु प्रदाऩार्त्तमागक् कॊळ्वर्।  
 इरण्डाम् पाट्टिल् नडन्दमै ऎऩ्ऱविडत्तिले अयोत्तियिल् पुऱप्पट्टवर्गळोडु सेर्न्दु नडन्ददु सॊल्लप्पडलाम्। १०आवदु पासुरम् पॊदुवायिरुप्पदाले इरामबिराऩै आगरत्तिल् उदाहरणमाग उरैत्तत्तऩै। मुदऱ्पाट्टु इन्नाट्टिले नऱ्पालुक्कु उय्त्तदै मट्टुमे मॊऴिवदाम्। साकेते मुक्तिदानात् स्थिरचरजनुषाम् सागेदे मुक्तिदाऩात् स्तिरदरजनुषाम् ऎऩ्ऱ तात्पर्य रत्नावळियिलुम् अवऩैये तारग पोषग पोक्यमागक् कॊळ्गैयाम् मुक्तियै सागेदत्तिले अळित्तदे अरुळप् पॆऱ्ऱदु। मेऱ्पाट्टिऩ् पॊरुळै सर्वशो रक्षकत्वात् सर्वशो रक्षगत्वात् ऎऩ्ऱु सङ्ग्रहित्तिरुप्पदु, ’नाट्टैयळित्तु उय्यच् चॆय्दु नडन्दमै' ऎऩ्ऱदॆल्लामागुमॆऩवुम् कॊळ्ग। (१)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र पा- बॆळॆदु हरडिकॊण्डिरुव, पुल् मुदला-हुल्लु मॊदलाद वुगळन्नू, पुल् ऎष्टु आदि-अतिक्षुद्रवाद इरुवॆ मॊदलादुवु गळन्नू, नक्सल् – (रामन गुणानुसस्थानवुळ्ळ) ऒळ्ळे प्रदेशवाद अयोयिल्-अयोध्यानगरदल्लि, नाम् - (गुणानुभव प्रीति युक्तरागि) वासमाडुत्तिरुव, शराशर-चराचरात्मकवाद, मुखं वुम्-सकल पदार्थगळन्नू, नानु कनार् पैल्सp-चतुर्मुख सृष्ट वाद, नाट्टुलोकदल्लि, ऒनुइनि ये (उजीवनोपायवॆन्दु) ऒन्दु भावनॆयू इल्लदॆ इद्दाग्यू, नप्पलुक्कु-ऒळ्ळे प्रदेशवाद प्राप्यस्थलदल्लि, 
+उर्न इट्टनु. (आदुदरिन्द) कट्टर्-कलियलु आशॆयुळ्ळवरु, इराम पिरान्य-श्रीरामस्वामियन्नु, अल्लाल्- बिट्टरॆ, मखम्-बेरॆ यारन्नादरू, करो-तिळिदु भजिसुवरो ?
+
+ता!! चतरुख स्पष्टवाद ई प्रपञ्चदल्लि अयोध्यानगरदल्लि बाळुव तृणादि पिपीलिकादि सकल चराचरवस्तुगळन्नू (सकल प्राणिगळन्नू) करयोगाद्रु पाय निष्ठॆयु इल्लदॆ इद्दाग्यू साक्षा दै कुण्णदल्लि तन्नन्ने आश्रयिसि आनन्निसुव नित्यसूरिगळन्तॆ माडिद श्रीरामरूपियाद भगवानन्नु हॊरतु बेरॆ यारन्नादरू सेविसल पेक्षॆयुळ्ळवरु उण्टो? (इन्तह श्रीरामनन्नु बिट्टु इन्नु यारु भजिसुवरु ?) 
+यावरो,
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) When *Irāmapirāṉ* (Śrī Rāma) went into exile, even inanimate things got choked with grief, the trees withered away, the tanks and rivers boiled up to such an extent that none could go near them. And when He returned to Ayodhyā at the end of His exile, the trees started yielding fruits out of season, the orchards were all in full blossom, betokening the exuberance of their joy over the Lord’s home-coming. Such was the great spell of love cast upon all things, still and mobile, and all creatures in the blessed Kingdom of Ayodhā, by Lord Rāma! It has to be noted that this God-love of amazing magnitude was generated in them by the Lord’s spontaneous grace, without any effort on their part such as pursuing the paths of discipline laid down by the Śastras for cultivationg it. This aspect has been dwelt upon in aphorism 105 of ‘Ācārya Hṛdayam’ with the Author’s characteristic profundity. Even trees and animals were spell-bound, when the Lord, during His next Avatāra as Kṛṣṇa, produced sweet strains from His magic flute.
+
+\(ii\) In his ‘Dramiḍopaniṣad tātparya Ratnāvali’ Śrī Vedānta Deśika, however, interprets this song, as referring to final emancipation of all things and beings in Ayodhya, due solely to Śrī Rāma’s voluntary grace. “Śākethe muktidhānāt”. All the other glossators, except the author of the twelve thousand grantha commentary, hold that this song highlights Lord Rāma’s extraordinary grace in investing the creatures in Ayodhyā with an abundance of God-love, matching with that of the denizens in the High Heaven. Nāṉmukaṉ (Brahmā) is the demi-urge nominated by the Supreme Lord for carrying out the function of creation. Even so, in the worlds created by him there was just one place known as Ayodhyā where all creatures, including the tiniest of beings and things like the ants and grass, were soaked exclusively in love for Lord Rāma, instead of being dependent on Brahmā, the ostensible Creator. Among the living creatures, the ant is the smallest and the grass is the tiniest among things, still and immobile. Mention of these two in this song, goes to emphasise that it is not one’s spiritual learning and deep erudition that secure the final goal of ‘Mokṣa’ but the Lord’s sweet to spontaneous grace and ‘apratiṣedha’ or non-resistance the influx of His grace, on the part of the beneficiaries. Of all places within the ambit of creation of that functionary, known as Brahmā, there is just one, called Ayodhyā where all things and beings from the highest to the lowest, subsist on God-love a passionate love for Śrī Rāma, in total replacement of the normal source of sustenance, namely, food. And, therefore, can one long to know of any but Lord Rāma who instilled such love out of His sweet, spontaneous grace?
+
+\(iii\) Among our Pūrvācāryas (Great Preceptors), Kūrattāḻvāṉ felt that the perfections and graces of Godship were complete in His incarnation as Rāma, eclipsing the glories of all the other Avatāras of the Lord. Bhaṭṭārya, the illustrious son of the illustrious father, had also a distinct predilection for Rāmāvatāra, before whom all the other Avatāras paled into insignificance, according to him. One day, he reacted sharply to the observation made by one Ciriāttāṉ that Lord Rāma did not display the virtue of condescension (Saulabhya) to the remarkable extent displayed by Lord Kṛṣṇa by running an errand, on behalf of the Pāṇḍavas like unto a carrier-pigeon. Bhaṭṭārya stoutly defended his own position, saying: “It is not so; Rāma would have certainly been prepared to go as a messenger but there was none to bid him to carry any message”.
 </details>
 </details>

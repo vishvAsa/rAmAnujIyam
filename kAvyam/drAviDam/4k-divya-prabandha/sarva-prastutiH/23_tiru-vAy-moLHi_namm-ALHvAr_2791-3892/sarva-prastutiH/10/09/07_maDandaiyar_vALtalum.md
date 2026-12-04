@@ -33,6 +33,22 @@ and rests on the ocean in Kuḍandai.
 
 आळवाद क्षीरसमुद्रदल्लि मलगिकॊण्डु केशिऎम्ब राक्षसवन्नु संहरिसि आशितरनु संरक्षि सलु, तिरुक्कुडन्दैऎम्ब दिव्यदेशदल्लि नॆलॆसिरुववनाद, तिरुक्कोवलूरिन नारायणन, केशवन हॊळॆयुव रत्नगळिन्द कूडिदकिरीटवन्नु धरिसिदवन दासरिगॆ सेरिदवराद स्त्रीयरु ई भक्तरिगॆ आशीर्वादमाडि मङ्गळहाडलु, एळुजन मरुतुगळु, अष्टवसुगळु, सततवागि स्तोत्रगळन्नु हाडिदरु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+दशम शतक.  
+श्रीकेशवो मुधिशयशुभरत्न मळि- र्गोपालक विजयते नन कुम्म पुल्याम् । भक्ता९ किलास्य मरुतो वसव तुष्टा- स्सु त्वा स्वकीयललनानिवत्तु धन्या ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+When the ladies sang the glory of these great marchers  
+Who did from generations serve Kēcavaṉ, our Sire,  
+Who did repose on the ocean unfathomable and now reclines  
+In Kuṭantai sporting the gleaming gem-set crown,  
+The ‘Marutars’ and ‘Vacus’ did their glory laud  
+And kept following them as far as they could.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८७७ - ०७</summary>
@@ -58,7 +74,7 @@ and rests on the ocean in Kuḍandai.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
 
@@ -75,6 +91,7 @@ and rests on the ocean in Kuḍandai.
 
 [^9_7_1]: वंश-परम्परया ।
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
 
@@ -82,7 +99,6 @@ and rests on the ocean in Kuḍandai.
 
 + अगाध क्षीरसागर में शयन करने वाले, आश्रितों के लिए श्रीकृष्णरूप में अवतीर्ण, उज्ज्वल मणिमय किरीटधारी, कुम्भकोण दिव्यदेश में विराजमान, हमारे गोपाल के कुल परम्परा से समाश्रित भक्तोंका देवस्त्रियोंके द्वारा मङ्गलाशासन ( जय जयकार ) करने पर, मरुद्गण और अष्टवसु उन (भक्तों) के पीछे - २ जाकर सर्वत्र स्तुति करने लगे ॥ ७ ॥
 
-</details>
 </details>
 </details>
 
@@ -123,5 +139,22 @@ and rests on the ocean in Kuḍandai.
 उबयविबूदिनादऩाय् अदऱ्कुत् तक्क नवरत्ऩ तिव्य किरीडम् अणिन्द परवासुदेवऩ्, प्रह्मरुत्रादिगळाले सेविक्कप्पट्टु अवर्गळिऩ् वेण्डु कोळुक्किणङ्गि अवदारङ्गळ् सॆय्वदऱ्कागत् तिरुप्पाऱ्कडलिल् किडन्दरुळि अवऩे नाऩॆऩ्ऱु तॆरिविक्कत् तिरुक्कुडन्दैयिलुम् किडन्दरुळि, तिरुप्पाऱ् कडलिल् मुऴुमैयाऩ सयऩम्, तिरुक्कुडन्दैयिल् किडन्दवाऱॆऴुन्दिरुन्द काट्चि, सिल विडङ्गळिल् वीऱ्ऱिरुक्कै, सिल इडङ्गळिल् निऩ्ऱ तिरुक्कोलम् ऎऩ्ऱवाऱु कॊण्डिरुक्किऱाऩॆऩ अऱिन्दु पक्तर्गळाऩ इम् मुक्तर्गळुक्काग अवऩ् पल विडङ्गळिले परविऩ वण्णम् नामुम् पलविडम् परवि मुक्तर्गळैप् पुगऴ वेण्डुमॆऩ्ऱु वसु मरुत्तु मुदलाऩोर् मुदलिल् तोत्तिरम् सॆय्यत् तॊडङ्गिऩवर् विडामल् तॊडर्न्दु वन्दऩरॆऩ्ऱबडि। मेले वैगुण्डम् पुगुदलैप् पणिक्कप् पोगिऩ्ऱार् अङ्गे इवर्गळ् पोग मुडियादागैयाल् प्रह्माण्डम् कडक्कुम् वरैयिल् अवर्गळ् विडामल् तॊडर्न्दऩ रॆऩ्बदऱ्काग इङ्गे वरुळिऩार्। प्रह्माण्डत्तिऩिऩ्ऱु प्रक्रुदि मण्डलम् कडप्पदु वरैयिलुङ् गूड इङ्गे कूऱियायिऱ्ऱॆऩ्ग।  
 कुडन्दै ऎम् कोवलऩ्। कुडन्दै मूलमे तिरुवाय्मॊऴियिरुप्पदु पिऱ्कालत्तिल् तॆरियप्पोगिऱदै आऴ्वारुक्कुक् काण्बित्तु, कुडन्दैयॆऩ्ऱुम् ऎम् ऎऩ्ऱुम् परमबदम् सॆल्लुम् इवर् इङ्गे तिरुवाय् मलर्न्दरुळ ऎम्बॆरुमाळ् सङ्गऱ्पित्ताऩ्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र तॊडु कडल, अगाधवाद समुद्रदल्लि, किडन-शयन माडि रुव ऎम् केशर्व-नम्म केशवनाद किळरॊळि मणि मुडि-प्रकाशिसुव तेजस्सुळ्ळ रत्न किरीटगळॊडनॆ कूडिद, कुड-कुम्म पुरियल्लि शयन माडिरुव, ऎम् कोवर्ल - नम्म गोपालकनाद कृष्णनिगॆ, कुडि अडिया दासभूतरिगॆ सेरिद, मडयर्-अवरवर स्त्री जनरु, वायत्तलुम्-स्तोत्र माडलु, मरुतरु-मरुत्तुगळू, वशुक्क ळु-अष्टवसुगळू, ऎष्टु म् तॊडर् न्नु - ऎल्लॆल्लू अनुवर्तिसि, तोरम् सॊल्लिनर्- स्तोत्रगळन्नु हेळिदरु. 
+13 
+e 
+598
+
+ता॥ अगाधवाद समुद्रदल्लि शयन माडिरुव नम्म केशवनाद दिव्य तेजोमयकिरीटनाद कुमृपुरीश्वरनाद गोपालकनिगॆ दास भूतरादवरन्नु स्त्रीजनरु स्तोत्रमाडलु, मरुत्तुगळू अष्टवसु गळू ऎल्ला कडॆगळल्लू अनुवर्तिसि स्तोत्र माडिदरु.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) Not satisfied with what they did, in their respective areas, unto the distinguished marchers to Heaven, the ‘Maruth Gaṇas’ and ‘Aṣṭa Vasus’ went beyond their territorial limits, as far as they could, singing all the time the glory of these great souls on their upward journey. As a matter of fact, even these Devas, reputed for their rapid movements with immense speed, could not keep pace with the holy band on their heavenly ascent, as they were speeding fast towards the Lord in Heaven, Who would not brook separation from them, any longer.
+
+\(ii\) The Heaven-bound Śrī Vaiṣṇavas are adored and revered by the people *en route*, as the hereditary vassals of the Lord, enshrined in Tirukkuṭantai (Kumbakōṇam in Tamil Nādu), the ‘Insatiable Nectar’. So great was Nammāḻvār’s fascination for this holy centre where the Lord reclines on the serpent-bed, out of loving condescension that he could not lift his mind off it, even at this crucial stage. Tirumaṅkai Āḻvār, who closely followed in the foot-steps of Nammāḻvār, also began and wound up his grand hymnals by referring to the holy Tirukkuṭantai.
 </details>
 </details>

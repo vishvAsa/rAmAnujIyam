@@ -39,6 +39,20 @@ and his handsome body is like the petals of a red lotus.”
 
 ईग आऴ्वाररु हंसपक्षिगळन्नू, बकपक्षिगळन्नू प्रार्थिसुत्तारॆ. “कॊळद नीरिनल्लि आहार वन्नु हुडुकुव हंसपक्षिगळे\! बकपक्षिगळ समूहगळे नन्न आसॆगॆ तक्कन्तॆ निम्मन्नु गुम्पु गुम्पागि नोडुत्तिद्देनल्ल\! निम्मन्नु हीगॆगुम्पागि नन्नस्वामिय बळि दौत्यक्कॆ कळुहिसलु बहळ सन्तोष वागिदॆ. नानु नन्न स्वामियन्नु अगलि, आहारगळन्नु तॊरॆदु उपवास इद्देनॆ. नीम मात्र निम्म आहारवन्नु हुडुकबहुदो? आद्दरिन्द, अवनु इरुव तम्पाद तिरुमूऴिक्कळङ्गॆ होगि, कॆन्दाव रॆयन्नु होलुव अवन कण्णुगळु, कैगळु, पादगळुळ्ळ, कॆम्पाद तॊण्डॆहण्णिनन्थ तुटिगळुळ्ळ हागू तावरॆ बळ्ळिय ऎलॆय बण्णद दिव्यशरीरवन्नुळ्ळ स्वामियन्नु अवन सौन्दर्यवन्नू काणलु नानु तक्कवळो अल्लवो? अवनन्नु काणदॆये नानु होगिबिडुवॆनेनो?” ऎन्दुकेळिरि. ऎन्दु हेळु त्तारॆ.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+संश्लेषकालमनिशं च विचिन्त्य चित्ते नेत्रद्वये ऽप्यहमिहास्मि हि साश्रुपूरः । नारायणः कमलया सह भाति हि श्री — नावाय् - पुरेऽत्र तु विशामि कदा ? न वेद्मि ||
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Ye, flocks of cranes and herons, your food you seek  
+In the big ponds over here, better go to cool Mūḻikkaḷam and ask  
+The Lord whose eyes, hands and feet and the red lotus are alike,  
+Whose lips are like a red fruit and whose complexion does match  
+The lotus leaf, whether unto Him I won’t be a match.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३७४१ - ०३</summary>
@@ -64,7 +78,7 @@ and his handsome body is like the petals of a red lotus.”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
 
@@ -77,6 +91,7 @@ and his handsome body is like the petals of a red lotus.”
 उचिता न भवामः पृच्छत - वयम् एकत्र यथा निश्चयं प्राप्नुमस् तथा निष्कर्षेण पृष्ट्वा ऽऽगच्छत । स इतः परम् अपि "एतदपेक्षितम्" इति तिष्ठति चेत् प्राणान् कथंचिद् रक्षन्त्यस् तिष्ठामः, "नापेक्षितम्" इति तिष्ठति चेद् वयम् एकत्र यथा निश्चयं प्राप्तुमस् तथा निष्कर्षं कृत्वा पृष्ट्वा त्यजत । तटाक-जल-मुखे आहारं विचिन्वन्तः - अधिक-जल-समृद्धिमति तटाके जले आहारान्वेषण-मात्रं वर्तते युष्माकम् । उपवास-कृशाहम् इव न भवत, आहारस्य गलाधः-संयोगस्यानुकूलं किल युष्माकं पौष्कल्यम् । बक-संघाः सारस-संघाः -- "यां कपीनां सहस्राणि" (रा॰ सुं॰ ३०३) इत्य् उक्त-प्रकारेण, नेत्रेण दृष्टान् सर्वान् प्रेरयति । "केचन प्रेषिताः, ते ऽस्मत्-कार्यं पारयेयुः" - इति [[बिलम्बं|विलम्बं]] [[सोढ़वा|सोढ्वा]] स्थातुं योग्यो विषयो न भवति हि । शीतल-मूलिक्कले नित्यं वसतः - विरह-तप्ताया मम, तच्छ्रम-हरे देशे प्राप्ति-दुर्लभा जाता खलु । रक्त-कमलेत्यादि - तच्छीतलतायाः निदानस्यान्तः परिमल-वत्-तटाकस्य प्रकारः; रक्त-विकसित-तामरस-सदृश-नयन-प्रभृति-दिव्यावयव-वतः प्रथम-सम्बन्ध-कृन्-नयने, तद्-अवलोकन-जितान् आलिङ्गन्तौ करौ, स्पर्श-जितानां पतन-स्थानं श्री-चरणौ श्री-चरणयोः पतितानां सांत्वन-पूर्वक-धृति-कृत्-स्मितम् । तत्-कमल-पत्र-सदृश-श्री-विग्रहस्य - तेषां जीवन-भूतो विग्रहः । अवयवानां परभाग-भूतो रक्त-तामरस-च्छद-वत्-स्थितः श्री-विग्रहः । श्वेत-कमलेत्य् उक्तौ विजातीयता स्याद् इति, "तत्-कमले" इत्य् उक्तम् । स्वामिनः - तादृशावयव-शोभां विग्रह-सौन्दर्यं च प्रदर्श्य [[लेखिततवतः|लेखयितवतः]] । एतद्-विग्रह-सौन्दर्य-पराजिता वैवर्ण्यं धृत्वा वर्तमानास् तस्याननुरूपाः किम् ? इति पृष्ट्वा ऽऽगच्छत । स पुरुषोत्तमश् चेत्, इयं नारीणाम् उत्तमा चेद् एवम् एव स्थातव्यं किल ॥ ३ ॥
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
 
@@ -85,7 +100,6 @@ and his handsome body is like the petals of a red lotus.”
 
 + जलपूर्ण विशाल तालाब के तीर पर आहार की खोज करने वाले हे बकवृन्द ! और सारस वृन्दो ! सुशीतल तिरुमूलिक्कल में नित्य निवासरसिक, लाल कमलपुष्प के समान नयन, कर और चरण वाले, लाल बिम्ब फल के समान अधर वाले, पूर्वोक्त कमल सदृश सुन्दर श्रीविग्रह वाले स्वामी से पूछो कि क्या हम उनके योग्य नहीं हैं ? ॥ ३ ॥
 
-</details>
 </details>
 </details>
 
@@ -125,5 +139,19 @@ and his handsome body is like the petals of a red lotus.”
 वॆळ्ळत्तिले इरै तेडि ऎडुत्तुण्डु कुळिर्न्दिरुक्कुम् कॊक्कुगळैयुम् कुरुगुगळैयुम् सेर्त्तु, ऒऩ्ऱोडॊऩ्ऱु तुणैयागच् चॆऩ्ऱु नीङ्गळ् इव्वाऱु केट्कलाम्; केळुङ्गळ्- ऎङ्गुम् तामरैये तिगऴुम्बडि कुळिर्न्द तिरुमूऴिक् कळत्तिले नॆरुङ्गिऩ ऎऩ्ऩैक् कुळिरक् कडाक्षिक्कवऱ्ऱाऩ तिरुक्कण्गळुम्, कण्डदुम् अणैगिऩ्ऱ तिरुक्कैगळुम् अणैदलुऱ्ऱु अडिमैक्काग उडऩे ऎऩ्ऩाल् वणङ्गप्पडुम् तिरुवडिगळुम् इऩिमैयागप् पेसि अमुदळिक्कुम् तिरुमुगप् पवळमुम् इत्तऩै पुष्पङ्गळैप् पॆऱ्ऱ तामरैयिलैये यॆऩ्ऱवाऱाऩ तिरुमेऩियुम् उडैयऩाऩ कण्णऩै याऩ् अडैय ईडाग माट्टिलेऩा ऎऩ्ऱु। पिराट्टिक्कु अऴगु अवऩुक्कु मेलाऩदु। पिराट्टियैप् पोल आच्रयित्तिरुप्पदु कारणमाग अडिमैयैक् काक्क वेण्डियवऩ् अऴगैक् कवऩिक्कलामो। अवऩऴगुक्कु नेराऩ अऴगु यारुक्कुमिल्लै। अदऩैप्पॆऱ विरुम्बाद विवेगियु मिल्लै। याऩुम् तगुन्दवळॆऩ्ऱे निऩैक्क वेणुमॆऩ्ऱबडि।  
 कुळिर्मूऴिक्कळत्तु। इदऱ्कुमेल् कुळिर्न्द इडमाऩबडियाले इप्पुऩलिऱ् काट्टिलुम् अङ्गे इरै पॆऱुदल् ऎळिदिलामॆऩ्ऱबडि। अक्कमलत्तु। वॆण् तामरैयिलैयैविडच् चॆन्दामरैयिलैक्कु निऱमुण्डॆऩ्ऱु अगरच्चुट्टॆऩ्बर्। उरैयुमॆऩ्बदु अडिगळुक्कुप् पोल् सॆङ्गमलत्तिलुम् सेरुमागिल् अक्कमलमॆऩ्ऱु अव्वूर्क्कमलत्तिऱ्कु मेऩ्मै मॊऴिन्ददुमाम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र। तडम्- विशालवाद, पुनल्‌वाय-तटाकदल्लि, इरैतेरु- आहारवन्नु हुडुकुत्तिरुव, कॊक्कु इनब्बाळ्-हंस पक्षिसमूहगळे! कुरुकु इनाळ् - बक रक्षिसमूहगळे !, कुळिद - श्रमहरवाद, मूक्कळत्तु-तिरुमूक्कळदल्लि, उयुम् - नित्यवासमाडुव, शॆक्क मलत्तु कॆन्दावरॆय, अलर्‌पोलु-हूविनन्तॆ इरुव, कण् कैकाल्- नेत्र हस्त पादगळन्नू, शॆम् कनिवाय्-कॆम्पाद बिमृ फल दन्तिरुव वक्रवन्नू, अक्क मलत्तु-आ तावरॆय, इलै पोलुम्-ऎलॆ यन्तॆ इरुव, तिरुमेनि शरीरवन्नू उळ्ळ, अडिकळुक्कु - स्वामियादव रिगॆ, तक्किलमे - ( अवर सौन्दय्यानुभववं माडलु) नावु योग्य रल्लवो ?, केळी‌कळ केळिरि.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) In each of the four decads, where the Nāyakī despatched messages to her Lord, there is one song, considered to be the very cream of that decad. And now, here is the topical song of this decad. Apprehending that the Lord is totally absorbed in the sweet company of the devotees surrounding Him at Tirumūḻikkaḷam. forgetting all about the Nāyakī, she now wants these birds to remind Him of how she got enthralled by His exquisite charm, reducing her to her present state. The Lord would seem to be oblivious of His own enthralling beauty which had brought on the Nāyakī’s infatuation to such a high pitch that she can’t brook separation from Him, any longer. So then, the Nāyakī deems it fit to remind the Lord, through these birds, of His own ravishing beauty and the magic spell it has cast on the Nāyakī, in particular. It is this special feature that characterises this decad. See also the preamble to this decad, where it has been set out that the Lord’s enchanting charm, in His iconic Form, is the source of inspiration for the Nāyakī’s message conveyed through these birds.
+
+\(ii\) The Nāyakī, according to Nampiḷḷai, wants these birds to ascertain from the Lord whether He has at all any fascination for her. If the reply be in the affirmative, she would try her best to hold on to her life; if otherwise, she would seek some means to put an end to her life, even as Sītā, in captivity, made a desperate bid to strangle herself with her long locks.
+
+\(iii\) The Lord’s complexion is compared to the lotus leaf. See also the Śloka in Rāmāyaṇa which affirms this: ‘tam padmadala patrākṣam’. The word ‘akṣa [akṣam]’. refers both to the eye and the body, the former is comparable to the lotus petals and the latter to the lotus leaf.
 </details>
 </details>

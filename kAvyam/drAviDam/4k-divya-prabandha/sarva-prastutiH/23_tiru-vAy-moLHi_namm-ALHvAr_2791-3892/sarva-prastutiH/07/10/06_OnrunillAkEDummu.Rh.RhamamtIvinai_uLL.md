@@ -32,6 +32,21 @@ all your bad karma will go away.
 
 मत्तॆमत्तॆ आऴ्वाररु कृष्णावतारवन्ने नॆनॆयुत्तिद्दारॆ, ईग अवर मनदल्लि रुक्मिणी स्वयं वरद चित्रमूडिदॆ. रुक्मिणी बलु सुन्दरि, कृष्णनन्नु तानू ऒलिदु बन्दवळु. हागॆये अवनन्नू ऒलिसिकॊण्डु तन्न चतुरतॆयिन्द मदुवॆयाद धीरॆ. ईग कृष्णनु अवळ नळिदोळुगळन्नु तन्न दृढवाद कैगळिन्द हिडिदु आलङ्गिसिकॊण्डिरुवन्था दृश्य अवर मनदल्लि मूडिदॆ. “रुक्मिणी स्वयंवरदल्लि तन्नॊडनॆ होराडलु बन्द रुक्मि मॊदरादवरॆन्नॆल्ल\! कृष्णनु सोलिसि, विजयियादनष्टे. आ कृष्णनु रुक्मिणी समेतनागि तन्न हृदयदल्लि भद्रवागि नॆलॆसिद्दानॆ. तानू अवनन्नु दिनवू प्रतिघळिगॆयल्लू नॆनॆयुत्तिद्देनॆ. अवने इल्लि तिरुवाऱन्विळै ऎम्ब ऊरिनल्लि निन्तु ऎल्लरिगू दर्शन नीडुत्तिद्दानॆ. अवनन्नु नीम ऎल्लरू भक्तियिन्द सेविसिरि भक्तरे\! इदु ऒन्दु सुन्दरवाद नगरि इल्लि नॆलॆसि, निम्मन्नॆल्ला अनुग्रहिसलु विराजमाननागिरुव स्वामियन्नु निम्म मनदल्ले नॆनॆयिरि. ध्यानिसि, निम्म पापगळॆल्ला ऒन्दू इल्लदन्तॆ नाशवागुवम.” ऎन्नुत्तारॆ आऴ्वररु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+तत्राजौहि तदा विजित्य च रिपुं पूर्णां रमां रुक्मिणीं दिव्यालङ्कृतसद्भुजां श्रितममुं कृष्णं मनो मे सदा । स्तोतुं शक्तमिदं भवेदिति हरिग्रमे नदीमातृके भातीदं तु पुरं शुभं नमत भो ! भक्ता अघं नश्यति ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Ye, votaries, all your dire sins will get destroyed  
+If you could with reverence meditate on the city great,  
+The lovely Tiruvāṟaṉviḷai, where resides the Lord,  
+Who once came off with flying colours in a skirmish and caught  
+Uruppiṇi, the damsel, bejewelled and enchanting, in embrace tight  
+And is in my mind firm, for me always to contemplate.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३५५७ - ०६</summary>
@@ -57,7 +72,7 @@ all your bad karma will go away.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
 
@@ -86,6 +101,7 @@ all your bad karma will go away.
 स्वयं कैङ्कर्यं कर्तुं मनोरथयति चेत्, "विचार्य प्रणमत" इति परोपदेशस्य तात्पर्यं किम्? इति चेत्, अस्य स्वानुभवः परोपदेशं हित्वा न तिष्ठेत्; मनसः सम्बोधनस्य "भक्ताः!" इत्यस्य च भेदो नास्ति ॥ ६ ॥
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
 
@@ -94,7 +110,6 @@ all your bad karma will go away.
 
 + शिशुपाल द्वारा स्वयम्बर में उपस्थित होते समय, युद्ध में विजयी होकर, आत्मगुणों से परिपूर्ण श्रीरुक्मिणीदेवी के सुन्दर दीर्घ भुजाओं का संश्लेष करने वाले, सर्वकाल सर्वावस्थाओं में मेरा मन जिस प्रकार स्तुति (चिन्तन) कर सके उस प्रकार उसके भीतर विराजमान, महोपकारक सर्वेश्वरं का वासस्थान, मनोहर तिरुवानुविले नामक जो महानगर है उसका, हे भक्तजनों ! सप्रेम चिन्तन प्रणाम [[कोजिये|कीजिये]] आपके सभी पाप नष्ट हो जायेंगे, एक भी नहीं बचेगा ॥ ६ ॥
 
-</details>
 </details>
 </details>
 
@@ -142,5 +157,19 @@ all your bad karma will go away.
 “मेरुमन्द्र मात्रोपि रासिः पापस्य कर्मणः केशवं वैत्यमासात्य तुर्व्यातिरिव नच्यति” मेरुमन्दर मात्रोबि रासि: पाबस्य कर्मण:, केसवम् वैत्य मासात्य तुर्व्या तिरिव नच्यदि'। मेरुमलैयिऩ् मेल् मन्दर मलैयैयुम् वैत्ताल् उळ्ळ उयरम् अळवाऩ पाबक्कुवियलुम्, वैत्य सिगामणियै अणुग तुर्व्यादि तॊलैयुमाबोले केसवऩै अणुगक् कॆडुम्। अन्दक् केसवऩॆऩ्ऱ केसिसम्हारियाऩ रुक्मिणि वल्लबऩे तऩ् पूर्वावदारमाऩ तिरुक्कुऱळप्पऩागि निऩ्ऱरुळुगिऱाऩ् तिरुवाऱऩ् विळैयिल्। इवऩ् ताऩे त्रिविक्रमऩागि प्रम्म सिवादिगळुक्कु मेम्बट्ट तऩ् तऩ्मैयै उलगुक्कुत् तॆरिवित्तुक् केसवऩाऩाऩ्। अवऩै विट्टु वेऱु तॆय्वम् नाडलामो? अवऩे विणगळऩैत्तम् पोक्कुबवऩ् सर्वबाबेप्यो मोक्षयिष्यामि ऎऩ्ऱवऩ् ऎऩ्ग।  
 नॆञ्जम् तुदिप्प वाक्किऩाल् वरुम् तुदिक्कुम् नॆञ्जे मूल कारणम्। नीणगरमदुवे उळ्ळेयिरुक्किऩ्ऱ परमऩुक्कु उळ्ळुम् उडलुम्, यदितमस्मिन् प्रह्मपुरे दहरम् पुण्ठरीकं वेच्म ‘यदि तमस्मित् प्रह्मबुरे तहरम् पुण्डरिगम् वेच्म' ऎऩ्ऱबडि इडमाय्प् पुरमाऩालुम् नीणगरम् तिरुवाऱऩ् विळैयेयाम्, विण् कूड नीणगरमऩ्ऱु ऎऩ्ऱदाम्। (६)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र॥ अनु-आदिन, अब्बु - अल्लि, अमर्‌वनु-(रुक्कनन्नु युद्धदल्लि जयिसि, न पूर्णानुभववुळ्ळ, उरुप्पिणि-रुक्किणिय, अणि-अलं कारवुळ्ळ, नॆडुळ् उद्दवाद तोळुगळन्नु, पुणर्‌ र्स्टा-आश्र यिसिदवनु, ऎन्नुम् ऎन्दिगू, ऎ नॆट्ट -नन्न मनस्सु, तुदिप्प- स्तोत्र माडुवन्तॆ, उळ्ळ-नन्नॊळगॆ इरुक्किन - वासमाडुत्तिरुव, पिर्रा-स्वामियु, निन-निन्तु इरुव, अणि- रम्यवाद, तिरुर्वा विळ्ळॆ यॆन्नुम्-श्री नदीमातृक ग्रामवॆम्ब, नीनकरमदुवॆ - महा नगरवन्नॆ, तॊण्णू भक्तरे ! उळ्ळि- मनस्सिनल्लि चिन्निसि, तॊर्मि- नमस्करिसिरि; तीविनै-कॆट्ट पापगळु, ऒनुम्-स्वल्पवू, निल्ला निल्लदन्तॆ, मुख्यवुम्-समग्रवागि, कॆडुम्-नष्टवागुवुवु.
+
+ता॥ आ कालदल्लि रुक्कनन्नु जयिसि रुक्ष्मिणियन्नु वरिसि अवळ सुन्दर वाद तोळुगळन्नु आश्रयिसिद श्रीकृष्णनु ऎन्दिगू नन्न मनस्सिनल्लि निन्तु स्तव्यनागुवहागॆ श्री नदीमातृक ग्रामदल्लि नित्यवासमाडु तिरुवुदरिन्द आ ग्रामवन्ने ऎलै भक्तरे ! नीवु चिन्निसि नमस्करिसिरि, निम्म पापगळॆल्लवू नष्टवागुवुवु.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The Āḻvār beckons the Lord’s votaries to just meditate on holy Tiruvāṟaṉviḷai to get all their ills and evils eradicated, *in totto*. We can, at best, wipe off only an infinitesimal fraction of our sins, through our own efforts, but the Lord’: grace will wipe them off in full.
+
+\(ii\) Uruppiṇi (Rukmiṇi), an incarnation of Māhalakṣmī, was the only daughter of Bhīṣmaka, king of Kuṇṭinam. She had five brothers. When she came of marriagable age, Śrī Kṛṣṇa went and sought out her hand but her brother Rukmaṇ opposed it. Intending that she should be married to Śiśupāla, he arranged for her Svayamvara, when several kings would assemble, from whom the bride could choose the one most eligible. But Rukmiṇi was so resolute that she would marry none but Kṛṣṇa and emboldened by this determination, she even sent a secret epistle to Kṛṣṇa, inviting him to come down at the appropriate moment and take her away some how, from those devils. Śrī Kṛṣṇa accordingly got hold of Rukmiṇi at the crucial moment, and drove her away openly. Śiśupāla and other kings, mustered by Rukman, who encountered Śrī Kṛṣṇa, were beaten off. The infuriated Rukmaṇ, however, pounced upon Kṛṣṇa, bent upon slaying Him and his life was spared by the Lord, at the special request of Rukimiṇi and, poor fellow, he was let off with mere disfigurement. (Śrīmad Bhāgavatam)
 </details>
 </details>

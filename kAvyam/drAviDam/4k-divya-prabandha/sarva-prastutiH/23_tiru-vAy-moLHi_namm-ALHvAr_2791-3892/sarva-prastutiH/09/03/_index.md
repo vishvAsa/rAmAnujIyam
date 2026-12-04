@@ -4,6 +4,14 @@ title = "+०३ ओरायिरमाय् उलगेळळिक्क�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+नैकश्रीनामवत्त्वाज् जगदुदयसुसंस्थापनाद्यैर् हरित्वाद्  
+दानान् मोक्षस्य हेयप्रतिभटघटकश्रेणिसम्पत्तिमत्त्वात् ।  
+प्रह्लादाह्लादकत्वाद् वृषगिरिकटके सन्निधानादिकृत्यैः  
+शर्वादेः स्वाङ्गदानाद् अकथि यदुपतिः शीलरत्नाकरोऽसौ ॥ (9-3) 105
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 नारायणे मयि सति स्वभरार्थचिन्ता  
@@ -14,7 +22,7 @@ title = "+०३ ओरायिरमाय् उलगेळळिक्क�
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००, प्रवेशम्)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ३</summary>
 
@@ -26,6 +34,7 @@ title = "+०३ ओरायिरमाय् उलगेळळिक्क�
 [^3_0_3]: ततो ऽयं समाहितो ऽभूद् इति शेषः।
 [^3_0_9]: एतद्व्यतिरिक्त-व्यापक-द्वयम्।
 
+</details>
 </details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ३</summary>
@@ -40,5 +49,9 @@ title = "+०३ ओरायिरमाय् उलगेळळिक्क�
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+In the last decad, the Āḻvār fervently prayed that the Lord be pleased to turn His sweet glances on him, grant audience to him and the denizens of all the three worlds, remaining in a seated posture, beckon him or come down to him and permit him to stroke His lovely pair of feet and so on. The Lord, however, focussed the Saint’s attention on the fundamental relationship that subsists between them, which hardly affords scope for such entreaties by him and, much less, for the grief that results from the Lord’s apparent non-compliance. The basic fact of the Lord being none other than Nārāyaṇa, in whom all things and beings inhere and who abides in all, reduces all things and beings to the abject position of mere bodies unto the Life within, that dominates, directs, and supports them. Consoled thus by the Lord, in quite a convincing manner, the Saint not only regains his composure but admires the Lord’s tender solicitude for His subjects. This decad gives expression to the Saint’s rapturous admiration of the Lord’s great concern for His creatures and loving condescension. Having set out in VIII-8, the substance of the eight-lettered, three-syllabled Tirumantra and dwelt on the deep urge for Divine Service which ‘Āya’, the dative case-ending of the word ‘Nārāyaṇāya’ in the said Mantra reveals, the Āḻvār spells out the Mantra itself, in the opening song of this decad, which declares: “Nārāyaṇaṉ is our sole Benefactor”.
 </details>
 </details>

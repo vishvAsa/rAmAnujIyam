@@ -14,6 +14,12 @@ title = "०२ अडियेनुळ्ळान् उडलुळ्ळा
 
 <details><summary>अनुवादाः</summary>
 
+<details><summary>श्रीरङ्गदेशिक-स्वामी - सहस्रगीतिः (सं)</summary>
+
+दासस्य ममान्तः-स्थः शरीर-वर्त्य् अण्डावसथो बहिः-स्थः सदृशम् एवेदम् इति वक्तुं योग्य-प्रकारवान् न भवति परात् परः ।  
+परिमल-युक्त-गन्धादि-रसेष्व् आनन्दस्य निवृत्तावद्यस्य सारेणाविच्छिन्नानन्द-महिमवाञ् ज्ञानोपरितन एकः ॥ २ ॥
+</details>
+
 <details><summary>Hart - DP_३६४१</summary>
 
 I am his devotee and he is in my soul and body,  
@@ -27,6 +33,21 @@ He has undiminished fame and he is in the feelings of all.
 <details><summary>गरणि-गद्यानुवादः - DP_३६४१ - ०२</summary>
 
 “ब्रह्माण्डदल्लू अदर हॊरगू इरुव ऎल्ला वस्तुगळिगू अन्तरात्मवागिरुववनू, तनगॆ सरिसाटियागियू तनगिन्त उत्तमरागियू यारू इल्लदवनू, परात्परनू, नित्यसूरिगळिगू देवतॆगळिगू नायकनादवनू हॊसदागि अरळिद हूगळल्लिरुव सुगन्धदल्लू सूक्ष्मवागिरुवव नू, मधुविनसारतमवागिरुववनू, दुःखवन्नुनाशमाडि, सुखद सूक्ष्मवाद सारदल्लिरुववनू, सुखदल्लिरुव अल्पवाद स्थिरवल्लदभागवन्नु कळॆदु निरन्तरवाद, अविच्छिन्नवाद आनन्दवागिद्दु, अत्यन्त महत्वमळ्ळवनू, ज्ञान, अनुभवदल्लि नित्यसूरिगळिगू, मुक्तरिगू मेल्पट्टवनागिद्दु, तन्न हिरिमॆयन्नु नन्नअल्पत्ववन्नु परिगणिसदवनूआद स्वामियु नन्नमनस्सिनल्लि शाश्वतवागि नॆलॆसि द्दानॆ. अष्टेअल्लदे नन्न शरीरदल्लू व्यापिसिरुव सर्वेश्वरनाद अवनिगॆ नन्नविषयदल्लि ऎष्टु प्रीति\!” ऎन्दु भामकरागुत्तारॆ आऴ्वाररु.
+</details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+अण्डान्तश्व बहिश्व शास्ति सकलं योऽन्तर्नियन्ता स्वयं दुर्वर्ण्यश्च परात्परः परिमलानन्दानुभूतेरपि । निस्सीमामूतवारिधिश्व विशदज्ञानामृताम्भोनिधि- देवानां पतिरेक एव हृदये मे भाति चात्मन्यपि ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+The One, who does within me (His vassal) dwell,  
+Stays in this body, as well, being the Inner Soul  
+Of the worlds, one and all and the regions beyond, as well;  
+Of fragrance unique and sweet like flawless honey is His bliss perennial,  
+Higher than the highest, none can His modes fathom,  
+He is the One, of knowledge supreme.
 </details>
 </details>
 
@@ -90,5 +111,24 @@ He has undiminished fame and he is in the feelings of all.
 अडियेऩुळ्ळाऩ्। ज्ञानत्व-आनन्दत्वादिगळुम् सेषत्वम् पोले जीवात्मावुक्कु इरुक्किऩ्ऱऩ। इवऱ्ऱिले अन्दरङ्गमाय् स्वरूब निरूबगम् ऎदु ऎऩ्ऱु ऎम्बॆरुमाऩार् तिरुवोलक्कत्तिले सर्च्चै किळर्न्दबोदु ऎम्बॆरुमाऩार् आसार्यऩ् मुगमाग इदऩैत् तॆळिविक्क विरुम्बि आऴ्वाऩैत् तिरुक्कोट्टियूर् नम्बिगळ् सऩ्ऩिदिक्कु अऩुप्प अवरुम् अङ्गे आऱु मासम् ऎऴुन्दरुळियिरुन्दु अवर् इरङ्गामैयाले पुऱप्पड अप्पोदु अवर् अऴैत्तु, आऴ्वाऩ्! आऴ्वार् अडियेऩुळ्ळाऩ् ऎऩ्ऱरुळिऩदैक् कण्डाये ऎऩ्ऱरुळिऩार्। अदऩ्मेल् तॆळिन्दु तिरुम्बिऩार् ऎऩ्ऱु ऐदिह्यम् कूऱुवर्। इदऩाल् तासत्वमे अन्दरङ्गमाऩ स्वरूबनिरूबग तर्म मॆऩ्ऱदायिऱ्ऱु। मुऩ् पाट्टिले इदु उऱैक्कप् पॆऱ्ऱदु। पडिये इदु, इदुवे पडि-समाऩम् ऎऩ्ऱुम् उरैप्पर्। इदु पडिये-समाऩमे ऎऩ्ऱु उळ्ळबडियुमाम्। कडिसेर् ऎऩ्ऱु मूऩ्ऱाम् अडिक्कु अनाक्राद तुक्क कन्द ऎऩ्ऱु आगरत्तिऱ् सुरुक्कमाग उरै सॆय्यप् पॆऱ्ऱदु। कडि पुदुमैयाय्। कडिसेर्-विलक्षणङ्गळाऩ ऎऩ्ऱो, अल्लदु कडि परिमळाय पल परिमळङ्गळ् सेर्न्द ऎऩ्ऱो उरैत्तु मेले, नाऱ्ऱत्तुळ्-मिक्क परिमळत्तिल् उण्डाऩ, अल्लदु नाऱ्ऱत्तुळ्ळालै परिमळ समुदायत्तैयऩुबवित्तुप् पॆऱ्ऱ, इऩ्बम्-इऩ्बत्तिऩुडैय, तुऩ्बम् - कुऱैगळ्-कुऱ्ऱङ्गळ् अल्प्पत्वास्त्तिरत्वादिगळ् अवऱ्ऱिऩ् कऴि— कऴिवैयुडैत्ताऩ, नेर्मैयावदु नुण्मै सूक्ष्मसुगांसम् अदऩुडैय; आग इप्पडि तोषमऱ्ऱु सुगमेयाऩ ऎऩ्ऱवाऱु उरै सॆय्गिऩ्ऱऩर्। पदवुरैप्पडिक्कु आगरम् अऩुगूलमे। अदऩ् करुत्तैप् पॊऴिप्पुरैयिल् मिक्क विरिवागक् कूऱियुळोम्। पॊरुन्दुम् पॊरुळैक् कॊळ्ग।  
 नाऱ्ऱत्तुळ्। नाऱ्ऱमॆऩ्बदु कुणमागैयाले अदऱ्कु उळ् वॆळि ऎऩ्ऱ पागङ्गळ् इल्लामैयाल् नाऱ्ऱत्तिल् ऎऩ्ऱबडि ऎऩ्ऱुम्, आलै ऎऩ्ऱु मदु-तेऩ् सॊल्लप्पडुमॆऩ्ऱुम्, आल् ऐ ऎऩ्ऱवै असैगळाय् पॊरुळेयिल्लै यॆऩ्ऩलाम् ऎऩ्ऱुम् कॊण्डऩर्। नाऱ्ऱ मॆऩ्गिऱ कुणम् वस्तु पोऩालुम् वासऩै पोगविल्लैयॆऩ्गिऱबडि तॊडर्वदुम् पडर्वदुमागैयाले मऱ्ऱ रूबादि कुणङ्गळैविड इदऱ्कुळ्ळ इच् चिऱप्पै वॆळियिडुदऱ्काग इक् कुणत्तैक् कॊण्डु अक् कुणङ्गळैक् कुऱित्तदु। इदऱ्केऱ्प, कडिसेर् ऎऩ्बदऱ्कुप् पॊरुळ् पदवुरैयिल् सॊऩ्ऩोम्। आऩन्दमुम् ज्ञाऩमुम् नित्य मुक्तर्गळोडु ऎम्बॆरुमाऩुक्कु ऒरु पडि सममायिरुन्दालुम् अवर्गळुडैय ज्ञानाऩन्दङ्गळुक्कुम् अवऩुडैयवऱ्ऱिऱ्कुम् वासियिरुप्पदै विळक्कुगिऩ्ऱऩ मेलडिगळ्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र॥ अण्णत्तु-अण्ण दल्लिरुव ऎल्ला वस्तुगळिगू, अकत्ता-अन्तरात्म नागि, पुत्तु बाह्यवाद अव्यक्त महदहारगळिगू, उळ्ळा-अन्तः प्रविष्टनागि, इदुवेपडि - इदे प्रकार, ऎनु-ऎन्दु, उरैक्कलाम् पडिर्य अर्ल्ल-वर्णनीयवाद प्रकारवुळ्ळवनल्लदवनागि, परस्पर परराद नित्यमुक्तरिगू मेलादवनागि, कडिनाम् शेर्-विलक्षणग गळॊडनॆ कूडिद, आलैयुळ्-मधुविनल्लिरुव (सुगन द्रव्यदल्लिरुव) इ - सुखद, तु-अल्पास्थिरत्वगळॆम्ब दुःखद, क-नाशवुळ्ळ, ने-सूक्ष्मवाद सुखांशद, ऒडिया-अविच्छिन्नवाद, इन्स-आनन्दद, पॆरुमैयो-महत्त्ववुळ्ळवनागि, उणर्विल्-ज्ञानदल्लि, उम्मर् ऒरुवने-मेलॆ इरुव अद्वितीयनागिरुववने, अडिर्ये उळ्ळा नन्न अन्नरात्मनागिद्दानॆ. उडल् उर्ळ्ळा - (हेयवाद) नन्न शरीर दल्लू हृदयार्वति्रयागिद्दानॆ.
+
+ता॥ अण्णास्तर्वति्र सकल पदार्थानरामियागियू, अव्यक्त महदहच्चारादि सकलबाह्य पदार्थाः प्रविष्टनागियू, अवर्ण नीयप्रकारनागियू, परात्परनागियू, सकल सुगत्त्व वस्तुगळ सूक्षांशवाद सुखद अविच्छिन्ना नन्न महत्त्ववुळ्ळवनागियू अद्वितीयज्ञाननिधियागियू इरुववने नन्न अन्तरात्मनागिदानॆ. नन्न शरीरदल्लि हृदयात्रर्वति्रयागिद्दानॆ. 
+12 
+342 
+अष्टम शतक.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+The Āḻvār has high-lighted, in this song, ‘śeṣatva’ or exclusive service to the Lord, as the essential attirubute of the individual soul. Instead of saying that the Lord, Who pervades all things all over the worlds and the regions beyond (the external multiplicity of layers), stays within him and his body, he says, the Lord stays in this vassal (aṭiyēṉ) and the body (uṭal) as well. *The Āḻvār has thus identified his soul, as the servant (vassal) of the Lord, thereby bringing to the fore, the ‘Śeṣatva’ (servanthood) attribute of the Soul*. Although the word ‘aṭiyēṉ’ (self) occurs in various other songs of the Āḻvār and even in the very first song of his first hymnal (Tiruviruttam), it has connoted, in all other places, the embodied soul and not the soul, as such.
+
+Of the two principal attributes of the Individual soul, namely, ‘Jñātṛtva’ (bliss of wisdom or knowledge) and ‘śeṣatva’ (service to the Lord), why should the latter alone be taken as the essential attribute of the soul, in preference to the former? This has been examined at great length in aphorism 73 of ‘Śrīvacana Bhūṣaṇam’. It is reproduced below.
+
+If ‘Jñātṛtva’ is held to be the sole attribute of the soṇṭ, this is also the attribute of the Lord and hence it is necessary to bring out the distinguishing feature of the individual soul. If, on the other hand, ‘Śeṣatva’ is held to be the sole attribute of the soul, this attribute is applicable to ‘Acit’ (non-sentient matter), as well, and it cannot, therefore, be the distinguishing feature of the soul. And so, both the attributes of the ‘Jīva’ (soul), namely, ‘Jñātṛtva’ and ‘Śeṣatva’ are attracted. We now come back to the question, as to which of these two should be considered the essential attribute of the soul. Could it be ‘Jñātṛtva’, which stamps out the soul from the unintelligent matter or ‘Śeṣatva’ which differentiates ‘Jīva’ from ‘Īśvara’ (Lord)? ‘Śeṣatva’ or service unto the Lord, being that which sustains the individual soul and makes it thrive, this attribute naturally comes to the fore, relegating the other attribute to the back-ground. The assumption of ‘Jñātṛtva as the essential attribute of the ‘Jīva’, would place it on a par with the Lord and this smacks of ‘Advaita’ or non-difference between the two entities. This is effectively quelled by the ‘Śeṣatva’ aspect of the ‘Jīva’. When this topic came up for discussion in Saint Rāmānuja’s holy court of religious discussions, the Saint, although perfectly informed in the maṭṭer, wished to get it expounded by his Guru, Tirukkōṭṭiyūr Nampi. Kūrattāḻvāṉ, the illustrious disciple of Saint Rāmānuja, was sent, all the way to Tirukkottiyur to learn from Nampi the truth, in this regard. Even after waiting on Nampi for six long months, Āḻvān could not obtain from the great-preceptor, any hint. But, when he sought Nampi’s permist sion to return to Srīrangam, the latter condescended, at long last, to pin-point the truth admirably, by pointing out: “Son, don’t you know that Saint Nammāḻvār, inspired and endowed by the Lord Himself with perfect knowledge, has said ‘*Atiyēṉ uḷḷāṉ*’ (*the opening words of this song*)?” Grasping at once the implication of this, Āḻvāṉ exclaimed with joy, “Good Sire, I am indeed blessed, I have known the truth” and returned to his Master at Srirangam. The exact import of these two words has already been set out in sub para above.
 </details>
 </details>

@@ -36,6 +36,17 @@ Even when you die, it is best to die worshiping him:
 
 यावागलू नम्मॊडनॆ इद्दुकॊण्डु नम्मल्लि पळगि बन्दिरुव अति क्रूरवाद पापगळू कूडले नाशहॊन्दुवुवु. यावॊन्दु कॊरतॆयू इल्ल. मनस्सिनल्लि अडागिरुव कश्मलवन्नु नीगिसुवुदक्कागि तॊळॆदु परिशुद्धगॊळिसि, यावागलू पूज्यळाद श्रीदेवियॊडनॆ स्वामिय सुन्दरवाद तिरुवडिगळिगॆ ऎरगि, देहवन्नु नीगुव अपरूपवाद कालदल्लियू \(अन्त्यकालदल्लियू\) नम्रवाद नमस्कारदॊन्दिगॆ मरणिसुवुदु श्रेयस्करवे. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+मालु निवडु नमपलमै  
+चेतोदोषहरा वयं यदि हरेश्श्रीशस्य पादद्वयं प्राप्तास्सन्तततापकारिदुरितावल्यास्तु नाशो भवेत् । इष्टार्थेषु न रिक्तता किल भवेत् 1 कायस्य विश्लेषतो निर्याणेऽन्तिमकालतोऽपि भजनं विष्णोर्भवेत्सार्थकम् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+If we cleanse our minds of the dirt (of misconceived notion of parity among the ‘*Thiru-Murties*’, *Brahmā*, *Viṣṇu* and *Śiva*) through that bleaching agent, called wisdom, and worship daily at the felicitous feet of our Lord, the gracious consort of *Tiru (Śrī Mahālakṣmī*), all our past sins which had been tormenting us so far will die out at once, and we will be free from wants of any kind. (It is never too late to switch on to the Lord thus.) better repose on His lap, even while dying.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_२८२० - ०८</summary>
@@ -114,7 +125,7 @@ Even when you die, it is best to die worshiping him:
 अवऩैयुम् आश्रयित्तु वेऱुसिलर्बक्कलिलुम् तलैसाय्क्क इरादे, मुडिगिऱ समयत्तिले आश्रयिक्कवे, पिऩ्ऩैप् पेऱ्ऱोडे तलैक्कट्टुम्। इत्ताल्, जन्मप्रभृति आश्रयित्तालुम् फलमिल्लै भगवद्व्यतिरिक्तर् पक्कल्; आश्रयणत्तिले उपक्रमित्तु मुडिन्दालुम् फलम् तप्पादु भगवद्विषयत्तिल् ऎऩ्गै।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
 
@@ -142,6 +153,7 @@ Even when you die, it is best to die worshiping him:
 बलवत्तरम् इति वा । तं च आश्रित्यान्यान् अप्य् आश्रयितुम् अतिष्ठन् मरण-समये आश्रयति चेत् पश्चात् फलं सिद्धयति । अनेन जन्म-प्रभृत्य् आश्रयणे कृते ऽपि फलं नास्ति भगवद्-व्यतिरिक्त-विषये । आश्रयणम् उपक्रम्यापि म्रियते चेद् अपि फलम् अवश्यं भवति भगवद्-विषये, इत्य् उक्तम् ॥ ८ ॥
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
 
@@ -149,7 +161,6 @@ Even when you die, it is best to die worshiping him:
 
 + विवेक ज्ञान से त्रिमूर्ति में साम्यभाव रूपी मनोमल को धोकर, हमारे नित्य स्वामी लक्ष्मीपति के मङ्गलमय चरणारविन्दों में प्रणाम करने पर, नित्य दुःखप्रद अनादिकाल से प्रवृत्त, भगवदनुभव- विरोधी समस्त पाप नष्ट हो जायेंगे। मरने का समय भी क्यों न हो, भगवान् को नत- मस्तक होकर मरना अच्छा है ॥ ८ ॥
 
-</details>
 </details>
 
 <details><summary>Rangaswami - ईडु (en)</summary>
@@ -269,5 +280,23 @@ After discussing the above facts, by following the gracious feet of Nammāḻvā
 वणङ्गि। इदु मेले सेरादागैयाल् कीऴे सेरुम्। वणक्कत्तिऩ् करुत्तावुम् माळ्वदिऩ् ऎऴुवायुम् वॆव्वेऱागैयाल् वणङ्ग ऎऩ ऎच्चत्तिरिबाक्कि अन्वयम् कॊळ्वदु। वणङ्गिऩ् ऎऩ्ऱ उरैगाररिऩ् पाडत्तिल् कीऴे अन्वयम् स्वरसमेयाम्। वलमे। पक्ति योगत्तैक् काट्टिलुम् वॆऱुम् वणक्कम् सिऱन्ददामो ऎऩ्ऩिल्, तॆळिवऱ्ऱवऩ् सॆय्युम् पक्तियोगत्तैविडत् तॆळिन्दवऩिऩ् वणक्कमे पॆरिदॆऩ्ऱु करुत्ताम्। ‘श्रेयो हि ज्ञानम् अभ्यासात् – ध्यानात् कर्मफलत्यागः’ ऎऩ्ऱ कीदावसऩम् पोलामिदु। आग ऎम्बॆरुमाऩ् विषयत्तिलुम् पिऱ तेवदै विषयत्तिलुमाग पक्ति योगम् अऩुष्टिप्पदैक् काट्टिलुम्, ऎम्बॆरुमाऩै विट्टुप् पिऱदेवदैगळिडमे पक्ति सॆय्वदैक् काट्टिलुम् ऎम्बॆरुमाऩैप् पऱ्ऱिय तॆळिवुडऩ् ‘स्थित्वाऽस्याम् अन्तकालेऽपि’ ऎऩ्ऱु जीवात्म साक्षात्कारत्तिऱ्कुच् चॊऩ्ऩ कणक्किले ओर् अञ्जलि सॆय्वदो, पडुक्कैयिल् कविऴ्न्दु किडप्पदो कूडुमागिलुम् अदुवे सिऱन्ददॆऩ्ऱबडि। ईट्टिल् इदु तॆळिवाम्। आगरत्तिलुम्, अन्द पक्तियोगत्तिलुम् नऩ्ऱु ऎऩ्ऱविडत्तिल् अन्द ऎऩ्बदु, पिणक्कुडऩ् सॆय्यप्पडुम्' ऎऩ्ऱ पॊरुळदाम्। इप्पाट्टिऱ्कु, तीविऩैगळ् माळ्वदॆऩ्बदु नाळ् तोऱुम् वणङ्गि अन्दिम तसैयिलुम् वणङ्गिऩबोदु अन्दिम प्रत्यान्दमाऩ पजऩम् निऱैवेऱिऩ पोदाम् ऎऩ्ऱो, तिरुवुडैयडिगळ् तम् नलम् कऴल् वणङ्ग, पजऩम् मुदलिल् पॆऱप्पट्टवुडऩे विऩैगळ् माऱुम्; आगिलुम् नमक्कु मगवत् प्राप्तियागिऱ पलऩुक्कु वेण्डुम् वलम् अन्दिमप्रत्ययम्; अदु पॆऱ्ऱु माळ्वदु ऎऩ्ऱो पॊरुळ् कॊळ्वदागिल् ऎल्लाम् मुऩ् सॊऩ्ऩ विषयमेयाम्-आगैयाल् आगरादिगळिल् नाऩ्गामडिक्कु वेऱु वगैक् करुत्तुम् अदऱ्किणङ्ग अवदारिगैयुम् कॊण्डदॆऩ्ग। इन्द नाऩ्गामडियै प्रबत्ति विषयमाक्कि, कीऴ्च् चॊऩ्ऩबडि पक्तियोगम् सॆय्यप् पोदुमाऩ कालम् पॆऱादवर्गळ् पलऩ् पॆऱ तुरिदप्पडुवार्गळागिल् माळुमोरिडत्तिलुम् प्रबत्तियॆऩ्गिऱ वणक्कम् सॆय्दु माळ्वदु। अदु पक्तियोगत्तिऱ् काट्टिलुम् वलम् = सिऱन्ददु प्रारप्तत्तैयुम् कऴिक्कुमागैयाल्। अन्द प्रबत्तिये कायिगम्, वासिगम्, माऩसमॆऩ्ऱ पिरिवुबड आगरत्तिऱ् सॊल्लप्पट्टदु ऎऩ्ऱुरैप्पदुमुण्डु। (८)  
 ==
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र मर्न कम्-मनस्सॆम्ब स्थानवन्नु, मल-त्रिमूर्ति साम्याशङ्कॆयिन्द उण्टाद संशयवॆम्ब मलिनदोषवु, अ-नाश हॊन्दुवन्तॆ, कवि-(विवेकदिन्द) तॊळॆदु, नाळु - प्रति दिनवू नव-नम्म भागक्केसेरिद, तिरुवु-श्रीमस्तनाद, अडिक तम् स्वामिय, नलम्- भोग्यवाद, कल्-पादगळन्नु, वर्ण-आश्रयिसि दल्लि, नाळुव-प्रतिदिनवू, निन्नु (बिडदॆ) निन्तु, अडु सन्यापकर वाद, नम्म-नम्म, प्रत्य-अनादिसिद्धवाद, अम् कॊडुविनै अति क्रूरवाद पापगळु, उडने आश्रयिसुव समयदल्लिये, माळु- नाशहॊन्दुवुवु. ओ‌ कुन्यवु इल्लॆ - ऒन्दु कॊरतॆयू इल्ल. माळु ओ०डलु-शरीरवन्नु बिडुव समयदल्लि, वणक्कॊडु (प्रसरूपवाद) आश्रयणदॊडनॆ, माळ्वदु-मुगियोणवु, वलम - प्रबलवु (छक्तियोगक्किन्तलू श्रेष्टवादुदु).
+
+ता॥ हीगॆ त्रिमूर्तिसाम्याशङ्कॆयिन्द उण्टाद मनस्सिन मालिन्य वन्नु नाशपडिसि नावु नमगॆ असाधारणनागि सेव्यनागिरुव श्रीम नारायणन चरणयुगळवन्ने सर्वकालदल्लू आश्रयिसिदरॆ, नमगॆ अनवरत सन्तापजनकवागिरुव अनादिसिद्धवाद नम्म महापापगळॆल्लवू समाश्रयण कालदल्लिये साशहॊन्दुवुवु. ननगॆ ऒन्दु कॊरतॆयू इरुवुदिल्ल. हीगॆ आश्रयिसुव विषयदल्लि कालविल०बवायितॆम्ब कॊरतॆ यन्नु बिट्टु शरीर विश्लेषकालदल्लादरू समाश्रयिसोणवे (प्रपत्ति माडोणवॆ) --भक्तिमार्गक्किन्त श्रेष्ठवादुदु,
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) To a question supposed to have been put to the Āḻvār by his interlocutors, whether their accumulated, age-long sins will not operate as a serious impediment to their worshipping the Lord, this stanza provides the answer. No doubt, the Śāstras proclaim.[^sm_01_03_1] that one cannot but taste the fruits of one’s actions; in other words, the sins can be liquidated only by the compulsory process of undergoing the prescribed sufferings. That is all right, so far as the potentiality of the reactions of one’s own past Karma goes. But that can be no bar to the operation of the Lord’s mighty grace, full and flooding, washing away all sins the moment one surrenders to Him, in the gracious presence of Mahālakṣmī, the Divine Mother. If past Karma is like the fire that burns out things, the Lord’s grace is like the water that puts out fire.
+
+[^sm_01_03_1]:  ‘nābhuktaṃ kṣayate karma’.
+
+\(ii\) Again, assuming that the worldlings further pleaded that time has run out already, and they have very little time left in the present span, the Aḷvār says that it is never too late; even if a decrepit old man dies, leaning forward on bis stick, the Lord will be gracious enough to take it as an act of obeisance to Him. The Aḷvār stresses that it is better to bow unto Him, at least during the last moments of one’s life, unlike Rāvaṇa whose creed was[^sm_01_03_2] not to bow unto any one till his death, and even while dying.
+
+[^sm_01_03_2]:  ‘na nameyam tu kasyacit’.
 </details>
 </details>

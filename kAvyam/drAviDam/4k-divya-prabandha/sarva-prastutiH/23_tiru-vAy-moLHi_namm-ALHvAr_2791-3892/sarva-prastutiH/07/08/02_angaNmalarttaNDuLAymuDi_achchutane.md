@@ -32,6 +32,21 @@ Give us your grace.
 
 ई पद्यदल्लि आऴ्वाररु परस्पर विरुद्धवागिरुव कॆलम प्राकृतिक नियमगळन्नू अमगळन्नू सृष्टिसिरुव भगवन्तन महिमॆयन्नू, चातुर्यवन्नू वर्णिसुत्तारॆ. अच्युता ऎन्दु अवनन्नु करॆ युत्तारॆ. अवनु च्युतिइल्लदवने, अळिवेइल्लदवनू अवने, कुन्दिल्लदवनु ऎम्बॆल्ला विशेषणगळू अवनिगेनु, धरिसिरुमदो रसभरितववाद हितवाद परिमळद तुळसीमालॆ. अच्युता\! कृपॆ माडु\! ऎन्नुत्तारॆ आऴ्वाररु. “चन्द्रनन्तॆ तम्पाद ग्रहवन्नु सूर्यनन्तॆ तीक्ष्णवाद किरणगळुळ्ळ ग्रहवन्नू सृष्टिसि, अमगळल्लि तेजोमय रूपियागिरुववनू नीने.” ऎन्नुत्तारॆ. हगलागियू, रात्रियागियू, इळॆयन्नु तणिसुव मळॆयागियू, क्रूर स्वभावद यम नागियू इरुववनु नीने. अष्टेकॆ? मनुष्यरिगॆ बरुव कीर्तियागियू, इतररु माडुव निन्दॆ यू आगिरुववनु नीने. हीगॆ ऒन्दक्कॊन्दु विरोधमळ्ळ गुणगळू नीने आगुरुवॆ. ई विचित्रगळु हेगॆ ऒन्देकडॆ भूमियल्लि इवॆ ऎम्बुदन्नु नीने हेळबेकु अच्युत\! ऎन्नुत्तारॆ. सूर्यन तापवन्नु परिहरिसलु शीतलनाद चन्द्रनन्नु मनुष्यर स्थितिगतिगळन्नु निर्धरिसु व नक्षत्रगळागियू, अवरु क्रियाशीलरागिरलु हगलन्नू, विश्रान्ति पडॆयलु रात्रियन्नू सृष्टिसि द्दानॆ. जगवन्नु तम्पु गॊळिसलु मळॆयन्नु सृष्टिसिद मळॆयमूलक सस्यगळन्नु वनस्पतिगळन्नू उण्टुमाडिद्दनॆ. हागे जीविगळ बदुकन्नु कॊनॆगळिसुव क्रूरनाद यमनागियू अवने निन्ति द्दानॆ. ई वैविध्यगळन्नु कण्डु आऴ्वाररु बॆरगागिद्दारॆ.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+२३  
+यो मामनुग्रहवशात्कवितासु सक्तं कुर्वन्ममैव कवितेति जना यथाऽऽहुः । कर्ता तथा स्वयमभूत् स्वनुतौ प्रसक्तो मायी । त्रिमूर्तिममुमद्य कथं स्तवीमि ? ||१७८
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Oh, Accuta, wearing on Your lovely locks tuḷacī garland cool,  
+With honey-studded flowers, pray let me know what the wonder is,  
+That You are the Sun, the Moon, the bright stars in broad expanse,  
+And darkness too, the rains torrential, fame and ill-fame as well,  
+And then, the unrelenting Death with cruel eyes.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३५३१ - ०२</summary>
@@ -57,7 +72,7 @@ Give us your grace.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
 
@@ -71,6 +86,7 @@ Give us your grace.
 सुन्दरसमधुकुसुमेत्यादि - सुन्दरेण मधुयुक्तेन पुष्पेण युक्ता शीतला तुलसी यत्र तादृश किरीटवन् । तेनालङ्कारेणागतस्य सौन्दर्यस्य कदापि किंचिदन्यथाभावं विना सर्वदाऽविशेषेण नित्यत्वेन वर्तमान । धृतपुष्पवलयवद्भोग्यो भवति विभूत्यनुभवोऽप्यस्य । " पूर्वदशके विकस्वरपुष्पशीतलतुलसीपरिमले भासमान आगत्ये (गी॰ ६.३६) 'त्युक्त ं स्मरती 'ति कुरु- काधिनाथोऽवदत् । मायिनः केश एव विकस्वरपुष्पशीतलतुलसीं प्रत्यक्षसमानाकारमानस - विषयतया बाधकत्वं निवर्त्य, साक्षात्कृत्यानुभवति किल । चन्द्रः सूर्यश्च भूत्वा - 'सूर्यां- शुजनितं तापं निन्ये ताराधिपः शमम् २' इत्युक्तप्रकारेण, आदित्य किरणजन्यतापानां सर्वेषां निवृत्तिर्यथा स्यात्तथा चेतनानामाप्यायनकृच्चन्द्रः, तत्प्रयुक्तशैत्यस्य निवर्तकः सूर्यश्च भूत्वा । सुन्दरनानाविधतेजो भूत्वा - चेतनानामागच्छन्तौ लाभालाभौ ज्ञातुमुपयुक्तेन संचारेण युक्तानि नक्षत्राणि भूत्वा । अन्धकारो भूत्वा — चेतनानां भोगयोग्योऽन्धकारो भूत्वा । अभिवृद्धवषु' कवलाहको भूत्वा - सर्वेषां प्राणिनां जीवननिदानानि सस्यान्युत्पादयद्वर्षं भूत्वा । कीर्तिभूत्वा — सर्वेषामाशास्यं यशो भूत्वा । अपवादो भूत्वा - सर्वैरपि यत्नेन परिहरणीयोऽपवादो भूत्वा । पुनश्च - तदुपरि | उग्रनेत्र रान्तक्रोऽपि जात:- 'पुरा भूत्वा मृदुर्दान्तः सर्वभूतहिते रतः । न क्रोधवशमापन्नः प्रकृति हातुमर्हसि३ ॥ ' इत्युक्तप्रकारेण एतेष्वतिप्रवृत्तिं कुर्वाणेषु शीतलावलोकनमुज्झित्य, क्रूरावलोकनवान् भवति । क्रूरान्तकोऽपि - अन्तकः 'जल' मिति वक्तुं योग्यो यथा स्यात्तथा क्रौर्यवानन्तको जातः । संहारकालिकरुद्रान्तर्यामित्वमुच्यते । इदं किं विचित्रम् - - इदं कीदृशं वैचित्र्यम् - अनुगृहाण ॥ २ ॥
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
 
@@ -78,7 +94,6 @@ Give us your grace.
 
 + हे सुन्दर मधुपूर्ण पुष्प से युक्त शीतल तुलसी से अलंकृत किरीट वाले अच्युत ! आप, चन्द्र और सूर्य ( के अन्तर्यामी) होकर, सुन्दर व नाना प्रकार के नक्षत्र होकर, प्राणियों के पदार्थ - दर्शन में बाधक अन्धकार होकर, बरसने वाला मेघ, कीर्ति और अपकीर्ति होकर, फिर क्रूर दृष्टि वाले कालरूप में भी विराजमान हो रहे हैं, यह कैसा विचित्र है ? मुझे बताने की कृपा करें ॥ २ ॥
 
-</details>
 </details>
 </details>
 
@@ -122,5 +137,19 @@ Give us your grace.
 ==१९/१०/२२  
 २०/१०/२२
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र अम्-रम्यवागि, कळ-मधुभरितवाद, तण्तुाय्-शीतळ वाद तुळसिमालॆयिन्द अलङ्कृतवाद मुडि-केशपाशवुळ्ळ, अच्चु तने-अच्युतने, अरुळाय्-कृपॆ माडु, तिङ्गळु-चन्नू, नायि अअम् आय्-सूरनू आगि, शॆम्-विलक्षणवाद, पल्‌शुडर् आय् अनेक नक्षत्रादि तेजोद्रव्यगळागि, इरुळाय्-अन्धकारमयवाद रात्रियागि, पॊण्णु-समृद्धवागि बॆळॆदिरुव, प्रो-सुरियुव, म आय्- मळॆयागि, पुक आय्-कीर्तियागि, पथ आय्-निन्नॆयागि, पिन्नु म्-मत्तू, नी-नीने, वॆच्चण् (वॆम् कण्)- क्रूरवाद कण्णु गळुळ्ळ वॆम्-क्रूर स्वभावनाद, कूमु आय-यमनू आगि निन्तिरुव, इवै-ई प्रकारगळु, ऎन्न विशित्तिरवे ऎन्तह विचित्रगळो!
+
+ता॥ दिव्य तुलसीमालालङ्कृतवळिये! अच्युतने ! नीने कृपॆ माडि हेळु नीने चन्नसूर नक्षत्रादि तेजोमल रूपियागि यू, रात्रियागियू, मळॆयागियू, कीर्तियागिय, निन्नॆयागि य मत्तू क्रूरस्वभाववुळ्ळ यमनागियू निन्तिरुव ई प्रकारगळु ऎन्तह विचित्रगळो ।
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) Towards the end of the last song, the Āḻvār contemplated the Lord’s exquisite personal Form. That has led him on to the description of the tuḷacī-bedecked locks of the Lord in this song.
+
+\(ii\) The Sun generates enervating heat while the Moon spreads its radiance, cool and refreshing; the stars and planets affect people both ways, for good and bad; darkness, the antithesis of light, provides a facile cover for the lewd and the thief; the rains help to raise the crops to feed the lives of creatures; the Lord directs and controls all these and He is also the much-sought-after praise as well as the disdainful opprobrium; when the people in different worlds, commit unpardonable moral transgressions, He functions, as the unrelenting Agent of dissolution of the universe, being Yama’s Yama. ‘Mṛtyu’ (Yama, the deity of death) is like unto the pickles in the eating plate. The pickles, with their appetising flavour and agreeable taste, serve as elective media for consuming food with great relish and ultimately, what remains of the pickles in the plate, is also consumed. Yama, functioning as the Lord’s appointed agent for dissolution, is also consumed by the Lord likewise, at the end of each Epoch, marked by the great Deluge. The upaniṣads say: “Mṛtyur yasya upasecanaṃ”. The Āḻvār seeks clarification from the Lord how He could at once be all these things notwithstanding their mutual incompatibility.
 </details>
 </details>

@@ -39,6 +39,26 @@ When will I come and join you?
 
 ’वधु’विगॆ सम्बन्धिसिद मातिनल्लि वृषभगळन्नु अडगिसियू, वञ्चकवाद कुदुरॆय बायन्नु सीळियू, मधुवन्नु सुरिसुव कूदलुळ्ळवर सङ्गड रासक्रीडॆयन्नाडिद सॊबगू, अदु, इदु, ऎम्ब यावुदॊन्दु रीतियल्लू हेळलागद नन्नन्नु निन्न \(आश्चर्यकर\) कार्यगळल्लि कृशगॊळिसुव लोकगळिगॆल्ला मूलकारणने, निन्नन्नु सेरुवुदादरू ऎन्दिगॆ? 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+उद्वा होक्तिमहो ! निशम्य वृषभध्वंस ते श्रीहरे ! मायाकेशिनिषदन० च तरुणिस७पि रासॆ तव । नैवं ते चरितं तदेतर द इत्यस्ति वाचोवशं सर्व० मां शिथिलीकरोति जगतां मूलं कदा त्वां भजे?
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Oh, Primate, your wondrous deeds do description baffle  
+And make me thaw down; pounce you did upon the bulls  
+When the talk of your wedding (Nappiṉṉai) was on,  
+The mouth of the treacherous fiend, horse-shaped, you tore open,  
+Dance you did merrily in the sweet company  
+Of those damsels whose locks shed plenty of honey;  
+When can I your lovely feet attain?
+
+### Note
+
+The moment the challenging task of taming the seven unruly bulls, all at once, was set up as a pre-condition by the fair Nappiṉṉai’s father for winning her hand, Kṛṣṇa dashed forward and pounced upon the animals, killing them all. Again, when Kṛṣṇa was in the company of the Gopis, a demon in the disguise of a horse came running fiercely to trample upon Him, but, with perfect case, He tore open the longish mouth of the treacherous horse and put an end to it. And then, there was the classical ‘Rāsa Krīḍa’ in which Kṛṣṇa assumed many forms and stood beside each Gopi, vide detailed notes given earlier about this *wonderful wonder of wonders*. There is hardly any need to single out any one of His many deeds. Each and every one of His deeds sends the Āḻvār into raptures and sweeps him off his feet. And so, he prays that he may at least have the requisite stamina to sustain and steady himself, recount the Lord’s glory and revel in it without breaking down.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३३३३ - ०२</summary>
@@ -79,7 +99,7 @@ When will I come and join you?
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
 
@@ -111,6 +131,7 @@ When will I come and join you?
 [^10_2_3_3]: [टिप्पणी-विशेषः]
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
 
@@ -118,7 +139,6 @@ When will I come and join you?
 
 + श्रीनीलादेवी के विवाहप्रसंग में सात वृषभों का दमन, कपटी घोड़े के मुख में हाथ डाल कर उसे चीरना, मधु बहने वाले केशपाशवाली व्रजांगनाओं के साथ रासक्रीड़ा में निरतिशय भोग्य- व्यापार जोकि 'तत्'' इदम् ' 'किम्' इन शब्दों से बताने में अशक्य हैं - ये कर्म, मुझे व्यथित कर रहे हैं । हे जगत् के आदिकारण ! आप को मैं कंवं प्राप्त करूंगा ? ॥ २ ॥
 
-</details>
 </details>
 </details>
 
@@ -165,5 +185,12 @@ When will I come and join you?
 माविऩै। मा ऎऩ्ऱ सॊल्लिऩ् इरण्डाम् वेऱ्ऱुमै। अदु इदु उदु। ऎन्दच् चॆयल् ऎऩ्गिऱ आराय्च्चियिऩ्ऱि उऩ्ऩुडैय सॆयलागैयुम् नाऩागैयुमे अमैयुमॆऩ्ऱबडि। आच्रिद रक्षणम् अनिष्टम् नीक्कुगै, सामाऩ्यरक्षणमॆऩ्ऱ मूऩ्ऱु मुऩ्ऩे सॊल्लप्पट्टऩवॆऩ्बर् पिळ्ळाऩ् ऎऩ्ऱदु ईडु। सास्त्रीयम्, सास्त्रनिषित्तम्, सामाऩ्यमाय् लौगिगम् ऎऩ्ऱ मूऩ्ऱॆऩ्ऩलुमाम्। मुऩ्ऩडिगळिऱ् सॊऩ्ऩ मूऩ्ऱैयुम् इव्वाऱु कूऱिऩदुमाम्।  
 मुदुवैयमुदल्वा! मुदुवाऩ वैयम् अल्लदु वैयत्तिऩ् मुदुवाऩ मुदल्वा ऎऩ्ग, ऎऩ्ऱु तलैप्पॆय्वऩ् अऩुबविक्क वल्लेऩावेऩ् अल्लदु किट्टुवऩ् ऎऩ्ऱ पॊरुळॆऩ्बर्। किट्टादबोदु तरिक्कमाट्टामैयाल् अऩुबविक्क वल्लेऩागेऩागैयाल् किट्ट वेणुमॆऩ्बदिले आगरत्तिऩ् नोक्कु ऎऩ्ऩलाम्। (२)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र॥ वदुवॆ वार्तॆयुळ् - मदुवॆयमातु बन्दाग, एल पाम्‌ दुम् - ऎत्तुगळमेलॆ नुग्गि कॊन्दुदू, मायमाविन्य- कृत्रिमवाद (केशियॆम्ब) कुदुरॆय, वाय् पिळन्न दुम्- बायि सीळि दुदू मदुवॆवार् - मधुस्यनियाद कुलार् - केशपाशवुळ्ळ गोपिगळॊडनॆ, कुरवैपिन रासक्रीडॆयन्नु माडिद, कुङ्कुम् भोगरसद प्रकारवू, अदु इदु उदु-अदु इदु मत्तॊन्दु, ऎन्न लावन अल्ल - ऎन्दु निर्देशिसि हेळल्पडुवुवु अल्ल. ऎन्नै - नन्नन्नु, र्उशॆय् कै-निन्न व्यापारवु, नैविक्कुम्-शिधिलवागुवन्तॆ माडुवुदु. वैयम्-जगत्तिगॆ, मुदु मुदल्वा - आदिकारणभूतने !, उन्नै- निन्नन्नु, ऎनु-यावाग, तलैप्पॆर्यू (नानु) हॊन्दुवॆनु ?
+
+ता॥ मदुवॆय प्रसङ्गवु बन्दाग वृषभगळन्नु ध्वंसमाडिदुदू मायाकेशि वस्त्रदारणवू, गोपिगळॊडनॆ रासक्रीडॆय भोग वैभववू- वाचामगोचरवागि इवॆ. निन्न व्यापारवॆल्ला नन्नन्नु हीगॆ वशीकरिसि कृशमाडुत्तिदॆ. जगत्तिगॆल्ला आदिकारणभूतने 1 नन्नन्नु नीनु यावाग परिग्रहिसि उद्बविसुवन्तॆ माडुवॆयो !
 </details>
 </details>

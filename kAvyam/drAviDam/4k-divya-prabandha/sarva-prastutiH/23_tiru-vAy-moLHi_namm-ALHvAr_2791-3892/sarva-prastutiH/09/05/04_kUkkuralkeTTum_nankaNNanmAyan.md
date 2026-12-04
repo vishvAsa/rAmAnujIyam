@@ -33,6 +33,23 @@ and my body and life are up in the sky, where they swirl.”
 
 “हॆण्णु कोळिगळे\! नीवू निम्म सङ्गातिगळाद गण्डु कोळिगळू (हुञ्जगळू) गट्टियागि कूगुवशब्दवन्नु केळियू आ मायावियाद कृष्णनेकॆ बन्दु नन्नमन्दॆ काणुत्तिल्ल? आद्दरिन्द नीम कूगि करॆयुमदु नन्नप्राणवन्नु तॆगॆयुमदक्कागिये ताने? ईगागले नन्न मातू, मनवू अवनल्लिये होगि सेरिबिट्टिवॆ. शरीरवू प्राणवू मात्र नडुवॆ निन्तु अल्लडुत्ता कष्ट पडुत्तिवॆ. नीम कूगि शब्दमाडि, नन्नन्नु हिंसिसबेडि.” ऎन्दु आर्तळागि पराङ्कुशनायकि बेडुत्ताळॆ.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+यूयं कुक्कुटनायिकाः प्रियतमै संश्लेषशब्दान्विताः  
+कृष्णो हन्त । निशम्य चापि न हि मामायाति मायी हरिः ।  
+नवमशतकम् ।  
+एवं मा कुरुताद्य सङ्गमरवान् ! वाक्चित्तकर्माणि नः तस्यैवाद्य वशे ! शरीरमसवस्तेऽमी चरन्त्यन्तरे ||
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Ye, parrots, even Your amorous shouts  
+Haven’t unto me brought Kaṇṇaṉ, our mystic Lord,  
+Why then do you still coo so loud from that height?  
+My word, deed and thought are beside Him sheltered  
+But left in the lurch, my body and soul struggle a lot.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३७२० - ०४</summary>
@@ -58,7 +75,7 @@ and my body and life are up in the sky, where they swirl.”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
 
@@ -73,6 +90,7 @@ and my body and life are up in the sky, where they swirl.”
 [^430_1]: भव्यत्वप्रसिद्धि विहाय, अनुष्ठानं नास्तीत्यर्थः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
 
@@ -82,7 +100,6 @@ and my body and life are up in the sky, where they swirl.”
 
 + हे मयूरियों ! तुम्हारे द्वारा किये गये आपसी आलाप को सुनकर भी हमारे मायावी श्रीकृष्ण यहाँ पर प्रगट नहीं होंगे; अतः तुम और तुम्हारे पुरुष मिलकर ऊँची आवाज मत करो । हमारे मन, वचन और कर्म वहीं चले गये हैं । शरीर और प्राण मात्र बीच में रुककर व्याकुल हो रहे हैं ॥ ४ ॥
 
-</details>
 </details>
 </details>
 
@@ -125,5 +142,19 @@ and my body and life are up in the sky, where they swirl.”
 मयिल्गळे! नीङ्गळ् उङ्गळ् सेवल्गळोडु सेर्न्दुगॊण्डु ऎऩ्ऩै वदैक्क इव्वळवु कूक्कुरलिडुगिऱदॆऩ्? नी निऩैक्किऱबडियिल्लै। उऩ् तुयरत्तैक् कण्डु वरुन्दि अवऩैये नाङ्गळ् अऴैक्किऱोम्। कुयिल्गळुम् अऩ्ऱिल्गळुम् तङ्गळालियऩ्ऱ अळवुक्कु अवऩैये कूविऩ। आऩाल् अक्कुरल् अवऩ् सॆवियिल् विऴामलिरुक्कलाम्। ऎङ्गळ् मेऱ्किळै केट्कप्पडुम् ऎऩ्गिऱीर्गळो। इदु तवऱु। अव्वाऱागिल् अवऩ् एऩ् वरविल्लै? अवऩ् कण्णऩल्लऩो। मायऩाऩबडियाले वरविल्लैयॆऩ्ऱुदाऩ् नीङ्गळ् सॊल्ल वेण्डुम्। इन्द निलै उङ्गळुक्कुम् ऎऩक्कुम् ऎल्लोरुक्कुम् मुऩ्ऩमे तॆरियुम्। अप्पडियिरुक्क एऩ् कूवुगिऱीर्गळ्, ऎऩ्ऩैमुडिक्क ऎऩ्ऱे एऱ्पडुगिऱदु। इदऱ्काग इम् मुयऱ्सि वेण्डुवदिल्लै। ऎऩदु मऩोवाक्काय प्राणङ्गळॆल्लाम् अवऩुक्कु वसमायिऩ। अव्वाऱाक्क उङ्गळ् मेऱ्किळै वेण्डा। आगिल् उऩक्कु इच् चॆयल्गळ् ऎव्वाऱु उण्डायिऩ ऎऩ्गिऱीर्गळो। इवै पऴैय वासऩैयाऱ् पिऱन्दवै, सुऴऱ्ऱिऩ सक्करम् पिऩ्ऩुम् सुऴल्वदुबोलुम्, अडित्त पिऱगुम् मणि सिऱिदु नेरम् तॊऩिक्किऩ्ऱदुबोलुम् ताऴ्त्तिविट्ट मरक्किळै तऩ् इडमे पऴैय संस्कारत्तिऩाले सेरुगिऩ्ऱदुबोलुम् इक्करुविगळ् एदो मुऩ्बोल् सिऱिदु सॆय्दु वरुगिऩ्ऱऩ। आगैयाल् ऎऩ्ऩै नलिय उङ्गळ् कूक्कुरल् वेण्डुवदिल्लै। मायऩाऩ कण्णऩ् उङ्गळै एविऩदु ऎदऱ्को, अदु उङ्गळ् मुयऱ्सियिऩ्ऱिये मुडिन्दु विट्टदॆऩ्ऱबडि।  
 किळै - सत्तम्। करुममावदु सेष्टै। विबिदा स प्रुदगूसेणु ऎऩ्ऱ विडत्तिऱ् पोल् पिराणऩैयुम्, प्रुहदारण्यगत्तिल् पगर्न्दबडि अच्चेष्टैक्कु आदारमाऩ उडलैयुम् इङ्गुक् कॊळ्ळलाम्। आग उयिरुम् करुविगळुमॆल्लाम् ऒऴिन्दऩ ऎऩ्ऱदायिऱ्ऱु।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र कोणॆ काळ्-कोळिगळे!, कूक्कुर८-नीवु ऒब्बरन्नॊब्बरु करॆयुव ध्वनियन्नु, केट्टुम्- केळियू, नम्-नम्म, मार्य- आश्चर चेष्टितनाद कर्ण्ण- कृष्णनु, वॆळिप्पर्डा-बरुवुदिल्ल. नुम् शेवलुम-निम्म नायकपक्षिगळू नीरु-नीवू, मेल्-मेलॆ ऎद्दु, किळ्ळॆ- सेरि कूगबेडिरि. नमक्कु नमगॆ, वाक्कुम्- वाक्य, मनमुम्-मनस्क, करुममुम्-कारवू, अदे-अवनपञ्चम दशक. 
+481 
+विषयवादुदे, आयुम् - शरीरवू, आवियु - प्राणवू, अन्वरम् निनु-नडुवे निन्तु, उलुमॆ अल्लाडुत्तिवॆ.
+
+ता॥ हॆण्णु कोळिगळे ! नीवु निम्म नायकपक्षिगळॊडनॆ संश्लेष क्कागि परस्पर कूगुत्तिद्दाग नम्म मायाचेष्टितनाद कृष्णनु बरुवुदिल्ल. नीवु हीगॆ शब्द माडबेडिरि. नम्म मनोवाक्काय गळॆल्ला अवनल्लिये सक्तवागिवॆ. शरीरवू प्राणवू नडुवॆ निन्तु अल्लाडुत्तिवॆ.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+The Nāyakī wonders why the amorous shouts of these merry birds, which could be heard all over, did not stir up her Lord’s emotions, in the same way as she reacted. She admonishes the parrots not to warble any more, in such high pitch and torment her, seeing that their cooings had not evoked the Lord’s response. The parrots would not, however, obey the Nāyakī and persisted in shouting. Apprehending that these birds were bent upon teasing her, the Nāyakī disclosed to them that her triple faculties of speech, thought and action had already fled over to the Lord and that the birds would, therefore, do well to shift their scene of activity to where her Lord was. The parrots could not swallow this statement of the Nāyakī, seeing that she was actually talking to them. The Nāyakī clarified that her body and soul were just tottering at this end and that she didn’t exist, in the real sense.
 </details>
 </details>

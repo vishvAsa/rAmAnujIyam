@@ -36,6 +36,22 @@ they will not want to hear the fame of any gods other than our Kesavan.
 
 आऴ्वाररु ईग कृष्णावतारवन्नु नॆनॆदु अनुभविसुत्तिद्दारॆ. रामावतारक्किन्त कृष्णावता रदल्लि स्वामिगॆ शत्रुगळु अधिक अदरल्लू युगयुगगळिन्द शत्रुवाद शिशुपालनु मॊदलिनिन्दलू श्रीकृष्णनन्नु द्वेषिसुत्तलेबन्दु कॊनॆगॆ कीळुतनवाद बैगुळगळिन्द अवनन्नु निन्दिसिद, अन्तहव नन्नू तन्न पाददडिगळल्लि सेरिसिकॊण्ड स्वामिय करुणॆ असाधारण स्वाभाव. इदन्नॆल्ल तिळिदु, किविगॆ इम्पागुव सौलभ्य, सौशील्य, कारुण्य, औदार्य मुन्ताद गुणगळ बग्गॆ केळुत्तले इरबेकॆ न्नुववरु केशवन, केशि ऎम्ब कुदुरॆयन्नु रूपदल्लिद्द असुरनन्नु कॊन्द कृष्णन कीर्तियन्नल्लदे बेरेनन्नादरू केळलिच्छिसुवरो?” ऎन्नुत्तारॆ आऴ्वाररु. रामावतारवन्नू कॊण्डाडुवाग अदन्ने हॆच्चॆन्दु हॊगळुमदू कृष्णावतारद कथॆ.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+श्रोतॄणां श्रवणामितुल्यवचनैरत्यन्तनिन्दात्मकै-  
+श्रीशं यः किल निन्दति स्म शिशुपालाख्यः पुराणो रिपुः । सोऽपि श्रीहरिपादपङ्कजयुग प्राप्नोदिति ज्ञानिनां सान्निध्ये किमु केशवान्ययशसवशुश्रूषवस्युः कचित् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Will those that yearn to listen to things great  
+Listen to aught but the glory of Kēcavaṉ from those  
+That know how He got restored unto His feet  
+Even Śiśupāla, the age-long enemy inveterate, who railed abuses  
+On Him, so vile and mean, that even those who longed  
+To hear Him maligned found them unsavoury and blistering?
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३४९९ - ०३</summary>
@@ -61,7 +77,7 @@ they will not want to hear the fame of any gods other than our Kesavan.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
 
@@ -80,6 +96,7 @@ they will not want to hear the fame of any gods other than our Kesavan.
 यामुनाचार्यः - 'शिशुपालो न प्राप्तवान्' इत्य् अवदत्; 'तत् कथम् ? इति चेत्, एतन्-निदानतया वक्तव्यस्यैकस्य साधनस्यैतस्मिन्न् अभावात्; लोकस्याबाधायै स्वामी द्वारस्यान्तश् चिक्षेपेत्य् एतावद् एव भोः !' इत्यवदत् । 'काकस्य श्रीमद् अग्रे सम्यग् आगत्य पतनात्, अनेन श्री-नामाभिधान-पूर्वकं त्वङ्करणं, तस्य गुणा यथेच्छं विस्तारालाभेन संकुचिता अभवन्' इति किलोच्यते । 'बलिभुजि शिशुपाले तादृशागस्करे वा गुणलवसहवासात् त्वत्-क्षमा संकुचन्ती ।' ( मयि [[गुणपरमाणू दन्त|गुण-परमाणौ दत्त-]]चिन्तानभिज्ञे विहरतु वरदासौ सर्वदा सार्वभौमी (वरदराजस्तवे) || ) इत्युक्तत्वात् । [[नाना|नाना-]]दोषान् उक्त्वा ऽपवादं कृतवतः शिशुपालस्य बहुजल्पाकतां [[निर्वात्ततवान्|निवर्तितवान्]] 'सुन्दर!' इत्य् अवदत् किल श्री-भट्टनाथः । 'क्रूरोक्तीर् उक्त्वा त्वां यावच्-छक्ति निन्दितवताम् अपि' (स॰ ७.५.१) इत्यादि । अत्र गाथायाम् आधिक्यम् - 'येषां स्वं विना ऽनिर्वाह्यता जाता तान् सहैव नीतवान्' इत्य् एतद् एकम् आधिक्यं किम् ? स्वविषये ऽपराधं कृतवतः शिशुपालस्यापि तैर्लब्धं फलं दत्तवत इति ॥ ३ ॥
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
 
@@ -89,7 +106,6 @@ they will not want to hear the fame of any gods other than our Kesavan.
 
 [^68_h1]: यह सन्दर्भग्रन्थ शिशुपालमोक्षवर्णनपरक है।
 
-</details>
 </details>
 </details>
 
@@ -139,5 +155,21 @@ they will not want to hear the fame of any gods other than our Kesavan.
 ==७/१०/२२  
 ८/१०/२२
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र। केन्सार्‌ ए - (भगवद्दु णहानियन्नु) केळलपेक्षिसुववर किवियन्नू सुडुवन्तह, की मैवशव कळे- अति निकृष्टवाद निन्दा वचनगळन्नॆ, वैयुव-हेळि निन्दिसुत्तिरुव, केन्साल्-बहुकालदिन्द, पम्‌कैर्व - (हिरण्य-रावणात्मक-जन्मगळि०दलू) पुरातन शत्रु वाद, शिशुपार्ल-शिशुपालनु, तिरुवडि श्री कृष्णरूपियाद भगवन, तान्साल् - पादगळल्लि, अडैन् सायुज्यवन्नु पडॆद, तन्नॆ असाधारण स्वभाववन्नु, अवारै - तिळिद ज्ञानाधिकरन्नु, आतिन्नु तिळिदु इद्दाग्यू, केळ्तार् कळ्. (तम्म उल्लेवनप्रकारवन्नु) केळबेकॆ०ब अपेक्षॆयुळ्ळवरु, (अन्तह ज्ञानाधिकर सन्निधियल्लि) केशर्व-केशियॆम्ब अश्वरूपियाद असुरनन्नु कॊन्द कृष्णन कीर्तियल्लाल्-(प्रतिकूल नाद शिशुपालनिगॆ मोक्षवन्नु कॊट्टु कीर्तियन्नु बिट्टु, मलाम्- बेरॆ यावुदन्नादरू (आश्रितराद विभीषणादिगळिगॆ अभयवन्नु कॊट्ट रामावतारादि कीर्तियन्नादरू), केळोरो केळुवरो ? (केळलाररष्टॆ !)
+
+ता॥ केळुववर किवियन्नॆल्ला दहिसुवन्तह अति निकृष्टवाद निन्दावचनगळन्ने प्रयोगिसि निन्दिसुत्तिरुव पुरातन शत्रुवाद शिशुपालनिगू कूड सायुज्य मोक्षवन्नु तन्न पादगळ सन्निधियल्लि अनुग्रहिसिद श्रीकृष्णन अत्यद्भुतवाद महिमॆयन्नु तिळिद ज्ञानाधिक रल्लि आ केशवन माहात्मवन्नु बिट्टु इन्नु यावुदन्नादरू शोतृ गळु केळुवरो ? (कृष्णावतारद चरित्रद मुन्दॆ रामावतार चरित्रवू कूड श्रवणार्हवल्लवॆन्दु भाववु.) 
+3 
+पञ्चम दशक. 
+यावरो, 
+183
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+What is there to hear but the glory of the magnanimous Lord Kṛṣṇa (Keśava) who salved even the malicious Śiśupāla, His sworn enemy, whose sole occupation it was to vituperate Him in the meanest terms, from those who have already got to know about it? Even while abusing, Śiśupāla chose Lord Kṛṣṇa as his target, keeping Him in view and mentioning His name all the time, though in bad light. The felon did so not only in one birth but in every one of his many births. And what about the intensity of his hatred for the Lord? Even those, who longed to hear the Lord maligned and hired out persons for this job, could not stand the blistering invectives of Śiśupāla. The merciful Lord perhaps took this as yet another form of recital of His names, ‘Nāma Saṅkīrtana’ and salved the age-long offender! So then, even enmity to God is preferred to friendship with Satan, seeing that Śiśupāla could obtain salvation, although he was a staunch hater of Lord Kṛṣṇa, reciting His holy names by way of malicious indictment, though coming face to face with His bejewelled Person, *the great fortune of a great enemy*! And what to say of the infiniteness of His grace, much beyond the competence of we mortals to conjecture! The Lord’s grace is all the more pronounced, seeing that Śiśupāla had, on his part, not even the remotest wish (arthitva) for salvation and it is incredible that he could ever attain it.
 </details>
 </details>

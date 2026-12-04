@@ -33,6 +33,22 @@ I long for the bliss of joining his devotees.
 
 कबेकु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+सृष्ट्वैकार्णवमद्भुतं तदुपरि स्वैरं शयानो हरिः पादाम्भोज-भुजोत्तमाङ्ग-सरणिं स्वीयां प्रकाश्याच्युतः । भास्वत्कल्पककोटिसूर्यविलसन्माणिक्य-भूभृत्सम- तद्भक्तावलिसङ्गमोऽस्तु सततं चस्माकमुज्जीवनः ॥  
+२०७  
+२०८
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+May we for ever behold the assembly grand, of the apostles great,  
+Of the Lord, who lay on the cool oceanic waters He did create,  
+With outstretched feet, shoulders and crowns, many and matchless,  
+Like unto an emerald mount, abounding in crawling orchids  
+And gardens fine, beaming with the radiance of Suns in myriads.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३६६९ - ०८</summary>
@@ -63,7 +79,7 @@ I long for the bliss of joining his devotees.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
 
@@ -82,6 +98,7 @@ I long for the bliss of joining his devotees.
 [^10_8_3]: सद्भिः कुर्वीत संगमम् - इति मार्कण्डेये ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
 
@@ -92,7 +109,6 @@ I long for the bliss of joining his devotees.
 ( भक्तों का दर्शन) ही सदैव हमें प्राप्त हो ।
 ( यहाँ पर विकसित पुष्प के स्थान पर भगवान् के श्री- चरण, कल्पतरु वन के स्थान पर उनकी भुजायें और सूर्य के तेज के स्थान में प्रभु के शिर को समझना: चाहिए ॥ ८ ॥
 
-</details>
 </details>
 </details>
 
@@ -138,5 +154,17 @@ I long for the bliss of joining his devotees.
 वाय्क्क - नेरवेणुम्।  
 'ताऩ् पडैक्कप्पोगिऱ प्रजैगळिऩ् अवयवङ्गळुक्कु मेलाऩ ऎण् णिक्कैयिल् ताऩ् ताळुम् तोळुम् मुडिगळुमाऩ अप्राक्रुद अङ्गङ्गळै ऎडुत्तुक्कॊण्डु, सूर्यादिगळिऩ् उष्णम् पड प्रसक्तियिल्लैयागैयाले मिगवुम् कुळिर्न्ददाऩ नीर्निऱैन्द एगक्कडलिले प्रजैगळिऩ् परिदाब निलैयैक् कण्डदालाऩ तऩ् ताबम् नीक्कदाऩ् पोलुम् ऎल्ला अङ्गङ्गळैयुम् ताराळमागप् परप्पिप् पळ्ळि कॊण्डिरुक्किऩ्ऱाऩॆऩ्ऱु अवऩुडैय यिडक्कैयऴगिलुम् सौलप्य-वात्सल्यादि कल्याणगुणङ्गळिलुमीडुबट्टु, ऒरु पॆरिय मणि मलैयाऩदु इप्पोदुळ्ळ सूरियऩुक्कु मेलाऩ उरुवमुम् ऒळियुमुडैय सूरियऩ् पल सेर्न्दाल् वीसुम् ऒळिक्कु ईडाऩ ऒळियुडऩुम् नीण्डुम् अगऩ्ऱुमिरुक्कुम् कऱ्पगच् चोलैगळुडऩुम् कूडियिरुक्किऩ्ऱदु पोल विळङ्गुगिऩ्ऱाऩे ऎऩ्ऱु वर्णित्तुक् कळिक्किऩ्ऱ पक्तर्गळ् तङ्गियिरुक्कुमिडत्तिले तङ्गियिरुक्कैयेगूड नमक्कुप् पोदुमाऩदु, अवर्गळुडऩ् विसेषमाऩ कलवियिल्लाविडिऩुम् काण्बदे पोदुमे, काणवागाविडिऩुम् अङ्गेयिरुप्पे पोदुमे ऎऩ्ऱबडि।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र॥ नळि‌नीर्-तण्णगॆ इरुव नीरु, कडलॆ-एकार्णववन्नु, पड्डॆत्तु-सृष्टिसि, र्त शमनिलाद तनगॆ समानविल्लद, ताळु-पाद गळन्नू, तोळु - बाहुगळन्नू, मुडिकळु – किरीट(शिरस्सु) गळन्नू, पलपरप्पि-अनेकवागि हरडि, नीळु- उन्नतवाद, पड‌ पूम्-विस्तीर्णवाद रम्यतॆयुळ्ळि, क कक्कावुम्-कल्पवृक्षसमूह वन्नू, निम्म - कान्सि परिपूर्णवाद, पल् - अनेक, नायिर्णि कोळु-सूरर प्रकाशवन्नू, उडैय-उळ्ळ, मणिमलैपोल्- माणिक्य पर्वतद हागॆ, किडा - शयनमाडिरुव स्वामिय, तम‌ कळ्-भक्तरॊडनॆ, कूट्ट मे-सण्ण मवे, नक्कु नमगॆ, नाळु प्रतिदिनवू, वाय्-उण्टागबेकु.
+
+ता॥ सृष्टि कालदल्लि एकार्णववन्नु सृष्टिसि अन्यादृशनागि, दिव्य पादारविन भुज-शीर्षादिगळिन्द अनेक कल्पतरु विशिष्टवाद कोटि सूरप्रकाशवुळ्ळ माणिक्य पर्वतदहागॆ आ समुद्रदल्लि शयनमाडि रुव स्वामिय भक्तरॊडनॆ सण्ण मवे नमगॆ प्रतिदिनवू उण्टागबेकु.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+Nothing more is needed, the Āḻvār now says, than even the mere sight of the grand congregation of the Lord’s self-less devotees, steeped in the enjoyment of His enchanting Form, as described herein. Creating, first of all, the vast expanse of water, the Lord lay on it with perfect ease, stretching out His numerous feet, shoulders and crowns, like unto an emerald mount abounding in lovely orchards in repose.
 </details>
 </details>

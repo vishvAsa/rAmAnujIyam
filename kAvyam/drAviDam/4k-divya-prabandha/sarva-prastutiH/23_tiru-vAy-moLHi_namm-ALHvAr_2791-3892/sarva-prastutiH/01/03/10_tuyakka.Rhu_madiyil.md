@@ -34,6 +34,17 @@ I will embrace and bow to him:
 
 संशय भ्रान्तिगळिल्लद मनदल्लि मूडिबन्द शुद्धवाद \(उत्तमवाद\) ज्ञानवुळ्ळवराद अमररन्नू भ्रान्तिगॊळिसुव परवशगॊळिसुव, अवतारद आश्चर्यगळन्नुगगनक्किन्तलू दॊड्डवागि माडबल्लवनाद कार्मुगिलिन करिय बण्णदवन, विस्तारवाद भूमियन्नु अळॆदुकॊण्ड दिव्यवाद पादकमलगळन्नु मरॆवु इल्लदवनागि ऒदरुत्तिरुवॆनु, अप्पिकॊळ्ळुवॆनु, ऎरगुवॆनु, \(अवुगळन्नु\) पट्टागि हिडिदे. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+तुयकरुमतियिल नजानतल  
+1. दिव्यज्ञानयुतान् सुरानपि च यस्सम्मोहयत्यञ्जसा मायाभिर्दिवि चासिताम्बुदनिभस्त्रैलोक्यमानप्रभुः । तस्यैवाङ्घ्रिसरोजयुग्ममनिशं भक्तया स्मरन्ः कीर्तयन् संश्लिष्यापि नमेयमित्यहह! में वाञ्छा स्वयं वर्धते ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+If aberrations are noticeable (now and then) in the mental attitudes of even those Amarars (*Celestials*) noted for clarity of knowledge and understanding) (like *Indra* and the ‘Nitya Sūrīs’, the ever free angels like *Garuḍa*), towards the supreme Lord, that is because the wonders (of His incarnation) exceed the bounds of the expansive sky and thus (easily) baffle them all. (Be that, as it may) I (on my part) shall unremittingly bow before the lovely feet of the cloud-hued Lord, which spanned the entire universe, embrace and extol them, with a mind wholly detached from all else.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_२८२२ - १०</summary>
@@ -102,7 +113,7 @@ I will embrace and bow to him:
 (पॆरुनिलम् इत्यादि) “मनोवाक्कायङ्गळाले अनुभविक्कप् पॆऱ्ऱेऩ् ऎऩ्गिऱार्” ऎऩ्ऱु पिळ्ळाऩ् पणिक्कुम्बडि। “इवऱ्ऱाले अनुभविक्कप् पारिक्किऱार्” ऎऩ्ऱु जीयर् अरुळिच्चॆय्युम्बडि। (पॆरुनिलम् कडन्द) परप्पैयुडैत्ताऩ भूमियै अळक्किऱ इडत्तिल्, वसिष्ठचण्डाळ विभागमऱ ऎल्लार् तलैयिलुम् ऒक्कत् तिरुवडिगळै वैत्ताऩ्। इवर्गळ् नऩ्मैदीमै पारादे, तऩ्ऩुडैय शुद्धिये इवर्गळुक्कुमाम्बडि पण्णिऩाऩ्। (नल्लडिप्पोदु) “पडिक्कळवाग निमिर्त्त निऩ्बाद पङ्गयमे तलैक्कणियाय्” (९-²–²) ऎऩ्ऱु आसैप्पड वेण्डुम्बडियिऱे इरुप्पदु। “कदापुनः” ऎऩ्ऱु प्रार्थित्तुक्किटक्कुमतिऱे; सॆव्विप्पूच्चूड आसैप् पडुवारैप्पोले। (अयर्प्पिलऩ्) मऱक्कक् कडवेऩल्लेऩ्। (अलऱ्ऱुवऩ्) अक्रममागप् पेसक्कडवेऩ्। (तऴुवुवऩ्) “सुगाढम् परिषस्वजे” ऎऩ्ऩुमाबोले, कट्टिक्कॊळ्ळक् कडवेऩ्। (वणङ्गुवऩ्) निर्ममऩाय्त् तिरुवडिगळिले विऴक्कडवेऩ्। (अमर्न्दे) अनन्य प्रयोजनऩाय् इप्पडि सॆय्यक्कडवेऩ्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
 
@@ -127,6 +138,7 @@ I will embrace and bow to him:
 प्रणमामि - निर्ममश् चरणयोः पतामि । सम्यक् अनन्य-प्रयोजन एव कुर्याम् ॥ १० ॥
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
 
@@ -134,7 +146,6 @@ I will embrace and bow to him:
 
 + मैं, संशय रहित विशुद्ध ज्ञानवाले, देवों को भी मोहित करने में समर्थ, अपरिच्छेद्य एवं आश्चर्यमय गुण- चेष्टा वाले, मेघश्यामल मूर्ति भगवान् के, विस्तृत भू-मण्डल को नापने वाले दिव्य पादारविन्दों का अविच्छिन्न रूप से कीर्तन, नमन और आलिंगन आदि करता रहूंगा ॥ १० ॥
 
-</details>
 </details>
 
 <details><summary>Rangaswami - ईडु (en)</summary>
@@ -231,5 +242,19 @@ After elucidating the immeasurable glories of the Lord, Nammāḻvār invites th
 इव्वळवाल् पिऱरुक्कु उबदेसम् सॆय्दु अवर्गळैयुम् कैक्कॊण्डेऩ्। इऩि अऩुबवत्तिलिऴिगिऩ्ऱेऩ् ऎऩ्ऱु इदुवरैयिल् - तिरुवाय्मॊऴियिऩ् उबोत्कादम् पोलमैन्ददुम् तोऱ्ऱुम्। ईट्टिल् इरण्डाम् च्रिय:पदियिल् इदऱ्कुक् कुऱिप्पाग वाक्कियवमैप्पुळदु। तिरुवन्दादियिल् विण्णप्पम् सॆय्यत् तॊडङ्गि इरण्डाम् पाट्टिऩिऩ्ऱु पिरिवाऱ्ऱामैयाल् अरुळिऩदु पोल, मुप्पदु पाट्टाले इङ्गु अवऩै अलऱ्ऱत् तॊडङ्गि अडुत्तबडि पिरिवाऱ्ऱामैयाल् तूदु विडप्पोगिऩ्ऱार्, तिरुवाय् मॊऴियैप् पूरणमाग अलऱ्ऱुवदागक् करुदिऩार्। कडैसियिल् तऴुवि वणङ्गि अवऩै अडैयप्पोवदैयुम् तऴुवुवऩ् वणङ्गुवऩॆऩ अरुळिच् चॆय्दार्। पिऱगु अदऱ्के अमर्न्दिरुत्तलुम् कडैयिल् अमर्न्दे ऎऩ्ऱ सॊल्लैच् चेर्त्तु अऱिवित्तदाम्। (१०)  
 ==
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति तुयक्कु अ-(संशयादि जनित) कोभविल्लद, मदियिल्- मनस्सिनल्लि (हुट्टिद), नल्नुळ् - समाचीनवाद ज्ञानवुळ्ळ, अमर-देवतॆगळन्नू, तुयकुम-भ्रमिसुवन्तॆ माडुव, मयक्कु - मोहजनक शक्तियन्नु, उडै-पडॆदिरुव, माकळ-तन्न अद्भुत कृत्यगळु, वानिलुम्-ऎल्लॆयिल्लद आकाशक्किन्त, पॆरियनवर्ल्ल- दॊड्ड दागुवन्तॆ माडबल्ल, कुयल्-नीलमेघदन्तॆ, करुनिर्न-श्यामल वर्णनाद स्वामिय पॆरुनिलम्-महापृथिवियन्नु, कड-अनायास दिन्द अळॆद, नल्-विलक्षणनाद, अडिप्पोदु - चरणारविन्दगळन्नु, अमरन्नु-(प्रयोजनारगळन्नु बिट्टु) आश्रयिसि, अयर्पु इर्ल- विस्कृतियिल्लदवनागि, आलर्व - अक्रमवागि (अवन गुणगळन्नु ) बायिनिन्द हेळुवॆनु, तुवुव-कैगळिन्द आलिङ्गनमाडुवॆनु, वण र्व-शिरस्सिनिन्द नमस्कारमाडुवॆनु,
+
+ता॥ असङ्कुचितवाद दिव्यज्ञानवुळ्ळ देवतॆगळन्नू कूड भ्रमिसु वन्तॆ माडुव अत्यद्भुतवाद मायाकृत्यगळुळ्ळ नीलमेघ श्यामनाद भगवन्नन, विस्तीर्णवाद भूमियन्नु अळॆद सुन्दरवाद पादारविन गळन्ने भजिसि अनवरत स्मरणवन्नू, कीर्तनवन्नू, आलिङ्गनवन्नू, नमस्कारवन्नू माडुवॆनु.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) Speaking about the mental aberrations of even those exalted personages, here are two typical anecdotes: There was a time when the Devas were uprooted from their homes and their women folks were kidnapped by the Asuras. During His Avatāra, as Lord Kṛṣṇa, the Lord fought out the demons and restored the home and hearth to the Devas. While returning from that expedition, Śrī Kṛṣṇa took with Him a flower plant, plucked out from Indra’s garden, to be planted in His palace down below. The ungrateful Indra would, however, not tolerate it and, armed with his mace, he went in hot pursuit of the Lord to snatch the plant from Him.
+
+\(ii\) And then, during the same Kṛṣṇāvatāra, Garuḍā came down to Earth in pursuit of a snake which, however, sought asylum in Lord Kṛṣṇa. Naturally, the Lord refused to release the snake when demanded by *Garuḍa*, and the latter made no secret of his resentment and uttered such harsh words as: “Is this the reward for my having carried you and your consorts on my shoulders all these years?”
 </details>
 </details>

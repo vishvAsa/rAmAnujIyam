@@ -4,6 +4,14 @@ title = "+०४ मण्णैयिरुन्दुऴावि वाम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+भूम्याद्यैः सागराद्यैर् ज्वलनशशिमुखैर् वस्तुभिर्वत्सपूर्वैर्  
+नृत्यद्भिः स्वैश्च लोकादिभिरथ पृथिवीक्षिद्भिरात्मीयदासैः ।  
+सौलभ्यैश्वर्यवर्गैरपि च गुणगणैर् वासुदेवो वियोगे  
+स्वीयैस्तुल्यैश्च भक्तान् व्यथयति मधुहेत्यब्रवीत् कारिसूनुः ॥ (4-4) 48
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 तेन प्रहर्षम् अतिमात्रभवं स्वकीयं  
@@ -24,7 +32,7 @@ title = "+०४ मण्णैयिरुन्दुऴावि वाम�
 **ईडु।** – कीऴिल्दिरुवाय्मॊऴियिल् – अवऩुडैय प्रणयित्वगुणत्तै अनुसन्दित्तुप् पिच्चेऱिऩार्। इवर्क्कुक् कीऴ्प्पिऱन्द निर्वदिगप्रीतियाऩदु इरुवरुडैय आस्रयमुम् अऴियुमॆऩ्ऩुम्बडियायिऱ्ऱु; अन्द रसत्तै अरैयाऱुबडुत्ति सात्मिप्पिक्कैक्काग अक्कलवियै अल्बम् नॆगिऴनिऩ्ऱाऩ् ईश्वरऩ्। आऩालुम्, पिरिन्ददु अवऩैयागैयाले अदु तऩ्गार्यम् सॆय्दऩ्ऱि निल्लादे; आऱ्ऱामै मीदूर्न्दु, धनलुब्धऩाऩवऩ् किऴिच्चीरैयैक् कॆडुत्ताल् अत्तोडु पोलियाऩ मुडिगळॆल्लाम् अविऴ्त्तविऴ्त्तुप् पार्क्कुमाबोले; “वैप्पाम्मरुन्दाम्” (१।७।²) ऎऩ्ऩुम्बडिये इवर्क्कुच् चेमनिदियिऱे अवऩ्; आगैयाले, अवऩोडु सत्रुसबदार्त्तङ्गळैयुम् सम्बन्दिबदार्त्तङ्गळैयुम् अगप्पड अवऩागक्कॊण्डु प्रमित्तुक् किट्टिप्पार्त्तु अवऩऩ्ऱिक्के यॊऴिन्दाल् मीळवुम् माट्टादे नोवुबट्टुच् चॆल्लुगिऱदु। (क्वचिदुत्भ्रमते वेगात् क्वचिद्विभ्रमते बलात्।क्वसिन्मत्त इवाभाति कान्दान् वेषणदत्परः) ऎऩ्गिऱबडिये – पिराट्टियैप्पिरिन्द अनन्तरम् आऱ्ऱामैयाले मेल्नोक्किप् पार्त्तु विलङ्ग सञ्जरिप्पदु, अदुदाऩुम् माट्टादॊऴिवदु, ऒरु वृक्षत्तिल्निऩ्ऱुम् वृक्षान्दरत्तिले सॆऩ्ऱु किट्टुवदु, \`मैदिलियैक् कण्डिगोळो?’ ऎऩ्ऱुगेट्पदु, आणाऱुबॆण्णाऱुग ळॊऩ्ऱिऩ्ऱिक्के तेडुवदाय् अवर्बट्टाऱ्पोले इवळुम् अप्पडिये पडुगिऱाळ् इप्पोदु। इप्पडि नोवुबडुगिऱ इवळ् तशैयै अनुसन्दित्त तिरुत्तायार्, इवळ्बडुगिऱ पाडुगळैयुम् इवळ् सॊल्लुगिऱ वार्त्तैगळैयुम् सॊल्लि, इदुगण्डु ताऩ्बॊऱुक्कमाट्टामे नोवुबडुगिऱबडियुम् सॊल्लि इवळ् कैवाङ्गुमळवाग, अवऩ् वन्दु मुगङ्गाट्टि आस्वसिप्पिक्कत् तरित्तदाय्त् तलैक्कट्टुगिऱदु इत्तिरुवाय्मॊऴि।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ४</summary>
 
@@ -35,6 +43,7 @@ title = "+०४ मण्णैयिरुन्दुऴावि वाम�
 एवम् अवसीदन्त्या अस्याः दशाम् अनुसन्दधाना श्रीमाता, अनया ऽनुभूयमानाम् अवस्थाम् उच्यमानानि वचांसि चोक्त्वा, एतद् अवलोक्य स्वयम् असहमाना स्वयम् अवसीदन्तीति प्रकारं चोक्त्वा, इयं हस्तं यदाऽऽचकर्ष तदा, तस्मिन्न् आगत्य मुखं प्रदर्श्य आश्वासयत्य् आश्वस्तेति समाप्यते ऽत्र दशके ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ४</summary>
 
@@ -42,5 +51,11 @@ title = "+०४ मण्णैयिरुन्दुऴावि वाम�
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+In the last decad, the Āḻvār rejoiced, over head and ears, in the sweet contemplation of the connubial love subsisting between him and the Lord. The Lord, however, apprehended that the Āḻvār might be swept off his feet and thrown overboard by such exuberance of joy, the overwhelming divine ecstasy jeopardising one’s very existence. As already pointed out, at length, in the preamble to 1-9, He is known to regulate the flow of His grace, consistent with the recipient’s capacity for in-ṭake and He, therefore, brought down the tempo, a little, just to stabilise the Āḻvār’s God-enjoyment. Even this slight diminution, in his erstwhile enjoyment, upset the Āḻvār and reduced him to the plight of Śrī Rāma, during his separation from Sītā. Śrī Rāma is said to have gone about asking the trees, the rivers (east-bound female rivers as well as the west-bound male rivers) and other inanimate objects, about the whereabouts of Sītā. And now, the Āḻvār, transformed once again as Parāṅkuśa Nāyakī, in a state of heavy depression, runs after the objects resembling her beloved Lord, in one respect or another, and things usually associated with Him and the disenchantment brought about, on nearer approach, makes her dumb-founded. This is like a man, dispossessed of his treasure, the money-bag, running about frantically, mistaking, as his own, the bags of others resembling his lost bag.
+
+The Mother comes on the scene once again and relates the pitiable predicament of her daughter and the words she utters. The Mother also reveals her own sad plight, seeing her daughter in great distress. The merciful Lord, however, presents Himself before the Āḻvār, towards the end of this decad (tenth song) and puts the Āḻvār back on his feet.
 </details>
 </details>

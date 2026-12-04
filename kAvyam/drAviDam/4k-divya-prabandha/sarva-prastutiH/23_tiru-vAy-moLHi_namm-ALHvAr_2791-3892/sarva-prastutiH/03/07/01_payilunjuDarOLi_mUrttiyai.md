@@ -32,6 +32,21 @@ will be my lords in all my births and they will rule me
 
 ऒट्टुगूडिरुव \(दट्टवाद\) तेजस्सिनिन्द कूडिद \(शोभिसुव\) परञ्ज्योति स्वरूपियन्नु, पङ्कजदन्तॆ कण्णुळ्ळवनन्नु, अभ्यासद मूलक अत्यन्त मधुरनादवनन्नु, नमगागिये पाल्गडलन्नु सेरिद परमपुरुषनन्नु दृढवाद अभ्यासवन्नुळ्ळवरु यारे आदरू, अवरु पुनरावर्तिगॊळ्ळुव हुट्टुगळ उद्दक्कू नम्मन्नु आळुव महनीयरे कण्डिरा\! 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+भागवतशेषत्वमुच्यते । )  
+ज्योतिस्तत्परमं सरोजनयनं क्षीराम्बुधौ शायिनं भक्तार्थं हरिमच्युतं श्रितवतां भाग्यं हि भोग्यं परम् ये केचिच्च भजन्ति ते हि सततं सेव्या भवन्त्येव नः प्राप्यास्सर्वजनिष्वपीह परमास्ते सन्ति नश्शेषिणः ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+They that are with eternal wealth of God -love endowed  
+Whatever be their descent, meditating on our Lord Supreme  
+Resting on the milk-ocean, the lotus-eyed, of a form  
+Of solid splendour and mounting sweetness, shall hold  
+Me as their vassal, in all the births to come.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३०७९ - ०१</summary>
@@ -125,7 +140,7 @@ will be my lords in all my births and they will rule me
 इळैयबॆरुमाळै ‘नीर् यौवराज्यत्तिले मुडिसूडाविडिल् नाम् मुडिसूडोम्’ ऎऩ्ऱु पॆरुमाळ् अरुळिच्चॆय्यच्चॆय्देयुम् मुडिवैक्क इसैयाद इळैय पॆरुमाळैयिऱे, \*लक्ष्मणो लक्ष्मिसम्बन्नः\* ऎऩ्ऱदु। श्री परदाऴ्वाऩै, \_पिळ्ळाय्! उऩ् उळ् वॆदुप्पु आऱुवदु ऎप्पोदो?\_ ऎऩ्ऱु केट्क, \*यावन्न सरणौ प्रादुः पार्थिवत्यञ्जनान्वितौ, सिरसा धारयिष्यामि\* ऎऩ्ऱु \_पॆरुमाळुम् तमक्कु वगुत्त मुडिसूडि, नाऩुम् ऎऩक्कु वगुत्त मुडिसूडिऩ अऩ्ऱु आऱुम्\_ ऎऩ्ऱाऩिऱे; \_अरसमर्न्दाऩडि सूडुमरसु\_ (पॆरुमाळ् तिरु। १०-७) इऱे। अडियिले तलैयाग वाऴ अडियिडुगिऱारिऱे। (उडैयार्) वैश्रवणऩ् ऎऩ्ऩुमाबोले, पारतन्त्र्यमागिऱ सम्बत्तैयुडैयवर्गळ्। इस्सम्बत्तैयुडैयरागिऱार्गळ्; मऱ्ऱु ऎऩ्ऩ एऱ्ऱ मुण्डागवेणुम् इवर्गळै आदरिक्कैक्कु? ऎऩ्ऩिल्, – (यवरेलुम्) जन्म त्रुत्त ज्ञानङ्गळ् एदेऩुमागवुमाम्; इदु उण्डामत्तऩैये वेण्डुवदु। (अवर् कण्डीर्) जन्म त्रुत्त ज्ञाऩङ्गळाल् वरुम् अबिमाऩम् भगवच्चेषत्वत्तुक्कु विरोदियागैयाले अदिल्लादार् उत्तेस्यरॆऩ्गिऱार्। ‘तदीयर्’ ऎऩ्ऱे तङ्गळै निरूपिक्क वेण्डुम्बडियाय् वैष्णवत्व विरोदियाऩ जन्मादिगळाल् वरुम् अबिमानमिल्लादार् नमक्कुत् तेट्टमॆऩ्गिऱार्। अवर्गळ् ऎत्तऩै नाळैक्कु उत्तेस्यरॆऩ्ऩ, (पयिलुम् पिऱप्पिडैदोऱु) मेऩ्मेलॆऩ नॆरुङ्गि वरुगिऱ जन्मङ्गळिल् अवगासङ्गळ् तोऱुम्। \_निऩ्बऩ्मामायप् पल्बिऱवियिऱ्पडिगिऩ्ऱयाऩ्\_ (³–²–²) ऎऩ्ऱु त्याज्यमागच् चॊऩ्ऩ जन्मन्दऩ्ऩैये विरुम्बुगिऱारिऱे इप्पोदु, भागवद शेषत्वत्तुक्कु उऱुब्भागैयाले। मेऩ्मेलॆऩ जन्मङ्गळुण्डागवुम् अमैयुम्, ऒरुबागवदऩ्श्रीबादत्तिले वर्त्तिक्कप् पॆऱिल् ऎऩ्गिऱार्। (ऎम्मैयाळुम् परमर्) ऎऩ्ऩै अडिमैगॊळ्ळक्कडव स्वामिगळ्। मुऩ्बु अवऩै ‘परमऩ्’ ऎऩ्ऱीर्; इङ्गे इवर्गळै ‘परमर्’ ऎऩ्ऩा निऩ्ऱीर्ः इदु इरुक्कुम्बडि यॆऩ्?’ ऎऩ्ऩिल्,-अनुबात्य कुणादिक्यत्ताले सॊल्लिऱ्ऱु अङ्गुः इङ्गु अक्कुणत्तुक्कुत् तोऱ्ऱवर्गळैच् चॊल्लुगिऱदु; तत्सम्बन्द मॊऴियच् चॊल्लिल् भगवत्सम्बन्दम् अऱ्ऱदाम्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
 
@@ -146,6 +161,7 @@ will be my lords in all my births and they will rule me
 [^03_07_1_10]: पृथक्फलभिक्षार्थम् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
 
@@ -153,7 +169,6 @@ will be my lords in all my births and they will rule me
 
 + स्वरूप प्रकाशक शुद्धसत्वमय दिव्यविग्रह वाले, कमल के समान नेत्र वाले, निरन्तर अनुभव करते रहने पर भी भोग्यरूप में ही भासित होने वाले, आश्रितों के लिये क्षीरसागर में शयन करने वाले परमपुरुष श्रीमन्नारायण का, निरन्तर अनुभव करने का ही सौभाग्य प्राप्त श्रीवैष्णवजन, जो - जैसे भी हों, वे हो, आगे चलने वालो जन्मपरम्पराओं में भी, हमारे नियामक स्वामी होंगे ॥ १ ॥
 
-</details>
 </details>
 </details>
 
@@ -204,5 +219,31 @@ will be my lords in all my births and they will rule me
 इत्तिरुवुडैयारुक्कु ऎऩ्ऩ जादि, ऎऩ्ऩ कुलम्, ऎऩ्ऩ योक्यदै ऎऩ्ऱॆल्लाम् आरायलागादु। ‘एकान्ती व्यपदेष्टव्यो नैव ग्रामकुलादिभिः । विष्णुना व्यपदेष्टव्यः तस्य सर्वं स एव हि ॥' ऎऩ्ऱबडि ऎल्लाम् विष्णु ऎऩ्ऱु निऩैक्कुमिवर् विष्णु पक्तरॆऩ्ऱ कारणत्तिऩाले नमक्कु शेषियावर्। इप्पोदु मट्टुमल्ल, ऎत्तऩै पिऱवि नमक्कु एऱ्पडुमायिऩुम् अव्वळविलुम् अवर्गळ् शेषिगळे। पिऱविये वेण्डा ऎऩ्ऱ नमक्कु अवर्गळुक्कु अडिमै सॆय्युमाऱु पिऱविगळ् ऎत्तऩै नेर्न्दालुम् इष्टमे। ‘तव दास्यसुखैकसङ्गिनां भवनेष्वस्त्वपि कीटजन्म मे । इतरावसथेषु मा स्म भूत् अपि मे जन्म चतुर्मुखात्मना ॥’ ऎऩ्ऱु पगवत् तासर्गळिऩ् इल्लत्तिल् पुऴुगुवागप् पिऱप्पुम् वेण्डप्पडुवदा यिरुक्क अडिमै सॆय्युम् पिऱप्पु पॆरिदाग पाविक्कप्पडुवदिल् ऐयमॆऩ्? अवर्गळ् ऎम्मैयाळुम् परमर् । नम् कुडुम्बत्तोडु नम्मैच् चार्न्दारोडु नाम् अडिमैयावोम् ऎऩ्ऱबडि।  
 पयिलुम् सुडर्। मुदलडियिल् अरुळिऩदु ऎल्ला तिरुमेऩिगळुक्कुम् पॊदुवाम्। अवदार मूलमाऩ तिरुप्पाऱ्कडल् मूर्त्तियैच् चॊऩ्ऩदु इप्पाट्टिल् विसेषमाम्। ‘'निरदिशय तीप्ति युक्तऩाय् तिव्य रूबऩाय्' ऎऩ्ऱ आगरत्तिऩाल् पयिलुम् सुडर् ऎऩ्बदु मूर्त्तिक्कु विशेषणमागामल् तऩिये ऎम्बॆरुमाऩुक्कु विशेषणमॆऩ्ऱु तॆरिगिऱदु। तीप्ति - कान्दि ऎऩ्बदु तिव्य मङ्गळ विक्रहत्तिऱ्के यामागैयाल् मूर्त्तियॆऩ्ऱ सॊल्लुम् अरुगिलिरुप्पदाल् अदऱ्के विशेषणमाग मऱ्ऱ उरैगळिऱ् सॊऩ्ऩदे पॊरुन्दुमागैयाल् आगरत्तिलुम् ’निरदिशय तीप्ति युक्त तिव्य रूबऩाय्' ऎऩ्ऱे पाडमिरुक्कलाम्। इल्लैयेल् पयिलुम् सुडर् इवऩ् ‘यदतः परो दिवो ज्योतिर्दीप्यते', 'परं ज्योतिरुपसम्पद्य’ ऎऩ्ऱबडि इवऩुक्केयाम् इदु। ऎव्वाऱॆऩिल्, ऒळि मूर्त्तियाऩबडियाले तिरुमेऩिवायिलाग ऎऩ्ऱदाम्। परमरे। पयिलविऩिय ऎऩ्बदु परमऩुक्कु विशेषणम्। नम् पाऱ्कडलाऩदु पिराट्टियुडैय जन्मबूमियागैयाले अवऩुक्कु अऩुबविक्क अऩुबविक्क इऩियदागिऱदॆऩ्ऱु कडलुक्कु विशेषणमुमाम्। इदुवुम् आगरत्तिल् तोऱ्ऱुम्। इप्पडि इदैक् कडलुक्के विशेषणमाक्कि, 'पयिलुञ् जुडरॊळि मूर्त्तियै' ऎऩ्बदऱ्कु, पयिलुम् - मेऩ्मेल् अऩुबविक्कप्पडुगिऩ्ऱवऩुम्, सुडर् - सिऱन्द सोदियुम्, ऒळि मूर्त्ति - तिव्य रूबऩुम् ऎऩ्ऱुरैत्तु आगरत्तै निर्वहिप्पदुम् तगुमागिल् कॊळ्ग। नम् ऎऩ्बदु परमऩै ऎऩ्ऱदोडु सेरुवदु ऎल्लोरुम् इसैन्ददाम्। मेले ऎम्माऩ् ऎन्दै ऎऩ्गिऱाप्पोले इदु उसिदमे। इदऩाल् अडियार्क्कु अडिमैयाल् अवऩदु स्वामित्वम् निलैयुऱ्ऱदु ऎऩ्ऱदाम्। परमऩै ऎऩ्ऱु ऎम्बॆरुमाऩैच् चॊल्लि इवर्गळैयुम् परमरॆऩ्ऱार्। अवऩ् परमबुरुषऩ्, इवर्गळ् परमैगान्दिगळ्। तऩक्कु मेल् शेषियिल्लै यागैयाले अवऩ् परमऩ्। अवऩुक्कु मेलाग इवर्गळ् आरात्यरागैयाले इवर् परमर् । ‘आराधनानां सर्वेषां विष्णोराराधनं परम् । तस्मात् परतरं प्रोक्तं तदीयाराधनं परम् ॥’ इदऱ्कु अडि इवर्गळुक्कुम् परमऩोडु सम्बन्दमे। पयिलुम् तिरुवुडैयरा यिरुक्कैयाले परमत्वम्, वेऱु अम्शङ्गळाल् परमत्वमिल्लै यॆऩ्बदै यवरेलुम् ऎऩ्ऱु मऱ्ऱ अम्शङ्गळ् वेण्डा ऎऩ्ऱदु मूलम् अऱिवित्तार्। (१)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र पलुम् - सेरिकॊण्डिरुव, रुडर (सौन्दय्य लावण्यादि रूपवाद) कायुळ्ळ, ऒळमूर्ति-तेजोमय दिव्य विग्रहवुळ्ळ, प यक्कण्णनै-पुरीकाक्षनाद, पयिल इनिय-आश्रितरिगॆ निरतिशय भोग्यनाद, नव पाडलशेर्‌न्न परमनै-नम्म क्षीराब्बि शायि याद सर्वॆश्वरनन्नु, पयिलु तिरु उडैयार् - अनुभविसुव सम्पत्तन्नु पडॆदवरु, यवरेलुम्-ऎष्टु निकृष्टरागिद्दरू, अवर् पयिलु सिऒप्पिदै तोम् - अवरिगॆ बरुव जन्मगळल्लॆल्ला, ऎम्मॆ-नम्मन्नु, आळुर्व-आळुव, परम‌ कण्णीर्- परमशेषिगळे 
+ऎन्दु तिळिदिरि. 
+306
+
+ता॥ (श्री भगवत्रन सौन्दरवन्नू गुणातिशयवन्नू अनुभविसि सन्नुष्टरागिरुव भागवतरु नमगॆ शेषिगळॆन्दु हेळुत्तारॆ.) दिव्य कानियुक्तवाद तेजोमय दिव्य विग्रहवुळ्ळवनागियू, पुण्यरी काक्षनागियू, क्षीराशायियागियू इरुव सर्वॆश्वरनन्नु अनु भविसुव भाग्यशालिगळु याव कुलदवरागिद्दरू सकल जन्मगळल्लू नमगॆ परमशेषिगळाद महात्मरु.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The Āḻvār says that all those who are steeped in the enjoyment of the Supreme Lord’s auspicious traits and enthralling form, are his masters, irrespective of their parentage. These devotees have now been accorded by the Āḻvār the position of eminence attributed earlier to the Supreme Lord alone.
+
+\(ii\) *The lotus-eyed*: This special feature proclaims the Lord’s transcendent glory (paratva). It is indeed a form of supernal splendour that the Lord assumes, during His avatāras, so as to enthral His subjects; even if such an exquisite form fails to attract them, His lotus-eyes will do the job—the folks cannot but be entrapped by His bewitching eyes.
+
+\(iii\) *Mounting sweetness*: Unlike the ephemeral pleasures of the world, which are alluring from a distance but prove disappointing at close quarters, the Lord, with His enchanting looks and enthralling form and a disposition of mounting sweetness, is an inexhaustible fountain of bliss.
+
+\(iv\) *Eternal wealth of God-Love*: Those who employ the Lord as the ‘Means’ for achieving their personal ends, would drift from Him, once their ends are achieved. On the other hand, those that seek Him for His own sake, as their ‘Be-all’ and ‘End-All’, will stick unto Him for ever and there is no risk whatsoever of their getting parted from Him. Service unto the Lord, as an end in itself, is the eternal wealth referred to there. Take the case of Lakṣmaṇa who, at his volition, accompanied Śrī Rāma into exile. What wealth did the youngster carry with him? With but a spade and basket in hand, the insignia of his incessant toil in his unremitting service unto the Divine Couple, he is glorified as ‘*Lakṣmaṇo Lakṣmī sampannaḥ*’. Again, literaḷḷy hounded out by Rāvaṇa, Vibhīṣaṇa, still anchored in mid-air, sought asylum in Rāma’s camp. Vībhiṣaṇa’s admission into Rāma’s camp was hotly debated and, in this unenviable position, when Vibhīṣaṇa was neither here nor there, he was referred to, as ‘*antarikṣagatas śrīmān*’. What was the wealth in him then to be called ‘Śrīmān’ (the wealthy)? It was his robust conviction that he shall not get back to the evil-minded Rākṣasas, even if he were to be denied admission in Rāma’s camp! And then, Gajendra, the elephant, in dire distress, was referred to as ‘*Satu nāgavaraś Śrīmān*’, the wealth, in this case, being the elephant’s singleminded devotion to the Lord, utterly unmindful of his own grim struggle with the crocodile. The elephant’s one and only objective was to offer the lotus flower in his trunk to the Lord, while it was still fresh. It is such singleminded devotion to the Lord that is real wealth, everlasting.
+
+Deeply grieved over his separation from Śrī Rāma, during the long years of the latter’s exile, Bharata would say that his grief would vanish only when Rāma wore the regal crown (as Śeṣi—Master) and he wore, the *crown of service unto Him* (as Śeṣa—the servant).
+
+‘*Whatever be their descent*’: Here, it may be added, whatever be the extent of their learning, manner of occupation etc.
+
+‘*In the births to come*’: Here, the Āḻvār declares that he is the vassal of the Lord’s devotees, rather than of the Lord. The Āḻvār who had earlier blamed the Lord for taking him through a gruesome succession of births, would now willingly court any number of future births out of sheer love of serving the Lord’s devotees in all those births.
 </details>
 </details>

@@ -30,6 +30,14 @@ No troubles will come to them.
 
 रम.
 </details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Those that chant the holy names of the cloud-hued Lord,  
+Whatever might be their descent and deeds,  
+Shall well be beyond the reach of evil  
+And be on a par with the redoubted Celestials.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८३४ - ०८</summary>
@@ -58,7 +66,7 @@ No troubles will come to them.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
 
@@ -71,6 +79,7 @@ No troubles will come to them.
 न स्पृशेयुर् अवद्यानि - कानिचिद् अप्य् असमीचीनान्य् आगत्य नोपगच्छेयुः । जल-पूर्ण-मेघ-वर्णस्य - जलेन पूर्णो यो मेघस् तत्-सदृश-वर्णवतः । नाम ये पठन्ति – तस्य श्रीनाम निरन्तरं वदेयुः । ये केचन अमरा एव -- ते यैः कैश्चिज् जन्मवृत्तादिभिर् युक्ताश् चेद् अपि, ते स्थितप्रकारेण एव नित्यसूरिभिस् तुल्या भवेयुः । तास्वेव जन्म-स्थितिषु नित्य-सूरिभिस् सदृशा भवेयुः ॥ ८ ॥
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
 
@@ -78,7 +87,6 @@ No troubles will come to them.
 
 + कोई भी दोष समीप नहीं जायेंगे; जल से पूर्ण मेघ के समान वर्ण वाले घनश्याम का नाम संकीर्तन जो कोई भी करेंगे वे नित्यसूरियों के सदृश होंगे ॥ ८ ॥
 
-</details>
 </details>
 </details>
 
@@ -114,5 +122,10 @@ No troubles will come to them.
 आरार् ऎऩ्बदऱ्कु यार् यार् ऎऩ्ऱुम्, तिरुप्ति पॆऱादवरॆऩ्ऱुम् पॊरुळाम्। अमररे ऎऩ्ऱदु स्तोत्रमुमाम्। प्रदिबन्दगमिऩ्ऱि कैङ्गर्यम् सॆय्वदालाऩ  
 ऒप्पुमैयालुमाम्।
 </details>
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+That there is no restriction whatsoever, conditioning one’s eligibility to chant the Lord’s names, is clearly brought out, in this song. Whosoever chants the holy names of the Lord, of enchanting complexion, shall not only be beyond the reach of evil of any kind but shall also be on a par with the exalted Celestials. The mere sight of the cloud-hued Lord is so exhilarating that it cannot but tempt the beholders to utter His holy names, over and over again. Irrespective of their parentage and occupation, those that recite the Lord’s glorious names acquire a stature equal to that of the Celestials who subsist solely on divine service.
 </details>
 </details>

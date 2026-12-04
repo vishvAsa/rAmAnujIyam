@@ -36,6 +36,23 @@ My heart thinks whatever it knows is the right thing.”
 
 आऴ्वाररु पराङ्कुशनायकियागि तन्न तायिगॆ केळुत्तारॆ. “निनगॆ आ स्वामियॆडॆयल्लि अपरिमित प्रेम इरुमदन्नु ऒप्पुत्तेनॆ. आदरॆ, नीनु अवनिरुव तिरुप्पेरैगॆ होगुमदु सरिय ल्ल.” ऎन्नुत्तीया अम्म, अवनु बरुववरॆगू इल्लेइरु ऎन्दू हेळुत्तीयेनो. ऎत्तरवाद प्राका रद गोडॆगळिन्द सुत्तुवरियल्पट्टु, नाल्कूकडॆ समुद्रविरुव लङ्कॆयन्नु नाशमाडि, ऎल्लरिगू उपकार माडिदवनु नन्न प्रियकर. अवनिरुव ऊरेतिरुप्पेरै. आ तिरुप्पेरैगे होगि, अवनन्नु हुडुकि, करॆदुकॊण्डु बा ऎन्दु, नन्न मनस्सन्नु कळिसिदॆ. आदरॆ, अदु मरळि बरबहुदु ऎन्दु ननगॆ तोरुत्तिल्ल. सखी\! इन्नु मुन्दॆ, नन्न मनस्सु तन्न जागदल्लिइल्ल, इन्दु ननगिन्नारु जॊतॆ?
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+प्राकारावृतवार्धिसंवृत महाजिपुरीनाशक-  
+बेरापुरे७! तत्र हि मनो मे मार्गव तन्न। नायाव किलान्यत सखि! मे के सुस्सहाया इह भां मे७ मनो न कॊ७पि च पुनराकूर  
+सम्मावयेत् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+My mind that went in quest of the Lord, who burnt down  
+Laṅkā, across the sea, surrounded by walls gigantic,  
+And now stays in Tiruppēreyil, hasn’t come back;  
+Nobody else can keep me company nor is there any one  
+To restore my mind unto me; here’s none who can perchance  
+Do unto me a good turn and my mind I shall follow hence.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३४८१ - ०७</summary>
@@ -66,7 +83,7 @@ My heart thinks whatever it knows is the right thing.”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ७</summary>
 
@@ -85,6 +102,7 @@ My heart thinks whatever it knows is the right thing.”
 कम् इतः परम् अवलम्ब्य किं साधनीयम् - कम् अवलम्ब्य वा साधनीयम् ? इतः परं साध्यं वा किम् अस्ति ? मनः स च आगच्छेतां चेद् इतः परं मया च भवितव्यम्, अत्र केवल-धरणी किल तिष्ठति । तर्हि कर्तुम् अवलोकितं किम् ? इति चेत्, मन्-मनसा दृष्टम् एव अपश्यम् - अप्रत्यागच्छन्-मनो येन मार्गेण गतं तेन मार्गेण गन्तुम् अवालोकयम् । "अद्यैवाहं गमिष्यामि लक्ष्मणेन गतां गतिम्" (रा॰ यु॰ ११७.३६) इत्य् उक्त-प्रकारेण मनसो मार्गेण गन्तुम् अवालोकयम् ॥ ७ ॥
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
 
@@ -92,7 +110,6 @@ My heart thinks whatever it knows is the right thing.”
 
 + बड़े परकोटे वाली तथा समुद्र से परिवेष्टित लंका पुरी का संहार करने वाले महोपकारक सर्वेश्वर आकर जहाँ विराजमान हैं, उस तिरुप्पेरं दिव्यदेश में ही प्रवेश करके मेरा मन, उन्हें ढूंढ़कर लौटता हुआ कहीं पर भी दीख नहीं रहा है । हे सखि ! अब मैं यहाँ किस के सहारे रहूं ? मेरे मन को बुलाने के लिये कोई भी समर्थ नहीं है । आगे किस का अवलम्बन लेकर किस फल को प्राप्त करूँ ? अर्थात् मन के चले जाने और तुम्हारे भी असक्त होने पर मैं किस साधन से साध्य को प्राप्त करू ? मैंने मन के द्वारा देखे हुए को ही देखा है अर्थात् न लौटने वाला मेरा मन जिस मार्ग से गया, उसी मार्ग से जाने का मैं निश्चय कर चुकी हूं ॥ ७ ॥
 
-</details>
 </details>
 </details>
 
@@ -146,5 +163,31 @@ My heart thinks whatever it knows is the right thing.”
   
 तोऴि ! नाऩ् कण्णऩॆऩ्ऱु कूऱिऩदाले अवऩ् उऩ्ऩै मऱन्दाऩॆऩ्गिऱाय्। कोबिगळै अवऩ् मऱक्कविल्लै। इवर्गळ् तुवरैक्कुप् पोयिरुन्दाल् अवऩ् इसैन्दिरुप्पाऩ्। इवर्गळ् कुऱ्ऱम् अदु। निऱ्क। तिरुप्पेरैयिल् इरुप्पवऩ् इरामऩॆऩ्ऱु निऩैत्तुक् कॊळ्। तऩ् पेरॆयिलॆऩ्ऱ ऊरुक्कुप् पोले इदऱ्कुप् पेरॆयिलिरुक्किऩ्ऱदे ऎऩ्ऱु अदऩैप् पॊरुदवऩ् पोल् अङ्गुच् चॆऩ्ऱु कडलुक्कु अणै कट्टित् तऩ्ऩैये आच्रयित्त सीदैप् पिराट्टिक्कुम् मऱ्ऱुमॆल्लारुक्कुम् उदविऩ महाबुरुषऩ् इङ्गु ओर् वडिवॆडुत्तु वन्दु ऎऩ्ऩैये तऩ् मऩैवियाग निऩैत्तिरुक्किऱाळ्। अदऩै अऱिन्दे ऎऩ् नॆञ्जु अङ्गुच् चॆऩ्ऱु अवऩैक् कण्डु विडामल् निऩ्ऱदु। अवऩिङ्गे वन्दालल्लदु नॆञ्जु वरादु। अदु वेण्डामे ऎऩ्ऱाल् अदै विट्टु ऎदैक् कॊण्डु ऎऩ्ऩ अऩुबविक्क वेण्डुम्। ऎल्ला इन्दिरियङ्गळुम् अदऱ्कु वसप्पट्टवैयल्लवो, अदु इल्लामल् इवै उणर्च्चिदाऩ् पॆऱुमो। ऎऩ् इन्दिरियङ्गळे ऎऩक्कु नॆञ्जिल्लाद पोदु कार्यम् सॆय्य इयलामलिरुन्दाल् वॆळिप्पट्ट उऩ्ऩैप् पोऩ्ऱ तोऴियुम् अऩ्ऩै पोऩ्ऱारुम् ऎऩ् सॆय्यवागुम्? आग आरैयिऩि यिङ्गुडैयम्। नॆञ्जैये अऴैप्पोमॆऩ्ऱाल्, उङ्गळुक्कु ऎऩ् नॆञ्जैक् कूव आगुमो। नाऩो ऎऩ् तिडात्यवसायमो कूववेण्डुम्। अदु नाडिऩ पलऩुक्कु मेलाऩ पलऩ् ऒऩ्ऱु तॆरिन्दालल्लदु इव्विरण्डालुम् अदऩैक् कूववागादु। स्नेहो मे परमो राजन् त्वयि नित्यम् प्रतिष्ठितः । भक्तिश्च नियता वीर भावो नान्यत्र गच्छति, स्नेहो मे परमो राजऩ् त्वयि नित्यम् प्रदिष्टिद: पक्तिस्स नियदा वीर पावो नाऩ्यत्र कच्चदि, ऎऩ्ऱबडि इरामबिराऩिऩ् परत्व सौलप्यङ्गळैक् कण्डु अङ्गे पक्तिस्नेहङ्गळ् उण्डायिऩ। इलङ्गै सॆऱ्ऱवऩुम् पिराऩुमाऩमैयाल् अवऩे वीरऩ् अवऩे रञ्जगऩ्। अवऩदु सम्श्लेषम् नीङ्गलाग, वेऱॊरु पलऩुम् वेण्डाद ऎऩक्कु वेऱिडत्तिल् सादिक्कुम् पलऩॆऩ्ऩ। तेवदान्दरादिगळै निऩैक्क नियायमेयिल्लै। नारायणऩ् मूर्त्तिगळिल् अरुगिलिरुक्कुमॊऩ्ऱै नाडलामॆऩ्ऱाल्, अदिलुम् ऎऩक्कु विरुप्पमिल्लै। आगैयाल् नॆञ्जु नऩ्ऱे सॆय्ददॆऩ्ऱे मुडुवु कट्टि नाऩङ्गे सॆल्लवेयिरुक्किऱेऩ्। नमक्कु विदेयमाऩ नॆञ्जु पोऩबडिया नाम् पोवदॆऩ्गिऱाया? नियायमागिल्, अदिलॆऩ्ऩ कुऱ्ऱम्। अहञ्चानुगमिष्यामि लक्ष्मणेन गतां गतिम् अहञ्जानुगमिष्यामि लक्ष्मणेऩ कदाम् कदिम् ऎऩ्ऱु इळैय पॆरुमाळ् पोऩ वऴिये पॆरुमाळ् पोग निऩैक्कविल्लैयो। इरामऩ् काण्बित्त वऴिये नियायमाऩदॆऩ्ऱबडि। (७)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र पेर्- दॊड्डदाद, ऎयिल्-प्राकारगळिन्द, शू-परिवृत वाद, कडल्-समुद्रतीरदल्लिरुव, र्तॆ इल-सुप्रसिद्धवागि रम्य वाद (दक्षिणदिक्किनल्लिरुव) लङ्कानगरवन्नु, शॆख-नाशपडिसिद, पिरा स्वामियु, नन्नु- बन्दु, वीरु-बिजयमाडि इद्द, पेरैयि- श्रीबेरपुरक्कॆ, पुक्कु होगि प्रवेशिसि, ऎ नॆ -नन्न मनस्सु, नाडि- (अवनन्नु हुडुकि, पे‌-हिन्तिरुगि, ऎण्णु म्-ऎल्लियू, नरक्काणमार्ट्‌-बरुवन्तॆ ननगॆ काणुवुदिल्ल, इनि हीगादमेलॆ, तो-सखिये, इष्टु-ई दशॆयल्लि, आरै-यारन्नु, उडैम्- (नावु) सहायवागि उळ्ळवरु? (नमगॆ यारु सहायकरु ?) ऎ नॆम्-(होद) नन्न मनस्सन्नु, कूववल्लारु- कूगबल्लवरू इ-इल्ल. इनि -इन्नु मेलॆ, आरैकॊण्णु-यारन्नु हॊन्दि, ऎं शादिक्किनदु - एनन्नु साधिसबल्लॆनु? ऎण्णॆ नॆ - नन्न मनस्सु, कण्णदिवे-कण्ड विषयवन्नॆ कण्णीने-नानू कण्डॆनु 
+अ 
+162 
+सप्तम शतक.
+
+ता॥ दॊड्डदाद प्राकारगळिन्द परिवृतवाद लङ्कापुरियन्नु ध्वंस माडिद स्वामियु बिजयमाडि इरुव श्रीबेरपुरक्कॆ नन्न मनस्सु होगि प्रवेशिसि इदॆ. अवनन्नु हुडुकि हिन्तिरुगि बरुवन्तॆ ननगॆ काणुवुदिल्ल (अल्लिये निन्तु होगिदॆ. ऎलै सखिये! ई दशॆयल्लि ननगॆ यारु सहायकरु ? हॊरटु होद नन्न मनस्सन्नु हिन्दक्कॆ कूगबल्लवरू यारू इल्ल. इन्नु मेलॆ यारन्नु आश्रयिसि एनन्नु साधिसबल्लॆनु ? नन्न मनस्सु होद दारियन्ने नानु कण्डॆनु. (नानू आ ऊरिगे होगलु यत्निसिद्देनॆ ऎन्दु भाववु)
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) “Having seen in Tiruppēreyil, the victorious Lord who vanquished that felon, Rāvaṇa”, says the Nāyakī unto the mate, “it is no wonder, my mind doesn’t come back to me. Having lost such a great companion, there is hardly any point in my staying behind, as there is none who can take his place. Even you are in a state of extreme debility. It is, therefore, but meet that I follow suit and join my mind right where it has gone”. Did not Śrī Rāma say, in Uttara Rāmāyaṇa, when he set out for the Celestium after His long stay in this abode, that He was going the way Lakṣmaṇa had gone a little earlier? Lakṣmaṇa was the first to go and Śrī Rāma went a little later.
+
+Śrī Nampiḷḷai would say that Hanumān visited even the inpenetrable Laṅkā, remote and inaccessible, from where none could return safely and came back with a message from Sītā but the Nāyakī’s mind could not get back from near-by Tiruppēreyil. And now, instead of sending a message to God, she has to send one to her mind. There is none to carry the message either. There is thus no remedy except her going there herself.
+
+\(ii\) The Lord in Tiruppēreyil is said to be fresh from His victory over Rāvaṇa. But then, that was the time when Śrī Rāma’s mind was vitiated by feelings of suspicion and anger, leading to His acrimonious address to Sītā, in such harsh terms as:
+
+> “My love is fled, for on thy fame  
+> Lies the dark blot of sin and shame;  
+> And thou art hateful as the light  
+> That flashes in the injured sight”.
+
+Śrī Āḷavandār (Saint Yāmunācārya), the great preceptor, was greatly piqued by this unreasonable accusation of the Mother and he said: “Surely, it isn’t my radiant Mother’s light that hurts but Rāma’s sore eye that is hurt. The mote is indeed in Rāma’s eye; Sītā is absolutely pure, bright like the pure flame that appears tainted owing to dark suspicion obscuring Rāma’s heart”.
 </details>
 </details>

@@ -35,6 +35,16 @@ of the famous Nāraṇan:
 
 तुम्बिद तटाकगळिन्द शोभिसुव सुन्दरवाद तिरुक्कूरु हूरिन शठगोपन मातुगळु श्रेष्ठवाद पुष्पमालॆयॆनिसिद \(कवितासम्पत्तिन\) ऒन्दु साविर पाशुरगळल्लि, केळि, योचिसि, अरियतक्क ई हत्तु पाशुरगळु. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+अमितानन्द–सद्वस्तु-कल्याणगुणवारिधेः । श्रीमन्नारायणस्यैव पादाब्जं दृढमाश्रय ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Seek ye, the mighty feet (the sure haven of all) of Nāraṇaṉ, who is, at once, the abode of countless souls of vast excellence and an inexhaustible fountain of bliss, the repository of innumerable auspicious attributes.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_२८११ - १०</summary>
@@ -107,7 +117,7 @@ of the famous Nāraṇan:
 (सेर्) आश्रयि। उऩ्ऩुडैयदाय् उऩक्कु वगुत्तदा यिरुन्दबिऩ्बु, नी कडुग स्वीकरि; “नमः” ऎऩ्ऱबडि।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
 
@@ -125,6 +135,7 @@ of the famous Nāraṇan:
 [[P64]]
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
 
@@ -132,7 +143,6 @@ of the famous Nāraṇan:
 
 + हे संसारिचेतनों! असंख्य, नित्य, ज्ञानानन्दमय जीवात्माओं तथा नित्यसिद्ध कल्याणगुणों के आश्रय भगवान् नारायण के, भक्तजनों की रक्षा में दीक्षित युगल चरणारविन्दों का तत्काल आश्रयण करो; यही आत्मकल्याण का सरल उपाय है ॥ १० ॥
 
-</details>
 </details>
 
 <details><summary>Rangaswami - ईडु (en)</summary>
@@ -234,5 +244,29 @@ For better understanding of the commentary, the Tamiḻ phrase, ’īṟu ila’
 अऩ्ऱि, ऒण्बॊरुळ् ऎऩ्ऱवरैयिल् प्रणवत्तिऱ् सॊऩ्ऩ जीवसेषित्वमुम्, सेर् ऎऩ्ऱु नम: सप्तार्त्तमुम्, ईऱिल ऎऩ्ऱु नरसप्तार्त्तमुम्, वण्बुगऴ् ऎऩ्ऱु नारायण सप्तार्त्तमुम् सॊल्लप्पट्टऩ ऎऩ्ऩलुमाम्। ऎण्बॆरुक्कन्नलत्तु ऎऩ्ऱदाले जीववर्क्कङ्गळै ऎल्लाम् सॊल्लि ऒण्बॊरुळ् ऎऩ्ऱु ऎम्बॆरुमाऩिऩ् सॆल्वमाऩ पिराट्टियैप् पणिक्किऱदॆऩ्ऱुम् कॊळ्ळलाम्।  
 इप्पडियॆल्लाम् इप्पाट्टु ऎण्बॆरुक्कन्नलत्तॊण्बॊरुळाय्क् कॊण्डु ईरिलवण्बुगऴ् नारणऩ् तिण्गऴलुक्कॊप्पागुम्। इदऩैच्चेर्ग। (१०)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति ऎस् चिन्निसलु, पॆरुक प्रवहिसुव, अनलम्-आ आ नादि गुणगळुळ्ळ, ऒळपॊरुळ् - गणीयवाद चेतनवर्गगळन्नु, कलु इलअसङ्ख्यातनादॆ, वसुक - उदारवाद कल्याणगुणगळन्नु तन्नल्लि पडॆदिरुव, नारर्ण श्रीमन्नारायणन, ति-भद्रवाद (आश्रित रन्नु कैबिडदन्तॆ रक्षिसुवुदक्कॆ स्थिरवागिरुव), कल्- चरणगळन्नु, शेर्- क०दु,
+
+ता! आनदिस्वरूनन्नळ, चिद्धगगळन्नू कल्याणगुणगळन्नू असङ्ख्यॆरनागि तन्न टु कॆडिसि श्रीमन्नारायणन दृढवाद पादगळन्नॆ आश्रयिसु,
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The Āḻvār concludes this, his first address to the fellow-beings, by teaching them how to pray, that is, by giving out the substance of the eight-lettered ‘Tirumantra’, as above.
+
+\(ii\) Kūratṭāḻvāṉ, who was teaching Tiruvāymoḻi to his two sons, Bhaṭṭar and Śrīrāmappiḷḷai, stopped short when he came to this stanza, explanatory of the holy prayer (Tirumantra), which had to be taught by their constituted Guru, Śrī Empār, residing in the same street, just a few houses off.
+
+Āḻvāṉ ordered the two youngsters to go to their Guru and learn the meaning of this stanza. Just as they were leaving, he called them back, saying:
+
+> “Stay! life is precarious and uncertain and one does not know who may
+> live and who may die the next moment. You may, therefore, hear (the
+> esoteric meaning of this verse) from myself.” He then proceeded to
+> explain to them the purport of this stanza which has a direct bearing
+> on ‘Tirumantra’. This only goes to emphasize that not a moment should
+> be lost in learning the Science that will lead us to God, the more so,
+> when human life is precarious and uncertain.
 </details>
 </details>

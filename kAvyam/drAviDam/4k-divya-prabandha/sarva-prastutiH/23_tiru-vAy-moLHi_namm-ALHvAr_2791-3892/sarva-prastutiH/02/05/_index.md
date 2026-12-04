@@ -4,6 +4,14 @@ title = "+०५ अन्दामत्तन्बु शॆय्दु"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+स्व-प्राप्त्या सिद्ध-कान्तिं सुघटित-दयितं विस्फुरत्-तुङ्ग-मूर्तिं  
+प्रीत्य्-उन्मेषातिभोग्यं नव-घन-सु-रसं नैक-भूषादि-दृश्यम् ।  
+प्रख्यात-प्रीति-लीलं दुर्-अभिलप-रसं सद्-गुणामोद-हृद्यं  
+विश्व-व्यावृत्ति-चित्रं व्रज-युवति-गण-ख्यात-नीत्या **ऽन्वभुङ्क्त** ॥ (2-5) 27
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 **आगम्य** सूरि-सहितः **समपाकृतार्तिः**  
@@ -27,7 +35,7 @@ title = "+०५ अन्दामत्तन्बु शॆय्दु"
 ऎऩ्ऱु कूप्पिट्ट आर्त्तनादम् सॆविप्पट्टु, “अऴगिदाग नाम् जगन्निर्वहणम् पण्णिऩोम्! नाम् आराऩोम्?” ऎऩ्ऱु पिऱ्पाट्टुक्कु लज्जाभयङ्कळिऩाले विह्वलऩाय्, तऩ्ऩुडैय स्वरूपरूपगुणङ्कळ्, ऒप्पऩै, दिव्यायुधङ्कळ्, सेर्न्दसेर्त्ति, इवै ऎल्लावऱ्ऱोडुम् वन्दु संश्लेषित्तु अत्ताले ह्रुष्टऩाय्, कृतकृत्यऩायिरुक्किऱ इरुप्पै अनुभवित्तु अव्वनुभवजनित हर्षप्रकर्षत्ताले ताम् पॆऱ्ऱबेऱ्ऱैप् पेसि अनुभविक्किऱार्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ५</summary>
 
@@ -47,14 +55,17 @@ title = "+०५ अन्दामत्तन्बु शॆय्दु"
 [^5_0_4]: कारयन्ती मातेवेति भावः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ५</summary>
 
 पूर्व दशक में श्रीशठकोपसूरि की विरह वेदना इतनी बढ़ गयी थी कि वे इसे स्वयं वर्णन नहीं कर सके, अतएव वह कार्य दूसरों को करना पड़ा; यह देखकर भक्तवत्सल भगवान् तत्काल श्रीकुरुकापुरी पधारकर आल्वार से मिले। जिस प्रकार गजराज की आर्तपुकार सुनकर श्रीप्रभु, शीघ्रतावश वस्त्र, अस्त्र और आभूषणों को अव्यवस्थित धारण कर, तत्काल उस तालाब के तीर पर पहुंचकर, एक हाथ से गज और दूसरे हाथ से ग्राह को पकड़ कर, दोनों को बाहर किया; तत्पश्चात् अपने स्तन को बच्चे के मुख में डालकर उसकी चिकित्सा कराने वाली माँ के समान, महालक्ष्मी सहित होकर सुदर्शन चक्र द्वारा ग्राह का निरास कर, गज को, उपचार पूर्वक अपने कर-कमल से सुशीतल स्पर्श प्रदान किया। उसी प्रकार श्रीसूरि का आर्तनाद सुनकर अपने अस्त्र-भूषणादि दिव्य परिकरों के साथ पधारकर भक्त का सहर्ष संश्लेष कर भगवान् कृतकृत्य हुए । श्रीसूरि भी, ऐसा विलक्षण अनुभव प्राप्त कर, उस अनुभव से उत्पन्न हर्षातिरेक से अपने लिए प्राप्त फल का वर्णन करने लगते हैं ।
 
 </details>
-
-[[P282]]
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+The sufferings undergone by the Āḻvār, as set out in the last decad, are comparable to the titanic struggle of Gajendra, the elephant, with the crocodile. Even as the Lord rushed, with an aching heart, to the pond post-haste on hearing the alarum raised by the elephant the Lord felt exceedingly remorseful that He did not rush to meet the Āḻvār as soon as the latter became critical of His nonchalance, that is, His not rushing to his aid despite His having the mighty Garuḍa to carry Him anywhere at supersonic speed. See II-4-4. By way of making amends for this remissness, the Lord has now come to the Āḻvār, in all His splendour and paraphernalia and is at the height of His joy in the blessed company of the Saint. Beholding the joyous Lord, the Saint feels immensely delighted and relates, in this decad, his ecstatic experience.
 </details>
 </details>

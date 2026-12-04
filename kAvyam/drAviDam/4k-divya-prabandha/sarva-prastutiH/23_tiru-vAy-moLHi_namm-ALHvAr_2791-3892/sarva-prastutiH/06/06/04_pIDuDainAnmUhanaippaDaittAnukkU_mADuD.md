@@ -34,6 +34,27 @@ to ask for their lands:
 
 हिरिमॆयुळ्ळ नाल्मुखनन्नु पडॆदवनिगॆ, सम्पत्तन्नुळ्ळ भूमियन्नु अळॆदुकॊण्ड मनमोहकनिगॆ, देशवन्नुळ्ळ राजरिगॆ दौत्यवन्नु नडॆसिद पुरुषोत्तमनिगॆ, नन्न विशालवाद नितम्बगळुळ्ळवळु \(मनसोतद्दु\) बडवादद्दु अवळ सहजगुणवे\! 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+ज्ञानादिवैभवयुतं च चतुर्मुखं तं सृष्ट्वा घरामपि च मानमुखाद्विधृत्य । दौत्यं च पाण्डवकृते वहते सुतेयं मे विष्णवे स्वगुणशीलमपि त्यजन्ती ॥  
+१९  
+१४५
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+My daughter, with broad tummy, has her natural pose lost,  
+Steeped in thoughts of the Lord Who from His navel did create  
+The majestic Nāṉmukaṉ (Brahmā). the Spouse Who the rich Earth spanned  
+And for the landed monarchs ran an errand.
+
+### Notes
+
+\(i\) The Nāyakī’s natural composure undergoes alarming modifications, as she keeps meditating on the Lord’s traits, one by one.
+
+\(ii\) Lord Kṛṣṇa ran an errand on behalf of the Pāṇḍavas, who would not be granted by their cousin, Duryodhana, even a square inch of land, not even a chair to sit on. And yet, the Pāṇḍavas are referred to, as the landed monarchs, in this song, as the Lord was on their side. The Nāyaki has just been thrown off her feet by the Lord’s exhibition of such amazing condescension as running an errand and doing the meanest of jobs for His devotees.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३४०१ - ०४</summary>
@@ -68,7 +89,7 @@ to ask for their lands:
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
 
@@ -85,6 +106,7 @@ to ask for their lands:
 [^54_6_4_5]: आनन्दातिशयेन पूर्णो भवति ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
 
@@ -92,7 +114,6 @@ to ask for their lands:
 
 + महिमाशाली चतुर्मुख ब्रह्मा की सृष्टि करने वाले, वसुमती भूमि को नापने वाले, राज्य से सम्बन्धित पाण्डवों के दूत बनने वाले सर्वेश्वर के निमित्त, विशाल जंघा वाली यह कुमारी, अपने स्वभाव को खो चुकी है ॥ ४ ॥
 
-</details>
 </details>
 </details>
 
@@ -135,5 +156,12 @@ to ask for their lands:
   
 तूदु सॆय् ऎऩ्ऱ पाडमे ऎल्ला उरैगळुम् कॊण्डदाम्; तूदु सॆल् ऎऩ्बदल्ल। पण्बु सीर्मैयॆऩ आगरत्तिल् ; नीर्मै ऎऩ्ऱु मऱ्ऱ वुरैगळिल्। (४)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति पीडु उडै-ज्ञानादिगुण वैभववुळ्ळ, नानु कन्य-चतुर्मुख नन्नु, पड्डॆत्तानुक्कु - सृष्टिसिद स्वामिगॆ, माडुव सुमतियाद (समृद्विशिष्टॆयाद धनवतियाद), वैयम्-भूमियन्नु, अळन्न अळॆद, मणात्म - तन्न) पतियाद वरनिगॆ नाड- उतै-राष्ऱ्ऱक्कॆ अधिपतिगळाद, नन्नु राजराद पाण्डवरिगॆ, तूदुशॆ-दूत कृत्य वन्नु माडिद, नुक्कु-(ऐश्वय्यादि) परिपूर्णनाद स्वामिगॆ, ऎ-नन्न, पाडु उडै अल् कुल्-विशालवाद नितम्मवुळ्ळ ई मगळु, इद्ददु सोतु इरुवुदु, प (तन्न) असाधारणस्वभाववे. (तन्न शीलवन्ने अवनिगोस्कर त्यजिसिदाळॆन्दु भाववु .)
+
+ता॥ ज्ञानादि वैभववुळ्ळ चतुर्मुखनन्नु सृष्टि माडिदव नागियू, त्रिविक्रमावतारदल्लि भूमियन्नु अळॆदवनागियू, पाणव दूतनागियू, इरुव स्वामिगॆ नन्न (विशाल नितम्बवुळ्ळ) ईकुमारियु तन्न शीलवन्ने सोतु इदाळॆ,
 </details>
 </details>

@@ -32,6 +32,23 @@ will they become the slave of any other god than Māyavan?
 
 हागू माया चेष्टॆगळन्नु माडुव श्रीकृष्णनिगल्लदे बेरारिगॆ दासरागुवरु?
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+वातैं यरिपवर्  
+अज्ञानाश्रयजन्म - रुक्तति - जरा - मृत्यादिभिश्चाखिला नानादुःखपरम्परामपि च निर्मूल्य प्रणाश्य स्वयम् । भक्तान् यः कुरुते स्वपादकमलद्वन्द्वाश्रितान् रक्षितान् वृत्तं तस्य विचिन्त्य किन्नु विबुधास्स्युर्मायिनोऽन्यं श्रिताः ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Will those that appreciate the wholesome message  
+Of the Lord’s ‘Song Celestial’ and with clarity of mind ponder  
+What unto them the Lord has done, the long list of favours,  
+Ridding them of the blinding cloak of birth, pestilence, old age  
+And death, cutting out, (root and branch), the great disaster,  
+(Of getting lost in self-enjoyment) and granting asylum secure  
+At His very feet, serve aught but the wondrous Sire?
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३५०६ - १०</summary>
@@ -62,7 +79,7 @@ will they become the slave of any other god than Māyavan?
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
 
@@ -82,6 +99,7 @@ will they become the slave of any other god than Māyavan?
 [^5_11_3_2]: आपन्निवारणम् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
 
@@ -89,7 +107,6 @@ will they become the slave of any other god than Māyavan?
 
 + इस आत्म स्वरूप को ढकने वाले जन्म, जरा, व्याधि और मरण इत्यादि सांसारिक क्लेशों को समूल ध्वस्त कर, कैवल्यरूपी महान् दुःख को भी दूर कर, भगवान् श्रीकृष्ण के 'मामेकं शरणं व्रज', 'माशुचः ' इस वार्ता को जानने वाले विज्ञजन, उन मायापति को छोड़कर क्या अन्य किसी के दास बनेंगे ? ॥ १० ॥
 
-</details>
 </details>
 </details>
 
@@ -139,5 +156,24 @@ will they become the slave of any other god than Māyavan?
 कैवल्यम् अऩुबविक्कच् चॆऩ्ऱवऩुक्कु मीण्डुम् पिऱप्पेयिल्लै ऎऩ्बदु सिलर् पक्षम्। मोक्षम् पॆऱप् पाङ्गाऩ तिव्य सरीरम् पॆऱ्ऱु पक्तियोगत्तिलिऴिवाऩागैयाले, जरामरणमॆऩ्ऱु जरैयोडु सेर्त्तु कीदैयिऱ् कूऱियबडि पिऱप्पु नोय् मूप्पिऱप्पॆऩ्ऱवैये सेर्न्दिरा ऎऩ्ऱुम्, त्रिदसर्गळॆऩ्ऩप्पट्ट तेवर्गळुक्कुम् जरैयिल्लै। तेवर्गळै अमररॆऩ्बदु पोल् इवर्गळुक्कु जरामरणमिल्लै ऎऩ्बदुमाम्; महाप्रळयम् वरै ऒरे विदमाय् नीडित्तिरुप्पदु मट्टैक्कॊण्डु' ऎऩ्ऱुम् मऱ्ऱवरिऩ् पक्षमाम्। ऐच्वर्याऩुबवमागिऱ आबासत्तिलिऴिन्दवऩैये मेऱ्पदविक्कुक् कॊण्डु पोम् पेररुळाळऩ् वैराक्यत्तोडु इऴिन्दु इडैयिल् विलगिऩ कैवल्यार्त्तियै कैवल्यत्तिल् अवऩदु अऩुबवत्तिऱ्कु वरुम् अवऩदु स्वरूब कुणङ्गळ् अवऩुक्कु आविर्बविक्कामलेये इरुक्कुम्बडि सङ्गल्बित्तु अवऩैत् तऩ् ताळिऩै अडैयामलिरुक्कुम् पडिये सॆय्दु वरुवाऩॆऩ्बदु तगादॆऩ्ऱु प्रामणत्तिऱ्कुप् पॊरुन्द नियायमुम् सॊल्वर्।  
 इप्पडि ऎम्बॆरुमाऩिऩ् महागुणम् अऩुबविक्कप् पॆऱ्ऱदु। ॥॥। (१०)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र॥ वा - (मामेकंशठणंव्रज'-ऎम्ब) शुभसूक्ति यन्नु, अबवर्' तिळियुववरु, पोत-प्रतिकूलवागि अत्यन दुःखहेतुवाद, सिहिप्रॊडु - जन्मदिन्दलू, नोयॊडु - व्याधि यिन्दलू, मूपॊडु - वार्धकदिण्डलू, इप्पु - मरणदिन्दलू कूडिद, इवै-ई नाना विकारगळन्नु, पे‌त्तु-परिहरिसि दाटुवन्तॆ माडि, पॆरुम्‌ तुन्नम्-अपारवाद गर्भनरक केशगळन्नू, वेर बेरुसहितवागि (अवुगळिगॆ मूलवाद करवू नष्टवागुवन्तॆ), नीक्कि- नाशपडिसि, तन्न तार्ळि की तन्न पादगळ कॆळगॆ, शेरित्तु-सेरिसिकॊण्डु (आत्मानुभवरूपवाद कैवल्यवॆम्ब दुर्गतियन्नु हॊन्ददन्तॆ रक्षिसि), अर्व शिल्कुम् – आ कृपानिधियाद स्वामियु माडुव, शेम रक्षॆयन्नु, ऎण्णॆ-परिशीलिसि, तॆळिवु-प्राज्ञरागिद्दु, मायवु अनि - आ मायाचेष्टितनिगॆ हॊरतु, आ अवरो-बेरॆ यारिगादरू दासरागुवरो ?
+
+ता॥ अज्ञानदिन्द उण्टागुव जन्म-व्याधि-जरा-मरणादिगळिन्द कूडिद नानाविकारगळन्नू परिहरिसि, गर्भनरकारि केशगळन्नू 'समूलवागि नाशपडिसि, तन्न पादारविन्दगळ कॆळगॆ सेरिसिकॊण्डु, 
+9 
+190 
+सप्तम शतक. 
+आ कृपानिधियाद स्वामियु (सर्वविध बण्णुवागि) माडुव रक्षण कृत्यवन्नु परिशीलिसि तिळिद प्राज्ञरु (अवन चरमश्लोकद वचनवन्नु तिळिद महात्मरु)-आ मायाचेष्टितनन्नु हॊरतु इतररिगॆ दासभूत 
+रागुवरो ?
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The quintessence of the Lord’s message in Bhagavad Gītā is in the ‘Carama Śloka’ (XVIII-66), that which treats of the final or the ultimate ‘Means’, the loving path of surrender unto God, taking Him as the Sole Refuge, the ‘Means’ and the ‘End’ combined. This song is virtually a commentary of that Ślokā, vide also the closing aphorism (289) of ‘Mumukṣuppaṭi’ (Lokācārya’s Manual for the seekers of Mokṣa).
+
+\(ii\) Birth, in the midst of the worldlings with the attendant risk of becoming oblivious of one’s essential nature caught up in a mesh like the spider’s web, sickness which saps one’s energies, the sudden onslaught of old age, like a thunderbolt and the dark hand of death falling on one’s shoulders unawares, are disastrous enough. The greatest disaster of all would, however, be emancipation from the above calamities and staying in a disembodied state, lost in self-enjoyment (known as Kaivalya mokṣa) without tasting the bliss of divine service. It is indeed the greatest of all the favours showered on us by the Lord to wean us away *in toto* from courting this eternal disaster of ‘Kaivalya anubhava’ and vouchsafe unto us the blissful service at His lotus feet, in that Eternal Land (Heaven), with absolutely no risk of our slipping back to the old ways, indeed the greatest of all His benefactions before which all the rest shall pale into insignificance.
 </details>
 </details>

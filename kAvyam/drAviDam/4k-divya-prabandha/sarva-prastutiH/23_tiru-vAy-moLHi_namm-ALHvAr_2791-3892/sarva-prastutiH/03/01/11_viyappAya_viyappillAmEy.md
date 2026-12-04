@@ -34,6 +34,22 @@ they will not be born again in this world surrounded by roaring oceans:
 
 विस्मयकरवाद \(आश्चर्यकरवाद\) अळतॆगॆ मीरिद सत्यपूर्णवाद ज्ञानद वेदगळिन्द प्रतिपाद्यनादवनन्नु, स्वप्रेरणॆयिन्द \(तावागि\) कीर्तिसुववरु हलवारु जन बाळुव प्रसिद्धवाद तिरुक्कूरुहूरिन शठगोपनु दोषरहितवाद पूजॆगोस्कर हेळिद ऒन्दु साविर पाशुरगळल्लि ई हत्तु पाशुरगळु अब्बरिसुव कडलिन ई भूमण्डलदल्लिये हुट्टुविकॆयन्नु कत्तरिसि हाकुत्तवॆ.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+चित्राणामपि चित्रमेव विशदज्ञानैकवेद्यं हरिं  
+त्वा श्रीकुरुकापुरे शठरिपुस्तुष्टाव जिष्ण्वाश्रये । साहसे दशकं तदेतदपि चोद्दुष्टं समुद्रावृते चास्मिन् भूमितले समुद्धतिकरं बाभाति जन्मापहम् ॥  
+अथ तृतीयशतके
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+This decad, out of the thousand, crystal-clear,  
+Composed by Caṭakōpaṉ of Kurukūr, the mighty abode  
+Of men of spiritual fame, in adoration of the Lord,  
+By Vedas truly revealed, above all known wonders,  
+Will from rebirth rid men of this world, bound by roaring waters.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३०२३ - ११</summary>
@@ -155,7 +171,7 @@ they will not be born again in this world surrounded by roaring oceans:
 **जीयर् तिरुवडिगळे शरणम्**
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
 
@@ -173,14 +189,6 @@ they will not be born again in this world surrounded by roaring oceans:
 
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
-
-भावार्थ — यह दशक ही, अपने पाठकों को, भगवत्कैंकर्य में लगाकर, पश्चात् समस्त पापों से छुड़ा देगा; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
-
-+ अन्य लोगों में आश्चर्यकारी चेष्टायें, जिनके विजय में, आश्चर्य कारक नहीं हो; ऐसे महिमाशाली, एवं यथार्थवादी वेद के द्वारा प्रतिपाद्य भगवान् को लक्ष्य कर, यशस्वी भागवतों के निवास योग्य विशाल श्रीकुरुकापुरी के श्रीशठकोपमुनि के द्वारा संशय के बिना, सप्रणति विरचित सहस्रगीति के अन्तर्गत यह दशक, त्रिविध जलयुक्त सागर से परिवेष्टित भूमण्डल के निवासियों को, उज्जीवित कर, उन्हें जन्मादि समस्त क्लेशों से छुड़ा देगा ।  यहाँ पर त्रिविध जल से - मेघजल, नदी- जल और समुद्रगत स्रोतजल विवक्षित है ॥ ११ ॥
-
-</details>
-
 <details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
 
 द्रविडोपनिषत्सङ्गतिः
@@ -194,6 +202,14 @@ they will not be born again in this world surrounded by roaring oceans:
 चित्रसौन्दर्यविद्धम् ॥ २४ ॥
 
 </details>
+</details>
+
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+
+भावार्थ — यह दशक ही, अपने पाठकों को, भगवत्कैंकर्य में लगाकर, पश्चात् समस्त पापों से छुड़ा देगा; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
+
++ अन्य लोगों में आश्चर्यकारी चेष्टायें, जिनके विजय में, आश्चर्य कारक नहीं हो; ऐसे महिमाशाली, एवं यथार्थवादी वेद के द्वारा प्रतिपाद्य भगवान् को लक्ष्य कर, यशस्वी भागवतों के निवास योग्य विशाल श्रीकुरुकापुरी के श्रीशठकोपमुनि के द्वारा संशय के बिना, सप्रणति विरचित सहस्रगीति के अन्तर्गत यह दशक, त्रिविध जलयुक्त सागर से परिवेष्टित भूमण्डल के निवासियों को, उज्जीवित कर, उन्हें जन्मादि समस्त क्लेशों से छुड़ा देगा ।  यहाँ पर त्रिविध जल से - मेघजल, नदी- जल और समुद्रगत स्रोतजल विवक्षित है ॥ ११ ॥
+
 </details>
 </details>
 
@@ -237,5 +253,28 @@ they will not be born again in this world surrounded by roaring oceans:
 प्रबन्दरक्षैयिल् ३।१। मुडिच्चोदि उरै मुऱ्ऱिऱ्ऱु।  
 आऴ्वार् तिरुवडिगळे सरणम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+ता॥ सर्वविधवाद आश्चय्यगळिगू आश्चय्यकरनाद दिव्यज्ञानैक वेद्यनाद सर्वॆश्वरनन्नु, ज्ञान वैराग्यादि भूषितराद महात्मरिन्द अलङ्कृतवाद कुरुकापुरिगॆ र्निहकराद श्री शठारिमुनिवरर संशयविपर्यादि मनोवैकल्यविल्लदन्तॆ भजिसि स्तोत्र माडलु रचिसिद सहस्र पद्य मालॆयॊळु ई दशकवु पठनमाडुव सकल चेतन रन्नू उद्बविसुवन्तॆ माडि अवर जन्मपाशवन्नु छेदिसुवुदॆन्दु तात्पय्य. 
+(23-ev-2011)- 
+आ तृतीयशतकस्य वनाद्रिबर्तु- रापादमौल्यवयत्नाभरणाभिरूपम् । ब्रह्मार वा विषयं च महाप्रभावं सौन्रमग्न हृदयकृरजिच्छशंसॆ ॥ 
+द्वितीय दशक. 
+(2-ev-3-811)-- 
+सुष्का कल्पमज्रनुपम सुषुमं व्यक्ति निमदीप्तं स्वान सादुश्वदेहं सुखभजनपदं वता 
+महिष्या । 
+243 
+स्तोत्रातिक कीर्तिं मलिनिमरत्मिपवाक्यं वीताश्वर केत्रकृतिसुवनुतिं चित्र सौन् "विध्यम् ॥ 
+(ई प्रथमदशकद सारांश.) 
+ई मॊदलनॆयदशकदल्लि - श्री शारिमुनिवररु वनगिरीश्वरनाद सुरबाहु (अकर्‌) मूर्तिय दिव्य सौर दिव्याभरणकास्त्रादि गळन्नु आपादमस्तकवागि वर्णिसि, सर्वलोक सृष्टि स्थिति लय कारणभूतनागि सर्वदेवाधिदेवनाद ई भगवन अपारवाद महिमॆयन्नु ब्रह्मरुद्रेादिगळू कूड वर्णिसलु अनर्हरॆन्दु हेळि (सौरातिशयदल्लि मग्न हृदयरागि) वाचा वर्णिसलु नानु हेगॆ शक्तनॆन्दु निवृत्तरागिरुत्तारॆ. 
+-96:0:56+
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The Lord is a marvel unto Himself. What appears to be a matter of wonder for us, with limited intellect and meagre perception, is by-no-means wonderful for Him, who is the All-powerful Lord of the entire Universe. If some one presented to another as many as four cows at a time, it would indeed be a matter for surprise but if Lord Rāma gifted away thousands of cows to a poor brahmin (Tṛjaḍar) on the eve of setting out in exile, as we read in Chapter 32 of Ayodhyā Kāṇḍa of Vālmīki Rāmāyaṇa, it looks quite natural and there is nothing odd about it.
+
+\(ii\) The chanters of this decad will get elevated from the bottom-most depths, as good as non-existent, to the highest heights.
 </details>
 </details>

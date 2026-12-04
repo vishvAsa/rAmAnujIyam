@@ -36,6 +36,25 @@ and lifted Govardhana mountain with his strong arms.
 
 “सुदर्शन चक्रवन्नु धरिसिदवपनू, समुद्रदन्तॆ गम्भीर स्वभावउळ्ळ देवतॆगळिगू स्वामियादवनू, अवरिगिन्तलू स्वरूपदल्लू गुणदल्लू विलक्षणवागि बेरॆयागिये इरुवव नू आद आ सर्वेश्वरनु ऎल्लावस्तुगळन्नू सृष्टिसि अमगळल्लि तानेइद्दु अमगळ स्वरूप स्वभा वक्कू कारणनादवनु. अवनु ऎल्ला कालदल्लू इद्दु ऎल्ला युगगळल्लू कल्पकल्पगळ कॊनॆयवरॆगू इरुववनु. हीगॆऎल्लरिगिन्त श्रेष्ठनागिद्दरू तन्नन्नु आश्रयिसिदवरु तन्नबळि, सुलभवागि बरुमद क्कागियू अवर दुःखगळन्नॆल्ल कळॆयुमदक्कागियू गोपकुलदल्लि कृष्णनागि अवतरिसि अवरन्तॆ हसुगळन्नु मेयिसिदवनु. अवरन्नु कापाडलु तन्नविशालवाद हागू सुन्दरवाद तोळुगळिन्द बॆट्टवन्नु ऎत्तिहिडिदवनु. ऎलैमनवे अवन पादगळन्नु ऎन्दू मरॆयदे नीनु चॆन्नागि अनुभविसि बाळु. ईसुख अनुभवनिनगॆ ऎन्दॆन्दिगू इरबेकु. इदॊन्दन्नु नीनु अवश्यवागि माड बेकु”. ऎन्दु तन्न मनक्कॆ आऴ्वाररु उपदेशिसुत्तारॆ.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+आलियानालि  
+श्रीचक्रपाणिरमरातिग- सुप्रभाव - संहारकोऽस्ति जगतां स च सर्गकती । गोपालको गिरिधरो निजबाहुवीर्यात् ! तत्पाद संस्मरणतश्शुभमेहि चित्त ! |  
+२४५२५६  
+सहस्रगाथा स्लावली |
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Inaccessible is my Lord, Who holds the discus on,  
+Even to the exalted Celestials; He stayed all alone  
+During the deluge great, Time and all else He did ordain,  
+Cows He did tend and save by lifting mount (Govardhan)  
+On His shoulder, fit and fine; may you, my mind, prosper,  
+Adoring without fail His lovely feet for ever,  
+Let me hail indeed this state of affairs.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८२३ - ०८</summary>
@@ -61,7 +80,7 @@ and lifted Govardhana mountain with his strong arms.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ८</summary>
 
@@ -81,6 +100,7 @@ and lifted Govardhana mountain with his strong arms.
 [^4_8_Star]: त्वया विस्मर्तुं न शक्यते, शक्यते चेत् पश्य । कदापि विस्मर्तुं न शक्यत इति भावः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
 
@@ -88,7 +108,6 @@ and lifted Govardhana mountain with his strong arms.
 
 + सुदर्शन चक्र को धारण करने वाले, गम्भीर स्वभाव वाले नित्यसूरियों के निर्वाहक, प्रलय- युक्त रहते हुए (संकल्प मात्र से ) कालादि समस्त पदार्थों की सृष्टि करने वाले, गायों को चराने वाले, बलिष्ठ सुन्दर हाथ से गोवर्धन पर्वत को उठाने वाले भगवान् के श्रीचरणों का मङ्गल हो; हे मेरे मन तुम उन्हें भूले बिनासर्वदा देखते रहो, अर्थात् अनुभव करते रहो और वृद्धि को प्राप्त करो ॥ ८ ॥
 
-</details>
 </details>
 </details>
 
@@ -128,5 +147,21 @@ and lifted Govardhana mountain with his strong arms.
 वाऴि। सुगप्पडु।  
 तिरुवाऴियैप् पोले ऎल्ला नित्यसूरिगळैयुम् तऩक्काग आक्कुगिऩ्ऱवऩ्; अवर्गळ् अवऩुडऩ् अनादियाय् सममायिरुन्दालुम् अवर्गळुक्कु अवऩ् मिगवुम् तूरत्तिलिरुप्पवऩ् - अदावदु; मिगवुम् विलक्षणऩायिरुप्पवऩ्; प्रळयम् स्रुष्टि ऎल्लाक्कालत्तिलुम् इरुन्दु ऎल्लाम् नडत्तुगिऩ्ऱवऩ्। इव्वळवु परत्वमुडैयवऩ् पसुनिरै मेय्प्पवऩागि अङ्गुम् कोवर्त्तऩ मलैयैत् ताङ्गि इन्द्रादिगळै यडक्कित् तऩ् परत्वत्तैक् काट्टि नम्मैक् काक्किऩ्ऱवऩ्, अवऩदु परम्मुदलाग ऎल्ला रूबङ्गळुम् ऎऩ् मऩदिऱ्पट्टऩ। आग नॆञ्जे! नी अवऩै मऱक्कमाट्टाय्। इऩि विरैविल् पाह्यसम् च्लेषमुम् ताऩे वरुम्। कलक्क मिऩ्ऱि अदुवरै अऩुबवित्तु वाऴ्वायाग सुगवाऴ्क्कै पॆऱ्ऱिरु।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र आर्या - चक्रधरनाद आ - गम्भीरस्वभावनाद अवर‌ कुम्-नित्यसूरिगळिगू, अप्पार्ला-अगोचरवाद माहात्म वुळ्ळवनाद, ऊर्या - संहारकालदल्लि तानु ऒब्बने कल्पान स्थायियाद, ऊपडैत्ता-सृष्टि कालदल्लि सकललोकगळन्नू सृष्टि माडिदवनाद, निरैर्मेा-(गोप कुलतिलकनागि) पशुसङ्घवन्नु मेयिसिदवनाद, प्राणि - बलिष्ठवाद अम्- रम्यवाद, तोळाल्- तोळिनिन्द, वरै- बॆट्टवन्नु (गोवर्धनगिरियन्नु), ऎसुत्ता-ऎत्तिद स्वामिय, पादळ्-पादगळन्नु, ऎनॆ- नन्न मनस्से, मु नादु - मरॆयदन्तॆ, वाकाय् - नित्यानुभववं माडि बाळु, वा-ई सुखानुभववु (निनगॆ) नित्यवागि उण्टागलि !.
+
+ता। ऎलै मनस्से चक्रपाणियागियू, गम्भीरस्वभावनागियू, देवतॆगळिगू अगोचरनागियू, कल्यान्न स्थायियागियू, सकल लोक सृष्टिकर्तनागियू इद्दु गोपालकनागि दृढबाहुवागि गोवर्धनगिरियन्नु ऎत्तिद स्वामिय पादगळन्नु मरॆयदॆ नित्यवू सेविसि बाळु. ई सुखानुभववु निनगॆ नित्यवू उण्टागलि ! 
+548 
+दशनु शतक.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The Āḻvār’s mind having responded well to his exhortation, in the preceding song, he now pats on its back and calls upon it to adore the Lord’s feet without intermission. After all the exertion put forth for achieving the end in view, it is usual for people to relax and rest on their oars, once the destination is reached. It is precisely this common failing that the Āḻvār wants his mind to guard against. He advises it to persevere in its adoration of the Lord’s lovely feet, with no break whatever.
+
+\(ii\) He, who created myriads of things, incarnated as Kṛṣṇa in the shepherd clan, palmed off as Nanda’s son, as if He too was created like others. His tending the cows has indeed a special significance. Unable to tend themselves, the cows, as a class, would not resist the Lord’s aid and strike a divergent path, as we folks do. Verily, this is the essence of ‘Prapaṭti’ or surrender to the Lord’s grace—“Bhagavad pravṛtti virodhi svapravṛtti nivṛtti-prapatti”.
 </details>
 </details>

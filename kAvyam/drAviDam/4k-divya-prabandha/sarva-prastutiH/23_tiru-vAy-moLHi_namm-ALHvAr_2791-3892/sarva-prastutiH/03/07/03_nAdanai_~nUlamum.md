@@ -37,6 +37,19 @@ are my masters and I will serve them in all my births:
 
 \(ब्रह्माण्डक्कॆ\) ऒडॆयनन्नु, भूलोकवासिगळू मेलणलोकदवरू स्तुतिसुव परिमळपूर्णवाद तुलसिय हारवन्नु धरिसिरुववनन्नु, सुन्दरवाद उत्तमवाद चक्रायुधवन्नु धरिसिरुव नन्न स्वामिय तिरुवडिगळन्नु ऎरगि पूजिसबल्लवरन्नु नमस्करिसुववरु हेळुव जन्मजन्मगळल्लू नम्मन्नु दासरन्नागि उळ्ळवरु कण्डिरा.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+नाथं भौमगणैश्च सूरिनिवहैस्तव्यं तुलस्याऽञ्चितं दीव्यद्दिव्यसुदर्शनं मम विभुं पादावनप्रास्तु ये । सेवन्ते सततं च ते हि परमारशास्त्रोक्तरीत्या स्वयंः पूज्यास्सर्वजनिष्वपि प्रियतमा अस्माकमार्यास्सदा ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Birth after birth, they my masters shall be,  
+Who prostrate at the feet of my Liege-Lord,  
+Holding the golden Discus grand and wearing a garland of tuḷaci  
+Of fragrance sweet, by those in Heaven and Earth adored.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३०८१ - ०३</summary>
@@ -109,7 +122,7 @@ are my masters and I will serve them in all my births:
 (³-७-²) ऎऩ्बदु \_पॊऩ्ऩॆडुञ्जक्करत् तॆन्दैबिराऩ्\_ ऎऩ्बदाय्। (पादम् इत्यादि) इव्वऴगैक्कण्डु इदिले असूयैबण्णादे, इदिले तोऱ्ऱुत्तिरुवडिगळिले विऴवल्लवर्गळै। विषयत्तैप् पारादेयिऱे असूयैबण्णुगिऱदु। सर्वेश्वरऩुम् \*अनसूयवे\* ऎऩ्ऱुम् \*न स माम् योणभ्यसूयति\* ऎऩ्ऱुम् अरुळिच्चॆय्दाऩिऱे। मुऩ्बुळ्ळार् अनुष्ट्टिक्कैयाले नमक्कॆळिदाऩ इत्तऩैयल्लदु, पुऱम्बुळ्ळार् पक्कलिलेयिऱे इदिऩरुमै तॆरिवदु। (वल्लारैप् पणियुमवर्गण्डीर्) ईश्वरऩ् पक्कलुट्पड असूयै पण्௰निऩ्ऱाल् तदीयर्बक्कल् सॊल्लवेणुमो? ईश्वरत्वप् पिडाराले वणङ्गवुमाम्; अऩ्ऱिक्के, \*न नमेयम्\* ऎऩ्ऱिरुक्कवुमाम्, अवऩ्बक्कल्; अन्नबानादिगळाले धरिक्किऱ इवर्गळ्बक्कल् पणियक्कूडादिऱे। तोऱ्ऱुगिऱ आगारत्तैप् पोगट्टुत् तदीयत्वाकारत्तैये पार्त्तु विरुम्बुम्बोदु अदुक्कुत्तक्क अळवुडैयऩाग वेणुमिऱे। सौलप्यन्दाऩे नऱुगुमुऱुगॆऩ्ऱु मुडिन्दुबोगैक्कु उडलायिऱ्ऱिऱे सिसुबालादिगळुक्कु। \_पिळ्ळैयात्ताऩ् ऎऩ्ऱु पोर नल्लऩायिरुप्पाऩॊरुवऩ्, सीयर्श्रीबादत्तिले वन्दु ‘ऎऩक्कु ओरुरु तिरुवाय्मॊऴि अरुळिच्चॆय्यवेणुम्’ ऎऩ्ऩ, ‘उऩक्कु विशदमावऩ पिळ्ळैयोडे केट्टालायिऱ्ऱु; अङ्गे केळ्’ ऎऩ्ऩ, ‘अवरैत् तॆण्डऩिड वेणुमे;’ ऎऩ्ऩ, ‘अदु ऒऩ्ऱु उण्डो? वेणुमागिल् सॆय्गिऱाय्’ ऎऩ्ऱु ऎऩ्ऩैयऴैत्तु, ‘इवऩुक्कुप्पाङ्गाऩबडि ओरुरु तिरुवाय्मॊऴि सॊल्लुम्’ ऎऩ्ऩ, इव्वळवुम् वरक् केट्टवाऱे ऎऩ्ऩै मिगवुम् अनुवर्त्तिक्कप्पुग, नाऩ् ऒट्टादॊऴिय, सीयर् पाडे सॆऩ्ऱु ‘इत्वर्त्तत्तिऩुडैय सीर्मैयऱियामैयाले मुऩ्बु अप्पडि सॊऩ्ऩेऩ्; इऩि नाऩ् अनुवर्त्तित्तदुक्कु इसैयुम्बडि अरुळिच्चॆय्यवेणुम्’ ऎऩ्ऱु सीयरैयिट्टु निर्प्पन्दित्तु अनुवर्त्तित्ताऩ्\_ ऎऩ्ऱु अरुळिच्चॆय्वर्। (ओदुम् इत्यादि), ‘पिऱन्दाऩ्, सॆत्ताऩ्’ ऎऩ्गिऱ व्यपदेशमात्तिरमाऩ जन्ममुम् अमैयुम्, इदुबॆऱिल् ऎऩ्ऩुदल्; अऩ्ऱिक्के, शास्त्रङ्गळिले निषित्तदया ओदिप्पोरुगिऱ जन्मङ्गळिल् अवगसन्दोऱु मॆऩ्ऩवुमाम्। (ऎम्मैयाळुडैयार्गळे) \_अडियार्गळ्गुऴाङ्गळ्\_ (²–³-१०) ऎऩ्ऱुम्, \_अन्दमिल् पेरिऩ्बत् तडियरोडिरुन्दमै\_ (१०-९-११) ऎऩ्ऱुम् ऒरु तेस विशेषत्तिले अडिमै सॆय्वदु इवर्गळुक्किऱे; अत्तै इङ्गे कॊळ्ळक्कडवर्गळ् इवर्गळ्। (ऎम्मै) – \*देवानाम् दानवानाञ्च\* ऎऩ्ऱु पॊदुवाऩ शेषित्वमिऱे अवऩदु; ‘मयर्वऱमदिनलमरुळि’ (१-१-१) विशेष कटाक्षम् पॆऱ्ऱ ऎऩ्बोल्वार्क्कु शेषिगळ् इवर्गळिऱे। इव्वरुगुळ्ळवै पार्क्कवॊण्णादबडियिऱे भगवत् प्रबावत्तैप् पार्त्ताल् इरुप्पदुः \*दुराचारोपि\* – एदेऩुम् तण्मैयुण्डाऩालुम्, अवऩै आस्रयित्ताऩागिल् इवऩै निर्द्दोषऩाग प्रतिपत्ति पण्णवेणुम्। दोषङ्गिडक्कच्चॆय्दे निर्द्दोषऩाग निऩैक्कवेण्डुगिऱदॆऩ्? ऎऩ्ऩिल्,- \*प्रभावात् परमात्मनः\*; पिऩ्बु इवऩैक्कुऱैय निऩैक्कैयावदु- ‘इवऩै शुद्धऩाक्कुगैक्कु ईडाऩ सक्ति अवऩुक्किल्लै’ ऎऩ्ऱु भगवत्प्रबावत्तैक् कुऱैय निऩैक्कैयामिऱे। वीरप्पिळ्ळैयुम्, पालिगैवाळिप् पिळ्ळैयुम् ऎऩ्ऱु इरुवर् सीयर्श्रीबादत्तुक्कु एकान्तराय्, तङ्गळिले सॆऱिन्दु पोन्दार्गळाय्, तेशान्दरम् पोऩविडत्ते वॆऱुप्पुण्डाय्त् तङ्गळिल् वार्त्तैसॊल्लादेयिरुक्क, इवर्गळैप्पार्त्तु, \_पिळ्ळैगाळ्! अर्थगामङ्गळ् त्याज्यमल्लामैयो, भगवत्विषयम् अराट्टुप्पिराट्टायो, ऒरु श्रीवैष्णवऩुम् श्रीवैष्णवऩुम् तङ्गळिले वार्त्तै सॊल्लादे वॆऱुत्तिरुक्किऱदु?\_ ऎऩ्ऩ, इरुवरुम् ऎऴुन्दिरुन्दु तॆण्डऩिट्टु सङ्गदराय्प्पोऩार्गळ्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
 
@@ -150,6 +163,7 @@ are my masters and I will serve them in all my births:
 [^7_3_6]: श्रीकलिवैरिदासः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
 
@@ -157,7 +171,6 @@ are my masters and I will serve them in all my births:
 
 + सर्वस्वामी, लीलाविभूति व नित्यविभूतियों में स्थित चेतनों के द्वारा स्तुति किये जाने वाले, सुगन्धित तुलसीमाला से अलंकृत, कमनीय अनुपम सुदर्शनचक्र युक्त, मेरे पिता, उपकारी भगवान् के युगल चरणों में प्रणाम करने में समर्थ वैष्णवों के जो भक्त हैं, वे ही सभी जन्म-जन्मा- न्तरों में, हमारे स्वामी हैं ॥ ३ ॥
 
-</details>
 </details>
 </details>
 
@@ -202,5 +215,36 @@ are my masters and I will serve them in all my births:
 इङ्गोर् ऐदिह्यम् - वीरप्पिळ्ळै, पालिगै वाळिप् पिळ्ळै ऎऩ्ऱ इरुवर् सीयरुक्कु एगान्द शिष्यर्। इवर्गळ् तेशान्दरम् पोऩ विडत्ते एदो वॆऱुप्पुण्डाय् ऒरुवरुक्कॊरुवर् वार्त्तै सॊल्लामले इरुन्दऩर्। सीयर् इवर्गळैप् पार्त्तु, पिळ्ळैगाळ्! अर्त्त कामङ्गळिल् उळ्ळ नोक्को, पगवत् विषयत्तिल् कुऱैवु काण्गैयो इप्पडि वॆऱुत्तिरुक्कक् कारणमागुम्। इह्दॆऩ्ऩ नीङ्गळ् इप्पडि यिरुप्पदु' ऎऩ्ऱार्। उडऩे तॆण्डऩिट्टु ऒऩ्ऱागिऩरॆऩ्ऱदु।  
 ऎम्मै याळुडैयार्गळे। अवर्गळ् तिरुवुळ्ळत्तिऱ् किणङ्गवे नडन्दुगॊळ्ळ वेण्डुम्। ‘अडियार् कुऴाङ्गळ् उडऩ् कूडुवदॆऩ्ऱु कॊलो' ऎऩ्ऱु परमबदत्तिले आसैप्पट्टदु इङ्गे किडैक्कुमागिल् महा लाबमऩ्ऱो? अवर्गळुम् ऎल्लोरैयु माट्कॊळ्ळमाट्टार्गळ्। ऎम्बॆरुमाऩ् तेवर्गळ् असुरर्गळ् ऎल्लोरुक्कुम् स्वामियावाऩ्। ‘देवानां दानवानां च सामान्यमधिदैवतम् ।‘ ऎऩ्ऱदे। इवर्गळिडम् तॆय्व सम्बत्तुडैयवर्गळे आळागक्कूडुम्। आग इवर् ऎम्मैयाळुडैयार्गळ्, पिऱरैयल्लर् ऎऩ्बदु तॆरिन्दु तगुन्दबडि इरुप्पदाम्। पागवदरुक्कु अडिमै सॆय्वदऱ्कु पगवत् प्रबावत्तिल् नम्बिक्कै यॊऩ्ऱु एऱक्कुऱैय वेण्डियदाम्। (३)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति नादनै (निरुपाधिक) स्वामियागियू, लमम् - ई लोकवू (संसारिवर्गवू), वानमुम्-नित्यसूरिवर्गवू, एत्तु म्- स्तोत्र माडुवन्तॆ इरुव, नमतुकाम् पोदनॆ - परिमळवुळ्ळ तुळसी कुसुमगळिन्द अलङ्कृतनागि, र्पॊ-रमणीयवाद (दर्शनीय नाद), नॆडुम्-उन्नतवाद (उत्कृष्टवाद), शरत्तु चक्रवन्नु धरिसिरुव, ऎपिर्रात - नम्म स्वामियादनन्नु, पादम् पणियवल्ला पादगळल्लि नमस्करिसबल्लवरन्नु, पणियुमव‌ कण्णीर् - नमस्करिसि आश्रयिसुववरल्लवॆ, ओदुव – शास्त्रपठितवाद पिप्पु इदैतोम् - जन्मावकाशगळल्लॆल्ला, ऎम्मॆ-नम्मन्नु, आळुडैयाकळ्-आळुववरु (दासरन्नागि माडिकॊळ्ळुववरु.) 
+308
+
+ता॥ संसारिगळू नित्यसूरिगळू कूड स्तोत्र माडुवन्तॆ अत्यन्न रमणीय-विग्रह, विशिष्टनागियू - दिव्यतुलसि पुष्पमालालङ्कृत नागियू, चक्रपाणि यागियू इरुव नम्म स्वामियाद. भगवन्नन चरणारविनयुगळदल्लि प्रणाम माडुव भाग्यवुळ्ळ भागवतरिगॆ दास भूतरादवरु नमगॆ सर्वजन्मगळल्लियू समाश्रयणीयराद महानु 
+भावरल्लवे ।
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The Āḻvār declares that those God-lovers, who are lost in enjoyment of the Lord’s sinewy shoulders and the lovely tuḷaci garland adorning them, are his perpetual masters.
+
+As a matter of fact, this fascinating combination of shoulder and garland attracts the denizens of Heaven and Earth alike. Even those who are out to denigrate Godhead, get enthralled by the charming tuḷaci garland on the Divine person. Where even the tuḷaci garland fails to work, the effulgent Discus, held attractively by the Lord, has an irresistible appeal.
+
+\(ii\) The following anecdote will show how difficult it is for us to bring ourselves to adore men who, for all outward appearances, are just like other men, the common run, eating and sleeping. To discover saintliness lying hidden in the Saints, calls for more than ordinary ken of perception in the on-looker.
+
+Śrī Piḷḷai Āttāṉ, occupant of a spiritual gadi, in apostolic succession, sought from the great Nañcīyar, instructions in ‘Dramiḍopaniṣad’ (Tiruvāymoḻi). His Holiness, however, politely suggested that Śrī Āttāṉ could as well go to Nampiḷḷai (Nañcīyar’s disciple) and enjoy a sumptuous repast at his hands. Śrī Attāṉ, however, demurred, on the ground that he may have to prostrate unto Nampiḷḷai in that case. Nañcīyar put Śrī Āttāṉ at ease, by sending for Nampiḷḷai and ordering him to give Śrī Attāṉ a course of instructions without subjecting the latter to ceremonious formalities. And so, the instructions went on, but when the present decad stressing the importance of veneration of Godly men even more than God, came up, Śrī Āttāṉ turned penitent and begged of Nampiḷḷai that he (Attāṉ) be treated thenceforward as a humble disciple and permitted to make due obeisance to the learned instructor. But Nampiḷḷai declined to act otherwise than as commanded earlier by his Master (Nañcīyar) and would not, therefore, be a party to this change-over on the part of Śrī Attāṉ. The remorseful Āttāṉ sought the intervention of Nañcīyar and submitted that he (Attāṉ) be treated thenceforward as a humble disciple, now that he has come to know of the worthiness of Godly men, the living Saints.
+
+There is yet another anecdote to illustrate that brotherhood among men is a virtue higher than even Fatherhood of God. Two favourite disciples of Nañcīyar, Vīrappiḷḷai and Pālikai vāḷippiḷḷai, once set out on a travel on friendly terms. But when some misunderstanding arose between them they gave up talking to each other.
+
+When Nañcīyar came to know of this, he admonished them, saying:
+
+> “My Sons! It is difficult to comprehend one brother being offended
+> against another. It only shows that wealth and lust, the cause of hate
+> and anger, have not been eschewed yet or things of God have not been
+> felt of great worth”.
+
+This reprimand made them feel truly repentant and restored their former amity.
 </details>
 </details>

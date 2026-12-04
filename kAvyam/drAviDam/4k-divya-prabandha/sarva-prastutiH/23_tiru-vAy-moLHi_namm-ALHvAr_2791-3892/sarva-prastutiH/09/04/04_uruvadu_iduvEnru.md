@@ -32,6 +32,28 @@ how it will come to be in your presence.
 
 गागिदॆ. “हे स्वामी\! नीनु प्रह्लादनिगागि नरसिंहनागि अवतारताळिदॆ. आद्दरिन्द आश्रितरिगॆ नीनु सुलभनादवनु ऎन्दु नानुतिळिदॆ. आदरॆ देवतॆगळिगू, असुररिगू नीनु इन्नू निन्नस्वरूपवन्नु व्यक्त पडिसिदवनागिद्दीयॆ. अन्दरॆ अवरु इन्नू निन्नन्नु अरियदवरागिये इद्दारॆ. निनगॆ शेषनागि दासनागिरुमदे नन्नस्वरूपक्कॆ तक्कुदादुदु ऎन्दुनिश्चयिसि, निन्न दास्यवन्नु ऒप्पिकॊण्डिद्देनॆ. आद रीग नानु निन्न दासनागिरुमदरिन्द एनन्नु पडॆयुवॆ ऎम्बुदे तिळियदागिदॆ. प्रह्लादनन्तॆ ननगॆ निन्नस्वरूपम पूर्तियागि तिळियुमदो इल्लवे देवतॆगळन्तॆ राक्षसरन्तॆ, अरियदॆये इद्दु बिडुवॆनो ऎन्दे नन्नमनस्सु गॊन्दलक्कॊळगागिदॆ” ऎन्दु आऴ्वाररु चिन्तॆगॊळगागिद्दारॆ. भग वन्तनन्नु अरियुमदु ऎल्लरिन्दलू, एकॆ देवतॆगळिन्दलू असाध्यवे. आदरॆ अवन भक्तरिगॆ अवनु सुलभवागि अर्थवागुवन्थवनु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+२८  
+देवादिदानवगणस्य च नारसिंह !  
+!  
+त्वं दुर्गमोऽसि ! तव शेषतयैव धन्याः ।  
+११७  
+२१८  
+सहस्रगाथारत्नावली  
+मी च दास्यविभवात्तव किं लभेम  
+भ्रान्ता वयं त्विति मनो मम सीदतीदम् ||
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Oh, Lord Ari, none can ever aver what you are,  
+This vassal knows not what for him is in store,  
+Whether he will attain and serve You for ever  
+Or be caught in the vortex of worldly life,  
+My ignorant mind is indeed in a state of strife.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३७०९ - ०४</summary>
@@ -57,7 +79,7 @@ how it will come to be in your presence.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
 
@@ -76,6 +98,7 @@ how it will come to be in your presence.
 [^4_4_2]: प्रह्लादस्य ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
 
@@ -83,7 +106,6 @@ how it will come to be in your presence.
 
 + देवों और असुरों के भी सर्वदा जानने में अशक्य हे नरसिंह प्रभो ! 'भगवत्पारतन्त्र्य ही सर्वोत्कृष्ट है' ऐसा जानकर मैं आपका दास बन गया । अब आपसे मिलने वाला पुरुषार्थ क्या है ? अर्थात् नित्यकैंकर्य है, या संसार ? इस शङ्का से युक्त मेरा मन व्याकुल हो रहा है । ( मेरे इतने दुःखी होने पर भी आप शीघ्र अपने पास नहीं बुला रहे हैं, अतएव मनमें सन्देह हो रहा है ) ॥ ४ ॥
 
-</details>
 </details>
 </details>
 
@@ -121,5 +143,20 @@ how it will come to be in your presence.
 ऎऩ्ऱु मऱुगल् सॆय्युम्।- ऎऩक् कलङ्गि वरुगिऱदु  
 नी अम्माऩागैयाल् उऩक्कु अडिमैये प्राप्तमाऩ पुरुषार्त्तमॆऩ्ऱु तॆळिन्देऩ्। अदऩाल् ऎल्लाम् विट्टु आट्पट्टेऩ्। आगिलुम् नाऩ् कॊण्ड मऩोरदङ्गळॆल्लाम् वीणागिऩ्ऱमैयिऩिऩ्ऱु उऩ्ऩिडम् अडिमैयैये पॆऱु वेऩो, संसारियागवे ताऩिरुप्पेऩो। नी पॆऱुविप्पदु ऎदुवो ऎऩ्ऱु नॆञ्जम् निऩैत्तुक् कलङ्गा निऱ्किऱदु। नी नरसिङ्गऩागत् तोऩ्ऱिऩबोदु असुरऩाऩ प्रह्लादऩुक्कागवुम् अवदरित्ताये ऎऩ्ऱु अम्माऩ् नी सर्व सुलबऩॆऩ्ऱु ऎल्लोरुम् निऩैत्तार्गळ्। इरणियऩैयऴित्त पिऱगुम् उऩ्ऩिडम् तुणिन्दु नॆरुङ्ग तेवर्गळुम् ताऩवर्गळैप् पोल् अञ्जि विलगियेयिरुन्दऩर्। नी तोऩ्ऱियिरुन्द सिऱिय पॊऴुदिलुम् मुक्काल् पागम् उऩ्ऩै नॆरुङ्ग मुडियामलेयिरुन्दुविट्टदे। उडऩे मऱैक्कप् पोगिऱ तिरुमेऩियैये नऩ्गु अणुगि आऩन्दत्तुडऩ् अऩुबविक्कुम्बडि सॆय्यादवऩ् अप्पडि मऱैयाद मूर्त्तिगळै सुलबमागप् पॆऱच् चॆय्वदेदु ऎऩ्ऱे पेदैयेऩ् निऩैक्किऩ्ऱेऩ्। नी स्वामि ऎदैयुम् सॆय्यलाम्। ऎऩ् नॆञ्जम् मऱुगल् सॆय्ददऱ्कु मेऱ्पड ऎऩ् सॆय्य वियलुम्। नाऩ् पेदैयागिऱेऩे ऎऩ्ऱबडि।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र नानवर्-देवतॆगळिगू दानवर्‌क्कु-दानवरिगू ऎनु? यावागलू, अतिवदु अरिय तिळियलशक्यनाद, आरियाय-नरसिंह रूपियाद, अम्माने-स्वामिये, इदु- ई नन्न दास्यवे, उण्णुवदु- उद्देशवु, ऎनु-ऎन्दु उनक्कु – निनगॆ, आट्टु-दासभूतनागि 
+कण् - निन्न सान्निध्यदल्लि, पैवदु (नानु) पडॆयुवुदु, ऎदुकॊल्- यावुदो, ऎनु-ऎन्दु, पेर्ये-अज्ञनाद नन्न, नॆट्ट मनस्सु, मुकल् शॆयुम्- केशपडुत्तिदॆ.
+
+ता॥ देवतॆगळिगू दानवरिगू तिळियलशक्यनाद नरसिंहरूपि याद स्वामिये ! ई नन्न दास्यवे उद्देश्यवॆन्दु नानु दासभूत नागि निन्न सान्निध्यदल्लि यावुदन्नु पडॆयुवॆनो -ऎन्दु अज्ञनाद नन्न मनस्सु केशपडुत्तिदॆ.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) When one submits to the Lord’s protection, true to one’s essential nature of exclusive dependence on the Lord one has indeed to resign oneself to His good grace and benign will, without casting doubts of any kind on His dispensation. It should indeed be left to the Lord’s sweet will and discretion to deal with us in any manner He deems fit and feasible. And yet, the Āḻvār feels agitated whether the Lord would at all be pleased to bless him with eternal service unto Him in close proximity or still keep him on, in the bondage of ‘Saṃsāra’. The Āḻvār’s misery is all the more poignant, he being right in the vanguard of ‘Prapannas’, whose firm conviction it is, that the Lord is their Sole Sustainer on whom they are totally dependent. It is the exuberance of God-love, which induces such frightful misgivings in the Āḻvār, despite his firm faith in the Lord and his awareness of this *prima facie* contradiction, between conviction and conduct, only goes to augment his misery.
+
+\(ii\) When questioned by the Lord as to why he allowed himself to be haunted by such fears, the Āḻvār observes that neither he Devas nor the Asuras could comprehend His true nature and manner of dispensation and it was just possible that the Lord had put bin also on the same footing.
 </details>
 </details>

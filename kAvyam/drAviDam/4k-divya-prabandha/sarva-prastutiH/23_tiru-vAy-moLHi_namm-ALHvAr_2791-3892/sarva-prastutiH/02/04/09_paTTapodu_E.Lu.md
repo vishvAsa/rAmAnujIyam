@@ -33,6 +33,20 @@ what can you do for my poor daughter?”
 
 मलगुव हॊत्तन्नु एळुव हॊत्तन्नू \(इवळु\) अरियळु. परिमळदिन्दलू मधुविनिन्दलू \(तुम्बि\) अरळिरुव तम्पाद तुलसि ऎन्नुत्ताळॆ. तेजस्सिनिन्द कूडि दुण्डागि मॊनचाय बायन्नुळ्ळ चक्रायुधवुळ्ळवरे, ई दीनळ विषयदल्लि निम्म इष्टवेनिदॆयो? 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+अस्तं न वेति ! न च वेति किल प्रभात सेयं सदाऽपि तुलसी तव वक्ति रम्याम् । ज्वालाकुलातिनिशिताननचक्रपाणे ! दीनामिमां प्रति किमस्ति तवाद्य चित्ते ! !
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Neither Sun-rise nor Sun-set, my daughter knows  
+And yet her mouth utters “tulacī, cool and fragrant. Studded with honey”,  
+Oh Sire, holding the discuss effulgent.  
+Sharp and round! what indeed do you propose  
+To do with this girl who is so innocent?
+</details>
 </details>
 
 <details><summary>मूलम् - DP_२९४२ - ०९</summary>
@@ -97,7 +111,7 @@ what can you do for my poor daughter?”
 (पऱ्ऱिऱ्ऱुविडाद) अत्यन्त सबलैयाऩ इवळ् विषयत्तिल् नीर् निऩैत्तिरुक्किऱदॆऩ्?
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
 
@@ -116,6 +130,7 @@ what can you do for my poor daughter?”
 [^4_9_1_Star]: ब्राह्मणम् - परिशुद्धम् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
 
@@ -123,7 +138,6 @@ what can you do for my poor daughter?”
 
 + यह बाला, सूर्य के उदय और अस्त का समय तक नहीं जानती; सर्वदा, सुगन्ध सरस सुशीतल तुलसी का नाम ही रटती रहती है । हे जाज्वल्यमान गोलाकार तीक्ष्ण सुदर्शन को धारण करने वाले प्रभो ! अत्यन्त चपल इस नायिका के विषय में आप क्या शोच रहे हैं ? ॥ ९ ॥
 
-</details>
 </details>
 </details>
 
@@ -160,5 +174,35 @@ what can you do for my poor daughter?”
 ऎऩ्गॊल्! - ऎदुवो! तॆरियविल्लैये।  
 पॊऴुदु विडिन्ददॆऩ्ऱु पल वेलैगळैच् चॆय्य वॆळियिल् सॆल्वदुम्, पॊऴुदु पोयिऱ्ऱॆऩ्ऱु पोगङ्गळै अऩुबविक्क इल्लम् पुगुवदुमाग उलगमॆल्लाम् नडवा निऱ्क इवळ् पगल् इरवॆऩ्ऱ पेदमे तॆरियामलिरुक्किऱाळ्। पट्टबोदुम् ऎऴु पोदुमऱियाळाय् उमदु पोगत्तिलाऴ्न्दिरुक्क वेण्डियिरुक्क अदऱ्कु माऱाग ऎल्लाक् कालमुम् तुऴाय् तुऴायॆऩ्ऱु कदऱा निऱ्किऱाळ्। पगलिल् उण्बदु, उऱ्ऱारुडऩ् पेसुवदॆऩ्ब तॊऩ्ऱुमिल्लै। इरविल् उऱक्कमुमिल्लै। एदेऩुम् तुऴायैप् पॆऱ्ऱुप् पॊऱुत्तिरुप्पळो; अदुवुमिल्लै। परिमळम् मिक्कदु, तेऩ् पॆरुक्कुळ्ळदु, नऩ्गु अलर्न्ददु, मिगक् कुळिर्न्ददु वेण्डुमॆऩ्गिऱाळ्। सॆडियिलुळ्ळ तुऴाय् इव्वाऱिल्लै ऎऩ्बदु इवळ् करुत्तु। सर्वगन्दराऩ उमदु सेर्क्कैयिऩाल् परिमळम् मिक्कदुम्, अदऩाल् सॆऴुमैयुऱ्ऱु मलर्न्दु तेऩ् निऱैन्ददुम् कुळिर्न्ददुमाऩ तुऴाय् नीर् अळित्तालऩ्ऱो इवळुक्कुक् किडैक्कुम्। ऒरुक्काल् अत्तगैय तुऴायै नीर् पिऱर् मूलम् अरुळिऩालुम् अदु उमदु तिरुमेऩियै विट्टबोदे वाडि वदङ्गिक् किडक्कुमागैयाल् इवळ् कोरिऩबडि पॆऱ्ऱदागादु। सुडर् वट्टवाय् नुदिनेमि तिरुक्कैयिल् विळङ्गा निऱ्क अदऩ् नुदि पट्टु अऴियामल्, अदऩ् सुडर् पट्टु वाडामल्, अदऩ् मेलुम् सात्तप्पट्टुम् कुळिर्न्दुळ्ळदे तिरुत्तुऴायॆऩ्ऱॆल्लाम् निऩैक्किऱाळ्। इदऩाल् तिरुक्कैयुम् तिरुवाऴियुमागत् तिरुत्तुऴायुडऩ् काण वेण्डुम्, अणैय वेण्डुम्, अन्दत् तुऴायैत् ताऩुम् सिऱिदु अणिय वेण्डुमॆऩ्ऱॆल्लाम् इवळुक्कु नॆञ्जु ऒडुगिऱदु। इप् पलऩैप् पॆऱत्तक्क विरगॊऩ्ऱु सॆय्दाल् किडैक्कुमॆऩ्ऱु नीर् निऩैक्कलागादु। इवळ् एऴै, कदियऱ्ऱवळ्। इवळुक्कु पन्दुक्कळाऩ नाङ्गळ् इवळुक्कु मेलाग एऴैयर्। इत्तगैय पॆण् विषयत्तिले उमदु इष्टमॆऩ्ऩ?) तुऴायै अणियच् चॆय्वदु, अणैवदु, काट्चि अळिप्पदु, तुऴायै मट्टुम् अऩुप्पुवदॆऩ्ऱवऱ्ऱिल् ऎदुवो, अल्लदु कञ्जऩै वञ्जित्तदु पोल् वञ्जित्तुच् चुडर् वट्टवाय् सेमिक्कुम् इवळै विषयमाक्कुवदुदाऩ् इष्टमो, इरण्डुमऩ्ऱि उदासीऩमाय् उबेक्षै सॆय्वदे इष्टमो। अऱियेऩ्। इव्वेऴै विषयत्तिल् उबेक्षैयुम् विऱऱ्पगैवर् मेल् विट्ट नेमिक्कु नेरागुम्। आगैयाल् तिरुवाऴि तिरुत्तुऴाय् अणिन्दु सम्च्लेषिप्पदे इवळ् वेण्डुवदॆऩ्ऱबडि। (९)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र पट्ट पोदु-अस्तमयवेळॆयन्नू, ऎल्ल पोदु-उदयवेळॆ दुन्नू, अतियाळ्-तिळियलारळु, विद्यॆ-परिमळवू, मट्टु-जेनू, अलर्- हरडिकॊण्डिरुव, तण्तुराय्-भोग्यवाद) शीतळवाद तुळ सियु, ऎन्नुव -ऎन्नुत्तिदाळॆ, शुडर्-ज्वालॆगळुळ्ळ वट्टम्-वृत्ता कारवाद, वाय्-बायियन्नू, नुदि - शैक्षवन्नू उळ्ळ, नेमि यार् - चक्रवन्नु धरिसिरुववरे, नुमदु निम्म, इट्ट म्-इष्टवु (अभिप्रायवु), इव्वक्कु-ई चवलॆगॆ (चपलॆयाद इवळ विषयदल्लि), ऎकॊ-एनागिरुवुदो?
+
+ता॥ उदयास्तमय वेळॆगळन्नू तिळियदष्टु मोहाविष्टॆ यागि इवळु यावागलू निम्म भोग्यवाद तुळसियन्ने अपेक्षिसुत्त तुळसि, तुळसि” ऎन्नुत्तिदाळॆ, (आश्रितरक्षणार्थवागि) चक्रपाणियाद नीवु ई चपलॆय विषयदल्लि एनुमाडबेकॆन्दु मनस्सिनल्लि सङ्कल्पिसिरु त्तीरि ? - ऎन्दु तायियु केळुत्ताळॆ.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) Unlike the worldlings who know day and night too well, earning by day and spending by night those earnings on worldly pleasures, Parāṅkuśa Nāyakī is altogether ignorant of Sun-rise and Sun-set. Does it mean that she is not sentient? She is no doubt sentient as her mouth constantly utters the words ‘tulacī cool and fragrant, studded with honey
+
+\(ii\) When the Lord was indifferent to the above observations of the mother she asked Him;
+
+> “Sire, the effulgent discus in your hand is ever ready to go into
+> action, helping your devotees and destroying the evil-doers. What
+> precisely do you intend to do with my daughter? Will you get rid of
+> her as you did Hiraṇya and his brood?
+
+or
+
+> Will you elevate her to the rank of the celestials on the Yonder
+> heaven and enjoy her bewitching beauty, enhanced still further by the
+> conch and discus in her hands?
+
+or
+
+> Will you put her back among the worldlings buried in earthly pleasures
+> oblivious of their essential nature and their relationship with you?”
 </details>
 </details>

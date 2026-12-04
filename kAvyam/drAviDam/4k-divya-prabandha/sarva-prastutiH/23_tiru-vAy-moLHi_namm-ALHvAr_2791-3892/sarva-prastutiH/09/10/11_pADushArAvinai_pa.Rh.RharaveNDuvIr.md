@@ -34,6 +34,20 @@ Pattām Pathu
 
 जनरे\! भगवद्भक्तरे, शरीरक्कॆ दुःखवो, कष्टवो इल्लदन्तॆ हगुरवाद उपायदिन्द निम्म कर्मगळॊडनिरुव, सम्बन्धम निम्मन्नु बिट्टु शाश्वतवागि होगुवन्तॆ हम्बलिसुविरादरॆ, तिरुक्कुरुहूर् ऎम्ब ऎत्तरदमनॆगळिरुव ऊरिनल्लि नॆलॆसिरुव शडगोपरुहाडिद साविर पद्य गळल्लि ई हत्तुपद्यगळन्नु हाडि, अदरिन्द सन्तोषपट्टु, कुणिदुनर्तिसि, स्वामिय पादगळिगॆ प्रीति यिन्द (भक्तियिन्द) नमस्करिसिरि, हीगॆ माडिदरॆ निमगॆ मोक्षवन्नु हॊन्दलु इरुव ऎल्ला तडॆगळू होगुमम. स्वामियन्नु आग नीम परिपूर्णवागि अनुभविसबहुदु.” ऎन्दु फलश्रुति हाडुत्तारॆ. आऴ्वाररु. \-०००-
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+सर्वाघना शविधये कुरुकापुरीशः श्रीर्मा शठारिरवदरसं सहस्रम । तदमेव दशकं परिगाय नृत्य- श्रीशस्य पादॆयुगळं शरणं भजध्वम् ॥  
+नवम शतक.
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Those of You that wish to banish effectively your age-long sins,  
+Will do well to dance, singing lustily these songs ten,  
+Out of the thousand choice Tamil Songs composed by Caṭakōpaṉ  
+Of Kurukūr, with castles tall and the Lord’s holy feet attain.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३७८२ - ११</summary>
@@ -82,7 +96,7 @@ Pattām Pathu
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
 
@@ -94,14 +108,6 @@ Pattām Pathu
 
 [[P521]]
 अस्वनिकटाश्रयणं पापानां संग-निवृत्तिम अपेक्षमाणाः - पापानि युष्माकं समीपे यथा नागच्छेयुस् तथा स-वासनं निवर्तनीयानीति निष्ठथ चेत् । गृह-दैर्ध्येत्यादि — नित्य-गृह-विशिष्ट-श्रीनगरी-स्वामिना श्री-सूरिणोक्ते । आप्तोपदेश-रूपत्वात्, तिरुवायमोलि-प्रबन्धे उत्पन्ने ऽर्थवादो नास्ति । गान-रूपेत्यादि - अनाप्तैर् अभिहितत्वे ऽपि त्यागायोग्यता-प्रयोजक-भोग्यता-विशिष्टम् एतद् दशकम् । पुष्पं परिमलेन सह यथा विकसेत्, तथा स्वरेण सह गीतम् । गीत्वा नर्तित्वा प्रणमत तस्य चरणौ - प्रीति-पूर्वकं गीत्वा, स्थित-स्थले स्थितिम् अकृत्वा [[नतित्वा|नर्तित्वा]] प्रीति-प्रेरिताः सन्तस् तस्य श्री-चरणयोर् निपतत । इदं किल यूयं पिबतेति मया [[मयोक्त|मयोक्तं]] निम्ब-स्वरस-नीरम् । मधु-स्यन्दि-विकस्वर-श्री-पादौ किलाश्रयतेति वदामि ॥ ११ ॥
-
-</details>
-
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
-
-भावार्थ — [[उपसहार|उपसंहार]] में यह बता रहे हैं कि आप लोग अपने समस्त प्रतिबन्धकों की वासना सहित यदि निवृत्ति चाहते हो तो इस दशक का सप्रेम पाठ करते हुए भगवान् के श्रीचरणों का आश्रय लो ।
-
-+ पापों को वासना सहित अपने पास से दूर हटाने की इच्छा वाले हे सज्जनो ! विशाल भवनों से युक्त श्रीकुरुकापुरी के शठकोप मुनि के द्वारा प्रसादित, द्राविडगीतमय सहस्रगीति के अन्तर्गत इस दशक का गान करके नाचते हुए श्रियःपति के युगल पादारविन्द में साष्टांग दण्डवत करो ॥ ११ ॥
 
 </details>
 
@@ -127,6 +133,14 @@ Pattām Pathu
 लक्ष्म्या श्लिष्टं स्व-सिध्य्-उन्मुख-समयम् अनेहः-प्रतीक्षं सुमित्रम् ॥ १०१ ॥
 
 </details>
+</details>
+
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+
+भावार्थ — [[उपसहार|उपसंहार]] में यह बता रहे हैं कि आप लोग अपने समस्त प्रतिबन्धकों की वासना सहित यदि निवृत्ति चाहते हो तो इस दशक का सप्रेम पाठ करते हुए भगवान् के श्रीचरणों का आश्रय लो ।
+
++ पापों को वासना सहित अपने पास से दूर हटाने की इच्छा वाले हे सज्जनो ! विशाल भवनों से युक्त श्रीकुरुकापुरी के शठकोप मुनि के द्वारा प्रसादित, द्राविडगीतमय सहस्रगीति के अन्तर्गत इस दशक का गान करके नाचते हुए श्रियःपति के युगल पादारविन्द में साष्टांग दण्डवत करो ॥ ११ ॥
+
 </details>
 </details>
 
@@ -183,5 +197,71 @@ Pattām Pathu
 उरै मुऱ्ऱिऱ्ऱु।  
 आऴ्वार् तिरुवडिगळे सरणम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र॥ निन्नॆ - सकलदुःखवू, पाडुशारा - समीपक्कॆ बरदन्तॆ, पवेण्णु वीर्-दुःखगन्धवू इल्लदन्तॆ निर्मूल माडबेकॆन्दु नीवु उद्देशिसि इद्दरॆ, माड उप्परिगॆगळु, नीडु उन्नतवागि प्रका शिसुव, कुरुकूर्-कुरुकापुरिय शडकोर्प - श्री शतारिमुनियु शूल्-रचिसिरुव, पाडलान-गानरूपवाद, तमि - द्राविडभाषा त्मकवाद, आयिरत्तु - सहस्रपद्य मालॆयॊळु, इप्पत्तु - ई दशकवन्नु, पाडि हाडि, आडि - (आनन्ददिन्द सम्भ्रमदॊडनॆ नर्तन माडि, अर्व ताळ् कळ्- अवन (कण्व पुराधीशन) पादगळन्नु, पणिर्मि- आश्रयिसि सेविसि कृतार्थरागिरि
+
+ता। सकल दुःखनिर्मूलनवं माडबेकॆन्दु अपेक्षिसुव नीवु गळॆल्लरू उन्नतप्रासादभरितवाद कुरुकापुरिय श्री शठारिमुनियु रचिसि रुव गीतरूपवाद द्राविड भाषात्मक सहस्रपद्य मालॆयॊळु ई दशकवन्नु हाडि आननदिन्द नर्तनमाडि, श्री कण्व पुराधीशनाद आ स्वामिय पादगळन्नु भजिसि सेविसि कृतार्थरागिरि. 
+-( 110x-18-2) 
+प्राप्ति प्रदानसमयो७यमिति प्रकाश स्वस्य प्रियं महति कृष्ण पुरे वसनम् । ईशं यथाशकनमाश्रयतेति कर्षा- दम्मोपदेश म करों शमे मुनी ॥ 
+( द्र-ता-र ॥ - 
+सर्वश्रेष्टात् स्वकीयॆरसि जगदवनादण्ण षाधिपत्यात् नीराया वल्लभत्वादय्य तवितरणाद्भक्तसु ग्धभावात् । दासानं सत्यभावादतिसुजन या७थ् जगत्कारणात् श्रीर्मा वेलाप्रतीक्षॆ भवभयहरणॆ चैत्यभाणीच्छठारिः ॥ 
+इत्थं सर्वैकबनं चिरकृतकरुणं शीसिन्नुं पतित्वात् सम्मनादक्षितारं स्वगुणगरिमसंस्मार सह कृष्ण । विस्मर्तुं चापैक क्यं घटक मुखसविग्रणीयं सुमत्या आज्ञष्टं स्वसिद्दु न्मुखसममनेहःप्रतीक्ष 
+( ई दशमदशकद सारांश) 
+सुमित्रम् ॥ 
+ई हत्तनॆय दशकदल्लि - श्री शठारिमुनिवररु तिरुक्कण्ण पुरवॆम्ब श्री कण्णपुराख्य दिव्य क्षेत्रद स्वामियन्नु कुरितु मङ्गळाशासन पर रागि, भक्तरन्नु सम्बोधिसि-नीवु आ स्वामिगॆ तावरॆपुष्पगळन्नु समर्पिसि आराधिसिरि” ऎन्तलू, “श्री कण्यपुरवन्ने नीवु नित्यवू स्मरिसि उद्बविसिरि” ऎन्तलू उपदेशिसि, “भक्तरिगॆ मोक्षप्रदनागियू, 
+दशम दशक. 
+499 
+हिरण्यासुर वविदारकनागियू, आश्रितरिगॆ सत्यस्वरूपनागियू, सकल दुःखनिवर्तकनागियू इरुव आ स्वामियन्नॆ भजिसि कृतार्थ रागिरि''-ऎन्दु बोधिसि इरुत्तारॆ. 
+(ई नवमशतकद सारांश) 
+ई नवमशतकदल्लि.-श्री शठारिमुनिवररु (1) निरुपाधिकबन्नु वाद परमात्मनन्ने सेविसबेकॆन्तलू (2) श्री पुळिङ्गुडि क्षेत्राधि पतियन्ने सेविसि आर्तिशास्त्रियन्नु हॊन्दबेकॆ०तलू (3) श्रीम नारायणन शीलगुणातिशयगळन्ने तम्म मनस्सु यावागलू अनु भविसबेकॆन्तलू (4) श्री शङ्खचक्रपाणियाद स्वामियन्ने तावु सेविसि कृतार्थरागबेकॆन्तलू (5) नायिकावस्थॆयं पडॆदु पक्षिगण गळन्नु दूत कृत्यदल्लि तावु प्रेरिसुववरागियू (6) तिरुक्काळ यॆम्ब दिव्यदेशद स्वामियन्ने सेविसबेकॆन्तलू (7) तिरुमडिक्कळ वॆम्ब क्षेत्रद स्वामियन्नॆ भजिसबेकॆन्तलू (8) तिरुनावाय्-ऎम्ब दिव्य देशद स्वामियन्ने सेविसबेकॆन्तलू (9) श्री कृष्णावतारद वेणुगानद महामहिमॆगॆ नानु परवशनागि परमार्तियन्नु हॊन्दिरुत्तेनॆन्तलू (10) तिरुक्कण्णपुरवॆम्ब दिव्यदेशद स्वामियन्नु पद्मगळिन्द आराधिसबेकॆ०तलू हत्तु दशकगळल्लि क्रमेण निरूपिसि इरुत्तारॆ. 
+ई प्रकार ई नवमशतकदल्लि श्री भगवद्दु णानु भव रूपवाद फलस्वरूपवु वर्णिसल्पट्टिदॆ. 
+:: 
+श्रीमद्यादनशैलकृष्ण रविणा श्रीकल्कि सिंहात्मना श्रीमल्लेश्वरकृष्ण धिजुषा कल्याणपुरामिह । सर्वॆषां जगतां तममयता कर्णाटवाह ७धुना व्याख्यातं नवव० किलाद्य शतकं गाधासहस्र मुनेः ॥ 
+500 
+नवम शतक 
+ललितसर नामा कोमला दिव्यभावा जयतु जगति टीका मे७त्र कर्णाटवाण्या । शठरिपुमुनिगाधा दिव्य साहस्रमाला- निवृत्तिरमृतपूर्णा लोकसविनीयम् ॥ 
+* 
+सहस्रगाधारत्नावल्याख्या व्याख्या मा कृता । गोर्वाणी ! शतकं तत्र व्याख्यातं नवमं शुभम् ॥ मम श्रीकल्कि सिंहस्य भक्ता भगवतो हरेः । शठारिवत्‌ स्वयं भोग्याः परमानन्द माप्पुयुः ॥ 
+इन्तु श्री शठारिमुनिवर् विरचितवाद तिरुवायॊटियॆम्ब 
+सुप्रसिद्धवाद सहस्रगाधात्मक- द्राविड दिव्य प्रबद्धद ललित सरणियॆम्ब कर्णाटभाषाटीकॆयोळ् नवमशतकद व्याख्यानवु इल्लिगॆ समूर्णवागिदॆ. 
+श्रीमते शठकोपाय नन श्रीमते कलिसिंहाय भगवते नमः 
+मक्कळं कलिसिंहाय श्रीमते परमात्मने । श्री शठारिमुनीनाय ! सर्वॆषामस्तु मळम् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) Even the end-song partakes of the character of the other songs, in this decad, couched, as it is, in the form of an address (advice) to the men around. It can also be interpreted as conveying the benefit accruing by dint of singing these ten songs, namely, attainment of the Lord’s blissful feet. Those who sing, tunefully and with ecstatic devotion, these ten songs in adoration of Lord Śourirājaṉ [Śaurirāja/Śaurirājan?], enshrined in Tirukkaṇṇapuram, will have their sins eradicated, root and branch and attain His glorious feet. These mellifluous songs, like unto fragrant flowers, are so sweet that they hold out an irresistible fascination even to the non-zealous and unfriendly ones, if they did but once recite them.
+
+\(ii\) It was the superabundant grace of Lord Kṛṣṇa, that impelled Him to restate through His Song Celestial, the central teachings of the Upaniṣads, for the benefit of the different grades of mankind in varying stages of evolution. Even so, Saint Nammāḻvār, well on the verge of entry into the destined land, the Heaven, would not rest on his oars but address the worldlings, out of deep compassion, with an eye on the spiritual uplift of one and all. He has indeed a recipe to suit every taste, seeing that men’s tastes differ according to their calibre and equipment—vide aphorism 227 of Ācārya Hṛdayam.
+
+## Retrospective Summary
+(9-1): Love unto the Godly men, dwelt upon, in the concluding decad of the eighth Centum, is automatically carried over to all those closely associated with them and the love so generated reverts to the Lord, as the One loved and revered by the devotees. And so, the Āḻvār illustrates copiously and in a telling manner, *in the opening decad of this centum*, the utter futility of our hanging on to the earthly relations and all else except the Supreme Lord Who alone is our Eternal Saviour and Sole Sustainer under all circumstances. The miserable hollowness of the ephemeral bonds of the earthly relations and associates, the veritable parasites, is exposed by the Āḻvār in all its nakedness. This decad is said to be in benedictive adoration of Mathurā, in Uttara Pradesh, in view of the frequent references to that holy centre, hallowed by its association with Vāmana and Kṛṣṇa; it was also the capital of the kingdom, ruled by Śatrugṇa, Lord Rāma’s youngest brother;
+
+(9-2); With the awareness that the Lord stays in His worshippable (Iconic) Form in Tiruppuḷiṅkuṭi in order to extend to His votaries all the benefits which they could expect from their earthly relations, the Āḻvār now proceeds (mentally of course) to that holy centre, eager to become the recipient of the Lord’s love and attention. But then, the Lord remained unresponsive and yet, it did not detract from the Āḻvār’s immense faith in Him, as his all. What agitated the Āḻvār’s mind was the manner in which the Lord was reclining in the holy centre without changing sides, even once, by way of adjustment. Closetted with the Lord, in the shrine, the Āḻvār pleads with Him privately, *in the second decad*, that He should deign to move about, come forward a few paces, in the company of His Divine Consorts, greet him with His bewitching smiles and so on;
+
+[Meaning apart, the diction of this decad (original text) is such as to melt even stony hearts. Those of us, who get caught up in the bewildering complexities of life, will do well to chant this decad and feel relieved and refreshed. How soothing are these verses indeed!]
+
+(9-3): In the second decad, the Āḻvār fervently prayed that the Lord be pleased to turn His sweet glances on him, grant audience to him and the denizens of all the three worlds, remaining in a seated posture, beckon him or come down to him and permit him to stroke His lovely pair of feet and so on. The Lord, however, focussed his attention on the fundamental relationship that subsists between them, which hardly affords any scope for such entreaties by him and much less, for the grief that results from the Lord’s apparent non-compliance. The basic fact of the Lord being Nārāyaṇa, in whom all things and beings inhere and who abides in all, reduces all things and beings to the abject position of mere bodies unto the Life within, dominating, directing and supporting them. Consoled thus by the Lord, in quite a convincing manner, the Saint regains his composure and gives vent, *in the third decad*, to his rapturous admiration of Lord Nārāyaṇa, as our Sole Benefactor, His great concern for His subjects and loving condescension;
+
+(9-4): Keen to maintain His reputation as the repository of the auspicious qualities of tender solicitude, etc., denoted by His name, Nārāyanā [Nārāyaṇa], (which come to the fore through the irresistible spell cast on Him by Goddess Mahālakṣmī) the Lord presented Himself to the Āḻvār. Overjoyed by the Lord’s presence (mental vḻsion), the Āḻvār gives vent, *in the fourth decad*, to his gratitude for the Lord having pressed him into service and got these hymns sung by him, for the edification of the pious. “What a bliss and that too, bestowed on a single individual!” is how the Āḻvār revolves in his mind;
+
+(9-5): In the eighth song of the fourth decad, the Āḻvār referred to his having got the vision of Lord Kṛṣṇa, a by-gone Avatāra. This led him to the desire for external perception of the Lord as well, without being confined to a mere mental vision. It did not, however, materialise; worn out by dejection, due to this apparent desertion by the Lord, the Āḻvār tried to divert his mind by seeking the fellowship of things around, bearing the Lord’s likeness. But the very things, chosen for diversion, served only as incentives to remind the Āḻvār, all the more, about the Lord and thus torment him. We see the Āḻvār, *in the fifth decad*, in the plight of a female-lover, separated from the Lord after their erstwhile union, trying to sustain herself in the sweet environments of a lovely garden. But there, the warbling koel and the blue peacock remind the forlorn lover of the Lord’s sweet accents and charming complexion and she at once concludes that the Lord has set these creatures on her, just to make her collapse, pining for Him. She, therefore, asks them why they are at such great pains to put an end to her life which she would as well part with, at her own volition. Even so, the Nāyaki manages to pull through, recounting, in this decad, the Lord’s auspicious traits;
+
+(9-6): It was only the absorbing recollection of the immensity of the Lord’s love, during their erstwhile union, experienced in the seventh decad of the eighth centum, that warmed up the Āḻvār. *In the sixth decad of this Centum*, the Āḻvār lauds the glory and greatness of the Deity enshrined in the pilgrim centre, called Tirukkāṭkarai (Kerala State), who kindled, in the Āḻvār, this kind of reminiscence and made him revert to the exhilarating mental state, as in VIĪI-7;
+
+(9-7): While in a reminiscent mood, as in the sixth decad, the Āḻvār developed once more a deep yearning for direct perception of the Lord. This led him on to send emissaries, *in the seventh decad*, to the Lord in His Iconic Form at Tirumūḻikkaḷam (Kerala State), the accent resting on His enchanting beauty. Put briefly, the message, to be conveyed by the birds to the Lord, is:
+
+“Oh, Sire, enshrined as you are, in Tirumūḻikkaḷam, You seem to have got completely absorbed in the company of your Consorts and proximate attendants, to the exclusion of poor Parāṅkuśa Nāyakī. Alas! the Nāyakī, enthralled by your exquisite beauty, can hardly brook separation from you, any longer. Please take note of this fact and do hasten to her”.
+
+[*Note*: This is the last of the four decads in which messages were despatched to the Lord at different destinations, by the Alvar, figuratively transformed as a forlorn female lover, *the other three* being 1-4, VI-1 and VI-8],
+
+(9-8): The Āḻvār could hardly contain the effervescence of God-love in him and patiently await the return of the emissaries sent by him to the Lord, in the seventh decad. And so, he tried to sustain himself by meeting the Lord, enshrined in Tirunāvāy (Kerala State). But, in his present state of desolation and debility, he could not make the trip to that pilgrim centre. The next best he could do, under the circumstances, was to meditate on the Lord at Tirunāvāy, right from where he was. This is precisely what he does *in the eighth decad*;
+
+(9-9): It is evening when the cool, southerly breeze wafts the sweet fragrance of the jasmine, in full bloom and the lovely Moon is up in the sky. And then, there is the roaring of the sea, the tuneful cooing of the warbling birds, the distant sound of the bugle and a host of other things, which make that part of the day highly delectable. But all these normal instruments of happiness affect the frustrated Āḻvār adversely, as he could not gain access to Tirunāvāy, much as he longed for. And so, *in the ninth decad*, the Āḻvār experiences the pangs of separation, undergone by the Gopīs (Shepherd damsels), during those evenings, when Kṛṣṇa was a little late in returning home after tending the grazing cattle, by day. On certain evenings, Kṛṣṇa would retum at the head of the cattle, sounding the bugle, while, on other days, he would allow the cattle to go ahead and then walk behind them. Even that little prolongation of Kṛṣṇa’s absence, in the latter case, upset the Gopīs who suffered the anguish of an age. The Āḻvār is found, in this decad, experiencing singly all those pangs of Gopīs in the above context;
+
+(9-10): Seeing the Āḻvār in dire distress, the Lord placated him by saying that He has come all the way from Heaven to near-by Tirukkaṇṇa-puram only for his sake and that He will surely accomplish his desire, at the end of his current span of life. Thus placated, the Āḻvār gives vent to his joy, *in the concluding decad oj this centum*. With his characteristic compassion for the sorrowing mankind, sunk deep in the ocean of Saṃsāra, he preaches unto them the path of loving surrender to the Lord who is easily accessible to one and all at the holy Tirukkaṇṇapuram, bent upon retrieving the votaries and assures them that even the mere mention of the name of that holy centre shall rid them of all, their sins and miseries.
 </details>
 </details>

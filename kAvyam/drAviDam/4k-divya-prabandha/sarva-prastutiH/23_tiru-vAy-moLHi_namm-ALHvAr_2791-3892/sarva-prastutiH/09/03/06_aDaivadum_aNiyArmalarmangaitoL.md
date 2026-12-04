@@ -31,6 +31,19 @@ who churned the milky ocean and took its nectar.
 
 तावरॆय हूविनल्लि यावागलू वासिसुव चिरयौव्वनॆयाद लक्ष्मीदेविय आभरणगळिन्द अलङ्कृतवाद तोळुगळन्ने नम्मस्वामियु आश्रयिसिरुमदु. अमगळन्नु तन्न तलॆदिम्बागि माडि कॊण्डु मलगिरुमदु. अवनिगॆ विरोधिगळागिरुव राक्षसरॊडनॆ घोरवाद युद्धगळन्नु अवनु यावागलू माडुत्तले इरुत्तानॆ. इदन्नुबिट्टरॆ, अवनुमाडिद इन्नॊन्दु अद्भुतवाद कृत्यवॆन्द रॆ, क्षीरसमुद्रवन्नु कडॆदुदु. हीगॆ लक्ष्मीदेविय विषयदल्लि स्वामियु प्रीतियुळ्ळवनागिरुवं तॆये नन्न मनवू अवनन्नु अनुभविसुमदरिन्दले शान्तियन्नु हॊन्दिरुमदु. ऎलै मनवे\! नीनु अवनन्नु बिडदे धानिसुत्तिरु.” ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+बाहुद्वये च सकलाभरणाञ्चिते श्री- देव्याश्च सङ्गम इहास्य निशाटनाशः । क्षीराम्बुधेश्च मथनं त्वमृतार्थमित्ये- वैतद्विचिन्त्य निरतं मम चित्तमस्मिम् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Thaws down my mind fully, steeped in contemplation  
+Of the Lord’s dalliance with His bejewelled spouse, lotus-born,  
+His encounters fierce with Acurars and His churning the ocean  
+To grant unto Devas, ambrosia, out of deep compassion.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३७०० - ०६</summary>
@@ -56,7 +69,7 @@ who churned the milky ocean and took its nectar.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
 
@@ -74,6 +87,7 @@ who churned the milky ocean and took its nectar.
 [^3_6_4]: (मूलग्रन्थे अस्य विवरणं नास्ति)
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
 
@@ -81,7 +95,6 @@ who churned the milky ocean and took its nectar.
 
 + भगवान्, सौन्दर्य से परिपूर्ण श्रीमहालक्ष्मी के भुजाओं का गाढ़ आलिंगन और क्रूर युद्ध करने वाले असुरों के मरण का उपाय चिन्तन तथा अमृत के लिए समुद्र का मथन करने वाले भगवान् के विषय में ही मेरा मन एकप्रकार से शिथिल (विह्वल) हो रहा है ॥ ६ ॥
 
-</details>
 </details>
 </details>
 
@@ -120,5 +133,17 @@ who churned the milky ocean and took its nectar.
 आबरणङ्गळुक्कु आबरणमाय् अऴगु निऱैन्द अलर्मेल्मङ्गैयिऩ् तिरुत्तोळ्गळाल् ताऩ् ऎप्पोदुम् अणैयप्पॆऱवेण्डुमॆऩ्ऱु, 'तम् त्रुष्ट्वा सत्रुहन्दारम् महर्षीणाम् सुगावहम् | पबूव ह्रुष्टा वैदेहि पर्दारम् परिषस्वजे' ऎऩ्गिऱ अवळ् निलैयै युणर्न्दु अदऱ्काग ऎप्पोदुम् असुरर्गळोडु कडुमैयाऩ पोर्गळैच् चॆय्गिऱाऩ्। अदऩ्मूलम् आच्रिदर्गळुक्कॆल्लाम् मऩोरदङ्गळैप् पूर्त्ति सॆय्गिऱाऩ्। तेवर्गळुक्कुक् कडलैक् कडैन्दु अमुदम् अळित्तदऱ्कु ऒप्पागुम् ऒव्वॊरु नऩ्मैयुम्। इव्वळवु पाडुबडुगिऩ्ऱ अवऩदु कुणङ्गळै निऩैक्कुम्बोदु, अवऩ् तेवर्गळुक्कु अमुदमळिक्क मुयऩ्ऱबडियाल् ताऩे अमुदुक्कुम् इऩ्ऩमुदाऩ पिराट्टियै अवऩ् वल्लबऩाऩदाले नमक्कु इऩि ऒरु कुऱैयुमिल्लैयॆऩ्ऱु मऩम् तेऱि, पॆरुङ्गडल् उडैप्पॆडुत्तुप् पार्मुऴुदुम् परविऩाऱ्पोल् अवऩुडैय स्वरूबरूब कुणङ्गळिलॆङ्गुम् ऎऩ् मऩम् परवि निऱैन्ददु। इऩिच्चोरादॆऩ्ऱबडि।  
 अडैवदु मुदलाऩ क्रियैगळुक्कु ऎम्बॆरुमाऩ् ऎऴुवा यॆऩ्बदु सॊल्लामले विळङ्गुमागैयाल् उडैवदुम् ऎऩ्बदऱ्कुमट्टुम् ऎऩ्मऩमॆऩ्ऱु तऩिये ऎऴुवायै यरुळिऩार्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र मलर्‌मज्पद्मवासिनियाद लक्ष्मीदेविय, अणि आर्- आभरणगळिन्द भरितवाद, तोळ् – तोळुगळन्न, अडै वदुम् आश्रयिसोणवू, अशुर‌ु - राक्षसरिगॆ, वॆन पोरि कळे - क्रूर वाद युद्धगळन्ने, मिडैवदु- उण्टुमाडि अवरन्नु नाशपडिसु वुदू, कडलु४ - समुद्रदल्लि, अमुदम् कडॆदु – अमृतवु उण्टागुवन्तॆ मथन माडुवुदु, ( इवुगळन्नॆल्ला निर्वहिसिद ) अव - आ स्वामिगॆ, ऎ९ - नन्न, मन – मनस्सु, ऒरुब्बाकवे - बिडदॆ स्थिरवागि, उद्भवदुम्-(शिथिलवागि) वश्यवागिदॆ.
+
+ता॥ पद्मवासिनियाद लक्ष्मीदेविय दिव्याभरणभूषितवाद तोळुगळन्ने आश्रयिसोणवू, राक्षसध्वंसकवाद घोरयुद्ध गळन्नु माडोणवू, समुद्रदल्लि अमृतवन्नु कडॆदु देवतॆगळिगॆ हञ्चोणवू इवुगळन्नॆल्ला माडिद नम्म स्वामिगे नन्न मनस्सु ऎन्दिगू वश्यवागिदॆ.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+The Āḻvār’s mind having responded to his appeal exceedingly well, he now describes its ecstatic reactions, in the course of its contemplation of the Lord’s glorious deeds and auspicious traits. The Āḻvār’s mind thaws down, as it dwells on the Lord’s tender solicitude even for the selfish and self-centred Devas and the enormous pains He had taken to churn the ocean and secure for them the ambrosia, longed for by them. According to Nampiḷḷai, it looks as if the Lord churned the Milk-ocean, just to churn the minds of devotees of the Āḻvār’s calibre and intensify their God-love.
 </details>
 </details>

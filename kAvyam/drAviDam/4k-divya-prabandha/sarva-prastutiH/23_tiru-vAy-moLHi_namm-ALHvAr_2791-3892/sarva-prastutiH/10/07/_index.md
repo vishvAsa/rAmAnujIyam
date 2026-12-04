@@ -4,6 +4,14 @@ title = "+०७ शॆञ्जॊर्कविगाळ्\\!"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+अत्याश्चर्यस्वभावात् हृदयगततया स्वस्तुतौ प्रेरकत्वात्  
+स्वामित्वात् सर्वभूतान्तरनुगततया स्वस्तुतौ कर्तृभावात् ।  
+आपद्बन्धुत्वयोगाद् बहुविधसविधस्थानवत्त्वेन देवः  
+श्रीमानत्यादरः स्यात् स्वजनपरिकरेष्वित्यथो सञ्जगाद ॥ (10-7) 120
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 अस्मिन् उपैम्य् अमुम् इति स्वशरीरलोल-  
@@ -14,7 +22,7 @@ title = "+०७ शॆञ्जॊर्कविगाळ्\\!"
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००, प्रवेशम्)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ७</summary>
 
@@ -43,6 +51,7 @@ title = "+०७ शॆञ्जॊर्कविगाळ्\\!"
 [^7_1_10]: परत्वे ।
 [^7_1_11]: जीवितुम् अपेक्षावन्तः ।
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ७</summary>
 
@@ -54,5 +63,13 @@ title = "+०७ शॆञ्जॊर्कविगाळ्\\!"
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+We saw the Āḻvār bursting with joy in the last decad. The Lord, Who stuck fast to the Āḻvār’s heart, would now want to get hold of the Āḻvār’s entire physical frame, limb by limb, like unto the flies swarming, in and around the jack-fruit. Well, what is the Lord’s fascination for this elemental body, which the gnostics (Jñānis) have no hesitation in condemning as foul and are ready to give up, any moment? The sweet aroma of spiritual awakening, emanating from the Jñāni’s body is indeed very pleasing to the Lord, Who, therefore, covets him and adores him, in that mortal frame, with all its dirt and stench, like unto the erotic lover doting on the body of his beloved, unmindful of its drawbacks. Do not the ladies wear, on their locks, the fragrant root, dug out of the earth, without shaking off the earthen particles of dust, lest it should diminish the fragrance?
+
+In the case of the Āḻvār, the Lord bore unlimited love for him and He was even thinking in terms of lifting him up to heaven, with this very body. The Āḻvār, who got scent of this extraordinary thinking on the part of the Lord, even apprehended that the prolongation of his stay in this abode, in his material body, might be due to the misplaced affection of the Lord for his physical frame. The Āḻvār, therefore, realised the imperative need of his disabusing the Lord of his notions, in this regard. As a matter of fact, the Āḻvār is now free to dictate terms to the Lord in accordance with the latter’s ardent desire to serve the former. The Āḻvār could, therefore, advise the Lord to do certain things and desist from doing certain other things. In the latter category would fall the Lord’s contemplated move to lift the Āḻvār bodily to Heaven. Cornered thus, the Lord abandoned His over-ambitious project, submitting to the Āḻvār’s will. That the Sovereign Lord should desist from putting through His cherished desires, purely in deference to the Āḻvār’s mandatory injunction, excites the Āḻvār’s admiration of the Lord’s amazing simplicity and tender solicitude, ail the more. Literally lost in contemplation of these extraordinary traits of the Lord, the Āḻvār could regain his normal composure only after quite some length of time. Therefore it is, he puts others on their guard in this decad, lest they should also fare likewise, meditating on the Lord’s amazing simplicity and loving condescension. This is just like men who have struggled through deep waters and got ashore, cautioning others wading through the waters against the treacherous pit-falls which they would do well to avoid, thus placing before others the benefit of their own experience. Actually, the Āḻvār is warning likeminded poets, steeped in the selfless enjoyment of the Lord’s auspicious traits, not to get involved in these enthralling traits of the Lord but just skip over them, lest they should also be ensnared and get bogged down, as he did.
+
+The Lord, who exhibited such a great predilection for the Āḻvār’s physical frame, is depicted, in this decad, as the One enshrined in Tirumāliruñcōlai (in Tamil Nāḍu). Omniscient though, the Lord’s love for the Jñāni is so deep and intense that He dotes on the physical frame of the Jñāni, which the latter detests, as foul and despicable. The Lord has to be weaned away from His misplaced blandishment of the Jñāni’s body by the latter’s stern advice to desist from it, seeing that it is made up of the elements and is full of dirt and stench and the Lord shall not, therefore, defile and desecrate the exalted Heaven by introducing therein his physical body, vide aphorism 185 of ‘Ācārya Hṛdayam’, characterising the Lord at Tirumāliruñcōlai as the one doting on the the Jñāni’s despicable body.
 </details>
 </details>

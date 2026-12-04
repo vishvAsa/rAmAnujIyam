@@ -34,6 +34,25 @@ and everything above and below it.
 
 लोकदल्लिरुववरे\! निमगॆ बन्धुगळु ऎन्दु नीम मनदल्लि नॆनॆदुकॊण्डिरुव पत्नी, पुत्र रु, बन्धुगळु मत्तु इतर ऎल्लसम्बन्धिकरू, ज्ञातिगळू, माम, चिक्कप्प, दॊड्डप्प, मुन्ताद ऎल्ल रू, स्नेहितरु, निम्मकैयल्लि हणविरुववरॆगू मात्र निम्मबळि सुळियुत्तिद्दु नन्तर निम्मिन्द दूर वागुवरु. अवरिगॆल्ल निम्मविषयदल्लि कॊञ्चवू प्रीति, अक्करॆइल्ल. आद्दरिन्द ऎण्टुदिक्कुगळल्लू हर डिरुव कॆळगिन ऎल्ललोकगळन्नू, मेलिन ऎल्ललोकगळन्नू ऒन्दन्नू बिडदन्तॆ, प्रळय कालदल्लि भक्षिसि, तन्नहॊट्टॆयल्लिट्टु रक्षिसुव स्वामिगॆ कैङ्कर्यवन्नु माडलु मुन्दॆबन्नि. हागॆ माडिदरॆ मात्र, नाम उज्जीविसबहुदु, उद्धारवागबहुदु. अदन्नुबिट्टु, अवनन्नु बिट्टु बेरॆ जॊतॆ, बेरॆ सहाय नमगिल्ल. इदे सत्य काणिरि”. ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+मुनीन्द्रः । )  
+क्षेत्रैश्श्रीताम्रपर्णी-तटसलिलयुतैर्भास्वरे श्रीपुलिङ्गु-  
+व्याख्ये श्रीदिव्यदेशे शयित! तब कृपां प्राप्य लक्ष्म्याश्च देव्याः ।  
+२१२  
+सहस्रगाथारत्नावली ।  
+देवागारे च सम्मार्जनमपि सुचिरात्किङ्करत्वं च सर्वे प्राप्तानां भक्तिभाजां वद किमपि वचोऽस्माकमाढ्यैः कटाक्षैः ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Neither the wife by you acquired nor the sons unto you born  
+Nor your other relations and friends shall for you entertain  
+Love other than that rooted in lucre; lies indeed your salvation  
+In being the vassal of the Benefactor great, Who gulped down  
+Things, one and all, that lay in all the ten directions.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३६७३ - ०१</summary>
@@ -59,7 +78,7 @@ and everything above and below it.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
 
@@ -82,6 +101,7 @@ and everything above and below it.
 [^363_5]: विना - इति मूले ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
 
@@ -89,7 +109,6 @@ and everything above and below it.
 
 + बन्धुरूप में स्वीकृत स्त्री, पुत्र, रिस्तेदार, कुटुम्बी और मित्र - भृत्य इत्यादि सभी हाथ में धन देखते समय ही स्नेह करते हैं, अन्य समय में कुछ भी प्रेम नहीं है, अथवा, आँख के सामने प्रेम करते हैं- इतना ही है, परोक्ष में कुछ भी प्रेम नहीं है । आठ दिशायें, नीचे और ऊपर अर्थात् दस दिशाओं में विद्यमान समस्त चेतनाचेतन पदार्थों को निगलने वाले (प्रलय के समय उदर में सुरक्षित रखने वाले) महान् उपकारक सर्वेश्वर का दास बनकर आत्मकल्याण करना चाहिए; उनको छोड़कर कोई दूसरा हमारा सहायक नहीं है, विचार कर देखो ॥ १ ॥
 
-</details>
 </details>
 </details>
 
@@ -138,5 +157,23 @@ and everything above and below it.
 ऎङ्गो पिऱन्द स्तिरीयै ऎप्पडियो नाम् ऒरे आत्मावाग, तऩक्कुत् ताऩ् अऩुगूलमायिरुप्पदुबोल् तुणैयागक् कॊळ्ळुगिऱोम्। अदऩ् मूलम् मक्कळ् पन्दुक्कळ् ज्ञादिगळॆऩप् पलर् तुणैयागक् कॊळ्ळप्पडुगिऱार्गळ्। उण्मैयिल् इप्पडि उऱविरामऱ्पोऩालुम् पलबडि नॆरुङ्गुवदाल् पिऱरुम् इवर्गळुक्कु समरागवे तुणैयागक् कॊळ्ळप्पडलाम्। इवर्गळॆल्लारुम् उण्मैयिल् नम्मिडम् कादलुळ्ळवरा ऎऩ्बदै समयङ्गळिल् नऩ्गु कवऩिक्क वेण्डुम्। कादलऱ्ऱवरॆऩ्ऱुम्, नम्मिडम् अवर्गळुक्कु वेण्डुम् सरक्कु एदो इरुप्पदाल् अदऩैप् पॆऱ उऱवु अबिनयम् सॆय्गिऱार्गळॆऩ्ऱुम् नऩ्ऱाग विळङ्गुम्। एऩ् कादलऱ्ऱवर्गळिडम् कादल् वैक्कवेण्डुम् ? अवर्गळ् तुणैयागक् कूडुमळविऱ् कूड तुणैयागादबोदु अवर्गळै विडुवदे नलम्। सर्व पन्दुवावाऩ् सर्वेच्वरऩे। अवऩ् पक्षबादमिऩ्ऱि ऎल्ला तिक्किलिरुप्पारैयुम्, यारुम् अऱिन्दु वेण्डाद पोदुम् वयिऱ्ऱिल् वैत्तुक् काक्किऱाऩ्। अवऩुक्के नाम् तॊण्डु सॆय्दु उवप्पोम्। मऱ्ऱवर् तुऩैयाग माट्टिलरॆऩवुमऱिग।  
 कॊण्ड ऎऩ्बदै पॆण्डिर् ऎऩ्बदोडु मट्टुम् सेर्त्तु पणम् मुदलियऩ अळित्तुक् कॊळ्ळप्पट्ट मऩैवि ऎऩवुम् उरैप्पर्। पन्दुक्कळाग निऩैक्कप्पट्ट ऎऩ्ऱ पॊरुळदाय् ऎल्लावऱ्ऱिऱ्कुम् विसेषण मॆऩ्बदु सर्व सम्मदम्। कीदैयिल् स्पर्सज मॆऩ्ऱुम् सङ्गल्प्प प्रबवमॆऩ्ऱुम् इरुवगै कामङ्गळ् कूऱप् पॆऱ्ऱऩ। सीदोष्णादिगळ् मुदल् वगुप्पागुम्। नम्मुडैयऩवाग नामाग निऩैत्तु अबिमाऩिक्कप्पट्ट पार्या पुत्रादिगळ् इरण्डाम् वगुप्पागुम्। इन्द वगुप्पैक् कुऱिप्पदागुम् कॊण्ड ऎऩ्ऱ सॊल् ऎऩ्ऩलाम्। कण्डदोडु पट्टदु। नेरिल् काणुम्बोदु स्नेहिप्पदु, कैयिल् पॊरुळ् कॊळ्ळविरुप् पदैक् कण्डबोदु स्नेहिप्पदु ऎऩ उरैप्पर्। स्नेहमिरामल् उडऩ्बडुवदैयुम्, पट्ट तॆऩ्ऩलाम्, उरैगारर् करुत्तु इदु। कादल् मऱ्ऱु। सिऩेगमुम् त्वेषमुम् ऎऩ्बर्। सिऩेगमुम् अदुक्कु अडियाऩ पन्दमुम् ऎऩ्ऱदु इ-पडि। त्वेषम् पोल् स्नेहमुमिल्लैयॆऩ्ऱु करुत्तु उरैप्पर्। उळ्ळे त्वेषम् इरुन्दालुम् इरुक्कलाम्। अदै इङ्गुक् कॊळ्ळवो तळ्ळवो अवसियमिल्लै। इरण्डावदु उरै तगुम्। स्नेहत्तिऱ्कु वेण्डिय उरिमै सर्व स्वामियाऩ ऎम्बॆरुमाऩुक्कु उण्डु; अवर्गळुक्कु इल्लै, आदलिऩ्। कादल् मऱ्ऱु - ऒळबादिगमाऩ कादलऩ्ऱि निरुबादिगमाऩ कादलिल्लै। अदऱ्काऩ उरिमै साच्वदमाग इल्लैयागैयालॆऩवुमाम्। ऎण् तिसैयुम् इत्यादि। सिऱिदु इरुप्पिऩुम् ऎल्लाम् अऴियुम्बोदु अवर्गळुम् अऴिगिऩ्ऱवर्गळागैयाले ऎऩ् सॆय्वर्। उण्ड पिराऩ् ऎऩ्बदऱ्कु नमक्कु तेहत्तैविट्टुप् पिरित्तलै अवऩ् निऩैत्तबोदु पॆण्डिर् मुदलाऩार् ऎव्वळवु कादलुळ्ळवरा यिऩुम् ऎऩ्ऩ सॆय्यमुडियुम्। इप्पडि अऴियुम् इडत्तिल् इरुन्दु नाम् ऎदऱ्कुप् पडवेण्डुम्। ऎल्लावऱ्ऱैयुम् अऴित्तुप् पिऱगुम् निलैयायुळ्ळवऩै विट्टु स्त्तिरमागादवर्गळैत् तुणैयाग वैप्पदुदाऩ् ऎदऱ्काग? आगैयाल् उय्यत् तॊण्डरागुग ऎऩवुम् करुत्तागुम्। तॊण्डरोमाय्। नीङ्गळ् तॊण्डर्गळायॆऩ्ऱु अवर्गळैमट्टुम् सॊल्लामल् तम्मैयुम् सेर्त्तु, तॊण्डराऩ, नामॆऩ्ऱदु तम्मोडु अवर्गळै सममाग अबिमाऩित्तिरुप्पदाले। नीङ्गळ् तॊण्डरागादबोदु नाऩ् उय्न्दुम् उय्न्दवऩाग ऎऩ्ऩैक् कॊळ्ळ माट्टेऩॆऩ्ऱु तॆरिविक्कवुमाम्। अवऩुक्कुत् तॊण्डरागामल् उय्यवागादागैयालुम् तॊण्डु सॆय्यवेण्डुमॆऩ्गिऱार् अल्लाल् इल्लै कण्डीर् तुणैये ऎऩ्ऱु
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति कॊण्ण नम्मिन्द आ०गीकरिसल्पट्ट, पॆण्‌‌-पत्निजनरू, मक्कळ्- पुत्रि पुत्र, उखार्-समृनिगळू, शुखन्त्रवर्-बन्नु गळू, रुम्- इतररू, कण्ण दोडु(नम्म कैयल्लि) प्रयोजनवु इद्दाग, पट्टदु अल्लाल्-आश्रयिसुत्तारल्लदॆ, मयादुम्- बेरॆ याव विधदल्लू स्वल्पवू, कादल् इ-स्नेहवळ्ळवरल्ल. (आदुदरिन्द) ऎण् दिशैयुम्-ऎण्टु दिक्कुगळॊडनॆ कूडिद, कीम्-अधोलोक गळन्नू, मेलुम् - र्ऊलोकगळन्नू, मुखवु - मत्तू समस्त लोकगळन्नू, उण्ण-भक्षिसिद, पिर्रा-महोपकारकनाद स्वामिगॆ, तॊण्ण रोमा - (नावु) दासभूतरागि, उय्यल् अल्लाल्-उद्बविसबेके हॊरतु, इतुण्णॆ-बेरॆ नमगॆ सहाय भूतरे इल्ल. कण्णी-नोडिरि.
+
+ता॥ पद्मपुत्रादि बन्नु परिवारगळु नम्म कैयल्लि द्रव्यविद्दाग बन्दु आश्रयिसुत्तारल्लदॆ वास्तववाद प्रीतियुळ्ळवरल्ल. आदुदरिन्द सर्वलोकेश्वरनाद स्वामिय दासभूतरागिये नावु उद्बविस बेकु ; बेरॆ रक्षणवे इल्ल.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) Addressing the men of this world, the Saint impresses upon them that they need hardly deceive themselves by lavishing their misplaced affections on the earthly relations, who are not of real consequence and that they will do well to lean, instead, on the Supreme Lord, in view of the inviolable, eternal bond between them and Him. The Āḻvār does not mince matters and points out that one’s wife and children are but goods purchased. So much of the man’s heart twines round these goods that he would not mind turning his aged parents out, into the streets, in beggar’s rags.
+
+Regarding the acquisition of a wife, the following story, related by an eminent discourser, is indeed very interesting and instructive:
+
+A brahmin youth ran about here and there, begging for money with which he could buy a wife. In the course of his wanderings, he reached a big city, where, unfortunately, he fell seriously ill. He had, no doubt, collected a few hundreds of rupees which served to boost up his hopes of soon getting a lady to his side. But the sickness gained ground and the poor fellow was on his death-bed, writhing in agony. When the sympathetic neighbours gathered round him and enquired of him what ailed him, he cried out: “What a pity! 1 have not been blessed with a beautiful young woman, draped in finery, standing by my pillow and cooling my burning brow with her sweet tears, at this dying moment.”
+
+\(ii\) That the Lord is our Eternal Relation and unfailing Protector is brought out by the manner in which He sustained, unasked and unsolicited, all things and beings, in His stomach, during the Deluge, so that they may not be swept off by the terrific waters. Our salvation, sure and certain, therefore, lies in the recognition of our essential nature, namely, being at the sole disposal of the Supreme Lord, as His exclusive vassal.
 </details>
 </details>

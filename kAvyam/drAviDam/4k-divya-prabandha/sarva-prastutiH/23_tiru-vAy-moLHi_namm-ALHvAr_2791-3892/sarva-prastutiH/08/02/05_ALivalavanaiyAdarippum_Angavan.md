@@ -35,6 +35,23 @@ who plays sweet music on his flute.”
 
 अनादियाद, जगत्तिगे हळॆयवनाद, सुन्दरवाद कान्तियिन्द कूडिद, ऎल्लदक्कू कारण नाद आदिपुपुरुषनन्नु नानुआसॆपडुमदन्नु नीवॆल्ल बल्लिरष्टे. सखियरे\! अवनु ऒन्दॊन्दु कल्प दल्लू ऒन्दॊन्दु युगदल्लू रूपगळन्नु ताळिदवनु. अवनु इन्थवने ऎन्दु अरियलु यारिन्द लू साध्यवागदु. तन्नन्नु आश्रयिसि बन्दवरन्नु तन्न वशमाडिकॊळ्ळुव उपायगळन्नु तिळिदवनु. कान्तिऎन्दरॆ तेजस्सु, वीर्य, शक्ति सौशील्य मुन्ताद अनेक सद्गुणगळुळ्ळ अवनु तन्न बलगैयल्लि चक्रवन्नु हिडिदवनु. अन्थवनन्नु नानु आसॆपडुमदु सहज. हागे अवनु ननगॊलिदु नन्नत्त बरुमदू आगाग नडॆयुत्तले इदॆ. सखियरे\! अवनन्नु आसॆपडुववरल्लि नानेनु मॊदलिनवळे? इदॆल्ल ऎष्टो जनर विषयदल्लू बहळ हिन्दिनिन्दलू नडॆयुत्तले बन्दिरुमदल्लवे? हीगिरुवाग नानु अवनन्नु आसॆपडुमदन्नु ऒप्पि नीम नन्न पक्षदल्लिरबेकल्लवे? अदुबिट्टु नानु माडुव कॆलस सरियल्ल. अवनु निनगॆ ऒलियलारनु ऎन्दु नन्नन्ने दूरुमदु सरिये?
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+याथार्थ्यात्परिशीलने स्वयमसौ सर्वेषु कल्पेष्वपि स्वैरं चैकविधो ऽप्रमेयमहिमा ज्योतिर्मयश्वादिमः । श्रीशं चक्रधरं तमेव हि भजे ! सोऽयं च मामागतो ! हे सख्यः ! किमितः परं बत ! वदाम्येषाऽस्म्यधन्या स्वयम् ||  
+ब. वोल्ले यम् शोदि-  
+तत्त्वं चेत्परिशील्यते ननु हरेस्तेजः परं भास्वरं वाचोऽतीतमहों ! खुरा अपि च ते भ्रान्ता न शक्तास्स्तुतौ । एवं चास्ति परत्वमस्य ! ननु मेऽहार्षीच्च कान्ति ! न मे हा ! दधातुलसीं सुमं धटपुरे सुप्तोऽद्य ! कुर्यां किमु ?
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Ye, mates, it would hardly be proper to say things harsh  
+About the Lord wielding the discus, the Primate of brilliance everlasting,  
+Of ultra-mundane origin, of wondrous deeds which the devotees enthral,  
+Whose glory even the most knowledgeable can’t fathom and comprehend,  
+However much and however long they might try to find;  
+’Tis nothing new for devotees to covet Him and for Him to respond.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३५७८ - ०५</summary>
@@ -60,7 +77,7 @@ who plays sweet music on his flute.”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
 
@@ -76,6 +93,7 @@ who plays sweet music on his flute.”
 शक्यस्योपायवतस् तेजः-शालिन आदेर् अनादि-सुन्दर-ज्योतिषः - सुदर्शन-दक्षिणस्य आदरणम् - तदा तस्यास्मद्-गृहागमनं च सर्वं, सख्यो ऽस्मद्-विषये सञ्जातं [[किनाभिधानं|किम्-अभिधानं]] किम् अत्र दुष्करम् । विलक्षण-वस्त्व् एव सुलभं भवति चेत्, आश्रयणम् उचितं वा त्याग उचितो वेत्य् आह ।। ५ ।।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
 
@@ -83,7 +101,6 @@ who plays sweet music on his flute.”
 
 + ठीक प्रकार से तत्त्व को जानने में समर्थ ज्ञानियों के द्वारा भी सर्वदा अर्थात् अनन्त काल तक, जानने का प्रयत्न करने पर भी ( उनका स्वरूप और स्वभाव ) ' ऐसा ही है' इस रूप में भी जानने में अशक्य, आगन्तुकों को वश करने के उपायों से युक्त तेजः प्रभृति असंख्येय कल्याण गुणों के आश्रय, जगत्कारण, नित्य असाधारण सुन्दर दिव्य मङ्गल विग्रह विशिष्ट, दक्षिण कर-कमल में चक्र धारण करने वाले भगवान् का आदर पूर्वक समाश्रयण ( सप्रेम भजन ) और उस दशा में उनका हमारे घर आना ( सुलभ हो जाना) तथा अपेक्षित वस्तु प्रदान करना यह मर्यादा, हमारे विषय में आरम्भ हो रहा है क्या ? अर्थात् हमारे अधीन है क्या ? विचार किये बिना, मुख में जो आ जाय उसे बोलना उचित है क्या ? ॥ ५ ॥
 
-</details>
 </details>
 </details>
 
@@ -129,5 +146,24 @@ who plays sweet music on his flute.”
 अनादियाऩ अऴगिय परञ्जोदियाऩ तिरुमेऩियोडे परमबदत्तिले विळङ्गुगिऩ्ऱवऩ् ऎत्तऩै अवदारङ्गळॆडुत्तु इङ्गे वन्दालुम् सुलबऩॆऩ्ऱु मुडिवुसॆय्य मुऩिवर्गळुम् मुऴुक्कालम् आराय्न्दुम् मुडिवु सॆय्यागादबडिक्केयाऩ सॆयल्गळुम् कुणङ्गळुमे निऱैन्दु अवऱ्ऱिऱ्के आदि कारणमाऩवऩॆऩ्ऱु नीङ्गळ् सॊल्लुगिऱीर्गळ्। नीङ्गळ् सॊल्लुगिऱबडि इप्पडियिरुक्कुमवऩैये नऩ्गु निऩैक्कुम्बोदु-तुर्लबऩ् पोऩ्ऱिरुन्दालुम् अवऩै आसैप्पडुवदुम्, अव्वासै विडादबडियिरुप्पिऩ् अवऩ् वन्दु कलन्दु कळिप्पदुम् नाम् मट्टु माराय्न्दिरुप्पवैयल्ल। ऎत्तऩैयो महाऩ्गळ् आदरित्तु अवऩैप् पॆऱ्ऱु विळङ्गियिरुक्किऱार्गळ्। आगैयाल् अवऩै अडैयवागादॆऩ्ऱु सॊल्वदु सरियऩ्ऱु। आगिलुम् उङ्गळुक्कु तॆरिन्दिरुन्दुम् एदो अबिमाऩत्ताल् इत्तगैय वार्त्तै वरुगिऱदु। आगैयाल् नाऩ् इळैक्केऩ् ऎऩ्ऱबडि।  
 नम्मुडैयमेदाऩ्। उडैयम् ऎऩ्बदु तऩ्मै पऩ्मैविगुदि। उडैय वरागिऱोम्। नाम्दाऩ् उडैयवरागिऱोमो, इल्लै वॆगुगालमाय् ऎल्लोरुम् अऱिन्दिरुक्किऩ्ऱऩर् ऎऩ्ऱबडि। नम् ऎऩ्बदऱ्कु नामॆऩ्ऱ पॊरुळिले मुडिवु। इऩि। उडै अम् ऎऩप्पिरित्तु, अम् असैयाय् नम् उडै-नमदु उडैमै ताऩो? इल्लैयॆऩ वुरैत्तल् तगुम्, इप्पोदु ताम् ऎऩ्ऩामल् ताऩ् ऎऩ्ऱ सॊल्लुम् पॊरुन्दिऱ्ऱु। सॊल्लुवदो इङ्गरियदु ताऩ्। नीङ्गळ् इदु विषयत्तिल् ऎदिर्त्तुच् चॊल्वदुम् ताऩ् अरियदो ऎऩ्ऱो, नीङ्गळ् सॊल्वदोवॆऩ्ऱाल् अरियदे, उङ्गळुक्के तगुम्, यारुम् सॊल्लार् ऎऩ्ऱो पॊरुळाम्। मेलीरडिगळिऩ् अन्वयम् पलविदमागक् कॊळ्ळप्पट्टदु आगरत्तिल् सॊऱ्कळ् उळ्ळबडि योजित्ताल्, 'नॆल्लैयञ्जोदि निऩैक्कुङ्गाल् नऩ्गुणर्वार्क्कुम् ऒरुवऩाग ऊऴिदोऱूऴि उणरलागा सूऴलुडैय सुडर् कॊळादियाग नीङ्गळ् सॊल्लुगिऱबडियागिलुम्' ऎऩ अन्वयित्तु आऴिवलवऩै इत्यादियोडु सेर्प्पदाम्। नञ्जीयरुरैयिल् अन्वयम् कूऱप्पडविल्लै। ऊऴि इत्यादियाऩ सोदियै निऩैक्कुङ्गाल् ऎऩ्ऱ अन्वयमुम् अवर् करुत्तिलिरुक् कलाम्। उरै मुदलाऩवऱ्ऱिल् वीऩैक्कुङ्गाल् ऊऴिदोऱूऴि ॥---------सोदियाऩ आऴिवलवऩै ऎऩ्ऱु अन्वयम् कॊळ्ळप्पट्टदु। मेऱ्पासुरत्तिल् तॊल्लैयञ्जोदि निऩैक्कुङ्गाल् ऎऩ विरुप्पदाल् इङ्गुम् अव्वाऱु पिरित्तु अन्वयमॆऩ्ऱु आगरक् करुत्ताम्। ऎप्पडियाऩालुम् ऊऴि ऎऩ्ऱु तॊडङ्गि आदि ऎऩ्ऱ वरैयिलाग अवऩैयडैय मुडियादॆऩ्ऱु तोऴिगळ् सॊऩ्ऩ विषयत्तैत् तलैवि अऩुवादम् सॆय्गिऱाळ् ऎऩ्बदु सर्व सम्मदम्। वेऱु विदमागवुम् उरैक्कलाम्—अवऩै ऒरुवऩाग तुर्लबऩाग ऎप्पोदुम् यारालुम् अऱियवा कादबडि ऎदिर्सूऴल् पुक्कुप् पल सूऴल्गळैयुम् त्रुष्टि सित्तङ्गळैक् कवरुम् ऒळि मुदलिय कुणङ्गळैयुमुडैयऩाग अवऩै नाम् परिसीलऩम् सॆय्दोमागिल् अवऩै यादरिप्पदुम् अवऩ् वरवुम् मुऩ् कालत्तिऩिऩ्ऱु ऎल्लोरुम् ऎदिर्बार्क्कप्पट्ट वैये। आगैयाल् नीङ्गळ् सॊल्वदु तगादॆऩ्ऱवाऱु। ऎप्पडियुम् इप्पाट्टु अवऩदु सौसील्यादि कुणङ्गळै स्ताबिक्किऩ्ऱदाम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र॥ निन्नॆक्कु म् काल् - परिशीलिसि नोडिदरॆ, नन्न उणल्‌वार् कुम्-चॆन्नागि तिळियबल्लवरिगू, ऊतो-कालतत्त्ववु इरुव वरॆगू (सकल कल्पगळल्ल), ऒरुव आक-ऒब्बने आगि, उणरल् आका परिच्छेदिसि निर्णयिसलशक्यवाद, शूल् उडैय-(आश्रितरन्नु आकर्षि सुव) मायाचेष्टितवॆम्ब सुळियुळ्ळ, कुड‌कॊळ्-महातेजस्सुळ्ळ, आदि- आदिकारणभूतन्नू तॊ - अनादिसिद्धवाद, अम् शोदि- रमणीयवाद ज्योतिर्मूति्रय आद, अवलवन्य - चक्रवन्नु बलगैयल्लि धरिसिरुव सर्वॆश्वरनन्नु, आदरिप्पुम्आशॆपडोणवू, आ-आग, अर्व-अवनु, नम्मिल् वरवु-नम्म समीपक्कॆ बरो णवू, ऎल्लाम् - इवुगळॆल्ला, नम् उडैयमे र्ता - नम्मल्ले इरुवन्तॆ आगिदॆयो? तोयर्‌ काळ्-सखियरे !, तॊल्लुवदो- वस्तु स्थितियन्नु हेळोणवो (अवन दौर्लभ्य्रथनवो), इष्टु अरियदु र्ता इल्लि दुष्करवादुदु ?
+
+ता॥ चॆन्नागि परिशीलिसि नोडिदरॆ सकल कल्पगळल्लू एकमूर्ति यागि, अपरिच्छिन्न स्वभावनागि सकल चेतनाकर्षक दिव्य चेष्टितनागि, 
+274 
+अष्टम शतक. 
+आ दिकारणभूतनागि, दिव्य तेजोनिधियागि, सर्वॆश्वरनागिरुव श्री चक्रपाणियन्नु आशॆपडोणवू, अवनु नम्म समीपक्कॆ बरोणवू इवुगळॆल्ला नम्म वशदल्ले इरुवन्तॆ इदॆयॆ ? ऎलै सखीजनरे ! सुलभनागि तोरिदाग्यू अवनु दुर्लभनु ऎन्दु हेळोणवु ईग दुष्करवो ? (इदॆल्ला अवनिगॆ अनादिसिद्धवष्टॆ !)
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) Trying to convict the Nāyakī out of her own mouth, the mates advise her not to court the Lord and lose all her possessions in the process, as owned by her in the immediately preceding song. Pat comes the admonition from the Nāyakī, warning them against any possible misunderstanding of the Lord’s glory and greatness and dubbing Him as callous, hard-hearted and so on. It was not as if she was the only God-lover, subject to such fluctuations. There have been very many God-lovers before, who did covet the Lord’s presence and craved, like Parāṅkuśa Nāyakī, for incessant communion with Him and the Lord also graciously responded and mingled with the devout very freely, exhibiting many wonderful traits and deeds.
+
+\(ii\) The statement that intellectual stalwarts too cannot comprehend the Lord, even if they should engage themselves in such pursuit for ages, might seem to come into conflict with the texts, such as, ‘Vedāhametaṃ Puruṣaṃ Mahāntaṃ’, ‘Aham vedmi Mahātmānaṃ’ etc., which claim to know God. The authority to whom these texts apply is what is called the Brahma-Jñāni or ‘Tattva vith’, the knower of Brahman, the ultimate Principle or Truth. Well, all that these eminent persons could know is that the Lord cannot be fully comprehended and His ways are inscrutable. For example, the Lord Himself has declared many a time that He would act only when Mahālakṣmī plays the recommendatory role, mediating and pleading for the supplicants at the door-step. And yet, He would also say, ‘Nāsou Puruṣakāreṇa nacāpyanyena hetunā, Kevalaṃ svecchāyaivāhaṃ prekṣa kañcit Kathācana’, that is, He could not be coaxed into redeeming His subjects by any means including the mediation of the Divine Mother and that His own will was paramount, in the matter of extending His grace. Again, He has declared, in unambiguous terms His severe displeasure in regard to the transgression of the dictates of the Scriptures, which are but His commands—‘Śrutis Śmṛtir Mamaivajña yasth āmullangya vartate, āgnāccheti Mama dhrohi Madbhaktopi na vaiṣṇavaḥ’. And yet, in Chapter IX-30 of Bhagavad Gītā, this stern warning would seem to have got totally diluted, when Lord Kṛṣṇa averred, “apicet sudurācāraḥ bhajate Mām ananya bhāk, Sādhureva samantavyaḥ Samyagvyavasito hi saḥ”, that is, “Even he, who has committed grave breaches of the codes of conduct, appropriate to the different stations in life, deserves to be placed on a par with a Saint and honoured likewise, if he meditates on Me, with selffess devotion, with no other end in view.” Did not Lord Rāma wind up the heated debate on Vibhīṣaṇa’s admission into His camp, by announcing His great creed of granting asylum to any one, who sought refuge in Him and responding, without fail, to the call of a destitute, be he friendly or a foe in the guise of a friend, and whatever be the magnitude of his sins? How then can anyone, however exalted and sagacious, claim to have known fully, the Lord and His ways? The only exception could, of course, be the chosen few unto whom the Lord has revealed Himself, *in toto*, and imparted crystal-clear knowledge, shorn of all doubts, discrepancies and deviations.
+
+\(iii\) The Nāyakī’s hopes are kept alive because the Great One, Who baffles scrutiny and defies description, is also known to be amazingly simple, mixing freely with His ardent devotees. How then can the mates dissuade the Nāyakī from pinning her faith in His condescending love?
 </details>
 </details>

@@ -36,6 +36,21 @@ and stays in Thiruchengundrur where the Thiruchitrāru flows
 
 यिसबेकाद स्थळम.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+भित्वा मचद्विपाद्वि-द्विरदन - शिखरौ हस्तिनं तं निपात्य स्वेच्छासञ्चारकारी गजपति - हननान्मल्लहन्ता च कृष्णः । वीधीसौधेषु राज्ञामपि सपदि बहिः पश्यतां कंसहन्ता * श्रीरम्याद्रीश - पुर्या वसति यदुशिशुस्तत्र सेव्या सरिन्नः ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Tirucceṅkuṉṟūr Tirucciṟṟāṟu is unto us the fearless haven,  
+Where resides the victorious cowherd young (Kṛṣṇa) who pulled down  
+Kañcaṉ from the floor above and slew, having already slain  
+The wrestlers at the palace gate and the elephant terrific.  
+Like unto a mountain in must, pulling out its tusks,  
+The twin peaks and the mahout as well, making the armed kings around run back.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३५९६ - ०१</summary>
@@ -67,7 +82,7 @@ and stays in Thiruchengundrur where the Thiruchitrāru flows
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
 
@@ -89,6 +104,7 @@ and stays in Thiruchengundrur where the Thiruchitrāru flows
 [^4_1_12]: धनुर्दासः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
 
@@ -97,7 +113,6 @@ and stays in Thiruchengundrur where the Thiruchitrāru flows
 + बहने वाले मदजल रूपी झरनों से युक्त कुवलयापीड हाथी रूप विशाल पर्वत के शिखर तुल्य दो दांतों को तोडकर, उसे भूमि में गिराकर, ( मारकर ) उसे चलाने में चतुर महावत
 के प्राण हरण करके रङ्गशाला में विद्यमान मल्लों को मारकर, चारों ओर मंचों पर बैठे हुए सजाओं को पीठ . दिखाकर भागने में विवश कर, ऊँचे मंच पर बैठे हुए कंस का संहार करने वाले, विजयश्री से सम्पन्न बालगोपाल का निबास स्थान तिरुच्चंगनूर् दिव्यदेश के अन्तर्गत तिरुवित्तार् क्षेत्र हमारा प्राप्य स्थल है ॥ १ ॥
 
-</details>
 </details>
 </details>
 
@@ -149,5 +164,28 @@ and stays in Thiruchengundrur where the Thiruchitrāru flows
 सॊल् सार्वु--सॆऩ्ऱु पॆऱवेण्डुमिडमागुम्।  
 सॆङ्गुऩ्ऱूर् ऎऩ्ऱ पॆयर् सॆम्मैयाऩ सिवन्द कुऩ्ऱैयुडैय ऊरॆऩ्ऱ पॊरुळदागैयाल् कुऩ्ऱुबोऩ्ऱ कुवलयाबीडमुम्, कुऩ्ऱिऩ् सिवप्पिऩिऩ्ऱु अदऱ्कुळ्ळ मदजलमुम् रक्तमुम् निऩैवुऱ, कुवलयाबीडत्तै मलैयागवुम् अदऩ् मदत्तै मलैयरुवियागवुम् अदऩ् तन्दङ्गळै इरु कॊडुमुडिगळागवुम् रूबित्तदाम्। अदऩैयुम्, अदु उरुळुम् तसैयिलुम् नडत्त वल्लऩुम् तिडमाऩवऩुमाऩ पागऩैयुम्, ऎप्पडियुम् मल्लर्गळ् माळवैप्पार्गळ् ऎऩ्ऱ कञ्जऩ् नॆञ्जु कॆडुम्बडि मल्लर्गळैयुम् माळ्वित्तु, मञ्जङ्गळिऩ्मेले पार्त्तिरुन्द वीरसूरर्गळाऩ अरसर्गळॆल्लाम् पुऱम् काट्टि ओड, उडऩे वाऩमळावुम् माडत्तिऩ् मिक्क मेलाऩ इडत्तिले, इङ्गुक् कण्णऩ् वर आगादॆऩ्ऱु वीऱ्ऱिरुन्द कञ्जऩै ऒरे ऎऴुम्बलिल् मयिर् मुडियिले पिडित्तु मगुडत्तै वाङ्गि अवऩैक् कीऴे तळ्ळि मेले विऴुन्दु पच्चैप्पाऩैयै उडैक्किऩ्ऱ कणक्किले तॊलैत्तरुळिऩ कण्णऩिऩ् तिऱमैयै ऎऩ्ऩवॆऩ्ऱु सॊल्लवागुम्? मल्लर् मुदलाऩाराऩ मुऱ्ऱिऩ वीरर्गळिऩ् निलैयॆऩ्ऩ, इडम् वलमऱियाद आयऩाय् यौवऩमुम् पॆऱाद इवऩ्निलैयॆऩ्ऩ? 'केसेष्वगार्ष्य विगलत्किरीडम् वऩीदले | स कंसम् पादयामास तस्योबरि पबाद स।' इदल्लवो वीरच्री। सिऱ्ऱायऩाऩबडियाले सिऱ्ऱाऱ्ऱिऩ् अरुगे इरुक्क निऩैत्तु अदु इरुक्कुम् तिरुच्चॆङ्गुऩ्ऱूरुक्कुवन्दु ताऩ् सॆय्द कुवलयाबीड सम्हारम् निऩैवुऱुम्बडि निऩ्ऱु वासम् सॆय्गिऱाऩ्। इप्पडि ऎल्ला इडैयूऱुगळैयुम् ऎळिदिल् पोक्कुम् कुणक्कडलाऩ अवऩदु सिऱ्ऱाऱे नमक्कुप् पुगलिडम्। परमबदम् पोगवेण्डु मॆऩ्ऱु अदऩरुगेयुळ्ळ विरजैयॆऩ्ऱ पॆरिय नदियै नाम् नाडवेण्डा। वॆन्नोय्गळैप्पोक्क ऒरु तामरैत्तडागम्बोले विळङ्गुमवऩदु सेर्क्कैयाले अवऩैप् पोलाऩ सिऱ्ऱाऱे नमक्कुच् चॆऩ्ऱु निलैत्तिरुक्कवेण्डुमिडमागुमॆऩ्ऱबडि। मरुप्पिणैक्कुवडु। 'तन्दयुगळमागिऱ सिगरङ्गळै' ऎऩ्ऱदु आगरम्; नञ्जीयरुरैयुम्; इणै-सेर्न्द कुवडु-सिगरङ्गळॆऩ्ऱऩर् मऱ्ऱोर्; मरुप्पिणै ऎऩ्ऱे पाडम्। मरुप्पिऩै ऎऩ्बदल्ल। (१)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र वार्- प्रवहिसुत्तिरुव, कडा आरुवि-मदोदकधारॆयुळ्ळ, आ-आनॆयॆम्ब, मामलैयि-महापर्वतद, मरुप्पु-कॊम्बुगळॆम्ब इहैकुवडु-ऎरडु शिखरगळन्नु, इलुत्तु-मुरिदु, उरुट्टि - (आ आनॆ यन्नु) उरुळिसि, ऊर् कॊळ्ऊरल्लि नडॆसुवुदरल्लि तिण् बलिष्ठनाद, पार्क-मावटिगन, उयिर्-प्राणगळन्नु, शिकुत्तु-नाशपडिसि, अरल्- (सभॆयल्लि) रङ्गस्थलदल्लि बन्द, मल्लरै-मुष्टि कासुर चाररॆम्ब मल्लरन्नु, कॊनु-कॊन्दु, शू परण् मेल्- सुत्तलू इरुव उप्परिगॆ गळमेलॆ इरुव, पोर् कडा - युद्ध विशारदराद, अरशर्-राजरु, पुक्किड-हॊरगॆ बन्दु नोडुवन्तॆ, माडममिशै-महडियमेलॆ इद्द, कनै-कंसनन्नु, तकर्‌-कॆडवि ध्वंसमाडिद, शी‌कॊळ्- वीरश्री सहितनाद, शि आर्य - बालगोपालनाद कृष्णनु वास माडुव, तिरुच्चॆ नूरिल्- श्रीरम्यादीशपुरियल्लि, तिरुच्चिणणु- तिरुच्चि हालु ऎम्ब नदियु, ऎण्णॆ - नमगॆ, शॆल्कार्वु-होगि आश्रयिसलु अर्हवादुदु.
+
+ता॥ महा पर्वतदन्तॆ इरुव मत्तगजद कॊम्बुगळन्नु मुरिदु, आ गजवन्नु उरुळिसि, बलिष्ठनाद मावटिगनन्नु कॊन्दु, मुष्टिकासुर चाणूररॆम्ब मल्लरन्नु ध्वंसमाडि, ऊरिनवरॆल्ला महडिगळिन्द नोडुवन्तॆ कंसनन्नु महडियिन्द कॆडवि कॊन्दुहाकिद गोपाल बालकनाद कृष्णनु वासमाडुव श्रीरम्यादीशपुरियल्लि तिरुच्चि हालु ऎम्ब नदियु नमगॆ आश्रयणीयवादुदु. 
+चतुर्थ दशक.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+The valour, exhibited by the Lord unto the Āḻvār, permeates this very song, as seen from its martial tempo. Kuvalayāpīṭa, the huge elephant, in must, stationed right at the entrance to Kaṃsa’s palace, is compared to a mountain with its cascades and the tusks of the elephant, the mountain peaks. The Divine cowherd boy slew the elephant effortlessly and killed the mahout also.
+
+The rest is self-explanatory and yet, it is interesting to note down here what Ācārya Ammaṅki Ammāl said about the Lord’s decapitation of Kaṃsa.
+
+> “The Lord makes, at His pleasure, a king of a man and invests him with
+> a crown and other insignia of royalty; but when it pleases Him to
+> unmake the King, he is deprived, first, o all his royal emblems, and,
+> thus stripped, the erstwhile King becomes a mere pigmy of a man and he
+> is then punished as he might deserve.”
+
+It was a frustrated and terribly frightened Kaṃsa, who had taken shelter in the first floor of his palace, who was pounced upon by young Kṛṣṇa who shot up to where the felon of an uncle was hiding. The Divine lad pulled Kaṃsa down, by the locks and broke him up like an earthen pot, still wet.
 </details>
 </details>

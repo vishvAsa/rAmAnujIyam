@@ -35,6 +35,21 @@ Reaching god by devotion is the only moksha.
 
 मरणवन्नु हॊन्दिदवरु भगवन्तनिगॆ समनाद तन्न स्वरूपवन्नु मनस्सिनल्लि कल्पिसि कॊण्डु, होगबेकॆन्दु आऴ्वाररु हिन्दॆ हेळिदरल्लवे? निजवागियू मोक्षवन्नु हॊन्दिदवरु भगवन्तनन्नु सेरिदॊडनॆ अवनन्तॆये आगिबिडुमदु. ऎन्था ऒळ्ळॆय लाभ\! आदरॆ, अदु बरी कल्पनॆअष्टे. इल्लद ऒन्दु वस्तुवन्नु (उदा- मोदकॊम्बु) इदॆ ऎन्दु मनस्सिनल्लि कल्पिसिकॊण्डरॆ अमऎन्दरॆ आ वस्तुम निजवागि इद्दन्तागुत्तदो? हागॆये इद्दू जीवात्मनू मोक्षद नन्तर सर्वेश्वरनाद परमात्मने आगिबिडुवनु ऎम्बुदुअसाध्य. इरुमदू इल्लदुदू ऎरडू ऒन्दे आगिरुमदु साध्यवे? ऎन्दिगू जिवात्मनु जीवात्मनागिये इरुववनु. सर्वेश्वरनाद परमा त्मनु परमात्मनागिये इरुवनु इदेसत्य. आदरॆ, कॆलम योगिगळु मनस्सिनल्ले मोक्षवन्नु कल्पि सिकॊण्डु भूतकालवू, वर्तमानवू, भविष्यत्तू ऒन्दे आगिरुवन्तॆ ऒन्देसमने ओडि अलॆयुत्ता इरुवरु. अवरु मोक्षवन्नु हॊन्दिदरॆ, तावू भगवन्तनन्तॆये आगिबिदुवरॆम्ब भ्रमॆयल्ले इरु वरष्टे” ऎन्नुत्तारॆ आऴ्वाररु. मोक्ष हॊन्दिद चेतननु भगवन्तनन्तॆये सारूप्य, सालोक्य सामीप्यवन्नू हॊन्दि सायुज्यवन्ने हॊन्दिदरू अवनु परमात्मन समीपदल्लि इद्दु अव नन्तॆये इरुत्तानॆये विना अवने आगुमदिल्ल. ऎन्नुमदु ई पद्यद सार.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+ऐक्यं स्याद्यदि तच्छुभं शशविषाणाद्याश्च लभ्या यदि स्वाज्जीवः परमः पुमान् गरुडसत्केतुश्च मायी हि नः । जीवेनैव हि कल्पितं कथमपि स्यादैक्यमित्याशया योगीन्द्राः परितोऽप्यटन्ति हि वृधा कालत्रयेऽपीदृशाः ||
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+It will be good, no doubt, if there can be a blend  
+Of the soul with the Super-Soul but it will be a notion blind,  
+That the soul could itself become the Lord with the flying bird  
+On His banner, oh, what a grotesque misfit indeed!  
+Pity! there exist such perverts gross, at all times, who wallow  
+In family ties, with all fanciful notions of the final goal.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३६४८ - ०९</summary>
@@ -60,7 +75,7 @@ Reaching god by devotion is the only moksha.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
 
@@ -77,6 +92,7 @@ Reaching god by devotion is the only moksha.
 [^8_9_2]: क्षेपोक्तिः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
 
@@ -84,7 +100,6 @@ Reaching god by devotion is the only moksha.
 
 + जीव और परमात्मा का ऐक्य (अभेद) यदि सम्भव हो तो वह अलभ्य लाभ है । खरगोश का सींग, आकाश का फूल या वन्ध्या का पुत्र इत्यादि असम्भव वस्तु की प्राप्ति यदि सम्भव हो तब यह जीव, नर्तन शील गरुड़ को ऊँचे ध्वज रूप में फहराने वाला अर्थात् गरुड़ की सवारी करने वाला हमारा स्वामी आश्चर्य गुण चेष्टाओं से युक्त परमात्मा हो सकता । ( परन्तु यह कभी सम्भव नहीं) जीव, जीव ही है । (यह परमात्मा कभी नहीं बन सकता ) फिर भी, किसी प्रकार अपनी तार्किक वृद्धि के सहारे 'अविद्यानिवृत्ति ही मोक्ष है' ऐसी कल्पना करके भूत भविष्य और वर्तमान काल में इधर-उधर दौड़कर प्रचार करने वाले कतिपय योगी लोग हैं ही; बिल्कुल नहीं हैं-ऐसी बात नहीं ॥ ९ ॥
 
-</details>
 </details>
 </details>
 
@@ -134,5 +149,17 @@ Reaching god by devotion is the only moksha.
 उळरुम् ऎऩ्बदऱ्कु उण्डायिरुक्कुमॆऩ्ऱु पॊरुळ् उरैत्तऩर् उरैगारर्। उम् ऎऩ्बदै विट्टु योगिगळुम् उळर्, इल्लैयल्लर् ऎऩ्ऱु अऩ्वयमागवुम् व्यदिरेगमागवुम् सॊऩ्ऩदु ऎऩवुम् निर्वहिप्पर्। ओडित्तिरियुम् योगिगळ् निगऴ्वुम् उळरुम् कऴिवुम् उळरुमागि ऎदिर्विलुम् इल्लैयल्लरॆऩरुम् योजिप्पर्। पदवुरैप्पडि, तिरियामल् आऴ्न्दु उळराऩ योगिगळुम् इल्लैयल्लरॆऩ्ऱदाम्। योगिगळुम् ऎऩ्गिऱ उम्मै, उण्मै यऱिन्द योगिगळाऩ वियासादिगळैप् पोले अऱियाद योगिगळुम् ऒळडुलोमियैप् पोऩ्ऱारुम् उण्डॆऩ्ऱु नल्ल योगिगळोडु समुच्चयत्तैच् चॊल्वदाम्, अल्लदु योगिगळायिऩुम् अवर् इल्लै यल्लर् संसारिगळेयॆऩ्ऱु विरोदत्तैक् कुऱिप्पदाम्। योगिगळुम् इल्लैयल्लरे इल्लै यॆऩ्ऩप्पडादवराय् उळर् ऎऩ्ऩलुमाम्। अप्पोदुम् नित्य संसारिगळे यॆऩ्ऱबडिये याम्।  
 इऩि वेऱु विदमागवुम् कूऱलाम् अदु अदु ऎऩ्बदऱ्कु अन्दन्द जीवऩॆऩ्ऱदु पॊरुळ्। कूडामैयैक् कूडिऩाल् ऎऩ्बदु इरण्डाम् अडियिलुम् मेलडिगळिलुम् कूडुम्। कूडामै ऒऩ्ऱोडॊऩ्ऱु सेराद वस्तुक्कळ् कूडिऩाल्- सेरुमागिल्, अन्दन्द जीवऩ् ऎम्मायऩावदाम्। कूडामै कूडिऩाल् अत्वैदि योगिगळुम् इल्लैयल्लराय् उळर् उण्मैयाऩ सास्त्रार्त्तम् अऱिन्दिरुप्प रावऱॆऩ्ऱबडि। मुयलुक्कुक् कॊम्बु, काऱ्ऱुक्कुम् वर्णमॆऩ्ऱाऱ् पोले ऎल्लाम् विरुत्तमॆऩ्ऱदायिऱ्ऱु। कूडामैयै, उळरुम् ऎऩ्ऱविडत्तिल् ऐ उम् इरण्डुम् असै। इप्पडि इप्पासुरत्ताल् अत्वैदिगैवल्यम् निरागरिक्कप्पट्टदु। तार्क्किगादिगळिऩ् कैवल्यम् मुऩ्ऩमे कऴिक्कप्पट्टदु। इप्पडि 'निऩ्ऱ वॊऩ्ऱै उणर्न्देऩुक्कु सम्मदमाऩ आत्म स्वरूब निलै;’ पिऱ मदङ्गळिऱ् कॊण्डबडियऩ्ऱु ऎऩ्ऱदायिऱ्ऱु। आगवे उण्मैयाऩ आत्म स्वरूबम् अऱिन्द नाऩ् अवऩै विट्टु अरैक्षणमुम् अगलवऴियिल्लै। इप्पडि तत्तुवज्ञाऩम् अरुळिऩाऩॆऩ्ऱबडि।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+ता॥ जीवस्वरूपवु ब्रह्मस्वरूपवागुव पक्षदल्लि अदु अलभ्य लाभवल्लवे ? कशतृब्दादि मिथ्या वस्तुवन्नु पडॆदरॆ आ वस्तुवू गरुड ध्वजनाद सर्वॆश्वरने, आ वस्तुवे ऒन्दु विधवाद मोक्षवन्नु कल्पिसि भूतभविष्यद्वर्तमान कालात्मकवागि सञ्चरिसुव योगिगळा गियू काणुवुदष्टॆ ! अन्थवरु इल्लवॆन्दु हेळलागुवुदिल्लवष्टॆ ! (अन्नह कुदृष्टिगळु ऎन्दिगू इरुवरष्टॆ !)
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) Meditation of the Lord during the last moments of one’s life, emphasised by the Āḻvār in the preceding song, stresses incidentally the basic difference between the two entities, namely, the ‘Jīva’ (individual soul) and ‘Paramātmā’ (īśvara, the Supreme Lord). Unfortunately, there are perverts, extant in this world at all times, who propagate fanciful notions that the individual soul, rid of nescience, becomes ‘Brahman’ and thereafter, there is but a single entity, namely, ‘Brahman’, the other entity, the ‘Jīva’ having ceased to exist, as such. The Āḻvār now condemns such heresies.
+
+\(ii\) If the impossible happens, that is, the incompatibles blending into one, as in the fanciful event of the individual soul and the Super-Soul (the Supreme Lord) blending into a single entity, the Āḻvār wonders what a grotesque and preposterous misfit it would turn out to be. The individual soul can then be the Master of Garuḍa, the Eternal Hero and fly on him. But this cannot be, flying on Garuḍa being the sole prerogative of the Lord. It is indeed a pity that there have been in the past, there are at present and there will be in the future, persons expounding such heretical doctrines according to their individual fancies.
 </details>
 </details>

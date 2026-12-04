@@ -40,6 +40,31 @@ When you see him ask him, ‘Is what you do fair?’”
 
 महापापियाद नानु बॆळॆसिद मैनाहक्किगळे, परमपुरुषनन्नु समीपिसि, नन्न हॊळॆयुव यज्ञोपवीतवन्नु ऎदॆयल्लि उळ्ळवनु, नन्नकरिय परमपुरुषनु, अत्याकर्षकनु, तन्नन्नु आश्रयिसुव विशालवाद तिरुवडिगळ मेलण तम्पाद तुलसियन्नु नमगल्लदॆ बेरॆयवरिगॆ कॊडनु ऎन्दु नानु कलिसिकॊट्ट मात्रवे हेळि. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+मत्पुष्टाः प्रियपक्षिणः ! सुरुचिरं यज्ञोपवीतं वहन् वक्षस्यस्ति मम प्रभुः प्रियतमः कृष्णस्स्वपादस्थिताम् । दिव्यां तां तुलसीं ददाति न हि मैदिन्नान् प्रतीदं वच- शिक्षां प्राप्य मया च तत्र वदत श्रीशं प्रति क्वापि तम् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Ye, little Pūvai birds, by this feli sinner reared,  
+Go unto my dark-hued Kaṇṇaṉ with shining sacred thread  
+On His winsome chest which unto me He once gave,  
+Sweet and docile, He will to none but us give  
+The cool tuḷaci, decorating His feet long; unto Him recite  
+The hymns I have taught, remembering them quite *in tact*.
+
+### Notes
+
+\(i\) The little Pūvai birds, commissioned by the Nāyakī to carry her message to the Supreme Lord, were naturally diffident about getting the Lord’s attention. The Nāyakī, therefore, enthuses them by saying that the Lord, who had enticed her by His sweet decorations, exquisite Form and amazing simplicity, would surely give unto His devotees, the tuḷaci worn on His feet. As a matter of fact, the sacred basil is worn by the Lord on His shoulders and chest, crown and feet and yet, the devotees specially long for the tuḷaci, worn on the Lord’s lovely feet, their safe haven. The Lord, who completely identified Himself with His devotees, would give the tuḷaci on His feet to none but them.
+
+\(ii\) *This fell Sinner*: The Nāyakī says this, in her state of separation from the Lord, rather feels vexed at that she has to take work from her pets, instead of fondling them in the sweet company of her Lord.
+
+\(iii\) Our great preceptors have taught the ‘Mantra Ratna’ (Dvayam) to one and all, without distinction of big and small. Likewise, the Nāyakī has taught even these little birds the truth about the Lord, how He would surely yield the tuḷaci from His feet to the aspiring devotees and that one of such great compassion could ill-afford to be away from the Nāyakī.
+
+\(iv\) The disciples, who stood reverently at the bed-side of Saint Aruḷāḷapperumāḷ Emperumāṉār towards the fag end of his stay in this abode, found that the Saint was exercising his mind over some thing. On enquiry, they elicited, that he was meditating on how a simple bird (dove) caused grief to Lord Rāma and literally bled His heart. Vibhīṣaṇa’s admission to Śrī Rāma’s camp was hotly debated, down below, while the supplicant was anxiously poised in mid-air, having entrusted himself to His keeping. The Lord was, however, annoyed over the delay in responding to the destitute’s call, caused by such a debate and He affirmed that whosoever sought refuge in Him, be he a friend or foe, was entitled to His protection without demur. Declaring this creed, the Lord also cited the episode which won for a mere dove, deathless praise. Overcoming fear and hatred, the male dove welcomed the slayer of his mate and fed, on his own flesh, the weary fowler. Verily, this episode should have wounded the Lord’s heart sorely, when eventually He slew Rāvaṇa, who had kept Sītā in captivity. Nampiḷḷai used to give out the full import of this episode, thus: “Once we confide in the Lord and entrust ourselves to His keeping, as Vibhīṣaṇa did, this simple gesture carries us on to the very acme of spiritual eminence. After our surrender unto God, as the Sole Refuge, He puts through the process of salvation and such is His glory, perfection and grace on which we have but to implicitly rely. We don’t have to bend even a blade of grass for our salvation”.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३४२५ - ०६</summary>
@@ -76,7 +101,7 @@ When you see him ask him, ‘Is what you do fair?’”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
 
@@ -92,6 +117,7 @@ When you see him ask him, ‘Is what you do fair?’”
 [^8_6_4]: जटायुः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
 
@@ -99,7 +125,6 @@ When you see him ask him, ‘Is what you do fair?’”
 
 + हे मुझ प्रबल पापिनी के द्वारा पोषित शारिकाओं ! प्रकाशमान यज्ञोपवीत से युक्त वक्ष- स्थल वाले, श्यामल दिव्यमङ्गलविग्रह वाले मेरे स्वामी श्रीकृष्ण, अपने पादारविन्द में समर्पित सुस्थिर सुशीतल तुलसी को मुझे छोड़कर और किसी को नहीं देंगे। तुम लोग, 'अभ्यास करो' यह कह कर सिखाये गये प्रत्युत्तर वचन को कहते हुए पहुंचना ॥ ६ ॥
 
-</details>
 </details>
 </details>
 
@@ -146,5 +171,11 @@ When you see him ask him, ‘Is what you do fair?’”
 अवऩदु ऒप्पऩैयिलुम् वडिवऴगिलुम् सौलप्यत्तिलुम् नाऩ् ईडुबट्टु अवऩैये प्राप्यऩाग निऩैत्तिरुप्पदै उङ्गळुक्कुप् पलगाल् कऱ्पित्तिरुक्किऱेऩे। अन्द वासगङ्गळैयॆल्लाम् ऎप्पोदुम् ऎळिदिऱ् सॊल्लक्कूडुम्। नाऩ् अप्पडि निऩैत्तालुम् अवऩ् पॆरुमाऩ् आऩबडियाले आदरियामलिरुप्पाऩॆऩ्ऱु कुऱ्ऱम् कूऱवेण्डा। अवऩ् तिरुवडिगळिऩ् तऩ्मैयैयुम् तॆरिवित्तिरुक्किऱेऩे। आश्रिदरिडम् मऩ्ऩियिरुक्कुम् अवै। आश्रिदराल् मऩ्ऩप्पडुगिऩ्ऱवैयुम् अवैये, सन्तः तच्चरणं यथा 'सन्द: तच्चरणम् यदा ऎऩ्बरे। पॆरिय पिराट्टि पोऩ्ऱार्क्कुत् तिरुमार्बु मुदलाऩ इडङ्गळै यिट्टवऩ् आच्रिदरुक्कुत् तिरुवडियैत् तरुगिऱाऩ्। आच्रिदरुक्कॆऩ्ऱु अवऱ्ऱैये मुऩ् नीट्टुगिऱाऩ्। त्रिविक्रमावदारत्तिल् अण्ड कडाहम् वरैयिलाग नीण्डवै अवै। ऎऩवे पक्तर्गळ् मऩ्ऩिय तिरुवडिगळिल् विळङ्गुम् तिरुत्तुऴायिल् वेऱु यारुक्कुम् पङ्गिल्लै। अवऩ् ऎऩ् कण्णऩॆऩ्ऱॆल्लाम् कॊण्डाडुम्बडि ऎऩ्ऩिडम् सिऱप्पाऩ परिवुडैयऩागिलुम्, ऎऩक्कु मट्टुमे तिरुवडियणि तिरुत् तुऴायै अळिप्पाऩॆऩ्बदिल्लै - नमक्कॆल्लोरुक्कुम् अळिप्पाऩ्। नाऩ् अडियाळाऩमै मूलमाग नीङ्गळुम् अवऩुक्कु अडियार्गळे। उङ्गळुक्कुम् अळिप्पाऩ्। ऒरुक्काल् ऎऩक्कु अळिक्काविडिऩुम् पक्त पक्तर्गळाऩ उङ्गळुक्कु अळिप्पाऩे। अदिल् सिऱिदु कॊणर्न्दालुम् ऎऩक्कु आऱुदले। ऎऩक्कागवुम् उङ्गळिडम् अळिप्पाऩ्। आगैयाल् पोय् वरुवदॆऩ्बदु वीणागादु। तयक्कमिऩ्ऱि पुऱप्पडलाम्। मेलुम् अवऩ् मऩ्ऩु नीळ्गऴलाऩाऩ पडियाले तऩ् तिण्गऴल् सेर्न्दारै विडुवाऩो? कपोतो वानरश्रेष्ठ किं पुनः मद्विधो जनः 'कबोदो वानरच्रेष्ट्ट किम् पुन: मत्विदो जऩ। ऎऩ्ऱवऩल्लऩो? पुऱप्पडुङ्गळ्। वॆगु तूरम् सॆल्ल वेण्डिरुप्पदाल् आहारम् कॊण्डु पोग वेण्डुमॆऩ्गिऱीर्गळो। अदुवुम् याऩ् कऱ्पित्त माऱ्ऱम् सॊल्वदेयाम्। पाथेयं पुण्डरीकाक्षनामसङ्कीर्तनामृतम् पादेयम् पुण्डरीगाक्ष नामसङ्गीर्त्तऩाम्रुदम्, नाम सङ्गीर्त्तऩम् सॆय्वदु नॆय्यमर् इऩ्ऩडिसिल् पालोडु कलन्दु पुसिप्पदऱ्कॊप्पऩ्ऱो? आगैयाले सॊल्लिच् चॆऩ्मिऩ्गळॆऩ्गिऱेऩ्: सॆऩ्ऱु सॊल्लुङ्गळॆऩ्गिऱेऩल्लेऩ्। सॆऩ्ऱ पिऱगुम् इदऩैये सॊल्लवेण्डुम्। अल्लदु इप्पडि उङ्गळुक्कुक् कऱ्पित्तु वैत्तेऩ् नाऩ् ऎऩ्ऱ माऱ्ऱम् सॊल्लुङ्गोळ्, मेलुम् नीङ्गळ् पुऱप्पडुम् पोदु ऎऩक्कु आऱुदलाग ऎऩक्कु मेलाग उङ्गळुक्कु अवऩिडमुळ्ळ अबिमाऩत्तैक् काट्टुम्बडि उङ्गळिल् ऒव्वॊरु पूवैयुम् तऩ्ऩैये ऎऩ् ऎऩ् ऎऩ्ऱ सॊल्लाले करुदि, नमक्कु ऎऩ्ऱ सॊल्लिले ऎऩ्ऩैयुम् सेर्त्तु, तलैमगळे! नी कवलैप्पडवेण्डाम्, ऎऩक्कु अवऩ् मिग प्रियऩ्। नाऩ् सॊल्लक् केट्पवऩ्। ऎऩ् मिऩ् नूल् मार्बऩ् ऎऩ् करुम्बॆरुमाऩ्। ऎऩ् कण्णऩ्। तऩ् मऩ्ऩु नीळ्गऴल् मेल् तण् तुऴाय् नमक्कॆल्लामऩ्ऱि नल्गाऩ्। नाऩ् पॆऱ्ऱु वरुगिऱेऩ्' ऎऩ्ऱ वार्त्तैयै ऎऩक्कुच् चॊल्लुङ्गळ्। इवै याऩ् कऩ्मिऩ्गळॆऩ्ऱु कऱ्पित्त माऱ्ऱमल्लवो। इव्वळवु तैरियम् ऊट्टि उडऩे सॆऩ्मिऩ्गळ्। (अल्लदु अवऩिडम् सॆऩ्ऱु अवऩ् निलैयऱिन्दु अवऩ् नमक्कऩ्ऱि नल्गाऩॆऩ्ऱ उऱुदियैप् पॆऱ्ऱु वन्दु ऎऩक्कुच् चॊल्लि विट्टुप् पिऱगु उङ्गळ् इष्टप्पडि ऎङ्गु वेण्डुमाऩालुम् सॆऩ्मिऩ्गळ्।) इप्पडि नाऩ् अऩुप्पुगैयुम् तीविऩैयेऩाऩबडियाले ऎऩ्ऩ वेण्डुम्। नीङ्गळ् सिऱु पूवैगळाय्, ताय् तन्दैगळैक् काक्कुम् पिळ्ळैगळुक्कुप् पोऩ्ऱ परुवम् पॆऱामलिरुन्दुम् उङ्गळै वळर्प्पदे ऎऩक्कु मुक्कियमायिरुक्क, उङ्गळै अऩुप्पि प्रयासबडुत्ति ऎऩ्ऩैक् कात्तुक् कॊळ्ळ निऩैक्किऱेऩे। इदुवुम् ऒरु पाबम्। उङ्गळैयुम् अऩुप्पवाऩ इन् निलैमैयै अवऩ् कण्डु उङ्गळुक्कुम् ऎऩक्कुम् इरङ्गुम् वरै याऩ् पावियावेऩ्। सॆल्लुङ्गळ्, उङ्गळै मीण्डुम् तऩिये अऩुप्पमाट्टाऩ्। सिऱु पूवैगळाऩ पडियाले कूडवे कळैप्पिऩ्ऱि कॊण्डु वरुवाऩॆऩ्ऱबडि।  
 'तऩ् मऩ्ऩु नीळ् कऴल् मेल् तण् तुऴाय्' ऎऩ्ऱविडत्तिले नीळ्गऴल् मेल् मऩ्ऩु तण् तुऴाय् ऎऩ्ऱ अन्वयम् नञ्जीयर् मुदलाऩवर् उरैयिल्। आगरत्तिल् पिरिक्कामल् पासुरप्पडिये अऩुवादम् काण्गिऱदु। कऱ्पिया वैत्त माऱ्ऱमावदु। ‘नमक्कऩ्ऱि नल्गाऩ्' ऎऩ्ऱ अळवागच् चॊऩ्ऩ माऱ्ऱम्। अऩ्ऱि, 'नमक्कऩ्ऱि नल्गाऩ् कऩ्मिऩ्गळ्' ऎऩ्ऱु = ऎऩ्ऱवाऱु मुदलिऱ् सॊल्लि, पिऱगु उम्मै याऩ् कऱ्पित्तु वैत्त वेऱु वार्त्तै युण्डे, ‘इदुवो तक्कवाऱु' ऎऩ्ऱाऱ् पोऩ्ऱदु; अदऩैच् चॊल्लि ऎऩ्ऩलुमाम्। कऱ्पिया। कऱ्पित्तु सॆय्यावाय्प् पाट्टिलाऩ विऩैयॆच्चम्। (६)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+ता॥ पापिनियाद नानु बॆळॆसिद पूवै पक्षिगळे ! विद्युत्सदृश यज्योपवीतधरनाद, नीलमेघ श्याननाद, नन्न श्रीकृष्णनु तन्न पादगळ मेलिरुव तुळसियन्नु नमगॆ अल्लदॆ इन्नु यारिगू कॊडलारनु. ई मातन्नु निमगॆ नानु हेळि कलिसि इरुत्तेनॆ. नीवु होगि ई मातन्नु अवनिगॆ तिळिसिरि ऎन्दु तात्पय्य 
+अष्टम दशक,
 </details>
 </details>

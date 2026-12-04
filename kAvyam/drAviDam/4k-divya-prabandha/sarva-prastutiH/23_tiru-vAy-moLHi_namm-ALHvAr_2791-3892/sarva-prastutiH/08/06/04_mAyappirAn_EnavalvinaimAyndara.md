@@ -31,6 +31,20 @@ where all the gods in the sky come and worship him.
 
 माडिकॊण्डनु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+सहस्रगाथारत्नावली |  
+श्रीसूरिसेवित - सुगन्ध - लसत्कटिश्री - स्थाने वसन् हि महिते भुवि मायिवृत्तः । दग्धे ममाघनिचये मयि सौहृदान्मे चित्ते विशालभुवनेऽत्र कृताश्रयोऽस्ति ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+The wondrous Lord, Who, in Tirukkaṭittāṉam, stands enshrined,  
+Abounding in orchards, full of fragrance, the lovely resort  
+Of even the Celestials bright, has lovingly sought  
+The kingdom of my heart, to get my dire sins ruined.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३६२१ - ०४</summary>
@@ -61,7 +75,7 @@ where all the gods in the sky come and worship him.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
 
@@ -76,6 +90,7 @@ where all the gods in the sky come and worship him.
 [[P261]]
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
 
@@ -83,7 +98,6 @@ where all the gods in the sky come and worship him.
 
 + आश्चर्य गुण चेष्टादि युक्त महोपकारक भगवान्, तेजस्वी नित्य-सूरियों के प्राप्य, सुगन्धि उद्यानों से सुशोभित तिरुक्कडित्तान क्षेत्र को मन्दिर रूप में स्वीकार किये हुए हैं; मेरे प्रबल पापों को समूल नाश करने के लिए मेरे मन रूपी जनपद को स्नेहवश नित्यवासस्थान रूप में स्वीकार किये हैं ॥ ४ ॥
 
-</details>
 </details>
 </details>
 
@@ -120,5 +134,17 @@ where all the gods in the sky come and worship him.
 कुडि कॊण्डाऩ्- नित्य वासस्ताऩमाग स्वीगरित्ताऩ्  
 नित्य विबूदियिल् अवऩदु अऩुबवत्तिलाऴ्न्दवर्गळ् तिरुक्कडित्ताऩत्तिल् अवऩैयऩुबविक्क वन्दु तेसु उऱ्ऱऩर्। अङ्गे वासऩै मिक्क सोलैगळ् सूऴ्न्द कोयिल् कॊण्डमैयैक् कण्डबोदु इवऩ् इन्द तेसत्तै। विडाऩॆऩ्ऱु तोऩ्ऱिऱ्ऱु। अङ्गु निऩ्ऱु ऎऩ् नॆञ्जैप् परिसुत्तमाक्कि मिक्क नेसत्तोडु इङ्गु कुडिगॊण्डाऩ्। तेसत्तमरर् निऱ्क इडमेदॆऩ्ऱु नाम् कवलैप् पड वेण्डाम्। अवऩ् तिरुवुळ्ळत्तिऩाल् इन्द नॆञ्जमे पुष्पगविमाऩमाय् पॆरिय नाडु पोलायिऱ्ऱु। नित्य विबूदियॆऩ्ऱ नाडागवुम् निऩैक्कप्पडुम्। अवऩ् कुडिगॊण्ड पिऱगु ऎऩदु वल्विऩैगळ् माय्वदु तिण्णम्। आगैयाल् निलैत् तिरुप्पाऩ् ऎऩ्ऱबडि। तेसत्तमरर् पूसुररॆऩ्ऩलुमाम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र तेशत्तु - महातेजस्विगळाद, अमरर् - नित्यसूरिगळिगॆ प्राप्यवाद, वातप्रॊटिल्‌मन्नु - परिमळभरितवाद उद्यानगळि०द कूडिद, तिरुक्कडित्तान-श्री कटस्थानवन्नु, कोयिल् कॊण्णाने- तन्न दिव्यक्षेत्रवन्नागि माडिकॊण्डवने आद, मायप्पिर्रा-माया चेष्टितनाद स्वामियु, ऎनवल्‌विनै - नन्न प्रबलवाद पापवु माय्सन्नु अ-नाशवन्नु हॊन्दुवन्तॆ, नेशत्ति नाल्-(नन्नल्लि) स्नेह दिन्द, नॆम्-नन्न मनस्सॆम्ब, नाडु-विस्तीर्णवाद देशवन्नु, कुडिकॊर्ण्णा-तन्न नित्यवासस्थलवागि माडिकॊण्डनु.
+
+ता॥ महा तेजस्विगळाद नित्यसूरिगळिगॆ प्राप्यस्थलवागियू, परिमळभरितोद्यान परिवृतवागियू इरुव श्री कटस्थानवन्नु तन्न दिव्यक्षेत्रवन्नागि माडिकॊण्डिरुव मायाचेष्टितनाद स्वामियु नन्न प्रबलवाद पापवु नष्टवागुवन्तॆ नन्नल्लि स्नेहदिन्द नन्न मनस्सॆम्ब विस्तीर्णवाद भूमियन्नु तन्न नित्यवासस्थानवागि माडिकॊण्डिद्दानॆ. (५) कोयिल्‌र्णा र्त तिरुक्कडितान
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+Whereas the Lord gives ‘dharśan [darśana]’ to the votaries in the pilgrim centres only during stated hours, mostly by day, He stays for ever, in the heart of the Āḻvār, coveted by Him a great deal. This very thought, coupled with the realisation of the fact that the Lord has chosen to grace Tirukkaṭittāṇam, only to please him, has heightened the Āḻvār’s joy.
 </details>
 </details>

@@ -4,6 +4,14 @@ title = "+०७ एळैयरावियुण्णुम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+दृग्भ्यां पद्माकृतिभ्याम् अमरतरुलतानासिकातोऽधरेण  
+भ्रूचापेन स्मितेनाप्यथ मकरलसत्कुण्डलाभ्यां विशिष्टः ।  
+फालेनार्धेन्दुभासाऽमलमुखशशिना नेत्रशोभादिभाजा  
+श्रीमान् देवः किरीटी स्मृतिविशदतनुर् भाति चेत्यभ्यधायि ॥ (7-7) 87
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 तत्प्रार्थितानधिगमेऽपि च भावनाया  
@@ -14,7 +22,7 @@ title = "+०७ एळैयरावियुण्णुम्"
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००, प्रवेशम्)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ७</summary>
 
@@ -27,6 +35,7 @@ title = "+०७ एळैयरावियुण्णुम्"
 सर्वेश्वरस्य [[गुणेवाशाकरणं|गुणेष्व् आशाकरणं]], तस्य मानसानुभवरूपता, अनुभूत-गुण-व्यतिरिक्तेषु गुणेष्व् अपेक्षा-करणम्, तत्र क्रम-प्राप्त्य-सहत्वं तेन पूर्व-स्थिति-विस्मृतिश् च इत्य् एवम् किल् अस्यास्मिन् प्रबन्धे सर्वत्र विद्यमानः स्वभावः। ततो ऽपि विलक्षणे, प्रत्यक्ष-समानाकार-मानस-साक्षात्कार-रूपतया उच्यमाने ऽस्मिन्न् अधिको ऽंशः कः? इति चेत्, पूर्वोत्पन्ने वैशद्ये सत्य् एवोपरि चापेक्षोत्पाद एव प्रत्यक्ष-समानाकार-मानस-साक्षात्कारः। अन्यत्र स्थले, पूर्वोत्पन्नं वैशद्यं विनाश्य किल् उपरितने ऽपेक्षा जायते। कथं वा भो मातरि च प्रायेणेदम् एव किल विद्यते। ततो ऽस्य वैलक्षण्यं किम्? इति चेत्, तत्र — प्रीत्य्-अप्रीती समे, अत्राप्रीतिर् अधिका भवति। श्री-नयनयोः सौन्दर्यम् "उभौ मृत्यू" इत्य् अभिधान-प्रयोजकं किल् अत्र बाधकत्वे [[दाढम्|दाढ्र्यम्]]।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ७</summary>
 
@@ -34,5 +43,11 @@ title = "+०७ एळैयरावियुण्णुम्"
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+The soul-stirring utterances of the Saint, as in the last decad, should indeed have gone straight to the Lord in Heaven. In a way, the Lord would seem to have pacified the Āḻvār by enabling him to comprehend mentally His exquisite Form, limb by limb. Led away by the Lord’s charming beauty, the Āḻvār, aims at physical enjoyment of the Lord’s exquisite Form, with outstretched hands and feels frustrated when such an experience is denied to him. Thrown into deep dejection, the Āḻvār, once again (figuratively) transformed as the Nāyakī, hits back the mates and elders. She asserts that she could hardly yield to their threats and cajoling, overwhelmed as she was by the Lord’s bewitching Form, in all its details, on a par with physical perception through the senses.
+
+This decad is similar to V-5 and yet, there is a difference between the two. There was an alternation of the Āḻvār’s rejoicing and regret, in the earlier decad, while, in the current one, the expression of stinging regret dominates, in so far as the Āḻvār could not envision the Lord’s Form as a whole, but perceive only one limb, at a time, whetting his appetite, all the more, for visualising the Lord’s Form, in its entirety. In this peculiar context, the Nāyakī would look upon the bewitching eyes of the Lord’s as but death-dealing twins.
 </details>
 </details>

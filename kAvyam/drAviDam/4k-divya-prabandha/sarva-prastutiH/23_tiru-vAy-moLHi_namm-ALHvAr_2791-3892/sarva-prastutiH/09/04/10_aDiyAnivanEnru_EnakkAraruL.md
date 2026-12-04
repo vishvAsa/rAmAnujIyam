@@ -31,6 +31,19 @@ I have received him and am saved.
 
 “सौशील्यमळ्ळवनु सुलभनु ऎम्ब विपुलवाद कीर्तियुळ्ळ स्वामिय सुन्दरवाद रॆक्कॆगळ न्नुळ्ळ गरुडपक्षियन्नु वाहनवागिउळ्ळवनु, तन्नध्वजदल्लि स्थानवित्तु, आ ध्वजवन्नु तन्नरथद मेलिरिसि कॊण्डवनु आ स्वामिये गरडनिगॆ अनुग्रह माडिदन्तॆ, “इवनु ननगॆ दास” ऎन्दु नन्नमेलॆ कृपॆ
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+दासोऽयमस्ति हि ममेति कृपां च पूर्णां कृत्वा मयीह विलसन्तमुदारकीर्तिम् । प्राप्याहमस्मि गरुडध्वजमप्रमेयं लोकप्रमातृचरणं शरणं कृतार्थः ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Oh, what a bliss this vassal has attained!  
+The Lord, who the worlds, with no exception, spanned.  
+On Whose banner is the bird, of large fame and lovely plumes,  
+Has lavished on me, as His vassal dear, His grace supreme.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३७१५ - १०</summary>
@@ -61,7 +74,7 @@ I have received him and am saved.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
 
@@ -77,6 +90,7 @@ I have received him and am saved.
 [^423_2]: श्रीगोष्ठीपुरस्थस्वामिनः । * कूरेशशिष्यः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
 
@@ -84,7 +98,6 @@ I have received him and am saved.
 
 + 'यह मेरा दास है' ऐसा मानकर मुझ पर परिपूर्ण कृपा करने वाले जो सर्वेश्वर हैं, कीर्तिमान् सुन्दर पंखों से युक्त गरुड़ को ध्वजा बनाने वाले जो गरुड़ध्वज हैं, उन प्रभु के समस्त लोकों को नापने वाले पादारविन्द का आश्रयण पाकर मुझ दास की उज्जीवित होने की रीति कैसी [[अत्भुत|अद्भुत]] है ? ॥ १० ॥
 
-</details>
 </details>
 </details>
 
@@ -127,5 +140,19 @@ I have received him and am saved.
 वेदमूर्त्तियुम् मदुरमङ्गळ त्वऩियुडैयऩुम् विरोदिगळै वॆल्ल वल्लऩुमागैयाले निऱैन्द पुगऴ् उडैयऩाय् ऎम्बॆरुमाऩैप् पिराट्टिगळोडु ऎङ्गुम् ऎऴुन्दरुळप् पण्णिक् कॊण्डु सञ्जारम् सॆय्यप् पाङ्गाऩ अऴगिय सिऱैगळैयुडैयऩुमाऩ पक्षिराजऩुक्कु मिग उयर्न्द कॊडियिल् इडम् अळित् तरुळिऩाऩॆऩ्ऱाल् अदु तगुम्। अदऱ्कीडाग ऎऩक्कुम् अरुळ्बुरिन्दाऩ्। वेदार्त् तङ्गळै यॆल्लाम् विळङ्गुविप्पदाले वेदङ्गळेयागि ऎल्ला विऩैयुम् पोक्कि नऩ्मैयळिक्कुम् नल्ल पासुरङ्गळै इऩ्ऩिसैयुडऩ् ऎऩ्ऩिडमिरुन्दु तोऱ्ऱुवित्तु ऎऩक्कु ऎल्लोरुम् पुगऴुम्बडियाग उयर्न्द स्त्ताऩत्तिलिरुप्पैयरुळिऩाऩ्। ऎऩ्ऩ कारणम्? ऎल्ला अडियार्गळैप् पोले नाऩुमॊरुवऩॆऩ्बदऱ्कु मेलाग ऒऩ्ऱुम् तॆरियविल्लै। अन्निलैयुम् अवऩदु इऩ्ऩरुळाल् वन्ददेयाम्। ऒरुवरुम् तऩ् तिरुवडि सम्बन्दम् पॆऱामऱ्पोगक् कूडादॆऩ्ऱु अऩ्ऱु उलगमॆल्लाम् अळन्दाऩे, अव्वळवु वात्सल्यत्तिऱ्कुक् कारणम् ऎऩ्ऩ उण्डु? आगैयाल् कारणमिऩ्ऱिये नित्यसूरिगळिऩ् तिरळिले कॆरुडऩुक्कु, तास: सगा वाहऩमासऩम् त्वजो यस्ते विदाऩम् व्यजऩम् त्रयीमय: ऎऩ्ऱवाऱु पल कैङ्गर्यङ्गळुक्कु अदिगारम् अळित्ताऱ् पोले ऎऩक्कुम् अऩेग कैङ्गर्यमळिक्किऩ्ऱाऩॆऩ्ऱु अवऩदु अव्याज क्रुबैयैक् कारणमागक् कॊळ्वेऩ्। उण्मैयिल् अन्द कॆरुडऩॆङ्गे, नाम् ऎङ्गे ऎऩ्ऱबडि।  
 पुळ्ळिऩ् कॊडियाऩै। पुळ् इऩ् ऎऩप् पिरित्तु पुळ्ळै इऩिय कॊडियिल् उडैयऩै ऎऩ्ऩलुमाम्। इदु कॆरुडऩुक्कुक् कॊडुत्तवळवु ऎऩक्कुम् अरुळिऩाऩे ऎऩ्ऱ करुत्तिऩालॆऩ्ऱदु आगरम्। निर्हेदुगमागत् ताऩ् काक्किऱदु तॆरिवदऱ्काग कॆरुडक्कॊडि कट्टिक्कॊण्डिरुप्पवऩै ऎऩ्ऱ करुत्तै नञ्जीयर् उरैत्तदु, पॆरिय तिरुवडियै विषयीगरित्ताऱ्पोले ऎऩ्ऩै विषयीगरित्ताऩॆऩ्बदऱ्काग इव्विसेषणमॆऩ्ऱ आगर पक्षमुम् इरुक्कलामॆऩ्ऱार्। मेल् वियाक्याऩङ्गळिल् इव्वर्त्तम् विडामऱ् कॊळ्ळप्पट्टदु। इदऩै वेद मूर्त्तियादि आगारङ्गळैक् कॊण्डु पॊऴिप्पुरैयिल् विळक्किऩोम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र॥ इर्व-इवनु, अडिर्या ऎनु-नमगॆ दासनु ऎन्दु, ऎनक्कु ननगॆ, आर्-परिपूर्णवाद, अरुळ-कृपॆयन्नु, शॆयुम्-माडुव, नॆडियानै - सर्वॆश्वरनन्नु, नित्य- ई रक्षणक्कॆ तक्कन्तॆ समृद्धवाद, पुक-कीर्तियुळ्ळ, अम् शिष्य-रम्यवाद रॆक्कॆगळुळ्ळ, पुर्ळ्ळि - गरुड पक्षियन्नु, कॊडियानै-ध्वजवागि उळ्ळवनन्नु, कुनामल्-अन्याश्रय वॆम्ब दोषविल्लद हागॆ, उलकम् आळन्न-लोकवन्नॆल्ला अळॆदुकॊण्ड अडिया-पादगळुळ्ळवनन्नु, अडैन्नु -आश्रयिसि, अडिर्ये-दासभूत नाद नानु उम्‌ आ-उजीविसिद प्रकारवु ऎन्तहुदो !
+
+ता॥ इवनु ननगॆ दासभूतनॆन्दु नन्नल्लि पूर्णकृपॆयन्नु माडुव सर्वॆश्वरनागियू, गरुडध्वजनागियू, त्रिविक्रमनागि लोकवन्नॆल्ला पादगळिन्द अळॆदुकॊण्डवनागियू इरुव स्वामियन्नु आश्रयिसि नानु उद्बविसिद प्रकारवु अत्यद्भुतवादुदु !
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The Āḻvār proclaims with great joy that the Lord has lavished on him His grace galore, looking upon him as His vassal. Here is a suggestion that, although he is not a true servant as such of the Lord, He has deigned to look upon him as one and, on that score, lavished all His affections on him. Delving into the inner core of the meaning yielded by the original text of this song, Nampiḷḷai would say, the Lord’s bounty, which is commensurate with His own greatness, is for His own delectation and does not, in the least, depend upon the stature of the recipient, high or low. Did not the Lord set His lovely pair of feet on one and all, without distinction of high or low, unasked and unsolicited, during His advent as Tṛvikrama?
+
+\(ii\) It is noteworthy, in this context, that the subject fares better as the Lord's servant (vassal) than as His child. Whereas children inherit but a portion of the father’s property, the servants become the sole objects of the master’s strong affections. Further, the former is but a material gain whereas the latter is spiritual in its content. When Piḷḷai Akalaṅka Brahma Rāyar, the disciple of Kūrattāḷvāṉ, offended, unwittingly though, Parāśara Bhaṭṭar, the Guru’s son, the latter left Śrīraṅgam for Tirukkōṭṭiyūr. Rāyar naturally felt uneasy over this turn of events; in his great anxiety for conciliation with Bhaṭṭārya, Rāyar sought the good offices of one ‘Irukai mata vāraṇaṉ’, an intimate servant of Bhaṭṭārya, for mediation and despatched him to Tirukkōṭṭiyūr on a peace-mission. With his coaxing eloquence and personal magnetism, the servant, a mere weaver, by caste, so very dear to Lord Raṅganātha and Bhaṭṭārya alike, brought about the change of heart in Bhaṭṭārya who deigned to forgive Rāyar. When observers exḷaimed that it is only an exemplary servant, who could accomplish such a difficult task, Bhaṭṭārya responded, saying that Vāraṇaṉ was, by his very nature, a born-servant, who could conquer all. So great is the efficacy of service and it is little wonder then that the Lord values it most and lavishes His affections on the devout servants.
 </details>
 </details>

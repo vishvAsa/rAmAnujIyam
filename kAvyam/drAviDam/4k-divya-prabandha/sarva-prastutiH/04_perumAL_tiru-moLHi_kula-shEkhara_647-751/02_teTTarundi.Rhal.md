@@ -101,6 +101,31 @@ that will be the purpose of this birth:
 
 Of these, the one who is in full knowledge and who is always engaged in pure devotional service is the best. For I am very dear to him, and he is dear to Me. Nammaazhwaar, Thirumangai AzhwAr, ThoNdaradippodi AzhwAr and other AzhwArs / Acharyas have sung in praise of bhAgwathas and have categorically expressed and conveyed that serving bhAgwathas is more pleasing to the Lord than serving Him. In fact the kaashtai (ultimate) of the kainkaryam is BhAgawatha kaimkaryam. Since Acharya is the most dearest to Bhagawaan, serving one’s acharyan is also termed BhAgawatha kaimkaryam.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**तेट्टरुम्** = (तऩ् मुयऱ्‌सियाल्) तेडिप्पॆऱुदऱ्‌कु अरुमैयाऩवऩुम्  
+**तिऱल्** = (तऩ्ऩै मुऱ्‌ऱ अनुबविप्पदऱ्‌कु उऱुप्पाऩ) वलिवैक् कॊडुप्पवऩुम्  
+**तेऩिऩै** = तेऩ् पोल् परमबोक्यऩुम्  
+**तेऩ् अरङ्गऩै** = तॆऩ् तिरुवरङ्गत्तिल् वाऴ्बवऩुम्  
+**तिरु मादु वाऴ्वाट्टम् इल् वऩमालै मार्बऩै** = पॆरिय पिराट्टियार् नित्यवासम् सॆय्दऱ्‌किडमाय् वाडामल् सॆव्वि पॆऱ्‌ऱिरुक्किऱ वऩ मालैयै अणिन्दुळ्ळ तिरुमार्वै युडैयऩुमाऩ श्रीरङ्गनादऩै  
+**माल्गॊळ् सिन्दैयर् आय्** = (अवऩ् तिऱत्तिल्) मोहङ्गॊण्ड मऩदैयुडैयराय्  
+**आट्टम् मेवि** = (अन्द मोहत्ताले निऩ्ऱविडत्तिल् निऱ्‌कमाट्टामल्) आडुवदिले ऒरुप्पट्टु  
+**अलन्दु अऴैत्तु** = (पगवन्नामङ्गळै) वाय्विट्टुक् कदऱि कूप्पिट्टु  
+**अयर्वु ऎय्दुम्** = इळैप्पडैगिऩ्ऱ  
+**मॆय् अडियार्गळ् तम्** = उण्मैयाऩ अऩ्बुडैय पागवदर्गळिऩ्  
+**ईट्टम्** = कोष्टियै  
+**कण्डिड कूडुम एल्** = सेविक्कप् पॆऱुवो मागिल्  
+**अदु काणुम् कण् पयऩ् आवदु -** = कण् पडैत्तदऱ्‌कुप् पयऩ् अदुवेयऩ्ऱो!
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+अवदारिगै--तिरुवरङ्गनादऩ् विषयत्तिले तमक्कुळ्ळ अळविऱन्द अबिनिवेसत्तैक् कीऴ्त् तिरुमॊऴियिल् वॆळियिट्टरुळिय कुलसेगरप् पॆरुमाळ्, पगवत्विषयत्तोडु निऩ्ऱु तरिक्कमाट्टामल् पागवद विषबत्तिले ताम् पित्तेऱिक्किडक्किऩ्ऱमैयै वॆळियिडुगिऱार्। इत्तिरुमॊऴियिल्, पसुवदविषयत्तिले मॆय्यऩ्बु पूण्डवर्गळ् पागवद विषयत्तिले प्रवणरागामलिरुक्क मुडियादु। पागवद प्रावण्यम् अदिसयित्तालऩ्ऱि पगवत्विषय प्रावण्यम् सत्तै पॆऱादु। इव्वाऴ्वार्क्कु पगवत्विषय प्रावण्यत्तिऱ्‌ काट्टिल् पागवदविषय प्रावण्यमे पळ्ळ मडैयायिरुक्कुम्, आरङ्गॆडप् परऩऩ्बर् कॊळ्ळा रॆऩ्ऱवर्गळुक्के वारङ्गॊडु कुडप्पाम्बिऱ्‌ कैयिट्टवरिऱे। "ज्ञानीत्वात्मै मे मदम्” - (कीदै) ' ञाऩिगळाऩ पागवदर्गळे तऩक्कु उयिर्निलै' ऎऩ्ऱु सॊऩ्ऩ ऎम्बॆरुमाऩ् तिरुवुळ्ळ मुगप्पदु पागवद प्रावण्य मुण्डाऩालिऱे। आऩदुबऱ्‌ऱिये पगवत्विषयत्तिऱ्‌ काट्टिलुम् पागवद विषयमे वीऱु पॆऱ्‌ऱिरुप्पदु। तिरुवाय् मॊऴिक्कु *नॆडुमाऱ्‌कडिमै पोलवुम्, पॆरिय तिरुमॊऴिक्कु नण्णादवाळवुणर्, कण्सोर वॆङ्गुरुदि पोलवुम्, तिरुमालैक्कु मेम् पॊरुट्कुमेलिऱ्‌ पाट्टुक्कळ् पोलवुम्, इप्पॆरुमाळ् तिरुमॊऴिक्कु इत्तिरुमॊऴि मिक्क कौरवमुडैत्तामॆऩ्ग। पूणामार्बऩैप् पुळ्ळुरुम् पॊऩ्मलैयैक् काणादार्; कण्णॆऩ्ऱुङ् गण्णल्ल कण्डोमे” ऎऩ्ऱु  ‘ऎम्बॆरुमाळैक् काण्बदे कण्बडैत्तदऱ्‌कु प्रयोजनम्’ ऎऩ्गिऱ सित्तान्दम सामान्यमाऩदॆऩ्ऱुम्  ‘पागवदर्गळुडैय कोष्टियै सेवित्तालऩ्ऱिक् कण्गळुक्कु साबल्यम् किडैया’ तॆऩ्बदे विसेषसित्तान्दमॆऩ्ऱुम् सारमागक् कण्डऱिन्दवर्गळुळ् इव्वाऴ्वार् तलैवर् ऎऩ्ऩुमिडम् इप्पाट्टिल् विळङ्गुम्।  अडियवर्गट्कुप् परमयोक्यऩाऩ सरिय:पदियै वायारत्तुदित्तु अवऩिडत्तिले मिक्क मोहङ्गॊण्डु अदऩाल् उडम्बु निऩ्ऱविडत्तिल् निल्लादु कूत्ताडि,  ‘च्रिय:पदिये! -मन्नारायणऩे!’ ऎऩ्ऱिप्पडि पल तिरुनामङ्गळैक्कूऱि यऴैत्तु, अव्वळविल् ऎम्बॆरुमाऩ् कण्णॆदिरे वन्दु ळेवैदन्दरुळक् काणामैयाले वरुन्दि एङ्गुगिऩ्ऱ पारमार्त्तिग पागवदर्गळिऩ् कोष्टियै सेविक्कप्पॆऱुवदे कण्गळुक्कु प्रयोजनमामॆऩ्गिऱार्। [तेट्टरुम् तिऱल्देऩ्।) उबनिषत्तुक्कळिल् “रसोवैस:” "असौवा आदित्यो तेवमदु” ऎऩ्ऱु तेऩागच् चॊल्लप्पडुगिऱ ऎम्बॆरुमाऩ् उलगत्तार् परुगुम् तेऩिऱ्‌काट्टिल् परमविलक्षणमायिरुक्कुम्। उलगिल् तेऩाऩदु च्रमत्तुडऩ् तेडि सम्बादिक्कक्कूडियदायिरुक्कुम् ; ऎम्बॆरुमाऩागिऱ तेऩाऩदु ऒरुवरालुम् तमदु मुयऱ्‌सियाल् तेडिप्पिडिक्कक्कूडियदल्ल; अदुवे नम्मैत् तेडिक्कॊण्डुवरिऩ् अप्पोदु ताऩ् अदु नमक्कु ऎळिदागुम्। ऒरुवऩ् तऩ् मुयऱ्‌सियाले तेडिप्पॆऱ्‌ऱाऩागिल् अवऩुक्कु अदऩ् अनुबवम् स्वल्बमागत्ताऩिरुक्कुम्। त्रुष्टान्दम् काण्मिऩ्: वसुदेवर् पऩ्णीरायाम् वरुषम् तवंसॆय्दु स्वप्रयत्त पररायिरुन्ददऩाल् अवरुडैय तवमाऩदु कण्णबिराऩुडैय तिरुमुग मण्डलत्तैक् कण्डवुडऩे उबक्षणमागि, अप्पॆरुमाऩुडैय अदिमानुष पलवरुत्त वेषङ्गळैत् ताम् अनुबविप्पदऱ्‌कु उरिय पाक्कियमऱ्‌ऱवराय्, तामे अक्कण्णऩैत् तिरुवाय्प्पाडियिल् कॊण्डुविडवेण्डिऱ्‌ऱु। नन्दगोबर् इङ्गऩम् स्वप्रयत्त परराग इल्लामैयाल् “ऎडुत्त पेराळऩ् नन्दगोबऩ्ऱऩ् इऩ्ऩुयिर्च् चिऱुवऩे!" ऎऩ्ऱुम् नन्दऩ् पॆऱ्‌ऱऩऩ्, नल्विऩैयिल्ला नङ्गळ् कोऩ् वसुदेवऩ् पॆऱ्‌ऱिलऩे'' ऎऩ्ऱुम् आऴ्वार्गळ् अरुळिच्चॆय्युम्बडि परम पाक्यसालियाऩार्। इन्द वासियै इव्विरुवरुडैय पॆयरे काट्टुगिऩ्ऱदु। वसुदेवर् ऎऩ्बदऱ्‌कुप् ‘पणत्तिऩाल् विळङ्गुमवर्' ऎऩ्ऱु पॊरुळादलाल् सादनानुष्टाग निष्टर् ऎऩ्ऱदागिऱदु। नन्दगोबर् ऎऩ्बदऱ्‌कु– ‘सन्दोषप्पडुगिऱवर्' ऎऩ्ऱु पॊरुळादलाल् सादDयत्तिल् (अदावदु - पलत्तिल्) निष्टैयुडैयवर् ऎऩ्ऱदागिऱदु। वेदङ्गळुम्, परगदस्वीगारमॆऩ्ऱुम् स्वद स्वीगारमॆऩ्ऱुम् इरण्डैच् चॊल्लि इवऱ्‌ऱिल् परगदस्वीगारमे सिऱक्कुमॆऩ्ऱु मुऱैयिडुगिऩ्ऱऩ। तैत्तिरीय सम्हिदा, मुदऱ्‌काण्डम् आऱावदु प्रच्ऩत्तिल्, "प्रजैबदिम्॥॥पवदि" ऎऩ्ऱदु कुऱिप्पिडत्तक्कदु। इदऩ् पॊरुळ्:- ऒरुवऩ् ऎम्बॆरुमाऩै स्वीगरिक्किऱाऩ्; ऎम्बॆरुमाऩ् ऒरुवऩै स्वीगरिक्किऱाऩ्; (इव्विरुवर्गळुळ्) ऎवऩै ऎम्बॆरुमाऩ् ताऩाग स्वीगरिक्किऱाऩो अवऩे पुण्णियऩ् ऎऩ्गै। इऩि इदऩ् विरिवै नमामुडैय सम्ब्रदाय सित्ताञ्जरुत्तिऱ्‌ कण्डु तॆळिग। तिऱल्= वलिवै अळिक्किऩ्ऱ ऎऩ्ऱबडि। तेऩैप्परुगिऩाल् वलिवु उण्डागुमिऱे। तऩ्ऩै अनुबविक्क इऴिन्दवर्गळुक्कुत् तऩ्ऩैबुङ् गॊडुत्तु, तऩ्ऩै अ।नुबविप्पदऱ्‌कु उऱुप्पाऩ वलिवैयुम् तरुमॆऩ्ऱवाऱु। "य सूदडा वला'' ऎऩ्ऱु वेदमुम् ओदिऱ्‌ऱु। वऩमालै तिरुमाल् तिर्मार्बिल् अणिन्दुळ्ळ मालैयिऩ् तिरुनामम् इदु: "आबादबत्मम्॥।मदा'' ऎऩ्बर् निगण्डुगारर्। “माल् कॊण्ड सिन्दैयराय्" ऎऩ्ऱ अत्याबगबाडम् याप्पिलक् कण्द्तिऱ्‌कुच् चेरादु, सम्ब्रदाय पाडमुमल्ल। मेवि=मेवुदल् - विरुम्बुदल्: “नम्बुम् मेवुम् नसैयागुम्मे।” “कण्डिडक् कूडुमेल्" ऎऩ्ऱदु - इत्तगैय मॆय्यडियार्गळै इन्निलवुलगत्तिल् काणप् पॆऱुवदिऩ् अरुमैयै विळक्कुम्।
+</details>
+</details>
 </details>
 ## ०२ तोडुलामलर् मङ्गैतोळिणै
 
@@ -205,6 +230,33 @@ Now let us enjoy the verse:
 2.2 thOdulaa malar mangai thOLiNai thOynthathum sudar vaaLiyaal needumaamaram seRRathum niraimEyththum ivaiyE ninainthu aadippaadi arangavO enRazhaikkum thoNdar adippodi aada naam peRil gangai neer kudainthaadum vEtkai ennaavathE 2.2 The Lord, who lovingly embraces the most beautiful and slender shoulders of His divine Consort Sri Mahalakshmi (who is seated on the lotus flower with dense red petals); who had sent the arrow through the seven crooked trees (in His Rama avathAram); who had reared the cows and cattle with such a sowseelyam; - Like that these bhAgawathas dance and jump with joy singing [[P47]] such marvelous deeds of the Lord and the anantha kalyANa guNas of His and address Him, Oh Arangaaaa! Ranganathaa!. If only we are blessed to be at the shadow of their feet and dance at the dust from the feet of these Parama Sri Vaishnava Sri bhAgawathas, then why should we have a desire to immerse ourselves in the Ganges? Only once this river Ganga had the blessing of being touched by the Lord (when He took trivikrama avatharam, one of His legs rose through Sathyalokam (Chathurmukha Brahma’s) and Brahma seeing His lotus feet’s thumb, washed the same with His kamaNdalu waters) and those waters from the thumb were taken by Rudran on his matted locks as he too grabbed the opportunity to cleanse himself;- from where Ganges came to our earth;). While these bhAgawathas have the association with the Lord’s Lotus feet eternally. Hence naturally they are grander than the river Ganges (Bhaageerathi).
 
 Sri RAma piercing 7 trees during vAli-vadam In MahA Bharatham, Lord KrishNA answers DuryodhanA's query on why He did not eat at his palace and instead ate at VidhurA's house. The Lord explained: sudhdam BhaagavathAsyaannam suddham Bhageerathi jalam I suddham VishNupadha dhyAnam suddham EKAADASI VRATHAM II The food partaken at a Bhagawatha's house is superior and pure. At he same level of holiness are the intake of GangA theertham, VishNu DhyAnam and the observance of EkAdasi vratham.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**तोडु उलाम् मलर् मङ्गै** = इदऴ्गळ् मिक्किरुन्दुळ्ळ तामरैप्पूविऱ्‌ पिऱन्द पिराट्टियिऩदु  
+**तोळ् इणै तोय्न्ददुम्** = तिरुत्तोळ्गळोडु अणैयव मुक्किक् कट्टिक् कॊण्डदुम्  
+**सुडर् वाळियाल्** = पुगरैयुडैय अम्बिऩाल्  
+**नीडु मा मरम् सॆऱ्‌ऱदुम्** = नीण्ड सप्तसाल वरुक्षङ्गळैत् तुळै सॆय्दु तळ्ळियदुम्  
+**निरै मेय्त्तदुम्** = इप्पडिप्पट्ट पगवच्चरिदमङ्गळैये अनुसन्दित्तु  
+**आडि** = सरीर विगारम् पॆऱ्‌ऱु  
+**पाडि** = (कादलुक्कुप् पोक्कुवीडाग वाय्विट्टुप्) पाडि  
+**ओ! अरङ्ग!! ऎऩ्ऱु** = ‘ओ अरङ्गऩे!’ ऎऩ्ऱु (अवऩ् तिरुनामङ्गळैच् चॊल्लि  
+**अऴैक्कुम्** = कूप्पिडुगिऱ  
+**तॊण्डर्** = कैङ्गरियत्तैये निरूबगमागवुडैय पागवदर्गळिऩ्  
+**अडि पॊडि** = तिरुवडित्तूळ्गळिले  
+**नाम् आड पॆऱिल्** = नाम अवगाहिक्कप्पॆऱ्‌ऱाल् (पिऱगु)  
+**कङ्गै नीर्** = कङ्गा जलत्तिले  
+**कुडैन्दु आडुम् वेट्कै** = अवगाहित्तु नीराडवेणुमॆऩ्गिऱ आसैयाऩदु  
+**ऎऩ् आवदु** = एदुक्कु?
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+“पॆण्डिराल् सुगङ्गळुय्प्पाऩ् पॆरियदोरिडुम्बैबूण्डु, उण्डिराक् किडक्कुम्बोदु मुडलुक्के करैन्दु नैन्दु” ऎऩ्ऱबडि अल्लुम् पगलुम् सरंसारिग सिन्दऩैगळे निगऴुम् लौगिगर्बडि यिल्लामल् ऎम्बॆरुमाऩुडैय तिव्यसरिदङ्गळैये माऱि माऱि अनुसन्दित्तु, अव्वनुसन्दानत्ताऱ्‌ पिऱन्द उगप्पु उळ्ळडङ्गामल् पगन्नामङ्गळै वाय्विट्टुक् कदऱुगिऩ्ऱ श्रीवैष्णवर्गळिऩ् श्रीबाददूळिगळिल् अवगाहिक्कप्पॆऱ्‌ऱाल्, पिऱगु ‘कङ्गैयिल् नीराडवेणुम्’ ऎऩ्गिऱ विरुप्पमुम् वियर्त्तमेयाम् ऎऩ्गिऱार्। ऎप्पोदो ऒरु समयत्तिल् मात्तिरमे कङ्गैक्कु ऎम्बॆरुमाऩुडैय तिरुवडि सम्बन्द मुण्डु। श्रीवैष्णवर्गळुक्कु अदु अनवरदम् उण्डागैयाल् कङ्गास्नानत्तिऱ्‌ काट्टिल् श्रीवैष्णव पाददूळियिल् अवगाहामे सिऱक्कु मॆऩ्ग। "कङ्गैयिऱ्‌ पुऩिदमायगाविरि” (तिरुमालै) ऎऩ्ऱ विडत्तुम्, ' हसन्दी॥॥माबगा” (श्रीरङ्गराजस्तवम्) ऎऩ्ऱ विडत्तुम् इव्वर्त्तम् विसदम्। आडुम् वेट्कै= आडुदऱ्‌कुक् कारणमागिय वेट्कै: कारियप्पॊरुळिल् वन्द पॆयरॆच्चम्। नीडुमामरञ् जॆऱ्‌ऱ वरलाऱु: इरावणऩ् कवर्न्दु सॆऩ्ऱ सीदैयैत् तेडिक् कॊण्डु सॆऩ्ऱ रामलष्मणर्गळै हनुमाऩ् मूलमागत् तोऴमै कॊण्ड पिऱगु। सुक्रीवऩ्, तऩदु पगैवऩुम् महाबलसालियुमाऩ वालियैक् कॊल्लुम् वल्लमै इरामबिराऩुक्कु उण्डो इल्लैयो वॆऩ्ऱु ऐयमुऱ्‌ऱु, तऩ् सन्देहन् दीरुम्बडि ' ऎदिरिलुळ्ळ सप्तसाल वरुक्षङ्गळै एगगालत्तिल् तॊळैबडुम्बडि ऎय्य वेण्डुम्' ऎऩ्ऱु सॊल्ल, उडऩे इरामबिराऩ् ऒरम्बु तॊडुत्तु अन्द सप्तसाल व्रुक्षङ्गळै ऒरुङ्गु तॊळैबडुत्तिऩऩ् ऎऩ्बदाम्।
+</details>
 </details>
 </details>
 ## ०३ एऱडर् त्तदु
@@ -323,6 +375,29 @@ AzhwArs, Acharyas and the commentators of the Dhivya prabandhams extol the bhAga
 
 ERadarththathum Enamaay nilam keendathum munn iraamanaay maaRadarththathum maNNaLanthathum sollippaadi vaNN ponnippE raaRu pOl varum kaNNa neerkoNdu arangankOyil thirumuRRam sERusey thoNdar sEvatich chezhun chERu en sennik kaNivanE 2.3 SrI Ranganatha incarnated as all these avatAraas The Lord had victoriously killed seven bulls for the hand of Nappinnai Piraatti; He had lifted the huge bhUmi on His horn during Sri Varaaha avathAram (Boar) for the sake of Bhoomi Piraatti to save her from deep troubled waters; Took birth as Rama, separated from Sita and killed the enemy Ravana, who had abducted the Jagan matha, Sita piraaTTi; grew so tall and huge as Trivikraman [[P49]] to measure the Universe and got back the worlds that were taken away by Mahaa Bhali for the sake of Devendran; Such wonderful and divine deeds of the Lord are reminisced, remembered and are sung joyously and devotedly by these bhAgawathas of Srirangam; the tears of love and joy, tears of emotions from the eyes of these bhAgawathas flow like the river Cauveri in the corridors of Srirangam, where Lord Sriranganathan is reclining and the praakaarams (corridors) are now filled with the sERu (dust from their feet + waters of tears from the eyes of bhAgawathas). I would like to adorn my head with this sERu (muddy water mixture) like ThirumaN?
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**एऱु अडर्त्तदुम्** = (नप्पिऩ्ऩैक्काग) एऴु रिषबङ्गळै वलियडक्कियदुम्  
+**एऩम् आय् निलम् किण्डदुम्** = वराहरूबियाय् पूमियैक् कोट्टाऱ्‌ कुत्तियॆडुत्तदुम्  
+**मुऩ् इरामऩ् आय्** = मुऩ्बु सक्रवर्त्ति तिरुमगऩाय्प् पिऱन्दु  
+**माऱु अडर्त्तदुम्** = सत्रु राक्षसर्गळैक् किऴङ्गॆडुत्तदुम्  
+**मण् अळन्ददुम्** = (त्रिविक्रमऩाय्) उलगळन्ददुम् (आगिय इन्द सरिदङ्गळै)  
+**सॊल्लि पाडि** = वायाऱ्‌ सॊल्लि वाय्विट्टुप् पाडि  
+**वण् पेर् पॊऩ्ऩि आऱु पोल् वरुम् कण्ण नीर् कॊण्डु** = औदार्यत्तैयुम् पॆरुमैयैयुडैय काविरियाऱु पोल् पॆरुगुगिऩ्ऱ आनन्दबाष्पङ्गळाले  
+**अरङ्गऩ् कोयिल् तिरु मुऱ्‌ऱम्** = नम् पॆरुमाळ् सन्नदि उळ् तिरु मुऱ्‌ऱत्तै  
+**सेऱु सॆय् तॊण्डर्** = सेऱाक्कुगिऱ पागवदर्गळिऩ्  
+**से अडि सॆऴु सेऱु** = तिरुवडिगळाल् तुगैयुण्ड अऴगिय सेऱ्‌ऱै  
+**ऎऩ् सॆऩ्ऩिक्कु अणिवऩ्** = ऎऩ्ऩुडैय नॆऱ्‌ऱिक्कु तिलगमागक् कॊळ्वेऩ्
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+ऎम्बॆरुमाऩुडैय पल अवदार सरित्तिरङ्गळैये अनवरदम् वायारप् पाडिक्कॊण्डु अऩ्बु मिगुदियाल् कण्गळिऩ्ऱु पॆरिय नदिबोलप् परवसमागप् पॆरुगुगिऩ्ऱ आनन्द पुष्पङ्गळाले श्रीरङ्गनादऩ् सन्निदित् तिरुमुऱ्‌ऱत्तैच् चेऱाक्कुगिऩ्ऱ श्रीवैष्णवर्गळिऩ् तिरुवडिगळाल् तॊगैयुण्ड सेऱ्‌ऱै ऎऩदु तलैक्कु अलङ्गारमागक् कॊळ्वेऩ् ऎऩ्गिऱार्।  कण्णनीर् ऎव्वळवु अडक्किऩालुम निल्लामल् पॆरुवॆळ्ळमिडुदऱ्‌कुप् पॊरुत्तमाऩ त्रुष्टान्दम् काविरियेयाम्।  कण्ण नीर्= (कण् अ) अ-आऱाम् वेऱ्‌ऱुमै युरुबु कण्गळिऩुडैय नीर् ऎऩ्ऱबडि।
+</details>
+</details>
 </details>
 ## ०४ तोय् त्तण्
 
@@ -429,6 +504,38 @@ Now let us enjoy the verse:
 
 2.4 thOyththa thaNthayir veNNai paaludan uNdalum udanRu aaychchikaNdu aarththa thOLudai empiraan ennaranganukku adiyaarkaLaai naaththazhumpezha naaraNaa enRazhaitthu meythazhumbath thozhuthu yEththi,inbuRum thoNdarsEvadi yEththi vaazhththum en nenjamE 2.4 The cool, fresh, just fermented milk yoghurt, the butter that is just churned out from another yoghurt, the fresh milk (in another pot) were all consumed at a stretch and while doing so, was caught red handed (or white handed) by Yasodha PiraaTTi and was tied down tightly by her around His waist; Such Parama sowlabhyan, sowseelyan, Our Lord, Our Master, Lord Sri Ranganathan is worshipped by these devotees, Bhagawathas of Srirangam; they are enslaved by His majestic beauty and they call Him repeatedly seasoning their tongue with the constant rendering of His divine name Narayana, Narayana, Narayana, Narayana again and again without any interruption; they prostrate on the ground again and again contemplating at His Lotus Feet; (puna: puna: thayir venney uNDal [[P51]] praNamya); they sing and utter words of praise of His kalyANa guNas (with sthothras);my mind would sing in praise of these greatest bhAgawathas; sing maglasasanams for their lotus feet always.
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**तोय्त्त तण् तयिर्** = तोय्त्त तण् तयिर्  
+**वॆण्णॆय्** = वॆण्णैयैयुम् पालैयुम्  
+**पाल्** = पालैयुम्  
+**उडऩ् उण्डलुम्** = ऒरे कालत्तिले अमुदु सॆय्दवळविल्  
+**आय्च्चि** = यसोदैप्पिराट्टियाऩवऩळ्  
+**कण्डु उडऩ्ऱु** = (अन्द कळवुदऩ्ऩैप्) पार्त्तु कोबित्तु  
+**आर्त्त** = (पिऱगु अवळाले) पिडित्तुक् कट्टप्पट्ट  
+**तोळ् उडै** = उडैगळैयुडैय  
+**ऎम्बिराऩ्** = ऎमक्कुत् तलैवऩाऩ  
+**ऎऩ् अरङ्गऩुक्कु** = ऎऩ् रङ्गनादऩुक्कु  
+**अडियार्गळ् आय्** = आट्पट्टवर्गळाय्  
+**ना तऴुम्ब ऎऴ** = नाक्कुत् तडिक्कुम्बडि  
+**नारणा ऎऩ्ऱु अऴैत्तु** = नारायणा! ऎऩ्ऱु कूप्पिट्टु  
+**मॆय् तऴुम्ब तॊऴुदु** = सरीरम् काय्प्पेऱुम्बडि सेवित्तु  
+**एत्ति** = तोत्तिरम् पण्णि  
+**इऩ्बुऱुम्** = आऩन्दमडैगिऩ्ऱ  
+**तॊण्डर्** = श्रीवैष्णवर्गळुडैय  
+**से अडि** = तिरुवडिगळै  
+**ऎऩ् नॆञ्जम्** = ऎऩ् मऩमाऩदु  
+**एत्ति वाऴ्त्तुम्** = तुदित्तु (अवर्गळुक्के) पल्लाण्डु पाडुम्
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+“ऎत्तिऱम्! उरलिऩोडिणैन्दिरुन्देङ्गिय ऎळिवे!” ऎऩ्ऱु नम्माऴ्वार् आऱुमादम् मोहित्तुक्किडक्कुम्बडि मयक्कवल्ल  कण्णिनुण् सिऱुत्ताम्बिऩाल् कट्टुण्ड अबदानत्तै अनुसन्दित्तु, “कॊण्डल् वण्णऩैक् कोवलऩाय् वॆण्णॆयुण्डवायऩ्-अणियरङ्गऩ्” ऎऩ्ऱबडि श्रीरङ्गनादऩै अक्कण्णबिराऩागप् पावित्तुप् पणिसॆय्युम् श्रीवैष्णवर्गळुक्कुप् पल्लाण्डु पाडुवदैये तॊऴिलागक् कॊण्डिरुप्पेऩ् नाऩ् ऎऩ्गिऱार्।
+</details>
+</details>
 </details>
 ## ०५ पॊय् शिलैक्कूरलेऱ्ऱॆरुत्त
 
@@ -528,6 +635,34 @@ Sri SMS Chari mentions: That is what would please the Lord. Even a respectful at
 मॆय्चिलिर्प्पवर् तम्मैये निऩैन्तु* ऎऩ्मऩम् मॆय् चिलिर्क्कुमे  
 
 2.5 poysilaik kural yERRu yeruththam iRuththu pOrara veerththakOn seysilaichchudar soozhoLitthiNNa maamathiL thennaranganaam meysilaik karumEgam onRu thamm nenjil ninRu thigazhappOi meysilirppavar thammaiyE ninainthu yenmanam mey silirkkumE 2.5 The Lord who conquered and killed the seven strong angry bulls; who danced on [[P52]] the heads of Kaalingan snake and crushed them; who reclines in the dhivya desam of Srirangam, surrounded by tall shining and strong ramparts made of rock stones; whose dhivya mangaLa vigraham is like the divine bow and is like the dark, dense, rain-laden clouds, is contemplated by the ardently devoted bhAgawathas of Srirangam in their hearts permanently with hairs standing on its head (with bhagavad anubhavams). My heart thinks of these blessed bhAgwathas and melts at their devotion; with hairs on my body standing on their heads.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**पॊय्** = क्रुत्रिममाय्  
+**सिलैगुरल्** = कोबत्तै वॆळियिडुगिऩ्ऱ कोषत्तै युडैत्ताऩ  
+**एऱु** = (एऴु) रिषबङ्गळिऩ्  
+**ऎरुत्तम् इऱुत्तु** = मुसुप्पुगळै मुऱित्तवऩाय्  
+**पोर् अरवु ईर्त्त कोऩ्** = पोर् सॆय्यवन्द काळिय नागत्तै निरसित्तस्वामियाय्,  
+**सिलै सॆय्** = कल्लिऩाल् सॆय्यप्पट्टु  
+**सुडर्ऒळि** = मिक्क तेजस्सैयुडैत्ताय्  
+**तिण्णम्** = त्रुडमायिरुक्कुन्दऩ्मैयैयुम् उडैत्ताय्  
+**मा** = पॆरिदाऩ  
+**मदिळ् सूऴ्** = मदिगळाले सूऴप्पट्ट  
+**तॆऩ् अरङ्गऩ् आम्** = तॆऩ्ऩरङ्गत्तिल् ऎऴुन्दरुळियिरुप्पवऩाऩ रङ्गनादऩागिय  
+**मॆय् सिलै करु मेगम् ऒऩ्ऱु** = सरीरत्तिल् विल्लोडु कूडिय ऒरु काळमेगमाऩदु  
+**तऩ् नॆञ्जुळ् निऩ्ऱु तिगऴप्पोय्** = तङ्गळ् मऩदिल् निलैत्तु विळङ्गप् पॆऱ्‌ऱ  
+**मॆय् सिलिर्प्पवर् तम्मैये** = मयिर्क्कूच् चॆऱियुम् सरीरमुडैय श्रीवैष्णवर्गळैये  
+**ऎऩ् मऩम् निऩैन्दु** = ऎऩ् नॆञ्जाऩदु अनुसन्दित्तु  
+**मॆय् सिलिर्क्कुम्** = मयिर्क्कूच्चॆऱियप् पॆऱ्‌ऱदु।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+अडियार्गळै आट्कॊळ्वदऱ्‌काग अरुमैयाऩ सॆयल्गळैच् चॆय्दरुळिऩ ऎम्बॆरुमाऩागिऱ काळमेगत्तै ह्रुदयत्तिले वहिक्कप्पॆऱ्‌ऱु ऎप्पोदुम् मयिर्क्कूच्चॆऱियुम् तिरुमेऩियैयुडयरा यिरुक्किऩ्ऱ श्रीवैष्णवर्गळै अनुसन्दित्तु, अवर्गळ् पाडुम् पाट्टै ऎऩ्ऩॆञ्जु पडानिऩ्ऱ तॆऩ्गिऱार्। एऱ्‌ऱॆरुत्तमिऱुत्त वरलाऱु: कण्णबिराऩ् नप्पिऩ्ऩैप् पिराट्टियैत् तिरुमणम् पुणर्दऱ्‌काग, अवळ् तन्दै कन्यासुल्गमागक् कुऱित्तबडि, यावर्क्कुम् अडङ्गाद असुरावेसम् पॆऱ्‌ऱ एऴु ऎरुदुगळैयुम् एऴु तिरुवुरुक्कॊण्डु सॆऩ्ऱु वलियडक्कित्तऴुविऩ ऩॆऩ्बदाम्। अरवीर्त्त वरलाऱु: यमुना नदियिल् ओर् मडुविल् इरुन्दु कॊण्डु अम्मडु मुऴुवदैयुम् तऩ् विषाक्नियाल् कॊदिप्पडैन्द नीरुळ्ळदाय्प् पाऩत्तुक्कु अनर्हमागच् चॆय्द काळियऩॆऩ्ऩुम् कॊडिय ऐन्दलै नागत्तैक् किरुष्णऩ् तण्डिक्कवेण्डुमॆऩ्ऱु तिरुवुळ्ळङ्गॊण्डु, अम्मडुविऱ्‌कुच् चमीबत्तिलुळ्ळदॊरु कडम्ब मरत्तिऩ् मेलेऱि अम्मडुविऱ्‌ कुदित्तु, कॊडिय अन्नागत्तिऩ् पडङ्गळिऩ् मेलेऱित् तुवैत्तु नर्त्तऩञ्जॆय्दु नसुक्कि वलियडक्कुगैयिल् ' माङ्गल्य पिक्षै इट्टरुळ वेण्डुम्' ऎऩ्ऱु तऩ्ऩै वणङ्गिप् पिरार्त्तित्त नाग कऩ्ऩिगैगळिऩ् विण्णप्पत्तिऩ्बडि अन्दक् काळियऩै उयिरोडु कडलिऱ्‌ सॆऩ्ऱु वाऴुमाऱु विट्टरुळिऩऩ् ऎऩ्बदाम्। “तिगऴप्पोय्” ऎऩ्ऱ विडत्तु, पोय्-वार्त्तैप्पाडु। “मऩम् मॆय्सिलिर्क्कुम्” ऎऩ्ऱदु-मऩम् विगारप्पडानिऩ्ऱ तॆऩ्ऱबडि।
+</details>
 </details>
 </details>
 ## ०६ आदियन्तमनन्तमऱ् पुतमान
@@ -641,6 +776,37 @@ the wonderful one, the dear god of the gods:
 aadhi andham anantham aRputhamaana vaanavar thampiraan paadhamaamalar soodum paththiyilaatha paavikaL uyndhida theethil nanneri kaatti yengum thirindhu arangan yemmaanukkE [[P53]] kaathal seythoNdarkku yeppiRappilum kaathalseyyum yen nenjamE 2.6 The Lord Sriman Narayanan is Jagath kaaraNa bhoothan; He is Jagath rakshakan; even during the Cosmic dissolution, He would protect us and stay as youthful as ever; Sarva vyApakan (manifests everywhere and in everything, (within and outside); The most wonderful one (ascharya bhoothan); the chief of Nithyasuris; He is the Lord Sri Ranganathan. He resides on this earth to save even those who are devoid of bhakthi towards Him and transforms them slowly and steadily to make them adorn their heads (ultimately) the lotus feet of Sriranganathan. The blemishless devotees of Lord Ranganathan shows the way and adheres to the anushtAnam, the faultless code of conduct in their lives and are the role models for the whole world (mElayaar seyvanagaL) and are deeply devotes to the Lord of Srirangam. My mind will always be thinking of these devotees (bhAgwathas) and will always be in love with and reverence towards them in all my future births..
 
 Chief of Nithyasooris
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**आदि** = जगत्कारणबूदऩाय्  
+**अन्दम्** = प्रळयगालत्तिलुम् वाऴ्बवऩाय्  
+**अनन्दम्** = सर्वव्याबियाय्  
+**अऱ्‌पुदम् आऩ** = आच्चरिय पूदऩाय्  
+**वाऩवर् तम्बिराऩ्** = अमरर्क्कदिबदियाऩ रङ्गनादऩुडैय  
+**मा मलर् पादम्** = सिऱन्द मलर्बोऩ्ऱ तिरुवडिगळै  
+**सूडुम् पत्ति इलाद** = सिरसा वहिप्पदऱ्‌ कुऱुप्पाऩ अऩ्बु इल्लाद  
+**पाविगळ् उय्न्दिड** = पाबिगळुम् उज्जीविक्कुम्बडि  
+**ऎङ्गुम् तिरिन्दु** = सर्वदेसङ्गळिलुम् सञ्जारञ् जॆय्दु  
+**तीदु इल्** = कुऱ्‌ऱमऱ्‌ऱ  
+**नल् नॆऱि** = नल्वऴिगळै  
+**काट्टि** = (तमदु अनुष्टानमुगत्ताले) वॆळिप्पडुत्तिक्कॊण्डु  
+**ऎम्माऩ्** = नमक्कुत् तलैवऩाऩ  
+**अरङ्गऩुक्के** = श्रीरङ्गनादऩुक्के  
+**कादल् सॆय्** = पक्ति पूण्डिरुक्किऩ्ऱ  
+**तॊण्डर्क्कु** = पागवदर्गळ् विषयत्तिल्  
+**ऎऩ् नॆञ्जम्** = ऎऩदु मऩमाऩदु  
+**ऎप्पिऱप्पिलुम्** = ऎन्द जऩ्मत्तिलुम्  
+**कादल् सॆय्युम्** = अऩ्बु पूण्डिरुक्कुम्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+सगल जगत्कारण पूदऩाय् सर्वव्याबगऩाऩ ऎम्बॆरुमाऩिडत्तु अऩ्बु इल्लादवर्गळाऩ पाविगळुम् अव्वऩ्बैप् पॆऱ्‌ऱु उज्जीविक्कुमाऱु तेस तेसान्दरङ्गळॆङ्गुम् सञ्जरित्तु स्वरूबानुरूबमाऩ अर्त्त विसेषङ्गळै आङ्गाङ्गु उबन्यासमुगेन उबदेसित्तुवरुम् श्रीवैष्णवर्गळुक्के नाऩ् पिऱविदोऱुम् अऩ्बु पाराट्टुवेऩ् ऎऩ्गिऱार्। “ऎप्पिऱप्पिलुम्” ऎऩ्ऱ सॊऱ्‌पोक्काल्, अप्पडिप्पट्ट श्रीवैष्णवर्गळ् पक्कल् पक्ति पण्णुवदऱ्‌काग इऩ्ऩुम् पल जन्मङ्गळैत् ताम् पॆऱ विरुम्बियिरुक्कुमाऱु विळङ्गुमॆऩ्ब।
+</details>
 </details>
 </details>
 ## ०७ कारिनम् पुरैमेनि
@@ -756,6 +922,33 @@ chengayal paayneerth thiruvarangaththaai!* ivaLthiRaththu yen cheykinRaayE?
 
 -Thiruvaimozhi 7.2.1 PerumaanE ! ThiruvarangaperumaanE! My girl has been always thinking of You and has been crying ceaselessly with no sleep during the nights and the daytime as well. She is even splashing her tears (that flood the entire area in such quantum). She thinks of Your Most Beautiful fragrant ornaments and says: "sanghum Chakram" with folded hands (to pay obeisance to You and offer Shraddhaanjali). She wonders at the exquisite beauty of Your lovely, Lotus like Eyes and melts at that thinking alone. "How will I ever be able to survive without You"- She has been crying like that. She has been digging the Earth with both her hands (in search of You) and is remorse with tears in her eyes. Oh Periya PerumaaLE! (Big Lord!) The One who is lying down at Srirangam! What are You going to do with my darling Girl?
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**कार् इऩम् पुरै** = मेगङ्गळिऩ् तिरळै ऒत्त  
+**मेऩि** = तिरुमेऩियैयुम्  
+**नल् कदिर्** = अऴगिय लावण्यत्तैयुम्  
+**मुत्तम् वॆण् नगै सॆय्य वाय्** = मुत्तुक्कळ् पोल् वॆळुत्त पुऩ् सिरिप्पैयुडैय सिवन्द तिरुप्पवळत्तैयुम्  
+**आरम् मार्वऩ्** = मुक्ताहारमणिन्द मार्वैयुमुडैयऩाऩ  
+**अरङ्गऩ् ऎऩ्ऩुम्** = श्रीरङ्गनादऩागिऱ  
+**अरुम्बॆरुम् सुडर्ऒऩ्ऱिऩै** = अरुमै पॆरुमैयुळ्ळ विलक्षणमाऩदॊरु तेजस्सै  
+**सेरुम् नॆञ्जिऩर् आगि** = किट्टि अनुबविक्कवेणुमॆऩ्गिऱ सिन्दैयैयुडैयवराय्  
+**सेर्न्दु** = (अङ्ङऩमे) सेर्न्दु  
+**कसिन्दु इऴिन्द** = (पक्ति पारवच्यत्ताले) सुरन्दु पॆरुगिऩ  
+**कण् नीर्गळ्** = आनन्द पाष्पङ्गळ्  
+**वार निऱ्‌पवर्** = वॆळ्ळमिट्टॊऴुगुम्बडि निऱ्‌कुमवर्गळुडैय  
+**ताळ् इणैक्कु** = इरण्डु तिरुवडिगळ् विषयत्तिल्  
+**ऎऩ् नॆञ्जम्** = ऎऩ् मऩमाऩदु  
+**ऒरु वारम् आगुम्** = ऒप्पऱ्‌ऱ अऩ्बैयुडैयदागुम्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+पल काळमेगङ्गळ् तिरण्डाऱ्‌पोऩ्ऱु विळङ्गुगिऩ्ऱ तिरुमेऩियैयुम्, अत्तिरुमेऩियिल् ओडुगिऩ्ऱ विलक्षणमाऩ लावण्यत्तैयुम्, मुत्तुवरिसै पोऩ्ऱ पुऩ् मुऱुवलैयुमुडैय तिरुवदरत्तैयुम्, मुत्तुमालैयणिन्द तिरुमार्बैयुमुडैयऩाऩ श्रीरङ्गनादऩॆऩ्गिऱ ऒरु परञ्जोदियै अडिबणिन्दु कण्णुङ् गण्णीरुमाय् निऱ्‌कुम् श्रीवैष्णवर्गळुक्के ऎऩ् नॆञ्जमाऩदु अनन्यप्रयोजनमाय् आट्पट्टु निल्ला निऩ्ऱदॆऩ्गिऱार्। नऱ्‌कदिर् ऎऩ्बदै मुत्तुक्कु अडैमॊऴियाक्कि, ' नल्ल ऒळिबॊरुन्दिय ऎऩ्ऱुरैत्तलु मॊऩ्ऱु। “कण्णीर्गळाल्" ऎऩ्ऱ विडत्तु, आल् - असै।
+</details>
+</details>
 </details>
 ## ०८ मालैयुऱ्ऱकडल् किडन्दवन्
 
@@ -855,6 +1048,32 @@ bhAgawatha kainkarya is the utmost and ultimate in Srivaishnava life. Eedu vyaak
 2.8 maalaiyuRRa kadal kidanthavan vaNdu kiNdu naRunthuzhaai maalaiyuRRa varaip perunthirumaarvanai malark kaNNanai maalaiyuRRu yezhundhadip paadith thirinthu arangan yemmaanukkE maalaiyuRRidum thoNdar vaazhvukku maalaiyuRRathu yen nenjamE 2.8 The waves of ThiruppaRkadal (milky ocean) get so excited as they touch the dhivya mangaLa roopam of the Lord Sriman NarayaNan (Ksheerabdhi sayanan); The Lord wears on His strong broad divine chest, the divine garland of thuLasi leaves where even the bees hum enter into the garland to drink the honey from these thuLasi leaves; the Lord who has well laid out large, well spread ruddy lined red lotus like most beautiful eyes- He is the Lord Sri Ranganatha of Srirangam. He is My swami.
 
 Thinking and contemplating, meditating only on my Swami Sri Ranganathan, these blessed bhakthas of Srirangam, with such a love and intense devotion to Lord Sriranganathan, sing in praise of Him, dance with joy and bhakti, like mad [[P57]] men (madly in love with Him, as if intoxicated with Him). My mind would always be in love with the kainkarya sri of these bhAgawathas of Srirangam.
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**मालै उऱ्‌ऱ कडल्** = (तऩ् तिरुमेऩि स्पर्सत्ताले) अलैयॆऱिगिऱ तिरुप्पाऱ्‌कडलिल्  
+**किडन्दवऩ्** = पळ्ळिगॊळ्बवऩुम्  
+**वण्डु किण्डु नऱुदुऴाय् मालै उऱ्‌ऱ** = (तेऩुक्काग) वण्डुगळ् कुडैया निऩ्ऱुळ्ळ तिरुत्तुऴाय् मालैयै अणिन्द  
+**वरै पॆरु तिरुमार्बिऩै** = मलैबोऱ्‌ पॆरुमै तङ्गिय तिरुमार्बैयुडैयवऩुम्  
+**मलर् कण्णऩै** = सॆन्दामरै मलर्बोऩ्ऱ तिरुक्कण्गळैयुडैयवऩुमाऩ श्रीरङ्गनादऩ् विषयत्तिल्  
+**मालै उऱ्‌ऱु** = व्यामॊहत्तै अडैन्दु  
+**ऎऴुन्दु आडि** = (इरुन्दविडत्तिलिरामल्) ऎऴुन्दु कूत्ताडि  
+**पाडि** = (वायारप्) पाडि  
+**तिरिन्दु** = (तिव्य तेसङ्गळ्दोऱुम्) सञ्जरित्तु  
+**अरङ्गऩ् ऎम्माऩुक्के** = ऎमक्कु स्वामियाऩ श्रीरङ्गनादऩ् विषयत्तिले  
+**मालै उऱ्‌ऱिडुम्** = पित्तेऱित् तिरिगिऩ्ऱ  
+**तॊण्डर्** = श्रीवैष्णवर्गळुडैय  
+**वाऴ्वुक्कु** = श्रीवैष्णव लष्मिक्कु  
+**ऎऩ् नॆञ्जम् मालै उऱ्‌ऱदु** = ऎऩ् मऩम् मयङ्गिक्किडक्किऩ्ऱदु।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+तिरुप्पाऱ्‌कडलिल् पळ्ळिगॊळ्बवऩुम् नऱुन्देऩ् मिक्क सॆव्वित् तुऴाय् मालैयैयणिन्द पॆरुन् दिरुमार्बैयुडैयवऩुम् पुण्डरीगाक्षऩुमागिय श्रीरङ्गनादऩ् विषयत्तिले मैयल्गॊण्डु इरुन्दविडत्तिलिरुक्क वॊट्टामैयाले ऎऴुन्दु आडुवदु पाडुवदाय् विगारप्पडुगिऩ्ऱ श्रीवैष्णवर्गळुडैय अन्द श्रीवैष्णवलष्मिक्के ऎऩ् नॆञ्जु पित्तेऱा निऩ्ऱ तॆऩ्गिऱार्। अप्पडिप्पट्ट निलैमै नमक्कु वाय्क्कुमो? ऎऩ्ऱु आसै कॊळ्ळा निऩ्ऱदॆऩ्ऱबडि। इरण्डामडियिल् मात्तिरम् मालै ऎऩ्बदु नादा ऎऩ्ऱ वडसॊल् विगारम्।  मऱ्‌ऱ मूऩ्ऱडिगळिलुळ्ळ मालै-मोहम् ऎऩ्ऩुम् पॊरुळदाऩ् माल् ऎऩ्ऩुञ् जॊल् इरण्डाम् वेऱ्‌ऱुमै युरुबेऱ्‌ऱदु।
+</details>
 </details>
 </details>
 ## ०९ मॊय् त्तु
@@ -969,6 +1188,34 @@ Sri Ramanujacharya requests the Lord for Para Bhakti, Para JnAna and Parama Bhak
 
 (Remain in Srirangam engaged in constant recitation of the Dvaya Mantram until thy body falls to the earth).
 </details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**कण् पऩि** = आनन्द पाष्पमाऩदु  
+**मॊय्त्तु सोर** = इडैविडामल् सॊरियवुम्  
+**मॆय्गळ् सिलिर्प्प** = मयिर्क्कूच्चॆऱियवुम् उडल्  
+**ऎङ्गि इळैत्तु निऩ्ऱु** = नॆञ्जु तळर्न्दु कळैत्तुप् पोय्  
+**ऎय्त्तु** = निलै तळर्न्दु  
+**कुम्बिडु नट्टम् इट्टु** = महा कोलाहलत्तोडु कूडिय नर्त्तऩत्तैप् पण्णि  
+**ऎऴुन्दु आडि पाडि इऱैञ्जि** = निऩ्ऱविडत्तु निल्लामल् (पल विद) आट्टङ्गळाडिप् पाट्टुगळ् पाडि वणङ्गि,  
+**ऎऩ् अत्तऩ्** = ऎऩक्कुत् तन्दैयाय्  
+**अच्चऩ्** = स्वामियाऩ  
+**अरङ्गऩुक्कु** = श्रीरङ्गनादऩुक्कु  
+**अडियार्गळ् आगि** = अडियवर्गळाय्  
+**अवऩुक्के** = अन्द रङ्गनादऩ् विषयत्तिलेये  
+**पित्तर् आमवर्** = पित्तेऱित् तिरिगिऱवर्गळ्  
+**पित्तर् अल्लर्गळ्** = पैत्तियक्कारर्गळल्लर्;  
+**मऱ्‌ऱयार् मुऱ्‌ऱुम्** = (पत्तिगार्यमाऩ इन्द व्या मोहमिल्लाद) मऱ्‌ऱबेर्गळॆल्लाम्  
+**पित्तरे** = पैत्तियक्कारर्गळ् ताऩ्।
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+आऴ्वारै नोक्किच् चिलर् ओय्! पैत्तियक्कारर्गळ् विषयत्तिलेया उमक्कुप् पैत्तियम् पिडित्तदु? ऎऩ्ऱु केट्क; स्वरूबत्तुक्कु अनुरूबमाऩ विषयत्तिल् पित्तेऱुमवर्गळ् पैत्तियक्काररल्लर् ऎऩ्गिऱार्। “(मऱ्‌ऱैयार् मुऱ्‌ऱुम् पित्तरे।) इन्द पक्तिगार्यमाऩ पित्तु इल्लादवर्गळडैयप् पित्तर्, अक्कलक्कमिल्लादे तॆळिन्दिरुक्कुमवर् सनगादिगळे यागिलुम् अवर्गळ् पित्तर्" ऎऩ्ऱ वियाक्कियाऩ श्रीसुक्ति नोक्कुग। कुम्बिडु कट्टमिट्टु - तलैगीऴागक् कूत्ताडि, ऎऩ्ग।
+</details>
+</details>
 </details>
 ## १० अल्लि मामलर्
 
@@ -1068,6 +1315,30 @@ they will become the devotees of his devotees:
 allimaamalar mangai naathan aranganmey adiyaarkaL thamm yellaiyil adimaith thiRaththinil yenRum mEvu manaththanaam kollikaavalan koodalnaayakan kOzhikkOn kulasEkaran sollin inthamizh maalai vallavar thoNdar thoNdarkaL aavarE 2.10 Kulaseakara sings these verses on the truly and divinely blessed bhAgawathas, who have unalloyed devotion to Lord Sri RanganAthan - the master and chief of Sri Mahalakshmi seated on the red petalled lotus flower. Kulasekara has his mind always on these greatest bhAgawathas; he is the king of kolli nagaram; the nayaka of Madurai (koodal desam); the chief of URaiyoor. He has sung these verses in sweet and chaste tamil with poetic meters and those who are blessed to recite and read these ten verses will become the servants of these servants of the Lord.
 
 [[P61]] 3rd Decad - मुमूऩ्ऱाम् पत्तु
+</details>
+
+<details><summary>अण्णङ्गराचार्यः</summary>
+
+<details><summary>अण्णङ्गराचार्यः - पदवुरै</summary>
+
+**अल्लि मामलर् मङ्गैनादऩ्** = अगविदऴ्गळैयुडैय सिऱन्द (तामरै) मलरिल् पिऱन्द पिराट्टिक्कुक् कणवऩाऩ  
+**अरङ्गऩ्** = श्रीरङ्गनादऩुडैय  
+**मॆय्अडियार्गळ् तम्** = उण्मैयाऩ पक्तर्गळुडैय  
+**ऎल्लैयिल् अडिमैत्तिऱत्तिऩिल्** = ऎल्लैयिले उळ्ळ सेषव्रुत्तियिले  
+**ऎऩ्ऱुम् मेवु मऩत्तऩ् आम्** = ऎप्पोदुम् पॊरुन्दिय तिरुवुळ्ळत्तै युडैयवरुम्  
+**कॊल्लि कावलऩ्** = कॊल्लिनगर्क्कु अरसरुम्  
+**कूडल् नायगऩ्** = मदुरैक्कु अरसरुम्  
+**कोऴि कोऩ्** = उऱैयूरुक्कु अरसरुमाऩ  
+**कुलसेगरऩ्** = कुलसेगराऴ्वरुडैय  
+**सॊल्लिऩ्** = श्रीसूक्तिळाले अमैन्द  
+**इऩ् तमिऴ् मालै वल्लवर्** = इऩिय तमिऴ्प्पासुरङ्गळै ऒदवल्लवर्गळ्  
+**तॊण्डर् तॊण्डर्गळ् आवर्** = तासानुदासरागप् पॆऱुवर्
+</details>
+
+<details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
+
+तिरुमाल् विषयत्तिले अनन्यप्रयोजनरागत् तॊण्डु पट्टिरुक्कुम् श्रीवैष्णवर्गळुडैय सरमावदि तास्यत्तिले पॊरुन्दिऩ तिरुवुळ्ळत्तैयडैयराऩ श्री कुलसेगराऴ्वार् अरुळिच्चॆय्द परम पोक्यमाऩ इत्तिरुमॊऴियै ओदवल्लवर्गळ् पागवद सेषत्वमागिऱ पुरुषार्त्तत्तैप् पॆऱुवर्गळ् ऎऩ्ऱु पलञ्जॊल्लित् तलैक्कट्टियवाऱु। ऎल्लैयि लडिमैत्किऱमावदु- "अडिया रडियार् तम् मडिया रडियार् तमक् कडिया रडियार् तम् अडिया रडि योङ्गळे" ऎऩ्ऱुम्, “ त्वत्प्रुत्य॥॥नाद" ऎऩ्ऱु मरुळिच्चॆय्द पडिये सप्तबर्व व्यवदा न तुङ्गैयाऩ सेषत्व काष्टै। इप्पडिप्पट्ट सेषत्व काष्टैयिले ऊऩ्ऱिऩविवर् अहङ्गार हेदुवाऩ “कॊल्लिगावलऩ्” इत्यादि विसेषणङ्गळै आदरित्तुक् कूऱुवाऩेऩ्? ऎऩिल्, कीऴ्त् तिरुमॊऴियिल् ईऱ्‌ऱुप्पासुरत्तिऩ् उरैयैक् काण्ग।
+</details>
 </details>
 </details>
 

@@ -37,6 +37,21 @@ there is only a little time left.
 
 ट्टम.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+अस्माभिः कथितानि तानि च दिनान्यद्यागतानि स्वयं ! दिव्येऽनन्तपुरे वरे सुरुचिरोद्याने ऽद्य रक्षाऽस्ति नः ।  
+धूपं दिव्यसुगन्धिपुष्पसरणिं श्रीवामनाङ्घ्रिद्वये कर्तुं स्तोतुमिमं च सक्तमनसां पापानि नश्यन्त्यहो ! ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+The days, I spoke to you about, are drawing near,  
+Here’s Aṉantapuram, You see, with orchards fine, our haven safe,  
+Do go there with choice flowers and incense pure  
+For Lord Vāmana’s worship and meditate; Your sins will fall off  
+By themselves, I am quite sure.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८०२ - ०९</summary>
@@ -67,7 +82,7 @@ there is only a little time left.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
 
@@ -82,6 +97,7 @@ there is only a little time left.
 [^2_9_2]: अस्मिन् दशकेऽपि
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
 
@@ -90,7 +106,6 @@ there is only a little time left.
 + आप लोगों के सुबोध के लिये मेरे द्वारा पहले बताये हुए वे दिन भी अब समीप आ रहे हैं। देखो, घने उपवनों से परिवृत अनन्तपुर ही अन्त्यसमय में समुचित रक्षा करने के सामर्थ्य से युक्त है । अतः श्रेष्ठ धूप और उत्तम सुगन्धित पुष्पों को - साधनबुद्धि किये विना एकत्र करके 'ये सब
 । वामन भगवान् के श्रीचरणों में समर्पण योग्य हैं ऐसा सङ्कल्पपुरस्सर चढ़ाकर स्तुति करने पर, सब विरोधिकर्म अपने आप ही नष्ट हो जायेंगे ॥ ९ ॥
 
-</details>
 </details>
 </details>
 
@@ -130,5 +145,21 @@ there is only a little time left.
 तामे माय्न्दु अऱुम्-प्रयत्ऩमिऩ्ऱि नसित्तॊऴियुम्  
 'नाळेलऱियेऩ्'ऎऩ्ऱु निऩैत्त नामे, 'मरणमाऩाल् वैगुन्दम् कॊडुक्कुम् पिराऩ्' ऎऩ्ऱु मुऩ् सॊऩ्ऩोमे इप्पोदु अन्द नाळ् नॆरुङ्गियुळ्ळदु तॆरिगिऱदु। अदऱ्कुमेल् इङ्गे वैक्कप्पोवदिल्लै यॆऩ्बदु निच्चयमागैयाल् वयदु मुदिर्न्द उङ्गळुक्कुम् नाळ्गळ् नॆरुङ्गिऩ ऎऩ्ऱु निऩैत्तलिल् विरोदम् ऒऩ्ऱुमिल्लै। ऎऩक्कु नॆरुङ्गिऩ ऎऩ्बदिल् संसयमेयिल्लै' तिरुवाय्मॊऴि मुडियुमळवुक्कु वन्दिरुक्किऩ्ऱदे। यार् ऎव्विद क्षेमम् वेण्डिऩालुम् ऎल्लाम् अळिक्कवाम्बडि सर्व सम्रुत्तियुडैयदाय् अऴियाद अऩन्दबुरम् सॆऩ्ऱु अवऩ् अऴगिलीडुबट्टु इवऩल्लऩो मुऩ् वामऩऩायिरुन्दु मावलियैयुम् वसम् सॆय्दवऩॆऩ्ऱु अवऩ् तिरुवडिगळिले नॆऱि तवऱामल् कॊणर्न्द मलर्गळैयुम् तूबत्तैयुम् समर्प्पिप्पोमागिल् नम्मिडम् तॊडर्न्दु निऩ्ऱ विऩैगळॆल्लाम् तामे तॊलैयुम्, आगैयाल् ईण्डॆऩच् चॆल्वो मॆऩ्ऱबडि।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र॥ नाम्-नावु, उमक्कु निमगॆ, अतियचॆन्न-तिळियुवन्तॆ हेळिद, नाळ् कळु-(अनिम) दिनगळू, नणियवान-सविापिसिदुवु. शॆटिफोलिल्-निबिडवाद वृक्षषण्णगळुळ्ळ, अनन्य पुरम् अनन्तशयनवु नन्नु - चॆन्नागि, शेमम् उडैत्तु, कण्णीर् - रक्षॆयन्नु पडॆदिरुत्तदॆ नोडिरि, तम-धूमरूपवाद धूपवन्नु, नल् विरैमलर् कळ् - ऒळ्ळॆ परिमळवुळ्ळ, पुष्पगळन्नू, तुवळू आन्नु कॊण्णु - दोष विल्लदन्तॆ सम्पादिसिकॊण्डु, वामर्न अडिक्कु ऎनु - श्रीवामनन पाद गळिगॆन्दु उद्देशिसि, ए अवन शीलादि गुणगळन्नु स्तुतिसलु, विनैकळ् - (कैय्य प्रतिबन्धकवाद) पापगळु, ताने – तावागिये, माय् न्नु अम्म् नाशहॊन्दुवुवु
+
+ता॥ नावु निमगॆ तिळिसि इद्द (अनिमकालद) दिनगळु समीपिसि दुवु. निबिड वृक्षषणगळुळ्ळ अनशनवु नमगॆल्ला रक्षॆयन्नु उण्टुमाडुवुदु-नोडिरि, दिव्यवाद धूपवन्नू परिमळवुळ्ळ पुष्पगळन्नू सादिसिकॊण्डु बन्दु श्रीवामनन पादगळल्लि समर्पिसि अवनन्नु स्तुतिसिदरॆ सकलविधवाद (कैङ्कय्य प्रति बनकरूपवाद) पाप गळू तावागिये नष्टवागुवुवु. 
+522 
+दशन शतक.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+The Āḻvār has already stated, vide IX-10-5, that he will reach the Heaven, the destined Land, at the end of the current span of life, as vouchsafed to him by the Lord at Tirukkaṇṇapuram. He now reverts to that and says that the crucial day of his departure from this world is drawing near and invites the worldlings to listen to his advice and prosper. Once he departs from this world, who else is there to tender such wholesome advice and even if there be yet another, who will listen to him? This is precisely how Lord Kṛṣṇa advised Yudhiṣṭira to go and receive instructions in the intricacies of morality and ethical values, at the feet of Bhīṣmācār, who lay on his death-bed made up of arrows, awaiting the dawn of Uttarāyaṇa for giving up his mortal coil.
+
+Lord Kṛṣṇa, though an Avatāra Himself, exhorted Yudhiṣṭira to learn all truths from Bhīsma. The Lord is Truth itself and yet. He would go unheard by the commonalty; at any rate, He may not be heard as well as they listen to the Truth-seers (Tatva Darśīs). That is why He told Arjuna, vide Bhagavad Gītā, IV-34, “By prostrations, by fair questioning and by reverential service to Truth-seeing Saints, learn, for they shall teach you wisdom”. As a matter of fact, all spiritual teaching has value only when it proceeds from recognised authority. One Pariñai Appar used to quote Parāśara Bhaṭṭar’s observation in this regard, as follows: “Unless the custodian of an article is a person of worth, the article loses value, both in the hands of the giver and the taker.”
 </details>
 </details>

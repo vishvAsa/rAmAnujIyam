@@ -8,6 +8,14 @@ title = "+०८ श्रीः श्रियै"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+प्राप्याकारोपपत्त्या जनि-परिहरणाद् विश्व-सृष्ट्यादि-शक्तेर्  
+निस्सीमानन्द-देशान्वयत **उपजगौ** रक्षणार्थावतारात् ।  
+सुप्रख्यातानुभावाद् विविध-विहरणाद् व्याप्ति-वैचित्र्यवत्त्वाद्  
+भक्तैर् द्राग्-दृश्य-भावाद् अखिल-फल-कृतेर् **मुक्ति-सौख्यं** मुकुन्दे ॥ (2-8) 30
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 आत्मान्वयिष्व् अपि हरेः प्रियताम् **अवेक्ष्य**  
@@ -33,7 +41,7 @@ title = "+०८ श्रीः श्रियै"
 इवर्, ताम् पॆऱ्ऱदाय्प् पिऱर्क्कु उपदेशिक्किऱ पेऱुदाऩ् – पिराट्टि, तिरुवडि, तिरुवऩन्दाऴ्वाऩैप् परिगरमागवुडैत्ताय्, ऎत्तऩैयेऩुम् अळवुडैयार्क्कुम् स्वयत्नत्ताले प्राबिक्क अरिदाय्, अवऩाले पॆऱप्पार्प्पार्क्कु वरुत्तमऱप् पॆऱलाय्, संसारत्तिल् भोगङ्कळ्पोले अस्थिरमायिरुक्कैयऩ्ऱिक्के नित्यमाय्, अविचदमायिरुक्कैयऩ्ऱिक्के अत्यन्तम् स्फुटमाय् दुःक्खमिश्रमायिरुक्कैयऩ्ऱिक्के सुखैकतानमाय्, मङ्गळमाय्, उत्तममाय्, अपरिच्छिन्नमाय्, इप्पडियिरुक्किऱ मुक्तप्राप्य भोगत्तैत् तमक्कुम्, तम् परिगरत्तुक्कुम् अवऩ् कॊडुप्पाऩागप् पारिक्किऱ पडियैक्कण्डु, “संसारिगळैयुम् ईद्रुचभोगिकळाम्पटि पण्णवेणुम्” ऎऩ्ऱु पार्त्तु, अवर्गळैक् कुऱित्तु हितम् अरुळिच्चॆय्य, अदु केट्टबिऩ्बुम् अवर्गळ् पऴैयनिलैयिल्निऩ्ऱुम् कुलैयादे, माल्यवाऩ् तॊडक्कमाऩार् रावणऩुक्कुच् चॊऩ्ऩ हितम्बोले अवर्गळ् इत्तै अनादरित्तिरुक्क, “नाम् नम्मुडैय अनुभवत्तै विट्टु इवर्गळोडे तुवक्कुण्गिऱ इदुक्कु प्रयोजनमॆऩ्?” ऎऩ्ऱु, वऴि पऱिक्कुम् निलत्तिल् तम् कैप्पॊरुळ् कॊण्डु तप्पिऩार् ह्रुष्टरामाबोले, “नाम् मुन्दुऱमुऩ्ऩम् इवर्गळैप् पोले आगादॊऴियप्पॆऱ्ऱोमिऱे” ऎऩ्ऱु स्वलाभत्तै अनुसन्धित्तु इऩियरागिऱार्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - ८</summary>
 
@@ -50,6 +58,7 @@ title = "+०८ श्रीः श्रियै"
 
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - ८</summary>
 
@@ -59,5 +68,13 @@ title = "+०८ श्रीः श्रियै"
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+In the last decad, the Āḻvār was overwhelmed by the Lord’s extraordinary benevolence which did not stop with him aloṇe but overflowed its continents and extended to those connected with him, seven generations, back and forth. In other words, the heavenly bliss enjoyed by the ‘*Nityās*’ in Heaven could be shared by him and his associates, right here. In his boundless compassion for the suffering humanity, caught up in the vortex of worldly life and sensual pleasures, the Āḻvār would naturally like to seize this golden opportunity and get the area of benevolence extended, by getting the ‘*Samsārīs*’ (worldlings) also associated with him as fellow-devotees. And so, he turns round and advises them to get into the Divine fold, seeing that the Lord is the one and only granter of Mokṣa, the final bliss, ridding them of the terrific involvement in worldly life, with its dreadful cycle of birth and death. It may be recalled that, once before, vide 1-2, the Āḻvār addressed the fellowbeings with whom he wished to share all that exalted knowledge about the Divine order, imparted to him by a self-revealing God.
+
+The earlier Ācāryas had held that, in this decad, the Āḻvār propagates the Lord’s Supremacy. But Śrī Parāśara Bhaṭṭar was inclined to think that the Lord’s prowess of granting ‘Mokṣa’ is being talked about in this decad. As a matter of fact, the Lord’s Supremacy has been dealt with in this very centum, in the Second decad, and there is no need to repeat it here so soon. Further, this decad is replete with expressions relating to the grant of Mokṣa. In any case, it makes no difference either way, as God-head (‘*Īśvaratva*) and the prerogative of granting Mokṣa (*Mokṣa-pradatva*) go hand in hand, vested solely in the Supreme Lord.
+
+Towards the end of this decad, as can be seen from stanza ten, the Āḻvār, however, feels frustrated by the unresponsive world around, jogging on in just the same way as before, all his advice having fallen on deaf ears, like the advice tendered by Mālyavāṉ and others to Rāvaṇa. The Āḻvār would, therefore, profitably revert to the enjoyment of the Lord as before, which got interrupted for a while because of his misplaced sympathy for those around, totally impervious to his wholesome advice. At the same time, it was no mean consolation for him. that; in the process, he escaped getting contaminated by them and becoming one of them, Great indeed is his jubilation that he could still retain, *in fact*, the priceless wealth of God-love and God-enjoyment, like that of a person who clears a dacoit-infested area without being robbed and molested.
 </details>
 </details>

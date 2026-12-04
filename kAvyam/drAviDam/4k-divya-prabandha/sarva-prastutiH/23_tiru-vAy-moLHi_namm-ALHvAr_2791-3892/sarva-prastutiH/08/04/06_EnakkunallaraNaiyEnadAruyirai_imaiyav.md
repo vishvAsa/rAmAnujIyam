@@ -36,6 +36,21 @@ Nānmugan and devotees live.
 
 कण्डॆनु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+मन्नाथं मे शरण्यं पितरमपि परं मातरं सूरिगोष्णा- श्रीशं स्वस्थाप्यवेद्यं शयितमपि विशालामृु श्रीहरिं तम् । देवानां साम्य माड्ता वसतिमुपगता यत्र सौधाश्रितायां श्रीरम्यादीशपुरां सरिदु परितले७द्राक्षमाशं तमेनम् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+My haven safe, my sole Sustainer, the All-in-one unto Celestials,  
+He, who can’t gauge His own disposition (unfathomable),  
+He, who does on the ocean vast repose, I could envision  
+In Tirucceṅkuṉṟūṟ Tirucciṟṟāṟu, abounding in solid mansions  
+And Brahmins numbering three thousand, potent like the mighty Civaṉ,  
+And Ayaṉ, in whose whose hearts the Lord stands enshrined.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३६०१ - ०६</summary>
@@ -68,7 +83,7 @@ Nānmugan and devotees live.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
 
@@ -86,6 +101,7 @@ Nānmugan and devotees live.
 [^263_2]: कुण्डलितं मूले न दृश्यते ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
 
@@ -93,7 +109,6 @@ Nānmugan and devotees live.
 
 + मेरे निर्भय रक्षक, मेरे धारक प्राणस्वरूप, नित्यसूरियों के पिता-माता, सर्वज्ञ अपने द्वारा भी जानने में अशक्य स्वभाव वाले, विशाल समुद्र में शयन करने वाले उन सर्वेश्वर को, शिव ब्रह्मा और विष्णु के सदृश, मनमें सर्वदा भगवद्गुणों का चिन्तन करने वाले तीन हजार श्रीवैष्णवों का सप्रेम निवास स्थान, सघन व सुदृढ़ भवनों से सुशोभित तिरुच्चङ्गनूर क्षेत्र के अन्तर्गत तिरुचित्तार दिव्यदेश में देखा ॥ ६ ॥
 
-</details>
 </details>
 </details>
 
@@ -138,5 +153,29 @@ Nānmugan and devotees live.
 कण्डेऩ्-सर्व पन्दुत्व सर्व कारणत्वादिगळाऩ सीर्गळुडऩ् अऩुबवित्तेऩ्।  
 इमैयवरप्पऩॆऩ्ऱाल् तन्दैयाग मट्टुमिरुक्किऱाऩॆऩ्बदल्ल, सर्वविद पन्दुवायुमिरुप्पवऩ्। तायुम् तन्दैयुम् तङ्गळ् कुऴन्दैगळुक्कुप् परिन्दु ऎल्लाम् तामे सॆय्बवरागैयाल् सेषरैक् कॊण्डु सॆय्यामल् नाऩे ऎल्लाम् सॆय्गिऱेऩ्। सङ्गु सक्रादिगळैच् चुमक्किऱेऩ् ऎऩ्गिऱाऩ्-सिऱ्सिल समयम् अवर्गळ् मूलम् कारियम् पॆऱुवदुमुण्डु; ताऩ् अवर्गळुक्कु अडिमैयागवुमिरुप्पदुण्डु। आगैयाल् तऩ् तऩ्मै तऩक्के नऩ्गु विळङ्गादॆऩ्ऩलाम्। अळवऱ्ऱ मेऩ्मै अळविट्टु अवऩुम् काणवागाऩ्। पाऱ्कडलिल् पळ्ळि कॊण्डदुम् आयासत्तालल्ल। अम्माऩाऩबडियाले अमरर् वेण्डुगोळैक् केट्क अरुगे वन्दिरुप्पदत्तऩै। पळ्ळि कॊण्डदुम् पिराट्टियिऩ् सऩ्ऩिदामाऩ मामऩारिडमाऩदाल् अवर्गळ् वेण्डुगोळुक्किणङ्गि। आगैयाल् उऱङ्ग अवगासमिल्लै। इत्तगैय इवऩै यऩुबविक्किऩ्ऱऩर्। इङ्गे मूवायिरम् पेर्गळ्। अन्द मूवायिरम् पेरुम् मूऩ्ऱु मूर्त्तिगळुक्कॊप्पाऩवर्। ऒव्वॊरुवरुमे मूऩ्ऱु मूर्त्तिगळिऩ् सॆयलैत् तऩित्तऩियाग निर्वहिक्क वल्लरो ऎऩ्ऩलाम्। अप्पडिप्पट्टवरिऩ् कल्याण कुणङ्गळै नाम् मऩदिल् ऎप्पोदुम् कॊळ्ळवेण्डुम्-अवर्गळ् सिऱप्पाग वाऴुम् मेग मण्डल मळाविय माडङ्गळ् निऱैन्द अव्वूरिऩ् आऱ्ऱङ्गरैयिल् अवऩदु मेऩ्मैयै नऩ्गु कण्डेऩॆऩ्ऱबडि, मऩक्कॊळ् सीर् ऎऩ्बदऱ्कु नम् मऩदिऱ्कॊळ्ळक् कूडिय तङ्गळ् सीर्गळैयुडैय ऎऩ्ऱुम्, तङ्गळ् मऩत्ताल् ऎम्बॆरुमाऩ् सीर्गळै यऩुबविक्किऩ्ऱ ऎऩ्ऱुम् उरै सॆय्वर्। कऩम्-विसालमायिरुक्कैयुमाम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र। ऎनक्कु ननगॆ, नल् अरण्य-ऒळ्ळॆ आश्रयवागिरुववनन्नु, ऎनदु आरुयिरै - नन्न श्लाम्यवाद प्राणसदृशनन्नु, इमैयवर्- नित्यसूरिगळिगॆ, तताय् तन्नि-तन्दॆयागियू तायियागियू इरुववनन्नु, तनक्कु म्-सर्वज्ञनाद तनगू, र्त तन्नॆ तन्न महिमॆ यन्नु, अटिवु अरियान्य तिळियलु अशक्यवागिरुवन्थवनन्नु, तडम् कडल्-विस्तीर्णवाद समुद्रदल्लि, पळ्ळि-शयनमाडुव, अमान्य- स्वामियन्नु, मनकॊळ्-मनस्सिनल्लि ध्यानमाडल्पट्ट, शिर्-भगव द्गुणगळुळ्ळ, मूवायिरवर्-मूरुसाविरमन्दियाद, वण्-ज्ञानादि सत्तुळ्ळ, शिवनु-रुद्रनू, अयनुम्- ब्रह्म, तानु (विष्णुवाद) तानू, ऒप्पार्- मुन्ताद तमगॆ समानरागिरुववरु, वावासमाडुव, कनकॊळ्-महामहिमॆयुळ्ळ, माड दृढवाद प्रासादगळुळ्ळ, तिरुच्चिरिल्-श्री रम्यादीशपुरियल्लि तिरुच्चिदनु-श्रीलघु नदीतीरदल्लि, कण्णॆ-कण्डॆनु.
+
+ता॥ ननगॆ ऒळ्ळे शरण्यनागियू, ननगॆ प्रियप्राण सदृशनागियू, नित्यसूरिगळिगॆ तन्दॆयागियू तायियागियू, सर्वज्ञनाद तनगू अचिन्यवाद महिमॆयुळ्ळवनागियू, समुद्रशायियागियू इरुव स्वामियन्नु - नानु भगवद्दु णानुसन्मानपरराद ब्रह्मरुद्रादि सदृशराद मूरुसाविरमन्दि महनीयरु वासमाडुव दृढप्रासाद परिवृतवाद श्री रम्यादीशपुरियल्लि श्री लघुनदीतीरदल्लि कण्डॆनु. 
+चतुर्थ दशक.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) It may be recalled that, as already mentioned in the preamble to this decad, the Lord pacified the Āḻvār and disarmed him of his fears, by pointing out to him this very setting. The Lord is safe and sound in this pilgrim centre, surrounded by three thousand brahmins who are as potent as Brahmā and Śivā and could as well discharge the functions assigned by the Lord to those exalted functionaries, c.f. Śloka 20 of Āḷavantār’s Stotra Ratna—
+
+> “tvadāśritānaam jagadudbhavasthiti, praṇāsa saṃsāra vimocanadayaḥ
+> bhavanti leela,”
+
+Which means:
+
+> “The creation, preservation and dissolution of the universe, release
+> from family bondage etc., constitute the sporting activities of Your
+> devotees themselves”.
+
+\(ii\) These Brahmins, immersed in devout contemplation of the Lord’s numerous auspicious traits, are ever alert to the impending danger, studiously safeguarding the Deity of their hearts. They are on a par with Sage Bharadvāja, who was apprehensive of the safety of Śrī Rāma and party in exile, during the interval between their first meeting with him and their subsequent return after vanquishing Rāvaṇa.
 </details>
 </details>

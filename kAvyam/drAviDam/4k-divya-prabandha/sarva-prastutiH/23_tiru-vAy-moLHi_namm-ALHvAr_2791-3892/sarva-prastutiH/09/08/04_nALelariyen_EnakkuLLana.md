@@ -35,6 +35,20 @@ I don’t know how long my life will last.
 
 निनगॆ कैङ्कर्यमाडलु उपयोगवागुवन्था हूमगळिरुव विशालवाद तोटगळिन्द सुत्तुवरियल्पट्ट तिरुनावाय् ऊरिनल्लिरुव, कत्तियन्तॆ तीक्ष्णवागियू विशालवागियू इरुव कण्णळुळ्ळ, सुशीलॆयादवळू सुन्दरियू आद नप्पिन्नैगॆ प्रियकरनागि बिजयमाडिसिरुव स्वामि ये\! अनादिकालदिन्द संसारदल्लिरुव नानु नित्यसूरिगळन्तॆ, विघ्नविल्लदे तडॆयिल्लद कैङ्कर्य वन्नु निनगॆमाडलु ईगष्टे आरम्भिसिद्देनॆ अथवा निश्चयिसिद्देनॆ. अदक्कॊन्दु सूक्तवाद दिवसवन्नु नीनुखण्डिता निर्धरिसिरुत्तीयॆ अल्लवे\! अदन्नु नानुअरियॆनु.” ऎन्नुत्तारॆ आऴ्वाररु विनयदिन्द.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+उद्यानशोभि-सुम-सौरभवासिते श्री- नानापुरे लसति संश्रित एव नीळा । पद्माम्बकां हरिरसौ किल ! तस्य सेवां  
+नित्यं चिकीर्षुरह ! कदा भजेयन् ? ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Oh, dear Consort of Piṉṉai, with large eyes, spear-like,  
+Unto you, staying in Tirunāvāy, amid flower gardens grand  
+This vassal longs to render service without break,  
+I know not, however, when you will my desire grant.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३७५३ - ०४</summary>
@@ -60,7 +74,7 @@ I don’t know how long my life will last.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ४</summary>
 
@@ -73,6 +87,7 @@ I don’t know how long my life will last.
 दिवसान् वा न जानामि मम विद्यमानान् - प्राप्तियोग्यः कालः कदेति न [[जानामोत्यर्थः|जानामीत्य् अर्थः]], मम विश्लेषं प्राप्य स्थितेर् योग्या दिवसाः कति सन्तीति न जानामीति वा । प्राप्तौ सिद्धायां त्वरा किम् इति क्रियते ? इति चेत्, अहम् अपि विच्छेद-रहित-दास्य-कर्म कर्तुं प्राविशम् - नित्यसूरिभिः क्रियमाणे आत्मान्त-दास्ये किलाहम् अप्य् अधिकृतवान् । एकं प्रयोजनं लब्धुम् उपगतः सन् विलम्ब-सहस् तिष्ठेयं किम् ? दास्य-परिमले रसानभिज्ञः सन् विलम्ब-सहस् तिष्ठेयं किम् ? (स॰ २.३.१०) । दैर्घ्य-पूर्ण-कुसुमोद्यान - उन्नतैर् यावद् अवकाशे कुसुमितैर् उद्यानैर् युक्तो देशः । कैङ्कर्यं कर्तुं पुष्पाद्युपकरणन्यूनतारहितो देश इति वा, नीलादेव्या स्वेन च [[पुष्षा|पुष्पा]]- [[P476]] पचयं कर्तुं योग्यो देश इति वा । खड्ग-सदृश-विशाल-नयन - कान्तिमद्-विशाल-नयनेत्य् अर्थो वा, खड्ग-वद् [[दृष्टान्नाशयितुं|दृष्ट्या नाशयितुं]] समर्थ-विशाल-नयनेति वा; तम् अनन्यार्हं कर्तुं समर्थेन नयन-सौन्दर्येण युक्तेति यावत् । मुग्ध-नीला-वल्लभ ! - सौन्दर्येणैव विनात्म-गुणैर् अपि विह्वलं कर्तुं समर्थाया वल्लभ ! । देशान्तर-गता प्रजा ग्रामे सन्निहिते सति [[मातृर्यथा|मातरं यथा]] बहुवारं स्मरेत्, तथा प्राप्य-देशे सन्निहिते समुदिताकारेण प्रत्येकं च स्वामिनीर् अनुसन्दधाति ॥ ४ ॥
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
 
@@ -81,7 +96,6 @@ I don’t know how long my life will last.
 + उन्नत व पुष्प भरित उद्यानों से परिवेष्टित तिरुनावय् दिव्यदेश में विराजमान, कान्ति- युक्त (अति सुन्दर ) विशान नेत्र वाली गुणवती नीलादेवी के हे प्राणवल्लभ ! मैं भी ( नित्यसूरिवों की भाँति ) अविछिन्न कैङ्कर्य करने के लिये प्रविष्ट हुआ; परन्तु विछुड़कर रहने योग्य अभी मेरे कितने दिन शेष हैं - यह नहीं जानता । अथवा, उक्त सेवा प्राप्त करने योग्य दिन कब आयेगा, यह मैं नहीं
 जानता ॥ ४ ॥
 
-</details>
 </details>
 </details>
 
@@ -121,5 +135,20 @@ I don’t know how long my life will last.
 अऱियेऩ्। - सिऱिदुम् नाऩ् अऱियविल्लै।  
 नाऩ् नावायिलुळ्ळ उऩक्कु ना वायिलाग इप्पोदु पणि सॆय्गिऱेऩागैयाले अडिमैप्पणि सॆय्यप्पुगुन्देऩ्; इव्वडिमैप् पणियाऩदु वेऱु पलऩुक्काग वऩ्ऱागैयाले मीळ्वदॊऩ्ऱऩ्ऱु। नाऩ् ऒऴिक्क ऒऴियाद सेषत्वत्तै उडैयेऩागैयाले मोक्षत्तिलुम् इदु विलगादु, अत्तुडऩ् उऩ् उवप्पैये कुऱित्तुच् चॆय्यप्पडुवदाल् नेहाबिक्रमनासोस्ति ऎऩ्गिऱबडिये मेऩ्मेलाग वळरवेण्डुमागैयाल् ऎऩ्ऱो उऩदु तिरुनावायै नाऩ् अणुगि उऩ्ऩिडम् अडियेऩावदॆऩ्ऱु उऩ्ऩैये केट्किऱेऩ् ऎऩ्ऱबडि। पासुरम् तोऱुम् तिरुनावायिऱ् सेर विरुप्पदै वॆळियिडुवदाल् इप् पासुरत्तिलुम् अङ्गु सॆऩ्ऱु अडिमै सॆय्वदे विरुम्बिऩदॆऩ्ग।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+ता॥ दिव्य पुत्रोद्यानभरितवाद तिरुनावाय क्षेत्रदल्लि विशाल नयनॆयाद नीळादेविगॆ प्रियवल्लभनाद स्वामिये ! निनगॆ नानू अविच्छिन्नवाद कैङ्करवन्नु माडलु प्रवेशिसिदॆनु. आदरू ननगॆ नियतवागि कल्पितवागिरुव दिनगळन्नु नानु तिळियॆनु. 
+अष्टम दशक.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+The Āḻvār longs to render service unto the Lord, all the time, even as the ‘Nitya Sūrīs’, the Eternal Heroes in Heaven do. In near-by Tirunāvāy, the Lord stays in the coveted company of Goddess Nappiṉṉai, amid gardens yielding plenty of fragrant flowers for the worship of the Divine Couple. And yet, the Āḻvār knows not how long he will have to languish without rendering the Divine Service, longed for by him, and when exactly the Lord will enlist him in His service.
+
+There are frequent references, in this decad. to the Divine Mother. Nampiḻḷai’s admirable elucidation of this position is as follows:
+
+“The sojourner, who is heading towards his home town, after years of wandering, keeps thinking of his mother and kith and kin, quite often. Even so, the Āḻvār, who is nearing the end of his journey to Heaven, the Eternal Land, keeps ruminating over the Divine Mother and the grand assembly of devotees over there.”
 </details>
 </details>

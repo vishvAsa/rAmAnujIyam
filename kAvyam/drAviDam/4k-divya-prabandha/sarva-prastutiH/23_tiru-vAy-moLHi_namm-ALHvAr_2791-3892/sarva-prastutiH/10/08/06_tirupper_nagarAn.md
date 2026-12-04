@@ -32,6 +32,21 @@ I received his love and am blissful, as if I had drunk nectar.
 
 तनगॆ वासस्थानवाद ऎल्लक्किन्तलू, श्रेष्ठवाद तिरुप्पेर् ऎम्बऊरन्नु नॆनॆदु, अदक्किन्त लू श्रेष्ठवादुदु तिरुमालिरुंशोलै ऎम्बबॆट्टम ऎन्दॆणिसि, अदरल्लि नित्यवास माडुव स्वामि यु तनगॆ वासमाडलु स्थळवे इल्लवॆम्बन्तॆ, ” आऴ्वाररे\! नानु निम्ममनस्सिनल्लि इरुत्तेनॆ, जाग कॊडुविरा?” ऎन्दु याचिसुत्ता, अदरल्लिहॊक्कु पूर्णवागि व्यापिसिदनु, मत्तॆमत्तॆ नन्नन्नु आसॆ पडुवन्तॆ तोरि, अवन कल्याणगुणगळॆम्ब अमृतवन्नु दानमाडिदॆ. नन्न भाग्य ऎन्थद्दु\!
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+श्रीना मपुरधिपतिर्वनगिरधीश-  
+ग्यामा हृदीह निव सामि तवेति पूर्णः ।  
+चित्र प्रविश्य मम गौरवमातनोती त्यानन्न वानहमिहामृत पानमत्तः ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+The Lord in Tiruppēr city, Who does also dwell  
+In tirumāliruñcōlai and has many such abodes delectable, Has this day got inside me and my heart He does fill,  
+Saying that there He will for ever stay; I do revel  
+In His love, drinking deep of that nectar insatiable.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८६५ - ०६</summary>
@@ -57,7 +72,7 @@ I received his love and am blissful, as if I had drunk nectar.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
 
@@ -74,6 +89,7 @@ I received his love and am blissful, as if I had drunk nectar.
 'कुवेर इव नन्दने (रा॰ अ॰ ९९.१२,)' न्यूनतारहितस्य उद्यान वृत्तिर् इव भवति । सर्व-प्रकारेण न्यूनतारहितस्य किल लोलारसे ऽन्वयो भवेत् । अद्यागत्य - अस्यागमनस्य पूर्वेद्युर् एकस्यां चिन्तायाम् अविद्यमानायाम् अप्यागत्य स्थितो दृष्टः । तिष्ठामीति — 'तिष्ठामि तिष्ठामी' त्य् एव वदति । 'इहैव शरदो ऽनेकांस् त्वया सार्द्धम् अनिन्दिते (रा॰ अ॰ ९५.१५)' 'इह वत्स्यामि सौमित्रे ! सार्द्धम् एतेन पक्षिणा (रा॰ आ॰ १५.१९,)' = 'तातस्याज्ञायां वर्तितव्यम् इति विचार्यातिष्ठाम; मध्यमांबायाः प्रियत्वाभावाद् आगताः स्मः इत उपरितनकाले ऽस्य पक्षयोश् छायायां वर्तितुं विचारयामे' त्य् अवदत् किल | मम मनसि परिपूर्णः प्राविशत् - 'तिष्ठत्व्' इत्य् अतिष्ठति मम मनसि परिपूर्णः प्रविष्टः । बहुमानम् एव प्राप्य - आज्ञानुवर्तनाकरणेन जायमान-द्वेष-कार्यव्यतिरेकेण; 'तानहं द्विषतः (गी॰ १६.१९,)' इत्य् उक्ता एका स्थितिर अप्य् अस्ति किल; तया विना, तस्य आदरस्य एव विषयो भूत्वा । अमृतं भुक्त्वा हृष्टो ऽभवम् - विषभोजनं कृत्वा नरकं गच्छति मध्ये स्थित्वा हर्षप्राप्तिम् अन्तरा । अमृतं भुक्त्वा हृष्टो ऽभवम् - तस्य प्रीतिरूपम् अमृतं पीत्वा हृष्टो ऽभवम्, तद्गुणामृतपानं कृत्वा हृष्टो ऽभवम् इति वा । क्षुद्रविषयप्रवणो भूत्वा नरकस्य कृषिं कृतवतो हर्षः किल सः । अयम् अर्थः - 'आभरणमृदुकेशिनीनाम् आनन्द-संश्लेषामृतं भुक्तवान् अहम्(स॰ ४.१.५,)' इति । हृष्टो ऽभवम् - 'जयम् उद्घुष्य सञ्चराम  (तिरुमालै १,)'  इति गर्वप्रयुक्त-हर्षः किल अयम् । यमादीनां शिरसि पादं निधाय क्रियमाणो हर्षः किल ॥ ६ ॥
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
 
@@ -81,7 +97,6 @@ I received his love and am blissful, as if I had drunk nectar.
 
 + तिरुप्पेर नगर के वासी, तिरुमालिरुंशोले पर्वत में नित्य निवास करने वाले महोपकारक भगवान् आज आकर 'मैं यहीं रहूँगा' यह कहते हुए मेरे मनमें परिपूर्ण होकर प्रविष्ट हो गये; इस बहुमान को प्राप्त करके मैं उनके गुणानुभव रूप अमृत को पीकर प्रफुल्लित हो गया ॥ ६ ॥
 
-</details>
 </details>
 </details>
 
@@ -122,5 +137,25 @@ I received his love and am blissful, as if I had drunk nectar.
 नगरिल् तिरुप्पेरुम्, तिरुमलैयिल् तिरुमालिरुञ्जोलैयुमे अवऩुक्कु इष्टम् ऎऩ्ऩलाम्बडियिरुन्दवऩ् ऎऩ्ऩिडम् नॆरुङ्गुवदऱ्काग अङ्गु वन्दाऩॆऩत् तोऱ्ऱलाऩाऩ्। अन्दप् पिराऩिऩ् कुणत्तै ऎऩ्ऩ सॊल्लुवेऩ्। ऎऩ्ऩुडैय विऩैगळै यॆल्लाम् तीर्त्त पिऱगु अऴुक्कॆडुत्त माणिक्कत्तिऱ् पोले अबिमाऩम् अवऩुक्कु विञ्जिऱ्ऱु। इप्पडियुवन्दे इङ्गे यिरुप्पेऩॆऩ्ऱाऩ्। तिरुमलै तिरुनगरियॆल्लाम् विट्टाऩ्बोलुम्। इप्पडि अळवु कडन्द प्रीदिक्कु विषयमाऩदै नाऩ् कवऩिक्कुम्बोदु अवऩदु कुणङ्गळॆल्लरम् पोक्यमायिऩ। इन्द अव्याजाऩुक्रहत्तिऩाल् ऎऩक्कुप् पिऱन्द कळिप्पु ऎल्ऩाल् मऱैक्कवागिऱदिल्लै ऎऩ्ऱबडि।  
 अमुदम्। अवऩुडैय कॊण्डाट्टमे अम्रुद मॆऩवुम् उरैप्पर्। कुणाऩुबवमे अमुदॆऩ्ऱदु आगरम्। विरिवु पॊऴिप्पुरैयिल्। कीऴे इरुदिरुप्पदिगळ् कूऱप्पट्टिरुप्पदाल् तमक्कुत् तॆऱ्किलुम् वडक्किलुमुळ्ळ अव्विरण्डैये इङ्गुम् कूऱिऩदु। इदु उलगिलुळ्ळ तिव्य तेसङ्गळ् अऩैवऱ्ऱिऩुम् तम्मिडम् ऎम्बॆरुमाऩुक्कु प्रीदियिऩ् पॆरुक्कैप् पणिक्कवाम्। इदु ऎल्ला अर्च्चैगळुम् आऴ्वार् तम्मगम् पुग अरुळ्वदैक् कुऱिप्पदाम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र। तिरुप्पॆर् नकर्रा-श्रीनामपुरिय अधिपतियु, तिरुमालिरु शोलॆपॊरुप्प - श्रीवनगिरियल्लि, उकिन - नित्यवासमाडुव पिर्रा-स्वामियु, इरुप्पे ऎनु-इल्लि इरुवॆनॆन्दु हेळि, ऎन्नॆ इ निष्ठॆय-नन्न मनस्सु तुम्बा, पुकुर्ना-प्रवेशिसिदनु. विरुप्पे 
+586 
+दशम शतक. 
+पॆ-अवन बहुमानवन्ने पडॆदु, इन्नु - ईदिन वन्नु-बन्दु, अमुदम् उण्णु - गुणानुभवरूपवाद अमृतवन्नु पानमाडि, कळि९ आनसिदनु.
+
+ता॥ श्रीनामपुरिय अधिपतियाद स्वामियु श्रीवनगिरियल्ले नित्यवासमाडुव आ स्वामिये इल्लि इरुवॆनॆन्दु हेळि नन्न मनस्सिनल्लि पूर्णवागि प्रवेशिसिदनु. नानु अवन अनुग्रहरूपवाद बहु मानवन्ने पडॆदु ईदिन बन्दु अवन गुणानुभवरूपवाद अमृत वन्नु पानमाडि आननिसिदॆनु. 
+(२) उण्णु कळिमूर्ति कुट्टि, मेलॆ-
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) Many indeed arc the enchanting abodes of the Lord in His worshippable Form and yet, He has entered the Āḻvār’s heart as if He has nowhere else to go and now only He feels complacent as a ‘Kṛta Kṛtya’ (one who has discharged one’s duty thoroughly), after getting Himself lodged in the Āḻvār’s heart-region.
+
+\(ii\) “*Has this day got inside me*”: Why this day only and not yesterday or the day before? It only shows the dawn of the Lord’s redemptive grace in having designed to come to the Āḻvār and get inside his heart, declaring that He will stay on, for ever, even as the exiled Rāma told Lakṣmaṇa in Pañcavaṭi that they would do well to set up their camp there under cover of the patronising wings of their most beloved Jaṭāyu, the vulture-king.—“Iha vatsyāmi Soumitre! sārdha methena pakṣiṇā.”
+
+\(iii\) “*My heart, He does fill*”: No doubt, the Lord stays inside the heart of every one, as the Internal Controller of one and all, including the demoniac Kaṃsa and Śiśupāla, but His stay inside the Āḻvār’s heart makes aḷḷ the difference. The Lord’s stay inside the Āḻvār is not as a matter of routine duty, as in the case of the generality of His subjects but one bursting with joy and it is this exuberance of God’s love for him that the Āḻvār refers to here and revels in.
 </details>
 </details>

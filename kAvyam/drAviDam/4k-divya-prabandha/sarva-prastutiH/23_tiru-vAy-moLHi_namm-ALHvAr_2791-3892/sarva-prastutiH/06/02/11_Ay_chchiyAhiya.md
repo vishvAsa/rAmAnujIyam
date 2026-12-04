@@ -35,6 +35,23 @@ they will have no troubles in their lives:
 
 गॊल्लतियाद तायियिन्द, अन्दु, बॆण्णॆय विषयदल्लि कोपवन्नन्नुभविसि, अत्तु कूगाडिद \(कुणिदाडिद\) स्वामियन्नु कुरितु तिरुक्कूरुहूरिन शठगोपनु \(नम्माळ्वाररु\) स्तुतिसिद तमिळिन पाशुरमालॆयाद ऒन्दु साविरदल्लि ई ऒन्दु हत्तन्नु रागवागि नालगॆगॆ चॆन्नागिरुवन्तॆ हेळुववरिगॆ ऒळ्ळॆय कॊरतॆयॆम्बुदे इल्ल. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+आस्चियाकियवन्नैः  
+गोप्यां वनवनीतचौर्यकथने सत्यां स्वयं मातरि श्रीकृष्णं विलपन्तमेव च रुषा स्तोतुं शठारिर्मुनिः । साहस्रं कुरुकापुरप्रभुरसावाहोत्तमं द्राविडी तत्रेदं दशकं शुभन्तु पठतां नैवास्त्यलभ्यं शुभम् ||  
+१३७  
+अथ षष्ठशतके
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Those that chant tunefully these songs ten  
+Out of the thousand Tamil songs of Caṭakōpaṉ  
+Of Kurukūr, adoring the Lord, Who (as child Kṛṣṇa) cried bitter  
+When someone complained, in general, about the theft of butter,  
+Unto His mother, will never from poverty (of God-love) suffer.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३३६४ - ११</summary>
@@ -78,7 +95,7 @@ they will have no troubles in their lives:
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
 
@@ -98,14 +115,6 @@ they will have no troubles in their lives:
 
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
-
-भावार्थ — उपसंहार में, इस दशक का सादर अभ्यास करने वालों को भगवदनुभव का दारि- द्रय नहीं होगा; यह विषय, इस गाथा से वर्णन किया जारहा है ।
-
-+ गोप कुल में उत्पन्न माँ यशोदा से मांखन चोरी का प्रसङ्ग आने पर, रुष्ट होकर रोने वाले सर्वेश्वर कृष्ण को लक्ष्य कर, श्रीकुरुकापुरी के शठकोप मुनि द्वारा स्तुतिरूप में प्रणीत द्राविडशब्द- सन्दर्भ युक्त सहस्रगीति के अन्तर्गत इस अद्वितीय दशक का सस्वर जिह्वा द्वारा सादर उच्चारण करने वाले सज्जनों को भगगदनुसन्धान का दारिद्र्य नहीं होगा ॥ ११ ॥
-
-</details>
-
 <details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
 
 द्रविडोपनिषत्सङ्गतिः
@@ -118,6 +127,14 @@ they will have no troubles in their lives:
 मोक्षस्पर्शेच्छया च स्वयमभिसरतीत्याह कृष्णं शठारिः ॥ ६१ ॥
 
 </details>
+</details>
+
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+
+भावार्थ — उपसंहार में, इस दशक का सादर अभ्यास करने वालों को भगवदनुभव का दारि- द्रय नहीं होगा; यह विषय, इस गाथा से वर्णन किया जारहा है ।
+
++ गोप कुल में उत्पन्न माँ यशोदा से मांखन चोरी का प्रसङ्ग आने पर, रुष्ट होकर रोने वाले सर्वेश्वर कृष्ण को लक्ष्य कर, श्रीकुरुकापुरी के शठकोप मुनि द्वारा स्तुतिरूप में प्रणीत द्राविडशब्द- सन्दर्भ युक्त सहस्रगीति के अन्तर्गत इस अद्वितीय दशक का सस्वर जिह्वा द्वारा सादर उच्चारण करने वाले सज्जनों को भगगदनुसन्धान का दारिद्र्य नहीं होगा ॥ ११ ॥
+
 </details>
 </details>
 
@@ -165,5 +182,34 @@ they will have no troubles in their lives:
 पिरबन्दरक्षैयिल् ६-२ मिऩ्ऩिडै मडवार् उरै मुऱ्ऱुम्।  
 आऴ्वार् तिरुवडिगळे सरणम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र॥ आयाकिय - गोपकुलदल्लि हुट्टिद, अन्नैयाल्... यशोदॆयॆम्ब तायियिन्द, अनु-आदिन, वॆण्णॆय् वार्तॆयुळ्- बॆण्णॆयन्नु कद्द मातु हुट्टिद समयदल्लि, शीघ्र मुण्णु-रोषदिन्द अ-अत्तु नानाविधवाद कोलाहलवन्नु माडिद, कूत्र-आटगार 
+4 
+26 
+
+षष्ठ शतक. 
+
+नाद, अर्प्पत - लोकोपकारकनाद स्वामियन्नु, कुरुकूर् चौडकोर्प - श्री कुरुकापुरिय शठारिमुनियु एत्तिय - स्तोत्र माडलु रचिसिद, तमिमा - द्राविड पद्यमालॆयाद, आयिरत्तु ळ्ळुम् - सहस्रगाधा प्रबनदल्लि, इवै ओर् मत्तु म्-ई अद्वितीय वाद हत्तु पद्यगळन्नु, इच्छॆयॊडुम् - गानदॊडनॆ, नान्नाल्- नालिगॆयिन्द, नविल-चॆन्नागि (गट्टियागि), उरैप्पार्कु हेळुववरिगॆ, नलकुरवु-भगवन्नन अलाभवॆम्ब दारिद्रवु, इ-इल्ल.
+
+ता॥ गोपियाद यशोदॆयॆम्ब तायियु इवनु बॆण्णॆयन्नु कद्द - मातन्नु हेळिदाग इवनु रोषदिन्द अत्तु नानाविधवाद कोलाहलवं माडिद आटगारनॆन्दु तिळिदु इह स्वामियन्नु स्तोत्र माडुवुदक्कागि श्री शठारिमुनियु रचिसिद सहस्रपद्यमालॆ यॊळु ई दशकवन्नु गानदॊडनॆ उच्चस्वरदिन्द पठनमाडुववरिगॆ श्री भगवदलाभवॆम्ब कॊरतॆयु इल्लवे इल्ल-(नित्यवू श्री भगवत्सा न्निध्यवे उण्टागुवुदु ऎन्दु भाववु.) 
+(2-er-2011)- 
+तावलमसर्ह प्रणयेन रोषात् कृष्णं समागतमपि त्वरया विनिस्ट । तेन स्वसङ्ग मनोरथिना द्वितीये 
+सान्नॊभिस्समनुनीय समाहितो७भूत् ॥ 
+( द्र- उ-ता-र ॥ - 
+पूर्णत्वादशनारीजनसुलभतन्ता जोडनादु राशे- ्रगोधागेशयादरिसुभगतय श्रीमहीवल्लभात् । निर्दोषोत्तु भावान्निरवधिकयशस्सद्वशिकारि- नोक्षस्पर्शॆच्छया च स्वयमभिसरतीत्साह कृष्णं शठारि ॥ 
+तृतीय दशक, 
+(ई द्वितीयदशकद सारांश) 
+27 
+ई दशकदल्लि श्री शठारिमुनिवररु नायिकावस्थॆयं हॊन्दि नायकनाद श्रीकृष्णनु बरलिल्लवॆन्दु चिन्नाकानॆयागिद्द ई नाय कियु अवनु बन्दमेलॆ तन्न प्रणयकोपवन्नु अवनल्लि तोरिसि, अवनिगॆ प्रियतमराद सुन्दर स्त्रीजनरु अन्यत्र इदारॆन्दु अल्लिगॆ होगुवन्तॆ अवनन्नु निराकरिसि, इवळु सजनरॊडनॆ आडुत्तिरुवाग अवनु माडिद कृत्रिम चेष्टॆगळन्नॆल्ला वर्णिसि, अवन मनोरथवन्नु तिळिदु सन्तुष्टॆयाद विवरवन्नु वर्णिसि इरुत्तारॆ.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) Here is a splendid reference to one of the many infant sports of the Lord. The shepherdesses of Bṛndāvaṉ complained to Yaśodha that all their butter had been stolen by some one. Just on hearing this g neral complaint without any mention about Him in particular, child Kṛṣṇa cried immediately, as if to plead that He was not the culprit. Thus, by His own unbidden cry, He betrayed Himself as the urchin thief. An interesting parallel for this is cited in Īṭu commentary. One day, the residents of a mutt (Monastery) asked among themselves as to who should clean and water the monastery and it was decided that the unlearned (uninitiated in the Vedas) among them should be detailed for such menial service. One among them immediately cried (although nobody had spotted him out, as the unlearned): “Sirs, how can I clean such a big place as this?” Poor fellow, he betrayed himself by this spontaneous cry, unnamed and unsought.
+
+\(ii\) The Lord’s grief, at His repulsion by the Gopis, shutting the door against Him, was just as poignant as when He was tied to the pounder by His mother, as a punishment for stealing butter.
 </details>
 </details>

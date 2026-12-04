@@ -32,6 +32,21 @@ who does not belong to anything.
 
 तन्नदे आद जागदल्लि बॆळॆद सुन्दरवाद तम्पु तुळसियन्नु मालॆयागि धरिसिदवनू, तानु भोग्यवागिरुवन्तॆ यारन्नू तनगॆ समानरिल्लद स्वामियन्नु ऒन्दुक्षणवू बिडदन्तॆ अनु भविसबेकु मनमे\! ई विषयदल्लि मरॆतुबिडबेड. निन्नन्नुनानु बेडुत्ता दृढवागि हेळुत्तिद्देनॆ. एकॆन्दरॆ, निन्नन्नू नन्नवन्नादवनन्नु अन्यनो ऎम्बन्तॆ, अत्यन्त क्रूरवाद पापगळन्नु नानु माडिद्देनॆ. आद्दरिन्दले हीगॆ हेळुत्तिद्देनॆ.” ऎन्नुत्तारॆ आऴ्वाररु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+हे चित्त ! पापविवशो ऽहमिहार्थये त्या- मेतत्परं सुदृढमेव पुनः पुनश्च । दिव्यातिरम्यतुलसीराजमप्रमेयं  
+नित्यं भज त्वमसमं । न हि जातु मुञ्चः ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+You, my mind, this sinner dire does entreat  
+And tell in accent firm that you shall be resolute  
+And attain the Lord of peerless charm, Who sports  
+The lovely garland of tuḷaci, cool and fine  
+That thrives so well on His charming person.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३६९९ - ०५</summary>
@@ -57,7 +72,7 @@ who does not belong to anything.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ५</summary>
 
@@ -76,6 +91,7 @@ who does not belong to anything.
 [^403_4]: अत्र प्रथम-योजनायां गाथाया एकवाक्यतया ऽन्वयः, द्वितीय-योजनायां तु वाक्य-भेदेनान्वयः।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
 
@@ -83,7 +99,6 @@ who does not belong to anything.
 
 + हे मन ! प्रबल पापी मैंने तुम से प्रार्थना करके सुदृढ़ (परमार्थ ) बात को बताया है कि- अपनी जगह पर विद्यमान (ताजी ) तुलसी की माला से अलंकृत, किसी प्रकार के उपमान से रहित ( अनुपम ) प्रभु के शरण में जाओ, देखो इसे मत छोड़ो ॥ ५ ॥
 
-</details>
 </details>
 </details>
 
@@ -117,5 +132,16 @@ who does not belong to anything.
 सोरेल् कण्डाय्, - विडामलिरुक्कवेणुम्  
 नीये अवऩै निऩैप्पदिल् ऊऱ्ऱमुडैयै नॆञ्जे!, उऩक्कु नाऩ् सॊल्ल वेण्डुवदॆऩ? नाऩ् उऩ्ऩै विट्टुप् परमबदम् सॆल्वदु उऩक्कु इष्टमिराविडिऩुम् ऎऩदु नऩ्मैक्काग नी, तुणैयाऩ उऩ्ऩैयुम् विडत् तुणिदलुक्केऱ्ऱ वल्विऩैयैयुडैय ऎऩ्ऩै वॆऱुक्कामल्, नाऩ् अवऩैयडैवदै निऩैप्पायाग। अवऩैयुम् अवऩै नाऩ् अडैवदैयुम् विडामल् निऩैत्तिरु। परमबदत्तिले सॆऩ्ऱालल्लवो, अवऩुक्कु पोगरसत्तैयुण्डुबण्णुम् नित्यविबूदियिले नल्ल पुऩत्तिले अवऩुक्कॆऩ्ऱे तामे अऩ्बुडऩ् वळर्न्दु वरुम् सिऱन्द तिरुत्तुऴाय्गळिऩ् मालैगळैयणिन्दु आच्रिदर्गळुक्कु आऩन्दम् अळित्तवण्णमिरुक्कुम् अवऩै यङ्गेयऩुबविक्कलाम्। इङ्गे अऩुबविक्क मुडियुमा? अत्तगैय पुऩमो, पून्दळिर् तुऴायो इङ्गे किडैक्कुमा? आगैयाल् अव्वॊप्पऩै यॊऩ्ऱुगूड अवऩ् ऒप्पऱ्ऱवऩॆऩ्बदैक् काट्टुम्। अप्पडिप् पट्टवऩाग अवऩै विडामल् निऩैत्तु नीयुम् सिऱप्पु उऱुवा यॆऩ्ऱबडि।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+ता॥ ऎलै मनस्से ! निन्नन्नु महापापवुळ्ळ नानु प्रार्थिसुवु देनॆन्दरॆ- रम्यवागियू शीतळवागियू इरुव तुळसी मालॆयन्नु धरिसिरुव अन्यादृशनाद स्वामियन्ने नीनु (ऎन्दिगू बिडदॆ) आश्रयिस 
+बेकु.'
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+Apprehending that his mind might treat his advice lightly and even brush it aside, the Āḻvār stresses again, the imperative need of its sticking to the Supreme Lord of exquisite charm, bedecked with tuḷaci garland, cool and fragrant. This is like entreating a person to drink the delicious milk. In Vaiṣṇava symbology, the holy tuḷaci wreath (Vaijayanti) is Lord Viṣṇu’s sovereign insignium, proclaiming His Universal Lordship. The great Nañcīyar would go into raptures on beholding Namperumāḷ, the mobile Deity in Śrīraṅgam. decked with tuḻaci wreaths, during the ceremonial processions. He would then recite this song which sent him into transport of joy.
 </details>
 </details>

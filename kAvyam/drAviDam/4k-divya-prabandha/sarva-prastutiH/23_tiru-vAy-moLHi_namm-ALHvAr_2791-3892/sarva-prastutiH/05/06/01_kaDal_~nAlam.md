@@ -40,6 +40,27 @@ I do not understand all that she learned in this world:
 
 कडलिन भूमण्डलवन्नु सृष्टिसिदवळु नाने ऎन्नुत्ताळॆ. कडलिन भूमियन्नु ऒळहॊक्कुवळु नाने ऎन्नुत्ताळॆ. कडलिन भूमियन्नु याचिसि पडॆदुकॊण्डवळू नाने ऎन्नुत्ताळॆ. कडलिन भूमियन्नु हिडिदु ऎत्तिदवळु नाने ऎन्नुत्ताळॆ. कडलिन भूमियन्नु उण्डवळु नाने ऎन्नुत्ताळॆ. कडलिन भूमिय ऒडॆयने बन्दु अवळल्लि आवाहनॆगॊण्डिद्दानो हेगो\! कडलिन भूमियल्लि वासिसुवरिगॆ युक्तवागि एनु हेळलि? कडलिन भूमिय नन्न मगळु कलितिरुवुदे इदु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+पृथ्विं पयोनिधितामहमेव कृता पृथ्वि पयोनिधिन्न ता७हमस्मि सत्यम् । पृथ्विं पयोनिधिवृतां यदहं गृहीत्वा पृथ्विं पयोनिधिवृतां धृतवत्यहं हि ॥ पृथ्विं पयोनिधिवृतामहमेव भुक्ता वर्त किरीति जगदीश्वरसम्प्रविष्टा । सेयं सुत्ता मम कथं भवतीह लोके युष्मा  
+९ वदानि कथमद्य चरित्रमस्याः ? ॥  
+"  
+ताट (साक्षागवन्ननिन्द आविष्टॆयागिरुवन्तॆ अवनु माडिद्द कारगळन्नॆल्ला ताने माडिदुदागि ई नायकियु भाविसि हेळुत्ता इन्दु तायियु वर्णिसुत्ताळॆ) समुद्रदिन्द परिवृतवाद भूमि यन्नु नाने सृष्टि माडिदॆनॆन्दू, आ भूमियु नाने ऎन्दू आ भूमियन्नु (वामननागि), अळॆदुकॊण्डवनू नाने ऎन्दू (वराह रूपियागि) आ भूमियन्नु उद्धार माडिदवनू नाने ऎन्दू, (प्रळयकालदल्लि) आ भूमियन्नु भक्षिसिदवनू नाने ऎन्दू, ई नाय कियु हेळुत्ताळॆ. इवळन्नु सकललोकेश्वरनु आवेशिसि इरुवन्तॆ तोरुत्तदॆ. ई नन्न मगळु माडुव व्यापारगळन्नॆल्ला ई लोकदल्लि वासमाडुव निमगॆ नानु एनॆन्दु वर्णिसलि ?  
+पञ्चम शतक
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Says my daughter of this sea-bound world,  
+‘Tis she that this world did create,  
+And all the world she would permeate;  
+It was she that took (from Bali) all the worlds.  
+She it was that pulled the world out and held  
+In her stomach (during deluge) all the worlds;  
+Unto You worldlings, what can 1 say about this?  
+She is by the Lord Supreme possessed, perhaps.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३२८८ - ०१</summary>
@@ -89,7 +110,7 @@ I do not understand all that she learned in this world:
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
 
@@ -108,6 +129,7 @@ I do not understand all that she learned in this world:
 [^6_1_2]: स्वल्पानुभवमप्यलब्ध्वा ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
 
@@ -118,7 +140,6 @@ I do not understand all that she learned in this world:
 
 में मैंने ही उक्त भूमि का उद्धार किया, प्रलयकाल में मैंने ही इस चराचर जगत् को निगल कर उदर में सुरक्षित रखा ऐसा कहती है; समुद्रावृत भूमि के नाथ आकर क्या इस में आविष्ट हो गये हैं ? इस भूमि में मेरी पुत्री के द्वारा रटे जा रहे वचनों को मैं अब भूलोकवासियों से क्या बताऊँ ? ॥ १ ॥
 
-</details>
 </details>
 </details>
 
@@ -174,5 +195,22 @@ I do not understand all that she learned in this world:
   
 ऎम्बॆरुमाऩिडम् पक्ति पण्णुमवर्गळिऩ् निऩैवुम् पेच्चुम्, अवऩिडम् कादल् कॊण्ड कोबिगळ् पोऩ्ऱारिऩ् निऩैवुम् पेच्चुम् अच्चुवै अऱियादारिडत्तिले ऎऩ्ऩवाऱु सॊल्ल इयलुम्? इव् इरु पडिगळ् नीङ्गलाग अवऩदु आवेसम् ऎऩ्ऱदॊऩ्ऱु उलगिल् प्रसित्तमायुळदु। अदेयामॆऩ्ऱे उङ्गळुक्कुच् चॊल्लवामॆऩ्ऱबडि। ऎऩ्ऩुम् - ऎऩ्ऱु सॊल्लुम्: अल्लदु ऎऩ्ऱु अबिनयम् सॆय्युम्। कडल् ञालमावेऩुम् याऩे ऎऩ्बदाल् अत्वैदम् सित्तियादु। असेदऩ वस्तुवोडु परमात्मावुक्कु ऐक्यम् इसैयवागादे। कडल् ञालत्तीर्क्कु ऎऩ्ऱ विळियाल्, उलग पोगङ्गळिले ईडुबट्ट उङ्गळुक्कु इत्तगैय पेच्चुक्कळिऩ् पॊरुळ् विळङ्गुमो ऎऩ्ऱबडि। कडल् ञालम् कीण्डेऩ्, कडल् ञालत्तीर्क्कु ऎऩ्ऱ इरण्डिडम् नीङ्गलाग मऱ्ऱ विडङ्गळिल् कडलुम् ञालमुम् ऎऩ समुच्चयम् करुदप्पडलाम्। (१)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र। कडल् आलम् - समुद्रदिन्द परिवृतवाद भूमियन्नु, शॆयेनु-सृष्टि माडिद स्वामिय, याने-नाने, ऎन्नु-ऎन्दु हेळुत्ताळॆ, कडल् आलमावेनु - ई जगद्रूपियागिरुव स्वामिय, याने यन्नु -नाने ऎन्नुत्ताळॆ, कड इलम् कॊन म् - (वामनावतारदल्लि) ई जगत्तन्नॆल्ला अळॆदुकॊण्ड स्वामियू, याने यॆन्नु-नाने ऎन्नुत्ताळॆ, कडल् लम् कीजेनुम् ई भूमियन्नु (वराहावतारदल्लि) उद्धरिसिद स्वामि यू, याने यॆन्नुम-नाने ऎन्नुत्ताळॆ, कडल् मुनुम् 
+ई प्रपञ्चवन्नॆल्ला (प्रळय कालदल्लि भक्षिसिद स्वामिय, याने 
+षष्ठ दशक 
+यॆन्नुम् - नाने ऎन्नुत्ताळॆ; कडल् इर्श-सकल जगदीश्वर नाद स्वामियु, वन्नु एलो -बन्दु इवळन्नु आवेशिसि इरबहुदे?, कडलॆ इलर्‌ु- ई प्रपञ्चदल्लि वासमाडुव निमगॆ, कडललत्तु-ई प्रपञ्चदल्लि जीविसिकॊण्डिरुव, र्ऎ मकळ- ई नन्न मगळु कट्टिन अभ्यसिसुव, इवै- ई अद्भुत व्यापारगळन्नु, र्ऎ शॆल्लुर्के-एनॆन्दु वर्णिसलि ?
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) It is God that created the entire Universe. The relevant expressions in ‘Chāndogya Upaniṣad’ are ‘Sadeva’ ‘Ekameva’ and ‘advitīyam’, indicative of the fact that the Lord combines in Himself all the three causes of creation, namely, the ‘Upādhāna’ (material cause) ‘Sahakāri’ (Operative cause) and ‘Nimitta’ (Instrumental cause). The fact that the Lord is the sole cause of creation is underlined by the Nāyakī’s statement that it is She (God, manifest in her) that created the sea-bound worlds.
+
+Apart from the Lord combining in Himself the triple causes of creation, yet another unique feature is that He is not apart from the things created. He resides in all things and beings, having name and form. The different names denoting them all, refer to Him as well, He being the Inner Soul of all. This is indeed unique, as, in the work-a-day world, the names of the creator and the things created are distinct. In the terse language of Vedanta, this special feature is known as ‘aparyavasāna vṛtti’ and this is what the Nāyakī emphasises. Having created the world, she also becomes the world, the thing created) by permeating the whole of it.
+
+\(ii\) The mother wonders how her daughter, a staunch exponent of ‘Viśiṣṭādvaita the triune monism, says things smacking of absolute monism (advaita) and apprehends that the Nāyakī, perhaps, stands possessed by the Lord Himself and, therefore, speaks in this strain, The kinsmen who expected the mother to be more specific in her diagnosis of the Nāyakī’s malady, are cut to size, when she says that her daughter is in such a highly evolved state of God-love, on a par with the exalted ever-free angels of Heaven, that her actions and utterances are much beyond the grasp of the worldlings who were utter strangers to such ennobling experience of God-love and God-enjoyment.
 </details>
 </details>

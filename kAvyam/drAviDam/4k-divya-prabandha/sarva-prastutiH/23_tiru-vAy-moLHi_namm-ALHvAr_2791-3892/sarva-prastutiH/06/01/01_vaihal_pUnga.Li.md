@@ -36,6 +36,30 @@ and I suffer from love for him:”
 
 यावागलू नीर्नॆलॆगळिगॆ बन्दु अल्लि आहारवन्नुण्णूव कॊक्करॆय हिण्डुगळे, मन्दरवागि तुम्बि कॆम्बत्तवु ऎत्तरवागि बॆळॆदु निन्तिरुव, तिरुवण् वण्डूरल्लि नॆलसिरुव, कैयल्लि चक्रायुधवन्नु धरिसिरुव नन्न तॊण्डेहण्णिन तुटिगळ परमपुरुषनन्नु कण्डु, कैमुगिदु, पापिष्ठळाद नन्न व्यामोहवन्नु कुरितु हेळिरि. 
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+यूयं हे (१) कुरुका उपेत्य सततं चाहारसम्मार्गणा- स्सम्यग्व्रीहिसमृद्धसस्यनिचये श्रीचक्रपाणिं हरिम् । रम्ये (२) श्रीमधुकृत्थुरे मम विभुं दृष्ट्वा ममेमां दर्शा पापिन्यास्तु मुहुः कृताञ्जलिपुटा आवेद्य धन्यास्स्थ भोः
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Ye herds of Heron, always seeking food in water-logged land!  
+Go unto my Lord with fruit like lips and discus in hand.  
+Who does for ever in Tiruvaṇvaṇṭūr reside,  
+Where there are plenty of rich paddy fields;  
+And convey the depth of this sinner’s love, with your hands, folded.
+
+### Notes
+
+\(i\) The Nāyakī describes the place to which the herons have to go and the hard hearted Lord to whom they have to report her unique love, emanating from a tender heart. The description of the destination should indeed tempt the birds, for there too, they can have plenty of food. Hard-hearted though He might be, the Nāyakī cannot lift her mind from His fascinating lips and that too, on the heels of her enjoyment of Kṛṣṇāvatāra, in the immediately preceding decad.
+
+\(ii\) The inner meaning of this song, as brought out in aphorism 154 of ‘Ācārya Hṛdayaṃ!’ is given below:
+
+An Ācārya (Preceptor) of spotless purity in and out, who revels in God-enjoyment in the company of his inseparable disciples and attends pious gatherings along with them, is being sought out, as an efficient medium for securing communion with the Lord.
+
+\(iii\) The Āḻvār, who had tasted the Lord’s condescending love and amazing simplicity during those blissful moments of union with Him, is now inclined to disdain Him for His aloofness, the predominant trait of His transcendent (Paratva) aspect. This is reflected in her warning to the birds to approach the Lord with folded hands, with due regard to His might and majesty.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३३४३ - ०१</summary>
@@ -72,7 +96,7 @@ and I suffer from love for him:”
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
 
@@ -97,6 +121,7 @@ and I suffer from love for him:”
 [^1_1_3_3]: स्त्रीणाम् ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
 
@@ -104,7 +129,6 @@ and I suffer from love for him:”
 
 + सुन्दर समुद्रप्रवाह के किनारे प्रतिदिन आकर संचार करने वाले हे सारस पक्षियों ! तुम लोग, नीवारधान्य से परिपूर्ण खेत वाले तिरुवण्वण्डूर दिव्यदेश में नित्य निवास करने वाले, चक्र- धारी, बिम्बफल के समान लाल अधर वाले मेरे नाथ का दर्शन करके हाथ जोड़कर मुझ पापिनी के प्रेम को सुना देना ॥ १ ॥
 
-</details>
 </details>
 </details>
 

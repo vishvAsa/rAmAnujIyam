@@ -4,6 +4,14 @@ title = "+०२ पालनाय् एऴुलहुण्डु"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली</summary>
+
+शैत्यात् सौगन्ध्यभूम्ना रुचिरुचिरतया पोषणादाभिरूप्यात्  
+सन्दर्भात् पुष्पसङ्गान् महिततुलसिकामालया शङ्खतश्च ।  
+चक्राधीशस्य योगाद् वटदलशयनाद्यर्हणीयापदानैः  
+सम्पन्नानेकभोग्यं निरविशदजितं कृष्णमूर्तिं शठारिः ॥ (4-2) 46
+</details>
+
 <details><summary>वादिकेसरि-जीयर् - द्रमिडोपनिषत्-सङ्गतिः</summary>
 
 तम् पूरुषार्थम् इतरार्थरुचेर् निवृत्त्या  
@@ -33,7 +41,7 @@ title = "+०२ पालनाय् एऴुलहुण्डु"
 इवर्गळुक्कुक् कळैयावदु – भगवत्त्यदिरिक्त विषयङ्गळुम्, असेत्यसेवैबण्णित्तिरिगैयुम्, \`ऐश्वर्यगैवल्यङ्गळ् पुरुषार्त्तम्’ ऎऩ्ऱिरुक्कैयुम्; सङ्गायमावदु – पयिर्दऩ्ऩिलेयुण्डाय् अऱियादार्क्कुप् पयिर्बोले प्रति**पा**⁴चित्तु अच्चङ्गायम् वारिप्पोगडादबोदु नॆल् पदर्क्कुम्बडियायिरुप्पदॊऩ्ऱु; अप्पडिये कैवल्यमुम्। इत्वबिनिवेसमुम् इप्पडिच् चॆल्लानिऱ्कच्चॆय्दे मुऩ्बु “मुटियाऩे\*(³।८।१)यिऱ् पिऱन्द विडाय् रसान्दरङ्गळाले अबिबूदमाय्क्किडन्ददु; अन्दविडाय् तलैयॆडुत्तु, \`तेसगालङ्गळाल् विप्रकृष्टमाऩ अवऩ्बडिगळैयुम् तत्तत्तेसगाल विशिष्टमाक्कि इप्पोदे पॆऱ्ऱु अनुबविक्कवेणुम्’ ऎऩ्ऩुम् विडायुम् पिऱन्ददु; अदु अप्पोदे किडैयामैयाले, अन्दविडाय्दाऩ् अवस्त्तान्दरत्तैप् पिऱप्पित्तदु। अत्ववस्तान्दरन्दाऩ् – सर्वेश्वरऩोडेगलन्दु पिरिन्दाळॊरु पिराट्टि तसैयाय् – पिराट्टिदाऩ् मोहङ्गदैयाय्क् किडक्क अवळ् तसैयै अनुसन्दित्त तिरुत्तायार् \`तेसगालङ्गळाल् विप्रकृष्टमाऩ अवऩ्बडिगळैयुम् तत्तत्तेसगाल विशिष्टमाक्कि इप्पोदे पॆऱ्ऱु अनुबविक्क वेणु मॆऩ्ऩानिऩ्ऱाळ्’ ऎऩ्गिऱ पासुरत्ताले स्वदशैयैप् पेसुगिऱार्। तिरुवडियैक्कण्ड पीमसेनऩ्, (सागरम् तर्त्तुमुद्युक्तम् रूपमप्रदिमम् महत्।द्रष्टुम् इच्छामि) ऎऩ्ऱु नी मुऩ्बुगडल् कडन्द वडिवै नाऩ् इप्पोदु काणवेणु मॆऩ्ऱाऩिऱे, \`इवऩ्सक्तिमाऩ्’ ऎऩ्ऱु तोऱ्ऱुगैयाले; अप्पडिये इवळुम् भगवच्चक्तियै यऱिन्दबडियालेयुम्, तऩ्साबलातिशयत्तालेयुम्, अवाविऩ्मिगुदियालेयुम्, पूदगालत्तिलुळ्ळवऱ्ऱैयुम् इप्पोदे पॆऱवेणु मॆऩ्ऱु आसैप्पडानिऩ्ऱाळ् ऎऩ्गिऱाळ्।
 </details>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी - प्रवेशम्)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी - प्रवेशम्</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - दशकावतारिका - २</summary>
 
@@ -53,6 +61,7 @@ title = "+०२ पालनाय् एऴुलहुण्डु"
 [^21_9]: ऐश्वर्य-कैवल्यैः।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - दशकावतारिका हिन्दी - २</summary>
 
@@ -60,5 +69,11 @@ title = "+०२ पालनाय् एऴुलहुण्डु"
 
 </details>
 </details>
+
+<details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
+
+In the eighth decad of the third centum, the Āḻvār and his sense-organs intensely longed for the enjoyment of Ged, in a spirit of competitive exuberance. In the three succeeding decads, this God-hunger was temporarily displaced, partly by the Āḻvār’s preoccupation with his fellow-beings and partly by his joyous recounting of the various benefits conferred on him by the bounteous Lord. And now, in this decad, the Āḻvār’s God-hunger has lifted up its head once again, the recoiling, as it were, of the Āḻvār’s advice to the worḻdlingson the Āḻvār himself. Well, this is precisely what happened when Vibhīṣaṇa advised Rāvaṇa. Vibhīṣaṇa’s advice, as we all know, fell on deaf eats but, at the same time, it led to Vibhīṣaṇa himself getting into Śrī Rāma’s camp. And then, take the case of Prahlāda. The little lad's advice to an unresponsive and uncompromising fiend of a father (Hiṟaṇya) only tended to enrich the former’s God-love. The Āḻvār’s God-love having been excited, he longs for the Lord’s vision, as during His Avatāras, in the days gone-by. So deep is his longing that the frustration resulting from its non-fulfilment renders the Āḻvār insensate, like a female forsaken by her lover after their erstwhile union. The mother steps in, once again, to describe the critical condition of her daughter, the Parāṅkuśa Nāyakī.
+
+It is worth recalling, in this context, how Bhīmasena prayed to Hanumān, when the former met the latter several thousands of years after Śrī Rāma had gone back to the Celestium, that Hanumān be pleased to exhibit the gigantic form he had assumed while flying across the ocean to get into Laṅkā. Well, Bhīmasena was nor that ludicrous sort to ask for the impossible. Actually, he was well aware cf. Hanumān’s great prowess and his ability to meet the demand in question. Likewise, the Āḻvār was also quite conscious of the Lord’s capacity to take him through back periods, cutting across even the proverbially irretrievable past. This knowledge of the Āḻvār, coupled with his irrepressible longing to enjoy the Lord’s past Avatāras, could very well form the background for this decad.
 </details>
 </details>

@@ -34,6 +34,20 @@ You are everything in the sky and above the sky.
 
 ऎल्लि हुडुकलि? ऎल्लि निन्नन्नु सेरलि?
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+मन्नाथ जगतां प्रभुश्च सकला लोका देवाः क्रिया लोकातीत पदार्थ जातमखिलं त्वं सूक्ष्मचिच्चाप्यचित् । सर्वं त्वं परमे देशपि विलसर्वॆयात्युद्ध तं त्वामेवं परमात्मरूपमनघं मूढः कथं प्राप्यु या  
+प्रथम दशक,
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+My Sovereign Lord, the worlds seven and the deities worshipped therein,  
+The rituals unto them performed as well as things in regions beyond,  
+All things and beings, subtle or manifest are unto You bound;  
+Well, such a one where and how do I attain?
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३५६८ - ०६</summary>
@@ -64,7 +78,7 @@ You are everything in the sky and above the sky.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
 
@@ -79,6 +93,7 @@ You are everything in the sky and above the sky.
 [^1_6_1]: भवदधीनाः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
 
@@ -86,7 +101,6 @@ You are everything in the sky and above the sky.
 
 + हे मेरे नाथ ! सातों लोकों के निर्वाहक आप ही हैं, तथा उन लोकों में वहाँ के निवासियों से ( ऐश्वर्य प्राप्त्यर्थ ) स्थापित मूर्तियाँ भी आप के अधीन हैं । लयस्थानभूत सूक्ष्म अव्यक्त तत्त्व भी आपके ही अधीन हैं। उत्तरोत्तर अधिक विस्तृत ब्रह्माण्ड के आवरण रूप महदादि पदार्थ यदि हैं तो ये भी आपके अधीन हैं । तथा इन्द्रियों के अत्यन्त अदृश्य कारण रूप जीवसमष्टि भी आपके अधीन हैं । ऐसी स्थिति में मैं आपको कैसे प्राप्त कर सकूँगा ? ॥ ६ ॥
 
-</details>
 </details>
 </details>
 
@@ -129,5 +143,21 @@ You are everything in the sky and above the sky.
 पॊरुळ् उळवेलुम्, समष्टि असेदऩङ्गळ् प्रमाणसित्तमायिरुक्क, उळवेलुम् ऎऩ्ऱु सन्देहमागच् चॊल्वदॆऩ् ऎऩ्ऩिल्-व्यष्टियाऩ उलग वस्तुक्कळ् अङ्गङ्गु अवरवर्गळाल् काणप्पट्टु वरुगैयाले अवऱ्ऱिऩुळ् अन्दर्यामियायिरुप्पवऩै अप्पोदु काणामलिरुप्पदाले अवऱ्ऱै मट्टुम् इसैन्दु ऎम्बॆरुमाऩै अङ्गु इल्लैयॆऩ्ऱु सिलर् सन्देहिक्कलाम्। समष्टि वस्तुक्कळाऩ महदहङ्गारादिगळ् इरुप्पदु प्रत्यक्षप्रमाणत्तिऩालऱिय अप्पडियिरुक्क, 'अवैयुण्डु, अन्दर्यामि मट्टुमिल्लै' ऎऩ्ऱु यार् सॊल्लक्कूडुम्। इल्लैयॆऩ्ऱाल् अवैयुमिल्लैयॆऩ्ऩ वेण्डुम्। वेद प्रमाणत्तिऩाल् अवै इसैयप्पॆऱिल् अवऱ्ऱिऩ् अन्दर्यामियुम् अदे प्रमाणत्तिऩाल् इसैयप्पॆऱुम् ऎऩ्ऱु तॆळिविक्कवाम्। इप्पडि निर्विवादमायिरुक्कैयैक् कुऱिप्पदऱ्कागवे अवैयुम् नीये ऎऩ्ऩामल् अवैयुमो नी ऎऩ्ऱदु। पॊङ्गिय ऎऩ्ऱ पद स्वारस्यत्ताले मेऩ्मेल् वियाबियाऩ असेदऩङ्ग ळॆल्लाम् सॊल्लप्पट्टदाल्, मङ्गिय इत्यादि अङ्गिरुक्कुम् जीवसमष्टियैच् चॊल्लुम्; आगवे वाऩित्यादि मुक्तात्मविषयम्। इदऩाल् सेदना सेदनङ्गळुक्कु ऎल्ला समयत्तिलुम् अन्दर्यामि सॊल्लप्पट्टदाल्, आत्मत्वम् मुक्कियमॆऩ्ऱु स्त्ताबिदमागिऱदु। इदु आगरप्पडियाम्। नञ्जीयर् मुदलाऩोर् मङ्गिय इत्यादिक्कु वेऱु पॊरुळुम् उरैप्पार्। मङ्गिय कार्यागारम् अऴिन्दु कारणागारमाऩ, अरु सूक्ष्ममाऩ नेर्प्पम् अव्यक्तम् नी। वाऩ् अव्यक्त्तिलुम् पुगुम्बडि सूक्ष्ममाऩ पुलऩिऱन्द अदीन्दिरियमाऩ संसारि जीवसमष्टियुम् नी ऎऩ्ऱदु अदु। अव्यक्तम् कार्यदसैयिले पुलऩुक्कु कोसरमागुम् ; जीवऩ् ऎप्पोदुम् इन्दिरियगोसरऩल्लऩॆऩ्ग। पिळ्ळाऩ् निर् वाहत्तिलुम् इ-पडियिल्, वाऩ् परम पदत्तिलेयिरुक्कुम् पुलऩिऱन्द अदीन्दिरियमाऩ मुक्त जीवऩॆऩ्ऱ पॊरुळ् कॊळ्ळप्पट्टदु।  
 नी ऒरुदरम् कार्यगारणङ्गळुक्कु अन्दर्यामि यॆऩ्बदिल्लै। कालत्रयत् तिलुम् ऎल्ला स्रुष्टिप्रळयत्तिलुमे। इप्पडि सर्वत्तिऱ्कुम् अन्दरात्मावायिरुक्कै उऩक्कु उण्मैयायिरुक्क, नी ऎऩक्कुक् काणुमाऱरुळ्वदिल्लैयागिल् नी अत्तगैय अन्दरात्मा अल्लैयो ऎऩ्ऱु निऩैप्पेऩ्। अदऩ्मेल् इदु वरैयिल् ऎऩ् पोऩ्ऱोर्क्कु उयर्च्चियळित्त करुणैक्कडलल्लैयो, सर्व सेषियाय् ताऩे ऎल्लाम् अऩुबविक्कववागॊण्डु ताऩे सॆय्दु कॊळ्ळुगिऩ्ऱवऩल्लैयो ऎऩ्ऱुम् निऩैक्कुम्बडियाम्। अन्दरात्मावाऩ ऎऩ्ऩैक् काणवेणुमॆऩ्ऱु ऎदऱ्कु आसैप्पडुगिऱीर्। सूक्ष्मगारणमाऩ प्रक्रुत्यादिगळैक् काण आसै कॊळ्ळ लागादो ऎऩ्ऩिल्—उऩ्ऩुडैय पोक्यदै मिक्क उयर्न्ददायिरुप्पदाल्, आऩालुम् ऎऩक्कु नी पोक्यमागादबोदु नाऩ् काणवरुवेऩा ऎऩ्ऩवेण्डा। पिऩ्ऩै तोळ् मणन्द पेरायऩाऩ उऩक्कु पोक्यमागाददु उण्डो? कोबवेषम्गॊण्डु कोबियैप् पऱ्ऱिऩाऱ्पोल् ऒरु वेषमॆडुत्तु ऎऩ्ऩै पऱ्ऱलामेयॆऩ्गिऱार्-
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र॥ ऎन्नॆ आळ्ळाने नन्नन्नु आळुव स्वामिये!, उलक आम् सप्त (सर्व) लोकगळू, नीये - नीने (निनगे वश्यवागिवॆ). अण्ण - आ लोकगळल्लि अवर क - फलापेक्षॆयळ्ळ उपासकरिगॆ, अमैत्त- कल्पिसिद, तॆय्वनम् - देवतावर्गवू, निये - नीने (निनगे वश्यवागिदॆ). अव वै-आ देवतॆगळिगॆ समृद्धिसिद, करुम मुम्-आराधन रूपवाद करवू, नीये - नीने (निनगे सेरिदु दागिदॆ), पॊबैय (ई प्रपञ्चक्किन्त) श्रेष्ठवागि प्रकाशिसुव, पु. म्याल् पॊरुळ्- बहिर्भूतवाद महदादि समस्त पदार्थगळू, उळवेलुम्- प्रमाणसिद्धवागिद्दाग्यू, अवैयुम्- अवुगळू, नी- नीने (निनगे वश्यवागिवॆ. म य - नामरूपरहितवाद, अरु मय आम् नेर् प्रमुम-सूक्ष्म चिद चिदर्गवू, नीये-नीने (निनगेवश्य वागिदॆ), र्वा परमाकाशदल्लि, पु९ इद्ददुम्-इन्द्रियातीतवाद मुक्तात्मवर्गवू, नीये- नीने (निनगॆ वश्यवागिदॆ). इन्ने आनाल्- ई प्रकार सर्वात्मभूतनादरॆ, ऎण्णुवन्नु उुको नानु ऎल्लि बन्दु निन्नन्नु सेरुवनु?
+
+ता॥ नन्न न्नु आळुव स्वामिये! सर्वलोकगळिगू नीने ऒडॆय नागि, नीने आ लोकगळल्लिरुव उपासकर आराध्यवाद देवतावर्गवू, आराधनकर्मवू, महदादि समस्त पदार्थगळू, सूक्ष्मचिद चिल्वर्गवू, मुक्तात्मवर्गवू, सर्व पदार्थगळ नीने ऎम्बन्तॆ अवुगळिगॆल्ला (स्वामियागि) अन्नरात्मनागि सर्वात्मभूतनागिरुवुदरिन्द निन्नन्नु नानु ऎल्लि हेगॆ बन्दु सेरुवॆनु?
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The Āḻvār’s query is how he can, on his own, attain the Lord Who is the Supreme Controller of all the worlds, Agni, Indra and other deities, worshipped by the respective votaries in different climes, the rituals performed, as part of such worship, as well as all things lying in the regions beyond. How can a lame man get on to the top of Mount Meru? The lameness denotes the incapacity to pursue the normal paths prescribed by the Scriptures to get at the Lord. But then, it behoves the Lord, as the Master, who has striven hard all the time for the Āḻvār’s evolution, right up to this stage, to follow it up to the point of final fruition, with no ancillary effort on his part.
+
+\(ii\) As already stated in V-2-8, it is the Supreme Lord Who has set up in different climes the minor deities to receive the homage the votaries pay them and grant them boons. This is reinforced here. The prescriptive rites and rituals offered to these deities actually reach the Supreme Lord Whose agents these deities are, rather His bodies through which He carries out His multifarious functions.
+
+\(iii\) As mentioned in Śloka 17 of Śrī Āḷavandār’s ‘Stotra Ratna’, the Lord’s possessions (Vibhūti) are indeed very vast and immense, comprising, *inter alia*, the numerous Cosmic worlds with all their inner contents and the external multiplicity of layers, each of which is ten times bigger than the immediately preceding one. (yat daśottarāṉyāvaraṇāni yāni ca). The region beyond the seven worlds, alluded to in this song, denotes these external layers.
 </details>
 </details>

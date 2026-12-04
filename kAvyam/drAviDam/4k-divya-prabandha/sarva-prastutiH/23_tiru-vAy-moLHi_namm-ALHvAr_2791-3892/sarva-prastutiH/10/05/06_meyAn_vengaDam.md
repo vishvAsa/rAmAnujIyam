@@ -30,6 +30,20 @@ the god who stays in the Thiruvenkaṭam hills.
 
 अगसॆ हूविन बण्णमळ्ळ शरीरदवनू, लक्ष्मीदेविगॆ नायकनू, पूतनिय मॊलॆगळिन्द विषदहालिनॊडनॆ अवळ प्राणगळन्नू हीरिद बायन्नुळ्ळ कृष्णनु वेङ्गडम् ऎम्ब तिरुमलॆयल्लि प्रीतियिन्द नॆलॆसिद्दानॆ.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+मेयान् वेडम्  
+अतसीगुच्छसच्छायः पूतनास्तन्यपानकृत् । नित्यं वसति हि प्रीत्या माधवो वेङ्कटाचले ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Mātavaṉ, of the lovely complexion of lily flower,  
+Who did the devil’s (Pūthanā’s) breasts gather  
+And suck them out to death, is the one  
+Who in (Mount) Vēṅkaṭam stays on.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८३२ - ०६</summary>
@@ -53,7 +67,7 @@ the god who stays in the Thiruvenkaṭam hills.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ६</summary>
 
@@ -66,6 +80,7 @@ the god who stays in the Thiruvenkaṭam hills.
 सादरं वसति वेंकटे - वेंकटे सादरं वसति - युष्मान् आश्रयणं कारयितुं श्रीपर्वते आदरेण वर्तते । दर्शनानन्तरं भजनयोग्यः किम् ? इति चेत्, अतसी-कुसुम-वर्णः -- तृणम् अप्य् उत्थाय नर्तित्वा दास्ये ऽन्वयम् अप्राप्य स्थातुं न शक्नुयाद् एतादृशविग्रहवान् । विरोधिवर्गः पुनः किं कुर्यात् ? इति चेत्, पिशाची-पूर्ण-स्तन-भुगास्यः - पूतनया अनुभूतम् अनुभवेत् । माधवः - अस्मत्पूर्ववृत्तम् अनवलोक्य विषयीकारं कारयितुं समीपे विद्यमानापि अस्ति ॥ ६ ॥
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
 
@@ -73,7 +88,6 @@ the god who stays in the Thiruvenkaṭam hills.
 
 + अतसी पुष्प के समान वर्ण वाले, पिशाची पूतना का स्तनपान करने वाले माधव, श्रीवेंकटाचल पर सादर विराजमान हैं । (हमारे पापों को क्षमा कराने वाली मां लक्ष्मी भी साथ में विद्यमान हैं ) ॥ ६ ॥
 
-</details>
 </details>
 </details>
 
@@ -106,5 +120,17 @@ the god who stays in the Thiruvenkaṭam hills.
 अवऩ् श्रीनिवासऩाऩबडियालुम्, अत्तिरुमलै वेङ्गडमॆऩ्ऱ पॆयरुडैय तागैयालुम्, अदु अप्राक्रुदमागैयालुम्, अवऩ् कण्णऩेयागैयालुम् तिण्णमाय् पलऩॆल्लाम् पॆऱलाम्।  
 पक्तियोगत्तै सॆव्वऩे सॆय्य सक्तियऱ्ऱवरुक्कुम् तिरुनामम् ओदि वन्दाले पाबङ्गळ् पोम्। अवऱ्ऱिल् नारायण नामम् कीऴे कूऱप्पॆऱ्ऱदु। अदऱ्कीडाग मऱ्ऱॊरु नाममुण्डु। अदावदु मादवऩॆऩ्बदु। तेवदान्दरङ्गळैक् काट्टिल् वेऱुबाडु तोऱ्ऱ नारायण ऎऩ्ऱ सॊऱ्पोल् मादव ऎऩ्ऱ सॊल् नऩ्गु उबयोगप्पडुम् तोऱ्ऱ नारायणऩॆऩ्ऱ तर्मिक्कु स्वरूब निरूबगदर्मम्। इच्चॊल्लैच् चॊऩ्ऩाल् तिव्यदम्बदिगळ् इरुवरैयुम् कीर्त्तऩम् सॆय्ददागिऱबडियाल् ऒरुबडि विसेषमुम् उण्डु। नारसप्तत्तिऩाले पिराट्टियै ऎडुत्तुच् चॊल्वदु उण्डाऩालुम् मा ऎऩ्ऱ सॊल्लाले नेरुक्कु नेरागच् चॊल्लि अवळुक्कु वल्लबऩॆऩ्ऱु मऱ्ऱ नारङ्गळैक्काट्टिलुमुळ्ळ वासियोडु तॆरिविप्पदाल् इत् तिरुनामम् सिऱन्ददागुम्। इच्चॊल्लुक्कुप् पॊरुळ्गळ् पल विरुप्पदाल् ऒव्वॊरु पॊरुळै ऒव्वॊरुदरमुम् निऩैत्तुप् पलगाल् सॊल्वदुम् तगुम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति कायामल‌- आतसी कुसुमदन्तॆ श्यामळवाद, मर्ण्ण - बण्णवुळ्ळवनागि, पेट् - इतनॆय आर् -- विषभरितवाद, मुलै स्तनगळन्नु, उण्ण-हीरिद, वार्या - बायुळ्ळवनाद, मादवने -- लक्ष्मीनाथने, नेडव- वेटाद्रियॆम्ब तिरुपतियल्लि, मेर्या नित्यवासमाडुववनागिद्दानॆ.
+
+ता॥ अतसी कुसुमदन्तॆ श्यावळवर्णनाद ईतनास्तन्यपान माडिद माधवने वॆङ्कटाद्रियल्लि नित्यवासमाडुव स्वामियु,
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+In the preceding song, the Āḻvār had asked the men around, to seek out the Supreme Lord and worship Him daily with flowers and sing His glorious names. And now, he tells them that the Lord is not that cold, icy abstract thing, formless and invisible, as some would say, but is easily accessible, atop Mount Tiruvēṅkaṭam, exhibiting His resplendent Form of exquisite charm. As already elucidated by the Āḻvār in X-4-4, the Lord takes up position in pilgrim centres like Mount Tiruvēṅkaṭam, only to step on to the heart-region of His devotees. The Lord enthrals the votaries through His (worshippable) Iconic Form of extraordinary charm. As Nampiḷḷai puts it, *even a tiny twig will come under the magic spell of this charm and cannot resist the urge to serve Him*, an urge, deep and irresistible and a mere twig though, it just cannot exist without serving Him. What is even more attractive is the wholesome conjunction of the Lord with the Divine Mother, as Mādhava, bearing Māhalakṣmī on His winsome chest, a highly profitable combination from the point of view of emancipation of the errant supplicants, with countless transgressions.
 </details>
 </details>

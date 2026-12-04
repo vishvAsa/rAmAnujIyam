@@ -31,6 +31,22 @@ brings large precious stones and leaves them on its banks.
 
 सुन्दरवाद तिरुप्पेर् नगरिये
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+श्रीमद्वनाद्रिशुभकीर्तनतः परात्मा  
+चित्र प्रविश्य मन भाति च माधवो७यम् । अदमेव नगरं मणिवाहि नद्या- सीरे शुभं लसति नामपुराभिधानम् ॥  
+दशम शतक.
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Lovely Tiruppēr on the south bank of the river Poṉṉi,  
+Whose flood waters are with costly rubies laden,  
+Is the favourite resort of Tirumāl Who got into my heart  
+And spread Himself out in full, when I did just articulate  
+The name of Tirumāliruñcōlai, the holy Mount.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८६० - ०१</summary>
@@ -61,7 +77,7 @@ brings large precious stones and leaves them on its banks.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १</summary>
 
@@ -86,6 +102,7 @@ brings large precious stones and leaves them on its banks.
 [^8_1_7]: भगवान् ।
 [^8_1_8]: तिरुमालिरुंशोलै - इत्युक्ति-सहकृते ।
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
 
@@ -93,7 +110,6 @@ brings large precious stones and leaves them on its banks.
 
 + मैंने किसी प्रसङ्ग पर तिरुमालिरुंशोल पर्वत' ऐसा कहा; तभी श्रीपति आकर मेरे मन में परिपूर्ण रूप से प्रवेश कर लिये हैं । ऐसे लक्ष्मीपति का फैलाने वाले जल से युक्त कावेरी नदी के दक्षिण भाग में तिरुप्पेर दिव्यदेश है । ( इस गाथा में दो बार श्रीपति का उल्लेख हुआ है । इनमें प्रथम से श्रीजी का पुरुषकारत्व स्वरूप, तथा द्वितीय से श्रीसम्बन्ध का निरूपण किया गया है ) ॥ १ ॥
 
-</details>
 </details>
 </details>
 
@@ -138,5 +154,18 @@ brings large precious stones and leaves them on its banks.
 तॆऩ् तिरु पेर् ए।- अऴगिय तिरुप्पेर् नगरिये यागुम्।  
 'ईस्वरस्य स सौहार्दम् यत्रुच्चासुक्रुदम् तदा' ऎऩ्ऱबडि एदो ताऩाग एऱ्पट्ट सिल सॆयलै सुक्रुदमागवुम् अदु मोक्षत्तिऱ्कागुमॆऩ्बदागवुम् सॆय्वदु अवऩुक्कु इयऱ्कैयिलुळ्ळ अऩ्बिऩाले, नल्ल मऩम् उडैयऩायिरुप्पदाले ऎऩ्ऩल् तगुम्। अदऱ्कु इणङ्ग इप्पोदु तिरुमालिरुञ्जोलै ऎऩ्ऱेऩ्। इदैच् चॊल्लि मेले अङ्गिरुक्कुम् ऎम्बॆरुमाऩ् तिरुनामम् सॊल्ल वेण्डुमॆऩ्ऱु सॊऩ्ऩेऩो; अह्दिल्लै। मुऩ्बाट्टिले इवैबत्तुम् तिरुमालिरुञ्जोलै मलैक्के ऎऩ्ऱु सॊऩ्ऩेऩे, अदु अवऩै मेले मॊऴिवदऱ्कऩ्ऱे। इङ्ङऩमिरुक्क अप्पासुरमुडिवाग अच्चॊल् वन्दबोदे अवऩ् उळ्ळे पुगुन्ददु पारुङ्गळ्। अन्दत् तिरुप्पदिप्पिराऩ् वन्दु पुगुन्दाऩा? इल्लै। अवऩ् मुऩ्बु पाट्टुक्कळ् पाडुम् पोदे इरुन्दवऩायिऱ्ऱे, अवऩागिल् पुदिदागादे। आगवे पुदिदाग वन्ददु तोऱ्ऱ, तिरुप्पेर् तिरुमेऩियोडु पुगुन्दाऩ्। अच् चॊल्लिल् तिरुमाल् ऎऩ्बदुम् अडङ्गियुळ्ळदु। अदऱ्कु सिऱन्द पॆरिय ऎऩ्ऱे पॊरुळ्, सोलैक्कु विसेषणम्। पॆरुमाळ् कोयिल् ऎऩ्ऱाऱ्पोले तिरुमालिऩ् इरुञ्जोलैयॆऩ्ऱु ताऩ् पॊरुळ् इरुक्कट्टुमॆऩ्ऱु ऎण्णिऩाऩो, वाऩमामलैयागिऱदुबोल् सदुर्बुजऩाय् कप्पुम् किळैयुमाऩ कऱ्पगच् चोलैये ताऩॆऩ्ऱु ऎण्णिऩाऩो, पॊरुळ् वेऱायिऩुम् पेर्सॊऩ्ऩदु पोदुम्,पेरिल् (तिरुनामत् तिल्) ताऩे नाऩ् मऩ्ऩिऩवऩ् ऎऩ्ऱऱिविक्क निऩैत्ताऩो तॆरियविल्लै। अवऩुम् तिरुवुमाग नॆञ्जुनिऱैयप् पुगुन्ददुदाऩ् तॆरिगिऱदु। इवऩ् वन्द पोदे तिरुमालिरुञ्जोलैप्पिराऩ् मऱैन्दाऩ्। इवऩे निऱैयप् पुगुन्दाऩ्। वेऱुबलऩ् एदावदु केट्टुविडुवेऩो ऎऩ्ऱु अञ्जिऩाऩ् पोले इडम्गॊडामल् ताऩे निऱैयप् पुगुन्दाऩ्। अन्द मलैक्कुम् उळ्ळे इडमळिक्कविल्लै। अदऱ्कु प्रीदियाग तिरुप्पेर् नॆञ्जिले कूडप्पुगुन्ददु। ऎव्विदमायॆऩ्ऩिल्- अन्नगरियुम्, अदऩ् अऴगुम्, अदु पॊऩ्ऩियिऩ् तॆऩ्गरैयिल् तिगऴ्वदुम् अङ्गे वॆळ्ळमुम्, अदऩिऩ्ऱु करैयोरङ्गळिले कुवियुम् मणिगळुम्, अवऱ्ऱिऩ् ऒळिगळुम्, अदऩालाऩ अवऱ्ऱिऩ् विलैमदिप्पु मॆल्लाम् नॆञ्जिले निऩ्ऱऩ। सीदा रामलक्ष्मणर्गळ् अरण्यत्तिले अत्रियिऩ् आच्रमत्तिऱ्कुळ्ळे तामे सॆऩ्ऱाऱ् पोलुम्, सबरियिऩ् आच्रमत्तिऱ्कुत् तामे पॆरुमाळ्गळ् सॆऩ्ऱाऱ्पोलुम् अवऩे तिरुप्पेर् वन्दवऩ् ऎऩ्नॆञ्जिलुम् उडऩे वन्दाऩ्। अवऩुक्कुप् पॊऩ्ऩि ऎऩ्ऱ नदियाऩदु तऩ् नादऩाऩ कडल् रत्नागरमायिरुन्दु पॆण्णाऩ पिराट्टिक्कुच् चीर् इट्टाप्पोले पॊऩ्ऩियाऩदाल् तऩ्ऩिडमुळ्ळ पॊऩ्ऩैयुम् तऩ्ऩाल् कॊणरप्पॆऱ्ऱ नवमणिक् कुवियल्गळैयुम् ऎम्बॆरुमाऩुक्कुच् चीराग समर्प्पिक्किऩ्ऱदुबोलुम् ऎऩ्ऱुम् निऩैत्तेऩ् ऎऩ्ऱबडि। 'तुक्ताप्तिर् जऩगो जऩऩ्यह मियम्, श्रीरेव पुत्री वर: श्रीरङ्गेस्वर एत्तर्हमिह किम् कुर्यामिदीवागुला| सञ्ज च्चामर सन्द्र सन्दऩ महा माणिक्य मुक्तोत्कराऩ् कावेरिलहरी करैर्वि त त ती पर्येदि सा सेव्यदाम्' ऎऩ्ऱु पट्टर् अरुळिच् चॆय्ददु इङ्गुम् पॊरुन्दुम्। उन्दु पुऩल् ऎऩ्ऱदाले तिरैक्कैगळ् कुऱिक्कप्पॆऱ्ऱऩ। तिरुमाल् ऎऩ्ऱ सॊल् इङ्गु त्वयमॆऩ्ऱ मन्द्रत्तिऱ्पोले पूर्वगण्डत्तिलुम् उत्तरगण्डत् तिलुमुळदु। अङ्गे मुदलिल् श्रीमत्पदम् उबायदसैयिल् सेर्त्तियैयुम्, मेले अदु उबेय तसैयिलुम् सेर्त्तियैयुम् कुऱिक्कुम्। तिरुमाल् मेऩ्मैयाऩ वियामोहमुडैयवऩ् ऎऩ्ऩलुमाम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र तिरुमालिरु शोलैमलै ऎनेनॆन्न -श्रीवनगिरियॆन्दु हेळिद ऒडने, तिरुमाल्-श्रियःपतियु, वन्नु बन्दु, ऎ नॆट्टु -नन्न मनस्सिनॊळगॆ, नितृय - परिपूर्णवागि, पुकुर्ना- प्रवेशिसिदनु तिरुमाल् - श्रियःपतियादवनु, शॆनु शेवु इडम्-होगि शयन माडिरुव स्थलवु, कुरुमामणि-शाम्यवाद माणिक्यगळन्नु, उण्णु- - तन्दु सुरियुव, पुनल्-प्रवाहवुळ्ळ, पॊन्नि-कावेरिय, र्तपाल्- 
+दक्षिणि दिक्किनल्लिरुव, र्तॆ तिरुप्परे श्रीनामपुरिये
+
+ता॥ श्रीवनादियॆन्दु हेळिद ऒडने श्रीयःपतियु बन्दु नन्न मनस्सिनॊळगॆ पूर्णवागि प्रवेशिसिदनु. श्रीयःपतियु होगि शयन माडिरुव स्थलवु माणिक्य भरितवाद कावेरिय दक्षिणदिक्किनल्लिरुव श्रीनामपुरिये.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+The Āḻvār brings into focus, the Lord’s redemptive grace, shed on the subjects with sweet spontaniety, on the slightest pretext. There is the vicarious reward from the Lord Who treats even the casual mention, by some one, of His names and those of the pilgrim centres, without any religious fervour behind it, as a genuine exercise in chanting these names, with due reverence. The Āḻvār’s lips casually uttered the name of Mount Tirumāliruñcōlai, least aware of its special sanctity and yet, the Lord took his utterance at its face value and entered the Āḻvār’s heart. Even as water finds a small aperture enough to pass through and fill the entire area within, the cloud-hued Lord entered the Āḻvār’s body, mind and soul. So full of the Āḻvār is He now that He has literally become the Āḻvār. The Lord, who coveted the Āḻvār, to such an extent, is the One residing with Śrī Mahālakṣmī, the Divine Mother, at Tiruppēr (Appa Kuṭattāṉ) on the South bank of the river Kāvēri (also known as Poṉṉi). It is this holy conjunction of the Lord and the Divine Mother, that induced the Lord to shed His grace on the Āḻvār, in such super-abundance, overlooking the fact that his mention of the name of Mount Tirumāliruñcōlai was much-too-casual, lip-deep and no more than that.
 </details>
 </details>

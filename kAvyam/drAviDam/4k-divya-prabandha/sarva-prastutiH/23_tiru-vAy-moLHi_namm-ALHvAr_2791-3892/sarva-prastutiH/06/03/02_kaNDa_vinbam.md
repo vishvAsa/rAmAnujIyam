@@ -33,6 +33,24 @@ surrounded by water with clear waves:
 
 लोकिगरु कण्ड सुखदुःखगळु, भयसङ्कटादिगळु तिळिवळिकॆयू आगि, निग्रहवू अनुग्रहवू, बेगॆयू तम्पू आगि, कण्डुकॊळ्ळुवुदक्कॆ अरिदागिरुव, नन्न ऒडॆयनाद परपुरुषन ऊरु, तिळियाद अलॆगळिन्द तुम्बिद तीर्थगळिन्द सुत्तुवरिदिरुव तिरुविण्णहर् ऎम्बुदु सुन्दरवाद नगरवे.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+सहस्रगाधारलावली ।  
+दृश्यं यत्सुखदुःखरूपमखिलं चिन्ता प्रशान्त्यात्मकं शीतोष्णं च मिथोविरुद्धमपि यत्कोपप्रसादात्मकम् । तत्सर्वं स्वयमेव योऽस्ति भगवान् दृश्यो न चाक्ष्णोर्हरि- स्तस्येदं नगरं शुभं मम विभोश्रीदिव्यपुर्याह्वयम् ॥
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Tiruviṇṇakar, the lovely city the limpid waters surround,  
+Is where my Lord stays, whose possessions vast none can comprehend;  
+He is at once pleasure and pain, one sees around,  
+Clarity and confusion, fury and favour, blistering heat and cool shade.
+
+### Note
+
+This is just a follow-up of the theme mooted in the preceding song, the blending in Him of the opposites. Sensual pleasures, hankered after by many, are studiously eschewed by those blessed by Him, as a serious impediment in the way of attaining Him. Again, there are the book-worms, who despite their immense reading do not have clear ideas, suffering as they do from lack of proper assimilation and the Lord’s grace which helps such assimilation. The unlettered score easily over the so-called scholars and, by the grace of their Preceptors, enjoy absolute clarity of thought and understanding. This has already been illustrated in the notes under I-9-6. In respect of the impious and ungodly (Asuras), the Lord is fast and furious and is in no mood to forgive them, while, at the same time, He swears by His devotees, that they are above mistakes and even if they commit mistakes, according to others, He takes them all in good light, saying that they have done well. The climate, with its components of heat and cold, is also controlled by the Lord. Look at the Saints who see heat in cold when the Lord does not commune with them and cold in heat when in His company. In fact, there is nothing in the Lord’s Universe, which is not worthy of love, so far as Saints are concerned, in view of their universal outlook, making them see God everywhere. Two devotees, by name, Cēṉāpati tācar and Nallār travelled together to the Holy hill of Tirupati. On the way, Tācar beat the bushes with a stick to clear the way. This brought forth a sharp rebuke from Nallār who asked: “Comrade, why do you punish God’s bush which has not stood in the way of your desires (wealth and lust)?”
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३३६६ - ०२</summary>
@@ -65,7 +83,7 @@ surrounded by water with clear waves:
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - २</summary>
 
@@ -81,6 +99,7 @@ surrounded by water with clear waves:
 [^41_2_2]: ज्ञानिनां ब्रह्मात्मकत्वज्ञापनायेयमाख्यायिका ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
 
@@ -89,7 +108,6 @@ surrounded by water with clear waves:
 + प्रत्यक्ष सिद्ध सुख और दुख, मानसिक क्षोभ और प्रसन्नता, कोप ( निग्रह) और अनुग्रह,
 और छाया - इन परस्परविरुद्ध धर्मों के आश्रय होकर विराजमान, उन की कृपा के बिना स्व- प्रयत्न से दृष्टिगोचर न होने वाले सर्वेश्वरं मेरे नाथ का नित्यनिवासस्थान, स्वच्छ तरंगों से युक्त नदी से परिवेष्टित तिरुविष्णगर, सर्वोत्तम दर्शनीय है ॥ २ ॥
 
-</details>
 </details>
 </details>
 
@@ -133,5 +151,15 @@ surrounded by water with clear waves:
   
 पॆरुमाऩैक् काण्बदे अरिदु। अवऩै इऩ्बम् मुदलाऩवऱ्ऱिऱ्कु आत्मावाय्क् काण्बदु मिगवुम् अरिदु। सेदनासेदन त्रव्यङ्गळुक्कु आत्मा ऎऩ्ऱऱिवदे अरिदायिरुक्क, इऩ्ब तुऩ्बङ्गळ् पोऩ्ऱ तर्मङ्गळ् सेदना सेदनङ्गळिडमे उण्मैयायिरुक्क, अवऱ्ऱिऱ्कुम् आदारमाग अवऩै अऱियलागुमो? आग अन्द तर्मङ्गळुक्कु त्रव्यम् वायिलाग अन्दर्यामियागिऱाऩ्। अङ्ङऩिरुप्पैक् कॊण्डु अवऩै इऩ्बदुऩ्बमागच् चॊल्वदु उण्डागिल् नेरिल् अन्दर्यामियायिरुप्पै मुऩ्ऩिट्टु अन्दन्द वस्तुवाग अदावदु सेदनासेदनमागच् चॊल्वदिल् तट्टॆऩ्? आऩबिऩ्बु इप्पडि ऒऩ्ऱागप् पेसुवदैक् कॊण्डु ऐक्यम् सॊल्लवॊण्णादु। सेदनासेदनेच्वर तत्तुवङ्गळुम् अवऱ्ऱिऩ् तर्मङ्गळुम् वॆव्वेऱागवे ऎप्पोदुमिरुक्कुम् ऎऩ्ऱिङ्गुत् तॆळिग। (२)
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र। कण्णलोकदृष्टवाद, इन्सम् तुम्- सुखदुःखगळ, कलक्कळु-(दुःखदिन्द) चिन्नाव्याकुलतॆगळू, ते 
+मुम्-(सुख दिन्द) मनश्यानिय, आम् आगि, तण्ण मुम् , कोपवू, त 
+तृतीय दशक. 
+29 
+युव'- प्रसन्न त्ववू, तलुम् - (तापवुळ्ळ) अग्नियू, निलुम्- (शैत्यवुळ्ळ) छायॆयू, आय-आगि, कण्णु कॊड -सजातीयवागि काणलु, अरिय अशक्यनाद, पॆरुर्मा-सर्वॆश्वरनाद, ऎर्या- नन्नन्नु आळुव स्वामिय, ऊर्-वासस्थानवु, तण्रै - (तॆ रै)- निर्मलवागियू अलॆगळॊडनॆ कूडिदुदागियू इरुव, पुनल्-तीर्थ गळिन्द, शू-परिवृतवाद, तिरुविण्णकर-श्री दिव्य पुरियॆम्ब, नन क‌ 
+-रमणीयवाद नगरवु.
 </details>
 </details>

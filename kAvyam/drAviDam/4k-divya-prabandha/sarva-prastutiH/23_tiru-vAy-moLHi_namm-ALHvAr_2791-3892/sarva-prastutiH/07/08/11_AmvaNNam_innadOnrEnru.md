@@ -33,6 +33,22 @@ they will be always his dear devotees.
 
 रागुत्तारॆ. “भगवन्तनिगॆ इन्थद्दे रूप, गुण मुन्तादम निर्दिष्टवागि इरुमदॆन्दु यारिन्दलू तिळि यलु अशक्यनाद सर्वेश्वरनाद हरियन्नु कुरुहूर् नगरियल्लिरुव शटगोपनु भगवन्तनिरुव वास्तवस्थितिय रूप, गुण मुन्ताद प्रकारगळन्नु अवनिरुवन्तॆये अरितु हाडिद सुन्दरवाद साविरपद्यगळल्लि हत्तुपद्यगळ ऒन्दु गुच्छवाद ई पद्यगळन्नु तमगॆ साध्यवाद विधदल्लि शक्त्यनुसार पठिसबल्लवरु तम्म उद्धारदल्लि ऎन्दू कृतार्थरागुवरु”. ऎन्नुत्तारॆ. आऴ्वाररु. इदु ई हत्तु पद्यगळ फलश्रुति. भगवन्तन रूप, स्वभाव, गुण इवॆल्ल केवल ऒन्दे प्रका रद्दागि निर्दिष्टवागि हीगॆ ऎन्दु हेळलागदु ऎम्बुदेनो निजवे असङ्ख्यात गुणगळन्नू रूप वन्नू हॊन्दिदवनुअवनु. आदरॆ, आऴ्वाररु तम्म दिव्यदृष्टियिन्द भगवन्तन साक्षात्कार माडि कॊण्डवरु. अदू विविधरूपगळल्लि कण्डुकॊण्डवरु. नाल्कुविधवाद व्यूहगळल्लियू भगवन्तनन्नु नोडि, आनन्दपट्टवरु. परवासुदेवनागियू, क्षीराब्धिशयननागियू, विभावावतारगळल्लि, वामन, त्रिविक्रम, नारसिंह, राम, कृष्ण, मुन्तागियू, दिव्यदेशगळल्लिरुव अर्चामूर्तिगळागि यू स्वामियन्नु दर्शिसिदवरु. ताविद्द हुणसेमरद पॊटरॆयिन्दले इदन्नॆल्ल कण्डु, ई पद्य गळन्नु हाडिदवरु.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+अत्राप्यमुत्र परमन्तु विनेन्दिरेश नास्त्यन्य इत्ययमहो ! शठजिन्मुनीन्द्रः । चक्रे सहस्रमुचितं दशकं तदेतत् सङ्कीर्तितं वितनुते परमं प्रमोदम्  
+१८०  
+सहस्रगाथारत्नावली ।  
+सप्तमशतके
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Those who chant, as best as they can, these songs ten  
+Out of the thousand elegant Tamil songs of Kurukūr Caṭakōpaṉ,  
+Revealing the Lord, difficult to comprehend but by him well discerned,  
+Will for ever enjoy undiminished, the bliss divine.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३५४० - ११</summary>
@@ -72,7 +88,7 @@ they will be always his dear devotees.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
 
@@ -92,14 +108,6 @@ they will be always his dear devotees.
 
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
-
-भावार्थ — उपसंहार में, भगवान् के अनुरूप, श्रीसूरि द्वारा विरचित सहस्रगीति के अन्तर्गत इस दशक का वर्णन करने में समर्थ भक्तजन, सर्वदा कृतकृत्य हो जाते हैं, यह बताया जा रहा है ।
-
-+ 'ऐसे ही स्वभाव वाले हैं इस प्रकार किसी के भी द्वारा जानने में अशक्य श्रीहरि की ( उनके प्रदत्त ज्ञान से ) यथार्थ रूप में जानकर, श्रीकुरुकापुरी के शठकोपसूरि द्वारा विरचित, भगवान् के योग्य सुन्दर द्राविडी सहस्र गाथा के अन्तर्गत इस दशक को सस्वर पाठ करने में समर्थ जन, सर्वथा कृतकृत्य हो जायेंगे ॥ ११ ॥
-
-</details>
-
 <details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः</summary>
 
 द्रविडोपनिषत्सङ्गतिः
@@ -112,6 +120,14 @@ they will be always his dear devotees.
 श्रीमानाश्चर्य नानाविभव इति ततश्श्रीधरः प्रत्यपादि ॥ ७८ ॥
 
 </details>
+</details>
+
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
+
+भावार्थ — उपसंहार में, भगवान् के अनुरूप, श्रीसूरि द्वारा विरचित सहस्रगीति के अन्तर्गत इस दशक का वर्णन करने में समर्थ भक्तजन, सर्वदा कृतकृत्य हो जाते हैं, यह बताया जा रहा है ।
+
++ 'ऐसे ही स्वभाव वाले हैं इस प्रकार किसी के भी द्वारा जानने में अशक्य श्रीहरि की ( उनके प्रदत्त ज्ञान से ) यथार्थ रूप में जानकर, श्रीकुरुकापुरी के शठकोपसूरि द्वारा विरचित, भगवान् के योग्य सुन्दर द्राविडी सहस्र गाथा के अन्तर्गत इस दशक को सस्वर पाठ करने में समर्थ जन, सर्वथा कृतकृत्य हो जायेंगे ॥ ११ ॥
+
 </details>
 </details>
 
@@ -157,5 +173,17 @@ they will be always his dear devotees.
 ==२१/१०/२२  
 २२/१०/२२
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र। आम्-उण्टाद, वण्ण-प्रकारवु, इन्नदु इन्तहुदु, ऒनु - ऒन्दु, ऎन्नु-ऎन्दु अवदु अरिय - तिळियलु अशक्यनाद, अरिय्य - हरियाद सर्वॆश्वरनन्नु, कुरुकर् शडकोर्प-कुरुका पुरिय शठारिमुनियु, आर्मवण्णत्ताल्‌-वास्तव स्थितियल्लि, अतिन्नु उरै-तिळिदु हेळिद, वण्ण-छन्दोरूपवाद ऒण् तमि कळ्- श्लाम्यवाद द्रविड भाषात्मक ग्रन्यगळाद, इवॆ - ई, आयिरत्तुळ् सहस्रपद्यमालॆयॊळु, इप्पत्तु - ई दशकवन्नु, आम् वण्णत्ताल्- तम्म इष्ट प्रकारदल्लि उरैप्पार् - पठिसबल्लवरु, तमक्कु - तम्म उजीवनक्कॆ, ऎनैक्कु मे-ऎन्दिगू, अमैन्हा‌-तावे अनुकूलरागि कृतार्थरागुवरु.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) The Scriptural texts contain many apparent discrepancies, one text seeming to contradict or be at variance with another and only the devout, blessed by the Lord Himself with clarity of vision and understanding, as in the case of Saint Nāmmāḻvār, can reconcile these apparent discrepancies and get at the Spiritual truths, in their correct perspective, shorn of all doubts, deviations and discrepancies.
+
+\(ii\) Those that recite this decad will enjoy the Āḻvār’s grace and be thus assured of an unbroken enjoyment of eternal Divine bliss, without being put to the necessity of direct supplication to the Lord. As Nampiḷḷai puts it, these chanters do not have to drink water off the Lord’s sleeves.
 </details>
 </details>

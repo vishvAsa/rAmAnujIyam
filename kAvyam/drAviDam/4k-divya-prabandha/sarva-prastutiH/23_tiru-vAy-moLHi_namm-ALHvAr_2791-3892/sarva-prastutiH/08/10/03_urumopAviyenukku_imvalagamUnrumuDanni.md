@@ -36,6 +36,22 @@ ruled by them as they wander on this earth as ordinary people.
 
 “आकारदल्लि इतर मनुष्यरन्तॆ चिक्कदागियू, महिमॆयल्लि देवतॆगळन्तॆ हिरियरागियू, नन्नन्नु दासनागिसिकॊण्डिरुव भागवतरु ईलोकदल्लि सञ्चरिसुत्तिरुवाग, अवरिगॆ सेवॆ माडुम दन्नु बिट्टु ई मूरुलोकगळन्नू, ऒन्दॆ समयदल्लि व्यापिसुवन्तॆ, आकारदल्लि चिक्कवनागि, सौन्द र्यदल्लि अद्वितीयवाद दिव्य शरीरवन्नु ऎत्तरवागि बॆळॆसिद वामननाद नन्नस्वामिय निरुगम्पु सूसुव आगताने अरळिद हूगळन्थ दिव्यपादगळ कॆळगॆ, वैकुण्ठवॆम्ब लोकदल्लि होगि सेरु मदु पापियाद ननगॆ ऎन्दिगादरू साध्यवो? आद्दरिन्द भक्तर, भागवतर कैङ्कर्यक्कॆ सम नादुदु आ भगवन्तनिगॆ माडुव सेवॆयॊन्दे\! इदन्नु नानु हेगॆ निरूपण माडलि? पापियाद ननगॆ भागवतर सेवॆयादरू दॊरकुमदो? इल्लवो?” ऎन्दु आऴ्वाररु हलुबुत्तारॆ.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+त्रैलोक्यं सकलं स्वदिव्यवपुषा व्याप्य स्थितं वामनं पद्माक्षं यदि संश्रये स्वयमहं दास्याय तत्पादयो । तच्चाप्यद्य न रोचते मम तदीयाङ्घ्रिद्वयं ये श्रिता- स्तेषामेव महात्मनां भुवि पदाम्भोजाश्रयोऽस्त्वद्य मे ||
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+Would it be appropriate if I did attain  
+The lotus feet, of fragrance sweet, of the lotus-eyed Lord,  
+Who did His midget form expand and pervade  
+The worlds three, all at once, seeing that there remain  
+In this abode, His devotees great, the ‘*little-big*’ men,  
+Who did redeem me, and my mind I can’t turn  
+On anything but unremitting service unto them?
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३६६४ - ०३</summary>
@@ -61,7 +77,7 @@ ruled by them as they wander on this earth as ordinary people.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ३</summary>
 
@@ -82,6 +98,7 @@ ruled by them as they wander on this earth as ordinary people.
 [^10_3_6]: एतद् दशकम् एव।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
 
@@ -89,7 +106,6 @@ ruled by them as they wander on this earth as ordinary people.
 
 + भगवान् के अनन्य सेवक, मुझे दास रूप में स्वीकार करने वाले, छोटे-बड़े ( शरीर से छोटे, प्रभाव से बड़े ) श्रीवैष्णवों के इस संसार में मेरे नेत्र - गोचर होकर रहते हुए, उनकी सेवा छोड़कर, इन तीनों लोकों को एक ही समय में नापने के लिए अपने छोटे व महिमा मण्डित श्रीविग्रह को बढ़ाने वाले, कमलनयन, श्रीवामन प्रभु के उत्तम सुगन्ध युक्त अभिनव कमल के समान युगल श्रीचरणों में पहुंचना अर्थात् उनकी सेवा करना, मुझ पापी के लिए क्या भागवतशेषत्व रूप पुरुषार्थ के सदृश होगा ? ॥ ३ ॥
 
-</details>
 </details>
 </details>
 
@@ -138,5 +154,24 @@ ruled by them as they wander on this earth as ordinary people.
 मेऱ्पासुरत्तिले मऩोवाक्कायङ्गळाले ऎम्बॆरुमाऩदु कैङ्गर्यम् सॆय्यप् पॆऱ्ऱालॆऩ्ऩ ताऴ्विरुक्किऱ तॆऩ्गिऱार्। इदु अवऩडियारुक्कुत् तॊण्डु पुरियवेण्डुमॆऩ्ऱऱिविक्कवाऩ इत् तिरुवाय्मॊऴियिल् इडम् पॆऱादु पोलिरुक्किऩ्ऱदु। मूऩ्ऱाम् पासुरत्तिल् पगवत् कैङ्गर्यत्तैविड पागवद कैङ्गर्यत्तिऱ्कुप् पॆरुमैयैप् पणित्तवर् उडऩे पगवत् कैङ्गर्यम् सॆय्वारुक्कुत् ताऴ्विल्लैयॆऩ्ऱाल्, मुऩ्ऩोडु मुरण्बडुवदुमाम्। अदऩाल् तगुन्द अवदारिगै वेण्डुम्। पागवद कैङ्गर्यमागिऱ महा पुरुषार्त्तमागिऱ पगवदऩुबवम् वळर्च्चियैयळिक्कुमागैयाल् अदु वेण्डुमे, अदऱ्काग श्री वैगुण्डम् सॆल्लवेण्डुमे ऎऩ्ऩ, अऩुबवम् इङ्गे किडैत्ताल् कुऱै ऎऩ् ऎऩ्गिऱारॆऩ्ऱु आगरत्तिलुळदु: पागवद कैङ्गर्यत्तिऱ्कु पगवत् कैङ्गर्यमाऩ आरादनादिगळ् अदिगारमळिक्कुम् स्नान सन्द्योबासन पगवदारादनादि कळै अडियोडु विट्टु पागवद कैङ्गर्यम् सॆय्वदु तगादु। अवर्गळुम् इसैयार् ऎऩवुम् इदऱ्कुक् करुत्तागलाम्। इप्पडि पागवद परिसर्यैयोडु सेर्न्द पगवत् कैङ्गर्यम् किडैप्पदाल् इङ्गे तिरिवदे च्लाक्यमागुमॆऩ्ऱु तेऱुम्।  
 इऩि, आगरत्तिऩ् करुत्तुप् पिऩ्वरुमाऱुमागलामे-इङ्गे तिरियवे ऎऩ्ऱु तॊण्डर्गळ् तिरिवदु कूऱप्पॆऱ्ऱदु सिऱु मामऩिसर् नित्यसूरिगळुक्कु समरागमाट्टिलर्। इवर्गळुक्कु पसिदागम् मुदलियऩ प्रक्रुदि सम्बन्दत्ताल् विड मुडियादवै। सिलरुक्कु पिणि तुऩ्बम् मुदलाऩवैयुम् मिक्कऩवाम्। 'पामानम् कषमाणम्' ऎऩ्ऱवाऱु पक्तराऩ रैक्वादिगळुक्कुच् चिऱङ्गु मुद लाऩ तॊल्लैगळ् कूऱप्पॆऱ्ऱऩ। इत्तुडऩ् मुक्यमाऩ विरुत्तियिल् जीवऩम् पॆऱामल्, प्रदिक्रहम् मुदलाऩ सॆय्दु जीविक्कप् पल इडङ्गळिल् तिरिगिऩ्ऱ पागवदर्गळुमुण्डु। इप्पडि विरुत्तियिलुम् सिऱुमैयुऱ्ऱ सिऱुमा मऩिसरुक्कु अडिमै तगादॆऩ्ऱु सिलर् निऩैक्क, विरुत्तियिऱ् सिऱुमै उण्डागिलुम् अवर्गळ् मऩोवाक्कायङ्गळाले ऎम्बॆरुमाऩुक्कुत् तॊण्डु सॆय्गिऱार्गळागैयाल् अवर्गळुक्कु इऴिक्कुऱ्ऱॆऩ्? अवर्गळुक्कुम् नाम् तॊण्डु सॆय्वदे ऎम्बॆरुमाऩिऩ् अडिमैयिऩुम् सिऱन्ददागुमॆऩ्ऱु मऱुमॊऴि कूऱुगिऱार्। आग इप्पाट्टु पागवद पक्तर्गळुक्कु पगवाऩुडैय कैङ्गर्यमुण्डागिल् कुऱैयिल्लै यॆऩ्गिऱदॆऩ्ऱु; तॊण्डु सॆय्यप्पडुम् सिऱुमामऩिसर् व्रुत्तियिलुम् सिऱुमैयुऱ्ऱिरुन्दालुम् पगवत् कैङ्गर्य पररागैयाले ताऴ्वऱ्ऱवरॆऩ्गिऱ तॆऩ्ऩलामेयॆऩ्ऩिल्-अप्पोदु पासुरत्तिल् इङ्गे तिरिन्देऱ्कु -ऎऩ्ऱविडत्तिले इङ्गे तिरिन्दार्क्कु ऎऩ इरुत्तल् वेण्डुम्। पगवदारादऩम् मुक्करणङ्गळालुम् सॆय्गिऩ्ऱवर् विरुत्तिक्कागत् तिरिन्दार्गळागिल् कुऱैयिल्लै यॆऩ्ऱऩ्ऱो अप्पोदु पॊरुळाम्। तिरिन्देऱ्कु-तिरियुम् ऎऩक्कु ऎऩ्ऱदु सेरा तॆऩ्ग। ऎऩ् मऩत्ताय् ऎऩ्ऱदुम् सेरादु।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्र॥ इ उलकम् मूनुम्-ई लोकत्रयवू, उर्डनिय- कूडि तुम्बिरुवन्तॆ, शिखमामेनि-चिक्कदागि महासौन्दरवुळ्ळ दिव्य विग्रहवन्नु, निमि‌त्त बॆळॆयुवन्तॆ माडिद, ऎम्-नम्म शण्णाम कण्-पुरीकाक्षनाद, तिरुक्कुर्ळ-श्री वामनमूर्तिय, न्यु परिमळवुळ्ळ, मा-श्लान्यवाद, विरै-मधुविनिन्द पूर्णवाद, नाळ् मल‌-नूतनपुष्पदन्तॆ इरुव, अडिक्कि-पादगळ कॆळगॆ कैरवं माडि, पुकुदल्-प्रवेशिसोणवु, अवनडियार् – आ वामनन दास राद, श्री मामनिशराय् - चिक्कवरादाग्यू दिव्य सूरिगळन्तॆ महा पुरुषराद, ऎन्नॆ आण्णार्-नन्नन्नु दासनन्नागि माडिकॊण्डवरु, इस्रोतिरिय - ई लोकदल्लि सञ्चरिसुत्तिरलु, अनि - अदन्नु हॊरतु, पावियेनुक्कु - पापियाद ननगॆ उमो - ( इन्नेनादरू ) प्राप्यवो ? 
+ය 
+
+—
+
+ता॥ शैलोक्यवन्नू अळॆद चिक्क सुन्दरमूर्तियाद पुण्यरी काक्षनाद श्री वामनावतारस्वामिय पादारविन समाश्रयणवुळ्ळ भागवतोत्तमरु दिव्यसूरिगळन्तॆ महापुरुषरागि ई लोकदल्लि सञ्चरिसुत्तिरलु, इवर दास्यवन्नु बिट्टु ननगॆ इन्नु यावुदादरू प्राप्यवो ? 
+368 
+अष्टम शतक.
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+\(i\) Having abjured wealth and ‘Kaivalya Mokṣa’ in the two preceding songs, the Āḻvār now asserts that even service unto the Supreme Lord has to be given the go-by, overwhelmed, as he is, by service unto the ‘*little-big*’ men (as in the original text), over here, which is virtually an enlargement of service unto God. The ‘little-big men’, an apparent contradiction in terms, refers to the great apostles of profound knowledge but with frail bodies, who move about, in this harrowing world, and propagate the gospel of God-love. Here is an interesting anecdote, in elucidation of this extraordinary phrase. When Kūratāḻvāṉ was reciting this stanza within the hearing of his son Parāśara Bhaṭṭar, the latter, a mere boy, was curious to know how the diametrically opposite qualities of littleness and bigness could inhere in one and the same individual. When the young lad sought of his erudite father, clarification in this regard, the latter appreciated the query but expressed his inability to illustrate the position in the light of the Vedic truths, which could not be inculcated in the boy, at that stage, when he had not yet had the spiritual initiation through ‘upanayana’, the sacred investiture ceremony. The learned father, however, found it handy to bring home to the boy the import of the expression in question through concrete examples of the great devotees, profound scholars like Ciriyāccāṉ, Mutaliyāṇṭāṉ, Empār Aruḷāḷapperumāḷ Emperumāṉār etc., possessing frail bodies.
+
+\(ii\) It might be recalled that the Āḻvār was earlier under the irresistible spell cast by the enthralling beauty of Lord Vāmanā but now he switches on to the service of the devotees subjugated by Vāmana’s exquisite charm.
 </details>
 </details>

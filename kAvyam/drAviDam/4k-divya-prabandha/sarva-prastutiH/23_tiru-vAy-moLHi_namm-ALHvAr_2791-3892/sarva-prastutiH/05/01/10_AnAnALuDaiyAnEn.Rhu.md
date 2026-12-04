@@ -31,6 +31,19 @@ he was happy and gave me his sweet grace and became one with me, his slave:
 
 नन्नन्नुळ्ळवनागिद्दानॆ ऎन्दु अदन्ने स्वीकरिसि, आशॆ उत्साहगळिन्द बन्दु तानागिये इनिदाद कृपॆमाडि, नन्न पूर्तियागि ताने आगिद्दानॆ. मीनागि, आमॆयागि, नरसिंहनागि, वामननागि, काडिनल्लि तुम्बिकॊण्डिरुव महावराहनू आगि, इन्नुमेलॆ कल्कियू आगुत्तानॆ, कार्मुगिल बण्णदवने. 
 </details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+That the cloud-hued Lord has me His vassal made  
+I gratefully uttered and He has His grace on me shed  
+Most lovingly and unto me become everything delicious;  
+He is the One who did incarnate as Fish, Wild Boar, Tortoise,  
+Man-Lion and Midget and will, as Kalki, appear in due course.
+
+### Note
+
+The age-long efforts of the Lord, an indefatigable cultivator, to redeem and reclaim the Āḻvār, have, at long last, yielded results. The Āḻvār who is now God-bent, gratefully acknowledges the Lord’s herculean efforts. And this simple gesture of the Āḻvār has drawn the Lord inside him, where He lovingly stays, firm and fast. This is, however, nothing new for the Lord who spared no pains in the process of sustentation and incarnated in various forms. Even as the clouds go on unleashing the rains, the cloud-hued Lord will not stop with the many incarnations already made by Him; He will also incarnate as Kalki hereafter. Looking at all the past incarnations of the Lord as those solely directed towards the Āḻvār’s reclamation, His future Avatāra as ‘Kalki’ would seem to be superfluous but it is not so, being intended as a safeguard or corrective against the possible future pit-falls, as long as the Āḻvār remains in this abode.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३२४२ - १०</summary>
@@ -65,7 +78,7 @@ he was happy and gave me his sweet grace and became one with me, his slave:
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - १०</summary>
 
@@ -83,6 +96,7 @@ he was happy and gave me his sweet grace and became one with me, his slave:
 [^1_10_3]: लोभो नाम - कृपा न प्रकाशनीयेति धीः ।
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
 
@@ -91,7 +105,6 @@ he was happy and gave me his sweet grace and became one with me, his slave:
 + मत्स्य, कूर्म, वराह, नरसिंह और वामन अवतार लेकर, भविष्य में कल्कि अवतार लेने वाले, मेरे घनश्याम प्रभु ने 'मेरा कैंकर्य स्वीकार कर लिया' यह कहकर मेरे द्वारा कृतज्ञता ज्ञापन करने पर उसी के सहारे प्रीति -पुरस्सर यहाँ पधार कर स्वयं निर्हेतुक कृपा करके मेरे भीतर-बाहर पूर्णरूप
 से समा गये । अथवा वे, मेरे सब प्रकार से भोग्य बन गये ॥ १० ॥
 
-</details>
 </details>
 </details>
 

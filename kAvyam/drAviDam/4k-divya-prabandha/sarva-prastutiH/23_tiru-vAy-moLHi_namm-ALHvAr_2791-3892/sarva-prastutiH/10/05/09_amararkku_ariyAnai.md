@@ -30,6 +30,20 @@ the fruits of their karma will go away.
 
 तन्नन्नु आश्रयिसद देवतॆगळिगॆ, अवरु ऎष्टेश्रेष्ठरादरू अवरिगॆ तन्नन्नु सेरगॊडदवना गियू, (दुर्लभनागियू) आदरॆ तन्नन्नु प्रीतियिन्द आश्रयिसिदवरिगॆ, सुलभनागियू, इरुव स्वामियन्नु, अवनन्नु हॊन्दुमदक्कागिये भक्तियिन्द नमस्कार माडुववरिगॆ आभक्तिगॆ तडॆयागि रुव पापगळॆल्लवू होगिबिडुमम. अवन सेवॆ माडुमदक्कॆ इरुव अडॆतडॆगळू, पापकर्मगळू तॊलगिबिडुमम. ऎन्दु आऴ्वाररु हेळुत्तारॆ.
 </details>
+
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
+
+सहस्रगाथारत्नावती ।  
+देवानां दुर्लभं विष्णुं भक्तानां सुलभं हरिम् । ये भजन्ति स्वयं प्रीत्या तेषां पापं न सम्भवेत् ||
+</details>
+
+<details><summary>Satyamurthi Ayyangar (en)</summary>
+
+They that are in God-love soaked and adore  
+The Lord Supreme, beyond the reach of even Brahmā and others,  
+But unto the devout easily accessible,  
+Are indeed out of reach of ills and evils.
+</details>
 </details>
 
 <details><summary>मूलम् - DP_३८३५ - ०९</summary>
@@ -53,7 +67,7 @@ the fruits of their karma will go away.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
-<details><summary>श्रीरङ्गदेशिक-स्वामी, मधुसूदनाचार्यः - ईडु (संस्कृत-हिन्दी-अनुवादः)</summary>
+<details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ९</summary>
 
@@ -66,6 +80,7 @@ the fruits of their karma will go away.
 अमराणां दुर्लभम् —  यावत्-प्रकारेणातिशयित-ज्ञानवतां ब्रह्मादीनाम् अपि स्वयत्नेन प्राप्तुम् अशक्यम्; 'यं नायं भगवान् ब्रह्मा जानाति' (वि॰ १.९.५९) । स्वीयानां सुलभम् - अनन्यप्रयोजनानां सुलभम् । एकः कपिर् वा स्यात्, एका भिल्लाङ्गना वा स्यात्, ऋषयो वा स्युः, तेषां सुलभो भवेत्, 'सुग्रीवं शरणं गतः' (रा॰ कि॰ ३.२०), 'सो ऽभ्यगच्छन् महातेजाः' (मू॰ रा॰ ३१), 'इमौ स्म मुनिशार्दूल' (रा॰ बा॰ ३१.४) इत्युक्त-प्रकारेण । सम्यक्प्रणमताम् - एकं प्रयोजनम् अनुद्दिश्य अनन्य-प्रयोजनं प्रणमताम् । न तिष्ठेयुः पापानि - प्रयोजनान्तर-परता-निदानानि विरोधीन्य् आगत्य नोपगच्छेयुः ॥ ९ ॥
 
 </details>
+</details>
 
 <details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
 
@@ -73,7 +88,6 @@ the fruits of their karma will go away.
 
 + ब्रह्मादि देवों के भी दुर्लभ तथा अनन्य भक्तों के सुलभ भगवान् का प्रयोजन-शून्य होकर प्रणाम (आश्रयण) करने वालों के पाप पास में नहीं टिकेंगे ॥ ९ ॥
 
-</details>
 </details>
 </details>
 
@@ -104,5 +118,17 @@ the fruits of their karma will go away.
 अमरा-निऱ्का  
 नामोच्चारणम् पोले नमस्कारमुम् अञ्जलियुम् पोदुम्, ऎदऱ्कुम् अनन्यत्वम् वेण्डुम्।
 </details>
+</details>
+
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रति एदळ्- दुःखगळु, शारा - समीपक्कॆ बरलारवु. नीर् आर्-जलभरितवाद, मुकिल्-(नील) मेघदन्तॆ, वर्ण्ण बण्णवुळ्ळवन, पेर्-नामधेयवन्नु, आरार् अनुसन्निसुव शक्तियुळ्ळवरागि, आर्-यारु, ओदुवार्-हेळुवरो, (अवरे) अमररे-नित्यसूरिगळु
+
+ता॥ ब्रह्मादि देवतॆगळिगॆ दुर्लभनागियू तन्न भक्तरिगॆ सुलभ नागियू इरुव स्वामियन्नु आदरदिन्द सेविसुववरिगॆ याव पाप गळू उण्टागलारवु,
+</details>
+
+<details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
+
+The Lord is, no doubt, the Great Giver, rather the one and only Giver and there is no gift beyond Him. He is known as ‘Arthidhārtha paridhāna dhīkṣitha’. The ‘Ithihāsas’ and Purāṇas contain frequent references to the Lord’s benevolence unto the Devas vis-a-vis the Asuras, on whom the Lord inflicts sufferings. The Āḻvār has also alluded to this fact, quite often, in this hymnal itself. And yet, the Lord makes Himself scarce, that is, He does not reveal His glory and grandeur to the Devas, their exaltation notwithstanding, because they are only self-seekers, always wanting the Lord to cater to their selfish ends. Even Brahmā, who emerged from the lotus flower which sprouted from the Lord’s navel, couldn’t cash in that unique position of advantage and perceive the Lord’s prowess, His greatness and grandeur, to any appreciable extent. On the other hand, the Lord is easily accessible to the devout, whose love unto Him is one of purity and virginity, with no strings attached. Love rendered to God for God’s sake, culminating in benediction or glorification of God, carries with it the highest reward, namely, the possession of God Himself. This fact is brought home, in this song.
 </details>
 </details>
