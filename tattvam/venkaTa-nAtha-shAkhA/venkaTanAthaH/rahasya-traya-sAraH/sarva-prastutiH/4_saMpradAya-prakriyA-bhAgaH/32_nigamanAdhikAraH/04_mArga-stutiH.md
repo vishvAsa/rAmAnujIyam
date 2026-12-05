@@ -1783,7 +1783,7 @@ y **pareciendo** una nube azul **descansando** en el Monte Meru.
 ततोमहतीति ।
 </details>
 
-<details><summary>विजय-राघवः (क) [यान्त्रिकम्]</summary>
+<details><summary>विजय-राघवः (क) </summary>
 
 
 ""
