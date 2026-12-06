@@ -1,7 +1,6 @@
 +++
 title = "०१ कुरवैयाय् च्चियरोडु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३७६ - ०१</summary>
 
 कुरवै याय्च्चिय रोडु कोत्तदुम्  
@@ -192,5 +191,210 @@ The Lord, who was reposing on His serpent-bed in the Milky-ocean, gave up His be
 प्र॥ आ ज्जियरोडु गोपिगळॊडनॆ, कुरवै- रासक्रीडॆयल्लि, कोत्तदुम्-तन्नन्नु (गोपिगळ मध्यॆ मध्यॆ) सेरिसि कै पोणिसि दुदू, ऒनु- ऒन्दु, कुन- पर्वतवन्नु, एनियदुम्- (मळॆयन्नु तडॆयुवुदक्कॆ ७ दिनगळवरॆगॆ) ऎत्ति निन्तिद्दुदू उरवु उक्कि बरुव, नीर्-जलवुळ्ळ, पॊय् कै - मडुविनल्लि, नागम्-काळियनॆम्ब सर्प वन्नु, काय् दुम्-निग्रहिसि मर्दन माडिद प्रकारवू, उळ्ळड- मॊदलाद, मम् पल - इन्नू अनेक विधवाद आरविल्‌पळ्ळि- शेषशयनवन्नु बिट्टु बन्द पिरार्त उपकारकनाद कृष्णन, मायविनै कट्टॆये – आश्चर चेष्टितगळन्नॆ, अलसि बायिन्द हेळि हेळि, र्न-अनुकूलवाद, इरवु कुम् - रात्रियू हगलू, तविर्‌किलम् - बिडदॆ अनुसन्मानमाडुत्तिदेवॆ. ऎनक्कु - ननगॆ, ऎन्न कुवु-याव कॊरतॆयुण्टु ?40
 
 ता॥ गोपिगळॊडनॆ मध्यॆ मध्यॆ तन्नन्नु रासक्रीडॆयल्लि सेरिसि कैपोणिसिदुदू, पर्वतवन्नु ऎत्ति हिडिदुकॊण्डिद्दु दू, मडुविनल्लिद्द (काळिय) सर्पवन्नु मर्दनमाडिदुदू- मॊदलाद अनेकविधवाद शेषशयनन मायाचेष्टितगळन्नु हेळि हेळि रात्रियू हगलू बिडदॆ अनुसन्मानमाडुत्तिरुव नमगॆ याव कॊरतॆयू इल्लवॆन्दु भाववु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the first pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Induced by love, night and day (continuously), I got to enjoy the activities of krishNa; do I have any shortcoming?”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+In the first pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Being induced by love, we continuously spoke and enjoyed the activities of krishNa who has ananthaSAyithvam (the quality of resting on serpent bed) which is the root cause for all incarnations; do we have any shortcoming?”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+AychchiyarOdu – with the cowherd girls  
+kuravai – in thirkkuravai (rAsa krIdA in vrindhAvanam)  
+kOththadhum – uniting (holding hands with all girls by inserting himself in between each of them, in the shape of a garland strung with different flowers)
+
+(to stop the rain which came to interrupt his enjoyment with the cowherd girls)  
+onRu – a  
+kunRam – hill  
+Endhiyadhum – lifted it up and stood there holding it up for seven days effortlessly  
+uravu – matured  
+nIr – having water  
+poygai – in the pond  
+nAgam – kALiya serpent  
+kAyndhadhum – the way he angrily tamed  
+uLpada – like those  
+maRRum – other  
+pala – many \[such acts\]
+
+(as said in “*nAgaparyankam uthsrujya*“, to incarnate)  
+aravil paLLi – the serpent bed on which he was resting  
+pirAn than – krishNa, the benefactor who left it behind, his  
+mAyam – amazing  
+vinaigaLaiyE – activities  
+alaRRi – reciting out of overwhelming love  
+nan – having goodness to facilitate us to think about his qualities  
+iravum – night  
+pagalum – day  
+thavirgilam – not stopping;  
+namakku – for us  
+enna – what  
+kuRai – shortcoming  
+uNdu – present?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+krishNa united with the cowherd girls in thirukkuravai; he lifted up a hill and stood there holding it up for seven days effortlessly; he angrily tamed the kALiya serpent in the pond having matured water; we are reciting these and many such acts of krishNa, the benefactor who left behind the serpent bed on which he was resting, without stopping through night and day which are having the goodness to facilitate us to think about his qualities; what shortcoming is present in us \[who have such experience\]? Implies that there is no shortcoming of limited experience and experience which is stopped.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kuravai AychchiyarOdu kOththadhum* – Why is
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) directly
+  enjoying this activity of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
+  instead of starting with his birth in “*piRandhavARum*“? Since
+  emperumAn’s act of eliminating AzhwAr’s romantic anger in “minnidai
+  madavAr” and uniting with him subsequently resembles emperumAn’s act
+  of giving joy to the cowherd girls by performing rAsa krIdA with them,
+  AzhwAr is starting with this particular act of emperumAn here. Only
+  when AzhwAr enjoys them with his own effort, he can go in sequence!
+  When emperumAn himself makes AzhwAr experience according to his will,
+  AzhwAr’s experience would only be random \[as in here\]; emperumAn
+  manifested his union with the cowherd girls in rAsa krIdA first. The
+  joy emperumAn acquired by uniting with the cowherd girls from 5 lakh
+  families in vrindhAvanam, is acquired just by his uniting with this
+  one AzhwAr. Due to his great desire to be with each of the cowherd
+  girls, he made himself secondary in the array of cowherd girls and
+  held their hands. He is enjoying now as he previously desired in
+  [thiruvAimozhi
+  5.10.2](https://divyaprabandham.koyil.org/index.php/2017/09/thiruvaimozhi-5-10-2-vadhuvai-varththaiyul/)
+  “*kuravai piNaindha kuzhagum*“. He mingled with them as one amongst
+  them while staying in between the cowherd girls. Usually, girls will
+  hold with each other while playing. Just as the girls could not
+  sustain without krishNa in rAsa krIdA, in “minnidai madavAr”, he could
+  not sustain without
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/). kOkkai –
+  stringing together. kuravaik kUththu (rAsa krIdA) is a dance which is
+  done, holding hands together \[forming a circular array\].
+- *kunRam onRu Endhiyadhum* – There is an abode named svargam (heaven)
+  which is focussed on enjoyment; and there exists a person named indhra
+  who is reaping the fruits of his puNya (virtuous deeds) by enjoying
+  with apsaras girls (celestial dancers) ; seeing that krishNa is having
+  the same enjoyment with the cowherd girls without any constraints in
+  earth, he becomes jealous and citing “krishNa stopped my feast” as a
+  reason, sent hailstorm; at that time,
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  lifted a hill which was within his hands’ reach and stood with it.
+  indhra is of the nature that if he sees someone in earth holding their
+  nose (doing anushtAnams, yOga), he will fear for the safety of his
+  throne and will try to disturb him as much as possible by sending
+  these dancer girls. He does not realise that the one who enjoys in
+  this manner is sarvESavaran (supreme lord) himself; that is because
+  emperumAn presented himself as a cowherd boy, one amongst the cowherd
+  clan. emperumAn eliminating the danger for the cows and cowherds
+  during that hailstorm is much smaller compared to eliminating the
+  danger for AzhwAr in “*minnidai madavAr*” \[i.e., AzhwAr shunning
+  emperumAn\].
+- *Endhiyadhum* – Since this was done to help others, the hill appears
+  like an ornament for his hand and does not trouble him at all. It
+  appears as if
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  holding a flower in his hand. How amazing that a seven year old boy
+  held up the hill for seven consecutive days!
+- *kunRam onRu Endhiyadhum* – He remained as a sagOthri \[close family
+  member with paternal link\] so that one need not worry “How are we
+  going to pay him back for holding the hill up for seven days when he
+  is only seven years old?”.
+- *uravu nIr* – The water having pride due to the depth of the river for
+  which the bottom cannot be easily seen; or, due to the poison from
+  kALiya, the water is so strong and unapproachable by anyone; or, since
+  it is an ancient river, the water is strong due to its age.  uravu
+  also means poison.
+- *nAgam kAyndhadhum* – Driving the kALiya serpent away. It is after
+  this deed of overcoming kALiya that he engaged in water-sports with
+  the cowherd girls.
+- *uLpada maRRum pala* – There is no count for such activities of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/). In
+  “*piRandhavARum*“, he \[AzhwAr\] could not speak about all activities
+  due to his weakened state; here he is unable to speak due to
+  overwhelming bliss. There were many such hurdles to unite with the
+  cowherd girls, which were eliminated by emperumAn.
+- *aravil paLLip pirAn* – The sleep of worldly people is for selfish
+  purpose and due to their thamO guNam (lethargy, ignorance etc);
+  emperumAn’s sleep \[yOga nidhrA\] is for the protection of others. He
+  is known as in [thiruvAimozhi
+  5.4.11](https://divyaprabandham.koyil.org/index.php/2017/07/thiruvaimozhi-5-4-11-uranguvan-pol/)
+  “*uRanguvAn pOl yOgu seydha perumAn*” (emperumAn who pretends to be
+  sleeping but really meditating). When he sleeps, it is for the
+  protection of others; when he is awake too, it is for the same
+  purpose. How amazing is his benefactorship!
+- *aravil paLLip pirAn* – Previously his mismatch with a serpent was
+  explained; here his union with a serpent is explained. There, his
+  discarding of the bhOga (serpent/enjoyment) is explained; here his
+  attachment towards bhOga is explained. He drove away kALiya who was
+  inimical; he has as his bed, AdhiSEsha who is friendly. AdhiSEsha
+  performs services in many different ways and emperumAn too accepts his
+  services in many ways. AdhiSEsha is known as in periyAzhwAr thirumozhi
+  4.3.10 “*Ayiram paindhalaiya ananthan*” (the thousand hooded anantha).
+- *aravil paLLip pirAn* – Since thiruppARkadal (kshIrAbdhi – milk ocean)
+  is the root for all incarnations,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is
+  explaining it here; alternatively – AzhwAr is re-emphasising what he
+  said previously in [thiruvAimozhi
+  5.10.11](https://divyaprabandham.koyil.org/index.php/2017/09/thiruvaimozhi-5-10-11-naganai-misai/)
+  “*nAgaNai misai nampirAn saraNE saraN*” (the lotus feet of our lord
+  who is resting on AdhiSEsha, is our refuge).
+- *than mAya vinaigaLaiyE alaRRi* – Praising his amazing activities in
+  the form of sthOthrams.
+- *iravu nan pagalum thavirgilam* – When \[day and night are\] not
+  favourable for bhagavath anubhavam, they are felt as said in
+  [thiruvAimozhi
+  2.1.4](https://divyaprabandham.koyil.org/index.php/2015/11/thiruvaimozhi-2-1-4-kadalum-malaiyum/)
+  “*sudar koL irAp pagal*” (night and day which are identified by the
+  radiance (heat) of moon and sun); since these nights and days are
+  favourable for bhagavath anubhavam,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is prefixing
+  them with “*nal*” (good). In separation, they feel like molten fire
+  being poured on.
+- *enna kuRaivu enakkE* – Am I having the shortcoming of having to
+  prepare food \[to consume during the journey\] to go seek for
+  paramapadham where day and night have no effect as said in SrIvishNu
+  purANam “*na kAlas thathravai prabhu:*“? In paramapadham, only
+  singular experience \[enjoying his supremacy\] is present; but here,
+  as said SrI rAmAyaNam bAla kANdam 77.26 “ … *vijahAra bahUn ruthUn*”
+  (SrI rAma enjoyed with sIthAp pirAtti in different seasons without any
+  restraint), I enjoyed
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  matching every season; in such case, do I have any shortcoming? There
+  in paramapadham, only parathva anubhavam (experience of his supremacy)
+  exists; his Seela guNa anubhavam (simplicity and other qualities) is
+  only available here.
+</details>
 </details>
 </details>

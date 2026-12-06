@@ -316,4 +316,164 @@ It is very moving to go through SrImad TirukkuDandai ANDavan's thoughts summariz
 
 The reference to svAmi DeSikan's Slokam from dayA Satakam (nishAdAnAm… - dayA Satakam 65) that we saw in the pASuram 1.5.1 is appropriate as further explanation for the current pASuram as well. Please refer to the earlier writeup for the significance.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In sixth pAsuram – Since emperumAn did not fulfil his desire immediately,  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) meditates on [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s enjoyable nature and his divine names in order to get his desire fulfilled and  becomes heart-broken.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Similar to [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+Similar to [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Sixth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) turns towards [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), but emperumAn delays a little bit (in accepting AzhwAr’s kainkaryam). [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says to emperumAn “you have lost me”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vinaiyEn – most qualified to be called as “most sinful”  
+vinai – for the sins (which make me shy away from [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) though having great love towards him, seeing my lowly nature)  
+thIr – that will rid  
+marundhu AnAy – being the medicine (that is in the form of simplicity/auspicious qualities)  
+viNNOr – sUris – the residents of paramapadham (where there are no such obstacles to enjoy you)  
+thalaivA – Oh controller/leader!  
+kEsavA – Oh one who is having the name kEsava (which means – not only is he the leader of the residents of parampadham, he is also the leader of brahmA, rudhra et al who seek him for worldly benefits – for he is the one who sustains them)  
+manai sEr – land which is attached to  
+Ayar – cowherd  
+kula – for the clan  
+mudhalE – Oh the primary one!  
+mAmAyanE – having amazing activities (stealing butter etc)  
+mAdhavA – Having the name mAdhava! (as said in popular pramANam “Esha nArAyaNa SrImAn” (nArAyaNan who is the husband of srI mahAlakshmi) which is the cause for the amazing activities)  
+sinai – with branches  
+Ey – joined  
+thazhaiya – having well-sprouted leaves as well  
+marAmarangaL Ezhum – 7 peepal trees  
+eydhAy – Oh one who shot  
+siridharA – Oh one who is having the name SrIdhara (after attaining vIraSrI-bravery due to shooting down those trees)  
+inaiyAy – Oh one having such qualities!  
+inaiya peyarinAy enRu – Oh one who is having such auspicious names!  
+adiyEn – I who have (unconditional/eternal) relationship (with you)  
+naivan – becoming emaciated
+
+From this pAsuram, many aspects of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) such as removal of hurdles for the experience with him, being in the ultimate destination of enjoyment (paramapadham), being the sustainer of the devotees, showing simplicity etc towards devotees, blossoming of such qualities, relationship with srI mahAlakshmi which is the cause for such aspects, instilling of faith in his devotees, the glowing radiance of him due to such aspects are understood.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I have become emaciated after having said “Oh the one who is the medicine for my sins which stop you from accepting my kainkaryam! Oh the controller of the residents of parampadham (spiritual realm)! Oh the lord of brahmA, rudhra et al ! Oh the primary one of the cowherd clan! Oh the one who has amazing activities due to the eternal relationship with SrI mahAlakshmi! Oh the one who shot down the well-grown seven peepal trees (and achieved valour due to that)! Oh the one having such qualities! Oh the one who is having such auspicious names!”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *vinaiyEn …* – Don’t you see your stature (of being great/magnanimous)
+  and my stature (of being meek/sinful) \[if you do, you will surely
+  help me\].
+- *vinaiyEn vinai* –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s sins are
+  unlike other
+  [chEthanas](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)‘
+  sins. Other chEthanas like to have union with
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
+  but AzhwAr wants separation now.
+- *thIr marundhAnAy* – You are the medicine that will remedy my thought
+  of “my approaching
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  will cause disrepute to him”.
+
+From where did the quality of being the medicine come?
+
+- *viNNOr thalaivA* – Because, though he is the leader of nithyasUris
+  and eternally enjoying in paramapadham and he is facilitating himself
+  such that, those who think and shy away from seeing his greatness,
+  would also be attracted towards him.
+- kEsavA – descending to vyUha state from parampadham and being the
+  master of brahmA, rudhra et al as highlighted in SrIvishNu purANam
+  5.3.14 “*ka ithi brahmaNO nAma IsOham sarvadhEhinAm \| AvAm thavAngE
+  sambhUthau thasmAth kEsavanAmavAn \|\|*” (ka indicates brahmA; I am
+  (rudhra) the lord of all entities (in the material world); both of us
+  appeared from your body as a part; thus you have the name kEsava which
+  means that ka and Isa were born from you – as said by siva towards
+  [srIman
+  nArAyaNan](http://acharyas.koyil.org/index.php/sriman-narayanan/)).
+- *manisEr Ayar kula mudhalE* – descending from vyUha state to vibhavan
+  (avathAram – here krishNAvathAram) and coming close to us. manai
+  generally means land/house. Three explanations given:
+  - Since it is explained to have five lakh families in nandhagOpAla’s
+    town, the houses are laid touching each other. Being the leader of
+    such clan.
+  - Arriving at the houses of the cowherds and being the leader of their
+    clan.
+  - Bringing along some bamboo sticks always and joining them to make a
+    hut wherever they go. Being the leader of such clan.
+- *mAmAyanE* – one who performs amazing activities – being born in the
+  cowherd clan, having that which is prepared by them (butter) to
+  sustain himself, even that – consuming the stolen butter, still being
+  dissatisfied – gets caught with the butter red-handed and gets
+  punished for the same.
+
+What is the cause for this simplicity of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)?
+
+- mAdhavA – Oh the who is eternally together with SrI mahAlkshmi (the
+  cause for
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  simplicity)!
+- *sinai Ey* … – the act that was performed by srI rAma to bring
+  confidence of his valour in the mind of sugrIva mahArAja; The seven
+  peepal trees where filled with branches having abundance of leaves
+  which make it difficult to take an aim and shoot them down in one
+  shot. From this it can be understood that when a devotee doubts
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  abilities,
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  will go to the extent of clearing the doubts of the devotee and
+  protecting the devotee.
+- *sirIdharA* – Hailing the vIra lakshmi (the wealth of valour) that was
+  visible even as srI rAma was taking aim at the trees.
+- *inaiyAy* – \[inaiyAy means describing someone based on one’s
+  qualities\] Oh the one who is having such qualities and activities!
+- *inaiya peyarinAy* – Oh the one who is having suitable names for such
+  qualities and activities!
+- *enRu naivan* – I am becoming emaciated thinking as mentioned here.
+- *adiyEnE* – Whose wealth is getting lost?
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
+  that he is
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  wealth and bhagavAn should ensure that he does not lose it.
+  - Am I looking/suffering as an independent entity? \[No – I am fully
+    dependent on you\]
+  - Am I becoming weak due to dependence on some one else? \[No – I am
+    fully dependent on you\]
+  - Am I suffering since you are unable to protect me? \[No – You have
+    all the ability to protect me\]
+  - Am I suffering since I can protect myself? \[No – I have no ability
+    to protect myself. You have to protect me\]
+</details>
+</details>
 </details>

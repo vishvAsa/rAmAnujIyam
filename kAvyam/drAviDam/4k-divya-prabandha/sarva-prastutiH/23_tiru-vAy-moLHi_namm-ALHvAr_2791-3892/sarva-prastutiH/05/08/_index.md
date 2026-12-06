@@ -1,7 +1,6 @@
 +++
 title = "+०८ आरावमुदे आरावमुदेयडियेनुडलम्"
 +++
-
 आरावमुदे
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -63,5 +62,89 @@ title = "+०८ आरावमुदे आरावमुदेयडिय�
 <details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
 
 Despite the Āḻvār’s intense longing for communion with the Lord enshrined in Vāṉamāmalai, at whose feet he fell like an uprooted tree and sought refuge, he was not favoured with the Lord’s presence. The Āḻvār now turns his attention to the Lord gracing Tirukkuṭantai (Kumbakonam in Tamiḻnādu), hoping that He might be intending to grant him audience at that centre. The Āḻvār is contemplating with all the fervour at his command, the enchanting prospect of the Lord casting His sweet glances at him, conversing with him and gathering him up to His bosom, in sweet embrace. Akrūra was also in such a happy reminiscent mood during his journey to Vrindāvan to fetch Kṛṣṇa to Kaṃsa’s court. Whereas Akrūra had his ambition duly fulfilled, the Āḻvār has once again met with disappointment, like Bharata who could not prevail over Śrī Rāma to get back to Ayodhya from exile. Depressed like the babe, wanting to suck milk from the mother’s breast, being denied access by the mother, the Āḻvār ends this decad on a despondent note, exclaiming that he just doesn’t know how many more pilgrim centres he has still to knock at in this manner.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+**Highlights from **[thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)**‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+
+In the eighth decad – Previously, 
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) prays to [vAnamAmalai perumAL](http://vanamamalai.koyil.org)‘s divine feet, and became pleased on seeing emperumAn manifesting his divine feet to be the upAyam (means) as well; still since he did not acquire any further experience and became distressed, (seeing that) ArAvamudhAzhwAr (thirukkudandhai [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)) manifested his divine beauty and AzhwAr thinks “let us have our desire fulfilled there”; he then highlights the following aspects of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/):
+
+1.  ArAvamudhAzhwAr’s unconditional relationship \[with self\] 2.  the radiance of the incarnations undertaken \[by emperumAn\] due to
+    such relationship 3.  how emperumAn made AzhwAr to desire for emperumAn only and nothing
+    else 4.  ArAvamudhAzhwAr’s unlimited greatness 5.  his having lotus eyes which highlight his greatness 6.  his infinite enjoyability which is revered by nithyasUris 7.  his distinguished divine form which reveals such enjoyability 8.  how emperumAn revealed AzhwAr’s ananyagathithvam (not having any
+    other refuge) even when undesirable effects occur 9.  how emperumAn makes an AthmA to allow emperumAn \[to help\] and
+    enjoy emperumAn 10. the greatly tasteful internal experience of emperumAn
+
+Meditating upon these aspects [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) calls out to ArAvamudhAzhwAr who is in close proximity due to the internal vision, with great grief saying “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) with such qualities has not given me the experience of his glance, embrace etc” and concludes thinking firmly that in all cases there is no means other than the previously revealed divine feet of emperumAn.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) fell like an uprooted tree at the divine feet of vAnamAmalai [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is residing in sirIvaramangala nagar and surrendered having no other refuge; though AzhwAr surrendered with great grief, emperumAn did not appear in front of AzhwAr; just as those who fell in the ocean will survive by holding on to a boat, AzhwAr survived thinking “even in this situation emperumAn ensured that I don’t have the confusion of thinking that the goal can be attained through other means or going to others for help” and such survival helped him reach thirukkudandhai. A question is raised here – since he did not have his desire fulfilled here (sirIvaramangala nagar), why should he go to thirukkudandhai? The answer for that is – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is not of the nature where he loses his faith and taste due to nAsthikyam (not having faith in SAsthram/bhagavAn) thinking “We surrendered once, but it did not yield the expected result”; AzhwAr thinks “emperumAn who has mercifully descended here to fulfil the desires of his devotees, will not fail to fulfil our desire; but he may have made up his mind to help us in certain places; this being the case, if he does not help here, he will help us elsewhere”; now, when SrI bharathAzhwAn eagerly went thinking “we will bring back SrI rAma and crown him”, emperumAn being independent, said “I will not return until after fourteen years”; hence, AzhwAr thought “even if he delays for some time, he will fulfil our desire”, and entered thirukkudandhai thinking “as soon as we enter thirukkudandhai \[and surrender to ArAvamudhAzhwAr\], our desires will all be fulfilled; nothing to worry”; SrI bharathAzhwAn was grieving thinking “I have become the administrator for the kingdom \[instead of SrI rAma\]” and was also fearing thinking “the citizens of the kingdom would blame me for grabbing the kingdom through his mother and sending perumAL (SrI rAma) in exile to the forest”; in this manner he thought “If I go and surrender unto the divine feet of SrI rAma, would he not consider me as his brother, disciple or servant, and show mercy upon me joyfully!”; thinking this way, just as a warrior will gather all his armies \[while going to the battlefield\], he brought along the residents of SrI ayOdhyA who were grieving in separation of SrI rAma, so that SrI rAma will change his mind and return to SrI ayOdhyA on seeing everyone’s grief; SrI rAmAyaNam ayOdhyA kANdam 101.12 “*EbiScha sachivai: …*” (Your highness who is worshipped by all these ministers and me, should show your mercy upon me who am your younger brother, disciple and servant”; \[at that time\] just as perumAL asked caringly “are you administering the kingdom tactically? are you consulting the ministers while taking decision?” and did not give any chance for SrI bharathAzhwAn to speak, when [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) entered, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) did not open his divine eyes broadly and mercifully to shower his cool glance upon AzhwAr, did not open his divine mouth to speak a few words and did not embrace AzhwAr \[as AzhwAr was expecting\]; \[so, who was fortunate to have such interactions?\] as said in SrIvishNu purANam 5.17.12 “*mAmakrUrEthi vakshyathi*” (krishNa will call me “*Oh akrUra!*“), akrUra who grew up eating the enemy’s (kamsa’s) food had his dream fulfilled; but AzhwAr did not have his desires such as emperumAn embracing him etc, fulfilled and hence became distressed, being attached to emperumAn due to his enjoyabilty, and being grieved due to emperumAn’s beauty etc \[which could not be enjoyed\], like a nursing baby will cry and suffer when it does not get mother’s proximity, AzhwAr became weakened in the presence of emperumAn and called out, and concludes wondering “how many more places do I have to visit to have refuge?”.
+
+Each pAsuram is discussed subsequently.
+
+- [pAsuram
+  1](https://divyaprabandham.koyil.org/index.php/2017/08/thiruvaimozhi-5-8-1-aravamudhe/)
+- [pAsuram
+  2](https://divyaprabandham.koyil.org/index.php/2017/08/thiruvaimozhi-5-8-2-emmane/)
+- [pAsuram
+  3](https://divyaprabandham.koyil.org/index.php/2017/08/thiruvaimozhi-5-8-3-en-nan-seygen/)
+- [pAsuram
+  4](https://divyaprabandham.koyil.org/index.php/2017/08/thiruvaimozhi-5-8-4-selak-kangirpar/)
+- [pAsuram
+  5](https://divyaprabandham.koyil.org/index.php/2017/08/thiruvaimozhi-5-8-5-azhuvan-thozhuvan/)
+- [pAsuram
+  6](https://divyaprabandham.koyil.org/index.php/2017/08/thiruvaimozhi-5-8-6-suzh-kanday/)
+- [pAsuram
+  7](https://divyaprabandham.koyil.org/index.php/2017/08/thiruvaimozhi-5-8-7-ariyere/)
+- [pAsuram
+  8](https://divyaprabandham.koyil.org/index.php/2017/08/thiruvaimozhi-5-8-8-kalaivay-thunbam/)
+- [pAsuram
+  9](https://divyaprabandham.koyil.org/index.php/2017/08/thiruvaimozhi-5-8-9-isaiviththu-ennai/)
+- [pAsuram
+  10](https://divyaprabandham.koyil.org/index.php/2017/08/thiruvaimozhi-5-8-10-vara-aruvay/)
+- [pAsuram
+  11](https://divyaprabandham.koyil.org/index.php/2017/08/thiruvaimozhi-5-8-11-uzhalai-enbil/)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+AzhwAr observed that even after totally surrendering to vAnamAmalai emperumAn in sirIvaramangalanagar, emperumAn did not appear in front of him. AzhwAr thought “perhaps emperumAn would accept my surrender in thirukkudandhai” and hence surrenders to thirukkudandhai ArAvamudhan emperumAn highlighting his ananyagathithvam (lack of any other refuge).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+सिरीवरमङ्गलनगरिले ऎऴुन्दरुळियिरुक्कुम् वाऩमामलै ऎम्बॆरुमाऩिडत्तिल् वेरऱ्ऱ मरम् पोले विऴुन्दु सरणागदि सॆय्दुम् अवऩ् वन्दु मुगम् काट्टामल् इरुक्क, ऒरु वेळै ऎम्बॆरुमाऩ् नम्मुडैय सरणागदियैत् तिरुक्कुडन्दैयिले एऱ्ऱुक्कॊळ्वाऩ् पोलिरुक्किऱदु ऎऩ्ऱु ऎण्णित् तिरुक्कुडन्दैयिल् आरावमुदऩ् ऎम्बॆरुमाऩिडत्तिल् तऩ्ऩुडैय अनन्यगदित्वत्तैच् (वेऱु पुगलिल्लामल् इरुक्कुम् निलै) सॊल्लिच् चरणम् पुगुगिऱार् आऴ्वार्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+श्रीः श्रीमते शठकोपाय नमः श्रीमते रामानुजाय नमः श्रीमद् वरवरमुनये नमः
+
+आळ्वाररु वानमामलै श्रीवरमंगल नगर् ऎंपॆरुमानरिगॆ पूर्तियागि शरणाद मेलू , ऎंपॆरुमानरु अवर मुंदॆ काणिसिकॊळ्ळुवुदिल्ल. आळ्वाररु योचिसुत्तारॆ, “ऒंदु वेळॆ तिरुक्कुडंदैय ऎंपॆरुमानरु नन्न शरणागतियन्नु स्वीकरिसुत्तारॆयो” ऎंदु. आद्दरिंद तिरुक्कुडंदै आरावमुदन् पॆरुमाळिन हत्तिर अनन्यगतित्वम् (बेरॆल्लू गतियिल्लदॆ/आश्रयविल्लदॆ) ऎंदु शरणागुत्तारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+श्रीः  श्रीमते शठकोपाय नमः  श्रीमते रामानुजाय नमः  श्रीमत् वरवरमुनये नमः
+
+सिरीवरमंगळनगर्लोनि वानमामलै भगवानुडि वद्द संपूर्ण शरणागति चेसिन तरुवात कूडा, तन ऎदुट भगवानुडु प्रत्यक्षमु कालेदनि नम्माळ्वार्लु गमनिंचि, “बहुशा तिरुक्कुडंदैलोनि भगवानुडु तन शरणागतिनि स्वीकरिस्ताडु” अनि भाविंचि, तन अनन्यगतित्व (ए इतर आश्रयं लेकपोवडं) स्थिति गुरिंचि नॊक्कि चॆबुतू तिरुक्कुडंदै आरावमुदन् भगवानुडिकि शरणागति चेस्तारु.
+</details>
 </details>
 </details>

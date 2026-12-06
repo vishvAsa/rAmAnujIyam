@@ -1,7 +1,6 @@
 +++
 title = "०५ आळिवलवनैयादरिप्पुम् आङ्गवन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५७८ - ०५</summary>
 
 आळिवलवनैयादरिप्पुम् आङ्गवन् नम्मिल्वरममॆल्लाम्  
@@ -176,5 +175,118 @@ However much and however long they might try to find;
 \(ii\) The statement that intellectual stalwarts too cannot comprehend the Lord, even if they should engage themselves in such pursuit for ages, might seem to come into conflict with the texts, such as, ‘Vedāhametaṃ Puruṣaṃ Mahāntaṃ’, ‘Aham vedmi Mahātmānaṃ’ etc., which claim to know God. The authority to whom these texts apply is what is called the Brahma-Jñāni or ‘Tattva vith’, the knower of Brahman, the ultimate Principle or Truth. Well, all that these eminent persons could know is that the Lord cannot be fully comprehended and His ways are inscrutable. For example, the Lord Himself has declared many a time that He would act only when Mahālakṣmī plays the recommendatory role, mediating and pleading for the supplicants at the door-step. And yet, He would also say, ‘Nāsou Puruṣakāreṇa nacāpyanyena hetunā, Kevalaṃ svecchāyaivāhaṃ prekṣa kañcit Kathācana’, that is, He could not be coaxed into redeeming His subjects by any means including the mediation of the Divine Mother and that His own will was paramount, in the matter of extending His grace. Again, He has declared, in unambiguous terms His severe displeasure in regard to the transgression of the dictates of the Scriptures, which are but His commands—‘Śrutis Śmṛtir Mamaivajña yasth āmullangya vartate, āgnāccheti Mama dhrohi Madbhaktopi na vaiṣṇavaḥ’. And yet, in Chapter IX-30 of Bhagavad Gītā, this stern warning would seem to have got totally diluted, when Lord Kṛṣṇa averred, “apicet sudurācāraḥ bhajate Mām ananya bhāk, Sādhureva samantavyaḥ Samyagvyavasito hi saḥ”, that is, “Even he, who has committed grave breaches of the codes of conduct, appropriate to the different stations in life, deserves to be placed on a par with a Saint and honoured likewise, if he meditates on Me, with selffess devotion, with no other end in view.” Did not Lord Rāma wind up the heated debate on Vibhīṣaṇa’s admission into His camp, by announcing His great creed of granting asylum to any one, who sought refuge in Him and responding, without fail, to the call of a destitute, be he friendly or a foe in the guise of a friend, and whatever be the magnitude of his sins? How then can anyone, however exalted and sagacious, claim to have known fully, the Lord and His ways? The only exception could, of course, be the chosen few unto whom the Lord has revealed Himself, *in toto*, and imparted crystal-clear knowledge, shorn of all doubts, discrepancies and deviations.
 
 \(iii\) The Nāyakī’s hopes are kept alive because the Great One, Who baffles scrutiny and defies description, is also known to be amazingly simple, mixing freely with His ardent devotees. How then can the mates dissuade the Nāyakī from pinning her faith in His condescending love?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fifth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friends say “You are trying to reach the inconceivable, unreachable emperumAn and feeling anguished” and she says “Irrespective of how distinguished and inconceivable he is, is this norm of approaching him and to be accepted by him, established by me? Isn’t it ancient norm?”
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ninaikkungAl – while seeing (with analysis)
+
+(truth)  
+nangu – well  
+uNarvArkkum – those who can understand truly  
+Uzhi thORUzhi – forever  
+oruvanAga – as someone with a particular nature  
+uNaralAgA – not to perceive and know  
+sUzhal – mischievous activities (which capture his devotees)  
+udaiya – having  
+sudar – radiance (of not being affected by the transformation in chith (sentient beings) and achith (insentient objects), being the material cause without impacting the true nature, and being the efficient cause)  
+koL – having  
+Adhi – being the cause  
+thollai – eternally distinguished  
+am – divine  
+sOdhi – having radiant form  
+Azhi valavanai – sarvESvara who has thiruvAzhi (divine chakra) in his hand  
+Adharippum – surrendering with intent  
+Angu – in that state of surrender  
+avan – he (who has supremacy and simplicity)  
+nammil – towards us (who are surrendered unto him)  
+varavum – arrival (and fulfilling our desires)  
+ellAm – these  
+nammudaiyamE thAn – happening according to our abilities?  
+thOzhiyargAL – Oh friends (who know the value of this like I do)!
+
+(while he manifests sauSeelya (simplicity), saulabhya (easy approachability) etc towards everyone)  
+solluvadhO – speaking about the difficulty to attain him which is his another aspect  
+ingu – here  
+ariyadhu thAn – is it difficult?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+sarvESvara is having mischievous activities to be not perceived and known by those who can well understand him truly even if seen forever; he is having radiance; he is being the cause; he is having eternally distinguished form; he is having divine chakra in his hand; are these such as surrendering with intent unto him and his arrival towards us happening according to our abilities? Oh friends! Is it difficult to speak about the difficulty to attain him which is his another aspect, here?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *Azhi valavanai Adharippum* – Surrendering unto emperumAn who has the
+  divine chakra in his right hand.
+- *Angu* – at that time.
+- *avan* – One who has both supremacy and simplicity.
+- *nammil varavum ellAm* – These acts such as arriving where we are and
+  accepting us.
+- *thOzhiyargAL* – Have you also not immersed in these aspects like I
+  have done?
+- *nammudaiyamE thAn* – Is it as per our ability? Is this norm of
+  surrendering unto him and his fulfilling the desires \[of those who
+  surrendered\], a new one established after creating us?
+- *solluvadhO ingu ariyadhu thAn* – While the actual meaning may be
+  different, it is difficult to speak as you understand it! Should you
+  speak whatever you like since there is no one to stop you?
+
+When the friends ask “Is he not difficult to attain?” she says “don’t you like to hear from me about that?”
+
+- *Uzhi …* – Even when tried to understand by the group of most
+  intelligent persons forever, he will not be understandable.
+  Highlighting that, emperumAn is with such quality.
+- *sUzhal udaiya* – One who has the tactics to capture those who
+  surrender unto him.
+- *sudarkoL* – Having countless auspicious qualities starting with
+  thEjas (radiance).
+- *Adhi* – the one who is the cause of the whole world.
+- *thollai am sOdhi* – Having natural, perfectly radiant, totally
+  distinguished, divine form which is different from other forms.
+- *ninaikkungAl* – If we set out to analyse his greatness. If the
+  distinguished emperumAn becomes easy to approach, can I pursue him or
+  give him up?
+</details>
 </details>
 </details>

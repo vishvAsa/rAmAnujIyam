@@ -1,7 +1,6 @@
 +++
 title = "०३ पुगळुमिवळ् निन्रिराप्पगल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६५३ - ०३</summary>
 
 पुगळुमिवळ् निन्रिराप्पगल् पॊरुनीर्कडल् तीप्पट्टॆङ्गुम्  
@@ -179,5 +178,130 @@ Moving along with flames around, and did the Asuras rout.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Here is another grand poetic imagery, the Lord of bluish tint entering the battlefield, wielding the dazzling discus and other weapons of rare excellence, being likened to the blue sea set ablaze, moving about with flames all around. Even as Sītā locked herself up in the sweet embrace of the great warrior, Śrī Rāma, the Vīra Rāghava Who stood victorious in front of her, after vanquishing, single-handed, the entire horde of Rākṣasas in [janaṣāna][?], numbering as many as fourteen thousand, in an amazingly short period, Parāṅkuśa Nāyakī is now all admiration for the warrior in Tiruppuliyūr and keeps on recounting His great prowess. This gives yet another clue to the mate about the Nāyakī’s engrossment with that Deity. Even as Sītā lavished all her affections on Ayodhyā, in preference to Mithila, her birthplace, the Āḻvār is all praises for Tiruppuliyūr, giving Tirunakari, his birthplace the go-by.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the third pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friend says “Being captivated by the masculinity of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in thiruppuliyUr, she is enthusiastically reciting the divine names of his which relate to his valour etc”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Third pAsuram. When asked “Even the sages explain about emperumAn’s beauty; how is her explanation indicative of their union?” [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friend says “Her words resemble those of sIthAp pirAtti who embraced perumAL (SrI rAma) after seeing his valour as said in SrI rAmAyaNam AraNya kANdam 30.40 ‘*bharthAram parishasvajE’* (tightly embraced her husband)”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+poru – moving in an agitated manner (due to rising tides)  
+nIr – having water  
+kadal – ocean  
+thIppattu – lit fire  
+engum – everywhere  
+thigazhum – shining  
+eriyodu – with flames  
+selvadhu oppa – occurring like  
+pugazhum – to be praised (even by enemies)  
+sezhum – very  
+kadhir – having radiance  
+Azhi – thiruvAzhi (divine chakra)  
+mudhal – etc  
+poru – well fitting  
+padai – weapons  
+Endhi – holding  
+pOr – in battle  
+pukku – entered  
+asurarai – demons  
+ponRuviththAn – one who destroyed  
+thigazhum – shining  
+maNi – having carbuncles  
+nedu – tall  
+mAdam – having mansions  
+nIdu – being expansive  
+thiruppuliyUr – thiruppuliyUr’s  
+vaLam – beauty  
+ivaL – she  
+irAp pagal – night and day  
+ninRu – continuously  
+pugazhum – is praising.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Just as an ocean having water which is moving in an agitated manner which appears like being on fire everywhere with shining flames, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is praised even by the enemies, entered the battle holding the well fitting weapons such as the very radiant divine chakra etc and destroyed the demons; through night and day, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) is continuously praising the beauty of the expansive thiruppuliyUr which is the residence of such emperumAn and which is having tall mansions with shining carbuncles. “*poru padai*” also could mean weapons which are ready to battle.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *pugazhum ivaL ninRu irAp pagal* – She is not at the stage of
+  understanding his valour and becoming attached to him for that; did
+  she hear this from someone and say it once? \[No\] She keeps repeating
+  this night and day.
+- *pugazhum* – Did she just think about it in her heart? \[No\] Did she
+  not give up her shyness and keep praising him?
+- *poru nIrk kadal thIp pattu* – Setting fire on an ocean with agitated
+  tides.
+- *engum thigazhum eriyodu selvadhu oppa* – The radiance acquired by him
+  from the weapons and his divine form make him appear to be walking
+  with blazing fire on such ocean.
+- *pugazhum poru padaiyAna sezhum kadhir Azhi mudhal Endhi* – His divine
+  weapons are praising him as said in raghuvamSam 10 “*hEthibhi:
+  chEthanAvathbhiru dhIrithajayasvanam*”
+  ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  who is eulogised by his weapons which have knowledge); alternative
+  explanation mercifully given by
+  [emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) – 
+  even his enemies are praising him saying “how perfectly the weapons
+  fit in his hands!” as said in SrI rAmAyaNam sundhara kANdam 106.6
+  “*SathrO:prakyAtha vIryasyaranjanIyasya vikramai:*” (SrI rAma who is
+  well-known for bringing joy by his valour and bravery).
+- *poru padai* – Weapon which is ready for battle.
+- *sezhum kadhir* – Holding weapons such as the very radiant sudharSana
+  chakra etc.
+- *pOr pukku asuraraip ponRuviththAn* – Entered the battle with weapons
+  and destroyed the miscreants.
+- *thigazhum …* – She will praise the beauty of thiruppuliyUr which has
+  tall mansions with radiant carbuncles, and which remains until the end
+  of kalpa (brahmA’s day). vaLam – beauty. To stop the enemies from
+  approaching him, even he is not needed, just the town is sufficient.
+  Just as sIthAp pirAtti will ignore SrI mithilA and praise SrI ayOdhyA
+  as said in SrI rAmAyaNam sundhara kANdam 33.17 “*rAghavasya nivESanE*”
+  (the abode of SrI rAma), [parAnguSa
+  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) is praising
+  the glories of thiruppuliyUr ignoring AzhwArthirunagari. Just as she
+  thinks about paramapadham which is explained as “*ayOdhyA aparAjithA*”
+  (paramapadham which is invincible by enemies), she is thinking about
+  thiruppuliyUr. Even for paramapadham AzhwAr is saying in thiruvAimozhi
+  9.3.7 “*mAga vaigundham kANbadhaRku en manamEgam eNNum irAp pagal
+  inRiyE*” (My heart will continuously think about seeing paramapadham).
+</details>
 </details>
 </details>

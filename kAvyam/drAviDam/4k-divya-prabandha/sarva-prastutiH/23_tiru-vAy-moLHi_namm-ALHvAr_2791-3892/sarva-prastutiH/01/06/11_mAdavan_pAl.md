@@ -1,7 +1,6 @@
 +++
 title = "११ मादवन् पाल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८५६ - ११</summary>
 
 मादवऩ् पाल्सड कोबऩ्  
@@ -317,5 +316,154 @@ The Saint [[Maṇavālamāmuni|Maṇavāḷamāmuni]], by realizing the spiritua
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 It might be apprehended that the Lord is open to the twin faults of (1) Keeping Himself aloof from us with an air of indifference because of His exaltation, and (2) abandoning us, looking to our truck-loads of vices. The Āḻvār avers, in this decad, that the Lord is above these faults, thereby emphasising His easy worshippability.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully highlights the result for those who learn this decad.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains the result of this decad as elimination of birth (in this material realm).
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that those who learn this decad will not be born in this samsAram where it is an up-hill task to experience [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that those who are capable of practicing (the principles explained in) this decad will not be born in samsAram (material realm).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+satakOpan – [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)  
+mAdhavan pAl – towards [sarvEsvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) [srIman nArAyaNan](http://acharyas.koyil.org/index.php/sriman-narayanan/)  
+thIdhu – defect (of hesitating on seeing his own greatness)  
+avam – defect (of failing the devotees seeing their faults)  
+inRi – not having  
+uraiththa – told  
+Edham – defects (of poetic structure etc)  
+il – not having  
+Ayiraththu – among the 1000 pAsurams  
+ippaththu – this decad (which explains the easily worshipable nature of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/))  
+Odha vallAr – those who are capable of learning/reciting (through an AchAryan)  
+piRavAr – won’t be born (in this samsAram)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+This decad is explained by [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) in the pristine manner (without any defect) about [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who does not have the defects of hesitating (to bless the devotees)  on seeing his own greatness and failing them on seeing their faults. Those who can learn this decad among the thousand pAsurams from thiruvAimozhi will not be born in material realm.
+
+\[thIdhu, avam, Edham are all synonyms for defect\] These are also explained as: thIdhu – defect in emperumAn who consumes \[enjoys\] these pAsurams, avam – defect in the compiler of these pAsurams, Edham – defect in the pAsurams. None of these exists.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+- *piRavAr* – This samsAram is such that we have to say “approaching
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  easy” like “serving one’s mother is nice”.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *mAdhavan* … – While thIdhu, avam and Edham are explained by some
+  AchAryas in the context of prathipAdhyan (object of the pAsurams),
+  vakthA (speaker of the pAsurams) and prabandham (pAsurams)
+  respectively,
+  [bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/)
+  explained it differently. “*Edhamil Ayiram*” (faultless 1000) itself
+  is sufficient to explain that there is no defect in all three –
+  pramEyam, pramAtha and pramANam. So, what is the purpose of thIdhu and
+  avam? It is based on “satakOpan mAdhavanpAl thIdhu avam inRi
+  uraiththa” (satakOpan recited these pAsurams explaining that
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  does not have thIdhu and avam). thIdhu – considering his own greatness
+  of “I am the husband of [srI
+  mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/)”
+  and staying away from his devotees; avam – Looking at the lowly nature
+  – “The one who is surrendering unto me is nithya samsAri (who has been
+  perpetually bound in this material realm)” and failing the devotee.
+  These two defects are not present in
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+- *piRavAr* – This samsAram is such that we have to say “approaching
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  easy” like “being protected by mother is nice” \[i.e., even the most
+  obvious principle is difficult to understand due to the high level of
+  ignorance\]. Those who understand this decad, will give up the
+  connection in this material realm and will enjoy
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  in the assembly of nithyasUris (eternally free) and mukthas
+  (liberated) who fully spend their time in
+  experiencing [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  only.
+
+Final summary from nampiLLai:
+
+- In the first pAsuram,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that
+  for the one who approaches
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
+  there is no specific restriction on the offerings.
+- In the second pAsuram, he says that there is no specific qualification
+  required for the one who approaches
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+- In the third pAsuram, he says that all his three faculties (mind,
+  speech and body) are engaged in bhagavath vishayam.
+- In the fourth pAsuram, he says that such engagement in bhagavath
+  vishayam became his activity always, like that of nithyasUris.
+- In the fifth pAsuram, he says that for those who approach
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) for
+  emperumAn’s pleasure only, emperumAn becomes most enjoyable.
+- In the sixth pAsuram, he becomes angry at the materialistic persons
+  saying “why they are missing out on this most-enjoyable
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and
+  running behind worldly pleasures?”.
+- In the seventh pAsuram,  he explains the activities for those who are
+  fully existing for the pleasure of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+- In the eighth pAsuram, he  explains that
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  himself will eliminate the hurdles which stop the result from being
+  acquired.
+- In the ninth pAsuram, when a doubt is raised on him removing the
+  obstacles, he says “Don’t just see his nature, see the nature of his
+  divine consort”.
+- In the tenth pAsuram, when asked “How long will the divine couple take
+  to remove the obstacles?”, he says “at once”.
+- Finally, he says that those who practice this decad will no longer be
+  connected to the material realm after this life.
+
+Thus ends the English translation for thiruvAimozhi 1st centum 6th decad.
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thiruvadigaLE charaNam  
+[emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) thiruvadigaLE charaNam  
+[piLLAn](http://acharyas.koyil.org/index.php/pillan/) thiruvadigaLE charaNam  
+[nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) thiruvadigaLE charaNam  
+[nampiLLai](http://acharyas.koyil.org/index.php/nampillai/) thiruvadigaLE charaNam  
+[vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/) thiruvadigaLE charaNam  
+[periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/) thiruvadigaLE charaNam  
+[vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/) thiruvadigaLE charaNam  
+[jIyar](http://acharyas.koyil.org/index.php/mamunigal/) thiruvadigaLE charaNam
+</details>
 </details>
 </details>

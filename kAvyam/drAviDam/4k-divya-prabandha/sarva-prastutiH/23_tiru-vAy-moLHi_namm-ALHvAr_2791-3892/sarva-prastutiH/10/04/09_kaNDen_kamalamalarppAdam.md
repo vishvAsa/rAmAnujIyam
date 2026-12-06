@@ -1,7 +1,6 @@
 +++
 title = "०९ कण्डेन् कमलमलर्प्पादम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८२४ - ०९</summary>
 
 कण्डेन् कमलमलर्प्पादम् काण्डलुमे  
@@ -153,5 +152,98 @@ With no break, true to His dictates, as of old.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār gratefully acknowledges the Lord’s spontaneous grace, which enabled him to behold His lotus feet which are not accessible even to the exalted Celestials in the upper regions, despite rigorous penance for ages. The moment he saw the Lord’s lovely feet, all his accumulated sins of ages got blotted out, *in toto*, true to His promise, “Ahaṃ tvā sarva pāpebhyo mokṣayiṣyāmi” (Bhagavad Gītā XVIII—66). Although Lord Kṛṣṇa had said, in His ‘Song Celestial’, no more than this, the Āḻvār, endowed by the Lord himself with spiritual knowledge, full and complete, elucidates the full import of the Lord’s promise in question. He says that the word “Mokṣayiṣyāmi” does not mean mere emancipation from bondage, the dreadful cycle of birth and rebirth, but eternal service unto the Lord, as well, in keeping with the subject’s essential nature, as the Lord’s exclusive vassal.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the ninth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) speaks about the benefit he got saying “emperumAn who is attained by bhakthi yOgam which is a culmination of thapas (penance), gyAna (knowledge) etc which are done over a thousand births, is seen by me by his grace only”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thoNdE seydhu – performing ultimate devotion towards him  
+enRum – always  
+thozhudhu – having activities matching the servitude  
+vazhi ozhuga – to engage in that path as per his desire  
+paNdE – in previous times  
+paraman – sarvESvara who is greater than all  
+paNiththa paNi vagaiyE – by the manthra rahasya prakAram (ways of confidential manthras) mercifully explained  
+kamala malar – ultimately enjoyable like lotus flower  
+pAdham – divine feet  
+kaNdEn – saw \[internally\], matching my servitude;  
+kANdalumE – as I acquired this knowledge  
+vinaiyAyina ellAm – all sorrows such as ahankAram, mamakAram etc which are hurdles for enjoyment  
+viNdE ozhindha – went away, along with the traces.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Previously, sarvESvaran who is greater than all, mercifully explained the manthra rahasya prakAram (ways of confidential manthras) to have me performing ultimate devotion towards him always, to have activities matching the servitude and to engage in that path as per his desire; I saw the ultimately enjoyable lotus flower like divine feet of such emperumAn, matching my servitude; as I acquired this knowledge, all sorrows such as ahankAram, mamakAram etc which are hurdles for enjoyment, went away, along with the traces.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kaNdEn* – I saw the emperumAn who is always heard about only \[from
+  SAsthram\]. AzhwAr is saying that he saw emperumAn implying that his
+  surrender led to its goal. With this, he is talking about gyAna
+  sAkshAthkAram (seeing with internal eyes) which is at par with
+  prathyaksha sAkshAthkAram (seeing with external eyes).
+- *kamala malarp pAdham* – The enjoyability \[of the divine feet\] is
+  such that one is satisfied with the seeing through internal eyes, even
+  without the actual attainment.
+- *kANdalumE* – Upon seeing.
+- *viNdE ozhindha vinaiyAyina ellAm* – We are acquiring this
+  \[elimination of sins\] from him as said in [SrI bhagavath gIthA
+  18.66](http://githa.koyil.org/index.php/18-66/) “*sarva pApEbhyO
+  mOkshayishyAmi*” (I will liberate you from all of your sins). All the
+  sorrows thought “He is not alone, he is depending upon bhagavAn’s
+  lotus feet” and left.
+- *thoNdE …* – AzhwAr is saying that even this \[what is explained in
+  this pAsuram\] is also the meaning for that SlOkam. What is incidental
+  will naturally go; upAyam will also lead to the result. The principle
+  “Now, as the true nature of the self is established, the activities
+  matching that nature will also remain eternally”, which is implied in
+  that SlOkam, is explicitly explained here.
+- *thoNdE seydhu enRum thozhudhu vazhi ozhuga* – After the true nature
+  is understood to be eternal, to also have the activities matching that
+  nature, eternally.
+- *paNdE paraman paNiththa paNi vagaiyE – kaNdEn kamala malarp pAdham* –
+  As he said in \[the same SlOkam\] “*mAm Ekam SaraNam vraja*”
+  (Surrender unto me as the only refuge), I got to see his divine feet.
+</details>
 </details>
 </details>

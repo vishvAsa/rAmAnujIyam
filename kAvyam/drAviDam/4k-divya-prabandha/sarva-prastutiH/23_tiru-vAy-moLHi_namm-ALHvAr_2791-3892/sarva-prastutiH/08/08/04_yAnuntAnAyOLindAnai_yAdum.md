@@ -1,7 +1,6 @@
 +++
 title = "०४ यानुन्तानायॊळिन्दानै यादुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६४३ - ०४</summary>
 
 यानुन्तानायॊळिन्दानै यादुं यवर्क्कुम्मुन्नोनै  
@@ -153,5 +152,158 @@ Alongside Civaṉ and Piramaṉ, whose functions He ordained.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Lord has now made the Āḻvār aware of the fact that his soul is indeed extremely delectable to Him. No doubt, all things and beings, with different forms and names, were ushered in by Him alone, and yet, in the process, He pursued different modes of operation. The ungodly and those not bent towards Him were created solely in the light of their past actions; Brahmā, Rudra and other Devas, hankering after wealth and power, were assigned positions where they could wield such power and command wealth; in the case of the Āḻvār, however, He demonstrated unto him the fact of his soul being exclusively His, highly enjoyed by Him, thereby making him realise that he is not apart from Him, being but His body, an attribute to Him, as whiteness is to a white wall or white cloth. Prior to the dawn of this knowledge, the individual relished the soul as his own and now he relishes the soul as the Lord’s, even as the Lord lavishes his affections on it as His attribute.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fourth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) mercifully showed that this [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) is very enjoyable for him”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I have understood the inseparable relationship of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) with [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) which is enjoyable in all manners to emperumAn who is the cause of all, as said in ‘*aham annam*‘ (I am the food)”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+yAdhum yavarkkum – for all chEthanas (sentient beings) and achEthanas (insentient objects) in the samashti (collective) form  
+munnOnai – being the cause (who exists in the previous moment \[before the manifestation\])  
+thAnum – himself (who is in charge for rakshaNam (protection) as part of the vyashti (variegated) srushti (creation) etc)  
+sivanum – rudhra (who is in charge for samhAram (annihilation))  
+piramanum Agi – being brahmA (who is in charge for srushti (creation))  
+paNaiththa – who expanded  
+thani mudhalai – primordial causal entity
+
+(as he is greatly enjoyable in all manners for the chEthana (soul))  
+thEnum pAlum kannalum amudhum Agi – being enjoyable as per his desire  
+thiththiththu – relish  
+en – my  
+Unil – in the body  
+uyiril – in my prANa (vital air)  
+uNarvinil – in my gyAna (knowledge)  
+ninRa – remaining exclusively in an inseparable manner  
+onRai – Athma svarUpa (true nature of the self)
+
+(as he has it as his body)  
+yAnum – the meaning of the word “*aham*” (I)  
+thAn Ay ozhindhAnai – one who is  
+uNarndhEn – I understood
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), the primordial causal entity, being the cause for all chEthanas and achEthanas , expanded as himself, rudhra and brahmA; being enjoyable as per his desire to relish, he remains exclusively in an inseparable manner in my body, prANa, gyAna with my [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/); I understood him who is the meaning of the word “*aham*” (I).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *yAnum thAnAy ozhindhAnai* – Due to his liking in the previously
+  explained *ananyArha SEshathvam* (exclusive servitude),
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is repeating
+  the same.
+- *yAdhum …* – By “*yAdhum yavarkkum*“, AzhwAr explains the chEthanas
+  and achEthanas in causal state.
+- *munnOnai* – Cause is that which explains in the previous moment of
+  the effect. \[Hence
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  rightly said as munnOn – one who is there first\]
+- *thAnum …* – He who incarnated amidst brahmA and rudhra. One who is
+  the distinguished cause who expanded as the effectual entities such as
+  brahmA, rudhra et al; when all the chEthanas and achEthanas were in
+  the annihilated state \[during deluge\] he protected them by keeping
+  them attached to his body in a subtle form like subdued rays in their
+  energy form. At the time of creation, he separated them from his body.
+  He performs up to the creation of universes himself \[directly\]. He
+  creates brahmA et al \[prajApathis (progenitors)\] who are primary
+  beings among the residents of the universes. He remains with his own
+  divine form \[vishNu\] and engages in protection, while performing
+  creation and annihilation by being the controller of the bodies and
+  souls of brahmA and rudhra. In this manner, he is the one who conducts
+  his own activities and the activities of brahmA, rudhra et al without
+  any distinction.
+- *thEnum* – For whom is this
+  \[[AthmA/chEthana](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)\]
+  enjoyable? Just as
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  enjoyable for the chEthana as said in “*sarvarasa:*” (the source of
+  all tastes), for ISvara, this \[AthmA\] is enjoyable. For ISvara, it
+  will be relishable since he considers it to be his belonging. For
+  chEthana, it will be relishable since he considers it to be ISvara’s
+  belonging. Even prior to understanding that the self is “*ISvara
+  parathanthran*” (one who is totally subservient to ISvara), it is
+  relishable to make one think “let me enjoy myself”.
+- *en Unil …* – I came to know about
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  has the distinguished
+  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  which is pervading in my body, vital air and knowledge, as his body.
+  “*ninRa onRu*” indicates the jIvAthmA; here
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is
+  stretching it up to ISvara who is the substratum \[prakAri, for that
+  AthmA\]. Since AzhwAr is not focussed on self, he will always point up
+  to the indwelling bhagavAn. Here, AthmA’s enjoyability is explained;
+  but how is his kAraNathvam (being the cause) explained? \[AzhwAr says
+  to reveal that\] He created the chEthanas \[gave appropriate bodies to
+  them\] according to their karma; he bestowed wealth for brahmA et al
+  who are seekers of wealth; for me, he revealed that achith aspects
+  (body etc) are to be given up, wealth is not an apt benefit and AthmA
+  is exclusively subservient to him and greatly enjoyable by him.
+  Similar to [thiruvAimozhi
+  1.1.6](https://divyaprabandham.koyil.org/index.php/2015/04/thiruvaimozhi-1-1-6-ninranar-irunthanar/)
+  “*ninRanar irundhanar*” pAsuram, here too, the focus is on
+  sAmAnAdhikaraNyam (sAmAnAdhikaraNyam means more than one
+  aspect/attribute having one common substratum. It also means two or
+  more words focussed on explaining a single entity. A simple example is
+  mrudh gatam (clay pot). This talks about gatam (pot) being the
+  substratum and having two attributes – being made of mrudh (soil/clay)
+  and gatathvam (being a pot). Another example is “Sukla: pata:” (white
+  cloth). This talks about patam (cloth) being the substratum and having
+  two attributes – Sukla (white color) and patathvam (being a cloth).
+  Similarly,
+  [brahmam](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)/[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  being the substratum of all entities is explained through this
+  principle of sAmAnAdhikaraNyam. This is a separate and detailed
+  subject which can be learned from scholars who are well versed in
+  samskrutha vyAkaraNam and vEdhAntham) based on the enjoyability which
+  is an attribute. Even for the vaiyadhikaraNyam (vaiyadhikaraNyam means
+  two or more aspects having different substratum. For example, a chair
+  may be held by the earth and a flower pot may be held by a table. It
+  also means two or more words that are focussed on explaining different
+  entities), the pure difference \[among chith, achith and ISvara\]
+  which is explained generally by people is not the meaning; for the
+  sAmAnAdhikaraNyam too, svarUpa aikyam (jIvAthmA and paramAthmA
+  literally being the same) is not the meaning. pAsuram should be
+  recited as “*yAdhum yavarkkum munnOnai … en Unil uyiril uNarvinil
+  ninRa onRana … yAnum thAnAy ozhindhAnai … uNarndhE*“
+</details>
 </details>
 </details>

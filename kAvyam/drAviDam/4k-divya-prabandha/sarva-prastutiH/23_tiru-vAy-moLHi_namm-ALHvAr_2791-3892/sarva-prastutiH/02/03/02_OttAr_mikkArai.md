@@ -253,4 +253,139 @@ My Lord with no one equal to You or to exceed You! You are One full of great won
 
 sAkShAt svAmi explains the gist of this pAsuram as 'sammilita svarasa sadR^isha rasattai anubhavittavar ippATTil sammilita sarva priya jana sambandha rasattai anubhavikkiRAr - AzhvAr who was enjoying the experience of the nectar of all tastes in his association with emperumAn in the previous pAsuram, is now enjoying the nectar of his association with his well-wishers in the form of his mother, father and AcAryan, for all of which emperumAn is the Sole cause by being their antaryAmi.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+After praising his heart, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) relishes emperumAn’s merciful favours towards him by informing emperumAn about that.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the second pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says to emperumAn “I cannot count the number of favours you, who are without any expectations, have done to me with much expectations towards me, reforming my heart to be favourable towards you and so on”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that such tasteful emperumAn has done countless favours towards him.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Second pAsuram. When this pAsuram was discussed once in the assembly of [embAr](http://acharyas.koyil.org/index.php/embar/), a question was asked “Who is the prathamaguru (first guru) for the [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)?” Some SrIvaishNavas said “it must be the AchArya”; others said “that would be the SrIvaishNava who led the AthmA to the AchArya”; at that time [embAr](http://acharyas.koyil.org/index.php/embar/) said “No! It is [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) only; even when a SrIvaishNava invites an [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) to approach an AchArya, it is [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who ensures that the [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) accepts the proposal without rejecting it. In previous pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) praised his heart saying that it was his heart which united him with emperumAn. At that time the heart asks “Why are you praising a passer-by without knowing the root cause?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) then says “if I contemplate deeper, I understand that emperumAn is the cause for my heart leading me to emperumAn and without realising that I simply praised my heart” and starts praising [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+oththAr mikkArai ilaiyAya – not having anyone equal or greater (for such tasteful nature)  
+mAmAya – being very spectacular (even if enjoyed every moment, each moment being so new and relishable)  
+oththAy epporutkum – descending in all forms to give joy  
+uyirAy – being the bearer of everything (like the [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) bearing the body)  
+ennai – me  
+peRRa – created  
+a – having such distinct relationship  
+thAyAy – being mother who looks after the desires of the child  
+a – being the cause for such creation  
+thandhaiyAy – being father who looks after the well-being of the child  
+aRiyAdhana – those experiences which one is ignorant about  
+aRiviththu – taught  
+aththA! – Oh one who has the natural relationship (to do such favours)!  
+nI – you (who have natural relationship unlike the mother/father of this world who have a relationship due to specific reason of being born to them due to karma)  
+seydhana – favours done  
+adiyEn – being a servitor  
+aRiyEn – would not know fully
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who has natural relationship with me! You have none equal or greater than you (in your tasteful nature) and are most spectacular every moment; you descend in all forms to give joy to us and you are the bearer of all entities; you are the mother who cares for my desires and the father who cares for my well-being; you are the AchArya (teacher) who taught what I don’t know; Even though I am your servitor, I don’t fully know the limitless favours done by you.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s v**hlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *oththAr mikkArai ilaiyAya mAmAya!* – Did you accept me because you
+  are lacking in something? Even for the master of SrI mahAlakshmi,
+  there is one dhAridhryam (poorness/poverty) – as explained in
+  SvEthASvathara upanishath “*na thathsamaSchyAbhyadhikaScha
+  dhruSyathE*” (for that
+  [paramAthmA](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
+  no one equal or greater is seen) – he too is lacking in having someone
+  equal or greater.
+- *mAmAya* – this is so spectacular!
+- *oththAy epporutkum* – You are so great, but what did you go through?
+  One who has no one equal or greater, takes birth in different forms.
+- *epporutkum oththAy* – you descended as vishNu amidst brahmA and
+  rudhra; you became the brother of indhra (as vAmana); you descended as
+  humans in rAma, krishNa avathArams; you were born in animal species as
+  mahAvarAha (great boar); you descended in plant species as kubjAmaram
+  (dwarf mango tree). Even while taking a plant form, he assumes to be a
+  dwarf tree so that even women and ignorant can climb (reach out
+  easily). Why is he assuming these forms? If he takes birth maintaining
+  his supremacy, they will leave him out of fear; if he makes himself
+  too lowly, they will ignore him; so he assumes many different species
+  to attract them.
+  [kUraththAzhwAn](http://acharyas.koyil.org/index.php/kuraththazhwan/)‘s
+  athimAnusha sthavam 15th SlOkam is quoted here which reflects this
+  meaning.
+
+What did he do by assuming such incarnations?
+
+- *uyirAy* – emperumAn will care for the
+  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  as the
+  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  himself cares; it is also explained as emperumAn being the dhAraka
+  (bearer).
+- *ennaip peRRa aththAyAy* – instead of just being foster mother, being
+  real mother who longs for a child, gives birth from her own body and
+  cares for all his desires.
+- *thandhaiyAy* – the mother is just the one who carries the child; but
+  the father is the seed-giver and one who cares for his well-being.
+
+not only that;
+
+- *aRiyAdhana aRiviththu* – As explained in Apasthamba dharma sUthram,
+  “*SarIramEva mAthApitharau janayatha:*” (the mother and father only
+  give birth to the body), not just being mother/father, but also being
+  the AchArya who nurtures knowledge; “*sa hi vidhyAstham janayathi
+  thathSrEshtam janma*” (that AchArya triggers the (second) birth of the
+  Sishya through knowledge). He has vowed to help
+  [jIvAthmAs](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  as in SrI rAmAyNam “*Ethath vrathtam mama*” (this is my vow) and
+  [bhagavath gIthA](http://githa.koyil.org/) “*mAmEkam SaraNam vraja*”
+  (surrender unto me only).
+- *aththA* – Oh the one who has done great favours! Since he is the
+  owner, he is bound to help us in these ways.
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says as said
+  in subAla upanishath “*mAthA pithA bhrAthA nivAsaSSaraNam
+  suhrudhgathirnArAyaNa:*” ([SrIman
+  nArAyaNan](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  mother, father, brother, abode, refuge, friend, goal). He himself said
+  in periya thiruvanthAdhi 5 “*peRRa thAy nIyE piRappiththa thanthai nI
+  maRRaiyArAvArum nI*” (you are my mother, father and every
+  relationship).
+- *nI seydhana* – if it is one or two favours, we can list them out;
+  since there are too many, he just says “favours done by you”. Those
+  favours done by svAmi (master) to me who is SEshabhUtha (servitor).
+- *adiyEn aRiyEnE* – you who bestowed such favours may know what was
+  done by you; I can only experience the bliss and be submerged into it
+  instead of counting those favours.
+</details>
+</details>
 </details>

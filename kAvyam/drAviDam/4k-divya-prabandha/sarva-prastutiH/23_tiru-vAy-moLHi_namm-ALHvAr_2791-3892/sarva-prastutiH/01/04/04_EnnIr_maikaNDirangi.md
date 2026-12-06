@@ -303,4 +303,162 @@ en nIrmai kaNDu ira'ngi, idu tagAdu ennAda en nIla mugil vaNNarkku en Solli yAn 
 
 svAmi DeSikan captures the principal guNam of emperumAn brought out in this pASuram through the phrase "timyan-megha-svabhAvAt" - He who has the nature of water-laden clouds - en nIrmai kaNDu ira'ngi. The root is: 'tima' "ArdrI-bhAve" - to become wet. SrI UV explains that the dark water-laden cloud will not desist from showering its waters for the benefit of everyone (ellArkkum peyyum mazhai); so also, BhagavAn is bound to forgive the sins of His devotees (The only delay is because the messenger has not gone and delivered the message!). SrI UV brings out the importance of the AcAryan for attaining Him, by pointing out that for the rain to shower, the assistance of the wind is needed; so also, the messenger (read AcArya) is needed for BhagavAn to shower His mercy.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In this fourth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) feeling dejected “How can I inform [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who left me even after knowing my nature?”, again out of hope/desire, requests some maganRil birds (a species of love birds where the male and female of the species will not separate from each other) “Would you go and tell him about me or not?”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [parAngusa nAyagi](http://acharyas.koyil.org/index.php/nammazhwar/) desiring to send a messenger to dark-cloud hued [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), speaks towards beautifully (similarly) coloured maganRils (love birds).
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+Similar to [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Fourth pAsuram – Previously [parAngusa nAyagi](http://acharyas.koyil.org/index.php/nammazhwar/) stated “My sins are so much that they cannot be exhausted by enjoying the fruits of the same” in 2nd pAsuram. Did she experience any suffering? Yes – When [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) turned his face away from her for a moment – she experienced great suffering (thereby exhausting the accumulated sins). At that time, she assumes that some love birds who came near her were asking her “how can he help you?”. She feels dejected and tells them “Even after seeing my pitiful state – he left me. What can I tell him?” But out of desire, as if telling to someone who does not listen, she asks them “will you go and tell him about my situation or not?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+en nIrmai – (while being together) my inability to cope with separation  
+kaNdu – seen (while observing changes in my body during our embrace, etc)  
+irangi – having compassion (considering she is very tender natured)  
+idhu thagAdhu ennAdha – not understanding/saying that this separation is unbearable  
+en neela mugil vaNNArkku – to the one who is having dark-cloud hued 
+form (but not showing compassion like such dark-clouds which rain water)  
+en solli – saying what words  
+yAn – me  
+sollugEnO – can tell? (still)  
+nal – venerable  
+nIrmai – her sustenance  
+ini – now onwards  
+avar kaN – to him  
+thangAdhu – will not be sustained  
+oru vAych chol – saying a word  
+nanneela maganRilkAL – beautifully blue colored love birds  
+nalgudhirO – will you help?  
+nalgIrO – will you not help?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+While being together, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) has seen my inability to cope with separation by observing my bodily changes during his embrace etc., and what words can be said to that dark-cloud hued [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)? Still, oh beautifully blue colored love birds! Can you tell him or not that I cannot sustain myself in separation? Here “avar” is used as [parAngusa nAyagi](http://acharyas.koyil.org/index.php/nammazhwar/)‘s venerable way of calling [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/). In this pAsuram, the beautiful form of the gataka (AchArya) is also highlighted.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+Similar to [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+Similar to [piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+Similar to [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *en nIrmai* – my nature, my tender form/heart.
+- *kaNdu irangi idhu thagAdhu ennAdha* – Instead of showing compassion
+  on seeing my suffering, he left. Here a thamizh scholar asks
+  [bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/)
+  “Should it not be ‘*kEttu irangi*‘ (having compassion on hearing my
+  suffering) instead of ‘*kaNdu irangi*‘ (having compassion on seeing my
+  suffering)?” [bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/)
+  (being an expert in thamizh grammar and literature) replies “When he
+  relaxes the embrace, her body becomes pale out of separation”. The
+  scholar again asks “Is it even
+  possible?”.[bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/)
+  asks “Don’t you know thirukkuRaL 1187 ‘*pullik kidandhEn*‘  and
+  kuRundhogai 399 ‘*kAdhalar thoduvuzhi*‘? Is that not sufficient
+  reference?” \[The scholar’s question is – since [parAngusa
+  nAyagi](http://acharyas.koyil.org/index.php/nammazhwar/) is singing in
+  separation,
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  cannot see her suffering – but only can hear about her suffering.
+  bhattar says that though the current situation is in
+  separation, [parAngusa
+  nAyagi](http://acharyas.koyil.org/index.php/nammazhwar/) reminds him
+  of the time when they were together when he was observing her
+  suffering in a moment of separation\].
+- *en neela mugil vaNNarkku en solli yAn sollugenO* –
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) was
+  so attached to her that even in separation she says “*ennudaiyavan*”
+  (mine – owned by me). She says “What can I say to the one who left
+  me?” When asked “Why are you saying like this?”,[parAngusa
+  nAyagi](http://acharyas.koyil.org/index.php/nammazhwar/) says “He did
+  not show compassion even after seeing my sufferings. How do I expect
+  him to show compassion on hearing my sufferings now?” When asked “When
+  did he see your suffering?” [parAnkusa
+  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) replies
+  “While being together, when he takes his hand away from me, that part
+  of my body will become pale out of sufferings in separation”.
+- *kaNdirangi* – Should he not know that I cannot sustain myself as he
+  has seen me losing consciousness as soon as saying
+  “[*eththiRam*](https://divyaprabandham.koyil.org/index.php/2015/06/thiruvaimozhi-1-3-1-paththudai-adiyavar/ "thiruvAimozhi – 1.3.1 – paththudai adiyavar")”
+  ? \[as in thiruvAimozhi pAsuram 1.3.1\]
+- *idhu* – this state of mine – even she herself cannot fully express
+  her state (which is beyond words).
+- *en neela mugilvaNNarkku* – one who has a dark-bluish complexion like
+  a cloud. He showed his beauty and got me to become fully dependent on
+  him. But this radiance is not seen in his heart \[comparison with
+  cloud is done for both bodily beauty and the generosity of cloud which
+  rains over everywhere – here, [parAngusa
+  nAyagi](http://acharyas.koyil.org/index.php/nammazhwar/) says
+  that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  has beauty like cloud but does not have the compassion towards her\].
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) himself says
+  in thiruvAimozhi 8.9.5 “*yAmudai Ayan than manam kal*” (our cow-herd
+  boy’s heart is made of stone). Initially giving up thinking “if he can
+  leave me even after seeing my suffering, what is the use of sending a
+  message?” later out of hope/desire, she starts sending the messenger
+  again. This is like the behaviour of gOpikAs towards krishNa as
+  explained in srI vishNu purANam 5.24.15 “*athavA kim thadhAlAbhai:
+  parA kriyathAm kathA \| apyasau mAtharam dhrashtum
+  sakrudhapyAgamishyathi \|\|*” (If there is no use of speaking about
+  him, let other matters be discussed. Would this
+  [krishNa](http://acharyas.koyil.org/index.php/sriman-narayanan/) not
+  come to visit his mother at least once?) – here the gOpikAs are first
+  saying he does not need us (so won’t talk about him, then out of hope
+  expects his visit saying), but he would need his mother.
+- *avar kaN thangAdhu* – My life will only be sustained on/by you (who
+  is my master). nampiLLai explains a similar conversation from srI
+  rAmAyaNam between [sIthA
+  pirAtti](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) and
+  hanumAn (who is the messenger from srI rAma). sIthA pirAtti is upset
+  with srI rAma for not rescuing her quickly. At that time hanumAn asks
+  “But, if you are so attached to srI rAma, how have you sustained
+  yourself thus far instead of immediately giving up your life?”.sIthA
+  pirAtti replies as in srI rAmAyaNam sundhara kANdam 36.30 “*na chAsya
+  mAthA…*“. nampiLLai explains this slOkam – perumAL showed all his love
+  (like towards his father, mother et al) towards me. While he is
+  searching for me if he finds me dead, he will be heart-broken like a
+  thirsty person finding a broken pot (without water). That is why I
+  sustained myself to protect him.
+- *oru vAych chol* – Just one word/phrase is sufficient. Like sIthA
+  pirAtti said to hanumAn in srI rAmAyaNam sundhara kANdam 39.10
+  “…*vAchA dharmamavApnuhi*” (by conveying the message using the
+  appropriate words to the illustrious srI rAma, so that he can console
+  me while I am surviving, you become virtuous through speech).
+- *nanneela maganRilgAL nalgudhirO nalgIrO* – Both
+  [perumAL](http://acharyas.koyil.org/index.php/sriman-narayanan/) and
+  you have dark-complexion. So, are the actions also similar (both
+  trying to not help me)? Out of sorrow, she asks “will you help or
+  not?”.
+</details>
+</details>
 </details>

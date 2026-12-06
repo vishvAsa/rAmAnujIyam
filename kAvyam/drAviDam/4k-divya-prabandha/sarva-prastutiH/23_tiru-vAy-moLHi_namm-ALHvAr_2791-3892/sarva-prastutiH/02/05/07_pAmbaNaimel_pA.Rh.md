@@ -219,4 +219,104 @@ AzhvAr’s anubhavam is that BhagavAn performs all these feats just for endearin
 
 SvAmi deshikan describes the bhagavad guNam central to this pAsuram as ‘prakhyAta prIti lIlam – He who is full of many famous sports that are motivated by His desire to please His devotee as part of His leelA (prakhyAta – famous; prIti lIlam – His famous sports that are meant to please His devotee). It should be noted that all these leelA’s of BhagavAn are a result of His prIti – affection and attachment – to His devotees.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the seventh pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) enjoys the divine activities which were mercifully manifested by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) enjoys the divine activities of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) which shone nicely after uniting with him.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+In seventh pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) enjoys [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s divine activities.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Seventh pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You being the master of nithyasUris who have unblemished knowledge, rested in kshIrAbdhi (milk ocean) and assumed the forms of SrI rAma, krishNa et al for me”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+pARkadaluL – In the milk ocean  
+pAmbu aNai mEl – on the serpent bed  
+paLLi – resting  
+amarndhaduvum – firmly placed  
+kAmbu aNai – Like bamboo  
+thOL – having shoulders  
+pinnaikkAy – for nappinnaip pirAtti  
+ERu Ezhu – seven bulls  
+udan – at the same time  
+seRRadhuvum – killed  
+thEn – honey  
+paNaiya – having branches  
+sOlai – (due to that) grown like a garden  
+marAmaram – pipal (peepal) tree  
+Ezh – seven  
+eydhadhuvum – shot  
+pU – beautiful  
+piNaiya – woven  
+thaN – cool  
+thuzhAy – decorated by thuLasi  
+pon – very radiant  
+mudi – having crown  
+am – delight to watch  
+pOr – prideful, being focused on destroying the enemies  
+ERu – Like a bull
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is like a beautiful (delightful to our eyes), prideful bull that is focused on destroying the enemies, wearing a very radiant crown which is decorated by cool, beautifully woven thuLasi. He is firmly resting on the serpent bed in the milk ocean. He killed the seven bulls at once to marry nappinnaip pirAtti. He shot down the seven pipal trees which had honey and many branches which made them look like a garden by themselves.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *pAmbaNai* – To protect his devotees,
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  resting in the milk ocean. \[As he is most tender\] not wanting to be
+  affected by the fluids in the ocean, he is resting on thiruvanthAzhwAn
+  (Adhi SEshan) who has coolness, nice fragrance and is most tender.
+- *kAmbu …* – Beautiful shoulder of nappinnaip pirAtti resembles bamboo
+  for the circumference and smoothness. To marry such nappinnaip
+  pirAtti, krishNa killed the bulls (which were the hurdles for marrying
+  her) together, at once.
+- *thEn paNaiya (thEmbaNaiya)* – sugrIva mahAraja said “You cannot kill
+  vAli” and to instill confidence in him, he shot down the seven pipal
+  trees which had honey, lots of large branches and grown like a bush
+  which make them difficult to take aim.
+- *pU …* – Having nicely woven flowers; being decorated with nicely
+  decorated thuLasi garland, wearing beautiful divine crown which
+  signifies his supremacy, and after bestowing such wonderful experience
+  to nithyasUris and feeling prideful due to that, he is looking like a
+  bull which is ready for a fight. It is also like
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) saying “all
+  of these are done by
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) for
+  me (to enjoy)”.
+</details>
+</details>
 </details>

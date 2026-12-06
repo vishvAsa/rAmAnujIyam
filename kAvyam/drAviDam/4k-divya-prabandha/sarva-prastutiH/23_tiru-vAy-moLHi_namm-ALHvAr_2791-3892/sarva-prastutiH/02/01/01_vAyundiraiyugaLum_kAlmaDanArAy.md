@@ -275,4 +275,141 @@ nalina nayana hAsodAra lIlekShitena ॥ ---bhAga. 10.90.15
 
 My dear friend kurari (osprey bird), it is now night, and Lord shrI kR^iShNa is sleeping. You yourself are not asleep or resting but are lamenting. Should I presume that you, like us, are affected by the smiling, liberal, playful glances of lotus-eyed kR^iShNa? If so, your heart is deeply pierced. Is that why you are showing these signs of sleepless lamentation?
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the first pAsuram, [parAnkuSa nAyaki (AzhwAr in feminine mood)](http://acharyas.koyil.org/index.php/nammazhwar/), looking at a crane which is single-mindedly waiting for its prey, thinks that it is in distress like herself and says “Alas! you too are suffering like this”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+In the first pAsuram,  meditating upon the union of [SrI mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) with [SrIman nArAyaNa](http://acharyas.koyil.org/index.php/sriman-narayanan/)n which is the cause of increased enjoyableness as highlighted previously in thiruvAimozhi 1.10.10 “*[maNiyai vAnavar kaNNanai](https://divyaprabandham.koyil.org/index.php/2015/10/thiruvaimozhi-1-10-11-maniyai-vanavar/)*” and becoming immersed in that experience, she sees a crane in her garden which is near the seashore and asks it “Did you also lose your heart to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)?”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+First pAsuram – Since those who are in separation seek out neydhal land (sea and seashore), [parAnkusa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) too reaches a garden on the seashore to cheer herself up while in distress of separation from [emperumAn.](http://acharyas.koyil.org/index.php/sriman-narayanan/) She notices a crane there. On seeing the white/pale complexion of the crane’s body, she thinks that the crane too has become pale due to the love-sickness in separation and tells it “Oh poor thing! You too have been caught in the matter of same [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) like I am and lost your heart to him”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vAyum – approaching closely  
+thirai – in the tide  
+ugaLum – carefully walking  
+kAnal – in the seashore  
+madam – majestic  
+nArAy – Oh crane!  
+Ayum – (sleepless) mother  
+amar ulagum – dhEva lOkam – celestial world (where sleep is nonexistent)  
+thunjilum – even if they sleep  
+nI – you  
+thunjAy – are not sleeping  
+Al – thus  
+nOyum – the pain/disease inside  
+payalaimaiyum – (which causes) the pale complexion due to love-sickness  
+mIdhUra – raising  
+emmE pOl – (being caught in dear one) like us  
+nIyum – you too  
+thirumAlAl – by [SrIman nArAyaNan](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is the consort of [SrI mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/)  
+nenjam – heart  
+kOtpattAyE – have been stolen?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh crane that carefully walks on the closely approaching tides! Even if those sleepless mother, dhEvas in dhEvalOkam (where there sleep is nonexistent) sleep, you are not sleeping. It seems that this is because you are in pain inside (due to separation) as a result of which your body has become pale, due to that love-sickness like us whose hearts have been stolen by [SrIman nArAyaNan](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *vAyum thirai ugaLum* – Even when great tides go over the head, the
+  crane does not leave the seashore until its prey is caught. This is
+  like those who are fully meditating upon
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  (who do not give up in any circumstance). Just as it is said in
+  [periya
+  thirumozhi](https://divyaprabandham.koyil.org/index.php/periya-thirumozhi/)
+  11.4.1, one who does not forget “*alaikadalnIr kuzhamba agadAdavOdi
+  agalvAnurinja mudhugil malaigaLai mIdhu koNdu varumInai*” (the fish
+  \[mathsyAvathAram\] which brings great mountains on its back in the
+  ocean with great tides), this crane too is not forgetting the fish it
+  preys for. As explained in srI bhAgavatham 10.20.15 “*girayO
+  varshadhArAbhihanyamAnA na vivyathu: abhibhUyamAnA
+  vyasanairyathAdhOkshajachEthasa:*” – even when great rains fall on a
+  mountain, the mountain stays fixed – this is similar to those who are
+  fixated on “sarvEsvaran is the protector” will stay strong and not
+  become caught in miseries of this world.
+- *kAnal madanArAy* – Oh crane that carefully walks into the tides! Like
+  the village-heads who wear auspicious pavithram (dharba grass),
+  perform yAgam etc., and pretend to be virtuous while harming others,
+  even if some lean fish pass by, you ignore them and wait for the best
+  prey.
+- *Ayum* – my ([parAnkusa
+  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s) mother who
+  has not slept since her birth worrying for my  well-being.
+- *amar ulagum thunjilum* – even if the nithyasUris (who never sleep)
+  sleep, you are not sleeping. Why is her mother sleepless? Initially,
+  she was sleepless thinking “we have to get her a fitting husband”;
+  subsequently, on seeing her suffer in separation from
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
+  she is sleepless. sIthA pirAtti said in srI rAmAyaNam ayOdhyA kANdam
+  119.36 “*pathisamyOgasulabham vayO dhrushtvA cha mE pithA \|
+  chinthArNavagatha:*” – my father became very worried thinking “Her age
+  is ripe that she should be married to a suitable groom and I am not
+  finding that suitable person”. Similarly, [parAnkusa
+  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s parents are
+  having sleepless nights in such worry. nithyasUris do not sleep since
+  their eye-lids never close and are always having the divine vision of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+- *nOyum payalaimaiyum* – the internal suffering and the impact of such
+  internal suffering on her body.
+- *mIdhUra* – Like poison spreading in the body, this paleness has
+  spread all over the body.
+- *emmE pOl* – I thought I was alone in this suffering but you are there
+  too. Like me, you are also tolerating the sorrow, insults etc., still
+  waiting for
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and
+  having pale complexion.
+- *nIyum* – you too who are so tender for not being able to handle the
+  suffering in separation. Are both of us unable to uphold the principle
+  explained in srI rAmAyaNam yudhdha kANdam 9.30 “*thath thasya
+  sadhrusam bhavEth*” (he coming over to lankA and rescuing me (without
+  any of my efforts) is the suitable action for srI rAma’s greatness).
+- *thirumAlAl nenjam kOtpattAyE* – Are you also suffering in your heart
+  and physically, by losing bodily complexion like me? Did you \[also\]
+  desire for “*mainthanai malarAL maNavALanai*” (the eternally youthful
+  husband of [SrI
+  mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/))
+  \[even after his being with [srI
+  mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) who
+  helps everyone to unite with him, how can he make us suffer like
+  this?\].
+- *nenjam kOtpattAyE* – You also lost your heart! Not just bodily
+  suffering – you are suffering in your heart too!
+</details>
+</details>
 </details>

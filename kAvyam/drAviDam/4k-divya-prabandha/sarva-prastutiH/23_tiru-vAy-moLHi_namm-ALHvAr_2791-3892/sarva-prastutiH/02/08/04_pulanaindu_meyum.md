@@ -1,7 +1,6 @@
 +++
 title = "०४ पुलनैन्दु मेयुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९८३ - ०४</summary>
 
 पुलऩैन्दुमेयुम् पॊऱियैन्दुनीक्कि,  
@@ -238,5 +237,120 @@ How He tortured and slew the Asuras, think it over.
 \(iii\) This abode of ours is the harrowing land of eternal miseries whereas the Heaven is just the opposite—the Eternal Land of absolute bliss. The Āḻvār does not subscribe to the doctrine of philosophy which conceives of ‘Mokṣa’, as but the mere disembodiment of the soul on emancipation from the cycle of births and deaths. His concept of ‘Mokṣa’ is the eternal joy of constant service unto the Lord, in the yonder heaven, with no tinge of the erstwhile sorrows, partaking of the bliss of unlimited dimensions, fresh and exquisite, every moment, flowing from the Lord who is an inexhaustible fountain of bliss.
 
 \(iv\) The Lord will destroy our sins and remove all impediment\* in the way of our union with Him, even as He tormented and destroyed the Asuras.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fourth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Oh ones who desire eternal goal of liberation in the form of unsurpassed happiness after giving up attachment to petty worldly pleasures! You take refuge of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)“.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “To attain [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) after being relieved from this samsAram (material realm), you immerse in the auspicious qualities of such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) always”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+In the fourth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Oh ones who desire for liberation after cutting off the ties in this material realm on meditating upon [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) of such nature! You immerse in his auspicious qualities”.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Fourth pAsuram. There was no defect in [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s supremacy \[as seen in previous pAsuram\]. Now, AzhwAr says “Oh ones who wish to attain a benefit which has no equal! See that you quickly accept him as refuge”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+pulan – visible matters  
+aindhum – in those five  
+mEyum – well-fitting  
+poRi –  like a trap which catches him  
+aindhum – from the five senses  
+nIngi – detaching  
+nalam – bliss  
+andhamilladhu – being unlimited  
+Or – distinct/unique  
+nAdu – in the abode  
+puguvIr – Oh the ones who desire to enter!  
+alamandhu – toiling  
+vIya – be destroyed  
+asurarai – demons  
+seRRAn – of the one who killed  
+mundhu – from the beginning  
+palam – being the result (due to its sweetness)  
+sIril – in the auspicious qualities  
+OvAdhE – always  
+padimin – be immersed
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh the ones who desire to be detached from the five sense organs (ears, skin, eyes, nose and tongue) which trap him ([AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)) completely in the five matters (sound, touch, vision, smell and taste) and to enter the abode of unlimited bliss! [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who killed the demons that were destroyed after toiling hard – you always be immersed in the auspicious qualities of such emperumAn which can be explained as the result (due to its sweetness) from the beginning.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *pulan …* – pulan aindhu means the five different matters (sound,
+  touch, vision, smell and taste) and poRi aindhu are the sense organs
+  (ears, skin, eyes, nose and tongue) which get trapped in those
+  matters; being detached from them. Rats etc are killed by keeping a
+  trap of certain fragrant substances; similarly the sense organs get
+  trapped in the matters and become finished – so the sense organs are
+  called trap. This implies that one is getting detached from being
+  attached to the sense organs which can only perceive visible
+  (physical) matters.
+- *nalam …* – Oh ones who desire to enter the abode where there is no
+  end of bliss/goodness!
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) being the
+  most authoritative person mercifully explains that there is a divine
+  abode which has endless bliss that is to be attained to discard the
+  philosophy which advocates “becoming void as liberation”.
+- *puguvIr* – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
+  says that our acceptance is the only qualification \[for liberation\].
+
+Even if there is a divine abode and if an [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) has the desire to enter that divine abode, if there are strong obstacles, how would one reach the divine abode?
+
+- *alamandhu vIya asuraraich cheRRAn* –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) asks “Is it
+  our job to remove the obstacles?”.
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  destroyed the demons so that they suffer and fall down \[Similarly, he
+  will remove our obstacles\].
+- *palamundhu sIril padimin* – You engage in his auspicious activities
+  which are enjoyable right from the beginning, viz., right when we
+  start pursuing them. This is explained in bhagavath gIthA 9.2 “…
+  *susukam karthumavyayam*” (imperishable and very joyful to perform) –
+  due to the object of meditation
+  ([bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)),
+  from the beginning, it is enjoyable to perform.
+- *OvAdhE* – There is no rule that one can come in contact with
+  sea/ocean only during special days (month beginning, paurNami
+  (full-moon day) etc) – try to engage in bhagavAn’s qualities always
+  without any distraction. It can also be said as
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) encouraging
+  others to engage in bhagavAn’s qualities continuously since he enjoyed
+  them very much. Just as it is said in periya thirumozhi 6.10.6 “*nAnum
+  sonnEn namarum uraimin*” (as I have recited, let my friends/relatives
+  also recite).
+</details>
 </details>
 </details>

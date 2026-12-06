@@ -1,7 +1,6 @@
 +++
 title = "०३ पूवैपैङ्गिळिहळ् पन्दु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४११ - ०३</summary>
 
 पूवै पैङ्गिळिगळ् पन्दु  
@@ -194,5 +193,186 @@ In Tirukkōḷūr. cool and fertile, with trembling lips red and tearful eyes.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The mother says: “Even in her childhood days, when one could expect her to play with toys, my daughter revelled in singing the Lord’s holy names. It is not as if she was devoid of the means of sustenance and had to go elsewhere, in search of it. I don’t know why she has at all gone to Tiruk kōḷūr”,
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from** [**thirukkurukaippirAn piLLAn**](http://acharyas.koyil.org/index.php/pillan/)**‘s introduction**
+
+No specific introduction.
+
+**Highlights from** [**nanjIyar**](http://acharyas.koyil.org/index.php/nanjiyar/)**‘s introduction**
+
+In the third pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says “How will she grieve when she nears thirukkOLUr?”.
+
+**Highlights from** [**vAdhi kEsari azhagiya maNavALa jIyar**](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)**‘s introduction**
+
+Subsequently, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says “How will parAnguSa nAyaki who considers recital of bhagavAn’s divine names to be as good as all the joy she acquires while playing with her beautiful objects such as mynA, ball etc, be grieving on not having her desires fulfilled after reaching thirukkOLUr?”.
+
+**Highlights from** [**periyavAchchAn piLLai**](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)**‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from** [**nampiLLai**](http://acharyas.koyil.org/index.php/nampillai/)**‘s introduction as documented by** [**vadakkuth thiruvIdhip piLLai**](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(objects used in play such as)  
+puvai – mynAs  
+pai – green  
+kiLigaL – parrots  
+pandhu – ball  
+thUdhai – small wooden pot  
+pU – to place the flowers  
+puttilgaL –  baskets  
+yAvaiyum – (to acquire the same joy which is acquired from) all these  
+thirumAl – SrIman nArAyaNan’s  
+thirunAmangaLE – divine names only  
+kUvi – reciting  
+ezhum – uplifting oneself through that  
+en – my  
+pAvai – daughter  
+ini – even after this joy of reciting the divine names is available \[here\]  
+thaN – cool  
+pazhanam – having water bodies  
+thirukkOzhUrkkE – to thirukkOLUr only  
+pOy – went
+
+(as he did not come out, welcome, see, converse and embrace to pacify her)  
+kOvai – like kOvai (a reddish) fruit  
+vAy – lips  
+thudippa – to tremble  
+mazhai – have lots of tears like rain  
+kaNNOdu – standing with eyes  
+en seyyum kolO – what will she do?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+My daughter who is uplifting herself only through the recital of [SrIman nArAyaNan](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s divine names in place of the joy acquired by the mynAs, green parrots, ball, small wooden pot and the baskets used to keep the flowers, even after this joy of reciting the divine names is available, only went to thirukkOLUr which is having cool water bodies; what will she do standing there with her trembling kOVai fruit like lips and the eyes which have lots of tears like rain?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from** [**thirukkurukaippirAn piLLAn**](http://acharyas.koyil.org/index.php/pillan/)**‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from** [**nanjIyar**](http://acharyas.koyil.org/index.php/nanjiyar/)**‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from** [**periyavAchchAn piLLai**](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)**‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from** [**nampiLLai**](http://acharyas.koyil.org/index.php/nampillai/)**‘s vyAkyAnam as documented by** [**vadakkuth thiruvIdhip piLLai**](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)
+
+- *pUvai* … – She who should be enjoying with playful things, is
+  sustaining herself with recital of the divine names, and has gone! Did
+  she have something else to sustain while she was here and go there to
+  sustain herself by him? Whatever bliss she should acquire with her
+  mynA etc, as said in [dhvaya mahA
+  manthram](http://ponnadi.blogspot.in/2015/12/rahasya-thrayam.html),
+  she acquired the same by reciting the divine names of Sriya:pathi
+  (SrIman nArAyaNan). \[Now, a few contrary opinions are rejected and to
+  confirm that the aforementioned principle is the actual meaning\].
+  peRRi asked nampiLLai – as said in \[the previous pAsuram\] “*Urum
+  nAdum ulagamum thannaip pOl*“, can we say that all the entities which
+  she uses in her play-time, are reciting
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  divine names? nampiLLai replied “That cannot be said since her
+  belongings include pandhu (ball), thUdhai (small pot) etc, which
+  cannot recite the names”. peRRi was satisfied with the explanation.
+  Can we say that she named them with emperumAn’s divine names and
+  called them? No, that will also not fit her great love for him as said
+  in the first pAsuram “*uNNum sORu parugu nIr thinnum veRRilaiyum*”
+  \[So the original explanation stands out as the correct one\].
+- *pUvai* … – After tasting the divine names, she would not like to see
+  her belongings which she uses in her play; this is similar to SrI
+  bharathAzhwAn becoming averse to seeing his own kingdom. The morning
+  after completing the final rites for dhaSaratha chakravarathi, SrI
+  bharathAzhwAn set out thinking “The citizens may think that I am also
+  in agreement with kaikEyi’s wrong-doings; I should announce that I
+  have no such defects”. While the whole ministry had come together
+  thinking “we have lost the emperor; the apt one to succeed has left
+  for the forest; now we should run the country with the help of the
+  remaining princes” and arranged for playing of auspicious drums and
+  musical instruments. On hearing this SrI bharathAzhwAn went through
+  the torment which [parAnguSa
+  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friend went
+  through on hearing the beating of the drums to announce the
+  groom-seeking event for parAngusa nAyaki as seen in thiruvAimozhi 8.9
+  “*karumANikka malai*“. SrI rAmAyaNam ayOdhyA kANdam SlOkams 82.10 and
+  82.12 are explained \[SrI bharathAzhwAn is addressing vaSishta\].
+  - *vilalApa sabhA madhyE –* He is not losing his svarUpam in seclusion
+    \[but in the grand assembly\]. SEshathvam (servitude) is his
+    svarupam \[true nature\]; they are trying to deprive him of that
+    true nature!
+  - *jagarhEcha* – Like those who are late for sandhyAvandhanam would be
+    reprimanded by the elders.
+  - *purOhitham* – While we are here to take care of our traditions \[of
+    elder son taking the throne\], it is amusing that you are trying to
+    change those traditions.
+  - *sabhA madhyE jagarhE* – He violated the principle mentioned in
+    Apasthamba dharmam “*niyamAthikramam rahasibOdhayEth*” (when
+    AchAryas commit mistakes intentionally or unintentionally, they must
+    be enquired humbly in private) since they lost their purOhithathvam
+    \[purOhitha means one who has a long term vision\].
+  - *rAjyam cha aham cha rAmasya* – When there are dependent entities,
+    can one of them rule over the other? If that is the case, let the
+    kingdom rule me.
+  - *dharmam vakthum ihArhasi* – In this world there are some who kill
+    their fathers or elder brothers to take over the kingdom; don’t
+    think that “I will be like that too”; know my nature and speak
+    accordingly.
+  - *katham dhaSarathAjjAthO bhavEth rAjyApahAraka:* – How will I, who
+    am born as the son of dhaSaratha who gave up his life on separation
+    of SrI rAma, think about taking over the kingdom? If I take over the
+    kingdom, which he gave up …
+  - *namasyAmi kruthAnjali:* – SrI bharathAzhwAn is atoning for having
+    to hear such inappropriate words from vaSishta.
+- *en pAvaiyE ini* – My daughter who was fully obedient to me, has now
+  left me. Also, explained as “my daughter who has natural femininity”.
+- *ini pOy* – She is already thinking that
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  gives her everything which is given by her play things. What more will
+  she get by going to thirukkOLUr?
+- *thaN pazhanath thirukkOLUrkkE –* To thirukkOLUr which has
+  invigorating water bodies.
+- *kOvai vAy thudippa* – To have her reddish fruit like lips tremble.
+  Her lips are twitching to tell him “You said you won’t leave but left
+  me; you said you will come but did not come; you left me alone in
+  separation; you waited until I arrived there and so on”.
+- *kOvai vAyth thudippa mazhaik kaNNodu* – The tears rolling down her
+  eyes are stopping her from revealing her mind! Being broken, due to
+  her tears, she could not reveal her mind. As said in SrI rAmAyaNam
+  ayOdhyA kANdam 99.38 “*ukthvAryEthi sakruth dhInam punar nOvAcha
+  kinchana*” (SrI bharathAzhwAn said in a meek voice “Arya” and remained
+  silent after that).
+- *en seyyum kolO* – She will not speak; won’t stop speaking; won’t stop
+  crying; what suffering is  she going through? We are fortunate to
+  witness her beautiful posture of enjoying his divine names giving up
+  us and others! But we are unfortunate not to witness her enjoying him.
+  The emotional reactions are not the same when meditating and directly
+  seeing; it is as said in nAnmugan thiruvandhAdhi 78 “*kAman udal koNda
+  thavaththARku umai uNarththa vaNdalambum thAralangal nIL mudiyAn than
+  peyarE kEttirundhu angAralangalAnamiyAl – kaNdu vaNanginArkku*”
+  (rudhra who burnt down manmatha was informed by his wife pArvathi
+  about
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  divine name; immediately upon hearing the divine names of emperumAn
+  who is wearing a tall crown which is decorated with a flower garland
+  which resounds the humming sound of beetles, he became immediately
+  charged emotionally; if we analyse this what will happen to those who
+  see and worship him directly?). The mother is saying “I have seen her
+  posture of being in separation but have not seen her posture after her
+  attaining him”.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०९ इदुवोपॊरुत्तम्? मिन्नाळिप्पडैयाय्\\!"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६१५ - ०९</summary>
 
 इदुवोपॊरुत्तम्? मिन्नाळिप्पडैयाय्\! एरुमिरुञ्जिरैप्पुळ्  
@@ -170,5 +169,119 @@ In Uttaramaturai (Mathurā), abounding in orchards fine.
 The Āḻvār is now revolving within his mind, what the Lord of wondrous deeds and auspicious traits, who, during His incarnation as Kṛṣṇa, took birth at Mathurā (in Uttara Pradesh) might be intending to do with him. Let alone what He did for the Pāṇḍavas, as against the Kauravas, how indeed does He mingle with Garuḍa, who (as Āḷavantār puts it, in Śloka 41 of his Stotra Ratna) is said to fulfil several rolas, as servant, friend, vehicle (carrier), seat, banner, canopy and fan! Does the Lord really take all this service from Garuḍa or does He keep him also at a distance, as is the case with the Āḻvār? If the Lord so wills, He could come down to the Āḻvār, mounted on Garuḍa. Perhaps, even Garuḍa is not pressed into service, by the Lord, these days! And then, the discus could have jolly well been commissioned by the Lord, to cut out all those impediments, which operate as a bar to the Āḻvār’s union with Him and yet, if He has not done so, that only means. His relationship with the discus is no better than that which subsists between Him and the Āḻvār.
 
 The Āḻvār is now left a-guessing what precisely the Lord’s intentions might be, with regard to him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the ninth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “krishNa who has amazing qualities, mercifully descended to SrI mathurA to eliminate the sufferings of everyone fully; what is such krishNa mercifully thinking to do for me who is suffering after desiring to see him?”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+“min – having radiance as ornament  
+Azhi – thiruvAzhi (divine chakra)  
+padaiyAy – Oh one who is having as weapon!  
+ERum – as vehicle  
+iru – huge  
+siRai – having wings  
+puL adhuvE – periya thiruvadi (garudAzhwAr) himself  
+kodi A – as flag  
+uyarththAnE – one who hoisted!  
+idhuvO – is this  
+poruththam – befitting (even with them)?”  
+enRu enRu – saying repeatedly in this manner  
+Engi – sobbing  
+azhudhakkAl – while crying  
+i – this  
+mA gyAlam – the vast earth’s  
+poRai – burden  
+thIppAn – to eliminate  
+madhu – honey  
+vAr – flowing  
+sOlai – having garden  
+uththara madhurai – in vadamadhurai (SrI mathurA of the north)  
+piRandha – descended manifesting his sarvESvarathva (supremacy)  
+mAyan – amazing personality
+
+(is he thinking to arrive here to stop my tears? is he thinking I will just keep crying?)  
+edhuvEyAga – in what way  
+karudhum – is he mercifully thinking?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+As I am saying repeatedly “Oh one who is having divine chakra which has radiance as its ornament, as a weapon! Oh one who hoisted periya thiruvadi, who is your vehicle with huge wings, as your flag! Is this befitting?” and while sobbing and crying, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), the amazing personality, descended into SrI mathurA which is having garden with flowing honey, to eliminate the burden of the vast earth. In what way is emperumAn mercifully thinking?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *idhuvO poruththam* –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) seeing that
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) has
+  still not showed up even after calling out in this manner, rolls his
+  eyes and again says “*idhuvO poruththam*” (is this befitting your
+  nature?)
+- *min Azhip padaiyAy* – Oh one who is having the divine chakra which
+  destroys the enemies of the devotees and which resembles lightning in
+  a cloud! Could you not eliminate my hurdles using that divine chakra?
+- *ERum …* – Oh one who hoisted on his own vehicle, the garuda bird
+  which has rising wings as his flag! Is he not the one who engages his
+  devotees in all types of services?
+- *enRu enRu Engi azhudhakkAl* – if I keep sobbing and crying throughout
+  this pAsuram
+- *edhuvEyAgak karudhum kol* -Is he thinking to present himself for this
+  crying out? Or is he thinking that I will keep crying out? Alternative
+  explanation – How is his divine heart feeling hurt for this crying
+  out?
+- *immA gyAlam poRai thIrppAn* – To eliminate the burden of this vast
+  earth.
+- *madhu vAr sOlai* – Having garden which has flowing honey.
+- *uththara madhurai* – Oh one who took birth amidst the enemies such as
+  kamsa et al in SrI mathurA of the north! Oh one who remained in the
+  womb and took birth as said in SrI rAmAyaNam bAla kANdam 18.10
+  “*thathaScha dhvAdhaSE mAsE*” (subsequently, on the twelfth month of
+  chaithra, SrI rAma took birth) instead of AvirbhAvam (appearing
+  spontaneously)!
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying –
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) has
+  the nature of descending as one amongst the humans to eliminate the
+  enemies of his devotees having *bhUbhAra nirasanam* (eliminating the
+  burden of the earth) as the reason. What is such emperumAn thinking
+  for my crying out?
+</details>
 </details>
 </details>

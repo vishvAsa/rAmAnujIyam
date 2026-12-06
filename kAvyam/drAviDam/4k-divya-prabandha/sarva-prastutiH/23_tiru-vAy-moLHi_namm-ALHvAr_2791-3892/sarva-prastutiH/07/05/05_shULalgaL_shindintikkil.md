@@ -1,7 +1,6 @@
 +++
 title = "०५ शूळल्गळ् शिन्दिन्तिक्किल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५०१ - ०५</summary>
 
 शूळल्गळ् शिन्दिन्तिक्किल् मायन्कळलन्रिच्चूळ्वरो?  
@@ -160,5 +159,136 @@ As the Great Boar, on His tooth unique, well in tact?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Once we get to know the Lord’s grace galore and ponder over it, the manner in which He created the worlds and later, preserved them from being swept off by the deep waters of the Deluge, does it not behove us to look upon Him as our Sole Refuge? When He forked the Earth out, effortlessly on His long tusk, bent and protruding, it looked like a blue gem, at one end of the tooth. It was indeed the Lord’s extra-ordinary grace that induced Him to assume a Form out of all proportion to the actual needs, like unto a generous host out to feed a bare forty persons, cooking for a hundred.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fifth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is meditating upon the great quality of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who assumed the form of an animal \[boar\] as per the need and saved the earth instead of abandoning it thinking “let me create a new universe like this”,  when the universe, created by him, was consumed by deluge.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains the incident of SrI varAha, who is the friend-in-need, who transformed himself to save the earth, beyond recreating the universe after deluge.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+peru – boundless  
+punal than uL – in the ocean \[water\] of deluge  
+Azha – deep at the shell of the universe  
+azhundhiya – submerged  
+gyAlaththai – earth  
+thAzhap padAmal – not to lose its form, due to the delay in time  
+than pAl – a small area in his divine form  
+Or kOttidai – on the tusk
+
+(without my request, out of his own divine desire)  
+koNda – (dug it out and) kept  
+kEzhal – SrI varAha as said in “*kOla varAham*” (beautiful boar)  
+thiru – beautiful  
+uru – form  
+AyiRRu – one who is having  
+kEttum – even after hearing through vEdham, ithihAsa, purANa etc  
+uNarndhum – even after meditating upon  
+sUzhalgaL –  noble paths which will be the means for salvation  
+sindhikkil – when thinking to analyse  
+mAyan – the one with the varAha form, who performs amazing acts (as said in thiruviruththam 99 “*gyAnap pirAnai allAl illai nAn kaNda nalladhuvE*“, helping during the danger of deluge and also the one who uplifts us from the ocean of samsAra)  
+kazhal – divine feet  
+anRi – other than  
+sUzhvarO – will consider as refuge?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) appeared in the beautiful form of SrI varAha as said in “*kOla varAham*“, dug out the earth, not to lose its form due to the delay in time, which went deep down to the shell of the universe, being submerged in the boundless ocean of deluge, with his tusk which is a small area in his divine form and kept it there. Even after hearing about this through vEdham, ithihAsa, purANa etc and even after mediating upon the noble paths which will be the means for salvation, when thinking to analyse, will one consider as refuge anything other than the divine feet of the one with the varAha form, who performs amazing acts?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *sUzhalgaL sindhikkil* – When thinking about the means to eliminate
+  self-dependence and to be uplifted. \[Alternative explanation\] When
+  thinking about the means to fulfil one’s desires.
+
+(There are many upAyams (means), but for an adiyAn (servitor), the scope is limited to adi \[his thiruvadigaL – divine feet\])
+
+- *mAyan kazhal anRich chUzhvarO* – When all the entities to be
+  protected are together \[in a helpless state\],
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  will ignore about caring for himself and will focus on protecting
+  others. Will they seek as refuge anything other than such emperumAn’s
+  divine feet?
+- *Azhap perum punal than uL azhundhiya gyAlaththai* – Saying “earth
+  being submerged in deep ocean”, “deeply submerged in the vast ocean”.
+- *azhundhiya gyAlaththai* – The earth which went and got stuck to the
+  wall of the universe.
+- *thAzhap padAmal* – not to hit the ocean bed; not to lose its form.
+  After having submerged inside and losing some portions, not desiring
+  to lose the existence itself.
+- *than pAl oru kOttidaith thAn koNda* – One who kept the expansive
+  universe on his tusk like a blue gem; placing the earth in a small
+  area on his tusk. Just as a generous person will cook for hundred
+  persons while desiring to feed only forty persons, the tusk is so
+  great that it is much larger than what is to be protected; instead of
+  protecting through someone else,
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  protected the earth himself.
+- *thAn koNda* – It was not done by him as a result of a prayer from the
+  earth which was losing its portions \[done by him on his own desire\].
+- *kEzhal thiru uru AyiRRu* – The form emperumAn assumed to cause
+  disrepute to himself, became so beautiful that one has to ward-off
+  evil eyes. As emperumAn cares less for his appearance for the
+  protection of his devotees, that itself gives him more radiance; as
+  said in nAchchiyAr thirumozhi 11.8 “*mAnam ilAp panRiyAm thEsu*”
+  (radiance due to his assuming the form of a humble pig). “*mAsudambil
+  nIr vArA*” (muddy water dripping from his dirty form) – assuming a
+  form, where all the dirt is on his body. “*mAnam ilAp panRiyAm”* – his
+  supremacy is not even visible slightly.
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  having such internal emotions that when other pigs get closer to him,
+  and smell him, they become convinced that “this is one among our
+  herd”. When mArIcha assumed the form of the mystical deer, other deer
+  which smelt it, ran away sensing the demoniac smell. “*panRiyAm
+  thEsudaiya dhEvar*” – Had he not assumed this form, he would have lost
+  all the hard earned radiance/fame. The greatness of lowering himself
+  which is greater than presenting himself for the nithyasUris in
+  paramapadham.
+- *kEttum uNarndhumE* – Will those who analyse the means, by hearing and
+  meditating, surrender unto anything other than the divine feet of
+  mAyan (amazing
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/))?
+  In comparison to giving up his own divine form and assuming a lowly
+  form, to save the earth which was consumed by deluge, is the act of
+  creating the universe with his divine vow, without minimising any of
+  his qualities such as being the cause of the universe etc, a match?
+</details>
 </details>
 </details>

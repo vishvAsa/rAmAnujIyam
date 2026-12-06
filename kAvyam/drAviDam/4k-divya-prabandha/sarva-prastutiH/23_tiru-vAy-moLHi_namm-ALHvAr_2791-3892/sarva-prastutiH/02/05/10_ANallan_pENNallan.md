@@ -252,4 +252,150 @@ niShedha-sheSho jayatAd asheShaH ॥ ---shrImadbhAgavatam 8.3.24
 
 [[P76]] ‘He is neither demigod nor demon, neither human nor bird nor beast. He is not woman, man or neuter, nor is He an animal. He is not a material quality, a furtive activity, a manifestation or nonmanifestation. He is the last word in the discrimination of "not this, or not that," and He is unlimited. All glories to the Supreme Personality of Godhead’. The Supreme Bliss! - namperumAL and shrIranganAcciyAr serti utsavam - shrIrangam Thanks: shrI N Santhanagopalan
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the tenth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) highlights [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s distinct nature which is different from all entities such as male, female, gender-less individuals and says that he cannot speak about the bonding of such emperumAn with him.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that it is very difficult to explain [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s nature.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+In the tenth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “even if I can speak about his greatness, I cannot speak about such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) uniting with me”.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Tenth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “It is very difficult to speak about the nature of emperumAn who united with me”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+AN – male  
+allan – not being  
+peN – female  
+allan – not being  
+allA – useless  
+aliyum – gender-less  
+allan – not being  
+kANalum – to be seen (using the pramANams that show them)  
+AgAn – unable  
+uLan allan – does not exist (for those who are unfavourable)  
+illai allan – exists – he is not void (for those who are favourable)  
+pENum – when being devoted (as devotees)  
+kAl – at times  
+pENum – desired (by those)  
+uru Agum – assuming a form  
+allanum Ay – (for those who don’t have such desire) he will not manifest his form  
+em pemmAnai – my master  
+kURudhal – while explaining (me who has seen this nature of him as shown by him)  
+peridhu – very  
+kONai udaiththu – difficult
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+He is unlike male; he is unlike female; He is unlike the gender-less individuals who are not of any use \[in the context of procreation\]. He is also unable to be seen (using the pramANams/tools such as eyes that show these differences such as male, female and so on); He does not exist (for those who are unfavourable). He exists and is not void (for those who are favourable); for those devotees who desire to see him in specific forms, he assumes those forms; for those others (who don’t desire to see him) he will not manifest his form; While \[I am\] explaining about my master \[who showed his such nature to me\], I feel great difficulty in doing so due to these aforementioned reasons.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *AN allan …* – He is unlike the worldly men; similarly he unlike the
+  worldly women; he is unlike the gender-less individuals who are not of
+  any use. This is explained in rig vEdham AraNyam 2.2 “*nainam vAchA
+  sthriyam bruvannainamasthrIpumAn bruvan \| pumAmsam na bruvannainam
+  vadhan vadhathi kaSchana \|\| a ithi brahma \|\|*” (A man who explains
+  this
+  [paramAthmA](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
+  cannot explain him in feminine terms. He cannot explain paramAthmA as
+  gender-less individual who is different from male and female. He
+  cannot explain paramAthmA in masculine terms; in this manner,
+  [parabrahmam
+  (bhagavAn)](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  is identified as “a” (akAram)). This is also explained in SrI
+  bhAgavatham 8.3.24 “*sa vai na dhEvAsuramarthyathiryangna sthrI na
+  shaNdO na pumAnna janthu: \| nAyam guNa: karma na sanna
+  chAsannishEdhaSEshO jayathAdhaSEsha: \|\|*” (That
+  [paramAthmA](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  is not present as dhEva (celestial beings), asura (demoniac beings),
+  marthya (human beings), thiryang (animals); He is not present as a
+  woman; he is not present as a gender-less individual; he is not
+  present as any other object outside these three types (male, female
+  and gender-less). He is not present as a quality; he is not present as
+  an activity. He is not sath
+  ([jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  \[who does not change but\] whose knowledge can reduce); he is not
+  present as asath
+  ([achEthanam](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/)
+  – matter which itself transforms). That
+  [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  who is different from all these aforementioned entities and who is
+  also present as everything due to his immense potency, has to appear
+  for my liberation). When
+  [bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/) was
+  thus explaining, a thamizhan (a person who is proficient in thamizh
+  language) questioned “jIyA (Oh great personality)! if he is not like
+  any of the 3 types (male, female, gender-less) which are seen in this
+  world, is he SUnyam (void – non-existing)?”.
+  [bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/)
+  mercifully replied “Oh son! you seem to be ignorant about the grammar
+  in the word construction of the pAsuram.
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is not
+  saying ‘*AN allan* (He is not a man), *peN allaL* (She is not a
+  woman), *allA aliyum alladhu* (It is not a gender-less entity)’; Since
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
+  ‘*allan, allan, allan*‘ (all of which indicate masculine nature) –
+  here, the word purushOththaman (best among men – supreme man) is
+  indicated. isn’t it?”. By saying “*AN allan peN allan …*“,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) establishes
+  that bhagavAn is neither like some other entity within each type (not
+  like any other male) nor is he like another type (not like another
+  female).
+- *kANalum AgAn* – He cannot be understood through the pramANams (tools
+  – eyes etc) which make us see these differences such as male, female
+  etc. This also establishes that there is no equality between the tools
+  that show him and these other aspects.
+- *uLan allan* – for those who have not surrendered unto him – he is not
+  existing.
+- *illai allan* – for those who have surrendered unto him – he is not
+  void. This is explained further.
+- *pENum kAl pENum uru Agum* – When some one prays to him “Please take
+  birth as our son”, he does so and says “… *sapalam dhEvi sajjAtham
+  jAthOham yath thavOdharAth*” (As prayed by you desiring for a son
+  previously, Oh mother dhEvaki! That desire has been fulfilled for you
+  now; by that reason I have been born through your womb). Also
+  explained as – when someone desires for him, he will appear in a
+  manner that those who prayed for him will have to carefully protect
+  him or take care of him.
+- *allanum Am* – Even when he makes himself available like this, those
+  unfavourable persons such as SisupAla will not be able to
+  understand/approach him.
+- *kONai peridhu …* – To speak about
+  [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  nature of revealing so much to me, is very difficult.
+</details>
+</details>
 </details>

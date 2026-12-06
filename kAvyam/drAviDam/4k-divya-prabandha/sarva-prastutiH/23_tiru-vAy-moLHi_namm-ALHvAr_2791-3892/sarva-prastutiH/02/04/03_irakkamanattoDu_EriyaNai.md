@@ -246,6 +246,102 @@ Oh, what can I do for her?
 
 This daughter of mine is in extreme distress. Earlier, she resembled the hardened lacquer slowly melting, and now resembles the fast-melting wax held near the fire. But You continue without any sympathy towards her condition. What is there that I can do to deal with You, who destroyed the city of shrI la'nka that was ruled by the rAkShasa by name rAvaNa? In this third pAsuram of this tiruvAimozhi, AzhvAr makes one more well-known reference to BhagavAn's guNam of His 'vyakta kIrti' of 'vyasana nirasanam' or His well-established trait of removing the distress of His devotees, the instance of His destroying rAvaNa who was causing unbearable distress to the sages and other devotees of the Lord. SvAmi deshikan captures the trait of BhagavAn sung in this pAsuram with the words 'kShipta la'nkam' - arakkan ila'nkai seRRIrukku' - One who destroyed la'nkA of rAvaNa. (kShipta - eliminating). BhagavAn not only did not stop with eliminating rAvaNa, but He eliminated all the bad rAkShasa-s in lan'ka (ila'nkai seRRIrukku, not just 'arakkan seRRIrukku'). - such is the extent of His concern for the protection of His devotees.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the third pAsuram – [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother is saying helplessly “My daughter desired you thinking about the acts you did towards King SrI janaka’s divine daughter and is suffering due to that; still you are not helping her; what can I do?”
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says “You who destroyed rAvaNa and lankA for sIthA pirAtti are not helping my daughter; what can be done?”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Third pAsuram – [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says “Today, you have decided not to show your mercy to my daughter; but why did you spend sleepless nights, crossed over the sea and do such acts (like destroying lankA etc) then (as [SrI rAma](http://acharyas.koyil.org/index.php/sriman-narayanan/))?”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+irakkam – filled with sorrow  
+manaththOdu – having such heart  
+ivaL – she  
+arakkum – sealing lacquer (a type of wax) – firm  
+mezhugum – soft wax  
+eri aNai okkum – just like they (firm and soft wax) will melt when contacted with fire, she lost her chastity and shyness  
+irakkam ileer – you are not manifesting your mercy  
+idhaRku – for this  
+arakkan – rAkshasa named rAvaNa’s  
+ilangai – lankA  
+seRRirukku – you who destroyed  
+en – what  
+seygEn – (I) will do?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Having a heart filled with sorrow, she lost her chastity and shyness (after uniting with you) like firm or soft wax will melt when contacted with fire; but you who destroyed lankA, belonging to a rAkshasa named rAvaNa, are not manifesting your mercy; what will I do for this?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *irakkam* … – irakkam means melting of heart, attachment, friendship;
+  having a weak heart, she melted like firm/soft wax in contact with
+  fire. piLLai thirunaRaiyUr araiyar explains Firm wax as an adjective
+  to her heart and soft wax as an adjective to her.
+  [bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/)
+  explains both firm and soft wax as adjectives to her since her heart
+  is in her control also. As said in SrI rAmAyaNam bAla kANdam 1.18
+  “*vishNunA sadhruSO vIryE…*” (He is like
+  [vishNu](http://acharyas.koyil.org/index.php/sriman-narayanan/) in
+  valour, like moon to be a treat to the eyes – Each aspect of SrI rAma
+  has one example), there can be many examples for her situation (this
+  is explanation for bhattar’s view). Wax will disappear when placed in
+  fire; it will become hard when taken away from fire and will melt when
+  in proximity of fire. She can neither die (and be relieved) nor can
+  sustain herself – you are torturing her like this – this is her state.
+- *irakkam ezhIr* – Are we asking you to also melt like her? You are not
+  even showing mercy towards those who are suffering. She is with a
+  suffering heart; your compassion is not manifesting; if you are not
+  showing mercy, at least give her a heart like yours (which does not
+  have any attachment).
+- *idhaRku en seygEn* – Can there be any means other than your mercy for
+  this goal?
+- *en seygEn* – Can I make you show mercy to her? Can I make her not
+  long for you?
+- *arakkan ilangai seRRirukkE* – If you don’t have mercy, why did you
+  perform an act which developed her attachment towards you? She became
+  attached to you thinking “Would one who helped his beloved, not help
+  me too?” She misunderstood your act (as if it were your genuine help
+  to a dear one) like someone misunderstanding the marks of a worm to be
+  writing and thus became very agonised.
+</details>
+</details>
 </details>
 
 दुगुड तुम्बिद मनस्सिनिन्द कूडिद, बॆङ्कियॊडनॆ सम्बन्धिसिद अरगन्नू मेणवन्नू होलुव इवळ विषयदल्लि करुणॆ इल्लदवरागिद्दीरि\! इदक्कॆ एनु माडलि? राक्षसन लङ्कापट्टणवन्नु नाशपडिसिद निमगे\! 

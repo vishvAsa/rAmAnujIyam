@@ -1,7 +1,6 @@
 +++
 title = "०४ कळ्ळविळ्तामरैक्कण् कण्णने\\!"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५३३ - ०४</summary>
 
 कळ्ळविळ्तामरैक्कण् कण्णने\! ऎनक्कुऒन्रु अरुळाय्  
@@ -173,5 +172,144 @@ What are the plans up Your sleeves indeed?
 \(i\) The Āḻvār seems to question the Lord whether even He has to indulge in this kind of contemplation, despite His omni- science and omnipotence and seeks clarification from Him as to what precisely He means to hit upon, as a result of such deep thinking in a state of Yoga-nidhrā (the highest form of activity).
 
 \(ii\) The sentient beings (the Jīvas) do not change at all, only the material outer cloak, the body changes; on the other hand, the non-sentient things are ephemeral, in the sense that they undergo frequent changes of state. The Lord is the great ordainer of both the species. Innumerable indeed are the Jivas, each one with its own propensities, accumulated wisdom and load of ‘Karma’ (deeds good and bad), unless the Jiva is God-bent, the Lord cannot possibly pull it up and naturally He keeps pondering over the ways and means of resuscitation of the Jivas.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fourth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains how [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is having nithya (eternal) and anithya (transient) entities as his wealth.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You are having lotus eyes which reveal your enjoyability in the form of supremacy and simplicity, and you are having eternal and transient entities as your wealth; how do you meditate about the protection of such entities?”
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kaL – honey  
+avizh – sprouting  
+athAmarai – like fresh lotus flower  
+kaN – having divine eyes  
+kaNNanE – Oh krishNa!  
+enakku – for me
+
+(the means of protection which you are contemplating)  
+onRu – one  
+aruLAy – you should mercifully tell;  
+uLLadhum – being eternal (due to being nithyam) \[chith (sentient beings)\]  
+illadhumAy – being transient (due to having forms which keep changing) \[achith (insentient objects)\]  
+ulappillanavAy – being innumerable  
+viyavAy – having entities which have differences, as your prakAra (form)
+
+(to protect all these chEthanas and achEthanas)  
+veLLam – fully  
+thadam – having space  
+kadal uL – in milk ocean  
+vidam – spitting out poison (being invincible by enemies)  
+nAgaNai mEl – on the mattress called thiruvananthAzhwAn  
+maruvi – fitting well  
+uLLam – in your divine heart  
+pal – many types  
+yOgu – thoughts for protection  
+seydhi – contemplating;  
+ivai – these  
+enna – what  
+upAyangaL – means!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh krishNa who is having divine eyes which appear like fresh lotus flowers which sprout honey! you should mercifully tell me one thing; you are having innumerable eternal and transient entities which have differences, as your prakAra; you are contemplating many types of thoughts in your divine heart for the protection of such entities, while fitting well on the mattress called thiruvananthAzhwAn who is spitting out poison, in the fully, spacious milk ocean; what means are you contemplating! I am not sure about what is going on in your divine heart. Are you thinking to incarnate? Are you thinking about how to eliminate the hurdles? Are you thinking about how to fulfil the desires \[of such entities\]? Are you thinking about uniting with your devotees? Are you thinking to become victorious? You should firmly and mercifully explain which is the one that you are thinking about.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kaL avizh …* – Oh one who is having divine eyes which resemble
+  freshly blossomed lotus flower and who is obedient!
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  wealth is attractive to AzhwAr just as his divine eyes. Alternative
+  explanation – just as his divine eyes is hurting AzhwAr, experiencing
+  his wealth too is causing hurt. What is causing hurt here? When one
+  has a doubt due to lack of clarity on a particular subject, one will
+  be distressed, and that would cause hurt. piLLAn explains “AzhwAr is
+  reminiscing what he said in previous decad ‘*sUzhavum thAmarai nAL
+  malar pOl vandhu thOnRum*‘ (They came and appeared like fresh lotus
+  flower which is surrounding everywhere)”. Hearing this nanjIyar
+  mercifully said “it will be nice if this too is similar to the
+  experience AzhwAr had previously; but this being in a different taste,
+  as the context here is AzhwAr being awakened from his previous
+  bewilderment, that principle will not fit here”.
+- *uLLadhum …* – Being the controller for the innumerable AthmAs (souls)
+  which are said as existing \[sath\] and the variegated achith (matter)
+  which are said as non-existing \[asath\]. As said in SrIvishNu purANam
+  2.13.96 “*yaththu kAlAntharENApi nAnya samgyAm upaithi vai \|
+  pariNAmAdhi sambhUthAm thath vasthu nrupathachcha kim \|\|*” (Oh king!
+  That which has no changes such as growth or shrinkage, is called
+  vasthu; you analyse about that), since achith is transitory it can be
+  said as non-existing; and since AthmA is always singular in form, it
+  is said as existing.
+- *veLLath thadam kadal uL …* – In milk ocean, fitting well on
+  thiruvananthAzhwAn who is spitting poison to stop unfavourable ones
+  from getting close. AdhiSEsha would have his fear placed in
+  inappropriate place \[where there is no reason for fear\] and spit
+  poison as said in [nAnmugan thiruvandhAdhi
+  10](https://divyaprabandham.koyil.org/index.php/2018/06/nanmugan-thiruvandhadhi-10/)
+  “*AngAravaram adhu kEttu azhal umizhum – pUngAr aravaNaiyAn*”
+  ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  has the furious AdhiSEshan as his mattress, who is spitting fire on
+  hearing the praises of brahmA et al during thrivikrama avathAram,
+  mistaking it to be an army of attackers).
+- *uLLap pal yOgu seydhi* – You are having many thoughts in your divine
+  mind for our protection. Just as there are so many different chEthanas
+  (AthmAs), his thoughts are also so variegated and vast. How is this
+  fitting with the preceding and succeeding sections \[this is related
+  to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  being upAyam, while rest of the pAsuram, decad is focussed on AzhwAr
+  enjoying emperumAn’s wealth\]? achith, being transitory, should be
+  given up; AthmA \[chith\], being singular in nature, should be
+  pursued; ISvara would be the controller for both achith and chith;
+  such emperumAn thinks “This chEthana has karma which he performs and
+  has his own desires; unless he develops desire to reach me, he will
+  not have the means to reach me; as he does not have that, what shall
+  be done” and is resting there, thinking about the means to uplift him
+  thinking “what shall we do to make him reach me, while he does not
+  have the desire and does not say as in thiruviruththam 1 ‘inninRa
+  nIrmai ini yAm uRAmai’ (I cannot bear this lowly life)” as if he said
+  that.
+- *ivai enna upAyangaLE* – As the chEthanas are many, their protection
+  will also be in many forms; and since
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  sarvagya (omniscient) he will know all such means; what \[amazing\]
+  means are these!
+</details>
 </details>
 </details>

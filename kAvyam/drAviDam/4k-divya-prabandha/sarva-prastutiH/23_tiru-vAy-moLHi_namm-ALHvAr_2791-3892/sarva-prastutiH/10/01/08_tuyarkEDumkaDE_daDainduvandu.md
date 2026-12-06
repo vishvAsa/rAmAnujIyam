@@ -1,7 +1,6 @@
 +++
 title = "०८ तुयर्कॆडुम्कडॆ दडैन्दुवन्दु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७९० - ०८</summary>
 
 तुयर्कॆडुम्कडॆ दडैन्दुवन्दु अडियवर्\! तॊळुमिन्  
@@ -167,5 +166,163 @@ Our Sire Who dwells in Tirumōkūr, with stately gardens and lovely ponds.
 feet, looking like the red lotus in fresh bloom. Śrī Rāma, the valiant son of King Daśaratha, is figuratively likened to a tank studded with blue gems (sapphire), the hot bed of destruction of the dastardly Rākṣasas. Tanks are beneficial to those who seek to bathe therein or slake their thirst. There are, however, some who fall into them and commit suicide. It is significant that the Lord did not, on His own, destroy the Asuras and Rākṣasas but they courted disaster and met their ignominious end at the hands of the Lord, like unto the winged caterpillars rushing to the burning lamps and getting roasted to death, in large numbers.
 
 \(ii\) If the Lord earned a thousand names by. virtue of His benevolence, so did the Rākṣasas too, by dint of their cruelty, such as “Yajña Śatru”, “Brahma Śatru” etc.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the eighth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “As we surrender unto the masculine son of dhaSaratha, who is mercifully standing in thirumOgUr, all our sorrows will go”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+uyar koL – tall  
+sOlai – gardens  
+oN – distinguished  
+thadam – ponds  
+aNi – having as decoration  
+oLi – shining due to that  
+thirumOgUr – in thirumOgUr
+
+(acquire by tormenting the \[residents of the\] universe)  
+Ayiram – countless  
+peyargaL udaiya – having honorary titles/names  
+val – very strong  
+arakkar – rAkshasas
+
+(due to not taking shelter properly like vibhIshaNa et al)  
+pukku azhundha – to enter and drown  
+dhayaradhan peRRa – sired by dhaSaratha
+
+(one which eliminates poison and also appears like an ornament)  
+maradhaga maNi – having dark complexion like an emerald gem  
+thadaththinai – pond  
+adiyavar – all of you who are as said in SrI rAmAyaNam kishkindhA kANdam 4.12 “*guNairdhAsyam upAgatha:*” (I am serving him, being overwhelmed by his qualities says lakshmaNa about SrI rAma)  
+vandhu adaindhu – reaching here  
+thozhumin – worship him.  
+thuyar – your sorrows, without your effort  
+kadidhu – immediately  
+kedum – will be destroyed.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn, who is in thirumOgUr which has tall gardens and distinguished ponds as decoration and is shining due to that, who was sired by dhaSaratha, is like a pond having complexion of emerald gem, to drown the very strong rAkshasas who are having countless honorary titles/names; all of you who are as said in SrI rAmAyaNam kishkindhA kANdam 4.12 “*guNairdhAsyam upAgatha:*”, reach here and worship him. Your sorrows, will be immediately destroyed, without your effort. The example of maradhaga gem which eliminates poison and is also an ornament, implies emperumAn being the eliminator of enemies and being the refuge for devotees.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *thuyar kedum kadidhu* – Our sorrows will immediately go away, even we
+  don’t desire for that.
+- *adaindhu vandhu* – vandhu adaindhu – coming here and reaching.
+- *adiyavar thozhumin* – You who are suffering thinking that there is no
+  companion for the \[final\] journey, please take shelter and worship
+  him.
+- *uyar …* – thirumOgUr which has the shine based on the decoration of
+  tall gardens and beautiful ponds. When we see the garden, it will
+  remind us of his beautiful form. When we see the ponds, it will remind
+  us of how he eliminates our fatigue. He is said to be coming
+  \[walking\] like a fragrant pond as said in [thiruvAimozhi
+  8.5.1](https://divyaprabandham.koyil.org/index.php/2019/03/thiruvaimozhi-8-5-1-mayak-kuththa/)
+  “*vAsath thadam pOl varuvAn*“.
+- *peyargaL Ayiram udaiya* – Just as ISvara acquired many names by
+  protecting others, these rAkshasas acquired many names by harming
+  others; “yagyaSathru” (enemy of fire sacrifice), “brahmaSathru” (enemy
+  of brAhmaNa) etc are some of their names.
+- *val arakkar pukku azhundha* – To drown the greatly prideful
+  rAkshasas.
+- *dhayaradhan …* – Reach and surrender unto the son of dhaSaratha
+  chakravarthy, who is like a pond which resembles blue gem. emperumAn
+  protects the favourable ones as said in “*badhi tharu maru vApI
+  vArivath sarva bhOgyam*” (one who is pleasing to the trees enroute,
+  water in dry lands and all) and destroys the unfavourable ones as said
+  in SrI rAmAyaNam yudhdha kANdam 14.20 “*kAkuthstha pAthAlamukE
+  pathansa:*” (rAvaNa who enters into the fire of SrI rAma). Isn’t he
+  the one who guides even a bird \[to mOksham\] as said in SrI rAmAyaNam
+  AraNya kANdam 68.30 “*mayAthvam samanugyAthO gachcha lOkAn
+  anuththamAn*” (With my permission, you shall reach the highest abode).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Eighth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “As we surrender unto the masculine son of dhaSaratha, who is mercifully standing in thirumOgUr, all our sorrows will go”.
+
+*thuyar kedum kadidhadaindhu vandhu adiyavar! thozhumin*  
+*uyar koL sOlai oN thada maNi oLi thirumOgUr*  
+*peyargaL Ayiram udaiya vallarakkar pukkazhundhath*  
+*dhayaradhan peRRa maradhaga maNith thadaththinaiyE*
+
+emperumAn, who is in thirumOgUr which has tall gardens and distinguished ponds as decoration and is shining due to that, who was sired by dhaSaratha, is like a pond having complexion of emerald gem, to drown the very strong rAkshasas who are having countless honorary titles/names; all of you who are as said in SrI rAmAyaNam kishkindhA kANdam 4.12 “*guNairdhAsyam upAgatha:*”, reach here and worship him. Your sorrows, will be immediately destroyed, without your effort. The example of maradhaga gem which eliminates poison and is also an ornament, implies emperumAn being the eliminator of enemies and being the refuge for devotees.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऎट्टाम् पासुरम्। उङ्गळुडैय ऎल्लात् तुऩ्बङ्गळुम् तीरुम्बडि तसरदबुत्रऩ् ऎऩ्ऩुम् कुळिर्न्द तडागत्तै अडैन्दु अऩुबवियुङ्गळ् ऎऩ्गिऱार्।
+
+*तुयर् कॆडुम् कडिदडैन्दु वन्दु अडियवर्! तॊऴुमिऩ्*  
+*उयर् कॊळ् सोलै ऒण् तड मणि ऒळि तिरुमोगूर्*  
+*पॆयर्गळ् आयिरम् उडैय वल्लरक्कर् पुक्कऴुन्दत्*  
+*तयरदऩ् पॆऱ्ऱ मरदग मणित् तडत्तिऩैये*
+
+उयर्त्तियैयुडैय सोलैगळैयुम् सिऱन्द तडागङ्गळैयुम् अलङ्गारमागवुडैत्ताय् मिगवुम् ऒळिविडुम् तिरुमोगूरिले कणक्कऱ्ऱ तिरुनामङ्गळैयुडैयवराय्, मिगवुम् वलिमै पॊरुन्दिय राक्षसर्गळ् पुगुन्दु मूऴ्गुम्बडियाग तसरदऩ् पॆऱ्ऱ मरदगमणि पोले कऱुत्त निऱत्तैयुडैय तडागत्तै अवऩ् कुणत्तुक्कु अडिमैयाऩ नीङ्गळ् वन्दु अडैन्दु तॊऴुङ्गळ्। उङ्गळ् तुऩ्बमाऩदु उडऩे नीङ्गुम्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+ऎंटनॆय पासुरम् :  
+आळ्वाररु हेळुत्तारॆ ,” तिरुमोगूरिनल्लि करुणॆयिंद निंतिरुव बलशालियाद परमपुरुषनाद दशरथन मगनिगॆ शरणादरॆ, नम्म शोक , व्यसनगळॆल्लवू परिहारवागुत्तदॆ.”  
+  
+***तुयर् कॆडुम् कडिदडैन्दुवन्दु अडियवर् तॊऴुमिन्,  
+उयर् कॊळ् शोलै, ऒण् तडमणि ऒळि तिरुमोगूर्,  
+पॆय‍‌र्गळायिरमुडैय वल् अरक्कर् पुक्कऴुन्द,  
+दयरदन् पॆऱ्ऱ मरतकमणि त्तडत्तिनैये॥***  
+  
+ऎत्तरद मरगळन्नु हॊंदिरुव मत्तु विशिष्टवाद नीरिन कॆरॆगळिंद अलंकृतवाद , अदरिंद हॊळॆयुत्तिरुव तिरुमोगूरिनल्लि निंतिरुव दशरथ पुत्रनाद ऎंपॆरुमानरु ऎल्लवन्नू मुळुगिसबल्ल कॆरॆय हागॆ, अमूल्यवाद पच्चॆय हरळिन बण्णदिंद हॊळॆयुत्तिद्दारॆ. अनेक बिरुदुगळन्नु पडॆद बलशालियाद राक्षसरन्नु अदरल्लि मुळुगिसलु समर्थरागिद्दारॆ. श्री रामायणम्‍न किश्किंधा कांडम् 4.12 नल्लि हेळिरुव हागॆ, ‘गुणैर्दास्यम् उपागतः’ नीवॆल्लरू इल्लिगॆ बंदु अवनन्नु पूजिसि. निम्म व्यसनगळॆल्लवू निम्म प्रयत्नविल्लदे नाशवागुवुदु. मरतग मणिय उदाहरणॆगॆ अर्थवेनॆंदरॆ, मरतग मणियु विषवन्नु निर्मूलनॆ माडुवुदर जॊतगॆ ऒंदु ऒडवॆय (नगद) रूपदल्लू धरिसुत्तारॆ. हागॆये ऎंपॆरुमानरु वैरिगळन्नु निर्मूलनॆ माडुवुदर जॊतॆगॆ , भक्तरिगॆ आश्रयवागियू इरुत्तारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**ऎनिमिदव पाशुरमु-**  “तिरुमोगूर्लो दयतो निलबडि उन्न दशरथुनि वीर पुत्रुडिकि मनमु शरणागतुलैनप्पुडु, मन बाधलन्नी मटुमायमै पोतायि”. अनि आळ्वारु तॆलियजेस्तुन्नारु.
+
+तुयर्‌ कॆडुं कडिदडैंदु वंदु अडियवर्‌ तॊळुमिन्‌  
+उयर्‌ कॊळ्‌ शोलै ऒण्‌ तडमणि यॊळि तिरुमोगूर्‌  
+पॆयर्गळ्‌ आयिरं उडैय वल्लरक्कर्‌ पुक्कळुंद  
+दयरदन्‌ पॆऱ्ऱ मरदग मणि त्तडत्तिनैये
+
+ऎत्तैन तोटलु, अरुदैन विशेष सरस्सुलु अलंकरणगा कलिगि, वाटि वल्ल प्रकाशिस्तुन्न तिरुमोगूगुर्लो उन्न भगवानुडु, दशरथुनि चेत गौरविंपबड्डाडु, पच्च (रत्नमु) रत्न वर्णमु कलिगिन चॆरुवु ला उन्नाडु, लॆक्कलेनन्नि बिरुदुलु कलिगि उन्न अति बलशालुलैन राक्षसुलनु मुंचगल सामर्थ्यमु उन्नवाडु; श्री रामायणं किष्किंद कांडं 4.12लो  “गुणैर्दास्यं उपागतः” अनि चॆप्पिनट्लु मीरंदरू इक्कडकु चेरुकुनि आयननु आराधिंचंडि. मी दुःखालु मी प्रयत्नं लेकुंडा सुनायासंगा वॆंटने नाशनं अवुतायि. उदाहरणकि,  आभरणंगा अलंकरिंचु कोगलिगिन मरदग रत्नान्नि विषान्नि तॊलगिंचेदुकु कूडा वाडतारु. अलागे शत्रु नाशनमु चेयगल भगवानुडु भक्तुलकु आश्रयं कूडा अनुग्रहिस्ताडु.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०९ परवाळिवळ् निन्रिराप्पगल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६५९ - ०९</summary>
 
 परवाळिवळ् निन्रिराप्पगल् पनिनीर्निरक्कण्णपिरान्  
@@ -173,5 +172,114 @@ Surrounded by fields many of fertility great.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Nāyakī speaks of nothing but Tiruppuliyūr, the exquisite form of the Lord enshrined there, the vedic chantings of the devotees over there and the lush fields and luscious fruits in plentiful supply. The mate avers that this clearly points to the Nāyakī’s involvement with the Deity over there.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the ninth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friend says “She is always singing about emperumAn as the one who is having knowledge about all principles of vEdham starting with sAma vEdham”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+When asked “Is good conduct sufficient? Will one know about the conduct without studying the literature explaining such conduct? Isn’t the nature of the descendants of this clan as said in SrI rAmAyaNam bAla kANdam 13.21 ‘*nishtitham sarva SAsthrEshu sarva vEdhEshu nishtitham*‘ (janaka who has deeply analysed all literature and vEdhams)? So, he should have true knowledge in vEdhAntham matching the good conduct” [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friend says “There is no shortcoming in that as well”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+pani – cool  
+nIr niRam – having complexion of water  
+kaNNan – krishNa  
+pirAn – the great benefactor’s  
+viravu – spread  
+Ar – filled  
+isai – having tune  
+maRai – by vEdhams starting with sAma vEdham  
+vEdhiyar – vaidhakas \[followers of vEdham\]  
+oli – tumultuous chants  
+vElaiyil – like ocean  
+ninRu – stand  
+olippa – as they are recited  
+karavu – crocodiles  
+Ar – filled  
+thadam thoRum – in every pond  
+thAmarai – lotus flower’s  
+kayam – area  
+thIvigai – like lamps which are lit  
+ninRu – remain  
+alarum – blossoming  
+puravAr – well organised  
+kazhanigaL – fields  
+sUzh – surrounded  
+thiruppuliyUrp pugazh anRi – other than the glories of thiruppUliyUr  
+maRRu – anything else  
+ivaL – she  
+ninRu – remaining firm  
+irAp pagal – night and day  
+paravAL – will not sing.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The tumultuous chants by vaidhikas, of vEdhams, starting with the musical sAma vEdham in a well spread, filled manner which is \[speaking the glories\] of krishNa, the benefactor, who is having the complexion of cool water, appear like the sound of ocean. The blossomed lotus flowers on the many ponds which are filled with crocodiles, appear like lamps which are lit, in thiruppuliyUr which is surrounded with well organised fields. parAnguSa nAyaki is not singing anything other than the glories of such thiruppuliyUr, remaining firm through night and day. tholkAppiyam “*thadamum kayavum naLiyum perumai*” (greatness is indicated by the words thadam, kayavu, naLi). thadam can be considered as banks. In this sense, it could be “lotus filled ponds with crocodiles on the banks”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *paravAL ivaL ninRu irAp pagal* – She is speaking in an incohesive
+  manner; she is speaking through night and day. Should we search for
+  any other pramANam (proof) for this? Her words are pramANam
+  themselves.
+- *pani nIr niRak kaNNa pirAn* – krishNa who has cool form and qualities
+  \[heart\].
+- *viravAr isai maRai* – viravi – spreading everywhere. Arndhu –
+  abundance. Well spread, abundant vEdham which is having tune.
+  Alternative explanation – considering it to be “*viraivAr*“, virai –
+  enjoyable, vAr – abundance, isai maRai – sAma vEdham \[which is very
+  enjoyable\].
+- *vEdhiyar oli* – The chants of vEdham and the sounds of those who are
+  discussing vEdhAntham.
+- *vElaiyil ninRu olippa* – Being louder than the sound of the ocean.
+- *karavAr thadam thoRum* – In ponds which are filled with crocodiles.
+- *thAmaraik kayam* – kayam implies group and greatness.
+- *thIvigai* – Lamp. The group of blossomed lotus flowers appears like
+  collection of lamps which are well lit.
+- *puravAr kazhanigaL sUzh* – Fields where there are lots of arguments.
+  parASara bhattar mercifully explains “While the brAhmaNas are arguing
+  and fighting with each other while discussing vEdham, AzhwAr is
+  glorifying the town”.
+- *thiruppuliyUr pugazh anRi maRRu paravAr ivaL ninRu irAp pagal* – She
+  is constantly talking incohesively about the vEdham chants of the
+  residents of the town, the loud arguments on vEdhAntham by the
+  residents of the town and the enjoyable nature of the town.
+</details>
 </details>
 </details>

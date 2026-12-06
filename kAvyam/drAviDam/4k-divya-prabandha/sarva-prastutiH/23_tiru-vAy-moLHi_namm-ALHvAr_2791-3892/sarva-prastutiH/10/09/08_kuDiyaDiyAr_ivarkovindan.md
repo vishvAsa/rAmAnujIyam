@@ -1,7 +1,6 @@
 +++
 title = "०८ कुडियडियार् इवर्कोविन्दन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८७८ - ०८</summary>
 
 कुडियडियार् इवर्कोविन्दन् तनक्कॆन्रु  
@@ -160,5 +159,154 @@ Bound by stately walls which lovely banners decorate.
 \(ii\) The Lord (Śrīman Nārāyaṇa), ‘Nityas’ (Eternal Heroes) and ‘Muktas’ (Released Souls) are all decorated with crowns. But there is a difference; the Lord’s crown betokens His sovereignty, His role as the Protector of one and all, while the crowns of others are their badges of śeṣatva (servant-hood) or dedicated service unto the Lord.
 
 \(iii\) The Heaven wears a festive look, with festoons and banners, hung across and lovely wall-decorations. Even the exceedingly charming Lord and the Divine Mother shine with special lustre, at the sight of these spiritually regenerated souls, reclaimed at long last. It is said that, when Vasudeva and Devakī saw Kṛṣṇa after Kaṃsa was slain, they looked years younger, overwhelmed with joy. King Daśaratha felt rejuvenated whenever he saw or thought of Rāma. Actually, the king gave expression to this sentiment, in the course of his lusty pleadings with the unrelenting Kaikeyi not to insist upon Rāma being sent into exile. (Vālmīki Rāmāyaṇa 11.12.103).
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the eighth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains how the nithyasUris come forward and welcome the SrIvaishNavas beyond the material realm and outside the boundary of paramapadham.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(SrIvaishNavas)  
+gOvindhan thanakku – For krishNa who incarnated for the sake of his devotees  
+kudi adiyAr – devotees who belong to the clan which excusively exists  
+enRu – saying  
+mudi udai – having similar form with crown etc as ISvara  
+vAnavar – nithyasUris  
+muRai – as per their respective position  
+edhir koLLa – come forward and welcome
+
+(expecting their arrival)  
+vadivu udai – having a decorated form  
+mAdhavan – sarvESvaran’s (who is present with lakshmi as said in “*SriyAsArdham*“)  
+vaigundham – in SrIvaikuNtam  
+puga – to let them enter  
+kodi aNi – being decorated with flags (as a mark of welcoming them, as decoration)  
+nedu madhiL – having tall fort  
+gOpuram kuRuginar – arrived at the main entrance.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+nithyasUris having similar form, with crown etc, to ISvara, came forward and welcomed the  devotees considering them to belong to the clan which exists exclusively for krishNa who incarnated for the sake of his devotees. They arrived at the main entrance of SrIvaikuNtam which is being decorated with flags and having tall fort, and which belongs to sarvESvaran who is having a decorated form, to let the SrIvaishNavas enter in there.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kudi adiyAr …* – nithyasUris revere these SrIvaishNavas as they have
+  submitted themselves along with their clan to emperumAn having been
+  captivated by his simplicity. Previously, AzhwAr said “*kudandhai
+  engOvalan kudiyadiyAr*” (the devotees for generations, for krishNa who
+  is in thirukkudandhai); here he says “*kudiyadiyAr ivar gOvindhan
+  thanakku*“. They praise them saying “They are surrendered to
+  emperumAn’s vibhavAvathArams (incarnations); they are surrendered to
+  emperumAn’s archAvathArams (deity forms)”.
+- *mudi udai vAnavar* – nithyasUris, who are as respectable as emperumAn
+  himself, are showing their reverence towards these SrIvaishNavas. If
+  the crowns of emperumAn and nithyasUris appear the same, what is the
+  difference then? He is crowned for protecting others; nithyasUris are
+  crowned for their servitude.
+- *muRai muRai edhir koLLa* – Welcoming in a fitting manner. As said in
+  purusha sUktham “*yathra pUrvE sAdhyA:*” (where the elders and
+  desirable ones are present) and in [thiruvAimozhi
+  2.3.10](https://divyaprabandham.koyil.org/index.php/2016/02/thiruvaimozhi-2-3-10-kalippum-kavarvum/)
+  “*adiyAr kuzhAngaLai*” (the groups of nithyasUris), they are desirable
+  to those who desire for them.
+- *kodi …* – They reached the divine tower at the entrance of the tall
+  fort which is a boundary for the paramapadham and which is decorated
+  with flags, looking forward to the arrival of the SrIvaishNavas.
+- *vadivu udai mAdhavan* – As said in the case of SrI vasudhEva and
+  dhEvakip pirAtti after krishNa killed krishNa as said in SrIvishNu
+  purANam 5.20.52 “*yuvEva vasudhEvObhUth*” (vasudhEva lost his old-age
+  and became a youth again) and in the case of chakravarthi (emperor,
+  dhaSaratha) who saw perumAL (SrI rAma) as said in SrI rAmAyaNam
+  ayOdhyA kANdam 12.105 “*punaryuvEva*” (dhaSaratha regained his youth
+  again) – Sriya:pathi (lord of SrI mahAlakshmi) acquired a more
+  youthful form due to the joy of their (SrIvaishNavas) arrival; to
+  enter into such emperumAn’s paramapadham. As he heard about their
+  arrival, his form and pirAtti’s form acquired freshness.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Eighth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains how the nithyasUris come forward and welcome the SrIvaishNavas beyond the material realm and outside the boundary of paramapadham.
+
+*kudiyadiyAr ivar gOvindhan thanakkenRu*  
+*mudiyudai vAnavar muRai muRai edhirkoLLak  
+kodiyaNi nedu madhiL gOpuram kuRuginar  
+vadivudai mAdhavan vaigundham pugavE*
+
+nithyasUris having similar form, with crown etc, to ISvara, came forward and welcomed the devotees considering them to belong to the clan which exists exclusively for krishNa who incarnated for the sake of his devotees. They arrived at the main entrance of SrIvaikuNtam which is being decorated with flags and having tall fort, and which belongs to sarvESvaran who is having a decorated form, to let the SrIvaishNavas enter in there.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऎट्टाम् पासुरम्। अडियार्गळुक्कु ऎळियवऩाऩ क्रुष्णऩिऩ् अडियार्गळ् ऎऩ्गिऱ आसैयाल् परमबदवासिगळ् तङ्गळ् नाट्टॆल्लैयिल् वन्दु ऎदिर्गॊळ्ळ, अडियार्गळ् परमदत्तैक् किट्टिऩार्गळ् ऎऩ्ऱु अरुळिच्चॆय्गिऱार्।
+
+*कुडियडियार् इवर् कोविन्दऩ् तऩक्कॆऩ्ऱु*  
+*मुडियुडै वाऩवर् मुऱै मुऱै ऎदिर्गॊळ्ळक्*  
+*कॊडियणि नॆडु मदिळ् कोबुरम् कुऱुगिऩर्*  
+*वडिवुडै मादवऩ् वैगुन्दम् पुगवे*
+
+अडियार्गळुक्काग अवदरित्त कोविन्दऩुक्कु ऎऩ्ऱे इरुक्कुम् कुलत्तैयुडैय अडियार्गळ् ऎऩ्ऱु ईच्वरऩैप् पोले किरीडम् मुदलियवैगळैयुडैय नित्यसूरिगळ् तङ्गळ् निलैक्केऱ्प इवर्गळै वन्दु ऎदिर्गॊळ्ळ, अलङ्गरिक्कप्पट्ट तिरुमेऩियै उडैयवऩाय् पिराट्टियुडऩ् ऎऴुन्दरुळियिरुक्कुम् सर्वेच्वरऩुडैय श्रीवैगुण्डत्तिले पुगुवदऱ्कु कॊडियाले अलङ्गरिक्कप्पट्ट पॆरिय मदिळ्गळैयुडैय कोबुरवासलिल् पुगुन्दार्गळ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+ऎंटनॆय पासुरम्-  
+आळ्वाररु हेगॆ नित्यसूरिगळु तम्म ऎल्लॆयाद परमपदवन्नु बिट्टु, लौकिकवाद वास्तवक्कॆ बंदु श्रीवैष्णवरन्नु बरमाडिकॊळ्ळुत्तारॆ ऎंदु विवरिसिद्दारॆ.  
+***कुडियडियार् इवर् गोविन्दन् तनक्कॆन्‍ऱु,  
+मुडियुडै वानवर् मुऱैमुऱै ऎदिर् कॊळ्ळ,  
+कॊडियणि नॆडुमदिळ् कोपुरम् कुऱुगिनर्,  
+वडिवुडै मादवन् वैकुन्दम् पुगवे ॥***  
+ईश्वरन हागॆये रूपवन्नु हॊंदिरुव , किरीट मत्तितर आभरणगळन्नु धरिसिरुव नित्यसूरिगळु मुंदॆ बंदु भक्तरन्नु अवरिगागिये जन्मवन्नु ऎत्तिद कृष्णनदे पंगडदवरॆंदु परिगणिसि, अवरन्नु स्वागतिसिदरु. श्रीवैष्णवरु ध्वजगळिंद अलंकृतगॊंड , ऎत्तरवाद कोटॆयन्नु हॊंदिरुव , सर्वेश्वरनिगॆ सेरिद श्रीवैकुंठद महाद्वारद बळिगॆ आगमिसिदरु. सर्वेश्वरनु अलंकृतगॊंडु श्रीवैष्णवरन्नु ऒळगॆ बिडलु सिद्धवागिद्दरु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**ऎनिमिदव पाशुरमु-** लीलाविभूतिनि दाटि परमपद सरिहद्दुलो नित्यसूरुलु ऎला मुंदुकु वच्चि श्रीवैष्णवुलनु स्वागतिस्तारो आळ्वारु विवरिस्तुन्नारु.
+
+कुडियडियार्‌ इवर्‌ कोविंदन्‌ तनक्कॆन्ऱु  
+मुडियुडै वानवर्‌ मुऱै मुऱै ऎदिर्‌ कॊळ्ळ  
+कॊडियणि नॆडु मदिळ्‌ कोपुरं कुऱुगिनर्  
+वडि वुडै मादवन्‌ वैगुंदं पुगवे
+
+ईश्वरुनि पोलिन समान रूपमुतो किरीटमु, पीतांबरमुलु मॊदलैनवि धरिंचिन नित्यसूरुलु मुंदुकु वच्चि, तन भक्तुल कोसमे अवतरिंचिन कृष्णुडि  कोसमे उन्न गॊप्प कोवकु चॆंदिन भक्तुलनि भाविंचि वारिनि स्वागतिस्तारु. वाळ्ळु सर्वेश्वरुनिकि चॆंदिन ऎत्तैन कोट, ध्वजमुतो अलंकरिंचि उन्न श्रीवैकुंठमु प्रधान द्वारं वद्दकु वच्चि श्रीवैष्णवुलनु लोपलिकि प्रवेशिंपजेस्तारु.
+</details>
 </details>
 </details>

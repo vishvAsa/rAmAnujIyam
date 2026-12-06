@@ -1,7 +1,6 @@
 +++
 title = "+०३ नल् करवुञ्जॆल्वुम्"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
@@ -62,5 +61,78 @@ title = "+०३ नल् करवुञ्जॆल्वुम्"
 <details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
 
 In VI-1, the Saint sent messages to Lord Rāma at Tiruvaṇvaṇṭūr but He responded, rather late. This made the Nāyakī furious and she enacted, in the preceding decad, all that tussle, which ensued between Śrī Kṛṣṇa and the Gopīs. Ultimately, the Lord proved victorious, as seen in VI-2-10, and the reunion between Him and the Saint materialised. The Saint now keeps musing over the superior might of the Lord, in having weaned him round, despite his stout resolve not to have anything to do with that malingering defaulter any more. The Lord reveals to the Āḻvār His extraordinary capacity for achieving the impossible besides the glorious Iconic Form in which He stays in Tiruviṇṇakar (In Tamil-nadu, near Tirukkuṭantai, covered by V-8). The Āḻvār recounts this experience, in the current decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+**Highlights from **[thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)**‘s introduction**
+
+See nampiLLai’s introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+See nampiLLai’s introduction.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+
+In the third decad – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thinking about how [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) turned him who was unfavourable towards emperumAn to be favourable, visualized ISvara’s agadithagatanA Sakthi (ability to accomplish the impossible), i.e., having contrary objects as his forms/wealth and highlights the following aspects:
+
+1.  his omnipresence, which is the cause for such having contrary
+    objects as his forms/wealth  
+2.  his differentiating nature from all other entities 3.  his radiant fame 4.  his great compassion 5.  his control over leelA vibhUthi (material realm) 6.  his radiance which is enjoyed by his devotees 7.  his being the refuge for all worlds 8.  his humility towards his devotees 9.  his great benefactorship 10. his distinguished protectorship
+
+Meditating upon these aspects, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thinks “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who can manage contrary aspects in this manner, can unite us who are nithyasamsAris (eternally suffering souls in material realm) with nithyasUris (eternally free souls in spiritual realm)”, meditates upon his ability to bestow the results and instructs others as seen by him.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+
+The preceptors mercifully explain “the one who took up a very humble position is \[not any ordinary person, but\] [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) himself”. That is – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is mercifully elaborating [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s supremacy which is cited in “*yAvaiyum yAvarum pizhaiyAmal – piNakki*” (mixing with everything without missing any sentient and insentient entities).
+
+nanjIyar mercifully explains “bhattar would mercifully explain this with a difference” \[i.e., though this decad talks about [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s supremacy, it is specifically addressing the concept of holding together contrary entities\].  That is – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) becoming amazed thinking how emperumAn united with him who said “I won’t unite with you”. His efforts are many in this uniting; first, when AzhwAr remained ignorant about self and bhagavAn, emperumAn revealed those to AzhwAr and accepted him \[this was in [thiruvAimozhi 1.1.1](https://divyaprabandham.koyil.org/index.php/2015/03/thiruvaimozhi-1-1-1-uyarvara-uyarnalam/)\]; when AzhwAr entered emperumAn’s proximity, he started thinking about the lowly nature of self and emperumAn’s greatness and tried to leave saying “we are unqualified to be with emperumAn”, emperumAn manifested his great attachment for AzhwAr and accepted him \[this was in [thiruvAimozhi 1.5](https://divyaprabandham.koyil.org/index.php/2015/08/thiruvaimozhi-1-5-valavezh/)\]; here, the situation is unlike those previous ones; this cannot be solved easily. Here, if he leaves, he will be blamed; and if he comes closer, he will be blamed too! If one cites a jAthi chaNdALa (born and raised as a dog-eater – i.e., one with very lowly conduct), he can perform atonement \[to be relieved of the sins\]; but if one cites a praNaya aparAdha chaNdALa (one who has become a chaNdALa, having committed offense towards his lover and has thus fallen), there is no atonement that will relieve him from the sin \[Though it may look strange that AzhwAr appears to be blaming emperumAn, this is explained in arumpadham clearly. AzhwAr is really damning himself. That is, the anger which he acquired due to separation, led to sins (as anger leads to sin), which belongs to AzhwAr. Thus, AzhwAr is saying that there is no atonment for his sin which he acquired due to the anger towards emperumAn\]. Thus, emperumAn eliminated AzhwAr’s anger by manifesting his great love towards AzhwAr and accepted him, and AzhwAr became amazed at that. emperumAn tells such AzhwAr “This is not the limit for my amazing aspects; you observe that I am united with many contrary entities; hence, no one can remain separated from me!” and manifests his virudhdha vibhUthikathvam (his being together with contrary aspects).
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) sees those entities and feels “How amazing these are”, and thinks,
+
+- while these entities can leave
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  with the intelligence given by him to them, he holds them all together
+- now, \[in this world\], what is efficient cause, will not be material
+  cause and vice versa; this being the case – emperumAn being all of
+  them himself \[i.e., having them all as his body\], though he is with
+  all of them, he remains unaffected by their defects, being the
+  controller, though not being away to be unaffected by their defects
+- now, in this world, what is means, will not be the goal and vice
+  versa; this being the case, his being the means and the goal
+
+And moreover, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) meditates upon his qualities such as saundharyam (beauty), Seelam (simplicity) etc and thinks “such [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is the benefactor, descended to thiruviNNagar and manifested his presence here”. He says with finality “there is no higher relative than he for us” and explains “there is nothing other than his divine feet which is our refuge”.
+
+After enjoying his supremacy in [thiruvAimozhi 1.1](https://divyaprabandham.koyil.org/index.php/2015/03/thiruvaimozhi-1-1-uyarvara/), [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) fell unconscious thinking “*eththiRam*” (how is this possible) in [thiruvAimozhi 1.3](https://divyaprabandham.koyil.org/index.php/2015/05/thiruvaimozhi-1-3-paththudai/). Here, he first meditated upon [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s simplicity of not leaving him even after he said “*pOgu nambI*” (Oh complete lord! Go!), and now enjoying the supremacy which is opposite of simplicity; as AzhwAr was divinely blessed with unblemished knowledge and devotion, his meditation upon emperumAn’s supremacy and simplicity are the same.
+
+Each pAsuram is discussed subsequently.
+
+- [pAsuram
+  1](https://divyaprabandham.koyil.org/index.php/2017/11/thiruvaimozhi-6-3-1-nalguravum-selvum/)
+- [pAsuram
+  2](https://divyaprabandham.koyil.org/index.php/2017/11/thiruvaimozhi-6-3-2-kanda-inbam/)
+- [pAsuram
+  3](https://divyaprabandham.koyil.org/index.php/2017/11/thiruvaimozhi-6-3-3-nagaramum-nadugalum/)
+- [pAsuram
+  4](https://divyaprabandham.koyil.org/index.php/2017/11/thiruvaimozhi-6-3-4-punniyam-pavam/)
+- [pAsuram
+  5](https://divyaprabandham.koyil.org/index.php/2017/11/thiruvaimozhi-6-3-5-kaithavam-semmai/)
+- [pAsuram
+  6](https://divyaprabandham.koyil.org/index.php/2017/11/thiruvaimozhi-6-3-6-mu-ulaganlumay/)
+- [pAsuram
+  7](https://divyaprabandham.koyil.org/index.php/2017/11/thiruvaimozhi-6-3-7-paranjudar-udambay/)
+- [pAsuram
+  8](https://divyaprabandham.koyil.org/index.php/2017/11/thiruvaimozhi-6-3-8-van-saran-surarkkay/)
+- [pAsuram
+  9](https://divyaprabandham.koyil.org/index.php/2017/11/thiruvaimozhi-6-3-9-ennappan-enakkay/)
+- [pAsuram
+  10](https://divyaprabandham.koyil.org/index.php/2017/11/thiruvaimozhi-6-3-10-nizhal-veyyil/)
+- [pAsuram
+  11](https://divyaprabandham.koyil.org/index.php/2017/11/thiruvaimozhi-6-3-11-kanmingal-ulagir/)
 </details>
 </details>

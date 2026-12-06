@@ -257,4 +257,101 @@ madhu vAr taNNam tuzhAyAn muzhu veda mudalvanukku edu Edu en paNi ennAdu aduvE A
 
 "madhu vAr taN am tuzhAyAn, muzhu veda mudalvanukku edu paNi, Edu en paNi, ennAdaduvE AL Seyyum IDu – The qualification to perform kai'nkaryam to emperumAn who wears the beautiful, cool, honey-laden tuLasi garlands, and who is the One revealed by all the veda-s as the Supreme Deity, is to not even think in terms of "What is it that will serve as kai'nkaryam to Him? There is really nothing that I can do that will qualify as kai'nkaryam" etc." In the previous pASuram, AzhvAr indicated that there is no dravya niyamam – [[P173]] restriction on items to be used for His worship; in the current pASuram, he points out that there is no 'adhikAri niyamam' also – no restriction on who can worship Him. One need not think that because of His Supremacy – as identified by the tuLasI garland that is one of PerumAL's lakshaNa-s (distinguishing mark), that only the likes of nitya sUri-s are qualified to worship Him. Anyone is qualified to worship Him – He is a sulabhan – easy to access. svAmi DeSikan describes this guNam of BhagavAn sung in this pASuram as 'anihita vividha abhyarcanAt' – Because His worship (abhyarcanam) does not have to follow any set rules (it is aniyatam), and can be in varied forms as well (vividham). SrI PBA gives the explanation that BhagavAn can be worshiped in many different ways, without any restriction on who can perform the worship to Him – adhikAri niyamAdikaL illAda paDi pal vagai ArAdhana'ngaLum uDaiyavan. SrI UV's interpretation is that "the worship by the same person can be different because of 'deSa kAla bheda-s' – differences because of the time and place that one might find oneself in; so His ArAdhanam is aniyata – not strictly defined as one particular method only for a given individual; it can also differ because of different individuals' specific circumstances, other than deSam, kAlam etc., such as jAti (birth, race), guNa (aptitude) etc, and thus the worshp is vividha – of different kinds. Still they are all His worship. The instruction here is that one should stop finding excuses such as feeling that one is at too low a level to offer proper worship to the Supreme Deity, and instead, involve oneself whole-heartedly and with devotion in the worship of emperumAn. AzhvAr declares that the only qualification, and the true qualification needed for worshiping Him is to remove the thought about whether one is qualified or not – edu paNi, Edu en paNi ennAdu AL Seyyum IDu, and involve oneself in His kai'nkaryam with devotion.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In second pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that no specific qualification is required for those who approach [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains the practicability of the one who is approaching [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Second pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explained in the first pAsuram that no specific offerings are required while approaching [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/). In this pAsuram, he explains one need not say “I am unqualified” and leave [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+am – (beautiful) highlighting the supremacy  
+madhu Ar – abundance of honey  
+thaN – cool  
+thuzhAyAn – one who wears thuLasi garland  
+mudhu – ancient  
+vEdham – vEdhams  
+mudhalvan – for the one who is explicitly explained in  
+edhu – (matching his caliber) what?  
+en paNi Edhu – what is my service?  
+ennAdhu adhuvE – instead of saying that (what can I do to match his greatness?); saying “aham sarvam karishyAmi” (I will serve him in all ways)  
+AL seyyum – to serve  
+Idu – qualification
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+For the [sarvEsvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is wearing beautiful thuLasi garland (which reveals his supremacy) and who is explicitly explained in the ancient vEdham, instead of saying “I am unqualified to serve him matching his greatness”, one should consider the desire to serve him in all ways as the qualification.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *madhuvAr thaNNanthuzhAyAn* – In the previous pAsuram,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) said
+  “*purivadhuvum pugai pUvE*” in the end; Here, he starts with
+  “*madhuvAr thaNNanthuzhAyAn*“; How does this conform to andhAdhi rule?
+  Experts in thamizh say that “Since pU (flower) always is with madhu
+  (honey), it is reasonable”; there is a different version to the
+  text”*vadhuvAr thaNNanthuzhAyAn*” which will be most appropriate;
+  vadhuvai means fragrance and Arthal means “filled with”. vadhuvai has
+  become vadhu and this indicates most fragrant thuLasi; Experts in
+  thamizh accept this explanation too.
+- *madhuvAr thaNNanthuzhAyAn* – 
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  hair-locks are so potent that even when a dry garland is placed on his
+  hair, due to its contact with the hair, the garland becomes fresh,
+  filled with honey and honey will start overflowing.
+- *mudhuvEdha mudhalvanukku* – While talking about this beautiful
+  decoration of
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
+  it should be supported with the ancient vEdham. “*vEdha mudhalvan*”
+  means one who is explained through vEdham as highlighted in brahma
+  sUthram 1.1.3 “*sAsthrayOnithvAth*” (sAsthram is the source to know
+  about
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)).
+  “*madhuvAr thaNNanthuzhAyAn”* indicates that he is sarvAdhikan
+  (superior to everyone); “*mudhuvEdha mudhalvan*“* * indicates that he
+  is paripUrNan (complete in all aspects). Both facilitate him to be
+  easily worshippable.
+- *edhu Edhu …* – The qualification to serve him is not to ask “What is
+  his duty? What is my duty?” One cannot say “Only nithyasUris can serve
+  him; what can I do?” It is also explained as instead of assuming that
+  we cannot engage in certain kainkaryams, desiring to serve him in all
+  manners is the qualification to serve him.
+</details>
+</details>
 </details>

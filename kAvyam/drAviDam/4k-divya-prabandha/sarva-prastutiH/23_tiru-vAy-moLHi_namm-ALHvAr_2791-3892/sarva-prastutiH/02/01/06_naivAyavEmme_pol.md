@@ -259,4 +259,134 @@ Meaning:
 
 My dear moon, having contracted a severe case of some consumptive disease, you have become so emaciated that you are unable to dispel the darkness with your rays. Or is it that you appear [[P16]] dumbstruck because, like us, you cannot remember the encouraging promises mukunda once made to you?
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the sixth pAsuram, on seeing the crescent moon (which is in its minimal size), [parAnkusa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “did you also believe in the false promises of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and suffer like me?”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Sixth pAsuram – Crescent moon (in its minimal size) appeared next to the cloud; [parAnkusa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says to him “it appears that you have become weak”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+naivu – becoming weak only  
+Aya – having it as nature  
+emmE pOl – like us  
+nAL – crescent shaped (1/16th of the size of full moon)  
+madhiyE – oh chandra!  
+nI – you (who are radiant)  
+innAL – on this day (right now)  
+mai – like very dark color paste  
+vAn – in the sky  
+iruL – darkness  
+agaRRAy – unable to eradicate it;  
+mAzhAndhu – losing the shine  
+thEmbudhi – you have waned  
+Al – thus  
+aivAy – having many faces and two tongues (to lie)  
+aravaNai mEl – on the serpent bed  
+Azhi – one how has the divine sudharSana chakram  
+perumnAnAr – having great glories (who teaches them to lie)  
+mey – big lie  
+vAsagam – words  
+kEttu – after hearing  
+un – your  
+mey – in the form  
+nIrmai – the ability to uplift  
+thORRAyE – have you lost?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh crescent shaped moon! You have also naturally become weak like us. You (who are shining) are not removing the darkness in the sky now, which looks very black in color; you have also lost your shine. Thus, did you also lose the shine in your form on hearing (believing) the false promises of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is resting on the serpent bed having the sudharSana chakram in his hand?
+
+“*nAL madhi*” also means new moon. “*mai vAn iruL*” also means black big darkness. This indicates that those who shine with great qualities lose their shine when [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) delays his arrival and not fulfilling his commitment towards them.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *naivAya emmE pOl* – having weakness like us; embodiment of weakness.
+  srI rAmAyaNam sundhara kANdam 15.22 “*sabankAm analankArAm
+  vipadhmAmiva padhminIm \| …*” which describes sIthA pirAtti’s form is
+  quoted here. sabankAm – raised from the earth – dusty; analankArAm –
+  having no decoration – since she is in separation, she did not clean
+  and decorate herself; vipadhmAmiva padhminIm – a pond which is without
+  the lotus flower – she looks in so much sorrow that even if srI rAma
+  arrives, her sorrow will not be removed. srI rAmAyaNam sundhara kANdam
+  15.26 “*avyakthalEkAmiva chandhralEkAm pAmsupradhigdhAmiva hEmalEkAm
+  \| kshathaprarUdAmiva bANalEkAm vAyuprabhagnAmiva mEgalEkAm* \|\|”
+  (sIthA pirAtti looks like a moon without the shine, pure gold with a
+  dust cover, a wound which is covered with a layer of skin on top and
+  group of clouds devastated by a great wind) is also quoted here.
+- *nAL madhiyE* – Oh full moon! Oh moon that was full before (now
+  waned)! Just as it is said in “*nAtpU*” young/fresh flower, here it
+  also means young moon (not full in size).
+- *nI* – you who are pleasant for our sight.
+- innAL – now
+- *mai vAn iruL agaRRAy* – explained as, you, who are without any
+  defect, are not removing the darkness in the sky; also explained as,
+  you are not removing such black dense darkness. Just as a weak enemy
+  would be crushed by a strong person, the darkness is crushing you who
+  are weak now.
+- *mAzhAndhu thEmbuthiyAl* – you have waned now and lost your shine.
+- *aivAy …* – Did you get caught in his big lies? As said in nAchchiyAr
+  thirumozhi 10.3 “*tham pAmbu pOl nAvum iraNduLavAyiRRu*” (like his
+  serpent \[bed\], he too has two tongues \[which means he does not
+  speak the same way all the time\]) – if he has one mouth to lie, his
+  servants have 5 mouths to lie. He learns to lie from his bed.
+- *Azhip perumAnAr* – Even the serpent (Adhi sEsha) looks a little
+  better in comparison to sudharSana chakram. When
+  [krishNa](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  wanted to turn day into night, it was the sudharSana chakram which
+  made it happen. When these servants of emperuAn are glorified for
+  helping, no wonder they are chastised when the desires are not
+  fulfilled.
+- *perumAnAr* –  He is such a great master in telling lies that all
+  these servants of his learn the art of telling lies from him.
+- *Azhip perumAnAr* *mey vAsagam* – When it is said as “*mey vAsagam*”
+  (truthful words), why it is explained as “poy” (lie)? “*mey vAsagam*”
+  is used to distinguish the commoners’ lies from emperumAn’s lies
+  \[viparItha lakshaNA – satirically using the opposite word\]. He said
+  “*Ethath vratham mama*” (this is my vow) in srI rAmAyaNam and you
+  believed his words. Since those words are not fulfilled yet, she says
+  that “it is a lie”. His truthful words in srI rAmAvathAram and his
+  lies in krishNAvathAram are the refuge for the devotees \[In [4th
+  pAsuram](https://divyaprabandham.koyil.org/index.php/2015/11/thiruvaimozhi-2-1-4-kadalum-malaiyum/),
+  his lies are explained\].
+- *un meyn nIrmai thORRAyE* – you lost your beauty! You, who mercifully
+  help remove darkness of the world, have lost your shine yourself.
+</details>
+</details>
 </details>

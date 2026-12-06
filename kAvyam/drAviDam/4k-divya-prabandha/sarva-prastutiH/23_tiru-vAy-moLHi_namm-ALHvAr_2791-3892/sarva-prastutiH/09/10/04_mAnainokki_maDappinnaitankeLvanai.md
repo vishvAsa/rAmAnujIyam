@@ -1,7 +1,6 @@
 +++
 title = "०४ मानैनोक्कि मडप्पिन्नैतन्केळ्वनै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७७५ - ०४</summary>
 
 मानैनोक्कि मडप्पिन्नैतन्केळ्वनै  
@@ -160,5 +159,142 @@ Whose walls rise up to the sky, is indeed our haven.
 \(i\) The doe-eyed Consort of the Lord is the unfailing intercessor between man and God and the Āḻvār is, therefore, sure of the salvation of his addressee (the worldlings) whom he advises to approach the Lord through the good offices of the Divine Mother.
 
 \(ii\) The Āḻvār has indeed to deal with a cross-section of humanity, with varying degrees of spiritual calibre and equipment. He would not, therefore, leave out of his purview those who have not, as yet, developed that robust faith in the Lord, which makes them look upon Him as the Ready Means (siddhopāya), the Means and the End, rolled into one. For the lesser grades of mankind, he preaches the form of worship involving the use of materials, such as flowers, fresh and fine, honey etc., the ‘Sāṅga Bhakti’, as it is called, vide aphorism 227 of ‘Ācārya Hṛdayam’.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fourth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Approach emperumAn in thirukkaNNapuram with the purushakAram (recommendation) of nappinnaip pirAtti”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mAn – deer  
+nai – to feel anguished (having lost)  
+nOkki – having eyes  
+madam – complete in all qualities  
+pinnai than – for nappinnaip pirAtti  
+kELvanai – being the beloved lord  
+thEnai – being enjoyable like honey (as said in “*rasOvaisa:*“)  
+vAdA – fresh  
+malar ittu – with flowers  
+nIr – all of you  
+iRainjumin – worship;  
+vAnai – sky  
+undhu – tall to be pushing  
+madhiL sUzh – surrounded by fort  
+thirukkaNNapuram – thirukkaNNapuram
+
+(as “the abode where I can present myself to my devotees”)  
+thAn nayandha – desired himself  
+perumAn – sarvESvaran  
+saraN AgumE – in the form of being the refuge, will remain the recipient of your worship.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+All of you worship emperumAn who is the beloved lord of nappinnaip pirAtti, who is complete in all qualities and is having eyes which will make deer feel anguished, with fresh flowers; sarvESvaran in the form of being the refuge, will remain the recipient of your worship, is on his own desire in thirkkaNNapuram, which is surrounded by tall fort which is tall enough to be pushing the sky. “*thEnai vAdA malar*” could mean flower which has ever-flowing honey.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *mAnai nOkki* – One who is having eyes which make deer feel anguished.
+  Her eyes are such that, deer will feel ashamed having lost to her.
+- *madap pinnai than kELvan* – One who is the beloved lord of nappinnaip
+  pirAtti who has qualities such as femininity.
+- *thEnai* – One who is ultimately enjoyable. I am asking you to drink
+  this neem juice \[sarcasm\].
+- *vAdA malar ittu nIr iRaijumin* – Offer fresh flowers and approach
+  him. Approaching him is as tasteful as mixing honey and fresh flowers.
+- *vAnai …* – The town which is surrounded by fort which appears to be
+  scraping the sky and pushing it. Saying that the town is
+  well-protected and cannot be approached by evil entities.
+- *thAn nayandha perumAn* – sarVESvaran residing here with eagerness
+  thinking “this is the apt place to engage with my devotees”.
+- *saraN AgumE* – He is your protector. Just as the fort protects him,
+  he will be the fort for you.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Fourth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Approach emperumAn in thirukkaNNapuram with the purushakAram (recommendation) of nappinnaip pirAtti”.
+
+*mAnai nOkki madap pinnai than kELvanai*  
+*thEnai vAdA malar ittu nIr iRainjumin*  
+*vAnai undhum madhiLsUzh thirukkaNNapuram*  
+*thAn nayandha perumAn saraNAgumE*
+
+All of you worship emperumAn, who is the beloved lord of nappinnaip pirAtti, who is complete in all qualities and is having eyes which will make deer feel anguished, with fresh flowers. sarvESvaran in the form of being the refuge, will remain the recipient of your worship and is on his own desire in thirkkaNNapuram, which is surrounded by tall fort which is pushing to the sky. “*thEnai vAdA malar*” could mean flower which has ever-flowing honey.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+नाऩ्गाम् पासुरम्। मिगवुम् इऩियवऩाऩ कण्णऩै नप्पिऩ्ऩैप् पिराट्टियिऩ् सेर्त्तियिले आरादियुङ्गळ् ऎऩ्गिऱार्।
+
+*माऩै नोक्कि मडप् पिऩ्ऩै तऩ् केळ्वऩै*  
+*तेऩै वाडा मलर् इट्टु नीर् इऱैञ्जुमिऩ्*  
+*वाऩै उन्दुम् मदिळ्सूऴ् तिरुक्कण्णबुरम्*  
+*ताऩ् नयन्द पॆरुमाऩ् सरणागुमे*
+
+माऩे वरुन्दुम्बडियाऩ नोक्कैयुडैयवळाय् आत्मगुणबूर्त्तियै उडैयवळाऩ नप्पिऩ्ऩैप्पिराट्टिक्कुक् केळ्वऩाय् तेऩ्बोले इऩिमैयाग इरुक्कुम् कण्णऩै, वाडाद मलर्गळैक्कॊण्डु नीङ्गळ् आरादियुङ्गळ्। आगासत्तै उन्दित्तळ्ळुम्बडियाऩ ओक्कत्तै उडैय मदिळ् सूऴ्न्द तिरुक्कण्णबुरत्तैत् ताऩे विरुम्बिऩ सर्वेच्वरऩ् उङ्गळुक्कुप् पुगलिडमाग इरुप्पाऩ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+नाल्कनॆय पासुरम्-  
+आळ्वाररु हेळुत्तारॆ, “ तिरुक्कण्णपुरदल्लिरुव ऎंपॆरुमानरन्नु नप्पिन्नै पिराट्टिय पुरुषकारम् (शिफारस्सु) निंद समीपिसि.”  
+***मानै नोक्कि मडप्पिन्नैतन् केळ्वनै,  
+तेनै वाडा मलरिट्टु नीरिऱैञ्जुमिन्,  
+वानैयुन्दु मदिळ् शूऴ् तिरुक्कण्णपुरम्,  
+तान् नयन्द पॆरुमान् शरणागुमे ॥***  
+  
+ऎंपॆरुमानरन्नु ऎल्लरू हॊस हूवुगळिंद पूजिसि, अवरु नप्पिन्नै पिराट्टिय प्रियवाद नायकरु. अवरु ऎल्ला गुणगळल्लू परिपूर्णरु. जिंकॆयन्नू नाचिसुवंतह कण्णुगळन्नु हॊंदिद्दारॆ. सर्वेश्वरनु आश्रयदातनु निम्म पूजॆयन्नु यावागलू स्वीकरिसुवनु. बृहदाकारवागिरुव आकाशक्कॆ चाचिकॊंड कोटॆयिंद आवृत्तवागिरुव तिरुक्कण्णपुरदल्लि अवनु तन्न इच्छॆयिंदले निंतिद्दानॆ.  
+इल्लि ‘तेनै वाडा मलर्’ ऎंदरॆ यावागलू जेनन्नु सूसुव, बाडद हूवु ऎंदु अर्थ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**नालुगव पाशुरमु-** “नप्पिन्नै पिराट्टि यॊक्क पुरुषाकारमु (सिफार्सु) तो तिरुक्कण्णपुरंलो उन्न भगवानुडिनि आश्रयिंचंडि” अनि आळ्वारु तॆलुपुतुन्नारु.
+
+मानै नोक्कि मडप्पिन्नै तन्‌ केळ्वनै  
+तेनै वाडा मलरिट्टु नीर्‌ इऱैंजुमिन्  
+वानै उंदुं मदिळ्‌ शूळ्‌ तिरुक्कण्णपुरं  
+तान्‌ नयंद पॆरुमान् शरणागुमे
+
+समस्थ गुण संपूर्णुडु, जिंकलकि ईर्ष्य कलिगिंचे अंदमैन मृग नेत्रालु उन्नवाडु, नप्पिन्नै पिराट्टि यॊक्क प्रियुडु अयिन भगवानुडिनि मीरंदरू ताजा पूलतो आराधिंचंडि. आश्रित वत्सलुनि रूपमुलो सर्वेश्वरुडु, आकाशान्नि अंटुकुनेटंत ऎत्तैन कोटलुन्न  तिरुक्कण्णपुरंलो तन प्रीतितो कॊलुवै उंडि मन सेवलनु स्वीकरिस्तुन्नारु. “तेनै वाडा मलर्” अनगा नित्यमु तेनॆलु कारुस्तुन्न पुष्पालु अनि अर्थमु.
+</details>
 </details>
 </details>

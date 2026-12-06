@@ -1,7 +1,6 @@
 +++
 title = "११ ऒळिविन्रि त्तिरुमूळिक्कळत्तुरैयुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७४९ - ११</summary>
 
 ऒळिविन्रि त्तिरुमूळिक्कळत्तुरैयुम् ऒण् शुडरै  
@@ -234,5 +233,108 @@ I
 This decad will cut out the bondage of its chanters, the worldly ties, which operate as an impediment to the attainment of God-head. In other words, this decad cures the malady of separation from the Lord and the resultant state of desolation.
 
 The resplendent Lord, in His iconic manifestation in Tirumūḻikkaḷam, is the Doctor who stays on permanently in our midst, determined to cure the malady of ‘saṃsāra’ of the devout seekers.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “This decad will eradicate the samsAra dhuritha (difficulties in bondage) which is the equivalent of separation from perumAL, for those who learn/practice it”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ozhivu inRi – to not separate (ever)  
+thirumUzhikkaLaththu – in thirumUzhikkaLam  
+uRaiyum – due to eternally residing  
+oN sudarai – one who is having distinguished radiance  
+ozhivillA – unable to sustain in separation  
+aNi – beautiful  
+mazhalai – gibberish \[childish speech\]  
+kiLi mozhiyAL – one whose speech matches a parrot’s  
+alaRRiya – spoke incoherently due to her sorrow  
+sol – pAsuram  
+vazhu illA – without any shortcoming (in that love)  
+vaN kurugUr – leader of the distinguished [AzhwArthirunagari](http://azhwarthirunagari.koyil.org)  
+satakOpan – [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)  
+vAyndhu uraiththa – spoken after approaching and enjoying ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s qualities)  
+azhivu illA – not leaving the hearts of the enjoyers  
+Ayiraththu ippaththum – this decad among the thousand pAsurams  
+nOy – the disease of samsAra (which is the cause for separation from bhagavAn)  
+aRukkum – will eradicate.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), who is the leader of the distinguished [AzhwArthirunagari](http://azhwarthirunagari.koyil.org), whose beautiful childish speech matches a parrot’s speech, incoherently spoke these pAsurams without any shortcoming, due to his \[her\] sorrow of being unable to sustain in separation from [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is eternally residing in thirumUzhikkaLam to not separate from there and is distinguishably radiant due to that. This decad among the thousand pAsurams which are spoken after approaching and enjoying emperumAn’s qualities, which are not leaving the hearts of the enjoyers, will eradicate the disease of samsAra.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *ozhivinRith thirumUzhikkaLaththu uRaiyum* – One who eternally resides
+  in this town without ever contemplating to leave.
+- *oN sudar* – This is the radiance acquired due to his presence in this
+  town as said in [thirunedundhANdagam
+  10](https://divyaprabandham.koyil.org/index.php/2018/11/thirunedunthandakam-10-part-2/)
+  ‘*pinnAnAr vaNangum sOdhi thirumUzhikkaLam*‘ (the radiant lord in
+  thirumUzhikkaLam who is worshipped by those who are of later times);
+  the radiance acquired due to the enjoyability in the town and his
+  presence for the sake of those who are of later times.
+- *ozhivillA* – Just as
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  cannot sustain without this town , parAnguSa nAyaki cannot sustain
+  without him; she is of the nature to say as said in SrI rAmAyaNam
+  ayOdhyA kANdam 53.31 “*na cha sIthA thvayA hInA nachAhamapi rAghava*”
+  (Oh rAghava! I too will not sustain in separation from you just as
+  sIthA would not).
+- *aNi mazhalaik kiLi mozhiyAL* – One who is having speech which is
+  similar to that of a beautiful, young parrot.
+- *alaRRiya sol* – The words which were spoken incoherently due to her
+  sorrow.
+- *vazhu illA vaN kurugUrch chatakOpan* – AzhwAr who is no less than
+  pirAtti (SrI mahAlakshmi) herself in any aspect.
+- *vAyndhu uraiththa* – approached and spoke; implying that it was
+  spoken with great emotions considering the intimate relationship.
+- *azhivu illA Ayiraththu ippaththu* – This decad which will stay
+  forever in the hearts of those who heard it. For those who heard this
+  decad, it will bring in the emotions every time, as if it is happening
+  in the present.
+- *nOy aRukkumE* – It will eradicate the disease of separation from
+  bhagavAn; one need not unite and separate, and then suffer by falling
+  at the feet of animals/birds; one will enter the abode where there is
+  no separation.
+</details>
 </details>
 </details>

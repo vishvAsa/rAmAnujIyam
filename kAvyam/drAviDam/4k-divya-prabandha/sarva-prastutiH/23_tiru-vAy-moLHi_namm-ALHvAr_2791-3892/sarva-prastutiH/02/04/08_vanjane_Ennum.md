@@ -214,4 +214,131 @@ The key idea that svAmi deshikan stresses as supporting BhagavAn’s guNam of vy
 
 shrI PBA explains the above thought as follows: “tannaik kolla ninaitta kamsanaik konRozhittu ippaDiyE Ashrita virOdhikaLai pOkka vallavan enRu aDiyavarkku AshvAsa janakanAmavan” – The devotees look at this incident of His eliminating the mighty but evil kamsa, and get the relief and confidence that likewise He will eliminate all their obstacles readily. shrI Ve’nkaTeshAcArya gives a different interpretation for svAmi deshikan’s words 'sva-ripu hati kR^ita AshvAsanam' – 'miDukkanAna kamsanai azhiyac ceidu tan-nimittamAna bhayattait tIrttu AshvAsanam paNNiyum'. The key words that give the difference in interpretation are – 'tan nimittamAna bhayattaip pOkki' – By removing the fear of the elders regarding His safety. By waiting to kill kamsa till He grew up, rather than killing Him even when He was only a child (as He did with the likes of pUtanA etc.), He relieved the fear and worry of devaki and vasudevar, who had pleaded with Him to hide His true identity from kamsa at the time He was born. In either interpretation, the key guNam revealed through the kamsa incident is that BhagavAn instills the confidence in the minds of His devotees that just as in the case of kamsa, He will always remove all the obstacles that come in the path of His devotees.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the eighth pAsuram – [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother asks [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) “How can my daughter, who accepted you as the refuge, suffer like your enemies?”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother wonders “even after being fully faithful to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who removes the hurdles of those who are close to him, what kind of suffering she is going through!”
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Eighth pAsuram – [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says “Neither you gave her your blissful experience nor you finished her like you finished kamsa; this is the suffering she got for thinking that you are her protector”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vanjanE – Oh deceptive one (one pretends to be humble)!  
+ennum – says  
+kai thozhum – (Considering out of love-anger “should I not worship him for such deception?”) folds her palms and worships
+
+(thinking about previous togetherness)  
+thana nenjam – her heart  
+vEva – to burn  
+nedidhu uyirkkum – breathes deeply/heavily  
+viRal – prideful  
+kanjanai – kamsa  
+vanjanai seydhIr – Oh one who killed him and finished his deception along with him!  
+ummai – you (who helped the girls in mathurA)  
+thanjam enRu – considering as refuge (for her)  
+ivaL – she  
+pattana – much suffering  
+E – How!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother looks at her daughter’s suffering – [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “Oh deceptive one (one pretends to be humble)!” and folds her palms and worships; thinking about their previous togetherness, her heart burns out of her heavy / deep breathing; [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says “Oh one who killed the prideful kamsa and finished his deception along with him!” and wonders as to why she is going through much suffering for considering you (who helped the girls in mathurA) as refuge (for her)!.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *vanjanE ennum* – When the mother says “he cheated you”, parAkuSa
+  nAyaki cannot bear that; she said “even when I said ‘no’, you deceived
+  me and being most generous, accepted me at your divine feet”.  His
+  nature is explained in thiruvAimozhi 1.7.7 “*thAnotti vandhu en thani
+  nenjai vanjiththu Unotti ninRu en uyiril kalandhu iyal*” (approaching
+  me, deceiving my heart, staying close to my body, he mixed inside me).
+  Thus she said “Oh generous one who deceived me even without my
+  knowledge and accepted me at your divine feet!”.
+- *kai thozhum* – Being grateful for being cheated, she salutes him.
+- *thana nenjam vEva nedidhuyirkkum* – Still she is unable to bear the
+  situation even after convincing her mother who was finding faults in
+  [emperumAn.](http://acharyas.koyil.org/index.php/sriman-narayanan/) She
+  breathes heavily such that her heart burns (due to intense emotions);
+  SrI rAmAyaNam sundhara kANdam 15.18 “*thathO malinasamvIthAm
+  rAkshasIbhis samAvruthAm \|  upavAsakruSAm dhInAm ni:SvasanthIm puna:
+  puna: \|\|*” (Thereafter, (hanuman saw) sIthA pirAtti who was wearing
+  ragged clothes, surrounded well by rAkshasis, looking lean due to
+  abstaining from eating, fearful and frequently breathing heavily).
+  Previously she said in 4th pAsuram “*uLLam malanga*” – cutting into
+  pieces; in 7th pAsuram she said “*uLLuL Avi ularndhu ularndhu*” –
+  drying; here she says “*nenjam vEva*” – burning with fire; \[These
+  relate to [bhagavath gIthA](http://githa.koyil.org/) 2.24
+  “*achchEdhyOyam adhAhyOyam aklEdhya: aSOshya Eva cha*”
+  ([AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  cannot be cut, cannot be burnt, cannot be soaked in water, cannot be
+  dried) – i.e., her AthmA is suffering so much\].
+- *viRal kanjanai vanjanai seydhIr* – you destroyed the prideful kamsa.
+  You defeated the one who wanted to defeat you. Would you act the same
+  way with devotees and others? \[i.e., you get defeated by devotees
+  like mother yaSodhA and you defeat your enemies like kamsa – but now
+  you seem to be desirous to defeat my daughter who is your devotee\].
+- *ummaith thanjan enRu* – [parAnkuSa
+  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother is
+  quoting her daughter “being fully surrendered to
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)” –
+  but the mood of parAnkusa nAyaki is such that she is saying “I have
+  unfortunately surrendered unto you”. Looking at her daughter’s state,
+  it looks as though she is saying that she has surrendered to a cruel
+  person though she has surrendered to
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  is the protector of all.
+- *ivaL pattanavE* – The torture you are giving to her seems as lengthy
+  as mahAbhAratham (which is a huge epic). You have not made her to be
+  like samsAris (since she feels even your deception is a great favour);
+  you have not given yourself to her like you have done with nithyasUris
+  (since her heart is still burning in separation); you have not made
+  her to be like us who have patience and full faith as said by sIthA
+  pirAtti in SrI rAmAyaNam sundhara kANdam 9.30 “… *thath thasya
+  sadhruSam bhavEth*“(SrI rAma himself destroying lankA and rescuing me
+  is that which will fit his nature – so I will wait for his arrival)
+  \[Generally, mothers are supposed to be focused on upAyam (means) –
+  where they wait for
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  to protect us at his will, friends are focused on sambhandham/svarUpam
+  (one’s relationship with bhagavAn) and beloved-girl is focused on
+  upEyam (goal of being with bhagavAn)\]; you have not killed her like
+  you killed kamsa. Instead of accepting my approach, she has taken up
+  to you directly – how long are you going to make her suffer?
+</details>
+</details>
 </details>

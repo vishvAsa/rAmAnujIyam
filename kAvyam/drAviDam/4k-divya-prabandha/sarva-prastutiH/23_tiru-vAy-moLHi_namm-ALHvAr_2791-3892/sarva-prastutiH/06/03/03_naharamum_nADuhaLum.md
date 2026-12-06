@@ -1,7 +1,6 @@
 +++
 title = "०३ नहरमुम् नाडुहळुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३६७ - ०३</summary>
 
 नगरमुम् नाडुगळुम् ञाऩमुम् मूडमुमाय्,  
@@ -165,5 +164,124 @@ There are some, enjoying the luxuries of life in big cities with extra amenities
 भूमियागियू, विशुमाय् - (प्रकाशस्थानवाद) आकाश (सुर लोक) नागियू, शिकर माड* - शिखरगळुळ्ळ उप्परिगॆगळिन्द शू-परिवृतवाद, तिरुविण्णकर्-श्रीदि व्यपुरियल्लि, शेर्‌न-नित्यवास माडुव, पिर्रा-सर्वॆश्वरन, पुकर्‌ कॊळ् - औज्वल्यवुळ्ळ, कीर्ति यल्लाल् -गुणप्रशंसॆयन्नु बिट्टरॆ, याव‌ुम् - यारिगू, पुण्णियम्-उजीवन साधनवाद सुकृतवु, इल्लिये-इल्लवष्टॆ !
 
 ता॥ नगरग्रामगळू, ज्ञानमाड्यगळू, ज्योतिरन्न कारगळू, भूलोक सुरलोकगळू, ताने आगि उन्नत सौधपरिवृतवाद श्रीदिव्य पुरियल्लि नित्यवासमाडुव सर्वॆश्वरन अत्युज्वल दिव्य कीर्तिप्रशंसॆ यन्नु बिट्टरॆ उजीवन साधनवु इन्नु यावुदू यारिगू इल्लवष्टॆ!
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the third pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “There is no means \[for being uplifted\] other than the auspicious qualities of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who descended to thiruvinNNagar”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nagaramum – city which has many knowledgeable persons  
+nAdugaLum – countryside which has many ordinary persons
+
+(the cause for such situations)  
+gyAnamum – knowledge  
+mUdamum – foolishness  
+Ay – being
+
+(having equality for such gyAnam and agyAnam)  
+nigar – match  
+il – not having  
+sUzh – expansive  
+sudar – radiance  
+Ay – being  
+iruL – darkness (which is lacking such radiance)  
+Ay – being  
+nilan – (abode of such darkness) earth  
+Ay – being  
+visumbu – (abode of radiance) sky  
+Ay – being  
+sigaram – having peaks  
+mAdangaL – mansions  
+sUzh – surrounded  
+thiruviNNagar – in thiruviNNagar  
+sErndha – one who is residing well  
+pirAn – sarvESvaran’s  
+pugar – radiance  
+koL – having  
+kIrththi – glorious qualities  
+allAl – other than  
+yAvarkkum – for everyone  
+puNNiyam – fortune which leads to uplifting  
+illai – not there
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+sarvESvaran who is being \[having forms as\] city which has many knowledgeable persons and countryside which has many ordinary persons, knowledge and foolishness, matchless, expansive radiance and darkness, earth and sky, is residing well in thiruviNNagar which is surrounded by mansions having peaks; for everyone, there is no other fortune which leads to uplifting, than such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s radiant, glorious qualities.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *nagaramum nAdugaLum* – City people who are engaged in enjoyment and
+  countryside people who work hard to earn their livelihood.
+  Alternatively – this could imply limited (urban) and unlimited (rural)
+  aspects.
+- gyAnamum mUdamumAy – Knowledge which facilitates true understanding of
+  objects, and ignorance which leads to misunderstanding the objects.
+- *nigaril sUzh sudarAy iruLAy* – Being the all-pervading radiance which
+  is incomparable and the darkness which is the opposite to that.
+- *nilanAy visumbAy* – Earth which has \[a beautiful\] form and sky
+  which is formless. Also explained as earth which is hard and sky which
+  is light.
+- *sigaram …* – The benefactor who is residing perfectly in
+  thiruviNNagar which is surrounded with mansions which are having
+  terraces which resemble mountain peaks.
+- *pugar koL kIrththi allAl illai* – His glories are diminished in
+  paramapadham; \[that is because\] there is no one lesser than him
+  there; everyone is equal to him in paramapadham as said in [SrI
+  bhagavath gIthA 14.2](http://githa.koyil.org/index.php/14-2/) “*mama
+  sAdharmyam AgathA:*” (having attained equanimity with me), muNdaka
+  upanishath “*paramam sAmyam upaithi*” (Attaining complete equanimity)
+  and periya thirumozhi 11.3.5 “*thammaiyE okka aruL seyvar*” (He will
+  bless his devotees to become equal to him). Wouldn’t one’s glories
+  shine only when helping inferior persons?
+- *yAvarkkum puNNiyamE* – Other than his glories, there is no means for
+  the uplifting of everyone. Whatever one seeks for one’s own uplifting
+  will only be a hurdle in reality; in “minnidai madavAr”, as he was
+  coming, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) said
+  “don’t come” and was going to be finished; the means sought by
+  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  is a hurdle for himself; the means shown by
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  will bind emperumAn himself \[for uplifting; this is the firm nature
+  of the upAyam \[means\].
+</details>
 </details>
 </details>

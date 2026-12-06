@@ -1,7 +1,6 @@
 +++
 title = "१० तॊल्लरुळ् नल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३३० - १०</summary>
 
 तॊल्लरुळ् नल्विऩैयाल् सॊल्लक्कूडुङ्गॊल्  
@@ -179,5 +178,123 @@ Where thousands of brahmins, pious and gracious, have their abode.
 ता॥ सखियरे ! अवन स्वाभाविकवाद कृपॆयन्नु भूलोकद जनरू परमपदवासिगळू सेविसि अनुभविसुवन्तॆ अवनु बन्दु निन्तिरुव क्षेत्रवाद भागवतोत्तम परिपूर्णवाद श्री संवृद्धि पुरदल्लि दिव्यकृपानिधियाद नम्म स्वामियाद नारायणन नाम गळन्ने नावु नम्म सुकृत विशेषदिन्द यावागलू सङ्कीर्तन माडलु (ननगॆ) साध्यवागुवुदो ? 
 614 
 पञ्चम शतक,
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the tenth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “Will I be able to see [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and recite his divine names out of love, by his natural mercy?”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “Will it be possible for us to recite the divine names of nArAyaNa who is naturally related to us and is residing in thiruvallavAzh which is the abode of distinguished personalities, by his mercy?”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thol – natural  
+aruL – his benefactorship  
+maNNum – residents of samsAram (material realm)  
+viNNum – residents of paramapadham (spiritual realm)  
+thozha – to worship and enjoy  
+ninRa – where he descended to and stood in  
+thiru – having prosperity  
+nagaram – town  
+nal – caring towards his devotees even more than himself  
+aruL – having mercy  
+Ayiravar – thousand devotees  
+nalan – goodness in the form of knowledge about him, love towards him etc  
+Endhum – beholding  
+thiruvallavAzh – in thiruvallavAzh  
+nal – well  
+aruL – having mercy  
+nam – making us enjoy  
+perumAn – being lord  
+nArAyaNan – nArAyaNan who is with all auspicious qualities and wealth, his  
+nAmangaL – divine names which express those qualities, wealth etc  
+thOzhimIrgAL – Oh friends (who are joyful to recite such divine names)!
+
+(his)  
+thol – natural  
+aruL – mercy  
+nal vinaiyAl – virtuous aspects  
+solak kUdum kol – will we be able to recite?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+sarvESvaran descended to and stood in prosperous thiruvallavAzh to have the residents of both samsAram and paramapadham worship and enjoy his natural benefactorship. There are thousand devotees who are caring towards his devotees even more than himself, who behold the goodness in the form of knowledge about him, love towards him etc. He is nArAyaNan who is with all auspicious qualities and wealth, having mercy and letting us enjoy him. Oh friends! will we be able to recite his divine names which express those qualities, wealth etc, by the virtuous aspects which are his natural mercy? Also explained as – aruL also implies his favour. Will we be able to praise him by his virtuous deeds out of his mercy?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *thol aruL* – By his natural mercy.
+- *nal vinaiyAl* – That is, by seeing him and as a result of that joy,
+  will we be able to recite \[his divine names\]? Explained as – seeing
+  him by his natural mercy, and being pleased with that, will we be able
+  to recite his divine names; nalvinai – joy. Alternative explanation –
+  By the virtuous deeds which are a result of his natural mercy, will we
+  see him and recite his names? ammangi ammAL (an AchArya) would explain
+  the meaning of the whole sentence as – “due to one’s sin, one’s tongue
+  will be dry; [parAnguSa
+  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
+  ‘will we be fortunate to have saliva in our tongue and be able to
+  recite his divine names?'”.
+- *thol aruL* – The great town where he stood to have his unblemished
+  mercy be worshipped by the residents of both samsAram and
+  paramapadham.
+- *nal aruL Ayiravar* – Those who are even more caring than
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in
+  protecting the citizens/children.
+- *nalan* … – The town which lives by praising his auspicious qualities;
+  the town which lives by performing mangaLASAsanam \[benediction\] out
+  of love towards him.
+- *nal aruL nam perumAn* –
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  is having good mercy and is being our lord. good mercy – vAthsalyam
+  (motherly care). The meaning of the word nArAyaNa includes vAthsalyam
+  \[his motherly care of being the antharyAmi of every entity\] and
+  svAmithvam \[his supremacy of being the support for every entity\].
+  First [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
+  explains the meaning of the word nArAyaNa and then recites the word
+  “nArAyaNa”.
+- *nArAyaNan nAmangaLE* – The word “nArAyaNa” ascertains
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  \[his true nature of being the antharyAmi and the support for all
+  entities\]. All other names explain the qualities and activities of
+  such
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  is established by such specific aspects \[of being the antharyAmi and
+  the support for all entities\].
+</details>
 </details>
 </details>

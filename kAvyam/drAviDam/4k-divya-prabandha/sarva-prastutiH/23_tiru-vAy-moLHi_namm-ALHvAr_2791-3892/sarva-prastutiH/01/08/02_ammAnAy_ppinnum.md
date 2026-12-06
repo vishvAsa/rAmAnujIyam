@@ -225,4 +225,92 @@ ammAnAip pinnum em mANbum AnAn vem mA vAi kINDa SemmA kaNNanE.
 
 "ammAnAi vem mA vAi kINDa SemmA kaNNan, pinnum em mANbum AnAn – This Lord of mine not only intermingled with nitya sUri-s without distinction. but also took incarnations in leelA vibhUti in such forms as the beautiful broad lotus-colored red-eyes KaNNan, to destroy the evil keSi who came in the form of a horse, and at the same time to move intimately and without distinction with the people of this world (another demonstration of His Arjavam). His aiSvaryam expressed in His many incarnations is sung here." svAmi DeSikan conveys the gist of this pASuram through the words "svayam avatarati" – He takes incarnations Himself, in which He is not born like those who are born because of karma, but with His aiSvaryam completely undiminished, through His own free will, etc., for the protection of dharma and for the destruction of evil. In these incarnations, He moves with the devotees [[P209]] of this world with Arjavam, at their level without distinction. SrI PBA comments that through incarnations such as the KRshNa incarnation where He destroyed the asura in the form of a horse by tearing open his mouth, BhagavAn revealed His Rjutvam in His incarnations. SrI TirukkuDandai ANDavan notes that His beauty in His incarnations in more notable than in His nitya vibhUti – sa u SreyAn bhavati jAyamAnah.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In second pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s bonding with  his devotees in this samsAram (material realm).
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains the speciality of avathArams \[incarnations\] which are aimed at bonding with his devotees in this leelA vibhUthi (material realm).
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Second pAsuram – this pAsuram explains how [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) descends from nithya vibhUthi (spiritual realm) into this leelA vibhUthi (material realm), eliminates the enemies of the residents and bonds with them sincerely.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ammAnAy – being sarvasmAthaparan (supreme compared to everyone else) swAmi (master)  
+vem – harsh/fierce  
+mA – horse  
+vAy – mouth  
+kINda – tore  
+sem – reddish  
+mA – big  
+kaNNan – krishNa who has such (reddish big) eyes  
+pinnum – further, not stopping with that  
+emmANbum AnAn – became great; became beautiful in various avathArams.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Being the supreme master, krishNa who has reddish big eyes, tore the mouth of the harsh/fierce horse and further acquired greatness/beauty in various avathArams. mANbu – It can also be explained that in krishNAvathAram, he manifested most enjoyable activities.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+- *mANbu* – beauty in avathArams is multifold compared to parathvam (in
+  paramapadham) – In yajur vEdham it is seen “…*sa u srEyAn bhavathi
+  jAyamAna:*” (…that
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  takes birth. After taking birth, he acquires great radiance).
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *ammAnAy* – thus being the supreme person
+- *vemmA vAy kINda semmA kaNNan pinnum emmANbum AnAn* – there was a
+  fierce animal – kEsi the horse; the one who tore its mouth. When kEsi
+  appeared with an open mouth in front of kaNNan
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
+  srI nAradha bhagavAn seaw that, became frightened and fell unconscious
+  screaming  “*jagadhasthamitham*” (the world is coming to an end). The
+  fear nAradha bhagavAn went through at that time,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) goes through
+  the same just by remembering that incident.
+- *semmA kaNNanE* – krishNa who is having the eyes which have blossomed
+  big and habe become reddish on the joy of destroying the enemy.
+- *pinnum emmANbum AnAn* – Not just stopping with that avathAram, he
+  assumed many other avathArms as explained in [srI bhagavath
+  gIthA](http://githa.koyil.org/) 4.5  “*bahUni mE vyathIthAni…*” (Oh
+  destroyer of enemies (arjuna)! I have also taken many births and you
+  have too. I remember all my births but you do not). *mANbu* means
+  beauty; the beauty of manifesting supremacy in human form is glorified
+  here.
+</details>
+</details>
 </details>

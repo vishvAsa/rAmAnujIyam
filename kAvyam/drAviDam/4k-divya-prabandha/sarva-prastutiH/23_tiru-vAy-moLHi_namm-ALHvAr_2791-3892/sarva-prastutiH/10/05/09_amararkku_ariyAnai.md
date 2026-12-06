@@ -1,7 +1,6 @@
 +++
 title = "०९ अमरर्क्कु अरियानै,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८३५ - ०९</summary>
 
 अमरर्क्कु अरियानै, तमर्गळ्कुऎळियानै  
@@ -138,5 +137,89 @@ Are indeed out of reach of ills and evils.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Lord is, no doubt, the Great Giver, rather the one and only Giver and there is no gift beyond Him. He is known as ‘Arthidhārtha paridhāna dhīkṣitha’. The ‘Ithihāsas’ and Purāṇas contain frequent references to the Lord’s benevolence unto the Devas vis-a-vis the Asuras, on whom the Lord inflicts sufferings. The Āḻvār has also alluded to this fact, quite often, in this hymnal itself. And yet, the Lord makes Himself scarce, that is, He does not reveal His glory and grandeur to the Devas, their exaltation notwithstanding, because they are only self-seekers, always wanting the Lord to cater to their selfish ends. Even Brahmā, who emerged from the lotus flower which sprouted from the Lord’s navel, couldn’t cash in that unique position of advantage and perceive the Lord’s prowess, His greatness and grandeur, to any appreciable extent. On the other hand, the Lord is easily accessible to the devout, whose love unto Him is one of purity and virginity, with no strings attached. Love rendered to God for God’s sake, culminating in benediction or glorification of God, carries with it the highest reward, namely, the possession of God Himself. This fact is brought home, in this song.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+In the ninth pAsuram, when asked “When birth etc are immaterial, what will happen to the sins which lead to other results” 
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “if you surrender unto him without any other expectation, the sins will leave on their own”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+amararkku – for brahmA et al who are prayOjanAntharaparas (those who seek other benefits)  
+ariyAnai – one who is difficult to attain  
+thamargatku – for the ananyaprayOjanas (those who seek kainkaryam only) who have the knowledge about their relationship with bhagavAn  
+eLiyAnai – one who is easy to attain
+
+(instead of accepting other benefits and leaving, being ananyaprayOjana)  
+amara – to fit well  
+thozhuvArgatku – those who worship  
+vinaigaL – sins which are hurdles for the attainment of the goal  
+amarA – will not touch.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is difficult to attain for brahmA et al who are prayOjanAntharaparas and is easy to attain for the ananyaprayOjanas; for those who worship emperumAn to fit well, sins which are hurdles for the attainment of the goal, will not touch.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *amararkku ariyAnai* – Even for most intelligent persons such as
+  brahmA et al, he cannot be attained by their own efforts; SrI vishNu
+  purANam 1.9.55 “*yannAyam bhagavAn brahmA jAnAthi paramam padham*I
+  *thannathA: sma jagadhdhAma thava sarvagadhAchyutha* II” (Oh all
+  pervading achyutha! We bow down to that supreme dwelling place of
+  yours which even bhagavAn brahmA does not know and which is the
+  sustaining entity for the universe).
+- *thamargatku eLiyAnai* – One who is easy to attain for
+  ananyaprayOjana. Even for a monkey \[sugrIva\], a woman of the hunter
+  clan \[Sabari\], or rishis (sages), emperumAn is easily approachable;
+  as said in SrI rAmAyaNam kishkindhA kANdam 4.19 “*sugrIvam
+  SaraNamgatha:*” (SrI rAma surrendered to sugrIva), SankshEpa rAmAyaNam
+  “*sa: abhyagachchath mahAthEjA:*” (the very radiant, valorous SrI rAma
+  reached Sabari); SrI rAmAyaNam bAla kANdam 31.4 “*imausma
+  munisArdhUla*” (SrI rAma to viSvAmithra – Oh best among sages! We are
+  available to execute your orders).
+- *amarath thozhuvArgatku* – For those who worship him without any
+  expectation as ananyaprayOjana.
+- *amarA vinaigaLE* – The hurdles which are the cause for such seeking
+  of other benefits will not come close.
+</details>
 </details>
 </details>

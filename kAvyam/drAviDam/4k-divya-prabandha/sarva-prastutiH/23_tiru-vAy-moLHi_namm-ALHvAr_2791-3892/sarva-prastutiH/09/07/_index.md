@@ -1,7 +1,6 @@
 +++
 title = "+०७ ऎङ्कानलगङ्कळिवाय्"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
@@ -68,5 +67,62 @@ Vide aphorism 156 of ‘Ācārya Hṛdayam, Put briefly, the message in this dec
 > Parāṅkuśa Nāyakī. Alas! the Nāyakī, enthralled by Your exquisite
 > beauty, can hardly brook separation from You any longer. Please take
 > note of this fact and hasten to her”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+[Previous decad](https://divyaprabandham.koyil.org/index.php/2019/08/thiruvaimozhi-9-6-urugumal/)
+
+**Highlights from **[thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)**‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+
+In the seventh decad, previously, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) became weak after remembering emperumAn’s qualities; that weakness led to desire for external experience; AzhwAr highlighted the following aspects of sarvESvaran who was mercifully residing in thirumUzhikkaLam to facilitate such experience for AzhwAr:
+
+1.  his ultimately enjoyable form 2.  his being enjoyable for distinguished people 3.  his distinguished form which reveals his lordship 4.  his eternally enjoyable lordship 5.  his having great wealth 6.  his relationship with the inseparable SrI mahAlakshmi 7.  his having very radiant limbs 8.  his greatly beautiful form 9.  his distinguished symbols of lordship 10. his having causeless mercy
+
+Meditating upon these, [AzhwAr](https://srivaishnavagranthamstamil.wordpress.com/2019/08/14/anthimopaya-nishtai-18/) becomes distressed due to not attaining and enjoying such sarvESvaran and tries to attain him through gataka (messenger). AzhwAr is mercifully explaining this in the mood of a beloved consort of sarvESvara, the lord, after having separated from him, to enjoy his beauty which is difficult to handle in separation, and sent some birds as messengers. She sends messengers in [thiruvAimozhi 1.4](https://divyaprabandham.koyil.org/index.php/2015/07/thiruvaimozhi-1-4-anjiraiya/) “*anjiRaiya mada nArAy*” having his “*aparAdha sahathvam*” (tolerating mistakes) as the means, in [thiruvAimozhi 6.1](https://divyaprabandham.koyil.org/index.php/2017/10/thiruvaimozhi-6-1-vaigal/) “*vaigal pUngazhivAy*” having his “*SEshithva sambandham*” (relationship as lord) as the means, in [thiruvAimozhi 6.8](https://divyaprabandham.koyil.org/index.php/2018/04/thiruvaimozhi-6-8-ponnulagu/) “*ponnulagALIrO*” having his “*Ekarasathvam*” (loving nature) as the means and in this decad having his “*saundharyam*” (beauty) as the means; *aparAdha sahathvAchcha vibhO: sambandha vaibhavAth \|
+aikarasyAchcha saundharyAdh gatakAn yAchathE muni: \|\|*
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+
+Previously [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who became pleased after painfully meditating upon [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s qualities, due to misfortune, again became distressed, and reveals his state of surviving if emperumAn is attained and perishing on not attaining emperumAn, through the words of someone else \[in feminine mood\].
+
+A pirAtti (consort of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)) who united with emperumAn naturally and separated, being distressed on immersing in his physical beauty, went to a garden with the help of her helpless state. She sees the birds there and tells them “emperumAn is mercifully standing in thirumUzhikkaLam as said in [thirunedundhANdagam 10](https://divyaprabandham.koyil.org/index.php/2018/11/thirunedunthandakam-10-part-2/) ‘*pinnAnAr vaNangum sOdhi thirumUzhikkaLam*‘ (the radiant lord in thirumUzhikkaLam who is worshipped by those who are of later times) so that the messengers need not try hard; since he will not abandon those who are favourable towards him, he must be unaware of my state; since he is most merciful, if you inform my state, he will come; you should inform him ‘would those who are separated from you, survive?’ ” and requests them humbly. AzhwAr explains his state through the mood of such a pirAtti. In [thiruvAimozhi 1.4](https://divyaprabandham.koyil.org/index.php/2015/07/thiruvaimozhi-1-4-anjiraiya/) “*anjiRaiya mada nArAy*“, she thought “He has not come due to my own mistakes; if he is reminded of his aparAdha sahathvam, he will come” and sent the messenger considering his aparAdha sahathvam as the means; in [thiruvAimozhi 6.1](https://divyaprabandham.koyil.org/index.php/2017/10/thiruvaimozhi-6-1-vaigal/) “*vaigal pUngazhivAy*“, she thought “since he stops when he sees something good, he saw the richness in thiruvaNvaNdUr and stayed there. If we inform him about my suffering, he will not focus on his own pleasure” and sent the messenger; in [thiruvAimozhi 6.8](https://divyaprabandham.koyil.org/index.php/2018/04/thiruvaimozhi-6-8-ponnulagu/) “*ponnulagALIrO*“, a pirAtti who set out to go to thirukkOLUr but stopped short due to her lack of strength, subsequently did not see him coming and thought “the reason for his non-arrival is his vast opulence; but since he likes to enjoy with his devotees, he will come” and sent the messenger considering his “aikarasyam” as the means; in this decad she thinks “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is not coming since he cannot abandon those who are favourable towards him; this is his physical beauty; these are his qualities; hence, would those who are separated from him, survive?” and sending the messenger having his physical beauty and qualities as the means.
+
+Each pAsuram is discussed subsequently.
+
+- [pAsuram
+  1](https://divyaprabandham.koyil.org/index.php/2019/08/thiruvaimozhi-9-7-1-enganal-agangazhivay/)
+- [pAsuram
+  2](https://divyaprabandham.koyil.org/index.php/2019/08/thiruvaimozhi-9-7-2-numarodum-piriyadhe/)
+- [pAsuram
+  3](https://divyaprabandham.koyil.org/index.php/2019/08/thiruvaimozhi-9-7-3-thakkilame-kelirgal/)
+- [pAsuram
+  4](https://divyaprabandham.koyil.org/index.php/2019/08/thiruvaimozhi-9-7-4-thirumeni-adikalukku/)
+- [pAsuram
+  5](https://divyaprabandham.koyil.org/index.php/2019/08/thiruvaimozhi-9-7-5-theli-visumbu/)
+- [pAsuram
+  6](https://divyaprabandham.koyil.org/index.php/2019/08/thiruvaimozhi-9-7-6-thudhuraiththal/)
+- [pAsuram
+  7](https://divyaprabandham.koyil.org/index.php/2019/08/thiruvaimozhi-9-7-7-sudar-valaiyum/)
+- [pAsuram
+  8](https://divyaprabandham.koyil.org/index.php/2019/08/thiruvaimozhi-9-7-8-enakkonru-paniyirgal/)
+- [pAsuram
+  9](https://divyaprabandham.koyil.org/index.php/2019/08/thiruvaimozhi-9-7-9-pundhuzhay-mudiyarkku/)
+- [pAsuram
+  10](https://divyaprabandham.koyil.org/index.php/2019/08/thiruvaimozhi-9-7-10-thagavanru/)
+- [pAsuram
+  11](https://divyaprabandham.koyil.org/index.php/2019/08/thiruvaimozhi-9-7-11-ozhivinri/)
 </details>
 </details>

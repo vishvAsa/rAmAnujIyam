@@ -1,7 +1,6 @@
 +++
 title = "०१ मालैनण्णि त्तॊळुदॆळुमिनोविनैकॆड"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७७२ - ०१</summary>
 
 मालैनण्णि त्तॊळुदॆळुमिनोविनैकॆड  
@@ -172,5 +171,157 @@ And salvation attain, purged of your sins, one and all.
 \(i\) What the Āḻvār preaches, in this decad, is briefly mentioned here. There is indeed no restriction on the flowers with which the Lord is to be worshipped. No flower is taboo and, in the name of burning incense, as part of worship, even a heap of garbage could be burnt and smoke raised therefrom. The outward offerings may be trifles but, in God’s eyes, they carry much weight when offered with humility and devotion.
 
 \(ii\) The sea seems to have receded from the township since; it might have been right on the sea-shore, with the billows breaking against the temple walls, during the days of the Āḻvār.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the th pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is briefly highlighting the surrender explained in this decad by saying “Surrender unto emperumAn who is mercifully standing in thirukkaNNapuram to have all your sorrows eliminated”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vElai – by the ocean which is having rising tides  
+mOdhum – hit by  
+madhiL sUzh – surrounded by fort  
+thiurukkaNNapuraththu – one who is residing in thirukkaNNapuram  
+Alil mElAl amarndhAn adi iNaigaL – towards the divine feet of emperumAn protecting the universe, being vatathaLaSAyi (resting on pipal leaf), with agadithagatanA sAmarthyam (ability to unite opposing aspects)  
+mAlai – great love  
+naNNi – acquiring  
+kAlai mAlai – without distinguishing between night and day
+
+(matching the desire)  
+kamala malar – distinguished lotus flowers  
+ittu – offering  
+nIr – you  
+vinai – your sorrow which blocks the enjoyment  
+keda – be relieved  
+thozhudhu ezhuminO – engage in acts which match the servitude and attain upliftment, as said in “*badhdhAnjaliputA:*“.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn protecting the universe, being vatathaLaSAyi, with agadithagatanA sAmarthyam, is residing in thirukkaNNapuram which is surrounded by fort which is hit by the rising tides of the ocean. Acquiring great love for the divine feet of such emperumAn, offering distinguished lotus flowers without distinguishing between night and day, be relieved from your sorrow which blocks the enjoyment and engage in acts which match the servitude and attain upliftment as said in “*badhdhAnjaliputA:*“. \[Alil\] mElAl means atop the leaf. Al here is just for sound.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *mAlai naNNith thozhudhu ezhuminO* – Try to attain upliftment by
+  surrendering unto the divine feet of sarvESvaran. mAl indicates love
+  which is a result of friendship, implying  “acquire love”; that is,
+  being a devotee. Due to his familiarity with what is said in
+  thiruvAimozhi 1.1.1 “*thozhudhezhu*” (worship and rise), here he is
+  saying “*thozhudhu ezhiminO*“. Since he was engaged in prapaththi
+  (surrender) based on emperumAn’s mercy as said in thiruvAimozhi 1.1.1
+  “*aruLinan*” (mercifully gave), he is speaking with that impression.
+- *ezhuminO* – AzhwAr is telling for many \[in plural\] since
+  sarvESvaran is the lord of all AthmAs, and their servitude toward him
+  is a common state for everyone.
+- *vinai keda* – The hurdles in attaining bhagavAn; alternate
+  explanation – to eliminate the suffering in separation which was
+  experienced in thiruvAimozhi 9.9 “*malligai kamazh thenRal*“.
+- *kAlai mAlai* – Saying that there is no restriction in approaching and
+  surrendering to emperumAn. As said in [iraNdAm thiruvandhadhi
+  73](https://divyaprabandham.koyil.org/index.php/2018/01/irandam-thiruvandhadhi-73/)
+  “*Adhi nadu andhi vAy*” (during all times in the morning, noon and
+  night).
+- *kamala malar ittu* – Lotus is a representative of all flowers.
+  Implies that the materialistic objects which you desire, are
+  sufficient to be offered to emperumAn.
+- *nIr* – You are qualified enough.
+- *vElai …* – In thirukkaNNapuram which is surrounded by fort which is
+  hit by the rising tides since the ocean is nearby. Implying that it is
+  an invigorating abode.
+- *Alin mElAl amarndhAn* – One who rested on the pipal leaf, having all
+  the worlds in his stomach. Implies that even if your hurdles are very
+  difficult to be eliminated, he will eliminate them. Pray to his divine
+  feet.
+- *Alin mElAl amarndhAn* – Al – water, place. Also implies pipal leaf on
+  water; or on the space atop pipal; Al \[second one\] – word added to
+  have pleasing sound.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+First pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is briefly highlighting the surrender explained in this decad by saying “Surrender unto emperumAn who is mercifully standing in thirukkaNNapuram to have all your sorrows eliminated”.
+
+*mAlai naNNith thozhudhezhuminO vinai keda*  
+*kAlai mAlai kamala malar ittu nIr*  
+*vElai mOdhum madhiL sUzh thirukkaNNapuraththu*  
+*Alin mElAl amarndhAn adi iNaigaLE*
+
+emperumAn protecting the universe, being vatathaLaSAyi, with agadithagatanA sAmarthyam, is residing in thirukkaNNapuram which is surrounded by fort which is hit by the rising tides of the ocean. Acquiring great love for the divine feet of such emperumAn, offering distinguished lotus flowers without distinguishing between night and day, be relieved from your sorrow which blocks the enjoyment and engage in acts which match the servitude and attain uplifting as said in “*badhdhAnjaliputA:*“. \[Alil\] mElAl means atop the leaf. Al here is just for sound.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+मुदल् पासुरम्। आलिलैक् कण्णऩाऩ महोबगारगऩ् तिरुवडिगळिले ऎल्लाक्कालङ्गळिलुम् अऩ्बुडऩ् तॊण्डु सॆय्युङ्गळ् ऎऩ्ऱु इत्तिरुवाय्मॊऴियिऩ् मुक्कियक् करुत्तैच् चुरुक्कमाग अरुळिच्चॆय्गिऱार्।
+
+*मालै नण्णित् तॊऴुदॆऴुमिऩो विऩै कॆड*  
+*कालै मालै कमल मलर् इट्टु नीर्*  
+*वेलै मोदुम् मदिळ् सूऴ् तिरुक्कण्णबुरत्तु*  
+*आलिऩ् मेलाल् अमर्न्दाऩ् अडि इणैगळे*
+
+अलैवीसुम् कडलाले मोदप्पट्ट मदिळ् सूऴ्न्द तिरुक्कण्णबुरत्तिले वाऴुम्, आलिलैयिल् इरुन्दु जगत्तै रक्षित्त निऩैत्तुप्पार्क्कमुडियाद सॆयलैच् चॆय्द ऎम्बॆरुमाऩ् तिरुवडिगळैक् कुऱित्तु आसैयुडऩ् पगल् इरवु ऎऩ्ऱु वित्यासम् पार्क्कामल् सिऱन्द तामरैप्पूक्कळै समर्प्पित्तु नीङ्गळ् उङ्गळ् ऎम्बॆरुमाऩै अऩुबविप्पदऱ्कुत् तडैयाग इरुक्कुम् विऩैगळ् तीरुम्बडिक् कैङ्गर्यम् सॆय्दु वाऴ्च्चियैप् पॆऱुङ्गळ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+मॊदलनॆय पासुरम्-  
+आळ्वाररु संक्षिप्तवागि शरणागतियन्नु ई पासुरदल्लि विवरिसिद्दारॆ. “ निम्म ऎल्ला दुःखगळन्नु दूरमाडलु करुणॆयिंद तिरुकण्णपुरदल्लि निंतिरुव ऎंपॆरुमानरिगॆ शरणागतियन्नु माडि”.  
+  
+***मालै नण्णि त्तॊऴुदॆऴुमिनो विनैकॆड  
+कालै मालै कमलमलरिट्टु नीर्,  
+वेलै मोदुम् मदिळ् शूऴ् तिरुक्कण्णपुरत्तु,  
+आलिन्मेलाल् अमर्न्दान् अडियिणैगळे ॥***  
+  
+ऎंपॆरुमानरु वटतळशायियागि इडी विश्ववन्ने रक्षिसुत्तिद्दारॆ. एरुत्तिरुव समुद्रद अलॆगळु अप्पळिसुत्तिरुव कोटॆयिंद आवृत्तवागिरुव तिरुक्कण्णपुरम् नल्लि अगदितगटना सामर्थ्यम् हॊंदिरुव ऎंपॆरुमानरु वासवागिद्दारॆ. अंतह ऎंपॆरुमानर दिव्य पादगळिगॆ विशिष्टवाद कमलद हूगळिंद, हगलु रात्रियॆंदु व्यत्यासविल्लदॆ अर्पिसुववर , आनंदवन्नु हॊंदलु अड्डियागुव संकटवु बगॆहरिदु , अवरु मेलक्कॆ भगवंतनिंद ऎत्तल्पट्टु ‘बद्धांजलिपुटाः’ ऎन्नुवंतॆ अवन सेवॆगॆ सरिसाटियाद कार्यदल्लि मुळुगुत्तारॆ.  
+आलिल् मेलाल् – अंदरॆ ऎलॆय मेल्भागदल्लि , आल् – ऎंदरॆ इल्लि शब्द ऎंदु मात्र अर्थ .
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**मॊदटि पाशुरमु- **ई पदिगमुलो विवरिंचिन शरणागति तत्वान्नि ई पाशुरमुलो आळ्वारु क्लुप्तंगा विवरिस्तुन्नारु. “मी दुःखालन्निंटिनी तॊलगिंचुकोवडानिकि दयतो तिरुक्कण्णपुरंलो निलुचॊनि उन्न भगवानुडिकि शरणागति चेयंडि”, अनि आळ्वारु विवरिस्तुन्नारु.
+
+मालै नण्णि तॊळुदॆळुमिनो विनै कॆड  
+कालै मालै कमल मलरिट्टु नीर्  
+वेलै मोदुं मदिळ्‌ शूळ् तिरुक्कण्णपुरत्तु  
+आलिन्मेलाल्‌ अमर् न्द‌ अडि इणैगळे
+
+समस्थ विश्वालनु संरक्षिस्तू, वटतळशायिगा तन अगडितघटना सामर्त्यमुनु प्रदर्शिस्तू, समुद्रपु ऎत्तैन अललु ताकुतुन्न कोटलतो चुट्टू व्यापिंचि उन्न तिरुक्कण्णपुरंलो निवासुडै उन्नाडु.  अटुवंटि भगवानुनि दिव्य पादाल यंदु प्रेम प्रपत्तुलु संपादिंचुकॊनि, रात्रिंबगळ्ळु तेडा लेकुंडा अरुदैन तामर पुष्पालनु अर्पिंचि, मी आनंदान्नि अड्डुकुंटुन्न दुःखमुलनु नुंडि विमुक्ति पॊंदि मी दास्य स्वरूपानिकि सरितूगे चर्यललो निमग्नलै  “बद्धांजलिपुटः” अनि चॆप्पिनट्टुगा उन्नत गतिनि पॊंदंडि. ‘मेलाल्’ अंटे आकु पैन अनि अर्थं. इक्कड ‘आल्’ अंटे ध्वनि कोसं अनि अर्थमु.
+</details>
 </details>
 </details>

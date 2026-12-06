@@ -1,7 +1,6 @@
 +++
 title = "११ आम्वण्णम् इन्नदॊन्रॆन्रु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५४० - ११</summary>
 
 आम्वण्णम् इन्नदॊन्रॆन्रु अरिवदरिय अरियै  
@@ -193,5 +192,125 @@ Will for ever enjoy undiminished, the bliss divine.
 \(i\) The Scriptural texts contain many apparent discrepancies, one text seeming to contradict or be at variance with another and only the devout, blessed by the Lord Himself with clarity of vision and understanding, as in the case of Saint Nāmmāḻvār, can reconcile these apparent discrepancies and get at the Spiritual truths, in their correct perspective, shorn of all doubts, deviations and discrepancies.
 
 \(ii\) Those that recite this decad will enjoy the Āḻvār’s grace and be thus assured of an unbroken enjoyment of eternal Divine bliss, without being put to the necessity of direct supplication to the Lord. As Nampiḷḷai puts it, these chanters do not have to drink water off the Lord’s sleeves.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) truly knew [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who cannot be known by anyone and in any way, and mercifully spoke in an apt way for his greatness in paramapadham, in these thousand pAsarams; AzhwAr says “Those who can recite this decad among such thousand pAsurams, to the extent possible, will be considered as kruthakruthya (one who accomplished the task that needs to be done) always”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Am – apt  
+vaNNam – mode  
+innadhu onRu – of this particular type  
+enRu aRivadhu – to know  
+ariya – one who is difficult  
+ariyai – sarvESvara  
+kurugUrch chatakOpan – AzhwAr who was granted unblemished knowledge and devotion  
+Am vaNNaththAl – truly  
+aRindhu – knew  
+uraiththa – mercifully spoke (matching SrIvaikuNtam’s greatness)  
+vaNNam – poetic meter  
+Am – having  
+oN – having goodness of being pursued by everyone  
+thamizhgaL – in thamizh  
+ivai AyiraththuL – among the thousand pAsurams  
+ippaththum – this decad  
+Am vaNNaththAl – to their ability  
+uraippAr – those who can recite  
+thamakku – for them  
+enRaikkum – for eternal experience  
+amaindhAr – prepared.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+AzhwAr who was granted unblemished knowledge and devotion truly knew sarvESvara who is difficult to be known as “he is in the apt mode of this particular type” and mercifully spoke thousand thamizh pAsurams which are having poetic meter and goodness of being pursued by everyone; those who can recite this decad among those thousand pAsurams, to their ability, will be prepared for eternal experience \[of bhagavath kainkaryam in paramapadham\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *Am vaNNam* … – AzhwAr sung sarvESvara who is difficult to be known by
+  anyone as having a particular nature. Even vEdham returned being
+  unable to speak about him \[his qualities\] as said in thaiththirIya
+  upanishath “*yathO vAchO nivarthanthE*” (the speech returned).
+- *Am vaNNam …* – The pAsurams which are mercifully spoken by AzhwAr
+  matching
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  greatness.
+
+When it is said “*aRivadhariya ariyai*” (hari who is difficult to be known), how can it be said “*Am vaNNaththAl uraiththa*” (truly knew and spoke)? Aren’t these contradictory?
+
+- *aRindhu uraiththa* – Because emperumAn granted him unblemished
+  knowledge and devotion as said in [thiruvAimozhi
+  1.1.1](https://divyaprabandham.koyil.org/index.php/2015/03/thiruvaimozhi-1-1-1-uyarvara-uyarnalam/)
+  “*mayarvaRa madhinalam aruLinan*” and AzhwAr spoke due to that. When
+  someone tries to know
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) on
+  his own efforts, emperumAn is difficult to know; but there is no
+  shortcoming when one tries to know emperumAn through the knowledge
+  given by him. Those who try to know emperumAn on their own are only
+  rejected in [mudhal thiruandhAdhi
+  4](https://divyaprabandham.koyil.org/index.php/2017/06/mudhal-thiruvandhadhi-4/)
+  “*neRivAsal thanE Ay ninRAnai aindhu* *poRivAsal pOrkkadhavam sAththi
+  – aRivAnAm”* (Would one who closes the doors of five sensory organs
+  which are difficult to close, know
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  is both the path and the goal?)
+- *Am vaNNam oN thamizhgaL …* – Beautiful thamizh \[pAsurams\] which
+  match his greatness; another explanation – thamizh pAsurams having apt
+  poetic meter and goodness of being pursued by everyone. vaNNam –
+  chandhas (poetic meter). Alternative explanation – vaNNam – tone. Pure
+  thamizh pAsurams which are having nice tone.
+- *thamizhgaL ivai AyiraththuL ippaththum* – This decad among the
+  thousand pAsurams in thamizh.
+- *Am vaNNaththAl uraippAr* – Now, would those who recite this pAsurams
+  be also blessed by
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  with unblemished knowledge and devotion, and recite them in a manner
+  matching his greatness? No – those requirements are only for AzhwAr;
+  for the others who recite this decad, it is sufficient if they recite
+  them to their ability.
+- *amaindhAr thamaku enRaikkumE* – For them, until eternity, they don’t
+  need the left over water \[prasAdham – grace\] of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/); it
+  is sufficient for them to have the acceptance of AzhwAr. They will
+  remain fully prepared always for the eternal experience.
+</details>
 </details>
 </details>

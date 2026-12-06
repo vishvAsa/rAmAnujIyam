@@ -1,7 +1,6 @@
 +++
 title = "०५ पुण्णियं शॆय्दुनल्लपुनलॊडुमलर्गळ्तूवि"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७९८ - ०५</summary>
 
 पुण्णियं शॆय्दुनल्लपुनलॊडुमलर्गळ्तूवि  
@@ -171,5 +170,145 @@ Are as good as the Eternal Angels in Heaven.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār exhorts the people to approach the Lord at Aṉantapuram and adore His lotus feet, affirming that, by so doing, they will rise to the stature of the ‘Nitya Sūrīs’ in Heaven. By sacramental water for the Lord’s worship is meant only water, pure and simple, and not the one spiced and flavoured with cloves and cardamoms, the emphasis being on the easy worshippability of the Lord. Mere meditation on the holy names of the Lord will grind to a halt the dreadful cycle of birth and death. There is also no restriction whatsoever, in regard to the persons eligible to indulge in meditation. All that is needed is the mere desire to spell out the Lord’s holy names. There is scarcely a felicity which the recital of the holy names does not confer and he, who seeks separate means to enable him to recite the Lord’s names, is as ludicrous as the one attempting to cleanse himself in a petty pool of brackish water, preparatory to having a dip in the holy Ganga, as the illustrious Bhaṭṭārya would put it. When a man stumbles on the road, at once he cries out “Ammā!” To cry so, is any qualification needed? No; even so, no special qualification is needed to recite the Lord’s holy names.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fifth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) praises those who surrender unto thiruvananthapuram to be comparable to nithyasUris and says “You also surrender like that”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+puNNiyam seydhu – performing bhakthi which is enjoyable  
+nalla – that which is dear to him, due to being with bhakthi  
+punalodu malargaL – water, flowers etc  
+thUvi – offer (with love)  
+endhai – creator’s  
+nAmam – divine names  
+eNNumin – meditate upon them always and enjoy them;
+
+(this experience itself)  
+ippiRappu – this birth, which hurts when seen  
+aRukkum – will ensure the eradication;  
+appAl – further  
+seRi pozhil – having rich garden  
+ananthapuraththu – in thiruvananthapuram  
+aNNalAr kamala pAdham – divine feet of the unconditional lord  
+aNuguvAr – those who approach in a friendly manner (as said here)  
+amarar AvAr – will become one among nithyasUris;
+
+(this principle)  
+nAm – we (who are well versed)  
+thiNNam – firmly  
+aRiya – to know  
+sonnOm – told.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Performing bhakthi which is enjoyable, offering water, flowers etc which are dear to him, due to being with bhakthi, meditate upon the divine names of the creator always and enjoy them; that will ensure the eradication of this birth, which hurts when seen; further, those who approach in a friendly manner, the divine feet of the unconditional lord in thiruvananthapuram which is having rich garden, will become one among nithyasUris; we firmly tell this for you to know.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *puNNiyam seydhu* – Showing devotion. \[How does puNya indicate
+  bhakthi?\] That is because, bhakthi has dhyAnam, varNASrama dharmam
+  etc as ancillary aspects; hence, the gyAna in the form of bhakthi
+  (devotion), which is a result of righteous karma is indicated. [SrI
+  bhagavath gIthA 9.34](http://githa.koyil.org/index.php/9-34/)
+  “*madhbhakthO … man manA bhava …*” (be my devotee, think about me).
+- *nalla punalodu malargaL thUvi* – Being overwhelmed with love,
+  offering flowers with pure water. With this, archanai \[a mode of
+  worship\] etc are indicated. “*madhyAji mAm namaskuru*” (worship me,
+  offer me obeisances) are said in the same SlOkam.
+- *eNNumin* – It is said in [SrI bhagavath gIthA
+  9.14](http://githa.koyil.org/index.php/9-14/) “*sathatham
+  kIrthayantha:*” (always engage in singing).
+- *endhai nAmam* – One need not seek any qualification to recite the
+  divine name, since it is similar to someone stumbling upon and crying
+  out “ammE!” (mother); nanjIyar asked paraSara bhattar “Should one
+  purify oneself before reciting the divine name?” bhattar mercifully
+  replied “Should one who is going to take a dip in gangA, take a dip in
+  another pond to purify oneself? Will the divine name which bestows all
+  goodness subsequently, not bestow the qualification to recite it as
+  well?” One only needs taste to recite the divine name; only those
+  \[with desire\] are qualified persons.
+- *ippiRappu aRukkum* – Have we not seen the state of this body which is
+  like a garment stitched together!  One will hang the head down, while
+  seeing the inside of the body; one will naturally develop detachment
+  \[when the inside is seen\]. The power of previous impressions makes
+  it difficult to develop detachment even after this being physically
+  observable by the senses. Some SrIvaishNavas introduced a chetty
+  (scholar) to bhattar and told him “He is a well known thamizh
+  scholar”; bhattar asked him “If you have any questions, why don’t you
+  ask?” He asked “Some say ‘beyond the body which is seen, there is no
+  AthmA, there is no dharmam/adharmam and there is no ISvara’; others
+  see the defects in the body and say ‘this body is impermanent; we
+  should hold on to something which is permanent, and beyond this body’;
+  while the body is the same, why are there multiple views?” bhattar
+  mercifully explained “ISvara has arranged it as per individual’s
+  karma, in such a way that the fortunate ones will see the defects in
+  the body and shed it, and the unfortunate ones will enjoy the body and
+  drown in it, as said in [SrI bhagavath gIthA
+  7-14](http://githa.koyil.org/index.php/7-14/) ‘*mama mAyA
+  dhurathyayA’* (it is difficult to crossover my primordial matter) and
+  ‘*mAyAm EthAm tharanthithE’* (they cross over this ocean of samsAra
+  \[by my grace\])” It will be as said in [iraNdAm thiruvandhAdhi
+  66](https://divyaprabandham.koyil.org/index.php/2018/01/irandam-thiruvandhadhi-66/)
+  “*idhu kaNdAy*” (This birth in samsAram itself is hellish – see for
+  yourself); it is not good because we think in that manner; the true
+  state of this body is the knowledge of “this is insignificant, this is
+  impermanent” which was given by ISvara.
+- *ippiRappu aRukkum* – Will eradicate the connection with the body,
+  which is to be known to understand its defective nature.
+- *seRi pozhil …* – Those who reach the ultimately enjoyable divine feet
+  of the lord of all who is mercifully resting in thiruvananthapuram
+  which is having rich garden.
+- *appAl – amarar AvAr* – Even those \[nithyasUris with divine bodies\]
+  who are with body which cannot be said as “*ippiRappu aRukkum*“, are
+  serving the divine feet of one who is mercifully resting in
+  thiruvananthapuram. Thus, with this, this thiruvananthapuram which not
+  only eliminates the hurdles but also facilitates attaining the desired
+  goal, is said to be the abode of refuge.
+- *thiNNam* – This is confirmed.
+- *nAm aRiyach chonnOm* – We are blessed by emperumAn with “*mayarvaRa
+  madhinalam*” (unblemished knowledge and devotion); we are telling this
+  to you who are all considering your body as the self, to make you
+  aware, seeing your disastrous state.
+</details>
 </details>
 </details>

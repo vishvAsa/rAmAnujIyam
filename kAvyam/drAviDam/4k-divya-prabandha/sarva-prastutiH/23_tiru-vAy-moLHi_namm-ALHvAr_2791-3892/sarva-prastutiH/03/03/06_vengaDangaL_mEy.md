@@ -1,7 +1,6 @@
 +++
 title = "०६ वेङ्गडङ्गळ् मॆय्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०४० - ०६</summary>
 
 वेङ्ग टङ्गळ्मॆय्म् मेल्विऩै मुऱ्ऱवुम्,  
@@ -224,5 +223,287 @@ The devout shall in such wholesome service persevere.
 In ‘Viṣṇu Sahasranāma’, there are, *inter alia*, two names of the Lord, viz., ‘Stavya [*stavyaḥ*]’ and ‘Stavapriya [*stavapriyaḥ*]’. The first means that the Lord is praiseworthy and each one of His several attributes would faithfully depict the Lord. ‘Stavapriyaḥ’ means one, who is pleased with the praise showered on Him, in any form or language, correctly worded or not. And so, with all our limitations, even the feeble praise from our feeble tongues endears us to the Lord, Who overlooks all our faults and sins and regards us, in an ample measure.
 
 \(ii\) Would it be necessary to do hard labour to get rid of our Sins? Not at all; all that is needed is loving service, rendered disinterestedly, befitting one’s station in life and conforming to one’s essential nature (svarūpa). Even the simple word ‘namaḥ’ (I don’t belong to myself but to you), uttered by the devotee, is deemed by the over-generous Lord as very weighty indeed and He cuts out all the sins of the devotee and puts him on the path of unremitting Divine Service.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In sixth pAsuram – when asked “Would those karmas (virtues/vices) be hurdles for our kainkaryam (service)?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “as soon as we agree to serve, those would disappear themselves”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains the easy nature of taking refuge of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) which is helpful in blissful experience of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) which is acquired after the unfavourable aspects are eliminated.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Sixth pAsuram. Previously (in the first pAsuram), [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explained the meaning of thirumanthram. But “nama:” was not explained in that pAsuram. (that is, elimination of hurdles such as ignorance etc); he is explaining that here. When asked “Though he may not be satisfied until every [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) is protected, and though we may be determined to reach him, what are we going to do with the karmas which have been accumulated by us since time immemorial and are the hurdles for us to achieve [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)?”, AzhwAr says “as we engage in kainkaryam (service), they will themselves disappear”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vEnkataththu – in thirumalai  
+uRaivArkku – for the lord who resides eternally (to be pursued by everyone)
+
+(to be totally existing for him)  
+nama ennalAm – the word “nama:” (which highlights the eradication of independence, indicates total dependence, easy means, that which matches one’s true nature)  
+adhu – that (which is emphasised by Sruthi (vEdham) saying “*bhUyishtAm thE nama ukthim vidhEma*“)  
+kadamai – activity  
+sumandhArgatku – those who carried in their heads (to highlight their qualification)  
+kadangaL – previously accumulated sins in the form of debts (that can be exhausted by consuming the results)  
+mEl vinai – uththarAgams (sins that are accumulated after surrendering)  
+muRRavum vEm – will be burnt into ashes (as said in thiruppAvai 5 “*thIyinil thUsAgum*” (like dust in fire))  
+mey – sathyam – this is truth (since this is conclusion of the faultless vEdhAntham)
+
+Since the unfavourable aspects disappear themselves,  
+thAngaL – those (who have surrendered)  
+thangatku – for their true nature  
+nallanavE – experience of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) which leads to bliss  
+seyvAr – only engage in
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+For those who performed the activity of carrying the word “*nama:*” (which highlights the eradication of independence, indicates total dependence, easy means, that which matches one’s true nature) in their heads (to highlight their qualification) towards the lord who resides eternally in thirumalai (to be pursued by everyone) , their previously accumulated sins in the form of debts (that can be exhausted by consuming the results) and uththarAgams (sins that are accumulated after surrendering) will be burnt into ashes (as said in thiruppAvai 5 “*thIyinil thUsAgum*” (like dust in fire)); this is truth (since this is conclusion of the faultless vEdhAntham). Since the unfavourable aspects disappear themselves, those (who have surrendered) would only engage in experience of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) which leads to bliss for their true nature.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *vEnkatangaL* – katam – kadan (debt). kadangaL means debts
+  (obligations). Those are as explained in yajushi kANdam 6 “*thribhir
+  ruNavA jAyathE*” (one is born with 3 debts) \[they are debts to rishis
+  (sages), dhEvas (celestial beings) and pithrus (ancestors)\]; Further
+  as explained (in same SlOkam) “*brahmacharyENa rushibhya: yagyEna
+  dhEvEbhya: prajayA pithrubhya:*“, by brahmacharyam (pursuit of
+  brahmam), his obligation to sages will be fulfilled; by engaging in
+  yAgams, his obligation to dhEvas will be fulfilled and by
+  prajOthpaththi (progeny), his obligation to ancestors will be
+  fulfilled. It is said in manu smrithi 6.35 “*ruNAni thrINyapAkruthya
+  …*” (One should fulfill these 3 obligations and pursue sanyAsASramam
+  (renounced order); if sanyAsASramam were pursued without fulfilling
+  the obligations, one will fall).
+- *meym mEl vinai muRRavum* – The sins that are acquired due to
+  engagement in this
+  [prakruthi](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/)
+  (material aspects) \[here mey is explained as body\]. Thus, “the three
+  debts and the sins acquired will be burnt/destroyed \[when nama: is
+  recited\]” – up to this is
+  [ALavandhAr](http://acharyas.koyil.org/index.php/alavandhar/)‘s
+  explanation.
+  [emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) heard
+  this and said “can we not explain this in line with vEdhAntham?” and
+  mercifully explained it as follows. That is as said in brahma sUthram
+  4.1.13 “*uththarapUrvAgayOraSlEshavinASau*” (as said in Sruthi
+  (vEdham), due to the greatness of the vidhyA (upAsanam, means), the
+  uththArAgam (the sins that were committed after acquiring knowledge)
+  will not stick to the pursuer and the pUrvAgam (the sins that were
+  committed before acquiring knowledge) will be burnt to ashes); and
+  chAndhOgya upanishath 5.25 “*Evam hAsya sarvE pApmAna: pradhUyanthE*”
+  (For one with such true knowledge in vEdhAntham, all his sins will be
+  destroyed like dust thrown in to fire). vEm (destroyed) implies
+  destruction for past sins and dissociation from future sins.
+  Alternatively, it can be said that both past and future sins would be
+  dissociated. pUrvAgam means all unfavourable acts which were done
+  **intentionally** before acquiring true knowledge. uththarAgam means
+  all unfavourable acts which were done **unintentionally** after
+  acquiring true knowledge. Even after acquiring true knowledge, due to
+  being bound in bodily condition, one may end up engaging in forbidden
+  acts. Subsequently, on realizing the mistake, one would (should)
+  withdraw immediately from such acts and atone/suffer thinking “what
+  great mistake I have committed?”.
+  \[[emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/)‘s
+  explanation is\] past sins and future sins will be destroyed – this is
+  truth \[here mey is explained as sathyam – truth\]. This is explained
+  in chAndhOgya upanishath 5.25 “*Evam hAsya sarvE pApmAna:
+  pradhUyanthE*” (For one with such true knowledge in vEdhAntham, all
+  his sins will be destroyed like dust thrown in to fire). \[Is it truth
+  just because it is explained in SASthram?\] pramANams (authentic
+  source of knowledge) such as prathyaksham (sense perception) and
+  anumAnam (inference) would cause both confusion and clarification
+  \[Some times they confuse and other times they reveal the truth\]. But
+  if it is explained in SAsthram \[Sabdha pramANam\], it will always be
+  truth as said in “*yathAbhUthavAdhi hi SAsthram*” (SAsthram explains
+  the truth as it is). SrI rAma launched his bow/arrow to destroy the
+  ocean; but when samudhrarAjan (king of ocean) realized his mistake and
+  came out humbly in front of SrI rAma, SrI rAma \[with his anger
+  subdued\] asked samudhrarAjan “Tell me who are your enemies, I will
+  send this arrow towards them”.  Here bhattar explains a humorous
+  incident. Once there was a bald and wealthy land owner who was
+  measuring his harvest. A poet comes by that side and \[desiring to win
+  some prize money\] asked him “Instead of taking care of your curly
+  hair, why are you working hard in measuring this?”. The land owner
+  asked “Why did you come?” and the poet replied “I came to just see
+  you”. Being pleased, the land owner gave him a sack of paddy. The poet
+  accepted it gleefully and started walking away. Another poet ran into
+  him and asked “where did you get this sack of paddy from?” and the
+  first poet sarcastically said “that mottaith thalaiyan (the bald
+  headed person) gave me”. The second poet runs to the land owner and
+  complains to him that the first person called him bald headed and
+  asked “why was he awarding such persons?”. The land owner became
+  furious and started running towards the first poet to retrieve the
+  sack of paddy. The first poet noticed the land owner coming towards
+  him furiously and realized what could have happened. As the land owner
+  got closer, the first poet praised him saying “why are you running
+  towards me so hard with your curly hairs dishevelling here and
+  there?”. The land owner again became pleased on hearing the praise and
+  told “I came to give you another sack of paddy” and gives the same.
+  Similarly, SrI rAma,  first himself surrendered to samudhrarAjan (king
+  of ocean) and then on his non-arrival, threatened to destroy him with
+  his bow/arrow. But on his arrival and surrender, he himself felt
+  embarrassed for having raised his bow/arrow and with care, asked him
+  “Tell me who are your enemies, I will aim this at them” \[This passage
+  is highlighted to explain, how
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) 
+  will willingly remove all the sins of those who are surrendered to
+  him\].
+
+In the first pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) missed to explain one aspect (*nama:*). He is explaining it here.
+
+- *thAngaL* … – When asked “For the one who is to enjoy the results,
+  like he is praying for kainkaryam, would he also have to pray to have
+  the hurdles/sins removed?”, AzhwAr says “No. It is not necessary to
+  separately pray for elimination of hurdles. As they engage in
+  kainkaryams, their hurdles will be automatically removed”.
+  [ananthAzhwAn](http://acharyas.koyil.org/index.php/ananthazhwan/) used
+  to emphasise on “*thAngaL thangatku*” (those (qualified persons), for
+  them) since this is focussed on those who desire to perform all types
+  of kainkaryams as said in “*vazhuvilA adimai seyya vENdum nAm*” in the
+  first pAsuram.
+- *thAngaL* – those who are detached from worldly pleasures and attached
+  to performing kainkaryam.
+- *thangatku* – For them, who have such taste towards kainkaryam.
+- *nallanavE seyvAr* – They would only engage in kainkaryams that are
+  matching their true nature.
+
+What were they thought about when said “*thAngaL thangatku nallanavE seyvAr*“?
+
+- *vEnkaththu uRaivArkku* – Here the meaning of chathurthi (Aya in
+  thirumanthram) is explained.
+- *nama* – nama: means “for him and not for me”.
+- *ennal* – It need not come from the heart. It can just be said
+  (without deep interest/understanding). Even though this may be a very
+  small act (of saying the word), would it be good for him? Yes, susukam
+  \[krishNa explains in SrI bhagavath gIthA 9.2 that bhakthi yOgam is
+  something very pleasing for the self to engage in\].
+
+If it is said to be very easy to do, would it match the true nature of the self?
+
+- *kadamai* – prAptham (naturally fitting).
+- *adhu sumandhArgatkE* – Looking at the greatness of the result and the
+  insignificant act of the
+  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/),
+  like it is said in “would he have to carry a mountain to accomplish
+  this task?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
+  says “*adhu sumandhArgatku*” (those who carry this *nama:* on their
+  heads) as it would be considered by
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  himself. Or it could have been said in AzhwAr’s own opinion who knows
+  the greatness of the result and bhagavAn’s mercy; or it could have
+  been said based on bhagavAn’s consideration of any small effort of
+  AthmA to be great; it is explained in yajushi “*bhUyishtAm* …” (We are
+  reciting the word nama: which is considered great by you). When
+  dhraupathi cried out “gOvindha!”, bhagavAn became greatly hurt
+  thinking “She cried out my name \[and I am not with her to help her
+  immediately\]”. He praised her (for crying out for him) and condemned
+  himself for not being with her at that time of suffering for her. As
+  said in mahAbhAratham udhyOga parvam 58.22 “*… krishNA mAm
+  dhUravAsinam …*” (My heart is still not relieved from the debt (which
+  is accumulated now) of letting dhraupathi cry out “*gOvindha!*” for
+  me, who was staying far away from her). Even though she was rescued
+  from the insult that occurred in the assembly, he was always feeling
+  sorry for not being present physically with her while she called out
+  for him. He felt “while my name did its job in protecting those who
+  called out, I have not specifically done anything for her”. \[When
+  asked if the name itself can protect\] if two unrelated words are
+  recited together \[in the form of garuda manthram\], it cures the
+  poison of snake bite just by the power of the manthram, why wouldn’t
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  name protect those who recited it?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Sixth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains the easy nature of taking refuge of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) which is helpful in blissful experience of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) which is acquired after the unfavourable aspects are eliminated.
+
+*vEngadangaL meym mEl vinai muRRavum*  
+*thAngaL thangatku nallanavE seyvAr*  
+*vEngadaththuRaivArkku namavennal*  
+*Am kadamai adhu sumandhArgatkE*
+
+For those who performed the activity of carrying the word “*nama:*” in their heads (to highlight their qualification) towards the lord who resides eternally in thirumalai, their previously accumulated sins in the form of debts and uththarAgams (sins that are accumulated after surrendering) will be burnt into ashes; this is truth. Since the unfavourable aspects disappear themselves, they would only engage in experience of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) which leads to bliss for their true nature.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+छटा पासुरं: यहाँ, आळ्वार, एम्पेरुमान की शरण लेने की मार्ग को सरल अथवा आसान बताते हैं। इस मार्ग में विरोधियों (परमात्मा तक पहुँचने के मार्ग में आने वाली बाधाएँ) के हट जाने पर भगवान को आनंददायक रूप से अनुभव कर सकतें हैं।
+
+*वेंगडंगळ मैंमेल विनै मुट्रवुम*  
+*ताँगळ तंगट्कु नल्लनवे* सेयवार  
+*वेंगडत्तुरैवार्क्कु नमवेन्नल*  
+*आम कडमै अदु सुमंदार्गटके*
+
+तिरुमलै में निरंतर निवास करने वाले स्वामी के प्रति “नम:” पद को जो अपने सिर पर धारण करतें हों, उनका कर्ज़ के रूप में जुटा हुआ विभिन्न प्रकार के पिछले पाप ही नही बल्कि उत्तरागमें (जो पाप शरण में आने के बाद जुटें) भी भस्म/राख हो जाते हैं, यह बात सत्य है। प्रतिकूल पेहलुओं (उनचाहत सब कुछ) के अपने आप मिट जाने के कारण वें केवल भगवान का अनुभव दिलाने वाले कार्य ही करते हैं और जिसके कारण उनके असली स्वरूप को अत्यंत आनंद मिलता है।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+आऱाम् पासुरम्। विरोदिगळ् नीङ्गि पगवाऩै अऩुबविप्पदऱ्कुक् कारणमाऩ ऎळिमैयाग अडैयुम्बडि इरुप्पदै अरुळिच्चॆय्गिऱार्
+
+*वेङ्गडङ्गळ् मॆय्म् मेल् विऩै मुऱ्ऱवुम्*  
+*ताङ्गळ् तङ्गट्कु नल्लऩवे सॆय्वार्*  
+*वेङ्गडत्तुऱैवार्क्कु नमवॆऩ्ऩल्*  
+*आम् कडमै अदु सुमन्दार्गट्के*
+
+तिरुमलैयिले निरन्दरमाग वाऴुम् स्वामिक्कु “नम:” ऎऩ्ऱु सॊल्वदै तङ्गळ् तलैयिले सुमप्पवर्गळुक्कु मुऱ्कालत्तिल् सेर्त्तुवैत्त पाबङ्गळ् मऱ्ऱुम् वरुङ्गालत्तिल् वरुम् पाबङ्गळ् आगिय इरण्डुम् मुऴुवदुमाग ऎरिन्दुबोय्विडुम्। इदु सत्यम्। अप्पडि ऎम्बॆरुमाऩै अडैबवर्गळ् तङ्गळ् स्वरूबत्तुक्कु इऩिमैयैक् कॊडुक्कुम् पगवाऩै अऩुबविप्पदु पोऩ्ऱवैगळैये सॆय्वार्गळ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+पासुरम् ६-  
+नम्म प्रतिकूल (तॊंदरॆ) गळन्नॆल्ला निवारिसिकॊंड मेलॆ भगवंतनल्लि शरणागति हॊंदुवुदरिंद परमानंदवाद अनुभववन्नु पडॆयबहुदु ऎंदु आऴ्वाररु करुणॆयिंद नमगॆ विवरिसिद्दारॆ.
+
+वेंगडङ्गळ् मॆय्म् म्मेल् विनै मुट्ट्रवुम्  
+ताङ्गळ् तङ्गट्कु नल्लनवे सैवार्  
+वेंगडत्तुऱैवार्क्कु नमवॆन्नल्  
+आम् कडमै अदु सुमन्दार्गट्के॥
+
+तिरुमलैयल्लि निरंतरवागिरुव देवनल्लि, यारु यारु ‘नमः’ ऎंब क्रियॆयन्नु सरियागि अवरवर मनस्सिनल्लि पालिसुत्तारो, अवर पूर्वद कर्मद फलगळु, सालद रूपदल्लिरुव पापगळु उरिदु बूदियागुत्तवॆ. इदु बहळ सत्यवादुदु. प्रतिकूलवागिरुव पापगळॆल्ला निर्मूलनॆयाद मेलॆ , अवरु भगवंतन अनुभवदल्लि सदा मुळुगिद्दुकॊंडु , इदरिंद अवरिगॆ सहजवागि बरी आनंदद परमानंदद अनुभववुंटागुवुदु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**आरव पाशुरमु- **मनलो प्रतिकूलमैन अंशालु तॊलगिन पिदप, ऎंबॆरुमान् यॊक्क आश्रयं सुलुवुगा पॊंदि, परमानंदान्नि अनिभविंचडंलो दोहदपडुतुंदनि आळ्वारु कृपतो विवरिस्तुन्नारु.
+
+वेंगडंगळ्‌ मॆय्‌म्मेल्‌ विवै मुऱ्ऱवुं  
+तांगळ्‌ तंगट्कु नल्लनवे शॆय्वार्  
+वेंगडत्तुऱै वार्‌क्कु नमवॆन्न  
+लां कडमै अदुशुमंदार् कट्के
+
+तिरुमललो नित्यनिवासुडै उन्न स्वामि पट्ल “नमः” अने पदान्नि वारि मनस्सुलो तलंचि, अनुसरिंचे वारिकि, वाळ्ळु आर्जिंचिन गत पापालु, उत्तरागमुलु (शरणागति तरुवात पोगुचेसुकुन्न पापालु) कालि बूडिद अवुतायि; इदि निजं. प्रतिकूल अंशालु अवंतकवे मायमौतायि काबट्टि, वारु भगवत् अनुभवंलो मात्रमे पाल्गॊनि वारि स्वभावानिकि अनुगुणंगा परमानंदान्नि पॊंदुतारु.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०१ मुडिच्चोडियाय् उनदु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०१३ - ०१</summary>
 
 मुडिच्चोदि यायुऩतु मुगच्चोदि मलन्ददुवो,  
@@ -219,5 +218,152 @@ But the reflection of the glow on your waist radiant.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The above poser of the Āḻvār is the result of his observation of the Lord’s bewitching chaim, in His iconic manifestation as Aḻakar, in conjunction with the jewels adorning Him, so well matched that the Āḻvār sees the crown as but an upward expansion of the effulgence on the Lord’s face. At the other end, the lotus seat on which the Lord’s feet are poised seems to be but a reflection of the effulgence on the Lord’s feet. Perhaps, there are no Jewels as such and the jewels that are seen are but a manifestation of the brilliant complexion of the Lord’s body and the flowing silken robe is, likewise, the reflection of the lustre around the Lord’s waist. In short, it is the Lord’s native charm and brilliance that pervade all round and give the beholder the impression that the Lord is bedecked with numerous Jewels and donning the silken robes. Even the ‘Nityās’, the ever-free angels in heaven, share this stunning experience with the Āḻvār who thus moves in good company. Indeed it is not too much to say that the Lord Himself is not aware of the precise extent of His charm and prowess.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the first pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) becomes delighted thinking about the perfect match between the divine limbs and the divine ornaments.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+In the first pAsuram – based on the perfect match between the divine ornaments and divine limbs of lord [SrIman nArAyaNan](http://acharyas.koyil.org/index.php/sriman-narayanan/), [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) gets doubts that could not be comprehended by him and hence he asks [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) himself to clarify that doubt.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+unadhu – your  
+mugam – divine face’s  
+chOdhi – radiance  
+mudi – in the divine crown  
+chOdhi – radiance  
+malarndhadhuvO – did it rise upwards?  
+adi – the divine feet’s  
+chOdhi – radiance  
+nI ninRa – where you stand  
+thAmaraiyAy – the lotus seat  
+alarndhadhuvO – did it spread downwards?  
+pai – well spread  
+pon – having beauty  
+nin – your  
+kadi – waist’s  
+chOdhi – radiance  
+padi – natural  
+chOdhi – having radiance  
+Adaiyodum – with the divine clothes  
+pal – many  
+kalanAy – being divine ornaments  
+kalandhadhuvO – did it spread upwards and downwards?  
+thirumAlE – since you are the lord of [SrI mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/)
+
+as said in SrIvishNu purANam 1.8.18 “arthO vishNuriyam vANi” (SrI vishNu is the meaning and [SrI mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) is the word), as you are the one who is the controller of words and meanings,  
+katturai – mercifully explain this to remove my doubts
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Did the radiance of your divine face rise upwards to become the radiance in your divine crown? Did the radiance of your divine feet spread downwards to become the radiance in the lotus flower where you stand? Did the radiance of your well spread beautiful waist spread downwards and upwards with the naturally radiant cloth and the divine ornaments you wear? Since you are the lord of [SrI mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/), as said in SrIvishNu purANam 1.8.18 “arthO vishNuriyam vANi” (SrI vishNu is the meaning and SrI mahAlakshmi is the word), as you are the one who is the controller of words and meanings, mercifully explain this to remove my doubts.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *mudichchOdhiyAy unadhu mugachchOdhi malarndhadhuvO* – Did your divine
+  face’s radiance extend up to the divine crown and become splendorous?
+  Or it can also be explained as – did your divine crown’s radiance
+  extend down to the divine face and become splendorous? For a
+  SEshabhUtha (servant), the first thing that will be seen is
+  emperumAn’s SEshithvam (that which highlights the supremacy – i.e.,
+  his unique and divine crown); the beauty of the crown that highlights
+  his supremacy
+  leads [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) to his
+  divine feet.
+- *adichchOdhi* – Did the radiance of the divine feet spread over the
+  lotus seat of your highness and become splendorous? Or did the lotus
+  on which you are standing spread to your radiant divine feet and
+  become splendorous \[like a lotus flower would be fresh when in
+  contact with water, your lotus feet are looking fresh due to the
+  contact with the lotus seat\]?
+- *nI ninRa* –
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  is called EkarUpa (unchanging), stood with great attachment like
+  someone performing penance standing in water. Since this is the
+  ultimate goal, there is nothing beyond \[below\]. So, the radiance of
+  the divine feet rises up \[leading
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) to other
+  aspects in emperumAn’s divine form\]; like a wooden block in an ocean
+  that is pushed from one tide to another, the beauty of different
+  aspects of emperumAn pushes AzhwAr and AzhwAr enjoys them.
+- *padichchOdhi* – \[padi – thirumEni – divine form\] Did the beauty of
+  the divine form spread into the many divine ornaments or did the
+  beauty of the many ornaments spread into the divine form? Did the
+  radiance of the divine clothes spread into the divine waist or did the
+  radiance of the divine waist spread into the divine clothes?
+- *nin paim pon kadichchOdhi padichchOdhi Adaiyodum pal kalanAyk koNdu
+  kalandhadhuvO* – Did the radiance of your beautiful gold-like waist
+  spread into the naturally radiant divine clothes and other divine
+  ornaments? Just as we cannot differentiate when water gets mixed with
+  water, it is impossible to differentiate between the radiance/beauty
+  of these various aspects. Alternatively, padi is also explained as
+  “inherent quality” \[i.e., all of these aspects are natural for
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\].
+- *thirumAlE* – This divine togetherness of [SrI
+  mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) and
+  [SrIman
+  nArAyaNan](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  also another beautiful aspect. Both [SrI
+  mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) who
+  says as in thiruvAimozhi 6.10.10 “*agalagillEn*” (will never separate
+  from him) and naturally all-knowing yourself should analyse these and
+  give clarification to me.
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who started
+  enjoying
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  recently \[i.e., new to bhagavath vishayam\] would say as in
+  [thiruvAimozhi
+  1.1.6](https://divyaprabandham.koyil.org/index.php/2015/04/thiruvaimozhi-1-1-6-ninranar-irunthanar/)
+  “*enRum Oriyalvinar ena ninaivu ariyavar*”
+  ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  cannot be understood as having such and such qualities). Those who
+  enjoy him eternally (his divine consorts) would say as in periya
+  thirumozhi 8.1.9 “*paNdivaraik kaNdaRivadhu evvUril yAm*” (where did
+  we see him before?). emperumAn himself who is naturally omniscient as
+  explained in thiruvAimozhi 8.4.6 “*thanakkum than thanmai aRivariyAn*”
+  (he himself does not fully know his glories). Thus, these doubts
+  remain for AzhwAr who started experiencing
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  recently, as they do for those who eternally experience emperumAn and
+  AzjwAr himself – without any difference. AzhwAr is thinking that just
+  like he is having these doubts, they would also be having such doubts.
+- *katturaiyE* – please explain.
+</details>
 </details>
 </details>

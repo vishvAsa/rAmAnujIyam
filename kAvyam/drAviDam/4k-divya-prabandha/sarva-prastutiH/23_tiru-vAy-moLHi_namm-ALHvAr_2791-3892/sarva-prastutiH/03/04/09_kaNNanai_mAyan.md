@@ -1,7 +1,6 @@
 +++
 title = "०९ कण्णनै मायन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०५४ - ०९</summary>
 
 कण्णऩै मायऩ् ऱऩ्ऩैक्  
@@ -211,5 +210,118 @@ Indeed all things and beings He does Himself constitute.
 The Āḻvār who attempted earlier an enumeration of the Lord’s cosmic wealth, has now given it up as impossible and rests contented with a summary statement that He is the aggregate of all non-sentient things and sentient beings.
 
 Cf. the Lord’s own declaration, in Bhagavad Gītā X-19, that there is no end to the details of things and beings under His control (the vibhūtīs).
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In ninth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “His vast wealth cannot be individually spoken about; we can only briefly speak about his wealth as [chEthana (sentient)](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) and [achEthana (insentient)](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/) in the form of cause and effect respectively”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Not just those which have been spoken thus far, I am unable to comprehend [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s nature of being all sentient and insentient beings”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+yAvaiyum – all achEthana (insentient objects)  
+yavarum – all chEthana (sentient entities)  
+thAn – being himself  
+kaNNanai – being easily approachable for his devotees  
+mAyan thannai – one who is identified by his amazing qualities and activities
+
+(for those who are looking for ulterior favours)  
+kadal – ocean  
+kadaindhu – churned  
+amudham koNda – work for them  
+aNNalai – being sarvaswAmy (lord of all)  
+achchudhanai – being the one who never leaves his devotees  
+ananthanai – being the one with unlimited glories in his true nature etc  
+ananthan thanmEl – on thiruvananthAzhwAn (AdhiSEshan) (who is capable of securing everything inside him)  
+naNNi – fitting well  
+nangu – happily  
+uRaiginRAnai – one who is resting  
+gyAlam – when there is danger for the world that is protected by him  
+uNdu – protecting by placing it in his stomach  
+umizhndha – and then let it out free \[when safe to do so\]  
+mAlai – one who is having vAthsalyam (motherly affection)  
+eNNumARu – to (comprehensively) think  
+aRiya mAttEn – I don’t know
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I don’t know how to (comprehensively) think about [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is himself being all achEthana (insentient objects) and chEthana (sentient entities), being easily approachable for his devotees, being the one who is identified by his amazing qualities and activities, being the sarvaswAmy (lord of all) who churned the ocean and worked (even for those  who are looking for ulterior goals), being the one who never leaves his devotees, being the one with unlimited glories in his true nature etc and the the one who is happily fitting well on thiruvananthAzhwAn (AdhiSEshan) (who is capable of securing everything inside him) and resting there, who would with motherly affection, protect the world when there is danger by placing it in his stomach and would then let it out free \[when safe to do so\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kaNNanai mAyan thannai* – krishNa whose qualities and activities
+  amaze everyone as said in [thiruvAimozhi
+  1.3.1](https://divyaprabandham.koyil.org/index.php/2015/06/thiruvaimozhi-1-3-1-paththudai-adiyavar/)
+  “*eththiRam*” (how is it possible?).
+- *kadal …* –
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
+  who is the lord of all, who would take pains in churning the ocean
+  even for those who have ulterior goals \[the goal of dhEvas is not to
+  serve emperumAn, but immortality to enjoy worldly pleasures\].
+- *achchudhanai* –
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  has the natural quality of protecting those who are surrendered to
+  him, always without fail.
+- *ananthan* … –
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  rests on AdhiSEshan comfortably, not waking up even when his divine
+  consorts engage with him by pressing their breasts on him. \[Would
+  there be two entities with the quality of anantha (unlimited)?
+  emperumAn and AdhiSEsha both are called anantha\] Since AdhiSEshan is
+  situated in ultimate servitude, he even secures the supreme lord
+  within him out of great love.
+- *gyAlam uNdu umizhndha mAlai* – \[He is of such kind nature that \]
+  When there are people in danger, he cannot comfortably rest in there
+  \[he would immediately rush to their help\].
+- *eNNumARu aRiya mAttEn* – Even he (krishNa) when elaborating his
+  vibhUthi yOga (his great wealth), said in SrI bhagavath gIthA 10.19
+  “*nAsthyanthO vistharasya mE*” (there is no limit to my wealth);
+  similarly, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
+  too is saying “I don’t know how to speak about him” after highlighting
+  certain aspects previously.
+
+When asked “can that be explained briefly?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says,
+
+- *yAvaiyum yavarum thAnE* –
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  is the prakAri (underlying entity) and all chEthana and achEthana
+  (sentient and insentient objects) are his prakAram (form/attribute).
+</details>
 </details>
 </details>

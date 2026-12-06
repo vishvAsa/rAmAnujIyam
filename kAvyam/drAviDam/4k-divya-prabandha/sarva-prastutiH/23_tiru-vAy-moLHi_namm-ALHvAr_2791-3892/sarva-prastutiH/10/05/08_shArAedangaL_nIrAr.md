@@ -1,7 +1,6 @@
 +++
 title = "०८ शाराएदङ्गळ्, नीरार्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८३४ - ०८</summary>
 
 शाराएदङ्गळ्, नीरार् मुगिल्वण्णन्  
@@ -148,5 +147,79 @@ And be on a par with the redoubted Celestials.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 That there is no restriction whatsoever, conditioning one’s eligibility to chant the Lord’s names, is clearly brought out, in this song. Whosoever chants the holy names of the Lord, of enchanting complexion, shall not only be beyond the reach of evil of any kind but shall also be on a par with the exalted Celestials. The mere sight of the cloud-hued Lord is so exhilarating that it cannot but tempt the beholders to utter His holy names, over and over again. Irrespective of their parentage and occupation, those that recite the Lord’s glorious names acquire a stature equal to that of the Celestials who subsist solely on divine service.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+In the eighth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “There is no qualification required; anyone who always recites the divine name, will be comparable to nithyasUris”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+EdhangaL- sorrows themselves  
+sArA – (on their own) will not come close;
+
+(as enjoyed by everyone due to helping without discriminating between land and water)  
+nIr Ar – filled with water  
+mugil vaNNan – one who is having the complexion of a dark cloud, his  
+pEr – divine name  
+ArAr – without being satiated  
+Ar – anyone (without seeing as per varNAsrama rules, those who are only having the qualification of devotion)  
+OdhuvAr – who recites
+
+(those)  
+amararE – are \[comparable to\] nithyasUris.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Sorrows themselves will not come close; anyone who recites the divine name of the one who is having the complexion of a dark cloud filled with water, without being satiated, is comparable to nithyasUris. ArAr also indicates those who will never get satiated.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *sArA EdhangaL* – No vices will come close.
+- *nIrAr mugil vaNNan* – One who has the complexion of a cloud which is
+  filled with water.
+- *pEr Ar OdhuvAr* – Those rare few who would recite his divine name
+  always.
+- *ArAr amararE* – Irrespective of their birth or activities, as they
+  are, they will be comparable to nithyasUris. In such birth and state,
+  they will remain comparable to nithyasUris.
+</details>
 </details>
 </details>

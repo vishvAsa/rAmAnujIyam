@@ -222,4 +222,106 @@ In his detailed vyAkhyAnam for this pAsuram, shrI UV makes the following comment
 
 The sense in which BhagavAn's guNam is to be understood here is that He is One who helps His devotees in distress by hurrying in His garuDa who has the power to destroy His devotee’s enemies. shrI Rangachari has described this guNam of BhagavAn with the following words: "On His ensign is venom's antidote (garuDa) - assurance of security to the distressed". AzhvAr uses the word 'valam koL puL uyarttAi', where 'valam koL puL' refers to 'the strong and mighty garuDan'. He is both the vAhanam (vehicle) and flag for emperumAn. In pAsuram 1.4.1 (a'nciRaiya maDa nArAi pAsuram), AzhvAr refers to the role garuDan plays in BhagavAn's protection of His devotees - ve'nciRaip puL uyarttArkku, which is captured by svAmi deshikan as 'trANe baddha dhvajatvAt' - 'valam koL puL uyarttAi' – ve’nciRaip puL uyarttArkku - BhagavAn has raised His flag declaring that He will protect His devotee at all costs. It is the same idea [[P56]] that is conveyed here.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fourth pAsuram – [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says “after sustaining herself for a little while on hearing from me about SrI rAma, again unable to bear the sorrow, she started blabbering and praying”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, she felt distressed speaking about his favours to everyone.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+In the fourth pAsuram – [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says “She called out to him highlighting his favours to people in historical times and since such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) did not come to help her, she became pained”.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Fourth pAsuram – [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says”that he destroyed rAvaNa’s lankA” is not his natural quality; it only happens some times; unable to bear that [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) repeats the same incident.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ivaL – she  
+pinnum – (with more distress than before) again  
+ilangai – lankA (where mAli et al lived)  
+seRRavanE – Oh one who destroyed!  
+ennum – said
+
+For that,  
+valam koL – having strength  
+puL – periya thiruvadi (garudAzhwAr)  
+uyarththAy – Oh one who is having as flag and vehicle!  
+ennum – said
+
+Since, he did not arrive in such garuda,  
+uLLam – heart  
+malanga – becoming vexed  
+vem – hot  
+uyirkkum – breathe  
+kaNNIr – tears  
+miga – abundance  
+kalangi – with bewildered knowledge  
+ninRu – thinking (that he is coming)  
+kai thozhum – performs anjali (joining the palms to pray)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+She again said with great distress “Oh one who destroyed lankA! Oh one who is having the strong garuda as flag and vehicle!”; But since he did not arrive, her heart became vexed, started breathing out hot air, with abundance of tears and becoming bewildered, she performed anjali (joining the palms to pray) thinking that he is coming.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *ilangai seRRavanE ennum* – two explanations:
+  - parAnkuSa nAyaki said “Oh one who helped me before!” (She is saying
+    this to her mother to emphasise that helping others is natural
+    quality for him). She is calling out to him as if he helped her
+    before and not helping now.
+  - parAnkuSa nAyaki said “Do you have to build a bridge, lift a
+    mountain (to bring herbs to bring back lakshmaNa’s consciousness) or
+    draw an arrow (to fight) on the bow? What hurdle is there to come to
+    me?” Whatever her mother said to get her to leave
+    [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
+    she is using the same for holding on to him further.
+- *pinnum …* – Further, she said “you are having the entourage (garuda)
+  to help like someone having a water jug at a higher level to feed
+  water for thirsty persons”. This indicates – having the able garuda in
+  his flag or having garuda as his vehicle. Even though garuda is
+  present (who can bring him to her), since he is not coming, as if her
+  heart is taken away from her, she is heaving very hot air as said in
+  SrI rAmAyaNam sundhara kANdam 17.29 “*dhahanthImiva
+  ni:SvAsairvrukshAth pallava dhAriNa: …* ” (hanuman saw sIthA pirAtti
+  who looked like burning down the trees, which are having fresh leaves
+  and are in neck deep water, with her hot breath …).
+- *kaNNIr miga* – Whatever started as heavy breathing, turned into
+  tears.
+- *kalangith thozhum* – beloved (while in separation) would usually not
+  be praying with pristine knowledge (she will be bewildered).
+- *ivaLE* – she, who is so great to be prayed by him, is now herself
+  praying for him.
+</details>
+</details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०४ तिरुमेनियडिगळुक्कु त्तीविनैयेन्विडुतूदाय्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७४२ - ०४</summary>
 
 तिरुमेनियडिगळुक्कु त्तीविनैयेन्विडुतूदाय्  
@@ -171,5 +170,112 @@ Put you off colour and out of the clear sky push?
 \(i\) *My Master of form grand*: His auspicious traits and wondrous deeds apart, the Lord’s enchanting Form is such as to enthral one and all, including the ungodly. Duryodhan [Duryodhana] and his men were studiously determined not to get up from their seats and extend any courtesy whatsoever to Lord Kṛṣṇa when He arrived at the royal court, as the errand boy of the Pāṇḍavās. But, as soon as the Lord entered the court, all of them, including the deadly Duryodhan, stood up automatically, entranced by the unique halo and splendour of His enchanting Form.
 
 \(ii\) Sinner though, the Nāyakī deems it her great good fortune to fall at the feet of these birds, the Lord’s devotees and to beg of them to tell the Lord in Tirumūḻikkaḷam, “Here is the Nāyakī languishing for you inside the hollow of the holy tamarind tree at Āḻvār Tirunakari.” She exhorts the clouds not to apprehend any punishment for this, at the hands of the Lord, by way of pushing them out of the clear sky and depriving them of their lovely hue. On the other hand, the Lord will impart to them still greater lustre.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fourth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says to some clouds “Will he punish you if you inform my words to him?”
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+aNi – having an attractive form  
+mugilgAL – Oh clouds!  
+thirumUzhikkaLam ennum – thirumUzhikkaLam which is popularly known as said in [thirunedundhANdagam 10](https://divyaprabandham.koyil.org/index.php/2018/11/thirunedunthandakam-10-part-2/) “*pinnAnAr vaNangum sOdhi”*  
+sezhu nagarvAy – residing in distinguished abode  
+thirumEni adigaLukku – one whose form reveals his lordship over everyone as said in “*rUpamEva asya EthanmahimAnam vyAchashtE*”  
+thIvinaiyEn – I who am having cruel sin (to have a relationship with him, yet being unable to enjoy him)  
+vidu – sending  
+thUdhAy – going as messenger  
+‘avatku – for her  
+thirumEni – your perfectly enjoyable divine form  
+aruLIr – mercifully grant her’  
+enRakkAl – when you make a statement  
+ummai – all of you (who spoke for my sake)  
+than thirumEni oLi – radiance of his divine form (which he previously gave)  
+agaRRi – eliminating it  
+theLi visumbu kadiyumE – will he reject your stay in the distinguished sky \[paramapadham\]?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh clouds which are having attractive form! [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) whose form reveals his lordship over everyone as said in “*rUpamEva asya EthanmahimAnam vyAchashtE*“, is residing in thirumUzhikkaLam which is popularly known as said in [thirunedundhANdagam 10](https://divyaprabandham.koyil.org/index.php/2018/11/thirunedunthandakam-10-part-2/) *“pinnAnAr vaNangum sOdhi”.* When you go to him since I, who am having cruel sin, am sending you as my messenger and when you make a statement “mercifully grant her your perfectly enjoyable divine form”, will he eliminate the radiance of his divine form which he previously gave to you and reject your stay in the distinguished sky? She is saying “for emperumAn who bestows this favour to those who request it for themselves, eliminating sArUpyam (having similar form as bhagavAn) and vishNupadhASrayathvam (residing in paramapadham) for requesting on my behalf, does not fit”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *thirumEni adigaLukku* – One who is manifesting his lordship in his
+  physical beauty itself, other than the same which is seen in his
+  svarUpa (nature), rUpa (form), guNa (qualities) and vibhUthi (wealth);
+  also said as one who won over the whole universe with his physical
+  beauty. His form is attractive even for unfavourable ones as said in
+  mahAbhAratham sabhA parvam “… *avaSA prathipEdhirE*” (On seeing
+  krishNa, they offered respects etc without realising it).
+- *thIvinaiyEn vidu thUdhAy* – Engaging as my messenger, where I am so
+  sinful to have lost
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  form which is available for everyone, and to fall at your feet.
+- *thirumUzhikkaLam ennum* – The abode which is popularly known to be
+  the place where emperumAn is standing to protect the suffering ones.
+- *sezhu nagar* – Greatness \[of thirumUzhikkaLam\] over paramapadham.
+  Three meanings explained – a) Oh beautiful clouds present in the
+  distinguished abode! b) Inform the lord who is in the distinguished
+  abode c) Go to the distinguished abode and inform.
+- *thirumEni avatkaruLIr* – You tell him “Can you not present your
+  divine form which is existing for the sake of others, to those who
+  desire for it?” You tell him that his divine form belongs to those who
+  desired for it as said in jithanthE sthOthram “*bhakthAnAm*” (for the
+  devotees); for a kAmini (lady in love with a man), there is more
+  desire for her man’s form than his true nature etc.
+- *aruLIr* – After losing your love for me, have you lost your krupai
+  (mercy) also?
+- *enRakkAl* – As said in SrI rAmAyaNam sundhara kANdam 39.10 “*vAchA
+  dharmam avApnuhi*”  (become righteous through your speech), don’t you
+  just need to speak a word?
+- *ummai* – All of you who are my benefactors.
+- *than thirumEni oLi agaRRith theLivisumbu kadiyumE* – Would he
+  eliminate the radiance in your form and drive you away from the pure
+  sky? Instead of giving you that which you don’t have, would he take
+  away what you already have and punish you? Would he not give full
+  equivalence as said in muNdaka upanishath 3.1.3 “*paramam sAmyam
+  upaithi*” (he attains supreme equivalence) instead of minimal
+  equivalence and presence in supreme sky (SrIvaikuNtam) other than the
+  \[material\] sky? How can you be relaxed while your words will lead to
+  same result for both you and me?
+</details>
 </details>
 </details>

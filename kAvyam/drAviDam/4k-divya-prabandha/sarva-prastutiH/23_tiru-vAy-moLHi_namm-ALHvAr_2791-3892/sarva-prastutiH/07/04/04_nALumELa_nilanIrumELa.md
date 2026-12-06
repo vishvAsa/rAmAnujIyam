@@ -1,7 +1,6 @@
 +++
 title = "०४ नाळुमॆळ निलनीरुमॆळ"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४८९ - ०४</summary>
 
 नाळुमॆळ निलनीरुमॆळ विण्णुम्  
@@ -162,5 +161,159 @@ The stars and other luminaries fell off their position.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 This song brings out the extraordinary situation that prevailed at the time of the deluge when all the elements, Sky and Earth, the Sun, Stars and other luminous bodies fell from their respective positions and moved into the Lord’s stomach, literally sucked in, to avoid being swept off. When the Sun, the chief indicater of time and its numerous components got dislodged, Time automatically ceased to function. Here then is a state of terrible impasse but all things are quite safe inside the Lord’s stomach. Oh, what a miracle!
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Fourth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is mercifully explaining the way [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) protects during mahA praLayam (total deluge). Some AchAryas mercifully explain that AzhwAr is mercifully talking about the intermediary deluge as per purANam which says “mArkaNdEya witnessed everything which is seen outside, inside the divine stomach of emperumAn”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nALum – the division between day and night  
+ezha – to be subdued  
+nila nIrum – land and water  
+ezha – to be subdued  
+viNNum – sky  
+kOLum – planets  
+ezha – to be subdued  
+eri kAlum – fire and air  
+ezha – to be subdued  
+malai – mountains  
+thAL – base  
+ezhavum – to be subdued  
+sudar thAnum – radiant objects such as stars  
+ezha – to be subdued  
+appan – the great benefactor who helps during deluge  
+ULi ezha – as said in “he ate with great hunger” \[making sound will eating\]  
+ulagam – world  
+uNda – consumed  
+E – how amazing it was!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+How amazing the way [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), the great benefactor, consumed the world as said in “he ate with great hunger” to subdue the division between day and night, land and water, sky and planets, mountain bases and shining objects such as stars!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *nALum ezha* – To subdue the division of time. As said in SrIvishNu
+  purANam 1.2.25 “*nAhO narAthri:*” (no day and no night). ezha – pEra
+  (to remove). Due to sun’s movement and stagnation, differences such as
+  year, month, day, minute, second etc occur; when sun who divides the
+  time gets consumed, these divisions will also follow him and cease to
+  exist.
+- *nila nIrum ezha* – To have everything enter him, without distinction
+  between cause and effect.  We have seen that both cause \[primordial
+  matter\] and effect \[manifested matter in the form of great elements
+  etc\] exist at the same time; while highlighting the \[mUla\]
+  prakruthi thathva (primordial matter) thiruvAimozhi 10.7.10 “*mAmAyai
+  mangavottu”*  (relieve me from matter), he also highlighted “*ingu
+  ivvuyirEy pirakiruthi*” (the manifested matter which is together with
+  soul). He said this to differentiate between the mUla prakruthi and
+  his SarIram (body). He said “*uyirEy prakruthi*” (soul with matter),
+  to highlight the matter which is with soul. \[This is to explain that
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is talking
+  about intermediary deluge and not total deluge).
+- *viNNum kOLum ezha* – To subdue the sky and the planets in there.
+- *eri kAlum ezha* – To subdue the fire and air.
+- *malai thALum ezha* – To subdue the mountains along with their bases; 
+  to uproot them fully.
+- *sudar thAnum ezha* – To subdue those other radiant objects which are
+  not enlisted here.
+- *appan ULi ezha* – ULi – sound. ezha – to appear. Just as the sound
+  which occurs while everyone enters into SrIrangam through the gates of
+  adaiyavaLaindhAn (the last layer of the seven layers) during dangerous
+  times. When the creatures enter the divine stomach of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
+  many sounds occur due to the interaction between them; alternative
+  explanation – ammAL explains this sound as “the sound of him sucking
+  all of these into his mouth!”; with this it is thought that emperumAn
+  is joyfully protecting them \[by descending into this material realm\]
+  instead of pridefully sitting as the supreme lord \[in paramapadham\]
+  and protecting.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Fourth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is mercifully explaining the way [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) protects during mahA praLayam (total deluge). Some AchAryas mercifully explain that AzhwAr is mercifully talking about the intermediary deluge as per purANam which says “mArkaNdEya witnessed everything which is seen outside, inside the divine stomach of emperumAn”.
+
+*nALum ezha nila nIrum ezha viNNum*  
+*kOLum ezha eri kAlum ezha malai*  
+*thALum ezhach chudar thAnum ezha appan*  
+*ULi ezha ulagam uNda UNE*
+
+How amazing the way [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), the great benefactor, consumed the world as said in “He ate with great hunger” to subdue the division between day and night, land and water, sky and planets, mountain bases and shining objects such as stars!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+नाऩ्गाम् पासुरम्। ऎम्बॆरुमाऩ् जगत्तै सम्हरित्तुत् तऩ् वयिऱ्ऱिल् वैत्तु रक्षिप्पदै निऩैत्तु आऩन्दम् अडैगिऱार्।
+
+*नाळुम् ऎऴ निल नीरुम् ऎऴ विण्णुम्*  
+*कोळुम् ऎऴ ऎरि कालुम् ऎऴ मलै*  
+*ताऩुम् ऎऴच् चुडर् ताऩुम् ऎऴ अप्पऩ्*  
+*ऊळि ऎऴ उलगम् उण्ड ऊणे*
+
+पगल् इरवु पोऩ्ऱ माऱुबाडुगळ् कुलैयुम्बडियुम् निलम्, नीर् आगियवैगळ् निलैगुलैन्दुबोगुम्बडियुम्, आगासमुम्, क्रहङ्गळुम् निलैगुलैन्दुबोगुम्बडियुम्, मलैगळ् अडिवारत्तुडऩ् तूक्कप्पडुम्बडियुम्, नक्षत्रम् मुदलिय ऒळि पडैत्त पदार्त्तङ्गळुम् कुलैयवुम्, प्रळय आबत्तिले काक्कुम् ऎम्बॆरुमाऩिऩ् पॆरिय उबगारङ्गळ् “पसित्तुण्डाऩ्” ऎऩ्ऱु सॊल्लुम्बडि इन्द उलगत्तै उण्डदु इरुन्दबडिये!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+पासुरम् 4:  
+आळ्वाररु करुणॆयिंद महा प्रळयद(संपूर्ण मुळुगिद) कालदल्लि ऎंपॆरुमानरु हेगॆ रक्षिसिदरु ऎंदु विवरिसिद्दारॆ. “मध्यंतर प्रळयवन्नु पुराणद प्रकार हेगॆ मार्कंडेयनु ‘हॊरगिनिंद मत्तु ऎंपॆरुमानर दिव्य हॊट्टॆय ऒळगिनिंद’ कंडनो अदन्नु आळ्वाररु करुणॆयिंद हेळिद्दारॆ” ऎंदु कॆलवु आचार्‍यरु करुणॆयिंद हेळिद्दारॆ.  
+***नाळुम् ऎऴ निलनीरुम् ऎऴ, विण्णुम्  
+कोळुम् ऎऴ ऎरिकालुम् ऎऴ, मलै  
+ताळुमॆऴ च्चुडर् तानुम्‍ ऎऴ, अप्पन्  
+ऊळि ऎऴ उलगम् उण्ड ऊणे ॥***  
+ऎंपॆरुमानरु अत्यद्भुत रीतियल्लि इडी विश्ववन्ने नुंगिदरु. ‘अवरु अत्यंत हसिवॆयिंद नुंगिदरु’ ऎंदू हेळिकॆयिदॆ. इदरिंद हगलु मत्तु रात्रि, नॆल मत्तु नीरिन प्रदेश, आकाश मत्तु ग्रहगळु, पर्वतद बुडद प्रदेश मत्तु हॊळॆयुव नक्षत्रद नडुविन अंतरवन्नु तम्म अधीनक्कॆ (हतोटिगॆ) तॆगॆदु कॊंडरु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**नालुगव पाशुरमु- ** महाप्राळय कालमुलो भगवानुडि संरक्षणनु आळ्वारु वर्णिस्तुन्नारु. कॊंतमंदि आचार्युल व्याख्यानामुल प्रकारं, आळ्वारु मध्यम जलप्रळयं गुरिंचि विवरिंचारनि, भगवानुडि दिव्य उदरमु लोपल मरियु बयट कनिपिंचे प्रतिदानिनी मार्कण्डेयुडु वीक्षिंचारनि आचार्युल व्याख्यानामुल द्वारा मनिकि विदितमौतुंदि.
+
+नाळुमॆळ निल नीरुमॆळ विण्णुं  
+कोळुमॆळ ऎरि कालुमॆळ मलै  
+ताळुमॆळ शुडर्‌ तानुमॆळ अप्पन्‌  
+ऊळियॆळ उलगमुंड ऊणे
+
+पगलु रात्रि, भूमि नीरु, आकाशमु ग्रहालु, पर्वत स्थावरालु मॆरिसे नक्षत्राल मध्य तेडालनि लॊंगदीसुकोवालनि, “महा आकलितो आरगिंचाडु” अनि चॆप्पिनट्लुगा महोपकारि अयिन भगवानुडु विश्वान्नि ऎंतो अद्भुतंगा  भुजिंचाडु!
+</details>
 </details>
 </details>

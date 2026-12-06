@@ -205,4 +205,101 @@ And to my inner soul, the nectar”.
 
 tagavu uDaiyavanE ennum; pinnum miga virumbum; uLLam uga urugi ninRu uLLuLE pirAn ennum; enadu agam uyirkku amudE ennum – This daughter of mine keeps singing of You as The Most Merciful, and keeps showering her love on You; (Because she is not able to unite with You) she is suffering deeply in her mind, and is appealing to You in her mind as 'pirAn' – One who is ever helpful to others; she is saying that You are the most enjoyable to her inner soul. SvAmi deshikan gives the gist of the guNam to be enjoyed from this pAsuram as 'dhairya hetum' – He who supports the devotee by giving the devotee the courage to continue to seek the union with Him until it finally materializes – enadu aga uyirkku amudE. He gives the sustenance in the form of courage to the inner soul – aga uyir – of the devotee, and sustains it. In his ARAyirappaDi vyAkhyAnam, PiLLAn nicely describes this guNam: The devotee first recalls His infinite Mercy; this automatically leads to the confidence that such a Merciful One will never forsake the devotee, and this results in even more desire to attain Him. But since He is not realized right away, the devotee’s inner self is filled with the feeling that He is the most enjoyable there is.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the sixth pAsuram – [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says “I started finding faults in [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s qualities and unable to bear it she started speaking about his qualities and became immersed in them”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says “my daughter being very weak, starts speaking about your most enjoyable nature and keeps repeating about that”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Sixth pAsuram – Seeing her daughter’s exhaustion, [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother said “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is merciless”; unable to bear that, [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) said “*thagavudaiyavanE*” (merciful) – mercy is his intrinsic quality.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+uLLam – heart  
+uga – to be broken  
+urugi – (her true nature becoming) melted like water  
+uL uLE – in her  
+ninRu – being such  
+thagavu – qualities such as krupA etc (to give me joy)  
+udaiyavanE – one who has  
+ennum – says  
+pinnum – not stopping with that  
+miga – more and more  
+virumbum – liked by  
+pirAn – one who bestows favours  
+ennum – says  
+enadhu – my  
+aga uyirkku – for antharAthmA (soul)  
+amudhE – eternal unsurpassed sweet (nectar)  
+ennum – says
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Being herself who is melted like water to have a broken heart, parAnkusa nAyaki says “Oh one who has qualities like krupA (mercy) etc to be enjoyed by me!” Not stopping with that, she says “Oh one who is very likable and who bestows favours (to all)!”and “Oh one who is eternal unsurpassed sweet nectar for me! (soul)”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *thagavu udaiyavanE ennum* – Alas! How can we say that there is no
+  mercy deep in his heart? It is only our fault (that he is not coming).
+  parAnkuSa nAyaki is so attached to
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  that she shows her love for him as if he comes at once in front of her
+  to shut the mouth of the mother who was saying “*thagavillai*” (he has
+  no mercy).
+- *pinnum miga virumbum* – she is saying as if
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  in front of her (uru veLippAdu – visualizing the form of emperumAn
+  being in front of AzhwAr even in his absence).
+- *pirAn ennum* – What is the favour done by him in separation? He did
+  not give an opportunity for the mother to further worry about her
+  separation and appeared in front of her. parAnkuSa nAyaki wonders
+  “What a great favour is this!”
+- *enadhu aga uyirkku amudhE ennum* – uyir is explained as AthmA here.
+  She says “One who is enjoyable for my AthmA”. amudhu – amrutha –
+  nectar which gives immortality. Here
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  explained as the nectar which saves the eternal jIvAthmA from being
+  destroyed. She is speaking the words which are generally spoken while
+  being together enjoying each other.
+- *uLLam uga urugi ninRu* – Mind which does not have a form, assumed a
+  form and melted and became lost fully. This is understood from the
+  expressions.
+- *uL uLE* – vAchA magOcharam (beyond the capacity of words). It can
+  also be explained as “melting more and more”.
+</details>
+</details>
 </details>

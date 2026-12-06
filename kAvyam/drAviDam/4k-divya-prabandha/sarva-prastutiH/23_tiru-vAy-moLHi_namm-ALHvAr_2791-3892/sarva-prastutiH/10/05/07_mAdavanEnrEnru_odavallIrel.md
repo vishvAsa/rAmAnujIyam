@@ -1,7 +1,6 @@
 +++
 title = "०७ मादवनॆन्रॆन्रु, ओदवल्लीरेल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८३३ - ०७</summary>
 
 मादवनॆन्रॆन्रु, ओदवल्लीरेल्  
@@ -149,5 +148,87 @@ If that name, ‘Mātavaṉ’ you’d but spell
 \(i\) Remarkable indeed is the magnitude of the Āḻvār’s compassion for the fellow-beings. Here is the Āḻvār’s recipe for those who are unable to seek out the Lord, in His worshippable image Form, and worship Him daily with choice flowers either at Tiruvēṅkaṭam or any other pilgrim centre. It will suffice if they chant ‘Dvaya’, the gem of a mantra, a couplet, the first part of which enjoins that the individual soul should seek refuge at the lotus feet of the Lord through the mediation of Mahālakṣmī while the second stipulates that service unto them both, in a state of conjunction, should be prayed for. Again, spelling the name, ‘Mādhava’, denoting this holy combination, need not be of one’s own longing to pronounce it; it would be enough if some one chanted it and these people merely followed suit.
 
 \(ii\) The holy name (Tirumantra) will, by itself, confer on its chanters salvation, and ‘Dvaya’, the gem of a mantra, would likewise procure salvation for those who utter it. Well, in that name, ‘Mādhava’, there is a combination of both ‘Tirumantra’ and ‘Dvaya’, with redoubled efficiency, keeping the votaries above all sins, past, present and future.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+In the seventh pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who are unable to lovingly approach him or sweetly recite the divine names, if they recite the name recited by those who are residing in his private quarters \[the abode of pirAtti\], will get the result after perfect devotion”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mAdhavan – the divine name mAdhava (of emperumAn who is with lakshmI who is having the responsibility of purushakAram (recommendation of us to emperumAn) and kainkarya vardhakathvam (improving our kainkaryams towards emperumAn))  
+enRu enRu – meditating (as the refuge as indicated as the upAyam (means) in the first part of dhvaya mahA manthram and as the goal as indicated as the upEyam (end) in the second part of dhvaya mahA manthram)
+
+as said in “*SaraNAgathi SabdhabAja:*”  
+Odha – to recite
+
+(as said in “*na labhyathE adhikArI vAsthOthukAmOdhivApuna:*“, attaining the impossible)  
+valleerEl – if you are able to do  
+thIdhu onRum – all the cruel sins accumulated so far  
+adaiyA – will not reach you to give results;
+
+as said in “*dhvayam AvarthayEth nithyam*“,  
+Edham sArA – future sins will not associate with us.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+If you are able to recite the divine name mAdhava meditating upon it, all the cruel sins accumulated so far will not reach you to give results; as said in “*dhvayam AvarthayEth nithyam*“, future sins will not associate with us. Implies that only joyful experience will be there, for the rest of the life as said in “*sadhaivam vakthA … sukhamAsva*“.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *mAdhavan enRu enRu Odha valleerEl* – Along with the divine name
+  nArAyaNa, try to recite this name also \[mAdhava\]. Previously AzhwAr
+  said in [thiruvAimozhi
+  10.5.1](https://divyaprabandham.koyil.org/index.php/2019/12/thiruvaimozhi-10-5-1-kannan-kazhalinai/)
+  “*nAraNamE*” (the name, nArAyaNa \[now he is extending it to include
+  the connection of pirAtti (mA – lakshmi) to indicate he is SrIman
+  nArAyaNa\]).
+- *Odha valleerEl* – Even if you don’t have ruchi (taste), being
+  encouraged by others, if you can recite it always.
+- *thIdhu onRum adaiyA* – Past sins will be destroyed.
+- *Edham sArAvE* – Future sins will not affect. He will forget the past
+  sins. He will not consider the future sins in his divine heart. If
+  previously explained thirumanthram and the SrImath word indicated in
+  this pAsuram \[in mAdhava\] will lead to results individually, it is
+  obvious that those who recite these together \[in dhvaya mahA
+  manthram\] will certainly get the apt result.
+</details>
 </details>
 </details>

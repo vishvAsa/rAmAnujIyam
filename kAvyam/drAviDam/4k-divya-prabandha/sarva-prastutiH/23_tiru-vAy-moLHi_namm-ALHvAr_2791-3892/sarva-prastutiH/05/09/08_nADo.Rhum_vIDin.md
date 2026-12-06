@@ -1,7 +1,6 @@
 +++
 title = "०८ नाडोऱुम् वीडिन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३२८ - ०८</summary>
 
 नाडॊऱुम् वीडिऩ्ऱिये तॊऴक्कूडुङ्गॊल् नऩ्ऩुदलीर्,  
@@ -178,5 +177,123 @@ Ponds packed with flowers lovely and rich paddy fields alongside?
 16 
 612 
 पञ्चम शतक.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the eighth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “Will it be possible to serve him eternally?”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “Will it be possible to eternally enjoy the divine feet of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is eternally residing in thiruvallavAzh which is surrounded by fertile fields?”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+engum – everywhere  
+Adu – swaying  
+uRu – having  
+thI – sweet  
+karumbum – sugarcane  
+viLai – well grown  
+sennelum – fresh paddy  
+Agi – becoming  
+mAdu – proximity  
+uRu – having  
+pUm thadam – ponds with blossomed flowers  
+sEr – together  
+vayal – fields  
+sUzh – surrounded  
+thaN – cool  
+thiruvallavAzh – in thiruvallavAzh  
+nIduRaiginRa – eternally residing  
+pirAn – great benefactor’s  
+nilam – earth  
+thAviya – measured and accepted  
+nIL – growing to reach everyone’s head  
+kazhal – divine feet  
+nal – being attractive due to such worship  
+nudhaleer – having forehead!  
+nAL thoRum – everyday  
+vIdu – a momentary break  
+inRiyE – without  
+thozhak kUdum kol – will it be possible to worship?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The cool thiruvallavAzh is surrounded by fertile fields which are filled with swaying sweet sugar canes and fresh paddy and are having ponds with blossomed flowers in close proximity. [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), the great benefactor who is eternally residing in such thiruvallavAzh, measured and accepted the earth with his divine feet which grew to reach everyone’s head.  Oh friends who are having attractive forehead due to worshipping such emperumAn! Will it be possible for me to worship him everyday without even a momentary break?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *nAL thoRum* … – “*nAL thoRum*” (always) differentiates it from
+  “*dharSa pUrNa mAsa …*” (in every paksham (fortnight)) etc. “*vIdu
+  inRiyE*” (without a break) differentiates it from nithya agni hOthram
+  (agni hOthram which is performed everyday \[but only at certain times
+  of the day\]).
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is praying
+  as said in [thiruvAimozhi
+  3.3.1](https://divyaprabandham.koyil.org/index.php/2016/08/thiruvaimozhi-3-3-1-ozhivil-kalam/)
+  “*ozhivil kAlam ellAm*” (At all times). AzhwAr is desiring for this
+  continuous service to
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) due
+  to his attachment as a result of his taste in servitorship unlike us
+  who desire for service based on the faith in our AchArya’s
+  instructions.
+- *nal nudhaleer* – Will I see you with the dust particles on your
+  forehead due to having paid obeisances to
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  has arrived? [parAnguSa
+  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) will worship
+  emperumAn as said in [thiruvAimozhi
+  5.3.7](https://divyaprabandham.koyil.org/index.php/2017/06/thiruvaimozhi-5-3-7-valaiyul-agappaduththu/)
+  “*thalaiyil vaNangavumAngolO*” (can we bow to him with our head?), and
+  they too will follow; just as she is happy in performing kainkaryam,
+  they (her friends) are happy to see her desires fulfilled.
+- *AduRu thIm karumbum* – The sugar canes are always engaged in swaying.
+  thI – sweetness. The fresh paddy is also ready to be harvested at all
+  times. Everything there is ripened \[in devotion\].
+- *mAduRu pU …* – In invigorating thiruvallavAzh which is surrounded by
+  fields which are close to ponds having flowers. The town is surrounded
+  by ponds which are surrounded by fields – this is how the town remains
+  cool.
+- *nIdu …* – The greatness of this abode is – unlike the incarnations,
+  specifically thrivikrama avathAram where
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  placed his easily approachable divine feet on everyone’s end without
+  checking their qualities or the lack of them, here in this
+  dhivyadhESam, he is eternally residing and favouring everyone.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०२ वन् मा"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०२५ - ०२</summary>
 
 वऩ्मा वैयम् अळन्द ऎम् वामऩा,निऩ्  
@@ -213,5 +212,152 @@ And I remain stable at your lovely feet?
 > sought me out, as Vāmana, I drifted to another part of the ocean, very
 > much beyond your reach and failed to avail of that golden opportunity
 > of mass benefit”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In second pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) calls out for [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) saying “I escaped from having your divine feet on my head when you touched everyone’s head without discriminating land/water; in such case, when will I reach your divine feet?”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) asks “You came to  take alms like a mendicant and won over the universe completely; when will I reach your exalted divine feet?”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Second pAsuram. [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) says “If you are not coming to my place with your body and unite with me, when I assumed the form of vAmana and stood in front of mahAbali; why did you not approach me there?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies “I missed that opportunity also”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+val – being tight due to firmness  
+mA – vast  
+vaiyam – world  
+aLandha – measured (with your tender divine feet)  
+em – made me exist fully for him by such act  
+vAmanA – Oh vAmana!  
+nin – for your sport  
+pal – variegated (due to the qualities and resulting forms)  
+mA – very difficult to cross over  
+mAyam – in prakruthi (material realm) which is amazing  
+pal piRaviyil – many different forms (such as dhEva, manushya etc)  
+padiginRa – living in a well fitting manner  
+yAn – I  
+thol  – since time immemorial  
+mA – countless  
+val – difficult to eradicate  
+vinai – sins  
+thodargaLai – chains  
+mudhal – with their cause  
+arindhu – cut them off  
+nin – your (who is apt to be attained)  
+mA – having great glories (that are to be attained)  
+thAL – divine feet  
+sErndhu – reach  
+niRpathu – stay there firmly (without moving away)  
+engyAnRu kol – when will that be?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh vAmana who measured (with your tender divine feet) the tight (due to firmness) and vast world and made me exist for you fully by that act! I am living in a well fitting manner assuming many  different forms (such as dhEva, manushya etc) in prakruthi (material realm) which is amazing, that is variegated (due to the qualities and resulting forms), is very difficult to cross over and that which exists for your sport. When will I cut off the countless chains of sins that are difficult to eradicate and that exist since time immemorial, reach your (who is apt to be attained) divine feet that are having great glories (that are to be attained) and stay there firmly (without moving away)?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *vanmA vaiyam aLandha* – This world \[people of world\] was so hard
+  that even when he himself came and manifested his beautiful form, it
+  did not feel any emotion. It did not even have the tenderness of
+  mahAbali who is born in demoniac clan. He did not heed to the advice
+  of SukrAchArya et al \[to ignore vAmana\]. It is also explained as –
+  due to the righteousness of mahAbali, the world was difficult to be
+  measured at that time. Another explanation – He measured the world
+  which had harsh forests and mountainous terrains with his tender
+  divine feet which are touched by the most tender [SrI
+  mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) and
+  [bhUdhEvi](http://acharyas.koyil.org/index.php/andal/) with utmost
+  care. Here vanmai (hardness) is explained as the hard nature of the
+  heart of materialistic people, the hard nature of earth and the “hard
+  to enter” nature of the world that was due to being protected by
+  mahAbali’s strong shoulders.
+- *em vAmanA* –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) considers
+  vAmanAvathAram is for
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) himself and
+  not for indhra who lost his kingdom.
+- *nin* – What was said by
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  in SrI bhagavath gIthA 7.14 “*mama mAyA dhurathyayA*” (this material
+  realm which is mine is difficult to cross over) has become true in my
+  case.
+- *pal mA mAyam* – *mAyam* means mUlaprakruthi (primordial matter). Here
+  variegated nature is – the resulting variegated forms is applied on
+  the primordial matter which is the cause for the same. Alternatively,
+  it can be explained as – since prakruthi is the abode of three types
+  of guNas (sathva, rajas, thamas), due to this difference in qualities,
+  it can be explained as variegated.
+- *pal piRaviyil* – Due to the connection of prakruthi (matter), AthmA
+  assumes many different births.
+
+In such births,
+
+- *padiginRa* – being submerged completely.
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
+  “*padiginRa*” (fitting well) instead of “*vizhuginRa*” (falling into)
+  because, the AthmA is happily living in these births without any
+  discomfort. Due to padiginRa being in present tense, it implies that
+  the AthmA is submerging (like in a ocean without hitting the bottom).
+- yAn – me who is roaming in this material realm
+- *thol mA* *val vinai* – the sins that have been present since the
+  presence of AthmA (*thol* – without a beginning), inexhaustible even
+  if the results of the sins are experienced (mA – great), very strong
+  such that even if
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  is to eradicate them, he needs to position himself firmly and
+  eradicate them (val – strong) – eliminating such sins that are
+  together, along with the traces.
+- *thodar* – chain
+- *nin mA thAL sErththu* – attaining your divine feet that are most apt
+  to be attained and are infinitely enjoyable.
+- *niRpadhu* – The nithya samsAri (one who has been eternally bound in
+  this material realm) surrendering unto
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  is like placing heavy object on a leaf \[that was used to eat,
+  considered impure\] so that it does not fly \[and spread its
+  impurity\]. This is explained in thaiththiriya upanishath “*atha sO
+  ‘bhayangathO bhavathi*” (thus \[by being firm in bhagavAn\], he
+  reaches the fearless state).
+- *niRpadhu engyAnRu kolO* – Let it be this day \[ennAL (which day) is
+  considered as innAL (this day)\] . As said in SrI rAmAyaNam ayOdhyA
+  kANdam 24.37 “*apIdhAnIm sa kAla: syAth*” (kausalyA tells SrI rAma –
+  let the day when I see you be this day). Alternatively, it is
+  considered as a question – “which day will I firmly stay at your lotus
+  feet?”.
+</details>
 </details>
 </details>

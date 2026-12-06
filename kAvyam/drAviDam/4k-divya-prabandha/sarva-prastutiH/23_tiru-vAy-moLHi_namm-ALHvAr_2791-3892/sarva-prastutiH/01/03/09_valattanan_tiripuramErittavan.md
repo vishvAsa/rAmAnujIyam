@@ -316,4 +316,158 @@ valattanan tiri-puram erittavan iDam peRat tundittalattu ezhu tiSai-mukan paDait
 
 svAmi DeSikan captures the essence of this pASuram through the words "SarvAdeh svA'nga dAnAt" - Because He has offered a place of protection for rudra etc. in His body. SrImad TirukkuDandai ANDavan refers us to the following from moksha dharma, which conveys the same message: paSya ekAdaSa me rudrAn dakshiNam pArSvam ASritAn (moksha dharma 36.11). Even when BhagavAn shows His extreme saulabhyam by offering places of protection to rudra and brahmA in His own tirumEni, and even though He has given them the same treatment as He has given to PirATTi by offering a place in His tirumeni to them (refer to NammAzhvAr's pASuram ERALum iRaiyOnum tiSai muganum tirumagaLum kURALum tani uDamban - tiruvAi. 4.8.1), and even when He has revealed His superiority over all through His incarnations, still there are those who are confused about who the Supreme Deity is (ivai avan tuyakkE). The fact that BhagavAn is a sulabhan in not only revealed by His offering a place of protection to brahmA and rudra in His body, but also by His taking incarnations in the world in which even the likes of brahmA and rudra don't set foot, just to be accessible to His devotees.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In ninth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains that [sarvEsvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) incarnates into this world (which is part of his wealth) for the pleasure of his devotees.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that while brahmA, rudhran et al become established due to their dependence on [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), he descends into this world like a common man and makes them bewildered by his actions.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+ninth pAsuram – In previous pAsuram(s), [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explained the inferior nature of brahmA, rudhran et al and supremacy of [sarvEsvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) ([srIman nArAyaNan](http://acharyas.koyil.org/index.php/sriman-narayanan/)). In this pAsuram, he explains that brahmA, rudhran et al depend on [sarvEsvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) and become successful in their tasks.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Similar to [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction. Though [srIman nArAyaNan](http://acharyas.koyil.org/index.php/sriman-narayanan/) is the cause for brahmA, rudhran et al, he appears in this world where even those dhEvathAs will not step in. The reason for this is explained by himself as in bhagavath gIthA 4.8 “*parithrANAya sAdhUnAm…*” (to protect my devotees, to annihilate the miscreants and to establish dharmam, I take birth again and again). He appears mainly to cultivate the devotion of his devotees and to create devotion in others; destroying the miscreants is just a side effect \[In arumpatham, it is explained further – This is based on [emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/)‘s explanation in gIthA bhAshyam for this slOkam where he says “*Anushangikasthu dhushkruthAm vinAsa:*” (destroying of miscreants is secondary, that which follows the primary aspect)\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ezhu thisaimukan – brahmA (who has four faces for each of the four directions) who has greatness (of controlling fourteen layers of the universe)  
+padaiththa – created by  
+nallulagamum thAnum – the beautiful universe and himself  
+thundhiththalaththu idam peRa – having in the broad naval  
+thiripuram eriththavan – rudhran who performed thripura dhahanam (burning of the three towns)  
+valaththanan – one who is present on the right side of the body as mentioned in mOksha dharmam 167.51 “*pasyaikAdhasa mE rudhrAn dhakshiNam pArsvamAsrithAn*” (See the eleven rudhras who are situated on my right side)  
+pinnum – even after giving a place in his body for those who consider themselves as supreme and protecting them  
+pulappada – to be visible for those who long for him by saying as in thiruvAimozhi 8.5.2 “*kANavArAy*” (please come in front of me so that I can see you)  
+thAnE – himself who is not bound by any karmA etc  
+than ulagaththil – in his own world  
+agaththanan – having descended/incarnated  
+solappugil – trying to highlight these  
+ivai – these many different qualities  
+pinnum – subsequently  
+vayiRRuLa – there are many other different qualities which are still hidden (yet to be revealed)  
+ivai avan thuyakku – he makes everyone become bewildered
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+brahmA who has the greatness of being the controller of fourteen layers of this universe is given a place in [sarvEsvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s broad naval along with his universe. rudhran who is the destroyer of the three towns is given a place on the right side of [sarvEsvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s body. Even after giving space to such dhEvathAs who at times consider themselves to be supreme, he also descends into this world which is his own property even though he is not bound by any karmA (to take birth). When we try to explain these qualities, we realise that there are still lot more qualities of him which are hidden. Such is his nature that he makes everyone become bewildered.
+
+*vayiRRuLa* can also be considered as keeping everything inside his stomach during praLayam. *thundhi* is the thamizh word for *nAbhi* (naval).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+Similar to [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation. Why is it difficult to understand and surrender to him then? Those who are not friendly to him cannot understand his nature. [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) keeps them chained in this samsAram due to their having no interest in him.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+Similar to [piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+Similar to [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *valaththanan thiripuram eriththavan* –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is
+  elaborating the points explained in [pAsuram
+  6](https://divyaprabandham.koyil.org/index.php/2015/06/thiruvaimozhi-1-3-6-unarnthu-unarnthu/ "thiruvAimozhi – 1.3.6 – uNarnthu uNarnthu")
+  and [pAsuram
+  7](https://divyaprabandham.koyil.org/index.php/2015/07/thiruvaimozhi-1-3-7-onrenap-palavena/ "thiruvAimozhi – 1.3.7 – onRenap palavena") in
+  this pAsuram. Being proud after destroying the three towns, rudhran
+  realises his true nature after becoming a part on the right side of
+  [srIman
+  nArAyaNan](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  body as mentioned in mOksha dharmam 167.51 “*pasyaikAdhasa mE rudhrAn
+  dhakshiNam pArsvamAsrithAn*” (See the eleven rudhras who are situated
+  on my right side).
+- *idampeRath thundhiththalaththu ezhuthisaimukan padaiththa
+  nallulagamum thAnum* –  having the great brahmA in the vast naval as
+  explained in gIthA 11.15 “*brahmANamIsam kamalAsanastham*” (rudhran
+  who is under the control of brahmA, who is sitting on a lotus flower).
+- These are representative of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  protecting them in all manner. *ezhuchchi* means having the capability
+  to control the universe containing fourteen layers . *nallulagam* –
+  good world – since
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  himself descends here.
+- As explained in thiruvAimozhi 4.8.1 “*ERALum iRaiyOnum thisaimukanum
+  thirumagaLum kURALum thaniyudamban*”
+  ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  gives different parts of his body to rudhran – one who rides the bull,
+  brahmA – who has four faces, [srI
+  mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) et
+  al). Instead of giving the same place, i.e., his private quarters
+  ([srI
+  mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/)‘s
+  residence) to every one, he allocates different places to each person.
+  His divine form is the abode of everyone.
+- Are these dhEvathAs (brahmA, rudhran et al) present in the specific
+  parts of the body of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) all
+  the time (like [srI
+  mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/)
+  always staying in his chest)? When there is a danger,
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  gives his body as a safe-haven to these dhEvathAs. Since this is a
+  great quality of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
+  [AzhwArs](http://acharyas.koyil.org/index.php/azhwars/) enjoy this
+  quality always in him (as if they are there always). Small-town kings,
+  ministers etc., may have their own palaces etc., but will always like
+  to be honored in the emperor’s palace. Similarly, these dhEvathAs like
+  their place on
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  divine body. Just as when there is flood/danger in srIrangam, everyone
+  would move inside the adaiyavaLainthAn (seventh prAkAram which is like
+  a fort) and when the floods drain (or the dangers disappear) they will
+  return to their location, these dhEvathAs would reside in
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  divine body sometimes and at other times they will be back in their
+  places.
+- *thannulagaththil agaththanan* – The one who has given place for
+  brahmA, rudhran et al in his body, will descend into this world, where
+  even they don’t want to step in.
+- *pulappada* – to be seen by his dear devotees as explained in
+  thiruvAimozhi 8.5.2 “*kANavArAyay enRenRu kaNNum vAyum thuvarndhu*”
+  (my eyes/mouth are dried up craving to see you). For such persons he
+  cannot show his vision by just his sankalpam, he has to be physically
+  present in front of them to satisfy their desires. This is explained
+  in thiruvAimozhi 3.1.9 “*mazhungAdha gyAnamE padaiyAga malarulagil
+  thozhumbAyArkkaLiththAl un sudarchchOdhi maRaiyum*” (if you just
+  present your divine vision in their minds and not physically be
+  present in front of such devotees, your radiance will decrease).
+- *solappugil ivai pinnum vayiRRuLa* – He is so great that he becomes
+  the child of dhaSaratha, nandhagOpa et al, who were created by brahmA.
+  Not only that, when dhaSaratha said “I am giving you my kingdom” and
+  later said “no kingdom, you have to go to the forest”, he accepted
+  that. Similarly when nandhagOpa gave him a stick and said “go, herd
+  the cattle”, he happily accepted that too. Such are his unfathomable
+  qualities. It can also be said as “his protecting everyone during
+  praLayam by keeping everyone inside his stomach/body”.
+- *ivai avan thuyakkE* – As explained in gIthA 7.14 “*mama mAyA
+  dhurathyayA*” (my material world is difficult to cross over) – for
+  those who are unfortunate, he does not allow them close to him and
+  when they try to move away from him, he lets them do that. Since he is
+  indifferent towards you, you cannot understand his glories.
+</details>
+</details>
 </details>

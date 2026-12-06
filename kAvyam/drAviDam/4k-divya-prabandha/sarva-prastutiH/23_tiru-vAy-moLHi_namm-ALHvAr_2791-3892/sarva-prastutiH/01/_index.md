@@ -56,4 +56,73 @@ SrImad ANDavan doing pAdukArAdanam (With this Mudal pattu is completed.)
 
 [[P256]] Swami DeSikan - Tirukkacchi [[P258]] Sundara simham - ahobila mutt 258
 </details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+[![paramapadhanathan](https://divyaprabandham.koyil.org/wp-content/uploads/2015/01/paramapadhanathan.jpg)](https://divyaprabandham.koyil.org/wp-content/uploads/2015/01/paramapadhanathan.jpg)Focus of this centum – parathvam – bhagavAn’s supremacy
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](https://acharyas.koyil.org/index.php/2013/03/22/vadhi-kesari-azhagiya-manavala-jiyar-english/)‘s introduction**
+
+Note: This section is seen at the end of [vAdhi kEsari maNavALa jIyar](https://acharyas.koyil.org/index.php/2013/03/22/vadhi-kesari-azhagiya-manavala-jiyar-english/)‘s overall introduction.
+
+In the first centum, [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) talks about [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s rakshakathvam (nature of protecting everyone). Each decad talks about a particular quality of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
+
+- The first thiruvAimozhi (decad) talks about
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  sarvasmAth parathvam (being supreme above everyone and everything)
+  which helps him protect everyone.
+- The second decad talks about sarva samAsrayaNIyathvam (being
+  approachable by everyone equally).
+- The third decad talks about saulabhyam (easy approachability, being
+  very simple).
+- The fourth decad talks about Asritha aparAdha sahathvam (tolerating
+  the defects of the ones who approach him).
+- The fifth decad talks about sausIlya adhisayam (the abundance of his
+  quality of mixing freely with others ignoring his greatness and the
+  lowliness of others).
+- The sixth decad talks about svArAdhathai (being easily worshippable).
+- The seventh decad talks about AsrayaNa samaya athyantha sArasyam
+  (being very enjoyable while approaching him).
+- The eighth decad talks about Asritha vishaya Arjavam (being sincere
+  and honest towards the ones who approach him).
+- The ninth decad talks about sAthmya bhOga pradhathvam (bestowing bliss
+  in a step-by-step manner).
+- The tenth decad talks about nirhEthuka mahOpakArithvam (bestowing
+  great favours out of unconditional grace).
+
+By explaining these 10 qualities, the completeness of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) as a protector is well established.
+
+Subsequently, we will see each thiruvAimozhi (decad) in detail.
+
+- [mudhal thiruvAimozhi – First decad –
+  “*uyarvaRa*](https://divyaprabandham.koyil.org/?p=1877 "thiruvAimozhi – 1.1 – uyarvaRa")”
+  (e-book – <http://1drv.ms/1NFndOU>)
+- [iraNdAm thiruvAimozhi – Second decad –
+  “*vIdumin*“](https://divyaprabandham.koyil.org/?p=2199 "thiruvAimozhi – 1.2 – vIdumin")
+  (e-book – <http://1drv.ms/1JR67Nr>)
+- [mUnRAm thiruvAimozhi – Third decad –
+  “*paththudai*“](https://divyaprabandham.koyil.org/index.php/2015/05/thiruvaimozhi-1-3-paththudai/ "thiruvAimozhi – 1.3 – paththudai")
+  (e-book – <http://1drv.ms/1dZSuzO>)
+- [nAngAm thiruvAimozhi – Fourth decad –
+  “anjiRaiya”](https://divyaprabandham.koyil.org/index.php/2015/07/thiruvaimozhi-1-4-anjiraiya/ "thiruvAimozhi – 1.4 – anjiRaiya")
+  (e-book – <http://1drv.ms/1MuEAoQ>)
+- [ainthAm thiruvAimozhi – Fifth decad –
+  “*vaLavEzh” *](https://divyaprabandham.koyil.org/index.php/2015/08/thiruvaimozhi-1-5-valavezh/ "thiruvAimozhi – 1.5 – vaLavEzh")
+  *(*e-book – <http://1drv.ms/1idk0gu>)
+- [ARAm thiruvAimozhi – Sixth decad –
+  “*parivathil*”](https://divyaprabandham.koyil.org/index.php/2015/08/thiruvaimozhi-1-6-parivathil/ "thiruvAimozhi – 1.6 – parivathil")
+  (e-book – <http://1drv.ms/1ip1jpB>)
+- [EzhAm thiruvAimozhi – Seventh decad –
+  “*piRaviththuyar*“](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-7-piraviththuyar/ "thiruvAimozhi – 1.7 – piRaviththuyar")
+  (e-book – <http://1drv.ms/1PNd5Y4>)
+- [ettAm thiruvAimozhi – Eighth decad –
+  “*OdumpuL*“](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-8-odumpul/) (e-book
+  – <http://1drv.ms/1WhwSPa>)
+- [onbathAm thiruvAimozhi – Ninth decad –
+  “*ivaiyum*“](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-9-ivaiyum/)
+  (e-book – <http://1drv.ms/1Mjypyo>)
+- [paththAm thiruvAimozhi – Tenth decad –
+  “*porumA*“](https://divyaprabandham.koyil.org/index.php/2015/10/thiruvaimozhi-1-10-poruma/)
+  (e-book – <http://1drv.ms/1PfDxsC>)
+</details>
 </details>

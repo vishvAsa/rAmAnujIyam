@@ -132,4 +132,74 @@ No doubt, it is the Āḻvār who sings, and yet, this assumes the form of a mot
 
 It might be questioned why this decad complains at the door of the Lord instead of being couched as an appeal to the band of the devotees on the Yonder side, whose company the Āḻvār pines for but could not have. Well, the complaint was always lodged with the King, the aggrieved party rushing to the Palace gate even though the gems and rubies were looted by robbers in the jungle. As a matter of fact it is only the Lord who grants us all felicities including participation in the gatherings of the Godly and hence, the appeal at His door.
 </details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+[Previous Decad](https://divyaprabandham.koyil.org/index.php/2016/02/thiruvaimozhi-2-3-unil-vazh/)
+
+**Highlights from [thirukkurugaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) having desired to enjoy [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in the company of nithyasUris, did not get to experience that immediately and became very exhausted and for a moment could not even sustain himself – he attained a state where everyone looks who at him will feel sorry for him; AzhwAr \[in the mood of a mother\] at that time meditates upon the situation where his relatives are watching her \[daughter’s\] state and explaining her \[daughter’s\] state on her behalf to emperumAn; This is mercifully explained by AzhwAr as a mother who watches her daughter who desires for emperumAn and feels sunken due to not attaining him and says to emperumAn “you should quickly come and accept her before she dies”.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+Similar to piLLAn’s introduction. In addition, nanjIyar also highlights how [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thinks about [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s incarnations such as rAma, krishNa  et al which are mainly focussed on his quality of his protecting his devotees; [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother ([AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) himself assuming the mood of the mother of a girl who is in separation from emperumAn) says to emperumAn “To match your quality of eliminating the enemies of your devotees and protecting them, you have to come and accept her before she dies”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+
+In the fourth decad – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) became exhausted not having his desire (of being together with nithyasUris) fulfilled and vows “To remove my suffering, there is no one other than [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is the protector of all and most enjoyable person” and speaks in the mood of AzhwAr’s mother the following aspects:
+
+- how [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  helped his devotee prahlAdha
+- how he helped his grand-son anirudhdha
+- how he helped his most dear consort sIthA pirAtti
+- how he helped everyone in the world
+- his pure nature
+- unsurpassed sweetness
+- the relationship towards those who are protected by him
+- eliminating the enemies of those devotees
+- that which is used by him \[implements\] to protect his devotees
+- his valour which will destroy even if enemies are countless
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+
+In the previous decad, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) became delighted saying “[*parugik kaLiththEnE*](https://divyaprabandham.koyil.org/index.php/2016/02/thiruvaimozhi-2-3-9-kadivar-thannanthuzhay/)” (I blissfully enjoyed) and desired to share such blissful experience with bhAgavathas  and realised that there is none qualified in this world to share such experience and so desired to reach paramapadham and be in the assembly of nithaysUris ([thiruvAimozhi 2.3.10](https://divyaprabandham.koyil.org/index.php/2016/02/thiruvaimozhi-2-3-10-kalippum-kavarvum/)). But his desire did not get fulfilled so he became very perplexed and explains his state as SrIvaishNavas explaining that to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+
+In “*[anjiRaiya madhnArAy](https://divyaprabandham.koyil.org/index.php/2015/07/thiruvaimozhi-1-4-anjiraiya/)*“, he sent a messenger; in “*[vAyum thiraiyugaLum](https://divyaprabandham.koyil.org/index.php/2015/11/thiruvaimozhi-2-1-vayum/)*“, he felt that all visible entities are suffering in separation from [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), felt their sorrow;  But now, overwhelmed by the suffering, he forgot his own self, assumed the form of a beloved, and further, unable to even express her situation and being dependent on those who are close to her to speak for her, having no order in her stature, walking, sleeping etc and suffered greatly. Observing her situation, her mother says to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) “You incarnated as rAma, krishNa et al and eliminated the difficulties of your devotees, but why are you watching her suffer like this?” and since she belongs to the clan which fully depends on emperumAn only for everything, she placed her daughter at his divine feet and asked “What are you planning to do to her?” – AzhwAr reveals his state in these pAsurams in this manner.
+
+The suffering of one who lost money, who lost gold and who lost precious gems will not be the same. In “*[anjiRaiya madhnArAy](https://divyaprabandham.koyil.org/index.php/2015/07/thiruvaimozhi-1-4-anjiraiya/)*“, previously [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) wanted to experience the lotus feet of thrivikrama (vibhava avathAram) as said in [thiruvAimozhi 1.3.10](https://divyaprabandham.koyil.org/index.php/2015/07/thiruvaimozhi-1-3-10-thuyakkaru-mathiyil/) “*perunilam kadandha nalladip pOdhu*” (divine feet which measured the great earth) and could not experience it directly – so the suffering (this is like losing money). Next, AzhwAr desired to enjoy [archAvathAra emperumAn](http://ponnadi.blogspot.in/p/archavathara-anubhavam.html) (deity form) in [thiruvAimozhi 1.10.9](https://divyaprabandham.koyil.org/index.php/2015/10/thiruvaimozhi-1-10-9-nambiyaith-thenkurungudi/) “*nambiyaith thenkuRungudi ninRa*” (nambi who is in [thirukkuRungudi](http://thirukkurungudi.koyil.org)) and could not experience it directly – so the suffering in “*[vAyum thiraiyugaLum](https://divyaprabandham.koyil.org/index.php/2015/11/thiruvaimozhi-2-1-vayum/)*” (this is like losing gold). Here, he desired to be in the assembly of nithyasUris who are like his life and since he did not attain that, his suffering is much more overwhelming (this is like losing precious gems) than previous two scenarios.
+
+If he is suffering for not having reached the assembly of nithyasUris, instead of calling out for them, why is he calling out for [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)? That is because, when some one loses precious stones even in the forest, they will come to the kingdom, call out for the king and complain to him only. Since [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is the one who blesses us the association of bhAgavathas, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) calls out for him. Only in separation from bhagavAn, one will understand the separation from bhAgavathas.
+
+This is seen in SrI rAmAyaNam AraNya kANdam16.10 “*kadhAnvaham samEshyAmi bharathEna mahAthmanA \| SathrugnEna cha vIrENa thvayA raghunandhana \|\|*” (hE lakshmaNa! When will I be together with the great soul bharatha, the brave Sathrugna and yourself). Because of separation from bharathAzhwAn and SathrugnAzhwAn, SrI rAma did not feel he was with lakshmaNa too (though he was right there with him). SrI rAmAyaNam bAla kANdam1.29 “*guhEna sahithO rAmO lakshmaNEna cha sIthayA*” (when SrI rAma met guha, he felt he was together with lakshmaNa and sIthA too) – perumAL (SrI rAma) felt the togetherness with iLaiya perumAL (lakhsmaNa) and (sIthA) pirAtti only after meeting SrI guhap perumAL. So, for [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) too, togetherness and separation (with one devotee) is when he is with other devotees too. The desire to be with devotees and not getting that led to [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) pleading for togetherness with [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) himself which was lost too. Also, since the joy of uniting with emperumAn after the suffering in “*[vAyum thiraiyugaLum](https://divyaprabandham.koyil.org/index.php/2015/11/thiruvaimozhi-2-1-vayum/)*” is short-lived, this suffering is too overwhelming for [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/).
+
+Each pAsuram is discussed subsequently.
+
+- [pAsuram
+  1](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-4-1-adi-adi/)
+- [pAsuram
+  2](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-4-2-val-nudhal/)
+- [pAsuram
+  3](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-4-3-irakka-manaththodu/)
+- [pAsuram
+  4](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-4-4-ilangai-serravane/)
+- [pAsuram
+  5](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-4-5-ival-irap-pagal/)
+- [pAsuram
+  6](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-4-6-thagavudaiyavane/)
+- [pAsuram
+  7](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-4-7-ullul-avi/)
+- [pAsuram
+  8](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-4-8-vanjane-ennum/)
+- [pAsuram
+  9](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-4-9-patta-podhu/)
+- [pAsuram
+  10](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-4-10-ezhai-pedhai/)
+- [pAsuram
+  11](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-4-11-vattamil-pugazh/)
+</details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "१० कण्णणल्लाल् इल्लैकण्डीर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६८२ - १०</summary>
 
 कण्णणल्लाल् इल्लैकण्डीर् शरणदुनिर्कवन्दु  
@@ -178,5 +177,106 @@ For there’s hardly a thing that unto Him doesn’t belong.
 \(i\) The Gītā Śloka, “Paritrāṇāya Sādhūnām......” has been interpreted by our Ācāryas differently, at different places, but it should not be misconstrued that they are at variance with one another. Actually, these are the different facets of the central theme, namely, the Lord is the ‘Ready Means’ (Siddhopāya) around whom revolves the triple functions of His Avatāras, namely, *Sustenance of the Righteous, suppression of the unrighteous* and *stabilisation of the moral order of things*. Saint Rāmānuja has held that the sole purpose of the Lord’s advent on Earth is to succour the ‘Sādhus’ (Godly men), relegating the other two components to a secondary place, as they could as well be achieved by the Lord’s mere resolve, thus dispensing with the need for His incarnation. But then, there is an aphorism in ‘Śrīvacana Bhūṣaṇam’ which quotes Nañcīyar, as attributing the herculean tasks performed by the Lord during His Avatāras to His intolerance of the insults by the wicked ones on His devotees. In the eighth song of this very decad, ‘Sādhu paritrāṇam’ was emphasised as the main purpose of the Lord’s Avatāras. In this song, however, ridding the Earth of its unwholesome burden (destroying the wicked) has been adduced as the purpose of the Lord’s advent as Śrī Kṛṣṇa. This brings into focus the aspect of extinction of the wicked ones. Actually, this aspect is but a natural corollary to ‘Sādhu paritrāṇam which comprises both the fulfilment of the thing, wished for. and elimination of the obnoxious. Further, the third aspect of the Avatāra is re-establishment of the moral order of things, which had declined alarmingly, prior to the Lord’s advent. But the Lord, Whose purpose it was to resuscitate ‘Dharma’ and put it back on stable footing, did call upon Arjuna to give up altogether the pursuit of Dharma (Gita XVIII.66). This adds a new dimension to the Lord’s purpose of setting up ‘Dharma’. What He is after is to make us pin all our faith in Him, the ‘Siddha Dharma’, ‘Kṛṣṇam dharmaṃ sanātanam’, ‘Rāmo Vigrahavān dharmaḥ’.
 
 \(ii\) There’s no need to waver, in regard to the submission unto the Lord of yourself and your so-called possessions, whether a particular thing belongs to you or to Him. There is hardly a thing which does not vest in Him, which you can call your own.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the tenth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Surrender unto the divine feet of krishNa who mercifully incarnated to establish the principle of his being the refuge for all”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kaNNan – krishNa  
+allAl – other than  
+saraN – other prApya (goal) and prApaka (means)  
+illai kaNdIr – not there;  
+adhu – that nature of his being prApya and prApaka  
+niRka – to be established in the world  
+maNNin bAram – the burden of demoniac people who are the enemies  
+nIkkudhaRku – to eliminate  
+vandhu – leaving the nAga paryanka (AdhiSEsha mattress)  
+vadamadhurai – in northern mathurA  
+piRandhAn – incarnated
+
+(now)  
+num – whatever you are claiming as yours  
+udaimai – object  
+uNdEl – if it is there  
+avan adi – at his divine feet  
+thiNNamA – firmly  
+sErththu uymminO – offer them;
+
+(this)  
+eNNa vENdA – need not analyse;  
+nummadhu – your  
+Adhum – all aspects in the form of prApya and prApaka  
+avan anRi – other than bhagavAn who is all kinds of relative as said in “*mAthA pithA bhrAthA nivAsaS SaraNam suhrudh gathir nArAyaNa:*”  
+maRRu – any thing which is owned by self  
+illai – not there.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+There is no prApya and prApaka other than krishNa; leaving the nAga paryanka, he incarnated in northern mathurA to have that nature of his being prApya and prApaka established and to eliminate the burden of demoniac people who are the enemies; offer whatever object you are claiming as yours, if present, firmly at his divine feet; you need not analyse this; there is nothing which is owned by self in all aspects in the form of prApya and prApaka, other than bhagavAn who is all kinds of relative as said in “*mAthA pithA bhrAthA nivAsaS SaraNam suhrudh gathir nArAyaNa:*”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kaNNan …* – To establish the principle that there is none other
+  krishNa who is refuge,
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  divinely incarnated to eliminate the burden of the earth; hence, you
+  too, offer whatever you consider as yours, quickly at his divine feet
+  as his property!
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is not
+  saying “*undEl*” (if present) based on his own opinion, but based on
+  the misplaced knowledge of the individuals who consider themselves to
+  be the owner.
+- *eNNa vENdA* – No need to analyse “if this is his or ours”; you and
+  your belongings are all owned by him only.
+- *maRRu illaiyE* – There is nothing else. Alternatively – whatever
+  efforts you put in for which you are responsible, are not at your
+  disposal; everything is at his disposal.
+- *maRRu illai* – The means for the goal cannot be without him. You need
+  not put your share in the effort as said in “*samithai pAdhi sAvithri
+  pAdhi*” \[While doing gAyathri japam during AvaNi avittam (yajur
+  upAkarmA) for certain count like 1008, some brahmachAris would recite
+  the manthra 500 times and count 500 offerings of samith (wooden stick
+  offered in fire sacrifice)\]
+</details>
 </details>
 </details>

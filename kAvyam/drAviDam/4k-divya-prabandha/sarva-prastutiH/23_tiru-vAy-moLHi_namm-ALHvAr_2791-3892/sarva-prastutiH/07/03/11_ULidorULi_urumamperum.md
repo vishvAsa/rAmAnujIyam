@@ -1,7 +1,6 @@
 +++
 title = "११ ऊळिदोरूळि उरुमम्पेरुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४८५ - ११</summary>
 
 ऊळिदोरूळि उरुमम्पेरुं शॆय्गैयुम्वेरवन् वैयम्काक्कुम्  
@@ -204,5 +203,124 @@ g
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The end-stanza brings out that those well-versed in these ten songs, will be blessed with the great good fortune of rendering eternal service unto the Lord, like unto His discus, ever alert and dutiful.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who learn this decad will be immersed in servitude”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Uzhi Uzhi thORu – every kalpa (a day of brahmA)  
+pErum uruvum seygaiyum – activities relating to name and form  
+vERavan – being the origin  
+vaiyam – universe  
+kAkkum – being the protector  
+Azhi nIr – greenish colour like that of the ocean water  
+vaNNanai – being the one who has distinguished form  
+achchudhanai – [achyutha](http://acharyas.koyil.org/index.php/sriman-narayanan/), who never abandons those who are to be protected  
+aNi – as an ornament for the universe  
+kurugUr – controller of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org)  
+satakOpan – [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)  
+sonna – mercifully spoke  
+kEzh – match  
+il – not having  
+Or andhAdhi AyiraththuL – the thousand distinguished pAsurams in the form of andhAdhi (having connection between the ending of one pAsuram and the beginning of the next pAsuram)  
+thiruppEreyil – thenthiruppEreyil  
+mEya – for  
+ivai paththum – this decad  
+koNdu – having  
+Azhi am kaiyanai – sarvESvara who has beautiful chakra in his hands  
+Eththa – praise  
+vallAr avar – experts  
+adimaith thiRaththu – in activities related to servitude \[towards him\]  
+AzhiyArE – immersed in.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+achyutha, who never abandons those who are to be protected, is the origin for all activities relating to name and form during every kalpa; he is the protector of the universe and has a distinguished form with greenish colour like that of the ocean water; [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), the controller of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org), an ornament for the universe, mercifully spoke the matchless, distinguished thousand pAsurams in the form of andhAdhi; among these, this decad is for thenthiruppEreyil; those who are experts in praising sarvESvara who has beautiful chakra in his hands, with this decad, will be immersed in activities related to servitude.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *Uzhi* … – In every kalpa, for the protection of his followers,
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  assumes variety of divine forms, divine names and activities.
+
+What is the result of it?
+
+- *vaiyam kAkkum* – To protect the universe. \[It can be understood that
+  the explanation for this point is in the previous point. i.e.
+  protecting the universe means protecting his followers in the
+  universe\]
+- *UzhithORu Uzhi …* – Unless he protects the universe like this, nobody
+  will consider him as rakshaka (protector).
+- *Azhi nIr vaNNanai* – Even if he does not protect and engages in
+  torture, he is so beautiful that one cannot leave him. Here
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is talking
+  about
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  having a distinguished form in paramapadham to be worshipped by the
+  residents of paramapadham constantly.
+- *achchudhanai* – Indicating that his form is imperishable; also
+  indicates that he does not abandon those who surrender unto him.
+- *aNi kurugUr* –
+  [AzhwArthirunagari](http://azhwarthirunagari.koyil.org) which is an
+  ornament.
+- *kEzhil andhAdhi* – Matchless andhAdhi \[antha + Adhi – a type of poem
+  where last word/letter of one pAsuram is connected with the first
+  word/letter of the next pAsuram\]. This decad is matchless since it
+  reveals [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s
+  great faith in bhagavath vishayam where he could not be withdrawn by
+  either self or others. Also explained as – with this decad which is
+  meant for thiruppEreyil among the matchless thousand pAsurams.
+- *Azhi am kaiyanai Eththa vallAr* – With all of these, it is explained
+  how he became captivated by his beautiful hand and divine chakra
+  combination. While all other beauty is one level, this beauty is on a
+  different \[higher\] level. It can be seen and enjoyed on \[his\] hand
+  \[visibly\].
+- *avar adimaith thiRaththu AzhiyArE* – Implies that they will have the
+  nature of divine chakra while engaging in service \[will serve based
+  on
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  will\]; also implies – they will become so immersed in servitude that
+  no one can withdraw them from that.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०३ शित्तिरत्तेर्वलवा\\! तिरुच्चक्करत्ताय्\\!"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५३२ - ०३</summary>
 
 शित्तिरत्तेर्वलवा\! तिरुच्चक्करत्ताय्\! अरुळाय्  
@@ -167,5 +166,110 @@ The lovely things, vast and varied, all under Your control.
 The thing mentioned last in the preceding song was ‘dissolution’. Speaking about dissolution, the Āḻvār would seem to have been reminded about the riddance by Lord Kṛṣṇa, of the entire mass of unwholesome burden on Mother Earth, through the annihilation of the armies in the great battle at Kurukṣetra. It is well known to every Student of Mahā-Bhārata that Lord Kṛṣṇā was the pivotal Figure around whom the whole thing revolved. The great Bhīṣma was heard to say that he would have routed the Pāṇḍavas and their soldiers, with just one arrow, but for Lord Kṛṣṇa functioning as Arjuna’s Charioteer, plying it in an amazing manner. When Arjuna’s horses were paralysed with thirst, the divine Charioteer could perform the miracle of getting water from the depth of the barren soil, by sending a shaft deep inside. Seeing this miracle, the monarchs, ranged opposite, sank down to the bottom-most depth of despair. And then, the Lord’s discus could shut out the evening Sun and induct artificial sun-set, which lulled Jayadratha, the brother-in-law of Duryodhana into a sense of false security and made him fall an easy prey to Arjuna’s revengeful arrow. Arjuna had sworn that he would avenge the death of his son, Abhimanyu, by killing his slayer, Jayadratha before sun-set that day. Mistaking the artificial sun-set induced by Kṛṣṇa by holding His discus aloft and shutting the Sun out for the real one, Jayadratha came out of his hiding place, feeling quite safe, when the Lord suddenly withdrew the discus and the sun shone again, making it easy for Arjuna to kill the enemy instantly. As regards this episode, there could arise a legitimate doubt, how the discus which is itself million times more radiant than the Sun. could, by merely shutting out the Sun, introduce darkness—‘Śudharśanaṃ Bhāskara Koṭi tulyaṃ’. Well, this is yet another miracle of Lord Kṛṣṇa.
 
 The cycle of Yugas has been going on and each yuga is characterised by a special feature, which is its key or dominant note. And then, the created world of staggering diversity and strange incompatibility is held together by the wondrous Lord betokening His Omnipotence. The Āḻvār cannot but marvel at this.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the third pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is the one who is having the many yugas starting with kruth yuga, and all the dhEvas (celestial beings), manushyas (human beings) et al who exist in those times, as his wealth”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Being great and yet being subservient towards your followers, and while remaining as all entities starting with time, you should mercifully explain your uniqueness of being unconnected with them”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(as per the situation)  
+chiththiram – in many ways  
+thEr – chariot  
+valavA – one who can conduct  
+thiruchchakkaraththAy – similarly, oh one who is having the weapon, divine chakra, which can transform day into night!  
+aruLAy – you should mercifully explain;  
+eththanai – having variations \[in yugas\] such as krutha, thrEthA, dhvApara and kali  
+Or – distinguished to be incomparable with one another  
+ugamum – being the controller of yugas  
+avaiyAy – being the time  
+avaRRuL – in it  
+iyalum – occurring  
+oththa – being the same in being the embodiment of knowledge  
+oN – having distinguished aspects such as being self-illuminating, being knowledgeable etc  
+pal – having distinguished natures as said in “*EkO bahUnAm*”  
+ulappillana – innumerable  
+poruLgaL – chith (sentient) and achith (insentient) entities  
+Ay – having them as your form  
+viyavu – for the differences (in them such as dhEva, manushya forms which conceal the equality of the souls)  
+Ay – being the controller
+
+(while being like this)  
+viththagaththAl – being amazing due to being unaffected by their defects as said in “*namaksnigdhAni bhUthAni*”  
+nI niRRi – you remain;  
+ivai enna vidamangaL – what kind of uniqueness is this?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who can conduct your chariot in many ways and who is having the weapon, divine chakra, which can transform day into night! You should mercifully explain; your are being the controller of yugas which are having variations such as krutha, thrEthA, dhvApara and kali, and are distinguished to be incomparable with one another; you are being the time and having as your form, the innumerable chith (sentient) and achith (insentient) objects which are existing within the scope of such time, being the same in being the embodiment of knowledge, having distinguished aspects such as being self-illuminating, being knowledgeable etc and having distinguished natures as said in “*EkO bahUnAm*“; you are being the controller for their differences; yet, you remain amazing due to being unaffected by their defects as said in “*namaksnigdhAni bhUthAni*“; what kind of uniqueness is this?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *chiththirath thEr valavA* – Oh one who can conduct the chariot in
+  amazing ways! His amazing acts include – when dhrONa arranged the
+  armies and waited at the entrance,
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  went around him and placed the chariot beyond his reach, stopping him
+  from being able to fight; bhIshma can aim for distant target, and
+  arjuna’s arrow will fall short; hence when bhIshma takes aim,
+  emperumAn will drive the chariot too far away from his sight and when
+  arjuna takes him, he will drive the chariot to be too close to
+  bhIshma; this ability of driving the chariot makes AzhwAr praise
+  emperumAn as “*chiththirath thEr valavA*“.
+- *thiruchchakkaraththAy* – Oh one who is having the weapon which can
+  transform day into night \[as done while killing jayadhradha\]!
+- *eththanai Or ugamum avaiyAy* – being the controller of yugas such as
+  krutha etc.
+- *avaRRuL iyalum* – residing within the time frame of the yugas.
+- *oththa …* – Being equal in one aspect, and at the same time being
+  different in another aspect, having distinguished, many types of
+  objects – having many such objects as your prakAra (form). Being equal
+  by the species such as dhEva, manushya et al, but being different due
+  to being individual entities. While all AthmAs will be equal due to
+  being embodiment of knowledge, due to the individual identity, they
+  will all be separate/different from one another.
+- *viththagaththAy niRRi nI* – You remain causing amazement for
+  everyone.
+- *ivai enna vidamangaLE* – What kind of togetherness of unrelated
+  objects is this!
+</details>
 </details>
 </details>

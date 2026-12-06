@@ -217,4 +217,108 @@ AzhvAr points out that it was from His navel that the brahmANDa came into being.
 
 Note AzhvAr's use of words - dEvu to refer to all the other deities, and dEvan to refer to emperumAn, clearly distinguishing that He is above all, and the Lord of all. The word dEvan (from div-krIde - to indulge in sports) signifies that He indulges in the sports of Creation, protection, and destruction.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fourth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “since there is no one other than [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who has matching beauty/tenderness of the flower and the predominance to accept worship, he alone is the [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) (supreme controller)”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says none has predominance to accept worship like him (bhagavAn).
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Fourth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is the [ISwara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) due to his tender nature and his predominance.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thEvum –  the celestial beings  
+epporuLum – all beings starting with the human beings  
+padaikka – to create  
+pUvil – in the lotus flower positioned in his navel  
+nAnmuganai – chathur muka brahmA (four headed brahmA)  
+padaiththa – one who created  
+thEvan – dhEva (supreme God)  
+emperumAn – my master  
+allAl – if not (for him)  
+pUvum – offerings such as flower  
+pUsanaiyum – ArAdhana upachAram (worshiping and attending)  
+thagumE – does it fit? It does not.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Would worshiping and attending, offerings such as flowers be a fit for anyone other than [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who created four headed brahmA in the lotus flower positioned in his navel in order to create celestial beings, human beings and all other types of beings?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *thEvum epporuLum padaikkap pUvil nAnmukanaip padaiththa* – To create
+  celestial beings and all other entities,
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  created four headed brahmA in the lotus flower in his navel (like 4
+  flowers in a flower).
+- *thEvan* – dhEva – The word dhEva has many meanings in samskrutham. a)
+  Majesty due to creating brahmA, b) one who does creation as a sport
+  (effortlessly), c) one who is radiant due to his beauty etc.
+- *emperumAnukku allAl* – if not for
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  overwhelmed me through great favours such as creation \[Only through
+  creation, a bound soul gets an opportunity to reach
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\]
+  and through those (supreme) qualities which make him the creator
+- *pUvum pUsanaiyum thagumE* – For the one with matted hair, flowers are
+  not applicable;  worshiping does not fit for one who begs for alms.
+  Flowers are to be offered to one who is tender natured; worshiping
+  befits the one who is predominant;
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that
+  except for
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), no
+  one else is qualified to accept worship.  In mahAbhAratham, during
+  rAjasUya yAgam, bhIshma explains
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  supremacy and concludes in the end to pANdavas “yaScha dhEvO mayA
+  dhrushta: purA padhmAyathEkshaNa: \| *sa Esha pruthudhIrgAkshas
+  sambandhI thE janArdhana: \|\|*”  (The lotus-eyed lord
+  ([krishNa](http://acharyas.koyil.org/index.php/sriman-narayanan/)) who
+  is explained in Sruthi as supreme has now appeared as your father’s
+  sister’s son). But when sahadhEva (one among the pANdavas) declared
+  “*archyamarchchithumichchAmas sarvE sammanthumarhatha*” (We consider
+  [krishNa](http://acharyas.koyil.org/index.php/sriman-narayanan/) as
+  worshipable – you (those who are in this assembly) are capable of
+  acknowledging his glories to facilitate his worship); hearing this
+  vow, the celestial beings rained flowers on sahadhEva in joy. From
+  this we can understand that, vairAgyam \[sahadhEva declaring
+  [krishNa](http://acharyas.koyil.org/index.php/sriman-narayanan/) as
+  worshippable and encouraging others to accept that\] is more important
+  than gyAnam \[bhIshma merely highlighting krishNa’s supremacy\].
+</details>
+</details>
 </details>

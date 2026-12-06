@@ -1,7 +1,6 @@
 +++
 title = "०६ अमरराय् तिरिगिन्रार्गळ्कु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७९९ - ०६</summary>
 
 अमरराय् तिरिगिन्रार्गळ्कु आदिशेरनन्तपुरत्तु  
@@ -171,5 +170,113 @@ We too shall that holy band join and adore the Lord.
 \(i\) Holy Aṉantapuram is to be coveted even more than Heaven, inasmuch as the former attracts even the exalted denizens of Heaven who move down from those dizzy heights and serve the Lord enshrined here. Here then is a pilgrim centre, where parity is enjoyed by the ‘Nitya Sūrīs’ of Heaven and the ‘Nitya Samsārīs’, down here. The Lord’s face, navel and feet are seen through three separate doors of the Sanctum, catering to three different categories of worshippers, namely, (1) the band of Celestials headed by Sēṉāpathi Āḻvāṉ to whom the Lord reveals His face through the doorway at one end, (2) Brahmā and other Devas who catch sight of the Lord’s navel region through the passage in the middle and (3) people of this world, who worship the Lord’s lovely pair of feet through the doorway at the other end. vide aphorism 183 of ‘Ācārya Hṛdayam’. As a matter of fact, Sēṉāpathi Āḻvāṉ, who has been assigned the portfolio of administration of the Universe, has to necessarily look at the Lord’s face and obtain His approval for the proposals submitted by him, either by word of mouth or merely by His gestures and looks. Again, Brahmā, who emerged from the Lord’s navel, sees the Lord’s navel region at Aṉantapuram through the middle gate. We, worldlings, seeking refuge at the Lord’s feet, see His feet through the end-gate.
 
 \(ii\) Surely, the Lord, Who dispels the distress of even Śiva, the father of Subrahmaṇya and the other Devas, full of egotism, will certainly deliver us, the selfless lovers.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the sixth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Even nithyasUis come and serve in thiruvananthapuram; thus, thiruvananthapuram is an even more apt goal than paramapadham; hence, let us go and serve him”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kumaranAr thAdhai – rudhra, the father of subrahmaNya, his  
+thunbam thudaiththa – eliminated the sorrow  
+gOvindhanAr – as krishNa  
+amarar Ay – as other dhEvathAs  
+thirginRArgatku – those who roam around  
+Adhi – being the creator  
+sEr – mercifully resting  
+ananthapuraththu – in thiruvananthapuram  
+amarar kOn – sEnai mudhaliyAr (vishvaksEnar)  
+archchikkinRu – for the worship  
+angu – arriving in that abode  
+agap paNi seyvar – those who perform confidential services in assisting him in such worship  
+viNNOr – are the residents of paramapadham;  
+namargaLO – Oh our people!  
+sollak kENmin – listen to what I say;  
+nAmum pOy – let us also go (along with them)  
+naNuga vENdum – should reach.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn as krishNa eliminated the sorrow of rudhra, the father of subrahmaNya and is the creator of those who roam around as dhEvathAs; such emperumAn is mercifully resting in thiruvananthapuram; sEnai mudhaliyAr has arrived at this abode to worship such emperumAn along with those residents of paramapadham who perform confidential services, assisting him in such worship. Oh our people! Listen to what I say; let us also go and reach there.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *amararAyth thiriginRArgatku* – Just as mAmbazha uNNi (an insect,
+  whose name means mango-eater) has no relation to mango, these amaras
+  (dhEvas) who are in this material world, who live a little bit longer
+  than humans and eventually die, and who are still called as amara
+  (immortal) even though there is an end to their life, are pridefully
+  roaming around as if they are immortal.
+- *thiriginRAr* – Though the bondage is heavy, they roam around without
+  any worry. Their situation is not as simple as the AthmA in a human
+  body. For a human being, all that he needs to give up is his own body
+  and a woman (his wife); but for brahmA, he needs to give up the whole
+  universe which is under his control.
+- *Adhi sEr ananthapuraththu* – For dhEvas and nithyasUris, the only
+  commonality towards bhagavAn is bhagavAn being the cause for all. For
+  nithyasUris, he ensures their existence; for the dhEvas, he unites the
+  body and soul, and conducts them by recreating the body every moment
+  that it decays. thiruvananthapuram where the cause of the universe is
+  eternally residing.
+- *amarar kOn …* – SrI sEnApathi AzhwAn (vishvaksEna) is performing
+  eternal kainkaryam; nithyasUris will assist him.
+- *namargaLO sollak kENmin* – Oh all of those who are eternally related
+  to me as said in [thiruvAimozhi
+  3.3.1](https://divyaprabandham.koyil.org/index.php/2016/08/thiruvaimozhi-3-3-1-ozhivil-kalam/)
+  “*vazhuvilA adimai seyya vENdunAm*” (We should serve continuously)!
+  Listen to my words. One should share kind words with relatives.
+- *nAmum* – We are desirous to serve and should join the nithyasUris to
+  be in their group to go and serve.
+- *pOy naNuga vENdum* – It is not enough that we just dream of it from
+  here, but we should reach there.
+
+When asked “Would it be possible for us, who are samsAris, to be in their group?” AzhwAr says,
+
+- *kumaranAr …* – He is the saviour for us when we are in a dangerous
+  situation of being attacked by dhEvas and asuras together; thus,
+  should it be difficult for us to reach that abode? Will he, who
+  removes the sorrows of the prideful persons, make it difficult for us
+  who are without any pride, to reach him? He remains the eliminator of
+  sorrows for rudhra et al; he remains subservient to cows and cowherds.
+  We should reach such gOvindha.
+</details>
 </details>
 </details>

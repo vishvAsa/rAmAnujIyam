@@ -1,7 +1,6 @@
 +++
 title = "०५ शॆय् हिन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२४८ - ०५</summary>
 
 सॆय्गिऩ्ऱ तॆऩ्कण्णुक् कॊऩ्ऱे  
@@ -192,5 +191,118 @@ a
 514
 
 ता॥ ईग नानु सर्वत्र परिशीलिसिनोडिदरॆ ऒन्दे तत्त्ववु ननगॆ काणुत्तिदॆ. अदेनॆन्दरॆ- ई लोकदल्लॆल्ला ईग सर्वत्र श्री वैकुण्डनाधन भक्तरे व्यापिसि इरुवुदरिन्द इवरु तम्म आश्चर कर वाद व्यापारगळिन्द सर्व दिक्कुगळल्लि राक्षसरन्नू असुररन्नू ध्वंस माडुत्तिदारॆ, ऎलै विषयलम्पटराद नास्तिकरे ! निम्मन्नॆल्ला इवरु कॊन्दुबिट्टु कलियुगवन्नु कृतयुगवागुवन्तॆ माडुवरु, निमगॆ बदुकुव दारिये तोरुवुदिल्ल. इदु निस्संशयवाद मातु. (आदुदरिन्द नीवुगळॆल्लरू निम्म नास्तिक्यवन्नु बिट्टु आस्तिकरागि उद्बविसिरि-ऎन्दुभाववु
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fifth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Oh asuras (evil) and rAkshasas (demons)! SrIvaishNavas will finish you all and change the yugam too”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says to asuras and rAkshasas “bhAgavathas who are immersed in the qualities of [SrIvaikuNtanAthan](http://acharyas.koyil.org/index.php/sriman-narayanan/), will destroy you and you can no longer be redeemed”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+seyginRadhu – their activities  
+en kaNNukku – for my eyes  
+onRE okkinRadhu – it appears to be an astonishing one
+
+(what is that?)  
+ivvulagaththu – in this world (where there are lots of unfavourable aspects)  
+vaikundhan – paramapadhanAthan’s  
+bUdhangaLE – devotees who are enjoyers of \[paramapadhanAthan’s\] qualities, themselves  
+Ay – became  
+mAyaththinAl – by their amazing activities  
+engum – everywhere  
+manni – residing permanently  
+arakkar asurar – with demoniac and evil qualities  
+piRandhIr – those who are born  
+uLLIrEl – if present  
+thoNdIr – Oh those who are interested in worldly pleasures!  
+konRu – killing you
+
+(to change kali yugam to be krutha yugam)  
+Uzhi – time period  
+peyarththidum – was changed;
+
+(thus, for you)  
+uyyum – redemption  
+vagai – way  
+illai – not there;
+
+(in this)  
+aiyam – doubt  
+onRum – any  
+illai – not there.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+In this world, those who became [paramapadhanAthan](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s devotees, who are enjoyers of \[paramapadhanAthan’s\] qualities, themselves, by their amazing activities, are residing permanently everywhere; oh those who are interested in worldly pleasures! oh those who are born with demoniac and evil qualities! if you are present, you will be killed and the \[bad\] times will change \[into good times\]; there is no way for your redemption; there is no doubt about this.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *seyginRadhu* … – When I saw whatever is happening, it appears to be
+  something \[unique\] to my eyes. What is that? In this samsAram
+  (material realm) which is inimical towards enjoying bhagavAn’s
+  qualities, there are SrIvaishNavas who make us feel that we are in
+  nithya vibhUthi (paramapadham – spiritual realm).
+- *mAyaththinAl engum manni* – As said in nigaNdu (dictionary) “*mAyA
+  vayunam gyAnam*” (mAyA (amazing), vayunam (desire), gyAnam (knowledge)
+  are synonyms), with gyAnam in the form of desire, they entered
+  everywhere out of desire.
+- *aiyam onRu illai* – There is no doubt that “the SrIvaishNavas live
+  the vaikuNta life right here”. Also explained as, there is no doubt
+  that “the bad times will change into good times”.
+- *arakkar* … – If those rAkshasas and asuras assume human forms and try
+  to enter like Suka and sAraNa \[the servants of rAvaNa\] entered SrI
+  vAnara sEnA (the divine monkey army),  there is no way for your
+  redemption. Instead of having to search for perfect SrIvaishNavas as
+  in [thiruppallANdu
+  3](https://divyaprabandham.koyil.org/index.php/2015/06/thiruppallandu-3-vazhatpattu/)
+  “*vAzhAtpattu ninRIr uLLIrEl*” (if you are engrossed in bhagavath
+  kainkaryam and and stand firm in that *nishtai*), everyone became
+  engrossed in kainkaryam, and thus ended up having to search if there
+  are any rAkshasas or asuras. This is how the whole samsAram became
+  reformed after hearing [thiruvAimozhi
+  4.10](https://divyaprabandham.koyil.org/index.php/2017/04/thiruvaimozhi-4-10-onrum-dhevum/)
+  “onRum dhEvum” decad.
+- *thoNdIr* – As said in manu smruthi “*sEvASvavruththi:*” (serving
+  others, is dog’s job), you who all are serving worldly aspects, will
+  be tortured \[and consumed\] by the time \[deluge\] and time will
+  itself also change; alternative explanation – the devotees of
+  vaikuNtanAthan will destroy you all and also change the bad times into
+  good times.
+</details>
 </details>
 </details>

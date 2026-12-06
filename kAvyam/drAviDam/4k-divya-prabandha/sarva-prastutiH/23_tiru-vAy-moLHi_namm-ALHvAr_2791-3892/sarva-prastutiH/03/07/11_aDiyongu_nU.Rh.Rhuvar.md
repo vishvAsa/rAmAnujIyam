@@ -1,7 +1,6 @@
 +++
 title = "११ अडियोङ्गु नूऱ्ऱुवर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०८९ - ११</summary>
 
 अडियोङ्गु नूऱ्ऱवर् वीयअ ऩ्  
@@ -276,5 +275,126 @@ J
 \(i\) This end-stanza reveals the benefit accruing to those learning this decad without skipping over any stanza. They will not have to be reborn and caught up in the unenviable meshes of worldly life militating against service unto the Lord’s devotees.
 
 \(ii\) The Kauravas’ advancement was at the expense of their five cousins, the Pāṇḍavas, who were, however, very dear to Lord Kṛṣṇa. The vicious hundred naturally met their doom.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the end – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who recite this decad which reveals about servitude towards bhAgavathas, will surely cross over the samsAram (material realm) which is a hurdle for this goal \[of servitude towards bhAgavathas\]”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains eradication of birth \[in this material realm\] as the result for this decad.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+adi Ongu – the rise of their kingdom/reign  
+nURRuvar – the hundred brothers starting with dhuryOdhana  
+vIya – to be finished  
+anRu – at that time (when they were banished)  
+aivarkku – for the five pANdavas  
+aruL seydha – helping them in all ways  
+nediyOnai – on the one who remained very eager (as if he has done nothing)  
+then kurugUr – the leader of the orderly [AzhwArthirunagari](http://azhwarthirunagari.koyil.org/)  
+SatakOpan – [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s  
+kuRREvalgaL – in the form of confidential activity  
+adi Arndha – being complete due to the pAdha bhandham (connection with the divine feet of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/). It can also mean, the proper sequence/connection of the words/lines)  
+AyiraththuLLum – among the thousand pAsurams  
+avan thoNdar mEl – on his servitors  
+mudivu – focussed  
+ivai paththu – these ten pAsurams  
+Ara – to grasp it well (in the heart)  
+kaRkiRkil – if one can practice it well  
+sanmam seyyAmai – birth (which blocks one’s servitude)  
+mudiyum – will be finished
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) still remained eager even after helping the five pANdavas in all ways at that time (when they were banished) to finish the hundred brothers starting with dhuryOdhana who had their kingdom/reign on the rise; [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), the leader of the orderly [AzhwArthirunagari](http://azhwarthirunagari.koyil.org/), sung these complete ten pAsurams among the thousand pAsurams which are complete due to the pAdha bhandham, focussed on such emperumAn’s servitors; if one can practice this decad to grasp it well in their heart, his/her birth (which blocks one’s servitude) will be finished.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *adiyOngu nURRuvar vIya* – To finish the dhuryOdhana and brothers, who
+  trapped the pANdavas in the wax palace, won them over in gambling by
+  deceit, driving them out of the kingdom and making them stay in the
+  forest etc., and themselves growing their families in great numbers,
+  and rooted strongly in the kingdom.
+- *anRu* – at that time when the pANdavas where banished by the
+  kauravas.
+- *aivarkku aruL seydha nediyOnai* – Helping the five, is applicable in
+  both cases. Here \[in
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s case\], he
+  blessed such that he is not suffering the impact of the five senses
+  and there, he helped the five pANdavas who were affected by the impact
+  of five senses.
+- *aivarkku* – When they (dhuryOdhana et al) took over the elephants,
+  horses etc, krishNa himself became everything they lost as said in
+  mahAbhAratham rAjasUya parvam “*yasya manthrI cha gOpthA cha*” (for
+  whom krishNa is the minister, protector et al).
+- *nediyOnai* – Even after engaging in actions for pANdavas, he claimed
+  that he had not done anything for them as said in mahAbhAratham
+  “*nAthisvasthamanA:*” (My heart is not satisfied).
+- *then kurugUr* … – Since
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is
+  performing kainkaryam by speech that goes up to servitude towards
+  bhAgavathas, this is a confidential service to sarvESvaran.
+- *adi Arndha AyiraththuL* – The thousand pAsurams which are complete in
+  the poetic word/line structure as in rig vEdham and SrI rAmAyaNam
+  which is said as in SrI rAmAyaNam bAla kANdam 2.18
+  “*pAdhabathdhO’ksharasama:*” (with four lines, and matching letters in
+  each line).
+- *avan thoNdar mEl mudivu* – Wherever
+  [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  is mentioned \[in this decad\], those are secondary in nature \[the
+  primary purpose is to highlight the importance of bhAgavathas, who are
+  his devotees\].
+- *Arak kaRkiRkil* – If they can learn to have the meanings well
+  established in their heart. Also, explained as, without leaving even a
+  single pAsuram.
+- *sanmam seyyAmai mudiyum* – births which are impediment to serve his
+  devotees, will be eradicated.
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thiruvadigaLE SaraNam  
+[emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) thiruvadigaLE SaraNam  
+[piLLAn](http://acharyas.koyil.org/index.php/pillan/) thiruvadigaLE SaraNam  
+[nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) thiruvadigaLE SaraNam  
+[nampiLLai](http://acharyas.koyil.org/index.php/nampillai/) thiruvadigaLE SaraNam  
+[vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/) thiruvadigaLE SaraNam  
+[periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/) thiruvadigaLE SaraNam  
+[vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/) thiruvadigaLE SaraNam  
+[jIyar](http://acharyas.koyil.org/index.php/mamunigal/) thiruvadigaLE SaraNam
+</details>
 </details>
 </details>

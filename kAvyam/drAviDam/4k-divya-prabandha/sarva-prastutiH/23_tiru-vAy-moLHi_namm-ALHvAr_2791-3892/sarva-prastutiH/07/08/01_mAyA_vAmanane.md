@@ -1,7 +1,6 @@
 +++
 title = "०१ माया\\! वामनने\\!"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५३० - ०१</summary>
 
 माया\! वामनने\! मदुशूदा\! नीयरुळाय्  
@@ -174,5 +173,121 @@ Your Form unique and also stand in all things everywhere!
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Many indeed are the wonders performed by the Lord. As Vāmana, the Midget, He went to Mahābali, as soon as He emerged, compelled his attention, got the donation of land of three strides, expanded Himself and spanned the entire universe; He crushed to death, the demons Madhu and Kaitabha under His thigh; He is at once fire and water, father and mother and their progeny as well, a unique position, none else can hold. Fire cannot be water and water cannot be fire; mother is different from father and the children are altogether separate entities. Well, all these pertain to His attribute of being all-pervading, His cosmic or universal form. And yet, the Āḻvār could enjoy, with perfect mental equanimity the Lord’s resplendent personal Form, as in Heaven, the perennial spring of nectar which the denizens over there drink deep all the time, as well as His universal Form, permeating all things, all over. This is because His immanence is a matter of superb wonder which keeps the Saint aghast.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the first pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mediates upon [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) having variegated causes and effects as his wealth, and asks emperumAn “how is this!” in amazement.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mAyA – Oh one who has naturally amazing abilities  
+vAmananE – (matching such ability, one who requested for alms in a tiny form as the huge mEru mountain was shrunk into a small stone) being vAmana  
+madhusUdhA – Oh one who destroys (like you destroyed madhu to eliminate the doubts of those who doubted your variegated abilities)!  
+nI – yourself  
+aruLAy – should kindly explain the way you have your variegated wealth;  
+thI nIr nilan visumbu kAl – five great elements which are the cause for the spherical universe  
+thAy thandhai makkaL maRRum – mother, father, children et al (who are all residents in the universe and are unique in their own ways)  
+muRRum – all entities which are connected to mother, father, children et al  
+Ay – having them as prakAram (form) to have them at your full disposal
+
+(not limited to that)  
+nIyAy – being the one with distinguished form  
+nI – you  
+ninRa – remaining  
+ivai ARu – this manner  
+enna – what  
+niyAyangaL – are under \[what\] principles?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who has naturally amazing abilities! Oh vAmana! Oh destroyer of madhu! You should kindly explain the way you have your variegated wealth; under what principles, are you remaining in this manner with the five great elements which are the cause for the spherical universe, mother, Father, children et al and all entities which are connected to them, as your form and being the one with a distinguished form as well? [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is mercifully saying “since the causal entities are themselves present as effectual entities, bhagavAn who is the antharyAmi of everyone/everything, without being contaminated with the faults of those entities, should himself mercifully explain these confidential principles of vEdhAntham”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *mAyA* – This one word is the essence of this decad.
+- *vAmananE* – The meaning of the word mAyA is well manifested here.
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
+  “born on one day, grew up on the same day, went to mahAbali and stood
+  in front of him, mercifully spoke so convincingly that he will follow
+  every word of it, showed small feet and measured the world with huge
+  feet, and oh vAmana who thought about all of these ahead!”
+- *madhusUdhA* – Just as vAmanAvathAram is for amazing acts,
+  madhusUdhanAvathAram is for eliminating hurdles.
+- *madhusUdhA nI aruLAy* – Just as you killed madhu, you should
+  mercifully eliminate my doubts as well.
+- *thIyAy …* – The variegatedness which is seen in the effect, will be
+  seen in cause as well. That is, each one is distinct in nature. In
+  this manner,
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  the controller of the five great elements.
+- *thAyAy …* – Even the effectual entities, what is done by mother is
+  not done by father; the help done by father is not done by the sons;
+  the help done by the sons is not done by the relatives; in this
+  manner, being all types of relatives.
+- *muRRumAy* – Oh controller of all those related entities in the form
+  of chEthanas (sentient beings) and achEthanas (insentient objects) who
+  are not mentioned here!
+- *nIyAy* – His distinguished form is unlike \[much more glorious than\]
+  the universal form.
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) acquired
+  great knowledge that
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  presence in paramapadham being enjoyed by the nithyasUris and his
+  having universal form, are equally enjoyable.
+- *nI ninRavARu* – The manner in which you remained with these
+  variegated forms.
+- *ivai enna niyAyangaLE* – How amazing these forms are! Though in the
+  beginning itself AzhwAr has enjoyed
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  wealth, he is enjoying emperumAn’s wealth as if he has never
+  experienced them, just as while experiencing emperumAn’s qualities is
+  ever fresh as mentioned in [thiruvAimozhi
+  2.5.4](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-5-4-epporulum-thanay/)
+  “*appozhudhaikku appozhudhu en ArAvamudhamE*” (every moment, emperumAn
+  is like infinitely relishable nectar).
+- *ivai enna niyAyangaLE nI aruLAy* – You should kindly explain this.
+  Just as you cleared the doubt of arjuna as said in [SrI bhagavath
+  gIthA 6.39](http://githa.koyil.org/index.php/6-39/) “*thvadhanya:
+  samSayasyAsya chEththA na hyupapadhyathE*” (none other than you are
+  qualified to clear this doubt), you should clear my doubt as well.
+</details>
 </details>
 </details>

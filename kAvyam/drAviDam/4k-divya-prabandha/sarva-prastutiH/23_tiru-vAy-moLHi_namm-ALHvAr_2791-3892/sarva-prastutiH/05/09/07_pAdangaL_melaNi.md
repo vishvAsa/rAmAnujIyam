@@ -1,7 +1,6 @@
 +++
 title = "०७ पादङ्गळ् मेलणि"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३२७ - ०७</summary>
 
 पादङ्गळ् मेलणिबूत् तॊऴक्कूडुङ्गॊल् पावैनल्लीर्,  
@@ -171,5 +170,123 @@ Are studded with flowers fine and the women wear faces bright?
 
 ता॥ ऎलै सुन्दरिगळाद सखियरे ! समुद्रदन्तॆ विशालवाद तटाकगळल्लि उन्नतवागि बॆळॆदिरुव तावरॆ मत्तु नीलोत्पल-इवुगळु - स्त्रीयर मुख मत्तु नेत्रगळिगॆ समानवागि शोभिसुत्तिरुव श्री संवृद्धिपुरक्कॆ नायकनाद (प्रळयकालदल्लि जगद्रक्षकनाद) नम्म स्वामिय पादगळमेलॆ अलङ्कृतवाद पुष्पवन्नु प्रतिदिनवू सेविसुव भाग्यवु नमगॆ उण्टागुवुदो ? 
 नवम दशक.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the seventh pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “Would we eternally pray by placing flowers at the divine feet of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is mercifully standing in thiruvallavAzh?”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “Would we at least worship the flowers which were worn by Apathsakan (companion in difficult situations), the lord of thiruvallavAzh which is having attractive ponds?”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Odham – like ocean  
+nedu – vast  
+thadaththuL – in ponds  
+uyar – tall  
+thAmarai – lotus  
+sengazhunIr – red lily  
+mAdhargaL – women  
+vAL – having radiance  
+mugamum – beauty of the face  
+kaNNum – beauty of eyes  
+Endhum – reflecting  
+thiruvallavAzh – for thiruvallavAzh  
+nAdhan – being the lord  
+i – this  
+gyAlam – world  
+uNda – with the incident of his consuming and protecting from total deluge  
+nam – for us  
+pirAn thannai – appearing as our benefactor  
+nAL thoRum – eternally  
+pAvai – like a doll  
+nalleer – oh beautiful ladies who are having features!  
+pAdhangaL – divine feet  
+mEl – on  
+aNi – wearing  
+pU – at least the flower  
+thozha – to worship  
+kUdum kol – will it be possible?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+thiruvallavAzh is having ponds which are vast like ocean, with tall lotus and red lily flowers which reflect the radiance from the beautiful face and eyes of the ladies. [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), who is the lord of such thiruvallavAzh consumed and protected the world from total deluge. Hence he is appearing as our benefactor. Oh beautiful ladies who are having features like a doll! Will it be possible to at least worship the flower which is on the divine feet of such emperumAn?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *pAdhangaL mElaNi pUnthozhak kUdum kol* – Will it be possible for us
+  the decorate his divine feet with flowers and worship him?
+- *pAvai nalleer* – Three explanations – 1) The ladies who appear like
+  doll to not have the ability to stop her. 2) They appear like an
+  \[beautiful\] art work. 3) [parAnguSa
+  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) is conversing
+  happily with them since they are not stopping her.
+- *Odham …* – In the ponds which are as vast as the ocean, the tall
+  lotus and red lily flowers reflect the radiantly beautiful faces and
+  eyes of the ladies of the town \[both the flowers and beauty of ladies
+  are comparable\]. Alternative explanation – as in a great scholarly
+  assembly ignorant people will be discarded, the beauty of the town
+  discards everything else \[such as the beauty of tall lotus and red
+  lily flowers, the radiance of the beautiful faces and eyes of the
+  ladies\].
+- *mAdhargaL vAL mugamum kaNNum Endhum* – It is difficult to distinguish
+  between the \[beauty of the\] town and fertile fields.
+- *thiruvallavAzh nAdhan* – Superior to SrIvaikuNtanAthan. Being the
+  lord of SrIvaikuNtam means being the lord of antha:puram (private
+  quarters of the queen) only, since it is said in [thiruvAimozhi
+  4.9.10](https://divyaprabandham.koyil.org/index.php/2017/04/thiruvaimozhi-4-9-10-kandu-kettu/)
+  “*oNdodiyAL thirumagaLum nIyumE nilA niRpa*” (While
+  [SrImahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/),
+  the one who is having distinguished forearms with ornaments like
+  bangles, and you stand alone; but this samsAram (material relam) is
+  unlike that, it is barren land where one person’s clothes are to be
+  shared by seven persons \[and you are mercifully here to help everyone
+  here\].
+- *i gyAlam uNda* – Without considering his own supremacy, he will be
+  the abode of those who are suffering. Just considering the danger, he
+  would place everyone in his stomach and protect them.
+
+When asked “Was this only heard in history?”, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) replies,
+
+- *nam pirAn* –
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  rescued me who was consumed by the deluge of samsAram and brought me
+  up to this stage.
+</details>
 </details>
 </details>

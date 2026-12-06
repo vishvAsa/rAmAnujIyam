@@ -384,4 +384,212 @@ svAyatta aSesha sattA sthiti yatanabhidA vaibhavAt - svAdhIna trividha cetanAtma
 
 [[P64]] The three words sattA, sthiti, and yatana that svAmi DeSikan has used are equivalent to the terms svarUpa, sthiti and pravRtti, that Bhagavad RAmAnuja uses in the gadya-trayam. For instance, in cUrNikA 5 of SaraNAgati gadyam, Bhagavad RAmAnuja describes BhagavAn's leelA vibhUti, and says: "sva sa'nkalpAnuvidhAyi svarUpa sthiti pravRtti sva Seshata eka svabhAva prakRti purusha kAlAtmaka vividha vicitra bhogya bhoktRvarga bhogopakaraNa boga sthAna rUpa nikhila jagadudaya vibhava laya leela!". - "Thy sport is creation, maintenance, and dissolution of the world, which contain in themselves many different kinds of enjoyment and suitable places of such enjoyment, such as prakRti, purusha and kAla which are by their nature ever under Your service, Oh Lord! In the matter of their form, their existence, and their activities, they always follow only Thy wishes and dictates of Thine". This last sentence reflects the idea that svAmi DeSikan is reflecting as the main thrust of the three pASuram-s we are looking at right now - svAyatta aSesha sattA sthiti yatana bhidA vaibhavAt.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)‘s introduction**
+
+In this pAsuram, the material realm which is fully owned/controlled by [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is distinct from all other entities is explained.
+
+**Highlights from [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s introduction**
+
+In this pAsuram, the material realm which is present for the sport of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who was explained in the first pAsuram as the master of nithya vibhUthi (paramapadham – spiritual realm) is explained.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](https://acharyas.koyil.org/index.php/2013/03/22/vadhi-kesari-azhagiya-manavala-jiyar-english/)‘s introduction**
+
+[nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) explains [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s connection with material realm to establish that he is not limited by any particular object or location.
+
+**Highlights from [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)‘s introduction**
+
+Same as [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s introduction.
+
+**Highlights from [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)  **
+
+[nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) enjoyed [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s auspicious qualities, [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s control over spiritual realm and his divine form (lotus feet) in the first pAsuram. In the second pAsuram, he explained the true nature of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) being totally distinct from [chith](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) and [achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/). In continuing with that, he is explaining the material realm which is also belonging to [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/). Though chAndhOgya upanishath declares “*nOpajanam smarannidham sarIram*” (a mukthAthmA, after being liberated, will never contemplate about this material realm since he will be fully engaged in blissful activities in spiritual realm), mukthAthmAs would still relish material realm as something that exists for the sport of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/). AzhwAr too, even though being present in this realm only, since he is blessed by [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) himself with blemishless knowledge, relishes this world as the wealth of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
+
+Just like a king and his wife may be engaged in making a garden and destroying it playfully even though they may have huge wealth (lands, palaces, etc), when [srIman nArAyaNan](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) and [srI mahAlakshmi](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) glance with their divine vision this material realm becomes manifested and when they glance away, the material realm becomes subtle. [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) is enjoying such material realm in this pAsuram.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ilanadhu – not owning because of being far-away from an object  
+udaiyanidhu – owning because of being close to an object  
+ena – thus limiting by certain objects  
+ninaivu aRiyavan – cannot be understood  
+nilanidai – in the earth  
+visumbidai – in the sky and higher realms  
+uruvinan aruvinan – having [achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/) (insentients) which are visible to eyes (and other external senses) and having [chith](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) (sentients) which are not visible to eyes (and other external senses) as prakAram (attribute, body)  
+pulanodu – existing amidst such [chith](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) and [achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/) which are well established through pramANam (authentic source)  
+pulanalan – not having their nature  
+ozhivilan parandha – pervading everywhere without missing out on any object/place  
+annalanudai – one having auspicious qualities as explained in first pAsuram  
+oruvanai – that most distinct person  
+nAm naNuginam – we are blessed to be able to approach him
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) cannot be understood by limiting him to certain objects only saying “since he is far-away from such object he is not present in it” and “since he is nearby to this object he is present in it”. He owns all [chith](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) (which are not visible to external senses) and [achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/) (which are visible to external senses) in both the lower and higher realms (earth and sky). He thus exists pervading everywhere having [chith](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) and [achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/) as his attributes. We are blessed to take refuge of the most distinct [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is filled with such auspicious qualities.
+
+In the first two lines, [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s vasthu parichchEdha rAhithyam (not limited by any object) is explained. In the next two lines, through the vyApthi (all pervading nature), his dhEsa parichchEdha rAhithyam (not limited by any place) is explained. Thus his connection with leelA vibhUthi (material realm) is explained in this pAsuram.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)‘s vyAkyAnam**
+
+We are fortunate to receive the shelter of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is the master of everything/everyone, who is the in-dwelling soul of entire existence, one who is not touched by the defects of [chith](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) and [achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/), who is having full control over everything being the in-dwelling soul and who is distinct from everything else that exists. AzhwAr tells his mind to worship such [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) and be uplifted.
+
+**Highlights from [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s vyAkyAnam  **
+
+Very similar to [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)‘s vyAkyAnam**
+
+Very similar to [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)  **
+
+- *ilanathu udaiyanathu en ninaivariyavan* – It is easy to understand
+  when it is said that
+  “[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  cannot be be explained as not having/owning this object” since he owns
+  everything. But why can we not say
+  “[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  cannot be explained as having/owning this object”? If we said “x
+  person has this”, then immediately a thought may arise “x person may
+  not have this other thing” –  to avoid such confusion
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  cannot be explained as having one particular object. Either way, one
+  may misunderstand the vastness (infinite nature) of
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  wealth.
+- *nilanidai visumbidai …* – Then how do we explain his wealth? It has
+  to be done as done in sAsthram – nArAyaNa sUktham says “*pathim
+  visvasya*” (he is the owner of the entire existence). “nilan” (earth)
+  indicates regions down to pAthALam (lowest in a particular aNdam –
+  universe) and “visumbu” (sky) indicates regions up to the border of
+  paramapadham.
+- *uruvinan aruvinan* – Does “inan” in thamzh mean ownership? Yes, as
+  explained in thiruvAimozhi 9.3.1 “*kArAyina kALananmEniyinan*”
+  ([bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  has cloud-like beautiful dark-hued body), “*inan*” will indicate
+  ownership.
+- *pulanodu* – Would such
+  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
+  just stay in paramapadham enjoying endless bliss? No, he will exist
+  inside everyone and protect everyone as the in-dwelling soul. He
+  performs creation (subtle to gross manifestation), enters into all
+  manifested matter through
+  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s
+  and thus is present as the in-dwelling soul of everything that is
+  manifested.
+- *pulanalan* – If he exists with them, will he be affected by the
+  defects of
+  [achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/)
+  (like complete transformation of state) and
+  [chith](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  (like having joy and happiness based on karmA)? No, this principle is
+  explained in rig vEdham “*dhvA suparNA sayujA sakhAyA samAnam vruksham
+  parishasvajAthE \| thayOranya: pippalam svAdhvaththi anaSnannanyO
+  abichAkasIthi \|\|*” (There are two related (servant and master) birds
+  ([jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  and paramAthmA) residing in a tree (body). One bird
+  ([jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/))
+  enjoys the fruits of its actions (karmA) and the other one
+  (paramAthmA) being detached is radiantly witnessing that).
+- *naNuginam* – Not just being blessed by
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  with blemishless knowledge, I have also taken shelter of him.
+- *nAmE* – Instead of saying “nAm”, AzhwAr is saying “nAmE!” with
+  exclamation. AzhwAr doubts if he has really taken shelter of
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
+  Considering how materialistic he was before being blessed by
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
+  he cannot believe his fortune. When sIthA pirAtti was in agony in
+  asOka vanam at lankA, she saw hanuman singing the glories of srI rAma
+  and became very confused and could not believe what was happening. She
+  questioned herself if it was her own bewilderment or madness or is
+  this a wicked dream (srI rAmAyaNam sundhara kANtam 34.23). Before,
+  AzhwAr was thinking “IswarOham” – aham should lead up to
+  [Iswara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
+  but AzhwAr was considering his body as
+  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)/[Iswara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  before being blessed by
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  with blemishless knowledge. When bharadhAzhwAn went looking for
+  srIrAma to srI bharadhwAja rishi’s Asram, he was thinking himself “Am
+  I truly entering the Asram here to see srI rAma? I am the most
+  unfortunate person to have been called “Oh! king” by kaikEyi when srI
+  rAma was the real king and was doubted by guhap perumAL that I was
+  coming to hurt srI rAma further. How is this happening?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Third pAsuram. [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) explains [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s connection with material realm to establish that he is not limited by any particular object or location.
+
+*ilanadhu udaiyanidhu ena ninaivu ariyavan*  
+*nilanidai visumbidai uruvinan aruvinan*  
+*pulanodu pulanalan ozhivilan parandha*  
+*an nalanudai oruvanai naNuginam nAmE*
+
+[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) cannot be understood by limiting him to certain objects only saying “since he is far-away from such object he is not present in it” and “since he is nearby to this object he is present in it”. He owns all [chith](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) (which are not visible to external senses) and [achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/) (which are visible to external senses) in both the lower and higher realms (earth and ether). He thus exists pervading everywhere having [chith](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) and [achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/) as his attributes. We are blessed to take refuge of the most distinct [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is filled with such auspicious qualities.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+तीसरा पासुरम। नम्माळ्वार एम्पेरुमान के सँसार के सात संबंध की वर्णन करतें हुए यह निर्माण करतें हैं कि भगवान किसी भी वस्तु या काल से सीमित नहीं हैं।  
+
+*इलनदु उडैयनिदु एन निनैवु अरियवन *
+
+*निलनिडै विसुंबिडै उरुविनन अरुविनन *
+
+*पुलनोडु पुलनलन ओळीविलन परन्द *
+
+*अन नलनुडै ओरुवणै नणुगिनम नामे *
+
+“दूर होने के कारण भगवान इसमें नहीं हैं” और “निकट होने के कारण भगवान इस वस्तु में हैं”, के जैसे सीमित वादों से भगवान समझें नहीं जा सकतें।  वें साँसारिक और अन्य अन्य मण्डलों में , सारें चित (जो कारणों को अदृश्य हैं) और अचित (जो कारणों को दृश्य हैं) के स्वामी हैं. अत: चित और अचित उन्के लक्षण और वें सर्व व्यापी हैं। ऐसे कल्याण गुणों से संपन्न विशिष्ट भगवान के प्रति शरणागति अनुष्ठान करना हमारा भाग्य हैं।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+मूऩ्ऱाम् पासुरम्। ऎम्बॆरुमाऩिऩ् लीलाविबूदियुडऩ् कूडियिरुक्कुम् तऩ्मैयैक्काट्टि अवऩ् ऎल्लाप् पॊरुळ्गळिलुम् ऎल्ला इडङ्गळिलुम् इरुक्किऱाऩ् ऎऩ्बदैक् काट्टुगिऱार्।
+
+*इलऩदु उडैयऩिदु ऎऩ निऩैवरियवऩ्*  
+*निलऩिडै विसुम्बिडै उरुविऩऩ् अरुविऩऩ्*  
+*पुलऩॊडु पुलऩलऩ् ऒऴिविलऩ् परन्द अन्*  
+*नलऩुडै ऒरुवऩै नणुगिऩम् नामे*
+
+“इन्दप् पॊरुळ् अवऩिडत्तिल् इल्लै, इन्दप् पॊरुळ् उळ्ळदु” ऎऩ्ऱु सिल पॊरुळ्गळिलुम् मट्टुम् अळविट्टु निऩैक्क मुडियादवऩाय्, पूमियिलुम्, मेलुलगत्तिलुम् इरुप्पवऩाय्, उरुवत्तुडऩ् इरुक्कुम् असित्तैयुम् उरुवम् इल्लाद आत्मावैयुम् तऩक्कु सरीरमाग उडैयवऩाय्, इप्पडिक् कण्णुक्कुप् पुलप्पडुम् पॊरुळ्गळुळ् कलन्दु निऱ्कुम्बॊऴुदे अवऱ्ऱिऩ् तऩ्मै (कुऱैगळ्) तऩक्कु इल्लादवऩाय्, ऒऩ्ऱॊऴियामल् ऎल्लावऱ्ऱिलुम् व्याबित्तिरुप्पवऩाय्, मुऩ्बु सॊऩ्ऩ कल्याणगुणङ्गळुडऩ् कूडियिरुप्पवऩाय्, तऩित्तुवम् वाय्न्दवऩै नाम् अणुगप् पॆऱ्ऱोम्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**३.पासुरम्-** ई पासुरदल्लि आऴ्वार् ऎंपॆरुमान् याव निर्दिष्ट वस्तु अथवा स्थळक्कू सीमितनल्ल ऎंदु स्थापिसलु, ऎंपॆरुमानिगॆ वस्तुलोकदॊंदिरुव संबंधवन्नु विवरिसुत्तारॆ.
+
+**इलनदु उडयनिदु ऎन निनैवु अरियवन्  
+निलनिडै विसुंबिडै उरुविनन् अरुविनन्  
+पुलनॊडु पुलनलन् ऒऴिविलन् परंद  
+अन् नलनुडै ऒरुवनै नणुगिनम् नामे!**
+
+भगवंतनन्नु कॆलवु वस्तुगळिगॆ सीमितवागि माडि अवनन्नु अरियलु साध्यविल्ल. अवनु वस्तुगळिंद दूरस्तनागिरुवुदरिंद, अवुगळल्लि मत्तु हत्तिर इरुव वस्तुगळल्लि मात्र नॆलॆसिद्दानॆ ऎंदु आगुवुदिल्ल.  
+कॆळगॆ मत्तु मेलु लोकगळ चित्तु( इंद्रियगळिगॆ ऎटुकलाददु), अच्चित्तुगळु( इंद्रियगळिगॆ काणिसुवुदु) अवनिगे स्वंत ! आदुदरिंद, चित्तु आच्चित्तुगळन्नु तन्न गुणलक्षणगळागि हॊंदिरुव सर्व व्यापि ऎंपॆरुमान्!  
+कल्याणगुणगळिंद तुंबिरुव अंतह भगवानिनल्लि नावु आश्रय पडॆयलु अदृष्टवंतरु!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**मूडव पाशुरमु-** भगवान् देश कालालकु परिमितुडुकाडनि, ई भौतिक जगत्तुतो वारिकुन्न संबंधान्नि नम्माळ्वार्लु विवरिस्तुन्नारु.
+
+इलनदु वुडैय निदु ऎन निवै वऱियवन्  
+निलनिडै विशुम्बिडै उरुविनन्  अरुविनन्  
+पुलनॊडु पुलनलन् ऒळिविलन् परंद  
+अन् नलनुडै ऒरुवनै\* नणुगिनं नामे
+
+भगवानुडिनि कॊन्नि वस्तुवुलकु तत्वमुलकु परिमितं चेसि “अतडु आ वस्तुवुलकि दूरंगा उन्नाडु काबट्टि अतडु अंदुलो लेडु”,  “अतनु ई वस्तुवुकि दग्गर्लो उन्नाडु काबट्टि अतडु अंदुलो उन्नाडु” अनि चॆप्पडंलो अर्थं लेदु.  अतडु क्रिंदि लोकालु मरियु पै लोकाल्लोनि चित् अचित्तुलन्निंटिकी अधिपति.  चिदचित्तुल रूपमुगा अतडु अंतटा व्यापिंचि उन्नाडु. अटुवंटि कळ्याण गुणालतो निंडिन उन्न अत्यंत विशिष्ठत उन्न भगवानुडिनि आश्रयिंचडं मन अदृष्ठमु.
+</details>
+</details>
 </details>

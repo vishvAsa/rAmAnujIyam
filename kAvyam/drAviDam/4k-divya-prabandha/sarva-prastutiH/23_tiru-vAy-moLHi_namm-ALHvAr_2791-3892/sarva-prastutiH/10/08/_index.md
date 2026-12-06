@@ -1,7 +1,6 @@
 +++
 title = "+०८ तिरुमालिरुंशोलैमलैयॆन्रेन्,"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
@@ -83,5 +82,91 @@ And now, when the stage is eventually set for the Āḻvār’s Heaven-bound jou
 > (see the ninth song of this decad).
 
 The Lord was quite aware that the Āḻvār, endowed by Him with knowledge full and complete, was a hard nut to crack and he could effectively counter all His arguments. He, therefore, discreetly kept silent, looking away from the Āḻvār, leaving it to the latter to conclude that it would but be futile to question the ways of the Sovereign Lord with unbridled independence. The Āḻvār was also quick to realise that the present dispensation of the Lord was but the influx of His sweet spontaneous grace, totally unrelated to the merit in him. It is this voluntary grace of the Lord that the Āḻvār dwells upon, in this decad, and rejoices.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+**Highlights from **[thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)**‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+
+In the eighth decad, AzhwAr observed that ISvaran firmly vowed to act according to AzhwAr’s desire and in turn vowed thinking “to show so much love towards us and to be subservient towards us to fulfil our desire, there is no reason on our side; he has mercifully accepted us without any reason” and  highlights the following aspects:
+
+1.  his complete acknowledgement of me based on incidental, favourable
+    act 2.  his firmness in such acknowledgement 3.  his very easy accessibility 4.  his granting of purushArtham (desired result) 5.  his elimination of hurdles for the attainment of the goal 6.  his granting of enjoyable experience 7.  his eternal enjoyability 8.  his unlimited enjoyability in all ways 9.  his unconditional benevolence 10. his being the recipient of eternal service
+
+Meditating upon these aspects, AzhwAr blissfully says “such sarvESvaran fully accepted me, and is residing in thiruppEr to eliminate all my hurdles. and caused experience which gives perfect bliss; what an amazing Seelam (quality)!”
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+
+In [thiruvAimozhi 10.6](https://divyaprabandham.koyil.org/index.php/2020/01/thiruvaimozhi-10-6-arul-peruvar/) “*aruL peRuvAr adiyAr*“, AzhwAr spoke about the subservience appeared in sarvESvaran towards AzhwAr; in [thiruvAimozhi 10.7](https://divyaprabandham.koyil.org/index.php/2020/02/thiruvaimozhi-10-7-senjol/) “*senjoRkavi*“, he explained how such subservience culminated fully; he \[sarvESvaran\] nodded in agreement \[in the end\] saying “I will follow your orders”.
+
+\[Though in the last pAsuram of previous decad, he nodded in agreement\] In between (in the first nine pAsurams\], he waited saying that he will carry AzhwAr with AzhwAr’s divine body; as soon as he agreed to leave behind AzhwAr’s divine body and carry AzhwAr (AthmA) only, he started rushing; he accepted AzhwAr by arriving on the shoulders of thiruvadi (garudAzhwAr) as said in [thiruvAimozhi 10.6.5](https://divyaprabandham.koyil.org/index.php/2020/01/thiruvaimozhi-10-6-5-vanera-vazhithandha/) “*sezhum paRavai thAnERith thirivAn*” (one who climbs and rides periya thiruvadi who has an attractive form); he arrived on the shoulders of that garudAzhwAr and was set to carry AzhwAr along with him. He gets the AdhivAhikas (those carry AthmAs during their final assent) to carry some AthmAs; he gets garudAzhwAr to carry some AthmAs to paramapadham; but AzhwAr is of the nature that emperumAn himself arrives on garudAzhwAr to carry AzhwAr to paramapadham; as said in SrI varAha charama SlOkam “*aham smarAmi math bhaktham nayAmi*” (I will remember my devotee and liberate him), only when he sends a messenger to carry the pirAtti in [periya thirumozhi 3.7](https://divyaprabandham.koyil.org/index.php/2022/09/periya-thirumozhi-3-7/) “*kaLvan kol*” (parakAla nAyaki, who was taken away by emperumAn himself), will AzhwAr be sent a messenger to be brought to paramapadham! As said in [thiruviruththam 26](https://divyaprabandham.koyil.org/index.php/2021/01/thiruviruththam-26/) “nAnilam …”, emperumAn himself consoles AzhwAr en-route to paramapadham saying “I have eliminated this samsAra which is like a desert; we are entering the abode of no return as said in chAndhOgya upanishath 8.15 ‘*na cha punarAvarthathE’* (there is no return)*“.* In this manner, AzhwAr pondered upon emperumAn’s urge in taking him to paramapadham; AzhwAr  wondered as to “What must be the reason for his urge?” He did not see any factor in himself. *  *
+
+AzhwAr meditated upon the following aspects – First emperumAn created adhvEsham (not having hatred \[towards emperumAn\]) in AzhwAr, specially glanced at AzhwAr due to that \[adhvEsham\], created desire towards him, created the understanding “I am the exclusive means”, forgave all of AzhwAr’s apachArams \[wrongful acts\] including the many asahyApachArams (most cruel offenses), made AzhwAr who was engaged in worldly pleasures to say in [thiruvAimozhi 6.9.9](https://divyaprabandham.koyil.org/index.php/2018/06/thiruvaimozhi-6-9-9-avi-thigaikka/) “*pala nI kAttip paduppAyO*” (are you planning to finish me by revealing varieties of pleasures?), created the state of unbearability without him in AzhwAr and he himself arrived to carry AzhwAr to paramapadham; he thought “Why did emperumAn, who is showing great affection towards me today, remain peacefully without me since time immemorial? What is the reason for such affection towards me today?” AzhwAr did not see any reason in him for that. Since AzhwAr did not acquire this result by his own effort, he is not seeing any difference in himself \[before and after\]; AzhwAr is not of the nature to think that he has become great now in comparison to what he was before. emperumAn too, who has been desiring to attain AzhwAr, will not think that he has done something specific for AzhwAr today. \[Thus\] AzhwAr thought “Now, let me ask emperumAn if he can give a reason for this as he is sarvagya \[omniscient\]” and asked him “Your highness! Today you are holding me high on your head; but why did you remain away from me since time immemorial? Why did you accept me today?” emperumAn will not say “I did this since you manifested adhvEsham towards me”; this is because, he knows that even such adhvEsham in AzhwAr was caused by him and since such adhvEsham does not become a matching means for the result which is attained. Now, for the rakshaka (saviour), there is no explanation for not having protected that which is to be protected, other than feeling shy for being late in doing so; thus, due to not having any response, he hung his head in shame and started making lines on the ground with his toes \[symbolic of not having an answer\].
+
+First emperumAn engaged in the creation etc of universe, and provided opportunity for AzhwAr \[and AthmAs\] to develop desire towards him; through that, he created the desire in AzhwAr; he himself assumed the upAya bhAvam (being the means) and made AzhwAr come thus far from thiruviruththam 1 “*poyn ninRa gyAnam*“; he caused the various states of devotion such as parabhakthi, paragyAnam and paramabhakthi. After asking “Why did you not do this earlier?” AzhwAr observed “Since emperumAn has no specific response for this question, he is remaining silent” and meditated upon emperumAn’s such acceptance and his qualities such as krupA (mercy) etc which are the cause for that \[acceptance\] and became immersed in that thinking “What an unconditional pursuit by emperumAn!” and remained blissfully joyful.
+
+Each pAsuram is discussed subsequently.
+
+- [pAsuram
+  1](https://divyaprabandham.koyil.org/index.php/2020/02/thiruvaimozhi-10-8-1-thirumalirunjolai-malai/)
+- [pAsuram
+  2](https://divyaprabandham.koyil.org/index.php/2020/02/thiruvaimozhi-10-8-2-pere-uraiginra/)
+- [pAsuram
+  3](https://divyaprabandham.koyil.org/index.php/2020/02/thiruvaimozhi-10-8-3-pidiththen/)
+- [pAsuram
+  4](https://divyaprabandham.koyil.org/index.php/2020/02/thiruvaimozhi-10-8-4-elidhayinavarenru/)
+- [pAsuram
+  5](https://divyaprabandham.koyil.org/index.php/2020/02/thiruvaimozhi-10-8-5-vane-tharuvan/)
+- [pAsuram
+  6](https://divyaprabandham.koyil.org/index.php/2020/02/thiruvaimozhi-10-8-6-thirupper-nagaran/)
+- [pAsuram
+  7](https://divyaprabandham.koyil.org/index.php/2020/02/thiruvaimozhi-10-8-7-undu-kaliththerku/)
+- [pAsuram
+  8](https://divyaprabandham.koyil.org/index.php/2020/02/thiruvaimozhi-10-8-8-kannul-ninragalan/)
+- [pAsuram
+  9](https://divyaprabandham.koyil.org/index.php/2020/02/thiruvaimozhi-10-8-9-inrennaip-porulakki/)
+- [pAsuram
+  10](https://divyaprabandham.koyil.org/index.php/2020/02/thiruvaimozhi-10-8-10-urren-ugandhu/)
+- [pAsuram
+  11](https://divyaprabandham.koyil.org/index.php/2020/03/thiruvaimozhi-10-8-11-nilla-allal/)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+emperumAn mercifully arrived on his garuda vAhanam to carry AzhwAr to paramapadham. AzhwAr thought about the favours done by emperumAn from the beginning to him and thought “Though I have not done anything towards him, he has accepted me”. At that time, AzhwAr thinks “While I did not do anything all along, how did emperumAn’s merciful glance fructify upon me?” and asked the same to emperumAn. emperumAn could not give a specific answer. AzhwAr understood emperumAn’s causeless (natural) mercy and emperumAn’s merciful glance and became blissful on thinking about it.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऎम्बॆरुमाऩ् आऴ्वारैप् परमबदत्तुक्कु अऴैत्तुप्पोगत् ताऩे करुडवाहऩत्तिले वन्दरुळिऩाऩ्। आऴ्वारुम् ऎम्बॆरुमाऩ् तऩक्कु मुदलिल् इरुन्दु सॆय्द नऩ्मैगळै ऎण्णिप्पार्त्तु, नाम् इदऱ्काग ऒऩ्ऱुमे सॆय्यामल्, अवऩे नम्मैक् कैक्कॊळ्ळुगिऱाऩ् ऎऩ्ऱिरुन्दार्। अन्द समयत्तिल् आऴ्वारुक्कु ऒरु ऎण्णम् एऱ्पट्टदु। इत्तऩै कालम् नाम् ऒऩ्ऱुम् सॆय्यामल् इरुक्क इऩ्ऱु ऎप्पडि ऎम्बॆरुमाऩिऩ् कडाक्षम् नम् विषयत्तिल् पलित्तदु ऎऩ्ऱु ऒर् सन्देहम् एऱ्पड अदै ऎम्बॆरुमाऩिडत्तिलेये केट्टार्। ऎम्बॆरुमाऩो अदऱ्कु पदिल् सॊल्ल मुडियामल् इरुक्क, आऴ्वार् ऎम्बॆरुमाऩिऩ् निर्हेदुग (इयऱ्कैयाऩ) क्रुबैयैप् पुरिन्दु कॊण्डु, नम् विषयत्तिल् ऎम्बॆरुमाऩ् इप्पडि विसेष कडाक्षम् सॆय्दाऩे ऎऩ्ऱु मगिऴ्न्दु कळिक्किऱार्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+श्रीः श्रीमते शठगोपाय नमः श्रीमते रामानुजाय नमः श्रीमत् वरवरमुनये नमः
+
+ऎंपॆरुमानरु करुणॆयिंद तम्म गरुडवाहनदल्लि आळ्वाररन्नु परमपदक्कॆ करॆदॊय्यलु आगमिसिदरु. आळ्वाररु ऎंपॆरुमानरु मॊदलिनिंद तमगॆ माडिद उपकारगळन्नु स्मरिसुत्तारॆ, “नानु एनू अवनिगागि माडिल्लदिद्ददरू , हेगॆ ऎंपॆरुमानरु अति करुणॆयिंद ननगॆ फलवन्नु कॊडुत्तिद्दारॆ?” मत्तु ऎंपॆरुमानरिगॆ ई प्रश्नॆयन्नु केळुत्तारॆ. ऎंपॆरुमानरु उत्तरवन्नु कॊडलु असफलरागुत्तारॆ. आळ्वाररु ऎंपॆरुमानर सहजवाद कारणविल्लद करुणॆयन्नु मत्तु अवर कृपा कटाक्षवन्नु अर्थ माडिकॊळ्ळुत्तारॆ मत्तु अदन्नु योचिसुवाग आनंदभरितरागुत्तारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+श्रीः  श्रीमते शठकोपाय नमः  श्रीमते रामानुजाय नमः  श्रीमत् वरवरमुनये नमः
+
+आळ्वारुनि परमपदानिकि तीसुकॆळ्लेंदुकु ऎंतो कृपतो भगवानुडु तन गरुड वाहनंलो वच्चाडु. प्रारंभमु नुंडि भगवानुडु तनकु चेसिन उपकारालनु आळ्वारु तलंचुकुंटू, “नेनु भगवानुडिकि एमी चेयनप्पटिकी, भगवानुडु नन्नु स्वीकरिंचाडु” अनि तनलो तानु मननमु चेसुकुंटुन्नारु. “नेनु अंतगा एमी चेयकपोयिना, भगवानुडि दया दृष्टि नापै ऎला फलिंचिंदि?” अनि अनुकुंटू, अदे भगवानुडिनि अडिगारु. भगवानुडु ऒक कच्चितमैन समाधानं अंटू इव्वलेकपोकपोयारु. भगवानुडि निर्हेतुक कृपनु, वारि चल्लनि दया दृष्टिनि  अर्थमु चेसुकॊनि दानि गुरिंचि ध्यानिस्तू आनंदपड्डारु.
+</details>
 </details>
 </details>

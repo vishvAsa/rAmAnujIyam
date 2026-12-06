@@ -1,7 +1,6 @@
 +++
 title = "०८ नेर्शरिन्दान् कॊडिक्कोळिकॊण्डान्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४९३ - ०८</summary>
 
 नेर्शरिन्दान् कॊडिक्कोळिकॊण्डान् पिन्नुम्  
@@ -163,5 +162,187 @@ The triple-eyed (Rudra) too beat a retreat, in like manner.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Kṛṣṇa’s encounter with Vāṇaṉ (Bāṇāsura) and his allies has already been set out, in detail, in the notes under III-10-4. Subrahmaṇya, Son of Śiva, is referred to here as the one with peacock banner. Agni, the fire-god, flaunted all his forty-nine facets, in vain; he had to cut a sorry figure, like his compatriots, before Lord Kṛṣṇā.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the eighth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is reminiscing \[krishNa’s\] victory over bANa.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+appan – krishNa who helped anirudhdha \[krishNa’s grandson\]
+
+(with the support of rudhra et al)  
+nEr sari – sided  
+vANan – bANa’s  
+thiN – strong as a result of the boon etc  
+thOL – shoulders  
+koNda – won over  
+aNru – on that day  
+kOzhi – peacock  
+kodi – as flag  
+koNdAn – subrahmaNya, who has  
+nEr sarindhAn – fell down, unable to resist;  
+pinnum – further,  
+eriyum – with rising flame (having the cruelty of rudhra)  
+analOn – agni (fire)  
+nEr sarindhAn – fell down, unable to resist;  
+pinnum – further,  
+mukkaN – having great power due to having three eyes  
+mUrththi – rudhra, the chief among dhEvathAs
+
+(unable to resist)  
+nEr serindhAn – ran away from the battlefield;  
+kaNdIr – see \[it is well known\]!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+On that day when krishNa who helped anirudhdha, won over the strong shoulder’s of bANa who sided \[with rudhra et al\], subrahmaNya, who has peacock flag, fell down, unable to resist; further, agni, with rising flame, fell down, unable to resist; further, rudhra, the chief among dhEvathAs, having great power due to having three eyes, ran away from the battlefield; aren’t these well known?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *nEr sarindhAn kodik kOzhi koNdAn* – subrahmaNya who has peacock as
+  his flag, is the commander-in-chief of dhEvas, like a colt (young one
+  of a horse) in the battlefield, lost in the beginning itself.
+- *pinnum …* – At that time, the forty nine agni dhEvathAs appeared with
+  great fervour, only to run away.
+- *pinnum …* – rudhra hiding his flag thinking “our son pridefully
+  showed his flag only to be insulted in the end” arrived there;
+  immediately he lost the battle and was running away, covering his
+  third eye. While he ran, hiding his eye,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) catches him
+  red-handed by saying “*mukkaN mUrththi kaNdIr*” (see the one with the
+  third eye) and reveals his identity to everyone. Whatever one may do,
+  one cannot hide one’s main bodily identity. This sorrow is beyond
+  words and cannot be even said as “the sorrow inflicted upon me when
+  bANa’s thousand shoulders were severed”. appan – causeless protector.
+- *nEr sari vANan* – Now the chief, bANAsura is coming; he too runs away
+  from the battlefield – says AzhwAr; or AzhwAr is saying “he is turning
+  around from wherever he is standing to look away \[indicating that he
+  has given up fighting\]”. Those who dropped the weapons and those who
+  showed their hair \[i.e. their back, turning away from the battle\]
+  cannot be killed.
+- *thiN thOL koNda anRE* – bANAsura remained firmly as if remaining in a
+  fort, holding on to a dhEvathA (demigod) who is as good as himself. He
+  remained free from fear holding on to rudhra, who has skull attached
+  to his palm \[due to a curse\], similar to those who are surrendered
+  to the supreme lord. He pretended similar to those who remain as said
+  in thaiththirIya upanishath “*na bibEthi kuthaSchana*” (Those who are
+  surrendered to sarvESvaran do not fear anything).
+- *thiN thOL koNda* – Considering “ushA cannot become fatherless”, he
+  just severed bANa’s hands. It is due to his having many hands, he fell
+  at the feet and worshipped any dhEvathA he saw. Due to this, krishNa
+  severed his hands and made him lord-less. While it is ordained that
+  one should use the body and limbs in the service of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as
+  said in SrIvishNu dharmam “*yau thath pUjA karau karau*” (only those
+  hands which worship emperumAn are called hands) and SrIvishNu dharmam
+  “*vichithrA dhEhasampaththir ISwarAya nivEdhithum …*” (Oh brAhmaNa! To
+  offer oneself and other materials,
+  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  previously got connected to the amazing body with hands and legs), he
+  engaged his thousand hands in inapt matters and hence emperumAn
+  severed them. As the dhEvathA (rudhra) himself came begging and prayed
+  to emperumAn “Can you who made me a dhEvathA, invalidate it? If you
+  kill my devotee, no one else will come and surrender unto me”, he let
+  bANa live. SrIvishNu purANam 5.33.41 “*krishNa krishNa mahAbAhO
+  jAnEthvAm purushOththamam*” (krishNa! krishNa! Oh mighty armed! I know
+  you as the best among the men) – \[rudhra says\] without realising
+  your true nature, I just saw your shooting posture and thought that
+  you were just a warrior; like those who say “only after aiming and
+  marking my neck, I realised the true nature”. With this, it is
+  explained – everyone other than ISvara, while they are doing well,
+  they will consider themselves to be the protectors and when they are
+  in danger, they will lead the danger to their devotees and they will
+  escape; it is explained that since in every situation,
+  [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  will protect his followers by transforming himself, even in dire
+  situations, he is the only one who is fit to be surrendered unto;
+  others are not to be surrendered.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Eighth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is reminiscing \[krishNa’s\] victory over bANa.
+
+*nEr sarindhAn kodik kOzhi koNdAn pinnum*  
+*nEr sarindhAn eriyum analOn pinnum*  
+*nEr sarindhAn mukkaN mUrththi kaNdIr appan*  
+*nEr sari vANan thiN thOL koNda anRE*
+
+On that day when krishNa who helped anirudhdha, won over the strong shoulders of bANa who sided \[with rudhra et al\], subrahmaNya, who has peacock flag, fell down, unable to resist; further, agni, with rising flame, fell down, unable to resist; further, rudhra, the chief among dhEvathAs, having great power due to having three eyes, ran away from the battlefield; aren’t these well known?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऎट्टाम् पासुरम्। पाणासुर युत्तम् नडन्द विदत्तै निऩैत्तुप् पार्क्किऱार्।
+
+*नेर् सरिन्दाऩ् कॊडिक् कोऴि कॊण्डाऩ् पिऩ्ऩुम्*  
+*नेर् सरिन्दाऩ् ऎरियुम् अऩलोऩ् पिऩ्ऩुम्*  
+*नेर् सरिन्दाऩ् मुक्कण् मूर्त्ति कण्डीर् अप्पऩ्*  
+*नेर् सरि वाणऩ् तिण् तोळ् कॊण्ड अऩ्ऱे*
+
+तऩ् पेरऩाऩ अनिरुत्तऩुक्कु उदविय कण्णऩ् ऎम्बॆरुमाऩ्, रुत्रऩ् मुदलियवर्गळै नम्बि वन्द पाणऩुडैय तिडमाऩ तोळ्गळै अऱुत्तु वॆऱ्ऱि कॊण्ड अऩ्ऱु , मयिलैक् कॊडियाग उडैय सुप्रह्मण्यऩ् ऎदिरे निऱ्क मुडियामल् साय्न्दुबोऩाऩ्। मेलुम् रुत्रऩो ऎऩ्ऱु प्रमिक्कुम्बडियाऩ क्रौर्यत्तैयुडैय अक्ऩियुम् ऎदिर् निल्लामल् सरिन्दाऩ्। मेलुम् मूऩ्ऱु कण्गळै उडैयवऩागैयाले सक्ति मिगुन्दवऩाऩ रुत्रऩुम् पुऱमुदुगिट्टुप् पोऩाऩ्। इदै नीङ्गळ् ऎल्लोरुम् पार्त्तीर्गळे!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+पासुरम् 8:  
+आळ्वाररु कृष्णनु बाणन मेलॆ विजय साधिसिद्दन्नु मॆलुकु हाकुत्तारॆ.  
+***नेर् शरिन्दान् कॊडिक्कोऴिकॊण्डान् , पिन्नुम्  
+नेर् शरिन्दान् ऎरियुम् अनलोन्, पिन्नुम्  
+नेर् शरिन्दान् मुक्कण् मूर्त्ति कण्डीर् ,अप्पन्  
+नेर् शरि वाणन् तिण् तोळ् कॊण्डवन्‍ऱे ॥***  
+आ दिन कृष्णनु अनिरुद्धनिगॆ सहाय माडलु , बाणन मेलॆ विजय साधिसिदनु. बाणन सहायक्कॆ रुद्ररु, सुब्रह्मण्य मुंतादवरु इद्दरु. नविलिन ध्वजवन्नु हॊंदिरुव सुब्रह्मण्यरु युद्ध माडलारदॆ बिद्दरु. अग्नियु तन्न एरुत्तिरुव ज्वालॆय जॊतॆगे कृष्णनन्नु तडॆयलारदे बिद्दनु, तन्न मूरु कण्णुगळिंद अत्यंत शक्तिवंतराद देवतॆगळिगे मुख्यनाद रुद्ररु युद्ध भूमियिंद ओडिहोदरु. ई कथॆगळॆल्ला प्रसिद्धवागिरुवुदल्लवे ?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**ऎनिमिदव पाशुरमु-** बाणासुरुनिपै कृष्णुनि विजयान्नि आळ्वारु गुर्तुचेसुकुंटुन्नारु.
+
+नेर्‌ शरिंदान्‌ कॊडि क्कोळि कॊंडान् पिन्नुं  
+नेर्‌ शरिंदान्‌  ऎरियुमनलोन् पिन्नुं  
+नेर्‌ शरिंदान्‌ मुक्कण्‌ मूर्ति कंडीर्‌  अप्पन्‌  
+नेर्शरि वाणन्‌  तिंतोळ्‌ कॊंड अन्ऱे
+
+रुद्रुडु मॊदलगु अन्यदेवतल सहकारमुतो बलमैन भुजालतो उन्न बाणासुरुनि तो जरिगिन युद्दमुलो श्री कृष्णुडि सहकारमुतो अनिरुद्दुडु विजयान्नि पॊंदाडु; आ रोजुन, नॆमलि ध्वजमुतो उन्न सुब्रमण्युडु प्रतिद्वंदिनि अड्दुकोलेक किंद पडिपोयाडु; ऎत्तैन ज्वाललतो कूडा अग्निदेवुडु प्रतिघटिंचलेक किंद पडिपोयाडु; देवतललो अति प्रमुखुडु त्रिनेत्रुडैन रुद्रुडु युद्धभूमि नुंडि पारिपोयाडु; इवन्नी मनकि बागा तॆलिसिनवे कदा?
+</details>
 </details>
 </details>

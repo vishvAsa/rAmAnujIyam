@@ -287,4 +287,154 @@ ekasminneva paSavAdIyamAne'priyam bhavati ।
 
 AzhvAr's instruction to us in this pASuram is that we should clearly realize that all that exists is under His control, and we should therefore surrender to Him with mahA viSvAsam without the slightest doubt - ISan aDa'ngu ezhil ahdu enRu uL aDa'nguka.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)‘s introduction**
+
+Though he has a friendly and welcoming attitude, seeing him being the owner of both nithya vibhUthi (spiritual realm which exists for his true pleasure) and leelA vibhUthi (material realm which exists for his sport), would we able to approach him?
+
+**Highlights from [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s introduction**
+
+Though he has a friendly and welcoming attitude, seeing his greatness of being the owner of the unlimited ubhaya vibhUthi (material and spiritual realm), for some one like us, it will be difficult to approach him. So, if we say that we cannot approach him, [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) says “if we understand our eternal relationship with him, we can console ourselves and approach him without any worries”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](https://acharyas.koyil.org/index.php/2013/03/22/vadhi-kesari-azhagiya-manavala-jiyar-english/)‘s introduction**
+
+Subsequently, instead of shying away from him seeing his wealth (of ubhaya vibhUthi), [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) says that one should meditate on the relationship between [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) and his ubhaya vibhUthi and one should understand that oneself is among the property of emperumAn.
+
+**Highlights from [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)‘s introduction**
+
+Similar to [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s introduction.
+
+**Highlights from [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)  **
+
+Previously [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) said [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) has a friendly attitude towards everyone. Though he is friendly, he is still the owner of unlimited and great realms (material realm and spiritual realm). The one who is approaching him is too simple and has very inferior senses etc. With this, how can [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) be approached? When a boat is being tossed around in the ocean, would it not naturally be pushed to the shore? Similarly, emperumAn’s greatness will push the jIvAthmA to the ultimate goal. But, what if the [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) resists seeing his disqualification and [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)‘s purity? At that time, the [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) needs to meditate on the relationship between [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) and himself and realize that he is also a part of [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)‘s wealth – this sambandha gyAnam (understanding the relationship between oneself and [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)) is all that is required to approach him.
+
+A merchant travels to a distant land while his wife was pregnant to earn money.  She gives birth to a child and he grows up as years pass by. Following the family tradition, the grown-up boy too travels to the same location and camps where his father is doing business. They do not know their father-son relationship yet. A dispute arises between them where they setup their shop and that leads to physical fight. At that time, another person who knows both of them arrives there and highlights their relationship. At once they give up their fight and feel sorry for the days lost in-between. The son submits all his wealth to the father and abides by his father’s desire.
+
+As explained in rig vEdham “*dhvA suparNA … samAnam vruksham parishasvajAthE*” (two birds exist in the same tree…), both [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) and [paramAthmA](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) exist in the body – while one ([jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)) enjoys the fruits of its action, the other one ([paramAthmA](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)) remains shining, overseeing the activities of the first one. Once we realize that he is the controller and we are the controlled, we can easily approach him.
+
+A prince comes across a beautiful garden and hesitates to enter. At that time, if someone says “This is  your father’s property. Feel free to enter and enjoy yourself”, the prince will happily enter the garden. Similarly, one should understand everything is under the control of [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) – then one can also become part of that.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+adangu ezhil – fully beautiful  
+sampaththu – wealth  
+adanga – everything without leaving out even a single entity  
+kaNdu – meditating upon  
+Isan – to ISwara (supreme lord)  
+ahdhu – that  
+adangu ezhil – beautifully subservient  
+enRu – thus knowing the relationship  
+uLLE – in that  
+adanguga – become a part of it.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Meditating upon the fully beautiful wealth (which includes everything without leaving out even a single entity), knowing that everything is beautifully subservient to him and thus knowing the relationship, become part of that wealth. Once the true relationship (between oneself and [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)) is understood, then one can become part of his wealth/property.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)‘s vyAkyAnam**
+
+AzhwAr says – Meditating on one’s relationship with [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/), knowing that “everything is owned by my master”, approach him and serve him without any shyness or hesitation.
+
+**Highlights from [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s vyAkyAnam  **
+
+Similar to [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)‘s vyAkyAnam**
+
+Similar to [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam. [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/) indicates that [bhattar](https://acharyas.koyil.org/index.php/2012/09/11/parasara-bhattar/) narrates the story of the father and son meeting at a distant place to explain this pAsuram’s meaning.
+
+**Highlights from [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)  **
+
+- *adangu ezhil sambaththu adangak kaNdu* – nithya vibhUthi is bhOga
+  bhUmi (place of enjoyment). This (leelA) vibhUthi is bound by karmA
+  under his control. While nithya vibhUthi can be explained as
+  beautiful, why is leelA vibhUthi too explained as beautiful?
+  Considering it as his property and creation, it can also be said to be
+  beautiful and the fact that it is bound by karmA will not be seen
+  important at that stage when we see everything is
+  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)‘s
+  property.
+- *adangu ezhil …* – Having seen all the beautiful wealth, meditating
+  that this is the wealth of our apt/true master, one can consider
+  oneself as part of that wealth as well.  By doing so, one can bring
+  joy to one’s master. “*sEsha bhUthanudaiya svarUpa sidhdhi sEshipakkal
+  kinchithkAraththAlEyAy irukkumE*” (The true nature of a servitor will
+  be established only by performing (at least) some small kainkaryams
+  for the master).
+- *adanguga uLLE* – Based on having knowledge about sva-svAmi bhAvam
+  (property – owner relationship), one can also engage as a part of
+  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)‘s
+  wealth. Though ocean is great/huge, the aquatics which live inside it,
+  can freely swim in it. Similarly, by knowing our relationship with
+  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/),
+  he can be easily approached. A grass which does not relate to the
+  ocean is pushed out by the waves to the shore. gataka kruthyam (the
+  role of AchArya) is to make one realize his relationship with
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Seventh pAsuram. Instead of shying away from him seeing his wealth (of ubhaya vibhUthi), [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) says that one should meditate on the relationship between [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) and his ubhaya vibhUthi and one should understand that one is among the property of emperumAn.
+
+*adangu ezhil sambaththu adangak kaNdu* *Isan  
+adangu ezhil ahdhenRu adanguga uLLE*
+
+Meditating upon the fully beautiful wealth (which includes everything without leaving out even a single entity), knowing that everything is beautifully subservient to him and thus knowing the relationship, become part of that wealth. Once the true relationship (between oneself and [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)) is understood, then one can become part of his wealth/property.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+**सातवाँ पासुरम**: नम्माळ्वार कहते हैं की भगवान के वैैभव (उभय विभूति) से घबराये बगैर, हमें हमारे, भगवान और उभय विभूति के सम्बंंध ध्यान रखते हुये यह समझना चाहीये की हम भी उन्ही की सम्पत्तियों में से एक हैं।  
+
+*अडन्गु एळिल् सम्बत्तु अडन्गक् कण्डु ईसन्  
+अडन्गु एळिल् अह्देन्ऱु अडन्गुग उळ्ळे*
+
+भगवान् के अति सुंदर दिव्य वैभव का, इस ज्ञान के संग ध्यान करें कि सर्वस्व उन्हीके अधीन हैं, और इस संबंध ज्ञान के संग उनकी संपत्ति का अंश बने।  भगवान और स्वयं के बीच के सम्बंध का ज्ञान होने पर, हम उनकी दिव्य संपत्ति के अंश बन सकतें हैं।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+एऴाम् पासुरम्। अवऩुडैय मिगप् पॆरिय विबूदियैप् पार्त्तु अञ्जि विलगामल्, अवऩुक्कु अत्तोडु उण्डाऩ सम्बन्दत्तै निऩैत्तु अदऩुळ्ळे पुगुवदऱ्कु मुयऱ्सि सॆय् ऎऩ्गिऱार्।
+
+*अडङ्गु ऎऴिल् सम्बत्तु अडङ्गक् कण्डु* *ईसऩ्  
+अडङ्गु ऎऴिल्   अह्दॆऩ्ऱु  अडङ्गुग उळ्ळे*
+
+मिगवुम् अऴगियदाऩ सॆल्वत्तै ऒऩ्ऱुविडामल् पार्त्तु “ईच्वरऩुक्कु अदु मिगवुम् अऴगाऩ, पॆरुमैयैक् कॊडुक्कुम् सेषमायिरुक्कुम्” ऎऩ्ऱु उणर्न्दु अदिऩुळ्ळे मूऴ्ग मुयऱ्सि सॆय्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**पासुरम् 7:**  
+एळनॆय पासुरदल्लि ऎंपॆरुमानर ऐश्वर्‍यगळाद उभय विभूतिगळन्नु,  
+(नित्य विभूति – नित्य सूरिगळन्नु हॊंदिरुववनु मत्तु  
+लीलाविभूति – लोकद जनरन्नु ऐश्वर्‍यवागि हॊंदिरुववनु  
+ई ऎरडु विधद ऐश्वर्‍यगळु सेरि उभय विभूतियागुत्तदॆ).  
+नावु नोडि, नाचि हिंजरियदे, ऎंपॆरुमानर मत्तु उभय विभूतिगळ संबंधवन्नु नावु ध्यानिसबेकु. मत्तु नावू कूडा ऎंपॆरुमानर ई सकल ऐश्वर्‍यद ऒंदु भागवॆंदु नावु परिगणिसबेकु ऎंदु नम्माऴ्वाररु तिळिसिद्दारॆ.  
+  
+**अडङ्गिऴिल् शम्बत्तु अडङ्गक्कण्डु, ईशन्  
+अडङ्गिऴिल् अःदॆन्‍ऱु अडङ्गुह उळ्ळे॥  **
+  
+ऎंपॆरुमानर परिपूर्ण सुंदरवाद सकल ऐश्वर्‍यगळन्नू (ऒंदे ऒंदु पदार्थवन्नू बिडदे, ऎल्लवन्नू) ध्यानिसिदाग मत्तु ऎल्लवू अवन स्वाधीनक्कॆ ऒळपट्टिरुवुदन्नु मत्तु ऎल्ला ऐश्वर्‍यगळिगू, अवनिगू इरुव संबंधवन्नु अरिताग, नावू आ ऐश्वर्‍यदल्लि ऒंदु भागवागुत्तेवॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**एडव पाशुरमु-** भगवानुडि संपदनु (उभय विभूति) चूसि सिग्गु पडि दूरंगा उंडे बदुलु, भगवान् मरियु उभय विभूतुल मध्य उन्न संबंधान्नि अर्थंचेसुकॊनि, तानु आ भगवत्संपदलो कॊंत भागमनि अर्थं चेसुकोवालनि नम्माळ्वार् विवरिस्तुन्नारु.
+
+अडंगॆळिल्‌ शम्बत्तु अडंग क्कंडु ईशन्  
+अडंगॆळिल्‌ अह् तॆन्ऱु  अडंगुग उळ्ळे
+
+अति सुंदरमैन अतडि संपदपै ध्यानिंचडं (इंदुलो ऒक्क वस्तुवुनु कूडा वदलकुंडा प्रतिदी अतडि संपदे), प्रतिदी अंदंगा अतडि अधीनमुलो उंदन्न सत्यान्नि तॆलुसुकोवडं, परस्पर संबंधान्नि तॆलुसुकोवडं कूडा ई संपदलो भागमौतुंदि. ऒक सारि मन यदार्थ संबंधान्नि अर्थं चेसुकुन्न तर्वात, मनमु अतडि संपद / आस्तिलो भागमैपोतामु.
+</details>
+</details>
 </details>

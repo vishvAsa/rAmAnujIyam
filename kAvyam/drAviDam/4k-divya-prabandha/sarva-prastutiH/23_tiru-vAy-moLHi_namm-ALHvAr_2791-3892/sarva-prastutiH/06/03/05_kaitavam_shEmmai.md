@@ -1,7 +1,6 @@
 +++
 title = "०५ कैतवम् शॆम्मै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३६९ - ०५</summary>
 
 कैदवम् सॆम्मै  
@@ -182,5 +181,99 @@ The young and the old, old and new, black and white.
 \(iv\) *The young and the old*: The ageless Lord incarnated as a Babe, still retaining His stature as the Primate, the oldest of all (Purāṇa Puruṣa).
 
 \(v\) *Old and New*: Ageless and hence old He, no doubt, is but, all the same, He retains the youthful freshness, exhilarating beyond measure.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fifth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “The benefactor of thiruviNNagar is the protector for all irrespective of whether they are great or small”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “For sarvESvaran who is having superior and inferior entities as his forms, the whole world is a garden for his sport”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kaithavam – (inferior) dishonesty  
+semmai – (superior) honesty
+
+(matching those)  
+karumai veLumaiyum Ay – being \[having as his forms\] black and white colours  
+mey poy – the truth which is form for superior and lie which is form for inferior  
+iLamai mudhumai – youth and old-age  
+pudhumai pazhamai Ay – being modern and ancient  
+seydha – well crafted  
+thiN – firm  
+madhiL – fort  
+sUzh – surrounded by  
+thiruviNNagar – in thiruviNNagar  
+sErndha – descended  
+pirAn – sarvESvaran  
+peydha – placed  
+kAvu kaNdIr – this is the garden where he enjoys his sport  
+perum dhEvu – dhEvathAs starting with the great brahmA  
+udai – inhabited by  
+mUvalugu – the three layered world
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+sarvESvaran being dishonesty and honesty, black and white colours, the truth which is superior and lie which is inferior, youth and old-age, new and old, descended in thiruviNNagar which is surrounded by well crafted, firm fort; such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) placed this three layered world which is inhabited by dhEvathAs starting with the great brahmA as the garden where he enjoys his sport – see it.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyA35kyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kaithavam semmai* – dishonesty and honesty.
+- *karumai veLumai* – black and white.
+- *mey poy* – truth and lie.
+- *iLamai mudhumai* – youth and old-age.
+- pudhmai pazhamai – modern and ancient.
+- *seydha …* –  highlights the craftsmanship in facilitating a fresh
+  look in it \[fort\], even after passing ages.
+- *peydha kAvu kaNdIr* – Look! This is the garden placed by
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+- *perum dhEvudai mU ulagE* – The three layered world which has
+  dhEvathAs who considered themselves to be lords. mU ulagu – the world
+  which has higher, middle and lower layers. The principle explained by
+  this – the garden will not know to ask for protection; having the
+  nature of withering after a while, and the one who created it himself
+  taking care of it subsequently; similarly irrespective of one being a
+  lord \[dhEvathA\] or controlled \[humans etc\], everything is working
+  per his directive.
+  ([AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is implying
+  that even his romantic fight with emperumAn was not done by AzhwAr’s
+  sanction \[but occurred per the will of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\].)
+</details>
 </details>
 </details>

@@ -240,4 +240,154 @@ The choice of the word su- in su-sthirtatvam of emperumAn by svAmi DeSikan is ve
 
 In the first pASuram, AzhvAr advises us to give up attachment to everything else, and surrender to Him. The current pASuram tells us the reason why we should give up interest in everything else - it is because they are all a-sthira or transient and impermanent, or sthira with some caveats; He alone is su-sthira.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)‘s introduction**
+
+Can we give up things which we are used to for a very long time?
+
+**Highlights from [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s introduction**
+
+Can we give up things which we are used to for a very long time? [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) says that when we understand their defects such as impermanence, etc., they can be easily given up.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](https://acharyas.koyil.org/index.php/2013/03/22/vadhi-kesari-azhagiya-manavala-jiyar-english/)‘s introduction**
+
+Subsequently, to facilitate the process of renunciation (giving up), [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) identifies the impermanent nature of the aspects which are to be given up.
+
+**Highlights from [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)‘s introduction**
+
+Similar to [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s introduction.
+
+**Highlights from [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)  **
+
+In the first pAsuram, [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) instructs everyone to give up all aspects other than bhagavath vishayam and surrender unto [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/). When some one questions “You are asking us to give up worldly attachments. But we have been used to it since time immemorial. How we can we give them up now?”. [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) replies through this pAsuram “when you understand the defects of the worldly aspects, they can be given up”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+uyir – [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) (soul)  
+man – filled with likeable aspects  
+AkkaigaL – bodies which are the cause for bondage  
+minnin – more than a lightning  
+nilai – state of appearing and disappearing immediately  
+ila – not having  
+ennum idaththu – as explained in  
+nIrE – yourself  
+iRai – the master  
+unnumin – meditate upon him
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) accepts many bodies (birth after birth) which are liked by him. But these bodies are so impermanent that they are not even having the permanent nature of a lightning which appears and disappears in a flash. Seeing this, you meditate upon the supreme lord who is the master.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)‘s vyAkyAnam**
+
+AzhwAr says when one analyses and understands the impermanent nature of the body etc which are related to the [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/), then those impermanent aspects can be easily given up.
+
+**Highlights from [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s vyAkyAnam  **
+
+Similar to [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)‘s vyAkyAnam**
+
+Similar to [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam.
+
+Also, for the singular usage of uyir ([jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) – soul) and plural usage of AkkaigaL (sarIram – bodies), periyavAchchAn piLLai quotes bhagavath gIthA 2.22 “*vAsAmsi jIrNAni*” slOkam, where [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) explains that just as a person acquires new clothes when the old ones are unusable, the [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) too will acquire a new body when the old one becomes unusable (at the time of death). So, the same [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/), continually acquires a new body birth after birth.
+
+**Highlights from [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)  **
+
+- *minnin nilaiyila* – In the case of lightning we, at the least, know
+  that it exists only for a moment. It is both insignificant and
+  impermanent. But, the body, even though impermanent, creates an
+  illusion in the mind that it is permanent and leads to all kinds of
+  troubles. Just like when someone places his hand on a snake thinking
+  that it resembles sandalwood paste which has beautiful fragrance,
+  coolness, softness etc and if he is informed that he is keeping his
+  hand on a snake, he cannot resist taking his hand away (seeing the
+  danger). Similarly, when the real defects of this temporary body (and
+  material realm) such as insignificance and impermanence are
+  highlighted, one can easily give it up.
+- *mannuyir AkkaigaL* – the bodies in which the
+  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  is well seated; it is also explained as the different bodies pursued
+  by the eternal
+  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/).
+  nampiLLai gives a beautiful example – “*thiRandhu kidandha vAsalgaL
+  thORum nuzhaindhu thiriyum padhArththam pOlEyiRE ivan thirivadhu*”
+  (Just like a dog that will enter into any house that has an open door
+  and come out,
+  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  enters so many bodies through the cycle of birth and death). Here, the
+  usage of
+  singular [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  is considered as a representative for all
+  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s
+  which pursue many bodies.
+- *ennum idaththu* – the defects are so much – even more than
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  auspicious qualities.
+- nIrE – you can understand it just by observing yourself (since the
+  impermanence is quite obvious). There is no need for pramANam
+  (sAsthram, etc) or AchArya upadhEsam (instructions from an AchArya) to
+  understand this.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Second pAsuram. Subsequently, to facilitate the process of renunciation (giving up), [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) identifies the transient nature of the aspects which are to be given up.
+
+*minnin nilaiyila mannuyir AkkaigaL*  
+*ennum idaththu iRai unnumin nIrE*
+
+[jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) accepts many bodies (birth after birth) which are liked by him. But these bodies are so transient that they are not even having the brief life of a lightning which appears and disappears in a flash. Seeing this, you meditate upon the supreme lord who is the master.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+**दूसरा पासुरम** : परित्याग को सरल बनाने के लिये, उन वस्तुओं के क्षणीक गुणों को समझा रहे हैं।  
+
+*मिन्निन् निलैयिल मन्नुयिर् आक्कैगळ्  
+एन्नुम् इडत्तु इऱै उन्नुमिन् नीरे*
+
+आळ्वार कह रहे है, जीवात्मा अनादि काल से अनेक शरीर प्राप्त करता हैं, जिसे वह चाहने भी लगता है, पर ये शरीर क्षण में प्रत्यक्ष और क्षण में अप्रत्यक्ष हो जाता हैं \| शरीर के इस अनित्य स्वभाव को समझ कर, तुम सर्वेश्वर परमात्मा का ध्यान करो।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+इरण्डाम् पासुरम्। मऱ्ऱ विषयङ्गळै विडुवदै ऎळिमैप्पडुत्तुवदऱ्काग, अवऱ्ऱिऩ् निरन्दरमिल्लाद तऩ्मैयै विळक्कुगिऱार्।
+
+*मिऩ्ऩिऩ् निलैयिल मऩ्ऩुयिर् आक्कैगळ्*  
+*ऎऩ्ऩुम् इडत्तु इऱै उऩ्ऩुमिऩ् नीरे*
+
+आत्मा विरुम्बि ऎडुत्तुक् कॊण्ड सरीरङ्गळ् मिऩ्ऩलैक्काट्टिलुम् निलैयऱ्ऱ तऩ्मैयुडऩ् इरुक्कुम् ऎऩ्ऱु सॊल्लप्पडुवदाल् नीङ्गळ् ऎम्बॆरुमाऩैप् पऱ्ऱिच् चिन्दियुङ्गळ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**पासुरम् 2:**  
+ऎरडनॆय पासुरदल्लि ई रीतिय परित्याग (विरक्ति) माडुवुदक्कागि आऴ्वाररु , नश्वरवाद विधानगळाद यावुवन्नु त्यजिसबेकॆंदु गुरुतिसिकॊडुत्तारॆ.  
+  
+**मिन्निन् निलैयिल मुन्नुयिर् आक्कैगळ्  
+ऎन्नुमिडुत्तु इऱै उन्नुमिन् नीरे॥**  
+  
+जीवात्मवु हलवु जन्म, मरुजन्मगळन्नु हॊंदि , तनगॆ इष्टवाद देहगळन्नु प्रवेशिसुत्तदॆ. आदरॆ ई देहगळु ऎष्टु अशाश्वत (नश्वर) ऎंदरॆ अवु ऒंदु मिंचिनष्टु कालवू उळियदॆ अळिदु होगुत्तवॆ. इदन्नु नोडिद मेलॆ , नावु नम्म अधिपतियाद भगवंतनन्नु ऒडॆयनॆंदु तिळिदुकॊंडु अवनन्नु ध्यानिसबेकु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**रॆंडव पाशुरमु-** तरुवात, परित्यागमु (वदलडं) सुलभतरं चेयडानिकि, क्षणभंगुरमैन अल्प अंशालनु त्यागमु चेयमनि नम्माळ्वार् बोधिस्तुन्नारु.
+
+मिन्निन् निलैयिल मन्नुयिर् आक्कैगळ्  
+अन्नुं इडैत्तु इऱै उन्नुमिन् नीरे
+
+जीवात्म अनेकानेक शरीरालनु धरिस्ताडु. कानी ई शरीरालन्नी ऎंत अस्थिरमैनवंटे, वाटि जीवितं ऒक मॆरुपु मॆरिसि अला मायमैपोयिनंत कालमु कूडा उंडवु, अला कनिपिंचि अदृश्यमैपोतायि. इदि गमनिंचि मीरु क्षणं आलस्यमु चेयकुंडा महोन्नतुडैन आ भगवानुडिनि ध्यानिंचंडि.
+</details>
+</details>
 </details>

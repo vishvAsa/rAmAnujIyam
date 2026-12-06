@@ -1,7 +1,6 @@
 +++
 title = "०५ पक्कम् नोक्कि"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२८१ - ०५</summary>
 
 पक्कम्नोक्कि निऱ्कुम् नैयुमॆऩ्ऱु  
@@ -166,5 +165,184 @@ The Lord’s fine features with symmetrical perfection naturally enthral the Nā
 प्र। पक्क-पार्श्ववन्नु नोक्कि-नोडि, निम्-निल्लुवळु ; नैयुव-शिथिलॆयागुत्तिरुवळु; ऎनु-ऎन्दु अन्नॆयरु-जननिय राद नीवू मुनिर्-कोपिसिकॊळ्ळुत्तीरि. तक्क-तन्न महिमॆगॆ तक्क कीर्ति कीर्तियुळ्ळ, तिरुक्कुरुब्बु डिनम्बय्य -तिरुक्कु ब्युडि स्वामि यन्नु, र्ना-नानु, कण्णर्पि-कण्डमेलॆ, तॊक्कशोदि - निबिडवाद (अधिकवाद) तेजस्सुळ्ळ, तॊण्णॆवायुम्-बिम्बाधरवू, नीण्ण पुरुव ङ्ग ळुम् - दीर्घवाद हुब्बुगळू, तक्क - अवुगळिगॆ तक्क, ताम‌ कण्णु -तावरॆयन्तिरुव कण्णुगळ, पाविर्ये-पापिनियाद नन्न आविर्यिलनवे आत्मवस्तुविन मेलॆ निन्तिवॆ.
 
 ता॥ अवनु बरुवनो ऎन्दु पक्कदल्लि नोडुत्तिरुवळु, शिथिलॆ यागुत्तिरुवळु ऎन्दु जननियराद नीवू नन्न मेलॆ कोपमाडु तीरि. दिव्य कीर्तियुळ्ळ तिरुक्कु अङ्गुडि नम्बियन्नु नानु कण्डमेलॆ अवन तेजोमयवाद बिम्बाधरवू, दीर्घवाद भूयुगवू, अदक्कॆ तक्क दिव्य नेत्रार विनयुगवू नन्न आत्मवस्तुविनल्लि निन्तिवॆ. (इवुगळन्नॆल्ला अनुभविसुव भाग्यविल्लद पापिनियागिदेनॆ )
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In  pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “Just as matching fame for thirukkuRungudi, the beauty of the matching divine lips, divine face etc hurt my soul”
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “[nambi](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s facial beauty etc appears to be reaching my AthmA”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+pakkam – side (from where he may arrive)  
+nOkki – seeing  
+niRkum – standing  
+naiyum – becomes weakened (due to his non-arrival)  
+enRu – saying that  
+annaiyarum – you \[mothers\] (who first established our friendship)  
+munidhir – angrily scolding me (to eliminate the friendship);  
+thakka – matching (his completeness)  
+kIrththi – having fame  
+thirukkuRungudi nambiyai – [thirukkuRungudi](http://thirukkurungudi.koyil.org) [nambi](http://acharyas.koyil.org/index.php/sriman-narayanan/)  
+nAn – I (who is captivated by his fame)  
+kaNda pin – after enjoying  
+thokka – abundant  
+sOdhi – having radiance  
+thoNdai – like thoNdai (a reddish) fruit  
+vAyum – divine lips  
+nINda – long  
+puruvangaLum – divine eyebrows  
+thakka – having matching length (of those eyebrows)  
+thAmarai – lotus like attractive  
+kaNNum – divine eyes  
+pAviyEn – me who is having the sin not to enjoy him as desired,  
+Aviyin mElana – reaches up to my self\[soul\]
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You \[mothers\] are angrily scolding me saying that I am standing and seeing the side \[from where he may arrive\] and becoming weakened \[due to his non-arrival\]; after enjoying thirukkuRungudi [nambi](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is having matching fame, his divine lips which resemble thoNdai (a reddish) fruit with abundant radiance, his long divine eyebrows and lotus like attractive divine eyes which are equally long (like the eyebrows) are reaching to my self, who is having the sin to not enjoy him as desired.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *pakkam nOkki niRkum* – She will be watching the side from where he
+  may come; SrI rAmAyaNam 16.25 “*naishA paSyathi rAkshasyOnEmAn
+  pushpapaladhrumAn \| Ekastha hrudhayAnUnam rAmavEvAnupaSyathi \|\|*”
+  (This sIthA, is not noticing the demoniac ladies, and these trees with
+  flowers and fruits do not have her attention; she is fully focussed on
+  seeing SrI rAma only). “*naishA paSyathi …*” – For sIthA, there is no
+  difference when she sees the demoniac ladies or the flowers.
+  “*Ekastha* …” – She is not seeing those who are near her. She becomes
+  weakened since
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  not appearing in that direction \[where she is seeing\].
+- *enRu annaiyarum munidhir* – You who very well know how you engaged me
+  in his service when I was totally ignorant, as said in thiruvAimozhi
+  3.3.3 “*aRiyAk kAlaththuLLE adimaik kaN anbu seyviththu*“, are now
+  scolding me. Her nature is as explained in SrI rAmAyaNam bAla kANdam
+  18.27 “*bAlyAth prabruthi susnigdha:*” (right from childhood,
+  lakshmaNa was friendly towards SrI rAma).
+- *thakka* … – thirukkuRungudi nambi who has fame as highlighted in
+  every manner.
+- *nAn kaNda pin* – After I, who has such fame of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as
+  my sustenance, have seen him.
+- *thokka sOdhith thoNdai vAyum* – The divine lips which appear like a
+  reddish fruit and having abundance of radiance. As said in
+  thiruvAimozhi 7.7.3 “*kOlam thiraL pavaLak kozhum thuNdam*” (a piece
+  of shining pearl with enriched beauty), the divine mouth/lips which
+  appear like a ball of radiance and a thoNdai/kOvai (a reddish) fruit.
+  Usually, thoNdai/kOvai fruit is compared to the mouth/lips \[though
+  the divine mouth/lips have no match really\].
+- *nINda puruvangaLum* – The divine eyebrows which has no match, and is
+  having unique fame due to not having any limit.
+- *thakka thAmaraik kaNNum* – Similar to the eyebrows which have no end
+  to their length, the divine eyes which are inconceivable and are
+  matching those eyebrows. The lotus flower can only be highlighted as a
+    sample, but is not really comparable to the eyes.
+- *pAviyEn Aviyin mElanavE* – They are hurting the soul.
+- *pAviyEn* – I am sinner – while the divine vision is nicely visible
+  internally, I am not having the same externally.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Fifth pAsuram. [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “[nambi](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s facial beauty etc appears to be reaching my AthmA”.
+
+*pakkam nOkki niRkum naiyum enRu annaiyarum munidhir*  
+*thakka kIrththith thirukkuRungudi nambiyai nAn kaNdapin*  
+*thokka sOdhith thoNdai vAyum nINda puruvangaLum*  
+*thakka thAmaraik kaNNum pAviyEn Aviyin mElanavE*
+
+You \[mothers\] are angrily scolding me saying that I am standing and seeing the side \[from where he may arrive\] and becoming weakened \[due to his non-arrival\]; after enjoying thirukkuRungudi [nambi](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is having matching fame, his divine lips which resemble thoNdai (a reddish) fruit with abundant radiance, his long divine eyebrows and lotus like attractive divine eyes which are equally long (like the eyebrows) are reaching to my self, who is having the sin to not enjoy him as desired.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+पंचम पासुरम में, पराङ्कुश नायिका कहती है कि—’हमारे प्रभु ‘नम्बि’ के मुखमंडल का वह आलौकिक सौंदर्य सीधे मेरी ‘आत्मा’ को स्पर्श कर रही है ।’
+
+**पंचम पासुरम –**
+
+*पक्कम् नोक्कि निऱ्-कुम् नैयुम् ऎन्ऱु अन्नैयरुम् मुनिदिर्  
+तक्क कीर्त्तित् तिरुक्कुऱुङ्गुडि नम्बियै नान् कण्डपिन्  
+तॊक्क सोदित् तॊण्डै वायुम् नीण्ड पुरुवङ्गळुम्  
+तक्क तामरैक् कण्णुम् पावियेन् आवियिन् मेलनवे*
+
+हे मेरी स्नेहमयी माताओं! आप सब मुझ पर कुपित होकर मुझे यह उलाहना दे रही हैं कि ‘यह व्याकुल होकर निरंतर उसी दिशा में टकटकी लगाए खड़ी रहती है (जहाँ से प्रभु के आने की आस है) और उनके न पधारने के दुःख में भीतर ही भीतर क्षीण हो रही है।’ किंतु, अपनी परम कीर्ति और अनंत महिमा के सर्वधा अनुरूप साक्षात वैभवशाली धाम ‘तिरुक्कुऱुङ्गुडि’ केउस पूर्ण पुरुष प्रभु ‘नम्बि’ के अलौकिक सौंदर्य का रसपान करने के पश्चात, मेरी दशा शब्दों से परे हो चुकी है। असीम कांति से देदीप्यमान् उनके बिम्बा-फल (तॊंडै फल) के समान लाल रसीले अधर, उनके धनुष की भाँति विशाल एवं सुंदर भृकुटि (भौहें), और उन्हीं भृकुटियों के समान ही दीर्घ 
+सम्मोहक उनके करुणामयी कमल-नयन… अब केवल मेरी दृष्टि का विषय नहीं रहे। वे सीधे मुझ जैसी अल्पभागिनी की ‘आत्मा’ की गहराइयों से उतर गए हैं, जो अपने ही किन्हीं प्रारब्ध (पापों) के कारण उन्हें अपनी इच्छानुसार पूर्ण रूप से भोगने में असमर्थ है।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऐन्दाम् पासुरम्। नम्बियिऩ् तिरुमुगत्तिऩ् अऴगु ऎऩ् आत्मा वरै सॆल्गिऱदु ऎऩ्गिऱाळ्।
+
+*पक्कम् नोक्कि निऱ्कुम् नैयुम् ऎऩ्ऱु अऩ्ऩैयरुम् मुऩिदिर्*  
+*तक्क कीर्त्तित् तिरुक्कुऱुङ्गुडि नम्बियै नाऩ् कण्डबिऩ्*  
+*तॊक्क सोदित् तॊण्डै वायुम् नीण्ड पुरुवङ्गळुम्*  
+*तक्क तामरैक् कण्णुम् पावियेऩ् आवियिऩ् मेलऩवे*
+
+अवऩ् वरुम् पक्कत्तै नोक्कि निऱ्कुम्, सिदिलैयागुम् ऎऩ्ऱु ताय्मार्गळाऩ नीङ्गळुम् कोबित्तु वार्त्तै सॊल्गिऱीर्गळ्। पूर्त्तिक्कुत् तगुदियाऩ कीर्त्तियैयुडैय तिरुक्कुऱुङ्गुडि नम्बियै नाऩ् अऩुबवित्तबिऩ्बु तिरण्ड ऒळियैयुडैय तॊण्डैप्पऴम् पोलिरुक्किऱ तिरुवदरमुम् नीण्ड तिरुप्पुरुवङ्गळुम् अदऱ्कुत् तगुदियाऩ नीट्चियैयुडैय तामरै पोऩ्ऱ तिरुक्कण्गळुम् निऩैत्तबडि अऩुबविक्कप्पॆऱाद पाबत्तैयुडैय ऎऩ् आत्माविऩ् वरै सॆल्गिऱदु।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**पासुरम् 5:**  
+  
+परांकुश नायकियु हेळुत्ताळॆ “ नंबिय मुखद सौंदर्‍य नन्न आत्मवन्नु सेरुत्तिदॆ”.  
+  
+***पक्कम्‍नोक्किनिऱ्कुम् नैयुम् ऎन्‍ऱु अन्नैयरुम् मुनिदिर्  
+तक्क कीर्ति त्तिरुक्कुऱुङ्गुडि नम्बियै नान् कण्डपिन्  
+तॊक्क शोदि त्तॊण्डै वायुम् नीण्ड पुरुवङ्गळुम्  
+तक्क तामरैक्कण्णुम् पावियेन् आवियिन्‍मेलनवे॥***  
+  
+नन्न तायंदिराद नीवु कोपदिंद नन्नन्नु बैयुत्तिद्दीरि. “ नानु निंतुकॊंडु नन्न अक्कपक्क अवरु बरुवुदन्ने नोडुत्तिद्देनॆंदु. मत्तु अवरु बरलिल्लवाद्दरिंद नानु अशक्तळागि नित्राणळागिद्देनॆंदु “. तिरुक्कुरुंगुडि नंबियन्नु आनंदिसिद मेलॆ , यारु समविल्लद हॆसरुवासियागिरुवरो, अवर दिव्य तुटिगळु हण्णागिरुव तॊंडेहण्णन्नु होलुत्तवॆ. अवरु बहळ प्रकाशभरितरागिद्दारॆ. अवर नीळवाद दिव्य हुब्बुगळु मत्तु तावरॆयंतह आकर्षक दिव्य कण्णुगळु अष्टे नीळवागिदॆ. अवॆल्लवू पापियाद नन्नन्नु सेरलु बरुत्तिवॆ. नानु अवरन्नु सेरि आनंदिसलागुत्तिल्ल ऎंदु परांकुश नायकियु गोळिडुत्ताळॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**ऐदव पाशुरमु-**  “नंबि यॊक्क श्रीमुख सौंदर्यमु मॊदलैनवि ना आत्मनु चेरुतुन्नट्लु अनिपिस्तुंदि” अनि परांगुश नायकि तॆलुपुतुंदि.
+
+पक्कं नोक्कि निऱ्कुं वैयुं ऎन्ऱु अन्नैयरुं मुनिदिर्‌  
+तक्क कीर्‌त्ति त्तिरुक्कुऱुंगुडि नम्बियै नान् कंड पिन्  
+तॊक्कशोदि त्तॊंडै वायुं नींड पुरुवंगळुं  
+तक्क तामरै क्कण्णुं पावियेन्‌ आवियिन्‌ मेलनवे (5)
+
+नेनु, अतडु ऎक्कडि नुंडि वस्ताडा अनि निलुचॊनि ऎदुरुचूस्तुन्नाननि, अतडु राकपोयेसरिकि बाधतो बलहीनपडुतुन्नाननि मीरु नन्नु माटलंटुन्नारु; कीर्ति प्रसिद्दुलु कलिगि उन्न तिरुक्कुरुंगुडि नंबिनि आस्वादिंचिन तरुवात, ऎर्रनि दॊंड पंडुल वले  मॆरिसे अतडि दिव्य अदरमुलु, पॊडवैन दिव्य कनुबॊम्मलु, कनुबॊम्मलंत पॊडवैन आकर्षणीयमैन अतडि दिव्य कमल नेत्रमुलु, अतडिनि अनुभविंचकुंडा उंडे पापमुन्न वारुन्नारा?
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०५ नाडीर्नाळ्डोरुम्, वाडामलर्कॊण्डु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८३१ - ०५</summary>
 
 नाडीर्नाळ्डोरुम्, वाडामलर्कॊण्डु  
@@ -144,5 +143,84 @@ His holy names, set to nice tunes.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 When one renders service unto the Lord, in keeping with one’s essential nature, as the exclusive vassal of the Lord, solely dependent on Him, one is sure to attain Heaven, the final emancipation from the terrific cycle of birth and death and eternal service unto the Lord in Heaven, in close proximity. The worship of the Lord has to go on, all the time, even as one satiates one’s hunger by taking food with regular frequency. It is not mere spelling out the Lord’s names that the Āḻvār speaks of here but singing the names tunefully.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Fifth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “With fresh flowers, recite his divine name as an outlet for the bliss; as you do that, you will acquire the activities which match your true nature”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nALdhORum – every day  
+vAdA malar koNdu – with fresh flowers  
+nAdIr – approach him (manifesting your state of seeking);
+
+(not stopping with that, with love)  
+avan nAmam – the divine name of such nArAyaNa  
+pAdIr – sing;
+
+(such worship and sAmagAnam (singing))  
+vIdE – as mOksham, the ultimate goal  
+peRalAm – can attain.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Every day, approach him with flowers; sing the divine name of such nArAyaNa; you can attain the ultimate goal, mOksham (which is nothing but such worship and singing).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *nAdIr nALdhORum* – As one would eat whenever one is hungry \[recite
+  his name always\].
+- *vAdA malar koNdu* – With flowers which are as fresh as your affection
+  towards him.
+- *pAdIr avan nAmam* – As mukthAthmAs (liberated souls) would sing
+  sAmagAnam as said in thaiththirIya upanishath “*Ethath sAma
+  gAyannAsthE*” (The liberated soul is singing sAma gAnam), sing his
+  divine names with love. *nAdIr* indicates the action of the mind;
+  *vAdA malar koNdu* indicates action of the body; *pAdIr* indicates the
+  action of the speech.
+- *vIdE peRalAmE* – As one engages in activities matching one’s true
+  nature, one can get what is said in chAndhOgya upanishath 8.12.2
+  “*svEna rUpENAbhinishpadhyathE*” (attains natural
+  realisation/blossoming of self). As one engages in sweet activities,
+  one can get great benefit.
+</details>
 </details>
 </details>

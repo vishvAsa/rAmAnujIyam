@@ -1,7 +1,6 @@
 +++
 title = "०८ इन्रिप्पोग इरुविनैयुम्कॆडुत्तु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७०२ - ०८</summary>
 
 इन्रिप्पोग इरुविनैयुम्कॆडुत्तु  
@@ -159,5 +158,97 @@ That unto the holy Mount repair and worship the Lord Supreme
 \(i\) In the preceding song, the Āḻvār longed for the vision of the Lord in Heaven but that would not be possible in this material body. The Lord, however, pointed out to the Āḻvār the possibility of his enjoying, right in this body, the Lord at Tiruvēṅkaṭam, in this very land. But the Āḻvār avers that it is only the stout-hearted Devas, who can remain stable and enjoy the Lord at Tiruvēṅkaṭam and that it would be next to impossible for men of his melting tenderness of heart, breaking down in ecstasy, eyes swimming with tears of delight and faltering legs, to steady themselves and worship Lord Veṅkaṭēśa. And so, according to the Āḻvār, Tiruvēṅkaṭam, though situated on Earth, affords little scope for worship, by one of his stance.
 
 \(ii\) It is the Lord’s spontaneous grace that extricates the subjects from the clutches of the fruits of their good and bad actions which consign them to Svarga and hell, respectively. The one is as much an impediment as the other, to the final emancipation of the individual. The upaniṣads declare that the fruits, either way, have to be enjoyed by the individual soul, unless the Lord, in His redemptive grace, cuts them out and puts the subject in Heaven, with a clean slate, unencumbered in any way, by one thing or the other, ‘merit’ as well as ‘demerit’.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the eighth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) meditates upon [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s act of presenting himself in thirumalA which is at close proximity, so that one who desires to see him need not go all the way up to thirunAdu (paramapadham), praises those who have the ability to walk up to thirumalA and reveals his lack of ability to do so.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+iru vinaiyum – karma in the form puNya (virtues) and pApa (vices)  
+inRi – losing its existence  
+pOga – to eliminate  
+keduththu – destroy  
+onRi – attached with achith, to be not seen separately  
+Akkai pugAmai – to not enter bodies of dhEva (celestial) etc \[manushya (human), thiryak (animal), sthAvara (plant)\]  
+uyyak koLvAn – one who enslaves and uplifts  
+ninRa – standing to act  
+vEngadam – thirumalA  
+nIL nilaththu – in this praiseworthy earth  
+uLLadhu – is present  
+senRu – reaching  
+kai thozhuvArgaL – those who worship  
+dhEvargaL – (they are not humans;) aren’t they dhEvas?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) will destroy and eliminate karma in the form of puNya (virtues) and pApa (vices) to lose its existence, and will make the AthmAs not enter bodies of dhEva (celestial) etc which are attached with achith, to be not seen separately; such emperumAn who enslaves and uplifts everyone, is standing to act \[as necessary\] in thirumalA, in this praiseworthy earth; aren’t those who reach and worship him there, dhEvas?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *inRip pOga iru vinaiyum keduththu* – To fully destroy and eliminate
+  karma which is in the form of puNya and pApa, along with the trace.
+  Only when one tries with his own efforts to eliminate karma will there
+  be residue.
+- *onRi …* – Even after that, if the ruchi (taste) and vAsanA
+  (impressions) remain, AthmA will go and mix with achith (matter),
+  enter a body and will have to undergo the troubles which arise from
+  that; not having to go through that.
+- *uyyak koLvAn* … – As said in thiruviruththam 1 “*uyir aLippAn*” (give
+  life), thirumalA where he is standing with the vow to protect
+  everyone.
+- *nIL nilaththuLLadhu* – Since the earth has thirumalA on it, it is
+  praiseworthy; being on such earth.
+
+When asked “what is the benefit?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says,
+
+- *senRu …* – Those who can walk up to thirumalA are greatly fortunate;
+  as said in SrI rAmAyaNam ayOdhyA kANdam 64.69 “*nathE manushyA
+  dhEvAsthE …*” (Those who will see SrI rAma’s beautiful form after
+  fifteen years, are not manushyas, but dhEvas), AzhwAr is meditating
+  upon
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  Seela guNam (quality of simplicity) and saying. For those who are
+  blinded by love, being unable to reach is the same irrespective of the
+  destination being paramapadham or thirumalA.
+</details>
 </details>
 </details>

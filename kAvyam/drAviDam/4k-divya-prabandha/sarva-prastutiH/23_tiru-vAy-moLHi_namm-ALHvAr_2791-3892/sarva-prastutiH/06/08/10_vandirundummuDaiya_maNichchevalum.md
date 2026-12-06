@@ -1,7 +1,6 @@
 +++
 title = "१० वन्दिरुन्दुम्मुडैय मणिच्चेवलुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४२९ - १०</summary>
 
 वन्दिरुन् दुम्मुडैय  
@@ -185,5 +184,145 @@ The Swans are instructed by the Nāyakī, to disclose her critical condition to 
 हेळिरि.
 
 ता॥ ऎलै हंसगळिरा ! नीवु निम्म पक्षिगळॊडनॆ यथेच्छ वागि पुष्पगळ मेलॆ कुळितु विहारमाडुत्तिद्दीरि, नन्न ई अवस्थॆयन्नु आ लक्ष्मीपतियाद स्वामिगॆ एकाव्यदल्लि तिळिसि, अवन प्रत्युत्तरगळन्नु तन्दु ननगॆ हेळिरि.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the tenth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says to swan couples which move around her “You go to the abode where [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and [pirAtti](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) are privately enjoying, explain my situation and bring me a message”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) prays to some swans “Go to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is having Sriya:pathithvam (being the lord of SrImahAlakshmi) which is the cause for his supremacy and simplicity, tell him privately my situation, and bring me his message”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vandhu – coming here (without any expectation)  
+irundhu – remaining here (with full focus)  
+ummudaiya – your pleasant  
+maNi – best  
+sEvalum – pairs  
+nIrum – you all  
+ellAm – all the relatives
+
+(for the togetherness)  
+onRum – any  
+andharam – hurdle  
+inRi – without  
+alar mEl – on top of the flowers  
+asaiyum – moving around  
+annangAL – Oh swans!  
+em – lord for those girls like me  
+thiru – lakshmi  
+mArvaRku – having in his chest  
+ennai – me  
+ivaL – she  
+innavARu – in this manner  
+AnAL – has become  
+kANmin – see  
+enRu – saying that  
+mandhiriththu – in his (and her) private abode  
+onRu – a word  
+uNarththi – informing him  
+maRu mARRangaL – reply (he mercifully gives)  
+uraiyIr – tell me
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh swans coming here and remaining here who are coming along with your pleasant, best pairs and relatives, and moving around atop the flowers without any hurdle! Go to the private abode of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is the lord for those girls like me, who is having lakshmi in his divine chest and tell him a word about me “see her situation and what she has become” and tell me his reply.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *vandhirundhu* – What a help in need! How kind-hearted you are! You
+  did not have to be forcefully invited through iLaiya perumAL \[as he
+  angrily drew the attention of sugrIva\].
+- *vandhirundhu* – Just as SrI rAma voluntarily went to sugrIva
+  mahArAja, enquired his situation and provided a solution, you remained
+  together during these sorrowful times.
+- *ummudaiya maNich chEvalum nIrum ellAm* – Though AthmAs assume
+  different masculine and feminine forms in paramapadham, all of those
+  forms are meant for service to lord \[not just for physical
+  distinction\]; similarly, she considers these varieties \[swans, their
+  pairs, relatives etc\] to be present to accomplish her task.
+- *maNich chEval* – What a beautiful \[male\] spouse! Her beautiful
+  spouse
+  \[[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\]
+  is staying away from her, making her become pale and still remains
+  without any sorrow.
+- *ellAm* – As said in SrI rAmAyaNam bAla kANdam 1.99 “*sa puthra
+  pauthras sagaNa:*” (with children, grandchildren and relatives); like
+  those who set out to help others along with wife, children et al.
+- *andharam onRum inRi* – Unlike me who is having separation after
+  union; not even having separation which leads to union.
+- *alar mEl asaiyun annangAL* – You who are couples, are able to move
+  atop flowers too. Your pride is such that you can step on flowers too.
+  This is how you remain without any shortcoming.
+- *en thirumArvaRku* – Am I suffering due to lack of support for me
+  there? As said in SrI rAmAyaNam AraNya kANdam 15.6 “*sIthA samaksham
+  kAkuthstham*” (He spoke to SrI rAma in the presence of sIthAp
+  [pirAtti](http://acharyas.koyil.org/index.php/sri-mahalakshmi/)), you
+  inform him where your words will become worthy; you approach him like
+  I did.
+- *ennai innavARu ivaL kANmin enRu* – Her situation is beyond the scope
+  of speech.
+- *ennai* – me who desired to serve that divine couple.
+  [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) would
+  mercifully explain “they can show her pale complexion in their body
+  highlighting her pathetic situation”. Alternatively – tell him “Is she
+  your privately worshippable deity! isn’t she an associate \[of [periya
+  pirAtti](http://acharyas.koyil.org/index.php/sri-mahalakshmi/)\] in
+  your private quarters?”. \[dhEvAram\] archchai (deity at home) – is
+  she totally dependent like worshippable deity at home?
+- *mandhiraththu onRu uNarththi* – Don’t inform him in the grand
+  assembly; there would be those who would say as in SrI rAmAyaNam
+  yudhdha kANdam 17-29 “*vadhyathAm*” (let vibhIshaNan be killed). You
+  inform him where her words will have value \[that is while
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and
+  [pirAtti](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) are
+  enjoying together\].
+- *uraiyIr mARRangaLE* – When he replies without the same urge \[like
+  me\], you, not being satisfied with that, inform in front of the one
+  \[[pirAtti](http://acharyas.koyil.org/index.php/sri-mahalakshmi/)\]
+  who tells as in SrI rAmAyaNam yudhdha kANdam 116-44 “*na
+  kaSchinnAparAdhyathi*” (There is none who has not committed a sin).
+- *mandhiram* – praNavam.
+- *onRu* – the middle portion in it \[ukAram\]; informing my
+  ananyArhathai (not existing for anyone else).
+- *uraiyIr maRu mARRangaLE* – Hearing the words speak seeing my previous
+  offenses, and the words she speak on seeing our relationship and my
+  situation, and inform them to me.
+</details>
 </details>
 </details>

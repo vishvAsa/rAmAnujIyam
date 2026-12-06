@@ -1,7 +1,6 @@
 +++
 title = "०९ ऎन्नप्पन् ऎनक्कायिहुळाय्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३७३ - ०९</summary>
 
 ऎऩ्ऩप्पऩ् ऎऩक्कायिगुळाय्  
@@ -173,5 +172,115 @@ Me, He has under the cool shade of His feet grounded.
 सप्त शतक.
 
 ता॥ नन्न जनकनागियू, जननियागियू, धात्रियागियू, सुवर्णदन्तॆ रमणीयवागियू, रत्नदन्तॆ तेजोनिधियागियू मुत्तिनन्तॆ शीतळवागियू निर्मलवागियू इरुव मूर्तियुळ्ळ नन्न स्वामियु सुवर्णमय प्राकार परिवृतवाद श्रीदिव्य पुरियल्लि वास माडुत्तिरुव स्वामियु, तनगॆ समानरिल्लद महोपकारकनादॆ स्वामियु, तन्न पादगळ छायॆयन्नु ननगॆ (उजीवनक्कागि) अनुग्रहिसिदनु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the ninth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “While I rejected him, emperumAn forcefully gave the shadow of his divine feet, to remove all my fatigue”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “sarvESvaran who is having contrary entities which are related to him and attractive entities, and who is having no match for his benefactorship, mercifully bestowed the shadow of his divine feet to me”
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+enakku – being distinguished for me  
+en – the cause for my sustenance  
+appan – father  
+Ay – being  
+iguL – the step mother, who is having the femininity which is opposite to such masculinity  
+Ay – being  
+ennaip peRRavaL Ay – being my distinguished, real mother who is unlike the step mother who just raises the child  
+pon appan – manifesting his attractive nature which resembles gold  
+maNi appan – manifesting his radiant nature resembling a precious gem (which is greater than gold in radiance and great worth)  
+muththu appan – manifesting the coolness resembling a pearl (which is greater than precious gem in the coolness)  
+en appan um – the benefactor for me (in many ways)  
+Ay – being  
+minna – to shine  
+pon – golden  
+madhiL – by fort  
+sUzh – surrounded  
+thiruviNNagar – in thiruviNNagar  
+sErndha – living  
+appan – being the lord of all
+
+(for such benefactorship towards all)  
+than – for him  
+oppAr il – having no match  
+appan – great benefactor  
+than – his  
+thAL – divine feet’s  
+nizhal – shadow  
+thandhanan – mercifully bestowed.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn being distinguished for me, being my father who is the cause for my sustenance, being my step mother, who is having the femininity which is opposite to such masculinity, being my distinguished, real mother who is unlike the step mother who just raises the child, manifesting his attractive nature which resembles gold, manifesting his radiant nature resembling a precious gem, manifesting the coolness resembling a pearl, being the benefactor for me, is living in thiruviNNagar which is surrounded by shining golden fort; being the lord of all there, having no match for him, the great benefactor mercifully bestowed me the shadow of his divine feet.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *en appan enakkAy* – Being a distinguished lord for me, and the father
+  who is the cause for my sustenance. That is, unlike a father who would
+  sell his child during famine to survive, emperumAn is a father who
+  would protect me even at the cost of transforming himself and losing
+  his identification.
+- *iguL Ay* – iguLai is a way of addressing a friend. It is indicated as
+  “iguL” here. This implies – being my friend with whom I can have
+  discussions.
+- *ennaip peRRavaL Ay* – Unlike the step mother who will just raise the
+  child, you are being a mother who carries the child for ten months,
+  caring for it and delivering it.
+- *pon appan* … – There are some entities which remain the benefactor,
+  but will lead to other enjoyable aspects \[like gold, gems, pearls\];
+  emperumAn favoured me so that he himself remains as all such enjoyable
+  aspects.
+- *minnap pon … –* The benefactor who lives in thiruviNNagar which is
+  surrounded by a shining golden fort.
+- *than oppAr il appan* – The great benefactor who has no match when it
+  comes to favouring certain things to others. nanjIyar mercifully gives
+  an explanation to this – when he rigorously pursued me in
+  thiruvAimozhi 6.2 “*minnidai madavAr*“, I pushed him away saying “I
+  don’t want you”; at that time he gave himself saying “Do you know what
+  is good for you? You really need me”.
+- *thandhanan thana thAL nizhalE* – I tried to move away from him saying
+  “I will be alright even with the heat of sunshine, staying away from
+  you”, as said in “*azhiththAy un thiruvadiyAl*” (destroyed with your
+  divine feet), he eliminated my ego with your divine feet, and bestowed
+  the shadow of his divine feet to me. As soon as being touched by the
+  divine feet, one would give up the objects which he considered as his.
+</details>
 </details>
 </details>

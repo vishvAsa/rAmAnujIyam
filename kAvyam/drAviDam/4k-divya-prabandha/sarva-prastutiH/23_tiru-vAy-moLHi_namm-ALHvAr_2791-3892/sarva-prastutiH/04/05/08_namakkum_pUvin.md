@@ -1,7 +1,6 @@
 +++
 title = "०८ नमक्कुम् पूविन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१७४ - ०८</summary>
 
 नमक्कुम् पूविऩ्मिसै नङ्गैक्कुम् इऩ्पऩै, ञालत्तार्  
@@ -212,5 +211,191 @@ Whose lovely feet the cool lotus bears?
 \(ii\) As already stated in III-1-1, the Lord’s feet stand poised on a lotus base. And here, the lotus is said to carry the Lord’s feet. This is because the Lord’s feet score over the lotus, in all respects-chillness, fragrance and tint. The lotus thus stands subjugated and carries its victor, the Lord’s feet.
 
 \(iii\) The Āḻvār’s capacity to sing hymns is commendable, not because of his excellence as a poet, but because he could steady himself and sing, when called upon by the Lord to sing His praise, instead of thawing down in ecstasy. The Āḻvār’s poetic excellence is not emphasised here; actually, in the Seventh centum, ninth decad, the Āḻvār says that it is the Lord who sings His own glory, keeping the Āḻvār as but His mouthpiece.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In eighth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thinks about [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s attachment towards him and says “There is no one comparable to me even in paramapadham, to praise such [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)“.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Is there any one equivalent to me in paramapadham to praise [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is the lord of both spiritual and material realms?”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Eighth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thinks about [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s attachment towards him and says “there is no one comparable to me even in paramapadham, to praise emperumAn matching his lordship over the two realms and his tenderness”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+namakkum – for us (who are lower than nithya samsAris (eternally bound souls), due to our involvement with ignorance etc since time immemorial)  
+*pUvin misai nangaikkum* – for pirAtti (SrI mahAlakshmi) who is greater than nithyasUris (eternally free souls) due to her enjoyable aspect of being born in a lotus flower and her completeness in all auspicious qualities.  
+inbanai – one who gives bliss (due to his ultimately enjoyable nature)
+
+(causing these two aspects)  
+gyAlaththAr thamakkum – the residents of material realm (who are not greatly knowledgeable)  
+vAnaththavarkkum – residents of paramapadham (who are greatly knowledgeable), without any difference  
+perumAnai – one who is having natural lordship for all
+
+(being captivated by his qualities such as beauty, fragrance, tenderness and attractive nature, on top of his enjoyable nature and greatness)  
+thaN – having freshness  
+thAmarai – lotus flower  
+sumakkum – carrying  
+pAdham – one who is having divine feet  
+perumAnai – the supreme lord
+
+(staying firm and not becoming overwhelmed by meditating upon such features of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/))  
+sol mAlaigaL – garlands of words  
+sollumARu – to praise  
+amaikka vallERku – to remain firm  
+agal – vast  
+vAnaththu – in thripAdh vibhUthi (paramapadham, spiritual realm)  
+yAvar – who (can enjoy without becoming emotional)  
+ini – now  
+nigar – match?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) gives bliss for both us and SrI mahAlakshmi, is having natural lordship for both the residents of material realm and spiritual realm and is the supreme lord carried by fresh lotus flower; who can match me in the spiritual realm to remain firm after praising him with garlands of words?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *namakkum* – For us who took shelter of his divine feet today. For us
+  who are lower than nithya samsAris (eternally bound souls).
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) already said
+  in [thiruvAimozhi
+  3.3.4](https://divyaprabandham.koyil.org/index.php/2016/08/thiruvaimozhi-3-3-4-isan-vanavarkku/)
+  “*nIsanEn niRai onRum ilEn*” (I am very lowly and have no good
+  qualities).
+- *pUvin misai nangaikkum* – For pirAtti who is greater than nithyasUris
+  and who is complete in qualities of her form and nature.
+- *pUvin misai nangai* – She is tender and enjoyable like the fragrance
+  in the flower. Just as we have no good qualities, she has no
+  shortcomings.
+- *inbanai* – While giving bliss, first he will associate with us and
+  then only with her. SrI rAmAyaNam yudhdha kANdam 41.4 “*thvayi
+  kinchith samApannE kim kAryam sIthayA mama*” (even if you were
+  insulted a little bit, what is the use of my getting back sIthA?).
+  When SrI rAma arrived, rAvaNa appeared on the top of the tower.
+  Looking at that \[sugrIva\] mahAraja thinks “How dare you lowly person
+  stand atop in front of SrI rAma?”, jumps on him \[knocks his crown\]
+  and returns back. Seeing that SrI rAma says “*Evam sAhasa yukthAni
+  kurvanthi janESvara:*” (Kings should not do such daring acts
+  themselves) – when some one needs to be attacked, should the king
+  himself go and do that while the servitors are waiting for the king’s
+  orders \[SrI rAma considers himself to be a servitor of sugrIva\]? SrI
+  rAmAyaNam kishkinthA kANdam 4.18 “*lOkanAtha: purA bhUthvA sugrIva
+  nAthamichchathi*” (SrI rAma who is the lord himself, desires sugrIva
+  as his lord) – whether his desire is fulfilled or not, he desired for
+  that. SrI rAmAyaNam kishkinthA kANdam 4.17 “*sugrIvam SaraNam gatha:*”
+  (SrI rAma surrendered to sugrIva). \[Expanding further on the
+  relationship between SrI rAma and sugrIva\] When SrI vibhIshaNa AzhwAn
+  came to surrender to SrI rAma, sugrIva said “I won’t allow him to come
+  to our side” and SrI rAma said “I won’t consider myself to exist, if I
+  don’t accept him”.
+  [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) asked \[his
+  AchArya, bhattar\] “Why do they have such differing view points?” and
+  [bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/)
+  mercifully said “Both are differing, since both want to protect the
+  one who surrendered to each of them”. sugrIva tried to fulfil the
+  aspect of “*sugrIvam SaraNam gatha:*” and SrI rAma tried to fulfil the
+  aspect of “*rAghavam SaraNam gatha:*” (vibhIshaNa surrendered to SrI
+  rAma). That is why SrI rAma said “*Anaya*” (bring him over) to sugrIva
+  \[himself, who opposed\] and accepted vibhIshaNa. SrI rAma said
+  “*thvayi kinchith samApannE”* – If he \[rAvaNa\] causes even the
+  slightest insult to your stature of being the king, of what use to me
+  is the object (sIthA) which you went searching for?
+
+What is the cause for his such attachment towards us?
+
+- *gyAlaththAr* … – The reason for his equal attachment towards
+  distinctly different entities \[those in material realm and those in
+  spiritual realm\], though his relationship with everyone is common, is
+  that [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is on
+  the earth (bhUmip pirAtti), which is his mattress; hence there is
+  special attachment.  While his being the Lord is congruent with their
+  \[nithyasUris, in paramapadham\] being the servitors, just as parents
+  would show more compassion towards their children who have
+  shortcomings, emperumAn also shows more attachment towards samsAris
+  \[as their abilities, intelligence etc are less in comparison with
+  nithyasUris\]. As said in mahOpanishath, “*sa EkAki na ramEtha*”
+  ([SrIman
+  nArAyaNa](http://acharyas.koyil.org/index.php/sriman-narayanan/), who
+  was alone during deluge, was not joyful) emperumAn was not happy even
+  though SrIvaikuNtam was very much existing.  
+- *thaN thAmarai sumakkum pAdhap perumAnai* – The sarvasvAmi (lord of
+  all) who is having divine feet which are held by cool lotus flower. It
+  appears that the lotus flower lost the competition with the lotus feet
+  in coolness, fragrance and freshness and in turn, are carrying the
+  lotus feet. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
+  already said in [thiruvAimozhi
+  3.1.2](https://divyaprabandham.koyil.org/index.php/2016/07/thiruvaimozhi-3-1-2-katturaikkil/)
+  “*thAmarai nin kaN pAdham kai ovvA*” (lotus flower does not compare to
+  your divine eyes, divine feet and divine hands).
+- *sol mAlaigaL* – Previous [AchAryas](http://acharyas.koyil.org)
+  explained this as AzhwAr saying – When
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  said to me “Why don’t you praise me with a poem?” I would at once
+  compile a poem, for such competent me \[This is called Asukavi – one
+  who is able to instantaneously write a poem\]; But,
+  [bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/)
+  explained it as AzhwAr saying – As said in thiruvAimozhi 7.9.4
+  “*ennAgiyE thappudhal inRith thanaik kavi thAn solli*” (Through me,
+  you praised yourself with poems which have no defects), since it is
+  [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  who is singing \[through me\], there is no surprise in 
+  instantaneously singing his praises; but when he acknowledges and
+  mercifully glances at me and says “You sing a poem in praise of me”, I
+  can stay firm without becoming overwhelmed and recite a poem in praise
+  of him – for such me. For me who can recite poems which match his
+  wealth and tenderness which are acquired as a result of his lordship
+  over the spiritual and material realms.
+- *ini yAvar nigar agal vAnaththE* – Are those who stay firm in
+  paramapadham and sing as in thaiththirIya upanishath “*aham annam aham
+  annam aham annam*” (I am the food to be enjoyed by
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  \[repeated thrice\]), a match for me? Even if everyone from the vast
+  spiritual realm were compared with me, are they a match for me? Since
+  paramapadham (spiritual realm) is known as “*theLi visumbu*” (the
+  spiritual realm where every one is perfectly wise), it will naturally
+  make them recite \[perfectly\]; but since this samsAram (material
+  realm) is known as “*iruL tharumA gyAlam*” (the world which gives
+  ignorance), this will deviate everyone from such recitals \[as I stay
+  in this material realm and recite firmly, I am greater than them\].
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) already said
+  in thiruviruththam 79 “*sIdhanaiyE thozhuvAr viNNuLArilum sIriyarE*”
+  (those who worship cool natured
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  only \[in this realm\], are better than the residents of
+  paramapadham).
+</details>
 </details>
 </details>

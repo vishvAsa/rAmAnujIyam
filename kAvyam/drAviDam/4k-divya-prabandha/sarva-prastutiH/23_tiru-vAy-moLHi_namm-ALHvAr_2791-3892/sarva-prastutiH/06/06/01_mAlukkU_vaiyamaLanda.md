@@ -1,7 +1,6 @@
 +++
 title = "०१ मालुक्कू वैयमळन्द"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३९८ - ०१</summary>
 
 मालुक्कु वैयम् अळन्द मणाळऱ्कु,  
@@ -177,5 +176,131 @@ The Nāyakī withers down, as she gets absorbed in the Lord’s features, His at
 प्र। मालु, अश्रित व्यामोहवुळ्ळ स्वामिगॆ, वैयम् अळन्न- भूमियन्नु आळॆद, मणाळु - (कनैयाद तनगॆ पतियाद) वरनिगॆ, नीलक्करुनि – स्निग्धश्यामवर्णवुळ्ळ, मेक नियाय- मेघक्कॆ समानन्यायवुळ्ळ स्वामिगॆ, कोल – दर्शनीयवाद, शॆन्हा मरै- कॆन्दावरॆयन्तॆ इरुव, कण्णु - कण्णुगळुळ्ळ स्वामिगॆ, ऎण्णॆ-नन्न, कॊब्बु-मधु सृष्टियाद, आलर्-पुष्पगळुळ्ळ एलक्कुलि, एलक्किय०तॆ श्रमहरगन्धवुळ्ळ केशपाशदिन्द कूडिद मगळु, इन्नद अर्पिसिदुदु शब्-कै बळॆयु (तप्पु ऎन्दु कै बळॆगॆ हॆसरु,
 
 ता॥ आश्रितव्यामोहवुळ्ळ त्रिविक्रमावतार मूर्तियागियू, तनगॆ प्रिय तम्मनाद वरनागि, नीलमेघ श्यामनागियू, पुण्डरी काक्षनागियू इरुव स्वामिगॆ सुगःकेशियाद ई नन्न मगळु तन्न कैबळॆयन्नु अर्पिसि इदाळॆ. (अवनिगोस्कर तन्न बळॆयन्नु सोतु बिट्ट दाळॆ.)
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the first pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says “parAnguSa nAyaki lost her bangles being captivated by the qualities of emperumAn who mercifully measured the earth”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+In the first pAsuram [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says “My daughter who is having an unlimitedly enjoyable form for emperumAn who performed actions out of love \[towards his devotees\], has lost her bangles”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mAlukku – one who is identified by his love for his devotees
+
+(due to such love)  
+vaiyam – earth  
+aLandha – measured and owned (to avoid anyone claiming ownership)  
+maNALaRku – being her enjoyer due to manifesting such activities
+
+(due to the bliss of such enjoyment)  
+neela – glossy  
+karu – blackish  
+niRam – having complexion  
+mEganiyAyaRku – one who has a form which is similar to cloud
+
+(manifesting such love)  
+kOlam – attractive form  
+sem – reddish  
+thAmarai – lotus like  
+kaNNaRku – one who is having eyes  
+en – my  
+kongu – having honey  
+alar – having flower  
+Elam – refreshingly fragrant like cardamom  
+kuzhali – having lock \[of hair\]  
+izhandhadhu – lost  
+sangu – bangle.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+My daughter who is having lock \[of hair\] with honey laden flower which is refreshingly fragrant like cardamom, lost her bangle for the one who is identified by his love for his devotees, who is her enjoyer due to manifesting activities such as measuring and owning the earth, who has a glossy blackish coloured form which is similar to cloud and who is having attractive, reddish lotus-like eyes.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *mAlukku* – In [thiruvAimozhi
+  6.2](https://divyaprabandham.koyil.org/index.php/2017/10/thiruvaimozhi-6-2-minnidai/)
+  “*minnidai madavAr*“, AzhwAr said he does not need emperumAn, and
+  emperumAn in turn said he needs him, and AzhwAr remained bewildered
+  and he tormented her further by manifesting this \[beautiful vAmana\]
+  form. If he manifested his supremacy, she would not be so perturbed!
+  (For the one who is having love).
+- *vaiyam aLandha maNALaRku* – His love is such that, he would not even
+  give up on those who are unfavourable towards him. As said in
+  [thiruvAimozhi
+  6.2.9](https://divyaprabandham.koyil.org/index.php/2017/11/thiruvaimozhi-6-2-9-ugavaiyal-nenjam/)
+  “*azhiththAy un thiruvadiyAl*“, he placed her beneath his divine feet
+  and accepted her. She is the only one who became fully surrendered for
+  such act; she says as in periya thirumozhi 9.4.2 “*mUvadi maN
+  koNdaLandha mannan saridhaikkE mAlAgip pon payandhEn*” (My complexion
+  changed after becoming attached to the king who accepted three feet of
+  land and measured the earth); he begged for alms and got the earth,
+  and she acquired golden complexion having become pleased with his act.
+  Whatever is the result of joy, will be like gold.
+- *maNALan* – Enjoyer.
+- *neelak karu niRa mEganiyAyaRku* – One who is like cloud which is
+  laden and dark. niyAmam – similarity. Providing without any
+  expectation and when not satisfied with what was given, becoming pale.
+  Even if he has no love, he cannot be given up due to his beautiful
+  form and magnanimity.
+- *neelak karu niRa mEganiyAyaRku* – Just as he manifested his beautiful
+  form and grabbed the earth from mahAbali, he captured her by
+  manifesting his beautiful form. This is black-pigment with which he
+  decorated his body to drive her crazy. It is said in thiruviruththam
+  94 “*maippadi mEni*” (dark coloured form).
+- *kOlach chem thAmaraik kaNNaRku* – For the who has divine eyes which
+  are attractive, reddish due to motherly forbearance, expansive etc. He
+  captured her by showing his eyes as said in [thiruvAimozhi
+  6.2.9](https://divyaprabandham.koyil.org/index.php/2017/11/thiruvaimozhi-6-2-9-ugavaiyal-nenjam/)
+  “*thAmaraith thadangaNgaLin agavalaip paduppAn*” (he caught us in the
+  net of his expansive lotus like eyes). Since “*kku*” (for) is present
+  in every quality, her being captivated in individual aspects is
+  explained.
+- *mAl* … – She is counting the \[love\] arrows which were shot at her
+  daughter. Like “this is punch”, “this is a cut”, “this is an arrow”
+  etc.
+- *en kongu alar Elak kuzhali* – My daughter who is having flower which
+  has flowing honey and beautiful fragrance. kongu – honey. alar –
+  flower. Elam – fragrance. emperumAn who becomes deeply immersed being
+  captivated in her lock is now finishing her! Like many soldiers
+  surrounded the lonely abhimanyu and killed him!
+- *izhandhadhu sangE* – She lost what he would lose on seeing her
+  beautiful lock.
+</details>
 </details>
 </details>

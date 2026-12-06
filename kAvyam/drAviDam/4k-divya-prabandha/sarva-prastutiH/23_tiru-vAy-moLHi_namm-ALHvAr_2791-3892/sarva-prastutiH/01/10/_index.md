@@ -166,4 +166,91 @@ In the preceding decad, the Supreme Lord was shown to have finally got on to the
 
 It will be seen from the above exposition that Bhaṭṭar lays emphasis on the Lord’s redemptive grace besides sharing the view of the other Acāryas, so far as the Āḻvār’s ecstatic experience is concerned.
 </details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+srImath varavaramunayE nama:
+
+[Previous Decad](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-9-ivaiyum/ "thiruvAimozhi – 1.6 – parivathil")
+
+**Highlights from [thirukkurugaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), being greatly satisfied on uniting with [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), speaks about that experience.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the tenth decad – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), realising that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is the cause for budhdhi (intellect) etc and seeing that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) himself blessed him with adhvEsham (non-enmity), gaNanA (meditation, analysis etc), nirathisaya bhakthi (unsurpassed devotion), thinks “emperumAn will mix with those who have no enmity towards him, like he mixed with me”. He further thinks “He would bless such attitude to those who he wants” and feels satisfied.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+
+In the tenth decad – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), meditating upon “The cause for blessing such complete union is his unconditional magnanimity” enjoys the following aspects and feels delighted:
+
+- His making his form visible to
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s eyes
+- He is so easily approachable that on thinking about him, he will
+  appear for us
+- His nature being the one to be experienced
+- Eternal experience that is available
+- His great magnanimity which makes him favour us even when not
+  requested
+- The relationship \[between bhagavAn and jIvAthmA\] which is the cause
+  for such favouring
+- The ultimate manifestation of such experience that is enjoyed by
+  nithyasUris
+- His completeness which ensures that his magnanimity works
+- Such magnanimity of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  unforgettable
+- [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  special efforts which ensured that such magnanimity is never forgotten
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+[bhagavath gIthA](http://githa.koyil.org/) 10.4 and 10.5 are quoted here:
+
+*budhdhir gyAnam asammoha: kshamA sathyam dhamassama: \|*  
+*sukham dhukkam bhavO abhAvO bhayam cha abhayam Eva cha \|\|*
+
+*ahimsA samathA tushtisthapO dhAnam yasO ayasa: \|*  
+*bhavanthi bhAvA bhuthAnAm maththa Eva pruthagvidhA: \|\|*
+
+I am the only creator of intelligence, knowledge, calmness, forgiveness, truth, control of internal and external senses, joy, sorrow, existence, non-existence, fear and fearlessness, non-violence, equanimity, satisfaction, austerity, charity, fame, infamy in the entities in different manners.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+
+Previous [AchAryas](http://acharyas.koyil.org/) explained this decad as [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s expression of satisfaction after enjoying complete union with [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/). Here nirvruti is explained as joy.
+
+[bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/) gives a special explanation based on AzhwAr’s complete union with emperumAn \[He goes on to explain the unconditional grace of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) that blessed him such experience\].
+
+Previously [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) stopped at “*[uchchiyuLLE niRkum](https://divyaprabandham.koyil.org/index.php/2015/10/thiruvaimozhi-1-9-11-uchchiyulle-nirkum/)*” indicating that there is nothing remaining to be accomplished. Only thing that is to be done is to continue this without any break. AzhwAr thought about the great nature of the result (of bhagavAn being on top of his head) and inquired how he arrived at this result. He realised that he did not have any good qualities matching the greatness of the result. The only aspects that AzhwAr observed in himself were adhvEsham (non-enmity) and Abhimukyam (friendliness) towards [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/). But those cannot be explained as the means for the goal. Even if one has parama-bhakthi (most advanced devotion), that cannot be equated with the great result (of eternal kainkaryam towards emperumAn). When one submits a lemon (towards the king as a friendly gesture) and is gifted a kingdom by the emperor, the lemon is not the real price for the kingdom. For the benefit that is received by the grace of emperumAn, nothing from the individual’s side can be established as the means. This is explained in periya thiruvanthAdhi 56 “*varvARonRu illaiyAl vAzhvinithAl*” (there is no \[separate\] means to achieve him, yet, the result is greatly enjoyable\].
+
+When emperumAn creates the individual \[i.e, giving body\], he gives the tools to him to avoid bad path and pursue good path; whatever good things happen to him, emperumAn is the cause for those too. Since bhagavAn is the controller of everyone’s intellect etc, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) himself is the one who nurtures everything starting from adhvEsham (non-enmity), parigaNanA (contemplation) up to parama bhakthi (unflinching devotion). [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) becomes greatly satisfied thinking “emperumAn blessed me who toiled in samsAram from time immemorial the same result that is enjoyed by nithyasUris. How great of him!” and on thinking about [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) giving joy up to his head \[in the previous decad\] while uniting with him.
+
+Each pAsuram is discussed subsequently.
+
+- [pAsuram
+  1](https://divyaprabandham.koyil.org/index.php/2015/10/thiruvaimozhi-1-10-1-poruma-nilpadai/)
+- [pAsuram
+  2](https://divyaprabandham.koyil.org/index.php/2015/10/thiruvaimozhi-1-10-2-kannulle-nirkum/)
+- [pAsuram
+  3](https://divyaprabandham.koyil.org/index.php/2015/10/thiruvaimozhi-1-10-3-em-piranai/)
+- [pAsuram
+  4](https://divyaprabandham.koyil.org/index.php/2015/10/thiruvaimozhi-1-10-4-nenjame-nallai/)
+- [pAsuram
+  5](https://divyaprabandham.koyil.org/index.php/2015/10/thiruvaimozhi-1-10-5-kandaye-nenje/)
+- [pAsuram
+  6](https://divyaprabandham.koyil.org/index.php/2015/10/thiruvaimozhi-1-10-6-niyum-nanum/)
+- [pAsuram
+  7](https://divyaprabandham.koyil.org/index.php/2015/10/thiruvaimozhi-1-10-7-enthaiye-enrum/)
+- [pAsuram
+  8](https://divyaprabandham.koyil.org/index.php/2015/10/thiruvaimozhi-1-10-8-selva-naranan/)
+- [pAsuram
+  9](https://divyaprabandham.koyil.org/index.php/2015/10/thiruvaimozhi-1-10-9-nambiyaith-thenkurungudi/)
+- [pAsuram
+  10](https://divyaprabandham.koyil.org/index.php/2015/10/thiruvaimozhi-1-10-10-marappum-gyanamum/)
+- [pAsuram
+  11](https://divyaprabandham.koyil.org/index.php/2015/10/thiruvaimozhi-1-10-11-maniyai-vanavar/)
+</details>
 </details>

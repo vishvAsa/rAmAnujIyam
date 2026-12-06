@@ -1,7 +1,6 @@
 +++
 title = "०६ कॊण्डल्वण्णा\\! कुडक्कूत्ता\\!"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६१२ - ०६</summary>
 
 कॊण्डल्वण्णा\! कुडक्कूत्ता\! विनैयेन्कण्णा\! कण्णा\! ऎन्  
@@ -169,5 +168,114 @@ For me to behold your lovely feet.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Where there is a will, there is a way. The Āḻvār feels poignantly why the Lord, who could, if He so wills, come from anywhere, does not present Himself before him. He could manifest Himself right from the space above, come down from Heaven in all that transcendent splendour, from the Earth where He had already incarnated as Rāma and Kṛṣṇa or from the vast ocean, the Vyūha, the seat of all His creative activities, or from any of the Pilgrim centres, in His Iconic manifestation or from anywhere else, being all-pervasive, in every post and pillar. The Lord’s feet constitute the Āḻvār’s source of subsistence and it is only to behold them and render service at those very feet that the Āḻvār is inviting the Lord to appear before him, at least one day.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the sixth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “As I think about your beauty etc and call out saying ‘I want to see you’, you should mercifully come and appear somewhere for my upliftment”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+koNdal – like a cloud (which removes fatigue)  
+vaNNA – oh one who is having form!
+
+(not just the beauty)  
+kudak kUththA – Oh one who dances with pots (which is heart-captivating)!  
+vinaiyEn – for me who is having the sin (to be unable to see and enjoy that)  
+kaNNA – Oh one who is the vision!  
+kaNNA – Oh one who descended as krishNa (to manifest your obedience towards the devotees)!  
+en – to be my attainable goal  
+aNda vANA – Oh one who remains as the controller of paramapadham!  
+enRu – in this manner (mentioning your basic nature, repeatedly)  
+ennai – me  
+ALa – to enslave  
+kUppittu – calling out (due to my great sorrow/urge)  
+azhaiththakkAl – When I call
+
+(like a dark cloud)  
+viN than mEl thAn – being in paramapadham  
+maN mEl thAn – or being in this world (as incarnations and archA vigrahams)  
+viri nIr kadal thAn – or being in kshIrArNavam (as vishNu, who is the source of the incarnations)  
+maRRuth thAn – or being in my heart (as antharyAmi)  
+thoNdanEn – me who is greatly desirous  
+un – your  
+kazhal – divine feet  
+kANa – to see  
+oru nAL – one day  
+vandhu – come  
+thOnRAy – and be present
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+When I call out for you to enslave me in this manner saying “Oh one who is having cloud like form! Oh one who dances with pots! Oh one who is the vision for me, who is having sin! Oh one who descended as krishNa to be my attainable goal! Oh one who remains as the controller of paramapadham!” one day you come and be present for me who is greatly desirous to see your divine feet,  being in paramapadham or being in this world or being in kshIrArNavam or being in my heart.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *koNdal vaNNA* – Oh one who has a form which will remove the fatigue
+  of those who see you!
+- *kudak kUththA* – Oh one who has heart-captivating activities!
+- *vinaiyEn kaNNA kaNNA* – Oh krishNa who is my vision!
+- *vinaiyEn* – I have committed sin to lose my vision.
+- *en aNda vANA enRu* – Oh one who became the lord of the universe to
+  accept me! AzhwAr says “Just as his being with auspicious qualities is
+  for the sake of his devotees, his having wealth of these spiritual and
+  material realms is for me”.
+- *ennai ALa* –  Am I calling you for any worldly benefits? Am I not
+  calling you for engaging me in eternal service?
+- *kUppittu azhaiththakkAl* – Are you delaying your arrival thinking I
+  can wait to attain you in due course of time? Are you thinking “let me
+  go in due course of time” and remaining there even after hearing my
+  sorrowful cry?
+- *viN than mEl thAn* – You can appear in the sky where the water-filled
+  cloud is moving around.
+- *viN than mEl thAn* – You can appear in front of me manifesting your
+  presence as in paramapadham.
+- *maN mEl thAn* – You can appear by incarnating \[in this world\].
+- *viri nIr kadal thAn* – You can appear in front of me manifesting your
+  merciful reclining posture in kshIrAbdhi. (milky ocean)
+- *maRRuth thAn* – You can appear in front of me as you appeared from
+  within the pillar (as narasimha) or as you appeared for the elephant,
+  gajEndhrAzhwAn.
+- *thoNdanEn* – I who am desirous in serving your divine feet.
+- *un kazhal kANa* – To see your divine feet which sustain me.
+- *oru nAL vandhu thOnRAyE* – Am I insisting that you do this (showing
+  me your divine feet) for many days? To sustain me, you should
+  mercifully appear one day.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०६ अवनुडैयरुळ्पॆरुम्बोदरिदाल् अव्वरुळल्लन"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७६६ - ०६</summary>
 
 अवनुडैयरुळ्पॆरुम्बोदरिदाल् अव्वरुळल्लन अरुळुमल्ल  
@@ -182,5 +181,161 @@ And to whom shall I my appeal make?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 “How is it”, the Nāyakī revolves in her mind, “the Lord, Who was anxiously looking out, for some one to be the recipient of His grace, has made it scarce, in my case?” Well, cannot one look up to some one else, for such grace? No, there is no grace but His and yet, the Saint cannot patiently await its descent in due course; his yearning soul can hardly be sustained except by the rapid influx of the Lord’s grace. “What a pity!”, the saint vexes himself, “I can’t have what these blokes, Kāpāli (Śiva, holding the skull in hand) and Kantar (Brahmā) could have easy access to”, referring to the allotment of space on His very person by the Lord for them. While the Lord’s navel is the seat of Brahmā, Tirumaṭantai (Lakṣmī) is inseparably poised on the Lord’s winsome chest and Śiva takes shelter in the space allotted on the right side of the Lord’s body, in times of grave emergency, as a measure of safety.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the sixth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is easily approachable for periya pirAttiyAr who is exclusively dependent on him and for rudhra et al who are not exclusively dependent on him; such emperumAn’s simplicity is piercing my AthmA”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+avanudai – his  
+aruL – favour of union  
+peRum – getting  
+pOdhu – state  
+aridhu – is difficult;  
+a aruL allana – other than this favour, anything else which pacifies  
+aruLum alla – are not favours;  
+avan aruL – his favour  
+peRum aLavu – by the time of getting (to remain calm)  
+Avi – life  
+nillAdhu – won’t be able to sustain;
+
+(to not see the entities and spend our time)  
+mAlaiyum – evening time  
+adu pagal – is having day time which was destroyed;  
+nenjum – heart (which helps in loneliness)  
+kANEn – I don’t see it being helpful;  
+sivanodu – rudhra (who considers himself as lord)  
+piraman – brahmA (who has the fame of being the father of rudhra too)  
+vaN – having all auspicious qualities  
+thiru – being embodiment of unabated wealth  
+madandhai – without differentiating from lakshmI who is best among women  
+sEr – to be held as the auspicious abode  
+thiru – having the wealth of simplicity  
+Agam – divine form
+
+(being the object of our thoughts)  
+em Avi – my AthmA  
+Irum – piercing;  
+ini – even after the divine form which is the abode of everyone, is not helping  
+pugum idam – place of refuge  
+evam – which?  
+evam seygEnO – what favour can I (who is fully under his disposal) do (on my own)?  
+annaimIrgAL – Oh mothers! (who are trying to control me without knowing my urge)  
+Arukku – for whom (among you who do not care for this)  
+en sollugEn – how can I explain (to you who do not understand this)?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+It is difficult to get that favour of being in the state of union with him; other than this favour, anything else which pacifies is not considered as favour; I won’t be able to sustain my life by the time I get his favour; as the day time has gone, evening time has arrived; I don’t see my heart being helpful. My AthmA is pierced by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s divine form which is having the wealth of simplicity and is the auspicious abode for rudhra, brahmA and lakshmi who is having all auspicious qualities, who is the embodiment of unabated wealth and who is best among women; which is the place of refuge for me even after his divine form, which is the abode for  everyone, is not helping? What favour can I do on my own for me? Oh mothers! How can I explain this, to whom?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *avanudai …* – His mercy is desired by those who get it. Just as a
+  thirsty person who reaches a water distribution centre and does not
+  get water, it has become difficult for me to get him.
+
+When asked “Can you not sustain yourself with the sweet words of the relatives until you get his mercy?” she says,
+
+- *avvaruL allana aruLum alla* – As said in [mudhal thiruvandhAdhi
+  15](https://divyaprabandham.koyil.org/index.php/2017/06/mudhal-thiruvandhadhi-15/)
+  “*pallAr aruLum pazhudhu – nallAn aruL allAl*” (other than mercy of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
+  others’ mercy is of no use), it is like pouring fire on someone who is
+  thirsty. Not only will the mercy of others not be a remedy, it will
+  also end up causing more harm.
+
+When asked “When his mercy is guaranteed, why don’t you remain calm until you get it?” she says
+
+- *avan aruL peRum aLavu Avi nillAdhu* – I won’t be able to retain my
+  life by the time his mercy is attained. If I had a life which will
+  wait for sequential attainment of the goal, I can remain calm.
+- *adu pagal mAlaiyum nenjum kANEn* – The evening time which finished
+  the day time is seen now; I am not seeing my heart. Alternate
+  explanation – I am neither seeing the evening time nor the heart. That
+  is – as she thinks about the further torment later in the night, she
+  preferred the previously experienced evening time itself. While
+  travelling, if one gets lost of direction, one would say “even if we
+  meet with a thief, even if he takes away our wealth, at least we can
+  ask him directions” – similarly, she is preferring evening time over
+  the night time. Just as rAvaNa killed periya udaiyAr (jatAyu), who
+  could pacify sIthAp pirAtti, and left her with single-eyed,
+  singled-eared female demons, and stayed away, here evening time drove
+  out the day time and is leading her to the night. Hence she prefers
+  the evening time over the night time.
+  - *sivanodu piraman …* – She was reminded by
+    [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+    simplicity of giving his divine form xas the abode for pirAtti as
+    well as other dhEvathAs such as rudhra et al who are not solely
+    focussed on emperumAn, and that quality was killing her AthmA. The
+    form which is easily available for the one with skull in the hand
+    (rudhra) is difficult for me to attain!
+
+When asked “Why don’t you go away and sustain yourself?” she says,
+
+- *evam inip pugum idam* – Having lost the divine form which is commonly
+  available for everyone, where will I go and sustain myself? When his
+  form is not reached, can I sustain myself by holding on to the forms
+  of you all, who are giving me good advice?
+
+When asked “Can you not discuss with your friends and sustain?” she says,
+
+- *Arukku* – Just as speaking thamizh to telugu speakers, who is
+  qualified to hear my words? My friends with whom I would discuss, have
+  perished even before me.
+- *en sollugEn* – Even if I get some qualified listeners, what can I
+  tell them?
+- *annaimIrgAL* – The friends have perished, townspeople are not
+  interested, you, my mothers are only remaining here; can I tell you?
+  Or can I tell this to nithyasUris like feeding water to fish? Or shall
+  I tell this to brahmA et al who remain as said in [SrI bhagavath gIthA
+  16-14](http://githa.koyil.org/index.php/16-14/) ‘*ISvarOham’* (I am
+  the controller)?  Or shall I tell this to samsAris (materialistic
+  people) who are chasing worldly pleasures? Or shall I tell this to
+  those who have surrendered to an AchArya, attained true knowledge
+  about the self and remain firmly focussed on the principle of “we
+  cannot even cut a blade of grass to attain
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  \[he should only accept us on his own\]”? What can be said to whom?
+  There are no words to express; there is no one qualified to hear.
+</details>
 </details>
 </details>

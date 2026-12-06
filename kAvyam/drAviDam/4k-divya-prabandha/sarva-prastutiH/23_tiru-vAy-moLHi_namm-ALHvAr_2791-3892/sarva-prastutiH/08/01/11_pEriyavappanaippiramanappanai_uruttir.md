@@ -1,7 +1,6 @@
 +++
 title = "११ पॆरियवप्पनैप्पिरमनप्पनै उरुत्तिरनप्पनै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५७३ - ११</summary>
 
 पॆरियवप्पनैप्पिरमनप्पनै उरुत्तिरनप्पनै मुनिवर्कु  
@@ -204,5 +203,136 @@ Of illustrious sages like Sanaka and the Devas, one and all.
 This end-song epitomises the contents of this decad and avers that those who recite this decad will attain salvation, even though they have been immersed for ages in sensual pleasures, straying away from God-head.
 
 (Piramaṉ=Brahmā; Uruttiraṉ=Rudra)
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the end pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) summarizes what was explained in this decad and says “those who learn this decad will attain [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and be uplifted”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains “this decad will uplift the self” as the result.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+periya appanai – being the lord of all  
+piraman – for brahmA (who is the creator of all \[within a particular universe\])  
+appanai – being the creator
+
+(similarly)  
+uruththiran – for rudhra (who is the annihilator)  
+appanai – being the creator  
+munivarkku – for sages (such as sanaka et al who are very wise)  
+uriya appanai – being the distinguished lord  
+amarar – for (the remaining) dhEvas (celestial beings)  
+appanai – being the creator
+
+(in this manner)  
+ulagukku – for all worlds  
+Or – unique  
+thani appan thannai – being the primary lord  
+periya – huge  
+vaN – having wealth  
+kurugUr – being the leader of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org)  
+vaN – great benefactor (due to composing this prabandham)  
+satakOpan – nammAzhwAr  
+pENina – spoke with great desire  
+AyiraththuLLum – among the thousand pAsurams
+
+(due to revealing the qualities such as bhagavAn’s enjoyability etc)  
+uriya – apt  
+sol mAlai – having garland of words  
+ivai paththum – this decad  
+ivaRRAl – by these  
+thoNdIr – oh those who are addicted (to worldly pleasures)  
+nangatku – for us (who have focussed elsewhere since time immemorial)  
+uyyalAm – shall be uplifted.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is the lord of all, the creator of brahmA, creator of rudhra, the distinguished lord of the sages, creator of the dhEvas, and is the unique, primary lord for all words; the great benefactor [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who is the leader of AzhwArthirunagari which is having huge wealth, very desirously spoke about such emperumAn in this apt decad having garland of words, among thousand pAsurams; oh those who are addicted to worldly desires, we shall be uplifted with this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *periya appanai* –
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  is with nithya vibhUthi (spiritual realm) and leelA vibhUthi (material
+  realm).
+- *piraman appanai* – Creator of brahmA, lord of the fourteen layered
+  universe.
+- *uruththiran appanai* – The lord of such brahmA’s son, rudhra.
+- *munivarkku uriya appanai* – As sages starting with sanaka et al are
+  fully in brahma bhAvanai (focussed on bhagavAn), uriya indicates
+  emperumAn’s closeness to them.
+- *amarar appanai* – Creator of dhEvas.
+- *ulagukku Or thani appan thannai* – What is the need to individually
+  highlight his lordship over everyone? He is the singular lord of the
+  whole cosmos. It is said in [SrIvishNu
+  sahasranAmam](https://divyaprabandham.koyil.org/index.php/2018/10/srivishnu-sahasranamam-preface-part-5/)
+  “*bhUthAnAm yO’vyaya:pithA*” (the imperishable lord of all creatures).
+  So, why is [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
+  individually identifying his lordship? As someone who found treasure
+  will say “I found this, I found that” and so on, AzhwAr who had
+  unnecessary doubt in
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  intrinsic nature \[7th pAsuram\] and qualities \[4th pAsuram\], felt
+  totally lost and having found them again, he is joyfully revealing
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  greatness \[intrinsic nature\] individually. “*munivarkkuriya
+  appanai*” indicates emperumAn’s subservience towards his devotees
+  \[quality\].
+- *periya vaN kurugUr* – The reason for unnecessarily doubting when
+  emperumAn the protector delays and feeling blissful out of gratitude
+  \[when he manifests himself\] is due to having been born in this
+  dhivyadhESam.
+- *vaN satakOpan* – His generosity of composing this as a prabandham
+  \[thiruvAimozhi\], instead of just enjoying it in his own heart.
+- *pENina AyiraththuLLum uriya sol mAlai ivayiyum paththu* – The decad
+  where [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
+  explained how he desired for
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+- *uriya sol mAlai* – These pAsurams are aptly explaining bhagavAn’s
+  qualities unlike vEdham which retracted as in thaiththirIya upanishath
+  “*yathO vAchO nivarthanthE*” (the speech returned).
+- *ivaRRAl uyyalAm thoNdIr nangatkE* – For us who were facing away from
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  since time immemorial, being engaged in worldly pleasures, and
+  remained as said in thaiththirIya upanishath “*asannEva*” (he does not
+  exist), there is hope for redemption as said in thaiththirIya
+  upanishath “*santhamEnam*” (to exist).
+</details>
 </details>
 </details>

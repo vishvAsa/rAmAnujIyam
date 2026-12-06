@@ -234,4 +234,122 @@ sadA pa’ncAyudhIM bibhrat sa naH shrI ra'nganAyakaH ॥ –
 
 May Lord RanganAtha - who ever stands ready with five weapons on His arms, as if to demonstrate that He cannot bear any delay in offering protection to the devotee - grant us protection!
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the ninth pAsuram – [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother asks “what are you planning to do in the case of parAnkuSa nAyaki who is desiring for you and is suffering permanently, due to separation from you?”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother asks “You have the tools to protect others – what are your thoughts on her?”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+In the ninth pAsuram – When asked what was [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s suffering?, parAnkusa nAyaki’s mother explains that suffering in this pAsuram; It is also explained as parAnkuSa nAyaki’s mother asking [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) “What are you planning to do for her who is desiring to see your beautiful hand and the divine disc (in your hand), who did not even know sunrise or sunset and is desiring for you?”.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Ninth pAsuram – When [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother said “her daughter suffered”, she was asked “What type of suffering?”. She replies to that “She has suffered so much and there is nothing more to suffer further”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Due to lack of sleep, not having woken up from sound sleep with clear mind,
+
+patta pOdhu – sunset  
+ezhu pOdhu – sunrise  
+aRiyAL – she does not know  
+virai – fragrance  
+mattu – honey  
+alar – spread well  
+thaN thuzhAy – fresh thuLasi  
+ennum – says  
+sudar – radiant  
+vattam – round  
+vAy – mouth  
+nudhi – sharpness  
+nEmiyIr – Oh the one having sudharSana chakra!  
+numadhu – for you (who has the tool to eliminate hurdles and allow in close proximity)  
+ittam – thoughts  
+ivvEzhaikku – for this poor girl who is desirous  
+en kol – what?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) does not know sunset or sunrise (due to lack of sleep, and not having woken up from sound sleep with clear mind). She joyfully says “fresh thuLasi with well spread fragrance and honey”. Oh one who holds the radiant sudharSana chakra which has round mouth and sharpness! What are your (who has the tool to eliminate hurdles and allow in close proximity) thoughts for this poor girl who is desirous \[of attaining you\]?
+
+The inherent meaning is – is the sudharSana chakra present to sustain her or to finish her?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+- *sudar vatta vAy nudhi nEmiyIr* –  [periyavAchchAn
+  piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)
+  quotes [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)
+  saying “sudharSana chakra would keep away from those who like it and
+  finish them by showing its beauty; and it would finish those who hate
+  it by getting close to them and destroying them”.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *patta pOdhu ezhu pOdhu aRiyAL* – She does not know sunrise and
+  sunset. When asked if she knew anything,
+- *virai mattalar thaN thuzhAy ennum* – She would speak joyfully about
+  the thuLasi \[which
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  wearing\]; virai – what wonderful fragrance! mattu – what wonderful
+  honey! alar – what wonderful flower! thaN – what wonderful coolness!
+  and so on. She is saying as said in thiruvAimozhi 6.7.2 “*ummudaiya
+  pErum thArum ozhiya – aRiyAL*” (She would not know anything beyond
+  your name, garland etc).
+
+Hearing this [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) became too joyful and raised his sudharSana chakra thinking “\[finally\] there is someone who is so attached to me” \[In arumpadham, [bhagavath gIthA](http://githa.koyil.org/) SlOkams 7.18 “*udhArAs sarva EvaithE*” (all those approach me are generous – for letting me manifest my generosity towards them) and 7.19 “*bahunAm janmanAm … sa mahAthmA sa dhurlabha:*” (those who accept vAsudhEva as everything are great souls and are rare to find)\].
+
+- *sudar vatta vAy nudhi nEmiyIr* – Oh one who has radiant, round
+  mouthed, sharp sudharSana chakra in your hand! Why so much adjective
+  for the chakra (when in depressed mood)? Even more than parAnkuSa
+  nAyaki, her mother herself became attracted to the beautiful hand
+  holding the chakra and glorifies that with adjectives. Do you use the
+  same tool to finish both your devotees and others? AzhwAr himself said
+  in [thiruvAimozhi
+  1.7.1](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-7-1-piravith-thuyar/)
+  “*Azhippadai andhaNanai maRaviyai inRi manaththu vaippArE*” (without
+  forgetting, they keep that pure
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  (who holds the weapon named chakra) in their mind).
+  [AzhwArs](http://acharyas.koyil.org/index.php/azhwars/) are of the
+  nature that they melt on seeing emperumAn with his divine hand and
+  chakra.
+- *numadhu ittam en kol* – Are you planning to finish her like you
+  finished rAvaNa, hiraNya et al? Are you planning to let her enjoy the
+  beauty of the divine disc and the divine hand, just like nithyasUris?
+  Are you planning to make her forget about her own true nature and
+  about you (bhagavAn), and let her roam around like samsAris (worldly
+  people) taking care of their stomachs \[feeding it fully\] and wearing
+  nice clothes ? What are you thinking about her attaining her goal?
+- *ivvEzhaikkE* – What are you thinking about this girl who is
+  completely desirous to attain you?
+</details>
+</details>
 </details>

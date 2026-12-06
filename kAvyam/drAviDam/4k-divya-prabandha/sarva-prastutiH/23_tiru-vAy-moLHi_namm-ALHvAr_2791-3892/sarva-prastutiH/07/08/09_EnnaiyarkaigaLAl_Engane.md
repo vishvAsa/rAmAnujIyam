@@ -1,7 +1,6 @@
 +++
 title = "०९ ऎन्नइयर्कैगळाल् ऎङ्गने"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५३८ - ०९</summary>
 
 ऎन्नइयर्कैगळाल् ऎङ्गने निन्रिट्टाय्? ऎन्कण्णा\!  
@@ -163,5 +162,92 @@ Touch and smell to enjoying which the various organs contend.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The intricate glory of the Lord with its innumerable facets defies description and baffles scrutiny. The deeds performed by the vast multitude of His subjects, with the help of the bodies and limbs dowered on them by Lord, the senses five and their subtle bases, the elements from which they emanate, all these are directed and controlled by the Lord, standing within all things and beings; There is no end to such intricacies.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the ninth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) meditates upon [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) having gyAnEndhriyams (organs of knowledge), karmEndhriyam (organs of action) and pleasures such as Sabdha etc, as his wealth.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(manifesting your forms)  
+ennai – me  
+ALum – enslaving  
+kaNNA – Oh krishNa!
+
+(not being able to determine)  
+enna iyaRkaigaLAl – In which manner  
+ninRittAy – you mercifully remain?  
+thunnu – well seated (in the body)  
+kara saraNam mudhalAga – karmEndhriya and gyAnEndhria such as hands, feet etc  
+ellA uRuppum – all organs  
+unnu – to have the mind deeply engage with  
+suvai oLi URu oli nARRam – rasa (taste), rUpa (form), sparSa (touch), Sabdha (sound) and gandha (smell)  
+muRRum – all pleasures  
+nIyE – to be you only  
+unnai – you (who are the antharyAmi of them)  
+uNara uRil – if we set out to prove
+
+(as said in “*aNIyasAm aNIyAmsam*“)  
+nuNukkangaL – subtle aspects  
+ulappu – boundary  
+illai – not present.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh krishNa who enslaved me! In which manner, you mercifully remain? If we set out to prove that you are the organs such as karmEndhriya and gyAnEndhria such as hands, feet etc which are well seated in the body and all pleasures such as rasa, rUpa, sparSa, Sabdha and gandha which engage the mind deeply, there is no boundary for the subtle aspects.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *enna iyaRkaigaLAl enganE ninRittAy en kaNNA* – With what type of
+  nature and in what forms, do you remain? Oh krishNa who is obedient
+  towards me!
+- *thunnu …* – You are the controller for all the organs such as
+  karmEndhriyam and gyAnEndhriyam which are closely located, and for the
+  pleasures such as Sabdha etc which are meditated upon and desired for.
+- *unnai uNara uRil* – If we set out to know you.
+- *ulappu illai nuNukkangaLE* – There is no end for your greatness. As
+  said in “*aNIyAmsam* *aNIyasAm*” (one who is very subtle), AthmAs have
+  pervaded achith (insentient objects) everywhere, and
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  pervading both AthmAs and achith, in a subtle manner.
+</details>
 </details>
 </details>

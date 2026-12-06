@@ -221,4 +221,138 @@ ararRku mA pAvam viDa piccai pei gOpAlan kOL ari ERu anRi Ezh ulagum aruLAl I-pA
 
 SvAmi deshikan captures the gist of this pAsuram with the words 'bhava durita haram' - (duritam - sin; bhava - rudra; hara - to take away, remove) - He who removed rudra's great sin of brahmahatti doSham - mA pAvam viDa araRkup piccai pei gOpAla kOLari.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, AzhwAr says krishNa is the cause for anishta nivruththi (removal of unwanted aspects) and ishta prApthi (bestowing the desired aspects).
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction. periyavAchchAn piLLai nicely coins the question as asked by AzhwAr “Is ‘others being non-controllers (dependents)’ not obvious that it needs to be separately discussed and established?”.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Second pAsuram – When asked “Why are you saying ‘alladhu illai’ (there is no other controller)? Aren’t brahmA, rudhra et al also explained as controllers in some scriptures?”, AzhwAr says that when their situations are analysed one person gets his head cut off, and another person cut the head off; [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is the one who removed the defects of both of them and so you tell me if they are controllers or he is the controller?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mA – very big  
+pAvam – sin (against one’s own preceptor)  
+vida – to be erased  
+araRku – for rudhra  
+pichchai pey – one who offered alms  
+gOpAla kOL ari ERu – the lion amongst those who are born in cowherd clan  
+anRiyE – if not  
+Ezhulagum – all worlds  
+eepAvam seydhu – to be with eradicated (eliminated) sins  
+aruLAl – out of his compassion  
+aLippAr – one who protects (by fulfilling the desires)  
+Ar – who?  
+EpAvam – how sad!  
+paramE – become my responsibility (to establish the supremacy of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/))  
+E – showing dislike
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+AzhwAr asks “Who else can protect all the worlds out of compassion other than krishNa who is the lion amongst those are born in cowherd clan and the one who offered alms to rudhra to erase the effects of a very big sin?”. With dislike he says “How sad! It has become my responsibility (to establish the supremacy of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)) \[which is already well established\]”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *EpAvam* – “E!” indicates “O!” (alas!) – abundance of distress.
+- *EpAvam* – AzhwAr says “We are forced to explicitly speak about the
+  differences between diamond and dung”. He says “How sad! People have
+  become so foolish that we are forced to try and establish the
+  well-known supremacy of
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)“.
+- *paramE* – bharam – responsibility; Instead of enjoying the divine
+  auspicious qualities of
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
+  I am forced to explain his supremacy to others \[By definition, AzhwAr
+  means one who is immersed in
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  qualities etc and has less inclination towards instructing others – It
+  is only out of compassion to uplift others that they engage in
+  instructing others\].
+- *Ezhulagum* – While the residents of the seven worlds engage in
+  accumulating more and more sins,
+- *IpAvam seydhu* – to eradicate their sins
+
+Without the [jIvAthmAs](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) requesting [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) to help them,
+
+- *aruLAl* – out of his unconditional unsolicited grace
+- *aLippAr Ar* – Who will protect these souls? These sins can be
+  eradicated only by his grace and not by their self-effort or
+  atonement. When they try on their own, they will only end up
+  increasing the sins. Instead of saying “*aLippAn ivan*”
+  ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  the protector), AzhwAr is saying “Who will protect?” – this is to
+  convince them when they are situated in sathvam (goodness) so that
+  they would accept saying “Only the one about whom you are speaking
+  about” . This is explained in SrI rAmAyaNam uththara kANdam
+  “*pAvanssarvalOkanAm thvamEva*” (SrI rAma! You are the one capable of
+  removing the sins and purifying every one) and SrIvishNu purANam
+  1.22.19 “*nahi pAlana sAmarthyam ruthE*” (No one has the ability to
+  protect other than vishNu who is the supreme controller of everyone).
+  His helping everyone is well-known.
+- *mA pAvam vida* – to eradicate the great sin. “*Anaikkum thanakkuth
+  thakka vAdhamiRE*” (an elephant would have problem that matches its
+  size – this is to identify the nature of sins committed by great
+  personalities). In comparison with others, rudhra is distinct when it
+  comes to gyAnam (knowledge) and Sakthi (capability); But using such
+  knowledge and ability, he became a sinner by plucking the head of
+  brahmA who is the master of the (material) universe \[the universe
+  which is under his control – there are innumerable universes each one
+  having a brahmA as the leader\]. To be relieved of the great sin that
+  is identified in mathsya purANam “… *vAmAngushtanakAgrENa chinnam
+  thasya SirO mayA*” (Siva says – “the head of brahmA was plucked by me
+  using my left hand thumb finger nail”).
+- *araRkup pichchai pey gOpAla kOLari ERu* – Though rudhra is the
+  annihilator \[appointed by
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  with great authority/responsibility\], he committed a sin and still
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  rescued him from that situation during
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  incarnations in this mortal world.  gOpAla (krishNa as cow-herd boy)
+  term is used here to indicate that irrespective of the greatness of
+  these dhEvathAs and whatever humble form [SrIman
+  nArAyaNan](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  assumes, SrIman nArAyaNan is the only protector.
+- *gOpAla kOL ari ERu* – kOL – pride; kOL (extension of koL) – one who
+  overrules the detractors. The pride of being the leader of cow-herds
+  even though he is the leader of nithyasUris (eternally servitors in
+  paramapadham). Should we call those who get trapped in danger as
+  ISwara (controller) or should we call the one who rescues them from
+  such danger as ISwara?
+</details>
+</details>
 </details>

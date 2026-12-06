@@ -1,7 +1,6 @@
 +++
 title = "०९ मेवित्तॊऴुदुय् म्मिनीर्हळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२५२ - ०९</summary>
 
 मेवित् तॊऴुदुय्म्मि ऩीर्गळ्  
@@ -194,5 +193,111 @@ S
 वेदस्यामसि सूक्ति सन्नतिमा वाचा पठ स्वयं शुद्धां भक्तियुताश्च धूपकुसु र्दीश्च गन्नॊदक्कॆ । आराध्याच्युतमेव दास्यनिरताः केचिच्च योगान्विता
 
 ता॥ वेददल्लि पावनतमवाद सूक्तगळन्नु पठनमाडुत्त, शास्रोकरीत्या पुष्पधूप-दीप-चन्नन-तीर्धादि सकलोपकरण गळॊडनॆ बन्दु अच्युतनन्ने अनन्य प्रयोजनरागि आराधिसुव भागव तोत्तमरू अवन गुणानुभवदल्ले सक्तराद (योगनिष्ठराद) मुनिवररू ईग ई लोकदल्लि सर्वत्र तुम्बि इदारॆ. आदुदरि०द नीवुगळू अवरन्ने आश्रयिसि सेविसुत्त अवरन्तॆये भगवत्पावण्य दिन्द उद्बवितरागिरि
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the ninth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “This world is filled with those SrIvaishNavas who enjoy serving [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) and those SrIvaishNavas who sustain themselves by meditating upon bhagavAn’s qualities and cannot do anything beyond that; hence, you too being ananyaprayOjana (exclusively devoted without any ulterior motives) serve bhagavAn and be uplifted”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vEdham – in vEdham  
+punidham – very purifying, due to revealing [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s svarUpa (true nature), guNa (qualities) etc  
+irukkai – special hymns such as SrI purusha sUktha, SrI nArAyaNa anuvAka  
+nAvil – in the tongue  
+koNdu – reciting  
+gyAna vidhi – boundaries of the SAsthram which reveal gyAnam in the form of bhakthi  
+pizhaiyAmE – preserving
+
+(the materials used in worship such as)  
+pUvil – with flowers  
+pugaiyum – fragrance/incense smoke  
+viLakkum – lamp  
+sAndhamum – sandalwood paste  
+nIrum – water  
+malindhu – those who are having them completely \[as much as required\]  
+achchudhan thannai – sarvESvaran who never abandons \[his devotees\]  
+mEvi – being ananyaprayOjana  
+thozhum – approaching through servitude  
+adiyArum – servitors  
+pagavarum – sages who are immersed in meditating upon [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s qualities such as gyAnam (knowledge), Sakthi (strength) etc  
+mikkadhu – became filled with  
+ulagu – this world
+
+(this being the case)  
+mEvi – approaching them  
+thozhudhu – worshipping them  
+nIr – you all  
+uymmingaL – be uplifted.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+This world became filled the devotees of sarvESvaran who never abandons \[his devotees\], the  servitors and sages of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), who are ananyaprayOjanas who keep reciting in their tongues the special and very purifying hymns such as SrI purusha sUktha, SrI nArAyaNa anuvAka and are preserving the boundaries of the SAsthram which reveal gyAnam in the form of bhakthi, and are approaching him through servitude and are having flowers, fragrance/incense smoke, lamp, sandalwood paste and water completely. This being the case, you all be uplifted by approaching and worshipping them.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *mEvi …* – Become an ananyaprayOjana and be uplifted.
+- *vEdhap punidha irukkai nAvil koNdu* – Reciting the sacred hymns of
+  SrI purusha sUktham etc which reveal more about his true nature,
+  distinguished form and qualities rather than his wealth \[of spiritual
+  and material realm\].
+- *achchudhan thannai* –
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  of the nature that, even if they recite such hymns in their tongues
+  without their hearts’ intent, still he will consider them to be
+  reciting it heartily and will tell them as in SrI rAmAyaNam yudhdha
+  kANdam 8.3 “*na thyajEyam kathanchana*” (I will never abandon this
+  vibhIshaNa who approached me with friendship).
+- *gyAna vidhi pizhaiyAmE* – gyAnam indicates bhakthi which is a special
+  form of gyAnam. Not skipping any of the activities which are forced
+  upon oneself by their own devotion.
+- *pUvil* … – The world became filled with SrIVaishNavas who have
+  abundance of flower and incense and other materials which are used in
+  worship and will serve him constantly and who are unable to do
+  anything but \[constantly\] meditating upon
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  qualities. This world became filled with those who are like iLaiya
+  perumAL (lakshmaNa) (who follows emperumAn constantly and serves
+  SrIrAma) and SrI bharathAzhwAn (who remained outside ayOdhyA
+  constantly meditating upon SrIrAma); you too approach them, serve them
+  and be uplifted.
+</details>
 </details>
 </details>

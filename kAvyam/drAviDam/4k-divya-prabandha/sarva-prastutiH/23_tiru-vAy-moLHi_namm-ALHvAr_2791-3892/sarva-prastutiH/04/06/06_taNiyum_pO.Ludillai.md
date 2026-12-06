@@ -1,7 +1,6 @@
 +++
 title = "०६ तणियुम् पॊऴुदिल्लै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१८३ - ०६</summary>
 
 तणियुम् पॊऴुदिल्लै नीरणङ्गाडुदिर् अऩ्ऩैमीर्,  
@@ -201,5 +200,153 @@ The blue gem rare; no other remedy can work so well.
 \(ii\) Here is an anecdote to prove the efficacy of the dust from the holy feet of devotees, by way of removing the contamination from inferior deities. Two devout followers of Śrī Rāmānuja accompanied Akaḻaṅka nāṭṭāḷvāṉ, a prince, while going to some place. On the way, the Prince pointed to a jain temple with images of lion in front, and jokingly asked his followers to prostrate, saying that it was their favourite Viṣṇu temple. It was dark and they couldn’t clearly make out which temple it was but they took the Prince at his word and reverently prostrated in front of the temple. When, however, a little later, they came to know that it was a jain temple, the shock was too great for them and they fainted. It was only when Piḷḷai-uraṅkāvilli Tācar, a very intimate disciple of Śrī Rāmānuja, arrived on the spot and smeared them with the dust from his feet, that they recovered their consciousness and got up. (The greatness of Tācar has already been alluded to, in the notes under IV-6-2).
 
 \(iii\) Once, when Nañcīyar and his disciples were assembled in an enclosure, near the holy pavilion inside the temple of Lord Raṅganātha, this very theme of smearing the dust of holy men on the God-sick came up for discussion. One of the disciples wished to be enlightened as to how the foot-dust of the holy men is prescribed as the cure for a malady induced by the Lord Himself, instead of the very cause (the Lord) being also looked upon as the cure for the God-afflicted. The illustrious Preceptor elucidated that there are two distinct stages, namely, initial recovery through first-aid and then the Sovereign remedy. If buttermilk, the antidote for fits is not ready at hand, ginger-powder is applied to the patient’s nostrils, as a preliminary measure. The sprinkling of the dust of the holy men corresponds to the application of ginger-powder to the patient’s nostrils and when the patient recovers his breath somewhat, then the butter milk, the sovereign remedy, the beatific vision of Lord Kṛṣṇa (the Divine Charioteer, longed for, vide IV-6-1) will be administered.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In sixth pAsuram, [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friend says “If you set out to apply just the dust from the lotus feet of SrIvaishNavas, that will be the remedy; there is no other remedy for her disease”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friend says “By your constant engagement with these other dhEvathAs, her disease is only worsening and not improving; hence, you set out to apply the dust from the divine feet of bhAgavathas who are related to sarvESvara, who has distinguished forms”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Sixth pAsuram. [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friend says “These huge efforts are not required; knowing exactly what is said as “*thavaLap podi*” and starting to engage with that will cure her disease”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+annaimIr – Oh mothers!
+
+(since being the mother, ignoring my words considering “she is just a child”)  
+thaNiyum pozhudhu – break  
+inRi – without  
+nIr – you all  
+aNangAdudhir – engaging in worshipping this \[petty\] dhEvathA;  
+idhu – having this as the reason  
+piNiyum – her disease  
+perugum allAl – is only worsening  
+ozhiginRadhu illai – not getting cured;
+
+(now, remedy for withdrawal from such efforts)  
+maNiyin – more than a blue jewel  
+aNi – unsurpassed, distinguished  
+niRam – having complexion  
+mAyan – in the matters of krishNa who is an amazing personality  
+thamar – bhAgavathas who are well aware of their subordinate relationship with krishNa  
+adi nIRu – dust from the divine feet (which was explained as “*thavaLap podi*“)  
+koNdu aNiya – to apply on her  
+muyalin – if you try  
+i aNangukku – for this divine natured girl ([parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/))  
+maRRu – another remedy matching this one  
+illai kaNdIr – you would see that it does not exist
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh mothers! Without break you are all engaging in worshipping this \[petty\] dhEvathA; having that as the reason her disease is only worsening and not getting cured; if you try  to apply on her, dust from the divine feet of bhAgavathas who are well aware of their subordinate relationship with krishNa who is having unsurpassed distinguished complexion more than a blue jewel,you would see that there is no other matching remedy existing for this divine natured girl ([parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *thaNiyum …* – As there are those who would stop them from engaging in
+  the worship of such petty dhEvathA, and since they did not know when
+  they will be asked to stop, they continued their worship without a
+  break.
+- *piNiyum …* – With more engagement in the cause \[association with
+  other dhEvathA\], the effect \[disease\] also became worse.
+- *perugum idhu allAl* – Like an overflowing flood, the disease
+  worsened.
+  - *maNiyin …* – If you set out to apply the dust from the divine feet
+    of devotees of
+    [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+    who is having beautiful complexion as that of a blue jewel, is
+    amazing due to his qualities and activities. Since this is a mistake
+    which happened to the one who is born in viSishta (prapanna) kulam
+    (the clan of surrendered persons, which is most disciplined), we
+    suggested the atonement with great intent; but if you look at the
+    greatness of the process \[dust from the divine feet of
+    bhAgavathas\], just starting to pursue it in itself is sufficient.
+    kulaSEkara AzhwAr too said in perumAL thirumozhi 2.2 “*thoNdaradip
+    podi Ada nAm peRil gangai nIr kudaindhAdadum vEtkai ennAvadhE*”
+    (When we can bathe in the dust from the divine feet of devotees of
+    [SrIman
+    nArAyaNan](http://acharyas.koyil.org/index.php/sriman-narayanan/),
+    why    would we have the desire to bathe in gangA?). ahirbhudhnya
+    samhithA 37.27 and 37.28 “AnukUlyasya sankalpa: prAthikUlyasya
+    varjanam … ” (six aspects of SaraNAgathi are explained in these
+    SlOkams, the first two being – vowing to act favourably and
+    refraining from unfavourable acts) – for favourable aspects just
+    vowing to engage is sufficient \[here to accept the dust from the
+    divine feet of the devotees, just the vow is sufficient\], but for
+    unfavourable aspects, one must physically give those up.
+- *mAyan thamar adi nIRu koNdu* – Recollect piLLai uRangA villi dhAsar’s
+  remedy for his nephews vaNdar and soNdar when they were misled by the
+  king. That is – when agaLanga nAttAzhwAn mischievously showed vaNdar
+  and soNdar the lions placed on the towers of a jain temple and told
+  them “*thirumuRRam; thiruvadi thozhungOL*” (this is a divine abode of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/);
+  offer your obeisances), they believed him to be telling the truth and
+  at once offered obeisance. But soon they realized that it was a jain
+  temple and fell unconscious. Hearing about the situation, piLLai
+  uRangA villi dhAsar \[arrived there and\] applied the dust from his
+  divine feet on their heads and they regained consciousness.
+  \[nampiLLai says\] When nanjIyar was explaining this pAsuram in a
+  protected area near the thirukkottAram (store room) \[During dangerous
+  times, lectures are given in secluded/secret locations\], when this
+  line was explained by him, I asked “When the cause for the disease is
+  explained as
+  ‘*[thErppAganArkku](https://divyaprabandham.koyil.org/index.php/2017/03/thiruvaimozhi-4-6-1-thirpparai-yam/)‘*
+  (for krishNa, the charioteer), why is ‘*mAyan thamar adi nIRu koNdu
+  aNiya muyalin*‘ (if you try to apply the dust from the divine feet of
+  the devotees of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/))
+  explained as the remedy?”. He mercifully explained “When a person with
+  some disease cannot consume curd which is the medicine, he will first
+  be given dry ginger to prepare him and will then be given curd. Since,
+  when
+  “[*thErppAganArkku*](https://divyaprabandham.koyil.org/index.php/2017/03/thiruvaimozhi-4-6-1-thirpparai-yam/)”
+  was said, she could not bring emperumAn there, so initially, she is
+  pacified by applying the dust from the divine feet and will
+  subsequently be
+  shown [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)“.
+- *maNiyin …* – She became unconscious thinking about emperumAn’s
+  saundharyam (beauty), Seelam (simplicity) etc; you too bring the dust
+  from the lotus feet of the SrIvaishNavas who are captivated by
+  emperumAn’s beauty, simplicity etc., and try to give the remedy for
+  her. The disease will break into pieces; when the *podi* (dust) is
+  applied, the disease will be cured.
+- *maRRa* … – For [parAnkuSa
+  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) who is
+  distinguished to be cured only by this remedy, you try to apply only
+  this as the remedy.
+</details>
 </details>
 </details>

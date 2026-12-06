@@ -1,7 +1,6 @@
 +++
 title = "०४ कॊल्लैयॆन्बर् कॊलो?"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४१२ - ०४</summary>
 
 कॊल्लै यॆऩ्पर्गॊ लोकुणम्  
@@ -180,5 +179,149 @@ There are two ways of looking at the Nāyakī’s behaviour. Those who have unfl
 प्र। शॆल्वम् मल् कि-समृत्समृद्धियॊडनॆ, अर्व-अवनु, किड शयन माडिरुव, तिरुक्कोळूर -तिरुक्कोळूरिगे, मॆल्लिडै- कृशवाद मध्यवु, नुडङ्ग -बग्गि होगुवन्तॆ इरुव, इळर्मा- ऎळे हुल्लेकरुविगॆ समानॆयाद इवळु, कॆल्ल मेविन-होगलु सम्मतिसि होदळु, शिवाय् - दूषणवे स्वभाववाद बायियुळ्ळ, पॆण्णु कळ स्त्रीयरू, अयरि उळ्ळारुम्-पक्कद बीदियल्लिरुववरू, कॊ (इवळु) ऎल्लॆ यन्नु मारिहोदवळु, ऎस्टर्‌लो ऎन्दु दूषिसु वरो ? कुणम् मिक्कनळ् - गुणातिशयवुळ्ळवळु, ऎन्सर् कॊलो ऎन्दु स्तोत्रमाडुवरो ? ऎल्ले-अय्यो ! इदेनागुवुदो ? (ऎन्दु तायियु चिन्नाक्यानॆयागिदाळॆ.)
 
 ता॥ समृमृद्धियॊडनॆ अवनु शयनमाडिरुव तिरुक्कोळू रिगे नन्न कृश मध्यॆयाद कनैयु होगलु सम्मतिसि होगिदाळॆ, दूषिसुव स्वभाववुळ्ळ स्त्रीयरू पक्कद बीदियल्लि वासवागिरुववरू इवळु ऎल्लॆयन्नु मारिहोदवळु ऎन्दु निन्दिसुवरो, अथवा इवळु गुणातिशयवुळ्ळवळॆन्दु श्लाघिसुवरो ? अय्यो ! इदेनागुवुदो ? (ऎन्दु तायियु चिन्नाकानॆयागुत्ताळॆ).
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fourth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says “Seeing my daughter’s activities, will the quarrel-mouthed residents of our town and the near-by town and the other women condemn her by saying that she is lacking good qualities or praise her by saying that she is having auspicious qualities?”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says “She has decided to go to thirukkOLUr which is the abode of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who has unsurpassed opulence; what would the residents of the town speak of her?”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+selvam malgi – being the one who is having great wealth  
+avan – [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)  
+kidandha – mercifully resting  
+thiukkOLUrkkE – to thirukkOLUr  
+mel – slender  
+idai – waist  
+nudanga – to sway  
+iLa – young  
+mAn – my daughter who appears like a deer
+
+(ignoring her lack of strength and age)  
+sella – to go  
+mEvinaL – has her heart fixated;  
+sillai – being naturally quarrel-mouthed  
+vAy – having mouth  
+peNdugaL – women who are in close proximity  
+ayaRchEri – in the near-by town  
+uLLArum – the residents  
+kollai – crossed the limits  
+enbarkolO – would they condemn?  
+guNam mikkanaL – having great qualities (which induce us to greatly like her)  
+enbarkolO – would they praise?  
+ellE – alas!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+My young deer like daughter has her heart fixated, with her slender waist swaying, to go to thirukkOLUr where [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is having great wealth is mercifully resting; Would the naturally quarrel-mouthed women who are in close proximity and the residents of the near-by town condemn my daughter saying she crossed the limits or praise her saying she is having great qualities? Alas! \[Crying out in sorrow\]
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kollai enbarkolO* – Would they say that she crossed the limits
+  stepping out of the home, she performed a forbidden act, she acted
+  crossing the limits? kollai means acts which cross the limits.
+- *guNam mikkanaL enbarkolO* – Would they praise her saying she acted
+  like someone who is of great qualities?
+- *kollai enbarkolO guNam mikkanaL enbarkolO* – Would they say she
+  ignored the rules; or would they understand the truth and say that?
+  Would they say that her act is inapt based on certain rules and
+  regulations; or would they say that it is apt based on her taste and
+  the greatness of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)?
+  Would they stumble upon thinking about the rules of sAdhana (bhagavAn
+  as the only upAyam); or would they be clear understanding one’s true
+  nature? Would they see the nature of the upAyam and say this is not
+  correct; or would they see nature of the one who is attaining and what
+  one is attaining and say this is correct? When one thinks about one’s
+  nature of being totally dependent on bhagavAn, one cannot step out;
+  but if one meditates upon the goal which matches the true nature, one
+  cannot stop from going there. Would they censure her citing the rules;
+  or would they praise her seeing the statements which support divine
+  love? thArA \[wife of vAli\] said to iLaiya perumAL (lakshmaNa) “Why
+  are you who is detached, tormenting us who are attached to love?” as
+  in SrI rAmAyaNam kishkinthA kANdam 33.55 “*na kAma thanthrE thava
+  budhdhirasthi*“.
+- *sillai vAyp peNdugaL* – The women who keeps chattering. Those women
+  who consider that which happens due to the greatness of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  also as ordained rules. Only when something is done considering such
+  act as upAyam (means), it is bound by rules; when one is driven by the
+  qualities of emperumAn, rules will not apply.
+- *ayal chEri uLLArum* – (The chattering women from our town and other
+  women from nearby town) Those who who are totally different from the
+  residents of her town.
+- *ellE* – Indicates calling out those who were mentioned previously or
+  being amazed by the situation.
+- *selvam* … – She made his arrival as good as the insentient wealth.
+  She took a few steps and made the one who arrived before to become
+  insignificant when compared to her. She destroyed his nature. He gave
+  up paramapadham, vyUham (kshIrAbdhi – milky ocean) etc and is resting
+  here, only to help her \[but he has not done that so far\].
+- *selvam malgi avan kidandha thirukkOLUrkkE* – To thirukkOLUr where he
+  arrived to make it  abundantly opulent. Only when the leader engages
+  in protecting those who are to be protected, his opulence will shine
+  brightly.
+- *avan kidandha* – Instead of she waiting for his arrival, he is
+  waiting for her arrival – such is his nature.
+- *mel idai nudanga* – Does she at least know about her own nature well
+  even if she does not know about his nature? Her ignorance is common
+  \[both in her own case and his case\]! Had she known about her own
+  waist, would she even have started? Her mistake is due to her not
+  knowing about her own middle portion (waist) \[also indicates, her
+  lack of knowledge in nama: – that he is the means and we should not
+  try to reach him on our own\].
+- *mel idai nudanga* – To trouble her slender waist. If she sets out to
+  walk with such waist, should he not have arrived right across her?
+- *iLa mAn* – She is not matured enough to understand the dangers
+  enroute and her own nature!
+- *sella mEvinaLE* – Set out to go there. The attaining of the result is
+  neither in her hands nor in their \[mothers\] hands; it is in his
+  hands; in her side, she only has firm faith. Previously the mother
+  said “*pOnAL*” (she left) and here  she is saying “*pOkkilE
+  oruppattAL*” (set out to leave); how does this match? The mother says
+  “she has left” as soon as “she sets out to leave”.
+- *iLa mAn sella mEvinaL – kollai enbarkolO, guNam mikkanaL enbarkolO?*
+  – She has made up her mind; what do we achieve by questioning? Only if
+  she heard our good advice while she was here, she will bother about
+  the blame while going there. When she goes, she would only hear the
+  praises and will ignore the blames.
+</details>
 </details>
 </details>

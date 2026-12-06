@@ -1,7 +1,6 @@
 +++
 title = "+०९ मानेय् नोक्कुनल्लीर्"
 +++
-
 मानेय् नोक्कुनल्लीर्
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -74,5 +73,65 @@ title = "+०९ मानेय् नोक्कुनल्लीर्"
 <details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
 
 A frustrated Āḻvār turns his attention on yet another pilgrim centre, named Tiruvallavāḻ (in Kerala), the coveted communion with the Lord at Tirukkuṭantai not having materialised. Even so, he couldn’t get there, being obsessed with the fragrance wafted across from there along with the breeze, the musical drone of the bees humming in the orchards over there, the vedic chantings etc. Thus stranded, *en route*, the Āḻvār assumes the state of Nāyakī who speaks out her infatuation to her mates. Of course, it is all mental experience and no physical movement, as such, is involved.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+**Highlights from **[thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)**‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+
+In the ninth decad – Previously, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) desired to enjoy ArAvamudhAzhwAr in thirukkudandhai but could not interact with him as desired and hence became sorrowful saying “*innam uzhalvEnO*“. Even at this stage, there is no other rakshaka (protector) than [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), and there is no other enjoyable goal than dhivyadhESams which are mercifully and joyfully occupied by emperumAn. sarvESvaran who is mercifully residing in thiruvallavAzh which is infinitely  enjoyable and rich, appeared in AzhwAr’s divine heart. AzhwAr becoming overwhelmed in such emperumAn’s qualities etc, highlights the following aspects of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/):
+
+1.  thiruvallavAzh emperumAn’s unconditional lordship 2.  his benefactorship which is derived from his lordship 3.  the permanent nature of his benefactorship 4.  his togetherness with his devotees, which is a manifestation of his
+    favouring 5.  his eternal and infinite enjoyability 6.  his being an arthi (seeker) to favour his devotee 7.  his help for the needy 8.  his rich qualities (such as simplicity) which make him accept
+    everyone without any discrimination 9.  his having weapons which highlight his dominance 10. his distinguished relationship \[with everyone\]
+
+Meditating upon these aspects, being very engrossed in the experience of such sarvESvaran, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) considering [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s divine feet as the means for such experience, mercifully recites these pAsurams towards good-hearted people wondering if such experience is possible in his divine abode thiruvallavAzh which is very enjoyable and rich; here AzhwAr assumes the mood of a girl who united with her consort and then separated, asks her friends “can we enter the abode where he resides”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+
+Since [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) did not have his desire fulfilled even after going to thirukkudandhai,  he sets out to go to thiruvallavAzh. Just as he did not get his desire fulfilled, he became so grieved that he was unable to even reach there. He mercifully explains this experience through anyApadhESam (a different mood, as in the mood of a girl who is separated from her beloved in this case).
+
+In [thiruvAimozhi 5.3](https://divyaprabandham.koyil.org/index.php/2017/06/thiruvaimozhi-5-3-masaru-sodhi/) “*mAsaRu sOdhi*“, he set out to engage in madal, but withdrew from it thinking “it will cause disrepute to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)“; here, due to his restless state, he is entering every dhivyadhESam he sees; it is impossible to understand the cause for such state of [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/). There, he preserved emperumAn’s nature \[by not causing disrepute to him\]; here, AzhwAr is trying to preserve his own nature \[by visiting various dhivyadhESams, AzhwAr is sustaining himself\]; there, he wanted to embrace emperumAn’s divine form; here, as he engaged in his divine form, his restlessness took firm shape, and is desiring to serve him as said in nAchchiyAr thirumozhi 13.9 “*kommai mulaigaL idar thIrak kOvindhaRkOr kuRREval*” (to eliminate the suffering of my enlarged breasts, I should do confidential services to gOvindha). Right in the beginning it was explained that AzhwAr’s samSlEsham (union) with emperumAn is mAnasa anubhavam (internal experience); when this is the case, what does it mean when AzhwAr is going to thiruvallavAzh? What does it mean when the relatives of AzhwAr are stopping him? These are nothing but disturbances in his internal experience.
+
+A pirAtti (consort, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)) who is suffering due to first uniting and subsequently separating from [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), sets out to go to thiruvallavAzh disregarding her high family heritage etc. Hearing this, her friends come and advice her “this is not apt and will not match our stature” and try to withdraw her. parAnguSa nAyaki replies “What did I get by listening to you; the beautiful gardens, the southerly breeze which brings the fragrance from there, the sweet singing of the beetles which drank the honey and felt joyful, the vaidhika celebrations of the town, the entertainment in the town etc of the dhivyadhESam invite me constantly as you try to withdraw me; this being the case, what do I get by listening to you?”. Saying this she manifested her suffering to them and persuaded them and told them “I can enter thiruvallavAzh and interact with him as desired”.
+
+[nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) used to mercifully explain “I have this same experience”. After taking shelter at [bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/)‘s divine feet, once nanjIyar went to thirunArAyaNapuram and with great urge was returning to SrIrangam thinking “I wish to help during the uthsavam (festival)”. As he reached thirukkarambanUr (the other shore of kAvEri river), unexpectedly the river was flooded. He would say “I remained the whole night there, hearing the celebrations of SrIrangam from distance but unable to reach there and was greatly grieving”. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is calling out like the four sages who were born from brahmA’s mind who reached the entrance of SvEthadhvIpam (a divine island abode inside the material realm) but due to lacking qualification to enter, wait outside and grieve hearing the residents of the abode making noisy celebrations on seeing [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+
+Each pAsuram is discussed subsequently.
+
+- [pAsuram
+  1](https://divyaprabandham.koyil.org/index.php/2017/09/thiruvaimozhi-5-9-1-maney-nokku/)
+- [pAsuram
+  2](https://divyaprabandham.koyil.org/index.php/2017/09/thiruvaimozhi-5-9-2-enrukol/)
+- [pAsuram
+  3](https://divyaprabandham.koyil.org/index.php/2017/09/thiruvaimozhi-5-9-3-sudu-malark-kuzhaleer/)
+- [pAsuram
+  4](https://divyaprabandham.koyil.org/index.php/2017/09/thiruvaimozhi-5-9-4-nichchalum-thozhimirgal/)
+- [pAsuram
+  5](https://divyaprabandham.koyil.org/index.php/2017/09/thiruvaimozhi-5-9-5-nannalath-thozhimirgal/)
+- [pAsuram
+  6](https://divyaprabandham.koyil.org/index.php/2017/09/thiruvaimozhi-5-9-6-kanbadhu/)
+- [pAsuram
+  7](https://divyaprabandham.koyil.org/index.php/2017/09/thiruvaimozhi-5-9-7-padhangal-melani/)
+- [pAsuram
+  8](https://divyaprabandham.koyil.org/index.php/2017/09/thiruvaimozhi-5-9-8-nadorum-vidinriye/)
+- [pAsuram
+  9](https://divyaprabandham.koyil.org/index.php/2017/09/thiruvaimozhi-5-9-9-kazhal-valai/)
+- [pAsuram
+  10](https://divyaprabandham.koyil.org/index.php/2017/09/thiruvaimozhi-5-9-10-thol-arul/)
+- [pAsuram
+  11](https://divyaprabandham.koyil.org/index.php/2017/09/thiruvaimozhi-5-9-11-namangal-ayiram/)
 </details>
 </details>

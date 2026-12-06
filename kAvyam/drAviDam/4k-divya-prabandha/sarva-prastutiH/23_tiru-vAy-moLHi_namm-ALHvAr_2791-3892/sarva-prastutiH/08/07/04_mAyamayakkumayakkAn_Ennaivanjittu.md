@@ -1,7 +1,6 @@
 +++
 title = "०४ मायमयक्कुमयक्कान् ऎन्नैवञ्जित्तु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६३२ - ०४</summary>
 
 मायमयक्कुमयक्कान् ऎन्नैवञ्जित्तु  
@@ -158,5 +157,105 @@ A solid reality this is and not an illusion, as I did apprehend.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār is now quite clear in his mind, that the Lord is really regaling in his heart and avers that it is a matter beyond doubt. As a matter of fact, in His unbounded love for the Āḻvār, the immaculate Lord has set His dazzling feet, dispelling darkness and distress, inside the Āḻvār, keeping all the worlds spell-bound by this act of grace galore. Surely, He would not play ducks and drakes with His devotees and bewilder them, as He did in the case of the ungodly Duryodhana and others of his ilk.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fourth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “emperumAn, being with a form which cannot be easily seen even by the nithyasUris, being the apt lord who enslaved me as krishNa, the cowherd boy, will not bewilder me; there is no doubt that he entered in me and mercifully united with me”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Ayan – being obedient as one among the ignorant cowherd boys  
+amararkku – for (the knowledgeable) nithyasUris (eternal residents of paramapadham)  
+ari ERu – having unbounded supremacy  
+enadhu ammAn – my swAmy (lord, who manifested such supremacy and simplicity to me)  
+thEsam thigazhum – popular in the world  
+than – his  
+thiru – distinguished  
+aruL – mercy  
+seydhu – showering unconditionally  
+thanadhu – his distinguished  
+thUya – pure  
+sudar – very radiant  
+sOdhi – glowing divine form  
+en – in my  
+uL – inside heart  
+vaiththAn – (firmly) placed;
+
+(hence)  
+ennai – me (who does not know anyone other than him)  
+vanjiththu – deceived (as he would deceive the unfavourable ones)  
+mAya mayakku – amazing deceitful acts  
+mayakkAn – will not bewilder me
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+My swAmy being obedient as one among the ignorant cowherd boys and having unbounded supremacy for the nithyasUris, unconditionally showered his distinguished mercy which is popularly known in this world,  and placed his distinguished, pure, very radiantly glowing divine form inside my heart; he will not bewilder me by deceiving me with his amazing, deceitful acts.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *ennai vanjiththu mAya mayakku mayakkAn* – emperumAn as krishNa, told
+  the unfavourable ones such as dhuryOdhana et al “I won’t take up arms”
+  but took to arms; turned day into night and deceived them; but did he
+  do any such thing towards pANdavas? \[No\] Hence, he will not bewilder
+  me who fully exists for him, through his amazing, deceitful acts.
+
+When asked “What is the reason for your saying this?” AzhwAr says,
+
+- *Ayan amararkku ari ERu enadhu ammAn* – Though he is having supreme
+  greatness over nithyasUris, he, my ultimate well-wisher, incarnated as
+  krishNa and accepted my servitude; \[hence\] he will not bewilder me
+  with his deceitful acts.
+
+When asked “How did you get this benefit?” AzhwAr says,
+
+- *thEsam thigazhum than thiruvaruL seydhu – thUya sudarch chOdhith
+  thanadhu ennuL vaiththAn* – He arrived inside me and showered his
+  mercy, to be well known all over the world.
+- *than thiruvaruL* – The distinguished mercy which is seen only in him
+  and no one else. He placed his distinguished divine form which is
+  opposite to all defects, having great radiance and is in pure goodness
+  state, inside me. He manifested his divine form which manifests that
+  he is ananyasAdhya (not attained by the effort of anyone else) as said
+  in muNdaka upanishath 3.2.3 “*thasyaisha AthmA vivruNuthE thanUmsvAm*”
+  (bhagavAn shows his true form to those who are dear to him).
+</details>
 </details>
 </details>

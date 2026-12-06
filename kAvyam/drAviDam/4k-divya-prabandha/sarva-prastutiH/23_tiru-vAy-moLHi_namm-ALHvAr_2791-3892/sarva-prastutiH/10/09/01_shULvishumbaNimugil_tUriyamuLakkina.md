@@ -1,7 +1,6 @@
 +++
 title = "०१ शूळ्विशुम्बणिमुगिल् तूरियमुळक्किन"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८७१ - ०१</summary>
 
 शूळ्विशुम्बणिमुगिल् तूरियमुळक्किन  
@@ -175,5 +174,153 @@ The beneficent Nāraṇaṉ of undying fame.
 \(i\) This song describes the ecstatic manner in which even the inanimate clouds, which decorate the sprawling sky and the surging waves of the deep seas, came forward to greet the devotees of Lord Śrīman Nārāyaṇa of undying fame, during their ascent to the high Heavens. All the seven islands wore a festive appearance and their inhabitants, one and all, held, in their hands, their choicest gifts to be offered to these Heaven-bound souls.
 
 \(ii\) What a grand poetic imagery! When the clouds sang, the waves of the seas danced in accompaniment. It was all spontaneous, not made to order. When the Prince moves round, it is but meet that all those owing allegiance to the king should gieet the royal visitor.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the first pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains the joy in the immovable and movable entities due to the great love on seeing the SrIvaishNavas who are starting to ascend to thirunAdu (paramapadham).
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+en appan – being my distinguished relative  
+vAzh pugazh – having great qualities which bring joy  
+nAraNan thamarai – the devotees who are distinguished relatives of nArAyaNa  
+kaNdu ugandhu – becoming pleased on seeing  
+sUzh visumbu – in AkAsa (sky) which surrounds all areas  
+aNi mugil – the clouds which are gathered  
+thUriyam muzhakkina – made tumultuous sound of a musical instrument;  
+Azh kadal – the bottomless oceans  
+alai thirai – the rising tides  
+kai eduththu Adina – danced having as hands;  
+Ezh pozhilum – seven islands (of earth)  
+vaLam – wonderful objects in the form of gifts  
+Endhiya – presented.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Becoming pleased seeing the devotees who are distinguished relatives of nArAyaNa who is my distinguished relative and has great qualities which bring joy, the clouds which are gathered in the sky which surrounds all areas, made tumultuous sound of a musical instrument; the bottomless oceans danced having the rising tides as hands; the seven islands presented wonderful objects in the form of gifts.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *sUzh visumbu* – The sky which is spacious to surround the earth.
+- *aNi mugil* – The cloud which is an ornament \[for the sky\]; or the
+  cloud which is present all over the vast sky.
+- *thUriyam muzhakkina* – Made tumultuous sound of a musical instrument.
+- *sUzh visumbu …* – This resembled how the decorated gandharvas
+  (celestial beings) would beat the drums in huge maNdapams (halls); as
+  said in SrIvishNu purANam 5.3 “*mandham jagarjur jaladhA:*” (the
+  clouds gathered and made tumultuous sound), if this joy is due to
+  emperumAn’s arrival to carry him \[AthmA\], how joyful will the clouds
+  be when the AthmA leaves? Alternatively, this can also imply the joy
+  of the dhEvathAs such as indhra, varuNa, parjyanya et al who are the
+  abhimAnis (controller) of such cloud, ocean etc.
+- *Azh kadal …* – The deep ocean which can contain everything in it,
+  gave up its fear and raised the tides as its hands and danced
+  joyfully.
+- *Ezh pozhilum vaLam Endhiya* – The seven islands became new; can also
+  be explained as presenting gifts.
+
+When asked “On seeing whom, are all of these happening?” AzhwAr says,
+
+- *en appan* – One who is ultimately related to me. When he is naturally
+  connected to these SrIvaishNavas, everything which is related to him
+  should be enthused about them; just as all the citizens of the kingdom
+  need to be enthused about a journey of the prince of the kingdom.
+- *vAzh pugazh nAraNan* – sarvESvaran who has the auspicious qualities
+  which will uplift his devotees.
+
+When asked “Is this joy on seeing him?” AzhwAr says,
+
+- *avan thamaraik kaNdu* – Seeing his devotees.
+
+When asked “Are they being joyful in fear of bhagavAn’s questioning if they did not do so?” AzhwAr says,
+
+- *ugandhE* – Out of love.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+First pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains the joy in the immovable and movable entities due to the great love on seeing the SrIvaishNavas who are starting to ascend to thirunAdu (paramapadham).
+
+*sUzh visumbaNi mugil thUriyam muzhakkina*  
+*Azh kadal alai thirai kaiyeduththAdina  
+Ezh pozhilum vaLamEndhiya ennappan  
+vAzh pugazh nAraNan thamaraik kaNdugandhE*
+
+Becoming pleased seeing the devotees who are distinguished relatives of nArAyaNa who is my distinguished relative and has great qualities which bring joy, the clouds which are gathered in the sky which surrounds all areas, made tumultuous sound of a musical instrument; the bottomless oceans danced having the rising tides as hands; the seven islands presented wonderful objects in the form of gifts.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+मुदल् पासुरम्। अर्सिरादि मार्क्कत्तिल् सॆल्वदऱ्कु मुऱ्पट्टवर्गळाय् पूर्णमाग इऩिमैयाऩ सर्वेच्वरऩिऩ् अडियार्गळाऩ पागवदर्गळैक् कण्डु, असैयुम् मऱ्ऱुम् असैयाप् पॊरुळ्गळैयुडैय इन्द जगत्तिल् एऱ्पट्ट माऱ्ऱङ्गळै अरुळिच्चॆय्गिऱार्।
+
+*सूऴ् विसुम्बणि मुगिल् तूरियम् मुऴक्किऩ*  
+*आऴ् कडल् अलै तिरै कैयॆडुत्ताडिऩ*  
+*एऴ् पॊऴिलुम् वळमेन्दिय ऎऩ्ऩप्पऩ्*  
+*वाऴ् पुगऴ् नारणऩ् तमरैक् कण्डुगन्दे*
+
+ऎऩक्कु तऩित्तुवम् वाय्न्द पन्दुवाय् आऩन्दत्तै अळिक्कुम् कुणङ्गळै उडैय नारायणऩुक्कु तऩित्तुवम् वाय्न्द पन्दुक्कळाऩ अडियार्गळैक् कण्डु मगिऴ्न्दु ऎल्ला इडत्तिलुम् सूऴ्न्द आगासत्तिले तिरण्डिरुक्कुम् मेगङ्गळ् तूर्य कोषत्तैप् पण्णिऩ। आऴमाऩ कडल्गळ् अलैन्दु वरुगिऱ तिरैयै कैयाग ऎडुत्तु आडिऩ। एऴु तीवुगळुम् परिसु रूबमाऩ नल्ल वस्तुक्कळै एन्दिऩ।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+मॊदलनॆय पासुरम्-  
+आळ्वाररु अनेक श्रीवैष्णवरु तिरुनाडिगॆ (परमपदक्कॆ) एरुवुदन्नु कंडु अपार प्रीतियिंद , चलिसुव मत्तु चलिसद वस्तुगळिगॆ उंटाद अतीव हर्षवन्नु करुणॆयिंद विवरिसुत्तारॆ.  
+***शूऴ् विशुम्बणि मुगिल् तूरियम् मुऴक्किन,  
+आऴ् कडल् अलैतिरै कैऎडुत्ताडिन,  
+एऴ् पॊऴिलुम् वळमेन्दिय ऎन्नप्पन्,  
+वाऴ् पुगऴ् नारणन् तमरै क्कण्डुगन्दे ॥***  
+श्रीमन्नारयणर बंधुगळाद, नन्न विशिष्टवाद बंधुगळाद भक्तरन्नु नोडि आनंदगॊंडु , अवर श्रेष्ठ गुणगळु हर्षवन्नु तरुवंथद्दु. मोडगळु आकाशदल्लि ऎल्ला कडॆयू गुंपुगूडि , अवुगळु संगीत वाद्यगळ गलभॆय नादवन्नु हब्बिसिदवु. अत्यंत आळवागिरुव, तळवे इल्लद समुद्रगळु एरुत्तिरुव अलॆयन्ने तम्म कैगळागिसि नृत्यगैदवु. एळु द्वीपगळु विशेषवाद पारितोषकगळन्नु उडुगॊरॆयन्नागि नीडिदवु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**मॊदटि पाशुरमु- **तिरुनाडु (परमपदमु) नि अधिरोहिस्तुन्न श्रीवैष्णवुलनु चूसि चराचर तत्वालु पॊंदे संतोषान्नि आळ्वारु दयतो विवरिस्तुन्नारु.
+
+शूळ् विशुंबणि मुगिल्‌ तूरियं मुळक्किन  
+आळ् कडल्‌ अलै तिरै कै ऎडुत्तादिन  
+एळ् पॊळिळुं वाळमेंदिय ऎन्नप्पन्‌  
+वाळ् पुगळ् नारणन्‌ तमरै क्कंडुगंदे
+
+परमानंदान्निकलिगिंचे विशेष गुणमुलु उन्न ना नित्य बंधुवु नारायणुडु, आतडि विशेष बंधुवुलैन वारि भक्तुलनु चूसि संतोषिस्तुन्नारु. आकाशंलो अन्नि दिक्कुलनु कम्मिवेसिन मेघालु भयंकरमैन उरुमुलतो संगीत ध्वनुलु चेशायि; महासमुद्रालु ऎत्तैन अललनु तम चेतुलुगा चेसुकॊनि नाट्यमु चेशायि; 
+अद्भुतमैन वस्तुवुलनु बहुमतुल रूपंलो एडु द्वीपालु अंदिंचायि.
+</details>
 </details>
 </details>

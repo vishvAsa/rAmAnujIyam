@@ -1,7 +1,6 @@
 +++
 title = "०२ ऎन्नॆञ्जिनाल् नोक्किकाणीर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२७८ - ०२</summary>
 
 ऎऩ्नॆञ्जि ऩाल्नोक्किक् काणीर्  
@@ -182,5 +181,211 @@ The elders will not allow themselves to be bamboozled by the Nāyakī and they i
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
 ता॥ (जननियरे !) नन्नन्नु कुरितु नीवु कोपमाडदॆ नन्न भावगळुळ्ळ मनस्सिनिन्द चॆन्नागि परिशीलिसि नोडिरि. नम्म तिरुक्कु इडि नम्बियन्नु नानु कण्डमेलॆ अवन यज्योपवीतवू, मकर कुण्डलगळू, श्रीवत्सलाञ्छनवू, सकल दिव्याभरणगळू, चतुर्बाहु गळू, नन्नन्ने अनुसरिसि बन्दु ऎल्लॆल्लियू नन्न मुन्दॆ निन्तिरुवुवु (हीगिरुवल्लि नीवु नन्न मेलॆ कोपमाडबहुदे ?)
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the second pAsuram, [parAguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “nambi’s natural beauty in his divine chest and divine shoulders and his divine ornaments, surround me and torment me”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ennai – me  
+muniyAdhE – instead of ordering  
+en nenjinAl – (unlike your heart which does not transform even after enjoying him) through my heart (which is emotionally attached to him)  
+nOkki – experience  
+kANIr – see;  
+then – in south direction  
+nan – nice  
+sOlai – having garden  
+thirukkuRungudi – in thirukkuRungudi  
+nambiyai – nambi (complete with all auspicious qualities)
+
+(by his grace)  
+nAn – I  
+kaNda pin – after seeing  
+minnum – (matching his form) revealing (his splendour)  
+nUlum – divine yagyOpavIdham (sacred thread)  
+kuNdalamum – his divine ear rings (which are swaying in both ears)  
+mArbil – in the (distinguished) divine chest  
+thiru – inseparable ornament  
+maRuvum – SrIvathsa (molehill)  
+mannu – fixed permanently  
+pUNum – various ornaments
+
+(those which can bestow all four goals \[dharma, artha, kAma, mOksha\])  
+nAngu – four  
+thOLum – divine shoulders  
+engum – wherever I go  
+vandhu – following me  
+ninRidum – stood
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Instead of ordering me you should experience nambi through my heart and see; after seeing nambi in thirukkuRungudi which is located in south direction and  is having nice garden \[around it\], his divine yagyOpavIdham which reveals his splendour, his divine ear rings, the inseparable ornament in his chest named SrIvathsa, various other ornaments which are permanently fixed and his four divine shoulders are following me and stand with me where I go.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *en nenjinAl …* – The mothers say “we too have enjoyed nambi, yet have
+  not lost our sthrIthvam (femininity)” and parAnguSa nAyaki replies,
+- *en nenjinAl nOkkik kANIr* – Can you borrow my heart and see through
+  it? If you did that, you will scold yourself instead of scolding me.
+- *ennai* – \[after seeing through my heart\] You will scold yourself
+  saying “Have we been scolding her all these days!”.
+- *muniyAdhE* – As said in periya thirumozhi 8.2.9 “*kaNapuram kai
+  thozhum piLLaiyaip piLLai enRu eNNap peRuvarE*” (a child who worships
+  thirukkaNNapuram sourirAjap perumAL, even if it is one’s own child, it
+  should be revered instead of being treated like a small child), only
+  due to considering her to be our child, we scolded her instead of
+  seeing her condition and will scold yourself subsequently.
+- *en nenjinAl nOkkik kANIr* – As said in mahAbhAratham udhyOka parvam
+  68.5 “*bhakthyA SAsthrathvEdhmi janArdhanam*” (With devotion, I learn
+  about krishNa through SAsthram) – dhrutharAshtra asked sanjaya “While
+  both of us learned SAsthram together, how are you so distinguished
+  that I have to learn these from you \[again\]”, sanjaya said “Hear the
+  difference now” – “*mAyAm nasEvE*” – I am not deceptive. Since he is
+  highlighting the fault of the king and the greatness of the self he
+  says “*bhadhram thE*” (let there be auspiciousness for you).
+  “*navrudhAdharmamAcharE*” – I never engage in useless activities.
+  “*SudhdhabhAvamgatha:*” – my mind, speech and actions are always in
+  harmony. “*bhakthyA*” – I did not learn SAsthram word-by-word to learn
+  about bhagavAn, but learned about him through SAsthram accompanied by
+  my devotion – so said sanjaya. “*nAbhijAnAsi kESavam*” – for those who
+  think they can learn on their own, they will not be able to know about
+  him. Hence, you too try to know him through my heart.
+- *thennan* … – Just as the ornaments were for nambi’s form, the garden
+  is for the town. Explained as nice (nan) garden in south (then)
+  direction; alternative explanation – as said in periyAzhwAr thirumozhi
+  4.2.7 “*thennan koNdAdum*” (glorified by the great pANdiya king named
+  “*thennan*“), thirukkuRungudi which is praised by king thennan.
+- *nAn kaNda pin* – After I, who know about the combination of divine
+  ornaments and the distinguished nature of the garden, have seen him.
+- *minnu nUlum* – The divine sacred thread which appears like a
+  lightning amidst a cloud.
+- *kuNdalamum* – The ear ring which appears like a twist of the
+  lightning which struck; and the divine SrIvathsa mole on the chest
+  which makes one desirous to ward off evil eye on seeing it at once.
+- *mannu pUNum* – The divine ornaments which are never taken off even
+  while embracing his divine consorts. That is, they are naturally very
+  enjoyable.
+- *nAngu thOLum* – The divine four shoulders which appear like ornaments
+  for the ornaments which decorate
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and
+  those which appear like branches of kalpaka tharu (celestial desire
+  fulfilling tree). As said in SrI rAmAyaNam kishkinthA kANdam 3.15
+  “*sarvabhUshaNa bhUshArhA:*” (the shoulders which bring about beauty
+  for the ornaments which are worn by him).
+- *vandhu engum ninRidumE* – Even when I step aside thinking “I will
+  obey your good advice”, they come around and follow me there too. As
+  said in SrI rAmAyaNam AraNya kANdam 39.14 “*vrukshE vrukshE paSyAmi*”
+  (mArIcha says to rAvaNa – I am seeing SrI rAma in every tree), for
+  both favourable persons
+  \[[AzhwArs](http://acharyas.koyil.org/index.php/azhwars/) et al\] and
+  unfavourable persons \[asuras et al\], it is the same result \[both
+  are seeing
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  everywhere – while the devotees see him everywhere due to overwhelming
+  love towards him, others see him everywhere due to fear\]. You tell
+  me, where will I go now?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Second pAsuram. [parAguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “nambi’s natural beauty in his divine chest and divine shoulders and his divine ornaments, surround me and torment me”.
+
+*en nenjinAl nOkkik kANIr ennai muniyAdhE*  
+*thennan sOlaith thirukkuRungudi nambiyai nAn kaNda pin*  
+*minnu nUlum kuNdalamum mArbil thirumaRuvum*  
+*mannu pUNum nAngu thOLum vandhengum ninRidumE*
+
+Instead of ordering me you should experience nambi through my heart and see; after seeing nambi in thirukkuRungudi which is located in south direction and  is having nice garden \[around it\], his divine yagyOpavIdham which reveals his splendour, his divine ear rings, the inseparable ornament in his chest named SrIvathsa, various other ornaments which are permanently fixed and his four divine shoulders are following me and stand with me where I go.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+द्वितीय पासुरम् में, पराङ्कुश नायिका कहती है —’हमारे प्रिय प्रभु ‘नम्बि’ के पावन वक्षस्थल और उनके अलौकिक दिव्य कंधों की वह स्वाभाविक, नैसर्गिक सुंदरता तथा उन पर सुशोभित दिव्य आभूषण, मुझे चारों ओर से घेरकर मेरे भीतर विरह की अग्नि प्रज्वलित कर रहे हैं और मुझे निरंतर व्याकुल (उद्वेलित) कर रहे हैं।’
+
+**द्वितीय पासुरम –**
+
+*ऎन् नॆञ्जिनाल् नोक्किक् काणीर् ऎन्नै मुनियादे  
+तॆन्नन् सोलैत् तिरुक्कुऱुङ्गुडि नम्बियै नान् कण्ड पिन्  
+मिन्नु नूलुम् कुण्डलमुम् मार्बिल् तिरुमऱुवुम्  
+मन्नु पूणुम् नान्गु तोळुम् वन्दॆङ्गुम् निन्ऱिडुमे*
+
+हे मेरी माताओं! मुझ पर इस प्रकार अधिकार जताने और क्रोध करने के स्थान पर, आपको एक बार मेरे इस व्याकुल हृदय की अनुभूति से उस ‘नम्बि’ के सौंदर्य को साक्षात देखना और अनुभव करना चाहिए। जब से मैंने दक्षिण दिशा में स्थित, सुरम्य एवं चित्ताकर्षक उपवनों (बागों) से घिरे उस पावन धाम ‘तिरुक्कुऱुङ्गुडि’ के परम सुंदर प्रभु ‘नम्बि’ के दर्शन किया है, तब से उनकी छवि मुझ पर छा गई है। उनके असीम वैभव को प्रकट करता उनका वह जाज्वल्यमान दिव्य ‘यज्ञोपवीत’ (जनेऊ), उनके कानों में झिलमिलाते अलौकिक कुंडल, उनके वक्षस्थल पर सदैव विराजमान रहने वाला उनका अनन्य आभूषण ‘श्रीवत्स’ चिह्न, उनके विग्रह पर नित्य सुशोभित अन्य समस्त आभूषण और उनकी वे चार विशाल, प्रतापी भुजाएँ… अब मेरा पीछा ही नहीं छोड़तीं। मैं जहाँ भी जाती हूँ, उनकी यह अनुपम और मनमोहक छवि साया बनकर मेरे साथ चलती है और मेरे सम्मुख आकर खड़ी हो जाती है।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+इरण्डाम् पासुरम्। नम्बियुडैय ऒप्पऩै अऴगुम्, तोळुम् ऎल्लाविडत्तिलुम् वन्दु निऩ्ऱु अऩुबवत्तुक्कु विषयमागिऱदु ऎऩ्गिऱाळ्।
+
+*ऎऩ् नॆञ्जिऩाल् नोक्किक् काणीर् ऎऩ्ऩै मुऩियादे*  
+*तॆऩ्ऩऩ् सोलैत् तिरुक्कुऱुङ्गुडि नम्बियै नाऩ् कण्ड पिऩ्*  
+*मिऩ्ऩु नूलुम् कुण्डलमुम् मार्बिल् तिरुमऱुवुम्*  
+*मऩ्ऩु पूणुम् नाऩ्गु तोळुम् वन्दॆङ्गुम् निऩ्ऱिडुमे*
+
+ऎऩ्ऩै आणैयिडामल् ऎऩ् नॆञ्जिऩाले अऩुबवित्तुप् पारुङ्गळ्। तॆऱ्कुत् तिक्किले अऴगाऩ सोलैयैयुडैय तिरुक्कुऱुङ्गुडियिल् नम्बियै नाऩ् कण्डबिऩ्बु ऒळिविडुम् तिरुयज्ञोबवीदमुम्, तिरुमगर कुण्डलङ्गळुम्, तिरुमार्बिल् आबरणमाऩ श्रीवत्समुम्, ऎप्पॊऴुदुम् कऴऱ्ऱाद आबरणङ्गळुम् नाऩ्गु तिरुत्तोळ्गळुम् नाऩ् पोगुमिडमॆल्लाम् वन्दु निऱ्किऩ्ऱऩ।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**पासुरम् 2:**  
+परांकुश नायकियु हेळुत्ताळॆ ” नंबिय दिव्य सहजरूपवु अवर दिव्य ऎदॆ, दिव्य भुजगळल्लि मत्तु दिव्य आभरणगळल्लिदॆ. अवुगळॆल्ला नन्नन्नु सुत्तुवरॆदु हिंसिसुत्तिदॆ”.  
+  
+***ऎन्नॆञ्जिनाल् नोक्किक्काणीर् ऎन्नै मुनियादे  
+तॆन्नन्‍शोलै त्तिरुक्कुऱुङ्गुडि नम्बियै नान् कण्डपिन्  
+मिन्नु नूलुम् कुण्डलमुम् मार्बिल् तिरुमऱुवुम्  
+मन्नु पूणुम् नान्गुतोळुम् वन्दॆङ्गुम् निन्‍ऱिडुमे॥***  
+  
+ननगॆ अप्पणॆ कॊडुवुदर बदलागि नीवु नन्न हृदयदल्लिरुव नंबियन्नु नोडि अनुभविसबेकु. दक्षिण दिक्किनल्लिरुव , सुंदर उद्यानवनदिंद कूडिद तिरुक्कुरुंगुडियल्लिरुव नंबियन्नु नोडिद मेलॆ , अवर वैभववन्नु तोरिसुव दिव्य यज्ञोपवीतम्, अवर दिव्य किविय कुंडलगळु, अवर ऎदॆय मेलिरुव बेर्पडिसलागद श्रीवत्स, मत्तु इतरॆ निरंतरवागि जोडिसिद आभरणगळु मत्तु अवर नाल्कु दिव्य भुजगळु नानु ऎल्ले होदरू नन्नन्नु हिंबालिसि नानु निंत कडॆ कूडिये निल्लुत्तवॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**रॆंडव पाशुरमु-**  “दिव्य वक्षस्थलमु, दिव्य भुजालु, दिव्याभरणाललो अतडि (नंबि) सौंदर्यमु नन्नु कम्मिवेसि वेदिंचेस्तुंदि” अनि परांगुश नायकि चॆबुतुंदि.
+
+ऎन्नॆंजिनाल्‌ नोक्कि क्काणीर् ऎन्नै मुनियादे  
+तॆन्नन् शोलै त्तिरुक्कुऱुंगुडि नम्बियै नान् कंड पिन्  
+मिन्नुं नूलुं कुंडलमुं मार्बिल्‌ तिरुमऱुवुं  
+मन्नु पूणुं नांगु तोळुं वंदॆंगुं निन्ऱिडुमे (2)
+
+नन्नु आज्ञापिंचेंदुकु बदुलु, नीवु ना मनस्सुतो नंबिनि दर्शिंचि अनुभविंचालि; दक्षिण दिक्कुलो चुट्टू चक्कनि उद्यानवनमुलतो  उन्न तिरुक्कुरुंगुडिलो वासमुन्न नंबिनि  चूसिन तरुवात, अतडि वैभवानिकि प्रतीक अयिन यज्ञोपवीतमु, अतडि दिव्य कर्णाभरणमुलु, अतडि दिव्य वक्ष स्थलमुलो स्थिरमै ऎन्नडू विडदीयरानि आभरणमैन श्रीवत्समु, अतडिनि विडुवनि अनेक दिव्य आभरणालु मरियु अतडि दिव्य चतुर्भुजमुलु नन्नु अनुसरिस्तुन्नायि, नेनु वॆळ्ळे चोटिकि नातो वच्चि नातोने उंटुन्नायि..
+</details>
 </details>
 </details>

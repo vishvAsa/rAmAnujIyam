@@ -1,7 +1,6 @@
 +++
 title = "०४ अरणमावर् अऱ्ऱकालैक्कु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६७६ - ०४</summary>
 
 अरणमावर् अऱ्ऱकालैक्कु ऎन्रॆन्रमैक्कप्पट्टार्  
@@ -171,5 +170,133 @@ In North Maturai born, for our salvation lies therein alone.
 \(i\) Even those, who are currently well off, apprehend the possibility of lean days overtaking them and, therefore, lean, right from now, on some one in whom they have great confidence. But that very person, looked upon as their prospective saviour and pampered heavily, miserably lets them down, at the crucial moment. In Taittirīya Saṃhitā, First Kāṇḍa, fifth praśna, it is said that, in an encounter with the Asuras, the Devas once attained victory. Apprehending, however, the probability of their suffering defeat, in their next encounter with the Asuras, the Devas deposited with ‘Agni’ (Fire-God) their choicest wealth, as a stand-by, to fall back upon, during those dark days of defeat. The Fire-God, however, appropriated all that wealth unto himself and deserted them. Actually, those persons who are chosen as our prospective guardians and unto whom we entrust all our precious hoardings, knock them off, as if it was but a repayment of the debt we owed them earlier. Even assuming that the person, in whom we pin such a robust faith, is one of great integrity and, therefore, highly dependable, it is just possible that he suddenly passes away and leaves us in the lurch, at the crucial moment, dreaded by us so much.
 
 \(ii\) Did not Śrī Rāma chide Lakṣmaṇa that the latter would do well to recount Bharatā’s greatness, any length of time, much to his (Rāma’s) delectation but desist from indulging in a tirade against Kaikeyi? Even so, the Āḻvār says that we will do well to meditate on the great qualities of the Lord, instead of wasting our breath in denouncing the ungrateful men of the world. There is no greater good than such sweet contemplation of the Lord, who bestows on us, the eternal reward of Heaven for the mere submission of ours to Him, “I belong to You, I am Yours”. On the other hand, the result achieved by hanging on to others will hardly be commensurate with the effort put in by the supplicant.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fourth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Even after considering ‘these people will protect us during dangers’, giving them wealth etc and be surrendered to them for a long time, they would abandon us during dangerous times; hence you surrender unto [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), the Apathsaka (companion during dangerous times) would himself mercifully incarnate \[to protect us\] even when we have not surrendered unto him”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+aRRa kAlaikku – for the times when we have no means (help)  
+araNam Avar – being the refuge  
+enRu enRu – thinking like this repeatedly  
+amaikkap pattAr – those who were captivated by offering wealth etc  
+iraNam – debt  
+koNda – like those who had  
+theppar Avar – will leave;  
+inRi ittAlum – even if we don’t consider  
+ahdhE – their non-helping nature is well established;  
+varuNiththu – highlighting their ungrateful nature  
+ennE – what is the use?  
+vada madhurai – in northern mathurA  
+piRandhavan – the one who is born, his  
+vaN – causeless favour  
+pugazhE – qualities such as Seela (simplicity), saulabhya (easy approachability) etc  
+saraN – refuge  
+enRu – thinking as  
+uyya – being uplifted  
+pOgal allAl – instead of doing
+
+(other)  
+sadhir – activity  
+illai – not present.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Those who were repeatedly thought to be the refuge for the times when we have no means and those who were captivated by offering wealth etc will leave us like those who owe us something. Their non-helping nature is well established even if we don’t consider that; what is the use in highlighting their ungrateful nature? Instead of being uplifted by thinking about the qualities such as Seela (simplicity), saulabhya (easy approachability) etc which are causeless favours of the one who was born in northen mathurA, no other activity is present.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *aRRa kAlaikku araNam Avar enRu enRu amaikkap pattAr* – Considering
+  deeply that there should be someone as protector for the times when we
+  have no help, during good times, offering something, surrendering unto
+  them and holding them as refuge. Those who were prepared as help in
+  this manner.
+
+When asked “How would those who were captivated by wealth etc, help us in dangerous times?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says,
+
+- *iraNam koNda theppar Avar* – Not only would they be ungrateful to the
+  one who did all of these, they would consider having received what is
+  rightful for them, and would feel angry for the days when that person
+  was unable to offer something – such lowly persons who accepted
+  whatever was offered to them. theppar – thapra – chapra.
+- *inRi ittAlum ahdhE* – Even if we don’t offer something and surrender
+  unto them, when there is danger, we will find many who would abandon
+  us. There is no use in surrendering unto those who would abandon us in
+  dangerous times. Alternative explanation – in this manner, if the one
+  who offered thought “here is a protector for us” and surrendered unto
+  that person, and that if that person could die in the meantime, we
+  will end up with the same result.
+- *varuNiththu ennE* –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
+  “What is the use of explaining this?” being disgusted with those who
+  harm the ones who first helped them. \[perumAL’s (SrI rAma) reaction
+  to iLaiya perumAL (lakshamaNa) getting angry on kaikEyi is explained
+  here\] SrI rAmAyaNam ayOdhyA kANdam 71.10 “*Athma kAmA sadhA chaNdI
+  krOdhanA prAgya mAni nI*” (iLaiya perumAL blamed kaikEyi along the
+  lines of SrI bharathAzhwAn blaming her to be self centered and cruel);
+  perumAL said “Come on son! You are talking about our middle mother in
+  this manner”; as said in SrI rAmAyaNam AraNya kANdam 16.37 “*na thEmbA
+  madhya mAthAtha karhithavyA kathanchana*” (Son, you cannot degrade
+  your middle mother like this) – you should not speak like this about
+  your mother. *thAmEva* (Only those) – You should only apply the well
+  known remedy. “*ikshvAku nAthasya bharathasya*” (ikshvAku clan’s king
+  bharatha’s) – father has died; bharatha is the leader of this clan,
+  who would properly maintain the kingdom which we have abandoned.
+  “*bharathasya kathAm kuru”* (speak about bharatha) – speak those words
+  which will melt our tongue. Hence, what is the use of speaking about
+  those who consider the favourable acts of an individual to be harmful?
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Even if you don’t offer anything, there is someone who comes forward and helps when there is a need; you surrender unto him and be protected!”
+
+- *vada madhurai …* – Instead of considering that the auspicious
+  qualities such as sauSeelya, saulabhya etc of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  incarnated himself in SrI mathurA for the protection of everyone when
+  no one went and requested him to do so, and being uplifted.
+- *illai kaNdIr sadhirE* – \[Other acts/means\] Involving too much
+  effort with very little benefit – inferior; where there is less effort
+  and best benefit – that is best. Saying “*namO*” (SaraNAgathi) is the
+  effort \[means\]; “*samankoL vIdu*” (attaining SrIvaikuNtam) is the
+  benefit.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०४ पुळिङ्गुडिक्किडन्दु वरगुणमङ्गैयिरुन्दु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६८७ - ०४</summary>
 
 पुळिङ्गुडिक्किडन्दु वरगुणमङ्गैयिरुन्दु वैगुन्दत्तुळ्निन्रु  
@@ -207,5 +206,156 @@ That entwines the dark cloud, laden with limpid water.
 Having endowed the Āḻvār with clarity of thought, shorn of doubt, discrepancy and deviation (8-8) and kindled in him God-love of rare magnitude, the Lord is now nestling round him in various postures, eager to get hold of him at the pinnacle of his devotion (parama Bhakti). The Lord is in the same predicament, as one, with pinching hunger, moving impatiently, in and around the kitchen where food is being cooked, vide aphorism 177 of ‘Ācārya Hṛdayam’.
 
 \(ii\) It will certainly astound the denizens of the three worlds when they see that the Lord has responded to the entreaties of the Āḻvār and come out of His repose; the Āḻvār and the fellow-devotees will bubble with joy and dance, on seeing the Lord’s bewitching smiles from His radiant, red lips.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fourth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Just as you have presented yourself in dhivyadhESams starting with thiruppuLingudi, kindly fulfil my other desires too”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+puLingudi – in thiruppuLingudi  
+kidandhu – resting  
+varaguNamangai – in thiruvaraguNamangai  
+irundhu – sitting  
+vaigundhaththuL – in SrIvaikuNtam  
+ninRu – standing  
+theLindha – having clarity (that these are done for us)  
+en – my  
+sindhai agam – standing in my heart  
+kazhiyAdhE – without leaving
+
+(manifesting your qualities such as Seela (simplicity) etc)  
+ennai – me  
+ALvAy – oh one who enslaved!  
+enakku – for me  
+aruLi – granting special mercy
+
+(your)  
+naLirndha – cool  
+sIr – qualities such as Seela etc  
+ulagam mUnRu – the three worlds  
+udan – with a single voice  
+viyappa – to the amazement saying “what a partiality towards his devotees!”  
+nAngaL – us (who are going to see you, being an ananya prayOjana (without any expectation))  
+kUththAdi – dancing out of joy  
+ninRu – stand  
+Arppa – to make huge noise of celebration  
+paLingu – pure  
+nIr – filled with water  
+mugilin – in dark cloud  
+pavaLampOl – like a coral creeper which is spread out  
+kani – having friendly colour  
+vAy – divine lips  
+sivappa – to manifest the reddishness  
+kANa – to be seen and enjoyed by us  
+nI vArAy – you should mercifully walk towards us
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who enslaved me by mercifully resting in thiruppuLingudi, sitting in thiruvaraguNamangai and standing in SrIvaikuNtam, and standing in my heart which is having clarity! Granting your special mercy to me, to the amazement of the three worlds which glorify your qualities such as cool Seela etc, with a single voice saying “what a partiality towards his devotees!” and to have us dancing out of joy and stand to make huge noise of celebration, you should mercifully walk towards us to be seen and enjoyed by us, by manifesting the reddishness in your friendly lips which appear like a coral creeper which is spread out in a dark cloud filled with pure water.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *puLingudi …* – Did you do all of these after I requested you to do
+  so? \[No – he did these out of his own free will\] [parASara
+  bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/) was
+  very upset in \[thottiyam\] thirunArAyaNapuram \[after
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  divine form was attacked by miscreants, and piLLai thirunaRaiyUr
+  araiyar gave up his life saving emperumAn’s divine form\] and said in
+  anger “You could do \[unpleasant\] activities out of your freewill
+  towards strong personalities such as
+  [emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) who
+  can bear your such activities and they still remained faithful towards
+  you; how can you do such activities towards me who is very
+  weak-hearted? Whatever is done towards most faithful personalities who
+  remain firm as said in “*mahAviSvAsa pUrvakam*” (with unflinching
+  faith), they will think ‘even if we have to suffer, it is not because
+  of anything other than our own previous sins’, could you do the same
+  towards weak-hearted persons who would become weaker in their faith?”
+  \[[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says\] Did
+  you not sustain me by showing the beauty of your reclining posture in
+  thiruppuLingudi as said in [thirumAlai
+  23](https://divyaprabandham.koyil.org/index.php/2016/10/thirumalai-23/)
+  “*kidandhadhOr kidakkai*” (the beautiful resting posture), the beauty
+  of your sitting posture in varaguNamangai as said in [thiruvAimozhi
+  6.7.6](https://divyaprabandham.koyil.org/index.php/2018/02/thiruvaimozhi-6-5-5-kuzhaiyum-val/)
+  “*pirAn irundhamai kAttinIr*” (you showed the merciful presence of our
+  benefactor) and the beauty of your standing posture in SrIvaikuNtam as
+  said in periya thirumozhi 6.9.8 “*nilaiyAra ninRAn*” (he stood
+  firmly)?
+- *theLindha en sindha agam kazhiyAdhE* – To not move away saying
+  “ayOgya” (unqualified). After bringing clarity in my mind in
+  thiruvAimozhi 8.8 “*kaNgaL sivandhu*“, you remained eternally with me
+  to retain that clarity in me.
+- *ennai ALvAy* – You made me survive by thinking upon your qualities
+  instead of letting me leave saying “I am unqualified” or finishing
+  myself in sorrow of separation.
+- *enakku aruLi* – After stopping me from moving away, if you also did
+  not give me life, how can I sustain myself?
+- *naLirndha …* – The quality of Seela which cools down the one who
+  meditated upon such quality. The auspicious quality of “fulfilling the
+  desire of [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)“.
+- *ulagam mUnRu udan viyappa* – To the enjoyment and amazement of
+  everyone who is ignorant and who is intelligent.
+- *nAngaL …* – Not only we are amazed, but to have us emotionally
+  charged. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
+  does not have time for amazement \[he is emotionally charged to dance
+  already\]
+- *paLingu nIr mugilin pavaLampOl kanivAy sivappa* – The reddishness in
+  his divine lips resemble a coral creeper spreading out on an
+  attractive cloud filled with pure water. This is
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  smile on seeing AzhwAr’s dance.
+- *nI kANavArAyE* – You should come in front of me to let me see you.
+  This is how his dance is. The way he walks placing step by step,
+  resembles the dance of an expert dancer. Once namperumAL
+  (SrIranganAtha) invited piLLai azhagiya maNavALa araiyar and told him
+  “I will walk here; you dance matching my steps” and araiyar replied to
+  that saying “thampirAnE (Oh lord)! Can I dance matching your steps?
+  periyAzhwAr thirumozhi 3.6.4 ‘*kAnagam padi ulAvi ulAvi*‘ (walking
+  around the forest) … – as they heard your highness’ divine flute
+  music, they stopped their songs; they stopped their expert dance on
+  seeing your natural walk; can I compete with you in dance with these
+  inferior limbs?”
+</details>
 </details>
 </details>

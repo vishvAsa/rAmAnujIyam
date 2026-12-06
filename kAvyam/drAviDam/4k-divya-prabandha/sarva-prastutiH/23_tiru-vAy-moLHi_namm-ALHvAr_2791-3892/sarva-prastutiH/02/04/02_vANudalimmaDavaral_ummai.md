@@ -253,4 +253,158 @@ vAL nudal im-maDavaral ummaik kANum Asaiyil naiginRAL, viRal vANan Ayiram tOL tu
 
 This young girl with the bright forehead is becoming weaker because of her unfulfilled but steadfast desire to attain You; but You, one who severed almost all the shoulders of bANAsuran with your divine discus, are not blessing her with Your appearance. SvAmi deshikan captures the guNam sung in this pAsuram through the words - 'kShapita vipad uShA vallabham' (kShapita - to throw, send, cast. vipad - calamity, distress, misfortune) - vANan Ayiram tOL tuNittIr - He who removed the distress of aniruddhan, who was dear to bANAsuran's daughter by name uShA (vANAsuranuDaiya magaLAna uShaikku vallabhanAna aniruddhAzhvAruDaiya Apattaip pOkkinavan - shrI PBA). The reference is to the well-known incident where Lord KR^iShNa rescued His grandson aniruddhan who had been imprisoned by bANAsuran who did not approve of his daughter's relationship with aniruddhan. One inner meaning revealed in shrI PBA's vyAkhyAnam for this pAsuram is that BhagavAn will remove all obstacles that a devotee may encounter in attaining Him, just as He removed the thousand shoulders of bANAsuran who was an obstacle to aniruddhan in living a happy life with uShA, bANAsuran's daughter. shrI sAkShAt svAmi explains the word 'nIr' in the pAsuram as 'One who is a sulabhan to those who are attached to Him’ (anukUlargaLukku sulabharAga prasiddhamAna nIr).
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the second pAsuram – [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says “you who cut off the many shoulders (hands) of bANAsura and helped anirudhdhAzhwAne, ar not helping her even in her such pitiful state”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Second pAsuram – [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) asks “While you have lots of hurdles, is her craving enough?” and [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says “are her hurdles greater than the bAhuvanam (many shoulders) of bANAsura?”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vAL – shining  
+nudhal – having forehead  
+immadavaral – this girl with abundance of humility  
+ummai – you (who are a treat to eyes)  
+kANum AsaiyuL – with the desire to see  
+naiginRAL – becoming weak  
+viRal – very prideful  
+vANan – bANAsura’s  
+Ayiram thOL thuNiththIr – oh the one who cut of the thousand shoulders!  
+ummai – you  
+kANa – to see  
+nIr – you  
+irakkam ileer – are merciless
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+This girl with shining forehead and abundance of humility is becoming weak due to desire to see you (who are a treat to eyes). Oh the one who cut off the thousand shoulders of the prideful bANAsura! You have no mercy to show your form (to her).
+
+**The important principle here** – our desire is not the means to see him (it is only an intrinsic quality) and his mercy is the means to show himself to us.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *vAL nudhal* – this beauty of the forehead is the cause for grief
+  instead of joy (for the mother).. That which is attractive to me who
+  gave birth to this girl, is that which is causing you to ignore her.
+  nampiLLai quotes SrI rAmAyaNam bAla kANdam 73.24 “*iyam sIthA mama
+  suthA sahadharmacharI thava \| prathIchchachainAm bhadhram thE pANim
+  gruhNIshva pANinA* \|\|” (this sIthA, my daughter is well qualified to
+  accompany you in the righteous path; you accept her; let there be all
+  auspiciousness; you hold on to her hands with your hands) comparing
+  [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) to
+  [sIthA pirAtti](http://acharyas.koyil.org/index.php/sri-mahalakshmi/).
+- *im madavaral* – having a very tender nature; cannot bear separation.
+  The state of this divine mother of parAnkuSa nAyaki is the same as
+  when thiruvadi (hanuman) saw sIthA pirAtti (in aSOka vanam). nampiLLai
+  beautifully explains SrI rAmAyaNam sundhara kANdam 15.53 here.
+  *dhushkaram kruthavAn rAma:* – perumAL (SrI rAma) performed very
+  difficult tasks while sustaining himself in her separation. *hInO
+  yadhanayA prabhu:* – that is he sustained himself – which by itself is
+  a great task. *prabhu: –* in his early days, he learned to ride horse,
+  elephant etc and how to rule the kingdom; In separation from his
+  beloved, he did not enjoy anything. When
+  [perumAL](http://acharyas.koyil.org/index.php/sriman-narayanan/) was
+  in mAlyavAn, hanuman observed his agony in separation and since he was
+  a renunciate, he thought about SrI rAma “he is Sishya of vaSishta (who
+  is a great scholar/sage), but is suffering for a woman like this” and
+  laughed \[within himself\] at perumAL; but on seeing sIthA pirAtti,
+  since he is greatly knowledgeable, he thought “how can one sustain
+  oneself in separation from sIthA pirAtti?”. *dhArayathyAthmanO dhEham*
+  – is this a body which is acquired on loan (not one’s own) so that it
+  can be sustained like this? is this body not present for enjoyment? is
+  this body present for suffering? Her quality is not such that one can
+  say “in separation, I will wait for the apt process to unite with
+  her”.
+- *ummai* – I only need to explain her state to you; you know about
+  yourself quite well such that you should know “those who are in
+  separation from me will not survive”.
+- *vAL nudhal immadavaral ummai* – you both are as explained in SrI
+  rAmAyaNam sundhara kANdam 16.5 “*thulya SIla vayO vruththAm*” (SithA
+  and SrI rAma are perfect match in qualities, age, activities etc).
+- *ummaik kANum AsaiyuL naiginRAL* – one’s desire will match the object
+  of such desire (you are great, so the desire is also great).
+- *kANum AsaiyuL* – Did she desire to embrace you? Why are you not even
+  showing your form?
+- *ummaik kANum AsaiyuL naiginRAL* – Like being submerged in an ocean;
+  desire is the ocean here; this craving is also acceptable.
+- *viRal vANan Ayiram thOL thuNiththIr* – if you are asking “is such
+  craving sufficient when there are hurdles?”, let me say “are her
+  hurdles not greater than the many shoulders of bANAsura?”. You are the
+  one who united ushA and anirudhdha. Would you only help if it is your
+  grandson or male? Should you not help this poor girl who united with
+  you (previously)?
+- *ummaik kANa* – When someone desires for a karumugai garland \[an
+  exotic flower\], it is to wear it, not to make it as summAdu (a cloth
+  which is rolled up and kept on head to support heavy objects).
+  Similarly, when she wants to see you, seeing is the purpose; she is
+  not going to ask for something more after seeing. [thirumazhisai
+  AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/)
+  says in nAnmugan thiruvanthAdhi 39 “*azhaippan thiruvEnkataththAnaik
+  kANa*” (I call out for SrInivAsa to see him); [thirumangai
+  AzhwAr](http://acharyas.koyil.org/index.php/thirumangai-azhwar/) says
+  in siRiya thirumadal “*kArAr thirumEni kANumaLavum*” (to see his
+  cloud-like divine form);
+  [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) too said
+  in thiruvAimozhi 3.8.5 “*kaNgaLAl kANa varungolenRu*” (arrive to be
+  seen by my eyes). You are not having the mercy to make yourself
+  visible.
+- *nIr irakkam ileerE* – As said in SrI rAmAyaNam sundhara kANdam 36.42
+  “…*naiva dhamSAn…*” (in separation from you, SrI rAma was not even
+  driving away forest-flies etc from his body) – you were so attached to
+  sIthA pirAtti; but here you are not even showing basic compassion
+  towards [parAnkuSa
+  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) who is
+  suffering in separation from you. parAnkuSa nAyaki’s mother feels “her
+  agony/craving is not the means for the goal; his mercy is the means
+  for the goal”. She also thinks “her agony/craving is part of the
+  entourage for his mercy; his mercy is the means for the goal”. As said
+  in katavalli upanishadh “*nAyamAthmA pravachanEna labhyO na mEdhayA na
+  bahunA SruthEna \| yamaivEsha vruNuthE thEna labhayasthasyaisha AthmA
+  vivruNuthE thanUm svAm \|\|*” (This
+  [paramAthmA](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  cannot be attained through contemplation, profound and repetitive
+  meditation, lots of hearing etc; only those who are accepted by such
+  [paramAthmA](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  can attain him; for such
+  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/),
+  this paramAthmA  shows his true nature) – one can see him only when he
+  himself makes him visible.
+</details>
+</details>
 </details>

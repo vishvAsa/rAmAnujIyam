@@ -1,7 +1,6 @@
 +++
 title = "१० उळरुमिल्लैयल्लराय् उळरायिल्लैयागिये"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६४९ - १०</summary>
 
 उळरुमिल्लैयल्लराय् उळरायिल्लैयागिये  
@@ -167,5 +166,109 @@ Like the Moon waxing and waning, darkness and sunshine.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār rejoices that the Lord, who enthralled him by exhibiting His auspicious traits, exquisite beauty and cosmic wealth, has now entered his heart, dispelling all doubts and discrepancies to which the perverts succumb and infusing in him knowledge, steady and sound, unlike the fluctuating fortunes of the Sun and the Moon. The solar day is followed by the dark night while the Moon waxes for some time and then wanes. The Āḻvār’s knowledge of the Divine is, however, not subject to such fluctuations, rise and fall.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the tenth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “As [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is my lord, saved me from entering in to kudhrushti mathams (philosophies which misinterpret vEdham) such as sAnkhya etc, and eternally united with me, all my sorrows were eliminated”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+illai – for the word “No” in matters relating to his devotees  
+allarAy – not being applicable  
+uLarum – always being present  
+illai AgiyE – as absent (for those who are not devoted towards him)  
+uLarAy – being present  
+em – for us (with his true nature, form and qualities)  
+oruvar – being distinguished  
+uLar – revealed;  
+avar – he  
+vandhu – arrived (with intent)  
+en – my  
+uLLaththuLLE – in heart  
+uRaiginRAr – is eternally residing;
+
+(due to this)  
+vaLarum piRai pOla – like waxing moon  
+Akkamum – creation  
+thEy piRaiyum pOla – like waning moon  
+asaivum – annihilation  
+vaLarum sudarum pOl – like sun with growing radiance  
+theruLum – gyAnam (knowledge)  
+iruLum pOl – like darkness  
+maruLum – ignorance  
+mAyththOm – we destroyed.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) revealed his distinguished nature of being always present for his devotees and not being applicable for the word “No” for them, and being always absent for others; he arrived in my heart and is eternally residing there; (due to that) I destroyed the creation which is like a waxing moon and annihilation which is like a waning moon, and gyAnam which is like a sun with growing radiance and ignorance which is like darkness. Implies that the incidental growth and decay, knowledge and ignorance were eliminated, and saw the AthmA which is in a singular nature.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *uLarum illai allarAy* – sESvara sAnkhya matham \[the sAnkhya matham
+  which accepts the existence of god) explains “ISvara is present. He
+  simply exists so that he cannot be nullified”; it says – just as a
+  bharthA (husband) who lacks the ability to order/refrain \[the members
+  of family\], ISvara merely exists without the ability to control the
+  universe.
+- *uLarAy illai AgiyE* – nirISvara sAnkhya matham \[the sAnkhya matham
+  which rejects the existence of god) says “The truth of ISvara is that
+  he does not exist”;
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is rejecting
+  these view points. Alternative explanation in the context of devotees
+  and others – for devotees, he will be present, and will not remain as
+  non-existent; and for others he will be present but remain
+  non-existent.
+- *uLar em oruvar* – Being the distinguished, complete one with
+  qualities, wealth etc, who pursued me showing them.
+- *avar vandhu en uLLaththuLLE uRaiginRAr* –
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  is great in qualities, arrived at me and eternally resided in my heart
+  which was reformed by him as said in thiruvAimozhi 1.1.1 “*mayarvaRa
+  madhinalam aruLinan*” (one who bestowed faultless knowledge and
+  devotion).
+- *vaLarum …* – Just as darkness will not remain in the presence of
+  light, as he eternally resides in my heart, the growth and decay which
+  are similar to the waxing and waning of the moon, and the worldly
+  knowledge and ignorance which are similar to the repeated occurrence
+  of sun and darkness, were destroyed for me.
+</details>
 </details>
 </details>

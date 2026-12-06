@@ -1,7 +1,6 @@
 +++
 title = "१० ऎन् शॆय्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१४३ - १०</summary>
 
 ऎऩ्सॆय्गेऩ् ऎऩ्ऩुडैप् पेदैयॆऩ् कोमळम्,  
@@ -202,5 +201,121 @@ Broad and bedecked, the jewels gleam bright.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The ladies, to whom the Mother complains, turn round and ask her whether she could not counsel her daughter suitably and keep her under restraint. The Mother regrets that her daughter has gone out of hand, being enthralled by the charming personality of Śrī Kṛṣṇa, bedecked with lustrous jewels. Unable to secure the tuḷaci, worn on His feet, with which Parāṅkuśa Nāyakī wants to decorate her emaciated but all the more attractive breast, she is thinning down and the Mother just does not know how to deal with a daughter like this, infatuated with God-love, too deep for words. The Mother cannot punish the daughter because she is not merely immature but much-too-tender to stand the punishment. Bringing the God-intoxicated daughter round to the commonplace standards through routine advice, is also out of the question.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In tenth pAsuram – When asked “Isn’t your daughter under your control? Why don’t you give her good advice?”, mother responds to them “She does not listen to me and is very distressed due to desiring for him”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, Mother says “Being disobedient towards me and being captivated by the beauty of ornaments worn by [krishNa](http://acharyas.koyil.org/index.php/sriman-narayanan/), my daughter has become weak, desiring for the thiruththuzhAy (thuLasi) from the divine feet of krishNa to decorate her breast”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nangaimIr – Oh girls, who are complete in all aspects!  
+ennudai – my  
+pEdhai – being ignorant (having not attained the stage to listen to my advice) \[pEdhai refers to a girl in the age group of 5 to 7\]  
+en kOmaLam – having a tender-heart (which does not allow her to listen to my advice)  
+en sollum – whatever I say  
+en vasamum – whatever I think  
+allaL – she is not obeying  
+en seygEn – what shall I do (for this)?
+
+(her state is explained now)  
+min sey – having radiance  
+pUN – decorated with ornaments such as kausthubha gem etc  
+mArbinan – having chest  
+kaNNan – [krishNa](http://acharyas.koyil.org/index.php/sriman-narayanan/)  
+kazhal – divine feet  
+thuzhAy – thiruththuzhAy (thuLasi)  
+pon – pale complexion (due to separation)  
+sey – made  
+pUN – decorated with ornaments  
+mel – withered (due to agony in separation)  
+mulaikku – for breast (to be a decoration)  
+enRu – desiring so  
+meliyum – has become weak (since her desire is not fulfilled)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh girls, who are complete in all aspects! my ignorant tender-hearted daughter is not obeying whatever I say and whatever I think. What shall I do for this? She is desiring for the thuLasi from the divine feet of [krishNa](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is having a chest which is decorated with radiant ornaments such as kausthubha gem etc. She desires such thuLasi to decorate her withered breast (as decoration) which has pale complexion (which occurs due to separation from the beloved one); since her desire is not fulfilled, she has become weak.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+- *pon sey men mulai* – The breast decorated with golden ornaments in
+  anticipation of uniting with
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *en seygEn* – Looking at her state, it appears that I have lost her;
+  what shall I do?
+- *ennudaip pEdhai* – She is too young to listen to my good advice.
+- *en kOmaLam* – Nor can I give her up saying “she is not listening to
+  my advice”; she is very tender-hearted.
+- *en sollum allaL en vasamum allaL* – Neither she listens to my advice;
+  nor is she prepared to listen to my advice.
+- *nangaimIr* – I don’t need to explain this to you \[you are already
+  completely knowledgeable to know all of these\].
+- *min sey* … – The thuLasi from the divine feet of
+  [krishNa](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  has radiant SrI kausthubha gem in his chest. To be decorated with such
+  thuLasi on her breast which is decorated with golden ornaments and
+  which cannot bear the separation \[from such
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\];
+  alternatively, it is explained as breast which has pale complexion
+  \[due to separation from emperumAn\]; periya thirumozhi 2.7.6 “*men
+  mulai pon payandhirundha*” (tender breasts acquiring pale complexion
+  due to separation). Another explanation – the breast which has such
+  pale complexion as an ornament as said in SrI rAmAyaNam sundhara
+  kANdam 29.1 “*anindhithAm*” (sIthAp pirAtti withered form in
+  separation from [SrI
+  rAma](http://acharyas.koyil.org/index.php/sriman-narayanan/), is
+  explained by SrI vAlmIki bhagavAn as “irreproachable” (faultless)).
+- *min sey pUN mArbinan – pon sey pUN men mulai* – As [SrIman
+  nArAyaNan](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  \[supreme\] masculinity is identified by his kausthubha gem,
+  [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s
+  femininity is identified by her pale compelxion \[in separation\]; it
+  is an ideal quality to become pale in separation from her beloved
+  person. No one’s thanam (sthana – breast) \[generally breast indicates
+  bhakthi\] is comparable to parAnkusa nAyaki’s; also explained as no
+  one’s dhanam \[wealth of kainkaryam\] is comparable to parAnkusa
+  nAyaki’s.
+- *men mulai* – Due to the separation from her beloved, she is
+  decorating her breast with golden ornaments \[to be seen by him\].
+</details>
 </details>
 </details>

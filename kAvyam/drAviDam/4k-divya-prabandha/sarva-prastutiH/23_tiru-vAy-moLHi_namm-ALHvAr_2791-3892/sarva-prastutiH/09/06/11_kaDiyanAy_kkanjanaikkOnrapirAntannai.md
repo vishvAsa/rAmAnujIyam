@@ -1,7 +1,6 @@
 +++
 title = "११ कडियनाय् क्कञ्जनैक्कॊन्रपिरान्तन्नै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७३८ - ११</summary>
 
 कडियनाय् क्कञ्जनैक्कॊन्रपिरान्तन्नै  
@@ -194,5 +193,92 @@ Of the mirage [of Saṃsāra] and halt the recurrence of birth.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The chanters of this decad, it is claimed, will get the terrific cycle of birth and rebirth halted, by cutting out the bondage of Saṃsāra, the root-cause of the dreadful succession of lives. The family ties and sensual pleasures breed empty and worthless desires and running after them is just as futile and meaningless as trying to quench one’s thirst, mistaking the mirage for a running brook.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who are well versed in this decad among the thousand pAsurams composed by me, will have their \[worldly\] birth ended and the samsAra (bondage) which is the root-cause of such birth will be destroyed”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kadiyanAy – being ahead of kamsa’s thoughts  
+kanjanaik konRa – one who killed kamsa  
+pirAn thannai – krishNa, the great benefactor  
+kodi madhiL – wall around fort, having flag  
+then kurugUr – leader of AzhwArthirunagari  
+satakOpan – nammAzhwAr  
+sol – mercifully spoke  
+vadivu amai – rich, due to presenting bhagavAn’s qualities in a nice form  
+Ayiraththu – among the thousand pAsurams  
+ippaththinAl – by this decad  
+em – our  
+sanmam – births  
+mudivu eydhi – reaching the end  
+kAnal – samsAra, the mirage  
+nAsam kaNdIr – will be destroyed.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+nammAzhwAr, the leader of AzhwArthirunagari which is having wall around its fort, with flag, mercifully spoke this decad among the thousand pAsurams which are rich due to presenting bhagavAn’s qualities in a nice form, about krishNa, the great benefactor who killed kamsa being ahead of kamsa’s thoughts; by this decad, our births will reach the end and samsAra, the mirage will be destroyed.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kadiyanAyk kanjanaik konRa pirAn thannai* – emperumAn finished kamsa
+  without anyone else knowing kamsa’s evil thoughts.
+- *kadiyanAy* – Implies, this is not his natural attribute; it is said
+  in periya thirumozhi 5.8.3 “*koNda sIRRam*” (anger which was
+  voluntarily assumed).
+- *pirAn thannai* – One who was the benefactor previously, has now
+  finished me! Finishing the favourable ones is harmful; finishing the
+  enemies is favour.
+- *kodi madhiL thenkurugUr* – It was AzhwArthirunagari which celebrated
+  the victory of krishNa over kamsa, by hoisting the flag; isn’t it
+  natural for the servitors to hoist the flag in their abodes, for the
+  victory of their master?
+- *vadivu amai Ayiram* – Having collective beauty. Being fully
+  beautiful. Since there is victory, there will be praises.
+- *sanmam mudivu eydhi* – Attaining an end for the series of births.
+- *nAsam kaNdIrgaL em kAnalE* – The samsAra which is the root-cause for
+  birth will also be finished. kAnal – mirage. Instead of taking birth
+  here anymore, they will enter where bhagavAn’s qualities can be
+  enjoyed to the full satisfaction.
+</details>
 </details>
 </details>

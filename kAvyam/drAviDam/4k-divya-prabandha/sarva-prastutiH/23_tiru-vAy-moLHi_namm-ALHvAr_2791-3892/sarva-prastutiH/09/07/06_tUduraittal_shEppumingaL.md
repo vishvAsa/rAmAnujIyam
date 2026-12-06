@@ -1,7 +1,6 @@
 +++
 title = "०६ तूदुरैत्तल् शॆप्पुमिन्गळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७४४ - ०६</summary>
 
 तूदुरैत्तल् शॆप्पुमिन्गळ् तूमॊळिवाय्वण्डिनङ्गाळ्\!  
@@ -179,5 +178,101 @@ M
 \(i\) The *Sweet-sounding* bees typify the Ācāryas who can win over the Lord through their *persuasive eloquence*.
 
 \(ii\) The Nāyakī does not even want the bees to come back and tell her what the Lord has to say in reply to her message. It would indeed be sufficient if they just conveyed her message to the Lord who is her avowed Saviour, pledged to protect her. What is even more assuring to the Nāyakī is the effective intercession and purposeful pleading of Śrī Mahālakṣmī, on behalf of the Nāyakī. All that the bees have got to do is to go to Tirumūḻik-kaḻam, where the flower gardens yield plenty of food (honey) for them and incidentally tell the Lord about her in the immediate presence of Lakṣmī. In that propitious setting, the Nāyakī is quite sanguine of the result, namely, the restoration of the Lord to her and that would mean, she will, once again, don her saree all right and the bangles will also rest well on her wrist.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the sixth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) tells some beetles “While you inform my situation to emperumAn, you do it in the presence of pirAtti so that your words lead to the apt result”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thU mozhi vAy – having faultless speech  
+vaNdinangAL – Oh groups of beetles!  
+pOdhu iraiththu – celebrating due to the bliss while the flowers are blossoming  
+madhu nugarum – for you to drink the honey  
+pozhil – having garden  
+mUzhikkaLaththu – in thirumUzhikkaLam  
+uRaiyum – one who resides  
+mAdharai – lakshmi who is the best among women  
+tham mArbagaththE vaiththArkku – one who made her eternally reside in his enjoyable, divine chest saying “*agalagillEn*”  
+en vAy mARRam – words of my speech  
+thUdhu uraiththal – message  
+seppudhirEl – if you set out to speak  
+sudar – radiant  
+vaLaiyum – bangles  
+kalaiyum – clothes  
+thUdhuraiththal – as the matter of my message  
+seppumingaL – please tell.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh groups of beetles having faultless speech! thirumUzhikkaLam is having garden for you to celebrate due to the bliss while the flowers are blossoming and drink the honey from them; emperumAn is a resident of such thirumUzhikkaLam  and made lakshmi, the best among women, to eternally reside in his enjoyable, divine chest saying “*agalagillEn*“; when you set out to speak the message which is made up of the words of my speech, please tell him about the radiant bangles and clothes as the matter of my message.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *thUdhu uraiththal seppumingaL* – You just need to inform my message
+  to him; you need not bring him.
+- *thU mozhi vAy vaNdinangAL* – Oh beetles with sweet speech! Even if he
+  disregards me, your voice is such that if he hears it, he will come.
+  When perumAL (SrI rAma) and iLaiya perumAL (lakshmaNa) were coming
+  with their bows, sugrIva mahArAja thought “Are they coming at the
+  behest of vAli?” and became frightened and ran away to a distant
+  place; but he returned and became friends with SrI rAma to be said as
+  in SrI rAmAyaNam kishkindhA kaNdam 5.17 “*Ekam dhu:kham sukanchanau*”
+  (we share joy and sorrow) irrespective of being different from each
+  other, due to the sweet words of hanuman as said in SrI rAmAyaNam
+  yudhdha kANdam 17.48 “*atha samskAra sampanna:*” (being well trained
+  in SAsthram).
+- *pOdhu iraiththu madhu nugarum pozhil* – Saying that the garden where
+  the beetles are drinking honey spilling it over on the flowers \[pOdhu
+  – flower\]; another explanation – pOdhu – time. You need not bring him
+  here; there is no one to protect the garden like dhadhimuka (who was
+  protecting sugrIva’s garden); you can just drink honey along with
+  those who are already drinking.
+- *mAdharaith than mArbagaththE vaiththArkku* – All you need to do is to
+  just inform him. There is \[pirAtti’s\] purushakAram (recommendation)
+  to listen to your words and to praise your words.
+- *en vAy mARRam* – When you set out to convey my message, speak about
+  how my beautiful bangle and garment have become broken! If you are
+  speaking about me, that itself is my radiant bangle and garment. As
+  soon as he is informed, he will arrive.
+</details>
 </details>
 </details>

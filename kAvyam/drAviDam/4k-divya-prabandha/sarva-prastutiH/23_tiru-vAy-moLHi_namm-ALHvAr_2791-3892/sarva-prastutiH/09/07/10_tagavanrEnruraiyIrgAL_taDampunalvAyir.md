@@ -1,7 +1,6 @@
 +++
 title = "१० तगवन्रॆन्रुरैयीर्गाळ् तडम्पुनल्वायिरैतेर्न्दु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७४८ - १०</summary>
 
 तगवन्रॆन्रुरैयीर्गाळ् तडम्पुनल्वायिरैतेर्न्दु  
@@ -172,5 +171,112 @@ My body, the saree thereon and my inner soul I can retain.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The great Ācāryas, who go about delving and gathering the most delicious meanings, the scriptural texts can possibly yield, are referred to here, as the swans, endowed with the special faculty of picking up milk from a mixture of milk and water. The Nāyakī’s appeal to the Lord’s special trait of mercy is bound to go home to Him, as He cannot afford to risk His reputation, as the All-merciful, No doubt, the Lord’s infinite mercy can never be exhausted even as the oceanic waters can never go dry. And yet, what is now sought to be pointed out by the Nāyakī is that His keeping aloof of her is by-no-means consistent with His great quality of mercy and cannot be deemed to be a happy trend, in this context.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the tenth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) tells some swans “Inform my state to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), before I die”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thada – vast  
+pozhilvAy – in the garden  
+irai – food  
+thErndhu – acquired  
+miga – great  
+inbam – bliss  
+pada – to attain  
+mEvum – living together  
+mel nadaiya – having gentle gait  
+annangAL – Oh swans!  
+mEni – body  
+miga – greatly  
+melivu eydhi – weakened
+
+(due to that)  
+mEgalaiyum – garment  
+Idazhindhu – losing its tightness
+
+(further)  
+en agamEni – my inherent nature  
+ozhiyAmE – to not lose  
+thirumUzhikkaLaththArkku – for the one who is standing in thirumUzhikkaLam to bless his devotees  
+thagavu anRu enRu – this is not the effect of your mercy since the purpose of standing there is not attained  
+uraiyIrgaL – inform him – says parAnguSa nAyaki.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh swans who have acquired your food in the vast garden and are living together to attain great bliss and are having a gentle gait! My body greatly weakened and my garment lost its tightness; you go and inform the one, who is standing in thirumUzhikkaLam to bless his devotees, before I lose my inherent nature “this is not the effect of your mercy since the purpose of standing there is not attained”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *thagavu anRu enRu uraiyIrgaL* – You tell him that he is not merciless
+  to destroy his own existence. That is – he is being merciless. Since
+  mercy is his identity and since she knows his secret, she is saying
+  that he is merciless.
+- *thadam punalvAy irai thErndhu* – Searching for food in very flooded
+  ponds. They are engaged in activities which only lead to union.
+- *miga inbam pada mEvum* – You are uniting to have overwhelming bliss.
+  They are uniting so intimately to have both parties become lost.
+- *men nadaiya annangAL* – They were walking around in such a manner
+  that we can observe their abundance of union in their steps.
+- *miga mEni melivu eydhi* – You have lost your intimate walks; you have
+  seen my state; are you able to sustain yourself after seeing my state?
+  My body’s weakness is in line with your abundant union.
+- *mEgalaiyum Idazhindhu* – Garment also loosened; when it hangs
+  loosely, it needs support.
+- *en aga mEni ozhiyAmE* – Everything outside is gone; now, before the
+  inner nature also goes; she is saying “before I die”.
+- *thirumUzhikkaLaththArkku* – One who is remaining here to protect
+  those who cannot live without him.
+- *thirumUzhikkaLaththArkku – thagavu anRu enRu uraiyIrgaL* – Enough of
+  pampering him and speaking with sugar-coated words; now, you inform
+  him about his nature directly. When asked “If she did that
+  previously”, when her venerable mother said as in [thiruvAimozhi
+  2.4.5](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-4-5-ival-irap-pagal/)
+  “*ena thavaLa vaNNar thagavugaL*” (In what manner your qualities such
+  as compassion etc exist?), she could not tolerate that and said as
+  in [thiruvAimozhi
+  2.4.6](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-4-6-thagavudaiyavane/)
+  “*thagavudaiyavanE*” (he is compassionate) and said “Oh! will he give
+  up his mercy?”; she is speaking about that now.
+</details>
 </details>
 </details>

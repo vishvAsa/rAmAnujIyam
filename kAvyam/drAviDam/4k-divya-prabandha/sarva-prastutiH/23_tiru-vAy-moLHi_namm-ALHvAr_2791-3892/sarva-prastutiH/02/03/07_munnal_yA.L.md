@@ -236,4 +236,128 @@ namperumAL with ubhaya nAccimAr-s - shrIrangam (Thanks: shrI N Santhanagopalan) 
 
 shrI UV brings out even more deep thoughts embedded in the pAsuram - the sequence 'pavittiranE! kannalE! amudE!' signifying that He first purifies the devotees' minds, then gives the delight to the devotees through their worship of Him - bhajanam, and then gives them moksham - amudE!'; also, He gives these benefits to all devotees without distinction - like the rain clouds that pour the rain for the benefit of all without distinction - kAr mugilE!. shrI PBA points out that 'pannalAr payilum paranE!' signifies that what has been enjoyed by the nitya sUri-s by their kainkaryam to BhagavAn is only a tiny fraction of what there is to be enjoyed - He is such an Infinite source of delight.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the seventh pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) doubts if the togetherness with [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) will break and says “I cannot bear the separation” and requests emperumAn to keep him in emperumAn’s heart.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “How can I sustain myself without you who are so generous and most enjoyable?”
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Seventh pAsuram – Contemplating the great favour which he got and the most enjoyable nature of the union with [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) doubts that this cannot be sustained and says “if your highness leaves me, I will not even exist; please never leave me”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mun – since time immemorial  
+nal – distinct/beautiful  
+yAzh – in the musical instrument named yAzh \[similar to modern day vINA\]  
+payil – practiced (by those who want to acquire proficiency)  
+nUl – as laid out in gItha SAsthram (literature related to music)  
+narambil – sourced from the nerve (String)  
+mudhir – matured  
+suvaiyE – Unlimitedly enjoyable like music  
+pal – multitude (of persons who enjoy as mentioned)  
+nalAr – those with greatness (which never slips)  
+payilum – to enjoy eternally  
+paranE – one who is supreme  
+paviththiranE – one who purifies (those who don’t have such state of mind by eliminating their defects such as ignorance etc and giving them such joyful experience)  
+kannalE – Having unlimited sweetness like sweet food item which has sweetness everywhere  
+amudhE – nectar (which can give life to even dead ones)  
+kArmugilE – Having a magnanimous form like a cloud during rainy season (who is being the abode of such tastes)  
+en – to give blissful experience to me (with such divine form)  
+kaNNA – Oh krishNa!  
+ninnalAl – without you (who are so unlimitedly sweet)  
+ilEn kAN – I have no existence  
+ennai – me (who will die in separation)  
+nI – you (who have so much sweetness that will make others die while in separation)  
+kuRikkoL – consider in your divine heart (after analysing the nature of us both)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who is like the most enjoyable/matured music which is sourced from the nerve (String) and which is practiced in the musical instrument named yAzh and that follows the rules laid in the music literature! Oh one who exists as the supreme for the joy of those multitude of great persons! Oh one who can purify even those who  don’t have such state of mind by eliminating their defects such as ignorance etc and giving them such joyful experience! Oh one who is having unlimited sweetness like sweet food item which has sweetness everywhere! Oh one who is the nectar which can give life to even dead ones! Oh the one who is having a magnanimous form like a cloud during rainy season (who is being the abode of such tastes)! Oh one who assumed the form of krishNa to give blissful experience to me (with such divine form)! You (who have so much sweetness that will make others die if separated) keep me (who will die in separation) in your heart since I have no existence without you.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *munnal* … – Some explain munnal by removing “*n*“, saying it as
+  “*munal*” which indicates “*mural*” (making sound). Alternatively,
+  munnal also is explained as unnal, which means contemplation – due to
+  its sweetness, it makes one contemplate and blabber about it
+  constantly. Otherwise, mun – oldness of the literature – due to the
+  ancient nature of the literature, that too “*nal*” (good/distinct),
+  yAzh payil nUl – the SAsthram which is studied about yAzh. *nUl –
+  SAsthram*. So, as mentioned in SAsthram. *narambin mudhir suvaiyE* –
+  sourced from the nerve,
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  is most enjoyable like the matured music which came from the nerve
+  (String) of the musical instrument. Here nerve (String of the
+  instrument) is indicated instead of *midaRu* (throat) because, throat
+  may have limitations due to infections etc due to one’s own karma; but
+  nerve always remains perfect.
+
+If there is unlimited joy like this, there should be some who enjoy that; they are explained further.
+
+- *pannalAr payilum paranE* – As highlighted in nAchchiyAr thirumozhi
+  4.1 “*theLLiyAr palar kai thozhum dhEvanAr*” (Many intellectuals
+  worship
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/))
+  – there are many of them, even if nithyasUris who are leaders in
+  enjoying bhagavAn try to enjoy him, what is enjoyed will be less and
+  what is to be enjoyed will be more.
+- *paviththiranE* – two explanations:
+  - Even for those who have been eternally in this samsAram (material
+    realm), he purifies them to bring them to the level of nithyasUris.
+  - *pannalAr* indicates mumukshus; even when they enjoy him forever,
+    his sweetness does not reduce, and he has the ability to eliminate
+    the hurdles which stop them from enjoying him.
+- *kannalE* – you who are unlimitedly enjoyable for me!
+- *amudhE* – you who keep me alive!
+- *kArmugilE* – magnanimous
+- *en kaNNA* – one who gave himself to me (as krishNa, which is ultimate
+  state of magnanimity).
+
+Up till this, the reasons for [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s doubt are listed.
+
+- *ninnalAl ilEn kAN* – I cannot even sustain for a fraction of a moment
+  in your separation; it can also be explained as “no one other than you
+  can protect me”.
+- *ennai nI kuRikkoLLE* – you have to throw your glance at me; you have
+  to consider me in your divine heart;
+- *ennai* – me who is like [achith
+  (insentient)](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/)
+  in your separation
+- *nI* – you who are the bearer of me
+</details>
+</details>
 </details>

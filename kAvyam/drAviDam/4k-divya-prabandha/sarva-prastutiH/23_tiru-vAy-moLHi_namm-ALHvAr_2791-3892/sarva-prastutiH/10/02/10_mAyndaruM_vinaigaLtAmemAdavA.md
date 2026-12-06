@@ -1,7 +1,6 @@
 +++
 title = "१० माय्न्दरुं विनैगळ्तामेमादवा\\!"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८०३ - १०</summary>
 
 माय्न्दरुं विनैगळ्तामेमादवा\! ऎन्ननाळुम्  
@@ -161,5 +160,89 @@ At holy Aṉantapuram, the city bounded by walls of solid gold.
 \(i\) The name, ‘Mātavaṉ’, (Mādhava) denotes the Lord, in conjunction with Mahālakṣmī, the Divine Mother and it is but natural that all our miseries die off, when we ejaculate the Lord’s name, betokening this highly benevolent combination of our eternal Father and Mother.
 
 \(ii\) Serving the Lord with due ceremonies and worshipping Him uninterruptedly, free from distractions, in the High Heavens, is by-no-means a matter of surprise, because that is the land of unalloyed bliss and beatitude, rid of all impediments to the continual meditation and worship of the Lord. Unlike the denizens of the High Heavens, who hold an unbroken rapport with the Lord, the inexhaustible fountain of bliss, here, in this land of darkness and nescience, with its numerous distractions, if there are at least some who procure, with great care and devotion, choice materials with which to worship the Lord in His worshippable Form, it is indeed a matter for great surprise; surely, these are men of undying fame, indeed.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the tenth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “The glories of those who serve emperumAn in thiruvananthapuram are beyond words”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mAdhavA! enna – the moment that emperumAn is referred to as Sriya:pathi (husband of SrI mahAlakshmi)  
+vinaigaL – hurdles  
+thAmE – on their own  
+mAyndhu aRum – will be eliminated;  
+nALum – forever  
+Eyndha – rich  
+pon madhiL – having golden fort  
+ananthapura nagar – in the city of thiruvananthapuram  
+endhaikku – for the lord  
+enRu – vowing in this manner  
+nalla – good  
+sAndhodu – with sandalwood paste  
+viLakkam – lamp  
+dhUbam – fragrant smoke  
+thAmarai malargaL – lotus flowers  
+Ayndhu koNdu – preparing (to not being touched by attachment towards result, doership and ownership which are like dry leaves, hair and worms)  
+Eththa vallAr – those who can praise emperumAn, fulfilled with the feeling of having been acknowledged by him  
+andham il – endless  
+pugazhinAr – will have greatness in servitude.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The moment that emperumAn is referred to as “Sriya:pathi” (husband of SrI mahAlakshmi), hurdles will be eliminated on their own; those who can praise emperumAn, fulfilled with the feeling of having been acknowledged by him, preparing good sandalwood paste, lamp, fragrant smoke and vowing that all of these are for the lord, in the city of thiruvananthapuram which is having golden fort forever,  have endless greatness in servitude.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *mAyndhaRum vinaigaL thAmE mAdhava enna* – As we recite the divine
+  names of the mother and father, the sorrows earned since time
+  immemorial will go on their own.
+- *mAdhavA enna – mAyndhu aRum vinaigaL* – As we call him “father”, he
+  will become pleased \[and rid us of our sorrows\].
+- *Eyndha …* – Those who can serve my lord in thiruvananthapuram which
+  has an apt golden fort, offering flowers etc and approaching him.
+- *andham il pugazhinArE* – Not just as said in [thiruvAimozhi
+  10.2.5](https://divyaprabandham.koyil.org/index.php/2019/10/thiruvaimozhi-10-2-5-punniyam-seydhu/)
+  “*amararAvAr*” (they will become like nithyasUris), but will be as
+  said in thiruviruththam 79 “*viNNuLArilum sIriyar*” (they are greater
+  than nityasUris).
+</details>
 </details>
 </details>

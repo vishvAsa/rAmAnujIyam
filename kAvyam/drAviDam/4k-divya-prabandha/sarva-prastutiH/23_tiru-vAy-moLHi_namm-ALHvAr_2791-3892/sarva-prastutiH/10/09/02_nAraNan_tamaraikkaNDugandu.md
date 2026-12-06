@@ -1,7 +1,6 @@
 +++
 title = "०२ नारणन् तमरैक्कण्डुगन्दु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८७२ - ०२</summary>
 
 नारणन् तमरैक्कण्डुगन्दु नल्नीर्मुगिल्  
@@ -164,5 +163,141 @@ Of all the worlds set up festive banners, long and tall.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Not satisfied with mere roaring with joy, as set out in the last song, the clouds present the ceremonial ‘Pūrṇa Kumba’ (vessel containing water, having coconut as the lid) to the distinguished sojourners; likewise, the oceanic waves, that danced, keep on expressing their joy. The denizens of the upper worlds vie with each other in setting up mammoth banners and buntings for greeting the Lord’s votaries, during their ascent to heaven.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the second pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains the welcome given by the higher worlds.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nAraNan thamaraik kaNdu – seeing the devotees of nArAyaNa who is natural lord \[of me/all\]  
+ugandhu – being pleased  
+nal nIr mugil – clouds which are filled with pure water  
+uyar – high (as in pots with spout)  
+viNNil – in sky  
+puRaNam – perfect  
+pon kudam – golden pots  
+pUriththadhu – filled;  
+nIr aNi – having water  
+kadalgaL – oceans  
+ninRu – standing (in a stable manner)  
+Arththana – made tumultuous sound;  
+nedu varai – tall mountains  
+thOraNam niraiththu – filling with welcome arches  
+ulagu – residents of the world  
+engum – everywhere  
+thozhudhanar – worshipped.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Being pleased on seeing the devotees of nArAyaNa who is natural lord, clouds which are filled with pure water, filled the sky as perfect golden pots in the high sky; oceans having water, stood firm and made tumultuous sound; the tall mountains filled the world as welcome arches, the residents of the world worshipped everywhere. With these first two pAsurams, the welcome given by earth up to the sky is shown by AzhwAr. ulagam indicates the leaders of the world.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *nAraNan …* – Seeing those who have the natural lord, the clouds which
+  have pure water, being pleased, became the pUrNa kumbam (golden pots
+  which are given while welcoming revered personalities) on the high
+  sky. Implies – first the clouds became joyful and then they became the
+  pUrNa kumbams. They did not remain content thinking “We raised
+  tumultuous sound of a musical instrument once”. Alternatively, it is
+  explained as the dhEvathAs who wander on the sky placing pUrNa kumbams
+  all over the sky.
+- *nIr …* – Oceans which are having water, instead of remaining content
+  thinking “We danced once”, danced joyfully continuously.
+- *nedu varai …* – The residents of such worlds, planted welcome arches
+  which resembled huge mountains and worshipped too. As said in “*ulagam
+  enbadhu uyarndhOr*” (world indicates the great personalities who live
+  there), here the residents of such worlds are implied. As said in SrI
+  rAmAyaNam ayOdhyA kANdam 16.32 “*chathra chAmara pANisthu*” (lakshmaNa
+  protected SrI rAma by holding umbrella and fan in his hands and
+  remained with him on the chariot), due to the bliss, they performed
+  all services \[to the SrIvaishNavas who are ascending to
+  paramapadham\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Second pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains the welcome given by the higher worlds.
+
+*nAraNan thamaraik kaNdugandhu nalnIrmugil*  
+*pUraNa poRkudam pUriththadhu uyar viNNil  
+nIraNi kadalgaL ninRArththana neduvaraith  
+thOraNam niraiththu engum thozhudhanar ulagE*
+
+Being pleased on seeing the devotees of nArAyaNa who is natural lord, clouds which are filled with pure water, filled the sky as perfect golden pots in the high sky; oceans having water, stood firm and made tumultuous sound; the tall mountains filled the world as welcome arches, the residents of the world worshipped everywhere. With these first two pAsurams, the welcome given by earth up to the sky is shown by AzhwAr. ulagam indicates the leaders of the world.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+इरण्डाम् पासुरम्। इयऱ्कैयाऩ तलैवऩाऩ नारायणऩुक्कु अडियार्गळाऩवर्गळैक् कण्डु उलगत्तार् कौरवित्त विदत्तै अरुळिच्चॆय्गिऱार्।
+
+*नारणऩ् तमरैक् कण्डुगन्दु नल्नीर्मुगिल्*  
+*पूरण पॊऱ्कुडम् पूरित्तदु उयर् विण्णिल्*  
+*नीरणि कडल्गळ् निऩ्ऱार्त्तऩ नॆडुवरैत्*  
+*तोरणम् निरैत्तु ऎङ्गुम् तॊऴुदऩर् उलगे*
+
+इयऱ्कैयाऩ तलैवऩाऩ नारायणऩुक्कु अडियार्गळैक् कण्डु उगप्पैयुडैत्ताय् सुत्तमाऩ जलत्ताले पूर्णमाऩ मेगमाऩदु उयर्न्द आगासत्तिले पूर्णमाऩ पॊऱ्कुडङ्गळाग निऱैन्ददु। निरैक् कॊण्डिरुक्कुम् कडल्गळाऩवै निऩ्ऱु कोषित्तऩ। नॆडिय मलैगळागिऱ तोरणङ्गळै अणिवगुत्तु उलगिलुळ्ळार् ऎल्ला इडत्तिलुम् तॊऴुदऩर्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+ऎरडनॆय पासुरम्-  
+आळ्वाररु मेल्मट्ट वर्गद लोकदिंद पडॆद स्वागतवन्नु करुणॆयिंद विवरिसिद्दारॆ.  
+***नारणन् तमरै क्कण्डुगन्दु नल् नीर् मुगिल्,  
+पूरण पॊऱ्कुडम् पूरित्तदुयिर् विण्णिल्,  
+नीरणि कडल्‌गळ् निन्‍ऱार्त्तन, नॆडुवरै  
+त्तोरणम् निरैत्तु ऎङ्गुम् तॊऴुदनर् उलगे ॥***  
+सहजवागि ऒडॆयनाद श्रीमन्नारायणर भक्तरन्नु नोडि , आनंदगॊंडु , शुद्धवाद नीरिनिंद तुंबिकॊंड मेघगळु मेलॆ आकाशदल्लि स्वर्णद कॊडगळंतॆ तुंबिकॊंडवु. नीरिन समुद्रगळु स्थिरवागि निंतु गलभॆय संगीतवन्नु सृष्टिसिदवु. ऎत्तरवाद पर्वतगळु स्वागत कोरुव कमानुगळंतॆ लोकवन्नु तुंबिदवु. लोकद निवासिगळु ऎल्लॆल्लू पूजिसुत्तिद्दरु. ई मॊदल ऎरडू पासुरगळल्लि आळ्वाररु भूमियिंद आकाशदवरॆगू तोरिद स्वागतवन्नु तोरिसिद्दारॆ. ‘उलगम्’ ऎंदरॆ ई लोकद नायकरु ऎंदु अर्थ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**रॆंडव पाशुरमु-** पै लोकालु अंदिंचिन स्वागत सत्कारालनु आळ्वारु दयतो विवरिस्तुन्नारु.
+
+नारणन्‌ तमरै क्कंडुगंदु नल्नीर्‌ मुगिल्‌  
+पूरण पॊऱ्कुडं पूरित्तदु उयर्‌ विण्णिल्‌  
+नीरणि कडल्गळ्‌ निन्ऱार्तन  नॆडुवरै  
+तोरणं निरैत्तु ऎंगुं तॊळुदनर्‌ उलगे
+
+नारायणुनि भक्तुलनु चूसि संतोषिंचि, स्वच्छमैन नीटितो निंडिन मेघालु, पै लोकाल गगनालनु बंगारु कलशमुलला निंपि वेशायि; महासमुद्रालु तम नीटितो कर्णभेरी ध्वनुलनु म्रोगिंचायि; ऎत्तैन पर्वतालु प्रपंचान्नि स्वागत तोरणालुला अलंकरिंचायि, समस्थ लोकाल वासुलु प्रति चोटा वारिकि पूजलु चेशारु. ई मॊदटि रॆंडु पाशुरमुललो,  भूलोकमु नुंडि आकाशं वरकु वारिकि अंदिंचिन स्वागत सत्कारालनु  आळ्वारु चूपिंचारु. ‘उलगं’ प्रपंच नायकुलु अनि अर्थमु.
+</details>
 </details>
 </details>

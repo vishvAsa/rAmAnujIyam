@@ -161,4 +161,56 @@ If the Lord’s flow of grace unto the hitherto starved Soul were to be full and
 
 As is oft repeated in these pages, the Lord’s grace is the sole means for attaining Him and yet, against the above background, the Āḻvār was not straightaway conferred the final bliss right at the beginning when he prayed to the Lord (opening song of Tiruviruttam) for the termination of existence in his foul body. The Āḻvār had to pass through a course of shock treatment, experiencing alternately the bliss of Divine presence and union and the cruel pangs of separation, whetting his appetite and enriching his Divine love and wisdom all the time. Before wearing a heavy ornament in the ear which is pretty delicate, one has to gradually prepare the ground by enlarging the ear-hole by stages, first inserting a small piece of string, then a thin metallic ring or chip and so on. Again, one who has been on a month’s fast, either due to sickness or as a matter of penance, has to restart taking food only by stages, rice ground into a paste being smeared on the body, oral administration of gruel of low consistency, so on and so forth. The Lord, according to the Āḻvār’s own admission in this decad as well as 1V-5-5, unfolds unto the Āḻvār His glorious traits and deeds by stages, consistent with his capacity for in-take. (See aphorism 115 of Ācārya Hṛdayam). It would indeed be too much for the Āḻvār to bear if he were conferred, all at once, bliss enjoyed by the Eternal Angels in the Lord’s close proximity in Heaven. No doubt, the Lord covets the Āḻvār’s body, being the last of the series of bodies donned by him, in which the Lord has now been able to reclaim him. And yet He would not straightaway jump into the crown of his head, much as He would like to. If He did so, it would doubtless bring about the sudden collapse of the Āḻvār, like unto the pauper from birth, who suddenly comes by a sizable treasure, succumbing to the shock. He would first get near the Āḻvār, stand close to him, get into his hip, thence move upwards, to the region of his heart from there, step on to the shoulder, enter his tongue, peep through his eyes, pause for a while on the forehead and then reach the head, His ultimate destination. It is this trait of a well-regulated flow of the Lord’s grace that the Āḻvār admires and brings out in this decad.
 </details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+srImath varavaramunayE nama:
+
+[Previous Decad](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-8-odumpul/ "thiruvAimozhi – 1.6 – parivathil")
+
+**Highlights from [thirukkurugaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) mercifully bonded with me like this”.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the ninth decad – [sarvEsvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) gave divine eyes to arjuna (who wanted to fully visualise and enjoy [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) after (directly) hearing from him about his glories), showed arjuna his viswarUpam and mercifully uplifted him. Similarly, [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) being the [sarvEsvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) (supreme lord), sriya:pathi (husband of [srI mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/)), parama rasika (very appreciative) and one who has become one with [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) after being overwhelmed by AzhwAr’s devotion, to AzhwAr whose bhakthi is very matured due to meditating upon [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s sincerity, \[emperumAn\] manifests his most enjoyable nature, forms etc (which are enjoyable by his divine consorts et al). He also bonds with [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) like he bonds with those dear ones (like his divine consorts et al) to the full satisfaction of [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) through all means/senses as much as he can take and AzhwAr thus becomes greatly pleased.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+
+In the ninth decad – [sarvEsvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is sincere/honest and who is explained by [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) to be “*poy kalavAdhu en mey kalandhAn*” ([thiruvAimozhi 1.8.5](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-8-5-vaigalum-venney/) – without any deceit he united with me), “*en eN thAn AnAn*” ([thiruvAimozhi 1.8.7](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-8-7-kondan-ezhvidai/) – he pursued my desires), wanted to enjoy with [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) along with his auspicious qualities, forms, consorts etc., and thought “what if he becomes overwhelmed with joy and breaks down completely?”, decided to bring him joy step by step. Here, AzhwAr mercifully explains how [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) starts approaching him, being in close proximity, standing side-by-side, climbing on him, entering his heart, being on his shoulders, being in his tongue, being in his eyes, being in his forehead, being on top of his head and completely overwhelming him in the end.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+
+In the previous decad, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) contemplated [sarvEsvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s sincerity. In this decad, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains sarvEsvaran’s engagement with such devotees who contemplate upon [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s qualities. Being the supreme lord, divine husband of srI mahAlakshmi, being most appreciative, he became overwhelmed by [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s devotion and became inseparable from him. AzhwAr became too attached towards [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) on contemplating emperumAn’s Arjavam (sincerity). emperumAn observed that it was a good opportunity for him \[to get closer to AzhwAr\], triggers the taste in AzhwAr towards him and fulfils [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s desire too, just like how he instigated arjuna to ask him to reveal his full glories, blesses him with divine eyes as said in bhagavath gIthA 11.8 “*dhivyam dhdhAmi thE chakshu:*” and revealed his viswarUpam (universal form) for him. He shares with [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), the experience of many personalities in nithya vibhUthi (paramapadham – spiritual realm) – he treats his consorts as his wives and engages with them as such; he treats thiruvadi (garudAzhwAr) as his vehicle; he treats thiruvananthAzhwAn (Adhi sEshan) as his bed; thus [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) engages with [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) himself in many different ways which he deals with many personalities. That too, instead of doing it at once (like an ocean flowing towards a small hole), he does it step-by-step. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) too enjoys [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) through all his senses and all manners to his full satisfaction and subsequently sings out of such great loving experience.
+
+Each pAsuram is discussed subsequently.
+
+- [pAsuram
+  1](https://divyaprabandham.koyil.org/index.php/2015/10/thiruvaimozhi-1-9-1-ivaiyum-avaiyum/)
+- [pAsuram
+  2](https://divyaprabandham.koyil.org/index.php/2015/10/thiruvaimozhi-1-9-2-suzhal-palapala/)
+- [pAsuram
+  3](https://divyaprabandham.koyil.org/index.php/2015/10/thiruvaimozhi-1-9-3-arugalilaya/)
+- [pAsuram
+  4](https://divyaprabandham.koyil.org/index.php/2015/10/thiruvaimozhi-1-9-4-udan-amar/)
+- [pAsuram
+  5](https://divyaprabandham.koyil.org/index.php/2015/10/thiruvaimozhi-1-9-5-okkalai-vaiththu/)
+- [pAsuram
+  6](https://divyaprabandham.koyil.org/index.php/2015/10/thiruvaimozhi-1-9-6-mayan-en/)
+- [pAsuram
+  7](https://divyaprabandham.koyil.org/index.php/2015/10/thiruvaimozhi-1-9-7-tholinai-melum/)
+- [pAsuram
+  8](https://divyaprabandham.koyil.org/index.php/2015/10/thiruvaimozhi-1-9-8-navinul-ninru/)
+- [pAsuram
+  9](https://divyaprabandham.koyil.org/index.php/2015/10/thiruvaimozhi-1-9-9-kamalak-kannan/)
+- [pAsuram
+  10](https://divyaprabandham.koyil.org/index.php/2015/10/thiruvaimozhi-1-9-10-nerriyul-ninru/)
+- [pAsuram
+  11](https://divyaprabandham.koyil.org/index.php/2015/10/thiruvaimozhi-1-9-11-uchchiyulle-nirkum/)
+</details>
 </details>

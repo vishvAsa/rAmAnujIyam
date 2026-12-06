@@ -1,7 +1,6 @@
 +++
 title = "०९ वैगुन्दम् पुगुदलुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८७९ - ०९</summary>
 
 वैगुन्दम् पुगुदलुम् वाशलिल् वानवर्  
@@ -162,5 +161,146 @@ That men from Earth should go all the way to Heaven.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Tirumaṅkai Āḻvār was so steeped in the enjoyment of the Lord in His Arcā (Iconic) manifestation in the ‘Līlā Vibhūthi’ (Sportive Universe), easily worshipped in His image form of exquisite charm, that he even ridiculed the idea of men aspiring for Heaven, like unto the senseless pursuit after the flying crow, letting go the rabbit on hand. And so, there lies the special charm in this abode of ours. It is this aspect that made the denizens in Heaven wonder how the men from Earth did at all go over to Heaven and if they did, it Was only due to the former’s great, good fortune. While this is how the Celestials, engaged in the perpetual service of the Lord in that heavenly setting, and the sages, absorbed in the contemplation of His innumerable auspicious traits, reacted to the entry into Heaven of the new-comers, the ‘Nityas’, the Eternal Angels, holding key positions in the governance over there, invited the newcomers to take their places straightaway. For example, senāpathi, the Premier Chamberlain to the Lord, would hand over his baton, the symbol of his vast authority, a gracious gesture indeed! This was because the new-comers were looked upon, by them al), as their very masters, the hot-favourites, the vassals of Vaikunṭanātha [Vaikuṇṭhanātha] (Lord of Heaven), in deep love with Him. These new-comers and the denizens, already in Heaven, thrive alike on divine service and it is this very service that is being offered now by the latter to the former.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the ninth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “After reaching the entrance of SrIvaikuNtam and being accepted by the elders, the nithyasUris who are present there became amazed and wondered ‘How amazing that the samsAris (those who were in samsAra before) come to SrIvaikuNtam! What a fortune!’ “.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vaigundham pugudhalum – As the SrIvaishNavas entered SrIvaikuNtam  
+vAsalil vAnavar – the divine gate keepers  
+vaigundhan thamar – these SrIvaishNavas, who have attained SrIvaikuNtanAtha  
+emar – are desirable for us;  
+emadhu idam puga – they should enter our dominion  
+enRu – considering this  
+viyandhanar – became pleased;  
+vaigundhaththu – in that abode  
+amararum munivarum – amarars (those who engage in kainkaryam) and munivars (those who engage in meditating on bhagavAn’s qualities)  
+maNNavar – those who were immersed in worldly pleasures on earth  
+vaigundham puguvadhu – entering paramapadham  
+vidhiyE – what a bhAgyam (fortune)!  
+enRu viyandhanar – became pleased.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+As the SrIvaishNavas entered SrIvaikuNtam, the divine gate keepers thought “these SrIvaishNavas, who have attained SrIvaikuNtanAtha, are desirable for us”; considering “they should enter our dominion”, they became pleased; the amarars (those who engage in kainkaryam) and munivars (those who engage in meditating on bhagavAn’s qualities) became pleased thinking “What a fortune for these SrIvaishNavas who were immersed in worldly pleasures on earth, to enter paramapadham!”
+
+viyandhanar is to be applied in both “*emadhidam pugudhenRu – viyandhanar*” and “*amararum munivarum viyandhanar*“.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *vaigundham pugudhalum …* – As the SrIvaishNavas reached paramapadham,
+  the divine gate keepers said “Those who are devotees of
+  SrIvaikuNtanAthan, are our lords; hence you should accept our abodes”.
+  The residents of paramapadham also remain similar to AzhwAr who said
+  in [thiruvAimozhi
+  3.7.1](https://divyaprabandham.koyil.org/index.php/2016/09/thiruvaimozhi-3-7-1-payilum-sudaroli/)
+  “*payilum thiruvudaiyAr evarElum – emmai ALum paramar*” (Those who
+  have the wealth of being together with bhagavAn to be eternally
+  engaged in him, even if they lack (high birth, knowledge, actions),
+  even in that same state, they are the supreme masters having us as
+  servitors in many births). The divine gate keepers will come forward
+  and welcome the SrIvaishNavas, hold the hands, take them to the
+  regions which are under their control and hand over the stick, which
+  is in their hands, to those SrIvaishNavas. As the ultimate goal of
+  those who reach paramapadham is kainkaryam and the routine of those
+  who are already present there is also kainkaryam, they will give
+  kainkaryam to the SrIvaishNavas and the SrIvaishNavs will also accept
+  it. “pugudha” – means “Come on! Enter!”
+- *vaidhaththu amararum munivarum* – They are guNa nishtar (munivars,
+  who are engaged in meditating on bhagavAn’s qualities) and kainkarya
+  nishtar (amarars, who are engaged in service) just like SrI
+  bharathAzhwAn and iLaiya perumAL (lakshmaNa)respectively.
+- *viyandhanar* – Became amazed.
+- *vaigundham puguvadhu maNNavar vidhiyE* – Became amazed thinking “Just
+  as seawater set out to climb a mountain, samsAris got the bhAgyam
+  \[mercy of bhagavAn\] of entering paramapadham!”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Ninth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “After reaching the entrance of SrIvaikuNtam and being accepted by the elders, the nithyasUris who are present there became amazed and wondered ‘How amazing that the samsAris (those who were in samsAra before) come to SrIvaikuNtam! What a fortune!’ “.
+
+*vaigundham pugudhalum vAsalil vAnavar*  
+*vaigundhan thamar emar emadhidam pugudhenRu  
+vaigundhaththu amararum munivarum viyandhanar  
+vaigundham puguvadhu maNNavar vidhiyE*
+
+As the SrIvaishNavas entered SrIvaikuNtam, the divine gate keepers thought “these SrIvaishNavas, who have attained SrIvaikuNtanAtha, are desirable for us”; considering “they should enter our dominion”, they became pleased; the amarars (those who engage in kainkaryam) and munivars (those who engage in meditating on bhagavAn’s qualities) became pleased thinking “What a fortune for these SrIvaishNavas who were immersed in worldly pleasures on earth, to enter paramapadham!”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऒऩ्बदाम् पासुरम्। “श्रीवैगुण्डनादऩुडैय अडियार्गळ् नमक्कु विरुम्बत्तक्कवर्गळ्” ऎऩ्ऱु, तिरुवासल् काक्कुम् मुदलिगळ् आसैयुडऩ् इरुन्द विदत्तै अरुळिच्चॆय्गिऱार्।
+
+*वैगुन्दम् पुगुदलुम् वासलिल् वाऩवर्*  
+*वैगुन्दऩ् तमर् ऎमर् ऎमदिडम् पुगुदॆऩ्ऱु*  
+*वैगुन्दत्तु अमररुम् मुऩिवरुम् वियन्दऩर्*  
+*वैगुन्दम् पुगुवदु मण्णवर् विदिये*
+
+श्रीवैगुण्डत्तिल् सॆऩ्ऱु पुगुन्दवुडऩ्, तिरुवासल् काक्कुम् मुदलिगळ् “श्रीवैगुण्डनादऩिऩ् विरुप्पत्तुक्कु आट्पट्टवर्गळ् नमक्कुम् विरुम्बत्तक्कवर्गळ्। ऎङ्गळ् इरुप्पिडत्तिल् वरवेण्डुम्” ऎऩ्ऱु उगन्दार्गळ्। अत्तेसत्तिले कैङ्गर्यबरर्गळाऩ अमरर्गळुम् कुणाऩुबवबरर्गळाऩ मुऩिवर्गळुम् “पूमियिले ताऴ्न्द विषयङ्गळिल् मूऴ्गियिरुन्दवर्गळ् परमबदत्तिले पुगुवदु ऒरु पाक्यमे!” ऎऩ्ऱु उगन्दार्गळ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+ऒंबत्तनॆय पासुरम्-  
+आळ्वाररु हेळुत्तारॆ, “श्रीवैकुंठद द्वारद बळिगॆ बंदु, हिरियरिंद ऒप्पिगॆ पडॆदुकॊंड मेलॆ, अल्लिद्द नित्यसूरिगळु आश्चर्य पडुत्ता योचिसुत्तारॆ, “संसारिगळु ( मॊदलु संसारदल्लिद्दवरु ) श्रीवैकुंठक्कॆ बरुवुदु ऎंतह अदृष्ट”.  
+***वैकुन्दम् पुगुदलुम् वाशलिल् वानवर्,  
+वैकुन्दन् तमर् ऎमर् ऎमदिडम् पुगुदॆन्‍ऱु,  
+वैकुन्दत्तमररुम् मुनिवरुम् वियन्दनर् ,  
+वैकुन्दम् पुगुवदु मण्णवर् विदिये ॥***  
+श्रीवैष्णवरु श्रीवैकुंठक्कॆ आगमिसिदाग , दिव्य द्वारपालकरु योचिसुत्तारॆ, “ श्रीवैकुंठवन्नु पडॆद ई श्रीवैष्णवरु नमगॆ बहळ बेकादवरु.” ऎंदु अवरु नम्म प्रदेशवन्नु प्रवेशिसबेकु ऎंदु परिगणिसुत्तारॆ. अवरु हर्शितरागुत्तारॆ. अमररु (कैंकर्‍यदल्लि तॊडगिरुववरु) मत्तु मुनिवरु (भगवंतन कल्याण गुणवन्नु ध्यानिसुववरु) इदन्नु आलोचिसि संतोषगॊळ्ळुत्तारॆ “भूमियल्लि लौकिक आनंददल्लि मुळुगिद्द ई श्रीवैष्णवरिगॆ , परमपदवन्नु प्रवेशिसलु ऎंतह अदृष्ट” ऎंदु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**तॊम्मिदव पाशुरमु- “**श्रीवैकुंठमु यॊक्क प्रवेश द्वारं वद्दकु चेरुकुनि, पॆद्दलचे स्वागतिंपबडिन तरुवात, अक्कड उन्न नित्यासूरुलु दिग्ब्रांतुलै, ‘संसारुलु (अंतकु मुंदु संसारंलो उन्नवारु) श्रीवैकुंठानिकि चेरुकुन्नारु! ऎंतटि अद्भुतमिदि! ऎंत अदृष्ठमु! अनि आश्चर्यपोतारु” अनि आळ्वारु विवरिस्तुन्नारु.
+
+वैगुंदं पुगुदलुं वाशलिल्‌ वानवर्‌  
+वैगुंदन्‌ तमर्‌ ऎमर्‌ ऎमदिडं पुगुदॆन्ऱु  
+वैगुंदत्तु अमररुं मुनिवरुं वियंदनर्‌  
+वैगुंदं पुगुवदु मण्णवर्‌ विदिये
+
+श्रीवैकुंठमुलोकि श्रीवैष्णवुलु प्रवेशिंचिनप्पुडु, दिव्य द्वारपालकुलु “श्रीवैकुंठान्नि साधिंचिन ई श्रीवैष्णवुलु मनकु कावाल्सिन वाळ्ळु” अनि भाविंचारु; “वारु मन राज्यंलोकि प्रवेशिंचालि” अनि तलचि आतृततो संतोषिंचारु; “भूमिपै लौकिक विषयाललो मुनिगि उन्न ई श्रीवैष्णवुलु परमपदमुलोकि प्रवेशिस्तुन्नारु, ऎंत अदृष्टं!” अनि अमरुलु (कैंकर्यमुलो पाल्गॊनेवारु) मरियु मुनिवर्लु (भगवत्गुणालनु ध्यानिंचेवारु) भाविंचारु.
+</details>
 </details>
 </details>

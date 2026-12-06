@@ -213,4 +213,111 @@ sollIr en ammAnai en AviyAvi tanai ellai il sIr en karumANikkac cuDarai nalla am
 
 nalla amudam peRaRku ariya vIDumAy alli malar virai ottu AN allan peN allan ellai il sIr en karu mANikkac cuDarai en AviyAvi tannai en ammAnai sollIr – All of you should sing the praise of my Lord who is Supreme Nectar here itself, obtained only through realizing and adopting Him as the only means, is like the fragrance of the lotus flower, [[P74]] very different from all those called men and women, is endowed with infinite auspicious qualities, is enjoyable and shining like the precious blue diamond, and is the Lord of my soul. SvAmi deshikan has described the main guNam sung in this pAsuram as ‘sad-guNa Amoda hR^idyam’ – (Amoda – delight, joy, pleasure; hR^idya – loved.) – He who is extremely likable because of His infinite kalyANa guNa-s and His delightful appearance. shrI UV lists the following guNa-s sung by AzhvAr in this pAsuram: ammAn – svAmittvam, His being the Lord of all; Avi – His act of controlling everything; en karu mANikkac cuDar – His saulabhyam or easy accessibility; ellai il sIr – His unlimited generosity associated with His unlimited wealth. In another dimension, He is a delight to enjoy in all respects cuDar – a delight for the eyes; amudu – a delight for the tongue; virai – a delight for the nose; Avi – a delight for the mind; and sollIr – a delight for the ears.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the ninth pAsuram – As [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) was unable to speak about [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), he completely stopped speaking; subsequently, out of desire (to speak about him), he calls everyone and starts engaging in a conversation with them.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “If you are able to speak about the unsurpassed sweet [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), please do so”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+In the ninth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who withdrew after deciding that he cannot speak about [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), out of utmost desire calls everyone and starts speaking to them.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Ninth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) will not stop speaking about him saying “I cannot”.  He says to samsAris (worldly people) “Can you all together speak about my lord?” \[Previously [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) said no one can speak about [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/); now he is calling out again to see if there is some intelligent ones who may be capable of doing that\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+en – for me  
+ammAnai – being the lord  
+en Avi – for my soul  
+Avi thanai – being the soul  
+ellai il – boundless  
+sIr – having qualities such as saukumAryam (beauty) etc  
+en karumANikkach chudarai – one who allowed me to experience his blue emerald like form  
+solleer – speak (if it is possible to do so for all of you together)
+
+when asked, the reason for being unable to speak about him,  
+nalla – being distinct (from worldly nectar)  
+amudham – eternally sweet nectar
+
+even for great yOgis  
+peRaRku – to attain  
+ariya – difficult  
+vIdumAy – the controller of the eternal land (of paramapadham – spiritual realm)  
+alli malar – in water lily flower  
+virai oththu – most enjoyable like the fragrance  
+peN allan – like he is different from women (due to his being a man)  
+AN allan – he is different from all men other than himself (due to his being purushOththama – supreme man)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Do so if you can speak about [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is my lord, who is the soul of my soul ([paramAthmA – in-dwelling super soul](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)), who is having boundless qualities such as beauty etc and who allowed me to experience his blue emerald like form; (when asked, the reason(s) for being unable to speak about him) he is eternally sweet nectar which is distinct from worldly nectar; he is the controller of paramapadham (spiritual realm) which is difficult to attain (even for great yOgis); he is most enjoyable like the fragrance in water lily flower; just as he is different from women (due to his being a man), he is also different from all men other than himself (due to his being purushOththama – supreme man) .
+
+Hence it is to be understood that it is difficult to speak about him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *solleer en ammAnai* – Oh ones who are able to enjoy worldly (lowly)
+  pleasures and explain about that! Can you speak about him?
+- *en ammAnai* –
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  who manifested his divine qualities and activities and thus engaged me
+  in proper servitude towards him.
+- *en Avi Avi thanai* – one who is the antharAthmA (in-dwelling super
+  soul) of my
+  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  (soul).
+- *ellai …* – Even if one can understand the limit of the qualities of
+  his divine svarUpam (true nature) \[such as gyAnam, Anandham etc\],
+  one can never understand the limit of the qualities of his divine
+  vigraham (form) \[such as saukumAryam etc\]. Also explained as
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) saying
+  “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  who allowed me to experience his unlimited auspicious qualities of the
+  divine svarUpam (true nature) and  his cool divine blue emerald like
+  beautiful form”.
+- *nalla amudham* – eternal and most enjoyable nectar. Also explained as
+  best among available nectar.
+- *peRaRku ariya vIdumAy* – being the mOksha purushArtham (liberation –
+  the fourth goal desired by
+  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s
+  \[dharma (righteousness), artha (wealth); kAma (enjoyment) and mOksha
+  (liberation) are the four goals desired by AthmA\].
+- *alli malar virai oththu* – For his sweetness, he is comparable to the
+  fragrance of the water lily flower.
+- *AN allan peN allan* – Not like any other man.  Just like he is unlike
+  any other woman, he is also unlike any other man. This indicates that
+  he cannot be compared to any one.
+</details>
+</details>
 </details>

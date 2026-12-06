@@ -1,7 +1,6 @@
 +++
 title = "०४ करुमवन् पाशम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३००५ - ०४</summary>
 
 करुमवऩ्पासम् कऴित्तुऴऩ्ऱुय्यवे,  
@@ -194,5 +193,190 @@ Of His great deliverance of Mount (Govardhan)
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 To extricate ourselves from the otherwise inextricable bondage of ‘Karma’ and to serve the Lord, the Āḻvār deems it but proper that we should reach this sacred hill where the Lord stays for ever, with great delight. That He is the great deliverer is writ large on the person of Lord Aḻakar enshrined there, proclaiming His great glory as the deliverer of the inhabitants of the pastoral village of Gokula from the fury of Indra, by holding aloft Mount Govardhana for a whole week during His Avatāra as Kṛṣṇa.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fourth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “the thirumalai (divine hill) where [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) mercifully resides to remove the bondage of karma and let the devotees serve and live \[happily\], is the apt refuge”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “to attain thirumalai which is surrounded by huge gardens and which is the abode of rakshaka (protector) , is the apt action \[for devotees\]”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+karumam – karmas which are bondage  
+van – difficult to eliminate  
+pAsam – attachments  
+kazhiththu – removed  
+uzhanRu – perform (services)  
+uyyavE – for the uplifting (of jIvAthmAs)
+
+(to remove the distress of the cowherd boys and girls)  
+peru – big  
+malai – hill  
+eduththAn – one who lifted and protected  
+pIdu – (his) glories of protecting others  
+uRai – residing eternally manifesting his radiance  
+kOyil – abode  
+varu – arriving (to rain) – laden  
+mazhai – clouds  
+thavazhum – floating  
+mAl – very tall  
+irum – wide  
+chOlai – having gardens  
+thirumalai adhuvE – thirumalai itself  
+adaivadhE – to reach  
+thiRam – to be done
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who lifted the big (gOvardhana) hill and protected the cowherd girls/boys, eternally resides manifesting his radiance in the divine abode of mAlirunjOlai that has very tall and wide gardens which are touched by the floating, laden clouds; he resides there to remove the karmas which are bondage and which are difficult to remove, and to accept the services of the jIvAthmAs; thus, to reach that thirumalai itself is that which is to be done \[by all\]. Since [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) emphasises thirumalai with the adjective of mAlirunjOlai (tall, wide gardens), the beautiful gardens of thirumalai being the goal is highlighted.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *karumavan pAsam kazhiththu uzhanRu uyyavE* –
+  [kUraththAzhwAn](http://acharyas.koyil.org/index.php/kurathazhwan/)
+  explained once “Can we do anything other than approaching thirumalai
+  to remove the bondage?”; that is also a nice explanation.
+  Alternatively –
+  [emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/)
+  explains this as “emperumAn descended here to remove our bondage and
+  accept our service”. Just like murAsura who built a fort covered by
+  pAsam (ropes) and tried to protect himself (eventually to be killed by
+  krishNa), the karmas which are covered by avidhyA (ignorance) etc.  To
+  remove the karma in the form of strong ropes and to uplift the
+  jIvAthmAs by accepting their services towards him. It is the objective
+  of his incarnations to remove the enemies and uplift others as
+  explained in bhagavadh gIthA 4.8 “*parithrANAya sAdhUnAm*” (to protect
+  the devotees).
+- *peru malai eduththAn* – He would perform impossible tasks to protect
+  his devotees. As the gOpas (cowherd boys) and gOpis (cowherd girls)
+  suffered as explained in SrIvishNu purANam 5.11.13
+  “*gOgOpIjanasankulam”* (cows, cowherd boys and girls are all
+  suffering), he protected them by lifting the gOvardhana hill. With
+  such glories, he arrived in thirumAlirunjOlai to reside here.
+- *peru malai* – the hill is so wide that all 5 lakh families who are
+  residents of the town \[AyarpAdi\] can take shelter underneath it.
+- *pIdu udai kOyil* – pIdu – perumai – aiSwaryam – wealth/greatness,
+  quality of helping while in danger etc.
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  protected having a hill as AdhEyam (one that is held), is now having a
+  hill as AdhAram (one that holds) to protect \[his devotees\]. The
+  temple where he manifests the greatness acquired by protecting cows
+  and cowherd boys/men
+- *varu mazhai thavazhum mAlirum chOlai* – As said in SrI rAmAyaNam
+  kishkinthA kANdam 28.22 “*samudhvahanthassalilAthibhAram balAkinO
+  vAridharA nadhantha: \| mahathsu SrungEshu mahItharANAm viSramya
+  viSramya puna: prayAnthi \|\|*” (Clouds which are laden with abundance
+  of water, which have nicely formed rows like a group of cranes which
+  make sounds, are resting on the great peaks of the mountains and
+  travelling subsequently), the clouds are travelling like pregnant
+  ladies elegantly climbing the hills. Clouds too are of kinds – those
+  which stay at the top and rain and those which keep travelling; here
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  compared to clouds as he was referred to as “*puyal mazhai vaNNar*”
+  previously.
+- *thirumalai adhuvE adaivadhu thiRamE* – it is the duty for every one
+  to reach thirumalai which is known as mAlirunjOlai; this is to be
+  done. Also explained as – take shelter of thirumalai which has
+  mAlirunjOlai (mAl – tall, irum – wide, chOlai – garden).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Fourth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “to attain thirumalai which is surrounded by huge gardens and which is the abode of rakshaka (protector) , is the apt action \[for devotees\]”.
+
+*karumavan pAsam kazhiththu uzhanRuyyavE*  
+*perumalai eduththAn pIdudai kOyil*  
+*varumazhai thavazhum mAlirunjOlai*  
+*thirumalai adhuvE adaivadhu thiRamE*
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who lifted the huge (gOvardhana) hill and protected the cowherd girls/boys, eternally resides manifesting his radiance in the divine abode of mAlirunjOlai that has very tall and wide gardens which are touched by the floating, laden clouds; he resides there to remove the karmas which are bondage and which are difficult to remove, and to accept the services of the jIvAthmAs; thus, to reach that thirumalai itself is that which is to be done \[by all\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+चौथे पासुरम में कहतें हैं कि हमारी सुरक्षा करने वाले एम्बेरुमान के निवास स्थान जो बड़े वाटिकाओं से घेरे दिव्य पर्वत है, उसे पहुँचना ही आवश्यक कार्य है।  
+
+करूमवन पासं कळित्तु उळनृय्यवे 
+
+पेरुमलै एडुत्तान पीडुरै कोयिल 
+
+वरुमळै तवळुं मालिरुन्चोलै 
+
+तिरुमलै अदुवे अड़ैवदु तिरमे 
+
+सुलझाने में कठिन कर्म जो साँसारिक बंधन हैं, उन्को सुलझ कर, आत्म उज्जीवन के निमित गोप गोपिकाओँ के दुःख निवारण करने केलिए जिसने ऊँचे गोवर्धन पर्वत को उठाया, उन्हीं को रक्षक के रूप में पाने के लिए तथा जीवात्माओं के कैंकर्य को स्वीकार करते हुए एम्पेरुमान उस स्थान पे निवास कर रहे हैं जहां गगन से स्पर्शित, वाटिकाओँ से भरे दिव्य पर्वत हैं और उसी जगह पहुंचना हर एक व्यक्ति के लिए अति आवश्यक है।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+नाऩ्गाम् पासुरम्। नम्मैक् काक्कुम् ऎम्बॆरुमाऩ् वाऴ्गिऱ पॆरिय पॊऴिल् सूऴ्न्द तिरुमलैयै अडैवदुवे सॆय्यवेण्डियदु ऎऩ्गिऱार्।
+
+*करुमवऩ् पासम् कऴित्तु उऴऩ्ऱुय्यवे*  
+*पॆरुमलै ऎडुत्ताऩ् पीडुऱै कोयिल्*  
+*वरुमऴै तवऴुम् मालिरुञ्जोलै*  
+*तिरुमलै अदुवे अडैवदु तिऱमे*
+
+कर्मङ्गळागिऱ कऴऱ्ऱ अरिय कयिऱुगळैक् कऴऱ्ऱि अडिमैसॆय्दु आत्माक्कळ् उज्जीवऩम् अडैयवे कोबर्गळ्/कोबिगैगळिऩ् तुऩ्बम् तीरुम्बडि पॆरिय मलैयै ऎडुत्तुक् कात्तवऩ् तऩ्ऩुडैय काप्पाळऩ् ऎऩ्गिऱ पॆरुमै विळङ्गुम्बडि वाऴ्गिऱ स्ताऩमाय् वरुगिऱ मेगङ्गळ् तवऴुम्बडि मिगवुम् उयर्न्दु परन्द सोलैयैयुडैत्ताऩ तिरुमलैयै अडैवदे सॆय्यवेण्डियदु।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**४.पासुरम्-** ई पासुरदल्लि आऴ्वार् रक्षकन ( कापाडुववन) वासस्थळवाद, बृहत्ताद वनगळिंद आवरिसल्पट्टिरुव तिरुमालिरुन्जोलैयन्नु पडॆयुवुदे जीवात्मरिगॆ सूक्तवाद कार्य ऎंदु हेळुत्तारॆ.  
+  
+**करुमवन् पासम् कऴित्तु उऴन्रुय्यवे  
+पॆरुमलै ऎडुत्तान् पीडुडै कोयिल्  
+वरुमऴै तवऴुम् मालिरुन्जोलै  
+तिरुमलै अदुवे अडैवदु तिऱमे॥**  
+  
+जीवात्मरन्नु गट्टियागि बंधिसिरुव, बिडिसिकॊळ्ळलु कष्टवागिरुव कर्मगळन्नु अळिसि, नम्म कैंकर्यगळन्नु स्वीकरिसलु, गोवर्धन बॆट्टवन्नु ऎत्ति हसुगळन्नु मेयिसुव हुडुगरु मत्तु हुडुगियरन्नु रक्षिसिद ऎंपॆरुमान् अत्यंतवागि प्रकाशिसुत्ता निरंतरवागि आकाशदल्लि तेलुत्तिरुव मोडगळु मुट्टुवंतिरुव ऎत्तरवाद मत्तु बृहत्ताद वनगळन्नु हॊंदिरुव दैविक वासस्थळवाद तिरुमालिरुन्जोलैयल्लि वासिसुत्तिद्दानॆ. अंतह तिरुमलैयन्नु सेरुवुदे नम्मॆल्लर उत्तमवाद कार्य!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**नाल्गव पाशुरमु-**  “दट्टमैन तोटलतो कप्पबडि उन्न रक्षक धाममैन तिरुमलनि पॊंदडं तगिनदि \[भक्तुलकि\]” अनि आळ्वार् तॆलुपुतुन्नारु.
+
+करुम वन्‌ पाशं कळित्तुळ न्ऱुय्यवे  
+पॆरुमलै ऎडुत्तान् पीडुऱै कोयिल्  
+वरु मळै तवळुं मालिरुंजोलै  
+तिरुमलै अदुवे अडैवदु तिऱमे
+
+गोवर्धन गिरिनि ऎत्ति व्रज वासुलनु  रक्षिंचिन भगवान्, विशाल तोटललो ऎत्तैन चॆट्लनु ताकुतू तेलियाडे मेघालु विहरिस्तुन्न अंदमैन तिरुमालिरुंजोलैलो दिव्य तेजस्सुनि वॆदजल्लुतू निवासुडै उंटुन्नाडु; अतडु अक्कड उंडि तॊलगिंचलेनि अतिकष्टमैन मन कर्म बंधालनु छेदिस्तू, जीवात्म सेवलनु अंदुकुंटुन्नारु; कावुन, मनमंदरमू चेरुकोवाल्सिनदि आ तिरुमलने.
+</details>
 </details>
 </details>

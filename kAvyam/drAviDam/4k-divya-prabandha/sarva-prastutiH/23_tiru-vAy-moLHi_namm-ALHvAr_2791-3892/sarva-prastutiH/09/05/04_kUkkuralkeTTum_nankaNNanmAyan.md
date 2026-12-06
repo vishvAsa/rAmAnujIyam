@@ -1,7 +1,6 @@
 +++
 title = "०४ कूक्कुरल्केट्टुम् नङ्कण्णन्मायन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७२० - ०४</summary>
 
 कूक्कुरल्केट्टुम् नङ्कण्णन्मायन् वॆळिप्पडान्  
@@ -164,5 +163,109 @@ But left in the lurch, my body and soul struggle a lot.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Nāyakī wonders why the amorous shouts of these merry birds, which could be heard all over, did not stir up her Lord’s emotions, in the same way as she reacted. She admonishes the parrots not to warble any more, in such high pitch and torment her, seeing that their cooings had not evoked the Lord’s response. The parrots would not, however, obey the Nāyakī and persisted in shouting. Apprehending that these birds were bent upon teasing her, the Nāyakī disclosed to them that her triple faculties of speech, thought and action had already fled over to the Lord and that the birds would, therefore, do well to shift their scene of activity to where her Lord was. The parrots could not swallow this statement of the Nāyakī, seeing that she was actually talking to them. The Nāyakī clarified that her body and soul were just tottering at this end and that she didn’t exist, in the real sense.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fourth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says to hens “Don’t torment me by making loud noise”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says to \[pea\]hens “Don’t torment me by making loud noise”. [krishNa](http://acharyas.koyil.org/index.php/sriman-narayanan/), who has amazing activities, is not appearing yet.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kOzhigAL – Oh peahens!  
+kUkkural – Your calling out for each other  
+kEttum – while it is audible even in his abode  
+nam – obedient (to be considered by everyone as “our own”)  
+mAyan – one who engages those who approach him, with his amazing qualities and acts  
+kaNNan – krishNa  
+veLippadAn – he is not coming;  
+num – your  
+sEvalum nIrum – your spouse and yourself together  
+mEl – further  
+kiLai koLLenmin – don’t call out as a group!  
+namakku – for us  
+vAkkum manamum karumamum – speech, mind and body  
+AngadhE – reached him;  
+Akkaiyum – body  
+Aviyum – life  
+andharam ninRu – in between  
+uzhalumE – being tormented.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh peahens! Though your calling out for each other is audible even in his abode, the obedient [krishNa](http://acharyas.koyil.org/index.php/sriman-narayanan/) who engages those who approach him, with his amazing qualities and acts, is not coming; your spouse and yourself together don’t call out as a group, further! Our speech, mind and body have reached him; the body and the life are being tormented in between. kOzhi – peahen; kiLaiththal – making sound.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kUkkural kEttum* – Even after hearing the way you make your sound.
+  She is thinking that there is not a single place where this sound
+  cannot reach.
+- *nam kaNNan* – His obedience is as popular as vatayaksha prasidhdhi
+  \[a ghost is present in this banyan tree – imaginary\].
+- *mAyan* – amazing personality; pretending to be truthful during union.
+- *veLippadAn* – He is not arriving, thinking that “she won’t survive
+  \[in my absence\]”; he is said as in SrI bhAgavatham 10.32.2 “…
+  *thAsAmAvirabUth …*” (He appeared amidst the cowherd girls like the
+  cupid for cupids)! rishi (sage) said “*AvirabhUth*” (appeared) and she
+  is saying “*veLippadAn*” (not appearing).
+- *mEl kiLai koLLEnmin* – High pitch. Don’t make high pitched sound
+  which matches your species and your romantic situation. As she was
+  being engaged, it increased its pitch.
+- *nIrum sEvalum* – When the peahen started, the peacock continued it
+  and completed it.
+- *kOzhigAL* – Should you come as a clan to defeat a woman? kOzhi –
+  mayil – peahen.
+
+[parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) considers the birds to be saying “Are we going to be bothered about your statement ‘do not torment me’? Would we stop without taking away all of your faculties? We need to complete the task we have taken up” and says “for that, you have to go there”.
+
+- *vAkkum manamum karumamum namakku AngadhE* – All my faculties (mind,
+  speech and body) are with him now, She is saying this thinking “these
+  birds will go there and make sound, which will make it unsustainable
+  for him, and he will arrive”.
+
+When asked “if they are there, how can you speak and act in this manner?” She says
+
+- *Akkaiyum Aviyum andharam ninRu uzhalumE* – Due to the previous
+  sorrows, my body and life are suffering in between \[neither here, nor
+  there\]. Like a horn which was held and released, we only have the
+  impressions. There is something which is needed here to be tormented
+  \[by you\], but the faculties which can be tormented are not here.
+</details>
 </details>
 </details>

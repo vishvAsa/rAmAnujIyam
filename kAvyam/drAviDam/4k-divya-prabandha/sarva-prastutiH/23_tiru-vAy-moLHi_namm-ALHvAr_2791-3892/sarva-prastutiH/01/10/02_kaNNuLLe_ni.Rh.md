@@ -291,4 +291,156 @@ He who exceeds all expectations of His devotee in conferring bliss. This is give
 
 The interpretation that BhagavAn is easily attainable through meditation and repeated chanting of His nAma-s with devotion seems to explain well the words 'eNNilum varum' - vigaNana sulabhan, which is close to the second interpretation above. SrI UV describes this as 'japa kAlattil mantra japa eNNikkaiyilum varuvAn.'
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the second pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) becomes absorbed in [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s quality of ultimate easy approachability for the most devoted towards him and the ones who just contemplate upon him.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is the cause of everything is accessible for those who are completely devoted towards him and those who just accept his existence.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Second pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) becomes available equally for both paramabhakthi (ultimate devotion) and parigaNanA (counting).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+maNNum nIrum eriyum nal vAyuvum viNNum Ay – Having the five elements – pruthivi (earth), ap (water), agni (fire), vAyu (air)  and AkASam (ether) as prakAram (forms)  
+viriyum – expand into the form of universe  
+empirAnai – my master  
+kAdhanmaiyAl – attachment out of devotion  
+thozhil – while doing praNAmam (obeisances), archanA (glorification) etc  
+kaN uLLE – not leaving their vision as said in bhagavath gIthA 4.11 “*thAms thathaiva bhajAmi aham*” (I reciprocate appropriately for those devoted persons)  
+niRkum – eternally exist  
+eNNilum – merely by contemplating his existence as said in thaiththiriya upanishath “*asthi brahmEthi chEdhvEdha*” (when he knows that brahmam exists)  
+varum – arrive at him (at his disposal)  
+ini – after [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) being easily approachable in both difficult and easy means  
+en vENduvam – (for us who have no other refuge) is there anything to be done?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+For those who worship [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) with attachment derived out of bhakthi, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who has the five elements as his form, who is my master, becomes eternally placed in front of them. For those who accept his existence too, he is at their disposal. After this, is there anything to be done by us?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kaNNuLLE niRkum kAdhanmaiyAl thozhil* – When one worships with
+  paramabhakthi (ultimate devotion),
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  will eternally stay in their vicinity. When they cannot exist without
+  him, he too will not be able to separate from them and will always
+  stay in front of them.
+- *eNNilum varum* – Few explanations:
+  - Even if one counts
+    [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+    along with other objects like gatam (pot), patam (cloth), [ISwara
+    (bhagavAn),](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+    [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+    will arrive in front of him thinking “at least he did not deny my
+    existence and counted me along with these objects”.
+  - If one says “there are [24 insentient
+    entities](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/),
+    [jIvAthmA
+    (sentient)](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+    is 25th entity and
+    [ISwaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+    is 26th element”,
+    [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+    will say “At least he accepted my existence along with these
+    entities” and arrive in front of him.
+  - He would arrive even one is not thinking about him (out of his own
+    will).
+  - When one counts 21, 22, 23, 24, 25, 26,
+    [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+    will say “I am 26” and come in front of him.
+- *varum* – will come – It does not mean that he will always be there.
+  If someone says “go” on seeing
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), he
+  would be prepared to do that as well.
+- *en ini vENduvam* – When
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  arrives equally for ultimate devotion and mere contemplation/counting,
+  is there any worry for me? When emperumAn is simply looking for
+  aprathishEdham (non-prohibition) and arrive at him at an opportune
+  time, what does the
+  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  need to do for his own welfare? A prapanna simply means one, who
+  understands this true nature of
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  \[being most compassionate\]. Just like emperumAn explained about his
+  nature and said in bhagavath gIthA 18.66 “*mA sucha:*” (do not worry)
+  to say “you do not have to fear for the losses occurred due to your
+  own defects”,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) too thinks
+  about
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  true nature and says “*en ini vENduvam*“. For the goal to be
+  accomplished, non-prohibition (not stopping emperumAn from bestowing
+  that goal) is only required. Any other qualification or
+  disqualification is insignificant. vEl vetti nambiyAr enquires
+  [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)
+  “When perumAL (srI rAma) surrendered unto the ocean (samudhrarAja), he
+  did that facing east etc. Does saraNAgathi also have certain
+  rules/regulations like other
+  means?” [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)
+  replies “vibhIshaNAzhwAn instructed perumAL to surrender to
+  samudhrarAja. But he himself did not even take a holy-dip in the ocean
+  before surrendering unto perumAL. From this we can understand that
+  since perumAL was born in ikshvAku vamsam and is one who gives great
+  importance to such AchAram (purification etc), he followed such rules.
+  Since vibhIshaNAzhwAn was born in rAkshasa family, he did not follow
+  any rules before surrendering. So, a qualified person need not give up
+  his qualification and unqualified person need not earn qualification.
+  Thus, this upAyam (saraNAgathi) is sarvAdhikAram (can be pursued by
+  all without discrimination)”. Those who
+  understand [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  greatness, will have faith in this.Others who think that the result is
+  given by the rituals themselves, will not have clear understanding of
+  this principle.
+- *maNNum …* –
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  is the most magnanimous person and the antharyAmi (in-dwelling soul)
+  of the five great elements which are the manifested form of his as
+  explained in thaiththiriya upanishat “*bahusyAm*” (let me be many).
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “When
+  such sarvESvaran who is the sustaining force for all entities other
+  than himself, thinks that he exists for those who have even a little
+  bit of attachment towards him, what is there to worry for this
+  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)?”
+  vAyu is stated as nal vAyu (good air) since it helps sustaining
+  everyone.
+- *viNNumAy* – being the antharyAmi for AkASam (ether) etc.
+- *viriyum* – expands, becomes manifested as stated in “*bahusyAm*“.
+- *empirAn* – one who helps me
+</details>
+</details>
 </details>

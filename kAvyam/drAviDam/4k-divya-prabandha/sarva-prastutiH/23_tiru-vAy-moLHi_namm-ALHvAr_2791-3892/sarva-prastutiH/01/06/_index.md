@@ -229,4 +229,155 @@ Following the pattern, hitherto noticed, of bringing to the fore a particular au
 
 The outward offerings may be trifles but, in God’s eye, they carry much weight, when offered in humility and devotion. Once some Princes had a desire to offer campaka flower to Lord Jagannatha at Pūri, knowing that it is His favourite flower. On going to the flower market, they found that all but a single flower had already been sold out. Each one of the Princes was keen on buying it and offered competitive price. One of them staked his entire fortune, bought the flower and offered it to the Lord. That night, God appeared in the Prince’s dream and said, “The debt of thy flower is very heavy. I cannot bear its weight”, thus showing His gracious acceptance of the sincerely made offering. As already stated, the Lord is above wants of any kind, and yet He greedily grabs at the selfless service rendered unto Him by the devotees disinterestedly, as an end in itself. In this decad, the Āḻvār enjoys and extols this great trait of the Lord.
 </details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+[Previous Decad](https://divyaprabandham.koyil.org/index.php/2015/08/thiruvaimozhi-1-5-valavezh-ulagu/ "thiruvAimozhi – 1.5 – vaLavEzh ulagu")
+
+[![krishna-vidhura - azhwar](https://divyaprabandham.koyil.org/wp-content/uploads/2015/08/krishna-vidhura-azhwar.jpg)](https://divyaprabandham.koyil.org/wp-content/uploads/2015/08/krishna-vidhura-azhwar.jpg)vidhura presenting banana peels to krishNa with great love
+
+**Highlights from [thirukkurugaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the sixth decad – for those who wonder “Is there any way for the most lowly person with very inferior tools to approach [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is avAptha samasthakAman (one who has all desires fulfilled), nirapEksha (one who has no expectations), paripUrNa (fully complete)?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains that though emperumAn is fully complete, he being very simple due to his sriya:pathithvam (being the husband of [srI mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/)) and those who worship do not have the ability to fully satisfy [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), and emperumAn too does not have any specific need that will be fulfilled by such offerings, as explained by [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) himself in the middle portion of bhagavath gIthA, approaching him is very easy to do.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+
+In the sixth decad – for those who wonder “Though he is simple with auspicious qualities, since he has no unfulfilled desires due to being the husband of srI mahAlaklshmi, what to do with our limited tools if it is difficult to worship him to match his complete nature?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s completeness is that which accepts the worshipper turning towards him alone as the single quality to acknowledge/accept him. To explain the simple nature of worshipping [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) highlights that:
+
+- there is no specific expectation in the offerings
+- there is no specific expectation in the qualification of the
+  worshipper
+- [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) does
+  not notice the defects of the worshipper
+- [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in
+  spite of being great, acknowledges the worshipper only seeing the
+  eternal relationship between them
+- [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) has
+  special attachment towards those who purely serve for the pleasure of
+  emperumAn
+- [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  greatly enjoyable by such devotees who are fully committed to
+  emperumAn only
+- being surrendered to
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  removes the unfavourable aspects is how the devotees pass their time
+- [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  removing the unfavourable aspects and fulfilling the favourable
+  aspects just for an anjali (joined palms) by the devotee
+- [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  removing the unfavourable aspects is purely by his sankalpam (vow) and
+  not any great effort from him
+- [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  will remove the unfavourable aspects at once
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+
+In the [first padhigam](https://divyaprabandham.koyil.org/index.php/2015/03/thiruvaimozhi-1-1-uyarvara/ "thiruvAimozhi – 1.1 – uyarvaRa"), [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) enjoyed [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) being sarvasmAthparan (superior to everyone else). In the [second padhigam](https://divyaprabandham.koyil.org/index.php/2015/04/thiruvaimozhi-1-2-vidumin/ "thiruvAimozhi – 1.2 – vIdumin"), he asked everyone to worship such supreme lord. Subsequently (in the [third padhigam](https://divyaprabandham.koyil.org/index.php/2015/05/thiruvaimozhi-1-3-paththudai/ "thiruvAimozhi – 1.3 – paththudai")), his easy approachability which is required for worshipping him is explained. Then (in [fourth padhigam](https://divyaprabandham.koyil.org/index.php/2015/07/thiruvaimozhi-1-4-anjiraiya/ "thiruvAimozhi – 1.4 – anjiRaiya")), [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explained his aparAdha sahathvam (tolerating mistakes) which is the cause for his easy approachability. Subsequently (in [fifth padhigam](https://divyaprabandham.koyil.org/index.php/2015/08/thiruvaimozhi-1-5-valavezh/ "thiruvAimozhi – 1.5 – vaLavEzh")), his simplicity and easy-going nature are explained. When asked “what is the use of all of these if he is very difficult to worship?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that he is svArAdhan (very easy to worship).
+
+In the previous padhigam, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) said “I am unqualified” and [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) convinced AzhwAr to be with him and then thinks that [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) was accepted by him for some purpose, but since then nothing has happened. Now, if one thinks that the insignificant [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) with his inferior tools cannot worship sarvEsvaran (supreme lord) matching his greatness, that is not true. Though [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), due to his being the master of [srI mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/), has no unfulfilled desires and does not become any more complete by the offerings given by the samsAri [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) who is bound in this material world), how can one worship him? When the [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) performs a small kainkaryam to fulfil his own nature of servitude, [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) considers that itself as a great favour. Since [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) already has everything and does not need to be satisfied any further by the [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)‘s offerings, since he is waiting to acknowledge the [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) irrespective of whatever is offered by him and since he is ready to freely interact with the [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) due to his being the master of srI mahAlakshmi, approaching [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is a lot easier unlike approaching other dhEvathAs. As one engages in bhagavath vishayam, all the obstacles will be removed. Approaching [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) would also be enjoyable; jIvAthmA need not seek out for additional materials to satisfy emperumAn. Since it is relating to approaching [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), there is no question of prathyavAya (limitations/mistakes); there is no restriction based on materials, time and the qualification of the worshipper. Thus [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is easily worshippable.
+
+nampiLLai beautifully explains sthOthra rathnam slOkam 28:
+
+*thvadhangrimudhhdhisya kadhApi kEnachith yathAthathA vApi sakruth kruthOnjali \|*  
+*thadhaiva mushNAthi asubhAni asEshatha: subhAni pushNAthi na jAthu hIyathE \|\|*
+
+- *thvadhangrimudhdhisya* – towards your lotus feet – specifically
+  saying your lotus feet excluding all other dhEvathAs, servitor is
+  always focussed on lotus feet
+- *kadhApi* – no restriction on time
+- *kEnachith* – no restriction on the qualification of the worshipper
+- *yathAthathA* – no restriction on the method
+- *vApi* – in any means unlike karmas where all rules are to be followed
+- *sakruth* – just once (no need to repeat)
+- *krutha*: – that which was done (doing itself is enough to attain the
+  results, no need for perfection)
+- *anjali*: – simple joining of palms – distinguished from great
+  penances etc., which are done with lots of cost and
+- *thadhaiva* – at once – unlike those karmas which produce result at a
+  different time, place etc.
+- *mushNAthi* – (obstacles) leaving casually without his knowing about
+  it
+- *asubhAni* – all sins – unlike each sin being removed by individual
+  karmas
+- *asEshatha*: – including taste/impressions – unlike the karmas which
+  only remove the sins and not the taste for repeating the sin
+- *subhAni* – all auspiciousness – unlike each karma bringing about
+  specific individual auspicious aspects
+- *pushNAthi* – nurtures – all those sins are replaced with
+  auspiciousness
+- *na jAthu hIyathE* – never diminishes – unlike karmas which get
+  exhausted after giving the result
+
+nampiLLai then explains bhagavath gIthA slOkamn 9.26:
+
+*pathram pushpam palam thOyam yO mE bhakthyA prayachchathi \|*  
+*thadhaham bhakthi upahruthamasnAmi prayathAthmana: \|\|*
+
+- *pathram* … – He does not discriminate based on the offerings which
+  were made (leaf, flower, fruit, water) but only the love in the heart
+  towards him
+- *asnAmi* – he accepts them as if they are the ones he is greatly
+  longing for; it is also explained as – just like the devotee submits
+  them while trembling with great love,
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) too
+  accepts them while trembling with great love.
+
+mahAbhAratham udhyOga parvam 87.13 “*anyath pUrNAdhapAm kumbhAdhithyAdhi*” ([bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) vishNu does not expect anything more than a pot of water for washing hands/feet and a kind enquiry).
+
+nampiLLai also quotes mOksha dharmam slOkam 171.63:
+
+*yA: kriyAssamprayukthA: syurEkAntha gathabudhdhibhi: \|  
+thAssarvA:sirasA dhEva: prathigruhNAthi vai svayam \|\|*
+
+- *yA: kriyAs samprayukthAssyu:* – all actions of theirs are most
+  acceptable, just like interactions with one’s beloved
+- *EkAntha gathabudhdhi:* – one who is fully focussed on
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+- *thAssarvA:* – everything among them
+- *sirasA prathigruhNAthi* – whatever was kicked by such devotee with
+  his
+  feet, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  accepts them at his head
+- *dhEva:* – most worshippable
+  ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/))
+- *svayam* – himself. Though one may be very rich, one will not appoint
+  some one to fan/wipe the sweat of his wife. Similarly,
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  will accept everything personally from his devotees.
+
+In this way, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) establishes that it is very easy to worship [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+
+Each pAsuram is discussed subsequently.
+
+- [pAsuram
+  1](https://divyaprabandham.koyil.org/index.php/2015/08/thiruvaimozhi-1-6-1-parivathil-isanai/ "thiruvAimozhi – 1.6.1 – parivathil Isanai")
+- [pAsuram
+  2](https://divyaprabandham.koyil.org/index.php/2015/08/thiruvaimozhi-1-6-2-madhu-ar/ "thiruvAimozhi – 1.6.2 – madhu Ar")
+- [pAsuram
+  3](https://divyaprabandham.koyil.org/index.php/2015/08/thiruvaimozhi-1-6-3-idum-eduppum/ "thiruvAimozhi – 1.6.3 – Idum eduppum")
+- [pAsuram
+  4](https://divyaprabandham.koyil.org/index.php/2015/08/thiruvaimozhi-1-6-4-anangu-ena/ "thiruvAimozhi – 1.6.4 – aNangu ena")
+- [pAsuram
+  5](https://divyaprabandham.koyil.org/index.php/2015/08/thiruvaimozhi-1-6-5-kolgai-kolamai/ "thiruvAimozhi – 1.6.5 – koLgai koLAmai")
+- [pAsuram
+  6](https://divyaprabandham.koyil.org/index.php/2015/08/thiruvaimozhi-1-6-6-amutham-amarargatku/ "thiruvAimozhi – 1.6.6 – amutham amarargatku")
+- [pAsuram
+  7](https://divyaprabandham.koyil.org/index.php/2015/08/thiruvaimozhi-1-6-7-nil-kadal/ "thiruvAimozhi – 1.6.7 – nIL kadal")
+- [pAsuram
+  8](https://divyaprabandham.koyil.org/index.php/2015/08/thiruvaimozhi-1-6-8-kazhimin-thondirgal/ "thiruvAimozhi – 1.6.8 – kazhimin thoNdIrgaL")
+- [pAsuram
+  9](https://divyaprabandham.koyil.org/index.php/2015/08/thiruvaimozhi-1-6-9-tharuma-arum/ "thiruvAimozhi – 1.6.9 – tharuma arum")
+- [pAsuram
+  10](https://divyaprabandham.koyil.org/index.php/2015/08/thiruvaimozhi-1-6-10-kadivar-thiya/ "thiruvAimozhi – 1.6.10 – kadivAr thIya")
+- [pAsuram
+  11](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-6-11-madhavan-pal/ "thiruvAimozhi – 1.6.11 – mAdhavan pAl")
+</details>
 </details>

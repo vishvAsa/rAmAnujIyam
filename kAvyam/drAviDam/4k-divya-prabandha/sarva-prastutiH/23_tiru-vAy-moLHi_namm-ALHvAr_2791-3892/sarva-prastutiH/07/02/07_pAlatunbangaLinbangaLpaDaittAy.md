@@ -1,7 +1,6 @@
 +++
 title = "०७ पालतुन्बङ्गळिन्बङ्गळ्पडैत्ताय् \\!"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४७० - ०७</summary>
 
 पालतुन्बङ्गळिन्बङ्गळ्पडैत्ताय् \!  
@@ -218,5 +217,235 @@ The Nāyakī’s address, as above, quoted by the Mother, when analysed, would r
 \(v\) “*You, my Sanctifier*!” The Lord has instilled in the Nāyakī sanctity, by way of endowing her with the firm conviction that He is her sole Saviour, a belief which remains unshaken, even in the most desperate situation.
 
 \(vi\) *Tender darling* like unto a creeper which can thrive only when it twists round a pole, firm and fixed, like unto the Lord Himself. The mother says, her daughter is shedding tears in plenty, unable to endure her separation from the Lord. Actually, it was on account of His indefatigable efforts that He has been able to induct in her such assiduous love for Him and yet, He would not come and see for Himself, the fruits of His labour!
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the seventh pAsuram, [parAnguSa nAyaki’s](http://acharyas.koyil.org/index.php/nammazhwar/) mother says “My daughter is saying – you consider the nature of entities and give them joy and sorrow as much as they can handle; how can you torment me?” Alternative explanation – “Has your nature changed from protecting the followers and tormenting the unfavourable ones?”
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [parAnguSa nAyaki’s](http://acharyas.koyil.org/index.php/nammazhwar/) mother says “My daughter is in anguish speaking about emperumAn’s qualities, such as reclining on the ocean for the protection of his devotees”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction – those were piLLAn’s opinions. [parAnguSa nAyaki’s](http://acharyas.koyil.org/index.php/nammazhwar/) mother is thinking “Due to her relationship with me, this tender shoot like girl, has to go through this type of suffering in the presence of emperumAn who has the qualities to protect those helpless people who surrender unto him”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ennudai – my  
+kOmaLam – tender natured  
+kozhundhu – my daughter who is like a slender creeper  
+pAla – in every place  
+thunbangaL – sorrows for those who are not surrendered  
+inbangaL – joy for the surrendered ones  
+padaiththAy – one who created
+
+(even the most offensive ones)  
+paRRu – attachment  
+ilAr – like jayantha who did not have  
+paRRa – to surrender  
+ninRAnE – one who stands as the refuge for those who don’t have refuge  
+kAla chakkaraththAy – being the controller of the wheel of time (to ensure that the apt time for the surrendered ones be at his disposal, having the units such as month, season, year etc)
+
+(to protect the devotees)  
+kadal – in the divine milk ocean  
+kadal vaNNA – like an ocean reclining on another ocean  
+idam koNda – mercifully resting
+
+(leaving behind that form in the milk ocean)  
+kaNNanE – Oh one who appeared as krishNa for the protection \[of devotees\]!  
+ennum – says;
+
+(for those who came subsequent to the times of krishNAvathAram)  
+sEl – fish  
+koL – having  
+thaN – cool  
+punal – water \[kAvEri\]  
+sUzh – surrounded  
+thiruvarangaththAy – Oh one who is residing in kOyil (SrIrangam)!  
+ennum – says;
+
+(with that saulabhyam (easy approachability)  
+en – for me to immerse  
+thIrththanE – Oh one who is like a ghat!  
+ennum – says;
+
+(seeing his non-arrival even after such crying out)  
+kOlam – beautiful  
+mA – expansive  
+mazhai – cool  
+kaN – eye  
+pani – tears  
+malga – to be filled  
+irukkum – remains inactive.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+My tender natured daughter who is like a slender creeper says “You created sorrows for those who are not surrendered and joy for the surrendered ones in every place; you stand as the refuge for those who don’t have refuge even for those who did not have attachment like jayantha, to surrender; you are the controller of the wheel of time; you are mercifully resting in the divine milk ocean, like an ocean reclining on another ocean; oh one who appeared as krishNa for the protection \[of devotees\]! Oh one who is residing in kOyil (SrIrangam) which is surrounded by cool water \[kAvEri\] having fish in it! Oh one who is like a ghat for me to immerse into!” She then remains inactive with tears filled in her beautiful, expansive eyes.
+
+This pAsuram is not directly spoken by the mother of parAnguSa nAyaki, but is presenting her thoughts indirectly. Alternative explanation – up to “kadal vaNNA” could be seen as direct words of the mother and the portion starting from “kaNNanE” could be seen as  parAnguSa nAyaki’s words.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *pAla* … – Oh one who created joy and sorrow appropriate to the place!
+  pAl – place; as “*appAl*“, “*ippAl*” means that place, this place
+  respectively. pAla – at every place. If you give the suffering of all
+  those who are in separation from you, to my daughter, can she tolerate
+  that? Alternative explanation – Have you not made arrangements for
+  protection of the surrendered ones and the suffering of those who have
+  not surrendered? pAl – method. Are you not of the nature as mentioned
+  in [thiruvAimozhi
+  2.6.1](https://divyaprabandham.koyil.org/index.php/2016/04/thiruvaimozhi-2-6-1-vaikundha-manivannane/)
+  “*seygundhA arum thImai un adiyArkkuth thIrththu asurarkkuth thImaigaL
+  seygundhA*” (oh one who has the weapon named kundha, who does not
+  hesitate bestowing results on your devotees by elminating cruel sins
+  and transferring them to those who are demoniac causing them
+  disaster!). Is the previously established methods not applicable for
+  her? pAl means part, nature, place and method. When that which cannot
+  be tolerated by himself was pursued by emperumAn himself, can we do
+  anything about it?
+
+Considering emperumAn is saying “There is no fault in me, you should also have something in you to attain the result”,
+
+- *paRRilAr paRRa ninRAnE* – Have you not descended here and mercifully
+  reclined to be the refuge for those who have nothing in them? Is this
+  reclining posture for nithyasUris? \[No\] Are you not the refuge for
+  persons like jayantha (indhra’s son) who disowned you! Aren’t you
+  explained as the refuge in SrI rAmAyaNam sundhara kANdam 38.34
+  “*thamEva SaraNam gatha:*” (He surrendered to SrIrAma only)?
+
+emperumAn says “Alright! But there is a time for that”,
+
+- *kAla chakkaraththAy* – Isn’t the wheel of time under your disposal?
+  Did you not turn day into night for your devotee?
+
+Alternative explanation – emperumAn is saying “But there are hurdles”,
+
+- *kAla chakkaraththAy* – You are having the divine chakra to eliminate
+  such enemies.
+
+Even if you have the weapon, you cannot say “I live too far away from you”!
+
+- *kadal idam koNda kadal vaNNA* – You have arrived closer to us and are
+  reclining in milk ocean to protect us. Did you not beautifully lie
+  down on the milk ocean, like one ocean lying on top of another?
+
+emperumAn asks “So, can you not come there?”
+
+- *kaNNanE* – Did you not come and help as krishNa to those cowherd men
+  and women who could not hear \[reach\] your presence there?
+- *kaNNanE ennum* – Did you not leave that reclining posture and accept
+  this abode as said in hari vamsam 113.62 “*nAgaparyankamuthsrujya
+  hyAgathO mathurAmpurIm*” (he descends from the serpent bed to the town
+  of mathurA)?
+
+emperumAn says “but you have missed it”, she says “did you not arrive in kOyil (SrIrangam) and mercifully recline here to make that krishNAvathAram look like parathvam (form in paramapadham)?”
+
+- *sEl koL …* – Isn’t said in SrI rAmAyaNam ayOdhyA kANdam 53.31
+  “*muhUrtham api jeevAva: jalAn mathsyA vivOdhruthau”* (if we separate
+  from you, we will die like a fish out of the water); only if the
+  creatures which live in water can live on land, she can survive
+  without you. Having taken up this town as your abode, does it fit your
+  nature to not manifest yourself to her?
+- *en thIrththanE ennum* – She is saying “oh one who made me fully exist
+  for you even when you disregard me!”; (Or she is talking about how
+  emperumAn’s purity which made it impossible for her to mingle with
+  others;) also her saying “the ghat where I immerse into”.
+- *kOlam …* – She stood in an attractive manner, with her eyes filled
+  with tears which eliminate her stress. This beautiful form of hers is
+  wasted like a moon shining in a forest! Instead of shedding tears like
+  this, she could have engaged in some sAdhanam \[such as bhakthi
+  yOgam\] and could have lost it at the time of getting the result!
+- *ennudaik kOmaLak kozhundhE* – Can my daughter who is too tender to
+  unite with him, tolerate this separation from him? nanjIyar would
+  mercifully say “Just as one would not see the eyes/face of the doctor
+  when the muscle tightens \[as part of the treatment\], the mother is
+  speaking to periya perumAL avoiding eye-contact”.
+- *kozhundhu* – When the creeper is looking for a support, it is being
+  laid on the ground. SrI rAmAyaNam ayOdhyA kANdam 118.34 “*pathi
+  samyOga sulabham vaya:*” (my apt age to be married to a man). vangi
+  puraththu nambi explains the reason for lack of specific conclusion
+  \[request to periya perumAL as in previous pAsurams\] is – the mother
+  is feeling the anguish thinking “She has crossed the boundary of
+  redemption, what can I tell him?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Seventh pAsuram. [parAnguSa nAyaki’s](http://acharyas.koyil.org/index.php/nammazhwar/) mother says “My daughter is in anguish speaking about emperumAn’s qualities, such as reclining on the ocean for the protection of his devotees”.
+
+*pAla thunbangaL inbangaL padaiththAy! paRRilAr paRRa ninRAnE!*  
+*kAla chakkaraththAy! kadal idam koNda kadalvaNNA! kaNNanE! ennum*  
+*sEl koL thaN punal sUzh thiruvarangaththAy! ennum en thIrththanE! ennum*  
+*kOla mA mazhaik kaN pani malga irukkum ennudaik kOmaLak kozhundhE*
+
+My tender natured daughter who is like a slender creeper says “You created sorrows for those who are not surrendered and joy for the surrendered ones in every place; you stand as the refuge for those who don’t have refuge even for those who did not have attachment like jayantha, to surrender; you are the controller of the wheel of time; you are mercifully resting in the divine milk ocean, like an ocean reclining on another ocean; oh one who appeared as krishNa for the protection \[of devotees\]! Oh one who is residing in kOyil (SrIrangam) which is surrounded by cool water \[kAvEri\] having fish in it! Oh one who is like a sacred river ghat for me to immerse into!” She then remains inactive with tears filled in her beautiful, expansive eyes.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+एऴाम् पासुरम्। अडियार्गळैक् काक्क उदवुम् तिरुप्पाऱ्कडलिल् सयऩित्तिरुप्पदु आगिय कुणङ्गळै उडैयवऩ् तऩ्मैगळैच् चॊल्लि वरुन्दुगिऱाळ् ऎऩ्गिऱाळै
+
+*पाल तुऩ्बङ्गळ् इऩ्बङ्गळ् पडैत्ताय्! पऱ्ऱिलार् पऱ्ऱ निऩ्ऱाऩे!*  
+*काल सक्करत्ताय्! कडल् इडम् कॊण्ड कडल्वण्णा! कण्णऩे! ऎऩ्ऩुम्*  
+*सेल् कॊळ् तण् पुऩल् सूऴ् तिरुवरङ्गत्ताय्! ऎऩ्ऩुम् ऎऩ् तीर्त्तऩे! ऎऩ्ऩुम्*  
+*कोल मा मऴैक् कण् पऩि मल्ग इरुक्कुम् ऎऩ्ऩुडैक् कोमळक् कॊऴुन्दे*
+
+ऎऩ्ऩुडैय मॆऩ्मैत्तऩ्मैयै उडैय कॊऴुन्दुबोले मॆलिन्दिरुक्कुम् इवळ् “ऎल्ला इडङ्गळिलुम् ऎदिरिगळुक्कुत् तुऩ्बङ्गळैयुम् अडियार्गळुक्कु इऩ्बङ्गळैयुम् उण्डाक्किऩवऩे! वेऱु पुगल् इल्लादवर्गळाऩ जयन्दऩ् (कागासुरऩ्) मुदलियवर्गळुम् पऱ्ऱुम्बडि निऩ्ऱवऩे! काल सक्करत्तै नडत्तुबवऩे! कडलिले ऒरु कडल् साय्न्दाऱ्पोले सयऩित्तिरुप्पवऩे! कण्णऩे! सेल्गळै उडैय कुळिर्न्द नीर् सूऴ्न्द तिरुवरङ्गत्तिले सयऩित्तिरुबवऩे!” ऎऩ्ऱु सॊल्लि कण्णीर् मल्ग सॆयलऱ्ऱु इरुप्पाळ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+पासुरम् 7:  
+परांकुश नायकिय तायियु हेळुत्ताळॆ. “नन्न मगळु ऎंपॆरुमानर गुणगळाद तन्न भक्तर रक्षणॆगागि समुद्र शयनरागिरुवुदु मुंतादुवुगळन्नु हेळलु उत्सुकळागिरुत्ताळॆ.  
+**पाल तुन्बङ्गळ् इन्बङ्गळ् पडैत्ताय् पट्रिलार् पट्र निन्‍ऱाने  
+कालशक्करत्ताय् कडल् इडम् कॊण्ड कडल्‍वण्णा कण्णने ऎन्नुम्  
+शेल्‍कॊळ् तण् पुनल् शूऴ् त्तिरुवरङ्गत्ताय् ऎन्नुम् ऎन्‍तीर्त्तने ऎन्नुम्,  
+कोलमामऴैकण् पनि मल्‍ग इरुक्कुम् ऎन्नुडै क्कोमळक्कॊऴुन्दे॥**  
+नन्न नाजूकाद प्रवृत्ति हॊंदिरुव मगळु अवळु ऒंदु ऎळॆयदाद बळ्ळि इद्द हागॆ. नीनु निन्नल्लि शरणागति हॊंददवरिगॆ दुःखवन्नू , शरणागति हॊंदिदवरिगॆ संतोषवन्नू ऎल्ला प्रदेशगळल्लियू कॊडुत्तीय. नीनु आश्रयविल्लदवरिगॆ आश्रयवागियू , जयंतनंतॆ निन्नल्लि शरणागतियागिल्लदवरिगू आश्रयनागिरुवॆ. नीनु समयद चक्रवन्नु नियंत्रिसिरुवॆ. नीनु करुणॆयिंद हालिन समुद्रदल्लि शयनिसिरुवॆ. आ नोटवु ऒंदु समुद्रवु इन्नॊंदु समुद्रद मेलॆ मलगिरुव हागिदॆ. ओह्! नीनु कृष्णनागि निन्न भक्तरन्नु रक्षिसलु अवतरिसिरुवॆ. ओह्! कोयिल्(श्रीरंगं)नल्लि नॆलॆसिरुववने! अदु कावेरिय तण्णगिन नीरिनिंद मत्तु अदरल्लि इरुव मीनुगळिंद सुत्तुवरियल्पट्टिदॆ. ओह्! नीनु पवित्रवाद ऒंदु नदियंतॆ! अदरल्लि नानु मुळुगबेकॆंदिरुवॆ. ऎंदु हेळि तानु निष्क्रियवागि, कंबनिगळन्नु तन्न सुंदरवाद, विशालवाद कण्णुगळल्लि तुंबिकॊळ्ळुत्ताळॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**एडव पाशुरमु-**  “तन भक्तुल रक्षण कॊरकै क्षीर सागरमुलो शयनिंचि उन्नाडु, अनि भगवानुडि अनेक गुणालनु वेदनतो ना बिड्ड कीर्तिस्तुंदि” अनि परांकुश नायकि यॊक्क तल्लि तॆलियजेस्तुंदि.
+
+पाल तुन्बंगळ्‌ इन्बंगळ्‌ पडैत्ताय्‌ पऱ्ऱिलार् पऱ्ऱ‌ निन्ऱाने!  
+काल शक्करत्ताय्‌ ! कडल्‌ इडं कॊंडकडल्वण्णा ! कण्णने ! ऎन्नुं  
+शेल्‌ कॊळ्‌ तण्‌ पुनल्‌ शूळ्‌ तिरुवरंगत्ताय्‌! ऎन्नुं ऎन्‌ तीर्तने! ऎन्नुं  
+कोल मा मळैक्कण्‌ पनि मल्ग इरुक्कुं ऎन्नुडै क्कोमळ क्कॊळुंदे
+
+सन्ननि तीगलांटि सुन्नित स्वभावं उन्न ना कूतुरु इला अंटुंदि- “नीवु प्रति चोट शरणागति चेसिनवारिकि सुखालु शरणागति चेयनिवारिकि दुःखालनु कलिगिंचावु; आश्रयिंचिन वारिकि आश्रितुडिविगा, नी पट्ल प्रपत्तुलु लेनि जयंत वंटि  वारिकि कूडा आश्रयं कलिपिंचिन वाडवु. काल चक्रान्नि नियंत्रिंचुवाडा! दिव्य क्षीर समुद्रंलो शयनिंचि उन्न नी विशाल दिव्य स्वरूपमु, ऒक महासागरमु मरॊक महासागरमुपैन शयनिंचि उन्नट्लुन्नदि;  भक्त रक्षणकै कृष्णुडिगा अवतरिंचिनवाडा! चेपलतो निंडि उन्न  चल्लनि कावेरि नीटितो चुट्टुमुट्टबडिन कोयिल् (श्रीरंगं) लो कॊलुवै उन्नवाडा! नीवु नाकु सुलुवुगा मुनक वेयडानिकि वीलैन 
+पवित्र नदी तीरमु वंटि वाडवु!” अनि कीर्तिस्तुंदि. आमॆ तन अंदमैन कळ्ळलो कन्नीळ्लनु निंपुकॊनि अला निच्चेष्ठुरालै निलिचि उंटुंदि.
+</details>
 </details>
 </details>

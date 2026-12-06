@@ -1,7 +1,6 @@
 +++
 title = "+०१ तेविमारावार् तिरुमगळ्"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
@@ -73,5 +72,93 @@ title = "+०१ तेविमारावार् तिरुमगळ्"
 In the last decad, the Āḻvār longed for the pleasure of singing Tiruvāymoḻi before the Divine couple at Tiruvāṟaṉviḷai and rendering unto Them other kinds of service as well. But then, the project did not get off the ground and non-fulfilment of his cherished desire made the Āḻvār grow sceptical of the Lord’s bonafides and His ability to concede the wish of His devotees. This doubt is expressed in this decad.
 
 The Āḻvār feels vexed that he has been thwarted from achieving his desired objective even under the most propitious circumstances. The Divine consorts are beside the Lord, reclining on the serpentbed at Tiruvāṟaṉviḷai, ready to grant him audience and the ‘Nitya Sūrīs’ are also around; the Lord is omnipotent and can easily meet the aspirations of the devotees by assuming any Form, suited to the purpose and on his part, the yearning is much-too-deep. And yet, the Āḻvār could not achieve his objective, giving rise to frustration that casts doubts in his mind as to whether the well-known traits of the Lord such as His readiness to respond to the requests of His devotees, looking upon their woes as His own, in the sense that they are but His modes etc., have become ineffective, because of him. This was precisely how Sītā bemoaned her miserable lot during her captivity in Laṅkā, seriously suspecting Śrī Rāma’s intentions and inclinations towards her. As a matter of fact, the saint, subsist solely on the sweet contemplation of the Lord’s auspicious traits and once this vital communication is cut out, they will just cease to exist. The Lord apprehended that the Āḻvār, sunk in despair under the delusion that the Lord’s auspicious traits have dried up, might collapse altogether and, therefore, set at naught his doubts by calling upon him to ponder over all that He had done for him earlier and assuring Him of the due fulfilment of whatever He intended to do further for him. Thus consoled, the Āḻvār feels elevated from the erstwhile depression.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+**Highlights from **[thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)**‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+
+In the first decad – as [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) desired to perform services in archAvAthAra sthalam, but could not have his desires fulfilled, with great sorrow, he feels great craving to serve [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) highlights the following aspects of him:
+
+1.  his complete wealth (nithya vibhUthi and leelA vibhUthi, spiritual
+    and material realms) which is the cause for AzhwAr’s desire 2.  the great enjoyability of his incarnations which are done for the
+    protection of the realms 3.  his ability to eliminate the unfavourable aspects, while being
+    humble towards his devotees 4.  his favourable and unfavourable forms towards his devotees and
+    enemies respectively 5.  his protection in all different forms 6.  his being the AthmA of everything 7.  his being enjoyable in all different forms 8.  his reclining in the kshIrArNava (milk ocean) in protection for his
+    devotees 9.  his residing in the parampadham (spiritual realm) which is the
+    ultimate goal for everyone 10. the ultimate greatness acquired by emperumAn’s great favour in the
+    form of AzhwAr’s desire
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) meditated upon these aspects, and mercifully explains how such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) appeared in front of him as per his desire and calmed him.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+
+AzhwAr thought “sarvESvaran, as explained in paryanka vidhyA, remained seated on thiruvanthAzhwAn (AdhiSEshan), along with his dear consorts, being served by his eternal associates in thiruvARanviLai, to hear thiruvAimozhi; let me go there, make him listen to thiruvAimozhi, engage in favourable acts and enjoy him”; but it remained a desire, and could not be fulfilled. AzhwAr became very upset thinking “even as his dear consorts are present near him, even as the nithyasUris are present, even as the opulence to fulfil any of his desires is present, even as he has the divine archA (deity) form for the sake of his devotees, and even as there is no shortage in my desire, I am not getting my desires fulfilled!” AzhwAr expects only two qualities from sarvESvaran:
+
+- his being totally dependent on his devotees
+- his aptness to consider the sorrows of all other entities as his own,
+  due to all other entities being his prakAram (form, attribute) and his
+  being the prakAri (underlying soul)
+
+AzhwAr did not see that happen towards himself; AzhwAr started excessively doubting “is sarvESvaran going to lose these qualities, after my birth?” emperumAn thought “if AzhwAr who sustains with knowledge about my qualities, suspects my qualities, he will not sustain himself; we cannot lose him; let me think about a means to pacify him” and said to him “Come on! Why are you unnecessarily doubting everything? Have I not done anything for you? I who favoured you to this extent, will also do the remaining favours; please do not unnecessarily doubt like this” and pacifies AzhwAr by manifesting his auspicious qualities starting with his ability to infuse enthusiasm in others and the favours he did to AzhwAr; AzhwAr being pacified, meditates upon those qualities and becomes pleased.
+
+\[nampiLLai explains how sIthA pirAtti highlights her excessive doubt, in SrI rAmAyaNam sundhara kANdam 26.13\]
+
+- *prAgya:* – One who has great knowledge so that those who don’t have
+  enough knowledge will not lose him, as he knows the ability of himself
+  and the others.
+- *kruthagyaScha* – One who knows to present himself so that the one who
+  approaches him will give up hatred towards him and start facing him
+  favourably.
+- *sAnukrOSScha* – One who feels pity for the loss of those who don’t
+  know how to approach him even after having sufficient knowledge.
+- *rAghava:* – This is not just his quality; it is coming in his family
+  heritage.
+- *sathvruththa:* – One who fully exists for the nourishment of others.
+- *kyAtha:* – In this manner, he is popular even in the enemy camp.
+- *niranukrOSaSSankE* – Due to his non-arrival, I doubted perumAL (SrI
+  rAma) who has all these auspicious qualities, to be a hard-hearted
+  person who has none of these qualities. He will never be devoid of
+  auspicious qualities.
+- *math bhAgya sankshayAth* – This is only due to my lack of fortune.
+
+AzhwAr too said “*aRivonRum sangippan vinaiyEn*” (I being sinful, doubt emperumAn’s qualities) \[7th pAsuram\]. ALavandhAr mercifully explains this SlOkam to be matching this decad.
+
+Each pAsuram is discussed subsequently.
+
+- [pAsuram
+  1](https://divyaprabandham.koyil.org/index.php/2019/01/thiruvaimozhi-8-1-1-dhevimar-avar/)
+- [pAsuram
+  2](https://divyaprabandham.koyil.org/index.php/2019/01/thiruvaimozhi-8-1-2-kanumararulay/)
+- [pAsuram
+  3](https://divyaprabandham.koyil.org/index.php/2019/01/thiruvaimozhi-8-1-3-eduththa-peralan/)
+- [pAsuram
+  4](https://divyaprabandham.koyil.org/index.php/2019/01/thiruvaimozhi-8-1-4-umar-ugandhu/)
+- [pAsuram
+  5](https://divyaprabandham.koyil.org/index.php/2019/01/thiruvaimozhi-8-1-5-aruyireyo/)
+- [pAsuram
+  6](https://divyaprabandham.koyil.org/index.php/2019/02/thiruvaimozhi-8-1-6-engu-vandhurugo/)
+- [pAsuram
+  7](https://divyaprabandham.koyil.org/index.php/2019/02/thiruvaimozhi-8-1-7-irandhadhum-niye/)
+- [pAsuram
+  8](https://divyaprabandham.koyil.org/index.php/2019/02/thiruvaimozhi-8-1-8-manandha-peraya/)
+- [pAsuram
+  9](https://divyaprabandham.koyil.org/index.php/2019/02/thiruvaimozhi-8-1-9-yanum-nidhane/)
+- [pAsuram
+  10](https://divyaprabandham.koyil.org/index.php/2019/02/thiruvaimozhi-8-1-10-thalgalai-enakke/)
+- [pAsuram
+  11](https://divyaprabandham.koyil.org/index.php/2019/02/thiruvaimozhi-8-1-11-periya-appanai/)
 </details>
 </details>

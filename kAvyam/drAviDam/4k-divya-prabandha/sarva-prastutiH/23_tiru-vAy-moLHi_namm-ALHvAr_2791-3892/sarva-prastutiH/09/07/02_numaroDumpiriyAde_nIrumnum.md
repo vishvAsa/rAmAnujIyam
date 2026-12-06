@@ -1,7 +1,6 @@
 +++
 title = "०२ नुमरोडुम्पिरियादे नीरुम्नुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७४० - ०२</summary>
 
 नुमरोडुम्पिरियादे नीरुम्नुं शेवलुमाय्  
@@ -162,5 +161,119 @@ Won’t be good company for those that on Him attend;
 \(i\) The Lord stays in Tirumūḻikkaḷam, attended upon by a large number of devotees and it is but natural that the Nāyakī also longs to be in such good company. Her emissaries, the birds, are also merry, enjoying connubial bliss, and moving about in their flocks and it is only appropriate that the Nāyakī invokes their aid to cure her of her solitude and restore her to the Lord’s company in that glorious setting. Indeed, it behoves the affluent, far above wants, to feed the hungry and lift them from the pangs of hunger!
 
 \(ii\) The Nāyakī feels that she is in an unenviable predicament and it would indeed be just as well that she ceased to exist. The Lord and she had been locked up, in union, only to be deserted by Him. This gave her kith and kin the handle to give her up and so, she is neither here nor there. There is, of course, no reason why the Lord should give her up and she suspects that the Lord has just forgotten her, absorbed that He is in the sweet company of His devotees, gathered in that holy centre. The birds in question are now required to remind Him of the lonely existence of the Nāyakī, at this end and the imperative need for His admitting her also into His fold over there.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the second pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) calls some herons and tells them “Go and ask [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in thirumUzhikkaLam ‘Have I lost the opportunity to enjoy thirumUzhikkaLam emperumAn’s presence along with his devotees?’ ”
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+numarOdum – with those who are related to you and who follow your heart  
+piriyAdhE – without separating  
+nIrum – you (who are obedient towards your spouses)  
+num sEvalum – your spouses who are obedient towards you  
+amar kAdhal – having love to live together  
+kurugu inangAL – Oh groups of herons!  
+aNi – attractive  
+mUzhikkaLaththu – in thirumUzhikkaLam  
+uRaiyum – eternally residing  
+thammAl – by him  
+izhippuNdu – being abandoned after momentary union
+
+(due to that)  
+emarAlum – by those who are related to me  
+pazhippuNdu – being insulted  
+ingen – what is the use of the presence here!  
+thamarOdu – with the distinguished associates  
+angu – there  
+uRaivArkku – for him who is eternally residing  
+thakkilamE – would we not be acceptable?  
+kELIrE – You ask him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh groups of herons who are having love to live together with your spouses who are obedient towards you, without separating, with those who are related to you and who follow your heart! What is the use of my presence here after being abandoned after momentary union by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is eternally residing in thirumUzhikkaLam, and after being insulted by those who are related to me! Ask him “Would we not be acceptable for him who is eternally residing there?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *numarOdum piriyAdhE* – [parAnguSa
+  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) thinks about
+  prApya vasthu (bhagavAn, who is the goal) as “*thamarOdanguRaivAr*”
+  (one who resides there with his devotees); these herons are also
+  happily living in that manner. Should those who are fully satisfied
+  not help those who are not satisfied! It is apt for one who ate to
+  satisfy the hunger of the hungry person.
+- *nIrum num sEvalumAy* – You and your spouse who interact according to
+  the desires of each other. Should you who understand the pleasure of
+  union not understand the sorrow of the separated one!
+- *amar kAdhal kurugu inangAL* – Love which is well placed in each
+  other. In desire, isn’t there the desire which does not lead to
+  separation! To begin with, you have complete desire, without any
+  separation, and you are also interacting with mutual understanding!
+  Though she started calling them “*kuruginangAL*“, due to lack of
+  strength she could not even complete her sentence and became sorrowful
+  thinking about her state.
+- *emarAlum pazhippuNdu – aNimUzhikkaLaththu uRaiyum thammAlum
+  pazhippuNdu* – Due to the momentary union, the relatives abandoned
+  her; due to the same union, he too abandoned her. He should have
+  accepted me due to having been abandoned by my relatives; he should
+  have accepted me since he descended here to present his audience to
+  those who have missed him previously; both of these have become the
+  reasons for his abandoning of me!
+- *ingu en* – What is the purpose of my presence here? Have I attained
+  him or do I have my relatives? Should he not keep me in his protection
+  after those who are here have abandoned me? Would these samsAris
+  (materialistic people) not abandon one, the day one starts entering
+  into bhagavath vishayam (spiritual matters)?
+
+Leaving such sorrow at that, again, due to her sorrow, she starts telling them (herons),
+
+- *thamarOdu angu uRaivArkku* – Ask him “Would we not be acceptable for
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  is residing there with his devotees?” Ask him “Would those who remain
+  as said in [thiruvAimozhi
+  2.3.10](https://divyaprabandham.koyil.org/index.php/2016/02/thiruvaimozhi-2-3-10-kalippum-kavarvum/)
+  ‘*adiyAr kuzhAngaL udan kUduvadhu enRukolO*‘ (when will I unite with
+  the groups of devotees in paramapadham?) be not acceptable for this
+  beautiful presence of emperumAn along with his devotees?”
+</details>
 </details>
 </details>

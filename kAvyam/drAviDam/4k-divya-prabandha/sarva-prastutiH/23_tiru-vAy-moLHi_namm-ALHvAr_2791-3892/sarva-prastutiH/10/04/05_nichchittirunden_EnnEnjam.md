@@ -1,7 +1,6 @@
 +++
 title = "०५ निच्चित्तिरुन्देन् ऎन्नॆञ्जम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८२० - ०५</summary>
 
 निच्चित्तिरुन्देन् ऎन्नॆञ्जं कळियामै  
@@ -168,5 +167,110 @@ He is our goal indeed, the One lying on serpent-bed.
 \(ii\) Whereas the Lord is incessantly pouring unto His devotees, in super-abundance, marvellous communications of His divine nature and the devotees shall, all the time, discover something new, He shall conceal His great qualities of head and heart, so far as the ungodly, impious persons are concerned. While the Saint sings His glory in such a prolific manner, the deluded duds and the ungodly persons hardly possess the necessary equipment for meditating on Him or singing His glory. Though looking impartial and inclined to extend the same treatment to Arjuna and Duryodhana alike, Lord Kṛṣṇa did, in the final analysis, punish the wicked Duryodhana and reward the righteous Arjuna.
 
 \(iii\) If the Lord rests on Ādiśeṣa, a fellow-devotee of ours and is so intimate with him, it only inspires in us hopes of the possibility of His being intimate with us, as well.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fifth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “It is impossible for anyone to know what emperumAn is mercifully thinking to do for me”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+en nenjam – my heart  
+kazhiyAmai – nature of not leaving  
+nichchiththirundhEn – I firmly believed;  
+chakkaram – thiruvAzhi (sudharSana chakra which is both protection and enjoyable)  
+kai – having in his hand  
+aNNal – being the distinguished lord  
+kaLvam peridhudaiyan – being in my heart, having joy in speaking about his favours done to me without my knowledge
+
+(just as we celebrate after knowing his nature)  
+piRarkku meychchappadAn – not glorified by others  
+mey pOlum – just as doing everything truthfully for his devotees  
+poy vallan – one who can be untruthful for others who are not devoted to him  
+nAgaththaNaiyAn – ananthaSAyi (one who is reclining on the serpent mattress) who is having the nature of being united with devotees  
+namakku – for us  
+nachchap padum – is desirable as the ultimate goal.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I firmly believed in his nature of not leaving my heart; he is the distinguished lord, having the divine chakra in his hand, being in my heart, having joy in speaking about his favours done to me without my knowledge, and not glorified by others as much as I have done;  just as doing everything truthfully for his devotees, he can be untruthful for others who are not devoted to him; such ananthaSAyi (one who is reclining on the serpent mattress) who is having the nature of being united with devotees, is desirable for us as the ultimate goal.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *nichchiththu …* – I have firmly determined that he will never leave
+  my heart since he performed penance for his own benefit by staying in
+  water and standing on the mountain.
+- *kaichchakkaraththu aNNal* – sarvESvaran who has the divine chakra in
+  his hand. One who never abandons his devotees; it is said in [periya
+  thiruvandhAdhi
+  87](https://divyaprabandham.koyil.org/index.php/2019/02/periya-thiruvandhadhi-87/)
+  “*kai kazhalA nEmiyAn*“ (one who has the inseparable chakra in his
+  hand).
+- *kaLvam peridhu udaiyan* – Not only is he remaining in my heart
+  without leaving from there, he is eagerly planning for glorious
+  aspects without my knowledge. He was planning for glorious aspects for
+  me such as setting out to take me to paramapadham, thinking about
+  having amAnava touch me, thinking to make moon-faced damsels welcome
+  me at the entrance of paramapadham.
+
+Don’t fear that “he does this for everyone”.
+
+- *meychchappadAn piRarkku* – He does not place himself to be praised by
+  others as he let me praise him highlighting his qualities; he remains
+  unreachable for the others.
+- *mey pOlum poy vallan* – He places himself equally in front of
+  dhuryOdhana et al just as he places himself in front of arjuna et al;
+  but during the execution, he will pretend to act truthfully, but will
+  deceive.
+
+Don’t fear “what if he does the same with us?”
+
+- *nachchappadum namakku* – He would not do to us what he does to those
+  who are unfavourable towards him.
+
+When asked “How can we believe that?” AzhwAr says,
+
+- *nAgaththu aNaiyAnE* – What is the point in seeing what he does
+  towards those who are different from us? Our example is what he does
+  towards those who are similar to us. Isn’t this how he interacts with
+  one who is similar to us, as the reason for our goal?
+</details>
 </details>
 </details>

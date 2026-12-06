@@ -1,7 +1,6 @@
 +++
 title = "०३ अरुळ्तानिनियानरियेन् अवनॆन्नुळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६३१ - ०३</summary>
 
 अरुळ्तानिनियानरियेन् अवनॆन्नुळ्  
@@ -174,5 +173,117 @@ Is it yet another mystery of His or a mere illusion?
 Overwhelmed by the immensity of the Lord’s love unto him, the Āḻvār feels it to be too good to be true and even suspects that it might be just an illusion.
 
 In the preceding song, the Āḻvār deemed it an incomparable act of grace galore, on the part of the Lord to have subjugated his unrelenting senses and destroyed them. But now, he says even that dwindles down before the loving condescension with which He has got Himself lodged in the Āḻvār’s heart, dispelling its erstwhile darkness. What is more, the Lord’s condescension is full and complete, seeing that, in His boundless love for the Āḻvār, He has relegated even His overlordship of the Universe to a secondary place. In his unique diction, Nampiḻḷai puts it, that the Āḻvār says here “Alas! the Lord had kept me in a state of bewilderment all along, caught up in the vortex of ‘Prakṛti’ (Māyā) and now again. He keeps me bewildered by His extra-ordinary love unto me.”
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the third pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) doubts thinking “[sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) showing unsurpassed affection in this manner is impossible to attain; hence, is this experience my hallucination?”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+avan – one who is greatly attached to me  
+en uL – in my heart  
+iruL thAn – darkness (of ignorance etc)  
+aRa – to be gone  
+vIRRu – with greatness  
+irundhAn – was seated;
+
+(for him)  
+idhu – this presence  
+allAl – other than  
+poruL thAn – other goals  
+enil – if attained  
+mU ulagum – three types of subservient chith (sentient beings) and achith (insentient objects)  
+poruLalla – are not considered as benefit;
+
+(since this is not likely to happen)  
+ini – now
+
+(this)  
+aruL thAn – as a favour  
+yAn – I  
+aRiyEn – do not consider;  
+Idhu thAn – this  
+maruLO – is this hallucination
+
+(he is)  
+mAyam – amazing  
+mayakku – deceitful activities  
+mayakkE – is he causing bewilderment?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is greatly attached to me, became seated with greatness in my heart to have my darkness eliminated; other than this presence, even if other goals such as the three types of subservient chith (sentient beings) and achith (insentient objects) are attained, he does not consider them as benefits; now, I do not consider this as a favour. Is this hallucination? Or is he causing bewilderment with his amazing deceitful activities?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *aruL thAn ini yAn aRiyEn* – I did not consider his act of eliminating
+  my attachment towards my senses, as something worthy.
+
+When asked “Why so?” AzhwAr says,
+
+- *avan …* –
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  remained in my heart in a distinguished manner having attained an
+  impossible benefit, to eliminate all my ignorance; will anything else
+  be visible to me?
+- *idhu allAl …* – [thirumAlai
+  ANdAn](http://acharyas.koyil.org/index.php/thirumalai-andan/)‘s
+  explanation – Worldly people identify the wealth of owning the three
+  worlds as the best among all available wealth; AzhwAr says “even that
+  is not considered worthy by me”;
+  [emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/)‘s
+  merciful explanation – other than being present in my heart, if we see
+  emperumAn would consider his presence as mentioned in [thiruvAimozhi
+  4.5.1](https://divyaprabandham.koyil.org/index.php/2017/02/thiruvaimozhi-4-5-1-virrirundhu/)
+  “*vIRRirundhu Ezhulagum thanikkOl sella*” (controlling all the worlds
+  by sitting in paramapadham itself) as opulence, he would not consider
+  even that as worthy. emperumAnAr’s explanation is the one which
+  matches the context of this pAsuram.
+- *maruL thAn IdhO* – It does not fit well to say that
+  [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  will blissfully remain in this manner after attaining a samsAri
+  chEthana (bound soul); am I saying this due to my confused mind?
+- *mAya mayakku mayakkE* – Or, did he manifest his amazing deceitful
+  acts and bewilder me? For a long time he bewildered me with this
+  prakruthi (worldly matter) and now he is bewildering me with his love.
+</details>
 </details>
 </details>

@@ -257,4 +257,112 @@ svAmi DeSikan captures the gist of this pASuram as 'svAtma SlishTatvAt' (Slish �
 
 Recall that the theme emphasized by svAmi DeSikan in this tiruvAimozhi is 'sevanam svAdu' – Worship of BhagavAn is sweet, it is supreme delight (bhajanam parama bhogyam). The idea conveyed by AzhvAr in this pASuram is that it is a delight for the prapanna who has realized his nitya dAsyatvam – the eternal servitude of the self to emperumAn, to ever be united with Him inseparably, and there is no way that the soul of the prapanna can ever separate from Him; it is mixed with Him like a body of water mixed with another body of water. After one gets the realization of the natural relationship of Sesha-SeshI bhAvam or the servant-Master relationship between the individual soul and emperumAn, it is impossible to live without performing the kai'nkarya-s that are a natural enjoyment of this eternal relationship. Thus He is sevanam svAdu.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In ninth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) realizing the abundance of his communion with [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), says that there is no question of separation.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) asks “is there any reason for my [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) to think about separation, after having communion with him in all possible ways?”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Ninth pAsuram – What is the reason for saying “*thAnum killAn*” (even he is not capable to leave me)? [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) asks “When [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and I look like a single entity, where is the question of separation?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+amarar – nithyasUris’  
+muzhu – (svarUpa – true nature, sthithi – existence, pravruththi – actions etc) all  
+mudhalAgiya – have it as cause  
+Adhiyai – being the primary/leader  
+amararkku – for the dhEvas  
+amudhu – nectar (which they desired for)  
+Indha – one who gave  
+Ayar – for the cow-herd boys (who were related to him)  
+kozhundhai – one who is the leader  
+en Avi – my [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) (soul)  
+amara – becoming fit (to be only existing for [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/))  
+azhumba – mixing with him (to eliminate the hurdles such as svAthanthriyam (independence) etc)  
+thuzhAvi – analysed (through many aspects such as svarUpam etc)  
+amara – being together (without separation)  
+thazhuviRRu – embraced him  
+ini agalumO – is there any scope for separation?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Once my [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) became fit to be fully existing for him after analysing many aspects and embraced [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), on whom nithyasUris fully depend for their sustenance, existence, activities etc., who is the leader of such nithyasUris, who gave the nectar to the dhEvas and who is the leader of cow-herd clan, is there any question of separation?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+- *Ayar kozhundhai* – [bhagavath gIthA](http://githa.koyil.org/) 4.8
+  “*parithrANAya sAdhUnAm …*” (Time after time, I descend to protect my
+  devotees…).
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *amarar muzhu mudhal Agiya* – nithyasUris have
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  as the reason for their svarUpam, sthithi etc.
+- *Adhiyai* – starting with this, leelA vibhUthi (material realm) is
+  explained.
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  is the one who bestows the senses, body etc to even those are not
+  fully devoted to him.
+- *amararkku amudhu Indha* – dhEvas who accepted the senses/body which
+  were given by him said “We don’t want you; just the salt-water
+  (amudhu-nectar) is enough” \[since this nectar only elongates the
+  life-span for a longer duration in this material realm\] – for such
+  dhEvas too, he churned the milky ocean and gave the amrutham.
+- *Ayar kozhundhai* – He descended as krishNa to those who said they
+  want
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  only and not the amrutham and gave himself to them.
+- *amara …* – Approached such
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  is with both spiritual realm and material realm, enjoyed him in
+  several ways and mixed with him so much that it became difficult for
+  me to distinguish myself from him.
+- *ini agalumO* – Only when two entities are visible, could they be
+  separated. Once prakAra (body) and prakAri (substratum) are understood
+  as one, can they be separated?
+  \[[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  is the substratum \[that which beholds everything\] and
+  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  is a body/attribute of
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)\].
+  Just like a form and its attributes are inseparable, when an entity
+  ([jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/))
+  becomes fully attached to another entity
+  ([bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)),
+  those also become inseparable.
+</details>
+</details>
 </details>

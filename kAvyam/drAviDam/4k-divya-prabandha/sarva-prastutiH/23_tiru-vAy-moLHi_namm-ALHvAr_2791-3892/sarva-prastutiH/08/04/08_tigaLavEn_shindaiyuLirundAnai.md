@@ -1,7 +1,6 @@
 +++
 title = "०८ तिगळवॆन् शिन्दैयुळिरुन्दानै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६०३ - ०८</summary>
 
 तिगळवॆन् शिन्दैयुळिरुन्दानै च्चॆळुनिलत्तेवर्नान्मरैयोर्  
@@ -170,5 +169,117 @@ Him I hardly know how unto my heart’s fill I can laud.
 \(i\) The exaltation of the Devas results from their ability to grant the boons, sought by their respective votaries. Even these luminaries seek refuge in the Supreme Lord in times of dire need and danger. Did not the Lord save Prajāpati (Brahmā) from a calamity like the spoliation of the vedas and Paśupati (Śiva) from the sin of patricide and molestation by demons, besides conferring on them several other benefits? At the same time, the Lord is worse than deadly to the ungodly Asuras, who give endless trouble to Devas.
 
 \(ii\) The Āḻvār cannot resist the urge to praise the Lord of such great glory but, at the same time, he does not know how to laud Him, the precise manner in which he could sing the Lord’s praise. At best, he can only say, in general terms, that the Lord controls the triple functions of creation, sustentation and dissolution of the three worlds and so on.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the eighth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “In this manner having immersed in the beauty and qualities of the young cowherd I enjoyed, I don’t know how to praise him”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thigazha – to be radiant  
+en sindhai uL – in my heart  
+irundhAnai – one who resides  
+sezhu – distinguished  
+nilath thEvar – being the divine personalities of this material world  
+nAnmaRaiyOr – experts in four vEdhams  
+thisai – in every direction  
+kai kUppi – with joined palms  
+Eththum – to praise  
+thiruchchengunRUril – in thiruchchengunRUr  
+thiruchchiRRARRangaraiyAnai – residing on the banks of thiruchchiRRARu river
+
+(due to being the refuge of others)  
+pugar – glow  
+koL – having  
+vAnavargaL – for dhEvas (celestial beings)  
+pugal idam thannai – being the refuge
+
+(their enemies)  
+vankaiyar – very strong  
+asurar – for demons  
+vem – cruel  
+kURRai – being death personified  
+porundhu – inseparable (from him)  
+mU ulagum – three worlds  
+padaippodu – with creation  
+keduppuk kAppavanE – having annihilation and protection  
+pugazhum ARu – to praise (in a particular manner)  
+aRiyEn – I don’t know.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is residing in my heart to be radiant and is residing on the banks of thiruchchiRRARu in thiruchchengunRUr, to be praised by the distinguished, divine personalities of this material world in every direction, who are experts in four vEdhams; he is the refuge for dhEvas who are having glow; he is cruel death personified for the strong demons; I don’t know how to praise such emperumAn who is inseparable from the three worlds which are created, annihilated and protected by him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *thigazha en sindhai uL irundhAnai* – This is also a reason for
+  AzhwAr’s eradication of fear. The presence of emperumAn in his heart
+  is like being present in a well fortified area. Fear of emperumAn
+  being inside the heart of unfavourable ones is also eradicated;
+  AzhwArs are of the nature to say as in periya thirumozhi 7.2.7 “*inip
+  pOyp piRar oruvar vannenjam pukkirukka ottEn vaLaiththu vaiththEn*” (I
+  have completely surrounded you so that you cannot go to the hard heart
+  of anyone else now).
+- *sezhu nilath thEvar …* – Distinguished vaishNavas who are experts in
+  four vEdhams, and who are divine personalities in this material world.
+  emnperumAn is residing on the banks of thiruchchiRRARu in
+  thiruchchengunRUr, where such vaishNavas are standing in every
+  direction and praising him by joining their palms. Residing in the
+  fortified town which is not accessible for the unfavourable ones.
+- *pugar koL …* – Being the refuge for dhEvas such as brahmA et al, who
+  have the radiance of being the refuge for everyone else, when they are
+  in danger themselves.
+- *asurar vankaiyar vem kURRai* – For the demons who have strong arms,
+  he is like cruel death personified, as in *andhagan thaNNIr* (he is so
+  cruel that he makes a cruel destroyer feel like cool water).
+- *pugazhum ARu aRiyEn* – There is no shortcoming in him and I don’t
+  know the way in which I can praise him and feel fulfilled; at the same
+  time, I cannot desist from praising him as well;
+
+When asked “so what can be done?” AzhwAr says
+
+- *porundhu …* – I can only say collectively that he is the one who
+  engages in creation etc of the universe which is subservient to him; I
+  cannot individually highlight each aspect completely. I can only
+  briefly explain about him.
+</details>
 </details>
 </details>

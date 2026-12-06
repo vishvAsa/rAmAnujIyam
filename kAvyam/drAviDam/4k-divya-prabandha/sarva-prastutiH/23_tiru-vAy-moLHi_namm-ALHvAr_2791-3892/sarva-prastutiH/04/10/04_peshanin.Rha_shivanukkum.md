@@ -1,7 +1,6 @@
 +++
 title = "०४ पेशनिन्ऱ शिवनुक्कुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२२५ - ०४</summary>
 
 पेस निऩ्ऱ सिवऩुक्  
@@ -247,5 +246,286 @@ That He (Nārāyaṇa) is unto him, Brahmā and others, the Lord Supreme
 \(i\) Those who determine the Supremacy of God, purely on the basis of inference, as well as those who assert the Supremacy of Śiva (*Iliṅkam*) and Brahmā, are disabused of their wrong notions by this song. Basing their stand on certain texts, in isolation, some people affirm the Supremacy of Śiva and some others look upon Brahmā, as the Supreme. There are, however, various other texts establishing the Supremacy of Viṣṇu, Relying on these numerous texts, Saint Nammāḻvār has clarified the position here and asserted the overlordship of Viṣṇu.
 
 \(ii\) The five-headed Siva, born of the five-headed Brahmā, abhorred the similarity between him and his sire and, in an uncontrollable moment, plucked out one of Brahmā’s heads, by way of removing the vexatious parity. The skull of the Father, however, stuck fast to the Son’s palm. On the advice of the Sages and Devas, Śiva went a-begging. The skull would not drop out, unless it was filled with the alms and unfortunately, it was never full. It was only when he went to Badri-nāth and appealed to Lord Nārāyaṇa that He gave alms, uttering the word ‘akṣaya [*akṣayaṃ*]’ (plenty) and instantly, the skull got completely filled up and dropped out of Śiva’s palm. Surely, neither the chopper nor the chopped could be the Supreme God.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In fourth pAsuram, opposing [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), vyOmAthItha, naiyAyika, vaiSEshika etc philosophers come and say “the universe which has avayava (parts) is an effect, and since it is an effect, there must be a creator, and when we look into the upanishaths to find out who this creator is, it uses the terms ‘*ISa*‘ and ‘*ISAna*‘ to identify that creator; based on this, and previously explained inference and the supporting evidences for this, rudhra thathvam (the principle of Siva/rudhra) is supreme”. When a person (brahmA) was still alive, he got his head severed; another person (rudhra – the one who cut the head) become affected with the kapAla (skull) attached in his hand and sustained by begging for alms; [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) out of his compassion gave kapAla mOksham (freed rudhra from the affect of having the kapAla attached to his hand) and protected rudhra – identifying this famous incident from ithihAsams and purANams and showing the statements which say that the meaning of akAram is explained to be sarvESvara, and further [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying that in front of this evidence from Sruthi (vEdham), these weak arguments will not stand, and rejects the kudhrushtis (misinterpreters of vEdham) and establishes that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is sarvESvaran through upanishaths.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) asks “What is the benefit for those naiyAiyika et al (who determine ISvara by inference) for rejecting the supreme nature of [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is revealed by the faultless vEdham and who is the lord of the dhEvathAntharams (other dhEvathAs) that are confused to be supreme?
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+pEsa ninRa – spoken (through fake pramANams and arguments, doubting (misunderstanding) to be the ISwara)  
+sivanukkum – for rudhra  
+piraman thanakkum – for brahmA (who is the creator of such rudhra and who is with the vast world which was created by him)  
+piRarkkum – for the other dhEvathAs (who follow the orders of such brahmA and rudhra)  
+nAyagan – the lord  
+avanE – [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) only (who is revealed through the faultless vEdhAntha)
+
+(this meaning is revealed in the incident)  
+kabAlam – the skull (which became the begging bowl in the hands of rudhra after severing the head of brahmA)  
+nal – well (to break into thousand pieces)  
+mOkkaththu – in mahAbhAratham (which is known as fifth vEdham, and is having documented) this elimination  
+kaNdu koNmin – please see for yourself.
+
+(this being the case)  
+thEsam – being radiant  
+mA – very great  
+madhiL – fort  
+sUzhndhu – surrounded by  
+azhagAya – being beautiful due to that  
+thirukkurugUr adhanuL – inside thirunagari  
+IsanpAl – towards the natural [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) (who clearly manifests such elimination of kapAlam from rudhra’s hand)  
+Or avam – any lowly aspects such as his not being the lord  
+paRaidhal – committing \[speaking\]  
+ilingiyarkku – for those AnumAnikas who consider linga puraNam etc as the pramANam (as authentic source of knowledge)  
+ennAvadhu – what is the benefit?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+sarvESvaran (SrIman nArAyaNan) is the only lord for rudhra who is spoken \[as lord in some statements\], brahmA and other dhEvathAs; please see for yourself as revealed in mahAbhAratham, how the skull was eliminated from rudhra’s hands; what is the benefit for those AnumAnikas who consider linga puraNam etc as the pramANam, while committing \[speaking\] any lowly aspects (talks) such as [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) not being the lord, towards [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is the natural lord and who is residing inside thirunagari which is beautiful due its radiance and being surrounded by very great fort.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *pEsa ninRa sivanukkum* – They say “if you cite Sruthi (vEdham), we
+  will do that as well”; that is – if I explain that
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  supremacy is revealed by nArAyaNa anuvAkam (purusha sUktham, nArAyaNa
+  sUktham etc), you will also cite certain thAmasa (mode of ignorance)
+  purANams and other arguments and help rudhra stand his ground; also
+  explained as – rudhra who is spoken as supreme by you. That principle
+  will not stand – it can only be supported \[temporarily\] to speak in
+  this manner. Unlike other dhEvathAs, this rudhra has the greatness to
+  be called as “ISvara” (supreme).
+- *piraman thanakkum* – for brahmA who is the creator of rudhra; it is
+  explained in sAma vEdham “*brahmaNa:puthrAya jyEshtAya SrEshtAya*”
+  (rudhra who attained fame by being born as brahmA’s first son) and
+  “*brahmaNaSchAbhisambhUthaSSiva:*” (Siva was born as brahmA’s son).
+  rudhra’s ISvarathvam (supremacy) is acquired by the mercy of
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  as said in mAhAbhAratham rAja dharmam “*mahAdhEvas sarvamEthE mahAthmA
+  hUthvAthmAnam dhEvadhEvObabhUva*” (The great soul Siva offered his own
+  self in the sarvamEtha hOma, and became dhEva dhEva).
+- *piRarkkum* – In
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s divine
+  heart, there is no difference between brahmA, rudhra and other
+  dhEvathAs. They too think along the same lines as brahmA said to
+  rudhra “*thavAntharAthmA mama cha yE cha anyE dhEhisamjithA:*” (vishNu
+  is the antharyAmi \[in-dwelling soul\] for you and I; whoever is
+  having body, that vishNu remains the witness \[by being the
+  antharyAmi\]).
+- *pEsa ninRa sivanukkum piraman thanakkum nAyagan avanE* – Even if one
+  can can imagine a reason for such supremacy, empermAn is the only
+  lord. This is because of the well established fact in Sruthi (vEdham).
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is thinking
+  about nArAyaNa anuvAkam, which cannot be attributed to any other
+  dhEvathA and being known as the popular meaning of akAram (the first
+  syllable in praNavam) which is explained in nArAyaNa anuvAkam as “*ya:
+  parassa mahESvara:*“.
+
+When asked “Why are you saying ‘*avanE*‘ ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) only)? At times, rudhra is also explained as equal for emperumAn – what do you say for that?”,
+
+- *kabAla nal mOkkaththuk kaNdu koNmin* – saying this,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is showing
+  it explicitly \[catching rudhra red-handed with the kapAla mOksham
+  incident\]. If you claim supremacy for rudhra, we have a counter
+  argument to reject such claim. mAthsa purANam “*thathra
+  nArAyaNa:SrImAn mayA bhikshAm prayAchitha:*” (There, nArAyaNa who was
+  accompanied by SrImahAlakshmi, was begged by me) – rudhra says “[SrI
+  mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) who
+  is said in SrI rAmAyaNam yudhdha kANdam 116.45 ‘*na kaSchin
+  nAparAdhyathi*‘ (who does not commit mistakes), who makes
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  give up his independence of his saying ‘whatever deeds they have done,
+  they have to reap the results; what can I do?’, was also with him”.
+  mAthsa purANam SlOkam continuation “*vishNu prasAdhAth suSrONi kapAlam
+  sahasradhA \| sputitham bahudhAyA tham svapna labdham dhanam yathA*”
+  (He then scrapped his skin with his nail, picked up some blood from
+  there and sprinkled that on the skull which was attached to my hand.
+  Oh pArvathi! By the mercy of vishNu, that skull broke in to thousand
+  pieces and disappeared like wealth which was acquired in a dream).
+  *suSrONi* – The fortune I got from your beauty helped me while
+  approaching
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  \[It is generally said that, if the wife is beautiful, it brings
+  fortune to the husband\]. *svapna labdham* – while one was
+  experiencing in the dream, the whole experience suddenly stopped when
+  woken up; that is why, it is said “*nal mOkkam*” (distinguished
+  freedom/liberation from the suffering of having the skull attached to
+  the hand). [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
+  is saying “I have this to counter argue your claim” or he is saying
+  his supremacy too disappeared as the wealth acquired in dream will
+  disappear on waking up. This is the state of those who are considered
+  as ISvara (supreme lord) by you all; one person (brahmA) lost his
+  head; another person (rudhra) had skull attached to his hand and was
+  atoning for his sin. Like a boat with a hole trying to rescue a boat
+  with a crack, should you who are having some shortcoming, surrender to
+  those who are having bigger shortcoming than you? After yourself
+  saying “being an offender, he roamed around begging”, now you are
+  claiming supremacy for him. One dhEvathA’s (brahmA) ISvarathvam
+  (supremacy) was lost with his head; now AzhwAr is highlighting the
+  lack of ISvarathvam in another dhEvathA (rudhra) by showing his hand.
+- *kaNdu koLmin* –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
+  “instead of blabbering in front of me, why don’t you check the
+  granthams (books) which were written by your own people and are
+  available in your own house?”.
+- *thEsamA madhiL …* – The fort that is having thEjas
+  (radiance/strength) to be not overcome by enemies, having fort which
+  is a protective layer, and is beautiful.
+- *thirukkurugUr adhanuL IsanpAl* – As
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  never leaves \[anyone\], even in his saulabhyam (simplicity in archA
+  form), he retains that supremacy.
+- *Isan pAl* – towards such sarvESvara who is said in “*ya:parassa
+  mahESvara:*“. Speaking about the meaning of the word nArAyaNa first,
+  since it says the one who is indicated by “*akAram*” and who is
+  supreme is indicated by the word “mahESvara”, it is established in
+  vEdham that nArAyaNa is only indicated by the word mahESvara; since
+  this is established in Sruthi, your \[the other person debating\]
+  inference becomes void;
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
+  that the effect “*kaNdu koLmin*” will easily overcome any contrary
+  principles; thus, SrIman nArAyaNan alone is supreme.
+- *Or avam paRaidhal* – Comparing other kshEthragya ([jIvAthmAs –
+  souls](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/))
+  with
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  and presenting some arguments which nullifies his supremacy. As AzhwAr
+  does not want to say it, he simply says “*avam*” (fault).
+- *paRaidhal* – If at all, such discussions can be done only secretly in
+  privacy and not to be discussed in public. “*yathA mE
+  SirasaSchEdhAdham kurutharam vacha:*” (you have made a statement which
+  is worse than severing my head); mahAbali said to SrI prahlAdhAzhwAn
+  (bali’s grand father) “the lustre is reducing in the kingdom and my
+  strength is diminishing; what is the reason for this?” and
+  prahlAdhAzhwAn says “it is due to the offenses you committed against
+  [sarvESvara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)“;
+  mahAbali then says “*kOyam vishNu*” (who is that vishNu?) and other
+  disrespectful words; hearing that prahlAdhAzhwAn tells him “\[instead
+  of speaking like this\] if you cut my head and give it to me, I will
+  say ‘this is the favour done by my grand son’ ” and then curses
+  mahAbali saying “you have insulted bhagavAn in front of me; so you
+  shall lose your kingdom”. When
+  [bhattar](https://acharyas.koyil.org/index.php/2012/09/11/parasara-bhattar/)
+  mercifully explained this, he was asked “Why did prahlAdhAzhwAn who
+  very well knows the difference between [prakruthi
+  (matter)](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/)
+  and [purusha
+  (soul)](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/),
+  curse him with respect to the body and not with respect to the soul?”.
+  [bhattar](https://acharyas.koyil.org/index.php/2012/09/11/parasara-bhattar/)
+  mercifully explains “When you punish a dog, you have to take away the
+  dirty thing it likes since taking away some sandalwood paste does not
+  affect the dog in any way; similarly, mahAbali was attached to his
+  wealth/opulence; so prahlAdhAzhwAn curses mahAbali in that aspect”.
+- *ennAvadhu ilingiyarkkE* –  What is the benefit of those AnumAnikas
+  (followers of Siva)?
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Did
+  you bring any greatness to that dhEvathA? Did you get any result for
+  surrendering unto him? Did you at least acquire any greatness by doing
+  this?”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Fourth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) asks “What is the benefit for those naiyAiyika et al (who determine ISvara by inference) for rejecting the supreme nature of [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is revealed by the faultless vEdham and who is the lord of the dhEvathAntharams (other dhEvathAs) that are confused to be supreme?
+
+*pEsa ninRa sivanukkum piraman thanakkum piRarkkum*  
+*nAyagan avanE kabAla nan mOkkaththuk kaNdu koNmin*  
+*thEsamAmadhiL sUzhndhazhagAya thirukkurugUr adhanuL*  
+*Isan pAl Or avam paRaidhal ennAvadhu ilingiyarkkE*
+
+sarvESvaran (SrIman nArAyaNan) is the only lord for rudhra who is spoken \[as lord in some statements\], brahmA and other dhEvathAs; please see for yourself as revealed in mahAbhAratham, how the skull was eliminated from rudhra’s hands; what is the benefit for those AnumAnikas who consider linga puraNam etc as the pramANam, while committing \[speaking\] any lowly aspects (talks) such as [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) not being the lord, towards [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is the natural lord and who is residing inside thirunagari which is beautiful due its radiance and being surrounded by very great fort.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+चतुर्थ पासुरम में, आऴ्वार् प्रश्न करते हैं— “उन नैयायिकों (जो अनुमान से ईश्वर का निर्धारण करने का प्रयास करते हैं) आदि को भला क्या लाभ प्राप्त होने वाला है? वे उस दोषरहित वेद द्वारा प्रकट किए गए सर्वेश्वर की सर्वोच्च सत्ता को अस्वीकार कर रहे हैं, जो स्वयं उन अन्य देवताओं के भी स्वामी हैं, जिन्हें लोग भ्रमवश सर्वोच्च मान बैठते हैं।”
+
+**चतुर्थ पासुरम –**
+
+*पेस निन्ऱ सिवनुक्कुम् पिरमन् तनक्कुम् पिऱर्क्कुम्  
+नायगन् अवने कबाल नन् मोक्कतुक् कण्डु कॊण्मिन्  
+तेसमामदिळ् सूऴ्न्दऴगाय तिरुक्कुरुगूर् अदनुळ्  
+ईसन् पाल् ओर् अवम् परै़दल् ऎन्नावदु इलिंगियर्क्के ।*
+
+शिव (रुद्र)—जिनका कुछ कथनों में ईश्वर के रूप में वर्णन किया जाता है, रुद्र के पिता ब्रह्मा और अन्य सभी देवताओं के एकमात्र स्वामी स्वयं सर्वेश्वर (श्रीमन् नारायण) ही हैं। पांचवें वेद, महाभारत में यह कहानी तुम स्वयं पढ़ें कि ब्रह्मा के श्राप के कारण रुद्र के हाथ से, फंसी कपाल (खोपड़ी) को कैसे सफलतापूर्वक मुक्त किया गया था। भला उन नैयायिकों और तार्किकों (अनुमानिकों) को क्या लाभ मिलने वाला है, जो लिंग पुराण आदि को ही अपना परम प्रमाण मानते हैं और उस नैसर्गिक जगदीश्वर के प्रति तुच्छ वमिथ्या बातें करते हैं कि वे सर्वोच्च भगवान नहीं हैं? जबकि वे परमेश्वर स्वयं दीप्तिमान और विशाल प्राचीरों (किलों) से घिरे इस परम सुंदर धाम – आऴ्वार् तिरुनगरी में साक्षात् विराजमान हैं !
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+नाऩ्गाम् पासुरम्। इव्वुलगिल् ईच्वरर्गळ् ऎऩ्ऱु कॊण्डाडप्पडुबवर्गळुक्कुम् ईच्वरऩाऩ, वेदत्तिल् परदॆय्वमागच् चॊल्लप्पट्ट सर्वेच्वरऩ् विषयत्तिल् अवऩ् ईच्वरऩ् इल्लै ऎऩ्ऱुम् अऩुमाऩत्ताले ईच्वरऩैच् चॊल्लुम् नैयायिगर्गळुक्कु ऎऩ्ऩ प्रयोजऩम् ऎऩ्गिऱार्।
+
+*पेस निऩ्ऱ सिवऩुक्कुम् पिरमऩ् तऩक्कुम् पिऱर्क्कुम्*  
+*नायगऩ् अवऩे कबाल नऩ् मोक्कत्तुक् कण्डु कॊण्मिऩ्*  
+*तेसमामदिळ् सूऴ्न्दऴगाय तिरुक्कुरुगूर् अदऩुळ्*  
+*ईसऩ् पाल् ओर् अवम् पऱैदल् ऎऩ्ऩावदु इलिङ्गियर्क्के*
+
+ईच्वरऩागच् चॊल्लप्पट्ट रुत्रऩुक्कुम् अवऩुक्कुम् तन्दैयाऩ प्रह्मावुक्कुम् मऱ्ऱ तेवदैगळुक्कुम् नायगऩाऩवऩ् अन्द सर्वेच्वरऩे। प्रह्माविऩ् साबत्ताल् रुत्रऩ् कैयिले ऒट्टियिरुन्द कबालत्तै नऩ्ऱागप् पोक्किऩ इन्द सरित्रत्तै ऐन्दावदु वेदमाऩ महाबारत्तिल् पार्त्तुत् तॆरिन्दु कॊळ्ळुङ्गळ्। ऒळिमयमाय् मिगच्चिऱन्ददाऩ मदिळ्गळाले सूऴप्पट्टु अत्ताले अऴगाग इरुक्कुम् तिरुनगरिक्कुळ्ळे इरुक्कुम् इयऱ्कैयाऩ सर्वेच्वरऩ् विषयत्तिले इवऩ् ईच्वरऩ् इल्लै ऎऩ्ऱ ताऴ्न्द वार्त्तैगळैच् चॊल्लुगिऱ इत्ताल् नैयायिगर्गळुक्कु ऎऩ्ऩ प्रयोजऩम् उण्डु?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**नाल्कनॆय पासुरम्-**
+
+आऴ्वाररु केळुत्तारॆ “कल्मशविल्लद सकलवेदगळु तिळिसिरुव ऎंपॆरुमानर अधिपत्यवन्नु निराकरिसि, बेरॆ देवतॆगळ नायकनागिरुव शिवनन्नु अधिपति ऎंदु स्वीकरिसुव गॊंदलवेकॆ? ऎंदु आऴ्वाररु आ गॊंदलवन्नु निवारिसुत्तारॆ.
+
+**पेशनिन्‍ऱ शिवनुक्कुम् पिरमन् तनक्कुम् पिऱर्क्कुम्  
+नायकन् अवने, कपाल नन्मोक्कत्तु क्कण्डुकॊण्मिन्  
+तेशमामदिळ् शूऴ्‍न्द अऴगाय तिरुक्कुरुगूर् अदनुळ्  
+ईशन्बाल् ओरवम् पऱैदल् ऎन्नावदु इलिङ्गियर्क्के॥**  
+  
+नायकनॆंदु करॆयल्पडुव रुद्ररिगे इरुव ऒंदे दैववॆंदरॆ सर्वेश्वरनु.(श्रीमन्नारायणरु). ब्रह्मनिगू अनेक बेरॆय देवतॆगळिगू इरुव एकैक दैव. महाभारत पुराणदल्लि रुद्रा कैयल्लिरुव कपालवन्नु निवारिसिबिट्टरु. लिंगपुराणवन्नु प्रमाणवॆंदु अर्थैसिकॊंड अनुमानिकॆयरंतॆ आगबेडि. सहजवागि नायकराद सर्वेश्वरनु नायकनल्ल ऎंब कीळाद मातन्नु हेळबेडि. अवरु ऎत्तरवाद कोटॆगळिंद आवरिसल्पट्ट तिरुनगरियल्लि हॊळॆयुव तिरुमेनियन्नु हॊंदि निंतिद्दारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**नालुगव पाशुरमु-**  “देवतांतरमुलकि प्रभुवु, निष्कल्मषमैन वेदमुलनु वॆल्लडि चेसिनवाडु, सर्वेश्वरुडु अयिन भगवानुडि अत्योन्नत आधिपत्य गुणान्नि तिरस्करिंचे नैयैयिकुलकि एमि फलितमु दॊरुकुनु?  अनि आळ्वारु अडुगुतुन्नारु.
+
+पेश निन्ऱ शिवनुक्कुं पिरमन्‌ तनक्कुं पिऱर्‌क्कुं  
+नायगन् अवने कबालनन् मोक्कत्तु क्कंडु कॊण्मिन्  
+तेश मा मदिळ्‌ शूळ्‌ंदळगाय तिरुक्कुरुगूर्‌ अदनुळ्  
+ईशन् पाल्‌ ओर्‌ अवं पऱैदल् ऎन्नावदु इलिंगियर्‌क्के
+
+रुद्रुडिकि, ब्रह्मकि, इतर देवतलकि एकैक  प्रभुवु सर्वेश्वरुडु (श्रीमन्नारायणुडु);  रुद्रुनि चेतिलो नुंडि कपालमु ऎला मायमु चेयबडिंदो मीरु महाभारतंलो चूडवच्चु; सर्वेश्वरुडु देवुडु काडनि अल्पंगा भोदिंचे  लिंग पुरणमु मॊदलैनवाटिनि प्रमाणमुगा भाविंचे अनुमानिकुलकु वच्चे प्रयोजनं एमिटि? गॊप्प कोटलु चुट्टू व्यपिंचि उन्न तिरुनगरिलो अंदमैन दिव्य तेजस्सुतो विराजिल्लि उन्न भगवानुडु 
+सहजंगाने अंदरिकी देवुडु.
+</details>
 </details>
 </details>

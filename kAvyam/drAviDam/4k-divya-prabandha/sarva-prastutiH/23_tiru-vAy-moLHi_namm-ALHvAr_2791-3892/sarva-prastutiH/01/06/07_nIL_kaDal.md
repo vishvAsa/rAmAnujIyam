@@ -230,4 +230,90 @@ nIL kaDal SUzh ila'ngaik kOn tOLgaL talai tuNi SeidAn tALgaL talai vaNa'ngi nAL 
 
 svAmi DeSikan captures the aspect of sukara bhajanatvam in this pASuram with the words "pAda Asakta prasakteh" – He who is attached to those who are devoted to His divine Feet (Asakti – devotion, attachment; prasakti – attachment, devotion) – tALgaL talai vaNa'ngi nAL kaDalaik kazhiminE. Those who possess the knowledge about Him will realize that this samsAra is like an ocean. But they pass this ocean easily by meditating on His great valor in destroying the likes of the mighty rAvaNa. For those who are devoted to His Feet, the ocean of time in this samsAra passes very easily. SrImad TirukkuDandai ANDavan explains svAmi DeSikan's words - 'pAda Asakta praskatan'- as 'tan tiruvaDigaLait talaiyAl vaNa'ngugiravargaLiDam anugraham uLLavan' – He who is benevolent to those who worship Him with bowed heads. SrI UV comments that rAvaNan with 10 heads and 20 shoulders wouldn't even bow with just one of those heads, and so the Lord had to kill him; all we need to do is surrender to Him with humility and with bowed head at His Feet, and He takes care of getting us over the ocean of samsAra and to His abode. The aspect to enjoy in this pASuram is the extreme mercy that BhagavAn displayed towards even the likes of rAvaNan. BhagavAn gave ample opportunity to rAvaNan to realize his mistake and surrender to Him. One day at the end of the day's fight, when He could have finished off rAvaNan easily, BhagavAn told him instead: "Go and recoup some strength and come back; then we will continue the fight" – gaccha! anujAnAmi, ASvAsya niryAhi". Even though several well-wishers of rAvaNan advised him to surrender to Lord RAma, he came back to fight and refused to surrender. Even then, the Lord severed his head only one at a time, leaving behing the remaining heads and thus giving him an opportunity to surrender till the last moment - such is His mercy. In the current pASuram, AzhvAr advises us to spend our time meditating on the great story of Lord RAma and on all His brave deeds that show His enormous mercy also simultaneously; our time in this samsAra will pass very [[P181]] easily with His Grace. SrI UV points out that BhagavAn keeps aiming the arrow of viveka (discernment) at the devotee and thereby removes the confusion caused by the ten indriya-s and the mind, and the devotee is thus able to attain Him easily - 'daSa indriya Ananam ghoram yo mano rajanIcaram viveka Sara jAlena Samam nayati yoginAm' (SASvata samhitA).
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In seventh pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that for those who are devoted to him, if a day feels like an ocean due to their great desire in seeing him and being unable to spend the time, they should think about srI rAma’s brave history and worship his lotus feet with their head. It is also explained as – meditate upon [srI rAma](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is dhasartha’s son and who is the destroyer of the enemies of the devotees and be free from grief.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Seventh pAsuram – When asked “You told he is infinitely enjoyable; But until we reach him, how would we spend our time? “, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies “that is what manaththukkiniyAn’s ([srI rAma](http://acharyas.koyil.org/index.php/sriman-narayanan/), who is dear to my heart) \[[thiruppAvai 12](https://divyaprabandham.koyil.org/index.php/2014/12/thiruppavai-12-kanaiththilam-karrerumai/ "thiruppAvai – 12 – kanaiththiLam kaRRerumai")\] auspicious qualities are there for”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nIL – broad  
+kadal – by the ocean  
+sUzh – surrounded  
+ilangai – for lankA  
+kOn – leader whose  
+thOLgaL – 20 shoulders  
+thalai – 10 heads  
+thuNi seydhAn – one who destroyed  
+thALgaL – divine feet (which entered the battle-field)  
+thalaiyil vaNangi – worship by bowing by head  
+nAL kadalai – the ocean of time  
+kazhimin – spend
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Spend the time which is as long as the ocean, by bowing down your head at the divine feet of [srI rAma](http://acharyas.koyil.org/index.php/sriman-narayanan/) who destroyed the 20 shoulders and 10 heads of the leader of lankA, which is surrounded by the broad ocean.
+
+Just like [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) destroyed the 10 heads of rAvaNa, he will also destroy our attachment to the 10 senses (5 karma indhriyams and 5 gyAna indhiryams) which are the hurdles in spending our time meaningfully.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *nIL kadal sUzh ilangaik kOn* – Due to having the ocean as a moat and
+  due to that, as a  protective layer for lankA, rAvaNa considered
+  himself as great and out of his ego, he ignored the greatness of [srI
+  rAma](http://acharyas.koyil.org/index.php/sriman-narayanan/) and
+  fought with him like an imbecile.
+- *thOLgaL thalai thuNi seydhAn* – [srI
+  rAma](http://acharyas.koyil.org/index.php/sriman-narayanan/) casually
+  destroyed the shoulders and heads of rAvaNa like a sport instead of
+  doing it with vengeance etc.
+
+Like thiruvadi (hanumAn) who always meditates upon srI rAma’s acts of valour.
+
+- *nAL kadalaik kazhiminE* – two explanations:
+  - If we think about his most enjoyable nature, the time between now
+    and when we reach him looks like a lengthy ocean. In such case,
+    spend the time thinking about the valour of srI rAma.
+  - Approach srI rAma (who is the son of dhasaratha chakravarthy) and
+    remove the ocean of samsAram (here nAL is explained as time in
+    samsAram \[material realm\]).
+</details>
+</details>
 </details>

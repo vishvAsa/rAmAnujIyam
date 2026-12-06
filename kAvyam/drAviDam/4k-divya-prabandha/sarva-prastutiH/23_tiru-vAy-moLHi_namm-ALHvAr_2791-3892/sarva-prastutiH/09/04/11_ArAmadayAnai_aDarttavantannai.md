@@ -1,7 +1,6 @@
 +++
 title = "११ आरामदयानै अडर्त्तवन्तन्नै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७१६ - ११</summary>
 
 आरामदयानै अडर्त्तवन्तन्नै  
@@ -205,5 +204,89 @@ The chief of the Celestials, unto them very sweet.
 \(iii\) The fields of Kurukūr provide its inhabitants with copious food while the Āḻvār, the great ṛavant of the place, feeds sumptuously, the ‘Mumukṣus’, the seekers of salvation, all over.
 
 \(iv\) Even as every decad brings into focus a central topic or theme, every Centum stresses a particular aspect of God-head. See aphorism 215 of ‘Ācārya Hṛdayam’.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “This decad will cause pain in the hearts of nithyasUris, due to its enjoyability”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ARA – uncontrollable forever  
+madham – intoxicated  
+yAnai – the elephant named kuvalayApIdam  
+adarththavan thannai – on krishNa who annihilated  
+sERu – mud  
+Ar – abundance  
+vayal – having fields  
+then – beautiful  
+kurugUr – controller of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org)  
+satakOpan – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)  
+nURE – in hundreds  
+sonna Or AyiraththuL ippaththum – this decad among the thousand pAsurams  
+vAnavar tham – for the nithyasUris  
+in – dear  
+uyirkku – reaching the heart  
+ERE tharum – will climb.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+This decad which is one among the thousand pAsurams which are composed in \[collections of\] hundreds by [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), who is the controller of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org) which is having fields with abundant mud, on krishNa who annihilated the elephant, kuvalayApIdam which was uncontrollably intoxicated, will reach the dear heart of nithyasUris and climb there. Also explained as, this decad will grant sarvESvaran who is the lord of the dear heart of nithyasUris.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *ARA madha yAnai adarththavan thannai …* – One who annihilated
+  kuvalayApIdam which was uncontrollably intoxicated forever. One who
+  eliminated my hurdles just as he annihilated it.
+- *sEr Ar vayal* – That kuvalayApIdam was working in the fields here
+  \[making it to remain muddy\]!
+- *nURE sonna Or Ayiram …* – Just as gifts are given in separate
+  packages, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
+  sang these pAsurams in hundreds. Just as we see kANdam, parvam etc in
+  mahAbhAratham, SrI rAmAyaNam etc, AzhwAr composed this prabandham in
+  hundreds to facilitate easy memorising/understanding for the readers.
+  This decad will cause pain in the hearts of nithyasUris \[This is to
+  say that their hearts will be captured by this decad – as being
+  captured is painful in worldly aspects, similar narration is done by
+  AzhwAr\]; alternative explanation – this will bestow the lord of
+  nithyasUris.
+</details>
 </details>
 </details>

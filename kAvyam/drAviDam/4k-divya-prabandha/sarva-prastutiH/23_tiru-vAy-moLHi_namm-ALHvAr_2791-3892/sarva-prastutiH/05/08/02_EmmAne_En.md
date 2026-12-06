@@ -1,7 +1,6 @@
 +++
 title = "०२ ऎम्माने\\! ऎन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३११ - ०२</summary>
 
 ऎम्मा ऩे।ऎऩ् वॆळ्ळै मूर्त्ति। ऎऩ्ऩै आळ्वाऩे,  
@@ -159,5 +158,270 @@ The Āḻvār sees the red lotus flowers in full bloom in the ponds of Tirukku�
 मम पतिरखिलानरूपो७सि दिव्य श्रीमद्रमा कृति श्रीवृषभ! शुभमहाम्मोजसौवाम्यु राशौ श्रीमत्यां कुम्म पुल्यां वधुभरित सरो (जाक्ष! निद्रासि नाथ ! त्वक्कू७हं किमद्य स्वयमिह करवॆ ? बूदि ऎष्टो !
 
 ता। नन्न स्वामिये ! नन्न शुद्ध सत्यमूर्तिये ! नन्नन्नु आळुववने ! अनेक रूपगळन्नु स्टेच्छॆयिन्द अङ्गिकरिसुववने ! सौन्दय्यनिधियाद वृषभवायने ! विकसितवाद कॆन्दावरॆ हूवुगळिन्द भरितवाद श्री कुम्ब पुरियल्लि शयनमाडिरुववने ! सरोजाक्षने ! नानु एनुमाडलि ? (निन्न कण्णुगळॆम्ब तावरॆ पुष्पगळु मात्र विकसित वागि नन्नन्नु कटाक्षिसदॆ इव-एनुमाडलि -ऎन्दु भाववु)
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the second pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) informs [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) the favours he mercifully did towards AzhwAr himself and the favours he mercifully does to his devotees. and calls him out telling him “You, who are of such nature, are not mercifully fulfilling my desire” with grief.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You who assumed many incarnation for the sake of your devotees, are not mercifully glancing at me; what shall I do?”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Second pAsuram. Even after [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) calling out in this manner \[as seen in previous pAsuram\], [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) did not respond to him; seeing that AzhwAr thinks that emperumAn is thinking “You take care of your needs yourself”, and calls him out citing his previous favours.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+emmAnE – being my lord (to have my activities at your disposal)  
+en – for me to acquire sathva guNam (goodness)  
+veLLai – very pure  
+mUrththi – having a form
+
+(showing that form)  
+ennai – to ensure that I don’t lose my existence  
+ALvAnE – one who lets me enjoy him  
+e – in all species (such as dhEva (celestial), manushya (human), thiryak (animal) and sthAvara (plant), for the sake of his devotees)  
+mA – great  
+uruvum – incarnations  
+vENdum ARRAl – out of desire  
+AvAy – one who assumes  
+ezhil – with the beauty in those forms, capturing the hearts as said in “*pumsAm dhrushti chiththApahAriNAm*”  
+ERE – appears majestic  
+sem – reddish  
+mA – big  
+kamalam – lotus flowers  
+sezhu – abundance  
+nIrmisai – on the water  
+kaN – everywhere  
+malarum – blossoming  
+thirukkudandhai – in thirukkudandhai  
+a – that  
+mA – distinguished  
+malar – lotus flower like  
+kaN – divine eyes  
+vaLargiNrAnE – oh one who is resting \[with your closed eyes\]!  
+nAn – I
+
+(for this)  
+en – what  
+seygEn – shall I do?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is my lord, is having a pure form for me to acquire sathva guNam; he is showing that form to let me enjoy him and to ensure that I don’t lose my existence; he assumes various incarnations in all species out of his own desire; with the beauty in those forms, capturing the hearts as said in “*pumsAm dhrushti chiththApahAriNAm*” he appears majestic; oh one who is resting with your distinguished lotus flower like divine eyes in thirukkudandhai where there is abundance of reddish big lotus flowers blossoming everywhere on the water! what shall I do? Implies that – while all lotus flowers are blossoming, your two lotus like flowers \[eyes\] are not blossoming on looking at me.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *emmAnE* – Who will conduct the owned – will it be the owner or the
+  owned on its own? To have you say “You manage your own activities”, am
+  I an independent person? emmAnE – my nAtha! \[my lord\]
+- *emmAnE en veLLai mUrththi* –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) asks – Did I
+  know that he is my lord through pramANams (authentic quotes from
+  SAsthram) such as in nArAyaNa sUktham “*pathim viSvasya*” (lord of the
+  universe) and “*yasyAsmi*” (I am the servant of sarvESvaran)? When
+  asked “So, how did you know?”, he says – since
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  of pure nature, he himself showed all his qualities fully, considering
+  it as his own gain, and I saw (understood) it. Had you left a little
+  bit ignorance in me, while you bestowed unblemished knowledge, I would
+  have remained relaxed.
+- *ennai ALvAnE* – Bestowing full knowledge initially, will you discard
+  me now by making me work on my own? \[No\] It was emperumAn who
+  sustained [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) by
+  giving knowledge about his qualities and ridding AzhwAr’s sorrows in
+  [thiruvAimozhi
+  1.4](https://divyaprabandham.koyil.org/index.php/2015/07/thiruvaimozhi-1-4-anjiraiya/)
+  “*anjiRaiya mada nArAy*“, [thiruvAimozhi
+  5.3](https://divyaprabandham.koyil.org/index.php/2017/06/thiruvaimozhi-5-3-masaru-sodhi/)
+  “mAsaRu sOdhi” etc.
+- *em mA uruvum* – Don’t you know all the hardships you take up for me
+  and your devotees? Another explanation – Distinguished form in all
+  aspects. As said in [SrI bhagavath gIthA
+  4.6](http://githa.koyil.org/index.php/4-6/) “*prakruthim svAm
+  adhishtAya*” (accepting distinguished forms (made of spiritual
+  matter)), having divine forms.
+- *vENdum ARRAl* – Two explanations – 1) as said in thiruvAimozhi 6.4.7
+  “*thanakku vENduruk koNdu*” (accepting forms which he likes), out of
+  his own desire 2) as said in mudhal thiruvandhAdhi 44 “*thamar
+  ugandhadhevvuruvam avvuruvam thAnE*” (he accepts the forms which are
+  desired by his devotees), out of the desire of his devotees.
+- *evvurum vENdum ARRAl AvAy* – Is there any form which you have not
+  accepted for the sake of your devotees as said in thiruviruththam 1
+  “*enninRa yOniyumAyp piRandhAy*” (You have appeared in every species).
+- *em mA uruvum* – Because these forms are accepted by
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
+  they are glorious.That is, as said in SrIvishNu purANam 5.3.2
+  “*AvirbhUtham*” (appearing), emperumAn super-imposes his divine
+  spiritual form into this worldly species. It is said in SrIvishNu
+  purANam 6.7.70 “*rUpam anyaththarEr mahath*”
+  ([bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  spiritual form is different from worldly matter).
+- *vENdum ARRAl AvAy* – Just as the
+  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  accepts births based on its karma \[past deeds\], emperumAn appears
+  based on his own mercy. Both
+  ([bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  and
+  [AthmAs](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/))
+  have births. When AthmA’s karma is exhausted, his birth will stop;
+  AthmA’s karma will be eliminated when it surrenders at the divine feet
+  of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/);
+  but for emperumAn, his births will go on forever. For emperumAn, his
+  anugraham (mercy) is the karma \[which triggers his birth\], and his
+  mercy is eternal for him \[hence he will also be born repeatedly
+  forever\]. For the AthmA, his birth is limited to his own scope; but
+  emperumAn is born for \[the uplifting of \] everyone. Since the
+  AthmA’s birth is out of karma, it will be for his own sake; but since
+  emperumAn’s birth is out of his mercy, it will be for the sake of
+  others. This is explained in [SrI bhagavath gIthA
+  4.5](http://githa.koyil.org/index.php/4-5/) “*bahUni mE vyathIthAni
+  janmAni thavacha*” (You too have many many births). *thavacha* (yours
+  too) indicates the similarity in the births of both; emperumAn is
+  saying “just as your births are real, mine too are”. If this is not
+  the case, the
+  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  cannot be confident \[in emperumAn’s protection\].
+- *ezhil ERE* – When
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  assumes births for his devotees would he lose his radiance? \[No\] He
+  will acquire new radiance which was not present before. Only when one
+  is born out of karma, it leads to a shortcoming. thiruvAimozhi 1.3.2
+  “*pala piRappAy oLi varu muzhu nalam*” (by assuming many births, his
+  qualities acquire new radiance). yajur vEdham 3.6.1 “*sa u SrEyAn
+  bhavathi jAyamAna:*” (He becomes more radiant by accepting new births)
+  – for everyone as they accept new birth their radiance will diminish,
+  but for emperumAn, it increases with every birth. He would externally
+  look radiant, but would he feel sad for having to accept such births?
+  \[No\] He would feel prideful thinking “Yes, I have accepted this
+  birth”. emperumAn remains restrained like a prince as said in
+  periyAzhwAr thirumozhi 3.6.3 “*vAniLavarsu*” (prince of paramapadham
+  (spiritual realm)) due to protocol there in paramapadham. But here in
+  this samsAram (material realm), as said in nAchchiyAr thirumozhi
+  14.1″*patti mEyndhOr kArERu*” (A dark coloured bull like emperumAn who
+  is roaming around everywhere), he would give up all inhibitions and
+  happily roam around. Hence, only after being born here, he acquires
+  beauty \[and radiance\]. When one who knows emperumAn’s nature tells
+  him as in SrI rAmAyaNam yudhdha kANdam 120.13 “*bhavAn nArAyaNO
+  dhEva:*” (You are that SrIman nArAyaNan), you are so attached to your
+  incarnation that you reply to them as in SrI rAmAyaNam yudhdha kANdam
+  120.11 “*AthmAnam mAnusham manyE*” (I consider myself as a human
+  being) and as in SrIvishNu purANam 5.13.12 “*ahamvO bAndhavO jAtha:*”
+  (I am your relative).
+- *sem mA* … –
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  descends to [kOyils (dhivyadhESams, divine
+  abodes)](https://koyil.org/) and rests there to help those who missed
+  his help during his incarnations.
+- *semmA kamalam* … – As the fragrance \[of the lotus flowers\] hits the
+  face, he sleeps in a relaxed manner. As the reddish big lotus flowers
+  come out of the attractive water bodies and blossom, \[that light\]
+  reveals his ocean-coloured form and his limbs.
+- *sem mA kamalam* – The lotus flower which withers within a fraction of
+  a moment cannot be a match for
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  eyes – so when it is cited as an example, lots of adjectives \[such as
+  sem, mA etc\] need to be added.
+- *am mA malark kaN vaLarginRAnE* – I am not seeing the opening
+  \[blossoming\] of his beautiful lotus flower like divine eyes.
+- *am mA malar* – These two eyes appear to be the same species as those
+  lotus flowers, and I am not seeing these eyes blossom \[while the
+  lotus flowers blossom\].
+- *en nAn seygEnE* – What shall I who cannot sustain without the
+  blossoming of these eyes, do? In thirukkudandhai, the beetles drink
+  the honey from the blossomed lotus flowers and are happy, but I who
+  can drink the honey from his blossomed eyes, remain hungry.
+- *en nAn seygEnE* – Are you thinking “this calling out will go on
+  forever” ? \[No\] It is at the finishing stage.
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is suffering
+  like this because he thinks “I will not drink any other honey \[than
+  from
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  blossomed eyes\]”. Blossoming \[opening\] of his eyes means, bestowing
+  his special and merciful glance. When he is not opening his eyes,
+  AzhwAr too would not \[if emperumAn is not conscious, AzhwAr too would
+  be unconscious\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Second pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You who assumed many incarnation for the sake of your devotees, are not mercifully glancing at me; what shall I do?”
+
+*emmAnE en veLLai mUrththi! ennai ALvAnE!*  
+*emmA uruvum vENdum ARRAl AvAy ezhilERE!*  
+*semmA kamalam sezhunIr misaik kaN malarum thirukkudandhai*  
+*ammAm malark kaN vaLarginRAnE! ennAn seygEnE?*
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is my lord, is having a pure form for me to acquire sathva guNam \[purely good qualities\]; he is showing that form to let me enjoy him and to ensure that I don’t lose my existence; he assumes various incarnations in all species out of his own desire; with the beauty in those forms, capturing the hearts as said in “*pumsAm dhrushti chiththApahAriNAm*” he appears majestic; oh one who is resting with your distinguished lotus flower like divine eyes in thirukkudandhai where there is abundance of reddish big lotus flowers blossoming everywhere on the water! What shall I do? Implies that – while all lotus flowers are blossoming, your two lotus like flowers \[eyes\] are not blossoming on looking at me.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+इरण्डाम् पासुरम्। अडियार्गळुक्कागप् पल अवदारङ्गळैच् चॆय्द नी उऩ् कण्णाले नऩ्ऱागक् कडाक्षिक्कविल्लै, नाऩ् ऎऩ् सॆय्वेऩ् ऎऩ्गिऱार्।
+
+*ऎम्माऩे ऎऩ् वॆळ्ळै मूर्त्ति! ऎऩ्ऩै आळ्वाऩे!*  
+*ऎम्मा उरुवुम् वेण्डुम् आऱ्ऱाल् आवाय् ऎऴिलेऱे!*  
+*सॆम्मा कमलम् सॆऴुनीर् मिसैक् कण् मलरुम् तिरुक्कुडन्दै*  
+*अम्मा मलर्क् कण् वळर्गिऩ्ऱाऩे! ऎऩ् नाऩ् सॆय्गेऩे?*
+
+ऎऩक्कु स्वामियाय्, ऎऩक्कु सत्वगुणम् पिऱक्कुम्बडि परिसुत्तमाऩ वडिवै उडैयवऩाय्, ऎऩक्कु अऩुबवत्तैक् कॊडुप्पवऩाय्, ऎल्ला विदङ्गळिलुम् इरुक्कुम् उयर्न्द तिरुमेऩिगळै आसैयाल् अङ्गीगरित्तु इरुप्पवऩाय्, अन्द अन्द विक्रहङ्गळिल् इरुक्कुम् अऴगाले ऎल्लारुडैय मऩङ्गळैयुम् कवर्न्दु सॆरुक्कऩायिरुक्कुमवऩाय् इरुप्पवऩे! सिवन्दु पॆरुत्त तामरैगळ् मिगुदियाग नीरिऩ्मेले ऎल्लाविडङ्गळिलुम् मलरुम् तिरुक्कुडन्दैयिले अन्द उयर्न्ददाऩ तामरैप्पूप्पोले इरुक्किऱ तिरुक्कण्गळ् वळरुम्बडि किडक्किऱवऩे! नाऩ् इप्पॊऴुदु ऎऩ् सॆय्वेऩ्?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**पासुरम् -2:**  
+आळ्वाररु हेळुत्तारॆ, “ नीनु निन्न भक्तरिगागि बहळ अवतारगळन्नु ऎत्तिरुवॆ. नीनु नन्नन्नु करुणॆयिंद नोडुत्तिल्ल . नानेनु माडलि?”  
+**ऎम्माने ऎन् वॆळ्ळैमूर्त्ति ऎन्नै आळ्वाने,  
+ऎम्मावुरुवुम् वेण्डुमात्ताल् आवाय् ऎऴिल् एऱे,  
+शॆम्माकमलम् शॆऴुनीर् मिशैकण् मलरुम् तिरुक्कुडन्दै,  
+अम्मामलर् क्कण् वळर्हिन्‍ऱाने ऎन् नान् शॆय्‍गेने॥**  
+  
+ऎंपॆरुमानरु नन्न स्वामियु, अवरु, नानु सत्वगुणवन्नु हॊंदलि ऎंदु (शुद्धवाद ऒळ्ळॆय गुणगळु) शुद्धरूपवन्नु ननगागि हॊंदिद्दारॆ. नानु अवरन्नु आनंदिसलु मत्तु नानु नन्न अस्तित्ववन्नु कळॆदुकॊळ्ळदे इरलु आ रूपवन्नु तोरिसुत्तिद्दारॆ.(तम्म इच्छॆयंतॆये ऎल्ला जीविगळल्लियू अवरु अनेक अवतारगळन्नु ताळि) ,”पुंसाम् दृष्टि चित्तापहारिणाम्” नल्लि हेळिरुवंतॆये , अवर आ सौंदर्‍यदिंद हृदयवन्नु आवरिसि तम्म अद्भुतवाद रूपदिंद मनवन्नु अपहरण माडिद्दारॆ. अनेक कॆंपाद दॊड्ड दॊड्ड तावरॆय हूगळिंद आवृत्तवाद नीरिनिंद तुंबिरुव तिरुक्कुडंदैयल्लि विश्रमिसुत्तिरुव विशिष्टवाद तावरॆय मॊग्गिनंतिरुव दिव्य कण्णुगळन्नु हॊंदिरुव ऎंपॆरुमानरे , ऎल्ला तावरॆय हूवुगळू अरळुत्तिवॆ . आदरॆ निम्म ऎरडु तावरॆय हूगळंतह कण्णुगळु नन्न मेलॆ अरळुत्तिल्लवे, ईग नानेनु माडलि? ऎंदु आळ्वाररु हलुबुत्तारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**रॆंडव पाशुरमु-**  “नीवु भक्तवत्सलुडिगा नी भक्तुल कोसमे ऎन्नो अवतारालु ऎत्तावु, कानी आ करुणतो ना वैपु चूडटं लेदु; नेनु एमि चेयालि?” अनि आळ्वारु अडुगुतुन्नारु.
+
+ऎम्माने ऎन्‌ वॆळ्ळै मूर्ति  ऎन्नै आळ्वाने  
+ऎम्मा उरुवुं वेंडुं आट्राल्‌, आवाय्‌ ऎळिल्‌ एऱे  
+शॆम्मा कमलं शॆळु नीर्‌ मिसै क्कण्‌ मलरुं  तिरुक्कुडंदै  
+अम्मा मलर्कण्‌ वळर्गिन्ऱाने ऎन्नान्‌ शॆय्गेने?
+
+ऎंबॆरुमानुडैन ना भगवानुडु, नाकु सत्व गुणान्नि प्रसादिंचगल शुद्द स्वरूपुडु; अतडिनि अनुभविस्तू आनंदान्नि पॊंदि, ना स्वभवान्नि नेनु कोल्पोकुंडा उंडेंदुकु अतडु तन रूपान्नि नाकु चूपिस्तुन्नाडु; अतडु तन कोरिक मेरकु अन्नि जातुललो अनेक रकाल अवतारमुलनु धरिंचाडु; “पुंसां दृष्ठि चित्तापहारिणम्” लो चॆप्पिनट्लु, आ रूपाल्लोनि सौंदर्यमुतो चूसेवाळ्ळ  हृदयालनु बंधिस्तू गंभीरंगा गोचरिस्ताडु; विशेषमैन दिव्य कमल नेत्रमुलतो,
+
+ऎर्रटि पॆद्द पॆद्द तामर पुव्वुलु पुष्कलंगा उन्न तिरुक्कुडंदैलो विश्रमिस्तुन्नवाडा! नेनु एमि चेयालि? अनेक कमल पुष्पालु  विकसिस्तुन्नप्पटिकी, नी रॆंडु कमल पुव्वुलु (नेत्रालु) नन्नु चूसि विकसिंचट्लेदु अनि अर्थमु.
+</details>
 </details>
 </details>

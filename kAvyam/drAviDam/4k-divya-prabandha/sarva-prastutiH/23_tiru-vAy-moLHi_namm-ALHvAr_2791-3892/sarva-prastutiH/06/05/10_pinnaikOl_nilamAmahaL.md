@@ -1,7 +1,6 @@
 +++
 title = "१० पिन्नैकॊल् निलमामहळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३९६ - १०</summary>
 
 पिऩ्ऩै कॊल्निल माम कळ्गॊल्?  
@@ -186,5 +185,129 @@ And longs to hear the holy name of that place, by others spelt out!
 तॊलै वन्नु, शॆन्नि याल् - तलॆयिन्द वणण्णु - नमस्करिसुत्तिदाळॆ. अम्रर् - आ ऊरिन तिरुनाम - नामधेयवन्नु, केळ्ळदे - केळोणवे, शिक्षॆ- इवळिगॆ प्रियवाद नित्यस्मरणवागिदॆ.
 
 ता॥ नीळादेवियो भूदेविये श्रीदेवियो- हीगॆ हुट्टि दाळॆ, इदु एनुवा यॆयो ? इवळु अवन व्यामोहातिशयवन्ने केळि कूगुत्तिद्दाळॆ! मत्तु अवनु बन्दु निन्तु वासमाडुत्तिरुव वरधमङ्गलपुरवन्ने शिरसा नमस्करिसुत्तिदाळॆ आ ऊरिन नाम धेयवन्नु केळोणवे अवळिगॆ प्रियवाद स्मरणवागिदॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the tenth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friend sees [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s great attachment towards [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and how she cannot sustain herself without him, and sees that there is no one comparable to her; doubts if she is one among emperumAn’s divine consorts.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+pinnaikol – is she nappinnaip pirAtti who is infinitely enjoyable?  
+nilam – being the controller of earth  
+mA – laudable  
+magaLkol – is she bhUmip pirAtti?  
+thirumagaLkol – Is she lakshmi who is the infinite wealth for emperumAn?  
+piRandhittAL – one who is born in this manner.
+
+(this)  
+enna – how  
+mAyangolO – amazing!  
+ivaL – she  
+nedumAl enRE – speaking about his great love  
+ninRu – remaining  
+kUvum – she is calling out \[for him\];
+
+(not just that, due to that great love)  
+avan – he  
+munni – before/first  
+vandhu – arriving  
+ninRirundhu – standing and sitting  
+uRaiyum – eternally residing  
+tholaivillimangalam – thiruththolaivillimangalam  
+senniyAl – with the head  
+vaNangum – bows;
+
+(more than herself reciting)  
+avvUrth thirunAmam – the divine name of that town  
+kEtpadhE – hearing from others  
+sindhai – focussed on.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Is [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) who is born in this manner, nappinnaip pirAtti who is infinitely enjoyable? Is she the laudable bhUmip pirAtti who is the controller of the earth? Is she lakshmi who is the infinite wealth for [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)? How amazing! She remains speaking about his great love and calling out for him. emperumAn himself arrived first and is eternally residing in thiruththolaivillimangalam and is sitting and standing there; she is bowing with her head towards such town and is focussed on hearing the divine name of that town from others.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *pinnaikol …* – Did nappinnai take birth? Or did SrI bhUmip pirAtti
+  take birth? Or did SrI mahAlakshmi who gives such greatness to
+  everyone take birth herself? \[Another explanation\] Did SrI
+  mahAlakshmi who is the wealth of
+  [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  take birth? Did SrI bhUmip pirAtti who is the fertile ground for the
+  growth of such wealth take birth? Did nappinnaip  pirAtti who is the
+  harvest of such fertile land take birth?
+
+Alternative explanation,
+
+- *piRandhittALO?* – Since none of them is like [parAnguSa
+  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/), they are no
+  match for her; has she taken birth to uplift the entire world? As said
+  in SrI rAmAyaNam bAla kANdam 1.18 “*vishNunA sadhrusO viryE*” (SrI
+  rAma is as good as vishNu in valour), since each consort of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) has
+  some comparable aspects with parAnguSa nAyaki, her friend is
+  highlighting such match with each of them. As said in SrIvishNu
+  purANam 1.15.156 “*upamAnam aSEshANAm sAdhUnAm yassadhA bhavath*”
+  (prahlAdha is the best representative for the devotees of bhagavAn),
+  AzhwAr can be compared to many personalities and yet no one is as good
+  as AzhwAr.
+- *enna mAyangolO* – In bhagavAn’s wealth nothing is impossible! How
+  amazing!
+- *ivaL nedumAl enRE ninRu kUvum* – Ignoring her own love \[towards
+  him\], she is calling him out citing his love \[towards her\].
+- *Al* – Sound made due to amazement; also present to fill the necessary
+  letter count in the verse.
+- *munni* … – This is how he worked to nurture her great love. He
+  arrived there long before her and is eternally residing there with his
+  standing and sitting postures. Just as a hungry person will sit and
+  wait, if the food preparation takes longer than expected.
+- *senniyAl vaNangum* – Even “*than karangaL kUppith thozhugai*”
+  (joining her palms to worship) is also becoming difficult; now, she
+  can only bow her head signalling her worship.
+- *avvUr* … – She only desires to hear the divine name of the town,
+  thiruththolaivillimangalam. Now, the friend is saying “avvUr”, because
+  the actual name itself does not sound as good as it was said by
+  [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/).
+  Then why did she say before? Yes, she said once, but then realised
+  that it did not sound well, so she avoided subsequently.
+</details>
 </details>
 </details>

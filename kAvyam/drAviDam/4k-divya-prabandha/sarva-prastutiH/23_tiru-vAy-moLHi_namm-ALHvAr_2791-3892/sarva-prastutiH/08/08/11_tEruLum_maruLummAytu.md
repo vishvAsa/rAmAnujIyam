@@ -1,7 +1,6 @@
 +++
 title = "११ तॆरुळुम् मरुळुम्माय्तु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६५० - ११</summary>
 
 तॆरुळुम् मरुळुम्माय्तु त्तन् तिरुन्दुशॆम्पॊर्कळलडिक्कीळ्  
@@ -196,5 +195,112 @@ His devotees unto His victorious feet, with lovely anklets of gold bedecked.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 All knowledge that militates against God-love and God-enjoyment will be rooted out and unalloyed knowledge of the Divine infused in the chanters of this decad by the Supreme Lord who discharges the triple functions of creation, sustentation and dissolution, the first and last being got done by Brahmā and Rudra, Himself standing within them as their Internal Controller. What more? They shall be lifted by Him unto His lovely feet, without being allowed to bow unto others and fall at their feet.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who learn this decad will be pursued by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) himself and be placed at his divine feet, just as he pursued me”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+theruLum maruLum – worldly knowledge and ignorance  
+mAyththu – eliminating  
+than – themselves accepting the devotees  
+thirundhu – having correctness  
+sem – reddish  
+pon – golden  
+kazhal – wearing anklet of bravery  
+adik kIzh – under the divine feet  
+aruLi – showering his mercy (as said in thiruvAimozhi 6.10.11 “*adik kIzh amarndhu pugundhu adiyIr vAzhmin*“)  
+iruththum – placing (me, not to move away)  
+ammAnAm – being the lord  
+ayanAm sivanAm – being the antharyAmi of brahma, rudhra et al (who are in charge of creation, annihilation etc of the universe)  
+thirumAlAl – by Sriya:pathi (SrIman nArAyaNa, divine consort of SrI mahAlakshmi)  
+aruLap patta – blessed divinely (with faultless knowledge and devotion)  
+satakOpan – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s  
+Or – distinguished  
+AyiraththuL – among the thousand pAsurams  
+ippaththAl – in the context of this decad  
+nam – our  
+aNNal – being lord  
+karu mANikkam – having complexion of blue carbuncle  
+aruLi – showing his unlimited mercy  
+adik kIzh – under his divine feet  
+iruththum – will place.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is wearing reddish golden anklet of bravery on his divine feet which will eliminate the worldly knowledge and ignorance and have the greatness of themselves accepting the devotees; he is my lord who is showering his mercy to place me at his divine feet; he is Sriya:pathi, who is the antharyAmi of brahma, rudhra et al; [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who is blessed by such emperumAn, composed this decad among the distinguished thousand pAsurams; such emperumAn, our lord, who is having the complexion of blue carbuncle, showing his unlimited mercy, will place those who are connected with this decad, under his divine feet.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *theruLum maruLum mAyththu* – Eliminating kudhrushti gyAnam (inapt
+  knowledge) \[different philosophies which misinterpret vEdham\] which
+  arose due to brahmA’s rajas (passion) and bAhya gyAnam such as Agama
+  etc \[different philosophies which reject vEdham\] which arose due to
+  rudhra’s thamas (ignorance); eliminating the knowledge about worldly
+  matters which hinder self enjoyment, along with their trace.
+- *than thirundhu sem pon kazhal adik kIzh* – Under the divine feet
+  which are attractive and which have anklets of bravery, and which
+  don’t let his devotees bow at the feet of anyone else. The context of
+  the bravery here is – not leading those who surrendered through
+  pirAtti, to themselves or others.
+- *aruLi iruththum* – Will place due to his exclusive mercy.
+- *ammAnAm ayanAm sivanAm thirumAlAl* – by Sriya:pathi, sarvESvara who
+  is the controller of all AthmAs starting with brahma, rudhra et al.
+- *aruLap patta satakOpan* –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who became
+  an object of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  mercy as said in [thiruvAimozhi
+  1.1.1](https://divyaprabandham.koyil.org/index.php/2015/03/thiruvaimozhi-1-1-1-uyarvara-uyarnalam/)
+  “*mayarvaRa madhinalam aruLinan*” (blessed faultless knowledge and
+  devotion). It is being said that the entry point for such mercy is
+  pirAtti, SrI mahAlakshmi.
+- *Or AyiraththuL ippaththAl – nam aNNal karu mANikkamE – aruLi adik
+  kIzh iruththum* – sarvESvara who is controller of all, who is having
+  attractive physical beauty and qualities, will himself bless and
+  accept at his divine feet.
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
+  that those who practice this decad, will get the same beneft as he
+  got.
+</details>
 </details>
 </details>

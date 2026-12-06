@@ -1,7 +1,6 @@
 +++
 title = "०८ ऒशिन्दनुण्णिडैमेल् कैयैवैत्तु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४१६ - ०८</summary>
 
 ऒसिन्द नुण्णिडै मेल्गैयै  
@@ -186,5 +185,148 @@ The mother thinks that the Nāyakī should have forsaken the former and gone to 
 प्र ऒशिन- (भोगरस मददिन्द) चलिसुव, ऒणमलराळ् - श्लाघि पद्मवासिनियाद लक्ष्मी देविगॆ, कॊर्नपतियाद स्वामिय, तिरुक्कोळू‌ -तिरुकॊळूरिगॆ, कशिन्दनॆ इनळाय्-आद्र्र चित्र यागि, ऎम्मॆ - नम्मन्नु बिट्टु होद, ऎम् कारिकैये-नन्न सुकुमारियाद कन्नॆयु, ऒशिन - बग्गि होद, नुण् इडैमेल्- कृशवाद मध्यदमेलॆ, कैय्य वैत्तु-कैयन्नु इट्टु, नॊन्नु मॊन्नु- अत्यनखिन्नॆयागि, कशिन्दनॆ नळाय्- द्रवीभूतवाद मनस्सुळ्ळव ळागि, कण्णनीर् तुळु-कण्णुगळल्लि नीरुतुम्बिकॊण्डु, शॆल्लुचॆल्- (आ ऊरिगॆ) होगि सेरुवळो ?
 
 ता॥ लक्ष्मीपतियाद स्वामिय तिरुकॊळूरिगे आद्र्रचित्तॆयागि नम्मन्नु बिट्टु होद नन्न सुकुमारियाद कनैयु कृशवाद तन्न मध्यदल्लि कैयिट्टु, अत्यन्न बिन्नॆयागि, साश्रनेत्रॆयागि आ ऊरिगॆ होगि सेरुवळो ? हेगो ?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the eighth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says “Will my daughter who discarded me and left from here due to her attachment towards thirukkOLUr, not reach there having such attachment as her companion?”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says “Will my daughter who discarded me and left from here due to her attachment towards thirukkOLUr which is the abode of the one who is dear to the greatly enjoyable lakshmi, not reach there having such attachment as her companion?”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+osindha – being weakened (like a flower which withered due to being sucked out of its honey)  
+oN – being distinguished  
+malarAL – of the one who resides in lotus flower  
+kozhunan – lord (who is greatly desirable)  
+thirukkOLUrkkE – to thirukkOLUr  
+kasindha nenjinaLAy – having dampened heart  
+emmai – me  
+nIththa – who left  
+em kArigai – my beautiful daughter  
+osindha – previously weakened  
+nuN – slender  
+idai mEl – on the waist
+
+(due to fatigue)  
+kaiyai – hand  
+vaiththu – placed
+
+(due to that)  
+nondhu nondhu – feeling grief more and more  
+kasindha nenjinaLAy – having such dampness \[indicating melted heart\] as companion  
+kaNNa nIr – tears  
+thuLumba – to overflow  
+sellum kol – will she go there?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Will my beautiful daughter who has a dampened heart and who left me for thirukkOLUr which is the abode of the lord of the distinguished and weakened one \[SrI mahAlakshmi\] who resides in lotus flower, placing her hand \[to support\] the previously weakened slender waist, feeling grief more and more, having such dampness \[indicating melted heart\] as companion and with overflowing tears, go there?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *osindha* … – Her waist is so slender that even if she does not walk,
+  one should worry for it!
+- *nuN idai mEl kaiyai vaiththu* – She does not realise that there is
+  nothing \[waist, hurdle\] in the middle. Her waist cannot even bear
+  the weight of her own hand; her waist is so slender and one should
+  worry for it even if she goes along with him as said in periya
+  thirumozhi 3.7.7 “*minnaiyum vanjiyaiyum venRilangum idaiyAL*” (the
+  waist which is thinner than a creeper and lightning). osindhu –
+  withered, slender, straight waist. To put it simply – it is so thin
+  that we can say there is no waist. That is, to fear for it thinking
+  “oh, its breaking, fully broken now” \[Generally, waist indicates
+  attachment to worldly matters, slender waist means totally detached\].
+- *osindha nuNNidai mEl kaiyai vaiththu* – Is there anyone who does not
+  know what is coming! The waist can only bear the hand of her lord and
+  not her own. It is said in thiruviruththam 37 “*thodungAl osiyum
+  idai*” (the waist which will wither as soon as touched). From the
+  beginning \[thiruviruththam 1st pAsuram\], her waist \[body\] is
+  bothering her.
+- *kaiyai vaiththu* – as if placing a mountain on her waist.
+- *nondhu nondhu* – She would neither take her hands off nor will stop
+  feeling the grief. One can survive enemies who are born with self, but
+  cannot survive the trouble from outsiders \[explained next\]!
+- *nondhu nondhu* – Feeling very grieved; from the beginning, she is
+  bearing the weight of her bosom \[bosom indicates bhakthi generally\]
+  which are suffering in separation, but now does she have to even bear
+  the weight of hands?
+- *kasindha nenjinaLAy* – While the waist is weakened, is the heart well
+  nourished? No, her heart is also very grieved.
+- *kaNNa nIr thuLumba* – That (heart) is the source for the \[tears in
+  the\] eyes.
+- *sellum kol* – Now, there is no scope of returning for her. Can she
+  overcome the troubles on her way?
+- *osindha …* – If the one \[[SrI
+  mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/)\]
+  who is united with
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  herself is withered, what can we say about the one who is in
+  separation! The one who is residing in the distinguished lotus flower,
+  is withered \[due to the union with emperumAn\] as a flower which was
+  sucked out of its honey by a beetle. To the abode of the beloved
+  consort of such SrI mahAlakshmi.
+- *kasindha nenjinaLAy* – Having a heart which is friendly towards her.
+  She will only pursue that town and will even give up her own mother.
+- *oNmalarAL kozhunan thirukkOLUrkkE kasindha nenjinaLAy* – Is she the
+  one who is caught in her romance, going to return? Being the beloved
+  lord of [SrI
+  mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) who
+  resides in the flower, is his greatness. The benefactor who has the
+  fame of being the independent lord of SrI mahAlakshmi as said in
+  [thiruvAimozhi
+  1.6.9](https://divyaprabandham.koyil.org/index.php/2015/08/thiruvaimozhi-1-6-9-tharuma-arum/)
+  “*thirumagaLAr thanik kELvan*“.
+- *emmai nIththa em kArigaiyE* – As she kept losing her mamAkaram here
+  \[possessiveness towards her mother\], that itself became the reason
+  for her mother’s growing attachment towards her. This explains the
+  ultimate stage of being immersed in bhagavath vishayam, giving up
+  other attachments and how such persons are most desirable. All she
+  needs is the knowledge about the one who made her leave everything
+  else! All her mother needs is her relationship!
+- *kasindha nenjinaLAy emmai nIththa em kArigai – osindha oNmalarAL
+  kozhunan thirukkOLUrkkE – kasindha nenjinaLAyk kaNNa nIr thuLumbach
+  chellum kol* – Would the great desire which made her leave me, not let
+  her enter into the town too? The mother knows firmly that “she has
+  left”; but she is doubting about her reaching there; would the
+  desire/love not accomplish both? It may induce pAravaSyam (totally
+  helpless state) and leave her in between; or it may bring her to
+  thirukkOLUr.
+</details>
 </details>
 </details>

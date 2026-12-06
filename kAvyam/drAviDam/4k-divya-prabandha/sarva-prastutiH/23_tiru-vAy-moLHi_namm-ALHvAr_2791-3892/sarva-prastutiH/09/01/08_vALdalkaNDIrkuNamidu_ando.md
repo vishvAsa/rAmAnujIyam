@@ -1,7 +1,6 @@
 +++
 title = "०८ वाळ्दल्कण्डीर्कुणमिदु अन्दो"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६८० - ०८</summary>
 
 वाळ्दल्कण्डीर्कुणमिदु अन्दो मायवनडिपरवि  
@@ -169,5 +168,125 @@ The glory great of the One, born in North Maturai, the wondrous Lord.
 \(ii\) The great Nampiḷḷai puts it that the Āḻvār deplores the callous indifference of the worldly men whom he has to invite, rather beg, to drink deep of the great delicacy that the Lord is, like unto hiring out people to come and taste the sweet sugarcane.
 
 \(iii\) “The blemishless ones”, mentioned in this song, are those who abide in the Lord, all the time, reading and writing about Him, listening to the pious ones and talking to them, resulting in mutual enlightenment and entertainment. This is in contradistinction to those who employ the reading, writing and talking about the Lord’s great glory, as a means for eking out their material existence in luxurious style, literally pawning away God for the enjoyment of worldly pleasures and earning their livelihood, as Parāśara Bhaṭṭārya would say.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the eighth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains the reason for [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s divine incarnation to shower his mercy and says “Other than holding on to him considering him as protector, there is no other benefit for anyone”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vAzhdhal – living  
+idhu – isn’t this  
+guNam – natural (for everyone)!  
+kaNdIr – Isn’t this world renowned!  
+andhO – alas!
+
+(We don’t know how to live; why?)  
+mAyavan – sarvESvara who has amazing qualities and activities  
+adi – divine feet  
+paravi – praising due to being pleased  
+pOzhdhu pOga – to spend the time  
+uLLagiRkum – being able to think  
+punmai – inferiority (relationship with other benefits)  
+ilAdhavarkku – for those who don’t have  
+vAzh – life matching the true nature  
+thuNaiyA – to be upAyabhUtha (means)  
+vadamadhurai – in northern mathurA  
+piRandhavan – krishNa who incarnated, his  
+vaN – enjoyable for his devotees  
+pugazhE – qualities only  
+vIzh – loving  
+thuNaiyA – as companion for enjoyment  
+pOm – occurring  
+idhanil – in this  
+mikkadhu – greater  
+yAdhum – any other live  
+illai – not there.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Isn’t this natural living! Isn’t this world renowned! Alas! sarvESvara who has amazing qualities and activities incarnated in northern mathurA, for those who think about praising his divine feet due to being pleased and to spend the time without any inferiority, to be the means for their life matching their true nature; there is nothing greater than this life of having only his qualities which are enjoyable for his devotees, as the companion for enjoyment.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *vAzhdhal kaNdIr guNam idhu* – It is apt to live meditating upon his
+  qualities.
+- *andhO* – Just as having to pay to make someone eat sugarcane, I have
+  to pray this to them \[samsAris, the dwellers of this materialistic
+  realm\]. While the glorious life is for you, it is I who has to beg to
+  you to make use of it!
+- *mAyavan …* – Those great devotees who have the goodness of being won
+  over by his amazing qualities such as saundharya (beauty), sauSeelya
+  (simplicity) etc, due to being pleased, who praise his divine feet in
+  an inorderly manner, and spend their time in this way. SrIvaishNavas
+  who seek no other benefits. Those who are as said in [nAnmugan
+  thiruvandhAdhi
+  63](https://divyaprabandham.koyil.org/index.php/2018/08/nanmugan-thiruvandhadhi-63/)
+  “*theriththezhudhi vAsiththum kEttum vaNangi vazhipattum*” (meditating
+  upon, writing, reading, hearing, bowing down and carrying out
+  [*thiruvArAdhanam* (elaborate
+  worship)](http://ponnadi.blogspot.in/2012/07/srivaishnava-thiruvaaraadhanam.html)).
+  parASara bhattar would say “Those who don’t have the inferiority of
+  praising this mAyavan to be passing time as playing chess and
+  gambling” \[that is, it is done as timepass instead of real
+  enjoyment\].
+- *vAzh thuNai …* – Even for those who feel inferior, he will eliminate
+  that inferiority and make it an enjoyment for them; if this is the
+  case, for those who have no such defect, there is no benefit other
+  than
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  union with his devotees. emperumAn who incarnated in northern mathurA
+  to let them enjoy his qualities and to be their companion, his. The
+  purpose of his incarnation is as explained in [SrI bhagavath gIthA
+  4-8](http://githa.koyil.org/index.php/4-8/) “*parithrANAya sAdhUnAm*”
+  (to protect the good people).
+- *vaN pugazh …* – Other than desirously holding on to his auspicious
+  qualities as the companion.
+- *vIzh thuNai* – The companion who is desired. vIzh – to fall. Those
+  who are desirous are explained as “fallen” as said in kuRaL 1191
+  “*thAm vIzhvAr tham vIzhap peRRavar*” (those who love someone and in
+  turn was loved by that person).
+- *idhanil* – Greater than this.
+- *yAdhum illai mikkadhE* – Only if there is something greater than
+  this, it needs to be identified; tThere is nothing greater than this.
+</details>
 </details>
 </details>

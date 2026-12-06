@@ -1,7 +1,6 @@
 +++
 title = "०५ अप्पने\\! अडलाऴियाने\\!"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१९३ - ०५</summary>
 
 अप्प ऩे।अड लाऴियाऩे,  
@@ -214,5 +213,125 @@ Greedily do I look around my Soul drying up, again and again,
 His condescending love unto Gajendra and Prahlāda, the Āḻvār is so certain of the Lord’s unfailing response that he keeps looking around for Him all the time.
 
 \(ii\) *The greedy looks*: Here is a thrilling anecdote. Krimikaṇṭa, a cōḻa king, was a rash bigot of Śaivism. He launched a crusade of religious persecution and forcibly compelled every one to sign a bull, he had proclaimed, to the effect that there was no other God but Śiva. Kūrat-tāḻvāṉ, an intimate disciple of Śrī Rāmānuja, was also ordered to sign the declaration in the Royal court. He not only declined to do so but vindicated the supremacy of Lord Viṣṇu, quoting chapter and verse. The enraged king, however, ordered Āḻvāṉ’s eyes to be gouged but Āḻvān plucked out his eyes himself, exclaiming that the pair of eyes which had the misfortune to see the wicked king, weren’t worth having any more. When Śrī Rāmānuja got to know about this later, his heart bled at this catastrophe and he intensely longed for the restoration of Āḻvāṉ’s eye-sight. At the Master’s command, the blinded Āḻvāṉ composed hymns lauding Lord Varadaraja, enshrined in Kāñchīpuram, known as ‘Varadarāja Stava’ when the verses were read out by Āḻvāṉ to Śrī Rāmānuja, the latter rejoiced, in particular, when he came upon the twenty-second verse, and burst out, “Āḻvāṉ, when the Lord listens to this particular verse, He cannot but grant you the vision to behold Him. Well, turn this side, let me scan your face, right now”. This anecdote illustrates the firm belief of the devotees that the Lord will surely respond to such a moving submission.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In fifth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “As I cannot sustain myself after desiring to see your beauty that cannot be seen even by brahmA et al, I said ‘Come right now’ and will wait to see you when you arrive without missing that. How desirous am I!”
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Though you are difficult to attain for dhEvas, for your devotees, you fulfilled their desires by engaging in great efforts – thinking about this, I eagerly desired to see you”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+appanE – Oh one who has the nature to bestow favours (to devotees starting with making them exist)!  
+adal AzhiyAnE – Oh one who is having the divine chakra which is of the nature of destroying their \[devotees’\] enemies!  
+Azh kadalai – deep ocean  
+kadaindha – churned and fulfilled their \[devotees’ – here dhEvas’\] desires  
+thuppanE – Oh very majestic lord!
+
+(for those who were not present at that time, the enjoyable)  
+un thOLgaL nAngum – your four shoulders  
+kaNdidak kUdum kol – is it possible to see?  
+enRu – thinking in this manner  
+eppozhudhum – always  
+kaNNa nIr koNdu – with tearful eyes  
+Avi – prANa (life)  
+thuvarndhu thuvarndhu – drying up more and more  
+ippozhudhE – right now (before existence ceases)  
+vandhidAy – you should come  
+enRu – looking forward with great eagerness  
+EzhaiyEn – the desirous me  
+nOkkuvan – seeing (in the direction from where he may come seeing my current state of existence)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who has the nature to bestow favours! Oh one who is having the divine chakra which is of the nature of destroying their \[devotees’\] enemies! Oh very majestic lord who  churned the deep ocean and fulfilled their \[devotees’ – here dhEvas’\] desires! I am always thinking “Is it possible to see your four shoulders?”, with tearful eyes and my prANa drying up more and more; I, who is desirous, am looking forward with great eagerness, am seeing in the direction thinking “you should come right now”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *appanE* – Oh lord who has done such great favour to me that I call
+  out to you only even if you don’t turn towards me!
+- *adal* … – adal – midukku – majestic. Always being alert and ready to
+  fight to destroy the enemies. Oh lord who carries the disc which can
+  eliminate my hurdles!
+- *Azh kadal …* – Oh lord who has the ability to churn the great ocean
+  which is described as in SrI rAmAyaNam yudhdha kANdam 14.31 “*apramEyO
+  mahOdhadhi*” (immeasurably deep ocean) and helped even those who do
+  not desire for you and just desire for other worldly aspects!
+- *un* … – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is
+  unlike those dhEvas who accept the salt water \[amrutham – nectar\].
+  Instead, he is desiring to see the shoulders which churned that ocean.
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  explained in nAchchiyAr thirumozhi 9.1 as “*madhurak kozhunjARu koNda
+  sundharath thOLaniRE*” (emperumAn with beautiful shoulders who
+  accepted the divine nectar). AzhwAr is saying “Shall I see your four
+  shoulders?”.
+- *eppozhudhum* – Like a low-level land which is ready to accept flowing
+  waters always,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s eyes are
+  always with tears.
+- Avi – my prANa (life).
+- *thuvarndhu thuvarndhu* – drying up totally; neither dying after
+  drying up nor living due to having faith that our desire to see
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  with great qualities will be fulfilled; some times AzhwAr sustains and
+  other times he becomes totally agonised – this keeps repeating.
+- *ippozhudhE thandhidAy enRu* – emperumAn should only consider
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s agony as
+  the proof and should arrive without even wasting a fraction of a
+  moment.
+- *nOkkuvanE* – I will be looking at the direction from where you can
+  arrive.
+
+Is he doing like this since emperumAn is having some intention to arrive?
+
+- *EzhaiyEn* – No. I am only having the desire.
+  \[[emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/)
+  orders
+  [kUraththAzhwAn](http://acharyas.koyil.org/index.php/kUraththAzhwAn/)
+  to compile varadharAja sthavam in praise of dhEVap perumAL and pray
+  for regaining his eyesight. AzhwAn compiles the prabandham too\] When
+  emperumAnAr listens to one of the SlOkams, he tells AzhwAn
+  “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  will surely bestow his mercy on hearing this SlOkam; you just show
+  your face \[eyes\] to him \[and get it cured\]” \[AzhwAn eventually
+  prays to emperumAn to have the vision to see perumAL and emperumAnAr
+  only\].
+</details>
 </details>
 </details>

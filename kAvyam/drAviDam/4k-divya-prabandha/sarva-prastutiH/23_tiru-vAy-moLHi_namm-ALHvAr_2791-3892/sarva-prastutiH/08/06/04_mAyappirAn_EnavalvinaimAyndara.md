@@ -1,7 +1,6 @@
 +++
 title = "०४ मायप्पिरान् ऎनवल्विनैमाय्न्दर"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६२१ - ०४</summary>
 
 मायप्पिरान् ऎनवल्विनैमाय्न्दर  
@@ -154,5 +153,100 @@ The kingdom of my heart, to get my dire sins ruined.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Whereas the Lord gives ‘dharśan [darśana]’ to the votaries in the pilgrim centres only during stated hours, mostly by day, He stays for ever, in the heart of the Āḻvār, coveted by Him a great deal. This very thought, coupled with the realisation of the fact that the Lord has chosen to grace Tirukkaṭittāṇam, only to please him, has heightened the Āḻvār’s joy.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fourth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is having thirukkadiththAnam as his day time residence only, and is having my heart as his most beloved and mercifully resides in there eternally”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thEsam – those who have (unsurpassed) thEjas (glow)  
+amarar – destination for the nithyasUris (eternal residents of paramapadham)  
+vAsam – very fragrant  
+pozhil mannu – having garden  
+thirukkadiththAnaththai – thirukkadiththAnam  
+kOyil – as temple/abode  
+koNdAn – one who had  
+mAyap pirAn – amazing benefactor  
+ena – my  
+val – strong  
+vinai – sins  
+mAyndhu aRa – to destroy  
+nEsaththinAl – due to great attachment towards me  
+nenjam – my heart  
+nAdu – the vast place  
+kudi – as residence (for him)  
+koNdAn – acquired
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The amazing benefactor who had thirukkadiththAnam which is having a very fragrant garden and is the destination for nithyasUris who have unsurpassed glow, as his abode, acquired the vast place of my heart as his residence, to destroy my strong sins, due to great attachment towards me.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *mAyap pirAn* – The benefactor who has amazing qualities and
+  activities.
+- *ena val vinai mAyndhu aRa* – To destroy all my sufferings in
+  separation from him; to eliminate all the sufferings which I underwent
+  in mAyakkUththA saying in [thiruvAimozhi
+  8.5.2](https://divyaprabandham.koyil.org/index.php/2019/03/thiruvaimozhi-8-5-2-kana-varay/)
+  “*kANa vArAy enRu kaNNum vAyum thuvarndhu*” (saying “you should come
+  to be seen by me”, my eyes and mouth dried up) with its trace,
+- *nEsaththinAl* – due to the attachment he had towards me.
+- *nenjam nAdu* – \[How is it that the miniscule heart became so vast?\]
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  made [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s
+  divine heart to be like paramapadham \[which is three times bigger
+  than this material realm\], by his union and separation.
+- *kudi koNdAn* – He eternally resided there along with his
+  paraphernalia; as said in periyAzhwAr thirumozhi 5.2.10
+  “*aravaththamaLiyinOdum …*” (emperumAn arrived with his serpent
+  mattress, SrI mahAlakshmi et al into my heart).
+- *thEsaththu amarar thirukkadiththAnaththai* – thirukkadiththAnam, the
+  ultimate destination for nithyasUris who have the glow due to their
+  eternal experiencing of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+- *vAsap pozhil mannu* – Having fragrant garden. To be recited as
+  “*thEsaththamarar thirukkadiththAnaththai kOyil koNdAn, nEsaththinAl
+  nenjam nAdu kudi koNdAn*“.
+</details>
 </details>
 </details>

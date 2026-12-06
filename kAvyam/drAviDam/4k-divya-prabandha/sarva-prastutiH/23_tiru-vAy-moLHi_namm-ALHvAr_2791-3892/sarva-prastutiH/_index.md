@@ -875,4 +875,544 @@ Again, but for His Grace descending on us, while still inside our mother’s wom
 
 > S. SATYAMURTHI AYYANGAR.
 </details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+<details><summary>तोताद्रि-सारथिः - भूमिका (en)</summary>
+
+Among the [4000 dhivya prabandham](https://divyaprabandham.koyil.org/), this is the fourth 1000 pAsurams. This contains a collection of pAsurams sung by [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/).
+
+[![paramapadhanathan](https://divyaprabandham.koyil.org/wp-content/uploads/2015/01/paramapadhanathan.jpg)](https://divyaprabandham.koyil.org/wp-content/uploads/2015/01/paramapadhanathan.jpg)[SrIman nArAyaNan](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) – paramapadham
+
+[![Nammalwar-alwai-thirthavari](https://divyaprabandham.koyil.org/wp-content/uploads/2015/01/Nammalwar-alwai-thirthavari.jpg)](https://divyaprabandham.koyil.org/wp-content/uploads/2015/01/Nammalwar-alwai-thirthavari.jpg)[nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) – [AzhwArthirunagari](http://azhwarthirunagari.koyil.org)
+
+[nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) himself highlights the greatness of SrIman nArAyaNan, nammAzhwAr himself and thiruvAimozhi in thiruvAimozhi 3.9.11:
+
+*ERkum perumpugazh vAnavar Isan kaNNan thanakku*  
+*ERkum perumpugazh vaNkurukUrch chatakOpan sol*  
+*ERkum perumpugazh AyiraththuL ivaiyumOr paththu*  
+*ERkum perumpugazh sollavallArkku illai sanmamE*
+
+The supreme lord kaNNan is the lord of [nithyasUris](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) and [mukthAthmAs](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) and is the most qualified to be glorified. [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) (me) is the most qualified poet to to glorify such great SrIman nArAyaNan. This thiruvAimozhi is the most fitting prabandham to highlight the glories of [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) and [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/). 
+There is no re-birth in this samsAram for the ones who sing these 10 pAsurams of such thiruvAimozhi.
+
+In the beginning of thiruvAimozhi itself, [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) declares that emperumAn blessed him with divine blemishless knowledge and devotion out of his own mercy. Subsequently, he establishes that [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) preached his own glories through the words of [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/). Not only that, the most important 5 principles which are known as arththa panchakam are fully explained in this dhivya prabandham. This is explained beautifully in the “*mikka iRai nilaiyum*” thaniyan. This is why thiruvAimozhi is greatly glorified by all vaidhikas as the epitome of all literature/scriptures. [piLLai lOkAchAryar](https://acharyas.koyil.org/index.php/2012/09/18/pillai-lokacharyar/) compiled his most important work of [SrIvachana bhUshaNam](http://ponnadi.blogspot.in/p/aippasi-thula-masa-anubhavam.html) based on the principles explained in thiruvAimozhi. In AchArya hrudhayam, [azhagiya maNavALa perumAL nAyanAr](https://acharyas.koyil.org/index.php/2012/12/15/azhagiya-manavala-perumal-nayanar/) compares thiruvAimozhi with vEdham, vEdhAntham, ithihAsams, purANams, etc., and in the end declares that thiruvAimozhi is much greater than everything else. Similarly, he compares [thiruvAimozhi and bhagavAth gIthA](https://onedrive.live.com/fullscreen?cid=32ecdec5e2737323&id=documents&resid=32ECDEC5E2737323%21109&filename=githA_thiruvAimozhi-by-nAyanAr.pptx&authkey=!AG4TAHgkL2yVZqg&wx=p&wv=s&wc=officeapps.live.com&wy=y&wdModeSwitchTime=1415264251935) in detail and establishes categorically that thiruvAimozhi is much greater than gIthA as well. Thus, thiruvAimozhi is the most celebrated and comprehensive literature that is to be found in glorification of [SrIman nArAyaNan](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/), his names, forms, auspicious qualities, etc.
+
+bhagavath vishayam generally means any subject matter relating to [SrIman nArAyaNan](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/). But, in our sath sampradhAyam, bhagavath vishayam specifically means thiruvAimozhi and its meanings. [SrIman nArAyaNan](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/), out of his causeless mercy, blessed [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) (and other [AzhwArs](https://acharyas.koyil.org/index.php/azhwars/)) with divine blemishless knowledge and devotion. [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/), after being blessed by [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/), explained the essence of 4 vEdhams through 4 dhivya prabhandhams.
+
+- thiruviruththam – rig vEdha sAram
+- thiruvAsiriyam – yajur vEdha sAram
+- periya thiruvandhAdhi – atharvaNa vEdha sAram
+- thiruvAimozhi – sAma vEdha sAram
+
+[thirumangai AzhwAr](https://acharyas.koyil.org/index.php/2013/01/23/thirumangai-azhwar/) presented the essence of vEdha angams (supplementary parts) through his six dhivya prabhandhams. Other [AzhwArs](https://acharyas.koyil.org/index.php/azhwars/) presented the essence upa angams (additional supplementary) through their dhivya prabhandhams. [emperumAnAr](https://acharyas.koyil.org/index.php/2012/09/06/emperumanar/) compiled SrIbhAshyam with the help of thiruvAimozhi to explain vEdhAntham precisely. Also, [emperumAnAr](https://acharyas.koyil.org/index.php/2012/09/06/emperumanar/) ordered his dear sishya [thirukkurugaippirAn piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/) to write the first vyAkyAnam for thiruvAimozhi thereby starting the tradition of writing detailed commentary for thiruvAimozhi.
+
+[![Ramanuja_Sriperumbudur](https://divyaprabandham.koyil.org/wp-content/uploads/2014/11/Ramanuja_Sriperumbudur.jpg)](https://divyaprabandham.koyil.org/wp-content/uploads/2014/11/Ramanuja_Sriperumbudur.jpg)[emperumAnAr](https://acharyas.koyil.org/index.php/2012/09/06/emperumanar/) – [SrIperumbUthUr](http://sriperumbuthur.koyil.org)
+
+The essence of sAsthram is arththa panchakam, i.e., to understand the nature of the five aspects – [paramAthmA (God)](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), [jIvAthmA (Soul)](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/), upAyam (means), upEyam (goal) and [virOdhi (hurdle)](http://ponnadi.blogspot.in/p/virodhi-pariharangal.html) svarUpams. This arththa panchakam is clearly explained in rahasya thrayam, i.e., thirumanthram, dhvayam and charama slOkam. dhivya prabhandhams in general and thiruvAimozhi specifically explains the arththa panchakam in a detailed manner. thiruvAimozhi also discusses the divine auspicious qualities of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) in great detail. This is why, our [pUrvAchAryas](https://acharyas.koyil.org/index.php/2012/08/17/introduction-contd/) spent their time fully engaged in discussing dhivya prabhandham and its meanings.
+
+thiruvAimozhi has 5 different vyAkyAnams (commentaries).
+
+- 6000 padi by [thirukkurugaippirAn
+  piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)
+- 9000 padi by
+  [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)
+- 24000 padi by [periyavAchchAn
+  piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)
+- Idu (eedu) 36000 padi of
+  [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)
+  documented by [vadakku thiruvIdhip
+  piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)
+- 12000 padi (word-by-word meaning) by [vAdhi kEsari azhagiya maNavALa
+  jIyar](https://acharyas.koyil.org/index.php/2013/03/22/vadhi-kesari-azhagiya-manavala-jiyar-english/)
+
+padi is a type of measurement – usually one padi means 32 aksharams (letters).
+
+There are also several arumpadha viLakkams (detailed analysis of vyAkyAnams) which are available.
+
+[nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/) – thiruvallikkENi
+
+Of these [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s Idu mahA vyAkyAnam is the most comprehensive and detailed vyAkyAnam for thiruvAimozhi. [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/) being an expert in both samskrutham and thamizh literature, presents the views of our [pUrvAchAryas](https://acharyas.koyil.org/index.php/2012/08/17/introduction-contd/) in relation to sruthi, smruthi, ithihAsams/purANams, etc., in the most relishable and authoritative way.  
+Out of bhagavAn’s divine will, [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/) instructs Idu mahA vyAkyAnam to be kept confidential and highlights that in the future, [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) himself will reveal the same to everyone through the most apt AchArya. The history of Idu being transmitted from [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/) to [mAmunigaL](https://acharyas.koyil.org/index.php/2012/09/23/azhagiya-manavala-mamunigal/) can be viewed at <https://acharyas.koyil.org/index.php/2013/04/21/eeynni-madhava-perumal/>.
+
+[![srisailesa-thanian-small](https://divyaprabandham.koyil.org/wp-content/uploads/2014/11/srisailesa-thanian-small.jpg)](https://divyaprabandham.koyil.org/wp-content/uploads/2014/11/srisailesa-thanian-small.jpg)[mAmunigaL](https://acharyas.koyil.org/index.php/2012/09/23/azhagiya-manavala-mamunigal/)‘s Idu kAlakshEpa gOshti in front of SrIranganAthan
+
+[maNavALa mAmunigaL](https://acharyas.koyil.org/index.php/2012/09/23/azhagiya-manavala-mamunigal/) learns the Idu mahA vyAkyAnam (and all other vyAkyAnams) through [thiruvAimozhi piLLai](https://acharyas.koyil.org/index.php/2012/09/19/thiruvaimozhi-pillai/) and becomes fully attached to them. Though he was a great scholar in ubhaya vEdhAntham (samskrutham and thamizh vEdhAntham) – he fully spent his energy in rejuvenating dhivya prabandham and the various vyAkyAnams. He becomes such an expert in Idu mahA vyAkyAnam that he was famously known as “eettup perukkar” (the one who explains the divine meanings of Idu vyAkyAnam in the most detailed and precise manner). SrI ranganAthan, desirous of hearing the Idu vyAkyAnam through [mAmunigaL](https://acharyas.koyil.org/index.php/2012/09/23/azhagiya-manavala-mamunigal/), orders [mAmunigaL](https://acharyas.koyil.org/index.php/2012/09/23/azhagiya-manavala-mamunigal/) to lecture the divine meanings of thiruvAimozhi with its vyAkyAnams for a whole year, right in front of his main sanctum in periya kOyil (SrIrangam). [mAmunigaL](https://acharyas.koyil.org/index.php/2012/09/23/azhagiya-manavala-mamunigal/) accepts the orders of [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) and delivers his lectures with great enthusiasm. He lectures the Idu vyAkyAnam mainly and explains the principles in relation to sruthi, smruthi, ithihAsams/purANams, pAnchArAthram, other vyAkyAnams of thiruvAimozhi and other dhivya prabhandhams etc. On the most auspicious Ani thirumUlam day, he performs sARRumuRai (completion) of his kAlakshEpam. periya perumAL himself appears as a small boy and submits [“SrISailESa dhayApAthram” thaniyan](https://divyaprabandham.koyil.org/?page_id=11 "thaniyans – Invocation") (a verse of glorification) to [mAmunigaL](https://acharyas.koyil.org/index.php/2012/09/23/azhagiya-manavala-mamunigal/) and accepts him as his own AchArya. From then onwards, the glories of bhagavath vishaya (Idu) kAlakshEpam become well established and the same have been carried out by our sath sampradhAya AchAryas regularly.
+
+Thus, we have seen the glories of thiruvAimozhi, Idu mahA vyAkyAnam and [mAmunigaL](https://acharyas.koyil.org/index.php/2012/09/23/azhagiya-manavala-mamunigal/). [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) has great love for all 3 of them and thus he himself heard the thiruvAimozhi vyAkyAnam through [mAmunigaL](https://acharyas.koyil.org/index.php/2012/09/23/azhagiya-manavala-mamunigal/) in periya kOyil (SrIrangam).
+
+It is also common practice to explain [thiruppallANdu](https://divyaprabandham.koyil.org/?p=66 "thiruppallANdu") and [kaNNinuN chiRuth thAmbu](https://divyaprabandham.koyil.org/?p=1232 "kaNNinuN chiRuth thAmbu") vyAkyAnams before explaining thiruvAimozhi.
+
+- [mAmunigaL](https://acharyas.koyil.org/index.php/2012/09/23/azhagiya-manavala-mamunigal/)
+  highlights in upadhEsa raththina mAlai that “*vEdhaththukku Om
+  ennumathu pOl*” – just like praNavam (OmkAra) is the essence of vEdham
+  and is thus recited at the beginning of any vEdha pArAyaNam,
+  [thiruppallANdu](https://divyaprabandham.koyil.org/?p=66 "thiruppallANdu")
+  highlights the identity of
+  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  and
+  [paramAthmA](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
+  So, thriuppallANdu is explained first to understand the sambandha
+  gyAnam (knowledge about the relationship between
+  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  and
+  [paramAthmA](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)).
+- [mAmunigaL](https://acharyas.koyil.org/index.php/2012/09/23/azhagiya-manavala-mamunigal/)
+  highlights in upadhEsa raththina mAlai that “*vAyththa
+  thirumanthiraththin maththimamAm padham pOl*” – just like the “nama:”
+  which explains the upAyam and is in the middle of
+  thirumanthram, [kaNNinuN chiRuth
+  thAmbu](https://divyaprabandham.koyil.org/?p=1232 "kaNNinuN chiRuth thAmbu")
+  explains the upAya gyAnam (knowledge about the means to reach
+  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/))
+  and is explained next.
+- nArAyaNAya sabdham in thirumanthram explains the auspicious qualities
+  of
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  and kainkaryam. thiruvAimozhi is filled with narration of
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  auspicious qualities – every paththu (centum) is focussed on a
+  particular quality of
+  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/),
+  every padhigam (decad) is focussed on a particular quality of
+  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
+  and even every pAsuram is focussed on a particular quality of
+  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/).
+  So, thiruvAimozhi explains the upEya gyAnam (knowledge about the
+  ultimate goal – performing eternal kainkaryam after being overwhelmed
+  with the auspicious qualities of
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)).
+  Thus thiruvAimozhi is explained in the end.
+
+Thus, one needs to study [thiruppallANdu](https://divyaprabandham.koyil.org/?p=66 "thiruppallANdu"), [kaNNinuN chiRuth thAmbu](https://divyaprabandham.koyil.org/?p=1232 "kaNNinuN chiRuth thAmbu") and [thiruvAimozhi](https://divyaprabandham.koyil.org/?page_id=23) to get a full understanding of the important principles of our sath sampradhAyam.
+
+**vyAkyAnam for thaniyans** has been provided by [piLLai lOkam jIyar](https://acharyas.koyil.org/index.php/2013/04/08/pillai-lokam-jiyar/).
+
+[![pillailokam-jeeyar](https://divyaprabandham.koyil.org/wp-content/uploads/2014/11/pillailokam-jeeyar-300x203.jpg)piLLai lOkam jIyar](https://acharyas.koyil.org/index.php/2013/04/08/pillai-lokam-jiyar/)
+
+Many recent-time vidhwAns such as kAnchIpuram SrI u. vE prathivAdhi bhayankaram aNNangarAchAryar swamy have given wonderful and simple explanations for thiruvAimozhi pAsurams based on [pUrvAchAryas](https://acharyas.koyil.org/index.php/2012/08/17/introduction-contd/)‘ vyAkyAnams. SrImAn purushOththama nAidu swamy has also given very simple/elegant thamizh translation for eedu vyAkyAnam. With the help of all of these and the mercy of [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/), [AzhwArs](https://acharyas.koyil.org/index.php/azhwars/), [AchAryas](https://acharyas.koyil.org/index.php/2012/08/17/introduction-contd/) and [asmadhAchAryan](http://ponnadi.blogspot.in/p/acharyan.html), we will see the English translation for this wonderful dhivya prabandham. In our translation, we will see the word-by-word meaning from [vAdhi kEsari azhagiya maNavALa jIyar](https://acharyas.koyil.org/index.php/2013/03/22/vadhi-kesari-azhagiya-manavala-jiyar-english/)‘s 12000 padi commentary and highlights from other vyAkyAnams wherever applicable/possible.
+
+- [கோயில் திருவாய்மொழி – எளிய
+  விளக்கவுரை](https://divyaprabandham.koyil.org/index.php/2020/05/koyil-thiruvaimozhi-tamil-simple/)
+- [कोयिल तिरुवाईमोळी – सरल
+  व्याख्या](https://divyaprabandham.koyil.org/index.php/2020/07/koyil-thiruvaimozhi-hindi-simple/)
+- [ಕೋಯಿಲ್ ತಿರುವಾಯ್‌ಮೊೞಿ – ಸರಳ
+  ವಿವರಣೆ](https://divyaprabandham.koyil.org/index.php/2020/10/koyil-thiruvaimozhi-kannada-simple/)
+- [కోయిల్ తిరువాయ్మొళి – సరళ
+  వ్యాఖ్యానము](https://divyaprabandham.koyil.org/index.php/2021/05/koyil-thiruvaimozhi-telugu-simple/)
+- [kOyil thiruvAimozhi – Simple
+  explanation](https://divyaprabandham.koyil.org/index.php/2020/05/koyil-thiruvaimozhi-simple/)
+- Introduction (e-book – <http://1drv.ms/1LBCXEZ>)
+  - [bhagavath vishayam thaniyans (Invocation for studying thiruvAimozhi
+    vyAkyAnams)](https://divyaprabandham.koyil.org/?p=1779)
+  - [thiruvAimozhi thaniyans
+    (Invocation)](https://divyaprabandham.koyil.org/?p=1801 "thiruvAimozhi – thaniyans (Invocation)")
+  - avathArikai (Introduction)
+    - [Part
+      1](https://divyaprabandham.koyil.org/?p=1814 "thiruvAimozhi – avathArikai (Introduction) – 1")
+      – nanjIyar, periyavAchchAn piLLai and vAdhi kEsari azhagiya
+      maNavALa jIyar’s introductions
+    - [Part
+      2](https://divyaprabandham.koyil.org/?p=1847 "thiruvAimozhi – avathArikai (Introduction) – 2")
+      – nampiLLai’s introductions
+- [1st
+  centum](https://divyaprabandham.koyil.org/?p=1874 "thiruvAimozhi – 1st centum")
+- [2nd
+  centum](https://divyaprabandham.koyil.org/index.php/2015/11/thiruvaimozhi-2nd-centum/)
+- [3rd
+  centum](https://divyaprabandham.koyil.org/index.php/2016/07/thiruvaimozhi-3rd-centum/)
+- [4th
+  centum](https://divyaprabandham.koyil.org/index.php/2016/11/thiruvaimozhi-4th-centum/)
+- [5th
+  centum](https://divyaprabandham.koyil.org/index.php/2017/05/thiruvaimozhi-5th-centum/)
+- [6th
+  centum](https://divyaprabandham.koyil.org/index.php/2017/10/thiruvaimozhi-6th-centum/)
+- [7th
+  centum](https://divyaprabandham.koyil.org/index.php/2018/07/thiruvaimozhi-7th-centum/)
+- [8th
+  centum](https://divyaprabandham.koyil.org/index.php/2019/01/thiruvaimozhi-8th-centum/)
+- [9th
+  centum](https://divyaprabandham.koyil.org/index.php/2019/06/thiruvaimozhi-9th-centum/)
+- [10th
+  centum](https://divyaprabandham.koyil.org/index.php/2019/10/thiruvaimozhi-10th-centum/)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका १ (नञ्जीयर्, पेरियाच्चाऩ् पिळ्ळै, वादिकेसरि) (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from **[nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s introduction**
+
+[![nanjeeyar](https://divyaprabandham.koyil.org/wp-content/uploads/2014/12/nanjeeyar.jpg)](https://divyaprabandham.koyil.org/wp-content/uploads/2014/12/nanjeeyar.jpg)In this world, without knowing the true nature of [chith (soul)](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/), [achith (matter)](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/) and [Iswara (bhagavAn)](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), without engaging in any of the proper means to achieve the ultimate goal, being engrossed in sensual pleasures, [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s are fully drowned in this ocean of samsAram (material world) which is difficult to bear and cross-over. It is said in srI bhAgavatham 11.2.29 *“dhurlabhO mAnushO dhEhO dhEhinAm kshaNabangura: thathrApi dhurlabham manyE vaikuNtapriya dharSanam*” (It is very rare to acquire a human body which itself is temporary. Even rarer is to be blessed by the vision of one who is dear to srIvaikuNtanAthan). The human form is the best form to pursue the ultimate goal of liberation. Even if one desires for liberation, it may be limited to just being freed from samsAram as it is rarer to find one with the desire for ultimate form of liberation which is eternal kainkaryam to [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) in srIvaikuNtam. Considering, this it can be easily understood that the desire to perform eternal kainkaryam to bhAgavathas (devotees) can be the rarest.
+
+In such samsAram, as a great fortune and boon for the samsAris (bound souls), [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) appears in [AzhwArthirunagari](http://azhwarthirunagari.koyil.org).
+
+- He acquired full/pristine knowledge by bhagavath prasAdham (mercy of
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)).
+- He is glorified as the top-most of gyAnis – those who are most dear to
+  him \[emperumAn\] as proclaimed by himself in gIthA 7.18 “*gyAni thu
+  Athma Eva mE matham*” (that gyAni is my soul – this is my philosophy).
+- He is attached to
+  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
+  right from his birth and holds
+  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
+  as the one who sustains him (unlike samsAris who sustain themselves
+  with food, water, etc).
+- He cannot bear even a moment considering anything other than
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  as the goal. Like arjuna, dhaSaratha et al, he wants to pursue
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  eternally and will still not be satisfied with his uncontrollable
+  desire towards
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
+- His glories are such that even [srI
+  mahAlakshmi](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
+  and other dear consorts of [srIman
+  nArAyaNa](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/),
+  srI lakshmaNa, srI bharatha, srI gOpikAs et al, cannot be considered
+  equivalent to him. Just like srI prahlAdhAzhwAn is considered as the
+  best example of sAdhus (devotees),
+  [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)‘s
+  each aspect can be considered as an example of many great
+  personalities’ qualities.
+- While being completely overwhelmed by
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  auspicious qualities, considering himself as
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  servant, being situated at the top-most platform of exclusive devotion
+  to
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
+  being in a mood of servitude and serving
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  in all possible ways, his presence itself dispelling the ignorance
+  (that exists in the form of ahankAram (considering AthmA as body) and
+  mamakAram (considering oneself as the proprietor of oneself))  of
+  everyone to purify them fully to make them eligible for eternal
+  kainkaryam to
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  in paramapadham, out of his overflowing emotions, he sang
+  thiruviruththam, thiruvAsiriyam, periya thiruvanthAdhi and
+  [thiruvAimozhi](https://divyaprabandham.koyil.org/?page_id=23 "thiruvAimozhi – Fourth 1000")
+  [dhivya prabandhams](https://divyaprabandham.koyil.org) which clear
+  all doubts which may arise from studying vEdham, vEdhAntham,
+  ithihAsam, purANam etc.
+
+If this is the outcome of [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)‘s overflowing emotion – how do these have proper count of pAsurams, proper grammatical structure etc? Just like by brahmA’s mercy/boon, the curse which was recited by vAlmIki out of sorrow (in seeing the male dove being hunted down by a hunter) turned into a slOka and eventually led to the reciting of srI rAmAyaNa, this prabandham (and other [dhivya prabandhams](https://divyaprabandham.koyil.org)) too came out to be perfect by the grace of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
+
+A series of questions are raised (if raised by persons who are not familiar with these principles) and answered by [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/) here:
+
+- In which category, would these [dhivya
+  prabandhams](https://divyaprabandham.koyil.org) belong to?
+  These [dhivya prabandhams](https://divyaprabandham.koyil.org) fall
+  under the category of the main literature that focusses on
+  purushArththam (ultimate goal).
+- How did these prabandhams come into existence?  Being engrossed in
+  bhagavath anubhavam (divine experience with
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/))
+  which leads to great bliss that facilitated the arrival of these
+  prabandhams.
+- What is the source for these prabandhams? How do we know the source?
+  As learnt from the tune, the words in the prabandham itself etc., we
+  can understand that the divine vision blessed by
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  mercy is the source for these prabandhams.
+- How would we know that these are pramANam (authentic source)? Since
+  these prabandhams are pursued by great scholars of vEdhAntham and
+  since these prabandhams reveal the essential principles to relieve
+  oneself from samsAram, we can understand that these are authentic
+  sources of information.
+- Who is the propagator for this? [srIman
+  nArAyaNa](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
+  who is the divine consort of [srI
+  mahAlakshmi](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
+  and who is the goal for everyone is the propagator of these
+  prabandhams.
+- Who can learn these prabandhams? The ones who have detachment in
+  worldly pleasures and who want to somehow serve
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  in all ways are the persons qualified to learn these prabandhams.
+- Who is the enjoyer of these prabandhams? mumukshus (ones who seek
+  liberation), mukthAthmAs (liberated souls), nithyasUris (eternally
+  free souls) and [srIman
+  nArAyaNan](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
+  are the enjoyers for these prabandhams.
+- What is the purpose of these prabandhams? To elaborate the nature of
+  kainkaryam to
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  which is most blissful.
+
+Again a series of objections are raised (by ignorant persons) to minimize the greatness of [dhivya prabandhams](https://divyaprabandham.koyil.org) and these are explained clearly by [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/).
+
+- They are in nishidhdha (forbidden) language, so they should be
+  discarded. Not necessarily – Though samskritham is considered as dhEva
+  bhAshA (divine language) and other languages are considered inferior
+  to samskritham, any devotional literature on hari ([srIman
+  nArAyaNa](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/))
+  is to be glorified irrespective of the language they are written in.
+  This is explained by yamadharmarAja in mAthsya purANam. If the
+  language is the only criterion to accept a literature, then one should
+  accept extraneous literature which are written in samskritham, but
+  which are contrary to vEdham as well. Since that is not meaningful,
+  language alone cannot be used to determine the validity of the
+  literature.
+- These are pursued by women, sUdhras et al, so they should be
+  discarded. Not necessarily – It is by the great mercy of
+  [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) that
+  even women, sUdhras et al can pursue these literature which reveal the
+  essence of vEdham/sAsthram – this is actually a good reason to accept
+  these greatly.
+- These are compiled by a sUdhra who doesn’t have the qualification to
+  preach in the kaliyugam, so they should be discarded. Not necessarily
+  – Since
+  [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
+  is most fortunate to be most dear to
+  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
+  himself who pursued
+  [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
+  for several births, who is the abode of
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  eternal mercy, who is expert in thathvam (truth), hitham (means) and
+  purushArththam (goal), who is also an expert in preaching the same,
+  who is even greater than vidhura, sabhari et al who are most dear to
+  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/),
+  these prabandhams are to be pursued.
+- These are seen only in one place (thamizh dhEsam) not in many places,
+  so they should be discarded. Not necessarily – Even thamizh is spoken
+  in many places which are filled with great saints and even great
+  scholars of samskritham crave to be born in those regions where
+  thamizh is spoken to learn and recite [dhivya
+  prabandhams](https://divyaprabandham.koyil.org). Hence these
+  prabandhams are to be pursued.
+- These are pursued by avaidhikas (ones who do not accept vEdham as
+  pramANam), so they should be discarded. Not necessarily – these are so
+  great that even avaidhikas are inspired and become transformed into
+  vaidhikas, thus they should be glorified.
+- These speak about kAmam (love/lust) which is contradictory to sruthi
+  and smruthi – so they should be discarded. Not necessarily – the kAmam
+  spoken here is the same as bhakthi, upAsana, etc., that is spoken in
+  vEdhAntham. So, these should be pursued.
+- These discard goals such as aiswaryam (worldly pleasures), kaivalyam
+  (self-enjoyment) which are elaborated in sruthi and smruthi, so they
+  should be discarded. Since aiswaryam and kaivalyam have the defects of
+  being temporary and insignificant respectively, they can be discarded.
+  So, these prabandhams should be pursued.
+- Further, due to these being revealed by
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  greatness,  revealing his nature clearly, being the trigger for one’s
+  devotion, being the ones which nurture such devotion, giving endless
+  pleasure just by hearing them, always quoting vEdhAntham for the
+  principles explained in there, fully explaining brahmam ([srIman
+  nArAyaNa](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/))
+  as the ultimate cause of everything and explaining the principle of
+  “*brahmagyAn mOksham*” (knowledge about brahmam leads to mOksham), the
+  great scholars pursued these [dhivya
+  prabandhams](https://divyaprabandham.koyil.org) as the most important
+  ones among the literature which talk about purushArththam (goal).
+
+[nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) being fully knowledgable about [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), why does he feel separation from [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) and sorrow from such separation? It is because, [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) enjoys each auspicious quality of bhagavAn which leads to detachment from material pleasures and will further engage [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) in bhagavAn’s qualities.  But since he would not be able to fully enjoy bhagavAn due to still being present in this material world, he feels great sorrow. For great devotees of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who always engage their mind in bhagavath vishayam, even other materialistic persons/aspects may seem like suffering from separation from [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/). They would even feel sorry for others considering that they also are suffering in separation from [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/). Thus, [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) goes through joy (when thinking about [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)‘s qualities) and sorrow (when thinking about presence in this material world) repeatedly.
+
+While it is generally said that one sustains, nourishes and enjoys with food, water etc., how is it that [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) considers all of that to be [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)? Just as it is said in srI rAmAyaNam that all the inhabitants of ayOdhya consider srI rAma’s auspicious qualities as everything for them, the same can be said for [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) as well. For such [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/), samslEsham (union) means prathyaksha samAnAkAra gyAnasAkshAthkAram (the emotional experience which feels like real physical experience). vislEsham (separation) means AzhwAr trying to experience the same in physical form and being unable to do so, feeling great agony due to that. [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) let this disruption in [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)‘s experience happen to give him some time to digest the previous experience and to nurture the devotion of [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) to the fullest extent. Due to this constant union and separation, [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) reveals different aspects (mainly artha panchakam). Some pAsurams speak about [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s nature; some about [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)‘s nature; some about the upAyam (means); some about the palam (goal); some about the [virOdhi](http://ponnadi.blogspot.in/p/virodhi-pariharangal.html) (hurdles). The main goal is to know about the palam (goal) – the other four aspects are spoken to explain about the goal in detail.
+
+Firstly, in thiruviruththam, [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) prays to [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) to mercifully sever the existence in this material world (and to uplift him to the spiritual world). Then, in thiruvAsiriyam, he becomes blissful experiencing [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is enjoyed by the ones who are relieved from this samsAram. In periya thiruvanthAdhi, having developed great devotion, he sustains himself by speaking/meditating on him. In [thiruvAimozhi](https://divyaprabandham.koyil.org/?page_id=23 "thiruvAimozhi – Fourth 1000"), [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) speaks about [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is fully qualified to be glorified by [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)‘s devotion, who is seated on a divine throne in srIvaikuNtam with a divine form, divine ornaments, divine weapons, divine consorts etc., being served by the divine souls, who, out of his compassion, descends as vibhava avathArams (incarnations) to uplift [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s and seeing that it is not sufficient to help them, he further descends as archAvathArams where everyone can approach him, develop their devotion, serve him and be uplifted. [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) also understands and speaks about how [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) compassionately reveals himself, how [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) mercifully severs [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)‘s worldly connection (without any effort from [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)) and finally brings him to paramapadham as well. Further explanations will follow in each pAsuram, padhigam, etc.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](https://acharyas.koyil.org/index.php/2013/03/22/vadhi-kesari-azhagiya-manavala-jiyar-english/)‘s introduction**
+
+prathamAchArya (first AchArya) [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) being unconditionally blessed by [srIman nArAyaNa](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) to uplift everyone out of his great compassion, revealed 4 prabandhams in thamizh language which bring out the essence of all of sAsthram and develop unlimited devotion towards [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is filled with unlimited auspicious qualities for everyone (without any specific qualification). Among these, in thiruviruththam, [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) prays/desires for the severance of worldly connection. In thiruvAsiriyam, he enjoys the auspicious qualities of [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) which are desired by the ones who are freed from samsAram. In periya thiruvanthAdhi, the devotion which was developed by such auspicious qualities was spoken. In [thiruvAimozhi](https://divyaprabandham.koyil.org/?page_id=23 "thiruvAimozhi – Fourth 1000"), he becomes fully satisfied and grateful by fully experiencing [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
+
+In this [thiruvAimozhi](https://divyaprabandham.koyil.org/?page_id=23 "thiruvAimozhi – Fourth 1000"), the principles of elders that emphasis on [srIman nArAyaNan](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) who is the divine husband of [srI mahAlakshmi](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/), will himself be the means for [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s in removing the hurdles which stop them from achieving him and will also himself bestow the ultimate goal of blissful kainkaryam in paramapadham. This prabandham fully explains the artha panchakam – five essential principles of [paramAthma](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) svarUpam (God), [jIvAthma](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) svarUpam (soul), upAya svarUpam (means), upEya svarUpam (goal) and [virOdhi](http://ponnadi.blogspot.in/p/virodhi-pariharangal.html) svarUpam (hurdles).
+
+In this, first 4 centums explain the [paramAthma](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) svarUpam and [jIvAthma](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) svarUpam, last 4 centums explain the [virOdhi](http://ponnadi.blogspot.in/p/virodhi-pariharangal.html) svarUpam and pala svarUpam and 5th and 6th centums explain the upAya svarUpam.
+
+In this, the first 2 centums speak about [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)/[paramAthmA](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/). The 3rd and 4th centums speak about  the [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/). The 5th and 6th centums speak about saraNAgathi – total surrender. The 7th and 8th centums speak about the hurdles. And finally, the last 2 centums speak about the attainment of ultimate goal.
+
+**[periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)‘s introduction**
+
+[![periyavachan-pillai](https://divyaprabandham.koyil.org/wp-content/uploads/2014/11/periyavachan-pillai.jpg)](https://divyaprabandham.koyil.org/wp-content/uploads/2014/11/periyavachan-pillai.jpg)This avathArikai follows very closely [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s vyAkyanam.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका २ (नम्पिळ्ळै) (en)</summary>
+
+[![azhwar-thiruvadi-thozhal](https://divyaprabandham.koyil.org/wp-content/uploads/2015/03/azhwar-thiruvadi-thozhal.jpg)](https://divyaprabandham.koyil.org/wp-content/uploads/2015/03/azhwar-thiruvadi-thozhal.jpg)[nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) at the lotus feet of [namperumAL](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
+
+[![nampillai-pinbhazakiya-perumal-jeer-srirangam](https://divyaprabandham.koyil.org/wp-content/uploads/2015/01/nampillai-pinbhazakiya-perumal-jeer-srirangam.jpg)](https://divyaprabandham.koyil.org/wp-content/uploads/2015/01/nampillai-pinbhazakiya-perumal-jeer-srirangam.jpg)[nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)
+
+**Highlights from **[nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s introduction(s)**
+
+[nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/) blesses us with 3 different introductions for thiruvAimozhi vyAkyAnam looking at it from 3 different angles. Since all 3 of them start with “*sriya:pathiyAy*” (being the husband of [srI mahAlakshmi](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)), they are known as mudhal (first) sriya:pathi, iraNdAm (second) sriya:pathi and mUnRAm (third) sriya:pathi. We will see the gist of each one of them now.
+
+**mudhal sriya:pathi – first introduction**
+
+Note: This is the first and most elaborate introduction explaining various aspects of [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) and [thiruvAimozhi](https://divyaprabandham.koyil.org/?page_id=23 "thiruvAimozhi – Fourth 1000").
+
+[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is the divine consort of [srI mahAlakshmi](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/), who has no unfulfilled desires, who is filled with all auspicious qualities and the supreme controller of everyone/everything gives his special mercy to [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) who had gone through unlimited number of births in this samsAram (material world) without any exposure to spiritual knowledge. By his unconditional grace, such [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) (who was immersed in worldly pleasures) became [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) who proclaimed that he took shelter of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s lotus feet, realized the true nature of the essential principles and became blissful. As explained in srIvishNu purANam 5.6.28 “*brundhAvanam bhagavathA krushNEnAklishtakarmaNA\| subhEna manasA dhyAtham gavAm vrudhdhimabhIpsathA* \|\|” (The all capable krishNa vowed effortlessly that the thorny fields were to be transformed to fertile green fields for the cows for their gazing), [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) transformed a bound [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) to become [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) effortlessly to be fully realized in all the essential truths just like how he transformed the thorny forest of vrindhAvanam to a beautiful fertile field.
+
+[nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/) then elaborates on how thathvams (truths) are explained in 17 philosophies – lOkAyadhika (chArvAka), Arhatha (jaina), the four schools of thought in baudhdha named vaibhAshika, sauthrAnthika, yOgAchara and mAdhyamika, naiyAyika (nyAya), vaisEshika, pAsupatha (Agama), sAnkhya (kapila), yOga (pathanjali), bhAtta, prabhAkara, mAyAvAdhi, bhAskara, yAdhavaprakAsa and EkAyana (one who accepts nArAyaNa’s supremacy without giving due importance to [srI mahAlakshmi](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)).
+
+[nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/) then explains in detail as to how thathvams are understood in our philosophy. Our philosophy is based on [thathva thrayam](http://ponnadi.blogspot.com/p/thathva-thrayam.html) – the three thathvams viz [chith (sentients)](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/), [achith (insentients)](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/) and [Iswara (God)](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/). These can be explained as one (single brahmam with multitude of attributes) when considered as prakAra (form/attribute) and prakAri (substance/object), i.e., [Iswara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) as the prakAri (substance/object) and [chith](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)/[achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/) as prakAra (form/attribute). Looking at the nature of the 3 different entities ([chith](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/), [achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/) and [Iswara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)), they can be considered as 3 separate entities.
+
+Then, [chith](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/), [achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/) and [Iswara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) are explained in detail. [achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/) is explained as the abode of three guNas (qualities namely sathvam/goodness, rajas/passion and thamas/ignorance), eternal, always changing, etc. [Iswara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is explained as the one who can bestow both worldly pleasures or spiritual upliftment based on the desire of [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/). chEthana ([jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)) is explained as eternal, miniscule, one who is made of gyAnam (dharmi gyAnam – consciousness) as well as one who has gyAnam (dharmabhUtha gyAnam – knowledge), unchanging and subservient to [Iswara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/). For a [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) who realizes the true nature of oneself whether it is the desire for kaivalya mOksham (enjoying oneself) or being immersed in bhagavadh guNams (auspicious qualities of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)), he needs to accept [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) as the upAyam (means) to achieve such goal. In any case, the focus of true knowledge is [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) only. Any other knowledge is as good as ignorance. It is explained in srIvishNu purANam 1.19.41 “*thath karma yanna bandhAya sA vidhyA yA vimukthayE \| AyAsAyAparam karma vidhyAnyA silpanaipuNam*” (That action which does not lead to binding in this samsAram is good action. That knowledge which leads to liberation is true knowledge. Any action done for worldly pleasures is stressful. That knowledge which leads to any other goal than liberation is useless).
+
+To understand the nature of [chith](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/), [achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/) and [Iswara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) fully is very difficult. The best amongst such realized persons is [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/). There is no one comparable to him amongst samsAris and nithyasUris. His glories are not known to himself, samsAris and [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) himself. Since these glories were acquired by him through [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s mercy instead of his own efforts, he himself would not know his glories fully. Since there is no one like him who is present in this world, samsAris (materialistic persons) would not understand his glories. Since [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) could not bless and transform any one like [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/), he also would not understand [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)‘s glories fully. He is beyond the limitation of both nithya vibhUthi (paramapadham) and leelA vibhuthi (material world). Unlike nithyasUris who are present in paramapadham which is conducive for being immersed in bhagavath vishayam, he is able to experience the same bliss in this material world which in itself is a huge impediment for bhagavath vishayam.
+
+As seen in other vyAkyAnams, it is rare to get human form, its rarer to have desire to serve [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) and its rarest to have the desire to serve bhAgavathas. Thus, it is a great fortune for the [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s to have [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) being born in this world (for their upliftment). His birth is as good as [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s incarnation. Sun removes the external/physical darkness. [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) removes the ignorance (which is internal darkness). [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) ensures that whatever blessings he had received from [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) are shared with others as well. Just like brahmA blessed vAlmIki to have pure vision of srI rAma’s history, [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) blessed [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) to have pristine knowledge about the essential principles. As [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) himself declares that the gyAnis are most dear to him in gIthA 7.18, he \[nammAzhwAr\] is the top-most of such gyAnis. Just like srI lakshmaNa who had great attachment for srI rAma from the time of birth itself, [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) too was born with great attachment for [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) . He is not attached to any goal, other than bhagavath kainkaryam, such as aiswaryam (material wealth), kaivalyam (self enjoyment) etc. Just like srI lakshmaNa said in srI rAmAyaNam ayOdhyA kANtam 31.25 “*aham sarvam karishyAmi*” (I will do all kainkaryams for you), [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) too says in [thiruvAimozhi](https://divyaprabandham.koyil.org/?page_id=23) 3.3.1 “*ozhivil kAlamellAm … vazhuvilA adimai seyyavENdum*” and sustains himself by serving [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) always.
+
+Questions/objections raised and answers explained in [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s [avathArikai](https://divyaprabandham.koyil.org/?p=1814 "thiruvAimozhi – avathArikai (Introduction) – 1") are also explained in detail here by [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/). Similarly [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)‘s samslEsham (union) and vislEsham (separation) are also explained here in detail. The purpose/objective of thiruviruththam, thiruvAsiriyam, periya thiruvanthAdhi and thiruvAimozhi are also explained elaborately.
+
+In the first padhigam (decad), [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)‘s auspicious qualities are enjoyed by [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/). In subsequent padhigams, [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) enjoys those qualities in greater detail.
+
+[thathva thrayam](http://ponnadi.blogspot.com/p/thathva-thrayam.html) – [Iswara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), [achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/), [chith](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) are again explained in detail by [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/). Here [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/) explains that [Iswara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is none other [srIman nArAyaNa](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/). Also, the special nature of “nArAyaNa” name is explained here. Even though nArAyaNa, vAsudhEva and vishNu names establish [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s vyApakathvam (omnipresence – all-pervading nature), the word/name “nArAyaNa” explains [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s auspicious nature and qualities in a precise way. [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) too, having understood the importance of that, affectionately uses that name to indicate [srIman nArAyaNa](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)‘s glories in the beginning, middle and end (everywhere) of thiruvAimozhi. Also, kainkaryam to the divine couple – [srI mahAlakshmi](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) and [srIman nArAyaNa](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) as the ultimate goal is well established by [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) through his pAsurams. Subsequently the nature of [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/), upAyam (means), upEyam (goal) and [virOdhi (hurdles)](http://ponnadi.blogspot.in/p/virodhi-pariharangal.html) are explained in detail. Followed by these, artha panchakam is also explained in detail.
+
+[nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/) establishes how to conduct oneself in samsAram with vairAgyam (detachment). One cannot go to the forest and live in seclusion – even in the forest, Adhi bharatha became attached to a deer. One cannot perform penance in water – even in such situation, saubari became attached to family life seeing the community of fish. So, detachment does not mean staying in seclusion or doing difficult penances. But as said in thiruvAimozhi 1.2.3 “*nIr numadhu enRivai vEr mudhal mAyththu*“, one should give up ahankAram and mamakAram completely. One has to give up dhEhAthmAbimAnam (ahankAram) – considering oneself as the body and mamathA budhdhi (mamakAram) – considering the bodily relatives/properties as one’s own. Wherever one is located, one can develop such attitude in one’s own place of residence and pursue [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) – this can be seen in the lives of king janaka and [srI kulasEkarAzhwAr](https://acharyas.koyil.org/index.php/2013/01/18/kulasekara-azhwar/). Thus budhdhi thyAgam (detachment in mind/intelligence) is the most important aspect.
+
+To remove such hurdles, bhakthi yOga (that can be pursued by brAhmaNa, kshathriya and vaisya) and prapaththi (that can be pursued by the ones who declare that they have nothing in their hands) are identified as upAyam in vEdhAntham. [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) establishes that his opinion is to accept prapaththi only as the upAyam (In arumpadham, prapaththi is equated to [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) himself as stated in “*nyAsa ithi brahma*” – saraNAgathi means accepting [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) as upAyam). Many pAsurams such as thiruvAimozhi 5.7.1 “*nORRa nOnbilEn*“, 5.7.10 “*ARenakku ninpAdhamE saraNAgath thanthozhindhAy*” etc., are cited to establish [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)‘s views. Even while performing upadhEsam to others, he always instructs everyone to pursue the lotus feet of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) only as upAyam. He also explains that one has no engagement in karma, gyAna, bhakthi yOgams due to their nature (due to the involvement of self-effort) and establishes that he did not have any self-effort and [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) blessed him out of his unconditional mercy. He also establishes that anyone (even the ones filled with vices) can surrender to [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) – emphasising that prapaththi is sarvAdhikAram (open for all).
+
+Though the adhikAri (who is devoid of anything in his side) is there and the upAyam ([bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)) is present, unless the upAya svIkAram (adhikAri pursuing [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)) is there, the goal is not attained. Such upAya svIkAram is demonstrated by nammAzhwAr in his many pAsurams. He also establishes that “it is [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) who facilitates such upAya svIkAram” in many pAsurams. He establishes that one should have great attachment towards pursuing [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/). He also explains to others that it is very easy to pursue [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/). He also establishes that, this saraNAgathi ([bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)) is an independent upAyam that can ensure that the goal is achieved. For the ones who are attached to pursuing [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), they can pass their time in this world by engaging in the nectarean pAsurams of thiruvAimozhi and its meanings.
+
+For the ones who have thus pursued [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) and spend their time in reciting/meditating [thiruvAimozhi](https://divyaprabandham.koyil.org/?page_id=23 "thiruvAimozhi – Fourth 1000"), [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) establishes that initially one achieves victory/control over senses and ultimately achieves eternal kainkaryam. For an upAsaka (bhakthi yOga follower) such sense control is essential (and is acquired by one’s own effort). For a prapanna, such control is bestowed by [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/). He also establishes that the source of such person’s bhakthi is also by the causeless mercy of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/). He also establishes that such bhakthi is nourished by bhagavAn himself. Finally, it is [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) himself who eradicated [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)‘s relationship in this material world and bestowed him the ultimate bliss in parampadham.
+
+Thus thiruvAimozhi presents these important five principles only. That is,
+
+- [srIman
+  nArAyaNa](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
+  is the supreme God
+- [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)‘s
+  true nature is to truly exist for
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  pleasure only
+- ultimate goal is to serve
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  being induced by the loving devotion that was an outcome of
+  experiencing
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  auspicious qualities
+- hurdles are ahankAram and mamakAram
+- the means to be freed from such ahankAram/mamakAram and attaining of
+  ultimate goal of kainkaryam is the Lotus feet of the most easily
+  approachable supreme
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  only. And control of senses to ultimate attaining of kainkaryam in
+  parampadham is done
+  by [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  himself.
+
+As explained by [periya vangippuraththu nambi](https://acharyas.koyil.org/index.php/2013/04/10/vangi-purathu-nambi/), the whole of [thiruvAimozhi](https://divyaprabandham.koyil.org/?page_id=23 "thiruvAimozhi – Fourth 1000") can be explained through hArItha samhithA slOkams “*prApyasya brahmaNO ruPam prApthuscha prathyakAthmana: \| prApthyupAyam palam prApthEs thathA prApthivirOdhi cha \|\| vadhanthi sakalA vEdhAs sEthihAsa purANakA: \| munayascha mahAthmAnO vEdha vEdhArththavEdhina:* \|\|” (vEdham along with vEdhAntham, ithihAsam, purANam, etc, establish the five essential principles – brahmam ([bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)), [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) (soul), upAyam (means), palam (goal) and [virOdhi (hurdles)](http://ponnadi.blogspot.in/p/virodhi-pariharangal.html).  The same is emphasised by great saints and sages who are well versed in the principles of vEdham).
+
+**iraNdAm sriya:pathi –  second introduction**
+
+Note: In this, [thiruvAimozhi](https://divyaprabandham.koyil.org/?page_id=23 "thiruvAimozhi – Fourth 1000") is explained as an elaboration of dhvaya mahA manthram. Also, the main essence of each centum is explained by [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/).
+
+[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is the divine consort of [srI mahAlakshmi](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/), who has no unfulfilled desires, who is filled with all auspicious qualities and the supreme controller of everyone/everything gives his special mercy to [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) who had gone through unlimited number of births in this samsAram (material world) without any exposure to spiritual knowledge.
+
+[nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) explains the meaning of dhvaya mahA manthram through [thiruvAimozhi](https://divyaprabandham.koyil.org/?page_id=23 "thiruvAimozhi – Fourth 1000"). In this, the first 3 centums (1 to 3) explain the second part of dhvayam. The second 3 centums (4 to 6) explain the first part of dhvayam. The next 3 centums (7 to 9) explain the auspicious qualities of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), his \[jIvAthmA’s\] detachment towards his own AthmA and body, etc, and finally his eternal relationship with [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/). In the last centum (10th) attainment of ultimate goal is explained.
+
+The main aspect that is revealed by [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) in each centum is explained briefly by [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/):
+
+- In the first centum,
+  [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
+  determines that eternal service to
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  is the purushArththam (ultimate goal), sruthi (vEdham) is the most
+  authentic source of such knowledge and that
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  is none other than [srIman
+  nArAyaNa](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/).
+- In the second centum,
+  [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
+  reveals his desire to be in paramapadham. Seeing that
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  willingly accepts him and bestows him parampadham.
+  [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
+  says he does not want to force
+  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
+  to bestow him paramapadham and highlights that
+  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)‘s
+  pleasure is his only goal.
+- In the third centum,
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  sees the great desire in
+  [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
+  for kainkaryam and he engages
+  [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
+  in kainkaryam at thirumalai (thiruppathi).
+  [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
+  too craves for such kainkaryam and also extends it up to kainkaryam to
+  bhAgavathas and performs vAchika kainkaryam (kainkaryam through his
+  speech/words).
+- In the fourth centum,
+  [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
+  explains to others that the means to such kainkaryam is the lotus feet
+  of
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  and hurdle for ultimate kainkaryam to
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  is the attachment towards aiswaryam (worldly pleasures) and kaivalyam
+  (self-enjoyment). He also meditates on the same in his pAsurams.
+- In the fifth centum,
+  [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
+  clearly establishes that
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  himself facilitates his lotus feet to be the means for removing the
+  hurdles and bestowing the ultimate goal.
+- In the sixth centum,
+  [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
+  pursues such upAyam with the help of AchAryas and the recommendation
+  of periya pirAtti ([srI
+  mahAlakshmi](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)).
+- In the seventh centum, even after accepting
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  as upAyam his desire of reaching parampadham for eternal kainkaryam is
+  not fulfilled. Whatever interactions he experiences emotionally do not
+  transform into physical/real experience. So, he cries out in
+  separation.
+- In the eighth centum, understanding that the emotional experience
+  cannot tranform into physical experience due to being present in
+  samsAram, being in great agony, he thinks that he may still have some
+  attachment towards self enjoyment or worldly pleasures and clearly
+  declares that he does not have any attachment towards them.
+- In the ninth centum,
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  clarifies to
+  [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
+  that there is no need for doubting
+  [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)‘s
+  attachment towards bhagavath vishayam and tells him “I am nArAyaNa,
+  capable of everything, I will fulfil all your desires”. Hearing that,
+  [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
+  greatly enjoys and glorifies
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  auspicious qualities such as sausIlyam etc.
+- In the tenth centum,
+  [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
+  explains how
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  descends as thirumOgUr perumAL, shows him the archirAdhi gathi (the
+  path which leads to paramapadham) and ensures
+  that [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
+  himself says “You fulfilled all my desires”.
+
+**mUnRAm sriya:pathi – third introduction**
+
+Note: In this, [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) is compared to srI bharathAzhwAn who was fully subservient to srI rAma and who existed only for the pleasure of srI rAma.
+
+[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is the divine consort of [srI mahAlakshmi](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/), who has no unfulfilled desires, who is filled with all auspicious qualities and the supreme controller of everyone/everything gives his special mercy to [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) who had gone through unlimited number of births in this samsAram (material world) without any exposure to spiritual knowledge.
+
+When he has unaware of the principles of [chith](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/), [achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/) and [Iswara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) himself shows him that [achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/) is to be given up, [chith](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) is the one to be pursued and [Iswara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is the top-most one to be pursued. Understanding that, [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) realizes that this body is the hurdle for endless bliss in paramapadham and in thiruviruththam prays to [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) to eradicate the hurdles that stop him from attaining that divine experience. [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) then shows him all his greatness, simplicity (towards his devotees), divine beauty, etc., so that [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) can enjoy them here in this world itself and [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) enjoys that in thiruvAisiriyam. In periya thiruvanthAdhi, the overflowing love towards such [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is revealed. In [thiruvAimozhi](https://divyaprabandham.koyil.org/?page_id=23 "thiruvAimozhi – Fourth 1000"), AzhwAr explains that just like one who removes the indigestion, creates hunger and then feeds food, [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) created the ruchi (desire) and that ruchi matured into parabhakthi, paragyAnam and parama bhakthi stages, removed his connection with this material world and finally attaining the ultimate goal in paramapadham.
+
+When srI bharathAzhwAn returned from his uncle’s place to ayOdhyA to serve srI rAma, kaikEyi called him “rAjan” (Oh! king) and put him in great agony (he always considered srI rAma as the king and himself as his servitor. He understood something was terribly wrong when called as king by his mother). [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)‘s state was like this in thiruviruththam.
+
+After hearing that srI rAma was in chithrakUtam, srI bharathAzhwAn took along his mothers, the ministers, residents of ayOdhyA et al, hoping that seeing the tears in the eyes of every one srI rAma will return to ayOdhyA. Enroute, he is thinking that surely srI rAma would return with him when he bows down in front of srI rAma and pleads for his return. Thus he sustained himself by these positive thoughts. [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)‘s state was like this in thiruvAsiriyam.
+
+srI bharathAzhwAn stayed in nandhigrAmam (the place outside ayOdhyA) for 14 years nurturing his desire to serve srI rAma. [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)‘s state was like this in periya thiruvanthAdhi.
+
+Finally, when srI rAma returned to ayOdhyA, accepted the throne and ruled the kingdom, srI bharathAzhwAn served him in fitting manner. [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)‘s state was like this in [thiruvAimozhi](https://divyaprabandham.koyil.org/?page_id=23).
+
+[thiruvAimozhi](https://divyaprabandham.koyil.org/?page_id=23)‘s sangraham (shortened form) is first padhigam (decad). First decad’s sangraham is the first 3 pAsurams. First 3 pAsurams’s sangraham is the first pAsuram. First pAsuram’s sangraham is the first line in that pAsuram. This is similar to saying that the whole vEdham’s sangraham is thirumanthram. thirumanthram’s sangraham is praNavam. praNavam’s sangraham is akAram (the first letter of praNavam).
+
+mahAbhAratham and srI rAmAyaNam also have been compiled in this fashion of sangraha (shortened form) – visthara (elaborate form) method.
+
+Thus ends the 3 glorious introductions for [thiruvAimozhi](https://divyaprabandham.koyil.org/?page_id=23 "thiruvAimozhi – Fourth 1000") by [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/).
+</details>
+</details>
 </details>

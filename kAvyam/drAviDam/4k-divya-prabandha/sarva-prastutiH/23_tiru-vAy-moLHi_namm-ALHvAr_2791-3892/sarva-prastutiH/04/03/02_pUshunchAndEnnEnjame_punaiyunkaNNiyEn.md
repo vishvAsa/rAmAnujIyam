@@ -1,7 +1,6 @@
 +++
 title = "०२ पूशुञ्चान्दॆन्नॆञ्जमे पुनैयुङ्कण्णियॆनदुडैय,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१४६ - ०२</summary>
 
 पूसुम् सान्दॆऩ् ऩॆञ्जमे  
@@ -231,5 +230,121 @@ Decorates Him with many a jewel that gleams.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār keeps meditating on the Lord’s resplendent Form and His extraordinary love for him. All the three faculties of the Āḻvār-word, deed and thought-are extremely delectable to Him and loom large in His eyes. If the Āḻvār’s mind is unto Him as aromatic as the sandal paste, his hymns are like unto the colourful garlands made of choice flowers of special fragrance. These very hymns of the Āḻvār also serve as the silken robes donned by the Lord with great pleasure. It is said that the apparel oft proclaims the man, and here, the Āḻvār’s hymns, proclaiming the Lord’s glory, serve as His apparel. And then, a single salutation made by the Āḻvār to the Lord by joining his palms, makes Him feel as though He has been fully decorated with jewels of extra-radiance. The Āḻvār is simply amazed at the astounding love of the Lord for him, as above.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In second pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) becomes pleased thinking “my remembrance etc are his angarAga (scented cosmetic) etc”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “For the lord who is sarvaniyanthA (controller of all) and sarvarakshaka (protector of all), my karaNathrayam (three faculties – mind, speech, body) became enjoyable”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+My remembrance etc which are the effects of faculties became enjoyable tools for [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is paripUrNa (complete).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Isan – being natural controller  
+gyAlam uNdu umizhndha – being the protector of all since he consumes everything and spits  them out again (during the danger of praLayam (deluge))  
+endhai – being my lord (enslaving me by manifesting this activity)  
+Ekam – matchless  
+mUrththikku – for the one who has form  
+pUsum – suitable (as given by kUni \[vendor of sandal paste\])  
+sAndhu – sAththuppadi (sandalwood paste)  
+en nenjam – my heart;  
+punaiyum – adorning (as joyfully offered by SrImAlAkArar \[vendor of garlands\])  
+kaNNi – divine garland  
+enadhudaiya – my  
+vAsagam – the words which are the result of my speech  
+sey – strung  
+mAlai – garland;
+
+(As said in mudhal thiruvanthAdhi 53 “*pUmpattAm*“, as given by thiruvananthAzhwAn (AdhiSEsha)  
+vAn – best  
+pattAdaiyum – garment  
+ahdhE – those words only;  
+thEsamAna – adding thEjas (radiance)  
+aNi – worn  
+kalanum – AbharaNams (ornaments)  
+en – my  
+kai kUppuch cheygaiyE – the anjali (salutation with joined palms)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+For the [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is the natural controller, the protector of all since he consumes everything and spits  them out again, and hence my lord, and who has matchless form, my heart is the suitable sandalwood paste; the garland strung with the words which are the result of my speech is the divine garland; only those words make the best garment; my anjali is the ornaments worn by him adding radiance to him.
+
+My words becoming silk garment for him implies that they bring completeness to him. My anjali becoming ornaments for him implies that the anjali performed by [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) by placing his hands on top of his head, becomes radiance to emperumAn as done by the divine crown on his head.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *pUsum sAndhu en nenjamE* – After meditating upon the distinguished
+  nature of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  divine form, and emperumAn’s attachment towards him,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) repeats this
+  sequence \[these were the last few words of previous pAsuram\].
+- *punaiyum kaNNi* – Not some inferior garland, but the best garland.
+- *enadhudaiya vAsagam sey mAlaiyE* – He need not specifically say
+  “*vAsagam sey avar \[emperumAn’s\] mAlaiyE*“; whatever belongs to
+  AzhwAr naturally belongs to emperumAn.
+- *vAsagam sey mAlaiyE* – Seems that his words are more fragrant than
+  his heart. sandalwood paste’s fragrance is increased by the presence
+  of fragrant garlands.
+- *vAn pattAdaiyum ahdhE* – The same words are the garments which
+  manifest his supreme masculinity. Since his pA (poems) are of best nUl
+  (double meaning in thamizh – thread as well as SAsthram), they make
+  the best silk garment. He prayed in the beginning itself that his
+  poems should come out as best.
+- *thEsamAna aNikalanum* – the ornaments which bring about radiance to
+  him.
+- *en kai kUppuch cheygaiyE* – His anjali (joined palms) brought about
+  radiance as done by the ornament named chEra pANdiyan \[namperumAL’s
+  unique ornament\].
+
+Does [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who has acquired great radiance through these, have any limitations?
+
+- *Isan* – sarvEsvaran.
+
+Since he is the rakshaka (protector), would he let his belongings suffer?
+
+- *gyAlam uNdumizhndha* – he is the protector in all ways for the jagath
+  (worlds).
+- *endhai* – one who enslaved me by showing such protection.
+- *Eka mUrththikku* – for the one who has matchless divine form.
+- *Eka mUrththikku – pUsum sAndhu en nenjamE* – For his divine form
+  which is known as in chAndhOgya upanishath “*sarvagandha:*” (source of
+  all fragrances), would my heart be suitable?
+</details>
 </details>
 </details>

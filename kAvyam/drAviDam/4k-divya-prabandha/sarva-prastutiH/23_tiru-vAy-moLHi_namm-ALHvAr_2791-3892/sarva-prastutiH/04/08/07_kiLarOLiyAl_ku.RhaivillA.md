@@ -1,7 +1,6 @@
 +++
 title = "०७ किळरॊळियाल् कुऱैविल्ला"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२०६ - ०७</summary>
 
 किळरॊळियाल् कुऱैविल्ला  
@@ -241,5 +240,136 @@ And gladly split the broad chest of Iraṇiyaṉ, of prowess great.
 \(i\) The Lord, who emerged as Narasiṃha, the effulgent Man-Lion, split into two, the powerful Hiraṇyā’s broad chest and rejoiced that He had destroyed the enemy of Prahlāda, His great devotee. The only weapons, He then used, were His sharp nails. The boons which had fortified the demon, virtually served as the feed for his gigantic strength of formidable proportions and yet it could hardly appease half the hunger of Narasiṃha’s nails. The ferocious Man-Lion’s formidable appearance with open mouth, tongue protruding over the lip, clenched fist, ready for the knock and tumultuous ejaculations, reduced Hiraṇya to the sad plight of a roasted pig and the Lord tore him off effortlessly. The discus and the other weapons of the Lord should have obviously been flaming with rage that they could not be commissioned to share the spoils in the peculiar context of slaying the demon, armed with special boons of a bewildering variety.
 
 \(ii\) The Nāyakī laments that she hardly needs to be bedecked, when He, who came to the aid of Prahlāda, the young lad whose very father had turned terribly hostile to him, would not succour her, who also pines for His patronage. (Iṭu)
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In seventh pAsuram, [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “There is no use of my distinguished bangle which is not liked by emperumAn \[as narasimhan\] who kills hiraNya, an enemy of emperumAn’s devotee, by manifesting anger which is beyond hiraNya’s ability to handle, while destroying him”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Seventh pAsuram. [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “For whom is my decoration with ornaments if he, who helped the child who became enemy for his own father, is not helping me who seeks his help only”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+maNi – best  
+neelam – very radiant like blue gem  
+vaLar – distinguished  
+oLiyAn – one who is having vigraha thEjas (glowing divine form)
+
+(changing his such divine form, for the sake of his devotees)  
+kiLar – (as said in “*jvalantham*” (blazing)) abundant  
+oLiyAl – with radiance  
+kuRaivillA – complete  
+ari uruvAy – assuming a lion’s form  
+kiLarndhu ezhundhu – set out to kill the enemy  
+kiLar oLiya – very radiant  
+iraNiyanadhu – hiraNya’s \[hiraNyakashyap\]  
+agal mArbam – broad chest  
+kizhiththu – (effortlessly) tearing  
+ugandha – became joyful (as the enemy of his devotee was finished)
+
+(like a hungry snake’s angry hissing)  
+vaLar oLiya – having increasing flames  
+kanal Azhi – fire-like divine sudharSana chakra  
+valam puriyan – one who has SrI pAnchajanyam \[divine conch\]  
+kavarAdha – not supported (liked)  
+vari vaLaiyAl – bangle which has lines in it  
+kuRaivilam – what is the use?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is having distinguished vigraha thEjas, which is very radiant like the best blue gem, assumed a lion’s form which is complete with abundant radiance, set out to kill the very radiant enemy, hiraNya, tore his chest and became joyful. What is the use of my bangle which has lines in it, and which is not supported (liked) by such emperumAn who is having fire-like divine sudharSana chakra which has increasing flames and who is having SrI pAnchajanyam?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kiLar OLi* … – Explaining the meaning of the narasimha manthram which
+  says “*jvalantham*“. Being narasimha who has no shortcoming in blazing
+  radiance.
+- *kiLarndhu ezhundhu* – Appearing with anger. As said in periya
+  thirumozhi 2.5.8 “*piRai eyiRRu anRu adal ariyAyp peruginAnai*”
+  ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  who appeared as a fighting lion with crescent like teeth), as hiraNya
+  started chastising his son, prahlAdha, emperumAn appeared with anger.
+- *kiLar oLiya iraNiyan* – Very radiant hiraNya. That is, demoniac
+  radiance. The evil hiraNya’s radiance was such that, even narasimhan
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  himself stepped back for a moment .
+- *agal mArbam* – hiraNya’s broad chest, which was nourished with many
+  dhEvathAs’ boons as food to be given as a deserving prey for the
+  divine lion form.
+- *kizhiththu* – Seeing narasimha’s open face (mouth), folded
+  tongue/lips, fist which was ready to punch him and the ostentatious
+  laughter, he melted like a roasted pig; emperumAn, then just tore him
+  effortlessly. When emperumAn appeared with fearsome lion form with big
+  open eyes and eye-brows, like the fire inside wood, the fire inside
+  one’s own body will burn the insides due to fear.
+- *ugandha* – Became joyful thinking “the enemy of this child is
+  finished”.  As said in SrIvishNu purANam 1.20.21 “*math pithus thath
+  krutham pApam dhEvathasya praNaSyathu*” (Oh lord! let the sins
+  committed by my father towards me who worshipped you, be destroyed) –
+  he became joyful that he did not have to beg prahlAdha to get his
+  orders \[to kill him\], rather prahlAdha himself prayed for that.
+- *vaLar oLiya kanal Azhi valam puriyan* – As beasts will be well fed In
+  the guarded fields, hiraNya who was nourished and well fed by the
+  boons of dhEvathAs, became partly fulfilling food for the divine nails
+  of narasimha; when there are many servitors depending on an individual
+  \[master/[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\],
+  if a few \[the nails\] make a pact with the master, destroy the prey
+  and consume it fully, others \[sudharSana chakra (disc), SArnga (bow)
+  etc\] will be very angry and rise. So, the other divine weapons of
+  emperumAn became angry.
+- *maNi neela vaLar oLiyAn* – Having radiance of a blue gem which is
+  increasingly radiant. For those who did not get their food, they
+  should be given their share every day; when that does not happen, they
+  will not be patient even for half a moment \[for those who are
+  desirous of seeing
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  divine form, they should be given that dharSan\]; as said in mudhal
+  thiruvanthAdhi 85 “*padi kaNdaRidhiyE*” (Have you seen and enjoyed his
+  divine form?). They \[devotees\] sustain themselves by seeing
+  emperumAn’s form. It is said in vishNu sUktham “*sadhA paSyanthi*”
+  (always seeing emperumAn). Why is it said “*maNi neela vaLAroLi*“?
+  Would his form not be pale in complexion? No, the divine form will be
+  cooled down, thinking “happy to see the end of prahlAdha’s suffering”.
+- *kavarAdha* … – [parAnkuSa
+  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “What is
+  the use of such bangle which is worn when
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  with such divine form himself does not come and pursue me?”.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०५ तिरुवरुळ् शैय्बवन्पोल"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७३२ - ०५</summary>
 
 तिरुवरुळ् शैय्बवन्पोल ऎन्नुळ्पुगुन्दु  
@@ -158,5 +157,129 @@ My body foul and soul dear alike, with delight immense,
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Lord sheds His grace, according to the Āḻvār, when He takes service from him, true to his essential nature. The Āḻvār welcomed the Lord’s entry into the interior of his heart, thinking that it would help to sustain his basic stance, as His exclusive vassal from time immemorial. But what actually transpired sent him aghast. Prior to the dawn of true knowledge of his essential nature and his relationship unto the Lord, the Āḻvār mistook his body for the soul and lavished his affections on it (body). But the spiritually regenerated Āḻvār would hate it, as something foul, full of dirt, as set out in the opening song of his very first hymnal (Tiruviruttam). And yet, the Lord, in His unbounded love for the Āḻvār, took to his body also with great relish, making the Āḻvār look on Him with bewildering excitement.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fifth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) becomes blissful thinking “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s greatness is such that he entered in me as if accepting my service but consumed my body and soul!”
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thiruvaruL – the great favour (of accepting my service, as I prayed in [thiruvAimozhi 3.3.1](https://divyaprabandham.koyil.org/index.php/2016/08/thiruvaimozhi-3-3-1-ozhivil-kalam/) “*adimai seyya vENdunAm*“)  
+seybavanpOla – like those who do  
+ennuL – in my heart  
+pugundhu – entered  
+uruvamum – my body (which is to be given up by me)  
+Ar uyirum – and the soul which is pervading (in the body)  
+udanE uNdAn – he desired without discriminating between what is to be given up and what is to be pursued!  
+thiruvaLar – most beautiful  
+sOlai – having garden  
+thenkAtkarai – in thirukkAtkarai  
+en appan – being my lord  
+karuvaLar mEni – having form with dark complexion (due to uniting with me)  
+en kaNNan – my very obedient krishNa’s  
+kaLvangaLE – deceptive acts are!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn entered my heart like those who will do great favour, and desired for my body and the soul which is pervading, without discriminating between what is to be given up and what is to be pursued! This is how deceptive the acts of my obedient krishNa who is my lord having form with dark complexion and residing in thirukkAtkarai having most beautiful garden, are! Some of his acts are coming as an enjoyable person to favour me, benefited being the enjoyer, coming to me as if he will highlight the difference between body and soul to me, enjoying my body and my soul without discriminating between them and becoming radiant due to that.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *thiruvaruL seybavanpOla* – He entered me as if presenting himself
+  fully and accepting my service. For what is said in [thiruvAimozhi
+  1.1.1](https://divyaprabandham.koyil.org/index.php/2015/03/thiruvaimozhi-1-1-1-uyarvara-uyarnalam/)
+  “*thuyaraRu sudaradi thozhugai*” (worshiping his radiant divine feet),
+  he entered as “*mayarvaRa madhinalam aruLvAr*” (blessing faultless
+  knowledge and devotion). Here “*pOla*” (like) indicates, that
+  emperumAn did not shower his mercy on
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), rather, he
+  accepted the mercy of AzhwAr.
+- *ennuL pugundhu* – Entering me who desired to perform eternal service
+  as said in thiruvAimozhi 3,3,1 “*vazhuvilA adimai*“.
+- *uruvamum* – First
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  desired for
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s body which
+  was known as dirty body as said in thiruviruththam 1 “*azhukkudambu*“;
+  before emperumAn’s acceptance of AzhwAr, AzhwAr had liking for this
+  same body; after emperumAn accepted AzhwAr, emperumAn started liking
+  AzhwAr’s body. AzhwAr’s interaction with emperumAn led to AzhwAr’s
+  svarUpa gyAnam (knowledge about true nature of the self); emperumAn’s
+  interaction with AzhwAr led to emperumAn’s dhEhAthmAbhimAnam
+  (considering body and soul (of AzhwAr) to be equally enjoyable).
+- *uruvamum* –
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  thinks “Do I need
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)? Is it not
+  sufficient for me to enjoy what is considered as AzhwAr’s belonging?”
+- *Ar uyirum* – Stretching up to the AthmA, since his love in AzhwAr’s
+  divine body will not stop there. Since the body cannot be separated
+  from soul,
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  desire to enjoy cannot be stopped at the body.
+- *udanE uNdAn* – He did not consume them showing discrimination between
+  them.
+- *uNdAn* – He himself became enjoyer, without giving any opportunity
+  for me.
+- *thiruvaLar sOlaith thenkAtkarai en appan* – The garden in this town,
+  which has its beauty increasing and his own beauty are revealing how
+  he enjoyed [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
+  fully.
+- *karu vaLar mEni* – His form where his darkness keeps increasing. We
+  are not seeing here, what is explained about his form in SrIvishNu
+  purANam 1.2.1 “*sadhaikarUpa rUpAya*” (one who is having unchanging
+  divine auspicious form).
+- *nam kaNNan* – krishNa who is obedient towards his devotees.
+- *kaLvangaL* – His acts which appear one way on the face and different
+  inside; entering the heart as if he is accepting
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s service,
+  but ending up serving AzhwAr; entering the heart saying that he will
+  eliminate the body which is a hurdle, but ending up enjoying AzhwAr’s
+  body and soul (AthmA) without any discrimination; entering as the
+  enjoyable person but ending up being the enjoyer; entering to favour
+  me but ending as being the one receivied my favour and revealing all
+  of these in his divine form.
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  eliminated my AthmApahAram (claiming ownership of self) by himself
+  claiming ownership of my soul.
+</details>
 </details>
 </details>

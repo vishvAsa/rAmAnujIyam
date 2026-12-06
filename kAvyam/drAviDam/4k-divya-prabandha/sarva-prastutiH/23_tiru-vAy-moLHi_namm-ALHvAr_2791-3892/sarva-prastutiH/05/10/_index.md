@@ -1,7 +1,6 @@
 +++
 title = "+१० पिऱन्दवाऱुम् पिऱन्दवाऱुम्"
 +++
-
 पिऱन्दवाऱुम्
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -77,5 +76,96 @@ Unable to reach the holy place of Tiruvallavāḻ, the Āḻvār contemplated th
 On the face of it, the Āḻvār would appear to be moving in the reverse gear. The Lord’s Area (Workshippable) Form is intended to overcome the formidable handicaps and obstacles that confront one in worshipping Him in any of His other aspects of ‘Para’, ‘Vyūha’, Vibhava’ and ‘Antaryāmi’. And yet, the Alvar has recourse to the Lord’s Incarnations, overlooking the time-lag, for the simple reason that the devotees could mingle with the Lord freely, converse and embrace during His Avatāras, unlike the ‘Arca’ where such exchanges are not possible, resulting in the Āḻvār’s frustration. Even among the Incarnations it is noteworthy that all the Āḻvārs had a partiality for Kṛṣṇa. The illustrious Parāśara Bhaṭṭar explained this special preference, as follows:
 
 The grief caused by one’s bereavement loses its intensity with the passage of time, while the pangs are very acute when it is fresh. To the Āḻvārs, Kṛṣṇāvatāra was the nearest in point of time and hence, their lamentations. In the case of Saint Nammāḻvār, in particular, he missed the Kṛṣṇāvatāra by a bare six weeks. Tradition has it that he came into this world just forty three days after Lord Kṛṣṇa’s ascension to the Celestium. The Āḻvār cursed himself as a sinner, born six weeks late, missing the Kṛṣṇāvatāra like unto a delicious dish hitting the teeth and falling to the ground, while attempting to eat it. It was as if Kṛṣṇa had left the pastoral township of Tiruvāyppāṭi by the North gate even as the Āḻvār was entering the place by the South gate.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+**Highlights from **[thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)**‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+
+In the tenth decad – in this manner, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) tried to enjoy [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in thiruvallavAzh but did not get that experience and hence became anguished; he then tries to meditate upon the qualities and activities of emperumAn in his incarnations as said in periyAzhwAr thirumozhi 5.4.8 “*ninaiththirundhE siramam thIrndhEn*” (pacified myself by meditating upon emperumAn) and sustain himself and, highlights the following aspects of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/):
+
+1.  krishNa’s birth and related incidents 2.  his activities towards his beloved consort 3.  his childhood activities 4.  destruction of the asuras who were residing in thripura (three
+    towns) 5.  his super-human activities 6.  his standing, sitting and sleeping activities 7.  his revealing and concealing aspects both internally and externally 8.  his creation which establishes his supremacy over all 9.  his state of being a seeker to fulfil his desire 10. his great efforts to favour his devotees
+
+Meditating upon these aspects, since these aspects will weaken him further while not having attained the goal \[that is, while being in separation\], he prays to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) “you should mercifully steady me to let me enjoy your activities etc”; he mercifully explains how the unflinching faith on emperumAn’s divine feet being the means, leads up to the attainment of the goal and concludes by establishing the true nature of emperumAn who is the means.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) set out thinking “Let me go to thiruvallavAzh and interact with [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is standing there”, but unable to reach there due to lack of strength, fell down enroute and cried out for him; now, he thinks “let me enjoy emperumAn’s qualities and sustain myself”, but that itself appears to be as difficult as the ultimate goal and causes weakness in AzhwAr; he then surrenders to the divine feet of emperumAn praying “you should mercifully make me sustain myself to be able to enjoy your qualities in all states”.
+
+The suffering undergone by rishis of dhaNdakAraNyam due to fear in this samsAram is the same fear undergone by [AzhwArs](http://acharyas.koyil.org/index.php/azhwars/) due to separation from [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/); those rishis will put in efforts for their results, while these AzhwArs are similar to sIthA pirAtti who suffered in aSOka vanam until SrI rAma gave the result; as those rishis also put in their own efforts, they will tolerate the delay \[in achieving the result\] and these AzhwArs will cry out since they have no such self-efforts. There is no defect in those who remain “our results are by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s divine feet \[also explained as emperumAn’s efforts\]”. iLaiya perumAL (lakshmaNa) counted himself along with [sIthAp pirAtti](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) in the result as in SrI rAmAyaNam ayOdhyA kANdam 53.31 “*na cha sIthA thvayA hInA nachAhamapi rAghava*” (Oh rAghava! I too will not sustain in separation from you just as sIthA would not). As thiruvadi (hanuman) is singularly attached to SrI rAmAvathAram as said in SrI rAmAyaNam uththara kANdam 40.16 “*bhAvO nAnyathra gachchathi*” (my thoughts do not go towards anyone else), [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is attached to all incarnations and all activities. As his desires were not fulfilled in [archAvathAram (deity forms)](http://ponnadi.blogspot.in/p/archavathara-anubhavam.html), he is now going towards vibhavAvathArams (incarnations); they (AzhwArs) will remain saying”if we go to vibhavAvathArams, our desires will be fulfilled”.
+
+While archAvathAram is the place where those who missed out on vibhavam can fulfil their desires, why is [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) leaving archAvathAram behind and going after vibhavams? Though in archAvathAram, emperumAn will present himself who is athIndhriya (beyond the sense perceptions) to samsAris and fulfil all their desires, he vowed that he will not glance mercifully, enquire about the well-being and embrace \[his devotees\]. Not wanting to force him to break such vow of the sathya sankalpa (one whose vows never fail), he set out to reach krishNAvathAram which is closer \[by time\] as said in SrIvishNu purANam 5.18.2 “*samspruSya Akrushyacha prIthyA sugAdam parishasvajE*” (akrUra said – krishNa touched me with his hands, pulled me towards him with affection and embraced me).
+
+When [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) asked [bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/) “Why are the [AzhwArs](http://acharyas.koyil.org/index.php/azhwars/) so attached to krishNAvathAram?”, bhattar mercifully replied “When a person is afflicted with sorrow, after some time, he will manage it; but if it is fresh in mind, he cannot tolerate; similarly, unlike other avathArams, krishNAvathAram is in contemporary times (recent past) of AzhwArs; so [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) would anguish saying ‘I was not born just a Tuesday earlier! how wretched I am, it is like losing something \[for example, a piece of mango fruit\] when it falls down on the earth after hitting the teeth while trying to swallow it'”. Now, in rAmAvathAram, dhaSaratha, SrI rAma’s father was a great warrior who killed sambara \[another great warrior\]; dhaSaratha’s sons were like tigers; his clan is well known for destroying the enemies; moreover, the whole kingdom is obedient towards them and hence there is no question of enemies; but here in krishNAvathAram, unlike that, krishNa’s father is a soft-natured person; he \[krishNa\] was born in the prison cell of kamsa and was raised near kamsa’s place \[so, they were always fearful\]; in SrI brindhAvanam, even a grass which grows, will turn into a demon; if those who are protecting lag behind for a moment, his acts are such that he will be trapped by a snake \[kALinga\]; this being the case why would not they (AzhwArs) fear \[for kaNNan [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\]? These AzhwArs did not have realisation about emperumAn and protect him, hence are feeling anguished now. This is the anguish of [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who is one among those AzhwArs.
+
+periya thiruvandhAdhi 82 “*therindhuNarvu …*” (I am a sinner due to not having realisation about [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) previously) – When SrI rAma went chasing the deer and returned being tired, unable to step on the ground due to the hot weather, SrI rAma searched for leaves and stepped on them to comfort himself. Hearing this, [emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) said “Oh what a sinner I am! I was not present there to place my head on the ground to have his divine feet placed on it; all along my lives have been wasted!” and felt greatly anguished. This is how they feel anguished for historical incidents. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) too feared for emperumAn saying in thiruvAimozhi 8.3.6 “*thiruneela maNiyAr mEniydu en manam sUzha varuvArE*” (emperumAn will arrive with his beautiful blue-gem like form to capture my heart”.
+
+Three different explanations are given as brief context for this decad:
+
+- [AzhwAn](http://acharyas.koyil.org/index.php/kuraththazhwan/)‘s
+  \[kUraththAzhwAn\] explanation –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) became
+  weakened meditating upon emperumAn’s incarnations, his activities such
+  as creation of universe etc., and the incarnation of krishNa who
+  mercifully grew up to enliven his devotees and to destroy the others
+  as said in periyAzhwAr thirumozhi 1.7.11 “*thAyar magizha onnAr
+  thaLarath thaLar nadai nadandha*” (emperumAn who walked like a child
+  for the joy of his devotees and to weaken the others); such AzhwAr
+  surrenders to emperumAn praying “Mercifully make me sustain myself to
+  meditate upon you”.
+- [embAr](http://acharyas.koyil.org/index.php/embar/)‘s explanation –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully
+  says to emperumAn “In separation, your qualities are tormenting me; to
+  eliminate such suffering, you should bring me to your divine feet and
+  mercifully make me approach you and enjoy you”.
+- [piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s explanation –
+  AzhwAr heard that
+  [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  divinely appeared as krishNa in thiruvAyppAdi (gOkulam) and thought
+  “let me go there and enjoy him to my heart’s content” and entered
+  through the south side entrance; he heard that emperumAn had just
+  mercifully left for his divine spiritual abode of paramapadham through
+  the north side gate; hearing that, he fell down on the ground and
+  started crying out.
+
+ 
+
+Each pAsuram is discussed subsequently.
+
+- [pAsuram
+  1](https://divyaprabandham.koyil.org/index.php/2017/09/thiruvaimozhi-5-10-1-pirandha-arum/)
+- [pAsuram
+  2](https://divyaprabandham.koyil.org/index.php/2017/09/thiruvaimozhi-5-10-2-vadhuvai-varththaiyul/)
+- [pAsuram
+  3](https://divyaprabandham.koyil.org/index.php/2017/09/thiruvaimozhi-5-10-3-peyyum-punguzhal/)
+- [pAsuram
+  4](https://divyaprabandham.koyil.org/index.php/2017/09/thiruvaimozhi-5-10-4-kalla-vedaththai/)
+- [pAsuram
+  5](https://divyaprabandham.koyil.org/index.php/2017/09/thiruvaimozhi-5-10-5-unna-vanavar/)
+- [pAsuram
+  6](https://divyaprabandham.koyil.org/index.php/2017/09/thiruvaimozhi-5-10-6-ninra-arum/)
+- [pAsuram
+  7](https://divyaprabandham.koyil.org/index.php/2017/09/thiruvaimozhi-5-10-7-onsudarodu/)
+- [pAsuram
+  8](https://divyaprabandham.koyil.org/index.php/2017/09/thiruvaimozhi-5-10-8-thiru-uruvu/)
+- [pAsuram
+  9](https://divyaprabandham.koyil.org/index.php/2017/09/thiruvaimozhi-5-10-9-adiyai-munrai/)
+- [pAsuram
+  10](https://divyaprabandham.koyil.org/index.php/2017/09/thiruvaimozhi-5-10-10-kudi-nirai/)
+- [pAsuram
+  11](https://divyaprabandham.koyil.org/index.php/2017/09/thiruvaimozhi-5-10-11-naganai-misai/)
 </details>
 </details>

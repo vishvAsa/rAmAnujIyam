@@ -212,4 +212,81 @@ Thus, through the words 'nyagrodha patre suptam', BhagavAn's Supremacy is establ
 
 For those who have difficulty comprehending how this small KaNNan on a banyan leaf could keep all the seven worlds in His stomach, think how we are all born from something tiny that we cannot even see or predict when and if anything will come out of it, to what we are when we are born. shrI UV surmises that maybe emperumAn is giving an indication of how the jIva-s are going to be 'born' with a body in this world, by His keeping all the things in His stomach. Who can comprehend what His thoughts are! 'samudra iva gAmbhIrye' - 'deep as the ocean and beyond comprehension' - another aspect of sarveshvaratvam.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the seventh pAsuram – AzhwAr explains emperumAn’s vatadhaLaSayana (lying down on banyan leaf during praLayam) which is impossible (for anyone else) and says that due to this reason too, he is supreme.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+paLLi – bed  
+Al ilai – as banyan leaf  
+Ezh ulagum – all worlds  
+koLLum – provide space to accommodate them  
+vaLLal – having generosity  
+val – and Sakthi (power)  
+vayiRu – having stomach  
+perumAn – greater than all  
+kaLLam – without anyone knowing  
+mAyam – spectacular  
+manak karuththu – contemplation (for protecting the worlds)  
+uLLuL – contemplation  
+aRivAr – those who know  
+Ar – who?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Having the banyan leaf as his bed, emperumAn who is greater than all, having a stomach which is both generous and capable of holding all worlds, is contemplating spectacularly without any one knowing about it. Who can comprehend this act of his? It can be said that it is difficult for anyone to know about it.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *paLLi Al ilai* – banyan leaf being the resting place
+- *Ezh ulagum koLLum* – resting in this bed having the seven worlds in
+  his stomach
+- *vaLLal* – having space to accommodate more such worlds
+- *val vayiRRup perumAn* – having power/pride so that the entities which
+  entered the stomach have no fear inside
+- perumAn – the natural protector – the owner.
+- *uLLuL … karuththE* – I have told whatever I have seen, but there is
+  much more which cannot be known by anyone in his mind. Who will know
+  that?
+</details>
+</details>
 </details>

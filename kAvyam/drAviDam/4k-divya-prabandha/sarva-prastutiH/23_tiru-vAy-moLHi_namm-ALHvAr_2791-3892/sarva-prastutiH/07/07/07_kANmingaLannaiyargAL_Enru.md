@@ -1,7 +1,6 @@
 +++
 title = "०७ काण्मिन्गळ्अन्नैयर्गाळ्\\! ऎन्रु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५२५ - ०७</summary>
 
 काण्मिन्गळ्अन्नैयर्गाळ्\! ऎन्रु काट्टुंवगैयरियेन्  
@@ -175,5 +174,125 @@ That blisters this sinner’s soul, out to snatch my life.
 \(ii\) The Lord is indeed a delicious herb, as acknowledged by the Āḻvār himself in V-7, but He turns out to be deadly like poison, in the Nāyakī’s present state of dejection.
 
 \(iii\) If the Lord’s charming features should turn out to be oppressive, it is because of the Āḻvār’s sins, as he put it.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the seventh pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) explains how [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s divine forehead is tormenting her.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) explains how mighty-shouldered krishNa’s divine forehead is tormenting her.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Seventh pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is mercifully explaining how the beauty of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s divine forehead is tormenting her thinking “can these limbs stand in front of him? are we not in forefront of all of these?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(the way I am tormented)  
+annaiyargAL – Oh mothers!  
+kANmingaL – “(you) see”  
+enRu – saying  
+kAttum – to show  
+vagai – means  
+aRiyEn – I don’t know;  
+nAL – with the day (ending with ashtamI (eighth day after no moon and full moon))  
+mannu – fitting well  
+vEN – whitish (without any blemish due to being half in size)  
+thingaLkol – is it moon?  
+nayandhArgatku – for those who desired  
+nachchu – in the form of poison  
+ilaikol – is it not?  
+sEN – tallness  
+mannu – having  
+nAl – four types  
+thadam – branched out  
+thOL – with the shoulders  
+perumAn than – the great krishNa’s  
+thiru – attractive  
+nudhalE – divine forehead itself  
+kOL – pride  
+manni – assuming  
+kodiyEn – me who is pathetic (where his beauty itself starts harming me)  
+uyir – life  
+kOL – having  
+izhaiththu – determined  
+Avi – my soul  
+adum – tormenting
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh mothers! I don’t know the means to show you saying “(you) see” \[my suffering\]; Is it the whitish moon which is fitting with the day? Is it not a form of poison for those who desired?  The attractive, divine forehead of krishNa who is having greatness of having four types of branched out, tall shoulders, assuming pride, being determined to have the life of me who is pathetic, is tormenting my soul.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kANmingaL …* – The mothers said “You are saying that his forehead is
+  tormenting you; we are not seeing it; can you explain us in a manner
+  which will make us understand that”,
+- *kANmingaL …* – I don’t know the means through which I can say “You
+  too see this”. Only if I can catch hold of him or if you also
+  experience the *uruveLippAdu* (visualisation), can I show it to you?
+- *annaiyargAL* – Only if I can show it to men, I can show it to you who
+  have become older.
+- *nAL mannu veN thingaL kol* – Is this pUrvAshtamI chandhra (moon,
+  which is just reaching the eight day)? To be very young, to grow
+  further and to be attractive.
+- *nayandhArgatku nachchu ilaikol* – Is this like poisonous herb for
+  those desired for it? Alternative meaning – \[nachchu illai is
+  explained as not to be desired\] Is this not to be desired by those
+  who desired for it?
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who
+  previously said [thiruvAimozhi
+  3.4.5](https://divyaprabandham.koyil.org/index.php/2016/08/thiruvaimozhi-3-4-5-achchudhan-amalan/)
+  “*nachchu mA marundham*” (the medicine which is desired), Instead of
+  having to know that it is in a particular mountain and having to go
+  and fetch from there with great effort \[like hanuman had to bring the
+  sanjIvini herb\], it
+  \[[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\]
+  is a remedy which will work by just smelling it,  mA marundham –
+  medicine which does not have any specific diet along with it. It is
+  not a medicine which will blame the consumer having failed to work; it
+  is the best medicine from paramapadham, which has now become like a
+  poisonous herb for her.
+- *sEN …* – The divine forehead of emperumAn who is having tall, well
+  rounded shoulders like the branches of kalpa tharu (celestial tree)
+  and who acquired me by those beautiful shoulders. She is also caught
+  in the same aspect in which thiruvadi (hanuman) got caught as said in
+  SrI rAmAyaNam kishkindhA kANdam 3.14  “*AyathAScha suvruthAScha …*“
+  (one who is having the shoulders which are long, well rounded and
+  cannot be overcome by anyone).
+- *kodiyEn uyir kOL izhaiththu – kOL manni Avi adum* – It desired to
+  destroy the beauty of my life and finished my soul.
+</details>
 </details>
 </details>

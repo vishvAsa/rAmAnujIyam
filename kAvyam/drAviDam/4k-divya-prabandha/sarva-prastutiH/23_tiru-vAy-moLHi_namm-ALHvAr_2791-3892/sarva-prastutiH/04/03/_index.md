@@ -1,7 +1,6 @@
 +++
 title = "+०३ कोवैवायाळ् पॊरुट्टु"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
@@ -79,5 +78,97 @@ This decad would appear to have been appreciated in three different ways by the 
 \(ii\) Tirumalai Nampi would have it that the Āḻvār could be placated by a mere assurance from the Lord to fulfil his aspiration. According to this preceptor, the Lord would seem to have told the Āḻvār to his face that his aspiration would be duly met and this assurance was enough to make the Āḻvār forget his erstwhile misery and exult as in this decad.
 
 \(iii\) Śrī Parāśara Bhaṭṭar does not seem to have been satisfied with such half-hearted compliance by the Lord. Time being at the beck and call of the Supreme Lord, He could certainly meet the demand of the Āḻvār and regale him. It is a fully satisfied Āḻvār who, according to Bhaṭṭarya, gives expression to the resultant joy in this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+[Previous Decad](https://divyaprabandham.koyil.org/index.php/2016/11/thiruvaimozhi-4-2-balanay/)
+
+**Highlights from **[thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)**‘s introduction**
+
+(kOvai vAyAL) [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) speaks about emperumAn’s praNayithva (being a lover)  as a result of the pleasure acquired by such praNaithva of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who united with the distressed AzhwAr to remove his distress.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+See **[piLLAn](http://acharyas.koyil.org/index.php/pillan/)**‘s introduction.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+
+In third decad – [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) unites with [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) to fulfil AzhwAr’s desires and looks at AzhwAr’s distinguished love towards him and feels same love towards him; meditating upon this, AzhwAr enjoys the following aspects:
+
+1.  emperumAn’s ability to remove the hurdles that stop the goal from
+    attained 2.  his relationship \[with all\] that makes him to be the rakshaka
+    (protector) 3.  his nArAyaNathva \[being nArAyaNa – the abode of all and the
+    in-dwelling super soul of all\] due to his being the antharyAmi of
+    all 4.  his ability to remove anukUla Sathru (favourable enemies) 5.  his being with qualities such as sauSeelam etc 6.  having the tools/equipments to protect 7.  his nature of making others his exclusive servitors 8.  his omnipresence 9.  his supreme radiance 10. incomprehensible greatness
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) becomes fully satisfied meditating upon [sarvESvara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s praNayithva which made him \[emperumAn\] greatly enjoy AzhwAr’s self and belongings, as he would enjoy garland, sandalwood paste etc \[when some one enjoys such garland, sandalwood paste etc, those objects don’t have any enjoyment and only the person who wears them have exclusive enjoyment\].
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) having acquired [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who longs to enjoy emperumAn’s forms at all places and at all times at once, he reveals same attachment towards AzhwAr as a praNayi (lover) would; seeing that, AzhwAr feels fully accomplished. This decad is sarvESvara’s bAlanAy \[i.e., whatever emotions AzhwAr manifested towards emperumAn in the previous decad, emperumAn in turn reciprocates the same towards AzhwAr in this decad\]. This decad is explained in three different ways by our elders;
+
+- [embAr](http://acharyas.koyil.org/index.php/embar/) mercifully
+  explains – as a mother who would show a coconut to pacify a child who
+  cries for the moon,
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  manifests qualities that are different from what
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) desired, and
+  AzhwAr enjoys them.
+- [thirumalai
+  nambi](http://acharyas.koyil.org/index.php/periya-thirumalai-nambi/)
+  explains – when one person asks another person for something, and when
+  the other person agrees to give that, the person who asked will forget
+  the previous miseries and feel joyful as if he already got that;
+  \[Examples\] when SrI rAma leaves for the forest, SrI kausalyA tells
+  “Since you are my only son, I cannot bear your separation; let me also
+  accompany you” and SrI rAma replied to her looking at her face “Oh
+  dear mother! whatever you say is against your virtues \[of having to
+  serve your husband\]”; at this moment, SrI kausalyA becomes distracted
+  with SrI rAma’s beautiful face and she performs mangaLASAsanam
+  \[wishing well\] and retracts her desire; When krishNa said in [SrI
+  bhagavath gIthA](http://githa.koyil.org) 18.66 “*mA sucha:*” (do not
+  worry), arjuna sustained himself as said in [SrI bhagavath
+  gIthA](http://githa.koyil.org) 18.73 “*sthithOsmi gatha sandhEha:*” (I
+  am well situated and my doubts are cleared).
+- [bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/)
+  mercifully explains – As
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) desired to
+  enjoy
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  aspects of kAla thrayam (past, present and future), to pacify AzhwAr,
+  since emperumAn is known as kAlachakkaraththAn (controller of the time
+  wheel), he removed the time limitations/restrictions for AzhwAr and
+  let AzhwAr enjoy everything in a single stream without any break as in
+  the present time and AzhwAr enjoys that”.
+
+Each pAsuram is discussed subsequently.
+
+- [pAsuram
+  1](https://divyaprabandham.koyil.org/index.php/2017/01/thiruvaimozhi-4-3-1-kovai-vayal/)
+- [pAsuram
+  2](https://divyaprabandham.koyil.org/index.php/2017/01/thiruvaimozhi-4-3-2-pusum-sandhu/)
+- [pAsuram
+  3](https://divyaprabandham.koyil.org/index.php/2017/01/thiruvaimozhi-4-3-3-eka-murththi/)
+- [pAsuram
+  4](https://divyaprabandham.koyil.org/index.php/2017/01/thiruvaimozhi-4-3-4-mayththal-enni/)
+- [pAsuram
+  5](https://divyaprabandham.koyil.org/index.php/2017/01/thiruvaimozhi-4-3-5-kanni-enadhuyir/)
+- [pAsuram
+  6](https://divyaprabandham.koyil.org/index.php/2017/01/thiruvaimozhi-4-3-6-kala-chakkaraththodu/)
+- [pAsuram
+  7](https://divyaprabandham.koyil.org/index.php/2017/01/thiruvaimozhi-4-3-7-kurai-kazhalgal/)
+- [pAsuram
+  8](https://divyaprabandham.koyil.org/index.php/2017/01/thiruvaimozhi-4-3-8-ennadhavi/)
+- [pAsuram
+  9](https://divyaprabandham.koyil.org/index.php/2017/01/thiruvaimozhi-4-3-9-uraikka-vallen/)
+- [pAsuram
+  10](https://divyaprabandham.koyil.org/index.php/2017/01/thiruvaimozhi-4-3-10-yanum-eththi/)
+- [pAsuram
+  11](https://divyaprabandham.koyil.org/index.php/2017/01/thiruvaimozhi-4-3-11-uyvupayam/)
 </details>
 </details>

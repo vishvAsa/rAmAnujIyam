@@ -1,7 +1,6 @@
 +++
 title = "+१० नॆडुमार्कडिमैशॆय्वेन्पोल्"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
@@ -68,5 +67,92 @@ Ammuṉi Āḻvāṉ, a disciple of Śrī Parāśara Bhaṭṭar was greeted, as
 > the decad of Tiruvāymoḻi, bearing on this very aspect.”
 
 The Āḻvār ends up this decad by praying unto the Lord, that this passionate longing of his to serve the Lord’s devotees should endure till the end of time and it should also be instilled in all those associated with him, generation after generation.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+**Highlights from **[thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)**‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+
+In the tenth decad,  previously [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explained the perfect enjoyability of servitude towards bhagavAn and revealed the servitude towards bhAgavathas in “*thoNdar thoNdar thoNdar thoNdan satakOpan*” which came up as a result of overwhelming servitude towards bhagavAn and highlighted the following aspects relating to ISvara:
+
+1.  his great love which is the root for relationship with such
+    bhAgavathas which is the cause for such enjoyability 2.  his having magnanimous forms 3.  his union with everyone 4.  his helping nature during times of danger 5.  his amazing nature 6.  his elimination of the enemies of the devotees 7.  his being the cause of everything 8.  his reclining in the ocean 9.  his having weapons in full for elimination of enemies of the
+    devotees 10. his having enjoyable forms
+
+Meditating upon these, AzhwAr highlights that ultimate servitude towards bhAgavathas who are dear to such bhagavAn is most enjoyable and highlights that other benefits such as worldly pleasures, self enjoyment and attaining bhagavAn are no match; AzhwAr completes the decad by highlighting emperumAn’s elimination of hurdles without a trace in emphasising such servitude to bhAgavathas as the ultimate result.
+
+In [thiruvAimozhi 3.7](https://divyaprabandham.koyil.org/index.php/2016/09/thiruvaimozhi-3-7-payilum/) “*payilum sudaroLi*“, which was focussed on thadhIya SEshathvam (servitude towards bhAgavathas), AzhwAr highlighted that bhAgavathas too have qualities of SEshithva (being the lord), SaraNyathva (being the refuge) and prApyathva (being the goal), due to their relationship with bhagavAn; this was highlighted by AzhwAr in that decad by explaining about SEshithva in the first four pAsurams, SaraNyathva in the next three pAsurams and prApyathvam in [thiruvAimozhi 3.7.8](https://divyaprabandham.koyil.org/index.php/2016/10/thiruvaimozhi-3-7-8-nambanai/) “*em thozhu kulam thAngaL*” (they are our worshippable clan); AzhwAr elaborates the same here.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+
+In the previous two decads, AthmA’s ananyArha SEshathvam (exclusive servitude), that is “AthmA neither exists for self nor for others \[but only for emperumAn\]” was explained. The meanings of praNavam’s middle portion and nama: were explained. The ultimate stage of ananyArha SEshathvam is to be engaged in thadhIya SEshathvam. Would servitude towards bhagavAn not be sustained, only when one becomes fully dependent on bhAgavathas to let them even trade the individual? One should remain as said in periyAzhwAr thirumozhi 4.4.10 “*endhammai viRkavum peRuvargaLE*” (they can even sell me). When ammuNi AzhwAn returned from pOsaLa rAjyam, parASara bhattar mercifully saw him and said “We heard that you greatly served the SrIvaishNavas there; to match your nature hear the meanings of nedumARkadimai decad from me” and mercifully explained the same to him.
+
+AzhwAr says – When one knows “I am subservient to ISvara” one may get bewildered and slip again; but having realised up to servitude towards his devotees, one will not slip. It is said in “*thadhbhakthi nigna manasAm kraya vikrayArha:*” (One should be fully subservient to devotees of bhagavAn even to be traded by them); some consider aiSvaryam (worldly pleasures) as purushArtham (goal); some consider AthmAlAbham (self enjoyment) as purushArtham; some consider bhagavath SEshathvam (servitude to bhagavAn) as purushArtham; some consider being ISvara himself who is said to be “Anandhamaya:” (filled with bliss) as purushArtham. These goals, both individually and collectively are no match to bhAgavatha SEshathvam (servitude towards bhAgavathas) which I have pursued here as the goal \[here, the first person reference is to AzhwAr\]; they cannot be even compared to my goal here, and hence for me and for those who are related to me, this bhAgavath SEshathvam should occur forever.
+
+What is the difference between this decad and payilum sudaroLi \[3.7\] decad? There, it was said that bhAgavathas are the lords; here it is said that bhAgavathas are enjoyable. Only for SrI SathrugnAzhwAn who is praised in SrI rAmAyaNam ayOdhyA kANdam 1.1 “*gachchathA mAthulakulam bharathEna*” (one who is going along with bharatha to his maternal uncle’s place, just as a sword will be taken along by the owner when he leaves a place) and for this AzhwAr, there is attachment towards this principle. There it is said that SrI SathrugnAzhwAn will not look at SrI rAma considering him to be enjoyable as said in “*nithyaSathrugna:*” (eternal enemy).
+
+Each pAsuram is discussed subsequently.
+
+- [pAsuram
+  1](https://divyaprabandham.koyil.org/index.php/2019/05/thiruvaimozhi-8-10-1-nedumarkadimai/)
+- [pAsuram
+  2](https://divyaprabandham.koyil.org/index.php/2019/05/thiruvaimozhi-8-10-2-viyan-muvulagu/)
+- [pAsuram
+  3](https://divyaprabandham.koyil.org/index.php/2019/05/thiruvaimozhi-8-10-3-urumo-paviyenukku/)
+- [pAsuram
+  4](https://divyaprabandham.koyil.org/index.php/2019/05/thiruvaimozhi-8-10-4-inge-thirindherku/)
+- [pAsuram
+  5](https://divyaprabandham.koyil.org/index.php/2019/05/thiruvaimozhi-8-10-5-vazhipattoda/)
+- [pAsuram
+  6](https://divyaprabandham.koyil.org/index.php/2019/05/thiruvaimozhi-8-10-6-nugarchchi-urumo/)
+- [pAsuram
+  7](https://divyaprabandham.koyil.org/index.php/2019/05/thiruvaimozhi-8-10-7-thanimap-pugazhe/)
+- [pAsuram
+  8](https://divyaprabandham.koyil.org/index.php/2019/05/thiruvaimozhi-8-10-8-nalum-vaykka/)
+- [pAsuram
+  9](https://divyaprabandham.koyil.org/index.php/2019/05/thiruvaimozhi-8-10-9-thamargal-kutta/)
+- [pAsuram
+  10](https://divyaprabandham.koyil.org/index.php/2019/05/thiruvaimozhi-8-10-10-vaykka-thamiyerku/)
+- [pAsuram
+  11](https://divyaprabandham.koyil.org/index.php/2019/06/thiruvaimozhi-8-10-11-nalla-kotpattulagangal/)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+AzhwAr observes that the activity matching the true nature of the AthmA is to serve the devotees of bhagavAn and gives it as an advice to others as well in this decad. The principle of service to bhagavAn being the first stage and service to bhAgavathas being the ultimate stage is explained by AzhwAr clearly in this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+आत्माविऩुडैय उण्मैयाऩ स्वरूबत्तुक्कु एऱ्ऱ व्रुत्ति (सॆयल्) अडियार्गळुक्कुत् तॊण्डु सॆय्वदे ऎऩ्ऱ विषयत्तै आऴ्वार् इन्दप् पदिगत्तिल् ताऩुम् अऩुबवित्तु मऱ्ऱवर्गळुक्कुम् उबदेसमाग अरुळिच्चॆय्गिऱार्। पगवाऩुक्कुत् तॊण्डु सॆय्वदु मुदल् निलै। अवऩ् अडियार्गळुक्कुत् तॊण्डु सॆय्वदु ऎऩ्बदु इऱुदि निलै ऎऩ्ऱ विषयत्तै आऴ्वार् इप्पदिगत्तिल् तॆळिवागक् काट्टियुळ्ळार्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+श्रीः श्रीमते शठगोपाय नमः श्रीमते रामानुजाय नमः श्रीमत् वरवरमुनये नमः
+
+आळ्वाररु ई रीतियागि गमनिसुत्तारॆ : आत्मद सहज स्वभावक्कॆ पूरकवादुदु भगवंतन भक्तरिगॆ सेवॆ माडुवुदे आगिदॆ. अवरु इदन्नु गमनिसुत्तारॆ मत्तु इतररिगू ई पदिगॆयल्लि सलहॆयन्नु कॊडुत्तारॆ. भगवंतनिगॆ सेवॆ सल्लिसुवुदु मॊदलनॆय हंतवादरॆ, भागवतरिगॆ सेवॆ सल्लिसुवुदु अंतिम हंतवागिदॆ. अदन्नु आळ्वाररु स्पष्टवागि वर्णिसिद्दारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+श्रीः  श्रीमते शठकोपाय नमः  श्रीमते रामानुजाय नमः  श्रीमत् वरवरमुनये नमः
+
+भगवत् भक्तुलकु सेव चेयडमे आत्म असलु स्वरूपानिकि तगिन धर्ममु अनि  आळ्वारु सूचिस्तू, ई पदिगमु द्वारा अंदरिकी सलहा कूडा इस्तुन्नारु. भगवत् सेव मॊदटि मॆट्टुगा, भागवत सेव तुदि मॆट्टुगा ई पदिगमुलो आळ्वारु  स्पष्टंगा विवरिंचारु.
+</details>
 </details>
 </details>

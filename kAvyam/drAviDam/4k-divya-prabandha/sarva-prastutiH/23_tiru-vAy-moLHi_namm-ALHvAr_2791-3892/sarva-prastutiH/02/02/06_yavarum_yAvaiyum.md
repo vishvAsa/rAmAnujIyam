@@ -214,4 +214,93 @@ BhagavAn's concern for the protection of the jIva-s as well as all the other obj
 
 In his ARAyirap paDi vyAkhyAnam, PiLLAn comments that asambAdhamAgat tannuLLE vaikkap paTTa sarva jagattai uDaiyavanAi, svAbhAvika sArva j~nAnattai uDaiyavanAi, kShIrAraNava [[P30]] niketanAna vaN tuvarap perumAnE sarveshvaran engiRAr - BhagavAn KaNNan has all the worlds inside Him without their getting the least crowded, has infinite and unbounded knowledge to accomplish this and to perform His next cycle of creation, and is reclining in the Milk Ocean ready for this. BhagavAn's guNam that is directly referred to here is 'svAbhAvika sArvaj~natvam' - infinite and unbounded knowledge that is natural to Him, and this qualifies Him as the only Supreme Deity.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the sixth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) alone is the ISwara (controller) since he protects all chith (sentient) and achith (insentient) by keeping them in his stomach (during praLayam – dissolution).
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is resting in kshIrArNavam (milk-ocean) to protect his devotees.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Sixth pAsuram – since [he](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is the one who helps during difficulties, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that [he](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is the Iswara (controller).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+yavarum – all chEthanas (sentient beings)  
+yAvaiyum – all achEthnas (insentient objects)  
+ellAp poruLum – all such objects  
+kavarvinRi – effortlessly  
+thannuL – within a part of him  
+odunga – being subdued  
+ninRa – stayed  
+pavarkoL – having vastness  
+gyAnaveLLam – abundance of knowledge  
+sudar – having it as a glow  
+mUrthi – one who is the master  
+avar – that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is greater than all  
+em – being enjoyable for us  
+am – spectacular  
+Azhi – in the milk ocean  
+paLLiyAr – resting there
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Our lord and master, who effortlessly consumes all objects – chEthanas and achEthanas, and keeps them inside (his stomach) and stays having vast and abundant knowledge as his glow, who is enjoyable for us, is resting in the spectacular milk ocean.  sudar mUrthi can also be explained as vigraham (divine form).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *yavarum yAvaiyum ellAp poruLum* – During praLayam, consuming all such
+  entities such as chEthanas (sentient) and achEthanas (insentient) and
+  keeping them in his stomach
+- *kavarvinRi* – without crushing/troubling them (in his stomach)
+- *thannuL odunga ninRa* – As explained by mArkaNdEya rishi to
+  yudhishtra in mahAbhAratham AraNya parvam “*thadhapaSyam aham sarvam
+  thasya kukshau mahAthmana:*” (I have seen inside vishNu’s stomach all
+  movable/immovable objects which are seen here now). It can also be
+  explained as within a small portion of his divine will.
+- *pavarkoL gyAnaveLLach chudar mUrthi* – Having the vast abundant
+  knowledge that is required to protect them, and having a divine form
+  that manifests his emotions “I am so happy to protect them”.
+- *em Azhi am paLLiyArE* – Since he is in this samsAram (material
+  realm), he speaks on behalf of all the residents here and says “to
+  protect us, you have descended here and having this kshIrArNavam as a
+  beautiful bed”. It is explained in thamizh nigaNdu (grammar book)
+  “*pAyalum paLLiyum pAzhiyum padukkai*” (Bed is indicated by the
+  following words pAyal, paLLi, pAzhi). Thus, he is the ISwara (lord and
+  master) because he is the one who helps during difficulties and he is
+  most beautiful.
+</details>
+</details>
 </details>

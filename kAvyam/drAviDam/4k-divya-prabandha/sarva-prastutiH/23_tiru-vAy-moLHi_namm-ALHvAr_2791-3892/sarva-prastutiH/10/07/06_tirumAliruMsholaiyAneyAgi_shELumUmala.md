@@ -1,7 +1,6 @@
 +++
 title = "०६ तिरुमालिरुंशोलैयानेयागि शॆळुमूमलगुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८५४ - ०६</summary>
 
 तिरुमालिरुंशोलैयानेयागि शॆळुमूमलगुं  
@@ -179,5 +178,147 @@ To enlist me as His vassal, shedding on me His love supreme.
 \(i\) The Lord, who sustained inside His little stomach all the worlds during the deluge, now wants to sustain Himself by clinging to the Āḻvār of whom He is passionately enamoured.
 
 \(ii\) The Lord, who is well beyond the reach of even the exalted Śiva and Brahmā, is now after the Āḻvār and it is only to get at him that He has come down to Tirumāliruñcōlai.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the sixth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Sriya:pathi (consort of SrI mahAlakshmi) is mercifully standing in thirumalai and is very interested in ruling over me”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+sivanum – rudhran (who is very knowledgeable)  
+piramanum – and brahmA  
+kANAdhu – being unable to see  
+aru – difficult to attain  
+mAl – very great devotion  
+eydhi – being the one who is having  
+adi – divine feet  
+parava – to praise  
+aruLai Indha – one who fulfilled the desire with his (endless) grace  
+ammAn – being sarvAdhika (greater than all)  
+sezhu – distinguished  
+mU ulagum – three worlds  
+than – one who can unite contrary aspects, his  
+oru – unique  
+mA – has skillful ability (to hide them from others’ vision)  
+vayiRRin uLLE – in the divine stomach, in a particular way  
+vaiththu – placing  
+Uzhi Uzhi – every kalpam  
+thalai – primarily  
+aLikkum – one who protects  
+thirumAl – one who is having Sriya:pathithvam (being the lord of SrI mahAlakshmi, which is the cause for such SEshithvam and rakshakthvam)  
+thirumAlirunjOlaiyAnE Agi – having his presence in thirumAlirunjOlai  
+ennai – me  
+ALum – to accept my service  
+mAl – is very infatuated.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+As rudhra and brahmA could not see emperumAn, they praised his divine feet with very great devotion which is difficult to attain, he fulfilled their desire with his grace; in every kalpam, such emperumAn, who is greater than all, who primarily protects the distinguished three worlds by placing them in a particular way in his divine stomach which has the unique skillful ability to unite contrary aspects, who is having Sriya:pathithvam, is very infatuated, to accept my service, by having his presence in thirumAlirunjOlai. orumA also indicates the insignificant, small portion \[in his stomach\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *thirumAlirunjOlaiyAnE Agi – ennai ALumAl* – One who stands having
+  thirumAlirunjOlai as his abode, is having a form which is an
+  embodiment of the desire, to accept my service.
+- *sezhu mU ulagum* – Well organized three layered world.
+- *oru …* – Placing them in his unique small stomach, protects in every
+  kalpam. Just as the world cannot sustain itself without emperumAn,
+  during the danger of deluge, he cannot sustain without me now.
+- *thirumAl* – Sriya:pathi.
+- *ennai ALum mAl* – One who has a form which is an embodiment of the
+  desire, to accept my service.
+- *sivanum piramanum …* – As brahmA, rudhra et al, being unable to see
+  sarvESvaran, incohesively praised emperumAn’s divine feet with great
+  devotion, without appearing in front of them, he blessed them; such
+  emperumAn arrived in thirumAlirunjOlai to be seen by me, and became
+  mad to accept my service.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Sixth pAsuram, AzhwAr says “Sriya:pathi (consort of SrI mahAlakshmi) is mercifully standing in thirumalai and is very interested in ruling over me”.
+
+*thirumAlirunjOlaiyAnE Agich chezhumUvulagum than*  
+*oru mA vayiRRinuLLE vaiththu Uzhi Uzhi thalai aLikkum  
+thirumAl ennai ALumAl sivanum piramanum kANAdhu  
+arumAl eydhi adi parava aruLai Indha ammAnE*
+
+As rudhra and brahmA could not see emperumAn, they praised his divine feet with very great devotion which is difficult to attain, he fulfilled their desire with his grace; in every kalpam, such emperumAn, who is greater than all, who primarily protects the distinguished three worlds by placing them in a particular way in his divine stomach which has the unique skillful ability to unite contrary aspects, who is having Sriya:pathithvam, is very infatuated, to accept my service, by having his presence in thirumAlirunjOlai. orumA also indicates the insignificant, small portion \[in his stomach\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+आऱाम् पासुरम्। प्रह्मा रुत्रऩ् मुदलियवर्गळुक्कुम् उबगारगऩाय् च्रिय:पदियाऩवऩ् तिरुमलैयिल् निऩ्ऱु ऎऩ्ऩै अडिमैगॊळ्ळुगैक्कु मिगवुम् आसैयुडऩ् इरुक्किऱाऩ् ऎऩ्गिऱार्।
+
+*तिरुमालिरुञ्जोलैयाऩे आगिच् चॆऴुमूवुलगुम् तऩ्*  
+*ऒरु मा वयिऱ्ऱिऩुळ्ळे वैत्तु ऊऴि ऊऴि तलै अळिक्कुम्*  
+*तिरुमाल् ऎऩ्ऩै आळुमाल् सिवऩुम् पिरमऩुम् काणादु*  
+*अरुमाल् ऎय्दि अडि परव अरुळै ईन्द अम्माऩे*
+
+रुत्रऩुम् प्रह्मावुम् काणप्पॆऱामल्, अवर्गळ् पॆऱुदऱ्करिदाऩ पॆरिय पक्तियै उडैयवर्गळाय्क् कॊण्डु तिरुवडिगळै स्तोत्रम् पण्णुम्बडित् तऩ् अरुळैक् कॊडुत्त सर्वादिगऩाय्, उयर्न्द मूऩ्ऱु लोगङ्गळैयुम् तऩ्ऩुडैय तऩित्तुवम् वाय्न्द सक्तिबॆऱ्ऱ तिरुवयिऱ्ऱिऩुळ्ळे ऒरु सिऱु पगुदियिले वैत्तु कल्बन्दोऱुम् सिऱन्द मुऱैयिल् रक्षिप्पवऩाय्, तिरुमगळ् केळ्वऩाय् तिरुमालिरुञ्जोलैयिले निलै पॆऱ्ऱवऩाय् इरुन्दु ऎऩ्ऩै अडिमै कॊळ्ळुवदिल् पॆरुम् पित्तऩाय् इरुक्किऱाऩ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+आरनॆय पासुरम्-  
+आळ्वाररु हेळुत्तारॆ, “श्रीयः पति (महालक्श्मिय संगाति) याद ऎंपॆरुमानरु तिरुमलैनल्लि करुणॆयिंद निंतिद्दारॆ, मत्तु नन्नन्नु आळलु उत्सुकरागिद्दारॆ. “  
+  
+**तिरुमालिरुञ्जोलै यानेयागि च्चॆऴु मूवुलगुम्, तन्  
+ऒरु मावयऱ्ऱिनुळ्ळे वैत्तु ऊऴियूऴि तलै अळिक्कुम्,  
+तिरुमालॆन्नै आळुमाल् शिवनुम् पिरमनुम् काणादु,  
+अरुमालॆय्‍दि अडि परव अरुळैयीन्द अम्माने ॥**  
+  
+रुद्ररु, ब्रह्मरु ऎंपॆरुमानरन्नु नोडलु साध्यविल्लवाद्दरिंद, अवरु सेरलु अतिकष्टवाद , अवन दिव्य पादगळन्नु बहळ भक्तियिंद आराधिसुत्तारॆ. आद्दरिंद अवन कृपॆगॆ पात्ररागुत्तारॆ. प्रतियॊंदु कल्पदल्लू अंतह ऎल्लरिगिंतलू श्रेष्ठनाद ऎंपॆरुमानरु मूरु लोकगळन्नू मूलभूतवागि रक्षिसलु अवुगळन्नु ऒंदु निश्चयवाद रीतियल्लि तन्न दिव्य हॊट्टॆयल्लिरिसिकॊळ्ळुत्तारॆ. अदक्कॆ तद्विरुद्धवाद वस्तुगळन्नु ऒंदागिरिसिकॊळ्ळलु शक्तियिदॆ. अवरिगॆ श्रीयः पतित्वम् इरुवुदरिंद मोहदिंद नन्न सेवॆयन्नु स्वीकरिसलु तावु तिरुमालिरुंचोलैनल्लि नॆलॆसिद्दारॆ. ‘ऒरुमा ‘ ऎंदरॆ सण्णदाद मुख्यवल्लद ऒंदु भाग (अवर हॊट्टॆयल्लि ) ऎंदु अर्थ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**आरव पाशुरमु-**  “श्रियः पति अयिन भगवानुडु नन्नु एलालन्न आतृततो  ऎंतो दयतो तिरुमललो कॊलुवै उन्नाडु”, अनि आळ्वारु विवरिस्तुन्नारु.
+
+तिरुमालिरुंजोलैयाने आगि च्चॆळुमूमूवुलगुं तन्‌  
+ऒरुमा वयिऱ्ऱिनुळ्ळे वैत्तु ऊळि ऊळि तलैयळिक्कुं  
+तिरुमाल्‌ ऎन्नै आळुमाल्‌ शिवनुं पिरमनुं काणादु  
+अरुमाल्‌ ऎय्दि अडि परव अरुळै ईंद अम्माने
+
+ब्रह्म रुद्रुलु  भगवानुडुनि चूडलेक, साधिंचडनिकि कष्टमैन अतडि दिव्य पादालनु ऎंतो गॊप्प भक्तितो स्तुतिंचारु, वारि कोरिकनु दयतो भगवानुडु नॆरवेर्चाडु; सर्वोत्तमुडैन अटुवंटि भगवानुडु प्रति कल्पंलो, विरुद्धमैन अंशालनु एकं चेसे प्रत्येकमैन नैपुण्य सामर्थ्यं तो, मुल्लोकालनु तन दिव्य अदरमुलो ऒक प्रत्येक रीतिलो पदिलपरचुकॊनि रक्षिस्ताडु. श्रियः पतित्वं कलवाडु ना सेवनु स्वीकरिंचालन्न मॊहतो तिरुमालिरुंजोलैलो कॊलुवै उन्नाडु. ‘ऒरुमा’ चाला तक्कुव, स्वल्पमैन (अतडि अदरमुलो) अनि सूचिस्तुंदि.
+</details>
 </details>
 </details>

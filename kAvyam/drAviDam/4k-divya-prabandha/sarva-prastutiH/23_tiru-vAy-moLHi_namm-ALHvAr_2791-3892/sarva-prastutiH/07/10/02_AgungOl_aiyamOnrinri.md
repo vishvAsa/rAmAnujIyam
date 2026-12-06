@@ -1,7 +1,6 @@
 +++
 title = "०२ आगुङ्गॊल्? ऐयमॊन्रिन्रि"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५५३ - ०२</summary>
 
 आगुङ्गॊल्? ऐयमॊन्रिन्रि अगलिडम्मुऱ्ऱमम् ईरडिये  
@@ -167,5 +166,113 @@ In two strides, with no misgivings whatever, the worlds one and all?
 \(i\) Even now, the devout pilgrims visiting this centre besmear the temple walls with sweet-smelling sandal paste, echoing the sentiments of the Āḻvār as disclosed by this song.
 
 \(ii\) Did not Śatrugna sprinkle ice-cold water all the way from Nandigrām to the Āśram of Sage Bharadvāja, to greet Śrī Rāma’s home-coming?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the second pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Will I be able to sprinkle wondrously fragrant water, circumambulate and worship with joined palms in thiruvARanviLai!”
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+onRu – a  
+aiyam inRi – without doubt  
+Agum kol – will occur?
+
+(what)  
+agal – vast  
+idam – worlds  
+muRRavum – all  
+IradiyE Agum parisu – to be consumed in two feet  
+nimirndha – mercifully grew  
+thirukkuRaL – SrI vAmana  
+appan – great benefactor  
+amarndhu – seated (firmly even more than dhEva lOkam (heaven) where he was born as SrI vAmana)  
+uRaiyum – residing  
+mA – vast  
+kam – in the sky  
+thigazh – shining  
+kodi – having flags  
+mAdangaL – mansions  
+nIdu – tall  
+madhiL – having forts  
+thiruvARanviLai – thiruvARanviLai  
+mA – distinguished  
+gandham – having fragrance  
+nIr – water  
+koNdu – with  
+thUvi – sprinkling  
+valam seydhu – circumambulating  
+kai thozha – to perform anjali (joined palms)  
+kUdungolO – would it be possible?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+SrI vAmana, the great benefactor, mercifully grew to consume all the vast worlds under his divine feet; such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is seated and residing in thiruvARanviLai which is having  mansions with flags which are shining in the vast sky and tall forts; will it be possible to sprinkle water with distinguished fragrance, circumambulate and perform anjali there? Will it occur without a doubt? It appears that, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is subsequently highlighting that it is indeed possible. “Without a doubt” can be associated with emperumAn measuring the world too.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *Agum kol aiyam onRu inRi* – Instead of being assertive, this more
+  appears to be highlighting
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s longing.
+  Will it be possible for us without a doubt? Alternatively –
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  measured the worlds with two steps, without any doubt. Due to his
+  childishness, though he is capable to do everything, he initially
+  thought “will this be possible for us or not?”.
+- *agalidam muRRavum* – Grew to have the vast earth and heavenly worlds
+  in two steps. He measured earth, heaven etc with two steps, thinking
+  that he would capture mahAbali with the other step \[as he requested
+  three steps of land\].
+- *thirukkuraLappan* – SrI vAmana, the great benefactor.
+- *amarndhuRaiyum* – Unlike in SrI vAmanAvathAram, where he returned to
+  thiruppARkadal and reclined there immediately after helping indhra,
+  here he is residing permanently.
+- *mAgam thigazh …* – thiruvARanviLai which has mansions having flags
+  which shine in the vast sky, measured by his divine feet, and having
+  tall forts.
+- *mAgandha nIr …* – SrI SathrugnAzhwAn poured fragrant, cool water from
+  SrI nandhigrAmam to SrI bharathwAja bhagavAn’s ASramam \[to welcome
+  SrI rAma\] as said in SrI rAmAyaNam yudhdha kANdam 130.6 “*sinchanthu
+  vasUdhAm kruthsnAm himaSIthEnavAriNA*” (Let the earth be drenched with
+  cool water); similarly will I also be able to sprinkle greatly
+  fragrant water and engage in favourable activities there?
+</details>
 </details>
 </details>

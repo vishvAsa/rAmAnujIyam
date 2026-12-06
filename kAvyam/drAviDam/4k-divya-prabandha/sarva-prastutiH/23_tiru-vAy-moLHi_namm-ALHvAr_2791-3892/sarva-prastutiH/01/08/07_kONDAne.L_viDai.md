@@ -240,4 +240,101 @@ koNDAn Ezh viDai uNDAn Ezh vaiyam taN tAmam Seidu en eN tAn AnAnE.
 
 svAmi DeSikan describes the gist of this pASuram through the words – 'satcitta ananya vRttau' – en eNNam tAn AnAn - He who makes it His job to be exactly as the devotee desires. SrI Ve'nkaTeSAcArya explains this as 'ASrita manoratha sadRSa vyApArattai uDaiyanumAi'. BhagavAn made AzhvAr's mind His dwelling place (taN tAmam Seidu) exactly as AzhvAr desired (en eN tAn AnAn). He considered AzhvAr's mind the same as SrI vaikuNTham, and made it His resort. Another way to look at this is that while AzhvAr wanted to be in SrI vaikuNTham with PerumAL, He reciprocated by wanting to come to tirunagari and be with AzhvAr – 'sat citta ananya vRttau'. AzhvAr wanted to mingle with emperumAn intimately, and He took over that desire and mingled with AzhvAr, and performed feats such as killing the seven bulls for the sake of Nappinnai, swallowing the seven worlds, etc., just to captivate AzhvAr by these acts of His. AzhvAr wanted to reach parama padam, immerse himself in virajA river, and enjoy Him by singing sAma gAnam to Him; BhagavAn [[P213]] reciprocated and wanted to come to tirunagari, immerse Himself in tAmraparAaNi river, and enjoy listening to kaNNiNuN SiRuttAmbu and enjoy NammAzhvAr – en eNNam tAn AnAn – sat-citta ananya vRttau.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the seventh pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Whatever ambitions I had towards [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), he manifested the same towards me”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “He held my thoughts as his own”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Seventh pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Not only he established my subservience towards him, he manifested towards me the same attachment he has towards nithya vibhUthi (paramapadham – spiritual realm)”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Ezh vidai – seven bulls (which were hurdles which stop from achieving the goal of marrying nappinnai)  
+koNdAn – one who took their vital air, i.e., killed them  
+Ezh vaiyam – all the worlds  
+uNdAn – one who protected them by keeping them in his stomach  
+thaN – that which eliminates the heat of samsAram (material realm)  
+thAmam – attachment towards paramapadham  
+seydhu – showed (towards me)  
+en – my  
+eN – ambition/desire  
+thAn – he  
+AnAn – started desiring
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) killed the seven bulls (which were stopping him from marrying nappinnai) and protected all the worlds by consuming them. Such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) showed towards me the desire that he shows towards paramapadham, which is also what I desire for.
+
+Just like I like to enjoy him in paramapadham, he liked to enjoy me the same way in this samsAram itself. It is also explained that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) accomplished what [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) desired for.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *koNdAn Ezh vidai* – krishNa killed the seven bulls which were
+  stopping him from being united with nappinnaip pirAtti (sathyA, the
+  daughter of kumba who is the brother of yasOdhA).
+- *uNdAn Ezh vaiyam* – Just as he could not bear the worlds tormenting
+  during deluge and so consumed them to protect them, he united with me
+  as if he could not bear the separation from me .
+
+Further more,
+
+- *thaN thAmam seydhu* – paramapadham is a place which has a pleasing
+  coolness. Whatever attachment he has towards paramapadham, he
+  manifested the same towards me. Also explained as,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) saying
+  “though I am in this samsAram (material realm), he treated me as a
+  resident of paramapadham”.
+- *en eN thAn AnAnE* – two explanations:
+  - He fulfilled my goal as I desired.
+  - He assumed my desires as his own. In other words, just like AzhwAr
+    wants to enjoy
+    [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+    in paramapadham as he says in thiruvAimozhi 9.3.7 “*mAga vaikundham
+    kANbadhaRku en manam EkameNNum*” (my heart constantly desires to see
+    paramapadham), thiruviruththam 47 “*kaNNan viNNUr thozhavE
+    sariginRadhu sangam*” (due to my longing to see
+    [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+    paramapadham, I am becoming weak and my bangles are falling off as I
+    become leaner),
+    [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+    too desires “Let us go to
+    [AzhwArthirunagari](http://azhwarthirunagari.koyil.org/) and enjoy
+    [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) there”.
+</details>
+</details>
 </details>

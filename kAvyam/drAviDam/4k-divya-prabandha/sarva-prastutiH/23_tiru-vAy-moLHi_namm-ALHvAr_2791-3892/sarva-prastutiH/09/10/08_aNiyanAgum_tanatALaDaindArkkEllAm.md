@@ -1,7 +1,6 @@
 +++
 title = "०८ अणियनागुम् तनताळडैन्दार्क्कॆल्लाम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७७९ - ०८</summary>
 
 अणियनागुम् तनताळडैन्दार्क्कॆल्लाम्  
@@ -161,5 +160,143 @@ Rid of all ills and evils that dare not clasp you any more.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The loving worship, referred to here, is the disinterested love of God, with no personal ends in view, which culminates in the highest reward, namely, possession of God Himself. Unto such votaries, the Lord is ever close and easily accessible and the natural corollary to this state is the riddance of their ills and evils, one and all, including the dreadful cycle of birth and death. Tirukkaṇṇapuram, the holy centre on Earth, looms like a Heavenly spot, set with gold, gems and rubies, in the eyes of the Saint.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the eighth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Surrender unto sarvESvaran; he will eliminate your sorrows and samsAra (bondage in material realm) which is the root cause of your sorrows”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thana thAL – ultimately enjoyable divine feet  
+adaindhArkku ellAm – those who attained  
+aNiyan Agum – (he) will remain very close and enjoy \[them\];
+
+(by that)  
+piNiyum – disease in the form of other benefits  
+sArA – will disappear;  
+piRavi – (being the cause for that) connection with birth \[in material realm\]  
+keduththu – eliminating it so that there is no need to take birth  
+ALum – will accept the service \[from them\];
+
+(hence)  
+maNi – precious gems  
+pon – gold  
+Eyndha – placed  
+madhiL sUzh – surrounded by fort  
+thirukkaNNapuram – in thirukkaNNapuram  
+paramEtti than pAdham – divine feet of one who is present, like he is present in paramapadham  
+nALum – eternally  
+paNimin – see that you worship and enjoy.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+To those who attained emperumAn’s ultimately enjoyable divine feet, he will remain close and enjoy them; your disease in the form of other benefits will disappear. He will eliminate your connection with birth so that there is no need to take birth, and accept your service. See that you eternally worship the divine feet of emperumAn, who is present in thirukkaNNapuram which is surrounded by fort having precious gems and gold placed on it,  just as he is present in parampadham, and enjoy them \[emperumAn’s divine feet\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *aNiyan Agum thana thAL adaindhArkku ellAm* – For those who surrender
+  unto his divine feet, he will become easily approachable without any
+  restrictions. He is the one who said, as in SrI rAmAyaNam yudhdha
+  kANdam 41.4 “*thvayi kinchith samApannE kim kAryam sIthayA mama*”
+  (even if you were insulted a little bit, what is the use of my getting
+  back sIthA?) towards a newly surrendered animal \[sugrIva mahArAja\].
+- *piNiyum sArA* – All your sorrows will disappear.
+- *piRavi keduththu ALum* – Birth which is the cause for such sorrows,
+  will be eliminated by him and he will accept your service.
+- *maNi pon Eyndha madhiL sUzh thirukkaNNapuram* – It should be seen as
+  “in thirukkaNNapuram” which is surrounded by fort made of precious
+  gems and gold.
+- *paramEtti than pAdhamE* *– paNimin nALum* – He remains here without
+  losing any aspect of his in paramapadham. Perform the activities which
+  are natural for the self, at his divine feet. As emperumAn, who is
+  served by nithyasUris there, has arrived here, you also try to
+  surrender unto his divine feet.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Eighth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Surrender unto sarvESvaran; he will eliminate your sorrows and samsAra (bondage in material realm) which is the root cause of your sorrows”.
+
+*aNiyan Agum thana thAL adaindhArkkellAm*  
+*piNiyum sArA piRavi keduththALum*  
+*maNi pon Eyndha madhiL sUzh thirukkaNNapuram*  
+*paNimin nALum paramEtti than pAdhamE*
+
+To those who attained emperumAn’s ultimately enjoyable divine feet, he will remain close and enjoy them; your disease in the form of other benefits will disappear. He will eliminate your connection with birth so that there is no need to take birth, and accept your service. See that you eternally worship the divine feet of emperumAn, who is present in thirukkaNNapuram which is surrounded by fort having precious gems and gold placed on it,  just as he is present in parampadham, and enjoy them \[emperumAn’s divine feet\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऎट्टाम् पासुरम्। अवऩैच् चॆऩ्ऱु अडैयुङ्गळ्। उङ्गळुडैय तुक्कत्तैयुम् अदऱ्कुक् कारणमाऩ संसारत्तैयुम् पोक्कियरुळुवाऩ् ऎऩ्गिऱार्।
+
+*अणियऩ् आगुम् तऩ ताळ् अडैन्दार्क्कॆल्लाम्*  
+*पिणियुम् सारा पिऱवि कॆडुत्ताळुम्*  
+*मणि पॊऩ् एय्न्द मदिळ् सूऴ् तिरुक्कण्णबुरम्*  
+*पणिमिऩ् नाळुम् परमेट्टि तऩ् पादमे*
+
+मिगवुम् इऩियदाऩ तिरुवडिगळै अडैन्दवर्गळुक्कु मिगवुम् अरुगिले इरुन्दु अऩुबविप्पाऩ्। अदऩाल्, मऱ्ऱैय विषयङ्गळिल् आसै आगिऱ व्यादियुम् कऴिन्दुविडुम्। अदऱ्कुक् कारणमाऩ पिऱवियैयुम् कऴित्तु अडिमै कॊळ्वाऩ्। आदलाल्, मणियुम् पॊऩ्ऩुम् सेर्न्द मदिळ् सूऴ्न्द तिरुक्कण्णबुरत्तिले परमबदत्तिल् इरुप्पदैप्पोले इरुप्पवऩिऩ् तिरुवडिगळै ऎप्पॊऴुदुम् वणङ्गि अऩुबविक्कप् पारुङ्गळ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+ऎंटनॆय पासुरम्-  
+आळ्वाररु हेळुत्तारॆ ,”सर्वेश्वरनल्लि शरणागतनागु. अवनु निम्म ऎल्ला दुःखगळन्नू, अदक्कॆ मूल कारणवागिरुव संसारवन्नू तॊलगिसुत्तानॆ.”  
+***अणियनागुम् तनताळ् अडैन्दार्क्कॆल्लाम्,  
+पिणियुम् शारा पिऱवि कॆडुत्ताळुम्,  
+मणि पॊन् एय्‍न्द मदिळ् शूऴ् तिरुक्कण्णपुरम्  
+पणिमिन्, नाळुम् परमेट्टितन् पादमे ॥***  
+  
+यारु अंतिमवाद आनंदभरितवाद ऎंपॆरुमानर दिव्य पादगळन्नु हॊंदुवरो, अवर सामीप्यदल्लि आनंदिसुवनु. बेरॆ प्रयोजनगळु ऎंदरॆ नम्मल्लिरुव अनारोग्यगळु मायवागुवुदु. अवनु नम्म जॊतॆ संबंधिसिरुव हुट्टन्नु निर्मूलनॆ माडुवनु. आद्दरिंद मत्तॊंदु जन्मवन्नु पडॆयुव अवश्यकतॆ इरुवुदिल्ल. मत्तु नम्म सेवॆयन्नु स्वीकरिसुवनु. अमूल्य रत्नगळन्नु हॊंदिरुव मत्तु चिन्नदिंदले कट्टिरुव कोटॆयिंद सुत्तुवरॆयल्पट्ट तिरुक्कण्णपुरदल्लि निंतिरुव , ऎंपॆरुमानर दिव्य पादगळिगॆ निरंतरवागि सेवॆ सल्लिसु. अवरु परमपददल्लिरुव हागॆये इल्लियू इद्दारॆ. अवर दिव्य पादगळन्नु आनंदिसु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**ऎनिमिदव पाशुरमु-** “सर्वेश्वरुनिकि शरणागतुलु कांडि; अतडु मी दुःखालनु तॊलगिस्ताडु, पैगा मी दुःखालकु मूल कारणमैन ई संसार बंधालनु तॆंचि वेस्ताडु”, अनि आळ्वारु विवरिसुन्नारु.
+
+अणियनागुं तन ताळ्‌ अडैंदार्कॆल्लां  
+पिणियुं शारा पिऱवि कॆडुत्ताळुं  
+मणि पॊनेय् न्द मदिळ्‌ शूळ् तिरुक्कण्णपुरं  
+पणिमिन् नाळुं परमेट्टि तन्‌ पादमे
+
+भगवानुडि दिव्य तिरुवडिकि शरणागतुलैन वारिकि वारि दग्गर अतडु उंडि  आनंदिंचि वारिनि अनुभविस्ताडु; इतर कोरिकल रूपंलो उन्न मन व्याधिनि मटुमायमु चेस्ताडु. चावुपुट्टुकलतो मन संबंधान्नि अतडु तॊलगिस्ताडु, आपै मळ्ळी इंकॊक जन्मनॆत्ते अवसरं लेकुंडा अतडि शाश्वत सेवतो मनल्नि स्वीकरिस्तारु. विलुवैन रत्नालु मरियु बंगारमुतो कट्टबडिन कोटलतो चुट्टु मुट्टि उन्न तिरुक्कण्णपुरंलो, अच्चं परमपदमुलो उन्नट्ले उन्न भगवानुडि दिव्य पादालनु मीरु नित्यमू आराधिंचेला चूडंडि. आराधिंचि तरिंचंडि.
+</details>
 </details>
 </details>

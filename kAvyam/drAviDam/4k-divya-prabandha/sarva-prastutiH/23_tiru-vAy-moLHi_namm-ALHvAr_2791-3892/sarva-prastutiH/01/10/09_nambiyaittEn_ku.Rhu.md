@@ -247,4 +247,126 @@ One cannot find any excuse to forget Him - One cannot say that He is not full in
 
 249 [[P250]] svAmi DeSikan expresses the gist of this pASuram with the words 'darSita arcam' - He who displays all His attributes to the people of this world by taking the arcA tirumEni such as in ten-kuRu'nkuDi - ten-kuRu'nkuDi ninRa ac- SemponE tigazhum tiru mUrtiyai.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the ninth pAsuram – When asked “Though he would not leave you, what if you forget him being focussed elsewhere?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies “After seeing nambi who is mercifully stationed in [thirukkuRungudi](http://thirukkurungudi.koyil.org/), how can I forget him?”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) asks “How can we forget his helping nature?”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Ninth pAsuram – When asked “Instead of feeling like this for [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), would you not forget him and just eat, dress-up, and roam around along with samsAris?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies “What reason can I cite to forget him?”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+then kuRungudi – In [thirukkuRungudi](http://thirukkurungudi.koyil.org/) \[then – south/beautiful\]  
+ninRa – due to him standing there  
+nambiyai – one who is filled with all auspicious qualities  
+a – such (even more beautiful than in paramapadham)  
+chempon – like molten-red gold  
+thigazhum – radiant  
+thirumUrththiyai – having divine form  
+umbar – great  
+vAnavar – for nithyasUris  
+Adhi – being the cause for their sustenance, etc  
+am – most beautiful that makes others see him always  
+sOdhiyai – one who is known by the term “paramjyOthi” (supremely effulgent)  
+em pirAnai – one who accepted my servitude after making me experience (such wonderful form)  
+en solli – what will I say  
+maRappan – to forget
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+What reason can I say to forget [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is complete due to his standing in [thirukkuRungudi](http://thirukkurungudi.koyil.org/), who has a molten-reddish golden form (in [thirukkuRungudi](http://thirukkurungudi.koyil.org/)) which is even more radiant than his form in paramapadham, who is the cause for the sustenance etc of the great nithyasUris, who is always a feast to the vision of all, who is known by the term “paramjyOthi” and who made me his servant by showing such divine form?
+
+Can I forget him saying he is:
+
+- apUrNa – incomplete \[he is nambi – complete\]
+- asulabhan – difficult to approach \[he is right in
+  [thirukkuRungudi](http://thirukkurungudi.koyil.org/) – easy to
+  approach\]
+- anujjvala vigrahan – one who has a non-radiant form \[he has
+  molten-reddish golden radiant form\]
+- avilakshaNa bhOgyan – one who is enjoyed by ordinary persons \[he is
+  enjoyed by eternally free souls in paramapadham\]
+- not a suseelan – not some one who is easy to mix with \[he is my lord
+  who accepted my service\]
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *nambiyai* – One who is complete in auspicious qualities. In
+  paramapdham (spiritual realm), he has all qualities, but it is only
+  here, in samsAram (material realm), that they are manifested and
+  visible fully.
+- *then kuRungudi ninRa* – One who has paramapadham which is highlighted
+  as in mUnrAm thiruvanthAdhi 51 “*kalangAp perunagaram*” (the land
+  where there is no confusion), gave that up and descended to
+  thirukkuRungudi to capture me waiting for an opportune time in this
+  stationary form.
+- *nambiyaith then kuRungudi ninRa* – I can forget him if he is
+  incomplete in qualities or staying in a far-away place \[but he is
+  not\].
+- *ach chemponE thigazhum thirumUrththiyai* – If there is some
+  defect/limitation in his form, I can forget him \[but it is not so\].
+- *ach chempon* – One who has a divine auspicious form which cannot be
+  comprehended by mind, speech, having an unlimited radiant form, which
+  is like incomparably shining molten-reddish gold.
+- *umbar vAnavar Adhi am sOdhiyai* – nithyasUris who exist simply to
+  enjoy such beauty.
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  having his divine form purely for the enjoyment of nithyasUris who are
+  having
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as
+  the cause for their sustenance unlike the dhEvas of this material
+  realm.
+- *em pirAnai* – One who has presented such divine form (which was
+  enjoyed by nithyasUris) to me.
+- *en solli maRappanO* – what reason will I cite to forget him?
+  - *apUrnan enRu maRakkavO* – Can I forget him saying he is incomplete?
+    \[No – he is nambi – complete\]
+  - *asannihithan enRu maRakkavO* – Can I forget him saying he is
+    staying far-away? \[No – he is right here in
+    [thirukkuRungudi](http://thirukkurungudi.koyil.org/)\]
+  - *vadivazhagu illai enRu maRakkavO* – Can I forget him saying he has
+    no physical beauty? \[No – he is the most beautiful with
+    molten-reddish golden radiant form\]
+  - *mEnmai illai enRu maRakkavO* – Can I forget him saying he has no
+    supremacy? \[No – he is even worshipped/enjoyed by nithyasUris\]
+  - *enakku upakArakan anRu enRu maRappanO* – Can I forget him saying he
+    has not favoured me? \[No – he is my lord who favoured such
+    beautiful form to me\]
+</details>
+</details>
 </details>

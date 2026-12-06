@@ -1,7 +1,6 @@
 +++
 title = "०७ तुयरङ्गळ् शॆय्युङ्कण्णा\\!"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५३६ - ०७</summary>
 
 तुयरङ्गळ् शॆय्युङ्कण्णा\! शुडर्नीळ्मुडियाय्\! अरुळाय्  
@@ -159,5 +158,109 @@ Pray let me know why You indulge in such sports vile.
 \(i\) The Lord, proclaimed by the upaniṣads as an inexhaustible fountain of bliss, is addressed by the Saint, in this song, as the Inflictor of miseries. The fact of the matter is that, on visualising the Lord sporting the resplendent crown, the Saint’s longing for communion with Him has been intensified and he feels miserable. This is but the language of the Saints, in such moments of desolation.
 
 \(ii\) The unwholesome desires are those directed towards the enjoyment of sensual pleasures, straying away from God-head and remaining self-centred ‘Sohaṃ’ while the wholesome desires are those centred round God and His devotees (Dāsohaṃ); the former breeds miseries while the latter is blissful.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the seventth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) meditates upon [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) having variegated aspects such as abhimAnam (pride) etc which lead to sorrow.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thuyarangaL – sorrows as per karma  
+seyyyum – while doing that  
+kaNNA – in his incarnation  
+sudar nIL mudiyAy – oh one who conducts without differentiation in your supreme state!  
+thuyaram sey – being the cause of sorrow  
+mAnangaLAy – pride caused by being born in high family heritage etc  
+madhanAgi – (as said in “*EthEmadhA:*“) arrogance which is caused by pride etc  
+ugavaigaLAy – pleasures derived from those arrogance etc  
+thuyaram – sorrows such as affection \[towards such pleasures\]  
+sey – causing  
+kAmangaLAy – lust in the form of thirst for such pleasures  
+thulaiyAy – the evolution which cause variations in such objects  
+nilaiyAy nadaiyAy – their existence and movements
+
+(for chEthanas (sentient beings), in this manner)  
+thuyarangaL – sorrows  
+seydhu – created  
+vaiththi – and placed;  
+ivai – these  
+enna suNdAyangaL – what kind of selfish acts which lead to sorrow to others?  
+aruLAy – mercifully explain
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who conducts without differentiation in your supreme state and in your incarnation, in giving sorrows as per karma! You have created sorrows such as pride which are caused by being born in high family heritage etc which cause sorrow, the arrogance which is caused by such pride etc, pleasures derived from those arrogance etc, lust in the form of thirst for such pleasures which cause sorrows such as affection etc, the evolutions which cause variations in such objects, their existence and movements, and placed them; what kind of selfish acts are these which lead to sorrow to others? Mercifully explain.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *thuyarangaL …* – Oh krishNa who causes sorrows!
+- *sudar nIL mudiyAy* – Meditating upon his wealth is also as harmful as
+  his divine crown. piLLAn explains this as AzhwAr reminiscing what he
+  experienced previously in [thiruvAimozhi
+  7.7.10](https://divyaprabandham.koyil.org/index.php/2018/10/thiruvaimozhi-7-7-10-nirri-murraththul/)
+  “*muRRa im mU ulagum viriginRa sudar mudikkE* *oRRumaik koNdadhu*” (my
+  heart became attached to the radiant, divine crown \[of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\]
+  which is spreading like radiance, having the complexion of shining
+  gems and pervading the world which has three types of chEthanas and
+  achEthanas). Because it has to be enquired and learned from him, it is
+  said to be tormenting.
+- *thuyaram sey …* – The pride of being “*dhAsOham*” (I am a servitor)
+  is priceless. Unlike that, the pride which causes sorrow by thinking
+  “*sOham*” (I am he \[supreme lord\]).
+- *madhan …* – Arrogance caused by worldly joy, and the lust which leads
+  to destruction as said in [SrI bhagavath gIthA
+  2.62](http://githa.koyil.org/index.php/2-62/) and [SrI bhagavath gIthA
+  2.63](http://githa.koyil.org/index.php/2-62/) “sangAth sanjAyathE
+  kAma: … *budhdhinASAth praNaSyathi*” (from attachment occurs lust …
+  due to destruction of intelligence, he himself perishes). bhagavath
+  kAmam is unlike that \[it leads to uplifting\].
+- *thulaiyAy* – as pramANam (authentic text) which measures \[one’s
+  state/progress\].
+- *nilaiyAy nadaiyAy* – Explains sthAvara \[plants, stationary\] and
+  jangama \[animals, mobile\]. Also explains existence and movements
+  \[of previously explained aspects\]. You are causing sorrows in this
+  manner!
+- *ivai enna suNdAyangaLE* – This is enjoyable sport for you. But this
+  is causing sorrow for us.
+</details>
 </details>
 </details>

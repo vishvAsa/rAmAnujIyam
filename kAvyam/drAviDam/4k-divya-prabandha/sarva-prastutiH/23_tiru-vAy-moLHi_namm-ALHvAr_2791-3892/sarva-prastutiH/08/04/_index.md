@@ -1,7 +1,6 @@
 +++
 title = "+०४ वार्कडावरुवियानैमामलैयिन्"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
@@ -78,5 +77,62 @@ The reassured Sugrīva, the erstwhile leader of the opposition in the debate tha
 > here.”
 
 While Śrī Rāma quelled the fears of Sugrīva and others in His camp by a mere utterance, as above, Lord Kṛṣṇa set at naught the grim fears of the on-lookers through actual demonstration of His immense strength, making mincemeat of the monstrous wrestlers, set up by Kaṃsa, in no time.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+**Highlights from **[thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)**‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+
+In the fourth decad, previously [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) feared for [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s loneliness, due to his tender nature, and [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) showed those who care for him and his own ability, and pacified AzhwAr; further, he thought “AzhwAr feared in this manner, considering this samsAram being filled with enemies; let me show how I eliminated the enemies and my abilities to create the universe etc” and manifested them in AzhwAr’s divine heart; AzhwAr highlights the following aspects of emperumAn on experiencing his prowess:
+
+1.  his ability to eliminate all enemies 2.  all his activities such as creation etc of the universe 3.  his being the companion when in danger 4.  his amazing activities for the sake of his devotees 5.  his presence in the distinguished special abode apart from the abode
+    where his devotees take shelter under him 6.  his being the benefactor in all manner which is the reason for his
+    being the distinguished refuge 7.  his enjoyable, beautiful form 8.  his being the cause for the creation of the universe etc 9.  his being the antharyAmi of every entity whether the entity is cause
+    or effect 10. his natural lordship which makes him sustain everything
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) meditated upon these aspects, thinks about how such [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is mercifully residing in thiruchengunRUr, having the wealth of the best among the vaidhikas, as his wealth, and becomes joyful in this decad.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+
+Previously – for AzhwAr who feared thinking “sarvESvaran will descend into samsAram holding on to the requests of samsAris and will roam around alone; samsAris too will approach him to have their desires fulfilled but none will know about his greatness and care for him; what is going to happen to him?” emperumAn said “I have devotees who care for me; and moreover, I have the prowess which ensures that I don’t need anyone to care for me” to eliminate AzhwAr’s fear and pacified him by manifesting his forms, and AzhwAr became pacified; in this decad – emperumAn thinks “AzhwAr is filled with love for me, and being bewildered by that love, he will think ‘mukthAthmAs and nithyasUris are not present here, and sages such as sanaka et al will be focussed on noble penance and meditation in their mind; even after taking birth in celestial species, he ended up churning the ocean’ and become fearful. He may again get the same fear” and hence manifested his qualities such as valour, bravery etc and his amazing activities such as creation etc, and his power to uproot any enemy fully, and further showed that there are three thousand brAhmaNas who care for him; AzhwAr observed that and became satisfied, and became pleased as his heart became attached to emperumAn’s beauty.
+
+SrI vibhIshaNAzhwAn came and surrendered to SrI rAma saying as in SrI rAmAyaNam yudhdha kANdam 17.14 “*rAghavam SaraNamgatha:*” (I am surrendered to SrI rAma); at that time, sugrIva mahArAjar became bewildered due to his love towards perumAL (SrI rAma) and thought “if perumAL hears these words, that may lead to undesirable situation” and said to SrI rAma “My lord! vibhIshaNa is the brother of rAvaNa, and is of the demoniac species; he cannot come here”; SrI rAma thinks “he is saying this out of love towards me and if I manifest my prowess he will acquire clarity” and manifested his prowess saying as in SrI rAmAyaNam yudhdha kANdam 18.23 “*piSAchAn dhAnavAn*” (whether they are ghosts or demons, I can kill them at will, with my finger tips); having his fear eliminated, sugrIva mahArAjar said as in SrI rAmAyaNam yudhdha kANdam 18.36 “*kim athra chithram*” (what is great about this? \[Isn’t this natural for you?\]) and became joyful; during the wrestling match between krishNa, balarAma and mushtika, chANUra etc, those who were present there became fearful thinking as in SrI rAmAyaNam yudhdha kANdam 103.5 “*na samam yudhdham ithyAhu:*” (this is not an even battle), krishNa killed the wrestlers in their presence and mercifully eliminated their fear; similarly, emperumAn eliminated AzhwAr’s fear too and thus he became satisfied and joyful thinking “now there is none other than emperumAn who is my dhAraka (sustenance), pOshaka (nutrition) and bhOgya (enjoyment)”; AzhwAr who became fearful previously seeing his beauty, is now feeling satisfied having his heart enjoy that beauty and completes the decad.
+
+Each pAsuram is discussed subsequently.
+
+- [pAsuram
+  1](https://divyaprabandham.koyil.org/index.php/2019/03/thiruvaimozhi-8-4-1-varkada-aruvi/)
+- [pAsuram
+  2](https://divyaprabandham.koyil.org/index.php/2019/03/thiruvaimozhi-8-4-2-engal-sel-sarvu/)
+- [pAsuram
+  3](https://divyaprabandham.koyil.org/index.php/2019/03/thiruvaimozhi-8-4-3-en-amar-peruman/)
+- [pAsuram
+  4](https://divyaprabandham.koyil.org/index.php/2019/03/thiruvaimozhi-8-4-4-piridhillai-enakku/)
+- [pAsuram
+  5](https://divyaprabandham.koyil.org/index.php/2019/03/thiruvaimozhi-8-4-5-alladhor-aranum/)
+- [pAsuram
+  6](https://divyaprabandham.koyil.org/index.php/2019/03/thiruvaimozhi-8-4-6-enakku-nallaranai/)
+- [pAsuram
+  7](https://divyaprabandham.koyil.org/index.php/2019/03/thiruvaimozhi-8-4-7-thiruchchengunruril/)
+- [pAsuram
+  8](https://divyaprabandham.koyil.org/index.php/2019/03/thiruvaimozhi-8-4-8-thigazha-en-sindhaiyul/)
+- [pAsuram
+  9](https://divyaprabandham.koyil.org/index.php/2019/03/thiruvaimozhi-8-4-9-padaippodu-keduppu/)
+- [pAsuram
+  10](https://divyaprabandham.koyil.org/index.php/2019/03/thiruvaimozhi-8-4-10-amarndha-nadhanai/)
+- [pAsuram
+  11](https://divyaprabandham.koyil.org/index.php/2019/03/thiruvaimozhi-8-4-11-thenai-nan-palai/)
 </details>
 </details>

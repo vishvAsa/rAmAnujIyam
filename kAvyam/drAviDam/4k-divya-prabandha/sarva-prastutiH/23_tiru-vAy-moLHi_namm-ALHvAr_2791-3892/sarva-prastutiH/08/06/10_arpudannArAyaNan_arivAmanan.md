@@ -1,7 +1,6 @@
 +++
 title = "१० अर्पुदन्नारायणन् अरिवामनन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६२७ - १०</summary>
 
 अर्पुदन्नारायणन् अरिवामनन्  
@@ -158,5 +157,94 @@ Chanting the Vedas four, for ever and aloud.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 In order to gain access to the Āḻvār, the Lord came down to Tirukkaṭittāṉam and stood there. Once He got on to His destination, the Āḻvār’s heart-centre, He would stay there only all the time.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the tenth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Until he attained me, he mercifully remained in thirukkadiththAnam; once he united with me, he is standing and sitting in my heart”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+aRpudhan – being with (enjoyable) amazing activities  
+nArAyaNan – having the relationship (matching that)  
+ari – being the one who eliminates the hurdles to experience him  
+vAmanan – one who comes as a seeker and gives enjoyment  
+mEvi – fitting well  
+iruppadhu – residing  
+en – my  
+nenjagam – in heart;  
+niRpadhu – (coming as a part of that and) standing  
+nal pugazh – having the greatness of being ananya prayOjana (not seeking any other benefits)  
+vEdhiyar – vaidhikas (followers of vEdhas)  
+nAl – four  
+maRai – vEdhams  
+ninRu – stand  
+adhir – chanting loudly  
+kaRpagam – filled with kalpaka (celestial wish fulfilling) trees  
+sOlai – having garden  
+thirukkadiththAnam – thirukkadiththAnam
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is with (enjoyable) amazing activities, who is having the apt relationship, who is the one who eliminates the hurdles to experience him, and who is the one who comes as a seeker and gives enjoyment, is residing in my heart, fitting well there; he is standing in thirukkadiththAnam which is having garden filled with kalpaka trees and vaidhikas who are having the greatness of being ananya prayOjana and who stand and chant four vEdhams loudly.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *nArAyaNan* – vathsala (one with motherly forbearance) who will not
+  give up his belongings
+  \[[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  is related to everyone, is the support for everyone and is the
+  antharyAmi of everyone – this is indicated by the name nArAyaNa\].
+- *ari* – one who is capable of eliminating the hurdles.
+- *vAmanan* – one who will minimize himself to fulfil all the desires of
+  his devotees.
+- *aRpudhan* – due to these aspects, he is amazing.
+- *nal pugazh …* – First explanation –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is standing
+  in thirukkadiththAnam which is having kalpaka tree forest which
+  resounds with the four vEdhams chanted by vaidhikas who are ananya
+  prayOjanas, and further, he is seated in my heart; alternative
+  explanation –
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  is nArAyaNan, ari, vAmanan and aRpudhan who is from
+  thirukkadiththAnam, is standing and fittingly residing in my heart.
+</details>
 </details>
 </details>

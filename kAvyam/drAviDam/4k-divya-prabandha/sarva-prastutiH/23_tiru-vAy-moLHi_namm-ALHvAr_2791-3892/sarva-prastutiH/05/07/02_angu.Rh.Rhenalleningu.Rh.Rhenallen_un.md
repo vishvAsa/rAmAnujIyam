@@ -1,7 +1,6 @@
 +++
 title = "०२ अङ्गुऱ्ऱेनल्लेनिङ्गुऱ्ऱेनल्लेन् उन्नैक्काणुमवाविल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३०० - ०२</summary>
 
 अङ्गुऱ्ऱे ऩल्ले ऩिङ्गुऱ्ऱे ऩल्लेऩ्  
@@ -192,5 +191,249 @@ The Āḻvār submits that he does not belong to the happy band of denizens in t
 580
 
 ता॥ अल्लि निन्न स्थानवाद प्रात्यभूमियन्नू नानु सेरिदवनल्ल; इल्लि नन्न स्थानवाद ई प्रदेशदल्लि इरुववनू अल्ल. निन्नन्नु काण बेकॆम्ब आशासमुद्रदल्लि मग्ननागि, नानु ऎल्लि इरुववनागियू इल्ल. लङ्काध्वंसकनाद स्वामिये ! चन्द्रसङ्गि मणि सौधोपेतवाद श्री वरमब्बलनगरदल्लि नित्यवासमाडुव शङ्खचक्रधरनाद स्वामिये! अनन्यशरणनाद नन्न विषयदल्लि नीनु कृपॆमाडु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the second pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “If there are hurdles in attaining your divine feet, you have to remove those yourself and protect me out of your own mercy”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Second pAsuram. [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) says “Just by saying ‘ARREn’, what will you get? Hurdles still exist”; AzhwAr says “As you eliminated the hurdles for sIthAp pirAtti, you should mercifully eliminate my hurdles too”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+anguRREn – entered into your apt abode, having you as ready means  
+allEn – I have not
+
+(being desireless thinking “One who does not have any upAyam (means), should remain patient”)  
+inguRREn – remaining patiently where I am now  
+allEn – I am not;  
+unnai – you (who are infinitely enjoyable)  
+kANum – to enjoy  
+avAvil – due to love  
+vIzhndhu – being captivated  
+nAn – I (who am grieving)  
+enguRREnum – in the state of worldly people too  
+allEn – not present;  
+ilangai – lankA which was a hurdle for your devotee (sIthAp pirAtti)  
+seRRa – destroyed and attained  
+ammAnE – Oh my distinguished lord!
+
+(to help people who are succeeding)  
+thingaL – moon  
+sEr – to reach  
+maNi – abundance of emeralds  
+mAdam – mansions  
+nIdu – rising  
+sirIvaramangala nagar – in SrIvaramangala nagar  
+uRai – residing eternally  
+sangu chakkaraththAy – one who is having special weapons which are both meant to destroy the enemies of the devotees and being enjoyable for the devotees  
+thamiyEnukku – I who am lonely without anyone other than you as companion  
+aruLAy – mercifully bless me
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I have not entered into your apt abode, having you as ready means; I am not remaining patiently where I am now; being captivated in love to enjoy you, I am not present in the state of worldly people too; Oh my distinguished lord who destroyed lankA which was a hurdle for your devotee (sIthAp pirAtti) and attained her! Oh one who is having special weapons which are both meant to destroy the enemies of the devotees and being enjoyable for the devotees and who is residing eternally in SrIvaramangala nagar which has rising mansions which are with abundance of emeralds and reach up to the moon! Mercifully bless me who is lonely without anyone other than you as companion.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *anguRREn allEn* – I am not walking around \[confidently\] in this
+  world as a sidhdha sAdhanan (one who is fully considering
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as
+  the means) just as mukthAthmAs were walking around in this material
+  realm.
+- *inguRREunum allEn* – I am also unlike those people of this realm who
+  are engaged in sAdhanA \[bhakthi yOgam\].
+
+Alternative explanation:
+
+- *anguRREn allEn* – I am not the one who is fully enjoying you and not
+  thinking about the worldly aspects as said in chAndhOgya upanishath
+  8.12.3 “*nOpajanam smaran idham SarIram*”
+  ([AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  will not contemplate about the material body after reaching the
+  spiritual realm).
+- *inguRREn allEn* – I am also not living as said in periya thirumozhi
+  6.2.2 “*maRandhEn unnai munnam*” (I forgot you previously), forgetting
+  you and considering sensual pleasures as the goal as said in periya
+  thirumozhi 1.1.1 “*avar tharum kalaviyE karudhi*” (considering the
+  embrace of woman only). Since
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is protected
+  by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  as said in thiruviruththam 95 “*yAdhAnum paRRi nIngum virdhaththai
+  nalvIdu seyyum*” (emperumAn will relieve jIvAthmA who has vowed to
+  leave emperumAn by pursuing any other materialistic aspects), he would
+  be forgetful of emperumAn.
+- *unnai …* – emperumAn asks “But in future, are you capable of doing
+  anything?”, AzhwAr replies – I have already mentioned to you \[in
+  pAsuram 1\] “*unnai vittu onRum ARRagiRkinRilEn*” (I am unable to
+  sustain myself in separation from you). One who is able to do
+  something will have strength to do so. Having become weakened as a
+  result of the desire to see you, I cannot pursue any other upAyam now.
+  This is the explanation given by pUrvAchAryas.
+
+\[This is explanation given by nampiLLai\]
+
+- *anguRREn allEn* – I am not amidst nithyasUris \[in paramapadham\]
+  being at par with them.
+- *inguRREnum allEn* – I am not just eating, wearing different clothes
+  etc like the samsAris would do.
+- *unnai* … – This being the case, I cannot remain sustaining myself
+  until you come and appear in front of me.
+- *avAvil vIzhndhu nAn* – I have fallen in this ocean of love \[towards
+  you\] and unable to reach the shore as said in periya thirumozhi 4.9.3
+  “*Asai ennum kadalil vIzhndhu angu ayarththOm*” (fallen in the ocean
+  of love and felt helpless).
+- *ilangai seRRa ammAnE* –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) noticed that
+  he has nothing in him, and hence looks up to sIthAp pirAtti who got
+  her desires fulfilled; just as someone who has nothing in his hands,
+  will look up to previously accumulated and available wealth.
+- *ilangai seRRa ammAnE* – Since
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  called as ammAn (swAmy – lord), it is his gain if he delivers AzhwAr.
+  When svarUpam (true nature) shines in oneself, his responsibilities
+  can be pushed to
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
+  and he too has the aptness to eliminate the hurdles and embrace him
+  just as he would do for his divine consorts.
+
+When emperumAn said “Yes I have done all of that. But now, the times have changed. rAmAvathAram is over long ago”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “you have solved that issue as well”.
+
+- *thingaL …* – Unlike the avathArams where you leave at a particular
+  time, are you not permanently residing in SrIvaramangala nagar where
+  gem studded tall mansions reaching up to the moon are present?
+- *thingaL sEr maNimAda nIdu* – The gem studded tall mansions appearing
+  to be rising up to the moon.
+
+When asked “Even if he is present there, does he have the tools \[to eliminate the hurdles\]?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies,
+
+- *sangu chakkaraththAy* – Can we highlight such limitation? He is
+  having a weapon in each of his hands. Does he lack something as it was
+  mentioned in SrI rAmAyaNam yudhdha kANdam 21.22 “*chApamAnaya
+  saumithrE*” (Oh lakshmaNa! bring my bow) \[No, he has all the
+  weapons\]? Do you need to look for someone’s help here \[No\]?
+  Furthermore, do you need the help of any tools \[weapons\] to have
+  your desires fulfilled \[No\]? Why am I still missing out? Is it due
+  to you not being present in close proximity? or due to your not having
+  the ability? or due to not having the weapons? or are those weapons
+  not in your reach?
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) says “Everything is perfect on my side; but you too should not be lacking in anything \[i.e., you too should have the desire to attain me\]”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies,
+
+- *thamiyEnukku* – AzhwAr is saying “there is nothing lacking in me
+  too”. I am unlike the residents of paramapadham who have never
+  separated from you. And I am unlike the residents of this world who
+  have never separated from you. For people of this world, since they
+  have no knowledge about you, they don’t feel the separation from you.
+- *thamiyEnukku* – For me who has no companion other than you. You can
+  discard me only if you consider my natural attachment towards you as
+  my self-effort in pursuing you. Even if you remain the upAyam (means),
+  should there not be someone who accepts you as upAyam \[I am one such
+  qualified person who accepts you as upAyam\]?
+- *thamiyEn* – \[lonely\]
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is
+  differentiating himself from sIthAp pirAtti. There was at least
+  thrijadA who was favourable towards pirAtti. Here AzhwAr is so lonely
+  that he says in [thiruvAimozhi
+  5.1.9](https://divyaprabandham.koyil.org/index.php/2017/05/thiruvaimozhi-5-1-9-avarar-thunai/)
+  “*AvAr Ar thuNai*” (who is my companion?).
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) asks “Alright. What shall I do now?”, AzhwAr says,
+
+- *aruLAyE* – Did your mercy which was shown by you initially and which
+  made me realise my emptiness and your completeness, disappear now? Did
+  you, who bestowed your mercy when I did not ask for back then, do that
+  to create the desire in me \[towards you\] and discard me? Can one
+  person bestow the ruchi (taste) and another person perform the
+  subsequent pursuit \[as you bestowed the taste, you have to make sure
+  that I am delivered too\]? If you cannot show your mercy to me who
+  remains as said in periyAzhwAr thirumozhi 5.4.1 “*ninnaruLE
+  purindhirundhEn*” (I desired for your mercy only), who else are you
+  planning to show it?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Second pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “If there are hurdles in attaining your divine feet, you have to remove those yourself and protect me out of your own mercy”.
+
+*anguRREn allEn inguRREn allEn unnaik kANum avAvil vIzhndhu nAn*  
+*enguRREnum allEn ilangai seRRa ammAnE *  
+*thingaL sEr maNi mAda nIdu sirIvaramangala nagar uRai*  
+*sangu chakkaraththAy thamiyEnukkaruLAyE*
+
+I have not entered into your apt abode, having you as ready means. I am not remaining patiently where I am now. Being captivated in love to enjoy you, I am not present in the state of worldly people too. Oh my distinguished lord who destroyed lankA which was a hurdle for your devotee (sIthAp pirAtti) and attained her! Oh one who is having special weapons which are both meant to destroy the enemies of the devotees and being enjoyable for the devotees and who is residing eternally in SrIvaramangala nagar which has rising mansions which are with abundance of emeralds and reach up to the moon! Mercifully bless me who is lonely without anyone other than you as companion.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+इरण्डाम् पासुरम्। ऎऩ्ऩै एऱ्ऱुक्कॊळ्वदऱ्कुत् तडैगळ् इरुन्दालुम्, अवऱ्ऱै पोक्कक् कूडियवऩ् नीये ऎऩ्बदाल्, ऎऩक्कु क्रुबैबण्णि अरुळ वेण्डुम् ऎऩ्गिऱार्।
+
+*अङ्गुऱ्ऱेऩ् अल्लेऩ् इङ्गुऱ्ऱेऩ् अल्लेऩ् उऩ्ऩैक् काणुम् अवाविल् वीऴ्न्दु नाऩ्*  
+*ऎङ्गुऱ्ऱेऩुम् अल्लेऩ् इलङ्गै सॆऱ्ऱ अम्माऩे *  
+*तिङ्गळ् सेर् मणि माड नीडु सिरीवरमङ्गल नगर् उऱै*  
+*सङ्गु सक्करत्ताय् तमियेऩुक्करुळाये*
+
+उऩ् अरुळाल् उऩ्ऩै अडैन्दु उऩ्ऩिडत्तिलुम् अल्लेऩ्। नी कैक्कॊळ्ळुम् वरै कात्तिरुक्कलाम् ऎऩ्ऱु इङ्गुम् ऎऩ्ऩाल् इरुक्क मुडियविल्लै। मिगवुम् इऩियवऩाऩ उऩ्ऩैक् काणवेण्डुम् ऎऩ्गिऱ आसैयिल् अगप्पट्टु, नाऩ् उलग विषयङ्गळिल् ईडुबट्टिरुक्कुम् निलैयिलुम् इल्लै। इलङ्गैयै अऴित्तु, पिऩ्बु पॆऱ्ऱुक् कॊण्ड स्वामियाय्, सन्द्रऩोडु सेरुम्बडि माणिक्कमयमाऩ माडङ्गळ् वळर्गिऱ सिरीवरमङ्गलनगरिले निरन्दरमाग वाऴ्बवऩाय्, ऎदिरिगळै अऴिक्क उदवुम् तिरुच्चङ्गु तिरुवाऴि आगियवऱ्ऱै उडैयवऩे! उऩ्ऩैत् तविर वेऱु तुणैयिल्लाद ऎऩक्कु नी क्रुबै पण्णि अरुळ वेण्डुम्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**पासुरम् – 2**  
+आऴ्वाररु हेळुत्तारॆ. “ निन्न दिव्य पादकमलवन्नु पडॆयलु तॊंदरॆगळु उंटादरॆ , नीने आ तॊंदरॆगळन्नु निवारिसि, निन्न तन्नदे आद करुणॆयिंद नन्नन्नु रक्षिसु”.  
+  
+***अङ्गुत्तेनल्लेन् इङ्गुत्तेनल्लेन् उन्नै क्काणुम् अवाविल् वीऴ्‍न्दु , नान्  
+ऎङ्गुत्तेनुमल्लेन् इलङ्गै शॆत्त अम्माने  
+तिङ्गळ् शेर् मणिमाड नीडु शिरीवरमङ्गलनहर् उऱै,  
+शङ्गुशक्करत्ताय् तमियेनुक्करुळाये॥***
+
+नानु निन्न लोकवन्नु इन्नू प्रवेशिसिल्ल , नीने ननगॆ सिद्धवागिरुव उपाय. ईग नानु ताळ्मॆयिंद नानिरुवल्लिये उळिदिल्ल. निन्न प्रेमदिंद बंधितनागि निन्नन्नु आनंदिसलु नानु ई जगत्तिन जनगळ नडुवॆयू इल्ल. नन्न अति विशिष्टवाद दैववे, निन्न भक्तळाद सीता पिराट्टियन्नु हॊंदलु तॊंदरॆयागिरुव लंकॆयन्नु नाशपडिसिदॆ. तन्न भक्तरिगॆ कष्टगळन्नु कॊडुव वैरिगळन्नु नाशपडिसलॆंदे इरुव शस्त्रगळु – अवु निन्न भक्तरिगॆ आनंदवन्नु नीडुववु. ऎत्तरवाद कट्टडगळिंद कूडिद , पच्चॆय बण्णद मरकत मणिगळन्नु हेरळवागि हॊंदिरुव , चंद्रनवरॆगू हरडिकॊंडिरुव श्री वरमंगल नगरदल्लि अनंतानंतदवरॆगू नॆलॆसिरुव नन्न स्वामिये ! निन्नन्नु बिट्टु बेरॆ याव जॊतॆगारनू इल्लदिरुव नन्नन्नु करुणॆयिंद हरसु. ऎंदु आऴ्वाररु बेडिकॊळ्ळुत्तारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**रॆंडव पाशुरमु-**  “नी दिव्य चरणालनु पॊंदडंलो अड्डंकुलु एमैना उंटे, नीवे वाटिनि तॊलगिंचि, कृपतो नीवु नन्नु रक्षिंचालि” अनि आळ्वारु तॆलुपुतुन्नारु.
+
+अंगुऱ्ऱेन् अल्लेन् इंगुऱ्ऱेन् अल्लेन् उन्नै क्काणुं अवाविल्‌ वीळ्ळ्‌ंदु नान्  
+ऎंगुऱ्ऱेनुं अल्लेन् इलंरै शॆऱ्ऱ अम्माने  
+तिंगळ्‌ शेर्मणि माड नीडु शिरीवर मंगलनगर्‌ उऱै  
+शंगु शक्करत्ताय्‌ ! तमियेनुक्करुळाये (2)
+
+निन्ने साधनमुगा उंचि श्रेष्ठमैन नी नीलयमुलोकि नेनिंका प्रवेशिंचलेदु.  सहनमुतो ओपिकगा इप्पुडु उन्न चोट नेनु उंडनू लेनु. निन्नु आस्वादिंचिन तरुवात नेनु नी प्रेमलो आकर्षितुडैय्यि, ई प्रापंचिक जनुलु उन्न स्थितिलो कूडा नेनु उंडनू लेनु. सीता पिराट्टिकि अड्डंकि अयिन लंकनु नाशनं चेसि, आमॆनु तिरिगि पॊंदिन ओ ना स्वामी! नी भक्तुल शत्रुवुलनु नाशनमु चेयडानिकि, नी भक्तुलु कूडा आनंदिंचे विशिष्ठमैन आयुधालुन्न ओ ना स्वामि, कॆंपुलतो आकाशमुलो चंद्रुनि ताकेटंत ऎत्तैन भवनालुन्न श्रीवरमंगळ नगर्लो नित्य निवासुडै उन्नवाडा! नी तोडु तप्पा मरे दिक्कु लेनि ऒंटरि नैन नन्नु दयतो आशीर्वदिंचु.
+</details>
 </details>
 </details>

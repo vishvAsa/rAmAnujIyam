@@ -1,7 +1,6 @@
 +++
 title = "०८ तिरुवुरवु किडन्दवाऱुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३३९ - ०८</summary>
 
 तिरुवुरुवु किडन्द वाऱुम् कॊप्पूऴ्च्  
@@ -177,5 +176,120 @@ Do my eyes break; oh, how can this vassal hold up?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār is simply overwhelmed by the Lord’s transcendent glory and, in an unsteady frame of mind charged with great emotion, he is unable to do any sustained thinking, clear and cogent.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the eighth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Everytime I hear your qualities and activities, I am becoming weakened; what shall I do?”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(In the causal ocean)  
+thiru – beautiful  
+uruvu – divine form  
+kidandha ARum – the way he reclines  
+koppUzh – in the navel in such form  
+sem – reddish  
+thAmarai mEl – on lotus flower  
+thisai mugan – four headed brahmA  
+karu uL – inside the womb  
+vIRRu – being seated as the distinguished antharAthmA (super-soul)  
+irundhu – present  
+padaiththitta – (you) created (the universe to make it appear as “brahmA created it”)  
+karumangaLum – activities  
+poru – opponent  
+il – not having  
+un – your  
+thani nAyagam – highlighting your distinct supremacy  
+avai – those  
+kEtkum thORum – every time I hear (through pramANam (authentic texts))  
+en – my  
+nenjam – heart  
+ninRu – remaining focussed  
+nekku – loosened up  
+kaNNIr – tears  
+aruvi – like waterfall  
+sOrum – falling;  
+adiyEn – I (who am totally subservient to you)  
+en – what  
+seygEn – shall do?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The way you are reclining with a beautiful divine form, and how four headed brahmA is seated in the lotus flower which is sprouting from your navel and how you are present inside such brahmA \[having him as the womb\] and created; every time I hear about such activities of yours, who is not having a matching opponent, and those activities which are highlighting your distinct supremacy, my heart remaining focussed, loosens up and tears are falling like waterfall; what shall I do?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *thiru uruvu kidandha ARum* – How he is reclining and resting in the
+  causal ocean with a radiant/attractive form.
+- *koppUzh* … –
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  rested in the causal ocean with the intent to engage in creation and
+  when the time was ripe, he created everything. He himself directly
+  created up to the aNdams (universes) and created brahmA in the lotus
+  in his divine navel, being the support for brahmA and subsequently he
+  had brahmA as his support \[that is, being the antharyAmi, in-dwelling
+  super soul of brahmA\], engaged in variegated creation \[creation of
+  various entities such as celestial beings, humans, animals and plants,
+  land masses, oceans etc\]. All these aspects overwhelm
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/).
+- *thisai mugan karu uL vIRRu irundhu* – Assuming the form of
+  chathurmukha (four-headed) brahmA. As said in vishNu dharmam
+  “*srushtim thatha:karishyAmi thvAmAviSya*” (Oh brahmA! I will enter
+  you and perform creation), and as said in nArAyaNIyam nAmanirvachana
+  adhyAyam “*Ethau dhvau vibhuthaSrEshtau*” (these two namely brahmA and
+  rudhra are best among dhEvathAs), as said in “having this particular
+  throne”
+  \[[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  assumed the form of brahmA to engage in creation\].
+- *vIRRu irundhu* – Being seated manifesting his greatness due to his
+  opulence. Like a precious gem in a golden box.
+- *padaiththitta karumangaLum* – The activities which were done by
+  emperumAn.
+- *poruvil …* – Every time I hear about the activities which reveal the
+  opulence of yours, who are matchless and distinguished, my heart
+  loosens like a mountain loosening and tears flow like waterfall from
+  my eyes.
+- *en seygEn adiyEnE* – Are you letting me, a parathanthran (one who is
+  totally existing for you) to fulfil my own desires? Or can I engage in
+  any other activity to sustain myself? What shall I do?
+</details>
 </details>
 </details>

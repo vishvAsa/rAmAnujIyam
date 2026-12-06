@@ -1,7 +1,6 @@
 +++
 title = "११ कट्टॆऴिल् शोलै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४०८ - ११</summary>
 
 कट्टॆऴिल् सोलैनल् वेङ्गड वाणऩै,  
@@ -205,5 +204,98 @@ The Lord at Tiruvēṅkaṭam is referred to, but once, in this decad, and that 
 देवानां स्वामिभावाद तिसुभगतया लतः कुभात् । प्रादुर्भावै सर्वास्वरनिलयत ना७हं मम७ति चातुरादीनि णाम रति हरिश्‌ भाणीच्छरारिः ॥ 
 (ई षष्टदशकद सारांश) 
 ई आरनॆयदशकदल्लि -श्री शठारिमुनिवररु नायिकावस्थॆयं हॊन्दि, ई नायकियु तन्न नायकनिगोस्कर तन्न कै बळॆयन्नू, शरिरकानियन्नू, गौरवातिशयवन, सुशीलवन्नू, बुद्दिकशल वन्नू, शरीरवन्नू, लावण्यवन्न, सारवन्नू, सुरूपवन्नू, मानवन्नू त्यजिसि सोतु, शिथिलॆयागिद्दाळॆन्दु ई नायकिय तायियु हेळुवन्तॆ वर्णिसि इरुत्तारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who are experts of this decad will enjoy the bliss of *ayarvaRum amarargaL* (residents of parampadham)”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kattu – of abundance  
+ezhil – having beauty  
+sOlai – having garden  
+nal – having the goodness of revealing bhagavAn’s saulabhyam (simplicity) etc  
+vEngadam – for the thiurvEnkata (thirumalA) hill  
+vANanai – chief  
+kattezhil – having beautiful forts  
+then – attractive  
+kurugUr – chief of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org)  
+satakOpan – [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)  
+sol – mercifully spoke  
+kattezhil – having beautifully arranged  
+Ayiraththu – thousand pAsurams  
+ippaththum – this decad  
+vallavar – those who can recite well  
+kattezhil – being bound by the divine will of bhagavAn  
+vAnavar – nithyasUris’  
+bOgam – enjoyment  
+uNbAr – will enjoy.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is the chief of thiurvEnkata hill which is having gardens with abundance of beauty  and having the goodness of revealing bhagavAn’s saulabhyam (simplicity) etc; [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), the chief of the attractive [AzhwArthirunagari](http://azhwarthirunagari.koyil.org) which is having beautiful forts, mercifully spoke about such emperumAn in this decad among the beautifully arranged thousand pAsurams; those who can recite these well will enjoy the enjoyment of nithyasUris who are bound by the divine will of bhagavAn. kattezhil also implies completely beautiful/orderly in all the four lines.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kattezhil* … – kadi is changed to kattu implying fragrant, beautiful
+  garden.
+- *nal vEngadam* – thirumalA which is apt for both SEsha (servitor) and
+  SEshi (lord).
+- *vANanai* – Chief, controller.
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) praised
+  thiruvEngadamudaiyAn only. He himself said in thiruvAimozhi 3.9.1 “*en
+  nAvil in kavi yAn oruvarkkum kodukkilEn*” (The songs from my tongue
+  will not be submitted to anyone other than SrInivAsa).
+- *kattezhil then kurugUr* – kattu – araN – fort. Fortified
+  [AzhwArthirunagari](http://azhwarthirunagari.koyil.org).
+- *kattezhil Ayiram* – kattu – thodai – poetic rule. Having poetic
+  beauty.
+- *kattezhil vAnavar* – (The great) nithyasUris who are fully in the
+  mode of goodness. “kattezhil” can also be an attribute for bhOgam
+  (enjoyment). In the samsAram (material realm), due to being bound by
+  karma, all enjoyment will be both insignificant and temporary.  In
+  paramapadham, since they match the nature of AthmA and bhagavAn, they
+  will be abundant and eternal.
+
+In all the four lines, kattu could mean “completeness”. thirumalA which is the ultimate abode for his simplicity, is the place for surrendering unto him; paramapadham which is the ultimate abode for his supremacy, is the place for enjoyment; thiruvEngadam is said as in thiruvAimozhi 9.3.8 “*onRiyAkkai pugAmai uyyak koLvAn ninRa thiruvEngadam*” (thirumalA is the abode of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who does not let us get a materialistic birth and will uplift us).
+</details>
 </details>
 </details>

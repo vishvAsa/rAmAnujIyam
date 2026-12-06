@@ -205,4 +205,112 @@ sAkShAt svAmi brings out another aspect of BhagavAn’s dedication for the prote
 
 shrI UV has suggested an alternate pATham for svAmi deshikan’s description of the guNam for this pAsuram – dAne dattAvadhAnam – He who devotes great attention to giving or bestowing His blessings to the devotees. Beyond giving this alternate pATham, he does not discuss the reason for his alternate choice. One wonders whether the motivation for the alternate pATham is sAkShAt svAmi’s interpretation given above for the word 'vaLLal' from the pAsuram, with its emphasis on BhagavAn giving His own AtmA for the protection of all.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the seventh pAsuram – [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother speaks about her daughter’s exhaustion and how [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) showed his qualities and cheated her.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother quotes her daughter saying “Oh one who is readily available to help those who request such help!”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Seventh pAsuram – [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says “By showing his qualities, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) cheated my daughter who conceals her heart from everyone and made her call out for him loudly”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ena kaLvi – she who has deceit (of concealing the changes of her heart)  
+thAn patta – the acts of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) which trapped her  
+vanjanai – the deceptive actions  
+uL uL – that which is staying inside the heart  
+Avi – in-dwelling soul (which cannot be dried)  
+ularndhu ularndhu – became very dry  
+ena – for me to whom you have given yourself fully  
+vaLLalE – Oh most generous person!  
+kaNNanE – Oh [krishNa](http://acharyas.koyil.org/index.php/sriman-narayanan/) (who is epitome of easily accessibility)  
+ennum – says  
+pinnum – further  
+veLLa nIr – (to readily incarnate) in the ocean filled with water  
+kidandhAy – Oh one who rested!  
+ennum – says
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) who is deceptive in hiding the acts of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) which trapped her through his deceitful actions and her [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) which resides inside her heart became very dry; she calls out “Oh most generous person who has given yourself fully to me! Oh krishNa who is epitome of easily accessibility” and further says “Oh one who rested in the ocean filled with water”. She is saying that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s bed (where he is resting) belongs to her (as his beloved).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *uLLuL Avi* – AtmA which bears/holds the heart which is an internal
+  part; Such
+  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  ([parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/))
+  dried up like a leaf in separation from
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/). It
+  is said in [bhagavath gIthA](http://githa.koyil.org/) 2.24
+  “*achchEdhyOyam adhAhyOyam aklEdhya: aSOshya Eva cha*” (AthmA cannot
+  be cut, cannot be burnt, cannot be soaked in water, cannot be dried) –
+  parAnkuSa nAyaki says that even such quality of AthmA is lost (since
+  she (herself) has dried up in separation). Does it mean that her body
+  dried first and then her soul dried later? No – since this is based on
+  intrinsic love for
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and
+  separation from him, first AthmA became dry which reflected in her
+  body later.
+
+Like a thirsty person, swallows camphor block to quench the thirst ([parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/), speaks about [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s qualities to subdue her suffering),
+
+- *ena vaLLalE kaNNanE ennum* – She says “in such condition, you
+  ([krishNa](http://acharyas.koyil.org/index.php/sriman-narayanan/)) who
+  will present yourself at my disposal (since krishNa presented himself
+  to the cowherd boys and girls)”.
+- *pinnum veLLa nIrk kidandhAy ennum* – Further, as said  in SrI vishNu
+  dharmam 40th adhyAyam “…*thApArthO jalaSAyanam…*” (those who are
+  trapped in difficulties, will be relieved from miseries by meditating
+  upon kshIrAbdhi nAthan – one who is resting in the ocean) – you have
+  arrived and mercifully rested in kshIrAbdhi to help me. This posture
+  makes her think that they are in bed together (out of great
+  attachment).
+- *ena kaLvi* – She is going through much distress by hiding what is
+  happening in her heart!
+- *thAn patta* – One who said in SrI rAmAyaNam sundhara kANdam 66.10
+  “*na jIvEyam kshaNamapi*” (I cannot even survive for a moment in
+  separation from sIthA) is without any emotional change and she
+  ([parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/))
+  has become so emotionally affected!
+- *vanjanai* – Big army (kaurava army) loses to small army (pANdava
+  army) by mischief only. Just like he (krishNa) changed day into night,
+  declared “I won’t touch any weapons” and used it (during mahAbhAratha
+  battle), here he deceived parAnkuSa nAyaki.
+</details>
+</details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०२ आरुमलैक्कु ऎदिर्न्दोडुमॊलि"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४८७ - ०२</summary>
 
 आरुमलैक्कु ऎदिर्न्दोडुमॊलि अर  
@@ -169,5 +168,161 @@ TI
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 When the momentous churning of the Milk-ocean took place, so great was the upheaval of the ocean that the rivers bound for the ocean were repulsed so fast that they had to swirl back to the mountains whence they sprang. And then, there was the mighty serpent, Vāsukī functioning as the rope churning the great mountain, making all the noise that the tremendous friction could produce; and to cap it all was the roaring of the oceanic water whirling with great momentum. What an astounding scene indeed! It is even more astonishing that the Āḻvār could visualise it in such graphic details at this distance of time. As already mentioned elsewhere, the Lord assumed multifarious roles in this breath-taking project.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the second pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is enjoying [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s act of churning the ocean.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+appan – sarvESvara, the great benefactor
+
+(for the dhEvas)  
+sARu – great festivity  
+pada – to occur
+
+(churned the ocean)  
+amudham – amrutha (nectar)  
+koNda – obtained  
+nAnRu – day
+
+(due to the pace of churning)  
+ARu – rivers  
+malaikku – towards the mountain (which is the origin for them)  
+edhirndhu – in the opposite direction  
+Odum – flowing  
+oli – sound  
+aravu – vAsuki, the serpent, its  
+URu – body  
+sulAy – coiled  
+malai – on manthara (a celestial mountain)  
+thEykkum – rubbing  
+oli – sound
+
+(due to the churning)  
+kadal – ocean  
+mARu – turning around  
+suzhanRu – whirling  
+azhaikkinRa – calling  
+oli – sound (occurred)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+On that day when sarvESvara, the great benefactor, caused great festivity for the dhEvas and obtained the nectar, the following sounds occurred – a) the sound of rivers flowing in the opposite direction towards the mountain, b) the sound of the rubbing of the body of vAsuki, the serpent, which is coiled around the manthara mountain and c) the sound of the calling \[noise\] of the ocean turning around and whirling.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *ARu malaikku edhirndhu Odum oli* – As the mountain *manthara* was
+  anchored into the ocean, the ocean became agitated, the mountain went
+  in deep and a pit was created; water, will naturally flow towards the
+  lower regions.
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is hearing
+  the sound of the rivers flowing in the opposite direction, towards the
+  mountain.
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  blessed [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) with
+  divine knowledge so that AzhwAr sees everything from past, present and
+  future, in front of his eyes.
+- *aravu URu sulAy malai thEykkum oli* – URu – body. sulAy – coiling.
+  The sound which arises when the body of vAsuki was engaged in
+  churning.
+- *kadal mARu suzhanRu azhaikkinRa oli* – When *manthara* mountain was
+  anchored and churned, the bottom of the ocean came up and the top of
+  the ocean went down. This sound of the waves smashing at each other
+  was like a battle between bulls.
+- *appan* – benefactor.
+- *sARu pada* – The nectar which came out of the ocean, to make the
+  water as residue.  Alternative explanation – sARu means uthsavam
+  (festival). Saying “the bring in festivity in the dhEvas camp”.
+  Implying that the as nectar touched the water, and festivities
+  occurred.
+- *amudham koNda ARE* – All of these occurred during the churning \[of
+  the ocean\] for nectar.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Second pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is enjoying [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s act of churning the ocean.
+
+*ARu malaikku edhirndhOdum oli ara*  
+*vURusulAy malai thEykkum oli kadal*  
+*mARu suzhanRu azhaikkinRa oli appan*  
+*sARu pada amudham koNda nAnRE*
+
+On that day when sarvESvara, the great benefactor, caused great festivity for the dhEvas and obtained the nectar, the following sounds occurred – a) the sound of rivers flowing in the opposite direction towards the mountain, b) the sound of the rubbing of the body of vAsuki, the serpent, which is coiled around the manthara mountain and c) the sound of the calling \[noise\] of the ocean turning around and whirling.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+इरण्डाम् पासुरम्। ऎम्बॆरुमाऩ् अम्रुदत्तैक् कडैन्दॆडुत्त सरित्रत्तै निऩैत्तुप्पार्त्तु आऩन्दम् अडैगिऱार् आऴ्वार्।
+
+*आऱु मलैक्कु ऎदिर्न्दोडुम् ऒलि अर*  
+*वूऱुसुलाय् मलै तेय्क्कुम् ऒलि कडल्*  
+*माऱु सुऴऩ्ऱु अऴैक्किऩ्ऱ ऒलि अप्पऩ्*  
+*साऱु पड अमुदम् कॊण्ड नाऩ्ऱे*
+
+पॆरिय उबगारगऩाऩ सर्वेच्वरऩ् तेवर्गळुक्कु महोत्सवम् उण्डाम्बडि अम्रुदत्तैक् कॊण्ड नाळऩ्ऱु, कडलैक् कडैन्द वेगत्तिल् आऱुगळ् तङ्गळ् पिऱप्पिडमाऩ मलैयै नोक्कि ऎदिर्प्पक्कम् ओडुगिऱ ऒलियुम्, वासुगि ऎऩ्गिऱ पाम्बिऩ् उडम्बैच् चुऱ्ऱि मन्दर मलैयिले तेय्क्कुम् ऒलियुम् कडल् इडम् वलमाग माऱिच् चुऴऩ्ऱु अऴैक्किऩ्ऱ ऒलियुम् केट्टऩ।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+पासुरम् 2:  
+आळ्वाररु ऎंपॆरुमानर समुद्र मथनद क्रियॆयन्नु आनंदिसुत्तारॆ.  
+***आऱु मलैक्कॆदिर्न्दु ओडुम् ऒलि, अर  
+ऊऱु शुलाय् मलै तेय्‍क्कुम् ऒलि, कडल्  
+माऱु शुऴन् अऴैक्किन्‍ऱ ऒलि, अप्पन्  
+शाऱुपड अमुदम् कॊण्ड नान्‍ऱे॥***  
+श्रेष्ठ पोषकनाद सर्वेश्वरनु , देवतॆगळिगॆ अमृतवन्नु दॊरकिसि कॊट्टाग, ई रीतिय शब्दगळु केळिसिदवु. अ) नदिगळु पर्वतद विरुद्ध दिक्किनल्लि मेलॆ हत्तुव शब्द. आ) मंदर पर्वतद सुत्तलू सुत्तिकॊंडिरुव वासुकि सर्पद देहवु उज्जुव शब्द. इ) समुद्रवु सुरुळियागि सुळि एर्पट्टु करॆयुव शब्द.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**रॆंडव पाशुरमु- ** भगवानुडु समुद्र मथनमु चेयु आ दिव्य लीलनि आळ्वारु ध्यानिस्तू अनुभविस्तुन्नारु.
+
+आऱु मलैक्कु ऎदिर् र्दोडुं ऒलि अर  
+वूऱु शुलाय् मलै तेय् क्कुं ऒलि कडल्‌  
+माऱु शुळन्ऱु अळैक्किन्ऱ ऒलि  अप्पन्‌  
+शाऱु पड अमुदं कॊंड नान्ऱे
+
+आ रोजुन, गॊप्प महोपकारि अयिन सर्वेश्वरुडु अमृतान्नि चिक्किंचुकॊनि, देवतलकु गॊप्प संबरान्नि कलिगिंचारु. आ शुभ दिनमुन अनेक ध्वनुलु घोषिंचायि – 1. नदुलु विपरीत दिशलो पर्वताल वैपु प्रवहिंचे शब्दं, 2. मंदर पर्वतानिकि चुट्टुकॊनि उन्न वासुकि सर्पमु यॊक्क शरीर रापिडि ध्वनि, 3. मथन समयमुलो गिरगिरा चिलकबडुतुन्न समुद्र ध्वनि.
+</details>
 </details>
 </details>

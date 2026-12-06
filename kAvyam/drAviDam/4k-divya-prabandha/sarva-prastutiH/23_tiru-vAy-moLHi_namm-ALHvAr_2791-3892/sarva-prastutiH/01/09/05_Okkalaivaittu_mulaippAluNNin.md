@@ -279,4 +279,122 @@ okkalai vaittu mulaip pAl uN enRu tandiDa vA'ngi Sekka'nceka enRu avaL pAl uyir 
 
 svAmi DeSikan describes AzhvAr's union with BhagavAn in this pASuram with the words 'citte klRpta praveSam', according to most pATham-s. The meaning is "He who has successfully entered into the heart". 'ne'nju' normally means 'mind, thought', etc. However, since AzhvAr is describing his external union with PerumAL in these pASuram-s, the word is interpreted as 'chest' by AcArya-s. SrI UV suggests the alternate pATham 'citta sthAna pravishTam' - [[P225]] He who has entered the 'place' of the heart - namely, the chest. (ne'nju - mind, heart, chest) - en ne'njil uLAnE.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “ISvara who is the creator of even brahmA, rudhran et al, removed my obstacles and entered my heart”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains “krishNa who is greater than all, who is eliminator of obstacles became contained within my heart”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nakka pirAnOdu – one who wears AkAsam (space/ether) as clothes (i.e., nagna – being naked), who is popularly known as Isvara  
+ayanum – brahmA who is popularly known as aja (unborn) since he is not born from a woman’s uterus (he was directly born from [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) out of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s will/desire)  
+indhiranum – indhra who considers himself as the most wealthy entity  
+mudhalAgavum – and all such beings  
+okka – at once  
+thORRiya – created  
+ISanum – being the [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)  
+okkalai vaiththu – (during krishNAvathAram) placing him on her hip (like mother yasOdhA does)  
+mulaip pAl uN enRu – (with loving intentions) saying drink my breast-milk  
+thandhida – (exclusively) gave  
+vAngi – (without any doubt) accepting it  
+sekkam – the thought of killing krishNa  
+sega – to be destroyed (within her, without anyone else knowing)  
+anRu – that day (when she came to kill him)  
+avaL pAl – in her  
+uyir – vital-air  
+sega – to be finished  
+uNda – consumed (the milk she gave)  
+perumAn – sarvAdhika (who is greater than all and who retained himself as the master of the universe)  
+mAyan – most amazing person  
+en – my  
+nenjin uLAn – became contained in my heart (which is a part in my body
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+sarvESvaran who is the creator of rudhra, brahmA, indhra and all beings, when appeared as krishNa, pUthanA (the demon) picked him up like mother yasOdhA would do and placed him on her hip. She then fed krishNa her \[poisonous\] breast-milk that was kept exclusively for him and emperumAn accepted it without any doubt. He consumed the vital-air of pUthanA while accepting the milk and destroyed her thought of killing krishNa along with her (without anyone knowing about that). Such most amazing emperumAn entered my heart and became contained in there.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *okkalai vaiththu* – Placing krishNa on her hip, just like the most
+  loving yasOdhA does.
+- *mulaip pAl uN enRu* – saying forcefully “I am having pain in my
+  breasts since you have not consumed the milk. So, please drink now”.
+- *thandhida* – as she gave – This is similar to what was said by
+  sugrIva on seeing vibhIshaNa with his assistants in srI rAmAyaNam
+  yudhdha kANdam 17.5 “*asmAn hanthum*” (to kill us),
+  [AzhwAr](http://srunu) for a moment feels that pUthanA is trying kill
+  AzhwAr (by taking the life of krishNa). It also simply means, she
+  gave.
+- *sekkam sega* – 3 explanations:
+  - sekkam means death. The death she desired for krishNa, occurred to
+    her.
+  - sekkam means red – which indicates anger. The anger she had on
+    krishNa that turned towards her. [thirumangai
+    AzhwAr](http://acharyas.koyil.org/index.php/thirumangai-azhwar/) too
+    used red to indicate anger in periya thirumozhi 8.6.6 “*ilangai
+    senthI uNNach chivandhu*“.
+  - sekkam also means lips. “sekkam sega” means “lips turning red”.
+    Smiling with his lips showing gratitude towards pUthanA for her act
+    of nursing him.
+- *anRu* – That day when she planned to destroy the universe \[if
+  krishNa is killed, the whole universe will cease to exist\]. That day
+  when pUthanA came to destroy krishNa in a secluded place.
+- *avaL pAl uyir* – her vital-force that clings on to her deplorable
+  body.
+- *sega* – to destroy that.
+- “*avaL pAl uyir sega*” is also explained as “Her milk, life (both)
+  destroyed”. In periya thirumozhi, it is said “*mulai Udu uyirai vAngi
+  uNda vAyAn*” (one who consumed the breast and her life) – here breast
+  indicates breast-milk. “*mulai uNdAn*” (he ate the breast) means
+  “*mulaippAl uNdAn*” (he ate the breast-milk).
+- *uNda perumAn* – by consuming the breast-milk and destroying pUthanA,
+  he (himself) gave the master for the universe.
+- *nakka pirAn …* – rudhra who is popularly known to be favourable
+  towards his devotees, his father chathurmuka brahmA (4 headed brahmA),
+  indhra who is closer to us in proximity (in comparison with brahmA)
+  and all those beings who are present in this side (material realm)
+  etc., are consumed at once like easily destroyable mosquitoes.
+- *mAyan* –  one who is capable of entering into the universe which was
+  created by him.
+- *en nenjinil uLAnE* – arrived into a (special) part (heart) of my
+  body.
+</details>
+</details>
 </details>

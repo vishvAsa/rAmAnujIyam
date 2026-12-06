@@ -1,7 +1,6 @@
 +++
 title = "०३ पावियल् वेद"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१३६ - ०३</summary>
 
 पावियल् वचेतनऩ् मालै पलगॊण्डु,  
@@ -203,5 +202,133 @@ Like unto many a garland exquisite.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Nāyakī covets the tuḷaci, worn at the feet of the Lord, when He spanned the Universe long, long ago and the great Sages and Devas worshipped Him with beautiful garlands, namely, the sweet metrical compositions of the Vedas. The Mother is indeed surprised that her lovely daughter of ravishing beauty, the garland coveted by the Lord Hīmself, should cover yet another garland.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In third pAsuram – mother says “My daughter ([parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)) desires for the thiruththuzhAy (thuLasi) from the divine feet of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who divinely measured the worlds”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, mother says “My daughter calls out for the thiruththuzhAy from the divine feet of thrivikrama who is glorified by all worlds”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Third pAsuram. mother says “My daughter is saying – What is the impediment in getting that which is held by the one who helped the whole world instead of the one who helped just a town?”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+pA – in chandhas (poetic meter)  
+iyal – existing  
+vEdham – vEdha sUkthams (sacred hymns)  
+nal – divinely  
+pal – many  
+mAlai – garlands  
+koNdu – having  
+dhEvargaL – dhEvas  
+mA munivar – eminent sages like sanaka et al  
+iRainja – to be worshipped  
+ninRa – (measured the world and) stood  
+chE adi mEl – on the reddish divine feet  
+aNi – adorned (by them)  
+sem – reddish  
+pon – desirable like gold  
+thuzhAyenRE -only that thiruththuzhAy (thuLasi)  
+kUvum – she is calling out;  
+kOL vinaiyAttiyEn – I have very strong/well-known sins, my  
+kOdhai – flower garland like daughter, or daughter who is wearing a flower garland.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) (measured the world and) stood to be worshipped by dhEvas and eminent sages like sanaka et al, who are having vEdha sUkthams which are existing in chandhas, with many divine garlands; I, a great sinner, have a daughter who is herself \[tender like\] a flower garland, and who is calling out only for the thiruththuzhAy which is desirable like reddish gold and is adorned on the reddish divine feet of such emperumAn.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *pA iyal vEdham* – vEdham which is composed of hymns.
+  \[Alternatively\] vEdham which is spoken with poetic meter, i.e.,
+  vEdham which has different meters such as anushtup, thrishtup,
+  bruhathI etc. \[depending on the number of words in a line\]
+- *nal mAlai* – with the best garlands among such vEdham – that is with
+  SrI purusha sUktham etc. \[Why specifically hymns from vEdham?\]
+  Though bhagavAn is glorified in other places too, since his nature and
+  qualities are clearly revealed in vEdham, using \[such vEdham which
+  says\] katavalli upanishath 1.2.15 “*sarvE vEdhA yath
+  padhamAmananthi*” (the vEdhams which speak about the nature of
+  paramAthmA who is the ultimate goal) and in [Sri bhagavath
+  gIthA](http://githa.koyil.org/) 15.15 “*vEdhaiScha sarvair ahamEva
+  vEdhya:*” (I am the object of knowledge in all vEdhams).
+  Alternatively, reading vEdham and nanmAlai separately, it is explained
+  as – with vEdham which speaks about worship of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and
+  SrI purusha sUktham which speaks about his nithya vibhUthi and leelA
+  vibhUthi.
+- *dhEvargaL mA munivar iRainja ninRa* – emperumAn standing as the
+  refuge, after divinely measuring the world, to be worshipped by dhEvas
+  (celestial beings) and sages like sanaka et al as said in SrIvishNu
+  dharmam “*sankaissurANAm*” (When thrivikram measured the world with
+  his foot, he was worshipped by dhEvas, humans and other celestial
+  beings).
+- *sEvadi* – as said in thiruvAsiriyam 5 “*mA mudhal adip pOdhu onRu
+  kavizhththalarththi*” (a great lotus flower, placed in an upside-down
+  posture), when the divine foot appears like a flower on the head,
+  AzhwAr lifts his head and sees the enjoyable reddish colour of the
+  foot. It is the rAgam (redness indicates attachment) in the
+  beginning/feet which changed [parAnkuSa
+  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) to be in her
+  current situation. Alternatively – it is explained as feet with sevvai
+  (Arjava – honesty). Honesty for the foot is being neutral towards
+  devotees and others and touching all as said in mUnRAm thirvanthAdhi
+  88 “*podhu ninRa ponnam kazhal*” (the attractive, beautiful divine
+  feet which are common for everyone). The Arjavam (honesty) of his
+  divine feet makes everyone engage in them as said in
+  thirunedunthANdagam 1 “*thaLir puraiyum thiruvadi en thalai mElavE*”
+  (His blossoming divine feet are on my head).
+- *sEvadi mElaNi sem pon thuzhAy* – She was calling out for the
+  gold-like attractive thiruththuzhAy (thuLasi) on such divine feet.
+- *enRE kUvumAl* – Even if she was given the garland which he wore on
+  his shoulders, she would not accept. Al – exclamation, additional word
+  for poetic sound.
+- *kOL vinaiyAttiyEn* – I who have sins which will finish me surely.
+  Alternatively – kOl – strong. Sins which can only be exhausted by
+  experiencing the results \[of such strong\] sins.
+- *kOdhaiyE* – \[kOdhai means flower garland, lock \[hair\] and a girl
+  who is wearing garland\] Four explanations – 1) She, who will torment
+  those who see her garland and lock, is herself being tormented now! 2)
+  She who is having such lock is desiring for another garland \[that is
+  worn by
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\]. 3)
+  She herself, being a garland on \[emperumAn’s\] chest, is desiring for
+  another garland! 4) emperumAn is crazy about the garland on his chest
+  and she is crazy on such emperumAn.
+</details>
 </details>
 </details>

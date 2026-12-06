@@ -1,7 +1,6 @@
 +++
 title = "०६ नन्राय्ञानङ्कडन्दुपोय् नल्लिन्दिरियमॆल्लामीर्त्तु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६४५ - ०६</summary>
 
 नन्राय्ञानङ्कडन्दुपोय् नल्लिन्दिरियमॆल्लामीर्त्तु  
@@ -161,5 +160,144 @@ There and there lies the realisation of the soul from bondage freed.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār sets out here the enormous effort needed for the perception of one’s soul, dissociated from its material moorings, through the Yogic practices, aimed at the conquest of the senses etc. The practicant has to discern, first of all, the soul as a separate entity, apart from the inert natter with which it is intricately wound up, like oil in seeds, fire in wood etc. The next step will be to get oneself weaned away from the sensual pleasures, the Prakṛti or matter-oriented desires, which are little better than one aspiring for a rich harvest in a vast desert area, a huge waste land, non-cultivable and, therefore, lying fallow. Even after giving up the inert matter as unavailing, the acts giving rise to the fruits, know as ‘Puṇya’ and ‘Papa’ will get one stuck up in worldly life. Therefore, these should also be given up with no chance of their revival, by striking at the roots and cutting out the age-long propensities and the odours driven underground. The soul, thus released from bondage, could, unless the practicant was short-sighted, merely looking upon such emancipation as the final goal, be steeped in the eternal service of the Lord without let or hindrance, the destined goal. The other alternative will be to get lost in self-enjoyment, the disembodied soul enjoying itself, without turning its attention on the service of the Lord. Of course, this alternative which the Āḻvār has elsewhere, in this hymnal, referred to as a great disaster, is indeed farthest from his mind.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the sixth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “In yOga SAsthram, overcoming the senses etc are highlighted as a means for realising [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/); through that, with great difficulty, one can realise the AthmA which is free from matter”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nanRu Ay – having purity (of being free from attachment towards materialistic objects)  
+gyAnam – knowledge (which relates to such matters)  
+kadandhu – escaping  
+pOy – moving away (far from them)  
+nal – having goodness (of engaging him with such worldly knowledge \[and eventually leading to spiritual matters\])  
+indhiriyam – senses  
+ellAm – all  
+Irththu – eliminate  
+onRAyk kidandha – being together with chEthana (to be unable to distinguish from each other as said in “*thilathailavath dhAruvahnivath*” \[like oil present inside sesame seed and fire present inside firewood\])  
+arum – unfathomable  
+peru – being unlimited (as said in “*ananthasya na thasyAntha: sankyAnam vApi vidhyathE*“)  
+ulappil pAzh – being countless  
+pAzh adhanai – prakruthi thathvam (primordial matter)
+
+(as being completely outside to [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/))  
+uNarndhu uNarndhu – knowing well repeatedly (through SravaNam (hearing), mananam (meditation) etc)  
+senRu – going  
+angu – in that AthmA related matters  
+inbath thunbangaL – joy and sorrow (which are resulting from previous virtues and vices)  
+seRRuk kaLaindhu – eliminating along with the cause  
+pasai – attachment (in those matters such as vAsanA (impressions), ruchi (taste))  
+aRRAl – when eliminated  
+anRE – on that day  
+appOdhE – at that moment  
+vIdu – will be freed (from all defects of this samsAram);  
+adhuvE – that is  
+vIdu – AthmAnubhava mOksham (liberation of enjoying the self);  
+vIdAmE – [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) being prakAra to [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) and being distinguished, it is reasonable to say that this self enjoyment is also part of the goal.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+If those who are pure, escape worldly knowledge and move away, eliminating all of the good senses \[attachment to sense organs\], knowing well repeatedly about the unfathomable, unlimited, variegated \[countless\] prarkuthi (primordial matter) which is being together with chEthana, go in to those [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) related matters and eliminate joy and sorrow, along with their cause, and eliminate the attachment towards them, on that day, at that moment itself they will be freed; that is AthmAnubhava mOksham; AthmA being prakAra to bhagavAn and being distinguished, it is reasonable to say that this self enjoyment is also part of the goal.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *nanRAy gyAnam kadandhu pOy* – Having distinguished goodness
+  \[nanRAy\]; since it
+  \[[AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)\]
+  is beyond the comprehensions of the senses, it is repeated here.
+  \[Another explanation\] \[Here, gyAnam is treated as worldly pleasures
+  such as Sabdha etc which are understood by gyAnam\] While the pure
+  AthmA is present, escaping the worldly pleasures. As per “*gyAyatha
+  ithi gyAnam*“, here the worldly pleasures are said as gyAnam; whatever
+  is perceived by gyAnam, is indicated by the word gyAnam here.
+- *nal indiriyam ellAm Irththu* – Even if one escapes the pleasures, the
+  senses which have the ability to reach out to those pleasures, are
+  present; eliminating those senses too.
+- *onRAyk kidandha …* – achith thathvam (prakruthi, the primordial
+  matter) which remains present along with the chEthana, which is
+  difficult to crossover by anyone as said in [SrI bhagavath gIthA
+  7-13](http://githa.koyil.org/index.php/7-13/) “*mama mAyA
+  dhurathyayA*” (it is difficult to crossover my primordial matter),
+  having expansive nature in its mahath (the great element), ahankAram
+  (ego) forms, which facilitates enjoyment and liberation, and which is
+  eternal both in pravAharUpam (continuous existence) and svarUpam (true
+  nature); knowing well that prakruthi remains both in causal and
+  effectual state.
+- *Angu nanRAy senRu* – Instead of focussing on such prakruthi which
+  will cause the attitude of enjoyment, reaching up to the true nature
+  of self.
+- *inbath thunbam …* – Even if one gives it up considering it to be
+  given up, if the puNya and pApa which cause joy and sorrow remain,
+  that will again lead to the same routine; giving them up.
+
+Even if these are given up, if ruchi and vAsanA remain, they will again come up.
+
+- *pasai aRRAl* – if ruchi and vAsanA too are given up.
+- *anRE appOdhE* – On that same day, at that same moment.
+- *vIdu* – The connection with matter and matter related aspects will be
+  eliminated. There is none like prakruthi in shyness and tenderness. It
+  does not care for those who give it up.
+- *adhuvE vIdu* – As said in [thiruvAimozhi
+  1.2.5](https://divyaprabandham.koyil.org/index.php/2015/05/thiruvaimozhi-1-2-5-arrathu-parru/)
+  “*aRRadhu paRRenil uRRadhu vIduyir*” (When attachments towards aspects
+  outside bhagavath vishayam are given up,
+  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  is fit to attain (kaivalya) mOksham), once attachment towards worldly
+  pleasures are eliminated, one will attain Athma prApthi mOksham
+  (liberation of self enjoyment). There is nothing more to be done.
+- *vIdAmE* – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
+  thinks
+  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  to be a prakAram of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and
+  in that manner considers it to be the goal. Even for those who see
+  this self enjoyment and remain at this level without reaching up to
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
+  it remains as an option! – says AzhwAr. Previously AzhwAr laughed at
+  this \[in [thiruvAimozhi
+  4.1](https://divyaprabandham.koyil.org/index.php/2016/11/thiruvaimozhi-4-1-orunayagamay/),
+  as an inferior goal\] since it was considered as the ultimate goal
+  \[by others\], though it is only a small aspect of AzhwAr’s goal \[of
+  eternal enjoyment of emperumAn\].
+</details>
 </details>
 </details>

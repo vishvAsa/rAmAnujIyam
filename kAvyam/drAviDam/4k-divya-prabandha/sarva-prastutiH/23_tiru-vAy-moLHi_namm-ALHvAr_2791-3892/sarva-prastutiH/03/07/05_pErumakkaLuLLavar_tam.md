@@ -1,7 +1,6 @@
 +++
 title = "०५ पॆरुमक्कळुळ्ळवर् तम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०८३ - ०५</summary>
 
 पॆरुमक्क ळुळ्ळवर् तम्बॆरु  
@@ -233,5 +232,167 @@ Are indeed our saviours grand, both here and hereafter.
 \(i\) *Chief of the exaḻted Celestials*: The *Nityasūris* (ever free angels in heaven) stand on a high pedestal of their own and the Lord, as their Chief, is higher than the highest.
 
 \(ii\) The Devas sought from the Lord the ambrosia in order to become deathless. No doubt, the Lord felt very much that the Devas should have been so short-sighted and under-evolved as to seek from Him a mere extract from the ocean instead of straightaway coveting Him, the insatiable Nectar, the inexhaustible fountain of bliss. And yet, it was some consolation for Him that they didn’t seek this favour, inferior though, from any one else. How generous of Him indeed that He took all the trouble to churn the ocean and get them what they wanted! Those that are lost in admiration of the great souls who recognise and adore this act of grace on the part of the Lord, are deemed by the Āḻvār as his benefactors, the masters, who alone can salve him, here and hereafter in this land by keeping him aloof from the Ungodly and, in the yonder heaven, by putting him on to the eternal service of Lord Śrīman Nārāyaṇa.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In fifth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who meditate upon, become emotional and glorify emperumAn who is having the nature of fulfilling the desires of prayOjanAntharaparar (those who worship him with ulterior motives), are the masters who protect us in this world and higher world”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Fifth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “My masters are those who are won over by those who are won over by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s audhAryam (generosity) of fulfilling the desires of prayOjanAntharaparar too”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+peru makkaL uLLavar – for the nithyasUris who have greatness of having parama sAmyApaththi (having similar qualities that are of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s)  
+tham perumAnai – the distinguished emperor  
+amarargatku – for the dhEvas (celestial beings) who desire for immortality  
+arumai ozhiya – eliminating difficulty  
+anRu – previously (when they were cursed by dhurvAsa muni)  
+Ar amudhu Uttiya – feeding them the nectar fully  
+appanai – towards the one who ensured their existence  
+perumai – his greatness of favouring others  
+pidhaRRa vallArai – those who can speak about it (in a disorderly manner due to overflowing love)  
+pidhaRRum avar kaNdIr – those who speak about them (in turn being overwhelmed with love)  
+varumaiyum immaiyum – in aihika (of this world – material realm – samsAram) and Amushmika (belonging to the other world – spiritual realm – paramapadham)  
+pirAkkaL – those who provide us favours
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is the distinguished emperor for the nithyasUris who have greatness of having parama sAmyApaththi (having similar qualities that are of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s) and fed the nectar fully to the dhEvas (celestial beings) who desired for immortality previously (when they were cursed by dhurvAsa muni) and ensured their existence; SrIvaishNavas can speak (in a disorderly manner due to overflowing love) about his greatness of favouring others; those who speak about such SrIvaishNavas (in turn being overwhelmed with love) are the ones who provide us favours in this (material) world and the other (spiritual) world.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *peru makkaL* – nithyasUris; As said in “*periyOr*” (respected
+  elders). They are said as in periya thirumozhi 7.4.4 “*pErALan
+  pErOdhum periyOr*” (the respected persons who recite the names of the
+  great lord). The words of SEshi (the lord) also glorify them as in
+  [SrI bhagavath gIthA](http://githa.koyil.org/) 9.13 “*mahAthmanas
+  thu*” (but those great souls), 7.19 “*sa mahAthmA su dhurlabha:*”
+  (such great souls are rare to find) and “*EthE vai sumahAthmana:*”
+  (these are great souls). If these can be said for those mumukshus
+  (desirous of mOksham) in this samsAram (material realm) who become
+  favourable towards
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
+  there is no surprise for nithyasUris to be called in this way.
+- *uLLavar* – Always present instead of as in thaiththiriya upanishath
+  “*asannEva*” (as good as non-existing) until one day and became
+  “*santhamEnam*” (existing) one day \[for those who are ignorant of
+  true knowledge about their servitude towards
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
+  they are said to be as good as non-existing and when they realize that
+  true knowledge, they exist\]. That is, since their true nature of
+  servitude is never lost. When nirUpaka \[the attribute which is used
+  to identify an entity – here, the servitude which identifies the
+  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)\]
+  is not present, nirUpyam \[the entity which is identified through the
+  attribute – here, the
+  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  which is identified by the servitude\] is considered to be
+  non-existing too. Those whose servitude is never diminished.
+- *tham perumAnai* –
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  who being the reason for their existence and the one who conducts such
+  existence.
+- *amaragatku* – \[amarar means immortal – really indicates
+  nithyasUris\] for indhra et al – though they live a few days \[years\]
+  longer than us, they carry the name “amarar” \[pretending to be really
+  immortal\].
+- *arumai ozhiya* –
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  churned the ocean and gave the results to them to relieve them from
+  the insults of being tortured by the asuras (demons). Also explained
+  as, he took up the difficulty of churning the ocean himself and
+  engaged them in enjoying the resulting nectar.
+- *anRu* – when they were suffering due to the curse of dhurvAsa muni.
+- *Uttiya appanai* – He is known as in periya thirumozhi 2.6.1
+  “*vAnavarip peNNAgi amudhUttum perumAn*”
+  ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  who assumed a feminine form and fed the dhEvas). appan – upakArakan –
+  one who bestows favours. The favour done by the mother to her children
+  is to nourish the child and raise him/her.
+- *perumai* … – As said by himself in [SrI bhagavath
+  gIthA](http://githa.koyil.org/) 7.8 “*udhArA:*” (they are generous).
+  His generosity of being magnanimous towards those who desire for
+  worldly wealth etc., as we would be towards those who desire for
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  himself. He would think “At least I am able to help them in this
+  manner; they are doing sarvasvadhAnam \[offering themselves –
+  emperumAn magnanimously thinking like this\]!”. His greatness is not
+  the same as the greatness of worldly people. In this world, those who
+  give are considered to be generous. But here, those who accept \[from
+  emperumAn\] are considered (by emperumAn\] to be generous. If one
+  eliminates others’ suffering, are they not said to be generous?
+  \[Since only if some one accepts, he can be glorified of being
+  generous – so he glorifies them to be generous to make him generous.\]
+- *pidhaRRa vallArai* – As said in [thiruvAimozhi
+  1.7.1](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-7-1-piravith-thuyar/)
+  “*aRavanai*” (most benevolent), those who can meditate in their heart
+  upon his greatness of even helping prayOjanAntharaparar and glorify
+  him in a disorderly manner.
+- *pidhaRRum avar kaNdIr* – The manner in which those devotees feel “how
+  magnanimous
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  even towards those who are desiring for ulterior motives!” and be
+  attached to him, for those who have the same kind of attachment
+  towards such devotees.
+
+How long will you desire for them?
+
+- *varumaiyum immaiyum* – As said in sthOthra rathnam 2 “*athra parathra
+  chApi*” (in both this material realm and spiritual realm) – both here
+  and in paramapadham. In this world, they would be as said in
+  thiruvAimozhi 10.6.2 “*nAttArOdu iyalvozhiththu nAraNanai
+  naNNuviththu*” (eliminating the relationship with worldly people and
+  bringing closer to SrIman nArAyaNan) and in paramapadham they are the
+  ones who bestow favours as said in thiruvAimozhi 2.3.10 “*adiyArgaL
+  kuzhAngaLilE udankUttum*” (will make us unite with the groups of
+  devotees in paramapadham).
+- *nammai aLikkum pirAkkaL* – The lords who uplift us. sarvESvaran would
+  keep us inside him \[in subtle form\] some times \[during deluge\] and
+  also would keep us in samsAram as said in perumAL thirumozhi 5.1
+  “*tharu thuyaram thadAyEl*” (not removing the sufferings which were
+  given by you); the nature of SrIvaishNavas is such that, when
+  associating with them, we would think that “even samsAram (material
+  realm) is a fine place to be”.
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) himself said
+  in thiruvAimozhi 8.10.3 “… *naRumAvirai nAL malar adik kIzh 
+  pugudhaluRumO*” (When SrIvaishNavas are present here, would it be apt
+  for me to reach the very fragrant fresh lotus feet of vAmanan
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)?).
+</details>
 </details>
 </details>

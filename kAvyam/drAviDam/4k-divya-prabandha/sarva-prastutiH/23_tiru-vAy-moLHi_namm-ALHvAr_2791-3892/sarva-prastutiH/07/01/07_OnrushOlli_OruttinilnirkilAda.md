@@ -1,7 +1,6 @@
 +++
 title = "०७ ऒन्रुशॊल्लि ऒरुत्तिनिल्निर्किलाद"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४५९ - ०७</summary>
 
 ऒन्रुशॊल्लि ऒरुत्तिनिल्निर्किलाद ओरैवर्वन्कयवरै  
@@ -181,5 +180,143 @@ Notoriously fickle, not sticking to one thing or the other?
 \(i\) The churning episode reveals the extent? to which the Lord would go to help His devotees in multifarious roles, and yet, if He does not go to the rescue of the Āḻvār, how can he at all get the better of the notoriously fickle senses?
 
 \(ii\) *The Nectar grand, drunk by this sinner*: Far from being satisfied with the interior bliss with which the Lord has endowed him in super-abundance, the Āḻvār complains that this is not supplemented by external perception and experiences. Conscious of his ingratitude in not acknowledging the many favours already heaped on him by the Lord but running into a complaining mood, the Āḻvār calls himself a sinner.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the seventh pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “If you abandon me, would I have any means to win over the most powerful senses?”
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+anRu – on that day (when he surrendered unto you having faith in your nithyathva (eternity))  
+dhEvar – dhEvas  
+asurar – asuras (who united with them for the nectar)  
+vAnga – to pull  
+alai – having rising waves  
+kadal – in the ocean  
+aravam – snake named vAsuki  
+aLAvi – coiled around  
+Or – distinguished  
+kunRam – manthara mountain  
+vaiththa – manifesting the magnanimity of how you anchored it firmly  
+endhAy – being my master  
+kodiyEn – having the anguish (of desiring to enjoy you only) unlike them who were satisfied with getting the nectar  
+parugu – to drink  
+in amudhE – Oh one who is eternally enjoyable!  
+un – your  
+thiruvaruL – infinite mercy  
+illaiyEl – if not present  
+onRu – find something and give  
+solli – saying
+
+(until I get it and enjoy the same)  
+oruththinil – in a steady manner  
+niRkilAdha – without being focussed  
+Or – individually independent and not matching together  
+aivar – five senses  
+van – very strong  
+kayavarai – though being together \[with me\], the unknown evil entities  
+yAn – I who am weak
+
+(further, as it was not accomplished before)  
+enRu – when  
+velgiRpan – will win over?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) anchored the distinguished mountain manthara firmly in the ocean with rising waves and coiled it around with the snake named vAsuki, to be pulled by dhEvas and asuras on that day; oh my master who manifested such magnanimous act and is eternally enjoyable to drink for me who is having the anguish unlike them who were satisfied with getting the nectar! When will I who am weak, win over my very strong, five senses which are individually independent and not matching together and though being together \[with me\], they \[sense\] are the unknown evil entities, without a steady mind saying “find something and give, if not present”, .
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *onRu solli* – Am I fearful even after having surrendered to
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  is said as in SrI rAmAyaNam ayOdhyA kANdam 18.30 “*rAmO
+  dhvirnAbhibhshathE*” (SrI rAma is not double-tongued , i.e. does not
+  change his stand)? Since it is said so (that he does not change his
+  stand), his statement in SrI rAmAyaNam yudhdha kANdam 18.33 “*Ethath
+  vratham mama*” (This is my vow) will not go waste.
+- *onRu solli oruththinil niRkilAdha* – When a word is said, but even
+  the meaning of the word is not followed. A word is said, and even
+  before it is realised, it will not remain there. oruththu –
+  concentration/focus.
+- *Or aivar* – There are many who are like this.
+- *van kayavarai* – Those who became cruel while getting friendly/used
+  to them.
+- *enRu yAn velgiRpan* – Are you (emperumAn) thinking “If he (AzhwAr)
+  does not win over them today, he will win tomorrow. He will come here,
+  after winning over them, on his own”?
+- *un thiruvaruL illaiyEl* – If his mercy is there, we can win over
+  them. periya thirumozhi 6.2.4 “*aruL ennum oL vAL uruvi eRindhEn
+  aimpulangaL*” (I pulled out the shining sword of his mercy and threw
+  out the five senses). Only when pANdavas could win dhuryOdhana et al
+  without your help, can I win over my senses. arjuna won over his
+  enemies by taking shelter of krishNa. mahAbhAratham dhrONa parvam
+  “*krishNASraya: krishNa balA: krishNa nAthAScha pANdavA:*” (for the
+  pANdavas, krishNa is the final goal to be attained, krishNa is their
+  strength and krishNa is their Lord).
+- *anRu dhEvar asurar vAnga* –
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  \[again\] asks “Is there anyone \[else\] who became victorious after
+  getting my mercy?”
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “When
+  dhurvAsa cursed dhEvas, did they not churn the ocean after having your
+  mercy? Implies that when dhEvas and asuras gave up, he churned the
+  ocean. Alternative explanation – vAngudhal – pulling. He facilitated
+  them to churn the ocean.
+- *alai kadal …* – In the ocean with high waves, having a sentient snake
+  vAsuki as the rope and an unshakable manthara mountain as the mortar,
+  he coiled vAsuki around the manthara and made it easy for everyone to
+  churn; \[everyone includes us too\] even we would have been able to
+  churn it.
+- *endhAy* – Since
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is also
+  seeking some benefit (kainkaryam), he is considering it \[such favour
+  of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  to dhEvas\] as a favour to himself.
+- *kodiyEn parugu in amudhE* – I am not satisfied with accepting what
+  came out of the churning effort. While I should be satisfied with
+  whatever you have done, I am having the sin to insist you as in the
+  case of \[rudhra saying\] “*attadhu ozhiyach chuttadhu koNdu vA*”
+  (place this flesh aside and bring what is burning in the stove)
+  \[rudhra tested the faith of one of his devotees, to make him cook the
+  flesh of his own son and offer as feast\].
+</details>
 </details>
 </details>

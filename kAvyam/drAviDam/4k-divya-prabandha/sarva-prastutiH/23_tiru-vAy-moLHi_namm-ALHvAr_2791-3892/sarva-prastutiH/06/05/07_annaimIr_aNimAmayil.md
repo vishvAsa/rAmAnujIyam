@@ -1,7 +1,6 @@
 +++
 title = "०७ अन्नैमीर्\\! अणिमामयिल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३९३ - ०७</summary>
 
 अऩ्ऩै मीर्।अणि माम यिल्सिऱु  
@@ -195,5 +194,130 @@ How distinct does she spell out His names and attributes!
 धेयगळू, तिरुव-(चॆन्नागि) स्पष्टवागि, इवळ् वायनकळ्- इवळ बायिन्द हॊरडुत्तिवॆ. (इवळु अवुगळन्ने यावागलू हेळुत्तिदा ळॆन्दु भावव.)
 
 ता॥ जननियरे ! सुन्दरवाद नविलिनन्तॆ इरुव ऎळे हुल्ले करुविगॆ समानॆयाद इवळु नम्म कै मारि होगिरुवुदरिन्द वरध मङ्गलपुरद हॆसरन्नु हॊरतु इन्नु याव मातन्नू केळुवुदिल्ल. इदु अवळ पूर्व पुण्यद फलवो ? आ नीलमेघ श्यामन मायॆयो? अवन चिह्नॆगळू नामधेयगळू यावागलू इवळ बायि०द सङ्कीर्तितवागुत्तिवॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the seventh pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friend says “His symbols and divine names became more glorious after having been highlighted by her”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friend says “[sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), the great benefactor has acted on her in an amazing way that she is not hearing anything other than his divine symbols and divine names and they become more glorious on being spoken by her”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+annaimIr – Oh mothers who gave birth to her and raised her!  
+aNi – beautiful  
+mA – having dark complexion  
+mayil – very beautiful like peacock  
+siRu – young  
+mAn – like a deer  
+ivaL – your little girl  
+nammai – us  
+kaivalindhu – overruling  
+tholaivillimangalam – thiruththolaivillimangalam  
+enRu – as  
+allAl – other than  
+ena – any  
+vArththaiyum – word  
+kEtka – to hear  
+uRAL – does not;
+
+(this is)  
+munnam – previously  
+nORRa – done  
+vidhikolO – fortune?  
+mugil – like a cloud which is magnanimous  
+vaNNan – done by one who is having the form  
+mAyangolO – amazing act?  
+avan – his  
+chinnamum – symbols (such as his ornaments)  
+thirunAmamum – divine names (which reveal his magnanimity)  
+thirundha – to become more glorious  
+ivaL vAyanagaL – being spoken by her
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh mothers who gave birth to her and raised her! Your little girl who is having a beautiful dark complexion, is very beautiful like peacock and is like a young deer, is overruling us and is not hearing any word other than thiruththolaivillimangalam; is it due to her previous fortune? Or is it due to an amazing act done by one who is having a cloud like magnanimous form? His symbols and divine names are becoming more glorious on being spoken by her.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *annaimIr* – This is her age; it’s amazing that she is overruling us.
+  This resembles how parASara rishi lovingly says “*maithrEya*“.
+- *aNi mA mayil siRu mAn* – The girl who is having beautiful complexion.
+  Also explained as the girl who appears to be praiseworthy like a
+  peacock.
+- *siRu mAn ivaL nammaik kaivalindhu* – One who previously felt shy to
+  repeat the divine names clearly we taught her, is now beyond our
+  reach.
+- *kavalindhu* – going beyond our reach.
+- *ena vArththaiyum kEtkuRAL* – Even if I told her what she is already
+  thinking, she is not listening to me thinking that I am trying to pull
+  her back; if I said thiruththolaivillimangalam, she will listen; ena
+  vArththai – my words.
+- *munnam nORRa vidhikolO* – We were born together and raised together
+  and I have not seen her engage in any activities \[to get to this
+  stage\]. This must be a virtue from previous births!  It is said as
+  “*vidhir vidhAnam*” (puNya is synonymous with vidhi:, vidhAnam). For
+  the means she pursued, the result cannot be so great; this must be
+  “*sidhdha dharma palam*” (the result of an established means, i.e.,
+  bhagavAn); and thus,
+- *mugil vaNNan mAyangolO* – Did he show his green necklace and divine
+  form? The doubt in the first thought \[munnam nORRa vidhikolO\] is,
+  there is no way such a great result can be attained by pursuing any
+  insentient means \[such as karma yOga, gyAna yOga, bhakthi yOga etc\].
+  The doubt in the second thought \[mugil vaNNan mAyangolO\] is, we have
+  not seen anyone attaining such result in this manner.
+- *avan chinnam* … – The symbols as said in “*thavaLa oN sangu
+  chakkaram*” and the divine names such as “aravindhalOchanan”,
+  “dhEvapirAn” etc.
+- *ivaL vAyanagaL thirundhavE* – Though they were glorious to start
+  with, by being spoken by her, they became alive \[more glorious\].
+  Just as the divine names acquire more glory when
+  [bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/)
+  \[lovingly\] says “[*azhagiya maNavALap
+  perumAL*](http://acharyas.koyil.org/index.php/sriman-narayanan/)“,
+  [sOmAsiyANdAn](http://acharyas.koyil.org/index.php/somasiyandan/)
+  \[lovingly\] says
+  “[emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/)” and
+  [ananthAzhwAn](http://acharyas.koyil.org/index.php/ananthazhwan/)
+  \[lovingly\] says
+  “[thiruvEngadamudaiyAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)“;
+  as said in samkshEpa rAmAyaNam “*yEthvayA kIrthithA guNA:*” (the
+  qualities explained by you).
+</details>
 </details>
 </details>

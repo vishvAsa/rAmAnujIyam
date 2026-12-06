@@ -1,7 +1,6 @@
 +++
 title = "०८ उरुवागिय आरु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७१३ - ०८</summary>
 
 उरुवागिय आरु शमयङ्गळ्कॆल्लाम्  
@@ -151,5 +150,94 @@ Of the six alien systems of philosophy.
 \(ii\) The Lord is the great Ordainer, being the first Cause of all things and the sole Sustainer of all souls, as their Internal Controller, residing in all things and beings.
 
 \(iii\) The love-intoxicated Āḻvār could envisage Lord Kṛṣṇa, a by-gone Avatāra, as if he was a contemporary of His. The impious like Śiśupāla could not, however, perceive the Lord in His true Form, even though the Lord, in His incarnate Form, was in their midst.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the eighth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) becomes pleased saying “I have seen [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)“.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+uru Agiya – present based on superficial appearance  
+ARu samayangatku ellAm – for six bhAhya mathams (philosophies which reject vEdham) namely chArvAka, baudhdha, kshapaNa, vaiSEshika, sAnkhya and pASupatha  
+poru Agi – as said in [thiruvezhukURRirukkai](https://divyaprabandham.koyil.org/index.php/2015/07/thiruvezhukurrirukkai-11/) “*aRuvagaich chamayamum aRivaru nilaiyinai*” (you were such that the 6 philosophies which reject vEdham, could not know about you), being the enemy  
+ninRAnavan – being unshakable  
+ellAp porutgatkum – for all entities  
+aru Agiya – being the antharAthmA (in-dwelling soul which is invisible)  
+Adhiyai – being the primordial lord  
+dhEvargatku ellAm – including dhEvas such as brahmA et al  
+karu Agiya – being the origin  
+kaNNanai – one who incarnated as krishNa to protect the devotees  
+kaNdu koNdEn – saw and enjoyed.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+As said in [thiruvezhukURRirukkai](https://divyaprabandham.koyil.org/index.php/2015/07/thiruvezhukurrirukkai-11/) “*aRuvagaich chamayamum aRivaru nilaiyinai*“, being the enemy, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) remains unshakable and the enemy for six bhAhya mathams (philosophies which reject vEdham) namely chArvAka, baudhdha, kshapaNa, vaiSEshika, sAnkhya and pASupatha which are present in a superficial manner; he is the antharAthmA for all entities, the primordial lord and the origin for everyone including dhEvas such as brahmA et al; I saw and enjoyed such emperumAn who incarnated as krishNa to protect the devotees.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *uru Agiya ARu samayangatku ellAm* – By all of the bhAhya mathams
+  which superficially appear to be the same, but order certain aspects,
+  restrain certain other aspects and having some people who explain the
+  remedy for the performance of such restrained aspects and those who
+  listen to that.
+- *poru Agi ninRanavan* – poru – hurdle.
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  remained unaffected, not to be nullified by these mathams.
+- *ellAp porutkum aru Agiya Adhiyai* – Being the antharAthmA for all
+  entities and being the controller, he is the primordial lord.
+- *dhEvargatku ellAm karu Agiya* – One who is the origin for dhEvas such
+  as brahmA et al.
+- *kaNNanai* – Being the effect of one of his effects \[bhagavAn is the
+  cause, all entities are born from him; he took birth as the son of
+  vasudhEva (who is one of his own creations)\]
+- *kaNdu koNdEnE* – Though
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s times are
+  subsequent to krishNAvathAram, he is saying “I have seen”; for those
+  whose mind and vision are filled with love,
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) can
+  be seen always; for SiSupAla et al, even during krishNavathAram, they
+  could not see emperumAn \[as he is\]. AzhwAr is saying “I have seen
+  emperumAn who is beyond the comprehension of bhAhya mathams, the
+  antharAthmA of all, the controller of all, the origin for brahmA et al
+  and easily approachable for the devotees”.
+</details>
 </details>
 </details>

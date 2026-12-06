@@ -1,7 +1,6 @@
 +++
 title = "०७ अरियोऱे\\! ऎन्नम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३१६ - ०७</summary>
 
 अरिये ऱे।ऎऩ् अम्बॊऱ् सुडरे।  
@@ -185,5 +184,194 @@ The Āḻvār‘s complaint is that, even after having induced in him God-love o
 <details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
 ता॥ सिंहश्रेष्ठने ! सुवर्णकान्तियुळ्ळवने ! पद्माक्षनाद नीलमेघवर्णने ! शत्रुगळिगॆ अग्निप्रायने ! प्रवाळादि सदृशने ! चतुर्भुजनाद नन्न स्वामिये ! निन्न कृपॆयन्नु नानु ऎन्दिगू बिट्टिरदन्तॆ नन्न वाचिक कैङ्करवन्नु नीनु स्वीकरिसि श्री कुम्भ पुरियल्लि लक्ष्मीसहितनागि प्रकाशिसुत्तीयष्टॆ. नानु इन्नु मेलॆ निन्नन्नु बिट्टु, प्राणवन्नु धरिसि इरलारॆनु निन्न चरणगळन्नु ननगॆ तन्दु नन्न जन्मवन्नु (संसारबन्धवन्नु) निर्मूलमाडु. (ननगॆ मुक्तियन्नु कॊडु )अष्टम दशक.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the seventh pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Just out of your mercy, you manifested your beauty etc and made me exist purely by serving you; now, as I cannot exist without your divine feet, please bestow me your divine feet and eliminate samsAram (my connection with this material realm) for me”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ariyERE – one who is appearing majestic due to his uncontrollable independence
+
+(not just independence)  
+am – attractive  
+pon – like gold  
+sudar – radiance in his form  
+en – one who let me enjoy
+
+(showering the nectar of vAthsalyam (motherly affection) on his devotees)  
+sem – reddish  
+kaN – having divine eyes  
+karu mugilE – having dark cloud like form which is the abode for previously explained radiance  
+eriyE – reddish like fire  
+pavaLak kunRE – having a tall firm form like that of a pearl mountain  
+nAl thOL – manifesting four shoulders along with that form  
+endhAy – being my lord who accepted me as his servant  
+unadhu – your  
+aruL – mercy  
+piriyA – to never separate
+
+(eternally)  
+adimai – services through speech etc  
+(ennai) koNdAy – accepted (me), and as the recipient of such service  
+kudandhai –  in thirukkudandhai  
+thirumAlE – oh one who appeared along with lakshmI!  
+ini – after (you being the benefactor along with pirAtti)  
+thariyEn – will not remain relaxed.
+
+(my goal)  
+un – your  
+saraNam – charaNam, the divine feet  
+thandhu – bestow  
+en – my  
+sanmam – connection with this body  
+kaLaivAy – eliminate with the traces.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is appearing majestic due to his uncontrollable independence, is having reddish divine eyes, is having dark cloud like form which is the abode for previously explained radiance, is having a fire like reddish tall firm form like that of a pearl mountain, is my lord who manifested four shoulders along with that form and accepted me as his servant; you accepted my services through speech etc to have me never separated from your mercy; oh one who is the recipient of my such service in thirukkudandhai appearing along with lakshmI! I will not remain relaxed after this \[seeing you being the benefactor along with pirAtti\]. Bestow me your divine feet and eliminate my connection with this body along with the traces.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *ariyERE* – The pride he acquired due to being the controller of all
+  entities other than him.
+- *en am pon sudarE* – When seen through that pride, one who is having
+  attractive radiance similarly to that of distinguished and attractive
+  gold. One who announced that greatness of that form to me.
+- *sem kaN karu mugilE* – The cause for such radiance – the divine eyes
+  and the divine body.
+- *eriyE pavaLak kunRE* – eri – kEttai (jyEshta) star. His divine
+  collective beauty appears like a tall pearl mountain risen up to the
+  position of stars. Another explanation – appearing like reddish (fire
+  like) pearl mountain. The thought behind such example is – splendour
+  and attractiveness. For those who are unfavourable, he is like fire
+  and for those who are favourable, he is attractive due to his
+  splendour.
+- *kunRE* – immeasurable.
+- *nAl thOL endhAy* – Oh one who captured me to exist exclusively for
+  you by manifesting your divine shoulders which appear like beautiful
+  branches of kalpaka tree (a celestial tree).
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) was
+  captivated by the same beautiful feature as thiruvadi (hanuman) was
+  captivated.
+- *unadhu aruL* … – With your unconditional mercy, you have won over me
+  as your servant fully.
+- *aruLE* – by the mercy.
+- *kudandhaith thirumAlE* – Oh one who descended along with periya
+  pirAttiyAr to thirukkudandhai and mercifully rested there to accept me
+  as your servant. Since it is not in the special abode of paramapadham
+  \[and is in thirukkudandhai\], there is no shortcoming in the place,
+  and since he is Sriya:pathi
+  \[[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  along with
+  [pirAtti](http://acharyas.koyil.org/index.php/sri-mahalakshmi/)\],
+  there is no shortcoming in the aptness of the goal.
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is also
+  surrendering to emperumAn, having pirAtti as purushakAram (one who
+  recommends) as done by iLaiya perumAL (lakshmaNa) in SrI rAmAyaNam
+  ayOdhyA kANdam 31.25  “*bhavAmsthu saha vaidhEhyA girisAnushu
+  ramsyathE*” (While you enjoy with sIthA in the foothills of the
+  mountain, I will serve you both in all ways).
+- *thariyEn ini* – After seeing that togetherness, how can I sustain
+  myself in separation? When the mother and father are present, and if
+  they are wealthy and generous too, can their child remain hungry?
+
+When asked “How long can you not sustain?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says,
+
+- *un saraNam thandhu en sanmam kaLaiyAyE* – Just as a mother will first
+  suckle an ailing child and then give treatment for the child’s
+  disease, AzhwAr is saying “first bestow me your divine feet and then
+  eliminate my bondage in this material realm”.
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  going to treat the wounded body and eliminate the karma (deeds); to do
+  that, he should first sustain AzhwAr (by bestowing his divine feet)
+  and then eliminate it.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Seventh pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Just out of your mercy, you manifested your beauty etc and made me exist purely by serving you; now, as I cannot exist without your divine feet, please bestow me your divine feet and eliminate samsAram (my connection with this material realm) for me”.
+
+*ariyERE ennam poRchudarE sengatkarumugilE*  
+*eriyE pavaLak kunRE nAl thOL endhAy unadharuLE*  
+*piriyA adimai ennaik koNdAy kudandhaith thirumAlE*  
+*thariyEn ini un saraNam thandhu en sanmam kaLaiyAyE*
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is appearing majestic due to his uncontrollable independence, is having reddish divine eyes, is having dark cloud like form which is the abode for previously explained radiance, is having a fire like reddish tall firm form like that of a pearl mountain, is my lord who manifested four shoulders along with that form and accepted me as his servant; you accepted my services through speech etc to have me never separated from your mercy; oh one who is the recipient of my such service in thirukkudandhai appearing along with lakshmi! I will not remain relaxed after this \[seeing you being the benefactor along with pirAtti\]. Bestow me your divine feet and eliminate my connection with this body along with the traces.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+एऴाम् पासुरम्। उऩ्ऩुडैय तिरुमेऩि अऴगैक्काट्टि ऎऩ्ऩै अडिमै कॊण्डबिऩ्बु उऩ् तिरुवडिगळैत् तन्दु ऎऩ् विरोदियैप् पोक्कवेण्डुम् ऎऩ्गिऱार्।
+
+*अरियेऱे ऎऩ्ऩम् पॊऱ्सुडरे सॆङ्गट्करुमुगिले*  
+*ऎरिये पवळक् कुऩ्ऱे नाल् तोळ् ऎन्दाय् उऩदरुळे*  
+*पिरिया अडिमै ऎऩ्ऩैक् कॊण्डाय् कुडन्दैत् तिरुमाले*  
+*तरियेऩ् इऩि उऩ् सरणम् तन्दु ऎऩ् सऩ्मम् कळैयाये*
+
+कट्टुक्कडङ्गाद स्वादन्द्रियत्ताले सॆरुक्कुडऩ् इरुप्पवऩाय् विरुम्बत्तक्क पॊऩ्बोलेयिरुक्किऱ तिरुमेऩियिल् ऒळियै ऎऩक्कु अऩुबविक्कक् कॊडुत्तवऩाय् सिऱन्द तिरुक्कण्गळैयुडैयवऩाय् मुऩ्बु सॊऩ्ऩ पॊऩ्ऩॊळिक्कु इरुप्पिडमाऩ कऱुत्त तिरुमेऩियैयुडैयवऩाय्, ऎदिरिगळुक्कु अक्ऩिबोले सिवन्द पवळक्कुऩ्ऱुबोले उयर्न्द तिरुमेऩियैयुडैयवऩाय् नाऩ्गु तोळ्गळैयुम् काट्टि ऎऩ्ऩै ऎऴुदिक्कॊण्ड स्वामिये! उऩ्ऩुडैय क्रुबैयै ऒरुगालुम् पिरियादबडि वासिग कैङ्गर्यङ्गळैक् कॊण्डाय्। तिरुक्कुडन्दैयिले पिराट्टियुडऩ् सेवैसादिप्पवऩे! इऩि नाऩ् उऩ् पिरिवैत् ताङ्गमाट्टेऩ्। उऩ् तिरुवडिगळैत् तन्दु ऎऩ्ऩुडैय सरीर सम्बन्दत्तै पोक्कियरुळ वेण्डुम्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**पासुरम् – 7:**  
+आळ्वाररु हेळुत्तारॆ, “ निन्न करुणॆयिंदले नीनु निन्न सौंदर्‍यवन्नु प्रतिष्ठापिसिरुवॆ. नन्नन्नु निन्न सेवकनागि नियमिसिरुवॆ. नानु ईग निन्न दिव्य पादगळन्नु बिट्टु अगलिकॆयल्लिरलारॆ. दयविट्टु ननगॆ निन्न पादकमलगळन्नु दयपालिसि, नन्नन्नु ई संसारदिंद विमुक्तिगॊळिसु.”  
+**अरियेऱे ऎन् अम्‍पॊन् शुडरे शॆङ्गण् कुरुमुगिले,  
+ऎरिये पवळक्कुन्‍ऱे नाल्‍तोळ् ऎन्दाय् उनदरुळे,  
+पिरिया अडिमै ऎन्नै क्कॊण्डाय् क्कुडन्दै त्तिरुमाले,  
+तरियेन् इनि उन्‍शरणम् तन्दु ऎन्‍शन्मम् कळैयाये॥**  
+  
+ऎंपॆरुमानरु अद्भुतवागि प्रकाशिसुत्तिद्दारॆ. अवर मितियिल्लद अनावलंबित तनदिंद (स्वातंत्रदिंद). अवरु कॆंदावरॆयंतह दिव्य कण्णुगळन्नु हॊंदिद्दारॆ. कप्पाद मोडदंतह तिरुमेनियन्नु हॊंदिद्दारॆ. अदु ऎल्ला रीतिय हॊळपिगॆ नॆलॆयागिदॆ. बॆंकिय रीतियल्लि ऎत्तरवाद कॆंपाद रूपवन्नु , माणिक्यद पर्वतदंतॆ हॊंदिद्दारॆ. अवरु ननगॆ स्वामियागिद्दारॆ. अवरु भव्यवाद नाल्कु भुजगळन्नु हॊंदि, आ स्वरूपदल्लिये नन्नन्नु सेवकनागि स्वीकरिसिद्दारॆ. “नीनु नन्न कैंकर्‍यवन्नु नन्न वाकिन (मातिन) मूलक स्वीकरिसिद्दीरि. निन्न करुणॆयिंद नन्नन्नु ऎंदॆंदिगू बेर्पडिसदिरि. ओह्! नन्न सेवॆयन्नु स्वीकरिसिरुव तिरुक्कुडंदैयल्लि लक्ष्मी समेतनागि नॆलॆसिरुव ऎंपॆरुमानरे! नानु निन्नन्नु ई रीतियागि पोषकनागि नोडिद मेलॆ विश्रमिसुवुदिल्ल. निन्न दिव्य पादकमलगळन्नु करुणिसु. मत्तु नन्न ई देहदॊंदिगिन संपर्कवन्नु अदर मूलदिंद तॆगॆदुहाकु. (मुक्ति कॊडु) ऎंदु आळ्वाररु बेडिकॊळ्ळुत्तारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**एडव पाशुरमु-**  “केवलमु नी कृप कारणंगाने, नी सौंदर्यान्नि नाकु व्यक्तपरचि, नीकु सेवलु चेसुकुंटू उंडेला नन्नु उंचारु; इप्पुडु, नी दिव्य पादालु लेकुंडा नेनु उंडलेनु, काबट्टि दयचेसि ई संसारमुतो ना संबंधान्नि तॊलगिंचि नी दिव्य पादालनु नाकु प्रसादिंचुमु”, अनि आळ्वारु अभ्यर्थिस्तुन्नारु.
+
+अरियेऱे ऎन्नं पॊऱ्चुडरे  शॆंगण्‌ करु मुगिले  
+ऎरिये पवळ क्कुन्दे नाल्‌ तोळ्‌ ऎंदाय्‌ उनदरुळे  
+पिरिया अडिमै ऎन्नै क्कॊंडाय्‌ कुडंदै त्तिरुमाले  
+तरियेन्‌ इनि उन्‌ शरणं तंदु ऎन्‌ शन्मं कळैयाये
+
+अंतुलेनि तन स्वातंत्र्यमु कारणंगा भगवानुडु गंभीरंगा कनिपिस्तुन्नाडु, ऎर्रटि दिव्य नेत्रलतो, मुदुरु मेघ वर्णमुतो,  अग्निनि पोलिन ऎर्रटि पॊडवैन मुत्यपु दृढ पर्वतमुला उन्न ना प्रभुवु चतुर्भुजालतो दर्शनमिस्तू नन्नु तन सेवकुडिगा स्वीकरिंचाडु; तन कृपकु नन्नु ऎन्नडू वेरु काकुंडा ना वाक्कु सेवलनु स्वीकरिंचाडु;  लक्ष्मी समेतुडिगा तिरुक्कुडंदैलो दर्शनमिस्तू, ना सेवलनु अंदुकुंटुन्न ओ ना स्वामी! नीवु पिराट्टि समेतुडिगा ना स्वरसेवलनु अंदुकुंटुंडगा चूसिन पिदप नेनिक विश्रांति तीसुकोनु. ई शरीरंतो ना संबंधान्नि तॊलगिंचि नी दिव्य तिरुवडिनि नाकु प्रसादिंचुमु.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०९ विळम्बुमाऱु शमयमुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२३० - ०९</summary>
 
 विळम्बुम् आऱु समय  
@@ -228,5 +227,193 @@ H
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The aliens are those who do not admit the authority of the Vedas and the Śāstras expounding them. The six systems of such aliens are: ‘Śākhya’ (Buddhists), ‘Ulukya [Ulūkya?]’ (Cārvākas), ‘Kṣapaṇa’ (Jains), ‘Akṣapāda’ (Naiyāyikas), ‘Kapila’ and ‘Patañjali’. And then, there are those perverts or heretics who admit the authority of the Vedas but not in their entirety. They also misinterpret the texts and say that God has no form and no attributes, reducing Him to the position of a vast wilderness, mere icy abstract, cold and colourless. Both the aliens and the heretics are thus bungling in their own ways. These people cannot, therefore, comprehend the Lord’s cosmic wealth and gauge the extent of His glory, which is unfathomable and unlimited.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In ninth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “If you want to be saved, take shelter of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org) which is mercifully occupied by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) whose wealth cannot be destroyed by the wrong debates of vEdha bAhya (those who reject vEdhas) and kudhrushtis (those who misinterpret vEdhas)”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Ninth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You don’t even need to go to great heights ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)) for your upliftment. It is sufficient if you focus your knowledge on thirunagari where he resides”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+viLambum – being essence just by words (of great debating skills)  
+ARu samayamum – the six schools of philosophy which reject vEdham (namely chArvAka, SAkhya (baudhdha), kshapaNaka (jaina), vaiSEshika, SAnkhya and pASupatha)  
+maRRum – other kudhrushti philosophies (which misinterpret vEdham)  
+avai Agiyum – collectively group together  
+than pAl – in his own matters (where he is beyond limits)  
+aLandhu – determine  
+kANdaRku – to see  
+ariyan Agiya – having nature which is difficult  
+Adhip pirAn – great benefactor who is the cause of all  
+amarum – the abode where he resides well  
+vaLam koL – attractive  
+thaN – invigorating  
+paNai – water bodies  
+sUzhndhu – surrounded  
+azhagAya – perfectly enjoyable  
+thirukkurugUr adhanai – [AzhwArthirunagari](http://azhwarthirunagari.koyil.org)
+
+(you all)  
+ummai – you  
+uyyak koNdu – to uplift  
+pOguRil – if you want  
+uLam koL gyAnaththu – in your internal knowledge (of the mind)  
+vaimmin – place it.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), the great benefactor who is the cause of all, who is having the nature where his matters are difficult to see and determine by the collective group of six schools of philosophy which reject vEdham and are being essence just by words \[no real stuff\] and other kudhrushti philosophies. If you want to uplift yourself, place [AzhwArthirunagari](http://azhwarthirunagari.koyil.org), the perfectly enjoyable abode of such emperumAn which is surrounded by attractive and invigorating water bodies, in your internal knowledge.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *viLambum ARu samayamum* – The bAhya philosophies (which reject
+  vEdham) which have the essence just in words since they are not based
+  on pramANam (vEdham) and are merely sustained by dry arguments
+  countering certain points raised by vEdhAnthis. [bhAshyakArar
+  (emperumAnAr)](http://acharyas.koyil.org/index.php/emperumanar/)
+  mercifully explained these as “*SAkhya ulUkya akshapAdha kshapaNa
+  kapila pathanjali mathAnusAriNa:*” (SAkhya – baudhdha, ulUkya –
+  chArvAka, akshapAdha – gauthama, kshapaNa – jaina, kapila – sESvara
+  sAnkhya (sAnkhya philosophy which accepts ISvara’s existence),
+  pathanjali matha – yOga SAsthram)).
+- *avai Agiyum maRRum* – The kudhrushti philosophies which are
+  comparable to the bAhya philosophies. “*thamOnishtAhithAssmruthA:*”
+  (those who follow philosophies which reject vEdham and those who
+  follow philosophies which misinterpret vEdham will not qualify for
+  mOksham. They are situated in thamO (ignorance) guNam).
+- *than pAl* … – In
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  matters, even to say that “he does not exist”, one should understand
+  his nature – but understanding his nature is impossible. That is, for
+  bAhyas and kudhrushtis, his svarUpa (nature), rUpa (forms), guNa
+  (qualities) and vibhava (activities) are unshakeable.
+- *Adhip pirAn* – One cannot say “*mEmAthAvandhyA*” (my mother is
+  barren)
+  \[[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  being the cause of everything/everyone, one cannot easily reject his
+  existence/greatness\].
+- *aLandhu* … – emperumAn, the cause of the universe, who cannot be
+  measured, lovingly resides.
+- *vaLam koL* – Having wealth and being surrounded by invigorating water
+  bodies and very attractive
+  [AzhwArthirunagari](http://azhwarthirunagari.koyil.org).
+- *uLam koL gyAnaththu vaimmin* – uLam koL gyAnam – Internal knowledge.
+  Before the knowledge dawns and grasps external aspects through the
+  external senses, make thirunagari the focus of your internal
+  knowledge. Instead of focussing the knowledge in external matters,
+  turn it towards internal aspects \[AthmA and bhagavAn who are in the
+  heart\].
+- *ummai uyyak koNdu pOguRilE* – As said in thaiththirIya upanishath
+  “*santhamEnam*” (they know him to be existing), if you want to retain
+  your existence. As said in thaiththirIya upanishath “*asannEva*” (he
+  becomes non-existing),
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thinks these
+  people who reject/misinterpret vEdham, to be non-existing. SrI
+  rAmAyaNam sundhara kANdam 43.25 “*nEyamasthi* … *mahAthmanA*” (You
+  manifest enmity with the great SrI rAma and for this the lankA will
+  cease to exist. Neither you or rAvaNa will survive), as hanuman said
+  “perumAL (SrI rAma) is only comparable to himself in his parathva form
+  (in paramapadham) and there is no one else who is comparable to him”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Ninth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “If you want to be saved, take shelter of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org/) which is mercifully occupied by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) whose wealth cannot be destroyed by the wrong debates of vEdha bAhya (those who reject vEdhas) and kudhrushtis (those who misinterpret vEdhas)”.
+
+*viLambum ARu samayamum avai Agiyum maRRum than pAl*  
+*aLandhu kANdaRkariyanAgiya Adhip pirAn amarum*  
+*vaLam koL thaN paNai sUzhndhazhagAya thirukkurugUr adhanai*  
+*uLam koL gyAnaththu vaimmin ummai uyyak koNdu pOguRilE*
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), the great benefactor who is the cause of all, is having the nature where his matters are difficult to be seen and determined by the collective group of six schools of philosophy which reject vEdham and are being essence just by words \[no real stuff\] and other kudhrushti philosophies. If you want to uplift yourself, place [AzhwArthirunagari](http://azhwarthirunagari.koyil.org/), the perfectly enjoyable abode of such emperumAn which is surrounded by attractive and invigorating water bodies, in your internal knowledge.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+नवम पासुरम में, आऴ्वार् जीवों का आह्वान करते हुए कहते हैं कि — “यदि तुम वास्तव में इस भवसागर के कष्टों से मुक्त होना चाहते हो और अपना परम कल्याण (उद्धार) चाहते हो, तो अविलंब उस पावन आऴ्वार् तिरुनगरि कि शरण ग्रहण करो, जहाँ स्वयं भगवान अत्यंत कृपालु होकर विराजमान हैं। यह वह परम पूज्य धाम है, जिसके दिव्य ऐश्वर्य को, वेदों को अस्वीकार करने वाले ‘बाह्य’ और वेदों की कुव्याख्या करने वाले ‘कुदृष्टि’ लोग अपने कुतर्कों और मिथ्या वादों से, कभी नष्ट नहीं कर सकते।”
+
+**नवम पासुरम –**
+
+*विळम्बुम् आरु समयमुम् अवै आगियुम् मट्रुम् तन् पाल्  
+अळन्दु काण्डऱ्-करियनागिय आदिप् पिरान् अमरुम्  
+वळम् कॊळ् तण् पणै सूऴ्न्दऴगाय तिरुक्कुरुगूर् अदनै  
+उळम् कॊळ् ज्ञानत्तु वैम्मिन् उम्मै उय्यक् कॊण्डु पोगुऱिले ।*
+
+समस्त चराचर जगत के आदि कारण और परम उपकारी भगवान, एक ऐसे दिव्य स्वरूप के स्वामी हैं, जिनकी लीलाओं और तत्त्वों को समझ पाना उन छह नास्तिक दर्शनों (चार्वाक, बौद्ध धर्म, जैन धर्म, वैशेषिक, सांख्य और पाशुपत धर्म – जो वेदों को अस्वीकार करते हैं और केवल कोरे शब्दों के आडंबर मात्र हैं, जिनमें कोई वास्तविक सार नहीं) तथा अन्य कुदृष्टि संप्रदायों के सामूहिक तर्कों के लिए अत्यंत दुष्कर और सर्वथा असंभव है। अतः, यदि तुम सचमुच संसार के बंधनों से मुक्त होकर अपना आत्म-कल्याण (उद्धार) चाहते हो, तो भगवान के इस परम आनंदमयी और दिव्य धाम—आऴ्वार् तिरुनगरी को—जो सुंदर, प्राणदायक और शीतल जलाशयों से घिरा हुआ है, सदा के लिए अपने अंतःकरण के ज्ञान में स्थापित कर लो।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऒऩ्बदाम् पासुरम्। मऱ्ऱवर्गळाले पुरिन्दु कॊळ्ळ मुडियाद ऎम्बॆरुमाऩ् वाऴुम् तिरुनगरियै उङ्गळुडैय वाऴ्च्चिक्काग निऩैयुङ्गळ् ऎऩ्ऱु अरुळिच्चॆय्गिऱार्।
+
+*विळम्बुम् आऱु समयमुम् अवै आगियुम् मऱ्ऱुम् तऩ् पाल्*  
+*अळन्दु काण्डऱ्करियऩागिय आदिप् पिराऩ् अमरुम्*  
+*वळम् कॊळ् तण् पणै सूऴ्न्दऴगाय तिरुक्कुरुगूर् अदऩै*  
+*उळम् कॊळ् ञाऩत्तु वैम्मिऩ् उम्मै उय्यक् कॊण्डु पोगुऱिले*
+
+वार्त्तैगळाल् मट्टुम् निऱैन्दिरुक्कुम् आऱु पाह्य समयङ्गळुम् (वेदत्तै ऒत्तुक्कॊळ्ळाद सार्वाग, पौत्त, समण, वैसेषिग, साङ्ग्य, पासुबद मदङ्गळ्) मऱ्ऱुमुळ्ळ कुत्रुष्टि (वेदत्तुक्कुत् तवऱाऩ अर्त्तम् कूऱुम्) मदङ्गळुम् ऎल्लाम् कूडि वन्दालुम्, तऩ्विषयत्तिल् आराय्न्दु काण्बदऱ्कु अरियदाऩ तऩ्मैयै उडैय, ऎल्लारुक्कुम् कारणऩाऩ, महोबगारगऩ् पॊरुन्दि वाऴुम् तेसमाय्, अऴगियदाय्, कुळिर्न्ददाऩ नीर्निलङ्गळाले सूऴप्पट्टु मिगवुम् इऩिमैयाग इरुक्कुम् तिरुनगरियै, नीङ्गळ् वाऴ्च्चियैप् पॆऱवेण्डुम् ऎऩ्ऱु निऩैत्तीर्गळाऩाल् उङ्गळ् उळ्ळत्तिल् इरुक्कुम् ञाऩत्तिल् वैयुङ्गळ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**ऒंबत्तनॆय पासुरम्-**
+
+आऴ्वाररु हेळुत्तारॆ “नीनु रक्षिसल्पडबेकादरॆ आऴ्वार् तिरुनगरियल्लि शरणु हॊंदु , अल्लि वेद बाह्यगळिंदलू (वेदवन्नु निराकरिसुव) कुदृष्टिगळिंदलू (वेदवन्नु अनर्थ माडिकॊंड) ऎंपॆरुमानर ऐश्वर्‍यगळु नाशवागुवुदिल्ल. अंतह ऎंपॆरुमानरु अल्लि निंतिद्दारॆ.
+
+**विळम्बुम् आऱुशमयमुम् अवैयागियुम् मट्ट्रुम् तन्बाल्  
+अळन्दु काण्डऱ्कुरियनागिय आदिप्पिरान् अमरुम्  
+वळङ्गॊळ् तण् पणै शूऴ्‍न्दऴगाय तिरुक्कुरुगूर् अदनै  
+उळङ्गॊळ् ञानत्तु वैम्मिन् उम्मै उय्यक्कॊण्डु पोगुऱिले॥  **
+  
+ऎंपॆरुमानरु ऎल्लर पोषकरु मत्तु ऎल्लदक्कू कारणरादवरु. आदरॆ वेदगळ सारांशवन्नु निराकरिसुववरु भगवंतनु सिगुवुदु कष्टवॆंदू अवर गुणवु आरु गुंपुगळ तत्त्वांशदिंद निर्धरिसिदॆयॆंदू तप्पागि बरी मातिनल्लि (निजवाद अंशविल्लदॆ) निर्धरिसिरुत्तारॆ. मत्तु इवॆल्ला बरी वेद बाह्य मत्तु कुदृष्टि तत्त्वांशगळागिरुत्तदॆ. नीनु निन्नन्नु मेलॆत्तबेकादरॆ, ऎंपॆरुमानर आनंदहरितवाद नॆलॆयाद मत्तु नीरिन झळगळिंद आवृत्तवाद, आकर्षक आऴ्वार् तिरुनगरियन्नु निन्न मनस्सिन ऒळगॆ तॆगॆदुको.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**तॊम्मिदव पाशुरमु-**  “मीरु रक्षिंपबडालंटे, बाह्य कुदृष्थुलु तम वितंड वादनलतो नाशनमु चेयलेनि, ऎंबॆरुमान् कॊलुवै उन्न आळ्वार्तिरुनगरिनि आश्रयिंचंडि”. अनि आळ्वारु विवरिस्तुन्नारु.
+
+विळंबुं आऱु शमयमुं अवै यागियुं मऱ्ऱुं तन् पाल्  
+अळंदु कांडऱ्करियन् आगिय आदिप्पिरान् अमरुं  
+वळं गॊळ्‌ तण्‌ पणै शूळ्ंदळगाय तिरुक्कुरुगूर्‌ अदवै  
+उळं गॊळ् ज्ञानत्तु वैम्मिन् उम्मॆ उय्यक्कॊंडु पोगुऱिले
+
+सर्वकारकुडु सर्वोपकारि अयिन ऎंबॆरुमान्, वेदाल्नि धिक्करिंचि तिरस्करिंचे आ आरु तत्वशास्त्राल यॊक्क समिष्टि समूहाल कुदृष्थुलकु, तन विषयालनु चूसि ग्रहिंचडं कष्टकरंगा चेसे स्वभावमु उंदि. मीरु उद्धरिंपबडालनुकुंटे, आकर्षणीयमैन नीटि वनरुलतो व्यापिंचि उन्न  आळ्वार्तिरुनगरिलो स्थिर निवासमुन्न भगवानुडिनि मी आंतरिक ज्ञानंलो उंचुकोंडि, मी बाटनु सुलभकरं चेसुकोंडि.
+</details>
 </details>
 </details>

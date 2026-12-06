@@ -1,7 +1,6 @@
 +++
 title = "०५ पुनैयिळैगळणिमम् आडैयुडैयुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६५५ - ०५</summary>
 
 पुनैयिळैगळणिमम् आडैयुडैयुम् पुदुक्कणिप्पुम्  
@@ -168,5 +167,116 @@ In cool Tiruppuliyūr in whose ponds lotus flowers are in full bloom.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The mate is gradually getting into the thick of the subject, by way of adducing incontrovertible evidence of the Nāyakī’s involvement with the Deity at Tiruppuliyūr, in order to convince the Nāyakḻ’s mother, still bent upon binding her daughter to the earthly home and heart'. The mate’s initial suspicion about the Nāyakī’s intimacy with the Deity at Tiruppuliyūr gets confirmed on three counts, namely, (i) the manner in which the jewels are worn by the Nāyakī at present, differs from that in which they were worn before, revealing the fact of their having been interferred with by some one else, removed and put back on her person; (2) her clothes also bear evidence of similar interference, and (3) the wholesome change in her complexion and comportment like unto the parched-up-land getting flushed with a copious supply of water, turning it lush and green. These are, as the mate puts it to the Nāyakī’s mother, unmistakable indications of the Nāyakī’s love affair with the Lord, which the mother should also take due note of. It is indeed impossible to reclaim the Nāyakī, drowned in the ocean of the Lord’s grace.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fifth pAsuram, when asked “Are we not talking about [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s qualities such as beauty etc? Shall we not consider that she is also speaking in this manner?” [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friend says “For those who have seen her form, it is understandable that she became immersed in his qualities such as opulence and united with him”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+punai – (previously) worn  
+izhaigaL – ornaments  
+aNivum – having worn (now with added beauty)  
+Adai udaiyum – the beauty of her clothes  
+pudhukkaNippum – freshness (acquired in her form)  
+ninRu – staying (as long as we exist)  
+ninaikkap pukkAl – even if we try to enjoy  
+ivatku – for her  
+idhu – this greatness  
+ninaiyum – to think (as per worldly order)  
+nIrmai adhu anRu – not of the nature;
+
+(hence)  
+sunaiyinuL – inside the ponds  
+thadam – huge  
+thAmarai – lotus flowers  
+malarum – blossomed  
+thaN – invigorating  
+thiruppuliyUr – of thiruppuliyUr  
+munaivan – being the primary leader  
+mU ulagu – for the universe  
+ALi – being the lord  
+appan – benefactor’s  
+thiruvaruL – divine, unlimited favour  
+mUzhginaL – she immersed
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Even if we stay and try to enjoy her greatness in the way she is wearing the previously worn ornaments \[with added beauty now\], the beauty of her clothes and her freshness, it is beyond our thoughts; she is immersed in the divine, unlimited favour of the primary leader of the invigorating thiruppuliyUr, which has huge blossomed lotus flowers in ponds, and who is the lord of the universe and the benefactor.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *punai izhagaL aNivum* – Do you think the ornaments appear to have
+  been decked by us on her? \[They appear to be disturbed due to
+  embracing by
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\]
+- *Adai udaiyum* – Are these clothes worn according to emperumAn’s
+  desire? \[Yes\]
+- *pudhukkaNippum* – Look at her freshness which resembles freshly
+  watered field!
+- *ninaiyum nIrmai adhanRu ivatku idhu ninRu ninaikkap pukkAl* – Not
+  just starting to think and leaving it subsequently, even if analysed
+  forever, one cannot understand the beauties which she has acquired.
+  Even if one can comprehend the greatness of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  which is incomprehensible as declared by vEdha purusha in
+  thaiththirIya upanishath “*yathO vAchO nivarthanthE*” (the speech
+  returned), her state cannot be comprehended.
+
+When asked “What did you comprehend from all of these?” [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friend says
+
+- *appan thiruvaruL mUzhginaL sunaiyinuL thadam thAmarai malarum* – Each
+  flower will blossom to appear that it is spreading all over the pond.
+  She is saying that the residents of this town will not accommodate
+  others. There is no other go for her.
+- *thiruppuliyUr munaivan* – The main leader of this town.
+- *mU ulagu ALi* – The controller of all worlds. One need not seek
+  anyone else for wealth.
+- *appan* – She is saying “appan” \[benefactor\] due to being satisfied
+  by having acquired all the necessary wealth \[from him\].
+- *thiruvaruL mUzhginaLE* – How can we retrieve something which is
+  drowned in the ocean? Is it possible for you to redeem her who has
+  drowned in the ocean of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  mercy?
+</details>
 </details>
 </details>

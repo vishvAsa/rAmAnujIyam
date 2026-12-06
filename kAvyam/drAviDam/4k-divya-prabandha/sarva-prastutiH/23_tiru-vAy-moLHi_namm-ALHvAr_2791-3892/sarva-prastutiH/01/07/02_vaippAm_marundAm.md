@@ -314,4 +314,138 @@ avan – That sarveSvaran, val vinait tuppAm pulan aindu tu'njak koDAn – will 
 
 svAmi DeSikan describes the aspect sung in this pASuram in support of BhagavAn's 'sevanam' being 'svAdu' - "worship being sweet – a source of delight" through the words "agha Samana nidheh" – BhagavAn is the Wealth [[P191]] that removes all the blemishes in us (agha – blemish; Samana – removal, destruction; nidhi – wealth) – avan val vinait tuppAm pulan aindu tu'njak koDAn marundAm vaippAm. The detailed meaning for the pASuram given in the previous paragraph clearly provides the basis for svAmi DeSikan's choice of the guNa sung in the pASuram - "agha Samana nidhi". Because BhagavAn destroys all the effects of karma-s caused by the effect of indriya-s of His devotees, worship of BhagavAn is svAdu or the most delicious.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+Further, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s affection towards those who have surrendered unto him and accepted his divine feet as the ultimate goal.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In second pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s attitude towards ananyaprayOjanar (ones who expect nothing other than kainkaryam towards him).
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) tells that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is very blissful towards those special individuals who accept emperumAn only as the ultimate goal and emperumAn only as the means to attain him.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Second pAsuram – In the first pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) censured those kEvalar who surrendered to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) but left after fulfilling their goal of self-enjoyment; in this pAsuram, AzhwAr explains emperumAn’s attitude towards those who are fully surrendered to him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+adiyarai – ([bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s distinctive) sEshabhUthar (servitors)  
+val – popular  
+vinai – karmas  
+thuppAm – capable  
+pulan aindhum – senses (which control)  
+thunjak kodAn – one who does not let them perish  
+vaippAm – being the wealth (that is their purushArththam \[goal\])  
+marundhAm – medicine (that is the means to remove the obstacles to accomplish that goal)  
+eppAl – all places (starting from Anandham of humans up to brahmA)  
+evarkkum – all chEthanas (jIvAthmAs)  
+nalaththAl – bliss  
+uyarndhu uyarndhu – in large quantity  
+appAl avan – unreachable (for the words and mind)  
+engaL – being for us (who are fully for him) alone  
+Ayar – (ignorant) cow-herd clan  
+kozhundhu – leader
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is the wealth (that is the goal) and the medicine (that removes the obstacles in attaining the goal) for his servitors and he protects them from being perished by being caught in the powerful senses which are controlled by the popular karmas (puNyam and pApam). How is that? Though his bliss is unreachable by words/mind compared to all jIvAthmAs in all places, he became the leader of our cow-herd clan (to protect us).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) being much greater than dhEvathAs starting with brahmA et al with respect to his auspicious qualities such as Anandham (bliss) etc., took birth in the clan of his devotees, and removes their obstacles which stop them from being with him by being their wealth and medicine.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+*Ayar kozhundhu* – the main person in the cow-herd clan. Just like [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is happy to be the primary deity among the dhEvathAs starting with brahmA, he is also happy to be the primary cow-herd boy among the cow-herd clan. In indiscipline etc., he is the leader among cow-herd boys.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *vaippAm* – Just like having some money in a leather pouch which is
+  prepared by taking the skin of a goat and keeping it safely in our
+  waist, that can be used as we desire,
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  too becomes submissive towards his devotees so that they can enjoy him
+  as they please – this explains “prApyathvam” (being the goal) of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+- *marundhAm* – Still,
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  is the greatest of all, makes himself available for the bound souls.
+  In such a case, how can they enjoy him?
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  himself removes the hurdles which stop them from enjoying him and
+  gives them the ability to enjoy him – this explains the “prApakathvam”
+  (being the means) of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+
+For whom is he the prApakam (means) and prApyam (goal)?
+
+- *adiyarai* – those who have eliminated the thought of “*na namEyam*”
+  (I will not worship srI rAma – srI rAmAyaNam yudhdha kANdam 36.11)
+- *valvinaith thuppAm thunjak kodAn avan* – For those who approach him
+  and exist for him alone, instead of leaving him after getting ulterior
+  benefits; he protects them from the senses which could finish them off
+  (by engaging them in worldly pleasures). thuppu – sAmarthyam
+  (ability).
+
+Where did he do this?
+
+- *eppAl …* – Greatness is present based on the place of existence and
+  the species; svargam \[heaven\] is different from bhUmi \[earth\];
+  dhEvas \[celestial entities\] are different from manushyas (humans); 
+  eppAl – in all these places; pAl means place in thamizh as in “appAl”
+  (there), “ippAl” (here); evarkku – all entities; “eppAl evarkkum”
+  means everywhere, everyone.
+- *nalaththAl uyarndhu uyarndhu* – As explained in thaiththiriya
+  upanishath Anandha valli “*yathO vAchO nivarththanthE*” – even by
+  increasing the bliss 100 folds at each level (humans, dhEvas …
+  brahmA), the bliss (among other qualities) of
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  cannot be comprehended. That is why he is explained in thaiththiriya
+  upanishath as “*Anandhamaya:*” (filled with abundance of bliss).
+- *engaL Ayar kozhundhE* – supreme person taking birth as one among the
+  cow-herd boys – is this to give up on his devotees? \[No – it is to
+  uplift them\]. Did he experience sorrow, bewilderment etc., (in
+  avathArams) to let his devotees go through sorrow, bewilderment etc?
+  \[No – it is to free them from such sufferings\]. The ultimate supreme
+  being, becoming ultimately ignorant cow-herd boy – was this to let his
+  devotees perish? \[No – it is to help them\].
+- *engaL* – **our** – couple of explanations:
+  - [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) cherishes
+    his relationship with the residents of the place where krishNa was
+    born (by saying “leader of **our** cow-herd clan”\].
+  - avathArams are for the devotees. Though his stealing butter etc.,
+    have already happened,
+    [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) previously
+    said
+    “[eththiRam](https://divyaprabandham.koyil.org/index.php/2015/06/thiruvaimozhi-1-3-1-paththudai-adiyavar/)”
+    and fainted. Similarly, here too, AzhwAr is saying krishNAvathAram
+    is for him only.
+- *Ayar kozhundhu* – the primary in the cow-herd clan. Such
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  will protect his devotees.
+</details>
+</details>
 </details>

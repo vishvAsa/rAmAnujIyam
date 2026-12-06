@@ -1,7 +1,6 @@
 +++
 title = "०३ कॊण्डाट्टुम् कुलम्पुनैवुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२१३ - ०३</summary>
 
 कॊण्डाट्टुम् कुलम्बुऩैवुम्  
@@ -227,5 +226,145 @@ But leaving them all behind, life suddenly departs.
 \(i\) The Ācāryas who have delved deep into the śāstras and acquired a keen insight of Vedanta, the spiritual domain, are no less keen in their observation of the mechanics of the mundane world, as revealed by the commentary on this song. A fellow who was nobody till yesterday, suddenly comes by a few chips and gets boosted by people around, waiting for a suitable opportunity to grab from him. The fellow of obscure origin and humble parentage, having risen to fortune, becomes vain and starts masquerading as one of high descent, under the cloak of his new-found wealth. Relations who would not acknowledge him earlier, throng round him now and openly parade their kinship with him. Fathers who would not even look at him and much less consider him as eligible for the hand of their daughters, now vie with each other in netting him. Our hero who has now amassed money which generally accumulates like the dried leaves dropped from the trees during autumn, also thinks it worthwhile to marry, although he is well beyond the borders of youth. The poor girl, his partner, still in her teens, falls an easy prey to the prying eyes of the greedy youngsters around. The home is jolly well there, built by our hero for him and his wife to live in privacy, but, leaving all these behind, he gives up his ghost one day all of a sudden. Oh, how pathetic! The Āḻvār doesn’t want to stay in this abode any more, watching such harrowing scenes.
 
 \(ii\) *Think not of this vassal as before*. As one Ciṟṟāḷkoṇṭār would put it, the Saint wants the Lord to note that his present appeal is not on a par with his earlier ones, being the offshoot of his mental agony over the calamitous ways of the world and the Lord should not, therefore, ignore his call even as people are prone to ignore the continual tittle-tattles of the newt (wall-lizard).
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In third pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Even while entities are having high birth etc, I am unable to tolerate seeing their death; please accept me at your divine feet and engage me in your service so that I won’t have to meditate upon these sufferings”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+koNdAttum – due to having wealth, the praises done by the \[people of the\] world  
+kulam punaivum – pride of being born in high family heritage (which was not there, but assumed)  
+thamar – the paternal relatives (who arrived seeing the wealth)  
+uRRAr – other relatives
+
+(and the cause for that)  
+vizhu nidhiyum – the glorious wealth
+
+(acquired, due to having such wealth)  
+vaNdu Ar pU kuzhalALum – the enjoyable damsel who is having hair-locks, filled with beetles.  
+manai – the distinguished residence which is where the damsel is enjoyed  
+ozhiya – while all these remain  
+uyir mAydhal – losing one’s life  
+ulagiyaRkai – this worldly nature  
+kaNdu – seeing  
+ARREn – I am unable to tolerate;  
+kadal vaNNA – Oh one who is having ocean-like boundless physical beauty!  
+adiyEnai – me who became enslaved to you (losing to your beauty)  
+paNdE pOl – like previously (when I called for you in separation)  
+karudhAdhu – instead of thinking  
+un adikkE – to exist exclusively for your divine feet  
+kUvi – invite  
+paNi koL – mercifully accept my service.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+While \[worldly people have\] glorious wealth, and due to having such wealth, are praised by the world,the pride of being born in high family heritage, the enjoyable damsel who is having hair-locks filled with beetles \[coming to drink the honey in hair-locks\], the distinguished residence which is where the damsel is enjoyed etc, remain, one loses one’s life – such is the nature of this world and I am unable to tolerate seeing it. Oh one who is having ocean-like boundless physical beauty! Instead of thinking about me like previously, you invite me to exist exclusively for your divine feet and mercifully accept my service.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *koNdAttum* – Previously one would be a nobody, but after acquiring
+  little bit of wealth, he would be known as “*mudhaliyAr*” (master).
+  [AzhwArs](http://acharyas.koyil.org/index.php/azhwars/) only glorify
+  as said in [thiruvAimozhi
+  3.7.1](https://divyaprabandham.koyil.org/index.php/2016/09/thiruvaimozhi-3-7-1-payilum-sudaroli/)
+  “*payilum thiruvadaiyAr*” (those who have the wealth of being together
+  with
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  eternally).
+- *kulam punaivum* – Once he acquired some wealth, others will praise
+  him as if he was born in a great family heritage.
+- *thamar* – For such people, their blood relatives would be others
+  \[not those who are interested in bhagavAn\]. Previously \[before
+  acquiring wealth\], those who considered identifying him to be a
+  relative as lowly, would now claim close relationship.
+- *uRRAr* – Previously those who said as in “It is not worthy to have a
+  relationship \[like marital engagement between sons/daughters\] with
+  him; it will be an insult for us” are now saying “It would be nice to
+  have some relationship with him” and are eagerly approaching him.
+- *vizhu nidhiyum …* – Just like dry leaves will accumulate without
+  anyone realising, he will acquire some great wealth; not knowing how
+  to spend such wealth, he will use that to attract a damsel towards him
+  without knowing what he is doing. She is explained as – *vaNdAr pUm
+  kuzhalAL*. Her \[hair’s\] freshness will be enjoyed by the beetles and
+  not him. He accepts at an \[old\] age when he is no longer fit to
+  enjoy her. \[But\] for
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), every
+  enjoyment is
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  only as said in thiruvAimozhi 5.1.8 “*sElEy kaNNiyarum perum selvamum
+  nan makkaLum mElAth thAy thandhaiyarum*” (beautiful fish-eyed girls,
+  great wealth, good children, praiseworthy parents).
+- *manai ozhiya* – To enjoy along with her, he will build with great
+  efforts, multi-storeyed building in his land.
+- *uyir mAydhal* – While all of these remain, and eagerly waiting to
+  enjoy her, he will suddenly die.
+- *kaNdu ARREn ulagiyaRkai* – I cannot tolerate such activities of the
+  world.
+- *kadal vaNNA* – There is a form which can be enjoyed which is
+  different from this worldly sufferings. Mercifully show your
+  invigorating form to eliminate the stress of meditating upon their
+  suffering.
+- *adiyEnaip paNdE pOl karudhAdhu* – Don’t consider about me in your
+  divine heart as seen before in thiruviruththam 1 “*poyn ninRa gyAnam*”
+  – there I only looked at the faults of myself in this samsAram
+  (material realm) and said “*inninRa nIrmai ini yAm uRAmai*” (I cannot
+  tolerate this lowly nature anymore). But now, I am saying this after
+  being fully engaged in bhagavath vishayam (matters related to
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)).
+  siRRAL koNdAr (a SrIvaishNava) said “emperumAn cannot remain
+  indifferent towards
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who keeps
+  repeating the same thing \[requesting to accept him in paramapadham\]
+  like a lizard which keeps making the same noise”. Alternative
+  explanation – Previously I requested to be freed from this samsAram
+  only seeing my own suffering and now I am requesting based on the
+  suffering of others.
+- *un* … – You should invite me at your divine feet and engage me in
+  kainkaryam. Even after reaching your divine feet, only if I am engaged
+  in kainkaryam, will I remain there without returning; this being the
+  case, you should engage me in eternal service.
+- *kUyp paNi koLLE* – Like saying “Give some food and engage in work”
+  \[[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
+  “invite me and engage me in kainkaryam”\].
+</details>
 </details>
 </details>

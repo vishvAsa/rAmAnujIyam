@@ -1,7 +1,6 @@
 +++
 title = "०५ ऎन्रुनिन्रेतिगळुम् शॆय्यवीन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५२३ - ०५</summary>
 
 ऎन्रुनिन्रेतिगळुम् शॆय्यवीन् शुडर्वॆन्मिन्नुक्कॊल्?  
@@ -177,5 +176,115 @@ Oh, Elders, see I can’t how I can survive at all.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Lord’s smiles are likened to the lightning, with this difference that unlike lightning which is seem during a split second, the lightning smiles of the lord stay on and reveal the radiance of His red lips on which they keep dancing. The smiles are also likened to white pearls. The Āḻvār seems to have currently on view the smiles on Lord Kṛṣṇa’s lips when He was holding Mount Govardhana aloft. But then, there a whole township took shelter but poor Nāyakī cannot find a single spot where she can take shelter and escape from the current oppression. Speaking about the Lord’s smiles, Śrī Nampiḷḷai admirably elucidates that they dance on His lips and are thus virtually at the entrance of the lips; they should, as such, have been dealt with first and the lips thereafter. The smiles, therefore, oppress the Nāyakī, now, resenting, as it were, their relegation from the natural order.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fifth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “krishNa’s smile is greatly tormenting me”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “The gentle smile of krishNa who effortlessly lifted gOvardhana, is tormenting me; I am not seeing any place where I can escape and save myself”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Fifth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is mercifully explaining how his divine smile torments him saying “While I am present at the entrance of the face, how can these go first?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+enRum – always  
+ninRE – remaining fixed  
+thigazhum – shining  
+seyya – reddish  
+In – gave birth  
+sudar – having radiance  
+veN – white  
+minnukkol – is it a lightning?  
+anRi – otherwise  
+en – my  
+Avi – life  
+adum – tormenting  
+aNi – set in a row  
+muththam kolO – are they like pearls?  
+aRiyEn – I am unable to determine;  
+kunRam – gOvardhana  
+eduththa – lifted and protected  
+pirAn – great benefactor’s  
+muRuval – smile (which occurred due to the joy of protecting)  
+enadhu – my  
+Avi – soul  
+adum – burning;  
+annaimIr – Oh mothers (who are advising even at this stage)!  
+enakku – for me  
+uyvidam – a place to escape  
+onRum – any  
+aRiginRilEn – I don’t know.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Is it a white lightning with radiance which gives birth to reddish shine which always remains fixed? Otherwise, are they like pearls set in a row, which are tormenting my life? I am unable to determine; the smile of the great benefactor who lifted gOvardhana and protected, is burning my soul; oh mothers! I don’t know any place for me to escape.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *enRum* … – Always shining, is this a white lightning which gives
+  birth to reddish radiance? While the redness in the divine lips appear
+  together with the whiteness in the row of his divine teeth, it appears
+  that the redness in the divine lips was given birth by the white
+  teeth. This is said as “*achirAmSu:*” (lightning – which appears and
+  disappears). When said to harm others, the teeth are tightening up and
+  coming at us.
+- *anRi* – Otherwise, is this the row of his pearl like divine teeth,
+  which are aimed at finishing me?
+- *aNi muththam kolO* – It appears like an elephant which is decorated
+  and has appeared.
+- *aNi muththam* – Beautiful teeth. Previously, it was explained in
+  “*veN minnukkol*“, how the teeth tormented due to being together with
+  the divine lips; here, its independent torment is highlighted.
+- *kunRam eduththa …* – The smile of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  lifted the mountain and protected the cowherd girls from the rain, has
+  become harmful only to me. Did he not protect the cows? It is said in
+  SrIvishNu purANam 5.11.13 “*gOgOpijana sankulam \| athIvArtham*”
+  (cows, cowherd boys and girls are all suffering, he started thinking
+  immediately \[for their protection\]). He removed the sorrow caused by
+  the rain, by lifting the mountain, and stood smiling to remove their
+  anguish.
+
+When asked “But, can you not find a place where it (smile) is not present?”, she responds,
+
+- *onRum* … – She is saying “I started searching ‘if there is any place
+  where I can escape and be saved’; but I am not seeing any such place”;
+  alternatively, she is saying “I can only see the previously explained
+  beauty causing harm, but not finding any place to escape”.
+</details>
 </details>
 </details>

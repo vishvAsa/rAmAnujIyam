@@ -1,7 +1,6 @@
 +++
 title = "०७ मॆय्यवर् पल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४०४ - ०७</summary>
 
 मॆय्यमर् पल्गलऩ् नऩ्कणिन् दाऩुक्कु,  
@@ -160,5 +159,99 @@ The Nāyakī’s mother says that her daughter sincerely believed that all these
 प्र। मॆयर्-शरीर दॊडनॆ, अमर्- सेरिकॊण्डिरुव, पल् कल अनेक आ भरणगळन्नु, नन्नु आस्थान कु चॆन्नागि (रमणीयवागि) धरिसिरुव स्वामिगॆ, पै अरर्वि अ-विस्त्रत मणॆगळुळ्ळ शेषशयनद मेलॆ, पळ्ळियिनानुक्कु - मलगिरुव स्वामिगॆ, कैयॊडु काल् शॆय्य- कैगळॊडनॆ कालुगळू कॆन्दावरॆयन्तॆ इरुव, कण्णपिरानुक्कु - श्री कृष्ण स्वामिगॆ (म होपकारकनाद स्वामिगॆ), ऎण्णॆ-नन्न, तैयल्- विलक्षणस्वरूपवुळ्ळ ई कनैयु, इ न्यूदु- अर्पिसिदुदु, तन्नुडै तन्न, शाये - कानिये बिट्टळॆन्दु भाववु.)
 
 ता॥ अनेक दिव्याभरण भूषितनागियू, शेषशायियागियू, पद्मसदृश हस्तपादनागियू इरुव श्री कृष्णस्वामिगॆ नन्न ई विलक्षण रूपवुळ्ळ कनैयु तन्न कास्तियन्नु अर्पिसि इदाळॆ,
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the seventh pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says “My daughter being captivated by the ornaments of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), who is resting in the milky ocean, lost her beauty”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mey – with the divine form  
+amar – fitting well  
+pal – countless  
+kalan – ornaments  
+nangu – to be beautiful  
+aNindhAnukku – having worn  
+pai – having expanded hoods  
+aravin aNai – on the serpent bed  
+paLLiyinAnukku – mercifully resting  
+kaiyodu – with divine hands  
+kAl – divine feet also  
+seyya – being reddish  
+kaNNan – obedient towards his devotees  
+pirAnukk – for the benefactor  
+en – my  
+thaiyal – very beautiful daughter  
+izhandhadhu – lost  
+thannudai – her distinguished  
+chAy – collective beauty
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+My very beautiful daughter lost her distinguished collective beauty for [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is wearing countless beautiful ornaments which are fitting well with his divine form, who is mercifully resting on the serpent bed which is having expanded hoods, who is having reddish divine hands and divine feet and who is obedient towards his devotees.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *mey amar pal kalan* – The ornaments starting with crown and ending
+  with anklets which appear to have naturally grown out of his divine
+  body \[such perfectly fitting ornaments\].
+- *nangaNindhAnukku* – The apt beauty due to the ornaments being worn by
+  the one who qualifies to wear them.
+- *pai aravu* … – AdhiSEsha (serpent) who is having his hoods expanded
+  due to coming in contact with
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and
+  who is having fragrance, softness, coolness etc as his nature.
+  emperumAn who is having such AdhiSEsha as his mattress and who is
+  mercifully resting on it. Even AdhiSEsha appears to be an ornament for
+  him; an ornament with endless faces. The mattress which highlights the
+  decorations which were explained previously.
+- *kaiyodu kAl* … – krishNa who is having the reddish divine hands and
+  feet which have contrasting complexion to his blackish divine body,
+  and who is the benefactor. Due to his togetherness with
+  thiruvananthAzhwAn (AdhiSEshan), his limbs become complete.
+- *en thaiyal* … – My daughter lost her collective beauty which improves
+  her look, just as a gem appears attractive due to its radiance. He
+  manifested his removable ornaments and took away her irremovable
+  ornament \[her collective beauty\]. thaiyal – girl; chAy – lAvaNyam
+  (collective beauty).
+</details>
 </details>
 </details>

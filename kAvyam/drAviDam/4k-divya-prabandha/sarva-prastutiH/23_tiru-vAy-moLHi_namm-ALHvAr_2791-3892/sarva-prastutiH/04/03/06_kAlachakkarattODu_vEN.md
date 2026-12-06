@@ -1,7 +1,6 @@
 +++
 title = "०६ कालचक्करत्तॊडु वॆण्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१५० - ०६</summary>
 
 काल सक्क रत्तोडु वॆण्सङ् गम्गै येन्दिऩाय्,  
@@ -210,5 +209,148 @@ With the victorious anklets on, shall my head decorate.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 In the pieceding songs of this decad, the Lord’s love for the Āḻvār was expatiated on, and now, the Āḻvār’s reciprocal love for the Lord is being talked about. The Āḻvār avers that, even if the Lord studiously kept Himself away without responding to the repeated calls from him, His feet shall always adorn his head. It might be asked how the Lord’s feet could adorn the Āḻvār’s head, even when He is away. The Āḻvār subsists only on the sweet contemplation of the Lord’s feet and when he says, as above, he is only dwelling in his thoughts.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In sixth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Oh [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who has such love towards me! even if you don’t unite with me, your existence itself is my sustenance etc”. Why is AzhwAr now talking about his own love towards emperumAn \[as this decad is about emperumAn’s love towards AzhwAr\]? It is to indicate that the great love of emperumAn towards AzhwAr, caught on to AzhwAr and made AzhwAr also reciprocate such love towards emperumAn.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Sixth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “even if you, who has such love towards me, do not come to me, your existence only is my sustenance etc”. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Though I did not help you, just as my existence is your sustenance etc, even if you don’t come, your existence is my sustenance etc”. While, AzhwAr is talking about [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s love, why did he mention about his own love here? When two people unite and enjoy, the joy which is derived is common for both; in this, previously AzhwAr spoke about emperumAn’s love; now, he is saying that emperumAn’s overflowing love made him to manifest such love towards emperumAn as well.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kAlan – having the nature of becoming kAla (the destroyer) (to destroy the enemies)  
+chakkaraththodu – with thiruvAzhi (divine chakra, disc)  
+veL sangu – SrI pAnchajanya conch which has (contrasting) white colour  
+am – beautiful (adding grace to them)  
+kai – in the divine hand  
+EndhinAy – one who held
+
+(while having the tools for protection in this manner)  
+gyAlam – for the world (which is protected)
+
+(when faced with danger, to avoid it being consumed by the deluge)  
+muRRum – without a trace  
+uNdu – placing it in his stomach and protecting it  
+umizhndha – (after the deluge) spitting it out to let it see the outside  
+nArAyaNanE – Oh nArAyaNa (who has natural relationship)!  
+enRu enRu – saying these aspects repeatedly  
+Olamittu – crying out  
+nAn – I (who is not worthy of your arrival)  
+azhaiththAl – even if I called  
+onRum – without any indication (of your arrival, as said in periya thiruvanthAdhi 8 “*arugum suvadum therivuNarOm*” (we don’t have the ability to approach you or know the means to approach you))  
+vArAy Agilum – even if you don’t arrive  
+en sennikku – for my head (for me who cannot sustain without you)  
+un – your (the master)  
+kamalam anna – infinitely enjoyable like a lotus flower  
+kurai – making sounds of bravery (which highlight the protection for your devotees)  
+kazhal – divine feet  
+kOlam Am – shining radiantly as decoration.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Even if I said “Oh nArAyaNa who is holding in the beautiful divine hands, the thiruvAzhi which is having the nature of becoming kAla (the destroyer) and SrI pAnchajanya conch which has (contrasting) white colour, and who places the world in your stomach, protecting it and then spitting it out to let it see the outside!” repeatedly, cried out and I called you, and if you don’t arrive or don’t show any indication of your arrival, your infinitely enjoyable lotus flower like divine feet which make sounds of bravery are the shining radiant decoration for my head.
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) indicates “Love at your divine feet is that which sustains me”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kAla chakkaram* … – This is how
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) calls out.
+  Oh one who gently holds \[like holding a flower\] the divine chakra
+  which is an enemy for the opponents and white Sanka which is a
+  contrast for your dark complexion, in your beautiful hand, which
+  should be checked for evil-eyes even when there is nothing on them
+  \[what to speak, when the conch and disc are present in them?\]! Like
+  pristine whiteness is the identity for pAnchajanya, destroying the
+  enemies is the identity for thiruvAzhi (sudharSana chakra).
+- *gyAla muRRum …* – When he is decorated with these weapons as
+  ornaments, instead of remaining indifferent when his vibhUthi
+  (belongings) is suffering, he would help when needed. During total
+  deluge, he would place the world in his stomach and protect it, and
+  when the deluge is over, he would let it out – in this manner he will
+  completely protect all.
+- *nArAyaNanE* – Protecting fully in this manner, and the protected ones
+  not having to feel “He protected me, how am I going to payback?”, he
+  is naturally related. One does not feel “My mother cared for me when I
+  was in her stomach, what can I do for her in return?” – that is due to
+  natural relationship;
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  also similar to mother as said in periya thirumozhi 11.6.6 “*thAy
+  irukkum vaNNam ummaith than vayiRRiruththi uyyak koNdavan*” (Like a
+  mother, he kept you \[all\] in his stomach and protected you).
+- *enRu enRu* – Speaking about the combination of the divine hand and
+  the AzhwArs (weapons, Sanka and chakra, who are indicated as
+  SangaththAzhwAr and chakkaraththAzhwAr), his protection as required at
+  specific times, the natural relationship even if such beauty and
+  helping tendency was there. By repetition,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s individual
+  engagement in each aspect is highlighted.
+- *Olamittu nAn azhaiththAl* – When I who is powerless, call out for
+  you. When I call out in high pitch so that you hear my cry and are
+  shaken so much that you have to come, even when you are in
+  paramapadham.
+- *OnRum vArAy Agilum* – As said in mahAbhAratham udhyOga parvam “…
+  *kuSasthalE nivasathi sa cha prAtharihaishyathi*” (Oh vidhura! krishNa
+  who came from upaplAvya, is now staying in kuSasthalam. In the
+  morning, he will arrive here), even if there is no scope for “he had
+  left from his abode and have arrived here”. “*nAmagrAhancha nAthasya
+  SIthala: kAhaLadhvani:*” (The trumpet sound which resembles the name
+  of krishNa, will have a cooling effect).
+- *kOlamAm en sennikku* – For my head which considers as said in SrI
+  rAmAyaNam ayOdhyA kANdam 98.8 “*yAvanna SaraNau bhrAthu:
+  pArthivavyanjanAnvithau \| SirasA dhArayishyAmi  na mE
+  SAnthirbhavishyathi \|\|*” (Until I behold the divine feet of my
+  brother SrI rAma who has all qualities of being a king, I will not
+  have peace), \[your divine feet as\] decoration.
+- *un kamalam anna* – As people would desire to wear fresh flowers
+  \[[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is
+  desiring the lotus like divine feet of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\].
+- *kurai kazhalE* – kurai can mean vastness, which indicates enjoyable
+  nature of the divine feet; it can also mean the sound of ornaments
+  \[decorating the feet\]. Why is AzhwAr saying “*vArAyAgilum kOlamAm*”
+  (even if you don’t come, your divine feet are my decoration)?
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You
+  should not avoid coming here. But if that happened \[you did not
+  arrive\], this is my thinking”. AzhwAr is saying “you have pushed me
+  to such a state \[of deep attachment towards you\]”. Naturally, AzhwAr
+  would say “*ninnalAl ilEn kAN*” (I won’t exist without you).
+</details>
 </details>
 </details>

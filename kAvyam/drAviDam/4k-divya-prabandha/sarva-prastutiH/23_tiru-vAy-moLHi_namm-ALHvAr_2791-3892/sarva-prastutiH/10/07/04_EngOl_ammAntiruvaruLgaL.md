@@ -1,7 +1,6 @@
 +++
 title = "०४ ऎन्गॊल् अम्मान्तिरुवरुळ्गळ्?"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८५२ - ०४</summary>
 
 ऎन्गॊल् अम्मान्तिरुवरुळ्गळ्? उलगुम् उयिरुन्तानेयाय्  
@@ -182,5 +181,176 @@ es
 (*a*) The Asuras, who prattle heresies, that is, go about shouting that the Lord is devoid of form and attributes, dwindle down with shame the moment they see the Lord in His worshippable Form in Tirumāliruñcōlai, in all His splendour.
 
 (*b*) Those, that hitherto belittled the greatness of Saint Nammāḻvār, in terms of his parentage and all that, also shrink down with shame, when they see the Lord’s profusion of love for the Āḻvār.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fourth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains emperumAn’s love towards AzhwAr’s body and thirumalai due to its being the abode where emperumAn can enjoy AzhwAr.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(Just as how a town is surrounded to capture a single person, to capture me)  
+ulagum – all the worlds  
+uyirum – all the creatures  
+thAnE Ay – to be himself (being antharAthmA, by pervading everywhere)
+
+(not stopping with that)  
+naNNA – not interested (in surrendering unto him)  
+asurar – demoniac persons  
+naliya – to be destroyed
+
+(like the one who is searching for a place to acquire me, through the act of measuring the three worlds)  
+gyAlaththUdE – in the earth  
+nadandhu uzhakki – walked around, stepping on it  
+then – south  
+koL – having  
+thisaikku – for the direction  
+thiladhamAy ninRa – one which is held on the head  
+thirumAlirunjOlai – having the name thirumAlirunjOlai  
+nangaL – enjoyable for those who are like us  
+kunRam – divine hill  
+kaividAn – not abandoning (considering it to be a favourable abode to acquire me);
+
+(through that)  
+en udalam – my body  
+nangu – very much  
+kai vidAn – not abandoning;  
+ammAn – lord’s  
+thiruvaruLgaL – the acts of Seelam (simplicity) which favour us  
+enkol – how \[amazing\] are they?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn, being all the worlds and creatures, destroyed the demoniac persons who are not interested in him, stepped on the earth and walked around; he is not abandoning the divine hill named thirumAlirunjOlai which remains atop the head of the southern direction and is enjoyable for those who are like us; he is also certainly not abandoning my body. How \[amazing\] are the acts of emperumAn’s Seelam which favour us?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *enkol ammAn thiruvaruLgaL* – For sarvESvaran, there is no scope for
+  bewilderment without any reason! \[Even after doing so much for me, he
+  is still thinking that he has not done anything for me\]
+- *ulagu …* – Why is he anguishing as if he is having any shortcoming?
+- *nangu en udalam kai vidAn* – Just as a prideful prince will be at the
+  gates of a lowly woman.
+- *nangu en udalam* – sarvESvaran will tell those who asked him “This is
+  the divine body which gave AzhwAr to us”.
+- *nangu* – Well. Very much.
+- *en udalam* – He remained “Whatever AzhwAr considers as his, that is
+  desirable for us”. He said “Is there anything that can be given up in
+  my ‘*adangezhil sampaththu*‘ (fully beautiful wealth – [thiruvAimozhi
+  1.2.7](https://divyaprabandham.koyil.org/index.php/2015/05/thiruvaimozhi-1-2-7-adangu-ezhil/))?”
+- *gyAlaththu …* – How long has he roamed around and tried to acquire
+  this result? A chEthana (sentient being) can say that the activities
+  of the lord who is common to all, are for the chEthana. \[On
+  emperumAn’s thrivikrama avathAram\] It appears that whatever is said
+  by indhra as “I got my kingdom”, mahAbali as “I got my magnanimity
+  established”, and some say “I became pale” \[thirumangai AzhwAr said
+  periya thirumozhi 9.4.2 “*munnam kuRaLuruvAy mUvadi maN koNdaLandha –
+  mannan saridhaikkE mAlAgip pon payandhEn*” (I became bewildered and
+  acquired paleness on hearing the incident of emperumAn previously
+  accepting three feet of land and measuring the world)\], are all
+  making AzhwAr say “he has done this for me”.
+- *thenkoL …* – thirumAlirunjOlai which is an ornament for the southern
+  direction.
+- *nangaL kunRam* – The secluded place where the devotees interact with
+  emperumAn.
+- *nangaL kunRam kai vidAn – nangu en udalam kai vidAn* – emperumAn
+  considers thirumalai as prApakam (means) and AzhwAr’s divine body as
+  prApyam (goal). AzhwAr’s divine body is the goal and his presence in
+  thirumalai is for that purpose only.
+- *naNNA asurar naliyavE* – As said in pazhamozhi nAnURu “*nedum pagai
+  thaRcheyyath thAnE kedum*” (As one performs the right duties, the old
+  enemies will be destroyed naturally), as emperumAn resides in this
+  abode without leaving, the demoniac clan got destroyed. pAsuram should
+  be rearranged as “ulagum uyirum thAnEyAy – gyAlaththUdE nadandhuzhaki,
+  thenkoL dhisaikkuth thiladhamAy ninRa thirumAlirunjOlai nangaL kunRam
+  – naNNA asurar naliya – kai vidAn – nangennudalam kai vidAn – enkol
+  ammAn thiruvaruLgaL”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Fourth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains emperumAn’s love towards AzhwAr’s body and thirumalai due to its being the abode where emperumAn can enjoy AzhwAr.
+
+*enkol ammAn thiruvaruLgaL? ulagum uyirum thAnEyAy*  
+*nangen udalam kai vidAn gyAlaththUdE nadandhuzhakki  
+thenkoL dhisaikkuth thiladhamAy ninRa thirumAlirunjOlai  
+nangaL kunRam kai vidAn naNNA asurar naliyavE*
+
+emperumAn, being all the worlds and creatures, destroyed the demoniac persons who are not interested in him, stepped on the earth and walked around; he is not abandoning the divine hill namedthirumAlirunjOlai which remains atop the head of the southern direction and is enjoyable for those who are like us; he is also certainly not abandoning my body. How \[amazing\] are the acts of emperumAn’s Seelam which favour us?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+नाऩ्गाम् पासुरम्। ऎऩ् सरीरत्तै विरुम्बुवदऱ्कुक् कारणम् इन्दत् तिरुमलै आगैयाल् इरण्डैयुम् आदरित्तु इरण्डु इडङ्गळैयुम् कैविडामल् इरुक्किऱाऩ् ऎऩ्गिऱार्।
+
+*ऎऩ्गॊल् अम्माऩ् तिरुवरुळ्गळ्? उलगुम् उयिरुम् ताऩेयाय्*  
+*नऩ्गॆऩ् उडलम् कै विडाऩ् ञालत्तूडे नडन्दुऴक्कि*  
+*तॆऩ्गॊळ् तिसैक्कुत् तिलदमाय् निऩ्ऱ तिरुमालिरुञ्जोलै*  
+*नङ्गळ् कुऩ्ऱम् कै विडाऩ् नण्णा असुरर् नलियवे*
+
+ऎऩ्ऩैप्पिडिप्पदऱ्काग ऎल्ला उलगङ्गळुम् ऎल्ला प्राणिगळुम् ताऩेयागुम्बडि अन्दर्यामियाय् इरुन्दु अत्तुडऩ् निल्लामल् तऩ्ऩै आसैप्पडाद असुरर्गळ् नसिक्कुम्बडि पूमियिले मिगवुम् नडन्दु तॆऱ्कुत् तिसैक्कुत् तिलगमाय् निऩ्ऱ तिरुमालिरुञ्जोलै ऎऩ्ऱु पेरैक्कॊण्डिरुक्कुम्, नम् पोऩ्ऱवर्गळुक्कु अऩुबविक्कुम्बडि इरुक्कुम् तिरुमलैयैक् कैविडमाट्टाऩ्। ऎऩ् सरीरत्तैयुम् मिगवुम् कैविडामल् इरुक्किऱाऩ्। स्वामियाऩवऩुडैय उबगारङ्गळ् ऎप्पडि इरुक्किऩ्ऱऩ!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+नाल्कनॆय पासुरम्-  
+आळ्वाररु ऎंपॆरुमानर प्रीतियन्नु आळ्वारर देहद मेलॆ इट्टिरुवुदन्नु मत्तु तिरुमलैयल्लिद्दुकॊंडु आळ्वाररन्नु ऎंपॆरुमानरु आनंदिसुवुदन्नु विवरिसुत्तारॆ.  
+  
+**ऎन्गॊल् अम्मान् तिरुवरुळ्‍गळ् उलगुम् उयिरुम् तानेयाय्,  
+नन्गॆन्नुडलुम् कैविडान् ञालत्तूडे नडन्दुऴक्कि,  
+तॆन् कॊळ् तिशैक्कु त्तिलदमाय्‍ निन्‍ऱ तिरुमालिरुञ्जोलै,  
+नङ्गळ् कुन्‍ऱम् कैविडान् नण्णा अशुरर् नलियवे ॥  **
+  
+ऎंपॆरुमानरु ऎल्ला लोकगळू मत्तु जीविगळागिद्दुकॊंडु , अवरल्लि आसक्तियिल्लद असुररन्नु वधिसि, भूमिय मेलॆ इळिदु, इल्लि विहरिसुत्तारॆ. अल्लिंद दक्षिण दिक्किनल्लि बहळ ऎत्तरदल्लिरुव मत्तु ऎल्ल पर्वतगळिगू मुख्यवागिरुव , नम्मंतहवरिंद आनंदिसल्पडुव ताणवाद तिरुमालिरुंचोलैगॆ बंदु, अल्लिंद निर्गमिसदे अल्लिये इरुत्तारॆ. नन्न देहदल्लि नॆलॆसि अल्लिंदलू निर्गमिसदे इद्दारॆ. अवर शीलम् (सरळतॆ) ऎंतह अद्भुतवादुदु मत्तु नमगॆ ऒळितन्नु उंटुमाडुवुदु ऎंदु आळ्वाररु वर्णिसिद्दारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**नालुगव पाशुरमु- **आळ्वारुतो आनंदिंचगल तन निवासमैन तिरुमल पट्ल, तन शरीरमु पट्ल भगवानुडिकि उन्न प्रेमनु आळ्वारु दयतो विवरिस्तुन्नारु.
+
+ऎन्गॊल्‌ अम्मान्‌ तिरुवरुळ्गळ्‌? उलगुं उयिरुं तानेयाय्‌  
+नंगॆन्नुडलं कैविडान् ञालत्तूडे नडंदुळक्कि  
+तॆंकोळ्‌ तिशैक्कु त्तिलदमाय्‌ निन्ऱ तिरुमालिरुंजोलै  
+नंगळ्‌ कुन्ऱं कैविडान्‌ नण्ञा अशुरर्‌ नलियवे*  *
+
+समस्थ लोकालकु, समस्थ जीवराशुलकु सर्वकारकुडिगा उन्न भगवानुडु, अतडि पट्ल आसक्ति लेनि असुर प्रवृत्ति उन्न वाळ्ळनि नाशनं चेसि, ई भूमिपैन तन पादमु मोपि नडयाडाडु; मनलांटि वारु आनंदिंचेला, दक्षिण दिशलो शिखामणि अयिन तिरुमालिरुंजोलै अने दिव्य मलैनु (कॊंडनु) अतनु विडुवडु; खच्चितंगा अतडु ना ई देहान्नि विडुवडु. भगवानुडु सौशील्यततो मनकु अन्नि अनुग्रहालु प्रसादिस्तारु.
+</details>
 </details>
 </details>

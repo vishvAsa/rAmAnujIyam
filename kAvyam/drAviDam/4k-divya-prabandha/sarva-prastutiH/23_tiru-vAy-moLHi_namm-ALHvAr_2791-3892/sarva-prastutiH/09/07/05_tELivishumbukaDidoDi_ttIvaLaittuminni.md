@@ -1,7 +1,6 @@
 +++
 title = "०५ तॆळिविशुम्बुकडिदोडि त्तीवळैत्तुमिन्निलगुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७४३ - ०५</summary>
 
 तॆळिविशुम्बुकडिदोडि त्तीवळैत्तुमिन्निलगुम्  
@@ -185,5 +184,101 @@ With all the affection He bestows on the heaven impeccable.
 \(iii\) *This Sinner’s heart*: The sin, alluded to, is the Nāyakī’s inability to envision the Lord, although He is very much in her heart. One Ciṟṟāḻkoṇṭāṉ would say: “It is indeed a long distance between the actual realisation of God and the mere inward mental conception of the Lord. To aspire for the former, right when God-love blooms in one’s heart, is like opening a cloth-shop and announcing to the public that clothes are ready for sale while the cotton for these clothes is still lying raw in its pods on the tree.” [As the Englishman would put it this is like attempting to sell the lion-skin even before the lion is hunted].
 
 \(iv\) *Convey my message*: The message from one, on whose locks the flower has dried down to a mere shred, to Him whose, locks are bedecked with flowers, shedding honey profusely.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fifth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says to the clouds “If you ask me ‘would he acknowledge us if we speak to him on your behalf?’ I would say ’emperumAn who showed me the love he shows towards paramapadham, will acknowledge; hence you put forth my request to him’ “
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+theLi visumbu – in the pure sky  
+kadidhu Odi – quickly running (as if walking quickly on the ground, showing urge for my sake)  
+thI vaLaiththu – like a ring of fire carried around  
+min ilagum oLi mugilgAL – Oh clouds which are having increased beauty due to the presence of lightning which is shining!  
+thirumUzhikkaLaththu – in thirumUzhikkaLam  
+uRaiyum oNsudarkku – due to the eternal presence there, one who is having distinguished radiance of qualities such as sauSeelyam, saulabhyam etc  
+theLi visumbu – pure divine sky  
+thirunAdA – as one who is having perfect wealth  
+thIvinaiyEn manaththu – in my heart; I who am having the sin of being pained after union \[due to the separation\]  
+uRaiyum – residing in a concealed manner  
+thuLi – sprouted  
+vAr – and flowing  
+kaL – having honey  
+kuzhalArkku – for the one who is manifesting his beautiful hair  
+en thUdhuraiththal – the message saying “You, being kESava, are to eliminate my klESa (sorrow)”  
+seppumin – please convey!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh clouds which are having increased beauty due to the presence of lightning which is shining and which are quickly running in the pure sky like a ring of fire carried around! emperumAn is having distinguished radiance of qualities such as sauSeelyam, saulabhyam etc due to the eternal presence in thirumUzhikkaLam; he is having the perfect wealth which is the pure divine sky; I am having the sin of being pained after union and he is residing in my heart in a concealed manner; please convey the message to such emperumAn who is manifesting his beautiful hair having honey which is sprouted and flowing, saying “You, being kESava, are to eliminate my klESa (sorrow)”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *theLi visumbu kadidhu Odi* – In the sky which is pure and
+  supportless, moving quickly as if walking quickly on the ground. She
+  considers their urge to be for her sake.
+- *thI vaLaiththu min ilagum* – Lightning is shining like a ball of
+  fire. The clouds are with lightning just as someone who is dark will
+  carry a lamp along to reveal the presence.
+- *oLi mugilgAL* – Oh clouds which are having beautiful form due to the
+  contrasting colours!
+- *thirumUzhikkaLaththu uRaiyum oNsudarkku* – One who has increased
+  radiance due to his eternal residing in thirumUzhikkaLam. Your form
+  resembles his form.
+- *theLi visumbu …* – He is showing the love he has for parampadham,
+  towards my heart and resides there.
+- *thI vinaiyEn* – I have committed sin which makes me unable to see him
+  though he is shining in my heart. For this, siRRAL koNdAn explains
+  “Just as one would discuss about the rate of the garment, while the
+  cotton is still in the plant, while he has paramapadham as his royal
+  assembly, ignoring it, to remain in front of me, he is shining in my
+  heart”. But this does not fit with the overall theme of this decad; it
+  is just a statement based on a momentary experience.
+- *thuLi vAr kaL kuzhalArkku* – For the one who has hari in which hair
+  is overflowing; when an expert wears flowers, we can see the
+  overflowing honey instead of the flower itself.
+- *en thUdhu uraiththal seppuminE* – Please go an inform the message of
+  me who is having withered flowers in my head, to him. Inform him my
+  state of having to send messenger while he had lovingly said that he
+  will come himself.
+</details>
 </details>
 </details>

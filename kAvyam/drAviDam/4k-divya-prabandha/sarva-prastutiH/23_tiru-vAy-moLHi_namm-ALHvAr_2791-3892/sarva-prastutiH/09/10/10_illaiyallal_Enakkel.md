@@ -1,7 +1,6 @@
 +++
 title = "१० इल्लैयल्लल् ऎनक्केल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७८१ - १०</summary>
 
 इल्लैयल्लल् ऎनक्केल् इनियॆन्कुरै?  
@@ -153,5 +152,140 @@ Tiru (Lakṣmī), His lotus-born spouse.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār disclosed in the preceding song that he enjoys absolute freedom from miseries and that there is hardly any felicity that he lacks. He now says that this blissful state can be attained even by those who are incapable of pursuing the hard line of Bhakti or the path of loving surrender to His sweet grace (Prapatti), by merely mentioning the name of the holy centre, known as Tirukkaṇṇapuram. There dwells the Lord on whose winsome chest always stays the inseparable Divine Mother, the unfailing Mediatrix, the great intercessor between God and man, the very personification of grace, ever ready to wink at our countless transgressions.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the tenth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) again explains his own benefit out of great joy and says “if one is not able to perform bhakthi or prapaththi, one can simply say thirukkaNNapuram to have all the sorrows eliminated”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+alli – having lotus as the abode  
+mAdhar – lakshmi who is best among women  
+amarum – eternally residing  
+thirumArbinan – one who is having divine chest  
+kallil Eyndha – with abundant rocks  
+madhiL sUzh – surrounded by fort  
+thirukkaNNapuram – thirukkaNNapuram  
+solla – as one says  
+nALum – always  
+thuyar – sorrows  
+pAdu – close  
+sArA – will not come.
+
+(Hence)  
+enakku – for me  
+allal – sorrow of lacking enjoyment  
+illai – will not have;  
+ini – now  
+en kuRai – what is there to worry?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+lakshmi, who is the best among women and is having lotus as her abode, is eternally residing in the divine chest of emperumAn who is residing in thirukkaNNapuram which is surrounded by fort made of abundant rocks; as one says “thirukkaNNapuram”, sorrows will never come close. I will not have the sorrow of lacking enjoyment; now, what is there to worry?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *illai allal* – All sorrows will disappear.
+- *enakkEl ini en kuRai* – What is there to worry for me, now? Since all
+  the hurdles for enjoying bhagavAn, which are the sorrows, have been
+  eliminated, do I need to go and find the special abode \[of
+  paramapadham\] for my enjoyment?
+- *alli …* – One who has the divine chest which is the permanent abode
+  of periya pirAttiyAr. The one \[SrI mahAlakshmi\] who says as in SrI
+  rAmAyaNam yudhdha kANdam 116-45 “*nakaSchin nAparAdhyathi*” (there is
+  none who has not committed a wrongful deed) is with him, so that he
+  would not abandon those who surrender unto him, finding faults in
+  them. As one says the name of the town “thirukkaNNapuram” \[their
+  sorrows will be eliminated\]. Those who do not have the
+  tools/faculties to engage in bhakthi yOgam and those who do not have
+  the firm faith to perform prapaththi, can simply say
+  “thirukkaNNapuram” to have all their sorrows eliminated.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Tenth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) again explains his own benefit out of great joy and says “if one is not able to perform bhakthi or prapaththi, one can simply say thirukkaNNapuram to have all the sorrows eliminated”.
+
+*illai allal enakkEl ini en kuRai?  
+alli mAdhar amarum thirumArbinan*  
+*kallil Eyndha madhiL sUzh thirukkaNNapuram*  
+*solla nALum thuyar pAdu sArAvE*
+
+lakshmi, who is the best among women and is having lotus as her abode, is eternally residing in the divine chest of emperumAn who is residing in thirukkaNNapuram which is surrounded by fort made of abundant rocks; as one says “thirukkaNNapuram”, sorrows will never come close. I will not have the sorrow of lacking enjoyment; now, what is there to worry?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+पत्ताम् पासुरम्। तिरुमगळ् केळ्वऩाऩ सर्वेच्वरऩुडैय तिरुक्कण्णबुरत्तैच् चॊऩ्ऩवुडऩ् तुक्कङ्गळ् वारामल् इरुन्दऩ। ऎऩक्किऩि ऎऩ्ऩ कुऱै उण्डॆऩ्गिऱार्।
+
+*इल्लै अल्लल् ऎऩक्केल् इऩि ऎऩ् कुऱै?*  
+*अल्लि मादर् अमरुम् तिरुमार्बिऩऩ्*  
+*कल्लिल् एय्न्द मदिळ् सूऴ् तिरुक्कण्णबुरम्*  
+*सॊल्ल नाळुम् तुयर् पाडु सारावे*
+
+तामरैप्पूवै इरुप्पिडमाग उडैयवळाय् पॆण्गळिल् सिऱन्दवळाऩ लक्ष्मि निरन्दरमाग वाऴुम् तिरुमार्बऩै उडैयदाय्, कल्लाले सॆऱिन्द मदिळ्सूऴ्न्द तिरुक्कण्णबुरत्तैच् चॊऩ्ऩवुडऩ् ऎप्पॊऴुदुम् तुक्कङ्गळ् अरुगिल् वारामल् इरुन्दऩ। आदलाल् ऎऩक्कु ऎम्बॆरुमाऩै अऩुबविक्कामल् इरुक्कुम् तुक्कम् इल्लै। इऩि ऎऩ्ऩ कुऱैयुण्डु?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+हत्तनॆय पासुरम्-  
+आळ्वाररु पुनः तमगाद प्रयोजनवन्नु अतीव संतोषदिंद विवरिसुत्तारॆ, “यारिगादरू भक्ति मत्तु प्रपत्तियन्नु माडलु साध्यवागदिद्दरॆ , तम्म ऎल्ला दुःखगळन्नू दूरमाडिकॊळ्ळलु ‘तिरुक्कण्णपुरम्’ ऎंदरॆ साकु. “  
+***इल्लै अल्लल् ऎनक्केल् इनि ऎन्‍कुऱै,  
+अल्लि मादर् अमरुम् तिरुमार्बिनन्,  
+कल्लिलेय्‍न्द मदिळ् शूऴ् तिरुक्कण्णपुरम्  
+शॊल्ल , नाळुम् तुयर् पाडु शारावे ॥***  
+  
+ऎल्ला महिळॆयरिगिंत उत्तमळाद महालक्ष्मियु कमलवन्नु तन्न वासवन्नागि माडिकॊंडु, गट्टियाद बंडॆगळिंद कट्टिद कोटॆयिंद आवरिसल्पट्ट तिरुक्कण्णपुरदल्लि वासवागिरुव ऎंपॆरुमानर दिव्य वक्षस्थलदल्लि निरंतरवागि नॆलॆसिद्दाळॆ. आद्दरिंद यारादरू ‘तिरुक्कण्णपुरम्’ ऎंदु हेळिदरॆ साकु अवर दुःखगळॆल्लवू दूरवागुत्तदॆ. ननगॆ आ आनंदवन्नु कळॆदुकॊळ्ळुव दुःखद योचनॆयिल्ल. ईग एनु चिंतॆ ननगॆ?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**पदव पाशुरमु- ** “भक्ति प्रपत्तुलु चेयलेकपोयिना, मन बाधलु तॊलगिंचुकोवडानिकि तिरुक्कण्णपुरं अनि चॆप्पिते चालु”, अनि आळ्वारु तानु पॊंदिन प्रयोजनान्नि मरला गॊप्प आनंदंतो विवरिस्तुन्नारु.
+
+इल्लै अल्लल् ऎनक्केलिनियॆन्‌ कुऱै?  
+अल्लि मादर्‌ अमरुं तिरुमार्बिनन्‌  
+कल्लिल् एय्‌ंद मदिळ्‌ शूळ् तिरुक्कण्णपुरं  
+शॊल्ल नाळुं तुयर्‌ पाडु शारावे
+
+स्त्रीललो उत्तमुरालु, पद्म निवासि अयिन लक्ष्मि, राति बंडलतो निर्मिचबडिन कोटलतो चुट्टु मुट्टि उन्न तिरुक्कण्णपुरंलो कॊलुवै उन्न भगवानुडि दिव्य वक्ष स्थलमुलो नित्यनिवासि अय्यि उंदि; “तिरुक्कण्णपुरं” अनि ऒक्क सारि पलिकिते चालु दुःखालु ऎप्पटिकी दग्गरकु रावु. ‘आनंदं लेदु’ अने दुःखं नाकु कलुगदु; इक चिंत देनिकि?
+</details>
 </details>
 </details>

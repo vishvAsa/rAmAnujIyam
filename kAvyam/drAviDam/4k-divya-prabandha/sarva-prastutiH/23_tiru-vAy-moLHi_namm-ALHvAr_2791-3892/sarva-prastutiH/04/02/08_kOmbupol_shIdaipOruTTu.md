@@ -1,7 +1,6 @@
 +++
 title = "०८ कॊम्बुपोल् शीदैपॊरुट्टु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१४१ - ०८</summary>
 
 कॊम्बुबोल् सीदै पॊरुट्टिलङ् गैनगर्  
@@ -194,5 +193,109 @@ On Laṅkā to reclaim Cītai, like unto the comely creeper?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The creeper is but a part of the tree and Sītā, the lovely creeper is thus part of the tree, namely, Rāma (like unto the gem and its lustre, the Sun and its sheen).
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In eighth pAsuram – Mother says “My daughter ([parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)) desires for the thiruththuzhAy (thuLasi) from the divine feet of [chakravarathi thirumagan](http://acharyas.koyil.org/index.php/sriman-narayanan/) (SrI rAma, the son of emperor dhaSaratha) who burnt down lankA for sIthA, the daughter of SrI janakarAja”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kombu pOl – extremely beautiful like a slender twig  
+sIthai poruttu – for [sIthA](http://acharyas.koyil.org/index.php/sri-mahalakshmi/), the daughter of SrI janakarAja  
+ilangai nagar – in the town of lankA  
+ambu eri – fiery arrows  
+uyththavar – one who made them enter  
+thAL iNai mEl – on the divine feet  
+aNi – submitted (by brahmA et al after praising [SrI rAma](http://acharyas.koyil.org/index.php/sriman-narayanan/))  
+vambu avizh – freshly blossomed with fragrance  
+thaN – cool  
+am – beautiful  
+thuzhAy – thiruththuzhAy’s (thuLasi)  
+malarkku – flower garland  
+ivaL – my daughter  
+nambum – desires  
+nangai mIr – Oh girls who are complete in all aspects!  
+idhaRku – this great attachment  
+nAn – I  
+en seygEn – what shall I do?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+SrI rAma shot the fiery arrows to make them enter the town of lankA for the daughter of SrI janakarAja, sIthA, who is extremely beautiful like a slender twig. Oh girls, who are complete in all aspects! My daughter desires for the cool beautiful flower garland of thuLasi which is freshly blossomed with fragrance and submitted (by brahmA et al after praising SrI rAma) on the divine feet of such SrI rAma; what shall I do for this great attachment \[of my daughter towards [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\]?
+
+Implies that, emperumAn only can incarnate and fulfil the desire of her daughter.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+- *ambu eri uyththavar* – Fire (agni dhEvathA) will only cook food in
+  this town. It will not manifest its fiery nature. Even when hanuman
+  entered lankA, he was sent by SrI rAma, like sending an arrow only.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kombu pOl* – Like a *“vanjik kombu”* (a variety of slender twig);
+  also explained as a part of the singular whole (bhagavAn) as said in
+  SrI rAmAyaNam sundhara kANdam 21.15 “*ananyA …*” (sIthA – Like sun’s
+  rays never separate from the sun, I never separate from SrI rAghava).
+- *sIthai poruttu* –  for sIthA.
+- *ilangai nagar* – the town which was feared by sun and moon to freely
+  move around \[due to rAvaNa’s rule\].
+- *ambu eri uyththavar* – He sent the collection of fiery arrows and
+  made them enter there. \[How did fire enter the town when sun and moon
+  were fearful?\] SrI rAma touched the arrows and sent them along with
+  fire after giving them enough power/force; this is why, they entered
+  with that strength given by SrI rAma. That which adorns the divine
+  feet of such SrI rAma who can give strength to even those who are
+  fearful.
+- *vambu avizh thaN am thuzhAy malarkkE* – Fragrant flower, ever fresh
+  flower. SrI rAma, even though being the son of emperor \[in a human
+  form\], he is present along with all his glories as in paramapadham
+  (spiritual realm) – similarly, whatever garland he wears, that appears
+  as thiruththuzhAy only for his devotees.
+- *nambumAl* – she always desires for that.
+- *nAn idhaRku en seygEn nangaimIr* – Unlike krishNa who was commonly
+  accessible for everyone, SrI rAma is an EkadhAravrathan (strictly
+  attached to a single wife). How can I go and search for the
+  thiruththuzhAy from the divine feet of such
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)?
+  Please tell.
+- *nangaimIr* – While you all are complete, please see her suffering.
+</details>
 </details>
 </details>

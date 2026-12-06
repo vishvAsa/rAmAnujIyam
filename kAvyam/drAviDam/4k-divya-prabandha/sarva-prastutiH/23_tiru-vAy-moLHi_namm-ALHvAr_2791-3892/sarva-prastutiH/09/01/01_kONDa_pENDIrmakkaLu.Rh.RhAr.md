@@ -1,7 +1,6 @@
 +++
 title = "०१ कॊण्ड पॆण्डीर्मक्कळुऱ्ऱार्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६७३ - ०१</summary>
 
 कॊण्ड पॆण्डीर्मक्कळुऱ्ऱार् शुऱ्ऱत्तवर्पिररुम्  
@@ -186,5 +185,129 @@ Regarding the acquisition of a wife, the following story, related by an eminent 
 A brahmin youth ran about here and there, begging for money with which he could buy a wife. In the course of his wanderings, he reached a big city, where, unfortunately, he fell seriously ill. He had, no doubt, collected a few hundreds of rupees which served to boost up his hopes of soon getting a lady to his side. But the sickness gained ground and the poor fellow was on his death-bed, writhing in agony. When the sympathetic neighbours gathered round him and enquired of him what ailed him, he cried out: “What a pity! 1 have not been blessed with a beautiful young woman, draped in finery, standing by my pillow and cooling my burning brow with her sweet tears, at this dying moment.”
 
 \(ii\) That the Lord is our Eternal Relation and unfailing Protector is brought out by the manner in which He sustained, unasked and unsolicited, all things and beings, in His stomach, during the Deluge, so that they may not be swept off by the terrific waters. Our salvation, sure and certain, therefore, lies in the recognition of our essential nature, namely, being at the sole disposal of the Supreme Lord, as His exclusive vassal.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the first pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Since everyone’s relationship is incidental, one should pursue emperumAn, the natural relative, and be uplifted”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+koNda – those who consider us as relative in their heart  
+peNdir – wife  
+makkaL – children et al  
+uRRAr – close relatives, like in-laws  
+suRRaththavar – other relatives  
+piRarum – friends, servants et al  
+kaNdadhOdu – when they see something to be received from us  
+pattadhu allAl – they will agree with us, other than that  
+maRRu – in other situations  
+yAdhum – even a little bit  
+kAdhal illai – have no love for us.
+
+(Hence)  
+eN thisaiyum – with all directions  
+kIzhum – earth and nether worlds  
+mElum – higher worlds  
+muRRavum – everything  
+uNda – mercifully consumed and protected from deluge  
+pirAn – for the great benefactor  
+thoNdarOmAy – being servitors  
+uyyal allAl – other than being uplifted
+
+(for dangers)  
+illai thuNai – no other refuge.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Those who consider us as relative in their heart such as wife, children et al, close relatives, like in-laws and other relatives, friends, servants et al will agree with us when they see something to be received from us and in other situations, they don’t have even a little bit of love for us. Hence, other than being the servitors of the great benefactor who mercifully consumed the earth with all its directions, the nether worlds, the higher worlds and everything and protected all of them from deluge, and being uplifted, there is no refuge for us.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *koNda peNdir …* – Wife et al who are considered by the individual in
+  his heart as relatives.
+- *koNda peNdir* – Wife et al who were accepted due to wealth etc
+  instead of accepting naturally. \[koNda is explained as “having”\]
+  Alternative explanation – wife who is considered as everything having
+  offered all his wealth to her at the cost of making his parents
+  suffer, and having her as refuge in his heart. Also explained as –
+  having her as the AchArya, bhagavAn, aiSvaryam (wealth) etc.
+  Considering that her presence is the cause for everything. Another
+  explanation – koNda is applied to all entities \[wife, children et
+  al\], implying wife et al who are considered by him as relatives.
+- *makkaL* – The children who were begotten by destroying her youth.
+- *uRRAr* – The in-laws who were appreciated as equals for self.
+- *suRRaththavar* – The blood relatives who are respected by such
+  in-laws.
+- *piRarum* – others; there is not much difference between these and the
+  previously explained ones.
+- *piRarum* – Also explained as friends, servants et al.
+- *kaNdadhOdu pattadhu allAl* – They will be friendly during physical
+  presence; also explained as – will be friendly when they see our
+  wealth.
+- *kAdhal maRRu yAdhum illai* – They will be agreeable while they see
+  some benefit for them; otherwise they will have no friendship towards
+  us. Also explained as – when not present physically, they will not
+  have true friendship. \[maRRu – otherwise\] The opposite of presence
+  is absence.
+- *kAdhal maRRu* – Saying  that there is no friendship and no enmity,
+  which is the opposite for friendship or saying that there is no
+  friendship and no relationship \[which causes such friendship\].
+- *eN thisaiyum …* – One who protected all the chEthanas who are present
+  in all ten directions without missing any one of them; one who
+  protects them even when they have nothing to offer. To protect them
+  during deluge, they neither have the means to pursue nor the prayer to
+  be protected; for his protection, the looming danger which he is aware
+  of and his relationship are the requirements. They don’t have the
+  ability to reject his protection \[so he protects\].
+- *pirAn* – One who is the benefactor.
+- *thoNdarOmAy uyyal allAl* – We need not offer anything to him from our
+  side other than being his servitor and be uplifted. When SEshathvam
+  (servitude) is svarUpam (true nature, for the self) losing that is
+  vinASam (destruction).
+
+In addition to the affirmation, AzhwAr is showing the same meaning in negation as well.
+
+- *illai kaNdIr thuNaiyE* – AzhwAr is not instructing to hold on to
+  emperumAn when there is someone else to protect during danger; one can
+  sustain oneself by holding on to him or cease to exist.
+</details>
 </details>
 </details>

@@ -127,4 +127,72 @@ dAsan kR^iShNamAcAryan From tiruvAimozhi 2.6 - To be Continued in Part 2, Vol.2
 
 The sufferings undergone by the Āḻvār, as set out in the last decad, are comparable to the titanic struggle of Gajendra, the elephant, with the crocodile. Even as the Lord rushed, with an aching heart, to the pond post-haste on hearing the alarum raised by the elephant the Lord felt exceedingly remorseful that He did not rush to meet the Āḻvār as soon as the latter became critical of His nonchalance, that is, His not rushing to his aid despite His having the mighty Garuḍa to carry Him anywhere at supersonic speed. See II-4-4. By way of making amends for this remissness, the Lord has now come to the Āḻvār, in all His splendour and paraphernalia and is at the height of His joy in the blessed company of the Saint. Beholding the joyous Lord, the Saint feels immensely delighted and relates, in this decad, his ecstatic experience.
 </details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+[Previous Decad](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-4-adiyadi/)
+
+**Highlights from [thirukkurugaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+andhAmaththanbu – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains the divine union of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who appeared (at the end of previous decad) and the great prosperity acquired by him through such union.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fifth decad – On hearing the cry of SrI gajEndhrAzhwAn (elephant), [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) became very sad and arrived at the pond, eliminated his pain and gave him great joy; similarly, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is krupA samudhram (ocean of mercy), heard the cry of [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), became very sad and thought about himself “this is not how I should run the universe”, condemned himself for not helping AzhwAr and arrived at AzhwAr’s place at once; he then eliminated AzhwAr’s pain in suffering and consoled AzhwAr to become peaceful, made AzhwAr to become greatly radiant due to the joy of uniting with him, showed his favourable intent towards AzhwAr, showed his true nature, forms, qualities, wealth, divine ornaments, divine activities and his great joys. Thinking about emperumAn’s contented state after doing all of this to him and becoming delighted, amazed and feeling emancipated, AzhwAr joyfully speaks about the great prosperity he acquired.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+
+In the fifth decad – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) desiring to mercifully speak about [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s beauty etc., which showed in emperumAn after he quickly arrived and united with AzhwAr who was in pain of separation, mercifully highlights the following aspects:
+
+- first he briefly speaks about the divine physical beauty of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) with
+  his divine ornaments and weapons
+- the presence of his control/wealth along with that
+- the presence of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  protectorship which brings about the union
+- his eternal radiance
+- having no example (for his physical beauty) – not explainable through
+  example
+- having unlimited ornaments etc.
+- his activities which are treat to eyes
+- that there is no one qualified to explain the glorious union with him
+  which is beyond words
+- that speaking about his glories is rare
+- the supreme beauty of his which was brought about as a result of
+  uniting with [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+
+In the previous decad, the agony [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) went through was similar to gajEndhrAzhwAn’s agony as explained in SrI vishNu dharmam 68th chapter “*gaja AkarshathE thIrE grAha AkarshathE jalE*” (gajEndhrAzhwAn the elephant, pulls towards the banks of the pond and the crocodile pulls towards the water). [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) with great anxiety, wearing his weapons and ornaments in a disorderly manner, arrived at the banks of the pond with his clothes/hair disheveled. He entered the pond, brought both the elephant and crocodile out with his two hands (one in each hand), and as said in “… *grAham chakrENa mAdhava:*” (The husband of SrI mahAlakshmi cut the crocodile into two using his chakra) – like a mother who would nurse the toddler while treating her wounds (so the focus of the child is diverted), by having SrI mahAlakshmi and himself there and diverting the focus of both (elephant and crocodile). He severed the head of crocodile without hurting gajEndhra; he then made a small bundle of his own cloth, blew hot air into that and gave fomentation (oththadam) to ease the pain of gajEndhrAzhwAn and touched him with his cool hands. In a similar manner, emperumAn heard [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) crying out for him saying “[*valam koL puL uyarththAy*](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-4-4-ilangai-serravane/)” (Oh one who rides the garuda!) and thought “this is how I am managing the universe! Who have I become (from being protector of all to not helping AzhwAr)?” and became perturbed out of embarrassment and fear, appeared in front of AzhwAr with his true nature, forms, qualities, decorations, divine weapons etc and united with AzhwAr. Out of that union, emperumAn became delighted and content a (feeling of accomplishing the task). Seeing that AzhwAr becomes joyful and starts speaking about the great experience he had.
+
+Each pAsuram is discussed subsequently.
+
+- [pAsuram
+  1](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-5-1-andhamaththu-anbu/)
+- [pAsuram
+  2](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-5-2-thiru-udambu/)
+- [pAsuram
+  3](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-5-3-ennul-kalandhavan/)
+- [pAsuram
+  4](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-5-4-epporulum-thanay/)
+- [pAsuram
+  5](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-5-5-ara-amudhamay/)
+- [pAsuram
+  6](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-5-6-pala-palave/)
+- [pAsuram
+  7](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-5-7-pambanai-mel/)
+- [pAsuram
+  8](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-5-8-ponmudi-amporerrai/)
+- [pAsuram
+  9](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-5-9-solleer-en-ammanai/)
+- [pAsuram
+  10](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-5-10-an-allan/)
+- [pAsuram
+  11](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-5-11-kurudhal-onru/)
+</details>
 </details>

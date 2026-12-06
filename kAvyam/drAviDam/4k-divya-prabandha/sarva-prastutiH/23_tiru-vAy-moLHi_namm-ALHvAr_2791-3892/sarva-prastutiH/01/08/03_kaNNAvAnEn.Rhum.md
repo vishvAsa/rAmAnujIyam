@@ -249,4 +249,99 @@ kaN AvAn enRum maNNOr viNNOrkku taNNAr Ve'nkaTa viNNOr veRpanE.
 
 "maNNOr viNNOrkkuk kaN AvAn; taN Ar vE'nkaTam viNNOr veRpanE – He who is the Lord of the deva-s as well as those in this world, took incarnation in the cool Hills of tiruVe'nkaTam where the nitya sUri-s dwell." svAmi DeSikan presents the emphasis of this pASuram through the words "kshudra divyaika netre" – maNNOr viNNOrkkuk kaN AvAn – He who took incarnation in His arcA form in tiruVe'nkaTam in a place accessible to the people of this world as well as to the nitya sUri-s (kshudra – lower level beings; refers to the jIva-s embodied in this world; divya – divine, refers to the nitya sUri-s). The message conveyed is that BhagavAn has taken His arcA incarnation in tiruVe'nkaTam such that He is accessible both to the nitya sUri-s and to us at the same time. enRum kaN AvAn – He who is always accessible to the eyes of the devotees in this world as well as to the nitya sUri-s. The 'cool Hills' refers to the fact that it removes the tApam or thirst of the devotees who wish to worship Him, and also removes His tApam for wanting to redeem His devotees by being accessible to them.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the third pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains that [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) mercifully arrived at thirumalai to bond with both badhdha (bound souls in material realm) and muktha entities (liberated souls in spiritual realm).
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains the position of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in thirumalai which is common for both nithya vibhUthi (spiritual realm) and leelA vibhUthi (material realm).
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Third pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains the simplicity which which [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) mercifully presents himself in thirumalai to both nithyasUris (eternally free souls) and samsAris (bound souls), just like a mother of twins will position herself to breast-feed both of them,
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+maNNOr – (as explained in yajur vEdham – “*chakshurdhEvAnAmutha marththyAnAm*”  – one who blesses knowledge to the residents of higher realms and earthly realms) for the residents of the material realm  
+viNNOrkkum – for the residents of the spiritual realm  
+enRum – always  
+kaNNAvAn – being the controller  
+thaN – with coolness  
+Ar – abundant  
+vEnkadam – the place which is named as thiruvEnkadam  
+viNNOr veRpan – one who has thirumalai which is worshippable by nithyasUris
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who has thirumalai which is worshippable by nithyasUris, being the controller, resides in the abundantly cool thiruvEnkadam always for the residents of material and spiritual realms.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.,
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kaNNAvAn* – two meanings – being the controller; to become visible
+  (through knowledge). Explaining 2nd meaning further, nampiLLai says
+  that [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
+  mercifully reveals the principle explained in Sruthi (yajur vEdham
+  4.6.8) – “*chakshurdhEvAnAmutha marththyAnAm*”  – one who blesses
+  knowledge to the residents of higher realms and earthly realms.
+- *maNNOr viNNOrkku enRum kaNNAvAn* – Explaining 1st meaning further,
+  nampiLLai says that
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  is the controller for all whether it is nithyasUri or samsAri – here,
+  a question is raised as to why he should be the controller of
+  nithyasUris (and mukthas) who are fully knowledgable. nampiLLai
+  answers – though they are fully knowledgable, they are also fully
+  dependent on
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and
+  consider him as their controller – so he obliges.
+- *thaNNAr vEnkadam* – As explained in nAchchiyAr thirumozhi 8.3 “*kuLir
+  aruvi vEnkadam*” (thiruvEngadam which has cool waterfalls), the place
+  that can remove the distress of both
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  not having someone to be protected and these AthmAs not having someone
+  to protect them.
+- *viNNOr veRpanE* – Though he is presenting himself equally for both
+  nithyasUris and samsAris, thirumalai is owned by nithyasUris. As in
+  the case of paramapadham which is called as “*vAnavar nAdu*” (land of
+  the nithyasUris/mukthas – thiruvAimozhi 3.9.9), here it is said
+  “*viNNOr veRpu*” (the mountain of the nithyasUris/mukthas).
+  nithyasUris meditate upon
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  simplicity in presenting himself for the monkeys etc., in the forest
+  as highlighted in nAnmugan thiruvanthAdhi 47 “*kAnamum vAnaramum*”
+  (forests, monkeys) and become immersed in him – thus
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) declares
+  thirumalai belongs to such nithyasUris.
+</details>
+</details>
 </details>

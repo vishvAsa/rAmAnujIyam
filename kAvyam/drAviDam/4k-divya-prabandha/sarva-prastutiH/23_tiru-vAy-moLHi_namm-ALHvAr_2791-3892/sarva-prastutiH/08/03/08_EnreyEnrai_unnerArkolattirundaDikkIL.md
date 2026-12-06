@@ -1,7 +1,6 @@
 +++
 title = "०८ ऎन्रेयॆन्रै उन्नेरार्कोलत्तिरुन्दडिक्कीळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५९२ - ०८</summary>
 
 ऎन्रेयॆन्रै उन्नेरार्कोलत्तिरुन्दडिक्कीळ्  
@@ -163,5 +162,116 @@ The worlds seven, islands seven, mountains seven and the oceans round about.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Seeing that there is none to plead with the Lord on his behalf, the Āḻvār himself now enquires of the Lord what exactly His intentions are in the matter of taking service from him. The Āḻvār sees in front of him the Lord, full of love, ready to concede his wish and yet, the Āḻvār can brook no further delay. He impresses upon the Lord his rapturous love unto His ornamental feet, so very alluring that He cannot bear being apart from Him, any longer. The Āḻvār longs to render selfless service unto the Lord, with single-minded devotion and with no break, remaining by His side always. The Lord, however, keeps silent and this makes the Āḻvār suspect whether the Lord insists on the necessary attainment in him to warrant such an aspiration. Reference to the Lord measuring all the worlds, setting his feet on all and sundries, is, therefore, significant. Did He not set His feet on one and all, high and low, unsolicited, caring least for their attainments? As a matter of fact, the Āḻvār is bound to serve the Lord, out of gratitude for His condescending to come all the way to Tiruvaṇparicāram. It further behoves him to go the whole hog out to serve the Lord and get Him fully relaxed after His arduous spanning of the worlds, setting His tender feet over hill and dale, full of rubbles and brambles. And yet, the initiative for this should come from the Lord and the Āḻvār is eagerly awaiting the day when He would invite him to do His bidding.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the eighth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) asks [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) “When are you going to have me under your divine feet permanently?”
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Ezh kunRu – the seven anchoring mountains  
+Ezh pAr – seven islands  
+sUzh – surrounded  
+kadal – the respective ocean  
+Ezh gyAlamum – seven worlds starting from bhUmi \[i.e. bhU:, bhuva:, suva:, maha:, jana, thapa, sathya lOkams\]  
+muzhu – fully  
+ninRE – in his standing posture  
+thAviya – measured  
+nIL – lengthy  
+kazhal – one who is having divine feet  
+Azhi – having thiruvAzhi (divine chakra, which highlights his lordship)  
+thirumAlE – Oh Sriya:pathi (lord of SrI mahAlakshmi)!  
+ennai – me (who is a caring servitor for you)  
+un – your (tender, enjoyable)  
+Er – beautiful  
+Ar – abundant  
+kOlam – having decorated with ornaments  
+thirundhu – naturally beautiful  
+adikkIzh – under the divine feet  
+ninRE – remaining (without ever separating)  
+Atcheyya – to serve (by performing mangaLASAsanam matching your Sriya:pathithva (being the lord of SrI mahAlakshmi), saukumArya (tenderness) etc)  
+nI – you  
+koNdaruLi – acknowledging (in your divine heart)  
+ninaippadhudhAn – mercifully think (to make these occur)  
+enRu – when?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh Sriya:pathi who remained in standing posture and is having the lengthy divine feet which fully measured the seven anchoring mountains, seven islands, the respective ocean which surrounds those islands and the seven worlds starting from bhUmi and who is having the divine chakra! When are you mercifully thinking to acknowledge me to remain under your divine feet which are naturally beautiful and are decorated with abundantly beautiful ornaments and serve them? koNdaruLi is also recited as koNdaruLa.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *enRE* – When
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  said “we will fulfil your desire”
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) asks “when?”
+- *ennai* – Me who cannot remain without caring for you.
+- *un …* – Under your naturally beautiful divine feet which are
+  decorated with abundantly beautiful ornaments. The divine feet which
+  must be performed mangaLASAsanam.
+- *ninRE Atcheyya* – Instead of accepting favours and leaving as said in
+  yajur vEdham “*dhEhimE dhadhAmi thE*” (I will do something for you and
+  you grant me something), to serve continuously.
+- *nI koNdaruLa* – Unlike my climbing on a resting elephant , you should
+  consider in your divine heart that I should be engaged in some
+  service.
+- *ninaippadhudhAn* – Only
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  thought/desire will lead to results.
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) considers
+  that his own desire is useless.
+- *kunREzh …* – When emperumAn’s seated posture in thiruvaNparisAram
+  itself as said in previous pAsuram “*vaN parisAraththirundha*”
+  deserves to be performed mangaLASAsanam, when he performs super-human
+  activities, should he not be performed mangaLASAsanam? Oh Sriya:pathi
+  who is having the lengthy divine feet which measured the seven
+  anchoring mountains, seven islands, the seven oceans which surround
+  them and the seven types of worlds, in standing posture itself and who
+  is having the divine chakra in his hand! When will I pamper and
+  massage your tender divine feet to relax them, which measured the
+  uneven earth though you are the Sriya:pathi who are carrying the
+  divine weapons such as Sanka, chakra etc? Alternatively,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
+  “You who can accomplish most difficult tasks, should mercifully think
+  that I should reach your divine feet and serve there”.
+</details>
 </details>
 </details>

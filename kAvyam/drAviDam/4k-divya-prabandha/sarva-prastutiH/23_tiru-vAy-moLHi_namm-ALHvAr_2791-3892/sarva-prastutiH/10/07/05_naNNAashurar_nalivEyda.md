@@ -1,7 +1,6 @@
 +++
 title = "०५ नण्णाअशुरर् नलिवॆय्द"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८५३ - ०५</summary>
 
 नण्णाअशुरर् नलिवॆय्द नल्ल अमरर्पॊलिवॆय्द  
@@ -185,5 +184,215 @@ Is the One who has Tirumāliruñcōlai, as His habitat.
 Kṛmikaṇṭa, a Cōḷa king carried a crusade against Vaiṣṇavism. When his little son succeeded the felonious father, he observed, with great feeling, “Alas! what has my father done? How stupid of him to have fancied that Vaiṣṇavism could be wiped out by just demolishing a temple or two! Did he not know that, unlike the dead walls of the temple, Vaiṣṇavism is bounded by the living walls of Tiruvāymoḻi and Rāmāyaṇa, the two impregnable fortresses?”
 
 \(iii\) At a conclave held by the sages, it was felt that there was, as yet, no hymn, which lauded adequately the Lord’s auspicious Form, attributes and cosmic wealth and that they should all pray unto the Lord to get the void duly filled up. These very sages met again after the advent of Tiruvāymoḻi. While they were jubilant that their prayers had been heard and that ‘Tiruvāymoḻi’ was the very thing they had pined for, they found that this great hymnal had covered, *in toto*, the Lord’s attributes, wealth, manifestations etc. They, therefore, wished that the Lord should have many more of these, affording scope for further laudation of them all! Here then is a grand reorientation of their intial trend of thought, which at once proclaims Tiruvāymoḻi’s greatness and grandeur as the laudatory hymnal, *par excellence*.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fifth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “emperumAn united with me, heard thiruvAimozhi from my mouth and due to the uncontrollable, overflowing bliss on hearing thiruvAimozhi, is singing like nithyasUris and mukthAthmAs, swaying his head”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+naNNA – those who remain as obstacle, not desiring to acquire (bhagavath vishayam)  
+asurar – demoniac persons  
+nalivu eydha – to be destroyed (unable to bear this greatness)  
+nalla amarar – the divine persons, who have devotion and are favourable
+
+(due to the joy)  
+polivu eydha – to acquire opulence  
+eNNAdhanagaL – greatness which were never thought about previously over and above the qualities and wealth of emperumAn who is avAptha samastha kAman (one who has no unfulfilled desires)  
+eNNum – those who desire due to love \[towards him\]  
+nal – those who are with devotion  
+munivar – meditators (who meditate and enjoy)
+
+(hearing and enjoying)  
+inbam thalai siRappa – being deeply joyful  
+paN Ar – filled with tune  
+pAdal – having music  
+in kavigaL – sweet poems  
+yAnAy – being I (who am his prakAra (attribute))  
+thannai – him (who is praiseworthy and who likes to be praised)  
+thAn pAdi – being the one who praise, and sang  
+thirumAlirunjOlaiyAn – standing as the lord of thirumAlirunjOlai  
+en ammAn – my lord
+
+(without seeing his greatness, and due to the very enjoyable nature of the song)  
+thennA ennum – swaying his head, will sing.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+To have those demoniac persons who remain as obstacle, not desiring to attain him, destroyed, to have the divine persons, who have devotion and are favourable, acquire opulence, and to give deep joy to very devoted meditators, who  due to love, desire greatness which were never thought about previously over and above the qualities and wealth of emperumAn who is avAptha samastha kAman, my lord who is standing as the lord of thirumAlirunjOlai, sang these sweet poems with music and filled with tune, on him, through me; he will sway his head and sing these pAsurams.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+thiruvAimozhi came into existence to destroy the demoniac persons, to give opulence to the devotees and to give deep joy to those meditators who desire for new greatness to emperumAn. Just as the incarnation of the one \[emperumAn\] is praised, the incarnation of the poems is also glorious; [SrI bhagavath gIthA 4.8](http://githa.koyil.org/index.php/4-8/) “*parithrANAya …*” (I am born in many ways in every yuga to protect the virtuous, to torture and destroy the wicked and to establish dharma firmly). As said in SrI vishNu purANam 5.3.2 “*akila jagath padhma bOdhAya*” (krishNa, the sun, appeared to blossom all of the worlds which are like lotus).
+
+- *naNNA …* – This \[thiruvAimozhi\] remains the single tool to destroy
+  the enemies, protect the favourable ones and to be the result for
+  those who seek no other result than kainkaryam.
+- *naNNA asurar nalivu eydha* – The son of the evil one who cannot be
+  named \[krimikaNtachOLa, who drove emperumAnAr out of SrIrangam and
+  harmed periya nambi and kUraththAzhwAn\], heard the acts of his
+  father, despised them and said “how foolish he acted! Will that
+  dharSanam (SrIvaishNava sampradhAyam) be destroyed by just destroying
+  a physical fort \[of thirukkaNNapuram\], while there are two great
+  literature in the form of thiruvAimozhi and SrI rAmAyaNam?” In this
+  way, this prabandham will break the heart of the enemies. \[Were those
+  kings demoniac?\] It is said in SrI vishNu purANam
+  “*viparIthasthathA’sura:*” (those who are not devotees of vishNu, are
+  demons). To make the demoniac clan which cannot co-exist, bite the
+  dust. Even demons are related to bhagavAn, but the only shortcoming is
+  their saying “We won’t accept and co-exist”.
+- *nalla amarar polivu eydha* – It is said in SrI vishNu purANam
+  “*vishNu bhakthi parO dhEva:*” (one who is devoted to vishNu, is
+  divine). To make the favourable ones grow, even without consuming
+  food. The goodness (nalla) in them – being devotee of bhagavAn.
+  [thiruvAimozhi
+  9.4.9](https://divyaprabandham.koyil.org/index.php/2019/07/thiruvaimozhi-9-4-9-kandu-kondu/)
+  “*thoNdarkkamudhuNNach chol mAlaigaL sonnEn*” (I did vAchika
+  kainkarayam in the form of a garland of words for the joyful
+  experience of the servitors of the apt lord).
+- *eNNAdhana …* – There are some who think about those aspects which are
+  not thought of by others. Instead of just remaining “sarvESvaran is
+  the saviour and everything other than him is protected by him”, there
+  are some who think along the lines of “For the ubhayavibhUthi yuktha
+  (one who is with spiritual and material realms), there should be some
+  more wealth; for the one who is sarvaguNa sampanna (one who is full in
+  all qualities), there should be some more qualities”. Their,
+- *inbam thalai siRappa* – After the advent of thiruvAimozhi, they had
+  their anguish of “he does not have enough wealth”, eliminated, and
+  became ultimately joyful.
+- *nanmunivar* – Those who meditate upon his opulence. Alternatively –
+  those who become blissful thinking “we don’t need any other wealth
+  than thiruvAimozhi”.
+- *paNNAr pAdal* – Song with tune. Just as a flower will blossom with
+  fragrance, song \[poem\] is abundant with tune and music.
+- *in kavigaL* – The poem is sweet on its own, even without the tune and
+  music, just as a fruit is without the skin.
+- *yAnAyth thannaith thAn pAdi* – Just as a father would grant a cow to
+  his son, and will subsequently accept the same cow from the son; just
+  as a father will teach some words to his son and will become joyful on
+  hearing the son repeat those words. If he directly sang
+  \[thiruvAimozhi\], this would become like SrI gIthA. nambi
+  thiruvazhudhi dhAsar, while explaining [kaNNinuN chiRuth thAmbu
+  8](https://divyaprabandham.koyil.org/index.php/2015/02/kanninun-chiru-thambu-8-arul-kondadum/)
+  “*aruL koNdAdum*” pAsuram, said – When a scholar who is well trained
+  in SrI gIthA goes to an evening assembly \[in the maNdapam at the
+  temple entrance\], many will give some rice, due to lack of faith in
+  him, will tell him to stay in the veranda outside; when a scholar who
+  is well trained in thiruvAimozhi goes there, sarvESvaran along with
+  everyone else will come out to welcome him, and will honour him by
+  giving their own residences and necessary food”. Even SrI gIthA got
+  its reputation by AzhwAr’s acknowledgement in [thiruvAimozhi
+  10.4.9](https://divyaprabandham.koyil.org/index.php/2019/11/thiruvaimozhi-10-4-9-kanden/)
+  “*paNdE paraman paNiththa*” (emperumAn’s orders from long ago).
+- *thennA ennum* – Due to joyful pride, emperumAn will sing as in
+  “thennA thennA” (swaying the head); just as a samsAri chEthana (soul
+  who is bound in this world), attains bhagavAn, will sing sAma gAnam as
+  said in thaiththirIya upanishath “*Ethath sAma gAyannAsthE*” (The
+  liberated soul is singing sAma gAnam), one \[emperumAn\] who is said
+  as in chAndhOgya upanishath 3.14 ‘*avAkyanAdhara:’* (does not speak,
+  ignores \[in paramapadham\]), gives up such state and will start
+  singing.
+- *en ammAn* – Due to prApthi (the natural relationship), the child’s
+  words are sweet; here the reason for such prApthi is explained.
+- *thirumAlirunjOlaiyAnE* – This \[thirumAlirunjOlai\] is the mukkOttai
+  (mUkAmbikA kshEthram which makes even the most ignorant person to sing
+  wonderful poems) which made AzhwAr sing. thirukkaNNapuram is the
+  mukkOttai which made thirumangai AzhwAr sing as said in periya
+  thirumozhi 8.10.9 “*pAttinAl unnai en nenjaththirundhamai – kAttinAy
+  kaNNapuraththuRai ammAnE*” (Oh lord residing in thirukkaNNapuram! You
+  have revealed your presence in my heart through these songs). AzhwAr
+  thought about the sweetness of the pAsurams he sang and determined
+  that such sweetness could not have been caused by self; he thought
+  “what could be the reason?” and determined that emperumAn having
+  entered his heart, made him sing. AzhwAr highlights the mukkOttai
+  which made him sing as “*kaNNupuraththuRai ammAn*“.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Fifth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “emperumAn united with me, heard thiruvAimozhi from my mouth and due to the uncontrollable, overflowing bliss on hearing thiruvAimozhi, is singing like nithyasUris and mukthAthmAs, swaying his head”.
+
+*naNNA asurar naliveydha nalla amarar poliveydha*  
+*eNNAdhanagaL eNNum nanmunivar inbam thalai siRappap  
+paNNAr pAdal in kavigaL yAnAyth thannaith thAn pAdith  
+thennAvennum ennammAn thirumAlirunjOlaiyAnE*
+
+To have those demoniac persons who remain as obstacle, not desiring to attain him, destroyed, to have the divine persons, who have devotion and are favourable, acquire opulence, and to give deep joy to very devoted meditators, who  due to love, desire greatness which were never thought about previously over and above the qualities and wealth of emperumAn who is avAptha samastha kAman, my lord who is standing as the lord of thirumAlirunjOlai, sang these sweet poems with music and filled with tune, on him, through me; he will sway his head and sing these pAsurams.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऐन्दाम् पासुरम्। तऩ्ऩुडऩ् कूडि तिरुवाय्मॊऴि पाडक् केट्ट प्रीदियाले रसिगऩाय् तलैयै आट्टुगिऱाऩ् ऎऩ्गिऱार्।
+
+*नण्णा असुरर् नलिवॆय्द नल्ल अमरर् पॊलिवॆय्द*  
+*ऎण्णादऩगळ् ऎण्णुम् नऩ्मुऩिवर् इऩ्बम् तलै सिऱप्पप्*  
+*पण्णार् पाडल् इऩ् कविगळ् याऩाय्त् तऩ्ऩैत् ताऩ् पाडित्*  
+*तॆऩ्ऩावॆऩ्ऩुम् ऎऩ्ऩम्माऩ् तिरुमालिरुञ्जोलैयाऩे*
+
+ऎम्बॆरुमाऩै आसैप्पडाद असुरर्गळ् नसिक्कुम्बडियुम् पक्ति परवसराय् ऎम्बॆरुमाऩै आसैप्पडुम् तेवर्गळ् पॊलिवडैयुम्बडियुम् ऎम्बॆरुमाऩिऩ् ऎण्णिप्पार्क्क मुडियाद वैबवङ्गळै प्रेमत्ताले आसैप्पडुम् नल्ल मुऩिवर्गळ् आऩन्दत्तै अडैयुम्बडियुम् पण् निऱैन्द इसैयैयुडैय इऩिय कविगळै ऎऩक्कु अन्दर्यामियाय् इरुन्दु कॊण्डु तऩ्ऩैये ताऩ् पाडि तिरुमालिरुञ्जोलैयाऩाय् निऱ्किऱ ऎऩ् स्वामियाऩवऩ् तॆऩ्ऩा तॆऩा ऎऩ्ऱु तलैयै आट्टि अऩुबविक्किऱाऩ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+ऐदनॆय पासुरम्-  
+ऎंपॆरुमानरु नन्नल्लि ऒंदागि , तिरुवाय्मॊऴियन्नु नन्न बायियिंद केळि मत्तु हतोटियिल्लद, तुंबि हरियुव आनंदमयवाद तिरुवाय्मॊऴियन्नु केळि, नित्यसूरिगळु मत्तु मुक्तात्मगळु हाडिदाग तलॆदूगुवंतॆ , ऎंपॆरुमानरु तम्म तलॆयन्नु आडिसुत्तिद्दारॆ.  
+  
+**नण्णा अशुरर् नलिवॆय्‍द नल्ल अमरर् पॊलिवॆय्‍द,  
+ऎण्णादनगळ् ऎण्णुम् नन् मुनिवर् इन्बम् तलैच्चिऱप्प,  
+पण्डार् पाडलिन् कविगळ् यानय् त्तन्नै त्तान् पाडि,  
+तॆन्नावॆन्नुम् ऎन्नम्मान् तिरुमालिरुञ्जोलैयाने॥  **
+  
+अडचणॆयागिरुव मत्तु अवनन्नु हॊंदलु निरासक्तरागिरुव असुररन्नु संहरिसि, तम्मन्नु हॊंदलु आसक्तरागिरुव , भक्तियन्नु हॊंदिरुव अनुकूलकरवाद दैवीकरिगॆ ऐश्वर्‍यवन्नु करुणिसि, अत्यंत आळवाद तपस्सन्नु माडुव ध्यानिगळिगॆ अत्यंत आळवाद आनंदवन्नु नीडि, नम्मिंद ऊहिसलू साध्यवागद मट्टिगॆ कल्याण गुणगळन्नू मत्तु सकल ऐश्वर्‍यगळन्नू हॊंदिरुव , अवाप्त समस्त कामन्, नन्न स्वामियु तिरुमलॆगू (तिरुमालिरुंचोलैगू) स्वामियागि निंतिद्दारॆ. नन्निंद मधुरवाद पासुरगळन्नु, संगीतदॊंदिगॆ मत्तु राग, ताळगळॊंदिगॆ स्वीकरिसि, अवरु तम्म तलॆयन्नु मृदुवागि आडिसि, ई पासुरगळन्नु हाडिकॊळ्ळुत्तारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**ऐदव पाशुरमु-** “भगवानुडु नातो ऐक्यमै, ना नोटि नुंडि तिरुवाय्मॊळि विन्नाडु. तिरुवाय्मॊळिनि विन्नप्पुडु पॊंगिपॊरलुतू अंतुलेनि परमानंदमुतो नित्यसूरुलला मरियु मुक्तात्मलुला पाडुतू आतडु तल ऊपुतुन्नारु” अनि आळ्वारु विवरिस्तुन्नारु.
+
+नण्णा अशुरर्‌ नलिवॆय्द नल्ल अमरर्‌ पॊलिवॆय्द  
+ऎण्णादनगळ्‌ ऎण्णुं नन्मुनिवर्‌ इन्नं तलैशिऱप्प  
+पण्णार्‌ पाडल्‌ इंकविगळ्‌ यानाय्‌ त्तन्नै त्तान्‌ पाडि  
+तॆन्नावॆन्नुं ऎन्नम्मान्‌ तिरुमालिरुंजोलैयाने
+
+भगवानुडिनि पॊंदालनि आशिंचि भक्ति मार्गमुलो नडिचे गॊप्प व्यक्तुलकु ऐश्वर्यमु, भक्ति, परमानंदमु पॊंदालि.  अवाप्त समस्थ कामुडैन भगवानुडि गुणालनु ध्यानिंचे गॊप्प भक्तुलकु अड्डंकुलुगा उन्न राक्षसुलु (भगवानुडिनि चेरुकोवालनि आशिंचनिवारु) नशिंचालि. अटुवंटि भगवानुडु, तिरुमारुंजोलैलो निलबडि उन्न आ स्वामि, ई मधुरमैन पद्यालकु संगीतान्नि कूर्चि ना द्वारा पाडिंचारु; तन तलनु ऊपुतू ई पाशुरमुलनु पाडारु.
+</details>
 </details>
 </details>

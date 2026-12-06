@@ -1,7 +1,6 @@
 +++
 title = "०२ आळ्चियुम्तूऱ्ऱियुम्निन्रु अन्नैमीर्\\!"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५२० - ०२</summary>
 
 आळ्चियुम्तूऱ्ऱियुम्निन्रु अन्नैमीर्\! ऎन्नैनीर्नलिन्दु ऎन्?  
@@ -171,5 +170,133 @@ Butter by stealth, blazing like a steady flame bright, in my heart.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Now it is the Lord’s charming nose, in between the pair of lotus-eyes, that torments the Nāyakī. At first sight, it looks like a ‘Kaṟpaka’ creeper or leaf adjoining the Lord’s eyes. It is only on a closer examination, it turns out to be the Lord’s nose. The nose instantly reminds the Āḻvār of Kṛṣṇa, as a child, having eaten the stored-up butter stealthily and exposed Himself by smearing the nose with the stolen butter, a tell-tale. The Nāyakī relates that incident as if she has perceived it with her eyes; actually, even the characteristic smell of butter she appreciates now in her mental vision. The elders, therefore, asked the Nāyakī to point out to them the Lord’s nose with which she was so much obsessed, but she said it was shining forth in her heart (mind’s eye) like a flame, steady and bright, as if to torment her with a vengeance.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the second pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) speaks about how [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s beautiful, divine nose is tormenting her.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “The nose of krishNa who became butter thief due to his desire for the belongings of devotees, is shining in my heart”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+In second pAsuram, as her friends are of the same age, knowing her suffering, they avoided scolding her; mothers, beyond scolding, set out to discuss about it in public as well; [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “the beauty of his nose, being close to the divine eyes, is tormenting me”.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Second pAsuram. The way the divine nose torments her is explained as “While I \[the nose\] am positioned in between the two eyes, why are they rushing? Is this what is our \[nose’s\] strength?”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+annaimIr – mothers (who are focussed on pleasing me)  
+nIr – you  
+Attiyum – (advising and) not letting me remain where I am  
+thURRiyum – (outside) accusing me  
+ninRu – remain (firm)  
+ennai – me  
+nalindhu – due to tormenting  
+en – what is the benefit?
+
+(your torment is not fructifying because)  
+mAttu – in close proximity  
+uyar – tall  
+kaRpagaththin – kalpa (celestial variety) tree’s  
+valliyO – creeper  
+kozhundhO – shoot  
+aRiyEn – I don’t know;  
+Ittiya – (churned and) gathered  
+veNNey – butter  
+uNdAn – one who mercifully ate (by stealing)  
+thiru mUkku – divine nose  
+enadhu – my  
+Avi uLLE – in the heart  
+mAttiya – raised  
+vAliyadhu – being big  
+val – firm  
+viLakkin sudarAy niRkum – shining like the flame of a lamp.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh mothers! You are not letting me remain where I am and you remain firm in accusing me. What is the benefit in doing so? I don’t know if it is tall kalpa tree’s creeper or shoot, in close proximity – the divine nose of the one who mercifully ate the gathered butter is shining like a raised, big, firm flame of a lamp in my heart.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *Attiyum thURRiyum* – Attugai means scolding with accusations.
+  thURRugai means accusing in public. It is natural to try and withdraw
+  someone by scaring him/her once; unlike that,
+- *ninRu* – continuously doing the same thing even when there is no
+  success in previous attempts
+- *annaimIr ennai nIr nalindhu en* – Why are you who are focussed on
+  pleasing me, now tormenting me like fathers who are focussed on
+  advising me? How can you, who only look at my pleasure, torment me?
+- *nalindhen* – Are you trying to stop that visualisation or are you
+  trying to withdraw me? Would you engage in something which has no
+  benefit? What are you trying to do even after knowing the strength of
+  his nose?
+
+When asked “If there is no benefit for our advice, what will be beneficial?”, she responds
+
+- *mAttu uyar …* – If you are capable, please eliminate this doubt of
+  mine. mAdu – near by, i.e. near one’s eyes. The way the divine eyes
+  and the nose are positioned, it appears like a creeper which grows
+  near an ocean, having the ocean spring as the sustenance.
+- *uyar* – As said in [sthOthra rathnam
+  32](https://divyaprabandham.koyil.org/index.php/2017/01/sthothra-rathnam-32/)
+  “*unnasam*” (great).
+- *kaRpagaththin valliyO kozhundhO* – Looking at its length, it can be
+  termed as a creeper. Due to the consistent shape, it can be termed as
+  a shoot. She is saying “*aRiyEn*“, since it is difficult to determine
+  what exactly is it; and due to total equivalence \[to both\].
+- *Ittiya …* – When asked “would we know? You who enjoy it deeply, tell
+  us”
+- *Ittiya …* –
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
+  being unable to sustain without the object that was in contact with
+  the favourable ones, engaged in stealing the butter and got caught,
+  and to negate his stealing, he would apply the remaining butter on his
+  face; for her, while visualising, she even smells the fragrance of
+  butter. The visualisation was so realistic, the smell of the butter
+  was experienced.
+
+When said “whatever you are seeing, we are not seeing the same”, she responds,
+
+- *enadhu Avi uLLE* – this is inside my heart.
+- *mAttiya* – Implies radiant, lit.
+- *val viLakkin sudarAy* – The lamp which would not be put off by viraha
+  (suffering in separation). They would mercifully explain saying “A
+  thamizh scholar used to say ‘*ERRiya peru viLakku*‘ (huge lamp which
+  was lit)”
+- *niRkum vAliyadhE* – Will remain firm and torment. dhIpa (lamp) is
+  generally kshaNika (transient) and prAdhESika (limited); unlike that,
+  this is permanent and omnipresent; this is word uttered after
+  considering the extent of torment.
+</details>
 </details>
 </details>

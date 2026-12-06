@@ -1,7 +1,6 @@
 +++
 title = "११ उच्चियुळ्ळे निऱ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२८८९ - ११</summary>
 
 उच्चियुळ्ळेनिऱ्कुम्देव तेवऱ्कुक्कण्णबिराऱ्कु,  
@@ -337,5 +336,170 @@ The Saint Maṇavāḷamāmuni, by spiritually enjoying the inner meaning of the
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Supreme Lord, adorning the heads of the exalted Devas, coveted the Āḻvār’s head so much that He got into it by stages, and there being no higher place to step into, the Lord stays on there. In other words, the Āḻvār’s head is the new abode of the Lord. This is indeed the limit for the Lord’s loving condescension (Sauśīlya)! Here then is the mystic realisation that God loves His Subjects in the same way they pine for union with Him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “when one recites this decad to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), emperumAn’s lotus feet will eternally be placed on his head”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains eternal experience with bhagavAn as the result of this decad.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+uchchi uLLE niRkum – (thus) staying on my head  
+dhEva dhEvaRku – for the god of gods  
+kaNNa pirARku – maganimous krishNa who has both supremacy (pirAn) and simplicity (krishNa)  
+ichchai – (his) affection (towards AzhwAr)  
+uL – inside (AzhwAr)  
+sella – occur, having realised  
+uNarththi – informing that (to him)  
+vaN kurukUrch chatakOpan – nammAzhwAr (who is the most liberal leader of the place named AzhwArthirunagari)  
+ichchonna AyiraththuL – In the thousand pAsurams mercifully given by him  
+ivai – these (which talk about [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s union with [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/))  
+Or – distinct, incomparable  
+paththu – ten pAsurams  
+em pirARku – to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)  
+viNNappam seyya – recite to him  
+nIL – those which are so long that they reach up to his devotees  
+kazhal – his divine, lotus feet  
+senni – in the heads of those (who recite)  
+nichchalum – every day, always  
+porum – will be fixed.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+For those who recite to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) these ten pAsurams which are in the mood of enjoying emperumAn’s union among the thousand pAsurams, the divine, lotus feet (which reach up to his devotees) of kaNNan emperumAn who has both supremacy and simplicity, will be on their head forever.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Where was bhagavAn planning to go next?
+
+- *uchchi uLLE niRkum* – He,  who is the flower that decorates the head
+  of nithyasUris (eternally free souls), realising that there is nothing
+  more fragrant than my head, stayed right there. It is also explained
+  as “since he is staying in my head, he becomes dhEva dhEva (god of
+  gods).
+- *uLLE niRkum* – there is nowhere else better than my head.
+- *dhEva dhEvaRku* – Being the lord of nithyasUris is considered
+  insignificant by him (in comparison to staying on
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s head).
+- *kaNNa pirARku* – krishNa who is most helpful.
+- *ichchai uL sella uNarththi* – Informing to
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  that he realised how affectionate emperumAn is towards him.
+- *vaN kurukUrch chatakOpan* – the magnanimous
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), who did not
+  stop with just informing to sarvESvaran, but also made this available
+  even for samsAris/materialists  (by being born in
+  [AzhwArthirunagari](http://azhwarthirunagari.koyil.org/) and giving
+  thiruvAimozhi to every one).
+- *ichchonna …* – the ten pAsurams among the thousand which were recited
+  with this mood (of union)
+- *em pirARku …* – On reciting this to
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
+  his divine feet will stay connected with the head forever. “*em
+  pirAn*” indicates, emperumAn’s magnanimous act of approaching AzhwAr
+  step-by-step and making AzhwAr forget about the lost time (until he
+  was blessed). Unlike
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who received
+  this mercy step-by-step, those who recite this decad, will receive the
+  mercy immediately. There is no separate fruit for this decad as
+  “*uchchiyuLLE niRkum*“, bhagavAn staying on the head itself is the
+  result.
+
+Final summary from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/):
+
+- In the first pAsuram,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) said that
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  arrived in his vicinity.
+- In the second pAsuram,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) said that
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  approached his close proximity, after AzhwAr was able to understood
+  the first stage.
+- In the third pAsuram,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) said that
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  stayed right next to him.
+- In the fourth pAsuram,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) said that
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  climbed his hip and stayed there.
+- In the fifth pAsuram,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) said that
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  entered his heart.
+- In the sixth pAsuram,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) said that
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  climbed his shoulders and stayed there.
+- In the seventh pAsuram,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) said that
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  entered his tongue.
+- In the eighth pAsuram,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) said that
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  entered his eyes and stayed there.
+- In the ninth pAsuram,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) said that
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  stayed in his forehead.
+- In the tenth pAsuram,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) said that
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  climbed his head.
+- Finally, he said that since emperumAn bonded with him step-by-step, he
+  placed emperumAn on his head. He completes the decad with (that)
+  result.
+
+Thus ends the English translation for thiruvAimozhi 1st centum 9th decad.
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thiruvadigaLE charaNam  
+[emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) thiruvadigaLE charaNam  
+[piLLAn](http://acharyas.koyil.org/index.php/pillan/) thiruvadigaLE charaNam  
+[nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) thiruvadigaLE charaNam  
+[nampiLLai](http://acharyas.koyil.org/index.php/nampillai/) thiruvadigaLE charaNam  
+[vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/) thiruvadigaLE charaNam  
+[periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/) thiruvadigaLE charaNam  
+[vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/) thiruvadigaLE charaNam  
+[jIyar](http://acharyas.koyil.org/index.php/mamunigal/) thiruvadigaLE charaNam
+</details>
 </details>
 </details>

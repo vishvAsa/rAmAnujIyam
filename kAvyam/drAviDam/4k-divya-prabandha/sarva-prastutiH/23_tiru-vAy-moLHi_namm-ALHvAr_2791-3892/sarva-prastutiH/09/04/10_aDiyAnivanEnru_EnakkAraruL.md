@@ -1,7 +1,6 @@
 +++
 title = "१० अडियानिवनॆन्रु ऎनक्काररुळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७१५ - १०</summary>
 
 अडियानिवनॆन्रु ऎनक्काररुळ् शॆय्युम्  
@@ -162,5 +161,127 @@ Has lavished on me, as His vassal dear, His grace supreme.
 \(i\) The Āḻvār proclaims with great joy that the Lord has lavished on him His grace galore, looking upon him as His vassal. Here is a suggestion that, although he is not a true servant as such of the Lord, He has deigned to look upon him as one and, on that score, lavished all His affections on him. Delving into the inner core of the meaning yielded by the original text of this song, Nampiḷḷai would say, the Lord’s bounty, which is commensurate with His own greatness, is for His own delectation and does not, in the least, depend upon the stature of the recipient, high or low. Did not the Lord set His lovely pair of feet on one and all, without distinction of high or low, unasked and unsolicited, during His advent as Tṛvikrama?
 
 \(ii\) It is noteworthy, in this context, that the subject fares better as the Lord's servant (vassal) than as His child. Whereas children inherit but a portion of the father’s property, the servants become the sole objects of the master’s strong affections. Further, the former is but a material gain whereas the latter is spiritual in its content. When Piḷḷai Akalaṅka Brahma Rāyar, the disciple of Kūrattāḷvāṉ, offended, unwittingly though, Parāśara Bhaṭṭar, the Guru’s son, the latter left Śrīraṅgam for Tirukkōṭṭiyūr. Rāyar naturally felt uneasy over this turn of events; in his great anxiety for conciliation with Bhaṭṭārya, Rāyar sought the good offices of one ‘Irukai mata vāraṇaṉ’, an intimate servant of Bhaṭṭārya, for mediation and despatched him to Tirukkōṭṭiyūr on a peace-mission. With his coaxing eloquence and personal magnetism, the servant, a mere weaver, by caste, so very dear to Lord Raṅganātha and Bhaṭṭārya alike, brought about the change of heart in Bhaṭṭārya who deigned to forgive Rāyar. When observers exḷaimed that it is only an exemplary servant, who could accomplish such a difficult task, Bhaṭṭārya responded, saying that Vāraṇaṉ was, by his very nature, a born-servant, who could conquer all. So great is the efficacy of service and it is little wonder then that the Lord values it most and lavishes His affections on the devout servants.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the tenth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I am grateful having attained [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)“.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ivan adiyAn – he ([AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)) is my natural servitor  
+enRu – having this in thiruvuLLam (divine heart)  
+enakku Ar – complete for me  
+aruL – mercy  
+seyyum – while showering  
+nediyAnai – being great and feeling as though he has done nothing and having eagerness to do more  
+niRai – matching this protection  
+pugazh – having great qualities starting with Seela (simplicity), saulabhya (easy approachability), gyAna (knowledge), Sakthi (ability) etc  
+am – distinguished  
+siRai – having wings  
+puLLin – periya thiruvadi (garudAzhwAr)  
+kodiyAnai – having as flag to manifest his great protection  
+kunRAmal – to eliminate the shortcoming of being claimed by others  
+ulagam – world  
+aLandha – measured and accepted  
+adiyAnai – one who has the divine feet which reveal the eternal relationship  
+adaindhu – reached  
+adiyEn – I who have the nature of servitude, which is displayed  
+uyndha ARE – got uplifted!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is having in his thiruvuLLam (divine heart) “he ([AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)) is my natural servitor”, while showering his complete mercy, remained great and felt as though he has done nothing and was having eagerness to do more; he is  having great qualities starting with Seela (simplicity), saulabhya (easy approachability), gyAna (knowledge), Sakthi (ability) etc matching this protection; he is having periya thiruvadi who is having distinguished wings as his flag to manifest his great protection; he measured and accepted the world to eliminate the shortcoming of being claimed by others, with his divine feet which reveal the eternal relationship; I who have the nature of servitude, which is displayed, reached such divine feet and got uplifted!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *adiyAn ivan enRu* – To say “my subsequent generosity towards you is
+  apt”, he favoured me highlighting that I am his servitor.
+- *enakku Ar aruL seyyum nediyAnai* – sarvESvara who favoured to his
+  ability instead of my capacity \[to accept\]. It is said in
+  thiruvAimozhi 10.6.1 “*aruL peRuvAr adiyAr*” (devotees who receive his
+  mercy). Children only get to claim their share \[of mercy\]; but
+  servitors will have theirs in everything. \[An incident is highlighted
+  to explain that
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  will greatly bless his devotees\] piLLai agaLanga brahma rAyar desired
+  to pacify [parASara
+  bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/)
+  \[piLLai agaLanga brahma rAyar is a disciple of
+  [kUraththAzhwAn](http://acharyas.koyil.org/index.php/kuraththazhwan/),
+  but committed an offense towards bhattar, which led bhattar to go to
+  thirukkOshtiyUr and stay there for some time, being distressed\]; he
+  sent a very dear devotee of namperumAL named “*iru kai madhavAraNam*”
+  (a weaver) thinking that bhattar’s heart will be joyed at seeing him;
+  as iru kai madhavAraNam arrived there and had a conversation with
+  bhattar, bhattar became blissful; those who were there said “appears
+  that your divine heart is cherishing his vaishNavathvam” and bhattar
+  said “Should we even say it? Are these devotees not garbhadhAsas
+  (devotees from the time of conceiving)?” and mercifully continued to
+  recite this pAsuram.
+- *Ar aruL seyyum* – Instead of showering his mercy to my accepting
+  capacity, he did to his ability.
+
+When asked “What is his greatness?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says,
+
+- *nediyAnai* – He can only be said as “sarvESvaran” \[cannot be
+  explained further\].
+- *niRai …* – Do I have to explain this today? Is it not visible from
+  the flag he has hoisted? periya thiruvadi has great qualities such
+  saurya (valour), vIrya (strength) etc and has a beautiful form due to
+  constant enjoyment of
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/);
+  one who has such periya thiruvadi as his flag. One who accepted me
+  just as he accepted periya thiruvadi.
+
+When asked “What is the goodness in you for being accepted by bhagavAn?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says,
+
+- *kunRAmal ulagam aLandha adiyAnai* – Just as he mercifully measured
+  the world \[and touched everyone with his divine feet\] without
+  checking the qualities of anyone, he did it without any reason. One
+  who has the divine feet which measured every inch of the vast earth.
+  He allowed me to enjoy his greatness and simplicity.
+- *adaindhu adiyEn uyndha ARE* – How did I become uplifted just due to
+  my SEshathvam (servitude)? Is there so much benefit for the SEshathva
+  gyAnam (knowledge about one’s servitude towards
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/))?
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०५ शीर्कण्डुकॊण्डु तिरुन्दुनल्लिन्कवि"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५४५ - ०५</summary>
 
 शीर्कण्डुकॊण्डु तिरुन्दुनल्लिन्कवि  
@@ -161,5 +160,99 @@ To sing and spread His glory throughout the land, near and far.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār says that he was not qualified to compose poems, as he did not have any poetic talent worth the name, and even assuming that he could compose poemṣ, he was hardly eligible to sing the Lord’s glory, as he didn’t know a wee wit of His greatness and grandeur. But what has the Lord done? He has instilled in the Āḻvār the requisite knowledge and qualities and elevated him on a par with Him. The Lord sings through the Āḻvār and yet looks upon him as the Poet, *par excellence*. The Saint acknowledges this great gesture of the Lord Whose magnanimity knows no bounds, with melting tenderness of heart. Indeed, no further evidence is needed to establish the Lord’s greatness.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fifth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “While I don’t have the quality and desire to sing his praises, he engaged me as a tool in singing his praises, to have me celebrated by the world! What a supreme lord he is!”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+sIr – his qualities which were revealed  
+kaNdu – seeing  
+koNdu – meditating upon them  
+thirundhu – (to be revealed) being reformed  
+nal – words and meaning being well formed  
+in – sweet to listen  
+kavi – poems  
+nErpada – to occur  
+yAn – I  
+sollum – to sing  
+nIrmai – nature of having knowledge, ability etc  
+ilAmaiyil – due to not having  
+ErvilA – inept  
+ennai – me  
+than – towards him  
+Akki – making me to have such knowledge, devotion etc  
+ennAl – by me  
+thannai – him  
+pAr – the whole earth which is hard  
+paravu – to praise  
+in – sweet  
+kavi – poem  
+pAdum – due to singing  
+paramar – is great.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Since I did not have knowledge, ability etc to sing the poems which have well formed words and meaning, which are sweet to listen and are reformed to see his qualities which were revealed to meditate upon them, he made me who is inept, to have such knowledge, devotion etc towards him; due to his using me to sing the sweet poem which made the whole earth which is hard, to praise him, he is great.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *sIr kaNdu koNdu* – Being immersed in his auspicious qualities.
+- *thirundhu …* – The poems which are orderly, proper (in words and
+  meanings) and sweet.
+- *nErpada …* – Even if these qualities are lacking, based on the
+  goodness of the composer of the poem, the poem will also have some
+  goodness; but I don’t have such goodness in me. Hence …
+- *ErvilA ennai* – Er – beauty; I who don’t have it.
+- *thannAkki* – Saying “making me as good as him”; or saying “making me
+  exist \[exclusively\] for him”.
+- *ennAl thannai …* – Having me as a tool, he sung sweet poems, so that
+  everyone in the world praises him
+  \[[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\].
+  He made everyone, irrespective of being wise or ignorant, praise him.
+- *paramarE* – We need not know his greatness through the phrase in
+  SvEthAsvathara upanishath “*na thath samaScha*” (there is none equal
+  to him); just by seeing him use me as a tool to sing his glories, one
+  can understand his greatness.
+</details>
 </details>
 </details>

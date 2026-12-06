@@ -1,7 +1,6 @@
 +++
 title = "०६ पोळ्दुमॆलिन्द पुन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४९१ - ०६</summary>
 
 पोळ्दुमॆलिन्द पुन् शॆक्करिल् वान्तिशै  
@@ -165,5 +164,162 @@ And high up in the sky, turning it all crimson.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Oh, what a thrilling spectacle it was, the way Narasiṃham slew Hiraṇya, like unto one mountain cleaving another lain, down below, blood flooding all over, high and low! Isn’t it strange that the blood should flow, in all directions, including the sky, like water flooding low-lying areas?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the sixth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)  is mercifully explaining the incident of killing of hiraNya, which is the reason for uplifting of devotees.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+pOzhdhu – day  
+melindha – when ended  
+pun – young  
+sekkaril – reddish, during dusk  
+vAn – sky  
+thisai – directions  
+sUzhum – surrounded  
+ezhundhu – rise  
+udhirap punal – pool of blood  
+A – to create  
+appan – [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in the form of narasimha, who helps his followers  
+Azh thuyar – great sorrow  
+seydhu – caused  
+asurarai – hiraNya, the demon  
+kollum – killing  
+ARu – method  
+malai – mountain  
+kIzhdhu – to put down  
+piLandha – tore  
+singam – lion  
+oththadhu – similar
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+When the day was ending, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) rose in the form of narasimha, who helps his followers, to create a pool of blood in the youthfully reddish sky at dusk and the surrounding directions, and killed hiraNya, the demon; the method through which he killed the demon looked similar to a lion tearing down a mountain.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *pOzhdhu melindha* – As the day was coming to an end as said in
+  “*palitha prAyO vAsara:*” (Most part of the day was gone).
+- *pun sekkaril* – While the sky is reaching the point of dusk. The time
+  between the day and the dusk which was discounted in the boon which
+  hiraNya got from brahmA. He got a boon saying “I cannot be killed in
+  the day and in the night”.
+- *vAn thisai sUzhum ezhundhu udhirap punalA* – The expansive sky and
+  all the directions became filled with a pool of blood, just as all
+  low-lying regions will be filled with flood waters.
+- *malai kIzhdhu piLandha singam oththadhAl* – Saying “a lion placing a
+  mountain underneath it and tearing it apart”; alternatively saying
+  “lion which tore it apart, a lion which joyfully tore it apart”. It is
+  said in thiruchchandha viruththam 62 “*iraNdu kURu seydhugandha
+  singam*” (narasimha, the lion god, who tore hiraNya into two pieces
+  and became joyful). Like a lion which tore apart a mountain in to two
+  equal pieces.
+- *appan Azh thuyar seydhu* – Looking at the rough face of narasimha,
+  hiraNya experienced everything which he will experience after his
+  death. That is, within a fraction of moment, he experienced the great
+  suffering,  matching all the unfavourable actions he did with regard
+  to bhagavAn and bhAgavathas. Causing great sorrow.
+- *asuraraik kollum ARE* – This is how
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  killed the demon. The following principle is explained with this
+  incident. Apart from his common disposition towards all, he would also
+  be the vathsala (one with motherly affection), through the father,
+  mother et al towards the children; if that motherly affection is not
+  present, the same father will become an enemy; even at that stage,
+  only emperumAn will remain the saviour. With this, it is explained
+  that empeurmAn will come and protect immediately as the danger becomes
+  greater. If emperumAn protects when the father himself turns to be an
+  enemy, should we have to explicitly say that he will protect when one
+  becomes an enemy for self? As said in [SrI bhagavath gIthA
+  6.5](http://githa.koyil.org/index.php/6-5/) “*Athmaiva ripurAthmana:*”
+  (mind alone is one’s enemy), one is an enemy to oneself \[when
+  attached to worldly pleasures\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Sixth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)  is mercifully explaining the incident of killing of hiraNya, which is the reason for uplifting of devotees.
+
+*pOzhdhu melindha pun sekkaril vAn thisai*  
+*sUzhum ezhundhu udhirap punalA malai*  
+*kIzhdhu piLandha singam oththadhAl appan*  
+*Azh thuyar seydhu asuraraik kollumARE*
+
+When the day was ending, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) rose in the form of narasimha, who helps his followers, to create a pool of blood in the youthfully reddish sky at dusk and the surrounding directions, and killed hiraNya, the demon; the method through which he killed the demon looked similar to a lion tearing down a mountain.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+आऱाम् पासुरम्। ऎम्बॆरुमाऩ् हिरण्यऩै अऴित्तदै निऩैत्तुप् पार्क्किऱार्।
+
+*पोऴ्दु मॆलिन्द पुऩ् सॆक्करिल् वाऩ् तिसै*  
+*सूऴुम् ऎऴुन्दु उदिरप् पुऩला मलै*  
+*कीऴ्दु पिळन्द सिङ्गम् ऒत्तदाल् अप्पऩ्*  
+*आऴ् तुयर् सॆय्दु असुररैक् कॊल्लुमाऱे*
+
+नाळ् कऴियुम् वेळैयिल् इळम् सॆक्कर्बोले आगासमुम् तिसैगळुम् सूऴ ऎऴुन्दु रत्त नीरागुम्बडि अडियार्गळुक्कु उदवुबवऩाऩ नरसिम्हऩ् ऎम्बॆरुमाऩ् पॆरिय तुक्कत्तै विळैत्तु असुरऩाऩ हिरण्यऩैक् कॊल्लुम् विदम् मलै किऴियुम्बडि पिळन्द सिङ्गत्तै ऒत्तिरुन्ददु।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+पासुरम् 6:  
+आळ्वाररु करुणॆयिंद हिरण्यन वधॆयन्नु विवरिसिद्दारॆ. भक्तनन्नु सलहुव उद्देशदिंद हिरण्यनन्नु कॊल्ललागिदॆ ऎंदु.  
+***पोऴ्‍न्दु मॆलिन्द पुन्‍शॆक्करिल् , वान् तिशै  
+शूऴुम् ऎऴुन्दु उदिरप्पुनला, मलै  
+कीऴ्‍न्दु पिळन्द शिङ्ग मॊत्तदाल्, अप्पन्  
+आऴ्‍तुयर् शॆय्‍दु अशुररै क्कॊल्लुमाऱे ॥***  
+दिनवु पूर्णगॊंडाग , ऎंपॆरुमानरु नरसिंहनागि मेलॆद्दु, ऎळॆय कॆंपागिरुव आकाशदल्लि , संजॆय वेळॆयल्लि , आकाशद ऎल्ला दिक्किनल्लियू कॆंपाद रक्तद हॊळॆयन्ने हरिसि, हिरण्यनॆंब राक्षसनन्नु कॊंदरु. ऒंदु दॊड्ड सिंहवु महापर्वतवन्नु ऒडॆदंतॆ , राक्षसनन्नु कॊंद रीति इत्तु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**आरव पाशुरमु- **भक्तुल अभ्युन्नतिकि कारणमैन हिरण्य वध घट्टान्नि आळ्वारु दयतो विवरिस्तुन्नारु.
+
+पोळ्दु  मॆलिंद पुन्‌ शॆक्करिल् वान्‌ तिशै  
+शूळुं ऎळुंदु उदिरप्पुनला मलै  
+कीळ्दु पिळंद शिंगं ऒत्तदाल् अप्पन्‌  
+आळ्‌ तुयर्‌ शॆय्दु अशुररै क्कॊल्लुमाऱे
+
+सायं संध्यावेळलो भगवानुडु तन भक्तुडिनि रक्षिंचुटकु नरसिंह रूपान्नि धरिंचाडु. नलु दिशललो विस्तरिंचिन ऎर्रटि आकाशमु क्रिंद संध्या समयंलो   हिरण्यकषिपुनि चील्चि रक्तपु मडुगुलो आ राक्षसुडिनि वधिंचाडु; आतडु आ राक्षसुडिनि चंपिन विधि ऎला उंडिंदंटे, ऒक सिंहमु पर्वतान्नि चील्चि नट्लुगा अनिपिंचिंदि.
+</details>
 </details>
 </details>

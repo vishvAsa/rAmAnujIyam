@@ -1,7 +1,6 @@
 +++
 title = "०९ तमर्गळ्कूट्टवल्विनैयै नाशम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६७० - ०९</summary>
 
 तमर्गळ्कूट्टवल्विनैयै नाशं शॆय्युं शदुमूर्त्ति  
@@ -171,5 +170,169 @@ And, with His might unique, rids the enemies tough of His holy band.
 \(ii\) Even the proverbial youth and handsomeness of Manmata, the deity reputed to be a paragon of beauty, are imparted unto him by the Lord, who is ‘Manmata Manmata’.
 
 \(iii\) Three types of devotees have been mentioned in stanzas 2, 9 and 10 of this decad. In the category of those *exemplary devotees to whom service of the Lord is an end in itself*, alluded to in the 2nd stanza, falls Bharata; in the category of *blemishless devotees who are absolutely selfless*, mentioned in this song, is included Śatrughna, while, in the next category of the *inseparable devotees* who can’t brook separation from the Lord, Lakṣmaṇa is right in the vanguard. Likewise, he, Āḻvār and his associates stand on a pedestal of their own, well apart from the mad pursuits of the worldlings.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the ninth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Do we even need to live with them? It is sufficient to be at the ultimate servitude towards them”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thamargaL – devotees  
+kUttam – occurring for the group  
+val – strong  
+vainaiyai – sins  
+nAsam – (total) destruction  
+seyyum – to do  
+sadhir – having ability  
+mUrththi – being the lord  
+amar – engaging in battle to eliminate the enemies  
+koL – having  
+Azhi sangu vAL vil thaNdu Adhi – starting with SrI panchAyudham (disc, conch, sword, bow and mace)  
+palpadaiyan – being the one with many types of innumerable weapons  
+kumaran – being youthful (which highlights his ability to eliminate the enemies)  
+kOlam – having great physical beauty  
+aingaNai – one who has five arrows  
+vEL – for kAmadhEva (cupid)  
+thAdhai – having the greatness of being the father  
+kOdhu – blemish (of seeking benefits other than kainkaryam)  
+il – not having  
+adiyAr tham – for the devotees  
+thamargaL – for servitors  
+thamargaL – for servitors  
+thamargaLAm – having the wealth of servitude  
+sadhir – mercy  
+thamiyERku – for us who are helpless in samsAra  
+vAykka – should occur.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), the lord, is having the ability to cause destruction of the strong sins occurring to the group of his devotees; he is having many types of innumerable weapons starting with SrI panchAyudham; he is having the greatness of being the father of the youthful kAmadhEva who has great physical beauty and five arrows; for us who are helpless in samsAra having the wealth of servitude towards the servitors of servitors of the blemishless devotees of such emperumAn, his mercy should occur. The term *kUtta val vinai* also implies sins derived through attachment \[to worldly pleasures\]. When recited as “*chadhu mUrththi*” (instead of *sadhir mUrththi*), it implies the different forms of emperumAn.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *thamargaL kUtta val vinaiyai nAsam seyyum* – One who would destroy
+  the strong sins that enter the group of SrIvaishNavar. Alternative
+  explanation – one who would destroy the collective strong sins of his
+  servitors. Another explanation – as the servitors increase their sins,
+  he will destroy them. Just as it is natural for the servitor to
+  increase his sins \[due to being in this material world\], it is
+  natural for
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) to
+  always destroy them.
+- *chadhu mUrththi* – emperumAn will assume many apt forms to destroy
+  the enemies \[of devotees\]. Just as the AthmA \[in liberated state\]
+  will assume many forms to engage in service, emperumAn will assume
+  many forms to engage in protecting the devotees.
+- *amar koL …* – One who has divine weapons such as thiruvAzhi (divine
+  chakra) etc which are ready to battle, for the elimination of the
+  enemies.
+- *kumaran* – He remains eternally youthful.
+- *kOlam …* – One who is the father of kAmadhEva who has five arrows. It
+  is said that even the beauty of kAmadhEva who thinks “There is none
+  beyond me for beauty” is originating from
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  himself. AzhwAr is saying that he should be at the ultimate state of
+  servitude for the SrIvaishNavas who are ananya prayOjanas (who expect
+  nothing but service) towards emperumAn being captivated by his
+  charming youth and beauty.
+- *sadhirE vAykka* – This ultimate goal should occur eternally.
+- *thamiyERkE* – Even in the past, one needs to search and locate SrI
+  SathrugnAzhwAn for such bhAgavatha SEshathvam (servitude towards
+  bhAgavathas, in this case, SrI bharathAzhwAn) and in the present there
+  is none who matches AzhwAr’s nature, AzhwAr is saying “for us who are
+  lonely”. In the previous pAsuram, AzhwAr said “*nangatku*” (for us)
+  since he is not lonely after singing [thiruvAimozhi
+  2.8](https://divyaprabandham.koyil.org/index.php/2016/04/thiruvaimozhi-2-7-kesavan-thamar/)
+  “*kEsavan thamar*“; here AzhwAr is saying “*thamiyERku*” (us who are
+  lonely) since there is no match for him among samsAris (worldly
+  people).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Ninth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Do we even need to live with them? It is sufficient to be at the ultimate servitude towards them”.
+
+*thamargaL kUtta val vinaiyai nAsam seyyum sadhir mUrththi*  
+*amargoL Azhi sangu vAL vil thaNdAdhi pal padaiyan*  
+*kumaran kOla aingaNai vEL thAdhai kOdhil adiyar tham*  
+*thamargaL thamargaL thamargaLAm sadhirE vAykka thamiyERkE*
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), the lord, is having the ability to cause destruction of the strong sins occurring to the group of his devotees; he is having many types of innumerable weapons starting with SrI panchAyudham; he is having the greatness of being the father of the youthful kAmadhEva who has great physical beauty and five arrows; for us who are helpless in samsAra having the wealth of servitude towards the servitors of servitors of the blemishless devotees of such emperumAn, his mercy should occur. The term *kUtta val vinai* also implies sins derived through attachment \[to worldly pleasures\]. When recited as “*chadhu mUrththi*” (instead of *sadhir mUrththi*), it implies the different forms of emperumAn.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऒऩ्बदाम् पासुरम्। ऎदिरिगळैप् पोक्क उदवुम् तिव्यायुदङ्गळै उडैय सर्वेच्वरऩुक्कु अडियार्गळाऩ पागवदर्गळुडऩ् तॊडर्बुडैयवर्गळुक्कु अडियवरागिऱ उऱुदिप्पाडु नमक्कु उण्डागवेण्डुम् ऎऩ्गिऱार्।
+
+*तमर्गळ् कूट्ट वल् विऩैयै नासम् सॆय्युम् सदिर् मूर्त्ति*  
+*अमर्गॊळ् आऴि सङ्गु वाळ् विल् तण्डादि पल् पडैयऩ्*  
+*कुमरऩ् कोल ऐङ्गणै वेळ् तादै कोदिल् अडियार् तम्*  
+*तमर्गळ् तमर्गळ् तमर्गळाम् सदिरे वाय्क्क तमियेऱ्के*
+
+अडियार्गळुडैय कूट्टत्तुक्कु वरुम् वलिय पाबङ्गळुडैय विनासत्तैच् चॆय्युम् सामर्त्यत्तै उडैय स्वामियाय्, युत्तत्तुक्कुत् तयाराय् इरुक्कुम् श्रीबञ्जायुदङ्गळ् तॊडक्कमाऩ पल आयुदङ्गळै उडैयवऩाय् परुवत्तिल् इळमैयै उडैयवऩाय्, अऴगुक्कु उदारणमाऩ ऐन्दु अम्बुगळै उडैय कामऩुक्कुम् तन्दैयाऩवऩुडैय कुऱ्ऱम् इल्लाद अडियार्गळिऩ् अडियार्गळुक्कुम् अडियार्गळैप् पऱ्ऱ तास्य सम्बन्दत्तै उडैयोम् आगिऱ अरुळाऩदु संसारत्तिल् तुणैयऱ्ऱवर्गळ् आऩ नमक्कु उण्डाग वेण्डुम्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+ऒंबत्तनॆय पासुरम् :  
+आळ्वाररु हेळुत्तारॆ, “नावु अवरॊंदिगॆ बाळबेकॆ? अवरिगॆ निरंतरवागि सेवॆ सल्लिसिदरॆ साकु.”  
+  
+**तमर्गळ् कूट्ट वल् विनैयै नाशम् शॆय्युम् शदुमूर्त्ति,  
+अमर् कॊळ् आऴि शङ्गु वाळ् विल् तण्डा आदि पल् पडैयन्,  
+कुमरन् कोलवङ्गणै वेळ् तादै कोदिल् अडियार् तम्,  
+तमर्गळ् तमर्गळ् तमर्गळाम् शदिरे वाय्‍क्क तमियेऱ्के ॥**  
+  
+ऎंपॆरुमानरु नम्म नायकनु. अवर भक्तवृंदक्कॆ इरुव भयंकर पापगळन्नु तॊडॆदुहाकुव सामर्थ्यविरुववरु. अवरिगॆ ‘पंचायुधम्’ सेरिकॊंडु अनेक आयुधगळिवॆ. अवरु अति सौंदर्यवन्नु हॊंदिरुव, ऐदु बाणगळन्नु हॊंदिरुव कामदेवनिगे तंदॆयु. ई संसारदल्लि गतियिल्लद नावु अंतह ऎंपॆरुमानरिगे कळंकविल्लदॆ दासरागिरुव दासरिगे दासरु . अवरु नम्म मेलॆ करुणॆ तोरबेकु. ‘कूट्ट वल् विनै’ ऎंबुदु ई संसारदल्लि लौकिक संतोषक्कागि बंधनक्कॊळगाद पापगळिंद बंदिरुवुदु. अदन्नु ‘सादिर् मूर्ति’ ऎंदु उच्छारणॆ माडदे ‘चादु मूर्ति’ (ऎंदरॆ ऎंपॆरुमानर विविध रूपगळु) ऎंदु उच्छरिसबेकु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**तॊम्मिदव पाशुरमु- **“मनं वाळ्ळतो कलिसि जीविंचाल्सिन अवसरं उंदा? वारिकि दास्युलुगा उंटे सरिपोतुंदि”, अनि आळ्वारु तॆलियजेस्तुन्नारु.
+
+तमर्गळ्‌ कूट्ट वल्विनैयै नाशं शॆय्युं शदिर्‌ मूर्ति  
+अमर्‌ कॊळ्‌ आळि शंगु वाळ् विल्‌ तंडादि पल्‌ पडैयन्  
+कुमरन्‌ कोल ऐंगणै वेळ्‌ तादै कोदिल्‌ अडियार्‌ तं  
+तमर्गळ्‌ तमर्गळ्‌ तमर्गळां शदिरे वाय् क्क तमियेऱ्के
+
+मनंदरिकी स्वामि अयिन भगवानुडिकि, तन भक्तुलकु संभविंचे अनेक दोषालनु नाशनं चेसे सामर्थ्यमु उंदि;  श्री पंच आयुधमुलतो प्रारंभिंचि अनेक रकाल असंख्याक आयुधाल अतडि वद्द उन्नायि; गॊप्प अतिलोक सुंदरुडु पंच बाणालु तन आयुधालुगा उन्न नित्य यव्वनुडैन कामदेवुनिकि तंड्रि होदागा उन्नवाडु भगवानुडु; ई संसारंलो निस्सहायंगा उन्न मनकु, अटुवंटि भगवानुडि यॊक्क शुद्द भक्तुल दासुलकि दासुलनु सेविंचे संपद मन वद्द उन्नंदुन, आतडि कृप मनपै संभविंचालि. ‘कूट्ट वल् विनै’ अने पदमु प्रापंचिक आसक्ति द्वारा पॊंदिन पापालु अनि सूचिस्तुंदि. “चदु मूर्ति” (शदिर् मूर्तिकि बदुलुगा) अनि पठिंचिनप्पुडु, इदि भगवानुडि यॊक्क विविध स्वरूपालनु सूचिस्तुंदि.
+</details>
 </details>
 </details>

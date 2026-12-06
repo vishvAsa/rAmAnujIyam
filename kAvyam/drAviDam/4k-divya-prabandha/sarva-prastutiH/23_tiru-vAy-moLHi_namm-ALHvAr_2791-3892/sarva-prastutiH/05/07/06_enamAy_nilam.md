@@ -1,7 +1,6 @@
 +++
 title = "०६ एनमाय् निलम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३०४ - ०६</summary>
 
 एऩ माय्निलङ् गीण्डवॆऩ् अप्पऩे।  
@@ -202,5 +201,187 @@ Unto me here that this vassal may also offer Thee salutation.
 ( 1-110-8 11 )— 
 आगत्यात हृदीह मे वससि भो ! देवाधिदेवाच्युत ! श्रीशं जगतां प्रसूरपि पिता लोर्का किलाभक्षयः । सेव्यस्वं किल वैदिकृस्सु चरितैर्निमकीर्तिह्ररे ! दिव्य श्रीवरमङ्ग लाह्वय पुरे! मां न त्यजेर्जातु चित् ॥ 
 ता॥ कृपॆयिन्द बन्दु नन्न हृदयदॊळगॆ वासमाडुव नित्य सूरीश्वरने ! लोकगळिगॆल्ला मूलकारणभूतनागि तायियू तन्दॆयू आदवने ! सकललोकगळन्नू ( प्रळयकालदल्लि ) भक्षिसिद वने !, कैङ्कर निष्ठरादवर वैदिककरगळु अविच्छिन्नवागि नडॆयु तिरुव श्री वरमङ्गलनगरदल्लि वासमाडुव अनन्न कल्याणगुण प्रशस्ति युळ्ळ स्वामिये ! दासभूतनाद नन्नन्नु दूरदल्लि बिट्टिरबेड. (निन्न सान्निध्यदल्लि यावागलू इरुवन्तॆ कृपॆमाडु )
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the sixth pAsuram, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) asks “What else you desire for?” and [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You should mercifully come to accept my service as desired by me”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You who are greatly shining due to helping your devotee, should mercifully come for me to enjoy you and serve you”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Sixth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) prays for the kainkaryam unsaid in the previous pAsuram \[mentioned in the last two lines in 5.7.5\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+EnamAy – (to handle the ocean of deluge) assuming the form of a varAha (pig, wild boar)  
+nilam – earth  
+kINda – by the act of digging out  
+en – for me  
+appanE – being benefactor  
+kaNNA – (not just for a single entity earth, but for everyone) as krishNa
+
+(as a result of the radiant qualities such as simplicity etc)
+
+enRum – at all times  
+ennai – to make me sustain myself  
+ALudai – accepting my service  
+vAnam – accepting my kainkaryam (service) through speech which is as enjoyable as the bliss of paramapadham  
+nAyaganE – being the lord  
+maNi – distinguished  
+mANikkam – like a carbuncle \[ruby\]  
+sudarE – having greatly shining radiance  
+thEna – having honey  
+mAm pozhil – having mango groves  
+thaN – invigorating  
+sirIvaramangalaththavar – the residents of SrIvaramangala nagar  
+kai thozha – to be served  
+uRai – eternally residing  
+vAnam – to be enjoyed by the residents of paramavyOma (spiritual sky, paramapadham)  
+mA – boundless  
+malaiyE – Oh one who is having a firm form resembling a mountain!  
+adiyEn – I who am a servitor  
+thozha – to serve  
+vandhu – giving up that posture, coming \[to me\]  
+aruL – mercifully.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn being a benefactor for me by assuming the form of a varAha and digging out the earth, and as krishNa; being the lord and accepting my service to make me sustain myself,  through speech which is as enjoyable as the bliss of paramapadham; having greatly shining radiance like a distinguished carbuncle, eternally residing in SrIvaramangala nagar which is having invigorating, honey bearing mango groves, to be served by the residents of the dhivyadhESam; Oh one who is having a firm form resembling a boundless mountain to be enjoyed by the residents of paramavyOma! Mercifully giving up that posture, come to me so that I, who am a servitor, can serve you.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *EnamAy nilam kINda* – Your nature is such that those who are in
+  danger need not inform you about their situation. When it comes to
+  protecting others, you will not care for yourself.
+- *EnamAy nilam kINda en appanE kaNNA* – As mahAvarAha, you rescued
+  bhUmi from mahApraLayam (the great deluge) and as krishNa, you rescued
+  me from the samsAra praLayam (ocean of nescience).
+- *EnamAy nilam kINda en appanE kaNNA* –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) considers
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  help to bhUmi which was consumed in praLayam, as a help to AzhwAr
+  himself.
+- *en appanE kaNNA* – Do you have to assume a different form or
+  decoration to protect me \[like you had to do as varAha\]? \[Implies
+  that, why don’t you just help me, since you don’t have to do anything
+  special\]. As said in thiruvAimozhi 7.7.8 “*kaNNan kOL izhai vAL
+  mugam*” (krishNa’s face which is decorated by its own radiance),
+  krishNa’s face is
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s
+  protection.
+- *enRum ennai ALudai vAna nAyaganE* – Even while
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  with those who are matching his greatness \[i.e., nithyasUris\], he
+  thinks about AzhwAr’s protection only. It is emperumAn who personally
+  ensured AzhwAr’s sustenance etc.
+- *maNi mANikkach chudarE* – emperumAn is not just bringing fame for
+  AzhwAr after AzhwAr sustains himself; instead right from the
+  beginning, he cared for AzhwAr, and once AzhwAr acquired desire
+  \[towards emperumAn\], emperumAn manifested to
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), the form
+  which he manifests to nithyasUris.
+- *maNi mANikkach chudarE* – the best among gems; alternative
+  explanation – having the radiance of pearl and ruby.
+- *thEna mAm pozhil …* – Since there are honey bearing mango groves,
+  SrIvaramangala nagar is invigorating. To accept the service of the
+  residents of such abode, matching their true nature.
+- *vAna mA malaiyE* – His presence in accepting service of the residents
+  here is comparable to that of paramapadham where he is served by
+  nithyasUris. \[vAnamAmalai means mountain reaching upto the sky. It is
+  also the divine name of the
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in
+  this dhivyadhESam\].
+- *adiyEn thozha vandhu aruLE* – You should appear to accept my service
+  and let me survive/live.
+- *vandhu aruLE* – To let me serve \[and thereby survive/live\], you
+  should walk up to me. Here serving means, as done in [thiruppAvai
+  24](https://divyaprabandham.koyil.org/index.php/2015/01/thiruppavai-24-anru-ivvulagam/)
+  “*anRu ivvulagam aLandhAy adi pORRi*” (Let the one with the divine
+  feet which measured the world, live long), performing mangaLASAsanam
+  (wishing well) for that beautiful walk.
+- *vandhu aruLE* – You should accept my service by being in my vicinity.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Sixth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You who are greatly shining due to helping your devotee, should mercifully come for me to enjoy you and serve you”.
+
+*EnamAy nilam kINda en appanE kaNNA! enRum ennai ALudai  *  
+*vAna nAyaganE maNi mANikkach chudarE!*  
+*thEnamAm pozhil thaN sirIvaramangalaththavar kai thozha uRai*  
+*vAnamAmalaiyE adiyEn thozha vandharuLE*
+
+emperumAn being a benefactor for me by assuming the form of a varAha and digging out the earth, and as krishNa; being the lord and accepting my service to make me sustain myself,  through speech which is as enjoyable as the bliss of paramapadham; having greatly shining radiance like a distinguished carbuncle, eternally residing in SrIvaramangala nagar which is having invigorating, honey bearing mango groves, to be served by the residents of the dhivyadhESam. Oh one who is having a firm form resembling a boundless mountain to be enjoyed by the residents of paramavyOma \[SrIvaikuNtam\]! Mercifully giving up that posture, come to me so that I, who am a servitor, can serve you.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+आऱाम् पासुरम्। अडियार्गळुक्कु उदवुवदिल् मिगवुम् ऒळिबडैत्त तऩ्मैयैयुडैय नी उऩ्ऩै नाऩ् वन्दु अऩुबवित्तुत् तॊण्डु सॆय्युम्बडि वन्दरुळ वेण्डुम् ऎऩ्गिऱार्।
+
+*एऩमाय् निलम् कीण्ड ऎऩ् अप्पऩे कण्णा! ऎऩ्ऱुम् ऎऩ्ऩै आळुडै  *  
+*वाऩ नायगऩे मणि माणिक्कच् चुडरे!*  
+*तेऩमाम् पॊऴिल् तण् सिरीवरमङ्गलत्तवर् कै तॊऴ उऱै*  
+*वाऩमामलैये अडियेऩ् तॊऴ वन्दरुळे*
+
+वराहवेषत्तैक् कॊण्डु पूमियै इडन्दॆडुत्त सॆयलाल् ऎऩक्कु उबगारगऩाय्, कण्णऩाय्, ऎप्पॊऴुदुम् ऎऩ् इरुप्पु अऴियामल् अडिमैगॊण्डु, परमबदत्तिल् इरुक्कुम् आऩन्दत्तैप्पोले वासिग कैङ्ग्कर्यत्तै एऱ्ऱुक् कॊण्ड नायगऩाऩ ऎम्बॆरुमाऩे! उयर्न्ददाऩ माणिक्कम्बोले मिगवुम् ऒळिबडैत्त तेजस्सैयुडैयवऩाय्, तेऩैयुडैय माञ्जोलैगळैयुडैय कुळिर्च्चियाऩ सिरीवरमङ्गलत्तिले उळ्ळवर्गळ् कैङ्गर्यम् सॆय्युम्बडि अङ्गे निरन्दरमाग वाऴुम्, परम्बदत्तिले इरुप्पवर्गळुक्कुम् अऩुबविक्कुम्बडि पॆरिय मलैबोले मिगवुम् स्तिरमाऩ तिरुमेऩियै उडैयवऩे! अडियवऩाऩ नाऩ् तॊण्डु सॆय्युम्बडि अन्द निलैयै विट्टु ऎऩ्ऩिडत्तिल् वन्दु अरुळ वेण्डुम्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**पासुरम् – 6**  
+निन्न भक्तरिगॆ नीनु सहाय माडुवुदरिंद नीनु अत्यंत प्रज्वलवागि हॊळॆयुत्तिरुवॆ. नीनु नन्नल्लिगॆ करुणॆयिंद बरबेकु, नानु निन्नन्नु आनंदिसलु मत्तु सेवॆ माडलु ऎंदु आऴ्वाररु हेळुत्तारॆ.  
+  
+***एनमाय् निल कीण्ड ऎन्नप्पने कण्णा ऎन्ऱुम् ऎन्नै आळुडै  
+वाननायकने माणिमाणिक्कच्चुडरे  
+तेन माम्बॊऴिल् तण् शिरीवरमङ्गलत्तवर् कैतॊऴ उऱै  
+वानमामलैये अडियेन् तॊऴ वन्दरुळे॥***
+
+ऎंपॆरुमानरु नन्न पोषकरु. अवरु वराहद रूपदल्लि भूमियन्नु कॆसरिनिंद अगॆदु तॆगॆदरु. अवरु कृष्णनागि , नन्न स्वामियागि , नन्न सेवॆयन्नु स्वीकरिसिदरु. नन्नन्नु नानु उळिसिकॊळ्ळलु मधुरवाद तम्म मातिनिंद परमपददंतॆये आनंदवन्नु नीडिदरु. अत्यंत हॊळॆयुव कॆंपु रत्नदंतॆ तिरुमेनियन्नु हॊंदिद्दु , उत्तेजकवाद , जेनिनिंद तुंबिद माविन तोपुगळिंद कूडिद, दिव्यदेशद प्रजॆगळिंद सेविसल्पट्ट श्रीवरमंगल नगरदल्लि प्रतिष्ठापनगॊंड , दृढवाद रूपवन्नु हॊंदिरुव , अमितवाद , अनंत ऎत्तरवाद पर्वतदंतॆ तिरुमेनियन्नु हॊंदिरुव परमव्योमदिंद आनंदिसल्पडुव (श्री वैकुंठदिंद) , ऎंपॆरुमानरे! आ निम्म भंगियिंद ऎद्दु नन्न बळिगॆ बंदु नन्न सेवॆयन्नु स्वीकरिसि ऎंदु आऴ्वाररु बेडिकॊळ्ळुत्तारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**आरव पाशुरमु-**  “भक्त रक्षकुडवनि विराजिल्लुतुन्न नीवु कनिकरिंचि निन्नु नेनु सेविंचि अनुभविंचुटकु नावद्दकु रावालि” अनि आळ्वारु विन्नपिस्तुन्नारु.
+
+एनमाय्‌ निलं कींड ऎन्नप्पने  कण्णा ! ऎन्ऱुं ऎन्नै आळुडै  
+वान नायगने  मणि माणिक्क च्चुडरे!  
+तेनमां पाळिल्‌ तण्‌ शिरीवर मंगलत्तवर्‌ कै तॊळवुऱै  
+वानमामलैये अडियेन् तॊळ वंदरुळे (6)
+
+वराह रूपान्नि धरिंचि भूमिनि वॆलिकि तीसिन नीवु, कृष्णुनिगा, परमपदमुलोनि आनंदं वलॆ आनंदिंचे ना वाक्कु सेवलनु अंदुकुंटू नन्नु संरक्षिस्तू;  अरुदैन माणिक्यमु वलॆ प्रकाशिस्तू नित्यमू तेनॆलनु कार्चे मामिडि तोटलतो निंडि उन्न  श्रीवरमंगळ नगर् दिव्य देशमुलो निवसिस्तुन्नावु, ई दिव्य देशवासुलतो सेवलंदुकुंटुन्नावु. परमव्योम \[श्रीवैकुंठमु\] निवासितुलु  आस्वादिंचे विशालमैन पर्वतान्नि पोलिन दृढ रूपान्नि कलिगि उन्न ओ ना स्वामी!  नी आसनान्नि वदिलि नापै कृपतो, नी दासिडनैन ना वद्दकु रा. वच्चि ना सॆवलनंदुको.
+</details>
 </details>
 </details>

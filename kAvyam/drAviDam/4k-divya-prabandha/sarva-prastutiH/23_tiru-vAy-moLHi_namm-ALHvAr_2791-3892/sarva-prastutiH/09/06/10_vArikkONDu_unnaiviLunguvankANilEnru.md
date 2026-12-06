@@ -1,7 +1,6 @@
 +++
 title = "१० वारिक्कॊण्डु उन्नैविळुङ्गुवन्काणिलॆन्रु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७३७ - १०</summary>
 
 वारिक्कॊण्डु उन्नैविळुङ्गुवन्काणिलॆन्रु  
@@ -161,5 +160,118 @@ Did consume me, in full, going we'l ahead.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 It can be firmly asserted that this song is indeed the very cream of the entire hymnal, yielding, as it does, the grand thesis that attainment of the individual soul is the Lord’s great gain. This incidentally sets at naught the oft-debated concept of the individual gaining the Lord and striving to that end. In the ‘Song Celestial’, Lord Kṛṣṇa said, in a tone of frustration, that the Saint who looked upon Him, as All-in-one, the great Redeemer and Sole Sustainer, was scarce indeed. The Lord was looking for one such but couldn’t get hold of any. Barely six weeks after He went to the Celestium. Nammāḻvār, answering to this description, came into this world. The Āḻvār was consumed by God-love, too deep for words. But the Lord forestalled him, being ever alert and consumed him with His all-conquering love, proving more than a match for the Āḻvār. The Lord had indeed made herculean efforts to reclaim the Āḻvār and little wonder then, that He literally pounced upon him, after having kindled in him God-love of such great magnitude.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the tenth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is mercifully explaining that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who united with AzhwAr has more desire than AzhwAr himself.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+unnaik kANil – if I see you  
+vArik koNdu – without leaving anything such as your svarUpam (true nature), rUpam (form), guNa (qualities), vibhUthi (wealth), behind  
+vizhunguvan enRu – vowing to swallow completely  
+ArvuRRa – desired  
+ennai ozhiya – more than me  
+ennil munnam – before me (from the time of my existence)  
+pAriththu – being eager  
+thAn – he (who is beyond limits)  
+ennai – me (who is insignificant)
+
+(unlike me who is similar to a hungry person seeing food, he is like a thirsty person drinking water with great eagerness)  
+muRRa – fully  
+paruginAn – drank;  
+kAr okkum – like a dark cloud (which drinks ocean)  
+kAtkarai appan – the benefactor who is standing in thirukkAkarai  
+kadiyan – is very quick (in not allowing others to enjoy).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I desired and vowed to swallow you fully without leaving anything such as your svarUpam (true nature), rUpam (form), guNa (qualities), vibhUthi (wealth), behind, if I see you; being more eager than I, he fully drank me before me; the benefactor who is standing like a dark cloud in thirukkAkarai, is very quick.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *vArik koNdu* –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thought “Let
+  me fully consume
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) so
+  that there is no remainder of him for others”. That is he was eager as
+  per his prayer in [thiruvAimozhi
+  3.3.1](https://divyaprabandham.koyil.org/index.php/2016/08/thiruvaimozhi-3-3-1-ozhivil-kalam/)
+  “*vazhuvilA adimai seyya vENdunAm*” (We should serve continuously). He
+  thought “I will not let anantha, vainadhEya et al serve him”; as said
+  in SrI rAmAyaNam ayOdhyA kANdam 31.25 “*aham sarvam karishyAmi*” (I
+  will serve you both (perumAL and pirAtti) in all ways).
+- *unnai* – You who is sarvaSEshi (lord of all).
+- *vizhunguvan* – For a SEshabhUtha (servitor), kainkaryam (service) is
+  the sustainer.
+- *kANil* – If I see you.
+- *enRu ArvuRRa* – Desired in this manner, i.e. had desire.
+- *ennai ozhiya* – Instead of seeing my insignificance.
+- *ennil munnam pAriththu* – Having more eagerness than I, and desiring
+  for me even before I desired for you.
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s eagerness
+  \[to consume
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\]
+  was only after he was accepted by AchArya \[in AzhwAr’s case,
+  emperumAn himself is the AchArya\]; since there is no hurdle for the
+  relationship \[between bhagavAn and AthmA\], his eagerness is natural.
+- *thAn ennai* – He who is vibhu (omnipresent) and independent,
+  \[consumed\] me who is aNu (atomic) and dependent.
+- *muRRap paruginAn* – He melted me by manifesting his qualities and
+  activities, and drank me without any remainder; as said in SrI
+  rAmAyaNam yudhdha kANdam 16.65 “*vachasA sAnthvayithvainam
+  lOchanAbhyAm pibanniva*” (SrI rAma pacified vibhIshaNa by speaking and
+  seeing as if swallowing vibhIshaNa through the eyes); implies that
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  interacted with
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) consuming
+  him fully. Previously AzhwAr explained how emperumAn ate him \[8th
+  pAsuram – muRRavum thAn uNdAn\]; after eating, one will desire for
+  water; so, AzhwAr explains how emperumAn drank him. This is
+  emperumAn’s “*uNNum sORu pargu nIr*” (food that is eaten and water
+  that is drunk).
+- *kAr okkum kAtkarai appan* – One who appeared in close proximity as a
+  greatly magnanimous personality.
+- *kadiyanE* – He will be quick to enjoy. When both try to enjoy each
+  other, he will not leave any opportunity for the other person.
+</details>
 </details>
 </details>

@@ -286,4 +286,148 @@ garuDan and tuLasI are referred to in this pASuram as examples of nitya sUris wi
 
 svAmi DeSikan conveys the gist of this pASuram through the words 'sUrINAm svaira sevye' – He who makes Himself available for worship as desired by each nitya sUri (svaira – following one's own wish or fancy; unrestrained). SrI Ve'nkaTeSAcArya explains this as 'vainateyar mudalAna nitya sUrikaLAlE yatheshTa sevyanumAi' – He makes Himself available for kai'nkaryam by nitya sUri-s such as garuDan as they wish.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In first pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) talks about [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) bonding with nithyasidhdhas (nithyasUris – eternally free souls in paramapadham).
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+First pAsuram – this pAsuram explains [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s sincere engagement with the residents of paramapadham. There is no lack of sincerity in nithyasUris \[so, where is the question of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) having to deal with them sincerely?\] – but still, since they are many with each one having different desires/tastes, emperumAn understands their desire and engages with them per that desire – this is where his Arjavam (sincerity/honesty) is manifested.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ammAn – nirupAdhika swAmy (unconditional master)  
+puL ERi – climbing on periya thiruvadi (garudAzhwAr) fulfilling his desire (to carry [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/))  
+Odum – wander around  
+thaN – cool (stress-busting)  
+thuzhAy – thiruththuzhAy (thuLasi)  
+sUdum – wearing (on his divine limbs maintaining the freshness of thuLasi)  
+nIdu ninRu avai – with those entities which will live eternally  
+Adum – be joyfully engaged
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), the unconditional master (of all), climbing on garudAzhwAr wandesr around (fulfilling garuda’s desire to serve him), wearing cool thuLasi garland and joyfully engaging with those entities who are eternal.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *Odum puLLERi* – “*puLLERi Odum” –* climb the bird (garudAzhwAr) and
+  wander around; \[arumpadham – would it not be a pain to carry some
+  one?\] Just like the queen would enjoy the touch of the king on her
+  bosom, garudAzhwAr desires
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  climbing and riding on him. Him climbing garudAzhwAr solves two
+  purposes – to bless the residents of paramapadham with that divine
+  dharSan and to fulfil the nature (servitude) of garudAzhwAr.
+  [ALavandhAr](http://acharyas.koyil.org/index.php/alavandhar/)
+  highlights in sthOthra rathnam 41 “*thvadhangri
+  sammarthdhakiNAngasObhinA*” \[shining radiantly due to the scars which
+  were received by the pressing of
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  divine feet\] – just like a kAmini (beloved) sustains herself by
+  seeing the love-marks on her body, garudAzhwAr sustains himself by the
+  scars from the divine feet of
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
+- *sUdum thaN thuLAy* – Wearing fresh thuLasi where the freshness will
+  be lost even if there is a slight delay by
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  (out of thuLasi’s anxiety on not being able to serve
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/))
+  . Do they (garudAzhwAr (bird), thuLasi (leaves) etc) have
+  consciousness? Yes – as explained in paushkara samhithA “…*chinmayais
+  svaprakAsaischa…*”
+  ([bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  is with flower garlands, pearl necklaces, clothes etc which have
+  knowledge/consciousness, which are self-luminous etc and are
+  increasing the radiance to each other) – some chEthanas assume the
+  form of garudAzhwAr, thuLasi etc., as required for
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  sport/pleasure. But then, should these not have the quality of
+  ignorance (not-so-developed intelligence, ) etc which are seen in
+  these species? No, these are like the hunch-backs, dwarfs etc who are
+  seen in a king’s court (for his joy). In the spiritual realm, all
+  forms are assumed by
+  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s
+  based on desire and not based on karma as in material realm. In
+  samsAram (this material realm), plant/animal forms are due to one’s
+  karma \[In arumpadham, famous verse “*vAchikai: pakshimrugathAm
+  mAnasairanthyajAthithAm \| sarIrajai: karmadhOshair yAthi sthAvarathAm
+  nara:*” is quoted – A human being  who commits offence/sins through
+  words will be born as birds/animals (their speech will be curtailed);
+  those who commit sins through mind will be born as lowly beings (their
+  purity in mind will be curtailed); those who commit offence/sins
+  through body will be born as plants (their physical movement will be
+  curtailed)\] but in paramapadham (the spiritual realm), all forms are
+  based on the desire (of the
+  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s
+  who are there). Only samsAris (bound souls in this material realm)
+  have differences in desires and dishonesty. For nithyasUris, since the
+  goal is only to serve
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
+  there is no difference in desires and no dishonesty. Why then is there
+  a need to specifically say that
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  deals with them honestly/sincerely? Though everyone’s goal is to serve
+  bhagavAn, since bhagavAn has different activities/manifestations, the
+  tastes will be different for different individuals in spiritual realm.
+- *nIdu ninRu* – Only when something happens due to karma, its
+  temporary. Since these engagements (in paramapadham etc) are befitting
+  the nature of
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  and
+  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s,
+  they will be permanent – eternal.
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  cannot sustain himself without them and they cannot sustain themselves
+  without him.
+- *avai* – Since,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) said “*puL*”
+  and “*thuzhAy*” before, he is now saying “*avai*” (indicating
+  insentients – plural).
+- *Adum* – Instead of
+  saying [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  will engage with them,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
+  they will enjoy him sportingly – just like a very tired/thirsty person
+  jumps into a cool pond and enjoys it, all of them will be immersed in
+  enjoying bhagavAn.
+- *ammAnE* – Though, he is the master for all irrespective of one being
+  nithyasUri (eternally free soul) or nithyasamsAri (bound soul), he
+  still engages with them like this.
+</details>
+</details>
 </details>

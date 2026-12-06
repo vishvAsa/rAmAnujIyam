@@ -1,7 +1,6 @@
 +++
 title = "०५ ऎय्दक्कूवुदलावदेयॆनक्कु ऎव्वदॆव्वत्तुळायुमाय्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३०३ - ०५</summary>
 
 ऎय्दक् कूवुदल् आवदे ऎऩक्कु?  
@@ -194,5 +193,216 @@ Reside you do in Cirīvaramaṅkalam, well, I have seen it too.
 तेवर्-भूसुरराद महनीयरु, अ-अविच्छिन्नवागि वासमाडुव, शिरीवरम लनकर्-श्रीवरमलनगरवॆल्ला, कृतो निन्नन्नु सेविसु वन्तॆ, इरुन्साय् - बिजयमाडि इरुत्तीये !. नानु - नानू अदु आ निन्न स्थितियन्नु, कण्णॆने कण्डे इदेनष्टॆ,
 
 ता। ननगॆ साधनवन्नु पडॆयलु हीगॆ कूगोणवु उचितवो ? यावयाव विधवाद आसुरवर्गगळल्लि नीने आवेशिसि नाना (कृतिम) मायाचेष्टितगळन्नू माडुव नीलमेघश्यामलनाद स्वामियागिरु तीय वैदिक कानुष्ठानतत्परराद भूसुररु नित्यवासमाडुव श्री वरमङ्गलनगरवॆल्ला निन्नन्नु सेविसुवन्तॆ नीनु अल्लि बिजयमाडि इरुत्तीयॆ. इदन्नु नानू कण्डॆनष्टॆ !
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fifth pAsuram, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) asks “We have shown you our presence in SrIvaramangA dhivyadhESam, why are you being ungrateful?” and [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies “that is not sufficient”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) “I have seen you who are of the nature of destroying the enemies of your devotees, descended here to be enjoyed by your devotees; is it apt for me to engage in self-efforts to attain you who are of such nature?”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Fifth pAsuram. [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) says “I have manifested you my partiality towards my devotees and my presence in SrIvaramangala nagar. Why are you calling out saying ‘*engu eydhak kUvuvan*‘, as if you have not received anything?”, and [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I understand what you have bestowed on me so far, but I am not satisfied with that”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+enakku – for me (having the nature of not seeking any other protector)  
+eydha – as means (for the attainment of my goal)  
+kUvudhal – desiring  
+AvadhE – does it match?
+
+(without any expectation, the enemies of devotees of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/))  
+evva – any type  
+thevaththuL – the demoniac group who are inimical  
+AyumAy – assumed the forms such as budhdha et al and mingled  
+ninRu – stood  
+kaithavangaL – deceptive acts (of decreasing their attachment in vEdham and increasing their attachment in worldly matters)  
+seyyum – performed  
+karumEni – having dark forms (which bewilders their heart)  
+ammAnE – Oh lord!
+
+(since there is no scope for presence of hurdles)  
+seydha vELviyar – being kruthakruthya (one who has fulfilled all duties)  
+vaiyam – on earth  
+thEvar – comparable to nithyasUris (eternal residents of paramapadham) in their wealth of gyAnam (knowledge etc)  
+aRA – living without any break  
+sirIvaramangala nagar – all of SrIvaramangala nagar dhivyadhESam  
+kai thozha – to be served  
+irundhAy – remained there as the master;  
+nAnum – I too (who have comparable knowledge as they)  
+adhu – that presence  
+kaNdEn – have seen.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Does it match me to consider my desire as means to attain you? Oh lord who assumed the forms such as budhdha et al and mingled and stood amidst any type of demoniac groups who are inimical, and performed deceptive acts and who is having dark forms! You remained as the master of those who are kruthakruthya and are comparable to nithyasUris on earth and are living without any break in SrIvaramangala nagar dhivyadhESam and to be served by all of them; I too have seen that presence. It is implied by [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) “Hence, it is your duty to remove my hurdles and make me enjoy you”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *eydhak kUvudhal AvadhE enakku* – Leave it. Let it be so. Look at me,
+  who am a Sriya:pathi \[This is explained as viparItha lakshaNai, which
+  means speaking the opposite while trying to explain something.
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is citing
+  himself as one who is having all the wealth/capabilities in a
+  sarcastic way\], does it appear to you that “He (AzhwAr) can engage in
+  sAdhanam (means)”? I can only desire to attain you. I know myself
+  better than you! Since AzhwAr always considers his gain to be the
+  result of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  mercy, he says “is there anything I can do \[No\]?”; when you give up
+  on me, do I appear like you, who are Sriya:pathi (lord of [SrI
+  mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/)) to
+  engage in some means \[to attain you\]?
+- *enakku* – \[When emperumAn says “why don’t you pursue your own means
+  to attain me?”\]
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) feels as if
+  a mountain was placed on a weak person’s head. If you said as in SrI
+  bhagavath gIthA 9.34 “*mAm namaskuru*” (worship me), AzhwAr will cease
+  to exist \[In this SlOkam, krishNa tells arjuna to practice bhakthi
+  yOgam. Since practicing bhakthi yOgam is contrary to the true nature
+  of the soul which is totally dependent on lord, and only lord himself
+  can be the means, AzhwAr will not be able to accept that and
+  survive\]. Now, one who is strong should discard those means, and tell
+  “do not fear”.
+- *evva* … – You broke the faith \[of being devoted to vEdham\] of those
+  who were not devoted to you. Similarly, are you intent on breaking the
+  faith of me \[of being who has no other refuge than you? \[simple
+  meaning of the phrase\] Entering into any type of enemy camps.
+- *evva* – any type. thevvar – enemies. thevvam – groups of enemies. It
+  is said in perumAL thirumozhi 10.3 “*thevvar anja*” (to frighten the
+  enemies).
+- *kaithavangaL seyyum* – Will perform deceptive acts. That is,
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  entering the enemy camp as budhdha, standing in their amidst and
+  eliminating their faith in vEdham \[As budhdha, emperumAn preached
+  against vEdham, to deceive the leaders of three towns who were
+  demoniac yet were faithful towards vEdham and hence were drawing their
+  strength from their practice of vaidhika principles. Eventually rudhra
+  destroys the three towns and their leaders, by the grace of
+  emperumAn\].
+- *kaithavangaL seyyum karu mEni ammAnE* – By deceiving them through his
+  speeches and tricks, and eliminating their faith in vEdham. For those
+  who did not listen to him, he showed his \[beautiful\] form and shut
+  them up. Through his speeches, he made them like dead bodies and made
+  them the target of rudhra’s arrow \[Though rudhra shot the arrow, it
+  was [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  who facilitated the whole process and rudhra was merely an instrument
+  in the hands of emperumAn\] .
+- *ammAnE* – Did you not finish those who are not devoted to you, for
+  your devotees, while your relationship is the same with everyone? You
+  are telling me who said “there is no other God” to do this \[engaging
+  in bhakthi yOgam\] just as you destroyed those who are saying “there
+  are other Gods”.
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) said in
+  thiruvAsiriyam 7 “*oru mA theyvam maRRudaiyamO yAmE*” (Do we have any
+  other greater God than you?).
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  act of engaging AzhwAr in other means \[such as bhakthi yOgam\] after
+  reducing his faith in sidhdha sAdhanam (bhagavAn, who is already
+  existing/established means) is similar to his act of eliminating faith
+  in vEdham for those demoniac people.
+- *seydha vELviyar* – mahAbhAratham says “*vidhu: krishNam brAhmaNAs
+  thathvathOyE thEshAm rAjan sarva yagyAssamApthA:*” (Those brAhmaNas
+  who know krishNa truly, have completed all the yagyas (sacrifices)
+  they were to perform). While engaging in any other means, there will
+  always be something which is left to be done. But those who accepted
+  bhagavAn as their means, are known as kruthakruthya (one who has
+  fulfilled all duties).
+- *vaiyath thEvar* – bhUsura (celestial beings of this world). You
+  remained in SrIvaramangala nagar which is occupied by such devotees
+  and you considered their service as your sustenance. When emperumAn
+  asked “I who have the great abode of SrIvaikuNtam, have descended here
+  for your sake and why are you still saying that I have not done
+  anything?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
+  replies “I am not saying that I have not enjoyed anything; I am just
+  saying that I am not satisfied with what I have enjoyed \[and I need
+  more\]”.
+- *adhu nAnum kaNdEnE* – Your highness have done a lot, there is no
+  shortcoming in it; but that is not enough for me. The remainder of the
+  pAsuram \[to be assumed\] is – I should perform continuous kainkaryam
+  (service) at your divine feet.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Fifth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) “I have seen you who are of the nature of destroying the enemies of your devotees, descended here to be enjoyed by your devotees; is it apt for me to engage in self-efforts to attain you who are of such nature?”
+
+*eydhak kUvudhal AvadhE enakku? evvadhevvath thuLAyumAy ninRu*  
+*kaithavangaL seyyum karumEni ammAnE*!  
+*seydha vELviyar vaiyath thEvar aRAch chirIvaramangala nagar*  
+*kai thozha irundhAy adhu nAnum kaNdEnE*
+
+Does it match me to consider my desire as means to attain you? Oh lord who assumed the forms such as budhdha et al and mingled and stood amidst any type of demoniac groups who are inimical, and performed deceptive acts and who is having dark forms! You remained as the master of those who are kruthakruthya \[those who have completed what is said in vEdhas to be done\] and are comparable to nithyasUris on earth and are living without any break in SrIvaramangala nagar dhivyadhESam and to be served by all of them; I too have seen that presence. It is implied by [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) “Hence, it is your duty to remove my hurdles and make me enjoy you”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऐन्दाम् पासुरम्। ऎदिरिगळै अऴिक्कुम् तऩ्मैयैयुडैय नी अडियार्गळिऩ् अऩुबवत्तुक्काग इङ्गे इरुप्पदैक् कण्डेऩ्। इप्पडि इरुक्किऱ उऩ्ऩै अडैय नाऩ् मुयऱ्सि सॆय्वदु तगुमा ऎऩ्गिऱार्?
+
+*ऎय्दक् कूवुदल् आवदे ऎऩक्कु? ऎव्वदॆव्वत् तुळायुमाय् निऩ्ऱु*  
+*कैदवङ्गळ् सॆय्युम् करुमेऩि अम्माऩे!*  
+*सॆय्द वेळ्वियर् वैयत् तेवर् अऱाच् चिरीवरमङ्गल नगर्*  
+*कै तॊऴ इरुन्दाय् अदु नाऩुम् कण्डेऩे*
+
+उऩ्ऩालेये रक्षिक्कप्पड वेण्डिय ऎऩक्कु उबायमाग उऩ्ऩै अऴैप्पदु तगुमा? ऎव्वगैप्पट्ट ऎदिरिगळागिऱ असुरक्कूट्टत्तुळ् पुत्तर् मुदलिय अवदारङ्गळैच् चॆय्दु निऩ्ऱु अवर्गळै एमाऱ्ऱुम् सॆयल्गळैच् चॆय्युम् अऴगिय कऱुत्त तिरुमेऩियैयुडैय स्वामिये! सॆय्य वेण्डियदैच् चॆय्दु मुडित्तवर्गळाय् इव्वुलगिलेये नित्यसूरिगळैप्पोऩ्ऱु इरुप्पवर्गळ् विडामल् वाऴुम् सिरीवरमङ्गलनगर् मुऴुवदुम् तॊण्डु सॆय्युम्बडित् तलैवऩाय् इरुन्दाय्। नाऩुम् अन्द इरुप्पैक् कण्डेऩ्। आऩबिऩ्बु अङ्गे ऎऩ्ऩैयुम् सेर्त्तुक् कॊळ्वदु उऩ् पॊऱुप्पु ऎऩ्ऱु करुत्तु।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**पासुरम् – 5**  
+नानु निन्नन्नु निन्न भक्तरिगॆ तॊंदरॆयुंटुमाडुव वैरिगळन्नु नाशमाडुव मत्तु निन्न भक्तरिगॆ अल्लिंद इळिदु बंदु आनंदवन्नु कॊडुव स्वरूपवागि नोडिद्देनॆ. इंतह गुणगळुळ्ळ निन्नन्नु नन्न स्वप्रयत्नदिंद पडॆदुकॊळ्ळुवुदु सरिये? साध्यवे? ऎंदु आऴ्वाररु ऎंपॆरुमानरन्नु केळुत्तारॆ.  
+  
+***ऎय्‍द कूवुदल् आवदे ऎनक्कु ? ऎव्व देवत्तुळ् आयुमाय् निन्‍ऱु  
+कैदवङ्गळ् शॆय्युम् करुमेनि अम्माने  
+शॆय्‍द वेळ्वियर् वैयत्तेवर् अऱा च्चिरीवरमङ्गलनगर्  
+कैतॊऴ इरुन्दाय् अदु नानुम् कण्डेने॥  ***
+  
+नानु नन्न आसॆयन्ने मार्गवागिट्टुकॊंडु निन्नन्नु पडॆयलु सरिये? ओह्! नन्न स्वामिये! नीनु बुद्धनंतॆ रूप धरिसि याव रीतिय दैत्यर गुंपिनल्लू निल्ललु मत्तु अवर जॊतॆ कलॆसिकॊळ्ळलु साध्यविरुव कप्पु बण्णद तिरुमेनियन्नु हॊंदिरुववने! नीनु कृतकृत्यगळिगॆल्ला (वेदद प्रकार नडॆदुकॊळ्ळुववरु) मत्तु नित्य सूरिगळिगॆल्ला ऒडॆयनादवनु . नीनु भूमियल्लि निरंतरवागि श्रीवरमंगल दिव्यदेशदल्लि नॆलॆसिरुववनु. ऎल्लरिंदलू सेवॆ स्वीकरिसुववनु. नानू निन्न दिव्यरूपवन्नु नोडिद्देनॆ. आद्दरिंद नन्न तॊंदरॆगळन्नु निवारिसि, नानु निन्नन्नु आनंदिसुवुदक्कॆ निन्नदे हॊणॆ ऎंदु आऴ्वाररु हेळुत्तारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**ऐदव पाशुरमु-**  “भक्त वत्सलुडिगा  शत्रु नाशनं चेसेंदुकु ई भूमिपैकि दिगि वच्चे स्वभावमु गल निन्नु नेनु ऎरुगुदुनु; अटुवंटि स्वभावं गल निन्नु पॊंदडानिकि नेनु ना सॊंत प्रयत्नमु चेयुट नाकु समुचितमा?” अनि आळ्वारु भगवानुडितो अंटुन्नारु.
+
+ऎय्द क्कूवुदल्‌ आवदे ऎनक्कु? ऎव्व दॆव्वव्वत्तुळ्‌ आयुमाय्‌ निन्ऱु  
+नै तवंगळ्‌ शॆय्युं करुमेनि अम्माने!  
+शॆय्द वेळ्वियर्‌ वैय त्तेवरऱा च्चिरीवर मंगलनगर्  
+कै तॊळ्ळ इरुंदाय् अदु नानुं कण्डेने (5)
+
+निन्नु पॊंदडानिकि ना कोरिकनु साधनमुगा भाविंचुट नाकु भाव्यमेना? ओ स्वामि! प्रतिकूलमैन राक्षस समूहाल वाळ्ळ मध्य कलिसि, वाळ्ळ मध्य निलबडि बौद्द रूपान्नि धरिंचि मायचेसिन ओ ना स्वामि! नीवु कृतकृत्युलकि \[वेदमुललो चॆप्पबडिन वाटिनि अनुसरिंचेवारु\] नित्यमु स्वामिगा मरियु भूमिपै नित्यसूरुलतो पोल्चदगिन 
+श्रीवरमंगळ नगर् दिव्यदेशपु नित्यनिवासुडवु, वारंदरिचे सेवलंदुकुंटुन्न वाडवु;  “अंदुवल्ल, ना अड्डंकुलनु तॊलगिंचि, निन्नु नेनु अनुभविंचेला चेयडं नी कर्तव्यं” अनि आळ्वारु सूचिस्तुन्नारु.
+</details>
 </details>
 </details>

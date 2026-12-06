@@ -1,7 +1,6 @@
 +++
 title = "१० अयर् क्कुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१६५ - १०</summary>
 
 अयर्क्कुंसुऱ् ऱुम्बऱ्ऱि नोक्कुम्  
@@ -211,5 +210,128 @@ Heaving a deep sigh; even so, Him she fondly beckons,
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Unable to get at the Lord in the manner the Nāyakī attempted, namely, running after things bearing His likeness, the Nāyakī, stands dazed. However, in the certain hope that her beloved Kṛṣṇa will go to her, Parāṅkuśa Nāyakī looks around but not finding Him anywhere near at hand, she fancies, He must be on His way, having already left the celestium, bound for her. And, therefore, she strains her eyes to look at Him, coming down from Heaven, and enjoy His majestic gait. But then, she sweats heavily, with disappointment and tears well up her eyes. Withering down, she breathes hot and yet, she couldn’t resist calling out for Him, at the top of her voice, At this stage, due to the exhilaration of reciting the Lord’s names, she fancies that He has come within sight of her mind’s eye and lovingly welcomes Him, saying, “Come along, my Lord,”
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In tenth pAsuram – [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother speaking about the transformations in her daughter who is unable to meditate upon emperumAn and suffering due to that, says “What shall I do?”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, the mother sees her daughter meditating upon his qualities such as saulabhyam (simplicity) etc, becoming filled with grief of being unable to see objects that resemble or related to him and says “What shall I do for her?”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ayarkkum – (unable to see objects which resemble or relate to him, she) faints
+
+(on gaining consciousness, thinking that “he will not come in this state”)  
+suRRum – in all directions  
+paRRi nOkkum – repeatedly sees;
+
+(as he is not visible, thinking that he is staying far)  
+agala – stretching (the eyes)  
+nIL nOkkuk koLLum – sees for long;  
+viyarkkum – (unable to locate him even there, out of anger in love) sweats a lot;  
+mazhai pOlE – like rain
+
+(flowing tears, pushed out by the fire of anger)  
+kaN – upto the eyes  
+thuLumba – filled with  
+vem – revealing the inner heat  
+uyir koLLum – breathes heavily;  
+mey – (unable to bear the heat) the body, unable to sustain  
+sOrum – becomes very tired;  
+peyarththum – further
+
+(Since the desire pushes her to speak)  
+kaNNA – Oh krishNa (who is easily approachable by ladies at all times)  
+enRu – as  
+pEsum – calls out;
+
+(thinking that he arrived on hearing that name)  
+perumAnE – Oh my lord (who favours me more than I can imagine)  
+vA – shall you come?  
+enRu – as  
+kUvum – calls out;  
+mayal – (in this manner) causing madness  
+peru kAdhal – having great love  
+en pEdhaikku – for my disobedient daughter  
+val vinaiyEn – most sinful me (who sees her in such suffering)  
+en seygEn – what shall I do? Implies – Shall I bring the lord who refuses to come? or shall I tolerate this suffering of my daughter?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+\[My daughter\] faints; \[gaining consciousness\] repeatedly sees in all directions; stretching the eyes, she sees for a long time; she sweats a lot; her eyes become filled with tears like rain; revealing the inner heat, she breathes heavily; unable to sustain the body, she becomes tired; further, she calls out “krishNa”; \[thinking he has arrived\] she calls out “Oh my lord, shall you come?”; what shall I do for my disobedient daughter who is having great love and has become mad? I am most sinful having to witness her such suffering. Implies – Shall I bring the lord who refuses to come? or shall I tolerate this suffering of my daughter?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *ayarkkum* – Being unstable, she will faint losing all consciousness.
+- *suRRum paRRi nOkkum …* – After regaining consciousness, thinking that
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  will arrive seeing her distressed state, she looks around confidently
+  in the near-by locations. As she does not find his presence, thinking
+  that “By now, he would have started from his abode” and stretches her
+  eyes to see up to paramapadham. As she does not find him there too,
+  she becomes grieved and thinks “Why is he not coming yet?”,
+- *viyarkkum* – Out of fatigue, she starts sweating.
+- *mazhai* … – Whatever did not come out as sweat, will come out as
+  tears. Whatever did not come out as tears, will come out as her
+  heavy-breathing. Tears which flow as rain, will come out from the
+  eyes, and revealing the fire of anger, she will breathe heavily.
+- *mey sOrum* – As she loses all her inner strength, she becomes very
+  tired. Would she be finished in this state? No, her attachment to
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  will keep her alive.
+- *peyarththum kaNNA enRu pEsum* – Again, she will call out “krishNa!”
+  and as a result of the bliss acquired by reciting that name, she will
+  consider that he is present in front,
+- *perumAnE vA enRu kUvum* – She will call out to him “come”, thinking
+  “How can the owner lose his property? He must be hiding somewhere
+  close by to accept me”.
+- *mayal* … – For my daughter who is having great love towards him which
+  bewilders her.
+- *en seygEn* – Shall I stop her from fainting? Shall I make him come?
+  Shall I tolerate this \[suffering of my daughter\]?
+- *val vinaiyEnE* – I have committed great sins to see her in this
+  state. Like
+  [emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/)
+  grieved after
+  [kUraththAzhwAn](http://acharyas.koyil.org/index.php/kUraththAzhwAn/)
+  lost his eyes, the divine mother is grieving on seeing the state of
+  her daughter.
+</details>
 </details>
 </details>

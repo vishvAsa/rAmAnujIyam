@@ -1,7 +1,6 @@
 +++
 title = "०८ ऒक्कुमम्मानुरुवमॆन्रु उळ्ळङ्कुळैन्दु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६१४ - ०८</summary>
 
 ऒक्कुमम्मानुरुवमॆन्रु उळ्ळङ्कुळैन्दु नाणाळुम्  
@@ -168,5 +167,141 @@ Is this how You do unto Your fame conform?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Here is the Āḻvār who sees in the rain-clouds, gathered up above, the Lord’s likeness and is haunted by His memory, unlike the worldlings who would think of such clouds only in terms of the rainfall and the bumper crop. Even the Pāṇḍavas, on whose behalf the Lord underwent immense hardships and did even the menial service of driving Arjuna’s chariot, were not of the grand calibre of the Āḻvār. And yet, the Lord known for His readiness to serve His devotees, does not deign to appear before the Āḻvār and satisfy his craving to behold Him and feast his eyes on His insatiable beauty. The Āḻvār’s poser, as in this song, would seem to raise grave doubts about the veracity of the great epic of Mahā Bhārata, the wondrous deeds performed by the Lord and His breath-taking activities on behalf of His devotees, establishing His fame as a partisan of His devotees. Could it be mere propaganda, carried on, through His hirelings, the sages?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the eighth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “While I am suffering seeing the cloud which is similar to you, you are not coming and mercifully uniting with me; is this your nature?”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+“ammAn – swAmy’s (lord)  
+uruvam – physical beauty  
+okkum – is apt”  
+enRu – saying this  
+uLLam – heart  
+kuzhaindhu – being broken  
+nAL nALum – everyday  
+thokka – gathered  
+mEgam – clouds’  
+pal – many  
+kuzhAngaL – groups  
+kANum thORum – whenever I see  
+nAn – I  
+tholaivan – will remain anguished;  
+thakka – having thakkOrmai (justice, honesty) (to have you as all types of relatives)  
+aivar thamakku – for the five pANdavas  
+Ay – being their servitor  
+anRu – on that day (when mahAbhAratha war was waged)  
+Ir aim padhinmar – \[2 \* 5 \* 10 = 100\] the hundred persons (enemies)  
+thAL sAya – to be uprooted  
+pukka – entered (into the armies)  
+nal – best (due to your presence)  
+thEr – for the chariot  
+thanip pAgA – Oh distinguished charioteer (where the owner of the chariot can hide behind your back)!  
+vArAy – you are not coming (with that beauty);  
+idhuvO – is this  
+poruththam – your matching conduct (towards your devotee’s matters)?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Saying “lord’s physical beauty is apt”, having my heart broken, I will remain anguished everyday, whenever I see the groups of gathered clouds; oh distinguished charioteer who entered the armies and rode the best chariot to uproot the hundred persons by being the servitor for the five pANdavas who were having honesty! You are not coming ; does this match your conduct?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *okkum ammAn uruvam enRu* – While knowing well “sarvESvara is distinct
+  from all other entities”,
+  [AzhwArs](http://acharyas.koyil.org/index.php/azhwars/) would consider
+  clouds which are made of smoke, light, water and air as said in mEga
+  sandhESam 1.5 “*dhUma jyOthi salilam maruthAm sannipAdha: kva mEga:*“,
+  to be similar to
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+- *uLLam kuzhaindhu* – This is not just extenal, the heart itself is
+  broken.
+- *nAL nALum* – This broken state is not occassional, but occurring
+  continuously without break.
+- *thokka mEgap pal kuzhAngaL* –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) will not
+  become broken when he sees part of the clouds; but will become broken
+  everytime he sees groups of gathered clouds.
+- *nAL nALum tholaivan* – I am neither dead, nor able to survive.
+- *nAn* – The sight of the clouds will bring peace for the townspeople.
+  \[But for me, it brings anguish\]
+- *thakka aivar* – For which sight of clouds, did the pANdavas become
+  weak, to be protected by
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)?
+  The five pANdavas who have the honesty and goodness to say “our clan
+  should survive, please give five villages, that is sufficient for us”.
+- *thamakkAy* – To be a servitor for arjuna to order krishNa saying as
+  in [SrI bhagavath gIthA 1.21](http://githa.koyil.org/index.php/1-21/)
+  “*ratham sthApaya*” (Position the chariot).
+- *anRu* – The day when they remained isolated.
+- *Iraimpadhinmar* – To uproot the hundred brothers who said “we will
+  not survive along with the relatives \[namely pANdavas\]”.
+- *pukka* – to enter into the battle field.
+- *nal thEr* – The chariot which became greatly celebrated due to having
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as
+  the sArathy (charioteer).
+- *thanip pAgA* – Oh one who handled it on your own! They did not see
+  the rathy (arjuna who is seated in the chariot); they are only seeing
+  the sArathy who carefully engaged arjuna who said in [SrI bhagavath
+  gIthA 1.32](http://githa.koyil.org/index.php/1-32/) “*na kAnkshE
+  vijayam krishNa*” (Oh krishNa! I don’t desire victory).
+- *vArAy* – Could you who positioned the chariot amidst the two armies
+  when arjuna said as in [SrI bhagavath gIthA
+  1.21](http://githa.koyil.org/index.php/1-21/) ” *sEnayOrubhayOr madhyE
+  ratham sthApaya mE’chyutha*” (Oh achyutha! position my chariot in
+  between the line ups of both armies), not conduct your chariot amidst
+  the clouds? Would you only help if there are five persons suffering
+  and hundred persons tormenting them? Would you not help if I am alone
+  and tormented by countless groups of clouds?
+- *idhuvO poruththam* – Is this how you aptly mingled with devotees
+  previously? Were your acts, such as going as a messenger, being a
+  charioteer, vowing to not take up arms and breaking that vow and
+  changing day into night, all false?
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
+  that vyAsa who said “*nArAyaNa kathAm imAm*” (I am going to recite the
+  stories of nArAyaNa) accepted some remuneration and sang about
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+  AzhwAr is saying “unless emperumAn helps me, all these are not true”.
+- *vArAy* – Should I suffer all of these? Can you not show your face?
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "१० निन्ऱिलङ्गु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३६३ - १०</summary>
 
 निऩ्ऱिलङ्गु मुडियिऩाय्। इरुबत् तोर् काल्  
@@ -185,5 +184,152 @@ The rancour of the overzealous Gopīs would obviously not last long, as it is bu
 वॆल्ला, उय्य तोनिय - उद्बविसुवन्तॆ माडलु अवतरिसिद, करुमाणिक्क चुडर्-नीलरत्न प्रभोज्ञलमूर्तिये !, र्नि ताल् (इन्तह) निन्निन्द आय् च्चियॊमे - (अज्ञरागि) गोपिगळागि हुट्टिद नावु, ऎनुम् - ऎन्दॆन्दिगू, नलिवु पडुवोमे - कष्ट पड बेकागिरुवुदल्लवे? (इदु निनगॆ तिळियलारदु ऎन्दु भाववु.)
 
 ता॥ नित्योज्वल दिव्यकिरीटधारिये ! दुष्टराजरन्नु इप्प तॊन्दुसल निरूलमाडिद महा परशुधारिये ! ई विशालवाद प्रपञ्चवन्नॆल्ला नीने पूर्वदल्लि सृष्टिमाडि, ईग गोपकुलवन्नॆल्ला उद्बविसुवन्तॆ माडलु अवतरिसिद नीलमाणिक्य तेजोमूर्तिये इन्तह निन्निन्द गोपिकुलक्कॆ सेरिद नावॆल्लरू हीगॆ ऎन्दॆन्दिगू कष्ट पडबेकागि बन्दिरुवुदन्नु नीनु तिळियलारॆ. (जनराद नम्म कष्टवु निनगॆ तिळियदु ऎन्दु भाववु.)
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, after looking at his face and saying “*muga oLi thigazha muRuval seydhu ninRilaiyE*“, they forgot their internal anger, and thinking about his many efforts to turn them favourable towards him, being pacified, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “We are tormented by you who are the protector in all ways!”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Tenth pAsuram. They stood there saying “*nin muga oLi thigazha muRuval seydhu ninRilaiyE*” without seeing what is coming; he did not destroy just their sandcastle but the anger in their heart; once that anger was eliminated, they looked up and observed him from his divine feet to his divine head; he stood there with the joy of winning over them; they are now talking about the greatness of such form.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(as there is no shortcoming in protection of the whole universe)  
+ninRu – to remain firmly  
+ilangu – shining  
+mudiyinAy – wearing divine crown  
+irubaththOrkAl – twenty one generations  
+arasu – kings  
+kaLai katta – destroyed  
+venRi – victorious  
+nIL – big  
+mazhuvAl – one who is having the axe!  
+viyal – vast  
+gyAlam – world  
+mun – during srushti (creation)  
+padaiththAy – one who created  
+inRu – now as well  
+i – this  
+Ayar kulam – cowherd clan  
+vIdu – with their families  
+uyya – to uplift  
+thOnRiya – one who appeared  
+karu mANikkach chudar – oh one who is having the form which is radiant like blue gem!  
+nin thannAl – by you (since you are the protector in all ways, you being our lord who eliminated our anger, and brought us back to life, and having relationship with us and are having an enjoyable form)  
+AychchiyOm – we who are born in this ignorant cowherd clan  
+enRum – always  
+nalivu – suffering  
+paduvOmE – will go through – she is recollecting and telling about the previous sufferings after being pacified.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who is wearing the shining, divine crown to remain firmly! Oh one who is having the big, victorious axe which destroyed twenty one generations of kings! Oh one who is having the form which is radiant like blue gem, who created the vast world during srushti and now appeared in the cowherd clan to uplift them with their families! We who are born in this ignorant cowherd clan will always go through suffering caused by you – she is recollecting and telling about the previous sufferings after being pacified. The plural used in all the pAsurams after “*nAnadhunjuvan*” (I fear for that) in the first pAsuram \[as singular\], can be construed as “royal we” \[treating oneself respectfully\] or speaking on behalf of self and her friends.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *ninRu ilangu mudiyinay* – Before winning them \[[parAnguSa
+  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) and her
+  friends\], the crown remained heavy as mere weight on his divine head;
+  only then, it started shining. Just as some kings will wear crowns of
+  valour and victory after winning over other kings, though
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) was
+  crowned before, before winning over them, it was insignificant.
+  Winning over the beloved consorts is unlike winning over rAvaNa et al
+  \[this is much more pleasing\]. Only after eliminating their
+  hesitation and accepting them, his crown became significant, having
+  supremacy and radiance. SrI rAmAyaNam bAla kANdam 1.85 “*abhishichya
+  cha lankAyAm rAkshasEndhram vibhIshaNam kruthakruthya: …*” (SrI rAma
+  crowned SrI vibhIshaNa as the king of lankA and felt fulfilled and
+  relieved from shivers) – SrI rAma became pale thinking “What if SrI
+  vibhIshaNa too refuses to be crowned and requests me to take care of
+  the kingdom as done by SrI bharathAzhwAn?”; “at least one major weight
+  is eliminated; what if this \[kingdom of lankA\] also had become my
+  responsibility?”. It is natural for the descendants of ikshvAku to shy
+  away from the throne \[Here SrI vibhIshaNa is also considered as
+  descendant of ikshvAku since he was accepted by SrI rAma as brother\].
+  It is our true nature to accept the divine feet of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and
+  shy away from the throne.
+
+emperumAn said “Leave that aside; Have I not eliminated your hesitation and won over you?”.
+
+- *irubaththOr kAl …* – For you who had won over 21 generations of
+  prideful kings, is it difficult to win over us who are helpless girls?
+  For you who can easily win over those who consider them to be their
+  own, is it a great thing to win over us who are fully existing for
+  you? Oh one who uprooted the demonic kings who tormented the citizens!
+  For you who won over the kings, is winning over the cowherd girls a
+  great thing?
+- *viyan gyAlam mun padaiththAy* – Just as you recreated the earth which
+  was totally destroyed during deluge, you have brought us back to life
+  after we became totally destroyed by the romantic anger. viyan –
+  amazing. Just as you lifted up the earth which was consumed by the
+  deluge, you lifted us up from the deluge of the suffering in
+  separation. You protected the earth there since there was none to
+  reject your help \[considering earth to be insentient\], but here,
+  have you not brought our life back even while we stopped you saying
+  “*kazhagam EREl*” (Don’t enter our assembly)?
+- *inRu* … – Should we go searching \[for your helpful acts\] in general
+  creation as said in thaiththirIya upanishath “*bahusyAm*” (Let me be
+  many)? Have you not taken birth in our own cowherd clan and protected
+  everyone in this clan by showing your divine form? Your partiality
+  towards your devotees, which you did as your own benefit, is well
+  manifested in your form.
+- *vIduyya* – To uplift everyone along with their descendants as said in
+  “*saputhra pauthras sagaNA:*” (With the belongings such as sons,
+  grandsons et al).
+- *thOnRiya* – Appeared. They are saying “*karu mANikkach chudar*”
+  (shining like blue gem) since he united with those who were refusing
+  to unite with them due to praNaya rOsham (romantic anger).
+- *nin thannAl …* – It has so happened that we are being tormented by
+  you instead of either getting killed as enemies or moving away from
+  you as materialistic people! Now, these words are spoken by [parAnguSa
+  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) after she
+  united with
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and
+  in embrace with him. Until now, she was talking about her victory, and
+  only now she has accepted defeat at his hands.
+- *nalivE paduvOm* – Did we really achieve this \[union\]? We will only
+  get what we usually have. What they usually have is suffering only as
+  said in thiruviruththam 16 “*kUdilum nIngilum yAm melidhum*” (we are
+  weakened both in union and separation).
+- *AychchiyOmE* – We who don’t even know the difference between left
+  hand and right hand.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०७ मालरिकेशवन्नारणन् शीमादवन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५८० - ०७</summary>
 
 मालरिकेशवन्नारणन् शीमादवन् कोविन्दन् वैगुन्दनॆन्रॆन्रु  
@@ -180,5 +179,157 @@ There’s indeed no link ‘tween you and me I am sure.
 \(i\) Even when the Lord keeps aloof, the subject cannot help pining for Him and uttering His sweet names, expressive of His auspicious attributes and wondrous deeds, as the sole means of subsistence. That is why Parāṅkuśa Nāyakī resent the advice tendered by her mates, not to attempt the unattainable but stay quiet. She would rather cut away from her kith and kin who can’t see eye to eye with her. (See the concluding para of the preamble to this decad) The Lord (Tirumāl) known to possess boundless love for His devotees, cannot keep away from them for long; He is Ari (Hari) the destroyer of all our sins which impede our union with Him; He is Keśava, whose dark, curly locks entrance the devotees and He should be fully aware that the Nāyakī would be musing over this sheer beauty, all the time; and then, He is Nārāyaṇā, of tender solicitude for the devotees, ‘Aśṛtavatsala’ and also ‘Mādhava’ (Cirīmātavaṉ) Who, by reason of His conjunction with the Divine Mother (Śrī), would never give up the devotees; He is Kōvintaṉ (Govinda) Who subserves those that take refuge in Him and all these qualities only go to embellish His transcendent glory as ‘Vaikuntaṉ’ residing in that super-eminent abode, known as Heaven.
 
 \(ii\) Although the Nāyakī called out the Lord’s names lustily, yet, He was nowhere in sight. When Bharata went to the forest to meet Śrī Rāma, the former could locate the latter’s residence with the aid of the smoke that shot up in the sky from the ritual-fire. But, in the Nāyakī’, case, currently there is no trace whatever of the Lord nor any clue regarding His whereabouts.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the seventh pAsuram, [parAnguSa nAyaki’s](http://acharyas.koyil.org/index.php/nammazhwar/) relatives condemn her saying “It is difficult to see him, you should give up this thought” and she says “Even if it takes forever, I who am captivated in his beauty etc, will not give up seeing him; if you pose hurdles for that, I will sever my relationship with all of you”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mAl – one who is affectionate towards his devotees
+
+(due to that affection)  
+ari – having the nature of taking their sins away
+
+(to be the eternally enjoyable companion for those whose sins were eliminated)  
+kEsavan – having beautiful locks  
+nAraNan – having natural relationship (which is the foundation for the previously explained qualities)  
+sImAdhavan – the lord of SrI mahAlakshmi (who nurtures such qualities)
+
+(to have his qualities such as Sriya:pathithva (being the lord of SrI mahAlakshmi)m nArAyaNathva (being eternally related to everyone) shine, incarnating as)  
+gOvindhan – being obedient towards his devotees  
+vaigundhan – one who has the perfect abode to grant (to those who surrendered unto him seeing his obedience)  
+enRu enRu – repeatedly saying these aspects
+
+(not having the desire fulfilled)  
+Olam ida – to call out in great sorrow
+
+(to have this as the routine)  
+ennai – me  
+paNNi – doing  
+vittu – pushing aside  
+ittu – leaving  
+onRum – in any way  
+uruvum – his form  
+suvadum – any trace of reaching him  
+kAttAn – not showing;
+
+(setting out to reject me)  
+Elam – having invigorating fragrance like cardamom  
+malar – having flower  
+kuzhal – having locks  
+annaimIrgAL – oh mothers!
+
+(in this manner)  
+ennudai – my distinguished  
+thOzhiyargAL – oh friends!
+
+(even if he does not show his face after engaging me in him)  
+en seygEn – he said “what can I do?”
+
+(even if you say “leave it for now”)  
+pala kAlum – forever  
+senRum – even if it goes on  
+ANai – vow  
+kANbadhu – I will see him;  
+ungaLOdu – with you (who are trying to weaken my determination)  
+engaL – for me  
+idai – any relationship  
+illai – not there.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn has made me repeatedly say “emperumAn who is affectionate towards his devotees, is having the nature of taking their sins away, is having beautiful locks, is having natural relationship, is the lord of SrI mahAlakshmi, is obedient towards his devotees and has the perfect abode to grant \[to his devotees\]” and call him out in great sorrow; he pushed me aside and left me, without showing his form in any way and any trace of reaching him. Oh mothers having locks with flower which is having invigorating fragrance like cardamom! Oh my distinguished friends! He said “what can I do?” Even if it goes on forever, I will vow to see him; there is no relationship for me with you.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *mAl* – One who is an embodiment of affection towards his devotes. His
+  affection of favouring AzhwAr to arrive up to this stage of calling
+  out to him, starting from thiruviruththam 1 “*poyn ninRa gyAnam*“.
+- *ari* –  One who is capable of eliminating the enemies.
+- *kEsavan* – He has such beautiful locks that even if one enjoyed him
+  forever, one will not feel contented.
+- *nAraNan* – One who has motherly care towards his devotees.
+- *sImAdhavan* – Being the lord of SrI mahAlakshmi which is the  cause
+  for such motherly care towards his devotees.
+- *gOvindhan* – Due to his togetherness with her, he is subservient
+  towards his devotees.
+- *vaigundhan* – One who has the supremacy for all of these
+  aforementioned qualities.
+- *enRu enRu* – forever.
+- *Olam ida* – Calling out loudly to get his attention.
+- *ennaip paNNi* – As said in SrI rAmAyaNam ayOdhyA kANdam 40.5
+  “*srushtasthvam vanavAsAya*” (the purpose of your birth is to send you
+  (lakshmaNa) to the forest \[along with SrI rAma\]), making this to be
+  my routine.
+- *vittu* – separating me from him.
+- *ittu* – discarding me like an insentient object.
+- *onRum uruvum suvadum kAttAn* – He is neither showing his form nor the
+  hint for his location; showing his form as said in SrI bhAgavatham
+  10.32.2 “… *thAsAmAvirabUth …*” (He appeared amidst the cowherd girls
+  like the cupid for cupids); when SrI bharathAzhwAn went to see SrI
+  rAma, he identified the hermitage of SrI rAma from a distance, by the
+  smoke coming of the fire sacrifice etc. He is neither showing his form
+  nor his location as seen in these examples.
+- *Ela malark kuzhal annaimIrgAL* – When will I see you as you were
+  \[favourable towards me\] before?
+- *Ela malar* – Flower which has fragrance similar to that of cardamom.
+- *ennudaith thOzhiyargAL* – Your duty is not to give me advice and
+  withdraw me from him but to speak what is pleasing to me.
+- *en seygEn* – What will I do now since I don’t see any hint?
+
+They say “you can ask us” and she says
+
+- *kAlam pal senRum kANbadhu* – Even if this goes on forever, I will not
+  come back without seeing him.
+
+They say “That is impossible” and she says
+
+- *ANai* – One who is going to give up will not vow. She is vowing on
+  him.
+
+Still they continued to advice her and hence she says
+
+- *ungaLOdu …* – I have no relationship with all of you and hence you
+  need not advice me.
+</details>
 </details>
 </details>

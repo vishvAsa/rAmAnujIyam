@@ -250,4 +250,98 @@ kaDivAr tIya vinaigaL noDi Arum aLavaikkaN koDiyA vaDu puL uyartta vaDivAr madha
 
 SrI PBA notes that there is no redundancy here – the first one stresses that He removes the negative effects of karma-s when one surrenders to Him; the next one stresses the role of PirATTi in this act; the last one stresses the speed with which this removal of the effects of karma-s takes place. The reference to periya tiruvaDi – garuDAzhvAn – in this pASuram is interpreted in more than one way: BhagavAn bestows the same level of kai'nkaryam to all the devotees who surrender to Him as He has given to garuDAzhvAr; He will raise His devotees to the high level to which He has raised periya tiruvaDi – a presence on His flag, at a higher level than even Himself. Equality with nitya sUri-s, and the speed with which He bestows this blessing on the true devotee who surrenders to Him unconditionally, are both emphasized. The aspect of sukara bhajanatvam is evident in that such a high blessing – the attainment of the utmost goal in life – is available just by the act of unconditional surrender to Him with no other benefit in mind except Him.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In tenth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) will arrive with [periya pirAttiyAr](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) and quickly remove the obstacles mercifully.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says while removing the obstacles, he will do it very quickly.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Tenth pAsuram – When asked “When will [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and [thAyAr](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) \[mother – SrI mahAlahmi\] eliminate the obstacles?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies that they will do it as soon as one bows at the lotus feet of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thIya vinaigaL – cruel karmas  
+nodi Arum – the moment that is filled by a second  
+aLaviakkaN – measurement of  
+kadivAr – one who destroys  
+adu – destroying (enemies of his devotees)  
+puL – garudAzhwAr  
+kodiyA – as flag  
+uyarththa – having  
+vadivAr – one who is with a beautiful form  
+mAdhavanAr – sriya:pathi (husband of srI mahAlakshmi)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who has garudAzhwAr (who destroys the enemies of bhagavAn’s devotees) in his flag, who is with a beautiful form, who is the husband of srI mahAlakhsmi, will destroy the cruel karmas (puNyam/pApam accumulated since time immemorial) within a second.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+periyavAchchAn piLLai says while commenting on “*kodiyA adu puL uyarththa vadivAr*” that the reason [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) quoted garudAzhwAr here is to highlight that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) considers the ones who surrenders now to be the same as nithyasUris.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kadivAr thIya vinaigaL* –
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  has the quality of removing the cruel sins which cannot be eliminated
+  by an individual’s self-effort even when tried perpetually.
+
+In [8th pAsuram](https://divyaprabandham.koyil.org/index.php/2015/08/thiruvaimozhi-1-6-8-kazhimin-thondirgal/ "thiruvAimozhi – 1.6.8 – kazhimin thoNdIrgaL"), [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “*vazhininRa valvinai mALviththu*” – once surrendered, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) will remove the sins. In [9th pAsuram](https://divyaprabandham.koyil.org/index.php/2015/08/thiruvaimozhi-1-6-9-tharuma-arum/ "thiruvAimozhi – 1.6.9 – tharuma arum"), [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “*irumai vinai kadivAr*” – since he is with srI mAhAlakshm, he will remove the sins. When asked “How long will it take for him to remove the sins?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “in a second”.
+
+- *nodiyArum aLAvaikkan* – the time measurement that lasts a second –
+  indicates “immediately”.
+- *kodiyA adu puL uyarththa vadivAr* – vadivu is explained as svabhAvam
+  (nature/characteristic) and rUpam (form). Evenas one sees the garuda
+  flag from the di’/stance,  one can understand the nature of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  having garudAzhwAr (who destroys the enemies) as/in his flag.
+  *vadivAr* also means “having a beautiful form”.
+- *vadivArmA* – mA indicates srI mahAlakshmi. Here vadivAr is an
+  adjective for thAyAr – the one who has complete form, beautiful form,
+  suitable form.
+- mAdhavanAr – Only if
+  [pirAtti](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) is
+  advising him by being nearby, he will remove the sins. 
+  [pirAtti](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) says
+  “On one side, there is birth and on the other side, there is death. In
+  between there are diseases. How can you see his (the one who
+  surrenders) mistakes? If you have to cite the mistakes and ignore him
+  (to suffer in this samsAram), you have to give up on every one.
+  Forgive him” and
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  says “forgiven” to satisfy her.
+</details>
+</details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०६ वन्दॆय्दुमारु अरियेन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५१३ - ०६</summary>
 
 वन्दॆय्दुमारु अरियेन् मल्गुनीलच्चुडर्तळैप्प  
@@ -167,5 +166,133 @@ Like unto a ruby radiating lovely rays red.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Here again, the Saint repeats that he has no “Means” other than the Lord reclining in the Milk-ocean like unto a multi-coloured garment spread over the soft, somnolent serpent-bed, and that He should, therefore, admit him unto His fold in the exercise of His voluntary grace.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the sixth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I have no means in me to attain you who are infinitely enjoyable; you should accept me yourself”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+malgu – in abundance  
+neelach chudar – bluish radiance  
+thazhaippa – spreading
+
+(in between)  
+sem – reddish  
+sudar – having radiance  
+sOdhigaL – splendorous lustre  
+pUththu – blossomed  
+oru mANikkam – a bluish gem  
+sErvadhupOl – as fitting perfectly  
+andharamEl – in supreme sky (paramapadham)  
+sem – reddish  
+pattOdu – with the divine pIthAmbaram (yellow garment)  
+adi – divine feet  
+undhi – divine navel  
+kai – divine hand  
+mArbu – divine chest  
+kaN – divine eye  
+vAy – divine mouth  
+sem – reddish  
+sudar – having radiance  
+sOdhi – light  
+vida – to spread  
+uRai – his merciful presence  
+en – revealing to me  
+thirumArbanai – SrImAn (divine consort of SrImahAlakshmi)  
+vandhu – coming there and  
+eydhum – reaching  
+ARu – means  
+aRiyEn – don’t know.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I don’t know the means to reach the SrImAn who revealed his merciful presence in the supreme sky, spreading the radiant, reddish light with the reddish, divine pIthAmbaram, divine feet, divine navel, divine hand, divine chest, divine eye and divine mouth which are fitting perfectly like a bluish gem with well spread, abundant bluish radiance interleaved with blossomed, radiant, splendorous lustre. Implies “You who know the means, should come here and take me there”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *vandhu eydhum ARu aRiyEn* – I don’t know the means to come and reach
+  you there. When you yourself manifest your physical beauty, I should
+  not reject it; but I cannot pursue any means and reach you. When asked
+  “what if you lost me?”;
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) responds “Is
+  your form such that, I will lose you”.
+- *malgu neelach chudar thazhaippa* – Should I give up due to lack of
+  physical beauty in him? Should I give up due to lack of purushakAram
+  (recommendation) to attain him? Should I give up due to lack of desire
+  in me?
+- *malgu neelach chudar* – abundant bluish radiance
+- *thazhaippa* – since it \[radiance\] is not acquired due to karma, it
+  grows infinitely; it keeps growing to let us not define it within
+  certain boundaries.
+- *sem sudarch chOdhigaL pUththu* – The lustre which is having reddish
+  radiance, blossomed like a flower which blossoms at various times of
+  the day.
+- *oru mANikkam sErvadhupOl* – To be enjoyed, like a gemstone resting.
+  “*malgu neelach chudar thazhaippa*” indicates the beautiful
+  complexion; “*sem sudarch chOdhigaL pUththu*” indicates the divine
+  limbs; “*oru mANikkam sErvadhupOl*” indicates the divine form which is
+  the abode for both the complexion and the limbs. It is seen here that,
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  features are explained in a concealed manner, subsequently,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is
+  explaining them in an explicit manner.
+- *andaramEl …* –  andharam – middle portion. Middle portion for the
+  body is waist. The divine feet with the divine waist decorated with
+  the divine pIthAmbaram; divine navel, divine hands, the reddish divine
+  chest which is comparable to these aforementioned limbs, due to the
+  merciful presence of periya pirAttiyAr, divine eyes, divine
+  mouth/lips.
+- *sem sudarch chOdhi vida* – to release the lustre with reddish
+  radiance.
+- *uRai en thirumArbanaiyE* – this \[presence of periya pirAttiyAr on
+  his chest\] also appears to be a divine ornament; one who has my lady
+  lord, periya pirAttiyAr on his divine chest. As
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  mercifully reclines on thiruvananthAzhwAn (AdhiSEshan) having him as
+  the mattress on thiruppARkadal (milky ocean) so that the water does
+  not bother him, periya pirAttiyAr is staying on emperumAn \[his
+  chest\] who is seen as a multi-coloured bed-spread.  It is said SrI
+  rAmAyaNam sundhara kANdam 38.20 “*paryAyENa prasuptha:*” (Due to being
+  very tired, I was resting on SrI rAma’s lap).
+</details>
 </details>
 </details>

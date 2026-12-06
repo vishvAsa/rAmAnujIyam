@@ -1,7 +1,6 @@
 +++
 title = "०४ तू नीर्मुगिल्पोल्तोन्रुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६१० - ०४</summary>
 
 तू नीर्मुगिल्पोल्तोन्रुम् निन्नुडर्कॊळ्वडिमङ्कनिवायुम्  
@@ -172,5 +171,127 @@ And eyes lovely, akin to lotus which sweet water holds.
 \(i\) This song and the next, striking a jubilant note, the exact opposite of what is revealed by the other songs in this decad, are indeed ironically couched. The Āḻvār really feels vexed that the Lord’s sweet and enchanting Form torments his thoughts, in the absence of the external enjoyment, longed for, by him.
 
 \(ii\) Here is indeed a grand poetic imagery. The cloud-hued Lord resting on Ādi-Śeṣa, the white serpent, in the Milk-ocean, is likened to the transparent water-laden cloud on the crest of a white mountain embedded in the deep oceanic waters. Not only this enchanting Form but the lovely eyes and the fruit-like lips appear before the Āḻvār and each one of these tempts the Āḻvār to enjoy them separately and thus torments him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fourth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) presents to emperumAn saying “I am unable to completely express how your beauty enters in my heart, fills it and torments me”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mA – vast  
+nIr – in the ocean (which is present)  
+veLLi malai than mEl – atop a silver mountain  
+vaN – magnanimous  
+kAr – during rainy season  
+neela mugil pOl – like a dark cloud  
+thU – white  
+nIr – having fluid  
+kadal uL – in kshIrArNava (milk ocean)
+
+(On the risen, divine, serpent mattress)  
+thuyilvAn – one who mercifully rests  
+endhAy – oh my lord!  
+thU – pure  
+nIr – filled with water  
+mugil pOl – like a cloud  
+thOnRum – shining  
+nin – your  
+sudar – radiance  
+koL – having  
+vadivum – form  
+kani – like a ripened fruit  
+vAyum – divine lips  
+thEn nIr – having honey  
+kamalam – like a lotus
+
+(invigorating)  
+kaNgaLum – divine eyes  
+vandhu – coming (here)  
+en – my  
+sindhai – heart  
+niRaindhavA – the manner in which they filled  
+solla mAttEn – I cannot express (in words).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh my lord who is mercifully resting in kshIrArNava having whitish fluid, like a magnanimous dark cloud during the rainy season atop a silver mountain in the vast ocean! I cannot express the manner in which your divine form which is having the shining radiance of cloud filled with pure water, your ripened fruit like divine lips, your divine eyes like a lotus having honey, are all coming and filling my heart. thEnIrk kamalam also implies lotus having the \[sweet\] nature of honey. With the example of veLLi malai (silver mountain), the serpent mattress can be inferred. Or it can also be considered as the risen milk ocean as said in the best, easily approachable, silver mountain.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *thU nIr mugil pOl thOnRum* – emperumAn appears like a rain cloud
+  which will remove the fatigue as soon as it is seen.
+- *nin sudar koL vadivum* – Since emperumAn’s divine form is made of
+  pure goodness having perfect radiance, a cloud which is made of
+  worldly matter cannot be cited as example. He is as said in
+  [thiruvAimozhi
+  1.7.4](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-7-4-mayarvu-ara/)
+  “*oN sudark kaRRaiyE*” (a radiant beam of rays).
+- *kani vAyum* – His mouth appears like a well ripened fruit which will
+  tempt one to consume it immediately upon seeing it.
+- *thE nIrk kamalak kaNgaLum* – Eyes which resemble lotus which has
+  honey as its water. With this, the freshness is thought about. Also
+  said as the eyes which are having the nature of honey. That is, his
+  eyes are available to be drunk by our eyes.
+- *vandhu en sindhai niRaindhavA* – AzhwAr is saying “I cannot express
+  how emperumAn entered and filled my heart”. Worldly matters can be
+  enjoyed but will be forgotten; matters relating to emperumAn will
+  remain etched in the heart.
+- *mA nIr veLLi malai than mEl* – In the vast water body, on top of a
+  silver mountain.
+- *vaN kAr neela mugil pOla* – Like a magnanimous, darkish, loaded cloud
+  floating \[on that mountain\]. Or like a magnanimous, rainy season
+  cloud floating \[on that mountain\].
+- *thU nIrk kadal pOl thuyilvAnE* – Oh one who is mercifully resting on
+  thiruvananthAzhwAn (AdhiSEsha) in the pure water! As *veLLi malai*
+  (silver mountain) is highlighted in the example, it can be inferred in
+  the actual object as well.
+- *endhAy* – The apt relationship which makes us not to leave him even
+  if he does not have any of the distinguished aspects explained
+  previously.
+- *endhAy – vandhu en sindhai niRandhavA – solla mAttEn* – His shining
+  form in my heart is causing sorrow and I cannot express it. In
+  separation, thinking about his qualities will lead to sorrow only. His
+  reclining on the pure ocean indicates that emperumAn arrived and
+  reclined there ahead of time, for those \[dhEvas\] who don’t even have
+  the desire to see him.
+</details>
 </details>
 </details>

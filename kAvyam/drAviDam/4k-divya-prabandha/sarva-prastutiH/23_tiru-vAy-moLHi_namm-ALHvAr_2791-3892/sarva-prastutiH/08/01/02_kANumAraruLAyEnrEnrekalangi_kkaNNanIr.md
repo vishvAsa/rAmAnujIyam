@@ -1,7 +1,6 @@
 +++
 title = "०२ काणुमाररुळायॆन्रॆन्रेकलङ्गि क्कण्णनीरलमर"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५६४ - ०२</summary>
 
 काणुमाररुळायॆन्रॆन्रेकलङ्गि क्कण्णनीरलमर  
@@ -184,5 +183,213 @@ The big Earth from deep waters, cool, may You be visible unto me.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 No doubt, it is the Lord’s grace that makes the Āḻvār cry out for it all the time, till it actually descends on him, without indulging in any kind of aberration, egging him on to self-effort to induce His grace. An irrepressible longing for quick consummation, resulting from inordinate God-love, made an impatient Āḻvār attempt quite a few methods, aimed at acceleration of his union with the Lord but all these proved ineffective. And now, he does nothing more than mentioning the Lord’s names which again is, of course, due tot he Lord’s grace and stamps him out as one apart from the worldlings. But this is not enough and the Āḻvār pines for beholding the Lord’s bewitching Form and he invites Him to appear before him, even as He had come down as Rāma and Kṛṣṇa, in His incarnate Forms, making Himself visible to sages and shepherdesses and the inhabitants of the remote forests. Actually, the Lord has never been apart from Himself nor is He aware of those separated from Him; while the ‘Nitya Sūrīs’ (Ever-free angles) in Heaven, His proximate attendants know no separation from the Lord, the ‘Nitya Samsarīs’, wallowing in worldly life, are totally oblivious of Him and are, therefore, not conscious of their separation from Him. The Āḻvār is the solitary soul, at this end pining for the Lord, unable to bear the pangs of separation from Him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the second pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Did you mercifully wait to see me saying ‘when will I see you?’ in suffering? Alas! Instead of making me suffer like that, you should mercifully let me see you”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thinks about the enjoyability of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s forms in “*vENduvENduruvam ninnuruvam*” and requests emperumAn to show mercy upon him to stop his suffering.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kANumARu – to be able to see you  
+aruLAy – show your mercy  
+enRu enRu – saying this repeatedly  
+kalangi – (being unable to see him) becoming bewildered  
+kaNNa nIr – tears  
+alamara – as it spreads  
+vinaiyEn – me who is sinful to not see you
+
+(even after you not supporting me while I desired for you)  
+pENum – engaging in (even after losing self and belongings of self, by surrendering many times, becoming bewildered etc)  
+ARu – methods  
+ellAm – all  
+pENi – engaged
+
+(since, having not acquired)  
+nin – your  
+peyarE – divine names only  
+pidhaRRumARu – to recite incohesively and call out  
+enakku – (doing this) for me  
+aruL – mercy;  
+andhO – alas!
+
+(even those who have very little desire for you are enjoying you always! But I am suffering like this! This being the case)  
+kAguththA – Being born as a descendant of kakthstha (raghu vamSam, and presented yourself to those who were in forest and city)  
+kaNNA – being born as krishNa (and made yourself easily approachable and enjoyable to the cowherd girls)
+
+(instead)  
+thoNdanEn – for me who is desirous  
+kaRpagam – you are generous (to manifest yourself to me)  
+kaniyE – being a ripened fruit (which is to be consumed immediately)  
+pENuvAr – for those who are desirous  
+amudhE – the eternally enjoyable nectar which helps one sustain the self  
+periya – boundless  
+thaN – cool  
+punal – water of the deluge  
+sUzh – drowned  
+perunilam – the huge earth  
+eduththa – dug out  
+pErALA – oh great personality!
+
+(you need not jump into the water and rescue me)  
+kANumARu – to be seen and enjoyed (by me)  
+aruLAy – shower your mercy
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Alas! You have shown your mercy upon me to recite your divine names incohesively and call out for you after repeatedly saying “show your mercy upon me to be able to see you”, having tears spread in my eyes and engaging in all methods which are to be engaged; oh great personality who dug out the huge earth which was drowned in the cool, boundless water of the deluge! You are generous;  you are a ripened fruit; you are the eternally enjoyable nectar which helps one sustain the self, for those who are desirous; you shower your mercy upon me to see you and enjoy you;
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kANumARu aruLAy* –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is not of
+  the type to say “let me try on my own to attain him” when he asks
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) to
+  appear infront of him and emperumAn does not do so. Like the chAthaka
+  bird which sustains itself only with direct rain water, AzhwAr looks
+  for emperumAn’s mercy only. Hence, he again says “*kANumARu aruLAy*“.
+- *enRu enRE* – These are his words always. Only if there is another
+  refuge, he can take shelter of that.
+- *kalangi* – bewilderment only increases; SrI rAmAyaNam ayOdhyA kANdam
+  100.1 “*jatilam chIravasanam prAnjalim pathitham bhuvi\| dhadharSa
+  rAmO dhurdharSam yugAnthE bhAskaram yathA \|\|*” (Having matted hair,
+  wearing tree-bark-robes, having joint palms, lying flat on the earth.
+  [SrI rAma](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  unable to bear that vision that is like the radiant sun during
+  dissolution).
+- *kaNNa nIr alamara* – Just as a filled lake will overflow, the
+  internal torment comes overflowing as tears.
+- *vinaiyEn* – Until now, there has been no one who has desired for
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) but
+  ended with tears! I am so sinful that I have desired to see him who
+  wipes the tears of even those who have a little desire to see him, and
+  ended up with tearful eyes.
+- *pENumARu ellAm pENi* – pENugai – desiring. First considered self to
+  be unqualified to be with him and left him; then said that there is no
+  use of self and belongings of self, when not desired by him; then with
+  great sorrow, performed madal; surrendered in many ways; showed
+  romantic anger and so on.
+- *nin peyarE pidhaRRumARu aruL enakku* – as you tried to shower your
+  mercy upon me, I have ended up incohesively reciting your names; is
+  this what your mercy is – to make me call out your divine names in
+  sorrow of not attaining you? Are you remaining silent thinking “as I
+  have made [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) to
+  call out for me instead of hankering for worldly pleasures”? Am I
+  desiring to just be different from samsAris (worldly people)? Should I
+  not have my goal attained?
+- *vinaiyEn pENumARu ellAm pENi* – pENudhal – desiring. Desiring in all
+  manner. Are there many ways to desire? Yes; \[two types of desires\]
+  desiring for apt aspect and desiring for aspect which we like. For
+  AzhwAr, both apt aspect and desirable aspect are the same. In case of
+  apt aspect, the desire will be in proper order, and in desirable
+  aspect, the desire will be without any boundary. For the apt aspect,
+  one needs to surrender unto
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) to
+  get it; he did that too in [thiruvAimozhi
+  5.7](https://divyaprabandham.koyil.org/index.php/2017/08/thiruvaimozhi-5-7-norra-nonbilen/)
+  “*nORRa nOnbu*“, [thiruvAimozhi
+  5.8](https://divyaprabandham.koyil.org/index.php/2017/08/thiruvaimozhi-5-7-aravamudhe/)
+  “*ArAvamudhu*“, [thiruvAimozhi
+  5.9](https://divyaprabandham.koyil.org/index.php/2017/09/thiruvaimozhi-5-9-maney-nokku/)
+  “*mAnEnOkku*“, [thiruvAimozhi
+  5.10](https://divyaprabandham.koyil.org/index.php/2017/09/thiruvaimozhi-5-10-pirandhavarum/)
+  “*piRandhavARu*” and [thiruvAimozhi
+  6.10](https://divyaprabandham.koyil.org/index.php/2018/06/thiruvaimozhi-6-10-ulagamunda/)
+  “*ulagamuNda peruvAyan*“. For the desire in desirable aspect, one
+  needs to do starting with sending a messenger and ending with
+  performing madal (public display of dejection); he did that too
+  starting with [thiruvAimozhi
+  1.4](https://divyaprabandham.koyil.org/index.php/2015/07/thiruvaimozhi-1-4-anjiraiya/)
+  “*anjiRaiya mada nArAy*” up to [thiruvAimozhi
+  5.3](https://divyaprabandham.koyil.org/index.php/2017/06/thiruvaimozhi-5-3-masaru-sodhi/)
+  “*mAsaRu sOdhi*“, [thiruvAimozhi
+  6.1](https://divyaprabandham.koyil.org/index.php/2017/10/thiruvaimozhi-6-1-vaigal/)
+  “*vaigal pUngazhivAy*“, [thiruvAimozhi
+  6.8](https://divyaprabandham.koyil.org/index.php/2018/04/thiruvaimozhi-6-8-ponnulagu/)
+  “*ponnalagALIr*“.
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
+  “in this manner, after pursuing all types of desires towards you, your
+  mercy has only landed me into reciting your name incohesively”.
+- *andhO* – You have not tasted separation from yourself, and you have
+  not seen those who are separated from you. nithyasUris never separate
+  from you, and samsAris don’t realize that they are separated from you;
+  hence I am the only one who is having such sorrow.
+- *kANumARu aruLAy* – Either you bring thiruvARanviLai near me or give
+  me the strength to go there.
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) asks “Why are you forcing me like this? Where did you see me show my mercy?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says
+
+- *kAguththA* – SrI vishNu purANam 4.2.77 “*kakuthstha vamSE
+  vimukA:prayAnthi*” (Are you not born in kakuthstha vamSam?) SrI
+  rAmAyaNam AraNya kANdam 1.13 is explained here – *rUpa samhananam* –
+  your physical beauty, *lakshmIm* – your collective beauty,
+  *saukumAryam* – even favourable persons cannot stare at you \[your
+  body cannot tolerate that\]. *suvEshathAm –* this ascetic appearance,
+  *dhadhruSUr vismithAkArA:* – the internal senses of those who saw you,
+  became astonished. Who are they? *vanavAsina:* – The forest-dwellers
+  who survived by eating dry leaves saw this amazing form of yours,
+  which was not even seen by the residents of ayOdhyA, the capital city.
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) says “That was long back. Just because I did it back then, are you forcing me now?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says,
+
+- *kaNNA* – Not just for rishis (sages), but did you not manifest
+  yourself even for cowherd girls and boys as said in SrI bhAgavatham
+  10.32.2 “… *thAsAmAvirabUth …*” (He appeared amidst the cowherd girls
+  like the cupid for cupids).
+
+Further, Why should you search outside?
+
+- *thoNdanEn kaRpagak kaniyE* – Oh one who fully gave yourself to me who
+  was engaged in worldly matters and was only searching for them, by
+  eliminating those desires from me!
+- *pENuvAr amudhE* – Oh one who is perfectly enjoyable for those who
+  don’t push you aside when you come and help them!
+- *periya …* – Who prayed to you to make you rescue the universe from
+  the deluge and protect it? Oh great personality who uplifted the great
+  earth which was surrounded by the water during the deluge! Did you not
+  protect the universe which neither desired you nor requested you to do
+  so? Would you not protect as soon as you come to know about the
+  danger?
+- *pErALA* –
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  desire to protect is much greater than that which is to be protected.
+</details>
 </details>
 </details>

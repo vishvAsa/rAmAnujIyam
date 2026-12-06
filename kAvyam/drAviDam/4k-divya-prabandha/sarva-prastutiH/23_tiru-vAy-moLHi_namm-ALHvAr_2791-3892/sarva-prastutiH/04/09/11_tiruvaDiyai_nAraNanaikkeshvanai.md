@@ -1,7 +1,6 @@
 +++
 title = "११ तिरुवडियै नारणनैक्केश्वनै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२२१ - ११</summary>
 
 तिरुवडियै नारणऩैक्केसवऩैप् परञ्जुडरै,  
@@ -316,5 +315,130 @@ To those very feet; steadfast unto those feet do therefore remain.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār exhorts the people of this world to keep on chanting this decad, as long as they stay in this abode, as that will ensure their attaining His feet in Heaven. Throughout this decad, the Āḻvār longed for the feet of the Lord and by merely chanting this decad. one can attain those very feet in Heaven and render uninterrupted service.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “This decad will help those who practice (learn/recite) it to attain the divine feet of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/); hence,  you practice it, reach his divine feet and be uplifted”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thiruvadiyai – being sarvaSEshi (master of all)  
+nAraNanai – having the ability to be present as in-dwelling soul in every entity, to lord over every entity  
+kEsavanai – eliminating the hurdles of his devotees just as he killed kESi, the demoniac horse  
+param sudarai – on krishNa who is having unsurpassed radiance (due to having the relationship with all, having vAthsalyam (motherly forbearance) and having the ability to eliminate the enemies)  
+thiruvadi – his divine feet  
+sErvadhu – to attain  
+karudhi – having the intention  
+sezhum kurugUr – being the leader of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org) which is having unsurpassed enjoyability  
+SatakOpan – [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)  
+thiruvadi mEl – on his divine feet  
+uraiththa – mercifully spoke  
+thamizh AyiraththuL – among the thousand thamizh pAsurams  
+ip paththum – this decad  
+thiruvadiyE – those divine feet themselves  
+adaivikkum – help attain;
+
+(you who are engaged in this decad)  
+thiruvadi – those divine feet  
+sErndhu – attain  
+onRumin – (being inseparable) try to serve them.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), the leader of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org) which is having unsurpassed enjoyability, having the intention to attain the divine feet of krishNa, mercifully spoke about him who is the sarvaSEshi, who is having the ability to be present as in-dwelling soul in every entity, to lord over every entity and who eliminates the hurdles of his devotees just as he killed kESi, the demoniac horse; mercifully spoke in this decad among the thousand thamizh pAsurams on his divine feet; such decad will help one attain those divine feet themselves; you, who are engaged in this decad, attain those divine feet and try to serve them (being inseparable).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) meditates
+  upon
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  act of eliminating the attachment towards other aspects and nurturing
+  attachment towards emperumAn himself, and praises emperumAn;
+- *thiruvadiyai* – one who is the lord of all.
+- *nAraNanai* – Not just the having lordship, but even when one rejects
+  such lordship, emperumAn has the vAthsalyam (motherly forbearance)
+  which makes him not give up on anyone.
+- *kEsavanai* – Instead of merely showing motherly affection from
+  outside, he appeared as a human \[cowherd boy\] and eliminated the
+  enemies of them \[the cowherd clan\].
+- *param sudarai* – His supremacy which was visible even while assuming
+  a human form.
+- *thiruvadi sErvadhu karudhi* – One who has the desire to reach his
+  divine feet. From the beginning this is
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s desire, as
+  seen in [thiruvAimozhi
+  1.1.1](https://divyaprabandham.koyil.org/index.php/2015/03/thiruvaimozhi-1-1-1-uyarvara-uyarnalam/)
+  “*thuyaraRu sudaradi thozhudhu ezhu*” (bow at the divine feet which
+  removes the sorrows and rise).
+- *sezhum kurugUrch chatakOpan* – It is the birth in this town which
+  caused this great love in AzhwAr \[towards
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\] –
+  similar to the nature of the land in SrI ayOdhyA will nurture rAma
+  bhakthi.
+- *thiruvadi mEl uraiththa .*.. – Among the thousand pAsurams, this
+  decad will help one reach his divine feet; you too, for this, please
+  go and pursue his divine feet. As you approach his divine feet, like a
+  rice pot \[which is totally dependent on its owner\], giving up all
+  enjoyment for self, try to serve his divine feet eternally. You serve
+  him to his divine heart’s content, by being inseparable like iLaiya
+  perumAL (lakshmaNa) and serve him, as said in “*sAyujyam
+  prathipannAyE*” (having attained an equal position, and having their
+  hurdles eliminated, they remain eternal servitors) and as said in
+  parama samhithA “*yEna yEna dhAthA gachchathi thEna thEna saha
+  gachchathi*” (wherever the lord goes, the servitor follows). For those
+  who serve in this manner, do they have to give up what was given up by
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) and pursue
+  what was pursued by AzhwAr? This decad, on being meditated and
+  practiced upon, will nurture detachment in worldly pleasures and will
+  also help one reach his divine feet.
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thiruvadigaLE SaraNam  
+[emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) thiruvadigaLE SaraNam  
+[piLLAn](http://acharyas.koyil.org/index.php/pillan/) thiruvadigaLE SaraNam  
+[nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) thiruvadigaLE SaraNam  
+[nampiLLai](http://acharyas.koyil.org/index.php/nampillai/) thiruvadigaLE SaraNam  
+[vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/) thiruvadigaLE SaraNam  
+[periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/) thiruvadigaLE SaraNam  
+[vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/) thiruvadigaLE SaraNam  
+[jIyar](http://acharyas.koyil.org/index.php/mamunigal/) thiruvadigaLE SaraNam
+</details>
 </details>
 </details>

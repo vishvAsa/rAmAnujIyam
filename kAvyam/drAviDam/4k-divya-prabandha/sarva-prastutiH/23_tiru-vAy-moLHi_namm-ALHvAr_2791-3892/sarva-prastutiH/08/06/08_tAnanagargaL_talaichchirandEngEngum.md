@@ -1,7 +1,6 @@
 +++
 title = "०८ ताननगर्गळ् तलैच्चिरन्दॆङ्गॆङ्गुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६२५ - ०८</summary>
 
 ताननगर्गळ् तलैच्चिरन्दॆङ्गॆङ्गुम्  
@@ -152,5 +151,81 @@ Are just the ones, the Lord has chosen as His favourite spots.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 There are innumerable delectable centres here, there (Heaven) and elsewhere, which could regale the Lord. Still, Tirukkaṭittāṉam and the Āḻvār’s heart are the only two regions, which the Lord feels compelled to enjoy and esteem, as devolving on Him as a matter of right.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the eighth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “While [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) has many distinguished abodes, he is considering my heart and thirukkadiththAnam as hereditary/native abode and shows great affection”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vAn – paramapadham  
+i – this  
+nilam – earth  
+kadal – kshIrArNava (milk ocean)  
+engengum – in all places  
+thAnam – residing place  
+nagargaL – towns  
+muRRum – all  
+thalai – great  
+siRandhu – having glories  
+em mAyaRkE – for my amazing lord  
+Ana idaththum – though they are there  
+en – my  
+nenjum – heart  
+thirukkadiththAnam nagarum – this town thirukkadiththAnam (where he first came before arriving in my heart)  
+thana – for him  
+thAyam – hereditary  
+padhiyE – remain as distinguished abodes
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Though there are many towns as residing places in many distinguished abodes with great glories such as paramapadham, this earth, kshIrArNavam, for my amazing lord, my heart and this town thirukkadiththAnam remain as distinguished, hereditary abodes.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *thAna nagar …* – In the higher worlds, in earth, in the ocean and
+  wherever we see, he has many distinguished towns as abodes; such
+  amazing lord who has great desire towards me.
+- *Ana idaththum* – Still, he desired my heart and this town
+  thirukkadiththAnam as his native/hereditary abode.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०३ आमुदल्वन् इवनॆन्रु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५४३ - ०३</summary>
 
 आमुदल्वन् इवनॆन्रु तन्तेऱ्ऱि ऎन्  
@@ -160,5 +159,127 @@ The Benefactor great, Who unto me the gift of speech endowed?
 \(i\) The Āḻvār gratefully acknowledges the Lord’s assignment to him of the role of redeeming the worldlings, sunk in sorrow and despair, by instilling in him, as a preparatory measure, clarity of knowledge and understanding that He is the Supreme Lord of the Universe, the Sole Refuge of all His subjects. Bent upon redeeming the subjects in the ‘Līlā Vibhūti’ (Sportive Universe) and bringing them on a par with the denizens of Heaven, the Lord inspires His chosen few, His messengers. Tradition has it that, during his sojourn at Śrī Kāñci, the great Āḷavandār (Saint Yāmunācārya) spotted out, by mere insight, young Rāmānuja, seen in the company of Yādavaprakāśa, at the holy shrine of Lord Varadarāja, as the great religious reformer, the Chief Personage, who would, in the coming days, spread the gospel of Viśiṣṭādvaita actually known as ‘Emperumāṉār Darśana’. Āḷavandār had no acquaintance with Rāmānuja nor did the latter know the former.
 
 \(ii\) In the very manner of its birth, this hymnal (Tiruvāymoḻi) scores over Rāmāyaṇa. While the Lord stepped on to the Āḻvār’s tongue and straightaway produced this great hymnal, Rāmāyaṇa had to pass through a number of intermediaries in succession, namely, Lord to Brahmā Brahmā to Sarasvatī and from her to Vālmīki, in the sense that she entered Vālmīki’s tongue to enable the latter to sing the great epic.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the th pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “There is no means to forget the great benefactor who used me as a tool and sang about himself”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mudhalvan – he, the causal lord  
+ivan Am – to be sung by him  
+enRu – saying  
+than – him  
+thERRi – determined in his mind (upon me)
+
+(for that)  
+mudhal – first  
+en nA – in my tongue  
+vandhu pugundhu – entered  
+nal – having no shortcoming in the meanings and the words  
+in – being very relishable  
+kavi – poem  
+thU – having sathva Sudhdhi (purity of goodness)  
+mudhal – etc  
+paththarkku – to be enjoyed by those who have bhakthi  
+thAn – he himself  
+thannai – about himself  
+sonna – spoke  
+en vAy – for my speech  
+mudhal – cause  
+appanai – benefactor  
+enRu maRappan – will I forget?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), the causal lord said “I should be sung by him \[[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)\]” and determined in his mind. He first entered my tongue and spoke \[sang\] about himself the most relishable poem which is having no shortcoming in the meanings and the words, which is having sathva Sudhdhi etc, and is to be enjoyed by those who have bhakthi. How will I forget the benefactor who is the cause for my speech? Implies that only if his benefactorship is not shining ever \[which will not happen – it will always be shining\], could he be forgotten. Also this can be construed as making me understand that he is the apt one to be praised. vAy mudhal could also mean the apt cause. thU mudhal paththar could also mean the main bhakthas (devotees) who are ananya prayOjanas (those who don’t expect anything other than kainkaryam).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *Amudhalvan ivan enRu than thERRi* – Bringing in clarity in me that he
+  is the primordial lord; bringing clarity in me to know that he is the
+  one who is spoken about as the upAsyan (target of meditation/worship)
+  in kAraNa vAkyams (portions of vEdham which establish the cause of
+  everything); alternatively –
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  bringing clarity about his svarUpam etc in me saying “we are trying to
+  reform samsAram to become like paramapadham; and you are the chosen
+  one”. \[An incident from ALavandhAr’s life is highlighted,
+  contextually\] An explanation is mercifully given here – when
+  ALavandhAr was mercifully present near the kariya mANikkAzhwAr (kariya
+  mANikkap perumAL sannidhi in kAnchIpuram), he noticed udaiyavar
+  (iLaiyAzhwAr then) arriving at the eastern side of the sannidhi, and
+  he mercifully said ‘*Amudhalvan ivan*‘ (he is the leader who will
+  bring glories to our sampradhAyam)”.
+- *en nA mudhal vandhu pugundhu* – Unlike in the case of SrI vAlmeeki
+  bhagavAn authoring SrI rAmAyaNam where first sarvESvaran blessed
+  brahmA who in turn ordered sarasvathi as said in SrI rAmAyaNam bAla
+  kANdam 2.31 “*machchandhAdhEva thE brahman pravruththEyam sarasvathI*”
+  (Oh sage! sarasvathI has arrived by my grace! You shall write the
+  history of SrI rAma now) to bless SrI vAlmeeki bhagavAn and made him
+  author SrI rAmAyaNam, without any intermediaries, he himself entered
+  my tongue directly. Alternatively, it is saying, he became the root
+  for my tongue.
+- *nal in kavi* – While all the expected qualities are present in the
+  poem, the words in the poem themselves are so attractive.
+- *thU mudhal paththarkku* – For the nithyasUris, who are untouched by
+  the defects of samsAram ever, as said in thiruvAimozhi 10.7.11 “*kEttu
+  ArAr vAnavargaL*“,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) spoke to be
+  praised by such nithyasUris. Alternatively – it is for the mumukshus
+  (liberation seekers) who are primary in this samsAram.
+- *thAn thannaich chonna* – Instead of him directly authoring it and
+  instead of me authoring it on my own, he entered my tongue and spoke
+  about himself.
+- *en vAy mudhal appanai* – Saying “my apt benefactor who is the causal
+  lord”; also it could be considered as
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) repeating
+  what he said in “*en nA mudhal*” and saying that
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  being the cause for his speech.
+- *enRu maRappanO* – Since I had previously forgotten him from time
+  immemorial, would I forget even if the future which is available for
+  me to think about him is changed to make me forget him? As it was
+  difficult for me to think about him previously, now it is difficult
+  for me to forget him; now, will I be able to forget him ever?
+</details>
 </details>
 </details>

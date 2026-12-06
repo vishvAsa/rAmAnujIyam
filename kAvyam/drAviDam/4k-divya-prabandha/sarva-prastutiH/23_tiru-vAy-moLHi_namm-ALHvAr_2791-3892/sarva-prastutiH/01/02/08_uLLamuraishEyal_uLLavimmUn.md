@@ -254,4 +254,185 @@ Poigai AzhvAr conveys the same message in his 1st tiruvantAdi pASuram 95 -
 
 nA, vAyil uNDE; namo nAraNA enRu OvAdu uraikkum urai uNDE; - mUvAda mAk-kadikkaN Sellum vagai uNDE; en oruvar tIk-kadikkaN Sellum tiRam "We have been given a tongue inside our mouth for praising Him; We have been given the ashTAkshara mantra that we can repeat continuously without [[P87]] interruption; we have been the easy path to SrI vaikuNTham from which we never have to return; When we have all this, why is it that some people insist on following only the path to narakam?"
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)‘s introduction**
+
+What tools are to be used to perform kainkaryam?
+
+**Highlights from [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s introduction**
+
+In the 8th pAsuram, [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) explains the method of worshiping/serving [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](https://acharyas.koyil.org/index.php/2013/03/22/vadhi-kesari-azhagiya-manavala-jiyar-english/)‘s introduction**
+
+Similar to [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)‘s introduction**
+
+Similar to [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s introduction.
+
+**Highlights from [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)  **
+
+When asked “when we consider ourselves as part of his wealth, we realise our existence and realise that we have our senses. Would we not need other tools to worship him?” [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) explains the method of worshiping/serving bhagavAn.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+uLLam – mind which is used for meditation, etc.  
+urai – speech which is used for verbal glorification, etc.  
+seyal – body which is used for prostrating, etc.  
+uLLa – which we have from the beginning  
+im mUnRaiyum – these three which are readily available to us  
+uLLi – understanding their purpose  
+keduththu – giving up attachment towards worldly pleasures  
+iRai uLLil – towards the master who is apt for us  
+odungu – become totally subservient
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Understanding the purpose of mind, speech and body which we have from the beginning and which are readily available to us, give up the attachment towards worldly pleasures and become totally subservient towards the master who is apt for us.
+
+Here mind, speech and body are focussed on their respective actions. 
+“*uLLi keduththu*” – this is also explained as “meditate upon the previous actions (of engaging in worldly pleasures) and give up such attachments”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)‘s vyAkyAnam**
+
+Instead of having to earn the tools, the tools to worship emperumAn (mind, speech and body) are already given to us for engaging them in bhagavath vishayam. Meditating upon this aspect, give up attachments towards other aspects and engage them fully in bhagavath vishayam.
+
+**Highlights from [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s vyAkyAnam  **
+
+Similar to [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)‘s vyAkyAnam**
+
+Similar to [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)  **
+
+- *uLLam urai seyal* – When the mind which is attached to external
+  pleasures is turned inwards (towards the true nature of
+  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)),
+  it becomes favourable for meditating upon bhagavAn. When such
+  meditation deepens, it overflows through speech as explained in
+  thiruvAimozhi 8.10.4 “*pongEzh pugazhgaL vAyavAy*” (the glorification
+  of his auspicious qualities that was an outcome of the overflowing
+  experience in mind). The body facilitates falling on
+  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)‘s
+  lotus feet and worshipping him as explained in srI rAmAyaNam
+  kishkinthA kANdam 4.12 “*guNair dhAsyamupAgatha:*” (serving srI rAma
+  being overwhelmed by his auspicious qualities).
+- *uLLa immUnRaiyum* – already existing these three faculties. sEshi
+  (master) himself gave this to the
+  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s
+  to serve him; hence the
+  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  need not look for external tools. Here, iraNdAm thiruvanthAdhi 21
+  “*thAmuLarE*” and mudhal thiruvanthAdhi 95 “*nAvAyiluNdE*” pAsurams
+  need to be remembered.
+- *uLLik keduththu* – Analysing the purpose of these senses and body
+  which are engaged in worldly pleasures, one needs to pull them back
+  from external pleasures and engage them in bhagavath vishayam.
+- *iRai uLLil odungE* – Like a farmer who diverts the water from being
+  wasted into dry lands to being used in fertile crops, one should
+  engage these senses and body in bhagavath vishayam which is apt for
+  the true nature of the
+  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  instead of letting them go astray. *odukku* (control/engage) has
+  become *odungu*.
+
+nampiLLai beautifully explains iraNdAm thiruvanthAdhi 21 “*thAmuLarE*” pAsuram here.
+
+- *thAmuLarE* – one exists – one need not go and search for oneself
+  anywhere.
+- *thamuLLam uLLulLadhE* – one need not go and acquire mind from
+  elsewhere to meditate upon
+  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/).
+  When one exists, one’s mind exists with oneself too.
+- *thAmaraiyin pU uLathE* –
+  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
+  also created lotus flowers which can be easily plucked and offered to
+  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/).
+  Considering [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)‘s
+  greatness and magnanimous nature, all flowers will be accepted by him
+  as explained in periya thirumozhi 11.7.6 “*kaLLAr thuzhAy*” pAsuram.
+- *Eththum pozhudhuNdE* –
+  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
+  created time as well. We need not purchase it from anywhere. We have
+  all the time at our disposal.
+- *vAman* – He became vAmana and begged for his own property from
+  mahAbali. So, he is willing to accept our offerings by all means.
+- *thirumaruvu thAL* – His lotus feet which highlight his wealth. This
+  thiruvadi which is so tender as explained thiruvAimozhi 9.2.10
+  “*vadiviNai illA malarmagaL maRRai nilamagaL pidikkum melladi*” (the
+  most tender feet of emperumAn which are massaged by the most beautiful
+  srI dhEvi and bhUdhEvi).
+- *maruvu senniyarE* – behold it in one’s head fully. This head is given
+  by him to accept his lotus feet on it.
+- *sevvE aru naragam sErvadhu aridhu* – When *vAman* (One who is so
+  compassionate that he kept his lotus feet even on the heads of nithya
+  samsAris who are fully immersed in worldly pleasures) is present, how
+  can one give up this opportunity and seek out worldly pleasures? Here
+  samsAram (this material realm) itself is identified as *aru naragam*
+  (most difficult hell).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Eighth pAsuram. [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) explains the method of worshiping/serving [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
+
+*uLLam urai seyal uLLa im mUnRaiyum*  
+*uLLik keduththu iRai uLLil odungE*
+
+Understanding the purpose of mind, speech and body which we have from the beginning and which are readily available to us, give up the attachment towards worldly pleasures and become totally subservient towards the master who is apt for us.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+**आठवाँपासुरम**: नम्माळ्वार भगवान की पूजा करने, और सेवा करने की विधी बतला रहे हैं।  
+
+*उळ्ळम् उरै सेयल् उळ्ळ इम् मून्ऱैयुम्  
+उळ्ळिक् केडुत्तु इऱै उळ्ळिल् ओडुन्गे*
+
+जन्म से ही हमें प्राप्त बुुद्धी वाक्और तन के प्रयोजन को समझ कर साँसारिक सुख के मोहबंधनों से विमुक्त होकर, हमारें लिए उचित यही है कि, स्वामि के प्रति सम्पूर्ण तरह से शरणागत बनें।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऎट्टाम् पासुरम्। ऎप्पडि वणङ्गुवदु ऎऩ्बदै अरुळिच्चॆय्गिऱार्।
+
+*उळ्ळम् उरै सॆयल् उळ्ळ इम् मूऩ्ऱैयुम्*  
+*उळ्ळिक् कॆडुत्तु इऱै उळ्ळिल् ऒडुङ्गे*
+
+मऩस्सुम् वाक्कुम् उडम्बुम् नमक्कु मुदलिलेये इरुप्पदाय्, इरुक्कुम् इम्मूऩ्ऱैयुम्, इवऱ्ऱिऩ् प्रयोजऩत्तै आराय्न्दऱिन्दु, मऱ्ऱ विषयत्तिल् इरुन्दु विलक्कि, ऎम्बॆरुमाऩागिय वगुत्त विषयत्तिल् परदन्द्रऩाय् ऒदुङ्गु।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**पासुरम् 8:**  
+ऎंटनॆय पासुरदल्लि नम्माऴ्वाररु भगवंतनन्नु आराधिसुव , सेवॆ सल्लिसुव विधानवन्नु हेळिकॊडुत्तारॆ.  
+  
+**उळ्ळम् उरैशॆयल् उळ्ळ इम् मून्‍ऱैयुम्  
+उळ्ळिक्कॆडुत्तु इऱै उळ्ळिल् ऒडुङ्गे॥  **
+  
+मॊदलिनिंदले नम्म जॊतॆयल्लिरुव मत्तु नमगॆ तक्षण लभ्यविरुव मनस्सिन् , मातिन मत्तु ई देहद उद्देशवन्नु अरितुकॊंडु , लौकिक आनंदगळ जॊतॆ इरुव संबंधवन्नु बिट्टु, पूर्तियागि भगवंतन सेवॆ सल्लिसुवुदे नमगॆ सूक्तवाद कॆलसवागिदॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**ऎनिमिदव पाशुरमु-** भगवानुडिनि आराधिंचे/सेविचे विधानान्नि नम्माळ्वार् विवरिस्तुन्नारु.
+
+उळ्ळं उरै शॆयल् उळ्ळ इम्मून् ऱैयुं  
+उळ्ळि कॆडुत्तु इऱै उळ्ळिल् ऒडुंगे
+
+मनकि अति सुलुवुगा लभ्यमैन मन मनस्सु, वाक्कु, शरीरं यॊक्क उद्देश्यान्नि अर्थं चेसुकोवडं, प्रापंचिक सुखाल पट्ल आसक्तिनि वदिलि, मनकि तगिनवाडैन भगवान् अधीनुडै उंडालि.
+</details>
+</details>
 </details>

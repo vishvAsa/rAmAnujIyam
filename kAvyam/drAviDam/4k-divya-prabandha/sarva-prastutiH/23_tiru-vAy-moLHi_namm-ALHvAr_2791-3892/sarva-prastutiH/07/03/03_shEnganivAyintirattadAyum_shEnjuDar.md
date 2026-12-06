@@ -1,7 +1,6 @@
 +++
 title = "०३ शॆङ्गनिवायिन्तिरत्तदायुम् शॆञ्जुडर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४७७ - ०३</summary>
 
 शॆङ्गनिवायिन्तिरत्तदायुम् शॆञ्जुडर् नीळ्मुडित्ताळ्न्ददायुम्  
@@ -169,5 +168,141 @@ With its fanfare of festivals unbroken, lost its reserve and refinement.
 \(i\) The elders and neighbours having retreated from the scene, giving up the task of reclaiming the Nāyakī as hopeless, only the mate stays on, for further counselling. When she points out how unbecoming of the feminine rank and position the conduct of the Nāyakī is, the latter indicates in this song what indeed brought her to this pass. Actually, the Nāyakī’s mind is getting exclusively absorbed in each one of these features of the Lord, even as He pervades all things, *in toto*, inside out. It is worth recalling, in this context the anecdote of Śaubhari. Great indeed was the spiritual prowess of sage Śoubhari. One day he went to a pond and noticed the fish playing about, huddled together. This fascinated the mind of the sage, steeped in renunciation till then, to lead a married life and rear up a large family, as in the fish pond. Learning that king Māndhāthā had fifty charming princesses, all unmarried, the sage asked the king to give him one of his daughters in marriage. The King evaded the issue by asking the sage to propose to the Princesses directly so that whosoever liked him could be taken as his bride. The sage knew the trick of the King quite well and, therefore, transformed himself into a charming young man whom the Princesses vied with one another to marry. The powerful sage took on fifty forms, on account of his great tapasya, and married all of them. Similar is the intensity of the Āḻvār’s longing to enjoy the Lord, in minute details, assuming different forms.
 
 \(ii\) The Lord is enshrined in His Iconic (Worshippable) Form for the sake of us, the bound souls lingering in this world, even as His transcendent Form in Heaven is for the enjoyment of the ‘Nityas’ (Eternal heroes) and ‘Muktas’ (Released Souls) there, the ‘Vyūha’ (Operative Form) in the Milky ocean is for those akin to ‘Muktas’ and the Incarnate Forms are for the fortunate ones, who existed in those good olden times. This being the case, how could the Nāyakī keep away from the Lord in His ‘Arca’ (iconic) form at Tiruppēreyil?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the third pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friends ask “Is your act in line with our shyness and honour?” and she replies “after being captivated by his beauty, my heart lost all of those”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Third pAsuram. Everyone except one of her friends withdraw themselves saying “this is not possible for us”; that one friend said “this is not good for us; should you not control your heart and sustain yourself?”, parAnguSa nAyaki replies “What can that heart do now? It has lost everything it had by being captivated by his beautiful limbs etc”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+sem – reddish  
+kani – enjoyable like a fruit  
+in – attractive due to the sweetness etc  
+vAy – divine lips  
+thiRaththadhAyum – plunged into
+
+(revealing his supremacy)  
+sem – reddish  
+sudar – radiant  
+nIL – tall  
+mudi – in the divine crown  
+thAzhndhadhAyum – residing humbly matching the supremacy  
+sangodu chakkaram – the divine ornaments which confirm such supremacy  
+kaNdu ugandhum – becoming joyful  
+thAmarai – like a greatly enjoyable lotus  
+kaNgaLukku – for the divine eyes  
+aRRu – without attachment to anything else  
+thIrndhum – existing exclusively  
+en nenjam – my heart  
+thOzhI – Oh friend who helped our union previously!  
+thingaLum – every month  
+nALum – every day  
+vizhA – festivals  
+aRAdha – happening continuously without a break  
+thenthiruppEreyil – in thenthiruppEreyil  
+vIRRu – highlighting his distinguished nature  
+irundha – one who is mercifully residing  
+nangaL – manifesting himself to people like us  
+pirAnukku – benefactor who is easily approachable in this archAvathAram (deity form)  
+nANum – natural shyness  
+niRaiyum – obedience  
+izhandhadhu – lost
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh friend who helped our union previously! My heart is plunged into emperumAn’s enjoyable, reddish fruit like lips; it is residing humbly under the reddish, radiant, tall, divine crown, matching its \[crown’s\] supremacy; it is becoming joyful seeing the divine ornaments which confirm such supremacy; it is existing exclusively for the greatly enjoyable lotus like divine eyes; it has lost its natural shyness and obedience to the benefactor who is easily approachable in this archAvathAram, highlighting his distinguished nature, mercifully residing in thenthiruppEreyil where festivals are happening continuously without a break, every day and month, manifesting himself to people like us.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+parAnguSa nAyaki is saying “*sengani vAyin thiRaththadhAyum, senjudar nIL mudith thAzhndhadhAyum, sangodu chakkaram kaNdugandhum, thAmaraik kaNgaLukku aRRuth thIrndhum – nenju nANum niRaiyum izhandhadhu kAN!*“. A muni (sage) named Saubhari, with his special power, assumed fifty forms. The one with whom she united, could do a lot more than that. Just as emperumAn could fully pervade every entity, her heart too could be captivated individually in his every limb. \[Alternative explanation\] The multifarious forms acquired during experience with bhagavAn as said in chAndhOgya upanishath “*sa EkadhA bhavathi thridhA bhavathi*” (he assumes one form, three forms and so on), is happening to the heart in separation.
+
+- *sem kani vAyin thiRaththadhAyum* –  Being captivated in the divine
+  lips which are trying to say “Whether I am away from you in separation
+  or present in your vicinity, am I not your belonging?” That too she is
+  not even going into in-depth experience of the divine lips \[just
+  seeing the lips from outside is captivating her\].
+- *vAyin thiRaththadhAyum* – Is this experience not as big as
+  mahAbhAratham?
+- *sem sudar …* – When emperumAn spoke about the separation and stood a
+  few steps away from her, she saw the divine crown which is
+  highlighting his supremacy, revealing that he is the lord of both
+  nithya vibhUthi and leelA vibhUthi (spiritual and material realms),
+  and fell flat on the ground and held his divine feet.
+- *sangodu …* – She then saw the AzhwArs (Sanka and chakra) which are
+  the tools for him to eliminate the enemies when in separation, and
+  which are so beautiful not to take our eyes off them, and became
+  joyful.
+- *thAmaraik kaNgaLukkaRRuth thIrndhum* – If one escapes for his words
+  “*thavAsmi*” (I am yours), he/she will be captivated by his eyes; she
+  became totally existing for him for those eyes. While separating from
+  her, he glanced at her in such a manner that she was uplifted, to not
+  exist for anyone else. Just as emperumAn assumed eight forms \[being
+  the antharyAmi for dhEvas, asuras, vAsuki (the serpent) and manthara
+  (the mountain); kUrmam (tortoise), antharikshAvathAram (the form which
+  appeared on top), upEndhram and the form which held the mountain from
+  falling off), \] while churning the ocean, her heart took several
+  forms to experience emperumAn’s different features. All his abilities
+  can occur for her heart too.
+- *thingaLum nALum …* – While festivals are celebrated on a daily basis
+  in the desirable abode, would the heart remain with us in suffering!
+  \[the abode\] where monthly festivals and daily festivals never stop.
+- *vIRRirundha nangaL pirAnukku* – The benefactor who is manifesting
+  such benevolent presence to us. parathvam (his presence in
+  paramapadham) is for nithyasUris and mukthAthmAs; vyUham (his presence
+  in kshIrAbdhi) is for for those who are comparable to mukthAthmAs;
+  vibhavam (his incarnations such as SrI rAma, krishNa et al) is for the
+  virtuous ones; but this archAvathAram is for the samsAris who have
+  committed sins.
+- *en nenjam* – His favours, beauty etc are like diamond-melters \[which
+  can melt my heart which is hard like diamond\]. \[Oh friend!\] You
+  know the hard nature of my heart. Both the heart and he are perfectly
+  aligned \[he is attached to the devotees, it is attached to him\].
+- *nangaL pirAnukku en nenjam* – as said in SrI rAmAyaNam sundhara
+  kANdam 16.15 “*rAghavOrhathivaidhEhIm*” (SrI rAma who matches sIthA).
+- *thOzhI* – You can understand the hardness of my heart, and now you
+  too are siding with him.
+- *nANum niRaiyum izhandhadhuvE* – Is there anything which it has not
+  lost? See what happened by his separation for a fraction of a moment!
+  I lost myself; mothers and friends lost me; my heart lost its shyness
+  and obedience.
+</details>
 </details>
 </details>

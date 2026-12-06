@@ -1,7 +1,6 @@
 +++
 title = "०८ मेवुतुन्ब विनैहळै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०३१ - ०८</summary>
 
 मेवु तुऩ्प विऩैगळै विडुत्तुमिलेऩ्,  
@@ -198,5 +197,112 @@ But you, where and how can I attain?
 > out, as if I have the necessary qualification to meet you. But you are
 > everywhere, and in me too; you make me pounce upon your auspicious
 > traits so natural to you that they attract even a sinner like me”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In eighth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Though I have no means to attain you, I am crying out for you to see you; How am I going to have my desire fulfilled?”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) meditating upon [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s divine qualities, forms and radiance which are a result of his saulabhyam (simplicity of being born as krishNa) says “How can I, who has nothing in me, call out for you to see you?”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Eighth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying “How can I, who has no qualification matching the result to be attained, call out and attain the goal, like those who are engaged in certain means/process to attain a result would call out if their results are delayed?”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mEvu thunbam – having inseparable sorrows  
+vinaigaLai – sins  
+viduththum ilEn – did not give up (by engaging in thapa (penance), gyAna (knowledge), sama (good qualities) etc)  
+Ovudhal inRi – constantly  
+un – your (the apt you)  
+kazhal – divine feet  
+vaNangiRRilEn – did not worship (as said in [thiruvAimozhi 1.3.5](https://divyaprabandham.koyil.org/index.php/2015/06/thiruvaimozhi-1-3-5-pinakkara-aruvagai/) “*vaNakkudaith thavaneRi”*)  
+pAvu – pervaded (everywhere)  
+thol – natural  
+sIr – having qualities (for protection \[of his devotees\])  
+kaNNA – being krishNa  
+en – for me whose desires are triggered by  
+param sudarE – oh one who is having infinitely radiant form!  
+kANbAn – to see  
+kUvuginREn – crying out (like those who engaged in various processes and called out for you since you did not appear even after such efforts)  
+engu – where  
+eydha – to reach  
+kUvuvan – will I call?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I did not give up  (by engaging in thapa (penance), gyAna (knowledge), sama (good qualities) etc) sins that cause inseparable sorrows; I did not constantly worship (as said in thiruvAimozhi 1.3.5 “*vaNakkudaith thavaneRi”*) your (the apt you) divine feet; Oh one who is having infinitely radiant form which triggers my desires, by being [krishNa](http://acharyas.koyil.org/index.php/sriman-narayanan/) with natural qualities (for protection \[of his devotees\]) that have pervaded (everywhere)!  I am crying out (like those who engaged in various processes and called out for you since you did not appear even after such efforts) to see you; where will I call to reach you?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *mEvu* – Sins that cause inseparable sorrows for the AthmA as said in
+  [SrIranga
+  gadhyam](https://divyaprabandham.koyil.org/index.php/2016/02/sriranga-gadhyam/)
+  “*thilathailavath dhAruvahnivath*” (like oil inside sesame seed and
+  fire inside firewood). I did not eliminate such sins by engaging in
+  ordained activities as said in thaiththiriya upanishath “*dharmENA
+  pApamapanudhathi*” (by engaging in righteous acts, he eliminates the
+  sins).
+- *Ovudhal inRi un kazhal vaNangiRRilEn* – I did not look out for the
+  means to visualize you by engaging in constant meditation as said in
+  bruhadhAraNya upanishath 4.5 “*nidhidhyAsithvya:*” (to be meditated
+  upon). [embAr](http://acharyas.koyil.org/index.php/embar/) would
+  explain this as “***OvudhalinRi** mEvu thunba vinaigaLai
+  viduththumilEn*” (I did not constantly try to give up sinful
+  activities) and “***OvudhalinRi** un kazhal vaNangiRRilEn*” (I did not
+  constantly try to worship your divine feet). Like a newly wed girl
+  would not even have time for food (she will be constantly pursued by
+  her husband), I lived by feeding my sense organs well and never looked
+  after my well-being.
+- *pAvu thol sIrk kaNNA* – This being the case, once I meditated upon
+  you, I am unable to leave you. Oh krishNa who is popular for your
+  natural auspicious qualities even in opposing groups as said in SrI
+  rAmAyaNam sundhara kANdam 21.20 “*vidhitha:*” (SrI rAma is well known
+  as one who is well situated in dharma (specifically SaraNAgathi
+  dharmam) …)!
+- *en param sudarE* – Oh one who revealed your greatness in all aspects!
+- *kaNNA en param sudarE* – Also explained as – Oh one who made yourself
+  available as very humble krishNa and let me fully enjoy your beauty!
+  It is said in thiruvAimozhi 6.3.7 “*param chudar udambAy*” (having
+  radiant form).
+- *kUvuginREn kANbAn* – Those who engage in specific means \[like karma
+  yOga, gyAna yOga, bhakthi yOga etc\] and still not attain, will call
+  out for you when their goal is not attained. Similarly I am calling
+  you \[without engaging in any such means\].
+- *engu eydhak kUvuvanE* – Would a mosquito’s call be heard in brahmA’s
+  assembly? How I am going to make you come by my crying out?
+</details>
 </details>
 </details>

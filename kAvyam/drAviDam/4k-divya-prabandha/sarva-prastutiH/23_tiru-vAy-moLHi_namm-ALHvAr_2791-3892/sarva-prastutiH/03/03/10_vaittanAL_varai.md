@@ -1,7 +1,6 @@
 +++
 title = "१० वैत्तनाळ् वरै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०४४ - १०</summary>
 
 वैत्त नाळ्वरै ऎल्लै कुऱुगिच्चॆऩ्ऱु,  
@@ -202,5 +201,191 @@ Draws to a close and your health badly shrinks.
 \(i\) The Āḻvār exhorts us to take to the enchanting Tiruvēṅkaṭam, as the final goal. The All-Merciful Lord has indeed dowered on us life and limbs to help us move about and worship the Lord in His Iconic manifestation, in the various pilgrim centres like Tiruvēṅkaṭam and render unto Him every possible service. But, alas! we dissipate our lives and energies, in several ungodly pursuits, till, one day, old age and the attendant infirmity overtake us unawares and badly impair our mobility.
 
 \(ii\) This song also stresses the grandeur of Tiruvēṅkaṭam which has attracted the Lord despite His having Ādiśeṣa, the posh bed, highly delectable. Again, from the point of view of the devotees, it is equally attractive and if only they would care to go there ere old age catches them in its unrelenting grip, they could render service unto the Lord with great ease, absolutely free from fatigue, in that exhilarating environment.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In tenth pAsuram, out of abundant joy, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) requests everyone to take shelter of the divine foot hills of thirumalai.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) tells his own people “Accept thirumalai which is perfectly enjoyable, as the ultimate goal”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+In tenth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Since thirumalai is the goal, all of you take shelter of its foot hills when your senses are functioning well”.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Tenth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Since thirumai AzhwAr is the goal for everyone, all of you take shelter of the divine hill”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+paiththa – having expanded hoods  
+pAmbu – ananthan (AdhiSEshan)  
+aNaiyAn – [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is having AdhiSEshan as his bed  
+thiruvEnkatam – in thirumalai (that is glorified for its similarity in form to AdhiSeshan)  
+moyththa – enriched  
+sOlai – garden  
+moy – beautiful  
+pU – having flowers  
+thadam – having space  
+thAzhvar – divine foot hills  
+vaiththa – determined (for you)  
+nAL – life span  
+varai – end  
+ellai – the beginning (of such end)  
+kuRugi – approach you  
+eyththu – (senses) wane  
+iLaippadhan munnam – (due to that) before (the heart) dies  
+senRu – go (as said in nAnmugan thiruvandhAdhi 44 “*pOm kumarar uLLeer purindhu*“)  
+adaimin – reach
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+thirumalai is glorified due to its similarity in its form to ananthan (AdhiSEshan) who is having expanded hoods and is the bed of [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/); the spacious divine foot hills of such thirumalai is having enriched garden with beautiful flowers; before your senses wane and your heart dies (due to that) when the beginning of the end of your determined life span approaches you, go and reach such divine foot hills of thirumalai.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *vaithth nAL varai ellai kuRugi* – It is explained that
+  [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  gave this good body to the
+  [chEthana](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  (sentient being) to go to thirumalai and not to go to those worldly
+  aspects which lead him to hell. It is explained in SrI vishNu dharmam
+  “*vichithrA dhEhasampaththir ISwarAya nivEdhithum \| pUrvamEva kruthA
+  brahman hasthapAdhAdhisamyuthA \|\|*” (Oh brAhmaNa! To offer oneself
+  and other materials, AthmA previously got connected to the amazing
+  body with hands and legs). nampiLLai beautifully explains SrI
+  rAmAyaNam ayOdhyA kANdam 40.5 “*srushtasthvam vanavAsAya*” (sumithrA
+  says to lakshmaNa – “you are given birth to accompany (and serve) SrI
+  rAma in the forest”).
+  - *srushtathvam vanavAsAya* – lakshmaNa said to sumithrA “perumAL (SrI
+    rAma) is going to the forest to obey the orders of our father. I too
+    will go along with him” and sumithrA replies “Did I give birth to
+    you for you to stay in the palace while he is toiling in the forest?
+    If you did this (go with SrI rAma), my purpose of giving birth to
+    you is fulfilled. I gave birth to you to accompany him whenever he
+    needs support”.
+  - *svanurakthassurujjanE* – Are you not truly devoted to saintly
+    people? So you protect SrI rAma who is like the heart for everyone.
+    Also explained as “*suhrujjanE – rAmE*” – as you are truly devoted
+    to SrI rAma since time immemorial, do I even have to tell you to go
+    along with him?
+  - *rAmE pramAdham mA kArshI:* – But I have to instruct you in one
+    thing. Don’t ever be forgetful. When lakshmaNa asked “forgetful in
+    what sense?”, sumithrA says
+  - *puthra bhrAthari gachchathi* – your brother would walk. By his
+    stylish walk, he will steal our heart. By getting mesmerized in such
+    walk, don’t forget your duty of protecting him. Similarly, this
+    [chEthana](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+    was also placed in this material realm, to make him go to thirumalai
+    \[and serve there\].
+- *vaiththa nAL varai ellai kuRugich chenRu* – Reaching the end of the
+  life span which is determined by
+  [ISwara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
+- *eyththu iLaippadhan munnam adaiminO* – Go to thirumalai while the
+  desire to go there exists and before reaching the state “how pitiful!
+  my senses are not allowing me to travel”.
+- *paiththa* … –
+  [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  who is having thiruvananthAzhwAn (AdhiSEshan) whose hoods are expanded
+  due to the touch of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), as
+  his bed. The abode which is dearer to emperumAn even more than
+  AdhiSEshan. Alternatively, thirumalai AzhwAr (the divine hill) himself
+  is explained as thiruvananthAzhwAn (AdhiSEshan).
+- *moyththa* … – Before becoming weak, reach the divine foot hills which
+  has enriched garden and ponds which have well blossomed flowers. Here
+  weakness is of two types – becoming weak in heart \[losing the
+  attachment for
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)\]
+  and becoming weak in body \[old age etc\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Tenth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) tells his own people “Accept thirumalai which is perfectly enjoyable, as the ultimate goal”.
+
+*vaiththa nAL varai ellai kuRugich chenRu*  
+*eyththiLaippadhan munnam adaiminO*  
+*paiththa pAmbaNaiyAn thiruvEngadam*  
+*moyththa sOlai moy pUm thadam thAzhvarE*
+
+thirumalai is glorified due to its similarity in its form to ananthan (AdhiSEshan) who is having expanded hoods and is the bed of [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/); the spacious divine foot hills of such thirumalai is having enriched garden with beautiful flowers; before your senses wane and your heart dies (due to that) when the beginning of the end of your determined life span approaches you, go and reach such divine foot hills of thirumalai.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+दसवाँ पासुरं: यहाँ आळ्वार अपने बंधुओं को उपदेश देतें हैं “ऐसा अत्यंत रमणीय तिरुमलै को अपना परम लक्ष्य मानें” ।  
+
+*वैत्त नाळ वरै एल्लै कुरुगि च्चेनृ  
+एय़त्तिळैप्पदन मुन्न*म्* अड़ैमिनो  
+पैत्त पांबणैयान तिरुवेंगडं  
+मोयत्त सोलै मोय पूम तडम ताळ्वरे *
+
+तिरुमलै पर्वत अपने आकार में, फण फैलाते और सर्वेश्वर के बिस्तर बने हुए आदिसेशन जी की तरह दिखतें है और इस कारण प्रशंसनीय हैं। इनकी विशाल तलहटों में समृद्ध बगीचे सुन्दर फूलों से खिले हैं। आळ्वार अपने बंधुओं को उपदेश देते हुए कहतें हैं “इससे पहले की तुम्हारे इन्द्रियों का कमजोर पड़ कर पतन हो जाये और हृदय रुक जाये, अतः जब अपने शरीर का अंत निकट आना शुरू हो जाये और इसका महसूस हो जाये, तब जाकर शीघ्र ऐसी दिव्य तिरुमलै पहुंच जाओ।”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+पत्ताम् पासुरम्। मिगवुम् इऩिमैयाऩ तिरुवेङ्गडत्तैप् पऱ्ऱुङ्गळ् ऎऩ्ऱु तऩ् पन्दुक्कळुक्कु उबदेसम् सॆय्गिऱार्।
+
+*वैत्त नाळ् वरै ऎल्लै कुऱुगिच् चॆऩ्ऱु*  
+*ऎय्त्तिळैप्पदऩ् मुऩ्ऩम् अडैमिऩो*  
+*पैत्त पाम्बणैयाऩ् तिरुवेङ्गडम्*  
+*मॊय्त्त सोलै मॊय् पूम् तडम् ताऴ्वरे*
+
+उङ्गळुक्कु निर्णयित्तु वैत्त नाळिऩुडैय ऎल्लैयाऩदु उङ्गळरुगिल् वन्दु पलवीऩत्तैत् तन्दु अदऩ् कारणमाग इळैप्पदऱ्कु मुऩ्ऩे, विरिगिऱ पणङ्गळैयुडैय अनन्दऩै पडुक्कैयाग उडैय सर्वेच्वरऩिऩ् तिरुमलैयिल्, सॆऱिन्द सोलैयिऩुडैय अऴगिय पुष्पङ्गळैयुडैय परन्द तिरुत्ताऴ्वरैयैच् चॆऩ्ऱु अडैयुङ्गळ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+पासुरम् १०- “संपूर्णवागि आनंदिसलु साध्यवागुव तिरुमलैयन्नु निम्म अंतिम गुरियागि स्वीकरिसिरि” ऎंदु ई पासुरदल्लि आऴ्वार् तम्म जनरिगॆ हेळुत्तारॆ.
+
+वैत्त नाळ् वरै ऎल्लै कुरुगिच् चॆन्रु  
+ऎय्तिळैप्पदन् मुन्नम् अडैमिनो  
+पैत्त पांबणैयान् तिरुवेंगडम्  
+मॊय्त्तसोलै मॊय् पूम् तडम् ताऴ्वरेे॥
+
+अनंतनिगू(आदिशेष) तिरुमलैगू इरुव होलिकॆयु तिरुमलैय वैभवक्कॆ कारणवागिदॆ. विस्तारवाद हॆडॆ हॊंदिरुव आदिशेषनु सर्वेश्वरनिगॆ सुप्पत्तिगॆयागिद्दानॆ. तिरुमलैय विस्तारवाद दिण्णॆगळु( बॆट्टद बुडद गुड्डगळु) सुंदरवाद हूवुगळिरुव वनगळिंद पुष्टीकरवागिदॆ. निम्म इंद्रियगळु तग्गि ( क्षीणिसुव) निम्म हृदय सायुव मुन्न,(कारणवागि) निम्म अयस्सिन अंत्यद प्रारंभ निम्मन्नु समीपिसुवाग , होगि अंतह तिरुमलैय गुड्डगळन्नु तलुपिरि!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**पदव पाशुरमु-** “परमानंदनीयमैन तिरुमलनि तम अत्युन्नत लक्ष्यंगा स्वीकरिंचंडि” अनि आळ्वारु तन सॊंत जनुलकु चॆबुतुन्नारु.
+
+वैत्त नाळ्‌ वरै ऎल्लि कुऱुगिच्चॆन्ऱु  
+ऎय्‌त्तिळैप्पदन् मुन्नं अडैमिनो  
+पैत्त पाम्बणैयान्  तिरुवेंगडं  
+मॊय्‌त्त शोलै मॊय्‌ पूं‌ तडं ताळ्वरे
+
+तिरुमल लोनि एडु कॊंडलु, विप्पिन पडगलतो सर्वेश्वरुडिकि मॆत्तनि शय्यगा उन्न आदिशेषुनि पोलि उन्न कारणंगा तिरुमल कीर्तिंपबडुतू वस्तुंदि; अटुवंटि विशालमैन दिव्य तिरुमल कॊंडलु, अंदमैन पुव्वुलतो, तोटलतो सुसंपन्नमै  उंदि; मी इंद्रियालु मरियु हृदयं क्षीणिंचकमुंदे,  मी जीवितंलोनि अंतिम दश प्रारंभमैय्यॆलोगा वॆळ्लि तिरुमल  कॊंडकु चेरुकोंडि.
+</details>
 </details>
 </details>

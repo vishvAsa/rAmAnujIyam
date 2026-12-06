@@ -1,7 +1,6 @@
 +++
 title = "०५ उय्न्दु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९६० - ०५</summary>
 
 उय्न्दुबोन्दॆऩ्ऩुलप्पिलादवॆन्दीविऩैगळैनासञ्जॆय्दुउऩ्  
@@ -208,6 +207,113 @@ Will I from you ever try to get severed?
 \(i\) Totally absorbed, that he is, in the daily service of the Lord, the Āḻvār avers that there is no question of his giving Him up.
 
 \(ii\) Adīśeṣa (First servant) on whom the Lord rests in ‘Yoga Nidrā’, the highest form of psychic activity or self-activisation, is steeped in the enjoyment of perennial service unto the Lord, in many ways. Through each of his five heads, he gives vent to his joy, like the river in spate branching off into canals. Even as those under the influence of liquor dance about, Ādi-Śeṣa, intoxicated with God-love, gives expression to it by making his heads (hoods) dance with joy.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fifth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) asks [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) “Having achieved eternal kainkaryam to you, is there any reason to leave you?”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) asks [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) “Having achieved eternal joyful kainkaryam to you after experiencing you, why would I leave you?”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+pARkadal – in the milk ocean  
+aindhu – in five types  
+pai – expanded  
+thalai – having hoods  
+Adu – with mild rhythmic rocking movements  
+aravaNai – in the divine serpent bed  
+mEvi – fitting nicely in the serpent bed and resting  
+yOgam – meditating for the welfare of the universe  
+niththirai – like sleeping  
+sindhai seydhu – thinking (about the protection of all)  
+endhAy – my lord!  
+unnai – you (who manifested this quality of protecting others)  
+sindhai seydhu seydhu – by constantly meditating upon  
+uyndhu – having achieved the goal  
+pOndhu – being different from materialistic people who are focused on other worldly matters  
+en – my (which are caused by me)  
+ulappilAdha – countless  
+vem – cruel  
+thI – having the nature of fire  
+vinaigaLai – sins  
+nAsam seydhu – destroyed  
+unadhu – (the apt) you  
+andham il – boundless  
+adimai – the joy of serving  
+adaindhEn – I, who attained it  
+viduvEnO – there is no reason for me to leave it
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh my lord and master who is firmly resting in the milk ocean in the five-hooded AdhiSEshan (serpent bed), pretending to be sleeping but really thinking about protection of all entities of the universe! On constantly meditating upon you and having attained the goal, being different from samsAris (materialistic people), you have destroyed the countless cruel fire-like sins which I myself have accumulated; after acquiring boundless joyful servitude towards you, there is no reason to leave you.
+
+This implies \[every point identified in the pAsuram is highlighted here as a reason for [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) not leaving [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\] – Am I leaving you since you are a misfit with your devotees? Am I leaving you because you are not thinking about their protection? Am I leaving you because I don’t think about you continuously? Am I leaving you because I have not realised my true nature? Am I leaving you because I am fitting nicely amidst materialistic people? Am I leaving you because there are sins which stop me from being with you? Am I leaving you since I don’t understand the appropriate servitude towards you? I, who am desirous of this goal – will I leave you?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *uyndhu pOndhu* – having come to exist, being different from samsAris.
+- *en ulappilAdha* … – (you) having eliminated my endless cruel sins
+  without a trace and I, engaging in selfless servitude at your lotus
+  feet, is there any reason for me to leave you?
+- *viduvEnO* – Would I leave you because I am interested in worldly
+  matters? Would I leave you because I don’t understand my true nature?
+  Would I leave you because I don’t relish the fragrance of servitude
+  towards you? Would I leave you because I am dissatisfied with serving
+  you?
+- *aindhu …* – Only if thiruvananthAzhwAn (AdhiSEshan) who is well-aware
+  of servitude towards you, leaves you, will I leave you. Just like a
+  great flood will seep out through many exits, AdhiSEshan has many
+  hoods to express his great joy of serving you; his head would rock
+  like being drunk with honey; oh my master, who is resting in the milk
+  ocean, on such AdhiSEshan, who is cool, tender and fragrant and
+  meditating on “how to uplift all living entities”!
+- *yOga niththirai* – deep trance – as said in SrIvishNu purANam 6.4.6
+  “…*AthmAnam vAsudhEvAkyam chinthayan…*”
+  ([bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  started meditating upon vAsudhEva who is himself and attained divine
+  trance of yOga nidhrA), he is meditating on himself.
+- *endhAy* – you made me completely exist for you by manifesting your
+  simplicity.
+- *unnaich chindhai seydhu seydhu* – on meditating upon you, who worked
+  hard to make me think about you, is there any reason for me to leave
+  you?
+</details>
 </details>
 </details>
 

@@ -1,7 +1,6 @@
 +++
 title = "०८ मेलात्तेवर् हळुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२४० - ०८</summary>
 
 मेलात् तेवर्गळुम् निलत्तेवरुम् मेवित्तॊऴुम्,  
@@ -173,5 +172,125 @@ The Lord, lovingly worshipped by vast multitudes in Heaven and the pious brahmin
 प्र मेलाम्-सर्वोत्कृष्टराद, तेवर् कळुम्-नित्यसूरिगळू, निलम्- ई भूलोकदल्लिरुव, तेवरु-भागवतर, मेवि-एकी भविसि (सेरि), तॊम्-अनुभविसुवन्तह, माला‌-सर्वाधिकनाद सर्वश्वरनु, इननाळ्-ईग, वनु बन्दु, अडियॆ-दासभूतनाद नन्न, मन-मनस्सिनल्लि, मन्निनार्-सुप्रतिष्ठितनादनु. इनि-इन्नु मेलॆ, शेले कण्णियरुम्-रमणीयनेत्रराद स्त्रीगळू पॆरुम् शॆल्वमुम्-महासम्पुत्तू, नम् मक्कुळुम्-श्चात्यराद पुत्ररू, मेलाम्-प्रियहित पररागि महोन्नतराद, तातनैुम्- मातापितृगळू, अवरे-आ सर्वॆश्वरने, आवारे-आगि निल्लुवनष्टॆ. ! 
 2 
 500
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the eighth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “While [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) has many qualified persons to enjoy him, now he entered me; henceforth he is my all types of enjoyment”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is having the greatness of being the lord of both spiritual and material realms, entered my heart and allowed me to enjoy all types of relationships with him”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Eighth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is the lord of spiritual and material realms pursued me with great intent and entered my heart; like nithyasUris, I too, giving up this material realm, am trying to hold on to him as all my relationships”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+mElAm – superior in all manners  
+dhEvargaLum – surIs \[nithyasUris of spiritual realm\]  
+nilam – in this material realm  
+thEvarum – bhAgavathas radiantly natured due to their knowledge about bhagavAn, love towards bhagavAn etc  
+mEvi – fully focussed being ananyaprayOjana (those who are don’t seek ulterior motives)  
+thozhum – to enjoy  
+mAlAr – one who is greater than all
+
+(while having his supremacy)  
+ina nAL – now  
+vandhu – approaching me in a friendly manner  
+adiyEn – only considering my subordinate relationship with him  
+manaththE – in my heart  
+manninAr – became well settled;  
+ini – subsequently
+
+(unlike aupAdhika bandhus (those relatives who became related due to karma))  
+sElEy kaNNiyarum – damsels with beautiful eyes  
+perum – great  
+selvamum – wealth  
+nal – with very good qualities  
+makkaLum – sons  
+mElAm – considered great due to their priyam (love) and hitham (concern for the well-being)  
+thAy thandhaiyum – mother and father  
+avarE – he only  
+AvAr – becomes;
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is greater than all, is enjoyed with full focus by being ananyaprayOjana by the nithyasUris of the spiritual realm, who are superior in all manners and the bhAgavathas radiantly natured due to their knowledge about bhagavAn, love towards bhagavAn etc., in this material realm; such emperumAn, now approaching me in a friendly manner and only considering my subordinate relationship with him, became well settled in my heart; subsequently, for me, he only becomes damsels with beautiful eyes, great wealth, sons with very good qualities, mother and father who are considered great due to their priyam and hitham. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) Implies, whatever joy one may get from these persons, AzhwAr will get the same joy from emperumAn.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *mElAth thEvargaLum* – nithyasUris.
+- *nilath thEvarum* – SrIvaishNavas who are known as bhUsuras (the
+  celestial beings of this earth).
+- *mEvith thozhum mAlAr* – Just as iLaiya perumAL (lakshmaNa) and
+  monkeys which do not know to distinguish between left and right hands,
+  served
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  together, emperumAn, who is greater than all, is served by the
+  residents of both spiritual and material realms together.
+- *ina nAL* – Now. While I was unaware in the previous moment, now, I
+  see the dawn.
+
+When asked “what is the reason for his arrival?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says,
+
+- *adiyEn* – He came due to the relationship which is not possible to be
+  severed.
+
+When asked “what did he do after coming?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says,
+
+- *manaththE manninAr* – As said in mUnRAm thiruvanthAdhi 3
+  “*manaththuLLAn mA kadal nIruLLAn malarAL thanaththuLLAn*“,
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  resides in the heart of great yOgis, milky ocean and the divine bosom
+  of [periya
+  pirAttiyAr](http://acharyas.koyil.org/index.php/sri-mahalakshmi/),
+  became well settled in my heart, me who am a nithyasamsAri (eternally
+  suffering soul).
+
+When asked “what are you going to do now?”, AzhwAr says “Is there anything other than emperumAn for me to engage in”,
+
+- *sElEy …* – Damsels who can captivate other by their glance, unlimited
+  wealth, well behaved sons, parents who take care of the children even
+  at the cost of their own sufferings – I tried holding on to
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as
+  all of these persons.
+- *avarE ini AvArE* – I don’t need to worry about such relationships
+  which cause suffering. subAla upanishath “*mAthA pithA …*” (SrIman
+  nArAyaNa is the mother, father, brother etc). SrI rAmAyaNam ayOdhyA
+  kANdam 58.31 “*aham thAvath …*” (lakshmaNa to sumanthra – I do not
+  consider dhaSaratha chakravarthi as my father. I consider SrI rAma to
+  be my brother, master, all relatives and father).
+</details>
 </details>
 </details>

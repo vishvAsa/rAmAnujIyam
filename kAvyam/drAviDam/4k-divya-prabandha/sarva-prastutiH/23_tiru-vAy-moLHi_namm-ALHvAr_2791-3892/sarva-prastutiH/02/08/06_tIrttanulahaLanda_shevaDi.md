@@ -1,7 +1,6 @@
 +++
 title = "०६ तीर्त्तनुलहळन्द शेवडि"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९८५ - ०६</summary>
 
 तीर्त्तऩुलगळन्द सेवडिमेल्बून्दामम्,  
@@ -211,5 +210,147 @@ And saw it (a little later) on Śiva’s head, getting clarity of mind?
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 In the battle against the “Kauravas Arjuṉa needed the weapon known as ‘Pāśupada astra’ which could be had from Śiva after due propitiation. The compassionate Kṛṣṇa, however, told Arjuṉa the short-cut whereby he could offer at the former’s feet the garland intended for Paśupati (Śiva). Arjuṉa did accordingly and that very night, Śiva appeared in Arjuṉa’s dream, wearing that very same garland on the head and presented the weapon in question. Reference has been made, in this song, to the spanning of the whole Universe by the Lord as it was then that Brahmā washed the Lord’s feet to the accompaniment of Vedic chantings, and the sacred water that flowed down the Lord’s feet was held by Śiva on his head (Nāṉmukaṉ Tiruvantāti-9). Is there at all any need to dispute the self-evident glory of Lord Kṛṣṇa?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the sixth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) asks “Is there a need to analyse the supremacy of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) by any more persons after having been analysed by arjuna?”
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “the supremacy in his incarnations is very famous”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Sixth pAsuram. When asked “Does the [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) you speak about, have all these greatness?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies “Already arjuna analysed and established this principle (supremacy of bhagavAn). Is there any doubt remaining in that which needs to be analysed by us?”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thIrththan – In the previous incarnation of pure krishNa  
+ulagu – the three worlds  
+aLandha – measured  
+sE – having freshness  
+adimEl – on the divine feet  
+pUm – beautiful  
+dhAmam – garlands  
+sErththi – offered  
+avaiyE – the same garlands  
+sivan – Siva’s  
+mudimEl – on matted hair  
+thAn – he himself  
+kaNdu – seen  
+pArththan – arjuna  
+theLindhu ozhindha – established  
+paim – fresh/green  
+thuzhAyAn – of the one who is having thuLasi  
+perumai – supremacy  
+pErththum – other than arjuna  
+oruvarAl – anyone else  
+pEsa – to narrate  
+kidandhadhE – is there any aspect that remains to be clarified?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+arjuna offered fresh garlands on the lotus feet of pure krishNa who measured the three worlds in his previous incarnation \[as vAmana/thrivikrama\]; he then saw the same flowers on the matted hair of Siva; this is the supremacy of the one who is having fresh/green thuLasi garlands on him that is established by arjuna; can anyone else other than arjuna narrate this supremacy and is there any aspect of this supremacy that remains to be clarified still? It implies that [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s supremacy is already well established.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *thIrththan* – As said in sthOthra rathnam 13 “… *pAdhOdhakEna sa
+  Siva: svaSirOdhrudhEna*” (by beholding the water from whose feet, he
+  became Siva (pure)?” and in ISwara samhithai “… *pAvanArththam
+  jatAmadhyE yOgyOsmIthyavadhAraNAth*” (Siva, seeing the gangA water
+  falling from the divine feet of [SrIman
+  nArAyaNan](http://acharyas.koyil.org/index.php/sriman-narayanan/),
+  knowing well that he is qualified, for his purification, held it in
+  his matted locks),
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
+  through the connection with his divine feet, is able to purify even
+  the impure ones.
+
+When asked when did this incident happen?
+
+- *ulagu aLandha sEvadi* –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) reminds us
+  that this incident happened during the time when
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  measured the worlds. nampiLLai explains this through nAnmugan
+  thiruvanthAdhi 9th pAsuram beautifully. *kuRai koNdu* – with his
+  Akinchanyam (unworthiness – having nothing). *nAnmugan kuNdigai nIr
+  peydhu* – On brahmA’s desire, dharma thathvam (the deity for
+  righteousness) assumes the form of water and enters brahmA’s
+  kamaNdalam (water pot). *maRai koNda mandhiraththAl vAzhththi* –
+  Praising him through SrI purusha sUktham etc. *kaRai koNda kaNdaththAn
+  senni mEl ERak kazhuvinAn* – Thinking “without analysing the
+  instructions, he (Siva) pursued unrighteousness (considering himself
+  to be independent); that should be gone”, brahmA washes the lotus feet
+  of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  so that the water falls onto Siva’s matted locks, just like a father
+  will sprinkle the SrIpAdha thIrththam (holy water) on the heads of
+  evil children. While the current pAsuram is talking about
+  krishNAvathAram, why is he suddenly citing an incident from
+  vAmanAvathAram? Because both krishNa and vAmana mingled with everyone
+  freely without discrimination,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) narrates an
+  incident from vAmana’s charithram while explaining about
+  krishNAvathAram.
+- *pUndhAmam sErththi* – Here
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is
+  explaining the incident from mahAbhAratha yudhdham (battle). When
+  arjuna once desired to acquire a weapon from a dhEvathA (Siva) and set
+  out to ask for that, krishNa mercifully told him to reduce his
+  troubles “You place those flowers at my lotus feet and you will
+  succeed”. arjuna followed krishNa’s words and did the same. In the
+  night, Siva appears in arjuna’s dream beholding those same flowers in
+  his head and bestows the weapons to arjuna. pUndhAmam means both
+  pUmAlai (flower garland) and azhagiya mAlai (beautiful garland).
+- *avaiyE* – they were not other flowers of the same kind \[they were
+  the same flowers\].
+- *sivan mudi mEl thAn kaNdu* – Not on the side, but he saw them
+  directly on Siva’s head.
+- *thAn kaNdu* – Not heard from some trustworthy person, not seen in
+  some scriptures such as Sruthi or smruthi, he himself saw that. He saw
+  it so that he can remember it clearly.
+- *pArththan* … – arjuna, who did not get confused about krishNa’s
+  supremacy even though he assumed the role of the charioteer. As said
+  in gIthA bhAshyam by
+  [emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) “*sa
+  thu pArthO mahAmanA:*” (that most intelligent arjuna), the wisest
+  arjuna analysed and established the supremacy of krishNa and worshiped
+  him as in [bhagavath gIthA](http://githa.koyil.org) 11.40 “*nama:
+  purasthAdhatha prushtathasthE*” (I worship in front of you and behind
+  you).
+- *paim thuzhAyAn perumai* – The supremacy of sarvESvara is highlighted
+  by his wearing fresh/green thiruthuzhAy (thuLasi) garlands; is that
+  needed to be analysed by any less-intelligent people now?
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०९ अमरर् तॊऴुप्पडुवानै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०६५ - ०९</summary>
 
 अमरर् तॊऴप्पडु वाऩै  
@@ -212,5 +211,128 @@ His glory great, moving round in ecstasy, leaping and dancing.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 It is a great pity that the ‘Kevalas’ who develop their psychic powers and feel themselves on a par with the Supreme Lord in the final state of liberation, get lost in self-enjoyment, totally oblivious of the infinitely superior bliss of Divine Service perennially enjoyed by the ‘*Amarars*’, the immortals, in the Yonder heaven. Leaving these unfortunate souls severely alone, the Āḻvār says it is the duty of all the others to deeply meditate upon the Lord’s auspicious traits, with selfless dedication, and sing His great glory all over the place, going about leaping and dancing.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In ninth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) condemns those who are situated in kaivalya purushArtha nishtA (seeking self realization/enjoyment eternally ignoring service to bhagavAn) and requests all others to enjoy bhagavAn’s qualities with great love which he identifies as the purushArtham (true goal).
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, AzhwAr tells those who are not bhakthi yOga nishtars who are deeply attached to bhagavAn who is the lord of spiritual and material realms, “you look at them (bhakthi yOga nishtars) and follow what they do – this is to be done” \[[vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/) differs from other commentators in this pAsuram\].
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Ninth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) tells kavailya purushArtha nishtar “Instead of attaining bhagavAn who is with many auspicious qualities such as Seela (simplicity) etc, you are holding on to AthmAnubhavam (self enjoyment) which is similar to firefly” and condemns them, and tells the others “Instead of considering matters outside [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) as goal, you meditate upon bhagavAn’s qualities and blissfully sing and dance. This is the duty”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+amarar – for nithyasUris  
+thozhap paduvAnai – being perfectly enjoyable  
+anaiththu ulagukkum – for all worlds  
+pirAnai – sarvESvara who is the lord  
+amara – firmly  
+manaththinuL – in the mind  
+yOgu – through yOga  
+puNarndhu – filled  
+avan thannOdu onRAga – to attain parama sAmyApaththi (supreme equality to him \[in eight qualities\])  
+amara thuNiya vallArgaL – those bhakthas who are able to have firm faith  
+ozhiya – instead  
+allAdhavar ellAm – those who others who have not acquired (bhakthi caused by such yOga)  
+amara – to be situated in this  
+ninaindhu – thinking  
+ezhundhu – pursuing it  
+Adi alaRRuvadhE – (like them) dancing and blabbering  
+karumam – is to be done
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+bhakthas are able to have firm faith on sarvESvara who is the lord for all worlds and who is being perfectly enjoyable for nithyasUris, to have him in their minds, have their heart filled with him through yOga, and are thus able to attain parama sAmyApaththi (supreme equality to him \[in eight qualities\]); For those who are unlike those bhakthas, the others (who have not acquired (bhakthi caused by such yOga), should be situated in this thinking about him, pursuing (like them) dancing and blabbering. This is to be done.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *amarar thozhap paduvAnai* – Being worshipped by nithyasUris who are
+  greater than brahmA rudhra et al.
+- *anaiththulagukkum pirAnai * – sarvalOkESvara (lord of all worlds).
+- *amara manaththinuL yOgu puNarndhu* – Performing yOgAbhyAsam
+  \[practice of ashtAngayOga – eight limbed yOga – yama, niyama, Asana,
+  prANAyAma, prathyAhAra, dhAraNa, dhyAna, samAdhi\] deeply to have him
+  firmly seated in the mind/heart.
+- *avan thannOdu onRAga amarath thuNiya vallArgaL ozhiya* – Other than
+  those inferior persons who consider their own self to be equal to
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
+  during the final moments (before liberation), Does “*onRAga*” (union,
+  being one) indicate equality? krishNa explained the union in SrI
+  bhagavath gIthA 6.31 “*sarvabhUthasthitham yO mAm
+  bhajathyEkathvamAsthitha:*” (One who worships me who is all pervading,
+  in union) and when the same principle was repeated again \[by
+  arjuna\], it was said to be in equanimous state in SrI bhagavath gIthA
+  6.33 as “*yO’yam yOgasthvayA prOktha: sAmyEna madhusUdhana:*”
+  (madhusUdhana! that yOga which was explained by you as being in an
+  equanimous state). Thus, other than those who are bold enough to
+  consider
+  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  to be as pure as
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
+  during the final moments. Can we consider these to be vilakshaNa
+  adhikAris (bhakthi yOga nishtar) and “*allAdhavar ellAm*” (all others)
+  to be “those who are not qualified to engage in bhakthi yOga, you
+  think about him, sing and dance”? No, that cannot be done. That is
+  because, the current context is as explained previously in 5th pAsuram
+  “*Odhi uNarndhavar munnA*“, it is said that “those who are indifferent
+  after hearing the glories of
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
+  however great may be their birth or activities, they are inferior, not
+  even considered to be existing” and “even if they are inferior by
+  their birth or activities, if they become emotional hearing the
+  glories of bhagavAn, they are said to be ‘*muzhudhuNar nIrmaiyinAr*‘
+  (having the nature of omniscience)” in 6th pAsuram glorifying these
+  persons and condemning those persons as in 5th pAsuram “*en savippAr
+  manisarE*” (what worth is their chanting); in this context, we should
+  consider the meaning to be “those who surrender to
+  [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  and yet leave him after getting insignificant result \[AthmAnubhavam –
+  self enjoyment\], are considered as not worthy of existing” itself.
+- *allAdhavar ellAm* – Others who are different from those inferior
+  persons who meditate upon their own self and hold back their heart
+  from getting attached to
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  who is with auspicious qualities.
+- *amara ninaindhu ezhundhAdi* – Being ananya prayOjana (focussed
+  exclusively on serving
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)),
+  meditating upon him firmly, out of the bliss acquired from such
+  meditation, dance and praise him in a disorderly manner – this is to
+  be done.
+</details>
 </details>
 </details>

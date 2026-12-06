@@ -1,7 +1,6 @@
 +++
 title = "०४ शॆय् हिन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२९१ - ०४</summary>
 
 सॆय्गिऩ्ऱ किदियॆल्लाम् याऩे ऎऩ्ऩुम्  
@@ -176,5 +175,125 @@ GOP
 ता॥ ई पृथ्वियन्नु रक्षिसुववनू नाने ऎन्दू, (गोवर्धन) पर्वतवन्नु ऎत्तिदवनू नाने ऎन्दू, राक्षसरन्नॆल्ला ध्वंसमाडि दवनू नाने ऎन्दू, आ ऐदुमन्दिपाण्डवरिगॆ उपायगळन्नु तोरिसि रक्षिसिदवनू नाने ऎन्दू, समुद्रवधनवम्माडि सङ्कल्प सिद्धियं पडॆदवनू नाने ऎन्दू ई नन्न मगळु हेळुत्ताळॆ. समुद्रवर्ण नाद स्वामियु इवळन्नु आवेशिसि इरबहुदष्टॆ ! ई नन्न मगळ प्रकारगळन्नु निमगॆ एनॆन्दु वर्णिसलि ? 
 568 
 पञ्चम शतक.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fourth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says “My daughter is saying that all actions/rituals etc are at her disposal”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+seyginRa – being performed  
+kidhi – (present) karma/kriyA (actions)  
+ellAm – all  
+yAnE – at my disposal  
+ennum – she said;  
+seyvAn – to be performed  
+ninRanagaLum – actions that are waiting (in future)  
+yAnE – at my disposal  
+ennum – she said;  
+mun – previously  
+seydhu – performed  
+iRandhavum – actions that were completed (in the past)  
+yAnE – at my disposal  
+ennum – she said;  
+seygai – for these actions  
+payan – results  
+uNbEnum – enjoyer  
+yAnE – I am  
+ennum – she said;  
+seyvArgaLai – for the performers of these actions  
+seyvEnum – creator  
+yAnE – I am  
+ennum – she said;
+
+(this)  
+seyya – reddish  
+kamalam – lotus like  
+kaNNan – [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) having eyes  
+ERak kolO – is it due to his entering her?  
+seyya – you who are honest/straightforward  
+ulagaththIrkku – for the worldly people  
+seyya – reddish  
+kani – fruit like  
+vAy – having lips  
+iLam – young  
+mAn – doe  
+thiRaththu – in her matter  
+ivai – these  
+en – what  
+sollugEn – shall I say?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+My daughter said “all karma/kriyA (actions) which are being performed are at my disposal”; she said “all actions which are waiting to be performed are at my disposal”; she said “all actions which  were previously performed and completed are at my disposal”; she said “I am the enjoyer of the results of these actions”; she said “I am the creator of the performers of these actions”; is this due to [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is having reddish lotus like eyes entering her? What shall I say to you who are honest/straightforward worldly people in the matter of my young doe like daughter who is having reddish fruit like lips?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *seyginRa kidhi* … – She is saying that all actions which are being
+  performed in the present, waiting to be performed in future and
+  completed in the past, are all at my disposal.
+- *seygaip payan uNbEnum* … – She said as in SrI bhagavath gIthA 10.25
+  “*aham hi sarva yagyAnAm bhOkthA cha*” (I am the enjoyer of all
+  sacrifices). She said that the enjoyers of the results of actions are
+  at my disposal. Alternatively she is saying that both the actions and
+  the enjoyer of the results of such actions are at my disposal.
+- *seyvArgaLai* … – She said that I am the one who facilitates the
+  performers of actions and will make them perform those actions.
+  Alternative explanation – she said that I am the one who makes them
+  perform these actions and surrender unto me.
+- *seyya kamalak kaNNan* … – She transformed from being “*asithEkshaNA*”
+  (one with black eyes) to be “*puNdarikAksha*” (lotus like red eyes).
+  She transformed from being “*maiya kaNNAL*” (black eyed) to be “*seyya
+  kOlath thadam kaNNan*” (one with beautiful big reddish eyes).
+- *seyya ulagaththIrkku* – Instead of knowing whether it can be
+  explained or not, you keep requesting me to tell about her – what
+  shall I say to you?
+- *seyya kani vAy …* – Due to her enactment of
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
+  as during the time of samSlEsham (union), her lips are red; what shall
+  I say about my daughter who is emotionally charged and very young?
+  While the lips become pale during separation, they are red due to her
+  sustenance by enactment. \[What shall I say about \] the matters
+  relating to my daughter who is having reddish lips and is resembling a
+  very young deer.
+</details>
 </details>
 </details>

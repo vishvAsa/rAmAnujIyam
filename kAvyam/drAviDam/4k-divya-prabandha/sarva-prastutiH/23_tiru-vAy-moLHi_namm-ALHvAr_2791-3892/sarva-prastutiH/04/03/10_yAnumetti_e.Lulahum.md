@@ -1,7 +1,6 @@
 +++
 title = "१० यानुमेत्ति एऴुलहुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१५४ - १०</summary>
 
 याऩुम् एत्ति एऴुलगुम्  
@@ -218,5 +217,112 @@ Milk and candy, subsist do I, lauding my nectarean Lord.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār, blest by the Lord with divine knowledge, full and complete, sings His praise, all the worlds without distinction of high and low, knowledgeable or otherwise, extol Him and then, the Omniscient, Omnipotent Lord Himself follows suit. And yet, all of them, put together cannot exhaust His glory, even if they sang His praise for ages, notwithstanding the involvement of the Loṛd Himself in this project, because His glory is limitless. The Āḻvār, deeply conscious of the felicities showered on him by the Lord, goes on singing the glory of the Lord, sweet unto him like all things delicious put together; otherwise he just cannot subsist.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In tenth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I glorify [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), who has praNayithva (love) which cannot be fully glorified by me or the whole world or emperumAn himself, out of great attachment to sustain myself”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+yAnum – I (who was fully blessed by him with faultless knowledge and devotion)  
+Eththi – glorify  
+muRRum – without distinction between ignorant and wise  
+Ezhulagum – all the worlds  
+Eththi – glorify  
+pinnaiyum – further more  
+thAnum – he himself (who is sarvagya (omniscient) and bestows knowledge to everyone)  
+Eththilum – even if glorifies  
+thannai – him (who is incomprehensible)  
+Eththa Eththa – repeatedly glorify (without repeating the same aspect)  
+engu – where (How)  
+eydhum – can we complete?
+
+(Still, I glorify him, because)  
+thEnum – honey  
+pAlum – milk  
+kannalum – sugar  
+amudhumAgi – like nectar  
+thiththippa – relishable/sweet (in all manners)  
+em – one who bestowed me such enjoyment \[of him\]  
+pirAnaiyE – great benefactor only  
+yAn – I  
+uyvAn – for my uplifting  
+yAnum – I too  
+EththinEn – glorified
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Even if I glorify emperumAn, even if all the \[residents of the\] worlds irrespective of ignorant or wise ones glorify him, and furthermore if he himself glorifies him repeatedly, how can we complete \[glorifying him\]? Still, I too glorified [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is great benefactor and is relishable/sweet like honey, milk, sugar and nectar, for my uplifting.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *yAnum Eththi* –  I, who was blessed by
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  with pristine knowledge and devotion, glorifying
+- *Ezhulagum muRRum Eththi* – Everyone irrespective of having or not
+  having distinguished knowledge, glorifying.
+- *pinnaiyum thAnum Eththilum …* – Being svathassarvagya (naturally
+  omniscient), sarvaSakthi (omnipotent) to complete any task he
+  commenced, glorifying. Even if all such persons glorify him at once,
+  the glorified aspects remain small and the remaining aspects to be
+  glorified remain large. There is no distinction between anyaparar
+  (those who are devoted
+  to [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  and other matters also), ananyaparar (those who are exclusively
+  devoted to bhagavAn), those who have limited knowledge and those who
+  have unlimited knowledge, when it comes to seeing the boundary of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  qualities.
+
+When asked “But, why are you engaged in glorifying him?”,
+
+- *thEnum pAlum* … – I glorified him due to the sweet nature of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as
+  said in “*sarvarasa:*” (the source of all taste), and due to emperumAn
+  being the benefactor of manifesting his love towards me and making me
+  engage in glorifying him.
+
+When asked “Just because he is sweet and the benefactor, are you capable of glorifying him?”,
+
+- *yAn uyvAnE* – If I don’t glorify him, how can I survive?
+</details>
 </details>
 </details>

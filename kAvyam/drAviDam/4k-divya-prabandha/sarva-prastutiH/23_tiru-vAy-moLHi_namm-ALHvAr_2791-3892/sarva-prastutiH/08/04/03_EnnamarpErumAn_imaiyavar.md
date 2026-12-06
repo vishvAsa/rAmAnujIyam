@@ -1,7 +1,6 @@
 +++
 title = "०३ ऎन्नमर्पॆरुमान् इमैयवर्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५९८ - ०३</summary>
 
 ऎन्नमर्पॆरुमान् इमैयवर् पॆरुमान् इरुनिलमिडन्दवॆम्बॆरुमान्  
@@ -171,5 +170,122 @@ Of Tiruccheṅkuṉṟūr Tirucciṟṟāṟu, the beaming jewel of the south.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Lord is the Master of the exalted Celestials and that proclaims His Supremacy; but then, He is also the Master of the Āḻvār, the lowliest of the lowly and this brings out His amazing simplicity. The Lord could enlist the Āḻvār as His vassal, by revealing unto him His great prowess as the Sustainer and Redeemer of the universe, during and after the deluge, respectively; the Āḻvār, therefore, seeks refuge at His feet and his mind cannot turn towards any one else.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the third pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I don’t have even in my mind any other refuge than the divine feet of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is mercifully standing in thiruchchengunRUr after mercifully rescuing earth from the ocean of deluge”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+imaiyavar – for nithyasUris  
+perumAn – like being the lord  
+en – for me  
+amar perumAn – being the matching lord  
+iru nilam – the great earth  
+idandha – one who dug out and lifted up (to not get caught in the danger of deluge)  
+emperumAn – being my lord
+
+(similarly)  
+munnai – ancient \[since time immemorial\]  
+val – strong  
+vinaigaL – sins  
+muzhudhu – all  
+udan – at once  
+mALa – to be destroyed  
+ennai – me  
+ALginRa – mercifully accepting my service  
+emperumAn – being the one who has greatness  
+then thisaikku – for southern direction  
+aNi – as decoration  
+koL – considered  
+thiruchchengunRUril – in thiruchchengunRUr  
+thiruchchiRRARRangarai – on the banks of thiruchchiRRARu  
+mIpAl – on the western direction  
+ninRa – in the beauty of standing posture  
+emperumAn – one who enslaved me, his  
+adi – divine feet  
+allAl – other than  
+enakku – my  
+ninaippilum – even while thinking  
+piRidhu – anything else  
+saraNam – refuge  
+illai – not there
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is my matching lord just as he remains the lord of nithyasUris, dug out and lifted the great earth, having greatness of mercifully accepting my service to at once destroy the ancient, strong sins of mine; he is having a beautiful standing posture in the western direction on the banks of thiruchchiRRARu in thiruchchengunRUr which is considered as a decoration for the southern direction, using which he enslaved me; other than such emperumAn’s divine feet, even while thinking, I have no other refuge.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *en amar perumAn imaiyavar perumAn* – He is being the lord of
+  nithysUris and my matching lord. One who eliminated my fear and
+  conducted my servitude by manifesting how nithyasUris are caring for
+  him.
+- *iru nilam …* – One who manifested his ability in protecting the great
+  earth which was consumed by deluge, and enslaved me.
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
+  that
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  manifested his act of rescuing the earth to highlight that everyone is
+  under his protection, and eradicated AzhwAr’s fear.
+- *munnai …* – The lord who eradicated the ancient, strong sins with
+  their impressions and enslaved me.
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
+  that
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  manifested his beauty, valour etc and enslaved him by eradicating all
+  the fears he previously had. Here valvinai indicates “great loving
+  devotion” since that was the factor which caused AzhwAr to fear
+  thinking “what will happen to emperumAn who is omnipotent?”.
+- *then thisai …* – The abode which is the decoration for the southern
+  direction which was despised by Aryas (great personalities) \[due to
+  this region being infested with atheism even back in olden days\].
+- *mIpAl ninRa emperumAn* – His presence in the western direction is a
+  cause for greatness as per
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) and the
+  reason for the eradication of fear for him. His supremacy is depending
+  on the direction \[being the lord of paramapadham, the higher world,
+  highlights his supremacy\].
+- *adi …* – Even in my thoughts, there is nothing other than his divine
+  feet, which will be considered as refuge.
+</details>
 </details>
 </details>

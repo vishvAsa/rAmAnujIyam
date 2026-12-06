@@ -280,4 +280,117 @@ Azhi maDa ne'njE! uDal Azhip piRappu, vIDu uyir mudalA muRRumAi, Azhi nIrk kaDal
 
 svAmi DeSikan describes the aspect of kshamA that is reflected in this pASuram through the words "sva-rakshA avahita-tamatayA". avahita - gavanam uLLa - One who is intent on; avahita taman - One who is the best among those who is always intent on protecting all that is His, which includes all the cetana-s and acetana-s in al the worlds (avahitan, avahita taran, avahita taman - the best). AzhvAr's words that refer to this attribute of BhagavAn are "kaDal Azhi nIr tORRi, adanuLLE kaN vaLarum aDal Azhi ammAn". SrI Ve'nkaTeSAcArya explains svAmi DeSikan's words as: "tirup pARk kaDalilE loka rakshaNattilE avahitanAik koNDu kaN vaLarndu aruLugaiyAlum". One is repeatedly reminded of AzhvAr's pASuram "kAkkum iyalvinan kaNNa perumAn (tiruvAimozhi 2.2.9). SrI PBA explains svAmi DeSikan's words here as "tannuDaiyavargaLin rakshaNattilE migavum jAgarUkan" - One who is ever watchful in the protection of His property - which is the universe of all that exists, has existed, and will ever exist.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the tenth pAsuram – Looking at her mind which is restless on contemplating the servitude towards [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) which was discussed in previous pAsuram, [parAngusa nAyagi](http://acharyas.koyil.org/index.php/nammazhwar/) requests her mind “you sustain me until [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is informed about our state and fulfils our desire”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, she affirms her desires through her mind which goes out of its own volition to kshIrAbdhinAthan ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in milk-ocean which is in the material realm) who is close-by in comparison to paramapadhanAthan ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in parampadham which is in the spiritual realm).
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+Similar to [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Tenth pAsuram – Some say that “leaving aside other messengers, [parAngusa nAyagi](http://acharyas.koyil.org/index.php/nammazhwar/) is sending her own mind as messenger”. In such case “vidal” means “hold on to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)“. 
+Instead, another explanation is given – In the previous pAsuram, after inherent servitude towards him is identified in “*vaikkavE vagukkinRu*“, just like a calf that would run towards its mother’s udder, [parAngusa nAyagi](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mind restlessly starts moving towards [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) giving up on the body; at that time, [parAngusa nAyagi](http://acharyas.koyil.org/index.php/nammazhwar/) says “don’t leave me until our desire is fulfilled”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Azhi – deep  
+mada nenjE – Oh (my) humble mind!  
+udal – in body  
+Azhi – in the form of a chakram (disc/cyclic)  
+piRappu – the material realm which is the abode of birth after birth  
+vIdu – mOksham (liberation) which is being relieved from previously explained cycle of birth  
+uyir – AthmA which is the enjoyer of bhOgam (in material realm) and mOksham (in spiritual realm)  
+mudhalAy – being the controller of AthmA etc  
+muRRumAy – being the prakAri (substratum) for the protection of everything  
+Azhi nIr – deep water  
+kadal – in the kshIrArNavam (milk ocean)  
+thORRi – being visible  
+adhanuLLE – inside that  
+kaN vaLarum – lying down  
+adal – being war-ready (towards the enemies of the devotees)  
+Azhi – chakkaraththAzhwAr’s  
+ammAnai – master  
+kaNdakkAl – on seeing him  
+idhu – (present) suffering  
+solli – informing (him)  
+vinaiyOm – us who are having sins (that is the cause for this separation)  
+onRAmaLavu – until I become united (with him)  
+vidal – don’t leave
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh my deep mind! When you see the master ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)) of the war-ready chakkaraththAzhwAr, who is lying down in the milk ocean, who is the controller of AthmAs who take birth in this cycle of samsAram to be free from the cycle, and who has become the different forms etc., tell him about my present suffering due to my sins and don’t leave him until I become united with him.
+
+From this, it is understood that gataka (AchArya) is very intimate/confidential (like one’s own mind) to the sishya.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+Similar to [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *udal Azhip piRappu vIdu –* AthmA acquiring different bodies through
+  repeated births – to attain the purushArththams (goals) such as
+  mOksham etc. Cyclic births – the beginning and end is unknown. Azhi is
+  also explained as ocean – very deep and countless births. vIdu –
+  mOksham (liberation). It is said like this since the goal of creation
+  (by
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)) is
+  to facilitate the jIvAthmAs towards mOksham.
+- *vIduyir* – another explanation starting with *vIdu*. *vIdu* (house) –
+  sarIram. AtmAs residing in the bodies.
+- *Ay* – become. As explained in thaiththirya upanishath “*bahu syAm*”
+  (let me become many) – it is the transformation of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  own body \[chith and achith – from sUkshma (subtle) state to sthUla
+  (gross) state\].
+- *kadal Azhi nIr thORRi* – creating the single huge deep ocean (water
+  body) and lying down there to perform creation etc.
+- *adal Azhi ammAnai* – To protect the ones who are created by him from
+  their predators, he is lying down alert with his hands holding on to
+  the chakram.
+- *kaNdakkAl* – on seeing him – You will be fortunate to attain the goal
+  (of seeing him) before I do.
+- *idhu solli* – Tell him “*vaikkavE vagukkiNru*” (created to serve
+  you). Ask him “Is it not the goal of creation/birth to perform
+  kainkaryam to you?” as mentioned in srI vishNu dharmam “*vichithrA
+  dhEhasampaththir ISwarAya nivEdhithum \| pUrvamEva kruthA brahman
+  hasthapAdhAdhisamyuthA \|\|*” (Oh brAhmaNa! To offer oneself and other
+  materials, AthmA previously got connected to the amazing body with
+  hands and legs).
+- *Azhi mada nenjE* – knowledgeable, humble mind. It is also explained
+  as ignorant mind.
+- *vinaiyOm onRAm aLavum vidal* – While the whole purpose of creation is
+  to reach him and perform kainkaryam to him, I am being separated due
+  to my sins; you have to hold on to him until I reach him.
+</details>
+</details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०२ पॆय् वळैक्कैहळैक्कूप्पि"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१५७ - ०२</summary>
 
 पॆय्वळैक् कैगळैक् कूप्पिप्  
@@ -230,5 +229,154 @@ In her languishing eyes, the word Nāraṇaṉ, she always utters.
 It is because Parāṅkuśa Nāyakī keeps meditating on her Lord of oceanic hue that the bangles could be sustained on her wrists, despite her separation from her beloved. It is now night and nothing is visible. The pensive Nāyakī with joined palms, however, hears the roaring noise of the oceanic waves and instantly envisions her Lord of oceanic hue, with her mind’s eye, and says, it is the place where her Lord reposes. It could also be that she was recalling Śrī Rāma languishing before the ocean, without food, in order to get at Sītā.
 
 And now, the Sun has risen and there is the visible Sun, unlike the ocean which she could only muse upon the previous night, without actually seeing it. The Sun reminds the Nāyakī of the conjunction of the Lord and Lakṣmī, like unto the combination of the gem and its lustre. Did not Sitā tell Rāvaṇa that she was but the sheen of Rāma, the Sun and that she could not be separated from Śrī Rāma? Śrī Rāma also echoed the same sentiment, later on. The Nāyakī is too feeble to mouth the word ‘Nārāyaṇaṉ’, in full and merely mutters the incomplete word ‘Nāraṇaṉ’.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In second pAsuram – the mother says “I cannot understand the actions of my daughter ([parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)) who has a divine form”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, the mother says “She sees the ocean and sun which are related to him ([bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)) and becomes weak”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+pey – adorned (after slipping many times)  
+vaLai – with bangles  
+kaigaLai – hands  
+kUppi – performing anjali (joined palms)
+
+(looking at the noisy ocean in front of her)  
+pirAn – benefactor (for dhEvas who surrendered unto him)  
+kidakkum – resting (to befriend me)  
+kadal – ocean  
+ennum – says;
+
+(appearing at the cessation of night)  
+seyyadhu – with reddish light  
+Or – unique  
+gyAiRRai – Adhithya (Sun)  
+kAtti – pointing with hands  
+sirIdharan – as said in “*vidhyAsahAyavantham mAmAdhyastham sanAthanam*“, one who is worshipped along with periya pirAttiyAr  
+mUrththi – form  
+Idhu – this  
+ennum – says;  
+naiyum –  becomes weak (since she was unable to approach and enjoy [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is SaraNya (refuge) and upAsya (worshippable))
+
+(Due to such weakness)  
+kaNNIr – tears  
+malga – flowing  
+ninRu – stays  
+nAraNan – nArAyaNa (who is with natural relationship towards us)  
+ennum – says;  
+annE – Oh mother!  
+en – my  
+dheyva uruvil – having a divine spiritual form which is similar to that of the nithyasUris  
+siRu – childish  
+mAn – at youthful stage like a doe  
+seyginRadhu – actions  
+onRu – any  
+aRiyEn – don’t understand
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Performing anjali with hands adorned with bangles, looking at the noisy ocean, she says “this is the ocean where the benefactor is resting”; pointing with the hands at the unique sun with reddish light, she says “this is the form of the one who is worshipped along with periya pirAttiyAr”; she becomes weak (since she was unable to approach and enjoy [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is SaraNya (refuge) and upAsya (worshippable)); she stays with tears flowing and says “nArAyaNa”; Oh mother! I don’t understand any of the actions of my daughter who is having  a divine spiritual form which is similar to that of the nithyasUris and is at a youthful stage like a doe.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *pey vaLaik kaigaLaik kUppi* – One who is having the form that is
+  worshippable even by
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
+  worshipped him herself. She adorned the bangles in her hands to be
+  worshipped by him \[i.e., she would not normally have bangles in her
+  hands while in separation\]. When she said “*kadalvaNNan*“, those
+  bangles which were still falling, other than ones which had already
+  fallen, remained \[as she heard the name and gained strength\]. She is
+  suffering despite having brahmAsthram (the bangles, the ultimate
+  weapon) in her hands. Like a brave soldier had fallen with his
+  valorous anklet, she has fallen with her bangles.
+
+When she was lying like this, she heard the noise of the ocean.
+
+- *pirAn kidakkum kadal ennum* – She is saying
+  “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  became great benefactor as he descended into the near-by ocean since
+  had he just stayed in thiruppARkadal (milk ocean) he cannot arrive
+  quickly to help eliminate my sorrow”.
+
+In this manner, she spends the night listening to the noise of the ocean and in the morning sees the arrival of sun.
+
+- *seyya* … – In the morning, seeing the sun, she says “this is
+  SrIdhara’s form”. For her to become bewildered, there was no need for
+  similarity in all aspects, but just a small similarity is sufficient.
+  When she saw the “prabhA and prabhAvAn” (sun’s rays and sun), she is
+  reminded about the togetherness of [SrI
+  mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) and
+  [SrIman
+  nArAyaNan](http://acharyas.koyil.org/index.php/sriman-narayanan/); SrI
+  rAmAyaNam sundhara kANdam 21.15 “*bhAskarENa prabhAyathA*” (sIthA says
+  – Like the sun’s rays which never get separated from the sun, I never
+  get separated from SrI rAma).
+- *naiyum* – She became weak like a hungry child in front of the parents
+  (mother and father) together. She became weak thinking “When
+  purushakAra bhUthA (pirAtti who recommends our situation to perumAL)
+  is with him and still not having fulfilled my desire, who will do
+  purushakAram for me?”.
+- *kaNNIr malga ninRu* – Due to the weakness, her eyes became flooded
+  with tears.
+- *nAraNan ennum* – Not having strength to say “*SrIman nArAyaNan*” like
+  one would cry out “*ammE*“, washing her hands with the \[overflowing\]
+  tears \[When performing vaidhika activities, one will wash the hands
+  and then perform the act, similarly, she is doing that\] and called
+  out “*nArAyaNa*“.
+- *annE* – Like saying “*maithrEya!*“, she is looking for a support for
+  her.
+- *en dheyva uruvil* – Meditating upon sadhruSa padhArthams (similar
+  objects) and sambandhi padhArthams (related objects), she acquired the
+  radiance of nithyasUris \[eternally free souls\] who eternally enjoy
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/);
+
+but there is a difference between her and them,
+
+- *siRumAn* – \[Unlike my daughter who is a very young child\] they are
+  ancient as said in yajur vEdham achchithram “*purANA:*” and
+  thiruviruththam 2 “*viNNAttavar mUdhUvar*” (those elderly residents of
+  paramapadham).
+- *seyginRadhu onRaRiyEnE* – I am unable to understand what she is
+  starting and what she is ending.
+</details>
 </details>
 </details>

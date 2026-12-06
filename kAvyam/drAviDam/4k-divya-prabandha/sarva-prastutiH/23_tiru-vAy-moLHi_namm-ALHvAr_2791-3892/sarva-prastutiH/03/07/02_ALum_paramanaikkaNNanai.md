@@ -1,7 +1,6 @@
 +++
 title = "०२ आळुम् परमनैक्कण्णनै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०८० - ०२</summary>
 
 आळुम् परमऩैक् कण्णऩै आऴिप् पिराऩ्ऱऩ्ऩै,  
@@ -226,5 +225,207 @@ With peerless shoulders four, the reigning Chief.
 ‘*Joined legs*’ indicate immobility, ‘*ananyagatitva*’, or non-dependence on others—‘nowhere else to go’, in plain language.
 
 ‘*Joined palms*’ devote ‘*Ākiñcanya*’ or absence of any merit in the supplicant, attracting the Lord’s grace; in other words, it is only the Lord’s ‘*nirhetuka kṛpā*’, spontaneous or gratuitous grace that can deliver the goods.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In second pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “SrIvaishNavas who are fascinated by the beauty of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s divine body parts, are my lords”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ALum paramanai – being the one who has the superior qualities such as Seelam (disposition) etc to enslave (his devotees)  
+kaNNanai – being the one who has simplicity in his incarnations which reveal that  
+Azhip pirAn thannai – (to protect his devotees, even in his incarnations) being the one who has the sudharSana chakra (disc)
+
+(Further, as a shade for his devotees to take shelter,)  
+Or – unparalleled  
+nAngu thOLum udai – being the one with four shoulders  
+thU – enjoyable (for them)  
+maNi – distinguished like a blue gem stone (which can be tied in one’s cloth and controlled)  
+vaNNan – being the one with the form  
+emmAn thannai – my lord who enslaved me (by manifesting such form)  
+thadam thALum kaiyum kUppi – folding their hands and legs revealing their submissive nature  
+paNiyum avar kaNdIr – those who offer their obeisances  
+nALum – forever  
+piRappidai thOru – in many births to come  
+emmai AL udai – those who have me as their servant  
+nAdhar – nAthabhUthar (lord)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is the one who has the superior qualities such as Seelam (disposition) etc to enslave (his devotees); who has simplicity in his incarnations which reveal such qualities; who has the sudharSana chakra (disc) (to protect his devotees, even in his incarnations); (further, as a shade for his devotees to take shelter,) he is the one with four unparalleled shoulders; is the one with the form which is distinguished like a blue gem stone (which can be tied in one’s cloth and controlled); is my lord who enslaved me (by manifesting such form). Those who offer their obeisances folding their hands and legs revealing their submissive nature towards emperumAn, are my lords who would have me as their servant forever in many births to come.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *ALum paramanai* – \[Why is
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) saying
+  “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  paraman” here after saying “bhAgavathas are paramar” in previous
+  pAsuram?\] emperumAn is of the nature that even if we are attached to
+  bhAgavathas ignoring him, he would rule us by engaging us in the
+  service of bhAgavathas as desired by us; \[Is he surely of that
+  nature?\] He is as said in amalanAdhipirAn 1st pAsuram “*adiyArkku
+  ennai Atpaduththa vimalan*” (the pure lord who will engage me in the
+  service of his devotees); AzhwAr is saying that
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  is the cause for such joy \[of being engaged in the service of
+  bhAgavathas since he is the one who facilitated that\]; also, we are
+  attached to bhAgavathas only due to their relationship with him.
+- *kaNNanai* – \[krishNa\] there is no one comparable to him for
+  engaging his devotees in service; he enslaves his devotees by
+  performing the role of messenger for them, riding their chariot as the
+  driver etc. He assumes various incarnations and roams around to
+  enslave the jIvAthmA in his life time by doing as said in
+  [thiruvAimozhi
+  2.7.6](https://divyaprabandham.koyil.org/index.php/2016/05/thiruvaimozhi-2-7-6-madhusudhanai-anri/)
+  “*edhir sUzhal pukku*” (coming from the opposite side to catch the
+  jIvAthmA), and as said in periya thirumozhi 8.9.6 “*anjEl enRu
+  adiyEnai AtkoLLa vallAnai*” (one who can enslave me, eliminating my
+  fears) and periyAzhwAr thirumozhi 1.6.11 “*AtkoLLath thOnRiya Ayar
+  tham kOvinai*” (the leader of the cowherd clan, krishNa, who appeared
+  to enslave me).
+- *Azhip pirAn thannai* – Even while assuming inferior roles, he carries
+  the tool to change day to night, pick up arms after vowing not to do
+  so etc. mahAbhAratham bhIshma parvam – “*sudharSanam
+  chithithamAthramASu thasyAgrahastham svayamArurOha*” (As soon as he
+  thought about him, sudharSana at once seated himself on the hand of
+  krishNa) – sudharaSanAzhwAn will climb on his hand and will destroy
+  the enemies. sudharSana is capable of acting merely based on
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  will.
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  the upakAraka (pirAn – one who performs great favour) by manifesting
+  the divine beautiful combination of his hand and sudharSana chakra for
+  his devotees, eliminating the enemies with that for those who need
+  their enemies to be removed and will let those who want to enjoy the
+  beauty to enjoy the same.
+- *thOLum* … – The shoulders are present to eliminate the enemies as
+  well as to let the devotees enjoy them, so that nothing additional is
+  required. SrI rAmAyaNam kishkinthA kANdam 3.14 “*AyathAScha
+  suvruthAScha  … kimartham …*” (For what reason, your (SrI
+  rAma’s) divine shoulders that are well stretched, well rounded,
+  resembling an iron beam and qualified to be decorated by all
+  ornaments, are not decorated?). This implies
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  does not stop with manifesting divine beauty which is what is expected
+  by the devotees \[but also use the same to destroy their enemies\].
+- *nAngu* – When
+  [bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/) was
+  in thirukkOshtiyUr,
+  [ananthAzhwAn](http://acharyas.koyil.org/index.php/ananthazhwan/)
+  asked him “In paramapadham, does
+  [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  have two hands or four hands?” and bhattar replied “EkAyanar (those
+  who follow dhvaitha philosophy) say ‘he is dhvibhujan (two handed)’
+  and our AchAryas say ‘he is chathurbhujan (four handed)'”;
+  ananthAzhwAn further asked “what is the pramANam (source) for these?”
+  and [bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/)
+  mercifully replied “if he is two-handed he would resemble [periya
+  perumAL](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  (SrIrangam mUlavar); if he is four-handed, he would resemble
+  [namperumAL](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  (SrIrangam uthsavar) \[implying ‘in either case, he is enjoyable’\]”.
+  \[Is there anyone who has seen [periya
+  perumAL](http://acharyas.koyil.org/index.php/sriman-narayanan/) with
+  four hands?\] Unlike us, those who had divine vision
+  \[[thiruppANAzhwAr](http://acharyas.koyil.org/index.php/thiruppanazhwar/)\]
+  saw periya perumAL and glorified him as in amalanAdhipirAn 7
+  “*kaiyinAr surisangu anal AzhiyAr*” (one who is having curved conch
+  and fiery disc \[in additional two hands\]); As krishNa would appear
+  with four hands for the cow-herd girls \[who were dear to him\] and
+  would appear with two hands for kamsa et al who were unfavourable
+  towards him;
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  when appearing as said in [thiruvAimozhi
+  3.5.5](https://divyaprabandham.koyil.org/index.php/2016/09/thiruvaimozhi-3-5-5-sadhu-sanaththai/)
+  “*Adhi am sOdhi uruvai angu vaiththu ingup piRandhu*” (he appeared in
+  this world with the same radiant primordial form as in paramapadham),
+  appeared with four-hands; when vasudhEva requested as in SrI
+  bhAgavatham 5.3 “*… upasamhara*” (Oh lord of nithyasUris who is having
+  conch, disc, and mace, you have taken birth here with this divine
+  form; oh my lord! out of compassion, please conceal this form \[and
+  assume a human form\]), he assumed a human form. nilAththukkuRi
+  pagavar asked
+  [bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/) “Is
+  there any pramANam (authentic evidence) to say that emperumAn is
+  four-handed in paramapadham?” and bhattar replied “Yes, it is
+  highlighted in SrI rAmAyaNam yudhdha kANdam 114.15 ‘*thamasa: paramO
+  dhAthA SankachakragadhAdhara:*‘ (the lord of SrIvaikuNtam which is
+  beyond the material realm is holding Sanka (conch), chakra (disc) and
+  gadhA (mace)), he is the provider”. nilAththukkuRi pagavar becomes
+  stunned with anger on hearing the evidence, bhattar mercifully said
+  “Can’t you accept it even after hearing the pramANam?”.
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  resembles a kalpaka tree branched with four unparalleled shoulders.
+- *thUmaNi* … – To capture certain people, his bodily beauty itself is
+  sufficient and his beautiful shoulders are extravagant. One who
+  enslaved me showing his beautiful form which resembles faultless blue
+  gem. One who has beautiful form that will steal the heart of those
+  whose hearts are already stolen by his devotees. Even they became
+  attached to his devotees seeing his beauty only.
+- *thALum thadak kaiyum kUppi* – To worship such beauty, they would be
+  happy to have well grown legs and hands. Folding the legs means
+  becoming ananyagathi (have no other refuge) and folding the hands
+  means becoming akinchana (having nothing in oneself to offer). Thus,
+  the result of these two is to becoming bhagnAbhimAna (completely free
+  from pride). \[hanuman offering his respects humbly towards sIthA
+  pirAtti while meeting her after SrI rAma’s victory is highlighted as
+  an example for humility\] SrI rAmAyaNam yudhdha kANdam 113.4 \[it is
+  indicated as 116.3\] “*nibhrutha:*” – to have all parts subdued in one
+  part \[being fully silent\]. “*praNatha:*” – fallen down unable to
+  lift oneself up \[being very humble\]. “*prahva:*” – staying there
+  even without thinking that “I am offering obeisances so humbly \[even
+  that could lead to pride\]”.
+- *nALum piRappidai thORu* – In every birth. And in every day of those
+  births.
+- *emmai ALudai nAdharE* – Only in the case of
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
+  he needs to enslave us by manifesting his beauty, qualities etc; but
+  in case of bhAgavathas, they are our lords unconditionally. \[Do we at
+  least not need permission of bhagavAn to become a servitor of his
+  devotees?\] As we are owned by him \[which means we are also owned by
+  his devotees\], one need not get the permission of bhagavAn to become
+  servant of his devotees, oneself need not also be consciously be aware
+  of becoming a servitor. All of these will happen naturally. This is
+  already explained in periyAzhwAr thirumozhi 4.4.10 “*endhammai
+  viRkavum peRuvArgaLE*” (the devotes can even sell me as a commodity).
+</details>
 </details>
 </details>

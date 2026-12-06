@@ -1,7 +1,6 @@
 +++
 title = "०९ तीविनैउळ्ळत्तिन् शार्वल्लवागि"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५६० - ०९</summary>
 
 तीविनैउळ्ळत्तिन् शार्वल्लवागि त्तॆळिविशुम्बेरलुऱ्ऱाल्  
@@ -164,5 +163,102 @@ In that holy centre, circumambulate and worship with joined palms.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār’s desire to reach this pilgrim centre is so great that even the high Heaven recedes to the background. Therefore, his thoughts are wholly centred on whether he would at all be able to reach that centre, stay firmly there and go round the place with great piety. Not only that, he feels that this holy centre is so very enchanting that is is bound to attract even the denizens of Heaven.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the ninth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “If I were to get both SrIvaikuNtam (paramapadham) and thiruvARanviLai, my heart will choose thiruvARanviLai which is desired and reached by the residents of paramapdham itself”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thI – cruel  
+vinai – sins  
+uLLaththin – in the heart  
+sArvu allavAgi – without fitting  
+theLi – having clarity (to cause self realisation)  
+visumbu – supreme sky  
+ERal – to climb/reach  
+uRRAl – even if got  
+en – my  
+sindhanai – heart  
+nAvin uLLum uLLaththuLLum – in mind and speech  
+amaindha – matching  
+thozhilin uLLum – in acts  
+navinRu – with harmony  
+yAvarum – residents of all realms (both spiritual and materialistic)  
+vandhu – come  
+vaNangum – to be worshipped  
+pozhil – having garden (which highlights the enjoyability)  
+thiruvARanviLai – thiruvARanviLai  
+adhanai – that abode itself  
+mEvi – reach  
+valam seydhu – by engaging in favourable acts  
+kai thozha – to worship by joined palms  
+kUdum kol – will it occur?  
+ennum – thinking
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+As the cruel sins no longer fit in the heart, even if I get to reach the supreme sky which has clarity, my heart which is in harmony with the mind, speech and matching acts is thinking to  reach the abode of thiruvARanviLai which is reached and worshipped by residents of all places and which is having garden, and to worship with joined palms by engaging in favourable acts; will it occur?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *thIvinai* … – when asked “You are talking about thiruvARanviLai as
+  the goal due to the shrunk knowledge while being here; when the
+  knowledge expands, you will change paramapadham to be your goal”,
+  AzhwAr says “it is not like that; would you like to hear how I would
+  be when my knowledge expands?”
+- *thI vinai uLLaththin sArvallavAgi* – The previously carried out
+  avidhyA (ignorance), karma (acts), vAsanA (impressions) and ruchi
+  (tastes) stopped touching the AthmA.
+- *theLi visumbu ERal uRRAl* – While setting out to reach thirunAdu
+  (paramapadham).
+- *nAvin uLLum …* – thiruvARanviLai which is eternally, perfectly
+  enjoyable, to be desired by those most wise souls who are present in
+  paramapadham and reach out here with their mind, speech and body.
+- *mEvi …* – I should go and reach that abode of thiruvARanviLai and
+  engage in favourable acts.
+- *kai thozhak kUdum kol ennum en sindhanaiyE* – My heart is not
+  obedient to me, as said in SrI rAmAyaNam uththara kANdam 40.16 “*bhAvO
+  nAnyathra gachchathi*” (hanuman says – my mind will not focus on
+  anyone else).
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०५ कोयिल् कॊण्डान्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६२२ - ०५</summary>
 
 कोयिल् कॊण्डान् तन्तिरुक्कडित्तानत्तै  
@@ -160,5 +159,101 @@ Making it His new habitat.
 \(i\) As already elucidated, Tirukkaṭittāṉam was but the stepping stone, the spring-board whence the Lord could get into the Āḻvār‘s heart. The Lord initially thought of entering the Āḻvār’s heart, all alone, without His retinue and all that. But then, He changed His mind and entered the Alvar’s heart along with that pilgrim centre itself c.f. Periyāḻvār Tirumoḻi V-2-10, where Peryāḻvār says that the Lord resorted unto his body with His entire retinue, the serpent-bed, the Milk-ocean and the Divine Consort and rested on the cool crest of the ocean, to grant him the necessary protection.
 
 \(ii\) The Lord incarnated as Kṛṣṇa, among the cowherds and performed the pot-dance; to get over the resultant fatigue, He released Himself at Tirukkaṭittāṉam and thence shifted to the Āḻvār’s heart, along with that pilgrim centre.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fifth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “due to the great love towards me, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) mercifully entered my heart too, along with being present in thirukkadiththAnam”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kOyil koL – having distinguished tower  
+dheyvam ellAm – nithyasUris  
+thozha – to worship  
+vaigundham – paramapadham (the ultimate destination)  
+kOyil – as abode  
+koNda – one who has
+
+(incarnating for the sake of his devotees)  
+kudak kUththa – (having the heart-captivating activity) of kUdak kUththu (dancing with pots)  
+ammAn – (krishNa, the) swAmy (lord)  
+thirukkadiththAnaththai – thirukkadiththAnam  
+than kOyil – as his distinguished abode  
+koNdAn – accepting it  
+adhanOdum – along with that  
+en – my  
+nenjam – heart too  
+kOyil – as (his) abode  
+koNdAn – accepted
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is in paramapadham where nithyasUris who have distinguished towers worship him, who is the lord having kudak kUththu, accepted thirukkadiththAnam as his distinguished abode; along with that, he accepted my heart too as his abode.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kOyil koNdAn …* – He accepted thirukkadiththAnam as his distinguished
+  abode.
+- *kOyil …* – Thinking “*seruppu vaiththuth thiruvadi thozhuvAraip pOlE
+  Aga oNNAdhu*” (one cannot peacefully worship
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
+  having his / her sandals outside the temple), along with
+  thirukkadiththAnam, he mercifully entered my heart too \[here it
+  implies that emperumAn cannot remain peaceful by just staying in
+  thirukkadiththAnam as he is looking to enter
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s heart
+  mainly\].
+- *kOyil koL …* – Every one of them \[nithyasUris\] will have his/her
+  own abodes/temples – thiruvadi (garudAzhwAr), thiruvananthAzhwAn
+  (AdhiSEsha), sEnai mudhaliyAr (vishvasEnar) and so on; sarvESvara who
+  has SrIvaikuNta as his abode/temple to be worshipped by all of them.
+  Such sarvESvaran incarnated as krishNa and danced with pots; to
+  eliminate that fatigue, he accepted thirukkadiththAnam as his abode;
+  along with that, he accepted my heart as his abode; as said in
+  periyAzhwAr thirumozhi 5.2.10 “*azhagiya pARkadalOdum*” (along with
+  the milk ocean), since his presence in thirukkadiththAnam was to
+  attain me; just as one discards the means after attaining the goal,
+  since
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  attained me by being in that abode, he entered in my heart along with
+  that abode.
+</details>
 </details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०६ पिन्निन्ऱ"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२७१ - ०६</summary>
 
 पिऩ्निऩ्ऱ कादल्नोय् नॆञ्जम् पॆरिदडुमाल्,  
@@ -189,5 +188,148 @@ Comes not; who then can unto my lingering life protection grant?
 प्र॥ र्पिनिन- हिन्दॆ अनुसरिसि बिडदॆ इरुव, कादल्‌- अभिनिवेशवॆम्ब व्याधियु, नॆवन् - मनस्सन्नु, पॆरिदु अधिकवागि, अडु-केशवडिसुत्तिदॆ मर्ण निनु- मुन्दॆ निन्तु, इरा-रात्रियॆम्ब ऊट-कल्पवु कण्पुदय-कण्णु हूतुहोगुवहागॆ, मडिलल ऎल्लवन्नू मरॆसिबिट्टिदॆ. (हीगॆ हिन्दॆमुन्दॆ सह विरोधिगळिन्द नावु पीडितरागिरुवल्लि मन्निन-नित्य सन्निहितवाद, शक्करम् - चक्रवुळ्ळ ऎम् मायवनुम् - नम्म आश्चरगुणचेष्टितगळुळ्ळ स्वामियु, वार्रा-बरुवुदिल्ल आल्-अय्यो !, निन - अवशिष्टवाद, ऎ-नन्न, नीळ्- नित्यवाद, इ आवि-ई आत्मवस्तुवन्नु' इडत्तु - ई दशॆयल्लि, काप्पार् आर्-रक्षिसुववरु यारु ?
 
 ता॥ नन्न अभिनिवेशवॆम्ब व्याधियु नन्नन्नु हिन्दॆ अनुसरिसि बिडदॆ अधिकवागि केशपडिसुत्तिदॆ. रात्रियो मुन्दॆ निन्तु अति दीर्घवागि ऒन्दु कल्पदन्तॆ बॆळॆदु गाढान्यकारदिन्द कण्णु हॊतु होगुवहागॆ ऎल्लवन्नू मरॆसिबिट्टिदॆ. इन्तह दशॆयल्लि चक्रपाणि याद नम्म मायाचेष्टितनु (श्रीकृष्णनु) बरुवुदिल्ल. अय्यो! हीगॆ उळिदु इरुव नन्न ई आत्मवस्तुवन्नु रक्षिसुववरु यारु ?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the sixth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “While I am suffering in separation and the night is on, who will protect me who is unable to die, if [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is the protector does not come?”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “While my love and the night torture me, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who has firm tools for protection has not arrived, who will protect my AthmA?”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+pin – following  
+ninRa – not leaving  
+kAdhal – love  
+nOy – disease  
+nenjam – heart (which is its originating place)  
+perithu – very  
+adum – destroyed;  
+mun – in front  
+ninRu – standing  
+irA – night  
+Uzhi – kalpa (day of brahma, eon)  
+kaN – eye \[vision\]  
+pudhaiya – to cover  
+mUdiRRu – concealed;
+
+(when there are enemies, in front and back)  
+manninRa – present eternally (to eliminate the enemies of devotees)  
+chakkaram – being the one with divine \[sudharSana\] chakra (disc)  
+em mAyavanum – krishNa who made himself as our wealth by manifesting his amazing qualities  
+vArAn – has not come;  
+ninRa – that which is not weakened even after experiencing sorrows eternally  
+en – my  
+nIL – eternal  
+i – this  
+Avi – AthmA (soul)  
+ivvidaththu – in this situation  
+kAppAr – protector  
+Ar – who?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The love disease is following without leaving me and is destroying the heart; the night which is like a kalpa, is standing in front of me to conceal my vision by covering my eye; krishNa who made himself as our wealth by manifesting his amazing qualities, who is eternally with divine chakra, has not come; in this situation who is the protector for this eternal AthmA which is not weakened even after experiencing sorrows eternally.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *pin ninRa kAdhal nOy* – The love disease which follows everywhere and
+  tortures. There is no shade where one can take shelter and rest \[it
+  follows everywhere\].
+- *nenjam peridhadumAl* – It is severely tormenting the heart. \[Why is
+  the heart instead of body mentioned to be tormented by the disease
+  first?\] Fire will first burn the internals and then burn the
+  externals \[in same cases\]; similarly, the disease hurts the place
+  where it remains \[love is in the heart\] very much.
+- *mun ninRu* … – It appears that the love disease and the night have
+  discussed with each other and are tormenting me together. They both
+  come like those who say “I will come and attack him from behind and
+  you attack him from the front side”. When the enemy is weak, some will
+  insult them by grabbing their bow etc; similarly, seeing my helpless
+  nature, the night which appears like an eon, conceals the vision,
+  standing in front. Internal vision was covered by the love disease and
+  the external vision was covered by the night.
+- *kaN pudhaiya mUdiRRAl* – The sense of vision which grasps and reveals
+  \[other objects\] is covered by the darkness which is one of the
+  grasped entities. Alternative explanation – the eon of night covers
+  the vision in a manner that even if
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  is having dark complexion appears in front, he cannot be seen.
+- *manninRa* … – As said in periya thiruvanthAdhi 87 “*eppOdhum kai
+  kazhalA nEmiyAn*”
+  ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  whose chakra is never separated from his hand), it is not that
+  emperumAn searches for his weapons when his devotees are faced with
+  enemies, he has the chakra readily available with him.
+- *em mAyavanum* – The amazing
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  can invite darkness using his chakra which is the source of radiance
+  \[krishNa hid the sun using his chakra to bring out jayadhradha to
+  have him killed by arjuna\]. For the one who can bring about the
+  nivarthyam \[that which is to be eliminated – darkness\] using
+  nivarthakam \[that which eliminates – brightness which eliminates
+  darkness\], is it not possible to use nivarthakam \[here, chakra\] to
+  eliminate the nivarthyam \[darkness\]?
+- *vArAnAl* – Here, his vow need not be broken \[like in the case of
+  mahAbhAratha battle, where he took up arms after vowing not to do
+  so\], just he needs to desire to come. As said in [SrI bhagavath gIthA
+  4.6](http://githa.koyil.org/index.php/4-6/) “*sambhavAmi Athma
+  mAyayA*” (I incarnate out of my own desire), just desiring to come is
+  sufficient. No need to pick up arms after vowing not to do so or no
+  need to break the limit by driving out darkness using brightness, but
+  he just needs to come; by the nature of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
+  darkness will automatically disappear.
+- *in ninRa nIL Avi kAppAr Ar* – Who will kill this
+  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  and protect it, when it tries to live fully when it is at the state of
+  death? \[Since it is eternal\] AthmA started debating citing [SrI
+  bhagavath gIthA 2.24](http://githa.koyil.org/index.php/2-24/)
+  “*achchEdhyOyamadhAhyOyam*” (AthmA cannot be cut, it cannot be burnt).
+  A thamizh scholar observed these harsh words “Who will kill this AthmA
+  and protect me?” and had written a verse explaining the same meaning
+  in thamizh “*pirivilum mudiyAdha en uyirp pagaiyai nIkki ennai
+  nOkkuvAr Ar?*” (Who will destroy the enemy of my life which stops me
+  from dying in separation and save me?).
+- *ivvidaththE* – In this situation when even
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  is the sarvarakshaka (protector of all) does not help, giving up my
+  life and be protected is the joy.
+</details>
 </details>
 </details>

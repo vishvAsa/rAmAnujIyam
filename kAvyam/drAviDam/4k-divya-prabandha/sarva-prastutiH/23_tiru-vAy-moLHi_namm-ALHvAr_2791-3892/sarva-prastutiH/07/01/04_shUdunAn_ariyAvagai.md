@@ -1,7 +1,6 @@
 +++
 title = "०४ शूदुनान् अरियावगै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४५६ - ०४</summary>
 
 शूदुनान् अरियावगै शुळऱ्ऱिओरैवरैक्काट्टि उन्नडि  
@@ -181,5 +180,120 @@ The Āḻvār bitterly complains that:
 \(ii\) The Lord has bewildered the Āḻvār who was looking upon His feet as the Sole Refuge, by bringing him once again under the cruel spell of the five senses and
 
 \(iii\) The Lord has kept aloof from him, lest He should have to shed His grace on him, in case He stood beside him; as a matter of fact, he would have put up with any amount of torture by the senses, if only the Lord could be visualised by him, all the time.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fourth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You are bewildering me by manifesting the sensual pleasures through Sabdha (sound) etc to make me not know that you are the infinite goal”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You who are able to accomplish impossible tasks, are bewildering my mind with the senses and are ensuring that I don’t reach your enjoyable divine feet”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+yAdhum – all [achEthanas](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/) (insentient entities)  
+yAvarum – all [chEthanas](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) (sentient beings)
+
+(without any expectation)  
+inRi – without leaving anything behind  
+nin – your  
+agampAl – inside your divine stomach  
+odukki – placing them in a corner  
+Or – a (one which cannot be traced to a location where it sprouted from)  
+Alin – banyan tree’s  
+nIL – stretched out (due to having blossomed)  
+ilai – the leaf  
+mIdhu – on top of  
+sEr – reclining (without realising that he is in the dangerous deluge)  
+kuzhavi – having childishness  
+vinaiyEn – my, who is embodiment of sin  
+vinai – sin  
+thIr – eliminating  
+marundhE – oh one who is the medicine!  
+Or – having distinguished strength  
+aivarai – the five senses  
+kAtti – showing  
+nAn – I (who am having the qualification for the ultimate goal)  
+sUdhu – apt goal  
+aRiyAvagai – to not know  
+suzhaRRi – to bewilder in the worldly pleasures  
+un – your (you, the companion in dangerous times)  
+adip pOdhu – infinitely enjoyable divine foot which is like a lotus  
+nAn – I (who has no other refuge)  
+aNugA vagai – to not reach  
+seydhu – do  
+pOdhi kaNdAy – moved away from my vision
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is placing all [achEthanas](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/) and [chEthanas](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) in his divine stomach in a corner, without leaving anything behind and is reclining on top of a banyan tree’s leaf, with childishness; oh such emperumAn who is the medicine for eliminating the sin of me, who is an embodiment of sin! You are showing me the five senses which have distinguished strength, to not know the apt goal and to bewilder me in the worldly pleasures; you ensured that I do not reach your infinitely enjoyable divine foot and have moved away from my vision.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *sUdhu* …. – apt goal. That is “For this
+  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/),
+  attachment towards worldly pleasures will lead to destruction and
+  experiencing
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  will uplift”. To ensure that I do not realise this.
+- *Or aivaraik kAtti – suzhaRRi* – Manifesting the worldly pleasures
+  derived from Sabdha (sound) etc, and bewildering me; like consuming
+  bewilderment-inducing food item.
+- *un adip pOdhu nAn aNugA vagai seydhu* – Ensuring that I don’t reach
+  your divine feet, which are like fresh flowers. Like someone who stops
+  a person, who washed his/her hair to decorate with flowers, from
+  wearing those flowers.
+- *pOdhi kaNdAy* – If you remain in close proximity, I will not suffer
+  like this! Like those who move away thinking “if we remained here, we
+  cannot avoid showing compassion”.
+
+emperumAn says “It is difficult for me to do whatever you are saying”; AzhwAr responds “Yes, \[as if\] you have never accomplished any difficult task”.
+
+- *yAdhum yAvarum …* – Placing all chEthanas and achEthanas in your
+  stomach, reclining on a closed \[non-blossomed\] banyan tree leaf, you
+  assumed a form and rested there, as if you need a protector. Did you
+  not do that?
+
+Do we need to highlight a historical incident to prove that you can do the impossible tasks? \[We have one example in myself\]
+
+- *vinaiyEn vinai thIr marundhE* – Oh one who is the medicine to cure
+  the sin of me who is an embodiment of sin! Have you not eliminated my
+  attachment towards the worldly pleasures through Sabdha etc, and made
+  me suffer \[in separation like this\]!
+</details>
 </details>
 </details>

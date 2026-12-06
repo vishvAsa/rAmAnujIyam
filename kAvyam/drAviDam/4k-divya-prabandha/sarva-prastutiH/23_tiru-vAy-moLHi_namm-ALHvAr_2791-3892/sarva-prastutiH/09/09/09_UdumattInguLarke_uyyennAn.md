@@ -1,7 +1,6 @@
 +++
 title = "०९ ऊदुमत्तीङ्गुळर्के उय्येन्नान्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३७६९ - ०९</summary>
 
 ऊदुमत्तीङ्गुळर्के उय्येन्नान् अदुमॊळिन्दिडैयिडै त्तन् शॆय्कोल  
@@ -180,5 +179,144 @@ But the wondrous one is yet to come.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 It is the enchanting melody of Kṛṣṇa’s flute, interspersed with significant statements, now and then, that disarms the Gopīs and makes them resile from the determined stand previously taken by them, not to mix with Him any longer. The Lord speaks through His eyes and sees through His tuneful songs. He is wondrous, in the sense, that even those, who were averse to Him, while in a state of desolation due to separation from Him, would feel remorseful for their erstwhile unrelenting attitude towards Him, when He eventually comes and mingles with them. So freely does He mingle with His devotees and, in the process, exhibit amazing simplicity.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the ninth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “I cannot sustain myself” seeing how emperumAn stands amidst some cowherd girls and is playing flute, yet he is doing some strange acts highlighting his suffering in separation and singing some songs.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+idai idai – in between  
+adhu – his words which indicate his humility to be known by them, which are only known to them  
+mozhindhu – telling  
+Udhum – playing  
+aththIm kuzhaRkE – for that sweet flute sound  
+nAn – I  
+uyyEn – am unable to sustain;  
+than – for them (eyes)  
+sey – did  
+kOlam – having beauty
+
+(going ahead in that matter)  
+thUdhu sey – going as messenger  
+kaNgaL koNdu – with the eyes  
+onRu pEsi – revealing his opinion clearly  
+thUmozhi – (in his dishonesty) having very pure words  
+isaigaL koNdu – with music  
+onRu nOkki – glancing as per his desires  
+pEdhuRu mugam seydhu – (due to the liking in the sweetness of song) revealing that liking in his face  
+nondhu nondhu – becoming anguished further (thinking “what will happen to helpless girls who hear this song?”)  
+pEdhai – young girls’  
+nenjaRavu – the separation which happened due to the love-fight in their hearts  
+aRa – to be eliminated fully  
+pAdum pAttai – the song which he sang  
+Adhum onRu – in any manner  
+aRigilam – we are unable to comprehend;
+
+(at this stage)  
+amma amma – Oh mother! Oh mother!  
+mAlaiyum vandhadhu – night has arrived;  
+mAyan – amazing emperumAn  
+vArAn – is not coming.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I am unable to sustain myself hearing the sweet flute sound which is revealing his words which indicate his humility to be known by them, which are only known to them, in between. His eyes which are beautiful on their own, are going as messenger, revealing his opinion clearly; his music which is having very pure words, is glancing as per his desires; his face is revealing his liking for the music and is becoming anguished further; we are unable to comprehend in any manner the song which he sang to have the separation which happened due to the love-fight in the young girls’ hearts, eliminated fully. Oh mother! Oh mother! The night has arrived; the amazing emperumAn is not coming. When recited as “*adhu ozhindhu*“, it implies, stopping that flute music. “*than sey kOlam*” indicates reddish beauty too.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *Udhum aththIm kuzhaRkE uyyEn nAn* – The flute music itself is harming
+  so much that the others are superfluous.
+- *idai idai adhu mozhindhu* – He sings saying some lowly words in
+  between such as “I separated from you; I cannot tolerate the
+  separation”. Since she cannot say those lowly words and acts herself,
+  she is saying “adhu” (that). embAr when explaining this sequence,
+  mercifully said – As said in “*mOr uLLadhanaiyum sOREyO*” (As
+  explained in [thiruvAimozhi
+  4.6](https://divyaprabandham.koyil.org/index.php/2017/02/thiruvaimozhi-4-6-thirpparai/)
+  – Can I feed you rice as long as you have curd? \[A lady agrees to
+  feed a man who comes to her residence. He says “I have curd and you
+  give me as much rice as needed to finish this curd” and she agrees. He
+  keeps diluting the curd (by repeatedly adding water) and tells the
+  lady “I still have some curd left” and for that the lady replies “Can
+  I feed you rice as long as you have curd?” – the principle explained
+  here is – Previously
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) experienced
+  samSlEsham (togetherness) and viSlEsham (separation) with
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/). We
+  could explain the connection all along. But how long can we do that?
+  AzhwAr’s emotions are beyond our understanding/expression here\]).
+  When the dhESika (expert) himself \[AzhwAr\] is saying “adhu” without
+  explaining it, how do we who are neutral \[who are not seeing the
+  inner emotions of AzhwAr\] explain this? Alternative explanation – it
+  is said as “*adhuvozhindhu*” – implying “leaving that” meaning
+  “leaving the songs which are sung in between”.
+- *than sey …* – The divine eyes which are ornaments for themselves, and
+  which can reveal their opinion to others. The eyes which will fall at
+  the feet of the girls who think “we won’t go to him” due to anger. It
+  will do everything which nambi mUththa pirAn (balarAma) can do \[on
+  behalf of krishNa\]. Being engaged in playing flute, since the mouth
+  cannot speak, the eyes will assume the activity of speaking. The
+  clarity given by speech is given through glance.
+- *thU mozhi isaigaL koNdu onRu nOkki* – Since the music is mixed with
+  beautiful speeches, engaging with the glance will be like engaging
+  with the music. Though being engaged with music, he knows prose as
+  well. This is how the activities of speech and sight have
+  interchanged.
+- *pEdhuRu mugam seydhu nondhu nondhu* – Since his ears are closer to
+  the music being played, he became distressed thinking “If we are
+  ourselves are so immersed in this music, how will the helpless girls
+  feel about it?” “If the music can torment a hard-hearted person like
+  me, what suffering will the helpless girls undergo?”
+- *pEdhai nenju aRavaRap pAdum pAttai* – The song which will make the
+  girls forget their love-fight and unite with him.
+- *Adhum onRu aRigilam* – I am not understanding the way it is harming
+  me.
+- *amma amma* – Torment! Torment!
+- *mAlaiyum vandhadhu* – The evening time has arrived to harm me
+  greatly. It feels that this evening time will finish me, without
+  having to survive and suffer further.
+- *mAyan vArAn* – The amazing emperumAn, who would come and hold the
+  feet of those who are separated from him to make them shy, is not
+  coming now.
+</details>
 </details>
 </details>

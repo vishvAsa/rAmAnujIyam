@@ -234,4 +234,117 @@ The attribute or guNam of emperumAn that is to be enjoyed in this pAsuram is the
 
 The above guNam identified by svAmi deshikan is a reflection of AzhvAr’s words - 'vaNDu tuvaLum taNNamtuzhAi koDIr'. AzhvAr in the nAyaki's role longs for the tulasI grland that has come in contact with His tirumEni, since even the contact with the tuLasI garland will help remove the distress that AzhvAr is undergoing when separated from Him.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fifth pAsuram – [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother censures [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) saying “You are not showing your mercy for this girl who is in such grief; is this the nature of your mercy?”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother is saying “You are so pure, yet you are like this!”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Fifth pAsuram – [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is merciless since he is not coming  even after seeing her suffering.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ivaL – (such distinct) she  
+irAp pagal – without distinguishing between day and night  
+vAy vereei – blabbering (to get thuLasi)
+
+Since she did not get that,  
+thana – her  
+kuvaLai – water-lily like  
+oN – beautiful  
+kaN – eyes  
+nIr – sad tears  
+koNdAL – had  
+vaNdu – bees  
+thivaLum – (having drunk honey and) shining (like someone who applied chemicals)  
+thaN am thuzhAy – divine thuLasi  
+kodIr – not giving  
+thavaLa vaNNar – you who is pure natured (towards your devotees)  
+thagavugaL – qualities such as compassion etc  
+ena – In what manner they exist?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+My distinct daughter without distinguishing between day and night was blabbering (to get thuLasi); when she did not get that, her water-lily like beautiful eyes became filled with tears; you, who are pure natured (towards your devotees), are not giving your divinely shining thuLasi which has shining bees; In what manner your qualities such as compassion etc exist?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *ivaL irAp pagal vAy vereei* – As said in SrI rAmAyaNam sundhara
+  kANdam 36.44 “*anidhras sathatham rAma: supthOpicha narOththama: \|
+  sIthEthi madhurAm vANIm vyAharan prathibudhyathE \|\|*” (SrI rAma
+  never sleeps, and even if he sleeps he blabbers the sweet word “sIthA”
+  and wakes up),
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  should be the one blabbering your name. nampiLLai gives further
+  explanation of this SlOkam beautifully. *anidhras sathatham rAma:* –
+  SrI rAma who is having the wealth of being always engaged in nidhrA
+  (deep meditation – yOga nidhrA – thinking about his own beauty since
+  he is so attractive to all others), became sleepless. *supthOpi cha* –
+  First saying “*sathatham anidhra:*” (always sleepless) and then saying
+  “*supthOpi cha*” (if he sleeps) indicates that whether sleeping or
+  awake, he is always thinking about sIthA. *narOththama:* – best among
+  men means being very attached to his dear lover.
+- *irAp pagal* – Speaking like this since he \[AzhwAr\] first spoke in
+  thiruviruththam 1 “*poynninRa gyAnamum*” (first prabandham first
+  pAsuram).
+- *vAy vereei* – Not cogent speech (just blabbering); her impressions
+  are from her teacher and she simply repeats the teacher’s words.
+- *thana kuvaLai oN kaNNa nIr koNdAL* – the eyes which are supposed to
+  have tears of joy are now having tears of sorrow. She is having tears
+  which would normally be seen in the eyes of those who are caught in
+  her glance. Having tears in her water-lily like beautiful eyes.
+
+What should I do? (asks [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/))
+
+- *vaNdu thivaLum thaN am thuzhAy kodIr* – you are not giving the fresh
+  thuLasi garland from your chest after accepting the dry garland from
+  her who is suffering in separation (you should give). Did you accept
+  the tears of the bees to give them your garland? “*thivaLum*” means
+  being there, moving around, shining.
+- *ena* – what are these qualities?
+- *thavaLa vaNNar thagavugaLE* –
+  [embAr](http://acharyas.koyil.org/index.php/embar/) explains it as
+  [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)
+  saying “You who are pure! Where did your compassion etc
+  go?” [bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/)
+  explains it as parAnkuSa nAyaki saying (censuring
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) on
+  his lack of compassion) “A few persons like you will be sufficient for
+  weak women to perish”.
+</details>
+</details>
 </details>

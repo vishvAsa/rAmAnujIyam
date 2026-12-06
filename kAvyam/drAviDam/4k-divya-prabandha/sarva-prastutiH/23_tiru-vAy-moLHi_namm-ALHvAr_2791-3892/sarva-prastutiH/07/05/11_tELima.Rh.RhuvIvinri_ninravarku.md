@@ -1,7 +1,6 @@
 +++
 title = "११ तॆळिमऱ्ऱुवीविन्रि निन्रवर्कु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५०७ - ११</summary>
 
 तॆळिमऱ्ऱुवीविन्रि निन्रवर्कु इन्बक्कदिशॆय्युम्  
@@ -219,5 +218,134 @@ Will clarity of mind attain even in this land of dismal distress.
 *Nampiḷḷai*: “Sire, did Arjuna attain the Lord or not?”
 
 *Nañcīyar*: “It is immaterial whether Arjuna attained God or not and your question is hardly relevant. We have to pin our faith to Gītā as the Lord’s teachings without enquiring who are all the beneficiaries, even as the thirsty quench their thirst by drinking nice, cool water at sight, without caring to ascertain the names of those whose thirst has already been quenched by drinking water”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who practice this decad, are pure-natured even while being in samsAram”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+theLivu – clarity (that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is both upAyam (means) and upEyam (goal))  
+uRRu – acquire
+
+(for that)  
+vIvu – break  
+inRi – without  
+ninRavarkku – those who remain (firm)  
+inbam – in the form of unlimited bliss  
+gathi – goal  
+seyyum – one who grants  
+theLivuRRa – (even when [AthmAs](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) are unclear in this principle) he who protects with clarity in this principle  
+kaNNanai – krishNa who is easily approachable for his followers  
+then – attractive  
+kurugUr – leader of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org)  
+satakOpan – [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)  
+sol – mercifully spoken  
+theLivuRRa – which bring clarity in those who relate to \[by learning, reciting\]  
+AyiraththuL ivai paththum – this decad among the thousand pAsurams  
+vallAravar – those who are capable of practicing  
+pA – vastness restricted by karma  
+maru – having  
+mUnRu – having differences due to the three qualities (sathva, rajas, thamas)  
+ulagaththuLLE – in the universe  
+theLivu – full expansion of knowledge, which is a result of Sudhdha sathva guNam (pure goodness)  
+uRRa – having  
+sindhaiyar – will have the heart
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Having acquired the clarify, those who remain without break in that state, are granted the goal in the form of unlimited bliss by krishNa who is easily approachable for his followers and who protects with clarity in this principle of his being the means/goal; [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), the leader of the attractive [AzhwArthirunagari](http://azhwarthirunagari.koyil.org), mercifully spoke this decad among the thousand pAsurams which bring clarity in those who relate to them; those who are capable of practicing this decad, will have the heart which has full expansion of knowledge, which is a result of Sudhdha sathva guNam, while being in this universe which has vastness restricted by karma and having differences due to the three qualities.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *theLivuRRu …* –  For those who have firm faith in “Only
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  the prApya (goal) and prApaka (means)”, and subsequently do not waver
+  seeing the actions of the worldly people or superficial words \[of
+  other philosophers\]. In mahAbhAratha war, \[after explaining the
+  important principles in [SrI bhagavath
+  gIthA](http://githa.koyil.org)\] krishNa asked arjuna “Did you
+  understand what I explained or not?”, arjuna replied in [SrI gIthA
+  18.73](http://githa.koyil.org/index.php/18-73/) “*sthithO’smi*”
+  (standing firm, with realisation of truth); emperumAn asked “So, how
+  are you going to perform my work?”, arjuna replied “*karishyE vachanam
+  thava*” (will act according to your instructions) – “I will act
+  according to the orders of your highness”. nampiLLai asked nanjIyar
+  “Did arjuna get emperumAn \[i.e. did he get liberated\]?” nanjIyar
+  mercifully replied “How does it matter to you? As the one
+  \[emperumAn\] who spoke this, is common to all, and as bhagavAn’s
+  words are certain, one will get according to their acts and desire; we
+  are not trying to surrender unto him analysing who else has got it”.
+  When a thirsty person sees cool water, to drink it and quench his
+  thirst, he does not wait for someone else to quench his thirst first.
+- *inbak kadhi seyyum* – he will grant the reward of unlimited bless.
+- *theLivuRRa kaNNanai* – To compensate the lack of clarity in him
+  (AthmA), krishNa who is very clear in granting eternal kainkaryam to
+  him. As said in varAha charama SlOkam “… *aham smarAmi …*” (When my
+  devotee surrenders to me when he is stable, I will think about him and
+  uplift him at the time of death when he can neither think nor say my
+  names).
+- *theLivuRRa Ayiram* – Just as water, which is muddy in mountain, will
+  become clear after travelling and reaching certain spots, and be
+  usable for everyone, the principles of vEdham which are to be pursued
+  only by qualified persons \[brAhmaNa, kshathriya and vaiSya – males\],
+  and are mixed with chaff and sticky substances which makes it
+  difficult to separate the real principles from the extraneous ones,
+  became pursued by all, and cleared of all doubts, only after being
+  revealed by [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/).
+- *ivai paththum vallAravar theLivuRRa sindhaiyar* –  Those who can
+  practice this decad, will have a clear heart/mind like this AzhwAr.
+
+When asked “Would we have such clarity once we reach paramapadham?” AzhwAr says,
+
+- *pAmaru mUvulagaththuLLE* – “pApa” is shortened to be “pA” – implies
+  the land which has abundance of sins. The clarity one will acquire
+  after reaching paramapadham, will be acquired in this samsAram itself,
+  which is contrary to paramapadham; those who will acquire clarity in
+  this samsAram itself where even when
+  [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  descends, he is put through sorrows and bewilderment; they will become
+  pure-natured while being in this samsAram which will bring
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  himself who is opposite to all defects, in line with its nature.
+</details>
 </details>
 </details>

@@ -269,4 +269,110 @@ In this pASuram, AzhvAr declares that the continuous thought of emperumAn automa
 
 svAmi DeSikan captures the essence of this pASuram through the phrase "nitya bhogya amRtasya" – Because He is the eternal and insatiable Nectar to be enjoyed (recall 'sevanam svAdu' at the tiruvAimozhi level) – tUya amudaip parugip parugi en mAyap piRavi mayarvu aRuttEnE. He is not just the Nectar that gives long life to the deva-s, but also the Nectar that destroys the ignorance of the jIva-s and their bondage to samsAra in this world. SrI UV points out that AzhvAr is singing BhagavAn's sarva-rasatvam (enjoyable in all aspects) in this pASuram – kozhundu (saundaryam or beauty), puDai uNDu (sauSIlyam or His ability to mix with everyone at their level), pirAn (vAtsalyam or His attachment to His children – the jIva-s like that of the mother cow to its calves), en mANikkac cOdi (aujvalyam – His eternal effulgence), etc. SrI PBA adds saulabhyam and ASrita pAratantRyam – His ease of attainability and His becoming subservient to His devotees (avarAl puDai uNNum mAyap pirAn). Every word of every pASuram – not just this pASuram, is full of Nectar.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In third pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that while sweetly enjoying [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), his sorrows of this samsAram vanished.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says the humility shown by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) towards his devotees in his avathArams is more enjoyable than the bliss enjoyed with [paramapadhanAthan](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I did not surrender unto him seeking ulterior benefits; I did not surrender unto him for eternal kainkaryam; I desired to enjoy him seeing his sweet nature; the hurdles got eliminated themselves”.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Third pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) censured kEvalars who seek out self-enjoyment (in the first pAsuram); he explained the attitude of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) towards his pure devotees (in the second pAsuram); When asked which category he belongs to, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies “I am not a prayOjanAntharaparan (one who seeks out ulterior benefits); I cannot be clearly identified as ananyaprayOjanan (one who purely desires kainkaryam); I simply enjoyed him and he eliminated my hurdles”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Ayar – for the cow-herd boys  
+kozhundhAy – being the leader  
+avarAl – (for stealing butter etc) by those  
+pudaiyuNNum – beaten  
+mAyap pirAnai – performing amazing acts (such as crying due to being beaten etc) and giving them joy  
+en mANikkach chOthiyai – one who presented his (well polished) carbuncle-like radiantly shining form (due to his being submissive towards cow-herd boys) for me  
+thUya amudhai – pure nectar (which is not mixed with supremacy and only presenting simplicity)  
+parugip parugi – eternally enjoying  
+en – (just like for the one who drinks milk as a medicine will be cured of indigestion) my  
+mAyam – that which is caused by prakruthi  
+piRavi – due to the birth  
+mayarvu – ignorance  
+aRuththEn – finished
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Being the leader of the cow-herd boys, he got beaten by them (for stealing butter etc) and performed amazing acts (like crying like a helpless child after getting beaten) and thus presented his carbuncle-like radiantly shining form to me. By eternally enjoying that pure nectar (which is not mixed with even a tinge of supremacy), I eliminated my ignorance that was due to my birth (in this material realm) which was caused by prakruthi (material activities etc).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *Ayar kozhundhAy* – Previously, his primary nature among the cow-herds
+  was explained; here his being the singular focus is explained, i.e.,
+  they are the root and he is the tender leaf – when the cow-herd boys
+  graze the cows in the forest and become tired, kaNNan
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  face will show the fatigue, just like when the root lacks water, the
+  leaf will reflect that.
+- *avarAl pudaiyuNNum* – being beaten by them – irrespective of being
+  men or women, all of them beat krishNa – all the men and women of the
+  five lakh families of AyarpAdi (gOkulam) had so much control over him.
+  As [bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/)
+  says “they used to beat kaNNan using the churning staff, casually”.
+- *mAyap pirAnai* –
+  [sarvEsvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  who is avAptha samasthakAman (having no unfulfilled desires), born in
+  the cow-herd clan as if he is missing something, unable to sustain
+  himself without that (butter) which was touched by his devotees,
+  stealing it since that was not readily given to him, unable to
+  complete the task properly, being caught red-handed and being beaten –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) meditates on
+  this and becomes amazed at
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  qualities.
+- *en mANikkach chOthiyai* – Just a like a carbuncle shines more with
+  more polishing, the more he gets beaten, more his glories become
+  multi-fold.
+- *en* – the one who gave me that radiance as full fledged meals (full
+  enjoyment).
+- *thUya dparugip parugi* – that nectar churned out of kshIrAbdhi
+  (milk-ocean) for dhEvas was restricted to dhEvas and was given only
+  once. This nectar
+  ([bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/))
+  is consumable by all as many times as they desire.
+- *en mAyap piRavi mayarvu aRuththEnE* – I eliminated the ignorance
+  (with the impressions) that came out of amazing birth – birth is
+  amazing because it is different for different persons (and even for
+  the same person in different births).
+- *mayarvaRuththEnE* – Because he is the one who is enjoying the results
+  as said in thiruviruththam 1 “*inninRa nIrmai ini yAm uRAmai*” (I am
+  unable to bear this life in samsAram) , he says he eliminated them.
+</details>
+</details>
 </details>

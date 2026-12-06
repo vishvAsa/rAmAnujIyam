@@ -1,7 +1,6 @@
 +++
 title = "०७ परञ्जुडरुडम्बाय् अऴुक्कूप्पदित्तवुडम्बाय्,"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३७१ - ०७</summary>
 
 परञ्जुडर् उडम्बाय्  
@@ -183,5 +182,116 @@ He sustains all things and beings, hidden inside them as their Internal Controll
 34
 
 ता॥ अप्राकृतवाद जोतिर्मूति्रयागियू, प्राकृत जगद्रूपि यागि, प्रकाशरहितनागियू प्रकाशमाननागियू, स्थिरनागियू अस्थिरनागि, ई प्रकार नानारूपियागि देवतॆगळि०द सेव्यवाद श्रीदिव्यपुरियल्लि वासमाडुत्तिरुव सर्वॆश्वरन श्रेष्ठवाद पादगळन्नु बिट्टरॆ इन्नु यावुदू रक्षकवाद वस्तुवु यारिगू इल्लवष्टॆ !
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the seventh pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Even for the greatest persons, there is no other firm refuge than him”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “The divine feet of sarvESvaran who has distinct forms for his devotees and others, are the popular refuge for everyone”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+param sudar udambu Ay – Divine form which is enjoyed by his devotees
+
+(the form which is enjoyed by others who are not his devotees)  
+azhukku – to be rejected  
+padhiththa – complete  
+udambu Ay – having the form of this material universe  
+karandhum – (for the non-devotees) not shining  
+thOnRiyum – (for the devotees) shining  
+ninRum – being firm (where he is shining)  
+kaidhavangaL seydhum – being uncertain (in other places)  
+Ay – being  
+viNNOr – brahmA rudhra et al
+
+(to fulfil their desire)  
+sirangaLAl – with their heads  
+vaNangum – to bow down  
+thiruviNNagar –  in thiruviNNagar  
+sErndha – descended  
+pirAn – sarvESvaran’s  
+varam – greatness of not having any thing equal or greater  
+koL – having  
+pAdham – divine feet  
+allAl – other than  
+yAvarkkum – for every sentient being  
+van – very strong, to give protection  
+saraN – refuge  
+illai – not there
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is having a divine form which is enjoyed by his devotees and a form of this material universe, which are shining and not shining, firm and uncertain; such emperumAn descended to be bowed down by brahmA rudhra et al with their heads in thiruviNNagar; for every sentient being, there is no other refuge than such emperumAn’s very strong, divine feet, which are having the greatness of not having any thing equal or greater.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *param sudar udambAy* – Having distinguished, divine form which is
+  made of sudhdha sathvam (pure goodness). SrIvishNu purANam 1.9.67
+  “*thEjasAm rASimUrjitham*” (collection of radiance).
+- *azhukkup padhiththa udambAy* – Having the material realm which is
+  bound by the three qualities (sathvam (goodness), rajas (passion) and
+  thamas (ignorance)), as his body.
+- *karandhum* – Though he is present as antharAthmA (in-dwelling super
+  soul) for the material realm, he is protecting them, being unnoticed
+  by them as said in bruhadhAraNyaka upanishath “*yamAthmA na vEdha*”
+  (The AthmA who is unaware of paramAthmA).
+- *thOnRiyum* – To be seen by those who remain as said in thiruvAimozhi
+  8.5.2 “*kANa vArAy enRu enRu kaNNum vAyum thuvarndhu*” (those who have
+  their eyes and mouth dried up, pleading for
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  arrival to see them), incarnating as SrI rAma, krishNa et al.
+- *ninRum* – remaining for hundred years, ten thousand years etc during
+  such incarnations.
+- *kaidhavangaL seydhum* – Engaging in mischief. That is, while having
+  incarnated, not making SisupAla et al realise his divinity and to let
+  his devotees realise his divinity.
+- *viNNOr* … – The benefactor who is standing in thiruviNNagar who is
+  bowed down upon by brahmA et al thinking “we have fulfilled the
+  purpose of having head”.
+- *varam koL pAdham allAl illai* – the great divine feet  which can be
+  approached by even the most inferior persons.
+- *yAvarkkum* … – Even for the greatest of the greats, there is no
+  stronger refuge than those divine feet. All saviours other than
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
+  will drown along with the bound soul; other than emperumAn’s divine
+  feet, there is no stronger refuge. Only those who take shelter of his
+  divine feet, will survive.
+</details>
 </details>
 </details>

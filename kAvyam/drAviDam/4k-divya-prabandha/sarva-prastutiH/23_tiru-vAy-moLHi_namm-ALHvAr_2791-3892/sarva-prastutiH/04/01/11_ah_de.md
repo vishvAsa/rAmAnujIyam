@@ -1,7 +1,6 @@
 +++
 title = "११ अह् दे"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१३३ - ११</summary>
 
 अह्दे उय्यप् पुगुमाऱॆऩ्ऱु कण्णऩ् कऴल्गळ्मेल्,  
@@ -298,5 +297,256 @@ Will from deep distress be relieved and salvation attain.
 \(ii\) *Chaste and elegant*: The chastity of Tiruvāymoḻi as a composition, lies in the fact that it has been compiled by the Āḻvār in a spirit of Divine Service with supreme dedication. Again, ‘Tiruvāymoḻi,’ as the Dramiḍa Veda, does not lag behind its Counterpart, the Sanskrit Vedas, in elegance and literary embellishments. The former has all the facets and ingredients corresponding to those of the latter.
 
 \(iii\) *Deep distress*: The dire distress resuming from hankering after material wealth, ‘Kaivalya Mokṣa’ etc.; relief from distress would, in this context, mean abstinence from all else but exclusive devotion to the Lord.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the end – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who learned this decad will discard lowly goals such as worldly wealth and will exclusively enjoy service to [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)“.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, AzhwAr explains upliftment of [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) after elimination of all sorrows as the result of this decad.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+uyya – to be uplifted  
+pugum – approach  
+ARu – upAyam (means)  
+ahdhE – only that (saying firmly so)  
+kaNNan – krishNa’s  
+kazhalgaL mEl – on the divine feet  
+koy – pluckable  
+pU – having abundance of flowers  
+pozhil – having garden  
+kurugUr – the leader of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org/)  
+SatakOpan – [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)  
+kuRREvalgaL – in the form of confidential services  
+sey – performed  
+kOlam – decorated to perfection  
+Ayiram – thousand  
+sIrth thodai – having sIr and thodai (grammatical aspects in composing verse)  
+pAdal – thiruvAimozhi in the form of a song  
+ivai paththum – this decad  
+ahkAmal – without losing  
+kaRpavar – those who learn  
+Azh – being immersed (in worldly wealth and self-enjoyment)  
+thuyar – grief  
+pOy – having eradicated  
+uyyaRpAlar – will be engaged in upliftment of self (leading to devotion towards [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/))
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), the leader of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org/) ,which has gardens having abundance of pluckable flowers, sang thousand pAsurams having *sIr* and *thodai* in the form of confidential services performed to krishNa’s divine feet, firmly saying those are the only means to be approached for [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)‘s upliftment. Those who learn this decad among those thousand pAsurams without losing \[any part of them\], will have their grief of being immersed in worldly wealth and self-enjoyment, eradicated and will be engaged in upliftment of self (leading to devotion towards [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *ahdhE uyyap pugumARenRu* – Saying that the divine feet of SrIman
+  nArAyaNan as I said \[in first pAsuram\] “*thirunAraNan thAL*“, is the
+  means for upliftment \[of
+  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s\]
+  and the goal.
+- *kaNNan kazhalgaL mEl* – He himself said in [thiruvAimozhi
+  3.10.10](https://divyaprabandham.koyil.org/index.php/2016/11/thiruvaimozhi-3-10-10-thalarvinriye/)
+  “*kaNNanaith thAL paRRi*” (being surrendered to the divine feet of
+  krishNa) and instructed others in [thiruvAimozhi
+  4.1.3](https://divyaprabandham.koyil.org/index.php/2016/11/thiruvaimozhi-4-1-3-adi-ser/)
+  “*kaNNan kazhalgaL ninaiminO*” (meditate upon the divine feet of
+  krishNa); he is repeating the same instruction here. Considering that
+  there is no one else who has completely taken shelter of his divine
+  feet, he himself surrendered to them. \[Where did we see that?\] First
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) instructed
+  to his divine heart in [thiruvAimozhi
+  1.1.1](https://divyaprabandham.koyil.org/index.php/2015/03/thiruvaimozhi-1-1-1-uyarvara-uyarnalam/)
+  “*thuyar aRu sudar adi thozhudhezhu*” (Worship the radiant feet which
+  remove the agony, and rise); he then instructed to others in
+  [thiruvAimozhi
+  1.2.10](https://divyaprabandham.koyil.org/index.php/2015/05/thiruvaimozhi-1-2-10-en-perukku/)
+  “*vaN pugazh nAraNan thiN kazhal sEr*” (Reach out to the divine firm
+  feet of SrIman nArAyaNan who is having auspicious qualities). Here, he
+  said in [thiruvAimozhi
+  3.10.10](https://divyaprabandham.koyil.org/index.php/2016/11/thiruvaimozhi-3-10-10-thalarvinriye/)
+  “*kaNNanaith thAL paRRi yAn enRum kEdilanE*” \[after having
+  surrendered to the divine feet of krishNa, I am never in any ruins\]
+  and also instructed others in thiruvAimozhi 4.1.3 “*kaNNan kazhalgaL
+  ninaiminO*” (mediate upon the divine feet of krishNa); What great
+  devotion! In the end too
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) instructs
+  others saying in thiruvAimozhi 9.1.10 “*kaNNan allAl illai kaNdIr
+  SaraN*” (There is no one other than krishNa who can provide shelter)
+  \[Instructions relating to virOdhi (hurdles) completed in
+  thiruvAimozhi 9.1 decad\].
+- *koy pU …* –
+  [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who is
+  the leader of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org/)
+  which is surrounded by ever-fragrant divine gardens. Such AzhwAr
+  performs confidential services in the form of singing this decad, at
+  the divine feet of sarvESvaran. *sey* \[in past tense\] – poem that is
+  compiled; it also indicates service by speech when read as “*satakOpan
+  kuRREval sey*”
+  ([nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s
+  confidential service by speech).
+- *kOlaththAyiram* – The thousand pAsurams which have no deficiency in
+  the decorations for the poem.
+- *sIr* … – Those who learn, without losing anything, this decad which
+  is strung with
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  qualities, will be rid of disastrous goals such as aiSwaryam (worldly
+  pleasures) and kaivalyam (self-enjoyment) which are devoid of service
+  to bhagavAn and will be uplifted. *ahkal* – shrinking (losing some
+  aspects).
+- *uyyaRpAlar* – They will have upliftment as a natural aspect. That is,
+  they will have what
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explained in
+  “*kAlam peRach chindhiththuymminO*” (quickly meditate upon his divine
+  feet and be uplifted).
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thiruvadigaLE SaraNam  
+[emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) thiruvadigaLE SaraNam  
+[piLLAn](http://acharyas.koyil.org/index.php/pillan/) thiruvadigaLE SaraNam  
+[nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) thiruvadigaLE SaraNam  
+[nampiLLai](http://acharyas.koyil.org/index.php/nampillai/) thiruvadigaLE SaraNam  
+[vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/) thiruvadigaLE SaraNam  
+[periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/) thiruvadigaLE SaraNam  
+[vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/) thiruvadigaLE SaraNam  
+[jIyar](http://acharyas.koyil.org/index.php/mamunigal/) thiruvadigaLE SaraNam
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Eleventh pAsuram. AzhwAr explains uplifting of [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) after elimination of all sorrows as the result of this decad.
+
+*ahdhE uyyap pugumARenRu kaNNan kazhalgaL mEl*  
+*koy pUm pozhil sUzh kurugUrch chatakOpan kuRREval*  
+*sey kOlaththu Ayiram sIrth thodaip pAdal ivai paththum*  
+*ahkAmal kaRpavar Azh thuyar pOy uyyaRpAlarE*
+
+nammAzhwAr, the leader of AzhwArthirunagari ,which has gardens having abundance of pluckable flowers, sang thousand pAsurams having sIr and thodai in the form of confidential services performed to krishNa’s divine feet, firmly saying that those are the only means to be approached for AthmA‘s uplift. Those who learn this decad among those thousand pAsurams without losing \[any part of them\], will have their grief of being immersed in worldly wealth and self-enjoyment, eradicated and will be engaged in uplifting of self (leading to devotion towards bhagavAn).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+ग्यारहवें पाशुरम् में आऴ्वार् समझाते हैं कि समस्त दुखों के निवारण के पश्चात आत्मा का उद्धार होना ही इस दशक (दशक के श्लोकों) का प्रतिफल (परिणाम) है। 
+
+**ग्यारहवाँ पाशुरम् –**
+
+*अह्दे उय्यप् पुगुमाऱॆन्ऱु कण्णन् कऴल्गळ् मेल्  
+कॊय् पूम् पॊऴिल् सूऴ् कुरुगूर्च् चटकोपन् कुट्रेवल्  
+सॆय् कोलत्तु आयिरम् सीर्त् तॊडैप् पाडल् इवै पत्तुम्  
+अह्कामल् कऱ्-पवर् आऴ् तुयर् पोय् उय्यऱ्-पालरे।*
+
+आऴ्वार् तिरुनगरी (कुरुगापूरी) – जहाँ अवचयन करने योग्य पुष्पों से लदे बगीचों की प्रचुरता है, उस नगरी के नायक श्री शठकोप सूरी (नम्माऴ्वार्) ने, कृष्ण के दिव्य चरणों में किये जाने वाले गुप्त (अंतरंग) सेवाओं के रूप में, *‘सीर्’* और *‘तोडै’* (छंद और तुकबंदी) से युक्त एक सहस्त्र पाशुरम् गाए। उन्होंने दृढ़ता से यह कहा कि ये पाशुरम् ही आत्मा के उद्धार का एकमात्र साधन हैं। जो लोग उन एक सहस्त्र पाशुरम् में से इस दशक (दस श्लोकों के समूह) को बिना किसी अंश को खोए (पूर्ण श्रद्धा से) सीखते हैं, उनके सांसारिक ऐश्वर्य और आत्म-आनंद (केवल स्वयं के सुख) में डूबे रहने का दुःख पूरी तरह से नष्ट हो जाएगा, और वे आत्म-उद्धार (भगवान की अनन्य भक्ति) के मार्ग पर अग्रसर होंगे।
+
+अडियेन् श्रीतेजा रामानुज दासी
+
+आधार – <https://divyaprabandham.koyil.org/index.php/2020/05/thiruvaimozhi-4-1-simple/>
+
+संगृहीत- [https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.org/)
+
+प्रमेय (लक्ष्य) – [https://koyil.org](https://koyil.org/)  
+प्रमाण (शास्त्र) – [http://granthams.koyil.org](http://granthams.koyil.org/)  
+प्रमाता (आचार्य) – [http://acharyas.koyil.org](http://acharyas.koyil.org/)  
+श्रीवैष्णव शिक्षा/बालकों का पोर्टल – [http://pillai.koyil.org](https://pillai.koyil.org/)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+पदिऩॊऩ्ऱाम् पासुरम्। इत्तिरुवाय्मॊऴिक्कुप् पलमाग तुक्कम् पोय् आत्मा उज्जीवऩत्तै अडैवदै अरुळिच्चॆय्गिऱार्।
+
+*अह्दे उय्यप् पुगुमाऱॆऩ्ऱु कण्णऩ् कऴल्गळ् मेल्*  
+*कॊय् पूम् पॊऴिल् सूऴ् कुरुगूर्च् चडगोबऩ् कुऱ्ऱेवल्*  
+*सॆय् कोलत्तायिरम् सीर्त् तॊडैप् पाडल् इवै पत्तुम्*  
+*अह्हा³मल् कऱ्पवर् आऴ् तुयर् पोय् उय्यऱ्पालरे*
+
+वाऴ्च्चिक्कुक् कारणमागक् किट्टुम् उबायम् अदुवे ऎऩ्ऱु अऱुदियिट्टु कण्णऩुडैय तिरुवडिगळिऩ्मेले कॊय्यप्पडुम् पुष्पङ्गळैयुडैय पॊऴिलैयुडैय आऴ्वार्दिरुनगरिक्कुत् तलैवराऩ नम्माऴ्वार् अन्दरङ्ग कैङ्गर्यङ्गळागच् चॆय्द सीरुम् तॊडैयुम् कॊण्ड अऴगिय आयिरम् पासुरङ्गळिल् इवै पत्तैयुम् नऴुवादबडिक् कऱ्पवर्गळ् आऴ्न्दु वरुम् तुक्कम् पोय् आत्म उज्जीवऩत्तै अडैवार्गळ्।
+
+अडियेऩ् सारदि रामाऩुज तासऩ्
+
+वलैत्तळम् – 
+[https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.org/)
+
+प्रमेयम् (कुऱिक्कोळ्) – <https://koyil.org>  
+प्रमाणम् (क्रन्दङ्गळ्) – <http://granthams.koyil.org/>  
+प्रमादा (आसार्यर्गळ्) – <http://acharyas.koyil.org>  
+श्रीवैष्णवक् कल्वि वलैत्तळम् – <http://pillai.koyil.org>
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+११.पासुरम्- दुःखवन्नु निवारिसि, आत्मक्कॆ उन्नति तरुवुदे ई पदिगद परिणाम ऎंदु ई पासुरदल्लि आऴ्वार् हेळुत्तारॆ.
+
+अःदे उय्यप् पुगुमारॆन्रु कण्णन् कऴल्गळ् मेल्  
+कॊय् पूम् पॊऴिल् सूऴ् कुरुगूर्च चटकॊपन् कुट्ट्रेवल्  
+सै कोलत्तु आयिरम् सीर्त् तॊडैप् पाडल् इवै पत्तुम्  
+अह्क्कामल् कर्पवर् आऴ् तुयर् पोय् उय्यर्पालरे॥
+
+सीर् मत्तु तॊडैयॊंदिगॆ ( पद्य रचिसलु उपयोगिसुव व्याकरणद अंश) श्री कृष्णन दैविक पादगळल्लि गौप्य सेवॆयन्नु माडिद, कित्तु हाकबहुदादंतह अनेक हूविन वनगळन्नु हॊंदिरुव आऴ्वार्तिरुनगरिय नायकनाद नम्माऴ्वार् साविर पासुरगळन्नु ,आत्म उन्नति पडॆयलु ऒंदे मार्गवाद कृष्णन चरणगळल्लि अर्पिसिदरु. साविर पासुरगळल्लि ई पदिगवन्नु पूर्तियागि कलितु पठिसुवरु संसारद ऐश्वर्य मत्तु स्वयं संतोषद दुःखदल्लि मुळुगुवुदरिंद बिडुगडॆयागि आत्मवन्नु उन्नतिगॊळिसुवुदरल्लि ऒळगागि, ऎंपॆरुमानिन बळि भक्तियन्नु हॊंदुत्तारॆ.
+
+मूल : <https://divyaprabandham.koyil.org/index.php/2020/05/thiruvaimozhi-4-1-simple/>
+
+अडियेन् रामानुज दासि कुमुदवल्लि
+
+आर्कैव् माडलागिदॆ : [https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.org/)
+
+प्रमेयं (लक्ष्य) – [https://koyil.org](https://koyil.org/)  
+प्रमाणं (धर्मग्रंथगळु) – [http://granthams.koyil.org](http://granthams.koyil.org/)  
+प्रमाता (बोधकरु) – [http://acharyas.koyil.org](http://acharyas.koyil.org/)  
+श्रीवैष्णव शिक्षण/मक्कळ पोर्टल् – [http://pillai.koyil.org](https://pillai.koyil.org/)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**पदकॊंडव पाशुरमु-**  दुःखालन्नी तॊलगिन तरुवात आत्मोद्दारणये ई पदिगमु यॊक्क फलितमनि आळ्वारु विवरिस्तुन्नारु..
+
+अंदे उय्य प्पुगुमाऱॆन्ऱु कण्णन् कळल्गळ् मेल्  
+कॊय्‌ पूं पॊळिल् शूळ्‌ कुरुगूर् च्चडगोपन् कुऱ्ऱेवल्  
+शॆय्‌ कोलत्तु आयिरं शीर्‌ त्तॊडै प्पाडल्‌ इवै पत्तुं  
+अह् कामल्‌ कऱ्पवर् आळ्तुयर्‌ पोय्‌ उय्यऱ्प आलरे
+
+विरपूसिन पूल तोटलु पुष्कलंगा उन्न आळ्वार्तिरुनगरिकि नायकुडैन नम्माळ्वारु, कृष्णुडि दिव्य पादालकु चेसे रहस्य सेवगा सीर् मरियु तॊडै उन्न ई वॆय्यि पासुरमुलनु पाडारु, अवि आत्म उद्धरणकि एकैक साधनमुलनि नॊक्कि चॆप्पारु. ई वॆय्यि पाशुरमुललो ई पदिगमुनु नेर्चुकॊनि ऎवरैते पठिस्तारो, वारिकि प्रापंचिक ऐश्वर्यमु मरियु आनंदंलो मुनिगि उन्नामन्न दुःखमु निर्मूलिंचबडुतुंदि. भगवत्भक्तिकि दारितीसे आत्मोद्धारणलो पाल्गॊंटारु.
+
+अडियेन् श्रीदेवि रामानुजदासि
+
+मूलमु : <https://divyaprabandham.koyil.org/index.php/2020/05/thiruvaimozhi-4-1-simple/>
+
+पॊंदुपरिचिन स्थानमु – <https://divyaprabandham.koyil.org/>
+
+प्रमेयमु (गम्यमु) – [https://koyil.org](https://koyil.org/)  
+प्रमाणमु (प्रमाण ग्रंथमुलु) – <http://granthams.koyil.org>  
+प्रमात (आचार्युलु) – <http://acharyas.koyil.org>  
+श्रीवैष्णव विद्य / पिल्लल कोसं – [http://pillai.koyil.org](https://pillai.koyil.org/)
+</details>
 </details>
 </details>

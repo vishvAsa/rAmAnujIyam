@@ -270,4 +270,139 @@ svAmi DeSikan describes the key aspect of this pASuram that reflects BhagavAn's 
 
 Again, note that AzhvAr stresses the need for our devotion to Him - nAnum nIyum in-nEr niRkil - if we continue to be steadfast in our devotion to Him, then He will not let anything happen to us. Otherwise, does He not help? Of course, He does - He gives us another opportunity through another birth and a fresh body, with its sense organs, etc., according to our karma. But what AzhvAr is talking about is the state where one's thought, word and deed are unswervingly dedicated to Him; for those, He ensures that the disease of being infected with desire and anger, and all other such diseases do not come anywhere near them.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the sixth pAsuram – When the heart said “such easily approachable emperumAn will not leave us”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says to his heart “If we stop leaving him citing our disqualification and acknowledge his help, he will never leave us”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says to his heart “if both of us are aligned in our speech, emperumAn who has most distinct relationship with us, will never let us grieve”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+thAyAyum – being affectionate like mother  
+thandhaiyAyum – looking after the well-being like father  
+ivvulaginil – in this world (which does not understand his glories)  
+vAyum – descended  
+Isan – out of his eternal lordship  
+maNivaNNan – manifesting his beautiful bluish gem like form to me, benevolently  
+endhai – being my master accepting my service (by doing all which had been said thus far)  
+nenjamE – Oh heart!  
+nIyum – you (who are humble to be ordained to worship) also  
+nAnum – me (who is having you as my tool)  
+i – in this manner explained thus far  
+nEr – not reject his favour  
+niRkil – if we stand by  
+mEl – future  
+maRRu – anything else (other than what is natural)  
+Or nOyum – any disease  
+sArkodAn – will not let them approach us  
+sonnEn – told you (this most important meaning)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is like mother who looks after the desires of the children and father who looks after the well-being of the children, descended into this world solely due to his eternal relationship and favoured me with his bluish gem like form and thus became my master. Oh heart! If you and I stand by the aspect of not rejecting his help as explained thus far, I tell you that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) will ensure that no diseases would approach us for eternity.
+
+nOy – disease – Here it indicates ahankAram (ego), arththa (material wealth), kAma (lust) and sarIra sambandham (being attached to material body), karma sambandham (being bound in worldly activities) which are the causes for such ahankAra etc. It also indicates the aspect of separating from [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) considering one’s own disqualification.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *nIyum nAnum innEr niRkil* – If you, who went behind garudAzhwAr (in
+  search of
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/))
+  and I, having you as my assistant. who are going to enjoy the results,
+  remain without excluding his help, i.e., as long as we are not like it
+  is stated in srI rAmAyaNam yuddha kANdam 36.11 “*na namEyam*” ( I will
+  not worship).
+- *mEl maRROr nOyum sArkodAn* – he will protect from following types of
+  diseases of leaving
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/):
+  - considering oneself very lowly and leaving
+    [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  - praying for ulterior benefits from
+    [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+    and on acquiring them, leaving him after that
+  - considering oneself as disqualified to approach
+    [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+    and thus leaving him
+  - pursuing other means (like karma gyAna bhakthi yOgams etc) and
+    leaving
+    [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+    \[It would take a really long time to reach
+    [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+    by these means\]
+  - reaping the results of previous sins which will lead to leaving
+    [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+- *nenjamE sonnEn* – In this situation,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is like
+  [thirukkOshtiyUr
+  nambi](http://acharyas.koyil.org/index.php/thirukkoshtiyur-nambi/) who
+  preserved the confidentiality of bhagavath vishayam from others \[Even
+  to instruct the meanings of charama slOkam, he made
+  [emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) walk
+  18 times and he instructed only after
+  [emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) vowed
+  not to reveal it to unqualified persons\]! After explaining to his
+  heart, AzhwAr regrets/censures like krishNa who said in [bhagavath
+  gIthA](http://githa.koyil.org/) 18.67 “*idham thE na athapaskAya*” (Do
+  not reveal to those who are not austere). krishNa revealed charama
+  slOkam ([bhagavath gIthA](http://githa.koyil.org/) 18.66) to arjuna
+  after seeing dhraupathi’s pitiful state of disheveled hair. But after
+  revealing that, thinking about the greatness of charama slOkam, he
+  thinks “I have thrown a very expensive gem into the sea” and said
+  “*padhaN padhaN*” (alas! alas!). Second explanation is: my instruction
+  is valuable, but those who do not have faith in this will not benefit.
+- *thAyum thandhaiyumAy* – Caring like mother and father, but is much
+  greater than they are.
+- *ivvulaginil vAyum Isan* – When a child falls into a well, the mother
+  will jump in there as well to rescue the child – similarly,
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  jumps into samsAram to rescue the
+  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s
+  from here.
+
+What is the reason for him descending here?
+
+- *Isan* – Since he is the rightful master. Alternatively it can be
+  explained that he descends into the material realm, eliminates the
+  lordship of others and thus establishes his supremacy over all.
+- *maNivaNNan endhaiyE* – By showing his physical beauty, he eliminated
+  my material desires, he showed his lordship and established my
+  servitude towards him.
+
+As declared \[by vEdha vyAsa bhagavAn\] “…*sathyam sathyam…*” (There is no sAsthram greater than vEdham, there is no God superior to kEsava – this is truth, truth and truth again), this is truth.
+</details>
+</details>
 </details>

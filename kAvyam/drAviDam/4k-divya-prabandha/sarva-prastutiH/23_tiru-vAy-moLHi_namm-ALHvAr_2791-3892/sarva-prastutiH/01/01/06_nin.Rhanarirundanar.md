@@ -284,4 +284,182 @@ pASuram starting with "ninRanar irundanar kiDandanar": svAmi DeSikan gives the g
 
 SrImad TirukkuDandai ANDAvan explains the concept involved here by pointing out that He is the antaryAmI in those whose actions include standing, sitting, lying down, or walking. (ninRanar irundanar kiDantanar tirindanar) This covers everything a cetana can do, and these are examples of pravRtti. Those who desist from doing any of these actions - ninRilar, irundilar, kiDantilar, tirintilar (nivRtti) also have Him as their antaryAmI, and so He is responsible for their [[P68]] inactions also. Works and the absence of works are all as He ordains. SrImad ANDavan's words are: niRpadu, utkAruvadu, paDuppadu mudaliya pravRttikaLaic ceikiravarkaLukkum avan antaryAmIyAga irukkiRAn.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s introduction**
+
+This pAsuram explains that the actions and inaction of all [chith (sentients)](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) and [achith (insentients)](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/) are under the adhInam (control) of bhagavath sankalpam (divine will of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)).
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](https://acharyas.koyil.org/index.php/2013/03/22/vadhi-kesari-azhagiya-manavala-jiyar-english/)‘s introduction**
+
+[nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) explains that all actions/inaction are under [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s control through [sAmAnAdhikaraNyam](https://divyaprabandham.koyil.org/?p=1996 "thiruvAimozhi – 1.1.4 – nAm avan").
+
+**Highlights from [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)‘s introduction**
+
+Same as [vAdhi kEsari azhagiya maNavALa jIyar](https://acharyas.koyil.org/index.php/2013/03/22/vadhi-kesari-azhagiya-manavala-jiyar-english/)‘s introduction
+
+**Highlights from [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)  **
+
+[nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) 
+explained previously that the sustenance of leelA vibhUthi is under the control of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/). In this pAsuram, he explains that leelA vibhUthi’s pravruththi (actions) and nivruththi (inaction) are working under the divine will of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+ninRanar irundhanar kidandhanar thirindhanar – entities which are the abode of the actions of standing, sitting, lying down and walking (are under the full control of [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/))  
+ninRilar irundhilar kidandhilar thirindhilar – entities which are the abode of the inaction (not standing, not sitting, not lying down, not walking) (are under the full control of [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/))  
+enRum – always  
+oru iyalvinar – having  such quality  
+ena – as  
+ninaivu ariyavar – inconceivable  
+enRum – always  
+oru iyalvodu ninRa – being distinct from all other entities  
+em thidar – our lord who is firmly established by sAsthram (which is the strongest and most authentic evidence)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) is the controller of all entities for their actions (such as standing, sitting, lying down, walking etc) and inaction (not standing, not sitting, not lying down, not walking etc). Such [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) is inconceivable and being distinct from all other entities . He is our lord who is firmly established by sAsthram which is the strongest and most authentic evidence.
+
+Instead of quoting niRRal, iruththal, etc., (the actions), AzhwAr quotes (ninRanar, irundhanar, etc) the persons who have such actions/inaction. This is because actions/inaction always depend on the individual. Since, previously it was established that all [chith (sentients)](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) and [achith (insentients)](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/) are under full control of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), here the focus is on the actions/inaction of such entities. A question is raised – it looks OK to say actions require [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s will. But does inaction require his will? Yes, even to be detached from sinful activities, unless [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) allows, such thing cannot be accomplished. So, both actions and inaction require [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s approval.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)‘s vyAkyAnam**
+
+This pAsuram explains that the actions and inaction of all [chith (sentients)](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) and [achith (insentients)](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/) are under the adhInam (control) of bhagavath sankalpam (divine will of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)).
+
+**Highlights from [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s vyAkyAnam  **
+
+- Since
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  has many prakArams (attributes/aspects), he cannot be limited to any
+  one attribute/aspect.
+- “*em*” emphasises personal favour received by AzhwAr from
+  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/).
+
+**Highlights from [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)‘s vyAkyAnam**
+
+Similar to [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)  **
+
+- Though ninRanar (one who is standing) etc., are identified instead of
+  niRRal (the action of standing) etc., this pAsuram is focussed on
+  establishing that the actions (and inaction) of everyone are under the
+  control of
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  since the individual entities themselves are under the control of
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) has
+  been previously established. An example is cited for this aspect from
+  yajur vEdham. “*aruNayA pingAkshayA sOmam krINAthi*” (Purchase sOma
+  plant by giving red colored cow with golden eyes). Already it is
+  explained in other places that cow should be given in exchange for
+  sOma plant. So, the important aspect is red color and golden eyes.
+  Similarly, since the all sentient/insentient entities being under full
+  control of
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) has
+  already been explained, the focus is on the actions/inaction of such
+  entities. But if we take this example, sAmAnAdhikaraNyam cannot be
+  explained. So, in this case, it is explained that standing etc are the
+  aspects of jIvAthmA and that jIvAthmA is fully dependent on
+  [paramAthmA](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
+  Thus, all actions/inaction are under the full control of
+  [paramAthmA](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)/[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
+- *ninRilar* … – When some one asks
+  [embAr](https://acharyas.koyil.org/index.php/2012/09/07/embar/) “It is
+  understandable that one’s actions are dependent on
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
+  But does inaction depend on
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)?” [embAr](https://acharyas.koyil.org/index.php/2012/09/07/embar/)
+  replies “When thrisangu was pushed down from svargam, viswAmithra
+  stopped him from falling. So, even for negating an action, unless
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
+  will is there, that will not happen”.
+- *enRumoriyalvinar ena ninaivu ariyavar* – Even if one keeps on trying
+  as long as time exists (eternally) he cannot comprehend the true
+  nature/attributes of
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
+- *em thidar* –
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  is emphasised greatly in vEdham which is most authentic due to its
+  being apaurushEyam (Note: apaurushEyam means not written by any person
+  – not even by
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  himself. [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  only reveals the eternal vEdham time and again).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Sixth pAsruam. [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) explains that all actions/inaction are under [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s control through [sAmAnAdhikaraNyam](https://divyaprabandham.koyil.org/?p=1996 "thiruvAimozhi – 1.1.4 – nAm avan").
+
+*ninRanar irundhanar kidandhanar thirindhanar*  
+*ninRilar irundhilar kidandhilar thirindhilar*  
+*enRumoriyalvinar ena ninaivariyavar*  
+*enRumoriyalvodu ninRa em thidarE*
+
+[emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) is the controller of all entities for their actions (such as standing, sitting, lying down, walking etc) and inaction (not standing, not sitting, not lying down, not walking etc). Such [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) is inconceivable and being distinct from all other entities. He is our lord who is firmly established by SAsthram which is the strongest and most authentic evidence.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+छटवा पासुरम : नम्माळ्वार समझाते हैं कि कर्म /अकर्म सारे सामानाधिकरण्यम द्वारा भगवान् के नियंत्रण में है।  
+
+*नींरनर इरुंदनर किडंदनर तिरिंदनर *
+
+*निंड्रिलर इरुंदिलर किडंदिलर तिरिंदिलर *
+
+*एँरुमोरियलविनर एन निनैवरियवर *
+
+*एँरुमोरियलवोडु नींर एम् तिडरे *
+
+एम्पेरुमान सारे तत्वों के कर्म (जैसे खड़ा होना, बैठना, लेट जाना, पैदल चलना) और अकर्म (खड़ा न होना, नहीं बैठना, लेटे न रहना , पैदल न चलना) के नियंता हैं।  ऐसे एम्पेरुमान अचिंत्य और सारे अन्य तत्वों से विशिष्ट हैं।  ये  हमारे भगवान हैं जो शास्त्रों से स्थापित किये गए हैं और शास्त्र ही सबसे विश्वसनीय साक्ष्य हैं।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+आऱाम् पासुरम्। ऎल्ला प्रव्रुत्ति (सॆयल्बाडु), निव्रुत्तिगळुम् (सॆयल्बडामल् इरुप्पदु) ऎम्बॆरुमाऩिऩ् अदीऩत्तिल् उळ्ळऩ ऎऩ्ऱु सामाऩादिगरण्यात्ताले अरुळिच्चॆय्गिऱार्।
+
+*निऩ्ऱऩर् इरुन्दऩर् किडन्दऩर् तिरिन्दऩर्*  
+*निऩ्ऱिलर् इरुन्दिलर् किडन्दिलर् तिरिन्दिलर्*  
+*ऎऩ्ऱुमॊरियल्विऩर् ऎऩ निऩैवरियवर्*  
+*ऎऩ्ऱुमॊरियल्वॊडु निऩ्ऱ ऎम् तिडरे*
+
+निऱ्ऱल् इरुत्तल् किडत्तल् तिरिदल् आगिय प्रव्रुत्तिगळुक्कु इरुप्पिडमाऩ पॊरुळ्गळुम्, निव्रुत्तिक्कु इरुप्पिडमाऩ पॊरुळ्गळुमाय्, इदऩाले, ऎऩ्ऱुम् ऒरु कुऱिप्पिट्ट तऩ्मैयै उडैयवर् ऎऩ्ऱु निऩैक्क मुडियादवऩाय् इरुप्पाऩ् ऎम्बॆरुमाऩ्। ऎल्लाप् पॊरुळ्गळिलुम् इरुन्दु वेऱुबट्टवऩ्। वेदम् ऎऩ्ऱ उऱुदियाऩ प्रमाणत्ताले अऱियप्पडुबवऩ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+**६.पासुरम्-** ई पासुरदल्लि आऴ्वार् ऎल्ला क्रियॆगळु मत्तु निष्क्रियॆगळन्नु ऎंपॆरुमान् सामानाधिकरण्यद मूलक नियंत्रिसुत्तानॆ ऎंदु विवरिसुत्तारॆ.  
+  
+**निन्रनर् इरुन्दनर् किडंदनर् तिरिन्दनर्  
+निन्रिलर् इरुन्दिलर् किडंदिलर् तिरिंदिलर्  
+ऎन्रुमोरियल्विनर् ऎन निनैवु अरियवर्  
+ऎन्रुमॊरु इयल्वॊडु निन्र ऎम् तिडरे!**  
+  
+ऎल्ला अस्तित्वगळ क्रियॆ ( निल्लुवुदु, कूरुवुदु, मलगुवुदु, नडॆयुवुदु इत्यादि) मत्तु निष्क्रियॆगळन्नू( निल्लदिरुवुदु, कूरुवुदिरदु, मलगुवुदिरदु, नडॆयदॆ इरुवुदु इत्यादि)आ ऎंपॆरुमानने नियंत्रिसुत्तानॆ.  
+ऎल्ला अस्तित्वगळिंदलू विशिष्टनाद, भावनातीतनाद अ ऎंपॆरुमानने नमगॆ नायक ऎंदु प्रबलवाद मत्तु अधिकृतवाद शास्त्र स्थापिसिदॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**आरव पाशुरमु-** . अन्नि कार्य अकार्यमुलनु भगवान् सामानाधिकरण्यंतो नियंत्रिस्ताडु अनि नम्माळ्वार्लु विवरिस्तुन्नारु.
+
+निन्ऱनर्‌ इरुंदनर्‌  किडंदनर्‌ तिरिंदनर्  
+निन्ऱिलर्‌ इरुंदिलर्‌  किडंदिलर्‌ तिरिंदिलर्  
+ऎन्ऱुमोर्‌ इयल्विनर्‌ ऎन निनैवरियवर्  
+ऎन्ऱुमोर्‌ इयल्वॊडु निन्ऱवॆंदिडरे
+
+‌‌समस्थ तत्वमुल क्रियलनु (निलबडटं, कूर्चोवडं, पडुकोवडं, नडवडं मॊदलैनवि) मरियु निष्क्रियात्मकत चर्यलनु (निलबडकपोवडं, कूर्चोवकपोवडं, पडुकोक पोवडं, नडवक पोवडं) भगवानुडु नियंत्रिस्ताडु. इटुवंटि ऎंबॆरुमान् ग्रहिंच शक्यं कानि विशिष्थतगलिगिनवाडु. प्रामाणिक ऋजुवुलैन शास्त्रमुचे दृढीकरिंचबडिन अतडु ना प्रभुवु.
+</details>
+</details>
 </details>

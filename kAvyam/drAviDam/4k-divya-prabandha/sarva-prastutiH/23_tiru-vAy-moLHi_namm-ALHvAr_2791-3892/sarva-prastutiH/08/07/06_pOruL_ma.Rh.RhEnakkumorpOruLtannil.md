@@ -1,7 +1,6 @@
 +++
 title = "०६ पॊरुळ् मऱ्ऱॆनक्कुमोर्पॊरुळ्तन्निल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६३४ - ०६</summary>
 
 पॊरुळ् मऱ्ऱॆनक्कुमोर्पॊरुळ्तन्निल् शीर्क्क  
@@ -171,5 +170,108 @@ Is there at all any other to whom He will give of Himself?
 \(ii\) The enchanting description of the Lord’s exquisite charm, as set out, in detail, in the original text of this song, does not stem so much from the Lord’s natural charm as from the extra lustre and grandeur imparted to His whole Form, limb by limb, by His union with the Āḻvār.
 
 \(iii\) Reference to the lotus flowers blooming on the crest of an emerald mount is a grand piece of poetic imagery, flight of poetic fancy.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the sixth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) gave himself to me due to his great desire towards me and not because there would be no one to enjoy him, who has greatly distinguished beauty, if he gave me some other benefit”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(with which he has given himself to me)  
+karu mANikkak kunRaththu – on top of a dark carbuncle hill  
+thAmarai pOl – reddish/fresh like a blossomed bush of lotus flowers  
+thirumArvu – divine chest  
+kAl – divine feet  
+kaN – divine eyes  
+kai – divine hands  
+sem – reddish  
+vAy – divine lips  
+undhiyAn – one who has divine navel  
+maRRu – other  
+poruL thannil – among the goals/benefits  
+enakkum – for me  
+Or – a  
+poruL – benefit  
+sIrkka – in the best way  
+tharum El – if he gives  
+pinnai – then  
+avan – he  
+thannai – himself (who is the ultimate goal)  
+Arkku – to whom  
+kodukkum – will he give?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) resembles a dark carbuncle hill with a reddish/freshly blossomed lotus flower bush, with his divine chest, divine feet, divine eyes, divine hands, reddish divine lips and divine navel; If such emperumAn bestows a benefit among the other goals/benefits in the best way to me, then, to whom will he give himself? Implies that emperumAn did not bestow other benefits \[and bestowed himself\] to [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) due to not having an apt entity who can receive him, but due to his mercy.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *poruL …* – If he bestows another superior benefit among the
+  purushArthams (goals/benefits).
+- *pinnai yArkku avan thannaik kodukkum* – Is there any one who can
+  quickly accept him?
+
+When asked “Why? Is there no one who can accept him?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says,
+
+- *karu mANikkam …* – Would any one accept such neem juice \[AzhwAr is
+  sarcastically highlighting
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as
+  neem juice which is bitter\]?
+- *karu mANikkak kunRaththu* – \[dark carbuncle hill\] The example for
+  emperumAn, who is the refuge.
+- *thAmarai pOl* – \[lotus flower\] The example for his individual
+  limb-wise beauty.
+- *thiru mArvu* – The divine chest where pirAtti, who is the
+  purushakAram \[one who presents the situation of AthmAs to
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and
+  recommends on their behalf\], resides.
+- *kAl* – The divine feet one will fall at, after being won over by the
+  divine togetherness of emperumAn and pirAtti.
+- *kaN …* – The eyes which shower their cool glance at those who fall at
+  the feet, the eyes which will lift them up and embrace them, the lips
+  which will speak sweet words and the divine navel which is enjoyable
+  for them. Didn’t
+  [thiruppANAzhwAr](http://acharyas.koyil.org/index.php/thiruppanazhwar/)
+  say in amalanAdhipirAn 3 “*undhi mEladhanRO*” (my mind is fully
+  dependent on your navel).
+</details>
 </details>
 </details>

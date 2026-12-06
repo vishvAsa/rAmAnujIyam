@@ -1,7 +1,6 @@
 +++
 title = "११ तॆरिदल् निनैदल्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३४४१ - ११</summary>
 
 तॆरिदल् निऩैदल् ऎण्णल् आगात् तिरुमालुक्कु,  
@@ -220,5 +219,122 @@ Of the Lord Supreme, Who did all the worlds gulp down.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Lord is, no doubt, to be realised through learning, contem plation and meditation but all these, by themselves, will be of no avail, unless accompanied by deep love for Him. The Āḻvār plunges himself down to the bottom-most depth of service, like unto the extremely thirsty diving into the deep pocket of water in the river bed. This is the only way by which he could ward off the postures of the worldlings on the one hand, and the intensity of his longing for communion with the Lord, on the other. In this very vein, the Āḻvār spells out the benefit accruing from the recital of the songs in this decad, namely, getting absorbed in the intimate service of the Supreme Lord.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who learned this decad will become confidential servitors for [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)“.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains the result as “This decad will make those who are connected to it to be unflinching servitors to the one who is the protector of all”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+theridhal – having clarity (through hearing)  
+ninaidhal – thinking (firmly through contemplation)  
+eNNal – even if fixed in mind (through repeated meditation)  
+AgA – without any limit  
+thirumAlukku – for [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is the consort of SrI mahAlakshmi  
+uriya thoNdar – for those who became exclusive servitors  
+thoNdar – for those who are servitors  
+thoNdan – servitor  
+satakOpan – [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
+
+(distinguished nature of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) and  that of other aspects)  
+theriya – in detail  
+sonna – mercifully spoke  
+Or AyiraththuL ippaththum – this decad among the thousand pAsurams
+
+(those who practice it)  
+ulagam uNdARku – one who protected everything  
+uriya thoNdar – exclusive servitor  
+Akkum – will make.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Even if fixed in mind after having clarity and thinking upon, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is the consort of SrI mahAlakshmi, is beyond limits; [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who is the servitor for those servitors of the exclusive servitors of such emperumAn, mercifully spoke in detail in this decad among the thousand pAsurams; one who practices this decad will be made an exclusive servitor of emperumAn who protected everything.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *theridhal* … – For SrIman nArAyaNa who cannot be restricted within
+  any limits by SravaNa (hearing), manana (contemplation) and
+  nidhidhyAsithavya (repeated meditation). As said in katOpanishath
+  1.2.23 “*nAyamAthmA pravachanEna labhya:*” (This
+  [paramAthmA](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  cannot be attained by mere hearing, meditation etc without devotion) –
+  he is beyond conception for mere hearing etc; otherwise (when hearing
+  etc were performed with love) these will lead to experience.
+- *thirumAlukku* – The reason for this (his inconceivable nature) is his
+  being the consort of SrI mahAlakshmi; this is the identity of being
+  the supreme lord.
+- *thirumAlukku uriya thoNdar thoNdar thoNdar satakOpan* –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who is an
+  exclusive servitor of sarvESvara who is the consort of SrI
+  mahAlakshmi. Due to the cruelty of having contemplated upon the nature
+  of this material realm and due to the overwhelming emotions of having
+  immersed in bhagavath vishayam, just as a very thirsty person will
+  plunge into a pond,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is engaging
+  in the ultimate stage of servitude (i.e. being the servitor of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  servitors). This is the nature of AzhwAr’s aham budhdhi (thinking
+  about self). When one is a dhEhAthmAbhimAni (considering body as
+  soul), one would have his/her aham budhdhi on the body; when one knows
+  that there is something different from the body, one would have
+  his/her aham budhdhi on AthmA; when one contemplates oneself to be a
+  servitor of
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
+  one would stop at the layer of prakAra (forms/attributes) of
+  emperumAn, and would leave after accepting wealth etc; when one
+  considers “SEshathvam” (servitude) is the goal, one should consider
+  oneself to be a servitor of emperumAn’s servitors. After
+  [thiruvAimozhi
+  3.7](https://divyaprabandham.koyil.org/index.php/2016/09/thiruvaimozhi-3-7-payilum/)
+  “*payilum sudaroLi*“, AzhwAr’s aham budhdhi stretches upto being a
+  servitor of servitors of emperumAn. Only if one reaches this stage, he
+  is in ananyArha SEshathvam (exclusive servitude).
+- *theriyach chonna …* – This decad which explains the greatness of
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  and the defect of this material realm in detail.
+- *uriya thoNdarAkkum ulagam uNdArkkE* – This decad will make one become
+  an exclusive servitor of sarvESvara who is the protector of all.
+- *uriya thoNdarAkkum* – True servitors are those who will not discard
+  bhagavath vishayam even if it turns bad and this material realm turns
+  good.
+</details>
 </details>
 </details>

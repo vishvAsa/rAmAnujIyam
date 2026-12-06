@@ -1,7 +1,6 @@
 +++
 title = "०७ अदुवेवीडु वीडुपेऱ्ऱिन्बन्तानुमदुतेरि"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६४६ - ०७</summary>
 
 अदुवेवीडु वीडुपेऱ्ऱिन्बन्तानुमदुतेरि  
@@ -160,5 +159,106 @@ Will for ever remain so, “asking what is heaven and heavenly bliss?”
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār affirms that this and this alone (the *modus operandi*, indicated in the preceding song) is the way to achieve self-realisation and the bliss resulting therefrom. Attempts made, in any other manner, will not fructify. It is only through a total abandonment of all desires passing in one’s mind, except the desire for the ‘Ātman’ (Self, forming the Lord’s attribute), with no chances of their sprouting again, one is said to be steady in the knowledge of the Self (Bhagavad Gītā II.55). With a mind steadied in this manner, the vision of the soul is acquired and such an acquisition is, however, worthless, if it does not hinge upon the service of the Lord, in keeping with the essential nature of the soul.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the seventh pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “If one can give up AthmA instead of pursuing it as said here \[previously, as an independent entity instead of considering it to be bhagavAn’s subservient entity\], that will be the liberation and the joy acquired through such liberation”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who don’t pursue AthmA as explained previously, will suffer in samsAram without experiencing AthmA”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Seventh pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who don’t attain AthmA with the help of the means explained previously, having doubts in that, will suffer greatly”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+adhuvE – the enjoyment of self (who is a form of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), as explained previously)  
+vIdu – is mOksham (liberation);  
+vIdu pERu – attained from that liberation  
+inbam thAnum adhu – the joy itself  
+thERi – determined  
+edhuvE thAnum – all matter and material aspects  
+paRRu – attachment (in them being enjoyment, the tools for enjoyment and the abodes for enjoyment)  
+inRi – eliminating  
+yAdhum – ruchi (taste) and vAsanA (impression) (which came about from that attachment)  
+iligaL AgiRkil – when eliminated  
+adhuvE – that AthmA anubhavam (self enjoyment, which was highlighted previously)  
+vIdu – liberation  
+vIdu pERu – caused by that liberation  
+inbam thAnum – bliss  
+adhu – that is;  
+thERAdhu – without determining (the AthmA to be a form of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/))  
+‘edhu – what is  
+vIdu – liberation?  
+inbam – joy (attained from that)  
+edhu – what is?’  
+enRu – as  
+eyththAr – those who have mental weakness  
+eyththAr eyththArE – will suffer due to entering into womb and hell \[remain for ever in samsAram\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The enjoyment of self is mOksham; having determined that the joy attained from that liberation as the goal, when attachment from all matter and material aspects and ruchi and vAsana are eliminated, that is liberation and the bliss caused by such liberation; those who have mental weakness, being unable to determine “what is liberation? what is joy?” will suffer due to entering into womb and hell.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *adhuvE vIdu* – Whatever has been explained previously is the
+  liberation of attaining self realisation/enjoyment.
+- *vIdu pERRu inbam thAnum adhu* – That is the joy acquired while
+  attaining such libertaion.
+- *thERi* – having clarity in this manner
+- *edhuvE thAnum paRRu inRi* – Being detached from matter and material
+  aspects.
+- *yAdhum iligaL AgiRRil* – When freed from ruchi and vAsanA in them.
+  Practicing karma \[yOga\], having gyAna \[yOga\], attaining the state
+  of “*sthitha pragya*” \[Can be seen in SrI bhagavath gIthA 2nd chapter
+  from [SlOkam 54](http://githa.koyil.org/index.php/2-54/)\], being
+  established in yOga, when one attains self realisation.
+- *adhuvE vIdu* – That Athma prApthi (attaining self) explained
+  previously, is liberation.
+- *vIdu pERRu inbam thAnum adhu* – The joy acquired in that liberated
+  state is also part of that self enjoyment.
+- *thERAdhu* – Not having clarity in this manner.
+- *edhuvE vIdu Edhu inbam enRu eyththAr* – Those who become weak
+  thinking “What is mOksham? What is the joy acquired in that state of
+  mOksham?”
+- *eyththAr eyththArE* – They will greatly suffer by repeatedly
+  weakening; meditating upon the true nature of AthmA without the proper
+  practice of yOga SASthram or without being supported by
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
+  is of no use.
+</details>
 </details>
 </details>

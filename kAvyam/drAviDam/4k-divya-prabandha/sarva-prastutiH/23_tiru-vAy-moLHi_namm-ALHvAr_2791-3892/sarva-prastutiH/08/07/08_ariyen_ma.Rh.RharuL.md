@@ -1,7 +1,6 @@
 +++
 title = "०८ अरियेन् मऱ्ऱरुळ्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६३६ - ०८</summary>
 
 अरियेन् मऱ्ऱरुळ् ऎन्नैयाळुम् पिरानार्  
@@ -166,5 +165,111 @@ Does His grace solely extend, out of His own accord.
 \(i\) The Āḻvār expatiates on the Lord’s sweet, spontaneous grace (nirhetuka kṛpā) inasmuch as the grace, with which He has now flooded him, is itself a matter of such voluntary grace. The Lord of the universe has shifted the venue of His vast governance to the heart-region of the Āḻvār. What else is this but the Lord’s spontaneous grace and is there at all any need to adduce any other example? In this song, the Āḻvār thus pin points the Lord’s spontaneous grace, extolling the Lord as one, who sheds His voluntary grace on those whom He singles out for such favours and has thus chosen to get Himself firmly lodged in the Āḻvār’s mind. While the Āḻvār looks upon himself, as the lowliest of the lowly, the Lord regards him as one far more precious than all the worlds put together.
 
 \(ii\) In the hymns of the Āḻvār where the Lord’s grace is expounded there might appear to be mutual contradictions in some places to the superficial reader, but a critical and cogent study will remove such doubts. This position has been thrashed out in aphorisms 393 and 394 of “Śrīvacana Bhūṣaṇam”; the reader is invited to study either the original text or the English rendering thereof by the author of this work.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the ninth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “For [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) to come and unite with me in this manner, there is no reason other than his mercy”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+maRRu – anything else  
+aruL – as favour  
+aRiyEn – I don’t think;  
+ennai – me  
+ALum – enslaved  
+pirAnAr – great benefactor  
+seyvArgatku – to whom he thought of helping  
+veRidhE – without any cause  
+ugandhu – happily  
+aruL – favour  
+seyvar – will do;
+
+(how)  
+siRiyEnudai – me who is very lowly  
+sindhaiyuL – in heart  
+mU ulagum – three worlds  
+neri A – without disregarding the protector-protected relationship  
+than vayiRRil – inside him  
+koNdu – having  
+ninRozhindhAr – he stood;
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+I don’t think about anything as his favour; the great benefactor who enslaved me, will happily do favours without any cause, to whom he thought of helping; he who is having the three worlds inside him without disregarding the protector-protected relationship, stood in my heart, in me who is very lowly. \[Implies – because of this great favour, I don’t consider anything else as favour\]
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *aRiyEn maRRu aruL* – I don’t know any other favour of his.
+- *ennai ALum pirAnAr* – The benefactor who accepts my service.
+- *veRidhE aruL seyvar* – Will shower his nirhEthuka krupai (causeless
+  mercy).
+
+When asked “to whom?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says,
+
+- *seyvArgatku* – To those he considered to pursue as said in kata
+  upanishath 1.2.23 “*yamEvaisha vruNuthE*” (one who is desired by the
+  supreme lord). If he only helps those who put in some effort, then
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) would not
+  have said “*veRidhE*” (causelessly). But should there not be some
+  reason for this mercy? (His) Happiness is the reason; it is said in
+  SrI bhAshyam “*priya thama Eva hi varaNIyO bhavathi*” (Isn’t the one
+  who is desired by
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
+  pursued by emperumAn?) Even when a chEthana has ruchi (taste/intent)
+  towards bhagavAn, that is only considered as a distinguished nature of
+  the sentient being and not considered as means for the goal.
+
+When asked “Where did you find his causeless mercy?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “should I seek outside?”
+
+- *siRiyEnudaich chindhaiyuL* – I am so lowly; still I see him in my
+  heart.
+- *mU ulagum …* – An owner will care for his possessions due to the
+  relationship (owner – owned). One who properly cares for his
+  belongings, remained in my heart and interacted with me improperly.
+  Due to considering himself as lowly,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) considers
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  interactions with him to be improper. emperumAn considers AzhwAr to be
+  greater than the three worlds; AzhwAr considers himself to be lower
+  than the three worlds.
+</details>
 </details>
 </details>

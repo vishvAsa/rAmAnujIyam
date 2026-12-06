@@ -1,7 +1,6 @@
 +++
 title = "०५ शिरप्पिल् वीडु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_२९९५ - ०५</summary>
 
 सिऱप्पिल्वीडु सुवर्क्कम्नरगम्,  
@@ -202,5 +201,112 @@ Forgetting Him at no time and thus be full of mirth.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Āḻvār’s sole concern is to remain steeped for ever in the enjoyment of the Lord’s wondrous deeds and auspicious traits, displayed during the numerous incarnations taken at His sweet volition.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fifth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Let the soul be the same as body; Or let the one who is different from body be the soul; it is irrelevant; my goal is to enjoy all the various incarnations which were taken by [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) for his devotees’ sake”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I want the happiness of not forgetting this ISwaran who reveals this total dependence to me”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+In the fifth pAsuram – when asked “What is your true nature? The goal should match your nature”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies “It does not matter who I am; what matters is that, whoever I am, I should exist for his sake only”.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Fifth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) first desired for service through mind, speech and body and said “You should eliminate everything that is for “me” and simply engage my these three faculties (mind, speech and body) for your pleasure alone”; [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) thinks “this kind of dealings cannot be had with samsAris (worldly people); so let us investigate what AzhwAr thinks of himself while praying for this” and asked “Who are you desiring this favour from me?” AzhwAr replied “Some say ‘dhEham (body) is the same as [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) (soul)’; others say ‘since without indhriyams (senses), the body cannot do anything, the senses are the soul’; few others say ‘even those senses cannot grasp and understand the objects when not supported by manas (mind), so mind is the soul’; few others say ‘even the mind works only with the support of prANas (vital airs – prANa, apAna etc), so vital air is the soul’; few others say even if all are present, unless adhyavasAyam (firm knowledge) is there, there is no use; so, budhdhi (intellect) is the soul’; finally, some say ‘some thing is beyond all of these, having gyAnam as an attribute and being made of gyAnam – this is AthmA (soul)'” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “there is no specific binding for me in any of these; whoever I am, I want to be an object which exists purely for your sake”. This is like [ALavandhAr](http://acharyas.koyil.org/index.php/alavandhar/) saying in sthOthra rathnam 52 “*vapurAdhisu yOpi kOpi vA …*” (Let me be anything starting with body).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+iRappil – after leaving this body  
+siRappil – having goodness (of bliss)  
+vIdu – mOksham (liberation)  
+suvarkkam – svarga – heaven (which is fictitious joy or a misconceived joy)  
+naragam – naraka – hell (which is filled with sorrow)  
+eydhuga – reach there (when considering the body to be different from the soul)  
+eydhaRka – does not reach and get finished (when considering the body to be the same as the soul)  
+piRappu – cause for birth  
+il – when not there  
+pal – in many forms  
+piRavi – one who is born  
+perumAnai – [sarvEsvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)  
+onRu – any (of these qualities which win over his devotees and make them fully depend on him)  
+maRappu inRi – not forgetting  
+enRum – always  
+magizhvEn – let me have the bliss (caused by such continuous remembrance)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+After leaving this body, let me reach (when considering the body to be different from the soul) mOksham (spiritual realm) which is having the goodness (of bliss) or heaven (which is fictitious joy or a misconceived joy) or naraka – hell (which is filled with sorrow), or let me not go anywhere and get finished (when considering the body to be the same as the soul) here itself. But let me always have the bliss (caused by continuous remembrance) of not forgetting [sarvEsvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s any of these qualities (which win over his devotees and make them fully depend on him) of the various forms in which he is born though he has no reason to take birth \[one is assuming a particular birth due to his or her karma – since [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is not bound by any karma, he is not forced into any birth – but he assumes different births due to his own desire\]. Both previous pAsuram and this pAsuram are [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s monologue (instead of speaking face to face with perumAL).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *siRappil vIdu …* – mOksham (liberation) which is explained as the
+  unlimited bliss acquired by nithya samsAri (eternally bound soul in
+  this world) which matches that of nithyasUris (eternally free souls),
+  svargam which has limited bliss, naraka which has pure suffering only
+  – let me achieve any of these at the time of my death or not achieve.
+  This means – let the
+  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  (soul) be different from dhEham (body) and thus progress to a
+  different place after death or let the AthmA and dhEham be the same
+  and be finished at the time of death. It is irrelevant (for
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)). Only the
+  AthmA, which is different from the body, goes on to acquire a new body
+  and enjoys in svargam etc; the body is obviously burnt down to ashes
+  after death as we see for ourselves.
+- *yAnum* – Here
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “me
+  too, who is unqualified for any of these”. Also explained as AzhwAr
+  saying “whoever I am, without having to analyse my nature”.
+- *piRappu il pal piRavip perumAnai* – sarvAdhika (one who is greater
+  than all), though he has no karma which binds him to a particular
+  birth, takes birth in those forms which are even looked down upon by
+  those bound in this material realm. yajur vEdham “*ajAyamAnO bahudhA
+  vijAyathE*” (the unborn (one who has no necessity to take birth due to
+  karma), assumes many births).
+- *maRappu onRu inRi* – not forgetting any of those incarnations and the
+  divine activities of those incarnations.
+- *maRappu onRu inRi* – we can forget anything related to us; but we
+  cannot forget anything related to
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
+- *enRum magizhvEnE* – magizhchchi (joy) and anubhavam (experience) are
+  synonyms; [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
+  says, “I will experience him”. Thus, through this pAsuram, AzhwAr
+  reveals his own nature. Through “*perumAn*” (lord), he reveals his
+  *SEshathvam* (subservience); through “*maRapponRinRi*” (without
+  forgetting anything), he reveals *gyAthruthvam* (being a sentient);
+  through “*enRum*” (always), he reveals *nithyathvam* (eternal nature);
+  through “*magizhvu*” (joy), he reveals *bhOkthruthvam* (being the
+  enjoyer).
+</details>
 </details>
 </details>

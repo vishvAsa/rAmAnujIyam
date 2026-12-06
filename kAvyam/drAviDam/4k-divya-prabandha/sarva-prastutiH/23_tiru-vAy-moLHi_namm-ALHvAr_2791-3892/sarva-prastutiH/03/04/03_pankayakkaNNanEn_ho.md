@@ -1,7 +1,6 @@
 +++
 title = "०३ पङ्कयक्कण्णनॆन् हो"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०४८ - ०३</summary>
 
 पङ्गैयक् कण्णऩ् ऎऩ्को।  
@@ -209,5 +208,115 @@ Or one that wields the conch and the discus?
 \(i\) In the two preceding stanzas, the Āḻvār described the Lord’s universal aspect and now he describes Him, in His own exclusive form. As a matter of fact, the Āḻvār could discern the Lord in both the Universal and Individual forms with the same ease.
 
 \(ii\) It is indeed interesting to study the sequence set out in the above stanza. The Āḻvār begins with the Lord’s lotus-eyes which shed grace on him and befriended him; next in order is the bewitching smile of the Lord which is an even greater attraction than the Lord’s entrancing looks and hence the mention of the coral lips. And now, the Subjects, attracted by the Lord’s lovely looks and captivating smile, seek refuge at His comely feet; the votaries then enjoy the charming complexion of the Lord. The Lord’s crown, indicative of His overlordship, does not, however, scare them off when they behold the Divine Mother, the grand Intercessor on the Lord’s chest. But then, this exquisite conjunction of the Divine couple induces a sense of fear, a growing apprehension in the minds of the devout regarding the safe continuance of this glorious combination but the weapons held by the Lord in His hands, the conch and the discus, dispel this fear and put them at ease.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In third pAsuram – To equate [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s wealth of material realm with his spiritual divine form that is decorated with divine ornaments etc, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) speaks about the beauty of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s divine form amidst speaking about the material realm. It is the same purpose when he speaks about his distinguished/special nature in other pAsurams also. kadhir means oLi (radiance).
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) meditates upon [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s distinguished form amidst these prakArams (material forms) and the similarity in them.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Third pAsuram. Since there is no difference between [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) having the whole creation as his body and having distinguished divine form, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) enjoys him being the cause of the universe and his divine form.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+sAdhi – produced from a mine  
+mANikkaththai – having a precious-gem like (very radiant) form  
+pangayam – like a lotus  
+kaNNan – having eye  
+pavaLam – like a coral  
+sem – reddish  
+vAyan – one who is having lips/mouth  
+am – beautiful  
+kadhir – radiant  
+adiyan – having divine feet  
+anjana(m) – like black pigment  
+vaNNan – one who is having complexion  
+sem – reddish  
+kadhir – having rays  
+mudiyan – one who is having divine crown  
+thiru – in the abode of lakshmI  
+maRu – scar (caused by SrIvathsa mole)  
+mArban – one who is having divine chest  
+sangu chakkaraththan – having completeness in weapons (to protect the private quarters of his divine consort)  
+enkO – should I call him?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Should I call [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as one who is having a precious-gem (that was  produced from a mine) like (very radiant) form? Should I call him as the one who is having a lotus like eye? Should I call him as the one who is having coral like reddish lips/mouth? Should I call him as the one who is having beautiful radiant divine feet? Should I call him as the one who is having black pigment like complexion? Should I call him as the one who is having  divine crown that is having reddish rays? Should I call him as the one who is having the divine chest which is the abode of SrI mahAlakshmi, that is having a scar (caused by SrIvathsa mole)? Should I call him as the one who is having completeness in weapons (to protect the private quarters of his divine consort)?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *pangayak kaNNan enkO* – He engages with the chEthanas (sentient
+  beings) through his eyes.
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is
+  identifying the beauty of the eyes which made first contact with him.
+- *pavaLach chevvAyan enkO* – Even if someone escapes such glance, they
+  will be captured by his smile – that is explained here.
+- *am kadhir adiyan enkO* – Those who are captivated by his glance and
+  smile, will fall at his divine feet – that is explained here. Should I
+  call him as the one who is having beautifully shining divine feet?
+- *anjana vaNNan enkO* – Those who fall at those divine feet get to
+  enjoy the beautiful form – that is explained here.
+- *sem kadhir mudiyan enkO* – Isn’t it the divine crown that highlights
+  his supremacy and thus the experience with such supreme person is apt
+  \[for the jIvAthmA\]?
+- *thiru maRu mArban enkO* – When one observes the divine crown, one may
+  shy away from
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  thinking about his supremely independent nature. Isn’t it the
+  relationship with SrI mahAlakshmi that eliminates that fear \[from the
+  jIvAthmA and lets him approach with confidence that thAyAr would
+  facilitate his union with bhagavAn\]? Should I call him as the one
+  with SrI mahAlakshmi and the mole in his chest?
+- *sangu chakkaraththan enkO* – For those who fear unnecessarily for the
+  safety of the divine couple, aren’t the divine weapons \[conch and
+  disc\] the ones which instill confidence in them and remove their
+  fear, by protecting the divine couple? Even they
+  \[[periyAzhwAr](http://acharyas.koyil.org/index.php/periyazhwar/) in
+  [thiruppallANdu
+  2](https://divyaprabandham.koyil.org/index.php/2015/06/thiruppallandu-2-adiyomodum/)\]
+  said “*vadivAy nin vala mArbinil vAzhginRa mangaiyum pallANdu*” (Let
+  thAyAr who resides in the right side of your chest live forever) and
+  immediately followed it up with “*sudarAzhiyum pallANdu*” (Let the
+  radiant disc live forever).
+- *sAdhi mANikkaththaiyE* – Instead of a counterfeit gem, it is real gem
+  which was fetched from a mine. Like that real gem,
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) too
+  has no defects and has natural beauty.
+</details>
 </details>
 </details>

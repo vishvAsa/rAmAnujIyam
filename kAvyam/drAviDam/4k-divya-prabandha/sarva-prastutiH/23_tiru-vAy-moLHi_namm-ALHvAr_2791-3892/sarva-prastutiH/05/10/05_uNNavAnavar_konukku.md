@@ -1,7 +1,6 @@
 +++
 title = "०५ उण्णवानवर् कोनुक्कु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३३६ - ०५</summary>
 
 उण्ण वाऩवर् कोऩुक् कायर्  
@@ -197,5 +196,147 @@ The Āḻvār says that his mind thaws down in contemplation of the Lord’s won
 दशम दशक 
 621 
 भक्षिसि पुनसृष्टि माडि, (वामनावतारदल्लि अळॆदु, (वराहरूपि यागि) उद्धरिसि, आ भूदेवियन्नु विवाहमाडिकॊण्ड इवुगळॆल्ला निन्न आश्चर गुणचेष्टितगळु-इवुगळन्नु स्मरिसुव कालदल्लॆल्ला नन्न मनस्सु अग्नियल्लि मेणदन्तॆ करगिहोगुवुदु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fifth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Whenever I think about your activities which are done for the sake of your devotees, my mind melts”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vAnavar kOnukku – for indhra who is with his assistants  
+uNNa – to eat  
+Ayar – cowherd people (who are engaged in herding cows)  
+oruppaduththa – prepared with intent  
+adisil – food  
+uNdadhum – consuming it (assuming the form of gOvardhana hill)  
+vaNNam – colourful due to the presence of different minerals  
+mAl – huge  
+varaiyai – hill  
+eduththu – lift  
+mazhai – rain (caused by indhra having lost his worship)  
+kAththadhum – protected
+
+(unlike these specific cases)  
+maNNai – universe (which is indicated by earth)  
+mun – initially  
+padaiththu – created  
+uNdu – protecting it by placing it in his stomach during deluge  
+umizhndhu – (subsequently) spitting it out  
+kadandhu – scaling it (to eliminate the ownership claim by others)  
+idhandhu – rescuing it (during intermediary deluge, with the form of varAha)  
+maNandha – united with mother earth who was rescued from the deluge  
+mAyangaL – these amazing qualities and activities  
+eNNum thORum – every time I meditate upon  
+en – my  
+nenju – heart  
+ninRu – in a singular manner  
+erivAy – in fire  
+mezhugokkum – melting like wax
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You consumed the food which was prepared with intent by the cowherd people for indhra to eat; you lifted the huge gOvardhana hill which is colourful due to the presence of different minerals and protected \[everyone\] from rain; you initially created the universe, protected it by placing it in your stomach during deluge, spat it out, scaled it, rescued it and united with mother earth who was rescued from the deluge; every time I meditate upon these amazing qualities and activities, my heart is melting like wax in fire in a singular manner.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *uNNa* … – The event where in his birth-place, some people were
+  preparing food to offer to indhra praying for rains, and he ate them.
+  It is due to the jealousy of krishNa thinking “who else can be
+  worshippable in the town where I was born?”; krishNa said “come on!
+  who is indhra! Is one who is not seen by anyone, going to favour us?
+  This being the case, this \[gOvardhana\] hill which is the shelter for
+  the clouds, having grass and water, and giving place for the cows,
+  should be our worshippable deity”. Since they are cowherds, they would
+  listen to others, and whatever he said could not be refuted; he said
+  “place all your food offerings in front of the hill” and they mounted
+  everything there; he then entered there and ate them all. Giving one’s
+  exclusive belongings to others is similar to a king letting others
+  enjoy the queen’s sweat. indhra along with assistants, was waiting to
+  consume the offering and be satisfied, but
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  consumed them all, in between. Out of rage, he started the heavy
+  rains.
+- *vaNNa mAl varai* … – emperumAn is not someone who gives false promise
+  for protection and shies away from doing that. The act of protecting
+  the cows and the cowherds without even a drop of rain touching them
+  for seven days by lifting up the inconceivable, huge mountain which
+  appears colourful due to many minerals and holding it up, instead of
+  going away after having his desire fulfilled \[that is, eating all the
+  offerings\]. He also manifested compassion towards indhra thinking “I
+  cannot punish this celestial person indhra; he acted like this due to
+  his anger in losing his food; he himself will give up after a little
+  while; until then let me protect my dependents”. indhra was appointed
+  as the administrator of the earth by krishNa thinking that he is
+  merciful and will protect them; but he became merciless \[being
+  blinded by his ego\] and ended up committing this mistake.
+- *maNNai* … – Now,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is talking
+  about the favours done by
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  towards the whole universe instead of just a town where the residents
+  set out to worshipping indhra. Creating the universe without anyone
+  asking for it, protecting the AthmAs by keeping them in his stomach
+  during the imminent danger of deluge, releasing them thinking “they
+  cannot vanish being inside”, redeeming the universe by scaling it when
+  persons like mahAbali claim ownership, rescuing the earth during
+  intermediary deluge assuming the form of mahA varAha (great wild-boar)
+  and since the earth is the abode of bhUmip pirAtti, doing what is dear
+  to her and uniting with her – such amazing activities.
+- *maNandha* – enjoying together.
+- *eNNum thORum* –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s eagerness
+  to enjoy these activities is greater than
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  protection. AzhwAr will neither think about him \[since he is totally
+  weakened thinking about him\] nor avoid thinking about him \[as he
+  cannot sustain himself without thinking about him\]. Just as emperumAn
+  is naturally set out for protecting others, AzhwAr is set out to
+  become finished.
+- *en nenju* – Worldly people should have also constantly meditated upon
+  these activities and spent their time \[but they did not do, only
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s heart was
+  constantly thinking about it\].
+- *erivAy mezhugu okkum* – Melted like wax placed near fire.
+- *ninRE* – It is not that it melts sometimes and becomes steady other
+  times, it is constantly melting.
+</details>
 </details>
 </details>

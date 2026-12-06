@@ -1,7 +1,6 @@
 +++
 title = "०२ काणवारायॆन्रॆन्रु कण्णुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६०८ - ०२</summary>
 
 काणवारायॆन्रॆन्रु कण्णुम् वायुम् तुवर्न्दु अडियेन्  
@@ -167,5 +166,150 @@ Stricken with shame, fatigued do I on this good Earth languish.
 \(i\) The eyes have become dry and worn out, looking for the Lord in all directions, hoping that He might come from any direction; the lips have become parched up, by calling Him out frequently. The Āḻvār’s stinging shame is due to the Lord not turning up, even though he had not called him for trivial personal gains but merely for the pleasure of beholding Him. This might make the worldlings look at him askance, in a derisive spirit, that it is such an unresponsive Lord, he is madly after. The expression ‘Good Earth’ could either be in the ironical sense, indicating its notriety indirectly, or might mean, as Piḷḷān would put it, that the Earth is really a good place for all but the Āḻvār, inasmuch as all others presumably enjoy the Lord, quietly as could be iṉferred from their not calling Him out, as the Āḻvār does. It seems the Āḻvār is the solitary soul, left without such enjoyment and, therefore, crying out, as he has been doing.
 
 \(ii\) The Sun, rising over the emerald mount, appears to be dark and the Lord’s person is like an emerald mountain and hence, the imagery.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the second pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You should mercifully appear with your beautiful hair, to remove my faitgue”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+karu – dark  
+nAyiRu – sun  
+udhikkum – has appeared and started  
+mA – great  
+karu mANikkam – being a blue gem  
+nAL – fresh  
+nal – attractive  
+malai pOl – like a mountain  
+sudar – having rays (which spread)  
+sOdhi – having radiance  
+mudi – with hair  
+sEr – being together  
+senni – having head  
+ammAnE – oh swAmi!  
+kANa – “(your beauty) to be seen by me  
+vArAy – you should come”  
+enRu enRu – looking out and calling in this manner repeatedly  
+kaNNum – eyes (which are looking out)  
+vAyum – the mouth (which calls out)  
+thuvarndhu – drying up  
+nANi – feeling ashamed (thinking how will his desire be fulfilled)  
+nal – having their wish fulfilled  
+nAdu – in the place  
+adiyEn – me who has SEshathvam (servitude) as the identity  
+alamandhAl – if I become anguished (in this manner)  
+oru nAL – one day  
+irangi – showing your mercy  
+nI – you (who is so beautiful to be even separated for a moment)  
+kANa – to give me the benefit of seeing you  
+vArAy – not coming.  
+andhO – alas!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh swAmi who is having divine head along with radiant hair having rays like a great blue-gem like fresh, attractive mountain having a dark sun appearing and starting from it! After looking out and calling out repeatedly saying “you should come to be seen by me”, my eyes and mouth dried up, and feeling ashamed in this place where everyone is having his/her wish fulfilled, even if I who have SEshathvam as my identity, become anguished,  you are not coming one day and showing your mercy to give me the benefit of seeing you. Alas!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kANa vArAy enRu enRu* –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is not of
+  the nature to remain peaceful if
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  does not appear after calling out once saying “*kANa vArAy*“; he will
+  repeatedly say “*kANa vArAy, kANa vArAy*“.
+- *kANNum vAyum thuvarndhu* – Since AzhwAr does not know as to from
+  where emperumAn will come, he looks at every direction and gets his
+  eyes to dry up. He has even crossed the stage as said
+  in [thiruvAimozhi
+  7.2.1](https://divyaprabandham.koyil.org/index.php/2018/07/thiruvaimozhi-7-2-1-kangulum-pagalum/)
+  “*kaNNa nIr kaigaLAl iRaikkum*” (removing the tears with her hands).
+  His mouth too dried up by calling out repeatedly.
+- *adiyEn nANi* – I who have the relationship with
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) to
+  feel ashamed for emperumAn’s defects considering them to be our own,
+  felt ashamed. Feeling ashamed thinking as to what the townspeople will
+  say about him \[for not coming\]; alternate explanation – instead of
+  calling out to seek other benefits,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) called out
+  to see
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
+  which is the proper attitude; for such state of AzhwAr, emperumAn’s
+  act was good \[i.e. viparItha lakshaNA (sarcasm) – he acted improperly
+  by not showing himself\] –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thought
+  about that and felt ashamed.
+- *nal nAdu* – Three meanings.
+  - viparItha lakshaNA (sarcasm) – the abode which is filled with
+    endless sorrow.
+  - the abode where one lives joyfully due to worldly enjoyment
+  - piLLAn explains “this is the abode where one can attain
+    [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+    and enjoy; if not why would they
+    \[[AzhwArs](http://acharyas.koyil.org/index.php/azhwars/) and other
+    devotees\] called for him.
+- *alamandhAl* – If I become anguished.
+- *irangi* – Even if you don’t have interest, should you not show your
+  mercy seeing other’s suffering? Don’t you even have the compassion
+  which the rishis \[like vAlmeeki\] had?
+- *oru nAL* – Am I asking you to come for many days?
+- *nI* – You who are having distinguished nature to be constantly seen.
+- *andhO* – You neither understand your greatness nor my suffering!
+- *kANa vArAy* – Am I calling you seeking other benefits?
+- *karu nAyiRu udhikkum* – rising of the dark sun.
+- *karu mANikka nAL nal malai pOl* – The mountain from where such sun
+  rises from. Like a mountain made of bluish expensive gem.
+- *nAL nal malai* – Like a “nAtpU” (fresh flower), fresh, attractive
+  mountain. Should be recited as “*karu mANikkam – nan malai mEl – karu
+  nAyiRu udhikkum – pozhudhu – pOl – mudi sEr senni ammAn*“. nAL –
+  pozhudhu (time).
+- *sudar sOdhi mudi* – Very radiant hair. In line with the simile “*karu
+  nAyiRu udhikkum*“, mudi here means hair \[generally, mudi means
+  crown\].
+- *sEr senni* – The divine form on which the hair rests, appears like a
+  mountain of gem.
+- *ammAnE* – Oh sarvESvara! When a samsAri \[bound soul\] becomes a
+  mukthAthmA \[liberated soul\], to remove his sorrow,
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  manifests his divine hair to him \[mukthAthmA\]. It is said “*kESava:
+  klESa nASana:*” (kESava is the one who destroys the sorrows).
+</details>
 </details>
 </details>

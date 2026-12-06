@@ -1,7 +1,6 @@
 +++
 title = "०४ ऊर्वळङ्किळर्शोलैयुम् करुम्बुम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६५४ - ०४</summary>
 
 ऊर्वळङ्किळर्शोलैयुम् करुम्बुम् पॆरुं शॆन्नॆलुं शूळ्न्दु  
@@ -172,5 +171,112 @@ e
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Lost in admiration of the enchanting environments of Tiruppuliyūr, the Nāyakī goes on describing its fauna and flora, the rich fields with extensive cultivation and all that with great delight. And then, she goes into raptures over the role of the Deity there, as the great Protector of the entire universe and talks about it, days on end, in a manner very much out of the ordinary run. As she speaks on with great zest, she brightens up and looks exceedingly charming, as if she is bedecked with jewels. The mate is led to conclude from the Nāyakī’s speech and comportment that she has had contacts with the Deity at Tiruppuliyūr.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fourth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friend says “She is immersed in thiruppuliyUr [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s qualities”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Fourth pAsuram. When asked “Is it sufficient to have masculinity? Does he have the quality of helping in desperate times?” [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friend says “Does he have any shortcoming in that aspect?” \[No\] She is talking about “*punal tharu puNarchchi*” (a woman falling in love with a man who saved her from drowning in water).
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+Ur – for the town  
+vaLam – being the wealth  
+kiLar – tall  
+sOlaiyum – garden  
+karumbum – sugarcane (which is comparable to the garden)  
+peru – tall (bigger than the sugarcane)  
+sennelum – great paddy crops  
+sUzhndhu – surrounded  
+Er – plough’s  
+vaLam – beauty  
+kiLar – increasing  
+thaN – cool  
+paNai – having water bodies  
+kuttanAttuth thiruppuliyUr – in kuttanAttuth thiruppuliyUr  
+sIr – qualities (which help him in protecting others)  
+vaLam – abundance  
+kiLar – to be seen  
+mU ulagu – three worlds  
+uNdu – consumed  
+umizh – spat out  
+dhEvapirAn – one who is enjoyable by nithyasUris, his  
+pEr – divine names’  
+vaLam – abundance  
+punai – decorated  
+ivvizhai – she, who is having ornaments  
+inRu – now  
+kiLarndhu anRi – without enthusiasm  
+pEchchilaL – not speaking
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), who is enjoyable by nithyasUris, who consumed and spat out the three worlds, remains in kuttanAttuth thiruppuliyUr which has cool water bodies with increasing beauty of the plough, which is surrounded by tall garden which reveals the wealth of the town, sugarcane and tall, great paddy crops, to let others see his qualities. [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) who is wearing ornaments of abundance of divine names of such emperumAn, is now not speaking without enthusiasm \[i.e., speaking with enthusiasm\]. “*Er vaLam kiLar*” indicates “revealing the beautifully abundant \[water bodies\]” as well; “*Ur vaLam kiLar sOlai*” indicates “the garden which reveals the town’s wealth” as well.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *Ur vaLam kiLar sOlaiyum* – The garden which reveals the wealth of the
+  town; alternative explanation – the garden which reveals the greatness
+  which are claimed for the towns.
+- *karumbum perum sennelum sUzhndhu* – Surrounded with fertile field
+  which is filled with sugarcane, and the great paddy crops which give
+  shade to sugarcane.
+- *Er vaLam kiLar* – Having the beauty acquired from the plough;
+  alternative explanation – the collection of ploughs. Implies – the
+  active farming in the town.
+- *thaN paNai* – marudha nilam (cropland and areas around cropland) or
+  beautiful water bodies. By saying cropland, fertile fields are
+  highlighted.
+- *sIr vaLam kiLar mU ulagu uNdu umizh* – The leader of the blemishless
+  nithyasUris, who revealed the goodness of his qualities through his
+  acts, by placing the three worlds in his stomach and subsequently
+  spitting them out.
+- *pEr vaLam* – The beauty of his divine names; alternative explanation
+  – the collection of his divine names.
+- *kiLarndhu anRip pEchchilaL* – She is very enthusiastically uttering
+  the divine names which reveal his qualities and activities, just as a
+  roaring ocean will throw up the tides. Is she uttering the divine
+  names as we do? \[No. Her bhAvam (mood) is totally different from
+  ours\]
+- *inRu* – This enthusiasm and goodness were not seen yesterday.
+- *ip punai izhaiyE* – Every time she utters the divine name, it looks
+  as if she becomes decorated with one more ornament.
+</details>
 </details>
 </details>

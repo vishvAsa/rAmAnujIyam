@@ -1,7 +1,6 @@
 +++
 title = "११ वियप्पाय वियप्पिल्लामॆय्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३०२३ - ११</summary>
 
 वियप्पाय वियप्पिल्ला मॆय्ञ्ञाऩ वेदियऩै,  
@@ -276,5 +275,185 @@ Will from rebirth rid men of this world, bound by roaring waters.
 \(i\) The Lord is a marvel unto Himself. What appears to be a matter of wonder for us, with limited intellect and meagre perception, is by-no-means wonderful for Him, who is the All-powerful Lord of the entire Universe. If some one presented to another as many as four cows at a time, it would indeed be a matter for surprise but if Lord Rāma gifted away thousands of cows to a poor brahmin (Tṛjaḍar) on the eve of setting out in exile, as we read in Chapter 32 of Ayodhyā Kāṇḍa of Vālmīki Rāmāyaṇa, it looks quite natural and there is nothing odd about it.
 
 \(ii\) The chanters of this decad will get elevated from the bottom-most depths, as good as non-existent, to the highest heights.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “This decad will uplift those who learn it and also will eradicate the worldly sorrow”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains elimination of this worldly birth as the result of this decad.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+viyappAya – surprising to see qualities, activities etc (when seen in others)  
+viyappillA – nothing unusual (in [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s case)
+
+those which shine due to being related to bhagavAn,  
+mey gyAnam – that which explains such true knowledge  
+vEdhiyanai – one who is known through vEdhams  
+sayam – jayam – victory (over samsAram (worldly bondage)) leading to  
+pugazhAr – one who has glories (such as gyAnam (knowledge), vairAgyam (detachment))  
+palar – many  
+vAzhum – living (enjoying AzhwAr’s greatness)  
+thadam – vast  
+kurugUr – leader of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org)  
+SatakOpan – nammAzhwAr  
+thuyakku – confusion of mind (in the form samSaya (doubt), viparyaya (error))  
+inRi – without  
+thozhudhu – rendering service (which is the natural act of true knowledge)  
+uraiththa – mercifully spoken  
+AyiraththuL ippaththum – this decad among the thousand pAsurams  
+oli – joyful noise  
+munnIr – having the ocean which has three types of water (river water, ground water and rain water)  
+gyAlaththu – in the world  
+uyak koNdu – uplifting (by bestowing knowledge etc)  
+piRappu – relationship with \[further worldly\] births  
+aRukkum – will eradicate
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in whom the amazing qualities etc are natural (nothing unusual) whereas in others it is surprising to see any qualities, activities etc; such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is revealed by vEdhams that shine due to being related to [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) and that which explain such true knowledge. nammAzhwAr, who is the leader of AzhwArthirunagari, where many glorious personalities who have won over the worldly bondage, live enjoying greatness of nammAzhwAr. This decad among the thousand pAsurams, which is mercifully spoken by such nammAzhwAr without any confusion in his mind (in the form of doubt, error) and rendering service (which is the natural act of true knowledge). Such decad will uplift (by bestowing knowledge etc) those [jIvAthmAs](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) in this world which is having the ocean that makes joyful noise and that has three types of water (river water, ground water and rain water) and will eradicate the relationship with \[further worldly\] births.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *viyappAya viyappillA* – \[Those qualities, activities etc\] When
+  observed in others, we will be surprised, but when seen in
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
+  it will seem normal. When some one donates four (a few) cows in
+  charity, it will make us wonder. But when we hear that “SrI rAma gave
+  in charity”, it will sound quite normal. When SrI rAma was giving away
+  wealth in charity and completed it, a brAhmaNa named thrijada arrived
+  there, Since SrI rAma wondered what to give, he said “You throw your
+  stick as far as possible, and I will give you cows fitting that
+  distance”. The brAhmaNa obliged and went away with so many cows \[that
+  fit within the boundary\].
+- *mey gyAna vEdhiyanai* –
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  has the greatness of being revealed by vEdham which speaks the truth
+  as it is.
+- *sayam* … – Like AzhwAr himself who said in thiruviruththam 1
+  “*inninRa nIrmai ini yAm uRAmai*” (I cannot bear this lowly life in
+  this material realm), many SrIvaishNavas live here enjoying AzhwAr –
+  [AzhwArthirunagari](http://azhwarthirunagari.koyil.org) which is the
+  vast abode that accommodates all such SrIvaishNavas.
+- *thuyakku inRi* – thuyakku means confusion in mind. This decad which
+  is among the thousand pAsurams, which was composed after AzhwAr fully
+  visualized the truth without any doubt, error.
+- *oli munnIr gyAlaththE* – In this world which has the noisy ocean
+  which has the three types of water, this decad will uplift those who
+  were as said in thaiththiya upanishath  “*asannEva sa bhavathi*” (as
+  good as non-existing) to become as in thaiththiya upanishath
+  “*santhamEnam thathO vidhu:*” (due to knowing brahmam, others know him
+  to be existing) and will also eliminate the hurdles. Like when a
+  kingdom becomes leaderless, \[if there were a prince who was
+  imprisoned for some reason\] the prince would first be crowned and
+  then his shackles will be broken, this decad would first engage one in
+  kainkaryam at the divine feet of azhagar
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and
+  then the bondage in this material world which is a hurdle for such
+  kainkaryam, would be eliminated.
+
+Finally, nampiLLai summarizes the contents of this decad briefly.
+
+- In the [first
+  pAsuram](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-10-1-kilaroli-ilamai/),
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) meditated
+  upon the perfect match between azhagar
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  divine ornaments and divine form.
+- In the [second
+  pAsuram](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-10-2-sadhirila-madavar/),
+  he said “For such perfect match, those examples given by worldly
+  people will only cause blemish to you”.
+- In the [third
+  pAsuram](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-10-3-payanalla-seydhu/),
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  said “forget about worldly people, why can’t you explain that?”,
+  AzhwAr replied “I won’t be able to completely explain that”.
+- In the [fourth
+  pAsuram](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-10-4-karumavan-pasam/), 
+  “you, who is great and infinitely sweet, confused the worldly people
+  so that they lose you”.
+- In the [fifth
+  pAsuram](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-10-5-thiramudai-valaththal/), 
+  emperumAn said “you are different from worldly people, why can’t you
+  speak?” and AzhwAr replied “You have transformed me to be different
+  from worldly people, but you have not made yourself to be limited
+  \[you are still unlimited\]”.
+- In the [sixth
+  pAsuram](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-10-6-kiriyena-ninaimin/),
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  said “why don’t you along with vEdhams speak about me?” and AzhwAr
+  replied “Even vEdhams cannot fully understand you”.
+- In the [seventh
+  pAsuram](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-10-7-nalamena-ninaimin/),
+  emperumAn said “Leave aside vEdhams; there are some vaidhika purushas
+  (those who are well-versed in vEdham). What is the problem in them
+  glorifying me?” and AzhwAr replied “Even that will cause blemish only
+  to you”.
+- In the [eighth
+  pAsuram](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-10-8-valam-seydhu/),
+  AzhwAr said “even if we imagined a brahmA who is not in karma bhAvanA
+  (engaging in worldly creation etc) and is fully in brahma bhAvanA
+  (total devotion towards
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)),
+  even such brahmA’s glorification would cause blemish only to you”.
+- In the [ninth
+  pAsuram](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-10-9-vazhakkena-ninaimin/), 
+  AzhwAr said “as we are not able to speak about his supremacy, is his
+  simplicity easy to speak about?”.
+- In the [tenth
+  pAsuram](https://divyaprabandham.koyil.org/index.php/2016/07/thiruvaimozhi-2-10-10-sudhenru-kalavum/),
+  AzhwAr said “Isn’t it a blemish if those who are created by brahmA who
+  was created by you, glorify you?”.
+- In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
+  mercifully explained that, this decad by itself will give the ultimate
+  result.
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thiruvadigaLE SaraNam  
+[emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) thiruvadigaLE SaraNam  
+[piLLAn](http://acharyas.koyil.org/index.php/pillan/) thiruvadigaLE SaraNam  
+[nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) thiruvadigaLE SaraNam  
+[nampiLLai](http://acharyas.koyil.org/index.php/nampillai/) thiruvadigaLE SaraNam  
+[vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/) thiruvadigaLE SaraNam  
+[periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/) thiruvadigaLE SaraNam  
+[vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/) thiruvadigaLE SaraNam  
+[jIyar](http://acharyas.koyil.org/index.php/mamunigal/) thiruvadigaLE SaraNam
+</details>
 </details>
 </details>

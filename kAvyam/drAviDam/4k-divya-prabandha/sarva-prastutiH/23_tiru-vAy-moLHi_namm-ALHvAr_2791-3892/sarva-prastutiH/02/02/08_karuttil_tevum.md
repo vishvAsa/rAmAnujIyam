@@ -209,4 +209,84 @@ Who else is there other than shrIman nArAyaNan, Who, by His mere will, created a
 
 SvAmi deshikan presents the aspect of BhagavAn's Supreme Lordship that is sung in this pAsuram as 'jagad avana dhiyam' - He whose mind is set on protection of all things in the worlds that He created - mU ulagum tammuL iruttik kAkkum iyalvinarE. shrI PBA explains this as 'mU ulaga'ngaLaiyum kAppadaiyE eppOdum sindai seybavan' - He whose thoughts are always on protecting what He has created, which includes everything without exception in all the worlds. Just as He created everything with His mere will, He protects everything with His mere sankalpam (will) as well. He alone is sarveshvaran because His mind is always devoted to protection of all the beings that He created, even as the mind of the mother who gives birth to a child considers it her responsibility to protect the child she gave birth to. One need not be confused thinking that the Protector has to be different from the Creator, as is sometimes incorrectly believed by some. He accomplishes the function of creation of all things by being the antaryAmI of the four-faced brahmA, and by being his guide and power.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the eighth pAsuram – AzhwAr says “since emperumAn performs creation, protection etc., through his mere will, he is the ISwara (supreme controller)”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, AzhwAr says “emperumAn is the only protector in all manners”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Eighth pAsuram – AzhwAr says “Since [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) has creation and protection under his full control, he is the [ISwara (supreme controller)](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)“.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+karuththil – with his will/thoughts  
+thEvum – dhEvas (celestial beings)  
+ellAp poruLum – all beings such as manushya (humans) etc.  
+varuththiththa – created (to have their sustenance)  
+mAyam – one who is having spectacular abilities etc  
+pirAnai – ISwara  
+anRi – else  
+ArE – who is  
+mUvulagum – all worlds  
+thiN – strong  
+nilai – to have such state  
+thiruththi – reform (through eliminating undesirable aspects)  
+tham uL – in his thoughts  
+iruththi – firmly placing (them)  
+kAkkum – protecting  
+iyalvinar – (who is) having such nature?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Other than the spectacularly capable supreme [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who created dhEvas and all other beings through his sankalpam, who else is having such nature to reform all worlds to such strong state and protect them by firmly placing them in his thoughts? emperumAn’s protective nature is emphasised.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *karuththil … kAkkum* – The spectacularly capable
+  [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  out of his own will, creates all dhEvas and other beings; who else
+  other than he, reforms the three worlds (sample for all worlds) to
+  have a strong stable state, keeps them in himself (his mind) and aptly
+  protects them? He protects as stated in SrIvishNu purANam 1.22.19
+  “*nahi pAlana sAmarthyam ruthE sarvESvaram harim \| …*” (No one other
+  than [hari
+  (vishNu)](http://acharyas.koyil.org/index.php/sriman-narayanan/) has
+  the ability to protect – this is well known fact).
+- *iyalvinarE* – Who has this as true nature?
+</details>
+</details>
 </details>

@@ -1,7 +1,6 @@
 +++
 title = "०३ वीविलिन्बम् मिह"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३१६९ - ०३</summary>
 
 वीवि लिऩ्प मिगऎल्लै निगऴ्न्दनम् अच्चुदऩ्,  
@@ -209,5 +208,134 @@ By incessant praise thro’ hymns mellifluous.
 \(i\) The bliss that the Āḻvār experiences, as a result of singing Tiruvāymoḻi', is not merely unlimited but also supreme. Unlike the Veda Puruṣa, who attempted the impossible in trying to gauge the extent of the Lord’s bliss and had to acknowledge defeat, the Āḻvār has, right from the beginning, been declaring that the Lord is an inexhaustible fountain of bliss. And now, he finds that the bliss derived by him by singing the Lord’s praise through his scintillating hymns is also endless and supreme, there being nothing higher than this.
 
 \(ii\) The tefl-tale lotus eyes of the Lord proclaim His Sovereignty over all the worlds. It is not as if there is none to enjoy the Lord’s charming eyes, like unto moon-shine wasted over the depopulated jungle, as we are likely to conclude, seeing the men over here turning their faces against Him; the whole lot of Celestials, the denizens in the yonder heaven, stand rivetted to these eyes, enthralled by their magic spell.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In third pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “The bliss I acquired by singing thiruvAimozhi and performing services \[through speech\], is greater than the bliss of sarvESvara which is explained in \[thaiththirIya upanishath\] Anandhavalli”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I became completely blissful after worshipping and attaining [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who has qualitiies such as Anandha etc, due to his supremacy and Sriya:pathithva (being the lord of SrI mahAlakshmi)”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vIvu il inbam – continuous bliss  
+miga ellai nigazhndha – (as said in Anandhavalli, being beyond comprehension of mind and speech) being in the ultimate state  
+nam achchudhan – one who is of aprachyutha svabhAva (nature of never deviating) who gives enjoyment to persons like me
+
+(the cause for such Anandha)  
+vIvu il – endless  
+sIran – having distinguished qualities such as yuvathva (youth) etc and wealth  
+malark kaNNan – being lotus-eyed (which reveals this greatness)
+
+(with the beauty of such eyes)  
+viNNOr – worshipped by the residents of paramapadham  
+perumAn thannai – the leader  
+vIvu il – without any break  
+kAlam – time  
+isai – in the form of songs  
+mAlaigaL – collection \[of words\]  
+Eththi – praised  
+mEvap peRREn – attained  
+mEvi – having attained (the one who is filled with bliss as said in thaiththirIya upanishath “*labdhvAnandhI bhavathi*“)
+
+(as said in thaiththirIya upanishath “*SrOthriyasya chAkAmahathasya*“, matching his)  
+vIvu il – endless  
+inbam – bliss  
+miga ellai – continuous \[joyful\] aspects  
+nigazhndhana – occurred.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is in the ultimate continuous blissful state who gives enjoyment to persons like me; is having endless distinguished qualities such as yuvathva (youth) etc and wealth; is lotus-eyed and is the leader of the residents of paramapadham;  I attained by praising him continuously with collection of words in the form of songs;  having attained \[him\], continuous \[joyful\] endless aspects occurred.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *vIvu il inbam* – *vIvu il* – Without any break; *inbam* – bliss.
+
+How far will this extend?
+
+- *miga ellai nigazhndha* – At the ultimate state, where “there is
+  nothing beyond this”.
+- *nam* – well known in Anandhavalli.
+- *achchudhan* – Do we need to explain this using another pramANam
+  (authentic text)? The divine name itself explains that there is no
+  break \[achyutha here indicates imperishable, permanent bliss\].
+- *vIvu il sIran* – Having the nithya vibhUthi (spiritual realm) which
+  is the cause for such bliss. Also explained as having eternal
+  \[auspicious\] qualities. His qualities and wealth lead to bliss.
+- *malark kaNNan* – His divine eyes will highlight that he has natural
+  bliss.
+- *viNNOr perumAn thannai* – One who has a whole realm which is
+  captivated by his beautiful eyes and says “*jitham*” (victory).
+  thiruvAimozhi 2.6.3 “*thAmaraik kaNNanai viNNOr paravum thalai
+  maganai*” (Lotus-eyed lord, the leader who is worshipped by
+  nithyasUris).
+- *vIvu il kAlam* … – When one sets out to enjoy insignificant worldly
+  aspects, since they have faults such as alpathva (being
+  insignificant), asthirathva (temporary) etc., the enjoyment will also
+  not last long; here, with respect to
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
+  since he is huge (without limit), the time of enjoyment is also
+  forever. One would say as in [thiruvAimozhi
+  3.3.1](https://divyaprabandham.koyil.org/index.php/2016/08/thiruvaimozhi-3-3-1-ozhivil-kalam/)
+  “*ozhivil kAlamellAm*” (forever without any break).
+- *isai mAlaigaL* –
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is serving
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  through words. Like it is said in “*karumugai mAlai*” (flower
+  garland), this garland is made of music.
+- *Eththi mEvap peRREn* – Praised and attained him.
+
+What is the result of attaining him?
+
+- *vIvu il inbam miga ellai nigazhndhanan* – I attained eternal
+  unsurpassed bliss.
+
+You explained his bliss and your bliss to be at par; that being so, what is special about you? 
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “there is a small difference”.
+
+- *mEviyE* – His bliss is natural; but my bliss a result of worshipping
+  / attaining him; there is no cause for his bliss \[it’s natural\]; but
+  mine has a cause \[he is the cause\]. I have the greatness as said in
+  thaiththirIya upanishath Anandhavalli 7 “*Esha hyEvAnandhayAthi*”
+  (bhagavAn only gives pleasure to
+  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/));
+  for him it is “*thAn thOnRi*” (causeless).
+</details>
 </details>
 </details>

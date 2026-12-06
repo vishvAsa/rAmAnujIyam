@@ -264,4 +264,123 @@ The word nambi occurs twice in the pASuram. The first nambi means 'paripUrNan' -
 
 svAmi DeSikan captures the principal bhagavad guNam sung in this pASuram as 'nata jana satata SleshINam' - BhagavAn seeks His devotees and holds on to [[P248]] them without any let-up (nata jana - those who have bowed to Him, who have surrendered to Him; Slesha - clinging to, adhering to; satata - always, without interruption - allum naR-pagalum). SrI UV suggests the alternate pATham - pravaNa jana bhRSa SleshiNam' - (pravaNa - favorably disposed; bhRSa - intensely), which seems to give the same meaning.
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the eighth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “When I left [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/). considering \[me\] to be unqualified, I accidentally heard [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s names and hence I am incapable of moving away from him; He too is attached to me and hence not leaving me. How amazing!”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Even as I was thus thinking to leave him, [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is complete, made me fall head over heels on hearing his names; such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) will not leave me”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Eighth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I committed a mistake by contemplating upon him and speaking about him. I need to avoid that” and “I need to go to a place where his qualities are not discussed and stay there” and goes to a secluded location and stays there with his head covered with a cloth to conceal his identity. A passer-by who carries heavy weight, being unable to bear that weight, unloaded that there and sighed saying “[sriman nArAyaNan](http://acharyas.koyil.org/index.php/sriman-narayanan/)“. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) becomes astonished that his senses have become mesmerized on hearing those words.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+selva(n) nAraNan enRa – “srIman nArAyaNan”  
+sol – divine name  
+kEttalum – on hearing  
+kaN – eye  
+pani – tears  
+malgum – flowing  
+nAduvan – started searching (from where is this coming)  
+mAyamE – this is amazing  
+nambi – [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is complete  
+nal – having goodness (to be approached)  
+allum – in the night  
+pagalum – in the day  
+idai vIdinRi – without any break  
+nalgi – being friendly  
+ennai – me  
+nambi – considering me as his property  
+vidAn – will not leave me
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+As soon as I heard the name “srIman nArAyaNan”, tears started flowing from my eyes and I started searching for him.  How amazing is this! The complete [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who has the goodness (to be approached by all), being friendly during day and night without any break, considers me as his own, would not leave me.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *selva(n) nAraNan enRa sol kEttalum* – Due to
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s influence
+  over others, no one talks about brahmachAri nArAyaNan in his proximity
+  but only talks about “srIman nArAyaNan” \[literal translation of selva
+  nAraNan\]. He does not even need to analyze the meaning of this word –
+  just hearing that word will bring out great distress for him
+  \[thinking about separation from such
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\].
+  Is that possible? Yes, just like some manthrams have an effect in
+  removing the poison from one’s body just on hearing them,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) becomes
+  distressed just on hearing
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  name.
+- *malgum kaNpani nAduvan* – His eyes spontaneously shed tears and his
+  heart too spontaneously searches for
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+- *mAyamE* – This is astonishing; To leave emperumAn I \[my consent\]
+  was required, but to unite with
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), I
+  am \[my consent is\] not required.
+
+What did [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) do after that?
+
+- *allum nal pagalum …* –  Since this is the time when
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  himself made [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
+  captivated towards him, AzhwAr says “*nalla allum nalla pagalum*” (the
+  good night and the good day).
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  being friendly towards
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) day and
+  night, being complete and pursuing/accepting me, will not give up on
+  me. AzhwAr says “As soon as I heard his name, my eyes were filled with
+  tears and my heart started searching for him. How amazing is this!”.
+- *idai vIdinRi* – I searched for him and gave up. But he continuously
+  pursued me in a friendly manner.
+- *ennai vidAn nambi nambiyE* – Since I am incomplete,  the complete
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  will not leave me knowing my abilities.
+- *nambi* – he will consider me as worthy and hence will not give up on
+  me.
+- *nambiyE* – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
+  says “For acquiring a [samsAri
+  chEthana](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
+  (bound soul who is imperfect) and yet considering as if its a great
+  achievement, only
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  is called paripUrNa (most complete) by all”.
+</details>
+</details>
 </details>

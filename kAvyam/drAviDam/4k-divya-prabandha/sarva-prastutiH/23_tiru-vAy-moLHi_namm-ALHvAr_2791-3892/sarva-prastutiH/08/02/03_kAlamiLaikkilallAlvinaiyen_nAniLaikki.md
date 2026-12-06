@@ -1,7 +1,6 @@
 +++
 title = "०३ कालमिळैक्किलल्लाल्विनैयेन् नानिळैक्किन्रिलन्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३५७६ - ०३</summary>
 
 कालमिळैक्किलल्लाल्विनैयेन् नानिळैक्किन्रिलन् कण्डुकॊण्मिन्  
@@ -170,5 +169,132 @@ This sinner will persevere and me Time can never beat.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Apart from the crowning trait of modesty for women, as a class, the ‘Prapanna’, who pursues the path of loving surrender to the Lord’s voluntary grace, has to await the descent of such grace at the time deemed appropriate by the Lord, with absolute faith in Him, a robust confidence. It is this very plank, the mates also stand upon and so, they try to bring round the Nāyāki. But the Nāyakī says, she has become brazen, after all the notoriety and opprobrium she has earned by dint of her sending the birds and bees as emissaries (1-4) and her attempt to come into the open and arraign the Lord for His cruel unresponsiveness (5-3). She is determined to try till the end of time and get back her bangles, the external possession, and modesty, the internal decoration, stolen away from her by the Lord of exquisite charm. This is, as it were, a challenge to the mates who advised the Nāyakī to give up her futile pursuit, right now, instead of acknowledging defeat at a later date, after a long and strenuous struggle.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the third pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friends say “Though you would not withdraw from the pursuit of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as per our advice, would you give up over time, becoming weak?” she says “even the eternal time may end, but I will not give up until I see him”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “While trying to reach the most beautiful emperumAn and retrieve my bangles etc from him, even if you stop me saying ‘he is difficult to attain’ I will not give up even if the eternal time comes to an end”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)**
+
+Third pAsuram. [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friends say “we are not saying that engagement in bhagavath vishayam is inferior; though you would not withdraw from the pursuit of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as per our advice, you would give up over time, since he is difficult to attain; in that case, why not give up based on our advice?” she says “even the eternal time may end, but I will not give up until I see him”.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+neelam – bluish  
+malar – well blossomed  
+nedum – endless  
+sOdhi – by radiance  
+sUzhndha – surrounded  
+nINda mugil – like a huge cloud  
+vaNNan – having complexion  
+kaNNan – krishNa  
+koNda – captured and kept  
+kOlam – attractive  
+vaLaiyodu – with the bangles  
+mAmai – my complexion  
+eththanai kAlamum – forever  
+kUdach chenRE – even going with  
+koLvAn – to get them \[back\]  
+gyAlam – world  
+aRiya – to know  
+pazhi – blame (of setting out to go on her own boldly)  
+sumandhEn – acquired;  
+nal – beautiful  
+nudhaleer – oh friends who are having forehead!  
+ini – now  
+nANiththAn – feeling shy  
+en – what benefit is there?
+
+(hence)  
+kAlam iLaikkil allAl – time will become weak and perish  
+vinaiyEn – having sin (of pursuing him even after his being difficult to attain)  
+nAn – I  
+iLaikkinRinlan – will not give up becoming weak;  
+kaNdu koNmin – see this for yourself!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+krishNa who is surrounded by a bluish, well blossomed, endless radiance and having complexion of a huge cloud, captured my attractive bangles and complexion; I acquired the blame by going with him forever to get them back, to be known by the world; oh friends who are having beautiful forehead! What benefit is there in feeling shy now? I who am having sin, will not give up becoming weak, even time becomes weak and perishes; see this for yourself!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kAlam* – Unless time which is said as in SrIvishNu purANam 1.2.28
+  “*anAdhir bhagavAn kAlOnAnthOsya*” (This time is huge and endless)
+  ends, I will not become weak and give up.
+- *nAn iLaikkinRilan* – Will I, who consumed with great desire,
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
+  who is beyond time as said in SrIvishNu purANam “*na kAla: thathravai
+  prabhu:*“ (Time is not the controller in paramapadham), give up?
+- *vinaiyEn* – parAnguSa nAyaki is saying “I who am having sin to pursue
+  emperumAn who is said to be difficult to attain”; or she is saying “I
+  who am having sin which makes me remain deaf to your words”.
+
+When told “Though you are saying like this, you are continuing to pursue him”, she says
+
+- *kaNdu koNmin* – Should we hear from others what is perceivable by us?
+
+When told “as you have boldly set out to do this, the whole world is blaming you”, she says
+
+- *gyAlam aRiyap pazhi sumandhen* – Am I being blamed only today? Was I
+  not blamed back when I said in [thiruvAimozhi
+  5.3.10](https://divyaprabandham.koyil.org/index.php/2017/06/thiruvaimozhi-5-3-10-yamadalurndhum/)
+  “*nAdum iraikkavE*” (the whole world is angrily shouting)?
+
+When asked “Is this how you speak? Should you not care for your shyness which is an important aspect of femininity?” she says
+
+- *nannudhaleer ini nANiththAn en* – Should we not care for the beauty
+  only until it is present? As this has become well known in the world,
+  what is the benefit of feeling shy now?
+- *nannudhaleer* – nudhal – forehead. As you have your facial beauty,
+  have you not seen that I have lost mine! Should you not speak after
+  observing this difference? Let it be;
+
+Now, she is saying that his beauty will not let us act as we please.
+
+- *neela malar …* – Having bluish complexion.
+- *malar* – well blossomed
+- *nedu* – huge, endless.
+- *sOdhi sUzhndha …* – To get back the attractive bangles and complexion
+  which mesmerizes him who is surrounded by radiance, having the
+  complexion of a huge dark cloud, making it available for others, I
+  went along forever and was blamed by the world. Oh friends with
+  beautiful forehead! What is the benefit in feeling shy anymore?
+- *eththanai kAlamum kUdach chenRu* – Having pursued him for too long,
+  to unite with him.
+</details>
 </details>
 </details>

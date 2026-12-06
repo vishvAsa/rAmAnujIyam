@@ -1,7 +1,6 @@
 +++
 title = "१० वैत्तेन्मदियाल् ऎनदुळ्ळत्तगत्ते"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६३८ - १०</summary>
 
 वैत्तेन्मदियाल् ऎनदुळ्ळत्तगत्ते  
@@ -162,5 +161,107 @@ Suffer shall I no more from pangs of separation.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 Mere passive quiescence on the part of the Āḻvār has resulted in the Lord entering him, with all His retinue. Naturally, this has infused in the Āḻvār robust confidence that he shall no more suffer from the pangs of separation from the Lord.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the tenth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) has arrived in my heart along with his retinue; I will never separate from him and suffer”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+moyththu – being dense
+
+(matching the divine form of thiruvananthAzhwAn (AdhiSESha))  
+Ey – matching  
+thirai – waves  
+mOdhu – rising  
+thaN – invigorating  
+pARkadaluL – in kshIrAbdhi (milky ocean)  
+paiththu – with hoods which are expanding  
+Ey – natural  
+sudar – having radiance  
+pAmbu – thiruvanthAzhwAn  
+aNai – having as mattress  
+nam – for us  
+paranai – lord  
+madhiyAl – with my permission  
+enadhu – my  
+uLLaththu agaththE – in my heart  
+vaiththEn – I placed;  
+enRum – all days  
+eppOdhum – at all times  
+eyththE ozhivEn allEn – will not separate from him and suffer.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+With my permission, I placed in my heart, our lord who is having the naturally radiant thiruvananthAzhwAn who is having hoods which are expanding, as his mattress, in the invigorating kshIrAbdhi which has dense, matching and rising waves; I will not separate from him at any day, any time and suffer \[due to such separation\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *vaiththEn madhiyAl enadhu uLLaththu agaththE* – I placed him in my
+  heart with my permission; just for a simple permission, what a great
+  benefit I attained!
+- *eyththE ozhivEn allEn* – From now onwards, I will never become
+  weakened and suffer.
+
+When asked “How long will this remain true?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says,
+
+- *enRum eppOdhum* – On all days and in all states.
+- *moyththu Ey thirai* – In the invigorating kshIrAbdhi, where the waves
+  gather together and flow in a matching manner. Even if a small drop
+  falls on
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  \[and AdhiSEshan\], his tenderness is such that it makes one say “huge
+  wave hit him”.
+- *paiththEy sudarp pAmbaNai* – AdhiSEsha who is having expanded hoods
+  which stop the waves from hitting
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
+  divine form, and is having matching radiance due to \[constant\]
+  enjoyment of bhagavAn; emperumAn having greatness due to resting on
+  such AdhiSEsha.
+- *nam paranai* – One who revealed such greatness to us;
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  entered [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s
+  divine heart as said in periyAzhwAr thirumozhi 5.2.10
+  “*aravaththamaLiyinOdum azhagiya pARkadalOdum”* (emperumAn arrived
+  with his serpent mattress, SrI mahAlakshmi et al into my heart)
+</details>
 </details>
 </details>

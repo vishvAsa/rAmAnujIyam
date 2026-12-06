@@ -1,7 +1,6 @@
 +++
 title = "०२ कण्डोम् कण्डोम्"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३२४५ - ०२</summary>
 
 कण्डो म् कण्डो म् कण्डो म्  
@@ -179,5 +178,121 @@ Ye, pious men, revere them we shall and revel to our heart’s fill.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 In the exuberance of his joy, the Āḻvār beckons like-minded devotees to come and enjoy this grand gathering of Śrī Vaiṣṇavas. This is in dire contrast to the unsightly world from which he wanted to be removed earlier (4-9). The eyes prove their real worth, only when they behold such pious gatherings.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the second pAsuram, seeing the abundance of SrIvaishNavas, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “All those who are favourable! please come to enjoy this prosperity”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, seeing bhAgavathas who are enjoying sarvESvaran’s qualities such as Sriyapathithvam (being the lord of [SrI mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/)) etc which highlight his supremacy, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is calling out to the favourable ones saying “Come and perform mangaLASAsanam”.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vaNdu – by beetles  
+Ar – fully  
+thaN am – having freshness  
+thuzhAyAn – wearing thiruththuzhAy (thuLasi) garland  
+mA – for lakshmi who enjoys such beauty  
+dhavan – for sarvESvara who is the beloved lord  
+bUdhangaL – servitors  
+maN mEl – on this earth (which does not have anyone qualified to enjoy such aspect)
+
+(having enjoyed such experience)  
+paN thAn – to have abundance of tune  
+ninRu – stood  
+pAdi – sang  
+Adi – danced (out of overwhelming love)  
+parandhu – spreading out everywhere  
+thiriginRana – engaged.  
+kaNNukku – for our eyes  
+iniyana – pleasing prosperity \[of SrIvaishNavas and their activities\]  
+kaNdOm – we have seen;  
+kaNdOm kaNdOm kaNdOm – Not just seeing once but got to enjoy repeatedly as said thrice in “*aham annAdha:*“\[jIvAthmA imploring [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in SrIvaikuNtam to enjoy him repeatedly\],  
+thozhudhu thozhudhu – being overwhelmed with love, engaging in continuous worship  
+ninRu – stood  
+Arththum – engaged in joyful celebrations;  
+thoNdIr – Oh those who are favourable towards [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) and bhAgavathas!
+
+(without losing this enjoyable aspect)  
+elleerum – all of you  
+vArIr – please come
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+The servitors of sarvESvaran who is the beloved lord of lakshmI, and who is wearing fresh thiruththuzhAy (thuLasi) garland which is filled with beetles, stood on this earth and sang to increase the tune, danced and engaged in such activities by spreading out everywhere. We have seen this prosperity which is pleasing to the eyes; not just seeing once but got to enjoy repeatedly as said thrice in “*aham annAdha:*“, being overwhelmed with love, engaging in continuous worship, and stood engaged in joyful celebrations. Oh those who are favourable towards [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) and bhAgavathas! All of you, please come.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kaNdOm* … – We have seen. Out of overwhelming love,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is repeating
+  it multiple times.
+- *kaNNuku iniyana kaNdOm* – To eliminate all the pain of seeing
+  abhAgavathas (those who are not bhAgavathas) as said in [thiruvAimozhi
+  4.9.7](https://divyaprabandham.koyil.org/index.php/2017/04/thiruvaimozhi-4-9-7-aye-ivvulagaththu/)
+  “*kodu ulagam kAttEl*” (don’t show me this cruel material realm), we
+  have seen the assembly of bhAgavathas.
+- *thoNdIr elleerum vArIr* – All of you who are interested in bhAgavatha
+  vishayam (matters related to bhAgavathas) who are described in periya
+  thirumozhi 7.4.4 “*pErALan pErOdhum periyOrai orukAlum pirigilEn*” (I
+  will never separate even for a moment, from those great persons who
+  recite the divine names of sarvESvaran) assemble in groups here.
+
+When asked “What is the purpose of inviting them?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says,
+
+- *thozhudhu thozhudhu ninRu Arththum* – Should we seek a goal for the
+  goal? The goal is right there \[worshipping in itself is the goal\].
+  By repetition, it is confirmed that that \[thozhudhu – worship\]
+  itself is the goal. Arththum – will joyfully celebrate.
+- *vaNdAr* … –
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
+  having fresh thuLasi garland which retains the beetles always, and is
+  having greatness due to being Sriya:pathi (lord of [SrI
+  mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/)).
+  SrIvaishNavas who are captivated by such decoration and
+  Sriya:pathithvam, in this material realm (which is inimical to
+  enjoying
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/))
+  instead of in paramapadham which is said as in [thiruvAimozhi
+  4.9.10](https://divyaprabandham.koyil.org/index.php/2017/04/thiruvaimozhi-4-9-10-kandu-kettu/)
+  “*oNdodiyAL thirumagaLum nIyumE*” (only you and SrI mahAlkshmi who has
+  thin waist), instead of being triggered by others but releasing their
+  loving experience, themselves singing with great tunes, which make
+  them dance and they spread out everywhere.
+</details>
 </details>
 </details>

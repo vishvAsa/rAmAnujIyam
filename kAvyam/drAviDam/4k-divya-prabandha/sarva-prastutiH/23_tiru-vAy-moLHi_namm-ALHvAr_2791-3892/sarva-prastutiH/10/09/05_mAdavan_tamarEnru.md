@@ -1,7 +1,6 @@
 +++
 title = "०५ मादवन् तमरॆन्रु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८७५ - ०५</summary>
 
 मादवन् तमरॆन्रु वाशलिल्वानवर्  
@@ -159,5 +158,141 @@ While the Kinnaras and Karuṭas sang many a song.
 <details><summary>Satyamurthi Ayyangar - Notes (en)</summary>
 
 The Celestials came out into the open to greet the devotees of Lord Mādhava Who bears Śrī Mahālakṣmī on His chest, as the favourite wards of the Divine Mother. The distinguished marchers to Heaven were accorded a warm reception by the Celestials who invited the former to visit their places and accept their hospitality. The Vedic Scholars of the upper worlds deemed it a great privilege to bestow on these marchers, the benefits, accrued by dint of their own Vedic rices and rituals. The Kinnaras and Garuḍas, famous as singers in their respective lands, also sang songs to greet the great marchers. May be that the Heaven-bound ‘Released souls’, pining whole-heartedly for the attainment of the Lord in Heaven, are bereft of any kind of desire for such entertainments. Nevertheless, the denizens of the respective order in the upper regions, would at once deem it their great privilege and duty to entertain these distinguished men, passing along.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fifth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains the honours given to SrIvaishNavas by varuNa, indhra et al who all perform the duty of AdhivAhika (the one who guides the AthmA in the path leading to paramapadham).
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+vAnavar – AdhivAhika dhEvathAs (those who guide the AthmA in their path to paramapadham) such as varuNa, indhra, prajApathi et al  
+vAsalil – standing at the entrances of their respective abode  
+mAdhavan thamar – servitors of Sriya:pathi (lord of SrI mahAlakshmi)  
+enRu – showing reverence  
+pOdhumin – “kindly come in this way”  
+emadhu idam pugudhuga – please enter the places which are under our regime  
+enRalum – as they say these words and honour them with gifts
+
+(the celestial beings who got their birth based on their karma, there)  
+vEdha nal vAyavar – those who are having distinguished mouth/speech due to their recital of vEdham  
+vELvi – (their) karmas such as yAgam (fire sacrifice) etc  
+uL – with reverence thinking “our recitals have become purposeful”  
+maduththu – offered (at the lotus feet of the SrIvaishNavas)  
+kinnarar – kinnaras (celestial beings)  
+gerudargaL – garudas (celestial beings)  
+gIdhangaL pAdinar – sang songs.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+AdhivAhika dhEvathAs such as varuNa, indhra, prajApathi et al, standing at the entrance of their respective abode, showed reverence to servitors of Sriya:pathi and said “kindly come in this way, please enter the places which are under our regime”; as they say these words and honour them with gifts, those who are having distinguished mouth/speech due to their recital of vEdham, offered their karmas such as yAgam etc at the lotus feet of such  SrIvaishNavas with reverence thinking “our recitals have become purposeful”; kinnaras and garudas sang songs.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *mAdhavan thamar enRu* – They praise these SrIvaishNavas as the ones
+  who are confidential servitors of pirAtti due to having surrendered to
+  emperumAn through pirAtti’s purushakAram (recommendation); they have
+  not surrendered to emperumAn who is brahmachAri (celibate, bachelor).
+- *vAsalil vAnavar* – The dhEvathAs who are present en route.
+- *vAsal* – Path. They are varuNa, indhra and prajApathi.
+- *pOdhumin emadhu idam pugudhuga enRalum* – As they request saying “You
+  should come this way; you should accept our kingdoms”.
+- *gIdhangaL pAdinar kinnarar gerudargaL* – kinnaras and garudas sang
+  songs. Those who reside in kinnara dhESam and garuda dhESam sang.
+- *vEdha nal vAyavar* – The vaidhikas (those who practice vEdham) of the
+  higher worlds, who worship bhagavAn through yAgams etc, offered their
+  worship at their divine feet. For the SrIvaishNavas who are travelling
+  towards paramapadham and have no other expectation, out of reference,
+  dhEvathAs, kinnara and garudas, and vaidhikas would offer their
+  abodes, songs, the results of the yAgam respectively. As said in SrI
+  rAmAyaNam bAla kANdam 4.20 “*prItha: kaSchinmunisthAbhyAm
+  samsidhdhitha: kalaSam dhadhau*” (A sage became pleased and gave them
+  a pot; another renowned sage gave them tree barks), whatever is owned
+  by one will naturally be offered to revered personalities.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Fifth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains the honours given to SrIvaishNavas by varuNa, indhra et al who all perform the duty of AdhivAhika (the one who guides the AthmA in the path leading to paramapadham).
+
+*mAdhavan thamar enRu vAsalil vAnavar*  
+*pOdhumin emadhidam pugudhuga enRalum  
+gIdhangaL pAdinar kinnarar kerudargaL  
+vEdha nal vAyavar vELviyuL maduththE*
+
+AdhivAhika dhEvathAs such as varuNa, indhra, prajApathi et al, standing at the entrance of their respective abode, showed reverence to servitors of Sriya:pathi and said “kindly come in this way, please enter the places which are under our regime”; as they say these words and honour them with gifts, those who are having distinguished mouth/speech due to their recital of vEdham, offered their karmas such as yAgam etc at the lotus feet of such  SrIvaishNavas with reverence thinking “our recitals have become purposeful”; kinnaras and garudas sang songs.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऐन्दाम् पासुरम्। वरुणऩ् इन्द्रऩ् प्रजाबदिगळाऩवर्गळ् तिरुमालुक्कु अडियार्गळ् ऎऩ्ऱु आदरित्त विदत्तै अरुळिच्चॆय्गिऱार्।
+
+*मादवऩ् तमर् ऎऩ्ऱु वासलिल् वाऩवर्*  
+*पोदुमिऩ् ऎमदिडम् पुगुदुग ऎऩ्ऱलुम्*  
+*कीदङ्गळ् पाडिऩर् किऩ्ऩरर् कॆरुडर्गळ्*  
+*वेद नल् वायवर् वेळ्वियुळ् मडुत्ते*
+
+वरुणऩ् इन्द्रऩ् प्रजाबदिगळागिऱ आदिवाहिग तेवर्गळ् तङ्गळ् इरुप्पिडङ्गळिऩ् वासलिल् वन्दु निऩ्ऱु तिरुमाल् अडियार्गळ् इवर्गळ् ऎऩ्ऱु आदरित्तु “इङ्गे ऎऴुन्दरुळुङ्गळ्, ऎङ्गळ् इरुप्पिडङ्गळिल् प्रवेसियुङ्गळ्” ऎऩ्ऱु परिसुगळुडऩ् वरवेऱ्ऱ अळविले, वेदत्तैच् चॊल्लुवदागिऱ सिऱप्पै उडैयवर्गळ् यागम् मुदलिय तर्मङ्गळै नमक्कुक् किडैत्तदे ऎऩ्ऱु आसैयुडऩ् समर्प्पित्तु किऩ्ऩरर्गळुम् करुडर्गळुम् कीदङ्गळैप् पाडिऩर्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+ऐदनॆय पासुरम्-  
+आळ्वाररु श्रीवैष्णवरिगॆ वरुण, इंद्र मुंतादवरु नीडिद गौरव मत्तु अवरु तम्म कर्तव्यवाद आधिवाहिक (आत्मगळिगॆ परमपदक्कॆ होगुव दारियन्नु मार्गदर्शिसुवुदु) वन्नु निर्वहिसुवुदन्नु करुणॆयिंद विवरिसिद्दारॆ.  
+***मादवन् तमर् ऎन्‍ऱु वाशलिल् वानवर्,  
+पोदुमिन् ऎमदिडम् पुगुदुग ऎन्‍ऱलुम्,  
+कीदङ्गळ् पाडिनर् किन्नरर् गॆरुडर्गळ्,  
+वेदनल् वायवर् वेळ्वियुळ् मडुत्ते ॥***  
+आधिवाहिक दैवगळाद वरुण, इंद्र, प्रजापति मुंतादवरु तम्म निवासगळ मुंभागगळल्लि निंतु, श्रियः पतिय सेवकरिगॆ मर्यादॆयन्नु तोरिसि, हेळुत्तारॆ, “दयविट्टु ई दारियल्लि बन्निरि. नम्म आडळितदल्लिरुव प्रदेशगळिगॆ प्रवेशिसिरि” ई मातुगळन्नु हेळि, अवरिगॆ उडुगॊरॆगळ जॊतॆगॆ सन्मानवन्नु माडुत्तारॆ. वेदगळ सततवाद उच्छारणॆयिंद बायि / मातुगळु विशिष्टवागिरुववरु तम्म याग मुंताद कर्मगळ फलवन्नु आ श्रीवैष्णवर पादकमलगळिगॆ गौरवदिंद अर्पिसुत्ता योचिसुत्तारॆ, “ नम्म पठणवु ईग प्रयोजनक्कॆ बंदिवॆ.” किन्नररु मत्तु गरुडरु मंगळकरवाद हाडुगळन्नु हेळुत्तारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**ऐदव पाशुरमु- ** श्रीवैष्णवुलकु वरुण, इंद्र मॊदलैन देवतलु इच्चिन स्वागत सत्कारमुलनु आळ्वारु दयतो विवस्तुन्नारु. वीरंता आदिवाहिक (परमपद मार्गंलो आत्मकि दारि चूपिंचे वारु) यॊक्क विधिनि निर्वर्तिस्तारु.
+
+मादवन्‌ तमर्‌ ऎन्ऱु  वाशलिल्‌ वानवर्‌  
+पोदुमिन्‌ ऎमदिडं पुगुदुग ऎन्ऱलुं  
+गीदंगळ्‌ पाडिनर्‌ किन्नरर्‌ कॆरुडर्गळ्‌  
+वेदनल्‌ वायवर् वेळ्वियुळ्‌ मडुत्ते
+
+वरुणुडु, इंद्रुडु, प्रजापति मॊदलैन आदिवाहिक देवतलु वारि वारि निवास प्रवेशद्वारमुल वद्द निलबडि वस्तुन्न श्रियःपति सेवकुलकु दंडालु पॆडुतू तम भक्ति चूपिंचि, “कृपतो इला रंडि, दयचेसि मी अधीनमुलो उन्नई निवासमुलोकि प्रवेशिंचंडि” अनि आह्वानिस्तारु; ई गौरव पलुकुलु पलुकुतू वाळ्ळनि बहुमतुलतो सत्करिस्तू, वेद पठनमुतो, यज्ञ कर्मलु मॊदलैनवि श्रीवैष्णवुल पाद पद्ममुल यंदु गौरवमुतो अर्पिंचि “मा पठनमु ई नाटिकि धन्यमैंदि” अनि गॊप्पगा भाविस्तारु; किन्नरुलु गंधर्वुलु कीर्तनलु पाडुतारु.
+</details>
 </details>
 </details>

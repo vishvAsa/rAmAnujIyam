@@ -1,7 +1,6 @@
 +++
 title = "१० कॊडुविनैप्पडैगळ्वल्लैयाय् अमरर्क्कु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६९३ - १०</summary>
 
 कॊडुविनैप्पडैगळ्वल्लैयाय् अमरर्क्कु इडर्कॆड अशुरर्गळ्कु इडर्शॆय्  
@@ -186,5 +185,141 @@ Your lotus and earth-born Spouses of peerless beauty press gently.
 \(ii\) No doubt, the Lord is, according to His own admission and the verdict of the Vedas, absolutely impartial to one and all, bereft of love and hatred to any—“Samoham sarvabhūteṣu nadveṣyośti na priyaḥ.” “Devānām thānavānāñca sāmānyamathi Deivatam” etc. If it is still mentioned here that He is a veritable poison unto the Asuras, unleashing on them His lethal weapons of enormous power and succours the Devas unto whom He is sweet as nectar, there is hardly any contradiction. Did not the Lord bestow His grace and affections on Prahlāda and Vibhīṣaṇa of Rākṣasa clan? Did He not try His utmost to bring round such a heinous offender as Rāvaṇa, who deserved to be slain with a single arrow, even as the far more powerful Vāli was done away with? If the ungodly Asuras rush to their doom, even as the flies get burnt out by the glowing lamp and people fall into tanks, dug for common good and commit suicide, surely, it is no blot on the Lord’s impartiality. Verily, one man’s food is another’s poison. Here then is the Nectar of the Āḻvār, reposing in Tiruppuḻiṅkuṭi, got at without going through the arduous process of churning the deep ocean and all that.
 
 \(iii\) For the fulfilment of his wish, the Āḻvār suggests that the Lord could either send for him or come down to him. In point of relative importance, the Lord’s condescending visit to the Āḻvār is indeed more important than His beckoning the Āḻvār and the two should have been more appropriately mentioned in the reverse order. Nampiḷḷai’s thought-provoking explanation for the present order of mention is that the Āḻvār would prefer being sent for, so that he could witness and enjoy the grand setting in which the Divine Spouses engage themselves in massaging the Lord’s tender feet with meticulous care, a setting, the Āḻvār dared not disturb by making the Lord’s visit to him. as his first choice.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the tenth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You should either take me there or arrive here so that I can serve your most enjoyable divine feet”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kodu vinai – cruel acts towards enemies  
+padaigaL – weapons  
+vallaiyAy – able (to engage them)  
+amararkku – for dhEvas who are favourable  
+idar – sorrow  
+keda – to eliminate  
+asurargatku – for asuras who are unfavourable  
+idar – sorrow  
+sey – while causing  
+kadu – quick  
+vinai – having actions  
+nanjE – being poison  
+ennudai – for me (who is ananyaprayOjana (not expecting anything else) and ananyagathi (not having any other refuge))  
+amudhE – oh nectar (which is difficult to attain)
+
+(to be very close to me)  
+kali – rich  
+vayal – having fields  
+thiruppuLingudiyAy – Oh one who is mercifully resting in thiruppuLingudi!
+
+(as said in “*asithEkshaNA*“)  
+vadivu – for beauty  
+iNai illA – having great beauty for which even your beauty is not a match  
+malar magaL – SrImahAlakshmi who resides in lotus  
+maRRai – having similar greatness  
+nila magaL – SrI bhUmip pirAtti  
+pidikkum – massaging (with their naturally tender hands)  
+mel – very tender  
+adiyai – divine feet  
+kodu vinaiyEnum – I who am having great sin (to lose this opportunity even after your being apt master for me)  
+pidikka – to massage  
+nI kUvudhal – you calling me there  
+varudhal – or mercifully coming here (as I desired)  
+oru nAL seyyAy – should do it one day.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh one who is mercifully resting in thiruppuLingudi, who is able to engage the weapons which have cruel acts towards enemies, who is like poison which is having quick actions to cause sorrow to asuras who are unfavourable which will in turn eliminate sorrows for dhEvas who are favourable and who is like nectar for me! You should either call me there or mercifully come here one day to let me who is having great sin, to massage your very tender divine feet which is massaged by SrImahAlakshmi who resides in lotus, who is having great beauty for which, even your beauty is not a match and SrI bhUmip pirAtti who is having similar greatness.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kodu vinaip padaigaL vallaiyAy* – Just as fire rising out of water,
+  you become angry (very rarely) on those who show enmity towards you
+  even though they are subservient to you, and are capable of taking up
+  arms against them. He cannot destroy anyone \[due to his merciful
+  nature\]; he is of the nature to say as in SrI rAmAyaNam yudhdha
+  kANdam 18.19 “*yadhivA rAvaNasvayam*” (even if it is rAvaNa himself,
+  bring him). Building a bridge in the ocean, surrounding lankA,
+  subsequently sending angadhap perumAL as messenger of peace, and when
+  rAvaNa was caught, SrI rAma said in SrI rAmAyaNam yudhdha kANdam
+  59.144 “*gachchAnujAnAmi*” (Leave now and return tomorrow) and let him
+  escape. emperumAn waited thinking “would he become favourable now?”
+  When rAvaNa was firm on his thoughts and stood in front of emperumAn
+  as if saying “I want to be killed”, emperumAn killed him with tears in
+  his eyes. He only kills them due to their unfavourable acts and does
+  not kill them willingly.
+- *amarar …* – To eliminate the sorrows caused by asuras to dhEvas, he
+  will cause sorrows to the asuras.
+- *kadu vinai nanjE* – Oh one who is an irreversible poison which will
+  kill immediately!
+- *ennudai amudhE* – That same poison is nectar for
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/). This is
+  unlike the brackish water (amrutham) which was desired by dhEvas.
+- *kali vayal …* – To get this amrutham, we need not churn the ocean or
+  go to svargam; it is the nectar which is present in thiruppuLingudi.
+- *kali vayal* – having abundant fields
+- *vadivu iNai …* – There is no match for her form. Even bhagavAn is no
+  match for her; she is fully glorified in SrI rAmAyaNam sundhara kANdam
+  16.5 “*thanjEyam asithEkshaNA*” (one who is having beautiful dark eyes
+  and a good match for perumAL).
+- *maRRai nila magaL* – SrI bhUmip pirAtti who is equally glorious.
+- *pidikkum mel adiyai* – Even when they massage his divine feet, they
+  would do it carefully thinking “will they be hurt?” due to their
+  tender nature; such divine feet.
+- *kodu vinaiyEnum pidikka* – After [thiruvAimozhi
+  8.8](https://divyaprabandham.koyil.org/index.php/2019/04/thiruvaimozhi-8-8-kangal-sivandhu/)
+  “*kaNgaL sivandhu*“,
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) would not
+  consider his lowliness \[since emperumAn highlights that AthmAs are
+  very dear to him\]. He is saying as in “*pAviyEn*” (My bad!) thinking
+  “They are present there, I have the right to serve, yet I am unable to
+  serve”.
+- *nI oru nAL kUvudhal varudhal seyyAyE* – You who are greatly enjoyable
+  and are present in thiruppuLingudi, to sustain us, should invite me
+  there or mercifully come here.
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) did not say
+  “varudhal” (you should come) first, since he did not want to disturb
+  his togetherness with pirAttis there. \[Even while giving it as second
+  choice\] Since they would not send him alone towards desirous persons,
+  AzhwAr is calling emperumAn, thinking that they will come together.
+</details>
 </details>
 </details>

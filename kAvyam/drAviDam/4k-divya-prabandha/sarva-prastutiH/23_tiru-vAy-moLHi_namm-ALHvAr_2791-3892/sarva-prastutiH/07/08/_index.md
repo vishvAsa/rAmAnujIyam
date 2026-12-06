@@ -1,7 +1,6 @@
 +++
 title = "+०८ माया\\! वामनने\\!"
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कट-शेषः - सङ्गतिमणिमाला (यान्त्रिक-पाठः)</summary>
@@ -64,5 +63,61 @@ title = "+०८ माया\\! वामनने\\!"
 <details><summary>Satyamurthi Ayyangar - Intro (en)</summary>
 
 In the last decad, the Alvar felt tormented by the mental vision of the Lord’s limbs, one after the other, rousing his appetite for God-enjoyment all the more. The Lord would not, however, fulfil the Āḻvār’s aspiration even now and is obviously waiting for the appropriate moment of consummation. The Āḻvār knows the Lord’s mind all right but still he is egged on by the exuberance of his God-love to crave for immediate union. So great was his ardour that non-fulfilment thereof should have normally resulted in his immediate extinction. He was, however, still kept alive, much to his surprise and he enquired of the Lord how exactly He enacted this wonder. “Well,” said the Lord “this is not the only wonder wrought by Me, better behold My kaleidoscopic cosmic wealth”. The Lord thus exhibited unto the Āḻvār many wonders, as against just one on which he sought elucidation. Overawed by the amazing magnitude of the Lord’s wealth and wonders, even as sage Akrūra beheld with dismay the Divine Brothers (Balarāma and Kṛṣṇa) inside the running water of river Yamunā, as well as on the river bank, the Āḻvār voices forth in this decad, his mental reactions to the wonderful phenomena in front of him. It might be recalled that the Lord had displayed unto the Āḻvār His cosmic wealth and splendour earlier also in III-4 and VI-3. In III-4, however, the Āḻvār just didn’t know where to begin and what to say, unable to express himself with any degree of precision; in VI-3, the Lord revealed His extra-ordinary capacity to/achieve the impossible and compose, with perfect ease, the incompatibles, the opposites, within His fold. And now, we see an over-awed Āḻvār attempting to describe the wonderful phenomena before him and seeking clarification from the Lord in respect of the bewildering complexities, baffling intellectual comprehension.
+</details>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+**Highlights from **[thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)**‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+
+In the eighth decad – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) observed [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s vaichithriyam (diversity) of stopping the physical experience while he was having uruveLippAdu (visualisation) and causing him great anguish, AzhwAr thinks about emperumAn having such diversified ability, highlights the following aspects of emperumAn:
+
+1.  his amazing form of being a mendicant/seeker 2.  his supremacy which was acquired due to attaining the desired aspect 3.  his obedience towards his devotees, while having such supremacy 4.  his puNdarIkAkshathvam (being lotus-eyed) which reveals his
+    supremacy and simplicity 5.  his being infinitely enjoyable for ananyaprayOjanars (those who are
+    exclusively devoted to him) 6.  his activities which cause bewilderment 7.  his causing sorrow etc based on one’s karma 8.  his being unintelligible even for greatly knowledgeable persons 9.  his ultimate subtleness which is the cause for not being able to
+    understand him 10. his having chith and achith as prakAram (form) as highlighted by
+    well established scriptures
+
+[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) meditated upon these aspects and questioned [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is seen by his intelligence “How are you, with such aspects, having amazing ability to have the universe which is having such contradictory aspects, as your wealth?” and becomes satisfied thinking that he has nothing to do in eliminating his own hurdles.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+
+In the previous decad – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) experienced uruvuveLippAdu (visualisation) in previous decad; as he could not reach out to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), he understood it to be mere visualisation. Now, he also understands that sarvESvaran will keep him in this material realm until emperumAn accomplishes the desire task; yet, as he cannot sustain himself without emperumAn, he will not remain patient thinking about this aspect. Even if [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) prays to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) saying “please eliminate my hurdles”, he will not fulfil that until AzhwAr completes his prabandham. Though he does not fulfil AzhwAr’s desire, emperumAn knows how to sustain him in this material realm. Hence, as some entities \[fish etc\] are sustained by keeping them together with water, AzhwAr too is sustained so that he never perishes nor lives happily and is tormented; meditating upon this, he says to emperumAn “though I don’t fit in this material realm, you are keeping me here and making me live; kindly explain to me this amazing act of yours”; as those who would divert others when a particular question is asked by answering in an unrelated manner, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) said “Are you amazed by this one aspect? You now behold my variegated universal form!” and manifested his amazing universal form – though AzhwAr did not expect to see that, since it was shown by emperumAn himself, it will be pleasing for AzhwAr. Hence, as [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) asked one question, emperumAn manifested many amazing aspects and satisfied him. akrUra, on the banks of yamunA, stepped in to the river and saw the children (krishNa and balarAma) inside the river as well and being fearful looked out; he saw them there as well; seeing them there, he said as in SrIvishNu purANam 5.19.7 “*jagath Ethath mahAScharyam  rUpam yasya mahAthmana: \| thEnAScharya varENAham bhavathA krishNa sangatha: \|\|*” (Oh krishNa! I united with you who are having amazing activities and with you, the mahAthmA (great soul) who are having this amazing universe as your form) and became amazed; AzhwAr too becomes amazed seeing his variegated universal form.
+
+Each pAsuram is discussed subsequently.
+
+- [pAsuram
+  1](https://divyaprabandham.koyil.org/index.php/2018/10/thiruvaimozhi-7-8-1-maya-vamanane/)
+- [pAsuram
+  2](https://divyaprabandham.koyil.org/index.php/2018/10/thiruvaimozhi-7-8-2-angan-malar/)
+- [pAsuram
+  3](https://divyaprabandham.koyil.org/index.php/2018/10/thiruvaimozhi-7-8-3-chiththirath-ther/)
+- [pAsuram
+  4](https://divyaprabandham.koyil.org/index.php/2018/10/thiruvaimozhi-7-8-4-kallavizh-thamarai/)
+- [pAsuram
+  5](https://divyaprabandham.koyil.org/index.php/2018/10/thiruvaimozhi-7-8-5-pasangal-nikki/)
+- [pAsuram
+  6](https://divyaprabandham.koyil.org/index.php/2018/10/thiruvaimozhi-7-8-6-mayakka-vamanane/)
+- [pAsuram
+  7](https://divyaprabandham.koyil.org/index.php/2018/10/thiruvaimozhi-7-8-7-thuyarangal-seyyum/)
+- [pAsuram
+  8](https://divyaprabandham.koyil.org/index.php/2018/10/thiruvaimozhi-7-8-8-enna-sundayangalal/)
+- [pAsuram
+  9](https://divyaprabandham.koyil.org/index.php/2018/10/thiruvaimozhi-7-8-9-enna-iyarkaigalal/)
+- [pAsuram
+  10](https://divyaprabandham.koyil.org/index.php/2018/10/thiruvaimozhi-7-8-10-illai-nunukkangale/)
+- [pAsuram
+  11](https://divyaprabandham.koyil.org/index.php/2018/10/thiruvaimozhi-7-8-11-am-vannam/)
 </details>
 </details>

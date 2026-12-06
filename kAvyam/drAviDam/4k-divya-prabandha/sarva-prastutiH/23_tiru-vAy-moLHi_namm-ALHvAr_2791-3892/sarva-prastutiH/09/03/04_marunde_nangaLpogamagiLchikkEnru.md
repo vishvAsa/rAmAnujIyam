@@ -1,7 +1,6 @@
 +++
 title = "०४ मरुन्दे नङ्गळ्पोगमगिळ्चिक्कॆन्रु"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३६९८ - ०४</summary>
 
 मरुन्दे नङ्गळ्पोगमगिळ्चिक्कॆन्रु  
@@ -157,5 +156,104 @@ Of their bliss in heaven, the Celestials do for ever chant.
 “The Lord of nectarean sweetness, unto the Celestials in Heaven, came down here as kṛṣṇa, to put us also in Heaven, in the midst of the ‘Nitya Sūrīs’ over there. Having got at such a great Benefactor, cling fast to Him and never loosen Your grip on Him”.
 
 \(ii\) Even the Lord’s charming beauty is an impediment for service, as it steals away the hearts of the devotees, thereby tending to slacken the service. Even as the prayer for service, contained in ‘Dvaya’, the ‘Mantra Ratna’ (Gem of a Mantra), is eternal, prayer for the eradication of the obstacle to Divine service should also be eternal, for the reason that this obstacle confronts even the inhabitants of Heaven, namely, the ‘Released’ souls and the Ever-free (Nitya Sūrīs). This has been brought out, in this song, through a statement ascribed to the ‘Nitya Sūrīs’ that even they, in Heaven, get thrown off their feet by the ecstasy of the Lord’s personal charms and the marvellous communications from that inexhaustible fountain of bliss. They get cured of such temporary aberrations by the Lord Himself, Who serves as the stabilising antidote (Elixir) and puts them back on the right track, namely, self-less service unto the Lord, bereft of the last shred of selfish enjoyment and happiness of their own.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the fourth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says to his divine heart “[sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is enjoyable even for nithyasUris, divinely incarnated as krishNa, accepted me as a servitor and is ready to give paramapadham; don’t you lose him!”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+nangaL – our  
+bOgam – enjoyment’s  
+magizhchchikku – for the increase  
+marundhE – enriching medicine  
+enRu – as  
+peru – great  
+dhEvar – nithyasrUis’  
+kuzhAngaL – groups  
+pidhaRRum – due to overwhelming joy, praising in a disorderly manner  
+pirAn – being the great benefactor who brings joy to them  
+karu – having darkness  
+dhEvan – being the one with divine form  
+emmAn – one who enslaved me (by showing that form)  
+kaNNan – as krishNa who is sarvasulabha (very easily approachable for all)
+
+(in that state)  
+viN ulagam – the enjoyment of paramapadham  
+tharum – one would give  
+dhEvanai – refuge  
+manamE – Oh heart!  
+chOrEl kaNdAy – (due to your external focus or due to considering yourself to be inferior) do not lose!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+To make the groups of great nithyasUris praise in a disorderly manner due to overwhelming joy saying “you are the enriching medicine to increase our enjoyment”, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), the great benefactor, brings joy to them; having a dark, divine form, he enslaved me as krishNa who is very easily approachable for all, and is my refuge, who would give the enjoyment of paramapadham. Oh heart! Do not lose him! marundhu is also explained as the medicine which will be the remedy to contain the over-enjoyment.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *marundhE nangaL bOga magizhchchikku enRu* – Oh one who is the
+  enhancer of the bliss acquired by experiencing you!
+
+When asked “Who says this?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says,
+
+- *perum dhEvar* – Those nithyasUris who are untouched by samsAra.
+- *kuzhAngaL* – They would immerse in
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in
+  groups just as people would step in to a flooded river in groups.
+- *pidhaRRum* – Just as one who is affected with fever, they would call
+  out in a disorderly manner.
+- *karum dhEvan* – Having a divine form, with the complexion of a dark
+  cloud.
+- *emmAn* – One who enslaved me showing that form. He showed me the form
+  which he showed to nithyasUris!
+- *kaNNan* – Instead of favouring from his high position, he incarnated
+  as krishNa and favoured me.
+- *viN ulagam tharum dhEvanai* –
+  [sarvESvara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  who is ready to bestow paramapadham.
+- *chOrEl kaNdAy manamE* – Oh heart! Don’t make him become pale! It
+  appears that, AthmA leaving bhagavAn is a loss for bhagavAn. His
+  efforts will go in vain; \[why would anyone lose him?\] otherwise,
+  instead of realising his greatness, don’t ignore him considering him
+  to be “*sulabhan*” (easily approachable!)
+</details>
 </details>
 </details>

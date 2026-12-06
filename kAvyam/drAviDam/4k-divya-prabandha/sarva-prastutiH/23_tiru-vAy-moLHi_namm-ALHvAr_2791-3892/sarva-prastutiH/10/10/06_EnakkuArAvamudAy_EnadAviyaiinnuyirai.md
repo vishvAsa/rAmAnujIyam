@@ -1,7 +1,6 @@
 +++
 title = "०६ ऎनक्कुआरावमुदाय् ऎनदावियैइन्नुयिरै"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३८८७ - ०६</summary>
 
 ऎनक्कुआरावमुदाय् ऎनदावियैइन्नुयिरै  
@@ -181,5 +180,169 @@ You have perforce to consume what remains of me still.
 \(ii\) Unlike the nectar that was once churned from the Milkocean and distributed to the Devas, the Āḻvār enjoys the Lord’s nectarean charm, in an ever increasing measure, it being ever fesh [fresh?] and inexhaustible. What a grand setting indeed! The lotus-born Mahālakṣmi, a perfect match unto the Lord of exquisite charm, of the complexion of the lily in fresh bloom, the eyes resembling the red lotus flower, just blossomed, and the lips, radiant like the red fruit. The Divine Mother is “Bhagavan Nārāyaṇa abhimatānurūpa”, as stated by Śrī Rāmānuja in the opening line of ‘Śaraṇāgathi Gadya’. She is both ‘Abhimatha’ (dear) and ‘Anurūpa’ (a good match) unto Lord Nārāyaṇa.
 
 \(iii\) The Lord’s fascination for the Āḻvār did not stop with his soul but extended to his physical body, as well. Even so, there was no satiety for Him and seeing this, the Āḻvār would urge Him to go the whole hog out and consume him, in full, without throwing him out, half way through.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the sixth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You, who are very determined towards me just as you are towards periya pirAttiyAr, who showed great attachment even towards my body/nature, and consumed me, should mercifully accept me quickly, without neglecting me”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+punakkAyA – Like a kAyAmpU (purple coloured flower) in its own habitat  
+niRatththa – having complexion  
+puNdarIgam – like puNdarIka (lotus)  
+kaN – divine eye  
+sem kani vAy – having reddish divine lips  
+unakku ERkum – matching your  
+kOlam – having divine form  
+malar – being perfectly enjoyable due to being born in flower  
+pAvaikku – for lakshmi who has internal qualities matching her femininity  
+anbA – being the beloved  
+en anbEyO – Oh you, who are the embodiment of my love!  
+enakku – for me  
+ArA amudhAy – being perfectly enjoyable person  
+enadhu Aviyai – my nature/body (which is to be given up)  
+in uyirai – my distinguished AthmA  
+manakku – for the heart  
+ArAmai – desiring so much to remain dissatisfied  
+manni – eternally  
+uNdittAy – enjoyed;  
+ini – from now onwards  
+uNdozhiyAy – you should let me enjoy further.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+You are the beloved for lakshmi who has internal qualities matching her femininity, who is perfectly enjoyable due to being born in flower and is having divine form matching your form which is having the complexion of a kAyAmpU, having divine eyes which resemble lotus and reddish divine lips; oh you who are the embodiment of my love! You eternally enjoyed my nature/body and my distinguished AthmA, being perfectly enjoyable person for me and with your heart desiring so much to remain dissatisfied; from now onwards, you should let me enjoy further. It is natural for ISvara to be the natural enjoyer and chEthana (AthmA, sentient being) to be the enjoyed; the ultimate state of the pleasure caused by such experience leads to chEthana being the enjoyer and ISvara being the enjoyed. Hence, based on the true nature \[of AthmA\] as said in thaiththirIya upanishath “*ahamannam*” (I am the enjoyed), by explaining AthmA being enjoyed and ISvara being the enjoyer as in “*annamadhantham*“, ended with explaining AthmA being enjoyer \[and ISvara being the enjoyed\] due to the ultimate state of the sentient nature of the AthmA as said in “*adhmi*“.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *enakku ArA amudhAy* – You are unlike the worldly nectar, which is
+  like saltwater enjoyed by the dhEvathAs. You, who are enjoyed even by
+  all the nithyasUris, granted yourself to me who is a samsAri.
+- *enadhu Aviyai* – Having my claim of ownership as the only reason, you
+  desired by body just as the sweat and dirt of the beloved woman will
+  be desired by a kAmuka (man who is in love).
+- *in uyirai* – In bhagavAn’s opinion, AthmA is very fragrant.
+  Alternatively, just as Tuesday is said as mangaLavAram (auspicious
+  day), AzhwAr is sarcastically saying that the AthmA is inferior due to
+  the connection with matter.
+- *manakku ArAmai …* – For manas (mind/heart).
+- *ArAmai* – Without getting satisfied.
+- *manni uNdittAy* – You eternally enjoyed.
+- *ini uNdozhiyAy* – Don’t stop what you started, fully enjoy me. Did I
+  assist you in any way for what you have done to me to bring me up to
+  this stage? Should I pray to you to have you fulfil your own duty? It
+  appears that AzhwAr’s nectar is having the ability to be the enjoyer!
+- *punak kAyA …* – Will it match your stature to like this AthmA
+  (AzhwAr) and its SarIram (body)? Will it match the stature of those
+  \[pirAtti et al\] who are dear to you?
+- *punak kAyA niRaththa* – Your form resembles a well blossomed kAyAmpU
+  in its natural habitat.
+- *puNdarIgak kaN* – The eyes are showering the nectar of vAthsalyam
+  (motherly forbearance).
+- *sem kani vAy* – Your smile resembles reddish fruit. These are your
+  aspects which are dear to pirAtti.
+- *punak kAyA …* – It appears as if a kAyAm tree is flowering as lotus
+  and ripening into a reddish fruit. This is how his divine form, divine
+  eyes and divine lips are.
+- *unakkERkum* – She is so tender that she cannot even be explained
+  through words as done in emperumAn’s case. Oh you who are dear to
+  pirAtti who is having a comparable, beautiful form to you and who
+  appears to be made of the buds of a flower! AzhwAr is speaking about
+  the beauty in saying “*unakkERkum kOlam*“. AzhwAr is doing
+  nyAyAthidhESam (comparing a quality, that is beauty \[svarUpAthidhESam
+  – comparing the entity itself\]).
+- *kOla malarp pAvaikku anbA! en anbEyO!* – Towards her, you are having
+  love, but towards us, I cannot distinguish between love and you who
+  are having such love; just as gyAthA (knowledgeable person – AthmA) is
+  said as gyAnam (knowledge). SArIraka mImAmsA 2.3.30 “*thath guNa
+  sArathvAth thathvyapadhESa:”* (for AthmA, since gyAnam as a
+  characteristic is the essence, it is referred to as gyAnam itself,
+  just as a person is called gyAnavAn (one with knowledge))
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Sixth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You, who are very determined towards me just as you are towards periya pirAttiyAr, who showed great attachment even towards my body/nature, and consumed me, should mercifully accept me quickly, without neglecting me”.
+
+*enakku ArAvamudhAy enadhAviyai innuyirai*  
+*manakkArAmai manni uNdittAy ini uNdozhiyAy  
+punakkAyA niRaththa puNdarIgak kaN sengani vAy  
+unakkERkum kOlamalarp pAvaikkanbA! en anbEyO*
+
+You are the beloved for lakshmi who has internal qualities matching her femininity, who is perfectly enjoyable due to being born in flower and is having divine form matching your form which is having the complexion of a kAyAmpU, having divine eyes which resemble lotus and reddish divine lips; oh you who are the embodiment of my love! You eternally enjoyed my nature/body and my distinguished AthmA, being perfectly enjoyable person for me and with your heart desiring so much to remain dissatisfied; from now onwards, you should let me enjoy further.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+आऱाम् पासुरम्। पिराट्टियिडत्तिल् कॊण्डाऱ्पोले ऎऩ्ऩिडत्तिलुम् मिगवुम् आसैगॊण्ड नी उऩ् इऩिमैयाऩ तऩ्मैयैक् काट्टि अऩुबवत्तैक् कॊडुत्ताय्। इऩि मुऴुक्क ऎऩ्ऩै आळवेण्डुम् ऎऩ्गिऱार्।
+
+*ऎऩक्कु आरावमुदाय् ऎऩदावियै इऩ्ऩुयिरै*  
+*मऩक्कारामै मऩ्ऩि उण्डिट्टाय् इऩि उण्डॊऴियाय्*  
+*पुऩक्काया निऱत्त पुण्डरीगक् कण् सॆङ्गऩि वाय्*  
+*उऩक्केऱ्कुम् कोलमलर्प् पावैक्कऩ्बा! ऎऩ् अऩ्बेयो*
+
+तऩ्ऩिलत्तिल् अलर्न्द कायाम्बूप्पोऩ्ऱ निऱत्तै उडैयवऩाय् तामरै पोऩ्ऱ तिरुक्कण्गळैयुम् सिवन्द तिरुवदरत्तैयुम् उडैय उऩक्कुत् तगुदियाऩ तिरुमेऩियै उडैयवळाय् पूविल् पिऱप्पाले मिगवुम् इऩियवळाय् पॆण्गळुक्कुरिय आत्मगुणङ्गळै उडैय लक्ष्मिक्कु अऩ्बै उडैयवऩे! ऎऩ्ऩिडत्तिल् अऩ्बे वडिवॊत्तवऩाग इरुप्पवऩे! ऎऩक्कु मिगवुम् इऩियवऩाय् ऎऩ्ऩुडैय उडम्बैयुम् सिऱन्ददाऩ आत्मावैयुम् ह्रुदयत्तुक्कु त्रुप्ति पिऱवादबडि विरुम्बि निरन्दरमाग अऩुबवित्ताय्। इऩि, कुऱैयुम् (मीदम् उळ्ळवऱ्ऱैयुम्) अऩुबवित्ते विडवेण्डुम्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+आरनॆय पासुरम्-  
+आळ्वाररु हेळुत्तारॆ, “नीनु पॆरिय पिराट्टिय मेलॆ इरुव दृढतॆयन्नु नन्न मेलॆयू इरिसिद्दीय. नीनु नन्न देहद/स्वभावद मेलॆ अत्यंत प्रीतियन्नु तोरिसि, नन्नन्नु नुंगिरुवॆ. करुणॆयिंद नन्नन्नु निर्लक्षिसदे बेगनॆ स्वीकरिसु.”  
+***ऎनक्कारावमुदाय् ऎनदावियै इन्नुयिरै,  
+मनक्कारामै मन्नि उण्डिट्टाय् इनि उण्डॊऴियाय्,  
+पुनक्कायानिऱत्त पुण्डरीकक्कण् शॆङ्गनिवाय्,  
+उनक्केऱ्कुम् कोलमलर्‌ पावैक्कु अन्बा ऎन्नन्बेयो ॥***  
+स्त्रीय सहजगुण अदक्कॆ तक्कंतॆ मनोभाववन्नु हॊंदिरुव लक्ष्मिगॆ नीनु अत्यंत प्रीतिपात्रनु, पुष्पदल्ले हुट्टिरुव, निनगॆ सरिसाटियाद रूपवन्नु हॊंदिरुव, . कायंपू हूविनंतॆ बण्णवन्नु हॊंदिरुव निनगॆ सरियाद जोडियागिरुव, कमलद हूवन्नु होलुव दिव्य कण्णुगळन्नु मत्तु कॆंपाद दिव्य तुटिगळन्नु हॊंदिरुव श्रीलक्ष्मियु सरियाद आनंद तरुववळु. ओह्! नीनु नन्न प्रेमद संकेतवागिरुवॆ. नीनु नन्न स्वभाववन्नु/देहवन्नु मत्तु नन्न विशिष्टवाद आत्मवन्नु निरंतरवागि आनंदिसिरुवॆ. नीनु नन्नन्नु अंथ आनंदिसुव व्यक्तित्ववागिद्दु, निन्न हृदयवु अंतह आसॆयिंद अतृप्तियन्नु हॊंदबारदु. ईमेलादरू नानु निन्नन्नु आनंदिसलु नीनु अनुमतिसबेकु.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**आरव पाशुरमु- **“नी निष्ठ पॆरिय पिराट्टिपै उन्नट्लु नापै कूडा चूपि, नातो पाटु ना देहमु/स्वरूपमु पट्ल अनुरागमु चूपिस्तू नन्नु निर्लक्ष्यं चेयकुंडा दयतो त्वरगा नन्नु स्वीकरिंचालि”, अनि आळ्वारु प्रार्थिस्तुन्नारु.
+
+ऎनक्कु आरावमुदाय्‌ ऎनदावियै इन्नुयिरै  
+मनक्कारामै मन्नि उंडिट्टाय्‌ इनि उंडॊळियाय्‌  
+पुन क्काया निऱित्त पुंडरीग क्कण्‌ शॆंगनिवाय्‌  
+उनक्केऱ्कु कोल मलर्‌ प्पावैक्कन्बा ! ऎन्‌ अन्बेयो
+
+पद्ममुनु पोलिन दिव्य नेत्रमुलु, ऎर्रटि दिव्य अदरमुलु, कायांपू (अल्लि) रंगुलो दिव्य स्वरूपमुतो उन्न नीवु,  नीकु सरितूगे स्वरूपमुतो पद्ममुलो नुंडि जन्मिंचिन लक्ष्मिकि प्रियमैनवाडवु; ना प्रेमकि स्वरूपानिवि नीवु! ना देहान्नि/रूपान्नि मरियु ना आत्मनि नित्यमु अनुभविंचावु. अंतटि संपूर्णत उन्न निन्नु ना हृदयमु इंका इंका अनुभविंचालनि आशिस्तुंदि; इकपै, निन्नु नेनु मरिंत आनंदिंचेंदुकु अनुमतिंचालि.
+</details>
 </details>
 </details>

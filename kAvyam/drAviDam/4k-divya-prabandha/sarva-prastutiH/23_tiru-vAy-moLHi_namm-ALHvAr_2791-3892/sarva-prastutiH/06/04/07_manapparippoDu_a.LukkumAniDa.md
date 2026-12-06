@@ -1,7 +1,6 @@
 +++
 title = "०७ मनप्परिप्पोडु अऴुक्कुमानिड"
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः - DP_३३८२ - ०७</summary>
 
 मऩप्परि पोड ऴुक्कु माऩिड  
@@ -195,5 +194,135 @@ Just to give vent to His fury and quell ungodly demons?
 ( स-गा-र ॥ - 
 जातो दुःखयुते च मानुषकुले नानातनर्धारर्य स्वच्छातश्च रिर्पू प्रहत्यॆ नितरां कोपप्रशान्तिं वर्ह । दिव्यश्रीतुळसीं किरीटकलितां मालां च धत्ते हरि- र्वक्ष नमहं स्मरामि सततं ! कस्सा तमो मे भुवि ?॥ 
 ता॥ मनोव्यथॆय मालिन्यदॊडनॆ कूडिद मानुषजातियल्लि तानु हुट्टिदाग्यू तन्न इच्छारूपगळन्नु स्वीकरिसि, तन्न कोपवन्नु शत्रुध्वंसदिन्द नाशपडिसुव, दिव्य तुलसीमालालङ्कृत किरीटधारि याद श्रीवत्सलाञ्छननाद नन्न स्वामिय मायॆगळन्नु स्मरिसुवन्तह मनस्सुळ्ळ ननगॆ ई महापृथिवि यल्लि यारु समानरु ?
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the seventh pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “For me who is having the heart which contemplates the activities of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who appeared with his divine entourage being unable to bear the sufferings of his devotees and destroyed their enemies, who is equal in this expansive world?”.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+(As said in SrI rAmAyaNam ayOdhyA kANdam 2.42 “*vyasanEshu cha manushyANAm bruSam bhavathi dhu:khitha:*” (when his subjects suffered, SrI rAma felt more agony than they), on seeing the sufferings of samsAris (worldly people) , out of paradhu:kha asahishNuthva (unable to bear the sufferings of others))  
+manap parippOdu – with anguish in heart  
+azhukku – to be rejected  
+mAnida sAdhiyil – in human species  
+thAn – himself (who is hEya prathyanIka (opposite to any such defects, rejectable aspects))  
+piRandhu – even while born as one amongst them  
+thanakku vENdu – that which he desires  
+uru – dear forms  
+koNdu – accepting  
+thAn – he (who is caring towards his devotees)
+
+(through destroying of enemies of such devotees)  
+thana – his  
+sIRRaththinai – anger  
+mudikkum – one who brings it to an end  
+punam – having freshness as if being present in its natural place  
+thuzhAy – having thuLasi garland  
+mudi – crown  
+mAlai – that divine garland  
+mArban – being the one who has the divine chest  
+en – manifesting such beauty to me  
+appan than – benefactor’s  
+mAyangaL – amazing activities  
+ninaikkum – obedient, to contemplate  
+nenju – heart  
+udaiyEn – me who am having it in a distinguished manner  
+enakku – for me  
+ini – now  
+nIL nilaththu – in this great earth  
+nigar – match  
+Ar – who?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Even while being born as one amongst the human species which is to be rejected with anguish in heart, he accepts dear forms which he desires and brings an end to his anger; he is having thuLasi garland which is having freshness as if being present in its natural place, on his crown and on his divine chest; for me who am having the amazing activities of such benefactor in my distinguished, obedient heart to contemplate, is there any match in this great earth now?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *manap parippOdu azhukku mAnida sAdhiyil thAn piRandhu* – He who
+  eliminates this rejectable human body of the worldly people, himself
+  took birth in such human species. When a child falls into a well, a
+  mother will jump in with anguish and rescue the child. Similarly, he
+  takes birth with anguish thinking “I have not helped them
+  sufficiently”.
+- *thAn piRandhu* –
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  is opposite of all defects, entered the womb along with his divine
+  entourage; he who is free from karma, took birth in species which are
+  hated even by those who are bound by karma \[and pushed to such
+  births\]; the reason for this is his kAruNyam (mercy).
+- *thanakku vENduruk koNdu* – With his divine entourage. When he is born
+  like that, would it be limited! People would wonder “dhvibhujOvA
+  chathurbhujOvA” (Is he with two shoulders or four shoulders!). Only
+  after he gave up his supremacy, he was given space here \[when krishNa
+  was born, vasudhEva asks him to hide his four shouldered form and asks
+  him to appear as a normal child, and
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  obliges\]. Since these forms are assumed by him for his devotees, he
+  would like them. They are also based on his own desire.
+- *thAn thana sIRRaththinai mudikkum* – While he eliminates the enemies
+  of his devotees, he would feel that his own anger was eliminated; just
+  as a mother would eliminate her anger on those who harmed her child,
+  by harming them. SrI rAmAyaNam yudhdha kANdam 50.136 “*kOpasya vaSamE
+  ivAn*” (On seeing hanuman being severely hurt by rAvaNa, SrI rAma
+  became engulfed with anger).
+- *punath thuzhAy mudi mAlai mArban* –
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) was
+  given a sacred bath after he killed the enemies of the devotees, and
+  was decorated with thuLasi (thiruththuzhAy) garland on his crown and
+  chest. The thuLasi garland having come in contact with his divine
+  body, acquired freshness as if standing in its own abode \[plant\].
+  And, he captured me with such decoration.
+- *than mAyangaLE ninaikkum nenjudaiyEn* – I am having a distinguished
+  heart which is contemplating his divine activities unlike an ordinary
+  heart which is said as in SrIvishNu purANam 6.7.28 “*mana Eva
+  manushyANAm kAraNam bandha mOkshayO:*” (For humans, mind is the cause
+  for bondage and liberation).
+- *enakku ini yAr nigar nIL nilaththE* – Across this expansive earth, is
+  there anyone matching me? Here, he is not considering anyone in
+  paramapadham; since there is no one who can sing verses in praise of
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
+  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is asking
+  “for me who can serve emperumAn through my verses right in this
+  material world, is there any match?”.
+</details>
 </details>
 </details>

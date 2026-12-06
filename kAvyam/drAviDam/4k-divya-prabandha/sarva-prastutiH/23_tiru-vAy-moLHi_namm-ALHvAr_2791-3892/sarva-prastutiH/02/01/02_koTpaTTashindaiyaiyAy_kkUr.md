@@ -263,4 +263,127 @@ Meaning:
 
 Poor cakravAkI, even after closing your eyes, you continue to cry pitifully through the night for your unseen mate. Or is it that, like us, you have become the servant of acyuta and hanker to wear in your braided hair the garland He has blessed with the touch of His feet?
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+
+No specific introduction.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+
+In the second pAsuram – On hearing the sorrowful cry of an ibis which is separated from its partner, [parAnkusa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) becomes sad.
+
+**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+
+Subsequently, [parAnkusa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) sees an ibis and asks it “did you also desire to get the thuLasi from the lotus feet of sEshasAyi (one who is resting on Adhi sEsha)?
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+
+See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+Second pAsuram – While thus speaking to the crane, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) hears the sorrowful cry of an ibis bird on a near-by palmyra on having its beak separated from its partner’s and says “Alas! You too have been caught like me (in sorrow)”
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+kOtpatta – stolen  
+sinthaiyaiyAy – having (been stolen of) heart  
+kUrvAya – (reflecting such sorrow in a stammering way) with loud voice  
+anRilE – oh ibis!  
+sEtpatta – lengthy  
+yAmangaL – night time  
+sErAdhu – not having associated  
+irangudhi – being sorrowful  
+Al – thus  
+Atpatta – being servitors  
+emmE pOl – like us  
+nIyum – you too (whose suffering in separation is physically visible)  
+aravaNaiyAn – one who has Adhi sEsha bed as his identity  
+thAL – in his lotus feet  
+patta – having been stepped on (while enjoying)  
+thaN – having freshnesss  
+thuzhAyth thAmam – thuLasi garland  
+kAmuRRAyE – did you desire for that?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh ibis whose heart is stolen and crying out loud due to that! Your suffering in separation for long duration (in the night) is visibly manifested. Did you also desire for the fresh thuLasi garland which was stepped on (touched) by the divine feet of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is identified by his Adhi sEsha bed?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+
+See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+
+**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+
+See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+
+- *nIyum* – Though you don’t have vEdhAntha gyAnam (knowledge in
+  sAsthram) and have not been blessed by
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
+  directly, you are so attached to him. It is amazing that there is no
+  qualification for developing great love for emperumAn!
+- *thAmam kAmuRRayE* – [bhagavath gIthA](http://githa.koyil.org/) 2.62
+  “*sangAth sanjAyathE kAma:*” (attachment leads to great desire) is
+  quoted here.
+
+**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+
+- *kOtpatta sinthaiyaiyAy* – One whose heart is stolen. How did she
+  know? [parAnkusa
+  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) knew it from
+  the helpless cry of the heart.
+- *kUrvAya anRilE* – This cry would break those who are in separation
+  into pieces.
+- *sEtpatta yAmangaL* – Its not just the night itself is long, but each
+  yAmam (each quarter/part of night) is long.
+- *sErAdhu irangudhiyAl* – In such a lengthy night, at least if one is
+  with the partner in the bed, one can sustain. But here, you are
+  breaking into pieces due to separation (from your partner).
+- *Atpatta emmE pOl* – Having lost the heart to him and not having him
+  along in the bed like me, are you also caught in the fragrance for
+  serving his divine feet?
+- *nIyum* – You, who are distinct from the worldly persons. You are
+  neither learned in nArAyaNa sUktham which says “*pathim viswasya*”
+  ([bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
+  is the master of all), yajur ashtakam “*yasyAsmi*” (I belong to
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/))
+  etc. Nor are you blessed with “[*mayarvaRa
+  madhinalam*](https://divyaprabandham.koyil.org/index.php/2015/03/thiruvaimozhi-1-1-1-uyarvara-uyarnalam/)”
+  (faultless knowledge/devotion) by
+  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
+  Though you are not up to my level of knowledge/blessing, still you are
+  suffering like me.
+- *aravaNaiyAn* … – Earlier, she said “*thirumAlAl*” (by [srIman
+  nArAyaNan](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
+  is dear to [srI
+  mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/));
+  That means, they both should be lying on the bed (AdhisEsha). Did you
+  desire for the thuLasi garland which was crushed by both of them
+  during their intimate dealings?
+- *thAL patta thaN thuzhAy* – Instead of desiring for the thuLasi
+  garland which is worn by
+  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in
+  his head/crown, you are desiring for the garland which was crushed by
+  their divine feet. How do you know that the garland was enjoyed by
+  both of them? The fragrance from the civet perfume, flowers etc., are
+  reflecting in that garland.
+- *thAmam* – radiance, garland. Here it is explained as garland.
+- *kAmuRRAyE* – You have reached a stage where you just don’t have the
+  desire to get that garland, but you will live if you get that and you
+  will perish if you don’t get that.
+</details>
+</details>
 </details>
