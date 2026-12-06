@@ -143,25 +143,24 @@ If only the Āḻvār had a prior knowledge of the Lord’s intention to reverse
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the third pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I cannot think about the ways [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) mischievously made me loyal to him and saying ‘I will accept your service’, entering me and fully taking me with his qualities and disorderly activities”.
+In the third pAsuram, AzhwAr says “I cannot think about the ways emperumAn mischievously made me loyal to him and saying ‘I will accept your service’, entering me and fully taking me with his qualities and disorderly activities”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -180,83 +179,44 @@ sOlai – having garden
 then – beautiful  
 kAtkarai – due to the presence in thirukkAtkarai  
 en appan – being my benefactor  
-kAr mugil vaNNan than – the monsoon-cloud like greatly generous [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s  
+kAr mugil vaNNan than – the monsoon-cloud like greatly generous emperumAn‘s  
 kaLvam – his mischievous act where the means and end are different  
 aRigilEn – I don’t understand it to be in a particular manner.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) owned me and entered my heart by revealing the quality of svasvAmi sambandham; he melts me, he is the one who sustains me and consumes me; he is my benefactor due to being present in thirukkAtkarai which is having beautiful garden with abundance of honey and flowers; I don’t understand the monsoon-cloud like greatly generous emperumAn’s mischievous act where the means and end are different, to be in a particular manner.
+emperumAn owned me and entered my heart by revealing the quality of svasvAmi sambandham; he melts me, he is the one who sustains me and consumes me; he is my benefactor due to being present in thirukkAtkarai which is having beautiful garden with abundance of honey and flowers; I don’t understand the monsoon-cloud like greatly generous emperumAn’s mischievous act where the means and end are different, to be in a particular manner.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *nIrmaiyAl nenjam vanjiththup pugundhu ennai Irmai seydhu* – He
-  convinced me that we should interact in a manner that he is the lord
-  and I am the servitor, and entered my heart through deception; if he
-  had told that their interactions will be contrary to that,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) would not
-  have agreed. kruthrima (deception) means saying one way and doing it
-  differently.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nIrmaiyAl nenjam vanjiththup pugundhu ennai Irmai seydhu* – He convinced me that we should interact in a manner that he is the lord and I am the servitor, and entered my heart through deception; if he had told that their interactions will be contrary to that, AzhwAr would not have agreed. kruthrima (deception) means saying one way and doing it differently.
 
 When asked “What was that?” AzhwAr says,
 
-- *nIrmaiyAl ennai Irmai seydhu* – nIrmai means his humble interactions,
-  and Seelam (simplicity) which is the cause for that.
-- *ennai* – I who was thinking “he will arrive for proper interaction”
-  as truth.
-- *Irmai seydhu* – Make me melt. Saying that
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  melted him with his humble actions; or saying that he is causing
-  compassion in my heart; or to make me become fluid.
-- *en uyirAy en uyir uNdAn* – He entered me as if he will sustain me,
-  but ended up finishing me off.
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) would not
-  have agreed for his entry if he entered to cause harm! While both
-  united, emperumAn ended up being the sole enjoyer;
-- *en uyirAy en uyir uNdAn* – Alternative explanation – he made me to be
-  totally dependent on him and consumed me.
-- *sIr malgu sOlai* – Very beautiful garden. The completeness he
-  acquired by uniting with me, is showcased by the garden in his town
-  itself.
-- *then kAtkarai en appan* – One who is sulabha (easily approachable
-  \[due to be being in thirukkAtkarai\]) and nirupAdhika bandhu (eternal
-  relative \[due to being my father\]); one who is present here
-  highlighting the relationship which says that he is determined to
-  fulfil my desire.
-- kAr mugil vaNNan – Due to his union with me, he acquired freshness in
-  his divine form similar to a monsoon season cloud which has absorbed
-  the whole ocean. Just as he desired in [thiruvAimozhi
-  8.5.3](https://divyaprabandham.koyil.org/index.php/2019/03/thiruvaimozhi-8-5-3-mudi-ser-senni-amma/)
-  “*thU nIr mugil pOl thOnRAyE*” (you should appear like a pure cloud),
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  appeared and allowed
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) to enjoy
-  him, this is how fresh emperumAn was.
-- *than kaLvam aRigilEn* – I don’t understand his actions which are
-  different in the beginning and the end. I don’t understand his act of
-  serving me while he set out to accept service from me.
-- *aRigilEn* – The lord who is greater than everyone else should not
-  interact in this humble manner; am I confused?
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is talking
-  about what is said in [thiruvAimozhi
-  8.7.3](https://divyaprabandham.koyil.org/index.php/2019/04/thiruvaimozhi-8-7-3-arul-than/)
-  “*maruL thAn IdhO*” (is this hallucination?) in union.
+- *nIrmaiyAl ennai Irmai seydhu* – nIrmai means his humble interactions, and Seelam (simplicity) which is the cause for that.
+- *ennai* – I who was thinking “he will arrive for proper interaction” as truth.
+- *Irmai seydhu* – Make me melt. Saying that emperumAn melted him with his humble actions; or saying that he is causing compassion in my heart; or to make me become fluid.
+- *en uyirAy en uyir uNdAn* – He entered me as if he will sustain me, but ended up finishing me off. AzhwAr would not have agreed for his entry if he entered to cause harm! While both united, emperumAn ended up being the sole enjoyer;
+- *en uyirAy en uyir uNdAn* – Alternative explanation – he made me to be totally dependent on him and consumed me.
+- *sIr malgu sOlai* – Very beautiful garden. The completeness he acquired by uniting with me, is showcased by the garden in his town itself.
+- *then kAtkarai en appan* – One who is sulabha (easily approachable \[due to be being in thirukkAtkarai\]) and nirupAdhika bandhu (eternal relative \[due to being my father\]); one who is present here highlighting the relationship which says that he is determined to fulfil my desire.
+- kAr mugil vaNNan – Due to his union with me, he acquired freshness in his divine form similar to a monsoon season cloud which has absorbed the whole ocean. Just as he desired in thiruvAimozhi 8.5.3 “*thU nIr mugil pOl thOnRAyE*” (you should appear like a pure cloud), emperumAn appeared and allowed AzhwAr to enjoy him, this is how fresh emperumAn was.
+- *than kaLvam aRigilEn* – I don’t understand his actions which are different in the beginning and the end. I don’t understand his act of serving me while he set out to accept service from me.
+- *aRigilEn* – The lord who is greater than everyone else should not interact in this humble manner; am I confused? AzhwAr is talking about what is said in thiruvAimozhi 8.7.3 “*maruL thAn IdhO*” (is this hallucination?) in union.
 </details>
 </details>
 </details>

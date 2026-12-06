@@ -164,25 +164,24 @@ The Celestials came out into the open to greet the devotees of Lord Mādhava Who
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fifth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains the honours given to SrIvaishNavas by varuNa, indhra et al who all perform the duty of AdhivAhika (the one who guides the AthmA in the path leading to paramapadham).
+In the fifth pAsuram, AzhwAr mercifully explains the honours given to SrIvaishNavas by varuNa, indhra et al who all perform the duty of AdhivAhika (the one who guides the AthmA in the path leading to paramapadham).
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -212,45 +211,29 @@ AdhivAhika dhEvathAs such as varuNa, indhra, prajApathi et al, standing at the e
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *mAdhavan thamar enRu* – They praise these SrIvaishNavas as the ones
-  who are confidential servitors of pirAtti due to having surrendered to
-  emperumAn through pirAtti’s purushakAram (recommendation); they have
-  not surrendered to emperumAn who is brahmachAri (celibate, bachelor).
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mAdhavan thamar enRu* – They praise these SrIvaishNavas as the ones who are confidential servitors of pirAtti due to having surrendered to emperumAn through pirAtti’s purushakAram (recommendation); they have not surrendered to emperumAn who is brahmachAri (celibate, bachelor).
 - *vAsalil vAnavar* – The dhEvathAs who are present en route.
 - *vAsal* – Path. They are varuNa, indhra and prajApathi.
-- *pOdhumin emadhu idam pugudhuga enRalum* – As they request saying “You
-  should come this way; you should accept our kingdoms”.
-- *gIdhangaL pAdinar kinnarar gerudargaL* – kinnaras and garudas sang
-  songs. Those who reside in kinnara dhESam and garuda dhESam sang.
-- *vEdha nal vAyavar* – The vaidhikas (those who practice vEdham) of the
-  higher worlds, who worship bhagavAn through yAgams etc, offered their
-  worship at their divine feet. For the SrIvaishNavas who are travelling
-  towards paramapadham and have no other expectation, out of reference,
-  dhEvathAs, kinnara and garudas, and vaidhikas would offer their
-  abodes, songs, the results of the yAgam respectively. As said in SrI
-  rAmAyaNam bAla kANdam 4.20 “*prItha: kaSchinmunisthAbhyAm
-  samsidhdhitha: kalaSam dhadhau*” (A sage became pleased and gave them
-  a pot; another renowned sage gave them tree barks), whatever is owned
-  by one will naturally be offered to revered personalities.
+- *pOdhumin emadhu idam pugudhuga enRalum* – As they request saying “You should come this way; you should accept our kingdoms”.
+- *gIdhangaL pAdinar kinnarar gerudargaL* – kinnaras and garudas sang songs. Those who reside in kinnara dhESam and garuda dhESam sang.
+- *vEdha nal vAyavar* – The vaidhikas (those who practice vEdham) of the higher worlds, who worship bhagavAn through yAgams etc, offered their worship at their divine feet. For the SrIvaishNavas who are travelling towards paramapadham and have no other expectation, out of reference, dhEvathAs, kinnara and garudas, and vaidhikas would offer their abodes, songs, the results of the yAgam respectively. As said in SrI rAmAyaNam bAla kANdam 4.20 “*prItha: kaSchinmunisthAbhyAm samsidhdhitha: kalaSam dhadhau*” (A sage became pleased and gave them a pot; another renowned sage gave them tree barks), whatever is owned by one will naturally be offered to revered personalities.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Fifth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains the honours given to SrIvaishNavas by varuNa, indhra et al who all perform the duty of AdhivAhika (the one who guides the AthmA in the path leading to paramapadham).
+Fifth pAsuram. AzhwAr mercifully explains the honours given to SrIvaishNavas by varuNa, indhra et al who all perform the duty of AdhivAhika (the one who guides the AthmA in the path leading to paramapadham).
 
 *mAdhavan thamar enRu vAsalil vAnavar*  
 *pOdhumin emadhidam pugudhuga enRalum  

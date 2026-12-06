@@ -188,25 +188,24 @@ Fame and opprobrium, stays in Tiruviṇṇakar, the Celestials’ resort favouri
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the sixth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Look! Though I rejected him, it was the benefactor who is in thiruviNNagar, who united with me by manifesting his qualities and activities to make me never forget him, and became radiant feeling satisfied”.
+In the sixth pAsuram, AzhwAr says “Look! Though I rejected him, it was the benefactor who is in thiruviNNagar, who united with me by manifesting his qualities and activities to make me never forget him, and became radiant feeling satisfied”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “sarvESvaran who is having fantastic and inferior entities as his wealth/forms, is having the radiance acquired through humility towards his devotees”.
+Subsequently, AzhwAr says “sarvESvaran who is having fantastic and inferior entities as his wealth/forms, is having the radiance acquired through humility towards his devotees”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -221,13 +220,13 @@ thavvai Ay – being the undesirable jyEshtA (elder sister of lakshmi \[who is p
 pugazh Ay – being the fame  
 pazhi Ay – having blame as his form too
 
-(to enjoy the qualities manifested by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is having these wealth)  
+(to enjoy the qualities manifested by emperumAn who is having these wealth)  
 dhEvar – nithyasUris (eternal residents of paramapadham)  
 mEvi – fitting well  
 thozhum – praying  
 thiruviNNagar – in thiruviNNagar  
 sErndha – descended  
-pirAn – [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)  
+pirAn – sarvESvaran  
 pAviyEn – I who am having sins which make me turn away from him even when he pursues me rigorously, my  
 manaththE – in the heart  
 uRaiginRa – residing eternally  
@@ -236,78 +235,32 @@ param sudar – having great radiance due to that
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is being the three layered world and with the nithya vibhUthi which is opposite of the aforementioned samsAram, is being such liking and hatred of such fantastic and inferior entities respectively, being the desirable lakshmi \[SrI dhEvi\]  and the undesirable jyEshtA, being the fame and having blame as his form too; such sarvESvaran who is prayed by nithyasUris who descended in thiruviNNagar, fitting well, is having great radiance due to residing eternally in my heart, who am having sins which make me turn away from him even when he pursues me.
+emperumAn is being the three layered world and with the nithya vibhUthi which is opposite of the aforementioned samsAram, is being such liking and hatred of such fantastic and inferior entities respectively, being the desirable lakshmi \[SrI dhEvi\]  and the undesirable jyEshtA, being the fame and having blame as his form too; such sarvESvaran who is prayed by nithyasUris who descended in thiruviNNagar, fitting well, is having great radiance due to residing eternally in my heart, who am having sins which make me turn away from him even when he pursues me.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *mU ulagangaLum Ay* – Being the controller for the three worlds.
-  \[Three worlds are \] Also explained as kruthaka \[The bottom seven
-  layers – athala to pAthAla and the three middle layers – bhUr lOka,
-  bhuva lOka and svarga lOka; these are completely destroyed as part of
-  avAnthara praLayam (intermediary deluge at the end of brahmA’s day)
-  and subsequently recreated\], akruthaka \[The top three layers –
-  sathya lOka, thapa lOka and jana lOka; these remain in tact during
-  avAnthara praLayam with their residents\] and kruthAkruthaka \[mahar
-  lOka; this remains in tact during avAnthara praLayam, but the
-  residents shift up to higher layers at that time\].
-- *allan Ay* – Being the controller for all other worlds. Since it
-  specifically explains these worlds \[of material realm\] and negates
-  it, this implies
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  ownership of nithya vibhUthi \[spiritual realm\].
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mU ulagangaLum Ay* – Being the controller for the three worlds. \[Three worlds are \] Also explained as kruthaka \[The bottom seven layers – athala to pAthAla and the three middle layers – bhUr lOka, bhuva lOka and svarga lOka; these are completely destroyed as part of avAnthara praLayam (intermediary deluge at the end of brahmA’s day) and subsequently recreated\], akruthaka \[The top three layers – sathya lOka, thapa lOka and jana lOka; these remain in tact during avAnthara praLayam with their residents\] and kruthAkruthaka \[mahar lOka; this remains in tact during avAnthara praLayam, but the residents shift up to higher layers at that time\].
+- *allan Ay* – Being the controller for all other worlds. Since it specifically explains these worlds \[of material realm\] and negates it, this implies emperumAn‘s ownership of nithya vibhUthi \[spiritual realm\].
 - *ugappAy munivAy* – His mercy and reprimand.
-- *pUvil magaLAyth thavvaiyAy* – SrI \[SrI mahalakshmi, the deity for
-  fortune\] and aSrI \[her elder sister who is the deity for
-  misfortune\].
-- *pugazhAyp pazhiyAy* – The fame acquired by those who are blessed by
-  SrI. The blame acquired by those who are blessed by aSrI.
-- *dhEvar …* – dhEvathAs such as indhra, while accepting the sacrificial
-  offerings, would stand three yOjanam (1 yOjana is approximately 9
-  miles) above the ground, turning their face away from the earth, and
-  vomiting \[due to their dislike for the earth\]; but nithyasUris, who
-  can’t tolerate even the smell of such dhEvathAs, reside firmly
-  \[happily\] in thiruviNNagar, since it is present in this earth. The
-  benefactor who is residing in such thiruviNNagar.
-- *pAviyEn manaththE* –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), thinking
-  about how emperumAn rigorously pursued him in [thiruvAimozhi
-  6.2](https://divyaprabandham.koyil.org/index.php/2017/10/thiruvaimozhi-6-2-minnidai/)
-  “*minnidai madavAr*“, and how he pulled back, is blaming himself as
-  “*pAviyEn*” (sinner/unfortunate). While nithyasUris pursue
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), he
-  pushed them aside and instead pursued me – it was in such situation, I
-  rejected him.
-- *manaththE uRaiginRa* – Now, leaving those nithyasUris and their
-  presence in such divine assembly, he arrived in my heart and is
-  staying there permanently.
-- *param sudarE* – While there are many abodes for him, instead of
-  thinking of his arrival in my heart as a favour for me, he thinks it
-  is a fortune for himself and hence is shining radiantly. This is the
-  newly acquired beauty in his form after initially worrying in
-  [thiruvAimozhi
-  6.2](https://divyaprabandham.koyil.org/index.php/2017/10/thiruvaimozhi-6-2-minnidai/)
-  “*minnidai madavAr*” that “what if
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) slips from
-  me!”, subsequently attaining AzhwAr and is appearing as said in
-  [thiruvAimozhi
-  6.2.10](https://divyaprabandham.koyil.org/index.php/2017/11/thiruvaimozhi-6-2-10-ninrilangu-mudiyinay/)
-  “*ninRilangu mudiyinAy*” (wearing divine crown which is shining
-  firmly).
+- *pUvil magaLAyth thavvaiyAy* – SrI \[SrI mahalakshmi, the deity for fortune\] and aSrI \[her elder sister who is the deity for misfortune\].
+- *pugazhAyp pazhiyAy* – The fame acquired by those who are blessed by SrI. The blame acquired by those who are blessed by aSrI.
+- *dhEvar …* – dhEvathAs such as indhra, while accepting the sacrificial offerings, would stand three yOjanam (1 yOjana is approximately 9 miles) above the ground, turning their face away from the earth, and vomiting \[due to their dislike for the earth\]; but nithyasUris, who can’t tolerate even the smell of such dhEvathAs, reside firmly \[happily\] in thiruviNNagar, since it is present in this earth. The benefactor who is residing in such thiruviNNagar.
+- *pAviyEn manaththE* – AzhwAr, thinking about how emperumAn rigorously pursued him in thiruvAimozhi 6.2 “*minnidai madavAr*“, and how he pulled back, is blaming himself as “*pAviyEn*” (sinner/unfortunate). While nithyasUris pursue emperumAn, he pushed them aside and instead pursued me – it was in such situation, I rejected him.
+- *manaththE uRaiginRa* – Now, leaving those nithyasUris and their presence in such divine assembly, he arrived in my heart and is staying there permanently.
+- *param sudarE* – While there are many abodes for him, instead of thinking of his arrival in my heart as a favour for me, he thinks it is a fortune for himself and hence is shining radiantly. This is the newly acquired beauty in his form after initially worrying in thiruvAimozhi 6.2 “*minnidai madavAr*” that “what if AzhwAr slips from me!”, subsequently attaining AzhwAr and is appearing as said in thiruvAimozhi 6.2.10 “*ninRilangu mudiyinAy*” (wearing divine crown which is shining firmly).
 </details>
 </details>
 </details>

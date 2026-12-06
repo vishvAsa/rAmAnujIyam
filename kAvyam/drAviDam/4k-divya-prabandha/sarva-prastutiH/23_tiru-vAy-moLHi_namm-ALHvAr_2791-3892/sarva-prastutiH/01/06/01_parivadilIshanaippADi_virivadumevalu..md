@@ -338,31 +338,30 @@ There are several beautiful points to be enjoyed in this pASuram in the context 
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In first pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that since [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is fully complete and very simple, he will be satisfied with leaf, flowers etc.
+In first pAsuram – AzhwAr says that since emperumAn is fully complete and very simple, he will be satisfied with leaf, flowers etc.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-In first pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains the practicability in worshipping [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+In first pAsuram – AzhwAr explains the practicability in worshipping emperumAn.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-In first pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains that no specific offerings are expected from those who approach [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+In first pAsuram – AzhwAr explains that no specific offerings are expected from those who approach emperumAn.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 parivadhil – one who rivals all inauspicious qualities  
-Isanai – [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) (who is the controller of all and who is complete in all auspicious qualities)  
+Isanai – sarvESvaran (who is the controller of all and who is complete in all auspicious qualities)  
 pAdi – singing (in the form of sAma gAnam which is an outcome of love due to divine experience)  
 virivadhu – blossoming of true nature  
 mEval – on acquiring  
@@ -377,86 +376,49 @@ pugai pUvE – simply some fragrance stick and flower
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-Oh those who have strong conviction on singing (the glories) of [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who rivals all inauspicious qualities and acquiring natural blossoming of oneself (self-realisation)! Instead of moving away from [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) (after getting your desires fulfilled), just offer pure water (even irregularly but with love) and submit some incense and flowers.
+Oh those who have strong conviction on singing (the glories) of sarvESvaran who rivals all inauspicious qualities and acquiring natural blossoming of oneself (self-realisation)! Instead of moving away from emperumAn (after getting your desires fulfilled), just offer pure water (even irregularly but with love) and submit some incense and flowers.
 
 It is also explained as “*purivadhum Avadhu pUvE*” (flower which is easy to find).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-piLLAn calls out for those bhakthi yOga nishtas (those who are practicing bhakthi yOgam) and tells them that it is difficult to perform bhakthi yOga incessantly and thus give up such efforts and take up to performing some tiny little kainkaryam  to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) which will be accepted by him happily.
+piLLAn calls out for those bhakthi yOga nishtas (those who are practicing bhakthi yOgam) and tells them that it is difficult to perform bhakthi yOga incessantly and thus give up such efforts and take up to performing some tiny little kainkaryam  to emperumAn which will be accepted by him happily.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *parivadhu* – explained as both dhukkam (sorrow) and pakshapAdham
-  (partiality)
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *parivadhu* – explained as both dhukkam (sorrow) and pakshapAdham (partiality)
 - *il* – (short form of illai) not present.
-  - there is no sorrow – when the devotee feels sorrow thinking “will he
-    accept my offering or not”,
-    [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-    feels sorrow for that. So, the devotee need not feel sorrow about
-    the offering.
-  - there is no partiality – having partiality means favouring a person
-    since he offered lots (or something of higher value). If he has such
-    partiality, that will be a defect for
-    [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
-    So, there is no such partiality. Because of not having
-    sorrow/partiality, he is called “*hEyaprathyanIkan*” (opposite of
-    all defects).
+  - there is no sorrow – when the devotee feels sorrow thinking “will he accept my offering or not”, emperumAn feels sorrow for that. So, the devotee need not feel sorrow about the offering.
+  - there is no partiality – having partiality means favouring a person since he offered lots (or something of higher value). If he has such partiality, that will be a defect for bhagavAn. So, there is no such partiality. Because of not having sorrow/partiality, he is called “*hEyaprathyanIkan*” (opposite of all defects).
 
 Why does he not show any partiality?
 
--  *Isanai* – Because he is the real master (for everyone). When
-  hEyaprathyanIkathA (opposite of defects) is explained, it also
-  indicates kalyANaguNayOgam (being the abode of all auspicious
-  qualities). When we offer a feast to an outsider, even if we did it
-  with great care, we would still wonder “How is he going to like it?”
-  But when we offer a feast to our own father, even if there are any
-  defects, the father will consider it as his own – so we need not have
-  any worry about our offerings – such is the relationship
-  between [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  and
-  [paramAthmA](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
-- *pAdi* – To let out the emotions by singing about him on approaching
-  him.
-- *pAdi virvadhu mEval uRuvIr* – Just as it is explained in thaiththirya
-  upanishath “*Ethath sAmagAyannAsthE*” (He is singing the manthra which
-  is mentioned subsequently), those who want to have their knowledge
-  expanded by singing the glories of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+-  *Isanai* – Because he is the real master (for everyone). When hEyaprathyanIkathA (opposite of defects) is explained, it also indicates kalyANaguNayOgam (being the abode of all auspicious qualities). When we offer a feast to an outsider, even if we did it with great care, we would still wonder “How is he going to like it?” But when we offer a feast to our own father, even if there are any defects, the father will consider it as his own – so we need not have any worry about our offerings – such is the relationship between jIvAthmA and paramAthmA.
+- *pAdi* – To let out the emotions by singing about him on approaching him.
+- *pAdi virvadhu mEval uRuvIr* – Just as it is explained in thaiththirya upanishath “*Ethath sAmagAyannAsthE*” (He is singing the manthra which is mentioned subsequently), those who want to have their knowledge expanded by singing the glories of emperumAn.
 
 That is a great result (having full expansion of knowledge). What do we have to do?
 
-- *pirivagai inRi* – Instead of saying as in thiruvAimozhi 1.5.2
-  “*imaiyOr palarum munivarum punaindha kaNNi nIr sAndham pugaiyOdu
-  Endhi vaNanginAl … un perumAi mAsuNAdhO*” (Even if the dhEvas, rishis
-  et al came with pure garlands, water, incense to worship you – would
-  that not cause disrepute to your glories?) and leaving him.
-- *nal nIr* – Just pure water is sufficient. No need to even add
-  cardamom etc.
-- *thUy* – throw at him (even if not offered humbly) – as explained in
-  sthOthra rathnam 28 “yathA thathA vApi” (in any manner).
-- *purivadhuvum* – offering those which are already given to him by
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) out
-  of his mercy only.
-- *pugai pUvE* – Instead of special fragrance, flower etc. – any flower
-  or any incense.
+- *pirivagai inRi* – Instead of saying as in thiruvAimozhi 1.5.2 “*imaiyOr palarum munivarum punaindha kaNNi nIr sAndham pugaiyOdu Endhi vaNanginAl … un perumAi mAsuNAdhO*” (Even if the dhEvas, rishis et al came with pure garlands, water, incense to worship you – would that not cause disrepute to your glories?) and leaving him.
+- *nal nIr* – Just pure water is sufficient. No need to even add cardamom etc.
+- *thUy* – throw at him (even if not offered humbly) – as explained in sthOthra rathnam 28 “yathA thathA vApi” (in any manner).
+- *purivadhuvum* – offering those which are already given to him by emperumAn out of his mercy only.
+- *pugai pUvE* – Instead of special fragrance, flower etc. – any flower or any incense.
 
-[bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/) explains “one can even burn some dry leaves and offer that smoke; one can even offer kaNtakArikA (nightshade) flower”. Hearing this [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) highlights a pramANam which says “*na kaNtakArikA pushpam dhEvAya vinivEdhayEth*” (one should not offer nightshade flower to [sarvEsvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)). bhattar explains for that saying “It is not because it is unacceptable for him. It is rejected due to itsz having thorns which may hurt the devotee who plucks that flower”.
+bhattar explains “one can even burn some dry leaves and offer that smoke; one can even offer kaNtakArikA (nightshade) flower”. Hearing this nanjIyar highlights a pramANam which says “*na kaNtakArikA pushpam dhEvAya vinivEdhayEth*” (one should not offer nightshade flower to sarvEsvaran). bhattar explains for that saying “It is not because it is unacceptable for him. It is rejected due to itsz having thorns which may hurt the devotee who plucks that flower”.
 
-[bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/) further explains periya thirumozhi 11.7.6 pAsuram here “*kaLLAR thuzhAyum kaNavalarum kUviLaiyum muLLAr muLariyum Ambalum”* – different kinds of flowers soft or thorny are cited here without any discrimination – this is to highlight that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) does not distinguish between the variety of offerings. In the same pAsuram it is explained “*puLLAy Or EnamumAyp pukkidandhAn*” – If he thought that he wanted pure offerings, would he not have stayed in paramapadham itself? But he descended as a bird (swan), a wild boar etc (to accept the offerings of his devotees without any discrimination). Once when nanjIyar was reading vArAha kalpam (varAha purANam), it is noted there that varAha [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) accepts muththakkAsu (a type of root which is liked by pigs) – [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) became astonished by [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s true association with the form he accepts. The pAsuram ends with “*uLLAthAr uLLaththai uLLamAk koLLOmE*” (we will not consider the hearts of such persons as hearts) – the plural in “we will not consider” indicates [thirumangai AzhwAr](http://acharyas.koyil.org/index.php/thirumangai-azhwar/) is including all the other [AzhwArs](http://acharyas.koyil.org/index.php/azhwars/) as well and indicates that all 10 [AzhwArs](http://acharyas.koyil.org/index.php/azhwars/) are in the same mood.
+bhattar further explains periya thirumozhi 11.7.6 pAsuram here “*kaLLAR thuzhAyum kaNavalarum kUviLaiyum muLLAr muLariyum Ambalum”* – different kinds of flowers soft or thorny are cited here without any discrimination – this is to highlight that emperumAn does not distinguish between the variety of offerings. In the same pAsuram it is explained “*puLLAy Or EnamumAyp pukkidandhAn*” – If he thought that he wanted pure offerings, would he not have stayed in paramapadham itself? But he descended as a bird (swan), a wild boar etc (to accept the offerings of his devotees without any discrimination). Once when nanjIyar was reading vArAha kalpam (varAha purANam), it is noted there that varAha bhagavAn accepts muththakkAsu (a type of root which is liked by pigs) – nanjIyar became astonished by bhagavAn‘s true association with the form he accepts. The pAsuram ends with “*uLLAthAr uLLaththai uLLamAk koLLOmE*” (we will not consider the hearts of such persons as hearts) – the plural in “we will not consider” indicates thirumangai AzhwAr is including all the other AzhwArs as well and indicates that all 10 AzhwArs are in the same mood.
 </details>
 </details>
 </details>

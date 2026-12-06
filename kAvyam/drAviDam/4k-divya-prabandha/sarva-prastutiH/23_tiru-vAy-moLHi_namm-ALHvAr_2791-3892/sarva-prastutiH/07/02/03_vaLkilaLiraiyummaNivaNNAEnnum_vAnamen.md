@@ -213,25 +213,24 @@ The walled city strong, what’s it you have unto this girl done?
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the third pAsuram, [parAnguSa nAyaki’s](http://acharyas.koyil.org/index.php/nammazhwar/) mother says “What did you do to her, to have her reach this state?”.
+In the third pAsuram, parAnguSa nAyaki’s mother says “What did you do to her, to have her reach this state?”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently,  [parAnguSa nAyaki’s](http://acharyas.koyil.org/index.php/nammazhwar/) mother says “Being the one who has incarnations which are focussed on eliminating the enemies of the devotees, what did you do to her, to have her reach this state? “.
+Subsequently,  parAnguSa nAyaki’s mother says “Being the one who has incarnations which are focussed on eliminating the enemies of the devotees, what did you do to her, to have her reach this state? “.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -294,54 +293,25 @@ My daughter is not having shyness which is her identity, even a little bit; she 
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *vatkilaL iRaiyum* – nanjIyar mercifully explains this as “she is
-  finished”. vatku – lajjA (shyness). A woman will be known by her
-  shyness. If a quality which is close to the identity is lost, the
-  entity itself will also be lost. Without the quality which identifies
-  an entity, the entity will not exist.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vatkilaL iRaiyum* – nanjIyar mercifully explains this as “she is finished”. vatku – lajjA (shyness). A woman will be known by her shyness. If a quality which is close to the identity is lost, the entity itself will also be lost. Without the quality which identifies an entity, the entity will not exist.
 
 What is the clue for her loss of shyness?
 
-- *maNivaNNA ennum* – She is saying the name of her husband. She is
-  describing the beauty of her husband in the presence of her mother.
-  She is revealing those matters which she would hide even if I enquired
-  her about the same. A girl who is in love, will obviously like his
-  physical beauty; she is describing the feature in which she became
-  captivated. She has now acquired the nature of thinking about his
-  form, speaking about his form and enjoying his form! She prays towards
-  him for the same thing as said in [thiruvAimozhi
-  7.1.8](https://divyaprabandham.koyil.org/index.php/2018/07/thiruvaimozhi-7-1-8-innamudhu/)
-  “*un chinnamum thirumUrththiyum sindhiththEththik kai thozhavE aruL
-  enakku*”  (Bless me to worship your divine form which is decorated
-  with distinguished symbols such as Sanka, chakra etc).
-- *maNivaNNA ennum* – She kept highlighting his beautiful form and
-  simplicity. His form and qualities cannot be spoken about whatever may
-  be one’s state as said in SrI rAmAyaNam ayOdhyA kANdam 58.35
-  “*adhrushta pUrva vyasanA mrudhuSeelA manasvinI \| thEna dhu:kEna
-  rudhathI naivamAkinchith abhravIth \|\|*” (sIthAp pirAtti who is
-  tender, grave and in great sorrow which was never seen by her
-  previously, was crying due to that sorrow and could not speak to me).
-- *vAnamE nOkkum* – He is incapable to remain there after hearing the
-  cry “*maNivaNNA!*“. As he appeared through that sound \[sky/ether
-  which is the element which carries sound\] for SrI gajEndhrAzhwAn, she
-  is looking up at the sky to see his arrival. She is in an even more
-  dangerous state than SrI gajEndhrAzhwAn’s state which is said in
-  vishNu dharmam “*paramApadham Apanna:*” (one who was caught in great
-  danger).
+- *maNivaNNA ennum* – She is saying the name of her husband. She is describing the beauty of her husband in the presence of her mother. She is revealing those matters which she would hide even if I enquired her about the same. A girl who is in love, will obviously like his physical beauty; she is describing the feature in which she became captivated. She has now acquired the nature of thinking about his form, speaking about his form and enjoying his form! She prays towards him for the same thing as said in thiruvAimozhi 7.1.8 “*un chinnamum thirumUrththiyum sindhiththEththik kai thozhavE aruL enakku*”  (Bless me to worship your divine form which is decorated with distinguished symbols such as Sanka, chakra etc).
+- *maNivaNNA ennum* – She kept highlighting his beautiful form and simplicity. His form and qualities cannot be spoken about whatever may be one’s state as said in SrI rAmAyaNam ayOdhyA kANdam 58.35 “*adhrushta pUrva vyasanA mrudhuSeelA manasvinI \| thEna dhu:kEna rudhathI naivamAkinchith abhravIth \|\|*” (sIthAp pirAtti who is tender, grave and in great sorrow which was never seen by her previously, was crying due to that sorrow and could not speak to me).
+- *vAnamE nOkkum* – He is incapable to remain there after hearing the cry “*maNivaNNA!*“. As he appeared through that sound \[sky/ether which is the element which carries sound\] for SrI gajEndhrAzhwAn, she is looking up at the sky to see his arrival. She is in an even more dangerous state than SrI gajEndhrAzhwAn’s state which is said in vishNu dharmam “*paramApadham Apanna:*” (one who was caught in great danger).
 
 As she is not seeing his arrival there,
 
@@ -349,85 +319,32 @@ As she is not seeing his arrival there,
 
 Would becoming unconscious help in eliminating the hurdles? \[No\]
 
-- *utkudai …* – When I try to come to you, the hurdles appear too. But
-  if you come to me, who will be able to stop that? utku – pride. For
-  him to destroy the enemies, they should be prideful and many.
-- *uNda* – As said in SrIvishNu purANam 1.19.24 “*babau janArdhana:
-  kruththa:*”
-  ([bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
-  with anger, consumed the wind named athichOshaNam).
-- *oruvanE ennum* – Even if there is comparison for his beauty, there is
-  nothing comparable to his valour.
-- *utkudai …* – She is speaking like a vIrapathni (wife of a valorous
-  person). She is the one who said in SrI rAmAyaNam sundhara kANdam
-  22.16 “*thvam nIcha SaSavath smrutha:*” (You are like an inferior
-  rabbit in front of SrI rAma).
-- *uL urugum* – She would become broken thinking “Why am I losing
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  while there is no shortcoming?” As there is no reason for the delay,
-  she will melt like ice due to not attaining emperumAn. Others \[such
-  as mother et al\] will question “just because she melts, would he who
-  is beyond the senses, become visible?”; but she remains “is there any
-  such rule for the one who gets him by his mercy?” What is said in
-  thaiththirIya upanishath as “*na chakshushA paSyathi*” is for those
-  who try to see him with their own effort; it is not difficult when
-  emperumAn himself shows him as said in upanishath “*thasyaisha AthmA
-  vivruNuthE thanUm svAm*”
-  ([paramAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  shows his form to those who are blessed by him). Did he not bestow
-  divine eyes and show himself to arjuna et al?
+- *utkudai …* – When I try to come to you, the hurdles appear too. But if you come to me, who will be able to stop that? utku – pride. For him to destroy the enemies, they should be prideful and many.
+- *uNda* – As said in SrIvishNu purANam 1.19.24 “*babau janArdhana: kruththa:*” (bhagavAn, with anger, consumed the wind named athichOshaNam).
+- *oruvanE ennum* – Even if there is comparison for his beauty, there is nothing comparable to his valour.
+- *utkudai …* – She is speaking like a vIrapathni (wife of a valorous person). She is the one who said in SrI rAmAyaNam sundhara kANdam 22.16 “*thvam nIcha SaSavath smrutha:*” (You are like an inferior rabbit in front of SrI rAma).
+- *uL urugum* – She would become broken thinking “Why am I losing emperumAn while there is no shortcoming?” As there is no reason for the delay, she will melt like ice due to not attaining emperumAn. Others \[such as mother et al\] will question “just because she melts, would he who is beyond the senses, become visible?”; but she remains “is there any such rule for the one who gets him by his mercy?” What is said in thaiththirIya upanishath as “*na chakshushA paSyathi*” is for those who try to see him with their own effort; it is not difficult when emperumAn himself shows him as said in upanishath “*thasyaisha AthmA vivruNuthE thanUm svAm*” (paramAthmA shows his form to those who are blessed by him). Did he not bestow divine eyes and show himself to arjuna et al?
 - *katkilee* –  Oh one who is not visible for the eyes!
-- *unnaik kANumARu aruLAy* – It is difficult to see you for those who
-  try to see you on their own; is it difficult to see you even for those
-  who get to see you by your mercy?
+- *unnaik kANumARu aruLAy* – It is difficult to see you for those who try to see you on their own; is it difficult to see you even for those who get to see you by your mercy?
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) asks “Who did I show myself to with my mercy?”
+emperumAn asks “Who did I show myself to with my mercy?”
 
-- *kAguththA* – Did you not show yourself to the residents of the city
-  and the forest as said in SrI rAmAyaNam ayOdhyA kANdam 3.29
-  “*rUpaudhAryaguNai:*” (his form, magnanimity and simplicity) and SrI
-  rAmAyaNam AraNya kaNdam 1.1 “*rUpam samhananam lakshmIm*” (his form,
-  beauty and tenderness)?
+- *kAguththA* – Did you not show yourself to the residents of the city and the forest as said in SrI rAmAyaNam ayOdhyA kANdam 3.29 “*rUpaudhAryaguNai:*” (his form, magnanimity and simplicity) and SrI rAmAyaNam AraNya kaNdam 1.1 “*rUpam samhananam lakshmIm*” (his form, beauty and tenderness)?
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) asks “Are you just saying this based on my one-off act?”
+emperumAn asks “Are you just saying this based on my one-off act?”
 
-- *kaNNanE* – Did you not show your form to those girls who were born in
-  the same clan? SrI bhAgavatham 10.32.2 is explained.
-  - *thAsAm AvirabhUth* – Like a heavy down pour on the crop in a
-    drought-hit field.
-  - *smayamAna mukhAmbuhuja:* – On appearing in front of them, his face
-    acquired new freshness.
-  - *pIthAmbaradharas sragvI* – He changes the minds of the girls by
-    showing off his well-worn clothes and the garland on the shoulder.
-  - *sAkshAth manmadha manmadha:* – Whatever the world goes through with
-    cupid, cupid goes through with
-    [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)!
-  - *thitkodi …* – When asked “You did not help me during your
-    incarnations!” emperumAn says “Have I not mercifully reclined here
-    (SrIrangam) for those who missed out during my incarnations?” I have
-    hoisted the flag and am waiting to show myself to those who are
-    favourable towards me. The firmness could be an adjective for both
-    the fort and flag; thitkodi also means that which is never replaced.
-    The flag which is hoisted to indicate “whoever desires to come is
-    welcome”.
-  - *ivaL thiRaththu en seydhittAyE* – What did you do to her to have
-    her go mad at you in this manner? He would apply a medicine without
-    her knowledge. The medicine is his face only as said in nAchchiyAr
-    thirumozhi 2.4 “*maiyal ERRi mayakka un mugam mAya mandhiram
-    thAnkolO*” (Your face is the medicine which will drive me mad). When
-    asked “what does she need now?” she says that, as a retaliation,
-    parAnguSa nAyaki who is like pirAtti as said in sundhara kANdam
-    16.14 “*thrailOkya rAjyam sakalam sIthAyA nApnuyAth kalAm*” (the
-    three worlds,
-    [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-    who is indicated by the term world, and everything else is no match
-    for sIthA), should be placed in front of emperumAn, and make him go
-    through the same torment she went through.
+- *kaNNanE* – Did you not show your form to those girls who were born in the same clan? SrI bhAgavatham 10.32.2 is explained.
+  - *thAsAm AvirabhUth* – Like a heavy down pour on the crop in a drought-hit field.
+  - *smayamAna mukhAmbuhuja:* – On appearing in front of them, his face acquired new freshness.
+  - *pIthAmbaradharas sragvI* – He changes the minds of the girls by showing off his well-worn clothes and the garland on the shoulder.
+  - *sAkshAth manmadha manmadha:* – Whatever the world goes through with cupid, cupid goes through with emperumAn!
+  - *thitkodi …* – When asked “You did not help me during your incarnations!” emperumAn says “Have I not mercifully reclined here (SrIrangam) for those who missed out during my incarnations?” I have hoisted the flag and am waiting to show myself to those who are favourable towards me. The firmness could be an adjective for both the fort and flag; thitkodi also means that which is never replaced. The flag which is hoisted to indicate “whoever desires to come is welcome”.
+  - *ivaL thiRaththu en seydhittAyE* – What did you do to her to have her go mad at you in this manner? He would apply a medicine without her knowledge. The medicine is his face only as said in nAchchiyAr thirumozhi 2.4 “*maiyal ERRi mayakka un mugam mAya mandhiram thAnkolO*” (Your face is the medicine which will drive me mad). When asked “what does she need now?” she says that, as a retaliation, parAnguSa nAyaki who is like pirAtti as said in sundhara kANdam 16.14 “*thrailOkya rAjyam sakalam sIthAyA nApnuyAth kalAm*” (the three worlds, emperumAn who is indicated by the term world, and everything else is no match for sIthA), should be placed in front of emperumAn, and make him go through the same torment she went through.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Third pAsuram. [parAnguSa nAyaki’s](http://acharyas.koyil.org/index.php/nammazhwar/) mother says “Being the one who has incarnations which are focussed on eliminating the enemies of the devotees, what did you do to her, to have her reach this state? “
+Third pAsuram. parAnguSa nAyaki’s mother says “Being the one who has incarnations which are focussed on eliminating the enemies of the devotees, what did you do to her, to have her reach this state? “
 
 *vatkilaL iRaiyum maNivaNNA! ennum vAnamE nOkkum maiyAkkum*  
 *utkudai asurar uyir ellAm uNda oruvanE! ennum uLLurugum*  
@@ -469,8 +386,7 @@ My daughter is not having shyness which is her identity, even a little bit; she 
 कट्किली  उन्नै क्काणुमाऱरुळाय्‌ कागुत्ता कण्णने! ऎन्नुं  
 तिट्कॊडि मदिळ्‌ शूळ्‌ तिरुवरंगत्ताय्‌ इवळ् तिऱत्तॆन्‌ शॆय्दिट्टाये?
 
-ना कूतुरु तन ई स्थितिकि कॊंचॆं कूडा सिग्गु पडट्लेदु; आमॆ “आकाशं वैपु चूस्तू  अकस्मात्तुगा मूर्चपोतुंदि”, “अहंकारंतो निंडिन राक्षसुल प्राणालनु मिंगिन ओ भगवानुडा! ” अंटू आमॆ तनलो तानु क्रुंगिपोयिंदि; “ई कळ्ळकि कनबडुट कष्टमैन ओ भगवानुडा! दयतो नीवु नाकु कनिपिंचेला चेयि”; 
-“पुंसां दृष्ठि चित्तापहारिणं”, “दद्रुशुः विस्मिताकाराः” अनि चॆप्पिनट्लुगा, दशरथ पुत्रुनिगा अवतरिंचि नगर अरण्य वासुलकु दर्शनमीयलेदा?”, “तासां अविरभूत्“? अनि चॆप्पिनट्लुगा कृष्णुडिगा नी सौंदर्यान्नि गोपिकलकि प्रदर्शिंचलेदा?”.  बलमैन ध्वजालतो उन्न कोटलु चुट्टू व्यापिंचि उन्न कोयिल् (श्रीरंगं) लो वासमुन्न ओ भगवानुडा! नीवु आमॆनु एमिचेशावु, आमॆ इंत बाधनु अनुभविस्तुंदि?” अनि आमॆ तल्लि प्रश्निस्तुंदि.
+ना कूतुरु तन ई स्थितिकि कॊंचॆं कूडा सिग्गु पडट्लेदु; आमॆ “आकाशं वैपु चूस्तू  अकस्मात्तुगा मूर्चपोतुंदि”, “अहंकारंतो निंडिन राक्षसुल प्राणालनु मिंगिन ओ भगवानुडा! ” अंटू आमॆ तनलो तानु क्रुंगिपोयिंदि; “ई कळ्ळकि कनबडुट कष्टमैन ओ भगवानुडा! दयतो नीवु नाकु कनिपिंचेला चेयि”; “पुंसां दृष्ठि चित्तापहारिणं”, “दद्रुशुः विस्मिताकाराः” अनि चॆप्पिनट्लुगा, दशरथ पुत्रुनिगा अवतरिंचि नगर अरण्य वासुलकु दर्शनमीयलेदा?”, “तासां अविरभूत्“? अनि चॆप्पिनट्लुगा कृष्णुडिगा नी सौंदर्यान्नि गोपिकलकि प्रदर्शिंचलेदा?”.  बलमैन ध्वजालतो उन्न कोटलु चुट्टू व्यापिंचि उन्न कोयिल् (श्रीरंगं) लो वासमुन्न ओ भगवानुडा! नीवु आमॆनु एमिचेशावु, आमॆ इंत बाधनु अनुभविस्तुंदि?” अनि आमॆ तल्लि प्रश्निस्तुंदि.
 </details>
 </details>
 </details>

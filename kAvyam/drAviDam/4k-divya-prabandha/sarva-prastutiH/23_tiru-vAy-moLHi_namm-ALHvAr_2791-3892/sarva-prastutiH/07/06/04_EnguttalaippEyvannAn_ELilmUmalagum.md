@@ -173,25 +173,24 @@ The Lord having revealed to the Āḻvār, His grand glory, as the great ordaine
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fourth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You are the one who granted greatness for brahmA, ISAna et al. Similarly you should fulfil my desires too as I cannot do anything on my own”.
+In the fourth pAsuram, AzhwAr says “You are the one who granted greatness for brahmA, ISAna et al. Similarly you should fulfil my desires too as I cannot do anything on my own”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “How will I who have nothing in me, reach you who are greater than all, who are obedient to your devotees and who are greatly enjoyable?”.
+Subsequently, AzhwAr says “How will I who have nothing in me, reach you who are greater than all, who are obedient to your devotees and who are greatly enjoyable?”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Fourth pAsuram. In the previous pAsuram, it was said that the svarUpam (true nature) is at [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s disposal; here it is said that the glories which result from such svarUpam are also at his disposal.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fourth pAsuram. In the previous pAsuram, it was said that the svarUpam (true nature) is at emperumAn‘s disposal; here it is said that the glories which result from such svarUpam are also at his disposal.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -231,41 +230,24 @@ Oh obedient krishNa who is having hair which is decorated with fresh, blossomed,
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *enguth thalaippeyvan nAn* – If a weak person is told “lift the
-  mountain”, would he able to complete that task?
-- *ezhil mU ulagum nIyE* – all the greatness in this three-fold world is
-  at your disposal.
-- *angu uyar mukkaN pirAn* – In that universe, in comparison to other
-  dhEvathAs, rudhra has special greatness. That greatness, is at your
-  disposal.
-- *pirama perumAn avan nI* – brahmA has the greatness of being the
-  father of such rudhra, and the lord of the fourteen layered universe.
-  That greatness, is at your disposal.
-- *vem kadhir …* – As said in bruhath SauthrAmaNi “*vajra hastha:
-  purandhara:*” (one who has vajrAyudha in his hand and is known as
-  purandhara) – all the greatness of dhEvathAs starting with indhra who
-  has hot, radiant vajra, are at your disposal.
-- *kongu alar …* – You who have at your disposal, the greatness of all
-  entities other than yourself, have placed your greatness at my
-  disposal. Oh obedient krishNa who is having hair which is decorated
-  with fresh, blossomed, honey-laden, beautiful thiruththuzhAy and who
-  manifested that beauty to me! By “*kongu alar thaN am thuzhAy mudi*“,
-  the overwhelming enjoyability is explained; by “*ennudaik kOvalanE*“,
-  obedience towards followers is explained.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *enguth thalaippeyvan nAn* – If a weak person is told “lift the mountain”, would he able to complete that task?
+- *ezhil mU ulagum nIyE* – all the greatness in this three-fold world is at your disposal.
+- *angu uyar mukkaN pirAn* – In that universe, in comparison to other dhEvathAs, rudhra has special greatness. That greatness, is at your disposal.
+- *pirama perumAn avan nI* – brahmA has the greatness of being the father of such rudhra, and the lord of the fourteen layered universe. That greatness, is at your disposal.
+- *vem kadhir …* – As said in bruhath SauthrAmaNi “*vajra hastha: purandhara:*” (one who has vajrAyudha in his hand and is known as purandhara) – all the greatness of dhEvathAs starting with indhra who has hot, radiant vajra, are at your disposal.
+- *kongu alar …* – You who have at your disposal, the greatness of all entities other than yourself, have placed your greatness at my disposal. Oh obedient krishNa who is having hair which is decorated with fresh, blossomed, honey-laden, beautiful thiruththuzhAy and who manifested that beauty to me! By “*kongu alar thaN am thuzhAy mudi*“, the overwhelming enjoyability is explained; by “*ennudaik kOvalanE*“, obedience towards followers is explained.
 </details>
 </details>
 </details>

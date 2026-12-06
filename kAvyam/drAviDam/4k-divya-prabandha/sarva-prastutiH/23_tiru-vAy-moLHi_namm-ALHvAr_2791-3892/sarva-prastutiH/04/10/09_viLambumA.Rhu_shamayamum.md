@@ -233,25 +233,24 @@ The aliens are those who do not admit the authority of the Vedas and the Śāstr
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In ninth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “If you want to be saved, take shelter of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org) which is mercifully occupied by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) whose wealth cannot be destroyed by the wrong debates of vEdha bAhya (those who reject vEdhas) and kudhrushtis (those who misinterpret vEdhas)”.
+In ninth pAsuram, AzhwAr says “If you want to be saved, take shelter of AzhwArthirunagari which is mercifully occupied by emperumAn whose wealth cannot be destroyed by the wrong debates of vEdha bAhya (those who reject vEdhas) and kudhrushtis (those who misinterpret vEdhas)”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Ninth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You don’t even need to go to great heights ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)) for your upliftment. It is sufficient if you focus your knowledge on thirunagari where he resides”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Ninth pAsuram. AzhwAr says “You don’t even need to go to great heights (emperumAn) for your upliftment. It is sufficient if you focus your knowledge on thirunagari where he resides”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -271,7 +270,7 @@ thaN – invigorating
 paNai – water bodies  
 sUzhndhu – surrounded  
 azhagAya – perfectly enjoyable  
-thirukkurugUr adhanai – [AzhwArthirunagari](http://azhwarthirunagari.koyil.org)
+thirukkurugUr adhanai – AzhwArthirunagari
 
 (you all)  
 ummai – you  
@@ -283,85 +282,43 @@ vaimmin – place it.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), the great benefactor who is the cause of all, who is having the nature where his matters are difficult to see and determine by the collective group of six schools of philosophy which reject vEdham and are being essence just by words \[no real stuff\] and other kudhrushti philosophies. If you want to uplift yourself, place [AzhwArthirunagari](http://azhwarthirunagari.koyil.org), the perfectly enjoyable abode of such emperumAn which is surrounded by attractive and invigorating water bodies, in your internal knowledge.
+emperumAn, the great benefactor who is the cause of all, who is having the nature where his matters are difficult to see and determine by the collective group of six schools of philosophy which reject vEdham and are being essence just by words \[no real stuff\] and other kudhrushti philosophies. If you want to uplift yourself, place AzhwArthirunagari, the perfectly enjoyable abode of such emperumAn which is surrounded by attractive and invigorating water bodies, in your internal knowledge.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *viLambum ARu samayamum* – The bAhya philosophies (which reject
-  vEdham) which have the essence just in words since they are not based
-  on pramANam (vEdham) and are merely sustained by dry arguments
-  countering certain points raised by vEdhAnthis. [bhAshyakArar
-  (emperumAnAr)](http://acharyas.koyil.org/index.php/emperumanar/)
-  mercifully explained these as “*SAkhya ulUkya akshapAdha kshapaNa
-  kapila pathanjali mathAnusAriNa:*” (SAkhya – baudhdha, ulUkya –
-  chArvAka, akshapAdha – gauthama, kshapaNa – jaina, kapila – sESvara
-  sAnkhya (sAnkhya philosophy which accepts ISvara’s existence),
-  pathanjali matha – yOga SAsthram)).
-- *avai Agiyum maRRum* – The kudhrushti philosophies which are
-  comparable to the bAhya philosophies. “*thamOnishtAhithAssmruthA:*”
-  (those who follow philosophies which reject vEdham and those who
-  follow philosophies which misinterpret vEdham will not qualify for
-  mOksham. They are situated in thamO (ignorance) guNam).
-- *than pAl* … – In
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  matters, even to say that “he does not exist”, one should understand
-  his nature – but understanding his nature is impossible. That is, for
-  bAhyas and kudhrushtis, his svarUpa (nature), rUpa (forms), guNa
-  (qualities) and vibhava (activities) are unshakeable.
-- *Adhip pirAn* – One cannot say “*mEmAthAvandhyA*” (my mother is
-  barren)
-  \[[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  being the cause of everything/everyone, one cannot easily reject his
-  existence/greatness\].
-- *aLandhu* … – emperumAn, the cause of the universe, who cannot be
-  measured, lovingly resides.
-- *vaLam koL* – Having wealth and being surrounded by invigorating water
-  bodies and very attractive
-  [AzhwArthirunagari](http://azhwarthirunagari.koyil.org).
-- *uLam koL gyAnaththu vaimmin* – uLam koL gyAnam – Internal knowledge.
-  Before the knowledge dawns and grasps external aspects through the
-  external senses, make thirunagari the focus of your internal
-  knowledge. Instead of focussing the knowledge in external matters,
-  turn it towards internal aspects \[AthmA and bhagavAn who are in the
-  heart\].
-- *ummai uyyak koNdu pOguRilE* – As said in thaiththirIya upanishath
-  “*santhamEnam*” (they know him to be existing), if you want to retain
-  your existence. As said in thaiththirIya upanishath “*asannEva*” (he
-  becomes non-existing),
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thinks these
-  people who reject/misinterpret vEdham, to be non-existing. SrI
-  rAmAyaNam sundhara kANdam 43.25 “*nEyamasthi* … *mahAthmanA*” (You
-  manifest enmity with the great SrI rAma and for this the lankA will
-  cease to exist. Neither you or rAvaNa will survive), as hanuman said
-  “perumAL (SrI rAma) is only comparable to himself in his parathva form
-  (in paramapadham) and there is no one else who is comparable to him”.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *viLambum ARu samayamum* – The bAhya philosophies (which reject vEdham) which have the essence just in words since they are not based on pramANam (vEdham) and are merely sustained by dry arguments countering certain points raised by vEdhAnthis. bhAshyakArar (emperumAnAr) mercifully explained these as “*SAkhya ulUkya akshapAdha kshapaNa kapila pathanjali mathAnusAriNa:*” (SAkhya – baudhdha, ulUkya – chArvAka, akshapAdha – gauthama, kshapaNa – jaina, kapila – sESvara sAnkhya (sAnkhya philosophy which accepts ISvara’s existence), pathanjali matha – yOga SAsthram)).
+- *avai Agiyum maRRum* – The kudhrushti philosophies which are comparable to the bAhya philosophies. “*thamOnishtAhithAssmruthA:*” (those who follow philosophies which reject vEdham and those who follow philosophies which misinterpret vEdham will not qualify for mOksham. They are situated in thamO (ignorance) guNam).
+- *than pAl* … – In emperumAn‘s matters, even to say that “he does not exist”, one should understand his nature – but understanding his nature is impossible. That is, for bAhyas and kudhrushtis, his svarUpa (nature), rUpa (forms), guNa (qualities) and vibhava (activities) are unshakeable.
+- *Adhip pirAn* – One cannot say “*mEmAthAvandhyA*” (my mother is barren) \[bhagavAn being the cause of everything/everyone, one cannot easily reject his existence/greatness\].
+- *aLandhu* … – emperumAn, the cause of the universe, who cannot be measured, lovingly resides.
+- *vaLam koL* – Having wealth and being surrounded by invigorating water bodies and very attractive AzhwArthirunagari.
+- *uLam koL gyAnaththu vaimmin* – uLam koL gyAnam – Internal knowledge. Before the knowledge dawns and grasps external aspects through the external senses, make thirunagari the focus of your internal knowledge. Instead of focussing the knowledge in external matters, turn it towards internal aspects \[AthmA and bhagavAn who are in the heart\].
+- *ummai uyyak koNdu pOguRilE* – As said in thaiththirIya upanishath “*santhamEnam*” (they know him to be existing), if you want to retain your existence. As said in thaiththirIya upanishath “*asannEva*” (he becomes non-existing), AzhwAr thinks these people who reject/misinterpret vEdham, to be non-existing. SrI rAmAyaNam sundhara kANdam 43.25 “*nEyamasthi* … *mahAthmanA*” (You manifest enmity with the great SrI rAma and for this the lankA will cease to exist. Neither you or rAvaNa will survive), as hanuman said “perumAL (SrI rAma) is only comparable to himself in his parathva form (in paramapadham) and there is no one else who is comparable to him”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Ninth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “If you want to be saved, take shelter of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org/) which is mercifully occupied by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) whose wealth cannot be destroyed by the wrong debates of vEdha bAhya (those who reject vEdhas) and kudhrushtis (those who misinterpret vEdhas)”.
+Ninth pAsuram. AzhwAr says “If you want to be saved, take shelter of AzhwArthirunagari which is mercifully occupied by emperumAn whose wealth cannot be destroyed by the wrong debates of vEdha bAhya (those who reject vEdhas) and kudhrushtis (those who misinterpret vEdhas)”.
 
 *viLambum ARu samayamum avai Agiyum maRRum than pAl*  
 *aLandhu kANdaRkariyanAgiya Adhip pirAn amarum*  
 *vaLam koL thaN paNai sUzhndhazhagAya thirukkurugUr adhanai*  
 *uLam koL gyAnaththu vaimmin ummai uyyak koNdu pOguRilE*
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), the great benefactor who is the cause of all, is having the nature where his matters are difficult to be seen and determined by the collective group of six schools of philosophy which reject vEdham and are being essence just by words \[no real stuff\] and other kudhrushti philosophies. If you want to uplift yourself, place [AzhwArthirunagari](http://azhwarthirunagari.koyil.org/), the perfectly enjoyable abode of such emperumAn which is surrounded by attractive and invigorating water bodies, in your internal knowledge.
+emperumAn, the great benefactor who is the cause of all, is having the nature where his matters are difficult to be seen and determined by the collective group of six schools of philosophy which reject vEdham and are being essence just by words \[no real stuff\] and other kudhrushti philosophies. If you want to uplift yourself, place AzhwArthirunagari, the perfectly enjoyable abode of such emperumAn which is surrounded by attractive and invigorating water bodies, in your internal knowledge.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>

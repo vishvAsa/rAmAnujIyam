@@ -214,25 +214,24 @@ In His stomach, which earlier He did span.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In tenth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) desires for the ultimate state of servitude starting with the servitude of those who are attached to the amazing aspects of vatathaLaSAyi ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) lying in banyan tree leaf during total deluge), like those who desire for wealth will desire for the top most opulence.
+In tenth pAsuram – AzhwAr desires for the ultimate state of servitude starting with the servitude of those who are attached to the amazing aspects of vatathaLaSAyi (emperumAn lying in banyan tree leaf during total deluge), like those who desire for wealth will desire for the top most opulence.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction
+See nampiLLai‘s introduction
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-In tenth pAsuram, Like those who desire for material wealth will desire for the position of brahmA which has the top most material wealth, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) too desires for the ultimate stage of servitude.
+In tenth pAsuram, Like those who desire for material wealth will desire for the position of brahmA which has the top most material wealth, AzhwAr too desires for the ultimate stage of servitude.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Tenth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I am the ultimate servitor \[at the bottom of the chain of servitors\] of SrIvaishNavas who are won over by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s agatithagatanA sAmarthyam \[the ability of making the impossible happen – i.e., lying down in a small banyan leaf in the causal ocean after consuming the entire world\]”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Tenth pAsuram. AzhwAr says “I am the ultimate servitor \[at the bottom of the chain of servitors\] of SrIvaishNavas who are won over by emperumAn‘s agatithagatanA sAmarthyam \[the ability of making the impossible happen – i.e., lying down in a small banyan leaf in the causal ocean after consuming the entire world\]”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -253,74 +252,30 @@ adiyOngaL – servitors (us).
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is the master for us due to the nature of having the incomparable form of a toddler and resting in a banyan leaf after consuming the bhUmi earth) which was united/merged with his divine feet (by his action of measuring the world during the thrivikrama avathAram); we are the servitors to the lowest level in the descendants of those who are servitors of such emperumAn,
+emperumAn is the master for us due to the nature of having the incomparable form of a toddler and resting in a banyan leaf after consuming the bhUmi earth) which was united/merged with his divine feet (by his action of measuring the world during the thrivikrama avathAram); we are the servitors to the lowest level in the descendants of those who are servitors of such emperumAn,
 
-Only due to the constraint in the poetry, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) stopped with seven levels of adiyAr (servitors).
+Only due to the constraint in the poetry, AzhwAr stopped with seven levels of adiyAr (servitors).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *adiyArndha vaiyam uNdu* – To consume the world, he first measured it.
-  He consumed that which will not even be partly enough for him. Another
-  explanation, consumed the world which is matching the size of
-  thiruvadi (divine feet) \[this is based on pAdham meaning feet and
-  quarter – since material realm is said to be 1 quarter in size and
-  spiritual realm to be 3 quarters in size\].
-- *Al ilai anna vasam seyyum* – Two explanations. 1) lying down in a
-  banyan leaf, to match the \[amount of\] food consumed. 2) lying down
-  on the right side to ensure the consumed food is not digested. Every
-  one tries to preserve his food. thiruppallANdu 3 “*kUzhAL pattu*”
-  (being attached to food) is applicable even for
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
-- *padi yAdhumil kuzhavip padi* – his infancy has no match; not even his
-  infancy under yaSOdhA is a match; there \[yaSOdhA’s residence\], his
-  infancy is such that “while being in the cradle, he would not
-  know/fear that he may fall off the cradle”; but here his infancy is
-  such that, he would not know/fear that he may fall off the leaf into
-  the causal ocean.
-- *endhai pirAn* – the benefactor who won over me by manifesting such
-  agatitha gatanA sAmarthyam \[combination of contrary aspects –
-  consuming the entire world and yet lying down as a child on the
-  leaf\].
-- *adiyAr* … – As said in SvEthASvathara upanishath “*thamISvarANam
-  paramam mahESvaram*” (that
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  is the supreme lord for those who are considered as lords here \[in
-  the material realm\]”, like there is no one superior to bhagavAn in
-  lordship, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
-  takes up a position where there is no one superior to him in
-  servitude. Like one who desires for wealth would want to have more
-  wealth than other persons of his clan, more wealth than kshathriyas
-  \[who rule huge kingdoms\], then the position of indhra \[being the
-  lord of celestial world\] and finally even the position of brahmA
-  \[being the lord of a whole material world containing 14 layers\],
-  AzhwAr too desires for the ultimate state of servitude. \[Is he
-  desiring for a particular level of servitude?\] Even now he is not
-  stopping \[with seven level of adiyArs\] due to his preference/desire;
-  but he is stopping since the poetic meter does not allow any more
-  words in this pAsuram. \[Would it not be contrary to worldly
-  understanding if we wanted to be servitors of the lowest of chaNdALas
-  if they are devoted to
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)?\]
-  [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) said “If we
-  manifest servitude towards vaishNavas against the worldly
-  understanding, then we will be regarded as being faithful to
-  [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s
-  desire”.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *adiyArndha vaiyam uNdu* – To consume the world, he first measured it. He consumed that which will not even be partly enough for him. Another explanation, consumed the world which is matching the size of thiruvadi (divine feet) \[this is based on pAdham meaning feet and quarter – since material realm is said to be 1 quarter in size and spiritual realm to be 3 quarters in size\].
+- *Al ilai anna vasam seyyum* – Two explanations. 1) lying down in a banyan leaf, to match the \[amount of\] food consumed. 2) lying down on the right side to ensure the consumed food is not digested. Every one tries to preserve his food. thiruppallANdu 3 “*kUzhAL pattu*” (being attached to food) is applicable even for emperumAn.
+- *padi yAdhumil kuzhavip padi* – his infancy has no match; not even his infancy under yaSOdhA is a match; there \[yaSOdhA’s residence\], his infancy is such that “while being in the cradle, he would not know/fear that he may fall off the cradle”; but here his infancy is such that, he would not know/fear that he may fall off the leaf into the causal ocean.
+- *endhai pirAn* – the benefactor who won over me by manifesting such agatitha gatanA sAmarthyam \[combination of contrary aspects – consuming the entire world and yet lying down as a child on the leaf\].
+- *adiyAr* … – As said in SvEthASvathara upanishath “*thamISvarANam paramam mahESvaram*” (that bhagavAn is the supreme lord for those who are considered as lords here \[in the material realm\]”, like there is no one superior to bhagavAn in lordship, AzhwAr takes up a position where there is no one superior to him in servitude. Like one who desires for wealth would want to have more wealth than other persons of his clan, more wealth than kshathriyas \[who rule huge kingdoms\], then the position of indhra \[being the lord of celestial world\] and finally even the position of brahmA \[being the lord of a whole material world containing 14 layers\], AzhwAr too desires for the ultimate state of servitude. \[Is he desiring for a particular level of servitude?\] Even now he is not stopping \[with seven level of adiyArs\] due to his preference/desire; but he is stopping since the poetic meter does not allow any more words in this pAsuram. \[Would it not be contrary to worldly understanding if we wanted to be servitors of the lowest of chaNdALas if they are devoted to bhagavAn?\] nanjIyar said “If we manifest servitude towards vaishNavas against the worldly understanding, then we will be regarded as being faithful to nammAzhwAr‘s desire”.
 </details>
 </details>
 </details>

@@ -80,65 +80,44 @@ Unlike the spurious objects which misled the Āḻvār in the last decad, he now
 
 <details><summary>तोताद्रि-सारथिः (en)</summary>
 
-[Previous Decad](https://divyaprabandham.koyil.org/index.php/2017/02/thiruvaimozhi-4-4-mannai-irundhu/)
+Previous Decad
 
-**Highlights from **[thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)**‘s introduction**
+**Highlights from **thirukkurukaippirAn piLLAn**‘s introduction**
 
-(vIRRirundhu) [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is seated on the anathabhOgi (AdhiSEsha) in SrIvaikuNta (paramapadham, spiritual realm) along with [SrI mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/), being served by countless servitors such as AdhiSEsha, vishwaksEna, vainathEya et al; after having seen such emperumAn with my \[present, material\] eyes by his infinite grace, saluting him to the full satisfaction of my hands, and singing thiruvAimozhi with my mouth, what shortcoming do I have \[i.e., I have no shortcoming\]?”.
+(vIRRirundhu) AzhwAr says “emperumAn is seated on the anathabhOgi (AdhiSEsha) in SrIvaikuNta (paramapadham, spiritual realm) along with SrI mahAlakshmi, being served by countless servitors such as AdhiSEsha, vishwaksEna, vainathEya et al; after having seen such emperumAn with my \[present, material\] eyes by his infinite grace, saluting him to the full satisfaction of my hands, and singing thiruvAimozhi with my mouth, what shortcoming do I have \[i.e., I have no shortcoming\]?”.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-In the fifth decad – To pacify [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s great grief which he acquired after becoming bewildered seeing objects that resemble [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and are related to emperumAn, sarvESvara lets AzhwAr \[visualize and\] enjoy his infinitely enjoyable svarUpa (true nature), rUpa (forms), guNams (qualities), his distinguished opulence of being with divine consorts, ornaments, weapons, servitors etc \[in SrIvaikuNtam\] and greatly generous activities; becoming pleased after enjoying those aspects, AzhwAr starts highlighting the following aspects:
+In the fifth decad – To pacify AzhwAr‘s great grief which he acquired after becoming bewildered seeing objects that resemble emperumAn and are related to emperumAn, sarvESvara lets AzhwAr \[visualize and\] enjoy his infinitely enjoyable svarUpa (true nature), rUpa (forms), guNams (qualities), his distinguished opulence of being with divine consorts, ornaments, weapons, servitors etc \[in SrIvaikuNtam\] and greatly generous activities; becoming pleased after enjoying those aspects, AzhwAr starts highlighting the following aspects:
 
-1.  His control over all worlds. 2.  His lakshmIpathithvam (being the lord of [SrI
-    mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/))
-    which is the cause for his control over all worlds. 3.  His having qualities such as bliss etc which are known from the
-    previous two points. 4.  His having vAhana (vehicle) and Ayudha (weapons) which help him
-    protect those who enjoy such qualities. 5.  His providing of knowledge and devotion to facilitate such
-    enjoyment. 6.  His distinguished form which is enjoyed by those with unshaken
-    intelligence. 7.  His supremacy in all situations without a matching or more superior
-    person’s presence at any time for such enjoyment. 8.  His togetherness with ubhaya vibhUthi (spiritual and material
-    realms) which brings in such supremacy in him. 9.  His omnipresence in such realms etc. 10. His attractive actions which are present for the protection of those
-    pervaded entities.
+1.  His control over all worlds. 2.  His lakshmIpathithvam (being the lord of SrI mahAlakshmi) which is the cause for his control over all worlds. 3.  His having qualities such as bliss etc which are known from the previous two points. 4.  His having vAhana (vehicle) and Ayudha (weapons) which help him protect those who enjoy such qualities. 5.  His providing of knowledge and devotion to facilitate such enjoyment. 6.  His distinguished form which is enjoyed by those with unshaken intelligence. 7.  His supremacy in all situations without a matching or more superior person’s presence at any time for such enjoyment. 8.  His togetherness with ubhaya vibhUthi (spiritual and material realms) which brings in such supremacy in him. 9.  His omnipresence in such realms etc. 10. His attractive actions which are present for the protection of those pervaded entities.
 
-Meditating upon these aspects, out of the joy acquired in enjoying such complete [sarvESvara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), singing his glories as done by nithyasUris, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), thinks about the rare occurrence of getting such experience in this \[material\] world itself like a lotus flower blooming from a stove \[which is impossible\], mercifully reveals the pride he acquired thinking “Is there any one equal to me?”.
+Meditating upon these aspects, out of the joy acquired in enjoying such complete sarvESvara, singing his glories as done by nithyasUris, AzhwAr, thinks about the rare occurrence of getting such experience in this \[material\] world itself like a lotus flower blooming from a stove \[which is impossible\], mercifully reveals the pride he acquired thinking “Is there any one equal to me?”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+**Highlights from nampiLLai‘s introduction**
 
-[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who grieved so much in the previous decad is saying “*ini enna kuRai ezhumaikkumE*” (From now onwards, forever I have no worries!). Starting from thiruviruththam 1 “*poy ninRa gyAnam*” (ignorance) upto the beginning of previous decad, they are [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s efforts to create the craving/grief in previous decad “*maNNai irundhu thuzhAvi*“; the result of creating such craving in AzhwAr is explained in this decad. For the goal, there is nothing more to be explained beyond what is explained here. nanjIyar would mercifully say “After thiruvAimozhi 10.9 decad ‘*sUzh visumbaNi mugil*‘, this decad should have been present”. When \[sIthA\] pirAtti was with perumAL (SrI rAma) and iLaiya perumAL (lakshmaNa), she became separated \[from them\], \[SrI rAma\] went along with \[sugrIva\] mahArAja and his entourage, destroyed the enemies and united with pirAtti; similarly, to remove the distress of [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who was bewildered by seeing similes of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), emperumAn completely manifests his nature of being with nithya vibhUthi and leelA vibhUthi, to AzhwAr and says “Can you see my nature? These possessions will become complete, only when you praise me with your words” and hands over a thALam (cymbal) to AzhwAr, and AzhwAr sings mangaLASAsanam (well-wishes) to him. For his bewilderment of 
-[thiruvAimozhi 4.4.4](https://divyaprabandham.koyil.org/index.php/2017/02/thiruvaimozhi-4-4-4-onriya-thingalai/) “*ninRa kunRaththinai nOkki*” (looking at the tall mountain), emperumAn shows himself who is “*vAna mA malai”* (huge mountain from paramapadham); for his running behind people thinking they were [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s devotees as said in [thiruvAimozhi 4.4.7](https://divyaprabandham.koyil.org/index.php/2017/02/thiruvaimozhi-4-4-7-eriya-piththinodu/) “*nIRu sevvE idak kANil nedumAl adiyAr enRu Odum*“, emperumAn manifested the nithyasUris to him as said in thiruvAimozhi 4.5.4 “*thUviyam puLLadiyAn adal Azhi ammAn*” (emperumAn who rides garuda and has the sudharSana chakra); for AzhwAr saying in [thiruvAimozhi 4.4.2](https://divyaprabandham.koyil.org/index.php/2017/02/thiruvaimozhi-4-4-2-pey-valai/) “*seyyadhOr gyAyiRRaik kAttich chirIdharan mUrththi Idhu*” (showing the bright sun and saying this the form of SrIdhara), he manifested his divine presence with SrI mahAlakshmi in thiruvAimozhi 4.5.2 “*maiya kaNNAL malar mEl uRaivAL uRai mArbinan*” (one who has dark-eyed, resident of lotus flower SrI mahAlakshmi on his chest). For [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) saying in [thiruvAimozhi 4.4.8](https://divyaprabandham.koyil.org/index.php/2017/02/thiruvaimozhi-4-4-8-thiruvudai-mannarai/) “*thiruvudai mannaraik kANil thirumAl*” (When she sees wealthy kings, she says “SrIman nArAyaNa”), he showed his opulence of being the lord of spiritual and material realms; From someone else \[AzhwAr’s mother\] saying “*en seygEn*” (what shall I do?), emperumAn changed AzhwAr to say himself “*enna kuRai ezhumaiyum*” (what limitation I have forever?); for [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who became bewildered seeing mild bliss as said in [thiruvAimozhi 4.4.9](https://divyaprabandham.koyil.org/index.php/2017/02/thiruvaimozhi-4-4-9-virumbip-pagavarai/) “*virumbip pagavaraik kANil viyal idam uNdAn*” (When she sees ascetics, she says they are forms of one who consumed the worlds), he manifested his blissful form as said in thiruvAimozhi 4.5.3 “*vIvil inbam miga ellai nigazhndha nam achchudhan*” (Our achyutha who is with the ultimate bliss).
+AzhwAr who grieved so much in the previous decad is saying “*ini enna kuRai ezhumaikkumE*” (From now onwards, forever I have no worries!). Starting from thiruviruththam 1 “*poy ninRa gyAnam*” (ignorance) upto the beginning of previous decad, they are emperumAn‘s efforts to create the craving/grief in previous decad “*maNNai irundhu thuzhAvi*“; the result of creating such craving in AzhwAr is explained in this decad. For the goal, there is nothing more to be explained beyond what is explained here. nanjIyar would mercifully say “After thiruvAimozhi 10.9 decad ‘*sUzh visumbaNi mugil*‘, this decad should have been present”. When \[sIthA\] pirAtti was with perumAL (SrI rAma) and iLaiya perumAL (lakshmaNa), she became separated \[from them\], \[SrI rAma\] went along with \[sugrIva\] mahArAja and his entourage, destroyed the enemies and united with pirAtti; similarly, to remove the distress of AzhwAr who was bewildered by seeing similes of emperumAn, emperumAn completely manifests his nature of being with nithya vibhUthi and leelA vibhUthi, to AzhwAr and says “Can you see my nature? These possessions will become complete, only when you praise me with your words” and hands over a thALam (cymbal) to AzhwAr, and AzhwAr sings mangaLASAsanam (well-wishes) to him. For his bewilderment of thiruvAimozhi 4.4.4 “*ninRa kunRaththinai nOkki*” (looking at the tall mountain), emperumAn shows himself who is “*vAna mA malai”* (huge mountain from paramapadham); for his running behind people thinking they were emperumAn‘s devotees as said in thiruvAimozhi 4.4.7 “*nIRu sevvE idak kANil nedumAl adiyAr enRu Odum*“, emperumAn manifested the nithyasUris to him as said in thiruvAimozhi 4.5.4 “*thUviyam puLLadiyAn adal Azhi ammAn*” (emperumAn who rides garuda and has the sudharSana chakra); for AzhwAr saying in thiruvAimozhi 4.4.2 “*seyyadhOr gyAyiRRaik kAttich chirIdharan mUrththi Idhu*” (showing the bright sun and saying this the form of SrIdhara), he manifested his divine presence with SrI mahAlakshmi in thiruvAimozhi 4.5.2 “*maiya kaNNAL malar mEl uRaivAL uRai mArbinan*” (one who has dark-eyed, resident of lotus flower SrI mahAlakshmi on his chest). For AzhwAr saying in thiruvAimozhi 4.4.8 “*thiruvudai mannaraik kANil thirumAl*” (When she sees wealthy kings, she says “SrIman nArAyaNa”), he showed his opulence of being the lord of spiritual and material realms; From someone else \[AzhwAr’s mother\] saying “*en seygEn*” (what shall I do?), emperumAn changed AzhwAr to say himself “*enna kuRai ezhumaiyum*” (what limitation I have forever?); for AzhwAr who became bewildered seeing mild bliss as said in thiruvAimozhi 4.4.9 “*virumbip pagavaraik kANil viyal idam uNdAn*” (When she sees ascetics, she says they are forms of one who consumed the worlds), he manifested his blissful form as said in thiruvAimozhi 4.5.3 “*vIvil inbam miga ellai nigazhndha nam achchudhan*” (Our achyutha who is with the ultimate bliss).
 
 Each pAsuram is discussed subsequently.
 
-- [pAsuram
-  1](https://divyaprabandham.koyil.org/index.php/2017/02/thiruvaimozhi-4-5-1-virrirundhu/)
-- [pAsuram
-  2](https://divyaprabandham.koyil.org/index.php/2017/02/thiruvaimozhi-4-5-2-maiya-kannal/)
-- [pAsuram
-  3](https://divyaprabandham.koyil.org/index.php/2017/02/thiruvaimozhi-4-5-3-vivil-inbam/)
-- [pAsuram
-  4](https://divyaprabandham.koyil.org/index.php/2017/02/thiruvaimozhi-4-5-4-mevi-ninru/)
-- [pAsuram
-  5](https://divyaprabandham.koyil.org/index.php/2017/02/thiruvaimozhi-4-5-5-arra-nalla/)
-- [pAsuram
-  6](https://divyaprabandham.koyil.org/index.php/2017/02/thiruvaimozhi-4-5-6-kariya-meni/)
-- [pAsuram
-  7](https://divyaprabandham.koyil.org/index.php/2017/02/thiruvaimozhi-4-5-7-enrum-onragi/)
-- [pAsuram
-  8](https://divyaprabandham.koyil.org/index.php/2017/02/thiruvaimozhi-4-5-8-namakkum/)
-- [pAsuram
-  9](https://divyaprabandham.koyil.org/index.php/2017/02/thiruvaimozhi-4-5-9-vanaththum/)
-- [pAsuram
-  10](https://divyaprabandham.koyil.org/index.php/2017/02/thiruvaimozhi-4-5-10-undum-umizhndhum/)
-- [pAsuram
-  11](https://divyaprabandham.koyil.org/index.php/2017/02/thiruvaimozhi-4-5-11-mari-maradha/)
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 </details>

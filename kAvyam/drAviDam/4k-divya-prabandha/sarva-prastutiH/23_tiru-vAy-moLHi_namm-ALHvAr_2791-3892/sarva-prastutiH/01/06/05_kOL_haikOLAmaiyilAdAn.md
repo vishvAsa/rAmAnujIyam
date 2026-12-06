@@ -252,25 +252,24 @@ dadAmi buddhi yogam tam yena mAm upayAnti te ॥ (10.10)
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
-Thus speaking about being blessed unconditionally by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) with abundance (of devotion) for a while (in-between), subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) speaks towards those who consider themselves unqualified to serve [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) to remove their shyness and explains [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s glorious qualities to them.
+Thus speaking about being blessed unconditionally by emperumAn with abundance (of devotion) for a while (in-between), subsequently, AzhwAr speaks towards those who consider themselves unqualified to serve emperumAn to remove their shyness and explains emperumAn‘s glorious qualities to them.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In fifth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains that for those who are fully existing for [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s pleasure, emperumAn is infinitely enjoyable.
+In fifth pAsuram – AzhwAr explains that for those who are fully existing for emperumAn‘s pleasure, emperumAn is infinitely enjoyable.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Fifth pAsuram – Again, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) starts engaging in his original initiative – When someone approaches [sarvEsvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), he analyses “Will they seek out ulterior benefits and leave? Will they seek out for me only?” and says that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) remains infinitely enjoyable for those who seek out him alone.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fifth pAsuram – Again, AzhwAr starts engaging in his original initiative – When someone approaches sarvEsvaran, he analyses “Will they seek out ulterior benefits and leave? Will they seek out for me only?” and says that emperumAn remains infinitely enjoyable for those who seek out him alone.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -282,7 +281,7 @@ eLgal – emotion (that leads to rejecting)
 irAgam – desire (that leads to accepting)  
 ilAdhAn – neutral person who does not have  
 viLgai – (accepting ulterior benefits and) leaving  
-viLLAmai – (being fully focussed on serving [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and) staying together  
+viLLAmai – (being fully focussed on serving emperumAn and) staying together  
 virumbi – seeing that  
 uL kalandhArkku – for those (who are inseparable from him) who entered (his heart)  
 Or – distinct  
@@ -291,50 +290,34 @@ amudhu – eternally nectarean (relishable)
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who does not accept some (seeing their good qualities) and reject others (seeing their bad qualities), who is neutral and does not have emotions and desires, sees that he is distinctly relishable for those who seek out him alone (and not for the others who seek out ulterior benefits).
+bhagavAn who does not accept some (seeing their good qualities) and reject others (seeing their bad qualities), who is neutral and does not have emotions and desires, sees that he is distinctly relishable for those who seek out him alone (and not for the others who seek out ulterior benefits).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation. piLLAn highlights that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) gives himself to those who desire him alone and he gives ulterior benefits to those who seek out such benefits from him (thus he being neutral in providing what each individual seeks out from him).
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation. piLLAn highlights that emperumAn gives himself to those who desire him alone and he gives ulterior benefits to those who seek out such benefits from him (thus he being neutral in providing what each individual seeks out from him).
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *koLgai koLAmai ilAdhAn* –
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  does not engage individuals in service based on “this person is great
-  in birth, actions, knowledge etc., so I will engage him in
-  confidential service; this other person is not so great in birth,
-  actions, knowledge etc., so I will engage him in insignificant
-  external service”.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *koLgai koLAmai ilAdhAn* – bhagavAn does not engage individuals in service based on “this person is great in birth, actions, knowledge etc., so I will engage him in confidential service; this other person is not so great in birth, actions, knowledge etc., so I will engage him in insignificant external service”.
 
 Though he does not discriminate while engaging individuals in service, does he think about them like that?
 
-- *eLgal irAgam ilAdhAn* – Even in his divine heart, he does not
-  discriminate. In “[*Idum eduppumil
-  Isan*](https://divyaprabandham.koyil.org/index.php/2015/08/thiruvaimozhi-1-6-3-idum-eduppum/ "thiruvAimozhi – 1.6.3 – Idum eduppum")”
-  – his neutral nature while they approach him is explained. Here his
-  neutrality while engaging them in service is highlighted.
-- *viLgai viLLAmai virumbi* – He only expects this aspect (explained
-  further).
+- *eLgal irAgam ilAdhAn* – Even in his divine heart, he does not discriminate. In “*Idum eduppumil Isan*” – his neutral nature while they approach him is explained. Here his neutrality while engaging them in service is highlighted.
+- *viLgai viLLAmai virumbi* – He only expects this aspect (explained further).
 - *viLgai* – Leaving, after achieving ulterior motives.
 - *viLLAmai* – Being together always with kainkaryam as the only motive.
 - *virumbi* – encouraging.
-- *uL kalandhArkku* – Those who approach him with serving him alone as
-  the goal – ones who has seamlessly mixed with him.
-- *OramudhE* – he will be distinct nectar;
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) himself says
-  in thiruvAimozhi 5.8.1 “*ArAvamudhu*” (unflinching nectar).
+- *uL kalandhArkku* – Those who approach him with serving him alone as the goal – ones who has seamlessly mixed with him.
+- *OramudhE* – he will be distinct nectar; AzhwAr himself says in thiruvAimozhi 5.8.1 “*ArAvamudhu*” (unflinching nectar).
 </details>
 </details>
 </details>

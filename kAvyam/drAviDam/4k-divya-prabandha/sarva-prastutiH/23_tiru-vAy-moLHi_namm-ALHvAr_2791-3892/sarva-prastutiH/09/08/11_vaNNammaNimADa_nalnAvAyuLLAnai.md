@@ -212,25 +212,24 @@ The chanters of this decad shall enjoy the best of both the worlds. The text of 
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains the results for those who learn this decad.
+In the end, AzhwAr explains the results for those who learn this decad.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains that those who learn this decad will enjoy all pleasures in this world and other world.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+In the end, AzhwAr explains that those who learn this decad will enjoy all pleasures in this world and other world.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -243,7 +242,7 @@ nAvAy uLLAnai – on the one who is residing in thirunAvAy
 thiN – firm  
 am – beautiful  
 madhiL – having fort  
-thenkurugUr – leader of [AzhwArthirunagari](http://azhwarthiunagari.koyil.org)  
+thenkurugUr – leader of AzhwArthirunagari  
 satakOpan – nammAzhwAr’s  
 paN Ar – filled with tune  
 thamizh Ayiraththu – among thousand thamizh pAsurams  
@@ -257,48 +256,28 @@ maNam kamazhvar – will remain famous, fragrant and be blossomed.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-nammAzhwAr, the leader of [AzhwArthirunagari](http://azhwarthiunagari.koyil.org) which is having firm, beautiful fort composed this decad among the thousand thamizh pAsurams filled with tune on [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is residing in perfectly enjoyable thirunAvAy having mansions made with carbuncles of many colours. Those who can practice this decad will rule this leelA vibhUthi (material realm) which is indicated by bhUmi as per their desire for bhagavAn and will remain famous, fragrant and be blossomed like a very pure jasmine and in nithya vibhUthi (spiritual realm) with knowledge in enjoying bhagavAn
+nammAzhwAr, the leader of AzhwArthirunagari which is having firm, beautiful fort composed this decad among the thousand thamizh pAsurams filled with tune on emperumAn who is residing in perfectly enjoyable thirunAvAy having mansions made with carbuncles of many colours. Those who can practice this decad will rule this leelA vibhUthi (material realm) which is indicated by bhUmi as per their desire for bhagavAn and will remain famous, fragrant and be blossomed like a very pure jasmine and in nithya vibhUthi (spiritual realm) with knowledge in enjoying bhagavAn
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *vaNNam maNi mAda nal nAvAy uLLAnai* – One who is mercifully standing
-  in the perfectly enjoyable thirunAvAy which is having mansions which
-  are made with precious gems of many colours.
-- *thiNNam …* – Mercifully spoken by
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who is the
-  leader of [AzhwArthirunagari](http://azhwarthiunagari.koyil.org) which
-  is having firm fort. It appears that thirunAvAy has its protection in
-  the fort of AzhwArthirunagari. \[Two explanations\] Since AzhwAr is
-  caring towards thirunAvAy, that care is the protection for the town;
-  alternate explanation – since AzhwAr is
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  wealth and since fort is required where the wealth is,
-  AzhwArthirunagari is fortified and protected \[hence emperumAn is also
-  protected since his main wealth is protected\].
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vaNNam maNi mAda nal nAvAy uLLAnai* – One who is mercifully standing in the perfectly enjoyable thirunAvAy which is having mansions which are made with precious gems of many colours.
+- *thiNNam …* – Mercifully spoken by AzhwAr who is the leader of AzhwArthirunagari which is having firm fort. It appears that thirunAvAy has its protection in the fort of AzhwArthirunagari. \[Two explanations\] Since AzhwAr is caring towards thirunAvAy, that care is the protection for the town; alternate explanation – since AzhwAr is emperumAn‘s wealth and since fort is required where the wealth is, AzhwArthirunagari is fortified and protected \[hence emperumAn is also protected since his main wealth is protected\].
 - *paN Ar thamizh* – thamizh pAsurams which have abundance of tune.
-- *maN ANdu* – Being opulent with SrIvaishNavaSrI (the wealth of
-  kainkaryam) in this world.
-- *maNam kamazhvar malligaiyE* – Will be fragrant as jasmine. This is
-  highlighted as a representative to indicate that they will attain
-  sAmyApaththi (equivalence) with bhagavAn who is said to be 
-  “*sarvagandha:*” (root of all fragrance). It is said that
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s desire is
-  the reason for their attainment of the ultimate goal.
+- *maN ANdu* – Being opulent with SrIvaishNavaSrI (the wealth of kainkaryam) in this world.
+- *maNam kamazhvar malligaiyE* – Will be fragrant as jasmine. This is highlighted as a representative to indicate that they will attain sAmyApaththi (equivalence) with bhagavAn who is said to be “*sarvagandha:*” (root of all fragrance). It is said that AzhwAr‘s desire is the reason for their attainment of the ultimate goal.
 </details>
 </details>
 </details>

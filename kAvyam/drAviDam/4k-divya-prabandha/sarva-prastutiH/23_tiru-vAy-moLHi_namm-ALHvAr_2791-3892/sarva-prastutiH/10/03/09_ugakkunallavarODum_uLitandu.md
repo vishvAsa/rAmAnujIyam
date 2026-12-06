@@ -184,25 +184,24 @@ Alas! I can’t say; do not follow the cows, unto my advice do listen.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the ninth pAsuram, emperumAn mercifully asks “Would it be palatable to you if I interact with some others, in your presence?” [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “It is more pleasing for us if you unite with others and have your sorrows eliminated than uniting with us; hence, you should avoid going to tend the cows in the dangerous place”.
+In the ninth pAsuram, emperumAn mercifully asks “Would it be palatable to you if I interact with some others, in your presence?” parAnguSa nAyaki says “It is more pleasing for us if you unite with others and have your sorrows eliminated than uniting with us; hence, you should avoid going to tend the cows in the dangerous place”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -260,54 +259,36 @@ When you roam around with those who have goodness and who bring joy in you, and 
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *ugakkum …* – Roaming around in front of us, with those who are unlike
-  us, having goodness which is dear to you.
-- *undhan …* – The sorrows which occur in your divine heart due to
-  thinking “We have not united with them today itself”.
-- *nAngaL …* – viyappu indicates both amazement and abundance. We became
-  abundantly joyful since we only seek your enjoyment unlike others.
-  When asked “more than which joy?” \[She says\] even more than the joy
-  of uniting with us; alternatively – when you unite with them, we
-  derive more joy than the joy acquired by you.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ugakkum …* – Roaming around in front of us, with those who are unlike us, having goodness which is dear to you.
+- *undhan …* – The sorrows which occur in your divine heart due to thinking “We have not united with them today itself”.
+- *nAngaL …* – viyappu indicates both amazement and abundance. We became abundantly joyful since we only seek your enjoyment unlike others. When asked “more than which joy?” \[She says\] even more than the joy of uniting with us; alternatively – when you unite with them, we derive more joy than the joy acquired by you.
 
 When asked “Is your statement of becoming very joyful when I do this, apt?” she says,
 
-- *em peNmai ARROm* – We don’t need the femininity which is devoid of
-  your joy. We are not of the type to desire you but disregard those who
-  are dear to you; was it not mUkkaRaichchi (sUrppaNakA) who desired for
-  you exclusively \[disregarding pirAtti\]?
-- *emperumAn …* – We are getting it in writing from you; can you not
-  avoid going to tend the cows?
+- *em peNmai ARROm* – We don’t need the femininity which is devoid of your joy. We are not of the type to desire you but disregard those who are dear to you; was it not mUkkaRaichchi (sUrppaNakA) who desired for you exclusively \[disregarding pirAtti\]?
+- *emperumAn …* – We are getting it in writing from you; can you not avoid going to tend the cows?
 
 When asked “Am I going? And what if I went to tend the cows as part of my duty?” she says,
 
-- miga … – Very many demons assume many different forms as desired, and
-  roam around actively. In SrI vrindhAvanam, even the plants are
-  possessed with demons.
-- *vENdu uruvam koNdu* – The forms which you desire; alternatively,
-  assuming forms which are apt to destroy you.
-- *kanjan Eva* – Since they come on kamsa’s instigation, they would
-  fiercely attack “even if we lose to krishNa and escape from here, we
-  will not be spared by kamsa”.
+- miga … – Very many demons assume many different forms as desired, and roam around actively. In SrI vrindhAvanam, even the plants are possessed with demons.
+- *vENdu uruvam koNdu* – The forms which you desire; alternatively, assuming forms which are apt to destroy you.
+- *kanjan Eva* – Since they come on kamsa’s instigation, they would fiercely attack “even if we lose to krishNa and escape from here, we will not be spared by kamsa”.
 
 When asked “How does it matter on who sends or who comes? We will always remain victorious in the battles we enter”, she says,
 
-- *agappadil* – What if the unexpected happens? Is it not said that
-  victory or loss is indeterminable in a battle?
+- *agappadil* – What if the unexpected happens? Is it not said that victory or loss is indeterminable in a battle?
 
 When asked “What will happen?” she says,
 
@@ -316,8 +297,7 @@ When asked “What will happen?” she says,
 Even after saying this, he remained indifferent as if playing chess. She says,
 
 - *en sol koL* – Don’t be indifferent. Think about my words.
-- *andhO* – Even if you don’t understand us, should you not understand
-  yourself?
+- *andhO* – Even if you don’t understand us, should you not understand yourself?
 </details>
 </details>
 </details>

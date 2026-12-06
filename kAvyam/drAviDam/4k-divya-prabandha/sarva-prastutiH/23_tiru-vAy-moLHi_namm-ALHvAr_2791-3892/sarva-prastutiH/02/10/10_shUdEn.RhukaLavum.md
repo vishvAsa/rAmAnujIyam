@@ -210,25 +210,24 @@ Who did elaborate the contents of the Scriptures, long back.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the tenth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) concludes that thirumalai is the ultimate goal as explained in many ways \[in previous pAsurams\].
+In the tenth pAsuram – AzhwAr concludes that thirumalai is the ultimate goal as explained in many ways \[in previous pAsurams\].
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) concludes saying “the goal is to enter thirumalai which is the abode of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is the propagator of vaidhika gyAnam (knowledge \[based\] on vEdham)” as he started.
+Subsequently, AzhwAr concludes saying “the goal is to enter thirumalai which is the abode of emperumAn who is the propagator of vaidhika gyAnam (knowledge \[based\] on vEdham)” as he started.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -259,71 +258,43 @@ poruL – purushArtham – goal
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-Thinking that stealing (without the knowledge of the victim) and taking away (while the victim is watching) wealth are simple means to earn wealth, one should not engage in such activities; instead one should consider entering thirumalai (thirumAlirunjOlai) as the goal; this thirumalai is the joyful abode of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who explained the principles of vEdham (through gIthA etc) long ago; it is also the place which has tall, wide gardens which are populated by peacocks having softness and which have blossoming flowers. mAdhuRu is also explained as peacocks living together with their female-counterparts.
+Thinking that stealing (without the knowledge of the victim) and taking away (while the victim is watching) wealth are simple means to earn wealth, one should not engage in such activities; instead one should consider entering thirumalai (thirumAlirunjOlai) as the goal; this thirumalai is the joyful abode of emperumAn who explained the principles of vEdham (through gIthA etc) long ago; it is also the place which has tall, wide gardens which are populated by peacocks having softness and which have blossoming flowers. mAdhuRu is also explained as peacocks living together with their female-counterparts.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
 - *sUdhenRu* …
-  - One should not engage in gambling and stealing because of there
-    being good opportunity for doing those activities.
-  - Second explanation – Since SAsthram forbids one from engaging ins
-    gambling and stealing, one should not engage in them.
-  - Third explanation – kaLavu means \[sva svAthanthriyam – considering
-    oneself as independent\] stealing the AthmA from bhagavAn as
-    explained in “*chOrENa AthmApahAriNA*” (stealing the AthmA is the
-    biggest theft); sUdhu means \[dhEhAthmAbhimAnam – considering the
-    self to be the same as body\] when someone is being sAthvika
-    (faithful, in the mode of goodness) and believes in SAsthram
-    thinking “sarVESvaran is my protector”, going to such person and
-    telling him that “there is no [ISwara
-    (God)](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-    beyond the body that is present for you; there is no [AthmA
-    (soul)](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-    too” and stealing \[his knowledge\] as he is watching.
-- *vEdham …* – the divine abode of *gIthOpanishadhAchArya* (the author
-  of bhagavath gIthA), krishNa, who explained the principles of vEdham
-  to eliminate such habits (kaLavu, sUdhU) from everyone.
-- *mAdhuRu mayil* – mAdhu can be considered as tenderness indicating the
-  peacocks which are feast to the sight; mAdhu can also mean female
-  indicating the peacocks which live in pairs. All the residents of this
-  abode are couples only \[like the divine couple, [SrIman
-  nArAyaNan](http://acharyas.koyil.org/index.php/sriman-narayanan/) and
-  [SrI
-  mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/)\].
-- *pOdhavizh malaiyE* – It is not that there would be some flowers in
-  between shrubs, leaves, bushes etc., the whole thirumalai is filled
-  with blossomed flowers.
-- *pugavadhu poruLE* –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is
-  concluding that reaching thirumalai is the only goal for the AthmA.
-  AzhwAr describes all other activities as useless acts.
+  - One should not engage in gambling and stealing because of there being good opportunity for doing those activities.
+  - Second explanation – Since SAsthram forbids one from engaging ins gambling and stealing, one should not engage in them.
+  - Third explanation – kaLavu means \[sva svAthanthriyam – considering oneself as independent\] stealing the AthmA from bhagavAn as explained in “*chOrENa AthmApahAriNA*” (stealing the AthmA is the biggest theft); sUdhu means \[dhEhAthmAbhimAnam – considering the self to be the same as body\] when someone is being sAthvika (faithful, in the mode of goodness) and believes in SAsthram thinking “sarVESvaran is my protector”, going to such person and telling him that “there is no ISwara (God) beyond the body that is present for you; there is no AthmA (soul) too” and stealing \[his knowledge\] as he is watching.
+- *vEdham …* – the divine abode of *gIthOpanishadhAchArya* (the author of bhagavath gIthA), krishNa, who explained the principles of vEdham to eliminate such habits (kaLavu, sUdhU) from everyone.
+- *mAdhuRu mayil* – mAdhu can be considered as tenderness indicating the peacocks which are feast to the sight; mAdhu can also mean female indicating the peacocks which live in pairs. All the residents of this abode are couples only \[like the divine couple, SrIman nArAyaNan and SrI mahAlakshmi\].
+- *pOdhavizh malaiyE* – It is not that there would be some flowers in between shrubs, leaves, bushes etc., the whole thirumalai is filled with blossomed flowers.
+- *pugavadhu poruLE* – AzhwAr is concluding that reaching thirumalai is the only goal for the AthmA. AzhwAr describes all other activities as useless acts.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Tenth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) concludes saying “the goal is to enter thirumalai which is the abode of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is the propagator of vaidhika gyAnam (knowledge \[based\] on vEdham)” as he started.
+Tenth pAsuram. AzhwAr concludes saying “the goal is to enter thirumalai which is the abode of emperumAn who is the propagator of vaidhika gyAnam (knowledge \[based\] on vEdham)” as he started.
 
 *sUdhenRu kaLavum sUdhum seyyAdhE*  
 *vEdhamun viriththAn virumbiya kOyil*  
 *mAdhuRu mayil sEr mAlirunjOlai*  
 *pOdhavizh malaiyE puguvadhu poruLE*
 
-Thinking that stealing (without the knowledge of the victim) and taking away (while the victim is watching) wealth are simple means to earn wealth, one should not engage in such activities; instead one should consider entering thirumalai (thirumAlirunjOlai) as the goal; this thirumalai is the joyful abode of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who explained the principles of vEdham (through gIthA etc) long ago; it is also the place which has tall, expansive gardens which are populated by peacocks having softness and which have blossoming flowers. mAdhuRu is also explained as peacocks living together with their females.
+Thinking that stealing (without the knowledge of the victim) and taking away (while the victim is watching) wealth are simple means to earn wealth, one should not engage in such activities; instead one should consider entering thirumalai (thirumAlirunjOlai) as the goal; this thirumalai is the joyful abode of emperumAn who explained the principles of vEdham (through gIthA etc) long ago; it is also the place which has tall, expansive gardens which are populated by peacocks having softness and which have blossoming flowers. mAdhuRu is also explained as peacocks living together with their females.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
@@ -360,8 +331,8 @@ Thinking that stealing (without the knowledge of the victim) and taking away (wh
 **सूदॆन्रु कळवुम् सूदुम् सैय्यादॆ  
 वेदमुन् विरित्तान् विरुम्बिय कोयिल्  
 मादुरु मयिल् सेर् मालिरुन्जोलै  
-पोदविऴ् मलैये पुगुवदु पॊरुळे**  
-**  ** जीविगळिगॆ, पशुगळिगॆ तिळिदो तिळियदॆयो अवर स्वत्तन्नु कद्दु, ऐश्वर्य पडॆयुवुदु सरळवाद दारि. अंतह कीळागिरुव कार्यगळल्लि ऒळगॊळ्ळुव बदलु, तिरुमालिरुन्जोलैयन्नु प्रवेशिसुवुदे नम्म गुरियागि परिगणिसबेकु.  
+पोदविऴ् मलैये पुगुवदु पॊरुळे  
+  ** जीविगळिगॆ, पशुगळिगॆ तिळिदो तिळियदॆयो अवर स्वत्तन्नु कद्दु, ऐश्वर्य पडॆयुवुदु सरळवाद दारि. अंतह कीळागिरुव कार्यगळल्लि ऒळगॊळ्ळुव बदलु, तिरुमालिरुन्जोलैयन्नु प्रवेशिसुवुदे नम्म गुरियागि परिगणिसबेकु.  
 वेदद तत्वगळन्नु भगवद् गीतॆ इत्यादि मूलक उपदेशिसिद ऎंपॆरुमानिन आनंनमयवाद वासस्थळ तिरुमालिरुन्जोलै. तम्म जोडिगळॊंदिगॆ कूडिरुव, मृदुवाद नविलुगळु इरुव, ऎत्तरवाद, बृहत्ताद वनगळिरुव स्थळ तिरुमालिरुन्जोलै!
 </details>
 

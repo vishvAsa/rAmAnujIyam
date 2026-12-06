@@ -410,25 +410,24 @@ The Saint Maṇavāḷamāmuni, by learning this decade thoroughly and praised t
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says those who learned this thiruvAimozhi (padhigam/decad) will get the unlimited wealth of the liberated souls in paramapadham.
+In the end, AzhwAr says those who learned this thiruvAimozhi (padhigam/decad) will get the unlimited wealth of the liberated souls in paramapadham.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that the result of this thiruvAimozhi is the wealth and enjoyment of liberation.
+Subsequently, AzhwAr says that the result of this thiruvAimozhi is the wealth and enjoyment of liberation.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-Similar to [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+Similar to nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that just by reciting the pAsurams in this thiruvAimozhi (padhigam/decad), one will reach paramapadham.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+In the end, AzhwAr says that just by reciting the pAsurams in this thiruvAimozhi (padhigam/decad), one will reach paramapadham.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -436,22 +435,22 @@ In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that 
 aLavu – boundary  
 iyanRa – crossed/beyond  
 Ezhu – seven types of  
-ulagaththavar – [chEthanas (sentients)](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) who are residents of world  
+ulagaththavar – chEthanas (sentients) who are residents of world  
 perumAn – one who is glorified as the master  
 kaNNanai – krishNa (who is easily approachable by his devotees)  
 vaLam – abundant/rich  
 vayal – fertile fields  
 sUzh – surrounded by  
 vaN – beautiful  
-kurugUr – controller of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org/)  
-satakOpan – [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)  
+kurugUr – controller of AzhwArthirunagari  
+satakOpan – nammAzhwAr  
 vAyndhu – approached (with gyAnam (knowledge) and prEmam (devotion))  
 uraiththa – mercifully spoken by  
 aLavu – in pramANams (which are decorated properly in poetic metrics)  
 iyanRa – being present  
 andhAdhi – in andhAdhi type of poem (last word/letter of one pAsuram remains consistent with the first word/letter of the next pAsuram)  
 Ayiraththu – in the thousand pAsurams  
-uL – those which reveal [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s bhAva (mood) and bandha (relationship)  
+uL – those which reveal AzhwAr‘s bhAva (mood) and bandha (relationship)  
 ippaththin – of these 10 pAsurams  
 vaLam – sweet  
 uraiyAl – words alone  
@@ -463,144 +462,74 @@ peRalAm – can be achieved
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), who is the controller of beautiful [AzhwArthirunagari](http://azhwarthirunagari.koyil.org/) which is surrounded with fertile fields, approached and mercifully spoke about kaNNan [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is the master of [chEthanas](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) who are the residents of the seven types of worlds in these 1000 pAsurams of thiruvAimozhi in andhAdhi style. For those who recite this padhigam (decad – 10 pAsurams) which reveals [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s devotional mood and relationship with [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), lofty wealth of kainkaryam in parampadham is achievable.
+nammAzhwAr, who is the controller of beautiful AzhwArthirunagari which is surrounded with fertile fields, approached and mercifully spoke about kaNNan emperumAn who is the master of chEthanas who are the residents of the seven types of worlds in these 1000 pAsurams of thiruvAimozhi in andhAdhi style. For those who recite this padhigam (decad – 10 pAsurams) which reveals AzhwAr‘s devotional mood and relationship with emperumAn, lofty wealth of kainkaryam in parampadham is achievable.
 
-“*aLavu iyanRa*” (crossing the boundaries) is attributed to kaNNan [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who crossed the limits in mixing with his devotees. It can also be attributed to the thiruvAimozhi itself which has unlimited glories.
+“*aLavu iyanRa*” (crossing the boundaries) is attributed to kaNNan emperumAn who crossed the limits in mixing with his devotees. It can also be attributed to the thiruvAimozhi itself which has unlimited glories.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-Similar to [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+Similar to vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *aLaviyanRa* – “viyandha” has become “viyanRa”. viyaththal means
-  kadaththal (crossing) which means beyond measurement.
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  is “*aparichchEdhya mahiman*” (one with unlimited glories). This
-  indicates that he is filled with auspicious qualities such as gyAnam
-  etc to bless us.
-- *Ezhulagaththavar perumAn* – Being the master of everyone without
-  giving up his nArAyaNathvam (being the protector of everyone).
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) too is
-  inside the 7 worlds – thus indicating his own dependence on him.
-- *kaNNanai* – One who freely mixed with his devotees – thus eliminating
-  the defect of not showing mercy. As
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) greatly
-  desired to enjoy krishNa in “[*paththudai
-  adiyavar*](https://divyaprabandham.koyil.org/index.php/2015/05/thiruvaimozhi-1-3-paththudai/ "thiruvAimozhi – 1.3 – paththudai")“,
-  he sends a messenger – so when
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  becomes visible to him now, he says its krishNa. From this, we can
-  understand that
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  mEnmai (greatness) and saulabhyam (easy approachability) got
-  established after showing mercy to
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/).
-- *vaLAvayal* – rich fields.  Jut as it is said in srI rAmAyaNam yudhdha
-  kANdam 127.17 and 127.18 “*akAlapaliNO vrukshA:…*” (srI rAma requests
-  bharadhwAja rishi – Oh bharadhwAja bhagavAn! When we reach ayOdhya, on
-  our way, let the trees blossom even during non-season and give us
-  fruits and honey-giving-flowers).
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *aLaviyanRa* – “viyandha” has become “viyanRa”. viyaththal means kadaththal (crossing) which means beyond measurement. bhagavAn is “*aparichchEdhya mahiman*” (one with unlimited glories). This indicates that he is filled with auspicious qualities such as gyAnam etc to bless us.
+- *Ezhulagaththavar perumAn* – Being the master of everyone without giving up his nArAyaNathvam (being the protector of everyone). AzhwAr too is inside the 7 worlds – thus indicating his own dependence on him.
+- *kaNNanai* – One who freely mixed with his devotees – thus eliminating the defect of not showing mercy. As AzhwAr greatly desired to enjoy krishNa in “*paththudai adiyavar*“, he sends a messenger – so when emperumAn becomes visible to him now, he says its krishNa. From this, we can understand that emperumAn‘s mEnmai (greatness) and saulabhyam (easy approachability) got established after showing mercy to AzhwAr.
+- *vaLAvayal* – rich fields.  Jut as it is said in srI rAmAyaNam yudhdha kANdam 127.17 and 127.18 “*akAlapaliNO vrukshA:…*” (srI rAma requests bharadhwAja rishi – Oh bharadhwAja bhagavAn! When we reach ayOdhya, on our way, let the trees blossom even during non-season and give us fruits and honey-giving-flowers).
 - *vAyndhu uraiththa* – Reciting in great suffering/pain in separation.
-- *aLavu iyanRa andhAdhi* – Since the pAsurams talk about
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  has unlimited glories, the pAsurams too have unlimited glories.
-- *vAnOngu peru vaLam peRalAm* – Just like milk (which is tasty) itself
-  is medicine for certain diseases, this pAsuram (which is sweet) leads
-  to paramapadham. By reciting these pAsurams without any expectation,
-  one can give up the limited state in this material realm, reach
-  paramapadham, attain real inherent nature of
-  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  and enjoy endless pleasure of servitude to
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+- *aLavu iyanRa andhAdhi* – Since the pAsurams talk about emperumAn who has unlimited glories, the pAsurams too have unlimited glories.
+- *vAnOngu peru vaLam peRalAm* – Just like milk (which is tasty) itself is medicine for certain diseases, this pAsuram (which is sweet) leads to paramapadham. By reciting these pAsurams without any expectation, one can give up the limited state in this material realm, reach paramapadham, attain real inherent nature of jIvAthmA and enjoy endless pleasure of servitude to emperumAn.
 
 Two summaries given by nampiLLai in the end.
 
 First summary – explaining the message in each pAsuram:
 
-- In the first pAsuram, [parAngusa
-  nAyagi](http://acharyas.koyil.org/index.php/nammazhwar/) sends a nArai
-  (crane) as messenger to
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
-- In the second pAsuram, she teaches to some cuckoos as to what to say
-  when they go to him.
-- In the third pAsuram, she requests some swans to go and tell him “my
-  sins are endless (may be that is holding you up)”.
-- In the fourth pAsuram, she asks some love birds, “would you go and
-  inform him about my state or not?”.
-- In the fifth pAsuram, she tells some herons “Tell him to preserve his
-  nArAyaNathvam (by protecting me also)”.
-- In the sixth pAsuram, she tells a bumble bee “you go and tell him to
-  take a stroll in my street so we can sustain ourselves and his
-  nArAyaNathvam can be preserved”.
-- In the seventh pAsuram, she speaks to a parrot “Ask him if he will
-  just look only at my defects. Ask him to look at his aparAdha
-  sahathvam (quality of forgiving defects) also”.
-- In the eighth pAsuram, she speaks to a pUvai which becomes exhausted
-  seeing her exhaustion “I am going to die soon; you go and seek out
-  someone who can protect you”
-- In the ninth pAsuram, she tells the cool wind “When you go and inform
-  my suffering to him and if he rejects me, you return to put me to my
-  end”.
-- In the tenth pAsuram, she sends her mind/heart to him telling “Don’t
-  leave him until our desire is fulfilled”.
-- In the end, he declares the result for those who recited this padhigam
-  and completes the padhigam.
+- In the first pAsuram, parAngusa nAyagi sends a nArai (crane) as messenger to emperumAn.
+- In the second pAsuram, she teaches to some cuckoos as to what to say when they go to him.
+- In the third pAsuram, she requests some swans to go and tell him “my sins are endless (may be that is holding you up)”.
+- In the fourth pAsuram, she asks some love birds, “would you go and inform him about my state or not?”.
+- In the fifth pAsuram, she tells some herons “Tell him to preserve his nArAyaNathvam (by protecting me also)”.
+- In the sixth pAsuram, she tells a bumble bee “you go and tell him to take a stroll in my street so we can sustain ourselves and his nArAyaNathvam can be preserved”.
+- In the seventh pAsuram, she speaks to a parrot “Ask him if he will just look only at my defects. Ask him to look at his aparAdha sahathvam (quality of forgiving defects) also”.
+- In the eighth pAsuram, she speaks to a pUvai which becomes exhausted seeing her exhaustion “I am going to die soon; you go and seek out someone who can protect you”
+- In the ninth pAsuram, she tells the cool wind “When you go and inform my suffering to him and if he rejects me, you return to put me to my end”.
+- In the tenth pAsuram, she sends her mind/heart to him telling “Don’t leave him until our desire is fulfilled”.
+- In the end, he declares the result for those who recited this padhigam and completes the padhigam.
 
 Second summary – explaining the attributes of gataka (AchArya) as seen in the pAsurams:
 
-- In the first pAsuram,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains the
-  greatness of AchArya’s knowledge.
-- In the second pAsuram, he explains that the AchArya speaks sweet
-  language.
-- In the third pAsuram, he says AchArya is sAra asAra vivEkagya (one who
-  can intelligently distinguish between essence and residue).
+- In the first pAsuram, AzhwAr explains the greatness of AchArya’s knowledge.
+- In the second pAsuram, he explains that the AchArya speaks sweet language.
+- In the third pAsuram, he says AchArya is sAra asAra vivEkagya (one who can intelligently distinguish between essence and residue).
 - In the fourth pAsuram, he recollects AchArya’s beautiful form.
-- In the fifth pAsuram, he explains that AchArya is so pure that he will
-  have patience to attain the desired goal.
-- In the sixth pAsuram, he explains that AchArya only enjoys
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/);
-  his form is beautiful, he is also merciful and grave.
-- In the seventh pAsuram, he explains that though the AchArya may be
-  all-knowing, he would not say something which is not heard from his
-  AchAryas. Thus AchArya’s trustworthiness is established.
-- In the eighth pAsuram, he says that taking care of AchArya’s bodily
-  needs is the most important spiritual duty of the sishya.
-- In the ninth pAsuram, he explains that relationship with AchArya is
-  the only thing that sustains the sishya.
-- In the tenth pAsuram, he explains that anything other than AchArya
-  sambandham is an impediment for the sishya’s sustenance.
-- Thus, the sishya being situated in the manner explained in each
-  pAsuram in relationship with AchArya and serving such AchArya, his
-  desire in kainkaryam to
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  becomes nurtured and will reach
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in
-  paramapadham.
+- In the fifth pAsuram, he explains that AchArya is so pure that he will have patience to attain the desired goal.
+- In the sixth pAsuram, he explains that AchArya only enjoys bhagavAn; his form is beautiful, he is also merciful and grave.
+- In the seventh pAsuram, he explains that though the AchArya may be all-knowing, he would not say something which is not heard from his AchAryas. Thus AchArya’s trustworthiness is established.
+- In the eighth pAsuram, he says that taking care of AchArya’s bodily needs is the most important spiritual duty of the sishya.
+- In the ninth pAsuram, he explains that relationship with AchArya is the only thing that sustains the sishya.
+- In the tenth pAsuram, he explains that anything other than AchArya sambandham is an impediment for the sishya’s sustenance.
+- Thus, the sishya being situated in the manner explained in each pAsuram in relationship with AchArya and serving such AchArya, his desire in kainkaryam to bhagavAn becomes nurtured and will reach emperumAn in paramapadham.
 
 Thus ends the English translation for thiruvAimozhi 1st centum 4th decad.
 
-[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thiruvadigaLE charaNam  
-[emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) thiruvadigaLE charaNam  
-[piLLAn](http://acharyas.koyil.org/index.php/pillan/) thiruvadigaLE charaNam  
-[nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) thiruvadigaLE charaNam  
-[nampiLLai](http://acharyas.koyil.org/index.php/nampillai/) thiruvadigaLE charaNam  
-[vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/) thiruvadigaLE charaNam  
-[periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/) thiruvadigaLE charaNam  
-[vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/) thiruvadigaLE charaNam  
-[jIyar](http://acharyas.koyil.org/index.php/mamunigal/) thiruvadigaLE charaNam
+AzhwAr thiruvadigaLE charaNam  
+emperumAnAr thiruvadigaLE charaNam  
+piLLAn thiruvadigaLE charaNam  
+nanjIyar thiruvadigaLE charaNam  
+nampiLLai thiruvadigaLE charaNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE charaNam  
+periyavAchchAn piLLai thiruvadigaLE charaNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE charaNam  
+jIyar thiruvadigaLE charaNam
 </details>
 </details>
 </details>

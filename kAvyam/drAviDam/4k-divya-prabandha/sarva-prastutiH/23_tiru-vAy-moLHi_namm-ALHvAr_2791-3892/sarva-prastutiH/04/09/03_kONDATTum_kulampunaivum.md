@@ -232,25 +232,24 @@ But leaving them all behind, life suddenly departs.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In third pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Even while entities are having high birth etc, I am unable to tolerate seeing their death; please accept me at your divine feet and engage me in your service so that I won’t have to meditate upon these sufferings”.
+In third pAsuram, AzhwAr says “Even while entities are having high birth etc, I am unable to tolerate seeing their death; please accept me at your divine feet and engage me in your service so that I won’t have to meditate upon these sufferings”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -287,84 +286,30 @@ While \[worldly people have\] glorious wealth, and due to having such wealth, ar
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *koNdAttum* – Previously one would be a nobody, but after acquiring
-  little bit of wealth, he would be known as “*mudhaliyAr*” (master).
-  [AzhwArs](http://acharyas.koyil.org/index.php/azhwars/) only glorify
-  as said in [thiruvAimozhi
-  3.7.1](https://divyaprabandham.koyil.org/index.php/2016/09/thiruvaimozhi-3-7-1-payilum-sudaroli/)
-  “*payilum thiruvadaiyAr*” (those who have the wealth of being together
-  with
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  eternally).
-- *kulam punaivum* – Once he acquired some wealth, others will praise
-  him as if he was born in a great family heritage.
-- *thamar* – For such people, their blood relatives would be others
-  \[not those who are interested in bhagavAn\]. Previously \[before
-  acquiring wealth\], those who considered identifying him to be a
-  relative as lowly, would now claim close relationship.
-- *uRRAr* – Previously those who said as in “It is not worthy to have a
-  relationship \[like marital engagement between sons/daughters\] with
-  him; it will be an insult for us” are now saying “It would be nice to
-  have some relationship with him” and are eagerly approaching him.
-- *vizhu nidhiyum …* – Just like dry leaves will accumulate without
-  anyone realising, he will acquire some great wealth; not knowing how
-  to spend such wealth, he will use that to attract a damsel towards him
-  without knowing what he is doing. She is explained as – *vaNdAr pUm
-  kuzhalAL*. Her \[hair’s\] freshness will be enjoyed by the beetles and
-  not him. He accepts at an \[old\] age when he is no longer fit to
-  enjoy her. \[But\] for
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), every
-  enjoyment is
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  only as said in thiruvAimozhi 5.1.8 “*sElEy kaNNiyarum perum selvamum
-  nan makkaLum mElAth thAy thandhaiyarum*” (beautiful fish-eyed girls,
-  great wealth, good children, praiseworthy parents).
-- *manai ozhiya* – To enjoy along with her, he will build with great
-  efforts, multi-storeyed building in his land.
-- *uyir mAydhal* – While all of these remain, and eagerly waiting to
-  enjoy her, he will suddenly die.
-- *kaNdu ARREn ulagiyaRkai* – I cannot tolerate such activities of the
-  world.
-- *kadal vaNNA* – There is a form which can be enjoyed which is
-  different from this worldly sufferings. Mercifully show your
-  invigorating form to eliminate the stress of meditating upon their
-  suffering.
-- *adiyEnaip paNdE pOl karudhAdhu* – Don’t consider about me in your
-  divine heart as seen before in thiruviruththam 1 “*poyn ninRa gyAnam*”
-  – there I only looked at the faults of myself in this samsAram
-  (material realm) and said “*inninRa nIrmai ini yAm uRAmai*” (I cannot
-  tolerate this lowly nature anymore). But now, I am saying this after
-  being fully engaged in bhagavath vishayam (matters related to
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)).
-  siRRAL koNdAr (a SrIvaishNava) said “emperumAn cannot remain
-  indifferent towards
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who keeps
-  repeating the same thing \[requesting to accept him in paramapadham\]
-  like a lizard which keeps making the same noise”. Alternative
-  explanation – Previously I requested to be freed from this samsAram
-  only seeing my own suffering and now I am requesting based on the
-  suffering of others.
-- *un* … – You should invite me at your divine feet and engage me in
-  kainkaryam. Even after reaching your divine feet, only if I am engaged
-  in kainkaryam, will I remain there without returning; this being the
-  case, you should engage me in eternal service.
-- *kUyp paNi koLLE* – Like saying “Give some food and engage in work”
-  \[[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
-  “invite me and engage me in kainkaryam”\].
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *koNdAttum* – Previously one would be a nobody, but after acquiring little bit of wealth, he would be known as “*mudhaliyAr*” (master). AzhwArs only glorify as said in thiruvAimozhi 3.7.1 “*payilum thiruvadaiyAr*” (those who have the wealth of being together with emperumAn eternally).
+- *kulam punaivum* – Once he acquired some wealth, others will praise him as if he was born in a great family heritage.
+- *thamar* – For such people, their blood relatives would be others \[not those who are interested in bhagavAn\]. Previously \[before acquiring wealth\], those who considered identifying him to be a relative as lowly, would now claim close relationship.
+- *uRRAr* – Previously those who said as in “It is not worthy to have a relationship \[like marital engagement between sons/daughters\] with him; it will be an insult for us” are now saying “It would be nice to have some relationship with him” and are eagerly approaching him.
+- *vizhu nidhiyum …* – Just like dry leaves will accumulate without anyone realising, he will acquire some great wealth; not knowing how to spend such wealth, he will use that to attract a damsel towards him without knowing what he is doing. She is explained as – *vaNdAr pUm kuzhalAL*. Her \[hair’s\] freshness will be enjoyed by the beetles and not him. He accepts at an \[old\] age when he is no longer fit to enjoy her. \[But\] for AzhwAr, every enjoyment is emperumAn only as said in thiruvAimozhi 5.1.8 “*sElEy kaNNiyarum perum selvamum nan makkaLum mElAth thAy thandhaiyarum*” (beautiful fish-eyed girls, great wealth, good children, praiseworthy parents).
+- *manai ozhiya* – To enjoy along with her, he will build with great efforts, multi-storeyed building in his land.
+- *uyir mAydhal* – While all of these remain, and eagerly waiting to enjoy her, he will suddenly die.
+- *kaNdu ARREn ulagiyaRkai* – I cannot tolerate such activities of the world.
+- *kadal vaNNA* – There is a form which can be enjoyed which is different from this worldly sufferings. Mercifully show your invigorating form to eliminate the stress of meditating upon their suffering.
+- *adiyEnaip paNdE pOl karudhAdhu* – Don’t consider about me in your divine heart as seen before in thiruviruththam 1 “*poyn ninRa gyAnam*” – there I only looked at the faults of myself in this samsAram (material realm) and said “*inninRa nIrmai ini yAm uRAmai*” (I cannot tolerate this lowly nature anymore). But now, I am saying this after being fully engaged in bhagavath vishayam (matters related to emperumAn). siRRAL koNdAr (a SrIvaishNava) said “emperumAn cannot remain indifferent towards AzhwAr who keeps repeating the same thing \[requesting to accept him in paramapadham\] like a lizard which keeps making the same noise”. Alternative explanation – Previously I requested to be freed from this samsAram only seeing my own suffering and now I am requesting based on the suffering of others.
+- *un* … – You should invite me at your divine feet and engage me in kainkaryam. Even after reaching your divine feet, only if I am engaged in kainkaryam, will I remain there without returning; this being the case, you should engage me in eternal service.
+- *kUyp paNi koLLE* – Like saying “Give some food and engage in work” \[AzhwAr is saying “invite me and engage me in kainkaryam”\].
 </details>
 </details>
 </details>

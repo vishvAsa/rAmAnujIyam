@@ -309,25 +309,24 @@ The truthfulness, claimed for the Sanskrit Vedas, equally holds good, in respect
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the end – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who recite this decad will have the ubhaya vibhUthi (spiritual realm and material realm) of ISvara, under their disposal”.
+In the end – AzhwAr says “Those who recite this decad will have the ubhaya vibhUthi (spiritual realm and material realm) of ISvara, under their disposal”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -343,9 +342,9 @@ thAmarai – having lotus flower
 pazhanam – having water bodies  
 then – in south direction  
 nal – praiseworthy  
-kurugUr – leader of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org)  
-satakOpan – [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s  
-poy il – without any falsehood (in his love towards [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/))  
+kurugUr – leader of AzhwArthirunagari  
+satakOpan – nammAzhwAr‘s  
+poy il – without any falsehood (in his love towards emperumAn)  
 pAdal – sung  
 AyiraththuL – in the thousand pAsurams  
 ivai paththum – this decad  
@@ -360,79 +359,41 @@ ALvar – will rule over (under their control).
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), the leader of praiseworthy [AzhwArthirunagari](http://azhwarthirunagari.koyil.org) which is located in south direction with water bodies having reddish lotus flowers, established that there is no other means for uplifting and among the thousand pAsurams, sang this decad without any falsehood, on the most enjoyable divine feet of krishNa; those who can recite this decad (along with meditating upon its meanings), will firmly remain for a long time in this world in a distinguished manner and will rule over this world and paramapadham too.
+nammAzhwAr, the leader of praiseworthy AzhwArthirunagari which is located in south direction with water bodies having reddish lotus flowers, established that there is no other means for uplifting and among the thousand pAsurams, sang this decad without any falsehood, on the most enjoyable divine feet of krishNa; those who can recite this decad (along with meditating upon its meanings), will firmly remain for a long time in this world in a distinguished manner and will rule over this world and paramapadham too.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-*poyyil pAdal* – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “The manner in which [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) united with me with unlimited desire and with such pleasant interactions between us, is all true”.
+*poyyil pAdal* – AzhwAr says “The manner in which emperumAn united with me with unlimited desire and with such pleasant interactions between us, is all true”.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *uyvu upAyam maRRinmai thERi* – AzhwAr did not speak about emperumAn‘s praNayithvam (love) thinking that he can fully speak about it; he spoke about it knowing that he has no other means than speaking about it to sustain himself.
+- *kaNNan oL kazhalgaL mEl* – At the lotus feet of krishNa who incarnated to manifest such great love.
+- *seyya* … – As AzhwAr sustained himself by meditating upon his praNayithva, the town (AzhwArthirunagari) too flourished as said in SrI rAmAyaNam yudhdha kANdam 127.17 “*akAla palinO vrukshA:*” (let the trees blossom even during non-season). Mercifully sung by nammAzhwAr of praiseworthy AzhwArthirunagari of the southern direction, which is having water bodies with reddish lotus flowers.
+- *poyyil pAdal* … – there is no falsehood in the whole thiruvAimozhi as said in SrI rAmAyaNam bAla kANdam 2.37 “*na thE vAk anruthA kAvyE kAchith athra bhavishyathi*” (brahmA tells vAlmIkI – Your words in this epic will never be false); Alternative explanation – the decad highlights that there is no falsehood in the praNayithva (love) of emperumAn, who is avAptha samasthakAma (one without any unfulfilled desires) and sarvESvara (lord of all), as he eagerly descended and united with AzhwAr, who was a nithyasamsAri (bound soul, before), making AzhwAr’s sustenance as a means of his enjoyment. When it is said as “*poyyillAdha Ayiram*” (the thousand pAsurams without falsehood), it includes this decad too.
+- *vaiyam manni* … – In this world, like emperumAnAr who lived a long/complete life with SrIvaishNavaSrI (wealth of kainkaryam, gyAnam, bhakthi, vairAgyam etc).
+- *viNNum ALvar maNNUdE* – While being in this world itself, they will rule over paramapadham; not only when they go to parampadham as said in thiruvAimozhi 10.9.6 “*ANmingaL vAnagam AzhiyAn thamar*” (Oh servants of the one who is holding sudharSana chakra! you rule over the heavenly abodes), but while being right here, they will rule over there.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+While explaining “*vaiyam manni vIRRirundhu*” everytime, nanjIyar would say “Unlike us who were like those who lost the food which was so close to their mouth, those who recite this decad will remain in this world with SrIvaishNavaSrI, manifesting their distinction as said in thiruvAimozhi 10.6.2 ‘*nAttArOdiyalvozhinhu*‘ (cutting off ties from worldly people)”. He lost \[his AchArya\] bhattar at a very young age \[which is why he said “Unlike us who were like those who lost the food which was so close to their mouth”\].
 
-- *uyvu upAyam maRRinmai thERi* –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) did not
-  speak about
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  praNayithvam (love) thinking that he can fully speak about it; he
-  spoke about it knowing that he has no other means than speaking about
-  it to sustain himself.
-- *kaNNan oL kazhalgaL mEl* – At the lotus feet of krishNa who
-  incarnated to manifest such great love.
-- *seyya* … – As
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) sustained
-  himself by meditating upon his praNayithva, the town
-  (AzhwArthirunagari) too flourished as said in SrI rAmAyaNam yudhdha
-  kANdam 127.17 “*akAla palinO vrukshA:*” (let the trees blossom even
-  during non-season). Mercifully sung by
-  [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) of
-  praiseworthy [AzhwArthirunagari](http://azhwarthirunagari.koyil.org)
-  of the southern direction, which is having water bodies with reddish
-  lotus flowers.
-- *poyyil pAdal* … – there is no falsehood in the whole thiruvAimozhi as
-  said in SrI rAmAyaNam bAla kANdam 2.37 “*na thE vAk anruthA kAvyE
-  kAchith athra bhavishyathi*” (brahmA tells vAlmIkI – Your words in
-  this epic will never be false); Alternative explanation – the decad
-  highlights that there is no falsehood in the praNayithva (love) of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), who
-  is avAptha samasthakAma (one without any unfulfilled desires) and
-  [sarvESvara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  (lord of all), as he eagerly descended and united with
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), who was a
-  nithyasamsAri (bound soul, before), making AzhwAr’s sustenance as a
-  means of his enjoyment. When it is said as “*poyyillAdha Ayiram*” (the
-  thousand pAsurams without falsehood), it includes this decad too.
-- *vaiyam manni* … – In this world, like
-  [emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) who
-  lived a long/complete life with SrIvaishNavaSrI (wealth of kainkaryam,
-  gyAnam, bhakthi, vairAgyam etc).
-- *viNNum ALvar maNNUdE* – While being in this world itself, they will
-  rule over paramapadham; not only when they go to parampadham as said
-  in thiruvAimozhi 10.9.6 “*ANmingaL vAnagam AzhiyAn thamar*” (Oh
-  servants of the one who is holding sudharSana chakra! you rule over
-  the heavenly abodes), but while being right here, they will rule over
-  there.
-
-While explaining “*vaiyam manni vIRRirundhu*” everytime, [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) would say “Unlike us who were like those who lost the food which was so close to their mouth, those who recite this decad will remain in this world with SrIvaishNavaSrI, manifesting their distinction as said in thiruvAimozhi 10.6.2 ‘*nAttArOdiyalvozhinhu*‘ (cutting off ties from worldly people)”. He lost \[his AchArya\] [bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/) at a very young age \[which is why he said “Unlike us who were like those who lost the food which was so close to their mouth”\].
-
-[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thiruvadigaLE SaraNam  
-[emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) thiruvadigaLE SaraNam  
-[piLLAn](http://acharyas.koyil.org/index.php/pillan/) thiruvadigaLE SaraNam  
-[nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) thiruvadigaLE SaraNam  
-[nampiLLai](http://acharyas.koyil.org/index.php/nampillai/) thiruvadigaLE SaraNam  
-[vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/) thiruvadigaLE SaraNam  
-[periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/) thiruvadigaLE SaraNam  
-[vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/) thiruvadigaLE SaraNam  
-[jIyar](http://acharyas.koyil.org/index.php/mamunigal/) thiruvadigaLE SaraNam
+AzhwAr thiruvadigaLE SaraNam  
+emperumAnAr thiruvadigaLE SaraNam  
+piLLAn thiruvadigaLE SaraNam  
+nanjIyar thiruvadigaLE SaraNam  
+nampiLLai thiruvadigaLE SaraNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE SaraNam  
+periyavAchchAn piLLai thiruvadigaLE SaraNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam  
+jIyar thiruvadigaLE SaraNam
 </details>
 </details>
 </details>

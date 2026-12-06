@@ -212,25 +212,24 @@ It may be recalled that, in the end song of VI-8 also, the benefit accrued by di
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Whosoever understands the goodness in this decad, will not be able to sustain”.
+In the end, AzhwAr says “Whosoever understands the goodness in this decad, will not be able to sustain”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -240,11 +239,11 @@ engum thazhaiththa – spread everywhere
 than pugazh – his glorious qualities  
 pal Uzhikku – forever  
 Eththa – to praise  
-thanakku – for [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)  
+thanakku – for AzhwAr  
 aruL seydha – showered infinite grace  
 mAyanai – amazing lord  
 then – organised  
-kurugUr – leader of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org)  
+kurugUr – leader of AzhwArthirunagari  
 satakOpan sol – mercifully spoken by AzhwAr  
 AyiraththuL – among thousand pAsurams  
 ivai onbadhOdu onRukku – for the first nine pAsurams filled with one level of sorrow and the tenth pAsuram which is filled with greater level of sorrow  
@@ -254,64 +253,30 @@ urugum – will become fluid due to the love.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), the leader of AzhwArthirunagari, was showered with the amazing lord’s infinite grace, to praise forever, his glorious qualities which are spread everywhere causing joy; the three worlds will become fluid due to the love in this decad, among the thousand pAsurams, where the first nine pAsurams are filled with one level of sorrow and the tenth pAsuram is filled with greater level of sorrow.
+AzhwAr, the leader of AzhwArthirunagari, was showered with the amazing lord’s infinite grace, to praise forever, his glorious qualities which are spread everywhere causing joy; the three worlds will become fluid due to the love in this decad, among the thousand pAsurams, where the first nine pAsurams are filled with one level of sorrow and the tenth pAsuram is filled with greater level of sorrow.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *inbam thalaippeydhu engum thazhaiththa* – *engum thazhaiththa inbam
-  thalaippeydhu* – Having unlimited love which is spread all over the
-  world.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *inbam thalaippeydhu engum thazhaiththa* – *engum thazhaiththa inbam thalaippeydhu* – Having unlimited love which is spread all over the world.
 - *pal Uzhikkuth than pugazh Eththa* – To praise his qualities forever.
-- *thanakku aruL seydha* – For
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who was one
-  among the samsAris \[worldly people\], bestowing “*mayarvaRa
-  madhinalam*” (blemishless knowledge and devotion).
-- *mAyanai* – The amazing lord who specially blessed only me among all
-  of the samsAris.
-- *inbam thalaippeydhu engum thazhaiththa – than pugazh Eththa – pal
-  Uzhikku – thanakkaruL seydha mAyanai –* Alternative explanation – He
-  made me enjoy forever his auspicious qualities which are spread
-  everywhere and which give infinite joy to those who enjoy them. It is
-  said that [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
-  sustained himself with this “*than pugazh Eththa thanakkaruL seydha*”
-  only. AzhwAr considered the experience of nithyasUris and his own
-  similarity with them in attaining the goal, and became anguished; but
-  looking at samsAris who have lost this opportunity forever, he
-  consoled himself saying “even this anguish is as good as the ultimate
-  result”. As [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
-  speaks about himself in third person as in “*satakOpan sol*“, he could
-  address himself as “*thanakku aruL seydha*”
-  ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  who blessed AzhwAr) \[instead of *enakku aruL seydha*\]; this is
-  similar to what is said \[by vAlmIki bhagavAn himself\] in SrI
-  rAmAyaNam “*vAlmIki bhagavAn rishi:*” (Sage vAlmIki bhagavAn).
-- *onbadhOdu onRukkum* – This decad where the first nine pAsurams which
-  are considered to be filled with sorrow, appear to be filled with joy
-  in comparison to the tenth pAsuram which is filled with great sorrow.
-  In the first nine pAsurams,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) felt great
-  anguish while being alive, due to being reminded by the entities which
-  are similar to
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/);
-  but in the tenth pAsuram, he lost all interest in living itself.
-- *mU ulagum urugumE* – No one will be able to sustain. After AzhwAr
-  said “this world should not be destroyed hearing my cry”, the
-  residents of this world ended up breaking down \[seeing his anguish\].
+- *thanakku aruL seydha* – For AzhwAr who was one among the samsAris \[worldly people\], bestowing “*mayarvaRa madhinalam*” (blemishless knowledge and devotion).
+- *mAyanai* – The amazing lord who specially blessed only me among all of the samsAris.
+- *inbam thalaippeydhu engum thazhaiththa – than pugazh Eththa – pal Uzhikku – thanakkaruL seydha mAyanai –* Alternative explanation – He made me enjoy forever his auspicious qualities which are spread everywhere and which give infinite joy to those who enjoy them. It is said that AzhwAr sustained himself with this “*than pugazh Eththa thanakkaruL seydha*” only. AzhwAr considered the experience of nithyasUris and his own similarity with them in attaining the goal, and became anguished; but looking at samsAris who have lost this opportunity forever, he consoled himself saying “even this anguish is as good as the ultimate result”. As AzhwAr speaks about himself in third person as in “*satakOpan sol*“, he could address himself as “*thanakku aruL seydha*” (emperumAn who blessed AzhwAr) \[instead of *enakku aruL seydha*\]; this is similar to what is said \[by vAlmIki bhagavAn himself\] in SrI rAmAyaNam “*vAlmIki bhagavAn rishi:*” (Sage vAlmIki bhagavAn).
+- *onbadhOdu onRukkum* – This decad where the first nine pAsurams which are considered to be filled with sorrow, appear to be filled with joy in comparison to the tenth pAsuram which is filled with great sorrow. In the first nine pAsurams, AzhwAr felt great anguish while being alive, due to being reminded by the entities which are similar to emperumAn; but in the tenth pAsuram, he lost all interest in living itself.
+- *mU ulagum urugumE* – No one will be able to sustain. After AzhwAr said “this world should not be destroyed hearing my cry”, the residents of this world ended up breaking down \[seeing his anguish\].
 </details>
 </details>
 </details>

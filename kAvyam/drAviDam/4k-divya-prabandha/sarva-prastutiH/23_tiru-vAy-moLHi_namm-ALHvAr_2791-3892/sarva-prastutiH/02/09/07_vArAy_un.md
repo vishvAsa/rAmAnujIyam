@@ -187,25 +187,24 @@ The Āḻvār feels that, having whetted his God-thirst and God-hunger, it was b
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the seventh pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) tells [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) out of overflowing affection “you should come here to engage me in your service at all times”.
+In the seventh pAsuram – AzhwAr tells emperumAn out of overflowing affection “you should come here to engage me in your service at all times”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is sorrowfully desiring for external experience \[with [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)\] after not being fulfilled with the internal experience.
+Subsequently, AzhwAr is sorrowfully desiring for external experience \[with bhagavAn\] after not being fulfilled with the internal experience.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-In the seventh pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), feeling sad for not seeing [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s arrival even after calling out for him (“*vArAy*“), again out of affection says “You come so that I can reach you”.
+In the seventh pAsuram – AzhwAr, feeling sad for not seeing emperumAn‘s arrival even after calling out for him (“*vArAy*“), again out of affection says “You come so that I can reach you”.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -238,41 +237,21 @@ After my not feeling satisfied while placing (the apt)  you in my heart eternal
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *vArAy … thArAdhAy!* – Oh one who is not blessing me the opportunity
-  to reach your unlimitedly enjoyable exalted feet and stay there
-  without ever returning \[to previous state\]! Due to feeling upset for
-  the non-arrival of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
-  “*thArAdhAy*” (one who is not giving the opportunity) as emperumAn’s
-  identity. AzhwAr is establishing his desire (that is, reaching
-  emperumAn’s lotus feet) using a round-about way. If he is not planning
-  to give that opportunity, at least he can remove the desire from my
-  heart. My heart is thinking about this as it happens during *periya
-  thirunAL* \[adhyayana uthsavam or panguni uthsavam – where there used
-  to be 24 hour activities at SrIrangam; AzhwAr’s heart is also longing
-  for this throughout the day without any break\].
-- *unnai ennuL vaippil enRum* *ArAdhAy* – Oh
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)!
-  you are so enjoyable and I am unable to bear the thought of not having
-  external experience with you; how can I be satisfied just with
-  internal experience with you being in my heart?
-- *enakku enRum ekkAlE* – For me on all days and in all situations,
-  “*vArAy*” – please come.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vArAy … thArAdhAy!* – Oh one who is not blessing me the opportunity to reach your unlimitedly enjoyable exalted feet and stay there without ever returning \[to previous state\]! Due to feeling upset for the non-arrival of emperumAn, AzhwAr is saying “*thArAdhAy*” (one who is not giving the opportunity) as emperumAn’s identity. AzhwAr is establishing his desire (that is, reaching emperumAn’s lotus feet) using a round-about way. If he is not planning to give that opportunity, at least he can remove the desire from my heart. My heart is thinking about this as it happens during *periya thirunAL* \[adhyayana uthsavam or panguni uthsavam – where there used to be 24 hour activities at SrIrangam; AzhwAr’s heart is also longing for this throughout the day without any break\].
+- *unnai ennuL vaippil enRum* *ArAdhAy* – Oh emperumAn! you are so enjoyable and I am unable to bear the thought of not having external experience with you; how can I be satisfied just with internal experience with you being in my heart?
+- *enakku enRum ekkAlE* – For me on all days and in all situations, “*vArAy*” – please come.
 </details>
 </details>
 </details>

@@ -226,25 +226,24 @@ To do with her, I, the incurable sinner, know nothing.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In fifth pAsuram – [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says “I do not know when my daughter’s suffering will come to an end”.
+In fifth pAsuram – parAnkuSa nAyaki‘s mother says “I do not know when my daughter’s suffering will come to an end”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
 Subsequently, the mother says “My daughter thinks about his actions of protection \[for others\], sees calves and a serpent and says ‘these \[calves\] are the ones he protected and this \[serpent\] is his bed while he protects'”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -259,7 +258,7 @@ ennum – says;
 pOm – moving  
 iLam nAgaththin – young serpent  
 pin – behind  
-pOy – going (thinking that “wherever it goes, we can see [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) there”)  
+pOy – going (thinking that “wherever it goes, we can see emperumAn there”)  
 avan kidakkai – the bed where he rests  
 Idhu – this  
 ennum – says;  
@@ -279,80 +278,37 @@ aRiyEn – I don’t know
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-My daughter, embracing the young \[but\] big calves says “these cows were herded by gOvindha”; going behind the young serpent which is moving, she says “this is the bed where he rests”; tender-natured creeper like [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) who is born to me, having sins which are difficult to exhaust by experiencing the results, is driven mad by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is having amazing qualities and activities; I don’t know up to what extent his dramas will go on!
+My daughter, embracing the young \[but\] big calves says “these cows were herded by gOvindha”; going behind the young serpent which is moving, she says “this is the bed where he rests”; tender-natured creeper like parAnkuSa nAyaki who is born to me, having sins which are difficult to exhaust by experiencing the results, is driven mad by emperumAn who is having amazing qualities and activities; I don’t know up to what extent his dramas will go on!
 
 It is implied that if she gets killed by being bitten by the snake, he along with his worlds will also be finished. “*vAn kanRai*” is also recited as “*AN kanRai*” (male calves).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *kOmaLa vAn kanRaip pulgi* – By age they are young, but physically
-  they are well built – embracing such calves; calves which are shining
-  in a distinguished manner like a ruby – embracing such calves; kOmaLa
-  indicates mANikka (ruby) and youthfulness. Thus, embracing such
-  attractive and tender calves. Their age matches krishNa’s age; for
-  those who reached him, they get sAmyApaththi (equality) \[since the
-  calves took shelter of krishNa, they too became like him\].
-- *gOvindhan mEyththana ennum* – Crowned for protecting the calves with
-  great desire as said in SrIvishNu purANam 5.17.19
-  “*vathsamadhyagathambAlam*” (krishNa who is amidst the calves and
-  looking youthful) and in thirunedunthANdagam 16 “*kanRu mEyththu
-  inidhuguandha kALAy*” (the bull like krishNa who lovingly herded the
-  calves). Their well-nourished state is physically visible indicating
-  that they were lovingly cared by the apt-lord. When she embraces the
-  calf’s neck, it will jump and run – she will say “the calf is as
-  active and youthful as krishNa”.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kOmaLa vAn kanRaip pulgi* – By age they are young, but physically they are well built – embracing such calves; calves which are shining in a distinguished manner like a ruby – embracing such calves; kOmaLa indicates mANikka (ruby) and youthfulness. Thus, embracing such attractive and tender calves. Their age matches krishNa’s age; for those who reached him, they get sAmyApaththi (equality) \[since the calves took shelter of krishNa, they too became like him\].
+- *gOvindhan mEyththana ennum* – Crowned for protecting the calves with great desire as said in SrIvishNu purANam 5.17.19 “*vathsamadhyagathambAlam*” (krishNa who is amidst the calves and looking youthful) and in thirunedunthANdagam 16 “*kanRu mEyththu inidhuguandha kALAy*” (the bull like krishNa who lovingly herded the calves). Their well-nourished state is physically visible indicating that they were lovingly cared by the apt-lord. When she embraces the calf’s neck, it will jump and run – she will say “the calf is as active and youthful as krishNa”.
 
 At that time, a serpent goes by; she starts following it. That is the bhOga prAvaNayam (bhOga means enjoyment and serpent; desire for enjoyment, desire for serpent) for her.
 
-- *iLa nAgam* – mukthAthmAs will always remain 25 years old, due to
-  constant engagement with
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/);
-  she considers that youthful state to be present in the serpent too. Is
-  she thinking properly to embrace the calves and go behind serpent?
-  since the calves remain in one place, she embraces them and since the
-  serpent keeps moving, she chases it. Since she thinks “wherever it
-  goes, he will come there”, she went behind it. He is known to be
-  paramabhOgi (most enjoyable; the supreme person on the serpent).
-- *avan kidakkai Idhu ennum* – It will go inside ant-hill, its resting
-  place; she will keep looking at that ant-hill, in order to see him
-  when he comes there.
-- *Am aLavu onRum aRiyEn* – Is the world going to end? I don’t know; she
-  is not withdrawing realizing it to be a serpent; what will happen now?
-  For the divine mother, it appears that her daughter is residing with a
-  serpent \[which is very dangerous\]. If she dies,
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
-  who is the cause of whole universe, will also be gone; if the cause
-  \[[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)\]
-  is gone, the effect \[universe\] will also be gone.
-- *aru vinai AttiyEn peRRa* – My sins are the cause for her thoughts and
-  sufferings. Alternatively – it is explained as – my tender daughter
-  who is born to me due to my endless puNyas (virtues) as said in
-  thiruviruththam 37 “*nedungAlamum kaNNan nIL malarppAdham paravip
-  peRRa*” (acquired by worshipping krishNa’s big lotus feet for a long
-  time).
-- *peRRa* – Though she is born to her, she is beyond her reach/control
-  as she became completely belonging to
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
-  spiritual world.
-- *kOmaLa valliyai* – Not just any creeper, but very young creeper. She
-  is in a childish stage where she needs the support of bhagavAn.
-- *mAyOn* – One who is having amazing praNayithva (greatly loving) guNam
-  which can make one forget oneself on seeing him.
+- *iLa nAgam* – mukthAthmAs will always remain 25 years old, due to constant engagement with bhagavAn; she considers that youthful state to be present in the serpent too. Is she thinking properly to embrace the calves and go behind serpent? since the calves remain in one place, she embraces them and since the serpent keeps moving, she chases it. Since she thinks “wherever it goes, he will come there”, she went behind it. He is known to be paramabhOgi (most enjoyable; the supreme person on the serpent).
+- *avan kidakkai Idhu ennum* – It will go inside ant-hill, its resting place; she will keep looking at that ant-hill, in order to see him when he comes there.
+- *Am aLavu onRum aRiyEn* – Is the world going to end? I don’t know; she is not withdrawing realizing it to be a serpent; what will happen now? For the divine mother, it appears that her daughter is residing with a serpent \[which is very dangerous\]. If she dies, emperumAn, who is the cause of whole universe, will also be gone; if the cause \[bhagavAn\] is gone, the effect \[universe\] will also be gone.
+- *aru vinai AttiyEn peRRa* – My sins are the cause for her thoughts and sufferings. Alternatively – it is explained as – my tender daughter who is born to me due to my endless puNyas (virtues) as said in thiruviruththam 37 “*nedungAlamum kaNNan nIL malarppAdham paravip peRRa*” (acquired by worshipping krishNa’s big lotus feet for a long time).
+- *peRRa* – Though she is born to her, she is beyond her reach/control as she became completely belonging to bhagavAn‘s spiritual world.
+- *kOmaLa valliyai* – Not just any creeper, but very young creeper. She is in a childish stage where she needs the support of bhagavAn.
+- *mAyOn* – One who is having amazing praNayithva (greatly loving) guNam which can make one forget oneself on seeing him.
 - *mAl seydhu* – driving her mad.
 - *seyginRa kUththu* – dramas he plays.
 </details>

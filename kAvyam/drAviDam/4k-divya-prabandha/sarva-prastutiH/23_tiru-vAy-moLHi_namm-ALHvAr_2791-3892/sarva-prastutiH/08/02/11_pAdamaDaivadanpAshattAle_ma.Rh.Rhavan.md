@@ -214,25 +214,24 @@ And enjoy the best of all good things, here and abroad.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “those who are experts in this decad will be freed from all defects such as avidhyA, karma etc and be the chief in the material realm and the spiritual realm”.
+In the end, AzhwAr says “those who are experts in this decad will be freed from all defects such as avidhyA, karma etc and be the chief in the material realm and the spiritual realm”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -253,7 +252,7 @@ pugazh – having glories
 kaNNan than – krishNa’s  
 adimEl – on divine feet  
 vaN – having great generosity (of documenting his pure actions)  
-kurugUrch chatakOpan – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)  
+kurugUrch chatakOpan – AzhwAr  
 sonna – mercifully spoken by  
 thIdhu – defect (of speaking about other matters)  
 il – without having  
@@ -271,74 +270,38 @@ Adhum – any
 Or – one  
 thIdhu – defect  
 ilarAgi – without having  
-ingum – in this material realm (as said in “*thushyanthi cha ramanthi cha*“, being fully engaged in enjoying [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s qualities)  
+ingum – in this material realm (as said in “*thushyanthi cha ramanthi cha*“, being fully engaged in enjoying emperumAn‘s qualities)  
 angum – in the spiritual realm (as said in “*sOSnuthE sarvAn kAmAn*“, being fully satisfied in enjoying all aspects in relation to emperumAn and being present exclusively for him)  
 ellAm amaivArgaL thAmE – will become complete in all aspects.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-Due to the desire to reach the divine feet of krishNa, the greatly generous [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) directly gave up the strong desires towards other matters and mercifully spoke this unique decad among the unique, defect free, thousand pAsurams in andhAdhi type, on the divine feet of krishNa which are having defect free glories; those who can practice this decad with tune, will remain without any defect in this material realm and the spiritual realm, and become complete in all aspects.
+Due to the desire to reach the divine feet of krishNa, the greatly generous AzhwAr directly gave up the strong desires towards other matters and mercifully spoke this unique decad among the unique, defect free, thousand pAsurams in andhAdhi type, on the divine feet of krishNa which are having defect free glories; those who can practice this decad with tune, will remain without any defect in this material realm and the spiritual realm, and become complete in all aspects.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *pAdham* … – Due to the attachment towards reaching the divine feet,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) gave up
-  strong attachments towards other matters completely; this is what is
-  explained in this decad. He is not the one who gave all the
-  attachments first and then desired for the divine feet; as said in
-  mUnRAm thiruvandhAdhi 14 “*mARpAl manam suzhippa mangaiyar thOL
-  kaivittu*” (as one’s mind goes towards SrIman nArAyaNa, one will get
-  rid of the desire to embrace the shoulders of women”, due to
-  attachment towards his divine feet, he eliminated these incidental
-  worldly attachments.
-- *kOdhil pugazh* – The reason for the attachment towards his divine
-  feet is his auspicious qualities. Defect for qualities is to be such
-  that one can like them and other aspects as well
-  \[[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  qualities are such that when one likes them, one will not like
-  anything else\].
-- *kaNNan than adi mEl* – The most generous
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully
-  spoke on krishNa who has such auspicious qualities.
-- *thIdhu il* … – Defect for a prabandham is to speak about matters
-  other than bhagavAn. While SrI rAmAyaNam was meant to speak about SrI
-  rAma’s history, it ended up speaking about the birth of subrahmaNya,
-  narration of pushpaka vimAna etc; after saying mahAbhAratham to be
-  “*nArAyaNa kathAm imAm*” (this is the story of SrIman nArAyaNa), it
-  ended up narrating warfare strategies etc.
-- *Or AyiraththuL ivaiyum Or paththu isaiyodum vallAr* – Those who
-  joyfully recite this decad among the unique thousand pAsurams.
-- *Adhum Or thIdhu ilarAgi* – Defects such as avidhyA etc will be
-  removed. Though
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) did not have
-  any attachment towards worldly pleasures, he remained in this world to
-  complete this prabandham; for those who recite those prabandhams, even
-  such difficulty is not there.
-- *ingum angum ellAm amaivArgaL thAmE* – They will remain without any
-  defects in both this realm and spiritual realm. In this world, they
-  will remain content as said in mahAbhAratham “*krutha kruthyA
-  pradhIkshanthE*” (Having performed everything required of them, they
-  are eagerly awaiting yama, the deity of death); in paramapadham, they
-  will remain without any defect as said in SrI rAmAyaNam ayOdhyA kANdam
-  31.25 “*aham sarvam karishyAmi*” (I will serve you both in all ways).
-- *thAmE* – \[They need not depend on ISvara\] They will be the chief
-  for both material and spiritual realms.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pAdham* … – Due to the attachment towards reaching the divine feet, AzhwAr gave up strong attachments towards other matters completely; this is what is explained in this decad. He is not the one who gave all the attachments first and then desired for the divine feet; as said in mUnRAm thiruvandhAdhi 14 “*mARpAl manam suzhippa mangaiyar thOL kaivittu*” (as one’s mind goes towards SrIman nArAyaNa, one will get rid of the desire to embrace the shoulders of women”, due to attachment towards his divine feet, he eliminated these incidental worldly attachments.
+- *kOdhil pugazh* – The reason for the attachment towards his divine feet is his auspicious qualities. Defect for qualities is to be such that one can like them and other aspects as well \[emperumAn‘s qualities are such that when one likes them, one will not like anything else\].
+- *kaNNan than adi mEl* – The most generous AzhwAr mercifully spoke on krishNa who has such auspicious qualities.
+- *thIdhu il* … – Defect for a prabandham is to speak about matters other than bhagavAn. While SrI rAmAyaNam was meant to speak about SrI rAma’s history, it ended up speaking about the birth of subrahmaNya, narration of pushpaka vimAna etc; after saying mahAbhAratham to be “*nArAyaNa kathAm imAm*” (this is the story of SrIman nArAyaNa), it ended up narrating warfare strategies etc.
+- *Or AyiraththuL ivaiyum Or paththu isaiyodum vallAr* – Those who joyfully recite this decad among the unique thousand pAsurams.
+- *Adhum Or thIdhu ilarAgi* – Defects such as avidhyA etc will be removed. Though AzhwAr did not have any attachment towards worldly pleasures, he remained in this world to complete this prabandham; for those who recite those prabandhams, even such difficulty is not there.
+- *ingum angum ellAm amaivArgaL thAmE* – They will remain without any defects in both this realm and spiritual realm. In this world, they will remain content as said in mahAbhAratham “*krutha kruthyA pradhIkshanthE*” (Having performed everything required of them, they are eagerly awaiting yama, the deity of death); in paramapadham, they will remain without any defect as said in SrI rAmAyaNam ayOdhyA kANdam 31.25 “*aham sarvam karishyAmi*” (I will serve you both in all ways).
+- *thAmE* – \[They need not depend on ISvara\] They will be the chief for both material and spiritual realms.
 </details>
 </details>
 </details>

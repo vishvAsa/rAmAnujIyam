@@ -191,25 +191,24 @@ Your lotus and earth-born Spouses of peerless beauty press gently.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the tenth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You should either take me there or arrive here so that I can serve your most enjoyable divine feet”.
+In the tenth pAsuram, AzhwAr says “You should either take me there or arrive here so that I can serve your most enjoyable divine feet”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -257,69 +256,29 @@ Oh one who is mercifully resting in thiruppuLingudi, who is able to engage the w
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *kodu vinaip padaigaL vallaiyAy* – Just as fire rising out of water,
-  you become angry (very rarely) on those who show enmity towards you
-  even though they are subservient to you, and are capable of taking up
-  arms against them. He cannot destroy anyone \[due to his merciful
-  nature\]; he is of the nature to say as in SrI rAmAyaNam yudhdha
-  kANdam 18.19 “*yadhivA rAvaNasvayam*” (even if it is rAvaNa himself,
-  bring him). Building a bridge in the ocean, surrounding lankA,
-  subsequently sending angadhap perumAL as messenger of peace, and when
-  rAvaNa was caught, SrI rAma said in SrI rAmAyaNam yudhdha kANdam
-  59.144 “*gachchAnujAnAmi*” (Leave now and return tomorrow) and let him
-  escape. emperumAn waited thinking “would he become favourable now?”
-  When rAvaNa was firm on his thoughts and stood in front of emperumAn
-  as if saying “I want to be killed”, emperumAn killed him with tears in
-  his eyes. He only kills them due to their unfavourable acts and does
-  not kill them willingly.
-- *amarar …* – To eliminate the sorrows caused by asuras to dhEvas, he
-  will cause sorrows to the asuras.
-- *kadu vinai nanjE* – Oh one who is an irreversible poison which will
-  kill immediately!
-- *ennudai amudhE* – That same poison is nectar for
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/). This is
-  unlike the brackish water (amrutham) which was desired by dhEvas.
-- *kali vayal …* – To get this amrutham, we need not churn the ocean or
-  go to svargam; it is the nectar which is present in thiruppuLingudi.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kodu vinaip padaigaL vallaiyAy* – Just as fire rising out of water, you become angry (very rarely) on those who show enmity towards you even though they are subservient to you, and are capable of taking up arms against them. He cannot destroy anyone \[due to his merciful nature\]; he is of the nature to say as in SrI rAmAyaNam yudhdha kANdam 18.19 “*yadhivA rAvaNasvayam*” (even if it is rAvaNa himself, bring him). Building a bridge in the ocean, surrounding lankA, subsequently sending angadhap perumAL as messenger of peace, and when rAvaNa was caught, SrI rAma said in SrI rAmAyaNam yudhdha kANdam 59.144 “*gachchAnujAnAmi*” (Leave now and return tomorrow) and let him escape. emperumAn waited thinking “would he become favourable now?” When rAvaNa was firm on his thoughts and stood in front of emperumAn as if saying “I want to be killed”, emperumAn killed him with tears in his eyes. He only kills them due to their unfavourable acts and does not kill them willingly.
+- *amarar …* – To eliminate the sorrows caused by asuras to dhEvas, he will cause sorrows to the asuras.
+- *kadu vinai nanjE* – Oh one who is an irreversible poison which will kill immediately!
+- *ennudai amudhE* – That same poison is nectar for AzhwAr. This is unlike the brackish water (amrutham) which was desired by dhEvas.
+- *kali vayal …* – To get this amrutham, we need not churn the ocean or go to svargam; it is the nectar which is present in thiruppuLingudi.
 - *kali vayal* – having abundant fields
-- *vadivu iNai …* – There is no match for her form. Even bhagavAn is no
-  match for her; she is fully glorified in SrI rAmAyaNam sundhara kANdam
-  16.5 “*thanjEyam asithEkshaNA*” (one who is having beautiful dark eyes
-  and a good match for perumAL).
+- *vadivu iNai …* – There is no match for her form. Even bhagavAn is no match for her; she is fully glorified in SrI rAmAyaNam sundhara kANdam 16.5 “*thanjEyam asithEkshaNA*” (one who is having beautiful dark eyes and a good match for perumAL).
 - *maRRai nila magaL* – SrI bhUmip pirAtti who is equally glorious.
-- *pidikkum mel adiyai* – Even when they massage his divine feet, they
-  would do it carefully thinking “will they be hurt?” due to their
-  tender nature; such divine feet.
-- *kodu vinaiyEnum pidikka* – After [thiruvAimozhi
-  8.8](https://divyaprabandham.koyil.org/index.php/2019/04/thiruvaimozhi-8-8-kangal-sivandhu/)
-  “*kaNgaL sivandhu*“,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) would not
-  consider his lowliness \[since emperumAn highlights that AthmAs are
-  very dear to him\]. He is saying as in “*pAviyEn*” (My bad!) thinking
-  “They are present there, I have the right to serve, yet I am unable to
-  serve”.
-- *nI oru nAL kUvudhal varudhal seyyAyE* – You who are greatly enjoyable
-  and are present in thiruppuLingudi, to sustain us, should invite me
-  there or mercifully come here.
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) did not say
-  “varudhal” (you should come) first, since he did not want to disturb
-  his togetherness with pirAttis there. \[Even while giving it as second
-  choice\] Since they would not send him alone towards desirous persons,
-  AzhwAr is calling emperumAn, thinking that they will come together.
+- *pidikkum mel adiyai* – Even when they massage his divine feet, they would do it carefully thinking “will they be hurt?” due to their tender nature; such divine feet.
+- *kodu vinaiyEnum pidikka* – After thiruvAimozhi 8.8 “*kaNgaL sivandhu*“, AzhwAr would not consider his lowliness \[since emperumAn highlights that AthmAs are very dear to him\]. He is saying as in “*pAviyEn*” (My bad!) thinking “They are present there, I have the right to serve, yet I am unable to serve”.
+- *nI oru nAL kUvudhal varudhal seyyAyE* – You who are greatly enjoyable and are present in thiruppuLingudi, to sustain us, should invite me there or mercifully come here. AzhwAr did not say “varudhal” (you should come) first, since he did not want to disturb his togetherness with pirAttis there. \[Even while giving it as second choice\] Since they would not send him alone towards desirous persons, AzhwAr is calling emperumAn, thinking that they will come together.
 </details>
 </details>
 </details>

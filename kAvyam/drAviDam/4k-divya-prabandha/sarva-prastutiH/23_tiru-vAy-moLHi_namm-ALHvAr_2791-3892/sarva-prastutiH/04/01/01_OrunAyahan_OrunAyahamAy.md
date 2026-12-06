@@ -245,25 +245,24 @@ This decad is in propitiation of the Deity, known as ‘Veda Nārāyaṇa’, en
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In first pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Emperors will \[one day\] lose their kingdom and miserably live by begging. This being the case,  approach the divine feet of thirunArAyaNan (SrIman nArAyaNan) who is eternally wealthy, and be uplifted”.
+In first pAsuram – AzhwAr says “Emperors will \[one day\] lose their kingdom and miserably live by begging. This being the case,  approach the divine feet of thirunArAyaNan (SrIman nArAyaNan) who is eternally wealthy, and be uplifted”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction. SrI rAmAyaNam yudhdha kANdam – maNdOdhari’s words “*SrIvathsavakshAnithyaSrI:*” (the eternally wealthy lord with SrIvathsa mole in his chest) is quoted to highlight [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s eternal wealth.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction. SrI rAmAyaNam yudhdha kANdam – maNdOdhari’s words “*SrIvathsavakshAnithyaSrI:*” (the eternally wealthy lord with SrIvathsa mole in his chest) is quoted to highlight emperumAn‘s eternal wealth.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -304,145 +303,55 @@ Those emperors who are conducting supremely independent empire, fitting firmly i
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *oru nAyagamAy* – humans who hold on to impermanent wealth and burst
-  like bubbles; these kings, like pauNdraka vAsudhEva (who imitated
-  krishNa, to be killed by krishNa in the end) –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
-  “*oru nAyagamAy*“, as they think their wealth is similar to
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  wealth as said in nArAyaNa sUktham “*pathim viSvasya*” (the lord of
-  the entire creation); being singular emperor.
-- *Oda* – How long this \[ruling\] goes on? for a very lengthy period of
-  time. As said in “60000 years, 70000 years”.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *oru nAyagamAy* – humans who hold on to impermanent wealth and burst like bubbles; these kings, like pauNdraka vAsudhEva (who imitated krishNa, to be killed by krishNa in the end) – AzhwAr is saying “*oru nAyagamAy*“, as they think their wealth is similar to emperumAn‘s wealth as said in nArAyaNa sUktham “*pathim viSvasya*” (the lord of the entire creation); being singular emperor.
+- *Oda* – How long this \[ruling\] goes on? for a very lengthy period of time. As said in “60000 years, 70000 years”.
 
 What is being ruled?
 
-- *ulagu* – the whole earth which is surrounded by the ocean. As said in
-  SrIvishNu purANam 4.2.65 “*mAndhAthu: kshEthramuchyathE*” (mAndhAthA’s
-  kingdom spreads from where the sun rises to where it sets); they would
-  rule it effortlessly like managing a small field.
+- *ulagu* – the whole earth which is surrounded by the ocean. As said in SrIvishNu purANam 4.2.65 “*mAndhAthu: kshEthramuchyathE*” (mAndhAthA’s kingdom spreads from where the sun rises to where it sets); they would rule it effortlessly like managing a small field.
 - *udan ANdavar* – Two explanations:
-  - Those who ruled the earth fully having no place outside their
-    regime.
-  - Those who ruled with authority over every single person as in the
-    case of kArthavIryArjuna who would at once appear with his bow and
-    arrow in front of those who think to engage in sinful activities
-    (even before they set out to performing such activities) as said in
-    raghu vamSam 6 “*akArya chinthA sama kAlam Eva prAthurbhavamS
-    chApadhara: purasthAth*“.
+  - Those who ruled the earth fully having no place outside their regime.
+  - Those who ruled with authority over every single person as in the case of kArthavIryArjuna who would at once appear with his bow and arrow in front of those who think to engage in sinful activities (even before they set out to performing such activities) as said in raghu vamSam 6 “*akArya chinthA sama kAlam Eva prAthurbhavamS chApadhara: purasthAth*“.
 
-What will such independent emperors, who ruled the world for too long,
- do? [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says they will suffer after losing their kingdoms as said in “*rAjyam nAma mahA vyAdhi rachikithsyO vinASana: \| bhrAtharam vAsuthamvApithyajanthi bhUmipA: \|\|*” (kingdom is an uncurable and disaster-causing disease; don’t people even give up brothers and sons for the sake of kingdom?).
+What will such independent emperors, who ruled the world for too long, do? AzhwAr says they will suffer after losing their kingdoms as said in “*rAjyam nAma mahA vyAdhi rachikithsyO vinASana: \| bhrAtharam vAsuthamvApithyajanthi bhUmipA: \|\|*” (kingdom is an uncurable and disaster-causing disease; don’t people even give up brothers and sons for the sake of kingdom?).
 
-- *karu nAy kavarndha kAlar* – After living a royal life for a very long
-  time, one would not tolerate hunger \[while living a simple life,
-  after losing the kingdom\] and say “let me fast today”; with great
-  desire to live, he would set out to beg; but since he lived a royal
-  life, out of shame, he will not go in the day time; he would instead
-  go in the dark night and in dark areas; black dogs would be present in
-  some places like a collection of darkness; not seeing them, he will
-  step into their mouth; they will bite.
-- *karu nAy* – karu indicates anger – angry dog; karu also means
-  pregnant/nursing mother; since its a dog which gave birth to pups, it
-  is protecting them and when it sees people nearby, it will chase and
-  bite those who come near by.
-- *kAlar* – they were previously identified as “those who are wearing
-  anklets of bravery”; now they are identified as “those whose legs are
-  bitten by dog”.
-- *sidhaigiya pAnaiyar* – Searching everywhere, they will only find a
-  useless broken pot. Previously they ate in a golden pot, but now their
-  state is such that they can not even find a new earthen pot. That too,
-  when some one gives some alms, that will fall through the holes in the
-  pot.
-- *peru nAdu kANa* – Previously, everyone will bring offerings to them
-  and wait at their entrance for 6 months, 1 year and so on, unable to
-  gain entry; in contrast, now everyone can see them. Another
-  explanation – since they lived a royal life previously and then became
-  poor, everyone will come to see their transformation.
+- *karu nAy kavarndha kAlar* – After living a royal life for a very long time, one would not tolerate hunger \[while living a simple life, after losing the kingdom\] and say “let me fast today”; with great desire to live, he would set out to beg; but since he lived a royal life, out of shame, he will not go in the day time; he would instead go in the dark night and in dark areas; black dogs would be present in some places like a collection of darkness; not seeing them, he will step into their mouth; they will bite.
+- *karu nAy* – karu indicates anger – angry dog; karu also means pregnant/nursing mother; since its a dog which gave birth to pups, it is protecting them and when it sees people nearby, it will chase and bite those who come near by.
+- *kAlar* – they were previously identified as “those who are wearing anklets of bravery”; now they are identified as “those whose legs are bitten by dog”.
+- *sidhaigiya pAnaiyar* – Searching everywhere, they will only find a useless broken pot. Previously they ate in a golden pot, but now their state is such that they can not even find a new earthen pot. That too, when some one gives some alms, that will fall through the holes in the pot.
+- *peru nAdu kANa* – Previously, everyone will bring offerings to them and wait at their entrance for 6 months, 1 year and so on, unable to gain entry; in contrast, now everyone can see them. Another explanation – since they lived a royal life previously and then became poor, everyone will come to see their transformation.
 
 Does this transformation happen in a subsequent birth?
 
 - *immaiyilE* – in the same birth where they lived a royal life before.
-- *pichchai* – Previously they would give smaller kingdoms to other
-  regional kings; now all they expect is little bit of alms.
-- *thAm koLvar* – Previously, when regional kings bring them gifts, they
-  will collect those gifts through their representatives, since it hurts
-  their ego to accept from certain people; now, they accept themselves
-  without seeing who is giving.
+- *pichchai* – Previously they would give smaller kingdoms to other regional kings; now all they expect is little bit of alms.
+- *thAm koLvar* – Previously, when regional kings bring them gifts, they will collect those gifts through their representatives, since it hurts their ego to accept from certain people; now, they accept themselves without seeing who is giving.
 
 This being the worth of worldly kingdoms,
 
-- *thirunAraNan thAL* – periya thirumozhi 6.9.1 “*idar keduththa
-  thiruvALan iNaiyadi*” (the divine feet of SrIman nArAyaNan who removed
-  the sorrows of rudhra). Approach the divine feet of SrIman nArAyaNan
-  and be uplifted. mathsya purANam “*thathra nArAyaNa SrImAn mayA
-  bhikshAm prayAchitha:*” (rudhra says – I begged that SrIman nArAyaNan
-  for alms). Other than emperumAn, there is no other refuge for those
-  who beg with a pot (shell/skull) in their hand; periya thirumozhi
-  3.4.2 “*OttUNozhiththa*“van (one who eliminated the need to beg with
-  pot/shell).
-- *thAL* – When bharathAzhwAn was asked “when will you be relieved of
-  internal agony?”, he replied as in SrI rAmAyaNam ayOdhyA kANdam 98.8
-  “*yAvanna charaNau bhrAthu: pArthivavyanjanAnvidhau SirasA
-  dhArayishyAmi…*” (Until I behold the divine feet of my brother SrI
-  rAma who has all qualities of being a king, I will not have peace),
-  “When perumAL is crowned with suitable throne for him \[being the
-  lord\], and I being crowned with suitable throne for me \[being the
-  servitor\], my distress will be removed” – such divine feet. This is
-  explained in perumAL thirumozhi 10.7 “*arasamarndhAn adi sUdum arasu*”
-  (the crown of the lotus feet of SrI rAma being the emperor).
-  [kulaSEkarAzhwAr](http://acharyas.koyil.org/index.php/kulasekarazhwar/)
-  desires to be living at the divine feet of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
-- *kAlam peRa* – Even if it is a small moment, one should come as early
-  as possible. One cannot postpone this to the next day since “*jIvitham
-  maraNAntham hi jarAnthE rUpa yauvanE \| sampadhaScha vinASAnthAjAnan
-  kOdhruthimApnuyAth \|\|*” (life ends with death, youth ends with old
-  age, wealth ends with destruction – how can the one who knows this be
-  fearless?). Thus one should not say “I will surrender unto emperumAn
-  tomorrow”; garuda purANam pUrva 222.22 “*yanmuhUrtham kshaNam vApi
-  vAsudhEvO na chinthyathE \|  sA hAnisthanmahachchidhram sA bhrAnthis
-  sA cha vikriyA \|\|*” (if in a muhUrtha \[48 minutes of our time\] or
-  in a moment vAsudhEva is not thought of, that is a great loss; that is
-  great sorrow; that becomes illusory; that is deterioration) – such
-  lapse in thinking for a moment leads to the disaster of making him to
-  be non-existing as said in thaiththirIya upanishath “*asannEva*“.
-  “*thanmahachchidhram*” (great sorrow) – this leads to disaster. “*sA
-  bhrAnthi*:” (confusion) – this is *viparItha gyAnam* (adverse
-  knowledge). “*sA vikriyA*” (deterioration) – this is prohibited
-  conduct.
-- *sindhiththu* – Don’t give reason that there is nothing \[no tool\] to
-  reach him \[mind is present\]; Use the faculty (mind) that was given
-  by him for him; when this is understood in the heart, one can
-  meditate; SrIvishNu purANam 1.17.78 “*smruthOyachchathiSObanam*” (what
-  is the difficulty in thinking about
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)?).
-- *uymminO* – such meditation ends with the goal \[of upliftment\].
-  Since [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thinks
-  that all should get this benefit, he is telling this to all \[in
-  plural\].
-- *uymminO* – If there is no \[care for\] *adi* (feet, root), one
-  (devotee, plant) will become dry; so one should care for the *adi*
-  (feet, root) and be uplifted/revived.
+- *thirunAraNan thAL* – periya thirumozhi 6.9.1 “*idar keduththa thiruvALan iNaiyadi*” (the divine feet of SrIman nArAyaNan who removed the sorrows of rudhra). Approach the divine feet of SrIman nArAyaNan and be uplifted. mathsya purANam “*thathra nArAyaNa SrImAn mayA bhikshAm prayAchitha:*” (rudhra says – I begged that SrIman nArAyaNan for alms). Other than emperumAn, there is no other refuge for those who beg with a pot (shell/skull) in their hand; periya thirumozhi 3.4.2 “*OttUNozhiththa*“van (one who eliminated the need to beg with pot/shell).
+- *thAL* – When bharathAzhwAn was asked “when will you be relieved of internal agony?”, he replied as in SrI rAmAyaNam ayOdhyA kANdam 98.8 “*yAvanna charaNau bhrAthu: pArthivavyanjanAnvidhau SirasA dhArayishyAmi…*” (Until I behold the divine feet of my brother SrI rAma who has all qualities of being a king, I will not have peace), “When perumAL is crowned with suitable throne for him \[being the lord\], and I being crowned with suitable throne for me \[being the servitor\], my distress will be removed” – such divine feet. This is explained in perumAL thirumozhi 10.7 “*arasamarndhAn adi sUdum arasu*” (the crown of the lotus feet of SrI rAma being the emperor). kulaSEkarAzhwAr desires to be living at the divine feet of emperumAn.
+- *kAlam peRa* – Even if it is a small moment, one should come as early as possible. One cannot postpone this to the next day since “*jIvitham maraNAntham hi jarAnthE rUpa yauvanE \| sampadhaScha vinASAnthAjAnan kOdhruthimApnuyAth \|\|*” (life ends with death, youth ends with old age, wealth ends with destruction – how can the one who knows this be fearless?). Thus one should not say “I will surrender unto emperumAn tomorrow”; garuda purANam pUrva 222.22 “*yanmuhUrtham kshaNam vApi vAsudhEvO na chinthyathE \|  sA hAnisthanmahachchidhram sA bhrAnthis sA cha vikriyA \|\|*” (if in a muhUrtha \[48 minutes of our time\] or in a moment vAsudhEva is not thought of, that is a great loss; that is great sorrow; that becomes illusory; that is deterioration) – such lapse in thinking for a moment leads to the disaster of making him to be non-existing as said in thaiththirIya upanishath “*asannEva*“. “*thanmahachchidhram*” (great sorrow) – this leads to disaster. “*sA bhrAnthi*:” (confusion) – this is *viparItha gyAnam* (adverse knowledge). “*sA vikriyA*” (deterioration) – this is prohibited conduct.
+- *sindhiththu* – Don’t give reason that there is nothing \[no tool\] to reach him \[mind is present\]; Use the faculty (mind) that was given by him for him; when this is understood in the heart, one can meditate; SrIvishNu purANam 1.17.78 “*smruthOyachchathiSObanam*” (what is the difficulty in thinking about bhagavAn?).
+- *uymminO* – such meditation ends with the goal \[of upliftment\]. Since AzhwAr thinks that all should get this benefit, he is telling this to all \[in plural\].
+- *uymminO* – If there is no \[care for\] *adi* (feet, root), one (devotee, plant) will become dry; so one should care for the *adi* (feet, root) and be uplifted/revived.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-First pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Emperors will \[one day\] lose their kingdom and miserably live by begging. This being the case, approach the divine feet of thirunArAyaNan (SrIman nArAyaNan) who is eternally wealthy, and be uplifted”.
+First pAsuram. AzhwAr says “Emperors will \[one day\] lose their kingdom and miserably live by begging. This being the case, approach the divine feet of thirunArAyaNan (SrIman nArAyaNan) who is eternally wealthy, and be uplifted”.
 
 *oru nAyagamAy Oda ulagudan ANdavar*  
 *karu nAy kavarndha kAlar sidhaigiya pAnaiyar*  

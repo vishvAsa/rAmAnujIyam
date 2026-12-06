@@ -172,25 +172,24 @@ The cycle of Yugas has been going on and each yuga is characterised by a special
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the third pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is the one who is having the many yugas starting with kruth yuga, and all the dhEvas (celestial beings), manushyas (human beings) et al who exist in those times, as his wealth”.
+In the third pAsuram, AzhwAr says “emperumAn is the one who is having the many yugas starting with kruth yuga, and all the dhEvas (celestial beings), manushyas (human beings) et al who exist in those times, as his wealth”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Being great and yet being subservient towards your followers, and while remaining as all entities starting with time, you should mercifully explain your uniqueness of being unconnected with them”.
+Subsequently, AzhwAr says “Being great and yet being subservient towards your followers, and while remaining as all entities starting with time, you should mercifully explain your uniqueness of being unconnected with them”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -229,47 +228,25 @@ Oh one who can conduct your chariot in many ways and who is having the weapon, d
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *chiththirath thEr valavA* – Oh one who can conduct the chariot in
-  amazing ways! His amazing acts include – when dhrONa arranged the
-  armies and waited at the entrance,
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  went around him and placed the chariot beyond his reach, stopping him
-  from being able to fight; bhIshma can aim for distant target, and
-  arjuna’s arrow will fall short; hence when bhIshma takes aim,
-  emperumAn will drive the chariot too far away from his sight and when
-  arjuna takes him, he will drive the chariot to be too close to
-  bhIshma; this ability of driving the chariot makes AzhwAr praise
-  emperumAn as “*chiththirath thEr valavA*“.
-- *thiruchchakkaraththAy* – Oh one who is having the weapon which can
-  transform day into night \[as done while killing jayadhradha\]!
-- *eththanai Or ugamum avaiyAy* – being the controller of yugas such as
-  krutha etc.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *chiththirath thEr valavA* – Oh one who can conduct the chariot in amazing ways! His amazing acts include – when dhrONa arranged the armies and waited at the entrance, emperumAn went around him and placed the chariot beyond his reach, stopping him from being able to fight; bhIshma can aim for distant target, and arjuna’s arrow will fall short; hence when bhIshma takes aim, emperumAn will drive the chariot too far away from his sight and when arjuna takes him, he will drive the chariot to be too close to bhIshma; this ability of driving the chariot makes AzhwAr praise emperumAn as “*chiththirath thEr valavA*“.
+- *thiruchchakkaraththAy* – Oh one who is having the weapon which can transform day into night \[as done while killing jayadhradha\]!
+- *eththanai Or ugamum avaiyAy* – being the controller of yugas such as krutha etc.
 - *avaRRuL iyalum* – residing within the time frame of the yugas.
-- *oththa …* – Being equal in one aspect, and at the same time being
-  different in another aspect, having distinguished, many types of
-  objects – having many such objects as your prakAra (form). Being equal
-  by the species such as dhEva, manushya et al, but being different due
-  to being individual entities. While all AthmAs will be equal due to
-  being embodiment of knowledge, due to the individual identity, they
-  will all be separate/different from one another.
-- *viththagaththAy niRRi nI* – You remain causing amazement for
-  everyone.
-- *ivai enna vidamangaLE* – What kind of togetherness of unrelated
-  objects is this!
+- *oththa …* – Being equal in one aspect, and at the same time being different in another aspect, having distinguished, many types of objects – having many such objects as your prakAra (form). Being equal by the species such as dhEva, manushya et al, but being different due to being individual entities. While all AthmAs will be equal due to being embodiment of knowledge, due to the individual identity, they will all be separate/different from one another.
+- *viththagaththAy niRRi nI* – You remain causing amazement for everyone.
+- *ivai enna vidamangaLE* – What kind of togetherness of unrelated objects is this!
 </details>
 </details>
 </details>

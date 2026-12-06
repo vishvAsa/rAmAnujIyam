@@ -166,25 +166,24 @@ The Alvar is puzzled how the Lord gives nectar to some and the sense-bound body 
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the tenth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) cries out with great anguish saying “You gave me this body which is a hurdle to serve you and is apt for worldly enjoyment; due to that, these five senses are tormenting me immensely; you should mercifully eliminate them”.
+In the tenth pAsuram, AzhwAr cries out with great anguish saying “You gave me this body which is a hurdle to serve you and is apt for worldly enjoyment; due to that, these five senses are tormenting me immensely; you should mercifully eliminate them”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -229,51 +228,26 @@ While I have attained the ultimate, fluid \[melted\] state out of love towards y
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *en param sudar …* – Calling you saying incohesively “Oh one who is
-  favouring me by manifesting your beautiful form”.
-- *un iNaith thAmarai …* – It is the true nature of this AthmA to be in
-  a fluid \[melted\] state having experienced the enjoyability of your
-  divine feet which appear like a pair of fresh flowers which are
-  mutually fitting.
-- *adhu niRkach chumadu thandhAy* – While this is my true nature, you
-  gave me this body which would push me away from you and engage me in
-  worldly pleasures; you gave me this body to let me enjoy you; but the
-  same body led to my loss. If the crown of a prince was removed and a
-  baggage \[which is a burden\] was placed on his head, those who don’t
-  know that he is prince, will use him in their service. \[Similarly\]
-  The body you gave me to experience you, is now serving the senses. You
-  gave this body, which is the baggage.
-- *van parangaL …* – Am I fearing that I am engaged in inappropriate
-  matters? \[No\] If I am given manageable burden, can I not bear it?
-  Placing heavy baggage.
-- *aivar* – I can manage if they were just one or two \[but they are
-  five\].
-- *thisai thisai valiththu* – Will I not move slowly, at least if they
-  all pulled me in the same direction?
-- *eRRuginRanar* – \[present tense\] If one is the owner, one may pause
-  for a bit before harming again. These senses will place heavy baggage
-  on a weak person, will surround him from all sides and pull from all
-  directions.
-- *mun paravai …* –  Oh one who is having great shoulders to churn the
-  ocean, extract the nectar from it and distribute them to the dhEvas
-  who were interested in ulterior aspects \[instead of kainkaryam to
-  emperumAn\]! You have not driven out my senses fully and manifested
-  the beautifully decorated form which you assumed during the churning
-  of the ocean!
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *en param sudar …* – Calling you saying incohesively “Oh one who is favouring me by manifesting your beautiful form”.
+- *un iNaith thAmarai …* – It is the true nature of this AthmA to be in a fluid \[melted\] state having experienced the enjoyability of your divine feet which appear like a pair of fresh flowers which are mutually fitting.
+- *adhu niRkach chumadu thandhAy* – While this is my true nature, you gave me this body which would push me away from you and engage me in worldly pleasures; you gave me this body to let me enjoy you; but the same body led to my loss. If the crown of a prince was removed and a baggage \[which is a burden\] was placed on his head, those who don’t know that he is prince, will use him in their service. \[Similarly\] The body you gave me to experience you, is now serving the senses. You gave this body, which is the baggage.
+- *van parangaL …* – Am I fearing that I am engaged in inappropriate matters? \[No\] If I am given manageable burden, can I not bear it? Placing heavy baggage.
+- *aivar* – I can manage if they were just one or two \[but they are five\].
+- *thisai thisai valiththu* – Will I not move slowly, at least if they all pulled me in the same direction?
+- *eRRuginRanar* – \[present tense\] If one is the owner, one may pause for a bit before harming again. These senses will place heavy baggage on a weak person, will surround him from all sides and pull from all directions.
+- *mun paravai …* –  Oh one who is having great shoulders to churn the ocean, extract the nectar from it and distribute them to the dhEvas who were interested in ulterior aspects \[instead of kainkaryam to emperumAn\]! You have not driven out my senses fully and manifested the beautifully decorated form which you assumed during the churning of the ocean!
 </details>
 </details>
 </details>

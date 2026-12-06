@@ -159,25 +159,24 @@ There have indeed been many sweet-singing poets combining poetic skill and piety
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the sixth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) becomes blissful thinking “Instead of getting the likes of parASara, vyAsa, vAlmeeki to sing about you, you are using me as a tool to sing perfect poems!”
+In the sixth pAsuram, AzhwAr becomes blissful thinking “Instead of getting the likes of parASara, vyAsa, vAlmeeki to sing about you, you are using me as a tool to sing perfect poems!”
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -215,78 +214,31 @@ Instead of making great poets such as parASara, pArASara (vyAsa), vAlmeeki et al
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *in kavi pAdum parama kavigaLAl* –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Now,
-  if he wanted to have some one praise him through poems, he could have
-  engaged SrI vEdha vyAsa bhagavAn, SrI parASara bhagavAn, SrI vAlmeeki
-  bhagavAn et al, and if he wanted more such poets, mudhalAzhwArgaL who
-  are glorified as “*sendhamizh pAduvAr*” (pure thamizh poets) are also
-  present; leaving them all aside, he engaged me in this task. What an
-  amazing quality is this!” When one
-  \[[bhUthaththAzhwAr](http://acharyas.koyil.org/index.php/bhuthaththazhwar/)\]
-  among the first three AzhwArs was asked to sing a poem, he beautifully
-  sang [iraNdAm thiruvandhAdhi
-  75](https://divyaprabandham.koyil.org/index.php/2018/01/irandam-thiruvandhadhi-75/)
-  “*perugu madha vEzham”* pAsuram. It is explained in detail here:
-  - *perugum* … – The male elephant which is letting out (exulting)
-    fluid which is flowing like flood waters.
-  - *mAppidikku mun ninRu* – Its \[the female elephant’s\] greatness is
-    such that it can enslave such majestic male elephant which comes at
-    it.
-  - *mun ninRu* – The male elephant stood in front of the female
-    elephant being ready to complete any task saying “What shall I do
-    for you?”
-  - *iru kaN iLa mUngil vAngi* – Pulling the young bamboo shoot with two
-    nodes; though it runs around with pride in the forest, due to the
-    great attachment towards the female elephant, it pulled the bamboo
-    shoot carefully
-  - *arugirundha thEn kalandhu* – Just as all raw materials will be kept
-    ready for thirumanjanam (sacred bathing of the lord), dipping the
-    bamboo shoot in the honey which is readily available in the mountain
-    caves. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is
-    mercifully saying “*kalandhu*” as if mixing two fluid substances.
-  - *nIttum* – As the male elephant is willingly offering it to the
-    female elephant, the female element stands as if saying “you give it
-    to the one who likes to receive it from you”.
-  - *vAn kalandhu …* – Just as the bamboo shoot and honey are mixed,
-    cloud and
-    [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-    divine body complexion are mixed. By the great poets (such as
-    mudhalAzhwArgaL) who can sing such beautiful poems.
-- *than kavi thAn thannaip pAduviyAdhu* – The poem is his. He is the
-  poet. And he is the one who reveals it. Not having them \[such poets\]
-  to reveal his glories with his own words, being the one who reveals
-  it.
-- *inRu nangu vandhu* – Saying “Arriving here today to uplift me”.
-  Alternatively, it is read as “*nangu uvandhu*” (being well pleased);
-  that is considering it as a pleasure to sing this poem.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *in kavi pAdum parama kavigaLAl* – AzhwAr says “Now, if he wanted to have some one praise him through poems, he could have engaged SrI vEdha vyAsa bhagavAn, SrI parASara bhagavAn, SrI vAlmeeki bhagavAn et al, and if he wanted more such poets, mudhalAzhwArgaL who are glorified as “*sendhamizh pAduvAr*” (pure thamizh poets) are also present; leaving them all aside, he engaged me in this task. What an amazing quality is this!” When one \[bhUthaththAzhwAr\] among the first three AzhwArs was asked to sing a poem, he beautifully sang iraNdAm thiruvandhAdhi 75 “*perugu madha vEzham”* pAsuram. It is explained in detail here:
+  - *perugum* … – The male elephant which is letting out (exulting) fluid which is flowing like flood waters.
+  - *mAppidikku mun ninRu* – Its \[the female elephant’s\] greatness is such that it can enslave such majestic male elephant which comes at it.
+  - *mun ninRu* – The male elephant stood in front of the female elephant being ready to complete any task saying “What shall I do for you?”
+  - *iru kaN iLa mUngil vAngi* – Pulling the young bamboo shoot with two nodes; though it runs around with pride in the forest, due to the great attachment towards the female elephant, it pulled the bamboo shoot carefully
+  - *arugirundha thEn kalandhu* – Just as all raw materials will be kept ready for thirumanjanam (sacred bathing of the lord), dipping the bamboo shoot in the honey which is readily available in the mountain caves. AzhwAr is mercifully saying “*kalandhu*” as if mixing two fluid substances.
+  - *nIttum* – As the male elephant is willingly offering it to the female elephant, the female element stands as if saying “you give it to the one who likes to receive it from you”.
+  - *vAn kalandhu …* – Just as the bamboo shoot and honey are mixed, cloud and emperumAn‘s divine body complexion are mixed. By the great poets (such as mudhalAzhwArgaL) who can sing such beautiful poems.
+- *than kavi thAn thannaip pAduviyAdhu* – The poem is his. He is the poet. And he is the one who reveals it. Not having them \[such poets\] to reveal his glories with his own words, being the one who reveals it.
+- *inRu nangu vandhu* – Saying “Arriving here today to uplift me”. Alternatively, it is read as “*nangu uvandhu*” (being well pleased); that is considering it as a pleasure to sing this poem.
 - *en udan Akki* – Having me as an inseparable tool.
-- *van kavi pAdum* – Having rich words, as said in [thiruvAimozhi
-  4.5.2](https://divyaprabandham.koyil.org/index.php/2017/02/thiruvaimozhi-4-5-2-maiya-kannal/)
-  “*moyya sollAl*” (made with words which are collected together),
-  instead of being lax (untied).
-- *en vaigundha nAdhanE* –
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  thought “as we have the eternal unshakeable paramapadham as the
-  residence, I should make
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) sing
-  thousand pAsurams which remain eternal like vEdham without perishing
-  ever”. He thought that the greatness acquired by being the object of
-  these poems is at par with having paramapadham as residence.
+- *van kavi pAdum* – Having rich words, as said in thiruvAimozhi 4.5.2 “*moyya sollAl*” (made with words which are collected together), instead of being lax (untied).
+- *en vaigundha nAdhanE* – emperumAn thought “as we have the eternal unshakeable paramapadham as the residence, I should make AzhwAr sing thousand pAsurams which remain eternal like vEdham without perishing ever”. He thought that the greatness acquired by being the object of these poems is at par with having paramapadham as residence.
 </details>
 </details>
 </details>

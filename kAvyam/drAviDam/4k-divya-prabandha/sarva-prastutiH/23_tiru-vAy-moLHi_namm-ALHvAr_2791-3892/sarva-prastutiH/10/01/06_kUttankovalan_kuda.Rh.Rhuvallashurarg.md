@@ -167,25 +167,24 @@ Unto us that extol Him and the Devas, He is sweet indeed.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the sixth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “There is no protection for us other than the divine feet of the most trustworthy emperumAn who is mercifully standing in thirumOgUr”.
+In the sixth pAsuram, AzhwAr says “There is no protection for us other than the divine feet of the most trustworthy emperumAn who is mercifully standing in thirumOgUr”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -219,54 +218,30 @@ emperumAn beautifully walks like an expert dancer; follows those who need protec
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- kUththan – When he starts walking, it will resemble the dance of an
-  expert dancer. As said in SrI rAmAyaNam AraNya kANdam 11.1 “*agratha:
-  prayayau rAma:*” (SrI rAma walks first), when he walks, it will be apt
-  to hold an umbrella for him. Following him when he wallks in the front
-  would mean watching a dance while going. It is said in periyAzhwAr
-  thirumozhi “*Adal pAdal avai mARinar thAmE*” (Dancers and singers gave
-  up their dance and song) – when he played his divine flute, the
-  apsaras (celestial dancers) stopped singing on hearing that; they
-  stopped dancing when they saw his beautiful walk.
-- *kOvalan* – One who degrades himself to protect his devotees. He led a
-  piSASa \[gaNtAkarNan\] to paramapadham, being the grantor of
-  liberation.
-- *kudhaRRu val asurargaL kURRam* – He is death personified for very
-  prideful demons who torment others.
-- *Eththum …* – One who is \[equally\] enjoyable for us who surrender
-  unto him today and to those who are eternally surrendered to him as
-  said in “*vaigundhaththamararum munivarum*” (those who are amarar
-  (engaged in kainkaryam) and munivar (engaged in meditation)).
-- *vAyththa …* – The ultimate relative who is mercifully standing in
-  thirumOgUr which has beautiful water bodies and fertile fields. The
-  most trustworthy emperumAn who says in varAha charama SlOkam “*aham
-  smarAmi math bhaktham nayAmi*” (I will remember my devotee and
-  liberate him) for those who are unconscious during their last moments,
-  under whom one can place one’s burden and remain free, when one is in
-  danger.
-- *thAmarai adi anRi* – His divine feet are so enjoyable that they
-  cannot be ignored even if he is untrustworthy.
-- *maRRilam araNE* – We have no other persons as our protection. We have
-  no other refuge even if he is not enjoyable.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- kUththan – When he starts walking, it will resemble the dance of an expert dancer. As said in SrI rAmAyaNam AraNya kANdam 11.1 “*agratha: prayayau rAma:*” (SrI rAma walks first), when he walks, it will be apt to hold an umbrella for him. Following him when he wallks in the front would mean watching a dance while going. It is said in periyAzhwAr thirumozhi “*Adal pAdal avai mARinar thAmE*” (Dancers and singers gave up their dance and song) – when he played his divine flute, the apsaras (celestial dancers) stopped singing on hearing that; they stopped dancing when they saw his beautiful walk.
+- *kOvalan* – One who degrades himself to protect his devotees. He led a piSASa \[gaNtAkarNan\] to paramapadham, being the grantor of liberation.
+- *kudhaRRu val asurargaL kURRam* – He is death personified for very prideful demons who torment others.
+- *Eththum …* – One who is \[equally\] enjoyable for us who surrender unto him today and to those who are eternally surrendered to him as said in “*vaigundhaththamararum munivarum*” (those who are amarar (engaged in kainkaryam) and munivar (engaged in meditation)).
+- *vAyththa …* – The ultimate relative who is mercifully standing in thirumOgUr which has beautiful water bodies and fertile fields. The most trustworthy emperumAn who says in varAha charama SlOkam “*aham smarAmi math bhaktham nayAmi*” (I will remember my devotee and liberate him) for those who are unconscious during their last moments, under whom one can place one’s burden and remain free, when one is in danger.
+- *thAmarai adi anRi* – His divine feet are so enjoyable that they cannot be ignored even if he is untrustworthy.
+- *maRRilam araNE* – We have no other persons as our protection. We have no other refuge even if he is not enjoyable.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Sixth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “There is no protection for us other than the divine feet of the most trustworthy emperumAn who is mercifully standing in thirumOgUr”.
+Sixth pAsuram. AzhwAr says “There is no protection for us other than the divine feet of the most trustworthy emperumAn who is mercifully standing in thirumOgUr”.
 
 *kUththan kOvalan kudhaRRu vallasurargaL kURRam*  
 *Eththum nangatkum amararkkum munivarkkum inban*  

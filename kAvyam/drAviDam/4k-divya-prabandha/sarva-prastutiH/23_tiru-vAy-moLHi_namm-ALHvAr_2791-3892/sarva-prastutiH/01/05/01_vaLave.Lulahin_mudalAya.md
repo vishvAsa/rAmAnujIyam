@@ -392,25 +392,24 @@ prabhUtaih srotobhih prasabham anukampe samayasi ॥
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the first pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is grieving saying “I, who am most abominable, have dishonoured the most distinct [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) with my mind, words and deeds”.
+In the first pAsuram – AzhwAr is grieving saying “I, who am most abominable, have dishonoured the most distinct emperumAn with my mind, words and deeds”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-In the first pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says he dishonoured [sarvEsvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) (who sustains/cures everyone) through his three karaNams (instruments – mind, words and deeds) like mixing of poison in nectar.
+In the first pAsuram – AzhwAr says he dishonoured sarvEsvaran (who sustains/cures everyone) through his three karaNams (instruments – mind, words and deeds) like mixing of poison in nectar.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-First pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says he dishonoured that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is enjoyed by nithyasUris with his mind, words and deeds.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+First pAsuram – AzhwAr says he dishonoured that emperumAn who is enjoyed by nithyasUris with his mind, words and deeds.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -418,7 +417,7 @@ First pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says
 vaLam – big/spacious (great)  
 Ezhulagin – for the seven worlds  
 mudhalAya – etc (and other areas of the material realm)  
-vAnOr – residents of paramapadham (spiritual realm) – [nithyasUris](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) and [mukthAthmAs](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)  
+vAnOr – residents of paramapadham (spiritual realm) – nithyasUris and mukthAthmAs  
 iRaiyai – that supreme lord who is the master of both spiritual and material realm  
 aruvinaiyEn – I who have inexhaustible sins  
 ninaindhu – having meditated upon (with my mind)  
@@ -432,7 +431,7 @@ pinnaiyum – further
 thaLavu – (mullai) jasmine  
 Ezh – looking like  
 muRuval – having gentle smile  
-pinnaikku – for nappinnai (neeLA dhEvi who is one of the primary consorts of [srIman nArAyaNan](http://acharyas.koyil.org/index.php/sriman-narayanan/) appeared as sathyA/nappinnai, as the daughter of kumba (nagnajith))  
+pinnaikku – for nappinnai (neeLA dhEvi who is one of the primary consorts of srIman nArAyaNan appeared as sathyA/nappinnai, as the daughter of kumba (nagnajith))  
 Ay – keeping you at her disposal  
 val  – famous  
 AnAyar – of the gOpas (cowherd persons)  
@@ -449,125 +448,42 @@ enban – I will say (the words of those who are dear to you)
 
 I, having inexhaustible sins, meditated upon the supreme lord of both material and spiritual reams, became depleted and said “Oh thief! You are stealing butter with great interest and eating it secretly” as said by mother yasOdhA. Further, as said by those who are dear to you (nappinnai), I said “Oh my master! To marry nappinnai,  being at her disposal, you came as the leader of the cowherd clan, embraced the seven youthful bulls and killed them”.
 
-Some explain that “*Ezhulagin mudhalAya vAnOr*” gives the meaning that nithyasUris are the cause of material creation as explained in asthra bhUshaNa adhyAyam in SrI vishNu purANam (section where each part/weapon/ornament of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is explained as the cause/abode of various aspects in the creation). Also, “*vinai*” (pApam – sin) here is explained as [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s bhakthi (devotion) which induces him towards glorifying [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) which in turn causes dishonour to bhagavAn (according to [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s humble positioning of himself).
+Some explain that “*Ezhulagin mudhalAya vAnOr*” gives the meaning that nithyasUris are the cause of material creation as explained in asthra bhUshaNa adhyAyam in SrI vishNu purANam (section where each part/weapon/ornament of bhagavAn is explained as the cause/abode of various aspects in the creation). Also, “*vinai*” (pApam – sin) here is explained as AzhwAr‘s bhakthi (devotion) which induces him towards glorifying bhagavAn which in turn causes dishonour to bhagavAn (according to AzhwAr‘s humble positioning of himself).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-Why is love/devotion towards [bhagavAn,](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) which is explained as the “ultimate goal”, highlighted by [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) as pApam (sin)? pApam (sin) is that which causes sorrow. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thinks “my glorification of 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) does not suit emperumAn’s greatness and thus will dishonour him”.  Such dishonour of emperumAn will bring sorrow to AzhwAr – and thus he considers his devotion towards emperumAn as a sin.
+Why is love/devotion towards bhagavAn, which is explained as the “ultimate goal”, highlighted by AzhwAr as pApam (sin)? pApam (sin) is that which causes sorrow. AzhwAr thinks “my glorification of emperumAn does not suit emperumAn’s greatness and thus will dishonour him”.  Such dishonour of emperumAn will bring sorrow to AzhwAr – and thus he considers his devotion towards emperumAn as a sin.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
-
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+See nampiLLai‘s vyAkyAnam.
 
 ninainthu – mAnasa (by mind); nainthu – kAyika (by actions); enban – vAchika (by words);
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *vaLa Ezh ulagu mudhalAya* – vaLam (greatness) is explained as an
-  attribute of the *Ezh ulagu* (material realm), *vAnOr* (nithyasUris)
-  and *iRai*
-  ([bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)).
-  Also, by highlighting *Ezh ulagu* (material realm) and vAnOr
-  (residents of spiritual realm) –
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
-  ubhaya vibhUthi nAthathvam (being the controller of both material and
-  spiritual realm) is established. While explaining this as nithyasUris
-  being the cause of creation, a doubt arises if they are involved in
-  creation (as only bhagavAn is said as the singular cause of
-  everything) and this doubt is explained using srI. In srIvishNu
-  purANam asthra bhUshaNa adhyAyam (the section where bhagavAn’s
-  weapons, ornaments etc., are explained in detail). Here it is
-  explained that “bhagavAn bears the collection of
-  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s
-  on his kausthuba jewel” and “bhagavAn bears the [insentient
-  matter](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/)
-  on his srIvathsa mole”.
-- *vAnOr iRaiyai* – Since nithyasUris are dhEsikas (ones who know the
-  truth) they know well that
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is
-  their swAmy (master).
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) wanted to
-  say “*vAnOr iRaiyaik kaLvA enban*” (I will call master of
-  [nithyasUris](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  as thief), but before completing the sentence, he started thinking
-  about himself and said “*aruvinaiyEn*” (most sinful me). Just like a
-  virtuous person would set fire to his house due to moods of
-  passion/ignorance and later when good sense prevails will atone for
-  that, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) too
-  thinks he called
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  kaLvA (thief) out of love and then realises he did a mistake and
-  worries for that.
-- *aruvinaiyEn* –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is calling
-  himself most sinful – here, the love which induced him to call
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as
-  “kaLvA” is the sin. Since it is said “*anishtAvaham pApam*” (that
-  which produces unfavourable result is sin), AzhwAr’s love is
-  highlighted by him as sin, since it brings disrepute to
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  (according to AzhwAr’s thinking out of humility).
-- *kaLavEzh veNNey thoduvuNda kaLvA enban* – kaLavEzh – One who enjoys
-  stealing, one who steals so that others know about it. With this,
-  AzhwAr is saying that he is repeating the words of mother yasOdhA.
-- *thaLavEzh* … – I also spoke the words of (his dear consort) nappinnai
-  to
-  whom [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  revealed even more than what was revealed to mother yasOdhA.
-- *thaLavEzh muRuval* – jasmine buds are no comparison to the beauty of
-  nappinnai’s teeth (her teeth are so much more beautiful) – yet just
-  like when one sees a wild cow, he gets reminded about the domestic
-  cow, nappinnai’s teeth are compared to jasmine buds.
-- *pinnaikku Ay* – Being flattened by nappinnai’s smile, krishNa came
-  under her control fully.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vaLa Ezh ulagu mudhalAya* – vaLam (greatness) is explained as an attribute of the *Ezh ulagu* (material realm), *vAnOr* (nithyasUris) and *iRai* (bhagavAn). Also, by highlighting *Ezh ulagu* (material realm) and vAnOr (residents of spiritual realm) – bhagavAn‘s ubhaya vibhUthi nAthathvam (being the controller of both material and spiritual realm) is established. While explaining this as nithyasUris being the cause of creation, a doubt arises if they are involved in creation (as only bhagavAn is said as the singular cause of everything) and this doubt is explained using srI. In srIvishNu purANam asthra bhUshaNa adhyAyam (the section where bhagavAn’s weapons, ornaments etc., are explained in detail). Here it is explained that “bhagavAn bears the collection of jIvAthmAs on his kausthuba jewel” and “bhagavAn bears the insentient matter on his srIvathsa mole”.
+- *vAnOr iRaiyai* – Since nithyasUris are dhEsikas (ones who know the truth) they know well that bhagavAn is their swAmy (master). AzhwAr wanted to say “*vAnOr iRaiyaik kaLvA enban*” (I will call master of nithyasUris as thief), but before completing the sentence, he started thinking about himself and said “*aruvinaiyEn*” (most sinful me). Just like a virtuous person would set fire to his house due to moods of passion/ignorance and later when good sense prevails will atone for that, AzhwAr too thinks he called emperumAn kaLvA (thief) out of love and then realises he did a mistake and worries for that.
+- *aruvinaiyEn* – AzhwAr is calling himself most sinful – here, the love which induced him to call emperumAn as “kaLvA” is the sin. Since it is said “*anishtAvaham pApam*” (that which produces unfavourable result is sin), AzhwAr’s love is highlighted by him as sin, since it brings disrepute to emperumAn (according to AzhwAr’s thinking out of humility).
+- *kaLavEzh veNNey thoduvuNda kaLvA enban* – kaLavEzh – One who enjoys stealing, one who steals so that others know about it. With this, AzhwAr is saying that he is repeating the words of mother yasOdhA.
+- *thaLavEzh* … – I also spoke the words of (his dear consort) nappinnai to whom emperumAn revealed even more than what was revealed to mother yasOdhA.
+- *thaLavEzh muRuval* – jasmine buds are no comparison to the beauty of nappinnai’s teeth (her teeth are so much more beautiful) – yet just like when one sees a wild cow, he gets reminded about the domestic cow, nappinnai’s teeth are compared to jasmine buds.
+- *pinnaikku Ay* – Being flattened by nappinnai’s smile, krishNa came under her control fully.
 - *vallANAyar thalaivanAy* – two explanations:
-  - valla (great/strong) is explained as an attribute of Ayar – As said
-    in mahAbhAratham dhrONa parvam 183.24 “*krishNAsrayA: krishNabalA:
-    krishNAnAthAscha pANdavA:*” (pANdavas – surrendered to krishNa,
-    krishNa is their strength, krishNa is their master) pANdavas were
-    walking around with great self-belief and confidence due to their
-    dependence on krishNa and were thus winning over everyone easily –
-    similarly the cowherd clan was great/strong due to their dependence
-    on krishNa.
-  - vallAN is explained as an attribute of “thalaivan of AnAyar”
-    (krishNa – leader of cowherd clan) – He would not even take bath
-    properly (as it is common for cowherd clan). Even if some cowherds
-    take bath on certain festive occasions, krishNa would not bathe 
-    even on such days (proving his cowherd nature even more than
-    others). Only such grooms will find good brides in cowherd clan.
-    sundhara bAhu sthavam 7 “… *kulEna sadhrusi …*” (krishNa being born
-    in kshathriya kula and being raised in vaisya kula, married rukmiNi
-    and nappinnai matching the respective clan he was associated with)
-    and srI rAmAyaNam sundhara kANdam 16.5 “*thulya seela vayO
-    vruththAm…*” (sIthA pirAtti is equally great in nature, age, actions
-    etc with respect to srI rAma) are to be remembered.
-- *iLa ERu* *Ezhum thazhuvi* – He embraced the seven deadly bulls by
-  combining their necks together. The word “*thazhuvi*” (embrace) is
-  used since, after killing the bulls, he embraced nappinnai pirAtti.
-- *endhAy enban* – I repeated those words said by nappinnai pirAtti
-  after she was won over by krishNa by defeating the seven bulls.
+  - valla (great/strong) is explained as an attribute of Ayar – As said in mahAbhAratham dhrONa parvam 183.24 “*krishNAsrayA: krishNabalA: krishNAnAthAscha pANdavA:*” (pANdavas – surrendered to krishNa, krishNa is their strength, krishNa is their master) pANdavas were walking around with great self-belief and confidence due to their dependence on krishNa and were thus winning over everyone easily – similarly the cowherd clan was great/strong due to their dependence on krishNa.
+  - vallAN is explained as an attribute of “thalaivan of AnAyar” (krishNa – leader of cowherd clan) – He would not even take bath properly (as it is common for cowherd clan). Even if some cowherds take bath on certain festive occasions, krishNa would not bathe even on such days (proving his cowherd nature even more than others). Only such grooms will find good brides in cowherd clan. sundhara bAhu sthavam 7 “… *kulEna sadhrusi …*” (krishNa being born in kshathriya kula and being raised in vaisya kula, married rukmiNi and nappinnai matching the respective clan he was associated with) and srI rAmAyaNam sundhara kANdam 16.5 “*thulya seela vayO vruththAm…*” (sIthA pirAtti is equally great in nature, age, actions etc with respect to srI rAma) are to be remembered.
+- *iLa ERu* *Ezhum thazhuvi* – He embraced the seven deadly bulls by combining their necks together. The word “*thazhuvi*” (embrace) is used since, after killing the bulls, he embraced nappinnai pirAtti.
+- *endhAy enban* – I repeated those words said by nappinnai pirAtti after she was won over by krishNa by defeating the seven bulls.
 - *ninaindhu* – I even caused disrepute to him by mind.
-- *naindhE* – by becoming emaciated, which others came to know about, I
-  caused disrepute through body/actions as well.
-- [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is feeling
-  sorry for saying “[*ayarvaRum amarargaL
-  adhipadhi*](https://divyaprabandham.koyil.org/index.php/2015/03/thiruvaimozhi-1-1-1-uyarvara-uyarnalam/ "thiruvAimozhi – 1.1.1 – uyarvaRa uyarnalam")”
-  (which matches “*vaLavEzhulagin mudhalAya vAnOr iRaiyai*“),
-  “*[eththiRam](https://divyaprabandham.koyil.org/index.php/2015/06/thiruvaimozhi-1-3-1-paththudai-adiyavar/ "thiruvAimozhi – 1.3.1 – paththudai adiyavar")“*
-  (which relates to “*kaLavEzh veNNey thoduvuNda kaLvA*“) and sending
-  messenger assuming the form of his consort in [thiruvAimozhi
-  1.4](https://divyaprabandham.koyil.org/index.php/2015/07/thiruvaimozhi-1-4-anjiraiya/ "thiruvAimozhi – 1.4 – anjiRaiya")
-  (which relates to “*iLavEREzhum thazhuviya enthAy*“).
+- *naindhE* – by becoming emaciated, which others came to know about, I caused disrepute through body/actions as well.
+- AzhwAr is feeling sorry for saying “*ayarvaRum amarargaL adhipadhi*” (which matches “*vaLavEzhulagin mudhalAya vAnOr iRaiyai*“), “*eththiRam“* (which relates to “*kaLavEzh veNNey thoduvuNda kaLvA*“) and sending messenger assuming the form of his consort in thiruvAimozhi 1.4 (which relates to “*iLavEREzhum thazhuviya enthAy*“).
 </details>
 </details>
 </details>

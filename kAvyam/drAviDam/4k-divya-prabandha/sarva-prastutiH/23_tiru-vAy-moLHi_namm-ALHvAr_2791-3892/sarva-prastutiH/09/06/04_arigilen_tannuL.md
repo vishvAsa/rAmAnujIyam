@@ -175,25 +175,24 @@ It is indeed incredible that the Lord, higher than whom there is none, should po
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fourth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “It is impossible for me to understand the love shown towards me who is very lowly by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who mingles with everyone properly even as he is the lord and all the entities in the entire world are his servitors”.
+In the fourth pAsuram, AzhwAr says “It is impossible for me to understand the love shown towards me who is very lowly by emperumAn who mingles with everyone properly even as he is the lord and all the entities in the entire world are his servitors”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -219,61 +218,30 @@ aRigilEn – I am unable to precisely understand.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) supports all entities of all the worlds to remain firmly in a fraction of his vow and remains in them firmly as well; my lord, being the benefactor, is standing in thirukkAtkarai which is having garden spreading distinguished fragrance; I, who am very lowly, am unable to precisely understand his favour of sauSeelyam with which he intently enjoyed my AthmA.
+emperumAn supports all entities of all the worlds to remain firmly in a fraction of his vow and remains in them firmly as well; my lord, being the benefactor, is standing in thirukkAtkarai which is having garden spreading distinguished fragrance; I, who am very lowly, am unable to precisely understand his favour of sauSeelyam with which he intently enjoyed my AthmA.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *aRigilEn* – I don’t understand if he
-  \[[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\]
-  did it out of joy or to destroy me.
-- *thannuL anaiththulagum niRka* – He is only doing favours for
-  everything other than me! While all the worlds depend on a fraction of
-  his vow, he is remaining in all of them due to his being the lord;
-  such emperumAn interacted only with
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) in this
-  improper manner \[where he served AzhwAr\]! AzhwAr is speaking about
-  what is said in [thiruvAimozhi
-  8.7.8](https://divyaprabandham.koyil.org/index.php/2019/04/thiruvaimozhi-8-7-8-ariyen-marrarul/)
-  “*mUvulgum than* *neRiyA vayiRRil koNdu – siRiyEnudaich chindhaiyuL –
-  ninRozhindhArE*” (he who is having the three worlds inside him without
-  disregarding the protector-protected relationship, stood in my heart,
-  in me who is very lowly). One who protected the whole universe during
-  the danger of deluge, destroyed only me. He will destroy the enemies
-  with arrow and his followers with his qualities. He is protecting in a
-  neutral manner! Wound caused by arrow can be healed; but there is no
-  remedy for the wound caused by his qualities.
-- *verRi …* – There is something \[myself\] desired by one who is having
-  such beautiful town! Garden which has rising fragrance.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *aRigilEn* – I don’t understand if he \[emperumAn\] did it out of joy or to destroy me.
+- *thannuL anaiththulagum niRka* – He is only doing favours for everything other than me! While all the worlds depend on a fraction of his vow, he is remaining in all of them due to his being the lord; such emperumAn interacted only with AzhwAr in this improper manner \[where he served AzhwAr\]! AzhwAr is speaking about what is said in thiruvAimozhi 8.7.8 “*mUvulgum than* *neRiyA vayiRRil koNdu – siRiyEnudaich chindhaiyuL – ninRozhindhArE*” (he who is having the three worlds inside him without disregarding the protector-protected relationship, stood in my heart, in me who is very lowly). One who protected the whole universe during the danger of deluge, destroyed only me. He will destroy the enemies with arrow and his followers with his qualities. He is protecting in a neutral manner! Wound caused by arrow can be healed; but there is no remedy for the wound caused by his qualities.
+- *verRi …* – There is something \[myself\] desired by one who is having such beautiful town! Garden which has rising fragrance.
 - *en appan* – My creator himself destroyed me!
-- *siRiya en Ar uyir uNda* – The good soul of this lowly person – my
-  self, where I am very lowly.
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is thinking
-  that just as there is no limit for
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  supremacy, there is no limit for his own inferiority.
-- *en Ar uyir uNda* – He is thinking himself to be very small
-  \[*siRiyEn*\]; emperumAn is thinking AzhwAr to be greater than
-  nithyasidhdhas (nithyasUris) \[*Ar uyir*\]. emperumAn thinks “What is
-  the use if he thinks himself to be small? Does he know about himself?”
-  and pursues AzhwAr with great intent.
-- *thiru aruL aRigilEn* – This is not an act in true knowledge; would
-  one not stop at proper limit when acting per true knowledge? Love will
-  destroy all rules.
+- *siRiya en Ar uyir uNda* – The good soul of this lowly person – my self, where I am very lowly. AzhwAr is thinking that just as there is no limit for emperumAn‘s supremacy, there is no limit for his own inferiority.
+- *en Ar uyir uNda* – He is thinking himself to be very small \[*siRiyEn*\]; emperumAn is thinking AzhwAr to be greater than nithyasidhdhas (nithyasUris) \[*Ar uyir*\]. emperumAn thinks “What is the use if he thinks himself to be small? Does he know about himself?” and pursues AzhwAr with great intent.
+- *thiru aruL aRigilEn* – This is not an act in true knowledge; would one not stop at proper limit when acting per true knowledge? Love will destroy all rules.
 </details>
 </details>
 </details>

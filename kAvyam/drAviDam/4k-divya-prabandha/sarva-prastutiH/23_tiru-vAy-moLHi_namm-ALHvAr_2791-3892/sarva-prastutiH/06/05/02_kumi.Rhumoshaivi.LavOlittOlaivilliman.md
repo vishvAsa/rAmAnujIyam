@@ -204,25 +204,24 @@ From her eyes and keeps she withering down..
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the second pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friend says “Would any one bring her to thiruththolaivillimangalam during festivals?”.
+In the second pAsuram, parAnguSa nAyaki‘s friend says “Would any one bring her to thiruththolaivillimangalam during festivals?”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friend says “You have brought her to the great festival at thiruththolaivillimangalam where dhEvapirAn who is enjoyed by nithyasUris, is mercifully residing, and let her slip away”.
+Subsequently, parAnguSa nAyaki‘s friend says “You have brought her to the great festival at thiruththolaivillimangalam where dhEvapirAn who is enjoyed by nithyasUris, is mercifully residing, and let her slip away”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -268,67 +267,31 @@ You brought parANguSa nAyaki who is having nectar-like relishable and tender sp
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *kumiRum Osai vizhavoli* – The grand festivities have the
-  reverberating sounds of those who recite vEdham, those who sing
-  classical music, those who sing songs, those who recite pAsurams etc
-  which make it impossible for one to distinguish among letters, words
-  and meanings as said in SrI rAmAyaNam ayOdhyA kANdam 6.8 “*thEshAm
-  puNyAhagOshOtha gambhIra madhurasvana: \| ayOdhyAm pUrayAmAsa
-  thUryAnAdhAnunAdhitha: \|\|*” (The sound of vEdha manthram recitations
-  of the vaidhikas along with the sound of the musical instrument
-  thUriya, spread everywhere in ayOdhyA). My goodness! Should one not
-  retain their daughters on hearing this sound! It appears that the
-  sound implies “this place will take away your child”. Seeing the town,
-  the residents of the town and the festivities which are enjoyed there,
-  would any one bring her there?
-- *koNdu pukku* – You knowing well about her and still bringing her
-  there.
-- *amudha men mozhiyALai* – Her speech is such that, it will give
-  immortality to those who listen to that \[implies that those who
-  listen to thiruvAimozhi will reach paramapadham and will not return\].
-  You have become unfortunate not to hear her speech. That is, after
-  entering thiruththolaivillimangalam, she stopped talking to them. Her
-  speech is as described in SrI rAmAyaNam sundhara kANdam 66.15
-  “*madhurA madhurAlApA*” (one who is beautiful and speaking sweet
-  words). One who desired to listen to her speech, acquired her.
-- *men mozhi* – Difference from amrutham (nectar). amrutham cannot be
-  heard; it can only be tasted. Tenderness is only present in this \[her
-  speech\].
-- *nIr umakku Asai inRi agaRRinIr* – You who have heard her speak and
-  have let her slip from you.
-- *thimir koNdAl oththu niRkum* – She remained silent being unable to
-  enjoy the enjoyable emperumAn as said in “*sthabdhOsi*” (stunned).
-  Also explained as having become fully enlightened and remained silent
-  as said in “*sthabdhOsyutha*” (stunned).
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kumiRum Osai vizhavoli* – The grand festivities have the reverberating sounds of those who recite vEdham, those who sing classical music, those who sing songs, those who recite pAsurams etc which make it impossible for one to distinguish among letters, words and meanings as said in SrI rAmAyaNam ayOdhyA kANdam 6.8 “*thEshAm puNyAhagOshOtha gambhIra madhurasvana: \| ayOdhyAm pUrayAmAsa thUryAnAdhAnunAdhitha: \|\|*” (The sound of vEdha manthram recitations of the vaidhikas along with the sound of the musical instrument thUriya, spread everywhere in ayOdhyA). My goodness! Should one not retain their daughters on hearing this sound! It appears that the sound implies “this place will take away your child”. Seeing the town, the residents of the town and the festivities which are enjoyed there, would any one bring her there?
+- *koNdu pukku* – You knowing well about her and still bringing her there.
+- *amudha men mozhiyALai* – Her speech is such that, it will give immortality to those who listen to that \[implies that those who listen to thiruvAimozhi will reach paramapadham and will not return\]. You have become unfortunate not to hear her speech. That is, after entering thiruththolaivillimangalam, she stopped talking to them. Her speech is as described in SrI rAmAyaNam sundhara kANdam 66.15 “*madhurA madhurAlApA*” (one who is beautiful and speaking sweet words). One who desired to listen to her speech, acquired her.
+- *men mozhi* – Difference from amrutham (nectar). amrutham cannot be heard; it can only be tasted. Tenderness is only present in this \[her speech\].
+- *nIr umakku Asai inRi agaRRinIr* – You who have heard her speak and have let her slip from you.
+- *thimir koNdAl oththu niRkum* – She remained silent being unable to enjoy the enjoyable emperumAn as said in “*sthabdhOsi*” (stunned). Also explained as having become fully enlightened and remained silent as said in “*sthabdhOsyutha*” (stunned).
 - *maRRu ivaL* – If she speaks anything more now …
-- *dhEva dhEva pirAn enRE* – Even while seeing emperumAn here she only
-  thinks “the lord of nithyasUris who doesn’t have any ignorance,
-  appeared here being easily approachable”. Is it possible to redeem
-  her, whose speech matches emperumAn’s supremacy?
-- *enRE nimiyum* – Starting to speak about his simplicity saying “Such
-  great emperumAn is manifesting such simplicity here”, she will be
-  unable to complete the words, and have her lips twirl. With twirling
-  lips and teary eyes.
+- *dhEva dhEva pirAn enRE* – Even while seeing emperumAn here she only thinks “the lord of nithyasUris who doesn’t have any ignorance, appeared here being easily approachable”. Is it possible to redeem her, whose speech matches emperumAn’s supremacy?
+- *enRE nimiyum* – Starting to speak about his simplicity saying “Such great emperumAn is manifesting such simplicity here”, she will be unable to complete the words, and have her lips twirl. With twirling lips and teary eyes.
 - *nekku* – becoming broken
 - *osindhu* – becoming overwhelmed with emotions
 - *karaiyum* – melted to become fluid.
-- *nekku osindhu kariyumE* – As the bank will lose its form during a
-  great flood after loosening and giving up its strength, parAnguSa
-  nAyaki too melted to be not seen in her whole form.
+- *nekku osindhu kariyumE* – As the bank will lose its form during a great flood after loosening and giving up its strength, parAnguSa nAyaki too melted to be not seen in her whole form.
 </details>
 </details>
 </details>

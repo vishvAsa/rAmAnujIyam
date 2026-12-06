@@ -184,25 +184,24 @@ To all these unattached; should this solid truth are one-question?
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fourth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “All his wealth/forms which appear in the form of puNyam (virtues), pApam (vices) etc, were created due to his mercy; you can analyze and understand that none of those is false “.
+In the fourth pAsuram, AzhwAr says “All his wealth/forms which appear in the form of puNyam (virtues), pApam (vices) etc, were created due to his mercy; you can analyze and understand that none of those is false “.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “The radiant glories which were explained previously are all krishNa’s nirhEthuka krupai (causeless mercy) who is having all objects which have puNyam and pApam as his wealth”.
+Subsequently, AzhwAr says “The radiant glories which were explained previously are all krishNa’s nirhEthuka krupai (causeless mercy) who is having all objects which have puNyam and pApam as his wealth”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -236,53 +235,32 @@ The supreme lord krishNa, who is residing in thiruviNNagar which is surrounded b
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *puNNiyam pAvam* – puNyam which is means to joy and pApam which is
-  means to sorrow,
-- *puNarchchi pirivu* – union which is result of puNyam and separation
-  which is result of pApam.
-- *eNNamAy maRappAy* – Remembrance in desired aspects and forgetfulness
-  in undesired aspects.
-- *uNmaiyAy inmaiyAy* – Being what is explained by the words “asthi”
-  (exists) and “nAsthi” (does not exist). Also explained as existence
-  and non-existence. Also explained as chEthanas (sentient beings) and
-  achEthanas (insentient objects).
-- *allanAy* – Being the controller of puNyam and pApam, and not being
-  bound by them.
-- *thiNNam …* – krishNa, the benefactor who has descended to
-  thiruviNNagar which is surrounded by firm mansions which will not be
-  destroyed even during deluge as said in SrIvishNu purANam 5.38.9
-  “*vAsudhEva gruham dhvEkam naplAvayathi sAgara:*” (the ocean \[which
-  breached its shores\] did not destroy krishNa’s palace alone).
-- *innaruLE* – Everything which appears as his wealth/forms in the form
-  of puNyam and pApam, occurs due to his mercy. Is pApam too his mercy?
-  Yes – since it occurs based on chEthana’s previous karma, that is also
-  his mercy only. Irrespective of what he does, can bad things happen
-  due to his mercy? As he shows the bad effects to reform the individual
-  and lead him into good path, that can also be considered as part of
-  his mercy.
-- *in aruL* – Causeless pursuit \[merciful act towards the jIvAthmA to
-  accept it\].
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *puNNiyam pAvam* – puNyam which is means to joy and pApam which is means to sorrow,
+- *puNarchchi pirivu* – union which is result of puNyam and separation which is result of pApam.
+- *eNNamAy maRappAy* – Remembrance in desired aspects and forgetfulness in undesired aspects.
+- *uNmaiyAy inmaiyAy* – Being what is explained by the words “asthi” (exists) and “nAsthi” (does not exist). Also explained as existence and non-existence. Also explained as chEthanas (sentient beings) and achEthanas (insentient objects).
+- *allanAy* – Being the controller of puNyam and pApam, and not being bound by them.
+- *thiNNam …* – krishNa, the benefactor who has descended to thiruviNNagar which is surrounded by firm mansions which will not be destroyed even during deluge as said in SrIvishNu purANam 5.38.9 “*vAsudhEva gruham dhvEkam naplAvayathi sAgara:*” (the ocean \[which breached its shores\] did not destroy krishNa’s palace alone).
+- *innaruLE* – Everything which appears as his wealth/forms in the form of puNyam and pApam, occurs due to his mercy. Is pApam too his mercy? Yes – since it occurs based on chEthana’s previous karma, that is also his mercy only. Irrespective of what he does, can bad things happen due to his mercy? As he shows the bad effects to reform the individual and lead him into good path, that can also be considered as part of his mercy.
+- *in aruL* – Causeless pursuit \[merciful act towards the jIvAthmA to accept it\].
 - *kaithavamE* – There is no exaggeration in what I explain here.
 - *kaNdu koNmingaL* – You all can see for yourself.
 
 Alternatively,
 
-- *kaithavamE* – all that are kruthaka (this world which is recreated
-  during partial deluge), are created due to his causeless pursuit.
+- *kaithavamE* – all that are kruthaka (this world which is recreated during partial deluge), are created due to his causeless pursuit.
 </details>
 </details>
 </details>

@@ -239,25 +239,24 @@ The chanters of this decad will be coveted by the Lord and His devotees, the Aps
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Just as lovers are enjoyed by damsels, those who are well versed in this decad will be enjoyed by SrIvaishNavas”.
+In the end, AzhwAr says “Just as lovers are enjoyed by damsels, those who are well versed in this decad will be enjoyed by SrIvaishNavas”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Just as lovers are enjoyed by damsels, those who are well versed in this decad will be enjoyed by sarvESvaran”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+In the end, AzhwAr says “Just as lovers are enjoyed by damsels, those who are well versed in this decad will be enjoyed by sarvESvaran”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -273,7 +272,7 @@ koNda – having exclusively for himself
 van – very strong, to be agreed upon by the one who gives and the people of the world  
 kaLvan – having mischief  
 adi mEl – on the divine feet  
-kurugUrch chatakOpan – [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)  
+kurugUrch chatakOpan – nammAzhwAr  
 sonna – mercifully spoke  
 paN – tune  
 koL – consuming the words in it  
@@ -291,78 +290,28 @@ madhanar – desirable.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as vAmana is wearing splendorous, divine yagyOpavIdham which is matching his divine form and glory, possessing the expansive earth exclusively for himself, being mischievous, to be agreed upon by the one who gives and the people of the world. [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully spoke on the divine feet of such emperumAn these thousand pAsurams where the tune consumes the words. Among those thousand pAsurams, this sweet decad is for thiruvaNvaNdUr. Those who can practice this decad, will be desired by those who have waist portion which is shining/thin like lightning. With this – it is implied that those who are well versed in this decad will bring joy to the bhAgavathas who are radiant due to not surrendering to anyone else as explained in the middle portion of [thirumanthram](http://ponnadi.blogspot.in/2015/12/rahasya-thrayam.html).
+emperumAn as vAmana is wearing splendorous, divine yagyOpavIdham which is matching his divine form and glory, possessing the expansive earth exclusively for himself, being mischievous, to be agreed upon by the one who gives and the people of the world. nammAzhwAr mercifully spoke on the divine feet of such emperumAn these thousand pAsurams where the tune consumes the words. Among those thousand pAsurams, this sweet decad is for thiruvaNvaNdUr. Those who can practice this decad, will be desired by those who have waist portion which is shining/thin like lightning. With this – it is implied that those who are well versed in this decad will bring joy to the bhAgavathas who are radiant due to not surrendering to anyone else as explained in the middle portion of [thirumanthram](http://ponnadi.blogspot.in/2015/12/rahasya-thrayam.html).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *min koL sEr puri nUl kuRaLAy* – As SrI vAmana who is wearing the
-  divine sacred thread which is having a contrast colour with his dark
-  complexion which outshines lightning \[in its shine\]. The reason for
-  speaking about vAmana form is to highlight his humble entry in the
-  vicinity of [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
-  to offer himself to AzhwAr. It is like the precursor for
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  arrival which is said as in iraNdAm thiruvandhAdhi 81″*pagal kaNdEn*”
-  (I saw the dawn) \[his approaching of parAnguSa nAyaki in the next
-  decad to pacify her\]. Not having the ability to send a messenger, he
-  himself arrives in a dwarf form feeling fully ashamed of being
-  separated from AzhwAr.
-- *agal gyAlam koNda van kaLvan adi mEl* – On the divine feet of the
-  greatly mischievous emperumAn who grabbed everything from mahAbali. It
-  is like the sunrise for “minnidai madavAr” (next decad where he comes
-  looking to be accepted by
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)); that is,
-  just as
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  removed the pride of mahAbali and took everything from him, he united
-  with parAnguSa nAyaki eliminating her pride which she acquired out of
-  romantic quarrel. But, the pride of the enemy is not the same as the
-  pride of a lover. That can be destroyed, but this cannot be destroyed
-  \[since these are intimate interactions\]. When some one manifests
-  anger without any reason \[as in the case of romantic quarrel\], it
-  only increases when the person \[who is the target of the anger\]
-  appears in front. Her anger/pride will not decrease even in his
-  presence.
-- *paN koL Ayiram –* As Izham (an island such as lankA) was filled with
-  bamboo shoots, the tune is abundant \[subduing the words\].
-- *in koL pAdal vallAr* – Those who are well versed in these sweet
-  pAsurams. There is no need for palaSruthi (result of singing the
-  pAsurams); singing this in itself is the enjoyable result.
-- *madhanar minnidaiyavarkkE* – Just like lovers are desired by damsels,
-  those who practice this decad are desired by SrIvaishNavas; if this is
-  not the case \[i.e., if it is taken literally\],why would
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who said in
-  thiruvAimozhi 6.9.9 “*pala nI kAttip paduppAyO*” (Are you trying to
-  finish me showing various worldly pleasures?) and in thiruvAimozhi
-  6.9.8 “*puRaththittu innam keduppAyO*” (are you planning to engage me
-  in worldly pleasures and spoil me further), will now say that they
-  will be enjoyed by women; he is saying that just as damsels enjoy
-  their lovers, they \[those who sing these pAsurams\] will be enjoyed
-  by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  and SrIvaishNavas; even previously, AzhwAr just said “*thAmarai*” (the
-  example) and left out emperumAn’s divine feet \[this is explained in
-  thamizh grammar as “*muRRuvamai*“, where the example is directly
-  highlighted  without the object of the example as in thiruvAimozhi
-  6.9.9 “*thAvi vaiyam koNda thadam thAmaraigatku*” (the lotus flower
-  which measured the world)\]; when an example is exactly matching the
-  object of the example, the example itself can be cited \[without the
-  object of the example\]; same principle can be explained using the
-  words “*adhu pOla*” (like that) and “*adhu thAn*” (only that).
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *min koL sEr puri nUl kuRaLAy* – As SrI vAmana who is wearing the divine sacred thread which is having a contrast colour with his dark complexion which outshines lightning \[in its shine\]. The reason for speaking about vAmana form is to highlight his humble entry in the vicinity of AzhwAr to offer himself to AzhwAr. It is like the precursor for emperumAn‘s arrival which is said as in iraNdAm thiruvandhAdhi 81″*pagal kaNdEn*” (I saw the dawn) \[his approaching of parAnguSa nAyaki in the next decad to pacify her\]. Not having the ability to send a messenger, he himself arrives in a dwarf form feeling fully ashamed of being separated from AzhwAr.
+- *agal gyAlam koNda van kaLvan adi mEl* – On the divine feet of the greatly mischievous emperumAn who grabbed everything from mahAbali. It is like the sunrise for “minnidai madavAr” (next decad where he comes looking to be accepted by AzhwAr); that is, just as emperumAn removed the pride of mahAbali and took everything from him, he united with parAnguSa nAyaki eliminating her pride which she acquired out of romantic quarrel. But, the pride of the enemy is not the same as the pride of a lover. That can be destroyed, but this cannot be destroyed \[since these are intimate interactions\]. When some one manifests anger without any reason \[as in the case of romantic quarrel\], it only increases when the person \[who is the target of the anger\] appears in front. Her anger/pride will not decrease even in his presence.
+- *paN koL Ayiram –* As Izham (an island such as lankA) was filled with bamboo shoots, the tune is abundant \[subduing the words\].
+- *in koL pAdal vallAr* – Those who are well versed in these sweet pAsurams. There is no need for palaSruthi (result of singing the pAsurams); singing this in itself is the enjoyable result.
+- *madhanar minnidaiyavarkkE* – Just like lovers are desired by damsels, those who practice this decad are desired by SrIvaishNavas; if this is not the case \[i.e., if it is taken literally\],why would AzhwAr who said in thiruvAimozhi 6.9.9 “*pala nI kAttip paduppAyO*” (Are you trying to finish me showing various worldly pleasures?) and in thiruvAimozhi 6.9.8 “*puRaththittu innam keduppAyO*” (are you planning to engage me in worldly pleasures and spoil me further), will now say that they will be enjoyed by women; he is saying that just as damsels enjoy their lovers, they \[those who sing these pAsurams\] will be enjoyed by emperumAn and SrIvaishNavas; even previously, AzhwAr just said “*thAmarai*” (the example) and left out emperumAn’s divine feet \[this is explained in thamizh grammar as “*muRRuvamai*“, where the example is directly highlighted  without the object of the example as in thiruvAimozhi 6.9.9 “*thAvi vaiyam koNda thadam thAmaraigatku*” (the lotus flower which measured the world)\]; when an example is exactly matching the object of the example, the example itself can be cited \[without the object of the example\]; same principle can be explained using the words “*adhu pOla*” (like that) and “*adhu thAn*” (only that).
 </details>
 </details>
 </details>

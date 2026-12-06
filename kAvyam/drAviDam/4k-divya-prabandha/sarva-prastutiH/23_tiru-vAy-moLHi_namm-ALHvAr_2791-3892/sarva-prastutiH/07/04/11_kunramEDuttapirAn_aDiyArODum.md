@@ -201,25 +201,24 @@ The Āḻvār feels as if he is one of those who took shelter under mount Govard
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who learn with their hearts this decad,  which enlists emperumAn’s victories, will be granted victories by this decad itself”.
+In the end, AzhwAr says “Those who learn with their hearts this decad,  which enlists emperumAn’s victories, will be granted victories by this decad itself”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -249,44 +248,26 @@ AzhwAr remained united with and having the same nature as the bhAgavathas who ar
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *kunRam eduththa …* – AzhwAr becoming pleased being together with the
-  bhAgavathas who are engaged in emperumAn’s quality of lifting up the
-  gOvardhana hill, and the beauty at that time, recited this pAsuram as
-  an outlet for that joy.
-- *nanRi punaindha Or Ayiram* – The thousand pAsurams which classified
-  sarvESvaran’s parathvam (supremacy) and saulabhyam (simplicity).
-  nanmai (goodness) means telling the samsAri (materialistic person)
-  that emperumAn is the sarvESvaran, he is easily approachable by all
-  and he is the refuge for all; this is what has been mercifully
-  explained by AzhwAr from the first decad. This decad which enlists the
-  victories of sarvESvaran.
-- *mEvik kaRpArkku – venRi tharum* – This decad will grant victories to
-  those who learn this with great attachment. For aiSvaryArthi (those
-  who seek wealth), it will eliminate the hurdles for acquiring wealth;
-  for kaivalyArthi (the one who seeks self-enjoyment), it will eliminate
-  the hurdles \[in that pursuit\]; for bhagavath charaNArthi (those who
-  seek bhagavAn’s divine feet) – for upAsanka (one who pursues karma,
-  gyAna or bhakthi yOgam), it will grant control over senses; for
-  prapanna, it will grant victory over hurdles in performing kainkaryam.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kunRam eduththa …* – AzhwAr becoming pleased being together with the bhAgavathas who are engaged in emperumAn’s quality of lifting up the gOvardhana hill, and the beauty at that time, recited this pAsuram as an outlet for that joy.
+- *nanRi punaindha Or Ayiram* – The thousand pAsurams which classified sarvESvaran’s parathvam (supremacy) and saulabhyam (simplicity). nanmai (goodness) means telling the samsAri (materialistic person) that emperumAn is the sarvESvaran, he is easily approachable by all and he is the refuge for all; this is what has been mercifully explained by AzhwAr from the first decad. This decad which enlists the victories of sarvESvaran.
+- *mEvik kaRpArkku – venRi tharum* – This decad will grant victories to those who learn this with great attachment. For aiSvaryArthi (those who seek wealth), it will eliminate the hurdles for acquiring wealth; for kaivalyArthi (the one who seeks self-enjoyment), it will eliminate the hurdles \[in that pursuit\]; for bhagavath charaNArthi (those who seek bhagavAn’s divine feet) – for upAsanka (one who pursues karma, gyAna or bhakthi yOgam), it will grant control over senses; for prapanna, it will grant victory over hurdles in performing kainkaryam.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Eleventh pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who learn with their hearts this decad,  which enlists emperumAn’s victories, will be granted victories by this decad itself”.
+Eleventh pAsuram. AzhwAr says “Those who learn with their hearts this decad,  which enlists emperumAn’s victories, will be granted victories by this decad itself”.
 
 *kunRam eduththa pirAn adiyArodum*  
 *onRi ninRa satakOpan urai seyal*  
@@ -306,16 +287,6 @@ AzhwAr remained united with and had the same nature as the bhAgavathas who are d
 *वॆऩ्ऱि तरुम् पत्तुम् मेविक् कऱ्पार्क्के*
 
 कोवर्त्तऩत्तैत् तूक्किय महोबगारऩाऩ कण्णऩुक्कु अडियार्गळाऩ पागवदर्गळोडे ऒऩ्ऱागक्कूडि निऩ्ऱ आऴ्वारुडैय आयिरम् पासुरङ्गळुक्कुळ् सर्वेच्वरऩुडैय वॆऱ्ऱिच्चरित्रङ्गळैक् काट्टुम् नऩ्मैयै उडैय इन्द पदिगत्तै अर्त्तत्तुडऩ् कऱ्पवर्गळुक्कु ऎल्लाविदमाऩ वॆऱ्ऱियैयुम् इदु तरुम्।
-
-अडियेऩ् सारदि रामाऩुज तासऩ्
-
-वलैत्तळम् – 
-[https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.org/)
-
-प्रमेयम् (कुऱिक्कोळ्) – <https://koyil.org>  
-प्रमाणम् (क्रन्दङ्गळ्) – <http://granthams.koyil.org/>  
-प्रमादा (आसार्यर्गळ्) – <http://acharyas.koyil.org>  
-श्रीवैष्णवक् कल्वि वलैत्तळम् – <http://pillai.koyil.org>
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
@@ -327,18 +298,7 @@ AzhwAr remained united with and had the same nature as the bhAgavathas who are d
 नन्‍ऱिपुनैन्द ओर् आयिरत्तुळ् इवै,  
 वॆन्‍ऱितरुम् पत्तुम् मेवि क्कऱ्पार्क्के ॥***  
 आळ्वाररु गोवर्धन बॆट्टवन्नु ऎत्तिद परमपोषकनाद कृष्णन , विशिष्टवाद सेवकरुगळाद भागवतर अदे स्वरूप (गुण) गळन्नु हॊंदि , अदे भागवतर जॊतगॆ समागमवागिद्दरु. यारु ई पासुरगळन्नु सरियाद अर्थदॊंदिगॆ पठिसि, इदन्नु कलियुत्तारो, अवरिगॆ ई पासुगळल्लिरुवंतॆ विजय स्थापिसिद भगवंतन हागे , अवरिगू ई हत्तु पासुरगळु . आळ्वारर साविर पासुरदॊंदिगॆ विजयवन्नु प्राप्ति माडुत्तदॆ.  
-नम्माळ्वार् तिरुवडिगळे शरणम्  
-  
-अडियेन् कुमुदवल्लि रामानुज दासि  
-  
-मूल : <https://divyaprabandham.koyil.org/index.php/2020/06/thiruvaimozhi-7-4-simple/>
-
-आर्कैव् माडलागिदॆ : [https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.org/)
-
-प्रमेयं (लक्ष्य) – [https://koyil.org](https://koyil.org/)  
-प्रमाणं (धर्मग्रंथगळु) – [http://granthams.koyil.org](http://granthams.koyil.org/)  
-प्रमाता (बोधकरु) – [http://acharyas.koyil.org](http://acharyas.koyil.org/)  
-श्रीवैष्णव शिक्षण/मक्कळ पोर्टल् – [http://pillai.koyil.org](https://pillai.koyil.org/)
+नम्माळ्वार् तिरुवडिगळे शरणम्
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
@@ -351,17 +311,6 @@ AzhwAr remained united with and had the same nature as the bhAgavathas who are d
 वॆन्ऱि तरुं पत्तुं मेवि क्कऱ्पार्के
 
 अत्युन्नत संरक्षकुडु गोवर्धन गिरिनि ऎत्तिन कृष्णडि विशेष भक्तुलगा उन्न भागवतुललो आळ्वारु उन्नारु; आळ्वारु पाडिन वेयि पाशुरमुललो सर्वेश्वरुनि विजयालनु वॆल्लडिचेसे ई पदिगान्नि अर्धालतो अनुसंधानमु चेसेवारिकि अन्नि अंशाललो विजयमु संभविस्तुंदि.
-
-अडियेन् श्रीदेवि रामानुजदासि
-
-मूलमु : <https://divyaprabandham.koyil.org/index.php/2020/06/thiruvaimozhi-7-4-simple/>
-
-पॊंदुपरिचिन स्थानमु – <https://divyaprabandham.koyil.org/>
-
-प्रमेयमु (गम्यमु) – [https://koyil.org](https://koyil.org/)  
-प्रमाणमु (प्रमाण ग्रंथमुलु) – <http://granthams.koyil.org>  
-प्रमात (आचार्युलु) – <http://acharyas.koyil.org>  
-श्रीवैष्णव विद्य / पिल्लल कोसं – [http://pillai.koyil.org](https://pillai.koyil.org/)
 </details>
 </details>
 </details>

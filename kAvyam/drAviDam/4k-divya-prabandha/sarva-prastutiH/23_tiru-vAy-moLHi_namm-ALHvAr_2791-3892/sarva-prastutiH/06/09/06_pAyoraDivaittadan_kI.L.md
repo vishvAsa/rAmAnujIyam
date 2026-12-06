@@ -175,25 +175,24 @@ There was a time when the Lord was after the Āḻvār, trying to reclaim the er
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the sixth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thinks that emperumAn abandoned him saying “you are unqualified to see me”, and says “Is there anyone who can miss out on you who measured the whole universe without considering the qualification of anyone”.
+In the sixth pAsuram, AzhwAr thinks that emperumAn abandoned him saying “you are unqualified to see me”, and says “Is there anyone who can miss out on you who measured the whole universe without considering the qualification of anyone”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I am melting like wax near fire, desiring to see you who mingled with those who were qualified and unqualified, without any distinction”.
+Subsequently, AzhwAr says “I am melting like wax near fire, desiring to see you who mingled with those who were qualified and unqualified, without any distinction”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Sixth pAsuram. emperumAn says “We will fulfil your desire. There is no doubt; still, since the benefit is for you, you should also put in some effort” and AzhwAr responds “Since when you started having this practice”. Alternatively – See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Sixth pAsuram. emperumAn says “We will fulfil your desire. There is no doubt; still, since the benefit is for you, you should also put in some effort” and AzhwAr responds “Since when you started having this practice”. Alternatively – See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -231,58 +230,30 @@ Oh amazing lord who spread your one divine foot to keep the whole earth which is
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *pAy Or adi vaiththu* – Did the worldly people grieve to have your
-  divine feet placed on their heads? Did you not do that without
-  discriminating between vaSishta (most learned) and chaNdALa (most
-  downtrodden), purely out of your grace?
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pAy Or adi vaiththu* – Did the worldly people grieve to have your divine feet placed on their heads? Did you not do that without discriminating between vaSishta (most learned) and chaNdALa (most downtrodden), purely out of your grace?
 - *pAy Or adi vaiththu* – Spreading one divine foot.
 - *adhan kIzh* – underneath that foot.
-- *paravai nilam ellAm thAy* – All of the world which is surrounded by
-  ocean. thAvi – scaled, measured. He did not just do it out of his
-  sankalpam (vow/will), but physically scaled by spreading his divine
-  feet and measured the same. He is as said in thiruchchandha viruththam
-  32 “*parakka vaiththu aLandhu koNda paRpapAdhan*” (the one with lotus
-  foot who spread it to measure).
-- *Or adiyAl ellA ulagum thada vandha* – Extended the other divine foot
-  up to brahma lOkam and touched it.
+- *paravai nilam ellAm thAy* – All of the world which is surrounded by ocean. thAvi – scaled, measured. He did not just do it out of his sankalpam (vow/will), but physically scaled by spreading his divine feet and measured the same. He is as said in thiruchchandha viruththam 32 “*parakka vaiththu aLandhu koNda paRpapAdhan*” (the one with lotus foot who spread it to measure).
+- *Or adiyAl ellA ulagum thada vandha* – Extended the other divine foot up to brahma lOkam and touched it.
 - *ellA ulagum* – all worlds in between \[earth and brahma lOkam\].
 - *thada vandha* – like how southerly wind gently caresses.
 - *mAyOn* – One who shows great love to touch his own belongings.
-- *unnaik kANbAn varundhi* – Why are you making me pray in my case? Have
-  we changed roles \[before you were desiring to touch everyone, now you
-  are making me pray to be touched by you\]?
-- *enai nALum* – at all times. The short period in between the day
-  AzhwAr was blessed with “*mayarvaRa madhi nalam*” and the day he
-  attains the goal \[reaching paramapadham\]. This short period looks
-  like lengthy period, the time span before emperumAn tried to catch
-  AzhwAr as said in [thiruvAimozhi
-  2.7.6](https://divyaprabandham.koyil.org/index.php/2016/05/thiruvaimozhi-2-7-6-madhusudhanai-anri/)
-  “*edhir sUzhal pukku*” (comes across from the opposite side and
-  catches).
-- *thIyOdu udan sEr mezhugAy* –  I am neither getting finished by
-  entering into fire nor staying away and being safe; I am melting and
-  grieving. Melting and grieving out of internal experience and due to
-  lack of external (physical) experience. As the *nasai* (desire to
-  attain) makes him grieve, *Asai* (the extreme situation caused by lack
-  of experience which makes him unable to sustain himself) makes him
-  melt.
-- *ulagil thirivEnO* – Unable to either be finished or survive happily,
-  I am grieving here like a yAthanASarIram (the subtle body) which is
-  tormenting in hell.
+- *unnaik kANbAn varundhi* – Why are you making me pray in my case? Have we changed roles \[before you were desiring to touch everyone, now you are making me pray to be touched by you\]?
+- *enai nALum* – at all times. The short period in between the day AzhwAr was blessed with “*mayarvaRa madhi nalam*” and the day he attains the goal \[reaching paramapadham\]. This short period looks like lengthy period, the time span before emperumAn tried to catch AzhwAr as said in thiruvAimozhi 2.7.6 “*edhir sUzhal pukku*” (comes across from the opposite side and catches).
+- *thIyOdu udan sEr mezhugAy* –  I am neither getting finished by entering into fire nor staying away and being safe; I am melting and grieving. Melting and grieving out of internal experience and due to lack of external (physical) experience. As the *nasai* (desire to attain) makes him grieve, *Asai* (the extreme situation caused by lack of experience which makes him unable to sustain himself) makes him melt.
+- *ulagil thirivEnO* – Unable to either be finished or survive happily, I am grieving here like a yAthanASarIram (the subtle body) which is tormenting in hell.
 </details>
 </details>
 </details>

@@ -240,25 +240,24 @@ A
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who are experts in this decad, will have infinite SrIvaishNavaSrI (wealth of kainkaryam) and attain [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s divine feet”.
+In the end, AzhwAr says “Those who are experts in this decad, will have infinite SrIvaishNavaSrI (wealth of kainkaryam) and attain emperumAn‘s divine feet”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who are experts in this decad, will have well established wealth in svarUpa (true nature), rUpa (form) and guNa (qualities), and attain krishNa’s divine feet”.
+Subsequently, AzhwAr says “Those who are experts in this decad, will have well established wealth in svarUpa (true nature), rUpa (form) and guNa (qualities), and attain krishNa’s divine feet”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -276,8 +275,8 @@ Er – ploughs
 vaLam – having abundance  
 oN – best  
 kazhani – having fields  
-kurugUr – leader of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org)  
-satakOpan – [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)  
+kurugUr – leader of AzhwArthirunagari  
+satakOpan – nammAzhwAr  
 sonna – mercifully spoke  
 sIr – poetic measurement  
 vaNNam – having chandhas (meter)  
@@ -295,68 +294,40 @@ puguvAr – will attain.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) , the leader of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org), which is having abundance of ploughs and best fields, mercifully spoke about [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), the great benefactor, appearing as krishNa, who is having invigorating form like that of a dark cloud, who is having lotus flower like wide eyes, in this decad among the thousand pAsurams which are having poetic measurement and meter and are in good dhrAvida (thamizh) language, due to revealing the meanings clearly; those who can recite this decad like drinking nectar, will have flourishing nature, form and qualities, and will attain the divine feet of krishNa. It can also be said as – one who recites this with desire, will reach the divine feet of krishNa.
+nammAzhwAr , the leader of AzhwArthirunagari, which is having abundance of ploughs and best fields, mercifully spoke about emperumAn, the great benefactor, appearing as krishNa, who is having invigorating form like that of a dark cloud, who is having lotus flower like wide eyes, in this decad among the thousand pAsurams which are having poetic measurement and meter and are in good dhrAvida (thamizh) language, due to revealing the meanings clearly; those who can recite this decad like drinking nectar, will have flourishing nature, form and qualities, and will attain the divine feet of krishNa. It can also be said as – one who recites this with desire, will reach the divine feet of krishNa.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kAr vaNNan* – One who is having a form like a dark cloud which is invigorating.
+- *kaNNa pirAn* – Appearing as krishNa, and who allowed me enjoy that form.
+- *kamalath thadam kaNNan thannai* – Having divine eyes which are cool and fresh like a pond with well blossomed lotus flowers. It appears that emperumAn‘s eyes fill his whole form. AzhwAr is explaining the form which was shown to console him previously as in thiruvAimozhi 5.1.6 “*niRamudai nAl thadam thOL*“. When AzhwAr became fearful thinking about his own bodily connection, emperumAn glanced with his cool eyes, manifesting his invigorating form and presenting himself fully to AzhwAr – explaining such state.
+- *Er vaLa oN kazhani* – thirunagari which has abundance of ploughs and beautiful fields. vaLam indicates abundance and beauty. Here it is focussing on abundance.
+- *sIr vaNNa oN thamizhgaL* – Beautiful thamizh with best structure. Another explanation – beautiful thamizh with the aspects of poems such as structure and meter. sIr is one aspect of the poem. vaNNam – sound/meter.
+- *Ar vaNNaththAl* – Complete. Another explanation – Ardhal means drinking, as said in “*thoNdarkkamudhuNNa*” (to be drunk as nectar by devotees), those who drink these pAsurams; that is, those who recite it with great desire.
+- *polindhE adik kIzh puguvAr* – Unlike reciting just with confidence of reaching the goal and without the real taste; instead, like emperumAnAr, living for 100 years with SrIvaishNavaSri. Subsequently will enter the divine feet of emperumAn like taking shelter at mother’s comfort.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *kAr vaNNan* – One who is having a form like a dark cloud which is
-  invigorating.
-- *kaNNa pirAn* – Appearing as krishNa, and who allowed me enjoy that
-  form.
-- *kamalath thadam kaNNan thannai* – Having divine eyes which are cool
-  and fresh like a pond with well blossomed lotus flowers. It appears
-  that
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  eyes fill his whole form.
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is
-  explaining the form which was shown to console him previously as in
-  [thiruvAimozhi
-  5.1.6](https://divyaprabandham.koyil.org/index.php/2017/05/thiruvaimozhi-5-1-6-puramara/)
-  “*niRamudai nAl thadam thOL*“. When AzhwAr became fearful thinking
-  about his own bodily connection, emperumAn glanced with his cool eyes,
-  manifesting his invigorating form and presenting himself fully to
-  AzhwAr – explaining such state.
-- *Er vaLa oN kazhani* – thirunagari which has abundance of ploughs and
-  beautiful fields. vaLam indicates abundance and beauty. Here it is
-  focussing on abundance.
-- *sIr vaNNa oN thamizhgaL* – Beautiful thamizh with best structure.
-  Another explanation – beautiful thamizh with the aspects of poems such
-  as structure and meter. sIr is one aspect of the poem. vaNNam –
-  sound/meter.
-- *Ar vaNNaththAl* – Complete. Another explanation – Ardhal means
-  drinking, as said in “*thoNdarkkamudhuNNa*” (to be drunk as nectar by
-  devotees), those who drink these pAsurams; that is, those who recite
-  it with great desire.
-- *polindhE adik kIzh puguvAr* – Unlike reciting just with confidence of
-  reaching the goal and without the real taste; instead, like
-  [emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/),
-  living for 100 years with SrIvaishNavaSri. Subsequently will enter the
-  divine feet of emperumAn like taking shelter at mother’s comfort.
-
-[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thiruvadigaLE SaraNam  
-[emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) thiruvadigaLE SaraNam  
-[piLLAn](http://acharyas.koyil.org/index.php/pillan/) thiruvadigaLE SaraNam  
-[nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) thiruvadigaLE SaraNam  
-[nampiLLai](http://acharyas.koyil.org/index.php/nampillai/) thiruvadigaLE SaraNam  
-[vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/) thiruvadigaLE SaraNam  
-[periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/) thiruvadigaLE SaraNam  
-[vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/) thiruvadigaLE SaraNam  
-[jIyar](http://acharyas.koyil.org/index.php/mamunigal/) thiruvadigaLE SaraNam
+AzhwAr thiruvadigaLE SaraNam  
+emperumAnAr thiruvadigaLE SaraNam  
+piLLAn thiruvadigaLE SaraNam  
+nanjIyar thiruvadigaLE SaraNam  
+nampiLLai thiruvadigaLE SaraNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE SaraNam  
+periyavAchchAn piLLai thiruvadigaLE SaraNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam  
+jIyar thiruvadigaLE SaraNam
 </details>
 </details>
 </details>

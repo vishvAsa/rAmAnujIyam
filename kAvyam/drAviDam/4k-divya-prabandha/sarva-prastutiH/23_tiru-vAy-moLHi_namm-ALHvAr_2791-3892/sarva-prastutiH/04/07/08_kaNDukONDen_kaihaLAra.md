@@ -220,24 +220,23 @@ Having enumerated in the preceding song, the favours already received by him fro
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In eighth pAsuram, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) asks “Now, what is that I have not done for you?” and [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies “You have not arrived for us to see your highness in this samsAram (material realm), to render all services and be uplifted”.
+In eighth pAsuram, emperumAn asks “Now, what is that I have not done for you?” and AzhwAr replies “You have not arrived for us to see your highness in this samsAram (material realm), to render all services and be uplifted”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), out of attachment towards the enjoyable nature of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), desires to see emperumAn, enjoy him and serve him.
+Subsequently, AzhwAr, out of attachment towards the enjoyable nature of emperumAn, desires to see emperumAn, enjoy him and serve him.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
 Eighth pAsuram. As AzhwAr explained \[in the previous pAsuram\] the aspect which he attained, in this pAsuram, he explains what is not yet attained.
 </details>
 
@@ -273,96 +272,31 @@ Oh my lord who is wearing distinguished thiruththuzhAy garland! You are not comi
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *kaNdu koNdu* – To see you to satisfy the hunger of my eyes which were
-  left to starve as said in [thiruvAimozhi
-  3.8.4](https://divyaprabandham.koyil.org/index.php/2016/10/thiruvaimozhi-3-8-4-kaigalal-ara/)
-  “*kANa virumbum en kaNgaL*” (my eyes desire to see). As said in periya
-  thirumozhi 2.5.8 “*aravindham pOnRu nINda kaNNAnaik kaNNArak kaNdu
-  koNdu*” (to the full satisfaction of my eyes to see the one whose eyes
-  resemble lotus flower).
-- *en kaigaL Ara* – As said in [thiruvAimozhi
-  3.8.3](https://divyaprabandham.koyil.org/index.php/2016/10/thiruvaimozhi-3-8-3-vasagame-eththa/)
-  “*thAyavanE enRu thadavum en kaigaL*” (Oh hands will seek out for him
-  saying “Oh one who measured the world!”), to satisfy the need of my
-  hands; as a hungry person would say “*vayiRAra uNdu*” (eat to the full
-  satisfaction of the stomach).
-- *nin thiruppAdhangaL mEl* – On the divine feet which sustain you and
-  give pleasure to you. It is said in periyAzhwAr thirumozhi 1.2.1 as
-  “*pidiththuch chuvaiththuNNum pAdhak kamalam*” (the divine lotus feet
-  you behold and suck on – as a toddler krishNa), they also sustain you.
-  Alternative explanation –  On your divine feet which are apt and
-  enjoyable for me. On your divine feet which is said in [thiruvAimozhi
-  1.5.5](https://divyaprabandham.koyil.org/index.php/2015/08/thiruvaimozhi-1-5-5-maney-nokki/)
-  as “*un thEnE malarum thiruppAdham*” (Your divine feet which is the
-  origin of honey). Previously too, I was engaged like this in worldly
-  matters; instead of that, to be engaged in the divine feet of you who
-  is the apt lord. For the words from mAlathI mAdhava drama “*thvath
-  pAdha pankaja parigrahadhanya janmAbhUyAsam*” (By reaching your lotus
-  like feet, my purpose of life is fulfilled),
-  [ALavandhAr](http://acharyas.koyil.org/index.php/alavandhar/)
-  mercifully explained “The words are nice; but it is not in the
-  proper/apt matter” \[as the context was not in relation to
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and
-  was in worldly dealings\].
-- *eN thisaiyum* … – Matching the greatness of
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  who is the target and matching my own desire. Matching his own desire,
-  AzhwAr says “I want to bring everything I desire \[for emperumAn\]”.
-  His desire spreads in all directions \[Asai means both desire and
-  direction in thamizh\]. This is how the words of those who are
-  desirous to serve, will be; like a hungry person would say “want to
-  eat a whole pot of rice”. Devotees would be as said in SrI rAmAyaNam
-  ayOdhyA kANdam 31.25 “*aham sarvam karishyAmi*” (lakshmaNa says – I
-  will carry out all kainkaryams).
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kaNdu koNdu* – To see you to satisfy the hunger of my eyes which were left to starve as said in thiruvAimozhi 3.8.4 “*kANa virumbum en kaNgaL*” (my eyes desire to see). As said in periya thirumozhi 2.5.8 “*aravindham pOnRu nINda kaNNAnaik kaNNArak kaNdu koNdu*” (to the full satisfaction of my eyes to see the one whose eyes resemble lotus flower).
+- *en kaigaL Ara* – As said in thiruvAimozhi 3.8.3 “*thAyavanE enRu thadavum en kaigaL*” (Oh hands will seek out for him saying “Oh one who measured the world!”), to satisfy the need of my hands; as a hungry person would say “*vayiRAra uNdu*” (eat to the full satisfaction of the stomach).
+- *nin thiruppAdhangaL mEl* – On the divine feet which sustain you and give pleasure to you. It is said in periyAzhwAr thirumozhi 1.2.1 as “*pidiththuch chuvaiththuNNum pAdhak kamalam*” (the divine lotus feet you behold and suck on – as a toddler krishNa), they also sustain you. Alternative explanation –  On your divine feet which are apt and enjoyable for me. On your divine feet which is said in thiruvAimozhi 1.5.5 as “*un thEnE malarum thiruppAdham*” (Your divine feet which is the origin of honey). Previously too, I was engaged like this in worldly matters; instead of that, to be engaged in the divine feet of you who is the apt lord. For the words from mAlathI mAdhava drama “*thvath pAdha pankaja parigrahadhanya janmAbhUyAsam*” (By reaching your lotus like feet, my purpose of life is fulfilled), ALavandhAr mercifully explained “The words are nice; but it is not in the proper/apt matter” \[as the context was not in relation to emperumAn and was in worldly dealings\].
+- *eN thisaiyum* … – Matching the greatness of bhagavAn who is the target and matching my own desire. Matching his own desire, AzhwAr says “I want to bring everything I desire \[for emperumAn\]”. His desire spreads in all directions \[Asai means both desire and direction in thamizh\]. This is how the words of those who are desirous to serve, will be; like a hungry person would say “want to eat a whole pot of rice”. Devotees would be as said in SrI rAmAyaNam ayOdhyA kANdam 31.25 “*aham sarvam karishyAmi*” (lakshmaNa says – I will carry out all kainkaryams).
 - *ugandhu ugandhu* – To go on without diminishing the love.
-- *thoNdarOngaL* – We, who know the intricacies of this kainkaryam
-  (service). After [thiruvAimozhi
-  2.7](https://divyaprabandham.koyil.org/index.php/2016/04/thiruvaimozhi-2-7-kesavan-thamar/)
-  “*kEsavan thamar*“, AzhwAr is not alone.
+- *thoNdarOngaL* – We, who know the intricacies of this kainkaryam (service). After thiruvAimozhi 2.7 “*kEsavan thamar*“, AzhwAr is not alone.
 - *pAdi Ada* – To be singing and dancing out of love.
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) says “This is what I was also planning to do. Once you shed this body, I will bring you to paramapadham and get you engaged in that as said in thaiththirIya upanishath “*Ethath sAmagAyannAsthE*” (the [mukthAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) is singing the sAma gAnam which is explained subsequently)”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies “That is not what I want”.
+emperumAn says “This is what I was also planning to do. Once you shed this body, I will bring you to paramapadham and get you engaged in that as said in thaiththirIya upanishath “*Ethath sAmagAyannAsthE*” (the mukthAthmA is singing the sAma gAnam which is explained subsequently)”, AzhwAr replies “That is not what I want”.
 
-- *sUzh kadal gyAlaththuLLE* – If some one is thirsty in one place,
-  should that person’s thirst be quenched in some other place? I want
-  you to come in to this world surrounded by ocean, to be seen by me,
-  right here.
-- *vaN thuzhAyin kaNNi vEndhE* – While appearing in this samsAram
-  (material realm), you should bless me with that same form which is
-  seen by the residents of paramapadham; you should appear with the same
-  decorations that is shown to nithyasUris.
-- *vandhidagillAyE* –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
-  that it is not sufficient to just say “*kUviyum koLLAy*” (even after
-  calling, you have not accepted me). You are not coming. This is the
-  aspect I have not attained yet. What is the nature of this? Neither
-  has AzhwAr been freed from this material world; nor has he attained
-  \[eternal\] kainkaryam \[in paramapadham\]; this being the case, how
-  can he say “I have attained this aspect; I am yet to attain this other
-  aspect”? Here, one \[kainkaryam\] is the goal, and the other \[being
-  freed from material bondage\] is ancillary to that goal.  AzhwAr
-  considers to have attained freedom from bondage thinking “As I have
-  said in the beginning itself in thiruviruththam 1 ‘*inninRa nIrmai
-  iniyAmuRAmai’* (I cannot bear this existence in this lowly samsArm)
-  and as he is fully capable \[of liberating me\], this bondage must
-  have been extinguished \[by him\]”; and since
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) cannot
-  sustain himself without being engaged in kainkaryam, and since he has
-  not achieved it \[in paramapadham\] yet, he is longing for that.
+- *sUzh kadal gyAlaththuLLE* – If some one is thirsty in one place, should that person’s thirst be quenched in some other place? I want you to come in to this world surrounded by ocean, to be seen by me, right here.
+- *vaN thuzhAyin kaNNi vEndhE* – While appearing in this samsAram (material realm), you should bless me with that same form which is seen by the residents of paramapadham; you should appear with the same decorations that is shown to nithyasUris.
+- *vandhidagillAyE* – AzhwAr is saying that it is not sufficient to just say “*kUviyum koLLAy*” (even after calling, you have not accepted me). You are not coming. This is the aspect I have not attained yet. What is the nature of this? Neither has AzhwAr been freed from this material world; nor has he attained \[eternal\] kainkaryam \[in paramapadham\]; this being the case, how can he say “I have attained this aspect; I am yet to attain this other aspect”? Here, one \[kainkaryam\] is the goal, and the other \[being freed from material bondage\] is ancillary to that goal.  AzhwAr considers to have attained freedom from bondage thinking “As I have said in the beginning itself in thiruviruththam 1 ‘*inninRa nIrmai iniyAmuRAmai’* (I cannot bear this existence in this lowly samsArm) and as he is fully capable \[of liberating me\], this bondage must have been extinguished \[by him\]”; and since AzhwAr cannot sustain himself without being engaged in kainkaryam, and since he has not achieved it \[in paramapadham\] yet, he is longing for that.
 </details>
 </details>
 </details>

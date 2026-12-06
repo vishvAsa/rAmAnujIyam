@@ -201,25 +201,24 @@ And lifted up to Your feet in high heavens.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In seventh pAsuram, as [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s desire was not fulfilled immediately, he thought [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) remains silent thinking “you yourself try and reach me” and says to emperumAn “as the identity, existence etc of all entities are fully under your disposal, instead of showing this samsAram which is turning away from you, mercifully see that I reach your divine feet”.
+In seventh pAsuram, as AzhwAr‘s desire was not fulfilled immediately, he thought emperumAn remains silent thinking “you yourself try and reach me” and says to emperumAn “as the identity, existence etc of all entities are fully under your disposal, instead of showing this samsAram which is turning away from you, mercifully see that I reach your divine feet”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You who are the antharyAmi of everyone should accept me so that I don’t see this cruel sorrow-filled world”.
+Subsequently, AzhwAr says “You who are the antharyAmi of everyone should accept me so that I don’t see this cruel sorrow-filled world”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -256,62 +255,26 @@ As you exist yourself \[i.e., the in-dwelling super soul\] as the movable and im
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *AyE* – Can be considered as “thAyE” (Oh mother!), as said in
-  [sthOthra rathnam
-  5](https://divyaprabandham.koyil.org/index.php/2016/12/sthothra-rathnam-5/)
-  “*mAthA pithA*” (Mother, Father …), Oh one who is all kinds of
-  relationships to me! Alternative explanation,
-- *ivvulagaththu niRpanavum thiriuvanavum nIyE – AyE* – You are the
-  prakAri (substratum) and all the movable and immovable entities of
-  this world are the prakAram (attribute) and thus they all are
-  indicated as “you”.
-- *maRRoru poruLum inRi* – Explaining that there is no entity which is
-  not pervaded by [brahmam
-  (bhagavAn)](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  and existing independently as said in katavalli upanishath 2.4.11
-  “*nEhanAnAsthi kinchana*” (There is no plurality of entities) and in
-  bruhadhAraNyaka upanishath 6.5 “*AthmaivAbhUth thathkEnakampaSyEth*”
-  (once one realises that the world is the body of paramAthmA, he can
-  independently see that one
-  [paramAthmA](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)).
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *AyE* – Can be considered as “thAyE” (Oh mother!), as said in sthOthra rathnam 5 “*mAthA pithA*” (Mother, Father …), Oh one who is all kinds of relationships to me! Alternative explanation,
+- *ivvulagaththu niRpanavum thiriuvanavum nIyE – AyE* – You are the prakAri (substratum) and all the movable and immovable entities of this world are the prakAram (attribute) and thus they all are indicated as “you”.
+- *maRRoru poruLum inRi* – Explaining that there is no entity which is not pervaded by brahmam (bhagavAn) and existing independently as said in katavalli upanishath 2.4.11 “*nEhanAnAsthi kinchana*” (There is no plurality of entities) and in bruhadhAraNyaka upanishath 6.5 “*AthmaivAbhUth thathkEnakampaSyEth*” (once one realises that the world is the body of paramAthmA, he can independently see that one paramAthmA).
 - *nI ninRamaiyAl* – after you exist in such manner.
-- *nOy* … – An
-  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  (soul) will feel joyful or sorrowful for the occurrences on its dhEham
-  (body); since you are having such relationship with me, you \[should\]
-  eliminate these anguishes which are caused by birth. nOy and piNi are
-  synonyms – here they are used to identify mental and physical
-  diseases.
-- *kUyE koL* – You should mercifully call for and accept me instead of
-  thinking “let him come on his own”.
-- *kodu ulagam* – This world which is engaged in worldly pleasures based
-  on sound, touch etc, leaving you aside.
-- *kAttElE* – Like dhrushti visham (the poison which kills on seeing
-  it), if [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) sees
-  this world, he will die. Since AzhwAr is requesting
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) to
-  hide this world from his vision, it is to be understood that he is not
-  seeing it. But when emperumAn shows the world to him just as he
-  mercifully bestowed faultless knowledge and devotion to AzhwAr, AzhwAr
-  will see it. But how does it match with AzhwAr saying “*ivai enna
-  ulagiyaRkai*” (How sad are these worldly situations!) – due to
-  “parahitham” (well-wishing for others), AzhwAr meditated upon that
-  before; here, AzhwAr is saying “You should make sure that such worldly
-  situations do not touch me”.
+- *nOy* … – An AthmA (soul) will feel joyful or sorrowful for the occurrences on its dhEham (body); since you are having such relationship with me, you \[should\] eliminate these anguishes which are caused by birth. nOy and piNi are synonyms – here they are used to identify mental and physical diseases.
+- *kUyE koL* – You should mercifully call for and accept me instead of thinking “let him come on his own”.
+- *kodu ulagam* – This world which is engaged in worldly pleasures based on sound, touch etc, leaving you aside.
+- *kAttElE* – Like dhrushti visham (the poison which kills on seeing it), if AzhwAr sees this world, he will die. Since AzhwAr is requesting emperumAn to hide this world from his vision, it is to be understood that he is not seeing it. But when emperumAn shows the world to him just as he mercifully bestowed faultless knowledge and devotion to AzhwAr, AzhwAr will see it. But how does it match with AzhwAr saying “*ivai enna ulagiyaRkai*” (How sad are these worldly situations!) – due to “parahitham” (well-wishing for others), AzhwAr meditated upon that before; here, AzhwAr is saying “You should make sure that such worldly situations do not touch me”.
 </details>
 </details>
 </details>

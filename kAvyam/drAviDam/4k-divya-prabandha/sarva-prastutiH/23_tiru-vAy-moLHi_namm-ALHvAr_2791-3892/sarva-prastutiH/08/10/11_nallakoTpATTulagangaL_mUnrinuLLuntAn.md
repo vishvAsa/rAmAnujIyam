@@ -292,25 +292,24 @@ Toṇṭaṉūr Nampi, Eccān and a few other great savarts are also said to hav
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who are expert in this decad, will acquire bhAgavatha SEshathvam (servitude towards devotees) which is explained here and live happily with their families”.
+In the end, AzhwAr says “Those who are expert in this decad, will acquire bhAgavatha SEshathvam (servitude towards devotees) which is explained here and live happily with their families”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -326,7 +325,7 @@ kaNNanai – on krishNa
 am – attractive  
 thaN – invigorating  
 kurugUr – controller of AzhwArthirunagari  
-satakOpan – [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)  
+satakOpan – nammAzhwAr  
 solla – by the merciful words  
 patta – created  
 AyiraththuL – among the thousand pAsurams  
@@ -342,87 +341,44 @@ vAzhvar – will live.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is pervading in the expansive three worlds and is having lotus flower like eyes; those who can practice this decad among the thousand pAsurams which were created from the merciful words of [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), the controller of beautiful, invigorating AzhwArthirunagari, will live in gruhasthASramam along with their accepted wife, children et al in the distinguished state of thadhIya SEshathvam.
+emperumAn is pervading in the expansive three worlds and is having lotus flower like eyes; those who can practice this decad among the thousand pAsurams which were created from the merciful words of nammAzhwAr, the controller of beautiful, invigorating AzhwArthirunagari, will live in gruhasthASramam along with their accepted wife, children et al in the distinguished state of thadhIya SEshathvam.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *nalla kOtpAttu ulagangaL* – It appears that only after
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully
-  spoke “*nedumARkadimai*” revealing that bhAgavatha SEshathvam is the
-  ultimate goal, the world became well orgainsed/established.
-- *mUnRin uLLum thAn niRaindha* – It became fresh, even without the need
-  for
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  all pervasive existence.
-- *allik kamalak kaNNanai* –
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  divine eyes too acquired more reddishness and freshness as
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) increasingly
-  became attached to his devotees.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nalla kOtpAttu ulagangaL* – It appears that only after AzhwAr mercifully spoke “*nedumARkadimai*” revealing that bhAgavatha SEshathvam is the ultimate goal, the world became well orgainsed/established.
+- *mUnRin uLLum thAn niRaindha* – It became fresh, even without the need for emperumAn‘s all pervasive existence.
+- *allik kamalak kaNNanai* – emperumAn‘s divine eyes too acquired more reddishness and freshness as AzhwAr increasingly became attached to his devotees.
 - *am thaN kurugUr* – Even the town became attractive and invigorating.
-- *satakOpan sollap patta Ayiram* – Unlike vEdham which has no author,
-  being authored by
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/). vEdham is
-  similar to
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  parathvam \[he is ever existing, without any cause\] and thiruvAimozhi
-  is similar to his avathArams \[where he gets a father and mother\].
+- *satakOpan sollap patta Ayiram* – Unlike vEdham which has no author, being authored by AzhwAr. vEdham is similar to emperumAn‘s parathvam \[he is ever existing, without any cause\] and thiruvAimozhi is similar to his avathArams \[where he gets a father and mother\].
 - *ivaiyum paththum vallArgaL* – Those can practice this decad.
-- *nalla …* – nalla padham (good position) means bhAgavatha SEshathvam,
-  since [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
-  established this principle in this decad; and further.
-- *manai vAzhvar* – They will get to practice gruhastha dharmam (being
-  in married life, following vaidhika principles).
-- *koNda …* – Instead of being in a situation where one thinks one way
-  and one’s family thinks the opposite way, they will live along with
-  their families for the purpose of serving bhAgavathas. \[A beautiful
-  incident is narrated here to highlight how the whole family should be
-  like minded in serving bhAgavathas\] A group of SrIvaishNavas was
-  travelling to thiruvananthapuram. On the way, they were in
-  thirukkOshtiyUr, where they entered the thirumALigai (residence) of
-  selvanambi \[the minister of pANdiya king;
-  [periyAzhwAr](http://acharyas.koyil.org/index.php/periyazhwar/)
-  considered selvanambi as his mentor and had great reverence for him\].
-  At that time, selvanambi was away and his dharma pathni (wife) took
-  the paddy grains which were preserved safely for the subsequent year’s
-  seeding, since there were no other grains there. She cooked a meal
-  with those grains, offered that to
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and
-  fed the SrIvaishNavas to their satisfaction. On the next day, nambi
-  returned and was shocked to see the grains missing. He asked his wife
-  “where are those grains?” and she said “I sowed them so that we can
-  reap them in paramapadham” \[needless to say, selvanambi was
-  overwhelmed with joy\]. There were some great personalities like
-  thoNdanUr nambi, echchAn et al – the whole purpose of their life was
-  to serve bhAgavathas; \[those who are well versed in this decad will
-  acquire their qualities\].
+- *nalla …* – nalla padham (good position) means bhAgavatha SEshathvam, since AzhwAr established this principle in this decad; and further.
+- *manai vAzhvar* – They will get to practice gruhastha dharmam (being in married life, following vaidhika principles).
+- *koNda …* – Instead of being in a situation where one thinks one way and one’s family thinks the opposite way, they will live along with their families for the purpose of serving bhAgavathas. \[A beautiful incident is narrated here to highlight how the whole family should be like minded in serving bhAgavathas\] A group of SrIvaishNavas was travelling to thiruvananthapuram. On the way, they were in thirukkOshtiyUr, where they entered the thirumALigai (residence) of selvanambi \[the minister of pANdiya king; periyAzhwAr considered selvanambi as his mentor and had great reverence for him\]. At that time, selvanambi was away and his dharma pathni (wife) took the paddy grains which were preserved safely for the subsequent year’s seeding, since there were no other grains there. She cooked a meal with those grains, offered that to emperumAn and fed the SrIvaishNavas to their satisfaction. On the next day, nambi returned and was shocked to see the grains missing. He asked his wife “where are those grains?” and she said “I sowed them so that we can reap them in paramapadham” \[needless to say, selvanambi was overwhelmed with joy\]. There were some great personalities like thoNdanUr nambi, echchAn et al – the whole purpose of their life was to serve bhAgavathas; \[those who are well versed in this decad will acquire their qualities\].
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Eleventh pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who are experts in this decad, will acquire bhAgavatha SEshathvam (servitude towards devotees) which is explained here and live happily with their families”.
+Eleventh pAsuram. AzhwAr says “Those who are experts in this decad, will acquire bhAgavatha SEshathvam (servitude towards devotees) which is explained here and live happily with their families”.
 
 *nalla kOtpAttulagangaL mUnRin uLLum thAn niRaindha*  
 *allik kamalak kaNNanai andhaN kurugUrch chatakOpan*  
 *sollap patta AyiraththuL ivaiyum paththum vallArgaL*  
 *nalla padhaththAl manai vAzhvar koNda peNdir makkaLE*
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is pervading in the expansive three worlds and is having lotus flower like eyes; those who can practice this decad among the thousand pAsurams which were created from the merciful words of [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), the controller of beautiful, invigorating AzhwArthirunagari, will live in gruhasthASramam along with their accepted wife, children et al in the distinguished state of thadhIya SEshathvam.
+emperumAn is pervading in the expansive three worlds and is having lotus flower like eyes; those who can practice this decad among the thousand pAsurams which were created from the merciful words of nammAzhwAr, the controller of beautiful, invigorating AzhwArthirunagari, will live in gruhasthASramam along with their accepted wife, children et al in the distinguished state of thadhIya SEshathvam.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
@@ -435,16 +391,6 @@ Eleventh pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says
 *नल्ल पदत्ताल् मऩै वाऴ्वर् कॊण्ड पॆण्डिर् मक्कळे*
 
 उयर्न्ददाऩ इडत्तै उडैय मूऩ्ऱु लोगङ्गळिलुम् ऎम्बॆरुमाऩ् व्याप्तऩाय्, मलर्न्द तामरैप्पूप्पोले इरुक्किऱ तिरुक्कण्गळै उडैयवऩैप् पऱ्ऱ, अऴगिय कुळिर्न्द कुरुगूर्क्कुत् तलैवराऩ नम्माऴ्वाराल् अरुळिच्चॆय्यप् पट्ट आयिरम् पासुरङ्गळुक्कुळ् इन्दप् पदिगत्तैयुम् वल्लवर्गळ् एऱ्ऱुक्कॊळ्ळप्पट्ट मऩैवि मक्कळै उडैयवराय्क् कॊण्डु नल्ल पदत्तै, कुडुम्ब वाऴ्क्कैयिल् नऩ्ऱाग वाऴप् पॆऱुवार्गळ्।
-
-अडियेऩ् सारदि रामाऩुज तासऩ्
-
-वलैत्तळम् – 
-[https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.org/)
-
-प्रमेयम् (कुऱिक्कोळ्) – <https://koyil.org>  
-प्रमाणम् (क्रन्दङ्गळ्) – <http://granthams.koyil.org/>  
-प्रमादा (आसार्यर्गळ्) – <http://acharyas.koyil.org>  
-श्रीवैष्णवक् कल्वि वलैत्तळम् – <http://pillai.koyil.org>
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
@@ -458,18 +404,7 @@ Eleventh pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says
   
 ऎंपॆरुमानरु विस्तारवागुत्तिरुव मूरु लोकगळल्लू हरडिकॊंडिद्दारॆ मत्तु अवरिगॆ कमलद हूगळंतह कण्णुगळिवॆ. यारु ई हत्तु पासुरगळन्नु उत्तेजकवाद आळ्वार् तिरुनगरिय नायकराद नम्माळ्वाररु करुणॆयिंद रचिसिद ऒट्टु मॊत्त साविर पासुरगळल्लि पठिसुत्तारो , अवरु गृहस्ताश्रमदल्लि सरिहॊंदुव पत्नि मत्तु सुतरॊंदिगॆ विशिष्टवाद तदिय शेषत्वम्‍नल्लि संतोषदिंद बाळि बदुकुत्तारॆ.  
   
-नम्माऴ्वार् तिरुवडिगळे शरणम्  
-  
-अडियेन् कुमुदवल्लि रामानुज दासि
-
-मूल : <https://divyaprabandham.koyil.org/index.php/2020/05/thiruvaimozhi-8-10-simple/>
-
-आर्कैव् माडलागिदॆ : [https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.org/)
-
-प्रमेयं (लक्ष्य) – [https://koyil.org](https://koyil.org/)  
-प्रमाणं (धर्मग्रंथगळु) – [http://granthams.koyil.org](http://granthams.koyil.org/)  
-प्रमाता (बोधकरु) – [http://acharyas.koyil.org](http://acharyas.koyil.org/)  
-श्रीवैष्णव शिक्षण/मक्कळ पोर्टल् – [http://pillai.koyil.org](https://pillai.koyil.org/)
+नम्माऴ्वार् तिरुवडिगळे शरणम्
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
@@ -482,17 +417,6 @@ Eleventh pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says
 नल्ल पदत्ताल्‌ मनै वाळ्वर् कॊंड पॆंडीर्‌ मक्कळे
 
 मुल्लोकाललो आणुवणुवुना व्यापिंचि उन्न भगवानुडु, सुंदमैन कमल नयनमुलु कलवाडु;  अंदमैन आह्लादकरमैन आळ्वार्तिरुनगरिनि नियंत्रिंचु नम्माळ्वार्ल दिव्य पलुकुलतो सृष्टिंचबडिन वॆय्यि पाशुरमुललो ई पदिगान्नि अभ्यसिंचि पठिंचगलिगे वारु, गृहस्थाश्रमंलो तम भार्य पिल्ललु मॊदलैनवारितो विशिष्ठ तदीय शेषत्व स्थितिलो जीविस्तारु.
-
-अडियेन् श्रीदेवि रामानुजदासि
-
-मूलमु : <https://divyaprabandham.koyil.org/index.php/2020/06/thiruvaimozhi-8-10-simple/>
-
-पॊंदुपरिचिन स्थानमु – <https://divyaprabandham.koyil.org/>
-
-प्रमेयमु (गम्यमु) – [https://koyil.org](https://koyil.org/)  
-प्रमाणमु (प्रमाण ग्रंथमुलु) – <http://granthams.koyil.org>  
-प्रमात (आचार्युलु) – <http://acharyas.koyil.org>  
-श्रीवैष्णव विद्य / पिल्लल कोसं – [http://pillai.koyil.org](https://pillai.koyil.org/)
 </details>
 </details>
 </details>

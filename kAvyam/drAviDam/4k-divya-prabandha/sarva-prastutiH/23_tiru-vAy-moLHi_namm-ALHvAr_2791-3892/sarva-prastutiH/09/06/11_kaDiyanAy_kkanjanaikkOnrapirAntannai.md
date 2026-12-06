@@ -199,25 +199,24 @@ The chanters of this decad, it is claimed, will get the terrific cycle of birth 
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who are well versed in this decad among the thousand pAsurams composed by me, will have their \[worldly\] birth ended and the samsAra (bondage) which is the root-cause of such birth will be destroyed”.
+In the end, AzhwAr says “Those who are well versed in this decad among the thousand pAsurams composed by me, will have their \[worldly\] birth ended and the samsAra (bondage) which is the root-cause of such birth will be destroyed”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -246,39 +245,25 @@ nammAzhwAr, the leader of AzhwArthirunagari which is having wall around its fort
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *kadiyanAyk kanjanaik konRa pirAn thannai* – emperumAn finished kamsa
-  without anyone else knowing kamsa’s evil thoughts.
-- *kadiyanAy* – Implies, this is not his natural attribute; it is said
-  in periya thirumozhi 5.8.3 “*koNda sIRRam*” (anger which was
-  voluntarily assumed).
-- *pirAn thannai* – One who was the benefactor previously, has now
-  finished me! Finishing the favourable ones is harmful; finishing the
-  enemies is favour.
-- *kodi madhiL thenkurugUr* – It was AzhwArthirunagari which celebrated
-  the victory of krishNa over kamsa, by hoisting the flag; isn’t it
-  natural for the servitors to hoist the flag in their abodes, for the
-  victory of their master?
-- *vadivu amai Ayiram* – Having collective beauty. Being fully
-  beautiful. Since there is victory, there will be praises.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kadiyanAyk kanjanaik konRa pirAn thannai* – emperumAn finished kamsa without anyone else knowing kamsa’s evil thoughts.
+- *kadiyanAy* – Implies, this is not his natural attribute; it is said in periya thirumozhi 5.8.3 “*koNda sIRRam*” (anger which was voluntarily assumed).
+- *pirAn thannai* – One who was the benefactor previously, has now finished me! Finishing the favourable ones is harmful; finishing the enemies is favour.
+- *kodi madhiL thenkurugUr* – It was AzhwArthirunagari which celebrated the victory of krishNa over kamsa, by hoisting the flag; isn’t it natural for the servitors to hoist the flag in their abodes, for the victory of their master?
+- *vadivu amai Ayiram* – Having collective beauty. Being fully beautiful. Since there is victory, there will be praises.
 - *sanmam mudivu eydhi* – Attaining an end for the series of births.
-- *nAsam kaNdIrgaL em kAnalE* – The samsAra which is the root-cause for
-  birth will also be finished. kAnal – mirage. Instead of taking birth
-  here anymore, they will enter where bhagavAn’s qualities can be
-  enjoyed to the full satisfaction.
+- *nAsam kaNdIrgaL em kAnalE* – The samsAra which is the root-cause for birth will also be finished. kAnal – mirage. Instead of taking birth here anymore, they will enter where bhagavAn’s qualities can be enjoyed to the full satisfaction.
 </details>
 </details>
 </details>

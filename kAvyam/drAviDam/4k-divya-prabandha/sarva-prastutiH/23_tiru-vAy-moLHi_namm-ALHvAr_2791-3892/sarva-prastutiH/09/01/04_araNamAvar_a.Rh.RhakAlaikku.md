@@ -176,25 +176,24 @@ In North Maturai born, for our salvation lies therein alone.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fourth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Even after considering ‘these people will protect us during dangers’, giving them wealth etc and be surrendered to them for a long time, they would abandon us during dangerous times; hence you surrender unto [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), the Apathsaka (companion during dangerous times) would himself mercifully incarnate \[to protect us\] even when we have not surrendered unto him”.
+In the fourth pAsuram, AzhwAr says “Even after considering ‘these people will protect us during dangers’, giving them wealth etc and be surrendered to them for a long time, they would abandon us during dangerous times; hence you surrender unto emperumAn, the Apathsaka (companion during dangerous times) would himself mercifully incarnate \[to protect us\] even when we have not surrendered unto him”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -231,72 +230,30 @@ Those who were repeatedly thought to be the refuge for the times when we have no
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *aRRa kAlaikku araNam Avar enRu enRu amaikkap pattAr* – Considering deeply that there should be someone as protector for the times when we have no help, during good times, offering something, surrendering unto them and holding them as refuge. Those who were prepared as help in this manner.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+When asked “How would those who were captivated by wealth etc, help us in dangerous times?” AzhwAr says,
 
-- *aRRa kAlaikku araNam Avar enRu enRu amaikkap pattAr* – Considering
-  deeply that there should be someone as protector for the times when we
-  have no help, during good times, offering something, surrendering unto
-  them and holding them as refuge. Those who were prepared as help in
-  this manner.
+- *iraNam koNda theppar Avar* – Not only would they be ungrateful to the one who did all of these, they would consider having received what is rightful for them, and would feel angry for the days when that person was unable to offer something – such lowly persons who accepted whatever was offered to them. theppar – thapra – chapra.
+- *inRi ittAlum ahdhE* – Even if we don’t offer something and surrender unto them, when there is danger, we will find many who would abandon us. There is no use in surrendering unto those who would abandon us in dangerous times. Alternative explanation – in this manner, if the one who offered thought “here is a protector for us” and surrendered unto that person, and that if that person could die in the meantime, we will end up with the same result.
+- *varuNiththu ennE* – AzhwAr is saying “What is the use of explaining this?” being disgusted with those who harm the ones who first helped them. \[perumAL’s (SrI rAma) reaction to iLaiya perumAL (lakshamaNa) getting angry on kaikEyi is explained here\] SrI rAmAyaNam ayOdhyA kANdam 71.10 “*Athma kAmA sadhA chaNdI krOdhanA prAgya mAni nI*” (iLaiya perumAL blamed kaikEyi along the lines of SrI bharathAzhwAn blaming her to be self centered and cruel); perumAL said “Come on son! You are talking about our middle mother in this manner”; as said in SrI rAmAyaNam AraNya kANdam 16.37 “*na thEmbA madhya mAthAtha karhithavyA kathanchana*” (Son, you cannot degrade your middle mother like this) – you should not speak like this about your mother. *thAmEva* (Only those) – You should only apply the well known remedy. “*ikshvAku nAthasya bharathasya*” (ikshvAku clan’s king bharatha’s) – father has died; bharatha is the leader of this clan, who would properly maintain the kingdom which we have abandoned. “*bharathasya kathAm kuru”* (speak about bharatha) – speak those words which will melt our tongue. Hence, what is the use of speaking about those who consider the favourable acts of an individual to be harmful?
 
-When asked “How would those who were captivated by wealth etc, help us in dangerous times?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says,
+AzhwAr says “Even if you don’t offer anything, there is someone who comes forward and helps when there is a need; you surrender unto him and be protected!”
 
-- *iraNam koNda theppar Avar* – Not only would they be ungrateful to the
-  one who did all of these, they would consider having received what is
-  rightful for them, and would feel angry for the days when that person
-  was unable to offer something – such lowly persons who accepted
-  whatever was offered to them. theppar – thapra – chapra.
-- *inRi ittAlum ahdhE* – Even if we don’t offer something and surrender
-  unto them, when there is danger, we will find many who would abandon
-  us. There is no use in surrendering unto those who would abandon us in
-  dangerous times. Alternative explanation – in this manner, if the one
-  who offered thought “here is a protector for us” and surrendered unto
-  that person, and that if that person could die in the meantime, we
-  will end up with the same result.
-- *varuNiththu ennE* –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
-  “What is the use of explaining this?” being disgusted with those who
-  harm the ones who first helped them. \[perumAL’s (SrI rAma) reaction
-  to iLaiya perumAL (lakshamaNa) getting angry on kaikEyi is explained
-  here\] SrI rAmAyaNam ayOdhyA kANdam 71.10 “*Athma kAmA sadhA chaNdI
-  krOdhanA prAgya mAni nI*” (iLaiya perumAL blamed kaikEyi along the
-  lines of SrI bharathAzhwAn blaming her to be self centered and cruel);
-  perumAL said “Come on son! You are talking about our middle mother in
-  this manner”; as said in SrI rAmAyaNam AraNya kANdam 16.37 “*na thEmbA
-  madhya mAthAtha karhithavyA kathanchana*” (Son, you cannot degrade
-  your middle mother like this) – you should not speak like this about
-  your mother. *thAmEva* (Only those) – You should only apply the well
-  known remedy. “*ikshvAku nAthasya bharathasya*” (ikshvAku clan’s king
-  bharatha’s) – father has died; bharatha is the leader of this clan,
-  who would properly maintain the kingdom which we have abandoned.
-  “*bharathasya kathAm kuru”* (speak about bharatha) – speak those words
-  which will melt our tongue. Hence, what is the use of speaking about
-  those who consider the favourable acts of an individual to be harmful?
-
-[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Even if you don’t offer anything, there is someone who comes forward and helps when there is a need; you surrender unto him and be protected!”
-
-- *vada madhurai …* – Instead of considering that the auspicious
-  qualities such as sauSeelya, saulabhya etc of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  incarnated himself in SrI mathurA for the protection of everyone when
-  no one went and requested him to do so, and being uplifted.
-- *illai kaNdIr sadhirE* – \[Other acts/means\] Involving too much
-  effort with very little benefit – inferior; where there is less effort
-  and best benefit – that is best. Saying “*namO*” (SaraNAgathi) is the
-  effort \[means\]; “*samankoL vIdu*” (attaining SrIvaikuNtam) is the
-  benefit.
+- *vada madhurai …* – Instead of considering that the auspicious qualities such as sauSeelya, saulabhya etc of emperumAn who incarnated himself in SrI mathurA for the protection of everyone when no one went and requested him to do so, and being uplifted.
+- *illai kaNdIr sadhirE* – \[Other acts/means\] Involving too much effort with very little benefit – inferior; where there is less effort and best benefit – that is best. Saying “*namO*” (SaraNAgathi) is the effort \[means\]; “*samankoL vIdu*” (attaining SrIvaikuNtam) is the benefit.
 </details>
 </details>
 </details>

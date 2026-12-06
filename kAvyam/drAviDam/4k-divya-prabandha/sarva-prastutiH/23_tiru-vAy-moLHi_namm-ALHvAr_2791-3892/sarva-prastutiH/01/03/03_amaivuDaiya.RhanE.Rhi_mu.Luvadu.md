@@ -290,25 +290,24 @@ Given that the guNa at the daSakam level is BhagavAn's ananta-saulabhyam, His be
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In this 3rd pAsuram, [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) says that the glories of the confidential nature of the birth/appearance of srIman nArAyaNan, who is the supreme lord, are incomprehensible even for brahmA et al, who are greatly knowledegable.
+In this 3rd pAsuram, nammAzhwAr says that the glories of the confidential nature of the birth/appearance of srIman nArAyaNan, who is the supreme lord, are incomprehensible even for brahmA et al, who are greatly knowledegable.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](https://acharyas.koyil.org/index.php/2013/03/22/vadhi-kesari-azhagiya-manavala-jiyar-english/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) says that the avathAra rahasyam (the confidentiality of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s births) cannot be understood by anyone.
+Subsequently, nammAzhwAr says that the avathAra rahasyam (the confidentiality of bhagavAn‘s births) cannot be understood by anyone.
 
-**Highlights from [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-Similar to [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s introduction.
+Similar to nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)  **
-
-In the first pAsuram, AzhwAr said [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is eLiyan (very simple). In the next pAsuram, his simplicity was elaborated.  In this pAsuram, AzhwAr says that his avathAra rahasyam cannot be comprehended by any one.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+In the first pAsuram, AzhwAr said bhagavAn is eLiyan (very simple). In the next pAsuram, his simplicity was elaborated.  In this pAsuram, AzhwAr says that his avathAra rahasyam cannot be comprehended by any one.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -328,8 +327,8 @@ nilam adhuvAm – being able
 amaivu – intelligent  
 udai – having  
 amararum – dhEvas starting with brahmA  
-yAvaiyum – all [achEthanas](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/) (insentients)  
-yAvarum – all [chEthanas](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) (sentients)  
+yAvaiyum – all achEthanas (insentients)  
+yAvarum – all chEthanas (sentients)  
 thAnAm – being himself  
 amaivu – position  
 udai – having  
@@ -341,95 +340,35 @@ amaivu – apt
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-dhEvas such as brahmA et al have dharmam (virtuous path) that leads to proper result, have attained high position to be engaged in creation, annihilation etc and are very capable/intelligent. Even such dhEvas starting with brahmA cannot comprehend the magnificent nature of the incarnations of the most apt (for being the supreme lord) srIman nArAyaNan who sustains all [chEthanas](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) (sentients) and [achEthanas](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/) (insentients).
+dhEvas such as brahmA et al have dharmam (virtuous path) that leads to proper result, have attained high position to be engaged in creation, annihilation etc and are very capable/intelligent. Even such dhEvas starting with brahmA cannot comprehend the magnificent nature of the incarnations of the most apt (for being the supreme lord) srIman nArAyaNan who sustains all chEthanas (sentients) and achEthanas (insentients).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-Similar to [vAdhi kEsari azhagiya maNavALa jIyar](https://acharyas.koyil.org/index.php/2013/03/22/vadhi-kesari-azhagiya-manavala-jiyar-english/)‘s vyAkyAnam (simple translation).**  **
+Similar to vAdhi kEsari azhagiya maNavALa jIyar‘s vyAkyAnam (simple translation).  
 
-**Highlights from [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+Similar to nampiLLai‘s vyAkyAnam.
 
-Similar to [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)‘s vyAkyAnam**
+Similar to nampiLLai‘s vyAkyAnam.
 
-Similar to [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)  **
-
-- *amaivudai aRaneRi…* – The path of dharmam which leads to the result
-  surely like dhasaratha chakravarthy performing yAgam and soon
-  benefiting with 4 gems (4 children). Like
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  is complete in auspicious qualities, brahmA et al are complete in
-  virtues.
-- *amaivudai mudhal kedal…* – When brahmA creates, everyone wonders if
-  creation was done by
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  himself – he is so meticulous. Similar is the case with samhAram etc.
-  This also includes avAnthara samhAram etc (intermediate annihilation,
-  creation etc). **Note**: brahmA lives for 100 years of 360 days each.
-  There are innumerable brahmAs. Under each brahmA, 14 lOkams exist. In
-  each day of brahmA \[12 hours\], there are 1000 chathur yugams. At the
-  end of brahmA’s day, viz. during the night \[12 hours\], there is no
-  activity. At the end of brahmA’s life, there is mahA praLayam
-  (everything is consumed by
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)).
-  The 1000 yugams are divided into 14 manvantharams (about 70 chathur
-  yugams approximately) – each manvantharam has one indhra, one manu,
-  saptha rishis (seven rishis) etc. At the end of each manvatharam, 10
-  lOkas, up to svarga lOka (5th lOkam coming down from brahma lOka) are
-  dissolved and a new set of 10 lOkas get created again. This could be
-  called as avAnthara praLayam and avAnthara srushti. At the end of each
-  chathur yugam also, lots of annihilation occurs at various locations
-  and dharma will be re-established through fresh progeny. This could
-  also be called as avAnthara praLayam and avAnthara srushti.
-- *aRa nilam adhuvAm* – top-most virtue. brahmA et al are so capable
-  that they need not hear the instructions from
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  even for a second time. They become very obedient and submissive on
-  learning their tasks from
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
-- *yAvaiyum yAvarum* – All
-  [achEthanas](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/)
-  (insentient entities) and
-  [chEthanas](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  (sentient entities)
-- *thAnAm amaivudai nAraNan* – being the antharyAmi for all
-  [chith](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  and
-  [achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/)
-  –
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  is the prakAri (object or substrate) and they are all his prakAra
-  (forms/attributes).
-- *mAyaiyai aRibavar yArE* – It is so difficult to comprehend because he
-  chose to be born as the son of nandhagOpa who is one of his prakAram
-  (form) and made him consider that “this is my son”.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *amaivudai aRaneRi…* – The path of dharmam which leads to the result surely like dhasaratha chakravarthy performing yAgam and soon benefiting with 4 gems (4 children). Like bhagavAn is complete in auspicious qualities, brahmA et al are complete in virtues.
+- *amaivudai mudhal kedal…* – When brahmA creates, everyone wonders if creation was done by bhagavAn himself – he is so meticulous. Similar is the case with samhAram etc. This also includes avAnthara samhAram etc (intermediate annihilation, creation etc). **Note**: brahmA lives for 100 years of 360 days each. There are innumerable brahmAs. Under each brahmA, 14 lOkams exist. In each day of brahmA \[12 hours\], there are 1000 chathur yugams. At the end of brahmA’s day, viz. during the night \[12 hours\], there is no activity. At the end of brahmA’s life, there is mahA praLayam (everything is consumed by bhagavAn). The 1000 yugams are divided into 14 manvantharams (about 70 chathur yugams approximately) – each manvantharam has one indhra, one manu, saptha rishis (seven rishis) etc. At the end of each manvatharam, 10 lOkas, up to svarga lOka (5th lOkam coming down from brahma lOka) are dissolved and a new set of 10 lOkas get created again. This could be called as avAnthara praLayam and avAnthara srushti. At the end of each chathur yugam also, lots of annihilation occurs at various locations and dharma will be re-established through fresh progeny. This could also be called as avAnthara praLayam and avAnthara srushti.
+- *aRa nilam adhuvAm* – top-most virtue. brahmA et al are so capable that they need not hear the instructions from bhagavAn even for a second time. They become very obedient and submissive on learning their tasks from bhagavAn.
+- *yAvaiyum yAvarum* – All achEthanas (insentient entities) and chEthanas (sentient entities)
+- *thAnAm amaivudai nAraNan* – being the antharyAmi for all chith and achith – bhagavAn is the prakAri (object or substrate) and they are all his prakAra (forms/attributes).
+- *mAyaiyai aRibavar yArE* – It is so difficult to comprehend because he chose to be born as the son of nandhagOpa who is one of his prakAram (form) and made him consider that “this is my son”.
 - *aRibavar yArE* – Who can comprehend this greatness? No one can.
-  - nithyasUris cannot comprehend this since they are fully engaged in
-    enjoying
-    [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
-    in paramapadham.
-  - samsAris cannot comprehend this since they don’t have faith in
-    [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/).
-  - brahmA et al are depending on self-effort, so they cannot comprehend
-    this unlimited greatness of
-    [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/).
-  - AzhwArs who are blessed by
-    [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
-    himself, cannot comprehend this since they are immersed in enjoying
-    such
-    [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
-    in these incarnations and they cannot come out of it to comprehend
-    it.
-  - The omniscient lord himself cannot comprehend this since he himself
-    says in bhagavath gIthA 4.9 “*janma karma cha mE dhivyam*” (my birth
-    and activities are so divine that I myself am bewildered thinking
-    about them).
+  - nithyasUris cannot comprehend this since they are fully engaged in enjoying emperumAn in paramapadham.
+  - samsAris cannot comprehend this since they don’t have faith in emperumAn.
+  - brahmA et al are depending on self-effort, so they cannot comprehend this unlimited greatness of emperumAn.
+  - AzhwArs who are blessed by emperumAn himself, cannot comprehend this since they are immersed in enjoying such emperumAn in these incarnations and they cannot come out of it to comprehend it.
+  - The omniscient lord himself cannot comprehend this since he himself says in bhagavath gIthA 4.9 “*janma karma cha mE dhivyam*” (my birth and activities are so divine that I myself am bewildered thinking about them).
 </details>
 </details>
 </details>

@@ -182,25 +182,24 @@ P
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the third pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “All others but [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) would pretend as relatives when there is a benefit for them and will abandon when there is danger; hence, worship krishNa who is the natural Apathsaka (companion during danger) for all”.
+In the third pAsuram, AzhwAr says “All others but emperumAn would pretend as relatives when there is a benefit for them and will abandon when there is danger; hence, worship krishNa who is the natural Apathsaka (companion during danger) for all”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -241,79 +240,32 @@ When they (relatives) see the presence of wealth in his (individual’s) hand, t
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *poruL kai uNdAych chellak kANil* – This individual will open the bag,
-  close the bag and save certain things. When such wealth is actively
-  being accessed by him and seen \[by others\]…
-- *pORRi enRu* – They will speak as if they are fully focussed on the
-  welfare of others. They will say “your wealth should increase
-  further”. He will affectionately look at them thinking “there is
-  someone who is fully caring towards us!”
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *poruL kai uNdAych chellak kANil* – This individual will open the bag, close the bag and save certain things. When such wealth is actively being accessed by him and seen \[by others\]…
+- *pORRi enRu* – They will speak as if they are fully focussed on the welfare of others. They will say “your wealth should increase further”. He will affectionately look at them thinking “there is someone who is fully caring towards us!”
 
 Knowing that he will never become merciless towards them,
 
-- *ERRu ezhuvar* – They will rise saying “We are leaving. Should you not
-  give us something?”
+- *ERRu ezhuvar* – They will rise saying “We are leaving. Should you not give us something?”
 - *iruL …* – When looking at poverty which causes ignorance and sorrow,
-- *ennE enbArum illai* – There is no one to even say “alas!” piLLai
-  thirunaRaiyUr araiyar would explain – An individual gives \[wealth\]
-  to another person and in the end becomes poor; the one who received
-  and became rich even would not come and enquire “how are you doing?”
-  Not just that, if that person who became rich visits the one who
-  initially gave him wealth and spends some time, at least others would
-  think “Oh! This (poor) person is related to that (rich) person” and
-  the poor person can survive with that reputation; but the second
-  person would not even do that.
-- *maruL …* – Now, it is explained that
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  is akarmavaSya (not affected by any karma) incarnates and helps his
-  devotees even when they did not have any wealth to offer, to eliminate
-  their sufferings. For one who incarnated without anyone praying to do
-  so, to destroy the demoniac clan which engages in activities which
-  cause bewilderment in the hearts of chEthanas (sentient beings).
+- *ennE enbArum illai* – There is no one to even say “alas!” piLLai thirunaRaiyUr araiyar would explain – An individual gives \[wealth\] to another person and in the end becomes poor; the one who received and became rich even would not come and enquire “how are you doing?” Not just that, if that person who became rich visits the one who initially gave him wealth and spends some time, at least others would think “Oh! This (poor) person is related to that (rich) person” and the poor person can survive with that reputation; but the second person would not even do that.
+- *maruL …* – Now, it is explained that emperumAn who is akarmavaSya (not affected by any karma) incarnates and helps his devotees even when they did not have any wealth to offer, to eliminate their sufferings. For one who incarnated without anyone praying to do so, to destroy the demoniac clan which engages in activities which cause bewilderment in the hearts of chEthanas (sentient beings).
 
 what should we do for him?
 
-- *aruL koL …* – Other than being the target of his mercy, and becoming
-  uplifted, all one needs to do is to not reject
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  mercy; emperumAn is of the nature that he will praise those who accept
-  his mercy as in [SrI bhagavath gIthA
-  7.18](http://githa.koyil.org/index.php/7-18/) “*udhArA*:” (magnanimous
-  persons). There is nothing in the individual to accept; for emperumAn,
-  there is nothing more to be done, since emperumAn is pUrNa (complete
-  in himself). The relationship \[between paramAthmA and jIvAthmA\] is
-  natural; if the individual decides to pursue emperumAn, emperumAn
-  considers it as his own gain; hence *vilakkAmai* (non-rejection) is
-  the only requirement.
-- *illai kaNdIr araNE* – This is the only protection; everything else
-  will end up as disaster only. Any other means which are considered as
-  protection is similar to a child considering fire to be a bundle of
-  gems. “*AdharENa yadhAsthauthi dhanavantha dhanEchchayA \| thadhAchEth
-  viSvakarthAram kOna muchyEdhabandhanAth \|\|*” (If one who gleefully
-  praises a wealthy person with the desire to acquire wealth, praises
-  the creator of the world with such great desire, why would he not be
-  freed from bondage?) – since he is used to praising others, he would
-  praise highly. But is he praising a magnanimous person? \[No\]
-  dhanavantham – useless blade of grass; there is no real love in him.
-  And who prayed to him? *dhanEchchayA* (those who are interested in
-  wealth). If the same desire is shown towards emperumAn who is the
-  owner of everything, who is much greater than the wealthy person
-  explained previously, emperumAn will not place this individual in a
-  position to praise a mortal person for wealth.
+- *aruL koL …* – Other than being the target of his mercy, and becoming uplifted, all one needs to do is to not reject emperumAn‘s mercy; emperumAn is of the nature that he will praise those who accept his mercy as in SrI bhagavath gIthA 7.18 “*udhArA*:” (magnanimous persons). There is nothing in the individual to accept; for emperumAn, there is nothing more to be done, since emperumAn is pUrNa (complete in himself). The relationship \[between paramAthmA and jIvAthmA\] is natural; if the individual decides to pursue emperumAn, emperumAn considers it as his own gain; hence *vilakkAmai* (non-rejection) is the only requirement.
+- *illai kaNdIr araNE* – This is the only protection; everything else will end up as disaster only. Any other means which are considered as protection is similar to a child considering fire to be a bundle of gems. “*AdharENa yadhAsthauthi dhanavantha dhanEchchayA \| thadhAchEth viSvakarthAram kOna muchyEdhabandhanAth \|\|*” (If one who gleefully praises a wealthy person with the desire to acquire wealth, praises the creator of the world with such great desire, why would he not be freed from bondage?) – since he is used to praising others, he would praise highly. But is he praising a magnanimous person? \[No\] dhanavantham – useless blade of grass; there is no real love in him. And who prayed to him? *dhanEchchayA* (those who are interested in wealth). If the same desire is shown towards emperumAn who is the owner of everything, who is much greater than the wealthy person explained previously, emperumAn will not place this individual in a position to praise a mortal person for wealth.
 </details>
 </details>
 </details>

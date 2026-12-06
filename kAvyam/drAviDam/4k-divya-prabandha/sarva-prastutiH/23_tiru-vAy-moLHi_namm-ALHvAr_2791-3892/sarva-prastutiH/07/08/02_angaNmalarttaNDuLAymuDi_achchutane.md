@@ -166,25 +166,24 @@ And then, the unrelenting Death with cruel eyes.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the second pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is mercifully explaining how [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is having entities such as chandhra (moon), sUrya (sun) etc as his wealth.
+In the second pAsuram, AzhwAr is mercifully explaining how emperumAn is having entities such as chandhra (moon), sUrya (sun) etc as his wealth.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Your highness who has the completeness acquired by fulfilling your desire, should mercifully explain your variegated nature of having chandhra, sUrya etc as your wealth”.
+Subsequently, AzhwAr says “Your highness who has the completeness acquired by fulfilling your desire, should mercifully explain your variegated nature of having chandhra, sUrya etc as your wealth”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -227,59 +226,28 @@ Oh achyutha who is having hair which is decorated with distinguished, honey fill
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *am kaL malar …* – Oh one who is having beautiful thiruththuzhAy which
-  has honey and flower, on your divine hair and having that beauty
-  eternally without any change ever! Experiencing bhagavAn’s wealth is
-  as enjoyable for AzhwAr, as his garland on his hair. piLLAn explains,
-  AzhwAr is reminiscing what he said in the previous decad as in
-  thiruvAimozhi 7.7.9 “*viLginRa pUnthaNduzhAy virai nARa vandhu*” (to
-  spread the fragrance of thiruththuzhAy which has blossomed flower).
-  Here, AzhwAr is enjoying
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  hair through sAkshAthkAram (internal vision) instead of being harmed
-  by uruveLippAdu (visualisation) as said in previous decad “*mAyan
-  kuzhal* *viLginRa pUndhaNdhuzhAy virai nARa vandhu*“.
-- *thingaLum gyAyiRumAy* – As said in SrIvishNu purANam 5.10.13
-  “*sUryAmSu janitham thApam ninyE thArApathiS Samam*” (The heat caused
-  by sun’s rays was removed by the moon, you are being the moon which
-  refreshes chEthanas (sentient beings) by eliminating the heat caused
-  by sun’s rays, and being the sun which eliminates the wetness caused
-  by moon.
-- *sezhum pal sudarAy* – being the stars which have movements which
-  determine the gain and loss of chEthanas.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *am kaL malar …* – Oh one who is having beautiful thiruththuzhAy which has honey and flower, on your divine hair and having that beauty eternally without any change ever! Experiencing bhagavAn’s wealth is as enjoyable for AzhwAr, as his garland on his hair. piLLAn explains, AzhwAr is reminiscing what he said in the previous decad as in thiruvAimozhi 7.7.9 “*viLginRa pUnthaNduzhAy virai nARa vandhu*” (to spread the fragrance of thiruththuzhAy which has blossomed flower). Here, AzhwAr is enjoying emperumAn‘s hair through sAkshAthkAram (internal vision) instead of being harmed by uruveLippAdu (visualisation) as said in previous decad “*mAyan kuzhal* *viLginRa pUndhaNdhuzhAy virai nARa vandhu*“.
+- *thingaLum gyAyiRumAy* – As said in SrIvishNu purANam 5.10.13 “*sUryAmSu janitham thApam ninyE thArApathiS Samam*” (The heat caused by sun’s rays was removed by the moon, you are being the moon which refreshes chEthanas (sentient beings) by eliminating the heat caused by sun’s rays, and being the sun which eliminates the wetness caused by moon.
+- *sezhum pal sudarAy* – being the stars which have movements which determine the gain and loss of chEthanas.
 - *iruLAy* – being the darkness which helps in enjoyment of chEthanas.
-- *pongu pozhi mazhaiyAy* – Being the rain which helps producing crops
-  which help all creatures.
+- *pongu pozhi mazhaiyAy* – Being the rain which helps producing crops which help all creatures.
 - *pugazhAy* – fame which is desired by all
-- *pazhiyAy* – blame which should be eliminated by struggling hard by
-  everyone
+- *pazhiyAy* – blame which should be eliminated by struggling hard by everyone
 - *pinnum* – further
-- *vem kaN vem kURRamumAm* – As said in SrI rAmAyaNam AraNya kANdam 65.4
-  “*purAbhUthvA mrudhurdhAntha: sarva bhUtha hithE ratha: \| na krOdha
-  vaSAm Apanna: prakruthim hAthum arhasi \|\|*” (SrI rAma should not
-  give up his natural calmness and assume anger, after previously being
-  very kind hearted, being in full control over his senses and being
-  desirous of doing good to all creatures), once their conduct becomes
-  too bad, instead of showering his cool glance, he himself shows his
-  cruel glance.
-- *vem kURRam* – Being very cruel-hearted to make demoniac persons cry
-  for water. This explains how
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  becomes the antharyAmi of rudhra etc during samhAram (annihilation).
+- *vem kaN vem kURRamumAm* – As said in SrI rAmAyaNam AraNya kANdam 65.4 “*purAbhUthvA mrudhurdhAntha: sarva bhUtha hithE ratha: \| na krOdha vaSAm Apanna: prakruthim hAthum arhasi \|\|*” (SrI rAma should not give up his natural calmness and assume anger, after previously being very kind hearted, being in full control over his senses and being desirous of doing good to all creatures), once their conduct becomes too bad, instead of showering his cool glance, he himself shows his cruel glance.
+- *vem kURRam* – Being very cruel-hearted to make demoniac persons cry for water. This explains how emperumAn becomes the antharyAmi of rudhra etc during samhAram (annihilation).
 - *ivai enna vichiththiramE* – How variegated are these! Kindly explain.
 </details>
 </details>

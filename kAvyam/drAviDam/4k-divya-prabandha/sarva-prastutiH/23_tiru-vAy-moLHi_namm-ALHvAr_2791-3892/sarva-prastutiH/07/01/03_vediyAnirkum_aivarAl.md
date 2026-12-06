@@ -168,25 +168,24 @@ Alas! this sinner knows not how, by this, You do profit.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the third pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “While you are the protector for the universe in all manner, what benefit is there for you to torment me with the senses and stop me from attaining your divine feet?”.
+In the third pAsuram, AzhwAr says “While you are the protector for the universe in all manner, what benefit is there for you to torment me with the senses and stop me from attaining your divine feet?”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -228,72 +227,30 @@ emperumAn being the root cause of the expansive universe, created it, protected 
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vEdhiyA niRkum* – I happily desired to serve him in all manners. Whatever I prayed for in thiruvAimozhi 3.3.1 “*udanAy manni*” (staying together), is to serve these senses!
+- *vEdhiyA niRkum* – Those which engage in constant torture. While it is said in yajur vEdham “*yAvajjIvam agnihOthram juhuyAth*” (as long as one is alive, one should do agni hOthram (fire ritual)), it also allocates certain times of the day for doing that, as in “*sAyam prAtha:*” (morning and evening); unlike that, whatever I spoke of desiring to serve in all manners to emperumAn, have ended up with these senses.
+- *vinaiyEnai* – Whatever I longed for enjoyment, has become the cause for suffering.
+- *un thiruvadich chAdhiyA vagai nI thaduththu* – What a strong relationship! Their \[AzhwAr – emperumAn\] relationship is such that, AzhwAr can blame emperumAn for his own fault. AzhwAr is speaking as if he performed sAdhanam \[bhakthi yOga etc\] and someone is holding up the results. Stopping me from attaining your divine feet.
+- *en peRudhi* – Do you want to only destroy my nature? If you attain some benefit by my suffering, that is what I need; my aim is to live for you only. iLaiya perumAL (lakshmaNa) who previously said in SrI rAmAyaNam ayOdhyA kANdam 53.31 “*muhUrtham api jeevAva: jalAn mathsyA vivOthruthau”* (if we separate from you we will die like a fish out of the water), when sage dhurvAsa arrived \[and wanted lakshmaNa to interrupt SrI rAma’s meeting which will finish him\], he bid farewell without seeing self’s suffering, saying “I cannot allow disrepute to perumAL (SrI rAma)”.
+- *en peRudhi* – You separated SrI bharathAzhwAn to prove that you abide by your promises; what is the benefit in my case?
+- *andhO* – I have taken such a birth that I am tormented only for the sake of causing disaster to others instead of being at your service. emperumAn who is having “protection of others” as his sole aim, is now acting like cruel person!
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+\[Following section is as per piLLai thirunaRaiyUr araiyar’s view which was highlighted in the pravESam\]
 
-- *vEdhiyA niRkum* – I happily desired to serve him in all manners.
-  Whatever I prayed for in [thiruvAimozhi
-  3.3.1](https://divyaprabandham.koyil.org/index.php/2016/08/thiruvaimozhi-3-3-1-ozhivil-kalam/)
-  “*udanAy manni*” (staying together), is to serve these senses!
-- *vEdhiyA niRkum* – Those which engage in constant torture. While it is
-  said in yajur vEdham “*yAvajjIvam agnihOthram juhuyAth*” (as long as
-  one is alive, one should do agni hOthram (fire ritual)), it also
-  allocates certain times of the day for doing that, as in “*sAyam
-  prAtha:*” (morning and evening); unlike that, whatever I spoke of
-  desiring to serve in all manners to emperumAn, have ended up with
-  these senses.
-- *vinaiyEnai* – Whatever I longed for enjoyment, has become the cause
-  for suffering.
-- *un thiruvadich chAdhiyA vagai nI thaduththu* – What a strong
-  relationship! Their \[AzhwAr – emperumAn\] relationship is such that,
-  AzhwAr can blame emperumAn for his own fault. AzhwAr is speaking as if
-  he performed sAdhanam \[bhakthi yOga etc\] and someone is holding up
-  the results. Stopping me from attaining your divine feet.
-- *en peRudhi* – Do you want to only destroy my nature? If you attain
-  some benefit by my suffering, that is what I need; my aim is to live
-  for you only. iLaiya perumAL (lakshmaNa) who previously said in SrI
-  rAmAyaNam ayOdhyA kANdam 53.31 “*muhUrtham api jeevAva: jalAn mathsyA
-  vivOthruthau”* (if we separate from you we will die like a fish out of
-  the water), when sage dhurvAsa arrived \[and wanted lakshmaNa to
-  interrupt SrI rAma’s meeting which will finish him\], he bid farewell
-  without seeing self’s suffering, saying “I cannot allow disrepute to
-  perumAL (SrI rAma)”.
-- *en peRudhi* – You separated SrI bharathAzhwAn to prove that you abide
-  by your promises; what is the benefit in my case?
-- *andhO* – I have taken such a birth that I am tormented only for the
-  sake of causing disaster to others instead of being at your service.
-  emperumAn who is having “protection of others” as his sole aim, is now
-  acting like cruel person!
-
-\[Following section is as per piLLai thirunaRaiyUr araiyar’s view which was highlighted in the [pravESam](https://divyaprabandham.koyil.org/index.php/2018/07/thiruvaimozhi-7-1-unnilaviya/)\]
-
-- *Adhi* … – Are you not of the nature that you will protect someone
-  even if there is no benefit for you in doing so! This being the case,
-  does your act fit your nature? While you wear divine ornaments such as
-  the divine crown etc which reveal your supremacy and remain amidst the
-  nithyasUris, being the root cause for the universe, you created the
-  expansive earth, you placed it in your stomach and protected it when
-  the danger of deluge loomed, subsequently you spat them out, and then
-  you measured the boundaries and reclaimed it when mahAbali claimed
-  ownership of it, dug it out during intermediary deluge; are you not
-  having the nature to protect everyone in these manners?
-- *thoNdanEn* … – Do we have to seek out for previous incidents to prove
-  that he is the protector?  Is he not the one who eliminated my
-  attachment towards my senses, just as he eliminated madhu, the demon?
-  thoNdan – one who is attached to sensual pleasures. My only complaint
-  is, after manifesting his greatness and eliminating my attachment
-  towards other aspects, now he is still out of my reach.
+- *Adhi* … – Are you not of the nature that you will protect someone even if there is no benefit for you in doing so! This being the case, does your act fit your nature? While you wear divine ornaments such as the divine crown etc which reveal your supremacy and remain amidst the nithyasUris, being the root cause for the universe, you created the expansive earth, you placed it in your stomach and protected it when the danger of deluge loomed, subsequently you spat them out, and then you measured the boundaries and reclaimed it when mahAbali claimed ownership of it, dug it out during intermediary deluge; are you not having the nature to protect everyone in these manners?
+- *thoNdanEn* … – Do we have to seek out for previous incidents to prove that he is the protector?  Is he not the one who eliminated my attachment towards my senses, just as he eliminated madhu, the demon? thoNdan – one who is attached to sensual pleasures. My only complaint is, after manifesting his greatness and eliminating my attachment towards other aspects, now he is still out of my reach.
 </details>
 </details>
 </details>

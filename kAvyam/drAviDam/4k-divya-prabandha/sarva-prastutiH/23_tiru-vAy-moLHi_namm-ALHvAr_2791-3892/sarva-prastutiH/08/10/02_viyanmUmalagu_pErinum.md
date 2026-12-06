@@ -173,25 +173,24 @@ Unto the cloud-hued Lord bedecked with lovely flowers and anklet victorious.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the second pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Even if aiSvaryam (worldly wealth) and kaivalyam (self enjoyment) were attained together, it will not be comparable to bhAgavatha SEshathvam (servitude towards bhAgavathas), the goal that I have attained”.
+In the second pAsuram, AzhwAr says “Even if aiSvaryam (worldly wealth) and kaivalyam (self enjoyment) were attained together, it will not be comparable to bhAgavatha SEshathvam (servitude towards bhAgavathas), the goal that I have attained”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -236,62 +235,32 @@ sarvESvaran has rain-cloud like divine form and his divine feet are decorated wi
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *viyan mU ulagu peRinum* – Even if the astonishing wealth of the three
-  worlds are exclusively given to me.
-- *pOyth thAnE thAnE AnAlum* – Being relieved from bondage in samsAram,
-  and even if exclusively enjoyed the self. Repetition of *thAnE* (self)
-  implies being freed from enjoyment in this samsAram along with the
-  children, grandchildren et al and not enjoying in paramapadham as said
-  in thaiththirIya upanishath “*aham annam aham annam aham annam*” (I am
-  the food enjoyed by bhagavAn – repetition implies emphasis), and
-  enjoying self alone.
-- *puyal …* –
-  [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  enslaved the whole world by showing his divine form which appears like
-  a rain cloud. His divine feet are decorated with flower and anklets of
-  bravery. Implies that
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) has
-  such strong relationship that even if he is ugly, he cannot be given
-  up.
-- *sayamE adimai thalai ninRAr* – Those who serve him without any
-  expectations. Alternative explanation – those who serve him in all
-  manners, being won over by his beauty.
-- *sayam* – May mean either svayam (without expectation) or jayam
-  (victorious).
-- *thiruththAL vaNangi* – Even more than attaining AthmA which is
-  greater than body and eternal, a limb of those who are won over by his
-  beauty, is sufficient – says
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/).
-- *immaiyE payanE inbam* – Instead of having to shed the body here and
-  go somewhere else to enjoy, I got the bliss of enjoying in this world
-  itself. I got it already instead of having to perform some sAdhanam
-  (means) and attain it in the future.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *viyan mU ulagu peRinum* – Even if the astonishing wealth of the three worlds are exclusively given to me.
+- *pOyth thAnE thAnE AnAlum* – Being relieved from bondage in samsAram, and even if exclusively enjoyed the self. Repetition of *thAnE* (self) implies being freed from enjoyment in this samsAram along with the children, grandchildren et al and not enjoying in paramapadham as said in thaiththirIya upanishath “*aham annam aham annam aham annam*” (I am the food enjoyed by bhagavAn – repetition implies emphasis), and enjoying self alone.
+- *puyal …* – sarvESvaran enslaved the whole world by showing his divine form which appears like a rain cloud. His divine feet are decorated with flower and anklets of bravery. Implies that emperumAn has such strong relationship that even if he is ugly, he cannot be given up.
+- *sayamE adimai thalai ninRAr* – Those who serve him without any expectations. Alternative explanation – those who serve him in all manners, being won over by his beauty.
+- *sayam* – May mean either svayam (without expectation) or jayam (victorious).
+- *thiruththAL vaNangi* – Even more than attaining AthmA which is greater than body and eternal, a limb of those who are won over by his beauty, is sufficient – says AzhwAr.
+- *immaiyE payanE inbam* – Instead of having to shed the body here and go somewhere else to enjoy, I got the bliss of enjoying in this world itself. I got it already instead of having to perform some sAdhanam (means) and attain it in the future.
 - *uRumO* – Are they \[aiSvaryam and kaivalyam\] comparable to this?
-- *pAviyEnukkE* – I have committed the sin of having to compare the
-  ultimate goal which is eternal and that which cannot even be
-  considered as goal. Since it is not temporary as aiSvaryam, Athma
-  prApthi (kaivalyam) is considered to be eternal purushArtham; but
-  since it does not involve bhagavath vishayam (engaging in bhagavAn),
-  it is considered as apurushArthAm (not a valid goal);.
+- *pAviyEnukkE* – I have committed the sin of having to compare the ultimate goal which is eternal and that which cannot even be considered as goal. Since it is not temporary as aiSvaryam, Athma prApthi (kaivalyam) is considered to be eternal purushArtham; but since it does not involve bhagavath vishayam (engaging in bhagavAn), it is considered as apurushArthAm (not a valid goal);.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Second pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Even if aiSvaryam (worldly wealth) and kaivalyam (self enjoyment) were attained together, it will not be comparable to bhAgavatha SEshathvam (servitude towards bhAgavathas), the goal that I have attained”.
+Second pAsuram. AzhwAr says “Even if aiSvaryam (worldly wealth) and kaivalyam (self enjoyment) were attained together, it will not be comparable to bhAgavatha SEshathvam (servitude towards bhAgavathas), the goal that I have attained”.
 
 *viyan mUvulagu peRinum pOyth thAnE thAnE AnAlum*  
 *puyal mEgam pOl thirumEni ammAn punai pUngazhal adik kIzh*  

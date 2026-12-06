@@ -176,25 +176,24 @@ The Nāyakī is already emaciated due to separation from her Lord; the dark nigh
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the eighth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “A single night feels like many eons and is hurting very much; [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) has also not come; and moreover even the breeze is torturing me”.
+In the eighth pAsuram, parAnguSa nAyaki says “A single night feels like many eons and is hurting very much; emperumAn has also not come; and moreover even the breeze is torturing me”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) tells those dhEvathAs \[who were called out in previous pAsuram\] “krishNa who eliminates the enemies by taking up arms, has not come; moreover even the breeze is torturing; what can I do?”.
+Subsequently, parAnguSa nAyaki tells those dhEvathAs \[who were called out in previous pAsuram\] “krishNa who eliminates the enemies by taking up arms, has not come; moreover even the breeze is torturing; what can I do?”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -237,102 +236,27 @@ Oh dhEvathAs! What can I do? One night comes to the forefront and stands, and ma
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *dheyvangAL en seygEn* – She can only inform those who are awake, if
-  present.
-- *Or iravu Ezh UzhiyAy* – Previously, when she said “*UzhiyAy*“, she
-  meant “the night alone tortured her”, and here, she is saying “it is
-  torturing in many eons”. As saubhari assumed many forms to enjoy, the
-  night assumed many forms to torture [parAnguSa
-  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/).
-- *mey vandhu ninRu* – As rAvaNa came at the right time \[to capture
-  sIthA when she was alone\], the night came knowing well that
-  [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) is
-  suffering in separation. Not just it has come to obey the rules laid
-  out by
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  \[that night sets out naturally at the end of the day\], it appears as
-  though it specifically wants to torture me and appeared in front of
-  me.
-- *enadhu Avi melivikkum* – It brings back my life and tortures it; the
-  life which is declared to be “dead”, is brought back and tortured;
-  similar to the case of those who steady the already tired persons by
-  giving them some nutrition and then beating them severely again.
-- *kai vandha chakkaraththu* – Is he without the tool which is required
-  to eliminate this suffering? He has the divine chakra in his hand
-  which follows his thoughts and stays in his hand even if does not
-  invite it. That is, he has the tool which is most obedient towards
-  him. He has the tool which acts according to his mood. SrI rAmAyaNam
-  AraNya kANdam 15.29 is explained here. *bhAvagyEna* – When iLaiya
-  perumAL (lakshmaNa) was building the hermitage for SrI rAma and sIthA
-  to stay in the forest, SrI rAma told him to have an assembly hall to
-  meet with rishis and a hall to perform fire rituals; he did not
-  mention specifically to build a private quarters for him to spend with
-  sIthA; but lakshmaNa built that as well, knowing SrI rAma’s heart. He
-  says something through his eyes, he too listens to them through his
-  eyes and completes the task. *kruthagyEna* – not just following SrI
-  rAma’s thoughts; lakshmaNa also knows the heart of dhaSaratha
-  chakravarthi who remained childless for 60000 years and begot SrI
-  rAma, and built palaces which satisfy his desires. *dharmagyEna* – He
-  did not do these tasks just as being a brother, but did them as “duty
-  which must be done”. He performs these tasks considering them to be
-  those duties which are the cause for uplifting himself. *thvayA
-  puthrENa* – You (lakhsmaNa) are the one who delivers dhaSaratha from
-  hell, after his death. dhaSaratha always worried “I will protect rAma
-  as long as I am present; but after me, who will protect him; what
-  shall I do?”; since you fulfil his responsibilities, you are the one
-  who relieves him from his sorrows. *dharmAthmA* – How great of our
-  father! He is a very righteous person; he took care of my protection
-  while he was alive, and like those who establish water shelters for
-  the benefit of others even after their death, he arranged you for my
-  protection. *nasamvruththa:pithAmama* – You may have lost your father
-  but I have not \[since you are there as my father\]. He is having the
-  obedient tool which will complete all tasks as said in SrI rAmAyaNam
-  yudhdha kANdam 28.25 “*rAmasya dhakshinO bAhu:*” (lakshmaNa is like
-  the right arm of SrI rAma).
-- *kaNNan* – When krishNa set out to attack SrI bhIshma, the divine
-  chakra appeared at once in his hand. As SrI bhIshma attacked arjuna
-  relentlessly for long time, arjuna became weakened; when sarvESvaran
-  saw that, he forgot his own vow \[of not taking up arms\], jumped out
-  of the chariot and chased bhIshma with his divine chakra and bhIshma
-  said “come and mercifully kill me”. He said in mahAbhAratham bhIshma
-  parvam 59.98 “*Ehi Ehi pullAmbhuja pathra nEthra ..*” (Come on! come
-  on! Oh one with blossomed lotus petal like eyes) – if I get to enjoy
-  your beautiful eyes shining with anger, even if you discard your vow,
-  there is no loss! *prasahya* – Mercifully severe my head ordering me
-  to lay down my arms, as I am not fearful of you or your bravery.
-  *lOkanAtha* – Though I won’t be defeated by your bravery, I will be
-  defeated by your supremacy.
-- *en kaNNan* – One who gives up his own vow for the benefit of his
-  devotees. Whatever is done for one devotee is as good as doing it for
-  all of them. Everyone who surrenders to him is doing so thinking “he
-  will even give up his own vow for the benefit of his devotees”. If it
-  is said that
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) has
-  some rules which never breaks, there is no guarantee for those who
-  surrender unto him.
-- *thai vandha thaN thenRal* – The cool breeze which came in cool season
-  \[January-February\]; thai varugai – caressing, the cool breeze which
-  reminds the touch of her beloved lord. It is commonly used in the
-  sentence “*thAn senRu maN magaLaith thaivandhAn*” (he went and gently
-  caressed the bhUmi dhEvi).
-- *vem sudaril thAn adumE* – Explained as burning more than hot fire as
-  well as burning like hot fire. The favourable aspect \[cool breeze\]
-  appears different during separation, like the difference between
-  ordinary fire and hellish fire.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *dheyvangAL en seygEn* – She can only inform those who are awake, if present.
+- *Or iravu Ezh UzhiyAy* – Previously, when she said “*UzhiyAy*“, she meant “the night alone tortured her”, and here, she is saying “it is torturing in many eons”. As saubhari assumed many forms to enjoy, the night assumed many forms to torture parAnguSa nAyaki.
+- *mey vandhu ninRu* – As rAvaNa came at the right time \[to capture sIthA when she was alone\], the night came knowing well that parAnguSa nAyaki is suffering in separation. Not just it has come to obey the rules laid out by bhagavAn \[that night sets out naturally at the end of the day\], it appears as though it specifically wants to torture me and appeared in front of me.
+- *enadhu Avi melivikkum* – It brings back my life and tortures it; the life which is declared to be “dead”, is brought back and tortured; similar to the case of those who steady the already tired persons by giving them some nutrition and then beating them severely again.
+- *kai vandha chakkaraththu* – Is he without the tool which is required to eliminate this suffering? He has the divine chakra in his hand which follows his thoughts and stays in his hand even if does not invite it. That is, he has the tool which is most obedient towards him. He has the tool which acts according to his mood. SrI rAmAyaNam AraNya kANdam 15.29 is explained here. *bhAvagyEna* – When iLaiya perumAL (lakshmaNa) was building the hermitage for SrI rAma and sIthA to stay in the forest, SrI rAma told him to have an assembly hall to meet with rishis and a hall to perform fire rituals; he did not mention specifically to build a private quarters for him to spend with sIthA; but lakshmaNa built that as well, knowing SrI rAma’s heart. He says something through his eyes, he too listens to them through his eyes and completes the task. *kruthagyEna* – not just following SrI rAma’s thoughts; lakshmaNa also knows the heart of dhaSaratha chakravarthi who remained childless for 60000 years and begot SrI rAma, and built palaces which satisfy his desires. *dharmagyEna* – He did not do these tasks just as being a brother, but did them as “duty which must be done”. He performs these tasks considering them to be those duties which are the cause for uplifting himself. *thvayA puthrENa* – You (lakhsmaNa) are the one who delivers dhaSaratha from hell, after his death. dhaSaratha always worried “I will protect rAma as long as I am present; but after me, who will protect him; what shall I do?”; since you fulfil his responsibilities, you are the one who relieves him from his sorrows. *dharmAthmA* – How great of our father! He is a very righteous person; he took care of my protection while he was alive, and like those who establish water shelters for the benefit of others even after their death, he arranged you for my protection. *nasamvruththa:pithAmama* – You may have lost your father but I have not \[since you are there as my father\]. He is having the obedient tool which will complete all tasks as said in SrI rAmAyaNam yudhdha kANdam 28.25 “*rAmasya dhakshinO bAhu:*” (lakshmaNa is like the right arm of SrI rAma).
+- *kaNNan* – When krishNa set out to attack SrI bhIshma, the divine chakra appeared at once in his hand. As SrI bhIshma attacked arjuna relentlessly for long time, arjuna became weakened; when sarvESvaran saw that, he forgot his own vow \[of not taking up arms\], jumped out of the chariot and chased bhIshma with his divine chakra and bhIshma said “come and mercifully kill me”. He said in mahAbhAratham bhIshma parvam 59.98 “*Ehi Ehi pullAmbhuja pathra nEthra ..*” (Come on! come on! Oh one with blossomed lotus petal like eyes) – if I get to enjoy your beautiful eyes shining with anger, even if you discard your vow, there is no loss! *prasahya* – Mercifully severe my head ordering me to lay down my arms, as I am not fearful of you or your bravery. *lOkanAtha* – Though I won’t be defeated by your bravery, I will be defeated by your supremacy.
+- *en kaNNan* – One who gives up his own vow for the benefit of his devotees. Whatever is done for one devotee is as good as doing it for all of them. Everyone who surrenders to him is doing so thinking “he will even give up his own vow for the benefit of his devotees”. If it is said that emperumAn has some rules which never breaks, there is no guarantee for those who surrender unto him.
+- *thai vandha thaN thenRal* – The cool breeze which came in cool season \[January-February\]; thai varugai – caressing, the cool breeze which reminds the touch of her beloved lord. It is commonly used in the sentence “*thAn senRu maN magaLaith thaivandhAn*” (he went and gently caressed the bhUmi dhEvi).
+- *vem sudaril thAn adumE* – Explained as burning more than hot fire as well as burning like hot fire. The favourable aspect \[cool breeze\] appears different during separation, like the difference between ordinary fire and hellish fire.
 </details>
 </details>
 </details>

@@ -191,25 +191,24 @@ Parāṅkuśa Nāyakī’s mind leaps back to the churning of the Milk-ocean, wh
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In seventh pAsuram – Mother says “My daughter desires for the thiruththuzhAy (thuLasi) from the divine feet of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who placed [periya pirAtti (Sri mahAlakshmi)](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) on his divine chest during the churning of the ocean to get nectar”.
+In seventh pAsuram – Mother says “My daughter desires for the thiruththuzhAy (thuLasi) from the divine feet of emperumAn who placed periya pirAtti (Sri mahAlakshmi) on his divine chest during the churning of the ocean to get nectar”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -240,49 +239,30 @@ madangum – withers (being distressed)
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is having huge garland in his divine chest, keeping it ready for the attractive [Sri mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) who is having the divine name of “thiru” (SrI), who is having eternally enjoyable stage of womanhood, who is having saundharyam (beauty) etc as a result of \[perfect\] femininity and is having the lotus flower as her seat; Oh girls who are having radiant forehead! my humble daughter who is attractive like a slender twig is desiring for the strung attractive cool fresh thiruththuzhAy (thuLasi) garland which is on the divine feet of such emperumAn and withers (being distressed).
+emperumAn is having huge garland in his divine chest, keeping it ready for the attractive Sri mahAlakshmi who is having the divine name of “thiru” (SrI), who is having eternally enjoyable stage of womanhood, who is having saundharyam (beauty) etc as a result of \[perfect\] femininity and is having the lotus flower as her seat; Oh girls who are having radiant forehead! my humble daughter who is attractive like a slender twig is desiring for the strung attractive cool fresh thiruththuzhAy (thuLasi) garland which is on the divine feet of such emperumAn and withers (being distressed).
 
 Implies that, mother wants to see her daughter to be radiant like them.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *madandhaiyai* – being in the stage of womanhood which is always
-  enjoyable.
-- *vaN kamalath thirumAdhinai* – [Sri
-  mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) who
-  is having beautiful lotus flower as her residence.
-- *thadam koL* … –
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  placed SrI mahAlakshmi in his chest which is spacious to be the
-  private quarters for her, and is having garland which is indicative of
-  his control/wealth. As said in SrIvishNu purANam 1.9.105 “*paSyathAm
-  sarvadhEvAnAm yayau vakshasthalam harE:*” (Amidst all the dhEvas
-  (celestial beings) who were watching, SrI mahAlakshmi ascended the
-  divine chest of SrI hari), during the churning of ocean to get nectar,
-  that mahAlakshmi desires to climb his divine chest, emperumAn accepts
-  her. My daughter \[says AzhwAr’s mother\] desired for the richly
-  strung attractive cool fresh thuLasi flower from the divine feet of
-  such emperumAn, and due to not getting it, she fell down and remained
-  in a withered posture.
-- *vAL nudhaleer* – Oh girls who have forehead which has radiance! when
-  will I see her in your splendour?
-- *en madak kombE* – Without separating from me, she remains steadfast
-  in her goal and suffering as a result of that.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *madandhaiyai* – being in the stage of womanhood which is always enjoyable.
+- *vaN kamalath thirumAdhinai* – Sri mahAlakshmi who is having beautiful lotus flower as her residence.
+- *thadam koL* … – emperumAn who placed SrI mahAlakshmi in his chest which is spacious to be the private quarters for her, and is having garland which is indicative of his control/wealth. As said in SrIvishNu purANam 1.9.105 “*paSyathAm sarvadhEvAnAm yayau vakshasthalam harE:*” (Amidst all the dhEvas (celestial beings) who were watching, SrI mahAlakshmi ascended the divine chest of SrI hari), during the churning of ocean to get nectar, that mahAlakshmi desires to climb his divine chest, emperumAn accepts her. My daughter \[says AzhwAr’s mother\] desired for the richly strung attractive cool fresh thuLasi flower from the divine feet of such emperumAn, and due to not getting it, she fell down and remained in a withered posture.
+- *vAL nudhaleer* – Oh girls who have forehead which has radiance! when will I see her in your splendour?
+- *en madak kombE* – Without separating from me, she remains steadfast in her goal and suffering as a result of that.
 </details>
 </details>
 </details>

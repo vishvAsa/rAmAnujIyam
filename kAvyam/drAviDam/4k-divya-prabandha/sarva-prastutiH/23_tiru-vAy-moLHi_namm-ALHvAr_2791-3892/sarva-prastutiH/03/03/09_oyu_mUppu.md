@@ -209,25 +209,24 @@ Of fatiguing old age, birth, death and pestilence.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In ninth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “To bestow us the kainkaryam and to remove our hurdles, thirumalai is not needed; [thiruvEnkatamudaiyAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is a part of thirumalai, himself is sufficient”.
+In ninth pAsuram – AzhwAr says “To bestow us the kainkaryam and to remove our hurdles, thirumalai is not needed; thiruvEnkatamudaiyAn who is a part of thirumalai, himself is sufficient”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “the ability to remove the hurdles by [thiruvEnkatamudaiyAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is [dhESikan (leader)](http://acharyas.koyil.org/index.php/sriman-narayanan/), is due to his relationship with the dhESam (divine abode), thirumalai”.
+Subsequently, AzhwAr says “the ability to remove the hurdles by thiruvEnkatamudaiyAn who is dhESikan (leader), is due to his relationship with the dhESam (divine abode), thirumalai”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Ninth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explained in the previous two pAsurams that thirumalai AzhwAr (divine hill) himself will remove his hurdles and bestow the goal. Here he asks “Is thirumalai AzhwAr required to remove my hurdles and bestow the goal? Is a part of thirumalai AzhwAr not sufficient to accomplish that?”. Here “a part” indicates “thirumalai appan” (SrInivAsan). [thiruvEnkatamudaiyAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is glorified in periya thirumozhi 7.10.3 as “*vadamAmalai uchchi*” (the peak of the great northern hill).
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Ninth pAsuram. AzhwAr explained in the previous two pAsurams that thirumalai AzhwAr (divine hill) himself will remove his hurdles and bestow the goal. Here he asks “Is thirumalai AzhwAr required to remove my hurdles and bestow the goal? Is a part of thirumalai AzhwAr not sufficient to accomplish that?”. Here “a part” indicates “thirumalai appan” (SrInivAsan). thiruvEnkatamudaiyAn is glorified in periya thirumozhi 7.10.3 as “*vadamAmalai uchchi*” (the peak of the great northern hill).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -255,60 +254,27 @@ krishNa who is residing in thiruvEnkatam is the one who destroys old age  that 
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *OyumUppup piRappu iRappu* – janma (birth), jarA (old age), maraNa
-  (death) and vyAdhi (disease) will disappear. Since it is saying “Oyum”
-  (will be gone) now, we understand that since time immemorial they have
-  continuously troubled us without giving any break.
-- *piNi vIyumARu sevyAn thiruvEnkataththu Ayan*–  Should be read as
-  “*piNi vIyumARu sevyAn thiruvEnkataththu Ayan*” (krishNa residing in
-  thiruvEnkatam will remove the diseases/sufferings) \[“*piNi vIymARu
-  seyvAn*” (one who eliminates hurdles) is an adjective for
-  “*thiruvEnkataththu Ayan*“\]. One who is now residing in thiruvEnkatam
-  to eliminate our sufferings, would he not have stayed in “*kalangAp
-  perunagaram*” (unshakeable paramapadham) if were to let us continue to
-  toil here? Here *piNi* includes all types of sufferings which arise
-  from bodily bondage (birth, old age, disease. death). But why is it
-  said “*piNi vIyumARu seyvAn*” (will remove all diseases” here? It is
-  to indicate that he has descended here to eliminate the sufferings of
-  this world. Thus, it indicates that
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
-  nature is to eliminate others’ sufferings. Unless he himself descends
-  and removes these hurdles, for this
-  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  who is *eli elumban* (very meek and incapable), there is no way to
-  eliminate them.
-- *nAL malarAm adith thAmarai* … – On seeing his feet, “old age, birth,
-  death, disease” will be destroyed. To eliminate the hurdles, one is
-  asked to drink this bitter pill (sarcasm – it should be read as “the
-  most enjoyable divine feet”). Like the ones who keep fresh flowers on
-  their head, to carry heavy burden.
-- *vAy uLLum* … – vAy (speech) and manas (mind) is indicated as a sample
-  for speech, mind and body. For those who pursue the divine feet
-  through their mind, speech and body. Placing in speech means as said
-  in mudhal thiruvandhAdhi 95 “*OvAdhuraikkum urai*” (constant recital
-  without any break). Placing in mind means not forgetting subsequently.
-  Thus by engaging in the natural duty of the senses, the hurdles that
-  are contrary to the nature of the self and those that come about
-  incidentally, will disappear.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *OyumUppup piRappu iRappu* – janma (birth), jarA (old age), maraNa (death) and vyAdhi (disease) will disappear. Since it is saying “Oyum” (will be gone) now, we understand that since time immemorial they have continuously troubled us without giving any break.
+- *piNi vIyumARu sevyAn thiruvEnkataththu Ayan*–  Should be read as “*piNi vIyumARu sevyAn thiruvEnkataththu Ayan*” (krishNa residing in thiruvEnkatam will remove the diseases/sufferings) \[“*piNi vIymARu seyvAn*” (one who eliminates hurdles) is an adjective for “*thiruvEnkataththu Ayan*“\]. One who is now residing in thiruvEnkatam to eliminate our sufferings, would he not have stayed in “*kalangAp perunagaram*” (unshakeable paramapadham) if were to let us continue to toil here? Here *piNi* includes all types of sufferings which arise from bodily bondage (birth, old age, disease. death). But why is it said “*piNi vIyumARu seyvAn*” (will remove all diseases” here? It is to indicate that he has descended here to eliminate the sufferings of this world. Thus, it indicates that bhagavAn‘s nature is to eliminate others’ sufferings. Unless he himself descends and removes these hurdles, for this AthmA who is *eli elumban* (very meek and incapable), there is no way to eliminate them.
+- *nAL malarAm adith thAmarai* … – On seeing his feet, “old age, birth, death, disease” will be destroyed. To eliminate the hurdles, one is asked to drink this bitter pill (sarcasm – it should be read as “the most enjoyable divine feet”). Like the ones who keep fresh flowers on their head, to carry heavy burden.
+- *vAy uLLum* … – vAy (speech) and manas (mind) is indicated as a sample for speech, mind and body. For those who pursue the divine feet through their mind, speech and body. Placing in speech means as said in mudhal thiruvandhAdhi 95 “*OvAdhuraikkum urai*” (constant recital without any break). Placing in mind means not forgetting subsequently. Thus by engaging in the natural duty of the senses, the hurdles that are contrary to the nature of the self and those that come about incidentally, will disappear.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Ninth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “the ability to remove the hurdles by [thiruvEngadamudaiyAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is [dhESikan (leader)](http://acharyas.koyil.org/index.php/sriman-narayanan/), is due to his relationship with the dhESam (divine abode), thirumalai”.
+Ninth pAsuram. AzhwAr says “the ability to remove the hurdles by thiruvEngadamudaiyAn who is dhESikan (leader), is due to his relationship with the dhESam (divine abode), thirumalai”.
 
 *Oyum mUppup piRappiRappup piNi*  
 *vIyumARu seyvAn thiruvEngadaththu*  

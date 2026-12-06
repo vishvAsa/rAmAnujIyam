@@ -332,27 +332,26 @@ aham hi sarva yaj~nAnAm bhoktA ca prabhureva ca । (gItA 9.24)
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
-It is explained that [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is the object of all worshippable aspects.
+It is explained that bhagavAn is the object of all worshippable aspects.
 
-**Highlights from [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-It is explained that everything is sustained by [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/).
+It is explained that everything is sustained by emperumAn.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](https://acharyas.koyil.org/index.php/2013/03/22/vadhi-kesari-azhagiya-manavala-jiyar-english/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) sustaining everything in the form of protection is explained through vaiyadhikaraNyam (that he is the one who is related to all different entities).
+Subsequently, emperumAn sustaining everything in the form of protection is explained through vaiyadhikaraNyam (that he is the one who is related to all different entities).
 
-**Highlights from [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-Sustenance (of everything) is also under the disposal of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) through vaiyadhikaraNyam.
+Sustenance (of everything) is also under the disposal of bhagavAn through vaiyadhikaraNyam.
 
-**Highlights from [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)  **
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+nammAzhwAr says sthithi (sustenance) is also under emperumAn‘s disposal Just like the true nature is (explained in previous pAsuram). A person may control a house. Another person may control a village. Another may control a crowd. Another person (indhra) may control 3 worlds (bhUr, bhUva:, suva:). Another person (brahmA) may control 14 worlds (from brahma lOkam to pAthALa lOkam). Irrespective of the person protecting a house or the 14 worlds, it is because of bhagavAn being the antharAthmA (in-dwelling soul) that they are able to protect and they get protected. Without his presence, no one will have the independant ability to control/protect anything. This is explained in vishNu purANam “*nahi pAlanasAmarthyam ruthE sarvEswaram harim*”  (Other than the supreme lord hari, no one has the (natural) ability to protect others).
 
-[nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) says sthithi (sustenance) is also under [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)‘s disposal Just like the true nature is (explained in previous pAsuram). A person may control a house. Another person may control a village. Another may control a crowd. Another person (indhra) may control 3 worlds (bhUr, bhUva:, suva:). Another person (brahmA) may control 14 worlds (from brahma lOkam to pAthALa lOkam). Irrespective of the person protecting a house or the 14 worlds, it is because of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) being the antharAthmA (in-dwelling soul) that they are able to protect and they get protected. Without his presence, no one will have the independant ability to control/protect anything. This is explained in vishNu purANam “*nahi pAlanasAmarthyam ruthE sarvEswaram harim*”  (Other than the supreme lord hari, no one has the (natural) ability to protect others).
-
-As explained in thaiththirIya upanishath “*yadhvEdhAdhau svara: prOkthO vEdhAnthE cha prathishtitha:*” – whatever is created from [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) during srushti (creation) will settle back into bhagavAn himself during layam (devolution), just like jewels are taken out of a jewel box, worn and then placed back in the jewel box. That praNavam, which has akAram as the first letter indicates [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) as the rakshaka (protector). That [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is the [sarvEswaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) – supreme lord.
+As explained in thaiththirIya upanishath “*yadhvEdhAdhau svara: prOkthO vEdhAnthE cha prathishtitha:*” – whatever is created from bhagavAn during srushti (creation) will settle back into bhagavAn himself during layam (devolution), just like jewels are taken out of a jewel box, worn and then placed back in the jewel box. That praNavam, which has akAram as the first letter indicates bhagavAn as the rakshaka (protector). That bhagavAn is the sarvEswaran – supreme lord.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -375,95 +374,44 @@ ninRanar – situated as the antharAthmA
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-Different adhikAris (qualified persons) based on their level of knowledge take shelter of different dhEvathAs according to their desire assuming them as their master who will fulfil their desires. It is appropriate for those dhEvathAs to be the ones who fulfil those desires. But, it is [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is the master of everyone who stays as the antharAthmA (in-dwelling soul) of those dhEvathAs, ensures that such persons who desire for certain goals get their goals fulfilled according to their karmA.
+Different adhikAris (qualified persons) based on their level of knowledge take shelter of different dhEvathAs according to their desire assuming them as their master who will fulfil their desires. It is appropriate for those dhEvathAs to be the ones who fulfil those desires. But, it is bhagavAn who is the master of everyone who stays as the antharAthmA (in-dwelling soul) of those dhEvathAs, ensures that such persons who desire for certain goals get their goals fulfilled according to their karmA.
 
-*avaravar vidhivazhi adaiya ninRanar* is also explained as follows. [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) is present as the antharAthmA of those dhEvathAs who can take shelter of [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) (as explained in sAsthram) to fulfill the desires of their devotees.
+*avaravar vidhivazhi adaiya ninRanar* is also explained as follows. emperumAn is present as the antharAthmA of those dhEvathAs who can take shelter of emperumAn (as explained in sAsthram) to fulfill the desires of their devotees.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-Persons worship indhra et al through jyOthishtOmam etc, according to their gyAnam considering them as their benefactor. Those dhEvathAs are quite capable of fulfilling the desires of such persons who worship them as applicable for such worship. How is this possible? By following the principles of sAsthram, if a dhEvathA is worshiped, [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) being the antharyAmi of that dhEvathA, facilitates the fulfillment of such results as he is the real object of worship.
+Persons worship indhra et al through jyOthishtOmam etc, according to their gyAnam considering them as their benefactor. Those dhEvathAs are quite capable of fulfilling the desires of such persons who worship them as applicable for such worship. How is this possible? By following the principles of sAsthram, if a dhEvathA is worshiped, bhagavAn being the antharyAmi of that dhEvathA, facilitates the fulfillment of such results as he is the real object of worship.
 
-Many pramANams  from bhagavath gIthA etc., are highlighted to establish this principle. Since [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/), being the antharAthmA of everything, is the true object of worship and the true benefactor of all fruits, protecting everything is also under his full disposal.
+Many pramANams  from bhagavath gIthA etc., are highlighted to establish this principle. Since emperumAn, being the antharAthmA of everything, is the true object of worship and the true benefactor of all fruits, protecting everything is also under his full disposal.
 
-**Highlights from [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s vyAkyAnam  **
-
-Very similar to [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam.
+**Highlights from nanjIyar‘s vyAkyAnam**
+Very similar to nampiLLai‘s vyAkyAnam.
 
 *avaravar* is explained as individuals who are different based on their guNam (quality) of sathvam (goodness), rajas (passion) and thamas (ignorance).
 
-**Highlights from [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)‘s vyAkyAnam**
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-Very similar to [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam.
+Very similar to nampiLLai‘s vyAkyAnam.
 
-**Highlights from [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)  **
-
-- *avaravar* – In thamizh “*avaravar*” when casually said indicates
-  “someone” (that means, not so important persons). nampiLLai explains
-  that
-  [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
-  does not give much importance to such worshippers of other dhEvathAs.
-  It also indicates different types of persons.
-- *thamadhamadhu* – their goals which are different based on their
-  quality (sathvam, rajas, thamas).
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *avaravar* – In thamizh “*avaravar*” when casually said indicates “someone” (that means, not so important persons). nampiLLai explains that AzhwAr does not give much importance to such worshippers of other dhEvathAs. It also indicates different types of persons.
+- *thamadhamadhu* – their goals which are different based on their quality (sathvam, rajas, thamas).
 - *aRivaRi* – the gyAnam (knowledge) which leads to such goals.
-- *vagaivagai* – due to the different types of desires, they may pursue
-  different types of means to attain the goal
-- Based on the guNam, one has ruchi (taste/desire) for the goals and
-  such desire will lead to the particular means to attain such goals. 
-  An individual may be filled with rajO guNam (passion) or with thamO
-  guNam (ignorance, lethargy, etc) or misra sathvam (tainted sathvam –
-  since sudhdha sathvam is very rare to see) – so their gyAnam will also
-  be in the same mode.
-- *avaravar iRaiyavar ena adi adivargaL* – Those dhEvathAs are very
-  difficult to worship and please. In some cases, they (rudhra) insisted
-  to their devotees to kill their own son and bring the flesh,
-  (skandhan) insisted his devotee to bring the flesh of a goat etc. But
-  to please
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
-  just an anjali (namaskAram – folded hands) is sufficient as explained
-  in bharathwAja samhithai “*anjali: paramA mudhrA kshipiram
-  dhEvaprasAdhinI*” (anjali is the ultimate act which induces the
-  blessings of
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)).
-  [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
-  says “*adi adaivargaL*” (will take shelter of lotus feet) as he is
-  used to that in his group (of
-  [AzhwArs](https://acharyas.koyil.org/index.php/azhwars/)). When
-  sugrIva did not help srI rAma and lakshmaNa as promised, lakshmaNa
-  came and gave a huge roar and created fear in the hearts of sugrIva.
-  On hearing that sugrIva asked hanumAn what to do and hanumAn said just
-  perform an anjali and that will please lakshmaNa (and srI rAma too).
-- *avaravar iRaiyavar kuRaivilar* – the ones who are worshiping are
-  doing according to their nature and the ones who are worshiped are
-  being the benefactor according to their nature – everything is
-  appropriate according to their situation.
-- *iRaiyavar* – Since
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  is the supreme god for the worshippers, the dhEvathAs and
-  [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
-  himself as explained in nArAyaNa sUktham “*pathim visvasya*” (master
-  of everyone).
-- As explained in bhagavath gIthA by
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  himself, whoever worships other dhEvathAs with bhakthi will reach such
-  dhEvathA and get his/her desires fulfilled.
-- When a son gets angry with his mother and leaves home, the mother will
-  try to help him through others. Similarly, when jIvAthmAs are not
-  mature enough to worship [srIman
-  nArAyaNan](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
-  directly, emperumAn will help them through the dhEvathAs whom he has
-  himself appointed. It is because of his existence that jIvAthmAs are
-  able to approach such dhEvathAs and such dhEvathAs are able to protect
-  them. If he does not allow that, these dhEvathAs are as good as a
-  scarecrow which stands protecting the fields.
+- *vagaivagai* – due to the different types of desires, they may pursue different types of means to attain the goal
+- Based on the guNam, one has ruchi (taste/desire) for the goals and such desire will lead to the particular means to attain such goals. An individual may be filled with rajO guNam (passion) or with thamO guNam (ignorance, lethargy, etc) or misra sathvam (tainted sathvam – since sudhdha sathvam is very rare to see) – so their gyAnam will also be in the same mode.
+- *avaravar iRaiyavar ena adi adivargaL* – Those dhEvathAs are very difficult to worship and please. In some cases, they (rudhra) insisted to their devotees to kill their own son and bring the flesh, (skandhan) insisted his devotee to bring the flesh of a goat etc. But to please bhagavAn, just an anjali (namaskAram – folded hands) is sufficient as explained in bharathwAja samhithai “*anjali: paramA mudhrA kshipiram dhEvaprasAdhinI*” (anjali is the ultimate act which induces the blessings of bhagavAn). nammAzhwAr says “*adi adaivargaL*” (will take shelter of lotus feet) as he is used to that in his group (of AzhwArs). When sugrIva did not help srI rAma and lakshmaNa as promised, lakshmaNa came and gave a huge roar and created fear in the hearts of sugrIva. On hearing that sugrIva asked hanumAn what to do and hanumAn said just perform an anjali and that will please lakshmaNa (and srI rAma too).
+- *avaravar iRaiyavar kuRaivilar* – the ones who are worshiping are doing according to their nature and the ones who are worshiped are being the benefactor according to their nature – everything is appropriate according to their situation.
+- *iRaiyavar* – Since bhagavAn is the supreme god for the worshippers, the dhEvathAs and nammAzhwAr himself as explained in nArAyaNa sUktham “*pathim visvasya*” (master of everyone).
+- As explained in bhagavath gIthA by bhagavAn himself, whoever worships other dhEvathAs with bhakthi will reach such dhEvathA and get his/her desires fulfilled.
+- When a son gets angry with his mother and leaves home, the mother will try to help him through others. Similarly, when jIvAthmAs are not mature enough to worship srIman nArAyaNan directly, emperumAn will help them through the dhEvathAs whom he has himself appointed. It is because of his existence that jIvAthmAs are able to approach such dhEvathAs and such dhEvathAs are able to protect them. If he does not allow that, these dhEvathAs are as good as a scarecrow which stands protecting the fields.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Fifth pAsuram. Subsequently, [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) sustaining everything in the form of protection is explained through vaiyadhikaraNyam.
+Fifth pAsuram. Subsequently, emperumAn sustaining everything in the form of protection is explained through vaiyadhikaraNyam.
 
 Note: vaiyadhikaraNyam means two or more aspects having different substrata. It also means two or more words which are focussed on explaining different entities.
 
@@ -472,7 +420,7 @@ Note: vaiyadhikaraNyam means two or more aspects having different substrata. It 
 *avaravar iRaiyavar kuRaivilar iRaiyavar*  
 *avaravar vidhi vazhi adaiya ninRanarE*
 
-Different adhikAris (qualified persons) based on their level of knowledge take shelter of different dhEvathAs according to their desire assuming them as their master who will fulfil their desires. It is appropriate for those dhEvathAs to be the ones who fulfil those desires. But, it is [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is the master of everyone who stays as the antharAthmA (in-dwelling soul) of those dhEvathAs, ensuring that such persons who desire for certain goals get their goals fulfilled according to their karma.
+Different adhikAris (qualified persons) based on their level of knowledge take shelter of different dhEvathAs according to their desire assuming them as their master who will fulfil their desires. It is appropriate for those dhEvathAs to be the ones who fulfil those desires. But, it is bhagavAn who is the master of everyone who stays as the antharAthmA (in-dwelling soul) of those dhEvathAs, ensuring that such persons who desire for certain goals get their goals fulfilled according to their karma.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>

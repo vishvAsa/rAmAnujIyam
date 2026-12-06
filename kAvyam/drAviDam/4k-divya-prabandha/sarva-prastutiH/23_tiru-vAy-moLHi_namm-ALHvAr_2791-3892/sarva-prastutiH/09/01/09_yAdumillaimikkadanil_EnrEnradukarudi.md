@@ -169,25 +169,24 @@ Who, in North Maturai, with banners atop the castles, was born.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the ninth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who considered something other than [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as rakshaka (protector) and surrendered unto that entity, will become a disaster losing their previous position too; hence, there is no refuge other than him”.
+In the ninth pAsuram, AzhwAr says “Those who considered something other than emperumAn as rakshaka (protector) and surrendered unto that entity, will become a disaster losing their previous position too; hence, there is no refuge other than him”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -228,57 +227,28 @@ There is no other benefit greater than that \[kainkaryam\]; those who are repeat
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam. 
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam. 
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *yAdhum …* – Holding on to something other than bhagavAn, saying
-  “there is no refuge other than this” and considering it as the refuge.
-  Having the faith which is explained in “*samarthO dhruSya thE
-  kaSchith*” (only
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
-  capable of removing dangers and granting wealth), in worldly aspects.
-- *kAdhu seyvAn kUdhai seydhu* – Just as someone tries to pierce the
-  ear, but ends up mutilating the whole ear.
-- *kadai muRai vAzhakkaiyum pOm* – There is a lowly life – this is the
-  life with children, with lots of ups and downs in this samsAram; even
-  that will be spoilt. During dangerous times, other dhEvathathAs will
-  not be of any help; having placed the burden on those dhEvathAs, the
-  individual will lose everything, even those aspects which could have
-  been fulfilled by self.
-- *mA thugil …* – While kamsa is living \[a rich life\],
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is
-  considering the flags which are hoisted by kamsa as those which are
-  hoisted to celebrate krishNa’s birth. While SiSupAla performed all
-  rituals meant for pANigrahaNam (marriage with rukmiNi pirAtti),
-  krishNa considered those rituals to be for his own sake and married
-  \[rukmiNi pirAtti\].
-- *thAdhu …* – One whose divine shoulders are decorated with garlands
-  such as vaijayanthi etc. No other benefit is required \[this divine
-  sight itself is sufficient\].
-- *allAl illai kaNdIr saraNE* – There is no other entity who can be our
-  refuge.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *yAdhum …* – Holding on to something other than bhagavAn, saying “there is no refuge other than this” and considering it as the refuge. Having the faith which is explained in “*samarthO dhruSya thE kaSchith*” (only emperumAn is capable of removing dangers and granting wealth), in worldly aspects.
+- *kAdhu seyvAn kUdhai seydhu* – Just as someone tries to pierce the ear, but ends up mutilating the whole ear.
+- *kadai muRai vAzhakkaiyum pOm* – There is a lowly life – this is the life with children, with lots of ups and downs in this samsAram; even that will be spoilt. During dangerous times, other dhEvathathAs will not be of any help; having placed the burden on those dhEvathAs, the individual will lose everything, even those aspects which could have been fulfilled by self.
+- *mA thugil …* – While kamsa is living \[a rich life\], AzhwAr is considering the flags which are hoisted by kamsa as those which are hoisted to celebrate krishNa’s birth. While SiSupAla performed all rituals meant for pANigrahaNam (marriage with rukmiNi pirAtti), krishNa considered those rituals to be for his own sake and married \[rukmiNi pirAtti\].
+- *thAdhu …* – One whose divine shoulders are decorated with garlands such as vaijayanthi etc. No other benefit is required \[this divine sight itself is sufficient\].
+- *allAl illai kaNdIr saraNE* – There is no other entity who can be our refuge.
 
 When explained in context of *kaivalya* (self enjoyment),
 
-- *yAdhum …* – Thinking “there is nothing greater than this self
-  enjoyment”, though there is the joy of enjoying bhagavAn, the
-  individual focusses on self enjoyment; just as a person who tries to
-  pierce the ear, trying many times and ends up even losing the ear, the
-  individual who is in samsAram where there is scope for surrendering
-  unto bhagavAn, ends up even losing the option to enjoy in worldly
-  pleasures \[by attaining kaivalyam\]; hence, krishNa, who is greater
-  than everyone, is the ultimate goal.
+- *yAdhum …* – Thinking “there is nothing greater than this self enjoyment”, though there is the joy of enjoying bhagavAn, the individual focusses on self enjoyment; just as a person who tries to pierce the ear, trying many times and ends up even losing the ear, the individual who is in samsAram where there is scope for surrendering unto bhagavAn, ends up even losing the option to enjoy in worldly pleasures \[by attaining kaivalyam\]; hence, krishNa, who is greater than everyone, is the ultimate goal.
 </details>
 </details>
 </details>

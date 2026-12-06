@@ -170,25 +170,24 @@ Waging the battle fierce in his citadel, putting the tripled Rudra askance.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the seventh pAsuram, when asked “Isn’t thirunAdu (paramapadham) our goal?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “thiruvARanviLai is our goal and [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is present there, is our means”.
+In the seventh pAsuram, when asked “Isn’t thirunAdu (paramapadham) our goal?” AzhwAr says “thiruvARanviLai is our goal and emperumAn who is present there, is our means”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “krishNa who eliminated anirudhdha’s enemy bANa amd severed his shoulders, is the apt means for us”.
+Subsequently, AzhwAr says “krishNa who eliminated anirudhdha’s enemy bANa amd severed his shoulders, is the apt means for us”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Seventh pAsuram. When asked “You said thiruvARanviLai is the goal; but isn’t [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) the goal?”; [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Am I capable to say no? Can you not listen to my philosophy?” and elaborates the same as “Whatever is attained as a result of upAsanam (means) becomes part of the result \[example – the path leading to paramapadham, reaching dhivyadhESam etc\]; whatever helps to enhance the result, is also part of the result \[example – kainkaryam to bhagavAn, kainkaryam in dhivyadhESam etc\]; hence, that dhivyadhESam itself is the goal; bhagavAn is the means who brings us there; this is my philosophy”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Seventh pAsuram. When asked “You said thiruvARanviLai is the goal; but isn’t emperumAn the goal?”; AzhwAr says “Am I capable to say no? Can you not listen to my philosophy?” and elaborates the same as “Whatever is attained as a result of upAsanam (means) becomes part of the result \[example – the path leading to paramapadham, reaching dhivyadhESam etc\]; whatever helps to enhance the result, is also part of the result \[example – kainkaryam to bhagavAn, kainkaryam in dhivyadhESam etc\]; hence, that dhivyadhESam itself is the goal; bhagavAn is the means who brings us there; this is my philosophy”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -224,65 +223,29 @@ ilam – we are not having.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-thiruvARanviLai, the great city which is surrounded by flower-filled gardens, can be said as the great city, paramapadham; [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), the great benefactor who is eternally residing in this dhivyadhESam, who is greatly attached towards his devotees, who incarnated as krishNa, the master of nithyasUris, entered bANa’s town, stopped rudhra, performed greatly valorous battles, and severed the thousand shoulders of bANa; other than such emperumAn, we are not having any means (to attain the dhivyadhESam).
+thiruvARanviLai, the great city which is surrounded by flower-filled gardens, can be said as the great city, paramapadham; emperumAn, the great benefactor who is eternally residing in this dhivyadhESam, who is greatly attached towards his devotees, who incarnated as krishNa, the master of nithyasUris, entered bANa’s town, stopped rudhra, performed greatly valorous battles, and severed the thousand shoulders of bANa; other than such emperumAn, we are not having any means (to attain the dhivyadhESam).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *nIL nagaram adhuvE* – This is the ultimate destination which is
-  eternal residence for those who entered there and where there is no
-  bewilderment as said in [mUnRAm thiruvandhAdhi
-  51](https://divyaprabandham.koyil.org/index.php/2018/04/munram-thiruvandhadhi-51/)
-  “*kalangAp perunagar*” (paramapadham which is without any
-  bewilderment), and from where there is no return as said in chAndhOgya
-  upanishath 8.15 “*na cha punarAvarthathE*” (there is no return).
-- *malar …* – It appears as the ultimate destination for
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  himself too. The benefactor who resides in the great city of
-  thiruvARanviLai which is surrounded by evergreen gardens.
-- *nedumAl …* – Being the lord of nithyasUris, incarnating as krishNa
-  due to the affection towards those who have inclination towards him in
-  this samsAram, travelling from one ocean \[west coast – dhvArakA\] to
-  another ocean \[east coast – chONithapuram\], eliminating the pride of
-  rudhra who considered himself to be the lord and who vowed to protect
-  bANa fully, and engaged in valorous battles to make rudhra think “I
-  will never consider myself as a dhEvathA to vouch for the protection
-  of anyone”. SrI vishNu purANam 5-33-41 “*krishNa krishNa mahAbAhO
-  jAnEthvAm purushOththamam* ” (rudhra says – Oh krishNa, with mighty
-  arms! I know that you are the greatest among all souls). As said in
-  “*Anaikkum thanakkuth thakka vAdham*” (elephant has problems matching
-  its size), dhEvathAs are more ignorant than us \[humans\]. \[Are they
-  ignorant?\] When
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  broke a weak bow, the dhEvas thought him to be great as said in SrI
-  rAmAyaNam bAla kANdam 75.19 “*adhikam mE nirE vishNum*” (they thought
-  vishNu to be superior to rudhra).
-- *vANanai Ayiram thOL thuNiththAn* – He eliminated the shoulders and
-  let bANa live thinking “ushA cannot become fatherless”.
-- *saraN* – He is the gataka (connector – means) and thiruvARanviLai is
-  the prApyam (goal). As
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  is the prApyan (goal) himself arrived and remained in that
-  dhivyadhESam, there is nothing wrong in highlighting the abode to be
-  the goal. A sarvAdhika (supreme entity) should be the means and the
-  one who grants the result; hence he is the means, and the result is
-  that dhivyadhESam.
-- *anRi maRRu onRu ilamE* – We will not consider anything else as the
-  means and goal.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nIL nagaram adhuvE* – This is the ultimate destination which is eternal residence for those who entered there and where there is no bewilderment as said in mUnRAm thiruvandhAdhi 51 “*kalangAp perunagar*” (paramapadham which is without any bewilderment), and from where there is no return as said in chAndhOgya upanishath 8.15 “*na cha punarAvarthathE*” (there is no return).
+- *malar …* – It appears as the ultimate destination for emperumAn himself too. The benefactor who resides in the great city of thiruvARanviLai which is surrounded by evergreen gardens.
+- *nedumAl …* – Being the lord of nithyasUris, incarnating as krishNa due to the affection towards those who have inclination towards him in this samsAram, travelling from one ocean \[west coast – dhvArakA\] to another ocean \[east coast – chONithapuram\], eliminating the pride of rudhra who considered himself to be the lord and who vowed to protect bANa fully, and engaged in valorous battles to make rudhra think “I will never consider myself as a dhEvathA to vouch for the protection of anyone”. SrI vishNu purANam 5-33-41 “*krishNa krishNa mahAbAhO jAnEthvAm purushOththamam* ” (rudhra says – Oh krishNa, with mighty arms! I know that you are the greatest among all souls). As said in “*Anaikkum thanakkuth thakka vAdham*” (elephant has problems matching its size), dhEvathAs are more ignorant than us \[humans\]. \[Are they ignorant?\] When emperumAn broke a weak bow, the dhEvas thought him to be great as said in SrI rAmAyaNam bAla kANdam 75.19 “*adhikam mE nirE vishNum*” (they thought vishNu to be superior to rudhra).
+- *vANanai Ayiram thOL thuNiththAn* – He eliminated the shoulders and let bANa live thinking “ushA cannot become fatherless”.
+- *saraN* – He is the gataka (connector – means) and thiruvARanviLai is the prApyam (goal). As emperumAn who is the prApyan (goal) himself arrived and remained in that dhivyadhESam, there is nothing wrong in highlighting the abode to be the goal. A sarvAdhika (supreme entity) should be the means and the one who grants the result; hence he is the means, and the result is that dhivyadhESam.
+- *anRi maRRu onRu ilamE* – We will not consider anything else as the means and goal.
 </details>
 </details>
 </details>

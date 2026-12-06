@@ -162,25 +162,24 @@ There are frequent references, in this decad. to the Divine Mother. Nampiḻḷa
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fourth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is becoming restless saying “For you who are present along with nappinnaip pirAtti in thirunAvAy which has divine gardens which are suitable to accept all service, when will I who am accepted by you to perform true service, engage in service of your divine feet”.
+In the fourth pAsuram, AzhwAr is becoming restless saying “For you who are present along with nappinnaip pirAtti in thirunAvAy which has divine gardens which are suitable to accept all service, when will I who am accepted by you to perform true service, engage in service of your divine feet”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -215,47 +214,26 @@ Oh perfect enjoyer of nappinnaip pirAtti who is complete in all qualities, who i
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nALEl aRiyEn enakku uLLana* – He is saying “I don’t know the day when I will get this opportunity”; or saying “I don’t know as to how long I need to wait for this”.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+When asked “While the result is guaranteed, why the anxiety?” AzhwAr says,
 
-- *nALEl aRiyEn enakku uLLana* – He is saying “I don’t know the day when
-  I will get this opportunity”; or saying “I don’t know as to how long I
-  need to wait for this”.
-
-When asked “While the result is guaranteed, why the anxiety?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says,
-
-- *nAnum mILA adimaip paNi seyyap pugundhEn* – Did I not engage in the
-  true service which is performed by nithyasUris?  Am I remaining
-  relaxed as a person who would seek any benefit? Or am I remaining
-  relaxed due to not knowing the taste of servitude?
-- *nILAr malarch chOlaigaL* – The abode where the gardens have tall,
-  well blossomed flowers. The abode which has no shortage of flowers etc
-  which are useful in service; alternative meaning – The abode where
-  nappinnaip pirAtti and
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) can
-  pluck the flowers and enjoy them fully.
-- *vAL Ey thadam kaN* – Radiant, expansive eyes; expansive eyes which
-  are like sword in destroying others; one who has beautiful eyes which
-  will make him fully exist for her.
-- *madappinnai maNALA* – Oh beloved consort of nappinnaip pirAtti who
-  not only has phyiscal beauty but also internal qualities which will
-  immerse you in her! Just as a son who went to a different town, while
-  returning to the home town, as the home town gets closer, will think
-  about the mother,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) too thinks
-  about the pirAttis individually and together, as the prApya dhESam
-  (the apt destination) gets closer.
+- *nAnum mILA adimaip paNi seyyap pugundhEn* – Did I not engage in the true service which is performed by nithyasUris?  Am I remaining relaxed as a person who would seek any benefit? Or am I remaining relaxed due to not knowing the taste of servitude?
+- *nILAr malarch chOlaigaL* – The abode where the gardens have tall, well blossomed flowers. The abode which has no shortage of flowers etc which are useful in service; alternative meaning – The abode where nappinnaip pirAtti and emperumAn can pluck the flowers and enjoy them fully.
+- *vAL Ey thadam kaN* – Radiant, expansive eyes; expansive eyes which are like sword in destroying others; one who has beautiful eyes which will make him fully exist for her.
+- *madappinnai maNALA* – Oh beloved consort of nappinnaip pirAtti who not only has phyiscal beauty but also internal qualities which will immerse you in her! Just as a son who went to a different town, while returning to the home town, as the home town gets closer, will think about the mother, AzhwAr too thinks about the pirAttis individually and together, as the prApya dhESam (the apt destination) gets closer.
 </details>
 </details>
 </details>

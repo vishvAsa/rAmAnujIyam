@@ -206,25 +206,24 @@ The benefit accruing from learning well this decad as set out above, is self-exp
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who are expert in this decad, will not take birth in this samsAram where emperumAn’s loneliness is feared”.
+In the end, AzhwAr says “Those who are expert in this decad, will not take birth in this samsAram where emperumAn’s loneliness is feared”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -236,13 +235,13 @@ vem – causing heat/suffering
 nOy – disease (of bewilderment)  
 thavira – to eradicate  
 aruL – showing his completeness of wealth and ability  
-nIL mudiyAnai – [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), the lord who is greater than all  
+nIL mudiyAnai – emperumAn, the lord who is greater than all  
 varai – mountain  
 Ar – like densely present  
 mAdam – mansions  
 mannu – being firmly present  
-kurugUr – leader of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org)  
-satakOpan – [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s  
+kurugUr – leader of AzhwArthirunagari  
+satakOpan – nammAzhwAr‘s  
 urai – in the manner of speech  
 Ey – dense  
 sol thodai – having string of words  
@@ -258,54 +257,29 @@ piRavAr – will not take birth.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), the lord who is greater than all, showed his completeness of wealth and ability to eradicate the disease which is causing suffering which is beyond speech; [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), the leader of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org) which has firmly present mansions which resemble densely present mountains, composed this decad among the distinguished thousand pAsurams, which have string of words in the manner of dense speech, on such emperumAn; those who can recite this decad in proper sequence, will not take birth in this vast samsAra.
+emperumAn, the lord who is greater than all, showed his completeness of wealth and ability to eradicate the disease which is causing suffering which is beyond speech; nammAzhwAr, the leader of AzhwArthirunagari which has firmly present mansions which resemble densely present mountains, composed this decad among the distinguished thousand pAsurams, which have string of words in the manner of dense speech, on such emperumAn; those who can recite this decad in proper sequence, will not take birth in this vast samsAra.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *uraiyA vennOy* – Very cruel disease which is beyond words. Not only
-  it caused suffering for us, it also made us wonder “what will happen
-  to bhagavAn who is the lord of ubhaya vibhUthi (spiritual and material
-  realms)?”
-- *thavira aruL nIL mudiyAnai* –
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
-  who is ubhaya vibhUthi nAthan, who showered his grace to eradicate
-  such disease. ammangi ammAL says “emperumAn nodded his head in
-  agreement saying ‘we will fulfil your desire’, to eradicate
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s fear”.
-  Only after eradicating AzhwAr’s fear, emperumAn’s crown which
-  highlights his protection for both realms, became firmly seated on his
-  head.
-- *varai Ar …* – Once his fear was removed, AzhwArthirunagari too became
-  abundantly rich and stable.
-- *urai Ey …* – The distinguished thousand pAsurams which are having
-  string of words of
-  \[[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s\]
-  speech.
-- *ippaththum niraiyE vallAr* – Those who can recite this decad in
-  proper sequence; due to the bewilderment he acquired, AzhwAr is
-  thinking, those who recite this decad will also be unable to recite it
-  in proper sequence.
-- *nIdulagaththup piRavArE* – They will not be born in this realm where
-  if one looks around the vast earth, one will not find anyone to care
-  for
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/);
-  they will get to reach paramapadham where the whole realm performs
-  mangaLASAsanam for emperumAn and enjoys him eternally.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *uraiyA vennOy* – Very cruel disease which is beyond words. Not only it caused suffering for us, it also made us wonder “what will happen to bhagavAn who is the lord of ubhaya vibhUthi (spiritual and material realms)?”
+- *thavira aruL nIL mudiyAnai* – emperumAn, who is ubhaya vibhUthi nAthan, who showered his grace to eradicate such disease. ammangi ammAL says “emperumAn nodded his head in agreement saying ‘we will fulfil your desire’, to eradicate AzhwAr‘s fear”. Only after eradicating AzhwAr’s fear, emperumAn’s crown which highlights his protection for both realms, became firmly seated on his head.
+- *varai Ar …* – Once his fear was removed, AzhwArthirunagari too became abundantly rich and stable.
+- *urai Ey …* – The distinguished thousand pAsurams which are having string of words of \[AzhwAr‘s\] speech.
+- *ippaththum niraiyE vallAr* – Those who can recite this decad in proper sequence; due to the bewilderment he acquired, AzhwAr is thinking, those who recite this decad will also be unable to recite it in proper sequence.
+- *nIdulagaththup piRavArE* – They will not be born in this realm where if one looks around the vast earth, one will not find anyone to care for emperumAn; they will get to reach paramapadham where the whole realm performs mangaLASAsanam for emperumAn and enjoys him eternally.
 </details>
 </details>
 </details>

@@ -197,23 +197,23 @@ a
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fifth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Oh asuras (evil) and rAkshasas (demons)! SrIvaishNavas will finish you all and change the yugam too”.
+In the fifth pAsuram, AzhwAr says “Oh asuras (evil) and rAkshasas (demons)! SrIvaishNavas will finish you all and change the yugam too”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says to asuras and rAkshasas “bhAgavathas who are immersed in the qualities of [SrIvaikuNtanAthan](http://acharyas.koyil.org/index.php/sriman-narayanan/), will destroy you and you can no longer be redeemed”.
+Subsequently, AzhwAr says to asuras and rAkshasas “bhAgavathas who are immersed in the qualities of SrIvaikuNtanAthan, will destroy you and you can no longer be redeemed”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -253,56 +253,28 @@ illai – not there.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-In this world, those who became [paramapadhanAthan](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s devotees, who are enjoyers of \[paramapadhanAthan’s\] qualities, themselves, by their amazing activities, are residing permanently everywhere; oh those who are interested in worldly pleasures! oh those who are born with demoniac and evil qualities! if you are present, you will be killed and the \[bad\] times will change \[into good times\]; there is no way for your redemption; there is no doubt about this.
+In this world, those who became paramapadhanAthan‘s devotees, who are enjoyers of \[paramapadhanAthan’s\] qualities, themselves, by their amazing activities, are residing permanently everywhere; oh those who are interested in worldly pleasures! oh those who are born with demoniac and evil qualities! if you are present, you will be killed and the \[bad\] times will change \[into good times\]; there is no way for your redemption; there is no doubt about this.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *seyginRadhu* … – When I saw whatever is happening, it appears to be
-  something \[unique\] to my eyes. What is that? In this samsAram
-  (material realm) which is inimical towards enjoying bhagavAn’s
-  qualities, there are SrIvaishNavas who make us feel that we are in
-  nithya vibhUthi (paramapadham – spiritual realm).
-- *mAyaththinAl engum manni* – As said in nigaNdu (dictionary) “*mAyA
-  vayunam gyAnam*” (mAyA (amazing), vayunam (desire), gyAnam (knowledge)
-  are synonyms), with gyAnam in the form of desire, they entered
-  everywhere out of desire.
-- *aiyam onRu illai* – There is no doubt that “the SrIvaishNavas live
-  the vaikuNta life right here”. Also explained as, there is no doubt
-  that “the bad times will change into good times”.
-- *arakkar* … – If those rAkshasas and asuras assume human forms and try
-  to enter like Suka and sAraNa \[the servants of rAvaNa\] entered SrI
-  vAnara sEnA (the divine monkey army),  there is no way for your
-  redemption. Instead of having to search for perfect SrIvaishNavas as
-  in [thiruppallANdu
-  3](https://divyaprabandham.koyil.org/index.php/2015/06/thiruppallandu-3-vazhatpattu/)
-  “*vAzhAtpattu ninRIr uLLIrEl*” (if you are engrossed in bhagavath
-  kainkaryam and and stand firm in that *nishtai*), everyone became
-  engrossed in kainkaryam, and thus ended up having to search if there
-  are any rAkshasas or asuras. This is how the whole samsAram became
-  reformed after hearing [thiruvAimozhi
-  4.10](https://divyaprabandham.koyil.org/index.php/2017/04/thiruvaimozhi-4-10-onrum-dhevum/)
-  “onRum dhEvum” decad.
-- *thoNdIr* – As said in manu smruthi “*sEvASvavruththi:*” (serving
-  others, is dog’s job), you who all are serving worldly aspects, will
-  be tortured \[and consumed\] by the time \[deluge\] and time will
-  itself also change; alternative explanation – the devotees of
-  vaikuNtanAthan will destroy you all and also change the bad times into
-  good times.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *seyginRadhu* … – When I saw whatever is happening, it appears to be something \[unique\] to my eyes. What is that? In this samsAram (material realm) which is inimical towards enjoying bhagavAn’s qualities, there are SrIvaishNavas who make us feel that we are in nithya vibhUthi (paramapadham – spiritual realm).
+- *mAyaththinAl engum manni* – As said in nigaNdu (dictionary) “*mAyA vayunam gyAnam*” (mAyA (amazing), vayunam (desire), gyAnam (knowledge) are synonyms), with gyAnam in the form of desire, they entered everywhere out of desire.
+- *aiyam onRu illai* – There is no doubt that “the SrIvaishNavas live the vaikuNta life right here”. Also explained as, there is no doubt that “the bad times will change into good times”.
+- *arakkar* … – If those rAkshasas and asuras assume human forms and try to enter like Suka and sAraNa \[the servants of rAvaNa\] entered SrI vAnara sEnA (the divine monkey army),  there is no way for your redemption. Instead of having to search for perfect SrIvaishNavas as in thiruppallANdu 3 “*vAzhAtpattu ninRIr uLLIrEl*” (if you are engrossed in bhagavath kainkaryam and and stand firm in that *nishtai*), everyone became engrossed in kainkaryam, and thus ended up having to search if there are any rAkshasas or asuras. This is how the whole samsAram became reformed after hearing thiruvAimozhi 4.10 “onRum dhEvum” decad.
+- *thoNdIr* – As said in manu smruthi “*sEvASvavruththi:*” (serving others, is dog’s job), you who all are serving worldly aspects, will be tortured \[and consumed\] by the time \[deluge\] and time will itself also change; alternative explanation – the devotees of vaikuNtanAthan will destroy you all and also change the bad times into good times.
 </details>
 </details>
 </details>

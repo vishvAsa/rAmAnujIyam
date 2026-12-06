@@ -315,31 +315,30 @@ SrI Ve'nkaTeSAcArya's vyAkhyAnam is: "evam bhUtanAna ISvaranai 'illai' enRu SUny
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
-After rejecting kudhrushtis who accept vEdham but misinterpret them, this pAsuram rejects sUnyavAdhis (philosophers of voidness) who say “there is no pramANam (scriptures), there is no pramEyam (goal/bhagavAn); everything is sUnyam (void). Thus there is no vEdham, no [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) (who is the object of vEdham) and no existence of this realm (which is his wealth)”.
+After rejecting kudhrushtis who accept vEdham but misinterpret them, this pAsuram rejects sUnyavAdhis (philosophers of voidness) who say “there is no pramANam (scriptures), there is no pramEyam (goal/bhagavAn); everything is sUnyam (void). Thus there is no vEdham, no bhagavAn (who is the object of vEdham) and no existence of this realm (which is his wealth)”.
 
-**Highlights from [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-Similar to [piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)‘s introduction.
+Similar to piLLAn‘s introduction.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](https://acharyas.koyil.org/index.php/2013/03/22/vadhi-kesari-azhagiya-manavala-jiyar-english/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) refutes mAdhyamika baudhdha philosophers (a type of sUnyavAdhi – voidness philoshopher) who is considered as the primary amongst vEdha bhAhyas (the ones who reject vEdham).
+Subsequently, nammAzhwAr refutes mAdhyamika baudhdha philosophers (a type of sUnyavAdhi – voidness philoshopher) who is considered as the primary amongst vEdha bhAhyas (the ones who reject vEdham).
 
-**Highlights from [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-Previously, [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) refuted those who partially took some aspects of pramANam (scriptures) and pramEyam (goal) and thus misunderstood [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s svarUpam and his attributes/qualities. In this pAsuram, [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) refutes sUnyavAdhi who rejects both pramANam and pramEyam. Even before the sUnyavAdhi starts giving any reason for his argument, [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) himself declares the truth about [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is with vibhUthi (great wealth of (spiritual realm and) material realm).
+Previously, nammAzhwAr refuted those who partially took some aspects of pramANam (scriptures) and pramEyam (goal) and thus misunderstood bhagavAn‘s svarUpam and his attributes/qualities. In this pAsuram, AzhwAr refutes sUnyavAdhi who rejects both pramANam and pramEyam. Even before the sUnyavAdhi starts giving any reason for his argument, AzhwAr himself declares the truth about bhagavAn who is with vibhUthi (great wealth of (spiritual realm and) material realm).
 
-**Highlights from [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)  **
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+In this pAsuram, nammAzhwAr refutes sarva sUnyavAdhi (one who says everything is void in all aspects). He refutes as done by srI bhAshyakArar (emperumAnAr) in srI bhAsyhyam. Since bhAshyakArar is after the times of AzhwAr, we can conclude that bhAshyakArar writes his refutal in srI bhAshyam based on AzhwAr‘s explanations.
 
-In this pAsuram, [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) refutes sarva sUnyavAdhi (one who says everything is void in all aspects). He refutes as done by [srI bhAshyakArar (emperumAnAr)](https://acharyas.koyil.org/index.php/2012/09/06/emperumanar/) in srI bhAsyhyam. Since [bhAshyakArar](https://acharyas.koyil.org/index.php/2012/09/06/emperumanar/) is after the times of [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/), we can conclude that [bhAshyakArar](https://acharyas.koyil.org/index.php/2012/09/06/emperumanar/) writes his refutal in srI bhAshyam based on [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)‘s explanations.
-
-Previously kudhrushtis argued that brahmA, rudhra et al are supreme based on some pramANams. But [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) establishes that [srIman nArAyaNan](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) is the supreme lord, the entire material realm is for his service just like body is for the AthmA and these are revealed in vEdham.
+Previously kudhrushtis argued that brahmA, rudhra et al are supreme based on some pramANams. But AzhwAr establishes that srIman nArAyaNan is the supreme lord, the entire material realm is for his service just like body is for the AthmA and these are revealed in vEdham.
 
 When we say “something does not exist”, we first need to define that something and then only reject the existence of that thing. Due to the fact that “something” is defined first, it cannot be made void. Merely saying something does not exist (without defining the entity) will not explain complete voidness. sarva sUnyavAdham (complete voidness) can never be established (If there is a proper word that will always indicate some entity. It can never point to non-existing entity. For example if we say “there is no rabbit” – that means rabbit generally exists but it does not exist here at this place. Even if we create composite words like “rabbit-horn” (which is contradictory since there is no horn for rabbit) and say that does not exist, it will only prove that there is no connection between rabbit and horn – but both rabbit and horn exist separately.Thus, sarva sUnyavAdham can never be established).
 
-[AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) tells the sUnyavAdhi that you can neither prove voidness by accepting [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s existence nor by rejecting [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s existence. In either case, your desire (of establishing voidness) will not be fulfilled. I will take your word of “[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) does not exist” and prove that [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) exists. Generally, we explain the meaning of a word that indicates the presence or absence of an entity (i.e., when we say something exists, that means that entity exists in a particular place, time and form. Similarly when we say an entity does not exist, that means that entity does not exist in particular place, time and form). If we do not agree to this common platform of debate, you do not have the qualification to participate in the debate.
+AzhwAr tells the sUnyavAdhi that you can neither prove voidness by accepting bhagavAn‘s existence nor by rejecting bhagavAn‘s existence. In either case, your desire (of establishing voidness) will not be fulfilled. I will take your word of “bhagavAn does not exist” and prove that bhagavAn exists. Generally, we explain the meaning of a word that indicates the presence or absence of an entity (i.e., when we say something exists, that means that entity exists in a particular place, time and form. Similarly when we say an entity does not exist, that means that entity does not exist in particular place, time and form). If we do not agree to this common platform of debate, you do not have the qualification to participate in the debate.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -359,72 +358,42 @@ ozhivilan – present without ever ceasing to exist
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is the substratum for both existence (as per [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)‘s vaidhika philosophy) or non-existence (as per avaidhika philosophy) – so, [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) must be understood/accepted as existing  while making a statement about him. He is the one who pervades everywhere without ever ceasing to exist and has both with-form and form-less manifestation of this material realm as his two types of aspects which shows and hides him respectively.
+bhagavAn is the substratum for both existence (as per AzhwAr‘s vaidhika philosophy) or non-existence (as per avaidhika philosophy) – so, bhagavAn must be understood/accepted as existing  while making a statement about him. He is the one who pervades everywhere without ever ceasing to exist and has both with-form and form-less manifestation of this material realm as his two types of aspects which shows and hides him respectively.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-[AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) tells a sUnyavAdhi “You cannot prove [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s non-existence through his presence or absence. In general, bhAvam (presence) or abhAvam (absence) of an entity/attribute is based on the place, time and form. When we say [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is present, that means he is present within gross forms which are visible  and when say [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is absent, that means he is present within subtle forms which are invisible. Even for other entities ([chith](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) and [achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/)), the same rule applies – they either are present in gross or subtle forms. Thus being with form (gross) or without form (subtle) are just his attributes. Thus in either case he exists”. Thus sUnyavAdhi is refuted.
+AzhwAr tells a sUnyavAdhi “You cannot prove bhagavAn‘s non-existence through his presence or absence. In general, bhAvam (presence) or abhAvam (absence) of an entity/attribute is based on the place, time and form. When we say bhagavAn is present, that means he is present within gross forms which are visible  and when say bhagavAn is absent, that means he is present within subtle forms which are invisible. Even for other entities (chith and achith), the same rule applies – they either are present in gross or subtle forms. Thus being with form (gross) or without form (subtle) are just his attributes. Thus in either case he exists”. Thus sUnyavAdhi is refuted.
 
-**Highlights from [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+Similar to nampiLLai‘s vyAkyAnam. nanjIyar highlights that his pAsuram is explained according to kUraththAzhwAn‘s explanation.
 
-Similar to [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam. nanjIyar highlights that his pAsuram is explained according to [kUraththAzhwAn](https://acharyas.koyil.org/index.php/2013/10/05/kurathazhwan/)‘s explanation.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)‘s vyAkyAnam**
+Similar to nampiLLai‘s vyAkyAnam.
 
-Similar to [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)  **
-
-- *avanuruvam ivvuruvugaL* –
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  exists with the universe which he controls as explained in
-  bruhadhAraNyaka upanishath “*yasya AthmA sarIram yaya pruthivI
-  sarIram*” (all
-  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s
-  are his body, earth is his body) and has this universe as his sarIram
-  (body) and sEsham (subordinate) – this is the sthUlarUpam (gross
-  form). When it is said as uLAn alan (he does not exist) he exists in
-  the unmanifested (sUkshma – subtle) form.
-- *avanaruvam ivvarugaL* – This is explained as the meaning of the word
-  “nAsthi” (non-existence) which really explains a different state of
-  existence. “*gatOsthi*” (pot exists) indicates an object with an
-  opening at the top with a rounded structure. “*gatO nAsthi*” indicates
-  a different state – when it is not here means it is present else
-  where; when it is not present now means it is present at some other
-  time; it cannot be said that pot does not exist in any form at all
-  times.
-- *uLan ena ilan ena ivai guNam udaimaiyil* – Having the existence (in
-  gross form) and non-existence (existence in subtle form) as qualities
-  indicate that both of them are his attributes.
-- *uLan iru thagaimaiyodu* – He has both types of behaviour of being in
-  existence and being not in existence which are indicated by the words
-  “*uLan*” and “*ilan*“.
-- *ozhivilan parandhE* – I
-  ([AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/))
-  established his existence through the word “*uLan*“. You (sUnyavAdhi)
-  established his existence through the word “*ilan*“. So, both of us
-  have established the truth.
-  [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
-  also says “Just like his existence is established, can we not
-  understand that he exists with this wealth of nithya vibhUthi
-  (spiritual realm) and leelA vibhUthi (material realm)?”.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *avanuruvam ivvuruvugaL* – bhagavAn exists with the universe which he controls as explained in bruhadhAraNyaka upanishath “*yasya AthmA sarIram yaya pruthivI sarIram*” (all jIvAthmAs are his body, earth is his body) and has this universe as his sarIram (body) and sEsham (subordinate) – this is the sthUlarUpam (gross form). When it is said as uLAn alan (he does not exist) he exists in the unmanifested (sUkshma – subtle) form.
+- *avanaruvam ivvarugaL* – This is explained as the meaning of the word “nAsthi” (non-existence) which really explains a different state of existence. “*gatOsthi*” (pot exists) indicates an object with an opening at the top with a rounded structure. “*gatO nAsthi*” indicates a different state – when it is not here means it is present else where; when it is not present now means it is present at some other time; it cannot be said that pot does not exist in any form at all times.
+- *uLan ena ilan ena ivai guNam udaimaiyil* – Having the existence (in gross form) and non-existence (existence in subtle form) as qualities indicate that both of them are his attributes.
+- *uLan iru thagaimaiyodu* – He has both types of behaviour of being in existence and being not in existence which are indicated by the words “*uLan*” and “*ilan*“.
+- *ozhivilan parandhE* – I (AzhwAr) established his existence through the word “*uLan*“. You (sUnyavAdhi) established his existence through the word “*ilan*“. So, both of us have established the truth. AzhwAr also says “Just like his existence is established, can we not understand that he exists with this wealth of nithya vibhUthi (spiritual realm) and leelA vibhUthi (material realm)?”.
 
 Note: kAnchI P.B aNNangarAchAryar swamy says at the end of his detailed explanation for this pAsuram in his dhivyArththa dhIpikai commentary – “It cannot be explained in any more detail – this should be heard in detail under learned scholars” – what to speak about this English translation? The translation here is to develop the taste in hearing word-by-word kAlakshEpam of these wonderful granthams which are the only way to get reasonable understanding of these pAsurams.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Ninth pAsuram. [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) refutes mAdhyamika baudhdha philosophers (a type of sUnyavAdhi – voidness philoshopher) who is considered as the primary amongst vEdha bhAhyas (the ones who reject vEdham).
+Ninth pAsuram. nammAzhwAr refutes mAdhyamika baudhdha philosophers (a type of sUnyavAdhi – voidness philoshopher) who is considered as the primary amongst vEdha bhAhyas (the ones who reject vEdham).
 
 *uLan enil uLan avan uruvam ivvuruvugaL*  
 *uLan alan enil avan aruvam ivvaruvugaL*  
 *uLan ena ilan ena ivai guNam udaimaiyil*  
 *uLan iru thagailmaiyodu ozhivilan parandhE*
 
-[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is the substratum for both existence (as per [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)‘s vaidhika philosophy) or non-existence (as per avaidhika philosophy) – so, [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) must be understood/accepted as existing  while making a statement about him. He is the one who pervades everywhere without ever ceasing to exist and has both with-form and form-less manifestation of this material realm as his two types of aspects which shows and hides him respectively.
+bhagavAn is the substratum for both existence (as per AzhwAr‘s vaidhika philosophy) or non-existence (as per avaidhika philosophy) – so, bhagavAn must be understood/accepted as existing  while making a statement about him. He is the one who pervades everywhere without ever ceasing to exist and has both with-form and form-less manifestation of this material realm as his two types of aspects which shows and hides him respectively.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
@@ -475,8 +444,7 @@ Ninth pAsuram. [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/namm
 उळन् ऎन इलन् ऎन इवै गुणं उडैमैयिल्  
 उळन् इरु तगैमैयॊडु ऒळिविलन् परंदे
 
-भगवान् अनेवाडु उनिकिलो उन्न (आळ्वार्ल वैधिक शास्त्रं प्रकारं) वाटिकि, उनिकिलो लेनि (अवैधिक शास्त्रं प्रकारं) वाटिकि रॆंडिंटिकी आधारभूतुडु – काबट्टि, भगवान् गुरिंचि संबोधिंचिनपुडु अतडु उन्नट्लुगा अर्थं चेसुकॊनि अंगीकरिंचालि. अतडु ऎप्पुडू उनिकिलो उंडे सर्वव्यापि. अतडि संपूर्ण स्वरूपत्वान्नि 
-निरूपत्वान्नि  ई भौतिक जगत्तु यॊक्क रूपं निरूपं अभिव्यक्त परुस्तायि. ई रॆंडु अंशालु अतन्नि कॊन्नि  कॊन्नि सार्लु दर्शिंपजेस्तायि, मरिकॊन्नि सार्लु दाचि पॆडतायि.
+भगवान् अनेवाडु उनिकिलो उन्न (आळ्वार्ल वैधिक शास्त्रं प्रकारं) वाटिकि, उनिकिलो लेनि (अवैधिक शास्त्रं प्रकारं) वाटिकि रॆंडिंटिकी आधारभूतुडु – काबट्टि, भगवान् गुरिंचि संबोधिंचिनपुडु अतडु उन्नट्लुगा अर्थं चेसुकॊनि अंगीकरिंचालि. अतडु ऎप्पुडू उनिकिलो उंडे सर्वव्यापि. अतडि संपूर्ण स्वरूपत्वान्नि निरूपत्वान्नि  ई भौतिक जगत्तु यॊक्क रूपं निरूपं अभिव्यक्त परुस्तायि. ई रॆंडु अंशालु अतन्नि कॊन्नि  कॊन्नि सार्लु दर्शिंपजेस्तायि, मरिकॊन्नि सार्लु दाचि पॆडतायि.
 </details>
 </details>
 </details>

@@ -222,25 +222,24 @@ Well, the Āḻvār has, at long last, achieved what he had pined for, all along
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who are well versed in this decad are comparable to the munivars of vaigundham (nithyasUris in paramapadham who always meditate on emperumAn)”.
+In the end, AzhwAr says “Those who are well versed in this decad are comparable to the munivars of vaigundham (nithyasUris in paramapadham who always meditate on emperumAn)”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -272,53 +271,30 @@ nammAzhwAr, the controller of AzhwArthirunagari, mercifully spoke this decad whi
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *vandhu avar edhirkoLLa* – emperumAn along with pirAtti, comes forward
-  and receives the SrIvaishnavas. It can also mean, the nithyasUris who
-  are divine by nature.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vandhu avar edhirkoLLa* – emperumAn along with pirAtti, comes forward and receives the SrIvaishnavas. It can also mean, the nithyasUris who are divine by nature.
 - *mAmaNi maNdabaththu* – In the blissful thirumAmaNi maNdapam.
-- *andham il pEr inbaththu* – paramapadham is the opposite of anantha
-  klESa bhAjanam (samsAra – the abode of unlimited sorrows); in samsAra,
-  what appears as joy is sorrow only, in reality. When pANdu \[father of
-  pANdavas\] shot an arrow at a person (a sage who was trying to enjoy
-  with his wife, where both were in the forms of deer), he said \[after
-  being shot, in his final moments\] “in this samsAra, there is joy only
-  for a fraction of a moment; you did not even let me enjoy that
-  momentary joy”.
-- *adiyarOdu irundhamai* – Being with nithyasUris as desired in
-  [thiruvAimozhi
-  2.3.10](https://divyaprabandham.koyil.org/index.php/2016/02/thiruvaimozhi-2-3-10-kalippum-kavarvum/)
-  “*adiyAr kuzhAngaLai udan kUduvadhu enRukolO?*” (when I will reach the
-  divine assembly of nithyasUris agreeing to their principles?)
-- *kondhu alar …* – Mercifully spoken by AzhwAr who owns
-  AzhwArthirunagari where it always feels likes spring season \[when the
-  flowers are well blossomed\]. As AzhwAr set out to travel to
-  paramapadham, it appears that emperumAn has made the whole route to be
-  filled with garden, starting with AzhwArthirunagari itself.
-- *sandhangaL Ayiraththu* – Thousand pAsurams having different metres;
-  alternatively, thousand forms in the form chandham (vEdham).
-- *ivai vallAr munivarE* – Those who are capable of practicing this
-  decad will be like the residents of paramapadham who enjoy bhagavAn’s
-  qualities, remain fully immersed in them and will not move away from
-  them.
+- *andham il pEr inbaththu* – paramapadham is the opposite of anantha klESa bhAjanam (samsAra – the abode of unlimited sorrows); in samsAra, what appears as joy is sorrow only, in reality. When pANdu \[father of pANdavas\] shot an arrow at a person (a sage who was trying to enjoy with his wife, where both were in the forms of deer), he said \[after being shot, in his final moments\] “in this samsAra, there is joy only for a fraction of a moment; you did not even let me enjoy that momentary joy”.
+- *adiyarOdu irundhamai* – Being with nithyasUris as desired in thiruvAimozhi 2.3.10 “*adiyAr kuzhAngaLai udan kUduvadhu enRukolO?*” (when I will reach the divine assembly of nithyasUris agreeing to their principles?)
+- *kondhu alar …* – Mercifully spoken by AzhwAr who owns AzhwArthirunagari where it always feels likes spring season \[when the flowers are well blossomed\]. As AzhwAr set out to travel to paramapadham, it appears that emperumAn has made the whole route to be filled with garden, starting with AzhwArthirunagari itself.
+- *sandhangaL Ayiraththu* – Thousand pAsurams having different metres; alternatively, thousand forms in the form chandham (vEdham).
+- *ivai vallAr munivarE* – Those who are capable of practicing this decad will be like the residents of paramapadham who enjoy bhagavAn’s qualities, remain fully immersed in them and will not move away from them.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Eleventh pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who are well versed in this decad are comparable to the munivars of vaigundham (nithyasUris in paramapadham who always meditate on emperumAn)”.
+Eleventh pAsuram. AzhwAr says “Those who are well versed in this decad are comparable to the munivars of vaigundham (nithyasUris in paramapadham who always meditate on emperumAn)”.
 
 *vandhavar edhir koLLa mAmaNi maNdabaththu*  
 *andhamil pErinbaththu adiyarOdirundhamai  
@@ -338,16 +314,6 @@ nammAzhwAr, the controller of AzhwArthirunagari, mercifully spoke this decad whi
 *सन्दङ्गळ् आयिरत्तु इवै वल्लार् मुऩिवरे*
 
 पिराट्टियुडऩ् इरुक्कुम् ऎम्बॆरुमाऩे वन्दु ऎदिर्गॊळ्ळ, तिरुमामणि मण्डबत्तिल् ऎल्लै इल्लाद पॆरिय आऩन्दत्तैयुडैय सूरिगळोडे कूडि इरुन्द विदत्तै, पूङ्गॊत्तु अलरुगिऱ पॊऴिलैयुडैय तिरुनगरिक्कुत् तलैवराऩ नम्माऴ्वार् अरुळिच्चॆय्ददाय् पल विदमाऩ सन्दस्सुक्कळै उडैय आयिरम् पासुरङ्गळुक्कुळ् इप्पत्तैयुम् अऩुसन्दिक्कवल्लार्गळ् पगवत् कुणङ्गळै अऩुबविक्कप् पॆऱुवार्गळ्।
-
-अडियेऩ् सारदि रामाऩुज तासऩ्
-
-वलैत्तळम् – 
-[https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.org/)
-
-प्रमेयम् (कुऱिक्कोळ्) – <https://koyil.org>  
-प्रमाणम् (क्रन्दङ्गळ्) – <http://granthams.koyil.org/>  
-प्रमादा (आसार्यर्गळ्) – <http://acharyas.koyil.org>  
-श्रीवैष्णवक् कल्वि वलैत्तळम् – <http://pillai.koyil.org>
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
@@ -360,18 +326,7 @@ nammAzhwAr, the controller of AzhwArthirunagari, mercifully spoke this decad whi
 शॆन्दङ्गळ् आयिरत्तु इवै वल्लार् मुनिवरे ॥***  
 आळ्वार् तिरुनगरिय नियंत्रकरागिरुव नम्माळ्वाररु , तिरुमामणि मंटपदल्लि ऎंपॆरुमानरे ऎद्दु बंदु श्रीवैष्णवरन्नु हेगॆ बरमाडिकॊळ्ळुत्तारॆ ऎंदु ई पदिगॆयल्लि करुणॆयिंद विवरिसिद्दारॆ. श्रीवैष्णवरु अपरिमितवाद मत्तु निरंतरवाद परमानंदवन्नु हॊंदिरुव इतर सूरिगळ जॊतॆगॆ ऒंदागि सेरिद्दारॆ. ई हत्तु पासुरगळन्नु मत्तितर साविर पासुरगळल्लि यारु निपुणरागुत्तारो, अवरु भगवंतन गुण महात्मॆय बग्गॆ यावागलू ध्यानिसुव मुनिवरंतॆ आगुत्तारॆ. ‘वंदवर् ऎदिर् कॊळ्ळ ‘ ऎंदरॆ मुख्य सेवकराद विश्वक्सेनर् मॊदलादवरु ऎंदु अर्थ.  
   
-नम्माळ्वार् तिरुवडिगळे शरणम्.  
-  
-अडियेन् कुमुदवल्लि रामानुज दासि.
-
-मूल : <https://divyaprabandham.koyil.org/index.php/2020/06/thiruvaimozhi-10-9-simple/>
-
-आर्कैव् माडलागिदॆ : [https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.org/)
-
-प्रमेयं (लक्ष्य) – [https://koyil.org](https://koyil.org/)  
-प्रमाणं (धर्मग्रंथगळु) – [http://granthams.koyil.org](http://granthams.koyil.org/)  
-प्रमाता (बोधकरु) – [http://acharyas.koyil.org](http://acharyas.koyil.org/)  
-श्रीवैष्णव शिक्षण/मक्कळ पोर्टल् – [http://pillai.koyil.org](https://pillai.koyil.org/)
+नम्माळ्वार् तिरुवडिगळे शरणम्.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
@@ -384,17 +339,6 @@ nammAzhwAr, the controller of AzhwArthirunagari, mercifully spoke this decad whi
 शंदंगळ्‌ आयिरत्तु  इवै वल्लार्‌ मुनिवरे
 
 आळ्वार्तिरुनगरिकि स्वामि अयिन नम्माळ्वार्लु दयतो ई पदिगमुलो, भगवानुडु स्वयंगा मुंदुकु वच्चि तिरुमामणि मंडपमुलो श्रीवैष्णवुलनु स्वीकरिंचे विधानान्नि विवरिस्तुन्नारु. आळ्वारु पाडिन वेयि पाशुरमुललो  अंतुलेनि नित्य परमानंदमयुलैन सूरुलतो उन्न श्रीवैष्णवुलनु अ पदिगमुलो विवरिस्तुन्नारु. ई पदिगान्नि साधन चेयगलिगिन वारु, भगवानुडि यॊक्क नित्य मंगळ गुणालनु ध्यानिंचेवारु अवुतारु. ‘वंदवर् ऎदिर्कॊळ्ळ’ भगवानुडि प्रथम सेवकुडैन विश्वक्सेनुलु मॊदलैन इतरुलु अनि अर्थमु.
-
-अडियेन् श्रीदेवि रामानुजदासि
-
-मूलमु : <https://divyaprabandham.koyil.org/index.php/2020/06/thiruvaimozhi-10-9-simple/>
-
-पॊंदुपरिचिन स्थानमु – <https://divyaprabandham.koyil.org/>
-
-प्रमेयमु (गम्यमु) – [https://koyil.org](https://koyil.org/)  
-प्रमाणमु (प्रमाण ग्रंथमुलु) – <http://granthams.koyil.org>  
-प्रमात (आचार्युलु) – <http://acharyas.koyil.org>  
-श्रीवैष्णव विद्य / पिल्लल कोसं – [http://pillai.koyil.org](https://pillai.koyil.org/)
 </details>
 </details>
 </details>

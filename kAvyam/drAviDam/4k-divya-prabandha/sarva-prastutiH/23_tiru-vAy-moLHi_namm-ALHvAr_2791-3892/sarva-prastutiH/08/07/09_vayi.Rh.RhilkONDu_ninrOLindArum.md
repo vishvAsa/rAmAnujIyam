@@ -164,25 +164,24 @@ I have consented to get firmly inside me.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the ninth pAsuram, when [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is asked “What did you do to be accepted by emperumAn in this manner?” he says “I allowed him to do so”.
+In the ninth pAsuram, when AzhwAr is asked “What did you do to be accepted by emperumAn in this manner?” he says “I allowed him to do so”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I firmly placed his protection in all manner, in my heart”.
+Subsequently, AzhwAr says “I firmly placed his protection in all manner, in my heart”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -201,7 +200,7 @@ koNdu – holding
 ninRa vaNNam – with the svarUpam (which was there prior to that state)  
 ninRa – stood  
 mAlai – the supreme lord  
-madhiyAlE – with the permission (which was granted by him first as said in [thiruvAimozhi 5.8.9](https://divyaprabandham.koyil.org/index.php/2017/08/thiruvaimozhi-5-8-9-isaiviththu-ennai/) “*isaiviththu ennai*“)  
+madhiyAlE – with the permission (which was granted by him first as said in thiruvAimozhi 5.8.9 “*isaiviththu ennai*“)  
 vayiRRil – inside me  
 koNdu – having  
 manna – to not leave  
@@ -215,41 +214,24 @@ Having the kshathriyas, brahmA et al who were all considered as protectors, in a
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *vayiRRil koNdu ninRu ozhindhArum* – kshathriyas et al who would care
-  for their citizens just as a mother would have her child (foetus) in
-  her womb and care for it.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vayiRRil koNdu ninRu ozhindhArum* – kshathriyas et al who would care for their citizens just as a mother would have her child (foetus) in her womb and care for it.
 - *yavarum* – brahmA et al who would care for such kshathriyas as well.
-- *vayiRRil …* – brahmA et al, kshathriyas et al and the three worlds
-  which are all inside him.
-- *tham vayiRRil koNdu* – Conducting them in one thousandth fraction of
-  his vow; alternative explanation – having those protectors who care
-  for others, and the three worlds in his stomach, and protecting them.
-- *ninRa vaNNam ninRa mAlai* – sarvESvara who stood there without any
-  impact to his form even after having all of these in him. I placed
-  sarvESvara who is along with his wealth, in my heart, to not let him
-  leave from there.
-- *madhiyAlE* – \[ammangi\] ammAL explains this as AzhwAr saying “I have
-  known about emperumAn’s nature” \[mathi is explained as gyAnam\].
-  Alternatively, parASara bhattar explains “*mathi:* implies *anumathi:*
-  (permission) – I simply gave him permission”. That is, AzhwAr saying
-  “When he entered, I simply did not stop him” \[When emperumAn tries to
-  help us, if we don’t stop him, that is sufficient for him to shower
-  his grace. This is termed as aprathishEdham, vilakkAmai –
-  non-prohibition\].
+- *vayiRRil …* – brahmA et al, kshathriyas et al and the three worlds which are all inside him.
+- *tham vayiRRil koNdu* – Conducting them in one thousandth fraction of his vow; alternative explanation – having those protectors who care for others, and the three worlds in his stomach, and protecting them.
+- *ninRa vaNNam ninRa mAlai* – sarvESvara who stood there without any impact to his form even after having all of these in him. I placed sarvESvara who is along with his wealth, in my heart, to not let him leave from there.
+- *madhiyAlE* – \[ammangi\] ammAL explains this as AzhwAr saying “I have known about emperumAn’s nature” \[mathi is explained as gyAnam\]. Alternatively, parASara bhattar explains “*mathi:* implies *anumathi:* (permission) – I simply gave him permission”. That is, AzhwAr saying “When he entered, I simply did not stop him” \[When emperumAn tries to help us, if we don’t stop him, that is sufficient for him to shower his grace. This is termed as aprathishEdham, vilakkAmai – non-prohibition\].
 </details>
 </details>
 </details>

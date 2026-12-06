@@ -159,25 +159,24 @@ The Āḻvār feels gratified that the Lord has responded to his call even as He
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the seventh pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is praising [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), being pleased with his merciful act of eliminating AzhwAr’s distress just as he mercifully eliminated SrI prahlAdhAzhwAn’s distress.
+In the seventh pAsuram, AzhwAr is praising emperumAn, being pleased with his merciful act of eliminating AzhwAr’s distress just as he mercifully eliminated SrI prahlAdhAzhwAn’s distress.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -210,55 +209,27 @@ You remained luminous in my heart fitting well and considering it as your abode.
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *ugandhE unnai uLLum* – Instead of the joy which will end in sorrow of
-  separation, my heart will enjoy you with singular focus.
-- *en uLLaththu* – My heart which is said as in thiruvAimozhi 9.4.2
-  “*eNNE koNda sindhaiyadhAy*” (desiring in many ways).
-- *agam pAl agam thAn* – Inside the heart. As said in [thiruvAimozhi
-  2.4.7](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-4-7-ullul-avi/)
-  “*uLLuL Avi*” (the soul which is inside the heart), the dried soul to
-  become wet again.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ugandhE unnai uLLum* – Instead of the joy which will end in sorrow of separation, my heart will enjoy you with singular focus.
+- *en uLLaththu* – My heart which is said as in thiruvAimozhi 9.4.2 “*eNNE koNda sindhaiyadhAy*” (desiring in many ways).
+- *agam pAl agam thAn* – Inside the heart. As said in thiruvAimozhi 2.4.7 “*uLLuL Avi*” (the soul which is inside the heart), the dried soul to become wet again.
 - *amarndhE* – Showing great desire as if it is his goal.
 - *idam koNda* – He fully pervaded in all the space available.
-- *amalA* – Not only seeking for any goal other than the presence in
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s heart, but
-  also not being present for any particular reason. “*eNNE koNda
-  sindhaiyadhAy*” is not considered as means.
-- *migum dhAnavan* – The dhAnava who is unfavourable without any limit.
-  Not only he negated the existence of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), he
-  also hurt emperumAn’s life line \[SrI prahlAdhAzhwAn\]; it is said in
-  [SrI bhagavath gIthA 7.18](http://githa.koyil.org/index.php/7-18/) “…
-  *gyAnIthvAthmaiva mE matham*” (All \[four\] of them are generous, but
-  the gyAni is the one who sustains (me) – this is my principle) .
-- *mArvu agalam iru kURA nagandhAy* – Oh one who has the nail which can
-  tear apart the vast-chested hiraNya into two pieces! nagaththAy is
-  written as nagandhAy.
-- *narasingam adhAya uruvE* – You are having the form which is described
-  as in SrIvishNu purANam 1.2.1 “*sadhaikarUpa rUpAya*” (one who is
-  having unchanging divine auspicious form), in this manner! You are
-  having two forms \[lion and human\]! With this, it is explained that
-  since
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  will arrive immediately on the vow of his devotees, just as he
-  appeared from within a pillar, he pervaded everywhere in my
-  ([AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s) heart,
-  and similar to watering the dry lands, you fully allowed me to enjoy
-  you.
+- *amalA* – Not only seeking for any goal other than the presence in AzhwAr‘s heart, but also not being present for any particular reason. “*eNNE koNda sindhaiyadhAy*” is not considered as means.
+- *migum dhAnavan* – The dhAnava who is unfavourable without any limit. Not only he negated the existence of emperumAn, he also hurt emperumAn’s life line \[SrI prahlAdhAzhwAn\]; it is said in SrI bhagavath gIthA 7.18 “… *gyAnIthvAthmaiva mE matham*” (All \[four\] of them are generous, but the gyAni is the one who sustains (me) – this is my principle) .
+- *mArvu agalam iru kURA nagandhAy* – Oh one who has the nail which can tear apart the vast-chested hiraNya into two pieces! nagaththAy is written as nagandhAy.
+- *narasingam adhAya uruvE* – You are having the form which is described as in SrIvishNu purANam 1.2.1 “*sadhaikarUpa rUpAya*” (one who is having unchanging divine auspicious form), in this manner! You are having two forms \[lion and human\]! With this, it is explained that since emperumAn will arrive immediately on the vow of his devotees, just as he appeared from within a pillar, he pervaded everywhere in my (AzhwAr‘s) heart, and similar to watering the dry lands, you fully allowed me to enjoy you.
 </details>
 </details>
 </details>

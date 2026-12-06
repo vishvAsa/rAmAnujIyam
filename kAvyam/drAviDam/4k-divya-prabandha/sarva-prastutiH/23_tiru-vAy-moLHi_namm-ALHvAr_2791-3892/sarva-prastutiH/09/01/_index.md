@@ -73,55 +73,42 @@ This decad is deemed to be in benedictive adoration of Mathurā, in Uttara Prade
 
 <details><summary>तोताद्रि-सारथिः (en)</summary>
 
-**Highlights from **[thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)**‘s introduction**
+**Highlights from **thirukkurukaippirAn piLLAn**‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+See nampiLLai’s introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+See nampiLLai’s introduction.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-In the first decad, after having all the hurdles removed to have faith in the enjoyment of thadhIya SEshathvam (servitude towards bhAgavathas), [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) meditated upon the enjoyability of emperumAn which is the cause for the enjoyment of thadhIya SEshathvam, and highlighted the following aspects which explain his all types of relationship which is the cause for his being the benefactor in all manners:
+In the first decad, after having all the hurdles removed to have faith in the enjoyment of thadhIya SEshathvam (servitude towards bhAgavathas), AzhwAr meditated upon the enjoyability of emperumAn which is the cause for the enjoyment of thadhIya SEshathvam, and highlighted the following aspects which explain his all types of relationship which is the cause for his being the benefactor in all manners:
 
-1.  his Apathsakathvam (helping in dangerous times) 2.  his elimination of lack of faith on him in us 3.  his compassion which eliminates our unfavourable aspects 4.  his great qualities in his incarnations 5.  his quality of destroying our undesirable aspects, which makes us
-    pursue him 6.  his praiseworthy qualities 7.  his simplicity in being for us just based on our meditation upon him 8.  his being the cause for our uplift 9.  his being with enjoyable divine form 10. his elimination of the burden of the earth
+1.  his Apathsakathvam (helping in dangerous times) 2.  his elimination of lack of faith on him in us 3.  his compassion which eliminates our unfavourable aspects 4.  his great qualities in his incarnations 5.  his quality of destroying our undesirable aspects, which makes us pursue him 6.  his praiseworthy qualities 7.  his simplicity in being for us just based on our meditation upon him 8.  his being the cause for our uplift 9.  his being with enjoyable divine form 10. his elimination of the burden of the earth
 
-Meditating upon these, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully instructs those who surrendered unto him the principle which he is firmly confident on saying “Only such sarvESvara is the natural relative to us; others are related to us due to particular reasons \[karma\]. Hence, give them up, pursue him and be uplifted”.
+Meditating upon these, AzhwAr mercifully instructs those who surrendered unto him the principle which he is firmly confident on saying “Only such sarvESvara is the natural relative to us; others are related to us due to particular reasons \[karma\]. Hence, give them up, pursue him and be uplifted”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+**Highlights from nampiLLai‘s introduction**
 
-In the previous decad, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) revealed the ultimate goal leading up to bhAgavatha SEshathvam after eliminating all the hurdles. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) became very pleased, mediating upon that great favour, desired for bhAgavathas as said in [thiruvAimozhi 8.10.2](https://divyaprabandham.koyil.org/index.php/2019/05/thiruvaimozhi-8-10-2-viyan-muvulagu/) “*sayamE adimai thalai ninRAr*” (those whose serve without any expectation), [thiruvAimozhi 8.10.9](https://divyaprabandham.koyil.org/index.php/2019/05/thiruvaimozhi-8-10-9-thamargal-kutta/) “*nIkkam illA adiyAr*” (inseparable devotees) and [thiruvAimozhi 8.10.10](https://divyaprabandham.koyil.org/index.php/2019/05/thiruvaimozhi-8-10-10-vaykka-thamiyerku/) “*kOdhil adiyAr*” (blemishless devotees). AppAn thiruvazhundhUr araiyar surrendered to kUraththAzhwAn and learned thiruvAimozhi from him. He would quote AzwAn explaining “*sayamE adimai thalai ninRAr*” are those who are like SrI bharathAzhwAn; “*nIkkam illA adiyAr*” are those who are like iLaiya perumAL and “*kOdhil adiyAr*” indicates those who are like SrI SathrugnAzhwAn. AzhwAr eliminated the prApyAbAsam (fake goal) and prApakAbAsam (fake means) thinking “sarvESvara who gave such ultimate goal of bhAgavatha SEshathvam is the natural relative; all others are incidental relatives. He is the only natural well-wisher and the wishes of others are incidental” and determined that emperumAn is the true means and became joyful; being focussed on instructing others, he said to chEthanas (sentient beings) “You try to give up these incidental relatives and pursue emperumAn, the natural relative and aim for being uplifted”. mahAbhAratham says “*sarvEshAm Eva lOkAnAm …*” (SrIman nArAyaNa is father and mother for all beings); mahAbhAratham SrI vishNu sahasranAmam says “*avyaya:pithA:*” (the imperishable father); others will remain as mother and father and will leave after some time just as a sand-house gets destroyed; instead, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is the only one who will is the imperishable father who will protect us forever. rAvaNa drove out vibhishNa who gave him good advice as said in SrI rAmAyaNam yudhdha kANdam 16.15 “*thvAm thu dhik \[kulapAmsanam\]*” (I am abandoning you); perumAL (SrI rAma) said “I cannot be without his \[rAvaNa’s\] younger brother”. When sugrIva mahArAjar was tormented by his elder brother, perumAL helped him. When SrI prahlAdhAzhwAn’s father became his enemy, emperumAn came and helped him with great love. When jayantha (kAkAsura) was abandoned even by his own mother and father, perumAL who shot the brahmAsthram on him, became his refuge. SrI rAmAyaNam sundhara kANdam 38.33 “*sa pithrAcha …*“. “*sa:*” – Just as a person will drown in water \[which usually sustains everyone\], the sustainer himself became the tormentor by shooting the arrow on him. As previously explained in [thiruvAimozhi 3.7.8 ,](https://divyaprabandham.koyil.org/index.php/2016/10/thiruvaimozhi-3-7-8-nambanai/)when dhraupadhi ignored her five righteous husbands who were helpless and thought about krishNa who was far away, he felt hurt thinking as in mahAbhAratham uththara parvam 47-22 “*krishNAmAm dhUravAsinam*” (While she is thinking about me in danger, I am unable to help her). When arjuna became sad saying “I cannot fulfil my desires”, krishNa said “Only if something can accomplished by you, can you feel sad for that? You place all your burdens on me and be confident that I will fulfil them; I will eliminate all your hurdles”. In this manner, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) set out to mercifully instruct those who are surrendered unto him, the principle 
-which he has determined saying “emperumAn is the natural relative; you pursue him only”.
+In the previous decad, emperumAn revealed the ultimate goal leading up to bhAgavatha SEshathvam after eliminating all the hurdles. AzhwAr became very pleased, mediating upon that great favour, desired for bhAgavathas as said in thiruvAimozhi 8.10.2 “*sayamE adimai thalai ninRAr*” (those whose serve without any expectation), thiruvAimozhi 8.10.9 “*nIkkam illA adiyAr*” (inseparable devotees) and thiruvAimozhi 8.10.10 “*kOdhil adiyAr*” (blemishless devotees). AppAn thiruvazhundhUr araiyar surrendered to kUraththAzhwAn and learned thiruvAimozhi from him. He would quote AzwAn explaining “*sayamE adimai thalai ninRAr*” are those who are like SrI bharathAzhwAn; “*nIkkam illA adiyAr*” are those who are like iLaiya perumAL and “*kOdhil adiyAr*” indicates those who are like SrI SathrugnAzhwAn. AzhwAr eliminated the prApyAbAsam (fake goal) and prApakAbAsam (fake means) thinking “sarvESvara who gave such ultimate goal of bhAgavatha SEshathvam is the natural relative; all others are incidental relatives. He is the only natural well-wisher and the wishes of others are incidental” and determined that emperumAn is the true means and became joyful; being focussed on instructing others, he said to chEthanas (sentient beings) “You try to give up these incidental relatives and pursue emperumAn, the natural relative and aim for being uplifted”. mahAbhAratham says “*sarvEshAm Eva lOkAnAm …*” (SrIman nArAyaNa is father and mother for all beings); mahAbhAratham SrI vishNu sahasranAmam says “*avyaya:pithA:*” (the imperishable father); others will remain as mother and father and will leave after some time just as a sand-house gets destroyed; instead, emperumAn is the only one who will is the imperishable father who will protect us forever. rAvaNa drove out vibhishNa who gave him good advice as said in SrI rAmAyaNam yudhdha kANdam 16.15 “*thvAm thu dhik \[kulapAmsanam\]*” (I am abandoning you); perumAL (SrI rAma) said “I cannot be without his \[rAvaNa’s\] younger brother”. When sugrIva mahArAjar was tormented by his elder brother, perumAL helped him. When SrI prahlAdhAzhwAn’s father became his enemy, emperumAn came and helped him with great love. When jayantha (kAkAsura) was abandoned even by his own mother and father, perumAL who shot the brahmAsthram on him, became his refuge. SrI rAmAyaNam sundhara kANdam 38.33 “*sa pithrAcha …*“. “*sa:*” – Just as a person will drown in water \[which usually sustains everyone\], the sustainer himself became the tormentor by shooting the arrow on him. As previously explained in thiruvAimozhi 3.7.8 ,when dhraupadhi ignored her five righteous husbands who were helpless and thought about krishNa who was far away, he felt hurt thinking as in mahAbhAratham uththara parvam 47-22 “*krishNAmAm dhUravAsinam*” (While she is thinking about me in danger, I am unable to help her). When arjuna became sad saying “I cannot fulfil my desires”, krishNa said “Only if something can accomplished by you, can you feel sad for that? You place all your burdens on me and be confident that I will fulfil them; I will eliminate all your hurdles”. In this manner, AzhwAr set out to mercifully instruct those who are surrendered unto him, the principle which he has determined saying “emperumAn is the natural relative; you pursue him only”.
 
 Each pAsuram is discussed subsequently.
 
-- [pAsuram
-  1](https://divyaprabandham.koyil.org/index.php/2019/06/thiruvaimozhi-9-1-1-konda-pendir/)
-- [pAsuram
-  2](https://divyaprabandham.koyil.org/index.php/2019/06/thiruvaimozhi-9-1-2-thunaiyum-sarvum/)
-- [pAsuram
-  3](https://divyaprabandham.koyil.org/index.php/2019/06/thiruvaimozhi-9-1-3-porul-kaiyunday/)
-- [pAsuram
-  4](https://divyaprabandham.koyil.org/index.php/2019/06/thiruvaimozhi-9-1-4-aranamavar/)
-- [pAsuram
-  5](https://divyaprabandham.koyil.org/index.php/2019/06/thiruvaimozhi-9-1-5-sadhuram-enru/)
-- [pAsuram
-  6](https://divyaprabandham.koyil.org/index.php/2019/06/thiruvaimozhi-9-1-6-illai-kandir/)
-- [pAsuram
-  7](https://divyaprabandham.koyil.org/index.php/2019/06/thiruvaimozhi-9-1-7-marronrillai/)
-- [pAsuram
-  8](https://divyaprabandham.koyil.org/index.php/2019/06/thiruvaimozhi-9-1-8-vazhdhal-kandir/)
-- [pAsuram
-  9](https://divyaprabandham.koyil.org/index.php/2019/06/thiruvaimozhi-9-1-9-yadhum-illai/)
-- [pAsuram
-  10](https://divyaprabandham.koyil.org/index.php/2019/06/thiruvaimozhi-9-1-10-kannan-allal/)
-- [pAsuram
-  11](https://divyaprabandham.koyil.org/index.php/2019/06/thiruvaimozhi-9-1-11-adhumillai/)
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 </details>

@@ -180,25 +180,24 @@ The beneficent Nāraṇaṉ of undying fame.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the first pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains the joy in the immovable and movable entities due to the great love on seeing the SrIvaishNavas who are starting to ascend to thirunAdu (paramapadham).
+In the first pAsuram, AzhwAr mercifully explains the joy in the immovable and movable entities due to the great love on seeing the SrIvaishNavas who are starting to ascend to thirunAdu (paramapadham).
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -225,46 +224,29 @@ Becoming pleased seeing the devotees who are distinguished relatives of nArAyaNa
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
 - *sUzh visumbu* – The sky which is spacious to surround the earth.
-- *aNi mugil* – The cloud which is an ornament \[for the sky\]; or the
-  cloud which is present all over the vast sky.
+- *aNi mugil* – The cloud which is an ornament \[for the sky\]; or the cloud which is present all over the vast sky.
 - *thUriyam muzhakkina* – Made tumultuous sound of a musical instrument.
-- *sUzh visumbu …* – This resembled how the decorated gandharvas
-  (celestial beings) would beat the drums in huge maNdapams (halls); as
-  said in SrIvishNu purANam 5.3 “*mandham jagarjur jaladhA:*” (the
-  clouds gathered and made tumultuous sound), if this joy is due to
-  emperumAn’s arrival to carry him \[AthmA\], how joyful will the clouds
-  be when the AthmA leaves? Alternatively, this can also imply the joy
-  of the dhEvathAs such as indhra, varuNa, parjyanya et al who are the
-  abhimAnis (controller) of such cloud, ocean etc.
-- *Azh kadal …* – The deep ocean which can contain everything in it,
-  gave up its fear and raised the tides as its hands and danced
-  joyfully.
-- *Ezh pozhilum vaLam Endhiya* – The seven islands became new; can also
-  be explained as presenting gifts.
+- *sUzh visumbu …* – This resembled how the decorated gandharvas (celestial beings) would beat the drums in huge maNdapams (halls); as said in SrIvishNu purANam 5.3 “*mandham jagarjur jaladhA:*” (the clouds gathered and made tumultuous sound), if this joy is due to emperumAn’s arrival to carry him \[AthmA\], how joyful will the clouds be when the AthmA leaves? Alternatively, this can also imply the joy of the dhEvathAs such as indhra, varuNa, parjyanya et al who are the abhimAnis (controller) of such cloud, ocean etc.
+- *Azh kadal …* – The deep ocean which can contain everything in it, gave up its fear and raised the tides as its hands and danced joyfully.
+- *Ezh pozhilum vaLam Endhiya* – The seven islands became new; can also be explained as presenting gifts.
 
 When asked “On seeing whom, are all of these happening?” AzhwAr says,
 
-- *en appan* – One who is ultimately related to me. When he is naturally
-  connected to these SrIvaishNavas, everything which is related to him
-  should be enthused about them; just as all the citizens of the kingdom
-  need to be enthused about a journey of the prince of the kingdom.
-- *vAzh pugazh nAraNan* – sarvESvaran who has the auspicious qualities
-  which will uplift his devotees.
+- *en appan* – One who is ultimately related to me. When he is naturally connected to these SrIvaishNavas, everything which is related to him should be enthused about them; just as all the citizens of the kingdom need to be enthused about a journey of the prince of the kingdom.
+- *vAzh pugazh nAraNan* – sarvESvaran who has the auspicious qualities which will uplift his devotees.
 
 When asked “Is this joy on seeing him?” AzhwAr says,
 
@@ -277,7 +259,7 @@ When asked “Are they being joyful in fear of bhagavAn’s questioning if they 
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-First pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains the joy in the immovable and movable entities due to the great love on seeing the SrIvaishNavas who are starting to ascend to thirunAdu (paramapadham).
+First pAsuram. AzhwAr mercifully explains the joy in the immovable and movable entities due to the great love on seeing the SrIvaishNavas who are starting to ascend to thirunAdu (paramapadham).
 
 *sUzh visumbaNi mugil thUriyam muzhakkina*  
 *Azh kadal alai thirai kaiyeduththAdina  
@@ -319,8 +301,7 @@ Becoming pleased seeing the devotees who are distinguished relatives of nArAyaNa
 एळ् पॊळिळुं वाळमेंदिय ऎन्नप्पन्‌  
 वाळ् पुगळ् नारणन्‌ तमरै क्कंडुगंदे
 
-परमानंदान्निकलिगिंचे विशेष गुणमुलु उन्न ना नित्य बंधुवु नारायणुडु, आतडि विशेष बंधुवुलैन वारि भक्तुलनु चूसि संतोषिस्तुन्नारु. आकाशंलो अन्नि दिक्कुलनु कम्मिवेसिन मेघालु भयंकरमैन उरुमुलतो संगीत ध्वनुलु चेशायि; महासमुद्रालु ऎत्तैन अललनु तम चेतुलुगा चेसुकॊनि नाट्यमु चेशायि; 
-अद्भुतमैन वस्तुवुलनु बहुमतुल रूपंलो एडु द्वीपालु अंदिंचायि.
+परमानंदान्निकलिगिंचे विशेष गुणमुलु उन्न ना नित्य बंधुवु नारायणुडु, आतडि विशेष बंधुवुलैन वारि भक्तुलनु चूसि संतोषिस्तुन्नारु. आकाशंलो अन्नि दिक्कुलनु कम्मिवेसिन मेघालु भयंकरमैन उरुमुलतो संगीत ध्वनुलु चेशायि; महासमुद्रालु ऎत्तैन अललनु तम चेतुलुगा चेसुकॊनि नाट्यमु चेशायि; अद्भुतमैन वस्तुवुलनु बहुमतुल रूपंलो एडु द्वीपालु अंदिंचायि.
 </details>
 </details>
 </details>

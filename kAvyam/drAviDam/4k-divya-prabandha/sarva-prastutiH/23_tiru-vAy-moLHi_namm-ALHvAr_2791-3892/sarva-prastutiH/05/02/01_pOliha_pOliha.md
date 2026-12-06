@@ -218,32 +218,31 @@ Singing sweet songs in His praise, all over the land.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the first pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) seeing the abundance of SrIvaishNavas, performs mangaLASAsanam (well wishes) to them.
+In the first pAsuram, AzhwAr seeing the abundance of SrIvaishNavas, performs mangaLASAsanam (well wishes) to them.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) seeing the abundance of bhAgavathas who are sustained by sarvESvaran, performs mangaLASAsanam to them.
+Subsequently, AzhwAr seeing the abundance of bhAgavathas who are sustained by sarvESvaran, performs mangaLASAsanam to them.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 kadal – like an attractive ocean, which is containing precious gems inside it  
 vaNNan – by sarvESvaran who has greatness due to having distinguished qualities and form  
-bUdhangaL – those who were reformed to become bhAgavathas (who are sustained by [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/))  
+bUdhangaL – those who were reformed to become bhAgavathas (who are sustained by bhagavAn)  
 maN mEl – in this earth (which is contrary to enjoying bhagavAn’s qualities)  
 maliya – to be present in abundance  
 pugundhu – entered
@@ -283,95 +282,48 @@ We have seen those who were reformed to become bhAgavathas by sarvESvaran who ha
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *poliga poliga poliga* – Let this become abundant! Let this become abundant! Let this become abundant! As in “*SAnthiS SAnthiS SAnthi:*” (Peace! Peace! Peace!), mangaLASAsanams (well wishes) done according to vaidhika method, will be done in repetition of thrice. When asked “Should nammAzhwAr also not perform mangaLASAsanam first to bhagavAn and then to bhAgavathas, as done by periyAzhwAr \[in thiruppallANdu\]?”, nanjIyar mercifully explained “Yes – In ‘*vIRRirundhu Ezhulagu*‘, AzhwAr performed mangaLASAsanam to bhagavAn and now he is performing mangaLASAsanam to bhAgavathas”. periyAzhwAr is following the footsteps of nammAzhwAr who is paramAchArya (the supreme AchArya).
+- *pOyiRRu val uyirch chAbam* – The hard SApa (curse) for the AthmA, left. pApa (sin) is called SApa (curse) since as one who is cursed will have to go through the effects, here too, those who have sins, need to exhaust them by experiencing the results of them. The avidhyA (ignorance) etc which have affected the AthmA have gone now.
+- *naliyum naragamum naindha* – Even the naraka (hellish regions) where the chEthanas, based on their karma, are brought and tortured, have been broken. Since there is no one to be handled in naraka, it fell into ruins.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+When asked “What did the controllers of those places do?”, AzhwAr says,
 
-- *poliga poliga poliga* – Let this become abundant! Let this become
-  abundant! Let this become abundant! As in “*SAnthiS SAnthiS SAnthi:*”
-  (Peace! Peace! Peace!), mangaLASAsanams (well wishes) done according
-  to vaidhika method, will be done in repetition of thrice. When asked
-  “Should [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
-  also not perform mangaLASAsanam first to
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  and then to bhAgavathas, as done by
-  [periyAzhwAr](http://acharyas.koyil.org/index.php/periyazhwar/) \[in
-  [thiruppallANdu](https://divyaprabandham.koyil.org/index.php/2015/06/thiruppallandu/)\]?”,
-  nanjIyar mercifully explained “Yes – In ‘*vIRRirundhu Ezhulagu*‘,
-  AzhwAr performed mangaLASAsanam to bhagavAn and now he is performing
-  mangaLASAsanam to bhAgavathas”. periyAzhwAr is following the footsteps
-  of nammAzhwAr who is paramAchArya (the supreme AchArya).
-- *pOyiRRu val uyirch chAbam* – The hard SApa (curse) for the AthmA,
-  left. pApa (sin) is called SApa (curse) since as one who is cursed
-  will have to go through the effects, here too, those who have sins,
-  need to exhaust them by experiencing the results of them. The avidhyA
-  (ignorance) etc which have affected the AthmA have gone now.
-- *naliyum naragamum naindha* – Even the naraka (hellish regions) where
-  the chEthanas, based on their karma, are brought and tortured, have
-  been broken. Since there is no one to be handled in naraka, it fell
-  into ruins.
+- *namanukku ingu yAdhu onRum illai* – yama too can go and search in paramapadham \[for his own upliftment\], since he has nothing to do in the places where he was in charge.
+- *yAdhu onRum illai* – Even dharmaputhra (yudhishtra) had to visit hell once \[not to suffer for punishment, but just as a visit\], there is none present even for such visits.
 
-When asked “What did the controllers of those places do?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says,
+When asked “But this is the situation in krutha yugam \[the first of the four yugams, when everyone is very pious\]; would this happen in kali yugam \[the last yugam, when impious nature is rampant?”, AzhwAr says,
 
-- *namanukku ingu yAdhu onRum illai* – yama too can go and search in
-  paramapadham \[for his own upliftment\], since he has nothing to do in
-  the places where he was in charge.
-- *yAdhu onRum illai* – Even dharmaputhra (yudhishtra) had to visit hell
-  once \[not to suffer for punishment, but just as a visit\], there is
-  none present even for such visits.
+- *kaliyum kedum* – Even that kali will be destroyed. First explanation – Whatever explained previously may be explained in the context of past, and this highlighting of AzhwAr, i.e., “*kedum*“,  may be explained in the context of future. Another explanation – “*kedum*” is explained as present, highlighting that the bad times are already over and we are seeing the good times already.
 
-When asked “But this is the situation in krutha yugam \[the first of the four yugams, when everyone is very pious\]; would this happen in kali yugam \[the last yugam, when impious nature is rampant?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says,
+When asked “How can you say this while kali yugam is happening?”, AzhwAr says,
 
-- *kaliyum kedum* – Even that kali will be destroyed. First explanation
-  – Whatever explained previously may be explained in the context of
-  past, and this highlighting of
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), i.e.,
-  “*kedum*“,  may be explained in the context of future. Another
-  explanation – “*kedum*” is explained as present, highlighting that the
-  bad times are already over and we are seeing the good times already.
+- *kaNdu koNmin* – Do I need to instruct explicitly for what can be personally experienced by you?
 
-When asked “How can you say this while kali yugam is happening?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says,
+When asked “How are you saying that, this \[sufferings\] will end?”, AzhwAr says,
 
-- *kaNdu koNmin* – Do I need to instruct explicitly for what can be
-  personally experienced by you?
+- *kadal vaNNan bUdhangaL* – All these sufferings occur due to absence of bhAgavathas, and once they exist and start moving around, will these sufferings remain? “*yathra ashtAkshara samsidhdha*: … *na thathra sancharishyanthi …*”  (In those places where those bhAgavathas who are faithful towards thirumanthram reside, there will be no disease, famine and robbery).
+- *kadal vaNNan bUdhangaL* – Since the root for the word “*bhU*” indicates “that which exists \[based on bhagavAn‘s existence'”, here bhAgavathas are indicated by the word “*bUthangaL*” (bhUthams). bhAgavathas constantly remember bhagavAn’s invigorating form and sustain themselves.
 
-When asked “How are you saying that, this \[sufferings\] will end?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says,
-
-- *kadal vaNNan bUdhangaL* – All these sufferings occur due to absence
-  of bhAgavathas, and once they exist and start moving around, will
-  these sufferings remain? “*yathra ashtAkshara samsidhdha*: … *na
-  thathra sancharishyanthi …*”  (In those places where those bhAgavathas
-  who are faithful towards thirumanthram reside, there will be no
-  disease, famine and robbery).
-- *kadal vaNNan bUdhangaL* – Since the root for the word “*bhU*”
-  indicates “that which exists \[based on
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
-  existence'”, here bhAgavathas are indicated by the word “*bUthangaL*”
-  (bhUthams). bhAgavathas constantly remember bhagavAn’s invigorating
-  form and sustain themselves.
-
-When asked “Isn’t it in paramapadham, where we find those who are captivated by his beauty?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says,
+When asked “Isn’t it in paramapadham, where we find those who are captivated by his beauty?”, AzhwAr says,
 
 - *maN mEl* – AzhwAr specifically highlights saying “right here”.
 
-When asked “Is it like finding an oasis (water body) in a desert, we are finding one or two bhAgavathas in this samsAram (where devotion to [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is difficult to acquire)?”, AzhwAr says,
+When asked “Is it like finding an oasis (water body) in a desert, we are finding one or two bhAgavathas in this samsAram (where devotion to bhagavAn is difficult to acquire)?”, AzhwAr says,
 
-- *maliyap pugundhu* – As said in [thiruvAimozhi
-  2.3.10](https://divyaprabandham.koyil.org/index.php/2016/02/thiruvaimozhi-2-3-10-kalippum-kavarvum/)
-  “*adiyArgaL kuzhAngaL*” (Groups of devotees), arriving in crowds.
-- *isai pAdi* … – We have seen them out of great joy singing, dancing
-  wildly and walking over the head of yama et al. *uzhitharugai* –
-  roaming around freely without any fear.
+- *maliyap pugundhu* – As said in thiruvAimozhi 2.3.10 “*adiyArgaL kuzhAngaL*” (Groups of devotees), arriving in crowds.
+- *isai pAdi* … – We have seen them out of great joy singing, dancing wildly and walking over the head of yama et al. *uzhitharugai* – roaming around freely without any fear.
 </details>
 </details>
 </details>

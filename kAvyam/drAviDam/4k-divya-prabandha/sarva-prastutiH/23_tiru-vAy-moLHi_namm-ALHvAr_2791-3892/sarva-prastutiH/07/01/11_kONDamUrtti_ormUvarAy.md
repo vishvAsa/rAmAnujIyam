@@ -213,25 +213,24 @@ And who, during deluge, did on the vast expanse of water recline.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who practice this decad will be freed from the eternal torment of senses to the [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)“.
+In the end, AzhwAr says “Those who practice this decad will be freed from the eternal torment of senses to the AthmA“.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “For those who sing this decad joyfully with its meaning, all sins will be eliminated”.
+Subsequently, AzhwAr says “For those who sing this decad joyfully with its meaning, all sins will be eliminated”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -255,7 +254,7 @@ thoNdar – those who became related
 thoNdar – those who got related  
 thoNdar – those who related  
 thoNdan – servitor  
-satakOpan – [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)  
+satakOpan – nammAzhwAr  
 sol – mercifully spoke  
 AyiraththuL – among the thousand pAsurams  
 ippaththum – this decad  
@@ -268,71 +267,30 @@ pOm – will be freed.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is manifesting himself as three distinguished individuals with the forms having adequate qualities to perform creation, sustenance and annihilation; being the root of all these, as known in scriptures, he is resting in the causal ocean with the lotus flower on his divine navel; [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is the servitor of those who are related to in a chain of servitors of such emperumAn; he spoke this decad among the thousand pAsurams; those who can sing this decad with the meanings, being triggered by love, at all times whether day or night, will be freed from sin which puts hurdle for experiencing bhagavAn.
+emperumAn is manifesting himself as three distinguished individuals with the forms having adequate qualities to perform creation, sustenance and annihilation; being the root of all these, as known in scriptures, he is resting in the causal ocean with the lotus flower on his divine navel; nammAzhwAr is the servitor of those who are related to in a chain of servitors of such emperumAn; he spoke this decad among the thousand pAsurams; those who can sing this decad with the meanings, being triggered by love, at all times whether day or night, will be freed from sin which puts hurdle for experiencing bhagavAn.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *koNda mUrththi Or mUvarAyk kuNangaL* – “*guNangaL koNda mUrththi Or
-  mUvarAy”* – being the three individuals having the form matching the
-  qualities such as sathva, rajas and thamas. Creation etc which match
-  the particular quality will manifest in each of those forms. Among the
-  three forms, in two forms \[brahma and rudhra\], he pervades through
-  other
-  [jIvAthmAs](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/).
-- *padaiththu* … – Engaged in creation with rajO guNam, annihilation
-  with thamO guNam and protecting all of these with sathva guNam.
-- *appuNdarIgam …* –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is speaking
-  about
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  lying on the causal ocean to do all of these. Only for the benefactor
-  who reclined himself on the causal ocean to engage in the creation of
-  the universe, with the lotus flower in his divine navel which is well
-  known \[as the source of creation\]. By “*appuNdarIgak koppUzh*“,
-  emperumAn being the cause and brahmA and rudhra being the effect is
-  explained. The creation of one individual \[brahmA\] only needs to be
-  proven; as said in vEdham “*brahmaNa:puthrAya jyEshtAya SrEshtAya*”
-  (rudhra, who is the eldest son and the best), the creation of other
-  person will be naturally explained. After saying in [nAnmugan
-  thiruvandhAdhi
-  1](https://divyaprabandham.koyil.org/index.php/2018/06/nanmugan-thiruvandhadhi-1/)
-  “*nAnmuganai nArAyaNan padaiththAn*” (SrIman nArAyaNa created brahmA),
-  [thirumazhisai
-  AzhwAr](http://acharyas.koyil.org/index.php/thirumazhisai-azhwar/)
-  would further explain the creation of others. In this manner, this is
-  explained by vEdham as well as vaidhikas.
-- *thoNdar …* – To overcome the anguish of meditating upon the sensual
-  pleasures and the senses,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is focussing
-  on the ultimate state of SEshathvam (servitude) \[i.e. servitude
-  towards the devotees of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and
-  their devotees\]; just as someone who experienced heat will delve deep
-  into a pond to refresh himself.
-- *kaNdu pAda vallAr* – Can those who meditate upon
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s state,
-  sing? \[No – they will also melt\].
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *koNda mUrththi Or mUvarAyk kuNangaL* – “*guNangaL koNda mUrththi Or mUvarAy”* – being the three individuals having the form matching the qualities such as sathva, rajas and thamas. Creation etc which match the particular quality will manifest in each of those forms. Among the three forms, in two forms \[brahma and rudhra\], he pervades through other jIvAthmAs.
+- *padaiththu* … – Engaged in creation with rajO guNam, annihilation with thamO guNam and protecting all of these with sathva guNam.
+- *appuNdarIgam …* – AzhwAr is speaking about emperumAn‘s lying on the causal ocean to do all of these. Only for the benefactor who reclined himself on the causal ocean to engage in the creation of the universe, with the lotus flower in his divine navel which is well known \[as the source of creation\]. By “*appuNdarIgak koppUzh*“, emperumAn being the cause and brahmA and rudhra being the effect is explained. The creation of one individual \[brahmA\] only needs to be proven; as said in vEdham “*brahmaNa:puthrAya jyEshtAya SrEshtAya*” (rudhra, who is the eldest son and the best), the creation of other person will be naturally explained. After saying in nAnmugan thiruvandhAdhi 1 “*nAnmuganai nArAyaNan padaiththAn*” (SrIman nArAyaNa created brahmA), thirumazhisai AzhwAr would further explain the creation of others. In this manner, this is explained by vEdham as well as vaidhikas.
+- *thoNdar …* – To overcome the anguish of meditating upon the sensual pleasures and the senses, AzhwAr is focussing on the ultimate state of SEshathvam (servitude) \[i.e. servitude towards the devotees of emperumAn and their devotees\]; just as someone who experienced heat will delve deep into a pond to refresh himself.
+- *kaNdu pAda vallAr* – Can those who meditate upon AzhwAr‘s state, sing? \[No – they will also melt\].
 - *kaNdu* – Considering these pAsurams to be our refuge.
-- *vinai pOm kangulum pagalE* – Sins \[which cause attachment to
-  senses\] will be eliminated from day and night. Difficulties explained
-  in [thiruvAimozhi
-  7.1.2](https://divyaprabandham.koyil.org/index.php/2018/07/thiruvaimozhi-7-1-2-ennai-alum/)
-  “*irAp pagal mOdhuviththittu*” will be eliminated.
+- *vinai pOm kangulum pagalE* – Sins \[which cause attachment to senses\] will be eliminated from day and night. Difficulties explained in thiruvAimozhi 7.1.2 “*irAp pagal mOdhuviththittu*” will be eliminated.
 </details>
 </details>
 </details>

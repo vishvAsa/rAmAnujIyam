@@ -167,25 +167,24 @@ Right at the beginning of this hymnal, it was elucidated that the Āḻvār was 
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the eighth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) became anguished since he did not attain the result as desired; hence he prays saying “It does not matter whether you wish to shower your mercy or  you wish to avoid me; now mercifully allow me to think about you without getting bewildered”.
+In the eighth pAsuram, AzhwAr became anguished since he did not attain the result as desired; hence he prays saying “It does not matter whether you wish to shower your mercy or  you wish to avoid me; now mercifully allow me to think about you without getting bewildered”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -215,43 +214,22 @@ You may not shower your mercy; or you may shower your infinite mercy upon me, ma
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *aruLAdhu ozhivAy* – You can remain without showering your mercy upon
-  me considering “let him suffer”.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *aruLAdhu ozhivAy* – You can remain without showering your mercy upon me considering “let him suffer”.
 - *aruL seydhu* – Or, you can see my pitiful state and bless me.
-- *adiyEnai …* – To turn me who is as good as asath \[achith
-  (insentient) matter\] to become a vasthu \[chith (sentient matter)\]
-  as said in thaiththirIya upanishath “*santhamEnam*” (to exist), and
-  place me under your perfectly enjoyable divine feet, if you desire so.
-- *maruLE inRi …* – Just as you gave unblemished knowledge and devotion
-  as said in [thiruvAimozhi
-  1.1.1](https://divyaprabandham.koyil.org/index.php/2015/03/thiruvaimozhi-1-1-1-uyarvara-uyarnalam/)
-  “*mayarvaRa madhinalam aruLinan*” (blessed unblemished knowledge and
-  devotion), to have you in my mind always without a trace of ignorance,
-  you should give me the clarity which is explained in [thiruvAimozhi
-  2.9.4](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-9-4-enakke-atchey/)
-  “*thanakkEyAga enaik koLLum IdhE*” (he should accept me for his own
-  sake). *then thirunAvAy en dhEvE – theruLE tharu* – is the operational
-  phrase; alternatively – piLLAn explains this as “*maruLE inRi unnai en
-  nenjaththu iruththum theruLE tharu then thirunAvAy en dhEvE! aruLAdhu
-  ozhivAy, aruL seydhu adiyEnaip poruLAkki un ponnadik kIzhp
-  pugavaippAy*; (Oh my lord in the well-organized thirunAvAy! Without a
-  trace of ignorance, give me the clarity to place you in my heart;
-  whether you bless me by making me an entity and placing me at your
-  divine feet or not bless me, do it as per your divine heart’s wish”.
+- *adiyEnai …* – To turn me who is as good as asath \[achith (insentient) matter\] to become a vasthu \[chith (sentient matter)\] as said in thaiththirIya upanishath “*santhamEnam*” (to exist), and place me under your perfectly enjoyable divine feet, if you desire so.
+- *maruLE inRi …* – Just as you gave unblemished knowledge and devotion as said in thiruvAimozhi 1.1.1 “*mayarvaRa madhinalam aruLinan*” (blessed unblemished knowledge and devotion), to have you in my mind always without a trace of ignorance, you should give me the clarity which is explained in thiruvAimozhi 2.9.4 “*thanakkEyAga enaik koLLum IdhE*” (he should accept me for his own sake). *then thirunAvAy en dhEvE – theruLE tharu* – is the operational phrase; alternatively – piLLAn explains this as “*maruLE inRi unnai en nenjaththu iruththum theruLE tharu then thirunAvAy en dhEvE! aruLAdhu ozhivAy, aruL seydhu adiyEnaip poruLAkki un ponnadik kIzhp pugavaippAy*; (Oh my lord in the well-organized thirunAvAy! Without a trace of ignorance, give me the clarity to place you in my heart; whether you bless me by making me an entity and placing me at your divine feet or not bless me, do it as per your divine heart’s wish”.
 </details>
 </details>
 </details>

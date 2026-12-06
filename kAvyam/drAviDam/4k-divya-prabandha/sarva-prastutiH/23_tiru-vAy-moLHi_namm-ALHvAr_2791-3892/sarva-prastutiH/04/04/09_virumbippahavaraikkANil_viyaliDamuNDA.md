@@ -228,30 +228,29 @@ Tiruvāykulattāḻvār, a resident of Rājendra Cōḷaṉ,went to the fields d
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In ninth pAsuram – [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is endlessly torturing my daughter who is a gem of a girl”.
+In ninth pAsuram – parAnkuSa nAyaki‘s mother says “emperumAn is endlessly torturing my daughter who is a gem of a girl”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, the mother says “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) made her daughter meditate upon the favours done by him to his devotees and as a result made her go bewildered constantly muttering \[about him\] while looking at entities which are similar/related to him.
+Subsequently, the mother says “emperumAn made her daughter meditate upon the favours done by him to his devotees and as a result made her go bewildered constantly muttering \[about him\] while looking at entities which are similar/related to him.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Ninth pAsuram. The mother says “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) made my gem of a daughter, to constantly mutter about him and become bewildered”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Ninth pAsuram. The mother says “emperumAn made my gem of a daughter, to constantly mutter about him and become bewildered”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
-pagavarai – mOkshASramis (sanyAsis) who are manifestations of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) (who are complete with qualities such as knowledge etc and who can attract devotees and protect them)  
+pagavarai – mOkshASramis (sanyAsis) who are manifestations of bhagavAn (who are complete with qualities such as knowledge etc and who can attract devotees and protect them)  
 kANil – if she sees  
 virumbi – with great attachment  
 viyal idam – the vast universe  
@@ -283,63 +282,30 @@ ayarppikkinRAn – (further) bewilders her.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-If my daughter [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) sees mOkshASramis (sanyAsis) who are manifestations of bhagavAn, with great attachment towards them, she says “they are the sarvarakshaka (protector of all), who kept the vast universe in his stomach and protected (this is confirmed)”; if she sees dark clouds thinking that they are krishNa, she tries to go up by jumping; if she sees abundant very attractive herd of cows, she will follow behind them thinking that krishNa, the great benefactor is accompanying them; the amazing lord is making my daughter, who is gem of a person and very rare to beget, mutter and further bewilders her.
+If my daughter parAnkuSa nAyaki sees mOkshASramis (sanyAsis) who are manifestations of bhagavAn, with great attachment towards them, she says “they are the sarvarakshaka (protector of all), who kept the vast universe in his stomach and protected (this is confirmed)”; if she sees dark clouds thinking that they are krishNa, she tries to go up by jumping; if she sees abundant very attractive herd of cows, she will follow behind them thinking that krishNa, the great benefactor is accompanying them; the amazing lord is making my daughter, who is gem of a person and very rare to beget, mutter and further bewilders her.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *virumbip pagavaraik kANil* – If my daughter sees sanyAsis (ascetics)
-  who are complete in gyAnam etc and are detached from worldly matters,
-  she would say that they are sarvESvaran himself who keeps the universe
-  in his stomach during total deluge, protects those who are to be
-  protected and thus manifesting the quality of nairapEkshyam (neutral
-  towards everyone).
-- *viyal idam …* – vast earth. Like she confused ninRa kunRam (standing
-  mountain) to be nedumAl (bhagavAn), here too she confused SEsha bhUtha
-  (servitors) to be SEshi (lord) himself.
-- *karum peru mEgam …* – On seeing dark huge invigorating clouds, she
-  will think them to be krishNa who has a similar form, will jump
-  up/down and dance. On seeing the clouds, naturally the wings will lift
-  up \[and the birds will fly\]. In a village named rAjEndhra chOzha,
-  there was a SrIvaishNava named “thiruvAyk kulaththu AzhwAn”; once on a
-  rainy day, he went to check the crop in the fields and fell
-  unconscious on seeing the clouds; the farmer who was there at that
-  time, brought him home and told those in his home “Would anyone send
-  him out during rainy season, knowing his \[devotional\] nature?”.
-- *perum pulam …* – Seeing the huge attractive herd of cows, she thinks
-  that krishNa will be coming to help me and thus would go to the last
-  batch of the cows and will look for his presence there. Alternative
-  explanation – she would go behind the herd of cows to see if he is
-  amidst the cows.
-- *arum peRal peNNinai* – My penances/sacrifices are greater than those
-  of dhaSaratha chakravarthi acquiring SrI rAma as his son as said in
-  SrI rAmAyaNam AraNya kANdam 66.3 “*mahathA thapasA rAma*” (SrI rAma!
-  you were born to dhaSaratha chakravarthi due to the great penances and
-  sacrifices he performed), From the beginning she had undertaken lot of
-  penances to beget [parAnkuSa
-  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/). It is also
-  explained as – she showed great attachment towards the divinity of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and
-  as a result she got parAnkuSa nAyaki as her daughter.
-- *mAyOn* – He is capable of making one give up one’s parents as said in
-  SrI vishNu purANam 5.6.27 “*kurava: kim karishyathi*” (what will our
-  tribal parents do to us?).
-- *alaRRi ayarppikkinRAn* – He made her constantly mutter about himself.
-  Further, he bewildered her.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *virumbip pagavaraik kANil* – If my daughter sees sanyAsis (ascetics) who are complete in gyAnam etc and are detached from worldly matters, she would say that they are sarvESvaran himself who keeps the universe in his stomach during total deluge, protects those who are to be protected and thus manifesting the quality of nairapEkshyam (neutral towards everyone).
+- *viyal idam …* – vast earth. Like she confused ninRa kunRam (standing mountain) to be nedumAl (bhagavAn), here too she confused SEsha bhUtha (servitors) to be SEshi (lord) himself.
+- *karum peru mEgam …* – On seeing dark huge invigorating clouds, she will think them to be krishNa who has a similar form, will jump up/down and dance. On seeing the clouds, naturally the wings will lift up \[and the birds will fly\]. In a village named rAjEndhra chOzha, there was a SrIvaishNava named “thiruvAyk kulaththu AzhwAn”; once on a rainy day, he went to check the crop in the fields and fell unconscious on seeing the clouds; the farmer who was there at that time, brought him home and told those in his home “Would anyone send him out during rainy season, knowing his \[devotional\] nature?”.
+- *perum pulam …* – Seeing the huge attractive herd of cows, she thinks that krishNa will be coming to help me and thus would go to the last batch of the cows and will look for his presence there. Alternative explanation – she would go behind the herd of cows to see if he is amidst the cows.
+- *arum peRal peNNinai* – My penances/sacrifices are greater than those of dhaSaratha chakravarthi acquiring SrI rAma as his son as said in SrI rAmAyaNam AraNya kANdam 66.3 “*mahathA thapasA rAma*” (SrI rAma! you were born to dhaSaratha chakravarthi due to the great penances and sacrifices he performed), From the beginning she had undertaken lot of penances to beget parAnkuSa nAyaki. It is also explained as – she showed great attachment towards the divinity of emperumAn and as a result she got parAnkuSa nAyaki as her daughter.
+- *mAyOn* – He is capable of making one give up one’s parents as said in SrI vishNu purANam 5.6.27 “*kurava: kim karishyathi*” (what will our tribal parents do to us?).
+- *alaRRi ayarppikkinRAn* – He made her constantly mutter about himself. Further, he bewildered her.
 </details>
 </details>
 </details>

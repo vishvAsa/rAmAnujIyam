@@ -185,25 +185,24 @@ There’s indeed no link ‘tween you and me I am sure.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the seventh pAsuram, [parAnguSa nAyaki’s](http://acharyas.koyil.org/index.php/nammazhwar/) relatives condemn her saying “It is difficult to see him, you should give up this thought” and she says “Even if it takes forever, I who am captivated in his beauty etc, will not give up seeing him; if you pose hurdles for that, I will sever my relationship with all of you”.
+In the seventh pAsuram, parAnguSa nAyaki’s relatives condemn her saying “It is difficult to see him, you should give up this thought” and she says “Even if it takes forever, I who am captivated in his beauty etc, will not give up seeing him; if you pose hurdles for that, I will sever my relationship with all of you”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -267,69 +266,47 @@ emperumAn has made me repeatedly say “emperumAn who is affectionate towards hi
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *mAl* – One who is an embodiment of affection towards his devotes. His
-  affection of favouring AzhwAr to arrive up to this stage of calling
-  out to him, starting from thiruviruththam 1 “*poyn ninRa gyAnam*“.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mAl* – One who is an embodiment of affection towards his devotes. His affection of favouring AzhwAr to arrive up to this stage of calling out to him, starting from thiruviruththam 1 “*poyn ninRa gyAnam*“.
 - *ari* –  One who is capable of eliminating the enemies.
-- *kEsavan* – He has such beautiful locks that even if one enjoyed him
-  forever, one will not feel contented.
+- *kEsavan* – He has such beautiful locks that even if one enjoyed him forever, one will not feel contented.
 - *nAraNan* – One who has motherly care towards his devotees.
-- *sImAdhavan* – Being the lord of SrI mahAlakshmi which is the  cause
-  for such motherly care towards his devotees.
-- *gOvindhan* – Due to his togetherness with her, he is subservient
-  towards his devotees.
-- *vaigundhan* – One who has the supremacy for all of these
-  aforementioned qualities.
+- *sImAdhavan* – Being the lord of SrI mahAlakshmi which is the  cause for such motherly care towards his devotees.
+- *gOvindhan* – Due to his togetherness with her, he is subservient towards his devotees.
+- *vaigundhan* – One who has the supremacy for all of these aforementioned qualities.
 - *enRu enRu* – forever.
 - *Olam ida* – Calling out loudly to get his attention.
-- *ennaip paNNi* – As said in SrI rAmAyaNam ayOdhyA kANdam 40.5
-  “*srushtasthvam vanavAsAya*” (the purpose of your birth is to send you
-  (lakshmaNa) to the forest \[along with SrI rAma\]), making this to be
-  my routine.
+- *ennaip paNNi* – As said in SrI rAmAyaNam ayOdhyA kANdam 40.5 “*srushtasthvam vanavAsAya*” (the purpose of your birth is to send you (lakshmaNa) to the forest \[along with SrI rAma\]), making this to be my routine.
 - *vittu* – separating me from him.
 - *ittu* – discarding me like an insentient object.
-- *onRum uruvum suvadum kAttAn* – He is neither showing his form nor the
-  hint for his location; showing his form as said in SrI bhAgavatham
-  10.32.2 “… *thAsAmAvirabUth …*” (He appeared amidst the cowherd girls
-  like the cupid for cupids); when SrI bharathAzhwAn went to see SrI
-  rAma, he identified the hermitage of SrI rAma from a distance, by the
-  smoke coming of the fire sacrifice etc. He is neither showing his form
-  nor his location as seen in these examples.
-- *Ela malark kuzhal annaimIrgAL* – When will I see you as you were
-  \[favourable towards me\] before?
+- *onRum uruvum suvadum kAttAn* – He is neither showing his form nor the hint for his location; showing his form as said in SrI bhAgavatham 10.32.2 “… *thAsAmAvirabUth …*” (He appeared amidst the cowherd girls like the cupid for cupids); when SrI bharathAzhwAn went to see SrI rAma, he identified the hermitage of SrI rAma from a distance, by the smoke coming of the fire sacrifice etc. He is neither showing his form nor his location as seen in these examples.
+- *Ela malark kuzhal annaimIrgAL* – When will I see you as you were \[favourable towards me\] before?
 - *Ela malar* – Flower which has fragrance similar to that of cardamom.
-- *ennudaith thOzhiyargAL* – Your duty is not to give me advice and
-  withdraw me from him but to speak what is pleasing to me.
+- *ennudaith thOzhiyargAL* – Your duty is not to give me advice and withdraw me from him but to speak what is pleasing to me.
 - *en seygEn* – What will I do now since I don’t see any hint?
 
 They say “you can ask us” and she says
 
-- *kAlam pal senRum kANbadhu* – Even if this goes on forever, I will not
-  come back without seeing him.
+- *kAlam pal senRum kANbadhu* – Even if this goes on forever, I will not come back without seeing him.
 
 They say “That is impossible” and she says
 
-- *ANai* – One who is going to give up will not vow. She is vowing on
-  him.
+- *ANai* – One who is going to give up will not vow. She is vowing on him.
 
 Still they continued to advice her and hence she says
 
-- *ungaLOdu …* – I have no relationship with all of you and hence you
-  need not advice me.
+- *ungaLOdu …* – I have no relationship with all of you and hence you need not advice me.
 </details>
 </details>
 </details>

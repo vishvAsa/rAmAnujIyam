@@ -197,25 +197,24 @@ The Āḻvār submits that he does not belong to the happy band of denizens in t
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the second pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “If there are hurdles in attaining your divine feet, you have to remove those yourself and protect me out of your own mercy”.
+In the second pAsuram, AzhwAr says “If there are hurdles in attaining your divine feet, you have to remove those yourself and protect me out of your own mercy”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Second pAsuram. [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) says “Just by saying ‘ARREn’, what will you get? Hurdles still exist”; AzhwAr says “As you eliminated the hurdles for sIthAp pirAtti, you should mercifully eliminate my hurdles too”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Second pAsuram. emperumAn says “Just by saying ‘ARREn’, what will you get? Hurdles still exist”; AzhwAr says “As you eliminated the hurdles for sIthAp pirAtti, you should mercifully eliminate my hurdles too”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -257,139 +256,59 @@ I have not entered into your apt abode, having you as ready means; I am not rema
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *anguRREn allEn* – I am not walking around \[confidently\] in this
-  world as a sidhdha sAdhanan (one who is fully considering
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as
-  the means) just as mukthAthmAs were walking around in this material
-  realm.
-- *inguRREunum allEn* – I am also unlike those people of this realm who
-  are engaged in sAdhanA \[bhakthi yOgam\].
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *anguRREn allEn* – I am not walking around \[confidently\] in this world as a sidhdha sAdhanan (one who is fully considering emperumAn as the means) just as mukthAthmAs were walking around in this material realm.
+- *inguRREunum allEn* – I am also unlike those people of this realm who are engaged in sAdhanA \[bhakthi yOgam\].
 
 Alternative explanation:
 
-- *anguRREn allEn* – I am not the one who is fully enjoying you and not
-  thinking about the worldly aspects as said in chAndhOgya upanishath
-  8.12.3 “*nOpajanam smaran idham SarIram*”
-  ([AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  will not contemplate about the material body after reaching the
-  spiritual realm).
-- *inguRREn allEn* – I am also not living as said in periya thirumozhi
-  6.2.2 “*maRandhEn unnai munnam*” (I forgot you previously), forgetting
-  you and considering sensual pleasures as the goal as said in periya
-  thirumozhi 1.1.1 “*avar tharum kalaviyE karudhi*” (considering the
-  embrace of woman only). Since
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is protected
-  by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  as said in thiruviruththam 95 “*yAdhAnum paRRi nIngum virdhaththai
-  nalvIdu seyyum*” (emperumAn will relieve jIvAthmA who has vowed to
-  leave emperumAn by pursuing any other materialistic aspects), he would
-  be forgetful of emperumAn.
-- *unnai …* – emperumAn asks “But in future, are you capable of doing
-  anything?”, AzhwAr replies – I have already mentioned to you \[in
-  pAsuram 1\] “*unnai vittu onRum ARRagiRkinRilEn*” (I am unable to
-  sustain myself in separation from you). One who is able to do
-  something will have strength to do so. Having become weakened as a
-  result of the desire to see you, I cannot pursue any other upAyam now.
-  This is the explanation given by pUrvAchAryas.
+- *anguRREn allEn* – I am not the one who is fully enjoying you and not thinking about the worldly aspects as said in chAndhOgya upanishath 8.12.3 “*nOpajanam smaran idham SarIram*” (AthmA will not contemplate about the material body after reaching the spiritual realm).
+- *inguRREn allEn* – I am also not living as said in periya thirumozhi 6.2.2 “*maRandhEn unnai munnam*” (I forgot you previously), forgetting you and considering sensual pleasures as the goal as said in periya thirumozhi 1.1.1 “*avar tharum kalaviyE karudhi*” (considering the embrace of woman only). Since AzhwAr is protected by emperumAn as said in thiruviruththam 95 “*yAdhAnum paRRi nIngum virdhaththai nalvIdu seyyum*” (emperumAn will relieve jIvAthmA who has vowed to leave emperumAn by pursuing any other materialistic aspects), he would be forgetful of emperumAn.
+- *unnai …* – emperumAn asks “But in future, are you capable of doing anything?”, AzhwAr replies – I have already mentioned to you \[in pAsuram 1\] “*unnai vittu onRum ARRagiRkinRilEn*” (I am unable to sustain myself in separation from you). One who is able to do something will have strength to do so. Having become weakened as a result of the desire to see you, I cannot pursue any other upAyam now. This is the explanation given by pUrvAchAryas.
 
 \[This is explanation given by nampiLLai\]
 
-- *anguRREn allEn* – I am not amidst nithyasUris \[in paramapadham\]
-  being at par with them.
-- *inguRREnum allEn* – I am not just eating, wearing different clothes
-  etc like the samsAris would do.
-- *unnai* … – This being the case, I cannot remain sustaining myself
-  until you come and appear in front of me.
-- *avAvil vIzhndhu nAn* – I have fallen in this ocean of love \[towards
-  you\] and unable to reach the shore as said in periya thirumozhi 4.9.3
-  “*Asai ennum kadalil vIzhndhu angu ayarththOm*” (fallen in the ocean
-  of love and felt helpless).
-- *ilangai seRRa ammAnE* –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) noticed that
-  he has nothing in him, and hence looks up to sIthAp pirAtti who got
-  her desires fulfilled; just as someone who has nothing in his hands,
-  will look up to previously accumulated and available wealth.
-- *ilangai seRRa ammAnE* – Since
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
-  called as ammAn (swAmy – lord), it is his gain if he delivers AzhwAr.
-  When svarUpam (true nature) shines in oneself, his responsibilities
-  can be pushed to
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
-  and he too has the aptness to eliminate the hurdles and embrace him
-  just as he would do for his divine consorts.
+- *anguRREn allEn* – I am not amidst nithyasUris \[in paramapadham\] being at par with them.
+- *inguRREnum allEn* – I am not just eating, wearing different clothes etc like the samsAris would do.
+- *unnai* … – This being the case, I cannot remain sustaining myself until you come and appear in front of me.
+- *avAvil vIzhndhu nAn* – I have fallen in this ocean of love \[towards you\] and unable to reach the shore as said in periya thirumozhi 4.9.3 “*Asai ennum kadalil vIzhndhu angu ayarththOm*” (fallen in the ocean of love and felt helpless).
+- *ilangai seRRa ammAnE* – AzhwAr noticed that he has nothing in him, and hence looks up to sIthAp pirAtti who got her desires fulfilled; just as someone who has nothing in his hands, will look up to previously accumulated and available wealth.
+- *ilangai seRRa ammAnE* – Since emperumAn is called as ammAn (swAmy – lord), it is his gain if he delivers AzhwAr. When svarUpam (true nature) shines in oneself, his responsibilities can be pushed to bhagavAn, and he too has the aptness to eliminate the hurdles and embrace him just as he would do for his divine consorts.
 
-When emperumAn said “Yes I have done all of that. But now, the times have changed. rAmAvathAram is over long ago”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “you have solved that issue as well”.
+When emperumAn said “Yes I have done all of that. But now, the times have changed. rAmAvathAram is over long ago”, AzhwAr says “you have solved that issue as well”.
 
-- *thingaL …* – Unlike the avathArams where you leave at a particular
-  time, are you not permanently residing in SrIvaramangala nagar where
-  gem studded tall mansions reaching up to the moon are present?
-- *thingaL sEr maNimAda nIdu* – The gem studded tall mansions appearing
-  to be rising up to the moon.
+- *thingaL …* – Unlike the avathArams where you leave at a particular time, are you not permanently residing in SrIvaramangala nagar where gem studded tall mansions reaching up to the moon are present?
+- *thingaL sEr maNimAda nIdu* – The gem studded tall mansions appearing to be rising up to the moon.
 
-When asked “Even if he is present there, does he have the tools \[to eliminate the hurdles\]?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies,
+When asked “Even if he is present there, does he have the tools \[to eliminate the hurdles\]?”, AzhwAr replies,
 
-- *sangu chakkaraththAy* – Can we highlight such limitation? He is
-  having a weapon in each of his hands. Does he lack something as it was
-  mentioned in SrI rAmAyaNam yudhdha kANdam 21.22 “*chApamAnaya
-  saumithrE*” (Oh lakshmaNa! bring my bow) \[No, he has all the
-  weapons\]? Do you need to look for someone’s help here \[No\]?
-  Furthermore, do you need the help of any tools \[weapons\] to have
-  your desires fulfilled \[No\]? Why am I still missing out? Is it due
-  to you not being present in close proximity? or due to your not having
-  the ability? or due to not having the weapons? or are those weapons
-  not in your reach?
+- *sangu chakkaraththAy* – Can we highlight such limitation? He is having a weapon in each of his hands. Does he lack something as it was mentioned in SrI rAmAyaNam yudhdha kANdam 21.22 “*chApamAnaya saumithrE*” (Oh lakshmaNa! bring my bow) \[No, he has all the weapons\]? Do you need to look for someone’s help here \[No\]? Furthermore, do you need the help of any tools \[weapons\] to have your desires fulfilled \[No\]? Why am I still missing out? Is it due to you not being present in close proximity? or due to your not having the ability? or due to not having the weapons? or are those weapons not in your reach?
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) says “Everything is perfect on my side; but you too should not be lacking in anything \[i.e., you too should have the desire to attain me\]”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies,
+emperumAn says “Everything is perfect on my side; but you too should not be lacking in anything \[i.e., you too should have the desire to attain me\]”, AzhwAr replies,
 
-- *thamiyEnukku* – AzhwAr is saying “there is nothing lacking in me
-  too”. I am unlike the residents of paramapadham who have never
-  separated from you. And I am unlike the residents of this world who
-  have never separated from you. For people of this world, since they
-  have no knowledge about you, they don’t feel the separation from you.
-- *thamiyEnukku* – For me who has no companion other than you. You can
-  discard me only if you consider my natural attachment towards you as
-  my self-effort in pursuing you. Even if you remain the upAyam (means),
-  should there not be someone who accepts you as upAyam \[I am one such
-  qualified person who accepts you as upAyam\]?
-- *thamiyEn* – \[lonely\]
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is
-  differentiating himself from sIthAp pirAtti. There was at least
-  thrijadA who was favourable towards pirAtti. Here AzhwAr is so lonely
-  that he says in [thiruvAimozhi
-  5.1.9](https://divyaprabandham.koyil.org/index.php/2017/05/thiruvaimozhi-5-1-9-avarar-thunai/)
-  “*AvAr Ar thuNai*” (who is my companion?).
+- *thamiyEnukku* – AzhwAr is saying “there is nothing lacking in me too”. I am unlike the residents of paramapadham who have never separated from you. And I am unlike the residents of this world who have never separated from you. For people of this world, since they have no knowledge about you, they don’t feel the separation from you.
+- *thamiyEnukku* – For me who has no companion other than you. You can discard me only if you consider my natural attachment towards you as my self-effort in pursuing you. Even if you remain the upAyam (means), should there not be someone who accepts you as upAyam \[I am one such qualified person who accepts you as upAyam\]?
+- *thamiyEn* – \[lonely\] AzhwAr is differentiating himself from sIthAp pirAtti. There was at least thrijadA who was favourable towards pirAtti. Here AzhwAr is so lonely that he says in thiruvAimozhi 5.1.9 “*AvAr Ar thuNai*” (who is my companion?).
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) asks “Alright. What shall I do now?”, AzhwAr says,
+emperumAn asks “Alright. What shall I do now?”, AzhwAr says,
 
-- *aruLAyE* – Did your mercy which was shown by you initially and which
-  made me realise my emptiness and your completeness, disappear now? Did
-  you, who bestowed your mercy when I did not ask for back then, do that
-  to create the desire in me \[towards you\] and discard me? Can one
-  person bestow the ruchi (taste) and another person perform the
-  subsequent pursuit \[as you bestowed the taste, you have to make sure
-  that I am delivered too\]? If you cannot show your mercy to me who
-  remains as said in periyAzhwAr thirumozhi 5.4.1 “*ninnaruLE
-  purindhirundhEn*” (I desired for your mercy only), who else are you
-  planning to show it?
+- *aruLAyE* – Did your mercy which was shown by you initially and which made me realise my emptiness and your completeness, disappear now? Did you, who bestowed your mercy when I did not ask for back then, do that to create the desire in me \[towards you\] and discard me? Can one person bestow the ruchi (taste) and another person perform the subsequent pursuit \[as you bestowed the taste, you have to make sure that I am delivered too\]? If you cannot show your mercy to me who remains as said in periyAzhwAr thirumozhi 5.4.1 “*ninnaruLE purindhirundhEn*” (I desired for your mercy only), who else are you planning to show it?
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Second pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “If there are hurdles in attaining your divine feet, you have to remove those yourself and protect me out of your own mercy”.
+Second pAsuram. AzhwAr says “If there are hurdles in attaining your divine feet, you have to remove those yourself and protect me out of your own mercy”.
 
 *anguRREn allEn inguRREn allEn unnaik kANum avAvil vIzhndhu nAn*  
 *enguRREnum allEn ilangai seRRa ammAnE *  

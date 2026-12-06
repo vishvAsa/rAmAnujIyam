@@ -170,25 +170,24 @@ Oh, what a thrilling spectacle it was, the way Narasiṃham slew Hiraṇya, like
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the sixth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)  is mercifully explaining the incident of killing of hiraNya, which is the reason for uplifting of devotees.
+In the sixth pAsuram, AzhwAr  is mercifully explaining the incident of killing of hiraNya, which is the reason for uplifting of devotees.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -203,7 +202,7 @@ sUzhum – surrounded
 ezhundhu – rise  
 udhirap punal – pool of blood  
 A – to create  
-appan – [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in the form of narasimha, who helps his followers  
+appan – emperumAn in the form of narasimha, who helps his followers  
 Azh thuyar – great sorrow  
 seydhu – caused  
 asurarai – hiraNya, the demon  
@@ -218,73 +217,41 @@ oththadhu – similar
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-When the day was ending, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) rose in the form of narasimha, who helps his followers, to create a pool of blood in the youthfully reddish sky at dusk and the surrounding directions, and killed hiraNya, the demon; the method through which he killed the demon looked similar to a lion tearing down a mountain.
+When the day was ending, emperumAn rose in the form of narasimha, who helps his followers, to create a pool of blood in the youthfully reddish sky at dusk and the surrounding directions, and killed hiraNya, the demon; the method through which he killed the demon looked similar to a lion tearing down a mountain.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *pOzhdhu melindha* – As the day was coming to an end as said in
-  “*palitha prAyO vAsara:*” (Most part of the day was gone).
-- *pun sekkaril* – While the sky is reaching the point of dusk. The time
-  between the day and the dusk which was discounted in the boon which
-  hiraNya got from brahmA. He got a boon saying “I cannot be killed in
-  the day and in the night”.
-- *vAn thisai sUzhum ezhundhu udhirap punalA* – The expansive sky and
-  all the directions became filled with a pool of blood, just as all
-  low-lying regions will be filled with flood waters.
-- *malai kIzhdhu piLandha singam oththadhAl* – Saying “a lion placing a
-  mountain underneath it and tearing it apart”; alternatively saying
-  “lion which tore it apart, a lion which joyfully tore it apart”. It is
-  said in thiruchchandha viruththam 62 “*iraNdu kURu seydhugandha
-  singam*” (narasimha, the lion god, who tore hiraNya into two pieces
-  and became joyful). Like a lion which tore apart a mountain in to two
-  equal pieces.
-- *appan Azh thuyar seydhu* – Looking at the rough face of narasimha,
-  hiraNya experienced everything which he will experience after his
-  death. That is, within a fraction of moment, he experienced the great
-  suffering,  matching all the unfavourable actions he did with regard
-  to bhagavAn and bhAgavathas. Causing great sorrow.
-- *asuraraik kollum ARE* – This is how
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  killed the demon. The following principle is explained with this
-  incident. Apart from his common disposition towards all, he would also
-  be the vathsala (one with motherly affection), through the father,
-  mother et al towards the children; if that motherly affection is not
-  present, the same father will become an enemy; even at that stage,
-  only emperumAn will remain the saviour. With this, it is explained
-  that empeurmAn will come and protect immediately as the danger becomes
-  greater. If emperumAn protects when the father himself turns to be an
-  enemy, should we have to explicitly say that he will protect when one
-  becomes an enemy for self? As said in [SrI bhagavath gIthA
-  6.5](http://githa.koyil.org/index.php/6-5/) “*Athmaiva ripurAthmana:*”
-  (mind alone is one’s enemy), one is an enemy to oneself \[when
-  attached to worldly pleasures\].
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pOzhdhu melindha* – As the day was coming to an end as said in “*palitha prAyO vAsara:*” (Most part of the day was gone).
+- *pun sekkaril* – While the sky is reaching the point of dusk. The time between the day and the dusk which was discounted in the boon which hiraNya got from brahmA. He got a boon saying “I cannot be killed in the day and in the night”.
+- *vAn thisai sUzhum ezhundhu udhirap punalA* – The expansive sky and all the directions became filled with a pool of blood, just as all low-lying regions will be filled with flood waters.
+- *malai kIzhdhu piLandha singam oththadhAl* – Saying “a lion placing a mountain underneath it and tearing it apart”; alternatively saying “lion which tore it apart, a lion which joyfully tore it apart”. It is said in thiruchchandha viruththam 62 “*iraNdu kURu seydhugandha singam*” (narasimha, the lion god, who tore hiraNya into two pieces and became joyful). Like a lion which tore apart a mountain in to two equal pieces.
+- *appan Azh thuyar seydhu* – Looking at the rough face of narasimha, hiraNya experienced everything which he will experience after his death. That is, within a fraction of moment, he experienced the great suffering,  matching all the unfavourable actions he did with regard to bhagavAn and bhAgavathas. Causing great sorrow.
+- *asuraraik kollum ARE* – This is how emperumAn killed the demon. The following principle is explained with this incident. Apart from his common disposition towards all, he would also be the vathsala (one with motherly affection), through the father, mother et al towards the children; if that motherly affection is not present, the same father will become an enemy; even at that stage, only emperumAn will remain the saviour. With this, it is explained that empeurmAn will come and protect immediately as the danger becomes greater. If emperumAn protects when the father himself turns to be an enemy, should we have to explicitly say that he will protect when one becomes an enemy for self? As said in SrI bhagavath gIthA 6.5 “*Athmaiva ripurAthmana:*” (mind alone is one’s enemy), one is an enemy to oneself \[when attached to worldly pleasures\].
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Sixth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)  is mercifully explaining the incident of killing of hiraNya, which is the reason for uplifting of devotees.
+Sixth pAsuram. AzhwAr  is mercifully explaining the incident of killing of hiraNya, which is the reason for uplifting of devotees.
 
 *pOzhdhu melindha pun sekkaril vAn thisai*  
 *sUzhum ezhundhu udhirap punalA malai*  
 *kIzhdhu piLandha singam oththadhAl appan*  
 *Azh thuyar seydhu asuraraik kollumARE*
 
-When the day was ending, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) rose in the form of narasimha, who helps his followers, to create a pool of blood in the youthfully reddish sky at dusk and the surrounding directions, and killed hiraNya, the demon; the method through which he killed the demon looked similar to a lion tearing down a mountain.
+When the day was ending, emperumAn rose in the form of narasimha, who helps his followers, to create a pool of blood in the youthfully reddish sky at dusk and the surrounding directions, and killed hiraNya, the demon; the method through which he killed the demon looked similar to a lion tearing down a mountain.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>

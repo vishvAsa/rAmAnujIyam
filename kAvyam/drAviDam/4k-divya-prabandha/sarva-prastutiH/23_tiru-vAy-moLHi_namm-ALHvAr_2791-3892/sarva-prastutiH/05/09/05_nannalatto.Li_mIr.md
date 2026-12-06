@@ -182,32 +182,31 @@ Unlike the Mother and other elders who cannot see eye to eye with the Nāyakī, 
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fifth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “Whatever I may be doing, when will my eyes see [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) to have their fatigue removed?”.
+In the fifth pAsuram, parAnguSa nAyaki says “Whatever I may be doing, when will my eyes see emperumAn to have their fatigue removed?”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “When will our eyes see the infinitely enjoyable emperumAn who is in thiruvallavAzh where the best among the vaidhikas (followers of vEdham) are engaged in agnihOthra (fire sacrifice), the smoke from which is covering the sky?”.
+Subsequently, parAnguSa nAyaki says “When will our eyes see the infinitely enjoyable emperumAn who is in thiruvallavAzh where the best among the vaidhikas (followers of vEdham) are engaged in agnihOthra (fire sacrifice), the smoke from which is covering the sky?”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 nannalam –  more caring towards me than myself  
 thOzhimIrgAL – Oh friends!  
-nalla – being exclusively devoted without any expectations and greatly attached \[to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\]  
+nalla – being exclusively devoted without any expectations and greatly attached \[to emperumAn\]  
 andhaNar – vaidhika (follower of vEdham)  
 vELvi – karmas (rituals) such as agnihOthram etc which are part of worshipping bhagavAn  
 pugai – smoke  
@@ -238,89 +237,31 @@ enRu kol – when?
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-Oh friends who are more caring towards me than myself! In thiruvallavAzh, vaidhikas who are exclusively devoted without any expectations and greatly attached \[to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\], are performing karmas (rituals) such as agnihOthram etc which are part of worshipping bhagavAn; the smoke from such rituals, taking the good colour of dark pigment rises up to the sky, covers it and makes it appear dark, providing shade and giving coolness. emperumAn is residing in such thiruvallavAzh and is like a pulpless block of sugar of the cane which is sweet inside and outside and on top of that sweetness, he is also like the nectar which gives back the lost life. When will my eyes which are suffering more than me, enjoy to their full satisfaction, such emperumAn who enjoyed the qualities of my AthmA (self) and rUpam (form)?
+Oh friends who are more caring towards me than myself! In thiruvallavAzh, vaidhikas who are exclusively devoted without any expectations and greatly attached \[to emperumAn\], are performing karmas (rituals) such as agnihOthram etc which are part of worshipping bhagavAn; the smoke from such rituals, taking the good colour of dark pigment rises up to the sky, covers it and makes it appear dark, providing shade and giving coolness. emperumAn is residing in such thiruvallavAzh and is like a pulpless block of sugar of the cane which is sweet inside and outside and on top of that sweetness, he is also like the nectar which gives back the lost life. When will my eyes which are suffering more than me, enjoy to their full satisfaction, such emperumAn who enjoyed the qualities of my AthmA (self) and rUpam (form)?
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *nannalath thOzhimIrgAL* – nannalam is the care they \[friends\] have
-  towards her. That is, not being focussed on having their own desires
-  fulfilled. This being the case, should you all not take my side
-  instead of fearing that the mothers will blame them. \[Questioning her
-  friendship with her friends through an example, explaining How SrI
-  rAma and sugrIva are helping each other\] SrI rAmAyaNam sundhara
-  kANdam 35.2 sIthA asks hanuman “*vAnarANAm narANAm cha katham AsIth
-  samAgama:*” – How come the monkeys who have no gurukula vAsam (formal
-  education under a teacher) and the princes who are disciples of
-  vaSishta are together! only those who are bound by SAsthram are
-  qualified for formal education \[so monkeys are excluded from that\].
-  hanuman explains further – “*rAma sugrIvayOr aikyam thEvyEvam
-  samajAyatha*” – SrI rAma forgot himself and us and we are now at this
-  current situation. \[Three explanations given here\] 1) That is, they
-  have become so close to each other that, while iLaiya perumAL
-  (lakshmaNa) is caring for SrI rAma constantly with the bow in his
-  hand, \[instead of him\] I was sent for this most confidential service
-  \[of being a messenger between SrI rAma and you\]. 2) When iLaiya
-  perumAL committed a mistake, hanuman became so confident that he
-  helped to reunite sIthA with SrI rAma. \[Did iLaiya perumAL commit a
-  mistake?\] It was because of his leaving sIthA alone, they ended up
-  getting separated from each other. 3) “*Evam samajAyatha”* – They were
-  trying to increase each others wealth. SrI rAma ensured that sugrIva
-  became the ruler of the forest. Such was their friendship; so too are
-  \[her\] friends.
-- *nalla andhaNar* – brAhmaNas who are ananyaprayOjanars (who have no
-  ulterior motives except kainkaryam); only these brAhamaNas can serve
-  matching
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  greatness; this being the case, should you (friends) also be not like
-  them? The smoke from the yAgams of the ananyaprayOjana brAhmaNas,
-  leaving behind the residue, reaches up to the sky and covers it. The
-  rising dark smoke reaches up and covers the sky and does not let those
-  who accumulated virtuous deeds and ended up in the sky in celestial
-  vehicles, to see and enjoy each other’s face. It appears that the
-  residents of that abode are having the quality of not letting couples
-  enjoy each other’s face. This is how they cause smoke \[also can be
-  said as their jealousy\].
-- *thaN thiruvallavAzh kannal katti thannai* – The block of sugar cane
-  without any residue as said in “a block of this hill”.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nannalath thOzhimIrgAL* – nannalam is the care they \[friends\] have towards her. That is, not being focussed on having their own desires fulfilled. This being the case, should you all not take my side instead of fearing that the mothers will blame them. \[Questioning her friendship with her friends through an example, explaining How SrI rAma and sugrIva are helping each other\] SrI rAmAyaNam sundhara kANdam 35.2 sIthA asks hanuman “*vAnarANAm narANAm cha katham AsIth samAgama:*” – How come the monkeys who have no gurukula vAsam (formal education under a teacher) and the princes who are disciples of vaSishta are together! only those who are bound by SAsthram are qualified for formal education \[so monkeys are excluded from that\]. hanuman explains further – “*rAma sugrIvayOr aikyam thEvyEvam samajAyatha*” – SrI rAma forgot himself and us and we are now at this current situation. \[Three explanations given here\] 1) That is, they have become so close to each other that, while iLaiya perumAL (lakshmaNa) is caring for SrI rAma constantly with the bow in his hand, \[instead of him\] I was sent for this most confidential service \[of being a messenger between SrI rAma and you\]. 2) When iLaiya perumAL committed a mistake, hanuman became so confident that he helped to reunite sIthA with SrI rAma. \[Did iLaiya perumAL commit a mistake?\] It was because of his leaving sIthA alone, they ended up getting separated from each other. 3) “*Evam samajAyatha”* – They were trying to increase each others wealth. SrI rAma ensured that sugrIva became the ruler of the forest. Such was their friendship; so too are \[her\] friends.
+- *nalla andhaNar* – brAhmaNas who are ananyaprayOjanars (who have no ulterior motives except kainkaryam); only these brAhamaNas can serve matching emperumAn‘s greatness; this being the case, should you (friends) also be not like them? The smoke from the yAgams of the ananyaprayOjana brAhmaNas, leaving behind the residue, reaches up to the sky and covers it. The rising dark smoke reaches up and covers the sky and does not let those who accumulated virtuous deeds and ended up in the sky in celestial vehicles, to see and enjoy each other’s face. It appears that the residents of that abode are having the quality of not letting couples enjoy each other’s face. This is how they cause smoke \[also can be said as their jealousy\].
+- *thaN thiruvallavAzh kannal katti thannai* – The block of sugar cane without any residue as said in “a block of this hill”.
 - *kaniyai* – Already ripened instead of having to wait for it to ripe.
-- *in amudham thannai* – That which is capable of building up the body.
-  That is, giving strength to enjoy.
-- *in amudham* – Unlike the salt water \[nectar\] consumed by dhEvas,
-  this is a nectar which can uplift the soul.
-- *en nalam koL sudarai* – One who fully captured me and is radiant due
-  to that.  Also explained as – one who is having the beauty which
-  captivated me to be his servant. He is having a form which reveals
-  that it was his gain to fully capture
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/).
-- *enRu kol kaNgaL kANbadhuvE* – As a mother would say “Let me suffer
-  anyway, let my child live”, AzhwAr is saying “when will my eyes be
-  relieved of their suffering?”. AzhwAr is the one who had his faculties
-  fully desiring to enjoy
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in
-  [thiruvAimozhi
-  3.8](https://divyaprabandham.koyil.org/index.php/2016/10/thiruvaimozhi-3-8-mudiyane/)
-  “*mudhiyAnE*“. Both his senses and himself will long for emperumAn.
-  SrI rAmAyaNam sundhara kANdam 40.3 “*gAthraiS SOkAbhikarSitha:
-  samspruSEyam*” (I should be blessed to touch SrI rAma with my weakened
-  limbs). When children live, those who are dear to them will be
-  relieved \[similarly, if
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s eyes enjoy
-  emperumAn, that will relieve AzhwAr from stress too\].
+- *in amudham thannai* – That which is capable of building up the body. That is, giving strength to enjoy.
+- *in amudham* – Unlike the salt water \[nectar\] consumed by dhEvas, this is a nectar which can uplift the soul.
+- *en nalam koL sudarai* – One who fully captured me and is radiant due to that.  Also explained as – one who is having the beauty which captivated me to be his servant. He is having a form which reveals that it was his gain to fully capture AzhwAr.
+- *enRu kol kaNgaL kANbadhuvE* – As a mother would say “Let me suffer anyway, let my child live”, AzhwAr is saying “when will my eyes be relieved of their suffering?”. AzhwAr is the one who had his faculties fully desiring to enjoy emperumAn in thiruvAimozhi 3.8 “*mudhiyAnE*“. Both his senses and himself will long for emperumAn. SrI rAmAyaNam sundhara kANdam 40.3 “*gAthraiS SOkAbhikarSitha: samspruSEyam*” (I should be blessed to touch SrI rAma with my weakened limbs). When children live, those who are dear to them will be relieved \[similarly, if AzhwAr‘s eyes enjoy emperumAn, that will relieve AzhwAr from stress too\].
 </details>
 </details>
 </details>

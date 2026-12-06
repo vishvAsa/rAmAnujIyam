@@ -164,25 +164,24 @@ The arecanut trees in Tiruppuliyūr do not thrive on water but are fed by His gr
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the sixth pAsuram, when asked “could her recently acquired beauty be due to her amazing activities and her age?” [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friend says “Being captivated by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s magnanimity and united with him, is visibly seen in her form \[that is the reason for her recently acquired beauty\]”.
+In the sixth pAsuram, when asked “could her recently acquired beauty be due to her amazing activities and her age?” parAnguSa nAyaki‘s friend says “Being captivated by emperumAn‘s magnanimity and united with him, is visibly seen in her form \[that is the reason for her recently acquired beauty\]”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -224,50 +223,27 @@ Being immersed repeatedly in magnanimity of krishNa, the great benefactor  who 
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vaigalum thiruvaruL mUzhgi* – Immersed in his mercy for a long time, repeatedly. We only know what we see now. Would we know, since how long he has been voluntarily pursuing her and interacting with her?
+- *sezhu nIr niRak kaNNa pirAn* – He captivated her by manifesting his saundharyam (beauty) and saulabhyam (easy approachability).
+- *thiruvaruLgaLum sErndhamaikku* – For all of his mercy to have reached her.
+- *adaiyALam thirundha uLa* – His pursuit upon her is visibly seen through the signs on her form.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+When asked “How did you know this?” parAnguSa nAyaki‘s friend says,
 
-- *vaigalum thiruvaruL mUzhgi* – Immersed in his mercy for a long time,
-  repeatedly. We only know what we see now. Would we know, since how
-  long he has been voluntarily pursuing her and interacting with her?
-- *sezhu nIr niRak kaNNa pirAn* – He captivated her by manifesting his
-  saundharyam (beauty) and saulabhyam (easy approachability).
-- *thiruvaruLgaLum sErndhamaikku* – For all of his mercy to have reached
-  her.
-- *adaiyALam thirundha uLa* – His pursuit upon her is visibly seen
-  through the signs on her form.
-
-When asked “How did you know this?” [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friend says,
-
-- *thiruvaruL aruLAl* – To bestow his quality of \[magnanimously\]
-  blessing others without checking the qualities \[being good or bad\]
-  of others; to bestow his divine mercy. *Al* is present for sound, and
-  has no specific meaning here.
-- *avan senRu …* – While he has the paramapadham which is hailed in
-  [mudhal thiruvandhAdhi
-  51](https://divyaprabandham.koyil.org/index.php/2018/04/munram-thiruvandhadhi-51/)
-  “*kalangAp perunagaram*” (paramapadham, the great town, which has no
-  bewilderment) as his audience, he came here and presented himself.
-  There are some areca trees which are said to be “*thiruvaruL kamugu*“.
-  That is, instead of growing with water, they grow by the merciful
-  glance of [periya
-  pirAttiyAr](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) and
-  [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/);
-  the tender-natured [parAnguSa
-  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s lips
-  resemble the fruit of such areca trees. Her situation is known from
-  her mouth which is quite beautiful.
+- *thiruvaruL aruLAl* – To bestow his quality of \[magnanimously\] blessing others without checking the qualities \[being good or bad\] of others; to bestow his divine mercy. *Al* is present for sound, and has no specific meaning here.
+- *avan senRu …* – While he has the paramapadham which is hailed in mudhal thiruvandhAdhi 51 “*kalangAp perunagaram*” (paramapadham, the great town, which has no bewilderment) as his audience, he came here and presented himself. There are some areca trees which are said to be “*thiruvaruL kamugu*“. That is, instead of growing with water, they grow by the merciful glance of periya pirAttiyAr and sarvESvaran; the tender-natured parAnguSa nAyaki‘s lips resemble the fruit of such areca trees. Her situation is known from her mouth which is quite beautiful.
 </details>
 </details>
 </details>

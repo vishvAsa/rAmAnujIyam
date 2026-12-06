@@ -1032,25 +1032,24 @@ In his inimitable diction, Aḻakiya Maṇavāḷa Perumāḷ Nāyaṉār descri
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the end – emperumAn who is opposite to all defects, abode of all auspicious qualities, identified by gyAnam and Anandham, having the best of qualities, wearing innumerable divine ornaments, having all weapons, the divine lord of lakshmi, bhUmi dhEvi and nILA dhEvi, having the divine feet which are always served by anantha, vainathEya et al who are fearing unnecessarily for him, residing in SrIvaikuNtam, lord of all, antharAthmA (in-dwelling soul) of brahmA and rudhra who are his properties, having the nature to unite with those who crave to see him and eliminate their cravings – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) cried out for such emperumAn and attained him and became free from sorrow and free from all hurdles; among the thousand pAsurams which came into existence due to AzhwAr’s forceful devotion, this decad is born in the form of anthAdhi (ending word in one pAsuram relating to beginning word of next pAsuram) due to [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s paramabhakthi which makes him unsustainable in separation from emperumAn; such AzhwAr says “those who are well-versed in this decad, being born in this samsAra, are at par with ayarvaRum amarargaL (nithyasUris)”.
+In the end – emperumAn who is opposite to all defects, abode of all auspicious qualities, identified by gyAnam and Anandham, having the best of qualities, wearing innumerable divine ornaments, having all weapons, the divine lord of lakshmi, bhUmi dhEvi and nILA dhEvi, having the divine feet which are always served by anantha, vainathEya et al who are fearing unnecessarily for him, residing in SrIvaikuNtam, lord of all, antharAthmA (in-dwelling soul) of brahmA and rudhra who are his properties, having the nature to unite with those who crave to see him and eliminate their cravings – AzhwAr cried out for such emperumAn and attained him and became free from sorrow and free from all hurdles; among the thousand pAsurams which came into existence due to AzhwAr’s forceful devotion, this decad is born in the form of anthAdhi (ending word in one pAsuram relating to beginning word of next pAsuram) due to AzhwAr‘s paramabhakthi which makes him unsustainable in separation from emperumAn; such AzhwAr says “those who are well-versed in this decad, being born in this samsAra, are at par with ayarvaRum amarargaL (nithyasUris)”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -1099,84 +1098,35 @@ Thus, as this prabandham reveals in detail, rahasya thrayam (the three secrets) 
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *avA aRach chUzh ariyai* – AzhwAr is calling sarvESvaran who is the benefactor of all desires, with the name hari (which means one who takes away) without any other adjective, since he came and united to eliminate \[fulfil\] AzhwAr’s deep affection.
+- *ayanai aranai* – One who is the antharAthmA for brahmA and rudhra who are part of his wealth. avA aRach chUzh means – uniting to eliminate the craving of those devotees who crave to see him. By saying “ayanai, aranai” in the context of sAmAnAdhikaraNyam (multiple aspects/forms having one common substraum), AzhwAr decimates the doubt of lordship on brahmA and rudhra. Since their nature, existence, activities and inaction are at the disposal of ISvara, their true nature is pArathanthriyam (total dependence) only; their control \[over materialistic aspects in this world\] were granted by bhagavAn based on their karma. There is another way to explain this to those who cannot understand this principle of sAmAnAdhikaraNyam. That is – “ayanai – aranai – avA aRRu – ariyai alaRRi – vIdu peRRA” (abandoning the desire for brahmA and rudhra, crying out for hari and got liberated), or “ayanai aranai – avA aRach chUzh ariyai alaRRi, avA aRRu vIdu peRRa” (Crying out to hari who fulfils the desire of brahmA and rudhra by surrounding them, got liberated after having his desire fulfilled).
+- *alaRRi avA aRRu vIdu peRRu* – Mercifully spoken by AzhwAr, cried out for him, attained him, had all the hurdles eliminated and became free from sorrow.
+- *avAvil andhAdhigaLAl ivai ayiramum* – The thousand pAsurams resulted from AzhwAr’s forceful devotion. AzhwAr’s SrI maithrEya bhagavAn is his avA (desire/affection) \[maithrEya rishi raised questions to parASara rishi which resulted in SrIvishNu purANam\]. The thousand pAsurams which were conducted by the teacher, avA. There have been hundred thousand poets after the time of AzhwAr; to consider their poems as good as the sound of the ocean and to ignore those poems and to pursue AzhwAr’s pAsurams is due to these pAsurams being an outcome of AzhwAr’s overwhelming devotion.
+- *mudindha avAvil andhAdhi ippaththu* – This decad is the result of AzhwAr’s paramabhakthi which makes him unsustainable \[in separation from bhagavAn\]. If ISvaran does not help AzhwAr at this stage, his consciousness will be of no use. Up to the previous decad of thiruvAimozhi 10.9 “sUzh visumbaNi mugil”, the pAsurams were conducted by AzhwAr’s parabhakth \[clear knowledge about bhagavAn\]; sUzh visumbaNi mugil decad was conducted by AzhwAr’s paragyAnam \[visualisation of bhagavAn\]; this final decad was conducted by AzhwAr’s paramabhakthi \[unsustainable in separation\]. For those who are having both bhagavAn’s grace and their own effort, at the end of the final body, these parabhakthi, paragyAnam and paramabhakthi will occur; since AzhwAr was divinely blessed with “*mayarvaRa madhinalam*” (unblemished knowledge and devotion) \[thiruvAimozhi 1.1.1\], AzhwAr experienced these in his lifetime itself. AzhwAr’s parabhakthi etc were acquired by sarvESvaran’s mercy which stood in place of bhakthi acquired through karma and gyAna.
+- *aRindhAr piRandhAr uyarndhE* – Those who are well versed in this decad, are at par with nithyasUris, even while being born in this samsAra.
+- *piRandhE uyarndhAr* – The birth of such persons is the same as the incarnation of sarvESvaran.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *avA aRach chUzh ariyai* – AzhwAr is calling sarvESvaran who is the
-  benefactor of all desires, with the name hari (which means one who
-  takes away) without any other adjective, since he came and united to
-  eliminate \[fulfil\] AzhwAr’s deep affection.
-- *ayanai aranai* – One who is the antharAthmA for brahmA and rudhra who
-  are part of his wealth. avA aRach chUzh means – uniting to eliminate
-  the craving of those devotees who crave to see him. By saying “ayanai,
-  aranai” in the context of sAmAnAdhikaraNyam (multiple aspects/forms
-  having one common substraum), AzhwAr decimates the doubt of lordship
-  on brahmA and rudhra. Since their nature, existence, activities and
-  inaction are at the disposal of ISvara, their true nature is
-  pArathanthriyam (total dependence) only; their control \[over
-  materialistic aspects in this world\] were granted by bhagavAn based
-  on their karma. There is another way to explain this to those who
-  cannot understand this principle of sAmAnAdhikaraNyam. That is –
-  “ayanai – aranai – avA aRRu – ariyai alaRRi – vIdu peRRA” (abandoning
-  the desire for brahmA and rudhra, crying out for hari and got
-  liberated), or “ayanai aranai – avA aRach chUzh ariyai alaRRi, avA
-  aRRu vIdu peRRa” (Crying out to hari who fulfils the desire of brahmA
-  and rudhra by surrounding them, got liberated after having his desire
-  fulfilled).
-- *alaRRi avA aRRu vIdu peRRu* – Mercifully spoken by AzhwAr, cried out
-  for him, attained him, had all the hurdles eliminated and became free
-  from sorrow.
-- *avAvil andhAdhigaLAl ivai ayiramum* – The thousand pAsurams resulted
-  from AzhwAr’s forceful devotion. AzhwAr’s SrI maithrEya bhagavAn is
-  his avA (desire/affection) \[maithrEya rishi raised questions to
-  parASara rishi which resulted in SrIvishNu purANam\]. The thousand
-  pAsurams which were conducted by the teacher, avA. There have been
-  hundred thousand poets after the time of AzhwAr; to consider their
-  poems as good as the sound of the ocean and to ignore those poems and
-  to pursue AzhwAr’s pAsurams is due to these pAsurams being an outcome
-  of AzhwAr’s overwhelming devotion.
-- *mudindha avAvil andhAdhi ippaththu* – This decad is the result of
-  AzhwAr’s paramabhakthi which makes him unsustainable \[in separation
-  from bhagavAn\]. If ISvaran does not help AzhwAr at this stage, his
-  consciousness will be of no use. Up to the previous decad of
-  thiruvAimozhi 10.9 “sUzh visumbaNi mugil”, the pAsurams were conducted
-  by AzhwAr’s parabhakth \[clear knowledge about bhagavAn\]; sUzh
-  visumbaNi mugil decad was conducted by AzhwAr’s paragyAnam
-  \[visualisation of bhagavAn\]; this final decad was conducted by
-  AzhwAr’s paramabhakthi \[unsustainable in separation\]. For those who
-  are having both bhagavAn’s grace and their own effort, at the end of
-  the final body, these parabhakthi, paragyAnam and paramabhakthi will
-  occur; since AzhwAr was divinely blessed with “*mayarvaRa madhinalam*”
-  (unblemished knowledge and devotion) \[thiruvAimozhi 1.1.1\], AzhwAr
-  experienced these in his lifetime itself. AzhwAr’s parabhakthi etc
-  were acquired by sarvESvaran’s mercy which stood in place of bhakthi
-  acquired through karma and gyAna.
-- *aRindhAr piRandhAr uyarndhE* – Those who are well versed in this
-  decad, are at par with nithyasUris, even while being born in this
-  samsAra.
-- *piRandhE uyarndhAr* – The birth of such persons is the same as the
-  incarnation of sarvESvaran.
-
-[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thiruvadigaLE SaraNam  
-[emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) thiruvadigaLE SaraNam  
-[piLLAn](http://acharyas.koyil.org/index.php/pillan/) thiruvadigaLE SaraNam  
-[nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) thiruvadigaLE SaraNam  
-[nampiLLai](http://acharyas.koyil.org/index.php/nampillai/) thiruvadigaLE SaraNam  
-[vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/) thiruvadigaLE SaraNam  
-[periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/) thiruvadigaLE SaraNam  
-[vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/) thiruvadigaLE SaraNam  
-[jIyar](http://acharyas.koyil.org/index.php/mamunigal/) thiruvadigaLE SaraNam
+AzhwAr thiruvadigaLE SaraNam  
+emperumAnAr thiruvadigaLE SaraNam  
+piLLAn thiruvadigaLE SaraNam  
+nanjIyar thiruvadigaLE SaraNam  
+nampiLLai thiruvadigaLE SaraNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE SaraNam  
+periyavAchchAn piLLai thiruvadigaLE SaraNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam  
+jIyar thiruvadigaLE SaraNam
 
 With this, the English translation to most beautiful thiruvAimozhi of the most exalted nammAzhwAr, comes to an end.
 
@@ -1188,7 +1138,7 @@ Special gratitude to puththUr SrI u vE krishNaswAmy iyengAr’s publications wit
 
 prapanna vidhvAn SrImAn purushOththama nAidu’s eettin thamizhAkkam (thamizh translation of eedu) played a significant role in this translation effort. All the pramANams are well gathered and explained in thamizh, which makes it easier to translate them in to English.
 
-SrI vAlmeeki rAmAyaNam translation site (<http://www.valmikiramayan.net/>) and our own bhagavath gIthA site (<http://githa.koyil.org/>) were of significant use.
+SrI vAlmeeki rAmAyaNam translation site (<http://www.valmikiramayan.net/>) and our own bhagavath gIthA site () were of significant use.
 
 Finally, I am very thankful to SrI T N krishNan swamy for his proof-reading which eliminated several typos and grammatical errors and his constant support in improving the translations.
 
@@ -1219,16 +1169,6 @@ nammAzhwAr of AzhwArthirunagari cried out with deep affection and became satisfi
 *अवाविल् अन्दादि इप्पत्तऱिन्दार् पिऱन्दार् उयर्न्दे*
 
 अडियार्गळुडैय आसै तीरुम्बडि ऎल्लैयिल्लाद सम्च्लेषत्तैप् पण्णुगैयाले तुक्कत्तैप् पोक्कुम् अरियाय्, प्रह्मावुक्कु अन्दरात्मावाय्, अप्पडिये रुत्रऩुक्कुम् अन्दरात्मावाऩ परमप्राप्यबूदऩैक् कूप्पिट्टु तऩ् आसै तीरप्पॆऱ्ऱु मोक्षत्तैप् पॆऱ्ऱ तिरुनगरिक्कुत् तलैवराऩ नम्माऴ्वार् अरुळिच्चॆय्द सिऱन्द अन्दादिप् पासुरङ्गळाग अमैन्द इवैयायिरमुम् परबक्तिरूबमाग मुडिन्द आसैयिले अन्दादिगळाऩ इप्पत्तैयुम् अऩुसन्दित्तवर्गळ् इव्वुलगिल् पिऱन्दे मेऩ्मैयै अडैन्दवर्गळ् आवार्गळ्।
-
-अडियेऩ् सारदि रामाऩुज तासऩ्
-
-वलैत्तळम् – 
-[https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.org/)
-
-प्रमेयम् (कुऱिक्कोळ्) – <https://koyil.org>  
-प्रमाणम् (क्रन्दङ्गळ्) – <http://granthams.koyil.org/>  
-प्रमादा (आसार्यर्गळ्) – <http://acharyas.koyil.org>  
-श्रीवैष्णवक् कल्वि वलैत्तळम् – <http://pillai.koyil.org>
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
@@ -1241,18 +1181,8 @@ nammAzhwAr of AzhwArthirunagari cried out with deep affection and became satisfi
 अवाविल् अन्दादि इप्पत्तऱिन्दार् पिऱन्दार् उयर्न्दे ॥***  
 आळ्वार् तिरुनगरिय नम्माळ्वाररु हरियन्नु अत्यंत आळवाद प्रीतियिंद कूगि करॆदरु मत्तु अवन कॊनॆयिल्लद समागमदिंद अतीव तृप्ति हॊंदिदरु. ब्रह्मन अंतरात्मवन्नु मत्तु पाशुपत शालॆय गुरियन्नु हॊंदिरुव रुद्रर हिंबालकर परमगुरि मत्तु अंतरात्मवन्नु नाशमाडिद गुणवुळ्ळवरु. आळ्वारर आसॆयु पूर्णवायितु मत्तु अवरु स्वतंत्ररादरु, (मोक्ष हॊंदिदरु) , अवरु ई साविर पासुरगळन्नु अंतादि पद्यगळ रूपदल्लि हाडिद्दारॆ. यारु ई अंतादि पद्यगळन्नु ई पदिगॆयल्लि, साविर पासुरगळ जॊतॆयल्लि अर्थपूर्णवागि ध्यानिसुत्तारो, अवर आसॆगळु संपूर्णवागुत्तदॆ मत्तु अवरु हुट्टिनिंदले श्रेष्ठरॆनिसिकॊळ्ळुत्तारॆ. “अवावऱ चूऴ् अरि” ऎंदरॆ “यारु तम्म कल्याण गुणगळिंद सुत्तुवरॆयल्पट्ट तम्म भक्तर आसॆगळन्नु पूरैसि, आ भक्तरन्नु स्वीकरिसुवरो , “ ऎंदू विवरणॆ नीडलागिदॆ.  
   
-**तिरुवाय्मॊऴि संपूर्णम्**  
-**नम्माळ्वार् तिरुवडिगळे शरणम्**  
-अडियेन् कुमुदवल्लि रामानुज दासि
-
-मूल : <https://divyaprabandham.koyil.org/index.php/2020/06/thiruvaimozhi-10-10-simple/>
-
-आर्कैव् माडलागिदॆ : [https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.org/)
-
-प्रमेयं (लक्ष्य) – [https://koyil.org](https://koyil.org/)  
-प्रमाणं (धर्मग्रंथगळु) – [http://granthams.koyil.org](http://granthams.koyil.org/)  
-प्रमाता (बोधकरु) – [http://acharyas.koyil.org](http://acharyas.koyil.org/)  
-श्रीवैष्णव शिक्षण/मक्कळ पोर्टल् – [http://pillai.koyil.org](https://pillai.koyil.org/)
+**तिरुवाय्मॊऴि संपूर्णम्  
+नम्माळ्वार् तिरुवडिगळे शरणम्**
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
@@ -1265,17 +1195,6 @@ nammAzhwAr of AzhwArthirunagari cried out with deep affection and became satisfi
 अवाविल्‌ अंदादि इप्पत्तऱिंदार्‌ पिऱंदार्‌ उयर्ंदे
 
 आळ्वार्तिरुनगरिकि चॆंदिन नम्माळ्वार्लु तन अगाध प्रेम, भक्तुलनु आर्तितो अंदिंचि, ब्रह्म रुद्रुल अंतरात्म अयिन आ हरितो शाश्वत ऐक्यतनु पॊंदारु; वारि कोरिक नॆरवेरि मुक्ति पॊंदारु; वारु कृपतो ई वॆय्यि पाशुरमुलनु अंदादि रूपंलो पाडारु; आ वॆय्यि पाशुरमुललो, तन कोरिक नॆरवेरबडालनि ई  पदिगान्नि ध्यानं चेसिन वारु, गॊप्प जन्म पॊंदिनवारौतारु. “अवावऱच्चूळ् अरि” – “तन गुणालतो तन भक्तुलनु वशमु चेसुकॊनि वारिनि स्वीकरिंचि, वाळ्ळ कोरिकनु नॆरवेर्चुवाडु” अनि विवरिंचबडिंदि.
-
-अडियेन् श्रीदेवि रामानुजदासि
-
-मूलमु : <https://divyaprabandham.koyil.org/index.php/2020/06/thiruvaimozhi-10-10-simple/>
-
-पॊंदुपरिचिन स्थानमु – <https://divyaprabandham.koyil.org/>
-
-प्रमेयमु (गम्यमु) – [https://koyil.org](https://koyil.org/)  
-प्रमाणमु (प्रमाण ग्रंथमुलु) – <http://granthams.koyil.org>  
-प्रमात (आचार्युलु) – <http://acharyas.koyil.org>  
-श्रीवैष्णव विद्य / पिल्लल कोसं – [http://pillai.koyil.org](https://pillai.koyil.org/)
 </details>
 </details>
 </details>

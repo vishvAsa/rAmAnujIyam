@@ -179,25 +179,24 @@ With the locks playing thereon, stay firm before this sinner.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the eighth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “His shoulders which are touched by his beautiful hair and his other beautiful features appear in front of me and hurt me”.
+In the eighth pAsuram, parAnguSa nAyaki says “His shoulders which are touched by his beautiful hair and his other beautiful features appear in front of me and hurt me”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Eighth pAsuram. [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “His wholesome physical beauty appears in front of me and hurts me”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Eighth pAsuram. parAnguSa nAyaki says “His wholesome physical beauty appears in front of me and hurts me”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -217,7 +216,7 @@ munidhir – showing your anger;
 mai – blackish complexion  
 koL – having  
 mAdam – having mansions  
-thirukkuRungudi nambiyai – [thirukkuRungudi](http://thirukkurungudi.koyil.org) [nambi](http://acharyas.koyil.org/index.php/sriman-narayanan/)  
+thirukkuRungudi nambiyai – thirukkuRungudi nambi  
 nAn – I (who am naturally weak)  
 kaNda pin – after seeing  
 seyya – reddish  
@@ -240,91 +239,53 @@ niRkum – stood.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-Saying that I am placing my beautiful face in my hand and becoming weakened, you mothers who put in the efforts initially leading to this weakness in me are showing your anger; after seeing [nambi](http://acharyas.koyil.org/index.php/sriman-narayanan/) of [thirukkuRungudi](http://thirukkurungudi.koyil.org) which is having black coloured mansions, his reddish lotus like divine eyes, hip, thin waist, his form, his dense lengthy hair which are lowering on his shoulders are all standing in front of me who is a sinner.
+Saying that I am placing my beautiful face in my hand and becoming weakened, you mothers who put in the efforts initially leading to this weakness in me are showing your anger; after seeing nambi of thirukkuRungudi which is having black coloured mansions, his reddish lotus like divine eyes, hip, thin waist, his form, his dense lengthy hair which are lowering on his shoulders are all standing in front of me who is a sinner.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *kai uL nan mugam vaikkum* – Due to the suffering in separation from
-  him, she placed her face in her hand (palm). She has become so
-  adventurous. Should she not know the distinguished nature of her own
-  face? SrI rAmAyaNam sundhara kANdam 21.19 “*bhujam anyasya
-  kasyachith*” (This arm was given as pillow-rest for the lord of the
-  universe SrI rAma. How can I present this arm as pillow-rest for
-  anyone else?). My face can only tolerate the touch of my beloved
-  lord’s hand. By this, the pArathanthriyam (ultimate subservience)
-  which excludes self also, is explained. This is the exact meaning of
-  the word “*nama:*” (not for me – only for
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)).
-  Since the *ukAram* (“*u*” in praNavam) which is the shortened version
-  of this “*nama:*” explains this pArathanthriyam, the same principle is
-  applicable here in “*nama:*” too \[ukAram explains exclusive
-  servitude/subservience for emperumAn, and “*nama:”* extends it to
-  further eliminate servitude/subservience to self\].
-- *naiyum* – She becomes weakened since she cannot tolerate her own
-  enjoyment.
-- *enRu annaiyarum munidhir* – Why am I hating the accusations of the
-  people of the town? \[mother is showing that first of all I should not
-  be enjoying my own face\].
-- *mai koL mAdam* – \[Dark coloured mansions\] Due to the ancient nature
-  and also due to nambi’s shadow falling on them as said in SrI
-  rAmAyaNam AraNya kANdam 38.15 “*Sobayan dhaNdakAraNyam*” (SrI rAma’s
-  divine form’s radiance spread through the forest and lit up the whole
-  forest).
-- *nAn kaNda pin* – After I, who am similar to those ancient mansions to
-  become weakened, have seen him. She is said as in thiruvAimozhi 2.1.6
-  “*naivAya emmE pOl*” (You are also weak like me).
-- *seyya thAmaraik kaNNum* – The eyes which make one exist exclusively
-  for
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
-- *alkulum* – The lap where those who are captivated will rest and
-  sustain themselves.
-- *siRRidaiyum* – The waist portion which is so thin that it is assumed
-  to exist as a connecting point between the upper and lower parts of
-  the body.
-- *vadivum* – His form which does not allow restraining myself. It is
-  his form which does not allow her to restrain herself.
-- *moyya* … – The divine attractive hair which is attractive and lowers
-  itself into the shoulders which deserve to be embraced.
-- *pAviyEn munniRkumE* – When that which cannot be enjoyed appears in
-  front, it leads to more anguish. As she is saying “*munniRkum*”
-  (standing in front), she is also saying “*pAviyEn*” (sinner \[who
-  cannot enjoy it\]). It appears like a horse for an elephant, which
-  runs just in reach of the elephant, yet can never be reached.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kai uL nan mugam vaikkum* – Due to the suffering in separation from him, she placed her face in her hand (palm). She has become so adventurous. Should she not know the distinguished nature of her own face? SrI rAmAyaNam sundhara kANdam 21.19 “*bhujam anyasya kasyachith*” (This arm was given as pillow-rest for the lord of the universe SrI rAma. How can I present this arm as pillow-rest for anyone else?). My face can only tolerate the touch of my beloved lord’s hand. By this, the pArathanthriyam (ultimate subservience) which excludes self also, is explained. This is the exact meaning of the word “*nama:*” (not for me – only for emperumAn). Since the *ukAram* (“*u*” in praNavam) which is the shortened version of this “*nama:*” explains this pArathanthriyam, the same principle is applicable here in “*nama:*” too \[ukAram explains exclusive servitude/subservience for emperumAn, and “*nama:”* extends it to further eliminate servitude/subservience to self\].
+- *naiyum* – She becomes weakened since she cannot tolerate her own enjoyment.
+- *enRu annaiyarum munidhir* – Why am I hating the accusations of the people of the town? \[mother is showing that first of all I should not be enjoying my own face\].
+- *mai koL mAdam* – \[Dark coloured mansions\] Due to the ancient nature and also due to nambi’s shadow falling on them as said in SrI rAmAyaNam AraNya kANdam 38.15 “*Sobayan dhaNdakAraNyam*” (SrI rAma’s divine form’s radiance spread through the forest and lit up the whole forest).
+- *nAn kaNda pin* – After I, who am similar to those ancient mansions to become weakened, have seen him. She is said as in thiruvAimozhi 2.1.6 “*naivAya emmE pOl*” (You are also weak like me).
+- *seyya thAmaraik kaNNum* – The eyes which make one exist exclusively for emperumAn.
+- *alkulum* – The lap where those who are captivated will rest and sustain themselves.
+- *siRRidaiyum* – The waist portion which is so thin that it is assumed to exist as a connecting point between the upper and lower parts of the body.
+- *vadivum* – His form which does not allow restraining myself. It is his form which does not allow her to restrain herself.
+- *moyya* … – The divine attractive hair which is attractive and lowers itself into the shoulders which deserve to be embraced.
+- *pAviyEn munniRkumE* – When that which cannot be enjoyed appears in front, it leads to more anguish. As she is saying “*munniRkum*” (standing in front), she is also saying “*pAviyEn*” (sinner \[who cannot enjoy it\]). It appears like a horse for an elephant, which runs just in reach of the elephant, yet can never be reached.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Eighth pAsuram. [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “His shoulders which are touched by his beautiful hair and his other beautiful features appear in front of me and hurt me”.
+Eighth pAsuram. parAnguSa nAyaki says “His shoulders which are touched by his beautiful hair and his other beautiful features appear in front of me and hurt me”.
 
 *kaiyuL nanmugam vaikkum naiyum enRu annaiyarum munidhir*  
 *mai koL mAdath thirukkuRungudi nambiyai nAn kaNda pin*  
 *seyya thAmaraik kaNNum algulum siRRidaiyum vadivum*  
 *moyya nIL kuzhal thAzhndha thOLgaLum pAviyEn mun niRkumE*
 
-Saying that I am placing my beautiful face in my hand and becoming weakened, you mothers, who put in the efforts initially leading to this weakness in me, are showing your anger; after seeing [nambi](http://acharyas.koyil.org/index.php/sriman-narayanan/) of [thirukkuRungudi](http://thirukkurungudi.koyil.org/) which is having black coloured mansions, his reddish lotus like divine eyes, hip, slender waist, his form, his dense lengthy tresses which are lowering on his shoulders are all standing in front of me who is a sinner.
+Saying that I am placing my beautiful face in my hand and becoming weakened, you mothers, who put in the efforts initially leading to this weakness in me, are showing your anger; after seeing nambi of thirukkuRungudi which is having black coloured mansions, his reddish lotus like divine eyes, hip, slender waist, his form, his dense lengthy tresses which are lowering on his shoulders are all standing in front of me who is a sinner.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
 
 अष्टम पासुरम में, पराङ्कुश नायिका कहती हैं कि —’हमारे प्राणप्रिय प्रभु ‘नम्बि’ के वे अलौकिक, प्रतापी विशाल कंधे—जिन्हें उनके घुंघराले, सघन और अत्यंत सुंदर केश-पाश (बाल) मंद-मंद स्पर्श कर रहे हैं—तथा उनके विग्रह के अन्य सभी चित्ताकर्षक दिव्य अंग, साक्षात मेरी आँखों के सम्मुख आकर खड़े हो जाते हैं और मुझे अपनी अनुपम माधुरी से निरंतर व्याकुल (उद्वेलित) करते हैं।’
 
-**अष्टम पासुरम **
-
+**अष्टम पासुरम**
 *कैयुळ् नन्मुगम् वैक्कुम् नैयुम् ऎन्ऱु अन्नैयरुम् मुनिदिर्  
 मै कॊळ् माडत् तिरुक्कुऱुङ्गुडि नम्बियै नान् कण्ड पिन्  
 सॆय्य तामरैक् कण्णुम् अल्गुलुम् सिट्रिडैयुम् वडिवुम्  

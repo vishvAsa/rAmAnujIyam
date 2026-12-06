@@ -167,25 +167,24 @@ Lest the preceding song should give some the impression that the pilgrim centre,
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the sixth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) joyfully tells others “Praise thirukkadiththAnam which is the eternal abode of sarvESvara who eliminated my suffering of not seeing him, just as he eliminated madhu, kaitaba et al; all your sorrows will be gone; keep this in your mind”.
+In the sixth pAsuram, AzhwAr joyfully tells others “Praise thirukkadiththAnam which is the eternal abode of sarvESvara who eliminated my suffering of not seeing him, just as he eliminated madhu, kaitaba et al; all your sorrows will be gone; keep this in your mind”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -219,35 +218,26 @@ sarvESvaran, being the lord with heart-captivating activities eliminated the sor
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
 - *kUththa ammAn* – sarvESvaran, who has heart-captivating activities.
 - kodiyEn – my; me who is a great sinner.
-- *idar muRRavum mAyththa ammAn* – my lord who eliminated all the
-  sorrows in separation of him, along with the trace.
-- *madhusUdhan …* – the abode where sarvESvara who has the quality of
-  eliminating enemies, resides.
-- *pUththa pozhil* – Due to his eternal presence, the garden remains
-  with blossomed flowers always. Only if his merciful glance stops, will
-  the flowers stop blossoming.
+- *idar muRRavum mAyththa ammAn* – my lord who eliminated all the sorrows in separation of him, along with the trace.
+- *madhusUdhan …* – the abode where sarvESvara who has the quality of eliminating enemies, resides.
+- *pUththa pozhil* – Due to his eternal presence, the garden remains with blossomed flowers always. Only if his merciful glance stops, will the flowers stop blossoming.
 - *thaN thirukkadiththAnaththai* – Invigorating thirukkadiththAnam.
-- *Eththa nillA idar* – As one engages in praising emperumAn, the
-  sorrows will think “this is not the place for us” and will flee
-  without making any noise.
-- *kuRik koNmin* – Keep this in your mind, instead of thinking that this
-  is just said for the assembly.
+- *Eththa nillA idar* – As one engages in praising emperumAn, the sorrows will think “this is not the place for us” and will flee without making any noise.
+- *kuRik koNmin* – Keep this in your mind, instead of thinking that this is just said for the assembly.
 </details>
 </details>
 </details>

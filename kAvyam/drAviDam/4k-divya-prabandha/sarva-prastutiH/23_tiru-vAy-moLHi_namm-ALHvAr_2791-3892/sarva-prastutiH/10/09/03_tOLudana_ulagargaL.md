@@ -163,25 +163,24 @@ There are certain upper worlds, charged with the special responsibility of guidi
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the third pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains how the residents of AdhivAhika worlds (the abode of those who guide AthmAs in the path to paramapadham) come forward to welcome the SrIvaishNavas who are ascending to thirunAdu (paramapadham) and praise them by showering flowers on them.
+In the third pAsuram, AzhwAr mercifully explains how the residents of AdhivAhika worlds (the abode of those who guide AthmAs in the path to paramapadham) come forward to welcome the SrIvaishNavas who are ascending to thirunAdu (paramapadham) and praise them by showering flowers on them.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -213,63 +212,28 @@ The munivars who restrain their speech and are residents of those higher worlds,
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *thozhudhanar ulagargaL* – The residents of AdhivAhika lOkams (worlds
-  of those who guide the AthmA in the path leading to paramapadham),
-  performed anjali considering “the purpose of having hands is fulfilled
-  now”. They worshipped with the help of incense and rain of good
-  flowers.
-- *bUmi anRu aLandhavan thamar munnE* – They are showing great respect
-  considering these SrIvaishNavas have become the devotees of SrI vAmana
-  being won over by his act of mercifully measuring the world. There are
-  those who say as in periya thirumozhi 9.4.2 “*mUvadi maN koNdaLandha
-  mannan saridhaikkE mAlAgip pon payandhEn*” (I became pale being
-  infatuated by the incident of the king (emperumAn) who measured and
-  accepted the three worlds). They (AdhivAhikas) show great respect due
-  to the fact that these SrIvaishNavas (who are ascending to
-  paramapadham) fructified emperumAn’s thought of mercifully measuring
-  the world.
-- *ezhumin enRu iru marungu isaiththanar* – They stood on both sides of
-  the path and said “Kindly come here”. munivar \[derived from mounam\]
-  indicates restraining of speech; they considered that their silence
-  should be maintained elsewhere only \[and not here\].
-- *vazhi idhu vaigundharkku enRu vandhu edhirE* – They came forward
-  \[from the opposite direction\] and said “this is the path for those
-  who are going to paramapadham”. As said in [SrI bhagavath gIthA
-  8.26](http://githa.koyil.org/index.php/8-26/) “*jagatha: SASvathE*”
-  (permanently ordained (in Sruthi/vEdham) for gyAnis and pious
-  persons), this path which is traversed by those who are intending to
-  go to paramapadham, is not created today \[by them saying “this is the
-  path”\]. They showed reverence by crossing their own boundaries and
-  coming forward thinking “we should engage in a few kainkaryams for the
-  bhAgavathas and sustain ourselves”.
-- *vaigundharkku* – Just as a king who returns to his own kingdom after
-  being away in other places, \[the *munivars* are identified as
-  residents of SrIvaikuNtam saying vaigundharkku\] it appeared \[seeing
-  their glory\] as if they left SrIvaikuNtam and are just returning
-  there. \[The pAsuram should be arranged in the following sequence to
-  acquire simple meaning\] “*bUmi anRaLandhavan thamar munnE – dhUba nal
-  malar mazhai pozhivanarAyk koNdu – munivarAna – ulagargaL –
-  thozhudhanar; vaigundharkku – vazhi idhu – enRu – edhirE – vandhu –
-  ezhuimin enRu irumarungu isaiththanar*“.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thozhudhanar ulagargaL* – The residents of AdhivAhika lOkams (worlds of those who guide the AthmA in the path leading to paramapadham), performed anjali considering “the purpose of having hands is fulfilled now”. They worshipped with the help of incense and rain of good flowers.
+- *bUmi anRu aLandhavan thamar munnE* – They are showing great respect considering these SrIvaishNavas have become the devotees of SrI vAmana being won over by his act of mercifully measuring the world. There are those who say as in periya thirumozhi 9.4.2 “*mUvadi maN koNdaLandha mannan saridhaikkE mAlAgip pon payandhEn*” (I became pale being infatuated by the incident of the king (emperumAn) who measured and accepted the three worlds). They (AdhivAhikas) show great respect due to the fact that these SrIvaishNavas (who are ascending to paramapadham) fructified emperumAn’s thought of mercifully measuring the world.
+- *ezhumin enRu iru marungu isaiththanar* – They stood on both sides of the path and said “Kindly come here”. munivar \[derived from mounam\] indicates restraining of speech; they considered that their silence should be maintained elsewhere only \[and not here\].
+- *vazhi idhu vaigundharkku enRu vandhu edhirE* – They came forward \[from the opposite direction\] and said “this is the path for those who are going to paramapadham”. As said in SrI bhagavath gIthA 8.26 “*jagatha: SASvathE*” (permanently ordained (in Sruthi/vEdham) for gyAnis and pious persons), this path which is traversed by those who are intending to go to paramapadham, is not created today \[by them saying “this is the path”\]. They showed reverence by crossing their own boundaries and coming forward thinking “we should engage in a few kainkaryams for the bhAgavathas and sustain ourselves”.
+- *vaigundharkku* – Just as a king who returns to his own kingdom after being away in other places, \[the *munivars* are identified as residents of SrIvaikuNtam saying vaigundharkku\] it appeared \[seeing their glory\] as if they left SrIvaikuNtam and are just returning there. \[The pAsuram should be arranged in the following sequence to acquire simple meaning\] “*bUmi anRaLandhavan thamar munnE – dhUba nal malar mazhai pozhivanarAyk koNdu – munivarAna – ulagargaL – thozhudhanar; vaigundharkku – vazhi idhu – enRu – edhirE – vandhu – ezhuimin enRu irumarungu isaiththanar*“.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Third pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains how the residents of AdhivAhika worlds (the abode of those who guide AthmAs in the path to paramapadham) come forward to welcome the SrIvaishNavas who are ascending to thirunAdu (paramapadham) and praise them by showering flowers on them.
+Third pAsuram. AzhwAr mercifully explains how the residents of AdhivAhika worlds (the abode of those who guide AthmAs in the path to paramapadham) come forward to welcome the SrIvaishNavas who are ascending to thirunAdu (paramapadham) and praise them by showering flowers on them.
 
 *thozhudhanar ulagargaL dhUba nal malar mazhai*  
 *pozhivanar bUmi anRaLandhavan thamar munnE  

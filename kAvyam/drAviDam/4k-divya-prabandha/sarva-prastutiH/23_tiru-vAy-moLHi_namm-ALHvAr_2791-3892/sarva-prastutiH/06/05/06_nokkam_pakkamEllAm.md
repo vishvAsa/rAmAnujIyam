@@ -188,25 +188,24 @@ At all times, spelling out only the names of the gem-hued Lord.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the sixth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friend says “Even in this bewildered state, parAnguSa nAyaki will not look at anything else after seeing thiruththolaivillimangalam”.
+In the sixth pAsuram, parAnguSa nAyaki‘s friend says “Even in this bewildered state, parAnguSa nAyaki will not look at anything else after seeing thiruththolaivillimangalam”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friend says “Not seeing anything else after seeing thiruththolaivillimangalam, whatever parAnguSa nAyaki speaks, they end up being the comprehensively beautiful [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s divine names”.
+Subsequently, parAnguSa nAyaki‘s friend says “Not seeing anything else after seeing thiruththolaivillimangalam, whatever parAnguSa nAyaki speaks, they end up being the comprehensively beautiful emperumAn‘s divine names”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -223,7 +222,7 @@ vaN – not having any shortcoming in urban wealth
 tholaivillimangalam – thiruththolaivillimangalam
 
 (one who was not seeing due to her detachment)  
-nOkkumEl – if [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) sees  
+nOkkumEl – if parAnguSa nAyaki sees  
 a – that  
 thisai – direction  
 allAl – other than  
@@ -244,45 +243,31 @@ nAmamE – divine names which reveal his simplicity, beauty etc.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-thiruththolaivillimangalam is on the northern banks of the cool, divine porunal (thAmirabharaNi) river, having abundance of sugarcane, paddy crop and reddish lotus flower, wherever seen, and is not having any shortcoming in urban wealth; if [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) sees in that direction, she will not see anything other than that; oh mothers! she is always, everyday having in her speech, the words relating to the divine names which reveal the simplicity, beauty etc of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is having physical beauty which resembles a blue gem which is handy and can be enjoyed as desired.
+thiruththolaivillimangalam is on the northern banks of the cool, divine porunal (thAmirabharaNi) river, having abundance of sugarcane, paddy crop and reddish lotus flower, wherever seen, and is not having any shortcoming in urban wealth; if parAnguSa nAyaki sees in that direction, she will not see anything other than that; oh mothers! she is always, everyday having in her speech, the words relating to the divine names which reveal the simplicity, beauty etc of emperumAn who is having physical beauty which resembles a blue gem which is handy and can be enjoyed as desired.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *nOkkum pakkam ellAm* – Wherever seen. Some sing as “*thirupporunal
-  nOkkum pakkam ellAm*” (wherever seen in the divine porunal river) too.
-- *karumbu* … – Sugarcane, the paddy crops which grow along with them
-  and the reddish lotus flowers which provide shade to those two.
-- *vAykkum* – Implies abundance as well as the fertility of the land
-  where whatever is sowed, brings out plenty of output.
-- *thaN porunal …* – thiruththolaivillimangalam which is having great
-  wealth of being on the northern banks of the invigorating divine
-  porunal river.
-- *nOkkumEl* – First she is too weak to see; but once she saw with great
-  effort, she is not taking her eyes off that direction.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nOkkum pakkam ellAm* – Wherever seen. Some sing as “*thirupporunal nOkkum pakkam ellAm*” (wherever seen in the divine porunal river) too.
+- *karumbu* … – Sugarcane, the paddy crops which grow along with them and the reddish lotus flowers which provide shade to those two.
+- *vAykkum* – Implies abundance as well as the fertility of the land where whatever is sowed, brings out plenty of output.
+- *thaN porunal …* – thiruththolaivillimangalam which is having great wealth of being on the northern banks of the invigorating divine porunal river.
+- *nOkkumEl* – First she is too weak to see; but once she saw with great effort, she is not taking her eyes off that direction.
 - *vaigal nAL thoRum* – Every day which passes by.
 - *vAyk koL vAsagamum* – Words which come out of her mouth.
-- *maNivaNNan nAmamE* – She uttered the words which reveal his physical
-  beauty only. Instead of speaking about his qualities or his wealth,
-  she speaks to imply that she was captivated by his physical beauty.
-  What is her state? What is our state? Your svarUpa gyAnam
-  \[understanding about his true nature, that we should wait for him and
-  not cross any limits\] is as good as her rUpa gyAnam \[attachment
-  towards his physical beauty which makes her cross all limits\].
+- *maNivaNNan nAmamE* – She uttered the words which reveal his physical beauty only. Instead of speaking about his qualities or his wealth, she speaks to imply that she was captivated by his physical beauty. What is her state? What is our state? Your svarUpa gyAnam \[understanding about his true nature, that we should wait for him and not cross any limits\] is as good as her rUpa gyAnam \[attachment towards his physical beauty which makes her cross all limits\].
 </details>
 </details>
 </details>

@@ -174,25 +174,24 @@ Which it is, may You unto me disclose.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fifth pAsuram, as [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) mercifully shows his merciful resting posture in thirukkOLUr and thiruppuLingudi to remove AzhwAr’s fears, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) asks him out of fear “instead of engaging in activities, why are you being pleased in mercifully resting like this?”
+In the fifth pAsuram, as emperumAn mercifully shows his merciful resting posture in thirukkOLUr and thiruppuLingudi to remove AzhwAr’s fears, AzhwAr asks him out of fear “instead of engaging in activities, why are you being pleased in mercifully resting like this?”
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Are you resting in thirukkOLUr and thiruppuLingudi without any distress, due to the fatigue from destroying the enemies and the activity in the incarnation of thrivkirama?”
+Subsequently, AzhwAr says “Are you resting in thirukkOLUr and thiruppuLingudi without any distress, due to the fatigue from destroying the enemies and the activity in the incarnation of thrivkirama?”
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -236,73 +235,32 @@ paNiyAy – mercifully tell.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-You are pleased to be mercifully resting in this composed manner in thirukkOLUr which is having mansions with abundance of flags and in thiruppuLingudi, to not leave from there;  are you resting here due to the fatigue of eliminating the sorrows of your devotees or due to the fatigue of growing that day to measure and accept this world? Mercifully tell me. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s aim is to hold on to the divine feet which measured the world and the shoulders which won over the enemies.
+You are pleased to be mercifully resting in this composed manner in thirukkOLUr which is having mansions with abundance of flags and in thiruppuLingudi, to not leave from there;  are you resting here due to the fatigue of eliminating the sorrows of your devotees or due to the fatigue of growing that day to measure and accept this world? Mercifully tell me. AzhwAr‘s aim is to hold on to the divine feet which measured the world and the shoulders which won over the enemies.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *kodi Ar mAdak kOLUr agaththum* – In thirukkOLUr which is having
-  mansions with flags atop; should you rest here with the flags atop
-  which will let your enemies know your presence and attack you? No one
-  fears for kodi (flag) like
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) \[kodi also
-  means woman in thamizh – as AzhwAr is detached from worldly matters,
-  this is highlighted in chAdu (double meaning)\]. Should you not remain
-  as in the case where your presence was kept secret due to fear for
-  kamsa? In the previous pAsuram, this fear is not there, since both
-  favourable and unfavourable were in annihilated state there \[here,
-  they are abundantly available\].
-- *puLingudiyum* – This is also a reason for AzhwAr’s fear. AzhwAr
-  thinks that
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
-  resting in many places due to his overwhelming fatigue.
-- *madiyAdhu* –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
-  that emperumAn is resting uncomfortably; alternatively, madi –
-  laziness; indicating he is resting without laziness. That is, though
-  knowing well that he is there for us, he does not give up thinking
-  “there is no one approaching me and caring for me”.
-- *innE* – In this manner. Other than saying as in [thirumAlai
-  23](https://divyaprabandham.koyil.org/index.php/2016/10/thirumalai-23/)
-  “*kidandhadhOr kidakkai*” (unparalleled resting posture), there are no
-  words to describe him.
-- *nI thuyil mEvi magizhndhadhu thAn* – Why have you who are *avikAri*
-  (immutable), mercifully rested and become pleased?
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thinks that
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
-  having a relaxed face and the reason for that is he was fatigued
-  before and those who are fatigued will look relaxed as they get
-  sufficient sleep.
-- *adiyAr allal thavirththa asaivO* – Is it the fatigue of destroying
-  rAvaNa et al for the sake of indhra et al who surrendered at you
-  divine feet, and eliminating their sorrows?
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kodi Ar mAdak kOLUr agaththum* – In thirukkOLUr which is having mansions with flags atop; should you rest here with the flags atop which will let your enemies know your presence and attack you? No one fears for kodi (flag) like AzhwAr \[kodi also means woman in thamizh – as AzhwAr is detached from worldly matters, this is highlighted in chAdu (double meaning)\]. Should you not remain as in the case where your presence was kept secret due to fear for kamsa? In the previous pAsuram, this fear is not there, since both favourable and unfavourable were in annihilated state there \[here, they are abundantly available\].
+- *puLingudiyum* – This is also a reason for AzhwAr’s fear. AzhwAr thinks that emperumAn is resting in many places due to his overwhelming fatigue.
+- *madiyAdhu* – AzhwAr is saying that emperumAn is resting uncomfortably; alternatively, madi – laziness; indicating he is resting without laziness. That is, though knowing well that he is there for us, he does not give up thinking “there is no one approaching me and caring for me”.
+- *innE* – In this manner. Other than saying as in thirumAlai 23 “*kidandhadhOr kidakkai*” (unparalleled resting posture), there are no words to describe him.
+- *nI thuyil mEvi magizhndhadhu thAn* – Why have you who are *avikAri* (immutable), mercifully rested and become pleased? AzhwAr thinks that emperumAn is having a relaxed face and the reason for that is he was fatigued before and those who are fatigued will look relaxed as they get sufficient sleep.
+- *adiyAr allal thavirththa asaivO* – Is it the fatigue of destroying rAvaNa et al for the sake of indhra et al who surrendered at you divine feet, and eliminating their sorrows?
 - *anREl* – otherwise.
-- *ippadi …* – Did your tender divine feet become tired due to measuring
-  the uneven world after growing up quickly on the same day of birth
-  \[as vAmana\]?
-- *paNiyAyE* – Did your divine feet or shoulders become tired?
-  Mercifully tell me; kindly grant me the opportunity to massage your
-  shoulders or the divine feet whichever are tired.
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is asking
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) to
-  speak so that he can find out the fatigue from the pitch of his tone.
-  AzhwAr is thinking – even in dhivyadhESams, nothing is impossible for
-  him; it is just that he has vowed not to speak, he is remaining
-  silent.
+- *ippadi …* – Did your tender divine feet become tired due to measuring the uneven world after growing up quickly on the same day of birth \[as vAmana\]?
+- *paNiyAyE* – Did your divine feet or shoulders become tired? Mercifully tell me; kindly grant me the opportunity to massage your shoulders or the divine feet whichever are tired. AzhwAr is asking emperumAn to speak so that he can find out the fatigue from the pitch of his tone. AzhwAr is thinking – even in dhivyadhESams, nothing is impossible for him; it is just that he has vowed not to speak, he is remaining silent.
 </details>
 </details>
 </details>

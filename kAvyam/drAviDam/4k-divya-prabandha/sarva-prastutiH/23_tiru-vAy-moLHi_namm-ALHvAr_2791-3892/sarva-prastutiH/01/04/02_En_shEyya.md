@@ -339,25 +339,24 @@ inam kuyilgAL! en Seyaa tAmarai perumAnArkku en tUdAi uraittakkAl, en Seyyum nIr
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the second pAsuram, [parAngusa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) speaks about what some cuckoos would tell on her behalf to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+In the second pAsuram, parAngusa nAyaki speaks about what some cuckoos would tell on her behalf to emperumAn.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
 Subsequently, since there are lot more cuckoos (a group of them) which can accomplish her objective, she requests some of those to go to her puNdarikAkshan (lotus eyed lord) on her behalf as a messenger.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-Similar to [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+Similar to nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Previously, [parAngusa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) requested some cranes to go as her messenger. Now, she explains to cuckoos what to convey when they go there. She started with cranes but ended with cuckoos. This is how much bewildered she is. That is the greatness of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) from whom she is separated now. When someone who is separated from worldly matters/experience, they get quite upset and bewildered – if that is the case for normal matters, how much bewilderment one should have when separated from the most distinguished [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/). If [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) does not bewilder her like this, that would be an insult to his most auspicious qualities.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Previously, parAngusa nAyaki requested some cranes to go as her messenger. Now, she explains to cuckoos what to convey when they go there. She started with cranes but ended with cuckoos. This is how much bewildered she is. That is the greatness of bhagavAn from whom she is separated now. When someone who is separated from worldly matters/experience, they get quite upset and bewildered – if that is the case for normal matters, how much bewilderment one should have when separated from the most distinguished bhagavAn. If bhagavAn does not bewilder her like this, that would be an insult to his most auspicious qualities.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -390,105 +389,40 @@ Oh group of cuckoos! Isn’t it true that you who have beautiful voice!?When you
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-Similar to [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+Similar to vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+Similar to nampiLLai‘s vyAkyAnam.
 
-Similar to [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+Similar to nampiLLai‘s vyAkyAnam.
 
-Similar to [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+bhattar was staying in thirukkOshtiyUr and there were two sishyas of his who were also present there at that time. They were named theRkAzhwAn and kOLariyAzhwAn. kOLariyAzhwAn is very focused on AchAram (following disciplined lifestyle according to vaidhika dharmam).  theRkAzhwAn is more lenient on the AchAram. Once on a festive day, when they both met, kOLariyAzhwAn asks theRkAzhwAn “Won’t you take a holy dip at least today?” theRkAzhwAn replies “my sins are so huge that such holy dips are not helpful. Only emperumAn‘s sudharsana chakra has the ability to destroy my sins. So, what is the use of such holy dip then?”. bhattar overheard this and thought “I underestimated theRkAzhwAn based on his AchAram, but he is really knowledgeable” and felt blissful.
 
-[bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/) was staying in thirukkOshtiyUr and there were two sishyas of his who were also present there at that time. They were named theRkAzhwAn and kOLariyAzhwAn. kOLariyAzhwAn is very focused on AchAram (following disciplined lifestyle according to vaidhika dharmam).  theRkAzhwAn is more lenient on the AchAram. Once on a festive day, when they both met, kOLariyAzhwAn asks theRkAzhwAn “Won’t you take a holy dip at least today?” theRkAzhwAn replies “my sins are so huge that such holy dips are not helpful. Only [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s sudharsana chakra has the ability to destroy my sins. So, what is the use of such holy dip then?”. [bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/) overheard this and thought “I underestimated theRkAzhwAn based on his AchAram, but he is really knowledgeable” and felt blissful.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *en* – mine. emperumAn was very subservient to [parAngusa
-  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) that he makes
-  her think that he belongs to her even in separation. Alternatively, to
-  help her sustain herself during separation, while leaving her, he said
-  “wherever I am, wherever I go, I am yours”; because of that, she
-  considers “he is mine”.
-- *en seyya thAmaraik kaN perumAnArkku* – my lotus eyed lord. She has
-  enjoyed his reddish eyes before. His eyes are red due to:
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *en* – mine. emperumAn was very subservient to parAngusa nAyaki that he makes her think that he belongs to her even in separation. Alternatively, to help her sustain herself during separation, while leaving her, he said “wherever I am, wherever I go, I am yours”; because of that, she considers “he is mine”.
+- *en seyya thAmaraik kaN perumAnArkku* – my lotus eyed lord. She has enjoyed his reddish eyes before. His eyes are red due to:
   - His svAbAvika aiswaryam (natural control over everything else)
   - His vAthsalyam (motherly forbearance) towards his subjects
-  - Just like a drunken person’s eyes, after having enjoyed in union
-    with [parAngusa
-    nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)
+  - Just like a drunken person’s eyes, after having enjoyed in union with parAngusa nAyaki
   - Due to suffering in separation from her
-- Where did she enjoy these aspects? In the first thiruvAimozhi, she
-  experienced/explained 
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  aiswaryam. In the third thiruvAimozhi, she experienced/explained his
-  vAthsalyam. Here, union and separation are explained.
-- *perumAnArkku* – While leaving, he gave her a blissful glance and got
-  her to become fully surrendered to him (in connection with the lotus
-  eyes).
-- *en thUdhAy* – Like the rising and receding of a sea – it feels so
-  empty. Going as a messenger for me who is so lonely/helpless.
-- *en seyyum uraiththakkAl* – when you speak on behalf of me, he may
-  even gift you ubhaya vibhUthi (both spiritual and material realms).
+- Where did she enjoy these aspects? In the first thiruvAimozhi, she experienced/explained emperumAn‘s aiswaryam. In the third thiruvAimozhi, she experienced/explained his vAthsalyam. Here, union and separation are explained.
+- *perumAnArkku* – While leaving, he gave her a blissful glance and got her to become fully surrendered to him (in connection with the lotus eyes).
+- *en thUdhAy* – Like the rising and receding of a sea – it feels so empty. Going as a messenger for me who is so lonely/helpless.
+- *en seyyum uraiththakkAl* – when you speak on behalf of me, he may even gift you ubhaya vibhUthi (both spiritual and material realms).
 - *inakkyuilgAL* – you are in a group unlike me who is alone.
-- *nIralirE* – you are the embodiment of simplicity. Why are you not
-  helping me now? You responded nicely when we were enjoying together.
-- *mun* – Is there a beginning for the time when I started committing
-  sins? Its anAdhi (without a beginning).
-- *seydha* – Were those sins just planned but not committed? They were
-  committed.
-- *muzhu vinai* – Were they incomplete in any manner? Can I eliminate?  
-  An incident from the life of
-  [bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/) is
-  cited by nampiLLai and is explained in detail by periyavAchchAn piLLai
-  in his vyAkyAnam.
-- *thiruvadikkIzh* – Just like a brAhmaNa, even if he becomes retarded,
-  will recite vEdham only,
-  [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), even in
-  the state of [parAngusa
-  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) will only
-  want to embrace
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  lotus feet instead of his chest – serving the lotus feet is natural
-  for nammAzhwAr.
-- *kuRREval* – desiring to perform confidential services to the lotus
-  feet.
-- *thiruvadikkIzh kuRREval mun seyya muyalAdhEn* – I who did not try
-  serving your lotus feet previously; It is also explained as said by
-  lakshmaNa in srI rAmAyaNam “*kriyathAm ithi mAm vadha*” (do as I say),
-  not serving even after hearing the orders.
-- *agalvadhuvO vidhi* – Even after not engaging in self-efforts, would I
-  miss out on the goal? For
-  [AzhwArs](http://acharyas.koyil.org/index.php/azhwars/),
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
-  the only means.
-  [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says in
-  thiruvAimozhi 5.8.8 “*kaLaigaN maRRilEn*” (I have no other means”);
-  [kulasEkarAzhwAr](http://acharyas.koyil.org/index.php/kulasekarazhwar/)
-  says in perumAL thirumozhi 5.1 “*un charaNallAl charaNillai*” (there
-  is no other means than your lotus feet) and in perumAL thirumozhi 5.7
-  “*maiththezhundha mAmugilE pArththirukkum maRRavai*” (Like the crops
-  which only look up to the blackish-huge clouds), [poigai
-  AzhwAr](http://acharyas.koyil.org/index.php/poigai-azhwar/) says in
-  mudhal thiruvanthAdhi 4 “*neRivAsal thAnEyAy ninRAnai*”
-  ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  who is the means and goal),
-  [periyAzhwAr](http://acharyas.koyil.org/index.php/periyazhwar/) says
-  in periyAzhwAr thirumozhi 5.1.2 “*vizhikkum kaNNilEn nin kaN
-  maRRallAl*” (I will not take any other refuge than your blessing
-  vision) and [thoNdaradippodi
-  AzhwAr](http://acharyas.koyil.org/index.php/thondaradippodi-azhwar/)
-  says in thirumAlai 38 “*vAzhum sOmbar*” (living lazy person – one who
-  only depends on
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) for
-  one’s protection and will not engage in self-efforts).
-- *vidhiyinamE* – there is no other way (from our side). piLLai
-  thirunaRaiyUr araiyar says “[parAngusa
-  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says ‘even
-  though we have nothing in our side to achieve our desires (service to
-  you), why are you hesitating?'”
+- *nIralirE* – you are the embodiment of simplicity. Why are you not helping me now? You responded nicely when we were enjoying together.
+- *mun* – Is there a beginning for the time when I started committing sins? Its anAdhi (without a beginning).
+- *seydha* – Were those sins just planned but not committed? They were committed.
+- *muzhu vinai* – Were they incomplete in any manner? Can I eliminate? An incident from the life of bhattar is cited by nampiLLai and is explained in detail by periyavAchchAn piLLai in his vyAkyAnam.
+- *thiruvadikkIzh* – Just like a brAhmaNa, even if he becomes retarded, will recite vEdham only, nammAzhwAr, even in the state of parAngusa nAyaki will only want to embrace emperumAn‘s lotus feet instead of his chest – serving the lotus feet is natural for nammAzhwAr.
+- *kuRREval* – desiring to perform confidential services to the lotus feet.
+- *thiruvadikkIzh kuRREval mun seyya muyalAdhEn* – I who did not try serving your lotus feet previously; It is also explained as said by lakshmaNa in srI rAmAyaNam “*kriyathAm ithi mAm vadha*” (do as I say), not serving even after hearing the orders.
+- *agalvadhuvO vidhi* – Even after not engaging in self-efforts, would I miss out on the goal? For AzhwArs, emperumAn is the only means. nammAzhwAr says in thiruvAimozhi 5.8.8 “*kaLaigaN maRRilEn*” (I have no other means”); kulasEkarAzhwAr says in perumAL thirumozhi 5.1 “*un charaNallAl charaNillai*” (there is no other means than your lotus feet) and in perumAL thirumozhi 5.7 “*maiththezhundha mAmugilE pArththirukkum maRRavai*” (Like the crops which only look up to the blackish-huge clouds), poigai AzhwAr says in mudhal thiruvanthAdhi 4 “*neRivAsal thAnEyAy ninRAnai*” (emperumAn who is the means and goal), periyAzhwAr says in periyAzhwAr thirumozhi 5.1.2 “*vizhikkum kaNNilEn nin kaN maRRallAl*” (I will not take any other refuge than your blessing vision) and thoNdaradippodi AzhwAr says in thirumAlai 38 “*vAzhum sOmbar*” (living lazy person – one who only depends on emperumAn for one’s protection and will not engage in self-efforts).
+- *vidhiyinamE* – there is no other way (from our side). piLLai thirunaRaiyUr araiyar says “parAngusa nAyaki says ‘even though we have nothing in our side to achieve our desires (service to you), why are you hesitating?'”
 </details>
 </details>
 </details>

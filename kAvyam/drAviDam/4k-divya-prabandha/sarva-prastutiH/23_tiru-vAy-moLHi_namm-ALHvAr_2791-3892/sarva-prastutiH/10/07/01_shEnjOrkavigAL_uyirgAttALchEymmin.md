@@ -216,25 +216,24 @@ Jñāni went on repelling His advances, surely, he may have to lose the Lord alt
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the first pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “emperumAn entered my heart saying ‘I will make you sing thiruvAimozhi’, but look at his love for me. Oh those who serve him! Don’t get drowned in the ocean of his qualities”.
+In the first pAsuram, AzhwAr says “emperumAn entered my heart saying ‘I will make you sing thiruvAimozhi’, but look at his love for me. Oh those who serve him! Don’t get drowned in the ocean of his qualities”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -283,156 +282,51 @@ emperumAn, being in thirumalai, who steals without the knowledge of those from w
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *senjol* … – Oh poets who have honest words! Honesty for poet/poet is
-  to remain ananya prayOjanam (without any expectation); having
-  expecation is dishonesty for poems/poets; as said in [thiruvAimozhi
-  7.9.6](https://divyaprabandham.koyil.org/index.php/2018/11/thiruvaimozhi-7-9-6-in-kavi-padum/)
-  “*in kavi pAdum parama kavigaL*” (Instead of making great poets such
-  as parASara, pArASara (vyAsa), vAlmeeki, mudhalAzhwArgaL et al who
-  sing great, infinitely sweet poems to sing poems) and periya
-  thirumozhi 2.8.2 “*sendhamizh pAduvAr*” (those who sing beautiful
-  thamizh pAsurams), AzhwAr is thinking about mudhalAzhwArgaL. ananya
-  prayaOjanar are those who said in [iraNdAm thiruvandhAdhi
-  74](https://divyaprabandham.koyil.org/index.php/2018/01/irandam-thiruvandhadhi-74/)
-  “*perundhamizhan nallEn*” (I am an expert in great thamizh arts and am
-  great) and in [mudhal thiruvandhAdhi
-  11](https://divyaprabandham.koyil.org/index.php/2017/06/mudhal-thiruvandhadhi-11/)
-  “*vAy avanai alladhu vAzhththAdhu*” (My mouth will not praise anyone
-  other than emperumAn).
-- *uyir kAththu Atcheymmin* – You first protect yourselves and then sing
-  the poems. Only if you are present, you can sing the poems. Only if
-  AthmAs are present, they can sing mangaLASAsanam for emperumAn.
-- *Atcheymmin* – He is saying this because, singing poems is a vAchika
-  kainkaryam (service by speech). Protect yourselves since he will enter
-  us to accept our service but will end up differently as said in
-  thiruvAimozhi 9.6.7 “*AtkoLvAn oththu ennuyir uNda mAyan*”
-  ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
-  the amazing personality, entered me as if accepting my service and
-  consumed my AthmA). siRRAL koNdAn says “just as those who immerse in
-  deep water will place poles to mark the depth, AzhwAr is also placing
-  poles to highlight emperumAn’s depth”. udaiyavar would say “since it
-  is not mentioned whose life \[is to be protected\], \[AzhwAr is saying
-  that\] you protect emperumAn’s life and serve him”. That is – when he
-  himself voluntarily pursues us, if we move away from him, we will lose
-  him; hence you should save his life \[by not leaving him\]. Just as
-  expert swimmers will mark regions in a river saying “this spot is
-  deep, this spot is shallow”, AzhwAr who first humbly invited worldly
-  poets who are not interested in bhagavath vishayam, saying in
-  thiruvAimozhi 3.9.6 “*vammin pulavIr*” (Oh poets! Come), is now
-  stopping those who are immersed in bhagavAn’s qualities such as
-  simplicity. AzhwAr himself is wounded by emperumAn’s qualities such as
-  Seela (simplicity) etc as said in thiruvAimozhi 9.6.2 “*ninai thoRum
-  sollundhoRum nenjidindhugum*” (My heart which is the tool for thinking
-  about you, becomes broken and is melting and becoming fluid, every
-  moment I think and speak about your qualities such as Seela, saulabhya
-  etc which are revealed in your activities relating to the great union)
-  and thiruvAimozhi 8.1.8 “*valvinaiyEnai IrginRa* *guNangaLai udaiyAy*”
-  (he is having the qualities which are always tormenting me who is
-  having powerful sins). Instead of doing acts which will destroy you,
-  please enjoy his opulence and sing poems on it, instead of thinking to
-  enjoy his quality of Seela.
-- *kavigAL uyir kAththu Atcheymmin* – While saying “kavigAL”, naturally
-  one would have to say “save yourself and sing poems”; instead he is
-  saying “save yourself and serve him”; due to his impressions from
-  [thiruvAimozhi
-  3.4](https://divyaprabandham.koyil.org/index.php/2016/08/thiruvaimozhi-3-4-pugazhum/)
-  “*pugazhu nal oruvan*” \[In this decad, AzhwAr praised emperumAn as
-  everything, that is emperumAn having every entity as SarIram\].
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *senjol* … – Oh poets who have honest words! Honesty for poet/poet is to remain ananya prayOjanam (without any expectation); having expecation is dishonesty for poems/poets; as said in thiruvAimozhi 7.9.6 “*in kavi pAdum parama kavigaL*” (Instead of making great poets such as parASara, pArASara (vyAsa), vAlmeeki, mudhalAzhwArgaL et al who sing great, infinitely sweet poems to sing poems) and periya thirumozhi 2.8.2 “*sendhamizh pAduvAr*” (those who sing beautiful thamizh pAsurams), AzhwAr is thinking about mudhalAzhwArgaL. ananya prayaOjanar are those who said in iraNdAm thiruvandhAdhi 74 “*perundhamizhan nallEn*” (I am an expert in great thamizh arts and am great) and in mudhal thiruvandhAdhi 11 “*vAy avanai alladhu vAzhththAdhu*” (My mouth will not praise anyone other than emperumAn).
+- *uyir kAththu Atcheymmin* – You first protect yourselves and then sing the poems. Only if you are present, you can sing the poems. Only if AthmAs are present, they can sing mangaLASAsanam for emperumAn.
+- *Atcheymmin* – He is saying this because, singing poems is a vAchika kainkaryam (service by speech). Protect yourselves since he will enter us to accept our service but will end up differently as said in thiruvAimozhi 9.6.7 “*AtkoLvAn oththu ennuyir uNda mAyan*” (emperumAn, the amazing personality, entered me as if accepting my service and consumed my AthmA). siRRAL koNdAn says “just as those who immerse in deep water will place poles to mark the depth, AzhwAr is also placing poles to highlight emperumAn’s depth”. udaiyavar would say “since it is not mentioned whose life \[is to be protected\], \[AzhwAr is saying that\] you protect emperumAn’s life and serve him”. That is – when he himself voluntarily pursues us, if we move away from him, we will lose him; hence you should save his life \[by not leaving him\]. Just as expert swimmers will mark regions in a river saying “this spot is deep, this spot is shallow”, AzhwAr who first humbly invited worldly poets who are not interested in bhagavath vishayam, saying in thiruvAimozhi 3.9.6 “*vammin pulavIr*” (Oh poets! Come), is now stopping those who are immersed in bhagavAn’s qualities such as simplicity. AzhwAr himself is wounded by emperumAn’s qualities such as Seela (simplicity) etc as said in thiruvAimozhi 9.6.2 “*ninai thoRum sollundhoRum nenjidindhugum*” (My heart which is the tool for thinking about you, becomes broken and is melting and becoming fluid, every moment I think and speak about your qualities such as Seela, saulabhya etc which are revealed in your activities relating to the great union) and thiruvAimozhi 8.1.8 “*valvinaiyEnai IrginRa* *guNangaLai udaiyAy*” (he is having the qualities which are always tormenting me who is having powerful sins). Instead of doing acts which will destroy you, please enjoy his opulence and sing poems on it, instead of thinking to enjoy his quality of Seela.
+- *kavigAL uyir kAththu Atcheymmin* – While saying “kavigAL”, naturally one would have to say “save yourself and sing poems”; instead he is saying “save yourself and serve him”; due to his impressions from thiruvAimozhi 3.4 “*pugazhu nal oruvan*” \[In this decad, AzhwAr praised emperumAn as everything, that is emperumAn having every entity as SarIram\].
 
 The reason for AzhwAr forcefully saying “don’t immense in his Seela guNam (quality of simplicity)” is – that is explained in the rest of the pAsuram. \[Main reason is\] I am not seeing my existence as said in “*thAnEyAgi nirRaindhAnE*” (He exclusively enjoyed me).
 
-- *thirumAlirunjOlai* – His presence in thirumalai is also an aspect of
-  his simplicity.
-- *vanjak kaLvan* – He will steal to make us believe that he is
-  truthful. As said in thiruvAimozhi 9.6.6 “*engaNNan kaLvam enakkuch
-  chemmAy niRkum*” (The deceptive acts of krishNa who has great love
-  towards me look truthful to me), even while the act of stealing is
-  happening, it will appear truthful. He will steal the stealing itself.
-  He will enter as if establishing SEshathvam (servitude) in the AthmA,
-  but he will himself accept it \[SEshathvam\] and place SEshithvam
-  (lordship) in the AthmA, and hold the AthmA on his head.
+- *thirumAlirunjOlai* – His presence in thirumalai is also an aspect of his simplicity.
+- *vanjak kaLvan* – He will steal to make us believe that he is truthful. As said in thiruvAimozhi 9.6.6 “*engaNNan kaLvam enakkuch chemmAy niRkum*” (The deceptive acts of krishNa who has great love towards me look truthful to me), even while the act of stealing is happening, it will appear truthful. He will steal the stealing itself. He will enter as if establishing SEshathvam (servitude) in the AthmA, but he will himself accept it \[SEshathvam\] and place SEshithvam (lordship) in the AthmA, and hold the AthmA on his head.
 
 When asked “If you know his mischief, why don’t you escape from him?” AzhwAr says,
 
-- *mA mAyan* – He is having amazing qualities and acts which stop us
-  from escaping even after knowing his mischief; as said in [nAchchiyAr
-  thirumozhi
-  2.4](https://divyaprabandham.koyil.org/index.php/2024/06/nachchiyar-thirumozhi-2-4/)
-  “*maiyalERRi mayakka*” (To bewilder us by increasing our infatuation).
+- *mA mAyan* – He is having amazing qualities and acts which stop us from escaping even after knowing his mischief; as said in nAchchiyAr thirumozhi 2.4 “*maiyalERRi mayakka*” (To bewilder us by increasing our infatuation).
 
 When asked “With his qualities and acts, how did he capture you?” AzhwAr says,
 
-- *mAyak kaviyAy vandhu* – emperumAn entered me saying “Oh AzhwIr! I am
-  looking at making you sing beautiful poems which are not seen in this
-  world. We will do it”. He entered with the pretext of making me sing,
-  just as one will enter the place of his beloved looking for water.
-- *vandhu* – He is the one who came. While I did not go to his place and
-  request him saying “Please make me sing some poems”, he himself came.
-  One who is to be attained, has himself come. This is what is called
-  simplicity!
+- *mAyak kaviyAy vandhu* – emperumAn entered me saying “Oh AzhwIr! I am looking at making you sing beautiful poems which are not seen in this world. We will do it”. He entered with the pretext of making me sing, just as one will enter the place of his beloved looking for water.
+- *vandhu* – He is the one who came. While I did not go to his place and request him saying “Please make me sing some poems”, he himself came. One who is to be attained, has himself come. This is what is called simplicity!
 
 When asked “What torment did he do, after coming?” AzhwAr says,
 
-- *en nenjum uyirum* – nenju (Heart) indicates the whole body; uyir is
-  AthmA (self).
-- *uL kalandhu* –  He seamlessly mixed; he immersed in my body and self
-  without any difference.
-- *ninRAr aRiyA vaNNam* – He united with me even beyond the knowledge of
-  pirAtti, thiruvananthAzhwAn (AdhiSEsha), thiruvadi (garudAzhwAr) et al
-  who are experts in such interaction with emperumAn. They are the ones
-  who remain with emperumAn in such union; even without their knowledge;
-  as said in [thiruvAimozhi
-  9.6.9](https://divyaprabandham.koyil.org/index.php/2019/08/thiruvaimozhi-9-6-9-aruyir-pattadhu/)
-  “*Aruyir pattadhu enadhuyir pattadhu?*” (Did nithyasUris, who enjoy
-  such emperumAn, eternally immerse in him the same way that my AthmA
-  immersed in him as the enjoyable object?)
-- *en nenjum uyirum avai uNdu* – He is not able to differentiate between
-  body and soul; as said in thiruvAimozhi 9.6.5 “*uruvamum Aruyirum
-  udanE uNdAn*” (enjoying my body and my soul without discriminating
-  between them) – he consumed my body and self equally.
-- *thAnEyAgi* – AzhwAr is not seeing himself anymore. emperumAn entered
-  as if sharing the enjoyment but ended up being the exclusive enjoyer.
-  As said in [thiruvAimozhi
-  9.6.10](https://divyaprabandham.koyil.org/index.php/2019/08/thiruvaimozhi-9-6-10-varik-kondu/)
-  “*ennai muRRap paruginAn*” (he fully consumed me), the AthmA became
-  the enjoyed. He interacted without considering the AthmA as a
-  sentient; he made me become like achith (insentient) which purely
-  exists for others’ enjoyment. He accepted as I prayed
-  in [thiruvAimozhi
-  2.9.4](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-9-4-enakke-atchey/)
-  “*thanakkEyAga*” (exclusively for him). Just as there is intrinsic
-  variety in enjoyable objects, the chEthana also has become one such
-  enjoyable object.
-- *thAnE Agi* – He eliminated dual lordship. He made the AthmA bite the
-  dust and remained prideful.
-- *niRaindhAnE* – Though he was known as avAptha samastha kAman (one who
-  has no unfulfilled desires), he became fully complete only after
-  acquiring AzhwAr. This is the quality of simplicity. That is – when a
-  great personality unites with a lowly person, mixing seamlessly so
-  that the greatness and lowliness of the individuals are invisible; as
-  said in SrI rAmAyaNam bAla kANdam 1.85 “*kruthakruthyasthadhA rAma:*”
-  (After crowning vibhIshaNa in lankA, SrI rAma felt as one who
-  accomplished his own task, and became happy, being relieved from
-  grief).
+- *en nenjum uyirum* – nenju (Heart) indicates the whole body; uyir is AthmA (self).
+- *uL kalandhu* –  He seamlessly mixed; he immersed in my body and self without any difference.
+- *ninRAr aRiyA vaNNam* – He united with me even beyond the knowledge of pirAtti, thiruvananthAzhwAn (AdhiSEsha), thiruvadi (garudAzhwAr) et al who are experts in such interaction with emperumAn. They are the ones who remain with emperumAn in such union; even without their knowledge; as said in thiruvAimozhi 9.6.9 “*Aruyir pattadhu enadhuyir pattadhu?*” (Did nithyasUris, who enjoy such emperumAn, eternally immerse in him the same way that my AthmA immersed in him as the enjoyable object?)
+- *en nenjum uyirum avai uNdu* – He is not able to differentiate between body and soul; as said in thiruvAimozhi 9.6.5 “*uruvamum Aruyirum udanE uNdAn*” (enjoying my body and my soul without discriminating between them) – he consumed my body and self equally.
+- *thAnEyAgi* – AzhwAr is not seeing himself anymore. emperumAn entered as if sharing the enjoyment but ended up being the exclusive enjoyer. As said in thiruvAimozhi 9.6.10 “*ennai muRRap paruginAn*” (he fully consumed me), the AthmA became the enjoyed. He interacted without considering the AthmA as a sentient; he made me become like achith (insentient) which purely exists for others’ enjoyment. He accepted as I prayed in thiruvAimozhi 2.9.4 “*thanakkEyAga*” (exclusively for him). Just as there is intrinsic variety in enjoyable objects, the chEthana also has become one such enjoyable object.
+- *thAnE Agi* – He eliminated dual lordship. He made the AthmA bite the dust and remained prideful.
+- *niRaindhAnE* – Though he was known as avAptha samastha kAman (one who has no unfulfilled desires), he became fully complete only after acquiring AzhwAr. This is the quality of simplicity. That is – when a great personality unites with a lowly person, mixing seamlessly so that the greatness and lowliness of the individuals are invisible; as said in SrI rAmAyaNam bAla kANdam 1.85 “*kruthakruthyasthadhA rAma:*” (After crowning vibhIshaNa in lankA, SrI rAma felt as one who accomplished his own task, and became happy, being relieved from grief).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-First pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “emperumAn entered my heart saying ‘I will make you sing thiruvAimozhi’, but look at his love for me. Oh those who serve him! Don’t get drowned in the ocean of his qualities”.
+First pAsuram. AzhwAr says “emperumAn entered my heart saying ‘I will make you sing thiruvAimozhi’, but look at his love for me. Oh those who serve him! Don’t get drowned in the ocean of his qualities”.
 
 *senjoRkavigAL! uyirkAtthAtcheymmin thirumAlirunjOlai*  
 *vanjak kaLvan mAmAyan mAyak kaviyAy vandhu en  
@@ -477,8 +371,7 @@ emperumAn, being in thirumalai, who steals without the knowledge of those from w
 नॆंजुं उयिरुं उळ्‌ कलंदु  निन्ऱार्‌ अऱिय वण्णं ऎन्‌  
 नॆंजुं उयिरुं अवैयुंडु तानेयागि निऱैंदाने*  *
 
-तिरुमललो उन्न भगवानुडिकि अद्भुतमैन सुंदर स्वरूपमु, गुणालु मॊदलैनवि उंटायि. अतडु ऎवरिनैते 
-दोचुकोवालनुकुंटाडो, वारिकि तॆलियकुंडाने समस्थं दोचेस्ताडु. नातो पाशुरालु पाडिंचालनि, तन चिलिपि चेष्ठलतो ना यंदु उंडि, ना हृदयंलोकि प्रवेशिंचि लक्ष्मिकि कूडा तॆलियकुंड नालोने उंडि नन्नु ना हृदयान्नि आवहिंचिवेस्तू  आनंदिंचि अवाप्त समास्थ कामुडु अय्याडु. कपटमु लेनि शुद्दमैन पदालतो पाटलु पाडगल मीरंदरू! मिम्मुलनु मरियु मी वस्तुवुल अपहरण काकुंडा कापाडुकॊनि मी वाक्कु सेवनि अतडिकि अंदिंचे प्रयत्नमु चेयंडि. भगवानुडिलो अनन्यप्रयोजनुलुगा (कैंकर्यं तप्प वेरे कोरिक लेनिवारु) मुनिगि उन्नवारु, तमनु, तम वस्तुवुलनु अतडि अपहरण नुंडि तप्पिंचलेमु अनि सूचिस्तुंदि.
+तिरुमललो उन्न भगवानुडिकि अद्भुतमैन सुंदर स्वरूपमु, गुणालु मॊदलैनवि उंटायि. अतडु ऎवरिनैते दोचुकोवालनुकुंटाडो, वारिकि तॆलियकुंडाने समस्थं दोचेस्ताडु. नातो पाशुरालु पाडिंचालनि, तन चिलिपि चेष्ठलतो ना यंदु उंडि, ना हृदयंलोकि प्रवेशिंचि लक्ष्मिकि कूडा तॆलियकुंड नालोने उंडि नन्नु ना हृदयान्नि आवहिंचिवेस्तू  आनंदिंचि अवाप्त समास्थ कामुडु अय्याडु. कपटमु लेनि शुद्दमैन पदालतो पाटलु पाडगल मीरंदरू! मिम्मुलनु मरियु मी वस्तुवुल अपहरण काकुंडा कापाडुकॊनि मी वाक्कु सेवनि अतडिकि अंदिंचे प्रयत्नमु चेयंडि. भगवानुडिलो अनन्यप्रयोजनुलुगा (कैंकर्यं तप्प वेरे कोरिक लेनिवारु) मुनिगि उन्नवारु, तमनु, तम वस्तुवुलनु अतडि अपहरण नुंडि तप्पिंचलेमु अनि सूचिस्तुंदि.
 </details>
 </details>
 </details>

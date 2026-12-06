@@ -222,25 +222,24 @@ The Āḻvār tells his listeners: “Apart from people of my ilk dinning into y
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In fourth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) speaks about [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s qualities (such as Seela (excellent disposition) etc) which makes him approachable for very prideful brahmA, ISAna (rudhra) et al without hesitation.
+In fourth pAsuram – AzhwAr speaks about emperumAn‘s qualities (such as Seela (excellent disposition) etc) which makes him approachable for very prideful brahmA, ISAna (rudhra) et al without hesitation.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -262,7 +261,7 @@ ALum avanum – indhra who rules them
 nAnmuganum – brahmA (who creates, teaches etc)  
 sadai mudi – due to his greatness in penance which is highlighted by his having matted hair  
 aNNalum – rudhra, who is lord of this world  
-semmaiyAl – out of honesty (understanding the master/servitor relationship between [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) and themselves, after giving up their false pride)  
+semmaiyAl – out of honesty (understanding the master/servitor relationship between bhagavAn and themselves, after giving up their false pride)  
 avan – his (i.e., bhagavAn who is the master)  
 pangayam – unsurpassed enjoyability  
 pAdham – divine feet  
@@ -279,65 +278,26 @@ What is surprising in some one like me (who are greatly attached to him) saying 
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *vaimmin* … – The Seelam (excellent disposition) of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  is having amazing qualities and activities, and who is said by me as
-  “Keep in your heart”. Alternatively – it is explaining the supremacy
-  of emperumAn which makes it easier as in “he is so great to be taken
-  shelter by qualified personalities such as brahmA, rudhra et al”.
-- *emmanOrgaL uraippadhu en* – What is the point of people like us
-  speaking about it? Even if we spoke about it, others will simply
-  disregard our words saying they were spoken due to great devotion
-  \[instead of real glories\].
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vaimmin* … – The Seelam (excellent disposition) of emperumAn who is having amazing qualities and activities, and who is said by me as “Keep in your heart”. Alternatively – it is explaining the supremacy of emperumAn which makes it easier as in “he is so great to be taken shelter by qualified personalities such as brahmA, rudhra et al”.
+- *emmanOrgaL uraippadhu en* – What is the point of people like us speaking about it? Even if we spoke about it, others will simply disregard our words saying they were spoken due to great devotion \[instead of real glories\].
 - *adhu niRka* – \[so\] leave that aside.
-- *nAL thoRum* … – His excellent disposition is such that even qualified
-  personalities such as brahmA, rudhra et al, come to him as
-  ananyaprayOjana (those who are exclusively serving
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  without any other expectation than such service) and accept his
-  refuge. Alternatively – it is explaining the supremacy of emperumAn
-  which makes it easier as in “he is so great to be taken shelter by
-  qualified personalities such as brahmA, rudhra et al”. Further, it is
-  to be read as “*nAL thoRum … sindhiththu Eththith thirivarE*“.
-- *vAnavar thammai ALum avanum* – indhra who counts his subordinate
-  dhEvas on Saturdays and Wednesdays, and who enquires their complaints
-  etc.
-- *nAnmuganum* – chathurmuka (four-headed) brahmA who is the creator of
-  the 14 layers of the world.
-- *sadai mudi aNNalum* – rudhra, though having the form of a sAdhaka
-  (practising devotee), considers himself to be the supreme.
-- *semmaiyAl* … – Though they have ulterior motives in their heart, they
-  would take shelter of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  like an ananyaprayOjana. Though their heart is impure with ulterior
-  motives, they would pretend to be like those who are exclusively
-  devoted to him – emperumAn’s nature is such that he would even let
-  them visit him, leave and roam around \[like pure devotees would do\]!
-  semmai – sevvai – Arjavam – honesty. That is, as they meditate  upon
-  his divine feet like ananyaprayOjana, they would praise him to reveal
-  that those praises are a result of such meditation, and sustain them
-  with that and would roam around \[singing his glories\] as said in
-  [kaNNinuN chiRuth thAmbu
-  2](https://divyaprabandham.koyil.org/index.php/2015/01/kanninun-chiru-thambu-2-navinal/)
-  “*pAdith thirivanE*” (I \[[madhurakavi
-  AzhwAr](http://acharyas.koyil.org/index.php/madhurakavi-azhwar/)\]
-  roam around singing
-  [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s
-  glories)
+- *nAL thoRum* … – His excellent disposition is such that even qualified personalities such as brahmA, rudhra et al, come to him as ananyaprayOjana (those who are exclusively serving emperumAn without any other expectation than such service) and accept his refuge. Alternatively – it is explaining the supremacy of emperumAn which makes it easier as in “he is so great to be taken shelter by qualified personalities such as brahmA, rudhra et al”. Further, it is to be read as “*nAL thoRum … sindhiththu Eththith thirivarE*“.
+- *vAnavar thammai ALum avanum* – indhra who counts his subordinate dhEvas on Saturdays and Wednesdays, and who enquires their complaints etc.
+- *nAnmuganum* – chathurmuka (four-headed) brahmA who is the creator of the 14 layers of the world.
+- *sadai mudi aNNalum* – rudhra, though having the form of a sAdhaka (practising devotee), considers himself to be the supreme.
+- *semmaiyAl* … – Though they have ulterior motives in their heart, they would take shelter of emperumAn like an ananyaprayOjana. Though their heart is impure with ulterior motives, they would pretend to be like those who are exclusively devoted to him – emperumAn’s nature is such that he would even let them visit him, leave and roam around \[like pure devotees would do\]! semmai – sevvai – Arjavam – honesty. That is, as they meditate  upon his divine feet like ananyaprayOjana, they would praise him to reveal that those praises are a result of such meditation, and sustain them with that and would roam around \[singing his glories\] as said in kaNNinuN chiRuth thAmbu 2 “*pAdith thirivanE*” (I \[madhurakavi AzhwAr\] roam around singing nammAzhwAr‘s glories)
 </details>
 </details>
 </details>

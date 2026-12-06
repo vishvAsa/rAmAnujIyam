@@ -180,25 +180,24 @@ Well, seeing that the creature is but the Creator’s great gain, the latter’s
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
 No specific introduction.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Third pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Oh heart! While we remain thinking that emperumAn is capable of pursuing us, why are the results different?”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Third pAsuram. AzhwAr says “Oh heart! While we remain thinking that emperumAn is capable of pursuing us, why are the results different?”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -231,96 +230,34 @@ Oh heart which is a tool for my enjoyment! We got to surrender unto the uncondit
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *nArAyaNanai nAmangaL pala solli – naNNinam* – We attained the apt
-  lord.
-- *nAmangaL pala solli* – To attain the goal \[of liberation and eternal
-  kainkaryam\], this divine name nArAyaNa itself is enough as said in
-  “*namO nArAyaNAyEthi manthras sarvArtha sAdhaka:*” (This ashtAkshara
-  manthram is sufficient to attain all results). Triggered by the love,
-  reciting many divine names.
-- *maN ulagil …* – One who has thiruvAttARu which has more abundance
-  \[of opulence\] than paramapadham, as his identity.
-- *vaLam* – Wealth. Since there are many entities to be protected, there
-  is abundance of wealth for the rakshaka (protector), here; since there
-  is no break in kainkaryam, there is abundance of wealth for the
-  servitor, here.
-- *vandhu* – Arriving here through all the abodes which we would have
-  had to travel to reach him.
-- *inRu* – Until yesterday, there was nothing on our side to get such
-  result; we have seen this wonderful dawn today.
-- *viN ulagam tharuvAnAy* – He is not stopping with just allocating some
-  place for us in paramapadham. He is terminating the status quo of the
-  abode being common for all as said in [thiruvAimozhi
-  3.9.9](https://divyaprabandham.koyil.org/index.php/2016/10/thiruvaimozhi-3-9-9-vay-kondu/)
-  “*vAnavar nAdu*” (the spiritual realm which is owned by nithyasUris)
-  and thiruvAimozhi 10.9.6 “*ANmingaL vAnagam*” (rule over the spiritual
-  realm), and is eager to bestow it to us exclusively. emperumAn’s
-  thought is that AzhwAr does not qualify to remain in this world which
-  goes through creation and annihilation. Bestowing it on AzhwAr
-  exclusively means, giving him as he prayed in [thiruvAimozhi
-  3.3.1](https://divyaprabandham.koyil.org/index.php/2016/08/thiruvaimozhi-3-3-1-ozhivil-kalam/)
-  “*vazhuvilA adimai*” (continuous kainkaryam).
-- *viraiginRAn* – He is not relaxed like us. We are relaxed at times as
-  said in [thiruvAimozhi
-  2.9.5](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-9-5-sirappil-vidu/)
-  “*siRappil vIdu – iRappil eydhuga eydhaRka*” (After shedding this
-  body, let me reach paramapadham or not). \[On the other hand\]
-  emperumAn has packed all the luggage ahead of AzhwAr, and when AzhwAr
-  was late, he went back to AzhwAr and urged “AzhwIr! Are you ready? Are
-  you ready?” As emperumAn let AzhwAr remain here for a particular
-  purpose \[of singing thiruvAimozhi\] and as that purpose is coming
-  close to an end, emperumAn is urging AzhwAr to go. His urge is so much
-  that, even after being sarvaSakthan, he cannot wait for orderly
-  fulfilment of the purpose and AzhwAr leaving after that. He is unable
-  to remain patient for the task which was vowed by himself.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nArAyaNanai nAmangaL pala solli – naNNinam* – We attained the apt lord.
+- *nAmangaL pala solli* – To attain the goal \[of liberation and eternal kainkaryam\], this divine name nArAyaNa itself is enough as said in “*namO nArAyaNAyEthi manthras sarvArtha sAdhaka:*” (This ashtAkshara manthram is sufficient to attain all results). Triggered by the love, reciting many divine names.
+- *maN ulagil …* – One who has thiruvAttARu which has more abundance \[of opulence\] than paramapadham, as his identity.
+- *vaLam* – Wealth. Since there are many entities to be protected, there is abundance of wealth for the rakshaka (protector), here; since there is no break in kainkaryam, there is abundance of wealth for the servitor, here.
+- *vandhu* – Arriving here through all the abodes which we would have had to travel to reach him.
+- *inRu* – Until yesterday, there was nothing on our side to get such result; we have seen this wonderful dawn today.
+- *viN ulagam tharuvAnAy* – He is not stopping with just allocating some place for us in paramapadham. He is terminating the status quo of the abode being common for all as said in thiruvAimozhi 3.9.9 “*vAnavar nAdu*” (the spiritual realm which is owned by nithyasUris) and thiruvAimozhi 10.9.6 “*ANmingaL vAnagam*” (rule over the spiritual realm), and is eager to bestow it to us exclusively. emperumAn’s thought is that AzhwAr does not qualify to remain in this world which goes through creation and annihilation. Bestowing it on AzhwAr exclusively means, giving him as he prayed in thiruvAimozhi 3.3.1 “*vazhuvilA adimai*” (continuous kainkaryam).
+- *viraiginRAn* – He is not relaxed like us. We are relaxed at times as said in thiruvAimozhi 2.9.5 “*siRappil vIdu – iRappil eydhuga eydhaRka*” (After shedding this body, let me reach paramapadham or not). \[On the other hand\] emperumAn has packed all the luggage ahead of AzhwAr, and when AzhwAr was late, he went back to AzhwAr and urged “AzhwIr! Are you ready? Are you ready?” As emperumAn let AzhwAr remain here for a particular purpose \[of singing thiruvAimozhi\] and as that purpose is coming close to an end, emperumAn is urging AzhwAr to go. His urge is so much that, even after being sarvaSakthan, he cannot wait for orderly fulfilment of the purpose and AzhwAr leaving after that. He is unable to remain patient for the task which was vowed by himself.
 
 When asked “Let him accomplish what he desires; if he is sarvESvaran who is omnipotent, why is he rushing here?” AzhwAr says,
 
-- *vidhi vagaiyE* – He is thinking to bestow us paramapadham as per our
-  command. AzhwAr himself said in [thiruvAimozhi
-  2.9.1](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-9-1-emma-vittu/)
-  “*emmA vIttuth thiRamum seppam*” (I won’t ask for the form of
-  liberation that is great in all ways); giving up such thought, if he
-  forces emperumAn to bestow liberation as he did in thiruvAimozhi
-  10.10.6 “*uNdittAy ini uNdozhiyAy*” (You enjoyed me before, now you
-  enjoy me fully) and thiruvAimozhi 10.10.2 “*thiruvANai ninnANai*” (I
-  vow by SrI mahAlakshmi, I vow by you – you should bestow, you should
-  accept me), emperumAn was willing to bestow it.
-- *vidhi vagaiyE – viNNulagam tharuvAnAy viraiginRAn* – Before AzhwAr
-  acquired the taste for emperumAn, emperumAn tried to corner AzhwAr
-  with great urge; after acquiring the taste, AzhwAr pursued emperumAn
-  with great urge; seeing that emperumAn acquired even greater urge,
-  which is way beyond AzhwAr’s urge; seeing that, AzhwAr becomes amazed.
-  emperumAn remains relaxed only until AthmA acquires the taste for him;
-  once the taste is acquired, emperumAn will rush to make the AthmA
-  attain the result fully. Wouldn’t the owner rush to acquire the owned?
-- *eNNina ARu AgA* – Did we not pray only for relief from suffering as
-  said in thiruviruththam 1 “*inninRa nIrmai ini yAm uRAmai*” (I cannot
-  bear this lowlife any more)? Did we think that he would rush to attain
-  me?
-- *ikkarumangaL* – In bhagavath vishayam, the attainment of result is
-  not as per one’s expectation. If we ask some worldly people to help us
-  in accomplishing some task, we have to follow up with them until the
-  task is accomplished; \[oh heart!\] do not think like that in
-  bhagavath vishayam.
-- *en nenjE* – Did we not get him to rush towards our task, due to your
-  proper disposition towards him?  Did you not become the cause for
-  mOksham (liberation) instead of bandham (bondage)? Are you not the
-  cause for this abundance?
+- *vidhi vagaiyE* – He is thinking to bestow us paramapadham as per our command. AzhwAr himself said in thiruvAimozhi 2.9.1 “*emmA vIttuth thiRamum seppam*” (I won’t ask for the form of liberation that is great in all ways); giving up such thought, if he forces emperumAn to bestow liberation as he did in thiruvAimozhi 10.10.6 “*uNdittAy ini uNdozhiyAy*” (You enjoyed me before, now you enjoy me fully) and thiruvAimozhi 10.10.2 “*thiruvANai ninnANai*” (I vow by SrI mahAlakshmi, I vow by you – you should bestow, you should accept me), emperumAn was willing to bestow it.
+- *vidhi vagaiyE – viNNulagam tharuvAnAy viraiginRAn* – Before AzhwAr acquired the taste for emperumAn, emperumAn tried to corner AzhwAr with great urge; after acquiring the taste, AzhwAr pursued emperumAn with great urge; seeing that emperumAn acquired even greater urge, which is way beyond AzhwAr’s urge; seeing that, AzhwAr becomes amazed. emperumAn remains relaxed only until AthmA acquires the taste for him; once the taste is acquired, emperumAn will rush to make the AthmA attain the result fully. Wouldn’t the owner rush to acquire the owned?
+- *eNNina ARu AgA* – Did we not pray only for relief from suffering as said in thiruviruththam 1 “*inninRa nIrmai ini yAm uRAmai*” (I cannot bear this lowlife any more)? Did we think that he would rush to attain me?
+- *ikkarumangaL* – In bhagavath vishayam, the attainment of result is not as per one’s expectation. If we ask some worldly people to help us in accomplishing some task, we have to follow up with them until the task is accomplished; \[oh heart!\] do not think like that in bhagavath vishayam.
+- *en nenjE* – Did we not get him to rush towards our task, due to your proper disposition towards him?  Did you not become the cause for mOksham (liberation) instead of bandham (bondage)? Are you not the cause for this abundance?
 </details>
 </details>
 </details>

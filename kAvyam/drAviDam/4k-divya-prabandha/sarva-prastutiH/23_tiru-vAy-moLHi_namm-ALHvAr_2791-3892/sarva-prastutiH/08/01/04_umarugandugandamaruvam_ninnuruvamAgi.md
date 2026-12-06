@@ -185,25 +185,24 @@ The Āḻvār hitherto subsisted on the sure and certain knowledge that God subs
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fourth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I who sustained myself by thinking that you will be pleased by your forms and activities which are pleasing to your devotees, am doubting if my understanding is true”.
+In the fourth pAsuram, AzhwAr says “I who sustained myself by thinking that you will be pleased by your forms and activities which are pleasing to your devotees, am doubting if my understanding is true”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -249,78 +248,35 @@ O – alas! (highlighting his loss)
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), being the lord, caused the world famous war, which had his acts of going as a messenger etc, destroyed the army which covered the surroundings of the expansive earth; he is enjoyable for dhEvas and is like poison for asuras; oh such emperumAn who sustains me! You are having as your form, the form that is always enjoyed by your exclusive devotees; your amazing activities make your exclusive devotees who love such form of yours, to desirously engage in service without any other expectation; I who have the sin to doubt the very principle of such knowledge which is our refuge, am doubting that principle now; alas!
+emperumAn, being the lord, caused the world famous war, which had his acts of going as a messenger etc, destroyed the army which covered the surroundings of the expansive earth; he is enjoyable for dhEvas and is like poison for asuras; oh such emperumAn who sustains me! You are having as your form, the form that is always enjoyed by your exclusive devotees; your amazing activities make your exclusive devotees who love such form of yours, to desirously engage in service without any other expectation; I who have the sin to doubt the very principle of such knowledge which is our refuge, am doubting that principle now; alas!
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *umar ugandhu ugandha uruvam nin uruvamAgi* –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
-  “You are having the form that is desired by those who are your
-  exclusive devotees, as your divine form”; or AzhwAr is saying “you
-  desire a particular form since it is desired by those who are
-  favourable towards you and that becomes your form”. As said in [SrI
-  bhagavath gIthA 4.11](http://githa.koyil.org/index.php/4-11/) “*yE
-  yathA mAm prapadhyanthE thAms thathaiva bhajAmyaham*” (I reach those
-  who surrender unto me, In whichever way they desire me, in the same
-  way which they desired), mudhal thiruvandhAdhi 44 “*thamar ugandhadhu
-  evvuruvam*” (forms desired by devotees).
-- *unthanakku anbaranAr avar* – those who are overwhelmingly
-  affectionate towards you.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *umar ugandhu ugandha uruvam nin uruvamAgi* – AzhwAr is saying “You are having the form that is desired by those who are your exclusive devotees, as your divine form”; or AzhwAr is saying “you desire a particular form since it is desired by those who are favourable towards you and that becomes your form”. As said in SrI bhagavath gIthA 4.11 “*yE yathA mAm prapadhyanthE thAms thathaiva bhajAmyaham*” (I reach those who surrender unto me, In whichever way they desire me, in the same way which they desired), mudhal thiruvandhAdhi 44 “*thamar ugandhadhu evvuruvam*” (forms desired by devotees).
+- *unthanakku anbaranAr avar* – those who are overwhelmingly affectionate towards you.
 - *ugandhu* – showing great love.
-- *amarndha seygai un mAyai* – Your amazing activities, which make them
-  approach and serve you without any expectation.
-- *aRivu onRum sangippan vinaiyEn* – this  knowledge about
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  qualities is that which sustains
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/); now, he is
-  having unnecessary doubt in that only.
-- *vinaiyEn* – Just because I become worried and doubt unnecessarily, it
-  does not make his qualities non-existent; my unnecessary doubt is due
-  to my own sin; sIthAp pirAtti too said in SrI rAmAyaNam sundhara
-  kANdam 26.13 “*kyAtha: prAgya: kruthagyaScha sAnukrOSaScha rAghava: \|
-  sathvruththO niranukrOSaS SankE madhbhAgya sankshayAth \|\|*” – for
-  SrI rAma who has such great qualities, my unnecessary doubts will not
-  mean that he does not have those qualities; it is only my misfortune,
-  which makes me unnecessarily doubt like this \[this SlOkam is
-  explained in detail in the introduction section of this decad\].
-- *amar adhu paNNi* –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is showing
-  an example to highlight that
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
-  partial towards his devotees; making “that” war happen. It is known as
-  “*mahAbhAratham*“; it caused discomfort for the whole earth.
-- *sUzh adu padai aviththa* – Destroyed the army which surrounded in all
-  directions to kill him. All the evil minded persons united and rose
-  like forest fire, and arrived shouting “sArathi! sArathi!”, and
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) put
-  them out \[like putting out the fire\]. krishNa, the dark cloud as
-  said in periyAzhwAr thirumozhi 3.4.1 “*mazhaikolO varuginRadhu*”
-  (arriving like rain), rose and put them out.
-- *ammAnE* – Being sarvaswAmi (lord of all), due to partiality towards
-  his devotees, he eliminated the enemies.
-- *amarar tham amudhE* – Being perfectly enjoyable for the dhEvas, since
-  he accepted arrows on him from asuras for them.
-- *asurargaL nanjE* – Oh one who is like unbearable poison for those who
-  are demoniac by birth and those who are demoniac by qualities!
-- *ennudai Ar uyirEyO* – Oh one who is the reason for my sustenance!
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  being enjoyable for dhEvas and poisonous for asuras, is that which
-  sustains [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/).
+- *amarndha seygai un mAyai* – Your amazing activities, which make them approach and serve you without any expectation.
+- *aRivu onRum sangippan vinaiyEn* – this  knowledge about emperumAn‘s qualities is that which sustains AzhwAr; now, he is having unnecessary doubt in that only.
+- *vinaiyEn* – Just because I become worried and doubt unnecessarily, it does not make his qualities non-existent; my unnecessary doubt is due to my own sin; sIthAp pirAtti too said in SrI rAmAyaNam sundhara kANdam 26.13 “*kyAtha: prAgya: kruthagyaScha sAnukrOSaScha rAghava: \| sathvruththO niranukrOSaS SankE madhbhAgya sankshayAth \|\|*” – for SrI rAma who has such great qualities, my unnecessary doubts will not mean that he does not have those qualities; it is only my misfortune, which makes me unnecessarily doubt like this \[this SlOkam is explained in detail in the introduction section of this decad\].
+- *amar adhu paNNi* – AzhwAr is showing an example to highlight that emperumAn is partial towards his devotees; making “that” war happen. It is known as “*mahAbhAratham*“; it caused discomfort for the whole earth.
+- *sUzh adu padai aviththa* – Destroyed the army which surrounded in all directions to kill him. All the evil minded persons united and rose like forest fire, and arrived shouting “sArathi! sArathi!”, and emperumAn put them out \[like putting out the fire\]. krishNa, the dark cloud as said in periyAzhwAr thirumozhi 3.4.1 “*mazhaikolO varuginRadhu*” (arriving like rain), rose and put them out.
+- *ammAnE* – Being sarvaswAmi (lord of all), due to partiality towards his devotees, he eliminated the enemies.
+- *amarar tham amudhE* – Being perfectly enjoyable for the dhEvas, since he accepted arrows on him from asuras for them.
+- *asurargaL nanjE* – Oh one who is like unbearable poison for those who are demoniac by birth and those who are demoniac by qualities!
+- *ennudai Ar uyirEyO* – Oh one who is the reason for my sustenance! emperumAn being enjoyable for dhEvas and poisonous for asuras, is that which sustains AzhwAr.
 </details>
 </details>
 </details>

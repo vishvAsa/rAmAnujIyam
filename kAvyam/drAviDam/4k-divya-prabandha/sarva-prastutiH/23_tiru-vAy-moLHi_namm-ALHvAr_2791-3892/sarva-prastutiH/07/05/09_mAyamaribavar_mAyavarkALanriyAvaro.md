@@ -143,25 +143,24 @@ Form as ‘Pārtha Sārathi’ (Arjuna’s charioteer) at Triplicane (Tiru-allik
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the ninth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) meditates upon [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s act of charioting which is greater than assuming the form of narasimha for the sake of his devotees.
+In the ninth pAsuram, AzhwAr meditates upon emperumAn‘s act of charioting which is greater than assuming the form of narasimha for the sake of his devotees.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -191,7 +190,7 @@ nal vArththai – the good literature of mahAbhAratham
 aRindhum – even after knowing  
 mAyam – the amazing essence of such mahAbhAratham, which is his being obedient towards his followers  
 aRibavar – those who know  
-mAyavaRku – the amazing [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) (who performs menial services to his devotees, disregarding his own greatness)  
+mAyavaRku – the amazing emperumAn (who performs menial services to his devotees, disregarding his own greatness)  
 anRi – other than
 
 (anyone else)  
@@ -206,77 +205,26 @@ emperumAn became all types of relatives and renowned, unique charioteer for the 
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *mAyam aRibavar* – Those who know that all his acts are for the sake
-  of his followers and are amazing.
-- *mAyavaRku AL anRi AvarO* – Would they become servitor of anyone other
-  than the one who is totally dependent on his followers?
-- *thAyam seRum oru nURRuvar manga* – To destroy the evil dhuryOdhana et
-  al due to their refusal to fulfil the pANdava’s hereditary rights.
-  \[Why should he destroy them?\] Did they trouble krishNa himself?
-  krishNa considers their troubling pANdavas who are favourable towards
-  him, as troubling himself.
-- *oru nURRuvar, Or aivar* – This is how those who trouble and those who
-  are troubled remain.
-- *Or aivarkkAy* – While all the evil forces have ganged up together,
-  the pANdavas remain with the sArathi (krishNa, the charioteer) as
-  their only support. He destroyed those who did not follow him and
-  protected those who knew none other than him alone, by minimising his
-  own stature for them. While the pANdavas and dhuryOdhana et al had the
-  same relationship with
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), he
-  protected those who bowed their heads at him. mahAbhAratham udhyOga
-  parvam “*arjunAnga gathau pAdhau kESavasya upalakshaya \| arjunasya
-  thu krishNAyA: subhAyA: cha angagAvupau \|\|*” (I saw, krishNa’s
-  divine feet on arjuna’s lap and arjuna’s feet on the lap of
-  dhraupathi, the most chaste woman) – when krishNa and sathyabAmA, and
-  arjuna and dhraupathi, were resting privately, the guards came in and
-  informed “sanjaya has arrived”, krishNa said “let him, in; he would be
-  rejoiced seeing this; also, he will narrate it beautifully to break
-  the hearts of the unfavourable ones; so, allow him to come inside”.
-  Just as the unfavourable ones cannot see such intimate moments,
-  favourable ones cannot miss out on the joy on seeing them; this is how
-  he remained with pANdavas.
-- *thEsam aRiya Or sAradhiyAy* – As said
-  \[by [emperumAnAr\]](http://acharyas.koyil.org/index.php/emperumanar/)
-  in [SrI gIthA bhAshyam](http://githa.koyil.org/) “*pArtham rathinam
-  AthmAnam cha sArathim sarvalOka sAkshikam chakAra*” (Having arjuna as
-  the master of the chariot and himself as sArathi (charioteer)), and in
-  periya thirumozhi 2.2.3 “*innAr thUdhan ena ninRAn*” (he stood to be
-  identified as pANdavas’ messenger). Generally, we observe that
-  svAthanthriyam (independence) and pArathanthriyam (dependence) are
-  manifested in uncertain places and in private only; \[example\] the
-  husband massages his wife’s feet in private only. Still,
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  placed himself at a subservient position \[to arjuna\] to be well
-  known to the world.
-- *senRu sEnaiyai nAsam seydhittu* –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
-  that it was not the arrows of arjuna et al which killed the enemies.
-  As he was prayed to \[and had vowed\] not to take up arms during the
-  battle, he killed the enemies just by riding the chariot in a skillful
-  manner.
-- *nadandha nal vArththai aRindhumE* – Even after knowing the great
-  message that he left this lowly earth where he was attacked with a
-  rain of arrows and ascended to his divine abode of paramapadham where
-  those who are eager to see him were waiting for his arrival.
-  mahAbhAratham mausala parvam “*kruthvA bhArAvatharaNam …*” (after
-  accomplishing the task of eliminating the burden of earth, krishNa
-  ascended to paramapadham) – he reached the abode where dhuryOdhana et
-  al \[impure AthmAs\] don’t exist.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mAyam aRibavar* – Those who know that all his acts are for the sake of his followers and are amazing.
+- *mAyavaRku AL anRi AvarO* – Would they become servitor of anyone other than the one who is totally dependent on his followers?
+- *thAyam seRum oru nURRuvar manga* – To destroy the evil dhuryOdhana et al due to their refusal to fulfil the pANdava’s hereditary rights. \[Why should he destroy them?\] Did they trouble krishNa himself? krishNa considers their troubling pANdavas who are favourable towards him, as troubling himself.
+- *oru nURRuvar, Or aivar* – This is how those who trouble and those who are troubled remain.
+- *Or aivarkkAy* – While all the evil forces have ganged up together, the pANdavas remain with the sArathi (krishNa, the charioteer) as their only support. He destroyed those who did not follow him and protected those who knew none other than him alone, by minimising his own stature for them. While the pANdavas and dhuryOdhana et al had the same relationship with emperumAn, he protected those who bowed their heads at him. mahAbhAratham udhyOga parvam “*arjunAnga gathau pAdhau kESavasya upalakshaya \| arjunasya thu krishNAyA: subhAyA: cha angagAvupau \|\|*” (I saw, krishNa’s divine feet on arjuna’s lap and arjuna’s feet on the lap of dhraupathi, the most chaste woman) – when krishNa and sathyabAmA, and arjuna and dhraupathi, were resting privately, the guards came in and informed “sanjaya has arrived”, krishNa said “let him, in; he would be rejoiced seeing this; also, he will narrate it beautifully to break the hearts of the unfavourable ones; so, allow him to come inside”. Just as the unfavourable ones cannot see such intimate moments, favourable ones cannot miss out on the joy on seeing them; this is how he remained with pANdavas.
+- *thEsam aRiya Or sAradhiyAy* – As said \[by [emperumAnAr\]]( in SrI gIthA bhAshyam “*pArtham rathinam AthmAnam cha sArathim sarvalOka sAkshikam chakAra*” (Having arjuna as the master of the chariot and himself as sArathi (charioteer)), and in periya thirumozhi 2.2.3 “*innAr thUdhan ena ninRAn*” (he stood to be identified as pANdavas’ messenger). Generally, we observe that svAthanthriyam (independence) and pArathanthriyam (dependence) are manifested in uncertain places and in private only; \[example\] the husband massages his wife’s feet in private only. Still, emperumAn placed himself at a subservient position \[to arjuna\] to be well known to the world.
+- *senRu sEnaiyai nAsam seydhittu* – AzhwAr is saying that it was not the arrows of arjuna et al which killed the enemies. As he was prayed to \[and had vowed\] not to take up arms during the battle, he killed the enemies just by riding the chariot in a skillful manner.
+- *nadandha nal vArththai aRindhumE* – Even after knowing the great message that he left this lowly earth where he was attacked with a rain of arrows and ascended to his divine abode of paramapadham where those who are eager to see him were waiting for his arrival. mahAbhAratham mausala parvam “*kruthvA bhArAvatharaNam …*” (after accomplishing the task of eliminating the burden of earth, krishNa ascended to paramapadham) – he reached the abode where dhuryOdhana et al \[impure AthmAs\] don’t exist.
 
 He did all the previous acts \[as explained in previous pAsurams\], while he was supremely independent. In narasimhAvathAram, he at least had his nails for his protection; it is not like that here; he transformed himself to be totally subservient to his followers; instead of caring for his own divine body, he accepted the arrows of the enemies; will the previously explained qualities match his simplicity explained here?
 </details>

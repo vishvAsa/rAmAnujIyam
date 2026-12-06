@@ -245,25 +245,24 @@ The Shepherdess in question acts as the mouthpiece of the Gopīs, with her remar
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) becomes amazed thinking “Among these thousand pAsurams, in comparison to other decads, what a decad this is, in which I, in the mood of a pirAtti, stopped emperumAn from going to tend the cows”
+In the end, AzhwAr becomes amazed thinking “Among these thousand pAsurams, in comparison to other decads, what a decad this is, in which I, in the mood of a pirAtti, stopped emperumAn from going to tend the cows”
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -305,62 +304,28 @@ Very generous nammAzhwAr, who is the controller of AzhwArthirunagari which has b
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *sengani vAy …* – This decad was spoken on the divine feet of
-  sarvaswAmi (lord of all) who won over the cowherd boys of his own age
-  just as he won us over with his smile which can even melt diamond.
-  “*sengani vAy*” indicates his victory over them; “*Ayar dhEvu*”
-  indicates his victory over cowherd boys of his age; SrI rAmAyaNam
-  ayOdhyA kANdam 3.29 “*pumsAm dhrushti chiththApahAriNam*” (SrI rAma’s
-  beauty will attract the eyes and mind of even men).
-- *aththiruvadi thiruvadi mEl* – On the divine feet of that supreme lord
-  of all. He manifests his lordship; he \[AzhwAr\] is also remaining in
-  servitude since he is saying “*thiruvadi mEl*“.
-- *porunal sangaNi thuRaivan* – Just as all the noble personalities will
-  reach where AzhwAr resides, on the banks of the divine thAmirabharaNi
-  river, conches will reach.
-- *mangaiyar …* – Cowherd girls who are of the same age as he, recited
-  this garland of words, being unable to bear the separation from him.
-- *thaiyal …* – Seeing that if everyone collectively spoke as in an
-  assembly, he will not hear the words, a cowherd girl who is of the
-  greatness of nappinnaip pirAtti spoke to stop him from going to tend
-  the cows, in a way that he cannot refuse. This will match the words
-  “*adichchiyOm*” (sevitor(s)), “*thozhuththaiyOm*” (inferior one(s)),
-  “*Azhum en Aruyir*” (my worthy AthmA is immersing) and “*en sol kEL*”
-  (listen to my word) in both plural and singular context.
-- *ivaiyum paththu avaRRin sArvE* – “*avai*” indicates previous decads.
-  nanjIyar mercifully explained as well as wrote in his commentary \[as
-  seen in his introduction for this pAsuram\] “This decad is recited
-  along with the other ones! \[How amazing!\]”.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *sengani vAy …* – This decad was spoken on the divine feet of sarvaswAmi (lord of all) who won over the cowherd boys of his own age just as he won us over with his smile which can even melt diamond. “*sengani vAy*” indicates his victory over them; “*Ayar dhEvu*” indicates his victory over cowherd boys of his age; SrI rAmAyaNam ayOdhyA kANdam 3.29 “*pumsAm dhrushti chiththApahAriNam*” (SrI rAma’s beauty will attract the eyes and mind of even men).
+- *aththiruvadi thiruvadi mEl* – On the divine feet of that supreme lord of all. He manifests his lordship; he \[AzhwAr\] is also remaining in servitude since he is saying “*thiruvadi mEl*“.
+- *porunal sangaNi thuRaivan* – Just as all the noble personalities will reach where AzhwAr resides, on the banks of the divine thAmirabharaNi river, conches will reach.
+- *mangaiyar …* – Cowherd girls who are of the same age as he, recited this garland of words, being unable to bear the separation from him.
+- *thaiyal …* – Seeing that if everyone collectively spoke as in an assembly, he will not hear the words, a cowherd girl who is of the greatness of nappinnaip pirAtti spoke to stop him from going to tend the cows, in a way that he cannot refuse. This will match the words “*adichchiyOm*” (sevitor(s)), “*thozhuththaiyOm*” (inferior one(s)), “*Azhum en Aruyir*” (my worthy AthmA is immersing) and “*en sol kEL*” (listen to my word) in both plural and singular context.
+- *ivaiyum paththu avaRRin sArvE* – “*avai*” indicates previous decads. nanjIyar mercifully explained as well as wrote in his commentary \[as seen in his introduction for this pAsuram\] “This decad is recited along with the other ones! \[How amazing!\]”.
 
 Alternatively,
 
-- *ivaiyum paththu avaRRin sArvE* – The result explained for the
-  previous decads will be applicable for this decad also. Another
-  explanation – “*avai*” indicates the words of the cowherd girls and
-  this decad will match those. The result of those is the result for
-  this decad also. If those words got them the result, this decad will
-  also do the same. When they said “don’t go”, as he listened to that
-  and united with them, those who learn this decad will also get to
-  unite with him permanently. pAsuram should be arranged as in “*sengani
-  vAy engaL Ayar dhEvu – avanodum pirivadhaRkirangi – mangaiyar
-  Aychchiyar Ayndha mAlai – thaiyal angavan pasu nirai mEyppozhippAn
-  uraiththana – aththiruvadi thiruvadi mEl porunal sangaNi thuRaivan –
-  vaN thenkurugUr vaN satakOpan – sol AyiraththuL – ivaiyum paththu
-  avaRRin sArvE*“.
+- *ivaiyum paththu avaRRin sArvE* – The result explained for the previous decads will be applicable for this decad also. Another explanation – “*avai*” indicates the words of the cowherd girls and this decad will match those. The result of those is the result for this decad also. If those words got them the result, this decad will also do the same. When they said “don’t go”, as he listened to that and united with them, those who learn this decad will also get to unite with him permanently. pAsuram should be arranged as in “*sengani vAy engaL Ayar dhEvu – avanodum pirivadhaRkirangi – mangaiyar Aychchiyar Ayndha mAlai – thaiyal angavan pasu nirai mEyppozhippAn uraiththana – aththiruvadi thiruvadi mEl porunal sangaNi thuRaivan – vaN thenkurugUr vaN satakOpan – sol AyiraththuL – ivaiyum paththu avaRRin sArvE*“.
 </details>
 </details>
 </details>

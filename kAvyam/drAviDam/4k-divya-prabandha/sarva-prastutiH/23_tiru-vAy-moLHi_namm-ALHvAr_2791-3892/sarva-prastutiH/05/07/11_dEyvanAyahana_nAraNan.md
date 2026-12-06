@@ -220,25 +220,24 @@ Those that enter into the spirit of these ten songs, highlighting the Lord’s b
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “those who recite this decad with intent and joy, will be always enjoyed by nithyasUris”.
+In the end, AzhwAr says “those who recite this decad with intent and joy, will be always enjoyed by nithyasUris”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -271,86 +270,54 @@ amudhu – eternally enjoyable like nectar
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-sarvESvaran who is the leader of nithyasUris, having motherly forbearance due to unconditional relationship, measures \[and accepts\] his subordinate entities so that they don’t develop ownership; [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), leader of AzhwArthirunagari which is surrounded by abundant flowers ready to be plucked, mercifully spoke on the divine feet of such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), these ten pAsurams among the thousand pAsurams, aimed at the invigorating sirIvaramangai dhivyadhESam; those who can sing this decad agreeing with its meanings, will always be eternally enjoyable like never-satisfying nectar, for the residents of paramapadham.
+sarvESvaran who is the leader of nithyasUris, having motherly forbearance due to unconditional relationship, measures \[and accepts\] his subordinate entities so that they don’t develop ownership; nammAzhwAr, leader of AzhwArthirunagari which is surrounded by abundant flowers ready to be plucked, mercifully spoke on the divine feet of such emperumAn, these ten pAsurams among the thousand pAsurams, aimed at the invigorating sirIvaramangai dhivyadhESam; those who can sing this decad agreeing with its meanings, will always be eternally enjoyable like never-satisfying nectar, for the residents of paramapadham.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
 - *dheyva nAyagan* – sarvESvaran (the supreme lord)
-- *nAraNan* – vathsalan (one who has motherly affection) who will not
-  lose his belongings.
-- *thirivikkiraman* – for those who begged him, he would fulfil their
-  desires even at the cost of destroying his own supremacy.
+- *nAraNan* – vathsalan (one who has motherly affection) who will not lose his belongings.
+- *thirivikkiraman* – for those who begged him, he would fulfil their desires even at the cost of destroying his own supremacy.
 - *adi iNai misai* – on the divine feet
-- *koy koL pUm pozhil sUzh* – garden which is always pleasant. Flowers
-  are always ready to be plucked.
-- *kurugUrch chatakOpan* – Different from [SrI bhagavath
-  gIthA](http://githa.koyil.org/). \[Recited by
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who is a
-  servitor of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
-  instead of emperumAn himself reciting – so it has greater value\]
-- *seydha Ayiram* – Though the meanings are the same as in vEdham,
-  unlike vEdham thiruvAimozhi is not authorless. vEdham is similar to
-  \[[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s\]
-  parathvam \[supreme form in paramapadham\]; ithihAsams (epics) and
-  purANams (ancient historical texts) are like
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  avathArams (incarnations); thiruvAimozhi is like his archAvathAram
-  (deity forms). It is said as “*seydha Ayiram*” (thousand pAsurams
-  which were created) – just as emperumAn became the son of dhaSarath to
-  eliminate his worry of not having a father, here vEdham became a
-  recital of [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
-  to eliminate its worry of not having an author.
-- *udan – pAda vallAr* – Those who can sing with intent. Those who can
-  contemplate on AzhwAr’s *upAyaSUnyathai* (total lack of any other
-  upAyams) and sing.
-- *vaigalum – vAnOrkku ArA amudhE* – They will remain eternally
-  enjoyable by nithyasUris. Just as the dhEvas (celestial beings) become
-  satisfied while receiving amrutham (nectar), nithyasUris would become
-  satisfied on receiving such persons. Since nithyasUris who have taste
-  towards
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  without attachment to any other means, like
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who is
-  similar to them, those who are able to recite these pAsurams in the
-  same mood will become enjoyable for nithyasUris.
+- *koy koL pUm pozhil sUzh* – garden which is always pleasant. Flowers are always ready to be plucked.
+- *kurugUrch chatakOpan* – Different from SrI bhagavath gIthA. \[Recited by AzhwAr who is a servitor of emperumAn, instead of emperumAn himself reciting – so it has greater value\]
+- *seydha Ayiram* – Though the meanings are the same as in vEdham, unlike vEdham thiruvAimozhi is not authorless. vEdham is similar to \[bhagavAn‘s\] parathvam \[supreme form in paramapadham\]; ithihAsams (epics) and purANams (ancient historical texts) are like emperumAn‘s avathArams (incarnations); thiruvAimozhi is like his archAvathAram (deity forms). It is said as “*seydha Ayiram*” (thousand pAsurams which were created) – just as emperumAn became the son of dhaSarath to eliminate his worry of not having a father, here vEdham became a recital of AzhwAr to eliminate its worry of not having an author.
+- *udan – pAda vallAr* – Those who can sing with intent. Those who can contemplate on AzhwAr’s *upAyaSUnyathai* (total lack of any other upAyams) and sing.
+- *vaigalum – vAnOrkku ArA amudhE* – They will remain eternally enjoyable by nithyasUris. Just as the dhEvas (celestial beings) become satisfied while receiving amrutham (nectar), nithyasUris would become satisfied on receiving such persons. Since nithyasUris who have taste towards bhagavAn without attachment to any other means, like AzhwAr who is similar to them, those who are able to recite these pAsurams in the same mood will become enjoyable for nithyasUris.
 
-[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thiruvadigaLE SaraNam  
-[emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) thiruvadigaLE SaraNam  
-[piLLAn](http://acharyas.koyil.org/index.php/pillan/) thiruvadigaLE SaraNam  
-[nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) thiruvadigaLE SaraNam  
-[nampiLLai](http://acharyas.koyil.org/index.php/nampillai/) thiruvadigaLE SaraNam  
-[vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/) thiruvadigaLE SaraNam  
-[periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/) thiruvadigaLE SaraNam  
-[vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/) thiruvadigaLE SaraNam  
-[jIyar](http://acharyas.koyil.org/index.php/mamunigal/) thiruvadigaLE SaraNam
+AzhwAr thiruvadigaLE SaraNam  
+emperumAnAr thiruvadigaLE SaraNam  
+piLLAn thiruvadigaLE SaraNam  
+nanjIyar thiruvadigaLE SaraNam  
+nampiLLai thiruvadigaLE SaraNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE SaraNam  
+periyavAchchAn piLLai thiruvadigaLE SaraNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam  
+jIyar thiruvadigaLE SaraNam
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Eleventh pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “those who recite this decad with intent and joy, will be always enjoyed by nithyasUris”.
+Eleventh pAsuram. AzhwAr says “those who recite this decad with intent and joy, will be always enjoyed by nithyasUris”.
 
 *dheyva nAyagan nAraNan thirivikkiraman adi iNai misai*  
 *koy koL pUm pozhil sUzh kurugUrch chatakOpan*  
 *seydha AyiraththuL ivai thaN sirIvaramangai mEya paththudan*  
 *vaigal pAda vallAr vAnOrkkAravamudhE*
 
-sarvESvaran who is the leader of nithyasUris, having motherly forbearance due to unconditional relationship, measures \[and accepts\] his subordinate entities so that they don’t develop ownership; [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), leader of AzhwArthirunagari which is surrounded by abundant flowers ready to be plucked, mercifully spoke on the divine feet of such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), these ten pAsurams among the thousand pAsurams, aimed at the invigorating sirIvaramangai dhivyadhESam; those who can sing this decad agreeing with its meanings, will always be eternally enjoyable like never-satisfying nectar, for the residents of paramapadham.
+sarvESvaran who is the leader of nithyasUris, having motherly forbearance due to unconditional relationship, measures \[and accepts\] his subordinate entities so that they don’t develop ownership; nammAzhwAr, leader of AzhwArthirunagari which is surrounded by abundant flowers ready to be plucked, mercifully spoke on the divine feet of such emperumAn, these ten pAsurams among the thousand pAsurams, aimed at the invigorating sirIvaramangai dhivyadhESam; those who can sing this decad agreeing with its meanings, will always be eternally enjoyable like never-satisfying nectar, for the residents of paramapadham.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
@@ -363,16 +330,6 @@ sarvESvaran who is the leader of nithyasUris, having motherly forbearance due to
 *वैगल् पाड वल्लार् वाऩोर्क्कारवमुदे*
 
 नित्यसूरिगळुक्कुत् तलैवऩाऩ सर्वेच्वरऩाय् इयऱ्कैयाऩ तायऩ्बैयुडैय नारायणऩाय्त् तऩ् सॊत्तै ताऩ् कॊळ्ळुम् त्रिविक्रमऩ् तिरुवडिगळिले, कॊय्दुगॊळ्ळुम्बडि मिगुदियाग इरुक्कुम् पूक्कळैयुडैय पॊऴिल्गळाले सूऴप्पट्ट तिरुनगरिक्कुत् तलैवराऩ आऴ्वार् अरुळिच्चॆय्द आयिरम् पासुरङ्गळिल् कुळिर्च्चियाऩ सिरीवरमङ्गैयै मेविय इन्दप् पत्तुप् पासुरङ्गळैयुम् अर्त्तत्तोडे उडऩ्बट्टुप् पाड वल्लवर्गळ् परमबदवासिगळुक्कु ऎप्पोदुम् आरावमुदम्बोले इऩिमैयाग इरुप्पार्गळ्।
-
-अडियेऩ् सारदि रामाऩुज तासऩ्
-
-वलैत्तळम् – 
-[https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.org/)
-
-प्रमेयम् (कुऱिक्कोळ्) – <https://koyil.org>  
-प्रमाणम् (क्रन्दङ्गळ्) – <http://granthams.koyil.org/>  
-प्रमादा (आसार्यर्गळ्) – <http://acharyas.koyil.org>  
-श्रीवैष्णवक् कल्वि वलैत्तळम् – <http://pillai.koyil.org>
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
@@ -385,18 +342,7 @@ sarvESvaran who is the leader of nithyasUris, having motherly forbearance due to
 शॆय्‌द आयरत्तुळ्ळिवै तण् शिरीवरमङ्गै मेय पत्तुडन्  
 वैगल् पाडवल्लार् वानोर्क्कारावमुदे॥***
 
-सर्वेश्वरनु ऎल्ला नित्यसूरिगळिगू नायकनादवनु. अपरिमितवाद संबंधदिंद तायियंतॆ ऎल्लरन्नू ताळिकॊंडवनु. अवन कॆळगिन वर्गदवरन्नु अळतॆ माडि स्वीकरिसुत्तानॆ. अवरु ऒडॆयतनवन्नु (नायकत्ववन्नु) तॆगॆदुकॊळ्ळदंतॆ नोडिकॊळ्ळुत्तानॆ. सुत्तलू सुमधुर हूगळिंद आवरिसल्पट्ट आऴ्वार् तिरुनगरिय नायकराद नम्माऴ्वाररु , करुणॆयिंद ऎंपॆरुमानर दिव्यपादगळल्लि ई हत्तु पासुरगळन्नु ऒट्टु मॊत्तद साविर पासुरदॊळगॆ हाडिरुत्तारॆ. ई पासुरगळु उत्तेजकवाद श्रीवरमंगै दिव्यदेशद मेलॆ हाडिरुव पासुरगळागिरुत्तवॆ. यारु ई हत्तु पासुरगळन्नु, अदर अर्थगळन्नु ऒप्पिकॊंडु हाडुत्तारो, अवरु यावागलू ऎंदिगू कडिमॆयागद अमृतदंतॆ, परमपददल्लि वासिसुववरिगॆ सतत आनंदवन्नु कॊडुत्तारॆ.  
-  
-मूल : [https://divyaprabandham.koyil.org/index.php/2020/05/thiruvaimozhi-5-7-simple/](https://divyaprabandham.koyil.org/index.php/2020/05/thiruvaimozhi-5-7-simple/)
-
-अडियेन् कुमुदवल्लि रामानुज दासि
-
-आर्कैव् माडलागिदॆ : [https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.org/)
-
-प्रमेयं (लक्ष्य) – [https://koyil.org](https://koyil.org/)  
-प्रमाणं (धर्मग्रंथगळु) – [http://granthams.koyil.org](http://granthams.koyil.org/)  
-प्रमाता (बोधकरु) – [http://acharyas.koyil.org](http://acharyas.koyil.org/)  
-श्रीवैष्णव शिक्षण/मक्कळ पोर्टल् – [http://pillai.koyil.org](https://pillai.koyil.org/)
+सर्वेश्वरनु ऎल्ला नित्यसूरिगळिगू नायकनादवनु. अपरिमितवाद संबंधदिंद तायियंतॆ ऎल्लरन्नू ताळिकॊंडवनु. अवन कॆळगिन वर्गदवरन्नु अळतॆ माडि स्वीकरिसुत्तानॆ. अवरु ऒडॆयतनवन्नु (नायकत्ववन्नु) तॆगॆदुकॊळ्ळदंतॆ नोडिकॊळ्ळुत्तानॆ. सुत्तलू सुमधुर हूगळिंद आवरिसल्पट्ट आऴ्वार् तिरुनगरिय नायकराद नम्माऴ्वाररु , करुणॆयिंद ऎंपॆरुमानर दिव्यपादगळल्लि ई हत्तु पासुरगळन्नु ऒट्टु मॊत्तद साविर पासुरदॊळगॆ हाडिरुत्तारॆ. ई पासुरगळु उत्तेजकवाद श्रीवरमंगै दिव्यदेशद मेलॆ हाडिरुव पासुरगळागिरुत्तवॆ. यारु ई हत्तु पासुरगळन्नु, अदर अर्थगळन्नु ऒप्पिकॊंडु हाडुत्तारो, अवरु यावागलू ऎंदिगू कडिमॆयागद अमृतदंतॆ, परमपददल्लि वासिसुववरिगॆ सतत आनंदवन्नु कॊडुत्तारॆ.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
@@ -408,19 +354,7 @@ sarvESvaran who is the leader of nithyasUris, having motherly forbearance due to
 शॆय्द आयिरत्तुळ्‌ इवै तण्‌ शिरीवरमंगै मेय पत्तुडन्  
 वैगल्‌ पाड वल्लार्‌ वानोर्‌क्कारावमुदे (11)
 
-नित्यसूरुल नायकुडैन सर्वेश्वरुडु, मातृ भावमुतो निरपेक्ष संबंधंतो अतडि अधीनुलनु स्वीकरिस्तारु; विरिसिन पुष्पालतो विस्तरिंचिन उन्न आळ्वार्तिरुनगरिकि नायकुडैन नम्माळ्वार् पाडिन वॆय्यि पासुरमुललो,
- शक्तिनि कलुगजेयु सिरीवरमंगै दिव्य देशान्नि उद्देशिंचि आ ऎंबॆरुमान् यॊक्क दिव्य पादालपै कृपतो ई पदि पासुरमुलनु पाडारु. ई पदिगान्नि अर्थानुसानमुलतो  पाडगलिगेवारु, नित्यानंदान्नि अनुभविस्तारु.
-
-अडियेन् श्रीदेवि रामानुजदासि
-
-मूलमु-<https://divyaprabandham.koyil.org/index.php/2020/05/thiruvaimozhi-5-7-simple/>
-
-पॊंदुपरिचिन स्थानमु – <https://divyaprabandham.koyil.org/>
-
-प्रमेयमु (गम्यमु) – [https://koyil.org](https://koyil.org/)  
-प्रमाणमु (प्रमाण ग्रंथमुलु) – <http://granthams.koyil.org>  
-प्रमात (आचार्युलु) – <http://acharyas.koyil.org>  
-श्रीवैष्णव विद्य / पिल्लल कोसं – [http://pillai.koyil.org](https://pillai.koyil.org/)
+नित्यसूरुल नायकुडैन सर्वेश्वरुडु, मातृ भावमुतो निरपेक्ष संबंधंतो अतडि अधीनुलनु स्वीकरिस्तारु; विरिसिन पुष्पालतो विस्तरिंचिन उन्न आळ्वार्तिरुनगरिकि नायकुडैन नम्माळ्वार् पाडिन वॆय्यि पासुरमुललो, शक्तिनि कलुगजेयु सिरीवरमंगै दिव्य देशान्नि उद्देशिंचि आ ऎंबॆरुमान् यॊक्क दिव्य पादालपै कृपतो ई पदि पासुरमुलनु पाडारु. ई पदिगान्नि अर्थानुसानमुलतो  पाडगलिगेवारु, नित्यानंदान्नि अनुभविस्तारु.
 </details>
 </details>
 </details>

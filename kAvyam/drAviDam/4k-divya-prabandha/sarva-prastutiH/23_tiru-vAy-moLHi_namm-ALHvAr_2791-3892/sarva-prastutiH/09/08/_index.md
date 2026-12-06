@@ -59,59 +59,46 @@ In the last decad, the Saint despatched several messengers to the Lord at Tirum�
 
 <details><summary>तोताद्रि-सारथिः (en)</summary>
 
-[Previous decad](https://divyaprabandham.koyil.org/index.php/2019/08/thiruvaimozhi-9-7-enganal/)
+Previous decad
 
-**Highlights from **[thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)**‘s introduction**
+**Highlights from **thirukkurukaippirAn piLLAn**‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+See nampiLLai’s introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+See nampiLLai’s introduction.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-In the eighth decad, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) desired to attain [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) through a gataka (messenger) in this manner, out of his great urge in attainment of the goal, saw emperumAn revealing his merciful presence in thirunAvAy as paripUrNan (one who is complete) and highlighted the following aspects of his:
+In the eighth decad, AzhwAr desired to attain emperumAn through a gataka (messenger) in this manner, out of his great urge in attainment of the goal, saw emperumAn revealing his merciful presence in thirunAvAy as paripUrNan (one who is complete) and highlighted the following aspects of his:
 
-1.  his presence in divine abodes to eliminate the hurdles in
-    experiencing him 2.  his glorious enjoyability 3.  his distinguished relationship 4.  his being the target of eternal service 5.  his completeness in having divine consorts, associates,
-    paraphernalia etc 6.  his obedience towards his devotees 7.  his completeness in being the lord, protector et al 8.  his bestowing the knowledge to enjoy him 9.  his incomprehensible lordship over all 10. his being with a very pleasant form
+1.  his presence in divine abodes to eliminate the hurdles in experiencing him 2.  his glorious enjoyability 3.  his distinguished relationship 4.  his being the target of eternal service 5.  his completeness in having divine consorts, associates, paraphernalia etc 6.  his obedience towards his devotees 7.  his completeness in being the lord, protector et al 8.  his bestowing the knowledge to enjoy him 9.  his incomprehensible lordship over all 10. his being with a very pleasant form
 
 Meditating upon these, [AzhwAr](https://srivaishnavagranthamstamil.wordpress.com/2019/08/14/anthimopaya-nishtai-18/) contemplates in his mind in many ways thinking “There will be a day when I reach the merciful abode of such sarvESvaran”.*  *
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+**Highlights from nampiLLai‘s introduction**
 
-After thiruvadi (hanuman) went and worshipped sIthAp pirAtti and before he returned to perumAL, pirAtti had many desires; in this decad, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) talks about his desires similar to those of pirAtti, before his messenger reaches [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and brings him. AzhwAr became distressed since he had informed emperumAn of his sorrow and yet emperumAn did not arrive immediately; due to sending messenger, meditating upon his qualities and clarity in mind, he firmly believed “He will certainly come and accept me and take me to thirunAvAy which is a well-settled abode”; but since he did not reach there immediately, he became anxious and desired in many ways thinking “Can I enter there? When will I enter there? Will I able to see him to the full satisfaction of my eyes and serve him after reaching there?”
+After thiruvadi (hanuman) went and worshipped sIthAp pirAtti and before he returned to perumAL, pirAtti had many desires; in this decad, AzhwAr talks about his desires similar to those of pirAtti, before his messenger reaches emperumAn and brings him. AzhwAr became distressed since he had informed emperumAn of his sorrow and yet emperumAn did not arrive immediately; due to sending messenger, meditating upon his qualities and clarity in mind, he firmly believed “He will certainly come and accept me and take me to thirunAvAy which is a well-settled abode”; but since he did not reach there immediately, he became anxious and desired in many ways thinking “Can I enter there? When will I enter there? Will I able to see him to the full satisfaction of my eyes and serve him after reaching there?”
 
-For those who firmly believe in “ISvara is both upAya (means) and upEya (goal)”, when their taste in the goal reaches its peak, until they reach the goal, they will keep contemplating these desires. This contemplation of the desires cannot be avoided for him \[AthmA\], will be pleasant and will match his svarUpam (true nature). [periya mudhaliyAr (ALavandhAr)](http://acharyas.koyil.org/index.php/alavandhar/) would constantly recite this decad due to the urge in attaining the goal; hence this decad is known as “*periya mudhaliyAr thiruvAimozhi*“. Alternatively, there are some who say “[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thought that the messengers who were sent there did not return and hence he himself sets out to go to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s divine abode”.
+For those who firmly believe in “ISvara is both upAya (means) and upEya (goal)”, when their taste in the goal reaches its peak, until they reach the goal, they will keep contemplating these desires. This contemplation of the desires cannot be avoided for him \[AthmA\], will be pleasant and will match his svarUpam (true nature). periya mudhaliyAr (ALavandhAr) would constantly recite this decad due to the urge in attaining the goal; hence this decad is known as “*periya mudhaliyAr thiruvAimozhi*“. Alternatively, there are some who say “AzhwAr thought that the messengers who were sent there did not return and hence he himself sets out to go to emperumAn‘s divine abode”.
 
 Each pAsuram is discussed subsequently.
 
-- [pAsuram
-  1](https://divyaprabandham.koyil.org/index.php/2019/08/thiruvaimozhi-9-8-1-arukkum-vinai/)
-- [pAsuram
-  2](https://divyaprabandham.koyil.org/index.php/2019/08/thiruvaimozhi-9-8-2-kodiyer-idai/)
-- [pAsuram
-  3](https://divyaprabandham.koyil.org/index.php/2019/08/thiruvaimozhi-9-8-3-evaikol-anuga/)
-- [pAsuram
-  4](https://divyaprabandham.koyil.org/index.php/2019/08/thiruvaimozhi-9-8-4-nalel-ariyen/)
-- [pAsuram
-  5](https://divyaprabandham.koyil.org/index.php/2019/08/thiruvaimozhi-9-8-5-manalan/)
-- [pAsuram
-  6](https://divyaprabandham.koyil.org/index.php/2019/09/thiruvaimozhi-9-8-6-kande-kalikkinradhu/)
-- [pAsuram
-  7](https://divyaprabandham.koyil.org/index.php/2019/09/thiruvaimozhi-9-8-7-kovagiya-mavaliyai/)
-- [pAsuram
-  8](https://divyaprabandham.koyil.org/index.php/2019/09/thiruvaimozhi-9-8-8-aruladhozhivay/)
-- [pAsuram
-  9](https://divyaprabandham.koyil.org/index.php/2019/09/thiruvaimozhi-9-8-9-dhevar-munivarkku/)
-- [pAsuram
-  10](https://divyaprabandham.koyil.org/index.php/2019/09/thiruvaimozhi-9-8-10-andho-anugapperunal/)
-- [pAsuram
-  11](https://divyaprabandham.koyil.org/index.php/2019/09/thiruvaimozhi-9-8-11-vannam-manimada/)
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 </details>

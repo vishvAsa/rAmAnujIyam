@@ -162,25 +162,24 @@ And You also pervade them all, in and out, oh, what a power!
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the eighth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “How amazing that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) creates all the universes, pervades inside and outside and controls everything, and yet he is difficult to comprehend!”
+In the eighth pAsuram, AzhwAr says “How amazing that emperumAn creates all the universes, pervades inside and outside and controls everything, and yet he is difficult to comprehend!”
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -219,40 +218,24 @@ Note: kruthaka \[The bottom seven layers of the universe – athala to pAthAla a
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *enna …* – Oh krishNa who has enslaved me! What \[amazing\] activities
-  are you having!
-- *innadhOr …* – You remain as the cause for everything, and cannot be
-  estimated to be of particular nature, even by the most intelligent
-  persons; as said in “*brahmApi na vEththi alpam prayathnatha:*” (Even
-  brahmA  does not know a little bit about sarvESvaran even after trying
-  hard).
-- *munniya mU ulagum avaiyAy* – Being the controller for the three
-  worlds which are continuously existing since time immemorial \[and
-  being ancient due to that\].  The term ‘three worlds’ would refer to
-  three types of chEthanas \[badhdha (bound), muktha (liberated), nithya
-  (eternally free)\] or three types of worlds \[kruthaka, akruthaka and
-  kruthAkruthaka\].
-- *avaRRaip padaiththu* – When it is in the context of wealth
-  \[worlds\], it means creating them; when it is in the context of
-  chEthanas, it means bestowing them knowledge.
-- *pinnum uLLAy puRaththAy* – Oh one who pervades as said in nArAyaNa
-  sUktham “*anthar bahiScha*” (pervading inside and outside).
-- *ivai enna iyaRkaigaLE* – You have them as your sport, and for us they
-  remain amazing.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *enna …* – Oh krishNa who has enslaved me! What \[amazing\] activities are you having!
+- *innadhOr …* – You remain as the cause for everything, and cannot be estimated to be of particular nature, even by the most intelligent persons; as said in “*brahmApi na vEththi alpam prayathnatha:*” (Even brahmA  does not know a little bit about sarvESvaran even after trying hard).
+- *munniya mU ulagum avaiyAy* – Being the controller for the three worlds which are continuously existing since time immemorial \[and being ancient due to that\].  The term ‘three worlds’ would refer to three types of chEthanas \[badhdha (bound), muktha (liberated), nithya (eternally free)\] or three types of worlds \[kruthaka, akruthaka and kruthAkruthaka\].
+- *avaRRaip padaiththu* – When it is in the context of wealth \[worlds\], it means creating them; when it is in the context of chEthanas, it means bestowing them knowledge.
+- *pinnum uLLAy puRaththAy* – Oh one who pervades as said in nArAyaNa sUktham “*anthar bahiScha*” (pervading inside and outside).
+- *ivai enna iyaRkaigaLE* – You have them as your sport, and for us they remain amazing.
 </details>
 </details>
 </details>

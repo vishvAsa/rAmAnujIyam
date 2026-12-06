@@ -230,25 +230,24 @@ The whole lot like the fire well ablaze!
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In fourth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thinking about abundance of wealth being the cause for disaster, and the craziness of the people of this world desiring for that, says “you should accept me in your lotus feet where there is no scope for meditating upon such sufferings”.
+In fourth pAsuram, AzhwAr thinking about abundance of wealth being the cause for disaster, and the craziness of the people of this world desiring for that, says “you should accept me in your lotus feet where there is no scope for meditating upon such sufferings”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You should manifest your magnanimity and accept me just as you manifested your beautiful form so that I don’t have to see the worldly activities of people being attached to this wealth which is temporary”.
+Subsequently, AzhwAr says “You should manifest your magnanimity and accept me just as you manifested your beautiful form so that I don’t have to see the worldly activities of people being attached to this wealth which is temporary”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -280,76 +279,28 @@ Great wealth which is rising and visible in an appealing manner, saying “pursu
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *koL enRu* … – Though one does not desire for the unsurpassed wealth,
-  it will rise like a pot/container which is used in farming to fetch
-  water.
-  - *neruppAga* – to destroy without any trace; also explained as – that
-    which causes destruction of the self. Why is it that wealth leads to
-    destruction? Hearing that “one is living a wealthy life”, others
-    would like to finish him out of jealousy.  Though wealth leads to
-    destruction, since others force him to pursue wealth, being covered
-    with ignorance, out of greed, one will pursue wealth which was
-    deemed to cause destruction previously. Again one pursues wealth due
-    to being covered with ignorance.  Alternative explanation – here the
-    mind is explained as the instigator to pursue wealth; another
-    explanation – the strength of the wealth is such that, though one
-    knows that it leads to destruction, the heart, being covered with
-    ignorance, will instigate him to pursue the wealth. mahAbhAratham
-    Salya parvam “*hathE bhIshmathE dhrONE hathE karNE mahArathE
-    ASAbalavathI rAjan SalyOjyEshyathi pANdavAn*” (Even after the death
-    of great warriors like bhIshma, dhrONa and karNa, dhuryOdhana, out
-    of greed, thought, he can defeat pANdavas using the help of Salya).
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *koL enRu* … – Though one does not desire for the unsurpassed wealth, it will rise like a pot/container which is used in farming to fetch water.
+  - *neruppAga* – to destroy without any trace; also explained as – that which causes destruction of the self. Why is it that wealth leads to destruction? Hearing that “one is living a wealthy life”, others would like to finish him out of jealousy.  Though wealth leads to destruction, since others force him to pursue wealth, being covered with ignorance, out of greed, one will pursue wealth which was deemed to cause destruction previously. Again one pursues wealth due to being covered with ignorance.  Alternative explanation – here the mind is explained as the instigator to pursue wealth; another explanation – the strength of the wealth is such that, though one knows that it leads to destruction, the heart, being covered with ignorance, will instigate him to pursue the wealth. mahAbhAratham Salya parvam “*hathE bhIshmathE dhrONE hathE karNE mahArathE ASAbalavathI rAjan SalyOjyEshyathi pANdavAn*” (Even after the death of great warriors like bhIshma, dhrONa and karNa, dhuryOdhana, out of greed, thought, he can defeat pANdavas using the help of Salya).
 - *ivai enna ulagiyaRkai* – How sad are these worldly incidents!
-- *vaLLalE* – Oh the magnanimous one who impressed upon my heart that
-  the worldly wealth would lead to destruction!
-- *maNivaNNA* – You magnanimously gave the abode (your divine form)
-  which resembles a priceless gem. sAdhanAnushtAnam (practicing of other
-  means) will not lead to extra benefits \[such as getting instructions
-  from AchArya etc. Only
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  magnanimity will bestow those\]. Alternative explanation – censuring
-  the desire for worldly wealth,
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
-  relaxed his shawl (outer covering), revealed his divine beauty \[to
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)\].
-- *una kazhal* … – Is it sufficient to bestow knowledge? Don’t you also
-  bestow the ultimate goal? Is it sufficient to bestow “[*mayarvaRa
-  madhinalam*](https://divyaprabandham.koyil.org/index.php/2015/03/thiruvaimozhi-1-1-1-uyarvara-uyarnalam/)”
-  (bestowing faultless knowledge, devotion)?  Should you also not make
-  me “[*thuyaraRu sudaradi
-  thozhudhezha*](https://divyaprabandham.koyil.org/index.php/2015/03/thiruvaimozhi-1-1-1-uyarvara-uyarnalam/)”
-  (bow down at the radiant feet which removes the sufferings, and rise)?
-  When you create hunger, should you also not feed me sufficiently?
-- *vaLLal seydhu* – Showing your magnanimity to reach your divine feet.
-  Pursuing the
-  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  ([AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)) thinking
-  “let him get this ultimate goal”.
-- *adiyEnai* – Me who is praying to retain your own belonging \[at your
-  divine feet\].
-- *undharuLAl* – As you blessed me to acquire faultless knowledge and
-  devotion, you should also bless me to attain the benefit.
-- *vAngAyE* – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
-  says “*vAngAy*” considering himself to be a insentient entity \[which
-  cannot do anything on its own\]. This is because – even if one
-  acquires up to paramabhakthi, looking at the greatness of the benefit,
-  it appears that everything was acquired by
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  mercy only.
+- *vaLLalE* – Oh the magnanimous one who impressed upon my heart that the worldly wealth would lead to destruction!
+- *maNivaNNA* – You magnanimously gave the abode (your divine form) which resembles a priceless gem. sAdhanAnushtAnam (practicing of other means) will not lead to extra benefits \[such as getting instructions from AchArya etc. Only emperumAn‘s magnanimity will bestow those\]. Alternative explanation – censuring the desire for worldly wealth, emperumAn, relaxed his shawl (outer covering), revealed his divine beauty \[to AzhwAr\].
+- *una kazhal* … – Is it sufficient to bestow knowledge? Don’t you also bestow the ultimate goal? Is it sufficient to bestow “*mayarvaRa madhinalam*” (bestowing faultless knowledge, devotion)?  Should you also not make me “*thuyaraRu sudaradi thozhudhezha*” (bow down at the radiant feet which removes the sufferings, and rise)? When you create hunger, should you also not feed me sufficiently?
+- *vaLLal seydhu* – Showing your magnanimity to reach your divine feet. Pursuing the AthmA (AzhwAr) thinking “let him get this ultimate goal”.
+- *adiyEnai* – Me who is praying to retain your own belonging \[at your divine feet\].
+- *undharuLAl* – As you blessed me to acquire faultless knowledge and devotion, you should also bless me to attain the benefit.
+- *vAngAyE* – AzhwAr says “*vAngAy*” considering himself to be a insentient entity \[which cannot do anything on its own\]. This is because – even if one acquires up to paramabhakthi, looking at the greatness of the benefit, it appears that everything was acquired by emperumAn‘s mercy only.
 </details>
 </details>
 </details>

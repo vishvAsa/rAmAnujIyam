@@ -183,25 +183,24 @@ When His grace unto me is so dear?
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fifth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “My friends who are supposed to be my companions even when my heart fails me, are suffering ahead of me on seeing my suffering in separation from [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/); it has become difficult to get his mercy; I don’t find any means to sustain myself!”
+In the fifth pAsuram, parAnguSa nAyaki says “My friends who are supposed to be my companions even when my heart fails me, are suffering ahead of me on seeing my suffering in separation from emperumAn; it has become difficult to get his mercy; I don’t find any means to sustain myself!”
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -255,54 +254,25 @@ Our heart is not being a companion; the evening time when the cows come through 
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *yAm …* – As I considered my heart to be mine, it ceased to be my
-  companion. The evening time has arrived for the cows to return; if the
-  heart is also not being a companion, should the evening not delay its
-  arrival a little bit?
-- *yAmudai …* – He is not feeling in his heart that my heart is not my
-  companion anymore and that the evening has come; just as all the
-  nature of all the entities have changed \[heart not being my
-  companion, his flute’s sweet sound is piercing me\], he who is
-  soft-hearted has also become hard-hearted. Should he who is closer to
-  me than my heart, not have his heart melting for me? If the one who
-  turned a stone to a woman \[ahalyA was relieved from curse by SrI
-  rAma\] has become hard-hearted, who can soften his heart!
-- *avan …* – His flute’s sweet sound, does not let me withdraw thinking
-  that he is hard-hearted now. He plays his flute as if saying “I was
-  away from you throughout the day; I have delayed my arrival now; I
-  cannot bear it; being subservient \[to my parents etc to perform my
-  duty\], I have lost”. It was saying “don’t withdraw yourself thinking
-  that his heart is like stone; it is really like water”; with these
-  words, his flute’s sweet music is piercing me.
-- *yAmudai …* – As the heart is not being a companion, and he is also
-  not helping, the friends who are my companions saw my suffering and
-  they started suffering before me saying “she needs him”.
-- *thuNai ennum* – Your being friends to me is like an insect named
-  mAmbazhauNNi (mango-eater) \[which is unrelated to mango\]. As they
-  remain as said in SrI rAmAyaNam kishkindhA kaNdam 5.17 “*Ekam dhu:kham
-  sukanchanau*” (we share joy and sorrow), they are suffering since they
-  cannot bear her suffering. Their relationship with him is through her
-  only.
-- *yAmudai Ar uyir kAkkum ARu en* – In this loneliness \[without anyone
-  else\], what is the means to sustain my self? If it is someone else’s
-  \[[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s\]
-  life, we can save it.
-- *avanudai aruL peRum pOdhu aridhE* – It is difficult to get his mercy.
-  If we get that, we can protect our own life as well.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *yAm …* – As I considered my heart to be mine, it ceased to be my companion. The evening time has arrived for the cows to return; if the heart is also not being a companion, should the evening not delay its arrival a little bit?
+- *yAmudai …* – He is not feeling in his heart that my heart is not my companion anymore and that the evening has come; just as all the nature of all the entities have changed \[heart not being my companion, his flute’s sweet sound is piercing me\], he who is soft-hearted has also become hard-hearted. Should he who is closer to me than my heart, not have his heart melting for me? If the one who turned a stone to a woman \[ahalyA was relieved from curse by SrI rAma\] has become hard-hearted, who can soften his heart!
+- *avan …* – His flute’s sweet sound, does not let me withdraw thinking that he is hard-hearted now. He plays his flute as if saying “I was away from you throughout the day; I have delayed my arrival now; I cannot bear it; being subservient \[to my parents etc to perform my duty\], I have lost”. It was saying “don’t withdraw yourself thinking that his heart is like stone; it is really like water”; with these words, his flute’s sweet music is piercing me.
+- *yAmudai …* – As the heart is not being a companion, and he is also not helping, the friends who are my companions saw my suffering and they started suffering before me saying “she needs him”.
+- *thuNai ennum* – Your being friends to me is like an insect named mAmbazhauNNi (mango-eater) \[which is unrelated to mango\]. As they remain as said in SrI rAmAyaNam kishkindhA kaNdam 5.17 “*Ekam dhu:kham sukanchanau*” (we share joy and sorrow), they are suffering since they cannot bear her suffering. Their relationship with him is through her only.
+- *yAmudai Ar uyir kAkkum ARu en* – In this loneliness \[without anyone else\], what is the means to sustain my self? If it is someone else’s \[emperumAn‘s\] life, we can save it.
+- *avanudai aruL peRum pOdhu aridhE* – It is difficult to get his mercy. If we get that, we can protect our own life as well.
 </details>
 </details>
 </details>

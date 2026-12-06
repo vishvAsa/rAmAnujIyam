@@ -251,25 +251,24 @@ This daughter of mine is in extreme distress. Earlier, she resembled the hardene
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the third pAsuram – [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother is saying helplessly “My daughter desired you thinking about the acts you did towards King SrI janaka’s divine daughter and is suffering due to that; still you are not helping her; what can I do?”
+In the third pAsuram – parAnkuSa nAyaki‘s mother is saying helplessly “My daughter desired you thinking about the acts you did towards King SrI janaka’s divine daughter and is suffering due to that; still you are not helping her; what can I do?”
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says “You who destroyed rAvaNa and lankA for sIthA pirAtti are not helping my daughter; what can be done?”.
+Subsequently, parAnkuSa nAyaki‘s mother says “You who destroyed rAvaNa and lankA for sIthA pirAtti are not helping my daughter; what can be done?”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Third pAsuram – [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says “Today, you have decided not to show your mercy to my daughter; but why did you spend sleepless nights, crossed over the sea and do such acts (like destroying lankA etc) then (as [SrI rAma](http://acharyas.koyil.org/index.php/sriman-narayanan/))?”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Third pAsuram – parAnkuSa nAyaki‘s mother says “Today, you have decided not to show your mercy to my daughter; but why did you spend sleepless nights, crossed over the sea and do such acts (like destroying lankA etc) then (as SrI rAma)?”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -296,50 +295,23 @@ Having a heart filled with sorrow, she lost her chastity and shyness (after unit
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *irakkam* … – irakkam means melting of heart, attachment, friendship;
-  having a weak heart, she melted like firm/soft wax in contact with
-  fire. piLLai thirunaRaiyUr araiyar explains Firm wax as an adjective
-  to her heart and soft wax as an adjective to her.
-  [bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/)
-  explains both firm and soft wax as adjectives to her since her heart
-  is in her control also. As said in SrI rAmAyaNam bAla kANdam 1.18
-  “*vishNunA sadhruSO vIryE…*” (He is like
-  [vishNu](http://acharyas.koyil.org/index.php/sriman-narayanan/) in
-  valour, like moon to be a treat to the eyes – Each aspect of SrI rAma
-  has one example), there can be many examples for her situation (this
-  is explanation for bhattar’s view). Wax will disappear when placed in
-  fire; it will become hard when taken away from fire and will melt when
-  in proximity of fire. She can neither die (and be relieved) nor can
-  sustain herself – you are torturing her like this – this is her state.
-- *irakkam ezhIr* – Are we asking you to also melt like her? You are not
-  even showing mercy towards those who are suffering. She is with a
-  suffering heart; your compassion is not manifesting; if you are not
-  showing mercy, at least give her a heart like yours (which does not
-  have any attachment).
-- *idhaRku en seygEn* – Can there be any means other than your mercy for
-  this goal?
-- *en seygEn* – Can I make you show mercy to her? Can I make her not
-  long for you?
-- *arakkan ilangai seRRirukkE* – If you don’t have mercy, why did you
-  perform an act which developed her attachment towards you? She became
-  attached to you thinking “Would one who helped his beloved, not help
-  me too?” She misunderstood your act (as if it were your genuine help
-  to a dear one) like someone misunderstanding the marks of a worm to be
-  writing and thus became very agonised.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *irakkam* … – irakkam means melting of heart, attachment, friendship; having a weak heart, she melted like firm/soft wax in contact with fire. piLLai thirunaRaiyUr araiyar explains Firm wax as an adjective to her heart and soft wax as an adjective to her. bhattar explains both firm and soft wax as adjectives to her since her heart is in her control also. As said in SrI rAmAyaNam bAla kANdam 1.18 “*vishNunA sadhruSO vIryE…*” (He is like vishNu in valour, like moon to be a treat to the eyes – Each aspect of SrI rAma has one example), there can be many examples for her situation (this is explanation for bhattar’s view). Wax will disappear when placed in fire; it will become hard when taken away from fire and will melt when in proximity of fire. She can neither die (and be relieved) nor can sustain herself – you are torturing her like this – this is her state.
+- *irakkam ezhIr* – Are we asking you to also melt like her? You are not even showing mercy towards those who are suffering. She is with a suffering heart; your compassion is not manifesting; if you are not showing mercy, at least give her a heart like yours (which does not have any attachment).
+- *idhaRku en seygEn* – Can there be any means other than your mercy for this goal?
+- *en seygEn* – Can I make you show mercy to her? Can I make her not long for you?
+- *arakkan ilangai seRRirukkE* – If you don’t have mercy, why did you perform an act which developed her attachment towards you? She became attached to you thinking “Would one who helped his beloved, not help me too?” She misunderstood your act (as if it were your genuine help to a dear one) like someone misunderstanding the marks of a worm to be writing and thus became very agonised.
 </details>
 </details>
 </details>

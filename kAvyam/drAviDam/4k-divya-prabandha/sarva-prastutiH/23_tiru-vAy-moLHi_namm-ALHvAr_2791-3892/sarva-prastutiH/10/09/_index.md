@@ -69,55 +69,43 @@ The sweet music and the fanfare of trumpets etc., from the land of the Kinnaras,
 
 <details><summary>तोताद्रि-सारथिः (en)</summary>
 
-**Highlights from **[thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)**‘s introduction**
+**Highlights from **thirukkurukaippirAn piLLAn**‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+See nampiLLai’s introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+See nampiLLai’s introduction.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
 In the ninth decad, AzhwAr mercifully explained how he was in the state of parabhakthi which is in the form of great desire to enjoy bhagavath vishayam, up to the end of previous decad; for such AzhwAr who is engaged in such experience, sarvESvaran thought “let us instill great desire in him to experience the full enjoyment” and thought to grant him the vision of travelling through archirAdhi mArgam (the path which leads to paramapadham) and attaining the ultimate goal and to make it part of his paragyAnam \[which is the state of having clear internal vision of bhagavAn as if seeing with external eyes\]. AzhwAr highlights the following aspects of such sarvESvaran:
 
-1.  his completeness in auspicious qualities which are enjoyable 2.  his natural lordship 3.  his ability to make us exist fully for him 4.  his completeness in enjoyability 5.  his being the lord of SrI mahAlakshmi which is the cause for such
-    enjoyability 6.  his symbols which show his lordship 7.  his being greater than all due to reclining on \[milky\] ocean etc 8.  his easy approachability for his devotees 9.  his residing in paramapadham 10. his welcoming in paramapadham
+1.  his completeness in auspicious qualities which are enjoyable 2.  his natural lordship 3.  his ability to make us exist fully for him 4.  his completeness in enjoyability 5.  his being the lord of SrI mahAlakshmi which is the cause for such enjoyability 6.  his symbols which show his lordship 7.  his being greater than all due to reclining on \[milky\] ocean etc 8.  his easy approachability for his devotees 9.  his residing in paramapadham 10. his welcoming in paramapadham
 
 Such sarvESvaran grants the vision of archirAdhi mArgam which is the path taken by bhAgavathas who are liberated, the welcoming/guidance of AdhivAhikas who are present there, the reaching of the special abode named paramapadham and becoming part of the assembly of nithyasUris. Becoming greatly blissful, AzhwAr mercifully explains such vision of how a bhAgavatha who is liberated, is welcomed in paramapadham.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+**Highlights from nampiLLai‘s introduction**
 
 AzhwAr acquired parabhakthi which occurs in paramayOgis (great sages) and experienced the various aspects of such parabhakthi until the end of previous decad; now, as he realised that there is nothing left for him to enjoy here, he desired “let us ascend to paramapadham”; ISvara who is more eager than AzhwAr himself, to carry AzhwAr to paramapadham quickly, to cause great thirst in AzhwAr to match the enjoyment which is present in paramapadham, granted the vision of of his true nature, forms, qualities and wealth in a shining manner as if AzhwAr is seeing them with his external eyes. That is – archirAdhi mArgam which is well-known in vEdhAnthams, how emperumAn himself grants his presence to eliminate the sorrows at the time of AzhwAr shedding his body, the welcoming of the personalities who are present en route to paramapadham, the paramapadham which is reached by travelling through that route, how the nithyasUris would come and welcome AzhwAr, how the divine consorts along with their lord SrIvaikuNtanAthan come forward and welcome AzhwAr, the manner in which emperumAn is mercifully seated along with his divine consorts, to be worshipped by the nithyasUris and how AzhwAr joyfully remains without any worries amidst the nithyasUris who are the ultimate goal, are all mercifully revealed to AzhwAr; AzhwAr becomes pleased, and is mercifully explaining through anyApadhESam (speaking generally as the journey of an AthmA who is being liberated). AzhwAr speaks about this great favour done to self by emperumAn as if it was done to all vaishNavas (devotees) – that is what is termed as anyApadhEsam; the purpose of this is to make those who remain in this material realm think “We will also certainly attain the same result as AzhwAr”.
 
 Each pAsuram is discussed subsequently.
 
-- [pAsuram
-  1](https://divyaprabandham.koyil.org/index.php/2020/03/thiruvaimozhi-10-9-1-suzh-visumbani/)
-- [pAsuram
-  2](https://divyaprabandham.koyil.org/index.php/2020/03/thiruvaimozhi-10-9-2-naranan-thamarai/)
-- [pAsuram
-  3](https://divyaprabandham.koyil.org/index.php/2020/03/thiruvaimozhi-10-9-3-thozhudhanar-ulagargal/)
-- [pAsuram
-  4](https://divyaprabandham.koyil.org/index.php/2020/03/thiruvaimozhi-10-9-4-edhir-edhir/)
-- [pAsuram
-  5](https://divyaprabandham.koyil.org/index.php/2020/03/thiruvaimozhi-10-9-5-madhvan-thamar/)
-- [pAsuram
-  6](https://divyaprabandham.koyil.org/index.php/2020/03/thiruvaimozhi-10-9-6-velviyul-maduththalum/)
-- [pAsuram
-  7](https://divyaprabandham.koyil.org/index.php/2020/03/thiruvaimozhi-10-9-7-madandhaiyar-vazhththalum/)
-- [pAsuram
-  8](https://divyaprabandham.koyil.org/index.php/2020/03/thiruvaimozhi-10-9-8-kudi-adiyar/)
-- [pAsuram
-  9](https://divyaprabandham.koyil.org/index.php/2020/03/thiruvaimozhi-10-9-9-vaigundham-pugudhalum/)
-- [pAsuram
-  10](https://divyaprabandham.koyil.org/index.php/2020/03/thiruvaimozhi-10-9-10-vidhi-vagai/)
-- [pAsuram
-  11](https://divyaprabandham.koyil.org/index.php/2020/03/thiruvaimozhi-10-9-11-vandhavar-edhir-kolla/)
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
@@ -142,8 +130,7 @@ AzhwAr desires to reach paramapadham quickly and emperumAn desires to carry Azhw
 
 श्रीः  श्रीमते शठकोपाय नमः  श्रीमते रामानुजाय नमः  श्रीमत् वरवरमुनये नमः
 
-आळ्वारु त्वरगा परमपदमु चेरुकोवालनि कोरुकुंटुन्नारु, भगवानुडु  आळ्वारुनि अंतकंटे त्वरगा परमपदानिकि तीसुकु वॆळ्लालनि आशिस्तुन्नाडु. कानी दीनिकि मुंदु, परमपदमु चेरुकोवालने आळ्वारु कोरिकनु मरिंत पॆंचालनि भगवानुडु वारिकि वेदांतमुलो विवरिंचबडिन अर्चरादि गतिनि (परमपदानिकि वॆळ्ळे दारि) चूपिस्तारु. अर्चरादि मार्गान्नि आळ्वारु दर्शिंचि तृप्ति चॆंदि, श्रीवैष्णवालंदरू ई गॊप्प घनतनु पॊंदुतारु अन्न विश्वासमु कलिगिंचडानिकि,  श्रीवैष्णवुलु ई अर्चरादि मार्गमुलो प्रयाणिंचि ऎला 
-नित्यसूरुलतो (परमपद नित्य निवासितुलु) एकं अवुतारो ई पदिगमुलो आळ्वारु विवरिस्तुन्नारु.
+आळ्वारु त्वरगा परमपदमु चेरुकोवालनि कोरुकुंटुन्नारु, भगवानुडु  आळ्वारुनि अंतकंटे त्वरगा परमपदानिकि तीसुकु वॆळ्लालनि आशिस्तुन्नाडु. कानी दीनिकि मुंदु, परमपदमु चेरुकोवालने आळ्वारु कोरिकनु मरिंत पॆंचालनि भगवानुडु वारिकि वेदांतमुलो विवरिंचबडिन अर्चरादि गतिनि (परमपदानिकि वॆळ्ळे दारि) चूपिस्तारु. अर्चरादि मार्गान्नि आळ्वारु दर्शिंचि तृप्ति चॆंदि, श्रीवैष्णवालंदरू ई गॊप्प घनतनु पॊंदुतारु अन्न विश्वासमु कलिगिंचडानिकि,  श्रीवैष्णवुलु ई अर्चरादि मार्गमुलो प्रयाणिंचि ऎला नित्यसूरुलतो (परमपद नित्य निवासितुलु) एकं अवुतारो ई पदिगमुलो आळ्वारु विवरिस्तुन्नारु.
 </details>
 </details>
 </details>

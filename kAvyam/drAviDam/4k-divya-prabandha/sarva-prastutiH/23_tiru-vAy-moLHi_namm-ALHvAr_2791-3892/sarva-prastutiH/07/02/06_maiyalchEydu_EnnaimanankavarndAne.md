@@ -198,25 +198,24 @@ The mother says unto Lord Raṅganāthā;
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the sixth pAsuram, [parAnguSa nAyaki’s](http://acharyas.koyil.org/index.php/nammazhwar/) mother says “She is suffering like this and you are not eliminating her suffering; the reason for this  is my karma (virtues/vices)”.
+In the sixth pAsuram, parAnguSa nAyaki’s mother says “She is suffering like this and you are not eliminating her suffering; the reason for this  is my karma (virtues/vices)”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently,  [parAnguSa nAyaki’s](http://acharyas.koyil.org/index.php/nammazhwar/) mother says “You who are having the necessary weapons to protect your devotees still made my daughter suffer, should tell me what should I do for her”.
+Subsequently,  parAnguSa nAyaki’s mother says “You who are having the necessary weapons to protect your devotees still made my daughter suffer, should tell me what should I do for her”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -268,80 +267,39 @@ Implies “When you disregard me, even you cannot tell me a suggestion”. *maiy
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *maiyal seydhu* – If she is in the awakened state, she will feel the
-  loss in her heart \[so he bewildered her\]. Just as one will wait for
-  a lax moment in the enemy camp to enter and capture their fort
-  \[emperumAn entered her and captured her\].
-- *ennai* – She is saying “me” as one would say “he has reached the
-  ocean bed”.
-- *manam kavarndhAnE* – As the scent extracted from civet \[a type of
-  cat\] is used and the container is thrown out.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *maiyal seydhu* – If she is in the awakened state, she will feel the loss in her heart \[so he bewildered her\]. Just as one will wait for a lax moment in the enemy camp to enter and capture their fort \[emperumAn entered her and captured her\].
+- *ennai* – She is saying “me” as one would say “he has reached the ocean bed”.
+- *manam kavarndhAnE* – As the scent extracted from civet \[a type of cat\] is used and the container is thrown out.
 - *maiyal …* – As someone would kill and rob the wallet.
-- *mA mAyanE ennum* – The way he bewildered and captured her. She is
-  thinking about the amazing acts done by emperumAn during their union
-  such as remaining obediently towards her, massaging her hands and feet
-  etc. His obedient postures during romance is appearing to be similar
-  to his natural supremacy. She would say “Oh one who performed amazing
-  acts during our union!”.
-- *seyya vAya maNiyE ennum* – This is one of the amazing aspects. Giving
-  up his pride, he said “I am yours” and the lips manifested redness at
-  that time. It is said in SrIvishNu purANam 5.17.21
-  “*savilAsasmithAdhAram*” (one who has the smiling, beautiful
-  lotus-like mouth/lips).
-- *maNiyE* – Just as a flower will appear fresh when it blossoms, the
-  whole of his divine form appears fresh when he smiles.
-- *thaN punal* – Just as the coolness in his smile, the town is cool as
-  well. Just as the coolness of the mouth, the dhivya dhESam is cool as
-  well.
-- *veyya vAL …* – Just as the divine weapons are used to destroy the
-  enemies, they are also used to destroy the romantic damsels. They are
-  winning over the favourable and the unfavourable ones equally. He has
-  placed them in his front side to be seen by others. You who are
-  holding up the divine weapons which defeat the enemies who see them,
-  are not manifesting yourself after eliminating my enemies.
-- *viNNOr mudhal ennum* – As emperumAn manifests his divine beauty of
-  his carrying his divine weapons, the whole of paramapadham sustains
-  with that vision. Otherwise, there is no reason for him to carry the
-  divine weapons there as enemies are not present in paramapadham.
-- *pai koL …* – His smile, his divine weapons, his being together with
-  nithya vibhUthi (paramapadham), his reclining on thiruvananthAzhwAn
-  (AdhiSEshan) etc are all desirable. Oh one who is having AdhiSEshan
-  who has expanded hoods due to being in constant contact with
-  bhagavAn’s divine form, as your mattress! While she is lying on the
-  ground, why are you reclining alone on AdhiSEshan?
-- *ivaL thiRaththaruLAy* – Even if you don’t accept her on your bed,
-  should you not at least shower the mercy which is common for everyone?
+- *mA mAyanE ennum* – The way he bewildered and captured her. She is thinking about the amazing acts done by emperumAn during their union such as remaining obediently towards her, massaging her hands and feet etc. His obedient postures during romance is appearing to be similar to his natural supremacy. She would say “Oh one who performed amazing acts during our union!”.
+- *seyya vAya maNiyE ennum* – This is one of the amazing aspects. Giving up his pride, he said “I am yours” and the lips manifested redness at that time. It is said in SrIvishNu purANam 5.17.21 “*savilAsasmithAdhAram*” (one who has the smiling, beautiful lotus-like mouth/lips).
+- *maNiyE* – Just as a flower will appear fresh when it blossoms, the whole of his divine form appears fresh when he smiles.
+- *thaN punal* – Just as the coolness in his smile, the town is cool as well. Just as the coolness of the mouth, the dhivya dhESam is cool as well.
+- *veyya vAL …* – Just as the divine weapons are used to destroy the enemies, they are also used to destroy the romantic damsels. They are winning over the favourable and the unfavourable ones equally. He has placed them in his front side to be seen by others. You who are holding up the divine weapons which defeat the enemies who see them, are not manifesting yourself after eliminating my enemies.
+- *viNNOr mudhal ennum* – As emperumAn manifests his divine beauty of his carrying his divine weapons, the whole of paramapadham sustains with that vision. Otherwise, there is no reason for him to carry the divine weapons there as enemies are not present in paramapadham.
+- *pai koL …* – His smile, his divine weapons, his being together with nithya vibhUthi (paramapadham), his reclining on thiruvananthAzhwAn (AdhiSEshan) etc are all desirable. Oh one who is having AdhiSEshan who has expanded hoods due to being in constant contact with bhagavAn’s divine form, as your mattress! While she is lying on the ground, why are you reclining alone on AdhiSEshan?
+- *ivaL thiRaththaruLAy* – Even if you don’t accept her on your bed, should you not at least shower the mercy which is common for everyone?
 - *ivaL thiRaththu* – On my daughter who is in sorrow.
-- *aruLAy* – You who are seeking those who are expecting your mercy, are
-  letting her who cannot survive without your mercy, to suffer on the
-  ground!
-- *pAviyEn* – Neither are you not showering your mercy, nor will she
-  survive without your mercy; this is all due to my sin. As said in SrI
-  rAmAyaNam ayOdhyA kANdam “*mathpApamEvAthra nimiththam AsIth*” (the
-  reason for the current situation is my sin only).
-- *seyaRpAladhu* – It is my acts which caused you not to bestow your
-  mercy upon her. There is no fault either on my daughter or on you, it
-  is the sin of me who desires to see your togetherness, which is the
-  cause for this situation.
+- *aruLAy* – You who are seeking those who are expecting your mercy, are letting her who cannot survive without your mercy, to suffer on the ground!
+- *pAviyEn* – Neither are you not showering your mercy, nor will she survive without your mercy; this is all due to my sin. As said in SrI rAmAyaNam ayOdhyA kANdam “*mathpApamEvAthra nimiththam AsIth*” (the reason for the current situation is my sin only).
+- *seyaRpAladhu* – It is my acts which caused you not to bestow your mercy upon her. There is no fault either on my daughter or on you, it is the sin of me who desires to see your togetherness, which is the cause for this situation.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Sixth pAsuram. [parAnguSa nAyaki’s](http://acharyas.koyil.org/index.php/nammazhwar/) mother says “You who are having the necessary weapons to protect your devotees still made my daughter suffer, should tell me what should I do for her”.
+Sixth pAsuram. parAnguSa nAyaki’s mother says “You who are having the necessary weapons to protect your devotees still made my daughter suffer, should tell me what should I do for her”.
 
 *maiyal seydhu ennai manam kavarndhAnE! ennum mAmAyanE! ennum*  
 *seyya vAy maNiyE! ennum thaN punal sUzh thiruvarangaththuLLAy ennum*  

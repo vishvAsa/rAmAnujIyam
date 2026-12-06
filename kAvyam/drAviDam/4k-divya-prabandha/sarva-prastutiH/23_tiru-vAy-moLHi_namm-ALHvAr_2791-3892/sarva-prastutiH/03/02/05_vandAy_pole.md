@@ -204,25 +204,24 @@ In the preceding song, the Āḻvār requested the Lord to incarnate once more f
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In fifth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “If you yourself pursue me and sustain me, I don’t have to approach you with my intelligence. Also, this will ensure that I will not miss out on your ultimately enjoyable beauty”.
+In fifth pAsuram – AzhwAr says “If you yourself pursue me and sustain me, I don’t have to approach you with my intelligence. Also, this will ensure that I will not miss out on your ultimately enjoyable beauty”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Fifth pAsuram. [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) tells [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) “You said ‘I should definitely come and bless you’; but this is difficult for me; once I descended and stayed for 11000 years (as SrI rAma); once I descended and stayed for 100 years (as krishNa); it takes efforts for me to descend” and AzhwAr replies “yes – you should come and bless me for some days like such incarnations; if that is not your divine desire, you should atleast appear for a few moments like you did for  the elephant (gajEndhrAzhwAn) and prahlAdhAzhwAn and help me”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fifth pAsuram. emperumAn tells AzhwAr “You said ‘I should definitely come and bless you’; but this is difficult for me; once I descended and stayed for 11000 years (as SrI rAma); once I descended and stayed for 100 years (as krishNa); it takes efforts for me to descend” and AzhwAr replies “yes – you should come and bless me for some days like such incarnations; if that is not your divine desire, you should atleast appear for a few moments like you did for  the elephant (gajEndhrAzhwAn) and prahlAdhAzhwAn and help me”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -257,48 +256,27 @@ Even if you came and appeared as you came (for prahlAdha, gajEndhra), you (who h
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vandhAy pOlE vandhum* – Not like appearing and staying only for a few days.
+- *en manaththinai nI* – You who knows exactly the state of my heart and how to sustain it; you who is capable of re-creating that which lost its stature.
+- *sindhAmal seyyAy* – you are not protecting it from melting it into a fluid state.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+AzhwAr is saying “*idhuvE idhu Agil … engu vandhu aNugiRpan” *(if this is his nature, how can I approach him?).
 
-- *vandhAy pOlE vandhum* – Not like appearing and staying only for a few
-  days.
-- *en manaththinai nI* – You who knows exactly the state of my heart and
-  how to sustain it; you who is capable of re-creating that which lost
-  its stature.
-- *sindhAmal seyyAy* – you are not protecting it from melting it into a
-  fluid state.
-
-[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying “*idhuvE idhu Agil … engu vandhu aNugiRpan” *(if this is his nature, how can I approach him?).
-
-- *idhuvEn idhu Agil* – If it happens that – without you my heart loses
-  its shine and merely watching that (without helping) is your nature.
-- *kondhu Ar …* – If you are not going to help me, why did you show your
-  beauty (and attracted me)? *kondhArndhu* – Oh one who showed your cool
-  complexion which resembles that of bunch of fresh flax flowers and won
-  over me!
-- *yAn* … – (*yAn*) I, who does not have anything worthy in me to reach
-  you; I, who knows the enjoyable nature of your divine form. (*unnai*)
-  You who is having the form that will make others unable to sustain
-  themselves in separation from you. You who presents yourself to others
-  as said in muNdaka upanishath 3.2.3 “… *thasyaisha AthmA vivruNuthE
-  thanUm svAm*” (For such
-  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  who
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  pursues, he himself shows his true nature). What sAdhanam (means) will
-  I perform and where (how) will I reach you? Is there even something
-  like “I can reach you \[on my own efforts\]”.
+- *idhuvEn idhu Agil* – If it happens that – without you my heart loses its shine and merely watching that (without helping) is your nature.
+- *kondhu Ar …* – If you are not going to help me, why did you show your beauty (and attracted me)? *kondhArndhu* – Oh one who showed your cool complexion which resembles that of bunch of fresh flax flowers and won over me!
+- *yAn* … – (*yAn*) I, who does not have anything worthy in me to reach you; I, who knows the enjoyable nature of your divine form. (*unnai*) You who is having the form that will make others unable to sustain themselves in separation from you. You who presents yourself to others as said in muNdaka upanishath 3.2.3 “… *thasyaisha AthmA vivruNuthE thanUm svAm*” (For such AthmA who bhagavAn pursues, he himself shows his true nature). What sAdhanam (means) will I perform and where (how) will I reach you? Is there even something like “I can reach you \[on my own efforts\]”.
 </details>
 </details>
 </details>

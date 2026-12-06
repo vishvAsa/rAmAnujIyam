@@ -223,25 +223,24 @@ The Āḻvār, blest by the Lord with divine knowledge, full and complete, sings
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In tenth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I glorify [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), who has praNayithva (love) which cannot be fully glorified by me or the whole world or emperumAn himself, out of great attachment to sustain myself”.
+In tenth pAsuram – AzhwAr says “I glorify emperumAn, who has praNayithva (love) which cannot be fully glorified by me or the whole world or emperumAn himself, out of great attachment to sustain myself”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -275,50 +274,30 @@ EththinEn – glorified
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-Even if I glorify emperumAn, even if all the \[residents of the\] worlds irrespective of ignorant or wise ones glorify him, and furthermore if he himself glorifies him repeatedly, how can we complete \[glorifying him\]? Still, I too glorified [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is great benefactor and is relishable/sweet like honey, milk, sugar and nectar, for my uplifting.
+Even if I glorify emperumAn, even if all the \[residents of the\] worlds irrespective of ignorant or wise ones glorify him, and furthermore if he himself glorifies him repeatedly, how can we complete \[glorifying him\]? Still, I too glorified emperumAn who is great benefactor and is relishable/sweet like honey, milk, sugar and nectar, for my uplifting.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *yAnum Eththi* –  I, who was blessed by
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  with pristine knowledge and devotion, glorifying
-- *Ezhulagum muRRum Eththi* – Everyone irrespective of having or not
-  having distinguished knowledge, glorifying.
-- *pinnaiyum thAnum Eththilum …* – Being svathassarvagya (naturally
-  omniscient), sarvaSakthi (omnipotent) to complete any task he
-  commenced, glorifying. Even if all such persons glorify him at once,
-  the glorified aspects remain small and the remaining aspects to be
-  glorified remain large. There is no distinction between anyaparar
-  (those who are devoted
-  to [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  and other matters also), ananyaparar (those who are exclusively
-  devoted to bhagavAn), those who have limited knowledge and those who
-  have unlimited knowledge, when it comes to seeing the boundary of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  qualities.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *yAnum Eththi* –  I, who was blessed by emperumAn with pristine knowledge and devotion, glorifying
+- *Ezhulagum muRRum Eththi* – Everyone irrespective of having or not having distinguished knowledge, glorifying.
+- *pinnaiyum thAnum Eththilum …* – Being svathassarvagya (naturally omniscient), sarvaSakthi (omnipotent) to complete any task he commenced, glorifying. Even if all such persons glorify him at once, the glorified aspects remain small and the remaining aspects to be glorified remain large. There is no distinction between anyaparar (those who are devoted to bhagavAn and other matters also), ananyaparar (those who are exclusively devoted to bhagavAn), those who have limited knowledge and those who have unlimited knowledge, when it comes to seeing the boundary of emperumAn‘s qualities.
 
 When asked “But, why are you engaged in glorifying him?”,
 
-- *thEnum pAlum* … – I glorified him due to the sweet nature of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as
-  said in “*sarvarasa:*” (the source of all taste), and due to emperumAn
-  being the benefactor of manifesting his love towards me and making me
-  engage in glorifying him.
+- *thEnum pAlum* … – I glorified him due to the sweet nature of emperumAn as said in “*sarvarasa:*” (the source of all taste), and due to emperumAn being the benefactor of manifesting his love towards me and making me engage in glorifying him.
 
 When asked “Just because he is sweet and the benefactor, are you capable of glorifying him?”,
 

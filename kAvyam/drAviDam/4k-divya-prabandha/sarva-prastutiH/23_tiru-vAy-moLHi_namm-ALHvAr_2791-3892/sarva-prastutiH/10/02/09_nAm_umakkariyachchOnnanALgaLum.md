@@ -174,30 +174,29 @@ Lord Kṛṣṇa, though an Avatāra Himself, exhorted Yudhiṣṭira to learn a
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the ninth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “The time which was identified as in [thiruvAimozhi 9.8.4](https://divyaprabandham.koyil.org/index.php/2019/08/thiruvaimozhi-9-8-4-nalel-ariyen/) ‘*nALEl aRiyEn enakkuLLana’* (I don’t know the date fixed for me) and [thiruvAimozhi 9.10.5](https://divyaprabandham.koyil.org/index.php/2019/09/thiruvaimozhi-9-10-5-saranam-agum/) ‘*maraNam AnAl’* (at the end of this body), has arrived; as we quickly reach thiruvananthapuram and engage in service, the karmas which are hurdles for our service will be eliminated”.
+In the ninth pAsuram, AzhwAr says “The time which was identified as in thiruvAimozhi 9.8.4 ‘*nALEl aRiyEn enakkuLLana’* (I don’t know the date fixed for me) and thiruvAimozhi 9.10.5 ‘*maraNam AnAl’* (at the end of this body), has arrived; as we quickly reach thiruvananthapuram and engage in service, the karmas which are hurdles for our service will be eliminated”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
-(as said in [thiruvAimozhi 3.3.10](https://divyaprabandham.koyil.org/index.php/2016/08/thiruvaimozhi-3-3-10-vaiththa-nal/) “*vaiththa nAL varai*” (the end of your determined life span))  
+(as said in thiruvAimozhi 3.3.10 “*vaiththa nAL varai*” (the end of your determined life span))  
 nAm – us
 
 (previously)  
@@ -231,59 +230,24 @@ The days of the end of the body, which were informed for you by us are coming cl
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *nAm umakku* – The days I said in [thiruvAimozhi
-  9.8.4](https://divyaprabandham.koyil.org/index.php/2019/08/thiruvaimozhi-9-8-4-nalel-ariyen/)
-  “*nALEl aRiyEn enakkuLLana*” (I don’t know the date fixed for me)
-  and [thiruvAimozhi
-  9.10.5](https://divyaprabandham.koyil.org/index.php/2019/09/thiruvaimozhi-9-10-5-saranam-agum/)
-  “*maraNam AnAl*” (at the end of this body), have arrived near. Did he
-  advice others in this manner? Yes. In [thiruvAimozhi
-  9.10](https://divyaprabandham.koyil.org/index.php/2019/09/thiruvaimozhi-9-10-malainanni/)
-  “*mAlai naNNi*“, AzhwAr found out ISvara’s opinion in “*maraNam AnAl*”
-  and instructed the same to others. Here also, AzhwAr is instructing
-  others. mahAbhAratham “*thasmin athamithE …*” \[krishNa tells this
-  SlOkam to yudhishtra\] – bhIshma is dying and he mercifully started
-  explaining these since there won’t be anyone who will hear these words
-  subsequently – AzhwAr is mercifully repeating the same advice now.
-  *asthamithE* – There are two suns, viz the sun who illuminates the
-  eyes and the sun who illuminates the heart; thiruchchandha viruththam
-  114 “*gyAnamAgi gyAyiRAgi*” (being the knowledge and sun).
-  *gyAnAnyalpI bhavishyathi* – just as svarUpam (the self, which is also
-  known as dharmi gyAnam), dharma bhUtha gyAnam (knowledge which helps
-  understand other aspects) is also eternal \[but it is considered
-  insignificant due to depending upon the mind\]; now, the dawn and dusk
-  for this depend on the tool which receives such knowledge. If bhIshma
-  dies, there won’t be anyone to give and receive this knowledge.
-  parigyai appar (a SrIvaishNava) highlights what is mercifully
-  explained by bhattar “unless a respectable person has this and teaches
-  this, teachers and students will cease to exist and such knowledge
-  will become worthless”. *thasmAth thvAm chOdhayAmyaham* – This is why
-  I am urging to go to bhIshma and hear from him.
-- *sEmam nangudaiththuk kaNdIr seRi pozhil ananthapuram* – This
-  perfectly enjoyable abode is the protection for our final moments.
-- *thUma nal virai malargaL* – Nicely fragrant smoke, fragrant and good
-  flowers.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nAm umakku* – The days I said in thiruvAimozhi 9.8.4 “*nALEl aRiyEn enakkuLLana*” (I don’t know the date fixed for me) and thiruvAimozhi 9.10.5 “*maraNam AnAl*” (at the end of this body), have arrived near. Did he advice others in this manner? Yes. In thiruvAimozhi 9.10 “*mAlai naNNi*“, AzhwAr found out ISvara’s opinion in “*maraNam AnAl*” and instructed the same to others. Here also, AzhwAr is instructing others. mahAbhAratham “*thasmin athamithE …*” \[krishNa tells this SlOkam to yudhishtra\] – bhIshma is dying and he mercifully started explaining these since there won’t be anyone who will hear these words subsequently – AzhwAr is mercifully repeating the same advice now. *asthamithE* – There are two suns, viz the sun who illuminates the eyes and the sun who illuminates the heart; thiruchchandha viruththam 114 “*gyAnamAgi gyAyiRAgi*” (being the knowledge and sun). *gyAnAnyalpI bhavishyathi* – just as svarUpam (the self, which is also known as dharmi gyAnam), dharma bhUtha gyAnam (knowledge which helps understand other aspects) is also eternal \[but it is considered insignificant due to depending upon the mind\]; now, the dawn and dusk for this depend on the tool which receives such knowledge. If bhIshma dies, there won’t be anyone to give and receive this knowledge. parigyai appar (a SrIvaishNava) highlights what is mercifully explained by bhattar “unless a respectable person has this and teaches this, teachers and students will cease to exist and such knowledge will become worthless”. *thasmAth thvAm chOdhayAmyaham* – This is why I am urging to go to bhIshma and hear from him.
+- *sEmam nangudaiththuk kaNdIr seRi pozhil ananthapuram* – This perfectly enjoyable abode is the protection for our final moments.
+- *thUma nal virai malargaL* – Nicely fragrant smoke, fragrant and good flowers.
 - *thuvaL aRa …* – Making them distinguished to be apt for us and him.
-- *vAmanan …* – Praising the divine feet of emperumAn who became a
-  mendicant to get back his own property, and offering to such divine
-  feet.
-- *mAyndhu aRum vinaigaL thAnE* – As the AthmA engages in activity which
-  is apt for his true nature, all the hurdles will be eliminated \[i.e.
-  the kainkaryam is not a means, but is a natural activity\]
+- *vAmanan …* – Praising the divine feet of emperumAn who became a mendicant to get back his own property, and offering to such divine feet.
+- *mAyndhu aRum vinaigaL thAnE* – As the AthmA engages in activity which is apt for his true nature, all the hurdles will be eliminated \[i.e. the kainkaryam is not a means, but is a natural activity\]
 </details>
 </details>
 </details>

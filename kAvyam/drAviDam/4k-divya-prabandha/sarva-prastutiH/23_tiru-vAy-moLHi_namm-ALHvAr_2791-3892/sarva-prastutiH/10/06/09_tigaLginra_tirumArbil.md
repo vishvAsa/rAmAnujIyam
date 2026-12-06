@@ -163,25 +163,24 @@ Stays forever in my despicable heart, with no disgust?
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
 No specific introduction.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Ninth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “emperumAn who is very complete, is not leaving my heart ever, and is not despising me”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Ninth pAsuram. AzhwAr says “emperumAn who is very complete, is not leaving my heart ever, and is not despising me”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -193,7 +192,7 @@ sErvidam – the eternal abode (of his)
 thaN – rejuvenating  
 vAttARu – thiruvAttARu;
 
-(as said in [sthOthra rathnam 41](https://divyaprabandham.koyil.org/index.php/2017/01/sthothra-rathnam-41/) “*dhAsassakhA*“)  
+(as said in sthOthra rathnam 41 “*dhAsassakhA*“)  
 pugazh ninRa – one who is the abode for the fame of servitude  
 puL – periya thiruvadi (garudAzhwAr)  
 Urdhi – one who rides
@@ -216,40 +215,23 @@ thiruvAttARu is the rejuvenating, eternal abode of the shining Sriya:pathi who i
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *thigazhginRa* … – Sriya:pathi, whose divine chest is naturally
-  shining on its own, is shining further due to the togetherness with
-  periya pirAttiyAr who is mercifully residing there. Even others are
-  called “SrImAn” as an honour; it is unlike that here \[it is perfectly
-  true in emperumAn’s case\]; since he is shining with SrI mahAlakshmi,
-  he is known as Sriya:pathi. The rEpam (“Ar”) in the end of thirumAlAr
-  has no specific meaning; it just indicates he is “*thirumAl*” (one who
-  has SrI mahAlakshmi as his consort); as it is said in “*puLLUrdhi*”
-  (one who rides garudAzhwAr).
-- *sErvidam thaN vAttARu* – Having this abode as his residence is as
-  great as being Sriya:pathi.
-- *pugazh …* – periya thiruvadi, the vehicle, who has all fame in him.
-  All the fame remains in him; having this fame is his greatness.
-- *pOr …* – He destroyed the whole clan of rAkshasas in righteous
-  warfare.
-- *igazhvu …* – Instead of holding back considering me to be a samsAri
-  (bound soul), and instead of remaining in my heart for a purpose and
-  leaving it afterwards, he never ever leaves my heart. Just as one who
-  is suffering from bile disease will never give up sandalwood paste, he
-  never leaves me even for a moment.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thigazhginRa* … – Sriya:pathi, whose divine chest is naturally shining on its own, is shining further due to the togetherness with periya pirAttiyAr who is mercifully residing there. Even others are called “SrImAn” as an honour; it is unlike that here \[it is perfectly true in emperumAn’s case\]; since he is shining with SrI mahAlakshmi, he is known as Sriya:pathi. The rEpam (“Ar”) in the end of thirumAlAr has no specific meaning; it just indicates he is “*thirumAl*” (one who has SrI mahAlakshmi as his consort); as it is said in “*puLLUrdhi*” (one who rides garudAzhwAr).
+- *sErvidam thaN vAttARu* – Having this abode as his residence is as great as being Sriya:pathi.
+- *pugazh …* – periya thiruvadi, the vehicle, who has all fame in him. All the fame remains in him; having this fame is his greatness.
+- *pOr …* – He destroyed the whole clan of rAkshasas in righteous warfare.
+- *igazhvu …* – Instead of holding back considering me to be a samsAri (bound soul), and instead of remaining in my heart for a purpose and leaving it afterwards, he never ever leaves my heart. Just as one who is suffering from bile disease will never give up sandalwood paste, he never leaves me even for a moment.
 </details>
 </details>
 </details>

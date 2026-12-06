@@ -232,30 +232,29 @@ The herculean tasks performed by the Lord Who created the worlds to protect them
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In third pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Even by his divine activities related to the universe such as annihilation etc, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is the supreme lord; those who do not agree with this can come and debate with me”.
+In third pAsuram, AzhwAr says “Even by his divine activities related to the universe such as annihilation etc, emperumAn is the supreme lord; those who do not agree with this can come and debate with me”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “The protection etc of the universe which is an effect \[from the cause\], is that which reveals the lord’s supremacy”.
+Subsequently, AzhwAr says “The protection etc of the universe which is an effect \[from the cause\], is that which reveals the lord’s supremacy”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
-parandha – being vast (due to being appointed by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) himself, and being took as supreme)  
+parandha – being vast (due to being appointed by emperumAn himself, and being took as supreme)  
 dheyvamum – different dhEvathAs  
 pal ulagum – many different worlds (which are their wealth)  
 padaiththu – creating  
@@ -288,123 +287,47 @@ pEsumin – tell me (if there is any one).
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-Even after seeing clearly [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) creating many different dhEvathAs and their many different vast worlds, back then consuming all the worlds immediately (during deluge) concealing them from the deluge, spitting them out (after the deluge), owning them up fully and rescuing them, you are unable to have clarity; there is no independent dhEvathA present that is not a prakAram (form) of the supreme lord who is standing in thirunagari and who is being bowed and worshipped by all dhEvathAs; oh the residents of different worlds! tell me if there is any such dhEvathA.
+Even after seeing clearly emperumAn creating many different dhEvathAs and their many different vast worlds, back then consuming all the worlds immediately (during deluge) concealing them from the deluge, spitting them out (after the deluge), owning them up fully and rescuing them, you are unable to have clarity; there is no independent dhEvathA present that is not a prakAram (form) of the supreme lord who is standing in thirunagari and who is being bowed and worshipped by all dhEvathAs; oh the residents of different worlds! tell me if there is any such dhEvathA.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-piLLAn gives an elaborate list of pramANams from SAsthram citing [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s supremacy. Please refer to the original commentary for the same.
+piLLAn gives an elaborate list of pramANams from SAsthram citing emperumAn‘s supremacy. Please refer to the original commentary for the same.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *parandha dheyvamum* – The different dhEvathAs who have grown vast and
-  covering the supreme lord, like a fruit will be covered by the
-  creeper. These dhEvathAs are highlighted \[to show their celestial
-  powers\] and then discarded \[saying that they are not the supreme
-  lord\].
-- *pal ulagum* – The vast worlds which can behold the vastness of those
-  dhEvathAs. The other controlled chEthanas (sentient beings) who make
-  these dhEvathAs controllers.
-- *padaiththu* – creating the. Having no distinction between the
-  dhEvathAs and others, when it comes to creation.
-- *anRu udanE vizhungi …* – While creating, emperumAn did that in an
-  order; svEthAsvathara upanishath “*yO brahmANam vidhadhAthi pUrvam*“
-  (first [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  created brahmA); but when there is imminent danger \[of deluge\], he
-  cannot protect in a particular order \[he immediately protects\].
-  Placing the worlds inside him during deluge, and concealing their
-  presence to protect them further from the deluge, and thinking that
-  the worlds are suffering inside and releasing them out at the
-  appropriate time, and amidst all this if the likes of mahAbali
-  snatches the worlds like an eagle catching its prey, then measuring
-  them up and recapturing them, and when the world became submerged
-  during \[intermediate\] deluge and became attached to the wall of the
-  material realm, assuming the form of varAha and rescuing it. These
-  various activities \[are\] performed by emperumAn.
-- *kaNdum* – For AzhwAr, SAsthram is more clearly visible than
-  prathyaksham (perception). Seeing these super-human abilities, while
-  it is easy to understand that emperumAn is the one to be surrendered
-  unto, you are not knowing that.
-- *theLiyagilleer* – Except for their clarity or lack of the same, there
-  is no change in the underlying principle \[of emperumAn’s supremacy\].
-  Except for your clarity or the lack of the same, no one can make
-  emperumAn the supreme lord or not \[he is always the supreme lord\].
-- *sirangaL* … – Though you remain indifferent and think that “emperumAn
-  is not the creator of all and he is not the one who helps everyone in
-  danger”, at least if you first see the activities of the dhEvathAs you
-  worship, you will acquire clarity. At least by seeing their attitude
-  of bowing to emperumAn thinking “the purpose of having a head is
-  fulfilled by bowing in front of emperumAn’, you surrender unto
-  emperumAn. mahAbhAratham rAja dharmam “*pAdhEna kamalApEna brahma
-  rudhraArchithEnA*” (emperumAn gently touched with his divine feet
-  which were worshipped by brahmA, rudhra et al); perumAL thirumozhi 4.3
-  “*pinnitta sadaiyAnum piramanum indhiranum thunnittup pugalariya*”
-  (thiruvEnkatam, the divine abode, which is difficult to enter for
-  rudhra who has matted hair, brahmA and indhra); periya thirumozhi
-  1.7.8 “*nAththazhumba nAnmuganum IsanumAy muRaiyAl Eththa*” (brahmA
-  and rudhra are emotionally praising emperumAn in an orderly manner).
-- *thirukkurugUr adhanuL paran* – This is even beyond emperumAn’s
-  manifestation of supremacy in a human form. As one approaches this
-  side \[from supremacy to simplicity\], his greatness increases
-  manifold. An entity is glorified based on its qualities; only here in
-  archAvathAram, his qualities are well present.
-- *adhanuL paran* – As said in rig vEdham “*dhvA suparNA sayujA sakhAyA
-  samAnam vruksham parishasvajAthE \| thayOranya: pippalam svAdhvaththi
-  anaSnannanyO abichAkasIthi \|\|*” (There are two related (servant and
-  master) birds
-  ([jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  and
-  [paramAthmA](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/))
-  residing in a tree (body). One bird
-  ([jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/))
-  enjoys the fruits of its actions (karma) and the other one
-  (paramAthmA) being detached is radiantly witnessing that), as the
-  chEthanas (AthmAs – souls) become dimmer the more they engage in
-  worldly activities and emperumAn’s radiance will increase due to his
-  controlling nature while residing with them, his supremacy too becomes
-  radiant the more he engages with samsAris (worldly people) \[in his
-  archA form\].
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *parandha dheyvamum* – The different dhEvathAs who have grown vast and covering the supreme lord, like a fruit will be covered by the creeper. These dhEvathAs are highlighted \[to show their celestial powers\] and then discarded \[saying that they are not the supreme lord\].
+- *pal ulagum* – The vast worlds which can behold the vastness of those dhEvathAs. The other controlled chEthanas (sentient beings) who make these dhEvathAs controllers.
+- *padaiththu* – creating the. Having no distinction between the dhEvathAs and others, when it comes to creation.
+- *anRu udanE vizhungi …* – While creating, emperumAn did that in an order; svEthAsvathara upanishath “*yO brahmANam vidhadhAthi pUrvam*“ (first bhagavAn created brahmA); but when there is imminent danger \[of deluge\], he cannot protect in a particular order \[he immediately protects\]. Placing the worlds inside him during deluge, and concealing their presence to protect them further from the deluge, and thinking that the worlds are suffering inside and releasing them out at the appropriate time, and amidst all this if the likes of mahAbali snatches the worlds like an eagle catching its prey, then measuring them up and recapturing them, and when the world became submerged during \[intermediate\] deluge and became attached to the wall of the material realm, assuming the form of varAha and rescuing it. These various activities \[are\] performed by emperumAn.
+- *kaNdum* – For AzhwAr, SAsthram is more clearly visible than prathyaksham (perception). Seeing these super-human abilities, while it is easy to understand that emperumAn is the one to be surrendered unto, you are not knowing that.
+- *theLiyagilleer* – Except for their clarity or lack of the same, there is no change in the underlying principle \[of emperumAn’s supremacy\]. Except for your clarity or the lack of the same, no one can make emperumAn the supreme lord or not \[he is always the supreme lord\].
+- *sirangaL* … – Though you remain indifferent and think that “emperumAn is not the creator of all and he is not the one who helps everyone in danger”, at least if you first see the activities of the dhEvathAs you worship, you will acquire clarity. At least by seeing their attitude of bowing to emperumAn thinking “the purpose of having a head is fulfilled by bowing in front of emperumAn’, you surrender unto emperumAn. mahAbhAratham rAja dharmam “*pAdhEna kamalApEna brahma rudhraArchithEnA*” (emperumAn gently touched with his divine feet which were worshipped by brahmA, rudhra et al); perumAL thirumozhi 4.3 “*pinnitta sadaiyAnum piramanum indhiranum thunnittup pugalariya*” (thiruvEnkatam, the divine abode, which is difficult to enter for rudhra who has matted hair, brahmA and indhra); periya thirumozhi 1.7.8 “*nAththazhumba nAnmuganum IsanumAy muRaiyAl Eththa*” (brahmA and rudhra are emotionally praising emperumAn in an orderly manner).
+- *thirukkurugUr adhanuL paran* – This is even beyond emperumAn’s manifestation of supremacy in a human form. As one approaches this side \[from supremacy to simplicity\], his greatness increases manifold. An entity is glorified based on its qualities; only here in archAvathAram, his qualities are well present.
+- *adhanuL paran* – As said in rig vEdham “*dhvA suparNA sayujA sakhAyA samAnam vruksham parishasvajAthE \| thayOranya: pippalam svAdhvaththi anaSnannanyO abichAkasIthi \|\|*” (There are two related (servant and master) birds (jIvAthmA and paramAthmA) residing in a tree (body). One bird (jIvAthmA) enjoys the fruits of its actions (karma) and the other one (paramAthmA) being detached is radiantly witnessing that), as the chEthanas (AthmAs – souls) become dimmer the more they engage in worldly activities and emperumAn’s radiance will increase due to his controlling nature while residing with them, his supremacy too becomes radiant the more he engages with samsAris (worldly people) \[in his archA form\].
 - *thiRam anRi* – Anything which is not his prakAram (form).
-- *dheyvam maRRillai* –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is not
-  discarding/rejecting the existence of dhEvathAs; since he desires to
-  see emperumAn’s vibhUthi (wealth/opulence) \[which the dhEvathAs are
-  also part of\]; he is simply rejecting their independence \[and
-  establishing that they are all dependent on
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)\].
-  There is no dhEvathA which is fully independent and exists for its own
-  self. If you consider them to be his prakAram (form) and surrender,
-  that will imply that you are surrendered unto him; but if you consider
-  them to be independent and surrender unto them, there is nothing
-  purposeful in that; “*nEhanAnAsthi*” (there is nothing independently
-  existing) etc.
-- *pEsuminE* – I said “there is no dhEvathA who is independently
-  existing without being his prakAram”; if there is anyone who is
-  capable of saying “there is a dhEvathA who is having as his prakAram,
-  such emperumAn who is not ruled over by anyone and who controls
-  everyone,”, then they can come and tell that in front of me.
+- *dheyvam maRRillai* – AzhwAr is not discarding/rejecting the existence of dhEvathAs; since he desires to see emperumAn’s vibhUthi (wealth/opulence) \[which the dhEvathAs are also part of\]; he is simply rejecting their independence \[and establishing that they are all dependent on bhagavAn\]. There is no dhEvathA which is fully independent and exists for its own self. If you consider them to be his prakAram (form) and surrender, that will imply that you are surrendered unto him; but if you consider them to be independent and surrender unto them, there is nothing purposeful in that; “*nEhanAnAsthi*” (there is nothing independently existing) etc.
+- *pEsuminE* – I said “there is no dhEvathA who is independently existing without being his prakAram”; if there is anyone who is capable of saying “there is a dhEvathA who is having as his prakAram, such emperumAn who is not ruled over by anyone and who controls everyone,”, then they can come and tell that in front of me.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Third pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “The protection etc of the universe which is an effect \[from the cause\], is that which reveals the lord’s supremacy”.
+Third pAsuram. AzhwAr says “The protection etc of the universe which is an effect \[from the cause\], is that which reveals the lord’s supremacy”.
 
 *parandha dheyvamum pallulagum padaiththu anRudanE vizhungik*  
 *karandhumizhndhu kadandhidandhadhu kaNdum theLiyagilleer*  
 *sirangaLAl amarar vaNangum thirukkurugUr adhanuL*  
 *paran thiRam anRip pallulagIr! dheyvam maRRillai pEsuminE*
 
-Even after seeing clearly [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) creating many different dhEvathAs and their many different vast worlds, back then consuming all the worlds immediately (during deluge) concealing them from the deluge, spitting them out (after the deluge), owning them up fully and rescuing them, you are unable to have clarity; there is no independent dhEvathA present that is not a prakAram (form) of the supreme lord who is standing in thirunagari and who is being bowed to and worshipped by all dhEvathAs; oh the residents of different worlds! Tell me if there is any such dhEvathA.
+Even after seeing clearly emperumAn creating many different dhEvathAs and their many different vast worlds, back then consuming all the worlds immediately (during deluge) concealing them from the deluge, spitting them out (after the deluge), owning them up fully and rescuing them, you are unable to have clarity; there is no independent dhEvathA present that is not a prakAram (form) of the supreme lord who is standing in thirunagari and who is being bowed to and worshipped by all dhEvathAs; oh the residents of different worlds! Tell me if there is any such dhEvathA.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>

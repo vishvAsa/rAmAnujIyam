@@ -208,25 +208,24 @@ In the temple of Aḻakar, our Lord.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the second pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “More than the thirumalai (divine hill), enjoying the dhivya dhESam that is attached to it (thirumAlirunjOlai) is the ultimate goal”.
+In the second pAsuram – AzhwAr says “More than the thirumalai (divine hill), enjoying the dhivya dhESam that is attached to it (thirumAlirunjOlai) is the ultimate goal”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction. Alternatively, this can be taken as [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) speaking about thirumalai itself.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction. Alternatively, this can be taken as AzhwAr speaking about thirumalai itself.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -253,69 +252,39 @@ payan – is the goal
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-One should not be attached to the words and actions (which reveal their fallen nature) of intelligent (in providing their body to acquire wealth and based on their own self-defects) and youthful damsels who mesmerise others; instead one’s goal should be to praise the well-known place of thirumAlirunjOlai and rise; this thirumAlirunjOlai is the divine mountainous abode of azhagar [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), having many tall peaks which are touched by the moon; azhagar emperumAn has unsurpassed beauty due to having SrI pAnchajanyam (Sanka – divine conch) that is blowing (due to the joy acquired from the togetherness). This pAsuram is spoken by [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) towards his mind/heart.
+One should not be attached to the words and actions (which reveal their fallen nature) of intelligent (in providing their body to acquire wealth and based on their own self-defects) and youthful damsels who mesmerise others; instead one’s goal should be to praise the well-known place of thirumAlirunjOlai and rise; this thirumAlirunjOlai is the divine mountainous abode of azhagar emperumAn, having many tall peaks which are touched by the moon; azhagar emperumAn has unsurpassed beauty due to having SrI pAnchajanyam (Sanka – divine conch) that is blowing (due to the joy acquired from the togetherness). This pAsuram is spoken by AzhwAr towards his mind/heart.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *sadhiriLa madavAr thAzhchchiyai madhiyAdhu* – Give up your lowly acts
-  towards intelligent youthful damsels; alternative explanation – not
-  being attached to the intelligent youthful damsels who have lowly
-  activitie. If one considers these aspects, there are certain results;
-  in the after-life, one will go to hell; in the current life, this is
-  looked-down by learned persons. These worldly pleasures are unlike the
-  bhagavAn’s aspects which are fully existing for the pleasure of his
-  devotees and are most enjoyable as explained in jithanthE sthOthram “…
-  *bhakthAnAm*” (His names, forms etc exist for his devotees). These
-  damsels are very intelligent to know how to capture others and keep
-  them trapped. They would even pretend that they would die in
-  separation. They capture others by showing their intelligence and
-  youthful charm. Previously
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) said
-  “*kiLaroLi iLamai*” (rising youth) – these are like crocodiles which
-  will capture the young men of this particular age.
-- *adhir kural …* – Due to being in constant touch with the divine hands
-  of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
-  pAnchajanyam, the divine conch is always making joyful sounds. Due to
-  the togetherness, he (emperumAn) too is named as sangaththazhagar
-  (sangam means togetherness and conch in thamizh). emperumAn considers
-  in his divine heart that thirumAlirunjOlai is an ideal place to stay
-  and takes care of his devotees. Thus he considers this divine abode as
-  “mine”.
-- *madhi thavazh kudumi* – thirumalai which has peaks which are being
-  touched by the floating moon like pregnant women would climb a hill
-  (slowly and elegantly). padhi (abode) can be explained as mAlirunjOlai
-  itself or the divine abode **in** mAlirunjOlai.
-- *padhi adhu Eththi ezhuvadhu payanE* – Engaging in actions which are
-  fitting to the nature of the AthmA and being uplifted is the goal;
-  others are non-goals. payan – prayOjanam (goal) – prApyam (goal to be
-  reached).
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *sadhiriLa madavAr thAzhchchiyai madhiyAdhu* – Give up your lowly acts towards intelligent youthful damsels; alternative explanation – not being attached to the intelligent youthful damsels who have lowly activitie. If one considers these aspects, there are certain results; in the after-life, one will go to hell; in the current life, this is looked-down by learned persons. These worldly pleasures are unlike the bhagavAn’s aspects which are fully existing for the pleasure of his devotees and are most enjoyable as explained in jithanthE sthOthram “… *bhakthAnAm*” (His names, forms etc exist for his devotees). These damsels are very intelligent to know how to capture others and keep them trapped. They would even pretend that they would die in separation. They capture others by showing their intelligence and youthful charm. Previously AzhwAr said “*kiLaroLi iLamai*” (rising youth) – these are like crocodiles which will capture the young men of this particular age.
+- *adhir kural …* – Due to being in constant touch with the divine hands of emperumAn, pAnchajanyam, the divine conch is always making joyful sounds. Due to the togetherness, he (emperumAn) too is named as sangaththazhagar (sangam means togetherness and conch in thamizh). emperumAn considers in his divine heart that thirumAlirunjOlai is an ideal place to stay and takes care of his devotees. Thus he considers this divine abode as “mine”.
+- *madhi thavazh kudumi* – thirumalai which has peaks which are being touched by the floating moon like pregnant women would climb a hill (slowly and elegantly). padhi (abode) can be explained as mAlirunjOlai itself or the divine abode **in** mAlirunjOlai.
+- *padhi adhu Eththi ezhuvadhu payanE* – Engaging in actions which are fitting to the nature of the AthmA and being uplifted is the goal; others are non-goals. payan – prayOjanam (goal) – prApyam (goal to be reached).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Second pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Enjoying the dhivyadhESam that has azhagar’s thirumalai (sacred hill) is the ultimate goal”.
+Second pAsuram. AzhwAr says “Enjoying the dhivyadhESam that has azhagar’s thirumalai (sacred hill) is the ultimate goal”.
 
 *sadhiriLa madavAr thAzhchchiyai madhiyAdhu*  
 *adhirkural sangaththu azhagar tham kOyil*  
 *madhi thavazh kudumi mAlirunjOlai*  
 *padhi adhu Eththi ezhuvadhu payanE*
 
-One should not be attached to the words and actions of intelligent and youthful damsels who mesmerise others; instead one’s goal should be to praise the well-known place of thirumAlirunjOlai and rise; this thirumAlirunjOlai is the divine mountainous abode of azhagar [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), having many tall peaks which are touched by the moon; azhagar emperumAn has unsurpassed beauty due to having SrI pAnchajanyam that is blowing (due to the joy acquired from the togetherness). This pAsuram is spoken by [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) towards his mind/heart.
+One should not be attached to the words and actions of intelligent and youthful damsels who mesmerise others; instead one’s goal should be to praise the well-known place of thirumAlirunjOlai and rise; this thirumAlirunjOlai is the divine mountainous abode of azhagar emperumAn, having many tall peaks which are touched by the moon; azhagar emperumAn has unsurpassed beauty due to having SrI pAnchajanyam that is blowing (due to the joy acquired from the togetherness). This pAsuram is spoken by AzhwAr towards his mind/heart.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
@@ -366,8 +335,7 @@ One should not be attached to the words and actions of intelligent and youthful 
 मदि तवळ्‌ कुडुमि मालिरुंजोलै  
 पदि अदु वेत्ति ऎळुवदु पयने
 
-अंदरिनी मंत्रमुग्दुलनु चेसे तॆलिवैन यव्वन कन्यल माटलु विनि मैमरिचिपोकूडदु; बदुलुगा 
-तिरुमालिरुंजोलै अने प्रसिद्ध दिव्य देशान्नि कीर्तिंचालनि तन लक्ष्यंगा पॆट्टुकॊनि पैकि ऎदगालि; पर्वत प्रांतमुलो उन्न ई तिरुमालिरुंजोलै अळगर् ऎंबॆरुमान्ल दिव्य देशमु, चंद्रुडिनि ताके ऎत्तैन शिखरालु उन्न प्रांतमदि; ई अळगर् ऎंबॆरुमान् श्री पांचजन्यमुतो अद्भुत सौंदर्यमुतो दर्शनमिस्तुन्नारु. ई पाशुरान्नि आळ्वार् तन मनस्सुकि चॆप्पुकुंटुन्नारु.
+अंदरिनी मंत्रमुग्दुलनु चेसे तॆलिवैन यव्वन कन्यल माटलु विनि मैमरिचिपोकूडदु; बदुलुगा तिरुमालिरुंजोलै अने प्रसिद्ध दिव्य देशान्नि कीर्तिंचालनि तन लक्ष्यंगा पॆट्टुकॊनि पैकि ऎदगालि; पर्वत प्रांतमुलो उन्न ई तिरुमालिरुंजोलै अळगर् ऎंबॆरुमान्ल दिव्य देशमु, चंद्रुडिनि ताके ऎत्तैन शिखरालु उन्न प्रांतमदि; ई अळगर् ऎंबॆरुमान् श्री पांचजन्यमुतो अद्भुत सौंदर्यमुतो दर्शनमिस्तुन्नारु. ई पाशुरान्नि आळ्वार् तन मनस्सुकि चॆप्पुकुंटुन्नारु.
 </details>
 </details>
 </details>

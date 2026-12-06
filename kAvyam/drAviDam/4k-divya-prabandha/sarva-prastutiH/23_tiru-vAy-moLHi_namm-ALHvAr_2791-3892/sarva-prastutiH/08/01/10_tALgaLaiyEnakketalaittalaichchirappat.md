@@ -175,25 +175,24 @@ My Sire, I know you intend showering on poor me favours many.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the tenth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “As you have greatly favoured me by granting your divine feet, in fulfilling my desire, I am offering myself to you as gratitude”.
+In the tenth pAsuram, AzhwAr says “As you have greatly favoured me by granting your divine feet, in fulfilling my desire, I am offering myself to you as gratitude”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains the radiance and greatness acquired by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) on seeing AzhwAr’s gratitude for emperumAn’s favour matching AzhwAr’s desire.
+Subsequently, AzhwAr mercifully explains the radiance and greatness acquired by emperumAn on seeing AzhwAr’s gratitude for emperumAn’s favour matching AzhwAr’s desire.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction. Granting his divine feet implies [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) making [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) realise his incompatibility with samsAram and inability to cope in emperumAn’s separation
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction. Granting his divine feet implies emperumAn making AzhwAr realise his incompatibility with samsAram and inability to cope in emperumAn’s separation
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -233,82 +232,32 @@ periya appanE – Oh lord who favoured matching your greatness!
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-Showing great love as if embracing the shoulders of my own self, to have full satisfaction , I unconditionally offered it \[soul\] as a gratitude for [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who greatly favoured me by granting his divine feet to exist exclusively for me, to have me shine more and more; oh one who is having radiance! You are having thousand shoulders! You are having thousand divine heads! You are having thousand eyes which appear like matching flowers! You are having thousand divine feet! You are having thousand divine names! Oh lord who favoured matching your greatness for me! Implies “Oh one who is having such radiance and greatness! You have become greatly benevolent towards me”.
+Showing great love as if embracing the shoulders of my own self, to have full satisfaction , I unconditionally offered it \[soul\] as a gratitude for emperumAn who greatly favoured me by granting his divine feet to exist exclusively for me, to have me shine more and more; oh one who is having radiance! You are having thousand shoulders! You are having thousand divine heads! You are having thousand eyes which appear like matching flowers! You are having thousand divine feet! You are having thousand divine names! Oh lord who favoured matching your greatness for me! Implies “Oh one who is having such radiance and greatness! You have become greatly benevolent towards me”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *thALgaLai enakkE thalaith thalaich chiRappath thandha* – As said in
-  [thiruvAimozhi
-  7.10.5](https://divyaprabandham.koyil.org/index.php/2018/11/thiruvaimozhi-7-10-5-malaradip-podhugal/)
-  “*palar adiyAr munbaruLiya*” (granting his grace in the presence of
-  many servitors) – even as SrI vAlmeeki bhagavAn, mudhalAzhwArgaL et al
-  are present, you granted your special grace upon me to have me shine
-  greatly; saying “fully granting your grace”.
-- *pEr udhavi* – Not granting according to the level of me who is
-  accepting, but granting according to your level \[of greatness\].
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thALgaLai enakkE thalaith thalaich chiRappath thandha* – As said in thiruvAimozhi 7.10.5 “*palar adiyAr munbaruLiya*” (granting his grace in the presence of many servitors) – even as SrI vAlmeeki bhagavAn, mudhalAzhwArgaL et al are present, you granted your special grace upon me to have me shine greatly; saying “fully granting your grace”.
+- *pEr udhavi* – Not granting according to the level of me who is accepting, but granting according to your level \[of greatness\].
 - *kaimmARA* – as prathyupakAram (return of favour).
-- *thOLgaLai Arath thazhuvi* – As one would embrace his daughter and
-  present her to the groom, here too, the formless AthmA acquired feet,
-  shoulders etc out of gratefulness, so that
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) can embrace
-  it and offer it. Due to the delight, AzhwAr forgot about his own words
-  such as in [thiruvAimozhi
-  2.3.4](https://divyaprabandham.koyil.org/index.php/2016/02/thiruvaimozhi-2-3-4-enadhu-aviyul/)
-  “*enadhAvi yAr? yAn Ar?*” (neither the actions of the AthmA nor the
-  doership of the AthmA that is submitting are under my control) and in
-  [thiruvAimozhi
-  8.1.8](https://divyaprabandham.koyil.org/index.php/2019/02/thiruvaimozhi-8-1-8-manandha-peraya/)
-  “*manamum vAsagamum seygaiyum yAnum nIdhAnE*” (my mind, speech, body
-  and self are all your attributes).
-- *en uyirai aRavilai seyydhanan* – I unconditionally gave myself to
-  your highness to exclusively exist for you.
-- *sOdhI* – As [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
-  submitted in bewilderment something which does not belong to him as
-  his own belonging, he too, accepted it in bewilderment as if he
-  received something which does not already belong too him, and became
-  radiant; he remained as said in samkshEpa rAmAyaNam 85 “… *vijvara:
-  …*” (having his fever removed, SrI rAma is happy).
-- *thOLgaL …* –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is praising
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  after seeing his completeness which is acquired by him on seeing
-  AzhwAr who previously called out for him due to the loss, but now
-  engaging with him out of gratitude. Just as AzhwAr’s self grew feet
-  and shoulders due to thinking about his favours, emperumAn’s sadhEka
-  rUpa (immutable form) became Satha SAkam (with thousands of limbs). Is
-  it believable that sarvESvaran who is avAptha samastha kAman (one who
-  has no unfulfilled desires) will become blissful like this on
-  attaining a samsAri (AzhwAr who was engaged previously in worldly
-  activities)? Though one may be an emperor who rules over the world and
-  may have nothing new to be attained, when it comes to his consort,
-  will he not have desires? As avAptha samastha kAmathvam (being with no
-  unfulfilled desires) is found in authentic scriptures, so is his
-  ASritha vAthsalyam (motherly care towards his devotees), and hence can
-  both not be accepted as they are? AzhwAr praises emperumAn saying
-  “Giving joy to me and seeing that joy, he is becoming blissful!”
-- *thamiyanEn* –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is thinking
-  about his loneliness in doubting
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  svarUpam \[7th pAsuram\] and ASritha pArathanthriyam \[4th pAsuram\].
-- *periya appanE* – Your favour is not limited! You did not show your
-  mercy due to any noble quality that is present in me, but due to the
-  prApthi (natural connection/responsibility).
+- *thOLgaLai Arath thazhuvi* – As one would embrace his daughter and present her to the groom, here too, the formless AthmA acquired feet, shoulders etc out of gratefulness, so that AzhwAr can embrace it and offer it. Due to the delight, AzhwAr forgot about his own words such as in thiruvAimozhi 2.3.4 “*enadhAvi yAr? yAn Ar?*” (neither the actions of the AthmA nor the doership of the AthmA that is submitting are under my control) and in thiruvAimozhi 8.1.8 “*manamum vAsagamum seygaiyum yAnum nIdhAnE*” (my mind, speech, body and self are all your attributes).
+- *en uyirai aRavilai seyydhanan* – I unconditionally gave myself to your highness to exclusively exist for you.
+- *sOdhI* – As AzhwAr submitted in bewilderment something which does not belong to him as his own belonging, he too, accepted it in bewilderment as if he received something which does not already belong too him, and became radiant; he remained as said in samkshEpa rAmAyaNam 85 “… *vijvara: …*” (having his fever removed, SrI rAma is happy).
+- *thOLgaL …* – AzhwAr is praising emperumAn after seeing his completeness which is acquired by him on seeing AzhwAr who previously called out for him due to the loss, but now engaging with him out of gratitude. Just as AzhwAr’s self grew feet and shoulders due to thinking about his favours, emperumAn’s sadhEka rUpa (immutable form) became Satha SAkam (with thousands of limbs). Is it believable that sarvESvaran who is avAptha samastha kAman (one who has no unfulfilled desires) will become blissful like this on attaining a samsAri (AzhwAr who was engaged previously in worldly activities)? Though one may be an emperor who rules over the world and may have nothing new to be attained, when it comes to his consort, will he not have desires? As avAptha samastha kAmathvam (being with no unfulfilled desires) is found in authentic scriptures, so is his ASritha vAthsalyam (motherly care towards his devotees), and hence can both not be accepted as they are? AzhwAr praises emperumAn saying “Giving joy to me and seeing that joy, he is becoming blissful!”
+- *thamiyanEn* – AzhwAr is thinking about his loneliness in doubting emperumAn‘s svarUpam \[7th pAsuram\] and ASritha pArathanthriyam \[4th pAsuram\].
+- *periya appanE* – Your favour is not limited! You did not show your mercy due to any noble quality that is present in me, but due to the prApthi (natural connection/responsibility).
 </details>
 </details>
 </details>

@@ -164,25 +164,24 @@ The Āḻvār wonders who indeed shall be lucky to achieve his ambition of enjoy
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the ninth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I am perishing here  in not seeing thirunAvAy. Now, who are those fortunate ones who enjoy thirunAvAy?” as dhaSaratha chakravarthi said in “*nathEmanushyA: dhEvA:*“.
+In the ninth pAsuram, AzhwAr says “I am perishing here  in not seeing thirunAvAy. Now, who are those fortunate ones who enjoy thirunAvAy?” as dhaSaratha chakravarthi said in “*nathEmanushyA: dhEvA:*“.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -214,53 +213,24 @@ ISwara who is difficult to be seen for all dhEvathAs and for sages such as sanak
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *dhEvar munivarkku enRum kANdaRku ariyan* – One who is difficult to be
-  seen for brahmA et al \[dhEvas\] and for sanaka et al \[sages\]
-  always, by their own efforts.
-- *mUvar mudhalvan* – Incarnating amidst brahmA and rudhra \[as vishNu\]
-  and controlling them; or being the controller of brahmA, rudhra and
-  indhra.
-- *oru mU ulagu ALi* – Ruling over the three worlds \[bhU:, bhuva: and
-  svarga\] through indhra; or being the distinguished leader of the
-  three layered universe.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *dhEvar munivarkku enRum kANdaRku ariyan* – One who is difficult to be seen for brahmA et al \[dhEvas\] and for sanaka et al \[sages\] always, by their own efforts.
+- *mUvar mudhalvan* – Incarnating amidst brahmA and rudhra \[as vishNu\] and controlling them; or being the controller of brahmA, rudhra and indhra.
+- *oru mU ulagu ALi* – Ruling over the three worlds \[bhU:, bhuva: and svarga\] through indhra; or being the distinguished leader of the three layered universe.
 - *dhEvan* – One who is different from all entities.
-- *virumbi uRaiyum thirunAvAy* – The abode where such
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  is the controller of all, greatly relishes and stays in the abode as
-  if he has no place to stay, thinking “This is the apt abode to protect
-  my devotees”.
-- *yAvar aNugap peRuvAr ini* – I am perishing here; now who will get
-  this! As said in SrI rAmAyaNam ayOdhyA kANdam 64.69 “*nathEmanushyA:*”
-  (they are not humans), they cannot be counted along with humans. With
-  “*ini*“, it is highlighted that “I am finished”. With “*andhO*“, it is
-  implied that “Why is he not going through my state?”.
-  “*nathEmanushyA:*” – they can not be counted along the mortal beings.
-  “*dhEvA:”* – They have to be counted along with those who can
-  eternally enjoy bhagavAn. “*yE chAru Subha kuNdalam …*” – Who is that
-  most fortunate person who will get to see the decorated face of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  after surviving for fourteen years \[bharathAzhwAn waiting for SrI
-  rAma\]? Those who enjoy emperumAn here at a particular time are
-  greater than nithyasUris who enjoy him constantly; thiruviruththam 79
-  “*viNNuLArilum sIriyarE*” (those who constantly worship emperumAn here
-  in this word are greater than nithyasUris\]. “*varshE pancha dhaSE
-  puna:*” – Only those who remain in the fifteenth year from now, after
-  spending fourteen years, will get to see SrI rAma. dhaSaratha
-  chakravarthi thinks that his time is up.
+- *virumbi uRaiyum thirunAvAy* – The abode where such emperumAn who is the controller of all, greatly relishes and stays in the abode as if he has no place to stay, thinking “This is the apt abode to protect my devotees”.
+- *yAvar aNugap peRuvAr ini* – I am perishing here; now who will get this! As said in SrI rAmAyaNam ayOdhyA kANdam 64.69 “*nathEmanushyA:*” (they are not humans), they cannot be counted along with humans. With “*ini*“, it is highlighted that “I am finished”. With “*andhO*“, it is implied that “Why is he not going through my state?”. “*nathEmanushyA:*” – they can not be counted along the mortal beings. “*dhEvA:”* – They have to be counted along with those who can eternally enjoy bhagavAn. “*yE chAru Subha kuNdalam …*” – Who is that most fortunate person who will get to see the decorated face of emperumAn after surviving for fourteen years \[bharathAzhwAn waiting for SrI rAma\]? Those who enjoy emperumAn here at a particular time are greater than nithyasUris who enjoy him constantly; thiruviruththam 79 “*viNNuLArilum sIriyarE*” (those who constantly worship emperumAn here in this word are greater than nithyasUris\]. “*varshE pancha dhaSE puna:*” – Only those who remain in the fifteenth year from now, after spending fourteen years, will get to see SrI rAma. dhaSaratha chakravarthi thinks that his time is up.
 </details>
 </details>
 </details>

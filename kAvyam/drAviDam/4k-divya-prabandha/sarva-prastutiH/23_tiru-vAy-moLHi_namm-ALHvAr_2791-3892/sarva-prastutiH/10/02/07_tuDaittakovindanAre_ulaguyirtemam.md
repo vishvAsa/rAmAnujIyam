@@ -177,25 +177,24 @@ And then put them back into the respective folds.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the seventh pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “As one goes and serves sarvESvaran who is mercifully resting in thiruvananthapuram, our sorrow of not serving him previously will be eliminated immediately”.
+In the seventh pAsuram, AzhwAr says “As one goes and serves sarvESvaran who is mercifully resting in thiruvananthapuram, our sorrow of not serving him previously will be eliminated immediately”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -221,7 +220,7 @@ madaith thalai – in the entrance of the canals
 vALai pAyum – the (schools of fish) jumping around joyfully  
 vayal aNi – having the field as decoration  
 ananthapuram – in thiruvananthapuram  
-kadaiththalai – in the divine entrance**  ** sIykkap peRRAl – if we engage in sweeping the floor etc  
+kadaiththalai – in the divine entrance   sIykkap peRRAl – if we engage in sweeping the floor etc  
 kadu vinai – great sorrow (of not attaining opportunity to do kainkaryam)  
 kaLaiyalAm – can be eliminated.
 </details>
@@ -233,46 +232,25 @@ emperumAn, who is known as gOvindha, himself created the worlds, the creatures, 
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *thudaiththa gOvindhanArE …* – thudaikkai – annihilating. Annihilation
-  precedes creation. mahAbhAratham sabhA parvam 38.23 “*krishNa Eva hi
-  lOkAnAm uthpaththirapichAbyaya:*” (krishNa is the cause for all
-  worlds), periyAzhwAr thirumozhi 1.1.6 “*vaiyam Ezhum kaNdAL piLLai
-  vAyuLE*” (mother yaSOdhA saw the whole creation in krishNa’s mouth).
-- *ulagu uyir …* – One who created the world, celestial beings and other
-  sentient beings. When they started violating their limits, he
-  annihilated them, and subsequently he gave them the senses/bodies
-  which are necessary to attain the purushArtham (goal), and protected
-  them.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thudaiththa gOvindhanArE …* – thudaikkai – annihilating. Annihilation precedes creation. mahAbhAratham sabhA parvam 38.23 “*krishNa Eva hi lOkAnAm uthpaththirapichAbyaya:*” (krishNa is the cause for all worlds), periyAzhwAr thirumozhi 1.1.6 “*vaiyam Ezhum kaNdAL piLLai vAyuLE*” (mother yaSOdhA saw the whole creation in krishNa’s mouth).
+- *ulagu uyir …* – One who created the world, celestial beings and other sentient beings. When they started violating their limits, he annihilated them, and subsequently he gave them the senses/bodies which are necessary to attain the purushArtham (goal), and protected them.
 - *em parama mUrththi* – sarvESvaran who is humble towards his devotees.
-- *pAmbaNaip paLLi koNdAn* – One who mercifully reclined on
-  thiruvananthAzhwAn (AdhiSEsha) in the created world, for the
-  protection of the residents of the world. His,
-- *madaiththalai …* – In the abode which is decorated with fields where
-  the (schools of) fish joyfully jump around and reside in the entrance
-  of the canals, due to the abundant availability of water; just as
-  mukthAthmAs reside in paramapadham singing sAma gAnam, even the
-  animals reside joyfully in this abode.
-- *kadaiththalai sIykkap peRRAl* – If we get to perform divine sweeping
-  kainkaryam at the sannidhi entrance.
-- *kadu vinai kaLaiyalAmE* – All the sorrows due to not performing
-  service will be eliminated. After acquiring SEshathva gyAnam
-  (knowledge of being a servitor), the sorrow of not having done service
-  cannot be eliminated by prAyaSchiththam (atonement) \[it will only go
-  by engaging in kainkaryam fully\].
+- *pAmbaNaip paLLi koNdAn* – One who mercifully reclined on thiruvananthAzhwAn (AdhiSEsha) in the created world, for the protection of the residents of the world. His,
+- *madaiththalai …* – In the abode which is decorated with fields where the (schools of) fish joyfully jump around and reside in the entrance of the canals, due to the abundant availability of water; just as mukthAthmAs reside in paramapadham singing sAma gAnam, even the animals reside joyfully in this abode.
+- *kadaiththalai sIykkap peRRAl* – If we get to perform divine sweeping kainkaryam at the sannidhi entrance.
+- *kadu vinai kaLaiyalAmE* – All the sorrows due to not performing service will be eliminated. After acquiring SEshathva gyAnam (knowledge of being a servitor), the sorrow of not having done service cannot be eliminated by prAyaSchiththam (atonement) \[it will only go by engaging in kainkaryam fully\].
 </details>
 </details>
 </details>

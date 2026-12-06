@@ -186,25 +186,24 @@ Any but You. May You, alas! call me up to Your lotus feet.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the third pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You who are the controller for the true nature, existence etc of the very prideful brahmA, ISAna et al, should, alas, accept me who has no other means for deliverance without you”.
+In the third pAsuram, AzhwAr says “You who are the controller for the true nature, existence etc of the very prideful brahmA, ISAna et al, should, alas, accept me who has no other means for deliverance without you”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -242,83 +241,39 @@ Being perfectly enjoyable for me, having distinguished form like an unpierced, p
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *kUvik koLLAy* – AzhwAr who said “kUvik koLLAy” in previous pAsuram is
-  repeating the same here, just like one who is thirsty would repeatedly
-  say “water, water”. AzhwAr has no other words to say, even though his
-  sorrow keeps increasing. It is not sufficient if emperumAn invites and
-  accepts AzhwAr; he has to come, invite and accept AzhwAr. Even when my
-  sorrow increases greatly, it is not proper for me to come and attain
-  you; that will cause disrepute to you as well; SrI rAmAyaNam yudhdha
-  kANdam 30.30 “*Saraisthu sankulAm kruthvA lankAm parabalAthdhana:, mAm
-  nayEdhyadhi kAkuthstha: thath thasya sadhruSam bhavEth*” (it will be
-  appropriate for SrI rAma, who is capable of annihilating enemies, to
-  agitate lankA with his arrows and redeem me) – for the one who thinks
-  as said in [thiruvAimozhi
-  9.3.9](https://divyaprabandham.koyil.org/index.php/2019/07/thiruvaimozhi-9-3-9-thozhudhu-mamalar/)
-  “*ezhudhum ennum idhu migai Adhalin*” (Since it is superfluous to
-  think “we will set out to worship you”), it is not necessary to
-  explicitly say that our going there is not desirable for him. It is
-  apt for him only to arrive and accept us.
-- *andhO!* – It is sad that I have to explain that it is not apt for
-  you!
-- *en pollAk karumANikkamE* – If you are not you \[with such beautiful
-  form\], we can say “we can go and see you when you invite us”. Were
-  you to think that you will invite us and accept us in proper sequence
-  at a later time, why did you manifest your beauty and make us fully
-  exist for you?
-- *en pollAk karumANikkam* – Unpierced precious gem. Three explanations
-  – a) precious gem which is not enjoyed so far by anyone; b) since his
-  beauty is not comparable in this world and is totally different from
-  the beauty of any other entity, it is known as pollA (very
-  distinguished); c) that which will ward off evil eyes.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kUvik koLLAy* – AzhwAr who said “kUvik koLLAy” in previous pAsuram is repeating the same here, just like one who is thirsty would repeatedly say “water, water”. AzhwAr has no other words to say, even though his sorrow keeps increasing. It is not sufficient if emperumAn invites and accepts AzhwAr; he has to come, invite and accept AzhwAr. Even when my sorrow increases greatly, it is not proper for me to come and attain you; that will cause disrepute to you as well; SrI rAmAyaNam yudhdha kANdam 30.30 “*Saraisthu sankulAm kruthvA lankAm parabalAthdhana:, mAm nayEdhyadhi kAkuthstha: thath thasya sadhruSam bhavEth*” (it will be appropriate for SrI rAma, who is capable of annihilating enemies, to agitate lankA with his arrows and redeem me) – for the one who thinks as said in thiruvAimozhi 9.3.9 “*ezhudhum ennum idhu migai Adhalin*” (Since it is superfluous to think “we will set out to worship you”), it is not necessary to explicitly say that our going there is not desirable for him. It is apt for him only to arrive and accept us.
+- *andhO!* – It is sad that I have to explain that it is not apt for you!
+- *en pollAk karumANikkamE* – If you are not you \[with such beautiful form\], we can say “we can go and see you when you invite us”. Were you to think that you will invite us and accept us in proper sequence at a later time, why did you manifest your beauty and make us fully exist for you?
+- *en pollAk karumANikkam* – Unpierced precious gem. Three explanations – a) precious gem which is not enjoyed so far by anyone; b) since his beauty is not comparable in this world and is totally different from the beauty of any other entity, it is known as pollA (very distinguished); c) that which will ward off evil eyes.
 
 When asked “Even if I am so distinguished, should you not see your own svarUpam (true nature) and remain pacified?” AzhwAr says “For that, first, should I not survive in your absence?”
 
-- *AvikkOr paRRuk kombu ninnalAl aRiginRilEn nAn* – A supporting pole is
-  required. Can a creeper stand on its own without the supporting pole?
-  Will it grow after cutting off its roots? I am not seeing any cause to
-  uplift myself other than you; as said in SrI rAmAyaNam ayOdhyA kANdam
-  53.31 “*na cha sIthA thvayA hInA nachAhamapi rAghava*” (Oh rAghava! I
-  too will not sustain in separation from you just as sIthA would not).
+- *AvikkOr paRRuk kombu ninnalAl aRiginRilEn nAn* – A supporting pole is required. Can a creeper stand on its own without the supporting pole? Will it grow after cutting off its roots? I am not seeing any cause to uplift myself other than you; as said in SrI rAmAyaNam ayOdhyA kANdam 53.31 “*na cha sIthA thvayA hInA nachAhamapi rAghava*” (Oh rAghava! I too will not sustain in separation from you just as sIthA would not).
 
 When asked “So, should you also not put in some effort for your result?” AzhwAr says,
 
-- *mEvi …* – Are the brahmA et al putting efforts for their own result!
-  Oh one who is helping even those \[brahmA et al\] who don’t say
-  “*AvikkOr paRRuk kombu*“! brahmA et al won’t say “*AvikkOr paRRuk
-  kombu*“, because they do not know how to say that; nithyasUris won’t
-  say because they don’t have ego, and there is no need for them now.
-- *mEvith thozhum* – On other times, they \[dhEvathAs\] will face off
-  with each other; but when they are in trouble, they will gather
-  together and worship emperumAn. Oh one who is the root for the divine
-  lotus on his divine navel which is the origin for all the dhEvathAs
-  such as brahmA et al who worship without pride!
-- *umbar andha adhuvE* – Oh one who is the attainable goal for
-  nithyasUris who are greater than the dhEvathAs! “adhu” indicates
-  bhagavAn being known in well established pramANam (SAsthram). You who
-  are the controller of nithyasUris and dhEvathAs such as brahmA et al,
-  should come, invite me and accept me.
+- *mEvi …* – Are the brahmA et al putting efforts for their own result! Oh one who is helping even those \[brahmA et al\] who don’t say “*AvikkOr paRRuk kombu*“! brahmA et al won’t say “*AvikkOr paRRuk kombu*“, because they do not know how to say that; nithyasUris won’t say because they don’t have ego, and there is no need for them now.
+- *mEvith thozhum* – On other times, they \[dhEvathAs\] will face off with each other; but when they are in trouble, they will gather together and worship emperumAn. Oh one who is the root for the divine lotus on his divine navel which is the origin for all the dhEvathAs such as brahmA et al who worship without pride!
+- *umbar andha adhuvE* – Oh one who is the attainable goal for nithyasUris who are greater than the dhEvathAs! “adhu” indicates bhagavAn being known in well established pramANam (SAsthram). You who are the controller of nithyasUris and dhEvathAs such as brahmA et al, should come, invite me and accept me.
 
 By this pAsuram, AzhwAr has mercifully explained that the sAmAnAdhikaraNyam (bhagavAn being the substratum for everything) which is explained previously and subsequently, is by the cause-effect relationship; chAndhOgya upanishath 3-14-1 “*sarvam kalvidham brahma thajjalAnithi*” (all these are brahmam due to being created, sustained and annihilated in that brahmam).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Third pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You who are the controller for the true nature, existence etc of the very prideful brahmA, ISAna et al, should, alas, accept me who has no other means for deliverance without you”.
+Third pAsuram. AzhwAr says “You who are the controller for the true nature, existence etc of the very prideful brahmA, ISAna et al, should, alas, accept me who has no other means for deliverance without you”.
 
 *kUvik koLLAy vandhandhO! en pollAk karumANikkamE!*  
 *Avikku Or paRRuk kombu ninnalAl aRiginRilEn nAn  

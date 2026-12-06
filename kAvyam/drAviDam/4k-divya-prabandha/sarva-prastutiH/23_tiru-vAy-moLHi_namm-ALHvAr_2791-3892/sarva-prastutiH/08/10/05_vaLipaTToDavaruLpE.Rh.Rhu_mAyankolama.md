@@ -171,25 +171,24 @@ The Āḻvār is gradually working up the unique bliss of service unto the Lord�
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fifth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Even if I go to thirunAdu (paramapadham) and attain the ultimate goal of serving him there and even if I get all of the previously mentioned aiSwaryam (worldly wealth) etc, would they match taking birth in this samsAram and singing thiruvAimozhi for the pleasure of SrIvaishNavas?”
+In the fifth pAsuram, AzhwAr says “Even if I go to thirunAdu (paramapadham) and attain the ultimate goal of serving him there and even if I get all of the previously mentioned aiSwaryam (worldly wealth) etc, would they match taking birth in this samsAram and singing thiruvAimozhi for the pleasure of SrIvaishNavas?”
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -234,67 +233,35 @@ sarvESvara has amazing nature, form, qualities and wealth; even if I attained su
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *vazhipattu Oda aruL peRRu* – Acquiring his mercy to engage in nithya
-  kainkaryam (eternal service) in the proper manner.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vazhipattu Oda aruL peRRu* – Acquiring his mercy to engage in nithya kainkaryam (eternal service) in the proper manner.
 - *mAyan* – One who is amazing due to his beauty, simplicity etc.
-- *kOlam malar adik kIzh* – Under the divine feet which appear like
-  attractive flower.
-- *suzhipattu Odum sudarch chOdhi veLLaththu* – In paramapadham which
-  has waves of radiance which whirls around like a flood. It is said in
-  mahAbhAratham AraNya parvam “*athyarkAnaladhIptham thath sthAnam*”
-  ([SrIman
-  nArAyaNan](http://acharyas.koyil.org/index.php/sriman-narayanan/)’s
-  divine abode parampadham is many thousands of times more radiant than
-  the sun and moon).
-- *inbuRRu irundhAlum* – As said in thaiththirIya upanishath
-  Anandhavalli 7 “*EshahyEvAnandhayAthi*” (he
-  – [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) –
-  himself makes jIvAthmA ecstatic), even if he gives joy and I become
-  the enjoyer.
-- *muzhudhum* – Even if the previously explained aiSwaryam etc are
-  included along.
-- *izhipattu Odum udalinil piRandhu* – Taking birth in this body which
-  is considered as the most lowly.
-- *than sIr* – The auspicious qualities which will even drown the
-  nithyasUris.
-- *yAn kaRRu* – I who am a nithyasamsAri (eternally bound in this
-  material world), who am not qualified to learn them, learn and know
-  them.
-- *mozhipattu Odum* – As they cannot be held inside, they overflow as
-  words.
-- *kavi amudham nugarchchi uRumO* – Would all of those match enjoying
-  this nectar of thiruvAimozhi?
-- *sudarch chOdhi veLLaththu inbuRRu irundhAlum muzhudhum* – He himself
-  said “*avan adiyAr siRu mA manisarAy ennai ANdAr ingE thiriya – naRu
-  mA virai nANmalar adik kIzh pugudhal uRumO*” (when his great devotees
-  are present here, would it be apt to go under the divine feet of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/));
-  leaving even that, he is saying “*kavi amudham nugarchchi uRumO
-  muzhudhum*” (would all of those match enjoying thiruvAimozhi?). Is
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) leaving that
-  (serving devotees)? No. Since he has said in thiruvAimozhi 9.4.9
-  “*thoNdarkkamudhuNNach chol mAlaigaL sonnEn*” (I recited these
-  garlands of words, to have the devotees drink them as nectar), this is
-  how AzhwAr is serving them.
+- *kOlam malar adik kIzh* – Under the divine feet which appear like attractive flower.
+- *suzhipattu Odum sudarch chOdhi veLLaththu* – In paramapadham which has waves of radiance which whirls around like a flood. It is said in mahAbhAratham AraNya parvam “*athyarkAnaladhIptham thath sthAnam*” (SrIman nArAyaNan’s divine abode parampadham is many thousands of times more radiant than the sun and moon).
+- *inbuRRu irundhAlum* – As said in thaiththirIya upanishath Anandhavalli 7 “*EshahyEvAnandhayAthi*” (he – emperumAn – himself makes jIvAthmA ecstatic), even if he gives joy and I become the enjoyer.
+- *muzhudhum* – Even if the previously explained aiSwaryam etc are included along.
+- *izhipattu Odum udalinil piRandhu* – Taking birth in this body which is considered as the most lowly.
+- *than sIr* – The auspicious qualities which will even drown the nithyasUris.
+- *yAn kaRRu* – I who am a nithyasamsAri (eternally bound in this material world), who am not qualified to learn them, learn and know them.
+- *mozhipattu Odum* – As they cannot be held inside, they overflow as words.
+- *kavi amudham nugarchchi uRumO* – Would all of those match enjoying this nectar of thiruvAimozhi?
+- *sudarch chOdhi veLLaththu inbuRRu irundhAlum muzhudhum* – He himself said “*avan adiyAr siRu mA manisarAy ennai ANdAr ingE thiriya – naRu mA virai nANmalar adik kIzh pugudhal uRumO*” (when his great devotees are present here, would it be apt to go under the divine feet of emperumAn); leaving even that, he is saying “*kavi amudham nugarchchi uRumO muzhudhum*” (would all of those match enjoying thiruvAimozhi?). Is AzhwAr leaving that (serving devotees)? No. Since he has said in thiruvAimozhi 9.4.9 “*thoNdarkkamudhuNNach chol mAlaigaL sonnEn*” (I recited these garlands of words, to have the devotees drink them as nectar), this is how AzhwAr is serving them.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Fifth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Even if I go to thirunAdu (paramapadham) and attain the ultimate goal of serving him there and even if I get all of the previously mentioned aiSwaryam (worldly wealth) etc, would they match taking birth in this samsAram and singing thiruvAimozhi for the pleasure of SrIvaishNavas?”
+Fifth pAsuram. AzhwAr says “Even if I go to thirunAdu (paramapadham) and attain the ultimate goal of serving him there and even if I get all of the previously mentioned aiSwaryam (worldly wealth) etc, would they match taking birth in this samsAram and singing thiruvAimozhi for the pleasure of SrIvaishNavas?”
 
 *vazhipattOda aruL peRRu mAyan kOla malar adik kIzh*  
 *suzhipattOdum sudarch chOdhi veLLaththu inbuRRirundhAlum*  
@@ -337,8 +304,7 @@ sarvESvara has amazing nature, form, qualities and wealth; even if I attained su
 इळि पट्टोडुं उडलिनिल्‌ पिऱंदु तन्‌ शीर्‌ यान्‌ कऱ्ऱु  
 मॊळि पट्टोडुं कवियमुदं नुगर्चि उऱुमो? मुळुदुमे
 
-सर्वेश्वरुडु अद्भुतमैन स्वभावं, स्वरूपं, गुणालु मरियु ऐश्वर्यमु कलिगि उंटाडु; सर्वेश्वरुडि कृपतो सरैन नडवडिनि अलवर्चुकॊनि नित्यमू प्रकाशमु वॆदजल्ले आतडि दिव्य तिरुवडिनि यंदु आनंदमुगा 
-उंडिपोयिनप्पटिकी, इंतकु मुंदु विवरिंचिन ऐश्वर्यमु  कैवल्यमु मॊदलैनवि साधिंचिनप्पटिकी, ई क्षुद्र अणगारिन शरीरंलो जन्मिंचि अतडि गुणालनु नेर्चुकॊनि अतडिनि कीर्तिस्तू तेनॆल कवितलनु पाडुतू आनंदिंचडानिकि सरितूगुतुंदा?
+सर्वेश्वरुडु अद्भुतमैन स्वभावं, स्वरूपं, गुणालु मरियु ऐश्वर्यमु कलिगि उंटाडु; सर्वेश्वरुडि कृपतो सरैन नडवडिनि अलवर्चुकॊनि नित्यमू प्रकाशमु वॆदजल्ले आतडि दिव्य तिरुवडिनि यंदु आनंदमुगा उंडिपोयिनप्पटिकी, इंतकु मुंदु विवरिंचिन ऐश्वर्यमु  कैवल्यमु मॊदलैनवि साधिंचिनप्पटिकी, ई क्षुद्र अणगारिन शरीरंलो जन्मिंचि अतडि गुणालनु नेर्चुकॊनि अतडिनि कीर्तिस्तू तेनॆल कवितलनु पाडुतू आनंदिंचडानिकि सरितूगुतुंदा?
 </details>
 </details>
 </details>

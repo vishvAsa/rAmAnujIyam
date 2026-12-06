@@ -205,25 +205,24 @@ That this mean fellow may on His lotus eyes feast, how futile!
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In fourth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I, who is very lowly, am calling out to see [sarvESvara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is desired to be seen by brahmA et al and cannot be seen by even them; How shameless of me!”.
+In fourth pAsuram, AzhwAr says “I, who is very lowly, am calling out to see sarvESvara who is desired to be seen by brahmA et al and cannot be seen by even them; How shameless of me!”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “What is the use of me shamelessly calling out for [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who cannot be seen by dhEvathAs such as brahmA et al, to appear in front of me with his attractive, beautiful form?”.
+Subsequently, AzhwAr says “What is the use of me shamelessly calling out for emperumAn who cannot be seen by dhEvathAs such as brahmA et al, to appear in front of me with his attractive, beautiful form?”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Fourth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) calls out for [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) to be seen by him; he says – What is the use of desiring “I want to see the divine form which is enjoyed by nithyasUris (eternally free souls of paramapadham) who are never touched by samsAram, and which cannot be seen by brahmA, indhra et al”? The reason for this  \[desire\] is – my shamelessness and lack of knowledge.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fourth pAsuram. AzhwAr calls out for emperumAn to be seen by him; he says – What is the use of desiring “I want to see the divine form which is enjoyed by nithyasUris (eternally free souls of paramapadham) who are never touched by samsAram, and which cannot be seen by brahmA, indhra et al”? The reason for this  \[desire\] is – my shamelessness and lack of knowledge.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -249,7 +248,7 @@ enRu enRu – saying repeatedly
 nANam illA – shamelessly  
 siRu thagaiyEn – having lowly nature  
 nAn – I  
-ingu – in this world which takes me away from bhagavath vishayam ([bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) related matters)  
+ingu – in this world which takes me away from bhagavath vishayam (bhagavAn related matters)  
 alaRRuvadhu – to lament  
 en – what is the use?
 </details>
@@ -261,75 +260,27 @@ Oh my father/lord who is having such greatness that even dhEvas such as brahmA e
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *kANa vandhu* – Not merely experiencing your form in the mind, but you
-  should appear physically to be seen by my eyes – says
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/); another
-  explanation – I should see and enjoy your arrival right from when your
-  commence your journey towards me.  AzhwAr says “*ANich chem pon mEni
-  endhAy – en kaN mugappE – ninRaruLAy*” (my lord who has pure, best
-  gold like form, kindly stand in front of me). As said in
-  thiruviruththam 85 “*maRROppArai illA ANip ponnE*” (the best gold like
-  lord, who has no one comparable to him), even the best gold of this
-  world which is said in [thiruvAimozhi
-  3.1.2](https://divyaprabandham.koyil.org/index.php/2016/07/thiruvaimozhi-3-1-2-katturaikkil/)
-  “*sutturaiththa nan pon un thirumEni oLi ovvAdhu*”  (Even the shine of
-  the best molten gold is not comparable to your divine form’s shine)
-  appears without shine when compared to him. If the best gold is rubbed
-  on the rubbing stone of the tongue (of AzhwAr) and placed in the wax
-  of the heart (of AzhwAr), it will fail the test.
-- *sem pon mEni endhAy* –
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  enslaved [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) by
-  showing his form which is said as in thirunedunthANdagam 10
-  “*ponnAnAy*” (You are gold). This is explaining the changes which
-  happen in emperumAn’s form which remains EkarUpa (changeless), when he
-  sees AzhwAr.
-- *thAmaraik kaN piRazha* – His divine eyes light up \[with loving
-  agitation\] on seeing him, like an agitated ocean rising with
-  topsy-turvy waves; another explanation – shining brightly. Oh
-  emperumAn who made me exist exclusively for you by manifesting your
-  divine form which resembles the best gold!
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kANa vandhu* – Not merely experiencing your form in the mind, but you should appear physically to be seen by my eyes – says AzhwAr; another explanation – I should see and enjoy your arrival right from when your commence your journey towards me.  AzhwAr says “*ANich chem pon mEni endhAy – en kaN mugappE – ninRaruLAy*” (my lord who has pure, best gold like form, kindly stand in front of me). As said in thiruviruththam 85 “*maRROppArai illA ANip ponnE*” (the best gold like lord, who has no one comparable to him), even the best gold of this world which is said in thiruvAimozhi 3.1.2 “*sutturaiththa nan pon un thirumEni oLi ovvAdhu*”  (Even the shine of the best molten gold is not comparable to your divine form’s shine) appears without shine when compared to him. If the best gold is rubbed on the rubbing stone of the tongue (of AzhwAr) and placed in the wax of the heart (of AzhwAr), it will fail the test.
+- *sem pon mEni endhAy* – emperumAn enslaved AzhwAr by showing his form which is said as in thirunedunthANdagam 10 “*ponnAnAy*” (You are gold). This is explaining the changes which happen in emperumAn’s form which remains EkarUpa (changeless), when he sees AzhwAr.
+- *thAmaraik kaN piRazha* – His divine eyes light up \[with loving agitation\] on seeing him, like an agitated ocean rising with topsy-turvy waves; another explanation – shining brightly. Oh emperumAn who made me exist exclusively for you by manifesting your divine form which resembles the best gold!
 - *ninRu aruLAy* – You have to stand in the vicinity of my eyes.
-- *enRu enRu* – When he arrives in front, those who are with ulterior
-  motives as explained in “*dhEhi mE dhadhami thE*” (*quid pro quo* –
-  you give me something and I will give you this) will say \[whatever is
-  to be said\] once \[But
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) will keep
-  praising
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
-  since he is not seeking for any ulterior benefits\].
-- *nANam illA* – Who is saying the words that are to be said by whom
-  \[AzhwAr is saying the words of nithyasUris here which he feels as
-  inapt\]? I who is not contemplating my own previous state and thus
-  being shameless.
-- *siRu thagaiyEn* – Me who is very lowly. thagai – aLavu –
-  knowledge/greatness. siRu thagai – means lack of knowledge/greatness.
-- *nAn ingu alaRRuvadhen* – What is the use of calling out to him from a
-  place where he cannot place his divine feet? \[Or, What is use of
-  calling out to him from a place where he cannot be served properly?\].
-- *pENi* … – Can he be seen by those (dhEvathAs) who do not place their
-  feet on the earth? As said in uththara mImAmsA 1.3.25
-  “*thadhuparyapibAdharAyaNassambhavAth*“, even brahmA et al engage in
-  upAsanam (worship) of lord. pENugai – desiring, which indicates
-  upAsanam. There is greatness of not being seen by even those celestial
-  beings who worship him; How can I, such shameless, ignorant person,
-  lament to see him? AzhwAr considers himself very inferior that when
-  compared to him even brahmA et al (dhEvathAs) appear to be like
-  nithyasUris.
+- *enRu enRu* – When he arrives in front, those who are with ulterior motives as explained in “*dhEhi mE dhadhami thE*” (*quid pro quo* – you give me something and I will give you this) will say \[whatever is to be said\] once \[But AzhwAr will keep praising emperumAn, since he is not seeking for any ulterior benefits\].
+- *nANam illA* – Who is saying the words that are to be said by whom \[AzhwAr is saying the words of nithyasUris here which he feels as inapt\]? I who is not contemplating my own previous state and thus being shameless.
+- *siRu thagaiyEn* – Me who is very lowly. thagai – aLavu – knowledge/greatness. siRu thagai – means lack of knowledge/greatness.
+- *nAn ingu alaRRuvadhen* – What is the use of calling out to him from a place where he cannot place his divine feet? \[Or, What is use of calling out to him from a place where he cannot be served properly?\].
+- *pENi* … – Can he be seen by those (dhEvathAs) who do not place their feet on the earth? As said in uththara mImAmsA 1.3.25 “*thadhuparyapibAdharAyaNassambhavAth*“, even brahmA et al engage in upAsanam (worship) of lord. pENugai – desiring, which indicates upAsanam. There is greatness of not being seen by even those celestial beings who worship him; How can I, such shameless, ignorant person, lament to see him? AzhwAr considers himself very inferior that when compared to him even brahmA et al (dhEvathAs) appear to be like nithyasUris.
 </details>
 </details>
 </details>

@@ -174,25 +174,24 @@ When the momentous churning of the Milk-ocean took place, so great was the uphea
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the second pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is enjoying [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s act of churning the ocean.
+In the second pAsuram, AzhwAr is enjoying emperumAn‘s act of churning the ocean.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -236,51 +235,29 @@ On that day when sarvESvara, the great benefactor, caused great festivity for th
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *ARu malaikku edhirndhu Odum oli* – As the mountain *manthara* was
-  anchored into the ocean, the ocean became agitated, the mountain went
-  in deep and a pit was created; water, will naturally flow towards the
-  lower regions.
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is hearing
-  the sound of the rivers flowing in the opposite direction, towards the
-  mountain.
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  blessed [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) with
-  divine knowledge so that AzhwAr sees everything from past, present and
-  future, in front of his eyes.
-- *aravu URu sulAy malai thEykkum oli* – URu – body. sulAy – coiling.
-  The sound which arises when the body of vAsuki was engaged in
-  churning.
-- *kadal mARu suzhanRu azhaikkinRa oli* – When *manthara* mountain was
-  anchored and churned, the bottom of the ocean came up and the top of
-  the ocean went down. This sound of the waves smashing at each other
-  was like a battle between bulls.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ARu malaikku edhirndhu Odum oli* – As the mountain *manthara* was anchored into the ocean, the ocean became agitated, the mountain went in deep and a pit was created; water, will naturally flow towards the lower regions. AzhwAr is hearing the sound of the rivers flowing in the opposite direction, towards the mountain. emperumAn blessed AzhwAr with divine knowledge so that AzhwAr sees everything from past, present and future, in front of his eyes.
+- *aravu URu sulAy malai thEykkum oli* – URu – body. sulAy – coiling. The sound which arises when the body of vAsuki was engaged in churning.
+- *kadal mARu suzhanRu azhaikkinRa oli* – When *manthara* mountain was anchored and churned, the bottom of the ocean came up and the top of the ocean went down. This sound of the waves smashing at each other was like a battle between bulls.
 - *appan* – benefactor.
-- *sARu pada* – The nectar which came out of the ocean, to make the
-  water as residue.  Alternative explanation – sARu means uthsavam
-  (festival). Saying “the bring in festivity in the dhEvas camp”.
-  Implying that the as nectar touched the water, and festivities
-  occurred.
-- *amudham koNda ARE* – All of these occurred during the churning \[of
-  the ocean\] for nectar.
+- *sARu pada* – The nectar which came out of the ocean, to make the water as residue.  Alternative explanation – sARu means uthsavam (festival). Saying “the bring in festivity in the dhEvas camp”. Implying that the as nectar touched the water, and festivities occurred.
+- *amudham koNda ARE* – All of these occurred during the churning \[of the ocean\] for nectar.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Second pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is enjoying [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s act of churning the ocean.
+Second pAsuram. AzhwAr is enjoying emperumAn‘s act of churning the ocean.
 
 *ARu malaikku edhirndhOdum oli ara*  
 *vURusulAy malai thEykkum oli kadal*  

@@ -236,25 +236,24 @@ My ills will be rooted out and you I shall attain.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-First pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) cries out with grief saying “You gave me the body which is to be used to surrender unto you; but I have instead gone in its (bodily) ways and gone astray; when will I see you?”.
+First pAsuram – AzhwAr cries out with grief saying “You gave me the body which is to be used to surrender unto you; but I have instead gone in its (bodily) ways and gone astray; when will I see you?”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-First pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You have created this universe and bestowed me body and senses to worship you; I am using those for worldly pleasures and gone astray; you have to tell me, who is in this situation , as to when I will reach you”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+First pAsuram. AzhwAr says “You have created this universe and bestowed me body and senses to worship you; I am using those for worldly pleasures and gone astray; you have to tell me, who is in this situation , as to when I will reach you”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -287,143 +286,40 @@ en nAL – when is that?
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-Oh [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who created the universe that has 3 types of water and because of such magnanimous act similar to that of dark clouds (that shower the rain irrespective of land or water), you became my saviour! During the time of such srushti (creation), having merciful heart, you gave me (to reach you) a body; but in such day when I have become pitiable having gone in such body’s ways (that adds bondage) and am suffering (in garbha (womb), naraka (hell) etc), for such me, plucking and throwing out my karmas with its traces, to destroy the diseases (in the form of ahankAram (considering oneself to be body), artha (worldly wealth), kAma (worldly pleasure) etc) which are caused by such karmas, after me being ungrateful, when will I (who used the senses that were supposed to be favourable towards you, against you) unite with you (who is the primary saviour)?
+Oh emperumAn who created the universe that has 3 types of water and because of such magnanimous act similar to that of dark clouds (that shower the rain irrespective of land or water), you became my saviour! During the time of such srushti (creation), having merciful heart, you gave me (to reach you) a body; but in such day when I have become pitiable having gone in such body’s ways (that adds bondage) and am suffering (in garbha (womb), naraka (hell) etc), for such me, plucking and throwing out my karmas with its traces, to destroy the diseases (in the form of ahankAram (considering oneself to be body), artha (worldly wealth), kAma (worldly pleasure) etc) which are caused by such karmas, after me being ungrateful, when will I (who used the senses that were supposed to be favourable towards you, against you) unite with you (who is the primary saviour)?
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *munnIr* – River water, ground water and rain water. As said in manu
-  smruthi 1.8 “*apa Eva sasarjAdhau*” (that supreme being first created
-  water), first created water and then created the aNda (universe
-  containing 14 layers from brahma lOkam at the top till pAthALa lOkam
-  at the bottom).
-- *gyAlam padaiththa* –
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  created this universe with diverse forms. Seeing the
-  [jIv](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)[AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)[s](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  in a helpless state, being overwhelmed by compassion, he created the
-  universe thinking “let them acquire body and senses to be uplifted”.
-- *em mugil vaNNanE* – Though
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  creates to help every one,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) considers it
-  as “*madhartham*” (for me). Like if a person performs great penances
-  and brings the rains, many will reap the benefit, AzhwAr thinks,
-  because
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  created the universe for me, all the
-  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s
-  in the universe benefited too. AzhwAr says “*mugil vaNNan*” (cloud
-  like) to highlight the qualities of cloud such as helping everyone and
-  helping without expecting anything in return.
-- *an nAL* – That time when the
-  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  was without any body/senses, being covered by subtle matter (the state
-  of matter during deluge) and being qualified to accept the mercy.
-- *nI* – At that time, you who helped, since you consider it (the loss
-  of AthmAs) as your own loss as said in mahOpanishath “*sa EkAki na
-  ramEtha*” (he is not happy when being alone \[as the
-  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s
-  are in subtle state, without any means to express themselves, they are
-  as good as non-existing\].
-- *thandha* – you bestowed the body so that it can bow at your divine
-  feet and attain you.
-- *nI thandha* – bestowed by you, who is very compassionate. Instead of
-  the AthmAs requesting you, you yourself bestowed out of your
-  compassion. The rarity of acquiring human body is explained in SrI
-  bhAgavatham 11.2.28 “*dhurlabhO mAnushO dhEha:*” (It is very difficult
-  to acquire human body) etc. Why is this (act of bestowing
-  bodies/senses) explained as a favour? Is creation not happening based
-  on karma? Though creation happens based on karma as said in
-  “*yaugapadhyam anugraha kAryam*” (the whole universe(s) is created at
-  once out of
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
-  mercy on seeing the plight of
-  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s
-  without any body/senses). SrIrangarAja sthavam 2.41
-  “*achidhaviSEshithAn praLayasImani samsaratha:
-  karaNakaLEbararirgatayithum dhayamAnamanA: …*” (In the state of
-  deluge, seeing the plight of chEthanas (souls) who are as good as
-  achEthana (matter) \[due to lack of body/senses\], you, with
-  compassionate heart, to bestow them body and senses, with your divine
-  will, transformed the primordial (subtle) matter into gross forms such
-  as mahAn, ahankAram,  pancha bhUthams etc). Like an emperor would
-  release the prisoners on special occasions, you out of your mercy,
-  blessed the souls with bodies and senses.
-- *Akkaiyin vazhi uzhalvEn* – You bestowed me the body with a particular
-  intent; but I went with the ways of the body \[instead of following
-  your will\]. [embAr](http://acharyas.koyil.org/index.php/embar/)
-  explained this as “When we are supposed to push the boat to reach
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and
-  enjoy him, like those who don’t understand the value of the boat and
-  move along with the flow to end up in the ocean, I went along with
-  worldly pleasures and caused disaster to self”.
-- *vennAL* – Once knowledge about the true nature of the self is
-  acquired, the time spent in this material realm would feel like sIthA
-  pirAtti’s \[unbearable\] stay in lankA in separation from SrI rAma.
-  For [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), when in
-  separation from
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
-  it feels like he is being burnt – so he says “*vem nAL*” (hot day).
-- *nOy* – birth \[birth itself is considered as a disease that is to be
-  cured\]. SrI bharathAzhwAn’s disease was unlike chAthurthikam (a type
-  of fever which is considered deadly that will kill very quickly), it
-  is due to separation from SrI rAma \[which lasted for 14 long years\];
-  in the same manner,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s disease
-  (of separation from
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/))
-  is also well-known.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *munnIr* – River water, ground water and rain water. As said in manu smruthi 1.8 “*apa Eva sasarjAdhau*” (that supreme being first created water), first created water and then created the aNda (universe containing 14 layers from brahma lOkam at the top till pAthALa lOkam at the bottom).
+- *gyAlam padaiththa* – emperumAn who created this universe with diverse forms. Seeing the jIvAthmAs in a helpless state, being overwhelmed by compassion, he created the universe thinking “let them acquire body and senses to be uplifted”.
+- *em mugil vaNNanE* – Though bhagavAn creates to help every one, AzhwAr considers it as “*madhartham*” (for me). Like if a person performs great penances and brings the rains, many will reap the benefit, AzhwAr thinks, because emperumAn created the universe for me, all the AthmAs in the universe benefited too. AzhwAr says “*mugil vaNNan*” (cloud like) to highlight the qualities of cloud such as helping everyone and helping without expecting anything in return.
+- *an nAL* – That time when the AthmA was without any body/senses, being covered by subtle matter (the state of matter during deluge) and being qualified to accept the mercy.
+- *nI* – At that time, you who helped, since you consider it (the loss of AthmAs) as your own loss as said in mahOpanishath “*sa EkAki na ramEtha*” (he is not happy when being alone \[as the AthmAs are in subtle state, without any means to express themselves, they are as good as non-existing\].
+- *thandha* – you bestowed the body so that it can bow at your divine feet and attain you.
+- *nI thandha* – bestowed by you, who is very compassionate. Instead of the AthmAs requesting you, you yourself bestowed out of your compassion. The rarity of acquiring human body is explained in SrI bhAgavatham 11.2.28 “*dhurlabhO mAnushO dhEha:*” (It is very difficult to acquire human body) etc. Why is this (act of bestowing bodies/senses) explained as a favour? Is creation not happening based on karma? Though creation happens based on karma as said in “*yaugapadhyam anugraha kAryam*” (the whole universe(s) is created at once out of bhagavAn‘s mercy on seeing the plight of jIvAthmAs without any body/senses). SrIrangarAja sthavam 2.41 “*achidhaviSEshithAn praLayasImani samsaratha: karaNakaLEbararirgatayithum dhayamAnamanA: …*” (In the state of deluge, seeing the plight of chEthanas (souls) who are as good as achEthana (matter) \[due to lack of body/senses\], you, with compassionate heart, to bestow them body and senses, with your divine will, transformed the primordial (subtle) matter into gross forms such as mahAn, ahankAram,  pancha bhUthams etc). Like an emperor would release the prisoners on special occasions, you out of your mercy, blessed the souls with bodies and senses.
+- *Akkaiyin vazhi uzhalvEn* – You bestowed me the body with a particular intent; but I went with the ways of the body \[instead of following your will\]. embAr explained this as “When we are supposed to push the boat to reach emperumAn and enjoy him, like those who don’t understand the value of the boat and move along with the flow to end up in the ocean, I went along with worldly pleasures and caused disaster to self”.
+- *vennAL* – Once knowledge about the true nature of the self is acquired, the time spent in this material realm would feel like sIthA pirAtti’s \[unbearable\] stay in lankA in separation from SrI rAma. For AzhwAr, when in separation from bhagavAn, it feels like he is being burnt – so he says “*vem nAL*” (hot day).
+- *nOy* – birth \[birth itself is considered as a disease that is to be cured\]. SrI bharathAzhwAn’s disease was unlike chAthurthikam (a type of fever which is considered deadly that will kill very quickly), it is due to separation from SrI rAma \[which lasted for 14 long years\]; in the same manner, AzhwAr‘s disease (of separation from bhagavAn) is also well-known.
 - *vIya* – to eradicate.
-- *vinaigaLai vEraRap pAyndhu* – SrI rAmAyaNam sundhara kANdam 37.6
-  “*rAkshasAnAm kshayam kruthvA sUdhayithvA cha rAvaNam \|
-  lankAmunmUlithAm kruthvA kadhAdhrakshyathi mAm pathi: \|\|*” (My
-  husband SrI rAm will cause destruction for the rAkshasas, kill rAvaNa
-  and destroy lankA completely and will see me always” –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) too desires
-  that his hurdles are eradicated like this – i.e., eradicating the
-  avidhyA (ignorance) etc along with their impressions, that cause the
-  grief of separation. From “*pAyndhu*“, we can understand the anger of
-  AzhwAr towards such hurdles. AzhwAr is saying “How can I do this
-  (eliminating hurdles) which can only be done by
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
-  who is all capable?”.
-- *ennAL* – I am not saying that “I want this now”. I will be happy if
-  you tell me when you will bestow that to me. As said in SrI rAmAyaNam
-  yudhdha kANdam 127.1 “*pUrNE chathurdhaSE varshE …*” (after completing
-  14 full years SrI rAma, elder brother of SrI lakshmaNa arrived at
-  bharadhwAja maharishi’s ASramam on a panchami day and worshipped the
-  maharishi).
-- *yAn* – me who used the body and senses for worldly pleasures and
-  inflicted this disaster on myself.
-- *unnai* – You who can be requested to give a solution for the disaster
-  I have caused upon myself.
+- *vinaigaLai vEraRap pAyndhu* – SrI rAmAyaNam sundhara kANdam 37.6 “*rAkshasAnAm kshayam kruthvA sUdhayithvA cha rAvaNam \| lankAmunmUlithAm kruthvA kadhAdhrakshyathi mAm pathi: \|\|*” (My husband SrI rAm will cause destruction for the rAkshasas, kill rAvaNa and destroy lankA completely and will see me always” – AzhwAr too desires that his hurdles are eradicated like this – i.e., eradicating the avidhyA (ignorance) etc along with their impressions, that cause the grief of separation. From “*pAyndhu*“, we can understand the anger of AzhwAr towards such hurdles. AzhwAr is saying “How can I do this (eliminating hurdles) which can only be done by bhagavAn, who is all capable?”.
+- *ennAL* – I am not saying that “I want this now”. I will be happy if you tell me when you will bestow that to me. As said in SrI rAmAyaNam yudhdha kANdam 127.1 “*pUrNE chathurdhaSE varshE …*” (after completing 14 full years SrI rAma, elder brother of SrI lakshmaNa arrived at bharadhwAja maharishi’s ASramam on a panchami day and worshipped the maharishi).
+- *yAn* – me who used the body and senses for worldly pleasures and inflicted this disaster on myself.
+- *unnai* – You who can be requested to give a solution for the disaster I have caused upon myself.
 - *ini* – After having destroyed the tools/mercy that was given by you.
-- *ini vandhu kUduvanE* – Previous
-  [AchAryas](http://acharyas.koyil.org/) would explain this as
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) giving up
-  thinking “Is it even possible to reach him?”. But
-  [emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/)
-  explains “AzhwAr is of the nature that if he gives up, he will be
-  finished. He would give up in ninth pAsuram and
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  will appear immediately and convince him in the tenth pAsuram”. So
-  here AzhwAr is saying “Tell me the day when you have arranged for me
-  to reach you”.
+- *ini vandhu kUduvanE* – Previous AchAryas would explain this as AzhwAr giving up thinking “Is it even possible to reach him?”. But emperumAnAr explains “AzhwAr is of the nature that if he gives up, he will be finished. He would give up in ninth pAsuram and emperumAn will appear immediately and convince him in the tenth pAsuram”. So here AzhwAr is saying “Tell me the day when you have arranged for me to reach you”.
 </details>
 </details>
 </details>

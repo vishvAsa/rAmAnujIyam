@@ -168,25 +168,24 @@ The intricate glory of the Lord with its innumerable facets defies description a
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the ninth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) meditates upon [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) having gyAnEndhriyams (organs of knowledge), karmEndhriyam (organs of action) and pleasures such as Sabdha etc, as his wealth.
+In the ninth pAsuram, AzhwAr meditates upon emperumAn having gyAnEndhriyams (organs of knowledge), karmEndhriyam (organs of action) and pleasures such as Sabdha etc, as his wealth.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -222,32 +221,22 @@ Oh krishNa who enslaved me! In which manner, you mercifully remain? If we set ou
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *enna iyaRkaigaLAl enganE ninRittAy en kaNNA* – With what type of
-  nature and in what forms, do you remain? Oh krishNa who is obedient
-  towards me!
-- *thunnu …* – You are the controller for all the organs such as
-  karmEndhriyam and gyAnEndhriyam which are closely located, and for the
-  pleasures such as Sabdha etc which are meditated upon and desired for.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *enna iyaRkaigaLAl enganE ninRittAy en kaNNA* – With what type of nature and in what forms, do you remain? Oh krishNa who is obedient towards me!
+- *thunnu …* – You are the controller for all the organs such as karmEndhriyam and gyAnEndhriyam which are closely located, and for the pleasures such as Sabdha etc which are meditated upon and desired for.
 - *unnai uNara uRil* – If we set out to know you.
-- *ulappu illai nuNukkangaLE* – There is no end for your greatness. As
-  said in “*aNIyAmsam* *aNIyasAm*” (one who is very subtle), AthmAs have
-  pervaded achith (insentient objects) everywhere, and
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
-  pervading both AthmAs and achith, in a subtle manner.
+- *ulappu illai nuNukkangaLE* – There is no end for your greatness. As said in “*aNIyAmsam* *aNIyasAm*” (one who is very subtle), AthmAs have pervaded achith (insentient objects) everywhere, and emperumAn is pervading both AthmAs and achith, in a subtle manner.
 </details>
 </details>
 </details>

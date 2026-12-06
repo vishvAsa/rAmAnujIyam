@@ -322,29 +322,28 @@ yadasti yannAsti sa vipravarya ॥ (V.P. 2.12.38)
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
-Starting with this pAsuram, the [previous pAsuram](https://divyaprabandham.koyil.org/?p=1985 "thiruvAimozhi – 1.1.3 – ilanathu udaiyanithu") is explained in detail.
+Starting with this pAsuram, the previous pAsuram is explained in detail.
 
-**Highlights from [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-It is explained that the svarUpam (true nature) and svabhAvam (characteristics) of different entities which are identified through different words are completely under the control of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) according to sAmAnAdhikaraNyam.
+It is explained that the svarUpam (true nature) and svabhAvam (characteristics) of different entities which are identified through different words are completely under the control of bhagavAn according to sAmAnAdhikaraNyam.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](https://acharyas.koyil.org/index.php/2013/03/22/vadhi-kesari-azhagiya-manavala-jiyar-english/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-In the next 3 pAsurams (starting with this one), the svarUpam (true nature), sthithi (existence), pravruththi (actions) etc of the entities in this leelA vibhUthi are explained as being totally controlled by [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/). In this pAsuram, [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) explains that the svarUpam of all the entities are explained as being totally controlled by [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) through sAmAnAdhikaraNyam.
+In the next 3 pAsurams (starting with this one), the svarUpam (true nature), sthithi (existence), pravruththi (actions) etc of the entities in this leelA vibhUthi are explained as being totally controlled by bhagavAn. In this pAsuram, nammAzhwAr explains that the svarUpam of all the entities are explained as being totally controlled by bhagavAn through sAmAnAdhikaraNyam.
 
-**Highlights from [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-Very similar to [vAdhi kEsari azhagiya maNavALa jIyar](https://acharyas.koyil.org/index.php/2013/03/22/vadhi-kesari-azhagiya-manavala-jiyar-english/)**‘**s introduction.
+Very similar to vAdhi kEsari azhagiya maNavALa jIyar**‘**s introduction.
 
-**Highlights from [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)  **
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+In the previous pAsuram, AzhwAr enjoyed bhagavAn‘s wealth of leelA vibhUthi. While only few pAsurams explained nithya vibhUthi, why are there many pAsurams explaining leelA vibhUthi? nithya vibhUthi (paramapadham) fully follows bhagavAn‘s heart as explained in thiruvAimozhi 4.9.10 “*oNdodiyAL thirumagaLum nIyumE nilAniRpa*” (Only srImahAlakshmi and you are visible in parampadham – meaning others are so submissive and subdued in service to the two of you). So there is nothing special in saying that everything is under his full control there. But in this leelA vibhUthi, jIvAthmAs acquire bodies according to their karmA and follow the will of bhagavAn according to the circumstances here. Only in this vibhUthi we see anya sEshathvam (being dependant on other dhEvathAs), sva svAthanthriyam (being fully independent) etc . Thus it is more important to establish that leelA vibhUthi is under full control of bhagavAn.
 
-In the [previous pAsuram](https://divyaprabandham.koyil.org/?p=1985 "thiruvAimozhi – 1.1.3 – ilanathu udaiyanithu"), AzhwAr enjoyed [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s wealth of leelA vibhUthi. While only few pAsurams explained nithya vibhUthi, why are there many pAsurams explaining leelA vibhUthi? nithya vibhUthi (paramapadham) fully follows [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s heart as explained in thiruvAimozhi 4.9.10 “*oNdodiyAL thirumagaLum nIyumE nilAniRpa*” (Only [srImahAlakshmi](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) and you are visible in parampadham – meaning others are so submissive and subdued in service to the two of you). So there is nothing special in saying that everything is under his full control there. But in this leelA vibhUthi, [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s acquire bodies according to their karmA and follow the will of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) according to the circumstances here. Only in this vibhUthi we see anya sEshathvam (being dependant on other dhEvathAs), sva svAthanthriyam (being fully independent) etc . Thus it is more important to establish that leelA vibhUthi is under full control of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
+In the next 3 pAsurams (starting with this),  the nature, characteristics and actions are established as being fully controlled by bhagavAn. In the subsequent (7th) pAsuram the sarIra – Athma (sarIri) bhAvam between the universe and Iswara is explained. In the subsequent (8th) pAsuram kudhrushtis (those who dont accept vEdham as authority) are defeated. In the 9th pAsuram, sUnyavAdhi (philosopher of voidness) is defeated. In the 10th pAsuram, his all-pervading nature is explained. In the 11th pAsuram, the fruits of reciting the decad are explained.
 
-In the next 3 pAsurams (starting with this),  the nature, characteristics and actions are established as being fully controlled by [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/). In the subsequent (7th) pAsuram the sarIra – Athma (sarIri) bhAvam between the universe and [Iswara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is explained. In the subsequent (8th) pAsuram kudhrushtis (those who dont accept vEdham as authority) are defeated. In the 9th pAsuram, sUnyavAdhi (philosopher of voidness) is defeated. In the 10th pAsuram, his all-pervading nature is explained. In the 11th pAsuram, the fruits of reciting the decad are explained.
-
-In this pAsuram, srushti (creation), aNu pravEsam (all-pervading nature) etc are explained as fully dependent on [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) both in subtle (cause) and gross (effect) states.
+In this pAsuram, srushti (creation), aNu pravEsam (all-pervading nature) etc are explained as fully dependent on bhagavAn both in subtle (cause) and gross (effect) states.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -377,106 +376,33 @@ Ay ninRa avar – one has become such objects
 
 bhagavAn is the one who has become (is the antharyAmi of) all entities (male, female, insentient, temporary ones) which are identified by different words to indicate their proximity (nearby, faraway, in-between etc) which are good or bad and which existed in the past, exist now or will come to existence in the future.
 
-In short, all words point to [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) only. Whatever words missed are also to be included here. This means all objects of all times are under the full control of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
+In short, all words point to bhagavAn only. Whatever words missed are also to be included here. This means all objects of all times are under the full control of bhagavAn.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-This pAsuram explains that [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) controls all entities that are referred by different words.
+This pAsuram explains that bhagavAn controls all entities that are referred by different words.
 
-**Highlights from [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+Very similar to vAdhi kEsari azhagiya maNavALa jIyar‘s vyAkyAnam.
 
-Very similar to [vAdhi kEsari azhagiya maNavALa jIyar](https://acharyas.koyil.org/index.php/2013/03/22/vadhi-kesari-azhagiya-manavala-jiyar-english/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)‘s vyAkyAnam**
+Very similar to nampiLLai‘s vyAkyAnam.
 
-Very similar to [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)  **
-
-- *Amavai Ayavai* – all past and future aspects. When past and future
-  are explained, that includes present as well.
-- *AyninRa* – those entities that exist. When these entities are
-  considered as they are, aikyam (sameness/oneness) can not be explained
-  (since each entity is distinct naturally).
-- Any word (relating to matter) represents three aspects – the [achith
-  (insentient/body)](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/),
-  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  who is the abhimAni of that
-  [achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/)
-  (the
-  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  who controls that
-  [achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/))
-  and
-  [paramAthmA](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  who is the antharyAmi (in-dwelling soul) of that
-  [jIvathmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/).
-  (For example, when we say “sheep” – that indicates the sheep’s
-  [body](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/),
-  the
-  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  inside the sheep’s
-  [body](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/)
-  which control’s the
-  [body](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/)
-  and finally the
-  [paramAthmA](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  which controls that
-  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/).
-  It is explained by
-  [emperumAnAr](https://acharyas.koyil.org/index.php/2012/09/06/emperumanar/)
-  in vEdhArththa sangraham that one who is not learned in vEdhAntham
-  will only see the sheep’s body but the learned ones will see all 3
-  entities through that word).
-- This pAsuram reflects the same meaning of chAndhOgya upanishath vAkyam
-  (statement) “*idham sarvam brahma kalu*” (isn’t this all
-  [brahmam](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)?)
-  and “*thathvamasi*” (that
-  [brahmam](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  which has the entire universe as its body is the same
-  [brahmam](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  that has you
-  ([AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/))
-  as its body as well). Here the real meaning of thathvamasi is
-  beautifully explained. In the [first
-  pAsuram](https://divyaprabandham.koyil.org/?p=1903 "thiruvAimozhi – 1.1.1 – uyarvaRa uyarnalam"),
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
-  auspicious qualities, being in the spiritual realm and having divine
-  form were explained. In the [second
-  pAsuram](https://divyaprabandham.koyil.org/?p=1969 "thiruvAimozhi – 1.1.2 – mananagamalamaRa"),
-  his glorious nature was explained. “*thath*” in “*thathvamasi*” refers
-  to previously explained
-  [brahmam](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  with such great qualities which is explained by the “*avar*”
-  (respectable him) at the end of this pAsuram. “*Ay ninRa*” explains
-  [paramAthmA](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  which exists along with the
-  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s
-  and [achith
-  (matter)](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/).
-  Thus, oneness of
-  [brahmam](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  and
-  [chith](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)/[achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/)
-  is explained through sAmAnadhikaraNyam – that the same
-  [brahmam](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  is the substratum for all
-  [chith](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  and
-  [achith](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/).
-- Thus, by expressly identifying all types of entities in relation to
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
-  their true nature being fully controlled by
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  is established in this pAsuram.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *Amavai Ayavai* – all past and future aspects. When past and future are explained, that includes present as well.
+- *AyninRa* – those entities that exist. When these entities are considered as they are, aikyam (sameness/oneness) can not be explained (since each entity is distinct naturally).
+- Any word (relating to matter) represents three aspects – the achith (insentient/body), jIvAthmA who is the abhimAni of that achith (the jIvAthmA who controls that achith) and paramAthmA who is the antharyAmi (in-dwelling soul) of that jIvathmA. (For example, when we say “sheep” – that indicates the sheep’s body, the jIvAthmA inside the sheep’s body which control’s the body and finally the paramAthmA which controls that jIvAthmA. It is explained by emperumAnAr in vEdhArththa sangraham that one who is not learned in vEdhAntham will only see the sheep’s body but the learned ones will see all 3 entities through that word).
+- This pAsuram reflects the same meaning of chAndhOgya upanishath vAkyam (statement) “*idham sarvam brahma kalu*” (isn’t this all brahmam?) and “*thathvamasi*” (that brahmam which has the entire universe as its body is the same brahmam that has you (AthmA) as its body as well). Here the real meaning of thathvamasi is beautifully explained. In the first pAsuram, bhagavAn‘s auspicious qualities, being in the spiritual realm and having divine form were explained. In the second pAsuram, his glorious nature was explained. “*thath*” in “*thathvamasi*” refers to previously explained brahmam with such great qualities which is explained by the “*avar*” (respectable him) at the end of this pAsuram. “*Ay ninRa*” explains paramAthmA which exists along with the jIvAthmAs and achith (matter). Thus, oneness of brahmam and chith/achith is explained through sAmAnadhikaraNyam – that the same brahmam is the substratum for all chith and achith.
+- Thus, by expressly identifying all types of entities in relation to bhagavAn, their true nature being fully controlled by bhagavAn is established in this pAsuram.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Fourth pAsuram. [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) explains that the svarUpam basic nature) of all the entities is explained as being totally controlled by [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) through sAmAnAdhikaraNyam.
+Fourth pAsuram. nammAzhwAr explains that the svarUpam basic nature) of all the entities is explained as being totally controlled by bhagavAn through sAmAnAdhikaraNyam.
 
 Note: sAmAnAdhikaraNyam means more than one aspect/attribute having one common substratum. It also means two or more words focussed on explaining a single entity.
 
@@ -485,7 +411,7 @@ Note: sAmAnAdhikaraNyam means more than one aspect/attribute having one common s
 *vIm avai ivai uvai avai nalam thIngu avai*  
 *Am avai Ay avai Ay ninRa avarE*
 
-bhagavAn is the one who has become (who is the antharyAmi of) all entities (male, female, insentient, temporary ones) which are identified by different words to indicate their proximity (nearby, faraway, in-between etc) which are good or bad and which existed in the past, exist now or will come into existence in the future. In short, all words point to [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) only. Whatever words missed are also to be included here. This means all objects at all times are under the full control of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
+bhagavAn is the one who has become (who is the antharyAmi of) all entities (male, female, insentient, temporary ones) which are identified by different words to indicate their proximity (nearby, faraway, in-between etc) which are good or bad and which existed in the past, exist now or will come into existence in the future. In short, all words point to bhagavAn only. Whatever words missed are also to be included here. This means all objects at all times are under the full control of bhagavAn.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>

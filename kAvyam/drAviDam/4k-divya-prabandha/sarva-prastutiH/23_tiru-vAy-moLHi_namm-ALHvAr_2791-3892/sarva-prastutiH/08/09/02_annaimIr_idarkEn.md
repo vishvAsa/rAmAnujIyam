@@ -175,25 +175,24 @@ The mate goes on repeating, “what can I do for this lady’s condition?” jus
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the 2nd pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friend says “She is captivated by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s beautiful ornaments”.
+In the 2nd pAsuram, parAnguSa nAyaki‘s friend says “She is captivated by emperumAn‘s beautiful ornaments”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -232,52 +231,32 @@ pugazhum – is praising
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-Oh mothers! [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is wearing a glowing, tall divine crown which resembles the sun surrounded with densely radiant rays atop the beautiful mEru mountain and not just that, resembling the planets and stars which have many types of radiance, and many types of ornaments; she is praising thiruppuliyUr which is surrounded by beautiful gardens having punnai trees, which is the abode of such sarvAdhika (greater than all) who enslaved us. What shall I do for her state? aNi mEru is a simile for emperumAn’s reddish form.
+Oh mothers! emperumAn is wearing a glowing, tall divine crown which resembles the sun surrounded with densely radiant rays atop the beautiful mEru mountain and not just that, resembling the planets and stars which have many types of radiance, and many types of ornaments; she is praising thiruppuliyUr which is surrounded by beautiful gardens having punnai trees, which is the abode of such sarvAdhika (greater than all) who enslaved us. What shall I do for her state? aNi mEru is a simile for emperumAn’s reddish form.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *annaimIr idhaRken seygEn* – This situation was neither created by you
-  nor by me; what shall I do for this?
-- *aNi …* – Distinguished sun who has radiance which is not limited to
-  what we see but is dense and fully surrounding the sun, which is
-  roaming atop the beautiful mEru mountain.
-- *anRiyum pal sudargaLum pOl* – And other luminous objects such as
-  stars etc which have similar radiance.
-- *minnu nIL mudi* – The divine crown which was explained as “*thunnu
-  sUzh sudar nAyiRu*” (sun with well surrounded radiance).
-- *Aram* – The divine necklace which is explained as in [thiruvAsiriyam
-  1](https://divyaprabandham.koyil.org/index.php/2017/07/thiruvasiriyam-1/)
-  “*am sudar madhiyam pUNdu*” (wearing the moon which has beautiful cool
-  rays).
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *annaimIr idhaRken seygEn* – This situation was neither created by you nor by me; what shall I do for this?
+- *aNi …* – Distinguished sun who has radiance which is not limited to what we see but is dense and fully surrounding the sun, which is roaming atop the beautiful mEru mountain.
+- *anRiyum pal sudargaLum pOl* – And other luminous objects such as stars etc which have similar radiance.
+- *minnu nIL mudi* – The divine crown which was explained as “*thunnu sUzh sudar nAyiRu*” (sun with well surrounded radiance).
+- *Aram* – The divine necklace which is explained as in thiruvAsiriyam 1 “*am sudar madhiyam pUNdu*” (wearing the moon which has beautiful cool rays).
 - *pal kalan* – Other divine ornaments.
-- *emperumAn* – Loving way of addressing \[addressing him as [parAnguSa
-  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) would do\].
-  My lord who remains truthful to these aspects.
-- *punnai am pozhil sUzh* – She is speaking about the pleasing gardens
-  \[in that town\]. These are the words of one \[[parAnguSa
-  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)\] who united
-  with
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in
-  the garden \[This is why she is praising the gardens\].
-- *thiruppuliyUr pugazhum ivaLE* – Dear child \[the friend speaking in
-  exclamation\]! How did she know about this town? Does she not appear
-  to be immersed in the gardens in the town, the town itself just as she
-  is immersed in his beautiful ornaments?
+- *emperumAn* – Loving way of addressing \[addressing him as parAnguSa nAyaki would do\]. My lord who remains truthful to these aspects.
+- *punnai am pozhil sUzh* – She is speaking about the pleasing gardens \[in that town\]. These are the words of one \[parAnguSa nAyaki\] who united with emperumAn in the garden \[This is why she is praising the gardens\].
+- *thiruppuliyUr pugazhum ivaLE* – Dear child \[the friend speaking in exclamation\]! How did she know about this town? Does she not appear to be immersed in the gardens in the town, the town itself just as she is immersed in his beautiful ornaments?
 </details>
 </details>
 </details>

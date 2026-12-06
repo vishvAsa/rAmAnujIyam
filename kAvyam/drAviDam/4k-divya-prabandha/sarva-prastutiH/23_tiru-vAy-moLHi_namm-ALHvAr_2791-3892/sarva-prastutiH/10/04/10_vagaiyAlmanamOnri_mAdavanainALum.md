@@ -164,25 +164,24 @@ Choice flowers, water, lamp and burn incense fine.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the tenth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) concludes with bhakthi yOgam which is spoken about here, saying “The divine feet of sarvESvaran, who is the refuge for prayOjanAntharaparas (those who see other benefits) also and who fulfills their desires, are the good refuge for bhakthimAns (followers of bhakthi yOgam) and prapannas (those who performed prapaththi) as well”.
+In the tenth pAsuram, AzhwAr concludes with bhakthi yOgam which is spoken about here, saying “The divine feet of sarvESvaran, who is the refuge for prayOjanAntharaparas (those who see other benefits) also and who fulfills their desires, are the good refuge for bhakthimAns (followers of bhakthi yOgam) and prapannas (those who performed prapaththi) as well”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -213,47 +212,21 @@ dhEvas starting with brahmA, being focussed in their hearts by ways explained in
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *vagaiyAl manam onRi* – Being focussed in the heart by the ways
-  explained in SAsthram.
-- *mAdhavanai* – One need not fear for violating the rules and
-  carelessness; whatever activities one performed to avoid the censure
-  by people, one will not reap the results. The one (SrI mahAlakshmi)
-  who would say “Should you abandon him for not following the rules
-  properly and not being careful?” is with emperumAn. With this, the
-  relationship with lakshmi is explained in that \[gIthA charama\]
-  SlOkam \[This pAsuram is further explaining charama SlOkam\]. The
-  attributes which are part of one’s nature can either be explicitly
-  mentioned or skipped; this is why in dhvayam it is explicitly
-  highlighted and in thirumanthram it is implicitly understood. It is
-  said in dhramida bhAshyam “*anthargatha guNANAm Eva dhEvathAm
-  bhajathE*” (only worshipping the lord who has qualities which are
-  hidden in his svarUpam (true nature)); as it is said that in such
-  svarUpam of bhagavAn itself, his qualities such as apahathapApmathva
-  (being untouched by sins) etc are present.
-- *nALum …* – Without any time restriction. Not having any restriction
-  in the materials used for the worship also, carrying the materials
-  which they have, brahmA et al come and surrender just as devotees will
-  arrive for periya thirunAL (brahmOthsavam, adhyayana uthsavam etc in
-  SrIrangam) from all directions; such emperumAn’s divine feet; for
-  those who surrendered to his divine feet, there is no need for seeking
-  any other refuge. For ananyaprayOjana bhakthi yOga nishtas (who
-  perform bhakthi without any expectation), he will be the grantor of
-  results and means; for prapannas (who surrendered to him only), he
-  will be the direct means.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vagaiyAl manam onRi* – Being focussed in the heart by the ways explained in SAsthram.
+- *mAdhavanai* – One need not fear for violating the rules and carelessness; whatever activities one performed to avoid the censure by people, one will not reap the results. The one (SrI mahAlakshmi) who would say “Should you abandon him for not following the rules properly and not being careful?” is with emperumAn. With this, the relationship with lakshmi is explained in that \[gIthA charama\] SlOkam \[This pAsuram is further explaining charama SlOkam\]. The attributes which are part of one’s nature can either be explicitly mentioned or skipped; this is why in dhvayam it is explicitly highlighted and in thirumanthram it is implicitly understood. It is said in dhramida bhAshyam “*anthargatha guNANAm Eva dhEvathAm bhajathE*” (only worshipping the lord who has qualities which are hidden in his svarUpam (true nature)); as it is said that in such svarUpam of bhagavAn itself, his qualities such as apahathapApmathva (being untouched by sins) etc are present.
+- *nALum …* – Without any time restriction. Not having any restriction in the materials used for the worship also, carrying the materials which they have, brahmA et al come and surrender just as devotees will arrive for periya thirunAL (brahmOthsavam, adhyayana uthsavam etc in SrIrangam) from all directions; such emperumAn’s divine feet; for those who surrendered to his divine feet, there is no need for seeking any other refuge. For ananyaprayOjana bhakthi yOga nishtas (who perform bhakthi without any expectation), he will be the grantor of results and means; for prapannas (who surrendered to him only), he will be the direct means.
 </details>
 </details>
 </details>

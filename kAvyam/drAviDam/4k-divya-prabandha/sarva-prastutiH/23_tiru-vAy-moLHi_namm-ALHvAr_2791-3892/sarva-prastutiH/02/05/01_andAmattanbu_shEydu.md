@@ -250,25 +250,24 @@ shrImad ANDavan describes this as ‘viDAyar maDuviLE serumAp pOlE sErndAn’ �
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the first pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) speaks about the splendour acquired by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) after arriving with all his entourage and uniting with AzhwAr as desired by [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) himself.
+In the first pAsuram, AzhwAr speaks about the splendour acquired by emperumAn after arriving with all his entourage and uniting with AzhwAr as desired by AzhwAr himself.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-In the first pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) enjoys [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s beautiful form that is decorated with divine ornaments.
+In the first pAsuram, AzhwAr enjoys emperumAn‘s beautiful form that is decorated with divine ornaments.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-First pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) came and united with him as he desired in thiruvAimozhi 2.3.10 “*adiyArgaL kuzhAngaLai – udan kUduvadhu enRu kolO*” (when will I join the assembly of nithyasUris agreeing with their principles?) \[Since emperumAn’s chakra, thread, garland etc are all nithyaSuris, AzhwAr’s desire of being together with them is thus fulfilled\].
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+First pAsuram – AzhwAr says that emperumAn came and united with him as he desired in thiruvAimozhi 2.3.10 “*adiyArgaL kuzhAngaLai – udan kUduvadhu enRu kolO*” (when will I join the assembly of nithyasUris agreeing with their principles?) \[Since emperumAn’s chakra, thread, garland etc are all nithyaSuris, AzhwAr’s desire of being together with them is thus fulfilled\].
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -305,112 +304,41 @@ sem pon – like reddish gold
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is the natural master and has attachment towards paramapadham, became well-placed in my heart; manifesting his supremacy, radiant crown having beautiful garland, divine weapons, sacred thread and garland appeared clearly; his eyes look like a pond of reddish lotus flowers; his reddish ripened fruit like mouth/lips resemble a lotus flower; his divine feet look like a lotus flower; his divine body shines like reddish gold.
+bhagavAn who is the natural master and has attachment towards paramapadham, became well-placed in my heart; manifesting his supremacy, radiant crown having beautiful garland, divine weapons, sacred thread and garland appeared clearly; his eyes look like a pond of reddish lotus flowers; his reddish ripened fruit like mouth/lips resemble a lotus flower; his divine feet look like a lotus flower; his divine body shines like reddish gold.
 
-Another explanation – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying that [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is having molten gold like beautiful form which is explained in antharAdhithya vidhyA, beautiful limbs such as lotus like eyes etc., beautiful ornaments such as crown, head gear etc., beautiful Sanka, chakra etc., and who is residing in Adhithya maNdalam (solar galaxy) has great attachment towards sun. He is showing the same attachment towards my heart. He is manifesting great radiance to highlight the similarity between his radiant residence of solar galaxy and my heart.
+Another explanation – AzhwAr is saying that bhagavAn who is having molten gold like beautiful form which is explained in antharAdhithya vidhyA, beautiful limbs such as lotus like eyes etc., beautiful ornaments such as crown, head gear etc., beautiful Sanka, chakra etc., and who is residing in Adhithya maNdalam (solar galaxy) has great attachment towards sun. He is showing the same attachment towards my heart. He is manifesting great radiance to highlight the similarity between his radiant residence of solar galaxy and my heart.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *andhAmaththu anbu seydhu* – Showing the same affection to me as shown
-  towards the beautiful land (parampadham). dhAmam – sthAnam \[place\].
-  Also explained as – As in *manchA: krOSanthi* (bed making noise which
-  implies those who are lying on the bed making noise), showing the same
-  affection to me as shown towards nithyasUris who are the residents of
-  paramapadham. He showed me the total affection that was shown towards
-  all the residents of nithya vibhUthi (paramapadham).
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) himself
-  mercifully said in [thiruvAimozhi
-  1.2.6](https://divyaprabandham.koyil.org/index.php/2015/05/thiruvaimozhi-1-2-6-parru-ilan/)
-  “*muRRavum ninRanan*” (firmly attached towards me).
-- *en Avi* – it shows that
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  reaches out to him, but
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) shies away
-  from him. Thinking about his previous state, he shied away; but
-  emperumAn approaches him with that itself as the reason. Like pouring
-  water on a drought stricken land, emperumAn united with my soul which
-  was explained in thiruvAimozhi 2.4.7 as “*uLLuL Avi ularndhu
-  ularndhu*” (AthmA inside the heart which is dried up).
-- *sEr* – Like a thirsty person who jumps into a pond, he united with
-  me.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *andhAmaththu anbu seydhu* – Showing the same affection to me as shown towards the beautiful land (parampadham). dhAmam – sthAnam \[place\]. Also explained as – As in *manchA: krOSanthi* (bed making noise which implies those who are lying on the bed making noise), showing the same affection to me as shown towards nithyasUris who are the residents of paramapadham. He showed me the total affection that was shown towards all the residents of nithya vibhUthi (paramapadham). AzhwAr himself mercifully said in thiruvAimozhi 1.2.6 “*muRRavum ninRanan*” (firmly attached towards me).
+- *en Avi* – it shows that emperumAn reaches out to him, but AzhwAr shies away from him. Thinking about his previous state, he shied away; but emperumAn approaches him with that itself as the reason. Like pouring water on a drought stricken land, emperumAn united with my soul which was explained in thiruvAimozhi 2.4.7 as “*uLLuL Avi ularndhu ularndhu*” (AthmA inside the heart which is dried up).
+- *sEr* – Like a thirsty person who jumps into a pond, he united with me.
 
 What is the reason for his uniting with me like this?
 
-- *ammAnukku* – because he is the natural lord/master; he has natural
-  entitlement to mingle with the residents of both realms viz., nithya
-  vibhUthi (paramapadham) and leelA vibhUthi (samsAram). Only after
-  accepting [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) as
-  his servant, he became sarvESvaran (master of all).
+- *ammAnukku* – because he is the natural lord/master; he has natural entitlement to mingle with the residents of both realms viz., nithya vibhUthi (paramapadham) and leelA vibhUthi (samsAram). Only after accepting AzhwAr as his servant, he became sarvESvaran (master of all).
 - *andhAma …* – two explanations:
-  - [ALavandhAr](http://acharyas.koyil.org/index.php/alavandhar/)‘s
-    explanation presented by [thirumAlai
-    ANdAn](http://acharyas.koyil.org/index.php/thirumalai-andan) – As
-    desired by AzhwAr in [thiruvAimozhi
-    2.3.10](https://divyaprabandham.koyil.org/index.php/2016/02/thiruvaimozhi-2-3-10-kalippum-kavarvum/)
-    “*adiyAr kuzhAngaLai udan kUduvadhu enRu kolO*” (when will I be
-    united with nithyasUris accepting their
-    principles?) [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-    arrived with nithyasUris to unite with AzhwAr. But how is it that
-    “*Azhi nUI Aram*” (chakra, sacred thread, garland) are identified as
-    nithyasUris? These nithyasUris who are filled with knowledge, assume
-    these forms to manifest their pArathanthriyam (total dependence on
-    [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)).
-  - [emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/)
-    presents a different explanation – Before uniting with AzhwAr, like
-    [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
-    his weapons/ornaments too were lacking splendour. On uniting with
-    him, they all became radiant and their existence was well
-    established. Just like when a tree dries up, the leaves, flowers etc
-    will also dry up (when emperumAn lacks splendour, his weapons,
-    ornaments etc also lack splendour).
-- *andhAma vAzh mudi* – beautiful garland became crowned and lively.
-  Another explanation – vANmudi – vAL + mudi – vAL means radiance, thus
-  it means infinitely radiant crown. dhAmam also means thEjas (glow).
-  Glowing pAnchajanyam (conch), glowing thiruvAzhi (chakra – disc),
-  glowing yagyOpavItham (sacred thread), glowing thiruvAram (garland);
-  In this ways glow is an adjective for all nithyasUris.
-- *uLa* – How do they acquire “existence” now? As said in mahOpanishadh
-  “*sa EkAkI na ramEtha*” (that SrIman nArAyaNa was not joyful alone
-  during praLayam when all AthmAs were submerged in him) , before
-  uniting with
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), emperumAn
-  does not even feel the existence of paramapadham.
-- *sem thAmaraith thadam kaN* – the state of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  seeing him to his heart’s full satisfaction. Only after uniting with
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), his eyes
-  became fresh and expanded/brightened. That which is explained as
-  “*EkarUpa*” (unchanging) is changing like this. It is said in SrI
-  vishNu purANam 1.2.1 “*sadhaikarUparUpAya*” (having a divine form
-  which matches his true nature) – he does not acquire any change due to
-  karma (like us) \[His changes are due to his divine desire\].
-- *sem kani vAy sem kamalam* – the mouth/lips which speak hundreds of
-  sweet words. Beautiful tender (like ripened fruit) lips looked like
-  red lotus flower.
-- *sem thAmarai adikkaL* – after becoming overwhelmed with the glance
-  (of the eyes) and smile (of the lips), one will naturally fall at the
-  lotus feet.
-- *thiru udambE* – after falling at the lotus feet, one will naturally
-  (get to) enjoy the divine body of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/). As
-  said in manu smrithi 12.122 “…*rukmAbham*…” (one who has a golden
-  form) – his body started shining like gold after uniting with
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/).
+  - ALavandhAr‘s explanation presented by thirumAlai ANdAn – As desired by AzhwAr in thiruvAimozhi 2.3.10 “*adiyAr kuzhAngaLai udan kUduvadhu enRu kolO*” (when will I be united with nithyasUris accepting their principles?) emperumAn arrived with nithyasUris to unite with AzhwAr. But how is it that “*Azhi nUI Aram*” (chakra, sacred thread, garland) are identified as nithyasUris? These nithyasUris who are filled with knowledge, assume these forms to manifest their pArathanthriyam (total dependence on bhagavAn).
+  - emperumAnAr presents a different explanation – Before uniting with AzhwAr, like emperumAn, his weapons/ornaments too were lacking splendour. On uniting with him, they all became radiant and their existence was well established. Just like when a tree dries up, the leaves, flowers etc will also dry up (when emperumAn lacks splendour, his weapons, ornaments etc also lack splendour).
+- *andhAma vAzh mudi* – beautiful garland became crowned and lively. Another explanation – vANmudi – vAL + mudi – vAL means radiance, thus it means infinitely radiant crown. dhAmam also means thEjas (glow). Glowing pAnchajanyam (conch), glowing thiruvAzhi (chakra – disc), glowing yagyOpavItham (sacred thread), glowing thiruvAram (garland); In this ways glow is an adjective for all nithyasUris.
+- *uLa* – How do they acquire “existence” now? As said in mahOpanishadh “*sa EkAkI na ramEtha*” (that SrIman nArAyaNa was not joyful alone during praLayam when all AthmAs were submerged in him) , before uniting with AzhwAr, emperumAn does not even feel the existence of paramapadham.
+- *sem thAmaraith thadam kaN* – the state of emperumAn seeing him to his heart’s full satisfaction. Only after uniting with AzhwAr, his eyes became fresh and expanded/brightened. That which is explained as “*EkarUpa*” (unchanging) is changing like this. It is said in SrI vishNu purANam 1.2.1 “*sadhaikarUparUpAya*” (having a divine form which matches his true nature) – he does not acquire any change due to karma (like us) \[His changes are due to his divine desire\].
+- *sem kani vAy sem kamalam* – the mouth/lips which speak hundreds of sweet words. Beautiful tender (like ripened fruit) lips looked like red lotus flower.
+- *sem thAmarai adikkaL* – after becoming overwhelmed with the glance (of the eyes) and smile (of the lips), one will naturally fall at the lotus feet.
+- *thiru udambE* – after falling at the lotus feet, one will naturally (get to) enjoy the divine body of emperumAn. As said in manu smrithi 12.122 “…*rukmAbham*…” (one who has a golden form) – his body started shining like gold after uniting with AzhwAr.
 </details>
 </details>
 </details>

@@ -188,25 +188,24 @@ Garuḍa, being hot-eyed, is, at times, favourable, and unfavourable at other ti
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the first pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) desired for [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and she could not have her desire fulfilled even after going to dhivyadhESams; as she remained with sorrow, her friends told her “Should you not feel shy only in front of unfavourable ones? Should you feel shy in front of us? Tell us what you are going through” and she says “I am not able to find those words which I want to share with you, which I cannot tell others due to feeling shy”.
+In the first pAsuram, parAnguSa nAyaki desired for emperumAn and she could not have her desire fulfilled even after going to dhivyadhESams; as she remained with sorrow, her friends told her “Should you not feel shy only in front of unfavourable ones? Should you feel shy in front of us? Tell us what you are going through” and she says “I am not able to find those words which I want to share with you, which I cannot tell others due to feeling shy”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) informs her friends “I desired for thiruvEndamudaiyAn who is easily approachable by all, but only ended up losing my beautiful ornaments and my physical beauty”.
+Subsequently, parAnguSa nAyaki informs her friends “I desired for thiruvEndamudaiyAn who is easily approachable by all, but only ended up losing my beautiful ornaments and my physical beauty”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -257,101 +256,51 @@ thaLarndhEn – became weak-bodied.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-Oh friends who are wearing bangles with stripes! I am trying to see if there is any word which I can tell you, which I cannot speak in front of others feeling shy; but I am not seeing any such word in all ways; [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is the controller of periya thiruvadi having cruel sight and riding him, who enslaved me by being my lord, who has arrived in thirumalai and stood there in an easily approachable manner; I desired him, and my bangles made of conch, slipped from my hands; I lost my bodily glow; my huge bosom attained golden complexion and I became weak-bodied. Implies that emperumAn rides the faultless pramANam \[garudAzhwAn who represents vEdham\], has natural relationship and very easily approachable nature.
+Oh friends who are wearing bangles with stripes! I am trying to see if there is any word which I can tell you, which I cannot speak in front of others feeling shy; but I am not seeing any such word in all ways; emperumAn who is the controller of periya thiruvadi having cruel sight and riding him, who enslaved me by being my lord, who has arrived in thirumalai and stood there in an easily approachable manner; I desired him, and my bangles made of conch, slipped from my hands; I lost my bodily glow; my huge bosom attained golden complexion and I became weak-bodied. Implies that emperumAn rides the faultless pramANam \[garudAzhwAn who represents vEdham\], has natural relationship and very easily approachable nature.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *nangaL varivaLai* – Previously, all of you and I had the same
-  bangles. You who said as in SrI rAmAyaNam kishkinthA kANdam 5.18
-  “*Ekam dhu:kham sukham cha nau*“ (sharing sorrow and joy), are now
-  changing your stance when it comes to practice! When asked “What is
-  the change when it comes to practice?” [parAnguSa
-  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “Have
-  you not seen our hands? I have no bangles on my hands. You have
-  bangles on your hands”.
-- *vari vaLai* – Striped bangles or attractive bangles. To sustain her,
-  they sustain themselves in spite of their sorrow. Though iLaiya
-  perumAL (lakshmaNa) had double the sorrow when sIthAp pirAtti
-  separated from perumAL (SrI rAma) thinking that it was due to his own
-  lethargy in guarding her, he would sustain himself thinking that
-  perumAL will feel more sorrow seeing his sorrow. Similarly, they kept
-  their bangles in tact.
-- *AyangALO* – Though the friends and mothers should have different
-  attitude, now everyone is together in trying to stop [parAnguSa
-  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) \[hence, she
-  is calling them all together\].
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nangaL varivaLai* – Previously, all of you and I had the same bangles. You who said as in SrI rAmAyaNam kishkinthA kANdam 5.18 “*Ekam dhu:kham sukham cha nau*“ (sharing sorrow and joy), are now changing your stance when it comes to practice! When asked “What is the change when it comes to practice?” parAnguSa nAyaki says “Have you not seen our hands? I have no bangles on my hands. You have bangles on your hands”.
+- *vari vaLai* – Striped bangles or attractive bangles. To sustain her, they sustain themselves in spite of their sorrow. Though iLaiya perumAL (lakshmaNa) had double the sorrow when sIthAp pirAtti separated from perumAL (SrI rAma) thinking that it was due to his own lethargy in guarding her, he would sustain himself thinking that perumAL will feel more sorrow seeing his sorrow. Similarly, they kept their bangles in tact.
+- *AyangALO* – Though the friends and mothers should have different attitude, now everyone is together in trying to stop parAnguSa nAyaki \[hence, she is calling them all together\].
 - *AyangAL* – Oh friends!
-- *O* – Highlights her great sorrow. After calling them, she becomes
-  filled with sorrow even before starting to speak to them.
+- *O* – Highlights her great sorrow. After calling them, she becomes filled with sorrow even before starting to speak to them.
 
-Her friends say “You need not express the reason of this sorrow to others, but should you not tell us? Please tell us your state”, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says
+Her friends say “You need not express the reason of this sorrow to others, but should you not tell us? Please tell us your state”, parAnguSa nAyaki says
 
-- *nammudai …* – Though the friends are starting to give advice \[which
-  is done by mothers\] and are trying to withdraw her \[from him\], as
-  they will be together with her while getting the result, she is saying
-  “*nammudai Edhalar*” (our enemies). Edhalar – enemies. She does not
-  have any enemies; her mothers who advice her and bring her back, are
-  her enemies.
+- *nammudai …* – Though the friends are starting to give advice \[which is done by mothers\] and are trying to withdraw her \[from him\], as they will be together with her while getting the result, she is saying “*nammudai Edhalar*” (our enemies). Edhalar – enemies. She does not have any enemies; her mothers who advice her and bring her back, are her enemies.
 - *Edhalar munbu nANi* – Feeling shy in front of the enemies.
 - *nungatku* – for all of you, my friends.
 - *yAn …* – I analysed if there is something I could share with you.
-- *engum kANa mAttEn* – When I tried to find some words to express my
-  feelings, I am unable to do that.
+- *engum kANa mAttEn* – When I tried to find some words to express my feelings, I am unable to do that.
 
-When asked “Why are you fully rejecting everyone? Why can’t you hide it from most of your friends and express it to just a few of them?”, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says
+When asked “Why are you fully rejecting everyone? Why can’t you hide it from most of your friends and express it to just a few of them?”, parAnguSa nAyaki says
 
-- *sangam sarindhana* – From whom shall I hide this and to whom shall I
-  reveal this? It appears as said in SrIvishNu purANam
-  “*jagadhasmitham*” (the world is ending). When she is not attained,
-  the nAyakan
-  ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
-  lord) ceases to exist; when the lord is not  there, both spiritual
-  realm and material realm will cease to exist. That is – when she is
-  not with the bangles on her hands, emperumAn will not exist; both the
-  realms which exist in the presence of the divine couple, will also
-  cease to exist.
-- *sAy izhandhEn* – I lost my beauty which was acquired by uniting with
-  him and which is the reason for my sustenance until he arrives.
-- *thada mulai …* – The reason for his sustenance \[my bosom which are
-  there for his enjoyment\] is also lost and hence there is no use of
-  his arrival too.
-- *thada mulai* – My huge bosom which give unending pleasure to
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+- *sangam sarindhana* – From whom shall I hide this and to whom shall I reveal this? It appears as said in SrIvishNu purANam “*jagadhasmitham*” (the world is ending). When she is not attained, the nAyakan (emperumAn, lord) ceases to exist; when the lord is not  there, both spiritual realm and material realm will cease to exist. That is – when she is not with the bangles on her hands, emperumAn will not exist; both the realms which exist in the presence of the divine couple, will also cease to exist.
+- *sAy izhandhEn* – I lost my beauty which was acquired by uniting with him and which is the reason for my sustenance until he arrives.
+- *thada mulai …* – The reason for his sustenance \[my bosom which are there for his enjoyment\] is also lost and hence there is no use of his arrival too.
+- *thada mulai* – My huge bosom which give unending pleasure to emperumAn.
 - *pon niRamAy* – became pale. Like a beautiful palace going to ruins.
-- *thaLarndhEn* – I have become so weak that even if I regained the lost
-  features, there is no ability to support them.
-- *vengaN paRavaiyin pAgan em kOn …* – She is highlighting the reason
-  for her loss.
-- *vengaN paRavai* – periya thiruvadi who is having cruel eyes. Saying
-  “where he arrives, he will remove the obstacles there as well”. Also
-  saying “one who would take emperumAn away while he is united with
-  her”; SrIvishNu purANam 5.18.30 “*akrUra: krUra hrudhaya:*”
-  (cruel-hearted akrUra).
-- *paRavaiyin pAgan em kOn* – He enslaved me fully, by manifesting his
-  presence on periya thiruvadi.
-- *vEngada vANanai* – I did not desire for his form in paramapadham; I
-  desired for his form, where he arrived to give audience to us.
-- *vENdich chenRE* – Going with desire to him who arrived here with
-  desire towards us; saying “we went there with desire”. Instead of
-  waiting for his arrival, we went to his abode and still did not have
-  our desire fulfilled, hence the bangles slipped.
-- *senRu* – \[Alternative explanation\] Gone there and totally remained
-  there \[without returning\].
+- *thaLarndhEn* – I have become so weak that even if I regained the lost features, there is no ability to support them.
+- *vengaN paRavaiyin pAgan em kOn …* – She is highlighting the reason for her loss.
+- *vengaN paRavai* – periya thiruvadi who is having cruel eyes. Saying “where he arrives, he will remove the obstacles there as well”. Also saying “one who would take emperumAn away while he is united with her”; SrIvishNu purANam 5.18.30 “*akrUra: krUra hrudhaya:*” (cruel-hearted akrUra).
+- *paRavaiyin pAgan em kOn* – He enslaved me fully, by manifesting his presence on periya thiruvadi.
+- *vEngada vANanai* – I did not desire for his form in paramapadham; I desired for his form, where he arrived to give audience to us.
+- *vENdich chenRE* – Going with desire to him who arrived here with desire towards us; saying “we went there with desire”. Instead of waiting for his arrival, we went to his abode and still did not have our desire fulfilled, hence the bangles slipped.
+- *senRu* – \[Alternative explanation\] Gone there and totally remained there \[without returning\].
 </details>
 </details>
 </details>

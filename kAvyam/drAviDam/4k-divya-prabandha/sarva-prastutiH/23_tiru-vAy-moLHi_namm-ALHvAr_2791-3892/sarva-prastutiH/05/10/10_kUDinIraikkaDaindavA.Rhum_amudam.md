@@ -187,25 +187,24 @@ The fickle-minded Asuras gave up their bid for the nectar that came from the Mil
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the tenth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) prays to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) saying “I become weakened thinking about your amusing activity of churning the ocean; you should let me know the way to sustain myself and enjoy you”.
+In the tenth pAsuram, AzhwAr prays to emperumAn saying “I become weakened thinking about your amusing activity of churning the ocean; you should let me know the way to sustain myself and enjoy you”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -246,53 +245,23 @@ You remained together with dhEvas and asuras, made arrangements such as mortar, 
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *kUdi nIraik kadaindha ARum* – The way
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  brought dhEvas and asuras together telling them “we will divide the
-  nectar amongst ourselves and consume it”. Only by churning the ocean,
-  emperumAn melted his heart.
-- *amudham dhEvar uNNa …* – When the result was to be reaped, emperumAn
-  fed the nectar to the dhEvas and made the asuras ignore the nectar
-  saying “throw that nectar to dogs \[with disregard\]”, by assuming a
-  divine damsel form and have them \[asuras\] chasing that form – such
-  amazing acts of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
-  SrIvishNu purANam “*mAyayA mOhayithvA thAn vishNus sthrI
-  rUpamAsthitha:*” (vishNu mesmerized the asuras with his mAyA by
-  assuming the form of a damsel). periya thirumozhi 2.6.1 “*vAnavaraip
-  peNNAgi amudhUttum perumAnAr*” (the great lord who assumed the form of
-  a damsel to feed the nectar to the dhEvas). By the way he churned the
-  ocean and his other amazing acts.
-- *Udu pukku* – Instead of just being at the outer layer, entering into
-  the inner most layer (heart).
-- *enadhu Aviyai* – The AthmA which is explained as in [SrI bhagavath
-  gIthA 2.24](http://githa.koyil.org/index.php/2-24/) “*achchEdhya: …
-  adhAhya*:” (cannot be cut, burnt).
-- *urukki uNdiduginRa nin thannai* – You who melted me to become fluid
-  and finished me. I became weakened thinking about your auspicious
-  qualities, wondering “why is the purushOththama (best among men) doing
-  like this?”. You should tell me a good means to sustain myself and
-  enjoy you. When
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  asks “Can I sustain you?”,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) responds –
-  Have you not let AdhiSEshan (parambhOgi – great snake, great enjoyer)
-  sustain and enjoy you? Similarly, you should mercifully let me also
-  sustain and enjoy you.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kUdi nIraik kadaindha ARum* – The way emperumAn brought dhEvas and asuras together telling them “we will divide the nectar amongst ourselves and consume it”. Only by churning the ocean, emperumAn melted his heart.
+- *amudham dhEvar uNNa …* – When the result was to be reaped, emperumAn fed the nectar to the dhEvas and made the asuras ignore the nectar saying “throw that nectar to dogs \[with disregard\]”, by assuming a divine damsel form and have them \[asuras\] chasing that form – such amazing acts of emperumAn. SrIvishNu purANam “*mAyayA mOhayithvA thAn vishNus sthrI rUpamAsthitha:*” (vishNu mesmerized the asuras with his mAyA by assuming the form of a damsel). periya thirumozhi 2.6.1 “*vAnavaraip peNNAgi amudhUttum perumAnAr*” (the great lord who assumed the form of a damsel to feed the nectar to the dhEvas). By the way he churned the ocean and his other amazing acts.
+- *Udu pukku* – Instead of just being at the outer layer, entering into the inner most layer (heart).
+- *enadhu Aviyai* – The AthmA which is explained as in SrI bhagavath gIthA 2.24 “*achchEdhya: … adhAhya*:” (cannot be cut, burnt).
+- *urukki uNdiduginRa nin thannai* – You who melted me to become fluid and finished me. I became weakened thinking about your auspicious qualities, wondering “why is the purushOththama (best among men) doing like this?”. You should tell me a good means to sustain myself and enjoy you. When emperumAn asks “Can I sustain you?”, AzhwAr responds – Have you not let AdhiSEshan (parambhOgi – great snake, great enjoyer) sustain and enjoy you? Similarly, you should mercifully let me also sustain and enjoy you.
 </details>
 </details>
 </details>

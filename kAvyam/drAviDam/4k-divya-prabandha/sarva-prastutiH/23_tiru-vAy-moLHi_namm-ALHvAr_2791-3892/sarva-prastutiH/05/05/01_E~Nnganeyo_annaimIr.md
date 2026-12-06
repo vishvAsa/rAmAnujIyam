@@ -197,25 +197,24 @@ With me how can you, elders, find fault?
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the first pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “On meditating upon the beauty of your divine face which is together with the AzhwArs (nithyasUris in the form of Sankam, chakram etc), my internal sense (heart/mind) becomes very attached towards it”.
+In the first pAsuram, parAnguSa nAyaki says “On meditating upon the beauty of your divine face which is together with the AzhwArs (nithyasUris in the form of Sankam, chakram etc), my internal sense (heart/mind) becomes very attached towards it”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-In the first pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “My heart is attached to the AzhwArs (nithyasUris in the form of Sankam, chakram etc) which are nambi’s distinguished symbols and his predominant physical beauty”.
+In the first pAsuram, parAnguSa nAyaki says “My heart is attached to the AzhwArs (nithyasUris in the form of Sankam, chakram etc) which are nambi’s distinguished symbols and his predominant physical beauty”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -255,148 +254,55 @@ Oh mothers! Why are you all showing anger towards me instead of showing your lov
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *enganEyO* … – When some one starts advising others they will forget
-  their own situation. Should one not understand the nature of something
-  which they are trying to eliminate? If you are trying to eliminate my
-  attachment, should you not be angry at the beauty of nambi which
-  caused such attachment in me? What is the match between my current
-  condition and your good advice? Why are you all who have enjoyed the
-  physical beauty of nambi, trying to withdraw me who is engrossed in
-  it?
-- *annaimIrgAL* – Have I ever caused disgrace to our family heritage?
-  Did I not grow up hearing your good words as said in periya thirumozhi
-  7.4.4 “*pErALan pErOdhum periyOr*” (the noble devotees who recite the
-  names of the great lord) and in thiruvAimozhi 3.7.1 “*yavarElum avar*”
-  (anyone who is a devotee)? The same activity which was done by you, if
-  performed by your children, does it become a mistake? Whether it is
-  children or disciples, if they pursue a few steps in bhagavath
-  vishayam, should they not be celebrated? When the wife of
-  kUraththAzhwAr \[the father of
-  [kUraththAzhwAn/kUrESa](http://acharyas.koyil.org/index.php/kuraththazhwan/)\]
-  shed her body and left for the divine abode, some one asked him “Shall
-  we arrange to have you married again?”, he replied “that will end up
-  being a hurdle for
-  [AzhwAn](http://acharyas.koyil.org/index.php/kuraththazhwan/); now,
-  SAsthram says ‘*anASrami na thishtEth’* (one should not be devoid of a
-  proper ASramam \[brahmcharyra (celibate bachelorhood), gruhastha
-  (married life), vAnaprastha (retired life in seclusion) and sanyAsa
-  (mendicant life) are the four ASramams. One should be situated in a
-  proper ASrama. Once having entered gruhastha life, being without wife
-  is considered as inappropriate\]); analysing the situation ‘shall I
-  follow SAsthram or shall I engage in caring for a bhAgavatha \[AzhwAn
-  here\]’, he decided, instead of focussing on sAmAnya dharmam (normal
-  rules of SAsthram), this viSEsha dharmam (special situation) is
-  stronger \[and hence, is given more importance\]” and avoids second
-  marriage.
-- *ennai munivadhu nIr* – Should you not show your anger on nambi, who
-  made me not listen to your advice?
-- *ennai* – Why are all of you who are fully engaged in nambi
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  beauty yourselves, showing your anger on me who is fully engrossed in
-  the beauty of nambi?
-- *nangaL …* – If you don’t know your own nature, should you also not
-  know about nambi too?
-- *nangaL* – nambi’s beauty is like a complete diet for this clan \[of
-  this\]. Unlike those who engaged in countless austerities towards
-  [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) was begotten
-  by surrendering unto nambi. It is well known that “udaiyanangaiyAr
-  (mother of AzhwAr) surrendered to nambi \[prayed him\] and became
-  divinely pregnant with AzhwAr in her womb”. AzhwAr too himself says in
-  thiruviruththam 37 “*nedungAlamum kaNNan nIL malarp pAdham paravip
-  peRRa*” (AzhwAr was begotten by praying to krishNa’s long lotus like
-  divine feet). kOlam (attractive) is an adjective to explain how the
-  thirukkuRungudi town is decorated well in all aspects; or it can be
-  considered as an adjective for nambi’s beauty.
-- *nambiyai* – Why are you trying to withdraw me who is captivated by
-  nambi who is complete with auspicious qualities?
-- *nambiyai nAn* – Just as there is no shortcoming in
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in
-  his beauty etc to captivate others, I have no shortcoming in desire to
-  be captivated.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *enganEyO* … – When some one starts advising others they will forget their own situation. Should one not understand the nature of something which they are trying to eliminate? If you are trying to eliminate my attachment, should you not be angry at the beauty of nambi which caused such attachment in me? What is the match between my current condition and your good advice? Why are you all who have enjoyed the physical beauty of nambi, trying to withdraw me who is engrossed in it?
+- *annaimIrgAL* – Have I ever caused disgrace to our family heritage? Did I not grow up hearing your good words as said in periya thirumozhi 7.4.4 “*pErALan pErOdhum periyOr*” (the noble devotees who recite the names of the great lord) and in thiruvAimozhi 3.7.1 “*yavarElum avar*” (anyone who is a devotee)? The same activity which was done by you, if performed by your children, does it become a mistake? Whether it is children or disciples, if they pursue a few steps in bhagavath vishayam, should they not be celebrated? When the wife of kUraththAzhwAr \[the father of kUraththAzhwAn/kUrESa\] shed her body and left for the divine abode, some one asked him “Shall we arrange to have you married again?”, he replied “that will end up being a hurdle for AzhwAn; now, SAsthram says ‘*anASrami na thishtEth’* (one should not be devoid of a proper ASramam \[brahmcharyra (celibate bachelorhood), gruhastha (married life), vAnaprastha (retired life in seclusion) and sanyAsa (mendicant life) are the four ASramams. One should be situated in a proper ASrama. Once having entered gruhastha life, being without wife is considered as inappropriate\]); analysing the situation ‘shall I follow SAsthram or shall I engage in caring for a bhAgavatha \[AzhwAn here\]’, he decided, instead of focussing on sAmAnya dharmam (normal rules of SAsthram), this viSEsha dharmam (special situation) is stronger \[and hence, is given more importance\]” and avoids second marriage.
+- *ennai munivadhu nIr* – Should you not show your anger on nambi, who made me not listen to your advice?
+- *ennai* – Why are all of you who are fully engaged in nambi emperumAn‘s beauty yourselves, showing your anger on me who is fully engrossed in the beauty of nambi?
+- *nangaL …* – If you don’t know your own nature, should you also not know about nambi too?
+- *nangaL* – nambi’s beauty is like a complete diet for this clan \[of this\]. Unlike those who engaged in countless austerities towards sarvESvaran, AzhwAr was begotten by surrendering unto nambi. It is well known that “udaiyanangaiyAr (mother of AzhwAr) surrendered to nambi \[prayed him\] and became divinely pregnant with AzhwAr in her womb”. AzhwAr too himself says in thiruviruththam 37 “*nedungAlamum kaNNan nIL malarp pAdham paravip peRRa*” (AzhwAr was begotten by praying to krishNa’s long lotus like divine feet). kOlam (attractive) is an adjective to explain how the thirukkuRungudi town is decorated well in all aspects; or it can be considered as an adjective for nambi’s beauty.
+- *nambiyai* – Why are you trying to withdraw me who is captivated by nambi who is complete with auspicious qualities?
+- *nambiyai nAn* – Just as there is no shortcoming in emperumAn in his beauty etc to captivate others, I have no shortcoming in desire to be captivated.
 - *kaNda pin –* You too are advising after seeing emperumAn.*  *
-- *kaNda pin* – You are doing “*gathE jalE sEthu bandhanam*” (building a
-  bridge/dam after the floods have passed). You should have stopped me
-  before I saw him, is it possible to do so now?
+- *kaNda pin* – You are doing “*gathE jalE sEthu bandhanam*” (building a bridge/dam after the floods have passed). You should have stopped me before I saw him, is it possible to do so now?
 
-When asked “What has happened that will not allow us to withdraw you from him?”, she explains how she is captivated by what is on [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s hand and his face.
+When asked “What has happened that will not allow us to withdraw you from him?”, she explains how she is captivated by what is on emperumAn‘s hand and his face.
 
 - *sangu* … – Your advice will work only for those who have a heart.
-- *sanginOdum* – As said in nAchchiyAr thirumozhi 7.7 “*sengamala
-  nANmalarmEl thEnugarum annam pOl*” (like a swan sucking the honey from
-  red lotus flower), \[nambi\] has a white SrI pAnchajanyam (divine
-  conch) which is contrasting the dark complexion of his divine form; if
-  this is an ornament for this hand, the nEmi (divine chakra, the
-  weapon) appears as the ornament for the other hand, without the need
-  for any other decoration.
-- *thAmaraik kaNgaLOdum* – On seeing the eyes, she lost focus from the
-  hands. The eyes which resembled lotus flower due to their expanded
-  state etc.
-- *sem kani vAy* – With the smile which says “*thavAsmi*” (I am yours)
-  and makes one think “he is ours”.
-- *onRinOdum* – \[Explaining collectively, how
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s heart is
-  reaching out to all aspects of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\]
-  With the divine lips which will make one forget everything as the
-  [mukthAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  will forget the material experience. Alternative explanation – the
-  heart reaches out to all beautiful aspects of nambi, as jAthi
-  (species) pervades the whole vyakthi (entity). It appears that
-  AzhwAr’s heart has become equivalent to
-  [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
-  When he pervades, he does so fully unlike the normally pervasive
-  nature of AkASam (ether). Similarly, AzhwAr’s heart too has reached
-  all different beautiful aspects of nambi.
-- *selginRadhu* – It is still going and has not reached the end. When
-  they (the mothers) say “We have also enjoyed nambi’s beauty fully; you
-  cannot refuse our advice”, she replies “I can refuse your advice, but
-  I cannot refuse nambi’s divine face”.
+- *sanginOdum* – As said in nAchchiyAr thirumozhi 7.7 “*sengamala nANmalarmEl thEnugarum annam pOl*” (like a swan sucking the honey from red lotus flower), \[nambi\] has a white SrI pAnchajanyam (divine conch) which is contrasting the dark complexion of his divine form; if this is an ornament for this hand, the nEmi (divine chakra, the weapon) appears as the ornament for the other hand, without the need for any other decoration.
+- *thAmaraik kaNgaLOdum* – On seeing the eyes, she lost focus from the hands. The eyes which resembled lotus flower due to their expanded state etc.
+- *sem kani vAy* – With the smile which says “*thavAsmi*” (I am yours) and makes one think “he is ours”.
+- *onRinOdum* – \[Explaining collectively, how AzhwAr‘s heart is reaching out to all aspects of emperumAn\] With the divine lips which will make one forget everything as the mukthAthmA will forget the material experience. Alternative explanation – the heart reaches out to all beautiful aspects of nambi, as jAthi (species) pervades the whole vyakthi (entity). It appears that AzhwAr’s heart has become equivalent to sarvESvaran. When he pervades, he does so fully unlike the normally pervasive nature of AkASam (ether). Similarly, AzhwAr’s heart too has reached all different beautiful aspects of nambi.
+- *selginRadhu* – It is still going and has not reached the end. When they (the mothers) say “We have also enjoyed nambi’s beauty fully; you cannot refuse our advice”, she replies “I can refuse your advice, but I cannot refuse nambi’s divine face”.
 
 They ask “Why are we not having such feelings?”, she says,
 
-- *en nenjamE* – Unlike you all, my heart has enjoyed him, as he himself
-  revealed about his nature to my heart.
+- *en nenjamE* – Unlike you all, my heart has enjoyed him, as he himself revealed about his nature to my heart.
 
 \[It appears that a SrIvaishNava may have entered the assembly, and hence nampiLLai is explaining the pAsuram again\]
 
-- *enganEyO* … – Why are they showing their anger towards me instead of
-  showing it towards nambi, whose beauty is the cause for my attachment
-  towards him? How come they raised me so that I have natural attachment
-  towards nambi, but now showing anger towards me \[for having such
-  attafhment\]? While you yourself have taught these previously, when I
-  set out to enjoy him, why are you condemning me?
-- *kOlam* – He is having such beauty that it will stop me from
-  withdrawing from him.
-- *thirukkuRungudi nambiyai* – Did I get captivated in the supremacy, to
-  be withdrawn? \[No, I am captivated in his saulabhyam (simplicity)\].
-- *nambiyai* – Can I withdraw citing lack of qualities in him? \[No, he
-  is nambi, filled with auspicious qualities\].
+- *enganEyO* … – Why are they showing their anger towards me instead of showing it towards nambi, whose beauty is the cause for my attachment towards him? How come they raised me so that I have natural attachment towards nambi, but now showing anger towards me \[for having such attafhment\]? While you yourself have taught these previously, when I set out to enjoy him, why are you condemning me?
+- *kOlam* – He is having such beauty that it will stop me from withdrawing from him.
+- *thirukkuRungudi nambiyai* – Did I get captivated in the supremacy, to be withdrawn? \[No, I am captivated in his saulabhyam (simplicity)\].
+- *nambiyai* – Can I withdraw citing lack of qualities in him? \[No, he is nambi, filled with auspicious qualities\].
 - *nAn kaNda pin* – Can I withdraw citing lack of desire in me? \[No\].
-- *sanginOdum* – She has special association with SrI pAnchajanyam, the
-  divine conch \[which is why she is highlighting it first\], since both
-  \[the conch and [parAnguSa
-  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)\] understand
-  the taste of his lips; like those who consume from the same container.
+- *sanginOdum* – She has special association with SrI pAnchajanyam, the divine conch \[which is why she is highlighting it first\], since both \[the conch and parAnguSa nAyaki\] understand the taste of his lips; like those who consume from the same container.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-First pAsuram. [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “My heart is attached to the AzhwArs (nithyasUris in the form of Sankam, chakram etc) which are nambi’s distinguished symbols and his predominant physical beauty”.
+First pAsuram. parAnguSa nAyaki says “My heart is attached to the AzhwArs (nithyasUris in the form of Sankam, chakram etc) which are nambi’s distinguished symbols and his predominant physical beauty”.
 
 *enganEyO annaimIrgAL! ennai munivadhu nIr*  
 *nangaL kOlath thirukkuRungudi nambiyai nAn kaNda pin*  

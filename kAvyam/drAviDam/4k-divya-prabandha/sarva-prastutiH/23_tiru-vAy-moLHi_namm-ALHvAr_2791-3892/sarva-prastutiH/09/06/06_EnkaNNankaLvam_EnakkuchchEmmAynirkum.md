@@ -176,25 +176,24 @@ The Āḻvār, who points the accusing finger at the Lord and calls Him names wh
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the sixth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “When I see krishNa who greatly torments me after coming to me as if accepting my service, I will consider his deceptive acts to be truthful acts”.
+In the sixth pAsuram, AzhwAr says “When I see krishNa who greatly torments me after coming to me as if accepting my service, I will consider his deceptive acts to be truthful acts”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -209,7 +208,7 @@ uNda – due to consuming
 kOdhu – faulty  
 en Ar uyir idhu – my soul
 
-(considering [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s acceptance of its essence as a favour, and not leaving him)  
+(considering emperumAn‘s acceptance of its essence as a favour, and not leaving him)  
 punkaNmai eydhi – attaining a miserable state  
 en kaNNan enRu – saying that he is obedient to me  
 irAp pagal pulambi – lamenting in night and day  
@@ -224,50 +223,23 @@ The deceptive acts of krishNa who has great love towards me look truthful to me.
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *em kaNNan kaLvam enakkuch chemmAy niRkum* – The deceptive acts of
-  krishNa who appears to be obedient towards me, look truthful to me. If
-  I get caught in his deception once, I will never retract. As he is in
-  front of me, all his acts appear truthful to me. A thamizh scholar
-  explained “*enakkuch chemmAy irukkum*” as “*enakkuch chEmamAy
-  irukkum*” (will be my protection). Though it ends in previous pAsuram
-  as “*nam kaNNan kaLvangaL*“, it starts here as “*em kaNNan
-  kaLvangaL*“, since nAm and yAm are synonyms, and here the type of
-  anthAdhi (andhAdhi) is known as “*poruL isai andhAdhi*” (where the
-  meaning of the words are connected together). If it ended in previous
-  pAsuram as “*em kaNNan kaLvangaL*“, that would be “*iyal isai
-  andhAdhi*” (words are connected together directly).
-- *angaNNan uNda* – Enjoyed by the most desirous. Very desirous persons
-  are known as “*angaNNar*“.
-- *en Ar uyirk kOdhu idhu* – My AthmA which is like chaff. He interacted
-  with the soul to turn it into chaff.
-- *punkaNmai* – pEgaNippu (sorrow); saying that he had an evil glance.
-  bhattar explains this as “surviving again”. nampiLLai mercifully
-  explained – nanjIyar said “This does not match the word; how can we
-  relate the word with the meaning which we heard \[from bhattar\]?” I
-  replied “What has become chaff, needs to be enlivened again to feel
-  the sorrow; this can be explained in that sense”. nanjIyar heard that
-  and became very pleased.
-- *em kaNNan enRu irAp pagal pulambi* – Calling out in day and night
-  saying “krishNa was obedient to me previously”,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) praised
-  thirukkAtkarai which is the abode of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/); as
-  said in SrI rAmAyaNam sundhara kANdam 33.17 “*rAghavasya nivESanE*”
-  (SrI rAma’s residence).
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *em kaNNan kaLvam enakkuch chemmAy niRkum* – The deceptive acts of krishNa who appears to be obedient towards me, look truthful to me. If I get caught in his deception once, I will never retract. As he is in front of me, all his acts appear truthful to me. A thamizh scholar explained “*enakkuch chemmAy irukkum*” as “*enakkuch chEmamAy irukkum*” (will be my protection). Though it ends in previous pAsuram as “*nam kaNNan kaLvangaL*“, it starts here as “*em kaNNan kaLvangaL*“, since nAm and yAm are synonyms, and here the type of anthAdhi (andhAdhi) is known as “*poruL isai andhAdhi*” (where the meaning of the words are connected together). If it ended in previous pAsuram as “*em kaNNan kaLvangaL*“, that would be “*iyal isai andhAdhi*” (words are connected together directly).
+- *angaNNan uNda* – Enjoyed by the most desirous. Very desirous persons are known as “*angaNNar*“.
+- *en Ar uyirk kOdhu idhu* – My AthmA which is like chaff. He interacted with the soul to turn it into chaff.
+- *punkaNmai* – pEgaNippu (sorrow); saying that he had an evil glance. bhattar explains this as “surviving again”. nampiLLai mercifully explained – nanjIyar said “This does not match the word; how can we relate the word with the meaning which we heard \[from bhattar\]?” I replied “What has become chaff, needs to be enlivened again to feel the sorrow; this can be explained in that sense”. nanjIyar heard that and became very pleased.
+- *em kaNNan enRu irAp pagal pulambi* – Calling out in day and night saying “krishNa was obedient to me previously”, AzhwAr praised thirukkAtkarai which is the abode of emperumAn; as said in SrI rAmAyaNam sundhara kANdam 33.17 “*rAghavasya nivESanE*” (SrI rAma’s residence).
 </details>
 </details>
 </details>

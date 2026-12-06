@@ -167,25 +167,24 @@ The ears of the Lord leave no chance of survival for the Asuras and Rākṣasas 
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the sixth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains how [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s divine makara kuNdalam (ear ring) and divine ears are tormenting her.
+In the sixth pAsuram, parAnguSa nAyaki mercifully explains how emperumAn‘s divine makara kuNdalam (ear ring) and divine ears are tormenting her.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains how the root of such avathArams, ananthaSAyi’s (emperumAn in milky ocean) divine makara kuNdalam (ear rings) are tormenting her.
+Subsequently, parAnguSa nAyaki mercifully explains how the root of such avathArams, ananthaSAyi’s (emperumAn in milky ocean) divine makara kuNdalam (ear rings) are tormenting her.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Sixth pAsuram. [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) is explaining how the beauty of his ear is tormenting her thinking “while we are in the ears, how did we allow these other limbs to go ahead?” They would usually shake their ears and speak!
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Sixth pAsuram. parAnguSa nAyaki is explaining how the beauty of his ear is tormenting her thinking “while we are in the ears, how did we allow these other limbs to go ahead?” They would usually shake their ears and speak!
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -199,7 +198,7 @@ ilangi – having (great) radiance
 makaram – in the form of fish  
 thazhaikkum – well grown  
 thaLirkol – like sprout  
-pai – having hoods (which are expanded due to being in contact with [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s divine form)  
+pai – having hoods (which are expanded due to being in contact with emperumAn‘s divine form)  
 vidam – having poison (which cannot be handled by enemies)  
 pAmbu aNaiyAn – one who is having thiruvanthAzhwAn (AdhiSEshan) as mattress  
 thiru – attractive  
@@ -218,55 +217,23 @@ The divine ears having attractive earrings which are in the form of fish and are
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *uyvidam* … – Is this a radiant sprout, which is a fish shaped
-  earring, asking “which is the place of escape and survival for asuras,
-  rAkshasas and helpless girls?” asuras et al will perish as they cannot
-  see the beauty and tolerate it; helpless girls will perish due to not
-  attaining the same. A thamizh scholar explained this as “as the
-  helpless girls are tormented, the earrings will develop attachment in
-  asuras and rAkshasas, and will harm them in the end”; nanjIyar
-  mercifully heard this and said “this explanation is nice; but, this
-  does not match the context of this decad; here the focus is not to
-  explain that earrings will harm asuras and rAkshasas; so, it is not
-  required to be explained in this manner”.
-- *paividam …* – Having thiruvananthAzhwAn who is having the hoods which
-  are expanded due to being in contact with him
-  ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/))
-  and the poison which will kill the unfavourable ones, as his mattress;
-  such emperumAn’s ears which are decorated with earrings in the form of
-  fish. Just as the beauty of the divine ears have become harmful, his
-  togetherness with AdhiSEshan too has become harmful \[in separation\].
-  I am suffering here even while anantha (AdhiSEshan) is present as
-  purushakAram \[a recommendatory role on behalf of jIvAthmAs\]! The way
-  the ears torment, makes previous anguish to be considered as pleasure.
-  It appears that the previous limbs placed water-shelters to care for
-  the self; as said in thiruvuriththam 35 “*mAlai  … nalgiRRaiyellAm*”
-  \[first evening time grabbed everything; subsequently the breeze
-  harmed further to make one thing that the evening was better\].
-- *kai vidal onRum inRi* – Without taking a break; would not leave once
-  and harm later \[will harm continuously\].
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *uyvidam* … – Is this a radiant sprout, which is a fish shaped earring, asking “which is the place of escape and survival for asuras, rAkshasas and helpless girls?” asuras et al will perish as they cannot see the beauty and tolerate it; helpless girls will perish due to not attaining the same. A thamizh scholar explained this as “as the helpless girls are tormented, the earrings will develop attachment in asuras and rAkshasas, and will harm them in the end”; nanjIyar mercifully heard this and said “this explanation is nice; but, this does not match the context of this decad; here the focus is not to explain that earrings will harm asuras and rAkshasas; so, it is not required to be explained in this manner”.
+- *paividam …* – Having thiruvananthAzhwAn who is having the hoods which are expanded due to being in contact with him (emperumAn) and the poison which will kill the unfavourable ones, as his mattress; such emperumAn’s ears which are decorated with earrings in the form of fish. Just as the beauty of the divine ears have become harmful, his togetherness with AdhiSEshan too has become harmful \[in separation\]. I am suffering here even while anantha (AdhiSEshan) is present as purushakAram \[a recommendatory role on behalf of jIvAthmAs\]! The way the ears torment, makes previous anguish to be considered as pleasure. It appears that the previous limbs placed water-shelters to care for the self; as said in thiruvuriththam 35 “*mAlai  … nalgiRRaiyellAm*” \[first evening time grabbed everything; subsequently the breeze harmed further to make one thing that the evening was better\].
+- *kai vidal onRum inRi* – Without taking a break; would not leave once and harm later \[will harm continuously\].
 - *aduginRana* – my soul is perishing.
-- *kANmingaLE* – She is assuming that they too can see everything
-  through uruveLippAdu (visualisation); because
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s nature
-  \[of considering everyone to be similar to self\] is explained already
-  in [thiruvAimozhi
-  2.1](https://divyaprabandham.koyil.org/index.php/2015/11/thiruvaimozhi-2-1-vayum/)
-  “*vAyum thirai*“.
+- *kANmingaLE* – She is assuming that they too can see everything through uruveLippAdu (visualisation); because AzhwAr‘s nature \[of considering everyone to be similar to self\] is explained already in thiruvAimozhi 2.1 “*vAyum thirai*“.
 </details>
 </details>
 </details>

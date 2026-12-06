@@ -144,25 +144,24 @@ The twin aspects of protection, extended by the Lord to His Subjects, are remova
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
 No specific introduction.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-In the second and third pAsurams, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains the meaning of this divine name/manthram. Whenever thirumanthram is highlighted, AzhwAr always explains either the meaning first and then the name or the name first and then the meaning. This is seen in thiruvAimozhi 1.2.10 “*eN perukkannalaththu oN poruL IRila – vaN pugazh nAraNan*“,  [thiruvAimozhi 1.3.3](https://divyaprabandham.koyil.org/index.php/2015/06/thiruvaimozhi-1-3-3-amaivudai-araneri/) “*yAvaiyum yAvarum thAnAm amaivudai nAraNan*” (SrIman nArAyaNan who sustains all [chEthanas](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) (sentient beings) and [achEthanas](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/) (insentient objects)) and [thiruvAimozhi 9.3.1](https://divyaprabandham.koyil.org/index.php/2019/06/thiruvaimozhi-9-3-1-orayiramay/) “*nArAyaNan nangaL pirAn avanE*” (nArAyaNa is our only benefactor) followed by [thiruvAimozhi 9.3.2](https://divyaprabandham.koyil.org/index.php/2019/06/thiruvaimozhi-9-3-2-avane-agal-gyalam/) “*avanE agal gyAlam padaiththidandhAn*” (He created this great world and dug it out also).
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+In the second and third pAsurams, AzhwAr explains the meaning of this divine name/manthram. Whenever thirumanthram is highlighted, AzhwAr always explains either the meaning first and then the name or the name first and then the meaning. This is seen in thiruvAimozhi 1.2.10 “*eN perukkannalaththu oN poruL IRila – vaN pugazh nAraNan*“,  thiruvAimozhi 1.3.3 “*yAvaiyum yAvarum thAnAm amaivudai nAraNan*” (SrIman nArAyaNan who sustains all chEthanas (sentient beings) and achEthanas (insentient objects)) and thiruvAimozhi 9.3.1 “*nArAyaNan nangaL pirAn avanE*” (nArAyaNa is our only benefactor) followed by thiruvAimozhi 9.3.2 “*avanE agal gyAlam padaiththidandhAn*” (He created this great world and dug it out also).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -181,49 +180,23 @@ krishNa himself, who is the origin of the whole world, who eliminated kuvalayApI
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *nAraNan* – Thinking to explain the meaning of the name, AzhwAr
-  recites the name.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nAraNan* – Thinking to explain the meaning of the name, AzhwAr recites the name.
 - *emmAn* – My lord.
-- *pAr aNangu ALan* – SrI bhUmip pirAtti is pAraNangu. She is the
-  controlling dhEvathA for bhUmi (pAr – earth). By pAraNangALan, AzhwAr
-  explains emperumAn’s nithya vibhUthi yOgam (having spiritual realm);
-  by emmAn, AzhwAr gives a sample for leelA vibhUthi; hence, AzhwAr
-  explains that he is the lord of both nithya vibhUthi and leelA
-  vibhUthi. emperumAn has one vibhUthi (spiritual realm) to forgive the
-  faults \[of devotees\] and another vibhUthi (material realm – bhUmip
-  pirAtti) to make him forgive the faults. As said in “*kruthAgasa:
-  kshAmyathi*” (one who saves the sinners) – ISvara who saves those who
-  have committed abundant sins and have no refuge; pirAtti is of the
-  nature that she will protect those who have abundant sins and do not
-  atone for the same; SrI bhUmip pirAtti would say \[in the context of
-  what sIthAp pirAtti said in the case of kAkAsura\] “Why punish him by
-  asking to sever the head? Why ask for protection later? If you are
-  going to punish him, why did she let him commit the mistake and then
-  make him suffer and finally ask for his protection?”
-- *vAraNam tholaiththa* – The enemies of those who desire to reach him
-  will meet the same end as that of kuvalayApIdam. Is elimination of
-  hurdles explained in thirumanthram? Protection is explained in it from
-  the beginning \[akAram\]; protection should be done by removing the
-  hurdles.  It is said as “*avarakshaNE*” \[the root meaning of akAram
-  is “giving protection” – hence it talks about eliminating the hurdles
-  as well\].
-- *kAraNan thAnE* – For thirumanthram, he being the one who is the
-  controller of svarUpa (nature), sthithi (existence) etc of all
-  entities, is also an important meaning.
+- *pAr aNangu ALan* – SrI bhUmip pirAtti is pAraNangu. She is the controlling dhEvathA for bhUmi (pAr – earth). By pAraNangALan, AzhwAr explains emperumAn’s nithya vibhUthi yOgam (having spiritual realm); by emmAn, AzhwAr gives a sample for leelA vibhUthi; hence, AzhwAr explains that he is the lord of both nithya vibhUthi and leelA vibhUthi. emperumAn has one vibhUthi (spiritual realm) to forgive the faults \[of devotees\] and another vibhUthi (material realm – bhUmip pirAtti) to make him forgive the faults. As said in “*kruthAgasa: kshAmyathi*” (one who saves the sinners) – ISvara who saves those who have committed abundant sins and have no refuge; pirAtti is of the nature that she will protect those who have abundant sins and do not atone for the same; SrI bhUmip pirAtti would say \[in the context of what sIthAp pirAtti said in the case of kAkAsura\] “Why punish him by asking to sever the head? Why ask for protection later? If you are going to punish him, why did she let him commit the mistake and then make him suffer and finally ask for his protection?”
+- *vAraNam tholaiththa* – The enemies of those who desire to reach him will meet the same end as that of kuvalayApIdam. Is elimination of hurdles explained in thirumanthram? Protection is explained in it from the beginning \[akAram\]; protection should be done by removing the hurdles.  It is said as “*avarakshaNE*” \[the root meaning of akAram is “giving protection” – hence it talks about eliminating the hurdles as well\].
+- *kAraNan thAnE* – For thirumanthram, he being the one who is the controller of svarUpa (nature), sthithi (existence) etc of all entities, is also an important meaning.
 </details>
 </details>
 </details>

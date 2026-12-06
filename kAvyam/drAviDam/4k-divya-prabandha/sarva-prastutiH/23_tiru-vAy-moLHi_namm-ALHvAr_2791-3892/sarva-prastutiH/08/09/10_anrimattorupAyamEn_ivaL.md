@@ -169,25 +169,24 @@ The mate now adduces yet another evidence which conclusively establishes the fac
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the tenth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friend says “Is his greatness limited to our speech? It is most amazing” and highlights the signs of her union with him to convince them.
+In the tenth pAsuram, parAnguSa nAyaki‘s friend says “Is his greatness limited to our speech? It is most amazing” and highlights the signs of her union with him to convince them.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -222,46 +221,26 @@ en – what?
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) attained the divine mercy of the amazing lord who is standing in kuttanAttuth thiruppuliyUr which is a decoration like thilak for the southern direction, which has densely located, beautiful rows of hill like mansions and palaces which are filled with best precious gems. What other means is there for her who is having the fragrance of beautiful, cool thiruththuzhAy?
+parAnguSa nAyaki attained the divine mercy of the amazing lord who is standing in kuttanAttuth thiruppuliyUr which is a decoration like thilak for the southern direction, which has densely located, beautiful rows of hill like mansions and palaces which are filled with best precious gems. What other means is there for her who is having the fragrance of beautiful, cool thiruththuzhAy?
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *anRi maRRu Or upAyam en ivaL am thaN thuzhAy kamazhdhal* – Can there
-  be any other reason for this beautiful, cool thiruththuzhAy’s
-  fragrance on her? Would anyone have the fragrance of the sandalwood
-  paste, without embracing the prince? Is my body or your body having
-  this fragrance of thiruththuzhAy? Inner, true meaning – this “*andhaN
-  thuzhAy kamazhdhal*” implies their acknowledgement of the union of
-  [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)
-  and thiruppuliyUr
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
-- *kunRam …* – Having attractive, abundant collection of mansions and
-  palaces which are as tall as hills, being built with precious gems.
-  The amazing lord who is standing in kuttanAttuth thiruppuliyUr which
-  looks like a thilak for the southern direction. He is with great
-  qualities to be said as “she is not a match for him”. You are thinking
-  that he is not a good match for her; but the residents of this town
-  think that she is not a good match for him.
-- *thiruvaruLAm ivaL nErpattadhE* – She attained him by his divine
-  mercy. When asked “Is his divine mercy the only sign for their union?
-  Is there any other sign?” [parAnguSa
-  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friend says
-  “*anRi maRROr upAyamen ivaL andhaN thuzhAy kamazhdhal*“.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *anRi maRRu Or upAyam en ivaL am thaN thuzhAy kamazhdhal* – Can there be any other reason for this beautiful, cool thiruththuzhAy’s fragrance on her? Would anyone have the fragrance of the sandalwood paste, without embracing the prince? Is my body or your body having this fragrance of thiruththuzhAy? Inner, true meaning – this “*andhaN thuzhAy kamazhdhal*” implies their acknowledgement of the union of parAnguSa nAyaki and thiruppuliyUr emperumAn.
+- *kunRam …* – Having attractive, abundant collection of mansions and palaces which are as tall as hills, being built with precious gems. The amazing lord who is standing in kuttanAttuth thiruppuliyUr which looks like a thilak for the southern direction. He is with great qualities to be said as “she is not a match for him”. You are thinking that he is not a good match for her; but the residents of this town think that she is not a good match for him.
+- *thiruvaruLAm ivaL nErpattadhE* – She attained him by his divine mercy. When asked “Is his divine mercy the only sign for their union? Is there any other sign?” parAnguSa nAyaki‘s friend says “*anRi maRROr upAyamen ivaL andhaN thuzhAy kamazhdhal*“.
 </details>
 </details>
 </details>

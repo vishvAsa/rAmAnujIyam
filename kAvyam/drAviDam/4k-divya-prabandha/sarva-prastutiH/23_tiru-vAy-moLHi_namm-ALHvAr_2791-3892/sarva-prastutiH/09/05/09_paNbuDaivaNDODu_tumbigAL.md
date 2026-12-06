@@ -172,25 +172,24 @@ Fed well on the honey gathered from the flowers in bloom, the sonorous bees hum 
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the ninth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says to some singing honey-drunken beetles and dragonflies “Your sounds are causing sorrow; don’t sing”.
+In the ninth pAsuram, parAnguSa nAyaki says to some singing honey-drunken beetles and dragonflies “Your sounds are causing sorrow; don’t sing”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -224,30 +223,22 @@ Oh dragonflies which are with the beetles, having good quality tunes! Your sweet
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *paNbudai vaNdodu thumbigAL* – Oh dragonflies which are with beetles
-  having good quality \[simplicity\]!
-- *paN mizhaRREnmin* – Don’t hum abundant tunes! When it is recited as
-  “*paNburai*“, it indicates paNbAna urai (humming noble sounds); it
-  could also mean, humming tunes.
-- *puN purai vEl kodu kuththAl okkum num in kural* – I am already hurt
-  with the sounds of other birds etc; your humming feels like piercing a
-  spear into that wound.
-- *thaN peru nIr …* – krishNa who has eyes which look greater than a
-  blossoming lotus in a cool, water filled pond.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *paNbudai vaNdodu thumbigAL* – Oh dragonflies which are with beetles having good quality \[simplicity\]!
+- *paN mizhaRREnmin* – Don’t hum abundant tunes! When it is recited as “*paNburai*“, it indicates paNbAna urai (humming noble sounds); it could also mean, humming tunes.
+- *puN purai vEl kodu kuththAl okkum num in kural* – I am already hurt with the sounds of other birds etc; your humming feels like piercing a spear into that wound.
+- *thaN peru nIr …* – krishNa who has eyes which look greater than a blossoming lotus in a cool, water filled pond.
 - *nam …* – He showed his beauty to finish me off and left me.
 </details>
 </details>

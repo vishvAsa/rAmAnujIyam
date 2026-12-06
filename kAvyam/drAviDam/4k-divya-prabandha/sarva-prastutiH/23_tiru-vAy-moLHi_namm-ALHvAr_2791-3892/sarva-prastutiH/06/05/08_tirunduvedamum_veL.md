@@ -191,25 +191,24 @@ The Nāyakī’s eyes became dark through their absorption of. and deep penetrat
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the eighth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friend explains how parAnguSa nAyaki became weak since the day she started worshipping thiruththolaivillimangalam until today.
+In the eighth pAsuram, parAnguSa nAyaki‘s friend explains how parAnguSa nAyaki became weak since the day she started worshipping thiruththolaivillimangalam until today.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently,  [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friend says “since the day she started worshipping thiruththolaivillimangalam, forever, she is becoming weak, reciting the divine name aravindhalOchanan”.
+Subsequently,  parAnguSa nAyaki‘s friend says “since the day she started worshipping thiruththolaivillimangalam, forever, she is becoming weak, reciting the divine name aravindhalOchanan”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -245,82 +244,36 @@ thiruththolaivillimangalam is on the northern banks of the divine porunal river;
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *thirundhu vEdhamum* – vEdham became organized only after the
-  residents of this town pursued it. They are the ones who analyzed
-  vEdham in various angles such as
-  - svarUpa gyAna mAthra Sruthi – parts of vEdham which are focussed on
-    knowledge on true nature of bhagavAn
-  - gyAthruthva Sruthi – parts of vEdham which are focussed on the
-    expansive knowledge of bhagavAn
-  - bhEdha abEdha Sruthi – parts of vEdham which discuss duality and
-    non-duality
-  - saguNa Sruthi – parts of vEdham which speak about bhagavAn having
-    \[auspicious\] qualities
-  - nirguNa Sruthi – parts of vEdham which speak about bhagavAn being
-    free from \[inauspicious\] qualities
-- *vELviyum* – The vaidhika worship of emperumAn. Putting into practice
-  what is learned.
-- *thirumAmagaLirum thAm* – This is the completeness of the one (SrIman
-  nArAyaNan) who is being worshipped.
-- *thirumAmagaLirum* – wealth \[provided by lakshmi\] (The abode where
-  those who are having in abundance vEdham, yagyam and rituals, lakshmi
-  who provides wealth for such yagyam; due to having togetherness with
-  bhagavAn, they are well established).
-- *thirumAmagaLirum thAm* – Alternative explanation – The togetherness
-  of SrI mahAlakshmi and SrIman nArAyaNan. thAm – thAn – him. The divine
-  abode where pramANam (Scripture – SAsthram/vEdham), pramEya (goal –
-  priAtti and emperumAn) and pramAthA (preceptors – SrIvaishNavas) are
-  in abundance (The presence of pramAthA is implied).
-- *malindhirundhu* – He is remaining here without the internal grief
-  which he was having while staying in paramapadham \[in paramapadham,
-  some of his qualities are not revealed since everyone is pure and
-  committed to him; so his qualities like mercy etc are not shining
-  there; but here everything is shining\].
-- *porunal vada karai* – as it is said in “beyond virajA river” \[the
-  river crossing which one will reach paramapadham\].
-- *karum thadam kaNNi* – For the beauty of her eyes, she is comparable
-  to asithEkshaNA \[sIthAp pirAtti is called as asithEkshaNA (blackeyed)
-  in SrI rAmAyaNam\].
-- *thadam kaNNi* – The difference between sIthAp pirAtti and parAnguSa
-  nAyaki. sIthAp pirAtti acquired her beautiful eyes by worshipping him;
-  but parAnguSa nAyaki’s beautiful eyes were acquired by the divine
-  couple of SrI mahAlakshmi and SrIman nArAyaNan \[so its much more
-  beautiful\]; even while being worshipped, it would be apt to be
-  worshipped by beautiful persons.
-- *kai thozhudh annAL thodangi* – From the day she worshipped until
-  today; another explanation – from the day she became enlightened \[in
-  bhagavath vishayam\] until today. The previous state is explained as
-  in thaiththirIya upanishath “*asannEva*” (AthmA as good as achith
-  (matter) when it lacks true knowledge) and in thiruchchandha
-  viruththam 64 “*anRu nAn piRandhilEn*” (I was not born then). It is
-  neither in his hand, nor in others’ hand, but is in her hand – this is
-  how she sustains \[her worshipping by performing anjali\]! It is said
-  in [thiruvAimozhi
-  1.1.1](https://divyaprabandham.koyil.org/index.php/2015/03/thiruvaimozhi-1-1-1-uyarvara-uyarnalam/)
-  “*thozhudhezhu*” (worship and rise).
-- *irundhu irundhu aravaindhalOchana enRu enRE* – By the time she
-  completes reciting “aravindhalOchana” once, one can eat several times
-  \[it takes so much effort for her\].
-- *enRu enRE* – While thinking “would she not complete reciting the name
-  due to lack of strength?”, she recites the name. He is
-  aravindhalOchanan and she is karundhadangaNNi – both are caught in the
-  same aspect \[lotus eye\].
-- *naindhirangumE* – She became weakened. Not just bodily deterioration,
-  even her heart is  deteriorating.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thirundhu vEdhamum* – vEdham became organized only after the residents of this town pursued it. They are the ones who analyzed vEdham in various angles such as
+  - svarUpa gyAna mAthra Sruthi – parts of vEdham which are focussed on knowledge on true nature of bhagavAn
+  - gyAthruthva Sruthi – parts of vEdham which are focussed on the expansive knowledge of bhagavAn
+  - bhEdha abEdha Sruthi – parts of vEdham which discuss duality and non-duality
+  - saguNa Sruthi – parts of vEdham which speak about bhagavAn having \[auspicious\] qualities
+  - nirguNa Sruthi – parts of vEdham which speak about bhagavAn being free from \[inauspicious\] qualities
+- *vELviyum* – The vaidhika worship of emperumAn. Putting into practice what is learned.
+- *thirumAmagaLirum thAm* – This is the completeness of the one (SrIman nArAyaNan) who is being worshipped.
+- *thirumAmagaLirum* – wealth \[provided by lakshmi\] (The abode where those who are having in abundance vEdham, yagyam and rituals, lakshmi who provides wealth for such yagyam; due to having togetherness with bhagavAn, they are well established).
+- *thirumAmagaLirum thAm* – Alternative explanation – The togetherness of SrI mahAlakshmi and SrIman nArAyaNan. thAm – thAn – him. The divine abode where pramANam (Scripture – SAsthram/vEdham), pramEya (goal – priAtti and emperumAn) and pramAthA (preceptors – SrIvaishNavas) are in abundance (The presence of pramAthA is implied).
+- *malindhirundhu* – He is remaining here without the internal grief which he was having while staying in paramapadham \[in paramapadham, some of his qualities are not revealed since everyone is pure and committed to him; so his qualities like mercy etc are not shining there; but here everything is shining\].
+- *porunal vada karai* – as it is said in “beyond virajA river” \[the river crossing which one will reach paramapadham\].
+- *karum thadam kaNNi* – For the beauty of her eyes, she is comparable to asithEkshaNA \[sIthAp pirAtti is called as asithEkshaNA (blackeyed) in SrI rAmAyaNam\].
+- *thadam kaNNi* – The difference between sIthAp pirAtti and parAnguSa nAyaki. sIthAp pirAtti acquired her beautiful eyes by worshipping him; but parAnguSa nAyaki’s beautiful eyes were acquired by the divine couple of SrI mahAlakshmi and SrIman nArAyaNan \[so its much more beautiful\]; even while being worshipped, it would be apt to be worshipped by beautiful persons.
+- *kai thozhudh annAL thodangi* – From the day she worshipped until today; another explanation – from the day she became enlightened \[in bhagavath vishayam\] until today. The previous state is explained as in thaiththirIya upanishath “*asannEva*” (AthmA as good as achith (matter) when it lacks true knowledge) and in thiruchchandha viruththam 64 “*anRu nAn piRandhilEn*” (I was not born then). It is neither in his hand, nor in others’ hand, but is in her hand – this is how she sustains \[her worshipping by performing anjali\]! It is said in thiruvAimozhi 1.1.1 “*thozhudhezhu*” (worship and rise).
+- *irundhu irundhu aravaindhalOchana enRu enRE* – By the time she completes reciting “aravindhalOchana” once, one can eat several times \[it takes so much effort for her\].
+- *enRu enRE* – While thinking “would she not complete reciting the name due to lack of strength?”, she recites the name. He is aravindhalOchanan and she is karundhadangaNNi – both are caught in the same aspect \[lotus eye\].
+- *naindhirangumE* – She became weakened. Not just bodily deterioration, even her heart is  deteriorating.
 </details>
 </details>
 </details>

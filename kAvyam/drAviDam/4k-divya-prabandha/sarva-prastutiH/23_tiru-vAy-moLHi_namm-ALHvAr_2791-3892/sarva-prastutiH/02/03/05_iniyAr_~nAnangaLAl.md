@@ -242,25 +242,24 @@ shrImad ANDavan illustrates this joy with the example of YashodA - tollai inbatt
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fifth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) becomes satisfied saying “Just like you lifted up the world from praLayArNavam (causal ocean), you have also lifted me up from the samsAra sAgaram (ocean of material realm) by mercifully showing my relationship with your lotus feet; so, I have now attained your lotus feet”.
+In the fifth pAsuram – AzhwAr becomes satisfied saying “Just like you lifted up the world from praLayArNavam (causal ocean), you have also lifted me up from the samsAra sAgaram (ocean of material realm) by mercifully showing my relationship with your lotus feet; so, I have now attained your lotus feet”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Since you have shown your divine relishable nature and have been the one who triggered my attachment towards you, have I not attained your lotus feet? (yes, I have)”.
+Subsequently, AzhwAr says “Since you have shown your divine relishable nature and have been the one who triggered my attachment towards you, have I not attained your lotus feet? (yes, I have)”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Fifth pAsuram – When asked “Is it sufficient to have knowledge? Should the result be not accomplished?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “you being my first well wisher, having transformed me to be different from samsAris (worldly people), I have attained the result then and there”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fifth pAsuram – When asked “Is it sufficient to have knowledge? Should the result be not accomplished?” AzhwAr says “you being my first well wisher, having transformed me to be different from samsAris (worldly people), I have attained the result then and there”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -297,61 +296,26 @@ Oh lord who cannot be grasped even by great persons! Oh divine nectar which is n
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
 - *ini* – explained further…
-- *Ar gyAnangaLAl edukkal ezhAdha endhAy* – Oh my lord who cannot be
-  understood by the  self-effort of one who may be however greatly
-  knowledgeable! That is,
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  could not be comprehended by dhuryOdhana and could not be lifted up by
-  rAvaNa.
-- *kanivAr vIttu inbamE* – For those who melt for you, you are their
-  bliss of liberation; also explained as, for those who melt for you,
-  you descend to their own place and give them bliss. Where did we see
-  this? Mother yaSOdhA enjoyed ultimate bliss at her own residence
-  (given by krishNa) as explained in perumAL thirumozhi 7.8 “*thollai
-  inbaththu iRudhi kaNdALE*” (she enjoyed that ancient ultimate bliss).
-- *en kadal padA amudhE* – Oh most enjoyable lord who I got without my
-  effort! I am not counted in either group – enemies (like rAvaNa) or
-  devotees (like yaSOdhA) – since I only have adhvEsham (no hatred
-  towards you when you try to help).
-- *thaniyEn vAzh mudhalE* – the primary cause (well-wisher) for such
-  experience of lonely me. Like sIthA pirAtti who felt lonely amidst the
-  rAkshasis (demoniac servants of rAvaNa),
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) feels lonely
-  in this samsAram.
-- *pozhil Ezhum Enam onRAy* –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is
-  explaining
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  help when he was feeling lonely. Assuming the most distinct form of a
-  great varAha (wild-boar), he rescued the seven worlds which were
-  consumed by the praLayam (annihilation).
-- *nuniyAr kOttil vaiththAy* – nuni – sharpness;  Ar – abundance;
-  placing it in the abundantly sharp tusk.  This
-  implies [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  desire for protecting everything which is a lot greater than that of
-  those who need to be protected.
-- *ini una pAdham sErndhEnE* – Just like lifting up the world from the
-  praLayam, when you rescued me from the ocean of samsAram, I have
-  attained the divine feet of your highness. Right at the time when you
-  gave knowledge to me to say in thiruviruththam 1st pAsuram “*imaiyOr
-  thalaivA – in ninRa nIrmai ini yAm uRAmai*” (1st prabandham of
-  [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)), I have
-  attained your divine feet.
+- *Ar gyAnangaLAl edukkal ezhAdha endhAy* – Oh my lord who cannot be understood by the  self-effort of one who may be however greatly knowledgeable! That is, emperumAn could not be comprehended by dhuryOdhana and could not be lifted up by rAvaNa.
+- *kanivAr vIttu inbamE* – For those who melt for you, you are their bliss of liberation; also explained as, for those who melt for you, you descend to their own place and give them bliss. Where did we see this? Mother yaSOdhA enjoyed ultimate bliss at her own residence (given by krishNa) as explained in perumAL thirumozhi 7.8 “*thollai inbaththu iRudhi kaNdALE*” (she enjoyed that ancient ultimate bliss).
+- *en kadal padA amudhE* – Oh most enjoyable lord who I got without my effort! I am not counted in either group – enemies (like rAvaNa) or devotees (like yaSOdhA) – since I only have adhvEsham (no hatred towards you when you try to help).
+- *thaniyEn vAzh mudhalE* – the primary cause (well-wisher) for such experience of lonely me. Like sIthA pirAtti who felt lonely amidst the rAkshasis (demoniac servants of rAvaNa), AzhwAr feels lonely in this samsAram.
+- *pozhil Ezhum Enam onRAy* – AzhwAr is explaining emperumAn‘s help when he was feeling lonely. Assuming the most distinct form of a great varAha (wild-boar), he rescued the seven worlds which were consumed by the praLayam (annihilation).
+- *nuniyAr kOttil vaiththAy* – nuni – sharpness;  Ar – abundance; placing it in the abundantly sharp tusk.  This implies emperumAn‘s desire for protecting everything which is a lot greater than that of those who need to be protected.
+- *ini una pAdham sErndhEnE* – Just like lifting up the world from the praLayam, when you rescued me from the ocean of samsAram, I have attained the divine feet of your highness. Right at the time when you gave knowledge to me to say in thiruviruththam 1st pAsuram “*imaiyOr thalaivA – in ninRa nIrmai ini yAm uRAmai*” (1st prabandham of nammAzhwAr), I have attained your divine feet.
 </details>
 </details>
 </details>

@@ -307,25 +307,24 @@ As his sole refuge, will enjoy bliss eternal in high heaven.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who learn this decad will reach SrIvaikuNtam and will eternally enjoy [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) there”.
+In the end, AzhwAr says “Those who learn this decad will reach SrIvaikuNtam and will eternally enjoy emperumAn there”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -339,7 +338,7 @@ namakku – for us
 enRu – that  
 nAL thoRum – always  
 Eka sindhaiyanAy – having the desire in his mind  
-kurugUrch chatakOpan mARan – [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) \[the leader of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org)\]  
+kurugUrch chatakOpan mARan – nammAzhwAr \[the leader of AzhwArthirunagari\]  
 Aga – to survive  
 nURRa – mercifully spoke  
 andhAdhi – in the \[poetic\] form of anthAdhi \[ending of one pAsuram connecting with the beginning of the next pAsuram\]  
@@ -356,79 +355,41 @@ magizhvu eydhuvar – will remain blissfully.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) always having the desire in his mind that only the divine feet of our lord who is resting on thiruvananthAzhwAn are our upAyam and mercifully spoke these distinguished ten pAsurams among the thousand pAsurams in the form of anthAdhi. Those who can practice this decad will forever remain blissfully in the great spiritual sky, SrIvaikuNtam.
+nammAzhwAr always having the desire in his mind that only the divine feet of our lord who is resting on thiruvananthAzhwAn are our upAyam and mercifully spoke these distinguished ten pAsurams among the thousand pAsurams in the form of anthAdhi. Those who can practice this decad will forever remain blissfully in the great spiritual sky, SrIvaikuNtam.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *nAgaNai …* – That, the divine feet of sarvESvaran who is having
-  thiruvananthAzhwAn as his bed, are the means for us. Since
-  ananthaSAyithvam (resting on AdhiSEshan) is a characteristic of the
-  supreme lord, here
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) indicates
-  that the supreme lord is the refuge (Here, it can be said that
-  AdhiSEshan’s purushakArathvam (being the recommending authority) is
-  highlighted \[highlighted explicitly in 24000 padi\]). Only those who
-  are part of her ([SrI
-  mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/)‘s)
-  entourage, can do purushakAram when
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  remains the upAyam. The bed (AdhiSEshan) is available in the
-  antha:puram (private quarters) \[where SrI mahAlakshmi resides\].
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nAgaNai …* – That, the divine feet of sarvESvaran who is having thiruvananthAzhwAn as his bed, are the means for us. Since ananthaSAyithvam (resting on AdhiSEshan) is a characteristic of the supreme lord, here AzhwAr indicates that the supreme lord is the refuge (Here, it can be said that AdhiSEshan’s purushakArathvam (being the recommending authority) is highlighted \[highlighted explicitly in 24000 padi\]). Only those who are part of her (SrI mahAlakshmi‘s) entourage, can do purushakAram when emperumAn remains the upAyam. The bed (AdhiSEshan) is available in the antha:puram (private quarters) \[where SrI mahAlakshmi resides\].
 - *nam pirAn* – One who is the benefactor for his devotees.
-- *saraNE saraN enRu* – \[charaNE SaraN\] By the avathAraNam
-  (exclusivity – “*E*” in saraNE), upAya nairapEkshyam (bhagavAn not
-  accepting any one/thing else as means) is explained.
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s nature is
-  such that even when tormented by materialistic sufferings, he will
-  never give up the core principle. Not engaging in any other means is
-  explained as mahAviSvAsam (unflinching faith). With this, “*Eka*” word
-  \[of SrI gIthA charamaSlOkam\] is explained.
-- *nAL thoRum Eka sindhaiyAnAy* – Eliminating other thoughts, having a
-  singularly focussed mind. Those who go in search of wealth, remain
-  faithful on a ship for four years, ten years etc \[in those days,
-  merchants travelled in ships for long duration\], and if we look at
-  the benefit that is received \[that is, kainkaryam to bhagavAn\],
-  should we not have as much faith \[in bhagavAn\]? The true nature \[of
-  a jIvAthmA\] is to remain faithful even when tormented by worldly
-  pains which is natural for this material world.
-- *kurugUrch chatakOpan mARan* – His
-  \[[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s\] birth
-  \[in [AzhwArthirunagari](http://azhwarthirunagari.koyil.org)\] is the
-  root cause for all his firm faith.
-- *Aga nURRu andhAdhi* – Those who can recite and practice this decad
-  which was recited by
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) to sustain
-  himself.
+- *saraNE saraN enRu* – \[charaNE SaraN\] By the avathAraNam (exclusivity – “*E*” in saraNE), upAya nairapEkshyam (bhagavAn not accepting any one/thing else as means) is explained. AzhwAr‘s nature is such that even when tormented by materialistic sufferings, he will never give up the core principle. Not engaging in any other means is explained as mahAviSvAsam (unflinching faith). With this, “*Eka*” word \[of SrI gIthA charamaSlOkam\] is explained.
+- *nAL thoRum Eka sindhaiyAnAy* – Eliminating other thoughts, having a singularly focussed mind. Those who go in search of wealth, remain faithful on a ship for four years, ten years etc \[in those days, merchants travelled in ships for long duration\], and if we look at the benefit that is received \[that is, kainkaryam to bhagavAn\], should we not have as much faith \[in bhagavAn\]? The true nature \[of a jIvAthmA\] is to remain faithful even when tormented by worldly pains which is natural for this material world.
+- *kurugUrch chatakOpan mARan* – His \[AzhwAr‘s\] birth \[in AzhwArthirunagari\] is the root cause for all his firm faith.
+- *Aga nURRu andhAdhi* – Those who can recite and practice this decad which was recited by AzhwAr to sustain himself.
 - *mAga …* – in SrIvaikuNtam which is known as paramAkASam.
-- *vaigalum – magizhvu eydhuvar* – Will eternally enjoy forever. Leaving
-  behind the samsAram (material realm) where one needs to pray to have
-  continuous experience, will reach paramapadham where there is no break
-  for enjoying bhagavAn.
+- *vaigalum – magizhvu eydhuvar* – Will eternally enjoy forever. Leaving behind the samsAram (material realm) where one needs to pray to have continuous experience, will reach paramapadham where there is no break for enjoying bhagavAn.
 
-[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thiruvadigaLE SaraNam  
-[emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) thiruvadigaLE SaraNam  
-[piLLAn](http://acharyas.koyil.org/index.php/pillan/) thiruvadigaLE SaraNam  
-[nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) thiruvadigaLE SaraNam  
-[nampiLLai](http://acharyas.koyil.org/index.php/nampillai/) thiruvadigaLE SaraNam  
-[vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/) thiruvadigaLE SaraNam  
-[periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/) thiruvadigaLE SaraNam  
-[vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/) thiruvadigaLE SaraNam  
-[jIyar](http://acharyas.koyil.org/index.php/mamunigal/) thiruvadigaLE SaraNam
+AzhwAr thiruvadigaLE SaraNam  
+emperumAnAr thiruvadigaLE SaraNam  
+piLLAn thiruvadigaLE SaraNam  
+nanjIyar thiruvadigaLE SaraNam  
+nampiLLai thiruvadigaLE SaraNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE SaraNam  
+periyavAchchAn piLLai thiruvadigaLE SaraNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam  
+jIyar thiruvadigaLE SaraNam
 </details>
 </details>
 </details>

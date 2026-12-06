@@ -184,25 +184,24 @@ Reclining in fertile Tiruvaraṅkam, what is it you do for her contemplate?
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fourth pAsuram, [parAnguSa nAyaki’s](http://acharyas.koyil.org/index.php/nammazhwar/) mother requests periya perumAL “What are you mercifully thinking to do for this girl?”
+In the fourth pAsuram, parAnguSa nAyaki’s mother requests periya perumAL “What are you mercifully thinking to do for this girl?”
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -257,82 +256,35 @@ My daughter’s leg and hand remain \[unmoved\] wherever they were placed; after
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *itta kAl itta kaigaLAy irukkum* – You need not present your form to
-  her, it is sufficient if you can make her limbs obey her command. She
-  will remain where her friends placed her as said in “*sakIbhi: nyastha
-  prakIrNa parathanthra vipANdurAngI*” (One who has pale limbs which
-  were spread by her friends, who is unconscious). As she is
-  unconscious, she would remain the way her friends placed her legs and
-  hands.
-- *ezhundhulAy mayangum* – Like a lamp which will shine brightly before
-  going off, she is having baseless rising and roaming around; just as
-  the lamp will be off as it starts shining brightly, she too fell
-  unconscious.
-- *kai kUppum* – She does not perform anjali (worshipping with joined
-  palms) only while awakening and does remain without worshipping while
-  unconscious, since does not do the worship as a means; but she cannot
-  avoid worshipping when in distress.
-- *kattamE kAdhal enRu …* – If she is performing anjali as a means, she
-  would not say that it is difficult. Since the love is the cause for
-  torment in separation, she is saying it is difficult.
-- *kadal vaNNA kadiyai kAN ennum* – The ocean will contain everything in
-  it, and will ensure that one creature does not trouble another
-  creature; she says “such you (emperumAn) have become cruel”.
-  Alternative explanation – she says “you who have a form without which
-  those who are separated cannot sustain themselves, have now become
-  cruel like a murderer”.
-- *vatta vAy nEmi* – She has crossed the stage of saying “*sangu
-  chakkarangaL*“. Though invisible now, the thought of the chakra causes
-  hatred; wherever touched one can feel its mouth (opening). You are not
-  without the tools to eliminate the hurdles.
-- *vandhidAy enRenRE mayangum* – She is unable to remain if it is said
-  that you will be coming soon. A thirsty person would cry out
-  repeatedly saying “water” until his thirst is quenched;  similarly,
-  parAnguSa nAyaki says “vandhidAy! vandhidAy!”; she does not know
-  anything else.
-- *mayangum* – she will recite it repeatedly having her inclination as
-  the teacher \[who makes her repeat it\].
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *itta kAl itta kaigaLAy irukkum* – You need not present your form to her, it is sufficient if you can make her limbs obey her command. She will remain where her friends placed her as said in “*sakIbhi: nyastha prakIrNa parathanthra vipANdurAngI*” (One who has pale limbs which were spread by her friends, who is unconscious). As she is unconscious, she would remain the way her friends placed her legs and hands.
+- *ezhundhulAy mayangum* – Like a lamp which will shine brightly before going off, she is having baseless rising and roaming around; just as the lamp will be off as it starts shining brightly, she too fell unconscious.
+- *kai kUppum* – She does not perform anjali (worshipping with joined palms) only while awakening and does remain without worshipping while unconscious, since does not do the worship as a means; but she cannot avoid worshipping when in distress.
+- *kattamE kAdhal enRu …* – If she is performing anjali as a means, she would not say that it is difficult. Since the love is the cause for torment in separation, she is saying it is difficult.
+- *kadal vaNNA kadiyai kAN ennum* – The ocean will contain everything in it, and will ensure that one creature does not trouble another creature; she says “such you (emperumAn) have become cruel”. Alternative explanation – she says “you who have a form without which those who are separated cannot sustain themselves, have now become cruel like a murderer”.
+- *vatta vAy nEmi* – She has crossed the stage of saying “*sangu chakkarangaL*“. Though invisible now, the thought of the chakra causes hatred; wherever touched one can feel its mouth (opening). You are not without the tools to eliminate the hurdles.
+- *vandhidAy enRenRE mayangum* – She is unable to remain if it is said that you will be coming soon. A thirsty person would cry out repeatedly saying “water” until his thirst is quenched;  similarly, parAnguSa nAyaki says “vandhidAy! vandhidAy!”; she does not know anything else.
+- *mayangum* – she will recite it repeatedly having her inclination as the teacher \[who makes her repeat it\].
 - *enRenRE* – Just as the sound of bell metal will keep echoing.
-- *sittanE* – \[condemning his act\] Here SrIman nArAyaNa is said to be
-  the Sishta (reputed). Saying that he has great love towards pirAtti;
-  also explained as one who drives pirAtti crazy on him and torments
-  her; your conduct is very nice \[sarcastic\]. Helpless women will be
-  finished if there were a few reputed persons like you. You are nicely
-  showering your mercy \[sarcastic\]. Your act resembles that of those
-  who do abominable acts such as killing brAhmaNas, but walking around
-  wearing bright yagyOpavIdham (sacred thread), having pavithram (a
-  sacred ornament made out of dharbha grass) and reciting vEdhams.
-- *sezhu nIrth thiruvarangaththAy* – kOyil (SrIrangam) which has
-  invigorating water bodies. Your reclining here is like the presence of
-  a murderer in a water booth \[which is placed during summer time to
-  distribute water\].
-- *ivaL thiRaththu en sindhiththAyE* – The mother thinks that even
-  emperumAn who is sarvagya (omniscient) has to ponder on a remedy for
-  her daughter’s state; this is the clarity of the divine mother of
-  parAnguSa nAyaki. She is praying at his divine feet thinking
-  “emperumAn’s thoughts can only lead to solution”. He is the one who
-  thinks for the favourable ones as said in “*SrEyO dhyAyathi kESava:*”
-  (kESava looks out for the well-being of the favourable ones). Will you
-  just keep thinking like this, and will you not give a firm solution?
+- *sittanE* – \[condemning his act\] Here SrIman nArAyaNa is said to be the Sishta (reputed). Saying that he has great love towards pirAtti; also explained as one who drives pirAtti crazy on him and torments her; your conduct is very nice \[sarcastic\]. Helpless women will be finished if there were a few reputed persons like you. You are nicely showering your mercy \[sarcastic\]. Your act resembles that of those who do abominable acts such as killing brAhmaNas, but walking around wearing bright yagyOpavIdham (sacred thread), having pavithram (a sacred ornament made out of dharbha grass) and reciting vEdhams.
+- *sezhu nIrth thiruvarangaththAy* – kOyil (SrIrangam) which has invigorating water bodies. Your reclining here is like the presence of a murderer in a water booth \[which is placed during summer time to distribute water\].
+- *ivaL thiRaththu en sindhiththAyE* – The mother thinks that even emperumAn who is sarvagya (omniscient) has to ponder on a remedy for her daughter’s state; this is the clarity of the divine mother of parAnguSa nAyaki. She is praying at his divine feet thinking “emperumAn’s thoughts can only lead to solution”. He is the one who thinks for the favourable ones as said in “*SrEyO dhyAyathi kESava:*” (kESava looks out for the well-being of the favourable ones). Will you just keep thinking like this, and will you not give a firm solution?
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Fourth pAsuram. [parAnguSa nAyaki’s](http://acharyas.koyil.org/index.php/nammazhwar/) mother requests periya perumAL “What are you mercifully thinking to do for this girl?”
+Fourth pAsuram. parAnguSa nAyaki’s mother requests periya perumAL “What are you mercifully thinking to do for this girl?”
 
 *itta kAl itta kaiyaLAy irukkum ezhundhulAy mayangum kai kUppum*  
 *kattamE kAdhal enRu mUrchchikkum kadal vaNNA! kadiyai kANennum*  

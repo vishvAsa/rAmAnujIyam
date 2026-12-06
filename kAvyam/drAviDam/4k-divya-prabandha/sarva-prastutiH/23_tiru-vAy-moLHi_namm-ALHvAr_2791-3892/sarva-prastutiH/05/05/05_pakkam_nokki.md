@@ -171,25 +171,24 @@ The Lord’s fine features with symmetrical perfection naturally enthral the Nā
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In  pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “Just as matching fame for thirukkuRungudi, the beauty of the matching divine lips, divine face etc hurt my soul”
+In  pAsuram, parAnguSa nAyaki says “Just as matching fame for thirukkuRungudi, the beauty of the matching divine lips, divine face etc hurt my soul”
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “[nambi](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s facial beauty etc appears to be reaching my AthmA”.
+Subsequently, parAnguSa nAyaki says “nambi‘s facial beauty etc appears to be reaching my AthmA”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -203,7 +202,7 @@ annaiyarum – you \[mothers\] (who first established our friendship)
 munidhir – angrily scolding me (to eliminate the friendship);  
 thakka – matching (his completeness)  
 kIrththi – having fame  
-thirukkuRungudi nambiyai – [thirukkuRungudi](http://thirukkurungudi.koyil.org) [nambi](http://acharyas.koyil.org/index.php/sriman-narayanan/)  
+thirukkuRungudi nambiyai – thirukkuRungudi nambi  
 nAn – I (who is captivated by his fame)  
 kaNda pin – after enjoying  
 thokka – abundant  
@@ -221,75 +220,44 @@ Aviyin mElana – reaches up to my self\[soul\]
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-You \[mothers\] are angrily scolding me saying that I am standing and seeing the side \[from where he may arrive\] and becoming weakened \[due to his non-arrival\]; after enjoying thirukkuRungudi [nambi](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is having matching fame, his divine lips which resemble thoNdai (a reddish) fruit with abundant radiance, his long divine eyebrows and lotus like attractive divine eyes which are equally long (like the eyebrows) are reaching to my self, who is having the sin to not enjoy him as desired.
+You \[mothers\] are angrily scolding me saying that I am standing and seeing the side \[from where he may arrive\] and becoming weakened \[due to his non-arrival\]; after enjoying thirukkuRungudi nambi who is having matching fame, his divine lips which resemble thoNdai (a reddish) fruit with abundant radiance, his long divine eyebrows and lotus like attractive divine eyes which are equally long (like the eyebrows) are reaching to my self, who is having the sin to not enjoy him as desired.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *pakkam nOkki niRkum* – She will be watching the side from where he
-  may come; SrI rAmAyaNam 16.25 “*naishA paSyathi rAkshasyOnEmAn
-  pushpapaladhrumAn \| Ekastha hrudhayAnUnam rAmavEvAnupaSyathi \|\|*”
-  (This sIthA, is not noticing the demoniac ladies, and these trees with
-  flowers and fruits do not have her attention; she is fully focussed on
-  seeing SrI rAma only). “*naishA paSyathi …*” – For sIthA, there is no
-  difference when she sees the demoniac ladies or the flowers.
-  “*Ekastha* …” – She is not seeing those who are near her. She becomes
-  weakened since
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
-  not appearing in that direction \[where she is seeing\].
-- *enRu annaiyarum munidhir* – You who very well know how you engaged me
-  in his service when I was totally ignorant, as said in thiruvAimozhi
-  3.3.3 “*aRiyAk kAlaththuLLE adimaik kaN anbu seyviththu*“, are now
-  scolding me. Her nature is as explained in SrI rAmAyaNam bAla kANdam
-  18.27 “*bAlyAth prabruthi susnigdha:*” (right from childhood,
-  lakshmaNa was friendly towards SrI rAma).
-- *thakka* … – thirukkuRungudi nambi who has fame as highlighted in
-  every manner.
-- *nAn kaNda pin* – After I, who has such fame of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as
-  my sustenance, have seen him.
-- *thokka sOdhith thoNdai vAyum* – The divine lips which appear like a
-  reddish fruit and having abundance of radiance. As said in
-  thiruvAimozhi 7.7.3 “*kOlam thiraL pavaLak kozhum thuNdam*” (a piece
-  of shining pearl with enriched beauty), the divine mouth/lips which
-  appear like a ball of radiance and a thoNdai/kOvai (a reddish) fruit.
-  Usually, thoNdai/kOvai fruit is compared to the mouth/lips \[though
-  the divine mouth/lips have no match really\].
-- *nINda puruvangaLum* – The divine eyebrows which has no match, and is
-  having unique fame due to not having any limit.
-- *thakka thAmaraik kaNNum* – Similar to the eyebrows which have no end
-  to their length, the divine eyes which are inconceivable and are
-  matching those eyebrows. The lotus flower can only be highlighted as a
-    sample, but is not really comparable to the eyes.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pakkam nOkki niRkum* – She will be watching the side from where he may come; SrI rAmAyaNam 16.25 “*naishA paSyathi rAkshasyOnEmAn pushpapaladhrumAn \| Ekastha hrudhayAnUnam rAmavEvAnupaSyathi \|\|*” (This sIthA, is not noticing the demoniac ladies, and these trees with flowers and fruits do not have her attention; she is fully focussed on seeing SrI rAma only). “*naishA paSyathi …*” – For sIthA, there is no difference when she sees the demoniac ladies or the flowers. “*Ekastha* …” – She is not seeing those who are near her. She becomes weakened since emperumAn is not appearing in that direction \[where she is seeing\].
+- *enRu annaiyarum munidhir* – You who very well know how you engaged me in his service when I was totally ignorant, as said in thiruvAimozhi 3.3.3 “*aRiyAk kAlaththuLLE adimaik kaN anbu seyviththu*“, are now scolding me. Her nature is as explained in SrI rAmAyaNam bAla kANdam 18.27 “*bAlyAth prabruthi susnigdha:*” (right from childhood, lakshmaNa was friendly towards SrI rAma).
+- *thakka* … – thirukkuRungudi nambi who has fame as highlighted in every manner.
+- *nAn kaNda pin* – After I, who has such fame of emperumAn as my sustenance, have seen him.
+- *thokka sOdhith thoNdai vAyum* – The divine lips which appear like a reddish fruit and having abundance of radiance. As said in thiruvAimozhi 7.7.3 “*kOlam thiraL pavaLak kozhum thuNdam*” (a piece of shining pearl with enriched beauty), the divine mouth/lips which appear like a ball of radiance and a thoNdai/kOvai (a reddish) fruit. Usually, thoNdai/kOvai fruit is compared to the mouth/lips \[though the divine mouth/lips have no match really\].
+- *nINda puruvangaLum* – The divine eyebrows which has no match, and is having unique fame due to not having any limit.
+- *thakka thAmaraik kaNNum* – Similar to the eyebrows which have no end to their length, the divine eyes which are inconceivable and are matching those eyebrows. The lotus flower can only be highlighted as a sample, but is not really comparable to the eyes.
 - *pAviyEn Aviyin mElanavE* – They are hurting the soul.
-- *pAviyEn* – I am sinner – while the divine vision is nicely visible
-  internally, I am not having the same externally.
+- *pAviyEn* – I am sinner – while the divine vision is nicely visible internally, I am not having the same externally.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Fifth pAsuram. [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “[nambi](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s facial beauty etc appears to be reaching my AthmA”.
+Fifth pAsuram. parAnguSa nAyaki says “nambi‘s facial beauty etc appears to be reaching my AthmA”.
 
 *pakkam nOkki niRkum naiyum enRu annaiyarum munidhir*  
 *thakka kIrththith thirukkuRungudi nambiyai nAn kaNdapin*  
 *thokka sOdhith thoNdai vAyum nINda puruvangaLum*  
 *thakka thAmaraik kaNNum pAviyEn Aviyin mElanavE*
 
-You \[mothers\] are angrily scolding me saying that I am standing and seeing the side \[from where he may arrive\] and becoming weakened \[due to his non-arrival\]; after enjoying thirukkuRungudi [nambi](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is having matching fame, his divine lips which resemble thoNdai (a reddish) fruit with abundant radiance, his long divine eyebrows and lotus like attractive divine eyes which are equally long (like the eyebrows) are reaching to my self, who is having the sin to not enjoy him as desired.
+You \[mothers\] are angrily scolding me saying that I am standing and seeing the side \[from where he may arrive\] and becoming weakened \[due to his non-arrival\]; after enjoying thirukkuRungudi nambi who is having matching fame, his divine lips which resemble thoNdai (a reddish) fruit with abundant radiance, his long divine eyebrows and lotus like attractive divine eyes which are equally long (like the eyebrows) are reaching to my self, who is having the sin to not enjoy him as desired.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
@@ -303,8 +271,7 @@ You \[mothers\] are angrily scolding me saying that I am standing and seeing the
 तॊक्क सोदित् तॊण्डै वायुम् नीण्ड पुरुवङ्गळुम्  
 तक्क तामरैक् कण्णुम् पावियेन् आवियिन् मेलनवे*
 
-हे मेरी स्नेहमयी माताओं! आप सब मुझ पर कुपित होकर मुझे यह उलाहना दे रही हैं कि ‘यह व्याकुल होकर निरंतर उसी दिशा में टकटकी लगाए खड़ी रहती है (जहाँ से प्रभु के आने की आस है) और उनके न पधारने के दुःख में भीतर ही भीतर क्षीण हो रही है।’ किंतु, अपनी परम कीर्ति और अनंत महिमा के सर्वधा अनुरूप साक्षात वैभवशाली धाम ‘तिरुक्कुऱुङ्गुडि’ केउस पूर्ण पुरुष प्रभु ‘नम्बि’ के अलौकिक सौंदर्य का रसपान करने के पश्चात, मेरी दशा शब्दों से परे हो चुकी है। असीम कांति से देदीप्यमान् उनके बिम्बा-फल (तॊंडै फल) के समान लाल रसीले अधर, उनके धनुष की भाँति विशाल एवं सुंदर भृकुटि (भौहें), और उन्हीं भृकुटियों के समान ही दीर्घ 
-सम्मोहक उनके करुणामयी कमल-नयन… अब केवल मेरी दृष्टि का विषय नहीं रहे। वे सीधे मुझ जैसी अल्पभागिनी की ‘आत्मा’ की गहराइयों से उतर गए हैं, जो अपने ही किन्हीं प्रारब्ध (पापों) के कारण उन्हें अपनी इच्छानुसार पूर्ण रूप से भोगने में असमर्थ है।
+हे मेरी स्नेहमयी माताओं! आप सब मुझ पर कुपित होकर मुझे यह उलाहना दे रही हैं कि ‘यह व्याकुल होकर निरंतर उसी दिशा में टकटकी लगाए खड़ी रहती है (जहाँ से प्रभु के आने की आस है) और उनके न पधारने के दुःख में भीतर ही भीतर क्षीण हो रही है।’ किंतु, अपनी परम कीर्ति और अनंत महिमा के सर्वधा अनुरूप साक्षात वैभवशाली धाम ‘तिरुक्कुऱुङ्गुडि’ केउस पूर्ण पुरुष प्रभु ‘नम्बि’ के अलौकिक सौंदर्य का रसपान करने के पश्चात, मेरी दशा शब्दों से परे हो चुकी है। असीम कांति से देदीप्यमान् उनके बिम्बा-फल (तॊंडै फल) के समान लाल रसीले अधर, उनके धनुष की भाँति विशाल एवं सुंदर भृकुटि (भौहें), और उन्हीं भृकुटियों के समान ही दीर्घ सम्मोहक उनके करुणामयी कमल-नयन… अब केवल मेरी दृष्टि का विषय नहीं रहे। वे सीधे मुझ जैसी अल्पभागिनी की ‘आत्मा’ की गहराइयों से उतर गए हैं, जो अपने ही किन्हीं प्रारब्ध (पापों) के कारण उन्हें अपनी इच्छानुसार पूर्ण रूप से भोगने में असमर्थ है।
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>

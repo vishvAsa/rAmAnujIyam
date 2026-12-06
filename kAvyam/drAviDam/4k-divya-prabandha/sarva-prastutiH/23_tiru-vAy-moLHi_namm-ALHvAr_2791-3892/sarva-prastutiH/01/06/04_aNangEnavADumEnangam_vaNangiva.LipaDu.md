@@ -237,25 +237,24 @@ The second prose order brings out the emphasis of 'sukara bhajanatvam' of emperu
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In fourth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says he too developed eternal love for [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) like nithyasUris. It is also said as [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) saying that his body will worship and glorify [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who has many qualities.
+In fourth pAsuram – AzhwAr says he too developed eternal love for bhagavAn like nithyasUris. It is also said as AzhwAr saying that his body will worship and glorify bhagavAn who has many qualities.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says, [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who acknowledged [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), has glorious qualities which are eternally enjoyed by nithyasUris.
+Subsequently, AzhwAr says, bhagavAn who acknowledged AzhwAr, has glorious qualities which are eternally enjoyed by nithyasUris.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Fourth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that the love developed in his mind, words and body towards [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is not transient and is eternal like that of nithyasUirs.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fourth pAsuram – AzhwAr says that the love developed in his mind, words and body towards emperumAn is not transient and is eternal like that of nithyasUirs.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -274,55 +273,31 @@ koLgaiyinAn – one who has these as a natural phenomenon
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), the one who has amazing qualities in abundance, is discussed by nithyasUris (based on his various qualities). Such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is my master who is worshiped by me by offering obeisance etc., by my body that is dancing up and down like divinely possessed.
+emperumAn, the one who has amazing qualities in abundance, is discussed by nithyasUris (based on his various qualities). Such emperumAn is my master who is worshiped by me by offering obeisance etc., by my body that is dancing up and down like divinely possessed.
 
 The essence is that sarvAdhikan (one who is superior to everyone) due to his eternal relationship accepted me as his servant.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
 - It is explained in two ways:
-  - [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-    is “*aNangena Adum en angam vaNangi vazhipadum Isan piNangi amarar
-    pidhaRRum guNam kezhu koLgaiynAn*”  (my body dancing like divinely
-    possessed, worships the sarvEsvaran, in the form of obeisance etc,
-    whose qualities are discussed by nithyasUris”.
-  - “*piNangi amarar pidhaRRum guNam kezhu koLgaiyinAnAna Isanai
-    anubaviththu aNangu ena Adum en angam vaNangi vazhipadum*” (On
-    enjoying
-    [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-    whose qualities are discussed by nithuasUris, my body like being
-    possessed will dance and will worship him).
-- *aNangu ena Adum en angam* – dancing like being possessed; worshiping
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as
-  if that is the only work.
-- *piNangi amarar pidhaRRum* – While debating the various qualities, one
-  starts with glorifying one’s own favourite quality, but ends up
-  glorifying the quality that is favoured by the others; they become
-  upset with each other desiring to glorify each of their favourite
-  qualities – the one who is the abode of such auspicious qualities;
-- *guNam kezhu koLgaiyinAnE* – Just like an ocean having unlimited
-  precious stones/gems/pearls in it,
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  is having unlimited auspicious qualities. One who has such auspicious
-  qualities naturally in full.
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says he is
-  going through the same emotions like nithyasUris who are sarvagyas
-  (omniscient).
+  - emperumAn is “*aNangena Adum en angam vaNangi vazhipadum Isan piNangi amarar pidhaRRum guNam kezhu koLgaiynAn*”  (my body dancing like divinely possessed, worships the sarvEsvaran, in the form of obeisance etc, whose qualities are discussed by nithyasUris”.
+  - “*piNangi amarar pidhaRRum guNam kezhu koLgaiyinAnAna Isanai anubaviththu aNangu ena Adum en angam vaNangi vazhipadum*” (On enjoying bhagavAn whose qualities are discussed by nithuasUris, my body like being possessed will dance and will worship him).
+- *aNangu ena Adum en angam* – dancing like being possessed; worshiping emperumAn as if that is the only work.
+- *piNangi amarar pidhaRRum* – While debating the various qualities, one starts with glorifying one’s own favourite quality, but ends up glorifying the quality that is favoured by the others; they become upset with each other desiring to glorify each of their favourite qualities – the one who is the abode of such auspicious qualities;
+- *guNam kezhu koLgaiyinAnE* – Just like an ocean having unlimited precious stones/gems/pearls in it, emperumAn who is having unlimited auspicious qualities. One who has such auspicious qualities naturally in full. AzhwAr says he is going through the same emotions like nithyasUris who are sarvagyas (omniscient).
 </details>
 </details>
 </details>

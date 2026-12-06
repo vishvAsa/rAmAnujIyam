@@ -221,25 +221,24 @@ One day, a Dhobi of the holy men of Śriraṅgam brought the clothes, *laundered
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In fifth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that each one of his qualities such as snEham (friendship) etc towards [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is an ornament and other appendage for emperumAn.
+In fifth pAsuram – AzhwAr says that each one of his qualities such as snEham (friendship) etc towards emperumAn is an ornament and other appendage for emperumAn.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
 Subsequently, AzhwAr says “For krishNa who is enjoyable, the lord, the benefactor and is easily approachable, my prEma (love) etc are the ornaments etc”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -272,103 +271,33 @@ ahdhE – the same
 
 For krishNa who is having the divine chakra to control the time, who is the lord who enslaved me and who is my my great benefactor, my dear AthmA became the garland; my prEma (love) became his innumerable ornaments such as the golden radiant crown etc; the same \[prEma\] became his divine pIthAmbaram (garment); the eulogies which were continuously recited by the three types of AthmAs who approach him, also are the same \[his ornaments\].
 
-[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) considers [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s acceptance of his love as wonderful decorations and greatness for emperumAn.
+AzhwAr considers emperumAn‘s acceptance of his love as wonderful decorations and greatness for emperumAn.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kaNNi enadhuyir* – Whatever I considered as mine, he accepted that as his garland \[what a great quality\]! It is apt for him to have SrI mahAlakshmi who is said as in thiruvAimozhi 10.10.2 “*mArvaththu mAlai*” (the garland of his chest); instead he is having my existence as his garland.
+- *kAdhal* … – My love is his attractive, supremacy revealing divine crown and many other divine ornaments. How can AzhwAr‘s friendship become emperumAn‘s ornaments? emperumAn after becoming the target of AzhwAr’s love, considers that he acquired all the radiance that would be acquired by wearing many divine ornaments – thus based on emperumAn’s opinion, AzhwAr’s love is considered as the many ornaments for emperumAn.
+- *Elum Adaiyum ahdhE* – The same love is the matching divine garment for his waist. Once when a SrIvaishNava vaNNaththAn (washerman), washed \[periya perumAL’s\] clothes perfectly and presented to emperumAnAr, being very pleased, he held washerman’s hands and took him in front of periya perrumAL and said “nAyanthE! please bestow your divine glance for the clothes he washed to match your divine waist” and mercifully showed the clothes to periya perumAL. periya perumAL became very pleased and mercifully spoke to udaiyavar “For the sake of this washerman, I have forgiven the washerman who committed offense towards me in krishNAvathAram \[When krishNa and balarAma entered mathurA, they first met a washerman who refused to give freshly washed clothes to them and insulted them, to be killed by krishNa\]”.
+- *Elum Adaiyum ahdhE* – Not just one type of object, but all types of objects for him. AzhwAr‘s love is the divine pIthAmbaram (yellow garment) which highlights his supremacy also. This \[love\] is the long time effort which becomes emperumAn‘s divine ornaments and garments. His love is what sustains him as said in thiruvAimozhi 2.3.3 “*aRiyAk kAlaththuLLE adimaikkaN anbu seyviththu*” (when there was no scope to know about such relationship, you engaged me in servitude towards you). bruhadhAraNyaka upanishath 4.3 “*mahArajathamvAsa:*” (the best golden garment). Since AzhwAr’s pAsurams are as said in thiruvAimozhi 4.3.11 “*poyyil pAdal*” (songs which have no lies), no need to doubt his words.
+- *naNNi mU ulagum* … – Not just greatly knowledgeable devotees, but all come and approach him and glorify him like waves rising from ocean – AzhwAr‘s love is such glorification. After accepting AzhwAr’s love, emperumAn started thinking “even those anyaparar (devotees with ulterior expectations) became ananyaparar (exclusive devotees)”.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+Subsequently, emperumAn’s efforts to kindle such love in AzhwAr, is explained; he showed already serving devotees and converted AzhwAr to be like them.
 
-- *kaNNi enadhuyir* – Whatever I considered as mine, he accepted that as
-  his garland \[what a great quality\]! It is apt for him to have SrI
-  mahAlakshmi who is said as in thiruvAimozhi 10.10.2 “*mArvaththu
-  mAlai*” (the garland of his chest); instead he is having my existence
-  as his garland.
-- *kAdhal* … – My love is his attractive, supremacy revealing divine
-  crown and many other divine ornaments. How can
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friendship
-  become
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  ornaments? emperumAn after becoming the target of AzhwAr’s love,
-  considers that he acquired all the radiance that would be acquired by
-  wearing many divine ornaments – thus based on emperumAn’s opinion,
-  AzhwAr’s love is considered as the many ornaments for emperumAn.
-- *Elum Adaiyum ahdhE* – The same love is the matching divine garment
-  for his waist. Once when a SrIvaishNava vaNNaththAn (washerman),
-  washed \[periya perumAL’s\] clothes perfectly and presented to
-  [emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/), being
-  very pleased, he held washerman’s hands and took him in front of
-  periya perrumAL and said “nAyanthE! please bestow your divine glance
-  for the clothes he washed to match your divine waist” and mercifully
-  showed the clothes to periya perumAL. [periya
-  perumAL](http://acharyas.koyil.org/index.php/sriman-narayanan/) became
-  very pleased and mercifully spoke to
-  [udaiyavar](http://acharyas.koyil.org/index.php/emperumanar/) “For the
-  sake of this washerman, I have forgiven the washerman who committed
-  offense towards me in krishNAvathAram \[When krishNa and balarAma
-  entered mathurA, they first met a washerman who refused to give
-  freshly washed clothes to them and insulted them, to be killed by
-  krishNa\]”.
-- *Elum Adaiyum ahdhE* – Not just one type of object, but all types of
-  objects for him.
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s love is
-  the divine pIthAmbaram (yellow garment) which highlights his supremacy
-  also. This \[love\] is the long time effort which becomes
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  divine ornaments and garments. His love is what sustains him as said
-  in [thiruvAimozhi
-  2.3.3](https://divyaprabandham.koyil.org/index.php/2016/02/thiruvaimozhi-2-3-3-ariyak-kalaththulle/)
-  “*aRiyAk kAlaththuLLE adimaikkaN anbu seyviththu*” (when there was no
-  scope to know about such relationship, you engaged me in servitude
-  towards you). bruhadhAraNyaka upanishath 4.3 “*mahArajathamvAsa:*”
-  (the best golden garment). Since AzhwAr’s pAsurams are as said in
-  thiruvAimozhi 4.3.11 “*poyyil pAdal*” (songs which have no lies), no
-  need to doubt his words.
-- *naNNi mU ulagum* … – Not just greatly knowledgeable devotees, but all
-  come and approach him and glorify him like waves rising from ocean –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s love is
-  such glorification. After accepting AzhwAr’s love,
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  started thinking “even those anyaparar (devotees with ulterior
-  expectations) became ananyaparar (exclusive devotees)”.
-
-Subsequently, emperumAn’s efforts to kindle such love in [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), is explained; he showed already serving devotees and converted AzhwAr to be like them.
-
-- *kAla chakkaraththAn em pirAn emmAn kaNNanukku* – For my lord,
-  krishNa, who manifested his divine combination of beautiful hand and
-  divine chakra and bestowed me ananyaparathvam (exclusive existence for
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/))
-  and made me to be as said in thiruviruththam 97 “*kazhivadhOr kAdhal
-  uRRArkkum uNdO kaNgaL thunjudhal*” (can those who have great love
-  towards emperumAn, close their eyes and ever sleep?).
-- *kAla chakkaram* – He \[sudharSana chakkaraththAzhwAr\] can turn day
-  into night. thiruvAzhi (divine chakram) which controls time. Also
-  explained as the divine chakram that can eliminate our binding to
-  time. In the dark times as said in SrIvishNu purANam 6.1.41 “…
-  *nArchayishyanthi*” (In the kaliyuga, by the influence of crooked
-  persons, people will stop worshipping vishNu, the sarvESvara) and in
-  the samsAram \[material realm\] which is said as in thiruvAimozhi
-  10.6.1 “*iruL tharu mA gyAlam*” (this world which gives us ignorance),
-  the divine chakra which drives out the darkness as said in
-  thiruviruththam 33 “*aruLAr thiruchchakkaram*” (the divine chakra
-  which is filled with mercy), which kindles my taste \[towards him\]
-  and keeps me inseparable at his divine feet as he resides inseparable
-  in his hand. chakkaraththAzhwAr will stay in his hand and make
-  everyone fall at
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  divine feet.
+- *kAla chakkaraththAn em pirAn emmAn kaNNanukku* – For my lord, krishNa, who manifested his divine combination of beautiful hand and divine chakra and bestowed me ananyaparathvam (exclusive existence for emperumAn) and made me to be as said in thiruviruththam 97 “*kazhivadhOr kAdhal uRRArkkum uNdO kaNgaL thunjudhal*” (can those who have great love towards emperumAn, close their eyes and ever sleep?).
+- *kAla chakkaram* – He \[sudharSana chakkaraththAzhwAr\] can turn day into night. thiruvAzhi (divine chakram) which controls time. Also explained as the divine chakram that can eliminate our binding to time. In the dark times as said in SrIvishNu purANam 6.1.41 “… *nArchayishyanthi*” (In the kaliyuga, by the influence of crooked persons, people will stop worshipping vishNu, the sarvESvara) and in the samsAram \[material realm\] which is said as in thiruvAimozhi 10.6.1 “*iruL tharu mA gyAlam*” (this world which gives us ignorance), the divine chakra which drives out the darkness as said in thiruviruththam 33 “*aruLAr thiruchchakkaram*” (the divine chakra which is filled with mercy), which kindles my taste \[towards him\] and keeps me inseparable at his divine feet as he resides inseparable in his hand. chakkaraththAzhwAr will stay in his hand and make everyone fall at emperumAn‘s divine feet.
 </details>
 </details>
 </details>

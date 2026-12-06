@@ -236,25 +236,24 @@ vaigalum veNNai kai kalandu uNDAn poi kalavAdu en mei kalandAnE.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In fifth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains how [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) persevered with him seeing [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) starting to sing [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s qualities and glories.
+In fifth pAsuram – AzhwAr mercifully explains how emperumAn persevered with him seeing AzhwAr starting to sing emperumAn‘s qualities and glories.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains how such (glorious) krishNa bonded with him.
+Subsequently, AzhwAr mercifully explains how such (glorious) krishNa bonded with him.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Fifth pAsuram – when asked “if you meditate upon his qualities, what does he do?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies “Just like I focussed on [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s qualities more than him, he too is liking my body more than me”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fifth pAsuram – when asked “if you meditate upon his qualities, what does he do?”, AzhwAr replies “Just like I focussed on emperumAn‘s qualities more than him, he too is liking my body more than me”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -276,51 +275,28 @@ One who stretched his hands fully (to fetch the butter) and ate the butter, with
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *vaigalum* – Just like his qualities are the ones which sustain me as
-  I mentioned in “*kaRpan vaigalE*” in previous pAsuram, he sustains
-  himself by accepting those things which have been touched by his
-  devotees.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vaigalum* – Just like his qualities are the ones which sustain me as I mentioned in “*kaRpan vaigalE*” in previous pAsuram, he sustains himself by accepting those things which have been touched by his devotees.
 - *veNNey kai kalandhu uNdAn* – 3 explanations given:
-  - Out of great desire for the butter, he accepted the butter in both
-    his hands and consumed that.
-  - As explained in siRiya thirumadal “*thArAr thadanthOLgaL uLLaLavum
-    kai nItti*” (put his hand fully up to his shoulder in the pot to dig
-    out as much butter as possible),
-    [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-    due to being a small child, considered that his stomach will be
-    filled by fetching as much butter in his hands as possible and ate
-    the same.
-  - When he was blamed for stealing butter, he mingled with those who
-    were searching for the thief and at the same time consumed the
-    butter smartly.
+  - Out of great desire for the butter, he accepted the butter in both his hands and consumed that.
+  - As explained in siRiya thirumadal “*thArAr thadanthOLgaL uLLaLavum kai nItti*” (put his hand fully up to his shoulder in the pot to dig out as much butter as possible), emperumAn due to being a small child, considered that his stomach will be filled by fetching as much butter in his hands as possible and ate the same.
+  - When he was blamed for stealing butter, he mingled with those who were searching for the thief and at the same time consumed the butter smartly.
 
-Does it make sense to say that [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is sarvAdhikan (greater than all) desired for the body of [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who was eternally in samsAram (material realm) just as [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) desired for the butter in AyarpAdi (gOkulam)?
+Does it make sense to say that bhagavAn who is sarvAdhikan (greater than all) desired for the body of AzhwAr who was eternally in samsAram (material realm) just as emperumAn desired for the butter in AyarpAdi (gOkulam)?
 
-- *poy kalavAdhu en mey kalandhAnE* – Just like he had true desire for
-  that butter, his bonding with my body is also most truthful – says
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/).
-- *en mey* – my body – this shows that
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
-  showing great interest in AzhwAr but
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is shying
-  away from him.
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying –
-  that which I reject as “*azhukkudambu*” (dirty body –
-  thiruviruththam 1) is desired greatly by him.
+- *poy kalavAdhu en mey kalandhAnE* – Just like he had true desire for that butter, his bonding with my body is also most truthful – says AzhwAr.
+- *en mey* – my body – this shows that emperumAn is showing great interest in AzhwAr but AzhwAr is shying away from him. AzhwAr is saying – that which I reject as “*azhukkudambu*” (dirty body – thiruviruththam 1) is desired greatly by him.
 </details>
 </details>
 </details>

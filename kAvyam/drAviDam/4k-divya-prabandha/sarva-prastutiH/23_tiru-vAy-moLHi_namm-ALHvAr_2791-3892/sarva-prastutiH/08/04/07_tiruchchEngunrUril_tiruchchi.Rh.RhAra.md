@@ -174,25 +174,24 @@ Lord’s regal Form, inch by inch, could there at all be any room for any kind o
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the seventh pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “The young cowherd with auspicious qualities, who is mercifully standing in thiruchchenguinRUr, has entered my heart with his divine beauty so that I never forget him”.
+In the seventh pAsuram, AzhwAr says “The young cowherd with auspicious qualities, who is mercifully standing in thiruchchenguinRUr, has entered my heart with his divine beauty so that I never forget him”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -235,56 +234,31 @@ That lord I have seen residing in thiruchchiRRARu in thiruchchengunRUr has enter
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *thiruchchengunRUril …* – My swAmi who mercifully stood to be seen by
-  me in thiruchchiRRARu in thiruchchengunRUr which is a safe abode.
-  thiruvadi – swAmi (lord).
-- *thiruchcheyya kamalak kaNNum* –  Divine eyes which are beautiful,
-  reddish and resembling lotus due to its blossomed form, freshness etc.
-- *sevvAyum* – The smile which fully purchases the relationship which
-  was attained by the glance.
-- *sevvadiyum* – The divine feet at which one falls after being won over
-  by the smile.
-- *seyya kaiyum* – The divine hands which lift up and embrace those who
-  fall at his divine feet.
-- *thiruchcheyya kamala undhiyum* – The divine navel which is eternally
-  enjoyable for those who embraced him, being the ultimate abode of
-  beauty and which manifests that it is the origin of everything.
-- *seyya kamala mArvum* – The divine chest which is reddish due to being
-  the abode of pirAtti (SrI mahAlakshmi) who is the hold for even those
-  who have no connection with bhagavAn. kamala is also recited as
-  kamalai \[since kamalA is a divine name of pirAtti, indicating that
-  the chest is pirAtti’s abode\].
-- *seyya udaiyum* – The divine pIthAmbaram (yellow garment) which
-  contrasts his complexion and highlights his masculinity.
-- *thiruchcheyya mudiyum* – The divine crown which is also contrasting
-  the complexion of his divine body and highlights his protection to
-  eradicate the fear of others.
-- *Aramum* – The divine ornament which matches his vast, divine chest as
-  said in [mUnRAm thiruvandhAdhi
-  55](https://divyaprabandham.koyil.org/index.php/2018/04/munram-thiruvandhadhi-55/)
-  “*periya varai mArbil pEr Aram pUNdu*” (wearing a length ornament on
-  his mountain like chest).
-- *padaiyum* – The divine weapons which act as weapons in battle and as
-  ornaments during enjoyment.
-- *thigazha* – Shining as said in SrI rAmAyaNam AraNya kANdam 38.15
-  “*Sobayan dhaNdakAraNyam*” (SrI rAma’s divine form’s radiance spread
-  through the forest and lit up the whole forest).
-- *enRum … en sindhai uLAnE* – As he eternally resides in my heart,
-  there is no room for fear.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thiruchchengunRUril …* – My swAmi who mercifully stood to be seen by me in thiruchchiRRARu in thiruchchengunRUr which is a safe abode. thiruvadi – swAmi (lord).
+- *thiruchcheyya kamalak kaNNum* –  Divine eyes which are beautiful, reddish and resembling lotus due to its blossomed form, freshness etc.
+- *sevvAyum* – The smile which fully purchases the relationship which was attained by the glance.
+- *sevvadiyum* – The divine feet at which one falls after being won over by the smile.
+- *seyya kaiyum* – The divine hands which lift up and embrace those who fall at his divine feet.
+- *thiruchcheyya kamala undhiyum* – The divine navel which is eternally enjoyable for those who embraced him, being the ultimate abode of beauty and which manifests that it is the origin of everything.
+- *seyya kamala mArvum* – The divine chest which is reddish due to being the abode of pirAtti (SrI mahAlakshmi) who is the hold for even those who have no connection with bhagavAn. kamala is also recited as kamalai \[since kamalA is a divine name of pirAtti, indicating that the chest is pirAtti’s abode\].
+- *seyya udaiyum* – The divine pIthAmbaram (yellow garment) which contrasts his complexion and highlights his masculinity.
+- *thiruchcheyya mudiyum* – The divine crown which is also contrasting the complexion of his divine body and highlights his protection to eradicate the fear of others.
+- *Aramum* – The divine ornament which matches his vast, divine chest as said in mUnRAm thiruvandhAdhi 55 “*periya varai mArbil pEr Aram pUNdu*” (wearing a length ornament on his mountain like chest).
+- *padaiyum* – The divine weapons which act as weapons in battle and as ornaments during enjoyment.
+- *thigazha* – Shining as said in SrI rAmAyaNam AraNya kANdam 38.15 “*Sobayan dhaNdakAraNyam*” (SrI rAma’s divine form’s radiance spread through the forest and lit up the whole forest).
+- *enRum … en sindhai uLAnE* – As he eternally resides in my heart, there is no room for fear.
 </details>
 </details>
 </details>

@@ -313,30 +313,29 @@ Unlike the worshipper at the sanctum, remaining worried about the safety of the 
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who are well versed in this decad which explains [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), who is [sarvESvara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) yet easily approachable by his devotees, will be freed from this deep rooted material realm and will enter the thirunAdu (paramapadham – spiritual realm)”.
+In the end, AzhwAr says “Those who are well versed in this decad which explains emperumAn, who is sarvESvara yet easily approachable by his devotees, will be freed from this deep rooted material realm and will enter the thirunAdu (paramapadham – spiritual realm)”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains paramapadha prApthi (ascending to paramapadham) which is a precursor for eternal service to [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), as the result of this decad.
+Subsequently, AzhwAr explains paramapadha prApthi (ascending to paramapadham) which is a precursor for eternal service to bhagavAn, as the result of this decad.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
-uyirinAl – [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s  
+uyirinAl – AthmAs  
 kuRaivillA – without shortage  
 Ezhulagu – all worlds  
 than uL odukki – having the supremacy to protect them to become subdued in his sankalpa (will)
@@ -344,8 +343,8 @@ than uL odukki – having the supremacy to protect them to become subdued in his
 (being born in the world which is protected by him, that which is pleasing for his devotees)  
 thayir – curd  
 veNNey – butter  
-uNdAnai – on [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is having saulabhyam (simplicity) of consuming  
-thadam kurugUr – the leader of very spacious [AzhwArthirunagari](http://azhwarthirunagari.koyil.org)  
+uNdAnai – on emperumAn who is having saulabhyam (simplicity) of consuming  
+thadam kurugUr – the leader of very spacious AzhwArthirunagari  
 satakOpan – nammAzhwAr’s  
 seyir il – flawless (in both poetry and its meaning)  
 sol – words  
@@ -362,81 +361,40 @@ naNNuvar – will attain.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is having the supremacy to protect innumerable [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s of all \[material\] worlds to become subdued in his sankalpa, is having saulabhyam (simplicity) of consuming curd and butter; by this decad which is among the thousand flawless pAsurams which is a garland of words with music, by nammAzhwAr, the leader of very spacious [AzhwArthirunagari](http://azhwarthirunagari.koyil.org), on such emperumAn, one will sever the bondage in this material realm which is deep-rooted since time immemorial and will attain paramapadham.
+emperumAn who is having the supremacy to protect innumerable AthmAs of all \[material\] worlds to become subdued in his sankalpa, is having saulabhyam (simplicity) of consuming curd and butter; by this decad which is among the thousand flawless pAsurams which is a garland of words with music, by nammAzhwAr, the leader of very spacious AzhwArthirunagari, on such emperumAn, one will sever the bondage in this material realm which is deep-rooted since time immemorial and will attain paramapadham.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *uyririnAl* … – The seven worlds which are complete with countless AthmAs.
+- *than uL odukkith thayir veNNey uNdAnai* – While setting out to steal curd and butter, to avoid other distractions, i.e., as in “leaving the slippers/sandals outside and going into the temple for worship, one may be thinking of the safety of the sandals while worshipping the emperumAn inside \[i.e., not having full focus on emperumAn\]”, he fulfilled the needs of all worlds with his will and then proceeded to steal them.
+- *ulagEzh* *than uL odukkith thayir veNNey uNdAnai* – Like a pregnant woman would consume foods to suit the child in the womb, emperumAn consumed curd and butter to suit the worlds he already consumed. Though he is the sarvESvara, he cannot sustain himself without the items that have connection with his devotee; as explained in SrIvishNu purANam 5.6.34 “*sarvasyajagatha:pAlau vathsapAlau babhUvathu:*” (krishNa and balarAma who protect all worlds, are now protecting the cows).
+- *thadam kurugUrch chatakOpan* – As said in SrI rAmAyaNam ayOdhyA kANdam 5.16 “*brundham brundham ayOdhyAyAm*” (in ayOdhyA, groups and groups of people), as people came and waited to see the divine coronation ceremony of SrI rAma in ayOdhyA, having enough space for SrIvaishNavas from all over the place to come and see nammAzhwAr’s state of giving up AthmA and its belongings – nammAzhwAr who is the leader of such AzhwArthirunagari.
+- *seyir il sol isai mAlai* – seyir is flaw; il is lack of such flaw; i.e., being flawless. That is, there is no falsity in saying “I don’t want my AthmA and its belongings”.
+- *vayiram sEr piRappu aRuththu* – The deep-rooted samsAram which will not leave him, even if AzhwAr declares that he does not belong to it and leaves it.
+- *vaikundham naNNuvarE* – Giving up this body which is to be given up, they \[those who are well versed in this decad\] will enter paramapadham where one can accept many bodies as said in chAndhOgya upanishath “*sa EkadhA bhavathi thridhA bhavathi*” (He assumes one form, three forms and so on), based on bhagavAn‘s desire and his own desire which follows bhagavAn’s desire, and serves with many bodies. Though emperumAn likes AzhwAr‘s body, without realising that, AzhwAr says “I don’t want it”.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *uyririnAl* … – The seven worlds which are complete with countless
-  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s.
-- *than uL odukkith thayir veNNey uNdAnai* – While setting out to steal
-  curd and butter, to avoid other distractions, i.e., as in “leaving the
-  slippers/sandals outside and going into the temple for worship, one
-  may be thinking of the safety of the sandals while worshipping the
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  inside \[i.e., not having full focus on emperumAn\]”, he fulfilled the
-  needs of all worlds with his will and then proceeded to steal them.
-- *ulagEzh* *than uL odukkith thayir veNNey uNdAnai* – Like a pregnant
-  woman would consume foods to suit the child in the womb, emperumAn
-  consumed curd and butter to suit the worlds he already consumed.
-  Though he is the
-  [sarvESvara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
-  he cannot sustain himself without the items that have connection with
-  his devotee; as explained in SrIvishNu purANam 5.6.34
-  “*sarvasyajagatha:pAlau vathsapAlau babhUvathu:*” (krishNa and
-  balarAma who protect all worlds, are now protecting the cows).
-- *thadam kurugUrch chatakOpan* – As said in SrI rAmAyaNam ayOdhyA
-  kANdam 5.16 “*brundham brundham ayOdhyAyAm*” (in ayOdhyA, groups and
-  groups of people), as people came and waited to see the divine
-  coronation ceremony of SrI rAma in ayOdhyA, having enough space for
-  SrIvaishNavas from all over the place to come and see nammAzhwAr’s
-  state of giving up
-  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  and its belongings – nammAzhwAr who is the leader of such
-  [AzhwArthirunagari](http://azhwarthirunagari.koyil.org).
-- *seyir il sol isai mAlai* – seyir is flaw; il is lack of such flaw;
-  i.e., being flawless. That is, there is no falsity in saying “I don’t
-  want my
-  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  and its belongings”.
-- *vayiram sEr piRappu aRuththu* – The deep-rooted samsAram which will
-  not leave him, even if AzhwAr declares that he does not belong to it
-  and leaves it.
-- *vaikundham naNNuvarE* – Giving up this body which is to be given up,
-  they \[those who are well versed in this decad\] will enter
-  paramapadham where one can accept many bodies as said in chAndhOgya
-  upanishath “*sa EkadhA bhavathi thridhA bhavathi*” (He assumes one
-  form, three forms and so on), based on
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
-  desire and his own desire which follows bhagavAn’s desire, and serves
-  with many bodies. Though
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  likes [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s
-  body, without realising that, AzhwAr says “I don’t want it”.
-
-[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thiruvadigaLE SaraNam  
-[emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) thiruvadigaLE SaraNam  
-[piLLAn](http://acharyas.koyil.org/index.php/pillan/) thiruvadigaLE SaraNam  
-[nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) thiruvadigaLE SaraNam  
-[nampiLLai](http://acharyas.koyil.org/index.php/nampillai/) thiruvadigaLE SaraNam  
-[vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/) thiruvadigaLE SaraNam  
-[periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/) thiruvadigaLE SaraNam  
-[vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/) thiruvadigaLE SaraNam  
-[jIyar](http://acharyas.koyil.org/index.php/mamunigal/) thiruvadigaLE SaraNam
+AzhwAr thiruvadigaLE SaraNam  
+emperumAnAr thiruvadigaLE SaraNam  
+piLLAn thiruvadigaLE SaraNam  
+nanjIyar thiruvadigaLE SaraNam  
+nampiLLai thiruvadigaLE SaraNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE SaraNam  
+periyavAchchAn piLLai thiruvadigaLE SaraNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam  
+jIyar thiruvadigaLE SaraNam
 </details>
 </details>
 </details>

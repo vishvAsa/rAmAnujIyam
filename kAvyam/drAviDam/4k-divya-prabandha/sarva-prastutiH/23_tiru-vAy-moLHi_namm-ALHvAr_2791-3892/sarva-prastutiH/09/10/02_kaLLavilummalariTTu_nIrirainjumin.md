@@ -172,25 +172,24 @@ This is brought out, in the following śloka:
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the second pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Remain pacified thinking about the well protected thirukkaNNapuram and not having to fear for the friendly ones thinking ‘what danger will affect the divine feet when those who are desirous surrender unto them?’ and surrender unto him everyday without any burden”.
+In the second pAsuram, AzhwAr says “Remain pacified thinking about the well protected thirukkaNNapuram and not having to fear for the friendly ones thinking ‘what danger will affect the divine feet when those who are desirous surrender unto them?’ and surrender unto him everyday without any burden”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -227,58 +226,28 @@ You who are having the desire to enjoy! Worship with flowers which are shedding 
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *kaL avizhum …* – Worship him with fresh flowers. Would those who are
-  devoted, not search for fresh flowers? As said in periya thirumozhi
-  11.7.6 “*kaLLAr thuzhAyum kaNavalarum*” (honey-laden thuLasi, sweet
-  oleander etc), any flower is enough when we look at his nature.  Thus,
-  he will not see the type of material which is offered, and will only
-  look at the love of the one who is surrendering. \[Same incident is
-  explained in [thiruvAimozhi
-  3.3.7](https://divyaprabandham.koyil.org/index.php/2016/08/thiruvaimozhi-3-3-7-sumandhu-mamalar/)\]
-  Remember the incident of a prince offering sheNbaga (champak) flower
-  to SrI purushOththamamudaiyAn (puri jagannAtha). purushOththama
-  usually accepts champak flower with great satisfaction. Once, a few
-  princes visited puri kshEthram. At that time, all the flowers except
-  one were sold out. The princes out of pride, bid against each other
-  and one prince won the flower for great expense \[he traded his own
-  kingdom for the flower with the flower vendor\] and offered that
-  flower to jagannAthan
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/). In
-  the night, jagannAthan emperumAn appeared in the dream of that prince
-  and mercifully told him “the flower you offered is very heavy and I
-  cannot carry it”.
-- *naLLi …* – naLLi – female crab. They reside in areas where there is
-  constant flow of water. Near the moat which is surrounded by fields
-  which have abundance of water.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kaL avizhum …* – Worship him with fresh flowers. Would those who are devoted, not search for fresh flowers? As said in periya thirumozhi 11.7.6 “*kaLLAr thuzhAyum kaNavalarum*” (honey-laden thuLasi, sweet oleander etc), any flower is enough when we look at his nature.  Thus, he will not see the type of material which is offered, and will only look at the love of the one who is surrendering. \[Same incident is explained in thiruvAimozhi 3.3.7\] Remember the incident of a prince offering sheNbaga (champak) flower to SrI purushOththamamudaiyAn (puri jagannAtha). purushOththama usually accepts champak flower with great satisfaction. Once, a few princes visited puri kshEthram. At that time, all the flowers except one were sold out. The princes out of pride, bid against each other and one prince won the flower for great expense \[he traded his own kingdom for the flower with the flower vendor\] and offered that flower to jagannAthan emperumAn. In the night, jagannAthan emperumAn appeared in the dream of that prince and mercifully told him “the flower you offered is very heavy and I cannot carry it”.
+- *naLLi …* – naLLi – female crab. They reside in areas where there is constant flow of water. Near the moat which is surrounded by fields which have abundance of water.
 - *kidangu* – agazh \[moat\].
-- *veLLi …* – Fort which is reaching up to the stars; fort which is made
-  of silver. Though we are not seeing it to be made of silver \[today\],
-  for those who have great love, it will appear in a distinguished
-  manner to be made of silver.
-- *thirukkaNNapuram uLLi* – Thinking that it is a very safe abode due to
-  the protection available there, those who are desirous in it! Worship
-  eternally and attain uplifting. There is no restriction based on time
-  like “the ocean cannot be touched in times other than full moon day
-  etc”.
+- *veLLi …* – Fort which is reaching up to the stars; fort which is made of silver. Though we are not seeing it to be made of silver \[today\], for those who have great love, it will appear in a distinguished manner to be made of silver.
+- *thirukkaNNapuram uLLi* – Thinking that it is a very safe abode due to the protection available there, those who are desirous in it! Worship eternally and attain uplifting. There is no restriction based on time like “the ocean cannot be touched in times other than full moon day etc”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Second pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Remain pacified thinking about the well protected thirukkaNNapuram and not having to fear for the friendly ones thinking ‘what danger will affect the divine feet when those who are desirous surrender unto them?’ and surrender unto him everyday without any burden”.
+Second pAsuram. AzhwAr says “Remain pacified thinking about the well protected thirukkaNNapuram and not having to fear for the friendly ones thinking ‘what danger will affect the divine feet when those who are desirous surrender unto them?’ and surrender unto him everyday without any burden”.
 
 *kaL avizhum malar ittu nIr iRainjumin*  
 *naLLi sErum vayal sUzh kidangin pudai*  

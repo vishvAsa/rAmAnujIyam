@@ -170,25 +170,24 @@ It is indeed a grand poetic imagery, the comparison of the peerless beauty of th
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the ninth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) explains how the beauty of his divine hair which is beyond this world, is tormenting her.
+In the ninth pAsuram, parAnguSa nAyaki explains how the beauty of his divine hair which is beyond this world, is tormenting her.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) explains how the matchless, divine hair of krishNa who has an amazing form, is tormenting her.
+Subsequently, parAnguSa nAyaki explains how the matchless, divine hair of krishNa who has an amazing form, is tormenting her.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Ninth pAsuram. [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) is explaining how the beauty of his divine hair is tormenting her saying “It is for this purpose \[to torment her\] that we are decorated with flowers and fragrant substances”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Ninth pAsuram. parAnguSa nAyaki is explaining how the beauty of his divine hair is tormenting her saying “It is for this purpose \[to torment her\] that we are decorated with flowers and fragrant substances”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -232,53 +231,23 @@ Is krishNa’s hair a bunch of beautiful thread, which is having prideful darkne
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *koLginRa* … – Starting to give an example for his divine hair, and
-  since the example does not match his hair, the example is getting
-  decorated \[to make it a match\]. The darkness which consumed
-  everything and pervaded everything, during praLayam (deluge) where
-  there is no difference between day and night; kOL means pride,
-  implying prideful darkness. sugirdhal means reforming it. After
-  extracting the reformed, dense portion, and eliminating the extraneous
-  aspect (the internal diamond-like strong dark pigment is extracted) –
-  is this such a bunch of dark coloured thread?
-- *anRu mAyan kuzhal* – She saw his beautiful hair in her heart. Only
-  after decorating the example, it can be compared. Still, she is saying
-  that it is the divine hair of krishNa who has an amazing form. Will
-  these extraneous decorations bring any comparability to his naturally
-  divine hair?
-- *viLginRa …* – The fragrance from the blossoming, fresh and cool
-  thuLasi is appearing to hit her face. For the beauty of his divine
-  hair, the fragrance of the thuLasi becomes the army and is causing
-  harm.
-- *en uyiraik kaLginRavARu aRiyIr* – kaLginRa – stealing. While you all
-  remain happy, you will not know how it is specifically coming to me
-  and stealing my soul. What does it mean by stealing? Taking it away
-  without the acceptance of the soul. It is emperumAn who is stealing.
-  The roles have reversed \[i.e. usually, AthmA claims ownership of
-  self, which is considered as stealing of emperumAn’s property\]. One
-  can stop if an inapt person steals, but if emperumAn who is apt \[to
-  have our soul\] steals, there is no stopping. Once he gets a hold of
-  the soul, he will then start talking with authentic texts to justify
-  his act.
-- *annaimIr kazhaRA niRRirE* – You, being angry, are scolding me
-  thinking that I am assisting in his theft. \[Instead\] Can you help me
-  by stopping this uruveLippAdu (visualisation)? Does being my mother
-  where you can control me, give you rights to scold me? kazhaRal –
-  hurting by words.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *koLginRa* … – Starting to give an example for his divine hair, and since the example does not match his hair, the example is getting decorated \[to make it a match\]. The darkness which consumed everything and pervaded everything, during praLayam (deluge) where there is no difference between day and night; kOL means pride, implying prideful darkness. sugirdhal means reforming it. After extracting the reformed, dense portion, and eliminating the extraneous aspect (the internal diamond-like strong dark pigment is extracted) – is this such a bunch of dark coloured thread?
+- *anRu mAyan kuzhal* – She saw his beautiful hair in her heart. Only after decorating the example, it can be compared. Still, she is saying that it is the divine hair of krishNa who has an amazing form. Will these extraneous decorations bring any comparability to his naturally divine hair?
+- *viLginRa …* – The fragrance from the blossoming, fresh and cool thuLasi is appearing to hit her face. For the beauty of his divine hair, the fragrance of the thuLasi becomes the army and is causing harm.
+- *en uyiraik kaLginRavARu aRiyIr* – kaLginRa – stealing. While you all remain happy, you will not know how it is specifically coming to me and stealing my soul. What does it mean by stealing? Taking it away without the acceptance of the soul. It is emperumAn who is stealing. The roles have reversed \[i.e. usually, AthmA claims ownership of self, which is considered as stealing of emperumAn’s property\]. One can stop if an inapt person steals, but if emperumAn who is apt \[to have our soul\] steals, there is no stopping. Once he gets a hold of the soul, he will then start talking with authentic texts to justify his act.
+- *annaimIr kazhaRA niRRirE* – You, being angry, are scolding me thinking that I am assisting in his theft. \[Instead\] Can you help me by stopping this uruveLippAdu (visualisation)? Does being my mother where you can control me, give you rights to scold me? kazhaRal – hurting by words.
 </details>
 </details>
 </details>

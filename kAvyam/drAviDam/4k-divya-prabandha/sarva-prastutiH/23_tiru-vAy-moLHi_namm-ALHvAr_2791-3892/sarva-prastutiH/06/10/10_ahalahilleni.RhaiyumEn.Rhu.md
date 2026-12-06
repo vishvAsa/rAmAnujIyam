@@ -238,30 +238,29 @@ And at Your feet lovely, this vassal squarely takes refuge, with no other hold.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the tenth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) surrenders to [thiruvEngadamudaiyAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) with [periya pirAttiyAr](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) as purushakAram to have his desire fulfilled quickly.
+In the tenth pAsuram, AzhwAr surrenders to thiruvEngadamudaiyAn with periya pirAttiyAr as purushakAram to have his desire fulfilled quickly.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) properly surrenders to [thiruvEngadamudaiyAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) saying “Without any other refuge, I am surrendering unto your divine feet which has purushakAram \[of pirAtti\] and the apt qualities”.
+Subsequently, AzhwAr properly surrenders to thiruvEngadamudaiyAn saying “Without any other refuge, I am surrendering unto your divine feet which has purushakAram \[of pirAtti\] and the apt qualities”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction. Thus, in the first nine pAsurams, he explained the nature of the SaraNyan (refuge). Here – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is surrendering, explaining his own nature. Previously \[too\], he said “*adiyEn*“, “*aruvinaiyEn*” to highlight his own Akinchanyam and SEShathvam (servitude) as part of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) being the refuge; here, he is using the same words as means to attain the result, and surrenders. This pAsuram should be analysed and studied in context of the words in [dhvayam](http://ponnadi.blogspot.in/2015/12/rahasya-thrayam.html). The “*aham*” (I, the one who surrenders) which is implied through the meaning in dhvayam is explicitly said as “adiyEn” in this pAsuram.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction. Thus, in the first nine pAsurams, he explained the nature of the SaraNyan (refuge). Here – AzhwAr is surrendering, explaining his own nature. Previously \[too\], he said “*adiyEn*“, “*aruvinaiyEn*” to highlight his own Akinchanyam and SEShathvam (servitude) as part of emperumAn being the refuge; here, he is using the same words as means to attain the result, and surrenders. This pAsuram should be analysed and studied in context of the words in [dhvayam](http://ponnadi.blogspot.in/2015/12/rahasya-thrayam.html). The “*aham*” (I, the one who surrenders) which is implied through the meaning in dhvayam is explicitly said as “adiyEn” in this pAsuram.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
-(Due to the relationship as in Sun and his rays, and the great enjoyability in [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/))  
+(Due to the relationship as in Sun and his rays, and the great enjoyability in emperumAn)  
 iRaiyum – not even a moment  
 agala – to separate  
 killEn – not ready to  
@@ -295,7 +294,7 @@ pugal – refuges such as upAyAntharam (other means such as karma yOga etc) and 
 onRu – any  
 illA – I who am an ananyaSaraNan (not having any other refuge)  
 adiyEn – I (who have pArathanthriyam (total dependence))  
-un – your (who are with purushakAram (of [pirAtti](http://acharyas.koyil.org/index.php/sri-mahalakshmi/)) and the qualities)  
+un – your (who are with purushakAram (of pirAtti) and the qualities)  
 adi – divine feet  
 kIzh – beneath
 
@@ -306,383 +305,112 @@ pugundhEn – I have surrendered.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-Oh [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is having the greatly enjoyable, divine chest (due to the eternal presence of lakshmi) which is occupied by lakshmi who is very dear to you due to her adolescent age and who is having softness, enjoyability etc due to being born in the flower and who is saying “I am not ready to separate even for a moment”!  Oh one who is having matchless, great vAthsalyam, having svAmithvam of owning the three types of chEthanas and achEthana which are well known from pramANams, having sauSeelyam which makes you acknowledge/accept me too who has many faults and one who is present in thirumalA with perfect saulabhyam of residing with great desire to be worshipped by matchless amaras who are focussed on service and sages who meditate! I who am an ananyaSaraNan who has no other refuges such as upAyAntharam and other saviours, have surrendered unto your divine feet and have become seated beneath them, with exclusive focus on kainkaryam and no other expectation.
+Oh emperumAn who is having the greatly enjoyable, divine chest (due to the eternal presence of lakshmi) which is occupied by lakshmi who is very dear to you due to her adolescent age and who is having softness, enjoyability etc due to being born in the flower and who is saying “I am not ready to separate even for a moment”!  Oh one who is having matchless, great vAthsalyam, having svAmithvam of owning the three types of chEthanas and achEthana which are well known from pramANams, having sauSeelyam which makes you acknowledge/accept me too who has many faults and one who is present in thirumalA with perfect saulabhyam of residing with great desire to be worshipped by matchless amaras who are focussed on service and sages who meditate! I who am an ananyaSaraNan who has no other refuges such as upAyAntharam and other saviours, have surrendered unto your divine feet and have become seated beneath them, with exclusive focus on kainkaryam and no other expectation.
 
 \[dhvaya mahA manthram is correlated with the words/phrases in this pAsuram\]
 
-- “*agalagillEn iRaiyum*” indicates the meaning of the word “SrI” which
-  means “she is constantly serving him”, which leads to her
-  inseparability from
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-- “*alarmEl”* indicates her tenderness etc which facilitates her
-  constant engagement with him
-- “*mangai*” indicates her being very dear to him which is the reason
-  for their constant engagement
-- “*uRai mArbA*” indicates the meaning of “math” which means their
-  eternal togetherness
-- From “*nigaril pugazhAy*” to “*thiruvEngadaththAnE*“, the meaning of
-  “*nArAyaNa*” is explained in the same manner Sruthi explained it in
-  “*mAthA pithA brAthA nivAsa …*“, through the four qualities namely
-  vAthsalya, svAmithva, sauSeelya and saulabhya.
-- “*pugal onRu illA*” indicates *Akinchanyam* (lack of anything in self)
-  and *ananya gathithvam* (lack of any other refuge) which are the
-  qualities expected in the qualified person who is surrendering
-- “*adiyEn*” indicates \[the meaning of “*prapadhyE*” which is\] the
-  nature of the qualified person who is surrendering based on the action
-  of self \[this “adiyEn” is implicit in
-  [dhvayam](http://ponnadi.blogspot.in/2015/12/rahasya-thrayam.html)\]
-- “*un*” indicates
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) calling out
-  to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  and surrendering unto him saying “your divine feet”
+- “*agalagillEn iRaiyum*” indicates the meaning of the word “SrI” which means “she is constantly serving him”, which leads to her inseparability from emperumAn
+- “*alarmEl”* indicates her tenderness etc which facilitates her constant engagement with him
+- “*mangai*” indicates her being very dear to him which is the reason for their constant engagement
+- “*uRai mArbA*” indicates the meaning of “math” which means their eternal togetherness
+- From “*nigaril pugazhAy*” to “*thiruvEngadaththAnE*“, the meaning of “*nArAyaNa*” is explained in the same manner Sruthi explained it in “*mAthA pithA brAthA nivAsa …*“, through the four qualities namely vAthsalya, svAmithva, sauSeelya and saulabhya.
+- “*pugal onRu illA*” indicates *Akinchanyam* (lack of anything in self) and *ananya gathithvam* (lack of any other refuge) which are the qualities expected in the qualified person who is surrendering
+- “*adiyEn*” indicates \[the meaning of “*prapadhyE*” which is\] the nature of the qualified person who is surrendering based on the action of self \[this “adiyEn” is implicit in [dhvayam](http://ponnadi.blogspot.in/2015/12/rahasya-thrayam.html)\]
+- “*un*” indicates AzhwAr calling out to emperumAn and surrendering unto him saying “your divine feet”
 - “*adik kIzh*” indicates “*charaNau*” (divine feet)
-- “*amarndhu*” indicates unflinching faith in the divine feet being the
-  means and goal \[relates to “*pra*” in “*prapadhyE*“\]
+- “*amarndhu*” indicates unflinching faith in the divine feet being the means and goal \[relates to “*pra*” in “*prapadhyE*“\]
 - “*pugundhEn*” indicates the act of surrender, i.e. “*prapadhyE*“
-- “*pugundhEn*” being in past tense indicates that the surrender need to
-  be done only once and there is no need for repeated surrenders.
-- The second sentence of
-  [dhvayam](http://ponnadi.blogspot.in/2015/12/rahasya-thrayam.html) is
-  also part of this pAsuram along with the first sentence which
-  indicates the acceptance of bhagavAn as means, since this is perfect
-  surrender,
-  - as
-    [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-    relationship with lakshmi, his having auspicious qualities are part
-    of the goal,
-  - as the presence of ananya bhOgyathvam (enjoyed only by
-    [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/))
-    is revealed through the qualification of the one who is
-    surrendering, i.e. “*adiyEn*“, similar to ananyArhathvam (existing
-    only for emperumAn) and ananya SaraNathvam (having emperumAn as the
-    only refuge),
-  - as “*nama:”* is explained through “*amarndhEn*“, which eliminates
-    the doubt of
-    [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) having any
-    desire for other results \[such as aiSvaryam and kaivalyam\]
+- “*pugundhEn*” being in past tense indicates that the surrender need to be done only once and there is no need for repeated surrenders.
+- The second sentence of [dhvayam](http://ponnadi.blogspot.in/2015/12/rahasya-thrayam.html) is also part of this pAsuram along with the first sentence which indicates the acceptance of bhagavAn as means, since this is perfect surrender,
+  - as emperumAn‘s relationship with lakshmi, his having auspicious qualities are part of the goal,
+  - as the presence of ananya bhOgyathvam (enjoyed only by emperumAn) is revealed through the qualification of the one who is surrendering, i.e. “*adiyEn*“, similar to ananyArhathvam (existing only for emperumAn) and ananya SaraNathvam (having emperumAn as the only refuge),
+  - as “*nama:”* is explained through “*amarndhEn*“, which eliminates the doubt of AzhwAr having any desire for other results \[such as aiSvaryam and kaivalyam\]
   - as “*pugundhEn*” also indicates the goal
 
-Thus, as this pAsuram reveals the two sentences of dhvaya mahA manthram precisely, it can be hailed as “*pUrNa SaraNAgathi*” (perfect surrender). In this manner, in this centum, AzhwAr perfectly pursued [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who was highlighted as the means in the previous centum.
+Thus, as this pAsuram reveals the two sentences of dhvaya mahA manthram precisely, it can be hailed as “*pUrNa SaraNAgathi*” (perfect surrender). In this manner, in this centum, AzhwAr perfectly pursued emperumAn who was highlighted as the means in the previous centum.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai  
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+First Explanation**
 
-**First Explanation**
-
-- *agalagillEn iRaiyum enRu* –
-  [pirAtti](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) is not
-  speaking this in separation; while she is enjoying the eternal
-  togetherness, she is repeatedly saying “*iRaiyum agalagillEn*” (I
-  won’t leave even for a moment). This would be the words of those who
-  eternally enjoy him. This is not the same emotion as that of worldly
-  people; because their emotions \[towards others\] is based on karma;
-  but this is based on the greatness of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
-- *alar mEl mangai* – She has the enjoyability and age which make
-  emperumAn say as in SrI rAmAyaNam sundhara kANdam 66.10 “*na jIvEyam
-  kshaNamapi*” (SrI rAma says – I will not survive even for a moment
-  without seeing sIthA). She looks an embodiment of fragrance.
-- *uRai mArbA* – With this, their eternal togetherness is explained. Do
-  I have to look for a specific time to surrender unto him? We don’t
-  have to hesitate looking at our own faults and his independent
-  attitude
-  \[[pirAtti](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) will
-  make him ignore our faults, give up his independent attitude and
-  accept us\]. Once,
-  [bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/) was
-  going to instruct the meaning of
-  [dhvayam](http://ponnadi.blogspot.in/2015/12/rahasya-thrayam.html) to
-  piLLai azhagiya maNavALa aRaiyar. So he asked everyone else to leave
-  the room. [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)
-  too stood up and walked out, being upset and thinking “Why didn’t he
-  ask me to stay?”. In the meantime, bhattar looked around for nanjIyar
-  and did not find him and hence asked “where is nanjIyar?”, and called
-  him in and explained the meaning of dhvayam to both of them – nanjIyar
-  used to relate to this incident and explain that bhattar explained
-  this particular meaning that time. When nanjIyar asked “If this AthmA
-  is a servitor and bhagavAn is the lord, what is the purpose of
-  [pirAtti](http://acharyas.koyil.org/index.php/sri-mahalakshmi/)‘s
-  relationship here?” bhattar mercifully explained to him “Listen to the
-  nature of her role! While rAvaNa and crow \[jayantha, son of indhra,
-  who assumed the form of a crow and abused sIthAp pirAtti\] have the
-  same relationship and conducted in the same manner \[both being
-  offensive towards pirAtti\], due to the curse upon rAvaNa, he did not
-  touch pirAtti, but the crow offended pirAtti, who is the mother of all
-  \[including the crow\]. Yet, due to her presence, the crow’s head was
-  saved and since she was away from SrI rAma, rAvaNa lost his life”.
-  Even rAvaNa became helpless in the end like the crow; still, he was
-  not saved, due to the absence of pirAtti. Now, with respect to mother
-  and father, they don’t deal with the children in the same manner; the
-  mother, will not only ignore the faults of the children, she would
-  also hide from the eyes of the father. That is why, \[in dhvaya
-  mahAmanthram\], she is explained as an equal partner in the second
-  sentence, but in the first sentence – she is hailed for her simplicity
-  due to her role of purushakAram (recommendation, mediation). When she
-  could instruct hanuman (who was connected directly to SrI rAma) in SrI
-  rAmAyaNam yudhdha kANdam 116-44 “*na kaSchinnAparAdhyathi*” (There is
-  none who has not committed a sin), why wouldn’t she fulfil the desires
-  of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  who is waiting to accept her instruction?. When she instructs even to
-  those who don’t listen to her as in SrI rAmAyaNam sundhara kANdam
-  21-19 “*mithramaupayikam karthum rAma: sthAnam parIpsathA, vadham cha
-  anichchathA ghOram thvayA asau purusharshabha:* ” (SrI rAma  who is
-  the best among all *purushas* (souls) is the apt person to make
-  friends for you who would like to remain in this world and who would
-  not like to die a horrible death), she would not give up on
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  looks at her face waiting for orders. She said in SrI rAmAyaNam
-  yudhdha kANdam 113-41 “*dhAsInAm rAvaNasyAham marshayAmIha dhurbala*”
-  (I do not have the wherewithal to see the sufferings of rAvANa’s
-  servant-maids). thiruvadi (hanuman) asked
-  [pirAtti](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) to
-  handover the rAkshasis (rAvaNa’s servant-maids) to him, and she said
-  “I am so weak that I cannot bear the suffering of others). There is no
-  weakness in rAvaNa getting killed, SrI rAma being victorious and
-  thiruvadi appearing in front of her – the only weakness relates to her
-  intolerance in seeing others suffer.
-- *nigaril …* – “nArAyaNa” is explained now. His great qualities which
-  make him say as in periyAzhwAr thirumozhi 4-9-2 “*thAmaraiyALAgilum
-  sidhaguraikkumEl en adiyAr adhu seyyAr seydhArEl nanRu seydhAr enbar*”
-  (even if [SrI
-  mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/)
-  complains about followers to
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), he
-  will deny that).
-- *ulagam mUnRudaiyAy* – Even if he is devoid of good qualities, his
-  aptness which will never let us leave him, is explained \[i.e.
-  svAmithvam – his being the lord of all\].
-- *ennai ALvAnE* – This is how the aptness is practically implemented.
-  ALugai (ruling) means leading one to mOksham and fulfilling the
-  desires in the due course.
+- *agalagillEn iRaiyum enRu* – pirAtti is not speaking this in separation; while she is enjoying the eternal togetherness, she is repeatedly saying “*iRaiyum agalagillEn*” (I won’t leave even for a moment). This would be the words of those who eternally enjoy him. This is not the same emotion as that of worldly people; because their emotions \[towards others\] is based on karma; but this is based on the greatness of emperumAn.
+- *alar mEl mangai* – She has the enjoyability and age which make emperumAn say as in SrI rAmAyaNam sundhara kANdam 66.10 “*na jIvEyam kshaNamapi*” (SrI rAma says – I will not survive even for a moment without seeing sIthA). She looks an embodiment of fragrance.
+- *uRai mArbA* – With this, their eternal togetherness is explained. Do I have to look for a specific time to surrender unto him? We don’t have to hesitate looking at our own faults and his independent attitude \[pirAtti will make him ignore our faults, give up his independent attitude and accept us\]. Once, bhattar was going to instruct the meaning of [dhvayam](http://ponnadi.blogspot.in/2015/12/rahasya-thrayam.html) to piLLai azhagiya maNavALa aRaiyar. So he asked everyone else to leave the room. nanjIyar too stood up and walked out, being upset and thinking “Why didn’t he ask me to stay?”. In the meantime, bhattar looked around for nanjIyar and did not find him and hence asked “where is nanjIyar?”, and called him in and explained the meaning of dhvayam to both of them – nanjIyar used to relate to this incident and explain that bhattar explained this particular meaning that time. When nanjIyar asked “If this AthmA is a servitor and bhagavAn is the lord, what is the purpose of pirAtti‘s relationship here?” bhattar mercifully explained to him “Listen to the nature of her role! While rAvaNa and crow \[jayantha, son of indhra, who assumed the form of a crow and abused sIthAp pirAtti\] have the same relationship and conducted in the same manner \[both being offensive towards pirAtti\], due to the curse upon rAvaNa, he did not touch pirAtti, but the crow offended pirAtti, who is the mother of all \[including the crow\]. Yet, due to her presence, the crow’s head was saved and since she was away from SrI rAma, rAvaNa lost his life”. Even rAvaNa became helpless in the end like the crow; still, he was not saved, due to the absence of pirAtti. Now, with respect to mother and father, they don’t deal with the children in the same manner; the mother, will not only ignore the faults of the children, she would also hide from the eyes of the father. That is why, \[in dhvaya mahAmanthram\], she is explained as an equal partner in the second sentence, but in the first sentence – she is hailed for her simplicity due to her role of purushakAram (recommendation, mediation). When she could instruct hanuman (who was connected directly to SrI rAma) in SrI rAmAyaNam yudhdha kANdam 116-44 “*na kaSchinnAparAdhyathi*” (There is none who has not committed a sin), why wouldn’t she fulfil the desires of emperumAn who is waiting to accept her instruction?. When she instructs even to those who don’t listen to her as in SrI rAmAyaNam sundhara kANdam 21-19 “*mithramaupayikam karthum rAma: sthAnam parIpsathA, vadham cha anichchathA ghOram thvayA asau purusharshabha:* ” (SrI rAma  who is the best among all *purushas* (souls) is the apt person to make friends for you who would like to remain in this world and who would not like to die a horrible death), she would not give up on emperumAn who looks at her face waiting for orders. She said in SrI rAmAyaNam yudhdha kANdam 113-41 “*dhAsInAm rAvaNasyAham marshayAmIha dhurbala*” (I do not have the wherewithal to see the sufferings of rAvANa’s servant-maids). thiruvadi (hanuman) asked pirAtti to handover the rAkshasis (rAvaNa’s servant-maids) to him, and she said “I am so weak that I cannot bear the suffering of others). There is no weakness in rAvaNa getting killed, SrI rAma being victorious and thiruvadi appearing in front of her – the only weakness relates to her intolerance in seeing others suffer.
+- *nigaril …* – “nArAyaNa” is explained now. His great qualities which make him say as in periyAzhwAr thirumozhi 4-9-2 “*thAmaraiyALAgilum sidhaguraikkumEl en adiyAr adhu seyyAr seydhArEl nanRu seydhAr enbar*” (even if SrI mahAlakshmi complains about followers to emperumAn, he will deny that).
+- *ulagam mUnRudaiyAy* – Even if he is devoid of good qualities, his aptness which will never let us leave him, is explained \[i.e. svAmithvam – his being the lord of all\].
+- *ennai ALvAnE* – This is how the aptness is practically implemented. ALugai (ruling) means leading one to mOksham and fulfilling the desires in the due course.
 - *nigaril …* – The ultimate saulabhyam (simplicity) is explained.
-- *pugal onRu illA adiiyEn* – Akinchanyam and ananya gathithvam are the
-  qualities in a person who is surrendering.
+- *pugal onRu illA adiiyEn* – Akinchanyam and ananya gathithvam are the qualities in a person who is surrendering.
 - *un adik kIzh* – charaNau (the two divine feet).
 - *amarndhu* – without any gap/hurdle.
-- *pugundhEnE* – as this unflinching faith does not become part of the
-  means, as it is in the form of upakAra smruthi (gratitude for the
-  favour done by emperumAn) and it is an expression of being a sentient
-  being, it is merely an attribute of the one who surrenders \[instead
-  of being the means\]. All of these as aspects are explained in the
-  last word of the first sentence of
-  [dhvayam](http://ponnadi.blogspot.in/2015/12/rahasya-thrayam.html)
-  \[i.e. prapadhyE\].
+- *pugundhEnE* – as this unflinching faith does not become part of the means, as it is in the form of upakAra smruthi (gratitude for the favour done by emperumAn) and it is an expression of being a sentient being, it is merely an attribute of the one who surrenders \[instead of being the means\]. All of these as aspects are explained in the last word of the first sentence of [dhvayam](http://ponnadi.blogspot.in/2015/12/rahasya-thrayam.html) \[i.e. prapadhyE\].
 
 nampiLLai’s first explanation is complete. We will see further explanations in the next article.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/) (Continuation)**
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai (Continuation)**
 
 \[nampiLLai explains the pAsuram in greater detail, in this second explanation\]
 
-*agalagillEn …* – While this pAsuram explains the upAyam (means – SaraNAgathi), it also reveals the upEyam (goal – [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)). This is explained further.
+*agalagillEn …* – While this pAsuram explains the upAyam (means – SaraNAgathi), it also reveals the upEyam (goal – bhagavAn). This is explained further.
 
-One \[i.e. a qualified person\] desires to perform kainkaryam to both [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and [pirAtti](http://acharyas.koyil.org/index.php/sri-mahalakshmi/); he pursues both of them together as the means too. With this, their being the eternal goal is explained. Only that which is eternally fresh/new, can be the eternal goal.
+One \[i.e. a qualified person\] desires to perform kainkaryam to both emperumAn and pirAtti; he pursues both of them together as the means too. With this, their being the eternal goal is explained. Only that which is eternally fresh/new, can be the eternal goal.
 
-- *agalagillEn iRaiyum enRu* – This is not spoken in separation. While
-  there is no reason for her to be separated from him, considering the
-  enjoyability there \[divine chest of emperumAn\], she declares that
-  she does not have the strength to remain separated from him. This is
-  spoken while she is being called inseparable as in SrI rAmAyaNam
-  sundhara kANdam 21.15 “*ananyA rAghavENAham”* (I am inseparable from
-  SrI rAma) and in SrIvishNu purANam “*vishNor SrIranapAyinIm”* (lakshmi
-  is inseparable from vishNu)! She is saying that she cannot be
-  separated from him even for a moment.
-- *alar mEl mangai* – When we see who is speaking like this – it is
-  lakshmi who is the desirable entity even for
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) due
-  to her beauty and age; she who makes him say in SrI rAmAyaNam sundhara
-  kANdam 66.10 “*na jIvEyam kshaNamapi*” (SrI rAma says – I will not
-  survive even for a moment without seeing sIthA). This is not the same
-  emotion as that of  worldly people; because their separation \[from
-  their beloved ones\] is based on karma \[bondage\]; but there is no
-  such karma for her and he goes head-over-heels towards her; hence,
-  there is no separation either due to him or her; so, what is the
-  reason for her saying like this? It came up because her interest is on
-  emperumAn \[who is distinguished\]. The desires of worldly people are
-  based on the bondage, but her desire is caused by emperumAn himself.
-- *uRai mArbA* – *nithya yOgam* (eternal togetherness) which is
-  highlighted in the “math” in the first phrase in dhvayam is explained
-  here; that is, her purushakAram is always there. The purpose of their
-  togetherness is that we don’t need to retract \[from surrendering\]
-  considering his svAthanthriyam (independent attitude) and one’s own
-  samsArithvam (bondage in this material realm). One need not fear
-  considering his sarvagyathvam (omniscience) and one’s sAparAdhathvam
-  (having faults). That is –
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  does not have the scope to see the
-  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)‘s
-  faults and act accordingly, due to her presence. While their offence
-  towards
-  [pirAtti](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) was
-  similar for both the crow and rAvaNa, the crow’s head was saved due to
-  her presence and rAvaNa lost his head due to her absence. Such is the
-  difference between her presence and absence. Even if father himself
-  has become an enemy for a son, the father will not kill his son in his
-  mother’s presence. While he first shot the brahmAsthram for the
-  offence he committed, and as it chased him around and finally he fell
-  at the divine feet of SrI rAma due to not having any other refuge,
-  seeing her, he let him go, giving an alternate reason for the
-  brahmAsthram. Both of their dispositions \[crow’s and rAvaNa’s\]
-  towards SrI rAma such as in SrI rAmAyaNam sundhara kANdam 38.33
-  “*thamEva SaraNamgatha:*” (the crow surrendered to SrI rAma) and SrI
-  rAmAyaNam yudhdha kANdam 36-11 “*na namEyam*” (I will not worship him)
-  are irrelevant. Why so? Even the crow had the same thoughts in its
-  heart, otherwise he would not have returned home saying as in SrI
-  rAmAyaNam sundhara kANdam 38.38 “*svakamAlayam jagAma*” (Let me return
-  home \[after worshipping SrI rAma\]); he only fell down at the divine
-  feet due to his helpless state. rAvaNa too had the same helpless
-  state, but it did not work in his favour, due to her absence. All
-  these principles explained here relate to the first word of dhvayam
-  \[SrIman\].
+- *agalagillEn iRaiyum enRu* – This is not spoken in separation. While there is no reason for her to be separated from him, considering the enjoyability there \[divine chest of emperumAn\], she declares that she does not have the strength to remain separated from him. This is spoken while she is being called inseparable as in SrI rAmAyaNam sundhara kANdam 21.15 “*ananyA rAghavENAham”* (I am inseparable from SrI rAma) and in SrIvishNu purANam “*vishNor SrIranapAyinIm”* (lakshmi is inseparable from vishNu)! She is saying that she cannot be separated from him even for a moment.
+- *alar mEl mangai* – When we see who is speaking like this – it is lakshmi who is the desirable entity even for emperumAn due to her beauty and age; she who makes him say in SrI rAmAyaNam sundhara kANdam 66.10 “*na jIvEyam kshaNamapi*” (SrI rAma says – I will not survive even for a moment without seeing sIthA). This is not the same emotion as that of  worldly people; because their separation \[from their beloved ones\] is based on karma \[bondage\]; but there is no such karma for her and he goes head-over-heels towards her; hence, there is no separation either due to him or her; so, what is the reason for her saying like this? It came up because her interest is on emperumAn \[who is distinguished\]. The desires of worldly people are based on the bondage, but her desire is caused by emperumAn himself.
+- *uRai mArbA* – *nithya yOgam* (eternal togetherness) which is highlighted in the “math” in the first phrase in dhvayam is explained here; that is, her purushakAram is always there. The purpose of their togetherness is that we don’t need to retract \[from surrendering\] considering his svAthanthriyam (independent attitude) and one’s own samsArithvam (bondage in this material realm). One need not fear considering his sarvagyathvam (omniscience) and one’s sAparAdhathvam (having faults). That is – emperumAn does not have the scope to see the AthmA‘s faults and act accordingly, due to her presence. While their offence towards pirAtti was similar for both the crow and rAvaNa, the crow’s head was saved due to her presence and rAvaNa lost his head due to her absence. Such is the difference between her presence and absence. Even if father himself has become an enemy for a son, the father will not kill his son in his mother’s presence. While he first shot the brahmAsthram for the offence he committed, and as it chased him around and finally he fell at the divine feet of SrI rAma due to not having any other refuge, seeing her, he let him go, giving an alternate reason for the brahmAsthram. Both of their dispositions \[crow’s and rAvaNa’s\] towards SrI rAma such as in SrI rAmAyaNam sundhara kANdam 38.33 “*thamEva SaraNamgatha:*” (the crow surrendered to SrI rAma) and SrI rAmAyaNam yudhdha kANdam 36-11 “*na namEyam*” (I will not worship him) are irrelevant. Why so? Even the crow had the same thoughts in its heart, otherwise he would not have returned home saying as in SrI rAmAyaNam sundhara kANdam 38.38 “*svakamAlayam jagAma*” (Let me return home \[after worshipping SrI rAma\]); he only fell down at the divine feet due to his helpless state. rAvaNa too had the same helpless state, but it did not work in his favour, due to her absence. All these principles explained here relate to the first word of dhvayam \[SrIman\].
 
 Subsequently, next word “nArAyaNa” is explained, starting from “*nigaril*” to “*thiruvEngadaththAnE*“.
 
-- *nigaril pugazhAy* – His great quality \[vAthsalyam – motherly
-  forbearance\] which makes him argue in favour of the devotee when such
-  [pirAtti](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) \[who
-  unites them in first place\] herself finds fault in the devotee. That
-  is, as said in periyAzhwAr thirumozhi 4.9.2 “*thAmaraiyALAgilum
-  sidhaguraikkumEl en adiyAr adhu seyyAr seydhArEl nanRu seydhAr enbar*”
-  (even if [SrI
-  mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/)
-  complains about followers to
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), he
-  will deny that), he would deny any faults in his devotee. Even if she
-  pinpoints saying “No, now I am finding this fault in him”, he would
-  say “So what? Are they rejecting virtues and saying that there is no
-  paramapadham? They remain confident that I will take care off their
-  accidental mistakes”. When we can highlight a cause for her greatness,
-  we can relate that to him; but there is no other cause for his
-  greatness. This is how the truth is \[When it comes to their loving
-  relationship, it is the reverse though\]! With this, it is explained
-  that – she would consider his svAthanthriyam and think “what would
-  happen to these souls?” and would consider her tenderness and
-  adolescent age and think “how caring is she for them?” Hence, they
-  both doubt each other to protect others and both the realms (spiritual
-  and material) depend upon their \[comfortable\] shadow.
-- *ulagam mUnRu udaiyAy* – His aptness which forces one to not leave him
-  even if he is devoid of any good qualities. While saying
-  “*sidhagurikkumEl*“, it is to be understood that only when she lacks
-  the qualities which match her nature \[such as compassion towards
-  others, total dependence towards emperumAn etc\], would she say
-  something like that; similarly, even if he is devoid of any good
-  qualities, he has natural relationship with everyone which makes one
-  not to leave him. The relationship between
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  and
-  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  is such that even when bhagavAn discards someone, the AthmA is of the
-  nature that one can wear kAshAya vasthram (saffron coloured cloth
-  indicating a mendicant’s state) and request/pray to him; this also
-  indicates bhagavAn’s right to imprison someone who worships him rarely
-  and yet moves away from him.
-- *ennai ALvAnE* – One who practically engages me in service. To be not
-  content in saying “if you \[referring to nammAzhwAr\] are talking
-  about normal servitude \[of everyone’s towards me\], you also have
-  that”; you \[emperumAn\] bestowed me \[nammAzhwAr\] unblemished
-  knowledge and devotion; can you abandon me now?
-- *nigaril amarar …* – Even those who reside there in paramapadham, are
-  eagerly serving you here in thirumalA only. As said in thiruvAimozhi
-  10.9.9 “*vaigundhaththamararum munivarum*“, in paramapadham, there are
-  two types of devotees – kainkarya nishtar \[amarar – who constantly
-  engage in service\] and guNa nishtar \[munivar – who constantly
-  meditate upon his qualities\].
-- *thiruvEngadaththAnE* – The ultimate meaning of the word “*nArAyaNa”*
-  is his saulabhyam (simplicity); for the word nArAyaNa, many meanings
-  such as being with qualities, lordship, special mercy and simplicity
-  are all applicable. “nArAyaNa” implies that he would reside as the
-  antharyAmi (in-dwelling super soul) to bestow all benefits to him;
-  since that simplicity is eternally manifested here \[in thirumalA\] in
-  thiruvEngamudaiyAn.  How does this saulabhyam become the means? When
-  he said in [SrI bhagavath gIthA
-  18.66](http://githa.koyil.org/index.php/18-66/) “*mAmEkam*“, he
-  specifically pointed to his form of the charioteer. Here it is much
-  greater than that; that simplicity (as charioteer) was neither
-  manifested previously nor subsequently \[by krishNa\]; this
-  \[thirumalA\] is where such simplicity is eternally manifested. There
-  he placed a pre-requisite in [SrI bhagavath gIthA
-  7.1](http://githa.koyil.org/index.php/7-1/) “*mayyAsakthamanA:
-  pArtha*” (Oh son of kunthI! having a very attached mind in me …); even
-  that is not here.
+- *nigaril pugazhAy* – His great quality \[vAthsalyam – motherly forbearance\] which makes him argue in favour of the devotee when such pirAtti \[who unites them in first place\] herself finds fault in the devotee. That is, as said in periyAzhwAr thirumozhi 4.9.2 “*thAmaraiyALAgilum sidhaguraikkumEl en adiyAr adhu seyyAr seydhArEl nanRu seydhAr enbar*” (even if SrI mahAlakshmi complains about followers to emperumAn, he will deny that), he would deny any faults in his devotee. Even if she pinpoints saying “No, now I am finding this fault in him”, he would say “So what? Are they rejecting virtues and saying that there is no paramapadham? They remain confident that I will take care off their accidental mistakes”. When we can highlight a cause for her greatness, we can relate that to him; but there is no other cause for his greatness. This is how the truth is \[When it comes to their loving relationship, it is the reverse though\]! With this, it is explained that – she would consider his svAthanthriyam and think “what would happen to these souls?” and would consider her tenderness and adolescent age and think “how caring is she for them?” Hence, they both doubt each other to protect others and both the realms (spiritual and material) depend upon their \[comfortable\] shadow.
+- *ulagam mUnRu udaiyAy* – His aptness which forces one to not leave him even if he is devoid of any good qualities. While saying “*sidhagurikkumEl*“, it is to be understood that only when she lacks the qualities which match her nature \[such as compassion towards others, total dependence towards emperumAn etc\], would she say something like that; similarly, even if he is devoid of any good qualities, he has natural relationship with everyone which makes one not to leave him. The relationship between bhagavAn and AthmA is such that even when bhagavAn discards someone, the AthmA is of the nature that one can wear kAshAya vasthram (saffron coloured cloth indicating a mendicant’s state) and request/pray to him; this also indicates bhagavAn’s right to imprison someone who worships him rarely and yet moves away from him.
+- *ennai ALvAnE* – One who practically engages me in service. To be not content in saying “if you \[referring to nammAzhwAr\] are talking about normal servitude \[of everyone’s towards me\], you also have that”; you \[emperumAn\] bestowed me \[nammAzhwAr\] unblemished knowledge and devotion; can you abandon me now?
+- *nigaril amarar …* – Even those who reside there in paramapadham, are eagerly serving you here in thirumalA only. As said in thiruvAimozhi 10.9.9 “*vaigundhaththamararum munivarum*“, in paramapadham, there are two types of devotees – kainkarya nishtar \[amarar – who constantly engage in service\] and guNa nishtar \[munivar – who constantly meditate upon his qualities\].
+- *thiruvEngadaththAnE* – The ultimate meaning of the word “*nArAyaNa”* is his saulabhyam (simplicity); for the word nArAyaNa, many meanings such as being with qualities, lordship, special mercy and simplicity are all applicable. “nArAyaNa” implies that he would reside as the antharyAmi (in-dwelling super soul) to bestow all benefits to him; since that simplicity is eternally manifested here \[in thirumalA\] in thiruvEngamudaiyAn.  How does this saulabhyam become the means? When he said in SrI bhagavath gIthA 18.66 “*mAmEkam*“, he specifically pointed to his form of the charioteer. Here it is much greater than that; that simplicity (as charioteer) was neither manifested previously nor subsequently \[by krishNa\]; this \[thirumalA\] is where such simplicity is eternally manifested. There he placed a pre-requisite in SrI bhagavath gIthA 7.1 “*mayyAsakthamanA: pArtha*” (Oh son of kunthI! having a very attached mind in me …); even that is not here.
 
 Now, AzhwAr starts speaking about his own nature.
 
-- *pugal onRu illA adiyEn* – Previously he repeatedly said “*adiyEn*”
-  and “*aruvinaiyEn*“, identifying his SEshathvam (servitude) and
-  Akinchanyam (lack of anything in self) respectively; now, these two
-  are the qualities required for surrender; he is highlighting them here
-  too. Why should he highlight it \[surrender\] here? Just as being the
-  means is
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  nature, being surrendered is
-  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)‘s
-  nature. When this (such surrender) is absent, that will lead to
-  sarvamukthi prasangam (i.e. Why did emperumAn not liberate everyone if
-  he is the natural means for liberation?).
-- *adiyEn* – The only difference \[between dhvayam and this pAsuram\]
-  is, “aham” (I) which is understood implicitly there \[from the word
-  *prapadhyE*\], is spelt out explicitly as *adiyEn*.
-- *un adik kIzh* – This explains “*charaNau*” (the two divine feet). It
-  should be expressed as in SrI rAmayaNam ayOdhyA kANdam 31.2
-  “*sa:bhrAthu:charaNau*” (my elder brother’s divine feet);
-- *amarndhu pugundhEnE* – As said in SvEthAsvathara upanishath 6-18 “*yO
-  brahmANam vidhadhAthi pUrvam yO vai vEdhAmScha prahiNOthi thasmai* l
-  *tham ha dhEvam Athmabudhdhi prasAdham mumukshurvai SaraNam aham
-  prapadhyE* ll” (I, desiring to attain mOksham (SrI vaikuNtam),
-  surrender to that supreme entity, who initially created brahmA and who
-  instructed him all the vEdhams).
-- *amarndhu* – Only if he needs some assistance or if I consider my
-  surrender as the means, is there scope for hurdle or delay.
-- *pugundhEnE* – we can only enter if he left somewhere; forever
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
-  with us as the antharyAmi. The
-  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  was only misunderstanding his true nature; the removal of such
-  misunderstanding is the only aspect which is required. \[So\] AzhwAr
-  says “I now have the firm faith \[that you are the means\]” \[i.e. it
-  is not a physical act of surrender, but conviction in the mind\]; the
-  present tense in dhvayam \[i.e. prapadhyE – I am surrendering\] does
-  not mean the same as in bhakthi yOgam where the practice must be
-  carried on forever; but as it is derived based on the enjoyability of
-  the act \[surrender\], it is performed until the goal is attained
-  \[Here, pugundhEnE is in past tense to indicate that the surrender
-  must be performed only once\].
+- *pugal onRu illA adiyEn* – Previously he repeatedly said “*adiyEn*” and “*aruvinaiyEn*“, identifying his SEshathvam (servitude) and Akinchanyam (lack of anything in self) respectively; now, these two are the qualities required for surrender; he is highlighting them here too. Why should he highlight it \[surrender\] here? Just as being the means is emperumAn‘s nature, being surrendered is AthmA‘s nature. When this (such surrender) is absent, that will lead to sarvamukthi prasangam (i.e. Why did emperumAn not liberate everyone if he is the natural means for liberation?).
+- *adiyEn* – The only difference \[between dhvayam and this pAsuram\] is, “aham” (I) which is understood implicitly there \[from the word *prapadhyE*\], is spelt out explicitly as *adiyEn*.
+- *un adik kIzh* – This explains “*charaNau*” (the two divine feet). It should be expressed as in SrI rAmayaNam ayOdhyA kANdam 31.2 “*sa:bhrAthu:charaNau*” (my elder brother’s divine feet);
+- *amarndhu pugundhEnE* – As said in SvEthAsvathara upanishath 6-18 “*yO brahmANam vidhadhAthi pUrvam yO vai vEdhAmScha prahiNOthi thasmai* l *tham ha dhEvam Athmabudhdhi prasAdham mumukshurvai SaraNam aham prapadhyE* ll” (I, desiring to attain mOksham (SrI vaikuNtam), surrender to that supreme entity, who initially created brahmA and who instructed him all the vEdhams).
+- *amarndhu* – Only if he needs some assistance or if I consider my surrender as the means, is there scope for hurdle or delay.
+- *pugundhEnE* – we can only enter if he left somewhere; forever emperumAn is with us as the antharyAmi. The AthmA was only misunderstanding his true nature; the removal of such misunderstanding is the only aspect which is required. \[So\] AzhwAr says “I now have the firm faith \[that you are the means\]” \[i.e. it is not a physical act of surrender, but conviction in the mind\]; the present tense in dhvayam \[i.e. prapadhyE – I am surrendering\] does not mean the same as in bhakthi yOgam where the practice must be carried on forever; but as it is derived based on the enjoyability of the act \[surrender\], it is performed until the goal is attained \[Here, pugundhEnE is in past tense to indicate that the surrender must be performed only once\].
 
 nampiLLai’s second explanation is complete. We will see the final explanation in the next article.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/) (Continuation)**
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai (Continuation)**
 
-\[[nampiLLai](http://acharyas.koyil.org/index.php/nampillai/) explains the greatness of prapaththi (SaraNAgathi) in great detail to instill the taste for it in everyone, in this third explanation\]
+\[nampiLLai explains the greatness of prapaththi (SaraNAgathi) in great detail to instill the taste for it in everyone, in this third explanation\]
 
-[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains through this pAsuram that which is discussed in all SAsthrams, essence of the vEdhAntham which is the root for all of these SAsthrams, and the special principle which is supported by all our AchAryas in unison. There is special greatness due to the pursuit of this upAyam (SaraNAgathi) by nammAzhwAr, who is the first/foremost AchArya, who is having the great knowledge which was bestowed by [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) himself as said in [thiruvAimozhi 1.1.1](https://divyaprabandham.koyil.org/index.php/2015/03/thiruvaimozhi-1-1-1-uyarvara-uyarnalam/) “*mayarvaRa madhinalam aruLinan*” ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) mercifully bestowed unblemished knowledge and devotion). There are others who use this means to get other benefits and use other means to get emperumAn himself; unlike them, AzhwAr has the special greatness of pursuing emperumAn as both the means and goal.
+AzhwAr mercifully explains through this pAsuram that which is discussed in all SAsthrams, essence of the vEdhAntham which is the root for all of these SAsthrams, and the special principle which is supported by all our AchAryas in unison. There is special greatness due to the pursuit of this upAyam (SaraNAgathi) by nammAzhwAr, who is the first/foremost AchArya, who is having the great knowledge which was bestowed by bhagavAn himself as said in thiruvAimozhi 1.1.1 “*mayarvaRa madhinalam aruLinan*” (emperumAn mercifully bestowed unblemished knowledge and devotion). There are others who use this means to get other benefits and use other means to get emperumAn himself; unlike them, AzhwAr has the special greatness of pursuing emperumAn as both the means and goal.
 
 When he is the goal, what is wrong in pursuing different means? That is because, they are sAdhyam (involving self effort), many, difficult to perform and contrary to the nature of the self. There are many such sAdhanams (upAyams, means).  What are they? karma yOga, gyAna yOga and bhakthi yOga.
 
 **karma yOga**
 
-With the knowledge about the understanding of the true self, as one performs the karmas (deeds) which match the varNa and ASrama of the self without expecting the result and with detachment in the doership and ownership of the karma, and as a worship of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), the sins which are the hurdles will be eliminated and mind will be purified; further true realisation of self will occur, knowledge about bhagavAn and love towards him will occur, and finally that \[love\] will lead to the ultimate result \[liberation\] through parabhakthi (true knowledge), paragyAna (unable to bear separation from bhagavAn) and paramabhakthi (final stage before liberation).
+With the knowledge about the understanding of the true self, as one performs the karmas (deeds) which match the varNa and ASrama of the self without expecting the result and with detachment in the doership and ownership of the karma, and as a worship of bhagavAn, the sins which are the hurdles will be eliminated and mind will be purified; further true realisation of self will occur, knowledge about bhagavAn and love towards him will occur, and finally that \[love\] will lead to the ultimate result \[liberation\] through parabhakthi (true knowledge), paragyAna (unable to bear separation from bhagavAn) and paramabhakthi (final stage before liberation).
 
 **gyAna yOga**
 
-Restraining the senses, realising the self, acquiring knowledge about [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), developing love towards him; finally that will lead to the ultimate result \[liberation\] through parabhakthi (true knowledge), paragyAna (unable to bear separation from bhagavAn) and paramabhakthi (final stage before liberation).
+Restraining the senses, realising the self, acquiring knowledge about bhagavAn, developing love towards him; finally that will lead to the ultimate result \[liberation\] through parabhakthi (true knowledge), paragyAna (unable to bear separation from bhagavAn) and paramabhakthi (final stage before liberation).
 
 **bhakthi yOga**
 
-Engaging karma and gyAna directly in matters related to [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) \[i.e. performing activities as worship to bhagavAn and having the thoughts fully focussed on bhagavAn\], as said in [SrI bhagavath gIthA 18.65](http://githa.koyil.org/index.php/18-65/) “*manmanA bhava madhbhakthO madhyAjI mAm namaskuru*” (Have your heart focussed on me constantly; (moreover) have deep love for me; (that too) become my worshipper; (moreover) become my worshipper; offer obeisances to me (with all your three faculties viz mind, speech and body)); ; finally that will lead to the ultimate result \[liberation\] through parabhakthi (true knowledge), paragyAna (unable to bear separation from bhagavAn) and paramabhakthi (final stage before liberation).
+Engaging karma and gyAna directly in matters related to bhagavAn \[i.e. performing activities as worship to bhagavAn and having the thoughts fully focussed on bhagavAn\], as said in SrI bhagavath gIthA 18.65 “*manmanA bhava madhbhakthO madhyAjI mAm namaskuru*” (Have your heart focussed on me constantly; (moreover) have deep love for me; (that too) become my worshipper; (moreover) become my worshipper; offer obeisances to me (with all your three faculties viz mind, speech and body)); ; finally that will lead to the ultimate result \[liberation\] through parabhakthi (true knowledge), paragyAna (unable to bear separation from bhagavAn) and paramabhakthi (final stage before liberation).
 
 **nAma sankIrthanam**
 
@@ -694,484 +422,89 @@ As said in garuda purANam “*dhESOyam sarva kAma dhuk*” (this divine abode wi
 
 **bhAgavatha sEvA**
 
-As said in “*ArAdhAnAm sarvEshAm vishNO: ArAdhanam param \| thasmAtha paratharam prOktham thadhIyArAdhanam param \|\|*” (worshipping vishnu is the best among all types of worship; even better than that is worshipping his devotees), it is understood that all desires will be fulfilled by worshipping [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s devotees.
+As said in “*ArAdhAnAm sarvEshAm vishNO: ArAdhanam param \| thasmAtha paratharam prOktham thadhIyArAdhanam param \|\|*” (worshipping vishnu is the best among all types of worship; even better than that is worshipping his devotees), it is understood that all desires will be fulfilled by worshipping bhagavAn‘s devotees.
 
 But all these means are difficult to pursue, and due to their being tinged with ahankAra (individual’s doership, ego), they are explained to be given up. prapaththi which is singular \[unique\], ready to deliver, easy to perform, apt and matchless as said in thaiththirIya upanishath “*thasmAth nyAsam EshAm thapasAm athiriktham Ahu:*” (Among the aforementioned means, surrender is explained as the best), is explained in this pAsuram.
 
-In the previous nine pAsurams, the nature of SaraNya ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is the refuge) and that of adhikAri (one who surrenders) were explained; in this pAsuram, the SaraNAgathi prakAram (method of surrender) is explained.
+In the previous nine pAsurams, the nature of SaraNya (emperumAn who is the refuge) and that of adhikAri (one who surrenders) were explained; in this pAsuram, the SaraNAgathi prakAram (method of surrender) is explained.
 
 **The nature of SaraNya** is infinitely enjoyable, apt, one which eliminates the hurdles and easy to approach for all. Unlike other qualities, for one to surrender, his saulabhyam is a unique requirement.
 
-- parathvam
-  ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  form in paramapadham) is in a different realm which cannot be pursued
-  \[immediately\] by a [chEthana \[sentient
-  entity\]](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  when he acquires the inclination towards emperumAn.
-- vyUham (emperumAn’s form in kshIrAbdhi (milky ocean)) is specifically
-  meant for the celestial beings such as brahmA et al, it is also
-  similar to parathvam only.
-- avathArams (emperumAn’s incarnations such as varAha, narasimha,
-  vAmana, SrI rAma, krishNa et al) helped those fortunate ones who were
-  present back then but cannot help those from subsequent times.
+- parathvam (emperumAn‘s form in paramapadham) is in a different realm which cannot be pursued \[immediately\] by a [chEthana \[sentient entity\]]( when he acquires the inclination towards emperumAn.
+- vyUham (emperumAn’s form in kshIrAbdhi (milky ocean)) is specifically meant for the celestial beings such as brahmA et al, it is also similar to parathvam only.
+- avathArams (emperumAn’s incarnations such as varAha, narasimha, vAmana, SrI rAma, krishNa et al) helped those fortunate ones who were present back then but cannot help those from subsequent times.
 
-thiruvEngadamudaiyAn’s divine feet is the only abode where without both these limitations \[difficulty to reach due to place/time factors\], at all times, everyone can approach as said in [thiruvAimozhi 3.3.2](https://divyaprabandham.koyil.org/index.php/2016/08/thiruvaimozhi-3-3-2-endhai-thandhai/) “*vAnavar vAnavar kOnodum*” (nithyasUris, along with (their leader) [sEnai mudhaliyAr (vishvaksEnar)](http://acharyas.koyil.org/index.php/vishwaksenar/)), brahmA et al who are in this material realm, the human beings in this world, and even the animals who are considered inferior as said in nAnmugan thiruvandhAdhi 47 “*kAnamum vAnaramum*” (forests, monkeys). As he is *ajahathsvabhAvan* (one who never gives up his nature), and as he has all the eight qualities such as gyAna, Sakthi etc (vAthsalya (motherly forbearance), svAmithva (lordship), sauSeelya (simplicity), saulabhya (easy approachability), gyAna (knowledge), Sakthi (power), prApthi (being the apt goal), pUrthi (perfection)), thiruvEngdamudaiyAn who is complete in all qualities, is the apt SaraNya.
+thiruvEngadamudaiyAn’s divine feet is the only abode where without both these limitations \[difficulty to reach due to place/time factors\], at all times, everyone can approach as said in thiruvAimozhi 3.3.2 “*vAnavar vAnavar kOnodum*” (nithyasUris, along with (their leader) sEnai mudhaliyAr (vishvaksEnar)), brahmA et al who are in this material realm, the human beings in this world, and even the animals who are considered inferior as said in nAnmugan thiruvandhAdhi 47 “*kAnamum vAnaramum*” (forests, monkeys). As he is *ajahathsvabhAvan* (one who never gives up his nature), and as he has all the eight qualities such as gyAna, Sakthi etc (vAthsalya (motherly forbearance), svAmithva (lordship), sauSeelya (simplicity), saulabhya (easy approachability), gyAna (knowledge), Sakthi (power), prApthi (being the apt goal), pUrthi (perfection)), thiruvEngdamudaiyAn who is complete in all qualities, is the apt SaraNya.
 
-**The nature of the adhikAri** (qualified person who surrenders) is to have ananyagathithvam (having no other refuge), prApya ruchi (inclination towards the goal) and svarUpa prakASam (self realisation). Would animals surrender \[with such qualities\]? We have read and heard from the scriptures \[purANams which are recited in the evening times in choultries\] that SrI gajEndhAzhwAn surrendered to [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/); this is also explained in few other places by [AzhwArs](http://acharyas.koyil.org/index.php/azhwars/) as in:
+**The nature of the adhikAri** (qualified person who surrenders) is to have ananyagathithvam (having no other refuge), prApya ruchi (inclination towards the goal) and svarUpa prakASam (self realisation). Would animals surrender \[with such qualities\]? We have read and heard from the scriptures \[purANams which are recited in the evening times in choultries\] that SrI gajEndhAzhwAn surrendered to bhagavAn; this is also explained in few other places by AzhwArs as in:
 
-- nAnmugan thiruvandhAdhi 46 – *vaippan maNiviLakkA mAmadhiyai mAlukku
-  enRu eppOdhum kainIttum yAnaiyai* – The elephant which always
-  stretches its trunk thinking “I will place this great moon as the lamp
-  for
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)“.
-- [mUnRAm thiruvandhAdhi
-  70](https://divyaprabandham.koyil.org/index.php/2018/05/munram-thiruvandhadhi-70/)
-  – *pugumadhaththAl vAy pUsik kIzh thAzhndhu aruvi* *ugumadhaththAl kAl
-  kazhuvik kaiyAl migumadhaththEn* *viNda malar koNdu viRal
-  vEngadavanaiyE* *kaNdu vaNangum kaLiRu –* the elephant gargling its
-  mouth with the exulting liquid which is coming from its forehead and
-  cheeks and carrying out purification process for its mouth, washing
-  its feet with the exulting liquid which is flowing like a river from
-  its head towards the ground, will worship the extremely strong lord at
-  thirumalai with its trunk, which is having blossomed flower with honey
-  which creates exultation.
-- periyAzhwAr thirumozhi 5.3.3 – *punaththinaik kiLLip pudhvavikkAtti un
-  ponnadi vAzhga enRu inak kuRavar pudhiyadhu uNNum ezhil mAlirunjOlai
-  endhAy* – my lord in thirumAlirunjOlai where the groups of nomads
-  would pick up grains of millet from the fields, offer them as havis
-  \[ritual offering made to emperumAn\], hailing “long live emperumAn!”,
-  and eat them.
+- nAnmugan thiruvandhAdhi 46 – *vaippan maNiviLakkA mAmadhiyai mAlukku enRu eppOdhum kainIttum yAnaiyai* – The elephant which always stretches its trunk thinking “I will place this great moon as the lamp for emperumAn“.
+- mUnRAm thiruvandhAdhi 70 – *pugumadhaththAl vAy pUsik kIzh thAzhndhu aruvi* *ugumadhaththAl kAl kazhuvik kaiyAl migumadhaththEn* *viNda malar koNdu viRal vEngadavanaiyE* *kaNdu vaNangum kaLiRu –* the elephant gargling its mouth with the exulting liquid which is coming from its forehead and cheeks and carrying out purification process for its mouth, washing its feet with the exulting liquid which is flowing like a river from its head towards the ground, will worship the extremely strong lord at thirumalai with its trunk, which is having blossomed flower with honey which creates exultation.
+- periyAzhwAr thirumozhi 5.3.3 – *punaththinaik kiLLip pudhvavikkAtti un ponnadi vAzhga enRu inak kuRavar pudhiyadhu uNNum ezhil mAlirunjOlai endhAy* – my lord in thirumAlirunjOlai where the groups of nomads would pick up grains of millet from the fields, offer them as havis \[ritual offering made to emperumAn\], hailing “long live emperumAn!”, and eat them.
 
-Now, should we \[who have faith in [AzhwArs](http://acharyas.koyil.org/index.php/azhwars/)‘ pAsurams\] not have as much faith as these \[animals, nomads etc\]?
+Now, should we \[who have faith in AzhwArs‘ pAsurams\] not have as much faith as these \[animals, nomads etc\]?
 
-Now, it is explained that, as a surrender performed towards SaraNya ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), who is complete in gyAnam etc) will lead to the expected result, only when a qualified person who is with *Anukalyasya sankalpam* (vowing to act favourably) etc \[prAthikUlyasya varjanam (restraining from unfavourable acts), rakshishyathi ithi visvASam (faith in his protection), gOpthruthva varaNam (accepting him as the means), kArpaNyam (humility) and Athma nikshEpaNam (total submission)\] surrenders, it will lead to the expected result.
+Now, it is explained that, as a surrender performed towards SaraNya (emperumAn, who is complete in gyAnam etc) will lead to the expected result, only when a qualified person who is with *Anukalyasya sankalpam* (vowing to act favourably) etc \[prAthikUlyasya varjanam (restraining from unfavourable acts), rakshishyathi ithi visvASam (faith in his protection), gOpthruthva varaNam (accepting him as the means), kArpaNyam (humility) and Athma nikshEpaNam (total submission)\] surrenders, it will lead to the expected result.
 
 With this explanation on the greatness of prapaththi/SaraNAgathi, nampiLLai’s third explanation is set to commence. We will see that in the next part of this article.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/) (Continuation)**
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai (Continuation)**
 
 \[SaraNAgathi’s greatness was highlighted. Now, we move on to the third explanation which is based on SaraNAgathi’s greatness\]
 
-With this pAsuram starting with “*agalagillEn iRaiyum enRu alar mEl mangai uRai mArbA*“, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) surrenders to [thiruvEngadamudaiyAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) by falling at his divine feet, manifesting his own Akinchanyam (lack of anything in self) and with the purushakAram of [periya pirAttiyAr](http://acharyas.koyil.org/index.php/sri-mahalakshmi/).
+With this pAsuram starting with “*agalagillEn iRaiyum enRu alar mEl mangai uRai mArbA*“, AzhwAr surrenders to thiruvEngadamudaiyAn by falling at his divine feet, manifesting his own Akinchanyam (lack of anything in self) and with the purushakAram of periya pirAttiyAr.
 
-- *agalagillEn iRaiyum enRu alar mEl mangai uRai mArbA* – This upAyam
-  \[[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  as the means\] is both nirapEksha (without expectation) and sApEksha
-  (with expectation), due to the different states. How is it nirapEksha?
-  emperumAn himself, without any expectation, will instill the
-  inclination \[in the AthmA\], nurture that inclination, eliminate the
-  hurdles, carry the AthmA to paramapadham and accept the kainkaryam
-  \[from the AthmA\] which is apt; he does not need any assistance. (Why
-  is it said sApEksha? It is because, he expects a qualified person who
-  surrenders and purushakAram). As this means is for a qualified person,
-  it is adhikAri sApEksham; (just as it is expecting a qualified person,
-  it also expects purushakAram) How is that? When the qualified person,
-  retracts \[from surrendering\] seeing his own previous offences, and
-  emperumAn’s independent attitude, omniscience etc,
-  [pirAtti](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) who
-  says “don’t fear” is required. (Hence) emperumAn expects both a
-  qualified person to surrender and pirAtti who facilitates the process
-  of surrender.
-- *agalagillEn iRaiyum* – I cannot separate from you even for a moment.
-  Who is speaking like this? She is the one who is the lord of three
-  types of chEthanas (nithya, muktha, badhdha AthmAs), and the
-  controller of the lord of both spiritual and material realms! The
-  proof for her being the lord of three types of chEthanas is in SrI
-  sUktham “*ISvarIm sarva bhUthAnAm*” (the lord of all creatures). The
-  proof for her being the controller of the lord of both realms is in
-  “*pum pradhAna ISvara ISvarIm*” which means
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
-  the ISvara for pradhAna (achith) and pum/purusha (chith); she is the
-  lord of such emperumAn. Thus, she is explained as the controller for
-  everyone. How does she control? She controls the three types of
-  chEthanas as the mother; she controls ISvara as the beloved person
-  with love. While mAthruthvam (motherhood) is natural for her, can the
-  praNayithvam (being the beloved person of emperumAn) which occurs
-  occasionally, be incidental? No. Since her distinguished beauty is the
-  base for emperumAn’s love towards her, that loving relationship is
-  also eternal. Even his activities such as creation etc are under her
-  control as said in SrI sthavam “*yasyA vIkshya mukham thadhingitha
-  parAdhInO vidhaththEkilam*“, he would perform creation etc being
-  captivated by her \[adolescent\] age and her divine glance. Why should
-  that be the case? Isn’t it said that he engages in creation out of his
-  own mercy in SrIrangarAja sthavam “*karaNa kaLEbarai gatayithum
-  dhayamAna manA:*“? Only when he creates looking at the helpless state
-  of the chEthanas, his mercy would trigger the creation; but it is his
-  own helpless state \[of being mesmerised by her beauty\], as she
-  glances at him, he realises his own self, and as his mercy is being
-  triggered by her, he performs creation due to that mercy. When she
-  controls
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
-  she does that without affecting her own nature which is explained in
-  neeLA sUktham “*asyESAnA jagathO vishNu pathnI*” (the lord of the
-  universe and the beloved wife of vishNu) and in SrIvishNu purANam
-  1.8.17 “*vishNO: SrIranapAyinI*” (lakshmi who is inseparable from
-  vishNu); How is that possible? Just as rays of the sun which remain at
-  the disposal of the sun, yet will add splendour to the sun, and just
-  as the fragrance is subservient to the flower, yet it makes the flower
-  precious. Just as ISvara remains svathanthra (independent) yet be
-  totally existing for
-  [pirAtti](http://acharyas.koyil.org/index.php/sri-mahalakshmi/),
-  pirAtti too remains exclusive subservient to emperumAn yet adds
-  splendour to him. Generally, separation \[sorrow\] is due to karma
-  \[past deeds\]; while she is untouched by karma, can she say
-  “*agalagillEn*“? Just as \[worldly people would speak based on\]
-  karma, pirAtti is saying this based on his distinguished greatness.
-  But shouldn’t one just enjoy the distinguished greatness \[instead of
-  fearing if one will lose that enjoyment\]? Just as one who acquired a
-  priceless gemstone will fear “will this stay with me?”, she is
-  needlessly fearing “what if I have to leave his divine chest?”.
-- *iRaiyum agalagillEn* – I will not even bear the separation which
-  leads to union \[that which enhances the experience\]. Just as
-  emperuAn will not tolerate any other assistance when he is the means,
-  she is too tender to even bear the separation which leads to union.
-  Staying in his divine chest, she is informing his own distinguished
-  nature by saying “I am unable to bear your separation”. As he is
-  omniscient wouldn’t he already know his distinguished nature? Isn’t it
-  a defect in his knowledge if he comes to know about it when she tells
-  him? If he does not know based on her telling him, it will be a defect
-  for his love towards her! It is also said in thiruvAimozhi 8-4-6
-  “*thanakkum than thanmai aRivariyAnai* ” (he cannot know about his
-  qualities himself). Creation of the universe etc are subject to his
-  knowledge; it is said in [thiruvAimozhi
-  3.10.8](https://divyaprabandham.koyil.org/index.php/2016/11/thiruvaimozhi-3-10-8-allalil-inbam/)
-  “*gyAnamahdhE koN(du) ellAk karumangaLum sey*” (he is being the
-  controller for all the worlds, with his knowledge). His state is such
-  that he cannot even say “*agalagillEn iRaiyum*“. Only when we see his
-  words during separation, we can understand his greatness compared to
-  that of
-  [pirAtti](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) who
-  has seen his greatness. She said in SrI rAmAyaNam sundhara kANdam
-  40.10 “*mAsAdhUrdhvam na jIvishyE*” (I will not be able to survive for
-  more than a month if I don’t see SrI rAma). But he said in SrI
-  rAmAyaNam sundhara kANdam 66.10 “*najIvEyam kshaNamapi*” (I will not
-  survive even for a moment if I don’t see sIthA). For one who is
-  dependent, one needs to be patient until the owner arrives; but for an
-  independent person, there is no such restriction. So, is there any
-  shortcoming for mumukshus (those who desire for liberation) when such
-  distinguished couple is present \[as their refuge\]? For those who
-  pursued them individually, total destruction is certain for them. But
-  for those who remain “the divine couple is our goal”, they will
-  certainly be uplifted. We can see this in the case of rAvaNa et al
-  \[rAvaNa desired for sIthA alone, he got killed. sUrpaNakA desired for
-  SrI rAma alone, she lost her nose and ears. vibhIshaNAzhwAn desired
-  for sIthA and SrI rAma, he was rewarded aptly\].
-- *alar mEl mangai* –
-  [pirAtti](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) who is
-  having most tender like the soft fragrance of a flower which is
-  filtered out from buds and dust and aptly enjoyable age. She who has
-  the features which would make him tell “*agalagillEn*” is now saying
-  that herself.
-- *uRai mArbA* – After relishing the joy in his divine chest, the flower
-  in which she was born, appears to be a thorn.  Just as the divine
-  daughter of SrI janaka never thought about SrI mithilA and just as
-  liberated souls would never think about the material realm as said in
-  chAndhOgya upanishath 8.12.3 “*nOpajanam smaran idham SarIram*”
-  ([AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  will not contemplate about the material body after reaching the
-  spiritual realm), after relishing the most enjoyable divine chest of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
-  she never thinks about the flower. When her knowledge is fully
-  expanded, it is not a fault of her knowledge if she does not know
-  about and see material realm; but it is emperumAn’s most enjoyable
-  nature \[which makes her not see the material realm\]; so, she too is
-  not seeing the material realm due to his enjoyable nature.
-- *uRai mArbA* – Just as she is not seeing the flower, she is also not
-  seeing any other limbs of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  beyond his divine chest. The other limbs will remain unused/unseen.
-  Until here, “SrI” and “math” are explained. SrI is said to explain the
-  purushakAram which is required \[for SaraNAgathi\]. What is the
-  purpose of “math”, the eternal togetherness? That indicates the
-  eternal presence with emperumAn, which ensures that the one who
-  surrenders need not look for a specific time to surrender.
-- *nigaril pugazhAy …* – Now, this explains the word, nArAyaNa. While
-  nArAyaNa means ownership of both spiritual and material realms, and
-  being the cause of the universe as said in padhma purANam
-  “*narAjjAthAnithathvAni*” (all entities originate from nara), our
-  AchAryas highlighted the four qualities namely saulabhyam, sauSeelyam,
-  vAthsalyam and svAmithvam which are required in
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) to
-  be a refuge; [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
-  is explaining the proper sequence of those qualities. While talking
-  about those qualities, why is vAthsalyam listed in the beginning?
-  Since the one who surrenders has offences, when purushakAram is done
-  by pirAtti, subsequently, for emperumAn to enjoy such offences as
-  qualities, he needs vAthsalyam – that is why it is highlighted as the
-  first quality \[vAthsalyam is the motherly forbearance where a mother
-  will treat her child’s defects as enjoyable aspects\]. Would “*nigaril
-  pugazhAy*” mean vAthsalyam? This is explained in \[SaraNAgathi\]
-  gadhyam, while emperumAnAr explained certain qualities including
-  vAthsalyam in [chUrNikai
-  5](https://divyaprabandham.koyil.org/index.php/2015/12/saranagathi-gadhyam-5-part-4/)
-  “*apAra kAruNya sauSeelya vAthsalya …*” (boundless mercy, simplicity
-  and motherly forbearance), he also separately highlights in [chUrNikai
-  5](https://divyaprabandham.koyil.org/index.php/2015/12/saranagathi-gadhyam-5-part-5/)
-  “*ASritha vAthsalyaika jaladhE*” (having overflowing motherly
-  forbearance towards devotees). This explains why vAthsalyam is the
-  most celebrated and primary quality of emperumAn.
-- *ulagam mUnRudaiyAy* – The reason for the previously explained
-  vAthsalyam, which is the motherly relationship \[svAmithvam – being
-  the lord/creator of all\] is highlighted here. One becomes vathsalA
-  (one with motherly care), due to giving birth to  a child.
-- “*ennai ALvAnE*” indicates sauSeelyam. Would
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who
-  surrenders manifesting his Akinchanyam, say this in the context of
-  gratitude at the time of performing kainkaryam \[for engaging him in
-  service\]? (He is highlighting this so that
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  engages him in service without abandoning him.) In the first word (SrI
-  – agalagillEn iRaiyum enRu alar mEl mangai uRai mArbA), he spoke
-  seeing
-  [pirAtti](http://acharyas.koyil.org/index.php/sri-mahalakshmi/)‘s
-  purushakAram; then, (nArAyaNa – nigaril pugazhAy) he spoke seeing
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  upAyathvam (being the means); now – he is speaking this (ennai ALvAnE)
-  seeing the world (since he is one among the residents of the world).
-  Here, he is talking about the favour done by emperumAn to self, that
-  is, emperumAn transforming AzhwAr who was one among the worldly people
-  who consider the gain/loss of worldly pleasures as the ultimate
-  gain/loss, into one who knows “other means such as karma yOga etc are
-  hurldes”, having
-  [pirAtti](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) as
-  purushakAram and emperumAn himself being the upAyam (means) and upEyam
-  (goal). How is this referred to as sauSeelyam? As said in “*Seelam
-  nAma – mahathOmandhaissaha nIrandhrENa samSlEsha:*” (sauSeelyam means
-  a great personality mingling with lowly person without any difference
-  similar to water mixing with water), AzhwAr is saying “emperumAn
-  mingled with me without seeing his own greatness and my lowliness”.
-- *nigaril amarar munik kaNangaL* indicates saulabhyam. The
-  categorisation of servitors indicated in “*amarar munik kaNangaL*” is
-  the same as said in thiruvAimozhi 10.9.9 “*vaigundhaththamararum
-  munivarum*” (the amaras (who are focussed on kainkaryam without break)
-  and munivars (who are focussed on meditating upon
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  qualities) and in linga purANam “*bhakthai: bhAgavathaissaha”*
-  (devotees and followers). nigaril means there is none comparable to
-  them \[amara – nithyasUris, muni is explained as mukthAthmAs\].
-  samsAris (worldly people) are not a match due to their bondage.
-  mukthAthmAs are not a match due to their having bondage previously. As
-  ISvara has responsibilities such as creating the universe etc, he is
-  also not a match for them. \[Do they not have responsibilities such as
-  creation etc?\] It is said in brahma sUthram 4.4.17 “*jagath vyApAra
-  varjam*” (they (nithyas, mukthas) have all capabilities except
-  engaging in activities related to material realm) and brahma sUthram
-  4.4.21 “*bhOga mAthra sAmya lingAthcha*” (Having similar identity in
-  enjoyment only) – so they have enjoyment in bhagavAn related matters
-  only.
-- *virumbum thiruvEngadaththAnE* – This is their desire. Similar to the
-  presence of a  lamp in a dark room, more than in paramapadham, as said
-  in nAnmugan thiruvandhAdhi 47 “*kAnamum vAnaramum*” (forests,
-  monkeys), as he has all the beautiful qualities such as simplicity etc
-  here to accept even the most lowly ones, and since they see what is
-  not present even in paramapadham, they like it more here; saulabhyam
-  is archaka parAdhInathvam (being at the disposal of the one who
-  worships him), the quality of accepting everyone irrespective of their
-  being superior or inferior.
+- *agalagillEn iRaiyum enRu alar mEl mangai uRai mArbA* – This upAyam \[emperumAn as the means\] is both nirapEksha (without expectation) and sApEksha (with expectation), due to the different states. How is it nirapEksha? emperumAn himself, without any expectation, will instill the inclination \[in the AthmA\], nurture that inclination, eliminate the hurdles, carry the AthmA to paramapadham and accept the kainkaryam \[from the AthmA\] which is apt; he does not need any assistance. (Why is it said sApEksha? It is because, he expects a qualified person who surrenders and purushakAram). As this means is for a qualified person, it is adhikAri sApEksham; (just as it is expecting a qualified person, it also expects purushakAram) How is that? When the qualified person, retracts \[from surrendering\] seeing his own previous offences, and emperumAn’s independent attitude, omniscience etc, pirAtti who says “don’t fear” is required. (Hence) emperumAn expects both a qualified person to surrender and pirAtti who facilitates the process of surrender.
+- *agalagillEn iRaiyum* – I cannot separate from you even for a moment. Who is speaking like this? She is the one who is the lord of three types of chEthanas (nithya, muktha, badhdha AthmAs), and the controller of the lord of both spiritual and material realms! The proof for her being the lord of three types of chEthanas is in SrI sUktham “*ISvarIm sarva bhUthAnAm*” (the lord of all creatures). The proof for her being the controller of the lord of both realms is in “*pum pradhAna ISvara ISvarIm*” which means emperumAn is the ISvara for pradhAna (achith) and pum/purusha (chith); she is the lord of such emperumAn. Thus, she is explained as the controller for everyone. How does she control? She controls the three types of chEthanas as the mother; she controls ISvara as the beloved person with love. While mAthruthvam (motherhood) is natural for her, can the praNayithvam (being the beloved person of emperumAn) which occurs occasionally, be incidental? No. Since her distinguished beauty is the base for emperumAn’s love towards her, that loving relationship is also eternal. Even his activities such as creation etc are under her control as said in SrI sthavam “*yasyA vIkshya mukham thadhingitha parAdhInO vidhaththEkilam*“, he would perform creation etc being captivated by her \[adolescent\] age and her divine glance. Why should that be the case? Isn’t it said that he engages in creation out of his own mercy in SrIrangarAja sthavam “*karaNa kaLEbarai gatayithum dhayamAna manA:*“? Only when he creates looking at the helpless state of the chEthanas, his mercy would trigger the creation; but it is his own helpless state \[of being mesmerised by her beauty\], as she glances at him, he realises his own self, and as his mercy is being triggered by her, he performs creation due to that mercy. When she controls emperumAn, she does that without affecting her own nature which is explained in neeLA sUktham “*asyESAnA jagathO vishNu pathnI*” (the lord of the universe and the beloved wife of vishNu) and in SrIvishNu purANam 1.8.17 “*vishNO: SrIranapAyinI*” (lakshmi who is inseparable from vishNu); How is that possible? Just as rays of the sun which remain at the disposal of the sun, yet will add splendour to the sun, and just as the fragrance is subservient to the flower, yet it makes the flower precious. Just as ISvara remains svathanthra (independent) yet be totally existing for pirAtti, pirAtti too remains exclusive subservient to emperumAn yet adds splendour to him. Generally, separation \[sorrow\] is due to karma \[past deeds\]; while she is untouched by karma, can she say “*agalagillEn*“? Just as \[worldly people would speak based on\] karma, pirAtti is saying this based on his distinguished greatness. But shouldn’t one just enjoy the distinguished greatness \[instead of fearing if one will lose that enjoyment\]? Just as one who acquired a priceless gemstone will fear “will this stay with me?”, she is needlessly fearing “what if I have to leave his divine chest?”.
+- *iRaiyum agalagillEn* – I will not even bear the separation which leads to union \[that which enhances the experience\]. Just as emperuAn will not tolerate any other assistance when he is the means, she is too tender to even bear the separation which leads to union. Staying in his divine chest, she is informing his own distinguished nature by saying “I am unable to bear your separation”. As he is omniscient wouldn’t he already know his distinguished nature? Isn’t it a defect in his knowledge if he comes to know about it when she tells him? If he does not know based on her telling him, it will be a defect for his love towards her! It is also said in thiruvAimozhi 8-4-6 “*thanakkum than thanmai aRivariyAnai* ” (he cannot know about his qualities himself). Creation of the universe etc are subject to his knowledge; it is said in thiruvAimozhi 3.10.8 “*gyAnamahdhE koN(du) ellAk karumangaLum sey*” (he is being the controller for all the worlds, with his knowledge). His state is such that he cannot even say “*agalagillEn iRaiyum*“. Only when we see his words during separation, we can understand his greatness compared to that of pirAtti who has seen his greatness. She said in SrI rAmAyaNam sundhara kANdam 40.10 “*mAsAdhUrdhvam na jIvishyE*” (I will not be able to survive for more than a month if I don’t see SrI rAma). But he said in SrI rAmAyaNam sundhara kANdam 66.10 “*najIvEyam kshaNamapi*” (I will not survive even for a moment if I don’t see sIthA). For one who is dependent, one needs to be patient until the owner arrives; but for an independent person, there is no such restriction. So, is there any shortcoming for mumukshus (those who desire for liberation) when such distinguished couple is present \[as their refuge\]? For those who pursued them individually, total destruction is certain for them. But for those who remain “the divine couple is our goal”, they will certainly be uplifted. We can see this in the case of rAvaNa et al \[rAvaNa desired for sIthA alone, he got killed. sUrpaNakA desired for SrI rAma alone, she lost her nose and ears. vibhIshaNAzhwAn desired for sIthA and SrI rAma, he was rewarded aptly\].
+- *alar mEl mangai* – pirAtti who is having most tender like the soft fragrance of a flower which is filtered out from buds and dust and aptly enjoyable age. She who has the features which would make him tell “*agalagillEn*” is now saying that herself.
+- *uRai mArbA* – After relishing the joy in his divine chest, the flower in which she was born, appears to be a thorn.  Just as the divine daughter of SrI janaka never thought about SrI mithilA and just as liberated souls would never think about the material realm as said in chAndhOgya upanishath 8.12.3 “*nOpajanam smaran idham SarIram*” (AthmA will not contemplate about the material body after reaching the spiritual realm), after relishing the most enjoyable divine chest of emperumAn, she never thinks about the flower. When her knowledge is fully expanded, it is not a fault of her knowledge if she does not know about and see material realm; but it is emperumAn’s most enjoyable nature \[which makes her not see the material realm\]; so, she too is not seeing the material realm due to his enjoyable nature.
+- *uRai mArbA* – Just as she is not seeing the flower, she is also not seeing any other limbs of emperumAn beyond his divine chest. The other limbs will remain unused/unseen. Until here, “SrI” and “math” are explained. SrI is said to explain the purushakAram which is required \[for SaraNAgathi\]. What is the purpose of “math”, the eternal togetherness? That indicates the eternal presence with emperumAn, which ensures that the one who surrenders need not look for a specific time to surrender.
+- *nigaril pugazhAy …* – Now, this explains the word, nArAyaNa. While nArAyaNa means ownership of both spiritual and material realms, and being the cause of the universe as said in padhma purANam “*narAjjAthAnithathvAni*” (all entities originate from nara), our AchAryas highlighted the four qualities namely saulabhyam, sauSeelyam, vAthsalyam and svAmithvam which are required in emperumAn to be a refuge; AzhwAr is explaining the proper sequence of those qualities. While talking about those qualities, why is vAthsalyam listed in the beginning? Since the one who surrenders has offences, when purushakAram is done by pirAtti, subsequently, for emperumAn to enjoy such offences as qualities, he needs vAthsalyam – that is why it is highlighted as the first quality \[vAthsalyam is the motherly forbearance where a mother will treat her child’s defects as enjoyable aspects\]. Would “*nigaril pugazhAy*” mean vAthsalyam? This is explained in \[SaraNAgathi\] gadhyam, while emperumAnAr explained certain qualities including vAthsalyam in chUrNikai 5 “*apAra kAruNya sauSeelya vAthsalya …*” (boundless mercy, simplicity and motherly forbearance), he also separately highlights in chUrNikai 5 “*ASritha vAthsalyaika jaladhE*” (having overflowing motherly forbearance towards devotees). This explains why vAthsalyam is the most celebrated and primary quality of emperumAn.
+- *ulagam mUnRudaiyAy* – The reason for the previously explained vAthsalyam, which is the motherly relationship \[svAmithvam – being the lord/creator of all\] is highlighted here. One becomes vathsalA (one with motherly care), due to giving birth to  a child.
+- “*ennai ALvAnE*” indicates sauSeelyam. Would AzhwAr who surrenders manifesting his Akinchanyam, say this in the context of gratitude at the time of performing kainkaryam \[for engaging him in service\]? (He is highlighting this so that emperumAn engages him in service without abandoning him.) In the first word (SrI – agalagillEn iRaiyum enRu alar mEl mangai uRai mArbA), he spoke seeing pirAtti‘s purushakAram; then, (nArAyaNa – nigaril pugazhAy) he spoke seeing emperumAn‘s upAyathvam (being the means); now – he is speaking this (ennai ALvAnE) seeing the world (since he is one among the residents of the world). Here, he is talking about the favour done by emperumAn to self, that is, emperumAn transforming AzhwAr who was one among the worldly people who consider the gain/loss of worldly pleasures as the ultimate gain/loss, into one who knows “other means such as karma yOga etc are hurldes”, having pirAtti as purushakAram and emperumAn himself being the upAyam (means) and upEyam (goal). How is this referred to as sauSeelyam? As said in “*Seelam nAma – mahathOmandhaissaha nIrandhrENa samSlEsha:*” (sauSeelyam means a great personality mingling with lowly person without any difference similar to water mixing with water), AzhwAr is saying “emperumAn mingled with me without seeing his own greatness and my lowliness”.
+- *nigaril amarar munik kaNangaL* indicates saulabhyam. The categorisation of servitors indicated in “*amarar munik kaNangaL*” is the same as said in thiruvAimozhi 10.9.9 “*vaigundhaththamararum munivarum*” (the amaras (who are focussed on kainkaryam without break) and munivars (who are focussed on meditating upon emperumAn‘s qualities) and in linga purANam “*bhakthai: bhAgavathaissaha”* (devotees and followers). nigaril means there is none comparable to them \[amara – nithyasUris, muni is explained as mukthAthmAs\]. samsAris (worldly people) are not a match due to their bondage. mukthAthmAs are not a match due to their having bondage previously. As ISvara has responsibilities such as creating the universe etc, he is also not a match for them. \[Do they not have responsibilities such as creation etc?\] It is said in brahma sUthram 4.4.17 “*jagath vyApAra varjam*” (they (nithyas, mukthas) have all capabilities except engaging in activities related to material realm) and brahma sUthram 4.4.21 “*bhOga mAthra sAmya lingAthcha*” (Having similar identity in enjoyment only) – so they have enjoyment in bhagavAn related matters only.
+- *virumbum thiruvEngadaththAnE* – This is their desire. Similar to the presence of a  lamp in a dark room, more than in paramapadham, as said in nAnmugan thiruvandhAdhi 47 “*kAnamum vAnaramum*” (forests, monkeys), as he has all the beautiful qualities such as simplicity etc here to accept even the most lowly ones, and since they see what is not present even in paramapadham, they like it more here; saulabhyam is archaka parAdhInathvam (being at the disposal of the one who worships him), the quality of accepting everyone irrespective of their being superior or inferior.
 
 We will see the remaining portion of this pAsuram in the next part of this article.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/) (Continuation)**
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai (Continuation)**
 
 \[We will continue to see the third explanation for this pAsuram here.\]
 
-- *pugal onRu illA adiyEn* – The nature of the person who surrenders,
-  i.e. the one identified in prapadhyE \[implicitly\],  is explained
-  here. *ananya gathithvam* (lack of any other refuge) and *ananyArha
-  SEshathvam* (exclusive servitude) which highlight the true nature are
-  explained here. Should both “*pugal onRu illA*” (lack of any other
-  refuge) and “*adiyEn*” (servitude) be individually highlighted?
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is doing so
-  due to the striking reality in the material realm and due to the
-  greatness in acquiring knowledge/devotion through
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
-  mercy.
-- *un adik kIzh* – The divine form which is highlighted by “*charaNau*”
-  is explained here. The divine form is the auspicious abode, which
-  instills the inclination towards him after eliminating the inclination
-  towards worldly pleasures, which nurtures that inclination, which
-  eliminates the hurdles for the attainment of the goal, which accepts
-  the eternal service after reaching paramapadham, and which is the
-  target of sadhA paSyanthi (constant vision of the residents of
-  paramapadham). It is amazing that
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) started
-  saying to his own divine heart in [thiruvAimozhi
-  1.1.1](https://divyaprabandham.koyil.org/index.php/2015/03/thiruvaimozhi-1-1-1-uyarvara-uyarnalam/)
-  “*thuyaraRu sudaradi thozhudhezhu en mananE*” and while pursuing 
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), he
-  held on to emperumAn’s divine feet as seen in [thiruvAimozhi
-  6.10.1](https://divyaprabandham.koyil.org/index.php/2018/06/thiruvaimozhi-6-10-1-ulagam-unda/)
-  “*una pAdham kUdumARu kURAy*” (tell me the means to reach your divine
-  feet), [thiruvAimozhi
-  6.10.2](https://divyaprabandham.koyil.org/index.php/2018/06/thiruvaimozhi-6-10-2-kuray-niray/)
-  “*un adi sEr vaNNam aruLAy*” (Bless me to reach your divine feet),
-  [thiruvAimozhi
-  6.10.3](https://divyaprabandham.koyil.org/index.php/2018/06/thiruvaimozhi-6-10-3-vannam-arul-kol/)
-  “*un adi sEra adiyERku AvA ennAyE*” (Take pity upon me to reach your
-  divine feet), [thiruvAimozhi
-  6.10.4](https://divyaprabandham.koyil.org/index.php/2018/06/thiruvaimozhi-6-10-4-ava-ennadhu/)
-  “*pUvAr kazhalgaL porundhumARu puNarAyE*” (ensure that I reach your
-  divine feet which are covered with flowers), [thiruvAimozhi
-  6.10.5](https://divyaprabandham.koyil.org/index.php/2018/06/thiruvaimozhi-6-10-5-punara-ninra/)
-  “*una pAdham adiyEn sErvadhu ennAL*” (when will I reach your divine
-  feet), [thiruvAimozhi
-  6.10.6](https://divyaprabandham.koyil.org/index.php/2018/06/thiruvaimozhi-6-10-6-en-nale/)
-  “*maN aLandha iNaith thAmaraigaL kANbadhaRku*” (to see the divine feet
-  which measured the world), [thiruvAimozhi
-  6.10.6](https://divyaprabandham.koyil.org/index.php/2018/06/thiruvaimozhi-6-10-6-en-nale/)
-  *“ennAL un adikkaN adiyEn mEvuvadhE*” (when will I fully fit in your
-  divine feet), [thiruvAimozhi
-  6.10.7](https://divyaprabandham.koyil.org/index.php/2018/06/thiruvaimozhi-6-10-7-adiyen-mevi/)
-  “*nodiyAr pozhudhum una pAdham kANa nOlAdhERRenE*” (Though I have not
-  put in any effort to see your divine feet, I cannot bear without
-  seeing them even for a moment), [thiruvAimozhi
-  6.10.8](https://divyaprabandham.koyil.org/index.php/2018/06/thiruvaimozhi-6-10-8-noladharren/)
-  “*nOlAdhARREn una pAdham kANa*” (Though I have not put in any effort
-  to see you divine feet, I cannot bear without seeing them),
-  [thiruvAimozhi
-  6.10.9](https://divyaprabandham.koyil.org/index.php/2018/06/thiruvaimozhi-6-10-9-vandhay-pole/)
-  “*adiyEn una pAdham agalagillEn iRaiyum*” (I cannot leave your divine
-  feet even for a moment) and finally in thiruvAimozhi 6.10.10 “*un adik
-  kIzh amarndhu pugundhEn*” (I surrendered unto your divine feet).
-- *amarndhu* – Does “being seated” indicate the aversion towards other
-  goals as manifested towards other means? Since that is not relevant in
-  this context, that is not what is said here. The meaning is – Just as
-  “*sarvadharmAn parithyajya*” (give up all means) and “*SaraNam vraja*”
-  (accept \[me\] as the means) were used, “*Eka*” was also spoken
-  \[indicating
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  only as the means, eliminating any doubt in the actual surrender being
-  the means\], this indicates how thiruvEngadamudaiyAn’s divine feet and
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s head were
-  closely fitting with each other as in the case of a fastened hook and
-  the eye (where the hook is connected) of an ornament.
-- *pugundhEnE* – AzhwAr who knows that
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  remains inseparable from him as antharyAmi (in-dwelling super soul)
-  and having [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
-  as his body, is saying “*pugundhEn*” , not considering a physical
-  travel and entry; it is highlighting the knowledge with full faith of
-  his being the cause for the whole universe, his being the antharyAmi
-  of all and his being the protector of all. gathyarthA budhyarthA: –
-  words indicating travel actually means focussing the mind.
-- *pugundhEnE* – The present tense in “*prapadhyE*” is not important; as
-  said in “*adaindhEn*” (reached), \[the past tense in\] “*pugundhEn*”
-  (entered) is the key \[while SaraNAgathi must be done only once, the
-  present tense in dhvayam is to emphasise that one repeats dhvayam due
-  to its enjoyability\].
+- *pugal onRu illA adiyEn* – The nature of the person who surrenders, i.e. the one identified in prapadhyE \[implicitly\],  is explained here. *ananya gathithvam* (lack of any other refuge) and *ananyArha SEshathvam* (exclusive servitude) which highlight the true nature are explained here. Should both “*pugal onRu illA*” (lack of any other refuge) and “*adiyEn*” (servitude) be individually highlighted? AzhwAr is doing so due to the striking reality in the material realm and due to the greatness in acquiring knowledge/devotion through bhagavAn‘s mercy.
+- *un adik kIzh* – The divine form which is highlighted by “*charaNau*” is explained here. The divine form is the auspicious abode, which instills the inclination towards him after eliminating the inclination towards worldly pleasures, which nurtures that inclination, which eliminates the hurdles for the attainment of the goal, which accepts the eternal service after reaching paramapadham, and which is the target of sadhA paSyanthi (constant vision of the residents of paramapadham). It is amazing that AzhwAr started saying to his own divine heart in thiruvAimozhi 1.1.1 “*thuyaraRu sudaradi thozhudhezhu en mananE*” and while pursuing emperumAn, he held on to emperumAn’s divine feet as seen in thiruvAimozhi 6.10.1 “*una pAdham kUdumARu kURAy*” (tell me the means to reach your divine feet), thiruvAimozhi 6.10.2 “*un adi sEr vaNNam aruLAy*” (Bless me to reach your divine feet), thiruvAimozhi 6.10.3 “*un adi sEra adiyERku AvA ennAyE*” (Take pity upon me to reach your divine feet), thiruvAimozhi 6.10.4 “*pUvAr kazhalgaL porundhumARu puNarAyE*” (ensure that I reach your divine feet which are covered with flowers), thiruvAimozhi 6.10.5 “*una pAdham adiyEn sErvadhu ennAL*” (when will I reach your divine feet), thiruvAimozhi 6.10.6 “*maN aLandha iNaith thAmaraigaL kANbadhaRku*” (to see the divine feet which measured the world), thiruvAimozhi 6.10.6 *“ennAL un adikkaN adiyEn mEvuvadhE*” (when will I fully fit in your divine feet), thiruvAimozhi 6.10.7 “*nodiyAr pozhudhum una pAdham kANa nOlAdhERRenE*” (Though I have not put in any effort to see your divine feet, I cannot bear without seeing them even for a moment), thiruvAimozhi 6.10.8 “*nOlAdhARREn una pAdham kANa*” (Though I have not put in any effort to see you divine feet, I cannot bear without seeing them), thiruvAimozhi 6.10.9 “*adiyEn una pAdham agalagillEn iRaiyum*” (I cannot leave your divine feet even for a moment) and finally in thiruvAimozhi 6.10.10 “*un adik kIzh amarndhu pugundhEn*” (I surrendered unto your divine feet).
+- *amarndhu* – Does “being seated” indicate the aversion towards other goals as manifested towards other means? Since that is not relevant in this context, that is not what is said here. The meaning is – Just as “*sarvadharmAn parithyajya*” (give up all means) and “*SaraNam vraja*” (accept \[me\] as the means) were used, “*Eka*” was also spoken \[indicating emperumAn only as the means, eliminating any doubt in the actual surrender being the means\], this indicates how thiruvEngadamudaiyAn’s divine feet and AzhwAr‘s head were closely fitting with each other as in the case of a fastened hook and the eye (where the hook is connected) of an ornament.
+- *pugundhEnE* – AzhwAr who knows that emperumAn remains inseparable from him as antharyAmi (in-dwelling super soul) and having AzhwAr as his body, is saying “*pugundhEn*” , not considering a physical travel and entry; it is highlighting the knowledge with full faith of his being the cause for the whole universe, his being the antharyAmi of all and his being the protector of all. gathyarthA budhyarthA: – words indicating travel actually means focussing the mind.
+- *pugundhEnE* – The present tense in “*prapadhyE*” is not important; as said in “*adaindhEn*” (reached), \[the past tense in\] “*pugundhEn*” (entered) is the key \[while SaraNAgathi must be done only once, the present tense in dhvayam is to emphasise that one repeats dhvayam due to its enjoyability\].
 
-\[To highlight the greatness of [pirAtti](http://acharyas.koyil.org/index.php/sri-mahalakshmi/), nampiLLai quotes SrI rAmAyaNam yudhdha kANdam 116.44 and elaborates it beautifully\]
+\[To highlight the greatness of pirAtti, nampiLLai quotes SrI rAmAyaNam yudhdha kANdam 116.44 and elaborates it beautifully\]
 
-- *pApAnAm vA* –  This is
-  [pirAtti](http://acharyas.koyil.org/index.php/sri-mahalakshmi/)‘s
-  abhaya pradhAnam \[Just as SrI rama offers protection to those who
-  surrender unto him, sIthAp pirAtti also does the same\]. thiruvadi
-  (hanuman) informed the joyful news to pirAtti saying “rAvaNa was
-  killed and perumAL became victorious”. pirAtti being overjoyed,
-  remained speechless with hiccups and sobbing. hanuman asked her “why
-  is your highness not replying me who informed the most joyful news?”
-  as in SrI rAmAyaNam yudhdha kANdam 116.15 “*kimnu chinthayasE dhEvi
-  kim thvam mAm nAbibhAshasE*“. pirAtti said “as I cannot pay you back
-  in a fitting manner \[for the favour you have done\], I remain
-  speechless”. hanuman, thinking “let me request my desire to be
-  fulfilled” said “these rAkshasis (demoniac ladies) are so cruel to
-  have tortured you previously; they should have been killed before
-  rAvaNa; even he is not as bad as they; now they remain humble as a
-  snake which has its hoods contracted. I want to torture them fully. I
-  want to do as said in SrI rAmAyaNam yudhdha kANdam 116.33
-  ‘*mushti:pANibiSchaiva’*, punching them with my fists, kicking them
-  with my feet, tearing them with my nails, biting them with my teeth
-  and as said in SrI rAmAyaNam yudhdha kANdam 94.22 ‘*chinnam binnam
-  Sarair dhagdham’* (cut, blown away, burnt and destroyed by the arrows
-  of SrI rAma)). I am desiring to punish them as those who commit
-  offences towards bhagavAn and bhagavathas are punished; when I was
-  here previously, since the opportunity was no there, I let them go. If
-  you let me do these, you would have shown me complete gratitude; so
-  kindly give your divine order to do this”. Hearing this she mercifully
-  said “*pApAnAm vA*“.
-- *pApAnAm vA SubhAnAm vA* – sIthAp pirAtti said “Let them be sinners in
-  your view or noble persons in my view, that \[being sinner\] itself
-  will be desirable; as said in SrI rAmAyaNam yudhdha kANdam 18.3
-  ‘*dhOshO yadhyapi thasya syAth’* (Even if faults are there in him, let
-  them be). Only the one who is dirty deserves to bathe; only when they
-  are sinners, my acceptance is needed for them. If they are already
-  virtuous, would they need your tail \[they would already have the
-  option to hold on to the tail of the cow which will help the virtuous
-  soul to cross over the river of urine, stool, dirt etc after death\];
-  their pious deeds will help them; only for those who are helpless, our
-  help is required”.
-- *vadhArhANAm* – hanuman asked “Is your highness suggesting to discard
-  the dharma SAsthram (the portion of SAsthram which highlights our
-  conduct) which suggests that the offenders should be punished and
-  others should be let off?”, and
-  [pirAtti](http://acharyas.koyil.org/index.php/sri-mahalakshmi/)
-  responded “Are you suggesting the viSEsha SAsthram (special case)
-  which suggests that those who are surrendered must be protected?”. She
-  further asked “Are the words spoken by SrI rAma’s on the seashore
-  saying in SrI rAmAyaNam yudhdha kANdam 8.3 ‘*nathyajEyam*‘ (I will not
-  abandon even if he has faults) to SrI vibhIshaNAzhwAn who surrendered,
-  like the noise of the sea \[i.e incohesive and insignificant\]”.
-- *plavangama* – Since hanuman was still not convinced, she says “hari!
-  hari!” (hari means monkey). She is saying plavangama to indicate
-  hanuman having the nature of monkey’s mind which keeps changing
-  desires. You are not born in the ikshvAku dynasty which consults with
-  vaSishta et al; you are not born in janaka dynasty which has many
-  yOgis; aren’t you born in the clan of monkeys which jump from branch
-  to branch! She is saying that the greatness of SaraNAgathi is not
-  known for such persons. \[Is calling hanuman as plavangama an
-  insult?\] The same
-  [pirAtti](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) who
-  previously called him “vAnarOththama!” (best among monkeys) is now
-  calling him “hari! hari!” and plavangama. Even SrI rAma who is among
-  the great kings and is supremely independent, dare not manifest such
-  anger in front of us; yet, can you being born in monkey clan, be so
-  angry?
-- *kAryam karuNam AryENa* – Leave aside their puNya (virtues) and pApa
-  (sins); see their helpless state now. See how frightened they are
-  thinking “what are we going to suffer in hanuman’s hands?”. They have
-  no other saviour. We should now show compassion!
-- *AryENa* – Why am I placed in this difficult situation to teach you
-  all these! \[i.e. You know these already\]
-- *AryENa* – Is it false that you are aindhra vyAkaraNa paNditha \[most
-  scholarly person\]? While you have studied and heard all of these, it
-  is your involvement in SrI rAma’s entourage which made you speak you
-  like this. She implies that, after her departure from there, they have
-  become devoid of compassion.
-- *na kaSchin nAparAdhyathi* – Who does not have faults in this material
-  realm! Can anyone wait for the waves to stop, before bathing in the
-  sea? Is SrI the matchless \[and prideful\] perumAL (SrI rAma)
-  faultless? Am I faultless? Are you faultless?
-  - What is the fault of perumAL? He decided to go to the forest;
-    iLaiyaperumAL (lakshmaNa) followed him like those who engage in
-    madal; I too followed him to be in seclusion with him with great
-    eagerness; \[but\] he remained separated from me for ten months;
-    even if he did not come, he could have sent his arrow towards lankA
-    \[to destroy it\]; the fault lies in him to be able to remain
-    separated for such a long period.
-  - My fault lies in speaking like this to you, instead of remaining
-    totally at his disposal.
-  - Your fault – When you try to punish those servants who simply obeyed
-    the orders of their master, you should be punished first for
-    following divine orders of perumAL, before punishing these rAkshasis
-    who obeyed the orders of rAvaNa; so, you too are at fault! I thought
-    that when perumAL remains steadfast to punish someone, I am there to
-    pacify him; when I am forced to follow him, you \[in the position of
-    an AchArya\] are there to pacify \[both of us\]. But even if you act
-    like this, who will save those who committed mistakes?
+- *pApAnAm vA* –  This is pirAtti‘s abhaya pradhAnam \[Just as SrI rama offers protection to those who surrender unto him, sIthAp pirAtti also does the same\]. thiruvadi (hanuman) informed the joyful news to pirAtti saying “rAvaNa was killed and perumAL became victorious”. pirAtti being overjoyed, remained speechless with hiccups and sobbing. hanuman asked her “why is your highness not replying me who informed the most joyful news?” as in SrI rAmAyaNam yudhdha kANdam 116.15 “*kimnu chinthayasE dhEvi kim thvam mAm nAbibhAshasE*“. pirAtti said “as I cannot pay you back in a fitting manner \[for the favour you have done\], I remain speechless”. hanuman, thinking “let me request my desire to be fulfilled” said “these rAkshasis (demoniac ladies) are so cruel to have tortured you previously; they should have been killed before rAvaNa; even he is not as bad as they; now they remain humble as a snake which has its hoods contracted. I want to torture them fully. I want to do as said in SrI rAmAyaNam yudhdha kANdam 116.33 ‘*mushti:pANibiSchaiva’*, punching them with my fists, kicking them with my feet, tearing them with my nails, biting them with my teeth and as said in SrI rAmAyaNam yudhdha kANdam 94.22 ‘*chinnam binnam Sarair dhagdham’* (cut, blown away, burnt and destroyed by the arrows of SrI rAma)). I am desiring to punish them as those who commit offences towards bhagavAn and bhagavathas are punished; when I was here previously, since the opportunity was no there, I let them go. If you let me do these, you would have shown me complete gratitude; so kindly give your divine order to do this”. Hearing this she mercifully said “*pApAnAm vA*“.
+- *pApAnAm vA SubhAnAm vA* – sIthAp pirAtti said “Let them be sinners in your view or noble persons in my view, that \[being sinner\] itself will be desirable; as said in SrI rAmAyaNam yudhdha kANdam 18.3 ‘*dhOshO yadhyapi thasya syAth’* (Even if faults are there in him, let them be). Only the one who is dirty deserves to bathe; only when they are sinners, my acceptance is needed for them. If they are already virtuous, would they need your tail \[they would already have the option to hold on to the tail of the cow which will help the virtuous soul to cross over the river of urine, stool, dirt etc after death\]; their pious deeds will help them; only for those who are helpless, our help is required”.
+- *vadhArhANAm* – hanuman asked “Is your highness suggesting to discard the dharma SAsthram (the portion of SAsthram which highlights our conduct) which suggests that the offenders should be punished and others should be let off?”, and pirAtti responded “Are you suggesting the viSEsha SAsthram (special case) which suggests that those who are surrendered must be protected?”. She further asked “Are the words spoken by SrI rAma’s on the seashore saying in SrI rAmAyaNam yudhdha kANdam 8.3 ‘*nathyajEyam*‘ (I will not abandon even if he has faults) to SrI vibhIshaNAzhwAn who surrendered, like the noise of the sea \[i.e incohesive and insignificant\]”.
+- *plavangama* – Since hanuman was still not convinced, she says “hari! hari!” (hari means monkey). She is saying plavangama to indicate hanuman having the nature of monkey’s mind which keeps changing desires. You are not born in the ikshvAku dynasty which consults with vaSishta et al; you are not born in janaka dynasty which has many yOgis; aren’t you born in the clan of monkeys which jump from branch to branch! She is saying that the greatness of SaraNAgathi is not known for such persons. \[Is calling hanuman as plavangama an insult?\] The same pirAtti who previously called him “vAnarOththama!” (best among monkeys) is now calling him “hari! hari!” and plavangama. Even SrI rAma who is among the great kings and is supremely independent, dare not manifest such anger in front of us; yet, can you being born in monkey clan, be so angry?
+- *kAryam karuNam AryENa* – Leave aside their puNya (virtues) and pApa (sins); see their helpless state now. See how frightened they are thinking “what are we going to suffer in hanuman’s hands?”. They have no other saviour. We should now show compassion!
+- *AryENa* – Why am I placed in this difficult situation to teach you all these! \[i.e. You know these already\]
+- *AryENa* – Is it false that you are aindhra vyAkaraNa paNditha \[most scholarly person\]? While you have studied and heard all of these, it is your involvement in SrI rAma’s entourage which made you speak you like this. She implies that, after her departure from there, they have become devoid of compassion.
+- *na kaSchin nAparAdhyathi* – Who does not have faults in this material realm! Can anyone wait for the waves to stop, before bathing in the sea? Is SrI the matchless \[and prideful\] perumAL (SrI rAma) faultless? Am I faultless? Are you faultless?
+  - What is the fault of perumAL? He decided to go to the forest; iLaiyaperumAL (lakshmaNa) followed him like those who engage in madal; I too followed him to be in seclusion with him with great eagerness; \[but\] he remained separated from me for ten months; even if he did not come, he could have sent his arrow towards lankA \[to destroy it\]; the fault lies in him to be able to remain separated for such a long period.
+  - My fault lies in speaking like this to you, instead of remaining totally at his disposal.
+  - Your fault – When you try to punish those servants who simply obeyed the orders of their master, you should be punished first for following divine orders of perumAL, before punishing these rAkshasis who obeyed the orders of rAvaNa; so, you too are at fault! I thought that when perumAL remains steadfast to punish someone, I am there to pacify him; when I am forced to follow him, you \[in the position of an AchArya\] are there to pacify \[both of us\]. But even if you act like this, who will save those who committed mistakes?
 
 We will see the next pAsuram in the next article.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Tenth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) properly surrenders to [thiruvEngadamudaiyAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) saying “Without any other refuge, I am surrendering unto your divine feet which has purushakAram \[of pirAtti\] and the apt qualities”.
+Tenth pAsuram. AzhwAr properly surrenders to thiruvEngadamudaiyAn saying “Without any other refuge, I am surrendering unto your divine feet which has purushakAram \[of pirAtti\] and the apt qualities”.
 
 *agalagillEn iRaiyum enRu alar mEl mangai uRai mArbA*!  
 *nigaril pugazhAy! ulagam mUnRudaiyAy! ennai ALvAnE!*  
 *nigaril amarar munik kaNangaL virumbum thiruvEngadaththAnE!*  
 *pugal onRillA adiyEn un adik kIzh amarndhu pugundhEnE.*
 
-Oh [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is having the greatly enjoyable, divine chest (due to the eternal presence of lakshmi) which is occupied by lakshmi who is very dear to you due to her adolescent age and who is having softness, enjoyability etc due to being born in the flower and who is saying “I am not ready to separate even for a moment”!  Oh one who is having matchless, great vAthsalyam, having svAmithvam of owning the three types of chEthanas and achEthana which are well known from pramANams, having sauSeelyam which makes you acknowledge/accept me too who has many faults and one who is present in thirumalA with perfect saulabhyam of residing with great desire to be worshipped by matchless amaras who are focussed on service and sages who meditate! I who am an ananyaSaraNan who has no other refuge such as upAyAntharam and other saviours, have surrendered unto your divine feet and have become seated beneath them, with exclusive focus on kainkaryam and no other expectation.
+Oh emperumAn who is having the greatly enjoyable, divine chest (due to the eternal presence of lakshmi) which is occupied by lakshmi who is very dear to you due to her adolescent age and who is having softness, enjoyability etc due to being born in the flower and who is saying “I am not ready to separate even for a moment”!  Oh one who is having matchless, great vAthsalyam, having svAmithvam of owning the three types of chEthanas and achEthana which are well known from pramANams, having sauSeelyam which makes you acknowledge/accept me too who has many faults and one who is present in thirumalA with perfect saulabhyam of residing with great desire to be worshipped by matchless amaras who are focussed on service and sages who meditate! I who am an ananyaSaraNan who has no other refuge such as upAyAntharam and other saviours, have surrendered unto your divine feet and have become seated beneath them, with exclusive focus on kainkaryam and no other expectation.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
@@ -1206,9 +539,7 @@ Oh [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is ha
 निगरिल्‌ अमरर्‌ मुनि क्कणंगळ्‌ विरुंबुं तिरुवेंगडत्ताने!  
 पुगल्‌ ऒन्ऱिल्ला अडियेन् उन्‌ अडिक्कीळ्‌ अमर् न्दु पुगुंदेने
 
-पद्ममु नुंडि जन्मिंचुटचे अति कोमलमैन नी दिव्य पट्ट मनिषि श्रीमहालक्ष्मि नी दिव्य वक्ष स्थलमुलो निवासमै उन्न ओ भगवानुडा! लक्ष्मि  ऒक्क क्षणं कूडा नी वक्ष स्थलमुनि विडिचि उंडनि ओ भगवानुडा! 
-साटिलेनि वत्सल्यं कलवाडा! मूडु रकाल चेतनमुलु, अचेतनमुलकु स्वामित्वं कलवाडा! ऎन्नो लोपालुन्न नन्नु कूडा स्वीकरिंचगल सौशील्यमु उन्नवाडा! साटिलेनि ऋषुलु मरियु अमरुलु गॊप्प कोरिकतो आराधिंचे 
-तिरुमललो परिपूर्ण सौलाभ्यमुतो कॊलुवै उन्नवाडा! उपायांतरमुलु, ए इतर रक्षण लेकुंडा अनन्यशरणुडिगा उन्न नेनु, नी दिव्य पादाल यंदु शरणागति चेसि, केवलमु कैंकार्य संकल्पमुतो वाटि क्रिंद कूर्चुन्नानु.
+पद्ममु नुंडि जन्मिंचुटचे अति कोमलमैन नी दिव्य पट्ट मनिषि श्रीमहालक्ष्मि नी दिव्य वक्ष स्थलमुलो निवासमै उन्न ओ भगवानुडा! लक्ष्मि  ऒक्क क्षणं कूडा नी वक्ष स्थलमुनि विडिचि उंडनि ओ भगवानुडा! साटिलेनि वत्सल्यं कलवाडा! मूडु रकाल चेतनमुलु, अचेतनमुलकु स्वामित्वं कलवाडा! ऎन्नो लोपालुन्न नन्नु कूडा स्वीकरिंचगल सौशील्यमु उन्नवाडा! साटिलेनि ऋषुलु मरियु अमरुलु गॊप्प कोरिकतो आराधिंचे तिरुमललो परिपूर्ण सौलाभ्यमुतो कॊलुवै उन्नवाडा! उपायांतरमुलु, ए इतर रक्षण लेकुंडा अनन्यशरणुडिगा उन्न नेनु, नी दिव्य पादाल यंदु शरणागति चेसि, केवलमु कैंकार्य संकल्पमुतो वाटि क्रिंद कूर्चुन्नानु.
 </details>
 </details>
 </details>

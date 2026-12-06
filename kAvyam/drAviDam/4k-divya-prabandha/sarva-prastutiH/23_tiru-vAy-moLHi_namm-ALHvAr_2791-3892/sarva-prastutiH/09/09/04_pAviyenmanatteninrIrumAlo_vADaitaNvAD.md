@@ -179,25 +179,24 @@ It would be hardly appropriate for an young lady to give vent to expressions of 
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fourth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “Instead of tormenting me by reminding him, they are individually tormenting me like fire”.
+In the fourth pAsuram, parAnguSa nAyaki says “Instead of tormenting me by reminding him, they are individually tormenting me like fire”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -240,60 +239,25 @@ Northerly wind is staying firmly and piercing my heart , me who is having sin; t
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *pAviyEn manaththE ninRu eerumAlO* – The townspeople will place this
-  beautiful form of emperumAn in their hearts and eliminate their sins!
-  It is this form which is meditated upon as SubASrayam (auspiscious
-  abode) and whatever has been desired is attained. \[The same form is
-  tormenting me in separation – this is my sin\]
-- *vAdai …* – Did I just have internal enemies and get to enjoy
-  externally? The way the cool northerly breeze feels like hot northerly
-  wind, is similar to be identified by one’s own son as said in
-  “*SukathAtham*” (vyAsa, the father of Suka). (Isn’t agni the son of
-  vAyu?) The northerly breeze which is normally cool, feels like fire
-  and is tormenting. She says “*thaNvAdai*” (cool northerly breeze)
-  based on the words of her mother; she says “*vevvAdai*” (hot northerly
-  wind) based on her own experience.
-- *mEvu thaN madhiyam vem madhiyamAlO* – As the townspeople would seek
-  moon fearing heat, she also tried to do the same; the moon felt like
-  embodiment of fire; since moon knew emperumAn’s heart, he also behaved
-  differently; purusha sUktham “*chandhramA manasO jAtha:*” (moon takes
-  birth from bhagavAn’s mind). As moon knew that krishNa’s heart is hard
-  as a stone, it became hot.
-- *men malarp paLLi* – As everything outside became harmful, she became
-  frightened and went to her mattress; that was a mattress made for a
-  couple. The mattress made of tender flowers is now tormenting her. She
-  thought that the northerly breeze and the moon are better. The
-  mattress which was used by couple, can be hurtful when used by a
-  single person.
-- *thUvi …* – The flower, which is my femininity, which was extracted of
-  all the essence by emperumAn, the beetle, which has periya thiruvadi
-  as vehicle, was tormented in this manner. As the mattress became
-  hurtful, she went outside; her femininity which is natural for her,
-  became broken. He destroyed her femininity by arriving atop the
-  beautiful periya thiruvadi who is having attractive wings. One who
-  rides garuda is the supreme lord. She is saying “idhu” (this) – since
-  the manner in which she lost her femininity is beyond words.
-- *Aviyin param alla vagaigaLAlO* – Saying that when he united, his
-  interactions were beyond her capability to handle; or saying that the
-  eagerness of the harmful entities is beyond the ability of the AthmA
-  to handle.
-- *yAm udai nenjamum thuNai anRAlO* – When the external factors become
-  harmful, one can sustain if the heart is present, by sharing the grief
-  with the heart; even my heart is not being a companion now.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pAviyEn manaththE ninRu eerumAlO* – The townspeople will place this beautiful form of emperumAn in their hearts and eliminate their sins! It is this form which is meditated upon as SubASrayam (auspiscious abode) and whatever has been desired is attained. \[The same form is tormenting me in separation – this is my sin\]
+- *vAdai …* – Did I just have internal enemies and get to enjoy externally? The way the cool northerly breeze feels like hot northerly wind, is similar to be identified by one’s own son as said in “*SukathAtham*” (vyAsa, the father of Suka). (Isn’t agni the son of vAyu?) The northerly breeze which is normally cool, feels like fire and is tormenting. She says “*thaNvAdai*” (cool northerly breeze) based on the words of her mother; she says “*vevvAdai*” (hot northerly wind) based on her own experience.
+- *mEvu thaN madhiyam vem madhiyamAlO* – As the townspeople would seek moon fearing heat, she also tried to do the same; the moon felt like embodiment of fire; since moon knew emperumAn’s heart, he also behaved differently; purusha sUktham “*chandhramA manasO jAtha:*” (moon takes birth from bhagavAn’s mind). As moon knew that krishNa’s heart is hard as a stone, it became hot.
+- *men malarp paLLi* – As everything outside became harmful, she became frightened and went to her mattress; that was a mattress made for a couple. The mattress made of tender flowers is now tormenting her. She thought that the northerly breeze and the moon are better. The mattress which was used by couple, can be hurtful when used by a single person.
+- *thUvi …* – The flower, which is my femininity, which was extracted of all the essence by emperumAn, the beetle, which has periya thiruvadi as vehicle, was tormented in this manner. As the mattress became hurtful, she went outside; her femininity which is natural for her, became broken. He destroyed her femininity by arriving atop the beautiful periya thiruvadi who is having attractive wings. One who rides garuda is the supreme lord. She is saying “idhu” (this) – since the manner in which she lost her femininity is beyond words.
+- *Aviyin param alla vagaigaLAlO* – Saying that when he united, his interactions were beyond her capability to handle; or saying that the eagerness of the harmful entities is beyond the ability of the AthmA to handle.
+- *yAm udai nenjamum thuNai anRAlO* – When the external factors become harmful, one can sustain if the heart is present, by sharing the grief with the heart; even my heart is not being a companion now.
 </details>
 </details>
 </details>

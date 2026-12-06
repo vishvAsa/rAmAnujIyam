@@ -168,25 +168,24 @@ The female Krauñca (Aṉṟil) birds, flirting with their males, present a pict
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the third pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) is again praying to the female curlews saying “don’t torment me who is already suffering greatly”.
+In the third pAsuram, parAnguSa nAyaki is again praying to the female curlews saying “don’t torment me who is already suffering greatly”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -220,50 +219,28 @@ Oh female curlews! My life is in the hands of gOvindha, who is having simplicity
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *avan kaiyadhE enadhu Aruyir* – My life is in his hands. For a couple,
-  isn’t it natural to have their lives in each other? Can you not
-  understand this?
-- *anRil pEdaigAL* – Should you who understand the joy of union, not
-  understand the pain of separation?
-- *evan solli* – Saying something. It appears that her mouth will burn
-  if she repeats the words of the female curlews.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *avan kaiyadhE enadhu Aruyir* – My life is in his hands. For a couple, isn’t it natural to have their lives in each other? Can you not understand this?
+- *anRil pEdaigAL* – Should you who understand the joy of union, not understand the pain of separation?
+- *evan solli* – Saying something. It appears that her mouth will burn if she repeats the words of the female curlews.
 - *nIr kudaindhu* – Immersing in each other.
 - *Adudhir* – You are interacting and enjoying.
-- *pudai sUzhavE* – You are moving around in my surroundings. Just as
-  those who try to capture a kingdom will surround the fort. Can I
-  escape this by closing my ears or eyes! She feels that this is similar
-  to perumAL (SrI rAma) and his army surrounding lankA to destroy it. 
-  Oh I am a sinner! There is nothing available in me for your
-  enthusiasm.
-- *thavam seydhillA* – I am not fortunate since I don’t have my life
-  here to favour you. piLLAn would explain “I am not fortunate like him
-  to be undisturbed in separation”.
-- *uyir ingu uNdO* – She is saying “is it here!” and showing her heart,
-  just as someone will show the light to a murderer.
+- *pudai sUzhavE* – You are moving around in my surroundings. Just as those who try to capture a kingdom will surround the fort. Can I escape this by closing my ears or eyes! She feels that this is similar to perumAL (SrI rAma) and his army surrounding lankA to destroy it. Oh I am a sinner! There is nothing available in me for your enthusiasm.
+- *thavam seydhillA* – I am not fortunate since I don’t have my life here to favour you. piLLAn would explain “I am not fortunate like him to be undisturbed in separation”.
+- *uyir ingu uNdO* – She is saying “is it here!” and showing her heart, just as someone will show the light to a murderer.
 - *evan solli niRRum* – What can I say to sustain myself?
-- *num …* – While surviving in separation, after hearing the sounds of
-  all of you who are immersed in union, will I able to survive that
-  sound! Would your sound, not finish off those who hear it! Are you
-  calling out, after closing your ears? \[Are you not hearing your own
-  voice?\] SrI rAmAyaNam kishkindhA kANdam 80.10 “*nisvanam
-  chakravAgAnAm niSamya sahachAriNAm \| puNdarIka viSAlAkshI katham EshA
-  bhavishyathi \|\|*” (perumAL said – How will sIthAp pirAtti, the one
-  with a huge lotus like eyes, feel after hearing the sweet sounds of
-  female chakravAka birds with their spouses?)
+- *num …* – While surviving in separation, after hearing the sounds of all of you who are immersed in union, will I able to survive that sound! Would your sound, not finish off those who hear it! Are you calling out, after closing your ears? \[Are you not hearing your own voice?\] SrI rAmAyaNam kishkindhA kANdam 80.10 “*nisvanam chakravAgAnAm niSamya sahachAriNAm \| puNdarIka viSAlAkshI katham EshA bhavishyathi \|\|*” (perumAL said – How will sIthAp pirAtti, the one with a huge lotus like eyes, feel after hearing the sweet sounds of female chakravAka birds with their spouses?)
 </details>
 </details>
 </details>

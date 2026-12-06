@@ -329,25 +329,24 @@ The Saint Maṇavāḻamāmuni, after throughly analyzing the subject matter of 
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the end – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that this decad will eradicate all the difficulties which are obstacles for bhakthi.
+In the end – AzhwAr says that this decad will eradicate all the difficulties which are obstacles for bhakthi.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains removal of the great disease of samsAram (material life) as the result of this decad.
+Subsequently, AzhwAr explains removal of the great disease of samsAram (material life) as the result of this decad.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-In the end – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that this decad will eradicate the attachment for ulterior benefits which are obstacles for experiencing [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
+In the end – AzhwAr says that this decad will eradicate the attachment for ulterior benefits which are obstacles for experiencing bhagavAn.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Similar to [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Similar to nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -359,7 +358,7 @@ thuzhAy – thuLasi
 mudiyAnai – sarvEsvaran who is having it on his head  
 adaindha – (by all means) rich  
 then – most benevolent  
-kurukUrch chatakOpan – [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s  
+kurukUrch chatakOpan – nammAzhwAr‘s  
 midaindha – closely knit  
 sol – words  
 thodai – having poetic meter  
@@ -371,109 +370,53 @@ Oduvikkum – will make them leave instantaneously
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s divine head is decorated with closely placed thuLasi leaves that are filled with honey in which beetles are submerged while drinking it. The most benevolent [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who is from [AzhwArthirunagari](http://azhwarthirunagari.koyil.org/)  glorified such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in this decad which is among the thousand pAsurams of thiruvAimozhi which are compiled with beautiful words and poetic meter. Such decad will eradicate the great disease of samsAram after breaking it into pieces.
+emperumAn‘s divine head is decorated with closely placed thuLasi leaves that are filled with honey in which beetles are submerged while drinking it. The most benevolent nammAzhwAr who is from AzhwArthirunagari  glorified such emperumAn in this decad which is among the thousand pAsurams of thiruvAimozhi which are compiled with beautiful words and poetic meter. Such decad will eradicate the great disease of samsAram after breaking it into pieces.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *kudaindhu vaNduNNum thuzhAy mudiyAnai* –
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  is wearing divine crown which is decorated with thuLasi garland – the
-  beetles which entered the garland seeking honey (like delving into an
-  ocean), happily consumed the honey and even after all the honey was
-  extracted, stay there not wishing to leave. Such
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
-  glorified here.
-- *adaindha thenkurukUrch chatakOpan* – Just like those beetles were
-  unable to back out of the honey in thuLasi leaves,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is unable to
-  withdraw from enjoying
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
-  Such AzhwAr mercifully compiled this decad.
-- *midaindha sol thodai Ayiraththu ippaththu* – Though the pAsurams are
-  an outpouring of overflowing emotions of
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), the words
-  too want to participate in the service and request AzhwAr to use them
-  in his pAsurams.  For those who can recite this decad among the
-  thousand pAsurams, their sins which make them think aiswaryam (wealth
-  – worldly pleasures), kaivalyam (self-enjoyment) as the goal, will
-  scoot.
-- *nOygaLai udaindhu Oduvikkum* – Even while (the effect of) those sins
-  leave him – they won’t leave as a whole. They will be broken into
-  pieces and driven out as explained in periya thirumozhi 8.10.7
-  “*vaLLalE! un thamarkku enRum naman thamar kaLLar pOl*” (Oh most
-  benevolent! for your devotees, yama dharmarAja’s assistants are like
-  totally unwanted \[they won’t even approach them\]).
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kudaindhu vaNduNNum thuzhAy mudiyAnai* – emperumAn who is wearing divine crown which is decorated with thuLasi garland – the beetles which entered the garland seeking honey (like delving into an ocean), happily consumed the honey and even after all the honey was extracted, stay there not wishing to leave. Such emperumAn is glorified here.
+- *adaindha thenkurukUrch chatakOpan* – Just like those beetles were unable to back out of the honey in thuLasi leaves, AzhwAr is unable to withdraw from enjoying bhagavAn. Such AzhwAr mercifully compiled this decad.
+- *midaindha sol thodai Ayiraththu ippaththu* – Though the pAsurams are an outpouring of overflowing emotions of AzhwAr, the words too want to participate in the service and request AzhwAr to use them in his pAsurams.  For those who can recite this decad among the thousand pAsurams, their sins which make them think aiswaryam (wealth – worldly pleasures), kaivalyam (self-enjoyment) as the goal, will scoot.
+- *nOygaLai udaindhu Oduvikkum* – Even while (the effect of) those sins leave him – they won’t leave as a whole. They will be broken into pieces and driven out as explained in periya thirumozhi 8.10.7 “*vaLLalE! un thamarkku enRum naman thamar kaLLar pOl*” (Oh most benevolent! for your devotees, yama dharmarAja’s assistants are like totally unwanted \[they won’t even approach them\]).
 
 Final summary from nampiLLai:
 
-- In the first pAsuram,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) censured the
-  kEvalar \[those desiring for self-enjoyment\].
-- In the second pAsuram,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explained
-  the attitude of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  towards those who are fully existing for him.
-- In the third pAsuram, when asked “Of these two categories, which one
-  do you belong to?”,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replied “I
-  just enjoyed you and my obstacles got removed”.
-- In the fourth pAsuram,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) asked “What
-  reason can I give to leave
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  transformed me like this?”.
-- In the fifth pAsuram,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) said “when
-  the gOpis of AyarpAdi
-  leave [krishNa](http://acharyas.koyil.org/index.php/sriman-narayanan/),
-  I will leave him”.
-- In the sixth pAsuram, when asked “What if he leaves?”,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replied “I
-  will not allow that”.
-- In the seventh pAsuram, when asked “What if you leave him?”,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replied “He
-  will not let me leave him”.
-- In the eighth pAsuram, when asked “did he not let you be separated
-  from him in samsAram until now?”,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replied “now
-  that I have approached him with nappinnai pirAtti’s \[nILA dhEvi’s\]
-  recommendation, even he himself cannot leave me”.
-- In the ninth pAsuram,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) said “why
-  does this question \[of leaving him\] even arise? Once we have mixed
-  together, it will be impossible to separate us”.
-- In the tenth pAsuram,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) said “I will
-  eternally enjoy the auspicious qualities and will not become tired”.
+- In the first pAsuram, AzhwAr censured the kEvalar \[those desiring for self-enjoyment\].
+- In the second pAsuram, AzhwAr explained the attitude of emperumAn towards those who are fully existing for him.
+- In the third pAsuram, when asked “Of these two categories, which one do you belong to?”, AzhwAr replied “I just enjoyed you and my obstacles got removed”.
+- In the fourth pAsuram, AzhwAr asked “What reason can I give to leave emperumAn who transformed me like this?”.
+- In the fifth pAsuram, AzhwAr said “when the gOpis of AyarpAdi leave krishNa, I will leave him”.
+- In the sixth pAsuram, when asked “What if he leaves?”, AzhwAr replied “I will not allow that”.
+- In the seventh pAsuram, when asked “What if you leave him?”, AzhwAr replied “He will not let me leave him”.
+- In the eighth pAsuram, when asked “did he not let you be separated from him in samsAram until now?”, AzhwAr replied “now that I have approached him with nappinnai pirAtti’s \[nILA dhEvi’s\] recommendation, even he himself cannot leave me”.
+- In the ninth pAsuram, AzhwAr said “why does this question \[of leaving him\] even arise? Once we have mixed together, it will be impossible to separate us”.
+- In the tenth pAsuram, AzhwAr said “I will eternally enjoy the auspicious qualities and will not become tired”.
 - Finally, he explains the result for those who practices this decad.
 
 Thus ends the English translation for thiruvAimozhi 1st centum 7th decad.
 
-[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thiruvadigaLE charaNam  
-[emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) thiruvadigaLE charaNam  
-[piLLAn](http://acharyas.koyil.org/index.php/pillan/) thiruvadigaLE charaNam  
-[nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) thiruvadigaLE charaNam  
-[nampiLLai](http://acharyas.koyil.org/index.php/nampillai/) thiruvadigaLE charaNam  
-[vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/) thiruvadigaLE charaNam  
-[periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/) thiruvadigaLE charaNam  
-[vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/) thiruvadigaLE charaNam  
-[jIyar](http://acharyas.koyil.org/index.php/mamunigal/) thiruvadigaLE charaNam
+AzhwAr thiruvadigaLE charaNam  
+emperumAnAr thiruvadigaLE charaNam  
+piLLAn thiruvadigaLE charaNam  
+nanjIyar thiruvadigaLE charaNam  
+nampiLLai thiruvadigaLE charaNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE charaNam  
+periyavAchchAn piLLai thiruvadigaLE charaNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE charaNam  
+jIyar thiruvadigaLE charaNam
 </details>
 </details>
 </details>

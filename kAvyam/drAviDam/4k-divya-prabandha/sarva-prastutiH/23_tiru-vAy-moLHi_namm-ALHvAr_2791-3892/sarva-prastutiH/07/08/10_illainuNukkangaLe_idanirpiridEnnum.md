@@ -169,25 +169,24 @@ Both in the unmanifest (subtle) state and the manifest (gross) state, the Lord i
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the tenth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is meditating upon [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) being known through vEdham only, being the cause and having the subtle chEthana (sentient) and achEthana (insentient) entities as his wealth.
+In the tenth pAsuram, AzhwAr is meditating upon emperumAn being known through vEdham only, being the cause and having the subtle chEthana (sentient) and achEthana (insentient) entities as his wealth.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -230,48 +229,22 @@ To say that there is nothing subtler than these \[achith and chith in subtle sta
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *illai nuNukkam …* – That there is no subtler entity than these. That
-  is, chEthanas (sentient) and achEthanas (insentient) entities, which
-  are not having any name and form on their own and are indicated only
-  by brahmam’s name and form, which are in causal form, are at your
-  disposal.
-- *thollai nannUlil sonna* – thaiththirIya upanishath \[which is part of
-  ancient vEdha SAsthram\] said “*sadhEva sOmya idham agra AsIth*” (dear
-  child! there was only sath in the beginning \[during *srushti*,
-  creation\]). Thus, his being the cause of jagath (universe) is
-  explained.
-- *allith thuzhAy …* – bhagavAn being with nithya vibhUthi
-  (paramapadham) is explained. Having divine chest which is decorated
-  with thiruththuzhAy garland which has flowers in them; oh one who
-  manifests such permanent presence in paramapadham, to me!
-- *valladhOr …* – This is explained in two ways. When an AthmA talks
-  about bhagavAn with all his capability, that will still mean that only
-  a few aspects of yours are spoken, since you cannot be defined in a
-  certain way; at that time, would that \[explained by the AthmA\] be
-  your nature? AzhwAr says that it is not so \[not limited to the
-  AthmA’s understanding/explanation\]. Another explanation – those who
-  are friendly \[affectionate\] towards you, though they may not be
-  intelligent, if they say something about
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
-  instead of thinking “I cannot be comprehended and spoken about by
-  nithyasUris amidst whom I reside in SrIvaikuNtam. How can a very lowly
-  bound soul in samsAram speak about me as if he knows me well?” and
-  becoming angry, emperumAn would \[mercifully\] think that whatever
-  that AthmA spoke about, is his nature.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *illai nuNukkam …* – That there is no subtler entity than these. That is, chEthanas (sentient) and achEthanas (insentient) entities, which are not having any name and form on their own and are indicated only by brahmam’s name and form, which are in causal form, are at your disposal.
+- *thollai nannUlil sonna* – thaiththirIya upanishath \[which is part of ancient vEdha SAsthram\] said “*sadhEva sOmya idham agra AsIth*” (dear child! there was only sath in the beginning \[during *srushti*, creation\]). Thus, his being the cause of jagath (universe) is explained.
+- *allith thuzhAy …* – bhagavAn being with nithya vibhUthi (paramapadham) is explained. Having divine chest which is decorated with thiruththuzhAy garland which has flowers in them; oh one who manifests such permanent presence in paramapadham, to me!
+- *valladhOr …* – This is explained in two ways. When an AthmA talks about bhagavAn with all his capability, that will still mean that only a few aspects of yours are spoken, since you cannot be defined in a certain way; at that time, would that \[explained by the AthmA\] be your nature? AzhwAr says that it is not so \[not limited to the AthmA’s understanding/explanation\]. Another explanation – those who are friendly \[affectionate\] towards you, though they may not be intelligent, if they say something about emperumAn, instead of thinking “I cannot be comprehended and spoken about by nithyasUris amidst whom I reside in SrIvaikuNtam. How can a very lowly bound soul in samsAram speak about me as if he knows me well?” and becoming angry, emperumAn would \[mercifully\] think that whatever that AthmA spoke about, is his nature.
 </details>
 </details>
 </details>

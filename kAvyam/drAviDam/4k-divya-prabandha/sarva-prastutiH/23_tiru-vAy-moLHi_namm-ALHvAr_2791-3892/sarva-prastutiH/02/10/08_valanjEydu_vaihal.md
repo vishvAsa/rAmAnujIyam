@@ -196,25 +196,24 @@ Even as the citizens of Ayodhyā followed Śrī Rāma when he went into exile, t
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the eighth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “It is proper to go to thirumalai and circumambulate the divine hill forever”.
+In the eighth pAsuram – AzhwAr says “It is proper to go to thirumalai and circumambulate the divine hill forever”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) say “It is natural fit for the AthmA to eternally act favourably in thirumalai which is the abode of krishNa who is favourable towards his devotees”.
+Subsequently, AzhwAr say “It is natural fit for the AthmA to eternally act favourably in thirumalai which is the abode of krishNa who is favourable towards his devotees”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -242,90 +241,41 @@ vazhakku – proper
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-thirumalai is the abode of the temple of amazing lord krishNa who does favourable aspect of being dependent on the devotees; such thirumalai is favourably served by nithyasUris, the residents of paramapadham. It is proper for the AthmA to acquire strength (for the senses) and engage in favourable acts such as circumambulation etc towards thirumalai and be together forever \[with [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\] instead of wasting such strength on worldly matters.
+thirumalai is the abode of the temple of amazing lord krishNa who does favourable aspect of being dependent on the devotees; such thirumalai is favourably served by nithyasUris, the residents of paramapadham. It is proper for the AthmA to acquire strength (for the senses) and engage in favourable acts such as circumambulation etc towards thirumalai and be together forever \[with emperumAn\] instead of wasting such strength on worldly matters.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *valam seydhu …* – Instead of going astray by engaging in worldly
-  matters, one should acquire strength and approach
-  [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  using the humanly body that was bestowed by him.
-- *valam seyyum* … – Just as in chithrakUtam,  where SrI rAma walked
-  around holding sIthA pirAtti’s hands, this is the abode, where azhagar
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  walks around with pirAtti holding her hands affectionately \[mA +
-  yavan – mA means [SrI
-  mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/)\].
-  Second explanation – as said in yajur vEdham kAtakam 7.5.36 “*ya
-  AthmadhA baladhA:*” (sarvESvara who gives himself to them to enjoy and
-  who removes the hurdles to enjoy him as well), the abode of amazing
-  kaNNan
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  gives himself to their (his devotees) joy and also gives the ability
-  for them to enjoy him.
-- *valam seyyum vAnOr mAlirunjOlai* –
-  Earlier, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
-  said in [thiruvAimozhi
-  1.8.3](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-8-3-kannavan/)
-  “*viNNOr veRpan*” (one who has the thirumalai (thiruvEnkatam) which is
-  worshippable by nithyasUris); here he says “*vAnOr mAlirunjOlai*”
-  which has similar meaning. Why are the nithyasUris attached to these
-  two dhivya dhESams specifically, while there are so many? Just like a
-  suckling toddler will focus only on the mother’s bosom while there are
-  so many organs in her body,  nithyasUris (who are children of
-  bhagavAn) are focussed on these two dhivya dhESams which are explained
-  as bosoms in periya thirumadal “*thennan uyar poruppum dheyva vada
-  malaiyum*” (the two divine hills – thirumAlirunjOlai in the south and
-  thirumalai in the north of thamizhnAdu); so, these two hills exist for
-  the nithyasUris exclusively.
-- *vAnOr mAlirunjOlai* – Just like lakhmaNa, bharatha et al followed SrI
-  rAma when he went to the forest, when
-  [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  goes to reside in thirumAlirunjOlai, the nithyasUris too followed him.
-- *valam seydhu* – We too engage in favourable acts along with them
-  (nithyasUris).
-  [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) mercifully
-  explained “piLLai thirunaRaiyUr araiyar and
-  [bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/) were
-  circumambulating periya kOyil (SrIrangam temple); I was following
-  them; when others were circumambulating at the speed of a wild horse,
-  these two were fully enjoying the divine gOpurams, divine buildings
-  etc and were slowly moving” \[It is highlighted that one should go
-  around the temple meditating upon
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
-  [AzhwArs](http://acharyas.koyil.org/index.php/azhwars/) and
-  [AchAryas](http://acharyas.koyil.org/index.php/full-list) while seeing
-  the wonderful sannidhis, sculptures etc. instead of just
-  running/walking around quickly/mechanically\].
-- *nALum maruvudhal vazhakkE* – if we too follow the acts of
-  nithyasUris, there is no deviation for us. This is the proper method.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *valam seydhu …* – Instead of going astray by engaging in worldly matters, one should acquire strength and approach sarvESvaran using the humanly body that was bestowed by him.
+- *valam seyyum* … – Just as in chithrakUtam,  where SrI rAma walked around holding sIthA pirAtti’s hands, this is the abode, where azhagar emperumAn walks around with pirAtti holding her hands affectionately \[mA + yavan – mA means SrI mahAlakshmi\]. Second explanation – as said in yajur vEdham kAtakam 7.5.36 “*ya AthmadhA baladhA:*” (sarvESvara who gives himself to them to enjoy and who removes the hurdles to enjoy him as well), the abode of amazing kaNNan emperumAn who gives himself to their (his devotees) joy and also gives the ability for them to enjoy him.
+- *valam seyyum vAnOr mAlirunjOlai* – Earlier, AzhwAr said in thiruvAimozhi 1.8.3 “*viNNOr veRpan*” (one who has the thirumalai (thiruvEnkatam) which is worshippable by nithyasUris); here he says “*vAnOr mAlirunjOlai*” which has similar meaning. Why are the nithyasUris attached to these two dhivya dhESams specifically, while there are so many? Just like a suckling toddler will focus only on the mother’s bosom while there are so many organs in her body,  nithyasUris (who are children of bhagavAn) are focussed on these two dhivya dhESams which are explained as bosoms in periya thirumadal “*thennan uyar poruppum dheyva vada malaiyum*” (the two divine hills – thirumAlirunjOlai in the south and thirumalai in the north of thamizhnAdu); so, these two hills exist for the nithyasUris exclusively.
+- *vAnOr mAlirunjOlai* – Just like lakhmaNa, bharatha et al followed SrI rAma when he went to the forest, when sarvESvaran goes to reside in thirumAlirunjOlai, the nithyasUris too followed him.
+- *valam seydhu* – We too engage in favourable acts along with them (nithyasUris). nanjIyar mercifully explained “piLLai thirunaRaiyUr araiyar and bhattar were circumambulating periya kOyil (SrIrangam temple); I was following them; when others were circumambulating at the speed of a wild horse, these two were fully enjoying the divine gOpurams, divine buildings etc and were slowly moving” \[It is highlighted that one should go around the temple meditating upon emperumAn, AzhwArs and AchAryas while seeing the wonderful sannidhis, sculptures etc. instead of just running/walking around quickly/mechanically\].
+- *nALum maruvudhal vazhakkE* – if we too follow the acts of nithyasUris, there is no deviation for us. This is the proper method.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Eighth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) say “It is natural fit for the AthmA to eternally act favourably in thirumalai which is the abode of krishNa who is favourable towards his devotees”.
+Eighth pAsuram. AzhwAr say “It is natural fit for the AthmA to eternally act favourably in thirumalai which is the abode of krishNa who is favourable towards his devotees”.
 
 *valam seydhu vaigal valam kazhiyAdhE*  
 *valam seyyum Aya mAyavan kOyil*  
 *valam seyyum vAnOr mAlirunjOlai*  
 *valam seydhu nALum maruvudhal vazhakkE*
 
-thirumalai is the abode of the temple of amazing lord krishNa who does favourable aspect of being dependent on the devotees; such thirumalai is favourably served by nithyasUris, the residents of paramapadham. It is proper for the AthmA to acquire strength (for the senses) and engage in favourable acts such as circumambulation etc towards thirumalai and be together forever \[with [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\] instead of wasting such strength on worldly matters.
+thirumalai is the abode of the temple of amazing lord krishNa who does favourable aspect of being dependent on the devotees; such thirumalai is favourably served by nithyasUris, the residents of paramapadham. It is proper for the AthmA to acquire strength (for the senses) and engage in favourable acts such as circumambulation etc towards thirumalai and be together forever \[with emperumAn\] instead of wasting such strength on worldly matters.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>

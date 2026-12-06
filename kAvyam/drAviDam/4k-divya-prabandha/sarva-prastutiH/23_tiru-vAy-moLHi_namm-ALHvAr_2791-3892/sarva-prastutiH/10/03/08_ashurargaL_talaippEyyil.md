@@ -192,25 +192,24 @@ Then Kṛṣṇa retorted that it was not merely a matter of His tending the cow
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the eighth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “I fear thinking ‘what may happen to you when you go to tend the cows?’ I am also unable to be separated from you; hence, you attract those who are dear to you and remain along with them in my sight and roam around here”.
+In the eighth pAsuram, parAnguSa nAyaki says “I fear thinking ‘what may happen to you when you go to tend the cows?’ I am also unable to be separated from you; hence, you attract those who are dear to you and remain along with them in my sight and roam around here”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -261,71 +260,43 @@ My AthmA will be immersed and be anguished thinking “whatever unexpected diffi
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *asurargaL …* – She is saying “Even if you return victorious, I will
-  be dead before that; don’t you need me?”
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *asurargaL …* – She is saying “Even if you return victorious, I will be dead before that; don’t you need me?”
 - *Azhum* – Will immerse.
 
 When asked “What shall I do now?” she says,
 
-- *An pin pOgEl* – Don’t go behind the cows; please follow me. Can
-  someone say “I am going to perform sandhyAvandhanam” when the beloved
-  girl is with him? Should one perform one’s duties abandoning one’s own
-  people?
+- *An pin pOgEl* – Don’t go behind the cows; please follow me. Can someone say “I am going to perform sandhyAvandhanam” when the beloved girl is with him? Should one perform one’s duties abandoning one’s own people?
 
 When asked “How can I avoid my duty which is prescribed for my jAthi (birth)? Should you not be patiently waiting?” she says “Did you unite with me in such a manner that I can remain patient?”
 
 - kasigaiyum – love
 - *vEtkaiyum* – great affection to unite with you further
 - *kalaviyum* – union
-- *kasigai …* – Your love, your great affection which you show while you
-  are near as if being far away, and the union which makes my head feel
-  dizzy, will all hurt my heart once you leave.
+- *kasigai …* – Your love, your great affection which you show while you are near as if being far away, and the union which makes my head feel dizzy, will all hurt my heart once you leave.
 
 When asked “What needs to be done?” she say,
 
-- *en kaikazhiyEl* – You should not leave my embrace. Should you perform
-  your duties at the cost of my life?
+- *en kaikazhiyEl* – You should not leave my embrace. Should you perform your duties at the cost of my life?
 
 He asked “How can I avoid going? Are there not others who are dear to me outside? Should I not interact with them?” to hear how she responds to that. She says “Do we have any such restrictions? Don’t we only expect that you don’t leave us? You can enjoy with your beloved ones in my presence”. When asked “Who will bring them here?” she says,
 
-- *vasi sey un thAmaraik kaNNum* – When you have your eyes which are
-  hailed as in [thiruvAimozhi
-  9.9.9](https://divyaprabandham.koyil.org/index.php/2019/09/thiruvaimozhi-9-9-9-udhum-aththinguzharke/)
-  “*thUdhu sey kaNgaL*” (eyes which act as messengers), do you need any
-  other help? The eyes which change the anger in the hearts of those who
-  say “we won’t be with him”, the mouth which reveals the intent of the
-  eyes, the hands which will accept those who become flattened by such
-  sight and smile, being unable to look at you straight and the divine
-  yellow clothes which hold up those who are won over by the touch,
-  without letting them fall. It is said in SrI bhAgavatham 10.32.2
-  “*pIthAmbaradharas sragvI*” (beautifully worn clothes and garland).
-- *kAtti* – Do you need any one else to help you to bring them to you?
-  Can you not let your upper cloth slip and show your divine form to
-  attract them?
-- *osi sey …* – Already very slender waist which will snap when touched
-  by others. Further, it has become weak due to the union – those who
-  have such slender waist.
-- *iLa Aychchiyar* – Those who are matchingly youthful for you. There
-  are many who can engage you with their beauty and youth! While you
-  remain here, there are many who can engage you with their youth.
-- *nI ugakkum nallavar* – Even when there is beauty, there is no use;
-  unlike us, one should also be dear to you. You can remain in my
-  presence and roam around with those distinguished girls who are dear
-  to you.
+- *vasi sey un thAmaraik kaNNum* – When you have your eyes which are hailed as in thiruvAimozhi 9.9.9 “*thUdhu sey kaNgaL*” (eyes which act as messengers), do you need any other help? The eyes which change the anger in the hearts of those who say “we won’t be with him”, the mouth which reveals the intent of the eyes, the hands which will accept those who become flattened by such sight and smile, being unable to look at you straight and the divine yellow clothes which hold up those who are won over by the touch, without letting them fall. It is said in SrI bhAgavatham 10.32.2 “*pIthAmbaradharas sragvI*” (beautifully worn clothes and garland).
+- *kAtti* – Do you need any one else to help you to bring them to you? Can you not let your upper cloth slip and show your divine form to attract them?
+- *osi sey …* – Already very slender waist which will snap when touched by others. Further, it has become weak due to the union – those who have such slender waist.
+- *iLa Aychchiyar* – Those who are matchingly youthful for you. There are many who can engage you with their beauty and youth! While you remain here, there are many who can engage you with their youth.
+- *nI ugakkum nallavar* – Even when there is beauty, there is no use; unlike us, one should also be dear to you. You can remain in my presence and roam around with those distinguished girls who are dear to you.
 </details>
 </details>
 </details>

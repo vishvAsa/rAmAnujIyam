@@ -72,53 +72,42 @@ It deserves to be noted that, enlightened by the Lord about the soul’s grandeu
 
 <details><summary>तोताद्रि-सारथिः (en)</summary>
 
-**Highlights from **[thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)**‘s introduction**
+**Highlights from **thirukkurukaippirAn piLLAn**‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+See nampiLLai’s introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+See nampiLLai’s introduction.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-In the ninth decad,  previously [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) acquired clarity in his mind as in “For [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who has qualities such as saundharya (beauty), Seela (simplicity) etc, the pure [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) is subservient as prakAra (form)” and set out to explain the thadhEka rakshyathva (being protected by [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) only) and thadhEka bhOgyathva (being enjoyed by bhagavAn only) of that AthmA, the servitor and highlighted the following aspects:
+In the ninth decad,  previously AzhwAr acquired clarity in his mind as in “For sarvESvaran who has qualities such as saundharya (beauty), Seela (simplicity) etc, the pure AthmA is subservient as prakAra (form)” and set out to explain the thadhEka rakshyathva (being protected by bhagavAn only) and thadhEka bhOgyathva (being enjoyed by bhagavAn only) of that AthmA, the servitor and highlighted the following aspects:
 
 1.  the lord’s physical beauty 2.  his beauty with the ornaments he is wearing 3.  his ability to eliminate the unfavourable aspects 4.  his great qualities 5.  his being with unlimited wealth/opulence 6.  his great magnanimity 7.  his great love \[towards his devotees\] 8.  his being the target of worship in all rituals 9.  his being revealed in all sections of vEdham 10. his amazing nature
 
-[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) became immersed in the experience of [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is residing in \[kuttanAttuth\] thiruppuliyUr with these aspects and became blissful which reflected on his form; observing that, the well-wishers of AzhwAr who were in his proximity became inquisitive about the glow in AzhwAr’s form and AzhwAr’s very dear well-wisher explains them the situation; AzhwAr mercifully explains this scenario through the example of parAnguSa nAyaki who naturally united with the thiruppuliyUr nAyanAr (lord of thiruppuliyUr) and as a result had physical changes in her form; a close friend of parAnguSa nAyaki observed that and understood that there has been a union between [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and her; without realising this, her relatives assumed that she has attained the proper age to get married; parAnguSa nAyaki’s friend understands that this is undesirable for parAnguSa nAyaki based on her speech and physical changes, and decides to stop those efforts by her relatives; she tells them “parAnguSa nAyaki is constantly speaking about the qualities and names of thiruppuliyUr nAyanAr; she has some emotional bonding with him; he is – a person with matching beauty, well decorated, a valorous man, with great qualities, very opulent, very magnanimous, very loving, with good conduct, must be an expert in vEdham and an amazing person; hence, as she is having unique bodily features which reveal her union with him, she belongs to him”.
+AzhwAr became immersed in the experience of sarvESvaran who is residing in \[kuttanAttuth\] thiruppuliyUr with these aspects and became blissful which reflected on his form; observing that, the well-wishers of AzhwAr who were in his proximity became inquisitive about the glow in AzhwAr’s form and AzhwAr’s very dear well-wisher explains them the situation; AzhwAr mercifully explains this scenario through the example of parAnguSa nAyaki who naturally united with the thiruppuliyUr nAyanAr (lord of thiruppuliyUr) and as a result had physical changes in her form; a close friend of parAnguSa nAyaki observed that and understood that there has been a union between emperumAn and her; without realising this, her relatives assumed that she has attained the proper age to get married; parAnguSa nAyaki’s friend understands that this is undesirable for parAnguSa nAyaki based on her speech and physical changes, and decides to stop those efforts by her relatives; she tells them “parAnguSa nAyaki is constantly speaking about the qualities and names of thiruppuliyUr nAyanAr; she has some emotional bonding with him; he is – a person with matching beauty, well decorated, a valorous man, with great qualities, very opulent, very magnanimous, very loving, with good conduct, must be an expert in vEdham and an amazing person; hence, as she is having unique bodily features which reveal her union with him, she belongs to him”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+**Highlights from nampiLLai‘s introduction**
 
-In the previous decad, in the first two and a half pAsurams, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) enjoyed [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s qualities such as saundharya, Seela etc and in the remaining pAsurams, he enjoyed similarly glorious [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) which is subservient to emperumAn, and became pleased; being pleased with the taste of servitude, out of great joy, AzhwAr gave up his own nature and assumed a feminine nature, and speaks about his own state through anyApadhESam (the emotions of someone else). (kUrathth)AzhwAn explains “only in this decad, AzhwAr speaks about his joy through anyApadhESam”. A close friend of a pirAtti (parAnguSa nAyaki) who naturally united with thiruppuliyUr emperumAn and separated, observed that the pirAtti’s heart was captured by him, and understood that they both have had a union based on pirAtti’s speech and physical signs; without knowing any of these, as said in SrI rAmAyaNam ayOdhyA kANdam 119.36 “*pathi samyOga sulabham vayO dhrushtvA cha mE pithA*” (sIthAp pirAtti says – janaka, my father, drowned in an ocean of sorrow thinking about me, ready to be married \[and yet not finding the right groom for me\]), simply considering to have attained the proper age for marriage, the pirAtti’s father et al announce her svayamvara to invite interested princes to come and marry her, by beating the drums in the town; she (parAnguSa nAyaki’s friend) heard that and went through the same emotions as bharathAzhwAn did when he heard that “you are the king” and thought “if parAnguSa nAyaki hears this, we will lose her since she is of the nature as said in nAchchiyAr thirumozhi 1.5 ‘*mAnidavarkku enRu pEchchup padil vAzhagillEn*‘ (I will not live if anyone links me with any mortal being); so I should act soon; while doing something to avert the situation, if I said ‘she united with thiruppuliyUr nAyanAr’, that will put the blame on my own lethargy in letting it happen; if I don’t explain that, we will lose her; what shall I do now?” and thought “her relatives will ask ‘there are some differences in her body; what is the reason for them?’; I will work along with them to find out the reason and pretend that I found out during such analysis and avert the situation”; she gave good advice saying “from the looks of her, it seems that she had united with thiruppUliyUr nAyanAr; she is constantly reciting his qualities and activities; you try to avoid your efforts”. They responded “this is not dharma (fair)” and continued “but, the thiruppuliyUr nAyanAr whom you speak about should have matching greatness for her; he should have decoration, valour, qualities, opulence, magnanimity and love; he should have the best conduct; he should have true knowledge in vEdhAntham; does he have all of these?” She said “It is not just limited to what you ask for; he is full in all of these aspects; further, even if he does not have any of these aspects, she has become exclusively subservient to him; you avoid your efforts now” to stop them. This comes under a poetic category known as “*maNavilakku*” (stopping a marriage). In thirumanthram \[in nama:\], ananyArha SEshathvam (exclusive subservience) \[towards [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\] is explained after eliminating ones existence for self and others \[other than emperumAn\]; that is explained here. In the previous decad, ananyArha SEshathvam was explained; in this decad – it is explained that anya SEshathvam (being subservient to others) and svasvAthanthriyam (being independent) are inapt goals. For an unmarried woman, to exist for only one person and in such case not existing for all others, are natural aspects.
+In the previous decad, in the first two and a half pAsurams, AzhwAr enjoyed emperumAn‘s qualities such as saundharya, Seela etc and in the remaining pAsurams, he enjoyed similarly glorious AthmA which is subservient to emperumAn, and became pleased; being pleased with the taste of servitude, out of great joy, AzhwAr gave up his own nature and assumed a feminine nature, and speaks about his own state through anyApadhESam (the emotions of someone else). (kUrathth)AzhwAn explains “only in this decad, AzhwAr speaks about his joy through anyApadhESam”. A close friend of a pirAtti (parAnguSa nAyaki) who naturally united with thiruppuliyUr emperumAn and separated, observed that the pirAtti’s heart was captured by him, and understood that they both have had a union based on pirAtti’s speech and physical signs; without knowing any of these, as said in SrI rAmAyaNam ayOdhyA kANdam 119.36 “*pathi samyOga sulabham vayO dhrushtvA cha mE pithA*” (sIthAp pirAtti says – janaka, my father, drowned in an ocean of sorrow thinking about me, ready to be married \[and yet not finding the right groom for me\]), simply considering to have attained the proper age for marriage, the pirAtti’s father et al announce her svayamvara to invite interested princes to come and marry her, by beating the drums in the town; she (parAnguSa nAyaki’s friend) heard that and went through the same emotions as bharathAzhwAn did when he heard that “you are the king” and thought “if parAnguSa nAyaki hears this, we will lose her since she is of the nature as said in nAchchiyAr thirumozhi 1.5 ‘*mAnidavarkku enRu pEchchup padil vAzhagillEn*‘ (I will not live if anyone links me with any mortal being); so I should act soon; while doing something to avert the situation, if I said ‘she united with thiruppuliyUr nAyanAr’, that will put the blame on my own lethargy in letting it happen; if I don’t explain that, we will lose her; what shall I do now?” and thought “her relatives will ask ‘there are some differences in her body; what is the reason for them?’; I will work along with them to find out the reason and pretend that I found out during such analysis and avert the situation”; she gave good advice saying “from the looks of her, it seems that she had united with thiruppUliyUr nAyanAr; she is constantly reciting his qualities and activities; you try to avoid your efforts”. They responded “this is not dharma (fair)” and continued “but, the thiruppuliyUr nAyanAr whom you speak about should have matching greatness for her; he should have decoration, valour, qualities, opulence, magnanimity and love; he should have the best conduct; he should have true knowledge in vEdhAntham; does he have all of these?” She said “It is not just limited to what you ask for; he is full in all of these aspects; further, even if he does not have any of these aspects, she has become exclusively subservient to him; you avoid your efforts now” to stop them. This comes under a poetic category known as “*maNavilakku*” (stopping a marriage). In thirumanthram \[in nama:\], ananyArha SEshathvam (exclusive subservience) \[towards emperumAn\] is explained after eliminating ones existence for self and others \[other than emperumAn\]; that is explained here. In the previous decad, ananyArha SEshathvam was explained; in this decad – it is explained that anya SEshathvam (being subservient to others) and svasvAthanthriyam (being independent) are inapt goals. For an unmarried woman, to exist for only one person and in such case not existing for all others, are natural aspects.
 
 Each pAsuram is discussed subsequently.
 
-- [pAsuram
-  1](https://divyaprabandham.koyil.org/index.php/2019/05/thiruvaimozhi-8-9-1-karu-manikka-malai/)
-- [pAsuram
-  2](https://divyaprabandham.koyil.org/index.php/2019/05/thiruvaimozhi-8-9-2-annaimir/)
-- [pAsuram
-  3](https://divyaprabandham.koyil.org/index.php/2019/05/thiruvaimozhi-8-9-3-pugazhum-ival/)
-- [pAsuram
-  4](https://divyaprabandham.koyil.org/index.php/2019/05/thiruvaimozhi-8-9-4-ur-valam/)
-- [pAsuram
-  5](https://divyaprabandham.koyil.org/index.php/2019/05/thiruvaimozhi-8-9-5-punai-izhaigal/)
-- [pAsuram
-  6](https://divyaprabandham.koyil.org/index.php/2019/05/thiruvaimozhi-8-9-6-thiruvarul-muzhgi/)
-- [pAsuram
-  7](https://divyaprabandham.koyil.org/index.php/2019/05/thiruvaimozhi-8-9-7-mellilaich-chelva/)
-- [pAsuram
-  8](https://divyaprabandham.koyil.org/index.php/2019/05/thiruvaimozhi-8-9-8-madavaral-annaimirgatku/)
-- [pAsuram
-  9](https://divyaprabandham.koyil.org/index.php/2019/05/thiruvaimozhi-8-9-9-paraval-ival/)
-- [pAsuram
-  10](https://divyaprabandham.koyil.org/index.php/2019/05/thiruvaimozhi-8-9-10-anri-marror-upayam/)
-- [pAsuram
-  11](https://divyaprabandham.koyil.org/index.php/2019/05/thiruvaimozhi-8-9-11-nerpatta-nirai/)
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 </details>

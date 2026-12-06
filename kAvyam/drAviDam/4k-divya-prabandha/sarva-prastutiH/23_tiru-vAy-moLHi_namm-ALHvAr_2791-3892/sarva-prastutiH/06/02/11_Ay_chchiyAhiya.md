@@ -229,25 +229,24 @@ Unto His mother, will never from poverty (of God-love) suffer.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who learn this with intent will not go through the suffering I had gone through”.
+In the end, AzhwAr says “Those who learn this with intent will not go through the suffering I had gone through”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully says “For those who recite this decad, there is no poverty of bhagavath alAbham (not having emperumAn)”.
+Subsequently, AzhwAr mercifully says “For those who recite this decad, there is no poverty of bhagavath alAbham (not having emperumAn)”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-In the end [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who learn this with intent will not have lack of bhagavAn \[i.e., lack of bhagavath anubhavam/kainkaryam\]”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+In the end AzhwAr says “Those who learn this with intent will not have lack of bhagavAn \[i.e., lack of bhagavath anubhavam/kainkaryam\]”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -281,86 +280,27 @@ Back then, kaNNan emperumAn was having the joyful pastime of crying and performi
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *Aychchi Agiya annaiyAl* – AzhwAr is specifically highlighting the
-  cowherd mother since kaNNan emperumAn had one kshathriya (kingly)
-  mother and another idaichchi (cowherd) mother. If dhEvakip pirAtti
-  beats him, it will not hurt so much. He remained perplexed thinking
-  that she is going to scold him \[for his misdeeds\] as said in periya
-  thirumozhi 8.3.5 “*thAy eduththa siRu kOlukkuLaindhOdi*” (Feeling
-  perplexed about the stick which mother yaSOdhA carried and ran out of
-  fear). dhEvaki’s motherhood was only known to God \[since no one else
-  knew it at the time of birth\]; but he was nursed and nurtured here
-  \[in gOkulam\] only.
-- *anRu veNNey vArththaiyuL* – Some one said in the town “butter was
-  stolen”; at once emperumAn started crying thinking “we will have to
-  bear the brunt for this”. \[An example is cited for such act of
-  emperumAn. A huge choultry \[free dormitory\] is managed by a person.
-  Someone comes and asks him “Who will clean such big choultry?”; \[the
-  manager replied\] “*aSrOthriyan*” \[a dumb, ignorant person\]; \[an
-  ignorant person who was there, at once said\] “can I clean this whole
-  place on my own?”, similar to that \[emperumAn will start crying as
-  soon as he hears about butter theft\]. His mischief is such that
-  whatever anyone else does, he only gets blamed; as said in periyAzhwAr
-  thirumozhi 2.8.5 “*pallAyiravar ivvUril piLLaigaL thImaigaL seyvAr
-  ellAm un mEl anRip pOgAdhu*” (Though many thousands of children exist
-  in this town and they all may commit mischief, you will be the only
-  one blamed for all such mischief).
-- *sIRRamuNdu azhu kUththa appan thannai* – As the mother shows her
-  anger, his trembling posture with tears in eyes, and standing as said
-  in [thiruvAimozhi
-  5.10.3](https://divyaprabandham.koyil.org/index.php/2017/09/thiruvaimozhi-5-10-3-peyyum-punguzhal/)
-  “*paiyavE nilaiyum*” (that fearful posture), looks like a seasoned
-  dancer’s posture. Alternatively, it can be construed as the great
-  benefactor who is having the pastime of crying. This proves one thing
-  – this highlights how he, who is free from any expectation, stood
-  fearfully instead of leaving, when they said “*pOgu nambI*” (Oh
-  complete lord! Go!), and “*kazhagam EREl nambI*” (Oh complete lord!
-  Don’t enter our assembly!).
-- *appan thannai* – Manifesting such qualities and attracting/accepting
-  him and bringing him back to life.
-- *kurugUrch chatakOpan Eththiya thamizh mAlai* – As the “*praNaya
-  rOsham*” (romantic anger) disappeared, the angry words such as “*pOgu
-  nambI*“, “*kazhagam EREl nambI*“, “*un puLLuvam aRiyAdhavarkku urai
-  nambI*” etc turned to be praises.
-- *AyiraththuL ivaiyum Or paththu* – This distinguished decad which
-  revealed his special relationship with his devotees.
-- *isaiyodum* – Just with the mouth \[even without understanding the
-  meanings\].
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *Aychchi Agiya annaiyAl* – AzhwAr is specifically highlighting the cowherd mother since kaNNan emperumAn had one kshathriya (kingly) mother and another idaichchi (cowherd) mother. If dhEvakip pirAtti beats him, it will not hurt so much. He remained perplexed thinking that she is going to scold him \[for his misdeeds\] as said in periya thirumozhi 8.3.5 “*thAy eduththa siRu kOlukkuLaindhOdi*” (Feeling perplexed about the stick which mother yaSOdhA carried and ran out of fear). dhEvaki’s motherhood was only known to God \[since no one else knew it at the time of birth\]; but he was nursed and nurtured here \[in gOkulam\] only.
+- *anRu veNNey vArththaiyuL* – Some one said in the town “butter was stolen”; at once emperumAn started crying thinking “we will have to bear the brunt for this”. \[An example is cited for such act of emperumAn. A huge choultry \[free dormitory\] is managed by a person. Someone comes and asks him “Who will clean such big choultry?”; \[the manager replied\] “*aSrOthriyan*” \[a dumb, ignorant person\]; \[an ignorant person who was there, at once said\] “can I clean this whole place on my own?”, similar to that \[emperumAn will start crying as soon as he hears about butter theft\]. His mischief is such that whatever anyone else does, he only gets blamed; as said in periyAzhwAr thirumozhi 2.8.5 “*pallAyiravar ivvUril piLLaigaL thImaigaL seyvAr ellAm un mEl anRip pOgAdhu*” (Though many thousands of children exist in this town and they all may commit mischief, you will be the only one blamed for all such mischief).
+- *sIRRamuNdu azhu kUththa appan thannai* – As the mother shows her anger, his trembling posture with tears in eyes, and standing as said in thiruvAimozhi 5.10.3 “*paiyavE nilaiyum*” (that fearful posture), looks like a seasoned dancer’s posture. Alternatively, it can be construed as the great benefactor who is having the pastime of crying. This proves one thing – this highlights how he, who is free from any expectation, stood fearfully instead of leaving, when they said “*pOgu nambI*” (Oh complete lord! Go!), and “*kazhagam EREl nambI*” (Oh complete lord! Don’t enter our assembly!).
+- *appan thannai* – Manifesting such qualities and attracting/accepting him and bringing him back to life.
+- *kurugUrch chatakOpan Eththiya thamizh mAlai* – As the “*praNaya rOsham*” (romantic anger) disappeared, the angry words such as “*pOgu nambI*“, “*kazhagam EREl nambI*“, “*un puLLuvam aRiyAdhavarkku urai nambI*” etc turned to be praises.
+- *AyiraththuL ivaiyum Or paththu* – This distinguished decad which revealed his special relationship with his devotees.
+- *isaiyodum* – Just with the mouth \[even without understanding the meanings\].
 - *navila uraippArkku* – For those who say with intent/emotions.
-- *illai nalkuravE* – There is no poverty. That is – sending messengers
-  to him and when he comes, one need not suffer saying “we will not
-  allow you to enter”. Here it is not talking about food and clothing;
-  it is saying that one will not be deprived of enjoyment in spiritual
-  matters; this is because, deprivation for AzhwAr who remains “*uNNum
-  sORu parugu nIr thinnum veRRilaiyum ellAm kaNNan*” (kaNNan is
-  everything to me – the food that nurtures, the water that sustains and
-  the betel leaf that is enjoyed), is only related to spiritual matters.
-  One’s food and beverages are based on his nature. Those who say as in
-  perumAL thirumozhi 3.4 “*uNdiyE udaiyE ugandhOdum im maNdalaththodum
-  kUduvadhillai yAn*” (I won’t mingle with these materialistic people
-  who are chasing food and clothes), will not consider worldly matters
-  as wealth. As said in nAnmugan thiruvandhAdhi 61 “*senRu onRi ninRa
-  thiru*” (emperumAn, the wealth, which came on its own and settled in
-  me), emperumAn would himself come to them and they would eternally
-  enjoy him. For “*azhu kUththa appan*“, we can recollect perumAL
-  thirumozhi 7.8 “*muzhudhum veNNey aLaindhu thottuNNum*” \[this pAsuram
-  beautifully explains in detail, how kaNNan emperumAn steals butter,
-  how he is caught by mother yaSOdhA, how she scolds and beats him and
-  how he stands trembling in front of her\].
+- *illai nalkuravE* – There is no poverty. That is – sending messengers to him and when he comes, one need not suffer saying “we will not allow you to enter”. Here it is not talking about food and clothing; it is saying that one will not be deprived of enjoyment in spiritual matters; this is because, deprivation for AzhwAr who remains “*uNNum sORu parugu nIr thinnum veRRilaiyum ellAm kaNNan*” (kaNNan is everything to me – the food that nurtures, the water that sustains and the betel leaf that is enjoyed), is only related to spiritual matters. One’s food and beverages are based on his nature. Those who say as in perumAL thirumozhi 3.4 “*uNdiyE udaiyE ugandhOdum im maNdalaththodum kUduvadhillai yAn*” (I won’t mingle with these materialistic people who are chasing food and clothes), will not consider worldly matters as wealth. As said in nAnmugan thiruvandhAdhi 61 “*senRu onRi ninRa thiru*” (emperumAn, the wealth, which came on its own and settled in me), emperumAn would himself come to them and they would eternally enjoy him. For “*azhu kUththa appan*“, we can recollect perumAL thirumozhi 7.8 “*muzhudhum veNNey aLaindhu thottuNNum*” \[this pAsuram beautifully explains in detail, how kaNNan emperumAn steals butter, how he is caught by mother yaSOdhA, how she scolds and beats him and how he stands trembling in front of her\].
 </details>
 </details>
 </details>

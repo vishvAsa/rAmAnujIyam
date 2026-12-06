@@ -193,25 +193,24 @@ Unable to brook separation from her daughter, the mother feels that the Nāyakī
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the tenth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says “Not considering the blame which will befall the family. she is determined to go to thirukkOLUr and never leave him”.
+In the tenth pAsuram, parAnguSa nAyaki‘s mother says “Not considering the blame which will befall the family. she is determined to go to thirukkOLUr and never leave him”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -250,78 +249,27 @@ Oh Gods! I cannot comprehend the activities of my young deer like daughter who i
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *ninaikkilEn* – It is impossible to see the shore of an ocean. There
-  are so many aspects – the way she left leaving the mother behind, the
-  trouble enroute, and the torment she will go through after entering
-  thirukkOLUr.
-- *dheyvangAL* – This cannot be told to those who are blaming her
-  \[mother\] by saying as in in [thiruvAimozhi
-  6.7.4](https://divyaprabandham.koyil.org/index.php/2018/03/thiruvaimozhi-6-7-4-kollai-enbarkolo/)
-  “*kollai*“. \[Why would she call out for dhEvathAs, though she is
-  totally dependent on
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\]
-  dhEvathAs have the following similarities with her – they are also not
-  blaming and they are also not sleeping \[as they are known as animisha
-  (those who don’t close their eyes)\] like those who become friends
-  while staying in prison, she is calling out for them.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ninaikkilEn* – It is impossible to see the shore of an ocean. There are so many aspects – the way she left leaving the mother behind, the trouble enroute, and the torment she will go through after entering thirukkOLUr.
+- *dheyvangAL* – This cannot be told to those who are blaming her \[mother\] by saying as in in thiruvAimozhi 6.7.4 “*kollai*“. \[Why would she call out for dhEvathAs, though she is totally dependent on emperumAn\] dhEvathAs have the following similarities with her – they are also not blaming and they are also not sleeping \[as they are known as animisha (those who don’t close their eyes)\] like those who become friends while staying in prison, she is calling out for them.
 - *dheyvangAL – ninaikkilEn* – This is said in a helpless state.
-- *nedum kaN iLa mAn inip pOy* – She left, not knowing what is coming in
-  the future! Those who are seen by her eyes, will come to her with all
-  their greatness as all the serpents fell in to the sarpa yAgam (fire
-  sacrifice performed by janamEjayan to kill all the serpents in revenge
-  for his father’s killing by a serpent\].
-- *inip pOy* – Who is doing whose job! How can she be having beautiful
-  eyes and yet go to thirukkOLUr \[seeking beautiful eyed
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\]!
-  Her true nature is sufficient for her to not go there \[by nature, one
-  should be fully dependent for emperumAn to come\].
-- *anaiththulagum udaiya aravindhalOchananai* – His eyes have just won
-  over ubhaya vibhUthi (his two realms – spiritual realm and material
-  realm). But her eyes are capable of winning over himself. He is
-  aravindhalOchanan who owns all worlds! She is the who is having huge
-  eyes \[which own him\]. He along with his two realms can reside in a
-  corner of her expansive eyes. The remaining portion of her eyes and
-  her age have no specific use.
-- *thinaiththanaiyum vidAL* – She cannot even bear a little bit
-  relaxation during an embrace. Due to the sufferings she went through
-  here, she cannot even bear him say “I won’t separate from you” \[i.e.,
-  she cannot even hear the word “separation” from him, not even to say
-  “I won’t separate”\]. Even if he needs to go away for specific tasks,
-  he needs to explain clearly that it is done for good reasons.
-- *manaikku vAn pazhiyum ninaiyAL* – She \[[parAnguSa
-  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)\] is not
-  considering even the greatest blame for the family. Not only is she
-  disregarding the apt means \[of waiting for him\], but is considering
-  that to be a hurdle. The mother considers “going towards him on her
-  own” is a blame! mahAbhAratha SlOkam where dharma dhEvathA instructs
-  yudhishtra is explained here. *atha pAthaka bhItha: thvam sarva
-  bhAvEna bhAratha* – in this manner, dharma dhEvathA is instructing
-  yudhishtra who performed many rAja sUya yagyams, yet had to visit
-  naraka (hell) for telling a lie once. Here it implies that both sath
-  karma (righteous act) and asath karma (unrighteous act) are hurdles,
-  and krishNa only is the true refuge. *vimukthAnya samArambha*: – don’t
-  fall apart by just holding on to rituals which are insentient.
-  *nArAyaNa parObhava* – Try to hold on to
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  is befitting your true nature.
-- *sella vaiththanaLE* – Two explanations – a) she placed her heart in
-  going there, b) she went there to be seen by all of us. That is – a)
-  she set out to go there; b) as she reached there, not to return, she
-  made us also reach there.
+- *nedum kaN iLa mAn inip pOy* – She left, not knowing what is coming in the future! Those who are seen by her eyes, will come to her with all their greatness as all the serpents fell in to the sarpa yAgam (fire sacrifice performed by janamEjayan to kill all the serpents in revenge for his father’s killing by a serpent\].
+- *inip pOy* – Who is doing whose job! How can she be having beautiful eyes and yet go to thirukkOLUr \[seeking beautiful eyed emperumAn\]! Her true nature is sufficient for her to not go there \[by nature, one should be fully dependent for emperumAn to come\].
+- *anaiththulagum udaiya aravindhalOchananai* – His eyes have just won over ubhaya vibhUthi (his two realms – spiritual realm and material realm). But her eyes are capable of winning over himself. He is aravindhalOchanan who owns all worlds! She is the who is having huge eyes \[which own him\]. He along with his two realms can reside in a corner of her expansive eyes. The remaining portion of her eyes and her age have no specific use.
+- *thinaiththanaiyum vidAL* – She cannot even bear a little bit relaxation during an embrace. Due to the sufferings she went through here, she cannot even bear him say “I won’t separate from you” \[i.e., she cannot even hear the word “separation” from him, not even to say “I won’t separate”\]. Even if he needs to go away for specific tasks, he needs to explain clearly that it is done for good reasons.
+- *manaikku vAn pazhiyum ninaiyAL* – She \[parAnguSa nAyaki\] is not considering even the greatest blame for the family. Not only is she disregarding the apt means \[of waiting for him\], but is considering that to be a hurdle. The mother considers “going towards him on her own” is a blame! mahAbhAratha SlOkam where dharma dhEvathA instructs yudhishtra is explained here. *atha pAthaka bhItha: thvam sarva bhAvEna bhAratha* – in this manner, dharma dhEvathA is instructing yudhishtra who performed many rAja sUya yagyams, yet had to visit naraka (hell) for telling a lie once. Here it implies that both sath karma (righteous act) and asath karma (unrighteous act) are hurdles, and krishNa only is the true refuge. *vimukthAnya samArambha*: – don’t fall apart by just holding on to rituals which are insentient. *nArAyaNa parObhava* – Try to hold on to emperumAn who is befitting your true nature.
+- *sella vaiththanaLE* – Two explanations – a) she placed her heart in going there, b) she went there to be seen by all of us. That is – a) she set out to go there; b) as she reached there, not to return, she made us also reach there.
 </details>
 </details>
 </details>

@@ -201,25 +201,24 @@ The cattle herds and as tears well up her longish eyes, she stands dazed.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the third pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friend says “While you bring her to thiruththolaivillimangalam, you brought her through the divine garden and spoiled her further \[in her engagement with the dhivya dhESam\]”.
+In the third pAsuram, parAnguSa nAyaki‘s friend says “While you bring her to thiruththolaivillimangalam, you brought her through the divine garden and spoiled her further \[in her engagement with the dhivya dhESam\]”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friend says “You have shown her the dhivya dhESam which is having garden and fertile field which is inhabited by [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is having activities for the protection \[of his devotees\]”.
+Subsequently, parAnguSa nAyaki‘s friend says “You have shown her the dhivya dhESam which is having garden and fertile field which is inhabited by sarvESvaran who is having activities for the protection \[of his devotees\]”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -272,64 +271,31 @@ thiruththolaivillimangalam is having cool fertile field, water body and expansiv
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *karai koL paim pozhil* – The garden has consumed the divine banks of
-  thAmirabharaNi river. Just as the garden has consumed the river bank,
-  she is consumed by
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  qualities. Only when you can shake that divine garden with your
-  advice, you can shake her state of mind! Entering into
-  thiruththolaivillimangalam  which has vast garden and cool water
-  bodies, bringing her along.
-- *urai koL in mozhiyALai* – Instead of enjoying her sweet speech, you
-  yourself pushed her away. Five meanings explained for this.
-  - Sweetness of the speech which will overshadow SrI rAmAyaNam which is
-    glorified as in bAla kANdam 4.8 “*pAtyE gEyE cha madhuram*” (sweet
-    for reading and singing with tune).
-  - Instead of having to understand the meanings, just the speech itself
-    is sufficient \[to enjoy\].
-  - The speech which is praised by the world as “amazing words! amazing
-    speech!”.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *karai koL paim pozhil* – The garden has consumed the divine banks of thAmirabharaNi river. Just as the garden has consumed the river bank, she is consumed by emperumAn‘s qualities. Only when you can shake that divine garden with your advice, you can shake her state of mind! Entering into thiruththolaivillimangalam  which has vast garden and cool water bodies, bringing her along.
+- *urai koL in mozhiyALai* – Instead of enjoying her sweet speech, you yourself pushed her away. Five meanings explained for this.
+  - Sweetness of the speech which will overshadow SrI rAmAyaNam which is glorified as in bAla kANdam 4.8 “*pAtyE gEyE cha madhuram*” (sweet for reading and singing with tune).
+  - Instead of having to understand the meanings, just the speech itself is sufficient \[to enjoy\].
+  - The speech which is praised by the world as “amazing words! amazing speech!”.
   - The speech which has no alternative to win over it.
   - The speech which fits the poetry rules quite well.
-- *umakku Asai inRi agaRRinIr* – Bringing her to
-  thiruththolaivillimangalam is the same as giving up attachment towards
-  her \[since she will not come back from there\]. So, you brought her
-  there with the intent of not having her anymore.
-- *thirai koL …* – The manner in which he mercifully rested in
-  thiruppARkadal (milk ocean) which has rising waves due to coming in
-  contact with him, to hear the cries of brahmA et al; and the manner in
-  which he measured the world to redeem the property of indhra after
-  hearing their cries.
-- *thisai gyAlam thAvi aLandhadhuvum* – How he accepted alms and
-  measured the earth with different directions,
-- *thisai gyAlam thAvi aLandhadhuvum* – He measured the earth with the
-  desire to protect indhar et al. thisai – dhik – desire. The earth is
-  desiring “let me be touched with his divine feet”. The desire of earth
-  stretches up to its directions. Not just that, in addition to other
-  incidents, [parAnguSa
-  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) called him
-  out by highlighting in an disorderly manner his tending of cows which
-  are prime example for ignorance \[We can recollect “*gyAnEna hIna:
-  paSubhis samAna:*” (an ignorant human is as good as an animal), here
-  paSu means animal, yet bodes well with the explanation\].
-- *nedum kaN nIr malga* – The expansive eyes became filled with tears
-  everywhere.
-- *niRkumE* – Being unable to even utter anything, she remained stunned
-  as if this teary eyed form is her natural form.
+- *umakku Asai inRi agaRRinIr* – Bringing her to thiruththolaivillimangalam is the same as giving up attachment towards her \[since she will not come back from there\]. So, you brought her there with the intent of not having her anymore.
+- *thirai koL …* – The manner in which he mercifully rested in thiruppARkadal (milk ocean) which has rising waves due to coming in contact with him, to hear the cries of brahmA et al; and the manner in which he measured the world to redeem the property of indhra after hearing their cries.
+- *thisai gyAlam thAvi aLandhadhuvum* – How he accepted alms and measured the earth with different directions,
+- *thisai gyAlam thAvi aLandhadhuvum* – He measured the earth with the desire to protect indhar et al. thisai – dhik – desire. The earth is desiring “let me be touched with his divine feet”. The desire of earth stretches up to its directions. Not just that, in addition to other incidents, parAnguSa nAyaki called him out by highlighting in an disorderly manner his tending of cows which are prime example for ignorance \[We can recollect “*gyAnEna hIna: paSubhis samAna:*” (an ignorant human is as good as an animal), here paSu means animal, yet bodes well with the explanation\].
+- *nedum kaN nIr malga* – The expansive eyes became filled with tears everywhere.
+- *niRkumE* – Being unable to even utter anything, she remained stunned as if this teary eyed form is her natural form.
 </details>
 </details>
 </details>

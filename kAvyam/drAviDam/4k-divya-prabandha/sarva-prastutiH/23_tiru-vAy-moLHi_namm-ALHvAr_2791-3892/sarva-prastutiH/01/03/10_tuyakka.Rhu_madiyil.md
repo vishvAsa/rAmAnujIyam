@@ -285,25 +285,24 @@ svAmi DeSikan captures the most noteworthy guNa of BhagavAn from this pASuram th
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) desires to enjoy the lotus feet of thrivikraman [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) (which do not discriminate  between any one, which were easily attained by him, which were most enjoyable) through mind, words and deeds.
+AzhwAr desires to enjoy the lotus feet of thrivikraman emperumAn (which do not discriminate  between any one, which were easily attained by him, which were most enjoyable) through mind, words and deeds.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, leaving aside [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s unlimited deceitful aspects, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) desires to enjoy his beauty.
+Subsequently, leaving aside emperumAn‘s unlimited deceitful aspects, AzhwAr desires to enjoy his beauty.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-Similar to [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+Similar to nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-10th pAsuram. Leave aside his attitude towards the ones who are not turning towards him. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) desires to enjoy [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s lotus feet (which  measured the three worlds to pacify us) through mind, words and deeds.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+10th pAsuram. Leave aside his attitude towards the ones who are not turning towards him. AzhwAr desires to enjoy emperumAn‘s lotus feet (which  measured the three worlds to pacify us) through mind, words and deeds.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -333,72 +332,30 @@ vaNanguvan – offer obeisances bowing down my head
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) has amazing capabilities to bewilder dhEvas who have pristine knowledge due to not having any doubtful/erroneous understanding and can easily cheat/deceive them. Such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who has a blackish hue which resembles dark clouds, casually measured the earth with his beautiful lotus feet. I will be firmly situated at his lotus feet, not forgetting him (meditating upon him constantly), blabber his glories with my mouth, embrace him with great love and offer obeisances bowing down my head – thus engaging all my three types of faculties (mind, speech and body) in his service.
+emperumAn has amazing capabilities to bewilder dhEvas who have pristine knowledge due to not having any doubtful/erroneous understanding and can easily cheat/deceive them. Such emperumAn who has a blackish hue which resembles dark clouds, casually measured the earth with his beautiful lotus feet. I will be firmly situated at his lotus feet, not forgetting him (meditating upon him constantly), blabber his glories with my mouth, embrace him with great love and offer obeisances bowing down my head – thus engaging all my three types of faculties (mind, speech and body) in his service.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-Similar to [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation. His incarnations can even bewilder brahmA, rudhran et al who have pristine knowledge.
+Similar to vAdhi kEsari azhagiya maNavALa jIyar‘s translation. His incarnations can even bewilder brahmA, rudhran et al who have pristine knowledge.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+Similar to piLLAn‘s vyAkyAnam.
 
-Similar to [piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+Similar to nampiLLai‘s vyAkyAnam.
 
-Similar to [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *nal gyAnaththuL amarar* – uL can mean manam (mind), idam (place),
-  mElum (great/better). In this case, it can be said to be “*mElAna
-  amarar*” (dhEvas – celestial being who are better than manushya –
-  human). amarar refers to indhra et al.
-- *thuyakkum mayakkudai mAyaigaL* – those incarnations with auspicious
-  qualities and actions which bewilder dhEvas.
-- *vAnilum periyana vallan* – Even if one can measure the size of sky,
-  no one can measure his auspicious qualities.
-- *nal gyAnaththuL amarar* – When the dhEvas are in trouble, they will
-  beg for his help – but the moment they regain their power they will
-  start fighting with him. After losing his wealth, his women-folk being
-  captured and himself insulted completely, indhra
-  requests [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  to help him. krishNa goes and wins over narakAsura, rescues the
-  women-folk and brings back the lost glory to indhra, On his visit to
-  dhEva lOka, sathyabAmA (krishNa’s wife) wants the pArijAtha tree from
-  indhra’s garden – indhra’s wife refuses to give that, so krishNa
-  forcefully brings along the tree with him. Seeing this, indhra
-  forgetting all the help done by
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
-  shamelessly chases him with his vajrAyudha (and eventually gets taught
-  a lesson by krishNa). Here, amarar can mean nithyasUris also. periya
-  thiruvadi (garudAzhwAr) once argued with krishNa (when sumuka (a snake
-  he was chasing) went under krishNa’s protection) and told him “I am
-  the one who carried you and your consorts” similar to someone who
-  carries the palanquin will argue for wages – so even nithyasUris can
-  be bewildered by
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  actions. We cannot understand his amazing activities. Let us leave
-  that aside.
-- *perunilam kadandha…* –
-  [piLLAn](http://acharyas.koyil.org/index.php/pillan/) explains this as
-  “[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is enjoying
-  through mind, words and deeds”.
-  [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) explains
-  this as
-  “[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) desiring to
-  enjoy him through these ways”.
-- *perunilam kadandha* – placed  his lotus feet everywhere – be it on
-  vasishta (most advanced) or on chaNdALa (most down-trodden). Instead
-  of looking for the purity in them, he ensured that his purity
-  benefited them.
-- nalladippOdhu – most desirable lotus feet.
-  [ALavandhAr](http://acharyas.koyil.org/index.php/alavandhar/) too
-  prays in sthOthra rathnam 31 “*kadhApuna:…*” (thrivikrama! when will
-  your beautiful lotus feet decorate my head?). This is similar to one
-  who desires to decorate his head with fresh flowers.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nal gyAnaththuL amarar* – uL can mean manam (mind), idam (place), mElum (great/better). In this case, it can be said to be “*mElAna amarar*” (dhEvas – celestial being who are better than manushya – human). amarar refers to indhra et al.
+- *thuyakkum mayakkudai mAyaigaL* – those incarnations with auspicious qualities and actions which bewilder dhEvas.
+- *vAnilum periyana vallan* – Even if one can measure the size of sky, no one can measure his auspicious qualities.
+- *nal gyAnaththuL amarar* – When the dhEvas are in trouble, they will beg for his help – but the moment they regain their power they will start fighting with him. After losing his wealth, his women-folk being captured and himself insulted completely, indhra requests emperumAn to help him. krishNa goes and wins over narakAsura, rescues the women-folk and brings back the lost glory to indhra, On his visit to dhEva lOka, sathyabAmA (krishNa’s wife) wants the pArijAtha tree from indhra’s garden – indhra’s wife refuses to give that, so krishNa forcefully brings along the tree with him. Seeing this, indhra forgetting all the help done by emperumAn, shamelessly chases him with his vajrAyudha (and eventually gets taught a lesson by krishNa). Here, amarar can mean nithyasUris also. periya thiruvadi (garudAzhwAr) once argued with krishNa (when sumuka (a snake he was chasing) went under krishNa’s protection) and told him “I am the one who carried you and your consorts” similar to someone who carries the palanquin will argue for wages – so even nithyasUris can be bewildered by emperumAn‘s actions. We cannot understand his amazing activities. Let us leave that aside.
+- *perunilam kadandha…* – piLLAn explains this as “AzhwAr is enjoying through mind, words and deeds”. nanjIyar explains this as “AzhwAr desiring to enjoy him through these ways”.
+- *perunilam kadandha* – placed  his lotus feet everywhere – be it on vasishta (most advanced) or on chaNdALa (most down-trodden). Instead of looking for the purity in them, he ensured that his purity benefited them.
+- nalladippOdhu – most desirable lotus feet. ALavandhAr too prays in sthOthra rathnam 31 “*kadhApuna:…*” (thrivikrama! when will your beautiful lotus feet decorate my head?). This is similar to one who desires to decorate his head with fresh flowers.
 </details>
 </details>
 </details>

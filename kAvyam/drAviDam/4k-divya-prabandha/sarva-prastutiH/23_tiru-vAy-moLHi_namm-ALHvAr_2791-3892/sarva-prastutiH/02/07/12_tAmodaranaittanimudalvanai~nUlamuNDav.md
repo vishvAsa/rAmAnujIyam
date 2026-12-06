@@ -202,26 +202,24 @@ The Lord cannot be comprehended through one’s own effort by any one, including
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the twelfth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Even for brahmA et al who are desirous to gain true knowledge about [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), it is difficult to know [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)“.
+In the twelfth pAsuram – AzhwAr says “Even for brahmA et al who are desirous to gain true knowledge about bhagavAn, it is difficult to know emperumAn“.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that the favours done by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) to him cannot be comprehended by even the most knowledegable persons.
+Subsequently, AzhwAr says that the favours done by emperumAn to him cannot be comprehended by even the most knowledegable persons.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Twelfth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “as said in ‘*eRparan*‘ (fully focussed on me) – only those who were favoured
- like me by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) can see him and it is not possible to see him for those \[brahmA et al\] who think that they can know [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) through their own efforts”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Twelfth pAsuram. AzhwAr says “as said in ‘*eRparan*‘ (fully focussed on me) – only those who were favoured like me by emperumAn can see him and it is not possible to see him for those \[brahmA et al\] who think that they can know bhagavAn through their own efforts”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -236,7 +234,7 @@ AmO – is it possible?
 enRu – saying thus  
 thozhum avargaL – those who worship  
 dhAmOdharan – for such dhAmOdhara  
-uru Agiya – servitors who are the prakAram (mode/form) of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)  
+uru Agiya – servitors who are the prakAram (mode/form) of emperumAn  
 sivaRkum – for rudhra  
 thisai mugaRkum – for brahmA
 
@@ -250,60 +248,33 @@ aRiya AmO – is it possible to know?
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-rudhra, brahmA et al , the servitors who are the prakAram (mode/form) of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), worship emperumAn saying “is it possible for any one to analyse and know [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is having the simplicity of showing total subservience towards his devotees \[as krishNa – dhAmOdhara\], the greatness of being the singular cause for all worlds and who has the ability to protect all during praLayam (annihilation)?” For such rudhra, brahmA et al is it possible to measure and know how my lord, who accepted my service, placed his ocean of auspicious qualities in me (like storing an ocean in a mustard seed)?
+rudhra, brahmA et al , the servitors who are the prakAram (mode/form) of emperumAn, worship emperumAn saying “is it possible for any one to analyse and know bhagavAn who is having the simplicity of showing total subservience towards his devotees \[as krishNa – dhAmOdhara\], the greatness of being the singular cause for all worlds and who has the ability to protect all during praLayam (annihilation)?” For such rudhra, brahmA et al is it possible to measure and know how my lord, who accepted my service, placed his ocean of auspicious qualities in me (like storing an ocean in a mustard seed)?
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
 brahmA et al glorify emperumAn by saying “Who can know ‘dhAmOdharan’, ‘thani mudhalvan’ and “gyAlam uNdavan’?”
 
-- *dhAmOdharanai* – Is it possible to understand as to how he stays
-  totally subservient to his devotees \[like being bound and beaten by
-  mother yaSOdhA\]?
-- *thani mudhalvanai* – As said in chAndhOgya upanishath “*sadhEva sOmya
-  idhamagra AsIth …*” (Oh SvEthakEthu who is qualified to drink sOma
-  juice! Before creation, sath only existed alone \[since there is no
-  name/form\] without anything else to bear it),
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  is the three types of causes \[upAdhAna kAraNam – material cause,
-  nimiththa kAraNam – instrumental cause, sahakArikA kAraNam – ancillary
-  cause\] – is it possible to understand this state of bhagavAn?
-- *gyAlam uNdavanai* – Not just creating them and leaving them alone, he
-  also stands as the protector when everyone is in danger during
-  annihilation. Is it possible to understand this state of
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)?
-- *AmO tharam aRiya oruvarkku* … – They (brahmA et al) would think that
-  they know everything and say “Would anyone else understand these
-  aspects of
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)?”
-  Is it possible to understand for brahmA, rudhra et al who are
-  subservient to bhagavAn like body is subservient to soul and who
-  worship saying “Is it possible to understand these for any one?” Is it
-  possible to understand bhagavAn for brahmA and rudhra who think that
-  they are different from others and that they know bhagavAn better?
+- *dhAmOdharanai* – Is it possible to understand as to how he stays totally subservient to his devotees \[like being bound and beaten by mother yaSOdhA\]?
+- *thani mudhalvanai* – As said in chAndhOgya upanishath “*sadhEva sOmya idhamagra AsIth …*” (Oh SvEthakEthu who is qualified to drink sOma juice! Before creation, sath only existed alone \[since there is no name/form\] without anything else to bear it), bhagavAn is the three types of causes \[upAdhAna kAraNam – material cause, nimiththa kAraNam – instrumental cause, sahakArikA kAraNam – ancillary cause\] – is it possible to understand this state of bhagavAn?
+- *gyAlam uNdavanai* – Not just creating them and leaving them alone, he also stands as the protector when everyone is in danger during annihilation. Is it possible to understand this state of bhagavAn?
+- *AmO tharam aRiya oruvarkku* … – They (brahmA et al) would think that they know everything and say “Would anyone else understand these aspects of bhagavAn?” Is it possible to understand for brahmA, rudhra et al who are subservient to bhagavAn like body is subservient to soul and who worship saying “Is it possible to understand these for any one?” Is it possible to understand bhagavAn for brahmA and rudhra who think that they are different from others and that they know bhagavAn better?
 
 When asked as to who are they trying to understand,
 
-- *emmAnai en Azhi vaNNanai* –
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  revealed his nature of being filled with auspicious qualities to me
-  like placing an ocean in a small area created by a foot step. Thus,
-  one can understand emperumAn only when he reveals himself and those
-  who try with their own efforts cannot understand him.
+- *emmAnai en Azhi vaNNanai* – emperumAn who revealed his nature of being filled with auspicious qualities to me like placing an ocean in a small area created by a foot step. Thus, one can understand emperumAn only when he reveals himself and those who try with their own efforts cannot understand him.
 </details>
 </details>
 </details>

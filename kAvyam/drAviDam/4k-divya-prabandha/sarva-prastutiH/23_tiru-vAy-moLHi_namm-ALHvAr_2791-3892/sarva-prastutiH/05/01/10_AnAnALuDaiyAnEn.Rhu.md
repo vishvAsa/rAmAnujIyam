@@ -200,25 +200,24 @@ The age-long efforts of the Lord, an indefatigable cultivator, to redeem and rec
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the tenth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) gave his divine union with me just on seeing my observance of gratitude for his great favour”.
+In the tenth pAsuram, AzhwAr says “emperumAn gave his divine union with me just on seeing my observance of gratitude for his great favour”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who has distinguished form made me enjoy all his incarnations and united with me”.
+Subsequently, AzhwAr says “Such emperumAn who has distinguished form made me enjoy all his incarnations and united with me”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Tenth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) gave his divine union with me just on seeing my observance of gratitude for his great favour of creating taste towards him after mercifully eradicating my attachment to worldly pleasures”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Tenth pAsuram. AzhwAr says “emperumAn gave his divine union with me just on seeing my observance of gratitude for his great favour of creating taste towards him after mercifully eradicating my attachment to worldly pleasures”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -260,67 +259,32 @@ AnAn – united with me.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-Just considering my words of saying “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who became mathsya, kUrma, narasimha, vAmana, vana varAha, and further kalki, who is having distinguished blackish form like that of a dark-cloud, became the one who is having me as his servitor”, emperumAn, being very pleased came himself without any expectation, gave his infinitely enjoyable mercy to capture me and united with me, manifesting and making me enjoy all his incarnations.
+Just considering my words of saying “emperumAn who became mathsya, kUrma, narasimha, vAmana, vana varAha, and further kalki, who is having distinguished blackish form like that of a dark-cloud, became the one who is having me as his servitor”, emperumAn, being very pleased came himself without any expectation, gave his infinitely enjoyable mercy to capture me and united with me, manifesting and making me enjoy all his incarnations.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *AnAn AL udaiyAn* – Without realizing the meaning, I said
-  “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  will have me as his servitor”; just considering those words only, he
-  forgot all his efforts which led me to say these words and just
-  considered me saying them as a great thing.
-- *ugandhu* – Instead of me being the enjoyer of the result, he himself
-  is the sole enjoyer.
-- *vandhu* – Here too, the roles were reversed \[instead of me
-  approaching him, he came to me\].
-- *thAnE in aruL seydhu* – He bestowed his grace as a benefit for him,
-  while I did not even request to do so.
-- *ennai muRRavum thAn AnAn* – Two explanations – a) he united with me
-  so well without any differentiation, b) he became all types of
-  enjoyment for me.
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) already said
-  in [thiruvAimozhi
-  4.3.3](https://divyaprabandham.koyil.org/index.php/2017/01/thiruvaimozhi-4-3-3-eka-murththi/)
-  “*AgamuRRum agaththadakki*” (having your form fully in me).
-- *mInAy* … – One who is different from all species, assumed a form in
-  the aquatic species to bestow knowledge, assumed the form of turtle to
-  sustain \[the manthara mountain\], assumed the human/lion combination
-  form to immediately destroy the enemy, \[as vAmana\] became a seeker
-  with the hands that only grew by giving to others, and assumed the
-  form of wild pig to uplift me from the ocean of nescience.
-- *kAnAr Enam* – He assumed a varAha form which brings beauty to the
-  whole forest as said in SrI rAmAyaNam AraNya kANdam 38.15
-  “*SObhayandhaNdakAraNyam*” (the dhaNdaka forest acquired glow), the
-  whole forest acquired the glow of SrI rAma’s peacock green color. Also
-  explained as, varAha lives in a forest where there is no human
-  habitat.
-- *kaRkiyAm innam* – Even after fulfilling my desire,
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  remains steadfast in his objective thinking “Until he remains in this
-  samsAram, what danger he may face”. He remains prepared to assume the
-  form of kaRki, to protect
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) in the
-  future. Like the births I took to escape him, he has had many births
-  to protect me. Just like I assumed many births out of karma
-  \[puNya/pApa\], he assumed many births out of mercy.
-- *kAr vaNNanE* – He appears like a laden cloud which is ready to rain.
-  He does not appear like an empty cloud which already had shed the
-  rain.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *AnAn AL udaiyAn* – Without realizing the meaning, I said “emperumAn will have me as his servitor”; just considering those words only, he forgot all his efforts which led me to say these words and just considered me saying them as a great thing.
+- *ugandhu* – Instead of me being the enjoyer of the result, he himself is the sole enjoyer.
+- *vandhu* – Here too, the roles were reversed \[instead of me approaching him, he came to me\].
+- *thAnE in aruL seydhu* – He bestowed his grace as a benefit for him, while I did not even request to do so.
+- *ennai muRRavum thAn AnAn* – Two explanations – a) he united with me so well without any differentiation, b) he became all types of enjoyment for me. AzhwAr already said in thiruvAimozhi 4.3.3 “*AgamuRRum agaththadakki*” (having your form fully in me).
+- *mInAy* … – One who is different from all species, assumed a form in the aquatic species to bestow knowledge, assumed the form of turtle to sustain \[the manthara mountain\], assumed the human/lion combination form to immediately destroy the enemy, \[as vAmana\] became a seeker with the hands that only grew by giving to others, and assumed the form of wild pig to uplift me from the ocean of nescience.
+- *kAnAr Enam* – He assumed a varAha form which brings beauty to the whole forest as said in SrI rAmAyaNam AraNya kANdam 38.15 “*SObhayandhaNdakAraNyam*” (the dhaNdaka forest acquired glow), the whole forest acquired the glow of SrI rAma’s peacock green color. Also explained as, varAha lives in a forest where there is no human habitat.
+- *kaRkiyAm innam* – Even after fulfilling my desire, emperumAn remains steadfast in his objective thinking “Until he remains in this samsAram, what danger he may face”. He remains prepared to assume the form of kaRki, to protect AzhwAr in the future. Like the births I took to escape him, he has had many births to protect me. Just like I assumed many births out of karma \[puNya/pApa\], he assumed many births out of mercy.
+- *kAr vaNNanE* – He appears like a laden cloud which is ready to rain. He does not appear like an empty cloud which already had shed the rain.
 </details>
 </details>
 </details>

@@ -91,65 +91,50 @@ It is evident that the Lord, enshrined in the pilgrim centre, called Tirukkāṭ
 
 <details><summary>तोताद्रि-सारथिः (en)</summary>
 
-[Previous decad](https://divyaprabandham.koyil.org/index.php/2019/07/thiruvaimozhi-9-5-innuyir/)
+Previous decad
 
-**Highlights from **[thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)**‘s introduction**
+**Highlights from **thirukkurukaippirAn piLLAn**‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+See nampiLLai’s introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+See nampiLLai’s introduction.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-In the sixth decad, previously, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) became extremely anguished on looking at entities which reminded him of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/); to pacify him, emperumAn manifested his qualities to him; seeing them, AzhwAr highlighted the following aspects:
+In the sixth decad, previously, AzhwAr became extremely anguished on looking at entities which reminded him of emperumAn; to pacify him, emperumAn manifested his qualities to him; seeing them, AzhwAr highlighted the following aspects:
 
-1.  his amazing form/nature 2.  his unconditioned relationship \[with
-    [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)\] 3.  his magnanimous nature 4.  his ultimate simplicity 5.  his obedience towards his devotees 6.  his great love 7.  the ultimate state of his love 8.  his eternal regard \[for
-    [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)\] without
-    any expectation \[from AzhwAr\] 9.  his enjoyable beauty 10. his eagerness in enjoying AzhwAr
+1.  his amazing form/nature 2.  his unconditioned relationship \[with AzhwAr\] 3.  his magnanimous nature 4.  his ultimate simplicity 5.  his obedience towards his devotees 6.  his great love 7.  the ultimate state of his love 8.  his eternal regard \[for AzhwAr\] without any expectation \[from AzhwAr\] 9.  his enjoyable beauty 10. his eagerness in enjoying AzhwAr
 
 Meditating upon these, AzhwAr becomes emaciated due to the great pleasure in the distinguished experience of such qualities.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+**Highlights from nampiLLai‘s introduction**
 
-Previously [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) said without any desire to live anymore in [thiruvAimozhi 9.5.10](https://divyaprabandham.koyil.org/index.php/2019/07/thiruvaimozhi-9-5-10-ezha-nanni/) “*ezha naNNi nAmum nam vAna nAdanOdu onRinOm*” (Having become like-minded with [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is in paramapadham which is the apt destination for us, we are also setting out to leave); at this state, emperumAn should either come and present himself to AzhwAr to retain him or lose him. At this stage, when thiruvadi (hanuman) arrived, while sIthAp pirAtti was anguishing due to the many days of suffering, and perumAL not having arrived, still she was reminded of her twelve years of wonderful togetherness with perumAL as said in SrI rAmAyaNam sundhara kANdam 33.17 
-“*samAdhvAdhaSathathrAham rAghavasya nivESanE \| bhunjAnAmAnushAn bhOgAn sarva kAma samrudhdhinI  \|\|*” (I remained with perumAL in the palace for twelve years with all possible enjoyments of humans). In the same way AzhwAr remembered the intimate union he had with emperumAn in [thiruvAimozhi 8.7](https://divyaprabandham.koyil.org/index.php/2019/04/thiruvaimozhi-8-7-iruththum/) “*iruththum viyandhu*“. The reason for this is – he should live so that he can complete the kainkaryam he has taken up \[i.e singing thiruvAimozhi\]; alternative reason – the fortune of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is eagerly looking forward to hearing this \[thiruvAimozhi\] from [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/); another reason – it is the fortune of chEthanas (souls) who get to acquire taste towards bhagavath vishayam through the overflowing devotional love of AzhwAr which comes out as this thiruvAimozhi. In this manner, AzhwAr got reminded about the union in “*iruththum viyandhu*“.
+Previously AzhwAr said without any desire to live anymore in thiruvAimozhi 9.5.10 “*ezha naNNi nAmum nam vAna nAdanOdu onRinOm*” (Having become like-minded with emperumAn who is in paramapadham which is the apt destination for us, we are also setting out to leave); at this state, emperumAn should either come and present himself to AzhwAr to retain him or lose him. At this stage, when thiruvadi (hanuman) arrived, while sIthAp pirAtti was anguishing due to the many days of suffering, and perumAL not having arrived, still she was reminded of her twelve years of wonderful togetherness with perumAL as said in SrI rAmAyaNam sundhara kANdam 33.17 “*samAdhvAdhaSathathrAham rAghavasya nivESanE \| bhunjAnAmAnushAn bhOgAn sarva kAma samrudhdhinI  \|\|*” (I remained with perumAL in the palace for twelve years with all possible enjoyments of humans). In the same way AzhwAr remembered the intimate union he had with emperumAn in thiruvAimozhi 8.7 “*iruththum viyandhu*“. The reason for this is – he should live so that he can complete the kainkaryam he has taken up \[i.e singing thiruvAimozhi\]; alternative reason – the fortune of emperumAn who is eagerly looking forward to hearing this \[thiruvAimozhi\] from AzhwAr; another reason – it is the fortune of chEthanas (souls) who get to acquire taste towards bhagavath vishayam through the overflowing devotional love of AzhwAr which comes out as this thiruvAimozhi. In this manner, AzhwAr got reminded about the union in “*iruththum viyandhu*“.
 
 \[SrI rAmAyaNam sundhara kANdam 33.17 is explained here\]
 
-*samA dhvAdhaSa* – sIthAp pirAtti said “Son! I who am suffering alone here, greatly enjoyed an intimate union with perumAL for twelve years in the palace of my father-in-law!” Here, emperumAn who united/interacted with AzhwAr in an orderly manner \[he being lord and others being servitors, as in [thiruvAimozhi 4.5](https://divyaprabandham.koyil.org/index.php/2017/02/thiruvaimozhi-4-5-virrirundhu/) “*vIRRirundhu*“\], interacted with AzhwAr in a disorderly manner as said in [thiruvAimozhi 8.7.8](https://divyaprabandham.koyil.org/index.php/2019/04/thiruvaimozhi-8-7-8-ariyen-marrarul/) “*mUvulagum than neRiyA vayiRRiRkoNdu – siRiyEnudaich chindhaiyuL ninRozhindhAn*” (he who is having the three worlds inside him without disregarding the protector-protected relationship, stood in my heart, in me who is very lowly); not only AzhwAr recollected that experience, he also started experiencing the same now; that is, AzhwAr spoke about the qualities and physical beauty of emperumAn who is supreme, who disregarded his supremacy and interacted in a humble manner with AzhwAr, and started feeling that he is having the same experience now and becomes broken, thinking about emperumAn’s Seelam (simplicity). nanjIyar would blissfully say “Just as seeing the bottom of an ocean, how is it possible for our AchAryas to connect the experience of iruththum viyandhu decad, here!” While AzhwAr did not attain emperumAn, due to enjoying emperumAn’s Seela guNam, AzhwAr becomes broken. ALavandhAr would mercifully explain “This is AzhwAr’s meditation on emperumAn’s qualities, with displeasure”.
+*samA dhvAdhaSa* – sIthAp pirAtti said “Son! I who am suffering alone here, greatly enjoyed an intimate union with perumAL for twelve years in the palace of my father-in-law!” Here, emperumAn who united/interacted with AzhwAr in an orderly manner \[he being lord and others being servitors, as in thiruvAimozhi 4.5 “*vIRRirundhu*“\], interacted with AzhwAr in a disorderly manner as said in thiruvAimozhi 8.7.8 “*mUvulagum than neRiyA vayiRRiRkoNdu – siRiyEnudaich chindhaiyuL ninRozhindhAn*” (he who is having the three worlds inside him without disregarding the protector-protected relationship, stood in my heart, in me who is very lowly); not only AzhwAr recollected that experience, he also started experiencing the same now; that is, AzhwAr spoke about the qualities and physical beauty of emperumAn who is supreme, who disregarded his supremacy and interacted in a humble manner with AzhwAr, and started feeling that he is having the same experience now and becomes broken, thinking about emperumAn’s Seelam (simplicity). nanjIyar would blissfully say “Just as seeing the bottom of an ocean, how is it possible for our AchAryas to connect the experience of iruththum viyandhu decad, here!” While AzhwAr did not attain emperumAn, due to enjoying emperumAn’s Seela guNam, AzhwAr becomes broken. ALavandhAr would mercifully explain “This is AzhwAr’s meditation on emperumAn’s qualities, with displeasure”.
 
-\[Similar explanation is found in [thiruvAimozhi 7.6 pravESam](https://divyaprabandham.koyil.org/index.php/2018/09/thiruvaimozhi-7-6-pamaru/)\] SrI rAmAyaNam ayOdhyA kANdam 2.26 “*bahavO nrupa*” (Oh king there are many qualities) – dhaSaratha chakravarthi who planned to perform coronation for perumAL (SrI rAma), thought “for sixty thousand years, we carefully ruled the kingdom in a noble manner; if I place the responsibility on a small child \[young SrI rAma\], will that be reasonable or not?” He thought “let us analyse this in the people’s assembly” and arranged for the same. As the whole palace started trembling as said in SrI rAmAyaNam ayOdhyA kANdam 2.18 “*janaughOdhghushta sannAdhO vimAnam kampayanniva*” (the palace started trembling on hearing the joyful uproar of the people) to make him think that he should rebuild the palace, he thought “They acknowledged my desire and accepted the same; still, should I not ask them to reveal their thoughts from their own mouths?” He asked “come on”, as in SrI rAmAyaNam ayOdhyA kANdam 2.25 “*kathamnu mayi dharmENa*” (Why do you desire for my son, while I am ruling righteously?) – I ruled the whole earth for sixty thousand years ensuring that the weak is protected from the strong, as said in SrI rAmAyaNam ayOdhyA kANdam 2.7 “*pANdarasyAthapathrasyach chAyAm jaritham mayA*” (I became old under the shade of this white umbrella (of my throne) while caring for the whole world) – Wandering under the pearl studded umbrella without seeking any pleasure for myself and cared for your protection only; when I asked your opinion, should you not have told “Do you have to do this when you are alive? Should you not have waited until your death?” or “Should you not do it when it is impossible to manage?” Instead you are speaking as if you have been ruled by a cruel murderer and now found a righteous person; what is the mistake I have done for your abandoning me and choosing my son?; \[the citizens replied\] You have not committed any mistake towards us; the qualities of your son is the main reason; there is no shortcoming in how you cared for us; you begot a son with great qualities and stole everyone’s heart! *bahava:* (many) – his eagerness to protect is much greater than yours. SrI rAmAyaNam kishkindhA kANdam 13.20 “*dhAthUnAm iva*” (thArA tells vAli “just like himalayas is rich with minerals, SrI rAma is rich with auspicious qualities) – Just as value of material is measured with the value of gold, the qualities and faults of people are measured based on the same qualities present in SrI rAma. SrI rAmAyaNam ayOdhyA kANdam 26.2 “*hrudhayAni AmamanthEva janasya guNavaththayA*” (Due to having wonderful qualities, he appeared like churning the hearts of people).
+\[Similar explanation is found in thiruvAimozhi 7.6 pravESam\] SrI rAmAyaNam ayOdhyA kANdam 2.26 “*bahavO nrupa*” (Oh king there are many qualities) – dhaSaratha chakravarthi who planned to perform coronation for perumAL (SrI rAma), thought “for sixty thousand years, we carefully ruled the kingdom in a noble manner; if I place the responsibility on a small child \[young SrI rAma\], will that be reasonable or not?” He thought “let us analyse this in the people’s assembly” and arranged for the same. As the whole palace started trembling as said in SrI rAmAyaNam ayOdhyA kANdam 2.18 “*janaughOdhghushta sannAdhO vimAnam kampayanniva*” (the palace started trembling on hearing the joyful uproar of the people) to make him think that he should rebuild the palace, he thought “They acknowledged my desire and accepted the same; still, should I not ask them to reveal their thoughts from their own mouths?” He asked “come on”, as in SrI rAmAyaNam ayOdhyA kANdam 2.25 “*kathamnu mayi dharmENa*” (Why do you desire for my son, while I am ruling righteously?) – I ruled the whole earth for sixty thousand years ensuring that the weak is protected from the strong, as said in SrI rAmAyaNam ayOdhyA kANdam 2.7 “*pANdarasyAthapathrasyach chAyAm jaritham mayA*” (I became old under the shade of this white umbrella (of my throne) while caring for the whole world) – Wandering under the pearl studded umbrella without seeking any pleasure for myself and cared for your protection only; when I asked your opinion, should you not have told “Do you have to do this when you are alive? Should you not have waited until your death?” or “Should you not do it when it is impossible to manage?” Instead you are speaking as if you have been ruled by a cruel murderer and now found a righteous person; what is the mistake I have done for your abandoning me and choosing my son?; \[the citizens replied\] You have not committed any mistake towards us; the qualities of your son is the main reason; there is no shortcoming in how you cared for us; you begot a son with great qualities and stole everyone’s heart! *bahava:* (many) – his eagerness to protect is much greater than yours. SrI rAmAyaNam kishkindhA kANdam 13.20 “*dhAthUnAm iva*” (thArA tells vAli “just like himalayas is rich with minerals, SrI rAma is rich with auspicious qualities) – Just as value of material is measured with the value of gold, the qualities and faults of people are measured based on the same qualities present in SrI rAma. SrI rAmAyaNam ayOdhyA kANdam 26.2 “*hrudhayAni AmamanthEva janasya guNavaththayA*” (Due to having wonderful qualities, he appeared like churning the hearts of people).
 
 Each pAsuram is discussed subsequently.
 
-- [pAsuram
-  1](https://divyaprabandham.koyil.org/index.php/2019/08/thiruvaimozhi-9-6-1-urugumal-nenjam/)
-- [pAsuram
-  2](https://divyaprabandham.koyil.org/index.php/2019/08/thiruvaimozhi-9-6-2-ninaidhorum/)
-- [pAsuram
-  3](https://divyaprabandham.koyil.org/index.php/2019/08/thiruvaimozhi-9-6-3-nirmaiyal-nenjam/)
-- [pAsuram
-  4](https://divyaprabandham.koyil.org/index.php/2019/08/thiruvaimozhi-9-6-4-arigilen-thannuyir/)
-- [pAsuram
-  5](https://divyaprabandham.koyil.org/index.php/2019/08/thiruvaimozhi-9-6-5-thiruvarul-seybavanpola/)
-- [pAsuram
-  6](https://divyaprabandham.koyil.org/index.php/2019/08/thiruvaimozhi-9-6-6-engannan-kalvam/)
-- [pAsuram
-  7](https://divyaprabandham.koyil.org/index.php/2019/08/thiruvaimozhi-9-6-7-katkarai-eththum/)
-- [pAsuram
-  8](https://divyaprabandham.koyil.org/index.php/2019/08/thiruvaimozhi-9-6-8-kol-undan/)
-- [pAsuram
-  9](https://divyaprabandham.koyil.org/index.php/2019/08/thiruvaimozhi-9-6-9-aruyir-pattadhu/)
-- [pAsuram
-  10](https://divyaprabandham.koyil.org/index.php/2019/08/thiruvaimozhi-9-6-10-varik-kondu/)
-- [pAsuram
-  11](https://divyaprabandham.koyil.org/index.php/2019/08/thiruvaimozhi-9-6-11-kadiyanay/)
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 </details>

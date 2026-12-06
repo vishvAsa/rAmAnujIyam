@@ -178,25 +178,24 @@ Unto those that remain as vassals of the great ones.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
 No specific introduction.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Tenth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Great personalities when approached, will grant based on their standards instead of that of those who are requesting; this principle is manifested by the nAyanAr (lord) in thiruvAttARu towards me”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Tenth pAsuram. AzhwAr says “Great personalities when approached, will grant based on their standards instead of that of those who are requesting; this principle is manifested by the nAyanAr (lord) in thiruvAttARu towards me”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -233,58 +232,23 @@ emperumAn who incarnated as narasimha and tore hiraNya’s body long ago, who is
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *piriyAdhu …* – Mercifully saying “Serve me without separating”,
-  eliminating my hurdles, he accepted my eternal service; he fulfilled
-  our prayer which was in [thiruvAimozhi
-  2.9](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-9-emmavidu/)
-  “emmA vIdu” where we asked him to say in [thiruvAimozhi
-  2.9.4](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-9-4-enakke-atchey/)
-  “*enakkE Atchey*” (serve me only). He eliminated my birth as we prayed
-  in thiruviruththam 1 “*poynninRa gyAnam*“, where we said “*inninRa
-  nIrmai ini yAm uRAmai*” (I cannot tolerate this lowly life anymore).
-  He fully accepted our service as we prayed in [thiruvAimozhi
-  2.9](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-9-emmavidu/)
-  “emmA vIdu” saying in [thiruvAimozhi
-  2.9.4](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-9-4-enakke-atchey/)
-  “*thanakkEyAga*” (exclusively for him).
-- *ariyAgi …* – AzhwAr is recollecting emperumAn’s previous favour for
-  him. \[AzhwArs think about favours done to other devotees as favours
-  done to them\]
-- *ariyAgi* – As SrI narasimha, he effortlessly tore apart hiraNya’s
-  rough body.
-- *anRu* – He did it that way back then; now he is doing it this way. As
-  said in SrI rAmAyaNam AraNya kANdam 15.7 “*kriyathAmithi mAm vadha*”
-  (lakshmaNa to SrI rAma – order me in what should be done), eliminating
-  my hurdles, he accepted my eternal service. He also prayed saying in
-  thiruvAimozhi 8.5.7 “*mugappE kUvip paNi koLLAy*” (you should call me
-  and mercifully engage me in service in your divine presence).
-- *periyAr …* – The principle that one will get results which are
-  difficult to attain by surrendering unto great personalities, was
-  manifested towards me by vAttARRAn (emperumAn in thiruvAttARu) who is
-  mercifully resting on striped, radiant, many faced serpent mattress.
-  vishNu purANam kshathrabandhu upAkyAnam “*mahAthmanAm samSrayam
-  abhyupEthO naivAvasIdhathyathi dhurgathOpi*” (Oh vishNu! I have
-  endured great suffering; show your mercy upon me; one who is ignorant
-  and who has reached great personalities will not have any worries) –
-  it is seen in the world that, after surrendering unto great
-  personalities, such great personalities will not act seeing the
-  lowliness of those who accept and the greatness of themselves who are
-  granting; he manifested that towards me. Did he make prahlAdha et al
-  to sing his glories? \[That opportunity was only granted to me\]
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *piriyAdhu …* – Mercifully saying “Serve me without separating”, eliminating my hurdles, he accepted my eternal service; he fulfilled our prayer which was in thiruvAimozhi 2.9 “emmA vIdu” where we asked him to say in thiruvAimozhi 2.9.4 “*enakkE Atchey*” (serve me only). He eliminated my birth as we prayed in thiruviruththam 1 “*poynninRa gyAnam*“, where we said “*inninRa nIrmai ini yAm uRAmai*” (I cannot tolerate this lowly life anymore). He fully accepted our service as we prayed in thiruvAimozhi 2.9 “emmA vIdu” saying in thiruvAimozhi 2.9.4 “*thanakkEyAga*” (exclusively for him).
+- *ariyAgi …* – AzhwAr is recollecting emperumAn’s previous favour for him. \[AzhwArs think about favours done to other devotees as favours done to them\]
+- *ariyAgi* – As SrI narasimha, he effortlessly tore apart hiraNya’s rough body.
+- *anRu* – He did it that way back then; now he is doing it this way. As said in SrI rAmAyaNam AraNya kANdam 15.7 “*kriyathAmithi mAm vadha*” (lakshmaNa to SrI rAma – order me in what should be done), eliminating my hurdles, he accepted my eternal service. He also prayed saying in thiruvAimozhi 8.5.7 “*mugappE kUvip paNi koLLAy*” (you should call me and mercifully engage me in service in your divine presence).
+- *periyAr …* – The principle that one will get results which are difficult to attain by surrendering unto great personalities, was manifested towards me by vAttARRAn (emperumAn in thiruvAttARu) who is mercifully resting on striped, radiant, many faced serpent mattress. vishNu purANam kshathrabandhu upAkyAnam “*mahAthmanAm samSrayam abhyupEthO naivAvasIdhathyathi dhurgathOpi*” (Oh vishNu! I have endured great suffering; show your mercy upon me; one who is ignorant and who has reached great personalities will not have any worries) – it is seen in the world that, after surrendering unto great personalities, such great personalities will not act seeing the lowliness of those who accept and the greatness of themselves who are granting; he manifested that towards me. Did he make prahlAdha et al to sing his glories? \[That opportunity was only granted to me\]
 </details>
 </details>
 </details>

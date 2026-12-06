@@ -181,25 +181,24 @@ However much and however long they might try to find;
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fifth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friends say “You are trying to reach the inconceivable, unreachable emperumAn and feeling anguished” and she says “Irrespective of how distinguished and inconceivable he is, is this norm of approaching him and to be accepted by him, established by me? Isn’t it ancient norm?”
+In the fifth pAsuram, parAnguSa nAyaki‘s friends say “You are trying to reach the inconceivable, unreachable emperumAn and feeling anguished” and she says “Irrespective of how distinguished and inconceivable he is, is this norm of approaching him and to be accepted by him, established by me? Isn’t it ancient norm?”
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -243,50 +242,34 @@ sarvESvara is having mischievous activities to be not perceived and known by tho
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *Azhi valavanai Adharippum* – Surrendering unto emperumAn who has the
-  divine chakra in his right hand.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *Azhi valavanai Adharippum* – Surrendering unto emperumAn who has the divine chakra in his right hand.
 - *Angu* – at that time.
 - *avan* – One who has both supremacy and simplicity.
-- *nammil varavum ellAm* – These acts such as arriving where we are and
-  accepting us.
-- *thOzhiyargAL* – Have you also not immersed in these aspects like I
-  have done?
-- *nammudaiyamE thAn* – Is it as per our ability? Is this norm of
-  surrendering unto him and his fulfilling the desires \[of those who
-  surrendered\], a new one established after creating us?
-- *solluvadhO ingu ariyadhu thAn* – While the actual meaning may be
-  different, it is difficult to speak as you understand it! Should you
-  speak whatever you like since there is no one to stop you?
+- *nammil varavum ellAm* – These acts such as arriving where we are and accepting us.
+- *thOzhiyargAL* – Have you also not immersed in these aspects like I have done?
+- *nammudaiyamE thAn* – Is it as per our ability? Is this norm of surrendering unto him and his fulfilling the desires \[of those who surrendered\], a new one established after creating us?
+- *solluvadhO ingu ariyadhu thAn* – While the actual meaning may be different, it is difficult to speak as you understand it! Should you speak whatever you like since there is no one to stop you?
 
 When the friends ask “Is he not difficult to attain?” she says “don’t you like to hear from me about that?”
 
-- *Uzhi …* – Even when tried to understand by the group of most
-  intelligent persons forever, he will not be understandable.
-  Highlighting that, emperumAn is with such quality.
-- *sUzhal udaiya* – One who has the tactics to capture those who
-  surrender unto him.
-- *sudarkoL* – Having countless auspicious qualities starting with
-  thEjas (radiance).
+- *Uzhi …* – Even when tried to understand by the group of most intelligent persons forever, he will not be understandable. Highlighting that, emperumAn is with such quality.
+- *sUzhal udaiya* – One who has the tactics to capture those who surrender unto him.
+- *sudarkoL* – Having countless auspicious qualities starting with thEjas (radiance).
 - *Adhi* – the one who is the cause of the whole world.
-- *thollai am sOdhi* – Having natural, perfectly radiant, totally
-  distinguished, divine form which is different from other forms.
-- *ninaikkungAl* – If we set out to analyse his greatness. If the
-  distinguished emperumAn becomes easy to approach, can I pursue him or
-  give him up?
+- *thollai am sOdhi* – Having natural, perfectly radiant, totally distinguished, divine form which is different from other forms.
+- *ninaikkungAl* – If we set out to analyse his greatness. If the distinguished emperumAn becomes easy to approach, can I pursue him or give him up?
 </details>
 </details>
 </details>

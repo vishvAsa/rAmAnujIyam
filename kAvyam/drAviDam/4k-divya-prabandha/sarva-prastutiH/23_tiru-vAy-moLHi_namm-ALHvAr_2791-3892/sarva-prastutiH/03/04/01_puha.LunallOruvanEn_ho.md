@@ -250,25 +250,24 @@ The Āḻvār looks on, in bewildering amazement, when the Lord presents Himself
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In first pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) briefly and mercifully explains the principles that are explained in this decad.
+In first pAsuram – AzhwAr briefly and mercifully explains the principles that are explained in this decad.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-In first pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) briefly and mercifully explains [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) being the prakAri (AthmA) of the great elements and their variegated forms.
+In first pAsuram – AzhwAr briefly and mercifully explains emperumAn being the prakAri (AthmA) of the great elements and their variegated forms.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-In first pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) captures [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s qualities and pancha bhUthams which are the cause for the material realm and briefly and mercifully explains the principles that are explained in detail in this decad.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+In first pAsuram – AzhwAr captures bhagavAn‘s qualities and pancha bhUthams which are the cause for the material realm and briefly and mercifully explains the principles that are explained in detail in this decad.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -304,81 +303,28 @@ While speaking about the method of explaining the unparalleled krishNa who is pr
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *pugazhum nal oruvan enkO* –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully
-  explains the meanings that were propounded from [thiruvAimozhi
-  1.1.1](https://divyaprabandham.koyil.org/index.php/2015/03/thiruvaimozhi-1-1-1-uyarvara-uyarnalam/)
-  “*uyarvaRa uyar nalam*” until now, in a single phrase. Should I say
-  that he is the unique person who has distinguished qualities and is
-  praised by Sruthi (vEdham), smruthi, ithihAsa etc? enkO means “should
-  I say?”. First AzhwAr explains the glories of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) due
-  to being with auspicious qualities and further explains his wealth.
-- *pugazhum nal oruvan enkO* – *nal* – Anandham (bliss) – Should I say
-  one who is having auspicious qualities such as bliss etc? *oruvan* –
-  unique – Should I say one who has none equal or greater?
-- *poruvil …* – Like
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) enjoyed the
-  beauty of his divine face and divine crown as in [thiruvAimozhi
-  3.1.1](https://divyaprabandham.koyil.org/index.php/2016/07/thiruvaimozhi-3-1-1-mudichchodhiyay/)
-  “*mudichchOdhiyAy unadhu mugachchOdhi malarndhadhuvO*“, since there is
-  match between his auspicious qualities and wealth, after enjoying his
-  qualities, he is enjoying
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  wealth. *poru* – *oppu* – match. *il* – not present. Should I say he
-  is the matchless earth which has qualities such as patience etc? Since
-  it is said in “*padhbhyAm bhUmi:*” (Earth was created from the divine
-  feet of
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)),
-  AzhwAr is saying it to be matchless.
-- *thigazhum* … – bhUmi which was explained before is hard by nature. To
-  use it effectively, it should be loosened up. So, water which will
-  loosen up earth is explained. Should I call him as water which has the
-  radiance of being the cause and also being the one which removes
-  fatigue?
-- *thI enkO* – If that loosened up earth is still not usable, fire will
-  help prepare it better. Should I call him as fire which has flames
-  that rise up?
-- *vAyu enkO* – If that is too hot, we need air to dry it. Should I call
-  him as air which dries?
-- *nigazhum* – To breathe, everyone needs space. nigazhum – present. Two
-  explanations – 1) even when the four elements (earth, water, fire,
-  air) are destroyed, ether exists (consuming all other elements); 2)
-  alternatively, ether is present such that all other elements rest on
-  it. Thus, the pancha bhUthams (five great elements) which are cause,
-  are explained.
-- *nIL sudara iraNdum enkO* – Now, as a sample to the effect \[of the
-  five great elements\], moon and sun are explained. Sun is present to
-  extract the water from everything \[sucks the water and evaporates\]
-  and moon is present to eliminate the fatigue for everyone
-  \[pleasant\].
-- *igazhvil* – Should I say
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  is everything without leaving anything? krishNa himself said in [SrI
-  bhagavath gIthA](http://githa.koyil.org/) 10.39 “… *mayA vinA
-  yathasyAth na thadhasthi …*” (I am the seed for everything,
-  movable/immovable does not exist without me). Alternatively – Since
-  all these appear as his wealth instead of just some objects, should I
-  say all of these are acceptable instead of being dismissible?
-- *kaNNanaik kUvumARE* – For
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), saying
-  “*poruvil bhUmi*” \[etc\] is not different from arjuna saying “*hE
-  krishNa*” (Oh
-  [krishNa](http://acharyas.koyil.org/index.php/sriman-narayanan/)!).
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pugazhum nal oruvan enkO* – AzhwAr mercifully explains the meanings that were propounded from thiruvAimozhi 1.1.1 “*uyarvaRa uyar nalam*” until now, in a single phrase. Should I say that he is the unique person who has distinguished qualities and is praised by Sruthi (vEdham), smruthi, ithihAsa etc? enkO means “should I say?”. First AzhwAr explains the glories of emperumAn due to being with auspicious qualities and further explains his wealth.
+- *pugazhum nal oruvan enkO* – *nal* – Anandham (bliss) – Should I say one who is having auspicious qualities such as bliss etc? *oruvan* – unique – Should I say one who has none equal or greater?
+- *poruvil …* – Like AzhwAr enjoyed the beauty of his divine face and divine crown as in thiruvAimozhi 3.1.1 “*mudichchOdhiyAy unadhu mugachchOdhi malarndhadhuvO*“, since there is match between his auspicious qualities and wealth, after enjoying his qualities, he is enjoying emperumAn‘s wealth. *poru* – *oppu* – match. *il* – not present. Should I say he is the matchless earth which has qualities such as patience etc? Since it is said in “*padhbhyAm bhUmi:*” (Earth was created from the divine feet of bhagavAn), AzhwAr is saying it to be matchless.
+- *thigazhum* … – bhUmi which was explained before is hard by nature. To use it effectively, it should be loosened up. So, water which will loosen up earth is explained. Should I call him as water which has the radiance of being the cause and also being the one which removes fatigue?
+- *thI enkO* – If that loosened up earth is still not usable, fire will help prepare it better. Should I call him as fire which has flames that rise up?
+- *vAyu enkO* – If that is too hot, we need air to dry it. Should I call him as air which dries?
+- *nigazhum* – To breathe, everyone needs space. nigazhum – present. Two explanations – 1) even when the four elements (earth, water, fire, air) are destroyed, ether exists (consuming all other elements); 2) alternatively, ether is present such that all other elements rest on it. Thus, the pancha bhUthams (five great elements) which are cause, are explained.
+- *nIL sudara iraNdum enkO* – Now, as a sample to the effect \[of the five great elements\], moon and sun are explained. Sun is present to extract the water from everything \[sucks the water and evaporates\] and moon is present to eliminate the fatigue for everyone \[pleasant\].
+- *igazhvil* – Should I say bhagavAn is everything without leaving anything? krishNa himself said in SrI bhagavath gIthA 10.39 “… *mayA vinA yathasyAth na thadhasthi …*” (I am the seed for everything, movable/immovable does not exist without me). Alternatively – Since all these appear as his wealth instead of just some objects, should I say all of these are acceptable instead of being dismissible?
+- *kaNNanaik kUvumARE* – For AzhwAr, saying “*poruvil bhUmi*” \[etc\] is not different from arjuna saying “*hE krishNa*” (Oh krishNa!).
 </details>
 </details>
 </details>

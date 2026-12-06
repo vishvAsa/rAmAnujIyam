@@ -267,74 +267,34 @@ The Saint Maṇavāḷamāmuni through his Tiruvāymoḻi Nūṟṟantāti prais
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the end, [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) says that these 10 pAsurams are told by him after analysing the 1000 pAsurams in thiruvAimozhi which reveal the auspicious qualities of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
+In the end, nammAzhwAr says that these 10 pAsurams are told by him after analysing the 1000 pAsurams in thiruvAimozhi which reveal the auspicious qualities of bhagavAn.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](https://acharyas.koyil.org/index.php/2013/03/22/vadhi-kesari-azhagiya-manavala-jiyar-english/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) says that the result is to understand the most admirable nature of this thiruvAimozhi (decad) among the whole prabandham.
+Subsequently, nammAzhwAr says that the result is to understand the most admirable nature of this thiruvAimozhi (decad) among the whole prabandham.
 
-**Highlights from [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-Similar to [piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)‘s introduction
+Similar to piLLAn‘s introduction
 
-**Highlights from [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)  **
-
-- In the first pAsuram,
-  [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
-  said that one should agree to submit oneself unto
-  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
-  after giving up attachments to other aspects.
-- In the second pAsuram,
-  [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
-  said that after understanding the defects of other (worldly) aspects,
-  one can easily give them up.
-- In the third pAsuram,
-  [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
-  highlighted the nature of what is to be given up briefly.
-- In the fourth pAsuram,
-  [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
-  highlighted the glories of
-  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
-  who is to be pursued.
-- In the fifth pAsuram,
-  [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
-  highlighted the remedy for the internal hurdle which can occur while
-  pursuing
-  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/).
-- In the sixth pAsuram,
-  [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
-  explained that
-  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
-  naturally likes to mix with others.
-- In the seventh pAsuram,
-  [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
-  said that once we have true knowledge about the relationship with
-  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/),
-  one can easily bond with him.
-- In the eighth pAsuram,
-  [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
-  explained that we need not seek out for separate tools to pursue him
-  and we can simply use our body and senses which are given to us by
-  him.
-- In the ninth pAsuram,
-  [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
-  explained that by engaging body and senses for him, the hurdles for
-  devotion towards him will vanish.
-- In the tenth pAsuram,
-  [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
-  highlighted the manthram that is used to worship him.
-- In this pAsuram, he says that these have not been said without
-  analysing; they are said after analysing the well-being of the
-  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  thoroughly. Alternatively, it is explained as something which is
-  constantly meditated upon since it is for the well-being of the
-  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/).
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+- In the first pAsuram, nammAzhwAr said that one should agree to submit oneself unto emperumAn after giving up attachments to other aspects.
+- In the second pAsuram, nammAzhwAr said that after understanding the defects of other (worldly) aspects, one can easily give them up.
+- In the third pAsuram, nammAzhwAr highlighted the nature of what is to be given up briefly.
+- In the fourth pAsuram, nammAzhwAr highlighted the glories of emperumAn who is to be pursued.
+- In the fifth pAsuram, nammAzhwAr highlighted the remedy for the internal hurdle which can occur while pursuing emperumAn.
+- In the sixth pAsuram, nammAzhwAr explained that emperumAn naturally likes to mix with others.
+- In the seventh pAsuram, nammAzhwAr said that once we have true knowledge about the relationship with emperumAn, one can easily bond with him.
+- In the eighth pAsuram, nammAzhwAr explained that we need not seek out for separate tools to pursue him and we can simply use our body and senses which are given to us by him.
+- In the ninth pAsuram, nammAzhwAr explained that by engaging body and senses for him, the hurdles for devotion towards him will vanish.
+- In the tenth pAsuram, nammAzhwAr highlighted the manthram that is used to worship him.
+- In this pAsuram, he says that these have not been said without analysing; they are said after analysing the well-being of the jIvAthmA thoroughly. Alternatively, it is explained as something which is constantly meditated upon since it is for the well-being of the jIvAthmA.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -354,67 +314,52 @@ Orththa – well-analysed
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) of beautiful AzhwArthirunagari which has abundance of ponds (showing rich and beautiful environment) blessed words/phrases which have nice form and meanings with poetic meter in this well-analysed decad in these 1000 pAsurams. It is also explained as “*Orththa ippaththai sEr*” – pursue this well-analysed decad.
+nammAzhwAr of beautiful AzhwArthirunagari which has abundance of ponds (showing rich and beautiful environment) blessed words/phrases which have nice form and meanings with poetic meter in this well-analysed decad in these 1000 pAsurams. It is also explained as “*Orththa ippaththai sEr*” – pursue this well-analysed decad.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-This decad is well-thought-out about [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) in these1000 pAsurams which reveal [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s auspicious qualities.
+This decad is well-thought-out about emperumAn in these1000 pAsurams which reveal bhagavAn‘s auspicious qualities.
 
-**Highlights from [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+Similar to nampiLLai‘s vyAkyAnam.
 
-Similar to [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)‘s vyAkyAnam**
+Similar to nampiLLai‘s vyAkyAnam.
 
-Similar to [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)  **
-
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
 - *sErththadam* – It is explained in 3 different ways
   - *sEr thadam* – ponds which are together
-  - Since sErththadam is followed by thenkurukUr, it is explained as an
-    adjective to the town, i.e., beautiful thirunagari which has many
-    ponds
-  - *sEr* is explained as a verb which indicates approach, bond with
-    etc.
-- *thenkurukUrch chatakOpan sol* – It is the word of the
-  most-trustworthy person (nammAzhwAr)
-- *sIrththodai Ayiram* – poetic aspects such as words, tune etc. It is
-  also explained as pAsurams which reveal collection (*thodai*) of
-  auspicious qualities (*sIr*).
-- *Ayiraththu Orththa ippaththE* – Among the 1000 pAsurams, the most
-  well-wishing decad. Also, it is explained as the decad which analyses
-  what is best for
-  the [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/).
-  Also, it is explained as the decad that is to be constantly meditated
-  upon due to its revealing the best instructions for the
-  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  among the 1000 pAsurams.
+  - Since sErththadam is followed by thenkurukUr, it is explained as an adjective to the town, i.e., beautiful thirunagari which has many ponds
+  - *sEr* is explained as a verb which indicates approach, bond with etc.
+- *thenkurukUrch chatakOpan sol* – It is the word of the most-trustworthy person (nammAzhwAr)
+- *sIrththodai Ayiram* – poetic aspects such as words, tune etc. It is also explained as pAsurams which reveal collection (*thodai*) of auspicious qualities (*sIr*).
+- *Ayiraththu Orththa ippaththE* – Among the 1000 pAsurams, the most well-wishing decad. Also, it is explained as the decad which analyses what is best for the jIvAthmA. Also, it is explained as the decad that is to be constantly meditated upon due to its revealing the best instructions for the jIvAthmA among the 1000 pAsurams.
 
 Thus ends the English translation for thiruvAimozhi 1st centum 2nd decad.
 
-[AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) thiruvadigaLE charaNam  
-[emperumAnAr](https://acharyas.koyil.org/index.php/2012/09/06/emperumanar/) thiruvadigaLE charaNam  
-[piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/) thiruvadigaLE charaNam  
-[nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/) thiruvadigaLE charaNam  
-[nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/) thiruvadigaLE charaNam  
-[vadakkuth thiruvIdhip piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/) thiruvadigaLE charaNam  
-[periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/) thiruvadigaLE charaNam  
-[vAdhi kEsari azhagiya maNavALa jIyar](https://acharyas.koyil.org/index.php/2013/03/22/vadhi-kesari-azhagiya-manavala-jiyar-english/) thiruvadigaLE charaNam  
-[jIyar](https://acharyas.koyil.org/index.php/2012/09/23/azhagiya-manavala-mamunigal/) thiruvadigaLE charaNam
+AzhwAr thiruvadigaLE charaNam  
+emperumAnAr thiruvadigaLE charaNam  
+piLLAn thiruvadigaLE charaNam  
+nanjIyar thiruvadigaLE charaNam  
+nampiLLai thiruvadigaLE charaNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE charaNam  
+periyavAchchAn piLLai thiruvadigaLE charaNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE charaNam  
+jIyar thiruvadigaLE charaNam
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Eleventh pAsuram. [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) says that the result is to understand the most admirable nature of this thiruvAimozhi (decad) among the whole prabandham.
+Eleventh pAsuram. nammAzhwAr says that the result is to understand the most admirable nature of this thiruvAimozhi (decad) among the whole prabandham.
 
 *sErth thadath then kurukUrch chatakOpan sol*  
 *sIrth thodai Ayiraththu Orththa ip paththE*
 
-[nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) of beautiful AzhwArthirunagari which has abundance of ponds (showing rich and beautiful environment) blessed words/phrases which have nice form and meanings with poetic meter in this well-analysed decad in these 1000 pAsurams.
+nammAzhwAr of beautiful AzhwArthirunagari which has abundance of ponds (showing rich and beautiful environment) blessed words/phrases which have nice form and meanings with poetic meter in this well-analysed decad in these 1000 pAsurams.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
@@ -426,16 +371,7 @@ Eleventh pAsuram. [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/n
 
 अति सुन्दर उपवन और तालाबों से घिरे सुन्दर आळ्वारतिरुनगरी के सेत नम्माळ्वार, कृपा कर , १००० पासुरम के भावपुर्ण अर्थो को सुन्दर छंद रुप में प्रसादित कीये है।
 
-अडियेन प्रीती रामानुज दासी 
-
-आधार: <https://divyaprabandham.koyil.org/index.php/2020/05/thiruvaimozhi-1-2-tamil-simple/>
-
-archived in [https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.org/)
-
-प्रमेय (लक्ष्य) – [https://koyil.org](https://koyil.org/)  
-प्रमाण (शास्त्र) – [http://granthams.koyil.org](http://granthams.koyil.org/)  
-प्रमाता (आचार्य) – [http://acharyas.koyil.org](http://acharyas.koyil.org/)  
-श्रीवैष्णव शिक्षा/बालकों का पोर्टल – [http://pillai.koyil.org](https://pillai.koyil.org/)
+अडियेन प्रीती रामानुज दासी
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
@@ -446,16 +382,6 @@ archived in [https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.o
 *सीर्त् तॊडै आयिरत्तु ओर्त्त इप् पत्ते*
 
 सेर्न्दिरुक्कुम् तडागङ्गळैयुडैय अऴगिय तिरुनगरियिल् नम्माऴ्वार् अरुळिच्चॆय्द मुऱैयाऩ सीर्गळिऩ् (पा)मालैयैयुडैय आयिरम् पासुरङ्गळिलुम्, इत्तिरुवाय्मॊऴि उयर्न्ददाग निरूबिक्कप्पट्टऩ।
-
-अडियेऩ् सारदि रामाऩुज तासऩ्
-
-वलैत्तळम् – 
-[https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.org/)
-
-प्रमेयम् (कुऱिक्कोळ्) – <https://koyil.org>  
-प्रमाणम् (क्रन्दङ्गळ्) – <http://granthams.koyil.org/>  
-प्रमादा (आसार्यर्गळ्) – <http://acharyas.koyil.org>  
-श्रीवैष्णवक् कल्वि वलैत्तळम् – <http://pillai.koyil.org>
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
@@ -467,17 +393,6 @@ archived in [https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.o
 शीर्‌त्तॊडै आयिरत्तु ओर्‌त्त इप्पत्ते ॥**  
   
 नम्माऴ्वाररु अत्यंत हेरळवागिरुव कॊळगळिंद तुंबिद सुंदर आऴ्वार्‌तिरुनगरियल्लि आशीर्वाद सहित उच्छरिसिद ई सॊगसाद हत्तु पासुरगळन्न्नु ऒट्टु साविर पासुरगळन्नु हॊंदिद तिरुवाय्मॊऴियु ऒळगॊंडिदॆ ऎंदु हेळुत्तारॆ.
-
-अडियेन् कुमुदवल्लि रामानुज दासि
-
-मूल : <https://divyaprabandham.koyil.org/index.php/2020/05/thiruvaimozhi-1-2-simple/>
-
-आर्कैव् माडलागिदॆ : [https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.org/)
-
-प्रमेयं (लक्ष्य) – [https://koyil.org](https://koyil.org/)  
-प्रमाणं (धर्मग्रंथगळु) – [http://granthams.koyil.org](http://granthams.koyil.org/)  
-प्रमाता (बोधकरु) – [http://acharyas.koyil.org](http://acharyas.koyil.org/)  
-श्रीवैष्णव शिक्षण/मक्कळ पोर्टल् – [http://pillai.koyil.org](https://pillai.koyil.org/)
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
@@ -488,17 +403,6 @@ archived in [https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.o
 शीर्‌ त्तॊडै आयिरत्तु ओर्‌त्त इप्पत्ते
 
 सुंदरमैन सरोवरालतो अलंकरिंचबडि उन्न आळ्वार्तिरुनगरि यॊक्क नम्माळ्वार्ल मनकि चक्कटि ई वेयि पाशुरमुल प्रबंध रूपमुलो अंदमैन भावार्थमुलतो ई पदिगान्नि मनकि अनुग्रहिंचिंदि.
-
-अडियेन् श्रीदेवि रामानुजदासि
-
-मूलमु- <https://divyaprabandham.koyil.org/index.php/2020/05/thiruvaimozhi-1-2-simple/>
-
-पॊंदुपरिचिन स्थानमु – <https://divyaprabandham.koyil.org/>
-
-प्रमेयमु (गम्यमु) – [https://koyil.org](https://koyil.org/)  
-प्रमाणमु (प्रमाण ग्रंथमुलु) – <http://granthams.koyil.org>  
-प्रमात (आचार्युलु) – <http://acharyas.koyil.org>  
-श्रीवैष्णव विद्य / पिल्लल कोसं – [http://pillai.koyil.org](https://pillai.koyil.org/)
 </details>
 </details>
 </details>

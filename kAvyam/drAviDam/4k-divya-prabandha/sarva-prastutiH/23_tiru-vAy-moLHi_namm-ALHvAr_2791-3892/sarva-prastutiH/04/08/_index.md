@@ -85,62 +85,48 @@ Even in this decad, the Āḻvār continues in the feminine state, as is evident
 
 <details><summary>तोताद्रि-सारथिः (en)</summary>
 
-[Previous Decad](https://divyaprabandham.koyil.org/index.php/2017/03/thiruvaimozhi-4-7-seelamilla/)
+Previous Decad
 
-**Highlights from **[thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)**‘s introduction**
+**Highlights from **thirukkurukaippirAn piLLAn**‘s introduction**
 
-[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), even after being greatly anguished due to separation from [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and calling out to him, he did not arrive; AzhwAr then decides himself that emperumAn does not like him and mercifully explains through the words of another person \[as a nAyaki, consort, of emperumAn\] “there is no benefit of my AthmA and its belongings which are disregarded by him; let these be destroyed”.
+AzhwAr, even after being greatly anguished due to separation from emperumAn and calling out to him, he did not arrive; AzhwAr then decides himself that emperumAn does not like him and mercifully explains through the words of another person \[as a nAyaki, consort, of emperumAn\] “there is no benefit of my AthmA and its belongings which are disregarded by him; let these be destroyed”.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-See **[piLLAn](http://acharyas.koyil.org/index.php/pillan/)**‘s introduction.
+See **piLLAn**‘s introduction.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-In eighth decad – Since [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) did not turn towards [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), when AzhwAr called out for emperumAn, AzhwAr thinks emperumAn is not interested in him, highlights the following aspects:
+In eighth decad – Since emperumAn did not turn towards AzhwAr, when AzhwAr called out for emperumAn, AzhwAr thinks emperumAn is not interested in him, highlights the following aspects:
 
-1.  His being the upAyam (means) due to his being attainable for
-    devotees and unreachable for others. 2.  His completeness in being the upEyam (goal) due to being the
-    recipient of \[our\] kainkaryam (service). 3.  His destruction of enemies in disguise, which is an effect of his
-    being the means. 4.  His destroying the hurdles for the desirable aspects. 5.  His destroying the incidental hurdles. 6.  His intellect which enslaves others with his instructions. 7.  His crushing the great enemies. 8.  His destroying the 100 enemies. 9.  His destroying the limbs of the body of his enemy. 10. His destroying all enemies without leaving a trace of them.
+1.  His being the upAyam (means) due to his being attainable for devotees and unreachable for others. 2.  His completeness in being the upEyam (goal) due to being the recipient of \[our\] kainkaryam (service). 3.  His destruction of enemies in disguise, which is an effect of his being the means. 4.  His destroying the hurdles for the desirable aspects. 5.  His destroying the incidental hurdles. 6.  His intellect which enslaves others with his instructions. 7.  His crushing the great enemies. 8.  His destroying the 100 enemies. 9.  His destroying the limbs of the body of his enemy. 10. His destroying all enemies without leaving a trace of them.
 
-Meditating upon these aspects, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I have no need for this AthmA and its belongings which were disregarded by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who favours his devotees” and mercifully speaks about her special detachment, through the words of a consort \[of  lord\] who disregards her own self and belongings which were disregarded by [ISvara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
+Meditating upon these aspects, AzhwAr says “I have no need for this AthmA and its belongings which were disregarded by emperumAn who favours his devotees” and mercifully speaks about her special detachment, through the words of a consort \[of  lord\] who disregards her own self and belongings which were disregarded by ISvara.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+**Highlights from nampiLLai‘s introduction**
 
-In the previous decad, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) called out to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), which made everyone melt; deciding that “even after calling out like this, sarvESvara did not turn towards me due to having disregard for me”, he decides to give up \[his own self and belongings\] thinking “if the lord who is naturally apt for me, is with good qualities and is able to destroy the enemies himself does not want these \[self and belongings\], do I need them?”, and says “I don’t want my self and my belongings which are disregarded by him” and highlights his detachment towards them through the words of another person \[as a consort of the lord\]. This AthmA is desired only because it is desirable for him; when he does not regard this AthmA as desirable, having attachment to that AthmA is as good as previous state \[before enlightenment\] of considering the soul to be the same as body \[and pampering it\];
+In the previous decad, AzhwAr called out to emperumAn, which made everyone melt; deciding that “even after calling out like this, sarvESvara did not turn towards me due to having disregard for me”, he decides to give up \[his own self and belongings\] thinking “if the lord who is naturally apt for me, is with good qualities and is able to destroy the enemies himself does not want these \[self and belongings\], do I need them?”, and says “I don’t want my self and my belongings which are disregarded by him” and highlights his detachment towards them through the words of another person \[as a consort of the lord\]. This AthmA is desired only because it is desirable for him; when he does not regard this AthmA as desirable, having attachment to that AthmA is as good as previous state \[before enlightenment\] of considering the soul to be the same as body \[and pampering it\];
 
-[sthOthra rathnam 57](https://divyaprabandham.koyil.org/index.php/2017/02/sthothra-rathnam-57/) “*na dhEham*” \[is explained here\].
+sthOthra rathnam 57 “*na dhEham*” \[is explained here\].
 
-*na dhEham* – One is so attached to his/her body that it will make one give up the eternal but invisible benefit also just for bodily enjoyment; I don’t want such body. *na prANAn* – the body is desired to sustain one’s prANa (life); I don’t want such prANa. *na cha sukham* – One desires one’s life for it’s joy; I don’t need that joy. I don’t want anything else which supports these. And, all of these are part of the goal for AthmA; I don’t want that AthmA too. Why are you addressing these aspects individually? \[[ALavandhAr](http://acharyas.koyil.org/index.php/alavandhar/) says\] There are many aspects which are outside the kingdom of service at your divine feet.I do not want any of these. *nAtha* – Is there any reason to be desiring for those which are beyond the desire of the owner? \[[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) says\] Alright. In that case, let me eliminate those over time for you. \[ALavandhAr says\] I cannot even tolerate these for even a single moment. You cannot just keep them away, you have to fully destroy them. \[emperumAn asks\] Is this your truthful desire? \[ALavandhAr says\] *thath sathyam* – Truth. *madhu mathana* – If I am not telling the truth, let me suffer the fate of those deceptive persons in front of your highness. SrI rAmAyaNam sundhara kANdam 26.5 “*nahimEjIvithEnArthO naivArthair na cha bhUshaNai: \| vasanthyA rAkshasImadhyE vinA rAmam mahAratham*” (For me who is separated from SrI rAma, the mahAratha (the great charioteer) and living amidst the demoniac ladies, there is no use of my life; no use of any objects; no use of any ornaments) – sIthA pirAtti says “my existence is amidst the demoniac ladies, and I am separated from perumAL (SrI rAma), what is the use of any of these?”.
+*na dhEham* – One is so attached to his/her body that it will make one give up the eternal but invisible benefit also just for bodily enjoyment; I don’t want such body. *na prANAn* – the body is desired to sustain one’s prANa (life); I don’t want such prANa. *na cha sukham* – One desires one’s life for it’s joy; I don’t need that joy. I don’t want anything else which supports these. And, all of these are part of the goal for AthmA; I don’t want that AthmA too. Why are you addressing these aspects individually? \[ALavandhAr says\] There are many aspects which are outside the kingdom of service at your divine feet.I do not want any of these. *nAtha* – Is there any reason to be desiring for those which are beyond the desire of the owner? \[emperumAn says\] Alright. In that case, let me eliminate those over time for you. \[ALavandhAr says\] I cannot even tolerate these for even a single moment. You cannot just keep them away, you have to fully destroy them. \[emperumAn asks\] Is this your truthful desire? \[ALavandhAr says\] *thath sathyam* – Truth. *madhu mathana* – If I am not telling the truth, let me suffer the fate of those deceptive persons in front of your highness. SrI rAmAyaNam sundhara kANdam 26.5 “*nahimEjIvithEnArthO naivArthair na cha bhUshaNai: \| vasanthyA rAkshasImadhyE vinA rAmam mahAratham*” (For me who is separated from SrI rAma, the mahAratha (the great charioteer) and living amidst the demoniac ladies, there is no use of my life; no use of any objects; no use of any ornaments) – sIthA pirAtti says “my existence is amidst the demoniac ladies, and I am separated from perumAL (SrI rAma), what is the use of any of these?”.
 
 Each pAsuram is discussed subsequently.
 
-- [pAsuram
-  1](https://divyaprabandham.koyil.org/index.php/2017/03/thiruvaimozhi-4-8-1-eralum-iraiyonum/)
-- [pAsuram
-  2](https://divyaprabandham.koyil.org/index.php/2017/03/thiruvaimozhi-4-8-2-manimamai/)
-- [pAsuram
-  3](https://divyaprabandham.koyil.org/index.php/2017/03/thiruvaimozhi-4-8-3-mada-nenjal/)
-- [pAsuram
-  4](https://divyaprabandham.koyil.org/index.php/2017/03/thiruvaimozhi-4-8-4-niraivinal/)
-- [pAsuram
-  5](https://divyaprabandham.koyil.org/index.php/2017/03/thiruvaimozhi-4-8-5-thalir-niraththal/)
-- [pAsuram
-  6](https://divyaprabandham.koyil.org/index.php/2017/04/thiruvaimozhi-4-8-6-arivinal-kuraivilla/)
-- [pAsuram
-  7](https://divyaprabandham.koyil.org/index.php/2017/04/thiruvaimozhi-4-8-7-kilaroliyal-kuraivilla/)
-- [pAsuram
-  8](https://divyaprabandham.koyil.org/index.php/2017/04/thiruvaimozhi-4-8-8-varivalaiyal-kuraivilla/)
-- [pAsuram
-  9](https://divyaprabandham.koyil.org/index.php/2017/04/thiruvaimozhi-4-8-9-megalaiyal-kuraivilla/)
-- [pAsuram
-  10](https://divyaprabandham.koyil.org/index.php/2017/04/thiruvaimozhi-4-8-10-udambinal-kuraivilla/)
-- [pAsuram
-  11](https://divyaprabandham.koyil.org/index.php/2017/04/thiruvaimozhi-4-8-11-uyirinal-kuraivilla/)
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 </details>

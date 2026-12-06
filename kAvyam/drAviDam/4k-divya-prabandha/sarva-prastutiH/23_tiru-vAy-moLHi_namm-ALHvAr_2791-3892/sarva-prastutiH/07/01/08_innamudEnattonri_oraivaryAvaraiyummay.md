@@ -188,25 +188,24 @@ The sensual pleasures of sound, sight, smell, touch and taste, assume the garb o
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the eighth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You should bestow your mercy to sever my relationship with this material realm and ensure that I enjoy you eternally through my mind, speech and body”.
+In the eighth pAsuram, AzhwAr says “You should bestow your mercy to sever my relationship with this material realm and ensure that I enjoy you eternally through my mind, speech and body”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -254,78 +253,31 @@ Oh one who is my natural lord. who is manifesting your simplicity to me and who 
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *in amudhu enath thOnRi* – If the end result matches the initial
-  appearance, I could give it up. It is said in [SrI bhagavath gIthA
-  18.38](http://githa.koyil.org/index.php/18-38/) “*agrE’mruthOpamam*”
-  (in the beginning stages (of enjoyment), it feels like nectar); at the
-  end, it turns out to be poison. If the true nature is visible in the
-  beginning, one can at least avoid indulging in it. Even if one is to
-  acquire blame, neglect of duty and subsequent attainment of hell, it
-  is difficult to avoid indulging in them. All the worldly matters have
-  this nature; similar to dhrudharAshtra. While he lacked virtuous
-  inclination in his heart, he too spoke favourable words.
-- Or aivar – The five worldly pleasures acquired through Sabdha etc
-  \[Sabdha, sparSa, rUpa, rasa, gandha\] which are very strong
-  individually.
-- *yAvaraiyum mayakka* – To bewilder everyone from the lowly human
-  beings to the wisest brahmA et al.
-- *nI vaiththa* – Placed by you who are omnipotent. brahmA himself
-  becomes attracted to these worldly pleasures thinking “there is
-  something enjoyable in them” without realising that they were created
-  by him in first place.
-- *munna mAyam ellAm* – all of samsAram which are anAdhi
-  (beginning-less)
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *in amudhu enath thOnRi* – If the end result matches the initial appearance, I could give it up. It is said in SrI bhagavath gIthA 18.38 “*agrE’mruthOpamam*” (in the beginning stages (of enjoyment), it feels like nectar); at the end, it turns out to be poison. If the true nature is visible in the beginning, one can at least avoid indulging in it. Even if one is to acquire blame, neglect of duty and subsequent attainment of hell, it is difficult to avoid indulging in them. All the worldly matters have this nature; similar to dhrudharAshtra. While he lacked virtuous inclination in his heart, he too spoke favourable words.
+- Or aivar – The five worldly pleasures acquired through Sabdha etc \[Sabdha, sparSa, rUpa, rasa, gandha\] which are very strong individually.
+- *yAvaraiyum mayakka* – To bewilder everyone from the lowly human beings to the wisest brahmA et al.
+- *nI vaiththa* – Placed by you who are omnipotent. brahmA himself becomes attracted to these worldly pleasures thinking “there is something enjoyable in them” without realising that they were created by him in first place.
+- *munna mAyam ellAm* – all of samsAram which are anAdhi (beginning-less)
 - *muzhu vEr arindhu* – eliminating with the vAsanA (inclination)
-- *ennai* – I who am fearful of samsAram. emperumAn is satisfied with
-  whatever he has already done. He remains thinking “we have bestowed
-  knowledge”; but that is not sufficient; AzhwAr desires to be fully
-  freed from samsAram.
-- *un chinnamum thirumUrththiyum* – The divine weapons and the matching
-  divine form as said in [thiruvAimozhi
-  6.5.1](https://divyaprabandham.koyil.org/index.php/2018/02/thiruvaimozhi-6-5-1-thuvalil-ma-mani-madam/)
-  “*thavaLa oN sangu chakkaram*” (white coloured radiant conch and
-  chakra), [thiruvAimozhi
-  6.4.9](https://divyaprabandham.koyil.org/index.php/2018/01/thiruvaimozhi-6-4-9-kalakka-ezh-kadal/)
-  “*valakkai Azhi idak kaich changam*” (chakra in right hand and conch
-  in the left hand) and [thiruvAimozhi
-  6-5-10](https://divyaprabandham.koyil.org/index.php/2018/02/thiruvaimozhi-6-5-10-pinnaikol/)
-  “*aravindha lOchanan*” (lotus eyed lord).
-- *sindhiththu …* –  You should mercifully enable me to meditate upon
-  these in my heart, praise you with my speech as a result of the
-  overwhelming experience and to fall at your divine feet. You should
-  mercifully ensure that my mind, speech and body are engaged in you
-  instead of the mouth saying something and the heart thinking something
-  else, or the mouth saying “I am your servitor” but the body serving
-  someone else.
-- *en ammA* – Oh one who is caring towards me like a mother! “*ammE*” is
-  generally used to call out (sambhOdhana (samskrutham), viLi (thamizh))
-  and also to refer to sentient entity; here ammA is used in place of
-  ammE.
-- *en kaNNA* – Oh one who gave meaning to that word (ammA) by
-  practically manifesting it \[as krishNa\]!
-- *imaiyOr tham kula mudhalE* – Are you not presenting yourself to the
-  \[spiritual\] world? Can you not present yourself to me who has the
-  desire of everyone put together?
-- *en ammA …* – Being my lord, who appeared as krishNa thinking “I
-  cannot let others harm my belongings” and protected me! While
-  emperumAn’s incarnation is common for all, AzhwAr thinks it was done
-  specifically for him. While you have engaged the mind, speech and body
-  of the entire \[spiritual\] world in you, what stops you from engaging
-  me in the same manner?
+- *ennai* – I who am fearful of samsAram. emperumAn is satisfied with whatever he has already done. He remains thinking “we have bestowed knowledge”; but that is not sufficient; AzhwAr desires to be fully freed from samsAram.
+- *un chinnamum thirumUrththiyum* – The divine weapons and the matching divine form as said in thiruvAimozhi 6.5.1 “*thavaLa oN sangu chakkaram*” (white coloured radiant conch and chakra), thiruvAimozhi 6.4.9 “*valakkai Azhi idak kaich changam*” (chakra in right hand and conch in the left hand) and thiruvAimozhi 6-5-10 “*aravindha lOchanan*” (lotus eyed lord).
+- *sindhiththu …* –  You should mercifully enable me to meditate upon these in my heart, praise you with my speech as a result of the overwhelming experience and to fall at your divine feet. You should mercifully ensure that my mind, speech and body are engaged in you instead of the mouth saying something and the heart thinking something else, or the mouth saying “I am your servitor” but the body serving someone else.
+- *en ammA* – Oh one who is caring towards me like a mother! “*ammE*” is generally used to call out (sambhOdhana (samskrutham), viLi (thamizh)) and also to refer to sentient entity; here ammA is used in place of ammE.
+- *en kaNNA* – Oh one who gave meaning to that word (ammA) by practically manifesting it \[as krishNa\]!
+- *imaiyOr tham kula mudhalE* – Are you not presenting yourself to the \[spiritual\] world? Can you not present yourself to me who has the desire of everyone put together?
+- *en ammA …* – Being my lord, who appeared as krishNa thinking “I cannot let others harm my belongings” and protected me! While emperumAn’s incarnation is common for all, AzhwAr thinks it was done specifically for him. While you have engaged the mind, speech and body of the entire \[spiritual\] world in you, what stops you from engaging me in the same manner?
 </details>
 </details>
 </details>

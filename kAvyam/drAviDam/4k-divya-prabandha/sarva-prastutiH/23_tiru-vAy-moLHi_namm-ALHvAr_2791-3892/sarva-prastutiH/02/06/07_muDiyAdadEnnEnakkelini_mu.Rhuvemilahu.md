@@ -223,25 +223,24 @@ Be freed, and never again shall they enter the cruel abyss, bottomless.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the seventh pAsuram – when asked “Are you satisfied with having acquired everything?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies “due to the special attention/mercy given by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) to me, even my relatives and their relatives became uplifted from this samsAram (material realm); after this, is there anything left for me to attain?”.
+In the seventh pAsuram – when asked “Are you satisfied with having acquired everything?”, AzhwAr replies “due to the special attention/mercy given by emperumAn to me, even my relatives and their relatives became uplifted from this samsAram (material realm); after this, is there anything left for me to attain?”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s help towards me reached up to all those who are related to my clan and uplifted them all”.
+Subsequently, AzhwAr says “emperumAn‘s help towards me reached up to all those who are related to my clan and uplifted them all”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Seventh pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s favouring towards me reached to my relatives and their relatives too”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Seventh pAsuram – AzhwAr says “emperumAn‘s favouring towards me reached to my relatives and their relatives too”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -274,7 +273,7 @@ naragaththu – hell named samsAram (material realm – where we live now)
 enRum – forever  
 sErdhal – reach, be present  
 mARinar – avoided  
-ini – thus, after [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) showing his partiality towards my whole clan and those who are related to that clan  
+ini – thus, after emperumAn showing his partiality towards my whole clan and those who are related to that clan  
 enakkEl – for me  
 mudiyAdhadhu – impossible  
 en – is it there?
@@ -282,92 +281,45 @@ en – is it there?
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who consumed all worlds \[during praLayam\] (as he cannot exist without protecting them), (further, since he has the same attachment towards me) having great affection, arrived at me and entered into me considering my relationship as a servitor to him as the only reason and did not leave me unlike those worlds are let out by him \[during srushti\]; due to this reason, he would drive away the densely available abundant diseases (such as avidhyA (ignorance), karma (virtues/vices), vAsanA (impressions) etc) for those who are related to me in seven generations before me (ancestors) and after me (descendants); such relatives will ever avoid reaching this hot hell named samsAram (material realm) where there is no relief; thus, after emperumAn showed his partiality towards my whole clan and those who are related to that clan, is there anything impossible for me to do?
+emperumAn who consumed all worlds \[during praLayam\] (as he cannot exist without protecting them), (further, since he has the same attachment towards me) having great affection, arrived at me and entered into me considering my relationship as a servitor to him as the only reason and did not leave me unlike those worlds are let out by him \[during srushti\]; due to this reason, he would drive away the densely available abundant diseases (such as avidhyA (ignorance), karma (virtues/vices), vAsanA (impressions) etc) for those who are related to me in seven generations before me (ancestors) and after me (descendants); such relatives will ever avoid reaching this hot hell named samsAram (material realm) where there is no relief; thus, after emperumAn showed his partiality towards my whole clan and those who are related to that clan, is there anything impossible for me to do?
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
 - *mudiyAdhadhu en enakkEl ini* – is there anything impossible for me?
 
-When asked “How are you saying this?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says
+When asked “How are you saying this?”, AzhwAr says
 
-- *muzhu* … – Whatever turmoil universe goes through when caught in the
-  danger of praLayam (annihilation) until it enters his stomach,
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  goes through the same until he enters my heart. Even after this, is
-  there anything impossible for me?
-- *adiyEn uL pugundhAn* – he entered me seeing our relationship \[as
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) the
-  master – me the servant\]
-- *uL pugundhAn* – mixed like water mixing with water seamlessly; unlike
-  the universe entering him without any real desire, he entered in me
-  with great desire. In the example of
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  and universe – bhagavAn needs to protect the universe and the universe
-  needs to be protected by bhagavAn – so bhagavAn consumes the universe
-  to protect it; but in the case of
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), bhagavAn
-  has great desire towards AzhwAr and enters into AzhwAr (without Azhwar
-  having same attachment towards bhagavAn).
-- *agalvAnum allan ini* – For the universe, once the praLayam is over
-  \[and srushti begins\], it will be spat out again; but for
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  there is no such restriction \[he would be there in
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s heart
-  permanently\] – He will not even contemplate about separation to start
-  with. He is not bound by karma like [chEthanas
-  (jIvAthmAs)](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  who separate due to pApa (sins) and be together due to sukrutham
-  (virtues).
+- *muzhu* … – Whatever turmoil universe goes through when caught in the danger of praLayam (annihilation) until it enters his stomach, emperumAn goes through the same until he enters my heart. Even after this, is there anything impossible for me?
+- *adiyEn uL pugundhAn* – he entered me seeing our relationship \[as emperumAn the master – me the servant\]
+- *uL pugundhAn* – mixed like water mixing with water seamlessly; unlike the universe entering him without any real desire, he entered in me with great desire. In the example of bhagavAn and universe – bhagavAn needs to protect the universe and the universe needs to be protected by bhagavAn – so bhagavAn consumes the universe to protect it; but in the case of AzhwAr, bhagavAn has great desire towards AzhwAr and enters into AzhwAr (without Azhwar having same attachment towards bhagavAn).
+- *agalvAnum allan ini* – For the universe, once the praLayam is over \[and srushti begins\], it will be spat out again; but for emperumAn there is no such restriction \[he would be there in AzhwAr‘s heart permanently\] – He will not even contemplate about separation to start with. He is not bound by karma like chEthanas (jIvAthmAs) who separate due to pApa (sins) and be together due to sukrutham (virtues).
 
-When asked “If [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) has so much affection towards you, would he only protect you like a palm tree that gives shade only to itself?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies,
+When asked “If emperumAn has so much affection towards you, would he only protect you like a palm tree that gives shade only to itself?” AzhwAr replies,
 
-- *sedi Ar …* – sedi – pApam – sins. Sorrows which are abundantly filled
-  with sins. Eliminating densely abundant sins \[here sedi is explained
-  as dense like a bush\]. Diseases/sufferings which arise from
-  attachment to worldly pleasures, considering oneself as unworthy and
-  separation from experiencing
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
-  Driving them away with their traces. Was it not explained already in
-  thiruvAimozhi 2.6.4 “*uLLa nOygaL ellAm thurandhu*” (eliminating all
-  diseases)? There, it was explained in the context of
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/); now its
-  explained in the context of his relatives and their relatives.
+- *sedi Ar …* – sedi – pApam – sins. Sorrows which are abundantly filled with sins. Eliminating densely abundant sins \[here sedi is explained as dense like a bush\]. Diseases/sufferings which arise from attachment to worldly pleasures, considering oneself as unworthy and separation from experiencing bhagavAn. Driving them away with their traces. Was it not explained already in thiruvAimozhi 2.6.4 “*uLLa nOygaL ellAm thurandhu*” (eliminating all diseases)? There, it was explained in the context of AzhwAr; now its explained in the context of his relatives and their relatives.
 
 How did they drive out these diseases?
 
-- *emar* – nothing else; just by being related to me, their diseases are
-  driven away.
+- *emar* – nothing else; just by being related to me, their diseases are driven away.
 
 What type of relations?
 
-- *kIzh mEl ezhu piRappum* – 21 generations. 7 generations including him
-  – 3 generations before him, himself and 3 generations after him; 7
-  generations before that and 7 generations after that.
-- *vidiyA vennaragaththu* – In the naraka lOkam of yama, when the
-  (pApa/sinful) karma is exhausted, there is relief. But there is no
-  relief in this material realm. In narakam (hell), the sufferings are
-  obvious, but here the sufferings are not obvious \[we get deceived to
-  think that these actual sufferings are not so bad\].
-- *enRum sErdhal mARinarE* – forever they avoid reaching this material
-  realm. Neither do I need to pray for that, nor does he need to
-  specifically think about that. It is due to special affection
-  (partiality) shown towards me that all those who are related to me
-  also get benefited. So, nothing is impossible for me.
+- *kIzh mEl ezhu piRappum* – 21 generations. 7 generations including him – 3 generations before him, himself and 3 generations after him; 7 generations before that and 7 generations after that.
+- *vidiyA vennaragaththu* – In the naraka lOkam of yama, when the (pApa/sinful) karma is exhausted, there is relief. But there is no relief in this material realm. In narakam (hell), the sufferings are obvious, but here the sufferings are not obvious \[we get deceived to think that these actual sufferings are not so bad\].
+- *enRum sErdhal mARinarE* – forever they avoid reaching this material realm. Neither do I need to pray for that, nor does he need to specifically think about that. It is due to special affection (partiality) shown towards me that all those who are related to me also get benefited. So, nothing is impossible for me.
 </details>
 </details>
 </details>

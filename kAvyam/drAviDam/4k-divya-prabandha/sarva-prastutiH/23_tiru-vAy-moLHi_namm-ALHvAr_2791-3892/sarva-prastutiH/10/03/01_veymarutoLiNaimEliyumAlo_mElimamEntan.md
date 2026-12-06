@@ -204,25 +204,24 @@ The Koels coo the love-songs and the peacocks are seen strutting about; Kṛṣ�
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the first pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) is in pain of separation thinking that emperumAn is leaving and further becomes anguished by the sounds of birds such as cuckoo etc and by the glance of emperumAn; she informs this state to him as if informing it to her friends.
+In the first pAsuram, parAnguSa nAyaki is in pain of separation thinking that emperumAn is leaving and further becomes anguished by the sounds of birds such as cuckoo etc and by the glance of emperumAn; she informs this state to him as if informing it to her friends.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -270,154 +269,46 @@ Pair of shoulders which resemble bamboo, became lean; ignoring the weakness of m
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *vEy …* – Due to having nice circumference and freshness, the
-  shoulders can be compared to bamboo – such shoulders are becoming lean
-  – says parAnguSa nAyaki, just as informing to a prideful prince “your
-  garden is getting destroyed”. Her becoming weak is directly being
-  witnessed by krishNa instead of hearing from others (like before), by
-  looking at her shoulders. Thinking about her bewilderment, just as one
-  would step into a flood, the shoulders became lean even while he was
-  present there. Even his physical presence is of no use, when there is
-  separation in the heart; the weakness which is a result of such
-  separation, cannot be stopped from occurring. She is informing about
-  the weakening of her shoulders as if saying “your shoulders are
-  becoming weak”! This AthmA remains a prakAra (attribute) for bhagavAn
-  to not differentiate between dhEvadhaththa (a jIvAthmA) and vAsudhEva
-  (paramAthmA). When you unite with me where will you relax yourself?
-  Usually he will rest on her shoulders and relax as said in
-  thirunedundhaNdagam 13 “*melliyal thOL thOyndhAy*” (drowned in the
-  shoulder of tender sIthA).
-- *iNai* – See the torment undergone by the pair of shoulders which are
-  praised by your for their beautiful togetherness! She is of the nature
-  of praising her own beauty; she is repeating what she heard from him.
-  Now, they are as good as achit (matter) even if you arrive.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vEy …* – Due to having nice circumference and freshness, the shoulders can be compared to bamboo – such shoulders are becoming lean – says parAnguSa nAyaki, just as informing to a prideful prince “your garden is getting destroyed”. Her becoming weak is directly being witnessed by krishNa instead of hearing from others (like before), by looking at her shoulders. Thinking about her bewilderment, just as one would step into a flood, the shoulders became lean even while he was present there. Even his physical presence is of no use, when there is separation in the heart; the weakness which is a result of such separation, cannot be stopped from occurring. She is informing about the weakening of her shoulders as if saying “your shoulders are becoming weak”! This AthmA remains a prakAra (attribute) for bhagavAn to not differentiate between dhEvadhaththa (a jIvAthmA) and vAsudhEva (paramAthmA). When you unite with me where will you relax yourself? Usually he will rest on her shoulders and relax as said in thirunedundhaNdagam 13 “*melliyal thOL thOyndhAy*” (drowned in the shoulder of tender sIthA).
+- *iNai* – See the torment undergone by the pair of shoulders which are praised by your for their beautiful togetherness! She is of the nature of praising her own beauty; she is repeating what she heard from him. Now, they are as good as achit (matter) even if you arrive.
 - *AlO!* – The great sorrow is revealed by *AlO*.
-- *melivum en thanimaiyum* – My weakness and loneliness are unlike those
-  of the worldly people. They are unlike your weakness and loneliness;
-  this is the loneliness when you are with me and the weakness when we
-  are together. This is much beyond what is explained in [thiruvAimozhi
-  4.2.10](https://divyaprabandham.koyil.org/index.php/2016/12/thiruvaimozhi-4-2-10-en-seygen/)
-  “*pon sey pUN men mulaikkenRu meliyumE*” (She desires such thuLasi to
-  decorate her withered bosom which has pale complexion; since her
-  desire is not fulfilled, she has become weak), [thiruvAimozhi
-  9.7.10](https://divyaprabandham.koyil.org/index.php/2019/08/thiruvaimozhi-9-7-10-thagavanru/)
-  “*miga mEni meliveydhi*” (body greatly wizened) and [thiruvAimozhi
-  9.9.2](https://divyaprabandham.koyil.org/index.php/2019/09/thiruvaimozhi-9-9-2-pugalidam-arigilam/)
-  “*thamiyamAlO*” (lonely us). They were all felt in his absence; now,
-  the sorrow is felt in his presence. For the one who says as in
-  [thiruvAimozhi
-  9.7.9](https://divyaprabandham.koyil.org/index.php/2019/08/thiruvaimozhi-9-7-9-pundhuzhay-mudiyarkku/)
-  “*thAm thammaik koNdagaldhal thagavanRu*” (moving away from me does
-  not match his mercy after knowing himself) that if he leaves he has to
-  place himself there and leave \[which is impossible\], due to her
-  loving attitude towards him, she can say that he has left, while he is
-  present there with her. Neither has he left to return nor is he
-  thinking to leave; it is not possible for him to leave her. Even he
-  starts wondering “Have we really separated from her?” looking at her
-  body truly becoming weak. As, both of them are crazy for each other as
-  if eating UmaththangAy (a plant product, which causes hallucination),
-  there is no scope for either of them to acquire clarity. This is his
-  great fortune. He had not seen her sufferings previously; he has only
-  heard from her friends and others; SrI rAmAyaNam yudhdha kANdam 5.6
-  *“vAhivAtha …”* (Oh wind!) etc; now he is seeing it with his own eyes.
-  Now, she is telling whatever she would share with her friends usually.
-- *yAdhum nOkkA* – Not considering anything. Not seeing the weakness in
-  the shoulders, her loneliness etc.
-- *kAmaru kuyilgaLum* – kAmarudhal – desire. Since their union will not
-  lead to separation, such unions are desirous. They don’t have the fear
-  of their union ending in separation.
-- *kuyilgaLum* – Not only you, even these cuckoos have become harmful.
-  You seem good when compared to the entities you send to harm me.
-- *kUvumAlO* – Should they not shut their mouth seeing my state? Seeing
-  my sorrow in separation, should they not avoid making sounds thinking
-  “our sound will be like poison for her”? SrI rAmAyaNam kishkindhA
-  kANdam 3.33 “*kasya nArAdhayathE chiththam*” (whose heart does not
-  become enchanted) – her state is such that one will place the sword
-  back in its pouch on seeing her.
-- *kaNa mayil* – Unlike those \[like rAma\] would remain alone in
-  suffering and torment others by keeping them lonely, these peacocks
-  are together.
-- *avai* – Since they appear like dhrushtivisham (like a snake’s poison
-  which harms on being seen), she is saying “those” by keeping her face
-  away, since she is not able to tolerate seeing them. They are
-  tormenting her being in a group.
-- *kalandhu* – They are not retracting thinking “at this stage, if we
-  unite that will kill that girl”.
-- *AlumAlO* – After physically observing the peacocks dancing as a
-  result of the bliss of their union, she is turning her face away and
-  saying “*avai*“. First part of SrI rAmAyaNam kishkindhA kANdam 1.40 is
-  explained here. *mayUrasya* – AzhwAr is thinking that rAvaNa is
-  separating anything seen in pairs. Did he not carry away the spouse of
-  the peacock? *vanE* – He did not separate them in SrI ayOdhyA! He
-  separated them in the secluded forest where they are meant to enjoy
-  with each other. *rakshasA na hruthA priyA* – Only these were spared
-  from separation by this cruel killer!
-- *Amaruvu …* – At this stage, he should have been thinking as in SrI
-  rAmAyaNam kishkindhA kANdam 30.10 “*katham EshA bhavishyathi*” (how is
-  she doing now), instead of doing that, he is setting out to protect
-  his dependents. There are herds of cattle which move around with you –
-  they are cows; to tend them. As said in periyAzhwAr thirumozhi 3.6.9
-  “*mEyndha pullum kadaivAy vazhi sOra*” (to let the gazed grass slip
-  out of the mouth), the cattle sustain themselves by being with krishNa
-  and nothing else.
-- *inam* – Even if we are in the group which is protected by him, he
-  will only think about protecting everyone together; he protects only
-  those who are in groups.
-- *nI pOkku oru pagal* – The daytime in which you go; or the daytime
-  when you are away; another explanation – the daytime in which you stay
-  away from me to go and protect the cows.
+- *melivum en thanimaiyum* – My weakness and loneliness are unlike those of the worldly people. They are unlike your weakness and loneliness; this is the loneliness when you are with me and the weakness when we are together. This is much beyond what is explained in thiruvAimozhi 4.2.10 “*pon sey pUN men mulaikkenRu meliyumE*” (She desires such thuLasi to decorate her withered bosom which has pale complexion; since her desire is not fulfilled, she has become weak), thiruvAimozhi 9.7.10 “*miga mEni meliveydhi*” (body greatly wizened) and thiruvAimozhi 9.9.2 “*thamiyamAlO*” (lonely us). They were all felt in his absence; now, the sorrow is felt in his presence. For the one who says as in thiruvAimozhi 9.7.9 “*thAm thammaik koNdagaldhal thagavanRu*” (moving away from me does not match his mercy after knowing himself) that if he leaves he has to place himself there and leave \[which is impossible\], due to her loving attitude towards him, she can say that he has left, while he is present there with her. Neither has he left to return nor is he thinking to leave; it is not possible for him to leave her. Even he starts wondering “Have we really separated from her?” looking at her body truly becoming weak. As, both of them are crazy for each other as if eating UmaththangAy (a plant product, which causes hallucination), there is no scope for either of them to acquire clarity. This is his great fortune. He had not seen her sufferings previously; he has only heard from her friends and others; SrI rAmAyaNam yudhdha kANdam 5.6 *“vAhivAtha …”* (Oh wind!) etc; now he is seeing it with his own eyes. Now, she is telling whatever she would share with her friends usually.
+- *yAdhum nOkkA* – Not considering anything. Not seeing the weakness in the shoulders, her loneliness etc.
+- *kAmaru kuyilgaLum* – kAmarudhal – desire. Since their union will not lead to separation, such unions are desirous. They don’t have the fear of their union ending in separation.
+- *kuyilgaLum* – Not only you, even these cuckoos have become harmful. You seem good when compared to the entities you send to harm me.
+- *kUvumAlO* – Should they not shut their mouth seeing my state? Seeing my sorrow in separation, should they not avoid making sounds thinking “our sound will be like poison for her”? SrI rAmAyaNam kishkindhA kANdam 3.33 “*kasya nArAdhayathE chiththam*” (whose heart does not become enchanted) – her state is such that one will place the sword back in its pouch on seeing her.
+- *kaNa mayil* – Unlike those \[like rAma\] would remain alone in suffering and torment others by keeping them lonely, these peacocks are together.
+- *avai* – Since they appear like dhrushtivisham (like a snake’s poison which harms on being seen), she is saying “those” by keeping her face away, since she is not able to tolerate seeing them. They are tormenting her being in a group.
+- *kalandhu* – They are not retracting thinking “at this stage, if we unite that will kill that girl”.
+- *AlumAlO* – After physically observing the peacocks dancing as a result of the bliss of their union, she is turning her face away and saying “*avai*“. First part of SrI rAmAyaNam kishkindhA kANdam 1.40 is explained here. *mayUrasya* – AzhwAr is thinking that rAvaNa is separating anything seen in pairs. Did he not carry away the spouse of the peacock? *vanE* – He did not separate them in SrI ayOdhyA! He separated them in the secluded forest where they are meant to enjoy with each other. *rakshasA na hruthA priyA* – Only these were spared from separation by this cruel killer!
+- *Amaruvu …* – At this stage, he should have been thinking as in SrI rAmAyaNam kishkindhA kANdam 30.10 “*katham EshA bhavishyathi*” (how is she doing now), instead of doing that, he is setting out to protect his dependents. There are herds of cattle which move around with you – they are cows; to tend them. As said in periyAzhwAr thirumozhi 3.6.9 “*mEyndha pullum kadaivAy vazhi sOra*” (to let the gazed grass slip out of the mouth), the cattle sustain themselves by being with krishNa and nothing else.
+- *inam* – Even if we are in the group which is protected by him, he will only think about protecting everyone together; he protects only those who are in groups.
+- *nI pOkku oru pagal* – The daytime in which you go; or the daytime when you are away; another explanation – the daytime in which you stay away from me to go and protect the cows.
 
 When asked “Isn’t it just one daytime!” she says,
 
-- *Ayiram …* – Don’t think about us to be like you. For those who are
-  always craving for your togetherness, there is no separate desire for
-  night time and day time. SrIvishNu purANam 5.13.59 “*yathAbdha kOti
-  prathima: kshaNasthEna vinAbavath*” (When separated from krishNa, a
-  moment will feel like millions of years).
+- *Ayiram …* – Don’t think about us to be like you. For those who are always craving for your togetherness, there is no separate desire for night time and day time. SrIvishNu purANam 5.13.59 “*yathAbdha kOti prathima: kshaNasthEna vinAbavath*” (When separated from krishNa, a moment will feel like millions of years).
 
 emperumAn thought “We did not leave; we did not think about leaving as well; while we are here, she is thinking that I have left and is being tormented by these entities! What an amazing love she has for me?” and mercifully glanced at her. She says,
 
-- *thAmaraik kaNgaL koNdIrdhiyAlO* – It is better if you go to tend the
-  cows rather than glancing at me like this. Some explain this as
-  parAnkuSa nAyaki explaining emperumAn’s glance from previous
-  occasions; but “*Irdhi*” (piercing, in present tense) indicates that
-  she is talking about present only.
+- *thAmaraik kaNgaL koNdIrdhiyAlO* – It is better if you go to tend the cows rather than glancing at me like this. Some explain this as parAnkuSa nAyaki explaining emperumAn’s glance from previous occasions; but “*Irdhi*” (piercing, in present tense) indicates that she is talking about present only.
 
 Even after parAnkuSa nAyaki says this, he does not take his eyes off her. She says,
 
-- *thagavilai* – You have no mercy towards the world; there is none who
-  can stop his mercy. While emperumAn is tormenting us, why is she upset
-  towards those who are inimical towards us? One has annadhOsham (defect
-  in the food consumed) and the other has samsarga dhOsham (defect in
-  friendship); hence, isn’t it natural that they will be inimical
-  towards us? Peacock, being subrahmaNya’s vehicle, has defect in
-  friendship; cuckoo, due to consuming crow’s food, has defect in its
-  food.
-- *nI thagavu ilai* – You have no mercy. She who called him in
-  [thiruvAimozhi
-  2.4.6](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-4-6-thagavudaiyavane/)
-  “*thagavudaiyavanE*” (oh merciful one!), is now saying *thagavilai* in
-  his presence. You are merciless. The first thagavilai says that he is
-  merciless and the second indicates that he has mercy for worldly
-  people; alternatively – both thagavilai mean he is merciless. The
-  reason for the repetition is to indicate that she is working to
-  establish that emperumAn is merciless as said in SrIvishNu purANam
-  5.18.30 “*Evam ArthAsu yOshithsu krupA kasya na jAyathE*” (If the
-  girls are suffering like this, who will not have mercy?)
+- *thagavilai* – You have no mercy towards the world; there is none who can stop his mercy. While emperumAn is tormenting us, why is she upset towards those who are inimical towards us? One has annadhOsham (defect in the food consumed) and the other has samsarga dhOsham (defect in friendship); hence, isn’t it natural that they will be inimical towards us? Peacock, being subrahmaNya’s vehicle, has defect in friendship; cuckoo, due to consuming crow’s food, has defect in its food.
+- *nI thagavu ilai* – You have no mercy. She who called him in thiruvAimozhi 2.4.6 “*thagavudaiyavanE*” (oh merciful one!), is now saying *thagavilai* in his presence. You are merciless. The first thagavilai says that he is merciless and the second indicates that he has mercy for worldly people; alternatively – both thagavilai mean he is merciless. The reason for the repetition is to indicate that she is working to establish that emperumAn is merciless as said in SrIvishNu purANam 5.18.30 “*Evam ArthAsu yOshithsu krupA kasya na jAyathE*” (If the girls are suffering like this, who will not have mercy?)
 </details>
 </details>
 </details>

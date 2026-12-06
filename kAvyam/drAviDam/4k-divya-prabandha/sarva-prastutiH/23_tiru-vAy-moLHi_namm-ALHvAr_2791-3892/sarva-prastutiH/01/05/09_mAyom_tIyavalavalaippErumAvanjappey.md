@@ -311,91 +311,51 @@ vAnOr – for the nithyasUris
 thanith thalaivan – singular controller  
 malarAL – to SrI mahAlakshmi who resides in the lotus flower  
 maindhan – one who has most enjoyable youth  
-evvuyirkkum – for all [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s  
+evvuyirkkum – for all jIvAthmAs  
 thAyOn – having motherly affection  
 thammAn – being the controller of himself  
 en ammAn – my master who is not letting me leave him  
 ammA mUrththiyai – one who has that distinct and beautiful form  
 sArnthu – approached  
-mAyOm – cannot finish both [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and myself. If not separated, both [perumAL](http://acharyas.koyil.org/index.php/sriman-narayanan/) and [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) can sustain themselves.
+mAyOm – cannot finish both emperumAn and myself. If not separated, both perumAL and AzhwAr can sustain themselves.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) has an amazing nature where he being a pure hearted child, accepted  the poisonous milk of the devil pUthanA (who was having ill-intentions, who was constantly chattering, who was having immeasurable deceitfulness) as nectar to kill her. He is the singular controller of nithyasUris (eternally liberated), who has the enjoyable youth for SrI mahAlakshmi’s pleasure, who has motherly affection towards all beings and who is my master (for not failing me). I approached such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who has distinct and great form, so both he and I can sustain ourselves.
+emperumAn has an amazing nature where he being a pure hearted child, accepted  the poisonous milk of the devil pUthanA (who was having ill-intentions, who was constantly chattering, who was having immeasurable deceitfulness) as nectar to kill her. He is the singular controller of nithyasUris (eternally liberated), who has the enjoyable youth for SrI mahAlakshmi’s pleasure, who has motherly affection towards all beings and who is my master (for not failing me). I approached such emperumAn who has distinct and great form, so both he and I can sustain ourselves.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *mAyOm* – Since
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s state is
-  “separation means death”, AzhwAr says we will not leave and die. Here
-  “we” (plural) indicates AzhwAr and his friends/relatives/dependents.
-  It can also refer to AzhwAr and
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  both of whom cannot bear the separation.
-- *thIya alavalaip perumA vanjap pEy vIya* – As explained in hari vamsam
-  53 “*sthanyam thadhvishasammisram rasyamAsIjjagadhgurO:*” (For the one
-  who killed pUthanA to save the universe and thus was called universal
-  preceptor (krishNa), the poisonous breast milk became nectar) –
-  pUthanA who came to kill krishNa, the root cause of everything (if
-  krishNa is killed the whole universe will cease to exist), who was
-  saying sweet words like yasOdhA – she disguised as yasOdhA with
-  ill-intentions and even made
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  who is svathassarvagya (naturally fully knowledegable) himself wonder
-  if she was yasOdhA herself.
-- *thUya kuzhaviyAy* – Even though he has all the wealth and opulence,
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  behaved like an innocent child.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mAyOm* – Since AzhwAr‘s state is “separation means death”, AzhwAr says we will not leave and die. Here “we” (plural) indicates AzhwAr and his friends/relatives/dependents. It can also refer to AzhwAr and emperumAn both of whom cannot bear the separation.
+- *thIya alavalaip perumA vanjap pEy vIya* – As explained in hari vamsam 53 “*sthanyam thadhvishasammisram rasyamAsIjjagadhgurO:*” (For the one who killed pUthanA to save the universe and thus was called universal preceptor (krishNa), the poisonous breast milk became nectar) – pUthanA who came to kill krishNa, the root cause of everything (if krishNa is killed the whole universe will cease to exist), who was saying sweet words like yasOdhA – she disguised as yasOdhA with ill-intentions and even made bhagavAn who is svathassarvagya (naturally fully knowledegable) himself wonder if she was yasOdhA herself.
+- *thUya kuzhaviyAy* – Even though he has all the wealth and opulence, emperumAn behaved like an innocent child.
 
 But if he is an innocent child, why was not he killed by the poison?
 
-- *vidappAlamudhA* – The poison became nectarean to him – but his birth
-  itself causes destruction to the asuras.
-- *mAyan* – He is so amazing that he converts poison to nectar, protects
-  himself, thus protecting all of us (if he died, we also would have
-  died). Since pUthaNa was offering the poisonous milk purely for
-  krishNa (not for herself and not for others), it became nectar – since
-  anything that was offered exclusively to
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
-  he will accept that happily.
+- *vidappAlamudhA* – The poison became nectarean to him – but his birth itself causes destruction to the asuras.
+- *mAyan* – He is so amazing that he converts poison to nectar, protects himself, thus protecting all of us (if he died, we also would have died). Since pUthaNa was offering the poisonous milk purely for krishNa (not for herself and not for others), it became nectar – since anything that was offered exclusively to bhagavAn, he will accept that happily.
 
 Who was the one who changed pUthanA’s poison to nectar?
 
-- *vAnOr thanith thalaivan* – The exclusive leader of ayarvaRum
-  amarargaL (nithyasUris)
-- *malarAL maindhan* – the divine couple who is served by nithyasUris as
-  explained in thiruvAimozhi 8.1.4 “d*hEvimArAvAr thirumagaL bhUmi Eva
-  maRRamarar AtcheyvAr*” (nithyasUris serve
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  with his divine consorts as ordered by them). maindhan indicates one
-  who is suitable for SrI mahAlakshmi. Due to his connection with her,
-  he is eternally youthful.
-- *evvuyirkkum thAyOn* – One who has motherly affection towards all
-  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s.
-- *thammAn* –
-  [sarvEsvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-- *ennammAn* – One who ensured that I did not leave him and give up my
-  life. Keeping me in a higher position than nithyasUris and all other
-  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s
-  and giving me special blessings.
-- *am mA mUrththiyaich chArndhE* – surrendering unto such great
-  personality who has a distinctly beautiful form and thus be protected.
+- *vAnOr thanith thalaivan* – The exclusive leader of ayarvaRum amarargaL (nithyasUris)
+- *malarAL maindhan* – the divine couple who is served by nithyasUris as explained in thiruvAimozhi 8.1.4 “d*hEvimArAvAr thirumagaL bhUmi Eva maRRamarar AtcheyvAr*” (nithyasUris serve bhagavAn with his divine consorts as ordered by them). maindhan indicates one who is suitable for SrI mahAlakshmi. Due to his connection with her, he is eternally youthful.
+- *evvuyirkkum thAyOn* – One who has motherly affection towards all jIvAthmAs.
+- *thammAn* – sarvEsvaran
+- *ennammAn* – One who ensured that I did not leave him and give up my life. Keeping me in a higher position than nithyasUris and all other jIvAthmAs and giving me special blessings.
+- *am mA mUrththiyaich chArndhE* – surrendering unto such great personality who has a distinctly beautiful form and thus be protected.
 </details>
 </details>
 </details>

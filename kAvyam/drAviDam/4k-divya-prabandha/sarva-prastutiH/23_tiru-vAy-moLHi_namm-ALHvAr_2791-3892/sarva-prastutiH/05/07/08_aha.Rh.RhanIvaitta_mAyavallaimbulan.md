@@ -197,25 +197,24 @@ The Āḻvār pleaded, in the preceding song, that He should not be despised by 
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the eighth pAsuram, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) asks “Did I banish you?” and [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies “You have placed me in this samsAram where the worldly pleasures such as Sabdha (sound) etc are active; is that not an act of banishing?”.
+In the eighth pAsuram, emperumAn asks “Did I banish you?” and AzhwAr replies “You have placed me in this samsAram where the worldly pleasures such as Sabdha (sound) etc are active; is that not an act of banishing?”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -253,84 +252,50 @@ piLandhAnE – Oh one who tore!
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-I have truly well understood the senses which are created by you, having amazing nature (of not mixing with each other) and not defeatable, to banish those who are turning away from you;  am fearing that you are pushing me away into the difficult mud; Oh controller of sirIvararamangai dhivyadhESam, which is having tall mansions with carbuncles which are having shining light. Oh one who being my lord, tore bakAsura’s beak; and who is difficult to enter. Implies that – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying “though [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is omnipotent in this manner, he did not help me and is pushing me away”.
+I have truly well understood the senses which are created by you, having amazing nature (of not mixing with each other) and not defeatable, to banish those who are turning away from you;  am fearing that you are pushing me away into the difficult mud; Oh controller of sirIvararamangai dhivyadhESam, which is having tall mansions with carbuncles which are having shining light. Oh one who being my lord, tore bakAsura’s beak; and who is difficult to enter. Implies that – AzhwAr is saying “though emperumAn is omnipotent in this manner, he did not help me and is pushing me away”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *agaRRa nI vaiththa* – You who are omnipotent, have placed this as said in SrI bhagavath gIthA 7.14 “*mama mAyA dhurathyayA*” (my creation is difficult to crossover) for those who are not attached to you.
+- *mAya aim pulangaL Am avai* – The five senses which will capture everyone and which will engage all people of the world. You who are the sarvESvara, have placed these to drive away those who are not attached to you.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+When asked “How did you know these?”, AzhwAr replies
 
-- *agaRRa nI vaiththa* – You who are omnipotent, have placed this as
-  said in [SrI bhagavath gIthA
-  7.14](http://githa.koyil.org/index.php/7-14/) “*mama mAyA
-  dhurathyayA*” (my creation is difficult to crossover) for those who
-  are not attached to you.
-- *mAya aim pulangaL Am avai* – The five senses which will capture
-  everyone and which will engage all people of the world. You who are
-  the
-  [sarvESvara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
-  have placed these to drive away those who are not attached to you.
+- *nangu aRindhanan* – Since I received unblemished knowledge and devotion as said in thiruvAimozhi 1.1.1 “*mayarvaRa madhi nalam*“, I have understood this well.
 
-When asked “How did you know these?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies
+emperumAn asks “If I kept them to banish those who are not devoted me, why does it bother you?”, AzhwAr says,
 
-- *nangu aRindhanan* – Since I received unblemished knowledge and
-  devotion as said in thiruvAimozhi 1.1.1 “*mayarvaRa madhi nalam*“, I
-  have understood this well.
-
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) asks “If I kept them to banish those who are not devoted me, why does it bother you?”, AzhwAr says,
-
-- *agaRRi ennaiyum nI arum sERRil vIzhththi kaNdAy* – You seem to be
-  intent on separating me from you and pushing me too who cannot sustain
-  myself without you into this worldly pleasure without any option to
-  escape. Why is
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who is
-  seeking help from emperumAn, blaming emperumAn and highlighting him as
-  a cruel person? AzhwAr thinks – those who are merciful \[i.e.,
-  emperumAn\] will help eventually thinking “this is going to cause
-  great harm for my reputation”. While I have no connection
-  \[attachment\] with my body, are you trying to keep me here and
-  pushing me away from you?
-- *pagark kadhir* – pugar and pagar mean radiance/splendour. Oh leader
-  of sirIvaramangai dhivyadhESam which is having tall mansions having
-  great radiance, and precious gems studded in them.
-- *pagaRkadhir* – If said this way, this line will mean – the mansions
-  which rise upto the sun and having radiant gems. pagal – Adhithya –
-  sun.
-- *enRum* … – Oh one who is unreachable for those who are not devoted to
-  you. You banish those who are not devoted to you, and also destroy
-  them!
-- *endhAy* – Do you have to do this to me who am distinguished \[i.e.,
-  having distinguished relationship with you\]?
-- *puLLin vAy piLandhAnE* –
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  asks “What is stopping you from reaching me?” and
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “As you
-  destroyed bakAsuran, you mercifully destroy my connection to this
-  world as well”.
+- *agaRRi ennaiyum nI arum sERRil vIzhththi kaNdAy* – You seem to be intent on separating me from you and pushing me too who cannot sustain myself without you into this worldly pleasure without any option to escape. Why is AzhwAr who is seeking help from emperumAn, blaming emperumAn and highlighting him as a cruel person? AzhwAr thinks – those who are merciful \[i.e., emperumAn\] will help eventually thinking “this is going to cause great harm for my reputation”. While I have no connection \[attachment\] with my body, are you trying to keep me here and pushing me away from you?
+- *pagark kadhir* – pugar and pagar mean radiance/splendour. Oh leader of sirIvaramangai dhivyadhESam which is having tall mansions having great radiance, and precious gems studded in them.
+- *pagaRkadhir* – If said this way, this line will mean – the mansions which rise upto the sun and having radiant gems. pagal – Adhithya – sun.
+- *enRum* … – Oh one who is unreachable for those who are not devoted to you. You banish those who are not devoted to you, and also destroy them!
+- *endhAy* – Do you have to do this to me who am distinguished \[i.e., having distinguished relationship with you\]?
+- *puLLin vAy piLandhAnE* – emperumAn asks “What is stopping you from reaching me?” and AzhwAr says “As you destroyed bakAsuran, you mercifully destroy my connection to this world as well”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Eighth pAsuram. [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) asks “Did I banish you?” and [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies “You have placed me in this samsAram where the worldly pleasures such as Sabdha (sound) etc are active; is that not an act of banishing?”
+Eighth pAsuram. emperumAn asks “Did I banish you?” and AzhwAr replies “You have placed me in this samsAram where the worldly pleasures such as Sabdha (sound) etc are active; is that not an act of banishing?”
 
 *agaRRa nI vaiththa mAya val aim pulangaL Am avai nangaRindhanan*  
 *agaRRi ennaiyum nI arunjERRil vIzhththi kaNdAy*  
 *pagark kadhir maNi mAda nIdu sirIvaramangai vANanE! enRum*  
 *pugaRkariya endhAy puLLin vAy piLandhAnE!*
 
-I have truly well understood the senses which are created by you, having amazing nature (of not mixing with each other) and not defeatable, to banish those who are turning away from you. I am fearing that you are pushing me away into the difficult mud. Oh controller of sirIvararamangai dhivyadhESam, which is having tall mansions with carbuncles which are having shining light! Oh one who being my lord, tore bakAsura’s beak and who is difficult to enter! Implies that – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying “though [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is omnipotent in this manner, he did not help me and is pushing me away”.
+I have truly well understood the senses which are created by you, having amazing nature (of not mixing with each other) and not defeatable, to banish those who are turning away from you. I am fearing that you are pushing me away into the difficult mud. Oh controller of sirIvararamangai dhivyadhESam, which is having tall mansions with carbuncles which are having shining light! Oh one who being my lord, tore bakAsura’s beak and who is difficult to enter! Implies that – AzhwAr is saying “though emperumAn is omnipotent in this manner, he did not help me and is pushing me away”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>

@@ -178,25 +178,24 @@ Alas! what am I and what is mine?
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fifth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “If you are abandoning me considering that I can attain you with my own effort, is there anything known as I and mine? I will only perish”.
+In the fifth pAsuram, AzhwAr says “If you are abandoning me considering that I can attain you with my own effort, is there anything known as I and mine? I will only perish”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -235,76 +234,37 @@ Just as iron drank water to cure its heat, to eliminate the fatigue of my AthmA,
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
 - *pOra vittu ittu* – Abandoning me and pushing me away from you.
 - *ennai* – I, who have no other refuge.
-- *nI* – You, who brought me up to this level starting from srushti
-  (creation); you who are the protector of all.
+- *nI* – You, who brought me up to this level starting from srushti (creation); you who are the protector of all.
 - *ennai* – I, who am the ultimate state of ignorance and inability.
-- *nI* – You, who are complete in knowledge and ability. It looks like
-  pushing someone who is not able to reach the shore, in to the river.
-- *ennai nI* – There is one person who is blind and lame; there is
-  another person who has fit eyes and legs; AzhwAr is asking “who will
-  lead whom?” As said in jithanthE sthOthram “*naiva kinchith
-  parOkshanthE prathyakshOsi na kaSchith*” (There is nothing that you
-  are unaware of; you are not known by anyone).
-- *nI* – You, who are said as in [nAnmugan thiruvandhAdhi
-  60](https://divyaprabandham.koyil.org/index.php/2018/08/nanmugan-thiruvandhadhi-60/)
-  “*AL pArththuzhi tharuvAy*” (searches for devotees) and [thiruvAimozhi
-  2.7.6](https://divyaprabandham.koyil.org/index.php/2016/05/thiruvaimozhi-2-7-6-madhusudhanai-anri/)
-  “*edhir sUzhal pukku*” (comes across from the opposite side and
-  catches).
-- *puRam pOkkal uRRAl* – If you are determined to engage me outside of
-  you. If you abandon me considering that I can take care of my own
-  destiny.
-- *pinnai yAn Araik koNdu eththai* – After being abandoned by you who
-  are omnipotent, what means can I, who am unable, pursue, and to attain
-  what goal? AzhwAr is saying “*Arai*” (by whom) to indicate that the
-  goal can be attained with the help of a sentient being and not merely
-  with insentient activities \[such as karma, gyAna, bhakthi yOgam\].
-- *andhO* – It is sad that I have to advice you who said in SrI
-  bhagavath gIthA 18.66 “*mAm Ekam SaraNam vraja*” (surrender unto me
-  only)!
+- *nI* – You, who are complete in knowledge and ability. It looks like pushing someone who is not able to reach the shore, in to the river.
+- *ennai nI* – There is one person who is blind and lame; there is another person who has fit eyes and legs; AzhwAr is asking “who will lead whom?” As said in jithanthE sthOthram “*naiva kinchith parOkshanthE prathyakshOsi na kaSchith*” (There is nothing that you are unaware of; you are not known by anyone).
+- *nI* – You, who are said as in nAnmugan thiruvandhAdhi 60 “*AL pArththuzhi tharuvAy*” (searches for devotees) and thiruvAimozhi 2.7.6 “*edhir sUzhal pukku*” (comes across from the opposite side and catches).
+- *puRam pOkkal uRRAl* – If you are determined to engage me outside of you. If you abandon me considering that I can take care of my own destiny.
+- *pinnai yAn Araik koNdu eththai* – After being abandoned by you who are omnipotent, what means can I, who am unable, pursue, and to attain what goal? AzhwAr is saying “*Arai*” (by whom) to indicate that the goal can be attained with the help of a sentient being and not merely with insentient activities \[such as karma, gyAna, bhakthi yOgam\].
+- *andhO* – It is sad that I have to advice you who said in SrI bhagavath gIthA 18.66 “*mAm Ekam SaraNam vraja*” (surrender unto me only)!
 - *enadhu enbadhen yAn enabdhen* – AzhwAr is saying “I am gone”.
-- *nIr …* – Just as a hot iron \[object like rod\] will absorb the water
-  to reduce its fever \[heat\], you showed your perfectly enjoyable
-  nature and captivated me, to fully enjoy my AthmA, .
-- *en Ar uyirai Arap paruga* – I thought you united with me to eliminate
-  my fatigue; but it seems that you showed yourself to me to eliminate
-  your own fatigue. You showed yourself to me for your own sake.
-  Alternative explanation – vibhakthi vyathyayam (case should be
-  changed) \[i.e. Aruyirai should be changed to Aruyir – dhvithIyA
-  vibhakthi (accusative case) should be changed to prathamA (nominative
-  case)\]; to have my AthmA drink you fully; in this case, it will mean
-  “Just as hot iron will drink water to eliminate the heat, oh one who
-  previously remained perfectly enjoyable for me and allowed me to drink
-  you to eliminate all my heat!” \[in the first explanation, emperumAn
-  is equated to hot iron and in the alternative explanation, AzhwAr is
-  equated to hot iron\]
-- *enadhu enbadhen yAn enbadhen* – When asked “If the result is yours,
-  should you also not have a part in the means?” AzhwAr says “Is there
-  any separate faculty for me? Is there an entity named ‘I’ which can
-  remain separate from you? Is there anyone else other than the SarIri
-  (AthmA) who can protect the SarIra (body)? \[Here bhagavAn is AthmA
-  and AzhwAr is the body\]”
+- *nIr …* – Just as a hot iron \[object like rod\] will absorb the water to reduce its fever \[heat\], you showed your perfectly enjoyable nature and captivated me, to fully enjoy my AthmA, .
+- *en Ar uyirai Arap paruga* – I thought you united with me to eliminate my fatigue; but it seems that you showed yourself to me to eliminate your own fatigue. You showed yourself to me for your own sake. Alternative explanation – vibhakthi vyathyayam (case should be changed) \[i.e. Aruyirai should be changed to Aruyir – dhvithIyA vibhakthi (accusative case) should be changed to prathamA (nominative case)\]; to have my AthmA drink you fully; in this case, it will mean “Just as hot iron will drink water to eliminate the heat, oh one who previously remained perfectly enjoyable for me and allowed me to drink you to eliminate all my heat!” \[in the first explanation, emperumAn is equated to hot iron and in the alternative explanation, AzhwAr is equated to hot iron\]
+- *enadhu enbadhen yAn enbadhen* – When asked “If the result is yours, should you also not have a part in the means?” AzhwAr says “Is there any separate faculty for me? Is there an entity named ‘I’ which can remain separate from you? Is there anyone else other than the SarIri (AthmA) who can protect the SarIra (body)? \[Here bhagavAn is AthmA and AzhwAr is the body\]”
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Fifth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “If you are abandoning me considering that I can attain you with my own effort, is there anything known as I and mine? I will only perish”.
+Fifth pAsuram. AzhwAr says “If you are abandoning me considering that I can attain you with my own effort, is there anything known as I and mine? I will only perish”.
 
 *pOra vittittu ennai nI puRam pOkkal uRRAl pinnai yAn*  
 *Araik koNdu eththai andhO enadhenbadhen? yAnenbadhen?  

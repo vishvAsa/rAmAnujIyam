@@ -329,97 +329,54 @@ The philosophy of ‘Tattva’ (truth), ‘Hita’ (Path) and ‘Puruṣārtha�
 
 <details><summary>तोताद्रि-सारथिः (en)</summary>
 
-[![bhagavan-nammazhwar](https://divyaprabandham.koyil.org/wp-content/uploads/2015/03/bhagavan-nammazhwar.jpg)](https://divyaprabandham.koyil.org/wp-content/uploads/2015/03/bhagavan-nammazhwar.jpg)[srIman nArAyaNan](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) and [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
+srIman nArAyaNan and nammAzhwAr
 
-**Highlights from [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-Note: This section is seen at the end of [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s overall introduction.
+Note: This section is seen at the end of nanjIyar‘s overall introduction.
 
-In the first thiruvAimozhi (decad), [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) by the divine mercy of [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) fully visualizes [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) as the complete personality (in svarUpam (true nature), rUpam (forms), guNam (auspicious qualities), vibhUthi (wealth)), [sarvEswaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) (the controller of every one), sriya:pathi (the divine consort of [srI mahAlakshmi](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)) and the one who is revealed through vEdham which is glorified as apaurushEyam (not written by an individual) and most authentic scripture. Having experienced that, being overwhelmed with bliss out of that experience, he speaks about the same and instructs his heart/mind to serve the lotus feet of such glorious [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
+In the first thiruvAimozhi (decad), nammAzhwAr by the divine mercy of emperumAn fully visualizes bhagavAn as the complete personality (in svarUpam (true nature), rUpam (forms), guNam (auspicious qualities), vibhUthi (wealth)), sarvEswaran (the controller of every one), sriya:pathi (the divine consort of srI mahAlakshmi) and the one who is revealed through vEdham which is glorified as apaurushEyam (not written by an individual) and most authentic scripture. Having experienced that, being overwhelmed with bliss out of that experience, he speaks about the same and instructs his heart/mind to serve the lotus feet of such glorious bhagavAn.
 
-Just like a person who first sees (researches) an ocean will subsequently analyse each wave, gem that is found in the ocean etc which are found in the ocean, [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) enjoys those qualities which are collectively mentioned in the first decad in a more detailed manner in the subsequent decads. [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) is not the first one to follow this method – vAlmIki, vyAsa et al, who are the authors of srI rAmAyaNam, mahAbhAratham, etc., respectively have also pursued this approach of first explaining something in short and subsequently in great detail.
+Just like a person who first sees (researches) an ocean will subsequently analyse each wave, gem that is found in the ocean etc which are found in the ocean, AzhwAr enjoys those qualities which are collectively mentioned in the first decad in a more detailed manner in the subsequent decads. AzhwAr is not the first one to follow this method – vAlmIki, vyAsa et al, who are the authors of srI rAmAyaNam, mahAbhAratham, etc., respectively have also pursued this approach of first explaining something in short and subsequently in great detail.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](https://acharyas.koyil.org/index.php/2013/03/22/vadhi-kesari-azhagiya-manavala-jiyar-english/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Note: This section is seen at the end of [vAdhi kEsari azhagiya maNavALa jIyar](https://acharyas.koyil.org/index.php/2013/03/22/vadhi-kesari-azhagiya-manavala-jiyar-english/)‘s overall introduction.
+Note: This section is seen at the end of vAdhi kEsari azhagiya maNavALa jIyar‘s overall introduction.
 
-[nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) highlights the supremacy of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) in this first thiruvAimozhi (decad).
+nammAzhwAr highlights the supremacy of bhagavAn in this first thiruvAimozhi (decad).
 
-- In the 1st pAsuram (verse),
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)’s
-  vilakshaNa guNam (unique qualities), vibhUthi (wealth) and vigraha
-  yOgam (divine forms) are explained.
-- In the 2nd pAsuram,
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
-  vilakshaNa svarUpam (unique nature) on which the previously explained
-  aspects are anchored/resting is explained.
-- In the 3nd pAsuram, his endless relationship with this material world
-  is explained.
-- In the next 3 pAsurams  it is explained that – all
-  [sentients](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  and
-  [insentients](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) which
-  are within this material world, wholly depend on
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  for their nature, existence, actions etc.
-- In the 4th  pAsuram it is explained that all entities are by nature
-  dependent
-  on [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  per sAmAnAdhikaraNyam (sarIra/sarIri bhAvam – everything having
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  as the common substratum).
-- In the 5th pAsuram, it is because of vaiyadhikaraNyam (being distinct
-  from everything else) he protects everyone by supporting existence of
-  each entity is explained.
-- In the 6th pAsuram, again per sAmAnAdhikaraNyam he controls all
-  actions of all entities.
+- In the 1st pAsuram (verse), bhagavAn’s vilakshaNa guNam (unique qualities), vibhUthi (wealth) and vigraha yOgam (divine forms) are explained.
+- In the 2nd pAsuram, bhagavAn‘s vilakshaNa svarUpam (unique nature) on which the previously explained aspects are anchored/resting is explained.
+- In the 3nd pAsuram, his endless relationship with this material world is explained.
+- In the next 3 pAsurams  it is explained that – all sentients and insentients which are within this material world, wholly depend on bhagavAn for their nature, existence, actions etc.
+- In the 4th  pAsuram it is explained that all entities are by nature dependent on bhagavAn per sAmAnAdhikaraNyam (sarIra/sarIri bhAvam – everything having bhagavAn as the common substratum).
+- In the 5th pAsuram, it is because of vaiyadhikaraNyam (being distinct from everything else) he protects everyone by supporting existence of each entity is explained.
+- In the 6th pAsuram, again per sAmAnAdhikaraNyam he controls all actions of all entities.
 - In the 7th pAsuram, the sarIra-Athma sambhandham is explained.
-- In the 8th pAsuram, it is explained that there is no other
-  [Iswara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  (controller) 
-  than [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  himself.
-- In the 9th pAsuram, concepts which are explained by avaidhikas (ones
-  who do not accept vEdham as authority) are refuted clearly.
-- In the 10th pAsuram,
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
-  vyApakathvam (omnipresence) is explained.
-- In the 11th pAsuram,
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  being the master of everyone/everything is explained to establish his
-  supremacy over everything else.
+- In the 8th pAsuram, it is explained that there is no other Iswara (controller) than bhagavAn himself.
+- In the 9th pAsuram, concepts which are explained by avaidhikas (ones who do not accept vEdham as authority) are refuted clearly.
+- In the 10th pAsuram, bhagavAn‘s vyApakathvam (omnipresence) is explained.
+- In the 11th pAsuram, bhagavAn being the master of everyone/everything is explained to establish his supremacy over everything else.
 
-**Highlights from [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-Note: This section is seen at the end of [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)‘s overall introduction.
+Note: This section is seen at the end of periyavAchchAn piLLai‘s overall introduction.
 
-In addition to what is explained by [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/), [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/) also highlights some beautiful aspects.
+In addition to what is explained by nanjIyar, periyavAchchAn piLLai also highlights some beautiful aspects.
 
-He highlights the meaning of the first pAsuram of thiruvAimozhi nicely. That is “[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is opposite to all defects and the abode of all auspicious qualities, having divine form which manifests such divine qualities, being the master of [srI mahAlakshmi](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/), being the master of nithyasUris who enjoy these wonderful aspects of his in paramapadham, out of his unlimited mercy, ignoring my defects, out of unconditional grace and great attachment towards me, dispelled my ignorance completely and blessed me with great knowledge and devotion towards him. Thus, I shall now serve his lotus feet and be uplifted”. 
-Saying this, [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) attempts to engage in the loving service to [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/). From this we can see that, in the beginning of the prabandham itself, the establishment of the object of the glorification (*sudaradi – the glowing lotus feet of [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)*) as well as bowing down reverentially (*thozhudhu ezhu*) are present.
+He highlights the meaning of the first pAsuram of thiruvAimozhi nicely. That is “bhagavAn who is opposite to all defects and the abode of all auspicious qualities, having divine form which manifests such divine qualities, being the master of srI mahAlakshmi, being the master of nithyasUris who enjoy these wonderful aspects of his in paramapadham, out of his unlimited mercy, ignoring my defects, out of unconditional grace and great attachment towards me, dispelled my ignorance completely and blessed me with great knowledge and devotion towards him. Thus, I shall now serve his lotus feet and be uplifted”. Saying this, nammAzhwAr attempts to engage in the loving service to emperumAn. From this we can see that, in the beginning of the prabandham itself, the establishment of the object of the glorification (*sudaradi – the glowing lotus feet of emperumAn*) as well as bowing down reverentially (*thozhudhu ezhu*) are present.
 
-- [pAsuram
-  1](https://divyaprabandham.koyil.org/?p=1903 "thiruvAimozhi – 1.1.1 – uyarvaRa uyarnalam")
-- [pAsuram
-  2](https://divyaprabandham.koyil.org/?p=1969 "thiruvAimozhi – 1.1.2 – mananagamalamaRa")
-- [pAsuram
-  3](https://divyaprabandham.koyil.org/?p=1985 "thiruvAimozhi – 1.1.3 – ilanathu udaiyanithu")
-- [pAsuram
-  4](https://divyaprabandham.koyil.org/?p=1996 "thiruvAimozhi – 1.1.4 – nAm avan")
-- [pAsuram
-  5](https://divyaprabandham.koyil.org/?p=2026 "thiruvAimozhi – 1.1.5 – avaravar thamathamathu")
-- [pAsuram
-  6](https://divyaprabandham.koyil.org/?p=2063 "thiruvAimozhi – 1.1.6 – ninRanar irunthanar")
-- [pAsuram
-  7](https://divyaprabandham.koyil.org/?p=2110 "thiruvAimozhi – 1.1.7 – thidavisumbu erivaLi")
-- [pAsuram
-  8](https://divyaprabandham.koyil.org/?p=2124 "thiruvAimozhi – 1.1.8 – surar aRivaru nilai")
-- [pAsuram
-  9](https://divyaprabandham.koyil.org/?p=2151 "thiruvAimozhi – 1.1.9 – uLan enil uLan")
-- [pAsuram
-  10](https://divyaprabandham.koyil.org/?p=2165 "thiruvAimozhi – 1.1.10 – parantha thaN paravai")
-- [pAsuram
-  11](https://divyaprabandham.koyil.org/?p=2174 "thiruvAimozhi – 1.1.11 – kara visumbu")
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
@@ -459,7 +416,7 @@ This decad is the summary of thiruvAimozhi. First three pAsurams are the summary
 
 श्रीः  श्रीमते शठकोपाय नमः  श्रीमते रामानुजाय नमः  श्रीमत् वरवरमुनये नमः
 
-[तनियन्लु](https://divyaprabandham.koyil.org/index.php/2021/05/thiruvaimozhi-thaniyans-telugu-simple/)
+तनियन्लु
 
 अनंत शुभ गुणालकु निलयुडु, दिव्य स्वरूपुडु, उभय विभूतुलकु नायकुडु, वेदमुलचे वॆल्लडि चेयबडिनवाडु, अंतटा व्यापिंचि उन्नवाडु, प्रति ऒक्करिनी नियंत्रिंचुवाडु, चिदचित्तुललो अंत्यरामिगा उंडि वारिनि पालिंचु श्रियः पति अयिन सर्वेश्वरुडु अंदरि कंटे गॊप्पवाडु. ऎंबॆरुमान् गुरिंचिन ई गुणालनु नम्माळ्वारुलु ई पदिगमुलो विवरिस्तू, भगवान् तनकि अनुग्रहिंचिन दिव्यमैन ज्ञान भक्तुलनु तलचुकुंटू आनंदपडुतुन्नानु.
 

@@ -166,25 +166,24 @@ At holy Aṉantapuram, the city bounded by walls of solid gold.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the tenth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “The glories of those who serve emperumAn in thiruvananthapuram are beyond words”.
+In the tenth pAsuram, AzhwAr says “The glories of those who serve emperumAn in thiruvananthapuram are beyond words”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -217,32 +216,22 @@ The moment that emperumAn is referred to as “Sriya:pathi” (husband of SrI ma
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *mAyndhaRum vinaigaL thAmE mAdhava enna* – As we recite the divine
-  names of the mother and father, the sorrows earned since time
-  immemorial will go on their own.
-- *mAdhavA enna – mAyndhu aRum vinaigaL* – As we call him “father”, he
-  will become pleased \[and rid us of our sorrows\].
-- *Eyndha …* – Those who can serve my lord in thiruvananthapuram which
-  has an apt golden fort, offering flowers etc and approaching him.
-- *andham il pugazhinArE* – Not just as said in [thiruvAimozhi
-  10.2.5](https://divyaprabandham.koyil.org/index.php/2019/10/thiruvaimozhi-10-2-5-punniyam-seydhu/)
-  “*amararAvAr*” (they will become like nithyasUris), but will be as
-  said in thiruviruththam 79 “*viNNuLArilum sIriyar*” (they are greater
-  than nityasUris).
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mAyndhaRum vinaigaL thAmE mAdhava enna* – As we recite the divine names of the mother and father, the sorrows earned since time immemorial will go on their own.
+- *mAdhavA enna – mAyndhu aRum vinaigaL* – As we call him “father”, he will become pleased \[and rid us of our sorrows\].
+- *Eyndha …* – Those who can serve my lord in thiruvananthapuram which has an apt golden fort, offering flowers etc and approaching him.
+- *andham il pugazhinArE* – Not just as said in thiruvAimozhi 10.2.5 “*amararAvAr*” (they will become like nithyasUris), but will be as said in thiruviruththam 79 “*viNNuLArilum sIriyar*” (they are greater than nityasUris).
 </details>
 </details>
 </details>

@@ -171,25 +171,24 @@ The Āḻvār rejoices that Tirumōkūr, the safe haven, is near at hand. It is 
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the ninth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) speaks about his own benefit of reaching thirumOgUr which is his protection.
+In the ninth pAsuram, AzhwAr speaks about his own benefit of reaching thirumOgUr which is his protection.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -229,37 +228,23 @@ kALamEgam emperumAn is having a divine form with clean pond like divine feet, bl
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *maNith thadaththu adi* – His divine feet resemble a clean pond.
-  Rejuvenating divine feet.
-- *malark kaNgaL* – The divine eyes resemble a flower blossomed in such
-  pond.
-- *pavaLach chevvAy* – The celestial lord who has coral like reddish
-  divine lips and four huge divine shoulders which appear like their own
-  ornaments. When we travel along with him in his company, his
-  rejuvenating form, his smile, glance etc which reveal his joy, his
-  divine shoulders, which give shade, where we can take shelter and
-  remain fearlessly as if we are inside a stone fort. He always travels
-  with the desire for victory; he will always be having his hand in the
-  weapon thinking “what hurdle we may face enroute?”
-- *asurarai enRum thuNikkum val arattan* – Very prideful/strong person
-  who always severs the demoniac persons.
-- *uRai pozhil thirumOgUr* – thirumOgUr, the abode which has garden and
-  where he eternally resides. Just as saying “The den where the lion
-  dwells”.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *maNith thadaththu adi* – His divine feet resemble a clean pond. Rejuvenating divine feet.
+- *malark kaNgaL* – The divine eyes resemble a flower blossomed in such pond.
+- *pavaLach chevvAy* – The celestial lord who has coral like reddish divine lips and four huge divine shoulders which appear like their own ornaments. When we travel along with him in his company, his rejuvenating form, his smile, glance etc which reveal his joy, his divine shoulders, which give shade, where we can take shelter and remain fearlessly as if we are inside a stone fort. He always travels with the desire for victory; he will always be having his hand in the weapon thinking “what hurdle we may face enroute?”
+- *asurarai enRum thuNikkum val arattan* – Very prideful/strong person who always severs the demoniac persons.
+- *uRai pozhil thirumOgUr* – thirumOgUr, the abode which has garden and where he eternally resides. Just as saying “The den where the lion dwells”.
 - *naNiththu* – We have reached – it is very close.
 - *nammudai nal araN* – The abode which gives us protection.
 - *nAm adaindhanamE* – We, who are seeking protection, have reached.
@@ -267,7 +252,7 @@ See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Ninth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) speaks about his own benefit of reaching thirumOgUr which is his protection.
+Ninth pAsuram. AzhwAr speaks about his own benefit of reaching thirumOgUr which is his protection.
 
 *maNiththadaththadi malark kaNgaL pavaLach chevvAy*  
 *aNikkoL nAl thadandhOL dheyvam asurarai enRum*  

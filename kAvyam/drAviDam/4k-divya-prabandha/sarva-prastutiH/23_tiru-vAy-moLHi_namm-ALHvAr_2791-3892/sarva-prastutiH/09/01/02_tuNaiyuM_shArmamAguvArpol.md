@@ -166,25 +166,24 @@ Take note, pinning your faith on others.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the second pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Instead of the discardable ones who pretend to be benevolent but only look out for personal benefits, hold on to the son of dhaSaratha who is only focussed on being benevolent towards others”.
+In the second pAsuram, AzhwAr says “Instead of the discardable ones who pretend to be benevolent but only look out for personal benefits, hold on to the son of dhaSaratha who is only focussed on being benevolent towards others”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -223,69 +222,32 @@ The relatives and others, pretending to be companions and refuge, and pretendin
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *thuNai …* – thuNai means being a companion and sharing the joy and
-  sorrow as said in SrI rAmAyaNam kishkinthA kANdam 5.18 “*Ekam dhu:kham
-  sukham cha nau*“ (sharing sorrow and joy); sArvu means when there is
-  no other refuge, themselves being the refuge. This is as how krishNa
-  remained the companion where he presented himself while the pANdavas
-  were living alone in the forest during their vanavAsam, and how he
-  went to the workshop of the potter where pANdavas were staying while
-  taking dhraupadhi away, stayed with them and cried along with them as
-  said in mahAbhAratham sambava parvam “*jagAma thAm bhArgava
-  karmaSAlAm*” (krishNa went along with balArAma to the potter’s
-  workshop). He remained as a refuge when he faced the arrows shot by
-  bagadhaththa which were aimed at arjuna.
-- *AguvAr pOl* – Since they are not really related, instead of staying
-  away, they will come close and remain in vicinity as if they are the
-  protectors.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thuNai …* – thuNai means being a companion and sharing the joy and sorrow as said in SrI rAmAyaNam kishkinthA kANdam 5.18 “*Ekam dhu:kham sukham cha nau*“ (sharing sorrow and joy); sArvu means when there is no other refuge, themselves being the refuge. This is as how krishNa remained the companion where he presented himself while the pANdavas were living alone in the forest during their vanavAsam, and how he went to the workshop of the potter where pANdavas were staying while taking dhraupadhi away, stayed with them and cried along with them as said in mahAbhAratham sambava parvam “*jagAma thAm bhArgava karmaSAlAm*” (krishNa went along with balArAma to the potter’s workshop). He remained as a refuge when he faced the arrows shot by bagadhaththa which were aimed at arjuna.
+- *AguvAr pOl* – Since they are not really related, instead of staying away, they will come close and remain in vicinity as if they are the protectors.
 - *suRRaththavar piRarum* – Blood relatives and others.
-- *aNaiya …* – When there is wealth in their reach. Explained as – they
-  pretend that there is some benefit for them in him. Also explained as
-  – they pretend that there is some benefit for him in them.
-- *attaigaL pOl suvaippar* – While sucking the blood, the leeches appear
-  to be doing good to the individual on whom they are present;
-  similarly, these people will remain as if he is benefitting from them
-  while in reality they are benefitting from him. They will advice him
-  “If you keep the wealth, someone will take them away from you. You
-  give them to me and I will keep them safe for you” and survive.
-- *kaNai …* – With a random arrow as said in SrI rAmAyaNam bAla kANdam
-  1.66 “*EkEna mahEshuNA*” (With a single arrow, SrI rAma pierced the
-  seven ebony trees and the lower worlds). When sugrIva mAhArAja was
-  alone in the forest, in a distressed state, with his own brother
-  becoming an enemy, he saw perumAL (SrI rAma) and iLaiya perumAL
-  (lakshmaNa) from a distance, and feared that they were sent by vAli,
-  he sent thiruvadi (hanumAn) and became introduced to them; at that
-  time perumAL pacified him saying “We are capable of fulfilling your
-  desire” and did the same.
-- *Ezh maramum eydha* – When sugrIva’s doubt would have been cleared by
-  shooting down one or two trees, he shot all seven trees.
-- *em kAr mugilai* – *em* (we) could mean devotees; or it could be
-  “royal we” (self), where
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is thinking
-  that whatever favour done for sugrIva as done for self.
+- *aNaiya …* – When there is wealth in their reach. Explained as – they pretend that there is some benefit for them in him. Also explained as – they pretend that there is some benefit for him in them.
+- *attaigaL pOl suvaippar* – While sucking the blood, the leeches appear to be doing good to the individual on whom they are present; similarly, these people will remain as if he is benefitting from them while in reality they are benefitting from him. They will advice him “If you keep the wealth, someone will take them away from you. You give them to me and I will keep them safe for you” and survive.
+- *kaNai …* – With a random arrow as said in SrI rAmAyaNam bAla kANdam 1.66 “*EkEna mahEshuNA*” (With a single arrow, SrI rAma pierced the seven ebony trees and the lower worlds). When sugrIva mAhArAja was alone in the forest, in a distressed state, with his own brother becoming an enemy, he saw perumAL (SrI rAma) and iLaiya perumAL (lakshmaNa) from a distance, and feared that they were sent by vAli, he sent thiruvadi (hanumAn) and became introduced to them; at that time perumAL pacified him saying “We are capable of fulfilling your desire” and did the same.
+- *Ezh maramum eydha* – When sugrIva’s doubt would have been cleared by shooting down one or two trees, he shot all seven trees.
+- *em kAr mugilai* – *em* (we) could mean devotees; or it could be “royal we” (self), where AzhwAr is thinking that whatever favour done for sugrIva as done for self.
 - *kAr mugilai* – The great benefactor.
 
-When asked “When this is his nature, what are we supposed to do for him?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says,
+When asked “When this is his nature, what are we supposed to do for him?” AzhwAr says,
 
-- *puNai …* – There is nothing to offer to him. Just a word is
-  sufficient. We only need to pray “my burden is your responsibility”.
-- *illai kaNdIr poruLE* – By holding on to others, there is no benefit.
-  There are some who become worried, when we surrender unto them; but
-  there is nothing which gives benefit.
+- *puNai …* – There is nothing to offer to him. Just a word is sufficient. We only need to pray “my burden is your responsibility”.
+- *illai kaNdIr poruLE* – By holding on to others, there is no benefit. There are some who become worried, when we surrender unto them; but there is nothing which gives benefit.
 </details>
 </details>
 </details>

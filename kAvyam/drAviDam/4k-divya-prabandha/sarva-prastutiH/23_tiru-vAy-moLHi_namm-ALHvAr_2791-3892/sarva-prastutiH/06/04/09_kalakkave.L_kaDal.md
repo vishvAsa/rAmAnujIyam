@@ -184,25 +184,24 @@ Elephant, Saint Nammāḻvār, rather Parāṅkuśa, in this context, claims to 
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the ninth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “For me who is having a power of speech which will even cause bewilderment to [sarvESvara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), is there any match on this earth?”.
+In the ninth pAsuram, AzhwAr says “For me who is having a power of speech which will even cause bewilderment to sarvESvara, is there any match on this earth?”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “For me who is having the tongue to praise the superhuman activities of krishNa who is having distinguished symbols of supremacy, such as bringing back the children of vaidhika, is there any match on this earth?”.
+Subsequently, AzhwAr says “For me who is having the tongue to praise the superhuman activities of krishNa who is having distinguished symbols of supremacy, such as bringing back the children of vaidhika, is there any match on this earth?”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -243,71 +242,31 @@ uLadhO – is there?
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) used the chariot which is a part of the resulting material realm to reach beyond the top of the oval shaped universe which has seven oceans, seven mountains and seven worlds fitting well in it, and reaching up to the end and performed many other such amazing activities. For me who is having the powerful tongue which can bring bliss and bewilderment to emperumAn who is having a dark form and having these distinguished symbols of the chakra (disc) in the right hand and Sanka (conch) in the left hand, is there any opposition on this earth? Implies that there is no one who has the speech which steals the heart of ISvara.
+emperumAn used the chariot which is a part of the resulting material realm to reach beyond the top of the oval shaped universe which has seven oceans, seven mountains and seven worlds fitting well in it, and reaching up to the end and performed many other such amazing activities. For me who is having the powerful tongue which can bring bliss and bewilderment to emperumAn who is having a dark form and having these distinguished symbols of the chakra (disc) in the right hand and Sanka (conch) in the left hand, is there any opposition on this earth? Implies that there is no one who has the speech which steals the heart of ISvara.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *kalakka Ezh kadal Ezh malai ulagu Ezhum kazhiyak kadAy* – To cross
-  over the seven oceans, seven mountains and the seven worlds. kalakka –
-  in the same manner. That is, while riding the chariot, he rode it
-  without any distinction on water, mountain or land. Alternative
-  explanation – if kalakka is considered as an attribute for the seven
-  oceans, it is explained as ocean with tides. Another explanation –
-  while crossing over the seven oceans, seven mountains and seven
-  worlds, he agitated them very much.
-- *ulakkath thEr kodu senRa mAyamum* – His amazing of skill of riding
-  the chariot which is an effect into the layer of mUla prakruthi
-  (primordial matter) which is the cause, without losing its form.
-  ulakka – end.
-- *utpada maRRum pala* – The amazing acts of how the infant children of
-  the vaidhika \[brAhmaNa\] were carried from here \[to paramapadham\],
-  and how they were brought back in the same manner \[without aging
-  etc\] and how he completed all of these between the morning session
-  and noon session.
-- *valakkai …* – When
-  [bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/) was
-  mercifully explaining this, a SrIvaishNava named vaN thuvaraip perumAL
-  from kanjanUr asked “Is it not sufficient to say ‘*mAl vaNNanai
-  malakku nAvudaiyEn*‘? What is the hidden reason for
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) using the
-  adjective ‘*valakkai Azhi idakkaich changam ivai udai*‘? bhattar
-  mercifully replied “AzhwAr is saying ‘I am going to shake chOLEndhra
-  singan (the elephant on which
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  rides)’!”. Sanka and chakra are the identities for the supreme lord.
-  AzhwAr is saying “I am having the powerful tongue to emotionally
-  charge the supreme lord who is said as in chAndhOgya upanishath 3.14
-  ‘*avAkyanAdhara:’* (does not speak, ignores \[in paramapadham\])”.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kalakka Ezh kadal Ezh malai ulagu Ezhum kazhiyak kadAy* – To cross over the seven oceans, seven mountains and the seven worlds. kalakka – in the same manner. That is, while riding the chariot, he rode it without any distinction on water, mountain or land. Alternative explanation – if kalakka is considered as an attribute for the seven oceans, it is explained as ocean with tides. Another explanation – while crossing over the seven oceans, seven mountains and seven worlds, he agitated them very much.
+- *ulakkath thEr kodu senRa mAyamum* – His amazing of skill of riding the chariot which is an effect into the layer of mUla prakruthi (primordial matter) which is the cause, without losing its form. ulakka – end.
+- *utpada maRRum pala* – The amazing acts of how the infant children of the vaidhika \[brAhmaNa\] were carried from here \[to paramapadham\], and how they were brought back in the same manner \[without aging etc\] and how he completed all of these between the morning session and noon session.
+- *valakkai …* – When bhattar was mercifully explaining this, a SrIvaishNava named vaN thuvaraip perumAL from kanjanUr asked “Is it not sufficient to say ‘*mAl vaNNanai malakku nAvudaiyEn*‘? What is the hidden reason for AzhwAr using the adjective ‘*valakkai Azhi idakkaich changam ivai udai*‘? bhattar mercifully replied “AzhwAr is saying ‘I am going to shake chOLEndhra singan (the elephant on which emperumAn rides)’!”. Sanka and chakra are the identities for the supreme lord. AzhwAr is saying “I am having the powerful tongue to emotionally charge the supreme lord who is said as in chAndhOgya upanishath 3.14 ‘*avAkyanAdhara:’* (does not speak, ignores \[in paramapadham\])”.
 - *mAl vaNNanai* – The sarvESvara who is dark in complexion.
-- *malakku nA udaiyERku* –
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
-  of the nature to be bewildered on hearing
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s words.
-  Just as AzhwAr is apt to be bewildered speaking about emperumAn,
-  emperumAn is apt to be bewildered hearing his words.
-- *mARuLadhO immaNNin misaiyE* – AzhwAr would not consider the
-  experience in paramapadham as significant since it is natural there
-  \[everyone will be able to enjoy
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  anywhere at all times\].
-- *immaNNin misai – mARuLadhO* – To even hypothetically say that there
-  is some one to compare or not, it is possible only in nithya vibhUthi
-  (paramapadham) \[So, there is none to compare in this realm\]!
+- *malakku nA udaiyERku* – emperumAn is of the nature to be bewildered on hearing AzhwAr‘s words. Just as AzhwAr is apt to be bewildered speaking about emperumAn, emperumAn is apt to be bewildered hearing his words.
+- *mARuLadhO immaNNin misaiyE* – AzhwAr would not consider the experience in paramapadham as significant since it is natural there \[everyone will be able to enjoy emperumAn anywhere at all times\].
+- *immaNNin misai – mARuLadhO* – To even hypothetically say that there is some one to compare or not, it is possible only in nithya vibhUthi (paramapadham) \[So, there is none to compare in this realm\]!
 </details>
 </details>
 </details>

@@ -306,26 +306,24 @@ vimukham - with the face turned away from; opposed, disinclined; [[P223]] vidhur
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the third pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Unlike the divine consorts of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who enjoy different dealings with him, 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) gave me all kinds of blissful union and became so attached to me that he can never be separated from me”.
+In the third pAsuram – AzhwAr says “Unlike the divine consorts of emperumAn who enjoy different dealings with him, emperumAn gave me all kinds of blissful union and became so attached to me that he can never be separated from me”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) bonded with me and gave me many blissful experiences”.
+Subsequently, AzhwAr says “emperumAn bonded with me and gave me many blissful experiences”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Third pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who engages differently with thiruvadi (garudAzhwAr), thiruvananthAzhwAn (Adhi sEshan), his divine consorts et al, does not leave me after engaging me in just one aspect”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Third pAsuram – AzhwAr says “emperumAn who engages differently with thiruvadi (garudAzhwAr), thiruvananthAzhwAn (Adhi sEshan), his divine consorts et al, does not leave me after engaging me in just one aspect”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -360,64 +358,32 @@ ozhivu ilan – does not leave
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who has no defects such as decline etc., who is eternal, who has unlimited auspicious qualities, who is the leader of nithyasUris and the cause for their existence etc., who has nice blackish bluish bodily complexion, one who has a reddish lotus like divine eyes (that looks contrasting to the blackish form), one who climbs with great desire on garudAzhwAr who has abundant feathers, who is the singular enjoyer of the most enjoyable [srI mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) who is like the embodiment of flower’s fragrance, after being with me giving one particular aspect of enjoyment, does not leave me.
+emperumAn who has no defects such as decline etc., who is eternal, who has unlimited auspicious qualities, who is the leader of nithyasUris and the cause for their existence etc., who has nice blackish bluish bodily complexion, one who has a reddish lotus like divine eyes (that looks contrasting to the blackish form), one who climbs with great desire on garudAzhwAr who has abundant feathers, who is the singular enjoyer of the most enjoyable srI mahAlakshmi who is like the embodiment of flower’s fragrance, after being with me giving one particular aspect of enjoyment, does not leave me.
 
-It is implied that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) gave aRusuvai (6 types of flavours/tastes) to [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) viz hEya prathyanIkathvam (being the opposite of all evils), samastha kalyANa guNAthmakamAna svarUpa vailakshaNyam (having most distinct nature with all auspicious qualities), nithyasUri nirvAhakathvarUpamAna mEnmai (supremacy due to controlling the nithyasUris). vilakshaNa vigraha yOgam (having beautiful and distinct form), puNdarIkAkshathvam (having lotus eyes), sriya:pathithvam (being the master of srI mahAlakshmi).
+It is implied that emperumAn gave aRusuvai (6 types of flavours/tastes) to AzhwAr viz hEya prathyanIkathvam (being the opposite of all evils), samastha kalyANa guNAthmakamAna svarUpa vailakshaNyam (having most distinct nature with all auspicious qualities), nithyasUri nirvAhakathvarUpamAna mEnmai (supremacy due to controlling the nithyasUris). vilakshaNa vigraha yOgam (having beautiful and distinct form), puNdarIkAkshathvam (having lotus eyes), sriya:pathithvam (being the master of srI mahAlakshmi).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *arugal il Aya perum sIr amaragaL Adhi mudhalvan* – arugal –
-  reduction, defect, blemish; il – absence; Aya – good. Being free from
-  any blemish, having unlimited auspicious qualities, and presenting
-  such qualities for the enjoyment of nithyasUris, and being the cause
-  for their existence etc.
-- *karugiya neela nal mEni vaNNan* – Having most blackish beautiful
-  bodily complexion which is beyond expression in words. Having
-  beautiful complexion in most distinct, divine form. nithyasUris
-  sustain themselves by constantly enjoying this divine form.
-- *sendhAmaraik kaNNan* – eyes which reveal the internal qualities such
-  as kindness, compassion etc.
-- *poru siRaip puL uvandhu ERum* – When
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  invites garudAzhwAr (to go for a ride), garudAzhwAr feels delighted
-  seeing
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
-  acknowledgement of his service and his feathers start rising due to
-  that joy.
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  too feels great joy to accept his service.
-- *pU magaLAr thanik kELvan* – Like the embodiment of flower’s
-  fragrance. When explained as the singular enjoyer of most enjoyable
-  srI mahAlakshmi, it establishes that there is no comparable person for
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
-- *oru gathiyin suvai thandhittu ozhivilan ennOdu udanE* – Unlike
-  engaging with them (nithyasUris) he engages with me in just one aspect
-  and does not leave me; he engages with me in all different ways by
-  which he engages with all of them.
-- *udanE* – He does not treat me differently thinking that he is supreme
-  etc. He even addresses the concerns of nithyasUris from my close
-  proximity.  In previous decad,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)  said
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  showed his attachment towards me just as he shows his attachment
-  towards paramapadham; now, he says emperumAn engages with him in all
-  the different ways by which he engages with all the residents of srI
-  vaikuNtam.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *arugal il Aya perum sIr amaragaL Adhi mudhalvan* – arugal – reduction, defect, blemish; il – absence; Aya – good. Being free from any blemish, having unlimited auspicious qualities, and presenting such qualities for the enjoyment of nithyasUris, and being the cause for their existence etc.
+- *karugiya neela nal mEni vaNNan* – Having most blackish beautiful bodily complexion which is beyond expression in words. Having beautiful complexion in most distinct, divine form. nithyasUris sustain themselves by constantly enjoying this divine form.
+- *sendhAmaraik kaNNan* – eyes which reveal the internal qualities such as kindness, compassion etc.
+- *poru siRaip puL uvandhu ERum* – When bhagavAn invites garudAzhwAr (to go for a ride), garudAzhwAr feels delighted seeing bhagavAn‘s acknowledgement of his service and his feathers start rising due to that joy. bhagavAn too feels great joy to accept his service.
+- *pU magaLAr thanik kELvan* – Like the embodiment of flower’s fragrance. When explained as the singular enjoyer of most enjoyable srI mahAlakshmi, it establishes that there is no comparable person for bhagavAn.
+- *oru gathiyin suvai thandhittu ozhivilan ennOdu udanE* – Unlike engaging with them (nithyasUris) he engages with me in just one aspect and does not leave me; he engages with me in all different ways by which he engages with all of them.
+- *udanE* – He does not treat me differently thinking that he is supreme etc. He even addresses the concerns of nithyasUris from my close proximity.  In previous decad, AzhwAr  said emperumAn showed his attachment towards me just as he shows his attachment towards paramapadham; now, he says emperumAn engages with him in all the different ways by which he engages with all the residents of srI vaikuNtam.
 </details>
 </details>
 </details>

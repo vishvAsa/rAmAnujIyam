@@ -179,25 +179,24 @@ This song is but a follow-up of the immediately preceding song, amplifying the i
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the sixth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Only if aiSwarya (worldly wealth), kaivalya (self enjoyment), bhagavath anubhava prIthi (joy of experiencing [bhagavAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)) and bhagavath Anandham (bhagavAn’s bliss) were attained, would those match the recital of thiruvAimozhi for the pleasure of his devotees?”
+In the sixth pAsuram, AzhwAr says “Only if aiSwarya (worldly wealth), kaivalya (self enjoyment), bhagavath anubhava prIthi (joy of experiencing bhagavAn) and bhagavath Anandham (bhagavAn’s bliss) were attained, would those match the recital of thiruvAimozhi for the pleasure of his devotees?”
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “To enjoy the huge, incomparable, distinguished qualities of *putpAgan* (rider of garuda) through thiruvAimozhi, even the all pervading [bhagavAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s bliss is not a match”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction. AzhwAr says “To enjoy the huge, incomparable, distinguished qualities of *putpAgan* (rider of garuda) through thiruvAimozhi, even the all pervading bhagavAn‘s bliss is not a match”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -241,71 +240,42 @@ uRumO – is it a match?
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), my lord, is having divine hands with attractive divine ring, which were used to destroy the elephant having incomparable radiance and reddish face; he is the controller of periya thiruvadi (garudAzhwAr) who roams around attacking the vital airs and consuming the well built asuras (demons) who are having reddish hair and fire disc like eyes; would the lordship which has the ability to create the three worlds be a match for enjoying such emperumAn’s unlimited, distinguished, greatly enjoyable collections of auspicious qualities through thiruvAimozhi which is pleasing to bhAgavathas?
+emperumAn, my lord, is having divine hands with attractive divine ring, which were used to destroy the elephant having incomparable radiance and reddish face; he is the controller of periya thiruvadi (garudAzhwAr) who roams around attacking the vital airs and consuming the well built asuras (demons) who are having reddish hair and fire disc like eyes; would the lordship which has the ability to create the three worlds be a match for enjoying such emperumAn’s unlimited, distinguished, greatly enjoyable collections of auspicious qualities through thiruvAimozhi which is pleasing to bhAgavathas?
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *nugarchchi uRumO* – Would those match enjoying
-  [bhagavAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  qualities through thiruvAimozhi?
-- *mU ulagin vIdu pERu* – Would the ability to create/annihilate the
-  universe in a fraction of one’s vow/will be a match for that
-  \[thiruvAimozhi enjoyment\]?
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  considers that as aiSwaryam (wealth/ability);
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) considers it
-  is only a purushArtham (goal, that too an inferior one). As said in
-  “*jagath vyApAra varjam*” (the liberated soul will not engage in
-  worldly activities such as creation, annihilation etc though he will
-  be capable of them), would only that which is matching the nature of
-  the self, be not considered as purushArtham?
-- *than kEzhil …* – Finished the the elephant, kuvalayApIdam, which was
-  having matchless pride, and having radiance and a red face due to
-  anger.
-- *pon Azhik kai* – One whose divine hand is decorated with beautiful
-  divine ring. While hitting the elephant’s temple and cheeks, this is
-  how his divine hand with the ring appeared to be.
-- *en ammAn* – One who showed his divine form with the divine hand
-  decorated with the ring and enslaved me. He finished the enemies with
-  his strength and the devotees with his beauty.
-- *nigar …* – Routinely attacking and consuming the lives of the well
-  built demons having reddish hair, eyes which appear like burning fire
-  matching their demoniac birth.
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  rides such garudAzhwAr; would anything match enjoying the unlimited,
-  matchless, auspicious qualities of such emperumAn through
-  thiruvAimozhi?
-- *mU ulagin vIdu pERu* –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
-  that even the joy of being seated on the throne ruling over the whole
-  universe, will not match the joy of enjoying thiruvAimozhi.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nugarchchi uRumO* – Would those match enjoying bhagavAn‘s qualities through thiruvAimozhi?
+- *mU ulagin vIdu pERu* – Would the ability to create/annihilate the universe in a fraction of one’s vow/will be a match for that \[thiruvAimozhi enjoyment\]? emperumAn considers that as aiSwaryam (wealth/ability); AzhwAr considers it is only a purushArtham (goal, that too an inferior one). As said in “*jagath vyApAra varjam*” (the liberated soul will not engage in worldly activities such as creation, annihilation etc though he will be capable of them), would only that which is matching the nature of the self, be not considered as purushArtham?
+- *than kEzhil …* – Finished the the elephant, kuvalayApIdam, which was having matchless pride, and having radiance and a red face due to anger.
+- *pon Azhik kai* – One whose divine hand is decorated with beautiful divine ring. While hitting the elephant’s temple and cheeks, this is how his divine hand with the ring appeared to be.
+- *en ammAn* – One who showed his divine form with the divine hand decorated with the ring and enslaved me. He finished the enemies with his strength and the devotees with his beauty.
+- *nigar …* – Routinely attacking and consuming the lives of the well built demons having reddish hair, eyes which appear like burning fire matching their demoniac birth. emperumAn rides such garudAzhwAr; would anything match enjoying the unlimited, matchless, auspicious qualities of such emperumAn through thiruvAimozhi?
+- *mU ulagin vIdu pERu* – AzhwAr is saying that even the joy of being seated on the throne ruling over the whole universe, will not match the joy of enjoying thiruvAimozhi.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Sixth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Only if aiSwarya (worldly wealth), kaivalya (self enjoyment), bhagavath anubhava prIthi (joy of experiencing [bhagavAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)) and bhagavath Anandham (bhagavAn’s bliss) were attained, would those match the recital of thiruvAimozhi for the pleasure of his devotees?”
+Sixth pAsuram. AzhwAr says “Only if aiSwarya (worldly wealth), kaivalya (self enjoyment), bhagavath anubhava prIthi (joy of experiencing bhagavAn) and bhagavath Anandham (bhagavAn’s bliss) were attained, would those match the recital of thiruvAimozhi for the pleasure of his devotees?”
 
 *nugarchchi uRumO? mUvulagin vIdu pERu than kEzhil*  
 *pugarch chem mugaththa kaLiRatta pon Azhik kai en ammAn*  
 *nigarch chembangi eri vizhigaL nINda asurar uyir ellAm *  
 *thagarththuNdu uzhalum putpAgan periya thani mAp pugazhE  *
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), my lord, is having divine hands with attractive divine ring, which were used to destroy the elephant having incomparable radiance and reddish face; he is the controller of periya thiruvadi (garudAzhwAr) who roams around attacking the vital airs and consuming the well built asuras (demons) who are having reddish hair and fiery disc like eyes; would the lordship which has the ability to create the three worlds be a match for enjoying such emperumAn’s unlimited, distinguished, greatly enjoyable collections of auspicious qualities through thiruvAimozhi which is pleasing to bhAgavathas?
+emperumAn, my lord, is having divine hands with attractive divine ring, which were used to destroy the elephant having incomparable radiance and reddish face; he is the controller of periya thiruvadi (garudAzhwAr) who roams around attacking the vital airs and consuming the well built asuras (demons) who are having reddish hair and fiery disc like eyes; would the lordship which has the ability to create the three worlds be a match for enjoying such emperumAn’s unlimited, distinguished, greatly enjoyable collections of auspicious qualities through thiruvAimozhi which is pleasing to bhAgavathas?
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>

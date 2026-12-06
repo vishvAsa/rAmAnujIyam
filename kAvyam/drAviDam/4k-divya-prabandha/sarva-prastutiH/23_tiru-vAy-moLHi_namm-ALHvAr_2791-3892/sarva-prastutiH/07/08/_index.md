@@ -67,57 +67,42 @@ In the last decad, the Alvar felt tormented by the mental vision of the Lord’s
 
 <details><summary>तोताद्रि-सारथिः (en)</summary>
 
-**Highlights from **[thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)**‘s introduction**
+**Highlights from **thirukkurukaippirAn piLLAn**‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+See nampiLLai’s introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+See nampiLLai’s introduction.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-In the eighth decad – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) observed [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s vaichithriyam (diversity) of stopping the physical experience while he was having uruveLippAdu (visualisation) and causing him great anguish, AzhwAr thinks about emperumAn having such diversified ability, highlights the following aspects of emperumAn:
+In the eighth decad – AzhwAr observed emperumAn‘s vaichithriyam (diversity) of stopping the physical experience while he was having uruveLippAdu (visualisation) and causing him great anguish, AzhwAr thinks about emperumAn having such diversified ability, highlights the following aspects of emperumAn:
 
-1.  his amazing form of being a mendicant/seeker 2.  his supremacy which was acquired due to attaining the desired aspect 3.  his obedience towards his devotees, while having such supremacy 4.  his puNdarIkAkshathvam (being lotus-eyed) which reveals his
-    supremacy and simplicity 5.  his being infinitely enjoyable for ananyaprayOjanars (those who are
-    exclusively devoted to him) 6.  his activities which cause bewilderment 7.  his causing sorrow etc based on one’s karma 8.  his being unintelligible even for greatly knowledgeable persons 9.  his ultimate subtleness which is the cause for not being able to
-    understand him 10. his having chith and achith as prakAram (form) as highlighted by
-    well established scriptures
+1.  his amazing form of being a mendicant/seeker 2.  his supremacy which was acquired due to attaining the desired aspect 3.  his obedience towards his devotees, while having such supremacy 4.  his puNdarIkAkshathvam (being lotus-eyed) which reveals his supremacy and simplicity 5.  his being infinitely enjoyable for ananyaprayOjanars (those who are exclusively devoted to him) 6.  his activities which cause bewilderment 7.  his causing sorrow etc based on one’s karma 8.  his being unintelligible even for greatly knowledgeable persons 9.  his ultimate subtleness which is the cause for not being able to understand him 10. his having chith and achith as prakAram (form) as highlighted by well established scriptures
 
-[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) meditated upon these aspects and questioned [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is seen by his intelligence “How are you, with such aspects, having amazing ability to have the universe which is having such contradictory aspects, as your wealth?” and becomes satisfied thinking that he has nothing to do in eliminating his own hurdles.
+AzhwAr meditated upon these aspects and questioned emperumAn who is seen by his intelligence “How are you, with such aspects, having amazing ability to have the universe which is having such contradictory aspects, as your wealth?” and becomes satisfied thinking that he has nothing to do in eliminating his own hurdles.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+**Highlights from nampiLLai‘s introduction**
 
-In the previous decad – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) experienced uruvuveLippAdu (visualisation) in previous decad; as he could not reach out to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), he understood it to be mere visualisation. Now, he also understands that sarvESvaran will keep him in this material realm until emperumAn accomplishes the desire task; yet, as he cannot sustain himself without emperumAn, he will not remain patient thinking about this aspect. Even if [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) prays to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) saying “please eliminate my hurdles”, he will not fulfil that until AzhwAr completes his prabandham. Though he does not fulfil AzhwAr’s desire, emperumAn knows how to sustain him in this material realm. Hence, as some entities \[fish etc\] are sustained by keeping them together with water, AzhwAr too is sustained so that he never perishes nor lives happily and is tormented; meditating upon this, he says to emperumAn “though I don’t fit in this material realm, you are keeping me here and making me live; kindly explain to me this amazing act of yours”; as those who would divert others when a particular question is asked by answering in an unrelated manner, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) said “Are you amazed by this one aspect? You now behold my variegated universal form!” and manifested his amazing universal form – though AzhwAr did not expect to see that, since it was shown by emperumAn himself, it will be pleasing for AzhwAr. Hence, as [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) asked one question, emperumAn manifested many amazing aspects and satisfied him. akrUra, on the banks of yamunA, stepped in to the river and saw the children (krishNa and balarAma) inside the river as well and being fearful looked out; he saw them there as well; seeing them there, he said as in SrIvishNu purANam 5.19.7 “*jagath Ethath mahAScharyam  rUpam yasya mahAthmana: \| thEnAScharya varENAham bhavathA krishNa sangatha: \|\|*” (Oh krishNa! I united with you who are having amazing activities and with you, the mahAthmA (great soul) who are having this amazing universe as your form) and became amazed; AzhwAr too becomes amazed seeing his variegated universal form.
+In the previous decad – AzhwAr experienced uruvuveLippAdu (visualisation) in previous decad; as he could not reach out to emperumAn, he understood it to be mere visualisation. Now, he also understands that sarvESvaran will keep him in this material realm until emperumAn accomplishes the desire task; yet, as he cannot sustain himself without emperumAn, he will not remain patient thinking about this aspect. Even if AzhwAr prays to emperumAn saying “please eliminate my hurdles”, he will not fulfil that until AzhwAr completes his prabandham. Though he does not fulfil AzhwAr’s desire, emperumAn knows how to sustain him in this material realm. Hence, as some entities \[fish etc\] are sustained by keeping them together with water, AzhwAr too is sustained so that he never perishes nor lives happily and is tormented; meditating upon this, he says to emperumAn “though I don’t fit in this material realm, you are keeping me here and making me live; kindly explain to me this amazing act of yours”; as those who would divert others when a particular question is asked by answering in an unrelated manner, emperumAn said “Are you amazed by this one aspect? You now behold my variegated universal form!” and manifested his amazing universal form – though AzhwAr did not expect to see that, since it was shown by emperumAn himself, it will be pleasing for AzhwAr. Hence, as AzhwAr asked one question, emperumAn manifested many amazing aspects and satisfied him. akrUra, on the banks of yamunA, stepped in to the river and saw the children (krishNa and balarAma) inside the river as well and being fearful looked out; he saw them there as well; seeing them there, he said as in SrIvishNu purANam 5.19.7 “*jagath Ethath mahAScharyam  rUpam yasya mahAthmana: \| thEnAScharya varENAham bhavathA krishNa sangatha: \|\|*” (Oh krishNa! I united with you who are having amazing activities and with you, the mahAthmA (great soul) who are having this amazing universe as your form) and became amazed; AzhwAr too becomes amazed seeing his variegated universal form.
 
 Each pAsuram is discussed subsequently.
 
-- [pAsuram
-  1](https://divyaprabandham.koyil.org/index.php/2018/10/thiruvaimozhi-7-8-1-maya-vamanane/)
-- [pAsuram
-  2](https://divyaprabandham.koyil.org/index.php/2018/10/thiruvaimozhi-7-8-2-angan-malar/)
-- [pAsuram
-  3](https://divyaprabandham.koyil.org/index.php/2018/10/thiruvaimozhi-7-8-3-chiththirath-ther/)
-- [pAsuram
-  4](https://divyaprabandham.koyil.org/index.php/2018/10/thiruvaimozhi-7-8-4-kallavizh-thamarai/)
-- [pAsuram
-  5](https://divyaprabandham.koyil.org/index.php/2018/10/thiruvaimozhi-7-8-5-pasangal-nikki/)
-- [pAsuram
-  6](https://divyaprabandham.koyil.org/index.php/2018/10/thiruvaimozhi-7-8-6-mayakka-vamanane/)
-- [pAsuram
-  7](https://divyaprabandham.koyil.org/index.php/2018/10/thiruvaimozhi-7-8-7-thuyarangal-seyyum/)
-- [pAsuram
-  8](https://divyaprabandham.koyil.org/index.php/2018/10/thiruvaimozhi-7-8-8-enna-sundayangalal/)
-- [pAsuram
-  9](https://divyaprabandham.koyil.org/index.php/2018/10/thiruvaimozhi-7-8-9-enna-iyarkaigalal/)
-- [pAsuram
-  10](https://divyaprabandham.koyil.org/index.php/2018/10/thiruvaimozhi-7-8-10-illai-nunukkangale/)
-- [pAsuram
-  11](https://divyaprabandham.koyil.org/index.php/2018/10/thiruvaimozhi-7-8-11-am-vannam/)
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 </details>

@@ -206,25 +206,24 @@ My red lotus-eyed Master with sparkling teeth, how capable of you!
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the seventh pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You have bestowed me a mind which aims only to experience you by glorifying and worshiping you. Is anything difficult for you, who are SrI vAmana?”
+In the seventh pAsuram – AzhwAr says “You have bestowed me a mind which aims only to experience you by glorifying and worshiping you. Is anything difficult for you, who are SrI vAmana?”
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) bestowed a pure mind which is suitable to worship him.
+Subsequently, AzhwAr says that emperumAn bestowed a pure mind which is suitable to worship him.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -260,66 +259,30 @@ Like he measured the worlds and won over them, he, my lord showed his reddish lo
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+- *vallai kAN en vAmananE* – Like you tricked mahAbali by your beauty so that he did not heed to the advice of SukrAchArya et al, you have tricked me to fully exist for you.
 
-- *vallai kAN en vAmananE* – Like you tricked mahAbali by your beauty so
-  that he did not heed to the advice of SukrAchArya et al, you have
-  tricked me to fully exist for you.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *thirivikkiraman* – With three steps, he brought all the worlds under
-  his lotus feet.
-- *sem thAmaraik kaN emmAn* – through his glance, he brought me under
-  his lotus feet.
-- *en sem kanivAy* … – After
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) said as in
-  jithanthE sthOthram 1 “*jitham …*” (victory), emperumAn smiled
-  \[revealing his row of pearl like teeth\]. His lips became red after
-  transforming Azhwar to be fully existing for him – in such lips. Due
-  to the visible contrast (red lips – white teeth), one who is having
-  the row of pure white teeth.
-- *enRu enRu uLLi* – In the worldly pleasures (bodily beauty of opposite
-  sex), one can contemplate upon that only when the inside is not seen
-  (i.e., thought externally someone may look beautiful, the inside of
-  the body is still made of flesh, blood etc., which look disgusting
-  only\]; but bhagavath vishayam can be continuously meditated upon
-  \[since bhagavAn’s body is pure and divine\].
-- *paravip paNindhu* – calling him out without any order, falling at his
-  lotus feet without any self-esteem.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thirivikkiraman* – With three steps, he brought all the worlds under his lotus feet.
+- *sem thAmaraik kaN emmAn* – through his glance, he brought me under his lotus feet.
+- *en sem kanivAy* … – After AzhwAr said as in jithanthE sthOthram 1 “*jitham …*” (victory), emperumAn smiled \[revealing his row of pearl like teeth\]. His lips became red after transforming Azhwar to be fully existing for him – in such lips. Due to the visible contrast (red lips – white teeth), one who is having the row of pure white teeth.
+- *enRu enRu uLLi* – In the worldly pleasures (bodily beauty of opposite sex), one can contemplate upon that only when the inside is not seen (i.e., thought externally someone may look beautiful, the inside of the body is still made of flesh, blood etc., which look disgusting only\]; but bhagavath vishayam can be continuously meditated upon \[since bhagavAn’s body is pure and divine\].
+- *paravip paNindhu* – calling him out without any order, falling at his lotus feet without any self-esteem.
 
 This joy is not limited for one day and gone the next day –
 
-- *pal Uzhi Uzhi* – kalpa (day of brahmA which is several million years)
-  after kalpa; you bestowed me a mind to worship your most enjoyable
-  lotus feet forever without any expectation. Also explained as – since
-  worldly pleasures are temporary and not enjoyable, the mind will not
-  be fixated on any single thing for a longer duration as mentioned by
-  arjuna in bhagavadh gIthA 6.34 “*chanchalam hi mana:*” (the wavering
-  mind); but since you are permanent and most enjoyable, you bestowed me
-  a mind that will fit well in your lotus feet. You did not just reform
-  my old mind – you have given me a new mind from the store room as said
-  by krishNa in bhagavadh gIthA 11.8 “… *dhivyam dhadhAmi …*” (I am
-  giving you a divine set of eyes to behold my universal form which
-  cannot be seen by your material eyes). On seeing the mind, one cannot
-  say that it was the same old mind which got transformed – it looked
-  like a brand new mind.
-- *en vAmananE vallai kAN* – Is this vAmana form the tool for you to
-  give and take? By showing this vAmana form you have reformed my mind
-  and given a new look to it; it is this same beauty through which you
-  took away the worlds which mahAbali considered as his own;
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) becomes
-  delighted saying “*vallai kAN*” (you are very capable).
+- *pal Uzhi Uzhi* – kalpa (day of brahmA which is several million years) after kalpa; you bestowed me a mind to worship your most enjoyable lotus feet forever without any expectation. Also explained as – since worldly pleasures are temporary and not enjoyable, the mind will not be fixated on any single thing for a longer duration as mentioned by arjuna in bhagavadh gIthA 6.34 “*chanchalam hi mana:*” (the wavering mind); but since you are permanent and most enjoyable, you bestowed me a mind that will fit well in your lotus feet. You did not just reform my old mind – you have given me a new mind from the store room as said by krishNa in bhagavadh gIthA 11.8 “… *dhivyam dhadhAmi …*” (I am giving you a divine set of eyes to behold my universal form which cannot be seen by your material eyes). On seeing the mind, one cannot say that it was the same old mind which got transformed – it looked like a brand new mind.
+- *en vAmananE vallai kAN* – Is this vAmana form the tool for you to give and take? By showing this vAmana form you have reformed my mind and given a new look to it; it is this same beauty through which you took away the worlds which mahAbali considered as his own; AzhwAr becomes delighted saying “*vallai kAN*” (you are very capable).
 </details>
 </details>
 </details>

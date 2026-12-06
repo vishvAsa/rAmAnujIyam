@@ -193,25 +193,24 @@ And so, I know not how I can, on my own, worship You.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the eighth pAsuram,  emperumAn asks “Still, should you not put in some effort?” and [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) responds “Since the AthmA (self) and its belongings are all yours, and I have nothing in me, I cannot do anything; you being capable of giving protection, and having the nature to protect others, should yourself come and accept me”.
+In the eighth pAsuram,  emperumAn asks “Still, should you not put in some effort?” and AzhwAr responds “Since the AthmA (self) and its belongings are all yours, and I have nothing in me, I cannot do anything; you being capable of giving protection, and having the nature to protect others, should yourself come and accept me”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -257,60 +256,31 @@ krishNa is having greatness of giving joy to all entities, by being close with h
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *maNandha pErAyA mAyaththAl* – Oh great krishNa who embraced
-  nappinnaip pirAtti’s shoulders with great desire! \[greatness\]
-  Cowherd qualities are much greater in krishNa than in nappinnaip
-  pirAtti.
-- *muzhudhum val vinaiyEnai IrginRa guNangaLai udaiyAy* – Oh one who is
-  having all the qualities which torment me, unlike some qualities
-  tormenting and other qualities helping me to sustain myself! The
-  reason for the torment is due to those being your qualities and the
-  recipient being me,
-- *val vinaiyEn* – While some \[like ANdAL who said in nAchchiyAr
-  thirumozhi 8.3 “*en gOvindhan guNam pAdi … Avi kAththiruppEnE*” (I
-  will sing about my gOvindha’s qualities and sustain myself)\] sustain
-  themselves by his qualities, I am having sins to have those qualities
-  torment me.
-- *IrginRa* – They not only harm me; wound caused by arrow can be healed
-  by applying medicine, but there is no remedy for the disease caused by
-  his qualities.
-- *asurar van kaiyar kURRamE* – Oh one who is like death personified for
-  the most prideful asuras similar to most cruel persons praying for a
-  little bit of water from someone who is more cruel than they are!
-- *kodiya puL uyarththAy* – Oh one who has garudAzhwAn who will destroy
-  the enemies on being seen by them, as your flag! To destroy the
-  enemies, emperumAn is not needed; mere sighting of his flag by them
-  will lead to their destruction.
-- *paNangaL …* – thiruvananthAzhwAn is having expanded hoods due to
-  coming in contact with emperumAn, is having many heads to release his
-  internal bliss of enjoying emperumAn, and is having vast space to let
-  sarvESvaran and his divine consorts to enjoy freely; oh one who is
-  having such AdhiSEsha as your mattress!
-- *pARkadal sErppA* – Oh one who is resting in the milk ocean to hear
-  the cries of your devotees!
-- *vaNangum ARu aRiyEn* – I don’t know any means to perform a
-  kinchithkAram (small service) to you who are ahead in giving
-  protection to me by descending from paramapadham to kshIrAbdhi.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *maNandha pErAyA mAyaththAl* – Oh great krishNa who embraced nappinnaip pirAtti’s shoulders with great desire! \[greatness\] Cowherd qualities are much greater in krishNa than in nappinnaip pirAtti.
+- *muzhudhum val vinaiyEnai IrginRa guNangaLai udaiyAy* – Oh one who is having all the qualities which torment me, unlike some qualities tormenting and other qualities helping me to sustain myself! The reason for the torment is due to those being your qualities and the recipient being me,
+- *val vinaiyEn* – While some \[like ANdAL who said in nAchchiyAr thirumozhi 8.3 “*en gOvindhan guNam pAdi … Avi kAththiruppEnE*” (I will sing about my gOvindha’s qualities and sustain myself)\] sustain themselves by his qualities, I am having sins to have those qualities torment me.
+- *IrginRa* – They not only harm me; wound caused by arrow can be healed by applying medicine, but there is no remedy for the disease caused by his qualities.
+- *asurar van kaiyar kURRamE* – Oh one who is like death personified for the most prideful asuras similar to most cruel persons praying for a little bit of water from someone who is more cruel than they are!
+- *kodiya puL uyarththAy* – Oh one who has garudAzhwAn who will destroy the enemies on being seen by them, as your flag! To destroy the enemies, emperumAn is not needed; mere sighting of his flag by them will lead to their destruction.
+- *paNangaL …* – thiruvananthAzhwAn is having expanded hoods due to coming in contact with emperumAn, is having many heads to release his internal bliss of enjoying emperumAn, and is having vast space to let sarvESvaran and his divine consorts to enjoy freely; oh one who is having such AdhiSEsha as your mattress!
+- *pARkadal sErppA* – Oh one who is resting in the milk ocean to hear the cries of your devotees!
+- *vaNangum ARu aRiyEn* – I don’t know any means to perform a kinchithkAram (small service) to you who are ahead in giving protection to me by descending from paramapadham to kshIrAbdhi.
 
 emperumAn asks “How can you say that you don’t know the means? You have mind, speech and body, and you who are the abode for them, are there; why can’t you worship me?” AzhwAr says
 
-- *manamum …* – There should be a heart, speech and act which exist for
-  me; there should be an I, who exist for me; but everything is at your
-  disposal. I have the desire to worship you, but do not know the means.
+- *manamum …* – There should be a heart, speech and act which exist for me; there should be an I, who exist for me; but everything is at your disposal. I have the desire to worship you, but do not know the means.
 </details>
 </details>
 </details>

@@ -209,25 +209,24 @@ Of *Suvarkkam* (Svarga) or *mōkkam* (mokṣa), the bliss eternal?
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In seventh pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) speaks about [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) being the owner of purushArthams (goals) such as aiSwaryam etc.
+In seventh pAsuram – AzhwAr speaks about emperumAn being the owner of purushArthams (goals) such as aiSwaryam etc.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s wealth of worldly enjoyment and liberation.
+Subsequently, AzhwAr mercifully explains bhagavAn‘s wealth of worldly enjoyment and liberation.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -254,73 +253,32 @@ enkO – should I say/call?
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-What should I call that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who has a radiant ruby like form? Should I call him the creator of dhEvas (who are engaged in enjoyment)? Should I call him their worshippable god? Should I call him their enjoyment (which is the result of their worship)? Should I call him their all types of protection? Should I call him the perennial wealth? Should I call him the heavenly abode which lasts till the end of world? Should I call him the vast (unlike kaivalyam which is limited) blissful mOksham (liberation)? Some explain vAnavar as nithyasUris also.
+What should I call that emperumAn who has a radiant ruby like form? Should I call him the creator of dhEvas (who are engaged in enjoyment)? Should I call him their worshippable god? Should I call him their enjoyment (which is the result of their worship)? Should I call him their all types of protection? Should I call him the perennial wealth? Should I call him the heavenly abode which lasts till the end of world? Should I call him the vast (unlike kaivalyam which is limited) blissful mOksham (liberation)? Some explain vAnavar as nithyasUris also.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *vAnavar Adhi enkO* – In previous pAsuram, “*vAnavar Adhi*” was
-  explained as creator of brahmA et al; here it is explained as the
-  controller of nithyasUris (eternally free souls of paramapadham) and
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  being the cause of their existence etc. While the words are same, why
-  is it explained differently in the two pAsurams? For brahmA et al, he
-  helps them during their creation and subsequently lets them go and do
-  their activities; but for nithyasUris, as said in thiruvAimozhi 6.7.1
-  “*ellAm kaNNan*” (everything is krishNa), he remains everything for
-  them. They too consider krishNa as everything as said in SrI bhagavath
-  gIthA 7.19 “*vAsudhEvassarvam*” (vAsudhEva is everything).
-- *vAnavar Adhi enkO* – Should I call him the saththAhEthu (cause for
-  the existence) of nithyasUris? What does it mean to be the cause for
-  their existence? Are they not eternal already? Whether they are
-  eternal or not, it is only his eternal desire that makes them eternal;
-  if that desire changes, even those nithyasUris’ eternity will be lost.
-  As said in nAnmugan thiruvanthAdhi 38 “*eththEvar vAlAttum evvARu
-  seygaiyum appodhu ozhiyum*” (any dhEva’s pride or existence will be
-  destroyed when he ignores them), if he changes his desire, then their
-  existence will also be in jeopardy.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vAnavar Adhi enkO* – In previous pAsuram, “*vAnavar Adhi*” was explained as creator of brahmA et al; here it is explained as the controller of nithyasUris (eternally free souls of paramapadham) and bhagavAn being the cause of their existence etc. While the words are same, why is it explained differently in the two pAsurams? For brahmA et al, he helps them during their creation and subsequently lets them go and do their activities; but for nithyasUris, as said in thiruvAimozhi 6.7.1 “*ellAm kaNNan*” (everything is krishNa), he remains everything for them. They too consider krishNa as everything as said in SrI bhagavath gIthA 7.19 “*vAsudhEvassarvam*” (vAsudhEva is everything).
+- *vAnavar Adhi enkO* – Should I call him the saththAhEthu (cause for the existence) of nithyasUris? What does it mean to be the cause for their existence? Are they not eternal already? Whether they are eternal or not, it is only his eternal desire that makes them eternal; if that desire changes, even those nithyasUris’ eternity will be lost. As said in nAnmugan thiruvanthAdhi 38 “*eththEvar vAlAttum evvARu seygaiyum appodhu ozhiyum*” (any dhEva’s pride or existence will be destroyed when he ignores them), if he changes his desire, then their existence will also be in jeopardy.
 - *vAnavar dheyvam enkO* – Should I call him as the refuge for them?
-- *vAnavar bOgam enkO* – Should I call him as \[as in thiruvAimozhi
-  6.7.1\] “*uNNum sORu parugunIr thinnum veRRilai ellAm \[Anavan\]*”
-  (one who is food (which gives nutrition), water (which sustains) and
-  betel leaves (which give enjoyment))?
-- *vAnavar muRRum enkO* – Is he everything that are not identified here
-  so far, for them?
-- *Unamil selvam enkO* – Should I call him as perennial wealth instead
-  of temporary wealth which disappears after a while?
-- *Unamil suvarggam enkO* – Should I call him as eternal heavenly abode
-  unlike the worldly heaven where a person will be kicked out once his
-  accumulated pious karma is exhausted? Are these defective heaven etc
-  also not his wealth? Why is he specifically spelling out real heaven
-  that has no defects here? It is similar to krishNa specifically
-  highlighting in [SrI bhagavath gIthA](http://githa.koyil.org/) 10.41
-  “*SrImadhUrjithamEva vA*” (anything that is auspicious, they are a
-  miniscule part of my radiance).
-- *Unamil mOkkam enkO* – Should I call him as parama purushArtha
-  lakshaNa mOksham (ultimate liberation of engaging in loving devotional
-  service in paramapadham) which is going upto the prakAri
-  ([bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  – entity) instead of stopping at AthmAnubhavam (enjoying oneself)
-  which is at the level of prakAram
-  ([jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  – attribute, aspect)?
-- *oLi maNivaNNanaiyE* – The aforementioned aspects look similar to the
-  distinguished form of
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
+- *vAnavar bOgam enkO* – Should I call him as \[as in thiruvAimozhi 6.7.1\] “*uNNum sORu parugunIr thinnum veRRilai ellAm \[Anavan\]*” (one who is food (which gives nutrition), water (which sustains) and betel leaves (which give enjoyment))?
+- *vAnavar muRRum enkO* – Is he everything that are not identified here so far, for them?
+- *Unamil selvam enkO* – Should I call him as perennial wealth instead of temporary wealth which disappears after a while?
+- *Unamil suvarggam enkO* – Should I call him as eternal heavenly abode unlike the worldly heaven where a person will be kicked out once his accumulated pious karma is exhausted? Are these defective heaven etc also not his wealth? Why is he specifically spelling out real heaven that has no defects here? It is similar to krishNa specifically highlighting in SrI bhagavath gIthA 10.41 “*SrImadhUrjithamEva vA*” (anything that is auspicious, they are a miniscule part of my radiance).
+- *Unamil mOkkam enkO* – Should I call him as parama purushArtha lakshaNa mOksham (ultimate liberation of engaging in loving devotional service in paramapadham) which is going upto the prakAri (bhagavAn – entity) instead of stopping at AthmAnubhavam (enjoying oneself) which is at the level of prakAram (jIvAthmA – attribute, aspect)?
+- *oLi maNivaNNanaiyE* – The aforementioned aspects look similar to the distinguished form of bhagavAn.
 </details>
 </details>
 </details>

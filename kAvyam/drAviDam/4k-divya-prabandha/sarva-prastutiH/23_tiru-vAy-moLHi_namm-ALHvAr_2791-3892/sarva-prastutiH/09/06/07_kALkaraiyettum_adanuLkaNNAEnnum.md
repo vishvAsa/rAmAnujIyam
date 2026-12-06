@@ -161,25 +161,24 @@ Consumed by God-love, the Āḻvār feels that he has been fully consumed by God
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the seventh pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) entered me as if accepting my service, consumed my soul fully and still remained hungry”.
+In the seventh pAsuram, AzhwAr says “emperumAn entered me as if accepting my service, consumed my soul fully and still remained hungry”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -207,54 +206,29 @@ ugum – will melt to become fluid;
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), the amazing personality, entered me as if accepting my service and consumed my AthmA and kept me inside; even after doing that, my AthmA which appears to have some enjoyment remaining in it, will praise thirukkAtkarai; it will stand in there and call him who is obedient, as “kaNNA”; it will think about increasing the desire to enjoy, become broken and will melt to become fluid.
+emperumAn, the amazing personality, entered me as if accepting my service and consumed my AthmA and kept me inside; even after doing that, my AthmA which appears to have some enjoyment remaining in it, will praise thirukkAtkarai; it will stand in there and call him who is obedient, as “kaNNA”; it will think about increasing the desire to enjoy, become broken and will melt to become fluid.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *kAtkarai Eththum* –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) will praise
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  abode even more than praising emperumAn himself.
-- *adhanuL kaNNA ennum* – The greatness acquired after entering this
-  town, which is greater than his parathvam (supremacy). As he says “en
-  kaNNA”, he will praise kAtkarai; as he praises the town, he will then
-  praise emperumAn; he does not go anywhere beyond him and his town.
-- *vEtkai nOy kura ninaindhu* – Meditating to increase the desire to
-  enjoy.
-- *karaindhugum* – Will become broken, and melt to make others think
-  that there is no form.
-- *AtkoLvAn oththu en uyir uNda mAyanAl* – By the amazing personality
-  who entered me as if accepting my service and flattened me;
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is
-  explicitly revealing what he concealed previously saying
-  “*thiruvaruL*” (divine mercy). The amazing aspect is – when
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) was
-  together with Azhwar, he remained humble and interacted blissfully
-  with AzhwAr.
-- *en Ar uyir kOL uNdE – kOL kuRaipattadhu* – Even after consuming my
-  AthmA fully (there was some remainder in me);
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is thinking
-  that there is still some enjoyment left in self, since
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
-  still pursuing AzhwAr; since AzhwAr remains in anguish still, he
-  thinks that there is still something left in self. AzhwAr is thinking
-  that a sarvagya (omniscient) \[lord\] will not show so much love in
-  something which does not exist.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kAtkarai Eththum* – AzhwAr will praise emperumAn‘s abode even more than praising emperumAn himself.
+- *adhanuL kaNNA ennum* – The greatness acquired after entering this town, which is greater than his parathvam (supremacy). As he says “en kaNNA”, he will praise kAtkarai; as he praises the town, he will then praise emperumAn; he does not go anywhere beyond him and his town.
+- *vEtkai nOy kura ninaindhu* – Meditating to increase the desire to enjoy.
+- *karaindhugum* – Will become broken, and melt to make others think that there is no form.
+- *AtkoLvAn oththu en uyir uNda mAyanAl* – By the amazing personality who entered me as if accepting my service and flattened me; AzhwAr is explicitly revealing what he concealed previously saying “*thiruvaruL*” (divine mercy). The amazing aspect is – when emperumAn was together with Azhwar, he remained humble and interacted blissfully with AzhwAr.
+- *en Ar uyir kOL uNdE – kOL kuRaipattadhu* – Even after consuming my AthmA fully (there was some remainder in me); AzhwAr is thinking that there is still some enjoyment left in self, since emperumAn is still pursuing AzhwAr; since AzhwAr remains in anguish still, he thinks that there is still something left in self. AzhwAr is thinking that a sarvagya (omniscient) \[lord\] will not show so much love in something which does not exist.
 </details>
 </details>
 </details>

@@ -173,25 +173,24 @@ Here are two great intercessors of proven efficiency, Lakṣmī, the thin-waiste
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the second pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “When will I enter thirunAvAy?”
+In the second pAsuram, AzhwAr says “When will I enter thirunAvAy?”
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -218,55 +217,29 @@ evaikolO – when?
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is the match for lakshmi who is perfectly enjoyable having been born in lotus flower and is having a creeper like (slender) waist; he is the enjoyer of nappinnaip pirAtti who is having vast eyes which have radiance and sharpness of a well made spear and is having humility; he is having endlessly great enjoyability and is residing in thirunAvAy which is surrounded with many different gardens; when are the days of my reaching such thirunAvAy? vadi also indicates a type of mango, where the eyes appear like cut mango or a spear.
+emperumAn is the match for lakshmi who is perfectly enjoyable having been born in lotus flower and is having a creeper like (slender) waist; he is the enjoyer of nappinnaip pirAtti who is having vast eyes which have radiance and sharpness of a well made spear and is having humility; he is having endlessly great enjoyability and is residing in thirunAvAy which is surrounded with many different gardens; when are the days of my reaching such thirunAvAy? vadi also indicates a type of mango, where the eyes appear like cut mango or a spear.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *kodi Er …* –
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
-  the beloved consort of pirAtti who is having creeper like slender
-  waist and who took birth from the buds of the lotus flower.
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is asking
-  “should I lose him even while pirAtti who said in SrI rAmAyaNam
-  yudhdha kANdam 116-45 “*nakaSchin nAparAdhyathi*” (there is none who
-  has not committed a wrongful deed) is present with him?”
-- *vadi vEl thadam kaN madap pinnai maNALan* – nappinnaip pirAtti is
-  having such a sharp spear like eyes where one glance will win over
-  anyone and is having enjoyability beyond anyone’s enjoying ability;
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  appears to be born only to enjoy nappinnaip pirAtti’s freshness.
-- *nediyAn* – One who cannot be comprehended by such divine consorts and
-  associates.
-- *uRai …* – thirunAvAy which is surrounded by vast gardens which give
-  space to him and his wealth without any limitation.
-- *adiyEn* – When perumAL \[SrI rAma\] and \[sIthAp\] pirAtti set out to
-  leave for the forest, iLaiya perumAL (lakshmaNa) also set out to
-  perform all services as said in SrI rAmAyaNam ayOdhyA kANdam 31.25 
-  “*bhavAmsthu saha vaidhEhyA girisAnushu ramsyathE*” (While you enjoy
-  with sIthA in the foothills of the mountain, I will serve you both in
-  all the ways), here
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) set out to
-  serve them here. Unlike in the case of iLaiya perumAL there is no
-  shortage of those who can engage AzhwAr in service. There, it was only
-  the divine daughter of SrI janakarAja \[here both consorts are
-  present\],
-- *aNugap peRu nAL evaikolO* – When will I reach that abode \[of
-  thirunAvAy\]?
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kodi Er …* – emperumAn is the beloved consort of pirAtti who is having creeper like slender waist and who took birth from the buds of the lotus flower. AzhwAr is asking “should I lose him even while pirAtti who said in SrI rAmAyaNam yudhdha kANdam 116-45 “*nakaSchin nAparAdhyathi*” (there is none who has not committed a wrongful deed) is present with him?”
+- *vadi vEl thadam kaN madap pinnai maNALan* – nappinnaip pirAtti is having such a sharp spear like eyes where one glance will win over anyone and is having enjoyability beyond anyone’s enjoying ability; emperumAn appears to be born only to enjoy nappinnaip pirAtti’s freshness.
+- *nediyAn* – One who cannot be comprehended by such divine consorts and associates.
+- *uRai …* – thirunAvAy which is surrounded by vast gardens which give space to him and his wealth without any limitation.
+- *adiyEn* – When perumAL \[SrI rAma\] and \[sIthAp\] pirAtti set out to leave for the forest, iLaiya perumAL (lakshmaNa) also set out to perform all services as said in SrI rAmAyaNam ayOdhyA kANdam 31.25 “*bhavAmsthu saha vaidhEhyA girisAnushu ramsyathE*” (While you enjoy with sIthA in the foothills of the mountain, I will serve you both in all the ways), here AzhwAr set out to serve them here. Unlike in the case of iLaiya perumAL there is no shortage of those who can engage AzhwAr in service. There, it was only the divine daughter of SrI janakarAja \[here both consorts are present\],
+- *aNugap peRu nAL evaikolO* – When will I reach that abode \[of thirunAvAy\]?
 </details>
 </details>
 </details>

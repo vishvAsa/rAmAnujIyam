@@ -158,25 +158,24 @@ The Āḻvār disclosed in the preceding song that he enjoys absolute freedom fr
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the tenth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) again explains his own benefit out of great joy and says “if one is not able to perform bhakthi or prapaththi, one can simply say thirukkaNNapuram to have all the sorrows eliminated”.
+In the tenth pAsuram, AzhwAr again explains his own benefit out of great joy and says “if one is not able to perform bhakthi or prapaththi, one can simply say thirukkaNNapuram to have all the sorrows eliminated”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -209,40 +208,26 @@ lakshmi, who is the best among women and is having lotus as her abode, is eterna
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
 - *illai allal* – All sorrows will disappear.
-- *enakkEl ini en kuRai* – What is there to worry for me, now? Since all
-  the hurdles for enjoying bhagavAn, which are the sorrows, have been
-  eliminated, do I need to go and find the special abode \[of
-  paramapadham\] for my enjoyment?
-- *alli …* – One who has the divine chest which is the permanent abode
-  of periya pirAttiyAr. The one \[SrI mahAlakshmi\] who says as in SrI
-  rAmAyaNam yudhdha kANdam 116-45 “*nakaSchin nAparAdhyathi*” (there is
-  none who has not committed a wrongful deed) is with him, so that he
-  would not abandon those who surrender unto him, finding faults in
-  them. As one says the name of the town “thirukkaNNapuram” \[their
-  sorrows will be eliminated\]. Those who do not have the
-  tools/faculties to engage in bhakthi yOgam and those who do not have
-  the firm faith to perform prapaththi, can simply say
-  “thirukkaNNapuram” to have all their sorrows eliminated.
+- *enakkEl ini en kuRai* – What is there to worry for me, now? Since all the hurdles for enjoying bhagavAn, which are the sorrows, have been eliminated, do I need to go and find the special abode \[of paramapadham\] for my enjoyment?
+- *alli …* – One who has the divine chest which is the permanent abode of periya pirAttiyAr. The one \[SrI mahAlakshmi\] who says as in SrI rAmAyaNam yudhdha kANdam 116-45 “*nakaSchin nAparAdhyathi*” (there is none who has not committed a wrongful deed) is with him, so that he would not abandon those who surrender unto him, finding faults in them. As one says the name of the town “thirukkaNNapuram” \[their sorrows will be eliminated\]. Those who do not have the tools/faculties to engage in bhakthi yOgam and those who do not have the firm faith to perform prapaththi, can simply say “thirukkaNNapuram” to have all their sorrows eliminated.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Tenth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) again explains his own benefit out of great joy and says “if one is not able to perform bhakthi or prapaththi, one can simply say thirukkaNNapuram to have all the sorrows eliminated”.
+Tenth pAsuram. AzhwAr again explains his own benefit out of great joy and says “if one is not able to perform bhakthi or prapaththi, one can simply say thirukkaNNapuram to have all the sorrows eliminated”.
 
 *illai allal enakkEl ini en kuRai?  
 alli mAdhar amarum thirumArbinan*  

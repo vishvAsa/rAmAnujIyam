@@ -164,25 +164,24 @@ In their hearts, Him that does on serpent-bed repose.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the sixth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I got to surrender unto the divine feet of sarvESvaran who is of the nature that he will accept those who surrender today without checking their qualities, as he would accept nithyasUris”.
+In the sixth pAsuram, AzhwAr says “I got to surrender unto the divine feet of sarvESvaran who is of the nature that he will accept those who surrender today without checking their qualities, as he would accept nithyasUris”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -211,32 +210,21 @@ emperumAn is having thiruvananthAzhwAn who is an eternal servitor, as his mattre
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *nAgaththu aNaiyAnai* – He would accept those who are favourable
-  towards him, as his mattress.
-- *nALdhORum …* – For those who embrace him in their hearts, with their
-  gyAna, he will always shower his mercy. The mumukshu cannot always
-  think about emperumAn! To eliminate such shortcoming, emperumAn who is
-  in a singular form/state will always shower his mercy upon such
-  mumukshu.
-- *mAgam …* – emperumAn gave place to rudhra, who is wearing the moon on
-  his hair to pretend as an enjoyer and is having matted hair which
-  reveals that he is a pursuer of some means, on one side of his divine
-  form; I have surrendered unto the divine feet of such emperumAn; is
-  there anything to worry for me now?
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nAgaththu aNaiyAnai* – He would accept those who are favourable towards him, as his mattress.
+- *nALdhORum …* – For those who embrace him in their hearts, with their gyAna, he will always shower his mercy. The mumukshu cannot always think about emperumAn! To eliminate such shortcoming, emperumAn who is in a singular form/state will always shower his mercy upon such mumukshu.
+- *mAgam …* – emperumAn gave place to rudhra, who is wearing the moon on his hair to pretend as an enjoyer and is having matted hair which reveals that he is a pursuer of some means, on one side of his divine form; I have surrendered unto the divine feet of such emperumAn; is there anything to worry for me now?
 </details>
 </details>
 </details>

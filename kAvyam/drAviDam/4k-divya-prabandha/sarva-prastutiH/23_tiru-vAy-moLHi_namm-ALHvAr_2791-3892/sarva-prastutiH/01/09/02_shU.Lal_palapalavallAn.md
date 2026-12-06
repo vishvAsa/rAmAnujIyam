@@ -290,25 +290,24 @@ svAmi DeSikan describes AzhvAr's experience in this pASuram through the words 'a
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the second pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) feels satisfied that [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), beyond comprehension through the faculties of speech and mind of dhEvathAs such as brahmA, rudhra et al, descended into the milk ocean for them. Such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) mesmerised [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) by his incarnations, qualities and activities and transformed him to be his servitor. Such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) arrived at his close proximity to give him the joy of his companionship.
+In the second pAsuram – AzhwAr feels satisfied that bhagavAn, beyond comprehension through the faculties of speech and mind of dhEvathAs such as brahmA, rudhra et al, descended into the milk ocean for them. Such emperumAn mesmerised AzhwAr by his incarnations, qualities and activities and transformed him to be his servitor. Such emperumAn arrived at his close proximity to give him the joy of his companionship.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who performed great favours for his devotees through his incarnations arrived at his close proximity.
+Subsequently, AzhwAr says that emperumAn who performed great favours for his devotees through his incarnations arrived at his close proximity.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Second pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “once I grasped [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s presence in the vicinity and digested the impact of that, he arrived closer to me”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Second pAsuram – AzhwAr says “once I grasped emperumAn‘s presence in the vicinity and digested the impact of that, he arrived closer to me”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -338,86 +337,41 @@ en arugalilAn – arrived at a place which is close to me
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is capable, purely out of his will, of assuming deceitful incarnations which will attract his devotees, who assumed the form of a wild boar with beautiful locks during the ancient beautiful time to rescue the universe from the causal ocean, who broke the tusk of kuvalayApIdam elephant, who is mercifully lying down in the deep and wide kshIrArNavam to help the  most knowledgeable  dhEvathAs (those who cannot comprehend such acts of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)) 
-arrived at a place which is close to me.
+emperumAn who is capable, purely out of his will, of assuming deceitful incarnations which will attract his devotees, who assumed the form of a wild boar with beautiful locks during the ancient beautiful time to rescue the universe from the causal ocean, who broke the tusk of kuvalayApIdam elephant, who is mercifully lying down in the deep and wide kshIrArNavam to help the  most knowledgeable  dhEvathAs (those who cannot comprehend such acts of emperumAn) arrived at a place which is close to me.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *sUzhal pala pala vallAn* – Here the term sUzhal (surrounding/deceit) indicates avathAram. Why is avathAram indicated as surrounding/deceit? Because he captures the jIvAthmAs by surrounding them through his incarnations.
+- *pala pala* – Indicates jAthi bhEdham (distinct species) and avAnthara bhEdham (different categories within the species).
+- *vallAn* – He is capable of assuming forms which cannot even be assumed by jIvAthmAs who acquire different forms based on their karma. \[jIvAthmAs’\] karmam is limited but \[bhagavAn‘s\] is capable of doing anything.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+Here, AzhwAr is explaining one such avathAram.
 
-- *sUzhal pala pala vallAn* – Here the term sUzhal (surrounding/deceit)
-  indicates avathAram. Why is avathAram indicated as surrounding/deceit?
-  Because he captures the
-  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s
-  by surrounding them through his incarnations.
-- *pala pala* – Indicates jAthi bhEdham (distinct species) and avAnthara
-  bhEdham (different categories within the species).
-- *vallAn* – He is capable of assuming forms which cannot even be
-  assumed by
-  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s
-  who acquire different forms based on their karma.
-  \[[jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s’\]
-  karmam is limited but
-  \[[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s\]
-  is capable of doing anything.
-
-Here, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is explaining one such avathAram.
-
-- *thollai* – ancient. In the beginning of varAha kalpam \[kalpam is a
-  day in brahmA containing 1000 chathur (kritha, thrEthA, dhvApara and
-  kali) yugas. The current kalpa is named as svEthavarAha kalpa which is
-  highlighted as part of sankalpams we perform during vaidhika
-  karmAnushtAnam\].
-- *am kAlaththu* – the time when he manifested his form to all – that is
-  why [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says
-  “beautiful time”.
-- *ulagai* – Did he do this for thiruvadi (garudAzhwAr) or
-  thiruvananthAzhwAn (Adhi sEshan)? No, he did it for the earth which is
-  not at all qualified to even be thought about.
-- *kEzhal onRu Agi* – Should he not have assumed a form which fits his
-  greatness? \[No, he assumed the form of a boar\].
-- *onRu Agi* – The form is so unique that, even if he (who is supreme)
-  wants to assume the form again, he will not be able to do that. He
-  assumed a form that would not shy away from water and mud. Since it
-  was a form assumed by him, even if it seems lowly, it becomes radiant
-  because of him. nAchchiyAr thirumozhi 11.8 “*panRiyAm thEsu*” (boar
-  with radiance).
-- *idandha* – boars are naturally prideful. Since [srIman
-  nArAyaNan](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  (husband of [srI
-  mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/))
-  assumed that form, the pride in that form is most explicit. He dug out
-  the earth from the wall of the aNdam \[oval shaped universe that
-  contains 14 layers starting from pAthALam up to brahma lOkam\].
-- *kEsavan* – prasastha kEsan (one who has beautiful locks). The
-  beautiful form with nicely flowing hair.
-- *ennudai ammAn* – one who rescued me from this samsAram (which itself
-  is annihilation).
-- *vEzha maruppai osiththAn* – One who effortlessly broke the tusk of
-  the elephant named kuvalayApIdam. Similarly he who destroyed my senses
-  (which are like elephants). This indicates that he is the destroyer of
-  obstacles.
-- *viNNavarkku eNNal ariyAn* – The one who fought the elephant alone, is
-  beyond the comprehension of brahmA, rudhran, etc.
-- *Azha nedum kadam sErndhAn* – Arrived in the milk ocean and lay down
-  there to hear the complaints of such brahmA, rudhra et al.
-- *avan en arugalilAnE* – Unlike staying in-between \[kshIrAbdhi is not
-  as far as paramapadham, but it is not very close either\],
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  came very close to me.
+- *thollai* – ancient. In the beginning of varAha kalpam \[kalpam is a day in brahmA containing 1000 chathur (kritha, thrEthA, dhvApara and kali) yugas. The current kalpa is named as svEthavarAha kalpa which is highlighted as part of sankalpams we perform during vaidhika karmAnushtAnam\].
+- *am kAlaththu* – the time when he manifested his form to all – that is why AzhwAr says “beautiful time”.
+- *ulagai* – Did he do this for thiruvadi (garudAzhwAr) or thiruvananthAzhwAn (Adhi sEshan)? No, he did it for the earth which is not at all qualified to even be thought about.
+- *kEzhal onRu Agi* – Should he not have assumed a form which fits his greatness? \[No, he assumed the form of a boar\].
+- *onRu Agi* – The form is so unique that, even if he (who is supreme) wants to assume the form again, he will not be able to do that. He assumed a form that would not shy away from water and mud. Since it was a form assumed by him, even if it seems lowly, it becomes radiant because of him. nAchchiyAr thirumozhi 11.8 “*panRiyAm thEsu*” (boar with radiance).
+- *idandha* – boars are naturally prideful. Since srIman nArAyaNan (husband of srI mahAlakshmi) assumed that form, the pride in that form is most explicit. He dug out the earth from the wall of the aNdam \[oval shaped universe that contains 14 layers starting from pAthALam up to brahma lOkam\].
+- *kEsavan* – prasastha kEsan (one who has beautiful locks). The beautiful form with nicely flowing hair.
+- *ennudai ammAn* – one who rescued me from this samsAram (which itself is annihilation).
+- *vEzha maruppai osiththAn* – One who effortlessly broke the tusk of the elephant named kuvalayApIdam. Similarly he who destroyed my senses (which are like elephants). This indicates that he is the destroyer of obstacles.
+- *viNNavarkku eNNal ariyAn* – The one who fought the elephant alone, is beyond the comprehension of brahmA, rudhran, etc.
+- *Azha nedum kadam sErndhAn* – Arrived in the milk ocean and lay down there to hear the complaints of such brahmA, rudhra et al.
+- *avan en arugalilAnE* – Unlike staying in-between \[kshIrAbdhi is not as far as paramapadham, but it is not very close either\], emperumAn came very close to me.
 </details>
 </details>
 </details>

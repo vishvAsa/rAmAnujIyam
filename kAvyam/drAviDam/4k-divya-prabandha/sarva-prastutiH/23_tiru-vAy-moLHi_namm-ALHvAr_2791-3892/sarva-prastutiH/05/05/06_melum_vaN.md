@@ -185,25 +185,24 @@ The Mother is apprehensive that the Nāyakī is transgressing her bounds as a �
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In  pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “nambi’s beauty of the divine limbs fully entered my heart and are hurting me”.
+In  pAsuram, parAnguSa nAyaki says “nambi’s beauty of the divine limbs fully entered my heart and are hurting me”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “His distinguished physical features and shoulders along with his facial beauty, entered my heart and filled it”.
+Subsequently, parAnguSa nAyaki says “His distinguished physical features and shoulders along with his facial beauty, entered my heart and filled it”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-In  pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “[nambi](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s beauty of his divine face and facial parts fully entered my heart and are hurting me”.
+In  pAsuram, parAnguSa nAyaki says “nambi‘s beauty of his divine face and facial parts fully entered my heart and are hurting me”.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -215,13 +214,13 @@ van – tight (which is difficult to eliminate)
 pazhi – embodiment of ridicule  
 enRu – saying that  
 annai – mother  
-kANa – to see [nambi](http://acharyas.koyil.org/index.php/sriman-narayanan/)  
+kANa – to see nambi  
 kodAL – does not allow;  
 sOlai – garden  
 sUzh – surround  
 thaN – invigorating  
-thirukkuRungudi – of [thirukkuRungudi](http://thirukkurungudi.koyil.org)  
-nambiyai – [nambi](http://acharyas.koyil.org/index.php/sriman-narayanan/)  
+thirukkuRungudi – of thirukkuRungudi  
+nambiyai – nambi  
 nAn – I (who has attachment which makes me consider those ridicules to be praises)  
 kaNda pin – after seeing  
 kOlam – beautiful  
@@ -245,59 +244,42 @@ niRaindhana – filled.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-Mother of [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) does not allow her to see [nambi](http://acharyas.koyil.org/index.php/sriman-narayanan/) saying that she is an embodiment of ridicule forever; after seeing nambi of thirukkuRungudi which is surrounded by invigorating garden, his beautiful long divine nose which resembles a kalpaka creeper, his divine eyes which resemble a lotus, his divine lips which resemble ripened fruit, his divine form which is having a blue complexion and his four divine shoulders filled my heart.
+Mother of parAnguSa nAyaki does not allow her to see nambi saying that she is an embodiment of ridicule forever; after seeing nambi of thirukkuRungudi which is surrounded by invigorating garden, his beautiful long divine nose which resembles a kalpaka creeper, his divine eyes which resemble a lotus, his divine lips which resemble ripened fruit, his divine form which is having a blue complexion and his four divine shoulders filled my heart.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *mElum* … – Saying that “she will cause eternal blame to our clan, not
-  just a few people blaming us, for now”.
-- *annai kANa kodAL* – My own mother who prayed too long to beget me is
-  saying like this, not those other mothers who helped her to raise me.
-- *sOlai* … –
-   [nambi](http://acharyas.koyil.org/index.php/sriman-narayanan/)  of
-  thirukkuRungudi which is surrounded by invigorating garden.
-- *nAn kaNda pin* – After I, who am engaged in him fully to consider
-  ridicules as praises, have seen him. After I, who cannot be frightened
-  by saying “others will ridicule you”, have seen.
-- *kOla nIL* … – The divine nose which looks like an abundantly
-  beautiful creeper, the divine eyes which are similar \[to the same
-  beautiful creeper\]. The divine eyes appear like a flower blossomed
-  out of the creeper.
-- *kani vAyum* – The divine lips/mouth which appear like a fruit ripened
-  out of that flower and the divine form which appears like the bluish
-  leaf of that lotus flower; the divine form/body appears like a flood
-  and the divine shoulders appear like floats on that flood.
-- *en nenjam niRindhanavE* – I have no room in my heart for your advice
-  \[since it is already filled with
-  [nambi](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  emperumAn’s bodily features\].
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mElum* … – Saying that “she will cause eternal blame to our clan, not just a few people blaming us, for now”.
+- *annai kANa kodAL* – My own mother who prayed too long to beget me is saying like this, not those other mothers who helped her to raise me.
+- *sOlai* … – nambi  of thirukkuRungudi which is surrounded by invigorating garden.
+- *nAn kaNda pin* – After I, who am engaged in him fully to consider ridicules as praises, have seen him. After I, who cannot be frightened by saying “others will ridicule you”, have seen.
+- *kOla nIL* … – The divine nose which looks like an abundantly beautiful creeper, the divine eyes which are similar \[to the same beautiful creeper\]. The divine eyes appear like a flower blossomed out of the creeper.
+- *kani vAyum* – The divine lips/mouth which appear like a fruit ripened out of that flower and the divine form which appears like the bluish leaf of that lotus flower; the divine form/body appears like a flood and the divine shoulders appear like floats on that flood.
+- *en nenjam niRindhanavE* – I have no room in my heart for your advice \[since it is already filled with nambi emperumAn’s bodily features\].
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Sixth pAsuram. [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “His distinguished physical features and shoulders along with his facial beauty, entered my heart and filled it”.
+Sixth pAsuram. parAnguSa nAyaki says “His distinguished physical features and shoulders along with his facial beauty, entered my heart and filled it”.
 
 *mElum van pazhi nam kudikkivaL enRu annai kANa kodAL*  
 *sOlai sUzh thaN thirukkuRungudi nambiyai nAn kaNda pin*  
 *kOla nIL kodi mUkkum thAmaraik kaNNum kani vAyum*  
 *neela mEniyum nAngu thOLum en nenjam niRaindhanavE*
 
-Mother of [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) does not allow her to see [nambi](http://acharyas.koyil.org/index.php/sriman-narayanan/) saying that she is an embodiment of ridicule forever; after seeing nambi of thirukkuRungudi which is surrounded by invigorating garden, his beautiful long divine nose which resembles a kalpaka creeper, his divine eyes which resemble a lotus, his divine lips which resemble ripened fruit, his divine form which is having a blue complexion and his four divine shoulders filled my heart.
+Mother of parAnguSa nAyaki does not allow her to see nambi saying that she is an embodiment of ridicule forever; after seeing nambi of thirukkuRungudi which is surrounded by invigorating garden, his beautiful long divine nose which resembles a kalpaka creeper, his divine eyes which resemble a lotus, his divine lips which resemble ripened fruit, his divine form which is having a blue complexion and his four divine shoulders filled my heart.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>

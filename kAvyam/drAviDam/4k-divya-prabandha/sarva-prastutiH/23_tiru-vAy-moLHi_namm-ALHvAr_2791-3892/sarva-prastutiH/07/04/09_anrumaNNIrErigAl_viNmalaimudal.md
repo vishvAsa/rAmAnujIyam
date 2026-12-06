@@ -159,26 +159,24 @@ This song could refer either to the initial creation of the worlds with their di
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Ninth pAsuram. As srushti (creation) is also distinct for bhagavAn \[and not done by anyone else\], AzhwAr is considering it to be a victorious act. As per “*appan – mudhal ulagam seydhadhum – anRu*“, the great benefactor initially created the universe \[material realm in manifested state\] during the first srushti \[i.e. after total deluge, the creation begins once again\]. To support this concept “*maN nIr …*”  \[the creation of five great elements which is part of samashti srushti \[initial creation up to five great elements, before the variegated creation commences\]\] is highlighted here; alternative explanation – 
-as the previous pAsuram and next pAsuram talk about krishNa’s activities, we can construe that as AzhwAr is thinking that only after winning over bANa, the universe came into existence \[previously, it was as good as non-existing\], he is talking about that here; it is not sufficient to just raise the crops; only when the crops are protected, they are said to be created.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Ninth pAsuram. As srushti (creation) is also distinct for bhagavAn \[and not done by anyone else\], AzhwAr is considering it to be a victorious act. As per “*appan – mudhal ulagam seydhadhum – anRu*“, the great benefactor initially created the universe \[material realm in manifested state\] during the first srushti \[i.e. after total deluge, the creation begins once again\]. To support this concept “*maN nIr …*”  \[the creation of five great elements which is part of samashti srushti \[initial creation up to five great elements, before the variegated creation commences\]\] is highlighted here; alternative explanation – as the previous pAsuram and next pAsuram talk about krishNa’s activities, we can construe that as AzhwAr is thinking that only after winning over bANa, the universe came into existence \[previously, it was as good as non-existing\], he is talking about that here; it is not sufficient to just raise the crops; only when the crops are protected, they are said to be created.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -213,34 +211,24 @@ During the initial creation, the great benefactor, who is the creator of the uni
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *anRu* … – He created both cause \[five great elements\] and effect
-  \[variegated creation\].
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *anRu* … – He created both cause \[five great elements\] and effect \[variegated creation\].
 - *sudar iraNdu* – He created the moon and sun.
-- *piRavum* – Other radiant objects such as starts etc, and further, the
-  cloud which pours rain;
-- *mazhai mEgam* – Other souls which survive based on the rain, and the
-  dhEvas who create rain, and other animals/plants.
+- *piRavum* – Other radiant objects such as starts etc, and further, the cloud which pours rain;
+- *mazhai mEgam* – Other souls which survive based on the rain, and the dhEvas who create rain, and other animals/plants.
 - *appan* – the creator of all.
-- *anRu mudhal ulagam seydhadhumE* – Do I have to identity all of these
-  individually? On the day, emperumAn punished bANa and eliminated
-  multiple kings \[and remained as a singular king for all\], he created
-  these; alternative explanation – on the day when the state was as said
-  in thaiththirIya upanishath “*sadhEva*” (only sath existed, and
-  emperumAn vowed “*bahusyAm*” (let me become many)).
+- *anRu mudhal ulagam seydhadhumE* – Do I have to identity all of these individually? On the day, emperumAn punished bANa and eliminated multiple kings \[and remained as a singular king for all\], he created these; alternative explanation – on the day when the state was as said in thaiththirIya upanishath “*sadhEva*” (only sath existed, and emperumAn vowed “*bahusyAm*” (let me become many)).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>

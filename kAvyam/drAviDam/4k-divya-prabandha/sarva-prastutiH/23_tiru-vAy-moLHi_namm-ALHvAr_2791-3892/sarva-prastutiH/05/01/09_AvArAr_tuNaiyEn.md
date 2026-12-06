@@ -184,25 +184,24 @@ The Āḻvār gratefully acknowledges the supreme grace of the Lord in dispellin
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the ninth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), out of his infinite mercy, came with his divine form and united with me, to remove all my sufferings in this samsAram (material realm)”.
+In the ninth pAsuram, AzhwAr says “emperumAn, out of his infinite mercy, came with his divine form and united with me, to remove all my sufferings in this samsAram (material realm)”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), who is related to me in all these ways, came with his distinguished form and united with me”.
+Subsequently, AzhwAr says “emperumAn, who is related to me in all these ways, came with his distinguished form and united with me”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -234,72 +233,31 @@ AnAn – united.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-Saying “Who will be my saviour?”, I am shivering while standing in the middle of samsAra sAgaram, like a drowning boat in the ocean having water currents. (At that time) [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) came with his complete divine beautiful form and with the divine weapons which add lustre to that form, feeling sympathetic and bestowing his mercy, united with me who is his belonging. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) revealed whatever he mentioned as “*vidhi*” previously to be “*aruL*” (mercy) explicitly now. thEvu \[dhivu in samskrutham\] – beauty; divine, spiritual.
+Saying “Who will be my saviour?”, I am shivering while standing in the middle of samsAra sAgaram, like a drowning boat in the ocean having water currents. (At that time) emperumAn came with his complete divine beautiful form and with the divine weapons which add lustre to that form, feeling sympathetic and bestowing his mercy, united with me who is his belonging. AzhwAr revealed whatever he mentioned as “*vidhi*” previously to be “*aruL*” (mercy) explicitly now. thEvu \[dhivu in samskrutham\] – beauty; divine, spiritual.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
 - *AvAr Ar thuNai enRu* – Who will be the saviour?
-- *alai nIr* … – Like a boat drowning in an agitated ocean, I was
-  shivering in this ocean of nescience. Here, if the term “*nAvAy*” is
-  just taken to mean the boat, “*AvAr Ar thuNai*” should be considered
-  as the words of those who are looking at the boat from the shore.
-  Alternatively, it could be seen as “*manjA: krOSanthi*” (the cot is
-  making noise – i.e., the persons on the cot are making noise), where
-  the individuals on the boat are saying “who will be our saviour?”.
-  For, first explanation, where the focus is on the boat, nadungugai
-  indicates “swaying while coming along in the ocean”.
+- *alai nIr* … – Like a boat drowning in an agitated ocean, I was shivering in this ocean of nescience. Here, if the term “*nAvAy*” is just taken to mean the boat, “*AvAr Ar thuNai*” should be considered as the words of those who are looking at the boat from the shore. Alternatively, it could be seen as “*manjA: krOSanthi*” (the cot is making noise – i.e., the persons on the cot are making noise), where the individuals on the boat are saying “who will be our saviour?”. For, first explanation, where the focus is on the boat, nadungugai indicates “swaying while coming along in the ocean”.
 
-When asked “What did [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) do seeing my shivering?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says,
+When asked “What did emperumAn do seeing my shivering?”, AzhwAr says,
 
-- *dhEvAr …* – (dhEvu \[dhivu in samskrutham\] – beauty; divine,
-  spiritual) With great compassion towards me, coming along with his
-  divine paraphernalia \[the spiritual realm\], and his divine weapons,
-  bestowing his mercy upon me and united with me. As heard from
-  [ALavandhAr](http://acharyas.koyil.org/index.php/alavandhar/),
-  [thirumAlai
-  ANdAn](http://acharyas.koyil.org/index.php/thirumalai-andan/)
-  explained this to
-  [emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/)
-  (*thiruchchakkaram sanginodum – adiyEnodumAnAn – enRu*),
-  “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  united with me as he is united with the AzhwArs (chakkaraththAzhwAr
-  and sangAzhwAr) in his hands”. Hearing that, emperumAnAr mercifully
-  said “\[Instead\] It can be explained like this.
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) desired to
-  see emperumAn along with his disc and conch as in thiruvAimozhi 6.9.1
-  ‘*kUrArAzhi veNsengEndhi – vArAy*‘ (Please come to me, holding the
-  sharp disc and pure white conch), and thus, emperumAn appeared with
-  his divine weapons to fulfil AzhwAr’s desire”. AzhwAr is like those
-  servitors of kings who would kill themselves when the king is not
-  pampered with flowers pertaining to the seasons/times. When he does
-  not see the divine weapons of emperumAn on his hands, he would at once
-  cease to exist.
-- *aruL seydhu adiyEnodum AnAn* – Starting from thiruvAimozhi 2.7
-  decad “*kEsavan thamar*” \[specifically in [thiruvAimozhi
-  2.7.6](https://divyaprabandham.koyil.org/index.php/2016/05/thiruvaimozhi-2-7-6-madhusudhanai-anri/)
-  “*madhusUdhanai anRi … vidhi sUzhndhadhAl*“\], out of misery,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) indicated
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
-  mercy using the word “*vidhi*“, but now \[out of magnanimity\], he
-  reveals it explicitly as “*aruL*” \[which is a direct translation for
-  krupA\].
-- *adiyEnodum AnAn* – Matching his nature and my nature, he came as the
-  lord and master, and united with me.
+- *dhEvAr …* – (dhEvu \[dhivu in samskrutham\] – beauty; divine, spiritual) With great compassion towards me, coming along with his divine paraphernalia \[the spiritual realm\], and his divine weapons, bestowing his mercy upon me and united with me. As heard from ALavandhAr, thirumAlai ANdAn explained this to emperumAnAr (*thiruchchakkaram sanginodum – adiyEnodumAnAn – enRu*), “emperumAn united with me as he is united with the AzhwArs (chakkaraththAzhwAr and sangAzhwAr) in his hands”. Hearing that, emperumAnAr mercifully said “\[Instead\] It can be explained like this. AzhwAr desired to see emperumAn along with his disc and conch as in thiruvAimozhi 6.9.1 ‘*kUrArAzhi veNsengEndhi – vArAy*‘ (Please come to me, holding the sharp disc and pure white conch), and thus, emperumAn appeared with his divine weapons to fulfil AzhwAr’s desire”. AzhwAr is like those servitors of kings who would kill themselves when the king is not pampered with flowers pertaining to the seasons/times. When he does not see the divine weapons of emperumAn on his hands, he would at once cease to exist.
+- *aruL seydhu adiyEnodum AnAn* – Starting from thiruvAimozhi 2.7 decad “*kEsavan thamar*” \[specifically in thiruvAimozhi 2.7.6 “*madhusUdhanai anRi … vidhi sUzhndhadhAl*“\], out of misery, AzhwAr indicated bhagavAn‘s mercy using the word “*vidhi*“, but now \[out of magnanimity\], he reveals it explicitly as “*aruL*” \[which is a direct translation for krupA\].
+- *adiyEnodum AnAn* – Matching his nature and my nature, he came as the lord and master, and united with me.
 </details>
 </details>
 </details>

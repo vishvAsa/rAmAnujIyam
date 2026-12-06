@@ -174,25 +174,24 @@ Vessels, full of water with coconut lids, and lamps auspicious.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the tenth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains the way the nithasUris praise the SrIvaishNavas who went from samsAram to SrIvaikuNtam.
+In the tenth pAsuram, AzhwAr mercifully explains the way the nithasUris praise the SrIvaishNavas who went from samsAram to SrIvaikuNtam.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -224,63 +223,29 @@ The SrIvaishNavas arrived and entered paramapadham by the order of ISvara, in th
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *vidhi vagai pugundhanar enRu* – Some consider that the words uttered
-  by these nithyasUris, that is “*vaigundham puguvadhu maNNavar
-  vidhiyE!*” (What a bhAgyam (fortune) for these SrIvaishNavas to arrive
-  here!) as not apt, and say “What fortune did we have for them to
-  arrive here?” They would say “Isn’t it our fortune that these great
-  personalities who remained as ananya prayOjanar (those who have no
-  expectation other than kainkaryam) and enjoyed bhagavAn’s qualities
-  even while being in samsAram where worldly pleasures are abundant, and
-  who are hailed as in thiruviruththam 79 ‘*viNNuLArilum sIriyar*‘
-  (those who are greater than the residents of paramapadham)?” There, in
-  the previous pAsuram, they (nithyasUris) said “*vaigundham puguvadhu
-  \[maNNavar vidhi\]*” \[Focus is on the bhAgyam of SrIvaishNavas to
-  enter paramapadham\]; here, they are saying “*vidhi vagai\]
-  pugundhanar*“; as “*pugundhanar*” (entered) is in past tense, it is
-  focussed on the bhAgyam of the nithyasUris.
-- *nal vEdhiyar* – Those who are revealed in vEdhams as in yajur vEdham
-  “*yathrarshya:prathamajAyE purANA:*” (those seers who are born in the
-  beginning and are ancient), purusha sUktham “*pUrvE sAdhyA: santhi
-  dhEvA:*” (the dhEvAs (divine personalities) who are present everywhere
-  and are the refuge) and rig vEdham – vishNu sUktham “*thadhviprAsO
-  vipanyavO jAgruvAgumsa: samindhathE*” (The best, vast abode of vishNu,
-  paramapadham, which is reached by nithyasUris who are filled with
-  wisdom, are always engaged in devotion and are careful).
-- *padhiyinil* – anantha, vainathEya et al taking the SrIvaishNavas to
-  their divine abodes.
-- *pAngu …* – Without showing any discrimination thinking “he was a
-  samsAri chEthana (bound soul); we are asprushta samsAra gandhar (those
-  who are untouched with the defects of samsAra)”, seating the
-  SrIvaishNavas on the throne, they would remain below aptly and clean
-  their divine feet.
-- *nidhi …* – At that time, the divine damsels who serve bhagavAn would
-  come forward to welcome the SrIvaishNavas. They will be carrying the
-  pAdhukAs which are the wealth for SrIvaishNavas, thiruchchuNNa
-  prasAdham (divine fragrant powder remnants), pUrNa kumbams (divine
-  pots filled with water) and mangaLA dhIpams (auspicious lamps).
-- *madhi muga madandhaiyar* – The damsels whose faces are shining like a
-  full moon due to the joy of seeing them just as the face of a mother
-  will become on seeing her child returning from far away land.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vidhi vagai pugundhanar enRu* – Some consider that the words uttered by these nithyasUris, that is “*vaigundham puguvadhu maNNavar vidhiyE!*” (What a bhAgyam (fortune) for these SrIvaishNavas to arrive here!) as not apt, and say “What fortune did we have for them to arrive here?” They would say “Isn’t it our fortune that these great personalities who remained as ananya prayOjanar (those who have no expectation other than kainkaryam) and enjoyed bhagavAn’s qualities even while being in samsAram where worldly pleasures are abundant, and who are hailed as in thiruviruththam 79 ‘*viNNuLArilum sIriyar*‘ (those who are greater than the residents of paramapadham)?” There, in the previous pAsuram, they (nithyasUris) said “*vaigundham puguvadhu \[maNNavar vidhi\]*” \[Focus is on the bhAgyam of SrIvaishNavas to enter paramapadham\]; here, they are saying “*vidhi vagai\] pugundhanar*“; as “*pugundhanar*” (entered) is in past tense, it is focussed on the bhAgyam of the nithyasUris.
+- *nal vEdhiyar* – Those who are revealed in vEdhams as in yajur vEdham “*yathrarshya:prathamajAyE purANA:*” (those seers who are born in the beginning and are ancient), purusha sUktham “*pUrvE sAdhyA: santhi dhEvA:*” (the dhEvAs (divine personalities) who are present everywhere and are the refuge) and rig vEdham – vishNu sUktham “*thadhviprAsO vipanyavO jAgruvAgumsa: samindhathE*” (The best, vast abode of vishNu, paramapadham, which is reached by nithyasUris who are filled with wisdom, are always engaged in devotion and are careful).
+- *padhiyinil* – anantha, vainathEya et al taking the SrIvaishNavas to their divine abodes.
+- *pAngu …* – Without showing any discrimination thinking “he was a samsAri chEthana (bound soul); we are asprushta samsAra gandhar (those who are untouched with the defects of samsAra)”, seating the SrIvaishNavas on the throne, they would remain below aptly and clean their divine feet.
+- *nidhi …* – At that time, the divine damsels who serve bhagavAn would come forward to welcome the SrIvaishNavas. They will be carrying the pAdhukAs which are the wealth for SrIvaishNavas, thiruchchuNNa prasAdham (divine fragrant powder remnants), pUrNa kumbams (divine pots filled with water) and mangaLA dhIpams (auspicious lamps).
+- *madhi muga madandhaiyar* – The damsels whose faces are shining like a full moon due to the joy of seeing them just as the face of a mother will become on seeing her child returning from far away land.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Tenth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains the way the nithyasUris praise the SrIvaishNavas who went from samsAram to SrIvaikuNtam.
+Tenth pAsuram. AzhwAr mercifully explains the way the nithyasUris praise the SrIvaishNavas who went from samsAram to SrIvaikuNtam.
 
 *vidhi vagai pugundhanar enRu nal vEdhiyar*  
 *padhiyinil pAnginil pAdhangaL kazhuvinar  

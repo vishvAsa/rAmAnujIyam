@@ -280,25 +280,24 @@ Failure to go into raptures, in contemplation of the Lord’s auspicious traits 
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “For those who learn this decad, this decad itself will completely eradicate the great sin of not being emotionally charged by thinking about [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)“.
+In the end, AzhwAr says “For those who learn this decad, this decad itself will completely eradicate the great sin of not being emotionally charged by thinking about bhagavAn“.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains the eradication of the hurdles for enjoying [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) as the result of this decad.
+Subsequently, AzhwAr explains the eradication of the hurdles for enjoying bhagavAn as the result of this decad.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -319,89 +318,53 @@ vayal – crop-fields
 sUzh – surrounded  
 thaN – invigorating  
 vaLam – having abundant wealth  
-kurugUr – being the controller of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org/)  
-SatakOpan – [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)  
+kurugUr – being the controller of AzhwArthirunagari  
+SatakOpan – nammAzhwAr  
 nErndha – spoke (about the greatness of the ones who have overwhelming devotion and condemnation of ones who lack that)  
 Or – distinguished  
 Ayiraththu – in the thousand pAsurams  
 i – this  
 paththu – decad  
-aruvinai – great  sins (which stop one from getting emotionally charged while meditating upon the qualities of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/))  
+aruvinai – great  sins (which stop one from getting emotionally charged while meditating upon the qualities of bhagavAn)  
 nIRu seyyum – will burn them into ashes
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) reforms those devotees of him who are determined (in ISwara being the upAya (means) and upEya (goal), first by eliminating their hurdles and bestowing them parabhakthi, paragyAnam etc) and is able to engage them in eternal service; he is complete (since he is omnipotent); he is having groups of qualities; he is the one who never leaves his devotees; he is the one who accepts their service as he would accept the service of nithyasUris; [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who is the controller of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org/) which is having abundant wealth and is surrounded by good rich invigorating crop-fields, spoke (about the greatness of the ones who have overwhelming devotion and condemnation of ones who lack that) such emperumAn in this decad as part of the distinguished thousand pAsurams; such decad will burn the great  sins (which stop one from getting emotionally charged while meditating upon the qualities of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)) into ashes.
+emperumAn reforms those devotees of him who are determined (in ISwara being the upAya (means) and upEya (goal), first by eliminating their hurdles and bestowing them parabhakthi, paragyAnam etc) and is able to engage them in eternal service; he is complete (since he is omnipotent); he is having groups of qualities; he is the one who never leaves his devotees; he is the one who accepts their service as he would accept the service of nithyasUris; nammAzhwAr who is the controller of AzhwArthirunagari which is having abundant wealth and is surrounded by good rich invigorating crop-fields, spoke (about the greatness of the ones who have overwhelming devotion and condemnation of ones who lack that) such emperumAn in this decad as part of the distinguished thousand pAsurams; such decad will burn the great  sins (which stop one from getting emotionally charged while meditating upon the qualities of bhagavAn) into ashes.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thIrndha adiyavar thammai* – “*thIrndha adiyavar*” (determined devotees) are those who considers bhagavAn to be the prApakam (means) and prApyam (goal).
+- *thiruththip paNi koLLa valla* – Reforming them means eliminating their hurdles in their \[pursuing of the\] prApakam and prApyam. Though one is in the state as said in SrI rAmAyaNam ayOdhyA kANdam 31.25 “*aham sarvam karishyAmi*” (Let me serve you in all ways), one should be as said in AraNya kANdam 15.7 “*kriyathAmithi mAm vadha*” (lakshmaNa to SrI rAma – order me in what should be done) \[emperumAn should engage them in service when requested\].
+- *Arndha pugazh achchudanai* – Being with abundant auspicious qualities, one who has never heard the words “he abandoned the ones who surrendered unto him”.
+- *amarar pirAnai emmAnai* – Accepting service from me who has no attachment towards him, as he would accept service from nithyasUris who are never touched by samsAram (material realm). AzhwAr is speaking based on his own experience of bhagavAn‘s achyuthathvam (quality of not abandoning his devotees) instead of speaking based on what he heard from others.
+- *vAyndha* – vAygai – attaining. Not just thinking about bhagavAn’s qualities and being unable to sustain without such meditation, AzhwAr spoke being immersed in bhagavAn’s qualities that he condemned those who are indifferent when hearing about bhagavAn‘s qualities and praised those who are emotionally charged when hearing about bhagavAn’s qualities.
+- *vaLa vayal* … – Mercifully spoken by nammAzhwAr who is the controller of AzhwArthirunagari which has the greatness of crop-fields (countryside) and cities. thaN – coolness. nErndha – spoken. The decad among the thousand pAsurams which were spoken by AzhwAr being emotionally charged due to meditating upon bhagavAn‘s qualities.
+- *aruvinai nIRu seyyum* – The great sins which make one remain hard and indifferent when hearing about the qualities of bhagavAn, will be burnt to ashes.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *thIrndha adiyavar thammai* – “*thIrndha adiyavar*” (determined
-  devotees) are those who considers
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  to be the prApakam (means) and prApyam (goal).
-- *thiruththip paNi koLLa valla* – Reforming them means eliminating
-  their hurdles in their \[pursuing of the\] prApakam and prApyam.
-  Though one is in the state as said in SrI rAmAyaNam ayOdhyA kANdam
-  31.25 “*aham sarvam karishyAmi*” (Let me serve you in all ways), one
-  should be as said in AraNya kANdam 15.7 “*kriyathAmithi mAm vadha*”
-  (lakshmaNa to SrI rAma – order me in what should be done)
-  \[[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  should engage them in service when requested\].
-- *Arndha pugazh achchudanai* – Being with abundant auspicious
-  qualities, one who has never heard the words “he abandoned the ones
-  who surrendered unto him”.
-- *amarar pirAnai emmAnai* – Accepting service from me who has no
-  attachment towards him, as he would accept service from nithyasUris
-  who are never touched by samsAram (material realm). AzhwAr is speaking
-  based on his own experience of
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
-  achyuthathvam (quality of not abandoning his devotees) instead of
-  speaking based on what he heard from others.
-- *vAyndha* – vAygai – attaining. Not just thinking about bhagavAn’s
-  qualities and being unable to sustain without such meditation, AzhwAr
-  spoke being immersed in bhagavAn’s qualities that he condemned those
-  who are indifferent when hearing about
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
-  qualities and praised those who are emotionally charged when hearing
-  about bhagavAn’s qualities.
-- *vaLa vayal* … – Mercifully spoken by
-  [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who is
-  the controller of
-  [AzhwArthirunagari](http://azhwarthirunagari.koyil.org/) which has the
-  greatness of crop-fields (countryside) and cities. thaN – coolness.
-  nErndha – spoken. The decad among the thousand pAsurams which were
-  spoken by AzhwAr being emotionally charged due to meditating upon
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
-  qualities.
-- *aruvinai nIRu seyyum* – The great sins which make one remain hard and
-  indifferent when hearing about the qualities of bhagavAn, will be
-  burnt to ashes.
-
-[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thiruvadigaLE SaraNam  
-[emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) thiruvadigaLE SaraNam  
-[piLLAn](http://acharyas.koyil.org/index.php/pillan/) thiruvadigaLE SaraNam  
-[nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) thiruvadigaLE SaraNam  
-[nampiLLai](http://acharyas.koyil.org/index.php/nampillai/) thiruvadigaLE SaraNam  
-[vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/) thiruvadigaLE SaraNam  
-[periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/) thiruvadigaLE SaraNam  
-[vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/) thiruvadigaLE SaraNam  
-[jIyar](http://acharyas.koyil.org/index.php/mamunigal/) thiruvadigaLE SaraNam
+AzhwAr thiruvadigaLE SaraNam  
+emperumAnAr thiruvadigaLE SaraNam  
+piLLAn thiruvadigaLE SaraNam  
+nanjIyar thiruvadigaLE SaraNam  
+nampiLLai thiruvadigaLE SaraNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE SaraNam  
+periyavAchchAn piLLai thiruvadigaLE SaraNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam  
+jIyar thiruvadigaLE SaraNam
 </details>
 </details>
 </details>

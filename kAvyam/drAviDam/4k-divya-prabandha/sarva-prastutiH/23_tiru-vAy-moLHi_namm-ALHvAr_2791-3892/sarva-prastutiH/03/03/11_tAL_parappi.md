@@ -272,25 +272,24 @@ World-wide fame and (everlasting) opulence.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains “those who practice this decad, will get all kinds of kainkaryams desired by me”.
+In the end, AzhwAr explains “those who practice this decad, will get all kinds of kainkaryams desired by me”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains acquiring the wealth of kainkaryam as the result of this decad.
+Subsequently, AzhwAr explains acquiring the wealth of kainkaryam as the result of this decad.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains “those who practice this decad, will get all kinds of kainkaryams at the divine feet of thiruvEnkatamudaiyAn as desired by me”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+In the end, AzhwAr explains “those who practice this decad, will get all kinds of kainkaryams at the divine feet of thiruvEnkatamudaiyAn as desired by me”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -302,7 +301,7 @@ thAviya – measured
 Isanai – sarvESvaran  
 nIL – high (well-grown)  
 pozhil – having gardens  
-kurugUr – leader of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org/)  
+kurugUr – leader of AzhwArthirunagari  
 SatakOpan – nammAzhwAr  
 sol – mercifully spoken by  
 kEzh – match  
@@ -310,7 +309,7 @@ il – not having
 Ayiraththu – thousand pAsurams  
 ippaththum – this decad also  
 vallavar – one who can recite (along with meditating upon the meanings)  
-vAzhvu – the glorious wealth of kainkaryam (which [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) prayed for)  
+vAzhvu – the glorious wealth of kainkaryam (which AzhwAr prayed for)  
 eydhi – attain  
 gyAlam – the whole world  
 pugazh – praise  
@@ -319,131 +318,68 @@ vAzhvar – live gloriously (in such servitude)
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), the leader of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org/) which is having high (well-grown) gardens mercifully spoke about sarvESvaran who spread his divine feet and measured the earth, in this thousand pAsurams; one who can recite (along with meditating upon the meanings) this decad also, will attain the glorious wealth of kainkaryam (which AzhwAr prayed for) and will live gloriously (in such servitude) being praised by the whole world.
+nammAzhwAr, the leader of AzhwArthirunagari which is having high (well-grown) gardens mercifully spoke about sarvESvaran who spread his divine feet and measured the earth, in this thousand pAsurams; one who can recite (along with meditating upon the meanings) this decad also, will attain the glorious wealth of kainkaryam (which AzhwAr prayed for) and will live gloriously (in such servitude) being praised by the whole world.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *thAL parappi maN thAviya Isanai* –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) glorified
-  [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  who measured the rough terrain of earth that has forests and
-  mountains, with his tender divine feet, like spreading soft flowers
-  over a rough surface. But when asked “Did he not glorify
-  thiruvEnkatamudaiyAn \[why speak about vAmana/thrivikrama here\]?”,
-  AzhwArs have mercifully glorified thiruvEnkatamudaiyAn as vAmanan as
-  in periya thirumozhji 1.10.4 “*koNdAy kuRaLAy nilam IradiyAlE viN thOy
-  sigarath thurvEnkatamEya aNdA*” (Oh God of gods thiruvEnkatamudaiyAn
-  who is residing in thiruvEnkatam which has very tall peaks! you
-  accepted the world by measuring them with your divine feet as a
-  dwarf), thiruvAimozhi 6.10.6 “*maN aLandha iNaith thAmaraigaL*” (the
-  divine lotus feet \[of thiruvEkankatamudaiyAn\] which measured the
-  earth) and in periya thirumozhi 5.8.9 “*ulagam aLandha ponnadiyE
-  adaindhuyndhu*” (reached the golden feet that measured the world and
-  got uplifted); Also seeing at his posture which welcomes everyone to
-  take shelter of his divine feet \[like thrivikrama\] and because he
-  gives himself to forest and monkeys \[the simplicity which is a
-  quality of vAmana\],
-  [thiruvEnkatamudaiyAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  is explained as SrI vAmana.
-- *nIL pozhil* … – Mercifully composed by
-  [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who is
-  the leader of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org/)
-  which has well-grown shade-giving trees like a shelter for the divine
-  feet which mercifully measured the world.
-- *kEzhil Ayiram …* – kEzh – oppu (match). Those who can recite this
-  matchless decad. The speciality of this decad is due to it being the
-  decad where [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
-  prays for the kainkaryam that is suitable for the true nature of the
-  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/).
-- *vAzhvar vAzhvu eydhi* – Instead of it being just a desire/dream,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s desire of
-  the wealth of servitude will materialize \[for those who recite this
-  decad\] and they will enjoy the same.
-- *gyAlam pugazhavE – vAzhvar* – \[They will also be glorified\] Like
-  whole of ayOdhyA praised lakshmaNa “How special iLaiya perumAL
-  (lakshamaNa) is! What great kainkaryam he got \[to serve SrI rAma\]!”.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thAL parappi maN thAviya Isanai* – AzhwAr glorified sarvESvaran who measured the rough terrain of earth that has forests and mountains, with his tender divine feet, like spreading soft flowers over a rough surface. But when asked “Did he not glorify thiruvEnkatamudaiyAn \[why speak about vAmana/thrivikrama here\]?”, AzhwArs have mercifully glorified thiruvEnkatamudaiyAn as vAmanan as in periya thirumozhji 1.10.4 “*koNdAy kuRaLAy nilam IradiyAlE viN thOy sigarath thurvEnkatamEya aNdA*” (Oh God of gods thiruvEnkatamudaiyAn who is residing in thiruvEnkatam which has very tall peaks! you accepted the world by measuring them with your divine feet as a dwarf), thiruvAimozhi 6.10.6 “*maN aLandha iNaith thAmaraigaL*” (the divine lotus feet \[of thiruvEkankatamudaiyAn\] which measured the earth) and in periya thirumozhi 5.8.9 “*ulagam aLandha ponnadiyE adaindhuyndhu*” (reached the golden feet that measured the world and got uplifted); Also seeing at his posture which welcomes everyone to take shelter of his divine feet \[like thrivikrama\] and because he gives himself to forest and monkeys \[the simplicity which is a quality of vAmana\], thiruvEnkatamudaiyAn is explained as SrI vAmana.
+- *nIL pozhil* … – Mercifully composed by nammAzhwAr who is the leader of AzhwArthirunagari which has well-grown shade-giving trees like a shelter for the divine feet which mercifully measured the world.
+- *kEzhil Ayiram …* – kEzh – oppu (match). Those who can recite this matchless decad. The speciality of this decad is due to it being the decad where AzhwAr prays for the kainkaryam that is suitable for the true nature of the AthmA.
+- *vAzhvar vAzhvu eydhi* – Instead of it being just a desire/dream, AzhwAr‘s desire of the wealth of servitude will materialize \[for those who recite this decad\] and they will enjoy the same.
+- *gyAlam pugazhavE – vAzhvar* – \[They will also be glorified\] Like whole of ayOdhyA praised lakshmaNa “How special iLaiya perumAL (lakshamaNa) is! What great kainkaryam he got \[to serve SrI rAma\]!”.
 
 Also explained as,
 
-- *vAzhvu eydhi – gyAlam pugazha – vAzhvar* – Unlike glorifying a
-  wealthy person even though his cruelty may still be in the heart, just
-  to earn their livelihood, those who recite this decad will glorify
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  with great love \[after attaining great kainkaryam\], thinking “We are
-  fortunate to glorify emperumAn! what a life we have!”. Not just the
-  most knowledgable persons, everyone one will affectionately glorify
-  such devotees \[who practice this decad\].
+- *vAzhvu eydhi – gyAlam pugazha – vAzhvar* – Unlike glorifying a wealthy person even though his cruelty may still be in the heart, just to earn their livelihood, those who recite this decad will glorify emperumAn with great love \[after attaining great kainkaryam\], thinking “We are fortunate to glorify emperumAn! what a life we have!”. Not just the most knowledgable persons, everyone one will affectionately glorify such devotees \[who practice this decad\].
 
 Finally, nampiLLai summarizes the contents of this decad briefly.
 
-- In the first pAsuram,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) longed to
-  perform all kinds of kainkaryams to the divine feet of
-  [thiruvEnkatamudaiyAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  at all times in all forms.
-- In the second pAsuram, when asked “Is that not done in the special
-  abode of paramapadham?”, he replied “Even those residents of
-  paramapadham come here and serve him. So, we too can get that here”.
-- In the third pAsuram, he said “If he can give himself to those who are
-  filled with good qualities (nithyasUris – eternally free souls), why
-  would not he give himself to those who are filled with defects
-  (samsAris – worldly people)?”.
-- In the fourth pAsuram, he said “Giving himself to those nithyasUris is
-  nothing great for him in comparison to giving himself to me”.
-- In the fifth pAsuram,  he said “Giving himself to me is not something
-  great, when he cannot find anyone lower than me”.
-- In the sixth pAsuram, he said “as we engage in servitude towards him,
-  our hurdles will be naturally eliminated”.
-- In the seventh pAsuram, he said “thirumalai AzhwAr (divine hill)
-  himself will bestow this kainkaryam to us”.
-- In the eighth pAsuram, he said “this thirumalai AzhwAr would eliminate
-  our hurdles and also will bestow himself to us”.
-- In the ninth pAsuram,  AzhwAr said “is thirumalai AzhwAr required to
-  do this? relationship to the one who is related to thirumalai AzhwAr
-  (i.e.,
-  [thiruvEnkatamudaiyAn](http://acharyas.koyil.org/index.php/sriman-narayanan/))
-  is sufficient”.
-- In the tenth pAsuram, he said “Since the lord himself desires for
-  thirumalai, all the servants of the lord should also take shelter of
-  thirumalai”.
+- In the first pAsuram, AzhwAr longed to perform all kinds of kainkaryams to the divine feet of thiruvEnkatamudaiyAn at all times in all forms.
+- In the second pAsuram, when asked “Is that not done in the special abode of paramapadham?”, he replied “Even those residents of paramapadham come here and serve him. So, we too can get that here”.
+- In the third pAsuram, he said “If he can give himself to those who are filled with good qualities (nithyasUris – eternally free souls), why would not he give himself to those who are filled with defects (samsAris – worldly people)?”.
+- In the fourth pAsuram, he said “Giving himself to those nithyasUris is nothing great for him in comparison to giving himself to me”.
+- In the fifth pAsuram,  he said “Giving himself to me is not something great, when he cannot find anyone lower than me”.
+- In the sixth pAsuram, he said “as we engage in servitude towards him, our hurdles will be naturally eliminated”.
+- In the seventh pAsuram, he said “thirumalai AzhwAr (divine hill) himself will bestow this kainkaryam to us”.
+- In the eighth pAsuram, he said “this thirumalai AzhwAr would eliminate our hurdles and also will bestow himself to us”.
+- In the ninth pAsuram,  AzhwAr said “is thirumalai AzhwAr required to do this? relationship to the one who is related to thirumalai AzhwAr (i.e., thiruvEnkatamudaiyAn) is sufficient”.
+- In the tenth pAsuram, he said “Since the lord himself desires for thirumalai, all the servants of the lord should also take shelter of thirumalai”.
 - In the end, he explains the result and concludes the decad.
 
-[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thiruvadigaLE SaraNam  
-[emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) thiruvadigaLE SaraNam  
-[piLLAn](http://acharyas.koyil.org/index.php/pillan/) thiruvadigaLE SaraNam  
-[nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) thiruvadigaLE SaraNam  
-[nampiLLai](http://acharyas.koyil.org/index.php/nampillai/) thiruvadigaLE SaraNam  
-[vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/) thiruvadigaLE SaraNam  
-[periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/) thiruvadigaLE SaraNam  
-[vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/) thiruvadigaLE SaraNam  
-[jIyar](http://acharyas.koyil.org/index.php/mamunigal/) thiruvadigaLE SaraNam
+AzhwAr thiruvadigaLE SaraNam  
+emperumAnAr thiruvadigaLE SaraNam  
+piLLAn thiruvadigaLE SaraNam  
+nanjIyar thiruvadigaLE SaraNam  
+nampiLLai thiruvadigaLE SaraNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE SaraNam  
+periyavAchchAn piLLai thiruvadigaLE SaraNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam  
+jIyar thiruvadigaLE SaraNam
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Eleventh pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains acquiring the wealth of kainkaryam as the result of this decad.
+Eleventh pAsuram. AzhwAr explains acquiring the wealth of kainkaryam as the result of this decad.
 
 *thAL parappi maN thAviya Isanai*  
 *nIL pozhil kurugUrch chatakOpan sol*  
 *kEzhil Ayiraththu ippaththum vallavar*  
 *vAzhvar vAzhveydhi gyAlam pugazhavE*
 
-[nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), the leader of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org/) which is having high (well-grown) gardens, mercifully spoke about sarvESvaran who spread his divine feet and measured the earth, in these thousand pAsurams; one who can recite (along with meditating upon the meanings) this decad also, will attain the glorious wealth of kainkaryam (which AzhwAr prayed for) and will live gloriously (in such servitude) being praised by the whole world.
+nammAzhwAr, the leader of AzhwArthirunagari which is having high (well-grown) gardens, mercifully spoke about sarvESvaran who spread his divine feet and measured the earth, in these thousand pAsurams; one who can recite (along with meditating upon the meanings) this decad also, will attain the glorious wealth of kainkaryam (which AzhwAr prayed for) and will live gloriously (in such servitude) being praised by the whole world.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
@@ -458,15 +394,6 @@ Eleventh pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) exp
 अपने दिव्यचरणकमलों से भूमि को नापने वाले सर्वेश्वर के विषय में, प्रचुर उद्यानों से भरे आळ्वारतिरुनगरी के नायक नम्माळ्वार द्वारा अनुग्रहित (दिए गए) इन अद्वितीय हजार पासुरों के अंतर्गत जो इन दस पासुरों के अर्थों को समझकर एवं उनका ध्यान करते हुए दोहराएंगे, उनको कैंकर्य श्री प्राप्त होगी (कैंकर्य करने हेतु धन जिसकी आळ्वार ने प्रार्थना की)। पूरे दुनिया में वें यशस्वी (दासत्व केलिए) हो कर जीयेंगे ।  
 
 अडियेन प्रीती रामानुज दासि
-
-आधार : <https://divyaprabandham.koyil.org/index.php/2020/05/thiruvaimozhi-3-3-tamil-simple/>
-
-archived in [https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.org/)
-
-प्रमेय (लक्ष्य) – [https://koyil.org](https://koyil.org/)  
-प्रमाण (शास्त्र) – [http://granthams.koyil.org](http://granthams.koyil.org/)  
-प्रमाता (आचार्य) – [http://acharyas.koyil.org](http://acharyas.koyil.org/)  
-श्रीवैष्णव शिक्षा/बालकों का पोर्टल – [http://pillai.koyil.org](https://pillai.koyil.org/)
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
@@ -479,16 +406,6 @@ archived in [https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.o
 *वाऴ्वर् वाऴ्वॆय्दि ञालम् पुगऴवे*
 
 तिरुवडिगळैप् परप्पि पूमियै अळन्दुगॊण्ड सर्वेच्वरऩै, उयर्न्द सोलैयैयुडैय आऴ्वार्दिरुनगरिक्कुत् तलैवराऩ नम्माऴ्वार् अरुळिच्चॆय्द ऒप्पिल्लाद आयिरम् पासुरङ्गळुळ् इन्दप् पत्तु पासुरङ्गळैयुम् अर्त्तत्तुडऩ् सॊल्ल वल्लवर्गळ् कैङ्गर्य साम्राज्यत्तैप् पॆऱ्ऱु उलगम् पुगऴुम्बडि अडिमै सॆय्दु वाऴप्पॆऱुवार्गळ्।
-
-अडियेऩ् सारदि रामाऩुज तासऩ्
-
-वलैत्तळम् – 
-[https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.org/)
-
-प्रमेयम् (कुऱिक्कोळ्) – <https://koyil.org>  
-प्रमाणम् (क्रन्दङ्गळ्) – <http://granthams.koyil.org/>  
-प्रमादा (आसार्यर्गळ्) – <http://acharyas.koyil.org>  
-श्रीवैष्णवक् कल्वि वलैत्तळम् – <http://pillai.koyil.org>
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
@@ -501,17 +418,6 @@ archived in [https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.o
 वाऴ्वर् वाऴ्वेय्दी ज्ञालम् पुगऴवे॥
 
 पुष्टियागि बॆळॆद वनगळन्नु हॊंदिरुव आऴ्वार्तिरुनगरिय नायकनाद नम्माऴ्वार् करुणॆयिंद नमगॆ सर्वेश्वरन बग्गॆ हेळिद्दारॆ. तिरुवाय्मॊऴिय साविर पासुरगळल्लि ( श्लोक) ई पदिगवन्नु कूड ( decad) पठिसुवरु ( आऴ्वार् बेडिकॊंडंतॆ)महत्व कैंकर्यद ऐश्वर्यवन्नु प्राप्तिगॊंडु अद्भुतवागि ( इंतह सेवकतनदिंद) इडी जगत्तिन प्रशंसॆयन्नु पडॆदु बाळुत्तारॆ.
-
-मूल- <https://divyaprabandham.koyil.org/index.php/2020/05/thiruvaimozhi-3-3-simple/>
-
-अडियेन् रामानुज दासि कुमुदवल्लि
-
-आर्कैव् माडलागिदॆ : [https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.org/)
-
-प्रमेयं (लक्ष्य) – [https://koyil.org](https://koyil.org/)  
-प्रमाणं (धर्मग्रंथगळु) – [http://granthams.koyil.org](http://granthams.koyil.org/)  
-प्रमाता (बोधकरु) – [http://acharyas.koyil.org](http://acharyas.koyil.org/)  
-श्रीवैष्णव शिक्षण/मक्कळ पोर्टल् – [http://pillai.koyil.org](https://pillai.koyil.org/)
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
@@ -524,17 +430,6 @@ archived in [https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.o
 वाळ्वर्  वाळ्वॆय्दि ज्ञालं पुगळवे
 
 ई वॆय्यि पासुरमुललो आळ्वार्तिरुनगरिकि नायकुडैन नम्माळ्वार्लु, तन दिव्य पादालतो मुल्लोकालनु कॊलिचिन सर्वेश्वरुनि वर्णिस्तुन्नारु; ई पदिगान्नि पठिंचगलिगे वाळ्ळु (अर्थालनु ध्यानिंचडंतो पाटु), अद्भुतमैन कैंकार्य संपदनु पॊंदुतारु, ई प्रपंचं मॊत्तंलो प्रशंसिंपबडुतू अद्भुतंगा जीविस्तारु.
-
-अडियेन् श्रीदेवि रामानुजदासि
-
-मूलमु : <https://divyaprabandham.koyil.org/index.php/2020/05/thiruvaimozhi-3-3-simple/>
-
-पॊंदुपरिचिन स्थानमु – <https://divyaprabandham.koyil.org/>
-
-प्रमेयमु (गम्यमु) – [https://koyil.org](https://koyil.org/)  
-प्रमाणमु (प्रमाण ग्रंथमुलु) – <http://granthams.koyil.org>  
-प्रमात (आचार्युलु) – <http://acharyas.koyil.org>  
-श्रीवैष्णव विद्य / पिल्लल कोसं – [http://pillai.koyil.org](https://pillai.koyil.org/)
 </details>
 </details>
 </details>

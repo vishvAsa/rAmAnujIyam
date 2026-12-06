@@ -177,25 +177,24 @@ And shelters the devout and leaves others in scorching heat.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the eighth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “thiruviNNagar emperumAn is not just my refuge but everything”.
+In the eighth pAsuram, AzhwAr says “thiruviNNagar emperumAn is not just my refuge but everything”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “krishNa, who is sarvESvaran and \[yet\] humble towards his devotees, who has certain aspects for both favourable and unfavourable ones, is the distinguished refuge for me”.
+Subsequently, AzhwAr says “krishNa, who is sarvESvaran and \[yet\] humble towards his devotees, who has certain aspects for both favourable and unfavourable ones, is the distinguished refuge for me”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -237,35 +236,22 @@ emperumAn is the indestructible refuge for dhEvas and cruel death for asuras; he
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *van saraN surarkku Ay* – Being the strong protector for dhEvas, by
-  himself accepting the arrows shot at them.
-- *asurarkku vem kURRamum Ay –* For the demoniac people, he is the cruel
-  death personified as said in “*anthakan thaNNIr*” (yama (deity for
-  death) is cool, implying that he is more cruel than death itself).
-- *than saraN* … – Having the favourable ones such as arjuna et al in
-  the shadow of his divine feet, and pushing away the unfavourable ones
-  such as dhuryOdhana et al, though they have the same relationship with
-  him.
-- *then saraN thisaikku* – As said in SrI rAmAyaNam AraNya kANdam 11.82
-  “*dhakshiNA dhik kruthAyEna SaraNyA puNya karmaNA*” (The southern
-  direction which was made as a \[sacred\] abode, by that sage agasthya
-  who has an auspicious/virtuous history), the benefactor who descended
-  to thiruviNNagar, which is considered as the refuge for the southern
-  direction.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *van saraN surarkku Ay* – Being the strong protector for dhEvas, by himself accepting the arrows shot at them.
+- *asurarkku vem kURRamum Ay –* For the demoniac people, he is the cruel death personified as said in “*anthakan thaNNIr*” (yama (deity for death) is cool, implying that he is more cruel than death itself).
+- *than saraN* … – Having the favourable ones such as arjuna et al in the shadow of his divine feet, and pushing away the unfavourable ones such as dhuryOdhana et al, though they have the same relationship with him.
+- *then saraN thisaikku* – As said in SrI rAmAyaNam AraNya kANdam 11.82 “*dhakshiNA dhik kruthAyEna SaraNyA puNya karmaNA*” (The southern direction which was made as a \[sacred\] abode, by that sage agasthya who has an auspicious/virtuous history), the benefactor who descended to thiruviNNagar, which is considered as the refuge for the southern direction.
 - *en saraN* – my refuge.
 - en kaNNan – krishNa who is humble towards me.
 - *ennai AL udai* – one who is naturally qualified to accept my service

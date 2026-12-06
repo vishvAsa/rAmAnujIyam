@@ -168,25 +168,24 @@ In the seventh song of this decad, the Āḻvār adored Mount Māliruñcōlai it
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the ninth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) tells his divine heart “We got all this wealth through thirumalai; hence, do not abandon this thirumalai” and tells emperumAn seeing his desire to carry AzhwAr with AzhwAr’s body to thirunAdu (paramapadham) “you should eliminate this body which should be given up and take me to paramapadham”.
+In the ninth pAsuram, AzhwAr tells his divine heart “We got all this wealth through thirumalai; hence, do not abandon this thirumalai” and tells emperumAn seeing his desire to carry AzhwAr with AzhwAr’s body to thirunAdu (paramapadham) “you should eliminate this body which should be given up and take me to paramapadham”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -222,66 +221,32 @@ Oh heart! To have our body, vital air etc, which are to be given up by us, destr
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *Uzhi mudhalvan oruvanE ennum oruvan* – The one who is known as the
-  cause of all the entities which are under the control of time, as said
-  in thaiththirIya upanishath “*sadhEva sOmya idham agra AsIth*” (dear
-  child! There was only sath in the beginning \[during *srushti*,
-  creation\]). One who takes and places all the effectual entities, when
-  all of those were annihilated, on himself, is now coming and residing
-  in my body. In the causal state, he remains the reason for the
-  existence of all chith and achith; such emperumAn is depending upon me
-  for his existence.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *Uzhi mudhalvan oruvanE ennum oruvan* – The one who is known as the cause of all the entities which are under the control of time, as said in thaiththirIya upanishath “*sadhEva sOmya idham agra AsIth*” (dear child! There was only sath in the beginning \[during *srushti*, creation\]). One who takes and places all the effectual entities, when all of those were annihilated, on himself, is now coming and residing in my body. In the causal state, he remains the reason for the existence of all chith and achith; such emperumAn is depending upon me for his existence.
 
 When asked “If he ensures their existence in the causal state, will those entities manage themselves subsequently?” AzhwAr says,
 
-- *ulagu ellAm …* – After giving name and form \[for these entities, as
-  part of creation\], will they manage themselves? With this, it is
-  explained that \[similarly\] emperumAn cannot sustain himself without
-  AzhwAr at all times. Just as all the entities cannot sustain
-  themselves during dangers such as deluge etc, emperumAn cannot sustain
-  himself without AzhwAr.
-- *Azhi vaNNan* – Implies that he is profound by nature; also explained
-  as, one who rescued me from the deluge of samsAram, by showing his
-  ocean-like invigorating form.
-- *am thaN thirumAlirunjOlai* – The abode which is beautiful and
-  invigorating even for such emperumAn.
-- *vAzhi manamE kai vidEl* – Oh heart! Let this opulence remain forever
-  for you. This thirumalai is the cause for his overwhelming desire
-  towards us. AzhwAr tells his divine heart not to give up
-  thirumAlirunjOlai, ever. emperumAn tells his divine heart “We got
-  AzhwAr in this divine body of his; so you also don’t give it up”;
-  AzhwAr is forcing emperumAn “Oh benefactor! You cannot say that; you
-  should give it \[my body\] up”.
-- *udalum uyirum mangavottu* – You should agree for my body and vital
-  air to be destroyed. This is not to be pursued as this thirumalai;
-  this should be verily given up; you should agree for them to be
-  destroyed. As AzhwAr is saying “mangavottu”, it appears that AzhwAr’s
-  presence in samsAram is not due to the remainder of prArabdha karma
-  (the accumulated karma which has to be exhausted before ascending to
-  paramapadham), but is due to bhagavath abhiprAyam (bhagavAn’s wish).
-  It highlights that AzhwAr remained here since ISvara held on to
-  AzhwAr’s body without leaving it; he said in [thiruvAimozhi
-  10.7.4](https://divyaprabandham.koyil.org/index.php/2020/02/thiruvaimozhi-10-7-4-enkol-amman/)
-  “*udalam kaividAn*” (he is not abandoning my body).
+- *ulagu ellAm …* – After giving name and form \[for these entities, as part of creation\], will they manage themselves? With this, it is explained that \[similarly\] emperumAn cannot sustain himself without AzhwAr at all times. Just as all the entities cannot sustain themselves during dangers such as deluge etc, emperumAn cannot sustain himself without AzhwAr.
+- *Azhi vaNNan* – Implies that he is profound by nature; also explained as, one who rescued me from the deluge of samsAram, by showing his ocean-like invigorating form.
+- *am thaN thirumAlirunjOlai* – The abode which is beautiful and invigorating even for such emperumAn.
+- *vAzhi manamE kai vidEl* – Oh heart! Let this opulence remain forever for you. This thirumalai is the cause for his overwhelming desire towards us. AzhwAr tells his divine heart not to give up thirumAlirunjOlai, ever. emperumAn tells his divine heart “We got AzhwAr in this divine body of his; so you also don’t give it up”; AzhwAr is forcing emperumAn “Oh benefactor! You cannot say that; you should give it \[my body\] up”.
+- *udalum uyirum mangavottu* – You should agree for my body and vital air to be destroyed. This is not to be pursued as this thirumalai; this should be verily given up; you should agree for them to be destroyed. As AzhwAr is saying “mangavottu”, it appears that AzhwAr’s presence in samsAram is not due to the remainder of prArabdha karma (the accumulated karma which has to be exhausted before ascending to paramapadham), but is due to bhagavath abhiprAyam (bhagavAn’s wish). It highlights that AzhwAr remained here since ISvara held on to AzhwAr’s body without leaving it; he said in thiruvAimozhi 10.7.4 “*udalam kaividAn*” (he is not abandoning my body).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Ninth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) tells his divine heart “We got all this wealth through thirumalai; hence, do not abandon this thirumalai” and tells emperumAn seeing his desire to carry AzhwAr with AzhwAr’s body to thirunAdu (paramapadham) “you should eliminate this body which should be given up and take me to paramapadham”.
+Ninth pAsuram. AzhwAr tells his divine heart “We got all this wealth through thirumalai; hence, do not abandon this thirumalai” and tells emperumAn seeing his desire to carry AzhwAr with AzhwAr’s body to thirunAdu (paramapadham) “you should eliminate this body which should be given up and take me to paramapadham”.
 
 *Uzhi mudhalvan oruvanE ennum oruvan ulagellAm*  
 *Uzhi thORum than uLLE padaiththuk kAththuk keduththuzhalum  

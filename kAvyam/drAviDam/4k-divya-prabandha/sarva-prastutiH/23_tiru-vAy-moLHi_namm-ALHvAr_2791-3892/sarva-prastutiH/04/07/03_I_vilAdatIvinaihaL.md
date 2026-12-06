@@ -209,30 +209,29 @@ The Āḻvār lustily calls out the Lord, stressing alternately His transcendent
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In third pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) becomes displeased saying “You are not presenting yourself in front of me, at least you can come in front of me and say ‘You are not virtuous enough to see me’ to make me become devoid of such desire to see you; you are not even doing that”
+In third pAsuram, AzhwAr becomes displeased saying “You are not presenting yourself in front of me, at least you can come in front of me and say ‘You are not virtuous enough to see me’ to make me become devoid of such desire to see you; you are not even doing that”
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “If I call out for you who is very humble/obedient towards those who exclusively exist for you, you are not even coming in front of me and telling ‘Why are you, who has committed sins, calling out to me?'”.
+Subsequently, AzhwAr says “If I call out for you who is very humble/obedient towards those who exclusively exist for you, you are not even coming in front of me and telling ‘Why are you, who has committed sins, calling out to me?'”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
-(as said in SrIvaikuNta sthavam 60 “*yadhbrahmakalpaniyuthAnubhavE’pyanASyam*” (sins committed by this [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) in half a moment cannot be atoned even over a period of 1000s of days of brahmA), even if experienced for many kalpas (kalpa – a day of brahmA))  
+(as said in SrIvaikuNta sthavam 60 “*yadhbrahmakalpaniyuthAnubhavE’pyanASyam*” (sins committed by this jIvAthmA in half a moment cannot be atoned even over a period of 1000s of days of brahmA), even if experienced for many kalpas (kalpa – a day of brahmA))  
 Ivu ilAdha – indestructible  
 thIvinaigaL – cruel sins (which lead to agony)  
 eththanai – countless  
@@ -259,89 +258,39 @@ onRu sollAy – you are not telling.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-Have I committed indestructible countless cruel sins? Oh my lord who measured and captured the universe to fully exist for you! Oh one who is having the scar of the rope on your waist! If I who is having sins that are stopping me to see you, stood and called out to you saying these, with my heart melting as water and that water flowing out as tears, you are not appearing in front of me and telling “You are a sinner”. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) implies that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) appearing to say that AzhwAr is a sinner is also sufficient. Ivu – destruction.
+Have I committed indestructible countless cruel sins? Oh my lord who measured and captured the universe to fully exist for you! Oh one who is having the scar of the rope on your waist! If I who is having sins that are stopping me to see you, stood and called out to you saying these, with my heart melting as water and that water flowing out as tears, you are not appearing in front of me and telling “You are a sinner”. AzhwAr implies that emperumAn appearing to say that AzhwAr is a sinner is also sufficient. Ivu – destruction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *IvilAdha thIviinaigaL* – I am committing big sin; should I commit
-  sins which cannot be exhausted even by experiencing the effects of it?
-  Would “*nAbhuktham kshIyathEkarma*” (if the effects of the actions are
-  not experienced, they don’t get exhausted) be false in my case \[i.e.,
-  some effects are already experienced, at least those karma should be
-  exhausted by now; but it appears that I have so much karma left\];
-  even after experiencing the effects, should \[a large portion of\] it
-  remain? \[But\] Did
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) experience
-  the effect of his sins? Yes – he experienced the effect of all his
-  sins \[the great agony\], when
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  turned away from
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) for half a
-  moment.
-- *thIvinaigaL eththanai seydhanan kol* – Does “*seyvinai*” just
-  indicate one sin? How many crores of sins have I done?
-- *thAvi* … – Are you not capable of doing difficult tasks effortlessly?
-  Don’t you protect everyone at that time without limiting yourself? He
-  set out his divine feet to protect them and
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) too being
-  fully captivated by that act, said “*endhAy*“.
-- *dhAmOdharA* – When some persons \[dhEvaki and nandhagOpa in previous
-  births\] prayed to have you as their child, did you not appear as
-  their child and become submissive to them to be disciplined by them?
-  She \[yaSOdhA\] saw your act of stealing the butter, tied you to the
-  mortar and beat you up, to starve you also.
-- *enRu enRu* – He is not of the nature of saying this \[incident\] once
-  and speaking about something else subsequently.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *IvilAdha thIviinaigaL* – I am committing big sin; should I commit sins which cannot be exhausted even by experiencing the effects of it? Would “*nAbhuktham kshIyathEkarma*” (if the effects of the actions are not experienced, they don’t get exhausted) be false in my case \[i.e., some effects are already experienced, at least those karma should be exhausted by now; but it appears that I have so much karma left\]; even after experiencing the effects, should \[a large portion of\] it remain? \[But\] Did AzhwAr experience the effect of his sins? Yes – he experienced the effect of all his sins \[the great agony\], when emperumAn turned away from AzhwAr for half a moment.
+- *thIvinaigaL eththanai seydhanan kol* – Does “*seyvinai*” just indicate one sin? How many crores of sins have I done?
+- *thAvi* … – Are you not capable of doing difficult tasks effortlessly? Don’t you protect everyone at that time without limiting yourself? He set out his divine feet to protect them and AzhwAr too being fully captivated by that act, said “*endhAy*“.
+- *dhAmOdharA* – When some persons \[dhEvaki and nandhagOpa in previous births\] prayed to have you as their child, did you not appear as their child and become submissive to them to be disciplined by them? She \[yaSOdhA\] saw your act of stealing the butter, tied you to the mortar and beat you up, to starve you also.
+- *enRu enRu* – He is not of the nature of saying this \[incident\] once and speaking about something else subsequently.
 - *kUvik kUvi* – Repeatedly calling out speaking about these incidents.
-- *nenju urugi* – The first calling out leads to subsequent calling out,
-  the sound from his throat entering his ear and causing the heart to
-  melt like fluid matter.
-- *kaN pani sOra ninRAl* – As the eyes will act on behalf of the heart,
-  they shed overflowing tears. When that happens,
-- *pAvi* … – To sustain myself by becoming free from desire \[to see
-  you\]; Can
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) not
-  come in front of me and say “Why are you desiring to be helped by me
-  like I helped indhra, yaSOdhA et al? indhra was sathva nishta
-  \[situated in sathva guNam (goodness)\], yaSOdhA was my mother,
-  \[but\] you are a sinner”? \[Is indhra a sathva nishta?\] Since
-  emperumAn divided dhEvas (celestial deities) and asuras (demons) based
-  on their qualities, indhra can be said to have sathva guNam since he
-  is counted along in dhEvas.
-- *onRu sollAy* – You can tell me “You are fortunate \[or you are a
-  sinner\]”. I don’t care about the meaning of your words, I just want
-  to hear you speak.
+- *nenju urugi* – The first calling out leads to subsequent calling out, the sound from his throat entering his ear and causing the heart to melt like fluid matter.
+- *kaN pani sOra ninRAl* – As the eyes will act on behalf of the heart, they shed overflowing tears. When that happens,
+- *pAvi* … – To sustain myself by becoming free from desire \[to see you\]; Can emperumAn not come in front of me and say “Why are you desiring to be helped by me like I helped indhra, yaSOdhA et al? indhra was sathva nishta \[situated in sathva guNam (goodness)\], yaSOdhA was my mother, \[but\] you are a sinner”? \[Is indhra a sathva nishta?\] Since emperumAn divided dhEvas (celestial deities) and asuras (demons) based on their qualities, indhra can be said to have sathva guNam since he is counted along in dhEvas.
+- *onRu sollAy* – You can tell me “You are fortunate \[or you are a sinner\]”. I don’t care about the meaning of your words, I just want to hear you speak.
 
 But there is restriction while you say that.
 
-- *pAviyEn kANa vandhu* – You have to appear in front of me and say
-  that. You are capable of being present in my heart and speaking to me
-  – but I will not be satisfied with that.
-- *pAviyEn* – While the whole world is happily living its life, I am so
-  sinful that I cannot sustain myself without hearing you speak in this
-  manner.
-- *kANa vandhu* – This is SabdhAdhi vishaya prAvaNyam \[attachment
-  towards sense enjoyment\] of
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) \[i.e., his
-  senses too are attached to
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  only\]; sollAy is explained in two ways – “come and tell me” as well
-  as “you are not even coming and telling me this”.
+- *pAviyEn kANa vandhu* – You have to appear in front of me and say that. You are capable of being present in my heart and speaking to me – but I will not be satisfied with that.
+- *pAviyEn* – While the whole world is happily living its life, I am so sinful that I cannot sustain myself without hearing you speak in this manner.
+- *kANa vandhu* – This is SabdhAdhi vishaya prAvaNyam \[attachment towards sense enjoyment\] of AzhwAr \[i.e., his senses too are attached to bhagavAn only\]; sollAy is explained in two ways – “come and tell me” as well as “you are not even coming and telling me this”.
 </details>
 </details>
 </details>

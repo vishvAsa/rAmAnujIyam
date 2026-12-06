@@ -192,25 +192,24 @@ In the preceding song, the Āḻvār laid two charges at the Lord’s door, name
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the ninth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) “You who have captivated me with your divine pastimes etc and accepted my service, and who have mercifully descended to sirIvaramangala nagar, should also mercifully fulfil my remaining desires”.
+In the ninth pAsuram, AzhwAr says to emperumAn “You who have captivated me with your divine pastimes etc and accepted my service, and who have mercifully descended to sirIvaramangala nagar, should also mercifully fulfil my remaining desires”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) “you who are shining very radiantly due to destroying your enemies, should mercifully uplift me”.
+Subsequently, AzhwAr says to emperumAn “you who are shining very radiantly due to destroying your enemies, should mercifully uplift me”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Ninth pAsuram. [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) asks “What should I do to you who are fearing thinking ‘*arunjERRil vIzththi kaNdAy’ (*you have pushed me into this mud of samsAram (material realm) which is difficult to escape*)*“, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You who are capable and present here, should remove my hurdles and mercifully engage me in service at your divine feet”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Ninth pAsuram. emperumAn asks “What should I do to you who are fearing thinking ‘*arunjERRil vIzththi kaNdAy’ (*you have pushed me into this mud of samsAram (material realm) which is difficult to escape*)*“, AzhwAr says “You who are capable and present here, should remove my hurdles and mercifully engage me in service at your divine feet”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -229,7 +228,7 @@ mAyavanE – being amazing person
 karu – blackish  
 mANikka – carbuncle’s (precious gem)  
 sudarE – having beautiful form shining like  
-theLLiyAr – having clarity (in being protected by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) only)
+theLLiyAr – having clarity (in being protected by emperumAn only)
 
 (cause for such clarity)  
 thiru – having the wealth that provides access to bhagavAn’s true nature etc  
@@ -250,88 +249,44 @@ aruLAy – bestow on me mercifully
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-You ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)), the amazing person, revealed confidential aspects by killing bakAsura, yamaLa and arjuna and seven bulls; you are having the beautiful shining form like a blackish carbuncle; oh benefactor who are mercifully present to let me enjoy you, inside the invigorating sirIvaramangai dhivyadhESam which is populated by those who are having clarity and expertise in the essence of four vEdhams (to have them at their disposal) which is having the wealth that provides access to bhagavAn’s true nature etc! For me, having no other refuge, mercifully bestow the means to make me attain your divine feet and have me uplifted.
+You (emperumAn), the amazing person, revealed confidential aspects by killing bakAsura, yamaLa and arjuna and seven bulls; you are having the beautiful shining form like a blackish carbuncle; oh benefactor who are mercifully present to let me enjoy you, inside the invigorating sirIvaramangai dhivyadhESam which is populated by those who are having clarity and expertise in the essence of four vEdhams (to have them at their disposal) which is having the wealth that provides access to bhagavAn’s true nature etc! For me, having no other refuge, mercifully bestow the means to make me attain your divine feet and have me uplifted.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *puLLin vAy piLandhAy* – As a hungry person would recollect when he
-  was fed by someone,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is
-  recollecting and saying
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  previous assistance.
-- *puL* … – You killed bakAsura, changed yamaLArjunas to pieces,
-  strangled the seven bulls together.
-- *en kaLLa mAyavanE* – You who are having amazing activities which
-  cannot be comprehended by anyone, and revealed all those to me and
-  captivated me.
-- *karu mAnikkach chudarE* – Oh one who eliminated nappinnaip pirAtti’s
-  hurdles, bestowed your divine form to her and also manifested the
-  distinguished nature of that form to me!
-- *theLLiyAr* … – As said in SrI rAmAyaNam 16.4 “*rAmasya vyavasAyagyA
-  lakshmaNasyA dhImatha:*” (sIthA heard the opinion of lakshamaNa who is
-  more knowledgeable than SrI rAma, and became pacified), this
-  dhivyadhESam has many intelligent devotees who can correct you even if
-  you are making some mistakes.
-- *theLLiyAr* – Those who are fully dependent on him, even when they
-  themselves are capable. This is the purpose of their consciousness
-  \[i.e., to be dependent on him\]. Their clarity of mind is the same as
-  that of sIthAp pirAtti even when she was captured and placed alone in
-  aSOka vanikAm and as that of SrI vibhIshaNAzhwAn while he was
-  surrendering to SrI rAma. \[Explanation for the clarity of SrI
-  vibhIshaNAzhwAn\] SrI vibhishaNAzhwAn was looking at sugrIva mahArAja
-  and his angry assistants and was joyfully speaking to them as said in
-  SrI rAmAyaNam yudhdha kANdam 17.9 “*sugrIvam thAmScha samprekshya*”
-  (He spoke to sugrIva beautifully), while they were saying
-  “*vadhyathAm*” (he (vibhIshaNa) deserves to be killed); this is
-  similar to how a child will joyfully look at her mother’s face even
-  though she may be scolding the child.
-- *thiru nAn maRaigaL vallAr* – Those who have understood the essence
-  instead of running behind thousands of lines \[of SAsthram\]. Those
-  who remain as said in iraNdAm thiruvandhAdhi 39 “*mAdhavan pEr
-  solluvadhE Oththin surukku*” (the purpose of vEdham is to reveal the
-  name of mAdhavan (SrIman nArAyaNan)).
-- *mali thaN* … – Oh my lord who is residing along with those
-  intelligent devotees who are in abundance in the invigorating
-  sirIvaramangai dhivyadhESam.
-- *aruLAy uyyumARu enakkE* – Look at me \[enakkE – for me who is
-  tormented in this samsAram\], and you have to mercifully bestow me
-  kainkaryam at your divine feet. kainkaryam (rendering service) and
-  ujjIvanam (uplifting) are not two separate concepts for
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/). If one does
-  not have the urge \[to leave this samsAram\], it is implied that one
-  does not have knowledge about
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  distinguished greatness; if one is living comfortably in this
-  samsAram, it is implied that one has not understood the inferior
-  nature of this samsAram.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *puLLin vAy piLandhAy* – As a hungry person would recollect when he was fed by someone, AzhwAr is recollecting and saying emperumAn‘s previous assistance.
+- *puL* … – You killed bakAsura, changed yamaLArjunas to pieces, strangled the seven bulls together.
+- *en kaLLa mAyavanE* – You who are having amazing activities which cannot be comprehended by anyone, and revealed all those to me and captivated me.
+- *karu mAnikkach chudarE* – Oh one who eliminated nappinnaip pirAtti’s hurdles, bestowed your divine form to her and also manifested the distinguished nature of that form to me!
+- *theLLiyAr* … – As said in SrI rAmAyaNam 16.4 “*rAmasya vyavasAyagyA lakshmaNasyA dhImatha:*” (sIthA heard the opinion of lakshamaNa who is more knowledgeable than SrI rAma, and became pacified), this dhivyadhESam has many intelligent devotees who can correct you even if you are making some mistakes.
+- *theLLiyAr* – Those who are fully dependent on him, even when they themselves are capable. This is the purpose of their consciousness \[i.e., to be dependent on him\]. Their clarity of mind is the same as that of sIthAp pirAtti even when she was captured and placed alone in aSOka vanikAm and as that of SrI vibhIshaNAzhwAn while he was surrendering to SrI rAma. \[Explanation for the clarity of SrI vibhIshaNAzhwAn\] SrI vibhishaNAzhwAn was looking at sugrIva mahArAja and his angry assistants and was joyfully speaking to them as said in SrI rAmAyaNam yudhdha kANdam 17.9 “*sugrIvam thAmScha samprekshya*” (He spoke to sugrIva beautifully), while they were saying “*vadhyathAm*” (he (vibhIshaNa) deserves to be killed); this is similar to how a child will joyfully look at her mother’s face even though she may be scolding the child.
+- *thiru nAn maRaigaL vallAr* – Those who have understood the essence instead of running behind thousands of lines \[of SAsthram\]. Those who remain as said in iraNdAm thiruvandhAdhi 39 “*mAdhavan pEr solluvadhE Oththin surukku*” (the purpose of vEdham is to reveal the name of mAdhavan (SrIman nArAyaNan)).
+- *mali thaN* … – Oh my lord who is residing along with those intelligent devotees who are in abundance in the invigorating sirIvaramangai dhivyadhESam.
+- *aruLAy uyyumARu enakkE* – Look at me \[enakkE – for me who is tormented in this samsAram\], and you have to mercifully bestow me kainkaryam at your divine feet. kainkaryam (rendering service) and ujjIvanam (uplifting) are not two separate concepts for AzhwAr. If one does not have the urge \[to leave this samsAram\], it is implied that one does not have knowledge about emperumAn‘s distinguished greatness; if one is living comfortably in this samsAram, it is implied that one has not understood the inferior nature of this samsAram.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Ninth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says to [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) “you who are shining very radiantly due to destroying your enemies, should mercifully uplift me”.
+Ninth pAsuram. AzhwAr says to emperumAn “you who are shining very radiantly due to destroying your enemies, should mercifully uplift me”.
 
 *puLLin vAy piLandhAy! marudhidai pOyinAy! erudhEzh adarththa en *  
 *kaLLa mAyavanE! karu mANikkach chudarE!*  
 *theLLiyAr thiru nAn maRaigaL vallAr mali thaN sirIvaramangai*  
 *uL irundha endhAy! aruLAy uyyumARenakkE*
 
-You ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)), the amazing person, revealed confidential aspects by killing bakAsura, yamaLa and arjuna and seven bulls; you are having the beautiful shining form like a blackish carbuncle. Oh benefactor who are mercifully present to let me enjoy you, inside the invigorating sirIvaramangai dhivyadhESam which is populated by those who are having clarity and expertise in the essence of four vEdhams (to have them at their disposal) which is having the wealth that provides access to bhagavAn’s true nature etc! For me, having no other refuge, mercifully bestow the means to make me attain your divine feet and have me uplifted.
+You (emperumAn), the amazing person, revealed confidential aspects by killing bakAsura, yamaLa and arjuna and seven bulls; you are having the beautiful shining form like a blackish carbuncle. Oh benefactor who are mercifully present to let me enjoy you, inside the invigorating sirIvaramangai dhivyadhESam which is populated by those who are having clarity and expertise in the essence of four vEdhams (to have them at their disposal) which is having the wealth that provides access to bhagavAn’s true nature etc! For me, having no other refuge, mercifully bestow the means to make me attain your divine feet and have me uplifted.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>

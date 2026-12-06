@@ -170,25 +170,24 @@ The Lord, Who is reposing in cool Tiruppuḻiṅkuṭi, is the Universal Saviour
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the seventh pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You who are the protector of the able and the weak, should remain in front of our eyes for one day to make us sustain ourselves”.
+In the seventh pAsuram, AzhwAr says “You who are the protector of the able and the weak, should remain in front of our eyes for one day to make us sustain ourselves”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -236,46 +235,25 @@ Oh one who is mercifully resting for your devotees in the cool thiruppuLingudi w
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
 - *em idar kadindhu* – Eliminating all our worldly sorrows.
-- *ingu ennai ALvAnE* – Oh one who engages me in your service in this
-  world which is not a place for knowledge about
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)!
-- *imaiyavar thamakkum AnganaiyAy* – Not only for us who are akinchana
-  (helpless), oh one who is the controller for brahmA et al who consider
-  themselves to be supreme as said in [SrI bhagavath gIthA
-  16-14](http://githa.koyil.org/index.php/16-14/) “*ISvarOham*” (I am
-  the controller)!
-- *sem madal …* – Oh one who is mercifully resting in the invigorating
-  thiruppuLingudi which has water bodies where blossoming lotuses with
-  reddish petals exist! There is lotus everywhere – both inside and
-  outside
-  \[[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  himself has lotus eyes, lotus feet etc\].
-- *nammudai …* – We should become pleased seeing how your devotees enjoy
-  you, that pleasure should reach its peak \[as joy\] and due to that
-  the affection in our heart towards you should grow.
-- *immada ulagar kANa* – To be seen even by the ignorant residents of
-  this world, who don’t know to differentiate between left and right
-  hands.
-- *nI oru nAL irundhidAy engaL kaN mugappE* – You should mercifully
-  remain in front of our eyes at least for one day. Should you, who are
-  giving constant audience to nithyasUris, not present yourself to our
-  eyes at least for one day? Should your audience be available for
-  qualified persons only?
+- *ingu ennai ALvAnE* – Oh one who engages me in your service in this world which is not a place for knowledge about bhagavAn!
+- *imaiyavar thamakkum AnganaiyAy* – Not only for us who are akinchana (helpless), oh one who is the controller for brahmA et al who consider themselves to be supreme as said in SrI bhagavath gIthA 16-14 “*ISvarOham*” (I am the controller)!
+- *sem madal …* – Oh one who is mercifully resting in the invigorating thiruppuLingudi which has water bodies where blossoming lotuses with reddish petals exist! There is lotus everywhere – both inside and outside \[emperumAn himself has lotus eyes, lotus feet etc\].
+- *nammudai …* – We should become pleased seeing how your devotees enjoy you, that pleasure should reach its peak \[as joy\] and due to that the affection in our heart towards you should grow.
+- *immada ulagar kANa* – To be seen even by the ignorant residents of this world, who don’t know to differentiate between left and right hands.
+- *nI oru nAL irundhidAy engaL kaN mugappE* – You should mercifully remain in front of our eyes at least for one day. Should you, who are giving constant audience to nithyasUris, not present yourself to our eyes at least for one day? Should your audience be available for qualified persons only?
 </details>
 </details>
 </details>

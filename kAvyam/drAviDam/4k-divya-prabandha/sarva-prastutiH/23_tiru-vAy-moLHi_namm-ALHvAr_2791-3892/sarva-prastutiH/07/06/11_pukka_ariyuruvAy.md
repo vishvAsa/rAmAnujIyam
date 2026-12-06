@@ -210,25 +210,24 @@ Although the Lord did not wield the discus or, for the matter of that, any other
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who learn this decad will be praised with ‘thiruppallANdu’ by beautiful-faced damsels”.
+In the end, AzhwAr says “Those who learn this decad will be praised with ‘thiruppallANdu’ by beautiful-faced damsels”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -243,8 +242,8 @@ ugandha – became pleased due to effortlessly eliminating prahlAdha’s enemy
 
 (due to not having opportunity for killing the enemies)  
 sakkarach chelvan thannai – having the divine disc which is part of his beauty and wealth  
-kurugUr – leader of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org)  
-satakOpan – [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)  
+kurugUr – leader of AzhwArthirunagari  
+satakOpan – nammAzhwAr  
 sonna – mercifully spoke  
 mikka – having greatness of presenting the qualities and activities of bhagavAn clearly  
 Or – distinguished  
@@ -262,49 +261,28 @@ seyvar – will serve
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), having a very wonderful lion form, set out towards the enemy hiraNya, the demon, and tore his body and became pleased due to effortlessly eliminating prahlAdha’s enemy; [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), leader of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org), mercifully spoke about such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is having the divine disc which is part of his beauty and wealth, in this decad, among the distinguished thousand pAsurams which are having greatness of presenting the qualities and activities of bhagavAn clearly; those who are able to practice this decad will be performed mangaLASAsanam by “*madhi muga madandhaiyar*” who are servitors of bhagavAn and are eager to serve bhAgavathas and be served with chAmara (fan) etc.
+emperumAn, having a very wonderful lion form, set out towards the enemy hiraNya, the demon, and tore his body and became pleased due to effortlessly eliminating prahlAdha’s enemy; nammAzhwAr, leader of AzhwArthirunagari, mercifully spoke about such emperumAn who is having the divine disc which is part of his beauty and wealth, in this decad, among the distinguished thousand pAsurams which are having greatness of presenting the qualities and activities of bhagavAn clearly; those who are able to practice this decad will be performed mangaLASAsanam by “*madhi muga madandhaiyar*” who are servitors of bhagavAn and are eager to serve bhAgavathas and be served with chAmara (fan) etc.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *pukka ari uruvAy* – avvari uruvAy pukku. We can only say “*avvari
-  uruvu*” (that lion form) \[it’s beyond description\]. Assuming the
-  human-lion form and entering into the place of the enemy.
-  Alternatively – the fierce anger with which
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  tore and moved forward. Instead of someone from outside doing that, it
-  appeared as if a lion came out of hiraNya’s body tearing it apart;
-  AzhwAr is speaking about that.
-- *avuNan …* – After tearing apart hiraNya’s
-  body, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  became pleased thinking “the enemy of the child is gone”.
-- *sakkarach chelvan thannai* – As hiraNya’s body could only partly
-  satisfy the divine nail \[which is an incarnation of sudharSana
-  chakra\], it was only present for adding beauty.
-- *kurugUr …* – Those who learnt this decad among the thousand pAsurams
-  which are mercifully spoken by AzhwAr, which reveal bhagavath vishayam
-  fully.
-- *thokku …* – As people will enter flood waters in a group instead of
-  entering alone, madhi muga madandhaiyar (beautiful-faced damsels) will
-  perform mangaLASAsanam saying “poliga, poliga”, and serve in a
-  distinguished manner just as they will serve sarvESvaran, to those who
-  practice this decad. They will be praised so much that they will be
-  relieved of the sufferings which they went through in this samsAram
-  since time immemorial.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pukka ari uruvAy* – avvari uruvAy pukku. We can only say “*avvari uruvu*” (that lion form) \[it’s beyond description\]. Assuming the human-lion form and entering into the place of the enemy. Alternatively – the fierce anger with which emperumAn tore and moved forward. Instead of someone from outside doing that, it appeared as if a lion came out of hiraNya’s body tearing it apart; AzhwAr is speaking about that.
+- *avuNan …* – After tearing apart hiraNya’s body, emperumAn became pleased thinking “the enemy of the child is gone”.
+- *sakkarach chelvan thannai* – As hiraNya’s body could only partly satisfy the divine nail \[which is an incarnation of sudharSana chakra\], it was only present for adding beauty.
+- *kurugUr …* – Those who learnt this decad among the thousand pAsurams which are mercifully spoken by AzhwAr, which reveal bhagavath vishayam fully.
+- *thokku …* – As people will enter flood waters in a group instead of entering alone, madhi muga madandhaiyar (beautiful-faced damsels) will perform mangaLASAsanam saying “poliga, poliga”, and serve in a distinguished manner just as they will serve sarvESvaran, to those who practice this decad. They will be praised so much that they will be relieved of the sufferings which they went through in this samsAram since time immemorial.
 </details>
 </details>
 </details>

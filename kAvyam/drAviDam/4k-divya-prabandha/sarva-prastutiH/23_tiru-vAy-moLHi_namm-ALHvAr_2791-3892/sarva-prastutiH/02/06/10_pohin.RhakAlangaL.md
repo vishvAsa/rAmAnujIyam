@@ -208,25 +208,24 @@ As Father, Mother and Soul, at all times, past, present and future.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the tenth pAsuram  – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “After visualizing/experiencing you who favoured me in all manners in all times (past, present and future), is there any reason for me to leave you?”.
+In the tenth pAsuram  – AzhwAr says “After visualizing/experiencing you who favoured me in all manners in all times (past, present and future), is there any reason for me to leave you?”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Having attained you and seen your favours, would I leave you?”.
+Subsequently, AzhwAr says “Having attained you and seen your favours, would I leave you?”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Tenth pAsuram. When [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) says “I won’t leave you; but you have to see that you don’t leave me”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies “after seeing your favours, is there any reason for me to leave you?” He says that since you are related to me in all manners in all times (past, present and future), there is no reason to leave you.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Tenth pAsuram. When emperumAn says “I won’t leave you; but you have to see that you don’t leave me”, AzhwAr replies “after seeing your favours, is there any reason for me to leave you?” He says that since you are related to me in all manners in all times (past, present and future), there is no reason to leave you.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -236,7 +235,7 @@ thAy thandhai uyirAginRAy – one who is caring for me like my mother, father an
 pAginRa – spreading thus to protect all  
 thol – eternally present  
 pugazh – having \[auspicious\] qualities  
-mUvulagukkum – for the three types of [chEthana](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) \[sentient – nithyAathmAs (eternally free), mukthAthmAs (liberated), badhdhAthmAs (bound in material realm)\] and [achEthana](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/) \[insentient – Sudhdha sathva (pure goodness), miSra sathva (mixed goodness – sathva/rajas/thamas), sathva SUnya (kAlam – time)\]  
+mUvulagukkum – for the three types of chEthana \[sentient – nithyAathmAs (eternally free), mukthAthmAs (liberated), badhdhAthmAs (bound in material realm)\] and achEthana \[insentient – Sudhdha sathva (pure goodness), miSra sathva (mixed goodness – sathva/rajas/thamas), sathva SUnya (kAlam – time)\]  
 nAdhanE – being the lord  
 paramA – having no one superior for such greatness
 
@@ -259,52 +258,27 @@ viduvEnO – will \[I\] leave?
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is the one who is caring for me like my mother, father and self in present, past and future times spreading thus to protect all, having \[auspicious\] qualities which are eternally present, being the lord for the three types of chEthana \[sentient – nithyAathmAs (eternally free), mukthAthmAs (liberated), badhdhAthmAs (bound in material realm)\] and achEthana \[insentient – Sudhdha sathva (pure goodness), miSra sathva (mixed goodness – sathva/rajas/thamas), sathva SUnya (kAlam – time)\] and having no one superior to him with such greatness; concealing such greatness, he is staying there out of love, being easily approachable in cool thirumalA; Oh one who is wearing garlands that are having cool thuLasi leaves and spreading fragrance, revealing such supremacy, simplicity and sweetness! After you, who are of such qualities, united with me, how will I leave you?
+emperumAn is the one who is caring for me like my mother, father and self in present, past and future times spreading thus to protect all, having \[auspicious\] qualities which are eternally present, being the lord for the three types of chEthana \[sentient – nithyAathmAs (eternally free), mukthAthmAs (liberated), badhdhAthmAs (bound in material realm)\] and achEthana \[insentient – Sudhdha sathva (pure goodness), miSra sathva (mixed goodness – sathva/rajas/thamas), sathva SUnya (kAlam – time)\] and having no one superior to him with such greatness; concealing such greatness, he is staying there out of love, being easily approachable in cool thirumalA; Oh one who is wearing garlands that are having cool thuLasi leaves and spreading fragrance, revealing such supremacy, simplicity and sweetness! After you, who are of such qualities, united with me, how will I leave you?
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *pOginRa* … –  Taking care of me in all three times (past, present and
-  future) like a mother, doing what a father who is focused on the
-  well-being of the child would do and even if they give up as said in
-  SrI rAmAyaNam sundhara kANdam 38.33 “*sa pithrA cha parithyaktha:*”
-  (being given up by his (kAkAsura) own mother and father), like ones’
-  own AthmA would care for oneself, after attaining you who are being
-  the apt lord and the one who favoured, how can I, who has gratitude,
-  leave you?
-- *pAginRa …* – As said in SrI rAmAyaNam sundhara kANdam 21.20
-  “*vidhitha: …*” (known by everyone popularly as virtuous and one who
-  is affectionate towards the surrendered ones),
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  being famous and pervaded even in the enemy camp, naturally having
-  auspicious qualities, being the lord of the three worlds (all worlds
-  and the residents of such worlds).
-- *paramA* – if we think about you for auspicious qualities and
-  protection, not having anyone else matching such greatness, and being
-  greater than all. To be understood as – having such greatness, to
-  accept my service, you have arrived into the cool thirumalA; I have
-  attained you, would I leave you now?
-- *thaN thuzhAy virai nARu kaNNiyanE* – Having accepted
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) and
-  eliminated all his sufferings, giving him wonderful experience and
-  having his own doubts of “what if AzhwAr leaves?” also eliminated,
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
-  gracefully standing there with the beautiful garlands which have
-  wonderful fragrance and design.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pOginRa* … –  Taking care of me in all three times (past, present and future) like a mother, doing what a father who is focused on the well-being of the child would do and even if they give up as said in SrI rAmAyaNam sundhara kANdam 38.33 “*sa pithrA cha parithyaktha:*” (being given up by his (kAkAsura) own mother and father), like ones’ own AthmA would care for oneself, after attaining you who are being the apt lord and the one who favoured, how can I, who has gratitude, leave you?
+- *pAginRa …* – As said in SrI rAmAyaNam sundhara kANdam 21.20 “*vidhitha: …*” (known by everyone popularly as virtuous and one who is affectionate towards the surrendered ones), emperumAn being famous and pervaded even in the enemy camp, naturally having auspicious qualities, being the lord of the three worlds (all worlds and the residents of such worlds).
+- *paramA* – if we think about you for auspicious qualities and protection, not having anyone else matching such greatness, and being greater than all. To be understood as – having such greatness, to accept my service, you have arrived into the cool thirumalA; I have attained you, would I leave you now?
+- *thaN thuzhAy virai nARu kaNNiyanE* – Having accepted AzhwAr and eliminated all his sufferings, giving him wonderful experience and having his own doubts of “what if AzhwAr leaves?” also eliminated, emperumAn is gracefully standing there with the beautiful garlands which have wonderful fragrance and design.
 </details>
 </details>
 </details>

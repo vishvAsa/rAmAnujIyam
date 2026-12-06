@@ -69,62 +69,48 @@ In the last decad, the Āḻvār fervently prayed that the Lord be pleased to tu
 
 <details><summary>तोताद्रि-सारथिः (en)</summary>
 
-[Previous decad](https://divyaprabandham.koyil.org/index.php/2019/06/thiruvaimozhi-9-2-pandainal/)
+Previous decad
 
-**Highlights from **[thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)**‘s introduction**
+**Highlights from **thirukkurukaippirAn piLLAn**‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+See nampiLLai’s introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+See nampiLLai’s introduction.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-In the third decad, previously, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) prayed for kainkaryam saying “*kUvudhal varudhal seyya vENum*” (You should invite me there or come here to accept my service) and emperumAn due to his natural relationship, said “do you even have to desire for me to do what is for my own benefit?” and manifested his nArAyaNathvam which reveals the prakAra-prakAri (attribute-form) sambandham (relationship) \[between AthmA and bhagavAn\]; having seen that AzhwAr highlighted the following aspects:
+In the third decad, previously, AzhwAr prayed for kainkaryam saying “*kUvudhal varudhal seyya vENum*” (You should invite me there or come here to accept my service) and emperumAn due to his natural relationship, said “do you even have to desire for me to do what is for my own benefit?” and manifested his nArAyaNathvam which reveals the prakAra-prakAri (attribute-form) sambandham (relationship) \[between AthmA and bhagavAn\]; having seen that AzhwAr highlighted the following aspects:
 
-1.  his wealth of divine names which reminds his protection of all
-    worlds, as an outcome of such prakAra-prakAri sambandham 2.  his activities for the protection 3.  the way he is being revealed in all of vEdham 4.  his being enjoyed by nithyasUris 5.  the incomparable greatness of his enjoyability 6.  his relationship with SrI mahAlakshmI which is the cause for his
-    elimination of unfavourable aspects and granting of favourable
-    aspects 7.  his ability to break the popular unfavourable aspects 8.  his presence in his dear abode 9.  his ultimate simplicity which makes our surrender insignificant 10. the inexplainable greatness of such simplicity
+1.  his wealth of divine names which reminds his protection of all worlds, as an outcome of such prakAra-prakAri sambandham 2.  his activities for the protection 3.  the way he is being revealed in all of vEdham 4.  his being enjoyed by nithyasUris 5.  the incomparable greatness of his enjoyability 6.  his relationship with SrI mahAlakshmI which is the cause for his elimination of unfavourable aspects and granting of favourable aspects 7.  his ability to break the popular unfavourable aspects 8.  his presence in his dear abode 9.  his ultimate simplicity which makes our surrender insignificant 10. the inexplainable greatness of such simplicity
 
-Meditating upon these, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains his state of not being to enjoy him out of overwhelming emotions on experiencing his qualities \[simplicity etc\] after trying to enjoy such sarvESvara.
+Meditating upon these, AzhwAr explains his state of not being to enjoy him out of overwhelming emotions on experiencing his qualities \[simplicity etc\] after trying to enjoy such sarvESvara.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+**Highlights from nampiLLai‘s introduction**
 
-emperumAn says “Should you pray like this? Do you not know our relationship?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thinks about that and becomes pleased. Previously he prayed “*kUvudhal varudhal seyyAy*“; emperumAn pacified him saying “Who is doing the prayer of whom? My blood \[maternal\] relationship with you is such that I should pray for attaining you. This being the case, I will fulfil all your desires; don’t be upset”. It is said in nAchchiyAr thirumozhi 2.4 “*maiyal ERRi mayakka un mugam mAya mandhiram thAnkolO*” (Your face is the medicine which will drive me mad); SrI kausalyA follwed perumAL (SrI rAma) saying “I who am a mother with a single-child, cannot live without you; I too will come with you”, perumAL understood her feelings, looked at her face-to-face and mercifully told her “Mother! Your act of following me is dharmahAni (violation of dharma)” and she who went to bring him back, performed mangaLASAsanam and returned; this is how his glance and words are like. When he speaks a word, one will have no other choice than following him. Thus, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) enjoyed his being nArAyaNa; as the meaning of the word “nArAyaNa” is analysed, it is understood that no entity (AthmA) can itself pray for the great loss; on thinking about such emperumAn’s special mercy upon self, and the ultimate meaning of this word nArAyaNa, that is his quality of simplicity, AzhwAr got the desire to see such emperumAn who is simple; he became so immersed in his qualities such as simplicity, that he did not have the strength to walk up to emperumAn’s abode. Now, even if went there, emperumAn was not in a state to accept AzhwAr’s kainkaryams; AzhwAr too, was unable to do anything and enjoy him since AzhwAr was fully immersed in his simplicity. In this decad, AzhwAr speaks about such emperumAn’s simplicity and completes it.
+emperumAn says “Should you pray like this? Do you not know our relationship?” AzhwAr thinks about that and becomes pleased. Previously he prayed “*kUvudhal varudhal seyyAy*“; emperumAn pacified him saying “Who is doing the prayer of whom? My blood \[maternal\] relationship with you is such that I should pray for attaining you. This being the case, I will fulfil all your desires; don’t be upset”. It is said in nAchchiyAr thirumozhi 2.4 “*maiyal ERRi mayakka un mugam mAya mandhiram thAnkolO*” (Your face is the medicine which will drive me mad); SrI kausalyA follwed perumAL (SrI rAma) saying “I who am a mother with a single-child, cannot live without you; I too will come with you”, perumAL understood her feelings, looked at her face-to-face and mercifully told her “Mother! Your act of following me is dharmahAni (violation of dharma)” and she who went to bring him back, performed mangaLASAsanam and returned; this is how his glance and words are like. When he speaks a word, one will have no other choice than following him. Thus, AzhwAr enjoyed his being nArAyaNa; as the meaning of the word “nArAyaNa” is analysed, it is understood that no entity (AthmA) can itself pray for the great loss; on thinking about such emperumAn’s special mercy upon self, and the ultimate meaning of this word nArAyaNa, that is his quality of simplicity, AzhwAr got the desire to see such emperumAn who is simple; he became so immersed in his qualities such as simplicity, that he did not have the strength to walk up to emperumAn’s abode. Now, even if went there, emperumAn was not in a state to accept AzhwAr’s kainkaryams; AzhwAr too, was unable to do anything and enjoy him since AzhwAr was fully immersed in his simplicity. In this decad, AzhwAr speaks about such emperumAn’s simplicity and completes it.
 
-Another introduction – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thought about the meaning of praNavam in [thiruvAimozhi 8.8](https://divyaprabandham.koyil.org/index.php/2019/04/thiruvaimozhi-8-8-kangal-sivandhu/) “*kaNgaL sivandhu*“; in that, in the first two and half pAsurams, he mercifully explained the meaning of akAram, and in the subsequent one and half pAsurams, he mercifully explained the meanings of chathurthi (Aya which is hidden), the middle syllable (ukAram) and  the third syllable (makAram); AzhwAr did not explain them individually because – as the meaning of chathurthi and the middle syllable (ukAram) cannot sustain without a substratum (makArAm – AthmA), he mercifully explained all of them together;  in the next four pAsurams, AzhwAr mercifully explained the greatness of the one (AthmA) who is highlighted by the third syllable and in the next two pAsurams, he decimated those bhAhyas (who reject these meanings) and kudhrushtis (who misinterpret these meanings) who do not understand the meaning of praNavam in this manner. Thus, the meaning of praNavam is explained in thiruvAimozhi 8.8. Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explained the meaning of “*nama:*” in [thiruvAimozhi 8.9](https://divyaprabandham.koyil.org/index.php/2019/05/thiruvaimozhi-8-9-karumanikkamalai/) “*karumANikka malai*” and [thiruvAimozhi 8.10](https://divyaprabandham.koyil.org/index.php/2019/05/thiruvaimozhi-8-10-nedumarkadimai/) “*nedumARkadimai*“. nama: has two meanings, \[direct, as in namaskAram (worship/surrender)\] one based on the word and other based on the meaning. In that, the meaning based on the word is explained in “*karumANikka malai*“, the meaning based on the meaning of the word is explained in “*nedumARkadimai*“. The direct meaning for the word “*nama:*” is “I am not for me”. It is natural for a maiden to remain for one man and consider not to be owned even by herself; AzhwAr explained it in “*karumANikka malai*“. Subsequently, AzhwAr mercifully explained the meaning of the word “*nArAyaNa*” in [thiruvAimozhi 9.1](https://divyaprabandham.koyil.org/index.php/2019/06/thiruvaimozhi-9-1-kondapendir/) “*koNda peNdir*“; the meaning for “*nArAyaNa*” word is svAmithva (lordship), vAthsalya (motherly forbearance), upAyathva (being the means), upEyathva (being the goal), vyApakathva (being all pervasive) etc; subsequently, AzhwAr explained the meaning of chathurthi in [thiruvAimozhi 9.2](https://divyaprabandham.koyil.org/index.php/2019/06/thiruvaimozhi-9-2-pandainal/) “*paNdai nALAlE*“; the meaning of chathurthi is kainkarya prArthanai (prayer for kainkaryam).
+Another introduction – AzhwAr thought about the meaning of praNavam in thiruvAimozhi 8.8 “*kaNgaL sivandhu*“; in that, in the first two and half pAsurams, he mercifully explained the meaning of akAram, and in the subsequent one and half pAsurams, he mercifully explained the meanings of chathurthi (Aya which is hidden), the middle syllable (ukAram) and  the third syllable (makAram); AzhwAr did not explain them individually because – as the meaning of chathurthi and the middle syllable (ukAram) cannot sustain without a substratum (makArAm – AthmA), he mercifully explained all of them together;  in the next four pAsurams, AzhwAr mercifully explained the greatness of the one (AthmA) who is highlighted by the third syllable and in the next two pAsurams, he decimated those bhAhyas (who reject these meanings) and kudhrushtis (who misinterpret these meanings) who do not understand the meaning of praNavam in this manner. Thus, the meaning of praNavam is explained in thiruvAimozhi 8.8. Subsequently, AzhwAr mercifully explained the meaning of “*nama:*” in thiruvAimozhi 8.9 “*karumANikka malai*” and thiruvAimozhi 8.10 “*nedumARkadimai*“. nama: has two meanings, \[direct, as in namaskAram (worship/surrender)\] one based on the word and other based on the meaning. In that, the meaning based on the word is explained in “*karumANikka malai*“, the meaning based on the meaning of the word is explained in “*nedumARkadimai*“. The direct meaning for the word “*nama:*” is “I am not for me”. It is natural for a maiden to remain for one man and consider not to be owned even by herself; AzhwAr explained it in “*karumANikka malai*“. Subsequently, AzhwAr mercifully explained the meaning of the word “*nArAyaNa*” in thiruvAimozhi 9.1 “*koNda peNdir*“; the meaning for “*nArAyaNa*” word is svAmithva (lordship), vAthsalya (motherly forbearance), upAyathva (being the means), upEyathva (being the goal), vyApakathva (being all pervasive) etc; subsequently, AzhwAr explained the meaning of chathurthi in thiruvAimozhi 9.2 “*paNdai nALAlE*“; the meaning of chathurthi is kainkarya prArthanai (prayer for kainkaryam).
 
-The meaning of praNavam, nama:, his vyApakathvam (all pervasive nature) and his avyApakthvam (aspects other than all-pervasive nature) are all present in other vyApaka manthrams too (vAsudhEva manthram \[SrI dhvAdhaSAkshari\] and vishNu manthram \[SrI shadakshari\]); AzhwAr highlights in “*OrAyiram*” (this decad), that he has greater liking for SrI ashtAkshari, even more than the other vyApaka manthrams. This is as mercifully explained by [naduvil thiruvIdhip piLLai bhattar](http://acharyas.koyil.org/index.php/naduvil-thiruvidhi-pillai-bhattar/).
+The meaning of praNavam, nama:, his vyApakathvam (all pervasive nature) and his avyApakthvam (aspects other than all-pervasive nature) are all present in other vyApaka manthrams too (vAsudhEva manthram \[SrI dhvAdhaSAkshari\] and vishNu manthram \[SrI shadakshari\]); AzhwAr highlights in “*OrAyiram*” (this decad), that he has greater liking for SrI ashtAkshari, even more than the other vyApaka manthrams. This is as mercifully explained by naduvil thiruvIdhip piLLai bhattar.
 
 Each pAsuram is discussed subsequently.
 
-- [pAsuram
-  1](https://divyaprabandham.koyil.org/index.php/2019/06/thiruvaimozhi-9-3-1-orayiramay/)
-- [pAsuram
-  2](https://divyaprabandham.koyil.org/index.php/2019/06/thiruvaimozhi-9-3-2-avane-agal-gyalam/)
-- [pAsuram
-  3](https://divyaprabandham.koyil.org/index.php/2019/06/thiruvaimozhi-9-3-3-arindhana-vedha/)
-- [pAsuram
-  4](https://divyaprabandham.koyil.org/index.php/2019/07/thiruvaimozhi-9-3-4-marundhe-nangal/)
-- [pAsuram
-  5](https://divyaprabandham.koyil.org/index.php/2019/07/thiruvaimozhi-9-3-5-maname-unnai/)
-- [pAsuram
-  6](https://divyaprabandham.koyil.org/index.php/2019/07/thiruvaimozhi-9-3-6-adaivadhum-aniyar/)
-- [pAsuram
-  7](https://divyaprabandham.koyil.org/index.php/2019/07/thiruvaimozhi-9-3-7-agam-ser/)
-- [pAsuram
-  8](https://divyaprabandham.koyil.org/index.php/2019/07/thiruvaimozhi-9-3-8-inrip-poga/)
-- [pAsuram
-  9](https://divyaprabandham.koyil.org/index.php/2019/07/thiruvaimozhi-9-3-9-thozhudhu-mamalar/)
-- [pAsuram
-  10](https://divyaprabandham.koyil.org/index.php/2019/07/thiruvaimozhi-9-3-10-thala-thamaraiyan/)
-- [pAsuram
-  11](https://divyaprabandham.koyil.org/index.php/2019/07/thiruvaimozhi-9-3-11-seelam-ellaiyilan/)
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 </details>

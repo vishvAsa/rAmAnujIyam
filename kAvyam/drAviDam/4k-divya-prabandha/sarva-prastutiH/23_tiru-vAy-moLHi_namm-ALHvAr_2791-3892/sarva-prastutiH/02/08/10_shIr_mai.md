@@ -214,30 +214,29 @@ The kind-hearted Devas and all else.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the tenth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Let others do whatever they want; I am glad to have enjoyed [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is the lord of both spiritual realm and material realm”.
+In the tenth pAsuram – AzhwAr says “Let others do whatever they want; I am glad to have enjoyed emperumAn who is the lord of both spiritual realm and material realm”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) becomes delighted that he enjoyed [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is the saviour in all manners and is the one who bestows mOksham.
+Subsequently, AzhwAr becomes delighted that he enjoyed bhagavAn who is the saviour in all manners and is the one who bestows mOksham.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-In the tenth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) becomes delighted like someone who escaped with his belongings in a mass robbery saying “I am happy to enjoy him”.
+In the tenth pAsuram – AzhwAr becomes delighted like someone who escaped with his belongings in a mass robbery saying “I am happy to enjoy him”.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Tenth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) becomes delighted meditating upon the benefit for self thinking “Leave the others. Instead of becoming like them, at least we are able to enjoy him”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Tenth pAsuram. AzhwAr becomes delighted meditating upon the benefit for self thinking “Leave the others. Instead of becoming like them, at least we are able to enjoy him”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
-sIrmai koL – having greatness (of being accomplished by [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s mercy instead of being achievable by one’s own virtues/vices)  
+sIrmai koL – having greatness (of being accomplished by bhagavAn‘s mercy instead of being achievable by one’s own virtues/vices)  
 vIdu – mOksham – liberation (paramapadham – spiritual realm)  
 suvargga naragu – svarga (heaven) and naraka (hell) (which are resulting from virtues and vices)  
 IRA – having as upper boundary  
@@ -263,49 +262,27 @@ kaNdEnE – enjoyed him – saying this he becomes delighted.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is the all three causes viz., upAdhAna kAraNam (material cause), nimiththa kAraNam (instrumental cause) and sahakAri kAraNam (ancillary cause) for the great mOksham (liberation – paramapadham – spiritual realm which can only be accomplished by bhagavAn’s mercy instead of one’s own virtues/vices), for all objects/aspects starting with the primary forms, means etc., having the kind-hearted celestial beings who are the intermediary (between the means and the result) in the middle and svargam (heaven)/narakam (hell) as the upper boundary; he is all-pervading omnipresent. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) becomes delighted that he enjoys such kaNNan [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is having a beautiful cloud like form in rainy season.
+bhagavAn is the all three causes viz., upAdhAna kAraNam (material cause), nimiththa kAraNam (instrumental cause) and sahakAri kAraNam (ancillary cause) for the great mOksham (liberation – paramapadham – spiritual realm which can only be accomplished by bhagavAn’s mercy instead of one’s own virtues/vices), for all objects/aspects starting with the primary forms, means etc., having the kind-hearted celestial beings who are the intermediary (between the means and the result) in the middle and svargam (heaven)/narakam (hell) as the upper boundary; he is all-pervading omnipresent. AzhwAr becomes delighted that he enjoys such kaNNan emperumAn who is having a beautiful cloud like form in rainy season.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *sIrmai koL* … – For the paramapadham (spiritual realm) which is best
-  in all manners, heaven which has limited pleasures, hell which has
-  exclusive suffering at the end, kind-hearted celestial beings in the
-  middle, other animal forms etc
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *sIrmai koL* … – For the paramapadham (spiritual realm) which is best in all manners, heaven which has limited pleasures, hell which has exclusive suffering at the end, kind-hearted celestial beings in the middle, other animal forms etc
 - *vEr mudhalAy viththAy* – he is exclusively the three types of causes
-- *parandhu* – As said in thaiththirIya upanishath “*thath srushtvA
-  thadhEvAnuprAviSath thadhanupraviSya sachcha thyachchAbhavath*” (He
-  created it (universe); he entered in there; after entering he became
-  (assumed the forms of) chEthana (sentient) and achEthana (insentient))
-  – first he created the universe and the entities, subsequently entered
-  into them to give them names and forms and thus being the cause of
-  everything \[anu pravESam –
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  is already present everywhere; he is entering into the objects means
-  that he is transforming the entities from a subtle (unmanifest) state
-  to gross (manifest) state\].
-- *thani ninRa …* – Not only he stayed as jagachcharIra (having the
-  universe as his body), highlighting his distinct nature, though he
-  remained in paramapadham with a beautiful laden cloud (in rainy
-  season) like dark-hued form, he descended as krishNa to be controlled
-  by me – I enjoyed such
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  happily, says
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/).
+- *parandhu* – As said in thaiththirIya upanishath “*thath srushtvA thadhEvAnuprAviSath thadhanupraviSya sachcha thyachchAbhavath*” (He created it (universe); he entered in there; after entering he became (assumed the forms of) chEthana (sentient) and achEthana (insentient)) – first he created the universe and the entities, subsequently entered into them to give them names and forms and thus being the cause of everything \[anu pravESam – bhagavAn is already present everywhere; he is entering into the objects means that he is transforming the entities from a subtle (unmanifest) state to gross (manifest) state\].
+- *thani ninRa …* – Not only he stayed as jagachcharIra (having the universe as his body), highlighting his distinct nature, though he remained in paramapadham with a beautiful laden cloud (in rainy season) like dark-hued form, he descended as krishNa to be controlled by me – I enjoyed such emperumAn happily, says AzhwAr.
 </details>
 </details>
 </details>

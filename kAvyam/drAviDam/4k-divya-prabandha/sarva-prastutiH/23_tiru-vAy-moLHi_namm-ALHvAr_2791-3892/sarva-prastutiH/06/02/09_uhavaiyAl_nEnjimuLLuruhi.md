@@ -186,25 +186,24 @@ Those engaged in God-love quite often undergo the pangs of separation, when He d
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
 No specific introduction.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, as he blocked the way, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) and her friends went away from him and started building a sand castle; he became angry thinking “instead of acknowledging me, they are ignoring me” and knocked their sand castle; they become upset saying “instead of letting us build the sand castles while looking at your beautiful face, you destroyed it!”.
+Subsequently, as he blocked the way, parAnguSa nAyaki and her friends went away from him and started building a sand castle; he became angry thinking “instead of acknowledging me, they are ignoring me” and knocked their sand castle; they become upset saying “instead of letting us build the sand castles while looking at your beautiful face, you destroyed it!”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Ninth pAsuram. [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) and her friends thought “Only when we interact with him as per his desire, there is benefit for his blocking us”. They remained silent thinking “We will not look at his face” as mukthar (liberated persons) would remain unrelated to samsAris (worldly persons) in certain places (paramapadham); they further thought “if we remained like this, he would think that we are thinking about him” and said “let us engage in building a sand castle to show that we are focussed on something else” and set out to do that; he became angry thinking “Not only are you ignoring me, you have also started focussing on some other activity” and kicked and destroyed the sand castle and their food; they in turn became angry and started speaking to him forgetting their vow \[of not speaking to him\]. Even his own desires get fulfilled with the help of his divine feet only. Whoever has the divine feet can have his desires fulfilled.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Ninth pAsuram. parAnguSa nAyaki and her friends thought “Only when we interact with him as per his desire, there is benefit for his blocking us”. They remained silent thinking “We will not look at his face” as mukthar (liberated persons) would remain unrelated to samsAris (worldly persons) in certain places (paramapadham); they further thought “if we remained like this, he would think that we are thinking about him” and said “let us engage in building a sand castle to show that we are focussed on something else” and set out to do that; he became angry thinking “Not only are you ignoring me, you have also started focussing on some other activity” and kicked and destroyed the sand castle and their food; they in turn became angry and started speaking to him forgetting their vow \[of not speaking to him\]. Even his own desires get fulfilled with the help of his divine feet only. Whoever has the divine feet can have his desires fulfilled.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -239,88 +238,36 @@ thagavu seydhilai – you did this mercilessly.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-To have our heart melt with internal joy and to be captured in the net of the glance of your broad eye, we are building the sandcastle and heating our food; instead of seeing that, standing there and smiling to show the shining glow in your divine face, you destroyed those with your divine feet mercilessly. With this, it is implied that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) will destroy the attachment of devotees in the material realm.
+To have our heart melt with internal joy and to be captured in the net of the glance of your broad eye, we are building the sandcastle and heating our food; instead of seeing that, standing there and smiling to show the shining glow in your divine face, you destroyed those with your divine feet mercilessly. With this, it is implied that emperumAn will destroy the attachment of devotees in the material realm.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *ugavaiyAl nenjam uL urugi* – Come on! Your task is useless; you are
-  really looking to create joyful melting of our heart instead of
-  melting of our heart due to your hurting us in separation; you cannot
-  do that.
-- *un thAmarai …* – He will capture us by trapping in the same pit which
-  we fell in the day time \[i.e., capturing us showing the same eyes as
-  done previously\]; it is by this bonding through his glance that he
-  makes one exist fully for him. To capture by the net in the form of
-  the glance of the divine eyes which have lotus like fragrance,
-  coolness, redness and enjoyability which cannot be fully enjoyed by
-  the enjoyers.
-- *agavalai* – Inside the net. agavalai can also be construed as agaviya
-  valai (vast net). It is said in nAchchiyAr thirumozhi 14.4 “*kaNNennum
-  nedum kayiRu*” (the vast net in the form of your eye). If one gets
-  caught in such an eye, he will blabber like being affected by fever
-  \[which causes shivers\];  as said in [thiruvAimozhi
-  2.6.3](https://divyaprabandham.koyil.org/index.php/2016/04/thiruvaimozhi-2-6-3-thamaraik-kannanai/)
-  “*thAmaraik kaNNanai viNNOr paravum thalai maganai*”
-  ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  who is lotus-eyed, and \[hence\] being the leader, worshipped by
-  nithyasUris (permanent residents of paramapadham)).
-- *azhiththAy un thiruvadiyAl* – His own sandcastle \[material realm\]
-  is destroyed just by his will; but their sandcastle needs to be
-  destroyed by his physical touch; can you not use the same tool as you
-  do for your sandcastle? He causes deluge using his sankalpam (will)
-  only. Just as the SEshabhUtha (servitor) desires for the divine feet,
-  the beloved girls in separation too desire for the divine feet.
-- *azhiththAy* – You did not just destroy our sandcastle; but you
-  destroyed our heart too; nAchchiyAr thirumozhi 2.9 “*siRRilOdu engaL
-  sindhaiyum sidhaikka*” (will you destroy our sandcastle and heart?).
-  They are saying – you destroyed the sandcastle with your divine feet
-  and our objective with your eyes.
-- *thagavu seydhilai* – You did not behave like a merciful person. Did
-  you not discard the love while separating from us? Now, you are also
-  not behaving like one who is having kaN (eye, mercy). Isn’t it the
-  purpose of having eye to see good things ? nAchchiyAr thirumozhi –
-  “*un mugaththana kaNgaLallavE*” (Aren’t those \[beautiful\] eyes in
-  your face?).
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ugavaiyAl nenjam uL urugi* – Come on! Your task is useless; you are really looking to create joyful melting of our heart instead of melting of our heart due to your hurting us in separation; you cannot do that.
+- *un thAmarai …* – He will capture us by trapping in the same pit which we fell in the day time \[i.e., capturing us showing the same eyes as done previously\]; it is by this bonding through his glance that he makes one exist fully for him. To capture by the net in the form of the glance of the divine eyes which have lotus like fragrance, coolness, redness and enjoyability which cannot be fully enjoyed by the enjoyers.
+- *agavalai* – Inside the net. agavalai can also be construed as agaviya valai (vast net). It is said in nAchchiyAr thirumozhi 14.4 “*kaNNennum nedum kayiRu*” (the vast net in the form of your eye). If one gets caught in such an eye, he will blabber like being affected by fever \[which causes shivers\];  as said in thiruvAimozhi 2.6.3 “*thAmaraik kaNNanai viNNOr paravum thalai maganai*” (emperumAn who is lotus-eyed, and \[hence\] being the leader, worshipped by nithyasUris (permanent residents of paramapadham)).
+- *azhiththAy un thiruvadiyAl* – His own sandcastle \[material realm\] is destroyed just by his will; but their sandcastle needs to be destroyed by his physical touch; can you not use the same tool as you do for your sandcastle? He causes deluge using his sankalpam (will) only. Just as the SEshabhUtha (servitor) desires for the divine feet, the beloved girls in separation too desire for the divine feet.
+- *azhiththAy* – You did not just destroy our sandcastle; but you destroyed our heart too; nAchchiyAr thirumozhi 2.9 “*siRRilOdu engaL sindhaiyum sidhaikka*” (will you destroy our sandcastle and heart?). They are saying – you destroyed the sandcastle with your divine feet and our objective with your eyes.
+- *thagavu seydhilai* – You did not behave like a merciful person. Did you not discard the love while separating from us? Now, you are also not behaving like one who is having kaN (eye, mercy). Isn’t it the purpose of having eye to see good things ? nAchchiyAr thirumozhi – “*un mugaththana kaNgaLallavE*” (Aren’t those \[beautiful\] eyes in your face?).
 
 He asked “What mistake did I commit?”, they said,
 
-- *engaL siRRil …* – Is our srushti (creation) unacceptable like yours?
-  Isn’t it acceptable? He asks “How is my creation unacceptable and
-  yours acceptable?”; Did we create this according to karma (collective
-  deeds of the souls), using fire and air, sunshine and droplets? Isn’t
-  this built as said in nAchchiyAr thirumozhi 2.3 “*vaNdal nuNmaNal
-  theLLi yAm vaLaik kaigaLAl siramappattOm*” (Putting efforts with our
-  hands having bangles, built with the sand from the sand banks).
-- *yAm adu siRu sORum kaNdu* – The food you cook \[material realm\]
-  cannot be consumed by anyone else; it is consumable only by you as in
-  the case of nirmAlyathvam (food remnants of other dhEvathAs); isn’t
-  the food we cook, consumed together as said in thiruppAvai 27 “*mUda
-  ney peydhu muzhangai vazhivArak kUdi irundhu*” (Covered with ghee
-  which drips through the forearm, it is eaten together)?
-- *kaNdu nin muga oLi thigazha muRuval seydhu ninRilaiyE* – You are not
-  standing with a radiantly shining, smiling face, being pleased upon
-  seeing our amazing activity; they become grieved that he is not
-  showing his mercy on seeing their efforts.
-- *thagavu seydhilai* – You are not allowing us to enjoy your radiantly
-  shining face and smile with our peripheral vision, pretending to be
-  building the sandcastle. If we looked at you straight, it will be
-  common for everyone; doesn’t one see her beloved with her peripheral
-  vision only? How did they even build the sandcastle without seeing!
+- *engaL siRRil …* – Is our srushti (creation) unacceptable like yours? Isn’t it acceptable? He asks “How is my creation unacceptable and yours acceptable?”; Did we create this according to karma (collective deeds of the souls), using fire and air, sunshine and droplets? Isn’t this built as said in nAchchiyAr thirumozhi 2.3 “*vaNdal nuNmaNal theLLi yAm vaLaik kaigaLAl siramappattOm*” (Putting efforts with our hands having bangles, built with the sand from the sand banks).
+- *yAm adu siRu sORum kaNdu* – The food you cook \[material realm\] cannot be consumed by anyone else; it is consumable only by you as in the case of nirmAlyathvam (food remnants of other dhEvathAs); isn’t the food we cook, consumed together as said in thiruppAvai 27 “*mUda ney peydhu muzhangai vazhivArak kUdi irundhu*” (Covered with ghee which drips through the forearm, it is eaten together)?
+- *kaNdu nin muga oLi thigazha muRuval seydhu ninRilaiyE* – You are not standing with a radiantly shining, smiling face, being pleased upon seeing our amazing activity; they become grieved that he is not showing his mercy on seeing their efforts.
+- *thagavu seydhilai* – You are not allowing us to enjoy your radiantly shining face and smile with our peripheral vision, pretending to be building the sandcastle. If we looked at you straight, it will be common for everyone; doesn’t one see her beloved with her peripheral vision only? How did they even build the sandcastle without seeing!
 </details>
 </details>
 </details>

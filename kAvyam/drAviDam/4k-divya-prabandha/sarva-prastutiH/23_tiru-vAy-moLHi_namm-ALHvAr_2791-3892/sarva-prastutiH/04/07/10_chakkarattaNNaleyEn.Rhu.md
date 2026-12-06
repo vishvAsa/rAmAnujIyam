@@ -209,25 +209,24 @@ If, in spite of all the efforts of the Āḻvār to see the Lord outwardly, He a
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In tenth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) becomes distressed thinking “How is this internal vision occurring which affects my joy of being forgetful of him when he is not seen physically?”.
+In tenth pAsuram, AzhwAr becomes distressed thinking “How is this internal vision occurring which affects my joy of being forgetful of him when he is not seen physically?”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “When I desired to see [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is known from vEdham, with his divine hand and chakra, and did not get that physical vision, should he shine in my internal vision, making it impossible for me to forget him and sustain myself?”.
+Subsequently, AzhwAr says “When I desired to see emperumAn who is known from vEdham, with his divine hand and chakra, and did not get that physical vision, should he shine in my internal vision, making it impossible for me to forget him and sustain myself?”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -256,55 +255,33 @@ thazhuvuvan – will embrace him.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-Saying “Oh my lord who enslaved me by manifesting the beautiful combination of your divine hand and the chakra!”, falling down on the ground and having overflowing tears, I remained anguished; I who am a sinner, was unable to see him; with my matching gyAnam as the \[internal\] eyes, I will embrace [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is the natural embodiment of boundless knowledge and is seen through the lamp of vEdham. As the love became the cause for anguish due to not being able to see him, the internal shining wisdom also became the cause for anguish.
+Saying “Oh my lord who enslaved me by manifesting the beautiful combination of your divine hand and the chakra!”, falling down on the ground and having overflowing tears, I remained anguished; I who am a sinner, was unable to see him; with my matching gyAnam as the \[internal\] eyes, I will embrace emperumAn who is the natural embodiment of boundless knowledge and is seen through the lamp of vEdham. As the love became the cause for anguish due to not being able to see him, the internal shining wisdom also became the cause for anguish.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *chakkaraththaNNalE enRu thAzhndhu* – Falling on the ground saying “Oh
-  lord who enslaved me showing your divine chakra!”.
-- *kaN nIr thadhumba* – To have overflowing tears in the eyes. The limit
-  of AzhwAr’s sorrow is known from his tears.
-- *pakkam nOkki ninRu alandhEn* – Looked eagerly at the direction from
-  where he is likely to come and became vexed \[due to his not coming\].
-  As described in vishNu dharmam 68 “*paramApadhamApanna:*” (fell in
-  great danger).
-- *pAviyEn kANginRilEn* – Though in great danger \[deserving to be
-  helped by him\], since I was a great sinner, I did not get to see him.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *chakkaraththaNNalE enRu thAzhndhu* – Falling on the ground saying “Oh lord who enslaved me showing your divine chakra!”.
+- *kaN nIr thadhumba* – To have overflowing tears in the eyes. The limit of AzhwAr’s sorrow is known from his tears.
+- *pakkam nOkki ninRu alandhEn* – Looked eagerly at the direction from where he is likely to come and became vexed \[due to his not coming\]. As described in vishNu dharmam 68 “*paramApadhamApanna:*” (fell in great danger).
+- *pAviyEn kANginRilEn* – Though in great danger \[deserving to be helped by him\], since I was a great sinner, I did not get to see him.
 
 Though I am unable to see him, did I at least become saved by forgetting him due to his not shining in my heart?
 
-- *mikka gyAna mUrththiyAya* – one who is the embodiment of complete
-  knowledge.
-- *vEdha viLakkinai* – One who is seen through the lamp of vEdham; also
-  explained as – one who is revealed in vEdham.
-- *en thakka* … – Matching my nature, I will have an internal vision and
-  through that I will see
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and
-  enjoy him. As the love became the cause for anguish due to not being
-  able to see him, the internal shining wisdom in the heart also became
-  the cause for anguish. The gyAnam (knowledge) and bhakthi (devotion)
-  explained in [thiruvAimozhi
-  1.1.1](https://divyaprabandham.koyil.org/index.php/2015/03/thiruvaimozhi-1-1-1-uyarvara-uyarnalam/)
-  “*mayarvaRa madhi nalam aruLinan*” (emperumAn blessed faultless gyAnam
-  and bhakthi), became the hurdles themselves.
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Do I
-  even need this knowledge which matches my stature, which stops me from
-  forgetting him and sustaining myself?”.
+- *mikka gyAna mUrththiyAya* – one who is the embodiment of complete knowledge.
+- *vEdha viLakkinai* – One who is seen through the lamp of vEdham; also explained as – one who is revealed in vEdham.
+- *en thakka* … – Matching my nature, I will have an internal vision and through that I will see emperumAn and enjoy him. As the love became the cause for anguish due to not being able to see him, the internal shining wisdom in the heart also became the cause for anguish. The gyAnam (knowledge) and bhakthi (devotion) explained in thiruvAimozhi 1.1.1 “*mayarvaRa madhi nalam aruLinan*” (emperumAn blessed faultless gyAnam and bhakthi), became the hurdles themselves. AzhwAr says “Do I even need this knowledge which matches my stature, which stops me from forgetting him and sustaining myself?”.
 </details>
 </details>
 </details>

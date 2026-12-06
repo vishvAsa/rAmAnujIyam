@@ -173,25 +173,24 @@ The Lord having entered the Āḻvār’s mind, in response to his entreaties in
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the sixth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains how his heart is joyfully enjoying [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who mercifully entered his heart while he was desiring to see emperumAn.
+In the sixth pAsuram, AzhwAr mercifully explains how his heart is joyfully enjoying emperumAn who mercifully entered his heart while he was desiring to see emperumAn.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -223,75 +222,24 @@ Oh strength of my heart who gives me strength and does not let me become weak! I
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *karuththE unnaik kANak karudhi* – You manifested yourself as I
-  desired to see you, who are my strength;
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
-  that to attain
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
-  taste \[for him\] is the only requirement. Previously AzhwAr said
-  “*kaNNE unnaik kANak karudhi*“; here, he is saying “*karuththE unnaik
-  kANak karudhi*“. AzhwAr is desiring to physically see the entity
-  \[emperumAn\] who needs to be explained through arthApaththi
-  (inference from circumstances) due to anupapaththi (lack of conclusive
-  proof) \[since there should be someone with amazing knowledge to
-  create this universe. prabhAkara – philosopher who propagated
-  arthApaththi\] or who needs to be explained as beyond our senses
-  through anumAnam (inference) \[establishing through arguments that
-  bhagavAn is beyond our senses\]. For AzhwAr, emperumAn is the eyes
-  \[knowledge\] and intellect \[strength\].
-- *en nenjaththu iruththAga iruththinEn* – I placed the steady lord in
-  my unsteady heart just as he is present in paramapadham. If
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  was worried thinking “I have not got
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s acceptance
-  to stay in his heart”, gets AzhwAr’s acceptance, he will not leave
-  even if he were pushed out. perumAL (SrI rAma) said in SrI rAmAyaNam
-  AraNya kANdam 94.15 “*yathIha Saratha: anEkAs thvayA sArdham
-  anindhithE*” (Oh faultless sIthA! If I live with you and lakshmaNa
-  here for many years, I won’t have any sorrow) and SrI rAmAyaNam AraNya
-  kANdam 15.19 “*iha vathsyAmi saumithrE sArdhamEthEna pakshiNA …*” (Oh
-  lakshmaNa! This abode is very pious; pure; has animals and birds; I
-  will live with jatAyu here) – \[perumAL said\] we thought we will live
-  under the care of our father; to fulfil the desire of our middle
-  mother (kaikEyi), we could not do that; now, let us at least try to
-  live under the care of jatAyu \[who is like our father\].
-- *iruththAga* – Alternative explanation – I only pretend to be friendly
-  towards
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) as
-  said in SrI rAmAyaNam yudhdha kANdam 18.3 “*mithra bhAvEna*” (even if
-  you (rAvaNa) approach me as a friend).
-- *dhEvargatku ellAm viruththA* – Oh one who is superior to even those
-  who are considered as the most superior! In thamizh literature, the
-  hero and heroine are referred to as “*kizhavanum kizhaththiyum*”
-  (viruththA – vrudhdha – elder).
-  [AzhwArs](http://acharyas.koyil.org/index.php/azhwars/) too have said
-  as in thiruchchandha viruththam 55 “*malark kizhaththi*” (SrI
-  mahAlakshmi who resides in the flower).
-- *viLangum sOdhi* – As said in “*atha yadhatha:parO dhivO jyOthir
-  dhIpyathE*” (bhagavAn is shining radiantly in paramapadham which is
-  atop the prakruthi maNdalam (material relam)), oh distinguished one
-  who is residing in the radiant paramapadham which is always shining!
-  prakAri (bhagavAn) is only one, but prakAram (forms/bodies) are many.
-- *unnai …* – My agitated heart joyfully enjoyed you who arrived
-  quickly. The purpose for adjectives such as “*dhEvargatkellAm
-  viruththA*“, “*viLangum sudarchchOdhi uyaraththoruththA*” is to
-  explain that my heart became pleased after you let it enjoy you just
-  as the leader of the superior ones in paramapadham you let them enjoy
-  you.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *karuththE unnaik kANak karudhi* – You manifested yourself as I desired to see you, who are my strength; AzhwAr is saying that to attain emperumAn, taste \[for him\] is the only requirement. Previously AzhwAr said “*kaNNE unnaik kANak karudhi*“; here, he is saying “*karuththE unnaik kANak karudhi*“. AzhwAr is desiring to physically see the entity \[emperumAn\] who needs to be explained through arthApaththi (inference from circumstances) due to anupapaththi (lack of conclusive proof) \[since there should be someone with amazing knowledge to create this universe. prabhAkara – philosopher who propagated arthApaththi\] or who needs to be explained as beyond our senses through anumAnam (inference) \[establishing through arguments that bhagavAn is beyond our senses\]. For AzhwAr, emperumAn is the eyes \[knowledge\] and intellect \[strength\].
+- *en nenjaththu iruththAga iruththinEn* – I placed the steady lord in my unsteady heart just as he is present in paramapadham. If emperumAn who was worried thinking “I have not got AzhwAr‘s acceptance to stay in his heart”, gets AzhwAr’s acceptance, he will not leave even if he were pushed out. perumAL (SrI rAma) said in SrI rAmAyaNam AraNya kANdam 94.15 “*yathIha Saratha: anEkAs thvayA sArdham anindhithE*” (Oh faultless sIthA! If I live with you and lakshmaNa here for many years, I won’t have any sorrow) and SrI rAmAyaNam AraNya kANdam 15.19 “*iha vathsyAmi saumithrE sArdhamEthEna pakshiNA …*” (Oh lakshmaNa! This abode is very pious; pure; has animals and birds; I will live with jatAyu here) – \[perumAL said\] we thought we will live under the care of our father; to fulfil the desire of our middle mother (kaikEyi), we could not do that; now, let us at least try to live under the care of jatAyu \[who is like our father\].
+- *iruththAga* – Alternative explanation – I only pretend to be friendly towards emperumAn as said in SrI rAmAyaNam yudhdha kANdam 18.3 “*mithra bhAvEna*” (even if you (rAvaNa) approach me as a friend).
+- *dhEvargatku ellAm viruththA* – Oh one who is superior to even those who are considered as the most superior! In thamizh literature, the hero and heroine are referred to as “*kizhavanum kizhaththiyum*” (viruththA – vrudhdha – elder). AzhwArs too have said as in thiruchchandha viruththam 55 “*malark kizhaththi*” (SrI mahAlakshmi who resides in the flower).
+- *viLangum sOdhi* – As said in “*atha yadhatha:parO dhivO jyOthir dhIpyathE*” (bhagavAn is shining radiantly in paramapadham which is atop the prakruthi maNdalam (material relam)), oh distinguished one who is residing in the radiant paramapadham which is always shining! prakAri (bhagavAn) is only one, but prakAram (forms/bodies) are many.
+- *unnai …* – My agitated heart joyfully enjoyed you who arrived quickly. The purpose for adjectives such as “*dhEvargatkellAm viruththA*“, “*viLangum sudarchchOdhi uyaraththoruththA*” is to explain that my heart became pleased after you let it enjoy you just as the leader of the superior ones in paramapadham you let them enjoy you.
 </details>
 </details>
 </details>

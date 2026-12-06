@@ -173,25 +173,24 @@ The Āḻvār longs for the Lord’s lovely feet, coveted by the exalted Brahmā
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the second pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) calls out with great anguish saying “Even brahmA et al who are focussed on other goals, are attracted to your lotus feet; when will I reach there?”
+In the second pAsuram, AzhwAr calls out with great anguish saying “Even brahmA et al who are focussed on other goals, are attracted to your lotus feet; when will I reach there?”
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You are the AthmA of all creatures and the companion during disasters; when will I reach your divine feet?”
+Subsequently, AzhwAr says “You are the AthmA of all creatures and the companion during disasters; when will I reach your divine feet?”
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -234,70 +233,29 @@ My lord tended herds of cows and protected them by lifting the mountain; having 
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *enRukol* – In the previous pAsuram, AzhwAr was just saying “*enRukol sErvadhu*” (when will I reach), desiring to be touched by his divine hand; as, there was no response from him, now he is saying \[again\] “*enRukol sErvadhu*” with great anguish!
+- *andhO* – now, there will be no one who would call out saying “*enRukol sErvadhu?*” AzhwAr is saying that he will perish \[soon\]. By the tone of “*andhO!*“, he is revealing his deep distress.
+- *aran nAnmugan Eththum seyya nin thiruppAdhaththai* – The divine feet which give joy to the destroyer as well as creator, without any difference. When will I, an ananyaprayOjana (one who seeks no other benefit), reach your divine feet which captivate even the prayOjanAntharaparas (those who seek other benefits)? When will I, who am fully focussed on you, reach your attractive, reddish, divine feet which captivate and make brahmA et al who are engaged in their own tasks to be fully focussed on you and praise? When will I reach your reddish divine feet which are praised by rudhra and brahmA?
+- *nilam nIr …* – Unlike a step-mother who cares for the child which is already born, acting like a real \[biological\] mother who will prepare/suffer even prior to giving birth to the child, before srushti starts with thrivruth karaNam (mixing of 3 primary elements – earth, water and fire) and ends with panchI karaNam (mixing of five elements – earth, water, fire, air and ether, to engage in creation), creating them all, pervading into the created entities through jIvAthmAs, for their existence and differentiating by name \[and form\] and such aspects. By “*muRRum Ay ninRa*” (being fully themselves), his being the meaning for the combination of achith (matter), jIvAthmA (soul) who is the caretaker for achith and the paramAthmA (emperumAn) who is the antharyAmi of jIvAthmA, and how any of those achith will eventually lead to the paramAthmA who is pervading inside, is indicated.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+When asked, “while they don’t realise his presences, why is he toiling for their benefit?”, AzhwAr says,
 
-- *enRukol* – In the previous pAsuram,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) was just
-  saying “*enRukol sErvadhu*” (when will I reach), desiring to be
-  touched by his divine hand; as, there was no response from him, now he
-  is saying \[again\] “*enRukol sErvadhu*” with great anguish!
-- *andhO* – now, there will be no one who would call out saying
-  “*enRukol sErvadhu?*” AzhwAr is saying that he will perish \[soon\].
-  By the tone of “*andhO!*“, he is revealing his deep distress.
-- *aran nAnmugan Eththum seyya nin thiruppAdhaththai* – The divine feet
-  which give joy to the destroyer as well as creator, without any
-  difference. When will I, an ananyaprayOjana (one who seeks no other
-  benefit), reach your divine feet which captivate even the
-  prayOjanAntharaparas (those who seek other benefits)? When will I, who
-  am fully focussed on you, reach your attractive, reddish, divine feet
-  which captivate and make brahmA et al who are engaged in their own
-  tasks to be fully focussed on you and praise? When will I reach your
-  reddish divine feet which are praised by rudhra and brahmA?
-- *nilam nIr …* – Unlike a step-mother who cares for the child which is
-  already born, acting like a real \[biological\] mother who will
-  prepare/suffer even prior to giving birth to the child, before srushti
-  starts with thrivruth karaNam (mixing of 3 primary elements – earth,
-  water and fire) and ends with panchI karaNam (mixing of five elements
-  – earth, water, fire, air and ether, to engage in creation), creating
-  them all, pervading into the created entities through jIvAthmAs, for
-  their existence and differentiating by name \[and form\] and such
-  aspects. By “*muRRum Ay ninRa*” (being fully themselves), his being
-  the meaning for the combination of achith (matter), jIvAthmA (soul)
-  who is the caretaker for achith and the
-  [paramAthmA](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/))
-  who is the antharyAmi of jIvAthmA, and how any of those achith will
-  eventually lead to the paramAthmA who is pervading inside, is
-  indicated.
-
-When asked, “while they don’t realise his presences, why is he toiling for their benefit?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says,
-
-- *endhAyO* – The relationship which is the cause for such care is
-  explained. AzhwAr is saying that after creating the entities,
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  does not leave them to fend for themselves during dangers; instead, he
-  toils to a great extent for their protection.
+- *endhAyO* – The relationship which is the cause for such care is explained. AzhwAr is saying that after creating the entities, emperumAn does not leave them to fend for themselves during dangers; instead, he toils to a great extent for their protection.
 - *kunReduththu* – He lifted the mountain and protected them.
-- *Anirai mEyththu* – While protecting, he protected the cows fully
-  without any restrictions.
-- *avai kAththa em kUththAvO* – he lifted the mountain to protect the
-  cows which were affected by the rain; at that time, he stood in a
-  thribangi \[with three bends\] form; as that form looks very
-  attractive like that of an expert dancer, for
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), he says
-  “*em kUththAvO*“.
+- *Anirai mEyththu* – While protecting, he protected the cows fully without any restrictions.
+- *avai kAththa em kUththAvO* – he lifted the mountain to protect the cows which were affected by the rain; at that time, he stood in a thribangi \[with three bends\] form; as that form looks very attractive like that of an expert dancer, for AzhwAr, he says “*em kUththAvO*“.
 
 Thus, with the previous pAsuram and this pAsuram, his attractive nature and being the goal is explained; with the next five pAsurams, his being the means will be explained.
 </details>

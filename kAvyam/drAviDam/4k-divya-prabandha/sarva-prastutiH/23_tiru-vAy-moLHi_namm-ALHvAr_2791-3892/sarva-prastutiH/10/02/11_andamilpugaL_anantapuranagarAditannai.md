@@ -216,25 +216,24 @@ With bamboo-like arms, bedecked with jewels nice.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who are experts in this decad will become enjoyable for the residents of thirunAdu (paramapadham)”.
+In the end, AzhwAr says “Those who are experts in this decad will become enjoyable for the residents of thirunAdu (paramapadham)”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -268,53 +267,22 @@ nammAzhwAr, the controller of AzhwArthirunagari, which is surrounded by garden w
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *andham il …* – On the one who is the cause of the universe, who is
-  present with endless qualities in thiruvananthapuram; those who
-  surrender are with endless qualities; the one who accepts the
-  surrender is also with endless qualities. Since he left parampadham,
-  arrived in thiruvananthapuram and is mercifully resting there, there
-  is no end for his qualities/greatness; for the devotees, since they
-  became detached from samsAram and engaged in service in ugandharuLina
-  nilangaL (dhivya dhESams, where he is desirously living), there is no
-  end for their qualities/greatness. Due to accepting service from such
-  AthmA \[from samsAram\], there is no end to emperumAn’s greatness; due
-  to serving emperumAn, there is no end for the greatness of such
-  devotees. Only if emperumAn is glorified only while being in samsAram,
-  AthmA will also be glorified while reaching paramapadham. As the AthmA
-  increases his detachment in this world, he acquires greatness;
-  similarly, as emperumAn increases his detachment in paramapadham, he
-  acquires greatness. For both \[AthmA and emperumAn\], both
-  \[paramapadham and samsAram, respectively\] are difficult to attain.
-- *kondhu alar pozhil kurugUr …* – Mercifully spoken by nammAzhwAr who
-  has AzhwArthirunagari which is in spring season always.
-- *aindhinOdu aindhum vallAr* – Just as making a necklace with gems
-  knowing their nature very well and glorifying the necklace, AzhwAr is
-  enjoying five pAsurams at a time.
-- *aNaivar …* – Reach SrIvaikuNtam and will become the target of the
-  care of the apsaras (celestial damsels) as said in kaushIdhaki
-  upanishath “… *Satham mAlA hasthA:*” (With garlands in their hands,
-  hundred apsaras will welcome the mukthAthmA (liberated soul) who
-  enters paramapadham). There is no difference between what is said in
-  thiruvAimozhi 10.9.8 “*mudiyudai vAnavar muRai muRai edhir koLLa*”
-  (the crowned nithyasUris will welcome the liberated soul) and “*vEy
-  maru thOLiNai aNaivar*“. It is said in thiruvAimozhi 10.9.10
-  “*madhimuga madandhaiyar Endhinar vandhE*” (Ladies with moon like
-  face, with auspicious pots in their hands, came to welcome the
-  liberated soul).
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *andham il …* – On the one who is the cause of the universe, who is present with endless qualities in thiruvananthapuram; those who surrender are with endless qualities; the one who accepts the surrender is also with endless qualities. Since he left parampadham, arrived in thiruvananthapuram and is mercifully resting there, there is no end for his qualities/greatness; for the devotees, since they became detached from samsAram and engaged in service in ugandharuLina nilangaL (dhivya dhESams, where he is desirously living), there is no end for their qualities/greatness. Due to accepting service from such AthmA \[from samsAram\], there is no end to emperumAn’s greatness; due to serving emperumAn, there is no end for the greatness of such devotees. Only if emperumAn is glorified only while being in samsAram, AthmA will also be glorified while reaching paramapadham. As the AthmA increases his detachment in this world, he acquires greatness; similarly, as emperumAn increases his detachment in paramapadham, he acquires greatness. For both \[AthmA and emperumAn\], both \[paramapadham and samsAram, respectively\] are difficult to attain.
+- *kondhu alar pozhil kurugUr …* – Mercifully spoken by nammAzhwAr who has AzhwArthirunagari which is in spring season always.
+- *aindhinOdu aindhum vallAr* – Just as making a necklace with gems knowing their nature very well and glorifying the necklace, AzhwAr is enjoying five pAsurams at a time.
+- *aNaivar …* – Reach SrIvaikuNtam and will become the target of the care of the apsaras (celestial damsels) as said in kaushIdhaki upanishath “… *Satham mAlA hasthA:*” (With garlands in their hands, hundred apsaras will welcome the mukthAthmA (liberated soul) who enters paramapadham). There is no difference between what is said in thiruvAimozhi 10.9.8 “*mudiyudai vAnavar muRai muRai edhir koLLa*” (the crowned nithyasUris will welcome the liberated soul) and “*vEy maru thOLiNai aNaivar*“. It is said in thiruvAimozhi 10.9.10 “*madhimuga madandhaiyar Endhinar vandhE*” (Ladies with moon like face, with auspicious pots in their hands, came to welcome the liberated soul).
 </details>
 </details>
 </details>

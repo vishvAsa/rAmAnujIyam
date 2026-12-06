@@ -183,25 +183,24 @@ The Nāyakī enumerates the deeds of Lord Kṛṣṇa, directed towards the anni
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the eighth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “Should we not have the vision of him in such a manner that the mothers who say [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), who is a great benefactor, as guNahIna (one who is lacking good qualities), should feel ashamed of themselves that we have said such emperumAn to be lacking in good qualities?”.
+In the eighth pAsuram, parAnguSa nAyaki says “Should we not have the vision of him in such a manner that the mothers who say emperumAn, who is a great benefactor, as guNahIna (one who is lacking good qualities), should feel ashamed of themselves that we have said such emperumAn to be lacking in good qualities?”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “When will I attain emperumAn who effortlessly eliminates all hurdles?”.
+Subsequently, parAnguSa nAyaki says “When will I attain emperumAn who effortlessly eliminates all hurdles?”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction. [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) says “He saved himself and thus saves us too; when will we reap the result of having him surviving?”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction. parAnguSa nAyaki says “He saved himself and thus saves us too; when will we reap the result of having him surviving?”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -238,88 +237,33 @@ ennAL kolO – when?
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), the benefactor who enjoyed gOpikAs who are his devotees, has shining white smile and reddish thoNdai fruit like beautiful lips; after having consumed the milk from the demon’s bosom, jumped on the Sakata, knocking down along with the root while going in between the arjuna tree\[s\], tore the mouth of bakAsura and killed kuvalayApIda. Oh friend! when will we attain him to have the mothers feel ashamed?
+emperumAn, the benefactor who enjoyed gOpikAs who are his devotees, has shining white smile and reddish thoNdai fruit like beautiful lips; after having consumed the milk from the demon’s bosom, jumped on the Sakata, knocking down along with the root while going in between the arjuna tree\[s\], tore the mouth of bakAsura and killed kuvalayApIda. Oh friend! when will we attain him to have the mothers feel ashamed?
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *pEy mulai* … – Escaping the danger which came through pUthanA;
-  effortlessly breaking the Sakata (wheel) which rolled towards him,
-  after being possessed by a demon and not giving enough time to avert
-  the danger; while crawling casually, entering through the twin arjuna
-  trees.
-- *mudhal sAyththu* – Not only he escaped from them, he destroyed them
-  along with their roots;  alternative explanation – saying that he
-  uprooted the arjuna trees. One who tore the mouth of bakAsura and who
-  finished kuvalayApIdam.
-- *thU muRuval thoNdai vAyp pirAnai* – Though those inimical entities
-  where very strong, they were not a real match for his chivalry and
-  hence he stood there smiling. One who is having pure white teeth and
-  thoNdai fruit like reddish lips. The benefactor who has white
-  \[bright\] smile and reddish lips. Why is [parAnguSa
-  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) listing his
-  favours if she sets out to engage in madal to destroy him \[his
-  reputation\]? This is how she plans to destroy \[this is the maximum
-  she can do\] – she is trying frighten him and make him appear and is
-  not really focussed on destroying him \[his reputation\].
-- *pirAnai* – She considers that
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) did
-  all of those favours for herself. In thamizh culture, there is a
-  particular \[romantic\] tradition, that is “*pUththaru puNarchchi,
-  punal tharu puNarchchi, kaLiRu tharu puNarchchi*” (union of man and
-  woman facilitated by the man presenting the flower she desires, union
-  of man and woman facilitated by the man saving the woman from drowning
-  in the river, union of man and woman facilitated by the man saving her
-  from an enraged elephant). *pUththaru puNarchchi* – As the woman goes
-  to the garden to pluck some flowers, the flowers are out of her reach
-  in a tall branch. The man, ignoring his safety, climbs up the tree and
-  gets her the flowers she desired. Being amazed by his commitment, she
-  gives herself to him. *punal tharu puNarchchi* – As the woman goes
-  into a newly flooded river to bathe and as she plays in the water, she
-  starts drowning. The man, saves from from drowning and the woman gives
-  herself to him. *kaLiRu tharu puNarchchi* – As the woman plays in the
-  street, and gets caught by an \[enraged\] elephant, the man saves her
-  and the woman gives herself to him. This tradition is explained by
-  thamizh scholars; \[in this pAsuram\] it is explaining that he did all
-  of these to protect \[attract\] her and she too obliged and gave
-  herself to him; alternative explanation – this is [parAnguSa
-  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s greatness.
-  She offers herself exclusively to him for helping her. There (in the
-  different types of unions), different woman will become captivated for
-  different man \[for different favours\] – here, since
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) did
-  all the activities, she cannot refuse to become his.
-- *en nAL kolO yAm uRuginRadhu thOzhi* – He made us survive; now when
-  will we attain him?
-- *thOzhi* – The friend is as described in SrI rAmAyaNam sundhara kANdam
-  37.5 “*SOkasyAsya kadhA pAram rAghavaOdhigamishyathi*” (When will SrI
-  rAma cross over to the end of this sorrow?).
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *pEy mulai* … – Escaping the danger which came through pUthanA; effortlessly breaking the Sakata (wheel) which rolled towards him, after being possessed by a demon and not giving enough time to avert the danger; while crawling casually, entering through the twin arjuna trees.
+- *mudhal sAyththu* – Not only he escaped from them, he destroyed them along with their roots;  alternative explanation – saying that he uprooted the arjuna trees. One who tore the mouth of bakAsura and who finished kuvalayApIdam.
+- *thU muRuval thoNdai vAyp pirAnai* – Though those inimical entities where very strong, they were not a real match for his chivalry and hence he stood there smiling. One who is having pure white teeth and thoNdai fruit like reddish lips. The benefactor who has white \[bright\] smile and reddish lips. Why is parAnguSa nAyaki listing his favours if she sets out to engage in madal to destroy him \[his reputation\]? This is how she plans to destroy \[this is the maximum she can do\] – she is trying frighten him and make him appear and is not really focussed on destroying him \[his reputation\].
+- *pirAnai* – She considers that emperumAn did all of those favours for herself. In thamizh culture, there is a particular \[romantic\] tradition, that is “*pUththaru puNarchchi, punal tharu puNarchchi, kaLiRu tharu puNarchchi*” (union of man and woman facilitated by the man presenting the flower she desires, union of man and woman facilitated by the man saving the woman from drowning in the river, union of man and woman facilitated by the man saving her from an enraged elephant). *pUththaru puNarchchi* – As the woman goes to the garden to pluck some flowers, the flowers are out of her reach in a tall branch. The man, ignoring his safety, climbs up the tree and gets her the flowers she desired. Being amazed by his commitment, she gives herself to him. *punal tharu puNarchchi* – As the woman goes into a newly flooded river to bathe and as she plays in the water, she starts drowning. The man, saves from from drowning and the woman gives herself to him. *kaLiRu tharu puNarchchi* – As the woman plays in the street, and gets caught by an \[enraged\] elephant, the man saves her and the woman gives herself to him. This tradition is explained by thamizh scholars; \[in this pAsuram\] it is explaining that he did all of these to protect \[attract\] her and she too obliged and gave herself to him; alternative explanation – this is parAnguSa nAyaki‘s greatness. She offers herself exclusively to him for helping her. There (in the different types of unions), different woman will become captivated for different man \[for different favours\] – here, since emperumAn did all the activities, she cannot refuse to become his.
+- *en nAL kolO yAm uRuginRadhu thOzhi* – He made us survive; now when will we attain him?
+- *thOzhi* – The friend is as described in SrI rAmAyaNam sundhara kANdam 37.5 “*SOkasyAsya kadhA pAram rAghavaOdhigamishyathi*” (When will SrI rAma cross over to the end of this sorrow?).
 
 Now we are not desiring to get in touch with him for our own sake, but
 
-- *annaiyar nANavE* – Right in front of the mothers who blame both of us
-  as in “After being separated, she is not being patient for him to come
-  on his own, and he too delayed his arrival”; they should be ashamed
-  and put their heads down seeing
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) feeling
-  shameful thinking “I have delayed so much that she even set out to
-  engage in madal” as said in SrI rAmAyaNam AraNya kANdam 10.9
-  “*hrIrEshAhi mamAthulA*” (I am feeling immensely ashamed) and they
-  should say “How could we have blamed such emperumAn?”.
+- *annaiyar nANavE* – Right in front of the mothers who blame both of us as in “After being separated, she is not being patient for him to come on his own, and he too delayed his arrival”; they should be ashamed and put their heads down seeing emperumAn feeling shameful thinking “I have delayed so much that she even set out to engage in madal” as said in SrI rAmAyaNam AraNya kANdam 10.9 “*hrIrEshAhi mamAthulA*” (I am feeling immensely ashamed) and they should say “How could we have blamed such emperumAn?”.
 </details>
 </details>
 </details>

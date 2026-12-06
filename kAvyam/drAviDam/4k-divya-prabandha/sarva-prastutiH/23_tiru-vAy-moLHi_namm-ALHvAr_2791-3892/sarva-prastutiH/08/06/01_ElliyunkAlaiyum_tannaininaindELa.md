@@ -171,25 +171,24 @@ And making us meditate on Him always [day and night].
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the first pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “[sarvESvara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) (lord of all) is the one who would mercifully eliminate my sufferings; his abode is thirukkadiththAnam”.
+In the first pAsuram, AzhwAr says “sarvESvara (lord of all) is the one who would mercifully eliminate my sufferings; his abode is thirukkadiththAnam”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-In the first pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “The abode of sarvaSEshi (lord of all) who has come to do unsurpassed favours, is thirukkadiththAnam”.
+In the first pAsuram, AzhwAr says “The abode of sarvaSEshi (lord of all) who has come to do unsurpassed favours, is thirukkadiththAnam”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -211,7 +210,7 @@ thandhu – granting
 aruL – mercy  
 seyvAn – bestow
 
-(as [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) desired in “*dhAmath thaN thuzhAyk kadi sEr kaNNip perumAn*“)  
+(as AzhwAr desired in “*dhAmath thaN thuzhAyk kadi sEr kaNNip perumAn*“)  
 alli – having flowers  
 am – attractive  
 thaNNam – cool  
@@ -219,7 +218,7 @@ thuzhAy – being decorated with thiruththuzhAy (thuLasi) garland
 mudi – having divine crown  
 appan – lord, the benefactor’s  
 Ur – (distinguished) abode  
-selvargaL – bhAgavathas (who have the wealth of kainkaryam to [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/))  
+selvargaL – bhAgavathas (who have the wealth of kainkaryam to bhagavAn)  
 vAzhum – (due to continuous experience, joyfully) living  
 thirukkadiththAnam – thirukkadiththAnam.
 </details>
@@ -231,58 +230,25 @@ emperumAn exclusively grants us his unconditional mercies to uplift me by making
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *elliyum kAlaiyum* – To be uplifted always thinking without any
-  distinction between night and day about emperumAn, who is the
-  benefactor.
-- *nalla aruLgaL* – The mercy which was granted by emperumAn for his own
-  sake, without seeing my faults and his omniscience.
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is not just
-  thinking that emperumAn is granting this mercy to eliminate the
-  suffering he went through in the previous decad “*mAyakkUththA”*.
-- *namakkE thandhu aruL seyvAn* – AzhwAr thinks that even nithyasUris
-  have not received such benediction from emperumAn as said in
-  [thiruvAimozhi
-  7.10.5](https://divyaprabandham.koyil.org/index.php/2018/11/thiruvaimozhi-7-10-5-malaradip-podhugal/)
-  “*palar adiyAr munbaruLiya*” (granting his grace in the presence of
-  many servitors).
-- *alli am thaNNam thuzhAy mudi* – emperumAn manifested the form which
-  was desired by
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) in the
-  previous decad as in thiruvAimozhi 8.5.3 “*moy pUndhAmath thaN
-  thuzhAy* *kadi sEr kaNNip perumAnE!*” (Oh
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  is greatest of all, being the lord with the divine crown which is well
-  fitting your head, who is wearing distinguished, dense, attractive,
-  radiant, cool, very fragrant thiruththuzhAy garland!).
-- *Ur* – Since such benefactor is residing there,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
-  that thirukkadiththAnam is the ultimate destination for us.
-- *selvargaL vAzhum* – Those who constantly enjoy
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  unlike [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who
-  had “mAyakkUththA” (suffering in separation) and “*elliyum kAlaiyum*”
-  (joy in union); as said in SrI rAmAyaNam bAla kANdam 18.28 “*lakshmaNO
-  lakshmI sampanna:*” (lakshmaNa who is endowed with wealth of
-  kainkaryam), these are the ones who have the wealth of kainkaryam.
-- *elliyum …* – this is the abode of appan (benefactor);
-  thirukkadiththAnam is the abode of those who have the wealth of
-  kainkaryam; the benefactor who is wearing a crown decorated with cool,
-  attractive thuLasi, will grant us distinguished mercies and shower his
-  grace upon us.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *elliyum kAlaiyum* – To be uplifted always thinking without any distinction between night and day about emperumAn, who is the benefactor.
+- *nalla aruLgaL* – The mercy which was granted by emperumAn for his own sake, without seeing my faults and his omniscience. AzhwAr is not just thinking that emperumAn is granting this mercy to eliminate the suffering he went through in the previous decad “*mAyakkUththA”*.
+- *namakkE thandhu aruL seyvAn* – AzhwAr thinks that even nithyasUris have not received such benediction from emperumAn as said in thiruvAimozhi 7.10.5 “*palar adiyAr munbaruLiya*” (granting his grace in the presence of many servitors).
+- *alli am thaNNam thuzhAy mudi* – emperumAn manifested the form which was desired by AzhwAr in the previous decad as in thiruvAimozhi 8.5.3 “*moy pUndhAmath thaN thuzhAy* *kadi sEr kaNNip perumAnE!*” (Oh emperumAn who is greatest of all, being the lord with the divine crown which is well fitting your head, who is wearing distinguished, dense, attractive, radiant, cool, very fragrant thiruththuzhAy garland!).
+- *Ur* – Since such benefactor is residing there, AzhwAr is saying that thirukkadiththAnam is the ultimate destination for us.
+- *selvargaL vAzhum* – Those who constantly enjoy bhagavAn unlike AzhwAr who had “mAyakkUththA” (suffering in separation) and “*elliyum kAlaiyum*” (joy in union); as said in SrI rAmAyaNam bAla kANdam 18.28 “*lakshmaNO lakshmI sampanna:*” (lakshmaNa who is endowed with wealth of kainkaryam), these are the ones who have the wealth of kainkaryam.
+- *elliyum …* – this is the abode of appan (benefactor); thirukkadiththAnam is the abode of those who have the wealth of kainkaryam; the benefactor who is wearing a crown decorated with cool, attractive thuLasi, will grant us distinguished mercies and shower his grace upon us.
 </details>
 </details>
 </details>

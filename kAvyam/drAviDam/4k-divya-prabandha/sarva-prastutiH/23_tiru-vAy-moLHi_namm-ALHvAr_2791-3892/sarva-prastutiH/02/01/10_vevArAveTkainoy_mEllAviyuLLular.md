@@ -257,25 +257,24 @@ svAmi deshikan has captures the guNa sung in this pAsuram as 'Avarjanam' (Avarja
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the tenth pAsuram – On seeing [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who united with her to remove her fatigue, [parAnkusa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) prays to him “You should never leave me”.
+In the tenth pAsuram – On seeing emperumAn who united with her to remove her fatigue, parAnkusa nAyaki prays to him “You should never leave me”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is sarvakAraNabhUthan (the cause of all) arrives there on seeing [parAnkusa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s suffering and parAnkusa nAyaki prays to him “you should never leave me”.
+Subsequently, emperumAn who is sarvakAraNabhUthan (the cause of all) arrives there on seeing parAnkusa nAyaki‘s suffering and parAnkusa nAyaki prays to him “you should never leave me”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -283,7 +282,7 @@ See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
 vEvArA – not satisfied with torturing  
 nOy – disease (love-sickness)  
 mel – weak (due to separation)  
-Avi – [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)  
+Avi – AthmA  
 uL – like dried leaf  
 ularththa – to dry it completely  
 irAp pagal – night and day  
@@ -307,96 +306,37 @@ chOrEl – never leave us
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-Oh [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who tore the mouth of kEsi (horse), who crawled in between the twin trees and measured the earth, who is the cause of all! My already tender/meek [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) has further fully dried up by being tortured by love-sickness and you made me fully subservient to you by showing your qualities! Now onwards, please don’t fail \[leave\] me ever. In this, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) contemplates how [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) eliminated the obstacles and sustained him.
+Oh emperumAn who tore the mouth of kEsi (horse), who crawled in between the twin trees and measured the earth, who is the cause of all! My already tender/meek AthmA has further fully dried up by being tortured by love-sickness and you made me fully subservient to you by showing your qualities! Now onwards, please don’t fail \[leave\] me ever. In this, AzhwAr contemplates how emperumAn eliminated the obstacles and sustained him.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *vEvArA vEtkai nOy* – If it started torturing, it will not stop with
-  just torturing once. Unlike other diseases (of the body), this
-  love-disease (of love-sickness of separation from
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/))
-  is never ending \[since this affects the
-  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  which is eternal\].
-- *mellAvi* – Like her tender body,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s self too
-  is very tender in nature.
-- *uL ularththa* – As said in srI rAmAyaNam ayOdhyA kANdam 85.17 “…
-  *gUdOgniriva pAdhapam*” (like drying of the leaves in a tree by the
-  fire inside the tree-hole), it tortures from inside
-  ([AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/))
-  to outside (body).
-  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  is said to be adhAhyam (incombustible – unable to be burnt – [srI
-  bhagavath gIthA](http://githa.koyil.org/) 2.24), yet it cannot be
-  burnt only by material fire \[the anguish of separation from
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  will hurt the
-  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)\].
-  As said in srI rAmAyaNam sundhara kANdam 35.44 “… *mahathA jvalathA
-  nithyamagninEvAgni parvatha:*” \[Oh revered sIthA! Having not seen
-  you, [srI rAma](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  is in anguish like a huge/burning mountain of fire\].
-- *OvAdhu irAp pagal* – Just like the eternal disease, the night and day
-  also seem to be so long.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *vEvArA vEtkai nOy* – If it started torturing, it will not stop with just torturing once. Unlike other diseases (of the body), this love-disease (of love-sickness of separation from bhagavAn) is never ending \[since this affects the AthmA which is eternal\].
+- *mellAvi* – Like her tender body, AzhwAr‘s self too is very tender in nature.
+- *uL ularththa* – As said in srI rAmAyaNam ayOdhyA kANdam 85.17 “… *gUdOgniriva pAdhapam*” (like drying of the leaves in a tree by the fire inside the tree-hole), it tortures from inside (AthmA) to outside (body). AthmA is said to be adhAhyam (incombustible – unable to be burnt – srI bhagavath gIthA 2.24), yet it cannot be burnt only by material fire \[the anguish of separation from emperumAn will hurt the AthmA\]. As said in srI rAmAyaNam sundhara kANdam 35.44 “… *mahathA jvalathA nithyamagninEvAgni parvatha:*” \[Oh revered sIthA! Having not seen you, srI rAma is in anguish like a huge/burning mountain of fire\].
+- *OvAdhu irAp pagal* – Just like the eternal disease, the night and day also seem to be so long.
 - *un pAlE vIzhthu ozhindhAy* – two explanations:
   - You captivated me towards you from whom no one can return.
-  - You captivated me towards you and yet you are staying far away
-    without being friendly.
+  - You captivated me towards you and yet you are staying far away without being friendly.
 - *mAvAy …* – two explanations:
-  - \[Focus on mUvA – being still energetic, looking to help\] Having
-    casually torn kEsi’s mouth, having entered in between the
-    twin-trees, having recovered the land by conquering \[measuring\]
-    over that land that was grabbed by mahAbali – after having done so
-    much favours, feeling that you have not done enough, you are looking
-    forward to help everyone.
-  - \[Focus on mudhalvA – cause\] Having done all of these, as if you
-    have not done anything, you performed creation etc., of the universe
-    etc.
+  - \[Focus on mUvA – being still energetic, looking to help\] Having casually torn kEsi’s mouth, having entered in between the twin-trees, having recovered the land by conquering \[measuring\] over that land that was grabbed by mahAbali – after having done so much favours, feeling that you have not done enough, you are looking forward to help everyone.
+  - \[Focus on mudhalvA – cause\] Having done all of these, as if you have not done anything, you performed creation etc., of the universe etc.
 - *ini emmai chOrElE* – two explanations:
-  - [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) requesting
-    [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-    to arrive at him just by eliminating the obstacles like he
-    eliminated kEsi et al.
-  - [parAnkusa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)
-    faithfully requesting
-    [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
-    seeing the great dangers she is facing in not uniting with him.
-- *ini* – Even if the past is gone, at least in future she wants to be
-  united with
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/). It
-  is also explained that –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is feeling
-  for the time lost with emperumAn until now. srI rAmAyaNam yudhdha
-  kANdam 5.5 is quoted here: “*na mE dhukkam priyA dhUrE*” – I am not
-  grieving for my dear (sIthA) being far away; if I took up a journey, I
-  can easily reach her; “*na mE dhukkam hruthEthi vA*” – I am not
-  grieving that this separation was caused by a rAkshasa, by cutting off
-  his head, that grief will be eliminated; “*EthadhEvAnusOchAmi*”  –
-  this is my only grief; “*vayOsyA hyathivarththathE*” – \[that is,\] I
-  can never bring back the lost time. So,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s state of
-  separation from
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
-  like [srI
-  rAma](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  separation from [sIthA
-  pirAtti](http://acharyas.koyil.org/index.php/sri-mahalakshmi/).
+  - AzhwAr requesting emperumAn to arrive at him just by eliminating the obstacles like he eliminated kEsi et al.
+  - parAnkusa nAyaki faithfully requesting emperumAn, seeing the great dangers she is facing in not uniting with him.
+- *ini* – Even if the past is gone, at least in future she wants to be united with emperumAn. It is also explained that – AzhwAr is feeling for the time lost with emperumAn until now. srI rAmAyaNam yudhdha kANdam 5.5 is quoted here: “*na mE dhukkam priyA dhUrE*” – I am not grieving for my dear (sIthA) being far away; if I took up a journey, I can easily reach her; “*na mE dhukkam hruthEthi vA*” – I am not grieving that this separation was caused by a rAkshasa, by cutting off his head, that grief will be eliminated; “*EthadhEvAnusOchAmi*”  – this is my only grief; “*vayOsyA hyathivarththathE*” – \[that is,\] I can never bring back the lost time. So, AzhwAr‘s state of separation from emperumAn is like srI rAma‘s separation from sIthA pirAtti.
 </details>
 </details>
 </details>

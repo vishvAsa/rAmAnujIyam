@@ -216,52 +216,51 @@ Well, this is the interpretation, current from the days of Śrī Parāśara Bha�
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the ninth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) becomes pleased saying “You mercifully entered into me and stayed firmly and removed my sufferings which were highlighted in *AdiyAdi*, made me devoted to you and took charge of my senses fully”. It is also explained as AzhwAr becoming pleased saying “After I enjoyed you with devotion, you eliminated my hurdles, bestowing on me unsurpassed joy by placing yourself in me”.
+In the ninth pAsuram – AzhwAr becomes pleased saying “You mercifully entered into me and stayed firmly and removed my sufferings which were highlighted in *AdiyAdi*, made me devoted to you and took charge of my senses fully”. It is also explained as AzhwAr becoming pleased saying “After I enjoyed you with devotion, you eliminated my hurdles, bestowing on me unsurpassed joy by placing yourself in me”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
 \[Translator’s note: In all the four lines of this pAsuram, there is a short syllable immediately after the long syllable (for example, sireeidharan, vereei alamandhu etc). The purpose of this is to pronounce these syllables for a short moment longer than the regular time. We have used ‘ee’ to denote the longer syllable instead of the usual connotation of ‘I’ so that thee reader does not confuse with the alphabet ‘l’ (el)\].
 
-sireeidharan – one who is [Sriya:pathi](http://acharyas.koyil.org/index.php/sriman-narayanan/) (husband of [SrI mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/))  
+sireeidharan – one who is Sriya:pathi (husband of SrI mahAlakshmi)  
 seyya – fresh (due to the joy acquired after uniting with her)  
 thAmarai – like a lotus flower  
 kaNNan – one who has eyes  
 enRu enRu – saying so
 
-(as said in [thiruvAimozhi 2.4.5](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-4-5-ival-irap-pagal/) “*ivaL irAp pagal vAy vereei*“),  
+(as said in thiruvAimozhi 2.4.5 “*ivaL irAp pagal vAy vereei*“),  
 irAp pagal – night and day  
 vAy vereei – repeatedly saying/blabbering  
-alamandhu – (as said in [thiruvAimozhi 2.4.1](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-4-1-adi-adi/) “*engum nAdi nAdi*“) looking blank and confused  
-kaNgaL nIr malgi – (as said in [thiruvAimozhi 2.4.5](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-4-5-ival-irap-pagal/) “*kuvaLai oN kaNNa nIr koNdAL*” and [thiruvAimozhi 2.4.10](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-4-10-ezhai-pedhai/) “*kEzhil oN kaNNa nIr koNdAL*“) shedding tears  
-vevvuyirththu uyirththu – (as said in [thiruvAimozhi 2.4.4](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-4-4-ilangai-serravane/) “*uLLam malanga vevvuyirkkum*” and [thiruvAimozhi 2.4.8](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-4-8-vanjane-ennum/) “*nenjam vEva nedithuyirkkum*“) breathing hot and long, continuously  
-mareeiya – suffered (as in [thiruvAimozhi 2.4](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-4-adiyadi/) “*AdiyAdi*“)  
+alamandhu – (as said in thiruvAimozhi 2.4.1 “*engum nAdi nAdi*“) looking blank and confused  
+kaNgaL nIr malgi – (as said in thiruvAimozhi 2.4.5 “*kuvaLai oN kaNNa nIr koNdAL*” and thiruvAimozhi 2.4.10 “*kEzhil oN kaNNa nIr koNdAL*“) shedding tears  
+vevvuyirththu uyirththu – (as said in thiruvAimozhi 2.4.4 “*uLLam malanga vevvuyirkkum*” and thiruvAimozhi 2.4.8 “*nenjam vEva nedithuyirkkum*“) breathing hot and long, continuously  
+mareeiya – suffered (as in thiruvAimozhi 2.4 “*AdiyAdi*“)  
 thIvinai – vices  
 mALa – to eradicate  
-inbam vaLara – to increase the joy (starting from [thiruvAimozhi 2.5](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-5-andhamaththanbu/) “*andhAmaththanbu*“)  
+inbam vaLara – to increase the joy (starting from thiruvAimozhi 2.5 “*andhAmaththanbu*“)  
 vaigal vaigal – always  
 en irudIkESanE – since you are the controller of my senses  
 en uL – in my heart (which is submissive towards you)  
 unnai – you (who are the controller, enjoyer)  
-ireei – (as said in [thiruvAimozhi 2.6.2](https://divyaprabandham.koyil.org/index.php/2016/04/thiruvaimozhi-2-6-2-sikkenach-chiridhoridamum/) “*pakka nOkkaRiyAn*“) keeping  
+ireei – (as said in thiruvAimozhi 2.6.2 “*pakka nOkkaRiyAn*“) keeping  
 vaiththanai – placed
 </details>
 
@@ -272,67 +271,27 @@ You made me repeatedly say “SrIdhara” and “*seyya thAmaraik kaNNan*” (on
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
 - *sireeidharan* – one who has periya pirAttiyAr in his chest.
-- *seyya thAmaraik kaNNan* – Like crops which look fresh when watered,
-  having cool beautiful eyes due to her presence in his chest. This is
-  explained in vishNu dharamam – mangalyasthavam “… *vakshasthalEna
-  Sriyamudhvahan vibhu: \| visthAri padhmOthpala pathralOchana: …*” (one
-  who is having SrI mahAlakshmi in his chest, who is sarvESvara and
-  whose divine eyes resemble lotus leaf or waterlily flower).
+- *seyya thAmaraik kaNNan* – Like crops which look fresh when watered, having cool beautiful eyes due to her presence in his chest. This is explained in vishNu dharamam – mangalyasthavam “… *vakshasthalEna Sriyamudhvahan vibhu: \| visthAri padhmOthpala pathralOchana: …*” (one who is having SrI mahAlakshmi in his chest, who is sarvESvara and whose divine eyes resemble lotus leaf or waterlily flower).
 - *enRu enRu* – saying thus
-- *irAp pagal* … – Previous AchAryas explained this as “Since he is
-  overwhelmed with devotion, this is how his activities would be
-  \[constantly crying, longing for
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  etc\]”. But,
-  [bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/)
-  explained it as “upto ‘*mareeiya thIvinai mALa*‘ as the state of
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) which was
-  elaborated in
-  ‘[*AdiyAdi*](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-4-adiyadi/)‘
-  decad and ‘*inbam vaLara*‘ explains the loving devotion which
-  flourished in AzhwAr starting from
-  ‘[*andhAmaththanbu*](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-5-andhamaththanbu/)‘
-  decad up to ‘[*kESavan
-  thamar*](https://divyaprabandham.koyil.org/index.php/2016/04/thiruvaimozhi-2-7-kesavan-thamar/)‘
-  decad”. “*irAp pagal vAy vereei*” indicates [thiruvAimozhi
-  2.4.5](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-4-5-ival-irap-pagal/)
-  “*ivaL irAp pagal vAy vereei*“. “*alamandhu*” indicates [thiruvAimozhi
-  2.4.1](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-4-1-adi-adi/)
-  “*engum nAdi nAdi*“. “*kaNgaL nIr malgi*” indicates [thiruvAimozhi
-  2.4.5](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-4-5-ival-irap-pagal/)
-  “*thana kuvaLai oN kaNNa nIr koNdAL*“. “*vevvuyirththuyirththu*”
-  indicates [thiruvAimozhi
-  2.4.4](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-4-4-ilangai-serravane/)
-  “*uLLam malanga vevvuyirkkum*“.
-- *mareeiya thIvinai mALa* – His suffering in “*AdiyAdi*” was like the
-  suffering of gajEndhrAzhwAn (elephant) due to the crocodile. To
-  eradicate such well established sufferings.
-- *inbam vaLara* – the joyful love which started from
-  “*andhAmaththanbu*“.
+- *irAp pagal* … – Previous AchAryas explained this as “Since he is overwhelmed with devotion, this is how his activities would be \[constantly crying, longing for bhagavAn etc\]”. But, bhattar explained it as “upto ‘*mareeiya thIvinai mALa*‘ as the state of AzhwAr which was elaborated in ‘*AdiyAdi*‘ decad and ‘*inbam vaLara*‘ explains the loving devotion which flourished in AzhwAr starting from ‘*andhAmaththanbu*‘ decad up to ‘*kESavan thamar*‘ decad”. “*irAp pagal vAy vereei*” indicates thiruvAimozhi 2.4.5 “*ivaL irAp pagal vAy vereei*“. “*alamandhu*” indicates thiruvAimozhi 2.4.1 “*engum nAdi nAdi*“. “*kaNgaL nIr malgi*” indicates thiruvAimozhi 2.4.5 “*thana kuvaLai oN kaNNa nIr koNdAL*“. “*vevvuyirththuyirththu*” indicates thiruvAimozhi 2.4.4 “*uLLam malanga vevvuyirkkum*“.
+- *mareeiya thIvinai mALa* – His suffering in “*AdiyAdi*” was like the suffering of gajEndhrAzhwAn (elephant) due to the crocodile. To eradicate such well established sufferings.
+- *inbam vaLara* – the joyful love which started from “*andhAmaththanbu*“.
 - vaigal vaigal – every moment that has passed
 - *unnai en uL irIi vaiththanai* – you placed yourself within me.
-- *en irudIkESanE* – Those senses which were mine and did harm to me by
-  opposing me, gave up their arms (surrendered to you). Would the ones
-  (senses) which have seen parama SEshi (ultimate master –
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/))
-  stop at dhvAra SEshi (local master –
-  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/))?
-  \[No – they will become subservient to bhagavAn.\]
+- *en irudIkESanE* – Those senses which were mine and did harm to me by opposing me, gave up their arms (surrendered to you). Would the ones (senses) which have seen parama SEshi (ultimate master – bhagavAn) stop at dhvAra SEshi (local master – jIvAthmA)? \[No – they will become subservient to bhagavAn.\]
 </details>
 </details>
 </details>

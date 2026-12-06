@@ -170,25 +170,24 @@ There are some, enjoying the luxuries of life in big cities with extra amenities
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the third pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “There is no means \[for being uplifted\] other than the auspicious qualities of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who descended to thiruvinNNagar”.
+In the third pAsuram, AzhwAr says “There is no means \[for being uplifted\] other than the auspicious qualities of emperumAn who descended to thiruvinNNagar”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -230,58 +229,30 @@ illai – not there
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-sarvESvaran who is being \[having forms as\] city which has many knowledgeable persons and countryside which has many ordinary persons, knowledge and foolishness, matchless, expansive radiance and darkness, earth and sky, is residing well in thiruviNNagar which is surrounded by mansions having peaks; for everyone, there is no other fortune which leads to uplifting, than such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s radiant, glorious qualities.
+sarvESvaran who is being \[having forms as\] city which has many knowledgeable persons and countryside which has many ordinary persons, knowledge and foolishness, matchless, expansive radiance and darkness, earth and sky, is residing well in thiruviNNagar which is surrounded by mansions having peaks; for everyone, there is no other fortune which leads to uplifting, than such emperumAn‘s radiant, glorious qualities.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *nagaramum nAdugaLum* – City people who are engaged in enjoyment and
-  countryside people who work hard to earn their livelihood.
-  Alternatively – this could imply limited (urban) and unlimited (rural)
-  aspects.
-- gyAnamum mUdamumAy – Knowledge which facilitates true understanding of
-  objects, and ignorance which leads to misunderstanding the objects.
-- *nigaril sUzh sudarAy iruLAy* – Being the all-pervading radiance which
-  is incomparable and the darkness which is the opposite to that.
-- *nilanAy visumbAy* – Earth which has \[a beautiful\] form and sky
-  which is formless. Also explained as earth which is hard and sky which
-  is light.
-- *sigaram …* – The benefactor who is residing perfectly in
-  thiruviNNagar which is surrounded with mansions which are having
-  terraces which resemble mountain peaks.
-- *pugar koL kIrththi allAl illai* – His glories are diminished in
-  paramapadham; \[that is because\] there is no one lesser than him
-  there; everyone is equal to him in paramapadham as said in [SrI
-  bhagavath gIthA 14.2](http://githa.koyil.org/index.php/14-2/) “*mama
-  sAdharmyam AgathA:*” (having attained equanimity with me), muNdaka
-  upanishath “*paramam sAmyam upaithi*” (Attaining complete equanimity)
-  and periya thirumozhi 11.3.5 “*thammaiyE okka aruL seyvar*” (He will
-  bless his devotees to become equal to him). Wouldn’t one’s glories
-  shine only when helping inferior persons?
-- *yAvarkkum puNNiyamE* – Other than his glories, there is no means for
-  the uplifting of everyone. Whatever one seeks for one’s own uplifting
-  will only be a hurdle in reality; in “minnidai madavAr”, as he was
-  coming, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) said
-  “don’t come” and was going to be finished; the means sought by
-  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  is a hurdle for himself; the means shown by
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  will bind emperumAn himself \[for uplifting; this is the firm nature
-  of the upAyam \[means\].
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nagaramum nAdugaLum* – City people who are engaged in enjoyment and countryside people who work hard to earn their livelihood. Alternatively – this could imply limited (urban) and unlimited (rural) aspects.
+- gyAnamum mUdamumAy – Knowledge which facilitates true understanding of objects, and ignorance which leads to misunderstanding the objects.
+- *nigaril sUzh sudarAy iruLAy* – Being the all-pervading radiance which is incomparable and the darkness which is the opposite to that.
+- *nilanAy visumbAy* – Earth which has \[a beautiful\] form and sky which is formless. Also explained as earth which is hard and sky which is light.
+- *sigaram …* – The benefactor who is residing perfectly in thiruviNNagar which is surrounded with mansions which are having terraces which resemble mountain peaks.
+- *pugar koL kIrththi allAl illai* – His glories are diminished in paramapadham; \[that is because\] there is no one lesser than him there; everyone is equal to him in paramapadham as said in SrI bhagavath gIthA 14.2 “*mama sAdharmyam AgathA:*” (having attained equanimity with me), muNdaka upanishath “*paramam sAmyam upaithi*” (Attaining complete equanimity) and periya thirumozhi 11.3.5 “*thammaiyE okka aruL seyvar*” (He will bless his devotees to become equal to him). Wouldn’t one’s glories shine only when helping inferior persons?
+- *yAvarkkum puNNiyamE* – Other than his glories, there is no means for the uplifting of everyone. Whatever one seeks for one’s own uplifting will only be a hurdle in reality; in “minnidai madavAr”, as he was coming, AzhwAr said “don’t come” and was going to be finished; the means sought by AthmA is a hurdle for himself; the means shown by emperumAn will bind emperumAn himself \[for uplifting; this is the firm nature of the upAyam \[means\].
 </details>
 </details>
 </details>

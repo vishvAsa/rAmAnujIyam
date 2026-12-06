@@ -282,25 +282,24 @@ svAmi DeSikan captures the bhagavad guNam that supports the 'sevanam svAdu' guNa
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In tenth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Even if I enjoy the communion of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) with me forever, I will not be satisfied”.
+In tenth pAsuram – AzhwAr says “Even if I enjoy the communion of emperumAn with me forever, I will not be satisfied”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that since enjoying such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) forever will not give full satisfaction, he cannot leave him.
+Subsequently, AzhwAr says that since enjoying such emperumAn forever will not give full satisfaction, he cannot leave him.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -330,67 +329,24 @@ For those who leave him, he will leave them too; For those who pursue him, he wi
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *agalil agalum* – As seen in srI rAmAyaNam yudhdha kANdam 18.34
-  “*Anayainam harisrEshta dhaththamasyAbhayam mayA \| vibhIshaNO vA
-  sugrIva yadhi vA rAvaNassvayam \|\|*” (Oh sugrIva, the best among
-  monkeys! I give protection to vibhishaNa (who gave up his relatives); 
-  Whether it is vibhIshaNa or even rAvaNa, bring him in front of me) –
-  when the
-  [AthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)s
-  leave
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), he
-  would feel sorry for them and leave them too with teary eyes. As said
-  in srI rAmAyaNam 36.11 “*dhvidhA bhajyEyamapyEvam na namEyam*” (even I
-  am cut into two pieces, I will not worship him) – for those who say
-  that to
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
-  without any choice, he will destroy them too.
-- *aNugil aNugum* – As seen in srI rAmAyaNam yudhdha kANdam 19.6
-  “*AkyAhi mama thathvEna rAkshaAnAm balAbalam*” (srI rAma requested
-  vibishaNa to explain the strengths and weaknesses of rAkshasa army),
-  only when one takes a few steps towards
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), he
-  starts discussing even most confidential matters with him. Here, srI
-  rAma considered vibhIshaNa as a descendant of ikshvAku vamsam instead
-  of a rAkshasa (just for him turning towards
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)).
-  In this decad, the [first
-  pAsuram](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-7-1-piravith-thuyar/)
-  explains the meaning of “*agalil agalum*” and the [second
-  pAsuram](https://divyaprabandham.koyil.org/index.php/2015/09/thiruvaimozhi-1-7-2-vaippam-maruntham/)
-  explains the meaning of “*aNugil aNugum*“.
-- *pugalum ariyan* – When both arjuna and dhuryOdhana approached him
-  (before the battle), he gave himself to arjuna and pangaLam (heap of
-  chaff which remains after beating paddy – worthless aspects – his
-  army) to dhuryOdhana. So, for those who don’t enjoy him, he would be
-  difficult to acquire.
-- *poruvallan* – When devotees approach him, there are no obstacles. As
-  seen in mahAbhAratham udhyOga parvam 49 “*yathra krushNau cha krushNA
-  cha sathyabhAmA cha bhAminI …*” (where krishNa, arjuna, dhraupathi and
-  the beautiful sathyabhAmA are (intimately) present, where even
-  abhimanyu or nakula/sahAdhEva have not even gone – sanjaya (after
-  seeing it) says to dhrudhrAshtra), kaNNan
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  showed that divine vision (without any obstacles) to sanjaya (who is a
-  pure-hearted devotee) which cannot be seen by one’s own sons.
-- *emmAn* – by showing these qualities, he transformed me to be totally
-  existing for him only.
-- *nigaril avan pugazh pAdi iLaippilam* – I have no reason to take a
-  break from glorifying his incomparable auspicious qualities.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *agalil agalum* – As seen in srI rAmAyaNam yudhdha kANdam 18.34 “*Anayainam harisrEshta dhaththamasyAbhayam mayA \| vibhIshaNO vA sugrIva yadhi vA rAvaNassvayam \|\|*” (Oh sugrIva, the best among monkeys! I give protection to vibhishaNa (who gave up his relatives); Whether it is vibhIshaNa or even rAvaNa, bring him in front of me) – when the AthmAs leave emperumAn, he would feel sorry for them and leave them too with teary eyes. As said in srI rAmAyaNam 36.11 “*dhvidhA bhajyEyamapyEvam na namEyam*” (even I am cut into two pieces, I will not worship him) – for those who say that to bhagavAn, without any choice, he will destroy them too.
+- *aNugil aNugum* – As seen in srI rAmAyaNam yudhdha kANdam 19.6 “*AkyAhi mama thathvEna rAkshaAnAm balAbalam*” (srI rAma requested vibishaNa to explain the strengths and weaknesses of rAkshasa army), only when one takes a few steps towards emperumAn, he starts discussing even most confidential matters with him. Here, srI rAma considered vibhIshaNa as a descendant of ikshvAku vamsam instead of a rAkshasa (just for him turning towards emperumAn). In this decad, the first pAsuram explains the meaning of “*agalil agalum*” and the second pAsuram explains the meaning of “*aNugil aNugum*“.
+- *pugalum ariyan* – When both arjuna and dhuryOdhana approached him (before the battle), he gave himself to arjuna and pangaLam (heap of chaff which remains after beating paddy – worthless aspects – his army) to dhuryOdhana. So, for those who don’t enjoy him, he would be difficult to acquire.
+- *poruvallan* – When devotees approach him, there are no obstacles. As seen in mahAbhAratham udhyOga parvam 49 “*yathra krushNau cha krushNA cha sathyabhAmA cha bhAminI …*” (where krishNa, arjuna, dhraupathi and the beautiful sathyabhAmA are (intimately) present, where even abhimanyu or nakula/sahAdhEva have not even gone – sanjaya (after seeing it) says to dhrudhrAshtra), kaNNan emperumAn showed that divine vision (without any obstacles) to sanjaya (who is a pure-hearted devotee) which cannot be seen by one’s own sons.
+- *emmAn* – by showing these qualities, he transformed me to be totally existing for him only.
+- *nigaril avan pugazh pAdi iLaippilam* – I have no reason to take a break from glorifying his incomparable auspicious qualities.
 
 Is there any limit in when you would do that?
 
@@ -398,8 +354,7 @@ Is there any limit in when you would do that?
 
 Is it because you are enjoying him partially?
 
-- *padindhu kudaindhE* – enjoy him in all manners deeply – still I am
-  unable to stop enjoying him.
+- *padindhu kudaindhE* – enjoy him in all manners deeply – still I am unable to stop enjoying him.
 </details>
 </details>
 </details>

@@ -225,25 +225,24 @@ The above is the interpretation of Emperumāṉār (Rāmānuja); the other inter
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In tenth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “though bhagavAn is pervading all chEthana (sentient entities) and achEthana (insentient objects), their defects do not touch him”.
+In tenth pAsuram – AzhwAr says “though bhagavAn is pervading all chEthana (sentient entities) and achEthana (insentient objects), their defects do not touch him”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -270,7 +269,7 @@ ilAdha – not applicable
 bAvanai – aspect  
 adhanai – that true nature,  
 kUdil – if affected  
-AdhumOr paRRilAdha – the aspect of not being affected (in the attributes of all [chEthana](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) and [achEthana](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/))  
+AdhumOr paRRilAdha – the aspect of not being affected (in the attributes of all chEthana and achEthana)  
 avanaiyum – Iswara (who was spoken about previously and is explained as self-illuminating)  
 kUdalAm – will be applicable  
 E – certainly
@@ -278,108 +277,44 @@ E – certainly
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is the one who is himself being all achEthana (insentient objects) and chEthana (sentient entities); though he is \[present along with the souls\] in various situations \[bodies\] such as being dhEva (celestial) et al (when united with achith (matter)), he has no binding unlike those souls; he is is not spoken \[understood\] through the five sensory organs and is naturally self-illuminating; Hence, it is certain that, if the true nature of AthmA that is  together with body which is the abode of prANa (vital air), is not affected by qualities such as jadathva (being inanimate), pariNAmithva (changes) etc which are not attached to it \[the true nature of the AthmA\], the aspect of Iswara (who was spoken about previously and is explained as self-illuminating) not being affected (in the attributes of all [chEthana](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) and [achEthana](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/)) will be applicable.
+bhagavAn is the one who is himself being all achEthana (insentient objects) and chEthana (sentient entities); though he is \[present along with the souls\] in various situations \[bodies\] such as being dhEva (celestial) et al (when united with achith (matter)), he has no binding unlike those souls; he is is not spoken \[understood\] through the five sensory organs and is naturally self-illuminating; Hence, it is certain that, if the true nature of AthmA that is  together with body which is the abode of prANa (vital air), is not affected by qualities such as jadathva (being inanimate), pariNAmithva (changes) etc which are not attached to it \[the true nature of the AthmA\], the aspect of Iswara (who was spoken about previously and is explained as self-illuminating) not being affected (in the attributes of all chEthana and achEthana) will be applicable.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *yAvaiyum yavarum thAnAy* –
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  being prakAri (entity) and all
-  [chEthana](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  and
-  [achEthana](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/)
-  being prakAra (attribute/form), such that they are contained in the
-  word “thAn” (I – bhagavAn) \[bhagavAn means the paramAthmA who has the
-  entire spiritual realm and material realm, as his body\].
-- *avar avar …* – “*avar avar*” implies the plurality of
-  [jIvAthmAs](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/).
-  Since previously both sentient and insentient are identified as
-  “*yAvaiyum* \[plurality of insentient\] and *yavarum* \[plurality of
-  sentient\]”, here too “*avai avai*” should be assumed to be implicitly
-  present, since this is reinforcing previous phrase. But why is not
-  explicitly stated? That is because achEthana is not as important as
-  chEthana and also since in the context of what is being discussed, it
-  is automatically implied \[so need to explicitly state it\]. samayam
-  means vyavasthA \[states\]. This highlights the ever changing nature
-  of achEthana and the feeling of joy and sorrow in chEthana.
-- *thOyvilan* – Though
-  [chEthana](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  and
-  [achEthana](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/)
-  are so inseparable from him that they are identified by the word
-  “*thAn*” (I – bhagavAn), still, their faults which do not affect him.
-  Though chEthanas (souls) do not have the defect of pariNAma
-  (change/transformation) etc., which are natural for achith, yet the
-  souls acquire joy and sorrow due to being together with achith; so,
-  when
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  is pervaded in all these chEthana and achEthana, would their defects
-  not affect him? No, they would not affect him. Though there is no
-  joy/sorrow for AthmA independently, only because of AthmA being
-  together with achith, he acquires joy/sorrow. Would that same
-  principle be applicable for bhagavAn too? No, that principle cannot be
-  applied to him. That is due to the reason for the presence of bhagavAn
-  and AthmA within achith \[any particular body\]. bhagavAn is not
-  present inside a body due to his karma unlike a jIvAthmA; instead he
-  is present due to his mercy \[to sustain the body, since nothing
-  exists without bhagavAn’s presence and to help/guide the jIvAthmA by
-  accompanying him everywhere\]. In a prison, both the prisoner and the
-  prince (of the kingdom) are present. Since the prisoner entered the
-  prison due to his karma (unlawful activity) he is suffering. But since
-  the prince entered the prison out of his own desire, it is joyful for
-  him. This principle is explained in rig vEdham “*dhvA suparNA sayujA
-  sakhAyA samAnam vruksham parishasvajAthE \| thayOranya: pippalam
-  svAdhvaththi anaSnannanyO abichAkaSIthi \|\|*” (There are two related
-  (servant and master) birds
-  ([jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  and
-  [paramAthmA](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/))
-  residing in a tree (body). One bird
-  ([jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/))
-  enjoys the fruits of its actions (karma) and the other one
-  (paramAthmA) being detached is radiantly witnessing that).
-- *pulan aindhukkum solappadAn* – He cannot be comprehended by the five
-  sensory organs starting with ears etc. Alternatively explained as –
-  only if we can think about him, we can go on to explain. He cannot be
-  comprehended by such thoughts.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *yAvaiyum yavarum thAnAy* – bhagavAn being prakAri (entity) and all chEthana and achEthana being prakAra (attribute/form), such that they are contained in the word “thAn” (I – bhagavAn) \[bhagavAn means the paramAthmA who has the entire spiritual realm and material realm, as his body\].
+- *avar avar …* – “*avar avar*” implies the plurality of jIvAthmAs. Since previously both sentient and insentient are identified as “*yAvaiyum* \[plurality of insentient\] and *yavarum* \[plurality of sentient\]”, here too “*avai avai*” should be assumed to be implicitly present, since this is reinforcing previous phrase. But why is not explicitly stated? That is because achEthana is not as important as chEthana and also since in the context of what is being discussed, it is automatically implied \[so need to explicitly state it\]. samayam means vyavasthA \[states\]. This highlights the ever changing nature of achEthana and the feeling of joy and sorrow in chEthana.
+- *thOyvilan* – Though chEthana and achEthana are so inseparable from him that they are identified by the word “*thAn*” (I – bhagavAn), still, their faults which do not affect him. Though chEthanas (souls) do not have the defect of pariNAma (change/transformation) etc., which are natural for achith, yet the souls acquire joy and sorrow due to being together with achith; so, when bhagavAn is pervaded in all these chEthana and achEthana, would their defects not affect him? No, they would not affect him. Though there is no joy/sorrow for AthmA independently, only because of AthmA being together with achith, he acquires joy/sorrow. Would that same principle be applicable for bhagavAn too? No, that principle cannot be applied to him. That is due to the reason for the presence of bhagavAn and AthmA within achith \[any particular body\]. bhagavAn is not present inside a body due to his karma unlike a jIvAthmA; instead he is present due to his mercy \[to sustain the body, since nothing exists without bhagavAn’s presence and to help/guide the jIvAthmA by accompanying him everywhere\]. In a prison, both the prisoner and the prince (of the kingdom) are present. Since the prisoner entered the prison due to his karma (unlawful activity) he is suffering. But since the prince entered the prison out of his own desire, it is joyful for him. This principle is explained in rig vEdham “*dhvA suparNA sayujA sakhAyA samAnam vruksham parishasvajAthE \| thayOranya: pippalam svAdhvaththi anaSnannanyO abichAkaSIthi \|\|*” (There are two related (servant and master) birds (jIvAthmA and paramAthmA) residing in a tree (body). One bird (jIvAthmA) enjoys the fruits of its actions (karma) and the other one (paramAthmA) being detached is radiantly witnessing that).
+- *pulan aindhukkum solappadAn* – He cannot be comprehended by the five sensory organs starting with ears etc. Alternatively explained as – only if we can think about him, we can go on to explain. He cannot be comprehended by such thoughts.
 
 Then, what is his nature?
 
 - *uNarvin mUrththi* – He is the embodiment of radiance.
 
-But since the connection between these \[[chEthana](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) and [achEthana](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/)\] and [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is real, how is that their defects do not affect him?
+But since the connection between these \[chEthana and achEthana\] and bhagavAn is real, how is that their defects do not affect him?
 
-- *Avi sEr* … – Avi – body which is the abode of prANa (vital air), is
-  present. uyir – AthmA (soul), that is connected to the body is also
-  present, When it is considered that the childhood, youth, old age etc
-  that are related to the body, are unrelated to the AthmA, there is
-  nothing wrong in applying similar principle to bhagavAn \[being
-  unaffected by the defects of chith and achith\].
+- *Avi sEr* … – Avi – body which is the abode of prANa (vital air), is present. uyir – AthmA (soul), that is connected to the body is also present, When it is considered that the childhood, youth, old age etc that are related to the body, are unrelated to the AthmA, there is nothing wrong in applying similar principle to bhagavAn \[being unaffected by the defects of chith and achith\].
 
 Beyond this, two other explanations are given for the second half of the pAsuram.
 
 - If one has devotion towards bhagavAn, one can attain him.
-- If one gives up all other means and fully surrender unto him, one can
-  attain him.
+- If one gives up all other means and fully surrender unto him, one can attain him.
 
 Another explanation is also given – if one meditates upon him during his final moments, one  can attain him.
 
-[emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) heard these different explanations and said “Since previously [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s all pervading nature is explained, this must be explained in the context of the defects of the pervaded entities not affecting emperumAn who is pervading them all; so, this should be the best explanation”.
+emperumAnAr heard these different explanations and said “Since previously emperumAn‘s all pervading nature is explained, this must be explained in the context of the defects of the pervaded entities not affecting emperumAn who is pervading them all; so, this should be the best explanation”.
 </details>
 </details>
 </details>

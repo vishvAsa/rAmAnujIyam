@@ -154,25 +154,24 @@ If that name, ‘Mātavaṉ’ you’d but spell
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
 No specific introduction.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-In the seventh pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who are unable to lovingly approach him or sweetly recite the divine names, if they recite the name recited by those who are residing in his private quarters \[the abode of pirAtti\], will get the result after perfect devotion”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+In the seventh pAsuram, AzhwAr says “Those who are unable to lovingly approach him or sweetly recite the divine names, if they recite the name recited by those who are residing in his private quarters \[the abode of pirAtti\], will get the result after perfect devotion”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -199,36 +198,22 @@ If you are able to recite the divine name mAdhava meditating upon it, all the cr
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *mAdhavan enRu enRu Odha valleerEl* – Along with the divine name
-  nArAyaNa, try to recite this name also \[mAdhava\]. Previously AzhwAr
-  said in [thiruvAimozhi
-  10.5.1](https://divyaprabandham.koyil.org/index.php/2019/12/thiruvaimozhi-10-5-1-kannan-kazhalinai/)
-  “*nAraNamE*” (the name, nArAyaNa \[now he is extending it to include
-  the connection of pirAtti (mA – lakshmi) to indicate he is SrIman
-  nArAyaNa\]).
-- *Odha valleerEl* – Even if you don’t have ruchi (taste), being
-  encouraged by others, if you can recite it always.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mAdhavan enRu enRu Odha valleerEl* – Along with the divine name nArAyaNa, try to recite this name also \[mAdhava\]. Previously AzhwAr said in thiruvAimozhi 10.5.1 “*nAraNamE*” (the name, nArAyaNa \[now he is extending it to include the connection of pirAtti (mA – lakshmi) to indicate he is SrIman nArAyaNa\]).
+- *Odha valleerEl* – Even if you don’t have ruchi (taste), being encouraged by others, if you can recite it always.
 - *thIdhu onRum adaiyA* – Past sins will be destroyed.
-- *Edham sArAvE* – Future sins will not affect. He will forget the past
-  sins. He will not consider the future sins in his divine heart. If
-  previously explained thirumanthram and the SrImath word indicated in
-  this pAsuram \[in mAdhava\] will lead to results individually, it is
-  obvious that those who recite these together \[in dhvaya mahA
-  manthram\] will certainly get the apt result.
+- *Edham sArAvE* – Future sins will not affect. He will forget the past sins. He will not consider the future sins in his divine heart. If previously explained thirumanthram and the SrImath word indicated in this pAsuram \[in mAdhava\] will lead to results individually, it is obvious that those who recite these together \[in dhvaya mahA manthram\] will certainly get the apt result.
 </details>
 </details>
 </details>

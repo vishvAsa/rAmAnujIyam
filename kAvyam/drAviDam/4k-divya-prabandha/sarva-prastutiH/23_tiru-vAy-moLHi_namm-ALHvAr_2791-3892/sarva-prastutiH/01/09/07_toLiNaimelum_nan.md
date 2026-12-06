@@ -302,25 +302,24 @@ Just as the nAyakan decorates himself attractively when he comes to see his nAya
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the seventh pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “To unite with me, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) has decorated his divine form with thuLasi and entered my tongue”. It can also be explained as AzhwAr saying “he came to be praised by me”.
+In the seventh pAsuram – AzhwAr says “To unite with me, emperumAn has decorated his divine form with thuLasi and entered my tongue”. It can also be explained as AzhwAr saying “he came to be praised by me”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “the most enjoyable [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) became permanently seated in my tongue”.
+Subsequently, AzhwAr says “the most enjoyable emperumAn became permanently seated in my tongue”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Seventh pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) decorated himself to my delight and entered my tongue”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Seventh pAsuram – AzhwAr says “emperumAn decorated himself to my delight and entered my tongue”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -349,75 +348,35 @@ en udai nAvinuLAn – entered my tongue
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is wearing cool/beautiful thuLasi on his divine shoulders, divine chest, divine head and divine lotus feet, being the master, having none comparable to him even in a single aspect, having an abundantly radiant resplendent divine form, approached me forever, being inseparable from me and entered my tongue.
+emperumAn who is wearing cool/beautiful thuLasi on his divine shoulders, divine chest, divine head and divine lotus feet, being the master, having none comparable to him even in a single aspect, having an abundantly radiant resplendent divine form, approached me forever, being inseparable from me and entered my tongue.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *thOLiNai* … – When one goes to meet his beloved, he would decorate
-  himself to please her. Similarly when
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  goes to visit
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), he wears
-  thuLasi everywhere. AzhwAr desires for thuLasi and emperumAn too gives
-  him that. Many pAsurams are quoted citing
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s love for
-  emperumAn wearing thuLasi and his presenting that to AzhwAr.
-- *thOLiNai mElum* – As explained in srIvishNu purANam 5.18.2 “*…sugAdam
-  parishasvajE*” (krishNa embraced akrUra tightly), those shoulders
-  which make one long for their embrace.
-- *nal mArbin mElum* – divine chest where the one who facilitates such
-  embrace ([srI
-  mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/))
-  resides
-- *sudar mudi mElum* – After the embrace, if we lift up the face and
-  look up, (on) the crown which indicates
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
-  lordship
-- *thALiNai mElum punaindha thaNNan thuzhAyudai ammAn* – sarvEsvaran
-  whose lordship is established by his divine lotus feet and who is
-  wearing thuLasi in all these parts of his divine form.
-- For this section,
-  [bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/) gives
-  a nice explanation. Brave men would first decorate their weapons. So,
-  he placed thuLasi on his divine shoulders. Those who are in love would
-  decorate their beloved. So, he placed thuLasi on his divine chest
-  where his dearest consort lives. After giving to the weapons and
-  beloved, they would decorate themselves. So, he wore it on his crown.
-  The remnants are given to adiyArs (dual meaning – lotus feet and
-  devotees). So he gives thuLasi to his lotus feet. It is those devotees
-  who come for the rescue when one is in danger. Just as  his divine
-  lotus feet protect us, they protect him too (when sakataAsura came to
-  attack krishNa, krishNa’s feet kicked him to death and protected him).
-- *kEL iNai onRum ilAdhAn* – When kEL is treated as kEzh, kEzh and iNai
-  both mean comparable. In this case, it means there is none comparable
-  to
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  individually or even collectively. Alternatively, kEL means Sadhrusam
-  (like) and iNai means comparable. In this case, it means there is none
-  like him to compare with him.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thOLiNai* … – When one goes to meet his beloved, he would decorate himself to please her. Similarly when emperumAn goes to visit AzhwAr, he wears thuLasi everywhere. AzhwAr desires for thuLasi and emperumAn too gives him that. Many pAsurams are quoted citing AzhwAr‘s love for emperumAn wearing thuLasi and his presenting that to AzhwAr.
+- *thOLiNai mElum* – As explained in srIvishNu purANam 5.18.2 “*…sugAdam parishasvajE*” (krishNa embraced akrUra tightly), those shoulders which make one long for their embrace.
+- *nal mArbin mElum* – divine chest where the one who facilitates such embrace (srI mahAlakshmi) resides
+- *sudar mudi mElum* – After the embrace, if we lift up the face and look up, (on) the crown which indicates bhagavAn‘s lordship
+- *thALiNai mElum punaindha thaNNan thuzhAyudai ammAn* – sarvEsvaran whose lordship is established by his divine lotus feet and who is wearing thuLasi in all these parts of his divine form.
+- For this section, bhattar gives a nice explanation. Brave men would first decorate their weapons. So, he placed thuLasi on his divine shoulders. Those who are in love would decorate their beloved. So, he placed thuLasi on his divine chest where his dearest consort lives. After giving to the weapons and beloved, they would decorate themselves. So, he wore it on his crown. The remnants are given to adiyArs (dual meaning – lotus feet and devotees). So he gives thuLasi to his lotus feet. It is those devotees who come for the rescue when one is in danger. Just as  his divine lotus feet protect us, they protect him too (when sakataAsura came to attack krishNa, krishNa’s feet kicked him to death and protected him).
+- *kEL iNai onRum ilAdhAn* – When kEL is treated as kEzh, kEzh and iNai both mean comparable. In this case, it means there is none comparable to bhagavAn individually or even collectively. Alternatively, kEL means Sadhrusam (like) and iNai means comparable. In this case, it means there is none like him to compare with him.
 - *kiLarum* – raising like a flood
 - *sudar oLi* – having unlimited resplendent, auspicious form
-- *mUrththi* – having a form which does not need any additional
-  decorations which were described previously
-- *nAL aNaindhu* – Will not give up until he is with me every day
-  (eternally, ever after)
-- *ennudai nAvinuLAnE* – Became an identity to be praised by me; became
-  the controller of my speech.
+- *mUrththi* – having a form which does not need any additional decorations which were described previously
+- *nAL aNaindhu* – Will not give up until he is with me every day (eternally, ever after)
+- *ennudai nAvinuLAnE* – Became an identity to be praised by me; became the controller of my speech.
 </details>
 </details>
 </details>

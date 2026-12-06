@@ -213,30 +213,29 @@ When a mighty tree comes crashing down, it destroys quite a few things all aroun
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In fourth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “It is not just the wealth that is temporary, even the enjoyer of such wealth will be finished along with their paraphernalia”.
+In fourth pAsuram – AzhwAr says “It is not just the wealth that is temporary, even the enjoyer of such wealth will be finished along with their paraphernalia”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
 Subsequently, AzhwAr says “Since the life span is also short (temporary),you worship the divine feet of krishNa who is the eliminator of hurdles”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Fourth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “While the wealth is temporary and will lose its worth in time, even due to the temporary nature of the enjoyer of such wealth, one should approach [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)“.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fourth pAsuram. AzhwAr says “While the wealth is temporary and will lose its worth in time, even due to the temporary nature of the enjoyer of such wealth, one should approach bhagavAn“.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
 
-ninaippAn – to speak (about kings who died giving up bhagavath anubhavam (experience of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)))  
+ninaippAn – to speak (about kings who died giving up bhagavath anubhavam (experience of bhagavAn))  
 pugil – set out  
 enaiththOrugangaLum – many yugas  
 i ulagu – this world  
@@ -270,58 +269,26 @@ If we set out to speak about (about kings who died giving up bhagavath anubhavam
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *ninaippAn pugil* – While starting to think about. Like venturing into
-  the ocean, the state where one cannot complete thinking about it and
-  also implies that
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) would not
-  think about worldly matters; still, AzhwAr thinks about them for their
-  well being.
-- *kadal ekkalil nuN maNalil palar* – More in number than the tiny sand
-  particles in the wavy sand dunes of the ocean. When analysed about
-  those who lived and died like this – they are not lowly humans, but
-  they are brahmA et al who live for 100 years which are divided in to
-  two parts \[first 50 years and second 50 years\], where each day has
-  1000  chathur yugams \[a cycle of 4 yugas lasting for about 43,20,000
-  human years\] and the night has the same duration too \[where there is
-  no activity\]. While they rule for many years \[and die eventually\]
-  like this as the world remains eternal \[in continuous existence\],
-  they would be finished with the thought of “this is mine”. vaishNava
-  dharma SAsthram “*gangAyAssikathAdhArA yadhAvarshadhivAsavE \|
-  SakyAgaNayithum lOkEnavayathIthA: pithAmahA: \|\|*” (The brahmAs who
-  have come and gone in this world are countless like the sand particles
-  in gangA and the rain droplets showered by indhra).
-- *manaippAl marungaRa* – if one has little wealth, it will go along
-  with him; if he has great wealth, when he goes, it will take along all
-  who are near him; when a big tree falls, it will affect the whole
-  surrounding. Just because of the proximity, the neighbours will also
-  be affected.
-- *mAydhal allAl maRRuk kaNdilam* – We have seen only this destruction
-  and not seen any one staying put.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ninaippAn pugil* – While starting to think about. Like venturing into the ocean, the state where one cannot complete thinking about it and also implies that AzhwAr would not think about worldly matters; still, AzhwAr thinks about them for their well being.
+- *kadal ekkalil nuN maNalil palar* – More in number than the tiny sand particles in the wavy sand dunes of the ocean. When analysed about those who lived and died like this – they are not lowly humans, but they are brahmA et al who live for 100 years which are divided in to two parts \[first 50 years and second 50 years\], where each day has 1000  chathur yugams \[a cycle of 4 yugas lasting for about 43,20,000 human years\] and the night has the same duration too \[where there is no activity\]. While they rule for many years \[and die eventually\] like this as the world remains eternal \[in continuous existence\], they would be finished with the thought of “this is mine”. vaishNava dharma SAsthram “*gangAyAssikathAdhArA yadhAvarshadhivAsavE \| SakyAgaNayithum lOkEnavayathIthA: pithAmahA: \|\|*” (The brahmAs who have come and gone in this world are countless like the sand particles in gangA and the rain droplets showered by indhra).
+- *manaippAl marungaRa* – if one has little wealth, it will go along with him; if he has great wealth, when he goes, it will take along all who are near him; when a big tree falls, it will affect the whole surrounding. Just because of the proximity, the neighbours will also be affected.
+- *mAydhal allAl maRRuk kaNdilam* – We have seen only this destruction and not seen any one staying put.
 
 So, what should be done?
 
-- *panaith thAL* … – kuvalAypIdam is an elephant whose feet resembled
-  palm trees; try to approach the divine feet of the one who killed that
-  elephant. To have him eliminate your well-known hurdles, see that you
-  place your head at his divine feet. \[Based on [charama
-  SlOkam](http://ponnadi.blogspot.in/2015/12/rahasya-thrayam.html)\] In
-  the previous pAsuram the meaning of “*mAm*” \[saulabhyam – easily
-  approachable nature\] is explained; in this pAsuram, the meaning of
-  “*aham*” \[parathvam – supremacy\] is explained.
+- *panaith thAL* … – kuvalAypIdam is an elephant whose feet resembled palm trees; try to approach the divine feet of the one who killed that elephant. To have him eliminate your well-known hurdles, see that you place your head at his divine feet. \[Based on [charama SlOkam](http://ponnadi.blogspot.in/2015/12/rahasya-thrayam.html)\] In the previous pAsuram the meaning of “*mAm*” \[saulabhyam – easily approachable nature\] is explained; in this pAsuram, the meaning of “*aham*” \[parathvam – supremacy\] is explained.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>

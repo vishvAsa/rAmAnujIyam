@@ -215,25 +215,24 @@ Will in this sinful world get trapped, (again and again).
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In  second pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that those who are not captivated by [Sriya:pathi](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s natural compassion with which he eliminates the hurdles of everyone and protects them, will be born in this samsAram (material realm) to experience great suffering.
+In  second pAsuram – AzhwAr says that those who are not captivated by Sriya:pathi‘s natural compassion with which he eliminates the hurdles of everyone and protects them, will be born in this samsAram (material realm) to experience great suffering.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Second pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “If we look at [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s compassion of eliminating the hurdles of samsAris who are unaware that ‘they have sufferings’, his helping of gajEndhrAzhwAn looks like helping of nithyasUris.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Second pAsuram. AzhwAr says “If we look at bhagavAn‘s compassion of eliminating the hurdles of samsAris who are unaware that ‘they have sufferings’, his helping of gajEndhrAzhwAn looks like helping of nithyasUris.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -271,91 +270,40 @@ piRappAr – will be born
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-asuras (demons) who have strong anklet in their feet highlighting their valour that help them kill and live by eating the residents of the earth which is surrounded by the cool ocean, merely to fulfill their appetite. [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) hurts (in the form of destroying) them and due to that is dear to pirAtti ([SrI mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/)). Those who don’t overwhelmingly sing tunes, praising emperumAn, rising into the sky (like flying), dance and go around everywhere, will be born in this world which is having abundant of soil/land, to be smashed on the ground, being inflicted with the great sins which are difficult to exhaust.
+asuras (demons) who have strong anklet in their feet highlighting their valour that help them kill and live by eating the residents of the earth which is surrounded by the cool ocean, merely to fulfill their appetite. emperumAn hurts (in the form of destroying) them and due to that is dear to pirAtti (SrI mahAlakshmi). Those who don’t overwhelmingly sing tunes, praising emperumAn, rising into the sky (like flying), dance and go around everywhere, will be born in this world which is having abundant of soil/land, to be smashed on the ground, being inflicted with the great sins which are difficult to exhaust.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
 - *thaN kadal* – The demons would hurt the creatures and live off that.
 
 What caused the demons to hurt them?
 
-- *thaN kadal vattaththuLLAr* – The bondage due to residing in the same
-  place is the only cause for the demons hurting others. The same reason
-  that makes sarvESvaran protect them \[because they are staying in the
-  place owned by him\] , is causing the demons to hurt them. nampiLLai
-  explains SrI rAmAyaNam AraNya kANdam 1.20 “*thE vayam bhavathA
-  rakshyA:*” (we are qualified to be protected by you) here.  “*thE
-  vayam bhavathA rakshyA:*” – the maharishis in the dhaNdakAraNyam said
-  “We who are suffering is the apt target for the protection of your
-  highness who has vowed to protect the sufferers” and SrI rAma asked
-  them “Why should I protect you? Are you trying to convince me by your
-  upAsanam (worship)?”, the maharishis say “there can be defects in our
-  worship”; “*bhavadhvishaya vAsina:*” (we are living in your kingdom) –
-  \[but\] we belong to your kingdom. In this aspect, there is no option
-  to escape \[from protecting us\]. You may say “this is beyond the
-  boundary of my protection” like it was said in thiruviruththam 33
-  “*ivaRRin puRaththAL enReNNO*” (are you thinking that parAnkuSa nAyaki
-  is outside the boundary of your protection?) \[in this SlOkam, the
-  maharishis continue to say “both towns and forests, they are all under
-  SrI rAma’s control only\]. So, the demons would hurt them just because
-  they live and move around in their vicinity.
+- *thaN kadal vattaththuLLAr* – The bondage due to residing in the same place is the only cause for the demons hurting others. The same reason that makes sarvESvaran protect them \[because they are staying in the place owned by him\] , is causing the demons to hurt them. nampiLLai explains SrI rAmAyaNam AraNya kANdam 1.20 “*thE vayam bhavathA rakshyA:*” (we are qualified to be protected by you) here.  “*thE vayam bhavathA rakshyA:*” – the maharishis in the dhaNdakAraNyam said “We who are suffering is the apt target for the protection of your highness who has vowed to protect the sufferers” and SrI rAma asked them “Why should I protect you? Are you trying to convince me by your upAsanam (worship)?”, the maharishis say “there can be defects in our worship”; “*bhavadhvishaya vAsina:*” (we are living in your kingdom) – \[but\] we belong to your kingdom. In this aspect, there is no option to escape \[from protecting us\]. You may say “this is beyond the boundary of my protection” like it was said in thiruviruththam 33 “*ivaRRin puRaththAL enReNNO*” (are you thinking that parAnkuSa nAyaki is outside the boundary of your protection?) \[in this SlOkam, the maharishis continue to say “both towns and forests, they are all under SrI rAma’s control only\]. So, the demons would hurt them just because they live and move around in their vicinity.
 - *thamakkiraiyA* – to nourish their bodies.
 - *thadindhuNNum* – living by hurting others.
-- *thiN kazhaRkAl asurarkku* – The demons who have the anklet of valour
-  in their feet. Like SrI rAma has taken a vow to protect others saying
-  as in SrI rAmAyaNam sundhara kANdam 29.10 “…*Ethath vratham mama*”
-  (this is my vow), they are wearing this anklet highlighting their
-  desire to hurt others. Even if one can escape the vow of SrI rAma’s
-  protection, one cannot escape the vow of the demons to hurt others.
-- *thIngizhaikkum thirumAlai* – If we consider “these demons were also
-  created by us” and see their \[eternal\] bondage, our own wealth
-  \[people of the world etc\] will be destroyed by them. Thinking “How
-  can we protect our world even if it takes to destroy these demons?”,
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  would say as in SrI rAmAyaNam yudhdha kANdam 18.3 “*mithrabhAvEna …*”
-  (even if they pretend to be friends, I will protect them) and pirAtti
-  would say as in SrI rAmAyaNam sundhara kANdam 58.44 “… *bhavEyam
-  SaraNam hi va:*” (sIthA pirAtti to the lady-demons who are guarding
-  her – I will protect you all) and thus would discuss/inquire ways to
-  protect the devotees by pulling out the weeds only.
-- *thirumAlai – paNgaL thalai koLLap pAdi* – \[Singing the glories of
-  [Sriman
-  nArAyaNan](http://acharyas.koyil.org/index.php/sriman-narayanan/) with
-  tunes\] Five explanations:
-  - Knowing that the devotees are singing about SrIman nArAyaNan, the
-    tunes would come up and say “please use me, please use me”, i.e.,
-    singing with abundance of tunes.
+- *thiN kazhaRkAl asurarkku* – The demons who have the anklet of valour in their feet. Like SrI rAma has taken a vow to protect others saying as in SrI rAmAyaNam sundhara kANdam 29.10 “…*Ethath vratham mama*” (this is my vow), they are wearing this anklet highlighting their desire to hurt others. Even if one can escape the vow of SrI rAma’s protection, one cannot escape the vow of the demons to hurt others.
+- *thIngizhaikkum thirumAlai* – If we consider “these demons were also created by us” and see their \[eternal\] bondage, our own wealth \[people of the world etc\] will be destroyed by them. Thinking “How can we protect our world even if it takes to destroy these demons?”, emperumAn would say as in SrI rAmAyaNam yudhdha kANdam 18.3 “*mithrabhAvEna …*” (even if they pretend to be friends, I will protect them) and pirAtti would say as in SrI rAmAyaNam sundhara kANdam 58.44 “… *bhavEyam SaraNam hi va:*” (sIthA pirAtti to the lady-demons who are guarding her – I will protect you all) and thus would discuss/inquire ways to protect the devotees by pulling out the weeds only.
+- *thirumAlai – paNgaL thalai koLLap pAdi* – \[Singing the glories of Sriman nArAyaNan with tunes\] Five explanations:
+  - Knowing that the devotees are singing about SrIman nArAyaNan, the tunes would come up and say “please use me, please use me”, i.e., singing with abundance of tunes.
   - Singing with importance to tunes.
   - Singing with the best tune.
   - Singing out of devotion, without proper tunes.
   - Singing in a tune which manifests various tunes.
-- *paRandhum* … – Those who are not dancing in a manner that their feet
-  do not touch the ground and spend their time travelling and doing this
-  only.  Those who are not jumping up and down and dancing as their
-  routine.
-- *maN koL* … – “*valvinai malaindhu mOdha maNkoL ulagil piRappAr*”
-  (they will take birth in the world which has land, being forcefully
-  pushed by their sins). Those who remain stiff and indifferent without
-  showing any emotions while experiencing
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
-  cannot do anything when they are severely affected by chAthurthikam (a
-  type of deadly fever). Here “*piRappu*” (birth) is indicated for other
-  sorrows such as old age, disease and death.
+- *paRandhum* … – Those who are not dancing in a manner that their feet do not touch the ground and spend their time travelling and doing this only.  Those who are not jumping up and down and dancing as their routine.
+- *maN koL* … – “*valvinai malaindhu mOdha maNkoL ulagil piRappAr*” (they will take birth in the world which has land, being forcefully pushed by their sins). Those who remain stiff and indifferent without showing any emotions while experiencing bhagavAn, cannot do anything when they are severely affected by chAthurthikam (a type of deadly fever). Here “*piRappu*” (birth) is indicated for other sorrows such as old age, disease and death.
 </details>
 </details>
 </details>

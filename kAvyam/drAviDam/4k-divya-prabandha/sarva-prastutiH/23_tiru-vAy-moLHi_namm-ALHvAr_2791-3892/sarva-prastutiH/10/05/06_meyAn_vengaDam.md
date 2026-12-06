@@ -145,25 +145,24 @@ In the preceding song, the Āḻvār had asked the men around, to seek out the S
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
 No specific introduction.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Sixth pAsuram. When asked “We can do as you say only if we can see such approachable emperumAn; shall we not first see him to approach him?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “emperumAn is mercifully standing in thirumalA for us, who are of later times \[of incarnations\]; go and approach him”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Sixth pAsuram. When asked “We can do as you say only if we can see such approachable emperumAn; shall we not first see him to approach him?” AzhwAr says “emperumAn is mercifully standing in thirumalA for us, who are of later times \[of incarnations\]; go and approach him”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -188,34 +187,28 @@ emperumAn who is having dark form like that of kAyAm pU (a purple coloured flowe
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *mEyAn vEngadam* – *vEngdam mEyAn* – To accept your surrender, he is
-  eternally residing in thirumalA.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mEyAn vEngadam* – *vEngdam mEyAn* – To accept your surrender, he is eternally residing in thirumalA.
 
 When asked “Would one worship him as soon as one sees him?” AzhwAr says,
 
-- *kAyA malar vaNNan* – One who has such a beautiful form that even a
-  wooden log will stand up and dance, without stopping, on seeing him.
+- *kAyA malar vaNNan* – One who has such a beautiful form that even a wooden log will stand up and dance, without stopping, on seeing him.
 
 When asked “What will the hurdles do?” AzhwAr says,
 
-- *pEyAr mulai uNda vAyAn* – They will meet the same fate as pUthanA
-  did.
-- *mAdhavanE* – One \[SrI mahAlakshmi\] who will make him accept us
-  without seeing our previous actions, is present with him.
+- *pEyAr mulai uNda vAyAn* – They will meet the same fate as pUthanA did.
+- *mAdhavanE* – One \[SrI mahAlakshmi\] who will make him accept us without seeing our previous actions, is present with him.
 </details>
 </details>
 </details>

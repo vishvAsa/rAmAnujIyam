@@ -274,25 +274,24 @@ svAmi DeSikan captures the essence of this pASuram through the phrase "nitya bho
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In third pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that while sweetly enjoying [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), his sorrows of this samsAram vanished.
+In third pAsuram – AzhwAr says that while sweetly enjoying emperumAn, his sorrows of this samsAram vanished.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says the humility shown by [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) towards his devotees in his avathArams is more enjoyable than the bliss enjoyed with [paramapadhanAthan](http://acharyas.koyil.org/index.php/sriman-narayanan/).
+Subsequently, AzhwAr says the humility shown by emperumAn towards his devotees in his avathArams is more enjoyable than the bliss enjoyed with paramapadhanAthan.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I did not surrender unto him seeking ulterior benefits; I did not surrender unto him for eternal kainkaryam; I desired to enjoy him seeing his sweet nature; the hurdles got eliminated themselves”.
+See nanjIyar‘s introduction. AzhwAr says “I did not surrender unto him seeking ulterior benefits; I did not surrender unto him for eternal kainkaryam; I desired to enjoy him seeing his sweet nature; the hurdles got eliminated themselves”.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Third pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) censured kEvalars who seek out self-enjoyment (in the first pAsuram); he explained the attitude of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) towards his pure devotees (in the second pAsuram); When asked which category he belongs to, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) replies “I am not a prayOjanAntharaparan (one who seeks out ulterior benefits); I cannot be clearly identified as ananyaprayOjanan (one who purely desires kainkaryam); I simply enjoyed him and he eliminated my hurdles”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Third pAsuram – AzhwAr censured kEvalars who seek out self-enjoyment (in the first pAsuram); he explained the attitude of bhagavAn towards his pure devotees (in the second pAsuram); When asked which category he belongs to, AzhwAr replies “I am not a prayOjanAntharaparan (one who seeks out ulterior benefits); I cannot be clearly identified as ananyaprayOjanan (one who purely desires kainkaryam); I simply enjoyed him and he eliminated my hurdles”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -319,60 +318,26 @@ Being the leader of the cow-herd boys, he got beaten by them (for stealing butte
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *Ayar kozhundhAy* – Previously, his primary nature among the cow-herds
-  was explained; here his being the singular focus is explained, i.e.,
-  they are the root and he is the tender leaf – when the cow-herd boys
-  graze the cows in the forest and become tired, kaNNan
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  face will show the fatigue, just like when the root lacks water, the
-  leaf will reflect that.
-- *avarAl pudaiyuNNum* – being beaten by them – irrespective of being
-  men or women, all of them beat krishNa – all the men and women of the
-  five lakh families of AyarpAdi (gOkulam) had so much control over him.
-  As [bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/)
-  says “they used to beat kaNNan using the churning staff, casually”.
-- *mAyap pirAnai* –
-  [sarvEsvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  who is avAptha samasthakAman (having no unfulfilled desires), born in
-  the cow-herd clan as if he is missing something, unable to sustain
-  himself without that (butter) which was touched by his devotees,
-  stealing it since that was not readily given to him, unable to
-  complete the task properly, being caught red-handed and being beaten –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) meditates on
-  this and becomes amazed at
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  qualities.
-- *en mANikkach chOthiyai* – Just a like a carbuncle shines more with
-  more polishing, the more he gets beaten, more his glories become
-  multi-fold.
-- *en* – the one who gave me that radiance as full fledged meals (full
-  enjoyment).
-- *thUya dparugip parugi* – that nectar churned out of kshIrAbdhi
-  (milk-ocean) for dhEvas was restricted to dhEvas and was given only
-  once. This nectar
-  ([bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/))
-  is consumable by all as many times as they desire.
-- *en mAyap piRavi mayarvu aRuththEnE* – I eliminated the ignorance
-  (with the impressions) that came out of amazing birth – birth is
-  amazing because it is different for different persons (and even for
-  the same person in different births).
-- *mayarvaRuththEnE* – Because he is the one who is enjoying the results
-  as said in thiruviruththam 1 “*inninRa nIrmai ini yAm uRAmai*” (I am
-  unable to bear this life in samsAram) , he says he eliminated them.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *Ayar kozhundhAy* – Previously, his primary nature among the cow-herds was explained; here his being the singular focus is explained, i.e., they are the root and he is the tender leaf – when the cow-herd boys graze the cows in the forest and become tired, kaNNan emperumAn‘s face will show the fatigue, just like when the root lacks water, the leaf will reflect that.
+- *avarAl pudaiyuNNum* – being beaten by them – irrespective of being men or women, all of them beat krishNa – all the men and women of the five lakh families of AyarpAdi (gOkulam) had so much control over him. As bhattar says “they used to beat kaNNan using the churning staff, casually”.
+- *mAyap pirAnai* – sarvEsvaran who is avAptha samasthakAman (having no unfulfilled desires), born in the cow-herd clan as if he is missing something, unable to sustain himself without that (butter) which was touched by his devotees, stealing it since that was not readily given to him, unable to complete the task properly, being caught red-handed and being beaten – AzhwAr meditates on this and becomes amazed at emperumAn‘s qualities.
+- *en mANikkach chOthiyai* – Just a like a carbuncle shines more with more polishing, the more he gets beaten, more his glories become multi-fold.
+- *en* – the one who gave me that radiance as full fledged meals (full enjoyment).
+- *thUya dparugip parugi* – that nectar churned out of kshIrAbdhi (milk-ocean) for dhEvas was restricted to dhEvas and was given only once. This nectar (bhagavAn) is consumable by all as many times as they desire.
+- *en mAyap piRavi mayarvu aRuththEnE* – I eliminated the ignorance (with the impressions) that came out of amazing birth – birth is amazing because it is different for different persons (and even for the same person in different births).
+- *mayarvaRuththEnE* – Because he is the one who is enjoying the results as said in thiruviruththam 1 “*inninRa nIrmai ini yAm uRAmai*” (I am unable to bear this life in samsAram) , he says he eliminated them.
 </details>
 </details>
 </details>

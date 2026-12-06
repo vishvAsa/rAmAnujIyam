@@ -73,31 +73,29 @@ The Āḻvār ends up this decad by praying unto the Lord, that this passionate 
 
 <details><summary>तोताद्रि-सारथिः (en)</summary>
 
-**Highlights from **[thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)**‘s introduction**
+**Highlights from **thirukkurukaippirAn piLLAn**‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+See nampiLLai’s introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)’s introduction.
+See nampiLLai’s introduction.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-In the tenth decad,  previously [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explained the perfect enjoyability of servitude towards bhagavAn and revealed the servitude towards bhAgavathas in “*thoNdar thoNdar thoNdar thoNdan satakOpan*” which came up as a result of overwhelming servitude towards bhagavAn and highlighted the following aspects relating to ISvara:
+In the tenth decad,  previously AzhwAr explained the perfect enjoyability of servitude towards bhagavAn and revealed the servitude towards bhAgavathas in “*thoNdar thoNdar thoNdar thoNdan satakOpan*” which came up as a result of overwhelming servitude towards bhagavAn and highlighted the following aspects relating to ISvara:
 
-1.  his great love which is the root for relationship with such
-    bhAgavathas which is the cause for such enjoyability 2.  his having magnanimous forms 3.  his union with everyone 4.  his helping nature during times of danger 5.  his amazing nature 6.  his elimination of the enemies of the devotees 7.  his being the cause of everything 8.  his reclining in the ocean 9.  his having weapons in full for elimination of enemies of the
-    devotees 10. his having enjoyable forms
+1.  his great love which is the root for relationship with such bhAgavathas which is the cause for such enjoyability 2.  his having magnanimous forms 3.  his union with everyone 4.  his helping nature during times of danger 5.  his amazing nature 6.  his elimination of the enemies of the devotees 7.  his being the cause of everything 8.  his reclining in the ocean 9.  his having weapons in full for elimination of enemies of the devotees 10. his having enjoyable forms
 
 Meditating upon these, AzhwAr highlights that ultimate servitude towards bhAgavathas who are dear to such bhagavAn is most enjoyable and highlights that other benefits such as worldly pleasures, self enjoyment and attaining bhagavAn are no match; AzhwAr completes the decad by highlighting emperumAn’s elimination of hurdles without a trace in emphasising such servitude to bhAgavathas as the ultimate result.
 
-In [thiruvAimozhi 3.7](https://divyaprabandham.koyil.org/index.php/2016/09/thiruvaimozhi-3-7-payilum/) “*payilum sudaroLi*“, which was focussed on thadhIya SEshathvam (servitude towards bhAgavathas), AzhwAr highlighted that bhAgavathas too have qualities of SEshithva (being the lord), SaraNyathva (being the refuge) and prApyathva (being the goal), due to their relationship with bhagavAn; this was highlighted by AzhwAr in that decad by explaining about SEshithva in the first four pAsurams, SaraNyathva in the next three pAsurams and prApyathvam in [thiruvAimozhi 3.7.8](https://divyaprabandham.koyil.org/index.php/2016/10/thiruvaimozhi-3-7-8-nambanai/) “*em thozhu kulam thAngaL*” (they are our worshippable clan); AzhwAr elaborates the same here.
+In thiruvAimozhi 3.7 “*payilum sudaroLi*“, which was focussed on thadhIya SEshathvam (servitude towards bhAgavathas), AzhwAr highlighted that bhAgavathas too have qualities of SEshithva (being the lord), SaraNyathva (being the refuge) and prApyathva (being the goal), due to their relationship with bhagavAn; this was highlighted by AzhwAr in that decad by explaining about SEshithva in the first four pAsurams, SaraNyathva in the next three pAsurams and prApyathvam in thiruvAimozhi 3.7.8 “*em thozhu kulam thAngaL*” (they are our worshippable clan); AzhwAr elaborates the same here.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction**
+**Highlights from nampiLLai‘s introduction**
 
 In the previous two decads, AthmA’s ananyArha SEshathvam (exclusive servitude), that is “AthmA neither exists for self nor for others \[but only for emperumAn\]” was explained. The meanings of praNavam’s middle portion and nama: were explained. The ultimate stage of ananyArha SEshathvam is to be engaged in thadhIya SEshathvam. Would servitude towards bhagavAn not be sustained, only when one becomes fully dependent on bhAgavathas to let them even trade the individual? One should remain as said in periyAzhwAr thirumozhi 4.4.10 “*endhammai viRkavum peRuvargaLE*” (they can even sell me). When ammuNi AzhwAn returned from pOsaLa rAjyam, parASara bhattar mercifully saw him and said “We heard that you greatly served the SrIvaishNavas there; to match your nature hear the meanings of nedumARkadimai decad from me” and mercifully explained the same to him.
 
@@ -107,28 +105,17 @@ What is the difference between this decad and payilum sudaroLi \[3.7\] decad? Th
 
 Each pAsuram is discussed subsequently.
 
-- [pAsuram
-  1](https://divyaprabandham.koyil.org/index.php/2019/05/thiruvaimozhi-8-10-1-nedumarkadimai/)
-- [pAsuram
-  2](https://divyaprabandham.koyil.org/index.php/2019/05/thiruvaimozhi-8-10-2-viyan-muvulagu/)
-- [pAsuram
-  3](https://divyaprabandham.koyil.org/index.php/2019/05/thiruvaimozhi-8-10-3-urumo-paviyenukku/)
-- [pAsuram
-  4](https://divyaprabandham.koyil.org/index.php/2019/05/thiruvaimozhi-8-10-4-inge-thirindherku/)
-- [pAsuram
-  5](https://divyaprabandham.koyil.org/index.php/2019/05/thiruvaimozhi-8-10-5-vazhipattoda/)
-- [pAsuram
-  6](https://divyaprabandham.koyil.org/index.php/2019/05/thiruvaimozhi-8-10-6-nugarchchi-urumo/)
-- [pAsuram
-  7](https://divyaprabandham.koyil.org/index.php/2019/05/thiruvaimozhi-8-10-7-thanimap-pugazhe/)
-- [pAsuram
-  8](https://divyaprabandham.koyil.org/index.php/2019/05/thiruvaimozhi-8-10-8-nalum-vaykka/)
-- [pAsuram
-  9](https://divyaprabandham.koyil.org/index.php/2019/05/thiruvaimozhi-8-10-9-thamargal-kutta/)
-- [pAsuram
-  10](https://divyaprabandham.koyil.org/index.php/2019/05/thiruvaimozhi-8-10-10-vaykka-thamiyerku/)
-- [pAsuram
-  11](https://divyaprabandham.koyil.org/index.php/2019/06/thiruvaimozhi-8-10-11-nalla-kotpattulagangal/)
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>

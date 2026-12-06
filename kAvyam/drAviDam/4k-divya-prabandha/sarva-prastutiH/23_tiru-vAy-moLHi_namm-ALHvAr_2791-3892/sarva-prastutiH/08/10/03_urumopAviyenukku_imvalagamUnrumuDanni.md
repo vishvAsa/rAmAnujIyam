@@ -188,25 +188,24 @@ On anything but unremitting service unto them?
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the third pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Even if I attained bhagavath prApthi (reaching bhagavAn and serving him) which is distinguished from aiSvaryam (wealth) and kaivalyam (soul enjoying itself), that would not match serving bhAgavathas in this world”.
+In the third pAsuram, AzhwAr says “Even if I attained bhagavath prApthi (reaching bhagavAn and serving him) which is distinguished from aiSvaryam (wealth) and kaivalyam (soul enjoying itself), that would not match serving bhAgavathas in this world”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction. AzhwAr says that while the SrIvaishNavas, who are dear to the divine feet which measured the world, engage me in their service, service to the divine feet which measured the world is not apt.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction. AzhwAr says that while the SrIvaishNavas, who are dear to the divine feet which measured the world, engage me in their service, service to the divine feet which measured the world is not apt.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -252,88 +251,38 @@ SrI vAmana made his small, attractive distinguished divine form grow in a single
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *uRumO pAviyEnukku* – AzhwAr is reciting the words which he used in
-  context of AthmAnubhavam (enjoying self) and aiSvaryam (worldly
-  wealth).
-- *uRumO pAviyEnukku* – But this \[bhagavath vishayam\] cannot be
-  discarded like those; it is discarded since it is not the ultimate
-  state of the purushArtham (attainable goal).
-- *pAviyEn* – I have committed the sin to be highlighting the difference
-  between initial state and ultimate state. *ulgamuUnRudan niRaiya …
-  nANmalar adik kIzhp pugudhal uRumO*?
-- *ivvulagam mUnRum udan niRaiya* – Just as clouds will rain to fill
-  some dried out lakes which have no knowledge about being dry, to fill
-  the three worlds which have no knowledge about his greatness.
-- *siRu mA mEni nimirththa* – Reducing his size to be very small so that
-  one can enjoy him within one’s own eyes, increased the size of his
-  divine form which has unlimited greatness.
-- *em* – As said in [iraNdAm thiruvandhAdhi
-  61](https://divyaprabandham.koyil.org/index.php/2017/11/irandam-thiruvandhadhi-61/)
-  “*unnaip piramANiththAr peRRa pERu*” (is the great benefit that all
-  those who believed you, got), this was done for the benefit of your
-  devotees.
-- *sem thAmarai …* – Under the divine feet, which appear like a fresh
-  flower with beautiful fragrance, of SrI vAmana who has beautiful eyes
-  which have vastness, freshness and coolness to be compared to a lotus
-  flower.
-- *naRu mA virai* – Very abundant fragrance; AzhwAr is discarding such
-  wonderful divine feet as bitter neem drink saying “*uRumO*“. As AzhwAr
-  holds on to bhAgavatha vishayam which is the essence of bhagavath
-  vishayam, he discards the pulp (of exclusive bhagavath vishayam
-  without bhAgavatha vishayam).
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *uRumO pAviyEnukku* – AzhwAr is reciting the words which he used in context of AthmAnubhavam (enjoying self) and aiSvaryam (worldly wealth).
+- *uRumO pAviyEnukku* – But this \[bhagavath vishayam\] cannot be discarded like those; it is discarded since it is not the ultimate state of the purushArtham (attainable goal).
+- *pAviyEn* – I have committed the sin to be highlighting the difference between initial state and ultimate state. *ulgamuUnRudan niRaiya … nANmalar adik kIzhp pugudhal uRumO*?
+- *ivvulagam mUnRum udan niRaiya* – Just as clouds will rain to fill some dried out lakes which have no knowledge about being dry, to fill the three worlds which have no knowledge about his greatness.
+- *siRu mA mEni nimirththa* – Reducing his size to be very small so that one can enjoy him within one’s own eyes, increased the size of his divine form which has unlimited greatness.
+- *em* – As said in iraNdAm thiruvandhAdhi 61 “*unnaip piramANiththAr peRRa pERu*” (is the great benefit that all those who believed you, got), this was done for the benefit of your devotees.
+- *sem thAmarai …* – Under the divine feet, which appear like a fresh flower with beautiful fragrance, of SrI vAmana who has beautiful eyes which have vastness, freshness and coolness to be compared to a lotus flower.
+- *naRu mA virai* – Very abundant fragrance; AzhwAr is discarding such wonderful divine feet as bitter neem drink saying “*uRumO*“. As AzhwAr holds on to bhAgavatha vishayam which is the essence of bhagavath vishayam, he discards the pulp (of exclusive bhagavath vishayam without bhAgavatha vishayam).
 - *anRi* – discarding that.
-- *avan adiyAr* – SrIvaishNavas who are captivated by SrI vAmana. They
-  are those who remain as said in periya thirumozhi 9.4.2 “*munnam
-  kuRaLuruvAy mUvadi maN koNdaLandha – mannan saridhaikkE mAlAgip pon
-  payandhEn*” (I became bewildered and acquired paleness on hearing the
-  incident of emperumAn previously accepting three feet of land and
-  measuring the world).
-- *siRu mA manisarAy* – Those who have small form but vast greatness.
-  When parASara bhattar was young, he enquired kUraththAzhwAn “How can
-  contrary qualities of being small and big be applicable in the same
-  entity?” AzhwAn explained “mudhaliyANdAn, aruLALap perumAL
-  emperumAnAr, SrI gOvindhap perumAL (embAr) are siRu mA manisar since
-  they appear to be similar to us \[in being small\] by their dependence
-  of food, water for sustenance but are comparable to nithyasUris in
-  their devotion towards bhagavAn”.
+- *avan adiyAr* – SrIvaishNavas who are captivated by SrI vAmana. They are those who remain as said in periya thirumozhi 9.4.2 “*munnam kuRaLuruvAy mUvadi maN koNdaLandha – mannan saridhaikkE mAlAgip pon payandhEn*” (I became bewildered and acquired paleness on hearing the incident of emperumAn previously accepting three feet of land and measuring the world).
+- *siRu mA manisarAy* – Those who have small form but vast greatness. When parASara bhattar was young, he enquired kUraththAzhwAn “How can contrary qualities of being small and big be applicable in the same entity?” AzhwAn explained “mudhaliyANdAn, aruLALap perumAL emperumAnAr, SrI gOvindhap perumAL (embAr) are siRu mA manisar since they appear to be similar to us \[in being small\] by their dependence of food, water for sustenance but are comparable to nithyasUris in their devotion towards bhagavAn”.
 - *ennai ANdAr* – Those who have enslaved me.
 - *ingE thiriya* – While they are present in front of me.
 - *anRi* – discarding them.
-- *naRu mA virai nAL malar adik kIzhp pugudhal – uRumO pAviyEnukku* –
-  This is nammAzhwAr’s kaNNinuN chiRuth thAmbu \[just as madhurakavi
-  AzhwAr exclusive focussed on nammAzhwAr in his prabandham, nammAzhwAr
-  is exclusively focussing on bhAgavathas in this decad\]. SrI
-  madhurakavi also is in this same state. After fully learning from
-  thiruviruththam 1 “*poy ninRa gyAnam*” to thiruvAimozhi 10.10 \[last
-  decad\] “*muniyE nAnmuganE*“, madhurakavi AzhwAr accepted as his
-  refuge, the decads which nammAzhwAr highlighted as his goal
-  [thiruvAimozhi
-  3.7](https://divyaprabandham.koyil.org/index.php/2016/09/thiruvaimozhi-3-7-payilum/)
-  “*payilum sudaroLi*” and [thiruvAimozhi
-  8.10](https://divyaprabandham.koyil.org/index.php/2019/05/thiruvaimozhi-8-10-nedumarkadimai/)
-  “*nedumARkadimai*“. It is said in thaiththirIya upanishath
-  “*yAnyasmAkam sucharithAni*” (The AchArya instructs the Sishyas, what
-  are considered as good conduct and what are to be pursued by the
-  Sishyas).
+- *naRu mA virai nAL malar adik kIzhp pugudhal – uRumO pAviyEnukku* – This is nammAzhwAr’s kaNNinuN chiRuth thAmbu \[just as madhurakavi AzhwAr exclusive focussed on nammAzhwAr in his prabandham, nammAzhwAr is exclusively focussing on bhAgavathas in this decad\]. SrI madhurakavi also is in this same state. After fully learning from thiruviruththam 1 “*poy ninRa gyAnam*” to thiruvAimozhi 10.10 \[last decad\] “*muniyE nAnmuganE*“, madhurakavi AzhwAr accepted as his refuge, the decads which nammAzhwAr highlighted as his goal thiruvAimozhi 3.7 “*payilum sudaroLi*” and thiruvAimozhi 8.10 “*nedumARkadimai*“. It is said in thaiththirIya upanishath “*yAnyasmAkam sucharithAni*” (The AchArya instructs the Sishyas, what are considered as good conduct and what are to be pursued by the Sishyas).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Third pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Even if I attained bhagavath prApthi (reaching bhagavAn and serving him) which is distinguished from aiSvaryam (wealth) and kaivalyam (soul enjoying itself), that would not match serving bhAgavathas in this world”.
+Third pAsuram. AzhwAr says “Even if I attained bhagavath prApthi (reaching bhagavAn and serving him) which is distinguished from aiSvaryam (wealth) and kaivalyam (soul enjoying itself), that would not match serving bhAgavathas in this world”.
 
 *uRumO pAviyEnukku ivvulagam mUnRum udan niRaiya*  
 *siRu mA mEni nimirththa en sendhAmaraik kaN thirukkuRaLan*  
@@ -369,8 +318,7 @@ SrI vAmana made his small, attractive distinguished divine form grow in a single
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
 
-**मूडव पाशुरमु- “**नेनु ऒकवेळ भगवत् प्राप्तिनि (भगवानुडिनि चेरुकॊनि अतडिनि  सेविंचडं) पॊंदिना, अदि ऐश्वर्यमु मरियु कैवल्यमु (आत्मानुभवमु) कंटे गॊप्पदैनप्पटिकी, ई प्रपंचंलो भागवतुल सेवकि 
-अदि सरितूगदु”,  अनि आळ्वारु तॆलुपुतुन्नारु.
+**मूडव पाशुरमु- “**नेनु ऒकवेळ भगवत् प्राप्तिनि (भगवानुडिनि चेरुकॊनि अतडिनि  सेविंचडं) पॊंदिना, अदि ऐश्वर्यमु मरियु कैवल्यमु (आत्मानुभवमु) कंटे गॊप्पदैनप्पटिकी, ई प्रपंचंलो भागवतुल सेवकि अदि सरितूगदु”,  अनि आळ्वारु तॆलुपुतुन्नारु.
 
 उऱुमो पावियेनुक्कु इव्वुलगं मून्ऱुं उडन्‌ निऱैय  
 शिऱुमा मेनि निमिर्त ऎन्‌ शॆंदामरै क्कण्‌ तिरुक्कुऱळन्  

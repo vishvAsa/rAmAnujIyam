@@ -1061,32 +1061,30 @@ nis-sIma udyat guNatvAt - nis-sIma = unlimited, udyad-guNatvAt - having superior
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
-[nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) enjoys the most glorious [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) fully and out of great devotion caused by such experience, reveals his experience to others.
+nammAzhwAr enjoys the most glorious bhagavAn fully and out of great devotion caused by such experience, reveals his experience to others.
 
-**Highlights from [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) [srIman nArAyaNan](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) who is opposite to all defects and the abode of all auspicious qualities, being the master of nithyasUris (in paramapadham), out of his unconditional grace, blessed [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) with pristine knowledge and devotion towards him. Being blessed, [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) starts engaging in service of such [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/). Thus, at the beginning of the prabandham itself, (auspicious aspects such as ) the object of glorification and reverential bowing down are highlighted.
+bhagavAn srIman nArAyaNan who is opposite to all defects and the abode of all auspicious qualities, being the master of nithyasUris (in paramapadham), out of his unconditional grace, blessed nammAzhwAr with pristine knowledge and devotion towards him. Being blessed, nammAzhwAr starts engaging in service of such bhagavAn. Thus, at the beginning of the prabandham itself, (auspicious aspects such as ) the object of glorification and reverential bowing down are highlighted.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](https://acharyas.koyil.org/index.php/2013/03/22/vadhi-kesari-azhagiya-manavala-jiyar-english/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-In this pAsuram, the summary of the first padhigam (decad) is explained. In this first pAsuram, the existence of unlimited auspicious qualities, unconditional mercy, controlling the nithyasUris and having eternal auspicious forms – all of which reveal the supremacy of [emperumAn,](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) are revealed. Having said so, [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) directs his heart to always serve such [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/).
+In this pAsuram, the summary of the first padhigam (decad) is explained. In this first pAsuram, the existence of unlimited auspicious qualities, unconditional mercy, controlling the nithyasUris and having eternal auspicious forms – all of which reveal the supremacy of emperumAn, are revealed. Having said so, nammAzhwAr directs his heart to always serve such emperumAn.
 
-**Highlights from [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-Very similar to [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s introduction.
+Very similar to nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)  **
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+nammAzhwAr first highlights the 3 main favours which are done by emperumAn towards him. First emperumAn favoured AzhwAr by showing his true nature of being filled with auspicious qualities. Then, even though AzhwAr did not have anything on his side, emperumAn blessed him with divine knowledge and devotion towards him out of his causeless mercy. Then he showed that he is the master of nithyasUris. Being favoured like this, AzhwAr directs his heart to come and serve him eternally.   
 
-[nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) first highlights the 3 main favours which are done by [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) towards him. First [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) favoured [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) by showing his true nature of being filled with auspicious qualities. Then, even though [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) did not have anything on his side, 
-[emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) blessed him with divine knowledge and devotion towards him out of his causeless mercy. Then he showed that he is the master of nithyasUris. Being favoured like this, [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) directs his heart to come and serve him eternally. **  **
+AzhwAr asks his heart to bow down to bhagavAn to be uplifted. When a river starts flooding nearby fields, the trees which stay still will be uprooted while the plants etc., which bend and tackle the flood, will survive. In the same way, after understanding the glories of bhagavAn, if one bows down in front of him, he will be uplifted.
 
-[AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) asks his heart to bow down to [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) to be uplifted. When a river starts flooding nearby fields, the trees which stay still will be uprooted while the plants etc., which bend and tackle the flood, will survive. In the same way, after understanding the glories of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), if one bows down in front of him, he will be uplifted.
+Just like lakshmaNa said he is overwhelmed with srI rAma’s auspicious qualities and became a servant to him, AzhwAr also reveals his attachment towards emperumAn and thus becoming a servant to him.
 
-Just like lakshmaNa said he is overwhelmed with srI rAma’s auspicious qualities and became a servant to him, [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) also reveals his attachment towards [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) and thus becoming a servant to him.
-
-Since, [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) showed his auspicious qualities to [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) to win him, over [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) too engages in glorifiying [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s auspicious qualities right in the beginning.
+Since, bhagavAn showed his auspicious qualities to AzhwAr to win him, over AzhwAr too engages in glorifiying bhagavAn‘s auspicious qualities right in the beginning.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -1104,7 +1102,7 @@ aruLinan – blessed (out of own mercy)
 yavanavan – one who is ancient  
 ayarvu – forgetting nature  
 aRum – does not have  
-amarargaL – nithyasUris who eternally enjoy [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)  
+amarargaL – nithyasUris who eternally enjoy bhagavAn  
 adhipathi – infinite (unchallengable) master  
 yavan – one  
 avan – his  
@@ -1118,200 +1116,71 @@ ezhu – rise and be uplifted
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-Oh my mind! Bow down with folded hands at the lotus feet of [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) and be uplifted. [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) is the famous one highlighted in authentic scriptures  as one who has unexplainable greatness which makes all other greatness non-existing. He is the one who blessed me true knowledge and devotion, out of his unconditional grace that dispelled my ignorance completely. He is the indisputable master of the nithyasUris who have no defects such as forgetful nature etc.
+Oh my mind! Bow down with folded hands at the lotus feet of emperumAn and be uplifted. emperumAn is the famous one highlighted in authentic scriptures  as one who has unexplainable greatness which makes all other greatness non-existing. He is the one who blessed me true knowledge and devotion, out of his unconditional grace that dispelled my ignorance completely. He is the indisputable master of the nithyasUris who have no defects such as forgetful nature etc.
 
-In the first line, “*nalam*” indicates the unlimited bliss or those auspicious qualities which lead to the unlimited bliss of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) . In the second line, “*nalam*” indicates devotional friendship with [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
+In the first line, “*nalam*” indicates the unlimited bliss or those auspicious qualities which lead to the unlimited bliss of bhagavAn . In the second line, “*nalam*” indicates devotional friendship with bhagavAn.
 
 Each line ending with “avan” in the end is joined with the last line and explained as well. i.e., Oh mind! bow down at the lotus feet of the one who is filled with auspicious qualities and be uplifted. Oh mind! bow down at the one lotus feet of the who bestowed me true knowledge and devotion and be uplifted. Oh mind! bow down at the one lotus feet of the who is the master of nithyasUris and be uplifted.
 
-Also, this pAsuram reveals the essence of thirumanthram. praNavam which reveals the master-servant relationship between [paramAthmA](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) and [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) is explained in first line as it explains [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) being supreme to everyone, nama: – he being upAyam is explained by the second line as it explains [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) bestowing true knowledge/devotion to [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) and finally nArAyaNAya is explained in the 3rd and 4th lines – the ultimate goal of paramapadham (3rd line) and kainkaryam (4th line).
+Also, this pAsuram reveals the essence of thirumanthram. praNavam which reveals the master-servant relationship between paramAthmA and jIvAthmA is explained in first line as it explains bhagavAn being supreme to everyone, nama: – he being upAyam is explained by the second line as it explains bhagavAn bestowing true knowledge/devotion to AzhwAr and finally nArAyaNAya is explained in the 3rd and 4th lines – the ultimate goal of paramapadham (3rd line) and kainkaryam (4th line).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-[AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) instructs his mind to engage in all types of kainkaryam at all places in all ways to [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) and be uplifted. [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is explained as having unlimited auspicious qualities such as bliss etc. He unconditionally and mercifully blessed [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) with divine blemishless knowledge and triggered great devotion towards his lotus feet. [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) is explained as the master of the infiinte divine souls in paramapadham such as Adhi sEshan, vishwaksEnar, garudAzhwAr et al who never fall from their position and already showering his mercy towards such nithyasUris.
+AzhwAr instructs his mind to engage in all types of kainkaryam at all places in all ways to bhagavAn and be uplifted. bhagavAn is explained as having unlimited auspicious qualities such as bliss etc. He unconditionally and mercifully blessed AzhwAr with divine blemishless knowledge and triggered great devotion towards his lotus feet. bhagavAn is explained as the master of the infiinte divine souls in paramapadham such as Adhi sEshan, vishwaksEnar, garudAzhwAr et al who never fall from their position and already showering his mercy towards such nithyasUris.
 
-**Highlights from [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+- *uyarvaRa uyarnalam udaiyavan* – Just like in the presence of Sun, the stars do not shine, in comparison to bhagavAn‘s glories, others’ glories do not shine at all.
+- *madhinalam* – bhakthirUpApanna gyAnam – knowledge enriched with devotion or knowledge matured into devotion.
+- *amarargaL* – usage of plural indicates that there are infinite nithyasUris.
+- *thuyaraRu sudaradi* – Is there agony for the lotus feet themselves? Yes – they consider the agony of the ones who are surrendered as their own and remove that agony.
+- Why is AzhwAr asking to worship the lotus feet instead of bhagavAn himself? Just like a nursing child will look for the mother’s bosom, adiyavan (dhAsa – servitor) will look for the lotus feet of the master.
+- Many arguments such as “brahmam is sath only without any attributes” (auspicious qualities in the first line) and “the difference between jIvAthmA and paramAthmA is artificial, on liberation they will become one” (master of nithyasUris explained in the third line) are defeated easily and AzhwAr‘s sidhdhAntham \[philosophy\] is established.
 
-- *uyarvaRa uyarnalam udaiyavan* – Just like in the presence of Sun, the
-  stars do not shine, in comparison to
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
-  glories, others’ glories do not shine at all.
-- *madhinalam* – bhakthirUpApanna gyAnam – knowledge enriched with
-  devotion or knowledge matured into devotion.
-- *amarargaL* – usage of plural indicates that there are infinite
-  nithyasUris.
-- *thuyaraRu sudaradi* – Is there agony for the lotus feet themselves?
-  Yes – they consider the agony of the ones who are surrendered as their
-  own and remove that agony.
-- Why is
-  [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
-  asking to worship the lotus feet instead of
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  himself? Just like a nursing child will look for the mother’s bosom,
-  adiyavan (dhAsa – servitor) will look for the lotus feet of the
-  master.
-- Many arguments such as “brahmam is sath only without any attributes”
-  (auspicious qualities in the first line) and “the difference between
-  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  and
-  [paramAthmA](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  is artificial, on liberation they will become one” (master of
-  nithyasUris explained in the third line) are defeated easily and
-  [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)‘s
-  sidhdhAntham \[philosophy\] is established.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)‘s vyAkyAnam**
+This reflects nampiLLai‘s vyAkyAnam mostly.
 
-This reflects [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam mostly.
+- *amararagaL* – ones who are immortal. For them death means separation from bhagavAn – there is no other death for them.
 
-- *amararagaL* – ones who are immortal. For them death means separation
-  from
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  – there is no other death for them.
-
-**Highlights from [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)  **
-
-- *uyaravaRa uyarnalam* – When thaiththirIya upanishath started enjoying
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
-  auspicious qualities, it could not even fully enjoy a single quality
-  named “Anandham” (bliss) and declared “*yathO vAchO nivarthanthE*“.
-  Each quality of
-  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
-  is infinitely great. ALavandhAr explains that
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
-  greatness over all other entities is clearly explained here.
-- *udaiyavan* – These qualities are natural for
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  instead of being accidental (acquired).
-  [kUraththAzhwAn](https://acharyas.koyil.org/index.php/2013/10/05/kurathazhwan/)
-  explains to piLLai piLLai AzhwAn that
-  [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
-  establishes
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
-  auspicious qualities right upfront and easily defeats the ones who
-  claim he is nirguNam (without any qualities – according to them).
-- *yavan* – that most famous and established personality. The
-  personality on whom these auspicious qualities are naturally and
-  fittingly visible. This means
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  by nature is great and does not depend on his qualities to prove his
-  greatness. On the other hand, this also means that
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  who is with such great auspicious qualities.
-- *mayarvaRa* – removing the agyAnam (ignorance) completely. agyAnam is
-  of 3 categories
-  - gyAna anudhaya (no knowledge at all) –  dhEhAthma abhimAnam –
-    considering body as the soul. This means, there is no knowledge
-    about
-    [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-    and considering the body itself as everything.
-  - anyathA gyAnam – dhEvathAnthara sEshathvam – considering oneself as
-    servitor of other dhEvathAs such as brahmA, rudhran, indhran et al.
-  - viparIdha gyAnam – svAthanthriyam (considering oneself as
-    independant) and svabhOgyam (considering oneself as the enjoyer)
-    like kEvalan (one who desires kaivalya mOksham).
-- *madhinalam* – some explain this as gyAnam and bhakthi. But
-  [bhattar](https://acharyas.koyil.org/index.php/2012/09/11/parasara-bhattar/)
-  explains this as gyAnam enriched with bhakthi (gyAnam matured as
-  bhakthi). This bhakthi was blessed by
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  himself and it induces kainkaryam to
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
-  When some ask
-  [embAr](https://acharyas.koyil.org/index.php/2012/09/07/embar/) if
-  [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
-  was a prapanna or bhakthi yOga nishta, he replies
-  “[AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
-  is a prapanna; but performs bhakthi to spend his time in this world”.
-- *aruLinan* – Being blessed by
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  unconditionally, AzhwAr considers himself as
-  [asath](https://granthams.koyil.org/2013/03/09/thathva-thrayam-achith-what-is-matter/)
-  (insentient) before being blessed.
-- *ayarvaRum …* – One who has a whole realm (parampadham) filled with
-  devotees who cannot sustain themselves without bhagavAn’s mercy.
-  nithyasUris are those who have no forgetfulness by the grace of
-  bhagavAn; mukthAthmAs are those who were in samsAra before with
-  forgetfulness but subsequently got relieved of the same during
-  liberation, by the grace of bhagavAn.
-- *amarargaL* – the residents of paramapadham who cannot bear separation
-  from
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
-  All of them look similar to
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  – only in the grand assembly and by seeing his divine consorts and
-  divine ornaments like srI kausthubam can bhagavAn be easily
-  identified.
-- *adhipathi* – Though there are some similarities,  he is completely
-  greater than they.
-- *thuyaraRu* – Previously AchAryas explained this as “*thuyaraRukkum*”
-  (that which dispels the agony of others).
-  [emperumAnAr](https://acharyas.koyil.org/index.php/2012/09/06/emperumanar/)
-  explained this as “*thuyaraRu sudaradi*” (the lotus feet which dispel
-  the agony of
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)).
-  As explained in srI rAmAyaNam ayOdhyA kANdam 2.42 “*vyasanEshu cha
-  manushyANAm brusam bhavathi dhukkitha:*” (when his subjects suffered,
-  srI rAma felt more agony than themselves)
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  was in pain seeing
-  [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)‘s
-  sufferings before, but seeing he has been blessed, his agony is
-  dispelled.
-- *thozhudhu* – engaging in the devotional activity which is natural for
-  the
-  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  considering the time lost in this samsAram since time immemorial.
-- *ezhu* – rise and be uplifted. From the state of “*asannEva sa
-  bhavathi*” (thaiththirIya upanishath Anandhavalli – he is not even
-  considered to be existing when he considers brahmam to be not
-  existing), he became “*santhamEnam thathO vidhu:*” (thaiththirIya
-  upanishath Anandhavalli  – others know him to be existing when he
-  knows brahmam to be existing).
-- *en mananE* – now only
-  [AzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
-  is seeing himself. He relishes his relationship with his mind now
-  having been blessed by
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
-  As explained in srIvishNu purANam 6.7.28 “*mana Eva manushyANAm
-  kAraNam bandhamOkshayO:” (*For a man, his mind is the cause for both
-  attachment to this world and liberation from this world).
-- Ones who claim that
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  does not have guNam (qualities), vigraham (form), vibhUthi (wealth)
-  are all defeated in this pAsuram itself. One need not explain the
-  opponents case and defeat it. If ones own philosophy is explained
-  clearly, that will easily defeat the opponents philosophy.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *uyaravaRa uyarnalam* – When thaiththirIya upanishath started enjoying bhagavAn‘s auspicious qualities, it could not even fully enjoy a single quality named “Anandham” (bliss) and declared “*yathO vAchO nivarthanthE*“. Each quality of emperumAn is infinitely great. ALavandhAr explains that bhagavAn‘s greatness over all other entities is clearly explained here.
+- *udaiyavan* – These qualities are natural for bhagavAn instead of being accidental (acquired). kUraththAzhwAn explains to piLLai piLLai AzhwAn that AzhwAr establishes bhagavAn‘s auspicious qualities right upfront and easily defeats the ones who claim he is nirguNam (without any qualities – according to them).
+- *yavan* – that most famous and established personality. The personality on whom these auspicious qualities are naturally and fittingly visible. This means bhagavAn by nature is great and does not depend on his qualities to prove his greatness. On the other hand, this also means that bhagavAn who is with such great auspicious qualities.
+- *mayarvaRa* – removing the agyAnam (ignorance) completely. agyAnam is of 3 categories
+  - gyAna anudhaya (no knowledge at all) –  dhEhAthma abhimAnam – considering body as the soul. This means, there is no knowledge about jIvAthmA and considering the body itself as everything.
+  - anyathA gyAnam – dhEvathAnthara sEshathvam – considering oneself as servitor of other dhEvathAs such as brahmA, rudhran, indhran et al.
+  - viparIdha gyAnam – svAthanthriyam (considering oneself as independant) and svabhOgyam (considering oneself as the enjoyer) like kEvalan (one who desires kaivalya mOksham).
+- *madhinalam* – some explain this as gyAnam and bhakthi. But bhattar explains this as gyAnam enriched with bhakthi (gyAnam matured as bhakthi). This bhakthi was blessed by bhagavAn himself and it induces kainkaryam to bhagavAn. When some ask embAr if AzhwAr was a prapanna or bhakthi yOga nishta, he replies “AzhwAr is a prapanna; but performs bhakthi to spend his time in this world”.
+- *aruLinan* – Being blessed by bhagavAn unconditionally, AzhwAr considers himself as asath (insentient) before being blessed.
+- *ayarvaRum …* – One who has a whole realm (parampadham) filled with devotees who cannot sustain themselves without bhagavAn’s mercy. nithyasUris are those who have no forgetfulness by the grace of bhagavAn; mukthAthmAs are those who were in samsAra before with forgetfulness but subsequently got relieved of the same during liberation, by the grace of bhagavAn.
+- *amarargaL* – the residents of paramapadham who cannot bear separation from bhagavAn. All of them look similar to bhagavAn – only in the grand assembly and by seeing his divine consorts and divine ornaments like srI kausthubam can bhagavAn be easily identified.
+- *adhipathi* – Though there are some similarities,  he is completely greater than they.
+- *thuyaraRu* – Previously AchAryas explained this as “*thuyaraRukkum*” (that which dispels the agony of others). emperumAnAr explained this as “*thuyaraRu sudaradi*” (the lotus feet which dispel the agony of bhagavAn). As explained in srI rAmAyaNam ayOdhyA kANdam 2.42 “*vyasanEshu cha manushyANAm brusam bhavathi dhukkitha:*” (when his subjects suffered, srI rAma felt more agony than themselves) bhagavAn was in pain seeing AzhwAr‘s sufferings before, but seeing he has been blessed, his agony is dispelled.
+- *thozhudhu* – engaging in the devotional activity which is natural for the jIvAthmA considering the time lost in this samsAram since time immemorial.
+- *ezhu* – rise and be uplifted. From the state of “*asannEva sa bhavathi*” (thaiththirIya upanishath Anandhavalli – he is not even considered to be existing when he considers brahmam to be not existing), he became “*santhamEnam thathO vidhu:*” (thaiththirIya upanishath Anandhavalli  – others know him to be existing when he knows brahmam to be existing).
+- *en mananE* – now only AzhwAr is seeing himself. He relishes his relationship with his mind now having been blessed by bhagavAn. As explained in srIvishNu purANam 6.7.28 “*mana Eva manushyANAm kAraNam bandhamOkshayO:” (*For a man, his mind is the cause for both attachment to this world and liberation from this world).
+- Ones who claim that bhagavAn does not have guNam (qualities), vigraham (form), vibhUthi (wealth) are all defeated in this pAsuram itself. One need not explain the opponents case and defeat it. If ones own philosophy is explained clearly, that will easily defeat the opponents philosophy.
 - artha panchakam is explained in this pAsuram.
-  - prApyam –
-    “[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)”
-    is explained by “*uyarvaRa uyarnalam udaiyavan – ayaravaRum
-    amarargaL adhipathi*“
-  - [virOdhi](http://ponnadi.blogspot.in/p/virodhi-pariharangal.html) –
-    “ignorance being dispelled” is explained by “*mayarvaRa*“
-  - sAdhanam (upAyam) –
-    “[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-    is the means” is explained by “*aruLinan”*
-  - palam (upEyam) – “kainkaryam is the goal” is explained by
-    “*thozhudhu ezhu*“
-  - [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-    – “the pure soul who is the qualified person to pursue the goal” is
-    explained by “*en mananE*“
+  - prApyam – “bhagavAn” is explained by “*uyarvaRa uyarnalam udaiyavan – ayaravaRum amarargaL adhipathi*“
+  - [virOdhi](http://ponnadi.blogspot.in/p/virodhi-pariharangal.html) – “ignorance being dispelled” is explained by “*mayarvaRa*“
+  - sAdhanam (upAyam) – “bhagavAn is the means” is explained by “*aruLinan”*
+  - palam (upEyam) – “kainkaryam is the goal” is explained by “*thozhudhu ezhu*“
+  - jIvAthmA – “the pure soul who is the qualified person to pursue the goal” is explained by “*en mananE*“
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-First pAsuram. In this, the existence of unlimited auspicious qualities, unconditional mercy, controlling the nithyasUris and having eternal auspicious forms – all of which reveal the supremacy of [emperumAn,](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) are revealed. Having said so, [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) directs his heart to always serve such [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/).
+First pAsuram. In this, the existence of unlimited auspicious qualities, unconditional mercy, controlling the nithyasUris and having eternal auspicious forms – all of which reveal the supremacy of emperumAn, are revealed. Having said so, nammAzhwAr directs his heart to always serve such emperumAn.
 
 *uyarvaRa uyarnalam udaiyavan yavan avan*  
 *mayarvaRa madhinalam aruLinan yavan avan*  
 *ayarvaRum amarargaL adhipathi yavan avan*  
 *thuyaraRu sudarodi thozhudhezhu en mananE*
 
-Oh my mind! Bow down with folded hands at the lotus feet of [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) and be uplifted. [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) is the famous one highlighted in authentic scriptures  as one who has inexplicable greatness which makes all other greatness non-existing. He is the one who blessed me true knowledge and devotion, out of his unconditional grace that dispelled my ignorance completely. He is the indisputable master of the nithyasUris who have no defects such as forgetful nature etc.
+Oh my mind! Bow down with folded hands at the lotus feet of emperumAn and be uplifted. emperumAn is the famous one highlighted in authentic scriptures  as one who has inexplicable greatness which makes all other greatness non-existing. He is the one who blessed me true knowledge and devotion, out of his unconditional grace that dispelled my ignorance completely. He is the indisputable master of the nithyasUris who have no defects such as forgetful nature etc.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>

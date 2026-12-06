@@ -224,25 +224,24 @@ kaDi vAr taN am tuzhAi kaNNan viNNavar perumAn vAnam paDi iRanda paraman pavitti
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the ninth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that he enjoyed [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s guNams (qualities) with great thirst and felt blissful.
+In the ninth pAsuram – AzhwAr says that he enjoyed emperumAn‘s guNams (qualities) with great thirst and felt blissful.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Ninth pAsuram – As said in thaiththirya upanishadh Anandhavalli “*sOshnuthE sarvAn kAman saha brahmaNA vipaSchithA*” (He experiences all auspicious qualities of [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is omniscient), [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that he experienced [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) and eliminated all his difficulties and becomes delighted.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Ninth pAsuram – As said in thaiththirya upanishadh Anandhavalli “*sOshnuthE sarvAn kAman saha brahmaNA vipaSchithA*” (He experiences all auspicious qualities of bhagavAn who is omniscient), AzhwAr says that he experienced bhagavAn and eliminated all his difficulties and becomes delighted.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -264,7 +263,7 @@ keda – to destroy
 padindhu – approached  
 kudaindhu – completely immersed  
 Adi – bathed (drenched/drowned)  
-adiyEn – I who am fully existing for [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)  
+adiyEn – I who am fully existing for bhagavAn  
 vAy maduththu – keeping my mouth (which is the desire that is the tool to enjoy) ready  
 parugi  – consumed it (like a very thirsty person drinking water) for full satisfaction  
 kaLiththtEn – attained unsurpassed bliss.
@@ -272,54 +271,32 @@ kaLiththtEn – attained unsurpassed bliss.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-One who is wearing fresh thuLasi which has flowing fragrance, one who is krishNa (who is submissive towards his devotees), one who is the undisputed supreme lord since he does not have a match even in paramapadham where he is the master of nithyasUris (who have matching glory), one who is so pure (that he he purifies even those who are ignorant and don’t have this proper understanding and gives them divine experience); in order to destroy the great diseases (starting with worldly attachments), I have approached [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), fully submerged, bathed, prepared the mouth and fully consumed [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) and acquired unsurpassed joy.
+One who is wearing fresh thuLasi which has flowing fragrance, one who is krishNa (who is submissive towards his devotees), one who is the undisputed supreme lord since he does not have a match even in paramapadham where he is the master of nithyasUris (who have matching glory), one who is so pure (that he he purifies even those who are ignorant and don’t have this proper understanding and gives them divine experience); in order to destroy the great diseases (starting with worldly attachments), I have approached emperumAn, fully submerged, bathed, prepared the mouth and fully consumed emperumAn and acquired unsurpassed joy.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *kadivAr thaNNanthuzhAyk kaNNan* – krishNa who is wearing thuLasi
-  garland which has abundance of fragrance; krishNa who is wearing
-  thuLasi garland which has honey flowing.
-- *viNNavar perumAn* – With this mesmerising form, he wins over
-  nithyasUris such as anantha (AdhiSEsha), garuda et al.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kadivAr thaNNanthuzhAyk kaNNan* – krishNa who is wearing thuLasi garland which has abundance of fragrance; krishNa who is wearing thuLasi garland which has honey flowing.
+- *viNNavar perumAn* – With this mesmerising form, he wins over nithyasUris such as anantha (AdhiSEsha), garuda et al.
 - *padi vAnam iRandha paraman* – 3 explanations:
   - the supreme lord to whom even those nithyasUris are no match
-  - having supremacy such that even those nithyasUris who are at par
-    with
-    [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-    are not a match for his true nature
-  - for his divine form (padi), even cloud (vAnam (sky) represents mEgam
-    (cloud)) is not a match
-- *paviththiran sIr* – having purity to make such divine beautiful form
-  available for samsAris (worldly people) too; *sIr* – such
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  auspicious qualities;
-- *sediyAr ….* – the dense/abundant difficulties (such as avidhyA
-  (ignorance) etc) of this material realm which block my experience of
-  such qualities; approached such
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
-  experienced him in all directions, deeply immersed in him; I, who am
-  fully existing for him, fully experienced him, placed my feet on the
-  heads of yama et al (won-over death) and became blissful. *vAy
-  maduththup parugi* – quenched my great thirst.
-- *kaLiththEnE* – Just like worldly matters are filled with sorrow,
-  experience of
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  is fully joyful.
+  - having supremacy such that even those nithyasUris who are at par with emperumAn are not a match for his true nature
+  - for his divine form (padi), even cloud (vAnam (sky) represents mEgam (cloud)) is not a match
+- *paviththiran sIr* – having purity to make such divine beautiful form available for samsAris (worldly people) too; *sIr* – such emperumAn‘s auspicious qualities;
+- *sediyAr ….* – the dense/abundant difficulties (such as avidhyA (ignorance) etc) of this material realm which block my experience of such qualities; approached such emperumAn, experienced him in all directions, deeply immersed in him; I, who am fully existing for him, fully experienced him, placed my feet on the heads of yama et al (won-over death) and became blissful. *vAy maduththup parugi* – quenched my great thirst.
+- *kaLiththEnE* – Just like worldly matters are filled with sorrow, experience of bhagavAn is fully joyful.
 </details>
 </details>
 </details>

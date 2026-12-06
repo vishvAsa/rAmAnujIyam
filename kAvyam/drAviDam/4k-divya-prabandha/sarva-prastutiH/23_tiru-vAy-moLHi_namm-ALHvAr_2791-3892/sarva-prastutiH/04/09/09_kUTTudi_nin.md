@@ -218,25 +218,24 @@ That I may on my head bear them and roam about.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In ninth pAsuram, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) mercifully manifests his divine presence in thirunAdu (paramapadham) to [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) to eliminate all of AzhwAr’s grief; AzhwAr, having seen it and having mercifully given up his attachment for all other matters says “you have presented your divine feet which are difficult to attain; I have enjoyed that” and feels satisfied.
+In ninth pAsuram, emperumAn mercifully manifests his divine presence in thirunAdu (paramapadham) to AzhwAr to eliminate all of AzhwAr’s grief; AzhwAr, having seen it and having mercifully given up his attachment for all other matters says “you have presented your divine feet which are difficult to attain; I have enjoyed that” and feels satisfied.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -282,46 +281,28 @@ You please accept me at your perfectly enjoyable divine feet. If one tried to se
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *kUttudhi nin kurai kazhalgaL* – Even if unqualified, you accept those
-  who are dear to you, at your divine feet. kurai – greatness or the
-  sound of the ornament.
-- *imaiyOr* … – Even brahmA et al, if you don’t consider them to be
-  acceptable, you will agitate them so that they don’t reach you.
-- *aravaNaiyAy* – This is an example for “*kUttudhi*” \[those who are
-  with him irrespective of their knowledge – since AdhiSEsha is in a
-  reptile form, he is considered as less intelligent in layman terms\].
-- *adiyEnum adhu aRivan* – I know your nature which is well revealed in
-  scriptures of this world (ithihAsams and purANams).
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kUttudhi nin kurai kazhalgaL* – Even if unqualified, you accept those who are dear to you, at your divine feet. kurai – greatness or the sound of the ornament.
+- *imaiyOr* … – Even brahmA et al, if you don’t consider them to be acceptable, you will agitate them so that they don’t reach you.
+- *aravaNaiyAy* – This is an example for “*kUttudhi*” \[those who are with him irrespective of their knowledge – since AdhiSEsha is in a reptile form, he is considered as less intelligent in layman terms\].
+- *adiyEnum adhu aRivan* – I know your nature which is well revealed in scriptures of this world (ithihAsams and purANams).
 
 How did you know \[Did you know through SAsthram\]?
 
-- *vEtkai ellAm viduththu* – Before, whatever that was not related to
-  you, did I not desire for all of them? Is there anything that I have
-  not desired in your \[material\] world? Did you not remove my
-  attachments as said in thiruviruththam 95 “*yAdhAnum paRRi nIngum
-  viradhaththai nalvIdu seydhu*” (my attitude of leaving you citing any
-  reason, was reformed by you)?
-- *un thiruvadiyE sumandhu uzhala* – To have all the attachments I had
-  in worldly matters (before), at you (now), holding on to your divine
-  feet only and having that only as my routine.
-- *kUttariya* … – You accepted me at your divine feet which are
-  difficult to attain by self-effort of even great personalities. I am
-  not saying these based on hearsay, but based on personal experience
-  \[nAn kaNdEn\].
+- *vEtkai ellAm viduththu* – Before, whatever that was not related to you, did I not desire for all of them? Is there anything that I have not desired in your \[material\] world? Did you not remove my attachments as said in thiruviruththam 95 “*yAdhAnum paRRi nIngum viradhaththai nalvIdu seydhu*” (my attitude of leaving you citing any reason, was reformed by you)?
+- *un thiruvadiyE sumandhu uzhala* – To have all the attachments I had in worldly matters (before), at you (now), holding on to your divine feet only and having that only as my routine.
+- *kUttariya* … – You accepted me at your divine feet which are difficult to attain by self-effort of even great personalities. I am not saying these based on hearsay, but based on personal experience \[nAn kaNdEn\].
 </details>
 </details>
 </details>

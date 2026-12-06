@@ -239,25 +239,24 @@ The above guNam identified by svAmi deshikan is a reflection of AzhvAr’s words
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fifth pAsuram – [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother censures [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) saying “You are not showing your mercy for this girl who is in such grief; is this the nature of your mercy?”.
+In the fifth pAsuram – parAnkuSa nAyaki‘s mother censures emperumAn saying “You are not showing your mercy for this girl who is in such grief; is this the nature of your mercy?”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother is saying “You are so pure, yet you are like this!”.
+Subsequently, parAnkuSa nAyaki‘s mother is saying “You are so pure, yet you are like this!”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Fifth pAsuram – [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says that [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is merciless since he is not coming  even after seeing her suffering.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fifth pAsuram – parAnkuSa nAyaki‘s mother says that emperumAn is merciless since he is not coming  even after seeing her suffering.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -289,62 +288,28 @@ My distinct daughter without distinguishing between day and night was blabbering
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ivaL irAp pagal vAy vereei* – As said in SrI rAmAyaNam sundhara kANdam 36.44 “*anidhras sathatham rAma: supthOpicha narOththama: \| sIthEthi madhurAm vANIm vyAharan prathibudhyathE \|\|*” (SrI rAma never sleeps, and even if he sleeps he blabbers the sweet word “sIthA” and wakes up), emperumAn should be the one blabbering your name. nampiLLai gives further explanation of this SlOkam beautifully. *anidhras sathatham rAma:* – SrI rAma who is having the wealth of being always engaged in nidhrA (deep meditation – yOga nidhrA – thinking about his own beauty since he is so attractive to all others), became sleepless. *supthOpi cha* – First saying “*sathatham anidhra:*” (always sleepless) and then saying “*supthOpi cha*” (if he sleeps) indicates that whether sleeping or awake, he is always thinking about sIthA. *narOththama:* – best among men means being very attached to his dear lover.
+- *irAp pagal* – Speaking like this since he \[AzhwAr\] first spoke in thiruviruththam 1 “*poynninRa gyAnamum*” (first prabandham first pAsuram).
+- *vAy vereei* – Not cogent speech (just blabbering); her impressions are from her teacher and she simply repeats the teacher’s words.
+- *thana kuvaLai oN kaNNa nIr koNdAL* – the eyes which are supposed to have tears of joy are now having tears of sorrow. She is having tears which would normally be seen in the eyes of those who are caught in her glance. Having tears in her water-lily like beautiful eyes.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+What should I do? (asks emperumAn)
 
-- *ivaL irAp pagal vAy vereei* – As said in SrI rAmAyaNam sundhara
-  kANdam 36.44 “*anidhras sathatham rAma: supthOpicha narOththama: \|
-  sIthEthi madhurAm vANIm vyAharan prathibudhyathE \|\|*” (SrI rAma
-  never sleeps, and even if he sleeps he blabbers the sweet word “sIthA”
-  and wakes up),
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  should be the one blabbering your name. nampiLLai gives further
-  explanation of this SlOkam beautifully. *anidhras sathatham rAma:* –
-  SrI rAma who is having the wealth of being always engaged in nidhrA
-  (deep meditation – yOga nidhrA – thinking about his own beauty since
-  he is so attractive to all others), became sleepless. *supthOpi cha* –
-  First saying “*sathatham anidhra:*” (always sleepless) and then saying
-  “*supthOpi cha*” (if he sleeps) indicates that whether sleeping or
-  awake, he is always thinking about sIthA. *narOththama:* – best among
-  men means being very attached to his dear lover.
-- *irAp pagal* – Speaking like this since he \[AzhwAr\] first spoke in
-  thiruviruththam 1 “*poynninRa gyAnamum*” (first prabandham first
-  pAsuram).
-- *vAy vereei* – Not cogent speech (just blabbering); her impressions
-  are from her teacher and she simply repeats the teacher’s words.
-- *thana kuvaLai oN kaNNa nIr koNdAL* – the eyes which are supposed to
-  have tears of joy are now having tears of sorrow. She is having tears
-  which would normally be seen in the eyes of those who are caught in
-  her glance. Having tears in her water-lily like beautiful eyes.
-
-What should I do? (asks [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/))
-
-- *vaNdu thivaLum thaN am thuzhAy kodIr* – you are not giving the fresh
-  thuLasi garland from your chest after accepting the dry garland from
-  her who is suffering in separation (you should give). Did you accept
-  the tears of the bees to give them your garland? “*thivaLum*” means
-  being there, moving around, shining.
+- *vaNdu thivaLum thaN am thuzhAy kodIr* – you are not giving the fresh thuLasi garland from your chest after accepting the dry garland from her who is suffering in separation (you should give). Did you accept the tears of the bees to give them your garland? “*thivaLum*” means being there, moving around, shining.
 - *ena* – what are these qualities?
-- *thavaLa vaNNar thagavugaLE* –
-  [embAr](http://acharyas.koyil.org/index.php/embar/) explains it as
-  [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)
-  saying “You who are pure! Where did your compassion etc
-  go?” [bhattar](http://acharyas.koyil.org/index.php/parasara-bhattar/)
-  explains it as parAnkuSa nAyaki saying (censuring
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) on
-  his lack of compassion) “A few persons like you will be sufficient for
-  weak women to perish”.
+- *thavaLa vaNNar thagavugaLE* – embAr explains it as parAnkuSa nAyaki saying “You who are pure! Where did your compassion etc go?” bhattar explains it as parAnkuSa nAyaki saying (censuring emperumAn on his lack of compassion) “A few persons like you will be sufficient for weak women to perish”.
 </details>
 </details>
 </details>

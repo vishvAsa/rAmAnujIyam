@@ -184,25 +184,24 @@ The inhabitants of the Earth having turned out to be unholy and selfish pleasure
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the tenth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I do not have the defect of needing another controller as I got to enjoy [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s merciful descending  into this material realm and returning to the danger-free thirunAdu (paramapadham)”.
+In the tenth pAsuram, AzhwAr says “I do not have the defect of needing another controller as I got to enjoy emperumAn‘s merciful descending  into this material realm and returning to the danger-free thirunAdu (paramapadham)”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I got to enjoy krishNa who is of param jyOthi (supremely radiant) nature, and who arranged the mahAbhAratha war to eliminate the burden on earth, and then ascended to his distinguished abode \[of paramapadham\]; is there any other controller for me?”.
+Subsequently, AzhwAr says “I got to enjoy krishNa who is of param jyOthi (supremely radiant) nature, and who arranged the mahAbhAratha war to eliminate the burden on earth, and then ascended to his distinguished abode \[of paramapadham\]; is there any other controller for me?”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -242,80 +241,30 @@ Ar – who?
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-krishNa who is in a radiant form, caused the great bhAratham battle in order to eliminate the great burden on earth; he performed amazing activities to destroy all the armies by surrounding them; and on completion of his task, he ascended to his distinguished abode on the paramAkASam; I got to approach and serve the divine feet of such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/); is there any other controller for me?
+krishNa who is in a radiant form, caused the great bhAratham battle in order to eliminate the great burden on earth; he performed amazing activities to destroy all the armies by surrounding them; and on completion of his task, he ascended to his distinguished abode on the paramAkASam; I got to approach and serve the divine feet of such emperumAn; is there any other controller for me?
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *maN misaip perum bAram nInga* – The evil persons increased so much
-  that even mother earth who is known as viSvambarA (all-bearing),
-  kshamA (forbearance), poRai (mercy) and who can tolerate everything
-  could not tolerate them. In thripAdh vibhUthi (paramapadham, which is
-  3 times bigger than material realm), though there are heavy persons as
-  said in purusha sUktham 1.18 “… *yathra pUrvE sAdhyAs santhi dhEvA:*”
-  (Those dhEvas in parama padham know that abode as a great one), there
-  is no burden, since they do not have any ahankAram (ego, pride). They
-  have already placed all their burdens on
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
-- *Or bhAradhamA perum pOr paNNi* – Performing the unique, great battle
-  of mahAbhAratham.
-- *mAyangaL seydhu* – Performing acts such as transforming day into
-  night, taking up arms after vowing not to do so, revealing the secrets
-  of the enemies etc.
-- *sEnaiyaip pAzh pada nURRittup pOy* – Vowed to turn the armies into
-  dust. It is said in mahAbhAratham rAjasUya parvam “*yasya manthrI cha
-  gOpthA cha suhruthchaiva janArdhana:*” (janArdhana who is the lord of
-  all the worlds and is the minister, protector and friend of arjuna).
-  Since they said “we will not let krishNa take up arms”, he defeated
-  them through cunning ways.
-- *pOy viN misaith thana dhAmamE puga mEviya sOdhi than thAL* – AzhwAr
-  is rejoicing thinking “He ascended to paramapadham leaving their
-  \[devotees\] abode \[samsAram\] only after eliminating their
-  enemies!”. Leaving this abode where they place a fake throne \[to kill
-  him\], they hurl insults on him etc and ascending to the abode where
-  everyone cares for him only! mahAbhAratham mauSala parvam “*kruthvA
-  pArAvatharaNam …*” \[The wide eyed krishNa eliminated the burden of
-  the earth\]. *pruthivyA: pArAvatharaNam – kruthvA – pruthu lOchana: –
-  mOhayithvA jagath sarvam –* He flattened the unfavourable ones with
-  his stick and the favourable ones with his divine eyes. *gathas svam
-  sthAnam uththamam* – \[ascended to his supreme abode\] *viN misaith
-  thana dhAmamE puga*. *uththamam* – Instead of having to fear for the
-  dangers caused by kamsa, dhuryOdhana et al, entered the abode where
-  everyone cares for him. On a thIrtham day \[thIrthavAri – the last day
-  of uthsavam\], mudhaliyANdAn and embAr met, said
-  “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  came with his most tender divine \[archA (deity)\] form, went around
-  for 10 days amidst many crores of people who are filled with ahankAram
-  (ego) and mamakAram (possessiveness)”, offered obeisances to each
-  other and embraced each other – nanjIyar mercifully used to say that
-  he personally witnessed it.
-- *naNNi nAn vaNangap peRREn* – Unlike kAlayavana and jarAsandha who
-  approached
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) to
-  fight with him, I approached him properly \[with humble attitude\].
-- *enakkAr piRar nAyagarE* – Who \[else other than emperumAn\] is the
-  controller for me who could enjoy starting with his birth, his favours
-  to his devotees by escaping the dangers which were aimed at him, and
-  finally entered his own divine abode? It appears that AzhwAr has
-  forgotten what he said in [thiruvAimozhi
-  3.7.1](https://divyaprabandham.koyil.org/index.php/2016/09/thiruvaimozhi-3-7-1-payilum-sudaroli/)
-  “*payilum thiruvudaiyAr yavarElum*” (anyone who has the wealth of
-  worshipping emperumAn); but then, AzhwAr does not treat them as others
-  \[i.e., different from himself\].
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *maN misaip perum bAram nInga* – The evil persons increased so much that even mother earth who is known as viSvambarA (all-bearing), kshamA (forbearance), poRai (mercy) and who can tolerate everything could not tolerate them. In thripAdh vibhUthi (paramapadham, which is 3 times bigger than material realm), though there are heavy persons as said in purusha sUktham 1.18 “… *yathra pUrvE sAdhyAs santhi dhEvA:*” (Those dhEvas in parama padham know that abode as a great one), there is no burden, since they do not have any ahankAram (ego, pride). They have already placed all their burdens on emperumAn.
+- *Or bhAradhamA perum pOr paNNi* – Performing the unique, great battle of mahAbhAratham.
+- *mAyangaL seydhu* – Performing acts such as transforming day into night, taking up arms after vowing not to do so, revealing the secrets of the enemies etc.
+- *sEnaiyaip pAzh pada nURRittup pOy* – Vowed to turn the armies into dust. It is said in mahAbhAratham rAjasUya parvam “*yasya manthrI cha gOpthA cha suhruthchaiva janArdhana:*” (janArdhana who is the lord of all the worlds and is the minister, protector and friend of arjuna). Since they said “we will not let krishNa take up arms”, he defeated them through cunning ways.
+- *pOy viN misaith thana dhAmamE puga mEviya sOdhi than thAL* – AzhwAr is rejoicing thinking “He ascended to paramapadham leaving their \[devotees\] abode \[samsAram\] only after eliminating their enemies!”. Leaving this abode where they place a fake throne \[to kill him\], they hurl insults on him etc and ascending to the abode where everyone cares for him only! mahAbhAratham mauSala parvam “*kruthvA pArAvatharaNam …*” \[The wide eyed krishNa eliminated the burden of the earth\]. *pruthivyA: pArAvatharaNam – kruthvA – pruthu lOchana: – mOhayithvA jagath sarvam –* He flattened the unfavourable ones with his stick and the favourable ones with his divine eyes. *gathas svam sthAnam uththamam* – \[ascended to his supreme abode\] *viN misaith thana dhAmamE puga*. *uththamam* – Instead of having to fear for the dangers caused by kamsa, dhuryOdhana et al, entered the abode where everyone cares for him. On a thIrtham day \[thIrthavAri – the last day of uthsavam\], mudhaliyANdAn and embAr met, said “emperumAn came with his most tender divine \[archA (deity)\] form, went around for 10 days amidst many crores of people who are filled with ahankAram (ego) and mamakAram (possessiveness)”, offered obeisances to each other and embraced each other – nanjIyar mercifully used to say that he personally witnessed it.
+- *naNNi nAn vaNangap peRREn* – Unlike kAlayavana and jarAsandha who approached emperumAn to fight with him, I approached him properly \[with humble attitude\].
+- *enakkAr piRar nAyagarE* – Who \[else other than emperumAn\] is the controller for me who could enjoy starting with his birth, his favours to his devotees by escaping the dangers which were aimed at him, and finally entered his own divine abode? It appears that AzhwAr has forgotten what he said in thiruvAimozhi 3.7.1 “*payilum thiruvudaiyAr yavarElum*” (anyone who has the wealth of worshipping emperumAn); but then, AzhwAr does not treat them as others \[i.e., different from himself\].
 </details>
 </details>
 </details>

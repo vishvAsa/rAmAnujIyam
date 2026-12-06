@@ -178,25 +178,24 @@ The Lord at Tirumōkūr having attracted the Āḻvār by revealing His glory, a
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fifth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Come to surrender unto thirumOgUr where emperumAn has mercifully arrived and stood”.
+In the fifth pAsuram, AzhwAr says “Come to surrender unto thirumOgUr where emperumAn has mercifully arrived and stood”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -231,53 +230,31 @@ Oh you who are desirous! Come! emperumAn who is enjoyable for us, who is having 
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *thoNdIr vammin* – Oh those who are desirous in bhagavath vishayam!
-  Come!
-- *nam sudar oLi oru thani mudhalvan* –  One who is endlessly radiant
-  and who is himself the three types of causes. “nam” indicates the
-  well-known nature of the pramANam (source of knowledge). Alternatively
-  it indicates that he is the one who revealed his physical beauty and
-  his aptness due to being the cause.
-- *aNdam mU ulagaLandhavan* – One who is beyond the oval-shaped
-  universe. One who measured and accepted the three kinds of worlds
-  inside the universe which were stolen by mahAbali. Not only does he
-  create the universe, but he also protects it by walking all the way
-  when the created universe is claimed by strong persons.
-- *aNi thirumOgUr* – The abode which is a decoration for him; or, the
-  abode which is a decoration for the material realm.
-- *eN dhisaiyum …* – To have sweet sugarcane and paddy crops growing in
-  all directions.
-- *koNda kOyil* – The abode which was accepted by him in his divine
-  heart. The paddy crop appears to be giving shade for the sugarcane
-  \[it is that tall\]. Due to his presence, the town remained as said in
-  SrI rAmAyaNam yudhdha kANdam 127.19 “*akAla palinO vrukshA:*” (the
-  trees blossomed in non-season).
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thoNdIr vammin* – Oh those who are desirous in bhagavath vishayam! Come!
+- *nam sudar oLi oru thani mudhalvan* –  One who is endlessly radiant and who is himself the three types of causes. “nam” indicates the well-known nature of the pramANam (source of knowledge). Alternatively it indicates that he is the one who revealed his physical beauty and his aptness due to being the cause.
+- *aNdam mU ulagaLandhavan* – One who is beyond the oval-shaped universe. One who measured and accepted the three kinds of worlds inside the universe which were stolen by mahAbali. Not only does he create the universe, but he also protects it by walking all the way when the created universe is claimed by strong persons.
+- *aNi thirumOgUr* – The abode which is a decoration for him; or, the abode which is a decoration for the material realm.
+- *eN dhisaiyum …* – To have sweet sugarcane and paddy crops growing in all directions.
+- *koNda kOyil* – The abode which was accepted by him in his divine heart. The paddy crop appears to be giving shade for the sugarcane \[it is that tall\]. Due to his presence, the town remained as said in SrI rAmAyaNam yudhdha kANdam 127.19 “*akAla palinO vrukshA:*” (the trees blossomed in non-season).
 - *valam seydhu* – circumambulating etc.
-- *ingu Adudhum kUththE* – We will enjoy at thirumOgUr, the same
-  enjoyment which will be enjoyed there in paramapadham as said in
-  thaiththirIya upanishath “*ahamannam ahamannam ahamannam:*” (I am the
-  food and I am the consumer of food\[repeated thrice\] – residents of
-  parampadham are enjoyed by emperumAn and they in turn enjoy
-  emperumAn).
+- *ingu Adudhum kUththE* – We will enjoy at thirumOgUr, the same enjoyment which will be enjoyed there in paramapadham as said in thaiththirIya upanishath “*ahamannam ahamannam ahamannam:*” (I am the food and I am the consumer of food\[repeated thrice\] – residents of parampadham are enjoyed by emperumAn and they in turn enjoy emperumAn).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Fifth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Come to surrender unto thirumOgUr where emperumAn has mercifully arrived and stood”.
+Fifth pAsuram. AzhwAr says “Come to surrender unto thirumOgUr where emperumAn has mercifully arrived and stood”.
 
 *thoNdIr! vammin nam sudaroLi oru thani mudhalvan*  
 *aNdamUvulagaLandhavan aNi thirumOgUr*  

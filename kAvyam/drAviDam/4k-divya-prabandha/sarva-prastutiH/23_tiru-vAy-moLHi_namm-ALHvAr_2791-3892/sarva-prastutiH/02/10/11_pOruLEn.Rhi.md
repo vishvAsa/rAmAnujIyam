@@ -388,25 +388,24 @@ Will cut out *Saṃsāra* and put us at His merciful feet.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the end – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “This thiruvAimozhi (decad) itself will end the bondage (to this materialistic realm) of those who learned it and will unite them with the divine feet of azhagar [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)“.
+In the end – AzhwAr says “This thiruvAimozhi (decad) itself will end the bondage (to this materialistic realm) of those who learned it and will unite them with the divine feet of azhagar emperumAn“.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explains reaching [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) as the result of this decad.
+Subsequently, AzhwAr explains reaching bhagavAn as the result of this decad.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -419,212 +418,103 @@ padaiththavan – one who created
 pugazh mEl – on the qualities (such as dhayA (mercy), kshamA (patience), audhArya (generosity) etc)  
 maruL il – being devoid of ignorance  
 vaN – distinct/beautiful  
-kurugUr – being the leader of [AzhwArthirunagari](http://azhwarthirunagari.koyil.org/)  
+kurugUr – being the leader of AzhwArthirunagari  
 vaN – being most generous  
 SatakOpan – nammAzhwAr  
 theruL – true knowledge  
-koLLa – (for the [jIvAthmAs](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/) to) accept  
+koLLa – (for the jIvAthmAs to) accept  
 sonna – mercifully explained  
 Or – distinct  
 AyiraththuL – among the thousand pAsurams  
 ippaththum – this decad  
 mudiththu – will eradicate samsAram (bondage in this material realm)  
-aruL udaiyavan – azhagar [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is completely merciful  
+aruL udaiyavan – azhagar emperumAn who is completely merciful  
 thAL – divine feet  
 aNaivikkum – will enable reaching that
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-The most generous [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who is the leader of the distinct/beautiful [AzhwArthirunagari](http://azhwarthirunagari.koyil.org/), being devoid of ignorance, mercifully explained the true knowledge to the [jIvAthmAs](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/), in this decad which is among the distinct thousand pAsurams, glorifying the qualities (such as dhayA (mercy), kshamA (patience), audhArya (generosity) etc) of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who created this world, to have the result (of getting the friendship of his devotees); such decad itself will eradicate samsAram (bondage in this material realm) and enable reaching the divine feet of azhagar emperumAn who is completely merciful.
+The most generous nammAzhwAr who is the leader of the distinct/beautiful AzhwArthirunagari, being devoid of ignorance, mercifully explained the true knowledge to the jIvAthmAs, in this decad which is among the distinct thousand pAsurams, glorifying the qualities (such as dhayA (mercy), kshamA (patience), audhArya (generosity) etc) of emperumAn who created this world, to have the result (of getting the friendship of his devotees); such decad itself will eradicate samsAram (bondage in this material realm) and enable reaching the divine feet of azhagar emperumAn who is completely merciful.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *poruL* … – This decad was mercifully sung by
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who doesn’t
-  have even a trace of ignorance, in the matter of the auspicious
-  qualities of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  created the universes thinking that they will be of use \[i.e., the
-  people of these universes will try to learn the truth and reach him\].
-  emperumAn, after creating the universes and bestowing body/senses to
-  the
-  [jIvAthmAs](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/),
-  if they become attached to worldly pleasures and go astray, instead of
-  thinking “my goal is not accomplished” and stopping doing it, will
-  repeatedly do this creation \[creation, sustenance and annihilation\]
-  thinking “if not today, some day, someone will reach me”;
-- *maruL il …* – Since
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) was bestowed
-  pristine knowledge/devotion by
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  himself, he would have no confusion about the auspicious qualities of
-  bhagavAn.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *poruL* … – This decad was mercifully sung by AzhwAr who doesn’t have even a trace of ignorance, in the matter of the auspicious qualities of emperumAn who created the universes thinking that they will be of use \[i.e., the people of these universes will try to learn the truth and reach him\]. emperumAn, after creating the universes and bestowing body/senses to the jIvAthmAs, if they become attached to worldly pleasures and go astray, instead of thinking “my goal is not accomplished” and stopping doing it, will repeatedly do this creation \[creation, sustenance and annihilation\] thinking “if not today, some day, someone will reach me”;
+- *maruL il …* – Since AzhwAr was bestowed pristine knowledge/devotion by bhagavAn himself, he would have no confusion about the auspicious qualities of bhagavAn.
 
 And the prabandham is,
 
-- *theruL koLLach chonna OrAyiram* – For
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), there was
-  ignorance \[in infinite number of previous lives\] and it was
-  eliminated \[by
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  in this life\]; but for those who learn AzhwAr’s prabandham, their
-  ignorance will be immediately eliminated and they will acquire pure
-  knowledge. ISwara is the source for his knowledge; he is the source
-  for our knowledge.
+- *theruL koLLach chonna OrAyiram* – For AzhwAr, there was ignorance \[in infinite number of previous lives\] and it was eliminated \[by bhagavAn in this life\]; but for those who learn AzhwAr’s prabandham, their ignorance will be immediately eliminated and they will acquire pure knowledge. ISwara is the source for his knowledge; he is the source for our knowledge.
 
 What does the prabandham do?
 
-- *aruL udaiyavan* … – bhagavAn is identified by his mercy \[that is the
-  unique differentiating factor for him from others\]. This decad will
-  unite the
-  [jIvAthmAs](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-  with the divine feet of the one who is filled with mercy.
+- *aruL udaiyavan* … – bhagavAn is identified by his mercy \[that is the unique differentiating factor for him from others\]. This decad will unite the jIvAthmAs with the divine feet of the one who is filled with mercy.
 
 While doing so,
 
-- *mudiththE* – It will eradicate the bondage in this samsAram (material
-  realm) with its impressions (any trace of subconscious attachment) and
-  unite them with the divine feet of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/). It
-  is not just a tool to instil knowledge, it will literally be in
-  action, uniting us with the divine feet of emperumAn.
+- *mudiththE* – It will eradicate the bondage in this samsAram (material realm) with its impressions (any trace of subconscious attachment) and unite them with the divine feet of emperumAn. It is not just a tool to instil knowledge, it will literally be in action, uniting us with the divine feet of emperumAn.
 
 Finally, nampiLLai summarizes the contents of this decad briefly.
 
-- In the [first
-  pAsuram](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-10-1-kilaroli-ilamai/),
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) said
-  “quickly take shelter of thirumalai (divine hill)”.
-- In the [second
-  pAsuram](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-10-2-sadhirila-madavar/),
-  he said “take shelter of the dhivyadhESam attached to the divine
-  hill”.
-- In the [third
-  pAsuram](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-10-3-payanalla-seydhu/),
-  he said “even the neighbouring hill of the thirumalai is sufficient
-  \[for our being uplifted\]”.
-- In the [fourth
-  pAsuram](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-10-4-karumavan-pasam/),
-  he instructed us to take shelter of thirumalai again as done in
-  [kaNNinuN chiRuth thAmbu
-  3](https://divyaprabandham.koyil.org/index.php/2015/01/kanninun-chiru-thambu-3-thirithanthagilum/)
-  “*thiridhandhAgilum*” (even if done again).
-- In the [fifth
-  pAsuram](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-10-5-thiramudai-valaththal/), 
-  he said “take shelter of the outer hill around the thirumalai”.
-- In the [sixth
-  pAsuram](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-10-6-kiriyena-ninaimin/),
-  he said “it is sufficient to think about the path that leads to
-  thirumalai”.
-- In the [seventh
-  pAsuram](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-10-7-nalamena-ninaimin/),
-  he instructed us to take shelter of the hill that is attached to the
-  path that leads to thirumalai.
-- In the [eighth
-  pAsuram](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-10-8-valam-seydhu/),
-  he said “thirumalai is the ultimate goal since it is the goal for
-  nithyasUris too”.
-- In the [ninth
-  pAsuram](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-10-9-vazhakkena-ninaimin/), 
-  he insisted that the firm belief in “We will worship thirumalai” is
-  required.
-- In the [tenth
-  pAsuram](https://divyaprabandham.koyil.org/index.php/2016/07/thiruvaimozhi-2-10-10-sudhenru-kalavum/),
-  he concluded that taking shelter of thirumalai is the goal with
-  respect to all aspects.
-- In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
-  mercifully explained the result for those who learn this decad.
+- In the first pAsuram, AzhwAr said “quickly take shelter of thirumalai (divine hill)”.
+- In the second pAsuram, he said “take shelter of the dhivyadhESam attached to the divine hill”.
+- In the third pAsuram, he said “even the neighbouring hill of the thirumalai is sufficient \[for our being uplifted\]”.
+- In the fourth pAsuram, he instructed us to take shelter of thirumalai again as done in kaNNinuN chiRuth thAmbu 3 “*thiridhandhAgilum*” (even if done again).
+- In the fifth pAsuram, he said “take shelter of the outer hill around the thirumalai”.
+- In the sixth pAsuram, he said “it is sufficient to think about the path that leads to thirumalai”.
+- In the seventh pAsuram, he instructed us to take shelter of the hill that is attached to the path that leads to thirumalai.
+- In the eighth pAsuram, he said “thirumalai is the ultimate goal since it is the goal for nithyasUris too”.
+- In the ninth pAsuram, he insisted that the firm belief in “We will worship thirumalai” is required.
+- In the tenth pAsuram, he concluded that taking shelter of thirumalai is the goal with respect to all aspects.
+- In the end, AzhwAr mercifully explained the result for those who learn this decad.
 
 nampiLLai also briefly summarizes each decad of this centum in the end.
 
-- In the [first
-  decad](https://divyaprabandham.koyil.org/index.php/2015/11/thiruvaimozhi-2-1-vayum/),
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) said that
-  since
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
-  most distinct/beautiful as said in [thiruvAimozhi
-  1.10.11](https://divyaprabandham.koyil.org/index.php/2015/10/thiruvaimozhi-1-10-11-maniyai-vanavar/)
-  “*maNiyai vAnavar kaNNAnaith thannadhOr aNiyai*“, he will make those
-  who are separated from him to crave for him.
-- In the [second
-  decad](https://divyaprabandham.koyil.org/index.php/2016/01/thiruvaimozhi-2-2-thinnan/),
-  he said “Even when united with him, he will make others fully forget
-  about everything else”.
-- In the [third
-  decad](https://divyaprabandham.koyil.org/index.php/2016/02/thiruvaimozhi-2-3-unil-vazh/),
-  he said “emperumAn with whom he united is greatly joyful”.
-- In the [fourth
-  decad](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-4-adiyadi/),
-  he became bewildered since he did not unite and enjoy
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  with those great leaders (nithyasUris) who are experts in emperumAn’s
-  aspects.
-- In the [fifth
-  decad](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-5-andhamaththanbu/),
-  he explained emperumAn uniting with him as he desired.
-- In the [sixth
-  decad](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-6-vaikundha/),
-  he said
-  “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  would doubt unnecessarily that
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) may leave”.
-- In the [seventh
-  decad](https://divyaprabandham.koyil.org/index.php/2016/04/thiruvaimozhi-2-7-kesavan-thamar/),
-  he explained how
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  pursued those who are related to
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) and his
-  relatives.
-- In the [eighth
-  decad](https://divyaprabandham.koyil.org/index.php/2016/05/thiruvaimozhi-2-8-anaivadhu/),
-  he explained
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  mOksha pradhathvam (ability to bestow liberation).
-- In the [ninth
-  decad](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-9-emmavidu/),
-  he established the goal clearly.
-- In the [tenth
-  decad](https://divyaprabandham.koyil.org/index.php/2016/06/thiruvaimozhi-2-10-kilaroli/),
-  he advised everyone to take shelter of thirumalai (the divine hill of
-  thirumAlirunjOlai) to acquire the goal established previously.
+- In the first decad, AzhwAr said that since emperumAn is most distinct/beautiful as said in thiruvAimozhi 1.10.11 “*maNiyai vAnavar kaNNAnaith thannadhOr aNiyai*“, he will make those who are separated from him to crave for him.
+- In the second decad, he said “Even when united with him, he will make others fully forget about everything else”.
+- In the third decad, he said “emperumAn with whom he united is greatly joyful”.
+- In the fourth decad, he became bewildered since he did not unite and enjoy emperumAn with those great leaders (nithyasUris) who are experts in emperumAn’s aspects.
+- In the fifth decad, he explained emperumAn uniting with him as he desired.
+- In the sixth decad, he said “emperumAn would doubt unnecessarily that AzhwAr may leave”.
+- In the seventh decad, he explained how emperumAn pursued those who are related to AzhwAr and his relatives.
+- In the eighth decad, he explained emperumAn‘s mOksha pradhathvam (ability to bestow liberation).
+- In the ninth decad, he established the goal clearly.
+- In the tenth decad, he advised everyone to take shelter of thirumalai (the divine hill of thirumAlirunjOlai) to acquire the goal established previously.
 
-[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) thiruvadigaLE SaraNam  
-[emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/) thiruvadigaLE SaraNam  
-[piLLAn](http://acharyas.koyil.org/index.php/pillan/) thiruvadigaLE SaraNam  
-[nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) thiruvadigaLE SaraNam  
-[nampiLLai](http://acharyas.koyil.org/index.php/nampillai/) thiruvadigaLE SaraNam  
-[vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/) thiruvadigaLE SaraNam  
-[periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/) thiruvadigaLE SaraNam  
-[vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/) thiruvadigaLE SaraNam  
-[jIyar](http://acharyas.koyil.org/index.php/mamunigal/) thiruvadigaLE SaraNam
+AzhwAr thiruvadigaLE SaraNam  
+emperumAnAr thiruvadigaLE SaraNam  
+piLLAn thiruvadigaLE SaraNam  
+nanjIyar thiruvadigaLE SaraNam  
+nampiLLai thiruvadigaLE SaraNam  
+vadakkuth thiruvIdhip piLLai thiruvadigaLE SaraNam  
+periyavAchchAn piLLai thiruvadigaLE SaraNam  
+vAdhi kEsari azhagiya maNavALa jIyar thiruvadigaLE SaraNam  
+jIyar thiruvadigaLE SaraNam
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Eleventh pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “This thiruvAimozhi (decad) itself will end the bondage (to this materialistic realm) of those who learnt it and will unite them with the divine feet of azhagar [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)“.
+Eleventh pAsuram. AzhwAr says “This thiruvAimozhi (decad) itself will end the bondage (to this materialistic realm) of those who learnt it and will unite them with the divine feet of azhagar emperumAn“.
 
 *poruL enRu ivvulagam padaiththavan pugazh mEl*  
 *maruLil vaN kurugUr vaN SatakOpan*  
 *theruL koLLach chonna OrAyiraththuL ippaththu*  
 *aruL udaiyavan thAL aNaivikkum mudiththE*
 
-The most generous [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who is the leader of the distinct/beautiful [AzhwArthirunagari](http://azhwarthirunagari.koyil.org/), being devoid of ignorance, mercifully explained the true knowledge to the [jIvAthmAs](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/), in this decad which is among the distinct thousand pAsurams, glorifying the qualities (such as dhayA (mercy), kshamA (patience), audhArya (generosity) etc) of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who created this world, to have the result (of getting the friendship of his devotees); such decad itself will eradicate samsAram (bondage in this material realm) and enable reaching the divine feet of azhagar emperumAn who is completely merciful.
+The most generous nammAzhwAr who is the leader of the distinct/beautiful AzhwArthirunagari, being devoid of ignorance, mercifully explained the true knowledge to the jIvAthmAs, in this decad which is among the distinct thousand pAsurams, glorifying the qualities (such as dhayA (mercy), kshamA (patience), audhArya (generosity) etc) of emperumAn who created this world, to have the result (of getting the friendship of his devotees); such decad itself will eradicate samsAram (bondage in this material realm) and enable reaching the divine feet of azhagar emperumAn who is completely merciful.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
@@ -642,15 +532,6 @@ The most generous [nammAzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) 
 आश्रितों के हित को प्रयोजन मानकर इस सँसार के सृष्टिकर्ता के दया, क्षमा, औदार्य जैसे कल्याण गुणों के विषय में , किँचित भी अज्ञान रहित, उत्तम क्षेत्र आल्वारतिरुनगरि के प्रधान, अत्यंत दयाळू नम्माळ्वार के द्वारा , जीवात्माओं को सच्चे ज्ञान की प्राप्ति केलिए और सँसार से विमुक्त कृपाळु अळगर के दिव्य चरणकमलोँ तक पहुंचाने वाले है, अद्वितीय हज़ार पासुरमो में यह पदिगम। 
 
 अडियेन प्रीती रामानुज दासि
-
-आधार : <https://divyaprabandham.koyil.org/index.php/2020/05/thiruvaimozhi-2-10-tamil-simple/>
-
-archived in [https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.org/)
-
-प्रमेय (लक्ष्य) – [https://koyil.org](https://koyil.org/)  
-प्रमाण (शास्त्र) – [http://granthams.koyil.org](http://granthams.koyil.org/)  
-प्रमाता (आचार्य) – [http://acharyas.koyil.org](http://acharyas.koyil.org/)  
-श्रीवैष्णव शिक्षा/बालकों का पोर्टल – [http://pillai.koyil.org](https://pillai.koyil.org/)
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
@@ -663,16 +544,6 @@ archived in [https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.o
 *अरुळ् उडैयवऩ् ताळ् अणैविक्कुम् मुडित्ते*
 
 अडियार्गळिऩ् अऩुगूलम् प्रयोजऩम् ऎऩ्ऱु इन्द उलगत्तैप् पडैत्तवऩुडैय तयै, क्षमै मुदलिय कुणङ्गळिऩ् पॆरुमै विषयमाग, अऱियामै सऱ्ऱुम् इल्लादवराय्, उयर्न्ददाऩ आऴ्वार्दिरुनगरिक्कुत् तलैवराय्, पॆरिय वळ्ळलाऩ नम्माऴ्वार्, उण्मै ञाऩमाऩदु आत्माक्कळ् पॆऱुम्बडि अरुळिच्चॆय्द तऩित्तुवम् वाय्न्द आयिरत्तुळ् इन्दप् पदिगमाऩदु, संसारत्तै अऴित्तु परिबूर्ण क्रुबैयैयुडैय अऴगरुडैय तिरुवडिगळैप् पॆऱ्ऱुक् कॊडुक्कुम्।
-
-अडियेऩ् सारदि रामाऩुज तासऩ्
-
-वलैत्तळम् – 
-[https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.org/)
-
-प्रमेयम् (कुऱिक्कोळ्) – <https://koyil.org>  
-प्रमाणम् (क्रन्दङ्गळ्) – <http://granthams.koyil.org/>  
-प्रमादा (आसार्यर्गळ्) – <http://acharyas.koyil.org>  
-श्रीवैष्णवक् कल्वि वलैत्तळम् – <http://pillai.koyil.org>
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
@@ -684,18 +555,7 @@ archived in [https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.o
 तॆरुळ् कॊळ्ळ चॊन्न ओरायिरत्तुळ् इप्पत्तु  
 अरुळ् उडयवन् ताळ् अणैविक्कुम् मुडित्ते!  **
   
-ई जगत्तन्नु सृष्टिसि भक्तरल्लि सत्संगवन्नु फलितांशवागि उंटु माडुव ऎंपॆरुमानिन दया, क्षमा औदार्य इत्यादि कल्याण गुणगळन्नु वैभवीकरिसुव विशिष्टवाद साविर पासुरगळल्लि ऒंदाद ई पदिगॆयल्लि (decad) सुंदरवाद, विशिष्टवाद आऴ्वार्तिरुनगरिय नायकराद उदारवाद नम्माऴ्वार् अत्यंत करुणॆयिंद जीवात्मरिगॆ सत्यवाद ज्ञानवन्नु उपदेशिसुत्तारॆ. इंतह पदिगवे( १० पासुरगळ ऒंदु जॊतॆ decad) संसारवन्नु(वस्तु लोकद बंधनगळन्नु) निर्मूल माडि करुणामयनाद सुंदरनाद आ ऎंपॆरुमानिन **पादकमलगळन्नु** सेरुवंतॆ माडुत्तदॆ!  
-  
-मूल- <https://divyaprabandham.koyil.org/index.php/2020/05/thiruvaimozhi-2-10-simple/>  
-  
-अडियेन् रूप रामानुज दासि
-
-आर्कैव् माडलागिदॆ : [https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.org/)
-
-प्रमेयं (लक्ष्य) – [https://koyil.org](https://koyil.org/)  
-प्रमाणं (धर्मग्रंथगळु) – [http://granthams.koyil.org](http://granthams.koyil.org/)  
-प्रमाता (बोधकरु) – [http://acharyas.koyil.org](http://acharyas.koyil.org/)  
-श्रीवैष्णव शिक्षण/मक्कळ पोर्टल् – [http://pillai.koyil.org](https://pillai.koyil.org/)
+ई जगत्तन्नु सृष्टिसि भक्तरल्लि सत्संगवन्नु फलितांशवागि उंटु माडुव ऎंपॆरुमानिन दया, क्षमा औदार्य इत्यादि कल्याण गुणगळन्नु वैभवीकरिसुव विशिष्टवाद साविर पासुरगळल्लि ऒंदाद ई पदिगॆयल्लि (decad) सुंदरवाद, विशिष्टवाद आऴ्वार्तिरुनगरिय नायकराद उदारवाद नम्माऴ्वार् अत्यंत करुणॆयिंद जीवात्मरिगॆ सत्यवाद ज्ञानवन्नु उपदेशिसुत्तारॆ. इंतह पदिगवे( १० पासुरगळ ऒंदु जॊतॆ decad) संसारवन्नु(वस्तु लोकद बंधनगळन्नु) निर्मूल माडि करुणामयनाद सुंदरनाद आ ऎंपॆरुमानिन **पादकमलगळन्नु** सेरुवंतॆ माडुत्तदॆ!
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
@@ -708,17 +568,6 @@ archived in [https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.o
 अरुळुडै यवन् ताळ्‌ अणैविक्कुं मुडित्ते
 
 अंदमैन अळ्वार्तिरुनगरिकि नायकुडु, अत्यंत उदारुडु अयिन नम्माळ्वार्, महा ज्ञानुडु, महा कृपतो जीवात्मकि वास्थव ज्ञानान्नि विवरिंचिन वारि वॆय्यि पासुरमुललो ई दशाब्दं विलक्षणमैनदि. ई प्रपंचान्नि सृष्टिंचिन भगवान् यॊक्क दय, क्षम, औदार्यमु मॊदलैन गुणालनु किर्तिस्तुंदि. अटुवंटि ई दशाब्दं मन  संसार बंधमुलनु निर्मूलिंचि करुणामयुडैन अळगर् ऎंबॆरुमान् यॊक्क दिव्य पादालनु चेरुकुनेला चेस्तुंदि.
-
-अडियेन् श्रीदेवि रामानुजदासि
-
-मूलमु : <https://divyaprabandham.koyil.org/index.php/2020/05/thiruvaimozhi-2-10-simple/>
-
-पॊंदुपरिचिन स्थानमु – <https://divyaprabandham.koyil.org/>
-
-प्रमेयमु (गम्यमु) – [https://koyil.org](https://koyil.org/)  
-प्रमाणमु (प्रमाण ग्रंथमुलु) – <http://granthams.koyil.org>  
-प्रमात (आचार्युलु) – <http://acharyas.koyil.org>  
-श्रीवैष्णव विद्य / पिल्लल कोसं – [http://pillai.koyil.org](https://pillai.koyil.org/)
 </details>
 </details>
 </details>

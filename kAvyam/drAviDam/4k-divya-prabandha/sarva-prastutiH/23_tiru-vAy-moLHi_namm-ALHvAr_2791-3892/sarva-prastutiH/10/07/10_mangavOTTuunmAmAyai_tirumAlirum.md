@@ -179,24 +179,23 @@ physical body and argue his case for the discarding of this body. The Lord would
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the tenth pAsuram, even after [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) praying to emperumAn, emperumAn did not accept AzhwAr’s words due to his attachment towards AzhwAr’s body; hence AzhwAr informs emperumAn about the prakruthi which is made of twenty four elements, which is to be given up and requests emperumAn to mercifully eliminate it, without having any desire for it.
+In the tenth pAsuram, even after AzhwAr praying to emperumAn, emperumAn did not accept AzhwAr’s words due to his attachment towards AzhwAr’s body; hence AzhwAr informs emperumAn about the prakruthi which is made of twenty four elements, which is to be given up and requests emperumAn to mercifully eliminate it, without having any desire for it.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
 Tenth pAsuram. Even after AzhwAr’s insistence, emperumAn was not listening to him as if he is playing chess; emperumAn asks “What are you talking about! While applying sandalwood paste, would one break the container?” \[Hence\] AzhwAr again says “let it be destroyed”.
 </details>
 
@@ -232,73 +231,27 @@ Oh one who is eternally residing in thirumAlirunjOlai hill, being the one who is
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *un mA mAyai mangavottu* – Agree to let this body which was bound by
-  you so tightly, which cannot be removed by anyone, to be destroyed.
-  emperumAn says “If you understand that it has to be given up, why
-  don’t you just leave it? Why should I agree for that?” \[AzhwAr says\]
-  “How can I, who am incapable, leave the bondage which was caused by
-  sarvaSakthi (omnipotent lord)? Did you not say in [SrI bhagavath gIthA
-  7-14](http://githa.koyil.org/index.php/7-14/) ‘*mama mAyA
-  dhurathyayA’* (it is difficult to crossover my primordial matter)”?
-- *thirumAlirunjOlai mEya nangaL kOnE* – Though having paramapadham as
-  your divine assembly, did you not give it up and arrive in
-  thirumAlirunjOlai hill ahead of me, to follow my orders? If you were
-  to do it as per your will, would you have not taken me from there
-  itself? Oh one who arrived and stood in thirumAlirunjOlai to announce
-  to me your lordship and my servitude!
-- *yAnE Agi ennai aLiththAnE* – Why are you, who carry my thoughts and
-  act to fulfil them, remaining like this even after my prayers? All
-  along, you have been protecting me even without my prayers. Even after
-  AzhwAr said in this manner, emperumAn remained quiet, not willing to
-  eliminate the body. AzhwAr asked “Why are you remaining quiet as if
-  you have not heard me even after my insistence?” emperumAn says “I am
-  not remaining quiet; what you identify as that which is to be given
-  up, is desirable for me; hence we are unable to distinguish between
-  what is to be given up and what is to be accepted; you who understand
-  the truth should explain that to me so that I can eliminate the same”;
-  AzhwAr says “Alright! Why don’t you listen to me now?” and starts
-  explaining.
-- *poingaimpulan …* – What was carried out by emperumAn towards AzhwAr
-  previously in [thiruvAimozhi
-  8.8.3](https://divyaprabandham.koyil.org/index.php/2019/04/thiruvaimozhi-8-8-3-unarvil-umbar/)
-  “*uNarvum uyirum udambum maRRulappilanavum pazhudhEyAm* *uNarvaip peRa
-  Urndhu*” (he conducted himself to make me realise “The knowledge in
-  the form of actions, five types of prANa , different types of body,
-  mahath, ahankAra and indhriya are all to be given up”), is now
-  informed by AzhwAr to emperumAn. The result of vyAmOham (bhagavAn’s
-  love on retaining AzhwAr’s body) can very will match the result of
-  karma (one’s past virtues/vices); unlike the result of karma, the
-  result of love is eternal. \[Hence AzhwAr is forcefully praying
-  emperumAn to give up such love for AzhwAr’s body\] Let all of these
-  pleasures such as (a) Sabdha etc which can transform the chEthanas to
-  take them \[chEthanas\] away from themselves, (b) the gyAnEndhriyams
-  which can deeply engage and destroy the chEthana in such pleasures
-  just as rat-traps, which will certainly capture the rats etc by
-  showing some food items, (c) karmEndhriyams, (d) pancha bUthams
-  starting with pruthivi (earth). (e) mUla prakruthi which holds on the
-  effectual chith and achith entities, (f) mahAn, (g) ahankAram and (h)
-  manas, be destroyed. \[Would mAmAyai, the primordial matter, point to
-  body?\] The same prakruthi which is causal state has become body in
-  effectual state.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *un mA mAyai mangavottu* – Agree to let this body which was bound by you so tightly, which cannot be removed by anyone, to be destroyed. emperumAn says “If you understand that it has to be given up, why don’t you just leave it? Why should I agree for that?” \[AzhwAr says\] “How can I, who am incapable, leave the bondage which was caused by sarvaSakthi (omnipotent lord)? Did you not say in SrI bhagavath gIthA 7-14 ‘*mama mAyA dhurathyayA’* (it is difficult to crossover my primordial matter)”?
+- *thirumAlirunjOlai mEya nangaL kOnE* – Though having paramapadham as your divine assembly, did you not give it up and arrive in thirumAlirunjOlai hill ahead of me, to follow my orders? If you were to do it as per your will, would you have not taken me from there itself? Oh one who arrived and stood in thirumAlirunjOlai to announce to me your lordship and my servitude!
+- *yAnE Agi ennai aLiththAnE* – Why are you, who carry my thoughts and act to fulfil them, remaining like this even after my prayers? All along, you have been protecting me even without my prayers. Even after AzhwAr said in this manner, emperumAn remained quiet, not willing to eliminate the body. AzhwAr asked “Why are you remaining quiet as if you have not heard me even after my insistence?” emperumAn says “I am not remaining quiet; what you identify as that which is to be given up, is desirable for me; hence we are unable to distinguish between what is to be given up and what is to be accepted; you who understand the truth should explain that to me so that I can eliminate the same”; AzhwAr says “Alright! Why don’t you listen to me now?” and starts explaining.
+- *poingaimpulan …* – What was carried out by emperumAn towards AzhwAr previously in thiruvAimozhi 8.8.3 “*uNarvum uyirum udambum maRRulappilanavum pazhudhEyAm* *uNarvaip peRa Urndhu*” (he conducted himself to make me realise “The knowledge in the form of actions, five types of prANa , different types of body, mahath, ahankAra and indhriya are all to be given up”), is now informed by AzhwAr to emperumAn. The result of vyAmOham (bhagavAn’s love on retaining AzhwAr’s body) can very will match the result of karma (one’s past virtues/vices); unlike the result of karma, the result of love is eternal. \[Hence AzhwAr is forcefully praying emperumAn to give up such love for AzhwAr’s body\] Let all of these pleasures such as (a) Sabdha etc which can transform the chEthanas to take them \[chEthanas\] away from themselves, (b) the gyAnEndhriyams which can deeply engage and destroy the chEthana in such pleasures just as rat-traps, which will certainly capture the rats etc by showing some food items, (c) karmEndhriyams, (d) pancha bUthams starting with pruthivi (earth). (e) mUla prakruthi which holds on the effectual chith and achith entities, (f) mahAn, (g) ahankAram and (h) manas, be destroyed. \[Would mAmAyai, the primordial matter, point to body?\] The same prakruthi which is causal state has become body in effectual state.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Tenth pAsuram. even after [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) prayed to emperumAn, emperumAn did not accept AzhwAr’s words due to his attachment towards AzhwAr’s body; hence AzhwAr informs emperumAn about the prakruthi which is made of twenty four elements, which is to be given up and requests emperumAn to mercifully eliminate it, without having any desire for it.
+Tenth pAsuram. even after AzhwAr prayed to emperumAn, emperumAn did not accept AzhwAr’s words due to his attachment towards AzhwAr’s body; hence AzhwAr informs emperumAn about the prakruthi which is made of twenty four elements, which is to be given up and requests emperumAn to mercifully eliminate it, without having any desire for it.
 
 *mangavottu un mA mAyai thirumAlirunjOlai mEya*  
 *nangaL kOnE! yAnE nIyAgi ennai aLiththAnE!  
@@ -342,8 +295,7 @@ Oh one who is eternally residing in thirumAlirunjOlai hill, being the one who is
 पॊंगैं पुलनुं पॊऱियैंदुं  करुमेंदिरियं ऐंबूदं  
 इंगु इव्वुयिरेय् पिरकिरुदि मानांगार मनंगळे
 
-ना लांटि वारिकि स्वामिगा उंडटं, मन मध्य ऎटुवंटि भेदमु चूपकुंड उंडि नन्नु रक्षिस्तू तिरुमालिरुंजोलैलो नित्य निवासमै उंटुन्न ओ भगवानुडा!  स्पर्श ध्वनुलु, रूप  गंधमुलु, रुचुलनु वशमु चेसुकुने कन्नु, चॆवि, मुक्कु, नालुक मरियु चर्मं वंटि  ऐदु कर्मेंद्रियालु, ऐदु ज्ञानेंद्रियमुलु, भूमि, नीरु, आकाशमु,  वायुवु, अग्नि वंटि शब्दानिकि निलयमैन पंच भूतमुलु, इंद्रियालतो कूडि उन्न मन शरीरानिकि कारणमुलु मरियु मन आत्मनि ई संसारंलो 
-बंधिंपजेयडनिकि मूल कारणमुलु, सृष्टिनि प्रोत्सहिंचे ‘महान्’, ‘अहंकारमु’नि प्रोत्सहिंचे अहं / बुद्धि मरियु मनस्सुनि प्रोत्सहिंचे मन संकल्प कारणमुलु वंटि नी प्रकृतिनि मरियु वाटि प्रभावालनु नश्वरं चेयडानिकि नन्नु दयतो अनुमतिंपुमु.
+ना लांटि वारिकि स्वामिगा उंडटं, मन मध्य ऎटुवंटि भेदमु चूपकुंड उंडि नन्नु रक्षिस्तू तिरुमालिरुंजोलैलो नित्य निवासमै उंटुन्न ओ भगवानुडा!  स्पर्श ध्वनुलु, रूप  गंधमुलु, रुचुलनु वशमु चेसुकुने कन्नु, चॆवि, मुक्कु, नालुक मरियु चर्मं वंटि  ऐदु कर्मेंद्रियालु, ऐदु ज्ञानेंद्रियमुलु, भूमि, नीरु, आकाशमु,  वायुवु, अग्नि वंटि शब्दानिकि निलयमैन पंच भूतमुलु, इंद्रियालतो कूडि उन्न मन शरीरानिकि कारणमुलु मरियु मन आत्मनि ई संसारंलो बंधिंपजेयडनिकि मूल कारणमुलु, सृष्टिनि प्रोत्सहिंचे ‘महान्’, ‘अहंकारमु’नि प्रोत्सहिंचे अहं / बुद्धि मरियु मनस्सुनि प्रोत्सहिंचे मन संकल्प कारणमुलु वंटि नी प्रकृतिनि मरियु वाटि प्रभावालनु नश्वरं चेयडानिकि नन्नु दयतो अनुमतिंपुमु.
 </details>
 </details>
 </details>

@@ -193,25 +193,24 @@ Ye, elders, I know not what I can do for her, at all.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the first pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friend says “Having seen [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s beautiful limbs, she became immersed in that beauty, not to know anything else”.
+In the first pAsuram, parAnguSa nAyaki‘s friend says “Having seen emperumAn‘s beautiful limbs, she became immersed in that beauty, not to know anything else”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -246,87 +245,45 @@ ilaL – is not uttering;
 annaimIr – Oh mothers!  
 idhaRku – for her state  
 en – what  
-seygEnO – shall I do? – \[[parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friend\] announces her inner torment.
+seygEnO – shall I do? – \[parAnguSa nAyaki‘s friend\] announces her inner torment.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friend announces her inner torment – [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) appears like expansive lotus forests atop a blackish carbuncle hill with reddish divine chest, divine lips, divine eyes, divine hands, divine navel, divine feet and divine clothes; emperumAn is the benefactor who lets his devotees enjoy him, is the dear consort of pirAtti and is our lord residing in kuttanAttuth thiruppuliyUr having fields with beautiful water; parAnguSa nAyaki is not uttering any word other than the divine name of such difficult to attain, amazing lord; oh mothers! What shall I do for her state?
+parAnguSa nAyaki‘s friend announces her inner torment – emperumAn appears like expansive lotus forests atop a blackish carbuncle hill with reddish divine chest, divine lips, divine eyes, divine hands, divine navel, divine feet and divine clothes; emperumAn is the benefactor who lets his devotees enjoy him, is the dear consort of pirAtti and is our lord residing in kuttanAttuth thiruppuliyUr having fields with beautiful water; parAnguSa nAyaki is not uttering any word other than the divine name of such difficult to attain, amazing lord; oh mothers! What shall I do for her state?
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *karu mANikka malai mEl* – Atop a perfectly enjoyable hill, which is
-  having darkness to cool down the hearts of those who enjoy and is
-  glowing abundantly. Also said as a dark hill which will remove the
-  darkness. This is called abhUthOpamA (simile implying an
-  impossibility).
-- *maNith thadam thAmaraik kAdugaL pOl* – His divine form and divine
-  limbs appear to be a crystal clear pond atop such a hill, having
-  forests of lotus flowers.
-- *thirumArvu* – The divine chest where pirAtti, our hold/hope, resides.
-  The redness in the chest is due to the auspicious presence of pirAtti
-  there.
-- *vAy* –  For those who established their relationship with
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  through her, the divine lips will give favourable speech.
-- *kaN* – The eye which will fulfil the remaining aspects with its
-  glance, when the lips fumble to speak sweet words, due to having seen
-  the dear ones.
-- *kai* – The hands which will embrace those who are won over by his
-  glance.
-- *undhi* – The divine navel which can captivate those who fall at the
-  apt target \[divine feet\]; it is the swirl which captures everyone in
-  the middle.
-- *kAl* – The divine feet where one will fall after having been won over
-  by all these aspects.
-- *udai AdaigaL* – The divine clothes which are engaged while remaining
-  at the divine feet; \[In amalanAdhipirAn, thiruppANAzhwAr said\] in
-  pAsuram 1 “*kamala pAdham*” (lotus foot) and then in pAsuram 2
-  “*sivandha Adai*” (reddish clothes).
-- *pirAn* – One who remains with such beauty as said in jithanthE
-  sthOthram “*bhakthAnAm*” (for the devotees).
-- *thirumAl* – Not just beauty; he has supremacy matching pirAtti’s
-  qualities as said in SrI rAmAyaNam AraNya kANdam 37.18 “*yasyasA
-  janakAthmajA – apramEyam hi thaththEja:*” (One cannot measure the
-  greatness of the one who is married to the daughter of SrI janaka).
-- *emmAn* – \[[parAnguSa
-  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s\] friend is
-  saying – When one asks “please give parAnguSa nAyaki \[in marriage\]
-  to
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)“,
-  he remains great, so that one need not wonder “Is he a good match for
-  her?” How great is my lord!
-- *sezhu nIr …* – Surrounded with fields which have abundance of
-  beautiful water.
-- *kutta nAttuth thiruppuliyUr* – The name of the region is kuttanAdu
-  \[thiruppuliyUr is the name of the dhivyadhESam which is inside this
-  region\].
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *karu mANikka malai mEl* – Atop a perfectly enjoyable hill, which is having darkness to cool down the hearts of those who enjoy and is glowing abundantly. Also said as a dark hill which will remove the darkness. This is called abhUthOpamA (simile implying an impossibility).
+- *maNith thadam thAmaraik kAdugaL pOl* – His divine form and divine limbs appear to be a crystal clear pond atop such a hill, having forests of lotus flowers.
+- *thirumArvu* – The divine chest where pirAtti, our hold/hope, resides. The redness in the chest is due to the auspicious presence of pirAtti there.
+- *vAy* –  For those who established their relationship with emperumAn through her, the divine lips will give favourable speech.
+- *kaN* – The eye which will fulfil the remaining aspects with its glance, when the lips fumble to speak sweet words, due to having seen the dear ones.
+- *kai* – The hands which will embrace those who are won over by his glance.
+- *undhi* – The divine navel which can captivate those who fall at the apt target \[divine feet\]; it is the swirl which captures everyone in the middle.
+- *kAl* – The divine feet where one will fall after having been won over by all these aspects.
+- *udai AdaigaL* – The divine clothes which are engaged while remaining at the divine feet; \[In amalanAdhipirAn, thiruppANAzhwAr said\] in pAsuram 1 “*kamala pAdham*” (lotus foot) and then in pAsuram 2 “*sivandha Adai*” (reddish clothes).
+- *pirAn* – One who remains with such beauty as said in jithanthE sthOthram “*bhakthAnAm*” (for the devotees).
+- *thirumAl* – Not just beauty; he has supremacy matching pirAtti’s qualities as said in SrI rAmAyaNam AraNya kANdam 37.18 “*yasyasA janakAthmajA – apramEyam hi thaththEja:*” (One cannot measure the greatness of the one who is married to the daughter of SrI janaka).
+- *emmAn* – \[parAnguSa nAyaki‘s\] friend is saying – When one asks “please give parAnguSa nAyaki \[in marriage\] to emperumAn“, he remains great, so that one need not wonder “Is he a good match for her?” How great is my lord!
+- *sezhu nIr …* – Surrounded with fields which have abundance of beautiful water.
+- *kutta nAttuth thiruppuliyUr* – The name of the region is kuttanAdu \[thiruppuliyUr is the name of the dhivyadhESam which is inside this region\].
 - *aru mAyan* – Amazing lord who is difficult to attain.
-- *pEr anRip pEchchu ilaL* – She is not even uttering the divine names
-  which indicate other states of emperumAn such as para
-  ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) in
-  paramapadham), vyUha (emperumAn in kshIrAbdhi) and vibhava
-  (emperumAn’s incarnations). She is not even uttering the divine names
-  of emperumAn in other dhivyadhESams.
-- *annaimIr idhaRku en seygEnO* – To make it appear as if she also found
-  out about it along with the relatives now, [parAnguSa
-  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friend is
-  asking “what shall I do now?”
+- *pEr anRip pEchchu ilaL* – She is not even uttering the divine names which indicate other states of emperumAn such as para (emperumAn in paramapadham), vyUha (emperumAn in kshIrAbdhi) and vibhava (emperumAn’s incarnations). She is not even uttering the divine names of emperumAn in other dhivyadhESams.
+- *annaimIr idhaRku en seygEnO* – To make it appear as if she also found out about it along with the relatives now, parAnguSa nAyaki‘s friend is asking “what shall I do now?”
 </details>
 </details>
 </details>

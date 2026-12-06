@@ -172,25 +172,24 @@ Uttering the word ‘namaḥ’ to show that unto Him I belong.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the seventh pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) merciful explains his blessedness.
+In the seventh pAsuram, AzhwAr merciful explains his blessedness.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -219,60 +218,29 @@ emperumAn who is residing in thiruppEr nagar surrounded by garden having joyful 
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *uNdu kaLiththERku umbar en kuRai* – Is there any worry for me who has
-  enjoyed and become blissful in this manner? AzhwAr thinks that there
-  is nothing more needed for him after enjoying emperumAn’s qualities
-  and being blessed by emperumAn as said in thiruvAimozhi 1.1.1
-  “*mayarvaRa madhinalam aruLinan*” (emperumAn bestowed unblemished
-  knowledge and devotion). After attaining true knowledge, would one
-  have the worry of having not reached the goal in paramapadham? umbar –
-  further.
-- *mElaith thoNdu …* – Having abundance of great servitude. Enjoying the
-  feeling as said in parama samhithA “*yEna yEna dhAthA gachchathi thEna
-  thEna saha gachchathi*” (wherever the lord goes, the servitor
-  follows). Unlike as said in manu smrithi 4.6 “*sEvA Svavruththi:*”
-  (serving others is dog’s job) , this servitude is matching the true
-  nature of the self.
-- *thoNdu ugaLiththu* – Due to the service rendered, the joy reached its
-  peak. In that ultimate stage, one will knowingly utter the words as
-  said in mahAbhAratham SAnthi parvam 344.45 “*nama ithyEva vAdhina:*”
-  (The definition of the residents of SvEtha dhvIpa applies to the
-  mukthAthmAs (liberated souls) as well. They are always performing
-  anjali (joined palms out of reverence); they are blissful as a result
-  of that; they constantly recite “*nama:*“). I got to recite those
-  words. That is, getting to serve by rendering thiruvAimozhi which is a
-  result of words drenched in overflowing bhakthi.
-- *vaNdu …* – One who resides in thiruppEr which is surrounded by the
-  garden where beetles enjoy by drinking honey. The divine abode where
-  the most wise and animals/insects enjoy without any difference.
-- *kaNdu kaLippa* – To the joy of my eyes which craved as said in
-  [thiruvAimozhi
-  3.8.4](https://divyaprabandham.koyil.org/index.php/2016/10/thiruvaimozhi-3-8-4-kaigalal-ara/)
-  “*mey koLLak kANa virumbum en kaNgaLE*” (My eyes desire to see you in
-  front of me).
-- *kaN uL ninRu agalAnE* – Even if I ask him to leave, he is not leaving
-  my sight; just as those who are desirous to enjoy their beloved ones
-  will not leave the place, holding on to a pillar. For me who got to
-  enjoy him and became blissful, is there any further worry?
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *uNdu kaLiththERku umbar en kuRai* – Is there any worry for me who has enjoyed and become blissful in this manner? AzhwAr thinks that there is nothing more needed for him after enjoying emperumAn’s qualities and being blessed by emperumAn as said in thiruvAimozhi 1.1.1 “*mayarvaRa madhinalam aruLinan*” (emperumAn bestowed unblemished knowledge and devotion). After attaining true knowledge, would one have the worry of having not reached the goal in paramapadham? umbar – further.
+- *mElaith thoNdu …* – Having abundance of great servitude. Enjoying the feeling as said in parama samhithA “*yEna yEna dhAthA gachchathi thEna thEna saha gachchathi*” (wherever the lord goes, the servitor follows). Unlike as said in manu smrithi 4.6 “*sEvA Svavruththi:*” (serving others is dog’s job) , this servitude is matching the true nature of the self.
+- *thoNdu ugaLiththu* – Due to the service rendered, the joy reached its peak. In that ultimate stage, one will knowingly utter the words as said in mahAbhAratham SAnthi parvam 344.45 “*nama ithyEva vAdhina:*” (The definition of the residents of SvEtha dhvIpa applies to the mukthAthmAs (liberated souls) as well. They are always performing anjali (joined palms out of reverence); they are blissful as a result of that; they constantly recite “*nama:*“). I got to recite those words. That is, getting to serve by rendering thiruvAimozhi which is a result of words drenched in overflowing bhakthi.
+- *vaNdu …* – One who resides in thiruppEr which is surrounded by the garden where beetles enjoy by drinking honey. The divine abode where the most wise and animals/insects enjoy without any difference.
+- *kaNdu kaLippa* – To the joy of my eyes which craved as said in thiruvAimozhi 3.8.4 “*mey koLLak kANa virumbum en kaNgaLE*” (My eyes desire to see you in front of me).
+- *kaN uL ninRu agalAnE* – Even if I ask him to leave, he is not leaving my sight; just as those who are desirous to enjoy their beloved ones will not leave the place, holding on to a pillar. For me who got to enjoy him and became blissful, is there any further worry?
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Seventh pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains his blessedness.
+Seventh pAsuram. AzhwAr mercifully explains his blessedness.
 
 *uNdu kaLiththERku umbar en kuRai? mElaith*  
 *thoNdu ugaLiththu andhi thozhum sollup peRREn  

@@ -143,26 +143,24 @@ The Lord is, no doubt, the Great Giver, rather the one and only Giver and there 
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
 No specific introduction.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-In the ninth pAsuram, when asked “When birth etc are immaterial, what will happen to the sins which lead to other results” 
-[AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “if you surrender unto him without any other expectation, the sins will leave on their own”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+In the ninth pAsuram, when asked “When birth etc are immaterial, what will happen to the sins which lead to other results” AzhwAr says “if you surrender unto him without any other expectation, the sins will leave on their own”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -186,40 +184,22 @@ emperumAn is difficult to attain for brahmA et al who are prayOjanAntharaparas a
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *amararkku ariyAnai* – Even for most intelligent persons such as
-  brahmA et al, he cannot be attained by their own efforts; SrI vishNu
-  purANam 1.9.55 “*yannAyam bhagavAn brahmA jAnAthi paramam padham*I
-  *thannathA: sma jagadhdhAma thava sarvagadhAchyutha* II” (Oh all
-  pervading achyutha! We bow down to that supreme dwelling place of
-  yours which even bhagavAn brahmA does not know and which is the
-  sustaining entity for the universe).
-- *thamargatku eLiyAnai* – One who is easy to attain for
-  ananyaprayOjana. Even for a monkey \[sugrIva\], a woman of the hunter
-  clan \[Sabari\], or rishis (sages), emperumAn is easily approachable;
-  as said in SrI rAmAyaNam kishkindhA kANdam 4.19 “*sugrIvam
-  SaraNamgatha:*” (SrI rAma surrendered to sugrIva), SankshEpa rAmAyaNam
-  “*sa: abhyagachchath mahAthEjA:*” (the very radiant, valorous SrI rAma
-  reached Sabari); SrI rAmAyaNam bAla kANdam 31.4 “*imausma
-  munisArdhUla*” (SrI rAma to viSvAmithra – Oh best among sages! We are
-  available to execute your orders).
-- *amarath thozhuvArgatku* – For those who worship him without any
-  expectation as ananyaprayOjana.
-- *amarA vinaigaLE* – The hurdles which are the cause for such seeking
-  of other benefits will not come close.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *amararkku ariyAnai* – Even for most intelligent persons such as brahmA et al, he cannot be attained by their own efforts; SrI vishNu purANam 1.9.55 “*yannAyam bhagavAn brahmA jAnAthi paramam padham*I *thannathA: sma jagadhdhAma thava sarvagadhAchyutha* II” (Oh all pervading achyutha! We bow down to that supreme dwelling place of yours which even bhagavAn brahmA does not know and which is the sustaining entity for the universe).
+- *thamargatku eLiyAnai* – One who is easy to attain for ananyaprayOjana. Even for a monkey \[sugrIva\], a woman of the hunter clan \[Sabari\], or rishis (sages), emperumAn is easily approachable; as said in SrI rAmAyaNam kishkindhA kANdam 4.19 “*sugrIvam SaraNamgatha:*” (SrI rAma surrendered to sugrIva), SankshEpa rAmAyaNam “*sa: abhyagachchath mahAthEjA:*” (the very radiant, valorous SrI rAma reached Sabari); SrI rAmAyaNam bAla kANdam 31.4 “*imausma munisArdhUla*” (SrI rAma to viSvAmithra – Oh best among sages! We are available to execute your orders).
+- *amarath thozhuvArgatku* – For those who worship him without any expectation as ananyaprayOjana.
+- *amarA vinaigaLE* – The hurdles which are the cause for such seeking of other benefits will not come close.
 </details>
 </details>
 </details>

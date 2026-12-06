@@ -235,25 +235,24 @@ During those periods when she is steeped in God-love, the Nāyakī is said to be
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In eighth pAsuram – [parAnkuSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says “Even if my daughter is in a distressed state, she will exist only for [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)“.
+In eighth pAsuram – parAnkuSa nAyaki‘s mother says “Even if my daughter is in a distressed state, she will exist only for emperumAn“.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
 Subsequently, the mother says “Meditating upon his aiSvarya (wealth/control), beauty and venerable nature, my daughter remembers only him at all states, even while looking at objects which resemble him”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -297,78 +296,22 @@ While seeing kings who have complete wealth, she says she has seen Sriya:pathi; 
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *thiruvudai mannaraik kANil* – When she sees kings with faultless
-  wealth, she would say “I have seen a form of
-  [Sriya:pathi](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  (consort of
-  [SrImahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/))”.
-  It is well known that
-  [nAthamunigaL](http://acharyas.koyil.org/index.php/nathamunigal/) saw
-  a king placing his feet on his assistant’s head and climbing up the
-  elephant, and said “This resembles
-  [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  placing his divine feet on the heads of brahmA et al and climbing up
-  on periya thiruvadi \[garuda\]” and fainted. Subsequently, in
-  gangaikoNda chOzhapuram, when the king arrives with his entourage,
-  [periya mudhaliyAr
-  (nAthamunigaL)](http://acharyas.koyil.org/index.php/nathamunigal/) was
-  worshipping mannanAr
-  ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/))
-  at the \[[kAttu mannAr kOyil](http://kattumannarkoyil.koyil.org)\]
-  temple. His daughter comes and tells him that two archers, a lady and
-  a monkey came to our home. Hearing this nAthamunigaL thinks that
-  “perumAL (SrI rAma), iLaiya perumAL (lakshmaNa), pirAtti (sIthA) and
-  aindhravyAkaraNa paNditha (hanumAn) must have come”, and starts
-  running towards them. He tried to locate them by going in the
-  direction they went and at the eastern entrance \[of the town\], he
-  asks those who were there about the whereabouts of the four persons.
-  When those on-lookers mention that they have not seen any one like
-  that, out of great sorrow, he leaves his body at once and ascends to
-  paramapadham \[SrIvaikuNtam\].
-- *uru udai vaNNangaL kANil* – When seeing well drawn paintings of
-  dark-coloured flowers such as neelam, kuvaLai, kAyAm etc, considering
-  similarity in the complexion and the aspect of being perceived by
-  worldly eyes, she thinks about them as
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  placed his divine feet on the head of everyone without checking their
-  qualities, and jumps around with joy, like a calf who is near its
-  mother-cow.
-- *karu udai* … – Wherever she sees the presence of a stone
-  \[statue/deity\], she considers those places as SrIrangam, where
-  periya perumAL is reclining. Since the in-dwelling super-soul for all
-  these deities (statues and other dhEvathAs too) is
-  [sarvESvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) identifies
-  them as “*karu*” (womb) (karu indicates garbha (womb) as well as
-  garbhAdhAra (the progenitor) who is
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  himself). thiruvAimozhi 5.10.8 “*thisaimugan karuvuL vIRRirundhu
-  padaiththitta karumangaLum*” (the acts done by
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) by
-  being the in-dwelling soul of brahmA). thEvil – dhEvAlyam – temple.
-- *veruvilum* … –  She constantly desires for krishNa’s divine feet
-  whether she is fearful seeing her relatives or she is ignorant while
-  being unconscious. Her state of mind remains the same always. The
-  change is in whether she is being conscious or unconscious. With this,
-  it is established that, for
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), bhagavath
-  prAvaNyam (attachment to
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/))
-  is that which sustains him.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thiruvudai mannaraik kANil* – When she sees kings with faultless wealth, she would say “I have seen a form of Sriya:pathi (consort of SrImahAlakshmi)”. It is well known that nAthamunigaL saw a king placing his feet on his assistant’s head and climbing up the elephant, and said “This resembles sarvESvaran placing his divine feet on the heads of brahmA et al and climbing up on periya thiruvadi \[garuda\]” and fainted. Subsequently, in gangaikoNda chOzhapuram, when the king arrives with his entourage, periya mudhaliyAr (nAthamunigaL) was worshipping mannanAr (emperumAn) at the \[kAttu mannAr kOyil\] temple. His daughter comes and tells him that two archers, a lady and a monkey came to our home. Hearing this nAthamunigaL thinks that “perumAL (SrI rAma), iLaiya perumAL (lakshmaNa), pirAtti (sIthA) and aindhravyAkaraNa paNditha (hanumAn) must have come”, and starts running towards them. He tried to locate them by going in the direction they went and at the eastern entrance \[of the town\], he asks those who were there about the whereabouts of the four persons. When those on-lookers mention that they have not seen any one like that, out of great sorrow, he leaves his body at once and ascends to paramapadham \[SrIvaikuNtam\].
+- *uru udai vaNNangaL kANil* – When seeing well drawn paintings of dark-coloured flowers such as neelam, kuvaLai, kAyAm etc, considering similarity in the complexion and the aspect of being perceived by worldly eyes, she thinks about them as emperumAn who placed his divine feet on the head of everyone without checking their qualities, and jumps around with joy, like a calf who is near its mother-cow.
+- *karu udai* … – Wherever she sees the presence of a stone \[statue/deity\], she considers those places as SrIrangam, where periya perumAL is reclining. Since the in-dwelling super-soul for all these deities (statues and other dhEvathAs too) is sarvESvaran, AzhwAr identifies them as “*karu*” (womb) (karu indicates garbha (womb) as well as garbhAdhAra (the progenitor) who is bhagavAn himself). thiruvAimozhi 5.10.8 “*thisaimugan karuvuL vIRRirundhu padaiththitta karumangaLum*” (the acts done by emperumAn by being the in-dwelling soul of brahmA). thEvil – dhEvAlyam – temple.
+- *veruvilum* … –  She constantly desires for krishNa’s divine feet whether she is fearful seeing her relatives or she is ignorant while being unconscious. Her state of mind remains the same always. The change is in whether she is being conscious or unconscious. With this, it is established that, for AzhwAr, bhagavath prAvaNyam (attachment to bhagavAn) is that which sustains him.
 </details>
 </details>
 </details>

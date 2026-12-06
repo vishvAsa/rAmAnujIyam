@@ -166,25 +166,24 @@ On the Āḻvār being told by the Lord that there is hardly any room for the fe
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the ninth pAsuram, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) mercifully says “When brahmA et al, dhaksha et al are all present, why are you fearing” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “They don’t know about your saukumAryam (tenderness) etc; due to my affection towards you, I have become bewildered and am crying out”.
+In the ninth pAsuram, emperumAn mercifully says “When brahmA et al, dhaksha et al are all present, why are you fearing” AzhwAr says “They don’t know about your saukumAryam (tenderness) etc; due to my affection towards you, I have become bewildered and am crying out”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -195,7 +194,7 @@ nAnmugan – brahmA (who is engaged in multifaceted creation)
 sem sadaiyAn – rudhra (who is engaged in penance)  
 enRu – well known in this manner  
 ivaragaL – these personalities  
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) – you who are my lord and greater than all  
+emperumAn – you who are my lord and greater than all  
 thanmaiyai – distinguished aspects such as beauty, tenderness etc  
 aRigiRpAr – those who are capable of knowing  
 Ar – who?  
@@ -225,52 +224,29 @@ I keep saying “Oh lord who is distinguished to be loved by periya pirAttiyAr! 
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *thirumAl* – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)
-  is calling out with determination \[that SrIman nArAyaNan is the
-  supreme\] saying “thirumAl”. Would they perform mangaLASAsanam
-  \[wishing well\] for your togetherness with pirAtti?
-- *nAnmugan* – One who has multiple faces to engage in creation, and is
-  fully focussed on creation.
-- *sem sadaiyAn* – rudhra who has the form of one who is pursuing some
-  means; he too is focussed on getting what he desires.
-- *emperumAn thanmaiyai* – Tenderness of you who is
-  [sarvESvara](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
-- *Ar aRigiRpAr* – Can it be known by some people? Will those who are
-  focussed on other aspects know your tenderness? Can your tenderness be
-  known by those who are focussed on other aspects?
-- *pEsi en* –  What is the use of speaking about this? Can we make them
-  care for you? \[No\] Can we make your tenderness to be limited? \[No\]
-  When asked “If they are focussed elsewhere and do not know about me,
-  why don’t you speak about me?”
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Am I
-  able to do it now?” \[No\]
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thirumAl* – AzhwAr is calling out with determination \[that SrIman nArAyaNan is the supreme\] saying “thirumAl”. Would they perform mangaLASAsanam \[wishing well\] for your togetherness with pirAtti?
+- *nAnmugan* – One who has multiple faces to engage in creation, and is fully focussed on creation.
+- *sem sadaiyAn* – rudhra who has the form of one who is pursuing some means; he too is focussed on getting what he desires.
+- *emperumAn thanmaiyai* – Tenderness of you who is sarvESvara.
+- *Ar aRigiRpAr* – Can it be known by some people? Will those who are focussed on other aspects know your tenderness? Can your tenderness be known by those who are focussed on other aspects?
+- *pEsi en* –  What is the use of speaking about this? Can we make them care for you? \[No\] Can we make your tenderness to be limited? \[No\] When asked “If they are focussed elsewhere and do not know about me, why don’t you speak about me?” AzhwAr says “Am I able to do it now?” \[No\]
 - *oru mA mudhalvA* – Oh distinguished supreme cause!
 - *Uzhip pirAn* – Oh one who is the lord of all entities including time!
-- *ennai …* – Oh one who is having the form which made me exclusively
-  exist for you, while I was focussed on other aspects previously!
-- *enban* – I too can only say this. You being the controller of all and
-  accepting me by manifesting your physical beauty, have bewildered me.
-- *en kAdhal kalakkavE* – My love makes me worry and fear for you, and I
-  spoke out of such bewilderment caused by your beauty and greatness; I
-  did not speak, having seen the ultimate level of your tenderness. I
-  have spoken being blinded by love and not with heart’s intent. Neither
-  the care of prayajOnAntharaparas (those who seek other benefits) such
-  as brahmA et al, is a match for you nor the care of me who is blinded
-  by love.
+- *ennai …* – Oh one who is having the form which made me exclusively exist for you, while I was focussed on other aspects previously!
+- *enban* – I too can only say this. You being the controller of all and accepting me by manifesting your physical beauty, have bewildered me.
+- *en kAdhal kalakkavE* – My love makes me worry and fear for you, and I spoke out of such bewilderment caused by your beauty and greatness; I did not speak, having seen the ultimate level of your tenderness. I have spoken being blinded by love and not with heart’s intent. Neither the care of prayajOnAntharaparas (those who seek other benefits) such as brahmA et al, is a match for you nor the care of me who is blinded by love.
 </details>
 </details>
 </details>

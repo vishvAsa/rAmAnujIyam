@@ -197,25 +197,24 @@ With a mind duly reconditioned by the Lord, purged of all its erstwhile grossnes
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the third pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I who attained you by praising you through my speech while my heart was elsewhere, will not desire for any other purushArtham (goal)”.
+In the third pAsuram, AzhwAr says “I who attained you by praising you through my speech while my heart was elsewhere, will not desire for any other purushArtham (goal)”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “The artificial nature in my heart which deceived even you, the omniscient, is gone and I have seen you; is there any shelter other than you who are such a benefactor?”.
+Subsequently, AzhwAr says “The artificial nature in my heart which deceived even you, the omniscient, is gone and I have seen you; is there any shelter other than you who are such a benefactor?”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -256,65 +255,35 @@ While my internal aspects were engaged in worldly aspects other than you, outsid
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
 - *uLLana* – that which is inside the heart.
-- *maRRuLavA* – while focussed on elsewhere. That is, internal heart is
-  attached to worldly pleasures.
-- *puRamE sila mAyam solli* – Externally speaking some flowery words.
-  Here “*kUththuchcholla*” (from [previous
-  pAsuram](https://divyaprabandham.koyil.org/index.php/2017/05/thiruvaimozhi-5-1-2-ponay-mamarudhin/))
-  is explained.
-- *vaLLal maNivaNNanE* – Oh great benefactor! Oh one who gave me your
-  priceless gem like adorable form!
-- *enRu enRE* – Repeatedly saying it in such a manner that even though
-  it is said without heart’s intent, it appeared that
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is speaking
-  with true emotions.
-- *unnaiyum vanjikkum kaLLa manam* – My mischievous mind which makes you
-  think that I am saying the truth and bewilders even you who are
-  sarvagya (omniscient) and sarvAntharyAmi (omnipresent), knowing every
-  thought of everyone due to being present everywhere.
-- *thavirndhE* –
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
-  of the nature that, even those who pursue him without heart’s intent,
-  will become fully attached to him.
-- *unnai* – You who say “*na thyajEyam*” (SrI rAma – I will not abandon)
-  even if some one approaches you with “*mithra bhAva*” (as a friend).
-  You who are a suitable master and enjoyable.
-- *kaNdu koNdu* – I who said “Can I see him once some how?”, got to see
-  you, like finding treasure.
-- *uyndhu ozhindhEn* – I who was as said in thaiththirIya upanishath
-  “*asannEva*” (he becomes non-existing), became uplifted. chAndhOgya
-  upanishath *“dhrushtvA thrupthyanthi” (*become satisfied on just
-  seeing).
+- *maRRuLavA* – while focussed on elsewhere. That is, internal heart is attached to worldly pleasures.
+- *puRamE sila mAyam solli* – Externally speaking some flowery words. Here “*kUththuchcholla*” (from previous pAsuram) is explained.
+- *vaLLal maNivaNNanE* – Oh great benefactor! Oh one who gave me your priceless gem like adorable form!
+- *enRu enRE* – Repeatedly saying it in such a manner that even though it is said without heart’s intent, it appeared that AzhwAr is speaking with true emotions.
+- *unnaiyum vanjikkum kaLLa manam* – My mischievous mind which makes you think that I am saying the truth and bewilders even you who are sarvagya (omniscient) and sarvAntharyAmi (omnipresent), knowing every thought of everyone due to being present everywhere.
+- *thavirndhE* – emperumAn is of the nature that, even those who pursue him without heart’s intent, will become fully attached to him.
+- *unnai* – You who say “*na thyajEyam*” (SrI rAma – I will not abandon) even if some one approaches you with “*mithra bhAva*” (as a friend). You who are a suitable master and enjoyable.
+- *kaNdu koNdu* – I who said “Can I see him once some how?”, got to see you, like finding treasure.
+- *uyndhu ozhindhEn* – I who was as said in thaiththirIya upanishath “*asannEva*” (he becomes non-existing), became uplifted. chAndhOgya upanishath *“dhrushtvA thrupthyanthi” (*become satisfied on just seeing).
 
-When asked “What are you going to do now?”, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says,
+When asked “What are you going to do now?”, AzhwAr says,
 
-- *veLLaththu aNaik kidandhAy* – Oh emperumAn who left paramapadham
-  (spiritual realm), arrived at kshIrAbdhi (milky ocean) and is
-  mercifully resting there being ready to protect me!
-- *ini* – After leaving paramapadham which is a perfect match for you
-  and mercifully resting in this samsAram (material realm) which is no
-  match for you, for protecting me.
-- *unnai vittu* – Other than you who will not leave me even if I left
-  you.
-- *en koLvanE* – Will I pursue those aspects which accept the pursual
-  but fail while giving the results? Will I pursue those who are
-  difficult to worship and cannot bestow anything? \[No – I will pursue
-  nothing/none other than you\].
+- *veLLaththu aNaik kidandhAy* – Oh emperumAn who left paramapadham (spiritual realm), arrived at kshIrAbdhi (milky ocean) and is mercifully resting there being ready to protect me!
+- *ini* – After leaving paramapadham which is a perfect match for you and mercifully resting in this samsAram (material realm) which is no match for you, for protecting me.
+- *unnai vittu* – Other than you who will not leave me even if I left you.
+- *en koLvanE* – Will I pursue those aspects which accept the pursual but fail while giving the results? Will I pursue those who are difficult to worship and cannot bestow anything? \[No – I will pursue nothing/none other than you\].
 </details>
 </details>
 </details>

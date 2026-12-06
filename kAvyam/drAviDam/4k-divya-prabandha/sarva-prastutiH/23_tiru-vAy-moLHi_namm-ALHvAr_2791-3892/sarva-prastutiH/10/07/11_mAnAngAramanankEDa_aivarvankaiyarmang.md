@@ -228,25 +228,24 @@ The benefit, accrued to the chanters of this decad, could be taken as the severa
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the end, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “This decad which deals about mahath and ahankAram, is spoken of, on thirumalai”.
+In the end, AzhwAr says “This decad which deals about mahath and ahankAram, is spoken of, on thirumalai”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -275,51 +274,29 @@ emperumAn with great abhimAnam, to have the connection with body through mahAn, 
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *mAnAngAra manam keda* – To destroy those which are known as mahAn,
-  ahankAram and manas; this also implies \[mUla\] prakruthi (primordial
-  matter).
-- *aivar vankaiyar manga* – This \[five gyAnEndhriyams – senses of
-  knowledge\] also implies karmEndhriyams (senses of action) and
-  pleasures such as Sabdham etc. Did he ask them to fade away? If he
-  agrees to give up his forceful attachment, they will leave him. If he
-  nods his head saying “I agree”, there is nothing wrong in saying that
-  AzhwAr’s desire is fulfilled.
-- *thAn …* – emperumAn entered me as the controller for me; emperumAn
-  pridefully entered me.
-- *thAnE thAnE AnAnai* – emperumAn eliminated my claim over my self and
-  belongings and entered as the controller; alternatively – without
-  expecting my request, he himself became the one who requested and
-  became the exclusive controller.
-- *thEn AngAram …* – AzhwAr, who is the controller of AzhwArthirunagari,
-  which is having garden,liked by beetles, mercifully spoke this decad
-  among the thousand pAsurams, to destroy mUla prakruthi which is the
-  form of mahath, ahankAram etc; this decad which is spoken pridefully.
-- *thirumAlirunjOlai malaikkE* – This decad is spoken of, on thirumalai;
-  if there is a section which is spoken about azhagar emperumAn, that
-  should be considered as speaking about kalpakatharu (heavenly
-  wish-fulfilling tree). Anything which is on thirumalai, is desirable;
-  kulaSEkarAzhwAr also mercifully mentioned in perumAL thirumozhi 4.10
-  “*emperumAn pon malai mEl EdhEnum AvAnE*” (Let me become anything on
-  the golden thiruvEngadamalai).
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mAnAngAra manam keda* – To destroy those which are known as mahAn, ahankAram and manas; this also implies \[mUla\] prakruthi (primordial matter).
+- *aivar vankaiyar manga* – This \[five gyAnEndhriyams – senses of knowledge\] also implies karmEndhriyams (senses of action) and pleasures such as Sabdham etc. Did he ask them to fade away? If he agrees to give up his forceful attachment, they will leave him. If he nods his head saying “I agree”, there is nothing wrong in saying that AzhwAr’s desire is fulfilled.
+- *thAn …* – emperumAn entered me as the controller for me; emperumAn pridefully entered me.
+- *thAnE thAnE AnAnai* – emperumAn eliminated my claim over my self and belongings and entered as the controller; alternatively – without expecting my request, he himself became the one who requested and became the exclusive controller.
+- *thEn AngAram …* – AzhwAr, who is the controller of AzhwArthirunagari, which is having garden,liked by beetles, mercifully spoke this decad among the thousand pAsurams, to destroy mUla prakruthi which is the form of mahath, ahankAram etc; this decad which is spoken pridefully.
+- *thirumAlirunjOlai malaikkE* – This decad is spoken of, on thirumalai; if there is a section which is spoken about azhagar emperumAn, that should be considered as speaking about kalpakatharu (heavenly wish-fulfilling tree). Anything which is on thirumalai, is desirable; kulaSEkarAzhwAr also mercifully mentioned in perumAL thirumozhi 4.10 “*emperumAn pon malai mEl EdhEnum AvAnE*” (Let me become anything on the golden thiruvEngadamalai).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Eleventh pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “This decad which deals about mahath and ahankAram, is spoken of, on thirumalai”.
+Eleventh pAsuram. AzhwAr says “This decad which deals about mahath and ahankAram, is spoken of, on thirumalai”.
 
 *mAnAngAra manam keda aivar vankaiyar mangath*  
 *thAnAngAramAyp pukkuth thAnE thAnE AnAnaith  
@@ -339,16 +316,6 @@ emperumAn with great abhimAnam, to have the connection with body through mahAn, 
 *माऩाङ्गारत्तिवै पत्तुम् तिरुमालिरुञ्जोलै मलैक्के*
 
 महत्, अहङ्गारम्, मऩम् आगियवै मूलमाग इरुक्कुम् इन्द सरीरत्तुडऩाऩ सम्बन्दम् नसिक्कुम्बडियुम् मिगवुम् वलिय ऐन्दु इन्द्रियङ्गळ् मङ्गुम्बडियुम् ताऩे पॆरिय अबिमाऩत्तुडऩ् पुगुन्दु ऎऩ् आत्मा मऱ्ऱुम् आत्माविऩ् उडैमैगळ् ऎल्लाम् तऩ् अदीऩत्तिल् इरुक्कुम्बडि आऩवऩै, वण्डुगळिऩ् सॆरुक्कै उडैय पॊऴिलै उडैय तिरुनगरिक्कुत् तलैवराऩ नम्माऴ्वार् अरुळिच्चॆय्द आयिरम् पासुरङ्गळुक्कुळ् तिरुमालिरुञ्जोलै मलैक्केयाऩ इन्दप् पत्तुप् पासुरङ्गळुम् महत् अहङ्गारम् मऩम् आगियवऱ्ऱाल् सॊल्लप्पट्ट ऎल्लाप् पॊरुळ्गळिऩ् निव्रुत्तियिल् नोक्काग इरुक्कुम्। अवै तऩ्ऩडैये कऴियुम् ऎऩ्ऱु करुत्तु।
-
-अडियेऩ् सारदि रामाऩुज तासऩ्
-
-वलैत्तळम् – 
-[https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.org/)
-
-प्रमेयम् (कुऱिक्कोळ्) – <https://koyil.org>  
-प्रमाणम् (क्रन्दङ्गळ्) – <http://granthams.koyil.org/>  
-प्रमादा (आसार्यर्गळ्) – <http://acharyas.koyil.org>  
-श्रीवैष्णवक् कल्वि वलैत्तळम् – <http://pillai.koyil.org>
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
@@ -364,17 +331,6 @@ emperumAn with great abhimAnam, to have the connection with body through mahAn, 
 श्रेष्ठवाद अभिमानवन्नु हॊंदिरुव ऎंपॆरुमानरु, ऐदु इंद्रियगळन्नु नाश पडिसि, देहदॊंदिगॆ महान्, अहंकारम् मत्तु मनस्सिन मूलक संपर्क हॊंदि, नन्नॊळगॆ प्रवेशिसि, नाने मत्तु ननगॆ संबंधिसिद वस्तुगळे आगिद्दारॆ. हॆम्मॆयिंद निंतिरुव तोटगळिंद कूडिद , दुंबिगळिंद आवृत्तवाद आळ्वार् तिरुनगरिगे नायकराद नम्माळ्वाररु ई हत्तु पासुरगळन्नु साविर पासुरगळॊंदिगॆ तिरुमालिरुंचोलैगागिये करुणॆयिंद हेळिद्दारॆ. ई पदिगॆयु महत् मत्तु अहंकारम्‍न ऎल्ला तॊंदरॆगळन्नू केंद्रीकरिसि हेळुत्तदॆ. इदर अर्थ ई पासुरगळन्नु कलितवरिगॆ , महत् मत्तु अहंकारगळु मुंताद तॊंदरॆगळु सहजवागि तॊरॆदु होगुत्तवॆ.
 
 नम्माळ्वार् तिरुवडिगळे शरणम्
-
-अडियेन् कुमुदवल्लि रामानुज दासि
-
-मूल : <https://divyaprabandham.koyil.org/index.php/2020/06/thiruvaimozhi-10-7-simple/>
-
-आर्कैव् माडलागिदॆ : [https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.org/)
-
-प्रमेयं (लक्ष्य) – [https://koyil.org](https://koyil.org/)  
-प्रमाणं (धर्मग्रंथगळु) – [http://granthams.koyil.org](http://granthams.koyil.org/)  
-प्रमाता (बोधकरु) – [http://acharyas.koyil.org](http://acharyas.koyil.org/)  
-श्रीवैष्णव शिक्षण/मक्कळ पोर्टल् – [http://pillai.koyil.org](https://pillai.koyil.org/)
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
@@ -387,17 +343,6 @@ emperumAn with great abhimAnam, to have the connection with body through mahAn, 
 मानांगारत्तिवै पत्तुं तिरुमालिरुंजोलै मलैक्के
 
 महन्, अहंकारमु मरियु मनस्सु द्वारा शरीरंतो संबंधं कलिगि उन्न ऐदु इंद्रियालु नालो प्रवेशिंचि नालो भागमुलैन वाटिनि, ऎंतो कृपतो भगवानुडु नाशनं चेशारु; तुम्मॆदलु स्वेच्छगा विहरिंचे  तोटलतो गर्विंचदगिन आळ्वार्तिरुनगरिकि नायकुडैन नम्माळ्वार्लु पाडिन वॆय्यि पाशुरमुललो, दयतो तिरुमालिरुंजोलै कॊंडपै विशेषमुगा ई पदिगान्नि पाडारु; ई पदिगमु ‘महत्’ मरियु ‘अहंकारमु’ अनि सूचिंचबडे अवरोधालपै केंद्रीकृतमै उंदि. ई पदिगान्नि नेर्चुकुन्नवारिनि ‘महत्’, ‘अहंकारमु’ मॊदलैन अड्डंकुलु सुलुवुगा विडिचि वॆळ्ळिपोतायनि सूचिस्तुंदि.
-
-अडियेन् श्रीदेवि रामानुजदासि
-
-मूलमु : <https://divyaprabandham.koyil.org/index.php/2020/06/thiruvaimozhi-10-7-simple/>
-
-पॊंदुपरिचिन स्थानमु – <https://divyaprabandham.koyil.org/>
-
-प्रमेयमु (गम्यमु) – [https://koyil.org](https://koyil.org/)  
-प्रमाणमु (प्रमाण ग्रंथमुलु) – <http://granthams.koyil.org>  
-प्रमात (आचार्युलु) – <http://acharyas.koyil.org>  
-श्रीवैष्णव विद्य / पिल्लल कोसं – [http://pillai.koyil.org](https://pillai.koyil.org/)
 </details>
 </details>
 </details>

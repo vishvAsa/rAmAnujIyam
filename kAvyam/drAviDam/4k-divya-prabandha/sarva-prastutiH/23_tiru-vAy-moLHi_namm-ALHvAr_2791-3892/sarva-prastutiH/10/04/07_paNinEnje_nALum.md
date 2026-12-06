@@ -166,25 +166,24 @@ The Āḻvār exhorts his God-bent mind to worship for ever the Supreme Lord of 
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the seventth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Oh heart! Enjoy sarvESvaran everyday; he will eliminate the hurdles and accept our service”.
+In the seventth pAsuram, AzhwAr says “Oh heart! Enjoy sarvESvaran everyday; he will eliminate the hurdles and accept our service”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -216,40 +215,25 @@ emperumAn who is having complexion which resembles the radiance in a blue gem, w
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *paNi …* – Oh heart! Try to enjoy him everyday. There is good
-  opportunity for that.
-- *parama param paranai* – emperumAn is the controller of nithyasUris
-  who are greater than brahmA et al, who are greater than indhra et al.
-- *piNi onRum sArA* – Sorrow will not touch us. He will uproot birth
-  which is the root cause for such sorrows and will accept our nithya
-  kainkaryam (eternal service).
-- *maNi ninRa sOdhi* – His physical beauty is such that we cannot
-  abandon him even if causes us birth. One who is having a divine form
-  which looks like an embodiment of the radiance of a blue gem.
-- *madhusUdhan* – One who eliminates the hurdles of those who enjoy that
-  beauty, just as he eliminated madhu.
-- *en ammAn* – One who eliminated my hurdles in this manner and
-  presented himself to me.
-- *aNi …* – One who has the divine chakra in his hand which will
-  eliminate the hurdles of those who enjoy him, which is like an
-  ornament for his divine hand, and which has a form which attracts
-  those who enjoy him, and which is always ready for battle. One who is
-  having the tool which is both the reason for enjoyment and elimination
-  of hurdles.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *paNi …* – Oh heart! Try to enjoy him everyday. There is good opportunity for that.
+- *parama param paranai* – emperumAn is the controller of nithyasUris who are greater than brahmA et al, who are greater than indhra et al.
+- *piNi onRum sArA* – Sorrow will not touch us. He will uproot birth which is the root cause for such sorrows and will accept our nithya kainkaryam (eternal service).
+- *maNi ninRa sOdhi* – His physical beauty is such that we cannot abandon him even if causes us birth. One who is having a divine form which looks like an embodiment of the radiance of a blue gem.
+- *madhusUdhan* – One who eliminates the hurdles of those who enjoy that beauty, just as he eliminated madhu.
+- *en ammAn* – One who eliminated my hurdles in this manner and presented himself to me.
+- *aNi …* – One who has the divine chakra in his hand which will eliminate the hurdles of those who enjoy him, which is like an ornament for his divine hand, and which has a form which attracts those who enjoy him, and which is always ready for battle. One who is having the tool which is both the reason for enjoyment and elimination of hurdles.
 </details>
 </details>
 </details>

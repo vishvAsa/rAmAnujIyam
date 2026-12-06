@@ -202,25 +202,24 @@ The lovely feet of the cloud-hued Lord indeed!
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the tenth pAsuram, [parAnguSa nAyaki’s](http://acharyas.koyil.org/index.php/nammazhwar/) mother says “My daughter who became distressed to appear that she may not unite with periya perumAL, reached his divine feet and united with him”.
+In the tenth pAsuram, parAnguSa nAyaki’s mother says “My daughter who became distressed to appear that she may not unite with periya perumAL, reached his divine feet and united with him”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, as sarvESvaran who is the antharAthmA (in-dwelling super soul) of those \[dhEvathAs\] who consider themselves to be the lord, knowing her suffering/urge, out of his great simplicity etc, magnanimity and his physical beauty, grants her the external experience while in separation, and that leads to [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) acquiring faith; seeing this her mother speaks in a satisfied manner.
+Subsequently, as sarvESvaran who is the antharAthmA (in-dwelling super soul) of those \[dhEvathAs\] who consider themselves to be the lord, knowing her suffering/urge, out of his great simplicity etc, magnanimity and his physical beauty, grants her the external experience while in separation, and that leads to parAnguSa nAyaki acquiring faith; seeing this her mother speaks in a satisfied manner.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -270,74 +269,29 @@ My daughter says “I don’t know a solution”; she says “Oh one who ruled o
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *mudivu ivaL thanakku onRu aRigilEn ennum* – As the mother is
-  repeating her daughter’s words she is saying “I don’t know the
-  solution for my situation”. She is saying that she does not see the
-  bottom of this ocean of sorrow; or she is saying that she does not
-  know the means to finish herself to escape from this situation.
-- *mU ulagu …* – thirumAlai ANdAn explains this as “*mUvulagALiyE!
-  kadikamazh konRaich chadaiyanE! nAnmugak kadavuLE! ennum vadivudai
-  vAnOrkkuth thalaivanE ennum!*” (Oh one who is the leader of the
-  dhEvathAs who are in the form of indhra, rudhra and brahmA!) implying
-  the principle of vaiyadhikaraNam (dealing with different entities –
-  i.e. emperumAn being the lord of different dhEvathAs). emperumAnAr
-  (bhagavath SrI rAmAnuja) mercifully heard this and mercifully
-  explained it in the context of sAmAnAdhikaraNam (dealing with
-  different entities which have a common base – i.e. emperumAn being the
-  antharAthmA of all these dhEvathAs). “She is saying ‘Oh one who is the
-  antharyAmi of indhra, the controller of the three worlds and manages
-  his abilities!  Oh one who is the antharyAmi of rudhra, the one who is
-  having konRai garland in his matted hair and manages his abilities! Oh
-  one who is the antharyAmi of the four-headed brahmA who is the leader
-  of all these dhEvathAs and others in this material realm!”
-- *vadivudai …* – She is saying “Oh one who is the lord of nithyasUris
-  who have the form which manifests bliss of enjoying bhagavAn!” For
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), there is no
-  difference in saying that emperumAn is the lord of nithyasUris, or is
-  \[the antharyAmi of\] indhra, the leader of the three worlds, or
-  rudhra, the one who is having konRai flower in his matted hair, or the
-  four-headed brahmA; as he was bestowed unblemished knowledge and
-  devotion by bhagavAn himself, he does not just stop at the external
-  form; he has fully realised that emperumAn is the controller of all.
-- *vaN thiruvaranganE ennum* – You descended and mercifully reclined
-  here in SrIrangam so that not only the nithyasUris get to enjoy you,
-  but even the eternally bound souls will not miss out on you. She is
-  saying “Should I not get the result of your reclining here?” vaN
-  relates to emperumAn’s magnanimity of presenting himself to those who
-  desire for him.
-- *adi adaiyAdhAL …* – Some explain this as “like someone who is
-  surviving, but suddenly finishing”; but this is mercifully explained
-  \[by emperumAnAr\] as “if she dies at this stage, this prabandham will
-  not be completed, so it should be explained as – she appeared to be
-  not attaining \[seeing\] divine feet, but ended up attaining them
-  properly”. This is a type of
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mAnasa
-  anubhavam (internal experience).
-- *adi adaiyAdhAL pOl* – This is explained as “It appears that she would
-  not reach his divine feet immediately; she will remain here for some
-  more time; but she is becoming finished”. Alternative explanation –
-  She who was anguished to be thought “would she ever unite with
-  emperumAn?” reached him and united with him. It is explained that she
-  reached the divine feet of periya perumAL who appears like dark cloud.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mudivu ivaL thanakku onRu aRigilEn ennum* – As the mother is repeating her daughter’s words she is saying “I don’t know the solution for my situation”. She is saying that she does not see the bottom of this ocean of sorrow; or she is saying that she does not know the means to finish herself to escape from this situation.
+- *mU ulagu …* – thirumAlai ANdAn explains this as “*mUvulagALiyE! kadikamazh konRaich chadaiyanE! nAnmugak kadavuLE! ennum vadivudai vAnOrkkuth thalaivanE ennum!*” (Oh one who is the leader of the dhEvathAs who are in the form of indhra, rudhra and brahmA!) implying the principle of vaiyadhikaraNam (dealing with different entities – i.e. emperumAn being the lord of different dhEvathAs). emperumAnAr (bhagavath SrI rAmAnuja) mercifully heard this and mercifully explained it in the context of sAmAnAdhikaraNam (dealing with different entities which have a common base – i.e. emperumAn being the antharAthmA of all these dhEvathAs). “She is saying ‘Oh one who is the antharyAmi of indhra, the controller of the three worlds and manages his abilities!  Oh one who is the antharyAmi of rudhra, the one who is having konRai garland in his matted hair and manages his abilities! Oh one who is the antharyAmi of the four-headed brahmA who is the leader of all these dhEvathAs and others in this material realm!”
+- *vadivudai …* – She is saying “Oh one who is the lord of nithyasUris who have the form which manifests bliss of enjoying bhagavAn!” For AzhwAr, there is no difference in saying that emperumAn is the lord of nithyasUris, or is \[the antharyAmi of\] indhra, the leader of the three worlds, or rudhra, the one who is having konRai flower in his matted hair, or the four-headed brahmA; as he was bestowed unblemished knowledge and devotion by bhagavAn himself, he does not just stop at the external form; he has fully realised that emperumAn is the controller of all.
+- *vaN thiruvaranganE ennum* – You descended and mercifully reclined here in SrIrangam so that not only the nithyasUris get to enjoy you, but even the eternally bound souls will not miss out on you. She is saying “Should I not get the result of your reclining here?” vaN relates to emperumAn’s magnanimity of presenting himself to those who desire for him.
+- *adi adaiyAdhAL …* – Some explain this as “like someone who is surviving, but suddenly finishing”; but this is mercifully explained \[by emperumAnAr\] as “if she dies at this stage, this prabandham will not be completed, so it should be explained as – she appeared to be not attaining \[seeing\] divine feet, but ended up attaining them properly”. This is a type of AzhwAr‘s mAnasa anubhavam (internal experience).
+- *adi adaiyAdhAL pOl* – This is explained as “It appears that she would not reach his divine feet immediately; she will remain here for some more time; but she is becoming finished”. Alternative explanation – She who was anguished to be thought “would she ever unite with emperumAn?” reached him and united with him. It is explained that she reached the divine feet of periya perumAL who appears like dark cloud.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Tenth pAsuram. As sarvESvaran who is the antharAthmA (in-dwelling super soul) of those \[dhEvathAs\] who consider themselves to be the lord, knowing her suffering/urge, out of his great simplicity etc, magnanimity and his physical beauty, grants her the external experience while in separation, and that leads to [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) acquiring faith; seeing this her mother speaks in a satisfied manner.
+Tenth pAsuram. As sarvESvaran who is the antharAthmA (in-dwelling super soul) of those \[dhEvathAs\] who consider themselves to be the lord, knowing her suffering/urge, out of his great simplicity etc, magnanimity and his physical beauty, grants her the external experience while in separation, and that leads to parAnguSa nAyaki acquiring faith; seeing this her mother speaks in a satisfied manner.
 
 *mudivu ivaL thanakkonRaRigilEn ennum mUvulagALiyE! ennum*  
 *kadikamazh konRaich chadaiyanE! ennum nAnmugak kadavuLE! ennum*  

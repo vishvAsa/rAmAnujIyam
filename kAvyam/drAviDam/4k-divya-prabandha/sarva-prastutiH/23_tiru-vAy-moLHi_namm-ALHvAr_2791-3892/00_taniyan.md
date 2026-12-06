@@ -4,389 +4,75 @@ title = "०० तनियन्"
 +++
 <details><summary>तोताद्रि-सारथिः - भगवद्विषय-तनियन् (en)</summary>
 
-Before beginning the study of thiruvAimozhi meanings (mainly for Idu (eedu) kAlakshEpam, i.e., listening to lectures of Idu vyAkyAnam), it is customary to recollect the contribution of the glorious preceptors who preserved and propagated thiruvAimozhi and its divine meanings. Let us now see these thaniyans (invocatory verses) briefly with the help of the vyAkyAnam provided by [piLLai lOkam jIyar](https://acharyas.koyil.org/index.php/2013/04/08/pillai-lokam-jiyar/).
+Before beginning the study of thiruvAimozhi meanings (mainly for Idu (eedu) kAlakshEpam, i.e., listening to lectures of Idu vyAkyAnam), it is customary to recollect the contribution of the glorious preceptors who preserved and propagated thiruvAimozhi and its divine meanings. Let us now see these thaniyans (invocatory verses) briefly with the help of the vyAkyAnam provided by piLLai lOkam jIyar.
 
 The first 2 thaniyans glorify the AchAryas who passed the divine meanings of thiruvAimozhi through the paramparA. These two thaniyans were always recited in the beginning of Idu kAlakshEpam by [maNavALa mAmunigaL](https://guruparamparai.wordpress.com/2012/09/23/azhagiya-manavala-mamunigal/ "azhagiya maNavALa mAmunigaL") recollecting the great favours done by the AchAryas who preserved and propagated the divine meanings of thiruvAimozhi.
 
-**thaniyan blessed by [thiruvAimozhip piLLai](https://acharyas.koyil.org/index.php/2012/09/19/thiruvaimozhi-pillai/)**
+**thaniyan blessed by thiruvAimozhip piLLai**
 
 *nAtham pankajanEthra rAma yamunAvAsthavya mAlAdhArAn*  
 *yOgIndhram kurukEsachandhra jalathim gOvindha kUrAdhipau \|*  
 *bhattAryam nigamAnthayOgi jagadhAchAryau sakrushNadhvayau*  
 *vandhE mAdhava padhmanAbha sumana:kOlEsa dhEvAdhipAn \|\|*
 
-**Simple translation:** I worship [nAthamunigaL](https://acharyas.koyil.org/index.php/2012/08/22/nathamunigal/), [uyyakkoNdAr](https://acharyas.koyil.org/index.php/2012/08/24/uyyakkondar/), [maNakkAl nambi](https://acharyas.koyil.org/index.php/2012/08/25/manakkal-nambi/), [yAmunAchArya](https://acharyas.koyil.org/index.php/2012/09/01/alavandhar/), [thirumAlai ANdAn](https://acharyas.koyil.org/index.php/2013/02/24/thirumalai-andan/), [srI rAmAnuja](https://acharyas.koyil.org/index.php/2012/09/06/emperumanar/) who is most dear to [thirukkurukaippirAn piLLAn](https://guruparamparai.wordpress.com/2013/04/14/thirukkurugaippiran-pillan), gOvindhAchArya ([embAr](https://acharyas.koyil.org/index.php/2012/09/07/embar/)) and [kUraththAzhwAn](https://acharyas.koyil.org/index.php/2013/10/05/kurathazhwan/), [parAsara bhattar](https://acharyas.koyil.org/index.php/2012/09/11/parasara-bhattar/), [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/), [nampiLLai lOkAchAryar](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/), the two krishNas – [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/) and [vadakkuth thiruvIdhip piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/), [IyuNNi mAdhavap perumAL](https://acharyas.koyil.org/index.php/2013/04/21/eeynni-madhava-perumal/) (who was named by nampiLLai as madhava in memory of his own AchArya [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)), [IyuNNi padhmanAbap perumAL](https://acharyas.koyil.org/index.php/2013/04/21/eeynni-madhava-perumal/) (who is the son of [IyuNNi mAdhavap perumAL](https://acharyas.koyil.org/index.php/2013/04/21/eeynni-madhava-perumal/)), [nAlUr piLLai](https://acharyas.koyil.org/index.php/2013/04/21/eeynni-madhava-perumal/) (kOla varAhAchArya) and [nAlUrAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/04/21/eeynni-madhava-perumal/) (dhEvAdhipa).
+**Simple translation:** I worship nAthamunigaL, uyyakkoNdAr, maNakkAl nambi, yAmunAchArya, thirumAlai ANdAn, srI rAmAnuja who is most dear to [thirukkurukaippirAn piLLAn](https://guruparamparai.wordpress.com/2013/04/14/thirukkurugaippiran-pillan), gOvindhAchArya (embAr) and kUraththAzhwAn, parAsara bhattar, nanjIyar, nampiLLai lOkAchAryar, the two krishNas – periyavAchchAn piLLai and vadakkuth thiruvIdhip piLLai, IyuNNi mAdhavap perumAL (who was named by nampiLLai as madhava in memory of his own AchArya nanjIyar), IyuNNi padhmanAbap perumAL (who is the son of IyuNNi mAdhavap perumAL), nAlUr piLLai (kOla varAhAchArya) and nAlUrAchchAn piLLai (dhEvAdhipa).
 
-**thaniyan blessed by [maNavALa mAmunigaL](https://guruparamparai.wordpress.com/2012/09/23/azhagiya-manavala-mamunigal/ "azhagiya maNavALa mAmunigaL")  **
-
+**thaniyan blessed by [maNavALa mAmunigaL](https://guruparamparai.wordpress.com/2012/09/23/azhagiya-manavala-mamunigal/ "azhagiya maNavALa mAmunigaL")**
 *thiruvaruNmAl sEnaimudhali satakOpan nAthamuni sIruyyakkoNdAr maNakkAl nambi chenrAmALavandhAr*  
 *gurumAlAdhArar kurukaippirARkku anbAm ethirAsar gOvindhar kUrEsar bhattar vEdhAnthimuni*  
 *irukaNNArkku anbudaiya nampiLLai ivar IdaLiththaRku Eyntha mAdhavar paRpanAbar ivar aruLALar*  
 *thiruvadi UnRiya dhEvapperumAL kaikkoNdaruLum thirumalai AzhwAr padhangaL munbennuL chErnthanavE*
 
-**Simple translation:** The lotus feet (and the blessings) of [srIman nArAyaNan](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/), [sEnai mudhaliyAr (vishwawksEnar)](https://acharyas.koyil.org/index.php/2012/08/18/senai-mudhaliar/), [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/), [nAthamunigaL](https://acharyas.koyil.org/index.php/2012/08/22/nathamunigal/), [uyyakkoNdAr](https://acharyas.koyil.org/index.php/2012/08/24/uyyakkondar/), [maNakkAl nambi](https://acharyas.koyil.org/index.php/2012/08/25/manakkal-nambi/) who reformed [ALavandhAr](https://acharyas.koyil.org/index.php/2012/09/01/alavandhar/), [thirumAlai ANdAn](https://acharyas.koyil.org/index.php/2013/02/24/thirumalai-andan/), [emperumAnAr](https://acharyas.koyil.org/index.php/2012/09/06/emperumanar/) who is most dear to [thirukkurukaippirAn piLLAn](https://guruparamparai.wordpress.com/2013/04/14/thirukkurugaippiran-pillan), [embAr](https://acharyas.koyil.org/index.php/2012/09/07/embar/), [kUraththAzhwAn](https://acharyas.koyil.org/index.php/2013/10/05/kurathazhwan/), [bhattar](https://acharyas.koyil.org/index.php/2012/09/11/parasara-bhattar/), [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/) who is known as vEdhAnthi muni, [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/) who is dear to the two krishNas – [periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/) and [vadakkuth thiruvIdhip piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/), [IyuNNi mAdhavap perumAL](https://acharyas.koyil.org/index.php/2013/04/21/eeynni-madhava-perumal/) who was greatly qualified to receive the Idu vyAkyAnam from [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/), [IyuNNi padhmanAbap perumAL](https://acharyas.koyil.org/index.php/2013/04/21/eeynni-madhava-perumal/), [nAlUr piLLai](https://acharyas.koyil.org/index.php/2013/04/21/eeynni-madhava-perumal/) who is known as “*aruLALar thiruvadi UnRiyinavar*” (one on whose head srI satakOpam (satAri) of srI varadharAjap perumAL was well pressed meaning well blessed, one who pressed on the srI satakOpam of srI varadharAjap perumAL), [thiruvAimozhip piLLai](https://acharyas.koyil.org/index.php/2012/09/19/thiruvaimozhi-pillai/) who was lovingly accepted by [nAlUrAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/04/21/eeynni-madhava-perumal/) (who is the son of nAlUr piLLai) as his sishya have been bestowed on me.
+**Simple translation:** The lotus feet (and the blessings) of srIman nArAyaNan, sEnai mudhaliyAr (vishwawksEnar), nammAzhwAr, nAthamunigaL, uyyakkoNdAr, maNakkAl nambi who reformed ALavandhAr, thirumAlai ANdAn, emperumAnAr who is most dear to [thirukkurukaippirAn piLLAn](https://guruparamparai.wordpress.com/2013/04/14/thirukkurugaippiran-pillan), embAr, kUraththAzhwAn, bhattar, nanjIyar who is known as vEdhAnthi muni, nampiLLai who is dear to the two krishNas – periyavAchchAn piLLai and vadakkuth thiruvIdhip piLLai, IyuNNi mAdhavap perumAL who was greatly qualified to receive the Idu vyAkyAnam from nampiLLai, IyuNNi padhmanAbap perumAL, nAlUr piLLai who is known as “*aruLALar thiruvadi UnRiyinavar*” (one on whose head srI satakOpam (satAri) of srI varadharAjap perumAL was well pressed meaning well blessed, one who pressed on the srI satakOpam of srI varadharAjap perumAL), thiruvAimozhip piLLai who was lovingly accepted by nAlUrAchchAn piLLai (who is the son of nAlUr piLLai) as his sishya have been bestowed on me.
 
-**Highlights from [piLLai lOkam jIyar](https://acharyas.koyil.org/index.php/2013/04/08/pillai-lokam-jiyar/)‘s vyAkyAnam**
+**Highlights from piLLai lOkam jIyar‘s vyAkyAnam**
 
-[![nammazhwar-madhurakavi-nathamuni](https://divyaprabandham.koyil.org/wp-content/uploads/2015/01/nammazhwar-madhurakavi-nathamuni.jpg)](https://divyaprabandham.koyil.org/wp-content/uploads/2015/01/nammazhwar-madhurakavi-nathamuni.jpg)nammAzhwAr with madhurakavi AzhwAr and nAthamunigaL at either side
+nammAzhwAr with madhurakavi AzhwAr and nAthamunigaL at either side
 
-- [nAthamunigaL](https://acharyas.koyil.org/index.php/2012/08/22/nathamunigal/)
-  who is originally known as srIranganAtha  – one who
-  considers [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
-  as his master. Just like
-  [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
-  was blessed by [srIman
-  nArAyaNan](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/),
-  [nAthamunigaL](https://acharyas.koyil.org/index.php/2012/08/22/nathamunigal/)
-  was blessed in turn by
-  [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/).
-- pankajanEthra – puNdarikAksha is the most glorious
-  [uyyakkoNdAr](https://acharyas.koyil.org/index.php/2012/08/24/uyyakkondar/)
-  who preached the principle of saraNAgathi (dhvaya mahA manthram) and
-  dhIrga saraNAgathi (thiruvAimozhi).
-- srI rAma misra – [maNakkAl
-  nambi](https://acharyas.koyil.org/index.php/2012/08/25/manakkal-nambi/)
-  who served his AchArya for 12 years staying along with him.
-- yAmunavAsthavya –
-  [yamunaithuRaivar](https://acharyas.koyil.org/index.php/2012/09/01/alavandhar/)
-  who is also known as
-  [ALavandhAr](https://acharyas.koyil.org/index.php/2012/09/01/alavandhar/)
-  and the dear grand son of
-  [nAthamunigaL](https://acharyas.koyil.org/index.php/2012/08/22/nathamunigal/).
-  While he was engaged in administrative duties of the kingdom won by
-  him through debate, [maNakkAl
-  nambi](https://acharyas.koyil.org/index.php/2012/08/25/manakkal-nambi/)
-  pursued him, reformed him and made him the leader of our sath
-  sampradhAyam.
-- guru mAlAdhAra –
-  [mAlAdhArar](https://acharyas.koyil.org/index.php/2013/02/24/thirumalai-andan/)
-  who is known as [thirumAlai
-  ANdAn](https://acharyas.koyil.org/index.php/2013/02/24/thirumalai-andan/).
-  He learnt thiruvAimozhi from
-  [ALavandhAr](https://acharyas.koyil.org/index.php/2012/09/01/alavandhar/)
-  and taught that to
-  [emperumAnAr](https://acharyas.koyil.org/index.php/2012/09/06/emperumanar/).
-  The “guru” attribute here signifies him teaching thiruvAimozhi that
-  too to
-  [emperumAnAr](https://acharyas.koyil.org/index.php/2012/09/06/emperumanar/)
-  himself.
-- yOgIndhram – [srI
-  rAmAnuja](https://acharyas.koyil.org/index.php/2012/09/06/emperumanar/)
-  who established the meanings of thiruvAimozhi firmly.
-  [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
-  is considered as the first  \[biological\] mother of thiruvAimozhi and
-  [emperumAnAr](https://acharyas.koyil.org/index.php/2012/09/06/emperumanar/)
-  is considered as the foster-mother of thiruvAimozhi. He is also
-  glorified as “*mARan adi paNindhu uynthavan*” (one who became uplifted
-  due to his great devotion towards
-  [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)).
+- nAthamunigaL who is originally known as srIranganAtha  – one who considers nammAzhwAr as his master. Just like nammAzhwAr was blessed by srIman nArAyaNan, nAthamunigaL was blessed in turn by nammAzhwAr.
+- pankajanEthra – puNdarikAksha is the most glorious uyyakkoNdAr who preached the principle of saraNAgathi (dhvaya mahA manthram) and dhIrga saraNAgathi (thiruvAimozhi).
+- srI rAma misra – maNakkAl nambi who served his AchArya for 12 years staying along with him.
+- yAmunavAsthavya – yamunaithuRaivar who is also known as ALavandhAr and the dear grand son of nAthamunigaL. While he was engaged in administrative duties of the kingdom won by him through debate, maNakkAl nambi pursued him, reformed him and made him the leader of our sath sampradhAyam.
+- guru mAlAdhAra – mAlAdhArar who is known as thirumAlai ANdAn. He learnt thiruvAimozhi from ALavandhAr and taught that to emperumAnAr. The “guru” attribute here signifies him teaching thiruvAimozhi that too to emperumAnAr himself.
+- yOgIndhram – srI rAmAnuja who established the meanings of thiruvAimozhi firmly. nammAzhwAr is considered as the first  \[biological\] mother of thiruvAimozhi and emperumAnAr is considered as the foster-mother of thiruvAimozhi. He is also glorified as “*mARan adi paNindhu uynthavan*” (one who became uplifted due to his great devotion towards nammAzhwAr).
 
-[![emperumanar_with_sishyas](https://divyaprabandham.koyil.org/wp-content/uploads/2015/03/emperumanar_with_sishyas.jpg)](https://divyaprabandham.koyil.org/wp-content/uploads/2015/03/emperumanar_with_sishyas.jpg)emperumAnAr (srI rAmAnuja) kAlakshEpa gOshti
+emperumAnAr (srI rAmAnuja) kAlakshEpa gOshti
 
-- yOgIndhram kurukEsa chandra jalathim – kurukEsa who is known
-  as [thirukkurukaippirAn
-  piLLAn](https://guruparamparai.wordpress.com/2013/04/14/thirukkurugaippiran-pillan)
-  who lights up the face (life) of
-  [emperumAnAr](https://acharyas.koyil.org/index.php/2012/09/06/emperumanar/).
-  [emperumAnAr](https://acharyas.koyil.org/index.php/2012/09/06/emperumanar/)
-  gave him the name of
-  [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/),
-  considered him as his abimAna puthra (dear son) and engaged him in the
-  propagation of thiruvAimozhi by ordering him to write the first
-  commentary for thiruvAimozhi which is glorified as 6000 padi.
-- gOvindha kUrAdhipau –
-  [embAr](https://acharyas.koyil.org/index.php/2012/09/07/embar/) and
-  [kUraththAzhwAn](https://acharyas.koyil.org/index.php/2013/10/05/kurathazhwan/)
-  – both of them were the main visionaries of our sampradhAyam and thus
-  most dear to
-  [emperumAnAr](https://acharyas.koyil.org/index.php/2012/09/06/emperumanar/). [emperumAnAr](https://acharyas.koyil.org/index.php/2012/09/06/emperumanar/)
-  consecrated these two as the leaders to propagate prapaththi sAsthram
-  (the principle of total surrender). Also, both of them are mentioned
-  here due to their being the AchAryas of
-  [bhattar](https://acharyas.koyil.org/index.php/2012/09/11/parasara-bhattar/).
-  [embAr](https://acharyas.koyil.org/index.php/2012/09/07/embar/)
-  instructed dhvaya mahA manthram to
-  [bhattar](https://acharyas.koyil.org/index.php/2012/09/11/parasara-bhattar/)
-  right when he was a new-born (11 days old) child and became the
-  AchArya of
-  [bhattar](https://acharyas.koyil.org/index.php/2012/09/11/parasara-bhattar/)
-  per the orders of
-  [emperumAnAr](https://acharyas.koyil.org/index.php/2012/09/06/emperumanar/).
-  [AzhwAn](https://acharyas.koyil.org/index.php/2013/10/05/kurathazhwan/)
-  explains the meaning of thirumanthram to
-  [bhattar](https://acharyas.koyil.org/index.php/2012/09/11/parasara-bhattar/)
-  as explained in thiruvAimozhi 1.2.10 “*eNperukkan nalam*” pAsuram.
-- bhattAryam – srI parAsara bhattar who is lovingly called as
-  “[bhattar](https://acharyas.koyil.org/index.php/2012/09/11/parasara-bhattar/)“. 
-  As explained in srIrangarAja sthavam 1.49 “*srIrangarAja kamalApadha
-  lAlithathvam*” by himself, he is the adopted son of srIranganAthan and
-  srIranganAchchiyAr. Also, he is non-different from [srI
-  rAmAnuja](https://acharyas.koyil.org/index.php/2012/09/06/emperumanar/) who
-  said “my disciples should consider
-  [bhattar](https://acharyas.koyil.org/index.php/2012/09/11/parasara-bhattar/)
-  as myself”. He is most attached to thirunedunthANdagam and his words
-  are always in the mood of dhivya prabandham. In all of the vyAkyAnams,
-  [bhattar](https://acharyas.koyil.org/index.php/2012/09/11/parasara-bhattar/)‘s
-  explanations are most-widely seen.
+- yOgIndhram kurukEsa chandra jalathim – kurukEsa who is known as [thirukkurukaippirAn piLLAn](https://guruparamparai.wordpress.com/2013/04/14/thirukkurugaippiran-pillan) who lights up the face (life) of emperumAnAr. emperumAnAr gave him the name of nammAzhwAr, considered him as his abimAna puthra (dear son) and engaged him in the propagation of thiruvAimozhi by ordering him to write the first commentary for thiruvAimozhi which is glorified as 6000 padi.
+- gOvindha kUrAdhipau – embAr and kUraththAzhwAn – both of them were the main visionaries of our sampradhAyam and thus most dear to emperumAnAr. emperumAnAr consecrated these two as the leaders to propagate prapaththi sAsthram (the principle of total surrender). Also, both of them are mentioned here due to their being the AchAryas of bhattar. embAr instructed dhvaya mahA manthram to bhattar right when he was a new-born (11 days old) child and became the AchArya of bhattar per the orders of emperumAnAr. AzhwAn explains the meaning of thirumanthram to bhattar as explained in thiruvAimozhi 1.2.10 “*eNperukkan nalam*” pAsuram.
+- bhattAryam – srI parAsara bhattar who is lovingly called as “bhattar“. As explained in srIrangarAja sthavam 1.49 “*srIrangarAja kamalApadha lAlithathvam*” by himself, he is the adopted son of srIranganAthan and srIranganAchchiyAr. Also, he is non-different from srI rAmAnuja who said “my disciples should consider bhattar as myself”. He is most attached to thirunedunthANdagam and his words are always in the mood of dhivya prabandham. In all of the vyAkyAnams, bhattar‘s explanations are most-widely seen.
 
-[![parasara-bhattar](https://divyaprabandham.koyil.org/wp-content/uploads/2015/03/parasara-bhattar.jpg)](https://divyaprabandham.koyil.org/wp-content/uploads/2015/03/parasara-bhattar.jpg)bhattar with nanjIyar at his lotus feet
+bhattar with nanjIyar at his lotus feet
 
-- nigamAntha yOgi – vEdhAnthimuni who is known as
-  [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/).
-  He was originally named mAdhavAchAryar, an advaitha scholar and was
-  reformed by
-  [bhattar](https://acharyas.koyil.org/index.php/2012/09/11/parasara-bhattar/)
-  at thirunArAyaNapuram. He became a great disciple of
-  [bhattar](https://acharyas.koyil.org/index.php/2012/09/11/parasara-bhattar/)
-  and by the blessings of
-  [bhattar](https://acharyas.koyil.org/index.php/2012/09/11/parasara-bhattar/),
-  he compiled 9000 padi vyAkyAnam (commentary) for thiruvAimozhi. It is
-  also well established that he performed thiruvAimozhi kAlakshEpam 100
-  times.
-- jagadhAchArya – As explained in upadhEsa rathinamAlai 51
-  “*thunnupugazhk kandhAdai thOzhappar*” pAsuram,
-  [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)
-  is glorified as jagadhAchArya. He had two most glorious
-  disciples [vadakkuth thiruvIdhip
-  piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)
-  and [periyavAchchAn
-  piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)
-  – both named srI krishNa. As explained in his thaniyan, he is
-  “kAruNyapUrNam kalivairi dhAsam” – one who is named “*thirukkalikanRi
-  dhAsar*” and is filled with compassion. It is only during his period
-  that the commentaries for dhivya prabandham flourished greatly. He was
-  also born on [thirumangai
-  AzhwAr](https://acharyas.koyil.org/index.php/2013/01/23/thirumangai-azhwar/)‘s
-  thirunakshathram kArthikai month kArthikai star. Just like
-  [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/),
-  he is called as
-  [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/).
-  Just like
-  [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
-  is called prathamAchArya,
-  [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)
-  is called lOkAchArya. Just like
-  [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
-  is glorified as “*thirunAvIRudaiya pirAn*” (the lord who has a
-  strong/valiant tongue),
-  [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)
-  is also called as as *vIRudaiyAr* (valiant). kandhAdai thOzhappar’s
-  dharma pathni glorifies
-  “[nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)
-  is like a special incarnation of AzhwAr who is most dear to perumAL
-  himself”.
+- nigamAntha yOgi – vEdhAnthimuni who is known as nanjIyar. He was originally named mAdhavAchAryar, an advaitha scholar and was reformed by bhattar at thirunArAyaNapuram. He became a great disciple of bhattar and by the blessings of bhattar, he compiled 9000 padi vyAkyAnam (commentary) for thiruvAimozhi. It is also well established that he performed thiruvAimozhi kAlakshEpam 100 times.
+- jagadhAchArya – As explained in upadhEsa rathinamAlai 51 “*thunnupugazhk kandhAdai thOzhappar*” pAsuram, nampiLLai is glorified as jagadhAchArya. He had two most glorious disciples vadakkuth thiruvIdhip piLLai and periyavAchchAn piLLai – both named srI krishNa. As explained in his thaniyan, he is “kAruNyapUrNam kalivairi dhAsam” – one who is named “*thirukkalikanRi dhAsar*” and is filled with compassion. It is only during his period that the commentaries for dhivya prabandham flourished greatly. He was also born on thirumangai AzhwAr‘s thirunakshathram kArthikai month kArthikai star. Just like nammAzhwAr, he is called as nampiLLai. Just like nammAzhwAr is called prathamAchArya, nampiLLai is called lOkAchArya. Just like nammAzhwAr is glorified as “*thirunAvIRudaiya pirAn*” (the lord who has a strong/valiant tongue), nampiLLai is also called as as *vIRudaiyAr* (valiant). kandhAdai thOzhappar’s dharma pathni glorifies “nampiLLai is like a special incarnation of AzhwAr who is most dear to perumAL himself”.
 
-[![nampillai-goshti1](https://divyaprabandham.koyil.org/wp-content/uploads/2014/11/nampillai-goshti1.jpg)](https://divyaprabandham.koyil.org/wp-content/uploads/2014/11/nampillai-goshti1.jpg)nampiLLai kAlakshEpa gOshti
+nampiLLai kAlakshEpa gOshti
 
-- sakrushNa dhvayau  – two krishNas (of
-  [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/))
-  – since both [periyavAchchAn
-  piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/) 
-  and [vadakkuth thiruvIdhip
-  piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)
-  are most dear to
-  [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/),
-  they are glorified together. Both were bestowed with divine knowledge
-  by
-  [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/).  [periyavAchchAn
-  piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)
-  compiled a vyAkyAnam for thiruvAimozhi named 24000 padi and [vadakkuth
-  thiruvIdhip
-  piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)
-  compiled 36000 padi.
-- mAdhava padhmanAba –[IyuNNi mAdhavap
-  perumAL](https://acharyas.koyil.org/index.php/2013/04/21/eeynni-madhava-perumal/)
-  (mAdhavAchArya), dear sishya of
-  [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/),
-  who was named after
-  [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/)‘s
-  original name mAdhava by
-  [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)
-  himself. In his thaniyan, he is glorified as the recipient of
-  [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)‘s
-  compassion and has pristine knowledge due to hearing the divine
-  meanings of thiruvAimozhi (which is glorified as dhramidOpanishadh)
-  from
-  [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/).
-  The history of his receiving the manuscripts of Idu vyAkyanam is
-  explained in upadhEsa raththina mAlai 48th pAsuram “*sIrAr vadakkuth
-  thiruvIdhip piLLai*“. [vadakkuth thiruvIdhip
-  piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)
-  documented the Idu vyAkyAnam based on lectures delivered by
-  [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/),
-  without his permission. Finding this
-  out, [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)
-  becomes upset initially, but then realizes the great effort put in
-  by [vadakkuth thiruvIdhip
-  piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)
-  in scribing the lectures as they are and appreciates him greatly. Yet,
-  [nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)
-  says, it is not the right time to release this vyAkyAnam and hands
-  over the same to [IyuNNi mAdhavap
-  perumAL](https://acharyas.koyil.org/index.php/2013/04/21/eeynni-madhava-perumal/)
-  asking him to preserve the same carefully and teach it to very
-  qualified sishyas only. The history of Idu vyAkyAnam is already
-  documented at
-  <https://acharyas.koyil.org/index.php/2013/04/21/eeynni-madhava-perumal/>.
-  padhmanAba is the son of [IyuNNi mAdhavap
-  perumAL](https://acharyas.koyil.org/index.php/2013/04/21/eeynni-madhava-perumal/).
-  mAdhavap perumAL taught Idu vyAkyAnam to his son padhmanAbap perumAL
-  and instructs him to teach it carefully to qualified persons only.
-  padhmanAbap perumAL preserves the manuscripts with great care, keeping
-  them in his kOyilAzhwAr (thiruvArAdhanam) and worshipping it.
-- sumana:kOlEsa – kOlEsa who is known as kOla varAhap perumAL and nAlUr
-  piLLai served padhmanAbap perumAL greatly with the desire to learn Idu
-  vyAkyAnam. padhmanAbap perumAL brought him over to pEraruLALan (srI
-  varadharAjap perumAL) once to get his permission. When archaka
-  presents him srI satakOpam, nAlUr piLLai presses on that (thus
-  becoming to be known as “aruLALar thiruvadi UnRinavar”  – one who
-  pressed on the srI satakOpam of dhEvap perumAL)) to hint his desire to
-  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/).
-  Knowing his desire,
-  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
-  speaks through the archaka and orders padhmanAbap perumAL to teach Idu
-  vyAkyAnam to nAlUr piLLai. Thus, it is by the mercy of srI
-  varadharAjap perumAL that thiruvAimozhi and its vyAkyAnam were greatly
-  nurtured. It is important to note that srIvachanabhUshaNam (which is
-  the essence of thiruvAimozhi) was also nurtured and propagated by
-  dhEvap perumAL only. Since nAlUr piLLai received this knowledge
-  through great efforts for the benefit of everyone, he is called as
-  sumana: (pleasing to all) kOlEsa.
-- dhEvAdhipAn – dhEvAdhipa is [nAlUrAchchAn
-  piLLai](https://acharyas.koyil.org/index.php/2013/04/21/eeynni-madhava-perumal/).
-  [nAlUr
-  piLLai](https://acharyas.koyil.org/index.php/2013/04/21/eeynni-madhava-perumal/)
-  names him as dhEvap perumAL at his birth showing his gratitude towards
-  dhEvap perumAL for his favours. nAlUrAchchAn piLLai grows up to be
-  great in gyAnam, bhakthi, etc. nAlUr piLLai then teaches the divine
-  meanings of thiruvAimozhi to [nAlUrAchchAn
-  piLLai](https://acharyas.koyil.org/index.php/2013/04/21/eeynni-madhava-perumal/).
-  When thirumalai AzhwAr ([thiruvAimozhip
-  piLLai](https://acharyas.koyil.org/index.php/2012/09/19/thiruvaimozhi-pillai/))
-  visits kAnchIpuram, nAlUr piLLai and nAlUrAchchAn piLLai are also
-  present in the assembly. They find out about [thiruvAimozhip
-  piLLai](https://acharyas.koyil.org/index.php/2012/09/19/thiruvaimozhi-pillai/)‘s
-  glories and nAlUr piLLai at once wants to teach him the divine
-  meanings of thiruvAimozhi. When he was blessed with srI satakOpam of
-  perumAL, he again presses on that.
-  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/),
-  knowing his desire, speaks through the archaka and orders
-  that [thiruvAimozhip
-  piLLai](https://acharyas.koyil.org/index.php/2012/09/19/thiruvaimozhi-pillai/)
-  learns thiruvAimozhi meanings from nAlUr piLLai. nAlUr piLLai sights
-  his old age and inability to fully justify the orders of
-  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/).
-  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
-  then says, [nAlUrAchchAn
-  piLLai](https://acharyas.koyil.org/index.php/2013/04/21/eeynni-madhava-perumal/)
-  is as good as [nAlUr
-  piLLai](https://acharyas.koyil.org/index.php/2013/04/21/eeynni-madhava-perumal/)
-  himself and thus he can teach the same to [thiruvAimozhip
-  piLLai](https://acharyas.koyil.org/index.php/2012/09/19/thiruvaimozhi-pillai/).
-  Thus, [thiruvAimozhip
-  piLLai](https://acharyas.koyil.org/index.php/2012/09/19/thiruvaimozhi-pillai/)
-  learns Idu vyAkyAnam from nAlUrAchchAn piLLai.
-- Thus, these two thaniyans are recited by periya jIyar ([maNavALa
-  mAmunigaL](https://guruparamparai.wordpress.com/2012/09/23/azhagiya-manavala-mamunigal/ "azhagiya maNavALa mAmunigaL"))
-  regularly. In addition to the above AchAryas, [piLLai
-  lOkAchAryar](https://acharyas.koyil.org/index.php/2012/09/18/pillai-lokacharyar/)
-  who blessed us the essence of thiruvAimozhi Idu vyAkyAnam in his
-  srIvachana bhUshaNam, sAra sangraham, etc., [nAyanArAchchAn
-  piLLai](https://acharyas.koyil.org/index.php/2013/04/21/nayanarachan-pillai/)
-  who is the son of [periyavAchchAn
-  piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)
-  and who nurtured 24000 padi vyAkyAnam, [vAdhi kEsari azhagiya maNavALa
-  jIyar](https://guruparamparai.wordpress.com/2013/03/22/vadhi-kesari-azhagiya-manavala-jiyar/)
-  who explained word-by-word meanings of thiruvAimozhi in his 12000 padi
-  vyAkyAnam and [azhagiya maNavALap perumAL
-  nAyanAr](https://acharyas.koyil.org/index.php/2012/12/15/azhagiya-manavala-perumal-nayanar/)
-  who revealed AchArya hrudhayam are also meditated upon. This is why,
-  their thaniyans are also recited subsequently.
-- [maNavALa
-  mAmunigaL](https://guruparamparai.wordpress.com/2012/09/23/azhagiya-manavala-mamunigal/ "azhagiya maNavALa mAmunigaL")
-  explained the full history of Idu vyAkyAnam in his upadhEsa raththina
-  mAlai pAsurams 48 and 49. We can observe father-son duo becoming
-  AchArya-sishya with respect to learning thiruvAimozhi meanings from
-  the lives of
-  [kUraththAzhwAn](https://acharyas.koyil.org/index.php/2013/10/05/kurathazhwan/)
-  –
-  [bhattar](https://acharyas.koyil.org/index.php/2012/09/11/parasara-bhattar/),
-  [periyavAchchAn
-  piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)
-  – nAyanAr AchchAn piLLai, [vadakkuth thiruvIdhip
-  piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)
-  – [piLLai
-  lOkAchAryar](https://acharyas.koyil.org/index.php/2012/09/18/pillai-lokacharyar/), [IyuNNi
-  mAdhavap
-  perumAL](https://acharyas.koyil.org/index.php/2013/04/21/eeynni-madhava-perumal/)
-  – [IyuNNi padhmanAbap
-  perumAL](https://acharyas.koyil.org/index.php/2013/04/21/eeynni-madhava-perumal/)
-  and [nAlUr
-  piLLai](https://acharyas.koyil.org/index.php/2013/04/21/eeynni-madhava-perumal/)
-  – [nAlUrAchchAn
-  piLLai](https://acharyas.koyil.org/index.php/2013/04/21/eeynni-madhava-perumal/).
-- Subsequently, [maNavALa
-  mAmunigaL](https://guruparamparai.wordpress.com/2012/09/23/azhagiya-manavala-mamunigal/ "azhagiya maNavALa mAmunigaL")
-  learnt these thiruvAimozhi meanings in detail from [thiruvAimozhip
-  piLLai](https://acharyas.koyil.org/index.php/2012/09/19/thiruvaimozhi-pillai/)
-  and other dhivya prabandhams and sustained himself by constantly
-  meditating, speaking and preaching it. It is only after
-  [mAmunigaL](https://guruparamparai.wordpress.com/2012/09/23/azhagiya-manavala-mamunigal/ "azhagiya maNavALa mAmunigaL")‘s
-  appearance that thiruvAimozhi became world renowned by constant
-  preaching of the same.  That is why srIranganAthan ordered him to
-  lecture on Idu vyAkyAnam in front of him for a whole year and he
-  himself submitted “*srIsailEsa dhayApAthram*” thaniyan honouring him
-  as his own AchArya. He also propagated thiruvAimozhi and its Idu
-  vyAkyAnam through his sishyas [paravasthu pattarpirAn
-  jIyar](https://acharyas.koyil.org/index.php/2013/06/01/paravasthu-pattarpiran-jiyar/),
-  [ponnadikkAl (thOthAdhri)
-  jIyar](https://acharyas.koyil.org/index.php/2012/09/30/ponnadikkal-jiyar/),
-  [kOyil kandhAdai
-  aNNan](https://acharyas.koyil.org/index.php/2013/10/16/koil-kandhadai-annan/) et
-  al.
+- sakrushNa dhvayau  – two krishNas (of nampiLLai) – since both periyavAchchAn piLLai and vadakkuth thiruvIdhip piLLai are most dear to nampiLLai, they are glorified together. Both were bestowed with divine knowledge by nampiLLai.  periyavAchchAn piLLai compiled a vyAkyAnam for thiruvAimozhi named 24000 padi and vadakkuth thiruvIdhip piLLai compiled 36000 padi.
+- mAdhava padhmanAba –IyuNNi mAdhavap perumAL (mAdhavAchArya), dear sishya of nampiLLai, who was named after nanjIyar‘s original name mAdhava by nampiLLai himself. In his thaniyan, he is glorified as the recipient of nampiLLai‘s compassion and has pristine knowledge due to hearing the divine meanings of thiruvAimozhi (which is glorified as dhramidOpanishadh) from nampiLLai. The history of his receiving the manuscripts of Idu vyAkyanam is explained in upadhEsa raththina mAlai 48th pAsuram “*sIrAr vadakkuth thiruvIdhip piLLai*“. vadakkuth thiruvIdhip piLLai documented the Idu vyAkyAnam based on lectures delivered by nampiLLai, without his permission. Finding this out, nampiLLai becomes upset initially, but then realizes the great effort put in by vadakkuth thiruvIdhip piLLai in scribing the lectures as they are and appreciates him greatly. Yet, nampiLLai says, it is not the right time to release this vyAkyAnam and hands over the same to IyuNNi mAdhavap perumAL asking him to preserve the same carefully and teach it to very qualified sishyas only. The history of Idu vyAkyAnam is already documented at. padhmanAba is the son of IyuNNi mAdhavap perumAL. mAdhavap perumAL taught Idu vyAkyAnam to his son padhmanAbap perumAL and instructs him to teach it carefully to qualified persons only. padhmanAbap perumAL preserves the manuscripts with great care, keeping them in his kOyilAzhwAr (thiruvArAdhanam) and worshipping it.
+- sumana:kOlEsa – kOlEsa who is known as kOla varAhap perumAL and nAlUr piLLai served padhmanAbap perumAL greatly with the desire to learn Idu vyAkyAnam. padhmanAbap perumAL brought him over to pEraruLALan (srI varadharAjap perumAL) once to get his permission. When archaka presents him srI satakOpam, nAlUr piLLai presses on that (thus becoming to be known as “aruLALar thiruvadi UnRinavar”  – one who pressed on the srI satakOpam of dhEvap perumAL)) to hint his desire to emperumAn. Knowing his desire, emperumAn speaks through the archaka and orders padhmanAbap perumAL to teach Idu vyAkyAnam to nAlUr piLLai. Thus, it is by the mercy of srI varadharAjap perumAL that thiruvAimozhi and its vyAkyAnam were greatly nurtured. It is important to note that srIvachanabhUshaNam (which is the essence of thiruvAimozhi) was also nurtured and propagated by dhEvap perumAL only. Since nAlUr piLLai received this knowledge through great efforts for the benefit of everyone, he is called as sumana: (pleasing to all) kOlEsa.
+- dhEvAdhipAn – dhEvAdhipa is nAlUrAchchAn piLLai. nAlUr piLLai names him as dhEvap perumAL at his birth showing his gratitude towards dhEvap perumAL for his favours. nAlUrAchchAn piLLai grows up to be great in gyAnam, bhakthi, etc. nAlUr piLLai then teaches the divine meanings of thiruvAimozhi to nAlUrAchchAn piLLai. When thirumalai AzhwAr (thiruvAimozhip piLLai) visits kAnchIpuram, nAlUr piLLai and nAlUrAchchAn piLLai are also present in the assembly. They find out about thiruvAimozhip piLLai‘s glories and nAlUr piLLai at once wants to teach him the divine meanings of thiruvAimozhi. When he was blessed with srI satakOpam of perumAL, he again presses on that. emperumAn, knowing his desire, speaks through the archaka and orders that thiruvAimozhip piLLai learns thiruvAimozhi meanings from nAlUr piLLai. nAlUr piLLai sights his old age and inability to fully justify the orders of emperumAn. emperumAn then says, nAlUrAchchAn piLLai is as good as nAlUr piLLai himself and thus he can teach the same to thiruvAimozhip piLLai. Thus, thiruvAimozhip piLLai learns Idu vyAkyAnam from nAlUrAchchAn piLLai.
+- Thus, these two thaniyans are recited by periya jIyar ([maNavALa mAmunigaL](https://guruparamparai.wordpress.com/2012/09/23/azhagiya-manavala-mamunigal/ "azhagiya maNavALa mAmunigaL")) regularly. In addition to the above AchAryas, piLLai lOkAchAryar who blessed us the essence of thiruvAimozhi Idu vyAkyAnam in his srIvachana bhUshaNam, sAra sangraham, etc., nAyanArAchchAn piLLai who is the son of periyavAchchAn piLLai and who nurtured 24000 padi vyAkyAnam, [vAdhi kEsari azhagiya maNavALa jIyar](https://guruparamparai.wordpress.com/2013/03/22/vadhi-kesari-azhagiya-manavala-jiyar/) who explained word-by-word meanings of thiruvAimozhi in his 12000 padi vyAkyAnam and azhagiya maNavALap perumAL nAyanAr who revealed AchArya hrudhayam are also meditated upon. This is why, their thaniyans are also recited subsequently.
+- [maNavALa mAmunigaL](https://guruparamparai.wordpress.com/2012/09/23/azhagiya-manavala-mamunigal/ "azhagiya maNavALa mAmunigaL") explained the full history of Idu vyAkyAnam in his upadhEsa raththina mAlai pAsurams 48 and 49. We can observe father-son duo becoming AchArya-sishya with respect to learning thiruvAimozhi meanings from the lives of kUraththAzhwAn – bhattar, periyavAchchAn piLLai – nAyanAr AchchAn piLLai, vadakkuth thiruvIdhip piLLai – piLLai lOkAchAryar, IyuNNi mAdhavap perumAL – IyuNNi padhmanAbap perumAL and nAlUr piLLai – nAlUrAchchAn piLLai.
+- Subsequently, [maNavALa mAmunigaL](https://guruparamparai.wordpress.com/2012/09/23/azhagiya-manavala-mamunigal/ "azhagiya maNavALa mAmunigaL") learnt these thiruvAimozhi meanings in detail from thiruvAimozhip piLLai and other dhivya prabandhams and sustained himself by constantly meditating, speaking and preaching it. It is only after [mAmunigaL](https://guruparamparai.wordpress.com/2012/09/23/azhagiya-manavala-mamunigal/ "azhagiya maNavALa mAmunigaL")‘s appearance that thiruvAimozhi became world renowned by constant preaching of the same.  That is why srIranganAthan ordered him to lecture on Idu vyAkyAnam in front of him for a whole year and he himself submitted “*srIsailEsa dhayApAthram*” thaniyan honouring him as his own AchArya. He also propagated thiruvAimozhi and its Idu vyAkyAnam through his sishyas paravasthu pattarpirAn jIyar, ponnadikkAl (thOthAdhri) jIyar, kOyil kandhAdai aNNan et al.
 
-[![pillailokacharyar-nayanar-thiruvaimozhipillai-mamunigal](https://divyaprabandham.koyil.org/wp-content/uploads/2015/03/pillailokacharyar-nayanar-thiruvaimozhipillai-mamunigal.jpg)](https://divyaprabandham.koyil.org/wp-content/uploads/2015/03/pillailokacharyar-nayanar-thiruvaimozhipillai-mamunigal.jpg)piLLai lOkAchAryar, nAyanAr, thiruvAimozhip piLLai, mAmunigaL
+piLLai lOkAchAryar, nAyanAr, thiruvAimozhip piLLai, mAmunigaL
 
-- [paravasthu pattarpirAn
-  jIyar](https://acharyas.koyil.org/index.php/2013/06/01/paravasthu-pattarpiran-jiyar/)
-  compiles a beautiful grantham named “[anthimOpAya
-  nishtai](http://ponnadi.blogspot.in/p/anthimopaya-nishtai.html)” which
-  brings out the essence of thiruvAimozhi. He also teaches meanings of
-  thiruvAimozhi and other dhivya prabandhams to his sishyas such as
-  madhurakavi dhAsaraNNan et al.
-- [ponnadikkAl
-  jIyar](https://acharyas.koyil.org/index.php/2012/09/30/ponnadikkal-jiyar/)
-  (vAnamahAdhri yOgi) teaches the meanings of thiruvAimozhi and other
-  dhivya prabandhams to his own sishya rAmAnujam piLLai and [kOyil
-  aNNan](https://acharyas.koyil.org/index.php/2013/10/16/koil-kandhadai-annan/)‘s
-  sishya sudhdha sathvam aNNan fully. They in turn teach the same to
-  their sishyas.
-- [kOyil
-  aNNan](https://acharyas.koyil.org/index.php/2013/10/16/koil-kandhadai-annan/),
-  according to the orders of his AchArya
-  ([mAmunigaL](https://guruparamparai.wordpress.com/2012/09/23/azhagiya-manavala-mamunigal/ "azhagiya maNavALa mAmunigaL")),
-  teaches the same to jIyar nAyanAr (who is the pUrvAsrama grand-son of
-  [mAmunigaL](https://guruparamparai.wordpress.com/2012/09/23/azhagiya-manavala-mamunigal/ "azhagiya maNavALa mAmunigaL")).
-- [prathivAdhi bayankaram
-  aNNA](https://acharyas.koyil.org/index.php/2013/08/06/prathivadhi-bhayankaram-annan/),
-  who is known as vEdhAnthAchArya and came to be known as  srIvaishNava
-  dhAsa and one who identifies himself fully as the sishya of
-  [mAmunigaL](https://guruparamparai.wordpress.com/2012/09/23/azhagiya-manavala-mamunigal/ "azhagiya maNavALa mAmunigaL")
-  also teaches Idu vyAkyAnam and srI bhAshyam to [pattarpirAn
-  jIyar](https://acharyas.koyil.org/index.php/2013/06/01/paravasthu-pattarpiran-jiyar/)‘s
-  sishya thiruppathi azhagiya maNavALa jIyar et al.
-- Thus, many copies of Idu vyAkyAnam manuscripts were made and greatly
-  preached by many AchAryas to their respective sishyas.
+- paravasthu pattarpirAn jIyar compiles a beautiful grantham named “[anthimOpAya nishtai](http://ponnadi.blogspot.in/p/anthimopaya-nishtai.html)” which brings out the essence of thiruvAimozhi. He also teaches meanings of thiruvAimozhi and other dhivya prabandhams to his sishyas such as madhurakavi dhAsaraNNan et al.
+- ponnadikkAl jIyar (vAnamahAdhri yOgi) teaches the meanings of thiruvAimozhi and other dhivya prabandhams to his own sishya rAmAnujam piLLai and kOyil aNNan‘s sishya sudhdha sathvam aNNan fully. They in turn teach the same to their sishyas.
+- kOyil aNNan, according to the orders of his AchArya ([mAmunigaL](https://guruparamparai.wordpress.com/2012/09/23/azhagiya-manavala-mamunigal/ "azhagiya maNavALa mAmunigaL")), teaches the same to jIyar nAyanAr (who is the pUrvAsrama grand-son of [mAmunigaL](https://guruparamparai.wordpress.com/2012/09/23/azhagiya-manavala-mamunigal/ "azhagiya maNavALa mAmunigaL")).
+- prathivAdhi bayankaram aNNA, who is known as vEdhAnthAchArya and came to be known as  srIvaishNava dhAsa and one who identifies himself fully as the sishya of [mAmunigaL](https://guruparamparai.wordpress.com/2012/09/23/azhagiya-manavala-mamunigal/ "azhagiya maNavALa mAmunigaL") also teaches Idu vyAkyAnam and srI bhAshyam to pattarpirAn jIyar‘s sishya thiruppathi azhagiya maNavALa jIyar et al.
+- Thus, many copies of Idu vyAkyAnam manuscripts were made and greatly preached by many AchAryas to their respective sishyas.
 
 Subsequently we will see the thaniyans of AchAryas who directly propagated thiruvAimozhi by writing vyAkyAnams, etc.
 
-- [thirukkurukaippirAn
-  piLLAn](https://guruparamparai.wordpress.com/2013/04/14/thirukkurugaippiran-pillan)
+- [thirukkurukaippirAn piLLAn](https://guruparamparai.wordpress.com/2013/04/14/thirukkurugaippiran-pillan)
 
 *dhrAvidAgama sAragyam rAmAnuja padhAsritham*  
 *ruchiram kurukEsAryam namAmi sirasAnhavam*
 
-I worship kurukEsAchArya (everyday) who is a well-versed in the essence of dhrAvida vEdham, who took shelter of [srI rAmAnuja](https://acharyas.koyil.org/index.php/2012/09/06/emperumanar/)’s lotus feet and who is most intelligent.
+I worship kurukEsAchArya (everyday) who is a well-versed in the essence of dhrAvida vEdham, who took shelter of srI rAmAnuja’s lotus feet and who is most intelligent.
 
 - [nanjIyar](https://guruparamparai.wordpress.com/2012/09/14/nanjiyar/ "nanjIyar")
 
@@ -402,85 +88,76 @@ My obeisances belong to vEdhAnthi nanjIyar whose nectarean words have filled the
 *AdhAya varshantham aham prapadhyE*  
 *kAruNya pUrNam kalivairidhAsam*
 
-I take shelter of kalivairidhAsar ([nampiLLai](https://acharyas.koyil.org/index.php/2012/09/16/nampillai-english/)) who extracted (and is teaching) the glorious essence of the nectarean vEdham from vEdhAnthi [nanjIyar](https://acharyas.koyil.org/index.php/2012/09/14/nanjiyar-english/) who himself is an ocean of nectarean principles, who is filled with mercy (like a cloud filled with water).
+I take shelter of kalivairidhAsar (nampiLLai) who extracted (and is teaching) the glorious essence of the nectarean vEdham from vEdhAnthi nanjIyar who himself is an ocean of nectarean principles, who is filled with mercy (like a cloud filled with water).
 
-- [periyavAchchAn
-  piLLai](http://ponnadi.blogspot.in/2012/09/periyavachan-pillai.html)
+- [periyavAchchAn piLLai](http://ponnadi.blogspot.in/2012/09/periyavachan-pillai.html)
 
 *srImath krishNa samAhvAya namO yAmuna sUnavE*  
 *yath katAkshaika lakshyANam sulabha: srIdharas sadhA*
 
-My salutations belong to srI krishNa ([periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)) who is the son of yAmunAchArya and by whose mercy [srIman nArAyaNan](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) is easily attainable.
+My salutations belong to srI krishNa (periyavAchchAn piLLai) who is the son of yAmunAchArya and by whose mercy srIman nArAyaNan is easily attainable.
 
-- [vadakkuth thiruvIdhip
-  piLLai](https://guruparamparai.wordpress.com/2012/09/17/vadakku-thiruveedhi-pillai/ "vadakku thiruvIdhi piLLai")
+- [vadakkuth thiruvIdhip piLLai](https://guruparamparai.wordpress.com/2012/09/17/vadakku-thiruveedhi-pillai/ "vadakku thiruvIdhi piLLai")
 
 *sri krishna pAdha pAdhAbjE namAmi sirasA sadhA*  
 *yath prasAdha prabhAvEna sarva sidhdhirabhUnmama*
 
-I constantly bow down at the lotus feet of srI krishNa ([vadakkuth thiruvIdhip piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)) through whose mercy I acquired knowledge, devotion, detachment, etc.
+I constantly bow down at the lotus feet of srI krishNa (vadakkuth thiruvIdhip piLLai) through whose mercy I acquired knowledge, devotion, detachment, etc.
 
-- [piLLai
-  lOkAchAryar](https://guruparamparai.wordpress.com/2012/09/18/pillai-lokacharyar/ "piLLai lOkAchAryar")
+- [piLLai lOkAchAryar](https://guruparamparai.wordpress.com/2012/09/18/pillai-lokacharyar/ "piLLai lOkAchAryar")
 
 *lOkAchArya guravE krishNa pAdhasya sUnavE*  
 *samsAra bhOgi santhashta jIva jIvAthavE nama:*
 
-I offer my obeisances to [piLLai lOkAchAryar](https://acharyas.koyil.org/index.php/2012/09/18/pillai-lokacharyar/) who is the son of srI krishNa (vadakku thiruvIdhi piLLai), who has a fully qualified AchArya, who is the medicine for the jIvAthmAs who are bitten by the poisonous snake called samsAram.
+I offer my obeisances to piLLai lOkAchAryar who is the son of srI krishNa (vadakku thiruvIdhi piLLai), who has a fully qualified AchArya, who is the medicine for the jIvAthmAs who are bitten by the poisonous snake called samsAram.
 
-- [nAyanArAchchAn
-  piLLai](https://guruparamparai.wordpress.com/2013/04/21/nayanarachan-pillai/)
+- [nAyanArAchchAn piLLai](https://guruparamparai.wordpress.com/2013/04/21/nayanarachan-pillai/)
 
 *sruthyarthasArajanakam smruthibAlamithram*  
 *padhmOllasadh bhagavadhangri purANabhandhum*  
 *gyAnAdhirAjam abhayapradharAja sUnum*  
 *asmath gurum paramakAruNikam namAmi*
 
-I worship my most merciful AchAryan who extracts the essence of vEdham, who is like a sun for the lotus of smruthi, who is eternally related to the lotus feet of [srIman nArAyaNan](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/), who is an emperor of knowledge and is the dear son of abhyapradha rAjar ([periyavAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/10/05/periyavachan-pillai-english/)).
+I worship my most merciful AchAryan who extracts the essence of vEdham, who is like a sun for the lotus of smruthi, who is eternally related to the lotus feet of srIman nArAyaNan, who is an emperor of knowledge and is the dear son of abhyapradha rAjar (periyavAchchAn piLLai).
 
-- [azhagiya manavALap perumAL
-  nAyanAr](https://guruparamparai.wordpress.com/2012/12/15/azhagiya-manavala-perumal-nayanar/ "nAyanAr")
+- [azhagiya manavALap perumAL nAyanAr](https://guruparamparai.wordpress.com/2012/12/15/azhagiya-manavala-perumal-nayanar/ "nAyanAr")
 
 *dhrAvidAmnAya hrudhayam guruparvakramAgatham*  
 *ramyajAmAthrudhEvEna dharsitham krishNasUnunA*
 
-[azhagiya maNavALap perumAL nAyanAr](https://acharyas.koyil.org/index.php/2012/12/15/azhagiya-manavala-perumal-nayanar/) who is the son of srI krishNa ([vadakkuth thiruvIdhip piLLai](https://acharyas.koyil.org/index.php/2012/09/17/vadakku-thiruveedhi-pillai-english/)) revealed the divine meanings of thiruvAimozhi ([nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)’s divine heart) which are received through the AchArya paramparai.
+azhagiya maNavALap perumAL nAyanAr who is the son of srI krishNa (vadakkuth thiruvIdhip piLLai) revealed the divine meanings of thiruvAimozhi (nammAzhwAr’s divine heart) which are received through the AchArya paramparai.
 
-- [vAdhi kEsari azhagiya maNavALa
-  jIyar](https://guruparamparai.wordpress.com/2013/03/22/vadhi-kesari-azhagiya-manavala-jiyar/)
+- [vAdhi kEsari azhagiya maNavALa jIyar](https://guruparamparai.wordpress.com/2013/03/22/vadhi-kesari-azhagiya-manavala-jiyar/)
 
 *sundharajAmAthrumunE: prapadhyE charaNAmbhujam*  
 *samsArArNava sammagna janthu santhArapOthakam*
 
 I surrender unto the lotus feet of [vAdhi kEsari azhagiya maNavALa jIyar](https://guruparamparai.wordpress.com/2013/03/22/vadhi-kesari-azhagiya-manavala-jiyar/) whose lotus feet are like a boat that will deliver the jIvAthmAs who are drowning in the ocean of samsAram.
 
-**Note**: Though [piLLai lOkAchAryar](https://acharyas.koyil.org/index.php/2012/09/18/pillai-lokacharyar/), [nAyanArAchchAn piLLai](https://acharyas.koyil.org/index.php/2013/04/21/nayanarachan-pillai/) , [azhagiya maNavALap perumAL nAyanAr](https://acharyas.koyil.org/index.php/2012/12/15/azhagiya-manavala-perumal-nayanar/) and [vAdhi kEsari azhagiya maNavALa jIyar](https://guruparamparai.wordpress.com/2013/03/22/vadhi-kesari-azhagiya-manavala-jiyar/) are not directly involved in propagating Idu vyAkyAnam, their thaniyans are recited due to their contribution to the propagation of thiruvAimozhi. Their contributions have been previously explained.
+**Note**: Though piLLai lOkAchAryar, nAyanArAchchAn piLLai , azhagiya maNavALap perumAL nAyanAr and [vAdhi kEsari azhagiya maNavALa jIyar](https://guruparamparai.wordpress.com/2013/03/22/vadhi-kesari-azhagiya-manavala-jiyar/) are not directly involved in propagating Idu vyAkyAnam, their thaniyans are recited due to their contribution to the propagation of thiruvAimozhi. Their contributions have been previously explained.
 
-- [nAlUrAchchAn
-  piLLai](https://guruparamparai.wordpress.com/2013/04/21/eeynni-madhava-perumal/)
+- [nAlUrAchchAn piLLai](https://guruparamparai.wordpress.com/2013/04/21/eeynni-madhava-perumal/)
 
 *namOsthu dhEvarAjAya chathurgrAma nivAsinE*  
 *rAmAnujArya dhAsasya suthAya guNasAlinE*
 
 I offer my obeisances to dhEvarAjar (nAlUrAchchAn piLLai) who lives in chathurgrAma (nAlUr), who is the son of rAmAnujArya (another name of nAlUr piLLai) and who is filled with auspicious qualities.
 
-- [thiruvAimozhip
-  piLLai](https://acharyas.koyil.org/index.php/2012/09/19/thiruvaimozhi-pillai/ "thiruvAimozhi piLLai")
+- thiruvAimozhip piLLai
 
 *nama srIsailanAthAya kunthI nagara janmanE*  
 *prasAdhalabdha parama prApya kainkaryasAlinE*
 
-My obeisances belong to srIsaila nAtha (thirumalai AzhwAr – [thiruvAimozhip piLLai](https://acharyas.koyil.org/index.php/2012/09/19/thiruvaimozhi-pillai/)) who was born in kunthI nagar, one who achieved the ultimate kainkaryam (by the grace of his AchAryan). Originally named thirumalai AzhwAr (srIsailEsa), due to his extreme attachment towards thiruvAimozhi, he comes to be known as [thiruvAimozhip piLLai](https://acharyas.koyil.org/index.php/2012/09/19/thiruvaimozhi-pillai/). [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/), stayed in malayALa (kEraLa) nAdu for 60 years along with namperumAL et al., during mughal invasion, after which they all arrived at thirukkaNAmbi. [thiruvAimozhip piLLai](https://acharyas.koyil.org/index.php/2012/09/19/thiruvaimozhi-pillai/), then located [AzhwArthirunagari](http://azhwarthirunagari.koyil.org) which had become fully forested, cleared the woods, re-constructed the temple and re-established the temple worship properly.
+My obeisances belong to srIsaila nAtha (thirumalai AzhwAr – thiruvAimozhip piLLai) who was born in kunthI nagar, one who achieved the ultimate kainkaryam (by the grace of his AchAryan). Originally named thirumalai AzhwAr (srIsailEsa), due to his extreme attachment towards thiruvAimozhi, he comes to be known as thiruvAimozhip piLLai. nammAzhwAr, stayed in malayALa (kEraLa) nAdu for 60 years along with namperumAL et al., during mughal invasion, after which they all arrived at thirukkaNAmbi. thiruvAimozhip piLLai, then located AzhwArthirunagari which had become fully forested, cleared the woods, re-constructed the temple and re-established the temple worship properly.
 
-- [azhagiya maNavALa
-  mAmunigaL](https://guruparamparai.wordpress.com/2012/09/23/azhagiya-manavala-mamunigal/ "azhagiya maNavALa mAmunigaL")
+- [azhagiya maNavALa mAmunigaL](https://guruparamparai.wordpress.com/2012/09/23/azhagiya-manavala-mamunigal/ "azhagiya maNavALa mAmunigaL")
 
 *srIsailEsa dhayA pAthram dhIbhakthyAdhi guNArNavam*  
 *yathIndhra pravaNam vandhE ramya jAmAtharam munim*
 
-I glorify azhagiya maNavALa mAmunigaL who is the target of thirumalai AzhwAr’s mercy, who is an ocean of auspicious qualities such as knowledge, devotion etc. and who is greatly attached to yathIndhra ([srI rAmAnuja](https://acharyas.koyil.org/index.php/2012/09/06/emperumanar/)). [mAmunigaL](https://guruparamparai.wordpress.com/2012/09/23/azhagiya-manavala-mamunigal/ "azhagiya maNavALa mAmunigaL") took shelter of [thiruvAimozhip piLLai](https://acharyas.koyil.org/index.php/2012/09/19/thiruvaimozhi-pillai/)‘s lotus feet, learnt all of dhivya prabandham from him and wanted to share this great wealth of knowledge with everyone. Understanding his desire, [namperumAL](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) ordered through his archakas to have [mAmunigaL](https://guruparamparai.wordpress.com/2012/09/23/azhagiya-manavala-mamunigal/ "azhagiya maNavALa mAmunigaL") perform Idu kAlakshEpam (along with other vyAkyAnams) in front of his main sanctum in srIrangam. [periya perumAL](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/) being very pleased with [mAmunigaL](https://guruparamparai.wordpress.com/2012/09/23/azhagiya-manavala-mamunigal/ "azhagiya maNavALa mAmunigaL")‘s command over thiruvAimozhi and Idu vyAkyAnam honours him with the title “*muppaththARAyirap perukkar*” (one who nurtures/nourishes Idu 36000 padi vyAkyAnam). He himself also submits this “*srIsailEsa dhayApAthram*” thaniyan in glorification of [mAmunigaL](https://guruparamparai.wordpress.com/2012/09/23/azhagiya-manavala-mamunigal/ "azhagiya maNavALa mAmunigaL").
+I glorify azhagiya maNavALa mAmunigaL who is the target of thirumalai AzhwAr’s mercy, who is an ocean of auspicious qualities such as knowledge, devotion etc. and who is greatly attached to yathIndhra (srI rAmAnuja). [mAmunigaL](https://guruparamparai.wordpress.com/2012/09/23/azhagiya-manavala-mamunigal/ "azhagiya maNavALa mAmunigaL") took shelter of thiruvAimozhip piLLai‘s lotus feet, learnt all of dhivya prabandham from him and wanted to share this great wealth of knowledge with everyone. Understanding his desire, namperumAL ordered through his archakas to have [mAmunigaL](https://guruparamparai.wordpress.com/2012/09/23/azhagiya-manavala-mamunigal/ "azhagiya maNavALa mAmunigaL") perform Idu kAlakshEpam (along with other vyAkyAnams) in front of his main sanctum in srIrangam. periya perumAL being very pleased with [mAmunigaL](https://guruparamparai.wordpress.com/2012/09/23/azhagiya-manavala-mamunigal/ "azhagiya maNavALa mAmunigaL")‘s command over thiruvAimozhi and Idu vyAkyAnam honours him with the title “*muppaththARAyirap perukkar*” (one who nurtures/nourishes Idu 36000 padi vyAkyAnam). He himself also submits this “*srIsailEsa dhayApAthram*” thaniyan in glorification of [mAmunigaL](https://guruparamparai.wordpress.com/2012/09/23/azhagiya-manavala-mamunigal/ "azhagiya maNavALa mAmunigaL").
 
-[![pillailokam-jeeyar](https://divyaprabandham.koyil.org/wp-content/uploads/2014/11/pillailokam-jeeyar-300x203.jpg)piLLai lOkam jIyar](https://acharyas.koyil.org/index.php/2013/04/08/pillai-lokam-jiyar/)
+piLLai lOkam jIyar
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (तनियन्)</summary>
 
@@ -489,42 +166,42 @@ I glorify azhagiya maNavALa mAmunigaL who is the target of thirumalai AzhwAr’s
 *bhakthAmrutham viSwajanAnumOdhanam sarvArththadham SrISatakOpavAngmayam \|  
 sahasra SAkOpanishath samAgamam namAmyaham dhrAvida vEdha sAgaram \|\|*
 
-I worship this thiruvAimozhi which is nectarean for the devotees (of [SrIman nArAyaNan](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)), which pleases everyone, which can bestow all benedictions, which is equivalent to 1000 branches of sAma vEdham and chAndhOgya upanishath, which is filled with [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)‘s divine words and which is an ocean of dhrAvida (thamizh) vEdham.
+I worship this thiruvAimozhi which is nectarean for the devotees (of SrIman nArAyaNan), which pleases everyone, which can bestow all benedictions, which is equivalent to 1000 branches of sAma vEdham and chAndhOgya upanishath, which is filled with nammAzhwAr‘s divine words and which is an ocean of dhrAvida (thamizh) vEdham.
 
 *thiruvazhudhi nAdenRum thenkurugUr enRum*  
 *maruviniya vaNporunal enRum* *arumaRaigaL  
 andhAdhi seydhAn adi iNaiyE* *eppozhudhum  
 sindhiyAy nenjE theLindhu*
 
-Oh my mind! Contemplate with clarity on the lotus feet of [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/), the one who brought out (the meanings of) the rare/difficult vEdhams in his thiruvAimozhi in andhAdhi format (ending of one pAsuram as the beginning of the next) while meditating on the sacred, beautiful land of [AzhwArthirunagari](http://azhwarthirunagari.koyil.lorg) which is known as thiruvazhudhi nAdu and thirukkurugUr and the most enjoyable/beautiful thAmirabaraNi river.
+Oh my mind! Contemplate with clarity on the lotus feet of nammAzhwAr, the one who brought out (the meanings of) the rare/difficult vEdhams in his thiruvAimozhi in andhAdhi format (ending of one pAsuram as the beginning of the next) while meditating on the sacred, beautiful land of [AzhwArthirunagari](http://azhwarthirunagari.koyil.lorg) which is known as thiruvazhudhi nAdu and thirukkurugUr and the most enjoyable/beautiful thAmirabaraNi river.
 
 *manaththAlum vAyAlum vaNkurugUr pENum*  
 *inaththArai allAdhu iRainjEn* *dhanaththAlum  
 Edhum kuRaivilEn* *endhai sadagOpan  
 pAdhangaL yAmudaiya paRRu*
 
-I will not worship with my mind/words those who are not part of the clan which serves/likes [AzhwArthirunagari](http://azhwarthirunagari.koyil.lorg) as I am not limited by wealth in any sense because my master [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)‘s lotus feet are our refuge.
+I will not worship with my mind/words those who are not part of the clan which serves/likes [AzhwArthirunagari](http://azhwarthirunagari.koyil.lorg) as I am not limited by wealth in any sense because my master nammAzhwAr‘s lotus feet are our refuge.
 
 *Eyndha perum kIrththi irAmAnusa muni than*  
 *vAyndha malarp pAdham vaNangukinREn* *Ayndha perum  
 sIrAr satakOpan senthamizh vEdham dharikkum*  
 *pErAdha uLLam peRa*
 
-I am worshipping the most qualified lotus feet of [emperumAnAr](https://acharyas.koyil.org/index.php/2012/09/06/emperumanar/) who has the most fitting glorious qualities to acquire a mind/heart that has no interest in anything other than thiruvAimozhi to behold that beautiful thamizh vEdham that was blessed (spoken) by [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) who is filled with the best qualities without the mixing of any defects.
+I am worshipping the most qualified lotus feet of emperumAnAr who has the most fitting glorious qualities to acquire a mind/heart that has no interest in anything other than thiruvAimozhi to behold that beautiful thamizh vEdham that was blessed (spoken) by nammAzhwAr who is filled with the best qualities without the mixing of any defects.
 
 *vAn thigazhum sOlai madhiL arangar vaNpugazh mEl*  
 *AnRa thamizh maRaigaL Ayiramum* *InRa  
 mudhal thAy satakOpan* *moymbAl vaLarththa  
 idhath thAy irAmAnusan*
 
-[nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) is the first \[natural\] mother who conceived/delivered thiruvAimozhi and the agile [emperumAnAr](https://acharyas.koyil.org/index.php/2012/09/06/emperumanar/) is the well-wishing foster mother to thiruvAimozhi (1000 pAsurams) which is celebrated as thamizh vEdham and which is sung on the most auspicious qualities of periya perumAL who is lying down in SrIrangam which is covered with the seven layers of forts and groves which have trees reaching the sky.
+nammAzhwAr is the first \[natural\] mother who conceived/delivered thiruvAimozhi and the agile emperumAnAr is the well-wishing foster mother to thiruvAimozhi (1000 pAsurams) which is celebrated as thamizh vEdham and which is sung on the most auspicious qualities of periya perumAL who is lying down in SrIrangam which is covered with the seven layers of forts and groves which have trees reaching the sky.
 
 *mikka iRai nilaiyum meyyAm uyir nilaiyum*  
 *thakka neRiyum thadaiyAgith thokkiyalum  
 Uzh vinaiyum* *vAzhvinaiyum Odhum* *kurugaiyar kOn  
 yAzhin isai vEdhaththiyal*
 
-The leader of the residents of AzhwArthirunagari is [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/). His thiruvAimozhi which sounds like the sweet tunes of vINA (string instrument) speaks about the most important 5 principles – the true nature of the supreme lord SrIman nArAyaNa (parmaAthma svarUpam), the true nature of the eternal jIvAthmA (jIvAthma svarUpam), the true nature of the most fitting means (upAya svarUpam), the true nature of the hurdles which are in the form of infinite karma ([virOdhi svarUpam](http://ponnadi.blogspot.in/p/virodhi-pariharangal.html)) and the true nature of the ultimate goal (upEya svarUpam).
+The leader of the residents of AzhwArthirunagari is nammAzhwAr. His thiruvAimozhi which sounds like the sweet tunes of vINA (string instrument) speaks about the most important 5 principles – the true nature of the supreme lord SrIman nArAyaNa (parmaAthma svarUpam), the true nature of the eternal jIvAthmA (jIvAthma svarUpam), the true nature of the most fitting means (upAya svarUpam), the true nature of the hurdles which are in the form of infinite karma ([virOdhi svarUpam](http://ponnadi.blogspot.in/p/virodhi-pariharangal.html)) and the true nature of the ultimate goal (upEya svarUpam).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
@@ -586,15 +263,6 @@ The leader of the residents of AzhwArthirunagari is [nammAzhwAr](https://achary
 आळ्वारतिरुनगरी के वासियों के नेता नम्माळ्वार हैं।  वीणा के जैसे सुरीले तिरुवाय्मोळि पॉंच तत्त्वों की विषय प्रकट करती हैं, वें हैं- सर्वेश्वर श्रीमन नारायण के सच्चा स्वरूप (परमात्म स्वरूप), नित्य जीवात्मा की सच्चा स्वरूप, भगवान तक पहुँचाने वाले मार्ग कि सच्ची स्वरूप (उपाय स्वरूप), कर्मों के रूप में आने वाले आपत्तियाँ (विरोधि स्वरूप) और सर्वश्रेष्ठ उद्देश्य (उपेय स्वरूप).
 
 अडियेन प्रीती रामानुज दासी
-
-आधार: <https://divyaprabandham.koyil.org/index.php/2020/05/thiruvaimozhi-thaniyans-tamil-simple/>
-
-archived in [https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.org/)
-
-प्रमेय (लक्ष्य) – [https://koyil.org](https://koyil.org/)  
-प्रमाण (शास्त्र) – [http://granthams.koyil.org](http://granthams.koyil.org/)  
-प्रमाता (आचार्य) – [http://acharyas.koyil.org](http://acharyas.koyil.org/)  
-श्रीवैष्णव शिक्षा/बालकों का पोर्टल – [http://pillai.koyil.org](https://pillai.koyil.org/)
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
@@ -638,16 +306,6 @@ archived in [https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.o
 याऴिऩ् इसै वेदत्तियल्*
 
 आऴ्वार् तिरुनगरियिल् इरुप्पवर्गळुक्कुत् तलैवराऩ नम्माऴ्वार् अरुळिच्चॆय्द वीणैयिऩ् इसै पोऩ्ऱ तिरुवाय्मॊऴिप् पासुरङ्गळ् मिगवुम् उयर्न्दवऩाऩ ऎम्बॆरुमाऩ् श्रीमन् नारायणऩिऩ् तऩ्मैयैयुम्, नित्यमाग इरुक्कुम् जीवात्माविऩ् तऩ्मैयैयुम्, स्वरूबत्तुक्कुच् चेर्न्द उबायत्तिऩ् तऩ्मैयैयुम्, अन्द ऎम्बॆरुमाऩै अडैन्दु अऩुबविक्कुम् निलैक्कु विरोदियाय्च् चेर्न्दु इरुक्कुम् मुऩ्ऩै विऩैगळिऩ् तऩ्मैयैयुम्, वाऴ्वागिऱ उयर्न्द पुरुषार्त्तत्तिऩ् तऩ्मैयुम् विळक्किक् कूऱुम्।
-
-अडियेऩ् सारदि रामाऩुज तासऩ्
-
-वलैत्तळम् – 
-[https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.org/)
-
-प्रमेयम् (कुऱिक्कोळ्) – <https://koyil.org>  
-प्रमाणम् (क्रन्दङ्गळ्) – <http://granthams.koyil.org/>  
-प्रमादा (आसार्यर्गळ्) – <http://acharyas.koyil.org>  
-श्रीवैष्णवक् कल्वि वलैत्तळम् – <http://pillai.koyil.org>
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
@@ -666,8 +324,8 @@ archived in [https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.o
   
 ओ मनवे! अत्यंत सुंदरवाद तामिर भरणि नदि हरियुव तरुक्कुरुगूर् , तिरुवऴुदि नाडु ऎन्नुव अऴ्वार्तिरुनगरियन्नु ध्यानिसुत्ता, अपरूपवाद मत्तु कष्टवागिरुव वेदगळ अर्थगळन्नु तिरुवाय्मॊऴियल्लि अंदादि रूपदल्लि( ऒंदु पासुरद कॊनॆय पद मुंदिन पासुरद मॊदलने पदवागिरुवुदु) नमगॆ बोधिसिद नम्माऴ्वार् अवर दैविक चरणगळन्नु स्पष्टवागि ध्यानिसु!  
 
-**मनत्तालुम् वायालुम् वण् कुरुगूर् पेणुम्**  
-**इनत्तारै अल्लादु इरैंजेन् तनत्तालुम्  
+**मनत्तालुम् वायालुम् वण् कुरुगूर् पेणुम्  
+इनत्तारै अल्लादु इरैंजेन् तनत्तालुम्  
 एदुम् कुरैविलेन् ऎन्दै शठकोपन्  
 पादंगळ् याम् उडैय पट्रु!**
 
@@ -694,18 +352,7 @@ archived in [https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.o
 
 आऴ्वार् तिरुनगरिय निवासिगळ नायक नम्माऴ्वार्.  
 अवरु रचिसिद तिरुवाय्मॊऴि वीणॆय अति मधुर ध्वनियंतॆ इदॆ.  
-तिरुवाय्मॊऴि अत्यंत मुख्यवाद ऐदु तत्वगळ निज स्वरूपवन्नु कूरुत्तदॆ. सर्वोच्चनाद श्रीमन् नारायणन स्वरूप(परमात्मस्वरूप)निरंतरवागिरुव ,जीवात्म स्वरूप, भगवंतनन्नु सेरलु पारंगतवाद मार्गद स्वरूप(उपाय स्वरूप) ,भगवंतनन्नु सेरलु तडॆयागिरुव अडचणॆगळ स्वरूप(विरोधि स्वरूप) मत्तु अंतिम गुरिय स्वरूप (फल स्वरूप).  
-  
-अडियेन् रूप रामानुज दासि  
-  
-मूल – <https://divyaprabandham.koyil.org/index.php/2020/05/thiruvaimozhi-thaniyans-simple/>
-
-आर्कैव् माडलागिदॆ : [https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.org/)
-
-प्रमेयं (लक्ष्य) – [https://koyil.org](https://koyil.org/)  
-प्रमाणं (धर्मग्रंथगळु) – [http://granthams.koyil.org](http://granthams.koyil.org/)  
-प्रमाता (बोधकरु) – [http://acharyas.koyil.org](http://acharyas.koyil.org/)  
-श्रीवैष्णव शिक्षण/मक्कळ पोर्टल् – [http://pillai.koyil.org](https://pillai.koyil.org/)
+तिरुवाय्मॊऴि अत्यंत मुख्यवाद ऐदु तत्वगळ निज स्वरूपवन्नु कूरुत्तदॆ. सर्वोच्चनाद श्रीमन् नारायणन स्वरूप(परमात्मस्वरूप)निरंतरवागिरुव ,जीवात्म स्वरूप, भगवंतनन्नु सेरलु पारंगतवाद मार्गद स्वरूप(उपाय स्वरूप) ,भगवंतनन्नु सेरलु तडॆयागिरुव अडचणॆगळ स्वरूप(विरोधि स्वरूप) मत्तु अंतिम गुरिय स्वरूप (फल स्वरूप).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
@@ -750,17 +397,6 @@ archived in [https://divyaprabandham.koyil.org](https://divyaprabandham.koyil.o
 याळि निशै वेदत्तियल् ‌
 
 आळ्वार्तिरुनगरि निवासुलकु  नायकुलु नम्माळ्वारुलु.  वीणावाद्यमुला तीयगा अनिपिंचे नम्माळ्वार्ल तिरुवाय्मॊळि  अति मुख्यमैन 5 सूत्राल गुरिंचि चॆबुतुंदि –  श्रीमन्नारायण यॊक्क निज स्वरूपमु (परमात्म स्वरूपं), नित्युडैन जीवात्म यॊक्क निज स्वभावं (जीवात्म स्वरूपं), समुचितमैन माध्यममु यॊक्क स्वभावं (उपाय स्वरूपं), अनेकानेक कर्मल रूपंलो उन्न अड्डंकुल निज स्वभावं (विरोधि स्वरूपं), अत्युन्नत लक्ष्यं यॊक्क निज स्वभावं (उपेय स्वरूपं). ई ऐदु विषयमुलनु मनकु तिरुवाय्मॊळि बोधिस्तुंदि.
-
-अडियेन् श्रीदेवि रामानुजदासि
-
-मूलमु : <https://divyaprabandham.koyil.org/index.php/2020/05/thiruvaimozhi-thaniyans-simple/>
-
-पॊंदुपरिचिन स्थानमु – <https://divyaprabandham.koyil.org/>
-
-प्रमेयमु (गम्यमु) – [https://koyil.org](https://koyil.org/)  
-प्रमाणमु (प्रमाण ग्रंथमुलु) – <http://granthams.koyil.org>  
-प्रमात (आचार्युलु) – <http://acharyas.koyil.org>  
-श्रीवैष्णव विद्य / पिल्लल कोसं – [http://pillai.koyil.org](https://pillai.koyil.org/)
 </details>
 </details>
 </details>
@@ -842,47 +478,23 @@ bhakthAmrutham – that which is nectarean for the devotees
 viswa jana anumOdhanam – that which pleases everyone, that which is accepted by everyone  
 sarva arththadham – that which can bestow all benedictions (that which contains all essential principles)  
 sahasra sAka upanishath samAgamam – Being equivalent to the 1000s of branches of upanishadhs  
-srI satakOpa vAngmayam – filled with [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)‘s divine words  
+srI satakOpa vAngmayam – filled with nammAzhwAr‘s divine words  
 dhrAvida vEdha sAgaram – an ocean of dhrAvida (thamizh) vEdham  
 aham – I am (this servant)  
 namAmi – worshipping
 
 **Simple Translation**
 
-I worship this thiruvAimozhi which is nectarean for the devotees (of [srIman nArAyaNan](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)), which pleases everyone, which can bestow all benedictions, which is equivalent to 1000s of branches of upanishadhs, which is filled with [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)‘s divine words and which is an ocean of dhrAvida (thamizh) vEdham.
+I worship this thiruvAimozhi which is nectarean for the devotees (of srIman nArAyaNan), which pleases everyone, which can bestow all benedictions, which is equivalent to 1000s of branches of upanishadhs, which is filled with nammAzhwAr‘s divine words and which is an ocean of dhrAvida (thamizh) vEdham.
 
-**Highlights from [piLLai lOkam jIyar](https://acharyas.koyil.org/index.php/2013/04/08/pillai-lokam-jiyar/)‘s vyAkyAnam**
+**Highlights from piLLai lOkam jIyar‘s vyAkyAnam**
 
-- sarvArththadham – Starting with “*mikka iRai nilai”*  (true nature of
-  supreme lord, etc., which is part of arththa panchakam – the essential
-  5 principles) upto “*mikka vEdhiyar vEdhaththin utporuL niRkappAdi en
-  nenjuL niRuththinAn*” ([kaNNinuN chiRuth thAmbu
-  9](https://divyaprabandham.koyil.org/?p=1339 "kaNNinuN chiRuth thAmbu 9 – mikka vEdhiyar")
-  – [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
-  establishes the ultimate essence of vEdham in my heart), thiruvAimozhi
-  covers all essential principles.
-- *sahasra sAkOpanishath samAgamam* – sahasra sAkA – 1000 sAkAs of sAma
-  vEdham. upanishath – chAndhOgya upanishath which is the essence of
-  sAma vEdham. udhgItham  which is the essence of chAndhOgya upanishath.
-- srI satakOpa vAngmayam – As
-  [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
-  himself said in many places as “*kurukUrch chatakOpan sol*”
-  ([AzhwArthirunagari](http://azhwarthirunagari.koyil.lorg)
-  [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)‘s
-  words).
-- *dhrAvida vEdha sAgaram* *viswajanAnumOdhanam* – thiruvAimozhi is
-  compared to an ocean as ocean is liked by everyone. bhakthas in this
-  world, nithyasUris and mukthAthmAs and
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  himself – everyone likes this prabandham so much.
-- *namAmyaham dhrAvida vEdha sAgaram* – The (salt) ocean was surrendered
-  to by srI rAma himself. This thiruvAimozhi too is worshippable by
-  everyone – bhakthas perform an anjali (namaskAram) as soon as hearing
-  “*kurukUrch chatakOpan*” anywhere,
-- thiruvAimozhi and srI rAmAyaNam are beautifully compared and it is
-  established that both the literature ultimately help in freeing
-  oneself from this samsAram to ascend to paramapadham for eternal
-  kainkaryam and bliss.
+- sarvArththadham – Starting with “*mikka iRai nilai”*  (true nature of supreme lord, etc., which is part of arththa panchakam – the essential 5 principles) upto “*mikka vEdhiyar vEdhaththin utporuL niRkappAdi en nenjuL niRuththinAn*” (kaNNinuN chiRuth thAmbu 9 – nammAzhwAr establishes the ultimate essence of vEdham in my heart), thiruvAimozhi covers all essential principles.
+- *sahasra sAkOpanishath samAgamam* – sahasra sAkA – 1000 sAkAs of sAma vEdham. upanishath – chAndhOgya upanishath which is the essence of sAma vEdham. udhgItham  which is the essence of chAndhOgya upanishath.
+- srI satakOpa vAngmayam – As nammAzhwAr himself said in many places as “*kurukUrch chatakOpan sol*” ([AzhwArthirunagari](http://azhwarthirunagari.koyil.lorg) nammAzhwAr‘s words).
+- *dhrAvida vEdha sAgaram* *viswajanAnumOdhanam* – thiruvAimozhi is compared to an ocean as ocean is liked by everyone. bhakthas in this world, nithyasUris and mukthAthmAs and bhagavAn himself – everyone likes this prabandham so much.
+- *namAmyaham dhrAvida vEdha sAgaram* – The (salt) ocean was surrendered to by srI rAma himself. This thiruvAimozhi too is worshippable by everyone – bhakthas perform an anjali (namaskAram) as soon as hearing “*kurukUrch chatakOpan*” anywhere,
+- thiruvAimozhi and srI rAmAyaNam are beautifully compared and it is established that both the literature ultimately help in freeing oneself from this samsAram to ascend to paramapadham for eternal kainkaryam and bliss.
 </details>
 </details>
 
@@ -957,7 +569,7 @@ thiruvazhudhi nAdenRum – meditating on the sacred land of [AzhwArthirunagari](
 thenkurukUr enRum – meditating on the beautiful thirukkurukUr ([AzhwArthirunagari](http://azhwarthirunagari.koyil.lorg))  
 maruva iniya vaNporunal enRum – meditating on the most enjoyable and beautiful thAmirabaraNi river  
 arumaRaigaL – the rare/difficult vEdhams  
-andhAdhi seydhAn – [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/), the one who brought out (the meanings of) such vEdhams in his thiruvAimozhi in andhAdhi format (ending of one pAsuram as the beginning of the next)  
+andhAdhi seydhAn – nammAzhwAr, the one who brought out (the meanings of) such vEdhams in his thiruvAimozhi in andhAdhi format (ending of one pAsuram as the beginning of the next)  
 adi iNaiyE – the two feet  
 eppozhuthum – always  
 theLinthu – with clarity  
@@ -965,45 +577,12 @@ sindhiyAy – contemplate.
 
 **Simple Translation**
 
-Oh my mind! Contemplate with clarity on the lotus feet of [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/), the one who brought out (the meanings of) the rare/difficult vEdhams in his thiruvAimozhi in andhAdhi format (ending of one pAsuram as the beginning of the next) while meditating on the sacred, beautiful land of [AzhwArthirunagari](http://azhwarthirunagari.koyil.lorg) which is known as thiruvazhudhi nAdu and thirukkurukUr and the most enjoyable/beautiful thAmirabaraNi river.
+Oh my mind! Contemplate with clarity on the lotus feet of nammAzhwAr, the one who brought out (the meanings of) the rare/difficult vEdhams in his thiruvAimozhi in andhAdhi format (ending of one pAsuram as the beginning of the next) while meditating on the sacred, beautiful land of [AzhwArthirunagari](http://azhwarthirunagari.koyil.lorg) which is known as thiruvazhudhi nAdu and thirukkurukUr and the most enjoyable/beautiful thAmirabaraNi river.
 
-**Highlights from [piLLai lOkam jIyar](https://acharyas.koyil.org/index.php/2013/04/08/pillai-lokam-jiyar/)‘s vyAkyAnam**
+**Highlights from piLLai lOkam jIyar‘s vyAkyAnam**
 
-- As said in “*gurupAdhAmbujam dhyAyEth*” (meditate on the lotus feet of
-  the AchArya),
-  [IswaraamunigaL](https://acharyas.koyil.org/index.php/2012/08/22/nathamunigal/)* *
-  meditates on the lotus feet of
-  [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
-  with full focus.
-- In vEdham, srIvaikuNtam is explained as the main land and the town on
-  the banks of river virajA. Also, [srIman
-  nArAyaNan](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)‘s
-  lotus feet are greatly glorified in upanishaths as in “*vishNO: padhE
-  paramE madhva uthsa:*“, “*thadhvishNO: paramam padham*“, etc (vishNu
-  sUktham). Similarly, in thiruvAimozhi,
-  [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
-  too glorified AzhwArthirungari which is the residence of
-  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
-  who is the full focus of vEdham and thAmirabharaNi river in
-  thiruvAimozhi 4.10.1 – “*thirukkurukUrathanuL ninRa AdhippirAn”*
-  (AdhinAthan [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
-  who is firmly situated in
-  [AzhwArthirunagari](http://azhwarthirunagari.koyil.lorg)),
-  thiruvAimozhi 6.1.10 “*thERu nIrppampai vadapAlai thiruvaNvaNdUr”*
-  (thiruvaNvaNdUr which is on the  banks of pampA river which has
-  pristine waters) and thiruvAimozhi 7.2.6 “*thaNpunalsUzh
-  thiruvarangaththuLLAy*” (lying down in srIrangam which is surrounded
-  by cool waters of cauvery river). Similarly,
-  [IswaramunigaL](https://acharyas.koyil.org/index.php/2012/08/22/nathamunigal/)
-  also highlights
-  [AzhwArthirunagari](http://azhwarthirunagari.koyil.lorg) dhivya
-  dhEsam, thAmirabharaNi river and
-  [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)‘s
-  lotus feet because we are focussed on the essence of vEdham which is
-  to focus on
-  [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
-  who is the purest devotee of
-  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/).
+- As said in “*gurupAdhAmbujam dhyAyEth*” (meditate on the lotus feet of the AchArya), IswaraamunigaL* * meditates on the lotus feet of nammAzhwAr with full focus.
+- In vEdham, srIvaikuNtam is explained as the main land and the town on the banks of river virajA. Also, srIman nArAyaNan‘s lotus feet are greatly glorified in upanishaths as in “*vishNO: padhE paramE madhva uthsa:*“, “*thadhvishNO: paramam padham*“, etc (vishNu sUktham). Similarly, in thiruvAimozhi, nammAzhwAr too glorified AzhwArthirungari which is the residence of emperumAn who is the full focus of vEdham and thAmirabharaNi river in thiruvAimozhi 4.10.1 – “*thirukkurukUrathanuL ninRa AdhippirAn”* (AdhinAthan emperumAn who is firmly situated in [AzhwArthirunagari](http://azhwarthirunagari.koyil.lorg)), thiruvAimozhi 6.1.10 “*thERu nIrppampai vadapAlai thiruvaNvaNdUr”* (thiruvaNvaNdUr which is on the  banks of pampA river which has pristine waters) and thiruvAimozhi 7.2.6 “*thaNpunalsUzh thiruvarangaththuLLAy*” (lying down in srIrangam which is surrounded by cool waters of cauvery river). Similarly, IswaramunigaL also highlights [AzhwArthirunagari](http://azhwarthirunagari.koyil.lorg) dhivya dhEsam, thAmirabharaNi river and nammAzhwAr‘s lotus feet because we are focussed on the essence of vEdham which is to focus on nammAzhwAr who is the purest devotee of emperumAn.
 </details>
 </details>
 
@@ -1076,32 +655,20 @@ inaththArai allAdhu – others who are not part of such clan
 iranijEn – will not worship  
 dhanaththAlum – with wealth  
 Edhum kuRaivilEn – not limited in any sense (why? because)  
-endhai satakOpan – my master [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)  
+endhai satakOpan – my master nammAzhwAr  
 pAdhangaL – lotus feet  
 yAmudaiya – our  
 paRRu – refuge/shelter
 
 **Simple Translation**
 
-I will not worship with my mind/words those who are not part of the clan which serves/likes [AzhwArthirunagari](http://azhwarthirunagari.koyil.lorg) as I am not limited by wealth in any sense because my master [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)‘s lotus feet are our refuge.
+I will not worship with my mind/words those who are not part of the clan which serves/likes [AzhwArthirunagari](http://azhwarthirunagari.koyil.lorg) as I am not limited by wealth in any sense because my master nammAzhwAr‘s lotus feet are our refuge.
 
-**Highlights from [piLLai lOkam jIyar](https://acharyas.koyil.org/index.php/2013/04/08/pillai-lokam-jiyar/)‘s vyAkyAnam**
+**Highlights from piLLai lOkam jIyar‘s vyAkyAnam**
 
--  In the previous thaniyans, the principle of worshipping nammAzhwAr is
-  explained. In this thaniyan avoidance of others is emphasised.
-- [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
-  himself says in thiruviruththam 100 “*nallAr navil kurukUr*”
-  ([AzhwArthirunagari](http://azhwarthirunagari.koyil.lorg) where good
-  persons live). These are the ones who have attachment
-  towards [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
-  and thiruvAimozhi.
-- *dhanaththAlum Edhum kuRaivilEn* – The reason for not supporting
-  others is explained. For those who fully took shelter of the lotus
-  feet of
-  [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
-  as said in sthOthra rathnam 30 “*dhanam madhIyam thava pAdha
-  pankajam*” (Your lotus feet are my only wealth), everything essential
-  is already there. So, no need to go behind others in need of anything.
+-  In the previous thaniyans, the principle of worshipping nammAzhwAr is explained. In this thaniyan avoidance of others is emphasised.
+- nammAzhwAr himself says in thiruviruththam 100 “*nallAr navil kurukUr*” ([AzhwArthirunagari](http://azhwarthirunagari.koyil.lorg) where good persons live). These are the ones who have attachment towards nammAzhwAr and thiruvAimozhi.
+- *dhanaththAlum Edhum kuRaivilEn* – The reason for not supporting others is explained. For those who fully took shelter of the lotus feet of nammAzhwAr as said in sthOthra rathnam 30 “*dhanam madhIyam thava pAdha pankajam*” (Your lotus feet are my only wealth), everything essential is already there. So, no need to go behind others in need of anything.
 </details>
 </details>
 
@@ -1172,42 +739,24 @@ Absolutely free from all blemishes.
 Ayndha – not mixed with defects  
 peru sIr – with best qualities  
 Ar – filled with, complete in  
-satakOpan – blessed by [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)  
+satakOpan – blessed by nammAzhwAr  
 senthamizh vEdham – beautiful thamizh vEdham  
 dharikkum – to behold  
 pErAdha – not interested in other things  
 uLLam – mind/heart  
 peRa – to acquire  
-Eyndha perum kIrththi irAmAnusa muni than – [emperumAnAr](https://acharyas.koyil.org/index.php/2012/09/06/emperumanar/) who has the most fitting glorious qualities  
+Eyndha perum kIrththi irAmAnusa muni than – emperumAnAr who has the most fitting glorious qualities  
 vAyndha pAdham malar – most qualified lotus feet  
 vaNangukinREn – I am worshipping
 
 **Simple Translation**  
-I am worshipping the most qualified lotus feet of [emperumAnAr](https://acharyas.koyil.org/index.php/2012/09/06/emperumanar/) who has the most fitting glorious qualities to acquire a mind/heart that has no interest in anything other than thiruvAimozhi to behold that beautiful thamizh vEdham that was blessed (spoken) by [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) who is filled with the best qualities without the mixing of any defects.
+I am worshipping the most qualified lotus feet of emperumAnAr who has the most fitting glorious qualities to acquire a mind/heart that has no interest in anything other than thiruvAimozhi to behold that beautiful thamizh vEdham that was blessed (spoken) by nammAzhwAr who is filled with the best qualities without the mixing of any defects.
 
-**Highlights from [piLLai lOkam jIyar](https://acharyas.koyil.org/index.php/2013/04/08/pillai-lokam-jiyar/)‘s vyAkyAnam**
+**Highlights from piLLai lOkam jIyar‘s vyAkyAnam**
 
-- [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
-  is glorified as the most distinct devotee of
-  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/),
-  being filled with most auspicious qualities and is complete in all
-  manner.
-- Since
-  [emperumAnAr](https://acharyas.koyil.org/index.php/2012/09/06/emperumanar/)
-  is glorified in rAmAnusa nURRanthAdhi 1 as “*mARan adi paNindhu
-  uyndhavan*” (one who became great by surrendering unto
-  [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)‘s
-  lotus feet), he is most devoted to
-  [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
-  and an expert in thiruvAimozhi and other dhivya prabandhams.
-- Such
-  [emperumAnAr](https://acharyas.koyil.org/index.php/2012/09/06/emperumanar/)
-  is worshipped with great devotion to be bestowed with a pristine mind
-  to learn thiruvAimozhi and its meanings. As the AchArya is the one who
-  dispels our ignorance and bestows us a clear mind to learn this
-  highest knowledge, we pray to
-  [emperumAnAr](https://acharyas.koyil.org/index.php/2012/09/06/emperumanar/)
-  to do the same.
+- nammAzhwAr is glorified as the most distinct devotee of emperumAn, being filled with most auspicious qualities and is complete in all manner.
+- Since emperumAnAr is glorified in rAmAnusa nURRanthAdhi 1 as “*mARan adi paNindhu uyndhavan*” (one who became great by surrendering unto nammAzhwAr‘s lotus feet), he is most devoted to nammAzhwAr and an expert in thiruvAimozhi and other dhivya prabandhams.
+- Such emperumAnAr is worshipped with great devotion to be bestowed with a pristine mind to learn thiruvAimozhi and its meanings. As the AchArya is the one who dispels our ignorance and bestows us a clear mind to learn this highest knowledge, we pray to emperumAnAr to do the same.
 </details>
 </details>
 
@@ -1282,72 +831,20 @@ arangar – periya perumAL who is lying down in srIrangam
 vaNpugazh mEl AnRa – on the most auspicious qualities of  
 thamizh maRaigaL Ayiramum – 1000 pAsurams which are celebrated as thamizh vEdham  
 InRa mudhal thAy – first mother who gave birth  
-satakOpan – [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)  
+satakOpan – nammAzhwAr  
 moymbAl – with gait/agility  
 vaLarththa – nurtured  
 idham thAy – well-wishing mother  
-irAmAnusan – [emperumAnAr](https://acharyas.koyil.org/index.php/2012/09/06/emperumanar/)
+irAmAnusan – emperumAnAr
 
 **Simple Translation**  
-[nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) is the first mother who conceived/delivered thiruvAimozhi and the agile [emperumAnAr](https://acharyas.koyil.org/index.php/2012/09/06/emperumanar/) is the well-wishing foster mother to thiruvAimozhi (1000 pAsurams) which is celebrated as thamizh vEdham and which is sung on the most auspicious qualities of periya perumAL who is lying down in srIrangam which is covered with the seven layers of forts and groves which have trees reaching the sky.
+nammAzhwAr is the first mother who conceived/delivered thiruvAimozhi and the agile emperumAnAr is the well-wishing foster mother to thiruvAimozhi (1000 pAsurams) which is celebrated as thamizh vEdham and which is sung on the most auspicious qualities of periya perumAL who is lying down in srIrangam which is covered with the seven layers of forts and groves which have trees reaching the sky.
 
-**Highlights from [piLLai lOkam jIyar](https://acharyas.koyil.org/index.php/2013/04/08/pillai-lokam-jiyar/)‘s vyAkyAnam**
+**Highlights from piLLai lOkam jIyar‘s vyAkyAnam**
 
-- In this thaniyan, it is established that all of thiruvAimozhi is sung
-  on srIranganAthan only.
-  [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
-  himself says in thiruvAimozhi 7.2.11 “*mugilvaNNan adimEl sonna sol
-  mAlai Ayiram*” (this garland of 1000 pAsurams sung on mugilvaNNan –
-  this padhigam is dedicated for srIranganAthan who is hailed as
-  mugilvaNNan). In the beginning, middle and the end,
-  [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
-  talks about “nArAyaNan” – periya perumAL is glorified (and originally
-  named when being worshipped by srI rAma in ikshvAku dynasty) as
-  nArAyaNan.  Just like all of vEdham is focussed on [srIman
-  nArAyaNan](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/),
-  all of thiruvAimozhi is focussed on srIranganAthan. (Note: But
-  different decads are still dedicated to different [archAvathAra
-  emperumAn](%20http://ponnadi.blogspot.in/p/archavathara-anubhavam.html)s,
-  since it is the same
-  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
-  who is present in dhivya dhEsams).
-- piLLai lOkam jIyar establishes by relating the 10 main qualities of
-  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
-  (every centum speaks elaborately about one such quality) to the 10
-  pAsurams in thiruvAimozhi 7.2 “*kangulum pagalum*” decad which is
-  specifically dedicated for periya perumAL. In the end, he says just
-  like
-  [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
-  is special over other
-  [AzhwArs](https://acharyas.koyil.org/index.php/azhwars/),
-  [namperumAL](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
-  is special over other [archAvathAra
-  emperumAn](%20http://ponnadi.blogspot.in/p/archavathara-anubhavam.html)s.
-- Just like kaNNan
-  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
-  was given birth by dhEvaki pirAtti and raised by yasOdhA pirAtti,
-  thiruvAimozhi was conceived by
-  [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/)
-  but then nurtured by
-  [emperumAnAr](https://acharyas.koyil.org/index.php/2012/09/06/emperumanar/).
-  Though dhEvaki gave birth to kaNNan
-  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/),
-  it was yasOdha who fed him, protected him from kamsa and his demoniac
-  assistants and nurtured him. Similarly, though
-  [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/) had
-  sung thiruvAimozhi, he ascended to paramapadham after a short span. It
-  was
-  [emperumAnAr](https://acharyas.koyil.org/index.php/2012/09/06/emperumanar/)
-  who built a protective fence for thiruvAimozhi by writing srIbhAshyam
-  to dispel the philosophies which misinterpret the meanings of vEdham,
-  becoming a comprehensive expert in thiruvAimozhi, having
-  [thirukkurukaippirAn
-  piLLAn](https://acharyas.koyil.org/index.php/2013/04/14/thirukkurugaippiran-pillan-english/)
-  write the first commentary, etc – all of these to nurture
-  thiruvAimozhi. yasOdha nurtured pramEyam (goal –
-  [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)).
-  [emperumAnAr](https://acharyas.koyil.org/index.php/2012/09/06/emperumanar/)
-  nurtured pramANam (literature – thiruvAimozhi).
+- In this thaniyan, it is established that all of thiruvAimozhi is sung on srIranganAthan only. nammAzhwAr himself says in thiruvAimozhi 7.2.11 “*mugilvaNNan adimEl sonna sol mAlai Ayiram*” (this garland of 1000 pAsurams sung on mugilvaNNan – this padhigam is dedicated for srIranganAthan who is hailed as mugilvaNNan). In the beginning, middle and the end, nammAzhwAr talks about “nArAyaNan” – periya perumAL is glorified (and originally named when being worshipped by srI rAma in ikshvAku dynasty) as nArAyaNan.  Just like all of vEdham is focussed on srIman nArAyaNan, all of thiruvAimozhi is focussed on srIranganAthan. (Note: But different decads are still dedicated to different [archAvathAra emperumAn](%20http://ponnadi.blogspot.in/p/archavathara-anubhavam.html)s, since it is the same emperumAn who is present in dhivya dhEsams).
+- piLLai lOkam jIyar establishes by relating the 10 main qualities of emperumAn (every centum speaks elaborately about one such quality) to the 10 pAsurams in thiruvAimozhi 7.2 “*kangulum pagalum*” decad which is specifically dedicated for periya perumAL. In the end, he says just like nammAzhwAr is special over other AzhwArs, namperumAL is special over other [archAvathAra emperumAn](%20http://ponnadi.blogspot.in/p/archavathara-anubhavam.html)s.
+- Just like kaNNan emperumAn was given birth by dhEvaki pirAtti and raised by yasOdhA pirAtti, thiruvAimozhi was conceived by nammAzhwAr but then nurtured by emperumAnAr. Though dhEvaki gave birth to kaNNan emperumAn, it was yasOdha who fed him, protected him from kamsa and his demoniac assistants and nurtured him. Similarly, though nammAzhwAr had sung thiruvAimozhi, he ascended to paramapadham after a short span. It was emperumAnAr who built a protective fence for thiruvAimozhi by writing srIbhAshyam to dispel the philosophies which misinterpret the meanings of vEdham, becoming a comprehensive expert in thiruvAimozhi, having thirukkurukaippirAn piLLAn write the first commentary, etc – all of these to nurture thiruvAimozhi. yasOdha nurtured pramEyam (goal – emperumAn). emperumAnAr nurtured pramANam (literature – thiruvAimozhi).
 </details>
 </details>
 
@@ -1419,8 +916,8 @@ These five topics dealt with in Tirumantra, (Aum Namo Nārāyaṇāya) are elabo
 
 kurugaiyarkOn – the leader of the residents of [AzhwArthirunagari](http://azhwarthirunagari.koyil.lorg)  
 yAzhin isai vEdhaththu iyal – thiruvAimozhi pAsurams which sound like the sweet tunes of vINA (a string instrument)  
-mikka iRai nilaiyum – the true nature of the supreme lord [srIman nArAyaNa](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)  
-meyyAm uyir nilaiyum – the true nature of the eternal [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)  
+mikka iRai nilaiyum – the true nature of the supreme lord srIman nArAyaNa  
+meyyAm uyir nilaiyum – the true nature of the eternal jIvAthmA  
 thakka neRiyum – the true nature of the most fitting means  
 thadai Agith thokku iyalum Uzhvinaiyum – the true nature of the hurdles which are in the form of infinite karma (puNya/pApa)  
 vAzhvinaiyum – the true nature of the ultimate goal  
@@ -1428,89 +925,19 @@ Odhum – speaks.
 
 **Simple Translation**
 
-The leader of the residents of AzhwArthirunagari is [nammAzhwAr](https://acharyas.koyil.org/index.php/2012/08/18/nammazhwar-english/). His thiruvAimozhi which sounds like the sweet tunes of vINA speaks about the most important 5 principles – the true nature of the supreme lord srIman nArAyaNa (parmaAthma svarUpam), the true nature of the eternal jIvAthmA (jIvAthma svarUpam), the true nature of the most fitting means (upAya svarUpam), the true nature of the hurdles which are in the form of infinite karma ([virOdhi svarUpam](http://ponnadi.blogspot.in/p/virodhi-pariharangal.html)), the true nature of the ultimate goal (upEya svarUpam).
+The leader of the residents of AzhwArthirunagari is nammAzhwAr. His thiruvAimozhi which sounds like the sweet tunes of vINA speaks about the most important 5 principles – the true nature of the supreme lord srIman nArAyaNa (parmaAthma svarUpam), the true nature of the eternal jIvAthmA (jIvAthma svarUpam), the true nature of the most fitting means (upAya svarUpam), the true nature of the hurdles which are in the form of infinite karma ([virOdhi svarUpam](http://ponnadi.blogspot.in/p/virodhi-pariharangal.html)), the true nature of the ultimate goal (upEya svarUpam).
 
-**Highlights from [piLLai lOkam jIyar](https://acharyas.koyil.org/index.php/2013/04/08/pillai-lokam-jiyar/)‘s vyAkyAnam**
+**Highlights from piLLai lOkam jIyar‘s vyAkyAnam**
 
-- As said in “*prApyasya brahmaNO rUpam … munayascha mahAthmana: vEdha
-  vEdhArththavEdhina: vadhanthi*” (the essential 5 principles are spoken
-  by sages, mahAthmAs, etc), satakOpa muni spoke those 5 essential
-  principles (arththa panchakam) in an elaborate manner in
-  thiruvAimozhi.
-- Since it is compared to sAma vEdham, this dhivya prabandham is very
-  melodious to hear and is always sung with music. All of these are
-  explained in AchArya hrudhayam by azhagiya maNavALap perumAL nAyanAr
-  in great detail.
-- arththa panckam is explained elaborately in the commentary. We can see
-  the gist of that here:
-  - *mikka iRai nilai* – As explained in nArAyaNa sUktham “*thathvam
-    nArAyaNa: para:*” (srIman nArAyaNa – the supreme entity) etc., and
-    in many pAsurams in thiruvAimozhi and other dhivya
-    prabandhams, [srIman
-    nArAyaNa](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
-    is the supreme lord. As [thirumazhisai
-    AzhwAr](https://acharyas.koyil.org/index.php/2013/01/16/thirumazhisai-azhwar/)
-    says in nAnmugan thiruvanthAdhi 53 “*thiruvillAth thEvaraith
-    thEREnmin thEvu*” (I will not consider any one other than [srIman
-    nArAyaNa](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
-    as worshippable), [srI
-    mahAlakshmi](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
-    is also considered as important identity for
-    [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/).
-    That too [archAvathAra
-    emperumAn](%20http://ponnadi.blogspot.in/p/archavathara-anubhavam.html)
-    – who is the most approachable form, is established as the ultimate
-    goal.
-  - *meyyAm uyir nilai* –
-    [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-    is that which is different from matter, being filled with gyAnam
-    (knowledge) and Anandham (bliss), eternal and fully dependent
-    on [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-    just like the body is dependent on the soul. sarIra (body) – sarIri
-    (soul) bhAvam (relationship) is also explained in detail as in
-    “*yasya AthmA saIram*” (AthmA is body of paramAthmA), thiruvAimozhi
-    1.2.4 “*uLLathum … avanuru*” (AthmA is his body/form). The svarUpa
-    yAthAthmyam (essence of
-    [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)‘s
-    nature) is to reach the stage of being totally dependent on thadhIya
-    (devotees of
-    [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)).
-  - *thakka neRi* – It is the responsibility of the AthmA to protect the
-    body. So,
-    [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-    being the parmAthmA is the ultimate upAyam (means) for one being
-    uplifted as he himself says in gIthA 18.66 “*mAsucha:*”  (do not
-    worry). And when we understand that we are totally subservient to
-    thadhIyas (devotees), they themselvse are the means to uplift us as
-    well – this is upAya yAthAmyam (essence of upAyam).
-  - *thadaiyAgith thokkiyalum Uzhvinai* – This is the hurdle that stops
-    us from reaching the ultimate goal of eternal kainkaryam. The karmA
-    from unlimited births which are carried with us is the main hurdle.
-    Body itself is also explained as main hurdle as it hides/suppresses
-    the true nature of
-    [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/)
-    (being fully knowledgable). [virOdhi svarUpa
-    yAthAthmyam](http://ponnadi.blogspot.in/p/virodhi-pariharangal.html)
-    (essence of hurdles) is ahankAram and mamakAram. These will engage
-    oneself into serving materialistic persons (for want of wealth, etc)
-    and also lead to [bhAgavatha
-    apachAram](http://ponnadi.blogspot.in/2012/08/srivaishnava-lakshanam-7.html)
-    such as judging a srIvaishNava based on birth etc., and will push us
-    to lowest levels. The cruelty of such apachArams (mainly [bhAgavatha
-    apachAram](http://ponnadi.blogspot.in/2012/08/srivaishnava-lakshanam-7.html))
-    is explained in thirumAlai 33 “*amaravOrangam*…” pAsuram etc., in
-    great detail.
-  - *vAzhvinai* – that great life of eternal kainkaryam at the lotus
-    feet of [srIman
-    nArAyaNa](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
-    in paramapadham. It is the act of pure service for
-    [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s
-    pleasure only instead of looking for self interest. Also, as
-    explained in thiruvAimozhi 10.9.11 “*andhamil pErinbaththu adiyarOdu
-    irundhamai*” (being in unlimited bliss amidst great devotees of
-    [emperumAn](https://acharyas.koyil.org/index.php/2012/08/17/divya-dhampathi/)
-    in paramapadham) is considered as the ultimate goal as well.
+- As said in “*prApyasya brahmaNO rUpam … munayascha mahAthmana: vEdha vEdhArththavEdhina: vadhanthi*” (the essential 5 principles are spoken by sages, mahAthmAs, etc), satakOpa muni spoke those 5 essential principles (arththa panchakam) in an elaborate manner in thiruvAimozhi.
+- Since it is compared to sAma vEdham, this dhivya prabandham is very melodious to hear and is always sung with music. All of these are explained in AchArya hrudhayam by azhagiya maNavALap perumAL nAyanAr in great detail.
+- arththa panckam is explained elaborately in the commentary. We can see the gist of that here:
+  - *mikka iRai nilai* – As explained in nArAyaNa sUktham “*thathvam nArAyaNa: para:*” (srIman nArAyaNa – the supreme entity) etc., and in many pAsurams in thiruvAimozhi and other dhivya prabandhams, srIman nArAyaNa is the supreme lord. As thirumazhisai AzhwAr says in nAnmugan thiruvanthAdhi 53 “*thiruvillAth thEvaraith thEREnmin thEvu*” (I will not consider any one other than srIman nArAyaNa as worshippable), srI mahAlakshmi is also considered as important identity for bhagavAn. That too [archAvathAra emperumAn](%20http://ponnadi.blogspot.in/p/archavathara-anubhavam.html) – who is the most approachable form, is established as the ultimate goal.
+  - *meyyAm uyir nilai* – jIvAthmA is that which is different from matter, being filled with gyAnam (knowledge) and Anandham (bliss), eternal and fully dependent on bhagavAn just like the body is dependent on the soul. sarIra (body) – sarIri (soul) bhAvam (relationship) is also explained in detail as in “*yasya AthmA saIram*” (AthmA is body of paramAthmA), thiruvAimozhi 1.2.4 “*uLLathum … avanuru*” (AthmA is his body/form). The svarUpa yAthAthmyam (essence of jIvAthmA‘s nature) is to reach the stage of being totally dependent on thadhIya (devotees of bhagavAn).
+  - *thakka neRi* – It is the responsibility of the AthmA to protect the body. So, bhagavAn being the parmAthmA is the ultimate upAyam (means) for one being uplifted as he himself says in gIthA 18.66 “*mAsucha:*”  (do not worry). And when we understand that we are totally subservient to thadhIyas (devotees), they themselvse are the means to uplift us as well – this is upAya yAthAmyam (essence of upAyam).
+  - *thadaiyAgith thokkiyalum Uzhvinai* – This is the hurdle that stops us from reaching the ultimate goal of eternal kainkaryam. The karmA from unlimited births which are carried with us is the main hurdle. Body itself is also explained as main hurdle as it hides/suppresses the true nature of jIvAthmA (being fully knowledgable). [virOdhi svarUpa yAthAthmyam](http://ponnadi.blogspot.in/p/virodhi-pariharangal.html) (essence of hurdles) is ahankAram and mamakAram. These will engage oneself into serving materialistic persons (for want of wealth, etc) and also lead to [bhAgavatha apachAram](http://ponnadi.blogspot.in/2012/08/srivaishnava-lakshanam-7.html) such as judging a srIvaishNava based on birth etc., and will push us to lowest levels. The cruelty of such apachArams (mainly [bhAgavatha apachAram](http://ponnadi.blogspot.in/2012/08/srivaishnava-lakshanam-7.html)) is explained in thirumAlai 33 “*amaravOrangam*…” pAsuram etc., in great detail.
+  - *vAzhvinai* – that great life of eternal kainkaryam at the lotus feet of srIman nArAyaNa in paramapadham. It is the act of pure service for bhagavAn‘s pleasure only instead of looking for self interest. Also, as explained in thiruvAimozhi 10.9.11 “*andhamil pErinbaththu adiyarOdu irundhamai*” (being in unlimited bliss amidst great devotees of emperumAn in paramapadham) is considered as the ultimate goal as well.
 
-[![pillailokam-jeeyar](https://divyaprabandham.koyil.org/wp-content/uploads/2014/11/pillailokam-jeeyar-300x203.jpg)piLLai lOkam jIyar](https://acharyas.koyil.org/index.php/2013/04/08/pillai-lokam-jiyar/)
+piLLai lOkam jIyar
 </details>
 </details>

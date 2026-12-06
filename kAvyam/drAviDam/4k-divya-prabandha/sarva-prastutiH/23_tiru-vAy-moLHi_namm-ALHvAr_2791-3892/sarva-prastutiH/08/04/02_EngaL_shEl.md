@@ -179,25 +179,24 @@ In the preceding song, the Lord displayed His valour and now He reveals His nect
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the second pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “There is none other than [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/), who is capable of creating the universe etc and is mercifully standing in thiruchchengunRUr, who is my companion”.
+In the second pAsuram, AzhwAr says “There is none other than emperumAn, who is capable of creating the universe etc and is mercifully standing in thiruchchengunRUr, who is my companion”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -250,82 +249,34 @@ yAvar – who is?
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-thiruchchiRRARu, in thiruchchengunRUr, which is surrounded by  marudha region which is filled with honey to make the reddish fish jump joyfully is the distinguished abode where [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is my antharAthmA, who is having three matching forms to create, protect and annihilate the three worlds, who is the benefactor for our nithyasUris and me, and who is the refuge to go and surrender, and the enjoyable aspect, resides fittingly; who else is a matching companion for me other than such emperumAn who is the cause for sustenance of all? paNai also indicates neydhal (water and areas close to water).
+thiruchchiRRARu, in thiruchchengunRUr, which is surrounded by  marudha region which is filled with honey to make the reddish fish jump joyfully is the distinguished abode where emperumAn who is my antharAthmA, who is having three matching forms to create, protect and annihilate the three worlds, who is the benefactor for our nithyasUris and me, and who is the refuge to go and surrender, and the enjoyable aspect, resides fittingly; who else is a matching companion for me other than such emperumAn who is the cause for sustenance of all? paNai also indicates neydhal (water and areas close to water).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *engaL sel sArvu* – The refuge for those who are favourable to remain
-  fearless.
-- *yAmudai amudham* – Not just being the refuge, he is also the
-  enjoyable aspect which need not be searched elsewhere. “engaL, yAm”
-  indicates plural because after [thiruvAimozhi
-  2.7](https://divyaprabandham.koyil.org/index.php/2016/04/thiruvaimozhi-2-7-kesavan-thamar/)
-  “*kEsavan thamar*”
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is not
-  alone, he is always in the group of devotees. These are words spoken
-  by AzhwAr being together with devotees as said in [thiruvAimozhi
-  7.4.11](https://divyaprabandham.koyil.org/index.php/2018/09/thiruvaimozhi-7-4-11-kunram-eduththa/)
-  “*kunRam eduththa pirAn adiyArodum* *onRi ninRa satakOpan*” (AzhwAr
-  remained united with and having the same nature as the bhAgavathas who
-  are distinguished servitors for krishNa, the great benefactor, who
-  lifted gOvardhana).
-- *imaiyavar appan en appan* – One who enslaved me just as he enslaved
-  the nithyasUris; being the cause for sustenance to nithyasUris who
-  have no faults and to me who is the ultimate abode of faults.
-- *pongu …* – One who creates, protects and annihilates the three
-  expansive worlds.
-- *porundhu mU uruvan* – One who is having matching forms for those
-  activities; remains as the antharyAmi of brahmA and creates; remains
-  as the antharyAmi of rudhra and annihilates; remaining in his original
-  form \[as vishNu\], he protects. Fitting well would indicate that he
-  does not any difference between brahmA et al who are filled with rajas
-  (passion) and thamas (ignorance), and his own divine form.
-- *em aruvan* –
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  eradicated my fear by revealing to me “the activities of others are at
-  my disposal and not the other way around” and sustained me. As said in
-  SrIvishNu purANam 1.9.36 “*uthpaththisthithi nASAnAm ahEthum hEthum
-  ISvaram*” (Surrender unto ISvara who has no separate origin for
-  himself, and who is the cause for creation, sustenance and
-  annihilation), he manifested that everything other than himself acts
-  according to his thoughts and he does not act according to anyone
-  else’s will, and sustained me.
-- *sem kayal ugaLum* – The abode where the fish which are reddish due to
-  their youthful nature, jump around and play joyfully. Unlike
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) who first
-  feared thinking that
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  does not have anyone who cares for him in in previous decad, and
-  became joyful on reciting “*vAr kadA aruvi*“, the abode where all
-  entities remain joyful always.
-- *thEm paNai sUzh* – Saying that the abode is surrounded with water
-  bodies having honey, or abode that is surrounded with fertile fields.
-- *angu amarginRa* – Unlike avathArams where he leaves for his divine
-  abode after the incarnation is completed, he remains here eternally –
-  such an abode.
-- *AdhiyAn* – Saying that one who is the cause for everything or one who
-  is the cause for my sustenance; just as a mother who remains in close
-  proximity of her child,
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  looks after my sustenance.
-- *allAl yAvar maRRu en amar thuNaiyE* – There is no one else other than
-  emperumAn who is a matching companion. Others pretend like companion,
-  but end up strangling my neck, only to lead me to disaster.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *engaL sel sArvu* – The refuge for those who are favourable to remain fearless.
+- *yAmudai amudham* – Not just being the refuge, he is also the enjoyable aspect which need not be searched elsewhere. “engaL, yAm” indicates plural because after thiruvAimozhi 2.7 “*kEsavan thamar*” AzhwAr is not alone, he is always in the group of devotees. These are words spoken by AzhwAr being together with devotees as said in thiruvAimozhi 7.4.11 “*kunRam eduththa pirAn adiyArodum* *onRi ninRa satakOpan*” (AzhwAr remained united with and having the same nature as the bhAgavathas who are distinguished servitors for krishNa, the great benefactor, who lifted gOvardhana).
+- *imaiyavar appan en appan* – One who enslaved me just as he enslaved the nithyasUris; being the cause for sustenance to nithyasUris who have no faults and to me who is the ultimate abode of faults.
+- *pongu …* – One who creates, protects and annihilates the three expansive worlds.
+- *porundhu mU uruvan* – One who is having matching forms for those activities; remains as the antharyAmi of brahmA and creates; remains as the antharyAmi of rudhra and annihilates; remaining in his original form \[as vishNu\], he protects. Fitting well would indicate that he does not any difference between brahmA et al who are filled with rajas (passion) and thamas (ignorance), and his own divine form.
+- *em aruvan* – emperumAn eradicated my fear by revealing to me “the activities of others are at my disposal and not the other way around” and sustained me. As said in SrIvishNu purANam 1.9.36 “*uthpaththisthithi nASAnAm ahEthum hEthum ISvaram*” (Surrender unto ISvara who has no separate origin for himself, and who is the cause for creation, sustenance and annihilation), he manifested that everything other than himself acts according to his thoughts and he does not act according to anyone else’s will, and sustained me.
+- *sem kayal ugaLum* – The abode where the fish which are reddish due to their youthful nature, jump around and play joyfully. Unlike AzhwAr who first feared thinking that emperumAn does not have anyone who cares for him in in previous decad, and became joyful on reciting “*vAr kadA aruvi*“, the abode where all entities remain joyful always.
+- *thEm paNai sUzh* – Saying that the abode is surrounded with water bodies having honey, or abode that is surrounded with fertile fields.
+- *angu amarginRa* – Unlike avathArams where he leaves for his divine abode after the incarnation is completed, he remains here eternally – such an abode.
+- *AdhiyAn* – Saying that one who is the cause for everything or one who is the cause for my sustenance; just as a mother who remains in close proximity of her child, emperumAn who looks after my sustenance.
+- *allAl yAvar maRRu en amar thuNaiyE* – There is no one else other than emperumAn who is a matching companion. Others pretend like companion, but end up strangling my neck, only to lead me to disaster.
 </details>
 </details>
 </details>

@@ -271,25 +271,24 @@ However, based on svAmi DeSikan's characterization of the guNa sung in this pASu
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the ninth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says that while removing the obstacles and bestowing the eternal kainkaryam for those who approach him, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) does that being together with periya pirAttiyAr ([srI mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/)), with fondness.
+In the ninth pAsuram – AzhwAr says that while removing the obstacles and bestowing the eternal kainkaryam for those who approach him, emperumAn does that being together with periya pirAttiyAr (srI mahAlakshmi), with fondness.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) who is sriya:pathi (husband of [srI mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/)) removes the obstacles out of his will.
+Subsequently, bhagavAn who is sriya:pathi (husband of srI mahAlakshmi) removes the obstacles out of his will.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Ninth pAsuram – When asked “Just for surrendering unto him, would he remove the obstacles and bestow the result?” [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Should we just see him? Should we not see who is accompanying him? Isn’t one who said ‘*na kaschinnAparAdhyathi*‘ (there is no one who does not commit mistakes – srI rAmAyaNam yudhdha kANdam 116.45) right next to him?”
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Ninth pAsuram – When asked “Just for surrendering unto him, would he remove the obstacles and bestow the result?” AzhwAr says “Should we just see him? Should we not see who is accompanying him? Isn’t one who said ‘*na kaschinnAparAdhyathi*‘ (there is no one who does not commit mistakes – srI rAmAyaNam yudhdha kANdam 116.45) right next to him?”
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -297,10 +296,10 @@ Ninth pAsuram – When asked “Just for surrendering unto him, would he remove 
 tharumam – dharmams (virtuous processes/means)  
 arum – difficult to attain  
 payanAya – the goal that is  
-thirumagaLAr – [srI mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) who is the best among women  
+thirumagaLAr – srI mahAlakshmi who is the best among women  
 thanikkELvan – being the unique beloved/intimate husband  
 perumai udaiya – having the greatness  
-pirAnAr – [sarvEsvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) ([srIman nArAyaNan](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is the supreme lord)  
+pirAnAr – sarvEsvaran (srIman nArAyaNan who is the supreme lord)  
 irumai – puNya (virtue) and pApa (vice) – two types of  
 vinai – karmas  
 kadivAr – he will destroy
@@ -308,56 +307,29 @@ kadivAr – he will destroy
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[sarvEsvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) [srIman nArAyaNan](http://acharyas.koyil.org/index.php/sriman-narayanan/) is the unique beloved/intimate husband of [srI mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) who is the ultimate manifestation of femininity. [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who has such greatness of lakshmI sambandham will bestow the goal which is difficult to accomplish even by most virtuous means and will destroy the karmas which are in the form of puNyam and pApam.
+sarvEsvaran srIman nArAyaNan is the unique beloved/intimate husband of srI mahAlakshmi who is the ultimate manifestation of femininity. emperumAn who has such greatness of lakshmI sambandham will bestow the goal which is difficult to accomplish even by most virtuous means and will destroy the karmas which are in the form of puNyam and pApam.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
 - *tharum* – he will give. There is no doubt.
 - *avvarum payanAya* – two explanations:
-  - the goal that is explained in sAsthram as very difficult to
-    accomplish.
-  - [srI
-    mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/) –
-    the embodiment of the ultimate goal attained through virtuous means;
-    since he is the unique/beloved husband of such srI mahAlakshmi – he
-    is the most distinct master. As explained in srI rAmAyaNam AraNya
-    kANdam 37.108 “*apramEyam hi thaththEjO yasya sA janakAthmajA …*”
-    (that srI rAma’s valour that is inconceivable, that srI rAma who is
-    the dear consort of sIthA dhEvi who is the daughter of janaka
-    mahArAja) – only [srIman
-    nArAyaNan](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-    has the glory of being the husband of srI mahAlakshmi.
-- *perumai udaiya pirAnAr* – pirAn – upakAraka (one who does favours) –
-  one who is the embodiment of blessing his devotees; pirAn who is great
-  due to being lakshmIpathi (husband of [srI
-  mahAlakshmi](http://acharyas.koyil.org/index.php/sri-mahalakshmi/)).
-- *irumai vinai kadivArE* – puNyam and pApam are only different in
-  namesake for those who are seeking mOksham (liberation – eternal
-  kainkaryam in paramapadham), since both bind them in this samsAram.
-  So,
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  removes both of them \[arumpadham – In his varadharAja panchAsath
-  slOkam 29 “*sadhyas thyajanthi varadha*“,
-  [vEdhAnthAchAryar](http://acharyas.koyil.org/index.php/vedhanthacharyar/)
-  explains that puNyam and pApam are like gold and iron shackles
-  respectively since puNyam leads one to svargam and pApam leads one to
-  narakam – as both svargam and narakam are bindings within this
-  material realm, they both are to be given up by mumukshus\].
+  - the goal that is explained in sAsthram as very difficult to accomplish.
+  - srI mahAlakshmi – the embodiment of the ultimate goal attained through virtuous means; since he is the unique/beloved husband of such srI mahAlakshmi – he is the most distinct master. As explained in srI rAmAyaNam AraNya kANdam 37.108 “*apramEyam hi thaththEjO yasya sA janakAthmajA …*” (that srI rAma’s valour that is inconceivable, that srI rAma who is the dear consort of sIthA dhEvi who is the daughter of janaka mahArAja) – only srIman nArAyaNan has the glory of being the husband of srI mahAlakshmi.
+- *perumai udaiya pirAnAr* – pirAn – upakAraka (one who does favours) – one who is the embodiment of blessing his devotees; pirAn who is great due to being lakshmIpathi (husband of srI mahAlakshmi).
+- *irumai vinai kadivArE* – puNyam and pApam are only different in namesake for those who are seeking mOksham (liberation – eternal kainkaryam in paramapadham), since both bind them in this samsAram. So, bhagavAn removes both of them \[arumpadham – In his varadharAja panchAsath slOkam 29 “*sadhyas thyajanthi varadha*“, vEdhAnthAchAryar explains that puNyam and pApam are like gold and iron shackles respectively since puNyam leads one to svargam and pApam leads one to narakam – as both svargam and narakam are bindings within this material realm, they both are to be given up by mumukshus\].
 </details>
 </details>
 </details>

@@ -173,25 +173,24 @@ He is our goal indeed, the One lying on serpent-bed.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fifth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “It is impossible for anyone to know what emperumAn is mercifully thinking to do for me”.
+In the fifth pAsuram, AzhwAr says “It is impossible for anyone to know what emperumAn is mercifully thinking to do for me”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -220,57 +219,34 @@ I firmly believed in his nature of not leaving my heart; he is the distinguished
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *nichchiththu …* – I have firmly determined that he will never leave
-  my heart since he performed penance for his own benefit by staying in
-  water and standing on the mountain.
-- *kaichchakkaraththu aNNal* – sarvESvaran who has the divine chakra in
-  his hand. One who never abandons his devotees; it is said in [periya
-  thiruvandhAdhi
-  87](https://divyaprabandham.koyil.org/index.php/2019/02/periya-thiruvandhadhi-87/)
-  “*kai kazhalA nEmiyAn*“ (one who has the inseparable chakra in his
-  hand).
-- *kaLvam peridhu udaiyan* – Not only is he remaining in my heart
-  without leaving from there, he is eagerly planning for glorious
-  aspects without my knowledge. He was planning for glorious aspects for
-  me such as setting out to take me to paramapadham, thinking about
-  having amAnava touch me, thinking to make moon-faced damsels welcome
-  me at the entrance of paramapadham.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nichchiththu …* – I have firmly determined that he will never leave my heart since he performed penance for his own benefit by staying in water and standing on the mountain.
+- *kaichchakkaraththu aNNal* – sarvESvaran who has the divine chakra in his hand. One who never abandons his devotees; it is said in periya thiruvandhAdhi 87 “*kai kazhalA nEmiyAn*“ (one who has the inseparable chakra in his hand).
+- *kaLvam peridhu udaiyan* – Not only is he remaining in my heart without leaving from there, he is eagerly planning for glorious aspects without my knowledge. He was planning for glorious aspects for me such as setting out to take me to paramapadham, thinking about having amAnava touch me, thinking to make moon-faced damsels welcome me at the entrance of paramapadham.
 
 Don’t fear that “he does this for everyone”.
 
-- *meychchappadAn piRarkku* – He does not place himself to be praised by
-  others as he let me praise him highlighting his qualities; he remains
-  unreachable for the others.
-- *mey pOlum poy vallan* – He places himself equally in front of
-  dhuryOdhana et al just as he places himself in front of arjuna et al;
-  but during the execution, he will pretend to act truthfully, but will
-  deceive.
+- *meychchappadAn piRarkku* – He does not place himself to be praised by others as he let me praise him highlighting his qualities; he remains unreachable for the others.
+- *mey pOlum poy vallan* – He places himself equally in front of dhuryOdhana et al just as he places himself in front of arjuna et al; but during the execution, he will pretend to act truthfully, but will deceive.
 
 Don’t fear “what if he does the same with us?”
 
-- *nachchappadum namakku* – He would not do to us what he does to those
-  who are unfavourable towards him.
+- *nachchappadum namakku* – He would not do to us what he does to those who are unfavourable towards him.
 
 When asked “How can we believe that?” AzhwAr says,
 
-- *nAgaththu aNaiyAnE* – What is the point in seeing what he does
-  towards those who are different from us? Our example is what he does
-  towards those who are similar to us. Isn’t this how he interacts with
-  one who is similar to us, as the reason for our goal?
+- *nAgaththu aNaiyAnE* – What is the point in seeing what he does towards those who are different from us? Our example is what he does towards those who are similar to us. Isn’t this how he interacts with one who is similar to us, as the reason for our goal?
 </details>
 </details>
 </details>

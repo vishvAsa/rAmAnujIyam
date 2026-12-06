@@ -214,25 +214,24 @@ With no exception, will not unto me Your grace impart!
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In sixth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Though I know that you are not presenting yourself in front of me, despite being present always around me, due to your not having the intention for that, I desired to see you every moment; this is due to my own ignorance”.
+In sixth pAsuram, AzhwAr says “Though I know that you are not presenting yourself in front of me, despite being present always around me, due to your not having the intention for that, I desired to see you every moment; this is due to my own ignorance”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -245,7 +244,7 @@ alla – beyond these two (and being the faculties of such AthmA)
 puRaththin uLLum – indhriyas (senses) etc (which are outside the true self)  
 nIkkam inRi – without missing anything  
 engum – everywhere  
-ninRAy – Oh one who stood (as the [antharAthmA](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) (in-dwelling super soul))!
+ninRAy – Oh one who stood (as the antharAthmA (in-dwelling super soul))!
 
 (being omnipresent)  
 ninnai – you  
@@ -268,61 +267,33 @@ Oh one who stood everyday as the antharAthmA in my heart which is inside my body
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *nOkki nOkki* – I will repeatedly look in the direction of your
-  arrival.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nOkki nOkki* – I will repeatedly look in the direction of your arrival.
 
 What is reason for his constant looking there?
 
 - *unnaik kANbAn* – Due to the desire to see you.
-- *yAn* … – When a person is desirous of something, it is said that
-  “*ivan ivvishayaththilE nAkku nIttA ninRAn*” (Having the tongue
-  stretched out for that matter \[keenly interested in it\]); in this
-  manner, I desired for him in my heart.
+- *yAn* … – When a person is desirous of something, it is said that “*ivan ivvishayaththilE nAkku nIttA ninRAn*” (Having the tongue stretched out for that matter \[keenly interested in it\]); in this manner, I desired for him in my heart.
 
 What is the reason for not revealing that desire?
 
-- *gyAnam illai* – There is no one more ignorant than I due to this
-  desire.
+- *gyAnam illai* – There is no one more ignorant than I due to this desire.
 
-But why is this “desire to see [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)” considered as ignorance?
+But why is this “desire to see emperumAn” considered as ignorance?
 
-- *nAL thORum* … – You have permeated everywhere without missing any
-  place such as my body which is a hurdle to reach you at all times, in
-  the AthmA which will be the recipient \[of your vision\], and the
-  others such as the senses which too are hurdles to see you. When there
-  is treasure in the bag, some will run around searching for it to only
-  end up with swelling in their leg –
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is like that
-  now.
-- *ninnai aRindhu aRindhu* – It is only my ignorance that I am not
-  remaining peacefully without realizing that
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  does not have the intention to be present in front of me even after
-  being 1) the apt protector for me, 2) one who is omniscient to know
-  the cause of this situation and provide a remedy, 3) being omnipotent
-  to fulfil the task which is taken up, 4) having compassion to show his
-  mercy to me and 5) is omnipresent. It is not that I am apt (to protect
-  myself) and you are not; it is not that I am omniscient and you are
-  ignorant; its not that I am omnipotent and you are incapable; it is
-  not that I am omnipresent and you are miniscule; it is not that you
-  are cruel to let me suffer; being the owner and not caring for your
-  belonging only implies that you don’t have the intention to do so –
-  not being  at peace \[knowing all these\] is purely due to my
-  ignorance only.
+- *nAL thORum* … – You have permeated everywhere without missing any place such as my body which is a hurdle to reach you at all times, in the AthmA which will be the recipient \[of your vision\], and the others such as the senses which too are hurdles to see you. When there is treasure in the bag, some will run around searching for it to only end up with swelling in their leg – AzhwAr is like that now.
+- *ninnai aRindhu aRindhu* – It is only my ignorance that I am not remaining peacefully without realizing that emperumAn does not have the intention to be present in front of me even after being 1) the apt protector for me, 2) one who is omniscient to know the cause of this situation and provide a remedy, 3) being omnipotent to fulfil the task which is taken up, 4) having compassion to show his mercy to me and 5) is omnipresent. It is not that I am apt (to protect myself) and you are not; it is not that I am omniscient and you are ignorant; its not that I am omnipotent and you are incapable; it is not that I am omnipresent and you are miniscule; it is not that you are cruel to let me suffer; being the owner and not caring for your belonging only implies that you don’t have the intention to do so – not being  at peace \[knowing all these\] is purely due to my ignorance only.
 </details>
 </details>
 </details>

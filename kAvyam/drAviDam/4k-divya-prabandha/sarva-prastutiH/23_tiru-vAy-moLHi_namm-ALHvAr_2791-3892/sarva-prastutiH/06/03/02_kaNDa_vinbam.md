@@ -174,25 +174,24 @@ This is just a follow-up of the theme mooted in the preceding song, the blending
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the second pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is having expansive and contrary wealth, and is being very great not to be seen by anyone due to his mighty shoulders, yet accepted my service; such emperumAn’s abode thiruviNNagar is better than all of his other divine abodes”.
+In the second pAsuram, AzhwAr says “emperumAn who is having expansive and contrary wealth, and is being very great not to be seen by anyone due to his mighty shoulders, yet accepted my service; such emperumAn’s abode thiruviNNagar is better than all of his other divine abodes”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -222,67 +221,33 @@ nal nagar – beautiful town
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) being the joy and sorrow which are seen in this world, the mental worries which arise from such sorrows and the serenities which arise from joy, the anger and clarity, the fire and shadow,  and who is difficult to be seen similar to other species; such sarvESvaran who accepted me as servitor is residing in the divine abode of thiruviNNagar, a beautiful town which is surrounded by pristine water having rising tides.
+emperumAn being the joy and sorrow which are seen in this world, the mental worries which arise from such sorrows and the serenities which arise from joy, the anger and clarity, the fire and shadow,  and who is difficult to be seen similar to other species; such sarvESvaran who accepted me as servitor is residing in the divine abode of thiruviNNagar, a beautiful town which is surrounded by pristine water having rising tides.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *kaNda inbam* – Limited joy as said in “*aingaruvi kaNda inbam*” (the
-  joy experienced by the five senses).
-- thunbam – the sorrow which is the same as “joy” \[in this material
-  realm\], but having a different name.
-- *kalakkangaLum thERRamumAy* – The worries which accumulate due to
-  non-achievement of worldly pleasures and the clarities which arise
-  from such achievement.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kaNda inbam* – Limited joy as said in “*aingaruvi kaNda inbam*” (the joy experienced by the five senses).
+- thunbam – the sorrow which is the same as “joy” \[in this material realm\], but having a different name.
+- *kalakkangaLum thERRamumAy* – The worries which accumulate due to non-achievement of worldly pleasures and the clarities which arise from such achievement.
 - *thaNdamum thaNmaiyum* – anger and serenity.
-- *thazhalum nizhalumAy* – fire which causes heat and shadow which gives
-  coolness.
-- *kaNdukOdaRkariya perumAn* – By all these, his immeasurable nature is
-  explained. \[nampiLLai becomes amazed at AzhwAr’s knowledge and
-  devotion\] What expansive knowledge
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) has \[i.e.,
-  he is seeing everything as
-  [brahmam](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)\]!
-  While speaking about
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  attributes, he is speaking about him saying “emperumAn is
-  inconceivable”; previously, while highlighting some aspects he said in
-  the first pAsuram “*pal vagaiyum parandha perumAn*” (emperumAn who
-  permeated in many ways); what an amazing way of meditating/speaking!
-  Nothing exists without
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/).
-  While nallAr and SrI sEnApathi dhAsar were going to thirumalai
-  (thiruvEngadam) \[most likely while walking on the mountain\], SrI
-  sEnApathi dhAsar hit some bushes with a stick \[to clear the path\].
-  nallAr’s saying of “While you have no enmity towards these bushes due
-  to earning wealth or enjoyment, why are you hurting the belongings of
-  ISvara unnecessarily!” should be remembered.
-- *ennai ALvAnUr* – The abode of emperumAn who suffered in thiruvAimozhi
-  6.2 “minnidai madavAr”, not willing to lose me.
-- *theN thirai …* – The beautiful town of thiruviNNagar which is
-  surrounded by water having clear tides.
-- *theN thiraip punal sUzh* – The town is having the river which is a
-  replica of the divine river virajA. If
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  himself descends from paramapadham to here, nothing stops other things
-  to follow him.
-- *thiruviNNagar nannagarE* – As SrIvaikuNtam is still not seen, should
-  it even be considered as an abode? The abode \[thiruviNNagar\] which
-  is dear to him is our destination.
+- *thazhalum nizhalumAy* – fire which causes heat and shadow which gives coolness.
+- *kaNdukOdaRkariya perumAn* – By all these, his immeasurable nature is explained. \[nampiLLai becomes amazed at AzhwAr’s knowledge and devotion\] What expansive knowledge AzhwAr has \[i.e., he is seeing everything as brahmam\]! While speaking about emperumAn‘s attributes, he is speaking about him saying “emperumAn is inconceivable”; previously, while highlighting some aspects he said in the first pAsuram “*pal vagaiyum parandha perumAn*” (emperumAn who permeated in many ways); what an amazing way of meditating/speaking! Nothing exists without emperumAn. While nallAr and SrI sEnApathi dhAsar were going to thirumalai (thiruvEngadam) \[most likely while walking on the mountain\], SrI sEnApathi dhAsar hit some bushes with a stick \[to clear the path\]. nallAr’s saying of “While you have no enmity towards these bushes due to earning wealth or enjoyment, why are you hurting the belongings of ISvara unnecessarily!” should be remembered.
+- *ennai ALvAnUr* – The abode of emperumAn who suffered in thiruvAimozhi 6.2 “minnidai madavAr”, not willing to lose me.
+- *theN thirai …* – The beautiful town of thiruviNNagar which is surrounded by water having clear tides.
+- *theN thiraip punal sUzh* – The town is having the river which is a replica of the divine river virajA. If emperumAn himself descends from paramapadham to here, nothing stops other things to follow him.
+- *thiruviNNagar nannagarE* – As SrIvaikuNtam is still not seen, should it even be considered as an abode? The abode \[thiruviNNagar\] which is dear to him is our destination.
 </details>
 </details>
 </details>

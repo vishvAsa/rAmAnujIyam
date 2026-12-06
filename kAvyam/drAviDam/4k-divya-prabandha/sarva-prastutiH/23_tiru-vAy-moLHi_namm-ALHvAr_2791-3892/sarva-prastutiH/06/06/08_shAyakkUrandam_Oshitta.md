@@ -168,25 +168,24 @@ The mother regretfully watches the present miserable condition of her love-smitt
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the eighth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s mother says “My daughter lost her femininity for krishNa who has the history of destroying enemies”.
+In the eighth pAsuram, parAnguSa nAyaki‘s mother says “My daughter lost her femininity for krishNa who has the history of destroying enemies”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -217,45 +216,24 @@ My daughter who has ultimate fragrant hair lost her femininity to the great bene
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *sAyak kurundham osiththa thamiyaRku* – The one who on his own
-  uprooted and felled the kurundhu tree which had well grown branches
-  due to being possessed by a demon. For the one who demonstrated his
-  valour, in the absence of nambi mUththapirAn (balarAma). parAnguSa
-  nAyaki thinks
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  will help her too in her loneliness.
-- *mAyach chakadam udhaiththa maNALaRku* – \[mAya has two meanings –
-  mischievous, to finish\] Implies mischievous wheel; to completely
-  destroy the wheel as said in thiruvAimozhi 6.9.4 “*thaLarndhum
-  muRindhum sagadavasurar udal vERAp piLandhu*” (the body of demon in
-  the wheel, became tired and broke into pieces).
-- *maNALaRku* – Just as SrI rAma broke the bow and captivated the divine
-  daughter of SrI janaka, he manifested this activity to [parANguSa
-  nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) and made her
-  exist exclusively for himself.
-- *pEyaip piNam pada pAl uN pirAnukku* – The great benefactor krishNa
-  who consumed the milk of pUthanA and killed her, unlike SrI rAma who
-  let sUrpaNakA go free to cause harm in future.
-- *en vAsak kuzhali* – For my daughter who has naturally fragrant hair.
-  This is the cause for calling emperumAn as “*sarvagandha:*” (root of
-  all fragrances). thiruvAimozhi 10.10.2 “*vAsam sey pUnguzhalAL*” (One
-  who has very fragrant hair).
-- *izhandhadhu mANbE* – He manifested his masculine aspects \[valourous
-  acts\] and captured her femininity. mANbu also implies beauty.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *sAyak kurundham osiththa thamiyaRku* – The one who on his own uprooted and felled the kurundhu tree which had well grown branches due to being possessed by a demon. For the one who demonstrated his valour, in the absence of nambi mUththapirAn (balarAma). parAnguSa nAyaki thinks emperumAn will help her too in her loneliness.
+- *mAyach chakadam udhaiththa maNALaRku* – \[mAya has two meanings – mischievous, to finish\] Implies mischievous wheel; to completely destroy the wheel as said in thiruvAimozhi 6.9.4 “*thaLarndhum muRindhum sagadavasurar udal vERAp piLandhu*” (the body of demon in the wheel, became tired and broke into pieces).
+- *maNALaRku* – Just as SrI rAma broke the bow and captivated the divine daughter of SrI janaka, he manifested this activity to parANguSa nAyaki and made her exist exclusively for himself.
+- *pEyaip piNam pada pAl uN pirAnukku* – The great benefactor krishNa who consumed the milk of pUthanA and killed her, unlike SrI rAma who let sUrpaNakA go free to cause harm in future.
+- *en vAsak kuzhali* – For my daughter who has naturally fragrant hair. This is the cause for calling emperumAn as “*sarvagandha:*” (root of all fragrances). thiruvAimozhi 10.10.2 “*vAsam sey pUnguzhalAL*” (One who has very fragrant hair).
+- *izhandhadhu mANbE* – He manifested his masculine aspects \[valourous acts\] and captured her femininity. mANbu also implies beauty.
 </details>
 </details>
 </details>

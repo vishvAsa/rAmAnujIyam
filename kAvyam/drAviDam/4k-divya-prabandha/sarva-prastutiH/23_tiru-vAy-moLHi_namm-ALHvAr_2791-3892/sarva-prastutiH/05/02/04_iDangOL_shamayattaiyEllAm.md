@@ -194,25 +194,24 @@ Like those out to uproot the heretical religions rampant in the world.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the fourth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “vaishNavas were present everywhere as if to uproot all the unshakeable bAhya philosophies and were singing, dancing and roaming around everywhere joyfully as a result of enjoying [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)“.
+In the fourth pAsuram, AzhwAr says “vaishNavas were present everywhere as if to uproot all the unshakeable bAhya philosophies and were singing, dancing and roaming around everywhere joyfully as a result of enjoying bhagavAn“.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Those who are immersed in the auspicious qualities of the one who is reclining in the milky ocean and who is the benefactor for his devotees, are performing many joyful activities as if they are banishing the bAhya philosophies”.
+Subsequently, AzhwAr says “Those who are immersed in the auspicious qualities of the one who is reclining in the milky ocean and who is the benefactor for his devotees, are performing many joyful activities as if they are banishing the bAhya philosophies”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -236,7 +235,7 @@ kidandhum – lying down
 irundhum – sitting  
 ezhundhum – standing
 
-(that which reveals [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)‘s qualities and activities)  
+(that which reveals bhagavAn‘s qualities and activities)  
 pala pala – many  
 gItham – songs  
 pAdi – singing  
@@ -249,58 +248,27 @@ seyginRana – they are engaged.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-bhAgavathas who are immersed in the qualities of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is resting in the vast \[milky\] ocean and is greater than all, are spreading everywhere appearing to be banishing all bAhya philosophies such as baudhdha etc and filled throughout the world; in those regions, they are engaged in dramatic actions such as lying down, sitting, standing, singing many songs, attractively roaming around, jumping/flying out of joy and dancing. This pAsuram is recited along with previous pAsuram \[to get the full meaning\].
+bhAgavathas who are immersed in the qualities of emperumAn who is resting in the vast \[milky\] ocean and is greater than all, are spreading everywhere appearing to be banishing all bAhya philosophies such as baudhdha etc and filled throughout the world; in those regions, they are engaged in dramatic actions such as lying down, sitting, standing, singing many songs, attractively roaming around, jumping/flying out of joy and dancing. This pAsuram is recited along with previous pAsuram \[to get the full meaning\].
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *idam koL* … – Similar to weeds growing to suppress the growth of the
-  crop, the bAhya philosophies which flourish pushing aside sAthvikas
-  (virtuous people) – appearing to be uprooting them. Why is it said
-  “*pOlE*” (appearing to be)? sAthvikas do not aim at troubling others.
-  “*nel seyyap pul thEyumAp pOlE*” (as the crop is nurtured properly,
-  the weeds will naturally disappear), as the devotees establish
-  themselves, the others will naturally disappear.
-- *thadam kadal paLLip perumAn* … – SrIvaishNavas who meditate upon the
-  beauty of
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  is reclining in thiruppARkadal (milky ocean) as said in thiruvAimozhi
-  8.10.8 stretching his “*thALum thOLum mudigaLum*” (divine feet,
-  shoulders and heads) and divinely resting, and recite as in periya
-  thiruvanthAdhi 34 “*pAlAzhi nI kidakkum paNbai yAm kEttEyum kAlAzhum
-  nenjazhiyum kaN suzhalum*” (as soon as I hear about your quality of
-  resting in the milky ocean, my legs become weak, my heart melts and my
-  eyes start spinning) and become immersed in that form.
-- *kidandhum* … – Having the earth to be at their disposal for their
-  desired activities. Lying down in some places, sitting in other
-  places, standing in yet other places, singing many songs out of great
-  joy in experiencing
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/),
-  roaming around to captivate the hearts of others, dancing in such a
-  manner that their feet don’t touch the ground and so on.
-- *nAdagam seyginRanavE* – For
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/), the
-  activities of such bhAgavathas appear like that of an expert dancer’s
-  dance. [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/) and
-  others mercifully explain “as we would glorify
-  [emperumAnAr](http://acharyas.koyil.org/index.php/emperumanar/)‘s
-  existence, walking, resting etc, and as the king glorified
-  [ALavandhAr](http://acharyas.koyil.org/index.php/alavandhar/)‘s walk,
-  AzhwAr is glorifying the activities of these bhAgavathas”.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *idam koL* … – Similar to weeds growing to suppress the growth of the crop, the bAhya philosophies which flourish pushing aside sAthvikas (virtuous people) – appearing to be uprooting them. Why is it said “*pOlE*” (appearing to be)? sAthvikas do not aim at troubling others. “*nel seyyap pul thEyumAp pOlE*” (as the crop is nurtured properly, the weeds will naturally disappear), as the devotees establish themselves, the others will naturally disappear.
+- *thadam kadal paLLip perumAn* … – SrIvaishNavas who meditate upon the beauty of emperumAn who is reclining in thiruppARkadal (milky ocean) as said in thiruvAimozhi 8.10.8 stretching his “*thALum thOLum mudigaLum*” (divine feet, shoulders and heads) and divinely resting, and recite as in periya thiruvanthAdhi 34 “*pAlAzhi nI kidakkum paNbai yAm kEttEyum kAlAzhum nenjazhiyum kaN suzhalum*” (as soon as I hear about your quality of resting in the milky ocean, my legs become weak, my heart melts and my eyes start spinning) and become immersed in that form.
+- *kidandhum* … – Having the earth to be at their disposal for their desired activities. Lying down in some places, sitting in other places, standing in yet other places, singing many songs out of great joy in experiencing bhagavAn, roaming around to captivate the hearts of others, dancing in such a manner that their feet don’t touch the ground and so on.
+- *nAdagam seyginRanavE* – For AzhwAr, the activities of such bhAgavathas appear like that of an expert dancer’s dance. nanjIyar and others mercifully explain “as we would glorify emperumAnAr‘s existence, walking, resting etc, and as the king glorified ALavandhAr‘s walk, AzhwAr is glorifying the activities of these bhAgavathas”.
 </details>
 </details>
 </details>

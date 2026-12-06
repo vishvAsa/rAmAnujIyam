@@ -170,25 +170,24 @@ And envelop the home of the celestials in the region beyond.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the eighth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friend says “due to thiruppuliyUr [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s wonderful conduct, she is attracted towards him”.
+In the eighth pAsuram, parAnguSa nAyaki‘s friend says “due to thiruppuliyUr emperumAn‘s wonderful conduct, she is attracted towards him”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-When said “Just being with great love is not sufficient. Our family is situated in good conduct as said in ‘*karmaNaiva hi samsidhdhim AsthithA janakAdhaya:*‘ (Have janaka et al not attained the result of self-realisation through karma yOga only?) So thiruppuliyUr [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) should also have good conduct”, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/)‘s friend says “Have you not heard about the conduct of the residents of thiruppuliyUr?”
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+When said “Just being with great love is not sufficient. Our family is situated in good conduct as said in ‘*karmaNaiva hi samsidhdhim AsthithA janakAdhaya:*‘ (Have janaka et al not attained the result of self-realisation through karma yOga only?) So thiruppuliyUr emperumAn should also have good conduct”, parAnguSa nAyaki‘s friend says “Have you not heard about the conduct of the residents of thiruppuliyUr?”
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -228,53 +227,30 @@ paravAL – will not speak.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-With what words will I explain to you, mothers? In the invigorating thiruppuliyUr, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is resting on the hooded thiruvananthAzhwAn, the mattress, to be worshipped by rituals such as yAgam (fire sacrifice) etc by the very wealthy experts in samskrutham language and vEdham, where the offerings made in the form of ghee etc by them in the fire gives rise to huge smoke which reaches the abode of dhEvas, in sky and covers it. This obedient girl will not speak about any name other than the divine name of such thiruppuliyUr emperumAn.
+With what words will I explain to you, mothers? In the invigorating thiruppuliyUr, emperumAn is resting on the hooded thiruvananthAzhwAn, the mattress, to be worshipped by rituals such as yAgam (fire sacrifice) etc by the very wealthy experts in samskrutham language and vEdham, where the offerings made in the form of ghee etc by them in the fire gives rise to huge smoke which reaches the abode of dhEvas, in sky and covers it. This obedient girl will not speak about any name other than the divine name of such thiruppuliyUr emperumAn.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *madavaral* – Her obedience; how she was obedient towards me; also
-  implies, she will not give up on whatever she holds on to.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *madavaral* – Her obedience; how she was obedient towards me; also implies, she will not give up on whatever she holds on to.
 - *annaimIrgatku* – For you, who introduced her to me first.
-- *en sollich chollugEn* – Shall I say that she is following my advice?
-  Shall I say that she is obedient towards me?
-- *mallai …* – brAhmaNas who are having infinite wealth, who are experts
-  in samskrutha \[purANas etc\] and vEdham, engage in yAgam where they
-  offer ghee, which gives rise to smoke that goes up.
-- *thida visumbil amarar nAttai maRaikkum* – It will cover the
-  dhEvalOkam (abode of dhEvas) which is in the firmly remaining sky. It
-  will cover the vaimAnikas (pilots of the planes) in svargam (heaven)
-  and will stop the apsaras (damsels) from seeing their faces. It can
-  also be considered to be putting up a curtain for their enjoyment in
-  privacy.
-- *thaN thiruppuliyUr* – His nature is as said in [SrI bhagavath gIthA
-  3.24](http://githa.koyil.org/index.php/3-24/) “*uthsIdhEyur imE lokA
-  na kuryAm karma chEdh aham \|* *sankarasya cha karthA syAm upahanyAm
-  imA: prajA: \|\|*” (If I did not perform the actions, the residents of
-  this world (who follow my discipline) will be ruined; I would be the
-  one who caused mixture (impurity in the families of dedicated
-  followers); thus, I would be the cause for the downfall (in the future
-  too) of these people).
-- *pada aravu …* – She does not repeatedly utter any name other than the
-  divine name of thiruppuliyUr
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  is resting on thiruvanthAzhwAn whose hoods are expanded due to being
-  in contact with emperumAn. While I am with her, she speaks about the
-  beauty of his mattress, which she enjoyed during her union with him.
+- *en sollich chollugEn* – Shall I say that she is following my advice? Shall I say that she is obedient towards me?
+- *mallai …* – brAhmaNas who are having infinite wealth, who are experts in samskrutha \[purANas etc\] and vEdham, engage in yAgam where they offer ghee, which gives rise to smoke that goes up.
+- *thida visumbil amarar nAttai maRaikkum* – It will cover the dhEvalOkam (abode of dhEvas) which is in the firmly remaining sky. It will cover the vaimAnikas (pilots of the planes) in svargam (heaven) and will stop the apsaras (damsels) from seeing their faces. It can also be considered to be putting up a curtain for their enjoyment in privacy.
+- *thaN thiruppuliyUr* – His nature is as said in SrI bhagavath gIthA 3.24 “*uthsIdhEyur imE lokA na kuryAm karma chEdh aham \|* *sankarasya cha karthA syAm upahanyAm imA: prajA: \|\|*” (If I did not perform the actions, the residents of this world (who follow my discipline) will be ruined; I would be the one who caused mixture (impurity in the families of dedicated followers); thus, I would be the cause for the downfall (in the future too) of these people).
+- *pada aravu …* – She does not repeatedly utter any name other than the divine name of thiruppuliyUr emperumAn who is resting on thiruvanthAzhwAn whose hoods are expanded due to being in contact with emperumAn. While I am with her, she speaks about the beauty of his mattress, which she enjoyed during her union with him.
 - *ivaL* – She who does not know to interact with anyone other than me.
 </details>
 </details>

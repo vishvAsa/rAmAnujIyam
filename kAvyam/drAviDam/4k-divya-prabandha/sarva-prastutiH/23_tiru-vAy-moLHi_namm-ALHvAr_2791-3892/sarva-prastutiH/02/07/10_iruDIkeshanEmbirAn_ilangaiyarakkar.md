@@ -215,25 +215,24 @@ Shrink not from Him still, unto Paṟpanāpaṉ, the perfect, hold on.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the tenth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) again instructs his mind “Don’t ever leave [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who has done us great favours”.
+In the tenth pAsuram – AzhwAr again instructs his mind “Don’t ever leave emperumAn who has done us great favours”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mercifully explains the desire to not let go of [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who favours him in all ways.
+Subsequently, AzhwAr mercifully explains the desire to not let go of emperumAn who favours him in all ways.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -261,64 +260,40 @@ aRindhu – even after having such knowledge
 marudiyElum – if you get disturbed (due to your unworthiness)  
 nambi – being complete in all qualities  
 paRpanAbanai – this great saviour who has divine lotus flower in his navel (which is the cause for everything)  
-vidEl kaNdAy – don’t let go of him – so says [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) to his heart
+vidEl kaNdAy – don’t let go of him – so says AzhwAr to his heart
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-Oh mind! Meditate upon [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) again and again, who is being the controller of my mind (which is the entrance for my 10 senses) and one who favours me like he favoured the citizens by destroying the cruel rAvaNa of the rAkshasa clan of lankA, who is my lord who let me enjoy him like the nithyasUris do; if you are wise, see that you worship him; you firmly know this and even after having such knowledge, if you get disturbed (due to your unworthiness), don’t let go of this great saviour who is being complete in all qualities and who has divine lotus flower in his navel (which is the cause for everything).
+Oh mind! Meditate upon emperumAn again and again, who is being the controller of my mind (which is the entrance for my 10 senses) and one who favours me like he favoured the citizens by destroying the cruel rAvaNa of the rAkshasa clan of lankA, who is my lord who let me enjoy him like the nithyasUris do; if you are wise, see that you worship him; you firmly know this and even after having such knowledge, if you get disturbed (due to your unworthiness), don’t let go of this great saviour who is being complete in all qualities and who has divine lotus flower in his navel (which is the cause for everything).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *irudIkESan empirAn* –
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  is most generous in making me use the senses to know him, instead of
-  letting me engage them in worldly pleasures and go astray.
-- *ilangai …* – How did he eliminate his attachment to his senses? Like
-  in lankA, he destroyed the cruel rAvaNa et al with the help of
-  vibhIshaNa et al (who too are born in the same clan).
-- *emmAn amarar pemmAn* – Not only he eliminated the attachment of my
-  senses to worldly pleasures, he also let me enjoy him like the
-  nithyasUris enjoy him.
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying so
-  \[repeatedly\].
-- *therudiyAgil* – if you grasp this knowledge; he says this to the
-  mind/heart, since mind is the entrance to grasp the knowledge.
-- *nenjE vaNangu* – if you really have the greatness of being the entry
-  point for gyAna indhriyams (organs of knowledge) and knowledge, you
-  fall at the divine feet of the one who favours you \[with such
-  qualities\].
-- *thiNNam aRi* – You understand this firmly instead of superficially
-  understanding it as said in an assembly.
-- *aRindhu* – knowing this is the goal; there is no separate goal to
-  pursue.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *irudIkESan empirAn* – emperumAn who is most generous in making me use the senses to know him, instead of letting me engage them in worldly pleasures and go astray.
+- *ilangai …* – How did he eliminate his attachment to his senses? Like in lankA, he destroyed the cruel rAvaNa et al with the help of vibhIshaNa et al (who too are born in the same clan).
+- *emmAn amarar pemmAn* – Not only he eliminated the attachment of my senses to worldly pleasures, he also let me enjoy him like the nithyasUris enjoy him. AzhwAr is saying so \[repeatedly\].
+- *therudiyAgil* – if you grasp this knowledge; he says this to the mind/heart, since mind is the entrance to grasp the knowledge.
+- *nenjE vaNangu* – if you really have the greatness of being the entry point for gyAna indhriyams (organs of knowledge) and knowledge, you fall at the divine feet of the one who favours you \[with such qualities\].
+- *thiNNam aRi* – You understand this firmly instead of superficially understanding it as said in an assembly.
+- *aRindhu* – knowing this is the goal; there is no separate goal to pursue.
 
 Further,
 
-- *marudiyElum vidEl kaNdAy* – You have a pichchu (maruL – agyAnam –
-  ignorance); when you see his exceptional greatness, you would think
-  “why should I insult him \[in the name of glorifying him\]?” and
-  consider yourself unworthy and try to leave him; try to give that up.
-- *nambi paRpanAbanaiyE* – Are you going to eat sand leaving him
-  \[saying – what else can you do in a worthy manner after leaving
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\]?
-  See his completeness of auspicious qualities; see his bodily beauty;
-  you have already seen how he favoured us.
+- *marudiyElum vidEl kaNdAy* – You have a pichchu (maruL – agyAnam – ignorance); when you see his exceptional greatness, you would think “why should I insult him \[in the name of glorifying him\]?” and consider yourself unworthy and try to leave him; try to give that up.
+- *nambi paRpanAbanaiyE* – Are you going to eat sand leaving him \[saying – what else can you do in a worthy manner after leaving emperumAn\]? See his completeness of auspicious qualities; see his bodily beauty; you have already seen how he favoured us.
 </details>
 </details>
 </details>

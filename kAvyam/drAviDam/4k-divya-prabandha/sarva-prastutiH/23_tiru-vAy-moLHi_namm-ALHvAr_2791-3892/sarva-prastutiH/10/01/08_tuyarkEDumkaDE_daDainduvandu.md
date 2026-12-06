@@ -172,25 +172,24 @@ feet, looking like the red lotus in fresh bloom. Śrī Rāma, the valiant son of
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the eighth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “As we surrender unto the masculine son of dhaSaratha, who is mercifully standing in thirumOgUr, all our sorrows will go”.
+In the eighth pAsuram, AzhwAr says “As we surrender unto the masculine son of dhaSaratha, who is mercifully standing in thirumOgUr, all our sorrows will go”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -231,54 +230,30 @@ emperumAn, who is in thirumOgUr which has tall gardens and distinguished ponds a
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *thuyar kedum kadidhu* – Our sorrows will immediately go away, even we
-  don’t desire for that.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *thuyar kedum kadidhu* – Our sorrows will immediately go away, even we don’t desire for that.
 - *adaindhu vandhu* – vandhu adaindhu – coming here and reaching.
-- *adiyavar thozhumin* – You who are suffering thinking that there is no
-  companion for the \[final\] journey, please take shelter and worship
-  him.
-- *uyar …* – thirumOgUr which has the shine based on the decoration of
-  tall gardens and beautiful ponds. When we see the garden, it will
-  remind us of his beautiful form. When we see the ponds, it will remind
-  us of how he eliminates our fatigue. He is said to be coming
-  \[walking\] like a fragrant pond as said in [thiruvAimozhi
-  8.5.1](https://divyaprabandham.koyil.org/index.php/2019/03/thiruvaimozhi-8-5-1-mayak-kuththa/)
-  “*vAsath thadam pOl varuvAn*“.
-- *peyargaL Ayiram udaiya* – Just as ISvara acquired many names by
-  protecting others, these rAkshasas acquired many names by harming
-  others; “yagyaSathru” (enemy of fire sacrifice), “brahmaSathru” (enemy
-  of brAhmaNa) etc are some of their names.
-- *val arakkar pukku azhundha* – To drown the greatly prideful
-  rAkshasas.
-- *dhayaradhan …* – Reach and surrender unto the son of dhaSaratha
-  chakravarthy, who is like a pond which resembles blue gem. emperumAn
-  protects the favourable ones as said in “*badhi tharu maru vApI
-  vArivath sarva bhOgyam*” (one who is pleasing to the trees enroute,
-  water in dry lands and all) and destroys the unfavourable ones as said
-  in SrI rAmAyaNam yudhdha kANdam 14.20 “*kAkuthstha pAthAlamukE
-  pathansa:*” (rAvaNa who enters into the fire of SrI rAma). Isn’t he
-  the one who guides even a bird \[to mOksham\] as said in SrI rAmAyaNam
-  AraNya kANdam 68.30 “*mayAthvam samanugyAthO gachcha lOkAn
-  anuththamAn*” (With my permission, you shall reach the highest abode).
+- *adiyavar thozhumin* – You who are suffering thinking that there is no companion for the \[final\] journey, please take shelter and worship him.
+- *uyar …* – thirumOgUr which has the shine based on the decoration of tall gardens and beautiful ponds. When we see the garden, it will remind us of his beautiful form. When we see the ponds, it will remind us of how he eliminates our fatigue. He is said to be coming \[walking\] like a fragrant pond as said in thiruvAimozhi 8.5.1 “*vAsath thadam pOl varuvAn*“.
+- *peyargaL Ayiram udaiya* – Just as ISvara acquired many names by protecting others, these rAkshasas acquired many names by harming others; “yagyaSathru” (enemy of fire sacrifice), “brahmaSathru” (enemy of brAhmaNa) etc are some of their names.
+- *val arakkar pukku azhundha* – To drown the greatly prideful rAkshasas.
+- *dhayaradhan …* – Reach and surrender unto the son of dhaSaratha chakravarthy, who is like a pond which resembles blue gem. emperumAn protects the favourable ones as said in “*badhi tharu maru vApI vArivath sarva bhOgyam*” (one who is pleasing to the trees enroute, water in dry lands and all) and destroys the unfavourable ones as said in SrI rAmAyaNam yudhdha kANdam 14.20 “*kAkuthstha pAthAlamukE pathansa:*” (rAvaNa who enters into the fire of SrI rAma). Isn’t he the one who guides even a bird \[to mOksham\] as said in SrI rAmAyaNam AraNya kANdam 68.30 “*mayAthvam samanugyAthO gachcha lOkAn anuththamAn*” (With my permission, you shall reach the highest abode).
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Eighth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “As we surrender unto the masculine son of dhaSaratha, who is mercifully standing in thirumOgUr, all our sorrows will go”.
+Eighth pAsuram. AzhwAr says “As we surrender unto the masculine son of dhaSaratha, who is mercifully standing in thirumOgUr, all our sorrows will go”.
 
 *thuyar kedum kadidhadaindhu vandhu adiyavar! thozhumin*  
 *uyar koL sOlai oN thada maNi oLi thirumOgUr*  

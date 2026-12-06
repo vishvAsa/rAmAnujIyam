@@ -199,25 +199,24 @@ You do my miseries cut out, other than you I’ve no resort.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the eighth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) became so perplexed that he could not think about emperumAn since emperumAn did not appear even after AzhwAr saying “*thariyEn*” (I cannot sustain); he says “it does not matter whether you protect me or not; let that be so; but you should mercifully see that I am able to meditate upon your divine feet; this is what I need now”.
+In the eighth pAsuram, AzhwAr became so perplexed that he could not think about emperumAn since emperumAn did not appear even after AzhwAr saying “*thariyEn*” (I cannot sustain); he says “it does not matter whether you protect me or not; let that be so; but you should mercifully see that I am able to meditate upon your divine feet; this is what I need now”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -266,84 +265,34 @@ I am not having any other protector, whether you eliminate my sorrow or not; oh 
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kaLaivAy thunbam kaLaiyAdhu ozhivAy kaLaikaN maRRilEn* – Whether you do your duty or not; I am not worried; I have no doubt in the principle of “*thvamEva upAya bhUthOmE bhava*”  (Let you be my only means);  whether you do or do not do your duty as said in SrI bhagavath gIthA 18.66 “*sarva pApEbhyO mOkshayishyAmi*” (I will free you from all sins).
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+Since emperumAn is not confirming that he will do so, AzhwAr highlights that emperumAn’s presence is for AzhwAr’s protection only.
 
-- *kaLaivAy thunbam kaLaiyAdhu ozhivAy kaLaikaN maRRilEn* – Whether you
-  do your duty or not; I am not worried; I have no doubt in the
-  principle of “*thvamEva upAya bhUthOmE bhava*”  (Let you be my only
-  means);  whether you do or do not do your duty as said in SrI
-  bhagavath gIthA 18.66 “*sarva pApEbhyO mOkshayishyAmi*” (I will free
-  you from all sins).
-
-Since [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is not confirming that he will do so, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) highlights that emperumAn’s presence is for AzhwAr’s protection only.
-
-- *vaLai vAy nEmip padaiyAy* – Having the divine chakra which has mouth
-  everywhere it is seen, as the weapon. Is there any limitation in your
-  not eliminating my sorrows? Is there any part of the weapon in your
-  hand, where there is no mouth? Don’t you need to have the purpose of
-  having those mouths fulfilled? Can you say that you don’t have the
-  tool \[to protect me\]? Is there the limitation of “I have nothing in
-  my hands; I need to gather my weapons/army”?
-- *nEmip padaiyAy kaLaikaN maRRilEn* – Is there a weapon like that in my
-  hand or in others’ hands or don’t you have any weapon?
-- *kudandhaik kidandha mAmAyA* – You see this greatness \[of
-  [archAvathAra
-  emperumAn](http://ponnadi.blogspot.in/p/archavathara-anubhavam.html)\]
-  for yourself after saying in SrI bhagavath gIthA 18.66 “*mAm*”
-  \[krishNa pointing to himself, saying “me” and revealing his ultimate
-  simplicity\]. With this,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is
-  establishing that
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  [archAvathAram (deity
-  form)](http://ponnadi.blogspot.in/p/archavathara-anubhavam.html) is
-  even more easily accessible than his vibhavAvathArams (such as SrI
-  rAma, krishNa). Isn’t his merciful resting with amazing beauty in
-  thirukkudandhai is for the sake of his devotees? He cannot be said to
-  be lacking in abilities. He cannot be said as “not easily accessible”.
-  He cannot be said as “not the one who triggers our ruchi (taste
-  towards him)”.
+- *vaLai vAy nEmip padaiyAy* – Having the divine chakra which has mouth everywhere it is seen, as the weapon. Is there any limitation in your not eliminating my sorrows? Is there any part of the weapon in your hand, where there is no mouth? Don’t you need to have the purpose of having those mouths fulfilled? Can you say that you don’t have the tool \[to protect me\]? Is there the limitation of “I have nothing in my hands; I need to gather my weapons/army”?
+- *nEmip padaiyAy kaLaikaN maRRilEn* – Is there a weapon like that in my hand or in others’ hands or don’t you have any weapon?
+- *kudandhaik kidandha mAmAyA* – You see this greatness \[of [archAvathAra emperumAn](http://ponnadi.blogspot.in/p/archavathara-anubhavam.html)\] for yourself after saying in SrI bhagavath gIthA 18.66 “*mAm*” \[krishNa pointing to himself, saying “me” and revealing his ultimate simplicity\]. With this, AzhwAr is establishing that emperumAn‘s [archAvathAram (deity form)](http://ponnadi.blogspot.in/p/archavathara-anubhavam.html) is even more easily accessible than his vibhavAvathArams (such as SrI rAma, krishNa). Isn’t his merciful resting with amazing beauty in thirukkudandhai is for the sake of his devotees? He cannot be said to be lacking in abilities. He cannot be said as “not easily accessible”. He cannot be said as “not the one who triggers our ruchi (taste towards him)”.
 - *thaLarA udalam* – when the body weakens.
-- *enadhu Avi sarindhu pOm pOdhu* – I have reached the stage where my
-  life is going to end.
-- *pOm pOdhu* – The time of departure has arrived. Is this anthima
-  smruthi \[thoughts \[about emperumAn\] during the final moments is
-  indicated as a means to attain the desired goal\]? It is not that
-  AzhwAr does not know \[i.e.,
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) knows\]
-  varAha
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  vow “*kAshta pAshANa sannibam*” (one who is unconscious like wood or
-  stone) and “*aham smarAmi*” (during the last moments of such AthmAs
-  who had previously surrendered unto me, I will think about them and
-  deliver them); he is also unlike such persons \[who use other means to
-  attain emperumAn\]. It is just due to the sorrow of separation from
-  emperumAn, now AzhwAr’s body has become weakened and the AthmA has
-  reached the stage of departing from the body.
-- *iLaiyAdhu …* – Even if I don’t have my desire fulfilled, you should
-  mercifully ensure that my faith in your holding on to your divine feet
-  to have my desire fulfilled, remains intact. Since he did not acquire
-  the experience, he became fearful thinking “is my firm faith in the
-  means which will fulfil the desire, diminishing?”, he asks
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) to
-  mercifully ensure that such faith remains intact.
+- *enadhu Avi sarindhu pOm pOdhu* – I have reached the stage where my life is going to end.
+- *pOm pOdhu* – The time of departure has arrived. Is this anthima smruthi \[thoughts \[about emperumAn\] during the final moments is indicated as a means to attain the desired goal\]? It is not that AzhwAr does not know \[i.e., AzhwAr knows\] varAha emperumAn‘s vow “*kAshta pAshANa sannibam*” (one who is unconscious like wood or stone) and “*aham smarAmi*” (during the last moments of such AthmAs who had previously surrendered unto me, I will think about them and deliver them); he is also unlike such persons \[who use other means to attain emperumAn\]. It is just due to the sorrow of separation from emperumAn, now AzhwAr’s body has become weakened and the AthmA has reached the stage of departing from the body.
+- *iLaiyAdhu …* – Even if I don’t have my desire fulfilled, you should mercifully ensure that my faith in your holding on to your divine feet to have my desire fulfilled, remains intact. Since he did not acquire the experience, he became fearful thinking “is my firm faith in the means which will fulfil the desire, diminishing?”, he asks emperumAn to mercifully ensure that such faith remains intact.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
-Eighth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) became so perplexed that he could not think about emperumAn since emperumAn did not appear even after AzhwAr saying “*thariyEn*” (I cannot sustain); he says “it does not matter whether you protect me or not; let that be so; but you should mercifully see that I am able to meditate upon your divine feet; this is what I need now”.
+Eighth pAsuram. AzhwAr became so perplexed that he could not think about emperumAn since emperumAn did not appear even after AzhwAr saying “*thariyEn*” (I cannot sustain); he says “it does not matter whether you protect me or not; let that be so; but you should mercifully see that I am able to meditate upon your divine feet; this is what I need now”.
 
 *kaLaivAy thunbam kaLaiyAdhozhivAy kaLaigaN maRRilEn*  
 *vaLai vAy nEmip padaiyAy kudandhaik kidandhAy mA mAyA*  

@@ -282,25 +282,24 @@ nAvinUL ninRu malarum j~nAnak kalaigaLukkellAm Aviyum Akkaiyum tAnE aLippODu azh
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the eighth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “emperumAn who establishes the relationship for the words and their meanings for all types of knowledge, who handles the sustenance and annihilation of the same, entered into my eyes”. It is also explained as AzhwAr saying “emperumAn became visible to my eyes”.
+In the eighth pAsuram – AzhwAr says “emperumAn who establishes the relationship for the words and their meanings for all types of knowledge, who handles the sustenance and annihilation of the same, entered into my eyes”. It is also explained as AzhwAr saying “emperumAn became visible to my eyes”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “emperumAn entered into my eyes with a most beautiful form”.
+Subsequently, AzhwAr says “emperumAn entered into my eyes with a most beautiful form”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-In the eighth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “Once my tongue consumed the experience, he became visible to my eyes”.
+In the eighth pAsuram – AzhwAr says “Once my tongue consumed the experience, he became visible to my eyes”.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Eighth pAsuram – [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “[sarvEsvaran](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/), who is the object of all knowledge, manifested his form that is visible through pramANams (SAsthram) to my eyes”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Eighth pAsuram – AzhwAr says “sarvEsvaran, who is the object of all knowledge, manifested his form that is visible through pramANams (SAsthram) to my eyes”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -330,62 +329,32 @@ en kaNNin uLLAn – (with this beauty) entered my eyes
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/) has the tools for knowledge, which spread everywhere from the words and meanings that emanate from the tongue, at his full disposal. He also has their creation and annihilation at his full disposal.  Such [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is having four wide and fresh shoulders, who is having the sudharasana chakram and pAnchajanyam in his hands to destroy the enemies of his devotees, who is having the divine bodily complexion of kAvi flower and who is having lotus-like eyes, entered into my eyes.
+bhagavAn has the tools for knowledge, which spread everywhere from the words and meanings that emanate from the tongue, at his full disposal. He also has their creation and annihilation at his full disposal.  Such emperumAn who is having four wide and fresh shoulders, who is having the sudharasana chakram and pAnchajanyam in his hands to destroy the enemies of his devotees, who is having the divine bodily complexion of kAvi flower and who is having lotus-like eyes, entered into my eyes.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *nAvinuL …* – For all the vidhyA sthAnams (abodes of knowledge –
-  SAsthram) which are the tools which reveal knowledge that
-  shines/emanates from the tip of the tongue.
-- *Aviyum Akkaiyum thAnE* – Avi (soul) – meaning; Akkai (body) – word.
-  It is
-  [bhagavAn](https://granthams.koyil.org/2013/03/12/thathva-thrayam-iswara-who-is-god/)
-  who establishes “Let this word will reveal this meaning”. Thus, he is
-  the full controller of the relationship between the words and their
-  meanings.
-- *azhippOdu aLippavan thAnE* – When the real meanings of words diminish
-  due to the lack of faith in the people with ignorant intellect,
-  writing/recording mistakes \[when someone writes down something,
-  he/she may make a mistake\] and pAtabhEdhams (differences in
-  recordings – a word/phrase may be recorded/recited in different ways
-  due to different ways of understanding the same), he destroys such
-  words. He then creates those words (with the proper meanings) again
-  when he desires so. Alternatively, some explain this as generally
-  talking about creation, annihilation of the universe.
-- *pUviyal* … – Shoulders which have the tender quality of flowers or
-  which are decorated with flowers. And, shoulders which are well
-  expanded like kalpaka tharu (kalpaka tree, a celestial tree) and four
-  in numbers.
-- *poru padai* – weapons which are used in wars. After having the
-  shoulders expanded, they are decorated with the weapons.
-- *kAvi nal mEni* – After having eliminated the hurdles, one can enjoy
-  the beautiful form of emperumAn.
-- *nal mEni* – Since kAvi flower is not a direct comparison for mEni
-  (form), nal (good/beautiful) is also added as an adjective.
-- *kamalak kaNNan en kaNNin uLAnE* – If
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  stays away from
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/)‘s eyes, he
-  will be named “*kaN vattak kaLLan*” (like a friend who does not help
-  in need tries to stay away from sight). The eyes are like a swirl in a
-  great flood.
-- *en kaNNin uLAnE* – emperumAn became visible to **me** who was seeing
-  (enjoying) worldly pleasures.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *nAvinuL …* – For all the vidhyA sthAnams (abodes of knowledge – SAsthram) which are the tools which reveal knowledge that shines/emanates from the tip of the tongue.
+- *Aviyum Akkaiyum thAnE* – Avi (soul) – meaning; Akkai (body) – word. It is bhagavAn who establishes “Let this word will reveal this meaning”. Thus, he is the full controller of the relationship between the words and their meanings.
+- *azhippOdu aLippavan thAnE* – When the real meanings of words diminish due to the lack of faith in the people with ignorant intellect, writing/recording mistakes \[when someone writes down something, he/she may make a mistake\] and pAtabhEdhams (differences in recordings – a word/phrase may be recorded/recited in different ways due to different ways of understanding the same), he destroys such words. He then creates those words (with the proper meanings) again when he desires so. Alternatively, some explain this as generally talking about creation, annihilation of the universe.
+- *pUviyal* … – Shoulders which have the tender quality of flowers or which are decorated with flowers. And, shoulders which are well expanded like kalpaka tharu (kalpaka tree, a celestial tree) and four in numbers.
+- *poru padai* – weapons which are used in wars. After having the shoulders expanded, they are decorated with the weapons.
+- *kAvi nal mEni* – After having eliminated the hurdles, one can enjoy the beautiful form of emperumAn.
+- *nal mEni* – Since kAvi flower is not a direct comparison for mEni (form), nal (good/beautiful) is also added as an adjective.
+- *kamalak kaNNan en kaNNin uLAnE* – If emperumAn stays away from AzhwAr‘s eyes, he will be named “*kaN vattak kaLLan*” (like a friend who does not help in need tries to stay away from sight). The eyes are like a swirl in a great flood.
+- *en kaNNin uLAnE* – emperumAn became visible to **me** who was seeing (enjoying) worldly pleasures.
 </details>
 </details>
 </details>

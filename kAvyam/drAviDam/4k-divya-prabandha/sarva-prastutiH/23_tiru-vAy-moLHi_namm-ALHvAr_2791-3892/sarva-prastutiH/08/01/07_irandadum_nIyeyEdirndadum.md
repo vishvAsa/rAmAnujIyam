@@ -180,25 +180,24 @@ The Āḻvār says that the knowledge of the Lord being the Supreme Controller o
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the seventh pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I, who am sustaining myself with the knowledge that the whole cosmos is subservient to you, am doubting whether this is false due to my own karma \[sinful deeds\]”.
+In the seventh pAsuram, AzhwAr says “I, who am sustaining myself with the knowledge that the whole cosmos is subservient to you, am doubting whether this is false due to my own karma \[sinful deeds\]”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -247,80 +246,36 @@ Oh great krishNa who united with nappinnaip pirAtti’s divine shoulders! You ar
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *iRandhadhu …* – Can you say “I am in charge, as of now, and there are
-  others who will take care of other times”? All entities of past,
-  future and present are at your disposal. This has to be read along
-  with \[the previous pAsuram\] “*innE AnAl … engu vandhuRugO*” (this
-  being the case, where can I attain you?)
-- *siRandha nin thanmai adhu idhu udhu enRu* – All entities which are at
-  a distance, close by and in between are prakAra (attribute) for you
-  who are distinguished due to your lordship. This is explained in two
-  ways – a) as entities from all three times (past, future and present)
-  are at your disposal, it can be said that all entities are your
-  attributes; b) as entities which are at a distance, close by and in
-  between are your attributes, all entities of past, future and present
-  are at your disposal.
-- *enRu aRivonRum sangippan* – AzhwAr sustains himself by the knowledge
-  that as everything other than himself are his attributes \[reference
-  is to
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)\],
-  if anything happens to them, he would feel that he is impacted and
-  care for them; as that has not materialized for me, I am doubting that
-  knowledge itself.
-- *vinaiyEn* – as I doubt unnecessarily due to my bewilderment, he will
-  not lose his nature; I am having this confusion due to my own sins.
-  SrI rAmAyaNam sundhara kANdam 26.13 “*SankE madhbhAgya sankshayAth*”
-  (it is only my misfortune, which makes me unnecessarily doubt like
-  this) – there is a huge difference between the doubt here and the
-  doubt in the fourth pAsuram. If there is an unnecessary doubt in
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  quality of being ASritha parathanthra (fully dependent on his
-  devotees), one can convince oneself that there may be some shortcoming
-  in the devotee’s surrender towards him; but here the unnecessary doubt
-  is in his intrinsic nature itself. His existence is based on having
-  everything as attributes; all other entities exist due to being his
-  attributes.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *iRandhadhu …* – Can you say “I am in charge, as of now, and there are others who will take care of other times”? All entities of past, future and present are at your disposal. This has to be read along with \[the previous pAsuram\] “*innE AnAl … engu vandhuRugO*” (this being the case, where can I attain you?)
+- *siRandha nin thanmai adhu idhu udhu enRu* – All entities which are at a distance, close by and in between are prakAra (attribute) for you who are distinguished due to your lordship. This is explained in two ways – a) as entities from all three times (past, future and present) are at your disposal, it can be said that all entities are your attributes; b) as entities which are at a distance, close by and in between are your attributes, all entities of past, future and present are at your disposal.
+- *enRu aRivonRum sangippan* – AzhwAr sustains himself by the knowledge that as everything other than himself are his attributes \[reference is to emperumAn\], if anything happens to them, he would feel that he is impacted and care for them; as that has not materialized for me, I am doubting that knowledge itself.
+- *vinaiyEn* – as I doubt unnecessarily due to my bewilderment, he will not lose his nature; I am having this confusion due to my own sins. SrI rAmAyaNam sundhara kANdam 26.13 “*SankE madhbhAgya sankshayAth*” (it is only my misfortune, which makes me unnecessarily doubt like this) – there is a huge difference between the doubt here and the doubt in the fourth pAsuram. If there is an unnecessary doubt in emperumAn‘s quality of being ASritha parathanthra (fully dependent on his devotees), one can convince oneself that there may be some shortcoming in the devotee’s surrender towards him; but here the unnecessary doubt is in his intrinsic nature itself. His existence is based on having everything as attributes; all other entities exist due to being his attributes.
 
 When asked “Why are you having unnecessary doubt in his intrinsic nature itself?” AzhwAr explains
 
-- *kaRandha pAl …* – The reason for my unnecessary doubt is due to your
-  enjoyability which makes one think the whole universe has dissolved,
-  in your separation.
-- *kaRandha pAl* – AzhwAr is thinking about the natural taste even while
-  extracting; there is no milk which is not extracted \[so no need to
-  specifically say “*kaRandha pAl*“\]; here AzhwAr is distinguishing the
-  taste acquired by other reasons \[such as boiling it, adding sugar
-  etc\].
+- *kaRandha pAl …* – The reason for my unnecessary doubt is due to your enjoyability which makes one think the whole universe has dissolved, in your separation.
+- *kaRandha pAl* – AzhwAr is thinking about the natural taste even while extracting; there is no milk which is not extracted \[so no need to specifically say “*kaRandha pAl*“\]; here AzhwAr is distinguishing the taste acquired by other reasons \[such as boiling it, adding sugar etc\].
 - *neyyE* – the essence of milk, ghee.
 - *neyyin in suvaiyE* – Oh one who is the sweet taste of ghee!
-- *kadalinuL amudhamE* – Oh one who is enjoyable like the nectar which
-  is the essence acquired by churning the great ocean!
-- *amudhil piRandha in suvaiyE* – AzhwAr is talking about the taste of
-  the nectar.
-- *suvaiyadhu payanE* – Oh one who is the embodiment of the pleasure
-  acquired by enjoying the taste of nectar!
+- *kadalinuL amudhamE* – Oh one who is enjoyable like the nectar which is the essence acquired by churning the great ocean!
+- *amudhil piRandha in suvaiyE* – AzhwAr is talking about the taste of the nectar.
+- *suvaiyadhu payanE* – Oh one who is the embodiment of the pleasure acquired by enjoying the taste of nectar!
 
-After explaining the intrinsic taste in a step by step manner \[starting from milk, up to the pleasure of nectar\], since that was not satisfying, AzhwAr is highlighting [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) himself directly.
+After explaining the intrinsic taste in a step by step manner \[starting from milk, up to the pleasure of nectar\], since that was not satisfying, AzhwAr is highlighting emperumAn himself directly.
 
-- *pinnai thOL maNandha pErAyA* – AzhwAr’s enjoyment rests on the divine
-  couple. As emperumAn gives pleasure to samsAris \[worldly people to
-  attract them\], nappinnaip pirAtti gives pleasure to the blissful
-  emperumAn. For AzhwAr, their beautiful togetherness is the object of
-  enjoyment.
+- *pinnai thOL maNandha pErAyA* – AzhwAr’s enjoyment rests on the divine couple. As emperumAn gives pleasure to samsAris \[worldly people to attract them\], nappinnaip pirAtti gives pleasure to the blissful emperumAn. For AzhwAr, their beautiful togetherness is the object of enjoyment.
 </details>
 </details>
 </details>

@@ -208,25 +208,24 @@ And He holds in His hands, the discus valiant.
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In fourth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) meditates upon [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) being the leader of nithyasUris (eternally free souls of paramapadham) yet accepted AzhwAr who is very lowly and becomes emotional thinking about emperumAn’s great favour.
+In fourth pAsuram, AzhwAr meditates upon emperumAn being the leader of nithyasUris (eternally free souls of paramapadham) yet accepted AzhwAr who is very lowly and becomes emotional thinking about emperumAn’s great favour.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “I praised [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who has the vehicle, weapons etc to protect/nurture those who are exclusively focussed on him, and attained him”.
+Subsequently, AzhwAr says “I praised emperumAn who has the vehicle, weapons etc to protect/nurture those who are exclusively focussed on him, and attained him”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction.
+See nampiLLai‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Fourth pAsuram. [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “emperrumAn who is having ananya prayOjanars (who exist for exclusive enjoyment of emperumAn) and nithyasUris who never engage in any act of ulterior benefits, and who is beyond the reach of nithyasUris, performed great favour towards me who is a nithya samsAri (fully materialistic). I cannot comprehend such great favour of his”.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Fourth pAsuram. AzhwAr says “emperrumAn who is having ananya prayOjanars (who exist for exclusive enjoyment of emperumAn) and nithyasUris who never engage in any act of ulterior benefits, and who is beyond the reach of nithyasUris, performed great favour towards me who is a nithya samsAri (fully materialistic). I cannot comprehend such great favour of his”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -262,93 +261,40 @@ aRiyEn – (as “*Evam vidham*” (in this manner)) cannot examine and know.
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-[emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) , a great benefactor unites with those who are united and are firmly staying and enjoying him, to have their sins destroyed; he is having beautiful winged periya thiruvadi as vehicle, having the thiruvAzhi to help him in battle; I got to engaging in glorifying through my mouth by offering the collections of the words which come out in the form of songs from my tongue; I cannot examine and know his being my antharyAmi and sustaining me and favouring me in making me praise him, making me enjoy that and desire for that.
+emperumAn , a great benefactor unites with those who are united and are firmly staying and enjoying him, to have their sins destroyed; he is having beautiful winged periya thiruvadi as vehicle, having the thiruvAzhi to help him in battle; I got to engaging in glorifying through my mouth by offering the collections of the words which come out in the form of songs from my tongue; I cannot examine and know his being my antharyAmi and sustaining me and favouring me in making me praise him, making me enjoy that and desire for that.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *mEvi ninRu thozhuvAr* – After approaching him, instead of begging for ulterior results and leaving as said in “*dhEhimE dhadhAmi thE*” (You fulfil my desires, I will give you this \[in return\]), these are the ones who worship emperumAn, having him as the result/goal exclusively as said in mudhal thiruvanthAdhi 26 “*vazhuvA vagai ninaindhu vaigal thozhuvAr*” (continuously thinking about him and worshipping him every day). Those who worship him saying as in nAchchiyAr thirumozhi 9.7 “*inRu vandhu iththanaiyum seydhidap peRil …*” (If I am able to serve you in this manner, I will desire for more such service).
+- *vinai pOga* – Would they still have sin \[after approaching emperumAn\]? Yes, to be freed from sins that lead their heart to ulterior benefits.
+- *mEvum pirAn* – Just as the AthmA pursued emperumAn without any other expectation, emperumAn too pursued the AthmA without any other expectation; in the mean time, since there is no place to rest for the sins, they will naturally vanish. AzhwAr himself said in periya thiruvanthAdhi 30 “*valvinaiyAr thAm – madi adakki niRpadhanil – mINdu adi eduppadhanRO azhagu*” (Those sins – instead of staying here where there is no space – isn’t it better for them to leave this place?).
+- *pirAn* – One who is having such helping of others as his natural quality.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
+Previously, AzhwAr explained about those who were initially focussed on ulterior benefits and then became focussed on bhagavAn himself; now, he explains about those who never focussed on anything other than emperumAn; he is talking about emperumAn having anantha \[AdhiSEshan\] , vainathEya \[garudan\] et al \[as his servitors\].
 
-- *mEvi ninRu thozhuvAr* – After approaching him, instead of begging for
-  ulterior results and leaving as said in “*dhEhimE dhadhAmi thE*” (You
-  fulfil my desires, I will give you this \[in return\]), these are the
-  ones who worship
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/),
-  having him as the result/goal exclusively as said in mudhal
-  thiruvanthAdhi 26 “*vazhuvA vagai ninaindhu vaigal thozhuvAr*”
-  (continuously thinking about him and worshipping him every day). Those
-  who worship him saying as in nAchchiyAr thirumozhi 9.7 “*inRu vandhu
-  iththanaiyum seydhidap peRil …*” (If I am able to serve you in this
-  manner, I will desire for more such service).
-- *vinai pOga* – Would they still have sin \[after approaching
-  emperumAn\]? Yes, to be freed from sins that lead their heart to
-  ulterior benefits.
-- *mEvum pirAn* – Just as the AthmA pursued
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  without any other expectation, emperumAn too pursued the AthmA without
-  any other expectation; in the mean time, since there is no place to
-  rest for the sins, they will naturally vanish.
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) himself said
-  in periya thiruvanthAdhi 30 “*valvinaiyAr thAm – madi adakki
-  niRpadhanil – mINdu adi eduppadhanRO azhagu*” (Those sins – instead of
-  staying here where there is no space – isn’t it better for them to
-  leave this place?).
-- *pirAn* – One who is having such helping of others as his natural
-  quality.
-
-Previously, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) explained about those who were initially focussed on ulterior benefits and then became focussed on bhagavAn himself; now, he explains about those who never focussed on anything other than emperumAn; he is talking about emperumAn having anantha \[AdhiSEshan\] , vainathEya \[garudan\] et al \[as his servitors\].
-
-- *thUvi* – Wings. This implies that emperumAn has the means which will
-  carry him, wherever he desires.
-- *am puL* – Having the greatness of being beautiful as explained in
-  [sthOthra rathnam
-  41](https://divyaprabandham.koyil.org/index.php/2017/01/sthothra-rathnam-41/)
-  “*thvadhanghrisammardhagiNAngaSObhinA*” (shining due to being
-  identified by the scars caused by pressing of your divine feet).
-- *adal Azhi* – Since his devotees have always unnecessary fear (for
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  safety), he always carry his weapons. adal – midukku – pride.
-- *ammAn thannai* – As he is sarvAdhika (greater than all), he is expert
-  in remaining seated on periya thiruvadi (garudAzhwAr) always and in
-  holding the thiruvAzhi AzhwAn (sudharSana chakra) always.
-- *nA iyalAl isai mAlaigaL Eththi* – Without the engagement of the mind,
-  his actions of speech themselves became a garland of words. Whenever
-  he twists his tongue, it will result in beautiful poem and tune.
-- *Eththi naNNap peRREn* – He did not perform something and sing his
-  praises; his praises were the activities.
-- *Avi en Aviyai seydha ARRai yAn aRiyEn* – Avi – nirUpAdhika sarvAthmA
-  (unconditionally present in every entity as antharyAmi). thiruvAimozhi
-  8.1.5 “*ulagangetkellAm Oruyir*” (he is the soul of entire world),
-  thaiththirIya upanishath “*Athmana AkASa: sambhutha:*” (ether appears
-  from paramAthmA), “*sarvAthmA*” (AthmA of all).
+- *thUvi* – Wings. This implies that emperumAn has the means which will carry him, wherever he desires.
+- *am puL* – Having the greatness of being beautiful as explained in sthOthra rathnam 41 “*thvadhanghrisammardhagiNAngaSObhinA*” (shining due to being identified by the scars caused by pressing of your divine feet).
+- *adal Azhi* – Since his devotees have always unnecessary fear (for emperumAn‘s safety), he always carry his weapons. adal – midukku – pride.
+- *ammAn thannai* – As he is sarvAdhika (greater than all), he is expert in remaining seated on periya thiruvadi (garudAzhwAr) always and in holding the thiruvAzhi AzhwAn (sudharSana chakra) always.
+- *nA iyalAl isai mAlaigaL Eththi* – Without the engagement of the mind, his actions of speech themselves became a garland of words. Whenever he twists his tongue, it will result in beautiful poem and tune.
+- *Eththi naNNap peRREn* – He did not perform something and sing his praises; his praises were the activities.
+- *Avi en Aviyai seydha ARRai yAn aRiyEn* – Avi – nirUpAdhika sarvAthmA (unconditionally present in every entity as antharyAmi). thiruvAimozhi 8.1.5 “*ulagangetkellAm Oruyir*” (he is the soul of entire world), thaiththirIya upanishath “*Athmana AkASa: sambhutha:*” (ether appears from paramAthmA), “*sarvAthmA*” (AthmA of all).
 - *en Aviyai* – Me who is very lowly.
-- *seydha ARRai aRiyEn* – He who is vibhu (omnipresent), made that me
-  who is aNu (miniscule) attain bliss which matches his, as said in
-  thaiththirIya upanishath Anandhavalli 7 “*Esha hyEvAnandhayAthi*” (He
-  only gives pleasure to
-  [jIvAthmA](https://granthams.koyil.org/2013/03/06/thathva-thrayam-chith-who-am-i/))
-  and [thiruvAimozhi
-  4.5.3](https://divyaprabandham.koyil.org/index.php/2017/02/thiruvaimozhi-4-5-3-vivil-inbam/)
-  “*vIvil inbam miga ellai nigazhndhanan*” (endless bliss of continuous
-  \[joyful\] aspects occurred). How amazing that
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who
-  is sarvaSarIrI (soul of all), selects one of his forms/bodies and
-  blesses great results to him.
-- *yAn aRiyEn* – We can only get drowned in the experience and cannot
-  speak about it. Even upakAra smruthi (remembering the favour with
-  gratitude) is his.
+- *seydha ARRai aRiyEn* – He who is vibhu (omnipresent), made that me who is aNu (miniscule) attain bliss which matches his, as said in thaiththirIya upanishath Anandhavalli 7 “*Esha hyEvAnandhayAthi*” (He only gives pleasure to jIvAthmA) and thiruvAimozhi 4.5.3 “*vIvil inbam miga ellai nigazhndhanan*” (endless bliss of continuous \[joyful\] aspects occurred). How amazing that emperumAn who is sarvaSarIrI (soul of all), selects one of his forms/bodies and blesses great results to him.
+- *yAn aRiyEn* – We can only get drowned in the experience and cannot speak about it. Even upakAra smruthi (remembering the favour with gratitude) is his.
 </details>
 </details>
 </details>

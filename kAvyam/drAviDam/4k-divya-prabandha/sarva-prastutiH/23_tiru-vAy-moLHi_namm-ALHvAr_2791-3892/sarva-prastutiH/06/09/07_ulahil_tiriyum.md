@@ -183,25 +183,24 @@ Whosoever performs acts as the means for securing certain objectives, owes the v
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the seventh pAsuram, [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) says “You too should put in some effort” and [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) responds “Am I counted outside your vow of protecting everyone?”.
+In the seventh pAsuram, emperumAn says “You too should put in some effort” and AzhwAr responds “Am I counted outside your vow of protecting everyone?”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “You who are the antharAthmA (in-dwelling super-soul) for all worldly entities which are doers or actions, should bestow your mercy upon me who do not know the means to attain you”.
+Subsequently, AzhwAr says “You who are the antharAthmA (in-dwelling super-soul) for all worldly entities which are doers or actions, should bestow your mercy upon me who do not know the means to attain you”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.\`
+See nanjIyar‘s introduction.\`
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Seventh pAsuram. [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) says “There is a streak of independence in you based on the fact that you are grieving for this world” and [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) responds “While the means and the doers are at your disposal, this grief is just a natural quality \[in separation\]”. Alternatively – see [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Seventh pAsuram. emperumAn says “There is a streak of independence in you based on the fact that you are grieving for this world” and AzhwAr responds “While the means and the doers are at your disposal, this grief is just a natural quality \[in separation\]”. Alternatively – see nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -233,62 +232,30 @@ aruLAy – should shower your mercy (to have you as the means and end).
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-Oh [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) who is the controller of everything engaged in this world leading to result for the means! Oh one who is the promoter for the doers of those means! Oh one who is the singular soul for all the worlds! mukthAthmAs (liberated souls) who remain outside the oval shaped universe, with endless nature, pervaded in ten directions; oh one who is having such mukthAthmAs as prakAram (form)! You shower your mercy on me who is not having the means to attain you, due to my ignorance.
+Oh emperumAn who is the controller of everything engaged in this world leading to result for the means! Oh one who is the promoter for the doers of those means! Oh one who is the singular soul for all the worlds! mukthAthmAs (liberated souls) who remain outside the oval shaped universe, with endless nature, pervaded in ten directions; oh one who is having such mukthAthmAs as prakAram (form)! You shower your mercy on me who is not having the means to attain you, due to my ignorance.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *ulagil thiriyum karuma gathiyAy* – The means which is practiced in
-  this world. Is there any one other than you who can bestow the
-  results?
-- *ulagamAy* – Are the practitioners independent? \[They are controlled
-  by you too\] “*ulagam enbadhu uyarndhOr mAdu*” (the term world implies
-  the learned elders residing in the world); this can also mean all
-  residents of the world.
-- *ulagukkE Or uyirum AnAy* – Just as a body is considered as the
-  possession of an AthmA, oh one who is the singular soul of all
-  objects! yajur AraNyakam 3-11-21 “*antha:pravishtaSSAstha janAnAm
-  sarvAthmA*”
-  ([emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  pervades all *janas* (those who are born) and controls them). One who
-  bestows the result himself remains the doer, the action and the
-  instruments. When both (karma and karthA) are at your disposal, how
-  can we survive without you?
-- *puRa aNdaththu* – As said in “*aNdAthbahi:*” (outside the oval shaped
-  universe).
-- *alagil podhindha thisai paththAya aruvEyO* – Oh one who is the
-  controller for the countless AthmAs (mukthAthmAs) who pervade in all
-  ten directions with their gyAnam just as
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)
-  pervades everything with his true nature, who are without \[material\]
-  form unlike entities with \[material\] form! Are the mukthas
-  independent? \[No\] Would paramapadham have ten directions? Since
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
-  this from here, he is saying like that. Alternatively – when mukthas
-  think about the leelA vibhUthi (samsAram), they will experience it as
-  it is seen here.
-- *alagil polindha aRivilEnukku* – AzhwAr is saying that even if he can
-  comprehend bhagavAn’s svarUpa, rUpa, guNa, vibhUthi etc, he cannot
-  comprehend his own ignorance. This is the conclusion of the one who
-  attained unblemished knowledge/devotion from bhagavAn himself.
-- *aruLAyE* – As I have the prerequisite (not having anything in me),
-  what stops you from bestowing your mercy! As said in sthOthra rathnam
-  24 “*anuththamam pAthram idham dhayAyA:*” (You now have the best
-  recipient for your mercy).
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *ulagil thiriyum karuma gathiyAy* – The means which is practiced in this world. Is there any one other than you who can bestow the results?
+- *ulagamAy* – Are the practitioners independent? \[They are controlled by you too\] “*ulagam enbadhu uyarndhOr mAdu*” (the term world implies the learned elders residing in the world); this can also mean all residents of the world.
+- *ulagukkE Or uyirum AnAy* – Just as a body is considered as the possession of an AthmA, oh one who is the singular soul of all objects! yajur AraNyakam 3-11-21 “*antha:pravishtaSSAstha janAnAm sarvAthmA*” (emperumAn pervades all *janas* (those who are born) and controls them). One who bestows the result himself remains the doer, the action and the instruments. When both (karma and karthA) are at your disposal, how can we survive without you?
+- *puRa aNdaththu* – As said in “*aNdAthbahi:*” (outside the oval shaped universe).
+- *alagil podhindha thisai paththAya aruvEyO* – Oh one who is the controller for the countless AthmAs (mukthAthmAs) who pervade in all ten directions with their gyAnam just as emperumAn pervades everything with his true nature, who are without \[material\] form unlike entities with \[material\] form! Are the mukthas independent? \[No\] Would paramapadham have ten directions? Since AzhwAr is saying this from here, he is saying like that. Alternatively – when mukthas think about the leelA vibhUthi (samsAram), they will experience it as it is seen here.
+- *alagil polindha aRivilEnukku* – AzhwAr is saying that even if he can comprehend bhagavAn’s svarUpa, rUpa, guNa, vibhUthi etc, he cannot comprehend his own ignorance. This is the conclusion of the one who attained unblemished knowledge/devotion from bhagavAn himself.
+- *aruLAyE* – As I have the prerequisite (not having anything in me), what stops you from bestowing your mercy! As said in sthOthra rathnam 24 “*anuththamam pAthram idham dhayAyA:*” (You now have the best recipient for your mercy).
 </details>
 </details>
 </details>

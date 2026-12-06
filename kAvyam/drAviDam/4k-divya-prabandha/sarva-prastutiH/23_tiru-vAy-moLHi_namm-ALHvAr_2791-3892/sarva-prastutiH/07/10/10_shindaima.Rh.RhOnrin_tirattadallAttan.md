@@ -190,24 +190,23 @@ This song provides the reply to the question supposed to have been put to him as
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the tenth pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “As one remains with thiruvARanviLai as the goal, there is nothing unknown”.
+In the tenth pAsuram, AzhwAr says “As one remains with thiruvARanviLai as the goal, there is nothing unknown”.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-Subsequently, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) says “After emperumAn knows that my heart is focussed on his presence in thiruvARanviLai, he himself will know that my heart will not seek anything else”.
+Subsequently, AzhwAr says “After emperumAn knows that my heart is focussed on his presence in thiruvARanviLai, he himself will know that my heart will not seek anything else”.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
 In tenth pAsuram, when asked “You consider thiruvARanviLai as the goal; what if emperumAn gives your thirunAdu (paramapadham)?” AzhwAr says “he is sarvagya (omniscient); will he not know \[my heart\]?”
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
 Tenth pAsuram. Some explain this as – when asked “Are you just saying this? What if your heart really desires for paramapadham?” AzhwAr explains “You should ask this question to sarvESvaran who is at the origin of my thoughts”. Alternatively, piLLAn explains – when asked “You are considering thiruvARanviLai to be the goal; but isn’t ISvaran independent? What if he grants you paramapadham?” AzhwAr says “Isn’t he omniscient? Will he not know? Does he not grant purushArtham? He would only grant that which is desired by purusha \[soul\].
 </details>
 
@@ -247,52 +246,29 @@ The purest emperumAn is residing in thiruvARanviLai to be worshipped by and to b
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *sindhai maRRu onRin thiRaththadhu allAth thanmai dhEva pirAn aRiyum*
-  – sarvESvaran knows that my heart will not even think about
-  paramapadham. thanmai – nature. maRRu indicates that even reciting the
-  name “paramapadham” is undesirable.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *sindhai maRRu onRin thiRaththadhu allAth thanmai dhEva pirAn aRiyum* – sarvESvaran knows that my heart will not even think about paramapadham. thanmai – nature. maRRu indicates that even reciting the name “paramapadham” is undesirable.
 
 When asked “While we are asking you, why are you bringing sarvESvaran as witness?” AzhwAr says,
 
-- *sindhaiyinAl …* – While emperumAn thinks first, which is followed by
-  AthmA’s thought, is there anything which emperumAn does not know? Is
-  he not said in [thirumAlai
-  34](https://divyaprabandham.koyil.org/index.php/2016/11/thirumalai-34/)
-  “*uLLuvAr uLLiRRU ellAm udan irundhu aRidhi*” (being together with
-  everyone, the thoughts of those who are thinking, are known to you)?
-  AthmA can think only if emperumAn thinks first! Whatever is done by
-  heart, there is nothing mischievous, which is unknown to him.
-- *sindhaiyinAl …* – Just as nithyasUris, this is the abode where
-  mumukshus (liberation seekers) also come and take shelter. The abode
-  where the SrIvaishNavas who are known as bhUsuras (worshippable
-  personalities in this world) gather in group and serve through their
-  mind, speech and body.
-- *sindhai magizh thiruvARanviLai* – The divine abode which will turn
-  anyone entering there to be come perfectly blissful. It appears to be
-  the “*prApya bhUmi*” (ultimate destination). It can be enquired from
-  sarvESvaran who has arrived and is residing in thiruvARanviLai.
+- *sindhaiyinAl …* – While emperumAn thinks first, which is followed by AthmA’s thought, is there anything which emperumAn does not know? Is he not said in thirumAlai 34 “*uLLuvAr uLLiRRU ellAm udan irundhu aRidhi*” (being together with everyone, the thoughts of those who are thinking, are known to you)? AthmA can think only if emperumAn thinks first! Whatever is done by heart, there is nothing mischievous, which is unknown to him.
+- *sindhaiyinAl …* – Just as nithyasUris, this is the abode where mumukshus (liberation seekers) also come and take shelter. The abode where the SrIvaishNavas who are known as bhUsuras (worshippable personalities in this world) gather in group and serve through their mind, speech and body.
+- *sindhai magizh thiruvARanviLai* – The divine abode which will turn anyone entering there to be come perfectly blissful. It appears to be the “*prApya bhUmi*” (ultimate destination). It can be enquired from sarvESvaran who has arrived and is residing in thiruvARanviLai.
 
 When asked “since when do you have this clarity?” AzhwAr says,
 
-- *thIrththanukku aRRa pin* – Since the day when emperumAn manifested
-  his great enjoyability, eliminated my attachment towards all other
-  aspects and made me exist exclusively for him; from the day he
-  uplifted me; \[before that special mercy of emperumAn fell upon me\]
-  since time immemorial, I was suffering in this material realm.
+- *thIrththanukku aRRa pin* – Since the day when emperumAn manifested his great enjoyability, eliminated my attachment towards all other aspects and made me exist exclusively for him; from the day he uplifted me; \[before that special mercy of emperumAn fell upon me\] since time immemorial, I was suffering in this material realm.
 </details>
 </details>
 </details>

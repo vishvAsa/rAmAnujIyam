@@ -179,25 +179,24 @@ Many indeed are the wonders performed by the Lord. As Vāmana, the Midget, He we
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the first pAsuram, [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) mediates upon [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) having variegated causes and effects as his wealth, and asks emperumAn “how is this!” in amazement.
+In the first pAsuram, AzhwAr mediates upon emperumAn having variegated causes and effects as his wealth, and asks emperumAn “how is this!” in amazement.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+See nanjIyar‘s introduction.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -223,71 +222,34 @@ niyAyangaL – are under \[what\] principles?
 
 <details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
 
-Oh one who has naturally amazing abilities! Oh vAmana! Oh destroyer of madhu! You should kindly explain the way you have your variegated wealth; under what principles, are you remaining in this manner with the five great elements which are the cause for the spherical universe, mother, Father, children et al and all entities which are connected to them, as your form and being the one with a distinguished form as well? [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is mercifully saying “since the causal entities are themselves present as effectual entities, bhagavAn who is the antharyAmi of everyone/everything, without being contaminated with the faults of those entities, should himself mercifully explain these confidential principles of vEdhAntham”.
+Oh one who has naturally amazing abilities! Oh vAmana! Oh destroyer of madhu! You should kindly explain the way you have your variegated wealth; under what principles, are you remaining in this manner with the five great elements which are the cause for the spherical universe, mother, Father, children et al and all entities which are connected to them, as your form and being the one with a distinguished form as well? AzhwAr is mercifully saying “since the causal entities are themselves present as effectual entities, bhagavAn who is the antharyAmi of everyone/everything, without being contaminated with the faults of those entities, should himself mercifully explain these confidential principles of vEdhAntham”.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
 - *mAyA* – This one word is the essence of this decad.
-- *vAmananE* – The meaning of the word mAyA is well manifested here.
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) is saying
-  “born on one day, grew up on the same day, went to mahAbali and stood
-  in front of him, mercifully spoke so convincingly that he will follow
-  every word of it, showed small feet and measured the world with huge
-  feet, and oh vAmana who thought about all of these ahead!”
-- *madhusUdhA* – Just as vAmanAvathAram is for amazing acts,
-  madhusUdhanAvathAram is for eliminating hurdles.
-- *madhusUdhA nI aruLAy* – Just as you killed madhu, you should
-  mercifully eliminate my doubts as well.
-- *thIyAy …* – The variegatedness which is seen in the effect, will be
-  seen in cause as well. That is, each one is distinct in nature. In
-  this manner,
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/) is
-  the controller of the five great elements.
-- *thAyAy …* – Even the effectual entities, what is done by mother is
-  not done by father; the help done by father is not done by the sons;
-  the help done by the sons is not done by the relatives; in this
-  manner, being all types of relatives.
-- *muRRumAy* – Oh controller of all those related entities in the form
-  of chEthanas (sentient beings) and achEthanas (insentient objects) who
-  are not mentioned here!
-- *nIyAy* – His distinguished form is unlike \[much more glorious than\]
-  the universal form.
-  [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/) acquired
-  great knowledge that
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  presence in paramapadham being enjoyed by the nithyasUris and his
-  having universal form, are equally enjoyable.
-- *nI ninRavARu* – The manner in which you remained with these
-  variegated forms.
-- *ivai enna niyAyangaLE* – How amazing these forms are! Though in the
-  beginning itself AzhwAr has enjoyed
-  [emperumAn](http://acharyas.koyil.org/index.php/sriman-narayanan/)‘s
-  wealth, he is enjoying emperumAn’s wealth as if he has never
-  experienced them, just as while experiencing emperumAn’s qualities is
-  ever fresh as mentioned in [thiruvAimozhi
-  2.5.4](https://divyaprabandham.koyil.org/index.php/2016/03/thiruvaimozhi-2-5-4-epporulum-thanay/)
-  “*appozhudhaikku appozhudhu en ArAvamudhamE*” (every moment, emperumAn
-  is like infinitely relishable nectar).
-- *ivai enna niyAyangaLE nI aruLAy* – You should kindly explain this.
-  Just as you cleared the doubt of arjuna as said in [SrI bhagavath
-  gIthA 6.39](http://githa.koyil.org/index.php/6-39/) “*thvadhanya:
-  samSayasyAsya chEththA na hyupapadhyathE*” (none other than you are
-  qualified to clear this doubt), you should clear my doubt as well.
+- *vAmananE* – The meaning of the word mAyA is well manifested here. AzhwAr is saying “born on one day, grew up on the same day, went to mahAbali and stood in front of him, mercifully spoke so convincingly that he will follow every word of it, showed small feet and measured the world with huge feet, and oh vAmana who thought about all of these ahead!”
+- *madhusUdhA* – Just as vAmanAvathAram is for amazing acts, madhusUdhanAvathAram is for eliminating hurdles.
+- *madhusUdhA nI aruLAy* – Just as you killed madhu, you should mercifully eliminate my doubts as well.
+- *thIyAy …* – The variegatedness which is seen in the effect, will be seen in cause as well. That is, each one is distinct in nature. In this manner, emperumAn is the controller of the five great elements.
+- *thAyAy …* – Even the effectual entities, what is done by mother is not done by father; the help done by father is not done by the sons; the help done by the sons is not done by the relatives; in this manner, being all types of relatives.
+- *muRRumAy* – Oh controller of all those related entities in the form of chEthanas (sentient beings) and achEthanas (insentient objects) who are not mentioned here!
+- *nIyAy* – His distinguished form is unlike \[much more glorious than\] the universal form. AzhwAr acquired great knowledge that emperumAn‘s presence in paramapadham being enjoyed by the nithyasUris and his having universal form, are equally enjoyable.
+- *nI ninRavARu* – The manner in which you remained with these variegated forms.
+- *ivai enna niyAyangaLE* – How amazing these forms are! Though in the beginning itself AzhwAr has enjoyed emperumAn‘s wealth, he is enjoying emperumAn’s wealth as if he has never experienced them, just as while experiencing emperumAn’s qualities is ever fresh as mentioned in thiruvAimozhi 2.5.4 “*appozhudhaikku appozhudhu en ArAvamudhamE*” (every moment, emperumAn is like infinitely relishable nectar).
+- *ivai enna niyAyangaLE nI aruLAy* – You should kindly explain this. Just as you cleared the doubt of arjuna as said in SrI bhagavath gIthA 6.39 “*thvadhanya: samSayasyAsya chEththA na hyupapadhyathE*” (none other than you are qualified to clear this doubt), you should clear my doubt as well.
 </details>
 </details>
 </details>

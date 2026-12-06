@@ -168,25 +168,24 @@ The aggregate charm of the various limbs of the Lord, detailed in the seven prec
 
 <details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s introduction**
+**Highlights from thirukkurukaippirAn piLLAn‘s introduction**
 
 No specific introduction.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction**
+**Highlights from nanjIyar‘s introduction**
 
-In the eighth pAsuram, [parAnguSa nAyaki](http://acharyas.koyil.org/index.php/nammazhwar/) explains how the beauty of his face starting with his divine eyes along with all the previously explained limbs, is tormenting her.
+In the eighth pAsuram, parAnguSa nAyaki explains how the beauty of his face starting with his divine eyes along with all the previously explained limbs, is tormenting her.
 
-**Highlights from [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s introduction**
+**Highlights from vAdhi kEsari azhagiya maNavALa jIyar‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s introduction**
+**Highlights from periyavAchchAn piLLai‘s introduction**
 
-See [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s introduction.
+See nanjIyar‘s introduction.
 
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s introduction as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-Eighth pAsuram. “Thinking ‘We cannot leave everything to the forehead’, all the previously explained limbs are tormenting me together” says [AzhwAr](http://acharyas.koyil.org/index.php/nammazhwar/). When the enemies arrive, as one would gather all the scattered armies and push forward at the enemies, AzhwAr is explaining how all the limbs which individually tormented are now coming together to torment him.
+**Highlights from nampiLLai‘s introduction as documented by vadakkuth thiruvIdhip piLLai**
+Eighth pAsuram. “Thinking ‘We cannot leave everything to the forehead’, all the previously explained limbs are tormenting me together” says AzhwAr. When the enemies arrive, as one would gather all the scattered armies and push forward at the enemies, AzhwAr is explaining how all the limbs which individually tormented are now coming together to torment him.
 </details>
 
 <details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
@@ -231,50 +230,28 @@ Is it a complete jyOthirmaNdalam with lotus flowers, creeper, coral, bow, cool p
 
 <details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
 
-**Highlights from [thirukkurukaippirAn piLLAn](http://acharyas.koyil.org/index.php/pillan/)‘s vyAkyAnam**
+**Highlights from thirukkurukaippirAn piLLAn‘s vyAkyAnam**
 
-See [vAdhi kEsari azhagiya maNavALa jIyar](http://acharyas.koyil.org/index.php/vadhi-kesari-azhagiya-manavala-jiyar/)‘s translation.
+See vAdhi kEsari azhagiya maNavALa jIyar‘s translation.
 
-**Highlights from [nanjIyar](http://acharyas.koyil.org/index.php/nanjiyar/)‘s vyAkyAnam  **
+**Highlights from nanjIyar‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
+**Highlights from periyavAchchAn piLLai‘s vyAkyAnam**
 
-**Highlights from [periyavAchchAn piLLai](http://acharyas.koyil.org/index.php/periyavachchan-pillai/)‘s vyAkyAnam**
+See nampiLLai‘s vyAkyAnam.
 
-See [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam.
-
-**Highlights from [nampiLLai](http://acharyas.koyil.org/index.php/nampillai/)‘s vyAkyAnam as documented by [vadakkuth thiruvIdhip piLLai](http://acharyas.koyil.org/index.php/vadakku-thiruvidhi-pillai/)  **
-
-- *kOL izhaith thAmaraiyum* – Though the species of all lotus is the
-  same, there are different internal varieties such as poRkAl thAmarai,
-  nURkAl thAmarai etc; here it is talking about nURkAl thAmarai (izhai –
-  nUl – string/thread); alternatively, saying “lotus which is focussed
-  on stealing”; another explanation – lotus which is having its beauty
-  itself as an ornament; another explanation – lotus which is having its
-  radiance as an ornament. Divine eyes.
+**Highlights from nampiLLai‘s vyAkyAnam as documented by vadakkuth thiruvIdhip piLLai**
+- *kOL izhaith thAmaraiyum* – Though the species of all lotus is the same, there are different internal varieties such as poRkAl thAmarai, nURkAl thAmarai etc; here it is talking about nURkAl thAmarai (izhai – nUl – string/thread); alternatively, saying “lotus which is focussed on stealing”; another explanation – lotus which is having its beauty itself as an ornament; another explanation – lotus which is having its radiance as an ornament. Divine eyes.
 - *kodiyum* – divine nose.
 - *pavaLamum* – divine lips.
 - *villum* – divine eyebrows.
-- *kOL izhaith thaN muththamum* – The cool divine teeth which are having
-  their radiance as an ornament. Alternative explanation – The cool
-  divine teeth which appear like pearls strung on a thread.
+- *kOL izhaith thaN muththamum* – The cool divine teeth which are having their radiance as an ornament. Alternative explanation – The cool divine teeth which appear like pearls strung on a thread.
 - *thaLirum* – divine ears.
-- *kuLir vAn piRaiyum* – divine forehead. The eyes, the one who said “I
-  am the strong nose”, the one \[lips\] who spoke about the mouth, the
-  eyebrows which bent saying “did the lips become great?”, the one
-  remained at the forefront \[teeth/smile\], the ears which stood up on
-  hearing the name, the forehead which thought itself as the leader of
-  all, together tormented.
-- *kOL izhaiyA …* – Is it a jyOthirmaNdalam which is having many
-  ornaments? Allegorical. Alternative explanation – Is it a
-  jyOthirmaNdalam which is having its own beauty as an ornament?
-- *kaNNan kOL izhai …* – Having krishNa’s beauty itself as an ornament
-  and having radiant face, as the reason.
-- *kodiyEn uyir koLginRadhE* – It is so tragic that I have performed sin
-  to make me lose my life when I should get it \[by seeing his beauty\].
-  The radiant sphere of light which is decorated, is stealing the life
-  out of me who is having the sin which makes me perish while I should
-  be living.
+- *kuLir vAn piRaiyum* – divine forehead. The eyes, the one who said “I am the strong nose”, the one \[lips\] who spoke about the mouth, the eyebrows which bent saying “did the lips become great?”, the one remained at the forefront \[teeth/smile\], the ears which stood up on hearing the name, the forehead which thought itself as the leader of all, together tormented.
+- *kOL izhaiyA …* – Is it a jyOthirmaNdalam which is having many ornaments? Allegorical. Alternative explanation – Is it a jyOthirmaNdalam which is having its own beauty as an ornament?
+- *kaNNan kOL izhai …* – Having krishNa’s beauty itself as an ornament and having radiant face, as the reason.
+- *kodiyEn uyir koLginRadhE* – It is so tragic that I have performed sin to make me lose my life when I should get it \[by seeing his beauty\]. The radiant sphere of light which is decorated, is stealing the life out of me who is having the sin which makes me perish while I should be living.
 </details>
 </details>
 </details>
