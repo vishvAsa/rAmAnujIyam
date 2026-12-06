@@ -30,7 +30,7 @@ Join him and become one with him:
 मनस्सु, मातु, कॆलस – ऎम्ब याव ई मूरन्नू कुरितु चॆन्नागि योचिसि अरितुकॊण्डु, नाशपडिसि, \(परमात्मन\) पूजॆ नमस्कारगळ अन्तरङ्गदल्लि अडगिहोगु. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 मनो-वाक्-काय-रूपेण
 पुराणोपायन-[[त्त्रयम्|त्रयम्]] ।
@@ -38,7 +38,7 @@ Join him and become one with him:
 तद् धीशे प्रवणं कुरु ॥ ८ ॥
 </details>
 
-<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं)</summary>
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
 मनो-वाक्-काय-[[रूकु|रूपं]] च सार्थकं करण-त्रयम् ।  
 [[मत्सा त्वं भव सिद्धि सर्वॆश्वरे भव|मत्वा त्वं भव निस्सङ्गस् सतस् सर्वेश्वरे भव]] ॥
@@ -142,7 +142,7 @@ With true awareness that the triple faculties of mental apprehension, speech and
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.2:8. The surrender to the Lord Śrīman Nārāyaṇa to get union with Him**
 
@@ -211,7 +211,7 @@ If all are attached with the wealth of the Lord, then, ‘is there ‘differenti
 </details>
 </details>
 
-<details><summary>कल्कि-नरसिंहः (क)</summary>
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
 [[P22]]
 

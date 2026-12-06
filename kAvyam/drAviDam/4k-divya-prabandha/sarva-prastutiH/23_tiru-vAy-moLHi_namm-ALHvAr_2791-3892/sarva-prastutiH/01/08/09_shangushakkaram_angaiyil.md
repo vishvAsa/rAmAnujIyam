@@ -29,7 +29,7 @@ in his beautiful hands:
 ऎल्लॆडॆयल्लियू ताने आगिरुववनु नम्म रक्षकनाद नम्म स्वामिये\! अवनु तन्न सुन्दरवाद कैगळल्लि शङ्ख चक्रगळन्नु धरिसिद्दानॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सौन्दर्य-युक्तयो[[|र्]] बिभ्रत्
 शङ्खं चक्रं च हस्तयोः ।
@@ -37,7 +37,7 @@ in his beautiful hands:
 भूत्वास्त्य् अस्माकम् ईश्वरः ॥ ९ ॥
 </details>
 
-<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं)</summary>
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
 [[शब्दचक्रधरो|शङ्ख-चक्र-धरो]] भाति [[रम्य भुजयुगे|रम्ये भुज-युगे]] स्वयम् ।  
 मम प्रभुर् असौ [[दीप्रर्वतो ७स्यवतारतः|दीप्रस् सर्वतो ऽप्य् अवतारतः]] ॥
@@ -135,7 +135,7 @@ No matter where and in what form He descends.
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.8:9. The Lord Śrīman Nārāyaṇa manifests with the distinct symbols**
 
@@ -207,7 +207,7 @@ Nammāḻvār in this stanza says, ‘when the Lord Śrīman Nārāyaṇa takes 
 </details>
 </details>
 
-<details><summary>कल्कि-नरसिंहः (क)</summary>
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
 [[प्र!|प्र॥]] ऎष्टु म् - ऎल्ला प्रदेशगळल्लि, र्ता आय-अवतारद्वारा ताने प्रकाशिसिद, नळ-नम्म, नादने-स्वामिये, अम्-रम्यवाद, कैयिल् - हस्तगळल्लि, शब्द शक्करम् - शङ्खचक्रगळन्नु, कॊण्णा धरिसिदनु.
 

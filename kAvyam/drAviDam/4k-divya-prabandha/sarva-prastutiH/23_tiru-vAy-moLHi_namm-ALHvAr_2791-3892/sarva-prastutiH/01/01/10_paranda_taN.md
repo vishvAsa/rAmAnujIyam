@@ -35,7 +35,7 @@ and he swallowed all of them and spat them out:
 हरडिकॊण्डिरुव तम्पाद कडलिनल्लिरुव नीरिनल्लॆल्ला व्यापिसिकॊण्डु इद्दानॆ. विस्तारवाद ब्रह्माण्डवे इदु ऎम्बन्तॆ भूमियल्लियू आकाशदल्लियू कॊनॆये इल्लदन्तॆ. करगिहोगिरुव \(मरॆयागिरुव\) अत्यल्पवाद स्थळगळल्लॆल्ला, विशालवाद अवकाशदल्लि हॊळॆयुव वस्तुगळॆल्लॆल्ले मरॆयागि \(अडगिकॊण्डु\), ऎल्लॆल्लियू व्यापिसिद्दानॆ. इवुगळन्नॆल्ला नुङ्गि हाकिद तेजस्वरूपने \(स्थिरस्वरूपने\) अवनु\! 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 विस्तीर्णोदधि-शीतलाम्बु-कणिका-खण्डेष्व् अनल्पेष्व् इव
 व्याप्तः पूर्ण-तया सदास्ति भुवि दिव्य् अत्यल्प-देशेषु च ।
@@ -43,7 +43,7 @@ and he swallowed all of them and spat them out:
 स्त्य् अन्ते ऽदन् सु-दृढो ऽस्य चित्त ! भव-हार्य् एधस्व नत्वा पदम् ॥ १० ॥
 </details>
 
-<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं)</summary>
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
 सर्वत्रायत-शीत-वारिधि-[[क*ष्टावि|कणेष्व् आविश्य]] चाणुत्वतः  
 सर्वं चापि [[महा मण्णळमयं त्या क्रम भूम्या|महाण्ड-मण्डल-मयं त्वाक्रम्य भूम्ना]] स्वयम् ।  
@@ -151,7 +151,7 @@ The Lord pervades every little bit of the oceanic waters, cool and sprawling (an
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.1:10. The Lord Śrīman Nārāyaṇa exists in every objects of the universe**
 
@@ -236,7 +236,7 @@ Hereafter, the Commentator appropriately points out the presence of the Lord wit
 </details>
 </details>
 
-<details><summary>कल्कि-नरसिंहः (क)</summary>
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
 [[P16]]
 

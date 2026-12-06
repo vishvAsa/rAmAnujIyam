@@ -35,7 +35,7 @@ they will reach moksha:
 बॆळगुव आकाश, अग्नि, वायु, जल, भूमि – इवुगळल्लि श्रेष्ठवाद शब्द, सामर्थ्य, बल, तम्पु, शान्ति सहनॆगळागि इरुव ’पर’ वस्तुविन \(परमपुरुषन\) तिरुवडिगळन्नु कुरितु तिरुक्कूरुहूर् शठगोपन मातुगळु ऒप्पुवन्तॆ समनागिरुव ताळबद्धवाद \(लयबद्धवाद\) साविरपाशुरगळल्लि ई हत्तु पाशुरगळू कूड बिडुगडॆ माडतक्कवे.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[सौक्षम्योपेत|सौक्ष्म्योपेत]]-वियद्-धुताशन-मरुत्-तोय-क्षिति-व्याप्तिमत्-  
 श्रेष्ठत्वावह-शब्द-दाह-बलिता-शैत्य-क्षमा-रूपिणः ।  
@@ -43,7 +43,7 @@ they will reach moksha:
 **प्रोक्ते** पूर्ण-पदार्थ-लक्ष्म दशकं मोक्षः सहस्रे त्व् इदम् ॥ १
 </details>
 
-<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं)</summary>
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
 सूक्ष्माकाश-तलानलानिल-जलावन्यात्मकास् [[तद्दु णा|तद्-गुणाः]]  
 [[क्या फ्याश्यब्द सुतापशक्तिधरताशैत्यानि|श्लाघ्याश् शब्द-सुताप-शक्ति-धरता-शैत्यानि]] चाधारता ।  
@@ -319,7 +319,7 @@ The foregoing ten stanzas, out of the thousand, rich alike in sound and substanc
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.1:11. The aspirants obtain the spiritual benefits as that of Nammāḻvār**
 
@@ -459,7 +459,7 @@ As such, by realizing the greatness of Nammāḻvār’s utterances, the Saint M
 </details>
 </details>
 
-<details><summary>कल्कि-नरसिंहः (क)</summary>
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
 [[P17]]
 

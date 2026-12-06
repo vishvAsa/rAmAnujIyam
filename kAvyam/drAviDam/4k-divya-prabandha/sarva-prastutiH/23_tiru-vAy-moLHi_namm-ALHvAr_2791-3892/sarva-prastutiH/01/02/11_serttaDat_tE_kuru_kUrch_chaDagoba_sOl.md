@@ -25,7 +25,7 @@ composed a thousand pāsurams
 and these are ten wonderful pāsurams among those.  
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 समीप-स्थ-तटाक-श्री-  
 कुरुका-शठ-जित्-कृतौ ।  
@@ -33,7 +33,7 @@ and these are ten wonderful pāsurams among those.
 सहस्रे दशकं **पठ** ॥ २
 </details>
 
-<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं)</summary>
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
 [[रवॆ|रम्ये]] तटाक-भूयिष्ठे कुरुका-नगरे प्रभोः ।  
 [[कठ कोपस्य दिवोक्ति|शठकोपस्य दिव्योक्ति-]]  
@@ -163,7 +163,7 @@ _(संसारिणोप्यनुजिक्३रुक्षुरस
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.2:11. This decade is for the goodness and the well being of the ātma**
 
@@ -254,7 +254,7 @@ The Saint Maṇavāḷamāmuni through his Tiruvāymoḻi Nūṟṟantāti prais
 </details>
 </details>
 
-<details><summary>कल्कि-नरसिंहः (क)</summary>
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
 (११) शे‌र्डकरु कर्‌ चडकॆ र्पशोल्,  
 तीर' तॊडैयायिरत ओल्ल निप्प ॥

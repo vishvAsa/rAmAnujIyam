@@ -41,7 +41,7 @@ Worship his shining feet that take away all sorrows.
 दुःख सङ्कटगळन्नु तॊडॆदु हाकुवन्थ अवन प्रकाशिसुव तिरुवडिगळन्नु पूजिसुवुदक्कॆ ऎद्देळु. 
 </details>
 
-<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं)</summary>
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
 [[कुर्व कर्णाटभाषॆया|कुर्वे कर्णाट-भाषया]] ॥
 
@@ -687,7 +687,7 @@ My mind, lift yourself up to the dazzling, *distress-dispelling* feet of the One
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.1:1. The Lord Śrīman Nārāyaṇa possesses the auspicious qualities**
 
@@ -1034,7 +1034,7 @@ Finally, the crux of this verse is placed. Through it, it is authoritatively den
 </details>
 </details>
 
-<details><summary>कल्कि-नरसिंहः (क)</summary>
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
 [[प्रतिवादि भय ।|प्रतिवादि-भयङ्करः ।]]
 </details>

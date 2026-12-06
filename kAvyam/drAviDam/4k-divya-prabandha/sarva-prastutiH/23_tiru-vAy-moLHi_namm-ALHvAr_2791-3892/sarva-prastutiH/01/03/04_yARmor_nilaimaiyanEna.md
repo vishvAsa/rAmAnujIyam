@@ -35,7 +35,7 @@ No one knows who he is or what his nature is: Is he not a mystery!
 ऎन्थवनिगादरू नम्म स्वामियु इन्थाद्दे ऒन्दु गॊत्ताद स्थितियल्लिरतक्कवनु ऎन्दु अरियलु असाध्यनु, ऎन्थवनिगादरू नम्म स्वामियु ऒन्दु गॊत्ताद स्वभावदवनु ऎन्दु अरियलु साध्यनादवनु \(सुलभनु\), नम्म स्वामिगॆ ऒन्दु साविर हॆसरुगळु, हुट्टुगळन्तु अनेकवादवु, नम्म स्वामिगॆ एनॊन्दु हॆसरागलि, रूपवागलि इल्ल, अवु इल्लदॆ इल्ल – ऎम्बुदॆल्ल विवाद विषयवे \(परस्पर हॆणॆदुकॊण्डिरुव विषयवे\). 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 यैः [[कैश्चिद्भिर्|??]] एवं-विध इति गदितुं दुश्-शको ऽस्माकम् ईशः
 [[भक्तैनचैर्|भक्तैर् नीचैर्]] अपीत्थं-विध इति सु-शको ज्ञातुम् अस्माकम् ईशः ।
@@ -43,7 +43,7 @@ No one knows who he is or what his nature is: Is he not a mystery!
 नामैकं रूपम् एकं त्व् अपि न हि भवतीत्य् अस्ति चेत्य् अस्ति वादः ॥ ४ ॥
 </details>
 
-<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं)</summary>
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
 नाथो ऽयं मम नाम-रूप-शत-[[साहस्रावळीकृयं|साहस्रावळी-भृत् स्वयं]]  
 [[भाकस्सु विलक्षणति ऐदुर्नैवं|भात्य् एकस् सुविलक्षणस् त्व् इति विदुर् नैवं]] बुधा नास्तिकाः ।  
@@ -162,7 +162,7 @@ Our Sire, bearing a thousand (innumerable) names and (the) forms (appropriate th
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.3:4. The Lord Śrīman Nārāyaṇa’s avatāras shall be comprehensible**
 
@@ -254,7 +254,7 @@ Nammāḻvār glorified the Lord’s avatāra in the previous verse as, ‘who i
 </details>
 </details>
 
-<details><summary>कल्कि-नरसिंहः (क)</summary>
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
 (४) यारुमो निवॆनॆन मरिय वॆम्मॆगुर्मा,  
 ारवॆर् निम्मॆ यनॆन वळिय नॆट्टिरुमातॆ,  

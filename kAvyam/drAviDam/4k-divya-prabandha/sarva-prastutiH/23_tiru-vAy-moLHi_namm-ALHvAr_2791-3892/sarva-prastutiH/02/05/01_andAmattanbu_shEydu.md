@@ -35,7 +35,7 @@ His divine body is like pure gold.
 He came here and entered my heart and gave his love to me.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 दिव्ये धाम्नि [[व|च]] मच्-छरीर-सुषिरे प्रीत्या स्थितस्य प्रभोर्
 दाम्नात्युज्ज्वल-धाम रम्य-मकुटः शङ्खश् च चक्रं तथा ।

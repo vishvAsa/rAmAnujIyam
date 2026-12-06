@@ -29,7 +29,7 @@ my father who measured the world with his feet:
 सर्वलोकनाथनागि, ऎल्ला लोकगळन्नू अळॆदुकॊळ्ळुवन्थ पादगळन्नुळ्ळवनागि, कडलिन हागॆ घोषिसुव वेदगळिन्द तिळियतक्कवनागिरुव सहजसद्गुणगळन्नुळ्ळवने. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 लोक-विक्रान्त-पादो [[sस्मत्|ऽस्मत्]]-
 स्वामी शेषी समुद्र-वत् ।
@@ -37,7 +37,7 @@ my father who measured the world with his feet:
 महार्जव-गुणाश्रयः ॥ १० ॥
 </details>
 
-<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं)</summary>
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
 [[ईश्वरस्सर्वलोकांश|ईश्वरस् सर्व-लोकांश् च]] पादेनाक्रम्य रक्षिता ।  
 सु-शीलो भाति [[मन्नाथ|मन्-नाथो]] वेद-सागर-कीर्तितः ॥
@@ -130,7 +130,7 @@ For the Vedas (vociferous like the ocean) to talk about.
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.8:10. The Veda gratefully glorifies the Lord Śrīman Nārāyaṇa**
 
@@ -199,7 +199,7 @@ There is another commentation for the statement, ‘my Lord, the master has the 
 </details>
 </details>
 
-<details><summary>कल्कि-नरसिंहः (क)</summary>
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
 [[प्र-|प्र॥]] नार्द-सर्वलोकनाथनाद, कालम्-समस्त प्रपञ्चवन्नू कॊळ्-अळॆदु आक्रमिसिद, पार्द-पादगळुळ्ळवनाद, ऎण्णॆ अर्म्मा - [[P90]] नन्न स्वामिये, ओदम् पोल्-समुद्रदन्तॆ, किळर्-[[उद्योषिसुव|उद्घोषिसुव]], वेद-वेदगळिन्द स्तोत्रमाडल्पट्ट, नीर्र-सौशील्यादि गुणगळुळ्ळवनु.
 

@@ -38,7 +38,7 @@ if the gods use only earthly things to worship you?
 मायात्मने \(आश्चर्यकारकने\), अनेकानेक देवतॆगळू महर्षिगळू कट्टिद हारवन्नू नीरन्नू गन्धवन्नू धूपवन्नू ऎत्तिकॊण्डु बन्दु नमस्करिसिदरॆ, योचनॆगॆ बरतक्क ऎल्ला वस्तुगळिगू कारणनागि, निन्न स्वरूपदल्लिये, विकारगॊळ्ळदन्तॆये मनस्सु माडुवन्थ सङ्कल्पज्ञानवुळ्ळ निन्न हिरिमॆयु मासुवुदिल्लवे? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 स्मृत्वा सन्न-मनस्-तनु-द्रुति-[[पुजो|जुषो]] [[ऽने के|ऽनेके]] ऽमरास् तापसा
 बद्ध-स्रग्-जल-गन्ध-चन्दन-लसद्-धूपार्पणैश् चेन् नताः ।
@@ -46,7 +46,7 @@ if the gods use only earthly things to worship you?
 किं ते चिन्तित-सृष्ट-सर्व-जगतो नो वैभवं सङ्कुचेत् ? ॥ २ ॥
 </details>
 
-<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं)</summary>
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
 देवास ते मुनयो ऽपि [[हन्न ! बहुवसर्वे|हन्त ! बहवस् सर्वे]] स्वयं चेतसा  
 [[स त्या त्वद्दु जसन्ततिं|स्मृत्वा त्वद्-गुण-सन्ततिं]] [[शिथिलिताङ्गा|शिथिलित-स्वाङ्गा]] द्रवी-भूय च ।  
@@ -170,7 +170,7 @@ Flowers, sandal paste, sacramental water and incense burn?
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.5:2. Nammāḻvār decided to associate with the Lord Śrīman Nārāyaṇa**
 
@@ -297,7 +297,7 @@ The Lord as prakāri remained with its originality without having any sorts of c
 </details>
 </details>
 
-<details><summary>कल्कि-नरसिंहः (क)</summary>
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
 [[P51]]
 

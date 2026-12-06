@@ -39,7 +39,7 @@ and I melt with devotion and long to reach you, saying,
 पापियाद नन्न पापगळन्नु तीरिसुव मद्दादवने \(औषधियादवने\), नित्यसूरिगळ ऒडॆयने, केशवा, गोवळर मनॆगळल्लि सेरि, अवर कुलक्के यजमाननादवने, अद्भुताश्चर्यकारकने, माधवा, कॊम्बॆगळिन्दलू हसुरॆलॆगळिन्दलू कूडिद एळु सालवृक्षगळन्नू ऒन्दे बाणदिन्द रन्ध्रमाडिदवने, श्रीधरा, नाशकारकने, अञ्जतक्क हॆसरिनवने, ऎन्दु पादसेवकनाद नानु सङ्कटपडुत्तिद्देनॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 पापिष्ठस्य ममाद्य [[हौषध|ह्य् औषध]] ! वियत्-सूरीशितः ! केशव !
 [[प्राप्तोको|प्राप्तौको]]-व्रज-वंश-मूल ! चरितैर् आश्चर्य ! हे माधव ! ।
@@ -47,7 +47,7 @@ and I melt with devotion and long to reach you, saying,
 नेकैवं-विध-नाम-चेष्टित-गुणेत्य् उक्त्वावसन्नो ऽस्म्य् अहम् ॥ ६ ॥
 </details>
 
-<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं)</summary>
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
 पापिष्ठस्य च [[पापशा विधये|पाप-शान्ति-विधये]] [[दिव्यषधाता७सि|दिव्यौषधात्मा ऽसि]] मे !  
 सूरीणाम् अपि सर्वतः [[परिभ्रढ|परिवृढः त्वं]] केशवो ऽसि प्रभो !  
@@ -178,7 +178,7 @@ And the relative names You are pleased to bear.
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.5:6. Since the Lord Śrīman Nārāyaṇa is delayed, Nammāḻvār suffered**
 
@@ -278,7 +278,7 @@ Oh! Śrīdhara, the husband of Śrī Lakṣmī you owned Vīralakṣmī, the wea
 </details>
 </details>
 
-<details><summary>कल्कि-नरसिंहः (क)</summary>
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
 [[P56]]
 

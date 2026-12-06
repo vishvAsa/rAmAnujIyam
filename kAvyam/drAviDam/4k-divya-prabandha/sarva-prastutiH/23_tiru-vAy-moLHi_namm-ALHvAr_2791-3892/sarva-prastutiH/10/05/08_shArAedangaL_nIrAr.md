@@ -31,7 +31,7 @@ No troubles will come to them.
 रम.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 जल-पूर्णाभ्र-वर्णस्य
 ये नामानि पठन्ति ये ।

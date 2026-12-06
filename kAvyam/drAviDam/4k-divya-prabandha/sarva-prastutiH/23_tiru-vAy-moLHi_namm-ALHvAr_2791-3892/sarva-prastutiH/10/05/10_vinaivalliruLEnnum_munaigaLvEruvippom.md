@@ -31,7 +31,7 @@ will give you no trouble and disappear.
 प्रीतियिन्द ध्यानमाडि.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 भिया कर्मोद्बलाज्ञानम्
 एवं सङ्घाः पलायिताः ।

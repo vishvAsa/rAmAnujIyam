@@ -33,7 +33,7 @@ and all the seven worlds flourishing with groves feel joy.
 य वस्त्रभूषणगळन्नु धरिसिदम.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 व्याप्ताभ्रालङ्कृति-जलधरास् तूर्य-घोषान् अघुष्यन्
 अब्धिर् वीची-कर-निकरम् उद्धृत्य निम्नो ननर्त ।

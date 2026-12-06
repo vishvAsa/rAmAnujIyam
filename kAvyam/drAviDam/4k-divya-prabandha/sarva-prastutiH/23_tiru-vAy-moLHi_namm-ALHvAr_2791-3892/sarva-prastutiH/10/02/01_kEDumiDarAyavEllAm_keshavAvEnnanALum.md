@@ -34,7 +34,7 @@ and let us praise Māyan, our god who likes to rest on the snake bed.
 होगोण प्रवेशिसोण.
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 \* नश्येन् नः प्रतिकूलम् अत्र निखिलं श्री-केशवेत्य् उक्तितः
 नित्यं भीषण-कर्म-कृद्-यम-भटा अप्य् [[अत्क|??]]-यानाक्षमाः ।

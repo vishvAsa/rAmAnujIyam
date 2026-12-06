@@ -30,7 +30,7 @@ There is nothing equal or higher than he in life:
 नीवु, निम्मदु ऎम्ब इवुगळन्नु बेरु सहितवागि नाशपडिसि. इवुगळन्नु आत्मनॊडनॆ जॊतॆमाडि, अदक्कॆ समनाद पूर्णवादद्दु इल्ल. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 त्वङ्कार-वकाराव् इति
 एताव् आमूलतो रिपू ।
@@ -38,7 +38,7 @@ There is nothing equal or higher than he in life:
 तत्-समा न ह्य् आत्म-पूर्णता ॥ ३ ॥
 </details>
 
-<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं)</summary>
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
 अहं ममेति सर्वं च [[प्रहव|प्रहृत्यैव]] समूलकम् ।  
 भजध्वं स्वामिनं विष्णुं ! नात्मनः पूर्तिर् [[ईदृती|ईदृशी]] ॥
@@ -155,7 +155,7 @@ Cutting out, root and branch, all sense of ‘You’ and ‘Yours’ join the Lo
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.2:3. The means to eliminate the karmas**
 
@@ -244,7 +244,7 @@ After this explanation, the Commentator criticizes about the elimination of egoi
 </details>
 </details>
 
-<details><summary>कल्कि-नरसिंहः (क)</summary>
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
 (३) नीर्‌नुमद मै-ने‌मुदल् मातु, इन्य,  
 सेर्रि, उयिर्क्कद नेर निष्टॆयिल्ले ॥

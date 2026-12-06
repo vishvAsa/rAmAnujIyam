@@ -33,7 +33,7 @@ He has both natures, “he is and he is not,” and he is omnipresent:
 इद्दानॆ ऎन्दरॆ इद्दानॆ. अवन रूप ई \(ऎल्ल\) स्थूलरूपगळु. इल्ल ऎन्दरॆ, अवन रूप ई\(ऎल्ल\) सूक्ष्मरूपगळु \(अरूपगळु\). इद्दानॆ ऎन्दू इल्ल ऎन्दू ई ऎरडु गुणगळन्नू ऎरडु ऒप्पुव रीतिगळल्लि इद्दानॆ. कॊनॆये इल्लदवनागिद्दानॆ. ऎल्लॆल्लियू व्यापिसिये \(हरडिकॊण्डे\) इद्दानॆ. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 ईशो ऽस्तीति यदि स्थितो ऽस्य चिद्-अचि[[द्र|द्रू]]पाणि रूपं न चे-
 द् [[अस्तशो|अस्तस् सो]] ऽयम् अरूपवन्ति चिद्-अचिज्-जालानि सूक्ष्मं वपुः ।
@@ -41,7 +41,7 @@ He has both natures, “he is and he is not,” and he is omnipresent:
 कारेण द्वि-विधो ऽखिलस्य सततं व्याप्यास्ति सर्वेश्वरः ॥ ९ ॥
 </details>
 
-<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं)</summary>
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
 [[आव वद्यदि|अस्तीत्य् एव वदेद् यदि]] स्वयम् अयं नास्तीति [[चौदस्य|चेद् अप्य् अहो]] !  
 भाति श्री-पतिर् अस्य रूपम् अखिलं विश्वात्मकं रूप-धृत् ।  
@@ -164,7 +164,7 @@ Be it said (as *the theists say*), “He is,” or (as the *atheists say*) “He
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.1:9. The refutation of the doctrines of the Sarva Sūnyavādins**
 
@@ -265,7 +265,7 @@ In this place, before refuting Sarva Sūnyavādins, at the first, it is necessar
 </details>
 </details>
 
-<details><summary>कल्कि-नरसिंहः (क)</summary>
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
 [[P15]]
 

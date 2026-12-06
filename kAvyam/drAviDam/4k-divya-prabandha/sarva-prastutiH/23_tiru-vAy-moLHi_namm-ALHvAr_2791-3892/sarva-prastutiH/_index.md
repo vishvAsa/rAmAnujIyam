@@ -9,7 +9,7 @@ Known source gaps (omitted, not errors): 5 phala verses absent from Garani sourc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रस्तावना)</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्बलहरी (प्रस्तावना) (यान्त्रिक-पाठः)</summary>
 
 ॥ श्रीमते लक्ष्मी-हय-वदन-पर-ब्रह्मणे नमः ॥  
 ॥ श्रीमते वकुल-भूषण-महा-गुरवे नमः ॥  

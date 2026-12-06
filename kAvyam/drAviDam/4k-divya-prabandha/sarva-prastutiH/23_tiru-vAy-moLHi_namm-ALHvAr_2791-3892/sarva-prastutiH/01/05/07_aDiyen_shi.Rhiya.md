@@ -38,7 +38,7 @@ Is there anything I could do more than worshiping him?
 पादसेवकनाद नानु अत्यल्पज्ञानवुळ्ळवनु. ऎन्थ ज्ञानिगादरू तिळियुवुदक्कॆ असाध्यवागिरुववनन्नु, परिमळ तुम्बिद सॊबगिन तम्पाद तुलसिय हारवन्नु धरिसिदवनाद कृष्णनन्नु, पापगळु तुम्बिद देहद भक्तर \(पादसेवकर\), बन्धनवन्नु तीरिसतक्क सर्वेश्वरनन्नु, पादसेवकनाद नानु काणबेकॆन्दु कॊनॆ मॊदलिल्लदन्तॆ ऒन्दे समनागि ऒदरुत्तिद्देनॆ. इदक्किन्तलू हॆच्चिनदाद ऒन्दु अविवेकवुण्टे? 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 अल्प-ज्ञान-युतो ऽहम् उज्ज्वल-धियां ज्ञातुं तथा दुश्-शकं
 कृष्णं दिव्य-सु-गन्धि-शीत-तुलसी-माला-सरालङ्कृतम् ।
@@ -46,7 +46,7 @@ Is there anything I could do more than worshiping him?
 क्रोशामीह [[दिदृक्षरस्ति|दिदृक्षुर् अस्ति]] किम् इतो ऽप्य् अज्ञानम् अन्यत् परम् ॥ ७ ॥
 </details>
 
-<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं)</summary>
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
 [[अल्प ज्यो७ हि|अल्प-ज्ञो ऽस्मि हि]] दास एष महतां तं [[ज्ञानां|ज्ञानिनां]] दुर्लभं  
 श्री-कृष्णं तुलसी-स्रगञ्चितम् अपि श्रीशं भवार्तिच्-छिदम् ।  
@@ -169,7 +169,7 @@ Their bondage dense; is there anything more indiscreet?
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.5:7. To add glories to the Lord Śrīman Nārāyaṇa, Nammāḻvār leaves**
 
@@ -272,7 +272,7 @@ Nammāḻvār, in the previous stanza observed, ‘I, the servant, become deplet
 </details>
 </details>
 
-<details><summary>कल्कि-नरसिंहः (क)</summary>
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
 [[P57]]
 

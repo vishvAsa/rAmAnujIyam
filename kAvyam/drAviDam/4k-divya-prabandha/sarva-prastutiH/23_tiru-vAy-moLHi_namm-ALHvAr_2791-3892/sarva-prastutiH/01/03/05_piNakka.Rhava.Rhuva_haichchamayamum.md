@@ -37,7 +37,7 @@ the desires of your senses will go away:
 विरोधगळिन्द तुम्बिरुव अपरूपरीतिय आरु मतगळन्नू अवुगळ मार्गगळन्नू परिशीलिसि हेळिद लॆक्कविल्लदष्टु कल्याणगुणगळुळ्ळवनू, अन्तविल्लदवनू, आदियू आद, दिव्यसुन्दरनाद भगवन्तनल्लि नमस्कारदॊडनॆ कूडिद भक्तिमार्गद दारियल्लिद्दुकॊण्डु, इतर मार्गगळन्नु बिट्टुकॊट्टु, बन्धनवन्नु कडिदुहाकलु अवन \(स्वामिय\) ज्ञानवन्नुण्टुमाडिकॊण्डु अरितवरागि, सॊरगदॆ इरि. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 षोढा प्रख्यात-तत्-तत्-समय-कलह-संशान्तये वेद-[[मार्ग|मार्गं]]
 ज्ञात्वा [[वक्तु|वक्तुं]] विमृश्यानवधिक-सु-गुणाब्धेर् अनन्तस्य तस्य ।
@@ -45,7 +45,7 @@ the desires of your senses will go away:
 जित्वा तद्-गीतया तं करणम् इति विदन् शोषयामूल-सङ्गम् ॥ ५ ॥
 </details>
 
-<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं)</summary>
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
 एवं [[षट्टमय्य|षट्-समयैश् च]] वाद-[[सरणिर्नदिति|सरणिर् नश्येद् इति]] श्रीधरो  
 [[वेदानार्थसुधारसं|वेदान्तार्थ-सुधा-रसं]] हि [[भगर्वा|भगवान्]] कल्याण-शीलो ऽब्रवीत् ।  
@@ -167,7 +167,7 @@ The eternal Lord, the lovely Primate possessing the Six principal attributes of 
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.3:5. Through the bhakti mārga, one can obtain the Lord Śrīman Nārāyaṇa**
 
@@ -280,7 +280,7 @@ For all the people, the knowledge may be incurred with demerits because of the b
 </details>
 </details>
 
-<details><summary>कल्कि-नरसिंहः (क)</summary>
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
 (५) पिणक्क वुवक्कॆ क्षमॆ.यम नॆडॆयुळ्ळियुरै,  
 कणक्करु नलननन्द मिलादियमृ गर्व,  

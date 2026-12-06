@@ -31,7 +31,7 @@ they will become his matchless devotees.
 कडलिन हागॆ बण्णवुळ्ळवनन्नु कुरितु, भक्तिसम्पत्तन्नुळ्ळ शठगोपनु सहजवागि \(प्रामाणिकवागि\) नुडिद ऒन्दु साविरदल्लि परिशीलिसि तिळियतक्कवु इवुगळे. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 जलोपम-स्व-भावस्य  
 गुणासक्त्या शठारिणा ।  
@@ -39,7 +39,7 @@ they will become his matchless devotees.
 **कृतम्** एतद् **विचारितम्** ॥ ८
 </details>
 
-<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं)</summary>
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
 [[रक्षि तुर्निम्म र्गा विक्टोरार्जवं|रक्षितुर् निम्न-गान् विष्णोर् आर्जवं]] कीर्तयन् मुनिः ।  
 शठारिर् आह साहस्रं! [[तत्रदं|तत्रेदं]] दशकं शुभम् ॥
@@ -208,7 +208,7 @@ Is like water, pliable and transparent.
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.8:11. This decade sings the glories of ārjavaguṇa of Lord Śrīman Nārāyaṇa**
 
@@ -295,7 +295,7 @@ The Saint Maṇavāḷamāmuni thought provokingly evaluates this decade and com
 </details>
 </details>
 
-<details><summary>कल्कि-नरसिंहः (क)</summary>
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
 [[प्र।|प्र॥]] नी‌ सुरै - समुद्रनन्तॆ, वण्ण-वर्णवुळ्ळ ([[गाम्भीरादि|गाम्भीर्यादि]] स्वभाववुळ्ळ), शिर् - आर्जवगुणवन्नु, सडकोर्प - श्री [[शठारिय्यु|शठारियु]] नेर्‌दल्-साक्षात्तागि (प्रीतियिन्द) हेळिद, आयिरत्तु-[[सहस्रपद, गळॊळु|सहस्रपद्यगळॊळु]], इवै-ई (हत्तु) पद्यगळु, [[ओर्‌दल्-क्लाम्यवादुवुगळु|ओर्‌दल्-श्लाघ्यवादुवुगळु]].
 

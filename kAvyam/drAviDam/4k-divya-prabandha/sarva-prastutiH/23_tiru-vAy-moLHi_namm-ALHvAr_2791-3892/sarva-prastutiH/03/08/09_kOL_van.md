@@ -37,7 +37,7 @@ You are strong and you ride on an eagle.
 When will the time come that I join with you?
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 [[“कாள எகஈன!|??]]
 हं त्व् इति वदन् शठक ! [[वश्वित|वञ्चित]]-कु-कंस ! ।

@@ -37,7 +37,7 @@ Even when you die, it is best to die worshiping him:
 यावागलू नम्मॊडनॆ इद्दुकॊण्डु नम्मल्लि पळगि बन्दिरुव अति क्रूरवाद पापगळू कूडले नाशहॊन्दुवुवु. यावॊन्दु कॊरतॆयू इल्ल. मनस्सिनल्लि अडागिरुव कश्मलवन्नु नीगिसुवुदक्कागि तॊळॆदु परिशुद्धगॊळिसि, यावागलू पूज्यळाद श्रीदेवियॊडनॆ स्वामिय सुन्दरवाद तिरुवडिगळिगॆ ऎरगि, देहवन्नु नीगुव अपरूपवाद कालदल्लियू \(अन्त्यकालदल्लियू\) नम्रवाद नमस्कारदॊन्दिगॆ मरणिसुवुदु श्रेयस्करवे. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 स्थित्वा[[जत्रं|जस्रं]] महोग्राप्य् अघ-ततिर् अखिला बाधमाना पुराणी
 सद्यो नश्येन् न हानिः क्वचिद् अपि मनसो द्वेष-रागादि-दोषम् ।
@@ -45,7 +45,7 @@ Even when you die, it is best to die worshiping him:
 क्लृप्ते भक्त्या प्रणामे मृतिर् अपि मरणे साञ्जलिश् चेद् बलं तत् ॥ ८ ॥
 </details>
 
-<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं)</summary>
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
 चेतो-दोष-हरा वयं यदि [[हरेशस्य|हरेश् श्रीशस्य]] पाद-द्वयं  
 [[प्रास्तास्सन्नततापकारिदुरितावासु|प्राप्तास् सन्तत-ताप-कारि-दुरितावल्यास् तु]] नाशो भवेत् ।  
@@ -173,7 +173,7 @@ If we cleanse our minds of the dirt (of misconceived notion of parity among the 
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.3:8. ‘The act of surrender to the Lord’ eliminates the demerits**
 
@@ -292,7 +292,7 @@ After discussing the above facts, by following the gracious feet of Nammāḻvā
 </details>
 </details>
 
-<details><summary>कल्कि-नरसिंहः (क)</summary>
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
 (८) नाळु निडु नम म मै यडुविनै युडने,  
 माळुम्, ओर् कुष्कविल्लॆ मननक मलमुट  

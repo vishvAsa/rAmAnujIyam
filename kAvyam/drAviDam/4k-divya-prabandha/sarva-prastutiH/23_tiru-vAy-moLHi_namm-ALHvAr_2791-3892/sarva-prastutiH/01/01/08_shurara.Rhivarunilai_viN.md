@@ -34,7 +34,7 @@ Even the gods in the sky wonder about his nature:
 ब्रह्मादिदेवतॆगळु अरितुकॊळ्ळलारद अपरूपवाद स्थितिय मूल प्रकृति मॊदलागि पूर्तियागि ऎल्लक्कू श्रेष्ठनाद मॊदलनॆयवनागि \(आदिकारणनागि\), अवुगळन्नॆल्लवन्नू पूर्तियागि उण्डवनाद परापरनु \(परमपुरुषनु\) त्रिपुरगळन्नु सुट्टु देवतॆगळिगॆ ज्ञानवन्नित्त हरनु अजनु\(ब्रह्मनु\) ऎन्दु लोकगळन्नु नाशपडिसि, सृष्टिसि, इरुववने. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 देवानाम् अपि दुर्ग्रह-स्थिति-युतो व्योमातिगानां वशे
 हेतुः सन्न् अखिलं [[निजोदन|निजौदन]]-करो यो यः परस्मात् परः ।
@@ -42,7 +42,7 @@ Even the gods in the sky wonder about his nature:
 ब्रह्मेति प्रथितो विनाश्य सकलं सृष्ट्वा तद्-अन्तः स्थितः ॥ ८ ॥
 </details>
 
-<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं)</summary>
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
 ब्रह्माद्यैर् अपि नैव वेद्यम् इति यन् [[स्कूलु|मूलं]] परं सर्वतश्  
 चाकाशादि-पदार्थ-जातम् अखिलं [[#र्स्म|चाश्नन्]] पराणां परः ।  
@@ -174,7 +174,7 @@ The Supreme Lord is beyond the comprehension of even Brahmā and other *Curar* (
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.1:8. The Lord Śrīman Nārāyaṇa performs the creation and the destruction**
 
@@ -290,7 +290,7 @@ The Commentator, at the first introduced the subject matter as, ‘supreme reali
 </details>
 </details>
 
-<details><summary>कल्कि-नरसिंहः (क)</summary>
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
 (८) शुररवरुनि विद्युदल् मुवदु,  
 वरन्नु दलाय मुदु परसर्र,  

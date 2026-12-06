@@ -32,7 +32,7 @@ and dances on the heads of Kālingan:
 गरुड पक्षियन्नेरि धाविसुववनू, तम्पाद तुलसिय हारवन्नु मुडियुववनू, शाश्वतवागिरुव अवरॊडनॆ सन्तोषदिन्द विहरिसुववनू, सर्वेश्वरने. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 यात्य् आरुह्य खगं शीत-
 तुलसीं शिरसा [[ऽश्वति|ऽञ्चति]] ।
@@ -40,7 +40,7 @@ and dances on the heads of Kālingan:
 [[पदार्थावगाहते|पदार्थान् अवगाहते]] ॥ १ ॥
 </details>
 
-<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं)</summary>
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
 आरुह्य गरुडं भाति दिव्यां च तुलसीं [[वर्ह|वहन्]] ।  
 [[नित्यसूरिवर्निं सेवो७|नित्य-सूरि-वरैर् नित्यं सेव्यो ऽस्ति]] दिवि माधवः ॥
@@ -150,7 +150,7 @@ And sports the cool tulacī garland delectable.
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.8:1. Sincere engagement of the Lord Śrīman Nārāyaṇa with the nityasūris**
 
@@ -262,7 +262,7 @@ Apart from the above stated factor, since at the paramapada, there are the Garu�
 </details>
 </details>
 
-<details><summary>कल्कि-नरसिंहः (क)</summary>
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
 प्र॥ अम्मा (निरुपाधिक) स्वामियादवनु, पुल् ए-[[गरुडा रूढनागि|गरुडारूढनागि]], ओडुम्-सञ्चरिसुवनु. तण्-[[तळवाद|तम्पवाद]] (श्रमहरवाद), तुराय् - तुळसीमालॆयन्नु, कूडुम्-धरिसुवनु. नीडुनि वै - नित्यवागिरुव आत्मवस्तुगळॊडनॆ, आडुम्-कूडि संश्लेषिसुवनु.
 

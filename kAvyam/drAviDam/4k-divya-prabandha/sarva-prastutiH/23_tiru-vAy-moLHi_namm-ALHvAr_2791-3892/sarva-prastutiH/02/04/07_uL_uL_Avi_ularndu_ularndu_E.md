@@ -29,7 +29,7 @@ She hides her love from me
 and doesn’t tell me how you cheated her.”  
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 अस्या [[मदुहितुस्स्म|मद्-दुहितुः स्म]] शुष्यतितमाम् आत्मा महोदार ! हे-
 त्य् आचष्टे ऽथ च कृष्ण ! दुग्ध-जलधेर् अन्तश्-शयानेति च ।

@@ -30,7 +30,7 @@ and worship him:
 अवन स्वरूप इल्लद्दू उळ्ळद्दू अल्लद्दु. मितिये इल्लद आ आनन्दस्वरूपवन्नु आश्रयिसु. बन्धविल्लदन्तॆये. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 सद्-असच्-छब्द-वाच्याभ्यां
 चिद्-अचिद्-[[भयां|भ्यां]] विलक्षणम् ।
@@ -38,7 +38,7 @@ and worship him:
 त्यक्त्वा [[सङ्ङ्गं|सङ्गं]] परिष्वज ॥ ४ ॥
 </details>
 
-<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं)</summary>
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
 तस्य रूपं न सन् नासद् अप्रमेय-[[सखात्मकम्|सुखात्मकम्]] ।  
 तस्माद् विषय-[[सवन्नं|सम्बन्धं]] परित्यज्य [[भजाद्य तम|भजाद्य तम्]] ॥
@@ -140,7 +140,7 @@ Renouncing all else, seek Him (*īśvara*) of *limitless* bliss, very different 
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.2:4. The Lord Śrīman Nārāyaṇa is the limitless bliss**
 
@@ -231,7 +231,7 @@ Through this verse, Nammāḻvār affirmatively explains about the sweetness of 
 </details>
 </details>
 
-<details><summary>कल्कि-नरसिंहः (क)</summary>
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
 (४) इल्लदुमुळ्ळ दुम्-अल्लदवनुरु,  
 ऎल्लॆयलन्नलन-पुल्‌कुप ॥

@@ -30,7 +30,7 @@ and you will join him:
 भगवन्तन सुन्दरवाद ऐश्वर्यवन्नु \(विभूतियन्नु\) सम्पूर्तियागि, ऒट्टागि कण्डु, भगवन्तने कूडिकॊण्डिरुव सॊबगु अदॆन्दु, आ सुन्दरॆ विभूतियल्लिये अडगिहोगु. 
 </details>
 
-<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी</summary>
+<details><summary>वेङ्कट-शेषः - प्रतिबिम्ब-लहरी (यान्त्रिक-पाठः)</summary>
 
 दृष्ट्वा [[कृत्स्नोज्वले|कृत्स्नोज्ज्वले]] कृत्स्ने
 तल्-लीला-भोग-[[सम्पदौम्|सम्पदौ]] ।
@@ -38,7 +38,7 @@ and you will join him:
 शय इत्य् अत्र भूयताम् ॥ ७ ॥
 </details>
 
-<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं)</summary>
+<details><summary>कल्कि-नरसिंहः - सहस्रगाथा-रत्नावली (सं) (यान्त्रिक-पाठः)</summary>
 
 [[ऐश्वरं सर्वपालॆ|ऐश्वर्यं सर्वम् आलोक्य]] रम्यं तस्य विभूतिगम् ।  
 ईशस्येत्य् एव मत्वा त्वं तत्र चैकीभवानिशम् ॥
@@ -145,7 +145,7 @@ Realise that all this exceedingly enchanting cosmic wealth, you behold, is that 
 
 </details>
 
-<details><summary>Rangaswami - ईडु (en)</summary>
+<details><summary>Rangaswami - ईडु (en) (यान्त्रिक-पाठः)</summary>
 
 **1.2:7. The Lord Śrīman Nārāyaṇa is protector and proprietor of all ātmas**
 
@@ -229,7 +229,7 @@ If asked, ‘if the above mentioned situation is accepted, why today only the de
 </details>
 </details>
 
-<details><summary>कल्कि-नरसिंहः (क)</summary>
+<details><summary>कल्कि-नरसिंहः (क) (यान्त्रिक-पाठः)</summary>
 
 (७) आद 'कप्पत्तु अर्डणु,  
 ईर्श अडल चिन्न आडकवु ॥
